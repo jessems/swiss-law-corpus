@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Verordnung vom 4. November 2009 über die Personenbeförderung (VPB)"
 short: "VPB"
 lang: "de"
-version: "2016-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20160405/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20160405-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 745.11
 
 (VPB)
-vom 4. November 2009 (Stand am 5. April 2016)
+vom 4. November 2009 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20a Absatz 6 und 63 Absatz 1
@@ -26,7 +26,7 @@ verordnet:
 1. Kapitel: Allgemeine Bestimmungen
 Art. 1
 
-Gegenstand<
+Gegenstand
 
 Diese Verordnung regelt:
 a.
@@ -1361,34 +1361,31 @@ Von der Mitnahme ausgeschlossenes Handgepäck
 
 1 Als Handgepäck dürfen nicht mitgenommen werden:
 
+a.26 Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der
+Verordnung vom 29. November 200227 über die Beförderung gefährlicher
+Güter auf der Strasse (SDR);
+
 26
 27
-
-a.
-
-Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der
-Verordnung vom 29. November 200226 über die Beförderung gefährlicher
-Güter auf der Strasse (SDR) oder nach den gestützt auf Artikel 1 der Gütertransportverordnung vom 4. November 200927 (GüTV) vom UVEK erlassenen Ausführungsbestimmungen;
 
 b.
 
 Sachen, die den Tarifbestimmungen über Masse, Umfang und Verpackung
 nicht entsprechen;
 
+c.
+
+lebende Tiere; vorbehalten bleibt Absatz 3;
+Fassung gemäss Anhang Ziff. II 7 der Gütertransportverordnung vom 25. Mai 2016, in
+Kraft seit 1. Juli 2016 (AS 2016 1859).
 SR 741.621
-SR 742.411
 
 19
 
 745.11
+d.
 
 Personenbeförderung
-
-c.
-
-lebende Tiere; vorbehalten bleibt Absatz 3;
-
-d.
 
 Sachen, die den Mitreisenden lästig fallen oder einen Schaden verursachen
 können.
@@ -1411,11 +1408,8 @@ im konzessionierten Verkehr
 
 1 Als Reisegepäck dürfen nicht gesendet werden:
 
-a.
-
-Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der
-SDR28 oder gestützt auf Artikel 1 GüTV29 vom UVEK erlassenen Ausführungsbestimmungen;
-
+a.28 Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der
+SDR29;
 b.
 
 Sachen, die den Tarifbestimmungen über Masse, Umfang und Verpackung
@@ -1450,22 +1444,22 @@ Fahrt teilnehmen.
 
 Identifizierung jedes Gepäckstücks ermöglichen und den Namen sowie die Adresse
 des Unternehmens enthalten.
+3 Der Transport von Reisegepäck im Fahrgastraum ist verboten. Im Gepäckraum
 
+darf ausschliesslich Reisegepäck transportiert werden.
 28
 29
 
 20
 
+Fassung gemäss Anhang Ziff. II 7 der Gütertransportverordnung vom 25. Mai 2016, in
+Kraft seit 1. Juli 2016 (AS 2016 1859).
 SR 741.621
-SR 742.411
 
 Personenbeförderung. V
 
 745.11
 
-3 Der Transport von Reisegepäck im Fahrgastraum ist verboten. Im Gepäckraum
-
-darf ausschliesslich Reisegepäck transportiert werden.
 4 Jeder Fahrgast hat Anspruch auf die Beförderung mindestens eines Reisegepäck-
 
 stücks von angemessenem Umfang und Gewicht.
@@ -1521,13 +1515,7 @@ werden, sofern es die Natur des Reisegepäcks gestattet.
 4 Das Unternehmen hat die Rechte und Pflichten eines Beauftragten der berechtigten
 
 Person. Es haftet für Schäden jedoch nur bis zum Wert des Reisegepäcks.
-
-21
-
-745.11
 Art. 71
-
-Personenbeförderung
 
 Verlust im konzessionierten Verkehr
 (Art. 27 und 9. Abschnitt PBG)
@@ -1536,6 +1524,13 @@ Verlust im konzessionierten Verkehr
 
 binnen 14 Tagen nach Ablauf der Lieferfrist ausgehändigt oder zur Verfügung
 gestellt worden ist.
+
+21
+
+745.11
+
+Personenbeförderung
+
 2 Wird das Reisegepäck nicht ausgehändigt, so kann die berechtigte Person verlan-
 
 gen, dass ihr bescheinigt wird, wann sie die Ablieferung verlangt hat.
@@ -1590,13 +1585,6 @@ Person erstellt.
 3 Der berechtigten Person ist eine Abschrift der Tatbestandsaufnahme unentgeltlich
 
 auszuhändigen. Es bleibt ihr vorbehalten, eine gerichtliche Feststellung zu verlangen.
-
-22
-
-Personenbeförderung. V
-
-745.11
-
 4 Wird das Reisegepäck beschädigt, so muss das Unternehmen eine dem nachgewie-
 
 senen Sachschaden entsprechende Entschädigung zahlen.
@@ -1604,15 +1592,20 @@ senen Sachschaden entsprechende Entschädigung zahlen.
 
 a.
 
+22
+
 bei vollständiger Beschädigung: den Betrag, der bei ganzem Verlust zu bezahlen wäre;
+
+Personenbeförderung. V
 
 b.
 
-bei teilweiser Beschädigung: den Betrag, der bei Verlust des beschädigten
-Teils zu bezahlen wäre.
-
 Art. 74
 
+745.11
+
+bei teilweiser Beschädigung: den Betrag, der bei Verlust des beschädigten
+Teils zu bezahlen wäre.
 Verspätete Ablieferung im konzessionierten Verkehr
 (Art. 27 PBG)
 
@@ -1672,17 +1665,17 @@ zugelassen hat, für höchstens 8000 Franken je Fahrzeug.
 2 Die Entschädigung für verspätete Ablieferung darf den Transportpreis nicht über-
 
 steigen.
-23
-
-745.11
-
-Personenbeförderung
-
 3 Das Unternehmen haftet nicht für die Beschädigung oder den Verlust von Gegen-
 
 ständen, die auf dem Motorfahrzeug gelassen werden. Für die Beschädigung oder
 den Verlust von Gegenständen, die im Fahrzeug transportiert werden, haftet es nur,
 wenn die Schäden auf sein Verschulden zurückzuführen sind.
+
+23
+
+745.11
+
+Personenbeförderung
 
 3. Abschnitt: Fundsachen
 Art. 77
@@ -1726,9 +1719,6 @@ Anlagen, Einrichtungen und Fahrzeugen gewähren.
 Unternehmen lassen Kontrollen zur Feststellung der ordnungsgemässen
 Durchführung der Beförderungen, insbesondere der Lenk- und Ruhezeiten der
 Fahrerinnen und Fahrer, zu. Im Rahmen dieser Kontrollen können die Kontrollberechtigten insbesondere:
-
-24
-
 a.
 
 die Bücher und sonstigen Geschäftsunterlagen des Unternehmens prüfen;
@@ -1737,14 +1727,17 @@ b.
 
 an Ort und Stelle Kopien oder Auszüge der Bücher und Unterlagen anfertigen.
 
-Personenbeförderung. V
-
-745.11
-
 4 Muss der Betrieb wegen unvorhergesehener Ereignisse, insbesondere wegen Na-
 
 turereignissen oder Unfällen, unterbrochen werden, so muss das Unternehmen dies
 unverzüglich dem BAV sowie den betroffenen Kundinnen und Kunden mitteilen.
+
+24
+
+Personenbeförderung. V
+
+745.11
+
 5 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200030.
 
 Art. 79
@@ -1804,7 +1797,12 @@ regal oder die Bestimmungen der Konzession oder Bewilligung verletzt, so räumt 
 ihm eine Frist zur Einhaltung seiner Pflichten ein mit der Androhung, dass im Unterlassungsfall Verwaltungssanktionen angeordnet werden.
 2 Das BAV kann Verwaltungssanktionen anordnen, wenn:
 
+a.
+
 30
+
+ohne diese damit zu rechnen ist, dass die anwendbaren Bestimmungen nicht
+eingehalten werden; oder
 
 [AS 2000 2103, 2006 4705 Ziff. II 68, 2011 4573 Art. 2 Bst. b 4575. AS 2015 215 Art. 59
 Ziff. 2]. Siehe heute: V vom 17. Dezember 2014 über die Sicherheitsuntersuchung von
@@ -1813,15 +1811,9 @@ Zwischenfällen im Verkehrswesen (SR 742.161).
 25
 
 745.11
+b.
 
 Personenbeförderung
-
-a.
-
-ohne diese damit zu rechnen ist, dass die anwendbaren Bestimmungen nicht
-eingehalten werden; oder
-
-b.
 
 die anwendbaren Bestimmungen schwer oder wiederholt verletzt worden
 sind.
@@ -2053,15 +2045,16 @@ h.
 
 die Fahrpreistabelle;
 
-i.
-
-eine Kopie der Zulassungsbewilligung sämtlicher beteiligten Unternehmen;
 SR 742.101
 SR 742.122
 
 Personenbeförderung. V
 
 745.11
+
+i.
+
+eine Kopie der Zulassungsbewilligung sämtlicher beteiligten Unternehmen;
 
 j.
 

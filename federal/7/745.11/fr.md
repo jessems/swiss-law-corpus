@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV)"
 short: "OTV"
 lang: "fr"
-version: "2016-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20160405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20160405-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le transport de voyageurs
 745.11
 
 (OTV)
-du 4 novembre 2009 (Etat le 5 avril 2016)
+du 4 novembre 2009 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral Suisse,
 vu les art. 20a, al. 6, et 63, al. 1, de la loi du 20 mars 2009 sur le transport de
@@ -122,6 +122,11 @@ une localité à l’autre extrémité ou entre les extrémités.
 2 Sont considérés comme des localités les espaces construits habités toute l’année et
 
 comprenant au moins 100 habitants dans:
+
+3
+
+2
+
 a.
 
 les zones à bâtir continues au sens de la loi du 22 juin 1979 sur
@@ -137,23 +142,18 @@ c.
 les vallées des régions de montagne dont la desserte se fait à partir d’un
 point commun.
 
+RS 700
+
+Transport de voyageurs. O
+
 Art. 6
+
+745.11
 
 Transport des voyageurs soumis à concession
 (art. 6 LTV)
 
 Une concession est nécessaire pour:
-
-3
-
-2
-
-RS 700
-
-Transport de voyageurs. O
-
-745.11
-
 a.4 les liaisons régulières entre des points de départ et d’arrivée déterminés, les
 voyageurs étant embarqués et déposés aux arrêts fixés dans l’horaire (service
 de ligne), avec fonction de desserte;
@@ -181,6 +181,12 @@ Transport des voyageurs soumis à autorisation
 (art. 7, al. 2, LTV)
 
 Une autorisation cantonale est nécessaire pour:
+
+4
+5
+6
+7
+
 a.
 
 le service de ligne, le service conditionnel et les courses assimilées au service de ligne dans la mesure où ils ne sont pas soumis à concession en vertu
@@ -202,21 +208,6 @@ les courses effectuées par une entreprise autre qu’une entreprise de transpor
 ou pour le compte ou sur l’ordre de celle-ci, exclusivement pour sa clientèle,
 ses membres ou ses visiteurs.
 
-Art. 8
-
-Dérogations à la régale du transport des voyageurs
-(art. 5 LTV)
-
-1 Sont soustraits à la régale du transport des voyageurs:
-
-a.
-
-4
-5
-6
-7
-
-les courses avec des véhicules non guidés, construits et équipés pour transporter neuf personnes au maximum, conducteur compris;
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1695).
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
@@ -228,9 +219,20 @@ Erratum du 5 avril 2016 (RO 2016 1077).
 3
 
 745.11
-b.
+Art. 8
 
 Transport de voyageurs
+
+Dérogations à la régale du transport des voyageurs
+(art. 5 LTV)
+
+1 Sont soustraits à la régale du transport des voyageurs:
+
+a.
+
+les courses avec des véhicules non guidés, construits et équipés pour transporter neuf personnes au maximum, conducteur compris;
+
+b.
 
 les courses proposées régulièrement et selon un horaire pendant quatorze
 jours consécutifs au plus pendant une année;
@@ -291,24 +293,26 @@ voyageurs à l’intérieur d’une zone déterminée, lorsque le transport n’
 par des véhicules guidés le long d’un tracé fixe:
 a.
 
+8
+
+4
+
 pour des courses sur demande ou des courses collectives;
 
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 3217).
+
+Transport de voyageurs. O
+
 b.
+
+745.11
 
 pour des réseaux de transport locaux.
 
 2 Une seule concession ou autorisation territoriale peut être octroyée par zone pour
 
 les mêmes services de transport.
-
-8
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 3217).
-
-Transport de voyageurs. O
 
 Section 2
 
@@ -317,10 +321,8 @@ Concessions
 Art. 11
 
 Conditions d’octroi
-
-745.11
-
 (art. 9, al. 1 et 2, LTV)
+
 1 Une concession peut être octroyée uniquement:
 
 a.
@@ -362,12 +364,7 @@ l’art. 32 LTV, les délais sont régis par l’art. 27e, al. 2, de l’ordonna
 L’OFT peut renoncer à exiger certaines indications, notamment lors du renouvellement ou de la modification d’une concession.
 3 La demande doit être présentée sur papier et porter une signature valable. Les
 
-documents accompagnant la demande peuvent être présentés sous forme électronique. L’OFT peut exiger des exemplaires supplémentaires de la demande et de ses
-documents sur papier.
-4 Lors d’une mise au concours, les entreprises présentent leur demande de conces-
-
-sion en même temps que leur soumission. La demande doit contenir les indications
-mentionnées à l’annexe, ch. I, let. a, d, f, i, k, l et n, et ch. II, let. a. Les commandi9
+documents accompagnant la demande peuvent être présentés sous forme électro9
 10
 11
 
@@ -383,7 +380,12 @@ RS 745.16
 
 Transport de voyageurs
 
-taires peuvent exiger de l’entreprise dont l’offre est la plus avantageuse du point de
+nique. L’OFT peut exiger des exemplaires supplémentaires de la demande et de ses
+documents sur papier.
+4 Lors d’une mise au concours, les entreprises présentent leur demande de conces-
+
+sion en même temps que leur soumission. La demande doit contenir les indications
+mentionnées à l’annexe, ch. I, let. a, d, f, i, k, l et n, et ch. II, let. a. Les commanditaires peuvent exiger de l’entreprise dont l’offre est la plus avantageuse du point de
 vue économique conformément à l’art. 32g, al. 1, LTV des indications supplémentaires avant la consultation.
 Art. 13
 
@@ -430,14 +432,6 @@ si une mise au concours a prévu une durée de concession plus brève.
 l’amortissement des moyens d’exploitation l’exige.
 4 …15
 
-Art. 16
-
-Renouvellement de la concession
-(art. 9, al. 1 et 2, LTV)
-
-La concession peut être renouvelée si les conditions d’octroi sont toujours remplies.
-Les art. 11 à 15 s’appliquent par analogie au renouvellement de concessions.
-
 12
 13
 14
@@ -455,9 +449,16 @@ Abrogé par le ch. III de l’O du 2 sept. 2015, avec effet au 1er oct. 2015 (RO
 
 Transport de voyageurs. O
 
-Art. 17
+Art. 16
 
 745.11
+
+Renouvellement de la concession
+(art. 9, al. 1 et 2, LTV)
+
+La concession peut être renouvelée si les conditions d’octroi sont toujours remplies.
+Les art. 11 à 15 s’appliquent par analogie au renouvellement de concessions.
+Art. 17
 
 Modification de la concession
 
@@ -502,13 +503,6 @@ Procédure de modification ou de transfert de la concession
 
 Les art. 11 à 14 s’appliquent par analogie à la modification et au transfert de la
 concession.
-Art. 21
-
-Annulation de la concession
-
-Si le titulaire de la concession souhaite cesser ses activités, il doit soumettre à l’OFT
-une demande d’annulation de la concession. Il ne peut pas cesser l’exploitation avant
-l’annulation de la concession.
 
 16
 17
@@ -521,9 +515,16 @@ Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er
 7
 
 745.11
-Art. 2218
+Art. 21
 
 Transport de voyageurs
+
+Annulation de la concession
+
+Si le titulaire de la concession souhaite cesser ses activités, il doit soumettre à l’OFT
+une demande d’annulation de la concession. Il ne peut pas cesser l’exploitation avant
+l’annulation de la concession.
+Art. 2218
 
 Révocation de la concession
 (art. 9, al. 3 et 4 LTV)
@@ -561,17 +562,6 @@ l’examen d’immatriculation a permis de constater que le véhicule routier ou
 bateau sont conformes aux prescriptions déterminantes.
 2 Les cantons octroient l’admission nécessaire à la circulation routière.
 
-Art. 26
-
-Disponibilité des véhicules
-
-1 L’entreprise concessionnaire doit toujours disposer des véhicules routiers et ba-
-
-teaux opérationnels nécessaires à l’exécution des obligations découlant de la concession et du nombre nécessaire de véhicules de réserve.
-2 Plusieurs entreprises concessionnaires peuvent mettre en commun des véhicules de
-
-réserve.
-
 18
 19
 
@@ -584,9 +574,19 @@ Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er
 
 Transport de voyageurs. O
 
-Art. 27
+Art. 26
 
 745.11
+
+Disponibilité des véhicules
+
+1 L’entreprise concessionnaire doit toujours disposer des véhicules routiers et ba-
+
+teaux opérationnels nécessaires à l’exécution des obligations découlant de la concession et du nombre nécessaire de véhicules de réserve.
+2 Plusieurs entreprises concessionnaires peuvent mettre en commun des véhicules de
+
+réserve.
+Art. 27
 
 Contrôle après l’immatriculation
 
@@ -639,25 +639,19 @@ d.
 
 si l’entreprise garantit le respect des dispositions légales.
 
+9
+
+745.11
 Art. 30a20
+
+Transport de voyageurs
 
 Dispense des obligations fondamentales
 (art. 7, al. 3, LTV)
 
 Les entreprises sont dispensées des obligations fondamentales visées aux art. 12 à 16
 LTV en ce qui concerne les transports de moindre importance de voyageurs conformément à l’art. 7 LTV.
-
-20
-
-Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1695).
-
-9
-
-745.11
 Art. 31
-
-Transport de voyageurs
 
 Renouvellement de l’autorisation
 (art. 9, al. 1 et 2, LTV)
@@ -699,6 +693,17 @@ Dispositions cantonales
 Les cantons édictent des dispositions complémentaires sur la procédure d’autorisation et désignent notamment les autorités d’autorisation et de surveillance. Ils fixent
 les émoluments.
 
+20
+
+10
+
+Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1695).
+
+Transport de voyageurs. O
+
+745.11
+
 Chapitre 3
 Autorisations portant sur le transport international de voyageurs
 (art. 8 et 9 LTV)
@@ -715,14 +720,7 @@ transport international de voyageurs.
 2 L’autorisation au sens du présent chapitre ne confère pas le droit de transporter des
 
 voyageurs exclusivement à l’intérieur des frontières suisses (interdiction de cabotage).
-
-10
-
-Transport de voyageurs. O
-
 Art. 38
-
-745.11
 
 Transports de voyageurs soumis à autorisation fédérale
 
@@ -788,6 +786,12 @@ h.
 les autres courses régulières et professionnelles auxquelles ne s’applique pas
 l’art. 38.
 
+11
+
+745.11
+
+Transport de voyageurs
+
 2 Si les courses prévues sont comparables, en ce qui concerne leur fonctionnalité et
 
 leur capacité, aux courses ou aux chaînes de courses préexistantes du trafic soumis à
@@ -801,13 +805,6 @@ Autorisations de lignes
 
 Les autorisations sont octroyées exclusivement pour des lignes et non pour des
 zones.
-
-11
-
-745.11
-
-Transport de voyageurs
-
 Art. 41
 
 Feuille de route pour la circulation routière
@@ -862,7 +859,13 @@ Les entreprises de transport suisses et les entreprises de transport étrangère
 répartissent la prestation de transport. Une part essentielle de la prestation annuelle
 revient à l’entreprise suisse. Les dispositions contraires des accords internationaux
 restent réservées.
+12
+
+Transport de voyageurs. O
+
 Art. 44
+
+745.11
 
 Conditions d’octroi
 
@@ -873,17 +876,6 @@ a.
 si les entreprises garantissent le respect des dispositions légales;
 
 b.21 …
-
-21
-
-12
-
-Abrogée par le ch. I de l’O du 2 sept. 2015, avec effet au 1er janv. 2016 (RO 2015 3217).
-
-Transport de voyageurs. O
-
-745.11
-
 c.22 si le service de transport n’affecte pas sérieusement, sur les tronçons directs
 concernés, le fonctionnement d’une offre de transport comparable relevant
 d’un ou plusieurs mandats de service public;
@@ -929,21 +921,13 @@ Renouvellement et modification de l’autorisation
 L’art. 44 s’applique par analogie au renouvellement et à la modification d’une
 autorisation. De plus, le titulaire de l’autorisation doit prouver que la prestation de
 transport a été répartie conformément à l’art. 43.
-Art. 46
 
-Renonciation à l’autorisation
-
-1 Le titulaire d’une autorisation peut renoncer en tout temps à celle-ci. Il doit moti-
-
-ver sa renonciation.
-2 La renonciation prend effet trois mois après réception de son annonce par l’autorité
-
-qui a délivré l’autorisation.
-
+21
 22
 23
 24
 
+Abrogée par le ch. I de l’O du 2 sept. 2015, avec effet au 1er janv. 2016 (RO 2015 3217).
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 3217).
 Abrogée par le ch. I de l’O du 2 sept. 2015, avec effet au 1er janv. 2016 (RO 2015 3217).
@@ -955,6 +939,16 @@ RS 741.31
 
 Transport de voyageurs
 
+Art. 46
+
+Renonciation à l’autorisation
+
+1 Le titulaire d’une autorisation peut renoncer en tout temps à celle-ci. Il doit moti-
+
+ver sa renonciation.
+2 La renonciation prend effet trois mois après réception de son annonce par l’autorité
+
+qui a délivré l’autorisation.
 3 Le délai est d’un mois si la renonciation est motivée par l’insuffisance de la
 
 demande.
@@ -1004,6 +998,8 @@ faire effectuer le service de transport par une autre entreprise à condition qu
 soit prévu dans l’autorisation.
 2 L’acte d’autorisation mentionne:
 
+14
+
 a.
 
 le type de service de transport;
@@ -1024,6 +1020,8 @@ e.
 
 la durée et la fréquence du service de transport;
 
+Transport de voyageurs. O
+
 f.
 
 les arrêts et les horaires;
@@ -1032,18 +1030,13 @@ g.
 
 les conditions et les charges éventuelles et les indications importantes.
 
+745.11
+
 3 En trafic transfrontalier par bus de ligne, une copie de l’acte d’autorisation certifiée
 
 par l’OFT ou par l’autorité étrangère compétente est emportée à bord de chaque
 véhicule et présentée sur demande aux organes de contrôle.
-
-14
-
-Transport de voyageurs. O
-
 Art. 51
-
-745.11
 
 Liste des passagers en trafic routier
 
@@ -1109,18 +1102,19 @@ Bateaux
 Les dispositions sur l’immatriculation des véhicules pour les offres de transport
 relevant de la concession définies aux art. 24 à 29 s’appliquent par analogie aux
 offres de transports par bateaux en trafic transfrontalier.
-Art. 55
-
-Compétence
-
-Le DETEC est compétent pour l’octroi et la révocation des autorisations. L’OFT est
-compétent pour leur renouvellement et leur modification.
 
 15
 
 745.11
 
 Transport de voyageurs
+
+Art. 55
+
+Compétence
+
+Le DETEC est compétent pour l’octroi et la révocation des autorisations. L’OFT est
+compétent pour leur renouvellement et leur modification.
 
 Chapitre 4 Contrat de transport
 Section 1
@@ -1167,14 +1161,6 @@ l’utilité pour les voyageurs dépasse les dépenses.
 4 Les lignes du trafic longues distances, du trafic régional et du trafic local pour
 
 lesquelles l’offre du service direct n’est pas obligatoire sont fixées dans la concession.
-Art. 57
-
-Titre de transport
-(art. 19 et 20 LTV)
-
-1 Les voyageurs doivent être munis de titres de transport valables. Ils les conservent
-
-pendant la durée du voyage et les présentent sur demande à l’agent chargé du contrôle.
 
 25
 26
@@ -1188,8 +1174,16 @@ Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er
 
 Transport de voyageurs. O
 
+Art. 57
+
 745.11
 
+Titre de transport
+(art. 19 et 20 LTV)
+
+1 Les voyageurs doivent être munis de titres de transport valables. Ils les conservent
+
+pendant la durée du voyage et les présentent sur demande à l’agent chargé du contrôle.
 2 Les tarifs peuvent prévoir l’obligation pour le voyageur d’oblitérer son billet. Cette
 
 obligation doit être signalée au public dans les stations et si possible sur les véhicules.
@@ -1255,8 +1249,6 @@ besoin pour la perception d’un supplément ou pour l’identification de voyag
 4 Si des données sont accessibles par procédure d’appel, l’exploitant du système
 
 d’information et l’entreprise qui consulte les données doivent s’assurer que celles-ci
-sont accessibles uniquement aux personnes qui en ont besoin pour la perception du
-supplément ou pour l’identification de voyageurs.
 
 27
 
@@ -1269,6 +1261,8 @@ Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 
 
 Transport de voyageurs
 
+sont accessibles uniquement aux personnes qui en ont besoin pour la perception du
+supplément ou pour l’identification de voyageurs.
 Art. 58b28
 
 Systèmes d’information sur les voyageurs sans titre de transport
@@ -1324,19 +1318,13 @@ cette entreprise, ladite personne a manifestement mis autrui en danger par son c
 continuera de le faire.
 3 Il y a mise en danger d’autrui notamment lorsque la personne concernée:
 
+a.
 28
 29
 
 18
 
-a.
-
 a eu un comportement sans égard;
-
-b.
-
-a emprunté une pente exposée aux avalanches;
-
 Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 3217).
 Le renvoi a été adapté en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les
@@ -1345,6 +1333,10 @@ publications officielles (RS 170.512).
 Transport de voyageurs. O
 
 745.11
+
+b.
+
+a emprunté une pente exposée aux avalanches;
 
 c.
 
@@ -1406,19 +1398,16 @@ Bagages à main exclus du transport
 
 1 Sont exclus comme bagages à main:
 
-a.
+a.30 les matières et les objets dont le transport est interdit, notamment par
+l’ordonnance du 29 novembre 2002 relative au transport des marchandises
+dangereuses par route (SDR)31;
 
 30
 31
 
-les matières et les objets dont le transport est interdit, notamment par
-l’ordonnance du 29 novembre 2002 relative au transport de marchandises
-dangereuses par route (SDR)30 ou par les dispositions d’exécution édictées
-par le DETEC en vertu de l’art. 1 de l’ordonnance du 4 novembre 2009 sur
-le transport de marchandises (OTM)31;
-
+Nouvelle teneur selon le ch. II 7 de l’annexe à l’O du 25 mai 2016 sur le transport de
+marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
 RS 741.621
-RS 742.411
 
 19
 
@@ -1455,12 +1444,8 @@ Bagages exclus du transport relevant de la concession
 
 1 Sont exclus comme bagages:
 
-a.
-
-les matières et les objets dont le transport est interdit, notamment par la
-SDR32 ou par les dispositions d’exécution édictées par le DETEC en vertu
-de l’art. 1, OTM33;
-
+a.32 les matières et les objets dont le transport est interdit, notamment par la
+SDR33;
 b.
 
 les objets qui ne remplissent pas les conditions de masse, de volume et
@@ -1501,8 +1486,9 @@ ment à bagages transporte uniquement des bagages.
 
 20
 
+Nouvelle teneur selon le ch. II 7 de l’annexe à l’O du 25 mai 2016 sur le transport de
+marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
 RS 741.621
-RS 742.411
 
 Transport de voyageurs. O
 
