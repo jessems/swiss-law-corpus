@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "258.200"
 title: "Gesetz über den Vollzug der Strafurteile"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/258.200/versions/2781/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/258.200/versions/3829/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4664"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz über den Vollzug der Strafurteile
 
 (Strafvollzugsgesetz)
 
-Vom 13. Dezember 2007 (Stand 1. Januar 2011)
+Vom 13. Dezember 2007 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
-gestützt auf Art. 372 Abs. 1 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^1], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 05.0022.03 vom 20. August 2007 sowie in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 05.0022.04 vom 17. Oktober 2007,
+gestützt auf Art. 372 Abs. 1 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^1], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 05.0022.03 vom 20. August 2007 sowie in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 05.0022.04 vom 17. Oktober 2007, \*
 
 beschliesst:
 
@@ -59,7 +59,8 @@ beschliesst:
 - a) die verurteilte Person zum stationären Vollzug in eine geeignete Vollzugsanstalt einweist,
 - b) sie zum ambulanten Vollzug zuweist,
 - c) ihr Vollzugsöffnungen gewährt,
-- d) sie aus dem Straf- und Massnahmenvollzug entlässt und
+- d) \* sie aus dem Straf- und Massnahmenvollzug entlässt,
+- d<sup>bis</sup>) \* bei selbstständigen nachträglichen Entscheiden gemäss Art. 363 ff. StPO beim Gericht Anträge stellt und diese vor Gericht vertritt und
 - e) die weiteren für den Vollzug erforderlichen Aufgaben ausübt.
 
 ###### § 4 Vollzugskompetenzen
@@ -153,17 +154,23 @@ KB 15.12.2007
 | 13.10.2010 | 01.01.2011 | § 2 Abs. 2, lit. f) | geändert | - |
 | 13.10.2010 | 01.01.2011 | § 2 Abs. 2, lit. g) | aufgehoben | - |
 | 13.10.2010 | 01.01.2011 | § 3 Abs. 1 | geändert | - |
+| 03.06.2015 | 01.07.2016 | Ingress | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 3 Abs. 1, lit. d) | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 3 Abs. 1, lit. d<sup>bis</sup>) | eingefügt | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.2007 | 01.03.2008 | Erstfassung | KB 15.12.2007 |
+| Ingress | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 2 Abs. 2, lit. a) | 13.10.2010 | 01.01.2011 | aufgehoben | - |
 | § 2 Abs. 2, lit. e) | 13.10.2010 | 01.01.2011 | geändert | - |
 | § 2 Abs. 2, lit. f) | 13.10.2010 | 01.01.2011 | geändert | - |
 | § 2 Abs. 2, lit. g) | 13.10.2010 | 01.01.2011 | aufgehoben | - |
 | § 3 Abs. 1 | 13.10.2010 | 01.01.2011 | geändert | - |
+| § 3 Abs. 1, lit. d) | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 3 Abs. 1, lit. d<sup>bis</sup>) | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 | § 8 | 14.10.2009 | 29.11.2009 | totalrevidiert | - |
 
 [^1]: SR 311.0.
