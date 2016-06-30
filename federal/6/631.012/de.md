@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2016-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160601-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juni 2016)
+vom 4. April 2007 (Stand am 1. Juli 2016)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -773,8 +773,8 @@ brutto
 —.10
 
 Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093).
-Bereinigt gemäss Ziff. I der V der OZD vom 25. Mai 2016, in Kraft seit 1. Juni 2016
-(AS 2016 1605).
+Bereinigt gemäss Ziff. I der V der OZD vom 25. Mai 2016 (AS 2016 1605) und vom
+22. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2263).
 
 2.40
 
@@ -1150,10 +1150,10 @@ frei
 1.50
 frei
 1.50
+9.––
+9.––
 8.––
-8.––
-8.––
-8.––
+9.––
 
 13
 
@@ -1315,15 +1315,6 @@ Cornflakes
 1104.
 1104.
 1104.
-1104.
-
-1104.
-1104.
-1104.
-1104.
-1104.
-
-1107.
 
 22 20
 22 20
@@ -1335,7 +1326,16 @@ Cornflakes
 29 18
 29 22
 29 22
+
+1104.
 29 32
+1104.
+1104.
+1104.
+1104.
+1104.
+
+1107.
 
 29 32
 29 99
@@ -1401,7 +1401,7 @@ Malz, nicht geröstet, nicht zerkleinert zur menschlichen Ernährung ohne Futter
 40.—
 —.35
 10.—
-13.80
+15.––
 
 10.—
 10.—
