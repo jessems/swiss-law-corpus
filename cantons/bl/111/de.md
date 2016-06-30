@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111"
 title: "Anmeldungs- und Registergesetz"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/13319/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/184133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3241"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 1
 
 Anmeldungs- und Registergesetz (ARG)
-Vom 19. Juni 2008 (Stand 1. Juni 2014)
+Vom 19. Juni 2008 (Stand 1. Juli 2016)
 
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
+gestützt auf § 63 Abs. 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
 beschliesst:2)
 
@@ -25,7 +25,7 @@ beschliesst:2)
 § 1
 Regelungsbereich
 1
-Dieses Gesetz regelt
+Dieses Gesetz regelt:
 a.
 den Vollzug des Bundesgesetzes vom 23. Juni 2006 3) über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister
 (Registerharmonisierungsgesetz, RHG) sowie der darauf beruhenden
@@ -42,18 +42,18 @@ Die Einwohnergemeinden führen Register über die Personen, die sich bei ihnen n
 Das Einwohnerregister enthält die Daten zu den Merkmalen gemäss dem Registerharmonisierungsgesetz4).
 3
 Zusätzlich enthält es von jeder niedergelassenen Person die Daten zu folgenden Merkmalen:
-a. * ...
-b.
-familienrechtliche Beziehungen zu den Personen im selben Haushalt.
-c. * Eltern mit jeweils amtlichem Namen und Vornamen,
-
+a. * Eltern mit jeweils amtlichem Namen und Vornamen;
+b. * familienrechtliche Beziehungen zu den Personen im gleichen Haushalt;
+c. * Datum der letzten Zivilstandsänderung;
+d. * Datum der Trennung bei getrennt lebenden Ehegatten oder getrennt
+lebenden Personen in eingetragener Partnerschaft.
 1)
 2)
 3)
 4)
 
-SGS 100, GS 29.276
-Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. August 2008.
+SGS 100
+Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. August 2008.
 SR 431.02
 SR 431.02
 
@@ -65,8 +65,18 @@ GS 36.0752
 
 111
 
-4
+3bis
 
+Zusätzlich enthält es von ausländischen Staatsangehörigen, die in den
+Kanton zuziehen, Name und Adresse der Arbeitgeberin oder des Arbeitgebers
+zum Zeitpunkt ihrer Anmeldung. Davon ausgenommen sind ausländische
+Staatsangehörige: *
+a.
+welche die ausländerrechtliche Niederlassungsbewilligung (Ausweis C)
+besitzen oder
+b.
+deren Ehepartnerin, Ehepartner, eingetragene Partnerin oder eingetragener Partner die schweizerische Staatsangehörigkeit oder die ausländerrechtliche Niederlassungsbewilligung (Ausweis C) besitzen.
+4
 Auf Wunsch der verzeichneten Person enthält es zudem die Daten zu folgenden Merkmalen:
 a.
 Anrede und Titel;
@@ -91,15 +101,22 @@ Wohnadresse und Zustelladresse.
 2
 Sie gibt weitere Daten der verzeichneten Person bekannt, sofern die gesuchstellende Person an deren Identifizierung oder für Nachforschungen ein berechtigtes Interesse glaubhaft macht.
 3
-Sie gibt nach Merkmalen geordnete Daten gemäss Absatz 1 über mehrere
-verzeichnete Personen bekannt, sofern die gesuchstellende Person die Daten
-für schützenswerte ideelle Zwecke verwendet.
+Sie gibt nach Merkmalen geordnete Daten gemäss Abs. 1 über mehrere verzeichnete Personen bekannt, sofern die gesuchstellende Person die Daten für
+schützenswerte ideelle Zwecke verwendet.
 4
 Sie macht die im Einwohnerregister verzeichneten Personen namentlich bei
 deren An- oder Ummeldung auf die Möglichkeit der Datensperrung gemäss der
 kantonalen Gesetzgebung über den Datenschutz aufmerksam.
 5
 Für mündliche Auskünfte sowie persönlich ausgehändigte einfache Computerausdrucke aus dem Einwohnerregister werden keine Gebühren erhoben. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0752
+
+3
+
+111
 
 2 Meldungen
 § 4
@@ -115,26 +132,16 @@ Frist, Daten, Gebührenfreiheit
 1
 Meldepflichtige Personen nehmen die An-, Um- oder Abmeldung innert
 14 Tagen seit dem begründenden Ereignis vor.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0752
-
-3
-
-111
-
 2
-
-Sie geben allfällig fehlende Daten bekannt, die für das Einwohnerregister
-benötigt werden, und belegen sie nötigenfalls.
+Sie geben allfällig fehlende Daten bekannt, die für das Einwohnerregister benötigt werden, und belegen sie nötigenfalls.
 3
 An-, Um- und Abmeldung sind gebührenfrei.
 § 6
 Unterlassung der Meldung
 1
 Unterlässt eine Person die fristgerechte An-, Um- oder Abmeldung, nimmt die
-Gemeindeverwaltung diese von Amtes wegen sowie durch Verfügung vor.
+Gemeindeverwaltung die entsprechende Änderung im Einwohnerregister von
+Amtes wegen durch Verfügung vor. *
 2
 Die Gemeindeverwaltung auferlegt der Person die Kosten des Verwaltungsaufwandes, sofern diese nicht nachweist, dass sie aus achtenswerten Gründen
 an der fristgerechten An-, Um- oder Abmeldung verhindert gewesen ist.
@@ -150,12 +157,22 @@ Kollektivhaushalten aufnehmen, teilen dies der Gemeindeverwaltung innert
 14 Tagen seit dem Mietantritt bzw. seit der Aufnahme mit. Ebenso teilen sie die
 Beendigung der Miete oder der Aufnahme innert 14 Tagen mit.
 2
-Personen gemäss Absatz 1 sowie Arbeitgebende, die meldepflichtige Personen beschäftigen, geben der Gemeindeverwaltung auf Anfrage hin unentgeltlich Auskunft über meldepflichtige Personen, wenn diese ihren Meldepflichten
-nicht nachkommen.
+Personen gemäss Abs. 1 sowie Arbeitgebende, die meldepflichtige Personen
+beschäftigen, geben der Gemeindeverwaltung auf Anfrage hin unentgeltlich
+Auskunft über meldepflichtige Personen, wenn diese ihren Meldepflichten nicht
+nachkommen.
 3
 Inner- und ausserkantonale Personen des privaten und öffentlichen Rechts,
 die für ihre Tätigkeit Verzeichnisse über Gebäude und Wohnungen führen, geben der Gemeindeverwaltung auf Anfrage hin unentgeltlich Auskunft zur Bestimmung und Nachführung des Wohnungsidentifikators einer meldepflichtigen
 Person.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0752
+
+4
+
+111
+
 § 8
 Adressnachtragsmeldungen
 1
@@ -167,26 +184,16 @@ diese unentgeltlich weiter.
 Register, Zweck
 1
 Der Kanton führt ein kantonales Personenregister.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0752
-
-4
-
-111
-
 2
-
 Im kantonalen Personenregister sind alle natürlichen Personen erfasst, die im
-Kanton Niederlassung, Aufenthalt oder Grundeigentum haben, sowie alle juristischen Personen, die im Kanton Grundeigentum haben.
+Kanton Niederlassung oder Aufenthalt haben oder über Grundeigentum verfügen. *
 3
-Es hat zum Zweck,
+Es hat zum Zweck:
 a.
 den Einwohnerinnen und Einwohnern sowie den Grundeigentümerinnen
-und Grundeigentümern Personen- und Adressangaben an staatliche Stellen zu vereinfachen,
+und Grundeigentümern Personen- und Adressangaben an staatliche Stellen zu vereinfachen;
 b.
-den eidgenössischen, kantonalen und kommunalen Stellen die zur Erfüllung ihrer gesetzlichen Aufgaben erforderlichen Personendaten aktualisiert bereit zu stellen,
+den eidgenössischen, kantonalen und kommunalen Stellen die zur Erfüllung ihrer gesetzlichen Aufgaben erforderlichen Personendaten aktualisiert bereit zu stellen;
 c.
 im Ereignisfall aktuelle Personendaten abfragen zu können.
 § 10
@@ -196,13 +203,13 @@ Das kantonale Personenregister enthält von den natürlichen Personen, die im
 Kanton Niederlassung oder Aufenthalt haben, die aktuellen Daten des
 Einwohnerregisters.
 2
-Es enthält von den natürlichen Personen, die im Kanton Grundeigentum und
-keine Niederlassung oder Aufenthalt haben, die aktuellen Daten zu folgenden
-Merkmalen:
+Es enthält von den natürlichen Personen, die im Kanton über Grundeigentum
+verfügen, aber weder Niederlassung noch Aufenthalt haben, die aktuellen Daten zu folgenden Merkmalen: *
 a.
-Versichertennummer gemäss Artikel 50c des Bundesgesetzes vom
-20. Dezember 19461) über die Alters- und Hinterlassenenversicherung
-(kurz: Versichertennummer),sofern vorhanden;
+Versichertennummer gemäss Art. 50c des Bundesgesetzes vom 20. Dezember 19461) über die Alters- und Hinterlassenenversicherung (kurz:
+Versichertennummer),sofern vorhanden;
+bis *
+a . den vom Grundbuch verwendeten Personenidentifikator;
 b.
 amtlicher Name und die anderen in den Zivilstandsregistern beurkundeten Namen einer Person;
 c.
@@ -211,20 +218,6 @@ d.
 Wohnadresse und Zustelladresse einschliesslich Postleitzahl, Ort und gegebenenfalls Land;
 e.
 Geburtsdatum;
-f.
-Geschlecht;
-g.
-Anrede und Titel.
-3
-Es enthält von den juristischen Personen mit Grundeigentum im Kanton die
-aktuellen Daten zu folgenden Merkmalen:
-a.
-Name;
-b.
-Sitzadresse und Zustelladresse einschliesslich Postleitzahl, Ort und gegebenenfalls Land;
-c.
-Handelsregisternummer, sofern vorhanden.
-
 1) SR 831.10
 
 * Änderungstabellen am Schluss des Erlasses
@@ -235,6 +228,12 @@ GS 36.0752
 
 111
 
+f.
+Geschlecht;
+g.
+Anrede und Titel.
+3
+…*
 § 11
 Datenmeldungen ans Personenregister
 1
@@ -243,7 +242,7 @@ Die Einwohnergemeinden melden die Daten des Einwohnerregisters und deren Änderu
 Der Regierungsrat regelt die Datenmeldungen der kantonalen Stellen an das
 kantonale Personenregister.
 3
-Die Datenmeldungen erfolgen innert eines Arbeitstages seit Kenntnis der Daten sowie in der vom Regierungsrat festgelegten elektronischen Form.
+Die Datenmeldungen erfolgen innert 1 Arbeitstag seit Kenntnis der Daten sowie gemäss den vom Regierungsrat festgelegten technischen Anforderungen. *
 § 12
 Datenmeldungen des Personenregisters
 1
@@ -265,26 +264,16 @@ Personenregister abfragen oder sich systematisch melden lassen, für deren
 Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes1) erfüllt sind. *
 2
 Als kantonale und kommunale Stellen gelten:
-a.
-die Direktionen und ihre Dienststellen,
+a. * die Direktionen und ihre Bereiche und Dienststellen,
 b.
 die Landeskanzlei,
 c.
 die Gerichte,
-d.
-die Basellandschaftliche Gebäudeversicherung,
-e.
-die Sozialversicherungsanstalt Basel-Landschaft,
-f.
-die Basellandschaftliche Pensionskasse,
-fbis. * die Leitung des Krebsregisters beider Basel,
-g.
-die Geschäftsstelle des Tarifverbundes Nordwestschweiz,
-h.
-die Verwaltungen der Einwohnergemeinden,
-bis *
-h . die Verwaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckverbände der Einwohnergemeinden,
-1) SGS 162, GS 37.1165
+d. * das Kantonsspital Baselland,
+e. * die Psychiatrie Baselland,
+f. * das Universitätskinderspital beider Basel,
+fbis. * …
+1) SGS 162
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -294,19 +283,32 @@ GS 36.0752
 
 111
 
-i.
+g. * die Leitung des Krebsregisters beider Basel,
+h. * die Basellandschaftliche Gebäudeversicherung,
+hbis. * …
+i. * die Sozialversicherungsanstalt Basel-Landschaft,
+ibis. * …
+j. * die Basellandschaftliche Pensionskasse,
+k. * die Abonnementsverwaltung der BLT Baselland Transport AG,
+l. * die Verwaltungen der Einwohnergemeinden,
+m. * die Verwaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckverbände der Einwohnergemeinden,
+*
+n.
 die Verwaltungen der Bürgergemeinden,
-ibis. * die Verwaltungen der Zweckverbände der Bürgergemeinden,
-j.
-die Verwaltungen der Kirchgemeinden der Landeskirchen.
+o. * die Verwaltungen der Zweckverbände der Bürgergemeinden,
+p. * die Verwaltungen der Kirchgemeinden der Landeskirchen.
 3
 Der Regierungsrat legt in der Verordnung die Abfrageberechtigungen im Einzelnen fest.
 § 15
-Systematische Verwendung der Identifikatoren
+
+Bekanntgabe und Verwendung des kantonalen Personenidentifikators *
 1
-Abfrageberechtigte Stellen dürfen zur Erfüllung ihrer gesetzlichen Aufgaben
-den kantonalen Personenidentifikator sowie die Versichertennummer systematisch verwenden, wenn zu dieser die Bedingungen des Bundesrechts erfüllt
-sind.
+Der Regierungsrat legt in der Verordnung für jede abfrageberechtigte Stelle,
+welche die Versichertennummer nicht verwenden darf und den vom Grundbuch verwendeten Personenidentifikator nicht kennt, fest, ob ihr der kantonale
+Personenidentifikator bekanntgegeben wird. *
+2
+Abfrageberechtigte Stellen, denen der Personenidentifikator bekanntgegeben
+wird, dürfen diesen nur für die Abfrage im kantonalen Personenregister verwenden. *
 § 16
 Datenschutz
 1
@@ -322,20 +324,6 @@ Die Einwohnergemeinden sowie der Kanton tragen die Kosten für die Erhebung und 
 Der Kanton trägt die Kosten für den Betrieb des kantonalen Personenregisters und der Datenübermittlung an dieses.
 3
 Die Abfrage von Daten des kantonalen Personenregisters ist unentgeltlich.
-
-4 Schlussbestimmungen
-§ 18
-Strafbestimmung
-1
-Wer die fristgerechte An-, Um- oder Abmeldung unterlässt, wer die Mitteilung
-gemäss § 7 Absatz 1 unterlässt, wer die Auskunft gemäss § 7 Absätze 2 oder
-3 trotz schriftlicher Mahnung verweigert oder wer bei den Meldungen, Mitteilun gen oder Auskünften vorsätzlich falsche Angaben macht, wird mit Busse bis
-5'000 Fr. bestraft. Versuch und Gehilfenschaft sind strafbar.
-2
-Zuständigkeit und Verfahren richten sich nach dem Gemeindegesetz 1).
-
-1) SGS 180, GS 24.293
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0752
@@ -343,40 +331,47 @@ GS 36.0752
 111
 
 7
+4 Schlussbestimmungen
 
+§ 18
+Strafbestimmung
+1
+Wer die fristgerechte An-, Um- oder Abmeldung unterlässt, wer die Mitteilung
+gemäss § 7 Abs. 1 unterlässt, wer die Auskunft gemäss § 7 Abs. 2 oder 3 trotz
+schriftlicher Mahnung verweigert oder wer bei den Meldungen, Mitteilungen
+oder Auskünften vorsätzlich falsche Angaben macht, wird mit Busse bis
+CHF 5'000.– bestraft. Versuch und Gehilfenschaft sind strafbar.
+2
+Zuständigkeit und Verfahren richten sich nach dem Gemeindegesetz 1).
 § 19
 Änderung des Gesetzes über die politischen Rechte
 1
-Das Gesetz vom 7. September 1981 1) über die politischen Rechte wird wie
-folgt geändert: ...2)
+Das Gesetz vom 7. September 19812) über die politischen Rechte wird wie
+folgt geändert: ...3)
 § 20
 Änderung des Datenschutzgesetzes
 1
-Das Gesetz vom 7. März 1991 3) über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...4)
+Das Gesetz vom 7. März 19914) über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...5)
 § 21
 Änderung des Begräbnisgesetzes
 1
-Das Gesetz vom 19. Oktober 1931 5) über das Begräbniswesen wird wie folgt
-geändert: ...6)
+Das Gesetz vom 19. Oktober 1931 6) über das Begräbniswesen wird wie folgt
+geändert: ...7)
 § 22
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 20. März 1972 7) über Niederlassung und Aufenthalt wird aufgehoben.
+Das Gesetz vom 20. März 19728) über Niederlassung und Aufenthalt wird aufgehoben.
 § 23
 Übergangsregelungen
 1
 Die Einwohnergemeinden erstellen die Einwohnerregister spätestens bis zum
 15. Januar 2010.
 2
-Die erstmaligen Datenmeldungen an das kantonale Personenregister erfolgen
-spätestens bis zum 15. April 2010.
+Die erstmaligen Datenmeldungen an das kantonale Personenregister erfolgen spätestens bis zum 15. April 2010.
 § 24
 Inkrafttreten, Kenntnisgabe
 1
 Dieses Gesetz tritt am 1. Januar 2009 in Kraft.
-2
-Es ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
-
 1)
 2)
 3)
@@ -384,8 +379,10 @@ Es ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
 5)
 6)
 7)
+8)
 
-GS 27.820, SGS 120
+SGS 180
+SGS 120
 GS 36.757
 GS 30.625, SGS 162
 GS 36.757
@@ -397,9 +394,21 @@ GS 24.744, SGS 111
 
 GS 36.0752
 
+8
+
 111
 
-8
+2
+
+Es ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0752
+
+111
+
+9
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -492,13 +501,350 @@ eingefügt
 
 GS 2014.042
 
+03.12.2015
+
+01.07.2016
+
+§ 2 Abs. 3, lit. a.
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 2 Abs. 3, lit. b.
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 2 Abs. 3, lit. c.
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 2 Abs. 3, lit. d.
+
+eingefügt
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 2 Abs. 3bis
+
+eingefügt
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 10 Abs. 2, lit. abis.
+
+eingefügt
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 10 Abs. 3
+
+aufgehoben
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 11 Abs. 3
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. a.
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. d.
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. e.
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. f.
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. fbis.
+
+aufgehoben
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. g.
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. h.
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. hbis.
+
+aufgehoben
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. i.
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. ibis.
+
+aufgehoben
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. j.
+
+geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. k.
+
+eingefügt
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. l.
+
+eingefügt
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. m.
+
+eingefügt
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. n.
+
+eingefügt
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. o.
+
+eingefügt
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 14 Abs. 2, lit. p.
+
+eingefügt
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 15
+
+Titel geändert
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2016.005
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0752
 
 111
 
-9
+10
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+03.12.2015
+
+01.07.2016
+
+§ 15 Abs. 2
+
+eingefügt
+
+GS 2016.005
+
+03.12.2015
+
+01.07.2016
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2016.005
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0752
+
+111
+
+11
 
 Änderungstabelle - Nach Artikel
 Element
@@ -531,6 +877,26 @@ aufgehoben
 
 wg. GS 37.1165
 
+§ 2 Abs. 3, lit. a.
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+§ 2 Abs. 3, lit. b.
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
 § 2 Abs. 3, lit. c.
 
 20.02.2014
@@ -540,6 +906,36 @@ wg. GS 37.1165
 eingefügt
 
 GS 2014.042
+
+§ 2 Abs. 3, lit. c.
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+§ 2 Abs. 3, lit. d.
+
+03.12.2015
+
+01.07.2016
+
+eingefügt
+
+GS 2016.005
+
+§ 2 Abs. 3bis
+
+03.12.2015
+
+01.07.2016
+
+eingefügt
+
+GS 2016.005
 
 § 3 Abs. 5
 
@@ -551,6 +947,66 @@ eingefügt
 
 wg. GS 37.1165
 
+§ 6 Abs. 1
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+§ 9 Abs. 2
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+§ 10 Abs. 2
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+§ 10 Abs. 2, lit. abis.
+
+03.12.2015
+
+01.07.2016
+
+eingefügt
+
+GS 2016.005
+
+§ 10 Abs. 3
+
+03.12.2015
+
+01.07.2016
+
+aufgehoben
+
+GS 2016.005
+
+§ 11 Abs. 3
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
 § 14 Abs. 1
 
 10.02.2011
@@ -560,6 +1016,46 @@ wg. GS 37.1165
 geändert
 
 wg. GS 37.1165
+
+§ 14 Abs. 2, lit. a.
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. d.
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. e.
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. f.
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
 
 § 14 Abs. 2, lit. fbis.
 
@@ -571,7 +1067,67 @@ eingefügt
 
 GS 2014.042
 
+§ 14 Abs. 2, lit. fbis.
+
+03.12.2015
+
+01.07.2016
+
+aufgehoben
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. g.
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. h.
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
 § 14 Abs. 2, lit. hbis.
+
+08.03.2012
+
+01.01.2013
+
+eingefügt
+
+wg. GS 37.893
+
+§ 14 Abs. 2, lit. hbis.
+
+03.12.2015
+
+01.07.2016
+
+aufgehoben
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. i.
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. ibis.
 
 08.03.2012
 
@@ -583,13 +1139,140 @@ wg. GS 37.893
 
 § 14 Abs. 2, lit. ibis.
 
-08.03.2012
+03.12.2015
 
-01.01.2013
+01.07.2016
+
+aufgehoben
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. j.
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. k.
+
+03.12.2015
+
+01.07.2016
 
 eingefügt
 
-wg. GS 37.893
+GS 2016.005
+
+§ 14 Abs. 2, lit. l.
+
+03.12.2015
+
+01.07.2016
+
+eingefügt
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. m.
+
+03.12.2015
+
+01.07.2016
+
+eingefügt
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. n.
+
+03.12.2015
+
+01.07.2016
+
+eingefügt
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. o.
+
+03.12.2015
+
+01.07.2016
+
+eingefügt
+
+GS 2016.005
+
+§ 14 Abs. 2, lit. p.
+
+03.12.2015
+
+01.07.2016
+
+eingefügt
+
+GS 2016.005
+
+§ 15
+
+03.12.2015
+
+01.07.2016
+
+Titel geändert
+
+GS 2016.005
+
+§ 15 Abs. 1
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2016.005
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0752
+
+111
+
+12
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 15 Abs. 2
+
+03.12.2015
+
+01.07.2016
+
+eingefügt
+
+GS 2016.005
+
+Anhang 1
+
+03.12.2015
+
+01.07.2016
+
+Name und Inhalt geändert
+
+GS 2016.005
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -625,11 +1308,21 @@ In Kraft seit
 
 Bemerkungen
 
+03.12.2015
+
+2016.005
+
+01.07.2016
+
+LRV 2015-239
+
 20.02.2014
 
 2014.042
 
 01.06.2014
+
+LRV 2013-138
 
 08.03.2012
 
