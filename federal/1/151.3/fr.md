@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Loi fédérale du 13 décembre 2002 sur l'élimination des inégalités frappant les personnes handicapées (Loi sur l'égalité pour les handicapés, LHand)"
 short: "LHand"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20130701-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ handicapées
 151.3
 
 (Loi sur l’égalité pour les handicapés, LHand)
-du 13 décembre 2002 (Etat le 1er juillet 2013)
+du 13 décembre 2002 (Etat le 1er juillet 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 8, al. 4, 87, 92, al. 1, et 112, al. 6, de la Constitution (Cst.)1,
@@ -59,6 +59,7 @@ les personnes non handicapées fait défaut.
 
 à un équipement ou véhicule des transports publics lorsque cet accès est impossible
 ou difficile aux personnes handicapées pour des raisons d’architecture ou de conception du véhicule.
+
 RO 2003 4487
 1
 RS 101
@@ -142,16 +143,16 @@ RS 744.10
 RS 744.21
 RS 747.201
 RS 748.0
-Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2012 sur la deuxième partie de la
-réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
-2013 1603; FF 2011 857).
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 
 Egalité pour les handicapés. LF
 
 151.3
 
 l’art. 5 de la loi fédérale du 20 décembre 1957 sur les chemins de fer10 ou
-d’une concession de transport de voyageurs au sens de l’art. 6 de la loi fédérale du 20 mars 2009 sur le transport de voyageurs11 (entreprises concessionnaires) ou par des collectivités publiques;
+d’une concession de transport de voyageurs au sens de l’art. 6 de la loi du
+20 mars 2009 sur le transport de voyageurs11, par d’autres entreprises concessionnaires ou par des collectivités publiques;
 f.
 
 à la formation et à la formation continue;
@@ -189,8 +190,8 @@ Droits subjectifs et procédure
 
 Art. 7
 
-Droits subjectifs en matière de constructions,
-d’équipements ou de véhicules
+Droits subjectifs en matière de constructions, d’équipements ou
+de véhicules
 
 1 Toute personne qui subit une inégalité au sens de l’art. 2, al. 3, peut en cas de
 construction ou de rénovation d’une construction ou d’une installation au sens de
@@ -432,8 +433,8 @@ Egalité pour les handicapés. LF
 2000 sur le personnel de la Confédération27.
 Art. 14
 
-Mesures en faveur des personnes handicapées de la parole,
-de l’ouïe ou de la vue
+Mesures en faveur des personnes handicapées de la parole, de l’ouïe
+ou de la vue
 
 1 Dans les rapports avec la population, les autorités prennent en considération les
 
