@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "7"
 title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/61225/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/61228/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11573"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 7
 Einführungsgesetz
 zum Bundesgesetz über die Ausländerinnen und
 Ausländer
-vom 14. September 2009 (Stand 1. Juni 2013)
+vom 14. September 2009 (Stand 1. Juli 2016)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 28. April 2009 1,
@@ -29,7 +29,23 @@ vom 16. Dezember 20052 und die dazugehörigen Ausführungserlasse des Bundes, so
 
 2
 
+1
+2
+
+*
+
 Es bezeichnet die zuständigen Behörden und regelt die Verfahren.
+
+KR 2009 1219
+SR 142.20. Der Titel des Gesetzes lautet seit dem 1. Januar 2019 «Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (AIG)». Auf dieses Gesetz wird im Folgenden nicht
+mehr hingewiesen.
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+K 2009 2545 | G 2009 349
+
+2
+
+Nr. 7
 
 2 Zuständigkeiten
 § 2
@@ -41,27 +57,11 @@ der Erwerbstätigkeit von Ausländerinnen und Ausländern, soweit nicht ausdrüc
 eine andere Behörde als zuständig bezeichnet ist.
 1
 
-1
-2
-
-*
-
-KR 2009 1219
-SR 142.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
-
-K 2009 2545 | G 2009 349
-
-2
-
-Nr. 7
-
 § 3
 
 Luzerner Polizei3
-Die Luzerner Polizei ist die zuständige kantonale Ausländerbehörde gemäss den Artikeln 16 und 111 Absatz 5c AuG.
 1
-
+Die Luzerner Polizei ist die zuständige kantonale Ausländerbehörde gemäss den Artikeln 16 und 111 Absatz 5c AuG.
 2
 
 Sie führt im Auftrag des Amtes für Migration oder der richterlichen Behörde Abklärungen sowie die Durchsuchung von Wohnungen und anderen Räumen im Sinn des AuG
@@ -90,7 +90,24 @@ Kantonale Ansprechstelle für Integrationsfragen gemäss Artikel 57 Absatz 3 AuG
 die Stelle gemäss § 5 des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts vom 14. September 20095.
 1
 
+3
+
+4
+
+5
+
+Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
+in den §§ 3, 9, 12 und 21 der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde in den §§ 4 und 25 die Bezeichnung «Verwaltungsgericht» durch
+«Kantonsgericht» ersetzt.
+K 2009 2556. Gegen dieses Gesetz wurde das Referendum ergriffen. Es wurde in der Volksabstimmung vom 13. Juni 2010 abgelehnt und trat damit nicht in Kraft. Die kantonale Ansprechstelle wurde
+in der Folge in § 2a der Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerin-
+
+Nr. 7
 2
+
+3
 
 Die Gemeinden bezeichnen eine kommunale Ansprechstelle für Integrationsfragen.
 
@@ -102,32 +119,10 @@ und der inländischen Bevölkerung gemäss Artikel 56 AuG und im Rahmen des Gese
 über die Förderung des gesellschaftlichen Zusammenhalts. 6
 1
 
-3
-
-4
-
-5
-
-6
-
-Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
-in den §§ 3, 9, 12 und 21 der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde in den §§ 4 und 25 die Bezeichnung «Verwaltungsgericht» durch
-«Kantonsgericht» ersetzt.
-K 2009 2556. Gegen dieses Gesetz wurde das Referendum ergriffen. Es wurde in der Volksabstimmung vom 13. Juni 2010 abgelehnt und trat damit nicht in Kraft. Die kantonale Ansprechstelle wurde
-in der Folge in § 2a der Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz vom 27. November 2009 (SRL Nr. 8) bestimmt.
-Dieses Gesetz trat nicht in Kraft; vgl. K 2009 2556.
-
-Nr. 7
-
-3
-
 § 7
 
 Integrationsförderung
-Kanton und Gemeinden fördern die Integration der Ausländerinnen und Ausländer
-gemäss Artikel 53 AuG und im Rahmen des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts. 7
+Kanton und Gemeinden fördern die Integration der Ausländerinnen und Ausländer gemäss Artikel 53 AuG und im Rahmen des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts.7
 1
 
 § 8
@@ -155,7 +150,20 @@ a.
 über den Haftgrund zu orientieren,
 b.
 zum Haftgrund anzuhören,
+
+6
+7
+
+nen und Ausländer und zum Asylgesetz vom 27. November 2009 (SRL Nr. 8) bestimmt.
+Dieses Gesetz trat nicht in Kraft; vgl. K 2009 2556.
+Dieses Gesetz trat nicht in Kraft; vgl. K 2009 2556.
+
+4
+
+Nr. 7
+
 c.
+
 über die ihr zustehenden Rechte aufzuklären, insbesondere über die Bedingungen
 der unentgeltlichen Verbeiständung und über die Befugnis, einen Rechtsbeistand
 beizuziehen,
@@ -171,15 +179,6 @@ g.
 3
 Das Amt für Migration führt über die Orientierung und Befragung ein Protokoll und erlässt die Haftverfügung. Das Protokoll wird der inhaftierten Person, sofern erforderlich,
 durch den Übersetzer oder die Übersetzerin übersetzt.
-
-7
-
-Dieses Gesetz trat nicht in Kraft; vgl. K 2009 2556.
-
-4
-
-Nr. 7
-
 4
 
 Das Amt für Migration benachrichtigt die vom Inhaftierten bezeichnete Person oder
@@ -227,6 +226,10 @@ Entscheidungsgrundlagen
 Die richterliche Behörde entscheidet aufgrund der Akten und der Vorbringen.
 Sie kann ergänzende Beweismassnahmen anordnen.
 
+Nr. 7
+
+5
+
 § 14
 
 Entscheidung und Eröffnung
@@ -244,10 +247,6 @@ Der Entscheid wird in der Regel mündlich eröffnet und nachträglich schriftlic
 
 Im Entscheid wird auf das Recht, ein Haftentlassungsgesuch zu stellen, aufmerksam
 gemacht.
-
-Nr. 7
-
-5
 
 § 15
 
@@ -278,14 +277,28 @@ Die inhaftierte Person kann mit ihrem Rechtsbeistand unbeschränkt mündlich und
 schriftlich verkehren, im Rahmen der Hausordnung Besuche empfangen und mit Angehörigen und Bezugspersonen korrespondieren. Sie kann sich täglich eine Stunde im
 Freien aufhalten und ist nicht zur Arbeit verpflichtet. Den Bedürfnissen von Eltern mit
 Kindern ist besonders Rechnung zu tragen.
+3bis
+
+Das Disziplinarrecht richtet sich nach den Bestimmungen der §§ 40 und 41 des Gesetzes über den Justizvollzug vom 14. September 20158, soweit diese mit dem Haftzweck vereinbar sind. *
 4
 
 Der Regierungsrat kann den Haftvollzug durch Verordnung näher regeln. Das Justizund Sicherheitsdepartement erlässt eine Hausordnung.
+
+8
+
+SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+6
+
+Nr. 7
+
 5
 
 Anordnungen, Handlungen und Unterlassungen im Rahmen des Haftvollzugs können
-nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 8
-beim Justiz- und Sicherheitsdepartement angefochten werden.
+nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 9
+beim Justiz- und Sicherheitsdepartement angefochten werden. Der Rechtsschutz gegen
+Disziplinarverfügungen richtet sich nach den Bestimmungen der §§ 42, 44 und 45 des
+Gesetzes über den Justizvollzug. *
 
 § 17
 
@@ -296,8 +309,7 @@ nicht entlässt, überweist es das Gesuch mit seiner Stellungnahme unverzüglich
 
 2
 
-Das Amt für Migration kann an der mündlichen Verhandlung vor der richterlichen
-Behörde teilnehmen und Anträge stellen.
+Das Amt für Migration kann an der mündlichen Verhandlung vor der richterlichen Behörde teilnehmen und Anträge stellen.
 3
 
 Im Übrigen finden die §§ 11–14 sinngemäss Anwendung.
@@ -305,14 +317,6 @@ Im Übrigen finden die §§ 11–14 sinngemäss Anwendung.
 4
 
 Wird das Haftentlassungsgesuch abgewiesen, ist die inhaftierte Person auf die Möglichkeit eines weiteren Haftentlassungsgesuches aufmerksam zu machen.
-
-8
-
-SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-6
-
-Nr. 7
 
 4.2 Ein- und Ausgrenzung
 § 18
@@ -345,6 +349,14 @@ ihnen zugewiesenes Gebiet nicht verlassen oder ein bestimmtes Gebiet nicht betre
 dürfen.
 1
 
+9
+
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 7
+
+7
+
 4.3 Durchsuchung
 § 20
 
@@ -367,21 +379,14 @@ Die Luzerner Polizei nimmt die Durchsuchung vor.
 3
 
 Die Vorschriften der Artikel 241–245 der Schweizerischen Strafprozessordnung vom
-5. Oktober 20079 sind sinngemäss anwendbar. *
-
-9
-
-SR 312.0
-
-Nr. 7
-
-7
+5. Oktober 200710 sind sinngemäss anwendbar. *
 
 4.4 Ergänzende Verfahrens- und Strafbestimmungen
 § 22
 
 Meldungen
-Das Amt für Migration meldet den zuständigen Bundesbehörden unverzüglich jede angeordnete Vorbereitungs-, Ausschaffungs- oder Durchsetzungshaft, die Haftüberprüfungen, -verlängerungen und -entlassungen sowie die Ein- und Ausgrenzungen.
+Das Amt für Migration meldet den zuständigen Bundesbehörden unverzüglich jede
+angeordnete Vorbereitungs-, Ausschaffungs- oder Durchsetzungshaft, die Haftüberprüfungen, -verlängerungen und -entlassungen sowie die Ein- und Ausgrenzungen.
 1
 
 § 23
@@ -397,6 +402,14 @@ Verfahren
 Soweit das Bundesrecht und dieses Gesetz nichts Abweichendes regeln, richtet sich das
 Verfahren nach dem Gesetz über die Verwaltungsrechtspflege.
 1
+
+10
+
+SR 312.0
+
+8
+
+Nr. 7
 
 § 25 *
 
@@ -427,26 +440,24 @@ Vollzug
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
 1
 
-8
 2
 
-Nr. 7
 Er setzt im Rahmen der bundesrechtlichen Vorschriften die Gebühren fest.
 
 6 Schlussbestimmungen
 § 28
 
-Änderung von Erlassen10
+Änderung von Erlassen11
 
 § 29
 
 Inkrafttreten
-Das Gesetz tritt am 1. Januar 2010 in Kraft. Es unterliegt dem fakultativen Referendum.11
+Das Gesetz tritt am 1. Januar 2010 in Kraft. Es unterliegt dem fakultativen Referendum.12
 1
 
-10
-
 11
+
+12
 
 Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
 betreffend Fremdänderungen aus dem Erlass entfernt.
@@ -460,23 +471,31 @@ Nr. 7
 Element
 Erlass
 §4
+§ 16 Abs. 3bis
+§ 16 Abs. 5
 § 21 Abs. 3
 § 25
 
 Beschlussdatum
 14.09.2009
 10.05.2010
+14.09.2015
+14.09.2015
 10.05.2010
 10.05.2010
 
 Inkrafttreten
 01.01.2010
 01.01.2011
+01.07.2016
+01.07.2016
 01.01.2011
 01.01.2011
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -484,6 +503,8 @@ geändert
 Fundstelle G
 K 2009 2545 | G 2009 349
 G 2010 129
+G 2016 21
+G 2016 21
 G 2010 129
 G 2010 129
 
@@ -497,23 +518,31 @@ Beschlussdatum
 10.05.2010
 10.05.2010
 10.05.2010
+14.09.2015
+14.09.2015
 
 Inkrafttreten
 01.01.2010
 01.01.2011
 01.01.2011
 01.01.2011
+01.07.2016
+01.07.2016
 
 Element
 Erlass
 §4
 § 21 Abs. 3
 § 25
+§ 16 Abs. 3bis
+§ 16 Abs. 5
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+eingefügt
 geändert
 
 Fundstelle G
@@ -521,3 +550,5 @@ K 2009 2545 | G 2009 349
 G 2010 129
 G 2010 129
 G 2010 129
+G 2016 21
+G 2016 21
