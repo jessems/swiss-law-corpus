@@ -5,731 +5,340 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/268"
 title: "Verordnung vom 15. Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV)"
 short: "GGBV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20160701/de/xml/fedlex-data-admin-ch-eli-cc-2001-268-20160701-de-xml-9.xml"
+format: "akn"
 ---
 
 741.622
-Verordnung
-über Gefahrgutbeauftragte für die Beförderung
-gefährlicher Güter auf Strasse, Schiene und Gewässern
+
+Verordnung <br>über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern
+
 (Gefahrgutbeauftragtenverordnung, GGBV)
-vom 15. Juni 2001 (Stand am 1. Januar 2013)
+
+vom 15. Juni 2001 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 30 Absatz 4, 103 Absatz 1 und 106 Absatz 1 des
-Strassenverkehrsgesetzes vom 19. Dezember 19581
-sowie die Artikel 3 Absatz 3 und 52 des Transportgesetzes vom 4. Oktober 19852,
+
+gestützt auf die Artikel 30 Absatz 5, 103 Absatz 1 und 106 Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^1] <br>sowie die Artikel 5 Absatz 1 und 24 Absatz 1 des Gütertransportgesetzes vom 25. September 2015[^2],[^3]
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Diese Verordnung regelt die Ernennung, die Aufgaben, die Ausbildung und die Prüfung von Personen, welche für die Verminderung von Gefahren tätig sind, die sich
-aus dem Verpacken, Einfüllen, Versenden, Laden, Befördern oder Entladen gefährlicher Güter für Personen, Sachen und die Umwelt ergeben können (Gefahrgutbeauftragte).
-Art. 2
+Diese Verordnung regelt die Ernennung, die Aufgaben, die Ausbildung und die Prüfung von Personen, welche für die Verminderung von Gefahren tätig sind, die sich aus dem Verpacken, Einfüllen, Versenden, Laden, Befördern oder Entladen gefährlicher Güter für Personen, Sachen und die Umwelt ergeben können (Gefahrgutbeauftragte).
 
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
-1 Diese Verordnung gilt für Unternehmungen, die gefährliche Güter auf der Strasse,
+<sup>1</sup> Diese Verordnung gilt für Unternehmungen, die gefährliche Güter auf der Strasse, auf der Schiene oder auf Gewässern befördern oder sie in diesem Zusammenhang verpacken, einfüllen, versenden, laden oder entladen.[^4]
 
-auf der Schiene oder auf Gewässern befördern oder sie in diesem Zusammenhang
-verpacken, einfüllen, versenden, laden oder entladen.3
-1bis Die Vollzugsbehörde kann Seilbahnen auf Grund ihres Gefahrenpotentials im
-Einzelfall der Verordnung unterstellen.4
-2 Die Bestimmungen dieser Verordnung sind nicht anwendbar auf die Rheinschiff-
+<sup>1bis</sup> Die Vollzugsbehörde kann Seilbahnen auf Grund ihres Gefahrenpotentials im Einzelfall der Verordnung unterstellen.[^5]
 
-fahrt.
+<sup>2</sup> Die Bestimmungen dieser Verordnung sind nicht anwendbar auf die Rheinschifffahrt.
 
-AS 2001 1712
-1
-SR 741.01
-2
-SR 742.40
-3
-Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5089).
-4
-Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2513).
-
-1
-
-741.622
-Art. 3
-
-Strassenverkehr
-
-Definitionen
+###### Art. 3 Definitionen
 
 In dieser Verordnung bedeuten:
-a.
 
-Unternehmung: jede natürliche oder juristische Person, jeder Zusammenschluss von Personen ohne Rechtspersönlichkeit sowie jede staatliche Einrichtung mit oder ohne eigene Rechtspersönlichkeit;
+- a. Unternehmung: jede natürliche oder juristische Person, jeder Zusammenschluss von Personen ohne Rechtspersönlichkeit sowie jede staatliche Einrichtung mit oder ohne eigene Rechtspersönlichkeit;
+- b.[^6] Gefährliche Güter: Stoffe oder Gegenstände, die in der Verordnung vom 29. November 2002[^7] über die Beförderung gefährlicher Güter auf der Strasse (SDR) und in der Verordnung vom 31. Oktober 2012[^8] über die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen[^9] als solche bezeichnet sind.
 
-b.5 Gefährliche Güter: Stoffe oder Gegenstände, die in der Verordnung vom
-29. November 20026 über die Beförderung gefährlicher Güter auf der Strasse (SDR) und in der Verordnung des UVEK vom 3. Dezember 19967 über
-die Beförderung gefährlicher Güter mit der Eisenbahn als solche bezeichnet
-sind.
+# 2. Abschnitt: Pflichten der Unternehmungen
 
-2. Abschnitt: Pflichten der Unternehmungen
-Art. 4
+###### Art. 4 Ernennung der Gefahrgutbeauftragten
 
-Ernennung der Gefahrgutbeauftragten
+<sup>1</sup> Die Unternehmungen müssen für jede Tätigkeit im Zusammenhang mit der Handhabung gefährlicher Güter einen, eine oder mehrere Gefahrgutbeauftragte ernennen.
 
-1 Die Unternehmungen müssen für jede Tätigkeit im Zusammenhang mit der Hand-
+<sup>2</sup> Gefahrgutbeauftragte können Angehörige, Inhaber oder Inhaberinnen der Unternehmung oder aussenstehende Personen sein.
 
-habung gefährlicher Güter einen, eine oder mehrere Gefahrgutbeauftragte ernennen.
-2 Gefahrgutbeauftragte können Angehörige, Inhaber oder Inhaberinnen der Unter-
+<sup>3</sup> Die Ernennung der Gefahrgutbeauftragten ist schriftlich festzuhalten.
 
-nehmung oder aussenstehende Personen sein.
-3 Die Ernennung der Gefahrgutbeauftragten ist schriftlich festzuhalten.
+###### Art. 5 Befreiung
 
-Art. 5
+<sup>1</sup> Die Ausnahmen von der Pflicht, Gefahrgutbeauftragte zu ernennen, sind im Anhang geregelt. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation kann den Anhang unter Berücksichtigung der Entwicklung des nationalen und internationalen Rechts anpassen.[^10]
 
-Befreiung
+<sup>2</sup> Truppenkörper und nachgeordnete Organisationseinheiten der Armee in besonderen oder ausserordentlichen Lagen brauchen keine Gefahrgutbeauftragten zu ernennen.
 
-1 Die
+<sup>3</sup> Weitere Ausnahmen von der Pflicht, Gefahrgutbeauftragte zu ernennen, können von den Vollzugsbehörden bewilligt werden, sofern ein besonderer Fall vorliegt und die Sicherheit gewahrt bleibt. Im Bereich der Strasse dürfen Ausnahmebewilligungen nur mit Zustimmung des Bundesamtes für Strassen erteilt werden.[^11]
 
-Ausnahmen von der Pflicht, Gefahrgutbeauftragte zu ernennen, sind im
-Anhang geregelt. Das Eidgenössische Departement für Umwelt, Verkehr, Energie
-und Kommunikation kann den Anhang unter Berücksichtigung der Entwicklung des
-nationalen und internationalen Rechts anpassen.8
+###### Art. 6 Einsatz der Gefahrgutbeauftragten
 
-2 Truppenkörper und nachgeordnete Organisationseinheiten der Armee in besonde-
+<sup>1</sup> Die Gefahrgutbeauftragten dürfen nur in den Bereichen eingesetzt werden, für welche sie einen Schulungsnachweis besitzen.
 
-ren oder ausserordentlichen Lagen brauchen keine Gefahrgutbeauftragten zu ernennen.
-3 Weitere Ausnahmen von der Pflicht, Gefahrgutbeauftragte zu ernennen, können
+<sup>2</sup> Ernennt die Unternehmung mehrere Gefahrgutbeauftragte, so muss sie deren Aufgabenbereiche aufeinander abstimmen und deren Aufgaben und Kompetenzen im Einzelnen schriftlich festhalten.
 
-von den Vollzugsbehörden bewilligt werden, sofern ein besonderer Fall vorliegt und
-die Sicherheit gewahrt bleibt. Im Bereich der Strasse dürfen Ausnahmebewilligungen nur mit Zustimmung des Bundesamtes für Strassen erteilt werden.9
+###### Art. 7 Meldung an die Behörden
 
-5
-6
-7
-8
-9
+Die Unternehmungen müssen der Vollzugsbehörde unaufgefordert innert 30 Tagen nach der Ernennung die Namen der Gefahrgutbeauftragten und die in deren Schulungsnachweis aufgeführten Bereiche bekannt geben.
 
-2
+###### Art. 8 Stellung der Gefahrgutbeauftragten im Betrieb
 
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2513).
-SR 741.621
-SR 742.401.6
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2513).
-Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2513).
+<sup>1</sup> Die Unternehmungen müssen die Voraussetzungen dafür schaffen, dass die Gefahrgutbeauftragten ihre Aufgaben erfüllen können.
 
-Gefahrgutbeauftragtenverordnung
+<sup>2</sup> Sie müssen den Gefahrgutbeauftragten die nötige Unabhängigkeit einräumen und sicherstellen, dass ihnen aus der Erfüllung ihrer Aufgaben keine Nachteile erwachsen.
 
-Art. 6
+<sup>3</sup> Sie müssen gewährleisten, dass die Gefahrgutbeauftragten direkten Kontakt zu dem mit dem Verpacken, Einfüllen, Versenden, Laden, Befördern oder Entladen gefährlicher Güter beschäftigten Personal sowie direkten Zugang zu dessen Arbeitsplätzen haben.
 
-741.622
+###### Art. 9 Bekanntmachung im Betrieb
 
-Einsatz der Gefahrgutbeauftragten
+Die Unternehmungen müssen dafür sorgen, dass die Gefahrgutbeauftragten und deren Aufgaben und Funktion bei den Betriebsangehörigen bekannt sind.
 
-1 Die Gefahrgutbeauftragten dürfen nur in den Bereichen eingesetzt werden, für wel-
+###### Art. 10 Kontrollen
 
-che sie einen Schulungsnachweis besitzen.
-2 Ernennt
+<sup>1</sup> Die Unternehmungen haben der Vollzugsbehörde alle notwendigen Auskünfte zum Vollzug dieser Verordnung sowie für die Kontrollen zu erteilen; sie haben ihr für die notwendigen Untersuchungen ungehinderten Zutritt zum Betrieb zu ermöglichen.
 
-die Unternehmung mehrere Gefahrgutbeauftragte, so muss sie deren
-Aufgabenbereiche aufeinander abstimmen und deren Aufgaben und Kompetenzen
-im Einzelnen schriftlich festhalten.
-Art. 7
+<sup>2</sup> Sie haben die Berichte der Gefahrgutbeauftragten mindestens fünf Jahre aufzubewahren und der Vollzugsbehörde auf Verlangen vorzuweisen.
 
-Meldung an die Behörden
+# 3. Abschnitt: Aufgaben der Gefahrgutbeauftragten
 
-Die Unternehmungen müssen der Vollzugsbehörde unaufgefordert innert 30 Tagen
-nach der Ernennung die Namen der Gefahrgutbeauftragten und die in deren Schulungsnachweis aufgeführten Bereiche bekannt geben.
-Art. 8
+###### Art. 11 Allgemeine Aufgaben
 
-Stellung der Gefahrgutbeauftragten im Betrieb
+<sup>1</sup>
 
-1 Die
+Die Gefahrgutbeauftragten haben:
 
-Unternehmungen müssen die Voraussetzungen dafür schaffen, dass die
-Gefahrgutbeauftragten ihre Aufgaben erfüllen können.
+- a. die Einhaltung der Vorschriften über die Beförderung gefährlicher Güter zu überwachen;
+- b. die Unternehmung bei deren Tätigkeiten im Zusammenhang mit der Beförderung gefährlicher Güter zu beraten;
+- c. jährliche Berichte zu Handen der Unternehmungsleitung über die Tätigkeiten der Unternehmung bezüglich der Beförderung gefährlicher Güter zu erstellen.
 
-2 Sie müssen den Gefahrgutbeauftragten die nötige Unabhängigkeit einräumen und
+<sup>2</sup>
 
-sicherstellen, dass ihnen aus der Erfüllung ihrer Aufgaben keine Nachteile erwachsen.
-3 Sie müssen gewährleisten, dass die Gefahrgutbeauftragten direkten Kontakt zu
+Sie haben insbesondere zu überprüfen:
 
-dem mit dem Verpacken, Einfüllen, Versenden, Laden, Befördern oder Entladen
-gefährlicher Güter beschäftigten Personal sowie direkten Zugang zu dessen Arbeitsplätzen haben.
-Art. 9
+- a. die Verfahren, mit denen die Einhaltung der Vorschriften zur Identifizierung der beförderten gefährlichen Güter sichergestellt werden soll;
+- b. das Vorgehen der Unternehmung, mit welchem diese beim Kauf von Beförderungsmitteln den besonderen Erfordernissen bezüglich der beförderten gefährlichen Güter Rechnung tragen soll;
+- c. die Verfahren, mit denen das für die Gefahrgutbeförderung oder für das Verladen oder das Entladen verwendete Material überprüft wird;
+- d.[^12] ob die betreffenden Arbeitnehmer der Unternehmung ausreichend ausgebildet und in Bezug auf Änderungen der Gefahrgutbestimmungen weitergebildet sind und ob dies in den Personalunterlagen vermerkt ist;
+- e. ob geeignete Sofortmassnahmen bei allfälligen Unfällen oder Zwischenfällen, welche die Sicherheit beim Verpacken, Einfüllen, Versenden, Laden, Befördern oder Entladen gefährlicher Güter beeinträchtigen könnten, vorgesehen sind;
+- f. ob Untersuchungen und, sofern erforderlich, die Erstellung von Berichten über Unfälle, Zwischenfälle oder schwere Verstösse, die während des Verpackens, Einfüllens, Versendens, Ladens, Beförderns oder Entladens gefährlicher Güter festgestellt wurden, durchgeführt werden;
+- g. ob geeignete Massnahmen, mit denen das erneute Auftreten von Unfällen, Zwischenfällen oder schweren Verstössen verhindert werden soll, eingeführt sind;
+- h. ob die rechtlichen Vorschriften und die besonderen Anforderungen an die Beförderung gefährlicher Güter bei der Auswahl und dem Einsatz von Subunternehmern oder anderen Drittpersonen berücksichtigt werden;
+- i. ob das mit dem Verpacken, Einfüllen, Versenden, Laden, Befördern oder Entladen gefährlicher Güter betraute Personal über ausführliche Arbeitsanleitungen und Anweisungen verfügt;
+- j. ob Massnahmen zur Aufklärung über die Gefahren beim Verpacken, Einfüllen, Versenden, Laden, Befördern oder Entladen gefährlicher Güter eingeführt sind;
+- k. ob Massnahmen zur Überprüfung des Vorhandenseins der im Beförderungsmittel mitzuführenden Papiere und Sicherheitsausrüstungen sowie der Vorschriftsmässigkeit dieser Papiere und Ausrüstungen eingeführt sind;
+- l. ob Verfahren zur Überprüfung der Einhaltung der Vorschriften für das Laden und Entladen eingeführt sind;
+- m.[^13] ob der Sicherungsplan nach Unterabschnitt 1.10.3.2 des Übereinkommens vom 30. September 1957[^14] über die Beförderung gefährlicher Güter auf der Strasse (ADR) und nach Unterabschnitt 1.10.3.2 der Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID)[^15] vorhanden ist.
 
-Bekanntmachung im Betrieb
+###### Art. 12 Unfallbericht
 
-Die Unternehmungen müssen dafür sorgen, dass die Gefahrgutbeauftragten und
-deren Aufgaben und Funktion bei den Betriebsangehörigen bekannt sind.
-Art. 10
+<sup>1</sup>
 
-Kontrollen
+Die Gefahrgutbeauftragten gewährleisten, dass innert nützlicher Frist zu Handen der Unternehmensleitung ein Unfallbericht erstellt wird, wenn beim Verpacken, Einfüllen, Versenden, Laden, Befördern oder Entladen gefährlicher Güter:
 
-1 Die Unternehmungen haben der Vollzugsbehörde alle notwendigen Auskünfte zum
+- a. Mengen freigesetzt werden, welche höher sind als jene Mengen, für welche keine Gefahrgutbeauftragten ernannt werden müssen; oder
+- b. Personen getötet oder schwer verletzt werden; als schwere Verletzung gilt die Verletzung einer Person, deren Behandlung einen Spitalaufenthalt von mehr als 24 Stunden erfordert.
 
-Vollzug dieser Verordnung sowie für die Kontrollen zu erteilen; sie haben ihr für die
-notwendigen Untersuchungen ungehinderten Zutritt zum Betrieb zu ermöglichen.
-2 Sie haben die Berichte der Gefahrgutbeauftragten mindestens fünf Jahre aufzu-
+<sup>2</sup> Der Bericht beschreibt die Umstände, den Verlauf, die Folgen des Unfalls und die Massnahmen, die getroffen wurden, um weitere Unfälle der gleichen Art zu verhindern.
 
-bewahren und der Vollzugsbehörde auf Verlangen vorzuweisen.
+<sup>3</sup> Die Unternehmungen müssen den Bericht den Vollzugsbehörden zustellen.
 
-3. Abschnitt: Aufgaben der Gefahrgutbeauftragten
-Art. 11
+# 4. Abschnitt: Ausbildung und Prüfung der Gefahrgutbeauftragten
 
-Allgemeine Aufgaben
+###### Art. 13 Grundsatz
 
-1 Die Gefahrgutbeauftragten haben:
+Gefahrgutbeauftragte müssen eine Ausbildung erhalten und eine Prüfung bestanden haben.
 
-a.
+###### Art. 14 Umfang der Ausbildung
 
-die Einhaltung der Vorschriften über die Beförderung gefährlicher Güter zu
-überwachen;
-3
+<sup>1</sup> Die Ausbildung hat ausreichende Kenntnisse über die Gefahren bei der Beförderung gefährlicher Güter und den damit zusammenhängenden Tätigkeiten, die dafür geltenden Vorschriften sowie die Aufgaben nach den Artikeln 11 und 12 zu vermitteln.
 
-741.622
+<sup>2</sup>
 
-Strassenverkehr
+Sie kann sich auf einen oder zwei Verkehrsträger sowie auf eines oder mehrere der folgenden Gebiete beschränken, die wie folgt aus Klassen des ADR[^16] und des RID[^17] bestehen:[^18]
 
-b.
+- a. Klasse 1;
+- b. Klasse 2;
+- c. Klasse 7;
+- d. Klassen 3, 4.1, 4.2, 4.3, 5.1, 5.2, 6.1, 6.2, 8, 9;
+- e.[^19] Klasse 3 UN-Nummern 1202, 1203, 1223, 3475 und Flugbenzin der UN‑Nummern 1268 und 1863.
 
-die Unternehmung bei deren Tätigkeiten im Zusammenhang mit der Beförderung gefährlicher Güter zu beraten;
+###### Art. 15 Durchführung der Ausbildung
 
-c.
+<sup>1</sup> Die Ausbildung muss in der Schweiz durchgeführt werden.
 
-jährliche Berichte zu Handen der Unternehmungsleitung über die Tätigkeiten der Unternehmung bezüglich der Beförderung gefährlicher Güter zu
-erstellen.
+<sup>2</sup> Die Ausbildungsveranstalter haben die Ausbildungsdaten den Vollzugsbehörden jeweils zu Beginn des Jahres mitzuteilen.
 
-2 Sie haben insbesondere zu überprüfen:
+<sup>3</sup> Die Teilnehmerzahl für eine Ausbildungsveranstaltung ist auf 25 zu beschränken.
 
-a.
+###### Art. 16 Dauer der Ausbildung
 
-die Verfahren, mit denen die Einhaltung der Vorschriften zur Identifizierung
-der beförderten gefährlichen Güter sichergestellt werden soll;
+<sup>1</sup> Die Ausbildung für den allgemeinen Teil, in welchem die erforderlichen Kenntnisse für alle Gefahrgutbeauftragten vermittelt werden, und den besonderen Teil für einen Verkehrsträger umfasst 24 Unterrichtseinheiten.
 
-b.
+<sup>2</sup> Für jeden weiteren Verkehrsträger umfasst sie vier Unterrichtseinheiten.
 
-das Vorgehen der Unternehmung, mit welchem diese beim Kauf von Beförderungsmitteln den besonderen Erfordernissen bezüglich der beförderten
-gefährlichen Güter Rechnung tragen soll;
+<sup>3</sup> Eine Unterrichtseinheit dauert mindestens 45 Minuten.
 
-c.
+###### Art. 17 Ausbildungsbescheinigung
 
-die Verfahren, mit denen das für die Gefahrgutbeförderung oder für das Verladen oder das Entladen verwendete Material überprüft wird;
+<sup>1</sup> Der Ausbildungsveranstalter gibt eine Ausbildungsbescheinigung ab, wenn der Teilnehmer oder die Teilnehmerin die für deren Erwerb vorgeschriebenen Unterrichtseinheiten besucht hat.
 
-d.10 ob die betreffenden Arbeitnehmer der Unternehmung ausreichend ausgebildet und in Bezug auf Änderungen der Gefahrgutbestimmungen weitergebildet sind und ob dies in den Personalunterlagen vermerkt ist;
+<sup>2</sup> Die Ausbildungsbescheinigung ist ein Jahr seit dem Abschluss der Ausbildung gültig.
 
-10
+<sup>3</sup>
 
-4
+Die Ausbildungsbescheinigung enthält folgende Angaben:
 
-e.
+- a. Ausbildungsveranstalter;
+- b. Name, Vorname und Adresse des Teilnehmers oder der Teilnehmerin;
+- c. vorgelegter Ausweis (Pass, Identitätskarte, Führerausweis);
+- d. Gültigkeitsbereich nach Artikel 14 Absatz 2;
+- e. Ausbildungsdaten;
+- f. Name des Ausbildungsleiters oder der Ausbildungsleiterin sowie deren Unterschrift.
 
-ob geeignete Sofortmassnahmen bei allfälligen Unfällen oder Zwischenfällen, welche die Sicherheit beim Verpacken, Einfüllen, Versenden, Laden,
-Befördern oder Entladen gefährlicher Güter beeinträchtigen könnten, vorgesehen sind;
+###### Art. 18 Prüfungsvoraussetzung
 
-f.
+<sup>1</sup> Wer über eine gültige Ausbildungsbescheinigung verfügt, kann eine Prüfung ablegen.
 
-ob Untersuchungen und, sofern erforderlich, die Erstellung von Berichten
-über Unfälle, Zwischenfälle oder schwere Verstösse, die während des Verpackens, Einfüllens, Versendens, Ladens, Beförderns oder Entladens gefährlicher Güter festgestellt wurden, durchgeführt werden;
+<sup>2</sup> Ein Ausweis nach den Artikeln 51 und 52 der Sprengstoffverordnung vom 27. November 2000[^20] gilt für die Klasse 1 (Art. 14 Abs. 2) als Ausbildungsbescheinigung.
 
-g.
+<sup>3</sup> Ein Ausweis der Berufsgruppe 11.2 der Tabelle 3B nach Anhang 3 der Strahlenschutz-Ausbildungsverordnung vom 15. September 1998[^21] gilt für die Klasse 7 (Art. 14 Abs. 2) als Ausbildungsbescheinigung.
 
-ob geeignete Massnahmen, mit denen das erneute Auftreten von Unfällen,
-Zwischenfällen oder schweren Verstössen verhindert werden soll, eingeführt
-sind;
+<sup>4</sup> Für die Ablegung der Prüfung zur Verlängerung des Schulungsnachweises bedarf es keiner Ausbildungsbescheinigung.
 
-h.
+###### Art. 19 Prüfung
 
-ob die rechtlichen Vorschriften und die besonderen Anforderungen an die
-Beförderung gefährlicher Güter bei der Auswahl und dem Einsatz von Subunternehmern oder anderen Drittpersonen berücksichtigt werden;
+<sup>1</sup> Die Prüfung kann nur über die in der Ausbildungsbescheinigung genannten Bereiche abgelegt werden.
 
-i.
+<sup>1bis</sup> Für den Bereich der Gefahrgutklasse 7 muss eine separate Prüfung abgelegt werden.[^22]
 
-ob das mit dem Verpacken, Einfüllen, Versenden, Laden, Befördern oder
-Entladen gefährlicher Güter betraute Personal über ausführliche Arbeitsanleitungen und Anweisungen verfügt;
+<sup>2</sup> An der Prüfung haben die Kandidaten und Kandidatinnen nachzuweisen, dass sie die erforderlichen Kenntnisse über die allgemeinen Massnahmen zur Verhütung von Risiken und die Sicherheitsmassnahmen sowie die verkehrsträgerbezogenen Bestimmungen in den nationalen und internationalen Erlassen besitzen.
 
-j.
+<sup>3</sup> Die Sachgebiete der Prüfung richten sich nach Unterabschnitt 1.8.3.11 ADR[^23] und Unterabschnitt 1.8.3.11 RID[^24].
 
-ob Massnahmen zur Aufklärung über die Gefahren beim Verpacken, Einfüllen, Versenden, Laden, Befördern oder Entladen gefährlicher Güter eingeführt sind;
+<sup>4</sup> Die Prüfungsstellen haben die Prüfungsdaten den Vollzugsbehörden jeweils zu Beginn des Jahres mitzuteilen.
 
-k.
+###### Art. 20 Prüfungsstellen
 
-ob Massnahmen zur Überprüfung des Vorhandenseins der im Beförderungsmittel mitzuführenden Papiere und Sicherheitsausrüstungen sowie der Vorschriftsmässigkeit dieser Papiere und Ausrüstungen eingeführt sind;
+<sup>1</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation anerkennt die Stellen, die Prüfungen durchführen dürfen.
 
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6539).
+<sup>2</sup>
 
-Gefahrgutbeauftragtenverordnung
+Eine Prüfungsstelle muss:
 
-l.
+- a. Sitz in der Schweiz haben;
+- b. unabhängig von den Unternehmungen, die Gefahrgutbeauftragte beschäftigen, sein;
+- c. die Objektivität der Prüfungen gewährleisten;
+- d. das Vorhandensein des nötigen Fachwissens gewährleisten;
+- e. mit einem Prüfungskonzept nachweisen, dass sie die Prüfungen ordnungsgemäss durchführen kann;
+- f. die Prüfung in Deutsch, Französisch und Italienisch durchführen können.
 
-741.622
+<sup>3</sup> Die Prüfungsstelle darf nicht Ausbildungsveranstalterin sein.[^25]
 
-ob Verfahren zur Überprüfung der Einhaltung der Vorschriften für das
-Laden und Entladen eingeführt sind;
+###### Art. 21 Schulungsnachweis
 
-m.11 ob der Sicherungsplan nach Unterabschnitt 1.10.3.2 des Europäischen Übereinkommens vom 30. September 195712 über die Beförderung gefährlicher
-Güter auf der Strasse (ADR) und nach Unterabschnitt 1.10.3.2 der Ordnung
-für die internationale Eisenbahnbeförderung gefährlicher Güter (RID)13 vorhanden ist.
-Art. 12
+<sup>1</sup> Die Prüfungsstellen erteilen den Kandidaten und Kandidatinnen nach bestandener Prüfung den Schulungsnachweis.
 
-Unfallbericht
+<sup>2</sup> Der Schulungsnachweis ist fünf Jahre gültig.
 
-1 Die Gefahrgutbeauftragten gewährleisten, dass innert nützlicher Frist zu Handen
+<sup>3</sup> Er wird jeweils um fünf Jahre verlängert, wenn der Inhaber oder die Inhaberin im letzten Jahr vor seinem Ablauf die Prüfung erneut bestanden hat.
 
-der Unternehmensleitung ein Unfallbericht erstellt wird, wenn beim Verpacken,
-Einfüllen, Versenden, Laden, Befördern oder Entladen gefährlicher Güter:
-a.
+<sup>4</sup> Inhalt und Form des Schulungsnachweises müssen dem Muster nach Unterabschnitt 1.8.3.18 ADR[^26] oder nach Unterabschnitt 1.8.3.18 RID[^27] entsprechen; im Schulungsnachweis ist zudem der Gültigkeitsbereich nach Artikel 14 Absatz 2 anzugeben.
 
-Mengen freigesetzt werden, welche höher sind als jene Mengen, für welche
-keine Gefahrgutbeauftragten ernannt werden müssen; oder
+<sup>5</sup> Die Prüfungsstellen führen eine Liste der erteilten und verlängerten Schulungsnachweise. Die Liste kann von jedermann eingesehen werden.
 
-b.
+###### Art. 22[^28] Ausländische Schulungsnachweise
 
-Personen getötet oder schwer verletzt werden; als schwere Verletzung gilt
-die Verletzung einer Person, deren Behandlung einen Spitalaufenthalt von
-mehr als 24 Stunden erfordert.
+Ausländische Schulungsnachweise, die in Anwendung der Richtlinie Nr. 2008/68/EG[^29], des Abschnittes 1.8.3 ADR[^30] oder des Abschnittes 1.8.3 RID[^31] ausgestellt worden sind, sind als gleichwertig anerkannt.
 
-2 Der Bericht beschreibt die Umstände, den Verlauf, die Folgen des Unfalls und die
+# 5. Abschnitt: Strafbestimmungen[^32]
 
-Massnahmen, die getroffen wurden, um weitere Unfälle der gleichen Art zu verhindern.
-3 Die Unternehmungen müssen den Bericht den Vollzugsbehörden zustellen.
+###### Art. 23 Leiter und Leiterinnen von Unternehmungen
 
-4. Abschnitt: Ausbildung und Prüfung der Gefahrgutbeauftragten
-Art. 13
+Mit Busse wird bestraft, wer als Leiter oder Leiterin einer Unternehmung:[^33]
 
-Grundsatz
+- a. keinen Gefahrgutbeauftragten oder keine Gefahrgutbeauftragte ernennt;
+- b. die Ernennung von Gefahrgutbeauftragten nicht fristgemäss meldet;
+- c. es unterlässt, dafür zu sorgen, dass die Gefahrgutbeauftragten ihre Aufgaben erfüllen können;
+- d. die Vollzugsbehörde in ihrer Kontrolltätigkeit behindert, ihr den Zutritt zum Betrieb oder die nötigen Auskünfte verweigert oder ihr wahrheitswidrige Auskünfte erteilt;
+- e. die Pflicht zur Aufbewahrung der schriftlichen Berichte missachtet;
+- f. veranlasst, dass eine nach dieser Verordnung strafbare Handlung durch Gefahrgutbeauftragte vorgenommen wird, oder eine solche Handlung nicht nach Möglichkeit verhindert.
 
-Gefahrgutbeauftragte müssen eine Ausbildung erhalten und eine Prüfung bestanden
-haben.
-Art. 14
+###### Art. 24[^34] Gefahrgutbeauftragte
 
-Umfang der Ausbildung
+Wer als Gefahrgutbeauftragter oder als Gefahrgutbeauftragte die Aufgaben nach den Artikeln 11 und 12 nicht wahrnimmt, wird mit Busse bestraft.
 
-1 Die Ausbildung hat ausreichende Kenntnisse über die Gefahren bei der Beförde-
+# 6. Abschnitt: Schlussbestimmungen
 
-rung gefährlicher Güter und den damit zusammenhängenden Tätigkeiten, die dafür
-geltenden Vorschriften sowie die Aufgaben nach den Artikeln 11 und 12 zu vermitteln.
+###### Art. 25 Vollzug
 
-11
-12
-13
+<sup>1</sup> Im Bereich der Strasse vollziehen die Kantone diese Verordnung. Sie treffen die notwendigen Massnahmen und bezeichnen die zuständigen Behörden.
 
-Eingefügt durch Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5365).
-SR 0.741.621
-Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
+<sup>2</sup> Im Bereich des öffentlichen Verkehrs vollzieht das Bundesamt für Verkehr diese Verordnung.
 
-5
+<sup>3</sup> Im Bereich der militärischen Transporte vollzieht das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport diese Verordnung.
 
-741.622
+<sup>4</sup> In Betrieben, wo teils die Bundesbehörden und teils die Kantone für den Vollzug zuständig sind, koordinieren diese Vollzugsbehörden ihre Tätigkeiten.
 
-Strassenverkehr
+<sup>5</sup> Die Vollzugsbehörden führen die Kontrollen in den Betrieben durch und können Einsicht in die Unterlagen verlangen, welche die Aufgaben der Gefahrgutbeauftragten betreffen.
 
-2 Sie kann sich auf einen oder zwei Verkehrsträger sowie auf eines oder mehrere der
+<sup>6</sup> Sie können jederzeit unangemeldet Ausbildungsveranstaltungen und Prüfungen kontrollieren.
 
-folgenden Gebiete beschränken, die wie folgt aus Klassen des ADR14 und des RID15
-bestehen:16
-a.
+###### Art. 26 Übergangsbestimmungen
 
-Klasse 1;
+<sup>1</sup> Gefahrgutbeauftragte müssen bis zum 31. Dezember 2002 ernannt werden.
 
-b.
+<sup>2</sup> Der Nachweis einer während der letzten drei Jahre vor Inkrafttreten dieser Verordnung bestandenen Prüfung, die der Prüfung nach Artikel 19 gleichwertig ist, gilt bis fünf Jahre nach Bestehen der Prüfung als Schulungsnachweis.
 
-Klasse 2;
+###### Art. 26a[^35] Übergangsbestimmung zur Änderung vom 22. Oktober 2008
 
-c.
+Ausbildungsbescheinigungen und Schulungsnachweise für die Klasse 3 der UN‑Nummern 1202, 1203 und 1223, welche vor dem 1. Januar 2009 ausgestellt worden sind, gelten auch für die UN‑Nummer 3475 und Flugbenzin der UN-Nummern 1268 und 1863.
 
-Klasse 7;
-
-d.
-
-Klassen 3, 4.1, 4.2, 4.3, 5.1, 5.2, 6.1, 6.2, 8, 9;
-
-e.17 Klasse 3 UN-Nummern 1202, 1203, 1223, 3475 und Flugbenzin der
-UN-Nummern 1268 und 1863.
-Art. 15
-
-Durchführung der Ausbildung
-
-1 Die Ausbildung muss in der Schweiz durchgeführt werden.
-2 Die Ausbildungsveranstalter haben die Ausbildungsdaten den Vollzugsbehörden
-
-jeweils zu Beginn des Jahres mitzuteilen.
-3 Die Teilnehmerzahl für eine Ausbildungsveranstaltung ist auf 25 zu beschränken.
-
-Art. 16
-
-Dauer der Ausbildung
-
-1 Die Ausbildung für den allgemeinen Teil, in welchem die erforderlichen Kennt-
-
-nisse für alle Gefahrgutbeauftragten vermittelt werden, und den besonderen Teil für
-einen Verkehrsträger umfasst 24 Unterrichtseinheiten.
-2 Für jeden weiteren Verkehrsträger umfasst sie vier Unterrichtseinheiten.
-3 Eine Unterrichtseinheit dauert mindestens 45 Minuten.
-
-Art. 17
-
-Ausbildungsbescheinigung
-
-1 Der Ausbildungsveranstalter gibt eine Ausbildungsbescheinigung ab, wenn der
-
-Teilnehmer oder die Teilnehmerin die für deren Erwerb vorgeschriebenen Unterrichtseinheiten besucht hat.
-2 Die Ausbildungsbescheinigung ist ein Jahr seit dem Abschluss der Ausbildung
-
-gültig.
-3 Die Ausbildungsbescheinigung enthält folgende Angaben:
-
-14
-15
-
-16
-17
-
-6
-
-a.
-
-Ausbildungsveranstalter;
-
-b.
-
-Name, Vorname und Adresse des Teilnehmers oder der Teilnehmerin;
-
-SR 0.741.621
-Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
-Fassung gemäss Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5365).
-Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5089).
-
-Gefahrgutbeauftragtenverordnung
-
-c.
-
-vorgelegter Ausweis (Pass, Identitätskarte, Führerausweis);
-
-d.
-
-Gültigkeitsbereich nach Artikel 14 Absatz 2;
-
-741.622
-
-e.
-
-Ausbildungsdaten;
-
-f.
-
-Name des Ausbildungsleiters oder der Ausbildungsleiterin sowie deren
-Unterschrift.
-
-Art. 18
-
-Prüfungsvoraussetzung
-
-1 Wer
-
-über eine gültige Ausbildungsbescheinigung verfügt, kann eine Prüfung
-ablegen.
-
-2 Ein Ausweis nach den Artikeln 51 und 52 der Sprengstoffverordnung vom 27. No-
-
-vember 200018 gilt für die Klasse 1 (Art. 14 Abs. 2) als Ausbildungsbescheinigung.
-3 Ein Ausweis der Berufsgruppe 11.2 der Tabelle 3B nach Anhang 3 der Strahlen-
-
-schutz-Ausbildungsverordnung vom 15. September 199819 gilt für die Klasse 7
-(Art. 14 Abs. 2) als Ausbildungsbescheinigung.
-4 Für die Ablegung der Prüfung zur Verlängerung des Schulungsnachweises bedarf
-
-es keiner Ausbildungsbescheinigung.
-Art. 19
-
-Prüfung
-
-1 Die Prüfung kann nur über die in der Ausbildungsbescheinigung genannten Berei-
-
-che abgelegt werden.
-1bis Für den Bereich der Gefahrgutklasse 7 muss eine separate Prüfung abgelegt
-
-werden.20
-2 An der Prüfung haben die Kandidaten und Kandidatinnen nachzuweisen, dass sie
-
-die erforderlichen Kenntnisse über die allgemeinen Massnahmen zur Verhütung von
-Risiken und die Sicherheitsmassnahmen sowie die verkehrsträgerbezogenen
-Bestimmungen in den nationalen und internationalen Erlassen besitzen.
-3 Die Sachgebiete der Prüfung richten sich nach Unterabschnitt 1.8.3.11 ADR21 und
-Unterabschnitt 1.8.3.11 RID22.
-4 Die Prüfungsstellen haben die Prüfungsdaten den Vollzugsbehörden jeweils zu
-
-Beginn des Jahres mitzuteilen.
-
-18
-19
-20
-21
-22
-
-SR 941.411
-SR 814.501.261
-Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2513).
-SR 0.741.621
-Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR
-veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
-Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch,
-bezogen werden.
-
-7
-
-741.622
-Art. 20
-
-Strassenverkehr
-
-Prüfungsstellen
-
-1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
-
-tion anerkennt die Stellen, die Prüfungen durchführen dürfen.
-2 Eine Prüfungsstelle muss:
-
-a.
-
-Sitz in der Schweiz haben;
-
-b.
-
-unabhängig von den Unternehmungen, die Gefahrgutbeauftragte beschäftigen, sein;
-
-c.
-
-die Objektivität der Prüfungen gewährleisten;
-
-d.
-
-das Vorhandensein des nötigen Fachwissens gewährleisten;
-
-e.
-
-mit einem Prüfungskonzept nachweisen, dass sie die Prüfungen ordnungsgemäss durchführen kann;
-
-f.
-
-die Prüfung in Deutsch, Französisch und Italienisch durchführen können.
-
-3 Die Prüfungsstelle darf nicht Ausbildungsveranstalterin sein.23
-
-Art. 21
-
-Schulungsnachweis
-
-1 Die Prüfungsstellen erteilen den Kandidaten und Kandidatinnen nach bestandener
-
-Prüfung den Schulungsnachweis.
-2 Der Schulungsnachweis ist fünf Jahre gültig.
-3 Er wird jeweils um fünf Jahre verlängert, wenn der Inhaber oder die Inhaberin im
-
-letzten Jahr vor seinem Ablauf die Prüfung erneut bestanden hat.
-4 Inhalt
-
-und Form des Schulungsnachweises müssen dem Muster nach Unterabschnitt 1.8.3.18 ADR24 oder nach Unterabschnitt 1.8.3.18 RID25 entsprechen; im
-Schulungsnachweis ist zudem der Gültigkeitsbereich nach Artikel 14 Absatz 2 anzugeben.
-
-5 Die Prüfungsstellen führen eine Liste der erteilten und verlängerten Schulungs-
-
-nachweise. Die Liste kann von jedermann eingesehen werden.
-Art. 22
-
-Ausländische Schulungsnachweise
-
-Ausländische Schulungsnachweise, die in Anwendung der Richtlinie Nr. 96/35/EG
-des Rates vom 3. Juni 199626 über die Bestellung und die berufliche Befähigung von
-Sicherheitsberatern für die Beförderung gefährlicher Güter auf Strasse, Schiene oder
-
-23
-24
-25
-
-26
-
-8
-
-Eingefügt durch Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Juli 2007
-(AS 2006 5365).
-SR 0.741.621
-Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
-ABl Nr. L 145 vom 19.6.1996 S. 10
-
-Gefahrgutbeauftragtenverordnung
-
-741.622
-
-Binnenwasserstrassen, des Abschnittes 1.8.3 ADR27 oder des Abschnittes 1.8.3
-RID28 ausgestellt worden sind, sind als gleichwertig anerkannt.
-
-5. Abschnitt: Strafbestimmungen für den Bereich der Strasse
-Art. 23
-
-Leiter und Leiterinnen von Unternehmungen
-
-Mit Busse wird bestraft, wer als Leiter oder Leiterin einer Unternehmung:29
-a.
-
-keinen Gefahrgutbeauftragten oder keine Gefahrgutbeauftragte ernennt;
-
-b.
-
-die Ernennung von Gefahrgutbeauftragten nicht fristgemäss meldet;
-
-c.
-
-es unterlässt, dafür zu sorgen, dass die Gefahrgutbeauftragten ihre Aufgaben
-erfüllen können;
-
-d.
-
-die Vollzugsbehörde in ihrer Kontrolltätigkeit behindert, ihr den Zutritt zum
-Betrieb oder die nötigen Auskünfte verweigert oder ihr wahrheitswidrige
-Auskünfte erteilt;
-
-e.
-
-die Pflicht zur Aufbewahrung der schriftlichen Berichte missachtet;
-
-f.
-
-veranlasst, dass eine nach dieser Verordnung strafbare Handlung durch
-Gefahrgutbeauftragte vorgenommen wird, oder eine solche Handlung nicht
-nach Möglichkeit verhindert.
-
-Art. 2430
-
-Gefahrgutbeauftragte
-
-Wer als Gefahrgutbeauftragter oder als Gefahrgutbeauftragte die Aufgaben nach den
-Artikeln 11 und 12 nicht wahrnimmt, wird mit Busse bestraft.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 25
-
-Vollzug
-
-1 Im Bereich der Strasse vollziehen die Kantone diese Verordnung. Sie treffen die
-
-notwendigen Massnahmen und bezeichnen die zuständigen Behörden.
-2 Im Bereich des öffentlichen Verkehrs vollzieht das Bundesamt für Verkehr diese
-
-Verordnung.
-3 Im Bereich der militärischen Transporte vollzieht das Eidgenössische Departement
-
-für Verteidigung, Bevölkerungsschutz und Sport diese Verordnung.
-27
-28
-
-29
-30
-
-SR 0.741.621
-Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
-Fassung gemäss Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5365).
-Fassung gemäss Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5365).
-
-9
-
-741.622
-
-Strassenverkehr
-
-4 In Betrieben, wo teils die Bundesbehörden und teils die Kantone für den Vollzug
-
-zuständig sind, koordinieren diese Vollzugsbehörden ihre Tätigkeiten.
-5 Die Vollzugsbehörden führen die Kontrollen in den Betrieben durch und können
-
-Einsicht in die Unterlagen verlangen, welche die Aufgaben der Gefahrgutbeauftragten betreffen.
-6 Sie
-
-können jederzeit unangemeldet Ausbildungsveranstaltungen und Prüfungen
-kontrollieren.
-Art. 26
-
-Übergangsbestimmungen
-
-1 Gefahrgutbeauftragte müssen bis zum 31. Dezember 2002 ernannt werden.
-2 Der Nachweis einer während der letzten drei Jahre vor Inkrafttreten dieser Verord-
-
-nung bestandenen Prüfung, die der Prüfung nach Artikel 19 gleichwertig ist, gilt bis
-fünf Jahre nach Bestehen der Prüfung als Schulungsnachweis.
-Art. 26a31
-
-Übergangsbestimmung zur Änderung vom 22. Oktober 2008
-
-Ausbildungsbescheinigungen und Schulungsnachweise für die Klasse 3 der
-UN-Nummern 1202, 1203 und 1223, welche vor dem 1. Januar 2009 ausgestellt
-worden sind, gelten auch für die UN-Nummer 3475 und Flugbenzin der UN-Nummern 1268 und 1863.
-Art. 27
-
-Inkrafttreten
+###### Art. 27 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2001 in Kraft.
 
-31
+Anhang
 
-10
-
-Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5089).
-
-Gefahrgutbeauftragtenverordnung
-
-741.622
-Anhang32
 (Art. 5 Abs. 1)
 
-Ausnahmen
+# Ausnahmen
+
 Von der Pflicht, Gefahrgutbeauftragte zu ernennen, befreit sind:
 
-32
+- 1. Unternehmungen, deren betroffene Tätigkeiten sich auf begrenzte Mengen je Beförderungseinheit oder Wagen erstrecken, die unterhalb der in Unterabschnitt 1.7.1.4, in den Kapiteln 3.3–3.5 oder, sofern in Versandstücken transportiert, in Unterabschnitt 1.1.3.6 ADR[^36]/RID[^37] festgelegten Grenzwerte liegen.
+- 2.
+  Unternehmungen, deren betroffene Tätigkeiten sich beschränken auf:
+  - a. Baustellentanks nach Anhang 1 Ziffer 1.6.14.4[^38] SDR[^39];
+  - b. 2 Bestrahlungseinheiten UN 2916 mit einer maximalen Aktivität des 10‑fachen A2‑Wertes (bzw. A1‑Wertes bei Strahlenquellen in besonderer Form) oder 2 Isotopensonden UN 3332 je Beförderungseinheit.
 
-33
-34
-
-35
-
-1.
-
-Unternehmungen, deren betroffene Tätigkeiten sich auf begrenzte Mengen je
-Beförderungseinheit oder Wagen erstrecken, die unterhalb der in Unterabschnitt 1.7.1.4, in den Kapiteln 3.3–3.5 oder, sofern in Versandstücken
-transportiert, in Unterabschnitt 1.1.3.6 ADR33/RID34 festgelegten Grenzwerte liegen.
-
-2.
-
-Unternehmungen, deren betroffene Tätigkeiten sich beschränken auf:
-a. Baustellentanks nach Anhang 1 Unterabschnitt 1.1.3.6 Buchstabe b
-SDR35;
-b. 2 Bestrahlungseinheiten UN 2916 mit einer maximalen Aktivität des
-10-fachen A2-Wertes (bzw. A1-Wertes bei Strahlenquellen in besonderer Form) oder 2 Isotopensonden UN 3332 je Beförderungseinheit.
-
-Fassung gemäss Ziff. II der V vom 10. Juni 2005 (AS 2005 2513). Bereinigt gemäss
-Ziff. II der V vom 8. Dez. 2006 (AS 2006 5365), vom 22. Okt. 2008 (AS 2008 5089) und
-vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6539).
-SR 0.741.621
-Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch bezogen werden.
-SR 741.621
-
-11
-
-741.622
-
-12
-
-Strassenverkehr
+[^1]: SR 741.01
+[^2]: SR 742.41
+[^3]: Fassung gemäss Anhang Ziff. II 3 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
+[^4]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5089).
+[^5]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005 (AS 2005 2513).
+[^6]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005 (AS 2005 2513).
+[^7]: SR 741.621
+[^8]: SR 742.412
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2013 angepasst.
+[^10]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005 (AS 2005 2513).
+[^11]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005 (AS 2005 2513).
+[^12]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6539).
+[^13]: Eingefügt durch Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5365).
+[^14]: SR 0.741.621
+[^15]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
+[^16]: SR 0.741.621
+[^17]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
+[^18]: Fassung gemäss Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5365).
+[^19]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5089).
+[^20]: SR 941.411
+[^21]: SR 814.501.261
+[^22]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Juli 2005 (AS 2005 2513).
+[^23]: SR 0.741.621
+[^24]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, bezogen werden.
+[^25]: Eingefügt durch Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2006 5365).
+[^26]: SR 0.741.621
+[^27]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
+[^28]: Fassung gemäss Anhang Ziff. II 3 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
+[^29]: Richtlinie Nr. 2008/68/EG des Europäischen Parlaments und des Rates vom 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland, ABl. L 260 vom 30.9.2008, S. 13.
+[^30]: SR 0.741.621
+[^31]: Das RID (Anhang C zum Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr; COTIF; SR 0.742.403.1) in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (SR 0.742.403.12) wird in der AS nicht veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden.
+[^32]: Fassung gemäss Anhang Ziff. II 3 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
+[^33]: Fassung gemäss Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5365).
+[^34]: Fassung gemäss Ziff. I der V vom 8. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5365).
+[^35]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5089).
+[^36]: SR 0.741.621
+[^37]: Das RID (Anlage I zur CIM – SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch bezogen werden.
+[^38]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^39]: SR 741.621
