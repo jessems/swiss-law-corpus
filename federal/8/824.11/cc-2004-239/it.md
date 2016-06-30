@@ -4,8 +4,8 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordinanza del DEFR del 15 aprile 2004 sulle prestazioni in denaro a favore delle persone che prestano servizio civile"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20130101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ delle persone che prestano servizio civile
 
 824.11
 
-del 15 aprile 2004 (Stato 1° gennaio 2013)
+del 15 aprile 2004 (Stato 1° luglio 2016)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visto l’articolo 65 capoverso 1 dell’ordinanza dell’11 settembre 19962 sul servizio
 civile (OSCi),
 ordina:
+
 Art. 1
 
 Importo per le piccole spese personali
@@ -39,7 +40,7 @@ computabili, ma al massimo 240 franchi per impiego.
 Art. 34
 
 Vitto
-(art. 29 cpv. 1 lett. c e 2 LSC)
+(art. 17a cpv. 3 e 29 cpv. 1 lett. c e 2 LSC)5
 
 1 Se non è in grado di offrire il vitto alla persona che presta servizio civile, l’istituto
 d’impiego le versa per ogni giorno di servizio computabile:
@@ -56,17 +57,10 @@ c.
 
 7 franchi per la cena.
 
-2 Esso non deve versare alla persona che presta servizio civile prestazioni in denaro
-
-per la colazione del primo giorno e per la cena dell’ultimo giorno di servizio civile.
-3 Per i corsi d’introduzione di un giorno predisposti dall’organo d’esecuzione del
-
-servizio civile, i costi del pranzo sono a carico di quest’ultimo. Per questi giorni esso
-non versa alla persona che presta servizio civile altre indennità per il vitto.
 RU 2004 2083
 1
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 2004 4937),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
 RS 824.01
@@ -75,33 +69,33 @@ LF del 6 ott. 1995 sul servizio civile, in vigore dal 1° ott. 1996 (RS 824.0).
 4
 Nuovo testo giusta il n. I dell’O del DEFR del 14 dic. 2010, in vigore dal 1° feb. 2011
 (RU 2011 159).
+5
+Nuovo testo giusta il n. I dell’O del DEFR del 3 giu. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1941).
 
 1
 
 824.11
-Art. 45
 
 Prestazione di lavoro di pubblico interesse
 
-Utilizzazione dell’alloggio privato
-(art. 29 cpv. 1 lett. d LSC e 66 cpv. 2 OSCi)
+2 Esso non deve versare alla persona che presta servizio civile prestazioni in denaro
 
-L’istituto d’impiego versa per ogni giorno di servizio computabile 5 franchi per
-l’utilizzazione dell’alloggio privato alla persona che presta servizio civile.
+per la colazione del primo giorno e per la cena dell’ultimo giorno di servizio civile.
+3 ...6
+
+Art. 47
 Art. 5
 
 Tragitto quotidiano per recarsi al lavoro
 (art. 29 cpv. 1 lett. e LSC, art. 67 OSCi)
 
-1 Se
-
-la persona che presta servizio utilizza un abbonamento privato, l’istituto
-d’impiego rimborsa le spese in proporzione al costo dell’abbonamento (costo giornaliero dell’abbonamento moltiplicato per il numero di giorni computabili di impiego di servizio civile).
+1 ...8
 2 Se la persona che presta servizio civile deve assolutamente utilizzare il proprio
 
 veicolo privato per spostarsi, l’istituto d’impiego le versa un’indennità chilometrica
-di 65 centesimi.6
-Art. 67
+di 65 centesimi.9
+Art. 610
 
 Importi relativi agli impieghi all’estero
 (art. 29 cpv. 1 lett. f LSC, art. 65 e 68 OSCi)
@@ -128,45 +122,55 @@ Art. 7
 
 Diritto vigente: abrogazione
 
-L’ordinanza del DEFR del 15 luglio 19928 sull’esecuzione della prestazione di
+L’ordinanza del DEFR del 15 luglio 199211 sull’esecuzione della prestazione di
 lavoro degli obiettori di coscienza è abrogata.
-
-5
 6
 7
 8
+9
+10
 
 2
 
-Nuovo testo giusta il n. I dell’O del DEFR del 14 dic. 2010, in vigore dal 1° feb. 2011
-(RU 2011 159).
+Abrogato dal n. I dell’O del DEFR del 3 giu. 2016, con effetto dal 1° lug. 2016
+(RU 2016 1941).
+Abrogato dal n. I dell’O del DEFR del 3 giu. 2016, con effetto dal 1° lug. 2016
+(RU 2016 1941).
+Abrogato dal n. I dell’O del DEFR del 3 giu. 2016, con effetto dal 1° lug. 2016
+(RU 2016 1941).
 Nuovo testo giusta il n. I dell’O del DEFR del 6 mar. 2009, in vigore dal 1° apr. 2010
 (RU 2009 1127).
 Nuovo testo giusta il n. I dell’O del DEFR del 2 ago. 2007, in vigore dal 1° set. 2007
 (RU 2007 3783).
-[RU 1992 1537]
 
-Prestazioni in denaro a favore delle persone che prestano servizio civile
+Prestazioni in denaro a favore delle persone che prestano servizio civile.
+O del DEFR
 
-Art. 7a9
+Art. 7a12
 
 824.11
 
-Disposizione transitoria relativa alla modifica del 14 dicembre 2010
+Disposizione transitoria della modifica del 3 giugno 2016
 
-Per gli impieghi che sono stati concordati prima dell’entrata in vigore della modifica
-del 14 dicembre 2010, le prestazioni in denaro per il vitto e per l’utilizzazione
-dell’alloggio privato sono disciplinate dal diritto vigente.
+1 Alle persone soggette al servizio civile che seguono la giornata d’introduzione
+
+predisposta dall’organo d’esecuzione secondo il diritto anteriore, si applica l’articolo 3 capoverso 3 del diritto anteriore.
+2 Per gli impieghi concordati prima dell’entrata in vigore della modifica del 3 giugno
+
+2016, le prestazioni in denaro per l’utilizzazione dell’alloggio privato e per il tragitto
+quotidiano per recarsi al lavoro sono disciplinate dal diritto anteriore.
 Art. 8
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2004.
 
-9
+11
+12
 
-Introdotto dal n. I dell’O del DEFR del 14 dic. 2010, in vigore dal 1° feb. 2011
-(RU 2011 159).
+[RU 1992 1537]
+Introdotto dal n. I dell’O del DEFR del 14 dic. 2010 (RU 2011 159). Nuovo testo giusta il
+n. I dell’O del DEFR del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1941).
 
 3
 

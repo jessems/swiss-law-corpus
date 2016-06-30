@@ -4,8 +4,8 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20130101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ des personnes effectuant le service civil
 
 824.11
 
-du 15 avril 2004 (Etat le 1er janvier 2013)
+du 15 avril 2004 (Etat le 1er juillet 2016)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu l’art. 65, al. 1, de l’ordonnance du 11 septembre 1996 sur le service civil (OSCi)2,
 arrête:
+
 Art. 1
 
 Argent de poche
@@ -38,7 +39,7 @@ service pris en compte, mais au maximum 240 francs par affectation.
 Art. 34
 
 Nourriture
-(art. 29, al. 1, let. c, et 2, LSC)
+(art. 17a, al. 3, et 29, al. 1, let. c, et 2, LSC)5
 
 1 Si l’établissement d’affectation n’est pas en mesure de nourrir la personne effec-
 
@@ -59,14 +60,11 @@ b.
 
 déjeuner le premier jour et pour le souper le dernier jour de la période de service
 civil.
-3 Lorsque l’organe d’exécution du service civil organise des cours d’introduction
 
-d’un jour, il prend en charge les frais du repas de midi. Il ne verse pas d’autres
-indemnités de repas à la personne en service ces jours-là.
 RO 2004 2083
 1
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 2
 RS 824.01
@@ -75,38 +73,35 @@ LF du 6 oct. 1995 sur le service civil (RS 824.0).
 4
 Nouvelle teneur selon le ch. I de l’O du DEFR du 14 déc. 2010, en vigueur depuis le
 1er fév. 2011 (RO 2011 159).
+5
+Nouvelle teneur selon le ch. I de l’O du DEFR du 3 juin 2016, en vigueur depuis le
+1er juil. 2016 (RO 2016 1941).
 
 1
 
 824.11
-Art. 45
 
-Travail d'intérêt général
+Travail d’intérêt général
 
-Utilisation du logement privé
-(art. 29, al. 1, let. d, LSC et 66, al. 2, OSCi)
+3 …6
 
-Pour chaque jour de service pris en compte, l’établissement d’affectation verse
-5 francs à la personne en service qui utilise son logement privé.
+Art. 47
 Art. 5
 
 Déplacements quotidiens
 (art. 29, al. 1, let. e, LSC, et art. 67 OSCi)
 
-1 Si la personne en service utilise un abonnement privé, l’établissement d’affectation
-
-lui rembourse les frais de ses déplacements quotidiens au pro rata du coût de
-l’abonnement (prix de revient de l’abonnement par jour multiplié par le nombre de
-jours de service pris en compte de l’affectation au service civil).
+1 …8
 2 Si la personne en service doit utiliser son véhicule à moteur pour se déplacer,
-l’établissement d’affectation lui verse une indemnité kilométrique de 65 centimes. 6
+l’établissement d’affectation lui verse une indemnité kilométrique de 65 centimes. 9
 
-Art. 67
+Art. 610
 
 Taux en corrélation avec des affectations à l’étranger
 (art. 29, al. 1, let. f, LSC, et art. 65 et 68 OSCi)
 
 1 Si les montants alloués visés aux art. 2 et 3 ne couvrent pas les frais effectifs en cas
+
 d’affectation à l’étranger, l’établissement d’affectation verse à la personne en service
 des indemnités plus élevées, qui seront fonction des frais justifiés et d’un montant
 égal à celui qu’il verserait à ses salariés suisses se trouvant dans la même situation.
@@ -128,45 +123,56 @@ Art. 7
 Abrogation du droit en vigueur
 
 L’ordonnance du DEFR du 15 juillet 1992 sur l’exécution de l’astreinte au travail
-pour les objecteurs de conscience8 est abrogée.
+pour les objecteurs de conscience11 est abrogée.
 
-5
 6
 7
 8
+9
+10
+11
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du DEFR du 14 déc. 2010, en vigueur depuis le
-1er fév. 2011 (RO 2011 159).
+Abrogé par le ch. I de l’O du DEFR du 3 juin 2016, avec effet au 1er juil. 2016
+(RO 2016 1941).
+Abrogé par le ch. I de l’O du DEFR du 3 juin 2016, avec effet au 1er juil. 2016
+(RO 2016 1941).
+Abrogé par le ch. I de l’O du DEFR du 3 juin 2016, avec effet au 1er juil. 2016
+(RO 2016 1941).
 Nouvelle teneur selon le ch. I de l’O du DEFR du 6 mars 2009, en vigueur depuis le
-1er avril 2010 (RO 2009 1127).
+1er avr. 2010 (RO 2009 1127).
 Nouvelle teneur selon le ch. I de l’O du DEFR du 2 août 2007, en vigueur depuis le
 1er sept. 2007 (RO 2007 3783).
 [RO 1992 1537]
 
-Prestations en espèces en faveur des personnes effectuant le service civil
+Prestations en espèces en faveur des personnes effectuant le service civil.
+O du DEFR
 
-Art. 7a9
+Art. 7a12
 
 824.11
 
-Disposition transitoire relative à la modification du
-14 décembre 2010
+Disposition transitoire relative à la modification du 3 juin 2016
 
-Pour les affectations faisant l’objet d’une convention établie avant l’entrée en
-vigueur de la modification du 14 décembre 2010, les prestations en espèces pour la
-nourriture et l’utilisation du logement privé sont fonction de l’ancien droit.
+1 L’art. 3, al. 3, de l’ancien droit s’applique aux personnes astreintes qui suivent le
+
+cours d’introduction de l’organe d’exécution conformément à l’ancien droit.
+2 Lorsque la convention d’affectation a été conclue avant l’entrée en vigueur de la
+
+modification du 3 juin 2016, les prestations en espèces relatives à l’utilisation du
+logement privé et aux déplacements quotidiens sont régies par l’ancien droit.
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
 
-9
+12
 
-Introduit par le ch. I de l’O du DEFR du 14 déc. 2010, en vigueur depuis le
-1er fév. 2011 (RO 2011 159).
+Introduit par le ch. I de l’O du DEFR du 14 déc. 2010 (RO 2011 159). Nouvelle teneur
+selon le ch. I de l’O du DEFR du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1941).
 
 3
 
@@ -174,4 +180,4 @@ Introduit par le ch. I de l’O du DEFR du 14 déc. 2010, en vigueur depuis le
 
 4
 
-Travail d'intérêt général
+Travail d’intérêt général
