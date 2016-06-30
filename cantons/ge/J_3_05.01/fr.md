@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2015-05-27"
-source: "https://www.lexfind.ch/tolv/176773/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/176775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -166,7 +166,7 @@ les montants figurant à l'alinéa 5. (17)
 4 En application de l'article 21, alinéa 4, de la loi, des subsides destinés à la réduction des primes des enfants majeurs à charge jusqu’à 25 ans révolus sont accordés si le revenu
 déterminant ne dépasse pas les montants figurant à l’alinéa 5. Dans ce cas, le revenu déterminant est composé du revenu déterminant des parents, additionné à celui du jeune adulte.
 Est considéré comme étant à charge le jeune adulte qui vit avec ses parents ou celui dont le revenu déterminant est inférieur à 15 000 F.(17)
-5 Les montants à ne pas dépasser sont les suivant :
+5 Les montants à ne pas dépasser sont les suivants :
 a) Groupe D1
 assuré seul ou couple, avec une charge légale
 
@@ -209,7 +209,22 @@ il est égal à la moitié de la prime moyenne cantonale fixée par le Départem
 3 Pour les jeunes assurés majeurs visés par l'article 20, alinéa 3, lettre b, de la loi, le montant des subsides est égal à la moitié de la prime moyenne cantonale fixée par le
 Département fédéral de l'intérieur, arrondie au franc supérieur.
 4 Le versement des subsides cesse le jour du départ de Suisse de l'assuré bénéficiaire.
-Art. 11A(23) Assurés bénéficiaires de prestations complémentaires familiales
+Art. 11A(32) Assurés bénéficiaires de prestations complémentaires à l'AVS/AI
+1 En application de l'article 22, alinéa 6, de la loi, les bénéficiaires de prestations complémentaires à l'AVS/AI dont l'excédent de ressources est inférieur à la prime moyenne cantonale
+ont droit à un subside correspondant à la différence entre la prime moyenne cantonale et l'excédent de ressources, mais, sous réserve des alinéas 2 et 3, au moins égal :
+a) à 30 F par mois par personne adulte;
+b) à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur, par jeune assuré majeur au sens de l'article 20, alinéa 3,
+lettre b, de la loi;
+c) au montant de la prime mensuelle, mais au maximum au montant de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur,
+par enfant mineur à charge de l'ayant droit.
+2 Lorsqu'un solde est disponible après application de l'alinéa 1, il est attribué sous forme de subside aux différents bénéficiaires selon les principes suivants :
+a) le solde est attribué par tranches successives de 20 F à concurrence du montant disponible;
+b) la dernière tranche est arrondie à la vingtaine de francs supérieure;
+c) le solde est attribué jusqu'à son épuisement, successivement à chaque bénéficiaire du plus jeune au plus ancien;
+d) pour chacun des bénéficiaires, le solde est attribué jusqu'à concurrence de la prime moyenne cantonale.
+3 En cas de variation de dépenses ou de revenus donnant lieu à un changement du montant du subside déterminé selon l'article 22, alinéa 6, de la loi, le subside est modifié ou
+supprimé. En cas de justes motifs, le service peut toutefois, à la demande du service des prestations complémentaires, ne pas maintenir ce subside.
+Art. 11B(32) Assurés bénéficiaires de prestations complémentaires familiales
 1 En application de l'article 22, alinéa 7, de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997, les bénéficiaires de prestations complémentaires familiales, y
 compris celles d'aide sociale dues en vertu de l'article 3, alinéa 2, lettre c, de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007, ont droit à un subside correspondant :
 a) aux subsides partiels tels que définis par l'article 11, alinéas 1 et 2, du présent règlement, pour les assurés du groupe A;
@@ -219,7 +234,7 @@ lettre b, de la loi d'application de la loi fédérale sur l'assurance-maladie, 
 service des prestations complémentaires au bénéficiaire.
 3 Au cas où le bénéficiaire cesse d'avoir droit aux prestations complémentaires familiales en cours d'année, il continue à bénéficier, jusqu'à la fin de l'année en cours, des subsides
 visés à l'alinéa 1. En cas de justes motifs, le service peut, à la demande du service des prestations complémentaires, ne pas maintenir ce subside.
-Art. 11B(23) Autres assurés au bénéfice de prestations de l'Etat (23)
+Art. 11C(32) Autres assurés au bénéfice de prestations de l'Etat (23)
 1 Les bénéficiaires de prestations de l’Hospice général obtiennent le subside partiel maximum, tel que défini à l’article 11, alinéas 1 à 3, du présent règlement ainsi qu’un complément
 destiné à couvrir le solde de la prime d’assurance-maladie obligatoire des soins, défini par l’article 21, alinéa 2, lettre c, de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars
 2007. Toutefois, ce complément ne peut dépasser le montant de la prestation d’aide sociale calculé par l’Hospice général en application de la loi précitée.(22)
@@ -236,7 +251,7 @@ b) les personnes visées à l’article 11, alinéa 4, lettres c et e, de la loi
 c) les enfants pris en charge par le service de protection des mineurs dont les parents sont bénéficiaires de prestations d’aide sociale. (22)
 6 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire en vertu de l’alinéa 5, il peut exceptionnellement couvrir la prime effective facturée par l’assureur jusqu’au prochain
 terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur.
-Art. 11C(23) Attribution des subsides
+Art. 11D(32) Attribution des subsides
 1 Est considérée comme dernière taxation au sens de l'article 23, alinéa 1, de la loi, la taxation définie à l'article 9 de la loi sur le revenu déterminant unifié, du 19 mai 2005. Les
 situations visées par les articles 13B à 13E du présent règlement sont réservées.(27)
 2 Lorsque la taxation est notifiée après le 30 novembre de l'année d'ouverture du droit aux subsides, ceux-ci sont accordés, en application de l'article 4, alinéa 2, du règlement
@@ -265,6 +280,7 @@ de l'Union européenne ainsi que pour l’Islande et la Norvège, en vertu de l�
 faveur des rentiers qui résident dans un Etat membre de la Communauté européenne, en Islande ou en Norvège, du 3 juillet 2001.
 6 Les situations visées par les articles 13B à 13E du présent règlement sont réservées.
 Art. 13A(26) Nouveaux assurés : revenu déterminant et droit aux subsides
+
 1 Les personnes nouvellement assujetties à l'assurance obligatoire des soins dans le canton de Genève, domiciliées à l'étranger ou arrivant dans le canton, peuvent solliciter l'octroi de
 subsides par une demande écrite adressée au service.
 2 Le droit au subside est calculé sur la base du revenu brut du groupe familial de l’année d’ouverture du droit aux subsides, multiplié par le coefficient figurant à l’article 4, alinéa 2, du
@@ -278,7 +294,6 @@ Etat membre de l'Union européenne ainsi que pour l’Islande et la Norvège, en
 l’assurance-maladie en faveur des rentiers qui résident dans un Etat membre de la Communauté européenne, en Islande ou en Norvège, du 3 juillet 2001. (31)
 5 Les demandes doivent être adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. (31)
 Art. 13B(26) Aggravation de la situation
-
 1 Les assurés non bénéficiaires de subsides et les assurés bénéficiant de subsides en application de l'article 10B, alinéa 3, du présent règlement dont la situation économique s’est
 durablement et notablement aggravée entre l’année de référence pour l’octroi des subsides et l’année d’ouverture du droit aux subsides peuvent solliciter l’octroi de ces derniers par une
 demande écrite adressée au service.
@@ -348,6 +363,7 @@ Les données visées aux articles 14A et 14B, alinéas 1, lettre a, et 4, du pr�
 en place dans le cadre de l’article 65, alinéa 2, de la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
 
 Chapitre IV(7) Voies de droit et assistance juridique gratuite
+
 Art. 15(12) Procédure d'opposition
 1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel auprès de l'organe d'exécution qui a rendu la décision (ci-après : l'organe d'exécution).
 2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, l'organe d'exécution consigne l'opposition dans un procès-verbal signé par
@@ -360,7 +376,6 @@ Art. 16(7) Effet suspensif
 2 L'organe d'exécution peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai. (12)
 Art. 17(12) Décision sur opposition
 1 L'organe d'exécution n'est pas lié par les conclusions de l'opposant. Il peut modifier la décision à l'avantage ou au détriment de l'opposant.
-
 2 Si l'organe d'exécution envisage de modifier la décision au détriment de l'opposant, il donne à celui-ci l'occasion de retirer son opposition.
 Art. 18(7) Assistance juridique gratuite
 1 L'assistance juridique gratuite mentionnée à l'article 38, alinéa 1, de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG
@@ -482,6 +497,10 @@ Entrée en vigueur
 06.05.2015
 27.05.2015
 
+01.06.2016
+
+01.07.2016
+
 Modifications :
 1. n.t. : 11/2
 2. n.t. : 11/2
@@ -526,3 +545,4 @@ n.t. : 10/7, 11C/1, 12 (note), 12/2, 13, 13C/3, 13D, 13E
 30. n.t. : 1/2
 31. n. : 9, 9A, (d.: 13A/3-4 >> 13A/4-5) 13A/3;
 n.t. : 10/7b, 13, 13A/2, 13B/4, 13E/1, 13E/3
+32. n. : (d.: 11A-11C >> 11B-11D) 11A
