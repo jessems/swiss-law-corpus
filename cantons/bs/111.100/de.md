@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "111.100"
 title: "Verfassung des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-02-29"
-source: "https://www.lexfind.ch/tolv/13605/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/13606/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3293"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verfassung
 
 Verfassung des Kantons Basel-Stadt 1)
-Vom 23. März 2005 (Stand 29. Februar 2016)
+Vom 23. März 2005 (Stand 1. Juli 2016)
 In Verantwortung gegenüber der Schöpfung und im Wissen um die
 Grenzen menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende Verfassung:
 
@@ -1519,7 +1519,7 @@ Das Plenum des Grossen Rates und seine Kommissionen sind beschlussfähig, wenn d
 Organisation und Geschäftsordnung
 
 Das Gesetz regelt die Organisation und die Geschäftsordnung des
-Grossen Rates sowie den Verkehr mit dem Regierungsrat, dem Appellationsgericht und der Ombudsstelle.
+Grossen Rates sowie den Verkehr mit dem Regierungsrat, den Gerichten und der Ombudsstelle. 11)
 2
 Ausführende Bestimmungen zu seiner Organisation und Geschäftsordnung kann der Grosse Rat durch Grossratsbeschluss erlassen.
 1
@@ -1565,6 +1565,18 @@ Der Regierungsrat fasst seine Beschlüsse als Kollegialbehörde.
 Das Gesetz kann Aufgaben auf die zuständigen Mitglieder des Regierungsrates und auf die Departemente übertragen.
 1
 
+11)
+
+§ 99 Abs. 1 in der Fassung des GRB vom 3. 6. 2015, angenommen in der
+Volksabstimmung vom 15. 11. 2015 (wirksam seit 1. 7. 2016, Geschäftsnr.
+14.0147). Die eidgenössische Gewährleistung liegt noch nicht vor.
+
+22
+
+111.100
+
+Verfassung
+
 § 104.
 
 Regierungsobliegenheiten
@@ -1574,16 +1586,7 @@ insbesondere:
 a)
 die Entwicklung in Staat und Gesellschaft verfolgt und aufgrund seiner Beurteilung der Lage die Ziele, das Vorgehen
 und die Umsetzung des kantonalen und kommunalen Handelns bestimmt,
-1
-
-22
-
-111.100
-
-Verfassung
-
 b)
-
 die kantonalen und kommunalen Tätigkeiten plant und koordiniert,
 c)
 regelmässig die künftige Regierungstätigkeit festlegt und
@@ -1593,6 +1596,8 @@ den Kanton und die Stadt Basel nach innen und aussen vertritt.
 2
 Der Regierungsrat lässt sich in Fragen der nachhaltigen Entwicklung
 von unabhängigen Fachleuten beraten.
+1
+
 § 105.
 
 Rechtsetzung
@@ -1638,7 +1643,12 @@ Er verwaltet das Finanzvermögen des Kantons und verfügt darüber,
 soweit seine Befugnisse nicht durch das Gesetz eingeschränkt werden.
 1
 
+23
+
+111.100
 § 108.
+
+Kantonsverfassung
 
 Leitung der Verwaltung
 
@@ -1648,18 +1658,11 @@ Er sorgt für eine rechtmässige, wirksame und bürgernahe Verwaltungstätigkeit
 die zweckmässige Organisation.
 3
 Er sorgt für einfache und rasche Verwaltungsabläufe.
-1
-
-23
-
-111.100
-
-Kantonsverfassung
-
+4
 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsrekurse.
 5
 Er versagt Bestimmungen die Anwendung, wenn sie dem Bundesrecht oder kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
-4
+1
 
 § 109.
 
@@ -1685,7 +1688,7 @@ vorbehalten ist,
 c)
 die Wahlen, soweit sie nicht anderen Organen übertragen
 sind,
-d) 11) die Verleihung des Kantonsbürgerrechts,
+d) 12) die Verleihung des Kantonsbürgerrechts,
 e)
 die jährliche Rechenschaftsablage über alle Teile der kantonalen Verwaltung zuhanden des Grossen Rates,
 f)
@@ -1709,14 +1712,9 @@ Departement vor.
 4
 Der Regierungsrat regelt die Stellvertretung des Präsidiums und der
 Departementsleitungen.
-5
-Durch Gesetz können selbstständige Verwaltungsbetriebe geschaffen
-werden.
-6
-Das Gesetz regelt die Anstellung des Personals der kantonalen Verwaltung.
 1
 
-11)
+12)
 
 § 110 Abs. 1 lit. d in der Fassung des GRB vom 21. 9. 2011, angenommen in
 der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
@@ -1729,6 +1727,12 @@ Ständerats vom 29. 2. 2016 und des Nationalrats vom 3. 3. 2016 (publiziert am
 111.100
 
 Verfassung
+
+Durch Gesetz können selbstständige Verwaltungsbetriebe geschaffen
+werden.
+6
+Das Gesetz regelt die Anstellung des Personals der kantonalen Verwaltung.
+5
 
 VI.4. Richterliche Behörden
 § 112.
@@ -1761,13 +1765,13 @@ Durch Gesetz können Verwaltungsstrafbefugnisse auch auf die Verwaltungsbehörde
 
 § 115.
 
-Verwaltungsgerichtsbarkeit
+Verwaltungsgerichtsbarkeit 13)
 
-Die Verwaltungsgerichtsbarkeit obliegt dem Sozialversicherungsgericht, den vom Gesetz vorgesehenen Rekurskommissionen und dem
-Appellationsgericht.
+Die Verwaltungsgerichtsbarkeit obliegt dem Sozialversicherungsgericht, den vom Gesetz vorgesehenen Rekurskommissionen, dem Gericht für fürsorgerische Unterbringung und dem Appellationsgericht.
 1
 
 § 116.
+1
 
 Verfassungsgerichtsbarkeit
 
@@ -1783,7 +1787,18 @@ Beschwerden wegen Missachtung von Inhalt und Zweck einer unformulierten Initiati
 d)
 Streitigkeiten betreffend den Schutz der Autonomie der
 Gemeinden.
-2
+
+13)
+
+§ 115 in der Fassung des GRB vom 3. 6. 2015, angenommen in der Volksab stimmung vom 15. 11. 2015 (wirksam seit 1. 7. 2016, Geschäftsnr. 14.0147). Die
+eidgenössische Gewährleistung liegt noch nicht vor.
+
+25
+
+111.100
+
+Kantonsverfassung
+
 Beim Verfassungsgericht können durch Beschwerde nicht angefochten werden:
 a)
 Verfassungsbestimmungen,
@@ -1795,18 +1810,12 @@ vom Gesetz als Ausnahmen bezeichnete Beschlüsse des
 Grossen Rates und des Regierungsrates,
 d)
 die Dringlicherklärung eines Gesetzes,
-1
-
-25
-
-111.100
 e)
+Beschlüsse, mit denen der Grosse Rat die kantonale Anerkennung von privatrechtlich organisierten Kirchen und Religionsgemeinschaften gewährt oder entzieht.
+2
 
 § 117.
 
-Kantonsverfassung
-
-Beschlüsse, mit denen der Grosse Rat die kantonale Anerkennung von privatrechtlich organisierten Kirchen und Religionsgemeinschaften gewährt oder entzieht.
 Organisation, Verfahren und Aufsicht
 
 Das Appellationsgericht wirkt als oberste kantonale Instanz in zivilrechtlichen, strafrechtlichen, verwaltungsrechtlichen und verfassungsrechtlichen Streitsachen.
@@ -1819,7 +1828,8 @@ gewährleistet sein.
 Das Gesetz kann im Rahmen regionaler Vereinbarungen bestimmte
 Zuständigkeiten in Rechtsstreitigkeiten auf regionale Gerichte übertragen.
 4
-Das Appellationsgericht übt die Aufsicht über alle Gerichte aus.
+Das Appellationsgericht übt die Aufsicht über die unteren Gerichte
+aus. 14)
 5
 Die Gerichte erstatten dem Grossen Rat jährlich Bericht.
 1
@@ -1841,7 +1851,20 @@ Finanzhaushalt und Finanzplanung
 Der Finanzhaushalt des Kantons und der Gemeinden ist sparsam,
 wirtschaftlich sowie konjunktur- und verursachergerecht zu führen
 und auf die Bedürfnisse der Volkswirtschaft auszurichten. Er ist mittelfristig im Gleichgewicht zu halten.
-2
+1
+
+14)
+
+§ 117 Abs. 4 in der Fassung des GRB vom 3. 6. 2015, angenommen in der
+Volksabstimmung vom 15. 11. 2015 (wirksam seit 1. 7. 2016, Geschäftsnr.
+14.0147). Die eidgenössische Gewährleistung liegt noch nicht vor.
+
+26
+
+111.100
+
+Verfassung
+
 Der Kanton und die Gemeinden sorgen für eine umfassende Finanzplanung.
 3
 Das Budget und die Staatsrechnung berücksichtigen die Grundsätze
@@ -1849,7 +1872,7 @@ von Transparenz und Öffentlichkeit.
 4
 Vor der Übernahme einer neuen Aufgabe sind ihre wirtschaftlichen
 und finanziellen Folgen zu ermitteln.
-1
+2
 
 § 120.
 
@@ -1858,16 +1881,9 @@ Schuldenbremse
 Der Kanton sorgt dafür, dass seine Verschuldung im Verhältnis zu
 seiner wirtschaftlichen Leistungsfähigkeit mittelfristig einen vom Gesetzgeber zu definierenden Wert nicht überschreitet. Die nachhaltige
 Entwicklung des Finanzhaushaltes ist dabei zu gewährleisten.
-1
-
-26
-
-111.100
-
-Verfassung
-
-Die jährlichen Ausgaben werden unter Berücksichtigung der Finanzlage und des Grundsatzes einer stabilen Ausgabenentwicklung festgelegt.
 2
+Die jährlichen Ausgaben werden unter Berücksichtigung der Finanzlage und des Grundsatzes einer stabilen Ausgabenentwicklung festgelegt.
+1
 
 § 121.
 1
@@ -1920,8 +1936,6 @@ Finanzkontrolle
 
 Die Aufsicht über die staatlichen Finanzen ist durch unabhängige
 Kontrollorgane sicherzustellen.
-2
-Das Gesetz regelt die Aufsicht über die Verwendung staatlicher Leistungen an Dritte.
 1
 
 27
@@ -1929,6 +1943,9 @@ Das Gesetz regelt die Aufsicht über die Verwendung staatlicher Leistungen an Dr
 111.100
 
 Kantonsverfassung
+
+Das Gesetz regelt die Aufsicht über die Verwendung staatlicher Leistungen an Dritte.
+2
 
 VIII. Kirchen und Religionsgemeinschaften
 VIII.1. Öffentlichrechtlich anerkannte Kirchen und
@@ -1981,8 +1998,6 @@ Wahlrechtes.
 Untergeordnete Körperschaften und Anstalten
 
 Die öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften können in ihren Verfassungen die Gliederung in Kirchgemeinden, Quartiergemeinden oder andere untergeordnete Körperschaften vorsehen.
-2
-Diese sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
 1
 
 28
@@ -1991,13 +2006,15 @@ Diese sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichke
 
 Verfassung
 
+Diese sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
+3
 Die Verfassungen der öffentlichrechtlich anerkannten Kirchen und
 Religionsgemeinschaften bestimmen die Stellung und die Grundzüge
 der Organisation der untergeordneten Körperschaften.
 4
 Die öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften können für ihre Bedürfnisse öffentlichrechtliche Anstalten
 mit eigener Rechtspersönlichkeit errichten.
-3
+2
 
 § 130.
 
@@ -2034,7 +2051,12 @@ Rechtsstellung
 Alle nicht öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften unterstehen dem Privatrecht.
 1
 
+29
+
+111.100
 § 133.
+
+Kantonsverfassung
 
 Kantonale Anerkennung anderer Kirchen und Religionsgemeinschaften
 
@@ -2044,14 +2066,6 @@ a)
 gesellschaftliche Bedeutung haben,
 b)
 den Religionsfrieden und die Rechtsordnung respektieren,
-1
-
-29
-
-111.100
-
-Kantonsverfassung
-
 c)
 über eine transparente Finanzverwaltung verfügen und
 d)
@@ -2063,6 +2077,8 @@ Die kantonale Anerkennung erfolgt mit Beschluss des Grossen Rates. Dieser bedarf
 Grossen Rates. Er unterliegt nicht dem Referendum.
 4
 Der Anerkennungsbeschluss legt die der Kirche oder Religionsgemeinschaft verliehenen Rechte und die von ihr zu erfüllenden Auflagen fest.
+1
+
 § 134.
 
 Entzug der kantonalen Anerkennung
@@ -2100,6 +2116,12 @@ Die Kantonsverfassung kann jederzeit ganz oder teilweise revidiert
 werden.
 1
 
+30
+
+111.100
+
+Verfassung
+
 § 138.
 
 Totalrevision
@@ -2109,12 +2131,6 @@ Totalrevision
 Wird eine Totalrevision beschlossen, so legt der Gesetzgeber innert
 zweier Jahre das entsprechende Verfahren fest.
 1
-
-30
-
-111.100
-
-Verfassung
 
 § 139.
 
@@ -2176,7 +2192,12 @@ Verfassung eingereicht worden sind, gelten die Bestimmungen des
 IRG gemäss der Verfassung vom 2. Dezember 1889.
 1
 
+31
+
+111.100
 § 144.
+
+Kantonsverfassung
 
 Behörden
 
@@ -2184,12 +2205,7 @@ Mitglieder von Behörden bleiben im Amt bis zum Ablauf ihrer nach
 bisherigem Recht bestimmten Amtszeit.
 1
 
-31
-
-111.100
 § 145.
-
-Kantonsverfassung
 
 Grosser Rat
 
@@ -2233,7 +2249,13 @@ Ausgabenbeschlüsse (§ 88 Abs. 2)
 Ausgabenbeschlüsse, die nach bisherigem Recht ohne Leistungsauftrag gefasst wurden, bleiben in Kraft, auch wenn das neue Recht solche Ausgaben an einen Leistungsauftrag bindet.
 1
 
-§ 150. 12)
+32
+
+111.100
+
+Verfassung
+
+§ 150. 15)
 
 Änderung der Kantonsverfassung vom 3. Juni 2015
 
@@ -2241,22 +2263,15 @@ Die laufende Amtsdauer der nach bisherigem Recht gewählten Gerichtspräsidentin
 und Statthalter sowie Richterinnen und Richter wird bis zum Beginn
 der Amtsdauer der nach neuem Recht zu wählenden Gerichtspräsidentinnen und Gerichtspäsidenten sowie Richterinnen und Richter
 verlängert.
-1
-
-12)
-
-§ 150 beigefügt durch GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015, Geschäftsnr. 14.0147). Die
-eidg. Gewährleistung liegt noch nicht vor.
-
-32
-
-Verfassung
-
-111.100
-
+2
 Die laufende Amtsdauer der nach bisherigem Recht gewählten
 Ersatzrichterinnen und Ersatzrichter des Sozialversicherungsgerichts
 wird bis zum Beginn der Amtsdauer der nach neuem Recht zu wählenden Richterinnen und Richter des Sozialversicherungsgerichts verlängert.
-2
+1
+
+15)
+
+§ 150 beigefügt durch GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015, Geschäftsnr. 14.0147). Die
+eidg. Gewährleistung liegt noch nicht vor.
 
 33
