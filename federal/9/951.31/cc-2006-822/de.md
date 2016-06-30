@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Bundesgesetz vom 23. Juni 2006 über die kollektiven Kapitalanlagen (Kollektivanlagengesetz, KAG)"
 short: "KAG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20160101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 951.31
 
 (Kollektivanlagengesetz, KAG)
-vom 23. Juni 2006 (Stand am 1. Januar 2016)
+vom 23. Juni 2006 (Stand am 1. Juli 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 98 Absätze 1 und 2 und 122 Absatz 1
@@ -246,10 +246,10 @@ dite und Zertifikate dürfen in der Schweiz oder von der Schweiz aus an nicht qu
 a.
 
 sie ausgegeben, garantiert oder gleichwertig gesichert werden von:14
-1. einer Bank nach dem Bankengesetz vom 8. November 193415 (BankG);
-2. einer Versicherung nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 200416;
+1. einer Bank nach dem Bankengesetz vom 8. November 193415 (BankG),
+2. einer Versicherung nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 200416,
 3. einem Effektenhändler nach dem Börsengesetz vom 24. März 199517
-(BEHG);
+(BEHG),
 4. einem ausländischen Institut, das einer gleichwertigen prudentiellen
 Aufsicht untersteht;
 
@@ -366,11 +366,12 @@ werden. Die Anlagebedürfnisse der Anlegerinnen und Anleger werden in gleichmäs
 Rechtsform und Adressatenkreis bestimmen. Er kann kollektive Kapitalanlagen für
 einen einzigen qualifizierten Anleger (Einanlegerfonds) gemäss Artikel 10 Absatz 3
 Buchstaben b und c zulassen.22
-4 Bei
+4 Bei Einanlegerfonds können die Fondsleitung und die Investmentgesellschaft mit
+variablem Kapital (SICAV) die Anlageentscheide an die einzige Anlegerin oder an
+den einzigen Anleger delegieren. Die FINMA kann diesen von der Pflicht befreien,
+sich einer anerkannten Aufsicht nach Artikel 31 Absatz 3 beziehungsweise Artikel
+36 Absatz 3 zu unterstellen.23
 
-Einanlegerfonds können die Fondsleitung und die SICAV die Anlageentscheide an die einzige Anlegerin oder an den einzigen Anleger delegieren. Die
-FINMA kann diesen von der Pflicht befreien, sich einer anerkannten Aufsicht nach
-Artikel 31 Absatz 3 beziehungsweise Artikel 36 Absatz 3 zu unterstellen.23
 Art. 8
 
 Offene kollektive Kapitalanlagen
@@ -378,8 +379,7 @@ Offene kollektive Kapitalanlagen
 1 Offene
 
 kollektive Kapitalanlagen weisen entweder die Form des vertraglichen
-Anlagefonds (Art. 25 ff.) oder die Form der Investmentgesellschaft mit variablem
-Kapital (SICAV, Art. 36 ff.) auf.
+Anlagefonds (Art. 25 ff.) oder die Form der SICAV (Art. 36 ff.) auf.
 
 2 Bei
 
@@ -524,7 +524,7 @@ Schutz vor Verwechslung oder Täuschung
 Täuschung Anlass geben, insbesondere nicht in Bezug auf die Anlagen.
 2 Bezeichnungen wie «Anlagefonds», «Investmentfonds», «Investmentgesellschaft
 
-mit variablem Kapital», «SICAV», «Kommanditgesellschaft für kollektive Kapitalanlagen», «KGK», «Investmentgesellschaft mit festem Kapital» und «SICAF»
+mit variablem Kapital», «SICAV», «Kommanditgesellschaft für kollektive Kapitalanlagen», «KmGK», «Investmentgesellschaft mit festem Kapital» und «SICAF»
 dürfen nur für die entsprechenden, diesem Gesetz unterstellten kollektiven Kapitalanlagen verwendet werden.31
 
 3. Kapitel: Bewilligung und Genehmigung
@@ -564,8 +564,8 @@ f.34 der Vermögensverwalter kollektiver Kapitalanlagen;
 
 8
 
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
+Fassung gemäss Ziff. III des BG vom 25. Sept. 2015 (Firmenrecht), in Kraft seit
+1. Juli 2016 (AS 2016 1507; BBl 2014 9305).
 Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 (AS 2013 585; BBl 2012 3639).
 Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
@@ -1296,7 +1296,7 @@ Art. 36
 
 Begriff und Aufgaben64
 
-1 Die Investmentgesellschaft mit variablem Kapital (SICAV) ist eine Gesellschaft:
+1 Die SICAV ist eine Gesellschaft:
 
 a.
 
@@ -2695,7 +2695,7 @@ Art. 101113
 
 Firma
 
-Die Firma der Gesellschaft muss die Bezeichnung der Rechtsform oder deren Abkürzung KGK enthalten.
+Die Firma der Gesellschaft muss die Bezeichnung der Rechtsform oder deren Abkürzung KmGK enthalten.
 Art. 102
 
 Gesellschaftsvertrag und Prospekt
@@ -2758,8 +2758,8 @@ Anlagen
 113
 
 SR 220
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
+Fassung gemäss Ziff. III des BG vom 25. Sept. 2015 (Firmenrecht), in Kraft seit
+1. Juli 2016 (AS 2016 1507; BBl 2014 9305).
 
 39
 
@@ -2848,9 +2848,9 @@ Art. 110
 
 Begriff
 
-1 Die Investmentgesellschaft mit festem Kapital (SICAF) ist eine Aktiengesellschaft
+1 Die SICAF ist eine Aktiengesellschaft im Sinne des Obligationenrechts115 (Art.
 
-im Sinne des Obligationenrechts115 (Art. 620 ff. OR):
+620 ff. OR):
 a.
 
 deren ausschliesslicher Zweck die kollektive Kapitalanlage ist;
@@ -3422,8 +3422,7 @@ Beschwerde
 1 Im Konkursverfahren können die Gläubiger und Eigner eines von Artikel 137
 
 Absatz 1 erfassten Bewilligungsträgers lediglich gegen Verwertungshandlungen
-Beschwerde führen. Die Beschwerde nach Artikel 17 des Bundesgesetzes vom
-11. April 1889157 über Schuldbetreibung und Konkurs ist ausgeschlossen.
+Beschwerde führen. Die Beschwerde nach Artikel 17 SchKG157 ist ausgeschlossen.
 2 Beschwerden
 
 im Konkursverfahren haben keine aufschiebende Wirkung. Die
@@ -3802,7 +3801,7 @@ Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 (AS 2013 585; BBl 2012 3639).
 Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-eingefügt durch Ziff. I 6 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten
+Eingefügt durch Ziff. I 6 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten
 Empfehlungen der Groupe d'action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389;
 BBl 2014 605).
 Aufgehoben durch Anhang Ziff. 9 des Finanzmarktinfrastrukturgesetzes vom
