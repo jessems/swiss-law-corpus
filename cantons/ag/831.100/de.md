@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.100"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.100/versions/2161/show_as_json"
+version: "2016-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.100/versions/2255/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/70"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenver
 
 (EG AHVG/IVG)
 
-Vom 15.03.1994 (Stand 01.01.2016)
+Vom 15.03.1994 (Stand 01.07.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -117,17 +117,11 @@ beschliesst:
 
 <sup>2</sup> Die Leitung der IV-Stelle verkehrt bei der Aufgabenerfüllung direkt mit den Bundesbehörden.
 
-# 1<sup>bis</sup>. Kantonales Schiedsgericht gemäss IVG \*
+# 1<sup>bis</sup>. … \*
 
-###### § 12a \* Zusammensetzung und Wahl
+###### § 12a \* …
 
-<sup>1</sup> Das Schiedsgericht besteht aus der Präsidentin oder dem Präsidenten des Versicherungsgerichts (Vorsitz) und zwei oder vier Mitgliedern, die vom Regierungsrat von Fall zu Fall nach Anhören der Beteiligten paritätisch bestellt werden*.*
-
-<sup>2</sup> Eine Obergerichtsschreiberin oder ein Obergerichtsschreiber erledigt die Gerichtsschreiberarbeiten; die Obergerichtskanzlei besorgt die Kanzleigeschäfte*.*
-
-###### § 12b \* Verfahren
-
-<sup>1</sup> Das Verfahren richtet sich nach den Vorschriften über das Klageverfahren vor Versicherungsgericht.
+###### § 12b \* …
 
 # 2. Verschiedene Bestimmungen
 
@@ -216,6 +210,9 @@ Bd. 14 S. 685
 | 30.06.2015 | 01.01.2016 | § 5 Abs. 2<sup>bis</sup> | eingefügt | 2015/6-10 |
 | 30.06.2015 | 01.01.2016 | § 7 Abs. 1 | geändert | 2015/6-10 |
 | 30.06.2015 | 01.01.2016 | § 8 Abs. 1 | geändert | 2015/6-10 |
+| 15.12.2015 | 01.07.2016 | Titel 1<sup>bis</sup>. | aufgehoben | 2016/3-14 |
+| 15.12.2015 | 01.07.2016 | § 12a | aufgehoben | 2016/3-14 |
+| 15.12.2015 | 01.07.2016 | § 12b | aufgehoben | 2016/3-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -240,8 +237,11 @@ Bd. 14 S. 685
 | § 10 Abs. 2 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
 | § 11 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
 | Titel 1<sup>bis</sup>. | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 371 |
+| Titel 1<sup>bis</sup>. | 15.12.2015 | 01.07.2016 | aufgehoben | 2016/3-14 |
 | § 12a | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 371 |
+| § 12a | 15.12.2015 | 01.07.2016 | aufgehoben | 2016/3-14 |
 | § 12b | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 371 |
+| § 12b | 15.12.2015 | 01.07.2016 | aufgehoben | 2016/3-14 |
 | § 14 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 572 |
 | § 15 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 371 |
 | § 16 | 26.06.2007 | 01.01.2008 | aufgehoben | 2007 S. 336 |
