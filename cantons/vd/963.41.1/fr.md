@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "963.41.1"
 title: "RÈGLEMENT d'application de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels"
 lang: "fr"
-version: "2013-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a69c3acf-d055-48e5-8aa2-8aac8d2246ed/html"
+version: "2016-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7f5e1397-84bf-4c3b-ba31-8e8b42371fe2/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20188"
 format: "portal-html"
 ---
@@ -71,7 +71,9 @@ arrête
 
 ###### Art. 8[^5]
 
-<sup>1</sup> Par éléments naturels, il faut entendre une action naturelle, soudaine et imprévisible d'une violence extraordinaire, dont on ne peut se prémunir par des mesures de précaution raisonnablement exigibles.
+<sup>1</sup> Par éléments naturels, il faut entendre une action naturelle, soudaine et imprévisible d'une violence extraordinaire, dont on ne peut se prémunir par des mesures de précaution raisonnablement exigibles. Cette définition n'est pas applicable aux dolines et glissements de terrain.
+
+<sup>2</sup> Par dolines et glissements de terrain, il faut entendre une action naturelle d'une violence extraordinaire, dont on ne peut se prémunir par des mesures de précaution raisonnablement exigibles.
 
 ###### Art. 9
 
