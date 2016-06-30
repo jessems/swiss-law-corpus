@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20160501-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ obligatoire des soins en cas de maladie
 832.112.31
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er mai 2016)
+du 29 septembre 1995 (Etat le 1er juillet 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 33, 36, al. 1, 54, al. 2 à 4, 59a, 62, 65, al. 3, 65b, al. 3, 65f, al. 5, 65g, al. 3,
@@ -1231,47 +1231,43 @@ Vaccination contre la varicelle
 
 Selon le Plan de vaccination 2015.
 
-k.
+k.84
 
 Vaccination contre le
 papillomavirus humain (HPV)
 
-1. Selon les recommandations de
-l’OFSP et de la CFV de juin 2007
-(Bulletin de l’OFSP 25/200784):
-a. vaccination générale des filles en
-âge scolaire;
-b. vaccination des filles et des
-jeunes femmes de 15 à 26 ans.
-Cette disposition est applicable
-jusqu’au 31 décembre 2017.
+1. Selon le Plan de vaccination 2016:
+a. vaccination de base des filles de
+11 à 14 ans;
+b. vaccination des filles et
+des jeunes femmes de 15 à 26
+ans. Cette disposition est applicable jusqu’au 31 décembre 2017.
+c. vaccination complémentaire pour
+les garçons et les jeunes hommes
+de 11 à 26 ans.
 
 En cas d’indication professionnelle, la
 vaccination n’est pas prise en charge par
 l’assurance.
 
-2. Vaccination dans le cadre de
-programmes cantonaux de
-vaccination qui doivent satisfaire aux
-exigences minimales suivantes:
+2. Vaccination dans le cadre de programmes cantonaux de vaccination
+qui doivent satisfaire aux exigences
+minimales suivantes:
 a. l’information des groupes cibles
 et de leurs parents/représentants
 légaux sur la disponibilité des
 vaccins et les recommandations
-de l’OFSP et de la CFV est
-assurée;
-b. l’achat des vaccins s’effectue de
-manière centralisée;
-c. la vaccination complète (schéma
-de vaccination selon les
-recommandations de l’OFSP et de
-la CFV) est visée;
-d. les prestations et les obligations
+de l’OFSP et de la CFV est assurée;
+b. la vaccination complète est visée;
+c. les prestations et les obligations
 des responsables du programme,
-des médecins chargés de la
-vaccination et des assureursmaladie sont définies;
-e. la collecte des données, le
+des médecins chargés de la vaccination et des assureurs-maladie
+sont définies;
+d. la collecte des données, le
 décompte, les flux informatif et
+financier sont réglés.
+3. Aucune franchise n’est prélevée sur
+cette prestation. Une somme
 82
 83
 84
@@ -1282,7 +1278,8 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 16 mai 2014, en vigueur depuis
 1er juil. 2014 (RO 2014 1251).
 Nouvelle teneur selon le ch. I de l’O du DFI du 16 mai 2014, en vigueur depuis le
 1er juil. 2014 (RO 2014 1251).
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref
+Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2015 5125).
 
 832.112.31
 
@@ -1292,9 +1289,7 @@ Mesure
 
 Conditions
 
-financier sont réglés.
-3. Aucune franchise n’est prélevée sur
-cette prestation.
+forfaitaire est accordée pour la vaccination (vaccin compris).
 l.85
 
 Vaccination contre l’hépatite A
@@ -3749,7 +3744,7 @@ modification du 4 avril 2007 sont examinées conformément au droit antérieur.
 237
 
 RO 2003 5283
-Ce règlement n'est publié ni au RO ni au RS. Il peut être consulté à l’Office fédéral des
+Ce règlement n’est publié ni au RO ni au RS. Il peut être consulté à l’Office fédéral des
 assurances sociales, Effingerstrasse 20, 3003 Berne.
 RO 2006 21
 RO 2006 2957
@@ -3766,7 +3761,7 @@ Cette mod. entre en vigueur le 1er avril 2007.
 
 Assurance en cas de maladie et d’accidents
 
-Dispositions transitoires de la modification du 19 septembre 2007238
+Dispositions transitoires de la modification du 21 septembre 2007238
 1 L’OFSP réexamine les prix de fabrique des préparations originales inscrites dans la
 
 liste des spécialités entre le 1er janvier 1993 et le 31 décembre 2002 et ceux des
@@ -7235,8 +7230,6 @@ O sur les prestations de l’assurance des soins
 
 Mesure
 
-832.112.31
-
 Obligatoire- Conditions
 ment à la
 charge de
@@ -7273,6 +7266,18 @@ vaporisant
 Oui
 Lithotripsie de
 ptyalolithes
+
+8
+Psychiatrie
+Traitement de la
+toxicomanie
+– ambulatoire
+Oui
+– hospitalier
+
+832.112.31
+
+Oui
 
 Décision
 valable à
@@ -7323,6 +7328,10 @@ en moyenne 30 premiers traitements par année).
 1.1.2000/
 1.1.2001/
 1.1.2004
+25.3.1971
+
+Réduction des prestations possible en cas de faute
+grave de l’assuré.
 
 93
 
@@ -7337,8 +7346,6 @@ ment à la
 charge de
 l’assurance
 
-8
-Psychiatrie
 Traitement de
 Oui
 substitution en cas de
@@ -7391,6 +7398,8 @@ l’indication;
 établissement de rapports à l’intention
 de l’assureur-maladie;
 – mise en œuvre et exécution du
+traitement de substitution;
+– remise surveillée de la substance ou de
 
 Décision
 valable à
@@ -7430,8 +7439,6 @@ Décision
 valable à
 partir du
 
-traitement de substitution;
-– remise surveillée de la substance ou de
 la préparation, pour autant que celle-ci
 ne se fasse pas par l’intermédiaire d’un
 pharmacien;
@@ -7465,39 +7472,36 @@ du médecin responsable;
 compétente selon le ch. 1.
 5. Des rémunérations forfaitaires peuvent être
 convenues pour le traitement de substitution.
-Traitement de la
-toxicomanie
-– ambulatoire
-
-25.3.1971
-Oui
-
-– hospitalier
-Oui
+Sevrage des opiacés Non
+ultra-court (SOUC)
+sous sédation
+profonde
 Sevrage des opiacés Non
 ultra-court (SOUC)
 sous anesthésie
 générale
-Non
-Musicothérapie
-9
+Sevrage des opiacés Non
+en traitement
+ambulatoire selon la
+méthode ESCAPE
+(Endorphine
+Stimulated Clean &
+Addiction Personality
+Enhancement)
+Oui
+Psychothérapie de
+groupe
 
-Réduction des prestations possible en cas de faute
-grave de l’assuré.
+1.1.2001
+
 1.1.1998
 
-11.12.1980
+1.1.1999
 
-Radiologie
+Selon les art. 2 et 3 OPAS.
 
-9.1
-Radiodiagnostic
-Tomographie axiale Oui
-computérisée (CTscan)
-
-Pas d’examen de routine (screening).
-
-15.11.1979
+25.3.1971/
+1.1.1996
 
 95
 
@@ -7512,6 +7516,47 @@ ment à la
 charge de
 l’assurance
 
+Relaxation selon la Oui
+méthode
+d’Ajuriaguerra
+Thérapie par le jeu et Oui
+la peinture chez
+l’enfant
+Psychodrame
+Oui
+Contrôle de la
+thérapie par vidéo
+Musicothérapie
+9
+
+Dans le cabinet du médecin ou dans un hôpital
+sous surveillance directe du médecin.
+
+22.3.1973
+
+Pratiquée par le médecin ou sous sa surveillance
+directe.
+
+7.3.1974
+
+Non
+
+13.5.1976/
+1.1.1996
+16.2.1978
+
+Non
+
+11.12.1980
+
+Selon les art. 2 et 3 OPAS.
+
+Radiologie
+
+9.1
+Radiodiagnostic
+Tomographie axiale Oui
+computérisée (CTscan)
 Ostéodensitométrie
 – par
 Oui
@@ -7530,10 +7575,16 @@ applicables au tissu
 osseux:
 – marqueurs de la Non
 résorption osseuse
-– marqueurs de la Non
-formation osseuse
-Mammographie
-Oui
+
+96
+
+Décision
+valable à
+partir du
+
+Pas d’examen de routine (screening).
+
+15.11.1979
 
 – Ostéoporose cliniquement manifeste et après
 une fracture provoquée par un traumatisme
@@ -7575,31 +7626,9 @@ tous les deux ans.
 
 Pour la détection précoce du risque de fractures
 liés à l’ostéoporose
-Pour la détection précoce du risque de fractures
-liés à l’ostéoporose
-Pour le diagnostic en cas de forte suspicion
-clinique de pathologie mammaire.
-
-9.2
-Autres procédés d’imagerie
-Oui
-Résonance
-magnétique nucléaire
-(IRM)
-
-96
-
-Décision
-valable à
-partir du
 
 1.1.2003/
 1.8.2006
-1.1.2003/
-1.8.2006
-1.1.2008
-
-1.1.1999
 
 O sur les prestations de l’assurance des soins
 
@@ -7610,13 +7639,15 @@ ment à la
 charge de
 l’assurance
 
-Tomographie par
+– marqueurs de la Non
+formation osseuse
+Mammographie
 Oui
-émission de positrons
-(TEP, TEP/TC)
 
-278
-279
+Pour la détection précoce du risque de fractures
+liés à l’ostéoporose
+Pour le diagnostic en cas de forte suspicion
+clinique de pathologie mammaire.
 
 832.112.31
 
@@ -7624,12 +7655,27 @@ Décision
 valable à
 partir du
 
-1.1.1994/
+1.1.2003/
+1.8.2006
+1.1.2008
+
+9.2
+Autres procédés d’imagerie
+Oui
+1.1.1999
+Résonance
+magnétique nucléaire
+(IRM)
+Tomographie par
+Oui
 Dans des centres qui satisfont aux directives
+1.1.1994/
+émission de positrons
 administratives du 20 juin 2008 de la Société
 1.4.1994/
-suisse de médecine nucléaire (SSMN)278.
 1.1.1997/
+(TEP, TEP/TC)
+suisse de médecine nucléaire (SSMN)278.
 1.1.1999/
 a) Au moyen de F-2-Fluoro-Deoxy-Glucose
 1.1.2001/
@@ -7672,21 +7718,9 @@ pour l’indication suivante:
 Pour examiner la perfusion du myocarde
 (au repos et à l’effort) en vue d’évaluer
 l’ischémie du myocarde.
-1.7.2013
-c) Au moyen de rubidium 82, seulement pour
-l’indication suivante:
-Pour examiner la perfusion du myocarde (au
-repos et à l’effort) en vue d’évaluer l’ischémie
-du myocarde.
-d) Au moyen de 18F-Fluorocholine,
-1.7.2014
-jusqu’au
-En cours d’évaluation pour les indications
-31.12.2017
-suivantes:
-Pour examen d’une récidive biochimique
-démontrée (élévation du PSA) d’un carcinome
-prostatique.
+
+278
+279
 
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref
@@ -7713,29 +7747,41 @@ Oui
 impulsionnelle du
 foie
 
+Décision
+valable à
+partir du
+
+1.7.2013
+c) Au moyen de rubidium 82, seulement pour
+l’indication suivante:
+Pour examiner la perfusion du myocarde (au
+repos et à l’effort) en vue d’évaluer l’ischémie
+du myocarde.
+d) Au moyen de 18F-Fluorocholine,
+1.7.2014
+jusqu’au
+En cours d’évaluation pour les indications
+31.12.2017
+suivantes:
+Pour examen d’une récidive biochimique
+démontrée (élévation du PSA) d’un carcinome
+prostatique.
+1.1.2016
 e) Au moyen de 18F Ethyl-Thyrosine (FET)
 Pour les indications suivantes:
 A des fins d’évaluation dans le cas des tumeurs
 cérébrales et de réévaluation dans le cas des
 tumeurs cérébrales malignes
-a) Au moyen de 18F-Fluoride
-b) Au moyen de 18F-Florbetapir
-c) Avec d’autres isotopes que F-2-FluoroDeoxy-Glucose (FDG), 18F-Fluorocholine,
-N-13 Ammoniaque, rubidium 82 ou 18FEthyl-Thyrosine (FET)
-
-Décision
-valable à
-partir du
-
-1.1.2016
-
 1.1.2013/
+a) Au moyen de 18F-Fluoride
 1.7.2014/
+b) Au moyen de 18F-Florbetapir
 1.1.2015/
 1.1.2011/
-1.1.2016
+c) Avec d’autres isotopes que F-2-Fluoro1.1.2016
+Deoxy-Glucose (FDG), 18F-Fluorocholine,
+N-13 Ammoniaque, rubidium 82 ou 18FEthyl-Thyrosine (FET)
 1.7.2002
-
 Pour le diagnostic et le suivi en cas de fibrose ou
 de cirrhose hépatique (par ex. par hépatite virale,
 prise régulière de toxines hépatiques).
@@ -7759,8 +7805,8 @@ a) Mélanomes intraoculaires.
 faisceau de protons
 b) Lorsqu’il n’est pas possible de procéder à une
 1.1.2002/
-1.7.2002/
 irradiation suffisante par faisceau de photons
+1.7.2002/
 1.8.2007/
 du fait d’une trop grande proximité d’organes
 1.1.2011/
@@ -7776,6 +7822,39 @@ lymphoépithéliome, carcinome
 mucoépidermoïde, esthésioneuroblastome,
 sarcomes des parties molles et ostéosarcomes,
 carcinomes non différenciés, tumeurs rares
+
+98
+
+O sur les prestations de l’assurance des soins
+
+Mesure
+
+Obligatoire- Conditions
+ment à la
+charge de
+l’assurance
+
+Non
+
+Radiochirurgie
+(LINAC, couteau
+gamma)
+
+Oui
+
+Oui
+
+Radiochirurgie par
+LINAC
+
+832.112.31
+
+Oui
+
+Décision
+valable à
+partir du
+
 telles que les paragangliomes)
 – tumeurs du cerveau et des méninges (gliomes
 de bas grade, 1 ou 2; méningiomes)
@@ -7786,36 +7865,9 @@ colonne vertébrale, du tronc et des extrémités
 Prise en charge seulement si l’assureur a donné
 préalablement une garantie spéciale et avec
 l’autorisation expresse du médecin-conseil.
-
-98
-
-O sur les prestations de l’assurance des soins
-
-Mesure
-
-Radiochirurgie
-(LINAC, couteau
-gamma)
-
-832.112.31
-
-Obligatoire- Conditions
-ment à la
-charge de
-l’assurance
-
-Décision
-valable à
-partir du
-
-Non
-
 – Radiothérapie postopératoire du cancer du sein 1.7.2012/
 15.7.2015
 – Toutes les autres indications
-
-Oui
-
 Indications:
 – neurinome du nerf acoustique
 – récidive d’adénome hypophysaire ou de
@@ -7842,22 +7894,65 @@ maximum de 25 cm3 ou ne dépassant pas un
 diamètre de 3,5 cm, lorsque la localisation de
 la tumeur ne permet pas de l’opérer.
 
-Oui
-
 1.1.1996
 
 1.1.1996/
 1.7.2012
 
-Radiochirurgie par
-LINAC
+1.1.1999/
+1.1.2000/
+1.1.2003
 
-Oui
+99
+
+832.112.31
+
+Assurance en cas de maladie et d’accidents
+
+Mesure
+
+Obligatoire- Conditions
+ment à la
+charge de
+l’assurance
 
 Radiochirurgie par
 couteau gamma
 
 Non
+
+Oui
+Implantation de
+marqueurs en or
+Injection d’hydrogel àNon
+base de polyéthylène
+glycol
+Radiothérapie
+Oui
+interstitielle sélective
+(SIRT) recourant à
+des microsphères en
+résine chargées en
+yttrium 90
+
+Embolisation de
+fibrome de l’utérus
+
+Oui
+
+Discectomie
+Non
+percutanée par
+fluoroscopie et
+contrôle CT
+Non
+Implantation
+transpérinéale d’un
+ballon biodégradable
+
+Décision
+valable à
+partir du
 
 – métastases cérébrales d’un volume maximum
 de 25 cm3 ou d’un diamètre ne dépassant pas
@@ -7875,61 +7970,9 @@ la tumeur ne permet pas de l’opérer.
 1.4.2003/
 1.7.2011
 
-Implantation de
-marqueurs en or
-
-Oui
-
 Pour le traitement de la prostate par marquage
 
 1.8.2008
-
-1.1.1999/
-1.1.2000/
-1.1.2003
-
-99
-
-832.112.31
-
-Mesure
-
-Assurance en cas de maladie et d’accidents
-
-Obligatoire- Conditions
-ment à la
-charge de
-l’assurance
-
-Injection d’hydrogel àNon
-base de polyéthylène
-glycol
-Oui
-Radiothérapie
-interstitielle sélective
-(SIRT) recourant à
-des microsphères en
-résine chargées en
-yttrium 90
-
-Embolisation de
-fibrome de l’utérus
-
-Oui
-
-Discectomie
-Non
-percutanée par
-fluoroscopie et
-contrôle CT
-Implantation
-Non
-transpérinéale d’un
-ballon biodégradable
-
-Décision
-valable à
-partir du
 
 Comme dispositif d’éloignement entre la prostate
 et le rectum en cas de radiothérapie de la prostate
@@ -7968,10 +8011,10 @@ prostate.
 
 10
 Médecine complémentaire
+1.7.1999/
 Acupuncture
 Oui
 Pratiquée par des médecins titulaires d’une
-1.7.1999/
 1.1.2012
 attestation de formation complémentaire en
 acupuncture délivrée conformément au
@@ -7979,33 +8022,13 @@ programme de formation complémentaire du
 1er janvier 1999 «Acupuncture et médecine
 traditionnelle chinoise (ASA)», révisé le 24 février
 2005.280
-Médecine
-Oui
-En cours d’évaluation
-1.7.1999/
-anthroposophique
-1.1.2005/
-Pratiquée par des médecins titulaires d’une
-1.7.2005/
-attestation de formation complémentaire en
-1.1.2012
-médecine anthroposophique délivrée
-jusqu’au
-conformément au programme de formation
-complémentaire du 1er janvier 1999 «Praticien(ne) 31.12.2017
-pour une médecine élargie par l’anthroposophie
-(ASMOA)», révisé le 28 septembre 2006281.
-
 280
+
+100
 
 Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch > Thèmes >
 Assurance-maladie > Bases légales et d’exécution > Droit applicable > Documents de
 référence relatifs à l’OPAS et ses annexes.
-281 Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch > Thèmes >
-Assurance-maladie > Bases légales et d’exécution > Droit applicable > Documents de
-référence relatifs à l’OPAS et ses annexes.
-
-100
 
 O sur les prestations de l’assurance des soins
 
@@ -8015,6 +8038,11 @@ Obligatoire- Conditions
 ment à la
 charge de
 l’assurance
+
+Médecine
+anthroposophique
+
+Oui
 
 Pharmacothérapie de Oui
 la médecine
@@ -8045,6 +8073,19 @@ Décision
 valable à
 partir du
 
+En cours d’évaluation
+1.7.1999/
+1.1.2005/
+Pratiquée par des médecins titulaires d’une
+1.7.2005/
+attestation de formation complémentaire en
+1.1.2012
+médecine anthroposophique délivrée
+jusqu’au
+conformément au programme de formation
+complémentaire du 1er janvier 1999 «Praticien(ne) 31.12.2017
+pour une médecine élargie par l’anthroposophie
+(ASMOA)», révisé le 28 septembre 2006281.
 En cours d’évaluation
 1.7.1999/
 1.1.2005/
@@ -8095,9 +8136,12 @@ l’autorisation expresse du médecin-conseil.
 
 1.1.2003
 
-282
+281
 
 Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch > Thèmes >
+Assurance-maladie > Bases légales et d’exécution > Droit applicable > Documents de
+référence relatifs à l’OPAS et ses annexes.
+282 Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch > Thèmes >
 Assurance-maladie > Bases légales et d’exécution > Droit applicable > Documents de
 référence relatifs à l’OPAS et ses annexes.
 283 Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch > Thèmes >
@@ -8110,21 +8154,19 @@ référence relatifs à l’OPAS et ses annexes.
 
 Mesure
 
+Réadaptation des
+patients souffrant de
+maladies cardiovasculaires ou de
+diabète
+
+284
+
 Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
 charge de
 l’assurance
-
-Réadaptation des
-patients souffrant de
-maladies cardiovasculaires ou de
-diabète
-
-Oui
-
-284
 
 Décision
 valable à
@@ -8166,14 +8208,6 @@ Société suisse d’angiologie le 5 mars 2009285.
 Réadaptation en cas de diabète: profil indiqué par
 la Société suisse d’endocrinologie et de diabétologie le 17 novembre 2010286.
 Indications:
-– Patients ayant fait un infarctus du myocarde,
-avec ou sans PTCA
-– Patients ayant subi un pontage
-– Patients ayant subi d’autres interventions au
-niveau du cœur ou des gros vaisseaux
-– Patients après PTCA, en particulier après une
-période d’inactivité et/ou présentant de
-multiples facteurs de risque
 
 Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch > Thèmes >
 Assurance-maladie > Bases légales et d’exécution > Droit applicable > Documents de
@@ -8197,6 +8231,8 @@ charge de
 l’assurance
 
 Oui
+
+Oui
 Non
 Réadaptation
 pulmonaire
@@ -8207,6 +8243,14 @@ pulmonaire
 
 Oui
 
+– Patients ayant fait un infarctus du myocarde,
+avec ou sans PTCA
+– Patients ayant subi un pontage
+– Patients ayant subi d’autres interventions au
+niveau du cœur ou des gros vaisseaux
+– Patients après PTCA, en particulier après une
+période d’inactivité et/ou présentant de
+multiples facteurs de risque
 – Patients souffrant d’une maladie cardiaque
 chronique et présentant de multiples facteurs
 de risque réfractaires à la thérapie mais ayant
