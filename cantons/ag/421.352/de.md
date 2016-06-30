@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.352"
 title: "Verordnung über die Laufbahnentscheide an der Volksschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/5711/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/5712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1500"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Laufbahnentscheide an der Volksschule
 (Promotionsverordnung)
-Vom 19. August 2009 (Stand 1. August 2015)
+Vom 19. August 2009 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 13a des Schulgesetzes vom 17. März 1981 1),
@@ -103,6 +103,7 @@ Schülerinnen und Schüler können Dokumente, die ihren Lernprozess aus ihrer
 Sicht nachzeichnen, in ihr Beurteilungsdossier geben.
 § 6
 Freiwillige Repetition und freiwilliger Übertritt
+1
 Die freiwillige Repetition eines Kindergartenjahrs oder einer Klasse und der freiwillige Übertritt in einen Schultypus, der geringere Anforderungen an die Sachkompetenz der Schülerinnen und Schüler stellt, sind auf begründetes Gesuch hin mit
 Bewilligung der Schulpflege ausnahmsweise zulässig bei *
 a)
@@ -114,13 +115,11 @@ Vorliegen weiterer wichtiger Gründe, die während der Beurteilungsperiode
 wegen einschneidender persönlicher Umstände bei der betroffenen Schülerin
 beziehungsweise beim betroffenen Schüler die Entwicklung beeinträchtigt
 und zu einem Leistungseinbruch geführt haben.
-1
-
 § 7
 Überspringen
-1
 Die Schulpflege kann sehr leistungsfähigen Schülerinnen und Schülern auf Gesuch
 der Eltern das Überspringen eines Kindergartenjahrs oder einer Klasse gestatten. *
+1
 
 2. Kindergarten und Zuweisung bei Eintritt während der
 obligatorischen Schuljahre *
@@ -179,9 +178,10 @@ Primarschule in die Einschulungsklasse sind nicht zulässig.
 
 421.352
 
-3.2. 2.–5. Klasse *
+3.2. 2.–6. Klasse *
 § 12
-Promotion
+Promotion in der 2.–5. Klasse *
+1
 Kumulative Voraussetzungen für die Beförderung in die nächsthöhere Klasse bilden
 a)
 ein ungerundeter Durchschnitt der Zeugnisnoten von mindestens 4 in den
@@ -194,18 +194,35 @@ Wer nach der Repetition derselben Klasse die Promotionsvoraussetzungen erneut
 nicht erfüllt, wird demjenigen schulischen Angebot für Kinder und Jugendliche mit
 besonderen Bedürfnissen zugewiesen, das den vorhandenen Fähigkeiten und dem
 Leistungsvermögen entspricht.
+§ 12a * Übertritt an die Oberstufe
+a) Information
 1
+Im Laufe des 2. Semesters der 5. Klasse und des 1. Semesters der 6. Klasse informiert die verantwortliche Lehrperson die Eltern sowie die Schülerin beziehungsweise den Schüler mündlich oder schriftlich über
+a)
+den aktuellen Leistungsstand,
+b)
+die Lernfortschritte,
+c)
+die Tendenz auf welchen Oberstufentyp die Leistungen am ehesten hindeuten,
+d)
+allfällige Förderungsmöglichkeiten der Schülerin beziehungsweise des Schülers im Rahmen des Unterrichts.
+2
+Im Anschluss an die schriftliche Information können die Eltern sowie die Schülerin
+beziehungsweise der Schüler ein vertiefendes Gespräch verlangen, an dem die verantwortliche Lehrperson, die Eltern und die Schülerin beziehungsweise der Schüler
+teilnehmen. Anlässlich dieses Gesprächs werden die unter Absatz 1 erwähnten
+Punkte besprochen.
 
-3.3. 6. Klasse *
+5
+
+421.352
+
+3.3. … *
 § 13
-
-Übertritt an die Oberstufe
-a) Empfehlung
+b) Empfehlung *
 1
 Für den Übertritt in die Bezirksschule empfohlen wird, wer
 a) * aufgrund der Gesamtbeurteilung im Zwischenbericht der 6. Klasse in den
-Kernfächern gemäss Anhang 2 überwiegend gute bis sehr gute und in den Erweiterungsfächern gemäss Anhang 2 überwiegend genügende Leistungen
-aufweist,
+Kernfächern gemäss Anhang 2 gute bis sehr gute und in den Erweiterungsfächern gemäss Anhang 2 überwiegend gute Leistungen aufweist,
 b)
 sich bezüglich Selbstständigkeit, Problemlösefähigkeit und Auffassungsgabe
 besonders auszeichnet,
@@ -215,31 +232,30 @@ erhält.
 2
 Für den Übertritt in die Sekundarschule empfohlen wird, wer
 a) * aufgrund der Gesamtbeurteilung im Zwischenbericht der 6. Klasse in den
-Kernfächern gemäss Anhang 2 überwiegend gute und in den Erweiterungsfächern gemäss Anhang 2 überwiegend genügende Leistungen aufweist,
+Kernfächern gemäss Anhang 2 überwiegend gute und in den Erweiterungsfächern gemäss Anhang 2 überwiegend genügende bis gute Leistungen aufweist,
+abis) * sich bezüglich Selbstständigkeit, Problemlösefähigkeit und Auffassungsgabe
+auszeichnet,
 b)
 eine günstige Entwicklungsprognose für den Verbleib in der Sekundarschule
 erhält.
 3
 Für den Übertritt in die Realschule wird empfohlen, wer aufgrund der Gesamtbeurteilung im Zwischenbericht der 6. Klasse in den Kern- und Erweiterungsfächern
 gemäss Anhang 2 überwiegend genügende Leistungen aufweist. *
-
-5
-
-421.352
 § 14
-b) Verfahren
+c) Verfahren *
 Spätestens im Zeitraum Februar bis April findet ein Übertrittsgespräch zwischen
 der abgebenden und verantwortlichen Lehrperson, den Eltern sowie der Schülerin
 beziehungsweise dem Schüler statt.
 2
 Kommt keine Einigung über die Zuweisung zustande, entscheidet die Schulpflege
-über den prüfungsfreien Übertritt.
+über den Übertritt. *
 3
-Wer keine Empfehlung für den gewünschten Schultyp erhält, hat die Möglichkeit,
-sich nach Massgabe einer Prüfung gemäss § 1 Abs. 1 und § 2 Abs. 1 der Verordnung
-über die Übertrittsprüfungen in die Sekundar- und Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004 1) für den jeweiligen Schultyp an der
-Oberstufe zu qualifizieren.
+…*
 1
+
+6
+
+421.352
 
 4. Realschule
 § 15
@@ -265,37 +281,36 @@ a) Empfehlung
 1
 Für den Übertritt in die Sekundarschule empfohlen wird, wer
 a) * aufgrund der Gesamtbeurteilung im Zwischenbericht der 1., 2. beziehungsweise 3. Klasse in den Kernfächern gemäss Anhang 3 überwiegend gute und
-sehr gute Leistungen aufweist,
+sehr gute Leistungen oder aufgrund der Gesamtbeurteilung im Laufe des
+1. Semesters der 1. Klasse ausserordentlich gute Leistungen in den Kernfächern gemäss Anhang 3 aufweist,
 b)
 sich bezüglich Selbstständigkeit, Problemlösefähigkeit und Auffassungsgabe
 besonders auszeichnet,
 c)
 eine günstige Entwicklungsprognose für den Verbleib in der Sekundarschule
 erhält.
+2
+Die Schullaufbahn wird in derjenigen Klasse fortgesetzt, die der absolvierten Klasse der Realschule entspricht. Die Schulpflege prüft den unmittelbaren Übertritt in
+die nächsthöhere Klasse und entscheidet darüber, wenn das Beurteilungsdossier eine
+ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des Schülers
+ausweist. Vorbehalten bleibt Absatz 3. *
+3
+Bei einem Übertritt nach dem 1. Semester der 1. Klasse der Realschule wird die
+Schullaufbahn im 2. Semester der 1. Klasse der Sekundarschule fortgesetzt. *
+§ 17
+b) Verfahren
+1
+Auf Gesuch der Eltern oder auf Vorschlag der abgebenden, verantwortlichen Lehrperson findet spätestens im Zeitraum Februar bis April ein Übertrittsgespräch zwischen dieser, den Eltern sowie der Schülerin beziehungsweise dem Schüler statt. *
 
-1)
-
-6
-
-SAR 421.355
+7
 
 421.352
 2
 
-Die Schullaufbahn wird in derjenigen Klasse fortgesetzt, die der absolvierten Klasse der Realschule entspricht. Die Schulpflege kann den unmittelbaren Übertritt in
-die nächsthöhere Klasse gestatten, wenn das Beurteilungsdossier eine ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des Schülers ausweist.
-§ 17
-b) Verfahren
-1
-Auf Gesuch der Eltern findet spätestens im Zeitraum Februar bis April ein Übertrittsgespräch zwischen diesen, der abgebenden und verantwortlichen Lehrperson
-sowie der Schülerin beziehungsweise dem Schüler statt.
-2
 Kommt keine Einigung über die Zuweisung zustande, entscheidet die Schulpflege
-über den prüfungsfreien Übertritt.
+über den Übertritt. *
 3
-Im Lauf der 1. Klasse der Realschule besteht überdies die Möglichkeit, sich nach
-Massgabe einer Prüfung gemäss § 2 Abs. 2 der Übertrittsprüfungsverordnung für
-den jeweiligen Schultyp zu qualifizieren. *
+…*
 
 5. Sekundarschule
 § 18
@@ -308,12 +323,12 @@ b)
 ein ungerundeter Durchschnitt der Zeugnisnoten von mindestens 4, der sich
 aus dem Durchschnitt der Kern- und demjenigen der Erweiterungsfächer gemäss Anhang 4 errechnet.
 2
-Wer am Ende der 1. Klasse die Promotionsvoraussetzungen nicht erfüllt, wird der
-2. Klasse der Realschule zugewiesen.
+Wer am Ende der 1. beziehungsweise 2. Klasse die Promotionsvoraussetzungen
+nicht erfüllt, wird der 2. beziehungsweise 3. Klasse der Realschule zugewiesen. *
+2bis
+Beschwerden gegen Entscheide betreffend die Zuweisung in die Realschule haben nur aufschiebende Wirkung, wenn und soweit die Beschwerdeinstanz sie gewährt. *
 3
-Wer nach Repetition der 2. Klasse die Promotionsvoraussetzungen erneut nicht
-erfüllt, wird derjenigen Klasse der Realschule zugewiesen, die an die absolvierte
-Klasse anschliesst. *
+…*
 1
 
 § 19
@@ -323,32 +338,35 @@ a) Empfehlung
 1
 Für den Übertritt in die Bezirksschule empfohlen wird, wer
 a) * aufgrund der Gesamtbeurteilung im Zwischenbericht der 1., 2. beziehungsweise 3. Klasse in den Kernfächern gemäss Anhang 4 durchgehend gute und
-sehr gute Leistungen aufweist,
+sehr gute Leistungen oder aufgrund der Gesamtbeurteilung im Laufe des
+1. Semesters der 1. Klasse ausserordentlich gute Leistungen in den Kernfächern gemäss Anhang 4 aufweist,
 b)
 sich bezüglich Selbstständigkeit, Problemlösefähigkeit und Auffassungsgabe
 besonders auszeichnet,
 c)
 eine günstige Entwicklungsprognose für den Verbleib in der Bezirksschule
 erhält.
-7
+2
+Die Schullaufbahn wird in derjenigen Klasse fortgesetzt, die der absolvierten Klasse der Sekundarschule entspricht. Die Schulpflege prüft den unmittelbaren Übertritt
+in die nächsthöhere Klasse und entscheidet darüber, wenn das Beurteilungsdossier
+eine ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des
+Schülers ausweist. Vorbehalten bleibt Absatz 3. *
+3
+Bei einem Übertritt nach dem 1. Semester der 1. Klasse der Sekundarschule wird
+die Schullaufbahn im 2. Semester der 1. Klasse der Bezirksschule fortgesetzt. *
+
+8
 
 421.352
-2
-
-Die Schullaufbahn wird in derjenigen Klasse fortgesetzt, die der absolvierten Klasse der Sekundarschule entspricht. Die Schulpflege kann den unmittelbaren Übertritt
-in die nächsthöhere Klasse gestatten, wenn das Beurteilungsdossier eine ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des Schülers ausweist.
 § 20
 b) Verfahren
-1
-Auf Gesuch der Eltern findet spätestens im Zeitraum Februar bis April ein Übertrittsgespräch zwischen diesen, der abgebenden und verantwortlichen Lehrperson
-sowie der Schülerin beziehungsweise dem Schüler statt.
+Auf Gesuch der Eltern oder auf Vorschlag der abgebenden, verantwortlichen Lehrperson findet spätestens im Zeitraum Februar bis April ein Übertrittsgespräch zwischen dieser, den Eltern sowie der Schülerin beziehungsweise dem Schüler statt. *
 2
 Kommt keine Einigung über die Zuweisung zustande, entscheidet die Schulpflege
-über den prüfungsfreien Übertritt.
+über den Übertritt. *
 3
-Im Lauf der 1. Klasse der Sekundarschule besteht überdies die Möglichkeit, sich
-nach Massgabe einer Prüfung gemäss § 2 Abs. 2 der Übertrittsprüfungsverordnung
-für die Bezirksschule zu qualifizieren. *
+…*
+1
 
 6. Bezirksschule
 § 21
@@ -361,22 +379,22 @@ b)
 ein ungerundeter Durchschnitt der Zeugnisnoten von mindestens 4, der sich
 aus dem Durchschnitt der Kern- und demjenigen der Erweiterungsfächer gemäss Anhang 5 errechnet.
 2
-Wer am Ende der 1. Klasse die Promotionsvoraussetzungen nicht erfüllt, wird der
-2. Klasse der Sekundarschule zugewiesen.
+Wer am Ende der 1. beziehungsweise 2. Klasse die Promotionsvoraussetzungen
+nicht erfüllt, wird der 2. beziehungsweise 3. Klasse der Sekundarschule zugewiesen. *
+2bis
+Beschwerden gegen Entscheide betreffend die Zuweisung in die Sekundarschule
+haben nur aufschiebende Wirkung, wenn und soweit die Beschwerdeinstanz sie
+gewährt. *
 3
-Wer nach Repetition der 2. Klasse die Promotionsvoraussetzungen erneut nicht
-erfüllt, wird derjenigen Klasse der Sekundarschule zugewiesen, die an die absolvierte Klasse anschliesst. *
+…*
 1
 
 7. Angebote für Kinder und Jugendliche mit besonderen
 schulischen Bedürfnissen
 § 22 *
 
-8
-
 …
 
-421.352
 § 23
 
 Promotion und Übertritte
@@ -388,6 +406,9 @@ der Primarschule befördert.
 Wer gemäss Lernbericht nach zwei Jahren das Lernziel der 1. Klasse der Primarschule nach Lehrplan nicht erreicht hat, wird in ein anderes Angebot für Kinder und
 Jugendliche mit besonderen schulischen Bedürfnissen oder der Sonderschulung
 zugewiesen. *
+9
+
+421.352
 § 24
 b) Kleinklasse
 1
@@ -397,10 +418,11 @@ In Fächern, in denen das Lernziel nach Lehrplan erreicht wird, setzen die betre
 2
 Innerhalb der Kleinklasse gibt es weder eine Beförderung noch eine Rückversetzung.
 3
-Im Zeitraum Mitte März bis April überprüft die verantwortliche Kleinklassenlehrperson den Übertritt in eine entsprechende Regelklasse. Sie stellt Antrag
-an die Schulpflege, welche nach Anhörung der Eltern entscheidet.
+Im Zeitraum Mitte März bis April überprüft die verantwortliche Kleinklassenlehrperson den Übertritt in eine entsprechende Regelklasse. Sie stellt Antrag an die
+Schulpflege, welche nach Anhörung der Eltern entscheidet.
 § 25
 c) Integrierte Heilpädagogik *
+1
 Für Schülerinnen und Schüler, die mit heilpädagogischer Unterstützung in Regelklassen unterrichtet werden, sind in den Fächern, in denen sie die Lernziele nach
 Lehrplan nicht erreichen können, mindestens für die Dauer der heilpädagogischen
 Unterstützung entsprechend angepasste individuelle Lernziele festzusetzen. *
@@ -413,20 +435,16 @@ betreffenden Lehrpersonen einen Lernbericht.
 Schülerinnen und Schüler, bei denen in mindestens einem Fach keine Note gesetzt
 wurde, werden aufgrund einer Gesamtbeurteilung und mit Blick auf das Erreichen
 der individuellen Lernziele befördert oder versetzt.
-1
-
-9
-
-421.352
 § 26
 d) Fremdsprachige
-1
 Für Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, sind in den
 Fächern, in denen sie wegen ihrer Anderssprachigkeit die Lernziele nach Lehrplan
 voraussichtlich nicht erreichen können, mindestens für die Dauer der Fördermassnahme Deutsch als Zweitsprache entsprechend angepasste individuelle Lernziele
 festzusetzen. *
 2
 Im Übrigen gilt § 25 Abs. 2–4 sinngemäss. *
+1
+
 § 27
 e) Therapie von Lernschwierigkeiten
 Bei Schülerinnen und Schülern sind in den Fächern, in denen sie wegen ihrer Lernschwierigkeiten die Lernziele nach Lehrplan nicht erreichen können, mindestens für
@@ -434,9 +452,14 @@ die Dauer der therapeutischen Massnahme entsprechend angepasste individuelle
 Lernziele festzusetzen. *
 2
 Im Übrigen gilt § 25 Abs. 2–4 sinngemäss. *
-3
-…*
 1
+
+10
+
+421.352
+3
+
+…*
 
 § 28
 f) Schülerinnen und Schüler mit besonderen Begabungen
@@ -459,18 +482,18 @@ nach Lehrplan erreichen, setzen die Lehrpersonen eine Note ins Zeugnis. In den
 Dasselbe gilt für Schülerinnen und Schüler mit Behinderungen in der Regelklasse. *
 3
 Im Übrigen gilt § 25 Abs. 4 sinngemäss. *
+§ 29a * Übergangsregelung
+Für Schülerinnen und Schüler, die noch die vierjährige Oberstufe durchlaufen, gilt
+das bisherige Recht.
+1
 
 1)
 
-10
-
 SAR 421.331
 
+11
+
 421.352
-§ 29a * Übergangsregelung
-1
-Für Schülerinnen und Schüler, die noch die vierjährige Oberstufe durchlaufen, gilt
-das bisherige Recht.
 
 8. Übergangs- und Schlussbestimmungen
 § 30
@@ -487,7 +510,7 @@ BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-11
+12
 
 421.352
 
@@ -556,16 +579,14 @@ Beschluss
 21.08.2013
 21.01.2015
 
-12
-
 Inkrafttreten
 01.03.2011
 01.03.2011
 01.03.2011
-01.08.2011
 01.03.2011
 01.08.2011
 01.03.2011
+01.08.2011
 01.03.2011
 01.08.2011
 01.08.2011
@@ -814,28 +835,175 @@ AGS 2013/7-8
 AGS 2013/7-8
 AGS 2015/2-3
 
+13
+
 421.352
 Beschluss
 21.01.2015
 21.01.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+
+14
 
 Inkrafttreten
 01.08.2015
 01.08.2015
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Element
 Anhang 4
 Anhang 5
+Titel 3.2.
+§ 12
+§ 12a
+Titel 3.3.
+§ 13
+§ 13 Abs. 1, lit. a)
+§ 13 Abs. 2, lit. a)
+§ 13 Abs. 2, lit. abis)
+§ 14
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 16 Abs. 1, lit. a)
+§ 16 Abs. 2
+§ 16 Abs. 3
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 18 Abs. 2
+§ 18 Abs. 2bis
+§ 18 Abs. 3
+§ 19 Abs. 1, lit. a)
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 20 Abs. 3
+§ 21 Abs. 2
+§ 21 Abs. 2bis
+§ 21 Abs. 3
 
 Änderung
 Inhalt geändert
 Inhalt geändert
+geändert
+Titel geändert
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
 
 AGS Fundstelle
 AGS 2015/2-3
 AGS 2015/2-3
-
-13
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
 
 421.352
 
@@ -860,20 +1028,310 @@ Titel 2.
 § 9 Abs. 1
 § 9 Abs. 2
 Titel 3.2.
+Titel 3.2.
+§ 12
+§ 12a
 Titel 3.3.
+Titel 3.3.
+§ 13
+§ 13 Abs. 1, lit. a)
 § 13 Abs. 1, lit. a)
 § 13 Abs. 2, lit. a)
+§ 13 Abs. 2, lit. a)
+§ 13 Abs. 2, lit. abis)
 § 13 Abs. 3
+§ 14
+§ 14 Abs. 2
+§ 14 Abs. 3
 § 16 Abs. 1, lit. a)
+§ 16 Abs. 1, lit. a)
+§ 16 Abs. 2
+§ 16 Abs. 3
+§ 17 Abs. 1
+§ 17 Abs. 2
 § 17 Abs. 3
+§ 17 Abs. 3
+§ 18 Abs. 2
+§ 18 Abs. 2bis
+§ 18 Abs. 3
 § 18 Abs. 3
 § 19 Abs. 1, lit. a)
+§ 19 Abs. 1, lit. a)
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 20 Abs. 1
+§ 20 Abs. 2
 § 20 Abs. 3
+§ 20 Abs. 3
+§ 21 Abs. 2
+§ 21 Abs. 2bis
+§ 21 Abs. 3
 § 21 Abs. 3
 § 22
 § 23 Abs. 2
 § 24 Abs. 1bis
 § 25
+
+Beschluss
+27.06.2012
+21.08.2013
+22.12.2010
+22.12.2010
+27.06.2012
+21.08.2013
+27.06.2012
+21.08.2013
+21.08.2013
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+03.06.2015
+03.06.2015
+03.06.2015
+27.06.2012
+03.06.2015
+03.06.2015
+27.06.2012
+03.06.2015
+27.06.2012
+03.06.2015
+03.06.2015
+27.06.2012
+03.06.2015
+03.06.2015
+03.06.2015
+27.06.2012
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+27.06.2012
+03.06.2015
+03.06.2015
+03.06.2015
+27.06.2012
+03.06.2015
+27.06.2012
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+27.06.2012
+03.06.2015
+03.06.2015
+03.06.2015
+27.06.2012
+03.06.2015
+21.08.2013
+21.08.2013
+22.12.2010
+27.04.2011
+
+Inkrafttreten
+01.08.2013
+01.01.2014
+01.03.2011
+01.03.2011
+01.08.2013
+01.01.2014
+01.08.2013
+01.01.2014
+01.01.2014
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.08.2014
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.08.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.01.2014
+01.01.2014
+01.03.2011
+01.08.2011
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+
+AGS Fundstelle
+AGS 2012/7-15
+AGS 2013/7-8
+AGS 2011/1-4
+AGS 2011/1-4
+AGS 2012/7-15
+AGS 2013/7-8
+AGS 2012/7-15
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2012/7-15
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2012/7-15
+AGS 2016/1-1
+AGS 2012/7-15
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2012/7-15
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2012/7-15
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2012/7-15
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2012/7-15
+AGS 2016/1-1
+AGS 2012/7-15
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2012/7-15
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2016/1-1
+AGS 2012/7-15
+AGS 2016/1-1
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2011/1-4
+AGS 2011/3-22
+
+15
+
+421.352
+Element
 § 25 Abs. 1
 § 26 Abs. 1
 § 26 Abs. 2
@@ -903,43 +1361,12 @@ Anhang 4
 Anhang 5
 Anhang 5
 Anhang 5
+Anhang 5
+Anhang 5
 
-14
+16
 
 Beschluss
-27.06.2012
-21.08.2013
-22.12.2010
-22.12.2010
-27.06.2012
-21.08.2013
-27.06.2012
-21.08.2013
-21.08.2013
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-27.06.2012
-21.08.2013
-21.08.2013
-22.12.2010
-27.04.2011
 21.08.2013
 21.08.2013
 21.08.2013
@@ -969,41 +1396,10 @@ Beschluss
 22.12.2010
 22.12.2010
 25.04.2012
+27.06.2012
+21.01.2015
 
 Inkrafttreten
-01.08.2013
-01.01.2014
-01.03.2011
-01.03.2011
-01.08.2013
-01.01.2014
-01.08.2013
-01.01.2014
-01.01.2014
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.01.2014
-01.01.2014
-01.03.2011
-01.08.2011
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1033,6 +1429,8 @@ Inkrafttreten
 01.03.2011
 01.08.2011
 01.08.2012
+01.08.2014
+01.08.2015
 
 Änderung
 geändert
@@ -1040,39 +1438,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 aufgehoben
 geändert
 eingefügt
@@ -1082,6 +1447,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1099,39 +1466,6 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
-AGS 2012/7-15
-AGS 2013/7-8
-AGS 2011/1-4
-AGS 2011/1-4
-AGS 2012/7-15
-AGS 2013/7-8
-AGS 2012/7-15
-AGS 2013/7-8
-AGS 2013/7-8
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2012/7-15
-AGS 2013/7-8
-AGS 2013/7-8
-AGS 2011/1-4
-AGS 2011/3-22
 AGS 2013/7-8
 AGS 2013/7-8
 AGS 2013/7-8
@@ -1161,29 +1495,8 @@ AGS 2015/2-3
 AGS 2011/1-4
 AGS 2011/1-4
 AGS 2012/3-10
-
-421.352
-Element
-Anhang 5
-Anhang 5
-
-Beschluss
-27.06.2012
-21.01.2015
-
-Inkrafttreten
-01.08.2014
-01.08.2015
-
-Änderung
-Inhalt geändert
-Inhalt geändert
-
-AGS Fundstelle
 AGS 2012/7-15
 AGS 2015/2-3
-
-15
 
 Anhang 1
 
