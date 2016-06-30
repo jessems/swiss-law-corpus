@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Verordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG)"
 short: "VKKG"
 lang: "de"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20060301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20060301-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Konsumkreditgesetz
 221.214.11
 
 (VKKG)
-vom 6. November 2002 (Stand am 31. Januar 2006)
+vom 6. November 2002 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14, 23 Absatz 3 und 40 Absatz 3 des Bundesgesetzes vom
@@ -25,8 +25,19 @@ verordnet:
 
 1. Abschnitt: Höchstzinssatz
 Art. 12
-Der Zinssatz nach Artikel 9 Absatz 2 Buchstabe b KKG darf höchstens 15 Prozent
-betragen.
+1 Der Höchstwert für den Zinssatz nach Artikel 9 Absatz 2 Buchstabe b KKG
+
+(Höchstzinssatz) setzt sich zusammen aus dem von der Nationalbank ermittelten
+Dreimonatslibor und einem Zuschlag von 10 Prozentpunkten; dabei wird der so
+ermittelte Wert gemäss den kaufmännischen Rundungsregeln auf die nächstliegende
+ganze Zahl auf- oder abgerundet. Der Höchstzinssatz beträgt mindestens 10 Prozent.
+2 Für Überziehungskredite auf laufendem Konto und Kredit- und Kundenkarten mit
+
+Kreditoption beträgt der Zuschlag auf den Dreimonatslibor 12 Prozentpunkte. Der
+Höchstzinssatz beträgt für diese Fälle mindestens 12 Prozent.
+3 Das Eidgenössische Justiz- und Polizeidepartement legt den Höchstzinssatz jähr-
+
+lich fest.3
 
 2. Abschnitt: Informationsstelle für Konsumkredit
 Art. 2
@@ -36,10 +47,28 @@ Organisation
 1 Die Informationsstelle für Konsumkredit nach Artikel 23 Absatz 1 KKG (Informa-
 
 tionsstelle) darf Dritte zur Erfüllung ihrer Aufgaben beiziehen, soweit es sich dabei
-um technische Unterstützung, namentlich um die Bereitstellung der nötigen Infrastruktur, handelt.3
+um technische Unterstützung, namentlich um die Bereitstellung der nötigen Infrastruktur, handelt.4
 2 Sie bleibt für das Verhalten der beigezogenen Dritten verantwortlich.
 
+AS 2002 3864
+1
+SR 221.214.1
+2
+Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Juli 2016
+(AS 2016 273).
+3
+Der Höchstzinssatz beträgt bis Ende 2016 10 Prozent und für Überziehungskredite 12
+Prozent (Art. 1 der V des EJPD vom 17. Juni 2016, AS 2016 2083).
+4
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+
+1
+
+221.214.11
 Art. 3
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Informationssystem über Konsumkredite
 
@@ -53,27 +82,10 @@ Berechtigung zur Datenbearbeitung festgelegt.
 2 Die Informationsstelle kann die von ihr bearbeiteten Personendaten den Kredit-
 
 geberinnen auch in einem Abrufverfahren zugänglich machen.
-
-AS 2002 3864
-1
-SR 221.214.1
-2
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
-(AS 2006 95).
-3
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
-(AS 2006 95).
-
-1
-
-221.214.11
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 3 Im Informationssystem dürfen nur Personendaten zur Verfügung gestellt werden,
 
 die die Kreditgeberin für die Kreditfähigkeitsprüfung nach den Artikeln 28–30 KKG
-benötigt. Die Personendaten dürfen nur für diesen Zweck bearbeitet werden.4
+benötigt. Die Personendaten dürfen nur für diesen Zweck bearbeitet werden.5
 4 Die Informationsstelle ist verantwortlich für das Informationssystem. Sie führt eine
 
 Liste der zum Abrufverfahren zugelassenen Kreditgeberinnen und hält sie auf dem
@@ -104,27 +116,12 @@ von 8 Prozent der ausstehenden Konsumkredite, mindestens aber von 250 000 Franke
 2 Handelt es sich bei der Gesuchstellerin um eine natürliche Person, so tritt an die
 
 Stelle des Eigenkapitals ihr Nettovermögen.
-Art. 65
+Art. 66
 
 Fachliche Voraussetzungen
 
 1 Wer als Kreditgeberin tätig sein will, muss:
 
-a.
-
-über eine kaufmännische Grundbildung nach dem Berufsbildungsgesetz vom
-13. Dezember 20026 oder eine gleichwertige Ausbildung verfügen; und
-
-b.
-
-sich über eine mindestens dreijährige Berufspraxis im Bereich Finanzdienstleistungen ausweisen.
-
-2 Wer als Kreditvermittlerin tätig sein will, muss sich über eine mindestens dreijäh-
-
-rige Berufspraxis im Bereich Finanzdienstleistungen oder in einem vergleichbaren
-Bereich ausweisen.
-
-4
 5
 6
 
@@ -134,13 +131,25 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
 (AS 2006 95).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
 (AS 2006 95).
-SR 412.10
+
+Konsumkreditgesetz. V
 
 221.214.11
 
-Konsumkredit. V
+a.
 
-Art. 77
+über eine kaufmännische Grundbildung nach dem Berufsbildungsgesetz vom
+13. Dezember 20027 oder eine gleichwertige Ausbildung verfügen; und
+
+b.
+
+sich über eine mindestens dreijährige Berufspraxis im Bereich Finanzdienstleistungen ausweisen.
+
+2 Wer als Kreditvermittlerin tätig sein will, muss sich über eine mindestens dreijäh-
+
+rige Berufspraxis im Bereich Finanzdienstleistungen oder in einem vergleichbaren
+Bereich ausweisen.
+Art. 78
 
 Berufshaftpflichtversicherung und gleichgestellte Sicherheiten
 
@@ -162,7 +171,7 @@ ein Sperrkonto bei einer Bank.
 3 Die Bank oder das Versicherungsunternehmen muss über die nötige Zulassung der
 
 zuständigen schweizerischen Aufsichtsbehörde verfügen.
-Art. 7a8
+Art. 7a9
 
 Umfang der Sicherheit
 
@@ -188,29 +197,18 @@ b.
 
 10 000 Franken für die Vermittlung von Konsumkrediten.
 
-Art. 7b9
+Art. 7b10
 
 Auflösung des Sperrkontos
 
 1 Die Bank gibt das Sperrkonto frei, wenn:
 
-a.
-
-die Bewilligungsbehörde bestätigt, dass die Bewilligung seit fünf Jahren
-abgelaufen ist; und
-
-b.
-
-kein richterlicher Entscheid vorliegt, der der Bank die Freigabe des Sperrkontos verbietet.
-
-2 Im Konkurs der Kreditgeberin oder der Kreditvermittlerin fällt das Sperrkonto in
-
-die Konkursmasse. Es werden daraus zuerst die Forderungen aus dem KKG befriedigt.
-
 7
 8
 9
+10
 
+SR 412.10
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
 (AS 2006 95).
 Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
@@ -221,9 +219,21 @@ Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
 3
 
 221.214.11
-Art. 8
 
 Ergänzungs- und Ausführungserlasse zum OR
+
+a.
+
+die Bewilligungsbehörde bestätigt, dass die Bewilligung seit fünf Jahren abgelaufen ist; und
+
+b.
+
+kein richterlicher Entscheid vorliegt, der der Bank die Freigabe des Sperrkontos verbietet.
+
+2 Im Konkurs der Kreditgeberin oder der Kreditvermittlerin fällt das Sperrkonto in
+
+die Konkursmasse. Es werden daraus zuerst die Forderungen aus dem KKG befriedigt.
+Art. 8
 
 Befristung und Entzug der Bewilligung
 
@@ -238,7 +248,7 @@ b.
 
 die Bewilligungsvoraussetzungen nicht mehr erfüllt werden.
 
-Art. 8a10
+Art. 8a11
 
 Gesuche juristischer Personen
 
@@ -251,30 +261,46 @@ Art. 9
 
 Eine vor Inkrafttreten dieser Verordnung erteilte Bewilligung für die gewerbsmässige Kreditgewährung oder Kreditvermittlung fällt spätestens am 31. Dezember 2005
 dahin.
+Art. 9a12
+
+Übergangsbestimmung
+
+Ändert der Höchstzinssatz, so gilt für Verträge, die vor Inkrafttreten der Änderung
+abgeschlossen wurden, der bisherige Höchstzinssatz.
 Art. 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. April 197511 über die Mindestanzahlung und die Höchstdauer beim Abzahlungsvertrag wird aufgehoben.
+Die Verordnung vom 23. April 197513 über die Mindestanzahlung und die Höchstdauer beim Abzahlungsvertrag wird aufgehoben.
+
+11
+12
+13
+
+4
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Juli 2016
+(AS 2016 273).
+[AS 1975 711]
+
+Konsumkreditgesetz. V
+
 Art. 11
+
+221.214.11
 
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2003 in Kraft.
 2 Die Artikel 4–9 treten am 1. Januar 2004 in Kraft.
 
-10
-11
-
-4
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
-(AS 2006 95).
-[AS 1975 711]
+5
 
 221.214.11
 
-Konsumkredit. V
+Ergänzungs- und Ausführungserlasse zum OR
 
 Anhang
 (Art. 3 Abs. 1)
@@ -388,11 +414,12 @@ a
 a
 a
 a
-5
+
+6
 
 221.214.11
 
-Ergänzungs- und Ausführungserlasse zum OR
+Konsumkreditgesetz. V
 
 Zugriffsberechtigte
 Personendaten
@@ -411,20 +438,11 @@ b
 b
 b
 
-b
-b
-b
-b
-b
-
 a
 a
 a
 a
 a
-
-b
-b
 
 b
 b
@@ -514,14 +532,20 @@ Bei Leasingverträgen
 
 1. nach Vertragsabschluss:
 – Grunddaten der Konsumentin oder des Konsumenten
+b
 – Kreditart: Leasing
+b
 – Vertragsbeginn
+b
 – Anzahl Raten
+b
 – Höhe der Leasingverpflichtung (berechnet auf die
+b
 vereinbarte Vertragsdauer, ohne Restwert)
 – Vertragsende
-– Höhe der monatlichen Leasingraten (ohne allfällige bei
-Vertragsabschluss geleistete Beträge)
+b
+– Höhe der monatlichen Leasingraten (ohne allfällige bei Ver- b
+tragsabschluss geleistete Beträge)
 2. bei Verzug:
 – Grunddaten der Konsumentin oder des Konsumenten
 – Vertragsbeginn
@@ -550,4 +574,10 @@ IV. Bei Überziehungskrediten auf laufendem Konto
 – Ausstehender Kreditbetrag (Saldo)
 – Datum (Stichtag) Nachmeldung
 
-6
+7
+
+221.214.11
+
+8
+
+Ergänzungs- und Ausführungserlasse zum OR
