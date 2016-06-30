@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.512"
 title: "Ausführungsbestimmungen über die Schulgesundheit"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/70457/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/70458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13936"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 410.512
 Ausführungsbestimmungen
 über die Schulgesundheit
-vom 19. Januar 2016 (Stand 1. Februar 2016)
+vom 19. Januar 2016 (Stand 1. Juli 2016)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 5 Absatz 1 und Artikel 21 Absatz 2 und 3 des
 Gesundheitsgesetzes vom 3. Dezember 20151),
@@ -68,22 +68,20 @@ haben, kostenlos durchgeführt:
 a.
 eine ärztliche Untersuchung im Kindergarten oder bei Schuleintritt
 (bei freier Arztwahl);
-b.
-eine Haltungskontrolle in der Primarschule (Reihenuntersuch);
+b. * eine standardisierte Hörkontrolle im Kindergarten und in der Primarschule (Reihenuntersuch);
 c.
 eine Visuskontrolle im Kindergarten oder bei Schuleintritt (Reihenuntersuch);
-d.
-eine klassenweise Gesundheitsberatung im neunten Schuljahr (eine
-Lektion) mit der Möglichkeit eines anschliessenden Individualgesprächs für die Klärung persönlicher Fragen und für die Vermittlung
-weiterer Hilfe;
+d. * eine klassenweise Gesundheitsberatung im achten oder neunten
+Schuljahr (zwei Lektionen);
 e.
 jährliche zahnärztliche Untersuche im Kindergarten und während
 den sechs Jahren Primarschule (bei freier Zahnarztwahl).
 2. Zuständigkeiten und Aufgaben
 Art. 4
-1
 
 Finanzdepartement
+
+1
 
 Das Finanzdepartement überwacht die Durchführung der Gesundheitskontrollen und der Gesundheitsberatung in Schulklassen. Es ist insbesondere zuständig für:
 a.
@@ -98,31 +96,32 @@ der Kantonszahnärztin sowie weiteren Fachpersonen;
 d.
 die Erstellung von Weisungen für die statistische Datenerhebung
 und Berichterstattung über die Gesundheitskontrollen und die Gesundheitsberatung in Schulklassen.
-
-2
-
-410.512
 Art. 5
+1
 
 Kantonsarzt bzw. Kantonsärztin
-
-1
 
 Der Kantonsarzt bzw. die Kantonsärztin ist zuständig für:
 a.
 die fachliche Durchführung der ärztlichen Gesundheitskontrollen und
 der Gesundheitsberatung in Schulklassen;
+2
+
+410.512
 b.
+c.
+
+d.
+e.
+
 die allgemeine Anordnung des ärztlich bedingten Schulausschlusses
 und anderer Massnahmen;
-c.
 die Orientierung der Erziehungsberechtigten und nötigenfalls anderer Instanzen, in Absprache mit dem Bildungs- und Kulturdepartement bzw. Einwohnergemeinderat;
-d.
 die Beratung des schulpsychologischen und logopädischen Diensts;
-e.
 das Schliessen von Klassen oder Schulen bei Massenerkrankungen
 in Absprache mit dem Bildungs- und Kulturdepartement bzw.
 Einwohnergemeinderat.
+
 Art. 6
 
 Einwohnergemeinden
@@ -158,16 +157,15 @@ Gemeinde- oder Hausarzt bzw. Gemeinde- oder Hausärztin
 Schüler und Schülerinnen, welche trotz ansteckender Krankheiten die
 Schule besuchen, werden vom Gemeinde- oder Hausarzt bzw. von der
 Gemeinde- oder Hausärztin vorübergehend ausgeschlossen.
+2
+
+Der Gemeindearzt bzw. die Gemeindeärztin ist in Zusammenarbeit mit
+dem Schulgesundheitsdienst für die Durchführung der Gesundheitsberatung im achten oder neunten Schuljahr verantwortlich. Die Gesundheitsberatung erfolgt in Absprache mit der jeweiligen Lehrperson und ist auf
+die Bedürfnisse der Jugendlichen auszurichten. *
 
 3
 
 410.512
-2
-
-Der Gemeindearzt bzw. die Gemeindeärztin ist in Zusammenarbeit mit
-dem Schulgesundheitsdienst für die Durchführung der Haltungskontrolle
-in der Primarschule und der Gesundheitsberatung im neunten Schuljahr
-verantwortlich. Die Gesundheitsberatung erfolgt in Absprache mit der jeweiligen Lehrperson und ist auf die Bedürfnisse der Jugendlichen auszurichten.
 Art. 9
 
 Schulrat
@@ -205,17 +203,12 @@ sorgen.
 
 Es ist Sache der Erziehungsberechtigten, die Lehrerschaft über ärztliche
 Befunde zu orientieren, welche im Unterricht von Bedeutung sein können.
-
-4
-
-410.512
 3. Finanzielle Bestimmungen
 3.1. Kostenverteilung
 Art. 12
+1
 
 Kostenteilung zwischen Kanton und Einwohnergemeinden
-
-1
 
 Der Kanton trägt die Kosten für:
 a.
@@ -223,11 +216,17 @@ die Besoldung des Kantonsarztes bzw. der Kantonsärztin sowie des
 Kantonszahnarztes bzw. der Kantonszahnärztin;
 b.
 den Schulgesundheitsdienst;
+
+4
+
+410.512
 c.
+d.
+
 die Gesundheitskontrollen (ärztliche und zahnärztliche Untersuche)
 und die Gesundheitsberatung in Schulklassen;
-d.
 die Kosten für Drucksachen und die Durchführung von Präventionsaktionen, die durch das Finanzdepartement veranlasst werden.
+
 2
 
 Die Einwohnergemeinden tragen die Kosten für die Durchführung der
@@ -254,10 +253,6 @@ Kosten der Erziehungsberechtigten
 Sämtliche medizinischen und zahnmedizinischen Behandlungskosten,
 eingeschlossen Kiefer- und Zahnregulierungen sowie Impfungen, gehen
 zulasten der Erziehungsberechtigten.
-
-5
-
-410.512
 3.2. Tarife und Taxen
 Art. 15
 
@@ -266,32 +261,32 @@ Tarife und Taxen
 1
 
 Die Gesundheitskontrollen, die Gesundheitsberatung sowie die Individualgespräche werden wie folgt entschädigt (Beträge in Fr.):
-a.
-Ärztliche Untersuchung im Kindergarten oder bei Schuleintritt, eingeschlossen Gehörtest (freie Arztwahl mit Gutschein), pauschal pro
-Kind:
+a. * Ärztliche Untersuchung im Kindergarten oder bei Schuleintritt (freie
+Arztwahl mit Gutschein), pauschal pro Kind:
 90.–
-b.
-Haltungskontrolle in der Primarschule (Reihenuntersuch), pauschal
-pro Kind:
-30.–
-c.
-Gesundheitsberatung im neunten Schuljahr (eine Lektion), pauschal
-pro Klasse:
+b. * Hörkontrolle im Kindergarten und in der Primarschule (Reihenuntersuch), pauschal pro Untersuch:
+12.–
+c. * Gesundheitsberatung im achten oder neunten Schuljahr (zwei Lektionen), pauschal pro Klasse:
 555.–
-d.
-Individualgespräch im neunten Schuljahr (mit Gutschein), pauschal
-pro Jugendliche:
-75.–
+d. * …
 e.
 Visuskontrolle im Kindergarten oder bei Schuleintritt (Reihenuntersuch), pauschal pro Kind:
 17.85
 f.
 Zahnärztlicher Untersuch (freie Zahnarztwahl), 9,5 Taxpunkte, Taxpunktwert Fr. 3.10; Wert des Gutscheins pro Kind:
 29.45
+5
+
+410.512
 2
 
-Die Unterwaldner Ärzte- bzw. Obwaldner Zahnärztegesellschaft werden
-bei Anpassungen zu den Tarifen und Taxen angehört.
+Die Obwaldner Ärzte- bzw. Zahnärztegesellschaft werden bei Anpassungen zu den Tarifen und Taxen angehört. *
+
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2016, 4
+Ursprüngliches Inkraftreten: 1. Februar 2016
+geändert durch:
+- Nachtrag vom 7. Juni 2016, in Kraft seit 1. Juli 2016 (OGS 2016, 40)
 
 6
 
@@ -309,14 +304,74 @@ Element
 Fundstelle
 
 19.01.2016
+07.06.2016
+07.06.2016
+07.06.2016
+07.06.2016
 
 01.02.2016
-
-Erlass
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 OGS 2016, 4
+OGS 2016, 40
+OGS 2016, 40
+OGS 2016, 40
+OGS 2016, 40
+
+07.06.2016
+
+01.07.2016
+
+geändert
+
+OGS 2016, 40
+
+07.06.2016
+
+01.07.2016
+
+geändert
+
+OGS 2016, 40
+
+07.06.2016
+
+01.07.2016
+
+aufgehoben
+
+OGS 2016, 40
+
+07.06.2016
+
+01.07.2016
+
+Erlass
+Art. 3 Abs. 1, b.
+Art. 3 Abs. 1, d.
+Art. 8 Abs. 2
+Art. 15 Abs. 1,
+a.
+Art. 15 Abs. 1,
+b.
+Art. 15 Abs. 1,
+c.
+Art. 15 Abs. 1,
+d.
+Art. 15 Abs. 2
+
+geändert
+
+OGS 2016, 40
 
 7
 
@@ -334,13 +389,73 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 3 Abs. 1, b.
+Art. 3 Abs. 1, d.
+Art. 8 Abs. 2
+Art. 15 Abs. 1,
+a.
+Art. 15 Abs. 1,
+b.
+Art. 15 Abs. 1,
+c.
+Art. 15 Abs. 1,
+d.
+Art. 15 Abs. 2
 
 19.01.2016
+07.06.2016
+07.06.2016
+07.06.2016
+07.06.2016
 
 01.02.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 OGS 2016, 4
+OGS 2016, 40
+OGS 2016, 40
+OGS 2016, 40
+OGS 2016, 40
+
+07.06.2016
+
+01.07.2016
+
+geändert
+
+OGS 2016, 40
+
+07.06.2016
+
+01.07.2016
+
+geändert
+
+OGS 2016, 40
+
+07.06.2016
+
+01.07.2016
+
+aufgehoben
+
+OGS 2016, 40
+
+07.06.2016
+
+01.07.2016
+
+geändert
+
+OGS 2016, 40
 
 8
