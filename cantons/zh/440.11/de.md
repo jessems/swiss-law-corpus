@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.11"
 title: "Kulturförderungsverordnung"
 lang: "de"
-version: "2011-07-01"
-source: "https://zh.odat.ch/cc/440.11-073.html"
+version: "2016-07-01"
+source: "https://zh.odat.ch/cc/440.11-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23076"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -36,13 +36,14 @@ beschliesst:
 
 <sup>1</sup> Die Direktion der Justiz und des Innern (Direktion) führt eine Fachstelle Kultur. Sie ist Anlaufstelle für kulturelle Fragen des Kantons. Ihr obliegt die Umsetzung des Kulturförderungsgesetzes[^2].
 
-<sup>2</sup> Die Fachstelle erfüllt insbesondere folgende Aufgaben:
+<sup>2</sup> Die Fachstelle Kultur erfüllt insbesondere folgende Aufgaben:[^3]
 
 - a. Beratung der Direktion in kulturellen Angelegenheiten,
 - b. Vertretung des Kantons in kulturellen Gremien,
 - c. Vorbereitung von Richtlinien der Direktion über die Kulturförderung auf der Grundlage des Kulturförderungsleitbildes des Regierungsrates,
-- d. Gewährung von Beiträgen und Ankäufe von Werken im Rahmen der Direktionskompetenz,
-- e. Führung des Sekretariates der Kulturförderungskommission und ihrer Fachgruppen.
+- d. [^4] Anerkennung und Befristung der Beitragsberechtigung gemäss § 4 des Staatsbeitragsgesetzes vom 1. April 1990[^5] im Rahmen der Direktionskompetenz,
+- e. Gewährung von Beiträgen und Ankäufe von Werken im Rahmen der Direktionskompetenz,
+- f. Führung des Sekretariates der Kulturförderungskommission und ihrer Fachgruppen.
 
 ###### § 4 Kulturförderungskommission – a. Bestand
 
@@ -50,7 +51,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat wählt auf Antrag der Direktion die weiteren, höchstens 20 Mitglieder der Kommission.
 
-<sup>3</sup> Die Mitglieder werden der Amtsdauer des Regierungsrates folgend gewählt. Sie können längstens acht Jahre der Kommission angehören.[^3]
+<sup>3</sup> Die Mitglieder werden der Amtsdauer des Regierungsrates folgend gewählt. Sie können längstens acht Jahre der Kommission angehören.[^6]
 
 ###### § 5 b. Sitzungen
 
@@ -88,4 +89,7 @@ Diese Verordnung tritt am 1. Juli 2010 in Kraft.
 
 [^1]: OS 65, 339; Begründung siehe ABl 2010, 1187.
 [^2]: LS 440.1.
-[^3]: Fassung gemäss RRB vom 30. März 2011 (OS 66, 398; ABl 2011, 1015). In Kraft seit 1. Juli 2011.
+[^3]: Fassung gemäss RRB vom 6. April 2016 (OS 71, 212; ABl 2016-04-15). In Kraft seit 1. Juli 2016.
+[^4]: Eingefügt durch RRB vom 6. April 2016 (OS 71, 212; ABl 2016-04-15). In Kraft seit 1. Juli 2016.
+[^5]: LS 132.2.
+[^6]: Fassung gemäss RRB vom 30. März 2011 (OS 66, 398; ABl 2011, 1015). In Kraft seit 1. Juli 2011.
