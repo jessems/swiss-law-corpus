@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/844"
 title: "Ordonnance du 9 décembre 2011 sur l'informatique et la télécommunication dans l'administration fédérale (Ordonnance sur l'informatique dans l'administration fédérale, OIAF)"
 short: "OIAF"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20160101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans l’administration fédérale
 172.010.58
 
 (Ordonnance sur l’informatique dans l’administration fédérale, OIAF)
-du 9 décembre 2011 (Etat le 1er janvier 2016)
+du 9 décembre 2011 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 43 et 47 de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -306,24 +306,29 @@ infrastructures de l’information.
 
 organisation et de son travail.
 
-Chapitre 4
+Chapitre 43
 Participation de la Confédération à l’harmonisation des applications
-spécialisées de police
+spécialisées des domaines judiciaire et policier
 Art. 13
-1 Les services de la Confédération qui gèrent des applications spécialisées de police
-collaborent avec les cantons afin d’harmoniser ces applications.
+1 Les
+
+services de la Confédération qui gèrent des applications spécialisées des
+domaines judiciaire et policier collaborent avec les cantons afin d’harmoniser ces
+applications.
+
 2 Les modalités de cette collaboration, notamment la création d’organes communs à
 
-la Confédération et aux cantons, sont fixées dans une convention conclue avec les
+la Confédération et aux cantons, sont fixées dans des conventions conclues avec les
 cantons.
-3 En vertu de la présente ordonnance et conformément à la convention avec les
+3 En vertu de la présente ordonnance et conformément aux conventions avec les
 
 cantons, les départements concernés peuvent conclure des conventions d’exécution
 pour les différents projets. Ce faisant, ils veillent à respecter les directives de la
 présente ordonnance.
 4 Ils informent les organes communs des projets en cours et futurs dans le domaine
 
-des applications spécialisées de police et veillent à ce que ces dernières soient conformes aux décisions prises par les organes communs.
+des applications spécialisées des domaines judiciaire et policier et veillent à ce que
+ces dernières soient conformes aux décisions prises par les organes communs.
 
 Chapitre 5
 Section 1
@@ -336,6 +341,9 @@ Art. 14
 Conseil fédéral
 
 Le Conseil fédéral:
+
+3
+
 a.
 
 définit la stratégie de la Confédération en matière de TIC;
@@ -344,17 +352,21 @@ b.
 
 définit les services standard et leurs modèles de marché;
 
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1783).
+
+5
+
+172.010.58
+
+Conseil fédéral et administration fédérale
+
 c.
 
 surveille la mise en œuvre de la stratégie de la Confédération en matière de
 TIC par le biais du contrôle de gestion et fixe des mesures si nécessaire;
 
-5
-
-172.010.58
 d.
-
-Conseil fédéral et administration fédérale
 
 décide dans quels domaines il convient d’édicter ou d’adapter des directives
 concernant les TIC;
@@ -428,12 +440,12 @@ de définir les directives concernant les TIC au niveau de la Confédération,
 dans le cadre de la stratégie en matière de TIC définie par le Conseil fédéral.
 Elle recense à cet effet les exigences des départements et de la Chancellerie
 fédérale. Elle est responsable de la gestion financière des TIC au niveau de
-la Confédération, ainsi que des instruments d’aide au pilotage et à la gestion
 
 O sur l’informatique dans l’administration fédérale
 
 172.010.58
 
+la Confédération, ainsi que des instruments d’aide au pilotage et à la gestion
 des TIC, notamment en matière de contrôle de gestion des TIC et de gestion
 de portefeuille des TIC;
 e.
@@ -473,7 +485,7 @@ d’assurer la direction opérationnelle de la cyberadministration suisse;
 l.
 
 de diriger le «Service des technologies de l’information dans les marchés
-publics» (art. 21 de l’O du 22 nov. 2006 sur l’organisation des marchés publics de la Confédération3).
+publics» (art. 21 de l’O du 22 nov. 2006 sur l’organisation des marchés publics de la Confédération4).
 
 2 Elle collabore avec les cantons, les organisations pertinentes, les milieux écono-
 
@@ -484,7 +496,7 @@ disposer des connaissances spécialisées nécessaires.
 dérogations à ses directives concernant les TIC, des exigences quant à l’exploitation
 des TIC ou le déroulement de projets et de programmes:
 
-3
+4
 
 a.
 
@@ -510,7 +522,7 @@ Conseil de l’informatique de la Confédération
 1 Le Conseil de l’informatique de la Confédération (CI) se compose du délégué au
 
 pilotage des TIC (art. 20a de l’O du 17 fév. 2010 sur l’organisation du Département
-fédéral des finances4) et d’un représentant nommément désigné de chaque département et de la Chancellerie fédérale. Le délégué en assure la présidence.
+fédéral des finances5) et d’un représentant nommément désigné de chaque département et de la Chancellerie fédérale. Le délégué en assure la présidence.
 2 Un
 
 représentant de l’Administration fédérale des finances (AFF), du Préposé
@@ -565,7 +577,7 @@ d’armasuisse (Logistique & Immobilier DDPS).
 un représentant de la Base d’aide au commandement (BAC) y participent avec voix
 consultative.
 
-4
+5
 
 8
 
@@ -581,7 +593,7 @@ coordonne les décisions entre l’AFF, l’OFPER, l’OFCL, la logistique et
 l’immobilier du DDPS et l’UPIC en matière d’appui, par les TIC, des processus de
 soutien utilisés dans l’ensemble de l’administration fédérale pour les finances, le
 personnel, les constructions, la logistique, le controlling des achats et la gestion
-immobilière.5
+immobilière.6
 
 Section 2
 
@@ -629,7 +641,7 @@ concernant les TIC et des décisions du Conseil fédéral, du DFF, de l’UPIC e
 départements ou de la Chancellerie fédérale dans leurs domaines de compétences
 respectifs.
 
-5
+6
 
 Nouvelle teneur selon le ch. III 2 de l’O du 18 nov. 2015, en vigueur depuis le
 1er janv. 2016 (RO 2015 4873).
@@ -667,21 +679,21 @@ Procédure
 seurs externes est régie par:
 a.
 
-la loi du 16 décembre 1994 sur les marchés publics6;
+la loi du 16 décembre 1994 sur les marchés publics7;
 
 b.
 
-l’ordonnance du 11 décembre 1995 sur les marchés publics7;
+l’ordonnance du 11 décembre 1995 sur les marchés publics8;
 
 c.
 
 l’ordonnance du 22 novembre 2006 sur l’organisation des marchés publics
-de la Confédération8;
+de la Confédération9;
 
 d.
 
 l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la
-logistique de la Confédération9;
+logistique de la Confédération10;
 
 2 En cas d’acquisitions de prestations auprès d’un fournisseur externe, les directives
 
@@ -696,11 +708,11 @@ Contrats-types
 Pour l’acquisition de prestations en matière de TIC auprès de fournisseurs externes,
 l’adjudicateur se conforme aux contrats-types existants.
 
-6
 7
 8
-
 9
+
+10
 
 10
 
@@ -727,7 +739,7 @@ Gestion financière des TIC
 
 budgétisation et la comptabilisation des ressources affectées aux TIC
 s’effectuent en principe de manière décentralisée, conformément aux dispositions de
-la loi du 7 octobre 2005 sur les finances10.
+la loi du 7 octobre 2005 sur les finances11.
 
 2 L’UPIC gère des ressources budgétisées de manière centralisée pour la fourniture
 de services standard. En règle générale, l’exploitation des services standard est
@@ -763,7 +775,7 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédé-
 
-rale11 est abrogée.
+rale12 est abrogée.
 2 La modification du droit en vigueur est réglée dans l’annexe.
 
 Art. 30
@@ -772,8 +784,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-10
 11
+12
 
 RS 611.0
 [RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491]
@@ -788,9 +800,9 @@ Annexe
 (art. 29, al. 2)
 
 Modification du droit en vigueur
-…12
+…13
 
-12
+13
 
 12
 
