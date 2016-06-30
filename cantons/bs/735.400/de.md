@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "735.400"
 title: "Verordnung über die Gebühren der Feuerpolizei"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/735.400/versions/3756/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/735.400/versions/3890/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3540"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren der Feuerpolizei
 
-Vom 23. Dezember 2003 (Stand 14. Dezember 2006)
+Vom 23. Dezember 2003 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -93,7 +93,7 @@ erlässt gestützt auf das Gesetz über die Verwaltungsgebühren vom 9. März 19
 
 ###### § 13 7. Verfügungen und Verzeigungen
 
-<sup>1</sup> Für das Verfassen von Verfügungen der Feuerpolizei und von Verzeigungen durch die Feuerpolizei werden Schreibgebühren erhoben. Es gelten die Bemessungsgrundlagen gemäss §§ 2 und 3 dieser Verordnung.
+<sup>1</sup> Für das Verfassen von Verfügungen der Feuerpolizei und von Überweisungen mit Antrag an die Staatsanwaltschaft durch die Feuerpolizei werden Schreibgebühren erhoben. Es gelten die Bemessungsgrundlagen gemäss §§ 2 und 3 dieser Verordnung. \*
 
 ###### § 14 \* 8. Weitere Gebühren
 
@@ -126,12 +126,14 @@ KB 31.12.2003
 |---|---|---|---|---|
 | 23.12.2003 | 01.01.2004 | Erlass | Erstfassung | KB 31.12.2003 |
 | 05.12.2006 | 14.12.2006 | § 14 | totalrevidiert | - |
+| 28.06.2016 | 01.07.2016 | § 13 Abs. 1 | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.12.2003 | 01.01.2004 | Erstfassung | KB 31.12.2003 |
+| § 13 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 14 | 05.12.2006 | 14.12.2006 | totalrevidiert | - |
 
 [^1]: SG 153.800.
