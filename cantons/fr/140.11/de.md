@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/22176/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/22177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "pdf"
 ---
@@ -184,6 +184,30 @@ vorgebracht werden.
 3 Der Antrag oder die Frage sowie die vom Gemeinderat erteilte Antwort
 werden in das Protokoll eingetragen. Auf Begehren erhält der betroffene
 Bürger eine Kopie davon.
+Art. 8a
+
+Geheime Abstimmung (Art. 18 Abs. 2 GG)
+
+1 Wird geheim abgestimmt, so werden die folgenden Elemente festgestellt
+
+und im Protokoll eingetragen:
+a) Zahl der zum Zeitpunkt der Abstimmung anwesenden Bürger;
+b) Zahl der verteilten Stimmzettel;
+c) Zahl der eingegangenen Stimmzettel;
+d) Zahl der ungültigen Stimmzettel;
+e) Zahl der leeren Stimmzettel;
+f) Zahl der Stimmzettel mit «ja»;
+g) Zahl der Stimmzettel mit «nein».
+2 Die Stimmzettel mit «Enthaltung» gelten als leere Stimmzettel.
+
+4
+
+Gemeinden – R
+
+140.11
+
+3 Der Präsident gibt das Abstimmungsergebnis unverzüglich bekannt.
+
 Art. 9
 
 Wahl (Art. 19 GG)
@@ -198,21 +222,12 @@ bestimmt
 die
 Gemeindeversammlung vor der Wahl diese Zahl.
 Art. 9a
-
 b) Kandidaturen
-
 Kandidaturen können bis zum Zeitpunkt der Wahl vorgeschlagen werden.
 Das Präsidium der Gemeindeversammlung gibt die kandidierenden
 Personen in alphabetischer Reihenfolge bekannt, bevor zur Wahl
 geschritten wird. Artikel 9b bleibt vorbehalten.
-
-4
-
-Gemeinden – R
-
 Art. 9b
-
-140.11
 
 c) Wahl ohne Wahlgang
 
@@ -240,33 +255,39 @@ Reihenfolge verwendet werden.
 sich nach den Bestimmungen des Gesetzes über die politischen Rechte, das
 sinngemäss anwendbar ist.
 Art. 9d
+
 bb) Erster Wahlgang
+
 1 Nach der Auszählung gibt das Präsidium folgende Angaben bekannt:
+
 a) Zahl der verteilten Wahlzettel;
-b) Zahl der eingegangenen Wahlzettel;
-c) Zahl der ungültigen Wahlzettel;
-d) Zahl der leeren Wahlzettel;
-e) Zahl der gültigen Wahlzettel;
-f) absolutes Mehr der gültigen Wahlzettel;
-g) Namen der Personen, die Stimmen erhalten haben, in der Reihenfolge
+5
+
+Gemeinden – R
+
+140.11
+
+b)
+c)
+d)
+e)
+f)
+g)
+
+Zahl der eingegangenen Wahlzettel;
+Zahl der ungültigen Wahlzettel;
+Zahl der leeren Wahlzettel;
+Zahl der gültigen Wahlzettel;
+absolutes Mehr der gültigen Wahlzettel;
+Namen der Personen, die Stimmen erhalten haben, in der Reihenfolge
 und unter Angabe ihrer Stimmenzahl.
 2 Das Präsidium erklärt diejenigen Personen als gewählt, die das absolute
 Mehr erreicht haben.
 3 Erreichen zu viele Personen das absolute Mehr, so sind diejenigen
 gewählt, die am meisten Stimmen haben.
-
-5
-
-Gemeinden – R
-
 Art. 9e
-
-140.11
-
 cc) Kandidaturen für den zweiten Wahlgang
-
 1 Sind nach dem ersten Wahlgang noch nicht alle Sitze besetzt, so findet ein
-
 zweiter Wahlgang statt.
 2 Zum zweiten Wahlgang werden die im ersten Wahlgang nicht gewählten
 Kandidaten zugelassen, wobei ihre Zahl die doppelte Zahl der noch zu
@@ -290,15 +311,19 @@ Wahlzettel bekannt.
 2 Das Präsidium erklärt diejenigen Personen als gewählt, die am meisten
 Stimmen erhalten haben.
 Art. 9g
-
 e) Ergänzungswahl
-
 Wird ein Sitz frei, so findet eine Ergänzungswahl gemäss den Artikeln 9a–
 10 dieses Reglements statt. Auf die Ergänzungswahl kann nur dann
 verzichtet werden, wenn die Vakanz innert sechs Monaten vor dem Ende
 der Legislaturperiode wirksam wird und sofern das Quorum noch
 gewährleistet ist.
+6
+
+Gemeinden – R
+
 Art. 10
+
+140.11
 
 f) Gemeindereglement
 
@@ -324,19 +349,9 @@ Protokoll (Art. 22 GG)
 a) Aufzeichnung mit technischen Hilfsmitteln
 
 …
-6
-
-Gemeinden – R
-
 Art. 13
-
-140.11
-
 b) Öffentlichkeit des Protokolls (Art. 22 GG)
-
-1
-
-Der Gemeinderat ist dafür besorgt, dass das Protokoll ab dessen
+1 Der Gemeinderat ist dafür besorgt, dass das Protokoll ab dessen
 Ausfertigung von jeder Person, die es wünscht, eingesehen werden kann.
 2 Das Protokoll wird ab dessen Ausfertigung auf der Website der Gemeinde
 veröffentlicht. Indessen:
@@ -360,8 +375,22 @@ Anträge.
 spricht als erster, wenn keine Kommission eingesetzt wurde.
 3 Beim Voranschlag und bei den Jahresrechnungen äussert sich der
 Vertreter des Gemeinderates als erster; der Präsident oder der
-Berichterstatter der Finanzkommission gibt anschliessend deren
+
+7
+
+140.11
+
+Gemeinden – R
+
+Berichterstatter der Finanzkommission
 Stellungnahme bekannt.
+
+gibt
+
+anschliessend
+
+deren
+
 Art. 14ter c) Berichterstattung der Minderheit
 Wurde eine Vorlage durch eine Kommission geprüft und erhält ein
 Minderheitsantrag mindestens zwei Fünftel der Stimmen, so kann die
@@ -373,21 +402,13 @@ d) Reihenfolge der Abstimmungen
 
 1 Der Antrag des Gemeinderates gelangt als erster zur Abstimmung.
 2 Erhält der Antrag des Gemeinderates die Mehrheit der Stimmen, werden
-
 die anderen Anträge der Versammlung nicht mehr unterbreitet.
-
-7
-
-Gemeinden – R
-
-140.11
-
 3 Erhält der Antrag des Gemeinderates nicht die Mehrheit der Stimmen, so
-
 wird nach dem gleichen Verfahren zuerst über den Antrag der Kommission
 und gegebenenfalls über die übrigen Anträge abgestimmt.
 4 Die Gemeinden können jedoch in einem allgemein verbindlichen
 Reglement eine andere Abstimmungsreihenfolge vorschreiben.
+
 2. Generalrat
 Art. 15a
 
@@ -408,7 +429,14 @@ zwanzig auf Gemeindeebene stimmberechtigten Personen versehen sein.
 Ausübung der politischen Rechte gelten sinngemäss für die Einreichung
 des Begehrens, für die Veröffentlichung der Initiative und für die
 Unterschriftensammlung.
+
+8
+
+Gemeinden – R
+
 Art. 15c
+
+140.11
 
 bb) Vorgehen nach der Einreichung der Unterschriften
 
@@ -426,26 +454,15 @@ gemäss Absatz 2 dieses Artikels zurückgezogen werden.
 Art. 15d c) Begehren der Gemeindeversammlung
 Beschliesst die Gemeindeversammlung, die Frage der Einführung des
 Generalrats den Stimmberechtigten an der Urne vorzulegen, so muss die
-
-8
-
-140.11
-
-Gemeinden – R
-
 Volksabstimmung
 innerhalb
 von
+180
+Tagen
+nach
+dem
 Versammlungsbeschluss stattfinden.
 Art. 15e
-
-180
-
-Tagen
-
-nach
-
-dem
 
 d) Begehren des Gemeinderats
 
@@ -463,47 +480,43 @@ Rat vertretenen Parteien oder Gruppen gewählt.
 2 Die Präsidenten der Parteien oder Gruppen legen dem Büro deren
 Kandidatenvorschläge schriftlich vor.
 Art. 17
-…
 
 b) Organisation
 
+…
 Art. 18
+…
 
 c) Berichterstattung der Minderheit
 
-…
 Art. 19
 
 Wahlen (Art. 46 GG)
 
 …
-Art. 20 und 21
-...
-Art. 22
-
-Verweis (Art. 51bis GG)
-
-1 Im Übrigen gelten die Artikel 2 und 3 sowie 6–15 dieses Reglements
-
-sinngemäss auch für den Generalrat.
-
-2 Die in Artikel 13 dem Gemeinderat zugewiesenen Aufgaben werden vom
-
-Büro wahrgenommen.
-
-Art. 23
-Referendum (Art. 52 GG)
-Kann die Gesamtheit der Investitionsausgaben nicht durch den Gewinn des
-Laufenden Voranschlages gedeckt werden, so unterliegt jeder einzelne
-Investitionsentscheid dem fakultativen Referendum.
 
 9
 
 Gemeinden – R
 
-Art. 23a
-
 140.11
+
+Art. 20 und 21
+...
+Art. 22
+Verweis (Art. 51bis GG)
+1 Im Übrigen gelten die Artikel 2 und 3 sowie 6–15 dieses Reglements
+sinngemäss auch für den Generalrat.
+2 Die in Artikel 13 dem Gemeinderat zugewiesenen Aufgaben werden vom
+Büro wahrgenommen.
+Art. 23
+
+Referendum (Art. 52 GG)
+
+Kann die Gesamtheit der Investitionsausgaben nicht durch den Gewinn des
+Laufenden Voranschlages gedeckt werden, so unterliegt jeder einzelne
+Investitionsentscheid dem fakultativen Referendum.
+Art. 23a
 
 Aufhebung des Generalrats (Art. 53 GG)
 
@@ -534,6 +547,12 @@ e) Geschäftsverteilung: Bildung und Zuteilung der Ressorts,
 Kompetenzdelegationen;
 f) Entschädigung der Gemeinderatsmitglieder (Spesen, Sitzungsgelder,
 Vergütungen);
+10
+
+Gemeinden – R
+
+140.11
+
 g) Prävention interner Konflikte und Verfahren zu deren Bewältigung;
 h) Bedingungen für das Abheben von Bankguthaben und die Rückzahlung
 von Kapitalanlagen (Art. 40);
@@ -543,13 +562,6 @@ j) Regelung der Zuständigkeiten zur Visierung von Buchhaltungsbelegen
 (Art. 43b);
 k) Aktenübergabe am Ende des Mandats (Information an den
 Amtsnachfolger, Vernichtung von persönlichen Unterlagen).
-
-10
-
-Gemeinden – R
-
-140.11
-
 Art. 25
 
 Ausstand (Art. 65 GG)
@@ -585,26 +597,34 @@ Art. 29
 e) Entscheid über die Ausstandspflicht
 1 Der Betroffene hat von Amtes wegen in den Ausstand zu treten.
 2 Der Gemeinderat sorgt für die Einhaltung der Ausstandsvorschriften.
-3
-Ist die Ausstandspflicht streitig, so entscheidet darüber der
-Gesamtgemeinderat unter Ausschluss des Betroffenen.
-Art. 30
-f) Verlassen des Sitzungsraumes
-1 Eine Person, die in den Ausstand getreten ist, hat den Sitzungsraum vor
-jeglicher Beratung über das betreffende Geschäft zu verlassen.
-2…
-Art. 31
-g) Erwähnung im Protokoll
-Das Protokoll erwähnt die Namen der Personen, die in den Ausstand
-getreten sind, und die Gründe für den Ausstand.
 
 11
 
 Gemeinden – R
+3
 
-Art. 32
+Ist die Ausstandspflicht streitig, so entscheidet
+Gesamtgemeinderat unter Ausschluss des Betroffenen.
+Art. 30
 
 140.11
+darüber
+
+der
+
+f) Verlassen des Sitzungsraumes
+
+1 Eine Person, die in den Ausstand getreten ist, hat den Sitzungsraum vor
+
+jeglicher Beratung über das betreffende Geschäft zu verlassen.
+2…
+Art. 31
+
+g) Erwähnung im Protokoll
+
+Das Protokoll erwähnt die Namen der Personen, die in den Ausstand
+getreten sind, und die Gründe für den Ausstand.
+Art. 32
 
 Protokoll (Art. 66 GG)
 
@@ -640,22 +660,27 @@ b) Gemeindekassier
 Gemeinderat die Kassaübergabe vor, oder lässt diese vornehmen, und lässt
 ein Inventar der Dokumente erstellen, die dem neuen Kassier übergeben
 werden.
-2 Die dem Nachfolger nicht übergebenen Dokumente werden registriert und
-im Gemeindearchiv untergebracht.
-Art. 36
-c) Kassaübergabe
-1 Von jeder Kassaübergabe ist ein Protokoll zu erstellen, welches
-mindestens folgende Angaben enthält:
-a) die Namen der anwesenden Personen, den Ort und das Datum der
-Übergabe;
-b) den Saldo der Kasse und der Postcheckkonti;
-c) eine ausführliche Aufstellung der Forderungen und Schulden;
 12
 
 Gemeinden – R
 
 140.11
 
+2 Die dem Nachfolger nicht übergebenen Dokumente werden registriert und
+
+im Gemeindearchiv untergebracht.
+Art. 36
+
+c) Kassaübergabe
+
+1
+
+Von jeder Kassaübergabe ist ein Protokoll zu erstellen, welches
+mindestens folgende Angaben enthält:
+a) die Namen der anwesenden Personen, den Ort und das Datum der
+Übergabe;
+b) den Saldo der Kasse und der Postcheckkonti;
+c) eine ausführliche Aufstellung der Forderungen und Schulden;
 d) eine Zwischenbilanz.
 Das Inventar der Dokumente wird dem Protokoll beigelegt.
 2 Das unterzeichnete Protokoll wird dem ausscheidenden und dem neuen
@@ -684,14 +709,22 @@ Postcheck- oder ein Bankkonto zu überweisen, das auf den Namen der
 Gemeinde eröffnet wird.
 3 Der Gemeindekassier kann weder für den eigenen Gebrauch Geld der
 Gemeinde verwenden noch einen Vorschuss an Liquiditäten gewähren.
-
 Art. 40
+
 b) Abhebung von Bankguthaben
+
 1 Die Gemeinde legt in ihrem Organisationsreglement die Bedingungen für
+
 das Abheben von Bankguthaben und die Rückzahlung von Kapitalanlagen
 fest. In jedem Fall muss jedoch die Anweisung für das Abheben oder die
 Rückzahlung mit der Unterschrift eines Gemeinderatsmitglieds und eines
 Mitarbeiters der Verwaltung versehen sein. Für geringfügige Summen,
+13
+
+Gemeinden – R
+
+140.11
+
 deren Höchstbetrag im Organisationsreglement festgelegt wird, genügt
 auch die doppelte Unterschrift von zwei Mitarbeitern der Verwaltung. Es
 dürfen keine Blankoanweisungen ausgestellt werden.
@@ -699,14 +732,7 @@ dürfen keine Blankoanweisungen ausgestellt werden.
 müssen die Gesuche um Abhebung von Bankguthaben oder um
 Rückzahlung von Kapitalanlagen vom Ammann oder dessen Stellvertreter
 und vom Gemeindekassier oder Gemeindeschreiber unterzeichnet werden.
-
-13
-
-Gemeinden – R
-
 Art. 41
-
-140.11
 
 c) Auskünfte
 
@@ -716,9 +742,7 @@ Gesuch hin, alle Auskünfte, welche einer gesunden Verwaltungsführung
 dienen.
 2 Er kann verlangen, vom Gemeinderat angehört zu werden.
 Art. 42
-
 d) Weisungen des Gemeinderates
-
 Im übrigen erlässt der Gemeinderat zu Beginn jeder Legislaturperiode
 Weisungen an den Gemeindekassier betreffend Bezugs- und
 Zahlungsmodalitäten.
@@ -739,27 +763,23 @@ und wesentlichen Beschlüsse des Gemeinderates, wichtige Arbeiten der
 Gemeindeverwaltung, die interkommunale Zusammenarbeit und allfällige
 Gemeindeanstalten.
 3 Artikel 42b bleibt ausserdem vorbehalten.
-Art. 42b
-
-b) Website
-
+Art. 42b b) Website
 1 Die Gemeinden verfügen, einzeln oder zusammen, über eine Website, auf
-
 der sie mindestens die in Absatz 2 aufgezählten Informationen und
 Dokumente veröffentlichen und aktualisieren.
-2 Die Websites der Gemeinden enthalten insbesondere:
-a) eine allgemeine Information über die wichtigsten Organe der Gemeinde
-und ihre Zusammensetzung sowie über die Gemeindeverwaltung;
-b) Daten, Zeiten, Orte und Traktandenlisten der Sitzungen des
-Legislativorgans sowie, gemäss Artikel 13 Abs. 2, die Protokolle dieser
-Sitzungen;
-
 14
 
 Gemeinden – R
 
 140.11
 
+2 Die Websites der Gemeinden enthalten insbesondere:
+
+a) eine allgemeine Information über die wichtigsten Organe der Gemeinde
+und ihre Zusammensetzung sowie über die Gemeindeverwaltung;
+b) Daten, Zeiten, Orte und Traktandenlisten der Sitzungen des
+Legislativorgans sowie, gemäss Artikel 13 Abs. 2, die Protokolle dieser
+Sitzungen;
 c) das Register der Interessenbindungen der Mitglieder des
 Gemeinderates;
 d) die
@@ -800,7 +820,14 @@ Zugang zu Dokumenten (DZV) gelten für die Gemeinden in den Grenzen
 von Artikel 1 DZV.
 2 Die Artikel 42d und 42g des vorliegenden Reglements bleiben ausserdem
 vorbehalten.
+
+15
+
+Gemeinden – R
+
 Art. 42d
+
+140.11
 
 d) Gemeindereglement
 
@@ -811,12 +838,6 @@ Dokumenten; diese können folgende Punkte regeln:
 a) die Organisation der Informationsaktivitäten in der Gemeinde;
 b) die Einrichtung eines Akkreditierungssystems;
 c) die Modalitäten der Ausübung des Zugangsrechts;
-15
-
-Gemeinden – R
-
-140.11
-
 d) die Regelung der Zuständigkeit für die Behandlung der
 Zugangsgesuche;
 e) die Einrichtung eines Gemeindeorgans für die Umsetzung des
@@ -850,7 +871,14 @@ Gemeindeverwaltung beantwortet, wenn sie sich auf technische und
 administrative Fragen beziehen oder wenn sie Gegenstände in deren
 Entscheidungsbereich betreffen.
 2 In den übrigen Fällen gilt die Zuständigkeitsordnung von Artikel 42e.
+
+16
+
+Gemeinden – R
+
 Art. 42g
+
+140.11
 
 c) Beantwortung der Zugangsgesuche zu Dokumenten
 
@@ -864,13 +892,6 @@ Dezember 2010 über den Zugang zu Dokumenten (DZV) sind anwendbar.
 behandelt:
 a) von der Gemeindeverwaltung, wenn sie keine besondere Schwierigkeit
 bereiten im Sinne von Artikel 8 DZV;
-
-16
-
-Gemeinden – R
-
-140.11
-
 b) gemäss der Zuständigkeitsordnung in Artikel 42e in den übrigen Fällen.
 Art. 42h
 
@@ -905,6 +926,12 @@ Art. 43a
 a) Grundsätze
 Das öffentliche Rechnungswesen wird nach den folgenden Grundsätzen
 geführt:
+17
+
+Gemeinden – R
+
+140.11
+
 a) Jährlichkeit: Der Voranschlag und die Rechnung werden für ein
 Kalenderjahr erstellt.
 b) Vorherigkeit: Der Voranschlag muss vor Beginn des betreffenden
@@ -913,13 +940,6 @@ c) Vollständigkeit: Jeder Finanzvorfall oder Buchungsvorgang muss in der
 Buchhaltung enthalten sein.
 d) Öffentlichkeit: Der Voranschlag und die Rechnung werden
 veröffentlicht.
-
-17
-
-Gemeinden – R
-
-140.11
-
 e) Einheit: Alle Ausgaben und Einnahmen der Gemeinde sind in einem
 einzigen Voranschlag und in einer einzigen Rechnung auszuweisen.
 f) Klarheit: Jedes Konto muss verständlich und eindeutig bezeichnet sein.
@@ -941,13 +961,25 @@ l) Quantitative Bindung: Eine Ausgabe kann nur bis zu dem im
 Voranschlag eingestellten Betrag getätigt werden.
 m) Zeitliche Bindung: Ein nicht verwendeter Voranschlagskredit verfällt
 am Ende des Rechnungsjahres.
-Art. 43b b) Belege
-1 Jedem Buchungsvorgang muss ein schriftlicher Beleg mit dem
+Art. 43b
+
+b) Belege
+
+1
+
+Jedem Buchungsvorgang muss ein schriftlicher Beleg mit dem
 Kontrollvisum der zuständigen Person zugrunde liegen.
 2 Enthält das Organisationsreglement keine diesbezügliche Bestimmung, so
 müssen die Buchhaltungsbelege vom Gemeinderatsmitglied, das für das
 betreffende Ressort zuständig ist, visiert werden.
+
+18
+
+Gemeinden – R
+
 Art. 43c
+
+140.11
 
 Finanzplan (Art. 86d GG)
 
@@ -961,12 +993,6 @@ den Aufwand folgende Elemente gesondert auszuweisen sind:
 – die Gemeindebeiträge an die kantonalen Ausgaben;
 – die Gemeindebeiträge an die regionalen Ausgaben;
 – der gemeindeeigene Aufwand;
-18
-
-Gemeinden – R
-
-140.11
-
 b) die Steuererträge, unter Berücksichtigung der zuletzt verfügbaren
 Steuerstatistiken;
 c) die Investitionen und ihre finanziellen Auswirkungen auf die Laufende
@@ -995,7 +1021,14 @@ einen neuen Entwurf aus, den er der Gemeindeversammlung oder dem
 Generalrat innert 60 Tagen seit der Ablehnung unterbreitet.
 2 Der Gemeinderat teilt die Ablehnung dem Amt und dem Oberamtmann
 mit.
+
+19
+
+Gemeinden – R
+
 Art. 46
+
+140.11
 
 c) Übermittlung (Art. 88 Abs. 5 GG)
 
@@ -1009,14 +1042,7 @@ a) Bei Ablehnung des Voranschlages
 Im Falle einer Ablehnung des Voranschlages kann der Gemeinderat nur die
 zur guten Funktionsweise der Verwaltung unentbehrlichen Ausgaben
 vornehmen.
-
-19
-
-Gemeinden – R
-
 Art. 48
-
-140.11
 
 b) Bericht zu Investitionsprojekten
 
@@ -1057,30 +1083,25 @@ Schuldentilgung (Art. 93 GG)
 a) Grundsatz
 1 Der Tilgungssatz eines Darlehens muss mindestens der erwarteten
 Lebensdauer der betreffenden Investition entsprechen.
-2 Der jährliche minimale Schuldentilgungsbetrag entspricht einem auf das
-Ausgangsdarlehen errechneten festen Betrag, wobei höchstens die zu
-Lasten der Gemeinde fallende Nettoausgabe nach Abzug allfälliger
-Beiträge Dritter und Subventionen berücksichtigt wird.
-Art. 53
-
-b) Jährliche Mindestsätze
-
-1
-
-Die jährlichen Mindesttilgungssätze der Anleihen und der von der
-Gemeinde Dritten gewährten Bürgschaften sind die folgenden:
-1% Gebäude des Finanzvermögens;
-2%
-Wasserbauwerke, Trinkwasserreservoirs;
 20
 
 Gemeinden – R
 
 140.11
 
-3%
+2 Der jährliche minimale Schuldentilgungsbetrag entspricht einem auf das
 
-Verwaltungs- und Schulgebäude, Sporthallen, Werkhöfe, Freizeitund Kulturzentren und andere Gebäude des Verwaltungsvermögens;
+Ausgangsdarlehen errechneten festen Betrag, wobei höchstens die zu
+Lasten der Gemeinde fallende Nettoausgabe nach Abzug allfälliger
+Beiträge Dritter und Subventionen berücksichtigt wird.
+Art. 53
+b) Jährliche Mindestsätze
+1 Die jährlichen Mindesttilgungssätze der Anleihen und der von der
+Gemeinde Dritten gewährten Bürgschaften sind die folgenden:
+1% Gebäude des Finanzvermögens;
+2%
+Wasserbauwerke, Trinkwasserreservoirs;
+3% Verwaltungs- und Schulgebäude, Sporthallen, Werkhöfe, Freizeitund Kulturzentren und andere Gebäude des Verwaltungsvermögens;
 4% Trinkwassernetze,
 Ableitungskanäle
 für
@@ -1112,7 +1133,14 @@ Investitionshilfe in Berggebieten oder gemäss der Gesetzgebung über die
 Massnahmen zur regionalen Wirtschaftsförderung gewährt werden. Die
 Tilgungsdauer derartiger Darlehen wird von den eidgenössischen und
 kantonalen Organen festgelegt.
+
+21
+
+Gemeinden – R
+
 Art. 54
+
+140.11
 
 Periodische Kontrolle der Bilanzwerte (Art. 94 GG)
 
@@ -1124,13 +1152,6 @@ flüssigen Mittel, der Geldmittelkonten und der Anleihen;
 c) die Auflösung der transitorischen Aktiven und Passiven sowie der
 Rückstellungen;
 d) die Führung der Debitoren- und Kreditorenbuchhaltung;
-
-21
-
-Gemeinden – R
-
-140.11
-
 e) die physische und buchhalterische Übereinstimmung der übrigen Aktivund Passivkonten;
 f) die Bescheinigung der für die Buchhaltung zuständigen Personen, dass
 keine anderen Barwerte, Post-, Bank- oder andere Konten existieren.
@@ -1143,9 +1164,7 @@ a) Kontenrahmen
 Die Gemeinden wenden den Kontenrahmen und die funktionale
 Gliederung, die vom Amt herausgegeben werden, an.
 Art. 56
-
 b) Inhalt
-
 Die Jahresrechnung umfasst:
 a) die Laufende Rechnung;
 b) die Investitionsrechnung;
@@ -1161,24 +1180,28 @@ Die Rechnung ist dem Amt und dem Oberamtmann spätestens zwei
 Wochen nach der Genehmigung durch die Gemeindeversammlung oder den
 Generalrat zu übermitteln.
 Art. 58
+
 d) Buchführung der Gemeindeanstalten
-1 Die Gemeindeanstalten mit Rechtspersönlichkeit führen eine von der
+
+1
+
+Die Gemeindeanstalten mit Rechtspersönlichkeit führen eine von der
 Gemeinde getrennte Buchhaltung. Die Buchhaltung der übrigen Anstalten
 ist wesentlicher Bestandteil der Gemeinderechnung.
-2 Es gelten der Kontenplan und die Buchungsvorschriften der Gemeinde;
-die Spezialgesetzgebung und allfällige vom Organisationsreglement der
-Anstalt abweichende Bestimmungen bleiben vorbehalten.
-3 Die Rechnung der Anstalten wird von der Revisionsstelle der Gemeinde
-geprüft. Für die Anstalten mit Rechtspersönlichkeit kann die
-Gemeindeversammlung oder der Generalrat jedoch eine andere
-Revisionsstelle bezeichnen.
-
 22
 
 Gemeinden – R
 
 140.11
 
+2 Es gelten der Kontenplan und die Buchungsvorschriften der Gemeinde;
+
+die Spezialgesetzgebung und allfällige vom Organisationsreglement der
+Anstalt abweichende Bestimmungen bleiben vorbehalten.
+3 Die Rechnung der Anstalten wird von der Revisionsstelle der Gemeinde
+geprüft. Für die Anstalten mit Rechtspersönlichkeit kann die
+Gemeindeversammlung oder der Generalrat jedoch eine andere
+Revisionsstelle bezeichnen.
 Art. 59
 
 Finanzkommission (Art. 96 und 97 GG)
@@ -1196,12 +1219,8 @@ a) Fachliche Befähigung (Art. 98a GG)
 Um als Revisionsstelle bezeichnet werden zu können, muss eine natürliche
 Person oder ein Revisionsunternehmen von der Eidgenössischen
 Revisionsaufsichtsbehörde als Revisorin oder Revisor zugelassen sein.
-Art. 60b
-
-b) Unabhängigkeit (Art. 98b GG)
-
+Art. 60b b) Unabhängigkeit (Art. 98b GG)
 1 Die Unabhängigkeit der Revisionsstelle darf weder tatsächlich noch dem
-
 Anschein nach beeinträchtigt sein.
 2 Mit der Unabhängigkeit nicht vereinbar ist insbesondere:
 a) die Mitgliedschaft im Gemeinderat oder in der Finanzkommission oder
@@ -1218,7 +1237,16 @@ oder eines Vertrags, der ein Interesse der Revisionsstelle am
 Prüfergebnis begründet;
 f) die Annahme von wertvollen Geschenken oder von besonderen
 Vorteilen.
-3 Die Bestimmungen über die Unabhängigkeit gelten für alle an der
+
+23
+
+Gemeinden – R
+
+140.11
+
+3
+
+Die Bestimmungen über die Unabhängigkeit gelten für alle an der
 Revision
 beteiligten
 Personen.
@@ -1230,16 +1258,7 @@ Personengesellschaft oder eine juristische Person, so gelten die
 Bestimmungen über die Unabhängigkeit auch für die Mitglieder des
 obersten Leitungs- oder Verwaltungsorgans und für die übrigen Personen
 mit Entscheidfunktion.
-
-23
-
-Gemeinden – R
-
-140.11
-
-4
-
-Auch Arbeitnehmer der Revisionsstelle, die nicht an der Revision
+4 Auch Arbeitnehmer der Revisionsstelle, die nicht an der Revision
 beteiligt sind, dürfen in der zu prüfenden Gemeinde weder Mitglied des
 Gemeinderates noch der Finanzkommission sein.
 5 Die Unabhängigkeit ist auch dann nicht gegeben, wenn Personen die
@@ -1247,8 +1266,13 @@ Unabhängigkeitsvoraussetzungen nicht erfüllen, die der Revisionsstelle,
 den an der Revision beteiligten Personen, den Mitgliedern des obersten
 Leitungs- oder Verwaltungsorgans oder anderen Personen mit
 Entscheidfunktion nahestehen.
-Art. 60c c) Rechnungsprüfung (Art. 98d GG)
-1 Die Revisionsstelle prüft bei ihrer Tätigkeit insbesondere die richtige
+Art. 60c
+
+c) Rechnungsprüfung (Art. 98d GG)
+
+1
+
+Die Revisionsstelle prüft bei ihrer Tätigkeit insbesondere die richtige
 Rechtsanwendung, die Korrektheit und die sachliche Richtigkeit der
 Buchungen.
 2 Die Revisionsstelle überprüft:
@@ -1270,6 +1294,12 @@ Buchhaltungsbelegen und insbesondere zu den Dispositiven der
 Steuerveranlagungen, zum Register der übrigen öffentlichen Abgaben, zu
 den Dispositiven der Entscheide der Sozialkommissionen und zum Register
 der Einwohnerkontrolle.
+24
+
+Gemeinden – R
+
+140.11
+
 Art. 60d
 
 d) Rechnungsprüfungsformular
@@ -1282,13 +1312,6 @@ Rechnungsprüfung
 werden
 im
 Rechnungsprüfungsformular, das vom Amt herausgegeben wird,
-
-24
-
-Gemeinden – R
-
-140.11
-
 festgehalten; die Revisionsstelle übermittelt es dem Gemeinderat und der
 Finanzkommission.
 2 Wenn die Revisionsstelle Auslassungen oder Irrtümer feststellt, lädt sie
@@ -1321,15 +1344,6 @@ e) während zehn Jahren: die Buchhaltungsbelege, die Steuerrechnungen
 und die Rechnungen betreffend andere öffentliche Abgaben.
 Art. 65–67
 ...
-V. KAPITEL
-Ortsbürgerliche Angelegenheiten
-Art. 68
-
-Liste der Bürger (Art. 104bis GG)
-
-In Gemeinden, in denen die Bürgerversammlung gemäss Artikel 104bis des
-Gesetzes einberufen werden kann, wird zu gegebener Zeit, mindestens aber
-jedes Mal, wenn die in Artikel 12 des Gesetzes vorgesehene
 
 25
 
@@ -1337,6 +1351,13 @@ Gemeinden – R
 
 140.11
 
+V. KAPITEL
+Ortsbürgerliche Angelegenheiten
+Art. 68
+Liste der Bürger (Art. 104bis GG)
+In Gemeinden, in denen die Bürgerversammlung gemäss Artikel 104bis des
+Gesetzes einberufen werden kann, wird zu gegebener Zeit, mindestens aber
+jedes Mal, wenn die in Artikel 12 des Gesetzes vorgesehene
 Einberufungsfrist einzuhalten ist, aufgrund des Stimmregisters eine Liste
 der Bürger erstellt.
 Art. 69
@@ -1373,7 +1394,13 @@ der Verwaltung versehen sein. Für geringfügige Summen, deren
 Höchstbetrag vom Vorstand festgelegt wird, genügt auch die doppelte
 Unterschrift von zwei Mitarbeitern der Verwaltung. Es dürfen keine
 Blankoanweisungen ausgestellt werden.
+26
+
+Gemeinden – R
+
 Art. 69b
+
+140.11
 
 b) Information der Öffentlichkeit
 
@@ -1382,13 +1409,6 @@ b) Information der Öffentlichkeit
 Gemeindeverbände.
 2 Fehlt ein Reglement der Delegiertenversammlung über die Information
 der Öffentlichkeit und das Zugangsrecht, so obliegt die Zuständigkeit für
-
-26
-
-Gemeinden – R
-
-140.11
-
 die Information, einschliesslich der Beantwortung von Auskunfts- und
 Zugangsgesuchen:
 a) für die ordentlichen Angelegenheiten des Verbandes dem Präsidium des
@@ -1418,6 +1438,13 @@ Die Pflicht zur Information des Oberamtmannes über die Eröffnung und
 über den Abschluss einer Untersuchung sowie über die getroffenen
 Massnahmen obliegt dem Organ, das eine Massnahme im Sinne der Artikel
 150 und 150a GG ergriffen hat.
+
+27
+
+Gemeinden – R
+
+140.11
+
 Art. 73c
 
 Untersuchungsverfahren (Art. 151b GG)
@@ -1427,14 +1454,7 @@ unverzüglich einen Bericht über den Stand der Dinge. Gegebenenfalls
 versucht er zwischen den betroffenen Parteien zu schlichten.
 2 Sind seine Vorkehrungen erfolgreich, so hält er deren Ergebnis in einem
 Bericht an die Direktion fest.
-
-27
-
-Gemeinden – R
-
 Art. 73d
-
-140.11
 
 b) Anordnung der Administrativuntersuchung
 
@@ -1469,7 +1489,14 @@ zur Einsichtnahme auf.
 Untersuchung Stellung nehmen und eine ergänzende Untersuchung
 verlangen. Sie verfügen dazu über eine Frist von 20 Tagen, die nicht
 verlängert werden kann.
+
+28
+
+Gemeinden – R
+
 Art. 73g
+
+140.11
 
 e) Ergänzende Untersuchung
 
@@ -1482,13 +1509,6 @@ f) Schlussbericht und Abschluss der Untersuchung
 1 Der Untersuchungsleiter verfasst einen Schlussbericht. Dieser enthält:
 
 a) den Sachverhalt;
-
-28
-
-Gemeinden – R
-
-140.11
-
 b) die rechtliche Würdigung der durch die Untersuchung nachgewiesenen
 Tatsachen;
 c) die ergriffenen Massnahmen, wenn sie ausschliesslich in seinem
@@ -1517,6 +1537,13 @@ innert einer Frist von zwei Jahren ab dem 1. Januar 2011 ein oder
 Dokumente für die Veröffentlichung.
 Art. 75–77
 …
+
+29
+
+Gemeinden – R
+
+140.11
+
 VIII. KAPITEL
 Schlussbestimmungen
 Art. 78
@@ -1532,12 +1559,6 @@ b) der Vollziehungsverordnung zum Gesetz über die
 Handelspolizei
 Die Vollziehungsverordnung vom 17. Februar 1959 zum Gesetz über die
 Handelspolizei wird wie folgt geändert:
-29
-
-Gemeinden – R
-
-140.11
-
 …
 Art. 80
 
@@ -1561,14 +1582,19 @@ Die Verordnung vom 28. Dezember 1965 betreffend die Feuerpolizei und
 den Schutz gegen Elementarschäden wird wie folgt geändert:
 …
 Art. 83
-
 Aufhebung
-
 Es werden aufgehoben:
 a) der Beschluss vom 1. Hornung (Februar) 1865 betreffend die
 Festsetzung des Preises der Erwerbung des Gemeindebürgerrechtes;
 b) der Beschluss vom 7. Jänner (Januar) 1867 betreffend den Einzug von
 gerichtlichen Bussen zu Handen der Gemeinden;
+
+30
+
+Gemeinden – R
+
+140.11
+
 c) das Reglement vom 22. April 1874 betreffend das Verfahren in den
 Gemeindeversammlungen;
 d) der Beschluss vom 17. Heumonat (Juli) 1877 über die Verwaltung der
@@ -1582,12 +1608,6 @@ g) der Beschluss vom 19. März 1965 betreffend die Gemeindearchive;
 h) der Beschluss vom 10. November 1967 betreffend Kompetenzabtretung
 in Sachen Regelung der Öffnung und Schliessung der Ladengeschäfte
 des Detailhandels an die Gemeinderäte;
-30
-
-Gemeinden – R
-
-140.11
-
 i) der Beschluss vom 13. Februar 1970 betreffend die Einführung
 obligatorischer Ausbildungskurse für Gemeindekassiere;
 j) der Beschluss vom 17. September 1971 über die Benützung der
