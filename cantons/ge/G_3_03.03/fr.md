@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173469/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/173470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -190,7 +190,7 @@ Art. 19 Cellule transports
 Art. 20 Cellule accueil
 
 1 La cellule accueil est chargée de recueillir, d'aider et d'informer les proches des victimes tuées ou blessées, des rescapés et des personnes évacuées.
-2 Le responsable de cette cellule est le chef de la police de la sécurité internationale ou son remplaçant.
+2 Le responsable de cette cellule est le chef de la police internationale ou son remplaçant. (2)
 Art. 21 Cellule presse/information
 1 La cellule presse/information est chargée de l'information à l'intention du public et des médias, en liaison avec le responsable de l'information de la chancellerie d'Etat, selon les
 directives de l'autorité politique et du chef de l'état-major des opérations.
@@ -220,8 +220,8 @@ Art. 25 Composition – commandement
 unique :
 a) le commandant du service de sécurité de l'aéroport ou son remplaçant en cas d'intervention en rapport avec le trafic aérien à proximité de l'aéroport;
 b) le commandant du service d'incendie et de secours ou son remplaçant dans tous les autres cas.
-2 Dans des cas particuliers ou à un stade plus avancé de l'intervention, le chef de l'état-major des opérations peut placer le poste de commandement de l'intervention sous l'autorité du
-commandant de la gendarmerie, du chef de la brigade sanitaire cantonale ou du responsable d'un autre corps d'intervention adéquat.
+2 Dans des cas particuliers ou à un stade plus avancé de l'intervention, le chef de l'état-major des opérations peut placer le poste de commandement de l'intervention sous l'autorité
+d’un officier de l’état-major de la police, du chef de la brigade sanitaire cantonale ou du responsable d'un autre corps d'intervention adéquat. (2)
 Art. 26 Missions particulières
 Le chef du poste de commandement de l'intervention :
 a) organise le poste de commandement de l'intervention;
@@ -306,6 +306,11 @@ Entrée en vigueur
 
 15.05.2014
 
+15.06.2016
+
+01.07.2016
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
 (2/1a 1°, 2/1a 2°, 2/1a 3°, 35/3)
+2. n.t. : 20/2, 25/2
