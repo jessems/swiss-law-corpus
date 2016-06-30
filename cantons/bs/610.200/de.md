@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.200"
 title: "Finanz- und Verwaltungskontrollgesetz"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.200/versions/3384/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.200/versions/4782/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32089"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanz- und Verwaltungskontrollgesetz \*
 
 (FVKG)
 
-Vom 17. September 2003 (Stand 26. Januar 2014)
+Vom 17. September 2003 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -82,7 +82,7 @@ beschliesst folgendes Gesetz:
 
 <sup>3</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist für personalrechtliche Massnahmen gegenüber seinen Mitarbeitenden zuständig. Das Rechtsmittelverfahren richtet sich nach §§ 40ff. Personalgesetz. \*
 
-<sup>4</sup> Das Büro des Grossen Rates entscheidet über die Einreihung des Personals nach Anhörung des Zentralen Personaldienstes. Die Einreihung erfolgt nach den im Lohngesetz vom 18. Januar 1995 vorgesehenen Grundsätzen der Arbeitsbewertung. \*
+<sup>4</sup> Das Büro des Grossen Rates entscheidet über die Einreihung des Personals nach Anhörung des Zentralen Personaldienstes[^1]. Die Einreihung erfolgt nach den im Lohngesetz vom 18. Januar 1995 vorgesehenen Grundsätzen der Arbeitsbewertung. \*
 
 <sup>5</sup> Verfügungen, welche Einreihungen betreffen, sowie die Ablehnung, ein Verfahren betr. Einreihung durchzuführen, können innert 30 Tagen von der Stelleninhaberin oder dem Stelleninhaber mit Einsprache beim Büro des Grossen Rates angefochten werden. Dieses entscheidet nach Anhörung der Begutachtungskommission. \*
 
@@ -112,7 +112,7 @@ beschliesst folgendes Gesetz:
 
 <sup>2</sup> Die Finanzkontrolle verkehrt direkt mit der Finanzkommission und der Geschäftsprüfungskommission des Grossen Rats. Die Finanzkommission und die Geschäftsprüfungskommission des Grossen Rats laden die Leiterin oder den Leiter der Finanzkontrolle periodisch zu Gesprächen ein. \*
 
-<sup>3</sup> Die Finanzkontrolle verkehrt direkt mit dem Regierungsrat. Die Leiterin oder der Leiter der Finanzkontrolle lädt die Mitglieder des Regierungsrats periodisch zu Gesprächen ein.
+<sup>3</sup> Die Finanzkontrolle verkehrt direkt mit dem Regierungsrat und dem Gerichtsrat. Die Leiterin oder der Leiter der Finanzkontrolle lädt die Mitglieder des Regierungsrats periodisch zu Gesprächen ein. \*
 
 # II. Grundsätze
 
@@ -146,9 +146,9 @@ beschliesst folgendes Gesetz:
 
 <sup>1</sup> Parlamentarische Untersuchungskommissionen, die Finanzkommission und die Geschäftsprüfungskommission des Grossen Rats können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen. Die Präsidentinnen bzw. Präsidenten der Finanzkommission und der Geschäftsprüfungskommission sprechen sich bezüglich der Priorität der Aufträge an die Finanzkontrolle ab. \*
 
-<sup>1<sup>bis</sup></sup> Der Regierungsrat orientiert die Finanzkontrolle über die Planung der periodischen Überprüfung der kantonalen Aufgaben gemäss FHG[^1] § 2 Abs. 2. Die Finanzkontrolle prüft deren Ergebnisse und erstattet der Finanzkommission und der Geschäftsprüfungskommission zuhanden des Grossen Rates separat Bericht. \*
+<sup>1<sup>bis</sup></sup> Der Regierungsrat orientiert die Finanzkontrolle über die Planung der periodischen Überprüfung der kantonalen Aufgaben gemäss FHG[^2] § 2 Abs. 2. Die Finanzkontrolle prüft deren Ergebnisse und erstattet der Finanzkommission und der Geschäftsprüfungskommission zuhanden des Grossen Rates separat Bericht. \*
 
-<sup>2</sup> Der Regierungsrat, die Departemente, das Appellationsgericht und die selbständigen öffentlich-rechtlichen Anstalten können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen.
+<sup>2</sup> Der Regierungsrat, die Departemente, der Gerichtsrat und die selbständigen öffentlich-rechtlichen Anstalten können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen. \*
 
 <sup>3</sup> Die Finanzkontrolle kann Aufträge ablehnen, wenn die Abwicklung des ordentlichen Prüfungsprogramms gefährdet wird. Aufträge der Finanzkommission des Grossen Rats, der Geschäftsprüfungskommission des Grossen Rats und von parlamentarischen Untersuchungskommissionen können nicht abgelehnt werden. \*
 
@@ -156,7 +156,7 @@ beschliesst folgendes Gesetz:
 
 ###### § 16 Berichterstattung
 
-<sup>1</sup> Die Finanzkontrolle teilt der geprüften Stelle die Ergebnisse ihrer Prüfung schriftlich mit; der geprüften Stelle wird Gelegenheit gegeben, zu den Prüfungsergebnissen Stellung zu nehmen, zusätzlich findet eine Schlussbesprechung statt. Bei Feststellung wesentlicher Mängel werden auch das betroffene Departement, das Finanzdepartement, das Appellationsgericht (soweit die Gerichte betroffen sind) oder die operative Gesamtleitung der betroffenen selbständigen öffentlich-rechtlichen oder privatrechtlichen Anstalt in gleicher Weise orientiert. Die Finanzkommission des Grossen Rats kann mit Ausnahme der in § 15 Abs. 2 erwähnten Prüfungen Einsicht in alle Revisionsberichte der Finanzkontrolle sowie in die von externen Revisionsstellen verfassten Berichte nehmen. Die Geschäftsprüfungskommission kann mit Ausnahme der in § 15 Abs. 2 erwähnten Prüfungen Einsicht in alle Berichte gemäss § 14 Abs. 1 lit. c nehmen. \*
+<sup>1</sup> Die Finanzkontrolle teilt der geprüften Stelle die Ergebnisse ihrer Prüfung schriftlich mit; der geprüften Stelle wird Gelegenheit gegeben, zu den Prüfungsergebnissen Stellung zu nehmen, zusätzlich findet eine Schlussbesprechung statt. Bei Feststellung wesentlicher Mängel werden auch das betroffene Departement, das Finanzdepartement, der Gerichtsrat (soweit die Gerichte betroffen sind) oder die operative Gesamtleitung der betroffenen selbständigen öffentlich-rechtlichen oder privatrechtlichen Anstalt in gleicher Weise orientiert. Die Finanzkommission des Grossen Rats kann mit Ausnahme der in § 15 Abs. 2 erwähnten Prüfungen Einsicht in alle Revisionsberichte der Finanzkontrolle sowie in die von externen Revisionsstellen verfassten Berichte nehmen. Die Geschäftsprüfungskommission kann mit Ausnahme der in § 15 Abs. 2 erwähnten Prüfungen Einsicht in alle Berichte gemäss § 14 Abs. 1 lit. c nehmen. \*
 
 <sup>2</sup> Die Ergebnisse der Prüfung der Jahresrechnung und der konsolidierten Rechnung werden der Finanzkommission des Grossen Rates und dem Regierungsrat mitgeteilt. Die Ergebnisse der Prüfungen bei selbständigen öffentlich-rechtlichen und privatrechtlichen Anstalten werden auch der geprüften Anstalt, dem Finanzdepartement sowie dem zuständigen Departement zur Kenntnis gebracht. \*
 
@@ -164,7 +164,7 @@ beschliesst folgendes Gesetz:
 
 <sup>4</sup> Bei der Prüfung von Organisationen und Personen ausserhalb der kantonalen Verwaltung werden die Ergebnisse der Prüfung sowohl diesen als auch den für den Verkehr mit den geprüften Organisationen und Personen zuständigen Stellen der kantonalen Verwaltung, dem Finanzdepartement und der Finanzkommission des Grossen Rates mitgeteilt.
 
-<sup>5</sup> Die Berichte der Finanzkontrolle und die ihnen zugrunde liegenden Materialien sind nicht öffentlich zugänglich im Sinne von § 25 Abs. 1 des Informations- und Datenschutzgesetzes[^2] \*
+<sup>5</sup> Die Berichte der Finanzkontrolle und die ihnen zugrunde liegenden Materialien sind nicht öffentlich zugänglich im Sinne von § 25 Abs. 1 des Informations- und Datenschutzgesetzes[^3] \*
 
 ###### § 17 Beanstandungen
 
@@ -172,13 +172,13 @@ beschliesst folgendes Gesetz:
 
 ###### § 18 Unerledigte Beanstandungen
 
-<sup>1</sup> Wird der festgestellte wesentliche Mangel durch die geprüfte Stelle nicht behoben, werden keine Massnahmen zu seiner Behebung eingeleitet oder erstattet sie bei wesentlichen Mängeln innert der Frist gemäss § 17 keinen Bericht, entscheidet der Regierungsrat oder (soweit die Gerichte betroffen sind) das Appellationsgericht auf Antrag der Finanzkontrolle über die notwendigen Massnahmen. Der Entscheid des Regierungsrats oder des Appellationsgerichts ist der Finanzkommission des Grossen Rats mitzuteilen.
+<sup>1</sup> Wird der festgestellte wesentliche Mangel durch die geprüfte Stelle nicht behoben, werden keine Massnahmen zu seiner Behebung eingeleitet oder erstattet sie bei wesentlichen Mängeln innert der Frist gemäss § 17 keinen Bericht, entscheidet der Regierungsrat oder (soweit die Gerichte betroffen sind) der Gerichtsrat auf Antrag der Finanzkontrolle über die notwendigen Massnahmen. Der Entscheid des Regierungsrats oder des Gerichtsrats ist der Finanzkommission des Grossen Rats mitzuteilen. \*
 
 # V. Verfahren
 
-###### § 19 \* Tätigkeitsbericht
+###### § 19 Tätigkeitsbericht
 
-<sup>1</sup> Die Finanzkontrolle erstattet der Finanzkommission und der Geschäftsprüfungskommission zuhanden des Grossen Rats, dem Regierungsrat sowie dem Appellationsgericht jährlich einen Tätigkeitsbericht, in dem sie über den Umfang und die Schwerpunkte ihrer Prüftätigkeit sowie über wichtige Feststellungen und Beurteilungen informiert.
+<sup>1</sup> Die Finanzkontrolle erstattet der Finanzkommission und der Geschäftsprüfungskommission zuhanden des Grossen Rats, dem Regierungsrat sowie dem Gerichtsrat jährlich einen Tätigkeitsbericht, in dem sie über den Umfang und die Schwerpunkte ihrer Prüftätigkeit sowie über wichtige Feststellungen und Beurteilungen informiert. \*
 
 ###### § 20 Strafbare Handlungen
 
@@ -208,7 +208,7 @@ beschliesst folgendes Gesetz:
 
 ###### § 25 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 16. April 1997[^3] wird wie folgt geändert:[^4]
+<sup>1</sup> Das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 16. April 1997[^4] wird wie folgt geändert:[^5]
 
 ###### § 26 Übergangsbestimmung
 
@@ -216,7 +216,7 @@ beschliesst folgendes Gesetz:
 
 ###### § 27 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird mit Eintritt der Rechtskraft wirksam.[^5]
+<sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird mit Eintritt der Rechtskraft wirksam.[^6]
 
 KB 20.09.2003
 
@@ -231,8 +231,6 @@ KB 20.09.2003
 | 16.04.2008 | 01.06.2008 | § 11 Abs. 2 | geändert | - |
 | 16.04.2008 | 01.06.2008 | § 15 Abs. 1 | geändert | - |
 | 16.04.2008 | 01.06.2008 | § 15 Abs. 3 | geändert | - |
-| 16.04.2008 | 01.06.2008 | § 16 Abs. 1 | geändert | - |
-| 16.04.2008 | 01.06.2008 | § 19 | totalrevidiert | - |
 | 15.12.2010 | 01.01.2013 | § 15 Abs. 1<sup>bis</sup> | eingefügt | - |
 | 14.03.2012 | 01.04.2012 | § 7 Abs. 2 | geändert | - |
 | 14.03.2012 | 01.04.2012 | § 7 Abs. 3 | geändert | - |
@@ -249,6 +247,11 @@ KB 20.09.2003
 | 13.03.2013 | 28.04.2013 | § 16 Abs. 5 | eingefügt | - |
 | 11.12.2013 | 26.01.2014 | § 3 Abs. 1, lit. f) | geändert | - |
 | 11.12.2013 | 26.01.2014 | § 3 Abs. 5 | geändert | - |
+| 03.06.2015 | 01.07.2016 | § 11 Abs. 3 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 15 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 16 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 18 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 19 Abs. 1 | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -271,17 +274,21 @@ KB 20.09.2003
 | § 7 Abs. 3 | 14.03.2012 | 01.04.2012 | geändert | - |
 | § 8 Abs. 1 | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 11 Abs. 2 | 16.04.2008 | 01.06.2008 | geändert | - |
+| § 11 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 14 Abs. 1, lit. a) | 14.03.2012 | 01.04.2012 | geändert | - |
 | § 15 Abs. 1 | 16.04.2008 | 01.06.2008 | geändert | - |
 | § 15 Abs. 1<sup>bis</sup> | 15.12.2010 | 01.01.2013 | eingefügt | - |
+| § 15 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 15 Abs. 3 | 16.04.2008 | 01.06.2008 | geändert | - |
-| § 16 Abs. 1 | 16.04.2008 | 01.06.2008 | geändert | - |
+| § 16 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 16 Abs. 2 | 14.03.2012 | 01.04.2012 | geändert | - |
 | § 16 Abs. 5 | 13.03.2013 | 28.04.2013 | eingefügt | - |
-| § 19 | 16.04.2008 | 01.06.2008 | totalrevidiert | - |
+| § 18 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 19 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 
-[^1]: § 15 Abs. 1<sup>bis</sup>: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Finanzhaushaltgesetz vom 14. 3. 2012, insbesondere § 7 (SG 610.100).
-[^2]: SG 153.260.
-[^3]: SG 610.100.
-[^4]: § 25: Die Änderungen werden hier nicht abgedruckt.
-[^5]: Wirksam seit 2. 11. 2003.
+[^1]: § 5 Abs. 4: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
+[^2]: § 15 Abs. 1<sup>bis</sup>: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Finanzhaushaltgesetz vom 14. 3. 2012, insbesondere § 7 (SG 610.100).
+[^3]: SG 153.260.
+[^4]: SG 610.100.
+[^5]: § 25: Die Änderungen werden hier nicht abgedruckt.
+[^6]: Wirksam seit 2. 11. 2003.
