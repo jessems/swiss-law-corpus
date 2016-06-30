@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.100"
 title: "Gesetz über die Einführung der Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.100/versions/2801/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.100/versions/3827/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3351"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Einführung der Schweizerischen Strafprozessordnung
 
 (EG StPO)
 
-Vom 13. Oktober 2010 (Stand 1. Januar 2011)
+Vom 13. Oktober 2010 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -28,6 +28,8 @@ beschliesst:
 <sup>1</sup> Dieses Gesetz führt die Schweizerische Strafprozessordnung vom 5. Oktober 2007 aus und gilt für die Verfolgung und Beurteilung der Straftaten nach Bundesrecht durch die Strafbehörden des Kantons Basel-Stadt.
 
 <sup>2</sup> Die Bestimmungen der Schweizerischen Strafprozessordnung und des vorliegenden Einführungsgesetzes gelten auch für die Verfolgung und Beurteilung der im baselstädtischen Übertretungsstrafgesetz vom 15. Juni 1978 aufgeführten Übertretungen.
+
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015. \*
 
 ###### § 2 Parlamentarische Immunität (Art. 7 Abs. 2 StPO)
 
@@ -52,13 +54,13 @@ beschliesst:
 
 ###### § 5 Wahl, Zusammensetzung, Organisation und Befugnisse der Strafbehörden und Aufsicht über die Strafbehörden (Art. 14 Abs. 2 und 5 StPO)
 
-<sup>1</sup> Wahl, Zusammensetzung, Organisation und Befugnisse der Strafbehörden sowie die Aufsicht über die Strafbehörden regeln
+<sup>1</sup> Wahl, Zusammensetzung, Organisation und Befugnisse der Strafbehörden sowie die Aufsicht über die Strafbehörden regeln: \*
 
-– das Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996,
+- a) \* das Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996,
+- b) \* das Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976,
+- c) \* das Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015.
 
-– das Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 und
-
-– das Gesetz betreffend Wahl und Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 27. Juni 1895.
+<sup>1<sup>bis</sup></sup> Der Regierungsrat kann für die Staatsanwaltschaft, die Jugendanwaltschaft und die Kantonspolizei Schwerpunkte der Kriminalitätsbekämpfung einschliesslich Strafverfolgung festlegen. \*
 
 <sup>2</sup> Der Regierungsrat erlässt eine Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft.
 
@@ -96,46 +98,17 @@ beschliesst:
 
 ###### § 13 Befugnis der Staatsanwaltschaft zur Beurteilung der von der Kantonspolizei und den Verwaltungsbehörden mit Ermittlungsbefugnis polizeilich ermittelten Übertretungen und Vergehen
 
-<sup>1</sup> Die Staatsanwaltschaft beurteilt auf Überweisung durch die Kantonspolizei oder durch die Verwaltungsbehörden mit Ermittlungsbefugnis hin Übertretungen und unter den Voraussetzungen des Art. 352 StPO Vergehen mit einem Strafbefehl oder erhebt gegebenenfalls Anklage.
+<sup>1</sup> Die Staatsanwaltschaft beurteilt auf Überweisung mit Antrag durch die Kantonspolizei oder durch die Verwaltungsbehörden mit Ermittlungsbefugnis hin Übertretungen und unter den Voraussetzungen des Art. 352 StPO Vergehen mit einem Strafbefehl oder erhebt gegebenenfalls Anklage. \*
 
-###### § 14 Dauer des Verfahrens
+###### § 14 \* …
 
-<sup>1</sup> Vorverfahren gegen bekannte Täterschaft sollen ausser bei besonders aufwändigen und umfangreichen Fällen innerhalb folgender Zeiträume zum Abschluss gebracht werden:
+###### § 15 \* …
 
-- a) bei Übertretungen innerhalb eines Jahres;
-- b) bei Verbrechen und Vergehen innerhalb von zwei Jahren.
+###### § 16 \* …
 
-<sup>2</sup> Die Einhaltung dieser Fristen wird durch die Justizkommission überwacht. Zu diesem Zweck
+###### § 17 \* …
 
-- a) erstattet die zuständige Ermittlungs- und Untersuchungsbehörde zweimal jährlich, im April und im Oktober, der Justizkommission einen Rückständebericht. In diesem Bericht sind alle Verfahren aufzuführen, deren Einleitung mehr als sechs Monate zurückliegt, und es ist in jedem Fall zu begründen, weshalb das Vorverfahren noch nicht zum Abschluss gebracht wurde;
-- b) prüft die Justizkommission die Relevanz der für die Abschlussverzögerung im Rückständebericht angeführten Gründe und trifft nach Prüfung der Akten und der übrigen Umstände gegebenenfalls Anordnungen zur weiteren Bearbeitungsdauer.
-
-###### § 15 Zwangsmassnahmengericht
-
-<sup>1</sup> Die Aufgabe des Zwangsmassnahmengerichts wird im Turnus von den Strafgerichtspräsidentinnen und Strafgerichtspräsidenten als Einzelgericht übernommen.
-
-<sup>2</sup> Für Entscheide über Zwangsmassnahmen gegen Jugendliche nehmen die Mitglieder des Jugendgerichtspräsidiums Einsitz im Zwangsmassnahmengericht.
-
-###### § 16 Erstinstanzliches Gericht
-
-<sup>1</sup> Erstinstanzliches Gericht ist das Strafgericht.
-
-###### § 17 Das Beschwerdegericht
-
-<sup>1</sup> Das Beschwerdegericht ist das Appellationsgericht. Es beurteilt als Einzelgericht Beschwerden gegen
-
-- a) Verfügungen und Verfahrenshandlungen der Strafverfolgungsbehörden (Art. 20 Abs. 1 lit. b und Art. 393 Abs. 1 lit. a StPO);
-- b) Verfügungen, Verfahrenshandlungen und nicht der Berufung unterliegende Entscheide des Strafgerichts sowie Entscheide des Zwangsmassnahmengerichts in den in der StPO vorgesehenen Fällen (Art. 20 Abs. 1 lit. a und c sowie Art. 393 Abs. 1 lit. b und c StPO).
-
-###### § 18 Das Berufungsgericht
-
-<sup>1</sup> Berufungsgericht ist das Appellationsgericht. Es entscheidet über Berufungen (Art. 398ff. StPO) und über Revisionen (Art. 410ff. StPO).
-
-<sup>2</sup> Bei Revisionsgesuchen erfolgt die Vorprüfung gemäss Art. 412 StPO durch einen Ausschuss des Berufungsgerichts.
-
-<sup>3</sup> Ist auf ein Revisionsgesuch aus den in Art. 412 Abs. 2 StPO genannten Gründen nicht einzutreten, so erfolgt der Nichteintretensentscheid durch ein Mitglied des Berufungsgerichts als Einzelgericht.
-
-<sup>4</sup> Führt die vorläufige Prüfung nicht zu einem Nichteintretensentscheid, so entscheidet die Kammer des Berufungsgerichts über das Revisionsgesuch, wenn sich dieses gegen ein Urteil einer Kammer richtet, hingegen ein Ausschuss des Berufungsgerichtes, wenn sich das Revisionsgesuch gegen ein Urteil eines Ausschusses beziehungsweise eines Dreiergerichts oder eines Einzelgerichtes richtet.
+###### § 18 \* …
 
 ###### § 19 Übertragung der Verfolgung von Übertretungen auf Verwaltungsbehörden (Art. 17 Abs. 1 StPO)
 
@@ -149,23 +122,17 @@ beschliesst:
 
 ###### § 20 Übertragung der Beurteilung von Übertretungen auf die Staatsanwaltschaft
 
-<sup>1</sup> Die Staatsanwaltschaft beurteilt die ihr verzeigten Übertretungen in der Form eines Strafbefehls.
+<sup>1</sup> Die Staatsanwaltschaft beurteilt die ihr mit Antrag überwiesenen Übertretungen in der Form eines Strafbefehls. \*
 
-###### § 21 Strafgerichtspräsidentinnen und Strafgerichtspräsidenten als Einzelgericht (Art. 19 Abs. 2 StPO)
+###### § 21 \* …
 
-<sup>1</sup> Die Strafgerichtspräsidentinnen und die Strafgerichtspräsidenten amten als Einzelgericht.
-
-###### § 22 Appellationsgericht als Beschwerdeinstanz und Berufungsinstanz (Art. 20 Abs. 2 StPO)
-
-<sup>1</sup> Das Appellationsgericht amtet als Beschwerdeinstanz und als Berufungsinstanz.
+###### § 22 \* …
 
 ###### § 23 Deutsch als Verfahrenssprache (Art. 67 Abs. 1 StPO)
 
 <sup>1</sup> Verfahrenssprache der Strafbehörden des Kantons Basel-Stadt ist Deutsch.
 
-###### § 24 Gerichtsberichterstattungsordnung (Art. 72 StPO)
-
-<sup>1</sup> Das Appellationsgericht regelt in einer Ordnung die Zulassung und die Rechte und Pflichten der Gerichtsberichterstatterinnen und Gerichtsberichterstatter.
+###### § 24 \* …
 
 ###### § 25 Mitteilung an weitere Behörden (Art. 75 Abs. 4 StPO)
 
@@ -177,15 +144,15 @@ beschliesst:
 - b) gegen Ausländerinnen und Ausländer an die zuständige Migrationsbehörde;
 - c) gegen Personen bei Vorliegen eines begründeten Verdachts, dass sie gegenüber Steuerbehörden oder Sozialhilfestellen zu ihren Einkommens- und Vermögensverhältnissen unrichtige oder unvollständige Angaben gemacht haben, an die zuständige Behörde.
 
+<sup>2<sup>bis</sup></sup> Die Strafverfolgungsbehörden melden Strafverfahren von besonderer Tragweite unverzüglich dem Regierungsrat. \*
+
 <sup>3</sup> Vorbehalten bleiben Bestimmungen anderer Gesetze über die Berechtigung der Strafbehörden zur Mitteilung an andere Behörden.
 
 ###### § 26 Kantonsblatt als Amtsblatt (Art. 88 StPO)
 
 <sup>1</sup> Veröffentlichungen gemäss Art. 88 StPO erfolgen im Kantonsblatt des Kantons Basel-Stadt.
 
-###### § 27 Tarif für amtliche Verteidigerinnen und amtliche Verteidiger (Art. 135 Abs. 1 StPO)
-
-<sup>1</sup> Das Appellationsgericht als Gesamtbehörde legt nach Anhörung der Advokatenkammer die Grundsätze der Bemessung der Entschädigung amtlich bestellter Verteidigerinnen und Verteidiger fest.
+###### § 27 \* …
 
 ###### § 28 Mass der Einvernahmebefugnis (Art. 142 Abs. 1 Satz 2 StPO)
 
@@ -240,7 +207,11 @@ beschliesst:
 
 ###### § 38 (Art. 363 Abs. 1 und 3 StPO)
 
-<sup>1</sup> Das Gesetz über den Vollzug der Strafurteile (Strafvollzugsgesetz) bezeichnet die Zuständigkeiten der Vollzugsbehörde für nachträgliche Entscheide.
+<sup>1</sup> Das Gesetz über den Vollzug der Strafurteile (Strafvollzugsgesetz) bezeichnet die Zuständigkeiten der Vollzugsbehörde für nachträgliche Entscheide gemäss Art. 363 Abs. 3 StPO. \*
+
+<sup>2</sup> Die für den Vollzug von Strafen und Massnahmen zuständige Vollzugsbehörde ist im Verfahren gemäss Art. 363 Abs. 1 StPO Partei mit vollen Parteirechten. Sie stellt insbesondere beim Gericht die Anträge und vertritt diese vor Gericht. \*
+
+<sup>3</sup> Die Staatsanwaltschaft wird bei Verfahren gemäss Art. 363 Abs. 1 StPO beigeladen. Erklärt sie, dass sie am Verfahren teilnehmen will, so hat sie neben der Vollzugsbehörde die Rechte und Pflichten einer Partei. Verzichtet die Staatsanwaltschaft auf die Teilnahme, so stehen die Parteirechte ausschliesslich der Vollzugsbehörde zu. \*
 
 ###### § 39 Strafvollzugsgesetz (Art. 439 Abs. 1 StPO)
 
@@ -293,13 +264,11 @@ beschliesst:
 
 # . Änderung bisherigen Rechts[^3]
 
-###### § 47
-
-<sup>1</sup> Das Gesetz betreffend Wahl und Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 27. Juni 1895[^4] wird wie folgt geändert:
+###### § 47 \* …
 
 ###### § 48
 
-<sup>1</sup> Das Gesetz über den Vollzug der Strafurteile (Strafvollzugsgesetz) vom 13. Dezember 2007[^5] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über den Vollzug der Strafurteile (Strafvollzugsgesetz) vom 13. Dezember 2007[^4] wird wie folgt geändert:
 
 *Publikation, Referendum und Wirksamkeit*
 
@@ -312,15 +281,58 @@ KB 16.10.2010
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.10.2010 | 01.01.2011 | Erlass | Erstfassung | KB 16.10.2010 |
+| 03.06.2015 | 01.07.2016 | § 1 Abs. 3 | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 1, lit. a) | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 1, lit. b) | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 1, lit. c) | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 1<sup>bis</sup> | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 13 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 14 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 15 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 16 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 17 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 18 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 20 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 21 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 22 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 24 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 25 Abs. 2<sup>bis</sup> | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 27 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 38 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 38 Abs. 2 | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 38 Abs. 3 | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 47 | aufgehoben | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.10.2010 | 01.01.2011 | Erstfassung | KB 16.10.2010 |
+| § 1 Abs. 3 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 5 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 5 Abs. 1, lit. a) | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 5 Abs. 1, lit. b) | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 5 Abs. 1, lit. c) | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 5 Abs. 1<sup>bis</sup> | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 13 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 14 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 15 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 16 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 17 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 18 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 20 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 21 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 22 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 24 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 25 Abs. 2<sup>bis</sup> | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 27 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 38 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 38 Abs. 2 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 38 Abs. 3 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 47 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
 
 [^1]: SR 311.0.
 [^2]: SR 312.0.
 [^3]: Die Änderungen werden hier nicht abgedruckt.
-[^4]: SG 154.100.
-[^5]: SG 258.200.
+[^4]: SG 258.200.
