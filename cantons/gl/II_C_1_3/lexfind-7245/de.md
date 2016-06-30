@@ -3,16 +3,17 @@ jurisdiction: "GL"
 number: "II C/1/3"
 title: "Verordnung über die Entschädigung von Spesen und Inkonvenienzen"
 lang: "de"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/36287/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/36289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7245"
 format: "pdf"
 ---
 
 II C/1/3
 Verordnung über die Entschädigung von Spesen und
-Inkonvenienzen
-Vom 19. März 2013 (Stand 1. Dezember 2013)
+Inkonvenienzen *
+(Spesen- und Inkonvenienzenverordnung, SpesenV)
+Vom 19. März 2013 (Stand 1. Juli 2016)
 
 (Vom Regierungsrat erlassen am 19. März 2013)
 
@@ -62,7 +63,6 @@ Zuständigkeiten / Spesenkontrolle
 1
 
 Die Ausgaben bedürfen der Genehmigung durch die Departementsvorsteherin oder den Departementsvorsteher bzw. Ratsschreiberin oder Ratsschreiber.
-
 SBE 2013 10
 
 1
@@ -193,7 +193,7 @@ Gesuch der Mitarbeitenden hin. Anspruch hat, wer häufig ausserhalb seines
 Arbeitsplatzes tätig ist und für dienstliche Belange auf ein Mobiltelefon angewiesen ist. Diese Mobiltelefone sind Eigentum des Kantons. Der Regierungsrat kann Spezialvorschriften erlassen.
 2
 Für dienstliche Belange übernimmt der Kanton die monatlichen Abonnements- und Gesprächsgebühren der bewilligten Mobiltelefone bis zu einem
-Betrag von 75 Franken. Der Rest wird als Privatanteil den betroffenen Mitarbeitenden halbjährlich in Rechnung gestellt.
+Betrag von 75 Franken. Der Rest wird als Privatanteil den betroffenen Mitarbeitenden monatlich in Rechnung gestellt. *
 3
 Werden dienstliche Gespräche mit dem privaten Telefon geführt, besteht
 Anspruch auf die Taxentschädigung. Die belegten Telefongebühren sind
@@ -387,6 +387,26 @@ eingefügt
 
 SBE 2013 46
 
+22.03.2016
+
+01.07.2016
+
+Erlasstitel
+
+geändert
+
+SBE 2016 07
+
+22.03.2016
+
+01.07.2016
+
+Art. 11 Abs. 2
+
+geändert
+
+SBE 2016 07
+
 8
 
 II C/1/3
@@ -401,6 +421,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+22.03.2016
+
+01.07.2016
+
+geändert
+
+SBE 2016 07
+
+Art. 11 Abs. 2
+
+22.03.2016
+
+01.07.2016
+
+geändert
+
+SBE 2016 07
 
 Art. A1-2 Abs. 1
 
