@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Ordinanza del 6 novembre 2002 concernente la legge sul credito al consumo (OLCC)"
 short: "OLCC"
 lang: "it"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20060301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20060301-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul credito al consumo
 221.214.11
 
 (OLCC)
-del 6 novembre 2002 (Stato 31 gennaio 2006)
+del 6 novembre (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14, 23 capoverso 3 e 40 capoverso 3 della legge federale del
@@ -25,8 +25,20 @@ ordina:
 
 Sezione 1: Tasso d’interesse massimo
 Art. 12
-Il tasso d’interesse di cui all’articolo 9 capoverso 2 lettera b LCC è pari al massimo
-al 15 per cento.
+1 Il valore massimo del tasso d’interesse di cui all’articolo 9 capoverso 2 lettera b
+
+LCC (tasso d’interesse massimo) è ottenuto aggiungendo 10 punti percentuali al
+Libor a tre mesi calcolato dalla Banca nazionale; il valore risultante è arrotondato
+per difetto o per eccesso secondo le regole dell’arrotondamento commerciale. Il
+tasso d’interesse massimo ammonta almeno al 10 per cento.
+2 Per crediti sotto forma di anticipo su conto corrente e carte di credito o carte-
+
+cliente con opzione di credito, al Libor a tre mesi sono aggiunti 12 punti percentuali.
+In questi casi il tasso d’interesse massimo ammonta almeno al 12 per cento.
+3 Il
+
+Dipartimento federale di giustizia e polizia adegua annualmente il tasso
+d’interesse massimo.3
 
 Sezione 2: Centrale d’informazione per il credito al consumo
 Art. 2
@@ -37,10 +49,28 @@ Organizzazione
 
 capoverso 1 LCC (Centrale d’informazione) può avvalersi di terzi per adempiere i
 propri compiti, purché si tratti di un’assistenza di natura tecnica, in particolare
-dell’approntamento delle infrastrutture necessarie.3
+dell’approntamento delle infrastrutture necessarie.4
 2 Essa è responsabile del comportamento dei terzi di cui si è avvalsa.
 
+RU 2002 3864
+1
+RS 221.214.1
+2
+Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° lug. 2016
+(RU 2016 273).
+3
+Il tasso d’interesse massimo ammonta alla fine del 2016 al 10 per cento e 12 per cento per
+i crediti sotto forma di anticipo (art. 1 dell’O del DFGP del 17 giu. 2016, RU 2016 2083).
+4
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
+(RU 2006 95).
+
+1
+
+221.214.11
 Art. 3
+
+Disposizioni di complemento e di applicazione del CO
 
 Sistema d’informazione sui crediti al consumo
 
@@ -53,35 +83,18 @@ l’estensione dell’accesso e il diritto al trattamento dei dati.
 2 La Centrale d’informazione può parimenti mettere a disposizione dei creditori
 
 mediante una procedura di richiamo online i dati personali da essa trattati.
-
-RU 2002 3864
-1
-RS 221.214.1
-2
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
-(RU 2006 95).
-3
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
-(RU 2006 95).
-
-1
-
-221.214.11
-
-Disposizioni di complemento e di applicazione del CO
-
 3 Nel sistema d’informazione possono essere messi a disposizione soltanto i dati
 
 personali di cui il creditore necessita per l’esame della capacità creditizia ai sensi
-degli articoli 28–30 LCC. I dati personali possono essere trattati soltanto a tal fine.4
+degli articoli 28–30 LCC. I dati personali possono essere trattati soltanto a tal fine.5
 4 La Centrale d’informazione è responsabile del sistema d’informazione. Essa tiene
 
 un elenco dei creditori legittimati ad avvalersi della procedura di richiamo e
 l’aggiorna costantemente. L’elenco è a disposizione del pubblico.
 
 Sezione 3:
-Condizioni di rilascio dell’autorizzazione alla concessione
-e alla mediazione di crediti
+Condizioni di rilascio dell’autorizzazione alla concessione e alla
+mediazione di crediti
 Art. 4
 
 Condizioni personali
@@ -105,45 +118,41 @@ almeno 250 000 franchi.
 2 Se il richiedente è una persona fisica, il suo patrimonio netto sostituisce il capitale
 
 proprio.
-Art. 65
+
+5
+
+2
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
+(RU 2006 95).
+
+L sul credito al consumo. O
+
+Art. 66
+
+221.214.11
 
 Requisiti professionali
 
 1 Chi intende esercitare l’attività di creditore deve disporre:
 
-4
-5
-6
-
-2
-
 a.
 
 di una formazione commerciale di base ai sensi della legge federale del
-13 dicembre 20026 sulla formazione professionale o una formazione equivalente; e
+13 dicembre 20027 sulla formazione professionale o una formazione equivalente; e
 
 b.
 
 di almeno tre anni di esperienza professionale nel campo dei servizi finanziari.
 
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
-(RU 2006 95).
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
-(RU 2006 95).
-RS 412.10
-
-Credito al consumo – O
-
-221.214.11
-
 2 Chi intende esercitare l’attività d’intermediario di credito deve disporre di almeno
 
 tre anni di esperienza professionale nel campo dei servizi finanziari o in un altro
 campo paragonabile.
+Art. 78
+
 Assicurazione di responsabilità civile professionale e altre garanzie
 equiparate
-
-Art. 77
 
 1 Chi intende concedere crediti od operare quale intermediario di crediti al consumo
 
@@ -163,7 +172,7 @@ un conto bloccato presso una banca.
 3 La banca o l’istituto assicurativo deve disporre della necessaria autorizzazione
 
 rilasciata dalla competente autorità svizzera di vigilanza.
-Art. 7a8
+Art. 7a9
 
 Ammontare della garanzia
 
@@ -181,6 +190,11 @@ b.
 2 Nella stessa misura deve impegnarsi anche il fideiussore o il garante.
 3 L’importo depositato sul conto bancario bloccato deve ammontare a:
 
+6
+7
+8
+9
+
 a.
 
 500 000 franchi per la concessione di credito al consumo;
@@ -189,15 +203,23 @@ b.
 
 10 000 franchi per la mediazione di crediti al consumo.
 
-Art. 7b9
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
+(RU 2006 95).
+RS 412.10
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
+(RU 2006 95).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
+
+3
+
+221.214.11
+Art. 7b10
+
+Disposizioni di complemento e di applicazione del CO
 
 Chiusura del conto bloccato
 
 1 La banca concede l’accesso al conto bloccato soltanto se:
-
-7
-8
-9
 
 a.
 
@@ -207,17 +229,6 @@ b.
 
 non è pendente alcuna decisione giudiziaria che vieta alla banca la chiusura
 del conto bloccato.
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
-(RU 2006 95).
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
-
-3
-
-221.214.11
-
-Disposizioni di complemento e di applicazione del CO
 
 2 In caso di fallimento di chi intende concedere o intermediare credito al consumo il
 
@@ -238,7 +249,7 @@ b.
 
 le condizioni di rilascio non sono più soddisfatte.
 
-Art. 8a10
+Art. 8a11
 
 Domande di persone giuridiche
 
@@ -254,11 +265,32 @@ Disposizioni transitorie
 L’autorizzazione per la concessione e la mediazione di crediti a titolo professionale
 rilasciata prima dell’entrata in vigore della presente ordinanza scade al più tardi il
 31 dicembre 2005.
+Art. 9a12
+
+Disposizione transitoria
+
+In caso di modifica del tasso d’interesse massimo, per i contratti stipulati prima
+dell’entrata in vigore della modifica vale il tasso d’interesse massimo precedente.
+
+10
+11
+12
+
+4
+
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
+Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° lug. 2016 (RU 2016 273).
+
+L sul credito al consumo. O
+
 Art. 10
+
+221.214.11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 aprile 197511 concernente il pagamento iniziale e la durata del
+L’ordinanza del 23 aprile 197513 concernente il pagamento iniziale e la durata del
 contratto nella vendita a pagamento rateale è abrogata.
 Art. 11
 
@@ -267,23 +299,21 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2003.
 2 Gli articoli 4–9 entrano in vigore il 1° gennaio 2004.
 
-10
-11
+13
 
-4
-
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
 [RU 1975 711]
+
+5
 
 221.214.11
 
-Credito al consumo – O
+Disposizioni di complemento e di applicazione del CO
 
 Allegato
 (art. 3 cpv. 1)
 
-Sistema d’informazione sui crediti al consumo:
-contenuto, estensione e autorizzazioni d’accesso
+Sistema d’informazione sui crediti al consumo: contenuto,
+estensione e autorizzazioni d’accesso
 Abbreviazioni e legenda
 Dati essenziali del consumatore:
 Cognome, nome,
@@ -298,49 +328,53 @@ b:
 
 trattare (consultare, introdurre, correggere, cancellare)
 
-IKO
-
-Centrale d’informazione per il credito al consumo
-
-C1
-
-Creditore che concede o ha concesso un credito
-
-C2
-
-Creditore che chiede informazioni su crediti al consumo contratti da un
-consumatore, per esaminare la capacità creditizia
-
+IKO Centrale d’informazione per il credito al consumo
+C1 Creditore che concede o ha concesso un credito
+C2 Creditore che chiede informazioni su crediti al consumo contratti da un consumatore, per esaminare la capacità creditizia
 Persone autorizzate ad accedere
 Dati personali
 
 I.
 
-IKO
-
 C1
 
 C2
 
 b
-b
-
-a
-a
 
 b
-b
-b
 
-a
-a
 a
 
 b
 b
+b
+
+b
+b
+b
 
 a
 a
+a
+
+b
+b
+b
+
+b
+b
+b
+
+a
+a
+a
+
+b
+b
+b
+b
+b
 
 b
 b
@@ -359,20 +393,13 @@ facilitazioni finanziarie analoghe
 
 1. Dopo la conclusione del contratto:
 – Dati essenziali del consumatore
-b
-– Forma di credito: crediti in contanti, contratti di pagamento b
-rateale, facilitazioni finanziarie analoghe
+– Forma di credito: crediti in contanti, contratti di
+pagamento rateale, facilitazioni finanziarie analoghe
 – Inizio del contratto
-b
 – Numero di rate
-b
-– Importo lordo del credito, compresi gli interessi e le
-b
-spese pattuite contrattualmente
+– Importo lordo del credito, compresi gli interessi e le spese pattuite contrattualmente
 – Scadenza del contratto (se pattuita contrattualmente)
-b
 – Ammontare delle rate (se pattuito contrattualmente)
-b
 2. In caso di mora:
 – Dati essenziali del consumatore
 – Inizio del contratto
@@ -380,17 +407,13 @@ b
 – Notifica della mora
 – Data di notifica della mora
 
-b
-b
-b
-b
-b
+6
 
-5
+IKO
 
 221.214.11
 
-Disposizioni di complemento e di applicazione del CO
+L sul credito al consumo. O
 
 Persone autorizzate ad accedere
 Dati personali
@@ -407,6 +430,42 @@ b
 b
 b
 b
+
+b
+b
+b
+b
+
+a
+a
+a
+a
+
+b
+b
+
+b
+b
+
+a
+a
+
+b
+
+b
+
+a
+
+b
+b
+b
+b
+b
+
+b
+b
+b
+b
 b
 
 a
@@ -417,17 +476,9 @@ a
 
 b
 b
-
-a
-a
-
-b
-b
-b
 b
 b
 
-b
 b
 b
 b
@@ -437,33 +488,58 @@ a
 a
 a
 a
+
+b
+
+b
+
+a
+
+b
+b
+
+b
+b
+
+a
+a
+
+b
+
+a
+
+b
+b
+b
+
+a
+a
+a
+
+b
+
 a
 
 Contratti di leasing
 
 1. Dopo la conclusione del contratto:
 – Dati essenziali del consumatore
-b
 – Forma di credito: leasing
-b
 – Inizio del contratto
-b
 – Numero di rate
-b
-– Ammontare totale del leasing (calcolato in funzione della b
+– Ammontare totale del leasing (calcolato in funzione della
 durata del contratto convenuta, senza valore residuo)
 – Scadenza del contratto
-b
-– Ammontare delle rate mensili del leasing (senza eventuali b
-importi versati al momento della conclusione del contratto)
+– Ammontare delle rate mensili del leasing (senza eventuali importi versati al momento della conclusione del
+contratto)
 2. In caso di mora:
 – Dati essenziali del consumatore
 – Inizio del contratto
 – Importo del credito
 – Notifica della mora
 – Data di notifica della mora
-III. Conti connessi a carte di credito o a carte-cliente
-con opzione di credito
+III. Conti connessi a carte di credito o a carte-cliente con
+opzione di credito
 1. Prima notifica:
 – Dati essenziali del consumatore
 – Forma di credito: tipo di carta
@@ -471,80 +547,29 @@ con opzione di credito
 – Data dell’obbligo di notifica per importi non rimborsati
 (giorno determinante del saldo)
 – Importo non rimborsato (saldo)
-
-b
-b
-b
-b
-
-b
-b
-b
-b
-
-a
-a
-a
-a
-
-b
-
-b
-
-a
-
 2. Notifica ulteriore:
 – Importo non rimborsato (saldo)
 – Data (giorno determinante) della notifica ulteriore
-
-b
-b
-
-b
-b
-
-a
-a
-
-b
-b
-
-b
-b
-
-a
-a
-
-b
-b
-
-b
-b
-
-a
-a
-
-b
-
-b
-
-a
-
 IV. Crediti sotto forma di anticipo su conto corrente
+
 1. Prima notifica:
+b
 – Dati essenziali del consumatore
 – Forma di credito: credito sotto forma di anticipo su conto
+b
 corrente
+b
 – Data di riferimento del credito
-– Data dell’obbligo di notifica per l’importo non rimborsato
+– Data dell’obbligo di notifica per l’importo non rimborsato b
 (giorno determinante del saldo)
+b
 – Importo non rimborsato (saldo)
 
-6
+7
 
 221.214.11
 
-Credito al consumo – O
+Disposizioni di complemento e di applicazione del CO
 
 Persone autorizzate ad accedere
 Dati personali
@@ -552,6 +577,8 @@ Dati personali
 2. Notifica ulteriore:
 – Importo non rimborsato (saldo)
 – Data (giorno determinante) della notifica ulteriore
+
+8
 
 IKO
 
@@ -567,11 +594,3 @@ b
 
 a
 a
-
-7
-
-221.214.11
-
-8
-
-Disposizioni di complemento e di applicazione del CO
