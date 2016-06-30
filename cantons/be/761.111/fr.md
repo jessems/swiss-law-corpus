@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/106672/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/106678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la circulation routière (OCCR)
-du 20.10.2004 (état au 01.05.2016)
+du 20.10.2004 (état au 01.07.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 3, 11, alinéa 5 et 19 de la loi cantonaledu
@@ -133,10 +133,10 @@ conformément aux prescriptions fédérales et aux directives intercantonales en
 la matière.
 3
 
-Pour assurer la qualité des examens de conduite et des courses de contrôle,
-l’autorité compétente en matière de circulation routière peut faire accompagner
-le candidat ou la candidate et l’expert ou l’experte d'une tierce personne à titre
-d’observateur ou d’observatrice.
+L'autorité compétente en matière de circulation peut, notamment à des fins
+d'assurance de la qualité ou de formation, faire accompagner le candidat ou la
+candidate et l'expert ou l'experte par d'autres personnes pendant les examens
+de conduite ou les courses de contrôle. *
 Art. 10
 Examen théorique de conduite
 1
@@ -176,191 +176,145 @@ de l’examen, elle pourra être exclue de la participation à un examen pratiqu
 de conduite pour une durée déterminée.
 3
 
-Les examens de conduite pour les cyclistes et les voituriers relèvent de la
-compétence de la police ou d’un autre organe désigné par l’autorité
-compétente en matière de circulation routière.
+En cas de doute sur les qualifications nécessaires à la conduite pour les
+cyclistes, les motocyclistes et les voituriers, celles-ci sont attestées par le biais
+d'une instruction pratique à la conduite ou d'un examen auxquels procède la
+police ou un autre service désigné par l'autorité compétente en matière de
+circulation. *
 
-4 Contrôle médical et examen psychologique
+4 Examens de médecine et de psychologie du trafic *
 Art. 12
-Autorité de désignation *
+Reconnaissance *
 1
-L’autorité compétente en matière de circulation routière désigne les
-médecins-conseils chargés d’effectuer les contrôles médicaux. *
+L'autorité compétente en matière de circulation se fonde sur les articles 5a ss
+de l'ordonnance du 27 octobre 1976 réglant l'admission des personnes et des
+véhicules à la circulation routière (ordonnance réglant l'admission à la
+circulation routière, OAC)1) pour reconnaître les médecins et psychologues
+chargés des examens de médecine et de psychologie du trafic qui exercent
+principalement dans le canton de Berne. *
 2
 
-Elle désigne les organes responsables des examens psychologiques et des
-contrôles médicaux qui permettent de déterminer l’aptitude à la conduite.
+…*
+
+3
+
+Les personnes devant être reconnues pour procéder à des examens de
+médecine et de psychologie du trafic sont tenues de s'enregistrer sur la plateforme électronique nationale medtraffic.ch. Les médecins et psychologues
+doivent prouver qu'ils remplissent les conditions légales de formation et de
+formation continue, soit en l'indiquant sur cette plate-forme, soit en fournissant
+une attestation de perfectionnement. *
 Art. 12a *
 
-Médecin-conseil
-1. Critères
-1
-Une personne peut être désignée, conformément à l’article 12, alinéa 1,
-comme médecin-conseil chargé des contrôles médicaux, si elle remplit au
-moins les conditions suivantes:
-a
+…
 
-elle possède le titre de médecin spécialisé en médecine générale ou en
-médecine interne;
-b
-elle bénéficie de plusieurs années d’expérience en médecine générale ou
-en médecine interne;
-c
-elle est autorisée à pratiquer la profession de médecin dans le canton de
-Berne;
-d
-elle dispose des locaux et de l’équipement médical appropriés pour
-assurer le déroulement des examens selon les prescriptions en vigueur.
-2
-Comme critère de sélection des médecins-conseils, l’autorité compétente en
-matière de circulation routière retient également, en plus des qualifications
-professionnelles:
-a
-b
-c
+Art. 12b *
 
-le manque de tels médecins pour une agglomération ou une région
-donnée;
-les connaissances particulières en médecine de la circulation routière;
-les peines prononcées contre la personne en question;
+…
+
+Art. 12c *
+
+…
+
+1)
+
+RS 741.51
 
 5
 
 761.111
 
-d
-
-les mesures administratives prononcées contre la personne en question
-dans le domaine de la circulation routière;
-les poursuites dont elle aurait fait l’objet;
-la possession d’un permis de conduire.
-
-e
-f
-
-Art. 12b * 2. Candidature
-1
-Si la désignation d’un médecin-conseil est requise, l’autorité compétente en
-matière de circulation routière procèdera à un appel d’offres sur son site
-Internet.
-2
-
-Les candidats devront lui adresser une demande écrite, en attestant des
-points suivants: formation, activités médicales, autorisation de pratiquer,
-connaissances particulières en médecine de la circulation routière, locaux et
-équipements appropriés, extraits du casier judiciaire et du registre des
-poursuites.
-3
-
-L’autorité compétente en matière de circulation routière peut s’enquérir
-d’autres informations sur la personne candidate, après l’en avoir informée.
-Art. 12c * 3. Désignation et surveillance
-1
-La désignation se fait par le biais d’une décision.
-2
-
-La désignation est limitée à cinq ans. Elle est renouvelée d’office pour cinq
-ans, si l’autorité ne procède pas à la révocation.
-3
-
-L’autorité compétente en matière de circulation routière peut en tout temps
-soumettre à une inspection l’activité des médecins-conseils. Elle peut édicter
-des directives sur la confirmation des résultats des examens effectués par les
-médecins-conseils.
-4
-
-Si, après désignation, les conditions préalables ne sont plus réunies, l’autorité
-compétente en matière de circulation routière doit en être avisée
-immédiatement.
-5
-
-La liste des médecins-conseils est publiée.
-
 Art. 12d * 4. Déroulement de l’examen
 1
-Les médecins-conseils s’engagent à respecter les prescriptions légales qui
-s’appliquent aux examens médicaux pour les contrôles qu’ils pratiquent.
+Les médecins et psychologues reconnus pour procéder aux examens de
+médecine et de psychologie du trafic sont tenus de respecter les prescriptions
+de l'OAC et les directives émises par l'autorité compétente en matière de
+circulation routière à ce sujet. *
+1a
+
+L'autorité compétente en matière de circulation annonce à l'autorité de
+surveillance au sens de l'article 42 de la loi fédérale du 23 juin 2006 sur les
+professions médicales universitaires (loi sur les professions médicales,
+LPMéd)1) les faits susceptibles de constituer une violation des devoirs
+professionnels. *
 2
 
-Ils sont tenus d’informer immédiatement l’autorité compétente en matière de
-circulation routière de cas de personnes qui ne sont plus aptes à conduire sans
-risque un véhicule à moteur en raison de trouble physique ou psychologique,
-d’infirmité ou d’une dépendance.
+Les personnes chargées de procéder aux examens sont tenues d'informer
+immédiatement l'autorité compétente en matière de circulation routière des cas
+de personnes qui ne sont plus aptes à conduire sans risque un véhicule à
+moteur en raison d'un trouble physique ou psychique, d'une infirmité ou d'une
+dépendance. *
+3
+
+La personne examinée est tenue d'annoncer tout examen similaire qu'elle a
+précédemment subi chez un ou une autre médecin ou psychologue et d'en
+révéler le résultat. Elle doit indiquer le nom et l'adresse de la personne qui lui a
+fait subir cet examen et collaborer à la réunion des pièces requises concernant
+les traitements et leurs résultats. *
+Art. 12e * 5. Frais d’examen
+1
+Le médecin ou le ou la psychologue établit un décompte de frais à l'attention
+de la personne examinée, dans le respect des tarifs médicaux en vigueur. *
+2
+
+Les honoraires des examens de médecine et de psychologie du trafic et les
+dépenses supplémentaires requises sont pris en charge par la personne
+examinée, sauf disposition contraire. *
+Art. 12f *
+
+…
+
+Art. 12g * 7. Récusation
+1
+La personne chargée de l'examen de médecine et de psychologie du trafic
+doit se récuser si elle est parente, alliée ou partenaire de la personne
+examinée ou qu'elle est impliquée dans l'affaire pour d'autres raisons. *
+2
+
+1)
+
+…*
+
+RS 811.11
 
 761.111
 
 6
 
-3
-
-La personne examinée est tenue d’informer le médecin-conseil d’un examen
-similaire précédent subi chez un autre médecin, ainsi que du résultat de cet
-examen. Elle indiquera le nom du médecin en question et coopérera à la
-réunion des pièces requises concernant les traitements et leurs résultats.
-Art. 12e * 5. Frais d’examen
-1
-Les frais de l’examen médical font l’objet d’un décompte présenté par le
-médecin-conseil à la personne examinée, selon le tarif médical en vigueur.
-2
-
-Les honoraires d’examen et les frais accessoires requis sont pris en charge
-par la personne examinée, sauf disposition contraire.
-Art. 12f * 6. Perfectionnement
-1
-Les médecins-conseils peuvent être tenus de se perfectionner à leurs frais en
-médecine, et notamment sur les thèmes essentiels de la médecine de la
-circulation routière.
-Art. 12g * 7. Récusation
-1
-II est interdit aux médecins-conseils de procéder aux contrôles médicaux pour
-des personnes qui appartiennent à leur clientèle, à leur entourage proche ou à
-leur parenté. Sont autorisés les contrôles médicaux effectués par le médecin
-traitant selon l'article 27, alinéa 1, lettres b et c de l'ordonnance fédérale du 27
-octobre 1976 réglant l'admission des personnes et des véhicules à la
-circulation routière (OAC)1). *
-2
-
-Si un médecin-conseil connaît la personne concernée par le contrôle en
-raison d’une autre activité, il ne peut procéder au contrôle que dans la mesure
-où il ne peut apparaître comme prévenu en faveur de cette personne.
 Art. 12h * 8. Documentation obligatoire
 1
 La documentation obligatoire est réglée à l’article 26 de la loi du 2 décembre
-1984 sur la santé publique (LSP)2).
-Art. 12i * 9. Fin de l’activité
+1984 sur la santé publique (LSP)1).
+Art. 12i *
+
+…
+
+Art. 12k * Transmission des résultats d’examen
 1
-L’activité de médecin-conseil se termine
-a
+Les personnes chargées de procéder aux examens de médecine ou de
+psychologie du trafic sont tenues d'annoncer sans délai les résultats à l'autorité
+compétente en matière de circulation routière. *
+2
+
+Les médecins peuvent être tenus d'échanger avec l'autorité compétente en
+matière de circulation routière toutes les informations liées aux résultats
+d'examens de médecine du trafic et aux contrôles réalisés sur une plate-forme
+électronique créée dans ce but. À cet effet, l'autorité fixe un délai transitoire
+d'une durée appropriée. *
+Art. 12l * Assurance de la qualité
+1
+Dans le cadre des prescriptions fédérales, l'autorité compétente en matière
+de circulation routière peut charger des tiers de contrôler le respect des
+conditions de reconnaissance et de la qualité des offres de perfectionnement.
+Les tâches sont déléguées par habilitation de l'autorité compétente en matière
+de circulation routière ou par accord contractuel.
 
 1)
-2)
 
-lorsque le médecin-conseil donne sa démission;
-
-RS 741.51
 RSB 811.01
 
 7
 
 761.111
-
-b
-
-lorsque l’autorité de la circulation routière révoque pour de justes motifs
-sa désignation, notamment si les conditions préalables ne sont plus
-réunies;
-c
-à la fin de l’année pendant laquelle le médecin-conseil atteint l’âge de 70
-ans.
-2
-Un médecin peut résilier sa fonction de médecin-conseil en tout temps, par
-écrit, moyennant l’observation d’un délai de six mois.
-Art. 12k * Transmission des résultats d’examen
-1
-Les cabinets médicaux chargés d’établir des expertises médicales ainsi que
-les instituts spéciaux de médecine et de psychologie routières peuvent être
-tenus de transmettre leurs résultats directement à l’autorité compétente en
-matière de circulation routière.
 
 5 Moniteurs et monitrices de conduite, écoles de conduite
 Art. 13 *
@@ -388,15 +342,6 @@ aura désignés, contrôle, entre autres par le biais d'inspections, l'enseignem
 pratique et théorique dispensé par les moniteurs et monitrices de conduite
 enregistrés ainsi que l'équipement utilisé par ces derniers, notamment s'il y a
 présomption d'irrégularités. *
-
-1)
-
-RS 741.522
-
-761.111
-
-8
-
 2
 
 L’organisation des cours de théorie de la circulation et de l’instruction pratique
@@ -415,7 +360,18 @@ moniteurs et monitrices de conduite qui travaillent principalement dans le
 canton de Berne sont tenus de s'annoncer auprès de l'autorité compétente en
 matière de circulation routière. Le transfert d'un lieu à un autre des locaux
 d'une école de conduite existante ou l'engagement d'un moniteur ou d'une
-monitrice de conduite doit être signalé sans délai.1)
+monitrice de conduite doit être signalé sans délai.2)
+
+1)
+2)
+
+RS 741.522
+Ancien alinéa 3
+
+761.111
+
+8
+
 Art. 14a * Collaboration
 1
 Les détenteurs et détentrices d’écoles de conduite ainsi que les moniteurs et
@@ -443,32 +399,34 @@ titulaires d'une autorisation d'enseigner la conduite. Leurs adresses peuvent
 être transmises aux organisateurs et organisatrices de cours afin qu'ils
 puissent communiquer leurs offres de cours de formation continue.
 
-1)
-
-Ancien alinéa 3
-
-9
-
-761.111
-
 6 Mesures permettant d’augmenter la sécurité routière
 Art. 16 *
 Mesures administratives
 1
 L'autorité compétente en matière de circulation routière ordonne les mesures
-prévues par la législation fédérale à ('encontre des détenteurs et détentrices et
-des conducteurs et conductrices de véhicules, de même qu'à rencontre des
-moniteurs et monitrices de conduite.
+prévues par la législation fédérale à l'encontre des détenteurs et détentrices et
+des conducteurs et conductrices de véhicules, de même qu'à l'encontre des
+moniteurs et monitrices de conduite. *
+2
+
+En vue d'assurer la qualité, elle peut se faire conseiller par des médecins ou
+des psychologues dans l'examen d'expertises et de rapports relevant de la
+médecine et de la psychologie du trafic. *
 Art. 17
 Cours d’éducation routière
 1
 L’autorité compétente en matière de circulation routière assure l’organisation
 des cours d’éducation routière pour les conducteurs et conductrices de
 véhicules qui ont commis des infractions.
+
+9
+
+761.111
+
 Art. 17a *
 
 Tâches d'exécution relatives aux autorisations et certificats de
-capacité particuliers
+capacité particuliers *
 1
 L'autorité compétente en matière de circulation routière exerce la
 surveillance, prévue par la législation fédérale, sur les titulaires d'autorisations
@@ -495,14 +453,6 @@ appropriée et dans le cadre des possibilités financières et du personnel à
 disposition, toutes les mesures qui permettent d’améliorer la sécurité routière
 et de prévenir les accidents.
 
-1)
-
-RS 741.521
-
-761.111
-
-10
-
 7 Admission des véhicules à la circulation routière
 Art. 19
 Immatriculation des véhicules
@@ -522,6 +472,14 @@ Contrôle des véhicules
 1
 L’autorité compétente en matière de circulation routière est responsable de
 l’organisation correcte des contrôles de véhicules.
+1)
+
+RS 741.521
+
+761.111
+
+10
+
 Art. 21
 Contrôle des véhicules par des tiers
 1
@@ -547,11 +505,6 @@ organe n’en soit mandaté de manière générale de par la loi ou dans des cas
 individuels pour des motifs particuliers. L’autorité compétente en matière de
 circulation routière peut, dans l’intérêt des tâches à accomplir, mandater des
 tiers dans des cas particuliers.
-
-11
-
-761.111
-
 Art. 23
 Saisie de permis, d’autorisations et de plaques de contrôle
 1
@@ -573,6 +526,11 @@ Plaques de contrôle
 Les plaques de contrôle sont délivrées à titre de prêt. Elles ne doivent être ni
 endommagées ni modifiées. Elles doivent être restituées propres et sans
 encadrement.
+
+11
+
+761.111
+
 2
 
 Il n’existe aucun droit à l’attribution d’un numéro d’immatriculation déterminé.
@@ -593,11 +551,6 @@ l’attribution, selon l’article 26, certaines séries de numéros ou certains
 d’immatriculation afin de les réserver pour la vente aux enchères. L’attribution
 peut aussi s’effectuer par voie électronique, selon un système similaire à une
 vente aux enchères.
-
-761.111
-
-12
-
 Art. 26
 
 2. Procédure d’attribution d’un numéro d’immatriculation
@@ -627,6 +580,15 @@ Un nouveau numéro d’immatriculation est attribué lorsque des plaques de
 contrôle ont été déposées ou demeurent retirées durant plus d’une année. Le
 numéro d’immatriculation devenu libre peut être attribué à un nouveau
 détenteur ou à une nouvelle détentrice de véhicule. *
+
+1)
+
+RSB 761.11
+
+761.111
+
+12
+
 5
 
 L’autorité compétente en matière de circulation routière peut prévoir la
@@ -641,21 +603,14 @@ faisant, elle peut tenir compte de la combinaison particulière de chiffres. La
 taxe est comprise dans les limites suivantes: *
 a
 
-1)
-
 Automobiles
 1. Immatriculation par nombre à un chiffre: CHF 30'000 à 100'000
 2. Immatriculation par nombre à deux chiffres: CHF 20'000 à 60'000
 3. Immatriculation par nombre à trois chiffres: CHF 10'000 à 30'000
 4. Immatriculation par nombre à quatre chiffres: CHF 1000 à 10'000
 5. * Immatriculation par nombre à cinq chiffres: CHF 200 à 3000
-RSB 761.11
-
-13
-
-761.111
-
 6. Immatriculation par nombre à six chiffres: CHF 100 à 3000
+b
 Motocycles
 1. Immatriculation par nombre à un chiffre: CHF 1000 à 5000
 2. Immatriculation par nombre à deux chiffres: CHF 400 à 4000
@@ -668,8 +623,6 @@ Autres véhicules: CHF 100 à 1000
 2
 L’attribution au plus offrant par vente aux enchères au sens de l’article 25,
 alinéa 4 est réservée.
-b
-
 Art. 26b *
 
 4. Retrait d’un numéro d’immatriculation pour nouvelle attribution
@@ -682,6 +635,11 @@ retrait de plaques de contrôle pour nouvelle attribution peut être indemnisé 
 un montant maximal de 2000 francs. La condition en est qu’il y ait entente sur
 les conditions du retrait et que le détenteur ou la détentrice renonce à ses
 plaques par écrit.
+
+13
+
+761.111
+
 Art. 27
 
 Transfert de plaques de contrôle
@@ -700,11 +658,6 @@ peut renoncer au numéro d’immatriculation en faveur d’un tiers.
 L’authenticité de la signature de la personne qui a renoncé à son numéro
 d’immatriculation peut être contrôlée. La qualité de représentant doit être
 prouvée sur demande.
-
-761.111
-
-14
-
 Art. 28 *
 2. Véhicules soumis à des conditions particulières
 1
@@ -731,15 +684,19 @@ formulaire officiel, à l’autorité compétente en matière de circulation rou
 Les formulaires qui ne sont pas remplis correctement ou qui ne sont pas
 annexés de tous les documents nécessaires ne sont pas admis.
 2
+3
 
 Le transfert peut avoir lieu sitôt qu’il a été autorisé.
-
-3
 
 La compensation d'un montant au crédit de l’ancien détenteur ou de
 l’ancienne détentrice avec des factures du nouveau détenteur ou de la nouvelle
 détentrice est exclue, à l’exception d’un transfert effectué à la suite du décès
 de l’ancien détenteur ou de l’ancienne détentrice.
+
+761.111
+
+14
+
 4
 
 En plus des émoluments ordinaires dus pour l’établissement du permis de
@@ -749,11 +706,6 @@ numéro d’immatriculation, une taxe supplémentaire est perçue selon l’arti
 de sa signature sur le formulaire de demande, le requérant ou la requérante
 déclare accepter la perception de l’émolument ordinaire ainsi que de la taxe
 supplémentaire. *
-
-15
-
-761.111
-
 Art. 29a * 4. Taxe pour transfert d’un numéro d’immatriculation particulier
 1
 L’autorité compétente en matière de circulation routière fixe selon le cadre
@@ -795,16 +747,27 @@ conditions liées à la délivrance de celles-ci.
 
 Le ou la titulaire d’un permis de circulation collectif doit collaborer au contrôle
 et permettre la consultation de tous les documents nécessaires au contrôle.
+
+15
+
+761.111
+
 3
 
 Lors de la reprise, de la transformation ou de la création d’une entreprise, le
 nouveau détenteur ou la nouvelle détentrice peut reprendre les plaques
 professionnelles pour autant que les conditions requises pour l’usage de telles
 plaques soient remplies.
+Art. 31a * Autorisation pour véhicules de remplacement
+1
+L'admission d'un véhicule de remplacement pendant 72 heures peut être
+autorisée par voie électronique aux détenteurs et détentrices de plaques
+professionnelles.
+2
 
-761.111
-
-16
+La demande doit être déposée impérativement sur la plate-forme informatique
+mise à disposition par l'autorité compétente en matière de circulation routière,
+accompagnée de l'ensemble des données nécessaires à l'autorisation.
 
 9. Cyclomoteurs *
 Art. 32
@@ -840,6 +803,11 @@ la délivrance des marques de contrôle pour cyclomoteurs.
 
 L’autorité compétente en matière de circulation routière désigne les points de
 distribution des marques de contrôle pour cyclomoteurs.
+
+761.111
+
+16
+
 4
 
 Les points de distribution doivent être en mesure d’assurer la sécurité de
@@ -864,10 +832,8 @@ Art. 35 *
 
 …
 
-17
 Art. 36 *
 
-761.111
 …
 
 10 Traitement et transmission des données
@@ -888,6 +854,11 @@ matière de circulation routière par procédure d’appel électronique afin de
 contrôler si les conducteurs et conductrices de véhicules sont titulaires d’une
 autorisation de circuler et si les véhicules sont admis à la circulation, de même
 que pour identifier les détenteurs et détentrices de véhicules. *
+
+17
+
+761.111
+
 Art. 38a * Communication de données aux services d'aide sociale
 1
 Les services d'aide sociale peuvent consulter par procédure d'appel
@@ -910,11 +881,6 @@ Afin de mener les procédures de taxation prévues par le droit fiscal,
 l'Intendance des impôts du canton de Berne peut consulter par une procédure
 d'appel informatisée les données dont dispose l'autorité compétente en matière
 de circulation routière concernant les véhicules.
-
-761.111
-
-18
-
 2
 
 La consultation des données est réservée aux secteurs qui ont besoin de
@@ -939,6 +905,10 @@ Art. 42 *
 
 …
 
+761.111
+
+18
+
 10a Parrainage et publicité *
 Art. 42a * Directives
 1
@@ -958,7 +928,6 @@ f
 g
 h
 i
-1)
 
 compatibilité avec les objectifs et les lignes politiques,
 compatibilité avec les tâches et les objectifs de l’autorité compétente,
@@ -971,11 +940,6 @@ neutralité lors de l’adjudication,
 relation contraignante avec un produit ou avec des acquisitions
 ultérieures,
 frais consécutifs.
-RSB 761.11
-
-19
-
-761.111
 
 Art. 42c * Contenu du contrat
 1
@@ -1002,6 +966,14 @@ Art. 42d * Information
 1
 Le concept et les contrats doivent être transmis à l’autorité de surveillance
 pour information.
+1)
+
+RSB 761.11
+
+19
+
+761.111
+
 2
 
 Les contrats portant sur un grand volume de prestations doivent être
@@ -1030,11 +1002,6 @@ s'il s’agit de routes à faible trafic et si les animaux sont habitués à l�
 
 Lorsque la voie est enneigée, le harnais doit être muni de clochettes ou de
 grelots.
-
-761.111
-
-20
-
 Art. 44
 Protection des animaux
 1
@@ -1059,6 +1026,10 @@ animaux soient dételés durant une période de repos suffisamment longue
 après une période d’attelage de six heures au maximum. Les aires de repos
 doivent être ombragées et pourvues d’un abreuvoir, ou un abreuvoir doit se
 trouver à proximité.
+
+761.111
+
+20
 
 12 Manifestations sportives
 Art. 45
@@ -1087,11 +1058,6 @@ requises sur la base de prescriptions légales particulières, est réservé.
 Il n’existe aucun droit à l’octroi d’une autorisation pour des manifestations ou
 compétitions sportives ou d'autres manifestations similaires qui ont lieu sur la
 voie publique ou hors de la voie publique.
-
-21
-
-761.111
-
 Art. 45a * Concept de circulation
 1
 Si la manifestation entraîne une importante concentration de trafic,
@@ -1113,18 +1079,25 @@ pour les courses de trial, de tracteurs, etc.).
 Les manifestations ci-après sont aussi considérées comme manifestations
 sportives en ce qui concerne l’obligation d’autorisation:
 a
-b
-c
-d
 
 démonstrations à l’aide de véhicules automobiles si la vitesse maximale
 effectuée est supérieure à 50 km/h;
+
+21
+
+761.111
+
+b
+
 manifestations assimilées à des manifestations de sport motorisé qui
 présentent un caractère de compétition, même si aucune liste de
 classement n’est établie;
 manifestations lors desquelles des tentatives de record sont effectuées
 avec des véhicules automobiles;
 courses cyclistes populaires.
+
+c
+d
 
 Art. 47
 Critères d’appréciation et procédure d’autorisation
@@ -1139,17 +1112,6 @@ La procédure d’autorisation pour les manifestations de sport motorisé,
 cyclistes, de course à pied ou de marche est régie par l’article 95 de
 l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière
 (OCR)2) et les directives intercantonales.
-
-1)
-2)
-
-RS 741.01
-RS 741.11
-
-761.111
-
-22
-
 Art. 48
 Manifestations de sport motorisé
 1
@@ -1180,6 +1142,16 @@ procédure de licence par les associations sportives concernées.
 
 Il incombe à l’organisateur ou à l’organisatrice d’une manifestation de prouver
 que les conditions requises sont remplies.
+1)
+2)
+
+RS 741.01
+RS 741.11
+
+761.111
+
+22
+
 3
 
 L’organisateur ou l’organisatrice d’une manifestation doit présenter toutes les
@@ -1202,11 +1174,6 @@ Les conducteurs et conductrices de karts non licenciés doivent être âgés d�
 moins dix ans. Ils doivent être capables, physiquement et psychiquement, de
 piloter ces véhicules avec assurance. Les exploitants et les exploitantes des
 pistes de karts sont tenus de vérifier si ces conditions sont remplies.
-
-23
-
-761.111
-
 4
 
 Les conducteurs et conductrices de karts doivent porter l’équipement de
@@ -1235,6 +1202,11 @@ Espaces clos
 1
 Pour l’organisation d’une manifestation de sport motorisé dans un espace
 clos ou couvert, l’autorisation écrite de la commune concernée suffit.
+
+23
+
+761.111
+
 Art. 53
 Manifestations de course à pied et de marche
 1
@@ -1257,10 +1229,6 @@ Pour les manifestations sportives disputées avec des engins assimilés à des
 véhicules les compétences sont régies par l’article 53 qui s'applique par
 analogie.
 
-761.111
-
-24
-
 13 Autorisations spéciales pour les véhicules participant à des
 cortèges
 Art. 55
@@ -1274,21 +1242,29 @@ Les autorisations spéciales ne sont délivrées que pour les véhicules dont le
 dimensions maximales ne dépassent pas celles prévues ci-après:
 a
 
+b
+
+c
+
 La hauteur du véhicule, superstructure ou chargement compris, ne doit
 pas excéder 4,50 mètres. Lorsqu’il s’agit d’un véhicule à moteur et de sa
 remorque, la hauteur ne peut dépasser deux fois et demie la distance
 comprise entre les flancs extérieurs des pneumatiques.
-b
 Le long du parcours du cortège, certains petits éléments de la
 superstructure ou du chargement, de construction légère, peuvent
 dépasser la hauteur déterminée sous la lettre a. Elle peut atteindre le
 triple de la distance comprise entre les flancs extérieurs des
 pneumatiques, mais au maximum 7,50 mètres.
-c
 La largeur de la superstructure ou du chargement ne doit pas dépasser
 de 50 centimètres, de chaque côté, la largeur initiale du véhicule. La
 largeur maximale du véhicule ne doit cependant pas excéder 3,50 mètres.
+
+761.111
+
+24
+
 d
+
 Le centre de gravité du véhicule, superstructure et chargement compris,
 ne doit pas dépasser, à partir du sol, 110 pour cent de la distance
 comprise entre les flancs extérieurs des pneumatiques.
@@ -1305,11 +1281,6 @@ La LCR et les ordonnances y relatives s’appliquent par analogie à l’utilisa
 hors de la voie publique des véhicules considérés dans ce chapitre, pour
 autant que la présente ordonnance ne prévoie pas d’exceptions ou de
 prescriptions complémentaires.
-
-25
-
-761.111
-
 Art. 57
 Conditions
 1
@@ -1342,6 +1313,11 @@ Art. 58a * Espaces verts
 Il est interdit de rouler ou de stationner sur les espaces verts ou d’autres
 surfaces non destinées au trafic motorisé (îlots, prés, champs). L’approbation
 du propriétaire est réservée.
+
+25
+
+761.111
+
 Art. 59
 Préparation des pistes
 1
@@ -1359,11 +1335,6 @@ L’autorité compétente en matière de circulation routière peut fixer des cr
 d’autorisation restrictifs pour les motoneiges et les véhicules qui leur sont
 assimilés (quadricycles, etc.) qui peuvent porter atteinte de manière sensible à
 la nature et à l’environnement (émission de bruit, de gaz d’échappement, etc.).
-
-761.111
-
-26
-
 Art. 61
 Cycles et véhicules qui leur sont assimilés
 1
@@ -1392,6 +1363,10 @@ Véhicules sans moteur
 Les communes délivrent les autorisations pour l’utilisation de haut-parleurs
 externes aux véhicules sans moteur lorsque ceux-ci empruntent leur territoire.
 
+761.111
+
+26
+
 15a Stationnement facilité *
 Art. 64a *
 
@@ -1410,23 +1385,17 @@ concernées.
 
 L’autorité compétente en matière de circulation routière règle les détails et
 édicte les directives qui s’imposent.
-
-27
-
-761.111
-
 Art. 64b * 2. Autorisation
 1
-Les prescriptions fédérales s’appliquent au stationnement facilité pour ce qui
-concerne les conditions préalables et l’étendue de l’autorisation ainsi que
-l’établissement et le retrait des cartes de stationnement. L’autorité prend en
-compte les directives de la Commission intercantonale de la circulation
-routière.
+Les prescriptions fédérales s'appliquent au stationnement facilité pour ce qui
+concerne les conditions préalables et l'étendue de l'autorisation ainsi que
+l'établissement et le retrait des cartes de stationnement. L'autorité prend en
+compte les directives de l'Association des services des automobiles. *
 2
 
 Pour être agréée, la demande doit être adressée sous forme écrite et
-accompagnée d’un certificat médical. Dans tous les cas, l’autorité peut exiger
-un examen supplémentaire avec rapport médical établi par un médecinconseil.
+accompagnée d'un certificat médical. Dans tous les cas, l'autorité peut exiger
+un examen supplémentaire avec rapport médical établi par un autre médecin. *
 3
 
 La durée de validité de l’autorisation est fixée au cas par cas.
@@ -1449,10 +1418,12 @@ membres d’organisations dispensant des soins médicaux à titre professionnel
 au domicile des patients.
 2
 
-L’autorité prend en compte les directives de la Commission intercantonale de
-la circulation routière pour ce qui concerne les conditions préalables et
-l’étendue de l’autorisation ainsi que l’établissement et le retrait des cartes de
-stationnement.
+…*
+
+27
+
+761.111
+
 3
 
 La validité de l’autorisation est généralement limitée au territoire de la
@@ -1462,10 +1433,6 @@ cas faire l’objet d’une élucidation par le ou la titulaire de l’autorisat
 
 Il n’existe pas de droit au stationnement facilité pour dispenser des soins
 médicaux au domicile des patients.
-
-761.111
-
-28
 
 16 Utilisation des routes au-delà de l’usage commun
 Art. 65
@@ -1505,16 +1472,17 @@ préalablement les mesures nécessaires en matière de circulation et de sécuri
 routières. Les restrictions relatives à l’utilisation des véhicules routiers et à la
 circulation routière doivent être observées. Les autorisations spéciales prévues
 par d'autres prescriptions sont réservées.
+
+761.111
+
+28
+
 Art. 68
 Usage en matière de construction
 1
 L’usage particulier des routes pour des installations, des objets ou autres
 aménagements, de même que pour le dépôt de matériel ou les travaux de
 terrassement, est soumis à la loi sur la construction.
-
-29
-
-761.111
 
 17 Voies de droit
 Art. 69
@@ -1556,8 +1524,6 @@ Abrogation d’actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
-2.
-3.
 
 1)
 2)
@@ -1565,19 +1531,24 @@ Les actes législatifs suivants sont abrogés:
 
 ordonnance du 11 janvier 1978 sur la police des routes et la signalisation
 routière (ordonnance sur la police des routes) (RSB 761.151),
+
+RSB 155.21
+RSB 154.21
+RSB 761.611.1
+
+29
+
+761.111
+
+2.
+
 ordonnance du 12 juin 1991 sur les manifestations relevant de la
 circulation routière et sur l’utilisation de véhicules hors de la voie publique
 (OMUV) (RSB 761.171),
 ordonnance du 29 novembre 1989 sur l’assurance-responsabilité civile
 des cycles et des véhicules qui leur sont assimilés (RSB 761.421.1).
 
-RSB 155.21
-RSB 154.21
-RSB 761.611.1
-
-761.111
-
-30
+3.
 
 Art. 73
 Entrée en vigueur
@@ -1606,9 +1577,9 @@ Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
 
-31
-
 761.111
+
+30
 
 Tableau des modifications par date de décision
 Décision
@@ -1830,10 +1801,10 @@ modifié
 07-107
 07-107
 
-761.111
+31
 Décision
 
-32
+761.111
 
 17.10.2007
 18.06.2008
@@ -1888,6 +1859,18 @@ vigueur
 21.09.2011
 21.09.2011
 16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
 
 01.01.2012
 01.01.2012
@@ -1901,7 +1884,19 @@ vigueur
 01.01.2012
 01.01.2012
 01.01.2012
-01.05.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Elément
 
@@ -1940,7 +1935,19 @@ Art. 38b
 Art. 40
 Art. 41
 Art. 42
-Art. 38c
+Art. 9 al. 3
+Art. 11 al. 3
+Titre 4
+Art. 12
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d al. 1
+Art. 12d al. 1a
+Art. 12d al. 2
 
 modifié
 modifié
@@ -1992,7 +1999,19 @@ introduit
 abrogé
 abrogé
 abrogé
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
 introduit
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+modifié
 
 11-109
 11-109
@@ -2007,6 +2026,124 @@ introduit
 11-109
 11-109
 16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+
+761.111
+Décision
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+
+32
+Entrée en
+vigueur
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.05.2016
+01.07.2016
+01.07.2016
+01.07.2016
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 12d al. 3
+Art. 12e al. 1
+Art. 12e al. 2
+Art. 12f
+Art. 12g al. 1
+Art. 12g al. 2
+Art. 12i
+Art. 12k al. 1
+Art. 12k al. 2
+Art. 12l
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 17a
+Art. 31a
+Art. 38c
+Art. 64b al. 1
+Art. 64b al. 2
+Art. 64d al. 2
+
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+introduit
+titre modifié
+introduit
+introduit
+modifié
+modifié
+abrogé
+
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
+16-027
 
 33
 
@@ -2017,9 +2154,47 @@ Elément
 
 Décision
 
-Modification
-
-Référence ROB
+Texte législatif
+Préambule
+Art. 4a
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 8 al. 1
+Art. 9 al. 3
+Art. 11 al. 3
+Titre 4
+Art. 12
+Art. 12
+Art. 12 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12a
+Art. 12a
+Art. 12b
+Art. 12b
+Art. 12c
+Art. 12c
+Art. 12d
+Art. 12d al. 1
+Art. 12d al. 1a
+Art. 12d al. 2
+Art. 12d al. 3
+Art. 12e
+Art. 12e al. 1
+Art. 12e al. 2
+Art. 12f
+Art. 12f
+Art. 12g
+Art. 12g al. 1
+Art. 12g al. 1
+Art. 12g al. 2
+Art. 12h
+Art. 12i
+Art. 12i
+Art. 12k
+Art. 12k al. 1
+Art. 12k al. 2
 
 20.10.2004
 04.04.2007
@@ -2027,27 +2202,198 @@ Référence ROB
 17.10.2007
 17.10.2007
 17.10.2007
+16.03.2016
+16.03.2016
+16.03.2016
 17.05.2006
+16.03.2016
 17.05.2006
+16.03.2016
+16.03.2016
+16.03.2016
 17.05.2006
+16.03.2016
 17.05.2006
+16.03.2016
 17.05.2006
+16.03.2016
 17.05.2006
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
 17.05.2006
+16.03.2016
+16.03.2016
 17.05.2006
+16.03.2016
 17.05.2006
 18.06.2008
+16.03.2016
+16.03.2016
 17.05.2006
 17.05.2006
+16.03.2016
+21.09.2011
+16.03.2016
+16.03.2016
+
+Entrée en
+vigueur
+01.01.2005
+01.07.2007
+01.08.2006
+01.01.2008
+01.01.2008
+01.01.2008
+01.07.2016
+01.07.2016
+01.07.2016
+01.08.2006
+01.07.2016
+01.08.2006
+01.07.2016
+01.07.2016
+01.07.2016
+01.08.2006
+01.07.2016
+01.08.2006
+01.07.2016
+01.08.2006
+01.07.2016
+01.08.2006
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.08.2006
+01.07.2016
+01.07.2016
+01.08.2006
+01.07.2016
+01.08.2006
+01.09.2008
+01.07.2016
+01.07.2016
+01.08.2006
+01.08.2006
+01.07.2016
+01.01.2012
+01.07.2016
+01.07.2016
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+abrogé
+introduit
+introduit
+abrogé
+introduit
+modifié
+introduit
+
+04-84
+07-44
+06-66
+07-107
+07-107
+07-107
+16-027
+16-027
+16-027
+06-66
+16-027
+06-66
+16-027
+16-027
+16-027
+06-66
+16-027
+06-66
+16-027
+06-66
+16-027
+06-66
+16-027
+16-027
+16-027
+16-027
+06-66
+16-027
+16-027
+06-66
+16-027
+06-66
+08-77
+16-027
+16-027
+06-66
+06-66
+16-027
+11-109
+16-027
+16-027
+
+761.111
+
+34
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+16.03.2016
+18.06.2008
+18.06.2008
+21.09.2011
+21.09.2011
 21.09.2011
 18.06.2008
 18.06.2008
-21.09.2011
-21.09.2011
-21.09.2011
+16.03.2016
+16.03.2016
 18.06.2008
-18.06.2008
-18.06.2008
+16.03.2016
 17.05.2006
 17.05.2006
 17.05.2006
@@ -2059,25 +2405,7 @@ Référence ROB
 
 Entrée en
 vigueur
-01.01.2005
-01.07.2007
-01.08.2006
-01.01.2008
-01.01.2008
-01.01.2008
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.09.2008
-01.08.2006
-01.08.2006
-01.01.2012
+01.07.2016
 01.09.2008
 01.09.2008
 01.01.2012
@@ -2085,7 +2413,10 @@ vigueur
 01.01.2012
 01.09.2008
 01.09.2008
+01.07.2016
+01.07.2016
 01.09.2008
+01.07.2016
 01.08.2006
 01.01.2007
 01.01.2007
@@ -2095,25 +2426,7 @@ vigueur
 01.01.2012
 01.01.2012
 
-Texte législatif
-Préambule
-Art. 4a
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 8 al. 1
-Art. 12
-Art. 12 al. 1
-Art. 12a
-Art. 12b
-Art. 12c
-Art. 12d
-Art. 12e
-Art. 12f
-Art. 12g
-Art. 12g al. 1
-Art. 12h
-Art. 12i
-Art. 12k
+Art. 12l
 Art. 13
 Art. 14 al. 1
 Art. 14 al. 2
@@ -2121,6 +2434,9 @@ Art. 14 al. 3
 Art. 14a
 Art. 15
 Art. 16
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 17a
 Art. 17a
 Art. 25 al. 3
 Art. 26 al. 2
@@ -2136,114 +2452,10 @@ Art. 26a al. 1, b,
 Art. 26a al. 1, b,
 6.
 Art. 26b
-
-première version
-modifié
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-
-04-84
-07-44
-06-66
-07-107
-07-107
-07-107
-06-66
-06-66
-06-66
-06-66
-06-66
-06-66
-06-66
-06-66
-06-66
-08-77
-06-66
-06-66
-11-109
-08-77
-08-77
-11-109
-11-109
-11-109
-08-77
-08-77
-08-77
-06-66
-06-66
-06-66
-06-66
-06-66
-06-66
-11-109
-11-109
-
-21.09.2011
-
-01.01.2012
-
-modifié
-
-11-109
-
-21.09.2011
-
-01.01.2012
-
-introduit
-
-11-109
-
-04.04.2007
-
-01.07.2007
-
-introduit
-
-07-44
-
-761.111
-
-34
-
-Elément
-
-Décision
-
 Art. 28
 Art. 29 al. 4
 Art. 29a
+Art. 31a
 Titre 9.
 Art. 32 al. 1
 Art. 32 al. 2
@@ -2258,25 +2470,70 @@ Art. 38b
 Art. 38c
 Art. 40
 Art. 41
-Art. 42
-Titre 10a
-Art. 42a
-Art. 42b
-Art. 42c
-Art. 42d
-Art. 45a
-Art. 58a
-Titre 15a
-Art. 64a
-Art. 64b
-Art. 64c
-Art. 64d
-Titre T1
-Art. T1-1
 
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+
+16-027
+08-77
+08-77
+11-109
+11-109
+11-109
+08-77
+08-77
+16-027
+16-027
+08-77
+16-027
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+11-109
+11-109
+
+21.09.2011
+
+01.01.2012
+
+modifié
+
+11-109
+
+21.09.2011
+
+01.01.2012
+
+introduit
+
+11-109
+
+04.04.2007
 17.05.2006
 17.05.2006
 17.05.2006
+16.03.2016
 21.09.2011
 21.09.2011
 21.09.2011
@@ -2291,27 +2548,12 @@ Art. T1-1
 16.03.2016
 21.09.2011
 21.09.2011
-21.09.2011
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
 
-Entrée en
-vigueur
+01.07.2007
 01.01.2007
 01.01.2007
 01.01.2007
+01.07.2016
 01.01.2012
 01.01.2012
 01.01.2012
@@ -2326,28 +2568,11 @@ vigueur
 01.05.2016
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
 
-Modification
-
-Référence ROB
-
+introduit
 modifié
 modifié
+introduit
 introduit
 modifié
 modifié
@@ -2363,25 +2588,12 @@ introduit
 introduit
 abrogé
 abrogé
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 
+07-44
 06-66
 06-66
 06-66
+16-027
 11-109
 11-109
 11-109
@@ -2396,6 +2608,97 @@ introduit
 16-027
 11-109
 11-109
+
+35
+
+761.111
+
+Elément
+
+Décision
+
+Art. 42
+Titre 10a
+Art. 42a
+Art. 42b
+Art. 42c
+Art. 42d
+Art. 45a
+Art. 58a
+Titre 15a
+Art. 64a
+Art. 64b
+Art. 64b al. 1
+Art. 64b al. 2
+Art. 64c
+Art. 64d
+Art. 64d al. 2
+Titre T1
+Art. T1-1
+
+21.09.2011
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+16.03.2016
+16.03.2016
+17.05.2006
+17.05.2006
+16.03.2016
+17.05.2006
+17.05.2006
+
+Entrée en
+vigueur
+01.01.2012
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.07.2016
+01.07.2016
+01.08.2006
+01.08.2006
+01.07.2016
+01.08.2006
+01.08.2006
+
+Modification
+
+Référence ROB
+
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+abrogé
+introduit
+introduit
+
 11-109
 06-66
 06-66
@@ -2407,7 +2710,10 @@ introduit
 06-66
 06-66
 06-66
+16-027
+16-027
 06-66
 06-66
+16-027
 06-66
 06-66
