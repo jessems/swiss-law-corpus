@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/351"
 title: "Ordinanza del 21 maggio 2008 sullo stato maggiore del Consiglio federale Centrale nazionale d'allarme (OSMCN)"
 short: "OSMCN"
 lang: "it"
-version: "2008-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20080615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-351-20080615-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-351-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ Centrale nazionale d’allarme
 513.12
 
 (O SM CF CENAL)
-del 21 maggio 2008 (Stato 15 giugno 2008)
+del 21 maggio 2008 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 8 capoverso 2 dell’ordinanza dell’Assemblea federale del 4 ottobre
 20021 sull’organizzazione dell’esercito,
 ordina:
+
 Art. 1
 
 Oggetto e campo d’applicazione
@@ -69,11 +70,6 @@ d.
 
 tiene i controlli di corpo per lo Stato maggiore;
 
-e.
-
-mette a disposizione, a condizione che sia disponibile una persona idonea, il
-comandante dello Stato maggiore.
-
 RU 2008 2441
 1
 RS 513.1
@@ -81,8 +77,12 @@ RS 513.1
 1
 
 513.12
+e.
 
-Organizzazione dell'esercito
+Organizzazione dell’esercito
+
+mette a disposizione, a condizione che sia disponibile una persona idonea, il
+comandante dello Stato maggiore.
 
 Art. 5
 
@@ -90,7 +90,8 @@ Comando
 
 1 Il comandante dello Stato maggiore è nominato dal Dipartimento federale della
 
-difesa, della protezione della popolazione e dello sport (DDPS) su proposta dell’UFPP.
+difesa, della protezione della popolazione e dello sport (DDPS) su proposta
+dell’UFPP.
 2 Egli dirige:
 
 a.
@@ -145,21 +146,22 @@ maggiore.
 
 funzioni specifiche di stato maggiore, in deroga all’articolo 46 capoverso 1 lettera c
 dell’ordinanza del 19 novembre 20032 concernente l’obbligo di prestare servizio
-militare (OOPSM), devono essere assolti i servizi d’istruzione citati nell’appendice
-alla presente ordinanza.
-4 I membri dello Stato maggiore restano incorporati nell’Arma o nel servizio ausilia-
 
-rio al quale appartenevano prima dell’incorporazione.
 2
 
 2
 
 RS 512.21
 
-Stato maggiore del Consiglio federale Centrale nazionale d’allarme
+Stato maggiore del Consiglio federale Centrale nazionale d’allarme. O
 
 513.12
 
+militare (OOPSM), devono essere assolti i servizi d’istruzione citati nell’appendice
+alla presente ordinanza.
+4 I membri dello Stato maggiore restano incorporati nell’Arma o nel servizio ausilia-
+
+rio al quale appartenevano prima dell’incorporazione.
 5 In
 
 deroga all’articolo 50 capoverso 1 lettera b OOPSM, la durata dell’incorporazione nello Stato maggiore di capitani e ufficiali superiori per i quali non è
@@ -221,20 +223,20 @@ b.
 
 in un altro stato maggiore del Consiglio federale;
 
-c.
-
-in formazioni dell’esercito, presso scuole, in corsi ed esercitazioni, durante
-la preparazione di esercitazioni e nell’ambito di eventi della cooperazione
-nazionale per la sicurezza.
-
 RS 510.10
 
 3
 
 513.12
-Art. 12
+c.
 
-Organizzazione dell'esercito
+Organizzazione dell’esercito
+
+in formazioni dell’esercito, presso scuole, in corsi ed esercitazioni, durante
+la preparazione di esercitazioni e nell’ambito di eventi della cooperazione
+nazionale per la sicurezza.
+
+Art. 12
 
 Differimento del servizio
 
@@ -249,28 +251,16 @@ Promozione
 Per la promozione in funzioni specifiche di stato maggiore di suoi membri soggetti
 all’obbligo militare, in deroga all’articolo 57 capoverso 3 lettera a OOPSM4, devono
 essere assolti i servizi d’istruzione citati nell’appendice alla presente ordinanza.
-Art. 14
+Art. 145
 
 Controlli militari
 
-In deroga all’articolo 22 capoverso 3 dell’ordinanza del 10 dicembre 20045 sui
-controlli militari, è obbligatorio rilevare i seguenti dati dei membri dello Stato maggiore:
-a.
-
-conoscenze civili particolari (lingue, istruzione speciale, ecc.);
-
-b.
-
-numeri di telefono e fax;
-
-c.
-
-indirizzo di posta elettronica;
-
-d.
-
-recapito postale (se diverso dall’indirizzo di residenza).
-
+In deroga all’articolo 33 dell’ordinanza del 10 dicembre 20046 sui controlli militari
+nonché all’articolo 4 capoverso 2 e all’allegato 1 numero 98 dell’ordinanza del
+16 dicembre 20097 sui sistemi d’informazione militari, i dati dei membri dello Stato
+maggiore concernenti le conoscenze particolari acquisite nella vita civile (per es.
+lingue, formazione particolare) possono essere rilevati senza previo consenso delle
+persone interessate.
 Art. 15
 
 Esecuzione
@@ -280,7 +270,7 @@ Art. 16
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 27 novembre 20006 sullo Stato maggiore del Consiglio federale
+L’ordinanza del 27 novembre 20008 sullo Stato maggiore del Consiglio federale
 Centrale nazionale d’allarme è abrogata.
 Art. 17
 
@@ -291,16 +281,21 @@ La presente ordinanza entra in vigore il 15 giugno 2008.
 4
 5
 6
+7
+8
 
 4
 
 RS 512.21
+Nuovo testo giusta il n. III dell’O del 10 giu. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2101).
 RS 511.22
+RS 510.911
 [RU 2001 11]
 
 513.12
 
-Stato maggiore del Consiglio federale Centrale nazionale d’allarme
+Stato maggiore del Consiglio federale Centrale nazionale d’allarme. O
 
 Appendice
 (art. 7 cpv. 3 e art. 13)
@@ -310,7 +305,7 @@ soggetti all’obbligo di prestare servizio militare in funzioni
 specifiche di stato maggiore
 Disposizioni generali
 Per le funzioni specifiche di stato maggiore non indicate nella seguente tabella
-valgono le condizioni di promozione e incorporazione statuite dall’OOPSM7.
+valgono le condizioni di promozione e incorporazione statuite dall’OOPSM9.
 A seconda della provenienza o della futura funzione dei partecipanti, il comandante
 dello Stato maggiore, d’intesa con lo stato maggiore di condotta dell’esercito, al
 posto di un corso di stato maggiore può prevedere un servizio di uguale durata in
@@ -318,13 +313,14 @@ seno all’amministrazione nell’interesse della CENAL.
 I membri dello Stato maggiore che esercitano funzioni con un doppio grado possono
 essere promossi al grado superiore dopo aver portato il grado inferiore per almeno
 tre anni. I tenenti possono essere promossi primi tenenti già dopo due corsi di ripetizione.
+
 Funzioni specifiche di stato maggiore
 Per i gradi esposti di seguito devono essere assolti i seguenti servizi d’istruzione:
 Grado
 
 Funzione
 
-Servizio d’istruzione8
+Servizio d’istruzione10
 
 1. ten/I ten
 
@@ -362,8 +358,8 @@ cdt
 
 cond II
 
-7
-8
+9
+10
 
 RS 512.21
 Se questo servizio d’istruzione è già stato assolto per il grado e la funzione attuali,
@@ -375,4 +371,4 @@ l’esigenza è soddisfatta.
 
 6
 
-Organizzazione dell'esercito
+Organizzazione dell’esercito
