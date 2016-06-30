@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "575.100"
 title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/575.100/versions/3745/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/575.100/versions/3882/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2774"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Wehrpflichtersatzabgabe
 
-Vom 2. Dezember 2003 (Stand 1. Januar 2004)
+Vom 2. Dezember 2003 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -58,7 +58,7 @@ beschliesst:
 
 <sup>1</sup> Ordentliche Strafverfolgungsbehörde im Sinn von Art. 44 Abs. 2 WPEG ist die Staatsanwaltschaft Basel-Stadt.
 
-<sup>2</sup> Die gerichtliche Beurteilung einer Strafverfügung der Wehrpflichtersatzverwaltung im Sinn von Art. 44 Abs. 4 WPEG erfolgt durch das Gericht für Strafsachen Basel-Stadt.
+<sup>2</sup> Die gerichtliche Beurteilung einer Strafverfügung der Wehrpflichtersatzverwaltung im Sinn von Art. 44 Abs. 4 WPEG erfolgt durch das Strafgericht. \*
 
 ###### § 8 Aufhebung bisherigen Rechts und Wirksamkeit
 
@@ -73,11 +73,13 @@ KB 10.12.2003
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 02.12.2003 | 01.01.2004 | Erlass | Erstfassung | KB 10.12.2003 |
+| 28.06.2016 | 01.07.2016 | § 7 Abs. 2 | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.12.2003 | 01.01.2004 | Erstfassung | KB 10.12.2003 |
+| § 7 Abs. 2 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 
 [^1]: SR 661.
