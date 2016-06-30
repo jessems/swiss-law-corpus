@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "823.201"
 title: "Règlement concernant les mesures d'intégration professionnelle"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/56017/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/56018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10551"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ concernant les mesures d'intégration professionnelle
 
 Etat au
 er
-1 janvier 2015
+1 juillet 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 20041);
@@ -64,7 +64,6 @@ Les mesures suivantes sont prévues:
 2. subventionnement d'emplois temporaires, de stages en entreprises et de
 semestres de motivation pour les jeunes demandeurs d'emploi (art. 31 à
 33);
-
 o
 
 FO 2006 N 96
@@ -77,7 +76,11 @@ Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 201
 RSN 831.0
 4)
 er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012, A du
+er
+18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014 et A du 20 juin 2016 (FO
+er
+201& N° 25) avec effet au 1 juillet 2016
 
 1
 
@@ -86,7 +89,7 @@ Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 201
 et de perfectionnement professionnels et prestations en faveur des
 organisateurs (art. 34 à 37);
 4. allocations de formation cantonale (AFOC) (art. 38 et 39);
-5. abrogé5)
+5. abrogé.
 6. allocations d'intégration professionnelle (AIP) (art. 46 à 48);
 7. allocations d'encadrement en entreprise (AEE) (art. 49);
 8. encouragement à l'engagement de demandeurs d'emploi âgés (art. 50 à
@@ -97,11 +100,7 @@ travailleurs actifs faiblement qualifiés (art. 53 à 55);
 chômage (art. 56 et 57);
 11. aide en cas de circonstances exceptionnelles (art. 58).
 12. financement de projets pilotes de réinsertion professionnelle (art. 58bis);
-13. subventionnement des primes de l'assurance perte de gain en cas de
-maladie pour demandeurs d'emplois conformément au règlement
-concernant le subventionnement de l'assurance perte de gain pour
-chômeur et bénéficiaire de mesures d'intégration professionnelle, du 23
-décembre 19986).
+13. abrogé.
 
 Section 3: Conditions d’octroi et de retrait des mesures d’intégration
 professionnelle pour les demandeurs d’emploi
@@ -115,7 +114,7 @@ comme demandeur d’emploi auprès d’un office régional de placement du
 canton ou être menacé de chômage imminent et
 b) être apte au placement conformément à l’article 15 de la loi fédérale sur
 l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (LACI),
-du 25 juin 19827), et
+du 25 juin 19825), et
 c) remplir les conditions particulières propres à la mesure sollicitée.
 2
 
@@ -131,20 +130,6 @@ mesures d’intégration professionnelle.
 Les bénéficiaires de rentes AI n’ont droit aux mesures d’intégration
 professionnelle que lorsqu’ils satisfont aux conditions de l’article 8 LACI, à
 l’exception de l’alinéa 1, lettre e.
-
-5)
-6)
-7)
-
-2
-
-er
-
-Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-RSN 823.201.2
-RS 837.0
-
-823.201
 Cession et mise
 en gage
 
@@ -156,6 +141,13 @@ communale, est incessible et ne peut être donnée en gage.
 Les prestations accordées rétroactivement par des tiers, notamment des
 créances de salaire, correspondant à la période concernée par l’octroi d’une
 mesure au sens du présent règlement, doivent être cédées à l’autorité
+5)
+
+2
+
+RS 837.0
+
+823.201
 compétente au sens des articles 14 à 19 à concurrence du montant qui a été
 versé au bénéficiaire dans le cadre des mesures d’intégration professionnelle.
 Recherches
@@ -189,7 +181,7 @@ faute grave et entraîner le renvoi pour justes motifs.
 Restitution et
 remise
 
-Art. 108) 1Le bénéficiaire qui a reçu les aides ou subsides auxquels il n'avait
+Art. 106) 1Le bénéficiaire qui a reçu les aides ou subsides auxquels il n'avait
 pas droit est tenu à restitution.
 2
 
@@ -200,8 +192,8 @@ sur demande, en tout ou partie.
 
 L'office juridique et de surveillance statue sur les demandes de remise en
 appliquant par analogie les dispositions y relatives de la loi sur la partie
-générale du droit des assurances sociales (LPGA), du 6 octobre 20009), et de
-son ordonnance (OPGA), du 11 septembre 200210).
+générale du droit des assurances sociales (LPGA), du 6 octobre 20007), et de
+son ordonnance (OPGA), du 11 septembre 20028).
 4
 
 En cas de négligence grave ou lorsque le bénéficiaire a volontairement donné
@@ -211,29 +203,12 @@ des indications inexactes ou incomplètes, toute mesure ultérieure pourra lui
 Section 4: Renseignements, collaboration et financement
 Renseignements
 
-Art. 1111) 1Le requérant doit fournir tous les renseignements et documents
+Art. 119) 1Le requérant doit fournir tous les renseignements et documents
 permettant à l’autorité compétente de statuer sur son cas.
 2
 
 Il doit communiquer sans retard à l'autorité compétente tout changement de
 situation, notamment personnelle, familiale ou financière.
-
-8)
-
-er
-
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-RS 830.1
-10)
-RS 830.11
-11)
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-9)
-
-3
-
-823.201
 3
 
 En cas de cession à un tiers au sens de l’article 7, il doit aviser le tiers de son
@@ -243,6 +218,22 @@ délier du secret professionnel ou de fonction.
 
 Abrogé.
 
+6)
+7)
+8)
+9)
+
+er
+
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+RS 830.1
+RS 830.11
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+
+3
+
+823.201
 Collaboration des
 communes, des
 services de
@@ -251,7 +242,7 @@ cantonale et des
 établissements de
 droit public
 
-Art. 1212) 1Les administrations communales et les guichets sociaux régionaux
+Art. 1210) 1Les administrations communales et les guichets sociaux régionaux
 collaborent à l'application du présent règlement et informent les demandeurs
 d'emploi domiciliés sur leur territoire des possibilités offertes par les
 législations fédérale et cantonale.
@@ -282,7 +273,7 @@ d’Etat.
 
 CHAPITRE 2
 Compétences
-Service de l'emploi Art. 1413) La direction générale est compétente pour:
+Service de l'emploi Art. 1411) La direction générale est compétente pour:
 1. Direction
 générale
 a) décider dans des cas exceptionnels prévus par l’article 26, alinéa 3, de
@@ -301,20 +292,8 @@ d) décider de l'octroi des allocations d'encadrement en entreprise (AEE) (art.
 e) prendre l’avis de la commission instituée en vertu de l’article 21 avant de
 rendre une décision conformément aux articles 25, alinéa 1, lettre e, et 26,
 alinéa 1, lettre a.
-12)
-13)
-
-4
-
-er
-
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-
-823.201
 2. Office de la
-Art. 1514) 1L'office de la logistique et des mesures du marché du travail est
+Art. 1512) 1L'office de la logistique et des mesures du marché du travail est
 logistique et
 compétent pour décider des subventions cantonales accordées aux
 des mesures du
@@ -322,6 +301,21 @@ organisateurs d'emplois temporaires et de cours de reclassement et de
 marché du
 perfectionnement professionnel (art. 34 à 37).
 travail
+10)
+
+er
+
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+12)
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+11)
+
+4
+
+823.201
 2
 
 Il est compétent pour régler par voie de directives l'organisation des
@@ -341,13 +335,13 @@ qualifiés (art. 53 à 55).
 et de
 surveillance
 
-Art. 1615) L'office juridique et de surveillance est compétent pour:
+Art. 1613) L'office juridique et de surveillance est compétent pour:
 
 4. Offices
 régionaux de
 placement
 
-Art. 1716) Les offices régionaux de placement sont compétents pour:
+Art. 1714) Les offices régionaux de placement sont compétents pour:
 
 a) statuer sur la demande de remise au sens de l’article 10;
 b) émettre un avis de droit conformément à l’article 25, alinéa 4.
@@ -370,31 +364,10 @@ ainsi que des possibilités offertes par la législation.
 emplois
 temporaires
 
-Art. 1817) L'office des emplois temporaires est compétent pour examiner les
+Art. 1815) L'office des emplois temporaires est compétent pour examiner les
 demandes relatives à un emploi temporaire (art. 23 à 32).
-Art. 1918)
+Art. 1916)
 
-14)
-
-er
-
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-16)
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-17)
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-18)
-er
-Abrogé par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-15)
-
-5
-
-823.201
 Département
 
 Art. 20 1Le département émet à l'attention du Conseil d'Etat des préavis
@@ -405,6 +378,24 @@ exceptionnelles (art. 58).
 
 Il peut décider de soutenir des manifestations visant notamment à promouvoir
 la formation continue (art. 55).
+13)
+
+er
+
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+15)
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+16)
+er
+Abrogé par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+14)
+
+5
+
+823.201
 3
 
 Il arrête la liste des mesures dont la mise en œuvre engendre des frais
@@ -422,7 +413,7 @@ de son comportement.
 
 Conseil d'Etat
 
-Art. 2219) 1Le Conseil d'Etat décide de l'octroi des aides exceptionnelles (art.
+Art. 2217) 1Le Conseil d'Etat décide de l'octroi des aides exceptionnelles (art.
 58), des mesures préventives et curatives de lutte contre le chômage (art. 56
 et 57), ainsi que des projets pilotes favorisant la réinsertion professionnelle
 (art. 58bis) et charge le service de l'emploi de les mettre en œuvre.
@@ -434,14 +425,11 @@ professionnelle.
 CHAPITRE 3
 Mesures en faveur des demandeurs d'emploi
 Section 1: Subventionnement d'emplois temporaires pour demandeurs
-d'emploi financés par le fonds d'intégration professionnelle20)
-Nature et durée de Art. 2321)
+d'emploi financés par le fonds d'intégration professionnelle18)
+Nature et durée de Art. 2319) 1Le demandeur d'emploi qui n'a pas ou plus droit aux indemnités de
 la mesure
-
-1
-
-Le demandeur d'emploi qui n'a pas ou plus droit aux indemnités de
 l'assurance-chômage fédérale peut, dans la mesure des possibilités
+
 existantes, travailler à titre temporaire dans une administration fédérale,
 cantonale ou communale, dans une institution d'intérêt public fédérale,
 cantonale ou communale ou dans des programmes d'emploi temporaire
@@ -456,24 +444,6 @@ peut être mis au bénéfice de cette mesure.
 
 Le service de l'emploi détermine et fixe par voie de directives la nature et la
 durée de la mesure qui n'excédera en principe pas 12 mois.
-
-19)
-
-er
-
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-21)
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014 et A du
-er
-17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
-20)
-
-6
-
-823.201
 4
 
 Cette durée peut être supérieure pour les personnes qui ont ouvert un délaicadre d'indemnisation au sens de la LACI dans les quatre ans qui précèdent
@@ -484,12 +454,32 @@ Abrogé.
 
 Conditions d'octroi
 
-Art. 2422)
+Art. 2420)
+
+17)
 
 1
 
 Peuvent bénéficier des emplois temporaires les personnes:
 
+er
+
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+19)
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014 et A du
+er
+17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
+20)
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+18)
+
+6
+
+823.201
 a) de nationalité suisse ou titulaires d’une autorisation d’établissement (permis
 C) ou d’une autorisation de séjour (permis B) et
 b) domiciliées dans le canton depuis au moins 6 mois et
@@ -515,47 +505,26 @@ régional de placement.
 Etablissement de
 l'UER et du RDU
 
-Art. 24bis23) L'office des emplois temporaires se base notamment sur l'unité
+Art. 24bis21) L'office des emplois temporaires se base notamment sur l'unité
 économique de référence (UER), le revenu déterminant unifié (RDU) ainsi que
 la fortune, établis conformément à la loi sur l'harmonisation et la coordination
-des prestations sociales (LHaCoPS), du 23 février 200524).
+des prestations sociales (LHaCoPS), du 23 février 200522).
 
 Calcul du revenu
 déterminant
 
-Art. 24ter25) Le revenu déterminant se base sur le RDU auquel sont ajoutées
+Art. 24ter23) Le revenu déterminant se base sur le RDU auquel sont ajoutées
 les prestations sociales selon le processus d'examen au sens de la LHaCoPS
 et une part de la fortune effective.
 
 Refus de la
 mesure
 
-Art. 2526) 1L’octroi d’une mesure est exclu si le requérant a, durant son délaicadre d’indemnisation:
+Art. 2524) 1L’octroi d’une mesure est exclu si le requérant a, durant son délaicadre d’indemnisation:
 a) refusé un emploi convenable, un emploi temporaire subventionné, un stage
 (art. 64a LACI), une participation à des entreprises d'entraînement (art. 60
 LACI) et a été sanctionné à ce titre, conformément aux dispositions de
 l'article 30, alinéa 1, lettre d LACI ou
-
-22)
-
-er
-
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-er
-Introduit par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-24)
-RSN 831.4
-25)
-er
-Introduit par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-26)
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-23)
-
-7
-
-823.201
 b) abrogée
 c) abandonné un emploi convenable ou un emploi temporaire subventionné ou
 un stage (art. 64a LACI), une participation à des entreprises d'entraînement
@@ -564,6 +533,23 @@ d) provoqué intentionnellement ou par négligence grave l'arrêt d'un emploi
 convenable, d'un emploi temporaire subventionné, d'un stage (art. 64a
 LACI) ou de la participation à des entreprises d'entraînement (art. 60 LACI)
 et a été sanctionné à ce titre;
+21)
+
+er
+
+Introduit par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+RSN 831.4
+23)
+er
+Introduit par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+24)
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+22)
+
+7
+
+823.201
 e) fait l’objet de plus de 30 jours de suspension dans son droit aux indemnités
 journalières (chômage fautif, recherches insuffisantes, etc.).
 2
@@ -610,26 +596,31 @@ l’emploi prend l’avis de la commission MIP conformément à l’article 21.
 Dans des cas de rigueur, le service de l’emploi peut également octroyer le
 droit à un emploi temporaire à des étrangers ne bénéficiant ni d’une
 autorisation d’établissement, ni d’une autorisation de séjour annuelle.
-Art. 27 à Art. 3027)
+Art. 27 à Art. 3025)
 
-27)
-
-8
-
-er
-
-Abrogés par A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
-
-823.201
 Section 2: Subventionnement d'emplois temporaires, de stages en
 entreprise, de stages professionnels dans les administrations
 cantonales et communales, conformément aux articles 60 et 64a LACI,
 et de semestres de motivation à l'attention des jeunes demandeurs
-d'emploi28)
-Nature et durée de Art. 3129) 1Le demandeur d'emploi qui après achèvement de sa formation
+d'emploi26)
+Nature et durée de Art. 3127) 1Le demandeur d'emploi qui après achèvement de sa formation
 la mesure
 (apprentissage dual, études à plein temps) ne parvient pas à trouver un emploi
+25)
 
+er
+
+Abrogés par A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+27)
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+26)
+
+8
+
+823.201
 peut être engagé en emploi temporaire dans une administration fédérale,
 cantonale ou communale, dans une institution d'intérêt public fédérale,
 cantonale ou communale, dans une entreprise d'économie mixte ou de droit
@@ -651,7 +642,7 @@ temporaire ou
 stage en
 entreprise
 
-Art. 3230) 1Pour pouvoir bénéficier d’un emploi temporaire ou d’un stage en
+Art. 3228) 1Pour pouvoir bénéficier d’un emploi temporaire ou d’un stage en
 entreprise, le requérant doit:
 a) être un nouveau diplômé et
 b) avoir achevé sa formation depuis moins de 2 ans et
@@ -683,21 +674,7 @@ reclassement et de perfectionnement professionnels et prestations en
 faveur des organisateurs
 Nature de la
 mesure
-28)
 
-er
-
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-30)
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-29)
-
-9
-
-823.201
 Art. 34 1Les cours collectifs sont des mesures de reconversion ou de
 perfectionnement organisées par des organismes reconnus spécialement à
 l’intention des demandeurs d’emploi et ce sur mandat du service de l’emploi.
@@ -713,6 +690,15 @@ Conditions d’octroi
 
 Art. 35 1Les demandeurs d’emploi qui n’ont pas droit ou plus droit aux
 indemnités de l’assurance-chômage, ainsi que les personnes menacées de
+28)
+
+er
+
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+
+9
+
+823.201
 chômage imminent peuvent, dans la mesure des possibilités existantes, et
 pour autant que leur demande ait été acceptée, bénéficier d’un cours de
 reclassement ou de perfectionnement professionnels.
@@ -727,7 +713,7 @@ applicables.
 Nature de la prise
 en charge
 
-Art. 3631) 1En cas d'acceptation, les demandeurs d'emploi et les personnes
+Art. 3629) 1En cas d'acceptation, les demandeurs d'emploi et les personnes
 menacées de chômage imminent qui participent à des cours de reclassement
 ou de perfectionnement professionnels peuvent, sur requête, se faire
 rembourser tout ou partie de leur contribution aux frais de ces cours sur
@@ -752,7 +738,7 @@ l'aptitude au placement.
 Les cours sont facturés au prix coûtant.
 
 Section 4: Allocations de formation cantonales (AFOC)
-Nature et durée de Art. 3832)
+Nature et durée de Art. 3830)
 la mesure
 
 1
@@ -768,19 +754,6 @@ Conditions d’octroi
 
 Art. 39 1Pour pouvoir bénéficier d’allocations de formation cantonales, le
 requérant doit remplir les conditions suivantes:
-
-31)
-32)
-
-10
-
-er
-
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-
-823.201
 a) être âgé de 25 ans révolus ou avoir des charges de famille au moment du
 dépôt de la demande et
 b) n’avoir pas achevé de formation professionnelle ou éprouver de grandes
@@ -791,6 +764,19 @@ d) ne pas être au bénéfice d’un diplôme d’une haute école ou d’une ha
 diplôme, auprès de l’un de ces établissements et
 e) avoir conclu avec un employeur un contrat de formation répondant aux
 exigences définies dans la loi cantonale sur la formation professionnelle
+
+29)
+30)
+
+10
+
+er
+
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+
+823.201
 (LFP) et qui prévoit un programme sanctionné par un certificat reconnu par
 l’autorité compétente pour la formation professionnelle.
 2
@@ -798,13 +784,13 @@ l’autorité compétente pour la formation professionnelle.
 Les conditions prévues aux articles 24, alinéa 1, lettres a, b, c, e et f, 25 et 26
 sont au surplus applicables.
 
-Section 533)
-Art. 40 à 4534)
+Section 531)
+Art. 40 à 4532)
 
 CHAPITRE 4
 Mesures en faveur des employeurs
 Section 1: Allocations d'intégration professionnelle (AIP)
-Nature et durée de Art. 4635) 1Les allocations d'intégration professionnelle sont des indemnités
+Nature et durée de Art. 4633) 1Les allocations d'intégration professionnelle sont des indemnités
 la mesure
 octroyées à l’employeur qui accepte d'engager des demandeurs d’emploi âgés
 
@@ -826,31 +812,12 @@ professionnelles inadaptées aux exigences du marché de l'emploi, elles
 peuvent être prolongées pour six mois supplémentaires.
 Conditions d'octroi
 
-Art. 4736) 1Pour bénéficier de cette aide, l'employeur concerné doit fournir
+Art. 4734) 1Pour bénéficier de cette aide, l'employeur concerné doit fournir
 l'assurance que l'emploi proposé remplit les conditions suivantes:
 a) il est de durée indéterminée ou
 b) il est d’une durée déterminée d’un an et
 c) sa rémunération est conforme aux conventions collectives de travail ou aux
 contrats-type de travail ou aux usages professionnels et locaux.
-
-33)
-
-er
-
-Abrogé par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-er
-Abrogés par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-35)
-er
-Teneur selon A du 18 décembre 2013(FO 2013 N° 51) avec effet au 1 janvier 2014
-36)
-er
-Teneur selon A du 18 décembre 2013(FO 2013 N° 51) avec effet au 1 janvier 2014
-34)
-
-11
-
-823.201
 2
 
 L'employeur devra attester que l'emploi proposé au sens de l'alinéa 1 ne
@@ -868,6 +835,25 @@ travailler en raison d'une maladie, d'un accident ou d'une maternité et que des
 prestations d’assurance lui sont dues couvrant les quatre cinquièmes au moins
 du salaire afférent durant toute son incapacité et pour autant qu'au moins la
 moitié de la prime d'assurance y relative soit prise en charge par l'employeur.
+
+31)
+
+er
+
+Abrogé par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+er
+Abrogés par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+33)
+er
+Teneur selon A du 18 décembre 2013(FO 2013 N° 51) avec effet au 1 janvier 2014
+34)
+er
+Teneur selon A du 18 décembre 2013(FO 2013 N° 51) avec effet au 1 janvier 2014
+32)
+
+11
+
+823.201
 5
 
 Si les prestations d’assurance ne sont versées qu’après un délai d’attente,
@@ -921,20 +907,21 @@ a) le demandeur d'emploi doit être domicilié dans le canton au moment de son
 engagement et
 b) l'activité proposée ne doit en principe pas présenter un caractère saisonnier
 ou temporaire et
-
-12
-
-823.201
 c) l'employeur doit en principe s’être acquitté régulièrement des cotisations
 dues aux différentes institutions et assurances sociales ou des sommes
 dues à l’administration fiscale et
 d) l'employeur doit offrir à la personne engagée une rémunération conforme
 aux conventions collectives de travail ou aux contrats-type de travail ou aux
 usages professionnels et locaux.
+
 Exercice du droit
+
+12
 
 Art. 52 1Les demandes d'aides à l'engagement de demandeurs d'emploi âgés
 doivent être faites avant l'engagement.
+
+823.201
 2
 
 En cas de dépôt tardif de la demande, l'aide octroyée pourra être réduite
@@ -983,13 +970,11 @@ Développement de mesures préventives et curatives de lutte contre
 le chômage
 Principe
 
-13
-
-823.201
 Art. 56 Le Conseil d'Etat est autorisé à recourir au fonds d’intégration
 professionnelle pour développer et financer des mesures préventives et
 curatives de lutte contre le chômage.
-Genre de mesures Art. 5737)
+
+Genre de mesures Art. 5735)
 
 Les mesures suivantes sont notamment prévues:
 
@@ -997,13 +982,22 @@ Les mesures suivantes sont notamment prévues:
 2. soutien d'ateliers de formation continue;
 3. identification des besoins en compétences;
 4. formation en entreprise;
+35)
+
+er
+
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+
+13
+
+823.201
 5. validation de l'expérience professionnelle;
 6. cours de perfectionnement, de recyclage et de reconversion;
 7. programmes d’emploi;
 8. entreprises sociales.
 
 CHAPITRE 6
-Aide en cas de circonstances exceptionnelles et projets pilotes38)
+Aide en cas de circonstances exceptionnelles et projets pilotes36)
 Nature de la
 mesure
 
@@ -1013,7 +1007,7 @@ ou sociales l'exigent.
 
 Compétence
 
-Art. 58bis39) De façon à répondre aux évolutions constatées sur le marché de
+Art. 58bis37) De façon à répondre aux évolutions constatées sur le marché de
 l'emploi, le Conseil d'Etat peut autoriser le développement d'autres mesures
 sous forme de projets pilote au sens de l'article 44 LEmpl.
 
@@ -1035,31 +1029,11 @@ sévèrement par une autre disposition légale.
 Abrogations
 
 Art. 60 1Le règlement concernant les mesures de crise cantonales, du 20
-janvier 199940), est abrogé.
+janvier 199938), est abrogé.
 2
 
 L’arrêté concernant le soutien au perfectionnement de travailleurs actifs
-faiblement qualifiés, du 4 avril 200141), est abrogé.
-
-37)
-
-er
-
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-39)
-er
-Introduit par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-40)
-FO 1999 N° 7
-41)
-FO 2001 N° 39
-38)
-
-14
-
-823.201
+faiblement qualifiés, du 4 avril 200139), est abrogé.
 Disposition
 transitoire
 
@@ -1077,6 +1051,23 @@ soumises au nouveau droit.
 
 Les prolongations et renouvellements des prestations sont accordés selon les
 conditions du nouveau droit.
+
+36)
+
+er
+
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+er
+Introduit par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+38)
+FO 1999 N° 7
+39)
+FO 2001 N° 39
+37)
+
+14
+
+823.201
 5
 
 L'ancien droit reste applicable aux cas d'insolvabilité de l'employeur au sens
