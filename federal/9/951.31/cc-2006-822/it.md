@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Legge federale del 23 giugno 2006 sugli investimenti collettivi di capitale (Legge sugli investimenti collettivi, LICol)"
 short: "LICol"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20160101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli investimenti collettivi di capitale
 951.31
 
 (Legge sugli investimenti collettivi, LICol)
-del 23 giugno 2006 (Stato 1° gennaio 2016)
+del 23 giugno 2006 (Stato 1° luglio 2016)
 
 L’Assemblea federale della Confederazione Svizzera;
 visti gli articoli 98 capoversi 1 e 2, nonché 122 capoverso 1 della Costituzione
@@ -532,10 +532,9 @@ Protezione da confusioni e inganni
 sioni o inganni, in particolare in riferimento agli investimenti.
 2 Le designazioni come «fondo di investimento», «fondo di collocamento», «società
 
-di investimento a capitale variabile», «SICAV», «società in accomandita per
-investimenti collettivi di capitale», «SACol», «società di investimento a capitale
-fisso» e «SICAF» possono essere utilizzate soltanto per designare gli investimenti
-collettivi di capitale corrispondenti, sottoposti alla presente legge.31
+di investimento a capitale variabile», «SICAV», «società in accomandita per investimenti collettivi di capitale», «SAcCol», «società di investimento a capitale fisso»
+e «SICAF» possono essere utilizzate soltanto per designare gli investimenti collettivi
+di capitale corrispondenti, sottoposti alla presente legge.31
 
 Capitolo 3: Autorizzazione e approvazione
 Sezione 1: In generale
@@ -586,8 +585,8 @@ di commercio solo ad avvenuto rilascio dell’autorizzazione da parte della FINM
 
 8
 
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
+Nuovo testo giusta il n. III della LF del 25 set. 2015 (Diritto delle ditte commerciali), in
+vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
@@ -1683,8 +1682,8 @@ finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Istituti di credito
 
 Capitolo 3:
-Tipi di investimenti collettivi di capitale aperti e prescrizioni
-di investimento
+Tipi di investimenti collettivi di capitale aperti e prescrizioni di
+investimento
 Sezione 1: Fondi in valori mobiliari
 Art. 53
 
@@ -2665,7 +2664,7 @@ Art. 101108
 Ditta
 
 La ditta della società deve contenere la designazione della forma giuridica o la sua
-abbreviazione (SACol).
+abbreviazione (SAcCol).
 Art. 102
 
 Contratto di società e prospetto
@@ -2729,8 +2728,8 @@ Investimenti
 38
 
 RS 220
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
+Nuovo testo giusta il n. III della LF del 25 set. 2015 (Diritto delle ditte commerciali), in
+vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
 
 L sugli investimenti collettivi
 
@@ -3813,8 +3812,8 @@ fondi devono sottoporre per approvazione alla FINMA il testo adattato dei regola
 articolo.
 Art. 155
 
-Disposizioni transitorie per gli investimenti collettivi
-di capitale esteri
+Disposizioni transitorie per gli investimenti collettivi di capitale
+esteri
 
 1 Entro sei mesi a contare dall’entrata in vigore della presente legge gli investimenti
 
@@ -3858,8 +3857,8 @@ di investimenti collettivi di capitale esteri devono fornire alla FINMA la prova
 designazione di una società di audit (art. 126 segg.).
 Art. 157
 
-Disposizioni transitorie per i titolari dell’autorizzazione
-e gli investimenti collettivi di capitale svizzeri
+Disposizioni transitorie per i titolari dell’autorizzazione e gli
+investimenti collettivi di capitale svizzeri
 
 1 Entro sei mesi a contare dall’entrata in vigore della presente legge le persone
 
@@ -3881,8 +3880,8 @@ contare dall’entrata in vigore della presente legge.
 articolo.
 Art. 158
 
-Disposizioni transitorie per i soggetti giuridici che utilizzano
-una designazione ai sensi dell’articolo 12
+Disposizioni transitorie per i soggetti giuridici che utilizzano una
+designazione ai sensi dell’articolo 12
 
 1 Entro un anno a contare dall’entrata in vigore della presente legge i soggetti giuri-
 
@@ -3896,8 +3895,8 @@ Capitolo 3:189
 Disposizioni transitorie della modifica del 28 settembre 2012
 Art. 158a
 
-Disposizioni transitorie per gli investimenti collettivi
-di capitale svizzeri
+Disposizioni transitorie per gli investimenti collettivi di capitale
+svizzeri
 
 1 Entro due anni a contare dall’entrata in vigore della modifica del 28 settembre
 
@@ -3927,8 +3926,8 @@ modifica, presentano le dichiarazioni con cui tali autorità si impegnano alla c
 
 Art. 158b
 
-Disposizioni transitorie per la delega di decisioni di investimento
-e il trasferimento della custodia del patrimonio del fondo
+Disposizioni transitorie per la delega di decisioni di investimento e il
+trasferimento della custodia del patrimonio del fondo
 
 1 Entro sei mesi a contare dall’entrata in vigore della modifica del 28 settembre
 
@@ -3945,8 +3944,8 @@ di una custodia adeguata.
 
 Art. 158c
 
-Disposizioni transitorie per gestori patrimoniali e direzioni
-dei fondi di investimenti collettivi di capitale esteri
+Disposizioni transitorie per gestori patrimoniali e direzioni dei fondi
+di investimenti collettivi di capitale esteri
 
 1I
 
@@ -3961,8 +3960,8 @@ requisiti legali e presentano un’istanza di autorizzazione. Possono proseguire
 
 Art. 158d
 
-Disposizioni transitorie per la distribuzione di investimenti
-collettivi di capitale
+Disposizioni transitorie per la distribuzione di investimenti collettivi
+di capitale
 
 1 I rappresentanti di investimenti collettivi di capitale esteri e i distributori che risul-
 
@@ -4000,8 +3999,8 @@ nuovo articolo 120 capoverso 2.
 
 Art. 158e
 
-Disposizioni transitorie concernenti i privati facoltosi
-di cui all’articolo 10 capoverso 3bis
+Disposizioni transitorie concernenti i privati facoltosi di cui
+all’articolo 10 capoverso 3bis
 
 I privati facoltosi che entro due anni dall’entrata in vigore della modifica del
 28 settembre 2012 non adempiono le condizioni di cui all’articolo 10 capoverso 3bis

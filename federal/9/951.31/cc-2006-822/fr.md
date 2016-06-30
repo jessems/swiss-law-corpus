@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux (Loi sur les placements collectifs, LPCC)"
 short: "LPCC"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20160101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les placements collectifs de capitaux*
 951.31
 
 (Loi sur les placements collectifs, LPCC)
-du 23 juin 2006 (Etat le 1er janvier 2016)
+du 23 juin 2006 (Etat le 1er juillet 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 98, al. 1 et 2, et 122, al. 1, de la Constitution1,
@@ -274,7 +274,6 @@ Produits structurés
 
 ment maximal et les certificats ne peuvent être distribués à des investisseurs non
 qualifiés en Suisse ou à partir de la Suisse qu’aux conditions suivantes:15
-a.
 
 12
 13
@@ -288,6 +287,8 @@ a.
 
 4
 
+a.
+
 ils sont émis, garantis ou assortis de sûretés équivalentes par:16
 1. une banque au sens de la loi fédérale du 8 novembre 1934 sur les
 banques17,
@@ -297,14 +298,17 @@ surveillance des assurances18,
 sur les bourses19,
 4. un établissement étranger soumis à une surveillance prudentielle équivalente;
 
+b.
+
+ils font l’objet d’un prospectus simplifié.
+
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
-Nouvelle expression selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la
-surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009
-(RO 2008 5207 5205; FF 2006 2741). Il a été tenu compte de cette mod. dans tout le
-texte.
+Nouvelle expression selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance
+des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
@@ -315,14 +319,9 @@ RS 954.1
 
 L sur les placements collectifs
 
-b.
-
 951.31
 
-ils font l’objet d’un prospectus simplifié.
-
 1bis L’émission, par des sociétés à but spécial, de produits structurés destinés à des
-
 investisseurs non qualifiés est admissible pour autant que la distribution soit assurée
 par un établissement au sens de l’al. 1, let. a, et que des sûretés équivalentes soient
 garanties. Le Conseil fédéral règle les exigences en matière de sûretés équivalentes.20
@@ -562,7 +561,7 @@ duire en erreur, en particulier quant aux placements effectués.
 2 Les dénominations telles que «fonds de placement», «fonds d’investissement»,
 
 «société d’investissement à capital variable», «SICAV», «société en commandite de
-placements collectifs», «SCPC», «société d’investissement à capital fixe» et
+placements collectifs», «SCmPC», «société d’investissement à capital fixe» et
 «SICAF» ne peuvent être utilisées que pour désigner les placements collectifs soumis à la présente loi.33
 
 Chapitre 3
@@ -604,8 +603,8 @@ la SICAF;
 
 Abrogée par le ch. I de la LF du 28 sept. 2012, avec effet au 1er juin 2013
 (RO 2013 585; FF 2012 3383).
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
+Nouvelle teneur selon le ch. III de la LF du 25 sept. 2015 (Droit des raisons de
+commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
 
@@ -2772,7 +2771,7 @@ Art. 101114
 Raison sociale
 
 La raison sociale de la société doit contenir la désignation de sa forme juridique ou
-son abréviation SCPC.
+son abréviation SCmPC.
 Art. 102
 
 Contrat de société et prospectus
@@ -2828,8 +2827,8 @@ le recours à un service de dépôts et à un service de paiement.
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
 (RO 2013 585; FF 2012 3383).
 113 RS 220
-114 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
+114 Nouvelle teneur selon le ch. III de la LF du 25 sept. 2015 (Droit des raisons de
+commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
 
 38
 
@@ -3265,9 +3264,9 @@ d’investissement immobilier doivent faire réviser leurs comptes annuels et, l
 
 44
 
-Nouvelle expression selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la
-surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207
-5205; FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle expression selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance
+des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
 RS 221.302
 RS 956.1
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 20 juin 2014 (Concentration de la
