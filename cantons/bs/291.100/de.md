@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "291.100"
 title: "Advokaturgesetz"
 lang: "de"
-version: "2009-11-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/291.100/versions/2692/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/291.100/versions/3831/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4114"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Advokaturgesetz
 
-Vom 15. Mai 2002 (Stand 29. November 2009)
+Vom 15. Mai 2002 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -89,7 +89,7 @@ ist das Auftreten als berufsmässige Vertretung vor den Gerichten des Kantons Ba
 
 ###### § 9 Die Prüfungsbehörde
 
-<sup>1</sup> Zur Abnahme des Anwaltsexamens bestellt die Aufsichtsbehörde eine Prüfungskommission, welche aus fünf Mitgliedern besteht, die für sechs Jahre gewählt sind. Zwei dieser Mitglieder bezeichnet die juristische Fakultät der Universität Basel aus ihrer Mitte; je ein Mitglied das Appellationsgericht als Gesamtbehörde und die Justizkommission aus ihrer Mitte oder aus den Präsidentinnen und Präsidenten, Statthalterinnen und Statthaltern oder ehemaligen Präsidentinnen und Präsidenten bzw. Statthalterinnen und Statthaltern oder Gerichtsschreiberinnen und Gerichtsschreibern der hiesigen Gerichte; das fünfte Mitglied wird durch die Advokatenkammer Basel bezeichnet, wobei dieses Mitglied im baselstädtischen Anwaltsregister eingetragen sein muss. Bei Verhinderung einzelner Mitglieder bezeichnet die Aufsichtsbehörde im Einzelfall die erforderlichen Ersatzmitglieder. \*
+<sup>1</sup> Zur Abnahme des Anwaltsexamens bestellt die Aufsichtsbehörde eine Prüfungskommission, die aus fünf Mitgliedern besteht, die für sechs Jahre gewählt sind. Zwei dieser Mitglieder bezeichnet die juristische Fakultät der Universität Basel aus ihrer Mitte; zwei Mitglieder das Appellationsgericht als Gesamtbehörde, davon mindestens ein Mitglied aus den Präsidentinnen und Präsidenten oder ehemaligen Präsidentinnen und Präsidenten bzw. ehemaligen Statthalterinnen und Statthaltern oder Gerichtsschreiberinnen und Gerichtsschreibern der hiesigen Gerichte; das fünfte Mitglied wird durch die Advokatenkammer Basel bezeichnet, wobei dieses Mitglied im baselstädtischen Anwaltsregister eingetragen sein muss. Die einzelne Mitgliedschaft in der Prüfungskommission kann von der Aufsichtsbehörde, mit Ausnahme des Präsidiums, auf zwei Personen aufgeteilt werden. Bei Verhinderung einzelner Mitglieder bezeichnet die Aufsichtsbehörde im Einzelfall die erforderlichen Ersatzmitglieder. \*
 
 <sup>2</sup> Die Prüfungskommission konstituiert sich selbst. Ihre Zusammensetzung ist zu publizieren.
 
@@ -140,13 +140,13 @@ ist das Auftreten als berufsmässige Vertretung vor den Gerichten des Kantons Ba
 
 <sup>1</sup> Die Honorierung der Anwältinnen und Anwälte richtet sich unter dem Vorbehalt der Einhaltung der Berufsregeln des Anwaltsgesetzes nach der Honorarvereinbarung zwischen der vertretenen und der vertretenden Person. Die Klientschaft ist im Rahmen der Honorarvereinbarung über eine allfällige Mehrforderung bei Zusprechung der Parteientschädigung zu informieren. Wird ein Honorar vereinbart, das den Rahmen der Honorarordnung übersteigt, ist anzugeben, um wie viel das Honorar maximal höher sein kann. Der Höchstbetrag kann auch in Prozenten des Maximalhonorars gemäss Honorarordnung festgelegt werden.
 
-<sup>2</sup> Die von den Justizbehörden festzusetzenden Entschädigungen für die Parteivertretung richten sich nach der Honorarordnung.
+<sup>2</sup> Die von den Justizbehörden festzusetzenden Entschädigungen für die Parteivertretung, die amtliche Verteidigung sowie die Rechtsvertretung im Rahmen der unentgeltlichen Rechtspflege richten sich nach der Honorarordnung. \*
 
 <sup>3</sup> Die Honorarordnung ist auch auf das Verhältnis zwischen der Klientschaft und der Anwältin oder dem Anwalt anwendbar, wenn nichts anderes schriftlich vereinbart ist.
 
 ###### § 16 Erlass
 
-<sup>1</sup> Das Appellationsgericht auf Antrag der Aufsichtsbehörde erlässt die Honorarordnung. Die Advokatenkammer Basel ist vorgängig anzuhören.
+<sup>1</sup> Der Gerichtsrat auf Antrag der Aufsichtsbehörde erlässt die Honorarordnung. Die Advokatenkammer Basel ist vorgängig anzuhören. \*
 
 <sup>2</sup> Die Honorare sollen nach der zur Erledigung des Streites erforderlichen Arbeit, nach Wichtigkeit und Schwierigkeit der Sache sowie der Bedeutung der Sache für den Auftraggeber bemessen werden. In Zivilprozessen ist der Streitwert zu berücksichtigen.
 
@@ -309,11 +309,13 @@ KB 18.05.2002
 | 06.06.2007 | 11.05.2008 | § 6 Abs. 1 | geändert | - |
 | 06.06.2007 | 11.05.2008 | § 8 Abs. 3 | geändert | - |
 | 06.06.2007 | 11.05.2008 | § 8 Abs. 4 | eingefügt | - |
-| 06.06.2007 | 11.05.2008 | § 9 Abs. 1 | geändert | - |
 | 06.06.2007 | 11.05.2008 | § 13 Abs. 1, lit. b) | geändert | - |
 | 06.06.2007 | 11.05.2008 | § 28 Abs. 1 | geändert | - |
 | 14.10.2009 | 29.11.2009 | § 9 Abs. 3 | geändert | - |
 | 14.10.2009 | 29.11.2009 | § 21 Abs. 3 | geändert | - |
+| 03.06.2015 | 01.07.2016 | § 9 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 15 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 16 Abs. 1 | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -323,9 +325,11 @@ KB 18.05.2002
 | § 6 Abs. 1 | 06.06.2007 | 11.05.2008 | geändert | - |
 | § 8 Abs. 3 | 06.06.2007 | 11.05.2008 | geändert | - |
 | § 8 Abs. 4 | 06.06.2007 | 11.05.2008 | eingefügt | - |
-| § 9 Abs. 1 | 06.06.2007 | 11.05.2008 | geändert | - |
+| § 9 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 9 Abs. 3 | 14.10.2009 | 29.11.2009 | geändert | - |
 | § 13 Abs. 1, lit. b) | 06.06.2007 | 11.05.2008 | geändert | - |
+| § 15 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 16 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 21 Abs. 3 | 14.10.2009 | 29.11.2009 | geändert | - |
 | § 28 Abs. 1 | 06.06.2007 | 11.05.2008 | geändert | - |
 
