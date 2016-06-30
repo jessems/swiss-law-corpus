@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.110"
 title: "Verordnung über die jagdliche Schiesspflicht"
 lang: "it"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/52658/it"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/52660/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9894"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.110
 
 Ordinanza sul tiro di caccia obbligatorio (OTCO)
-del 20 gennaio 2015 (stato 1 marzo 2015)
+del 20 gennaio 2015 (stato 1 luglio 2016)
 
 emanata dal Governo il 20 gennaio 2015
 visti l'art. 2 cpv. 2bis lett. a dell'ordinanza sulla caccia e la protezione dei mammiferi e
@@ -61,7 +61,7 @@ Conferma
 Il tiratore e il responsabile del poligono devono confermare l'adempimento
 dell'obbligo di tiro apponendo la loro firma e il timbro del poligono di tiro sul modulo dell'Ufficio.
 2
-L'attestato di tiro è valido fino al 31 agosto dell'anno successivo.
+L'attestato di tiro è valido fino al 30 aprile dell'anno successivo. *
 Art. 6
 Tasse
 1
@@ -71,8 +71,8 @@ Per l'esecuzione dell'obbligo di tiro e la consegna della rispettiva conferma, i
 Art. 7
 Periodo, arma da caccia
 1
-Il cacciatore deve adempire l'obbligo di tiro nel periodo compreso tra il 1° maggio
-e il 31 ottobre.
+Il cacciatore deve adempire l'obbligo di tiro nel periodo compreso tra il 1° aprile e
+il 31 ottobre. *
 2
 Per l'adempimento dell'obbligo di tiro va usata l'arma da caccia con un dispositivo
 di mira ammesso nel Cantone dei Grigioni.
@@ -126,37 +126,57 @@ In caso di dubbi, in merito al riconoscimento di attestati di tiro decide il cap
 Tabella modifiche - Secondo decisione
 Decisione
 20.01.2015
+03.05.2016
+03.05.2016
 
 4
 
 Entrata in vigore
 01.03.2015
+01.07.2016
+01.07.2016
 
 Elemento
 atto normativo
+Art. 5 cpv. 2
+Art. 7 cpv. 1
 
 Cambiamento
 prima versione
+modifica
+modifica
 
 Rimando AGS
 2015-009
+2016-006
+2016-006
 
 740.110
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 5 cpv. 2
+Art. 7 cpv. 1
 
 Decisione
 20.01.2015
+03.05.2016
+03.05.2016
 
 Entrata in vigore
 01.03.2015
+01.07.2016
+01.07.2016
 
 Cambiamento
 prima versione
+modifica
+modifica
 
 Rimando AGS
 2015-009
+2016-006
+2016-006
 
 5

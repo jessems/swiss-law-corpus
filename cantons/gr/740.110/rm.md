@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.110"
 title: "Verordnung über die jagdliche Schiesspflicht"
 lang: "rm"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/52658/rm"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/52660/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9894"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'obligaziun da tir per la chatscha
 (OOTCh)
-dals 20-01-2015 (versiun dals 01-03-2015)
+dals 20-01-2015 (versiun dals 01-07-2016)
 
 Sa basond sin l'art. 2 al. 2bis lit. a da l'ordinaziun davart la chatscha e la protecziun
 dals mamifers e dals utschels selvadis dals 29 da favrer 1988 1) e sin l'art. 13a al. 1 da
@@ -67,7 +67,7 @@ La tiradura u il tiradur sco er la persuna responsabla per il tir ston confermar
 lur suttascripziun e cun il bul dal stan da tir sin il formular da l'uffizi che l'obligaziun
 da tir è vegnida ademplida.
 2
-Il document da tir è valaivel fin ils 31 d'avust da l'onn suandant.
+Il document da tir è valaivel fin ils 30 d'avrigl da l'onn suandant. *
 Art. 6
 Taxas
 1
@@ -80,7 +80,7 @@ Art. 7
 Perioda, arma da chatscha
 1
 L'obligaziun da tir sto vegnir ademplida da la chatschadra u dal chatschader durant
-la perioda dal 1. da matg fin ils 31 d'october.
+la perioda dal 1. d'avrigl fin ils 31 d'october. *
 2
 Per ademplir l'obligaziun da tir sto vegnir duvrada l'arma da chatscha cun in indriz
 da mira ch'è admess en il chantun Grischun.
@@ -138,37 +138,57 @@ dals documents da tir.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 20-01-2015
+03-05-2016
+03-05-2016
 
 4
 
 Entrada en vigur
 01-03-2015
+01-07-2016
+01-07-2016
 
 Element
 relasch
+Art. 5 al. 2
+Art. 7 al. 1
 
 Modificaziun
 emprima versiun
+midada
+midada
 
 Publicaziun en la CUL
 2015-009
+2016-006
+2016-006
 
 740.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 5 al. 2
+Art. 7 al. 1
 
 Conclus
 20-01-2015
+03-05-2016
+03-05-2016
 
 Entrada en vigur
 01-03-2015
+01-07-2016
+01-07-2016
 
 Modificaziun
 emprima versiun
+midada
+midada
 
 Publicaziun en la CUL
 2015-009
+2016-006
+2016-006
 
 5

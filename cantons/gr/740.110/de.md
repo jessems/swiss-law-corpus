@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.110"
 title: "Verordnung über die jagdliche Schiesspflicht"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/52658/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/52660/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9894"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.110
 
 Verordnung über die jagdliche Schiesspflicht (VJSP)
-Vom 20. Januar 2015 (Stand 1. März 2015)
+Vom 20. Januar 2015 (Stand 1. Juli 2016)
 
 Gestützt auf Art. 2 Abs. 2bis lit. a der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 29. Februar 19881) und Art. 13a Abs. 1 des
 kantonalen Jagdgesetzes vom 4. Juni 19892)
@@ -60,22 +60,21 @@ Bestätigung
 Die Schützin oder der Schütze sowie die oder der Schiessstandverantwortliche haben die Erfüllung der Schiesspflicht mit ihrer Unterschrift und dem Stempel des
 Schiessstandes auf dem Formular des Amtes zu bestätigen.
 2
-Der Schiessnachweis ist bis zum 31. August des Folgejahres gültig.
+Der Schiessnachweis ist bis zum 30. April des Folgejahres gültig. *
 Art. 6
 Gebühren
 1
-Für die Durchführung der Schiesspflicht und die Abgabe der entsprechenden
-Bestätigung hat die Jägerin oder der Jäger der oder dem Schiessstandverantwortli chen eine Gebühr von 15 Franken zu entrichten.
+Für die Durchführung der Schiesspflicht und die Abgabe der entsprechenden Bestätigung hat die Jägerin oder der Jäger der oder dem Schiessstandverantwortlichen
+eine Gebühr von 15 Franken zu entrichten.
 
 2. Erfüllung der Schiesspflicht
 Art. 7
 Zeitraum, Jagdwaffe
 1
 Die Erfüllung der Schiesspflicht hat von der Jägerin oder dem Jäger in der Zeit
-vom 1. Mai bis 31. Oktober zu erfolgen.
+vom 1. April bis 31. Oktober zu erfolgen. *
 2
-Für die Erfüllung der Schiesspflicht ist die Jagdwaffe mit einer im Kanton
-Graubünden zugelassenen Zielvorrichtung zu verwenden.
+Für die Erfüllung der Schiesspflicht ist die Jagdwaffe mit einer im Kanton Graubünden zugelassenen Zielvorrichtung zu verwenden.
 3
 Hilfsmittel, insbesondere Schiessjacken, Polsterungen, Schlaufriemen, Schiessbrillen, Schiessmützen und Schiessbänder oder spezielle Schiesshandschuhe, sind nicht
 gestattet.
@@ -125,37 +124,57 @@ Anerkennung von Schiessausweisen.
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.01.2015
+03.05.2016
+03.05.2016
 
 4
 
 Inkrafttreten
 01.03.2015
+01.07.2016
+01.07.2016
 
 Element
 Erlass
+Art. 5 Abs. 2
+Art. 7 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 AGS Fundstelle
 2015-009
+2016-006
+2016-006
 
 740.110
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 5 Abs. 2
+Art. 7 Abs. 1
 
 Beschluss
 20.01.2015
+03.05.2016
+03.05.2016
 
 Inkrafttreten
 01.03.2015
+01.07.2016
+01.07.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 AGS Fundstelle
 2015-009
+2016-006
+2016-006
 
 5
