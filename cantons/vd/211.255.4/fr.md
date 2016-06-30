@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.255.4"
 title: "RÈGLEMENT sur le registre des mesures de protection"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9904d6cd-37c3-4c78-98fe-95c03774c3e1/html"
+version: "2016-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f1e4817d-b1da-44dc-b5f3-816c73704b7f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18821"
 format: "portal-html"
 ---
@@ -29,7 +29,7 @@ arrête
 
 ###### Art. 2[^1]
 
-<sup>1</sup> La Chambre des curatelles inscrit dans le registre, dès qu'elles sont passées en force, toutes les décisions prises par les autorités de protection en application des articles 287, 298, alinéas 2 et 3, 298a, alinéas 1 et 2, 306, alinéa 2, 307 à 312, 314a bis, 327a, 363, 376, alinéa 2, 381, 393 à 396, 398, 399, 403, 427, alinéa 2, 428, 429, alinéa 2, 437, alinéa 2, 445 et 449a CC.
+<sup>1</sup> La Chambre des curatelles inscrit dans le registre, dès qu'elles sont passées en force, toutes les décisions prises par les autorités de protection en application des articles 287, 298, alinéas 2 et 3, 298a, alinéas 1 et 2, 306, alinéa 2, 307 à 312, 314a bis, 327a, 363, 376, alinéa 2, 381, 393 à 396, 398, 399, 403, 427, alinéa 2, 428, 429, alinéa 2, 437, alinéa 2, 445, alinéa 1 et 449a CC .
 
 <sup>2</sup> Le médecin cantonal inscrit dans le registre toutes les décisions prises en application des articles 427, alinéa 1 et 429, alinéas 1 et 3 CC à l'échéance du délai d'appel ou après le contrôle judiciaire de l'article 439 CC, ainsi que celles prises en application de l'article 437, alinéa 2 CC.
 
@@ -38,7 +38,7 @@ arrête
 <sup>1</sup> Les inscriptions faites par le Tribunal cantonal indiquent :
 
 - 1. l'autorité de protection dont dépend la mesure ;
-- 2. le nom, le prénom, la filiation, le lieu d'origine, l'état civil, la date de naissance et le numéro AVS de la personne concernée ;
+- 2. le nom, le prénom, la filiation, le lieu d'origine, l'état civil, la date de naissance, le domicile et le numéro AVS de la personne concernée ;
 - 3. le nom, le prénom et le domicile du curateur, du tuteur, ou du mandataire pour cause d'inaptitude ;
 - 4. le type de mesure, les tâches du curateur, l'éventuelle limitation de l'exercice des droits civils de la personne concernée ou de la privation de la faculté d'accéder à certains éléments de son patrimoine ;
 - 5. pour les placements à des fins d'assistance, le nom de l'établissement médical dans lequel la personne concernée est placée ;
@@ -51,7 +51,7 @@ arrête
 <sup>1</sup> Les inscriptions faites par le médecin cantonal indiquent :
 
 - 1. le nom et le prénom du médecin qui a prononcé la mesure ainsi que le lieu de son activité professionnelle ;
-- 2. le nom, le prénom, la date de naissance et le numéro AVS de la personne concernée, ainsi que, si le médecin cantonal en a connaissance, sa filiation, son lieu d'origine et son état civil ;
+- 2. le nom, le prénom, la date de naissance, le domicile et le numéro AVS de la personne concernée, ainsi que, si le médecin cantonal en a connaissance, sa filiation, son lieu d'origine et son état civil ;
 - 3. le nom de l'établissement médical dans lequel la personne concernée est placée ;
 - 4. le type de mesure ;
 - 5. la date de la décision.
@@ -62,7 +62,7 @@ arrête
 
 <sup>2</sup> Les autorités de protection peuvent consulter l'ensemble des données que contient le registre.
 
-<sup>3</sup> Le médecin cantonal et ses adjoints peuvent consulter uniquement les données relatives aux personnes majeures.
+<sup>3</sup> …
 
 ###### Art. 6[^5]
 
@@ -78,7 +78,7 @@ arrête
 
 <sup>2</sup> L'accès aux données concernant les placements à des fins d'assistance prononcés par les médecins ou les autorités de protection est exclu.
 
-<sup>3</sup> L'accès aux données relatives aux enfants est exclu.
+<sup>3</sup> L'accès aux données concernant les mesures de protection des enfants est exclu.
 
 ###### Art. 8
 
