@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.115"
 title: "Verordnung über die direkte Erhebung von Bussen für Übertretungen des baselstädtischen Rechts"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/19815/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/187218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4577"
 format: "pdf"
 ---
@@ -13,103 +13,97 @@ Ordnungsbussenverordnung
 
 257.115
 
-Verordnung über die direkte Erhebung von Bussen für
-Übertretungen des baselstädtischen Rechts (Baselstädtische
-Ordnungsbussenverordnung)
-Vom 6. Dezember 2005 (Stand 1. Juli 2012)
+Verordnung über die direkte Erhebung von Bussen für Übertretungen des
+baselstädtischen Rechts
+(Baselstädtische Ordnungsbussenverordnung)
+Vom 6. Dezember 2005 (Stand 1. Juli 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 142 der Strafprozessordnung des Kantons Basel-Stadt
-vom 8. Januar 1997 1), nach Anhörung des Gerichts für Strafsachen,
+gestützt auf § 37 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG
+StPO) vom 13. Oktober 2010 1), nach Anhörung des Gerichts für Strafsachen, 2)
 beschliesst:
-
-§ 1.
+§ 1
 
 Grundsatz
 
-Die Kantonspolizei kann nach dieser Verordnung Übertretungen des
-baselstädtischen Rechts mittels Ordnungsbussen bis zu CHF 300 direkt verhängen und einkassieren, sofern der Sachverhalt klar ist und
-die fehlbare Person dieser Erledigung zustimmt.
+Die Kantonspolizei kann nach dieser Verordnung Übertretungen des baselstädtischen Rechts mittels
+Ordnungsbussen bis zu CHF 300 direkt verhängen und einkassieren, sofern der Sachverhalt klar ist
+und die fehlbare Person dieser Erledigung zustimmt.
 1bis
-Für die Verhängung und Einkassierung von Ordnungsbussen nach
-Ziffern 911, 920.1 bis 920.4 und 940.1 bis 940.4 des Anhangs zu dieser
-Verordnung ist zusätzlich auch das Amt für Umwelt und Energie zuständig. 2)
+Für die Verhängung und Einkassierung von Ordnungsbussen nach Ziffern 911, 920.1 bis 920.4 und
+940.1 bis 940.4 des Anhangs zu dieser Verordnung ist zusätzlich auch das Amt für Umwelt und Energie zuständig. 3)
 2
-Vorleben und persönliche Verhältnisse der fehlbaren Person werden
-nicht berücksichtigt.
+Vorleben und persönliche Verhältnisse der fehlbaren Person werden nicht berücksichtigt.
 1
 
-§ 2.
+§ 2
 
 Bussenliste
 
-Die Übertretungen des baselstädtischen Rechts, die mit Ordnungsbussen geahndet werden können, sind mit den entsprechenden Bussenbeträgen in einem Anhang zu dieser Verordnung aufgeführt.
+Die Übertretungen des baselstädtischen Rechts, die mit Ordnungsbussen geahndet werden können,
+sind mit den entsprechenden Bussenbeträgen in einem Anhang zu dieser Verordnung aufgeführt.
 1
 
-§ 3.
+§ 3
 1
 
 Ausnahmen
 
 Das Ordnungsbussenverfahren wird nicht angewendet auf:
 a)
-Widerhandlungen, durch die Personen verletzt oder gefährdet
-wurden oder durch die erheblicher Sachschaden verursacht
-wurde;
-b)
-Widerhandlungen, die nicht von einer oder einem Angehörigen des baselstädtischen Polizeikorps festgestellt wurden;
+Widerhandlungen, durch die Personen verletzt oder gefährdet wurden oder durch die erheblicher Sachschaden verursacht wurde;
+b) Widerhandlungen, die nicht von einer oder einem Angehörigen des baselstädtischen Polizeikorps festgestellt wurden;
 c)
 Personen, die zum Zeitpunkt der Widerhandlung das 15. Altersjahr nicht zurückgelegt haben;
-d)
-Personen, die neben einem im Anhang zu dieser Verordnung
-in der baselstädtischen Ordnungsbussenliste aufgeführten
-Übertretungstatbestand ein anderes Delikt begangen haben.
+d) Personen, die neben einem im Anhang zu dieser Verordnung in der baselstädtischen Ordnungsbussenliste aufgeführten Übertretungstatbestand ein anderes Delikt begangen haben.
 
-Diese O ist aufgehoben. Massgebend ist jetzt das EG StPO vom 13. 10. 2010
-und zwar § 37 (SG 257.100).
-2)
-§ 1 Abs. 1bis eingefügt durch RRB vom 31. 1. 2012 (wirksam seit 1. 7. 2012).
-1)
-
-1
-
-257.115
-§ 4.
-
-Strafprozess / Rechtshilfe / Opferhilfe
+§ 4
 
 Zusammentreffen mehrerer Übertretungen
 
 Erfüllt die fehlbare Person durch eine oder mehrere Widerhandlungen mehrere Ordnungsbussentatbestände, so werden die Bussen zusammengezählt, sofern nicht ein Tatbestand im andern enthalten ist.
 2
-Lehnt die fehlbare Person das Ordnungsbussenverfahren für eine
-von mehreren Übertretungen ab oder übersteigt die Summe mehrerer
-Bussenbeträge die Höchstgrenze nach § 1 Abs. 1, so werden alle Übertretungen im ordentlichen Verfahren beurteilt.
+Lehnt die fehlbare Person das Ordnungsbussenverfahren für eine von mehreren Übertretungen ab
+oder übersteigt die Summe mehrerer Bussenbeträge die Höchstgrenze nach § 1 Abs. 1, so werden alle
+Übertretungen im ordentlichen Verfahren beurteilt.
 1
 
-§ 5.
+§ 5
 
 Zuständigkeit zur direkten Bussenerhebung
 
 Ordnungsbussen werden direkt durch die ihre Dienstuniform tragenden Angehörigen des baselstädtischen Polizeikorps erhoben.
-2
-Ordnungsbussen nach § 1 Abs. 1 bis können zusätzlich direkt von Mitarbeitenden des Amts für Umwelt und Energie erhoben werden, die
-durch ihre Kleidung als solche gekennzeichnet sind. 3)
 1
 
-§ 6.
+1)
+2)
+3)
+
+SG 257.100
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+§ 1 Abs. 1bis eingefügt durch RRB vom 31. 1. 2012 (wirksam seit 1. 7. 2012).
+
+1
+
+Ordnungsbussenverordnung
+
+257.115
+
+Ordnungsbussen nach § 1 Abs. 1bis können zusätzlich direkt von Mitarbeitenden des Amts für Umwelt und Energie erhoben werden, die durch ihre Kleidung als solche gekennzeichnet sind. 4)
+2
+
+§ 6
 
 Bezahlung und Nichtbezahlung
 
 Die fehlbare Person kann die Busse sofort oder innert 30 Tagen bezahlen.
-2
 Bezahlt sie sofort, so wird ihr eine Quittung ausgestellt, die ihren Namen nicht nennt.
 3
-Bezahlt die fehlbare Person die Busse nicht sofort, so erhält sie ein
-Bedenkfristformular, von dem eine Kopie bei der Kantonspolizei
-bleibt. Bezahlt sie innert Frist, so wird die Kopie des Bedenkfristfor mulars vernichtet. Andernfalls leitet die Kantonspolizei das ordentliche Verzeigungsverfahren ein.
+Bezahlt die fehlbare Person die Busse nicht sofort, so erhält sie ein Bedenkfristformular, von dem
+eine Kopie bei der Kantonspolizei bleibt. Bezahlt sie innert Frist, so wird die Kopie des Bedenkfrist formulars vernichtet. Andernfalls leitet die Kantonspolizei das ordentliche Strafverfahren ein. 5)
 1
+2
 
-§ 7.
+§ 7
 1
 
 Kostenlosigkeit
@@ -118,11 +112,13 @@ Im Ordnungsbussenverfahren werden keine Kosten erhoben.
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2006 wirksam.
 
-3)
-
-2
+4)
+5)
 
 § 5 Abs. 2 beigefügt durch RRB vom 31. 1. 2012 (wirksam seit 1. 7. 2012).
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+
+2
 
 Ordnungsbussenverordnung
 
