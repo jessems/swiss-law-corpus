@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Ordinanza del 29 novembre 2013 relativa alla legge federale sulla promozione della ricerca e dell'innovazione (Ordinanza sulla promozione della ricerca e dell'innovazione, O-LPRI)"
 short: "O-LPRI"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20150101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 relativa alla legge federale sulla promozione della ricerca
 e dell’innovazione
 (Ordinanza sulla promozione della ricerca e dell’innovazione, O-LPRI)
-del 29 novembre 2013 (Stato 1° gennaio 2015)
+del 29 novembre 2013 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 4 secondo periodo, 15 capoverso 6, 16 capoverso 6
@@ -53,7 +53,13 @@ le misure straordinarie, che devono essere adottate nell’ambito di competenza 
 4 Se necessario saranno stabilite le misure da applicare ai singoli casi per la valuta-
 
 zione dei programmi, in particolare per la verifica dell’efficacia.
+Art. 2
 
+Procedura
+
+1 Il mandato per la realizzazione di un programma di promozione tematico è affidato
+
+sulla base del relativo decreto di finanziamento dell’Assemblea federale adottato
 RU 2013 4593
 1
 RS 420.1
@@ -61,15 +67,9 @@ RS 420.1
 1
 
 420.11
-Art. 2
 
 Promozione della ricerca e dell’innovazione
 
-Procedura
-
-1 Il mandato per la realizzazione di un programma di promozione tematico è affidato
-
-sulla base del relativo decreto di finanziamento dell’Assemblea federale adottato
 nell’ambito dei messaggi periodici sul promovimento dell’educazione, della ricerca
 e dell’innovazione (ERI) secondo l’articolo 35 capoverso 1 lettera a LPRI.
 2 In casi urgenti il decreto di finanziamento per un mandato può essere richiesto
@@ -131,6 +131,7 @@ settore pubblico e predispone su questa base un elenco delle priorità.
 
 cano le relative questioni e indicano il mandato di ricerca determinante e ulteriori
 disposizioni sul programma.
+
 2
 
 O sulla promozione della ricerca e dell’innovazione
@@ -147,7 +148,7 @@ relativa al bando di concorso
 di concretizzarle.
 2 Per le proposte considerate realizzabili il FNS predispone la documentazione per il
 
-bando di concorso, contenente i seguenti elementi principali dell'eventuale programma:
+bando di concorso, contenente i seguenti elementi principali dell’eventuale programma:
 a.
 
 gli obiettivi e le priorità del programma;
@@ -167,8 +168,8 @@ orientate agli obiettivi del programma.
 
 3 Per i temi di ricerca vicini all’economia il FNS garantisce la partecipazione della
 
-CTI all'allestimento della documentazione del bando di concorso.
-4 In casi specifici, segnatamente di fronte a temi d'attualità rilevanti per la società e
+CTI all’allestimento della documentazione del bando di concorso.
+4 In casi specifici, segnatamente di fronte a temi d’attualità rilevanti per la società e
 
 d’importanza nazionale, su mandato del Consiglio federale o del Dipartimento
 federale dell’economia, della formazione e della ricerca (DEFR) e in deroga alla
@@ -390,7 +391,7 @@ Contratto PRN
 periodo di finanziamento un contratto PRN.
 2 Prima di sottoscrivere il contratto PRN, il FNS lo sottopone per approvazione alla
 
-SEFRI. Quest'ultima verifica le disposizioni previste concernenti il rispetto del
+SEFRI. Quest’ultima verifica le disposizioni previste concernenti il rispetto del
 quadro finanziario stabilito, gli oneri e i relativi diritti e doveri dei partecipanti.
 Art. 16
 
@@ -439,7 +440,7 @@ Interruzione di PRN
 rompere il PRN in questione.
 2 Il DEFR decide, prima della scadenza di un periodo di finanziamento, se il PRN
 
-proseguirà alla scadenza di tale periodo. La procedura di decisione è retta per analogia dalle disposizioni dell’articolo 13 capoversi 2-7.
+proseguirà alla scadenza di tale periodo. La procedura di decisione è retta per analogia dalle disposizioni dell’articolo 13 capoversi 2–7.
 3 Se le circostanze lo esigono, su proposta del FNS il DEFR può anche decidere di
 
 interrompere un PRN nel corso di un periodo di finanziamento.
@@ -543,7 +544,8 @@ a.
 
 il centro di competenza per la tecnologia fonda start-up proprie o partecipa
 alla creazione di start-up solo se la tecnologia impiegata (prodotti o processi)
-è stata sviluppata o migliorata nell’ambito di uno dei suoi programmi di ricerca;
+è stata sviluppata o migliorata nell’ambito di uno dei suoi programmi di
+ricerca;
 
 O sulla promozione della ricerca e dell’innovazione
 
@@ -610,6 +612,7 @@ ogni quattro anni nell’ambito del messaggio ERI.
 
 e garantisce un coinvolgimento adeguato del settore economico e degli organi delle
 scuole universitarie.
+
 9
 
 420.11
@@ -620,9 +623,9 @@ Promozione della ricerca e dell’innovazione
 Valutazione della promozione dell’innovazione
 (art. 18 cpv. 4 LPRI)
 
-1 La SEFRI garantisce la valutazione dell’efficacia e dell’efficienza della promozio-
+1 La SEFRI garantisce la valutazione dell’efficacia e dell’efficienza della promo-
 
-ne dell’innovazione.
+zione dell’innovazione.
 2 Essa presenta ogni quattro anni, nell’ambito del messaggio ERI, un rapporto al
 
 Consiglio federale contenente i risultati di tale valutazione.
@@ -632,7 +635,7 @@ Monitoraggio, controllo e valutazione da parte della CTI
 (art. 24 cpv. 7 LPRI)
 
 1 La CTI monitora e controlla le misure da essa sostenute.
-2 Il rapporto d’attività annuale all'attenzione del Consiglio federale include in parti-
+2 Il rapporto d’attività annuale all’attenzione del Consiglio federale include in parti-
 
 colare:
 a.
@@ -672,7 +675,9 @@ Art. 30
 Partecipazione dei partner attuatori
 (art. 19 cpv. 2 lett. d LPRI)
 
-La CTI può fissare in via eccezionale una quota di partecipazione del partner attuatore ai costi complessivi del progetto inferiore al 50 per cento se:
+1 La CTI può fissare in via eccezionale una quota di partecipazione del partner
+
+attuatore ai costi complessivi del progetto inferiore al 50 per cento se:
 
 10
 
@@ -693,9 +698,16 @@ metà dei costi.
 
 O sulla promozione della ricerca e dell’innovazione
 
-Art. 31
-
 420.11
+
+2 Può fissare una quota di partecipazione inferiore al 50 per cento per promuovere
+
+progetti innovativi con partner attuatori che, in qualità di piccole e medie imprese
+(PMI), sono prevalentemente orientati all’esportazione oppure prevalentemente
+fornitori di imprese orientate all’esportazione; la quota di partecipazione non può
+essere inferiore al 30 per cento. Per fissare tale quota la CTI prende in considerazione lo svantaggio competitivo che il partner attuatore subisce a causa del franco
+forte.2
+Art. 31
 
 Regolamento sui sussidi della CTI
 (art. 23 cpv. 1 lett. b LPRI)
@@ -757,6 +769,16 @@ per l’intero progetto.
 4 Per il resto, per i progetti d’innovazione transfrontalieri valgono le stesse direttive
 
 che disciplinano i progetti senza partner di ricerca esteri.
+2
+
+Introdotto dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 fino al 31 dic. 2016
+(RU 2016 1843).
+
+11
+
+420.11
+
+Promozione della ricerca e dell’innovazione
 
 Capitolo 4: Sussidi per la compensazione di overhead
 Sezione 1: Disposizioni generali
@@ -767,12 +789,6 @@ Scopo dei sussidi overhead
 I sussidi per i costi indiretti di ricerca (overhead) sono destinati a compensare in
 parte i costi delle istituzioni derivanti dai progetti di ricerca sostenuti da FNS, CTI e
 Amministrazione federale nell’ambito della promozione della ricerca e dell’innovazione.
-11
-
-420.11
-
-Promozione della ricerca e dell’innovazione
-
 Art. 34
 
 Rapporto e controllo
@@ -805,7 +821,8 @@ dei crediti stanziati; e
 
 b.
 
-dell’aliquota massima di sussidio stabilita dal Parlamento nel decreto di finanziamento corrispondente.
+dell’aliquota massima di sussidio stabilita dal Parlamento nel decreto di
+finanziamento corrispondente.
 
 2 Stanzia i sussidi mediante decisione.
 3 I sussidi sono versati in due rate di pari importo alla fine del primo e del terzo
@@ -828,20 +845,16 @@ progetto.
 
 2 Il regolamento deve essere approvato dal Consiglio federale.
 
-Sezione 3: Sussidi overhead della CTI
-(art. 24 cpv. 3 secondo periodo LPRI)
-
-Art. 37 e 382
-
-2
-
 12
-
-Non ancora in vigore. Vedi l’art. 64 cpv. 3 qui appresso.
 
 O sulla promozione della ricerca e dell’innovazione
 
 420.11
+
+Sezione 3: Sussidi overhead della CTI
+(art. 24 cpv. 3 secondo periodo LPRI)
+
+Art. 37 e 383
 
 Sezione 4: Sussidi overhead nella ricerca del settore pubblico
 (art. 16 cpv. 6 secondo periodo LPRI)
@@ -874,6 +887,7 @@ della ricerca ai sensi dell’articolo 27 capoversi 1 e 2 LPRI.
 2 In caso di decisione conforme al capoverso 1, valgono le seguenti condizioni:
 
 3
+4
 
 a.
 
@@ -889,17 +903,11 @@ ricerca attraverso pubblicazioni anticipate o in altro modo;
 c.
 
 se il centro di ricerca universitario sfrutta i diritti di proprietà intellettuale sui
-risultati della ricerca, versa ai ricercatori un’equa indennità secondo i principi dell’articolo 332 capoverso 4 del Codice delle obbligazioni3. Sono fatte
+risultati della ricerca, versa ai ricercatori un’equa indennità secondo i principi dell’articolo 332 capoverso 4 del Codice delle obbligazioni4. Sono fatte
 salve le disposizioni speciali;
 
-d.
-
-se il centro di ricerca universitario non adotta misure per promuovere la valorizzazione dei diritti di proprietà intellettuale sui risultati della ricerca entro un periodo di tempo da concordare dopo l’annuncio da parte dei ricercatori, questi ultimi possono chiedere il ritrasferimento di tali diritti;
-
-e.
-
-se nell'esercizio di un’attività finanziata dalla Confederazione e da terzi
-presso un centro di ricerca universitario si ottengono risultati rilevanti in materia di diritti di proprietà intellettuale, il centro di ricerca universitario parRS 220
+Non ancora in vigore. Vedi l’art. 64 cpv. 3 qui appresso.
+RS 220
 
 13
 
@@ -907,8 +915,21 @@ presso un centro di ricerca universitario si ottengono risultati rilevanti in ma
 
 Promozione della ricerca e dell’innovazione
 
-tecipa alle entrate derivanti dalla valorizzazione dei diritti di proprietà intellettuale almeno in misura proporzionale alla partecipazione della Confederazione ai costi complessivi del progetto di ricerca in questione. È fatto salvo
-l’articolo 41.
+d.
+
+se il centro di ricerca universitario non adotta misure per promuovere la
+valorizzazione dei diritti di proprietà intellettuale sui risultati della ricerca
+entro un periodo di tempo da concordare dopo l’annuncio da parte dei ricercatori, questi ultimi possono chiedere il ritrasferimento di tali diritti;
+
+e.
+
+se nell’esercizio di un’attività finanziata dalla Confederazione e da terzi
+presso un centro di ricerca universitario si ottengono risultati rilevanti in
+materia di diritti di proprietà intellettuale, il centro di ricerca universitario
+partecipa alle entrate derivanti dalla valorizzazione dei diritti di proprietà
+intellettuale almeno in misura proporzionale alla partecipazione della Confederazione ai costi complessivi del progetto di ricerca in questione. È fatto
+salvo l’articolo 41.
+
 3 Se il centro di ricerca universitario o il centro di ricerca extrauniversitario a scopo
 
 non lucrativo per il quale i ricercatori lavorano non adempie agli obblighi di valorizzazione dei risultati della ricerca cui è subordinata la concessione di aiuti federali,
@@ -962,6 +983,10 @@ considerare:
 
 14
 
+O sulla promozione della ricerca e dell’innovazione
+
+420.11
+
 a.
 
 la quota di partecipazione del partner attuatore al finanziamento del progetto
@@ -973,9 +998,38 @@ che l’obbligo d’indennità non deve compromettere la corretta valorizzazione
 dei risultati del progetto. I partner attuatori devono segnalare un eventuale
 rischio in tal senso.
 
-O sulla promozione della ricerca e dell’innovazione
+Capitolo 5a:5
+Comunicazione dei dati da parte delle istituzioni di promozione
+della ricerca
+(art. 9 LPRI)
 
-420.11
+Art. 41a
+1 A scopo di controllo ed esecuzione, le istituzioni di promozione della ricerca
+
+possono, mediante procedura di richiamo, rendere accessibili alle istituzioni che
+impiegano ricercatori dati provenienti dalle domande di sussidio e dalle decisioni di
+promozione.
+2 L’istituzione che impiega i ricercatori ha accesso esclusivamente ai dati riguardanti
+
+i progetti di ricerca che i ricercatori realizzano o intendono realizzare presso di essa.
+Utilizza i dati per:
+a.
+
+i pareri e le conferme di cui le istituzioni di promozione della ricerca hanno
+bisogno per il trattamento delle domande e il versamento dei sussidi;
+
+b.
+
+la gestione dei sussidi;
+
+c.
+
+la valutazione dell’impiego di mezzi terzi.
+
+3 La procedura di richiamo non rende accessibili dati personali degni di particolare
+
+protezione o profili della personalità ai sensi dell’articolo 3 lettere c e d della legge
+federale del 19 giugno 19926 sulla protezione dei dati.
 
 Capitolo 6: Cooperazione internazionale
 Sezione 1: Trattati e dichiarazioni d’intenti, partecipazione della
@@ -988,7 +1042,23 @@ Trattati e dichiarazioni d’intenti
 
 1 Il DEFR è autorizzato, nell’ambito della cooperazione internazionale nel settore
 
-della ricerca e dell’innovazione, a concludere trattati internazionali di portata limitata ai sensi dell’articolo 7a capoverso 2 della legge del 21 marzo 19974 sull’organizzazione del Governo e dell’Amministrazione. Sono fatte salve le disposizioni di
+della ricerca e dell’innovazione, a concludere trattati internazionali di portata limitata ai sensi dell’articolo 7a capoverso 2 della legge del 21 marzo 19977 sull’orga-
+
+5
+6
+7
+
+Introdotto dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1843).
+RS 235.1
+RS 172.010
+
+15
+
+420.11
+
+Promozione della ricerca e dell’innovazione
+
+nizzazione del Governo e dell’Amministrazione. Sono fatte salve le disposizioni di
 diritto speciale.
 2 Il DEFR, nell’ambito delle sue competenze di cui al capoverso 1, è autorizzato a
 
@@ -1014,20 +1084,10 @@ Rappresentanza nel Comitato della COST
 
 La SEFRI rappresenta la Svizzera nel Comitato di alti funzionari della COST.
 
-4
-
-RS 172.010
-
-15
-
-420.11
-
-Promozione della ricerca e dell’innovazione
-
 Sezione 2:
 Sussidi per la promozione della collaborazione svizzera a progetti di
 organizzazioni e programmi internazionali; informazione e consulenza
-(art. 29 cpv. 1 lett. a, b, d5, e6 LPRI)
+(art. 29 cpv. 1 lett. a, b, f, g LPRI)
 
 Art. 45
 
@@ -1054,7 +1114,14 @@ utilizzare le infrastrutture di organizzazioni scientifiche internazionali.
 
 colare quelle relative alla partecipazione ai programmi quadro di ricerca dell’Unione
 europea.
+
+16
+
+O sulla promozione della ricerca e dell’innovazione
+
 Art. 46
+
+420.11
 
 Condizioni e calcolo dei sussidi
 
@@ -1082,12 +1149,6 @@ Art. 47
 Proposta
 
 Le domande di sussidio devono essere presentate alla SEFRI e includere:
-
-5
-6
-
-16
-
 a.
 
 il nome del richiedente;
@@ -1098,14 +1159,8 @@ l’istituzione o l’organizzazione alla quale dovrebbe essere concesso un suss
 
 c.
 
-una descrizione del progetto (programma o progetto), incluso il quadro finanziario;
-
-Lett. f dopo l’entrata in vigore della mod. della LPRI del 27 set. 2013, FF 2013 6341
-Lett. g dopo l’entrata in vigore della mod. della LPRI del 27 set. 2013, FF 2013 6341
-
-O sulla promozione della ricerca e dell’innovazione
-
-420.11
+una descrizione del progetto (programma o progetto), incluso il quadro
+finanziario;
 
 d.
 
@@ -1139,7 +1194,12 @@ del Dipartimento federale delle finanze. In tal caso, qualora non si giunga a un
 accordo, la decisione spetta al Consiglio federale su richiesta del DEFR.
 4 I sussidi possono essere concessi tramite decisioni o nell’ambito di contratti.
 
+17
+
+420.11
 Art. 50
+
+Promozione della ricerca e dell’innovazione
 
 Informazione e consulenza
 
@@ -1166,13 +1226,6 @@ internazionale della Svizzera nel settore della ricerca e dell’innovazione.
 te programmi di ricerca comuni, l’utilizzazione comune di laboratori, il conferimento di titoli universitari comuni, il finanziamento di borse per lo scambio di studenti e
 ricercatori, nonché mediante progetti specifici e attività pilota.
 3 I programmi e i progetti sono sostenuti se i Paesi partner garantiscono la reciprocità.
-
-17
-
-420.11
-
-Promozione della ricerca e dell’innovazione
-
 4 Qualora l’interesse per la politica scientifica nazionale e l’eccellenza scientifica di
 un progetto lo giustifichino, è possibile prescindere dal principio di reciprocità a
 condizione che i promotori dei progetti o le istituzioni di promozione della ricerca
@@ -1190,11 +1243,21 @@ capoverso 2, l’orientamento del programma di cooperazione dal punto di vista
 nazionale.
 2 La SEFRI può designare quale leading house per i singoli Paesi o regioni prioritari
 
-un centro di ricerca universitario svizzero incaricato del coordinamento e dell’attuazione del programma di cooperazione. A tal fine, consulta preventivamente la Conferenza dei rettori delle università svizzere.7 Se per un Paese prioritario o una regione prioritaria non è stata designata una leading house, la SEFRI adotta le misure e le
+un centro di ricerca universitario svizzero incaricato del coordinamento e dell’attuazione del programma di cooperazione. A tal fine, consulta preventivamente la Conferenza dei rettori delle università svizzere.8 Se per un Paese prioritario o una regione prioritaria non è stata designata una leading house, la SEFRI adotta le misure e le
 decisioni del caso.
 3 Il FNS è responsabile su incarico della SEFRI della messa a concorso dei progetti
 
-di ricerca comuni nell’ambito della cooperazione scientifica bilaterale e della valutazione dei progetti e decide quali progetti ammettere alla selezione finale secondo i
+di ricerca comuni nell’ambito della cooperazione scientifica bilaterale e della valuta8
+
+18
+
+In vigore dal 1° gen. 2015
+
+O sulla promozione della ricerca e dell’innovazione
+
+420.11
+
+zione dei progetti e decide quali progetti ammettere alla selezione finale secondo i
 criteri del proprio regolamento sui sussidi.
 4 Le convenzioni bilaterali con il Paese partner disciplinano la formazione dei gruppi
 
@@ -1219,16 +1282,6 @@ una competenza decisionale sulla scelta di singoli progetti e attività pilota.
 3 I dettagli dei compiti del FNS e i relativi sussidi sono stabiliti nella convenzione
 
 sulle prestazioni con il FNS.
-
-7
-
-18
-
-In vigore dal 1° gen. 2015
-
-O sulla promozione della ricerca e dell’innovazione
-
-420.11
 
 Capitolo 7: Coordinamento, pianificazione e sviluppo sostenibile
 Sezione 1: Coordinamento da parte del Consiglio federale
@@ -1262,6 +1315,13 @@ la CTI, segnatamente riguardo ai compiti loro delegati secondo gli articoli 24 c
 3 Il Consiglio federale prende atto del rapporto di cui al capoverso 1 e decide in
 
 merito ai provvedimenti di coordinamento necessari.
+
+19
+
+420.11
+
+Promozione della ricerca e dell’innovazione
+
 Art. 55
 
 Infrastrutture di ricerca
@@ -1295,20 +1355,10 @@ all’occorrenza, il CSSI e garantisce le necessarie perizie scientifiche.
 
 3 Garantisce inoltre che in presenza di le gami diretti con i settori particolarmente
 
-onerosi secondo la legge federale del 30 settembre 20118 sulla promozione e sul
-8
-
-RS 414.20
-
-19
-
-420.11
-
-Promozione della ricerca e dell’innovazione
-
+onerosi secondo la legge federale del 30 settembre 20119 sulla promozione e sul
 coordinamento del settore universitario svizzero (LPSU) vi sia un’armonizzazione
 materiale fra la pianificazione della politica in materia di ricerca e innovazione
-secondo la LPRI e il coordinamento della politica universitaria secondo la LPSU.9
+secondo la LPRI e il coordinamento della politica universitaria secondo la LPSU.10
 4 Il Consiglio federale prende atto del rapporto e decide i provvedimenti di coordi-
 
 namento necessari.
@@ -1331,6 +1381,12 @@ del settore pubblico
 1 Il Comitato interdipartimentale di coordinamento della ricerca del settore pubblico
 
 è composto da rappresentanti:
+
+9
+10
+
+20
+
 a.
 
 dei singoli servizi federali che svolgono compiti nell’ambito della ricerca del
@@ -1339,6 +1395,13 @@ settore pubblico;
 b.
 
 dell’Amministrazione federale delle finanze.
+
+RS 414.20
+In vigore dal 1° gen. 2015
+
+O sulla promozione della ricerca e dell’innovazione
+
+420.11
 
 2 I membri di cui al capoverso 1 rappresentano le direzioni o le unità amministrative
 
@@ -1351,7 +1414,7 @@ della CTI e del Consiglio dei PF.
 tante.
 
 Sezione 2: Pianificazione
-(art. 43-48 LPRI)
+(art. 43–48 LPRI)
 
 Art. 58
 
@@ -1363,16 +1426,7 @@ Programmi pluriennali
 previste per il successivo periodo ERI, in particolare su:
 a.
 
-9
-
-20
-
 quali priorità intendono fissare e in che misura coincidono con l’orientamento strategico della politica di promozione della ricerca e dell’innovazione della Confederazione;
-In vigore dal 1° gen. 2015
-
-O sulla promozione della ricerca e dell’innovazione
-
-420.11
 
 b.
 
@@ -1408,6 +1462,12 @@ nell’anno successivo. Gli importi sono espressi in franchi e in percentuale su
 complessivo; a titolo di paragone, sono menzionate le cifre corrispondenti dei due
 anni precedenti. La promozione prevista deve essere motivata.
 
+21
+
+420.11
+
+Promozione della ricerca e dell’innovazione
+
 Sezione 3: Sviluppo sostenibile
 (art. 6 cpv. 3 lett. a LPRI)
 
@@ -1423,20 +1483,13 @@ Confederazione per uno sviluppo sostenibile della società, dell’economia e
 dell’ambiente nell’ambito della loro attività di promozione.
 
 Capitolo 8: Consiglio svizzero della scienza e dell’innovazione
-(art. 54-55 LPRI)
+(art. 54–55 LPRI)
 
 Art. 61
 1 Il Consiglio svizzero della scienza e dell’innovazione (CSSI) è una commissione
 
 consultiva permanente secondo l’articolo 8a capoverso 2 dell’ordinanza del
-
-21
-
-420.11
-
-Promozione della ricerca e dell’innovazione
-
-25 novembre 199810 sull’organizzazione del Governo e dell’Amministrazione. È
+25 novembre 199811 sull’organizzazione del Governo e dell’Amministrazione. È
 aggregato amministrativamente al DEFR.
 2 Dispone di una segreteria propria.
 3 I fondi per l’esercizio del CSSI sono inseriti nel preventivo della SEFRI.
@@ -1446,27 +1499,44 @@ Art. 62
 
 Abrogazione e modifica di altri atti normativi
 
-1 L’ordinanza del 10 giugno 198511 sulla promozione della ricerca e dell’innovazio-
+1 L’ordinanza del 10 giugno 198512 sulla promozione della ricerca e dell’innova-
 
-ne è abrogata.
+zione è abrogata.
 2 Le seguenti ordinanze sono modificate come segue:
 
-…12
+…13
 Art. 63
 
 Disposizioni transitorie
 
 1 Fino all’entrata in vigore delle disposizioni sul finanziamento e i sussidi federali
 
-secondo i capitoli 7 e 8 della LPSU13 e al massimo fino al 31 dicembre 2016, per la
+secondo i capitoli 7 e 8 della LPSU14 e al massimo fino al 31 dicembre 2016, per la
 concessione dei sussidi overhead della CTI e per i dettagli relativi al calcolo dei
+11
+12
+13
+14
+
+22
+
+RS 172.010.1
+[RU 1985 775, 1996 1807, 2000 187 art. 21 n. 3 1861, 2004 4263 4871, 2008 683 4617
+5747 all. n. 8, 2010 5461, 2012 3631 n. I 8, 2013 2641]
+Le mod. possono essere consultate alla RU 2013 4593.
+RS 414.20
+
+O sulla promozione della ricerca e dell’innovazione
+
+420.11
+
 sussidi valgono l’articolo 10s capoversi 6 e 7 con allegato dell’ordinanza del
-10 giungo 198514 sulla promozione della ricerca e dell’innovazione e la relativa
+10 giungo 198515 sulla promozione della ricerca e dell’innovazione e la relativa
 disposizione transitoria del 24 novembre 2010.
 2 Fino all’entrata in vigore dei capitoli 1–5 della LPSU il tenore dell’articolo 52
 
 capoverso 2 secondo periodo è il seguente:
-…15
+…16
 Art. 64
 
 Entrata in vigore
@@ -1476,27 +1546,28 @@ Entrata in vigore
 2014.
 2 L’articolo 55 capoverso 3 entra in vigore contemporaneamente ai capitoli 1–5
 
-LPSU16.
+LPSU17.
 3 Gli articoli 37 e 38 entrano in vigore contemporaneamente alle disposizioni sul
 
-finanziamento e i sussidi federali secondo i capitoli 7 e 8 LPSU, ma non oltre il
+finanziamento e i sussidi federali secondo i capitoli 718 e 819 LPSU, ma non oltre il
 1° gennaio 2017.
 
-10
-11
-12
-13
-14
 15
 16
+17
+18
+19
 
-22
-
-RS 172.010.1
-[RU 1985 775, 1996 1807, 2000 187 art. 21 n. 3 1861, 2004 4263 4871, 2008 683 4617
-5747 all. n. 8, 2010 5461, 2012 3631 n. I 8, 2013 2641]
-Le mod. possono essere consultate alla RU 2013 4593.
-RS 414.20
 RU 2010 5461
 Testo inserito nel disp. menzionata al 31 dic. 2014
 RS 414.20; in vigore dal 1° gen. 2015
+In vigore il 1° gen. 2017
+Art. 45 e 46 in vigore dal 1° gen. 2015, art. 47 - 61 non ancora in vigore.
+
+23
+
+420.11
+
+24
+
+Promozione della ricerca e dell’innovazione
