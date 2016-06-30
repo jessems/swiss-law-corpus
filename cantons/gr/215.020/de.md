@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.020"
 title: "Kantonale Adoptionsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/52457/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/52459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9869"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 215.020
 
 Kantonale Adoptionsverordnung (KAdoV)
-Vom 11. Dezember 2012 (Stand 1. Januar 2013)
+Vom 11. Dezember 2012 (Stand 1. Juli 2016)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 11. Dezember 2012
@@ -39,12 +39,9 @@ Verfahrenskosten
 1
 Die Entscheidgebühr für Adoptionsverfahren beträgt 500 bis 30 000 Franken.
 2
-Im Übrigen finden die Bestimmungen der Zivilprozessordnung und des Einführungsgesetzes zur Zivilprozessordnung Anwendung.
-Art. 5
-Aufbewahrungsfrist
-1
-Die wesentlichen Akten aus Adoptionsverfahren sind während mindestens 100
-Jahren aufzubewahren.
+Die Kosten des Entscheids über die Adoption sind von den Gesuchstellenden zu
+tragen. Im Übrigen finden die Bestimmungen der Zivilprozessordnung und des Einführungsgesetzes zur Zivilprozessordnung Anwendung. *
+
 1)
 
 BR 110.100
@@ -54,6 +51,11 @@ BR 110.100
 1
 
 215.020
+Art. 5
+Aufbewahrungsfrist
+1
+Die wesentlichen Akten aus Adoptionsverfahren sind während mindestens 100
+Jahren aufzubewahren.
 Art. 6
 Kenntnis der Abstammung
 1
@@ -74,18 +76,22 @@ Diese Verordnung tritt auf den 1. Januar 2013 in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.12.2012
+21.06.2016
 
 Inkrafttreten
 01.01.2013
+01.07.2016
 
 Element
 Erlass
+Art. 4 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2016-015
 
 3
 
@@ -94,17 +100,21 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 4 Abs. 2
 
 4
 
 Beschluss
 11.12.2012
+21.06.2016
 
 Inkrafttreten
 01.01.2013
+01.07.2016
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2016-015

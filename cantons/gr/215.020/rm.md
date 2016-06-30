@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.020"
 title: "Kantonale Adoptionsverordnung"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/52457/rm"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/52459/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9869"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 215.020
 
 Ordinaziun chantunala davart l'adopziun (OCAdo)
-dals 11-12-2012 (versiun dals 01-01-2013)
+dals 11-12-2012 (versiun dals 01-07-2016)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 11 da december 2012
@@ -41,13 +41,10 @@ Custs da procedura
 1
 La taxa da decisiun per proceduras d'adopziun importa 500 fin 30 000 francs.
 2
-Dal rest vegnan applitgadas las disposiziuns dal cudesch da procedura civila
-svizzer e da la lescha introductiva tar il cudesch da procedura civila svizzer.
-Art. 5
-Conservaziun
-1
-Las actas principalas da proceduras d'adopziun ston vegnir archivadas durant
-almain 100 onns.
+Ils custs da la decisiun davart l'adopziun ston vegnir surpigliads da las petentas e
+dals petents. Dal rest vegnan applitgadas las disposiziuns dal cudesch da procedura
+civila svizzer e da la lescha introductiva tar il cudesch da procedura civila svizzer. *
+
 1)
 
 DG 110.100
@@ -57,6 +54,11 @@ DG 110.100
 1
 
 215.020
+Art. 5
+Conservaziun
+1
+Las actas principalas da proceduras d'adopziun ston vegnir archivadas durant
+almain 100 onns.
 Art. 6
 Enconuschientscha da la derivanza
 1
@@ -79,18 +81,22 @@ Questa ordinaziun entra en vigur il 1. da schaner 2013.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 11-12-2012
+21-06-2016
 
 Entrada en vigur
 01-01-2013
+01-07-2016
 
 Element
 relasch
+Art. 4 al. 2
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2016-015
 
 3
 
@@ -99,17 +105,21 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 4 al. 2
 
 4
 
 Conclus
 11-12-2012
+21-06-2016
 
 Entrada en vigur
 01-01-2013
+01-07-2016
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2016-015
