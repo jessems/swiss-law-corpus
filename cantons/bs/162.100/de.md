@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/15265/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/15267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Personalgesetz
 
 Personalgesetz
-Vom 17. November 1999 (Stand 1. Januar 2016)
+Vom 17. November 1999 (Stand 1. Juli 2016)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -56,13 +56,13 @@ Gesetz. Er kann für besondere Berufsgruppen oder für besondere Kategorien von 
 Durchgangspositionen, Praktika und Volontariate zwecks beruflicher
 Aus-, Weiter- und Fortbildung sowie für Berufslehrgänge und Berufslehren, im Rahmen dieses Gesetzes spezielle Ausführungsbestimmungen vorsehen.
 2
-Das Appellationsgericht kann für das Personal der Gerichte eigene
-Ausführungsbestimmungen erlassen.
+Der Gerichtsrat kann für das Personal der Gerichte eigene Ausführungsbestimmungen erlassen. 2)
 1
 
-1)
-
 § 1 Abs. 3 beigefügt durch GRB vom 17. 1. 2007 (wirksam seit 4. 3. 2007; Ge schäftsnr. 06.1796).
+2)
+Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
+1)
 
 1
 
@@ -91,7 +91,7 @@ des Kantons geeigneten Mitarbeiterinnen und Mitarbeiter ermöglichen;
 b)
 eine effiziente und bürgernahe Erfüllung der Staatsaufgaben
 im Rahmen der gesetzlichen Bestimmungen und der Leistungsaufträge fördern;
-c) 2) das Entwickeln und Realisieren von zeitgemässen Organisationsstrukturen, teamorientierten Führungsmodellen und flexiblen Arbeitszeitregelungen, insbesondere die Schaffung von
+c) 3) das Entwickeln und Realisieren von zeitgemässen Organisationsstrukturen, teamorientierten Führungsmodellen und flexiblen Arbeitszeitregelungen, insbesondere die Schaffung von
 Teilzeitstellen in allen Bereichen und auf allen hierarchischen
 Stufen, fördern;
 d)
@@ -116,20 +116,19 @@ Die Mitarbeiterinnen und Mitarbeiter haben ein Mitspracherecht in
 allen sie betreffenden Fragen. Sie nehmen dieses Recht persönlich,
 durch Personalverbände oder durch Personalausschüsse wahr.
 2
-Die Paritätische Kommission für Personalangelegenheiten begutachtet auf Antrag des Regierungsrates, eines Departements, des Appellationsgerichts oder der Arbeitsgemeinschaft der baselstädtischen
-Staatspersonalverbände Vorschläge auf Änderung oder Ergänzung
-personalrechtlicher Erlasse sowie Fragen des Personalwesens. Die
-Einzelheiten werden in einer Verordnung geregelt.
+Die Paritätische Kommission für Personalangelegenheiten begutachtet auf Antrag des Regierungsrates, eines Departements, des Gerichtsrats oder der Arbeitsgemeinschaft der baselstädtischen Staatspersonalverbände Vorschläge auf Änderung oder Ergänzung personalrechtlicher Erlasse sowie Fragen des Personalwesens. Die Einzelheiten
+werden in einer Verordnung geregelt. 4)
 3
 Die Mitarbeiterinnen und Mitarbeiter haben das Recht, Personalausschüsse einzusetzen. Zusammensetzung, Wahlberechtigung, Wählbarkeit sowie Einzelheiten des Wahlverfahrens werden auf dem Verordnungsweg geregelt.
 1
 
-2)
-
-2
-
 § 5 Abs. 2 lit. c in der Fassung des GRB vom 9. 12. 2009 (wirksam seit 24. 1.
 2010; Geschäftsnr. 09.1796).
+4)
+Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
+3)
+
+2
 
 162.100
 
@@ -224,7 +223,7 @@ Ferien und Urlaub
 
 Die Mitarbeiterinnen und Mitarbeiter haben jährlich mindestens 4
 Wochen Ferien. Vom Kalenderjahr an, in dem das 50. bzw. 60. Altersjahr vollendet wird, beträgt der Anspruch mindestens fünf bzw. sechs
-Wochen. Der Regierungsrat kann für bestimmte Berufsgruppen weitergehende Ferienansprüche festsetzen. 3)
+Wochen. Der Regierungsrat kann für bestimmte Berufsgruppen weitergehende Ferienansprüche festsetzen. 5)
 2
 In Ausnahmefällen können zusätzliche Ferien bewilligt werden. Ausserdem kann in besonderen Fällen bezahlter oder unbezahlter Urlaub
 gewährt werden. Der Regierungsrat regelt die Voraussetzungen und
@@ -251,7 +250,7 @@ jemanden wegen Vorkommnissen im Zusammenhang mit ihrer Tätigkeit gerichtlich vo
 um Rechtsschutz ersuchen.
 1
 
-3)
+5)
 
 4
 
@@ -271,6 +270,7 @@ Im Übrigen gelten die Bestimmungen des Haftungsgesetzes.
 § 16.
 Die Mitarbeiterinnen und Mitarbeiter können bei der vorgesetzten
 Behörde schriftlich Beschwerde über ihr Arbeitsverhältnis führen.
+Die Mitarbeiterinnen und Mitarbeiter der Gerichte richten ihre Beschwerde an die jeweilige Präsidienkonferenz. 6)
 2
 In Fällen sexueller Belästigung am Arbeitsplatz können die von einer
 Belästigung betroffenen Personen bei der Personalrekurskommission
@@ -282,7 +282,7 @@ Strafgesetz festgelegte Verjährung massgebend.
 Die Entscheide über Beschwerden gemäss den Abs. 1 und 2 können
 von der Beschwerdeführerin und vom Beschwerdeführer sowie von
 der Person, gegen die sich die Beschwerde richtet, jeweils bei der
-nächsthöheren Behörde mit Rekurs angefochten werden. 4)
+nächsthöheren Behörde mit Rekurs angefochten werden. 7)
 4
 Für Beschwerden, die Diskriminierungsstreitigkeiten im Sinne des
 Bundesgesetzes über die Gleichstellung von Frau und Mann betreffen,
@@ -313,8 +313,10 @@ stehen, für sich oder für andere zu fordern, anzunehmen oder sich versprechen 
 Davon ausgenommen ist die Annahme von Geschenken von geringem Wert sowie von wissenschaftlichen und kulturellen Auszeichnungen.
 1
 
-4)
+6)
+7)
 
+Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
 § 16 Abs. 3 in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009
 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
 
@@ -330,14 +332,14 @@ Pflicht zur Verschwiegenheit
 Die Mitarbeiterinnen und Mitarbeiter sind zur Verschwiegenheit
 über Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein
 überwiegendes öffentliches oder privates Interesse besteht oder wenn
-eine besondere Vorschrift dies vorsieht. 5)
+eine besondere Vorschrift dies vorsieht. 8)
 2
 Diese Verpflichtung bleibt auch nach Beendigung des Arbeitsverhältnisses bestehen.
 3
-… 6)
+… 9)
 1
 
-§ 19a. 7)
+§ 19a. 10)
 
 Meldung von Missständen
 
@@ -381,11 +383,11 @@ Untersuchung zu unterziehen.
 
 § 19 Abs. 1 in der Fassung von § 52 Ziff. 4 des Informations- und Daten schutzgesetzes (IDG) vom 9. 6. 2010 (wirksam seit 1. 1. 2012;
 Geschäftsnr. 08.0637).
-6)
+9)
 § 19 Abs. 3 aufgehoben durch § 52 Ziff. 4 des Informations- und Datenschutz gesetzes (IDG) vom 9. 6. 2010 (wirksam seit 1. 1. 2012; Geschäftsnr. 08.0637).
-7)
+10)
 § 19a eingefügt durch GRB vom 10. 4. 2013 (wirksam seit 1. 10. 2013; Geschäftsnr. 12.2005).
-5)
+8)
 
 6
 
@@ -470,7 +472,7 @@ Basel-Stadt bis auf die Höhe seiner Leistungen in die Rechte der Mitarbeiterin 
 3
 
 V. Die Beendigung des Arbeitsverhältnisses
-§ 27. 8)
+§ 27. 11)
 1
 
 Beendigungsarten
@@ -524,7 +526,7 @@ Die Mitarbeiterinnen und die Mitarbeiter können das Arbeitsverhältnis jederzei
 Kündigungstermine ohne Grundangabe kündigen.
 1
 
-8)
+11)
 
 8
 
@@ -597,12 +599,12 @@ Das Arbeitsverhältnis kann in gegenseitigem Einvernehmen jederzeit aufgelöst w
 Staatspersonal: Dienstverhältnis
 
 Beendigung des Arbeitsverhältnisses infolge Invalidität
-oder länger dauernder Arbeitsverhinderung 9)
+oder länger dauernder Arbeitsverhinderung 12)
 
 Mit Beginn von Rentenzahlungen der Eidg. IV, spätestens jedoch
 nach 16-monatiger ganzer oder teilweiser Arbeitsverhinderung wegen
 Krankheit oder Unfall endet das Arbeitsverhältnis im entsprechenden
-Umfang ohne Kündigung. 10)
+Umfang ohne Kündigung. 13)
 2
 Bei der Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis den neuen Umständen anzupassen. Ist dies nicht möglich, so ist
 eine Umschulung im Sinne des IV-Gesetzes anzustreben. Wird eine
@@ -638,18 +640,18 @@ mit den vollen in der PKBS vor dem 1. Januar 2008 zurückgelegten
 Beitragsjahren. Die Beitragsjahre zählen frühestens ab Alter 25. Der
 durchschnittliche Schichtlohn bestimmt sich als Summe der seit 1. Januar 2008 von Arbeitgeber auf den Schichtzulagen geleisteten Sparbeiträge, dividiert durch 17% und die Anzahl Jahre seit 1. Januar 2008.
 Allfällige Besitzstandsleistungen werden bis fünf Jahre nach Wirksamwerden des neuen Pensionskassengesetzes voll in Abzug gebracht, für
-weitere fünf Jahre mit linear sinkendem Anteil. 11)
+weitere fünf Jahre mit linear sinkendem Anteil. 14)
 1
 
 § 34: Titel in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes
 vom 28 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
 § 34 Abs. 1 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes
 vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
-11)
+14)
 Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-9)
+12)
 
-10)
+13)
 
 10
 
@@ -727,11 +729,11 @@ und deren Entscheid nach § 43 beim Verwaltungsgericht angefochten
 werden. Der Rekurs ist innert 10 Tagen nach der Zustellung der Verfügung schriftlich anzumelden. Zudem ist binnen 30 Tagen, vom gleichen Zeitpunkt an gerechnet, eine schriftliche Rekursbegründung einzureichen. Diese Fristen sind nicht erstreckbar.
 1
 
-12)
+15)
 
 Ein Entscheid über den Entzug oder die Wiederherstellung der aufschiebenden Wirkung auf Antrag einer Partei kann nicht mittels Rekurses selbständig angefochten werden.
 3
-Die Anstellungsbehörde kann gegen einen Entscheid der Personalrekurskommission selbständig Rekurs beim Verwaltungsgericht erheben. 13)
+Die Anstellungsbehörde kann gegen einen Entscheid der Personalrekurskommission selbständig Rekurs beim Verwaltungsgericht erheben. 16)
 4
 Der Rechtsschutz vor allen Rekursinstanzen soll den Grundsatz eines raschen und einfachen Verfahrens befolgen. Das Verfahren ist
 kostenlos, ausser bei Mutwilligkeit.
@@ -756,9 +758,9 @@ vor der Personalrekurskommission vertreten lassen, wenn sie nachweisbar aus ents
 verhindert oder die Streitsache kompliziert ist.
 1
 
-12)
+15)
 
-13)
+16)
 
 § 40 Abs. 1 in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009
 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
@@ -777,13 +779,13 @@ je die Arbeitgeber- und die Arbeitnehmerschaft.
 5
 Die Personalrekurskommission trifft ihren Entscheid nach geheimer
 Beratung. Beurteilt sie eine Kündigung oder eine fristlose Auflösung
-des Arbeitsverhältnisses als widerrechtlich, so ordnet sie die Weiterbeschäftigung an. Der Entscheid wird unter kurzer Begründung den Parteien mündlich eröffnet. 14)
+des Arbeitsverhältnisses als widerrechtlich, so ordnet sie die Weiterbeschäftigung an. Der Entscheid wird unter kurzer Begründung den Parteien mündlich eröffnet. 17)
 6
 Nach der Verhandlung wird den Parteien ein Dispositiv des Entscheids zugestellt. Wird beim Verwaltungsgericht gegen den Entscheid
 Rekurs erhoben, wird die schriftliche Begründung des mündlichen
-Entscheids nachgeholt. 15)
+Entscheids nachgeholt. 18)
 7
-Nach Erhalt des begründeten Entscheids, welcher von der Personalrekurskommission zugestellt wird, hat die bzw. der Rekurrierende innert 30 Tagen beim Verwaltungsgericht die Rekursbegründung einzureichen. Diese Frist ist nicht erstreckbar. 16)
+Nach Erhalt des begründeten Entscheids, welcher von der Personalrekurskommission zugestellt wird, hat die bzw. der Rekurrierende innert 30 Tagen beim Verwaltungsgericht die Rekursbegründung einzureichen. Diese Frist ist nicht erstreckbar. 19)
 8
 Erscheint die Partei, welche Rekurs erhoben hat, unentschuldigt
 nicht zur Verhandlung, so wird das Verfahren als erledigt abgeschrieben.
@@ -794,7 +796,7 @@ Nach Abschluss der Untersuchung erstattet sie der vorgesetzten Behörde der besc
 sich die Beschwerde richtet, Parteistellung.
 4
 
-§ 42. 17)
+§ 42. 20)
 
 Regierungsrat
 
@@ -803,25 +805,25 @@ Regierungsrat
 Verwaltungsgericht
 
 Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen
-gegen Entscheide der Personalrekurskommission. 18)
+gegen Entscheide der Personalrekurskommission. 21)
 1
 
 § 41 Abs. 5 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006,
 publiziert am 21. 1. 2006; Geschäftsnr. 04.0683).
 § 41 Abs. 6 (beigefügt durch GRB vom 18. 1. 2006, dadurch wurde der bisherige Abs. 6 zu Abs. 8) in der Fassung von Abschn. II Ziff. 2 des GRB vom 14.
 10. 2009 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-16)
+19)
 § 41 Abs. 7 (beigefügt durch GRB vom 18. 1. 2006, dadurch wurde der bisherige Abs. 7 zu Abs. 9) in der Fassung von Abschn. II Ziff. 2 des GRB vom 14.
 10. 2009 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-17)
+20)
 § 42 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 14. 10. 2009 (wirksam
 seit 29. 11. 2009; Geschäftsnr. 08.2094).
-18)
+21)
 § 43 Abs. 1 in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009
 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-14)
+17)
 
-15)
+18)
 
 13
 
@@ -842,7 +844,7 @@ VIII. Änderungsbestimmungen
 
 Aufhebung und Änderung bisherigen Rechts
 
-19)
+22)
 
 a)
 
@@ -878,12 +880,12 @@ Wirksamkeit
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
 2
-Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 20)
+Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 23)
 1
 
 § 44 lit. b–p enthält hier nicht abgedruckte, sondern an Ort und Stelle be rücksichtigte Änderungen und Ergänzungen anderer Erlasse.
-20)
+23)
 Wirksam seit 1. 7. 2000.
-19)
+22)
 
 14
