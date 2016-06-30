@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Loi fédérale du 14 décembre 2001 sur la culture et la production cinématographiques (Loi sur le cinéma, LCin)"
 short: "LCin"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20160101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la culture et la production cinématographiques
 443.1
 
 (Loi sur le cinéma, LCin)
-du 14 décembre 2001 (Etat le 1er janvier 2016)
+du 14 décembre 2001 (Etat le 1er juillet 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 71 et 93 de la Constitution1,
@@ -156,12 +156,17 @@ Récompenses
 La Confédération peut récompenser des contributions remarquables dans le domaine
 de la production et de la culture cinématographiques en décernant des prix ou
 d’autres distinctions.
-Art. 8
+Art. 83
 
-Aide sélective et aide liée au succès
+Aide sélective, aide liée au succès et aide liée au site
 
-Les critères sur la base desquels les aides financières sont allouées relèvent soit de la
-qualité (aide sélective) soit du succès (aide liée au succès). Le département compétent3 définit les conditions à remplir, notamment quant à l’obligation de réinvestissement, et la procédure.
+1 Les critères sur la base desquels les aides financières sont allouées relèvent de la
+
+qualité (aide sélective), du succès (aide liée au succès) ou du site (aide liée au site).
+2 Le
+
+Département fédéral de l’intérieur (DFI) définit les conditions à remplir,
+notamment quant à l’obligation de réinvestissement, et la procédure.
 Art. 9
 
 Délégation de l’encouragement du cinéma à des institutions
@@ -198,11 +203,11 @@ art. 3 à 6, et pour les récompenses visées à l’art. 7. Ils définissent le
 3 La durée de validité des régimes d’encouragement est comprise entre trois et cinq
 
 ans.
-
 3
 4
 
-Département fédéral de l’intérieur (DFI)
+Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er juil. 2016
+(RO 2015 5637).
 Nouvelle expression selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
 1er janv. 2016 (RO 2015 5637). Il a été tenu compte de cette mod. dans tout le texte.
 

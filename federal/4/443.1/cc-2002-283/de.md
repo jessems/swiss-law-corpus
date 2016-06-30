@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG)"
 short: "FiG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20160101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 443.1
 
 (Filmgesetz, FiG)
-vom 14. Dezember 2001 (Stand am 1. Januar 2016)
+vom 14. Dezember 2001 (Stand am 1. Juli 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 71 und 93 der Bundesverfassung1,
@@ -140,12 +140,17 @@ Preisen und auf andere Weise auszeichnen.
 
 Filmgesetz
 
-Art. 8
+Art. 83
 
-Selektive und erfolgsabhängige Filmförderung
+Selektive, erfolgsabhängige und standortbezogene Filmförderung
 
-Die Finanzhilfen werden nach Qualitätskriterien (selektive Förderung) oder nach
-Erfolgskriterien (erfolgsabhängige Förderung) zugesprochen. Das zuständige Departement3 (EDI4) legt die Voraussetzungen, insbesondere die Reinvestitionsverpflichtungen, und das Verfahren fest.
+1 Die Finanzhilfen werden nach Qualitätskriterien (selektive Förderung), nach Er-
+
+folgskriterien (erfolgsabhängige Filmförderung) oder nach standortbezogenen Kriterien (Standortförderung) zugesprochen.
+2 Das
+
+Eidgenössische Departement des Innern (EDI) legt die Voraussetzungen,
+insbesondere die Reinvestitionsverpflichtungen, und das Verfahren fest.
 Art. 9
 
 Übertragung der Filmförderung an Institutionen
@@ -155,8 +160,7 @@ Art. 9
 tion übertragen, wenn Dritte einen wichtigen Beitrag an die entsprechende Förderung leisten.
 2 Der Bundesrat beschliesst im Einzelfall über den Grundsatz der Übertragung. Das
 
-EDI legt die Rahmenbedingungen fest und ernennt die Vertreter oder Vertreterinnen
-des Bundes.
+EDI4 legt die Rahmenbedingungen fest und ernennt die Vertreter oder Vertreterinnen des Bundes.
 3 Der Bund schliesst mit der Organisation einen Leistungsvertrag ab, der die gegen-
 
 seitigen Verpflichtungen regelt. Der Leistungsvertrag sieht ein Schiedsgericht vor,
@@ -186,7 +190,8 @@ erstellt.
 3
 4
 
-Zurzeit das Eidgenössische Departement des Innern (EDI).
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Juli 2016
+(AS 2015 5637; BBl 2015 497).
 Ausdruck gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 5637; BBl 2015 497). Die Änd. wurde im ganzen Erlass berücksichtigt.
 

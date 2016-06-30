@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Legge federale del 14 dicembre 2001 sulla produzione e la cultura cinematografiche (Legge sul cinema, LCin)"
 short: "LCin"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20160101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla produzione e la cultura cinematografiche
 443.1
 
 (Legge sul cinema, LCin)
-del 14 dicembre 2001 (Stato 1° gennaio 2016)
+del 14 dicembre 2001 (Stato 1° luglio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 71 e 93 della Costituzione federale1;
@@ -129,9 +129,9 @@ occupate nella cinematografia.
 
 2
 
-Produzione e cultura cinematografiche. LF
-
 443.1
+
+L sul cinema
 
 Sezione 2: Strumenti di promozione
 Art. 7
@@ -140,13 +140,18 @@ Riconoscimenti
 
 La Confederazione può assegnare premi o altre distinzioni per contributi eccezionali
 alla produzione e alla cultura cinematografiche.
-Art. 8
+Art. 83
 
-Promozione della cinematografia selettiva e legata al successo
+Promozione cinematografica legata alla qualità, al successo e alla
+sede
 
-Possono essere assegnati aiuti finanziari sulla base di criteri legati alla qualità (promozione selettiva) o al successo (promozione legata al successo). Il Dipartimento
-competente3 definisce le condizioni, segnatamente quelle relative all’obbligo di
-reinvestire, e la procedura.
+1 Gli aiuti finanziari sono accordati sulla base di criteri legati alla qualità (promo-
+
+zione selettiva), al successo (promozione legata al successo) o alla sede (promozione
+legata alla sede di produzione).
+2 Il Dipartimento federale dell’interno (DFI) definisce le condizioni, segnatamente
+
+quelle relative all’obbligo di reinvestire, e la procedura.
 Art. 9
 
 Delega della promozione della cinematografia
@@ -179,11 +184,11 @@ Principi della promozione
 agli articoli 3–6 e, per i riconoscimenti, conformemente all’articolo 7. Essi indicano
 gli obiettivi prefissati, gli strumenti di promozione e i criteri determinanti.
 3 I principi della promozione sono stabiliti per un periodo tra i tre e i cinque anni.
-
 3
 4
 
-Attualmente il Dipartimento federale dell’interno (DFI).
+Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° lug. 2016
+(RU 2015 5637; FF 2015 447).
 Nuova espr. giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5637; FF 2015 447). Di detta mod. é tenuto conto in tutto il presente testo.
 
@@ -259,9 +264,9 @@ RS 442.1
 Nuovo testo giusta n. II 3 dell’all. alla LF dell’11 dic. 2009 sulla promozione della
 cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
 
-Produzione e cultura cinematografiche. LF
-
 443.1
+
+L sul cinema
 
 zione e fissa per ogni settore gli importi massimi che possono essere assegnati per i
 singoli progetti.
@@ -395,9 +400,9 @@ RS 784.40
 Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637;
 FF 2015 447).
 
-Produzione e cultura cinematografiche. LF
-
 443.1
+
+L sul cinema
 
 2 L’importo della tassa ammonta al massimo a 2 franchi per ingresso; essa è riferita
 
@@ -515,9 +520,9 @@ Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 201
 (RU 2015 5637; FF 2015 447).
 Nuovo testo giusta il n. I 2.3 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 
-Produzione e cultura cinematografiche. LF
-
 443.1
+
+L sul cinema
 
 Capitolo 5: Disposizioni penali
 Art. 27
@@ -658,11 +663,11 @@ con effetto dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
 1987 1579, 1991 857 all. n. 7, 1992 288 all. n. 18]
 Le mod. possono essere consultate alla RU 2002 1904.
 
-Produzione e cultura cinematografiche. LF
+443.1
+
+L sul cinema
 
 Art. 37
-
-443.1
 
 Referendum ed entrata in vigore
 
