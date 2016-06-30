@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "132.15"
 title: "LOI sur le découpage territorial"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/133479/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/133492/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23776"
 format: "pdf"
 ---
 
-Adopté le 30.05.2006, entrée en vigueur le 01.09.2006 - Etat au 01.05.2014 (en vigueur)
+Adopté le 30.05.2006, entrée en vigueur le 01.09.2006 - Etat au 01.07.2016 (en vigueur)
 
 LOI
 sur le découpage territorial
@@ -45,14 +45,13 @@ Rennaz, Roche, Villeneuve et Yvorne.
 Le chef-lieu du district est Aigle.
 
 Art. 3
-District de la Broye-Vully 3
+District de la Broye-Vully 3, 7
 1
 Le district de la Broye-Vully comprend les communes de :
-Avenches, Brenles, Bussy-sur-Moudon, Carrouge, Champtauroz, Chavannes-sur-Moudon, Chesalles-sur-Moudon,
-Chevroux, Corcelles-le-Jorat, Corcelles-près-Payerne, Cremin, Cudrefin, Curtilles, Dompierre, Faoug,
-Forel-sur-Lucens, Grandcour, Henniez, Hermenches, Lovatens, Lucens, Missy, Moudon, Payerne, Prévonloup, Ropraz,
-Rossenges, Sarzens, Syens, Trey, Treytorrens (Payerne), Valbroye, Villars-le-Comte, Villarzel, Vucherens, Vulliens et
-Vully-les-Lacs.
+Avenches, Brenles, Bussy-sur-Moudon, Champtauroz, Chavannes-sur-Moudon, Chesalles-sur-Moudon, Chevroux,
+Corcelles-le-Jorat, Corcelles-près-Payerne, Cremin, Cudrefin, Curtilles, Dompierre, Faoug, Forel-sur-Lucens, Grandcour,
+Henniez, Hermenches, Lovatens, Lucens, Missy, Moudon, Payerne, Prévonloup, Ropraz, Rossenges, Sarzens, Syens, Trey,
+Treytorrens (Payerne), Valbroye, Villars-le-Comte, Villarzel, Vucherens, Vulliens et Vully-les-Lacs.
 2
 
 Le chef-lieu du district est Payerne.
@@ -100,10 +99,10 @@ Cheseaux-sur-Lausanne, Epalinges, Jouxtens-Mézery, Lausanne, Le Mont-sur-Lausan
 Le chef-lieu du district est Lausanne.
 
 Art. 7
-District de Lavaux-Oron1, 5
+District de Lavaux-Oron1, 5, 7
 1
 Le district de Lavaux-Oron comprend les communes de :
-Belmont-sur-Lausanne, Bourg-en-Lavaux, Chexbres, Essertes, Ferlens, Forel (Lavaux), Lutry, Maracon, Mézières,
+Belmont-sur-Lausanne, Bourg-en-Lavaux, Chexbres, Essertes, Forel (Lavaux), Jorat-Mézières, Lutry, Maracon,
 Montpreveyres, Oron, Paudex, Puidoux, Pully, Rivaz, Saint-Saphorin (Lavaux), Savigny et Servion.
 2
 
@@ -264,7 +263,7 @@ Chavornay, issue de la fusion des communes de Chavornay, Corcelles-sur-Chavornay
 Essert-Pittet le 1er janvier 2017.
 
 en vigueur
-Etat au 01.05.2014
+Etat au 01.07.2016
 
 Tableau des modifications ( LDecTer )
 
@@ -558,13 +557,41 @@ historique
 
 (RA/FAO 23.06.2015)
 
-ev le 01.01.2017
+ev le 31.12.2016
 
 (RA/FAO 15.09.2015)
 Actes liés
 
 Art.
 3
+
+Alinéa(s)
+1
+
+132.15-09
+
+En vigueur le
+01.01.2017
+
+Etat
+Modification
+
+modif. en
+bloc le 31.05.2016
+
+(RA/FAO 10.06.2016)
+
+historique
+
+ev le 01.01.2017
+
+(RA/FAO 06.09.2016)
+Actes liés
+
+Les modiﬁcations 8 et 9 entrent en vigueur au 1er janvier 2017. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
+Art.
+5
 
 Alinéa(s)
 1
