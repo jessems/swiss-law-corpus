@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.14"
 title: "Règlement sur les substances dangereuses dans l'environnement bâti"
 lang: "fr"
-version: "2014-11-05"
-source: "https://www.lexfind.ch/tolv/170538/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/170539/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30956"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Le présent règlement a pour but de désigner les autorités d'exécution en ma
 prestations fournies par le canton sur la base des législations fédérale et cantonale en la matière.
 Art. 2 Compétences
 1 Le département chargé de la protection de l'environnement (ci-après : département) est chargé de l’exécution du présent règlement.
-2 Le service de toxicologie de l'environnement bâti (ci-après : service) est le service spécialisé de la protection de l'environnement.
+2 Le service de l'air, du bruit et des rayonnements non ionisants (ci-après : service) est le service spécialisé de la protection de l'environnement. (4)
 3 Les compétences des autres services du domaine de la protection de l'environnement et du service du pharmacien cantonal sont réservées.
 4 Le service peut confier certaines tâches d'exécution à des tiers, notamment des analyses et prélèvements.
 Art. 3 Missions du service
@@ -129,8 +129,9 @@ e) l'enlèvement des substances dangereuses.
 Art. 14 Frais des mesures
 Le propriétaire d'une construction ou d'une installation supporte les frais des mesures ordonnées en cas de présence de substances dangereuses ou pour en déterminer la présence
 dans ladite construction ou installation.
-Art. 15 Emoluments
-Le règlement sur les émoluments du service de toxicologie de l’environnement bâti, du 23 mai 2007, régit la perception des émoluments.
+Art. 15(4) Emoluments
+Le règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de toxicologie de l'environnement bâti, du 23 mai 2007, régit la perception
+des émoluments.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 16 Entrée en vigueur
@@ -155,12 +156,15 @@ Entrée en vigueur
 03.09.2012
 04.03.2013
 29.10.2014
+15.06.2016
 
 03.09.2012
 04.03.2013
 05.11.2014
+01.07.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 2. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 3. n.t. : 3/3
+4. n.t. : 2/2, 15
