@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/273"
 title: "Verordnung vom 30. April 2014 über die Banken und Sparkassen (Bankenverordnung, BankV)"
 short: "BankV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-273-20160101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-273-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 952.02
 
 (Bankenverordnung, BankV)
-vom 30. April 2014 (Stand am 1. Januar 2016)
+vom 30. April 2014 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bankengesetz vom 8. November 19341 (BankG),
@@ -58,8 +58,9 @@ Art. 2
 Banken
 (Art. 1 Abs. 1 BankG)
 
-Als Banken gelten Unternehmen, die hauptsächlich im Finanzbereich tätig sind und
-insbesondere:
+1 Als Banken gelten Unternehmen, die hauptsächlich im Finanzbereich tätig sind
+
+und insbesondere:
 a.
 
 gewerbsmässig Publikumseinlagen entgegennehmen oder sich öffentlich dafür empfehlen; oder
@@ -67,6 +68,13 @@ gewerbsmässig Publikumseinlagen entgegennehmen oder sich öffentlich dafür emp
 b.
 
 sich in erheblichem Umfang bei mehreren nicht massgebend an ihnen beteiligten Banken refinanzieren, um damit auf eigene Rechnung eine unbestimmte Zahl von Personen oder Unternehmen, mit denen sie keine wirtschaftliche Einheit bilden, auf irgendeine Art zu finanzieren.
+
+2 Sie werden von der Eidgenössischen Finanzmarktaufsicht (FINMA) anhand fol-
+
+gender Kriterien in die Kategorien nach Anhang 3 eingeteilt:
+a.
+
+Bilanzsumme;
 
 AS 2014 1269
 1
@@ -78,6 +86,20 @@ SR 952.0
 
 Banken und Sparkassen
 
+b.
+
+verwaltete Vermögen;
+
+c.
+
+privilegierte Einlagen;
+
+d.
+
+Mindesteigenmittel.2
+
+3 Eine Bank wird in die Kategorie eingeteilt, in der sie mindestens drei dieser Kriterien erfüllt.3
+
 Art. 3
 
 Nichtbanken
@@ -86,7 +108,7 @@ Nichtbanken
 Körperschaften und Anstalten des öffentlichen Rechts sowie Kassen, für die eine
 solche Körperschaft oder Anstalt vollumfänglich haftet, gelten nicht als Banken,
 auch wenn sie gewerbsmässig Publikumseinlagen entgegennehmen.
-Art. 3a2
+Art. 3a4
 
 Wesentliche Gruppengesellschaften
 (Art. 2bis BankG)
@@ -115,8 +137,28 @@ qualifizierte Beteiligungen überwiegend an im Finanzbereich tätigen Unternehme
 2 Die
 
 Tätigkeit der Versicherungsunternehmen (Versicherungsbereich) wird der
-Tätigkeit im Finanzbereich gleichgestellt, sofern diese Verordnung oder die Eigenmittelverordnung vom 1. Juni 20123 (ERV) für diese Unternehmen keine abweichenden Regelungen vorsieht.
+Tätigkeit im Finanzbereich gleichgestellt, sofern diese Verordnung oder die Eigenmittelverordnung vom 1. Juni 20125 (ERV) für diese Unternehmen keine abweichenden Regelungen vorsieht.
+
+2
+3
+4
+5
+
+2
+
+Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
+25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+SR 952.03
+
+Bankenverordnung
+
 Art. 5
+
+952.02
 
 Publikumseinlagen
 (Art. 1 Abs. 2 BankG)
@@ -125,11 +167,6 @@ Publikumseinlagen
 
 Kunden mit Ausnahme derjenigen nach den Absätzen 2 und 3.
 2 Nicht als Publikumseinlagen gelten Einlagen:
-
-2
-3
-
-2
 
 a.
 
@@ -143,14 +180,6 @@ von Aktionärinnen und Aktionären oder Gesellschafterinnen und Gesellschaftern 
 c.
 
 von Personen, die mit denjenigen nach Buchstabe b wirtschaftlich oder familiär verbunden sind;
-
-Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-SR 952.03
-
-Bankenverordnung
-
-952.02
 
 d.
 
@@ -171,6 +200,9 @@ und die Einlagen ausschliesslich dafür verwenden, und
 
 3 Nicht als Einlagen gelten:
 
+6
+7
+
 a.
 
 Gelder, die eine Gegenleistung aus einem Vertrag auf Übertragung des Eigentums oder aus einem Dienstleistungsvertrag darstellen oder als Sicherheitsleistung übertragen werden;
@@ -179,7 +211,7 @@ b.
 
 Anleihensobligationen und andere vereinheitlichte und massenweise ausgegebene Schuldverschreibungen oder nicht verurkundete Rechte mit gleicher
 Funktion (Wertrechte), wenn die Gläubigerinnen und Gläubiger in einem
-dem Artikel 1156 des Obligationenrechts4 (OR) entsprechenden Umfang informiert werden;
+dem Artikel 1156 des Obligationenrechts6 (OR) entsprechenden Umfang informiert werden;
 
 c.
 
@@ -191,7 +223,16 @@ d.
 Gelder, deren Entgegennahme in einem untrennbaren Zusammenhang mit
 einem Lebensversicherungsvertrag, der beruflichen Vorsorge oder anderen
 anerkannten Vorsorgeformen nach Artikel 82 des Bundesgesetzes vom
-25. Juni 19825 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge steht;
+25. Juni 19827 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge steht;
+
+SR 220
+SR 831.40
+
+3
+
+952.02
+
+Banken und Sparkassen
 
 e.
 
@@ -208,19 +249,7 @@ Gewerbsmässigkeit
 (Art. 1 Abs. 2, 6a Abs. 3 BankG)
 
 Gewerbsmässig im Sinne des BankG handelt, wer dauernd mehr als 20 Publikumseinlagen entgegennimmt oder sich öffentlich zur Entgegennahme von Publikumseinlagen empfiehlt, selbst wenn daraus weniger als 20 Einlagen resultieren.
-
-4
-5
-
-SR 220
-SR 831.40
-
-3
-
-952.02
 Art. 7
-
-Banken und Sparkassen
 
 Werbung
 (Art. 1 Abs. 2, 6a Abs. 3 BankG)
@@ -239,6 +268,9 @@ und Geschäftsführung betrauten Personen nach Artikel 3 Absatz 2 Buchstabe c
 BankG sowie zu den Inhaberinnen und Inhabern einer qualifizierten Beteiligung
 nach Artikel 3 Absatz 2 Buchstabe cbis BankG insbesondere folgende Angaben und
 Unterlagen enthalten:
+
+4
+
 a.
 
 zu natürlichen Personen:
@@ -255,17 +287,20 @@ zu Gesellschaften:
 2. einen Auszug aus dem Handelsregister oder eine entsprechende Bestätigung,
 3. einen Beschrieb der Geschäftstätigkeiten, der finanziellen Situation
 und, gegebenenfalls, der Gruppenstruktur,
-4. Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren.
-
-2 Personen, die eine qualifizierte Beteiligung besitzen, müssen der Eidgenössischen
-Finanzmarktaufsichtsbehörde (FINMA) eine Erklärung abgeben, ob sie die Beteiligung für eigene Rechnung oder treuhänderisch für Dritte halten und ob sie für diese
-Beteiligung Optionen oder ähnliche Rechte eingeräumt haben.
-
-4
 
 Bankenverordnung
 
+4.
+
 952.02
+
+Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren.
+
+2 Personen, die eine qualifizierte Beteiligung besitzen, müssen der FINMA eine
+
+Erklärung abgeben, ob sie die Beteiligung für eigene Rechnung oder treuhänderisch
+für Dritte halten und ob sie für diese Beteiligung Optionen oder ähnliche Rechte
+eingeräumt haben.
 
 2. Abschnitt: Organisation
 Art. 9
@@ -275,7 +310,7 @@ Geschäftsbereich
 
 1 Die Bank muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen
 
-oder den Reglementen sachlich und geografisch genau umschreiben.6
+oder den Reglementen sachlich und geografisch genau umschreiben.8
 2 Der Geschäftsbereich und dessen geografische Ausdehnung müssen den finanziel-
 
 len Möglichkeiten sowie der Verwaltungsorganisation entsprechen.
@@ -302,10 +337,21 @@ ist.
 3 Die FINMA kann in besonderen Fällen einer Bank eine Ausnahme bewilligen und
 
 diese an Bedingungen knüpfen.
+
+8
+
+Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
+25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+
+5
+
+952.02
 Art. 12
 
+Banken und Sparkassen
+
 Funktionentrennung und Risikomanagement
-(Art. 3 Abs. 2 Bst. a, 3f und 3g BankG)7
+(Art. 3 Abs. 2 Bst. a, 3f und 3g BankG)9
 
 1 Die Bank sorgt für eine wirksame betriebsinterne Trennung von Kreditgeschäft,
 
@@ -316,25 +362,11 @@ Einzelfällen Ausnahmen gestatten oder die Trennung weiterer Funktionen anordnen
 und das Verfahren für die Bewilligung von mit Risiko verbundenen Geschäften in
 einem Reglement oder in internen Richtlinien. Sie muss insbesondere Markt-, Kredit-, Ausfall-, Abwicklungs-, Liquiditäts- und Imagerisiken sowie operationelle und
 rechtliche Risiken erfassen, begrenzen und überwachen.
-
-6
-7
-
-Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-Fassung des Klammerverweises gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-
-5
-
-952.02
-
-Banken und Sparkassen
-
 2bis Die Bank stellt auf Stufe Einzelinstitut und Gruppe sicher, dass neue Verträge
 oder Änderungen an bestehenden Verträgen, die ausländischem Recht unterstehen
 oder einen ausländischen Gerichtsstand vorsehen, nur vereinbart werden, sofern die
 Gegenpartei einen Aufschub der Beendigung von Verträgen nach Artikel 30a
-BankG anerkennt.8
+BankG anerkennt.10
 3 Die interne Dokumentation der Bank über die Beschlussfassung und Überwachung
 
 der mit Risiko verbundenen Geschäfte ist so auszugestalten, dass sie der Prüfgesellschaft erlaubt, sich ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden.
@@ -364,6 +396,19 @@ Privatbankiers
 Die Privatbankiers haben die erforderlichen organisatorischen Bestimmungen in den
 Gesellschaftsvertrag oder in ein Reglement aufzunehmen.
 
+9
+10
+
+6
+
+Fassung des Klammerverweises gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+Eingefügt durch Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
+25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+
+Bankenverordnung
+
+952.02
+
 3. Abschnitt: Kapitalanforderungen
 Art. 15
 
@@ -374,19 +419,7 @@ Mindestkapital bei Neugründung einer Bank
 2 Bei Sacheinlagegründungen ist der Wert der eingebrachten Aktiven und der Um-
 
 fang der Passiven durch eine zugelassene Prüfgesellschaft zu überprüfen.
-
-8
-
-6
-
-Eingefügt durch Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-
-Bankenverordnung
-
 Art. 16
-
-952.02
 
 Mindestkapital bei Umwandlung
 (Art. 3 Abs. 2 Bst. b BankG)
@@ -394,8 +427,8 @@ Mindestkapital bei Umwandlung
 1 Wird ein Unternehmen in eine Bank umgewandelt, so darf das voll einbezahlte
 
 Kapital weniger als 10 Millionen Franken betragen, wenn das harte Kernkapital
-nach Artikel 21 ERV9 in Berücksichtigung der Korrekturen nach den Artikeln 31–40
-ERV diesen Betrag erreicht. Die FINMA entscheidet darüber im Einzelfall.
+nach Artikel 21 ERV11 in Berücksichtigung der Korrekturen nach den Artikeln 31–
+40 ERV diesen Betrag erreicht. Die FINMA entscheidet darüber im Einzelfall.
 2 Auf Sacheinlagen ist Artikel 15 Absatz 2 sinngemäss anwendbar.
 
 Art. 17
@@ -431,6 +464,16 @@ Gegenrecht im Fall ausländisch beherrschter Institute
 
 1 Das Gegenrecht ist insbesondere gewährleistet, wenn:
 
+11
+
+SR 952.03
+
+7
+
+952.02
+
+Banken und Sparkassen
+
 a.
 
 Personen mit Sitz oder Wohnsitz in der Schweiz im ausländischen Staat
@@ -445,16 +488,7 @@ die eröffneten Banken im ausländischen Staat in der Ausübung ihrer Geschäfts
 von Artikel 3bis Absatz 1 BankG ist das Gegenrecht auch gewährleistet, wenn
 schweizerische Banken im ausländischen Staat ständige Vertretungen mit gleichen
 Funktionen eröffnen können.
-9
-
-SR 952.03
-
-7
-
-952.02
 Art. 20
-
-Banken und Sparkassen
 
 Meldung über die Aufnahme der Tätigkeit im Ausland
 (Art. 3 Abs. 7 BankG)
@@ -500,6 +534,8 @@ den anderen Unternehmen direkt oder indirekt mit mehr als der Hälfte der Stimme
 oder des Kapitals beteiligt ist oder diese auf andere Weise beherrscht.
 2 Ein Beistandszwang kann sich insbesondere ergeben aufgrund:
 
+8
+
 a.
 
 personeller oder finanzieller Verflechtungen;
@@ -516,7 +552,11 @@ d.
 
 von Patronatserklärungen.
 
+Bankenverordnung
+
 Art. 22
+
+952.02
 
 Gruppengesellschaften
 (Art. 3c Abs. 1 Bst. c BankG)
@@ -531,13 +571,6 @@ Umfang der Gruppen- und der Konglomeratsaufsicht
 
 mäss Artikel 4 Absatz 1 tätigen Gruppengesellschaften einer Finanzgruppe. Die
 Konglomeratsaufsicht umfasst zusätzlich Gruppengesellschaften, deren Tätigkeit als
-
-8
-
-Bankenverordnung
-
-952.02
-
 Versicherungsunternehmen nach Artikel 4 Absatz 2 der Tätigkeit im Finanzbereich
 gleichgestellt ist.
 2 Die FINMA kann in begründeten Fällen Gruppengesellschaften des Finanzbereichs
@@ -598,6 +631,12 @@ i.
 Absatz 1 abweichen, um den Besonderheiten der Tätigkeit im Versicherungsbereich
 Rechnung zu tragen.
 
+9
+
+952.02
+
+Banken und Sparkassen
+
 4. Kapitel: Rechnungslegung
 1. Abschnitt: Einzelabschluss
 Art. 25
@@ -608,13 +647,6 @@ Jahresrechnung
 1 Die Bank erstellt eine Jahresrechnung. Darin stellt sie ihre wirtschaftliche Lage so
 
 dar, dass:
-
-9
-
-952.02
-
-Banken und Sparkassen
-
 a.
 
 sich Dritte ein zuverlässiges Urteil bilden können (statutarischer Einzelabschluss mit zuverlässiger Darstellung); oder
@@ -626,7 +658,7 @@ Fair View).
 
 2 Im statutarischen Einzelabschluss True and Fair View sind die Bestimmungen des
 
-OR10 zu folgenden Gegenständen nicht anwendbar:
+OR12 zu folgenden Gegenständen nicht anwendbar:
 a.
 
 zur Vornahme von zusätzlichen Abschreibungen und Wertberichtigungen
@@ -670,7 +702,17 @@ keine Beteiligungstitel kotiert sind.
 
 dem True-and-Fair-View-Prinzip verlangen, wenn die Bank weder eine Konzernrechnung nach den Artikeln 33–41 noch eine Konzernrechnung nach einem durch
 die FINMA anerkannten internationalen Standard erstellt. 
+12
+
+10
+
+SR 220
+
+Bankenverordnung
+
 Art. 26
+
+952.02
 
 Grundlagen und Grundsätze
 (Art. 6 Abs. 3, 6b Abs. 1 BankG)
@@ -678,20 +720,10 @@ Grundlagen und Grundsätze
 1 Die
 
 Grundlagen für die Erstellung der Jahresrechnung sind die Annahme der
-Fortführung (Art. 958a OR11) sowie die zeitliche und sachliche Abgrenzung
+Fortführung (Art. 958a OR13) sowie die zeitliche und sachliche Abgrenzung
 (Art. 958b Abs. 1 OR).
 
 2 Die Jahresrechnung folgt insbesondere den Grundsätzen der:
-
-10
-11
-
-10
-
-SR 220
-SR 220
-
-Bankenverordnung
 
 a.
 
@@ -717,8 +749,6 @@ f.
 
 Vorsicht;
 
-952.02
-
 g.
 
 Stetigkeit in Darstellung und Bewertung;
@@ -740,7 +770,7 @@ Bewertung und Erfassung
 
 oder Wertberichtigungen bilanziert und Verbindlichkeiten zum Nennwert. Die
 FINMA bestimmt, welche Bilanzpositionen davon abweichend bilanziert werden.
-Schwankungsreserven nach Artikel 960b Absatz 2 OR12 sind nicht zulässig.
+Schwankungsreserven nach Artikel 960b Absatz 2 OR14 sind nicht zulässig.
 2 Aktiven, Verbindlichkeiten und Ausserbilanzgeschäfte werden in der Regel einzeln
 
 bewertet, sofern sie wesentlich sind und aufgrund ihrer Gleichartigkeit für die Bewertung nicht üblicherweise als Gruppe zusammengefasst werden. Beteiligungen,
@@ -756,26 +786,28 @@ Art. 29
 Lagebericht
 (Art. 6 Abs. 1 Bst. b, 6b Abs. 1 BankG)
 
-Der Lagebericht der Bank richtet sich nach Artikel 961c OR13.
-Art. 30
+Der Lagebericht der Bank richtet sich nach Artikel 961c OR15.
 
-Inhalt des Geschäftsberichts
-(Art. 6b Abs. 1 BankG)
-
-Der Geschäftsbericht nach Artikel 6 Absatz 1 BankG enthält den zusammenfassenden Bericht der Revisionsstelle.
-
-12
 13
+14
+15
 
+SR 220
 SR 220
 SR 220
 
 11
 
 952.02
-Art. 31
+Art. 30
 
 Banken und Sparkassen
+
+Inhalt des Geschäftsberichts
+(Art. 6b Abs. 1 BankG)
+
+Der Geschäftsbericht nach Artikel 6 Absatz 1 BankG enthält den zusammenfassenden Bericht der Revisionsstelle.
+Art. 31
 
 Zwischenabschluss
 (Art. 6 Abs. 2, 6b Abs. 1 und 3 BankG)
@@ -827,20 +859,21 @@ Zudem muss sie nach der Methode der Vollkonsolidierung erstellt werden.
 3 Die Aktiven und Passiven werden in der Konzernrechnung nach Artikel 27 erfasst
 
 und bewertet.
-Art. 34
-
-Pflicht zur Erstellung einer Konzernrechnung
-(Art. 6 Abs. 1 Bst. c, 6b Abs. 1 und 2 BankG)
-
-1 Die Bank erstellt zusätzlich zu ihrer Jahresrechnung eine Konzernrechnung, wenn
-sie:
 
 12
 
 Bankenverordnung
 
+Art. 34
+
 952.02
 
+Pflicht zur Erstellung einer Konzernrechnung
+(Art. 6 Abs. 1 Bst. c, 6b Abs. 1 und 2 BankG)
+
+1 Die Bank erstellt zusätzlich zu ihrer Jahresrechnung eine Konzernrechnung, wenn
+
+sie:
 a.
 
 ein oder mehrere Unternehmen kontrolliert;
@@ -912,17 +945,15 @@ b.
 
 wesentliche, aber ohne strategische Absicht übernommene Beteiligungen,
 für die die Bank darlegen kann, dass sie diese innert 12 Monaten wieder veräussert oder liquidiert.
-
-2 Beteiligungen nach Absatz 1 Buchstabe b sind im Anhang der Konzernrechnung
-
-offenzulegen. Deren Nichtkonsolidierung ist zu begründen.
-
 13
 
 952.02
 
 Banken und Sparkassen
 
+2 Beteiligungen nach Absatz 1 Buchstabe b sind im Anhang der Konzernrechnung
+
+offenzulegen. Deren Nichtkonsolidierung ist zu begründen.
 3 Ein Teilkonzern, der in die Konzernrechnung einer Obergesellschaft einbezogen
 
 ist, muss keine eigene Konzernrechnung erstellen, wenn die Konzernrechnung der
@@ -971,7 +1002,7 @@ b.
 inwieweit die Offenlegung eines Zwischenabschlusses auf Konzernstufe von
 der Offenlegung des Zwischenabschlusses auf Einzelstufe befreit.
 
-4 Die Personen nach Artikel 961d Absatz 2 OR14 können verlangen:
+4 Die Personen nach Artikel 961d Absatz 2 OR16 können verlangen:
 
 a.
 
@@ -991,14 +1022,11 @@ Art. 38
 
 Konzernlagebericht
 
-Der Lagebericht des Konzerns richtet sich nach Artikel 961c OR15.
+Der Lagebericht des Konzerns richtet sich nach Artikel 961c OR17.
+16
 
 14
-15
 
-14
-
-SR 220
 SR 220
 
 Bankenverordnung
@@ -1042,6 +1070,9 @@ Art. 42
 
 Die FINMA führt die Bestimmungen dieser Verordnung zur Rechnungslegung näher
 aus, insbesondere zu:
+
+17
+
 a.
 
 der Zusammensetzung und Bewertung der Positionen der Jahresrechnung
@@ -1057,6 +1088,14 @@ der Offenlegung von Angaben, die im von der Bank angewendeten und von
 der FINMA anerkannten internationalen Standard nicht vorgesehen, aber für
 die Beurteilung der wirtschaftlichen Lage nötig sind.
 
+SR 220
+
+15
+
+952.02
+
+Banken und Sparkassen
+
 5. Kapitel: Einlagensicherung
 Art. 43
 
@@ -1067,12 +1106,6 @@ Auszahlungsplan
 
 oder Konkursliquidator (Beauftragter) erstellt einen Auszahlungsplan mit den aus
 den Büchern ersichtlichen Forderungen, die nach Artikel 37h Absatz 1 BankG als
-15
-
-952.02
-
-Banken und Sparkassen
-
 gesicherte Einlagen gelten und nicht nach Artikel 37b BankG ausbezahlt werden
 (Auszahlungsplan)
 2 Der Beauftragte ist nicht verpflichtet, die aufgrund der Bücher in den Auszahlungsplan aufzunehmenden Forderungen zu prüfen. Offensichtlich unberechtigte
@@ -1110,6 +1143,12 @@ Bank übertragen werden, gelten schon vor Ablauf der 10 Jahre als nachrichtenlos
 wenn die übertragende Bank nachweist, dass sie alle notwendigen Schritte zur
 Wiederherstellung des Kontakts zu der berechtigten Person unternommen hat.
 
+16
+
+Bankenverordnung
+
+952.02
+
 2. Abschnitt: Übertragung
 Art. 46
 
@@ -1120,13 +1159,6 @@ Art. 46
 
 von einer Bank auf eine andere Bank übertragen werden (Übertragungsvertrag),
 sind:
-
-16
-
-Bankenverordnung
-
-952.02
-
 a.
 
 der Name der berechtigten Person oder andere Angaben, die diese Person zu
@@ -1185,6 +1217,12 @@ Pflicht der übertragenden Bank
 
 Die übertragende Bank verweist Personen, die Ansprüche an übertragenen Vermögenswerten erheben, an die übernehmende Bank oder an die Datenbank.
 
+17
+
+952.02
+
+Banken und Sparkassen
+
 3. Abschnitt: Publikation
 Art. 49
 
@@ -1195,12 +1233,6 @@ Pflicht und Inhalt
 
 einem Jahr (Meldefrist) Ansprüche an Vermögenswerten anzumelden, die seit
 50 Jahren nachrichtenlos sind.
-17
-
-952.02
-
-Banken und Sparkassen
-
 2 Keine Publikation ist erforderlich für Vermögenswerte von höchstens 500 Franken.
 3 Soweit vorhanden und sofern nicht ein offenkundiges Interesse der berechtigten
 
@@ -1255,7 +1287,13 @@ Wiederholung der Publikation
 
 Ergeben sich vor Abschluss der Liquidation (Art. 57) neue Erkenntnisse über berechtigte Personen, so passt die Bank den Aufruf an und veröffentlicht ihn erneut.
 Mit der Publikation beginnt die Meldefrist von einem Jahr neu zu laufen.
+18
+
+Bankenverordnung
+
 Art. 52
+
+952.02
 
 Publikationskosten
 (Art. 37m Abs. 1 und 4 BankG)
@@ -1266,13 +1304,7 @@ genswerten gedeckt.
 2 Sie haben in einem angemessenen Verhältnis zu den nachrichtenlosen Vermö-
 
 genswerten zu stehen.
-18
-
-Bankenverordnung
-
 Art. 53
-
-952.02
 
 Prüfung der Meldungen
 (Art. 37m Abs. 1 und 4 BankG)
@@ -1328,6 +1360,12 @@ a.
 
 die Dokumentation der Prüfung nach Artikel 53;
 
+19
+
+952.02
+
+Banken und Sparkassen
+
 b.
 
 eine Auflistung der zu liquidierenden Vermögenswerte;
@@ -1336,12 +1374,7 @@ c.
 
 Angaben zum vorgesehenen Liquidationsverfahren.
 
-19
-
-952.02
 Art. 56
-
-Banken und Sparkassen
 
 Protokoll über die Liquidation
 (Art. 37m Abs. 1 und 4 BankG)
@@ -1426,10 +1459,10 @@ dafür notwendigen Massnahmen.
 2 Sie beschreibt die notwendigen Massnahmen in einem Notfallplan und weist darin
 gegenüber der FINMA nach, dass sie nach der allgemeinen Erfahrung und dem
 aktuellen Wissensstand in der Lage ist, ihrer Pflicht nach Absatz 1 erster Satz nachzukommen.
-3 Massnahmen des Notfallplans sind vorbereitend umzusetzen, soweit dies für die
-
-ununterbrochene Weiterführung der systemrelevanten Funktionen notwendig ist. Die
-FINMA räumt den Banken für die Umsetzung eine angemessene Frist ein.
+3 Der Schweizer Notfallplan ist durch nicht nach Artikel 124a ERV18 international
+tätige systemrelevante Banken innert drei Jahren nach der Feststellung ihrer Systemrelevanz durch die SNB umsetzbar zu erstellen. Die FINMA kann diese Frist in
+begründeten Fällen erstrecken. Massnahmen des Notfallplans sind vorbereitend
+umzusetzen, soweit dies für die ununterbrochene Weiterführung der systemrelevanten Funktionen notwendig ist.19
 4 Die systemrelevante Bank hat den Notfallplan jährlich bis zum Ende des zweiten
 Quartals zu aktualisieren und der FINMA einzureichen. Aktualisierungen sind auch
 einzureichen, wenn Veränderungen eine Überarbeitung notwendig machen oder
@@ -1440,9 +1473,15 @@ Art. 61
 Prüfung des Notfallplans
 (Art. 10 Abs. 2 BankG)
 
-Die FINMA prüft die Massnahmen des Notfallplans im Hinblick auf deren Wirksamkeit im Fall einer drohenden Insolvenz der Bank. Sie berücksichtigt dabei, wie
+1 Die FINMA prüft die Massnahmen des Notfallplans im Hinblick auf deren Wirk-
+
+samkeit im Fall einer drohenden Insolvenz der Bank. Sie berücksichtigt dabei, wie
 weit die Massnahmen nach Artikel 60 Absatz 3 umgesetzt worden sind. Sie prüft
 namentlich, ob:
+
+18
+19
+
 a.
 
 unter Berücksichtigung der zur Verfügung stehenden Zeit, des Aufwands,
@@ -1455,16 +1494,20 @@ die rechtlichen und wirtschaftlichen Beziehungen innerhalb der Finanzgruppe, ins
 Beziehungen mit Kundinnen und Kunden und anderen Drittparteien so ausgestaltet sind, dass sie der Weiterführung der systemrelevanten Funktionen
 nicht entgegenstehen;
 
-c.
-
-die Kapital- und Liquiditätsplanung für die Weiterführung der systemrelevanten Funktionen ausreichend Eigenmittel und Liquidität zur Umsetzung
-des Notfallplans vorsieht;
+SR 952.03
+Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
 
 21
 
 952.02
 
 Banken und Sparkassen
+
+c.
+
+die Kapital- und Liquiditätsplanung für die Weiterführung der systemrelevanten Funktionen ausreichend Eigenmittel und Liquidität zur Umsetzung
+des Notfallplans vorsieht;
 
 d.
 
@@ -1486,6 +1529,9 @@ g.
 
 der Notfallplan mit den wesentlichen ausländischen Gesetzen und Aufsichtsanforderungen zu vereinbaren ist.
 
+2 Die globale Abwicklungsfähigkeit bildet Teil der Prüfung des Schweizer Notfall-
+
+plans, soweit sie für dessen Umsetzung massgebend ist.20
 Art. 62
 
 Mängelbehebung und Anordnung von Massnahmen
@@ -1500,6 +1546,10 @@ Die FINMA kann dabei konkrete Vorgaben machen.
 FINMA eine Nachfrist. Werden die Mängel auch innerhalb dieser Nachfrist nicht
 behoben, so kann die FINMA insbesondere folgende Massnahmen anordnen:
 
+20
+
+22
+
 a.
 
 Bildung eines unabhängigen Rechtsträgers in der Schweiz, an den die systemrelevanten Funktionen übertragen werden können;
@@ -1513,7 +1563,14 @@ c.
 
 Auslagerung der für die Weiterführung der systemrelevanten Funktionen erforderlichen Infrastruktur und Dienstleistungen in eine zentral geführte Gesellschaft innerhalb der Finanzgruppe oder in eine Einheit ausserhalb der Finanzgruppe.
 
+Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+
+Bankenverordnung
+
 Art. 63
+
+952.02
 
 Auslösung des Notfallplans
 (Art. 25 und 26 BankG)
@@ -1526,18 +1583,8 @@ dem elften Abschnitt des BankG anordnen, die für die Sicherstellung der systemr
 
 systemrelevante Bank erfüllt die Eigenmittelvorschriften nach Artikel 25
 Absatz 1 BankG nicht:
-
-22
-
-Bankenverordnung
-
-952.02
-
-a.
-
-wenn die Wandlung oder der Forderungsverzicht nach Artikel 130 Absatz 2
-ERV16 auszulösen ist; oder
-
+a.21 wenn das anrechenbare harte Kernkapital 5 Prozent der risikogewichteten
+Positionen unterschreitet; oder
 b.
 
 im Falle von Artikel 42 Absatz 4 ERV.
@@ -1570,32 +1617,33 @@ Informationen ein. Dieselben Dokumente sind auch einzureichen, wenn Veränderung
 
 nahmen zur Verbesserung der Sanier- und Liquidierbarkeit im In- und Ausland sie
 vorbereitet oder bereits umgesetzt hat.
-Art. 65
 
-Erleichterungen auf der progressiven Eigenmittelkomponente
-(Art. 10 Abs. 3 BankG)
+21
 
-1 Die
-
-FINMA gewährt Erleichterungen auf der progressiven Komponente nach
-Artikel 130 ERV17, soweit die systemrelevante Bank mit Massnahmen nach Artikel 66 ihre Sanier- und Liquidierbarkeit im In- und Ausland mit hoher Wahrscheinlichkeit verbessert. Sie berücksichtigt dabei, wie weit diese Massnahmen im In- und
-Ausland umgesetzt worden sind.
-2 Für die Erfüllung der Anforderungen von Artikel 9 Absatz 2 Buchstabe d BankG
-
-werden keine Erleichterungen gewährt.
-
-16
-17
-
-SR 952.03
-SR 952.03
+Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
 
 23
 
 952.02
-Art. 66
 
 Banken und Sparkassen
+
+Art. 6522
+
+Rabatte auf den zusätzlichen verlustabsorbierenden Mitteln
+(Art. 10 Abs. 3 BankG)
+
+1 Die FINMA gewährt Rabatte auf den zusätzlichen Mitteln nach den Artikeln 132
+
+und 133 ERV23, soweit die systemrelevante Bank mit Massnahmen nach Artikel 66
+ihre Sanier- und Liquidierbarkeit im In- und Ausland mit hoher Wahrscheinlichkeit
+verbessert. Sie berücksichtigt dabei, wie weit diese Massnahmen im In- und Ausland
+umgesetzt worden sind.
+2 Dies gilt nicht für die Erfüllung der Anforderungen von Artikel 9 Absatz 2 Buch-
+
+stabe d BankG24.
+Art. 66
 
 Massnahmen zur Verbesserung der Sanier- und Liquidierbarkeit
 (Art. 10 Abs. 3 BankG)
@@ -1610,48 +1658,48 @@ strukturelle Verbesserungen und Entflechtungen durch:
 3. Eliminierung oder Verminderung faktischer Beistandszwänge, insbesondere durch Bildung einer unabhängigen Führungsstruktur,
 4. Reduktion geografischer oder bilanzieller Asymmetrien;
 
-b.18 finanzielle Entflechtungen zur Begrenzung der Ansteckungsrisiken durch:
+b.25 finanzielle Entflechtungen zur Begrenzung der Ansteckungsrisiken durch:
 1. Reduktion der Kapitalbeteiligungen unter den juristischen Einheiten auf
 gleicher Ebene,
-2. Beschränkung der Gewährung unbesicherter Kredite und Garantien
-unter juristischen Einheiten auf gleicher Ebene innerhalb der Finanzgruppe,
+2. Beschränkung der Gewährung unbesicherter Kredite und Garantien unter juristischen Einheiten auf gleicher Ebene innerhalb der Finanzgruppe,
 3. Schaffung einer Anreizstruktur zu möglichst marktnaher konzerninterner Finanzierung;
 c.
+
+22
+23
+24
+25
+
+24
 
 operative Entflechtung zur Sicherung von Daten und zur Weiterführung
 wichtiger betrieblicher Dienstleistungen durch:
 1. Gewährleistung des Zugriffs auf und des Einsatzes von Datenbeständen, Datenbanken und Informatikmitteln,
 2. Separierung wesentlicher Funktionen oder deren nachhaltige Auslagerung,
 3. Zugang zu und Weiternutzung von für den Geschäftsbetrieb wesentlichen Systemen.
+Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+SR 952.03
+SR 952.0
+Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
+25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+
+Bankenverordnung
+
+952.02
 
 8. Kapitel: Schlussbestimmungen
 Art. 67
 
 Aufhebung eines anderen Erlasses
 
-Die Bankenverordnung vom 17. Mai 197219 wird aufgehoben.
+Die Bankenverordnung vom 17. Mai 197226 wird aufgehoben.
 Art. 68
 
 Änderung anderer Erlasse
 
 Die Änderung anderer Erlasse wird im Anhang 2 geregelt.
-
-18
-19
-
-24
-
-Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[1972 821, 1989 1772, 1995 253, 1996 45 3094, 1997 85 Art. 57 Ziff. 1, 1998 16, 2003
-4077, 2004 2777 2875, 2005 4849, 2006 4307 Anhang 7 Ziff. 1, 2008 1199 5363 Anhang
-Ziff. 7, 2009 5279, 2011 3931, 2012 5435 5441 Anhang 6 Ziff. 2 7251 Art. 32]
-
-Bankenverordnung
-
 Art. 69
-
-952.02
 
 Übergangsbestimmungen
 
@@ -1665,18 +1713,20 @@ die Einzelheiten.
 und immaterielle Werte muss bis spätestens am 1. Januar 2020 umgesetzt werden.
 Die nicht erfassten unrealisierten Verluste sind im Anhang zur Jahresrechnung
 offenzulegen.
-3 Für die erstmalige Umsetzung von sofort umzusetzenden Massnahmen des Not-
+3 Die
 
-fall-, Stabilisierungs- und Abwicklungsplans im Sinne des 7. Kapitels kann die
-FINMA systemrelevanten Banken in begründeten Fällen angemessene Fristen
-einräumen.
+nach Artikel 124a ERV27 international tätigen systemrelevanten Banken
+müssen die Massnahmen des Schweizer Notfallplans nach Artikel 60 Absatz 3 bis
+zum 31. Dezember 2019 vorbereitend umsetzen, soweit dies für die ununterbrochene
+Weiterführung systemrelevanter Funktionen notwendig ist. Die FINMA kann diese
+Frist in begründeten Fällen erstrecken.28
 4 Die Erstellung und Publikation des Zwischenabschlusses 2015 ist nach bisherigem
 
 Recht erlaubt. Ausgenommen ist die Regelung gemäss Artikel 23b Absatz 1 des
 bisherigen Rechts.
 5 Für die Umsetzung der Massnahmen nach Artikel 12 Absatz 2bis kann die FINMA
 
-unter Berücksichtigung anerkannter internationaler Standards den Banken angemessene Fristen einräumen.20
+unter Berücksichtigung anerkannter internationaler Standards den Banken angemessene Fristen einräumen.29
 Art. 70
 
 Inkrafttreten
@@ -1686,9 +1736,18 @@ Inkrafttreten
 
 mäss 4. Kapitel für das Geschäftsjahr erlauben, das vor dem Inkrafttreten dieser
 Verordnung beginnt.
+26
 
-20
+27
+28
+29
 
+[1972 821, 1989 1772, 1995 253, 1996 45 3094, 1997 85 Art. 57 Ziff. 1, 1998 16, 2003
+4077, 2004 2777 2875, 2005 4849, 2006 4307 Anhang 7 Ziff. 1, 2008 1199 5363 Anhang
+Ziff. 7, 2009 5279, 2011 3931, 2012 5435 5441 Anhang 6 Ziff. 2 7251 Art. 32]
+SR 952.03
+Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
 Eingefügt durch Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
 
@@ -1706,105 +1765,191 @@ A. Bilanz
 1. Aktiven
 In der Bilanz sind folgende Aktiven gesondert auszuweisen:
 1.1
+
 Flüssige Mittel
+
 1.2
+
 Forderungen gegenüber Banken
+
 1.3
+
 Forderungen aus Wertpapierfinanzierungsgeschäften
+
 1.4
+
 Forderungen gegenüber Kunden
+
 1.5
+
 Hypothekarforderungen
+
 1.6
+
 Handelsgeschäft
+
 1.7
+
 Positive Wiederbeschaffungswerte derivativer Finanzinstrumente
+
 1.8
+
 Übrige Finanzinstrumente mit Fair-Value-Bewertung
+
 1.9
+
 Finanzanlagen
+
 1.10
+
 Aktive Rechnungsabgrenzungen
+
 1.11
+
 Beteiligungen
+
 1.12
+
 Sachanlagen
+
 1.13
+
 Immaterielle Werte
+
 1.14
+
 Sonstige Aktiven
+
 1.15
+
 Nicht einbezahltes Gesellschaftskapital
+
 1.16
+
 Total Aktiven
+
 1.16.1
+
 Total nachrangige Forderungen
+
 1.16.1.1 davon mit Wandlungspflicht und/oder Forderungsverzicht
+
 2. Passiven
 In der Bilanz sind folgende Passiven gesondert auszuweisen:
 2.1
+
 Verpflichtungen gegenüber Banken
+
 2.2
+
 Verpflichtungen aus Wertpapierfinanzierungsgeschäften
+
 2.3
+
 Verpflichtungen aus Kundeneinlagen
+
 2.4
+
 Verpflichtungen aus Handelsgeschäften
+
 2.5
+
 Negative Wiederbeschaffungswerte derivativer Finanzinstrumente
-2.6
-Verpflichtungen aus übrigen Finanzinstrumenten mit Fair-ValueBewertung
-2.7
-Kassenobligationen
-2.8
-Anleihen und Pfandbriefdarlehen
-2.9
-Passive Rechnungsabgrenzungen
-2.10
-Sonstige Passiven
-2.11
-Rückstellungen
-2.12
-Reserven für allgemeine Bankrisiken
-2.13
-Gesellschaftskapital
-2.14
-Gesetzliche Kapitalreserve
-2.14.1
-davon Reserve aus steuerbefreiten Kapitaleinlagen
+
 26
 
 Bankenverordnung
 
+2.6
+
+Verpflichtungen aus übrigen Finanzinstrumenten mit
+Fair-Value-Bewertung
+
+2.7
+
+Kassenobligationen
+
+2.8
+
+Anleihen und Pfandbriefdarlehen
+
+2.9
+
+Passive Rechnungsabgrenzungen
+
+2.10
+
+Sonstige Passiven
+
+2.11
+
+Rückstellungen
+
+2.12
+
+Reserven für allgemeine Bankrisiken
+
+2.13
+
+Gesellschaftskapital
+
+2.14
+
+Gesetzliche Kapitalreserve
+
+2.14.1
+
+davon Reserve aus steuerbefreiten Kapitaleinlagen
+
 2.15
+
+Gesetzliche Gewinnreserve
+
 2.16
+
+Freiwillige Gewinnreserven
+
 2.17
+
+Eigene Kapitalanteile (Minusposition)
+
 2.18
+
+Gewinnvortrag / Verlustvortrag
+
 2.19
+
+Gewinn / Verlust (Periodenerfolg)
+
 2.20
+
+Total Passiven
+
 2.20.1
-2.20.1.1
+
+Total nachrangige Verpflichtungen
 
 952.02
 
-Gesetzliche Gewinnreserve
-Freiwillige Gewinnreserven
-Eigene Kapitalanteile (Minusposition)
-Gewinnvortrag / Verlustvortrag
-Gewinn / Verlust (Periodenerfolg)
-Total Passiven
-Total nachrangige Verpflichtungen
-davon mit Wandlungspflicht und/oder Forderungsverzicht
+2.20.1.1 davon mit Wandlungspflicht und/oder Forderungsverzicht
 
 3. Ausserbilanzgeschäfte
 3.1
+
 Eventualverpflichtungen
+
 3.2
+
 Unwiderrufliche Zusagen
+
 3.3
+
 Einzahlungs- und Nachschussverpflichtungen
+
 3.4
+
 Verpflichtungskredite
+
 Weitere, im Einzelfall wesentliche Positionen sind in der Bilanz oder im Anhang
 zusätzlich auszuweisen.
 In der Bilanz sind die Vorjahreszahlen aufzuführen.
@@ -1812,36 +1957,66 @@ In der Bilanz sind die Vorjahreszahlen aufzuführen.
 B. Erfolgsrechnung
 In der Erfolgsrechnung sind folgende Positionen gesondert in Staffelform auszuweisen:
 1
-1.1
-1.2
-1.3
-1.4
-1.5
-1.6
-1.7
 
 Erfolg aus dem Zinsengeschäft
+
+1.1
+
 Zins- und Diskontertrag
+
+27
+
+952.02
+
+Banken und Sparkassen
+
+1.2
+
 Zins- und Dividendenertrag aus Handelsgeschäft
+
+1.3
+
 Zins- und Dividendenertrag aus Finanzanlagen
+
+1.4
+
 Zinsaufwand
+
+1.5
+
 Brutto-Erfolg Zinsengeschäft (1.1 + 1.2 + 1.3 – 1.4)
-Veränderungen von ausfallrisikobedingten Wertberichtigungen
-sowie Verluste aus dem Zinsengeschäft
+
+1.6
+
+Veränderungen von ausfallrisikobedingten Wertberichtigungen sowie
+Verluste aus dem Zinsengeschäft
+
+1.7
+
 Subtotal Netto-Erfolg Zinsengeschäft (1.5 –/+ 1.6)
 
 2
-2.1
-2.2
-2.3
-2.4
-2.5
 
 Erfolg aus dem Kommissions- und Dienstleistungsgeschäft
+
+2.1
+
 Kommissionsertrag Wertschriften und Anlagegeschäft
+
+2.2
+
 Kommissionsertrag Kreditgeschäft
+
+2.3
+
 Kommissionsertrag übriges Dienstleistungsgeschäft
+
+2.4
+
 Kommissionsaufwand
+
+2.5
+
 Subtotal Erfolg Kommissions- und Dienstleistungsgeschäft
 (2.1 + 2.2 + 2.3 – 2.4)
 
@@ -1850,41 +2025,52 @@ Subtotal Erfolg Kommissions- und Dienstleistungsgeschäft
 Erfolg aus dem Handelsgeschäft und der Fair-Value-Option
 
 4
-4.1
-4.2
-4.3
-4.4
 
 Übriger ordentlicher Erfolg
+
+4.1
+
 Erfolg aus Veräusserungen von Finanzanlagen
+
+4.2
+
 Beteiligungsertrag
+
+4.3
+
 Liegenschaftenerfolg
+
+4.4
+
 Anderer ordentlicher Ertrag
-27
-
-952.02
-
-Banken und Sparkassen
 
 4.5
-4.6
 
 Anderer ordentlicher Aufwand
+
+4.6
+
 Subtotal übriger ordentlicher Erfolg (4.1 + 4.2 + 4.3 + 4.4 – 4.5)
 
 5
-5.1
-5.2
-5.3
 
 Geschäftsaufwand
+
+5.1
+
 Personalaufwand
+
+5.2
+
 Sachaufwand
+
+5.3
+
 Subtotal Geschäftsaufwand (5.1. + 5.2.)
 
 6
 
-Wertberichtigungen auf Beteiligungen sowie Abschreibungen auf
+Wertberichtigungen auf Beteiligungen
 Sachanlagen und immateriellen Werten
 
 7
@@ -1912,7 +2098,19 @@ Veränderungen von Reserven für allgemeine Bankrisiken
 
 Steuern
 
+28
+
+sowie
+
+Abschreibungen
+
+auf
+
+Bankenverordnung
+
 13
+
+952.02
 
 Gewinn / Verlust (Periodenerfolg)
 
@@ -1944,12 +2142,6 @@ Geldfluss aus dem Bankgeschäft.
 D. Eigenkapitalnachweis
 Der Eigenkapitalnachweis zeigt für die Berichtsperiode tabellarisch für jede wesentliche Eigenkapitalkomponente den Anfangsbestand, den Endbestand und eine Überleitung vom Anfangs- zum Endbestand, wobei jede für die Beurteilung der wirtschaftlichen Lage wesentliche Bewegung separat aufzuzeigen ist.
 
-28
-
-Bankenverordnung
-
-952.02
-
 E. Anhang
 Der Anhang ist wie folgt zu gliedern:
 a.
@@ -1967,10 +2159,22 @@ True and Fair View: Angabe, wie die Vorjahreswerte ermittelt wurden,
 bzw. Verweis auf den statutarischen Einzelabschluss des Vorjahres,
 3. Begründung von Änderungen der Bilanzierungs- und Bewertungsgrundsätze im Berichtsjahr sowie Angabe und Erläuterung ihrer Auswirkungen, namentlich auf die stillen Reserven,
 4. Angaben zur Erfassung der Geschäftsvorfälle,
-5. Angaben zur Behandlung von überfälligen Zinsen,
-6. Angaben zur Behandlung von Umrechnungsdifferenzen bei Fremdwährungen, zur angewandten Umrechnungsmethode und zu den wichtigsten
+29
+
+952.02
+
+Banken und Sparkassen
+
+5.
+6.
+7.
+
+30
+
+Angaben zur Behandlung von überfälligen Zinsen,
+Angaben zur Behandlung von Umrechnungsdifferenzen bei Fremdwährungen, zur angewandten Umrechnungsmethode und zu den wichtigsten
 Umrechnungskursen,
-7. Angaben zur Behandlung der Refinanzierung der im Handelsgeschäft
+Angaben zur Behandlung der Refinanzierung der im Handelsgeschäft
 eingegangenen Positionen;
 
 c.
@@ -2007,84 +2211,49 @@ Informationen zur Bilanz:
 Passiven),
 2. Darstellung der Deckungen von Forderungen und Ausserbilanzgeschäften sowie der gefährdeten Forderungen,
 3. Aufgliederung des Handelsgeschäftes und der übrigen Finanzinstrumente mit Fair-Value-Bewertung (Aktiven und Passiven),
-29
-
-952.02
-
-Banken und Sparkassen
-
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-
-19.
-20.
-21.
-22.
-
-23.
-24.
-25.
-
-21
-22
-
-30
-
-Darstellung der derivativen Finanzinstrumente (Aktiven und Passiven),
-Aufgliederung der Finanzanlagen,
-Darstellung der Beteiligungen,
-Angabe der Unternehmen, an denen die Bank eine dauernde direkte oder indirekte wesentliche Beteiligung hält,
-Darstellung der Sachanlagen,
-Darstellung der immateriellen Werte,
-Aufgliederung der Sonstigen Aktiven und Sonstigen Passiven,
-Angaben der zur Sicherung eigener Verpflichtungen verpfändeten oder
+4. Darstellung der derivativen Finanzinstrumente (Aktiven und Passiven),
+5. Aufgliederung der Finanzanlagen,
+6. Darstellung der Beteiligungen,
+7. Angabe der Unternehmen, an denen die Bank eine dauernde direkte oder indirekte wesentliche Beteiligung hält,
+8. Darstellung der Sachanlagen,
+9. Darstellung der immateriellen Werte,
+10. Aufgliederung der Sonstigen Aktiven und Sonstigen Passiven,
+11. Angaben der zur Sicherung eigener Verpflichtungen verpfändeten oder
 abgetretenen Aktiven und der Aktiven unter Eigentumsvorbehalt,
-Angaben der Verpflichtungen gegenüber eigenen Vorsorgeeinrichtungen sowie der Anzahl und Art von Eigenkapitalinstrumenten der Bank,
+12. Angaben der Verpflichtungen gegenüber eigenen Vorsorgeeinrichtungen sowie der Anzahl und Art von Eigenkapitalinstrumenten der Bank,
 die von eigenen Vorsorgeeinrichtungen gehalten werden,
-Angaben zur wirtschaftlichen Lage der eigenen Vorsorgeeinrichtungen,
-Darstellung der emittierten strukturierten Produkte,
-Darstellung der ausstehenden Obligationenanleihen und Pflichtwandelanleihen,
-Darstellung der Wertberichtigungen und Rückstellungen sowie der Reserven für allgemeine Bankrisiken und ihrer Veränderungen im Laufe
-des Berichtsjahres,
-Darstellung des Gesellschaftskapitals,
-Anzahl und Wert von Beteiligungsrechten oder Optionen auf solche
-Rechte für alle Leitungs- und Verwaltungsorgane sowie für die Mitarbeiterinnen und Mitarbeiter und Angaben zu allfälligen Mitarbeiterbeteiligungsplänen,
-Angabe der Forderungen und Verpflichtungen gegenüber nahestehenden Personen,
-Angabe der wesentlichen Beteiligten,
-Angaben über die eigenen Kapitalanteile und die Zusammensetzung des
-Eigenkapitals,
-Angaben gemäss der Verordnung vom 20. November 201321 gegen
-übermässige Vergütungen bei börsenkotierten Aktiengesellschaften und
-Artikel 663c Absatz 3 OR22 für Banken, deren Beteiligungstitel kotiert
-sind,
-Darstellung der Fälligkeitsstruktur der Finanzinstrumente,
-Darstellung der Aktiven und Passiven aufgegliedert nach In- und Ausland gemäss Domizilprinzip,
-Aufgliederung des Totals der Aktiven nach Ländern bzw. Ländergruppen (Domizilprinzip),
-
-SR 221.331
-SR 220
+13. Angaben zur wirtschaftlichen Lage der eigenen Vorsorgeeinrichtungen,
+14. Darstellung der emittierten strukturierten Produkte,
 
 Bankenverordnung
 
 952.02
 
+15. Darstellung der ausstehenden Obligationenanleihen und Pflichtwandelanleihen,
+16. Darstellung der Wertberichtigungen und Rückstellungen sowie der Reserven für allgemeine Bankrisiken und ihrer Veränderungen im Laufe
+des Berichtsjahres,
+17. Darstellung des Gesellschaftskapitals,
+18. Anzahl und Wert von Beteiligungsrechten oder Optionen auf solche
+Rechte für alle Leitungs- und Verwaltungsorgane sowie für die Mitarbeiterinnen und Mitarbeiter und Angaben zu allfälligen Mitarbeiterbeteiligungsplänen,
+19. Angabe der Forderungen und Verpflichtungen gegenüber nahestehenden Personen,
+20. Angabe der wesentlichen Beteiligten,
+21. Angaben über die eigenen Kapitalanteile und die Zusammensetzung des
+Eigenkapitals,
+22. Angaben gemäss der Verordnung vom 20. November 201330 gegen
+übermässige Vergütungen bei börsenkotierten Aktiengesellschaften und
+Artikel 663c Absatz 3 OR31 für Banken, deren Beteiligungstitel kotiert
+sind,
+23. Darstellung der Fälligkeitsstruktur der Finanzinstrumente,
+24. Darstellung der Aktiven und Passiven aufgegliedert nach In- und Ausland gemäss Domizilprinzip,
+25. Aufgliederung des Totals der Aktiven nach Ländern bzw. Ländergruppen (Domizilprinzip),
 26. Aufgliederung des Totals der Aktiven nach Bonität der Ländergruppen
 (Risikodomizil),
 27. Darstellung der Aktiven und Passiven aufgegliedert nach den für die
 Bank wesentlichsten Währungen;
+
+30
+31
+
 j.
 
 Informationen zum Ausserbilanzgeschäft:
@@ -2099,6 +2268,16 @@ k.
 Informationen zur Erfolgsrechnung:
 32. Aufgliederung des Erfolges aus dem Handelsgeschäft und der FairValue-Option,
 33. Angabe eines wesentlichen Refinanzierungsertrags in der Position Zinsund Diskontertrag sowie von wesentlichen Negativzinsen,
+
+SR 221.331
+SR 220
+
+31
+
+952.02
+
+Banken und Sparkassen
+
 34. Aufgliederung des Personalaufwands,
 35. Aufgliederung des Sachaufwands,
 36. Erläuterungen zu wesentlichen Verlusten, ausserordentlichen Erträgen
@@ -2111,21 +2290,116 @@ dem Betriebsstättenprinzip,
 39. Darstellung von laufenden und latenten Steuern und Angabe des Steuersatzes,
 40. Angaben und Erläuterungen zum Ergebnis je Beteiligungsrecht bei kotierten Banken, deren Beteiligungstitel kotiert sind.
 
-31
+32
+
+Bankenverordnung
 
 952.02
-
-Banken und Sparkassen
-
 Anhang 2
 (Art. 68)
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…23
-
-23
+…32
 
 32
 
 Die Änderungen können unter AS 2014 1269 konsultiert werden.
+
+33
+
+952.02
+
+Banken und Sparkassen
+
+Anhang 333
+(Art. 2 Abs. 2 und 3)
+
+Kategorisierung der Banken
+Kategorie
+
+Kriterien (in CHF Mrd.)
+
+1
+
+Bilanzsumme
+Verwaltete Vermögen
+Privilegierte Einlagen
+Mindesteigenmittel
+
+2
+
+Bilanzsumme
+Verwaltete Vermögen
+Privilegierte Einlagen
+Mindesteigenmittel
+
+3
+
+Bilanzsumme
+Verwaltete Vermögen
+Privilegierte Einlagen
+Mindesteigenmittel
+
+4
+
+Bilanzsumme
+Verwaltete Vermögen
+Privilegierte Einlagen
+Mindesteigenmittel
+
+5
+
+Bilanzsumme
+Verwaltete Vermögen
+Privilegierte Einlagen
+Mindesteigenmittel
+
+33
+
+34
+
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+<
+<
+<
+<
+
+250
+1000
+30
+20
+100
+500
+20
+2
+15
+20
+0,5
+0,25
+1
+2
+0.1
+0,05
+1
+2
+0.1
+0,05
+
+Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
