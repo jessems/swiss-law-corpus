@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160603/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160603-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 3. Juni 2016)
+vom 18. November 2015 (Stand am 1. Juli 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -251,8 +251,8 @@ ABl. L 232 vom 5.8.2014, S. 5.
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 29. Jan. 2016 (AS 2016 475), vom 30. März 2016
 (AS 2016 1045), vom 31. März 2016 (AS 2016 1047), vom 21. April 2016
-(AS 2016 1203), vom 8. April 2016 (AS 2016 1179), vom 19. April 2016 (AS 2016 1201)
-und vom 27. Mai 2016, in Kraft seit 3. Juni 2016 (AS 2016 1661).
+(AS 2016 1203), vom 8. April 2016 (AS 2016 1179), vom 27. Mai 2016 (AS 2016 1661)
+und vom 21. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2261).
 
 4
 
@@ -667,8 +667,8 @@ Entscheidung 2007/777/EG der Kommission vom 29. November 2007
 zur Festlegung der Tiergesundheits- und Hygienebedingungen und der
 Musterveterinärbescheinigungen für die Einfuhr bestimmter Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für den
 menschlichen Verzehr aus Drittländern sowie zur Aufhebung der Entscheidung 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49; zuletzt
-geändert durch Durchführungsbeschluss (EU) 2016/41, ABl. L 11
-vom 16.1.2016, S. 8.
+geändert durch Durchführungsbeschluss (EU) 2016/887, ABl. L 148
+vom 4.6.2016, S. 6.
 
 46. Entscheidung
 2008/636/EG
@@ -816,7 +816,7 @@ aus denen das Verbringen bestimmter Tiere und bestimmten frischen
 Fleisches in die Europäische Union zulässig ist, und zur Festlegung
 der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
-(EU) 2016/535, ABl. L 89 vom 6.4.2016, S. 8.
+(EU) 2016/922, ABl. L 154 vom 11.6.2016, S. 21.
 
 60. Verordnung (EU)
 Nr. 605/2010

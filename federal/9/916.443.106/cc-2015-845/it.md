@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160603-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 3 giugno 2016)
+del 18 novembre 2015 (Stato 1° luglio 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -264,11 +264,11 @@ della GU L 195 del 2.6.2004, pag. 12.
 
 4
 
-Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
-14 gen. 2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475), del 30 mar. 2016
-(RU 2016 1045), del 31 mar. 2016 (RU 2016 1047), del 21 apr. 2016 (RU 2016 1203),
-dell’8 apr. 2016 (RU 2016 1179), del 19 apr. 2016 (RU 2016 1201) e del 27 mag. 2016, in
-vigore dal 3 giu. 2016 (RU 2016 1661).
+Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del 14 gen.
+2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475), del 30 mar. 2016 (RU 2016 1045),
+del 31 mar. 2016 (RU 2016 1047), del 21 apr. 2016 (RU 2016 1203), dell’8 apr. 2016
+(RU 2016 1179), del 27 mag. 2016 (RU 2016 1661) e del 21 giu. 2016, in vigore dal 1°
+lug. 2016 (RO 2016 2261).
 
 4
 
@@ -640,7 +640,7 @@ che definisce le condizioni sanitarie e di polizia sanitaria nonché i
 modelli dei certificati per le importazioni da paesi terzi di prodotti a
 base di carne e stomaci, vesciche e intestini trattati destinati al
 consumo umano e abroga la decisione 2005/432/CE, GU L 312 del
-30.11.2007, pag. 49; modificata da ultimo dalla decisione di esecuzione (UE) 2016/41, GU L 11 del 16.1.2016, pag. 8.
+30.11.2007, pag. 49; modificata da ultimo dalla decisione di esecuzione (UE) 2016/887, GU L 148 del 4.6.2016, pag. 6.
 
 46. Decisione
 2008/636/CE
@@ -769,8 +769,8 @@ n. 206/2010
 parti autorizzati a introdurre nell’Unione europea determinati animali
 e carni fresche e che definisce le condizioni di certificazione
 veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
-regolamento di esecuzione (UE) 2016/535, GU L 89 del 6.4.2016,
-pag. 8.
+regolamento di esecuzione (UE) 2016/922, GU L 154 dell’11.6.2016,
+pag. 21.
 60. Regolamento (UE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
 n. 605/2010
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte
