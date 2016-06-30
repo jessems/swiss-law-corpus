@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/23115/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/23116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -284,14 +284,17 @@ Personal.
 Beratungszwecken an das Amt für Personal und Organisation oder an die
 entsprechende Fachstelle wenden und gegebenenfalls um eine Unterredung
 ersuchen, insbesondere im Falle der Auflösung des Dienstverhältnisses.
-3 Die Bestimmungen über den Schutz vor sexueller Belästigung und
-Mobbing sowie über den Sozialfonds bleiben im Übrigen vorbehalten.
+
 6
 
 Staatspersonal – R
 
 122.70.11
 
+3 Die Verordnung über Mobbing und zwischenmenschliche Probleme am
+
+Arbeitsplatz sowie die Bestimmungen über den Sozialfonds bleiben im
+Übrigen vorbehalten.
 3. KAPITEL
 Anstellungsverfahren
 Art. 14
@@ -340,7 +343,15 @@ Das Amt für Personal und Organisation erstellt eine Liste der
 Personalvermittlungsunternehmen, deren Dienste die Anstellungsbehörden
 gemäss Absatz 2 in Anspruch nehmen können; es legt im Einvernehmen
 mit diesen Unternehmen die Bedingungen fest.
+
+7
+
+Staatspersonal – R
+
+122.70.11
+
 2
+
 Will
 eine
 Anstellungsbehörde
@@ -351,12 +362,6 @@ Personalvermittlungsunternehmens in Anspruch nehmen, so hat sie dazu
 die Stellungnahme des Amtes für Personal und Organisation einzuholen.
 Nimmt eine Anstellungsbehörde regelmässig die Dienste eines bestimmten
 Vermittlungsunternehmens in Anspruch, zu dem das Amt für Personal und
-7
-
-Staatspersonal – R
-
-122.70.11
-
 Organisation bereits Stellung genommen hat, genügt es, das Amt jeweils
 darüber zu informieren.
 3 Für besondere Funktionen erstellen die betreffenden Anstellungsbehörden
@@ -365,11 +370,8 @@ zusammenarbeiten und legen auch die Bedingungen fest. Sie übermitteln
 diese Listen dem Amt für Personal und Organisation.
 4 Die Mehrkosten gehen zu Lasten des Budgets der Anstellungsbehörde.
 Art. 17
-
 c) Ausschreibung
-
 1 Eine Stelle wird ausgeschrieben, sobald der Zeitpunkt bestimmt ist, ab
-
 dem sie frei ist.
 2 Die Ausschreibung erfolgt in Form eines Inserates, das insbesondere die
 zu besetzende Stelle, die Anforderungen der Stelle und die Bewerbungsfrist
@@ -404,6 +406,12 @@ geografischen Abdeckung, dem Kreis der Leserinnen und Leser, der
 Erscheinungshäufigkeit und den Kosten ausgewählt.
 3 Die interne Stellenausschreibung, die sich an das gesamte Personal
 richtet, erfolgt über Internet/Intranet und per Rundschreiben. Ist die interne
+8
+
+Staatspersonal – R
+
+122.70.11
+
 Stellenausschreibung
 auf
 eine
@@ -418,19 +426,9 @@ Verwaltungseinheiten
 über
 die
 Stellenausschreibung informiert.
-8
-
-Staatspersonal – R
-
 Art. 19
-
-122.70.11
-
 e) Bewerbungen
-
-1
-
-Die Bewerbungen sind an die jeweilige Anstellungsbehörde oder ihre
+1 Die Bewerbungen sind an die jeweilige Anstellungsbehörde oder ihre
 Fachstelle zu richten. Die jeweilige Empfängerin erstellt eine Liste der
 Bewerbungen.
 2 Über Internet/Intranet eingereichte Bewerbungen werden nur dann
@@ -465,25 +463,29 @@ mit. Sie nehmen dazu Stellung.
 die Auswahl von Bewerberinnen und Bewerbern spezialisiert ist, findet
 Artikel 16 sinngemäss Anwendung.
 Art. 21
+
 b) Höhere Kader und besondere Funktionen (Art. 26 StPG)
+
 1 Bei der Prüfung einer Bewerbung für eine höhere Kaderfunktion werden
+
 ein zusätzlicher Eignungstest (beispielsweise Persönlichkeitstest) sowie
 eine Sicherheitskontrolle vorgenommen. Das Amt für Personal und
 Organisation erlässt die Richtlinien für den Ablauf des zusätzlichen
 Eignungstests und für die Sicherheitskontrolle, die die Grundsätze des
 Datenschutzes einhalten müssen.
-2 Zusätzlich zu den in Absatz 1 vorgesehenen Fällen kann die
-Anstellungsbehörde nach Stellungnahme des Amtes für Personal und
-Organisation bei der Prüfung der Bewerbung einen Eignungstest
-vornehmen, wenn es die Funktion erfordert.
 9
 
 Staatspersonal – R
 
 122.70.11
 
-3 Zusätzlich zu den in Absatz 1 vorgesehenen Fällen wird bei der Prüfung
+2
 
+Zusätzlich zu den in Absatz 1 vorgesehenen Fällen kann die
+Anstellungsbehörde nach Stellungnahme des Amtes für Personal und
+Organisation bei der Prüfung der Bewerbung einen Eignungstest
+vornehmen, wenn es die Funktion erfordert.
+3 Zusätzlich zu den in Absatz 1 vorgesehenen Fällen wird bei der Prüfung
 der Bewerbungen für eine Funktion, die bezüglich Staatssicherheit oder in
 finanzieller Hinsicht besonderen Risiken ausgesetzt ist, eine
 Sicherheitskontrolle vorgenommen.
@@ -519,17 +521,15 @@ gesetzeskonform ist.
 Organisation den Staatsrat.
 4 Mit der Zustimmung der betroffenen Personen übermittelt die
 Anstellungsbehörde dem Amt für Personal und Organisation die
-Bewerbungsunterlagen von höchstens drei der abgewiesenen Personen, die
-für den Staat als Arbeitgeber von Interesse sein könnten.
-
 10
 
 Staatspersonal – R
 
 122.70.11
 
+Bewerbungsunterlagen von höchstens drei der abgewiesenen Personen, die
+für den Staat als Arbeitgeber von Interesse sein könnten.
 5
-
 Nach Abschluss des Anstellungsverfahrens informiert die
 Anstellungsbehörde oder ihre Fachstelle die nicht berücksichtigten
 Bewerberinnen und Bewerber.
@@ -563,9 +563,7 @@ der Vertrag aufgrund übereinstimmender Willenserklärungen als
 abgeschlossen. In der Regel bestätigt die Anstellungsbehörde den Vertrag
 einige Tage nach Vertragsabschluss schriftlich.
 Art. 24
-
 Inhalt des schriftlichen Vertrags (Art. 30 StPG)
-
 Der schriftliche Vertrag führt namentlich auf:
 a) die ausgeübte Funktion und die Dienststelle, der die Mitarbeiterin oder
 der Mitarbeiter zugeteilt ist;
@@ -577,14 +575,14 @@ e) die Gehaltsklasse und -stufe;
 f) das Ferienguthaben für das laufende Jahr;
 g) die Dauer der Probezeit und das Datum der Gewährung der nächsten
 jährlichen Gehaltserhöhung;
-h) die Verpflichtung, den Gesundheitsfragebogen auszufüllen und sich
-gegebenenfalls einer ergänzenden ärztlichen Untersuchung zu
 11
 
 Staatspersonal – R
 
 122.70.11
 
+h) die Verpflichtung, den Gesundheitsfragebogen auszufüllen und sich
+gegebenenfalls einer ergänzenden ärztlichen Untersuchung zu
 unterziehen, sowie den Vorbehalt der Folgen der Ergebnisse des
 Fragebogens und des Befundes der ergänzenden ärztlichen
 Untersuchung;
@@ -605,10 +603,15 @@ Staatspersonals (die Pensionskasse) erstellten Gesundheitsfragebogens, der
 der Bewerberin oder dem Bewerber spätestens mit dem Anstellungsvertrag
 zugestellt wird.
 Art. 26
+
 b) Durchführung (Art. 28 StPG)
+
 1 Die angestellte Person füllt den Gesundheitsfragebogen aus und schickt
+
 ihn dann an die Vertrauensärztin oder den Vertrauensarzt des Staates.
+
 2 Die Vertrauensärztin oder der Vertrauensarzt bestimmt innert Monatsfrist
+
 nach Erhalt des Fragebogens, ob eine ergänzende ärztliche Untersuchung
 erforderlich ist und ob die angestellte Person die vorgesehene Tätigkeit
 ausüben kann. Sie oder er teilt den Befund der Anstellungsbehörde, der
@@ -617,15 +620,15 @@ Pensionskasse und der angestellten Person mit.
 oder einem Arzt für Allgemeinmedizin, Innere Medizin oder Chirurgie
 freier Wahl mit einer Bewilligung zur Berufsausübung im Kanton Freiburg.
 Art. 27
+
 c) Unzureichender Gesundheitszustand (Art. 28 StPG)
+
+1
+
 Erlaubt es der Gesundheitszustand der angestellten Person nicht, die
 vorgesehene Tätigkeit auf Dauer auszuüben, so wird der Vertrag hinfällig.
 2 Die Anstellungsbehörde informiert die angestellte Person umgehend auf
 schriftlichem Wege.
-3 Die Wirkungen der Anstellung erlöschen nach Erhalt dieser Mitteilung
-oder, falls die angestellte Person ihre Stelle bereits angetreten hat, am Ende
-der auf den Erhalt der Mitteilung folgenden Woche.
-1
 
 12
 
@@ -633,9 +636,11 @@ Staatspersonal – R
 
 122.70.11
 
-4
+3 Die Wirkungen der Anstellung erlöschen nach Erhalt dieser Mitteilung
 
-Eine Falschangabe zum Gesundheitszustand gilt als wichtiger
+oder, falls die angestellte Person ihre Stelle bereits angetreten hat, am Ende
+der auf den Erhalt der Mitteilung folgenden Woche.
+4 Eine Falschangabe zum Gesundheitszustand gilt als wichtiger
 Entlassungsgrund im Sinne von Artikel 44 StPG und von Artikel 32 dieses
 Reglements.
 4. KAPITEL
@@ -673,18 +678,16 @@ oder den Mitarbeiter. Diese kann von der Dienstchefin oder dem Dienstchef
 oder von der Anstellungsbehörde erteilt werden. Die schriftliche
 Verwarnung führt klar die festgestellten Mängel auf und setzt eine
 angemessene Frist für deren Behebung. Wurden im Anschluss an die
-Personalbeurteilung Begleitmassnahmen oder Massnahmen zur Ausbildung
-der Mitarbeiterin oder des Mitarbeiters getroffen, so wird dies in der
-Verwarnung erwähnt.
 13
 
 Staatspersonal – R
 
 122.70.11
 
-3
-
-Nach Ablauf der in der Verwarnung gesetzten Frist wird eine neue
+Personalbeurteilung Begleitmassnahmen oder Massnahmen zur Ausbildung
+der Mitarbeiterin oder des Mitarbeiters getroffen, so wird dies in der
+Verwarnung erwähnt.
+3 Nach Ablauf der in der Verwarnung gesetzten Frist wird eine neue
 Personalbeurteilung durchgeführt. Zeigt sich dabei, dass die festgestellten
 Mängel weiter bestehen, so leitet die Anstellungsbehörde das
 Kündigungsverfahren ein.
@@ -697,7 +700,9 @@ betreffenden Mitarbeiterin oder dem betreffenden Mitarbeiter eine Frist,
 innerhalb der sie oder er das Dossier einsehen und Bemerkungen dazu
 anbringen kann.
 Art. 30
+
 b) Entscheid
+
 Nach Ablauf der Frist für die Einsichtnahme fällt die Anstellungsbehörde
 ihren Entscheid. Der Entscheid kann bestehen:
 a) in einer Kündigung mit einer Kündigungsfrist von drei Monaten auf das
@@ -723,15 +728,17 @@ Kündigungsfrist auf das Ende eines Monats im folgenden Jahr.
 abgeschlossen, so ist die vorzeitige ordentliche Kündigung nur dann
 möglich, wenn dies im Vertrag ausdrücklich vorgesehen ist und die
 Kündigung gemäss den Artikeln 29 und 30 erfolgt.
-4 Das Dienstverhältnis des Personals im Stundenlohn endet automatisch
-zum im Vertrag vereinbarten Zeitpunkt. Bei einem ausnahmsweise für eine
-unbefristete Dauer abgeschlossenen Vertrag gemäss Artikel 1 Abs. 3 in fine
 14
 
 Staatspersonal – R
 
 122.70.11
 
+4 Das Dienstverhältnis des Personals im Stundenlohn
+
+endet automatisch
+zum im Vertrag vereinbarten Zeitpunkt. Bei einem ausnahmsweise für eine
+unbefristete Dauer abgeschlossenen Vertrag gemäss Artikel 1 Abs. 3 in fine
 kann das Dienstverhältnis unter Einhaltung der Kündigungsfristen nach
 Absatz 2 jederzeit aufgelöst werden. Ab dem 10. Dienstjahr kann mit einer
 Kündigungsfrist von drei Monaten auf das Ende eines Monats gekündigt
@@ -772,12 +779,11 @@ vollständige
 oder
 teilweise
 Abschaffung
-einer
-im
 Anstellungsvertrag garantierten Stelle;
-b) die dauerhafte und wesentliche Änderung des Pflichtenhefts der
-Inhaberin oder des Inhabers einer im Anstellungsvertrag garantierten
-Stelle;
+
+einer
+
+im
 
 15
 
@@ -785,6 +791,9 @@ Staatspersonal – R
 
 122.70.11
 
+b) die dauerhafte und wesentliche Änderung des Pflichtenhefts der
+Inhaberin oder des Inhabers einer im Anstellungsvertrag garantierten
+Stelle;
 c) die Abschaffung einer nicht garantierten Stelle, wenn sie nach sieben
 aufeinander folgenden, von der Inhaberin oder vom Inhaber dieser
 Stelle geleisteten Dienstjahren erfolgt;
@@ -827,16 +836,17 @@ Zeitpunkt
 der
 Stellenabschaffung weniger als 30 Jahre alt ist oder weniger als 3
 Dienstjahre geleistet hat;
-b) das dreifache Monatsgehalt (einschliesslich 13. Monatsgehalt), sofern
-die Mitarbeiterin oder der Mitarbeiter zum Zeitpunkt der
-Stellenabschaffung zwischen dem vollendeten 30. und dem 40.
-Altersjahr steht;
+
 16
 
 Staatspersonal – R
 
 122.70.11
 
+b) das dreifache Monatsgehalt (einschliesslich 13. Monatsgehalt), sofern
+die Mitarbeiterin oder der Mitarbeiter zum Zeitpunkt der
+Stellenabschaffung zwischen dem vollendeten 30. und dem 40.
+Altersjahr steht;
 c) das fünffache Monatsgehalt (einschliesslich 13. Monatsgehalt), sofern
 die Mitarbeiterin oder der Mitarbeiter zum Zeitpunkt der
 Stellenabschaffung zwischen dem vollendeten 40. und dem 50.
@@ -876,20 +886,18 @@ Freiwillige Pensionierung (Art. 50 StPG)
 a) Grundsatz
 1 Im Einverständnis mit der Anstellungsbehörde kann die Mitarbeiterin
 oder der Mitarbeiter teilweise in den Ruhestand treten, sofern der
-Mindestbeschäftigungsgrad beim Staat weiterhin 40 % beträgt. Die
-Teilpensionierung kann in zwei Schritten erfolgen, wobei jedoch der
-Mindestbeschäftigungsgrad einzuhalten ist. Im Interesse des Arbeitgebers
-kann im Einvernehmen mit der Mitarbeiterin oder dem Mitarbeiter ein
-Mindestbeschäftigungsgrad von weniger als 40 % vereinbart werden.
 17
 
 Staatspersonal – R
 
 122.70.11
 
-2
-
-Bei vollständiger Pensionierung oder von der Anstellungsbehörde
+Mindestbeschäftigungsgrad beim Staat weiterhin 40 % beträgt. Die
+Teilpensionierung kann in zwei Schritten erfolgen, wobei jedoch der
+Mindestbeschäftigungsgrad einzuhalten ist. Im Interesse des Arbeitgebers
+kann im Einvernehmen mit der Mitarbeiterin oder dem Mitarbeiter ein
+Mindestbeschäftigungsgrad von weniger als 40 % vereinbart werden.
+2 Bei vollständiger Pensionierung oder von der Anstellungsbehörde
 genehmigter Teilpensionierung beteiligt sich der Staat an der
 Rückerstattung des von der Pensionskasse des Staatspersonals gewährten
 AHV-Vorschusses, sofern die Mitarbeiterin oder der Mitarbeiter
@@ -919,32 +927,25 @@ oder den Mitarbeiter vorteilhafter aus, werden jedoch diese berücksichtigt.
 6 Die Zahlungsmodalitäten für die Beteiligung an der Rückerstattung des
 AHV-Vorschusses an die Pensionskasse des Staates werden in der
 Gesetzgebung über die Pensionskasse des Staatspersonals festgelegt.
-Art. 37b
-
-c) Wiederanstellung
-
+Art. 37b c) Wiederanstellung
 1 Liegt es im Interesse des Arbeitgebers, namentlich bei Personalmangel,
-
 können Mitarbeiterinnen und Mitarbeiter im vollständigen oder teilweisen
-Ruhestand mit ihrem Einverständnis für eine befristete Dauer wieder
-angestellt werden.
-2 Entspricht die wiederaufgenommene Arbeitstätigkeit mehr als einer
-1-monatigen Vollzeitbeschäftigung pro Kalender- oder Schuljahr, so wird
-das Gehalt der Mitarbeiterin oder des Mitarbeiters in der Regel um
 18
 
 Staatspersonal – R
 
 122.70.11
 
+Ruhestand mit ihrem Einverständnis für eine befristete Dauer wieder
+angestellt werden.
+2 Entspricht die wiederaufgenommene Arbeitstätigkeit mehr als einer
+1-monatigen Vollzeitbeschäftigung pro Kalender- oder Schuljahr, so wird
+das Gehalt der Mitarbeiterin oder des Mitarbeiters in der Regel um
 denjenigen Betrag gekürzt, welcher der vor der Wiederanstellung
 festgelegten Beteiligung des Staates an der Rückerstattung des AHVVorschusses entspricht.
 Art. 38
-
 Höchstalter (Art. 51 StPG)
-
 1 Das Höchstalter für die Pensionierung beträgt 65 Jahre. Der Absatz 2
-
 bleibt vorbehalten.
 2 Die Mitarbeiterin oder der Mitarbeiter kann beantragen, über das
 Höchstalter von 65 Jahren hinaus bis zum 67. Altersjahr im Dienst zu
@@ -976,16 +977,16 @@ Staat die gleichen Leistungen aus wie nach Absatz 2. Die Beteiligung an
 der Rückerstattung des AHV-Vorschusses beträgt bei einer Vollzeitstelle
 jedoch 100 % der maximalen AHV-Rente. Diese Leistungen ersetzen die
 Entschädigung nach Artikel 34.
-5 Bei teilweiser Versetzung in den Ruhestand werden die Leistungen des
-Staates in jedem Fall im Verhältnis zum entsprechenden Prozentsatz
-angepasst.
-
 19
 
 Staatspersonal – R
 
 122.70.11
 
+5 Bei teilweiser Versetzung in den Ruhestand werden die Leistungen des
+
+Staates in jedem Fall im Verhältnis zum entsprechenden Prozentsatz
+angepasst.
 5. KAPITEL
 Arbeitszeit und Arbeitsabwesenheit
 1. Arbeitsdauer (Art. 58 StPG)
@@ -1006,10 +1007,10 @@ Wöchentliche freie Tage (Art. 58 StPG)
 
 1 Die wöchentlichen freien Tage sind der Samstag und der Sonntag.
 2 Wenn die Funktion der Mitarbeiterin oder des Mitarbeiters es erfordert
-
 und das Pflichtenheft es vorsieht, können andere, in der Regel aufeinander
 folgende Wochentage zu freien Tagen bestimmt werden; mindestens einmal
 pro Monat muss darunter der Sonntag sein.
+
 Art. 43
 
 Dienstfreie Tage (Art. 58 StPG)
@@ -1022,20 +1023,17 @@ b) der 2. Januar, der Ostermontag, der Pfingstmontag, der 26. Dezember
 und die Nachmittage des 1. Mais und des 24. Dezembers.
 2 Fallen Weihnachten und Neujahr auf einen Dienstag oder Samstag, so
 sind die Vortage dieser beiden Feiertage dienstfrei.
-3 Am Vortag der Feiertage ist um 16 Uhr Dienstschluss.
-
 20
 
 Staatspersonal – R
 
-Art. 44
-
 122.70.11
 
+3 Am Vortag der Feiertage ist um 16 Uhr Dienstschluss.
+
+Art. 44
 b) Arbeit während der dienstfreien Tage (Art. 58 StPG)
-
 1 Die Mitarbeiterinnen und Mitarbeiter, deren Funktion es erfordert und
-
 deren Pflichtenheft es vorsieht, können verpflichtet werden, einen Teil ihrer
 ordentlichen Arbeitszeit während der dienstfreien Tage zu leisten.
 2 Die während einem ganzen oder halben dienstfreien Tag geleistete Arbeit
@@ -1064,8 +1062,11 @@ Wenn die Funktion es erfordert und das Pflichtenheft es vorsieht, kann die
 Arbeitszeit der Mitarbeiterin oder dem Mitarbeiter gänzlich vorgeschrieben
 werden.
 Art. 47
+
 Nachtdienst (Art. 58 StPG)
+
 1 Die Mitarbeiterinnen und Mitarbeiter, deren Funktion es erfordert und
+
 deren Pflichtenheft es vorsieht, können verpflichtet werden, einen Teil ihrer
 ordentlichen Arbeitszeit als Nachtdienst zu leisten.
 2 Als Nachtdienst wird jene Arbeit bezeichnet, die zwischen 20 Uhr und 6
@@ -1075,7 +1076,6 @@ mit den bundesgesetzlichen Vorschriften festgelegt und tritt schrittweise in
 Kraft, und zwar bis spätestens am 1. Januar 2012.
 4 Die besonderen Bestimmungen für gewisse Personalkategorien bleiben
 vorbehalten.
-
 21
 
 Staatspersonal – R
@@ -3197,41 +3197,32 @@ Wildhüter-Fischereiaufseher (Art. 137)
 
 Index November 2007
 
-Reglement vom 10. Juli 1985 für das Staatspersonal (StPR)
-Bestimmungen, die bis zum Inkrafttreten der Verordnungen über die
-Weiterbildung und über die Einführung eines Systems zur Förderung von
-Erfindungen und Vorschlägen des Personals weitergelten (Art. 156 Abs. 1
-StPR)
-
 61
 
 Staatspersonal – R
 
 122.70.11
 
+Reglement vom 10. Juli 1985 für das Staatspersonal (StPR)
+Bestimmungen, die bis zum Inkrafttreten der Verordnungen über die
+Weiterbildung und über die Einführung eines Systems zur Förderung von
+Erfindungen und Vorschlägen des Personals weitergelten (Art. 156 Abs. 1
+StPR)
 [IX. KAPITEL
 Verschiedene Bestimmungen]
 6. Berufliche Fortbildung (Art. 48 StPG)
 Art. 135–142
 …
 7. Erfindungen und Verbesserungsvorschläge
-Art. 143
-
-Erfindungen
-
+Art. 143 Erfindungen
 1 Für Erfindungen von Mitarbeitern ist Artikel 332 des Obligationenrechts
-
 sinngemäss anwendbar.
 2 Ist eine Erfindung im Sinne von Artikel 332 Abs. 1 des
 Obligationenrechts für den Staat von erheblicher wirtschaftlicher
 Bedeutung, so gewährt der Staatsrat dem Erfinder darüber hinaus eine
 angemessene Vergütung.
-Art. 144
-
-Anregungen
-
+Art. 144 Anregungen
 1 Macht ein Mitarbeiter eine Anregung, die geeignet ist, die Methoden oder
-
 Arbeitsmittel einer Dienststelle dauernd und vorteilhaft zu verändern, so
 kann ihm eine angemessene Belohnung gewährt werden.
 2 Der Staatsrat entscheidet über deren Gewährung und den Betrag.
