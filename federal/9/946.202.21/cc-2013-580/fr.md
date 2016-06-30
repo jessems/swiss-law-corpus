@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/580"
 title: "Ordonnance du 21 août 2013 sur le contrôle des produits chimiques utilisables à des fins civiles et militaires (Ordonnance sur le contrôle des produits chimiques, OCPCh)"
 short: "OCPCh"
 lang: "fr"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20150301-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le contrôle des produits chimiques utilisables
 946.202.21
 
 (Ordonnance sur le contrôle des produits chimiques, OCPCh)
-du 21 août 2013 (Etat le 1er mars 2015)
+du 21 août 2013 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 4, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle des biens1,
@@ -117,8 +117,8 @@ en dernier.
 
 Art. 3
 
-Représentations diplomatiques ou consulaires
-et organisations internationales
+Représentations diplomatiques ou consulaires et organisations
+internationales
 
 Les livraisons en provenance de représentations diplomatiques ou consulaires, ou
 d’organisations internationales sises en Suisse ou dans la Principauté de Liechtenstein et les livraisons qui leur sont destinées sont assimilées respectivement, selon la
@@ -129,40 +129,51 @@ Chapitre 2
 
 Compétences
 
-Art. 4
+Art. 44
 
 Permis
 
-1 Les permis prévus à l’art. 11 sont délivrés par le Conseil fédéral sur proposition du
+1 Le Conseil fédéral délivre les permis prévus à l’art. 11 sur proposition du DEFR.
+2 Le Secrétariat d’Etat à l’économie (SECO) autorise les demandes de permis indi-
 
-DEFR.
-2 Les autres permis sont délivrés par le Secrétariat d’Etat à l’économie (SECO).
-3 Pour l’examen matériel des demandes de permis, le SECO peut faire appel à
+viduels lorsque rien n’indique qu’il existe un motif de refus selon l’art. 6 de la loi du
+13 décembre 1996 sur le contrôle des biens (LCB) ou l’art. 20, al. 1, de la présente
+ordonnance.
+3 Il rejette les demandes de permis lorsqu’il existe un motif de refus visé à l’art. 6
 
-d’autres services fédéraux, notamment au Laboratoire Spiez, ainsi qu’à des organisations ou associations spécialisées et à des experts.
-4 Pour les demandes de grande importance, en particulier politique, le SECO décide
+LCB ou à l’art. 20 de la présente ordonnance.
 
-en accord avec les services compétents du Département fédéral des affaires étrangères (DFAE), du Département fédéral de la défense, de la protection de la popula3
+3
+4
 
 2
 
 RS 0.515.08
+Nouvelle teneur selon le ch. 3 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens,
+en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
 
 O sur le contrôle des produits chimiques
 
 946.202.21
 
-tion et des sports (DDPS) et du Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC), après avoir consulté le Service
-de renseignement de la Confédération (SRC).
-5 Faute d’accord, le Conseil fédéral tranche sur proposition du DEFR.
+4 Pour l’examen matériel des demandes de permis, il peut faire appel à d’autres
 
+services fédéraux, notamment au Laboratoire Spiez, ainsi qu’à des organisations
+spécialisées, des associations professionnelles et à des experts.
+5 Dans tous les autres cas, il décide en accord avec les services compétents du
+
+Département fédéral des affaires étrangères (DFAE), du Département fédéral de la
+défense, de la protection de la population et des sports et du Département fédéral de
+l’environnement, des transports, de l’énergie et de la communication, après avoir
+consulté le Service de renseignement de la Confédération. Faute d’accord, le Conseil
+fédéral tranche sur proposition du DEFR.
 Art. 5
 
 Déclarations
 
 1 Le Laboratoire Spiez collecte les déclarations prévues par la présente ordonnance,
 
-les examine selon les instructions du SECO et les classe conformément à la CAC4.
+les examine selon les instructions du SECO et les classe conformément à la CAC5.
 2 Il fixe le délai dans lequel les déclarations doivent être présentées et établit les
 
 formulaires nécessaires.
@@ -170,12 +181,12 @@ Art. 6
 
 Autorité nationale CAC
 
-1 La mise en œuvre de la CAC5 en Suisse incombe à un groupe de travail interne à
+1 La mise en œuvre de la CAC6 en Suisse incombe à un groupe de travail interne à
 
 l’administration (désigné par «Autorité nationale CAC»).
 2 L’Autorité nationale CAC est le point de contact national de l’Organisation pour
 
-l’interdiction des armes chimiques (OIAC)6 conformément à l’art. VII, par. 4, CAC,
+l’interdiction des armes chimiques (OIAC)7 conformément à l’art. VII, par. 4, CAC,
 des Etats parties, des associations et des entreprises concernées par les obligations de
 la CAC en matière de permis, de déclaration ou d’inspection.
 3 Elle compte également des représentants du SECO, de l’Etat-major de l’armée et
@@ -200,14 +211,9 @@ intermédiaires ou de sous-produits
 intermédiaires ou de sous-produits sont interdits. Font exception les produits chimiques du tableau 1 qui apparaissent sous la forme de produits intermédiaires et qui
 continuent de réagir à une vitesse telle qu’il n’est pas possible de les isoler même en
 cas de modification ou d’interruption du processus.
-2 Si un produit chimique du tableau 1 apparaît sous la forme d’un sous-produit
-
-inévitable et que sa concentration totale est inférieure à 0,5 % en poids, la quantité
-est considérée comme nulle.
-
-4
 5
 6
+7
 
 RS 0.515.08
 RS 0.515.08
@@ -216,12 +222,17 @@ www.opcw.org
 3
 
 946.202.21
-Art. 8
 
 Commerce extérieur
 
-Interdiction d’importer et d’exporter des produits chimiques
-du tableau 1
+2 Si un produit chimique du tableau 1 apparaît sous la forme d’un sous-produit
+
+inévitable et que sa concentration totale est inférieure à 0,5 % en poids, la quantité
+est considérée comme nulle.
+Art. 8
+
+Interdiction d’importer et d’exporter des produits chimiques du
+tableau 1
 
 1 L’importation
 
@@ -241,8 +252,8 @@ Interdiction de réexporter des produits chimiques du tableau 1
 La réexportation de produits chimiques du tableau 1 est interdite.
 Art. 10
 
-Interdiction d’importer et d’exporter des produits chimiques
-du tableau 2
+Interdiction d’importer et d’exporter des produits chimiques du
+tableau 2
 
 1 L’importation
 
@@ -284,18 +295,18 @@ Produits chimiques du tableau 1
 leau 1 requièrent un permis.
 2 Le permis peut être délivré:
 
-a.
-
 4
+
+O sur le contrôle des produits chimiques
+
+946.202.21
+
+a.
 
 à des fins de recherche, à des fins médicales ou pharmaceutiques ou à des
 fins de protection dans une usine étatique à petite échelle;
 
-O sur le contrôle des produits chimiques
-
 b.
-
-946.202.21
 
 à des fins de recherche ou à des fins médicales ou pharmaceutiques dans des
 usines, pour autant que la quantité totale par usine ne dépasse pas 10 kg par
@@ -328,7 +339,7 @@ a.
 
 b.
 
-à des fins de protection dans une usine de l’administration fédérale centrale.7
+à des fins de protection dans une usine de l’administration fédérale centrale.8
 
 Art. 12
 
@@ -360,11 +371,8 @@ du tableau 1, quelle que soit leur concentration.
 
 inévitable et que sa concentration totale est inférieure à 0,5 % en poids, la quantité
 est considérée comme nulle.
-3 La demande visée à l’al. 1 doit être présentée au SECO au plus tard 40 jours avant
 
-l’importation ou l’exportation, et contenir les indications suivantes:
-
-7
+8
 
 Introduit par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
 (RO 2015 517).
@@ -375,10 +383,13 @@ Introduit par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 
 
 Commerce extérieur
 
+3 La demande visée à l’al. 1 doit être présentée au SECO au plus tard 40 jours avant
+
+l’importation ou l’exportation, et contenir les indications suivantes:
 a.
 
 la désignation chimique, y compris le numéro du Chemical Abstract Service
-(numéro CAS)8, et la quantité exacte du produit chimique;
+(numéro CAS)9, et la quantité exacte du produit chimique;
 
 b.
 
@@ -423,7 +434,7 @@ c.
 de mélanges contenant des produits chimiques du tableau 2B, pour autant
 que leur proportion soit inférieure à 30 % en poids.
 
-2 …9
+2 …10
 3 Le SECO peut exiger du requérant une confirmation que le produit chimique ne
 
 sera pas réexporté.
@@ -446,8 +457,7 @@ leur proportion soit inférieure à 30 % en poids.
 
 2 En cas d’exportation vers un Etat non partie, la demande doit être présentée au
 
-SECO, accompagnée d’un certificat de l’Etat destinataire, qui doit contenir les indications suivantes:10
-8
+SECO, accompagnée d’un certificat de l’Etat destinataire, qui doit contenir les indications suivantes:11
 9
 10
 
@@ -456,8 +466,6 @@ SECO, accompagnée d’un certificat de l’Etat destinataire, qui doit contenir
 Numéro attribué par le Chemical Abstract Service (www.cas.org) pour identifier les
 substances.
 Abrogé par le ch. I de l’O du 28 janv. 2015, avec effet au 1er mars 2015 (RO 2015 517).
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 517).
 
 O sur le contrôle des produits chimiques
 
@@ -479,10 +487,10 @@ une description détaillée de l’utilisation prévue du produit chimique;
 d.
 
 une confirmation que le produit chimique ne sera utilisé qu’à des fins non
-interdites par la CAC11;
+interdites par la CAC12;
 
-e.12 une confirmation que le produit chimique ne sera pas réexporté.
-3 …13
+e.13 une confirmation que le produit chimique ne sera pas réexporté.
+3 …14
 
 Art. 16
 
@@ -504,7 +512,7 @@ Exportation exempte de permis
 1 Quiconque
 
 exporte des produits chimiques relevant des chap. 28 à 30
-(nos 3002.1000–9000 du tarif), 34, 36 à 40 et 81 du tarif des douanes14 et dont
+(nos 3002.1000–9000 du tarif), 34, 36 à 40 et 81 du tarif des douanes15 et dont
 l’exportation ne requiert pas de permis est tenu de faire figurer la mention «exempt
 de permis» dans la déclaration d’exportation.
 2 Sur
@@ -531,7 +539,10 @@ l’introduction sur le territoire douanier. Dans des cas dûment motivés et ap
 12
 13
 14
+15
 
+Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
+(RO 2015 517).
 RS 0.515.08
 Introduite par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
 (RO 2015 517).
@@ -546,7 +557,7 @@ Commerce extérieur
 
 4 Le SECO interdit le transit s’il y a des raisons de supposer qu’il contrevient à la
 
-CAC15.
+CAC16.
 5 La sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de grande
 
 consommation ou d’un dépôt franc sous douane est assimilée au transit.
@@ -565,12 +576,12 @@ le SECO.
 2 Les certificats fournis par l’Etat destinataire en application des art. 13, al. 4, et 15,
 
 al. 2, peuvent être rédigés en allemand, en français, en italien ou en anglais. Les
-traductions à partir d’autres langues doivent être accompagnées d’une authentification officielle.16
+traductions à partir d’autres langues doivent être accompagnées d’une authentification officielle.17
 Art. 20
 
 Refus de permis
 
-1 Le permis n’est pas délivré si l’activité envisagée est contraire à la CAC17.
+1 Le permis n’est pas délivré si l’activité envisagée est contraire à la CAC18.
 2 La licence générale d’exportation (LG) n’est pas délivrée si le requérant ou un
 
 membre de ses organes a fait l’objet, au cours des deux années précédant la présentation de la demande, d’une condamnation exécutoire prononcée pour infraction:
@@ -581,9 +592,9 @@ a.
 b.
 
 aux dispositions en matière d’exportation, d’importation ou de transit de la
-loi fédérale du 13 décembre 1996 sur le matériel de guerre18, de la loi du
-21 mars 2003 sur l’énergie nucléaire19 ou de la loi fédérale du 25 juin 1982
-sur les mesures économiques extérieures20.
+loi fédérale du 13 décembre 1996 sur le matériel de guerre19, de la loi du
+21 mars 2003 sur l’énergie nucléaire20 ou de la loi fédérale du 25 juin 1982
+sur les mesures économiques extérieures21.
 
 Art. 21
 
@@ -595,14 +606,13 @@ ayant son domicile ou un établissement sur le territoire douanier suisse ou dan
 enclave douanière suisse pour l’importation de produits chimiques mentionnés dans
 les tableaux de produits chimiques et leur exportation.
 2 Le permis individuel n’est pas transmissible.
-3 Il est valable douze mois et peut être prolongé de six mois au plus.
-4 Il peut être assorti de charges et de conditions.
-15
+
 16
 17
 18
 19
 20
+21
 
 8
 
@@ -618,6 +628,10 @@ O sur le contrôle des produits chimiques
 
 946.202.21
 
+3 Il est valable deux ans. Sa durée de validité peut être prolongée une fois de deux
+
+ans.22
+4 Il peut être assorti de charges et de conditions.
 5 Le SECO retire le permis:
 
 a.
@@ -653,7 +667,7 @@ Art. 23
 
 Condition préalable à l’octroi d’une LG
 
-Une LG peut être délivrée lorsque les produits chimiques sont destinés à des utilisateurs finaux ayant leur siège ou leur domicile dans un Etat partie à la CAC21 ou que
+Une LG peut être délivrée lorsque les produits chimiques sont destinés à des utilisateurs finaux ayant leur siège ou leur domicile dans un Etat partie à la CAC23 ou que
 le requérant peut prouver:
 a.
 
@@ -673,7 +687,8 @@ Charges liées à la LG
 
 Le titulaire d’une LG doit remplir les charges suivantes:
 
-21
+22
+23
 
 a.
 
@@ -689,7 +704,8 @@ c.
 conserver tous les documents essentiels à l’exportation, pendant dix ans à
 compter de la date du placement sous régime douanier, et les remettre sur
 demande aux autorités compétentes.
-
+Nouvelle teneur selon le ch. 3 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens,
+en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
 RS 0.515.08
 
 9
@@ -799,8 +815,8 @@ mentaire est prévue, elle doit être déclarée dix jours au plus tard avant qu
 commence.
 Art. 27
 
-Produits chimiques du tableau 2 sous forme de mélanges,
-de produits intermédiaires ou de sous-produits
+Produits chimiques du tableau 2 sous forme de mélanges, de produits
+intermédiaires ou de sous-produits
 
 1 Les obligations en matière de déclaration fixées à l’art. 26 s’appliquent aussi aux
 
@@ -884,8 +900,8 @@ mentaire est prévue, elle doit être déclarée dix jours au plus tard avant qu
 commence.
 Art. 29
 
-Produits chimiques du tableau 3 sous forme de mélanges,
-de produits intermédiaires ou de sous-produits
+Produits chimiques du tableau 3 sous forme de mélanges, de produits
+intermédiaires ou de sous-produits
 
 1 Les obligations en matière de déclaration fixées à l’art. 28 s’appliquent aussi aux
 
@@ -1135,7 +1151,7 @@ d’inspection et veiller à ce que les représentants du site d’usines y aien
 accès.
 
 2 La responsabilité pour dommages imputables au comportement illicite des représentants de la Confédération au sein de l’équipe d’accompagnement est régie par la
-loi du 14 mars 1958 sur la responsabilité22.
+loi du 14 mars 1958 sur la responsabilité24.
 
 Art. 38
 
@@ -1160,7 +1176,7 @@ noms des personnes qui forment l’équipe d’accompagnement.
 
 particulier:
 
-22
+24
 
 a.
 
@@ -1207,7 +1223,7 @@ g.
 
 de démontrer à l’équipe d’inspection, en produisant des documents appropriés ou par d’autres moyens, que les parties ou les objets du site d’usines
 auxquels l’accès a été refusé au cours de l’inspection ou de l’enquête n’ont
-pas été ni ne sont utilisés à des fins interdites par la CAC23;
+pas été ni ne sont utilisés à des fins interdites par la CAC25;
 
 h.
 
@@ -1231,12 +1247,12 @@ Art. 40
 
 Prérogatives en matière d’inspection
 
-1 Si la conduite des inspections prévues aux art. VI et IX de la CAC24 l’exige,
+1 Si la conduite des inspections prévues aux art. VI et IX de la CAC26 l’exige,
 
 l’équipe d’inspection est habilitée notamment:
 
-23
-24
+25
+26
 
 16
 
@@ -1323,14 +1339,14 @@ Art. 42
 
 Abrogation d’un autre acte
 
-L’ordonnance du 17 octobre 2007 sur le contrôle des produits chimiques25 est abrogée.
+L’ordonnance du 17 octobre 2007 sur le contrôle des produits chimiques27 est abrogée.
 Art. 43
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2013.
 
-25
+27
 
 [RO 2007 5057, 2009 6937 annexe 4 ch. II 23]
 
@@ -1343,8 +1359,8 @@ Commerce extérieur
 Annexe
 (art. 1, al. 2 et 3)
 
-Tableaux de produits chimiques26
-(v. aussi le numéro de contrôle à l’exportation 1C350 à l’ann. 2, partie 2, de l’ordonnance du 25 juin 1997 sur le contrôle des biens27)
+Tableaux de produits chimiques28
+(v. aussi le numéro de contrôle à l’exportation 1C350 à l’ann. 2, partie 2, de l’ordonnance du 25 juin 1997 sur le contrôle des biens29)
 Tableau
 1A
 
@@ -1376,9 +1392,21 @@ S-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthyle et les sels alkylés ou protonés 
 ex. VX: méthylphosphonothioate de O-éthyle et de
 S-2-diisopropylaminoéthyle
 
-50782-69-9
-
 4.
+
+5.
+
+6.
+
+28
+
+29
+
+18
+
+No CAS
+
+50782-69-9
 
 Moutardes au soufre:
 Sulfure de 2-chloroéthyle et de chlorométhyle
@@ -1410,20 +1438,8 @@ Lewisite 3: tris(2-chlorovinyl)arsine
 40334-69-8
 40334-70-1
 
-5.
-
-6.
-
-26
-
-27
-
-18
-
 Moutardes à l’azote:
 HN1: bis(2-chloroéthyl)éthylamine
-
-No CAS
 
 538-07-8
 
@@ -1475,15 +1491,15 @@ ex. DF: difluorure de méthylphosphonyle
 11.
 12.
 
-No CAS
-
-676-99-3
-
 Alkyl(Me, Et, n-Pr ou i-Pr)phosphonites de O-alkyle(H ou
  C10, y compris cycloalkyle) et de O-2-dialkyl(Me, Et, n-Pr
 ou i-Pr)aminoéthyle et les sels alkylés ou protonés correspondants
 ex. QL: méthylphosphonite de O-éthyle et de
 O-2-diisopropylaminoéthyle
+
+No CAS
+
+676-99-3
 
 57856-11-8
 
@@ -1502,15 +1518,13 @@ Tableau
 
 Produits chimiques toxiques
 
-1.
-
-Amiton: phosphorothioate de O,O-diéthyle et
-de S-[2-(diéthylamino)éthyle] et les sels alkylés ou protonés
-correspondants
-
 No CAS
 
-78-53-5
+1.
+
+Amiton: phosphorothioate de O,O-diéthyle et de
+S-[2-(diéthylamino)éthyle] et les sels alkylés ou protonés
+correspondants
 
 2.
 
@@ -1531,12 +1545,14 @@ Précurseurs
 
 4.
 
-Produits chimiques, hormis ceux qui sont inscrits au
-tableau 1, contenant un atome de phosphore auquel est lié un
-groupe méthyle, éthyle ou propyle (normal ou iso),
-sans autres atomes de carbone
+Produits chimiques, hormis ceux qui sont inscrits au tableau 1,
+contenant un atome de phosphore auquel est lié un groupe
+méthyle, éthyle ou propyle (normal ou iso), sans autres atomes
+de carbone
 ex. Dichlorure de méthylphosphonyle
 Méthylphosphonate de diméthyle
+
+78-53-5
 
 No CAS
 
@@ -1554,17 +1570,15 @@ Commerce extérieur
 
 Précurseurs
 
-Sauf: Fonofos: éthyldithiophosphonate de O-éthyle et
-de S-phényle
+Sauf: Fonofos: éthyldithiophosphonate de O-éthyle et de
+S-phényle
 5.
 
-Dihalogénures N, N-dialkyl(Me, Et, n-Pr ou i-Pr)
-phosphoramidiques
+Dihalogénures N, N-dialkyl(Me, Et, n-Pr ou i-Pr) phosphoramidiques
 
 6.
 
-N,N-dialkyl(Me, Et, n-Pr ou i-Pr)phosphoramidates
-de dialkyle(Me, Et, n-Pr ou i-Pr)
+N,N-dialkyl(Me, Et, n-Pr ou i-Pr)phosphoramidates de dialkyle(Me, Et, n-Pr ou i-Pr)
 
 7.
 
@@ -1580,15 +1594,16 @@ Quinuclidin-3-ol
 
 10.
 
-Chlorures de N,N-2-dialkyl(Me, Et, n-Pr ou
-i-Pr)aminoéthyle et les sels protonés correspondants
+Chlorures de N,N-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthyle
+et les sels protonés correspondants
 
 11.
 
-N,N-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthanol
-et les sels protonés correspondants
+N,N-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthanol et les sels
+protonés correspondants
 Sauf:
 N,N-diméthylaminoéthanol et les sels protonés correspondants
+N,N-diéthylaminoéthanol et les sels protonés correspondants
 
 No CAS
 
@@ -1599,8 +1614,8 @@ No CAS
 1619-34-7
 
 108-01-0
-N,N-diéthylaminoéthanol et les sels protonés correspondants
 100-37-8
+
 12.
 
 N,N-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthanethiol et les
@@ -1674,13 +1689,19 @@ Pentachlorure de phosphore
 
 Phosphite de triméthyle
 
+121-45-9
+
+9.
+
+Phosphite de triéthyle
+
+122-52-1
+
 20
 
 No CAS
 
 10025-87-3
-
-121-45-9
 
 O sur le contrôle des produits chimiques
 
@@ -1692,12 +1713,6 @@ Tableau
 Précurseurs
 
 No CAS
-
-9.
-
-Phosphite de triéthyle
-
-122-52-1
 
 10.
 
