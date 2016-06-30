@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.118"
 title: "Reglement über die Passerelle Berufsmaturität – universitäre Hochschulen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/81308/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/81310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16474"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Reglement über die Passerelle
 Berufsmaturität – universitäre
 Hochschulen (Passerellenreglement)
-Vom 20. Oktober 2014 (Stand 1. Januar 2015)
+Vom 20. Oktober 2014 (Stand 1. Juli 2016)
 
 Das Departement für Bildung und Kultur
 gestützt auf § 9 Absatz 3 des Mittelschulgesetzes vom 29. Juni 2005 1), in
@@ -95,7 +95,8 @@ Die Schulleitung kann bei pflichtwidrigem Verhalten eine Verwarnung
 aussprechen und Kursteilnehmende bei wiederholtem Fehlverhalten vom
 Vorbereitungskurs ausschliessen.
 4
-Bei einem Austritt während des Semesters wird das Kursgeld nicht zurückerstattet.
+Bei einem Austritt während des Semesters wird das Kursgeld nicht
+zurückerstattet.
 
 3. Ergänzungsprüfung
 § 9
@@ -108,7 +109,7 @@ Organisation
 1
 Die Schulleitung organisiert die Prüfung als Gesamtprüfung.
 2
-Die Prüfung findet im August statt.
+Die Prüfung findet im Juli und August statt.*
 3
 Die Schulleitung gibt die Prüfungsdaten ein Jahr im Voraus bekannt.
 § 11
@@ -162,7 +163,8 @@ Kursgeld
 1
 Die Kursteilnehmenden haben pro Semester ein Kursgeld von 1000 Franken zu bezahlen.
 2
-Bei einem Austritt während des Semesters wird das Kursgeld nicht zurückerstattet.
+Bei einem Austritt während des Semesters wird das Kursgeld nicht
+zurückerstattet.
 § 16
 Schulgeld
 1
@@ -207,3 +209,41 @@ Publiziert im Amtsblatt vom 31. Oktober 2014.
 
 BGS 411.241.
 BGS 414.11.
+
+414.118
+* Änderungstabelle - Nach Beschluss
+Beschluss
+01.07.2016
+
+Inkrafttreten
+01.07.2016
+
+Element
+§ 10 Abs. 2
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2016, 22
+
+5
+
+414.118
+* Änderungstabelle - Nach Artikel
+Element
+§ 10 Abs. 2
+
+6
+
+Beschluss
+01.07.2016
+
+Inkrafttreten
+01.07.2016
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2016, 22
