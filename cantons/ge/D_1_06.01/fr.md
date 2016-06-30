@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 06.01"
 title: "Règlement d'application de la loi sur le financement de la solidarité internationale"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/169512/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/169513/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30860"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ g) coopération au développement économique et commercial (partenariat public-
 2 Elle prend en général la forme d’un soutien financier, conformément aux dispositions du chapitre II.
 Art. 4 (1) Autorité compétente
 1 Le département présidentiel (ci-après : département) est chargé de l'exécution de la loi et du présent règlement. (7)
-2 Il peut déléguer certaines tâches au bureau de la solidarité internationale (6).
+2 Il peut déléguer certaines tâches au service de la solidarité internationale. (10)
 3 Pour les projets visés par l'article 3, alinéa 1, lettres d et e, le département coordonne ses interventions avec les départements concernés. (7)
 
 Chapitre II Subventions
@@ -102,7 +102,7 @@ d) le descriptif du projet (nom du projet, pays d'intervention, contexte, but, m
 e) le budget détaillé en francs suisses et en devises locales;
 f) l'indication des contributions d'autres bailleurs de fonds et celles de l'organisme bénéficiaire.
 3 Toute unité administrative de l'Etat, qui souhaite solliciter l'octroi d'une subvention dans le cadre de la solidarité internationale, doit soumettre une proposition de projet à l'examen
-préalable du bureau de la solidarité internationale(6) avant le dépôt formel du dossier. (1)
+préalable du service de la solidarité internationale avant le dépôt formel du dossier. (10)
 Art. 10 Instruction et décision
 1 Le département instruit les demandes reçues. Il peut solliciter du requérant tout renseignement ou pièce complémentaires ainsi que faire examiner le projet présenté par un expert
 indépendant.
@@ -131,7 +131,7 @@ Mandat et indemnité
 4 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 Secrétariat
 
-5 Le bureau de la solidarité internationale assure le secrétariat de la commission.
+5 Le service de la solidarité internationale assure le secrétariat de la commission. (10)
 Art. 12 Utilisation des fonds
 1 Toute subvention octroyée ne peut être utilisée que dans le cadre strict du projet présenté à l'appui de la demande. Tout changement d'affectation est interdit sans l'accord écrit du
 département ou du Conseil d'Etat, conformément à l'article 10.
@@ -218,6 +218,7 @@ Entrée en vigueur
 05.03.2014
 28.05.2014
 16.12.2015
+15.06.2016
 
 18.05.2010
 07.07.2011
@@ -226,6 +227,7 @@ Entrée en vigueur
 12.03.2014
 01.06.2014
 19.12.2015
+01.07.2016
 
 Modifications :
 1. n. : 3/1f, 3/1g, 5/5, 9/3, 21/3;
@@ -239,3 +241,4 @@ n.t. : 11/3
 7. n. : 5/6, 5/7; n.t. : 4/1, 4/3, 5/4, 8/2, 8/5, 11
 8. n.t. : 14/4
 9. n.t. : 10/3
+10. n.t. : 4/2, 9/3, 11/5
