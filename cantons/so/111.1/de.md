@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/76286/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/76287/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "pdf"
 ---
 
 111.1
 Verfassung des Kantons Solothurn (KV)
-Vom 8. Juni 1986 (Stand 1. Juli 2015)
+Vom 8. Juni 1986 (Stand 1. Juli 2016)
 
 Das Volk des Kantons Solothurn,
 im Bewusstsein seiner Verantwortung vor Gott für Mensch, Gemeinschaft
@@ -1324,6 +1324,7 @@ k)
 Schenkungssteuer;
 l)
 Hundesteuer.
+m)* Steuern von Gastwirtschafts-, Take-away/Imbiss-Betrieben, Beherbergungs- und Alkoholhandelsbetrieben sowie Betrieben der Sexarbeit.
 2
 Zweckgebundene Steuern dürfen nur so lange erhoben werden, als sie
 benötigt werden.
@@ -1356,7 +1357,6 @@ d)
 die Selbstvorsorge, namentlich eine angemessene Vermögensbildung;
 e)
 die berufliche Weiterbildung und Umschulung.
-
 25
 
 111.1
@@ -1508,7 +1508,8 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 11. März 2012 am 4. März 2013 (SR), 11. März 2013 (NR);
 23. September 2012 am 16. September 2013 (SR), 23. September 2013 (NR);
 14. April 2013 am 17. September 2014 (SR), 24. September 2014 (NR);
-18. Mai 2014 am 5. März 2015 (SR), 11. März 2015 (NR).
+18. Mai 2014 am 5. März 2015 (SR), 11. März 2015 (NR);
+8. März 2015 am 29. Februar 2016 (SR), 3. März 2016 (NR).
 
 28
 
@@ -2015,22 +2016,28 @@ GS 2013, 11
 Beschluss
 18.05.2014
 18.05.2014
+08.03.2015
 
 Inkrafttreten
 01.07.2015
 01.07.2015
+01.07.2016
 
 Element
 Art. 117 Abs. 1
 Art. 117 Abs. 2
+Art. 132 Abs. 1,
+m)
 
 Änderung
 geändert
+eingefügt
 eingefügt
 
 GS Fundstelle
 GS 2014, 21
 GS 2014, 21
+GS 2015, 62
 
 31
 
@@ -2336,8 +2343,8 @@ Art. 117 Abs. 1
 Art. 117 Abs. 2
 Art. 121 Abs. 5
 Art. 127
-Art. 133 Abs. 1
-Art. 133 Abs. 2
+Art. 132 Abs. 1,
+m)
 
 16.05.2004
 
@@ -2505,8 +2512,7 @@ aufgehoben
 18.05.2014
 11.03.2012
 04.12.1994
-12.06.1994
-25.09.1988
+08.03.2015
 
 01.08.2005
 01.08.2012
@@ -2517,8 +2523,7 @@ aufgehoben
 01.07.2015
 11.03.2012
 16.12.1994
-12.05.1995
-21.06.1989
+01.07.2016
 
 eingefügt
 geändert
@@ -2529,8 +2534,7 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
-geändert
-geändert
+eingefügt
 
 GS 105, 196
 GS 2013, 11
@@ -2539,23 +2543,31 @@ GS 105, 196
 GS 2014, 21
 GS 2014, 21
 GS 2012, 15
--
+GS 2015, 62
 
 33
 
 111.1
 Element
+Art. 133 Abs. 1
+Art. 133 Abs. 2
 Art. 149
 
 34
 
 Beschluss
+12.06.1994
+25.09.1988
 04.12.1994
 
 Inkrafttreten
+12.05.1995
+21.06.1989
 14.03.1996
 
 Änderung
+geändert
+geändert
 eingefügt
 
 GS Fundstelle
