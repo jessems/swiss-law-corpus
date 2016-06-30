@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "340.800"
 title: "Verordnung über Chemikalien"
 lang: "de"
-version: "2006-12-24"
-source: "https://www.lexfind.ch/tolv/16313/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/16315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3793"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Chemikalien: Verordnung
 340.800
 
 Verordnung über Chemikalien 1) (Chemikalienverordnung)
-Vom 19. Dezember 2006 (Stand 24. Dezember 2006)
+Vom 19. Dezember 2006 (Stand 1. Juli 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 31 des Bundesgesetzes über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) vom
 15. Dezember 2000 2), auf Art. 100 der Verordnung über den Schutz
@@ -171,12 +171,13 @@ Zuwiderhandlungen gegen diese Verordnung werden nach Art. 49
 bis 52 des Bundesgesetzes vom 15. Dezember 2000 betreffend den
 Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) bestraft.
 2
-Die Zuständigkeit für die Strafverfolgung richtet sich nach der Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren
-vom 16. Dezember 1997.
+Die Zuständigkeit für die Strafverfolgung richtet sich nach der Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen vom 21. Dezember 2010. 7)
 1
 
 § 9.
 1
+
+7)
 
 Aufhebung bisherigen Rechts
 
@@ -184,6 +185,7 @@ Durch diese Verordnung werden aufgehoben:
 a)
 die Verordnung über den Verkehr mit Giften vom 14. Juni
 1977;
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 
 3
 
@@ -197,13 +199,13 @@ Heilmittelkontrolle/Gifte
 
 § 1 Abs. 1 Ziff. 8 bis 10 der Verordnung betreffend Gebühren
 des Kantonalen Laboratoriums im administrativen Bereich
-vom 15. Juni 1993 7).
+vom 15. Juni 1993 8).
 Wirksamkeit
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 8)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 9)
 
-7)
 8)
+9)
 
 4
 
