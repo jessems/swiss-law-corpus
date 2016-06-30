@@ -4,8 +4,8 @@ sr: "641.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)"
 lang: "en"
-version: "2016-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20160510/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20160510-en-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20160701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20160701-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Value Added Tax
 (Value Added Tax Act, VAT Act)
-of 12 June 2009 (Status as of 10 May 2016)
-
-Please note: this translation does not yet include the amendments of 1.7.2016
+of 12 June 2009 (Status as of 1 July 2016)
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 130 of the Federal Constitution1,
@@ -2521,9 +2519,10 @@ inspection of files free of charge.
 organisations and establishments and all other authorities of the cantons, districts,
 administrative areas and communes not mentioned in paragraph 1 are obliged to
 provide information to the FTA if the information requested may be of significance
-for the enforcement of this Act and for the collection of the tax; the information
-must be provided free of charge. On request, documents must be forwarded to the
-FTA free of charge.
+for the enforcement of this Act and for the collection of the tax under this Act or for
+collecting the business fee under the Federal Act of 24 March 200646 on Radio and
+Television; the information must be provided free of charge. On request, documents
+must be forwarded to the FTA free of charge.47
 3 Information may be refused only if its provision conflicts with essential public
 
 interests or the information would significantly hinder the authority contacted in the
@@ -2533,13 +2532,13 @@ observed.
 
 tion to provide information are decided by the Federal Council. Disputes relating to
 the obligation of authorities of the cantons, districts, administrative areas and communes to provide information are decided by the Federal Supreme Court (Art. 120
-of the Federal Supreme Court Act of 17 June 200546) if the cantonal government has
+of the Federal Supreme Court Act of 17 June 200548) if the cantonal government has
 refused the request for information.
 5 The organisations entrusted with public law tasks have, in the context of these
 
 tasks, the same obligation to provide information as the authorities; paragraph 4
 applies by analogy.
-Art. 75a47
+Art. 75a49
 
 International administrative assistance
 
@@ -2553,19 +2552,17 @@ agreement.
 
 2 It provides administrative assistance by analogous application of Article 115a to
 
-115i CustA48.
-Art. 76
-
-Automated processing and storage of data
-
-1 The FTA is authorised to process the data and information necessary for imposi-
-
-tion and collection of the tax; this also includes information about administrative and
+115i CustA50.
 
 46
 47
 48
+49
+50
 
+SR 784.40
+Amended by Annex No 3 of the Federal Act of 26 Sept. 2014, in force since 1 July 2016
+(AS 2016 2131; BBl 2013 4975).
 SR 173.110
 Inserted by Annex No 3 of the Tax Administrative Assistance Act of 28 Sept. 2012, in
 force since 1 Feb. 2013 (AS 2013 231; BBl 2011 6193).
@@ -2574,9 +2571,15 @@ SR 631.0
 37
 
 641.20
+Art. 76
 
 Taxes
 
+Automated processing and storage of data
+
+1 The FTA is authorised to process the data and information necessary for imposi-
+
+tion and collection of the tax; this also includes information about administrative and
 criminal prosecutions and sanctions. For this purpose, it shall maintain the necessary
 data collections and the means to process and store them.
 2 The Federal Council shall issue the required provisions on the organisation, pro-
@@ -2620,27 +2623,24 @@ notice; it states the amount of the tax claim in the period audited.
 6 The findings relating to third parties made during an audit under paragraphs 1 to 4
 
 of a bank or savings institution as defined in the Banking Act of 8 November
-193449, of the Swiss National Bank, of a mortgage bond clearing house, of a securities dealer as defined in the Stock Exchange Act of 24 March 199550, or of a financial market infrastructure as defined in the Financial Market Infrastructure Act of 19
-June 201551 may be used exclusively for the enforcement of value added tax. Professional secrecy under the Banking Act, the Stock Exchange Act and the Financial
-Market Infrastructure Act must be observed.52
-49
-50
-51
+193451, of the Swiss National Bank, of a mortgage bond clearing house, of a securities dealer as defined in the Stock Exchange Act of 24 March 199552, or of a financial market infrastructure as defined in the Financial Market Infrastructure Act of 19
+June 201553 may be used exclusively for the enforcement of value added tax. Pro51
 52
+53
 
 38
 
 SR 952.0
 SR 954.1
 SR 958.1
-Amended by Annex No 6 of the Financial Market Infrastructure Act of 19 June 2015, in
-force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483)
 
 Value Added Tax Act
 
-Art. 79
-
 641.20
+
+fessional secrecy under the Banking Act, the Stock Exchange Act and the Financial
+Market Infrastructure Act must be observed.54
+Art. 79
 
 Assessment according to best judgement
 
@@ -2669,7 +2669,7 @@ Art. 81
 
 Principles
 
-1 The provisions of the APA53 apply. Article 2 paragraph 1 APA does not apply to
+1 The provisions of the APA55 apply. Article 2 paragraph 1 APA does not apply to
 
 the VAT procedure.
 2 The authorities shall establish the legally relevant circumstances ex officio.
@@ -2684,7 +2684,8 @@ FTA rulings
 
 necessary for the imposition of the tax, in particular if:
 
-53
+54
+55
 
 a.
 
@@ -2702,6 +2703,16 @@ d.
 
 the taxable person or persons jointly liable fail to pay the tax;
 
+Amended by Annex No 6 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483)
+SR 172.021
+
+39
+
+641.20
+
+Taxes
+
 e.
 
 other obligations arising under this Act or from ordinances based on it are
@@ -2712,14 +2723,6 @@ f.
 in a specific case and as a precautionary measure it is ordered or appears
 necessary to establish the tax liability, the tax claim, the principles for the
 assessment of the tax, the applicable tax rate or joint liability.
-
-SR 172.021
-
-39
-
-641.20
-
-Taxes
 
 2 Written notice of rulings shall be given to the taxable person. Notice must include
 
@@ -2768,9 +2771,9 @@ Art. 85
 Review, explanation and correction
 
 The review, explanation and correction of assessment notices, rulings and objection
-decisions of the FTA are governed by Articles 66–69 APA54.
+decisions of the FTA are governed by Articles 66–69 APA56.
 
-54
+56
 
 40
 
@@ -2810,7 +2813,7 @@ proceedings is the result of an assessment made by the FTA according to its best
 judgement, an appeal may be filed in the Federal Administrative Court against the
 objection decision. The appeal has no suspensive effect, unless the court so orders
 on justified application. The Federal Administrative Court makes the final decision.
-6 Article 85a of the Federal Act of 11 April 188955 on Debt Collection and Bankruptcy (DCBA) does not apply.
+6 Article 85a of the Federal Act of 11 April 188957 on Debt Collection and Bankruptcy (DCBA) does not apply.
 7 The collection of a tax amount under paragraph 2 does not affect the assessment of
 
 the final tax claim. It is governed by Articles 72, 78 and 82.
@@ -2834,8 +2837,7 @@ Art. 88
 Refunds to the taxable person
 
 1 If the tax return discloses a surplus in favour of the taxable person, it is refunded.
-
-55
+57
 
 SR 281.1
 
@@ -2886,7 +2888,7 @@ aside the opposition.
 4 Legally enforceable rulings and objection decisions of the FTA relating to taxes,
 
 interest, costs and fines are equivalent to enforceable court judgments under Article
-80 DCBA56.
+80 DCBA58.
 5 The tax claim exists regardless of whether it is entered in public inventories or on
 
 public notices to creditors.
@@ -2908,7 +2910,7 @@ extension of the payment period or on instalment payments.
 3 Payment facilities lapse if the requirements lapse or if the conditions to which they
 
 are tied are not fulfilled.
-56
+58
 
 42
 
@@ -2940,7 +2942,7 @@ person.
 claim became legally binding.
 6 If a certificate of shortfall is issued in respect of a tax claim, the prescriptive period
 
-for collection is governed by the provisions of the DCBA57.
+for collection is governed by the provisions of the DCBA59.
 Art. 92
 
 Tax abatement
@@ -2977,7 +2979,7 @@ the FTA. An appeal may be made to the Federal Administrative Court.
 
 enforcement proceedings for legally assessed taxes.
 
-57
+59
 
 SR 281.1
 
@@ -3036,7 +3038,7 @@ person security pursuant to paragraph 7.
 3 The ruling requiring security must cite the legal reason for the security, the amount
 
 to be secured and the office that accepts the security; it qualifies as a freezing order
-in terms of Article 274 DCBA58. There is no right of objection against the ruling
+in terms of Article 274 DCBA60. There is no right of objection against the ruling
 requiring security.
 4 An appeal may be filed against the ruling before the Federal Administrative Court.
 5 Appeals against rulings requiring security do not have suspensive effect.
@@ -3054,7 +3056,7 @@ Other collateral measures
 
 1 A surplus on the tax return in favour of the taxable person may:
 
-58
+60
 
 44
 
@@ -3162,7 +3164,7 @@ Determination of the penalty and aggravated tax evasion
 
 1 The fine is determined by applying Article 106 paragraph 3 of the Swiss Criminal
 
-Code (SCC)59; Article 34 SCC may be applied by analogy. If the tax advantage
+Code (SCC)61; Article 34 SCC may be applied by analogy. If the tax advantage
 obtained by the act is greater than the threatened penalty and the offence was committed wilfully, the fine may be increased to a maximum of two times the tax advantage.
 2 In aggravating circumstances, the maximum fine that the offence carries may be
 
@@ -3182,7 +3184,7 @@ Infringement of procedural obligations
 
 Any person who wilfully or negligently:
 
-59
+61
 
 46
 
@@ -3246,7 +3248,7 @@ Art. 100
 Violations in business operations
 
 If a fine not exceeding 100,000 francs would be applicable and if the tracing of the
-offenders under Article 6 ACLA60 would require investigations the cost of which
+offenders under Article 6 ACLA62 would require investigations the cost of which
 would be disproportionate to the penalty otherwise forfeited, the authority may
 dispense with pursuing the offenders and instead order the business (Art. 7 ACLA)
 to pay the fine.
@@ -3254,7 +3256,7 @@ Art. 101
 
 Concurrent offences
 
-1 Articles 7, 9, 11 and 12 paragraphs 4 and 13 ACLA61 do not apply.
+1 Articles 7, 9, 11 and 12 paragraphs 4 and 13 ACLA63 do not apply.
 2 The imposition of a penalty under Article 98 letter a of this Act does not preclude
 
 the imposition of a penalty under Articles 96 and 97.
@@ -3270,8 +3272,8 @@ penalty for the most serious violation shall be imposed; it may be increased app
 tion of two or more penalties that fall within the area of competence of the FTA, the
 penalty for the most serious violation shall be imposed; it may be increased appropriately.
 
-60
-61
+62
+63
 
 SR 313.0
 SR 313.0
@@ -3303,7 +3305,7 @@ the person makes a serious effort to pay the tax due or refundable.
 ipated in such an offence reports the offence, he will not be prosecuted.
 3 A legal entity reports itself through its executive bodies or representatives. Joint
 
-and several liability under Article 12 paragraph 3 ACLA62 of the executive bodies or
+and several liability under Article 12 paragraph 3 ACLA64 of the executive bodies or
 of the representatives does not apply and no prosecution will be brought.
 4 A correction of the return under Article 72 paragraph 2 qualifies as self-reporting.
 
@@ -3313,7 +3315,7 @@ Prosecution
 
 1 With the exception of Articles 63 paragraphs 1 and 2, 69 paragraph 2, 73 para-
 
-graph 1 last sentence and 77 paragraph 4, the ACLA63 governs prosecution.
+graph 1 last sentence and 77 paragraph 4, the ACLA65 governs prosecution.
 2 Prosecution is the responsibility of the FTA for domestic tax and acquisition tax,
 
 and of the FCA for import tax.
@@ -3322,7 +3324,7 @@ and of the FCA for import tax.
 tion, the FTA may by agreement with the FCA decide to join the prosecutions under
 one of the two authorities.
 4 Prosecution may be dispensed with if the level of culpability and the consequences
-of the crime are negligible (Art. 52 SCC64). In these cases a non-intervention or noproceedings ruling is issued.
+of the crime are negligible (Art. 52 SCC66). In these cases a non-intervention or noproceedings ruling is issued.
 5 If the competent authority must also investigate or judge other offences to which
 
 the ACLA applies, paragraph 1 applies to all offences.
@@ -3342,9 +3344,9 @@ only if the accused consents thereto.
 
 without delay unless there is good cause for not doing so.
 
-62
-63
 64
+65
+66
 
 48
 
@@ -3382,7 +3384,7 @@ for all evasion offences relating to import tax: seven years;
 
 e.
 
-for offences under Article 99 and under Articles 14–17 ACLA65: seven years
+for offences under Article 99 and under Articles 14–17 ACLA67: seven years
 after the end of the relevant tax period.
 
 2 The prescriptive period for prosecution ceases to apply if before expiry of the
@@ -3410,7 +3412,7 @@ Collection of fines and costs and prescription
 
 1 The fines and costs imposed in the criminal proceedings in respect of tax offences
 
-are collected in accordance with Articles 86–90. Article 36 SCC66 applies.
+are collected in accordance with Articles 86–90. Article 36 SCC68 applies.
 2 Prescription of the right to collect fines and costs are governed by Article 91.
 
 Title 7
@@ -3427,12 +3429,12 @@ Federal Council
 
 a.
 
-65
-66
 67
+68
+69
 
 regulates the relief from VAT for beneficiaries under Article 2 of the Host
-State Act of 22 June 200767 who are exempt from liability for tax;
+State Act of 22 June 200769 who are exempt from liability for tax;
 SR 313.0
 SR 311.0
 SR 192.12
@@ -3494,13 +3496,14 @@ Art. 110
 
 Repeal of current law
 
-The VAT Act of 2 September 199968 is repealed.
+The VAT Act of 2 September 199970 is repealed.
 Art. 111
 
 Amendment of current law
 
 The following federal acts are amended as follows:
-68
+…71
+70
 
 50
 
@@ -3510,10 +3513,6 @@ No. 7 3425 Annex No. 1 6637 Annex No. II 51]
 
 Value Added Tax Act
 
-641.20
-
-…69
-
 Chapter 3
 
 Transitional Provisions
@@ -3521,6 +3520,8 @@ Transitional Provisions
 Art. 112
 
 Application of the previous law
+
+641.20
 
 1 The previous statutory provisions and the regulations issued on the basis thereof
 
@@ -3569,7 +3570,8 @@ Change of the tax rates
 
 Council shall update the maximum amounts laid down in Article 37 paragraph 1 as
 appropriate.
-69
+
+71
 
 The amendments may be consulted under AS 2009 5203.
 
@@ -3589,23 +3591,23 @@ Chapter 4
 Referendum and Commencement
 
 Art. 116
-1 This Act is subject to an optional referendum.70
+1 This Act is subject to an optional referendum.72
 2 Subject to paragraph 3, it shall come into force on 1 January 2010. The Federal
 
 Council shall stipulate the commencement date for Article 34 paragraph 3 and 78
-paragraph 4.71
+paragraph 4.73
 3 If a referendum is requested and if the Act is approved by popular vote, the Federal
 
 Council shall determine the commencement date.
 
-Transitional Provision to the Amendment of 19 March 201072
+Transitional Provision to the Amendment of 19 March 201074
 Until the relevant provision of the VAT Act comes into force, supplies that executive bodies of the Unemployment Insurance Fund make to each other and supplies
 that these executive bodies make on the basis of their statutory duties or which serve
 the provision of occupational or social benefits or vocational and professional education and training are exempt from Value Added Tax.
 
-70
-71
 72
+73
+74
 
 52
 

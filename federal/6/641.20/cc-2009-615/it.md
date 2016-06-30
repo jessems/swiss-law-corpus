@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Legge federale del 12 giugno 2009 concernente l'imposta sul valore aggiunto (Legge sull'IVA, LIVA)"
 short: "LIVA"
 lang: "it"
-version: "2016-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20160510/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20160510-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’imposta sul valore aggiunto
 641.20
 
 (Legge sull’IVA, LIVA)
-del 12 giugno 2009 (Stato 10 maggio 2016)
+del 12 giugno 2009 (Stato 1° luglio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 130 della Costituzione federale1;
@@ -2555,13 +2555,11 @@ titolo gratuito, farsi le notificazioni opportune, comunicarsi le informazioni n
 2 Le
 
 autorità amministrative della Confederazione, gli stabilimenti e le aziende
-federali autonomi, nonché tutte le altre autorità dei Cantoni, distretti, circoli e
-Comuni non menzionate nel capoverso 1 hanno l’obbligo di fornire informazioni
-all’AFC se le informazioni richieste possono essere rilevanti per l’esecuzione della
-presente legge e per la riscossione dell’imposta; tali informazioni devono essere
-fornite gratuitamente. Su richiesta, occorre fornire gratuitamente i documenti
-all’AFC.
-
+federali autonomi, nonché tutte le altre autorità dei Cantoni, distretti, circoli e Comuni non menzionate nel capoverso 1 hanno l’obbligo di fornire informazioni all’AFC
+se le informazioni richieste possono essere rilevanti per l’esecuzione della presente
+legge, per la riscossione dell’imposta secondo la presente legge e per la riscossione
+del canone per le imprese secondo la legge federale del 24 marzo 200675 sulla radiotelevisione; tali informazioni devono essere fornite gratuitamente. Su richiesta,
+occorre fornire gratuitamente i documenti all’AFC.76
 3 Un’informazione può essere negata soltanto se sussistono interessi pubblici impor-
 
 tanti oppure se l’informazione intralcerebbe in misura notevole lo svolgimento dei
@@ -2570,41 +2568,43 @@ essere tutelato.
 4 Le controversie sull’obbligo delle autorità amministrative federali di fornire infor-
 
 mazioni sono giudicate dal Consiglio federale. Le controversie sull’obbligo delle
-autorità dei Cantoni, distretti, circoli e Comuni di fornire informazioni sono giudicate dal Tribunale federale (art. 120 della L del 17 giu. 200575 sul Tribunale federale),
+autorità dei Cantoni, distretti, circoli e Comuni di fornire informazioni sono giudicate dal Tribunale federale (art. 120 della L del 17 giu. 200577 sul Tribunale federale),
 sempre che il Governo cantonale abbia respinto la domanda d’informazioni.
 5 Le organizzazioni alle quali sono affidati compiti di diritto pubblico hanno, nei
 
 limiti di questi compiti, lo stesso obbligo di fornire informazioni che incombe alle
 autorità; il capoverso 4 si applica per analogia.
-Art. 75a76
+
+74
+75
+76
+77
+
+Nuovo testo giusta il n. 2 dell’all. alla LF del 18 giu. 2010 sul numero d’identificazione
+delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
+RS 784.40
+Nuovo testo giusta il n. 3 dell’all. alla LF del 26 set. 2014, in vigore dal 1° lug. 2016
+(RU 2016 2131; FF 2013 4237).
+RS 173.110
+
+39
+
+641.20
+Art. 75a78
+
+Imposte
 
 Assistenza amministrativa internazionale
 
 1 Entro i limiti delle proprie competenze, l’AFC può concedere alle autorità estere, a
 
 loro richiesta, l’assistenza amministrativa necessaria all’esecuzione dei loro compiti,
-74
-75
-76
-
-Nuovo testo giusta il n. 2 dell’all. alla LF del 18 giu. 2010 sul numero d’identificazione
-delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
-RS 173.110
-Introdotto dal n. 3 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
-vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-
-39
-
-641.20
-
-Imposte
-
 segnatamente per garantire l’applicazione conforme del diritto in materia di imposta
 sul valore aggiunto, nonché per prevenire, scoprire e perseguire infrazioni contro
 tale diritto, sempre che un trattato internazionale lo preveda.
 2 Essa esegue l’assistenza amministrativa applicando per analogia gli articoli 115a–
 
-115i LD77.
+115i LD79.
 Art. 76
 
 Trattamento e conservazione automatizzati dei dati
@@ -2646,35 +2646,35 @@ controllo.
 3 Il controllo deve essere annunciato per scritto. In casi fondati l’AFC può eccezio-
 
 nalmente prescindere dall’annuncio del controllo.
-4 Il contribuente può, con domanda motivata, chiedere l’esecuzione di un control-
-
-lo.78 Il controllo deve essere effettuato entro due anni.
-
-77
 78
+79
 
 40
 
+Introdotto dal n. 3 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 RS 631.0
-RU 2009 7129
 
 641.20
 
 L sull’IVA
 
+4 Il contribuente può, con domanda motivata, chiedere l’esecuzione di un control-
+
+lo.80 Il controllo deve essere effettuato entro due anni.
 5 Il controllo deve essere concluso entro 360 giorni dal suo annuncio con un avviso
 
 di tassazione; quest’ultimo indica l’ammontare del credito fiscale del periodo controllato.
 6 Gli accertamenti concernenti terzi, fatti in occasione di un controllo secondo i
 
 capoversi 1–4 presso una banca o una cassa di risparmio ai sensi della legge
-dell’8 novembre 193479 sulle banche, presso la Banca nazionale svizzera oppure
+dell’8 novembre 193481 sulle banche, presso la Banca nazionale svizzera oppure
 presso una centrale d’emissione di obbligazioni fondiarie, presso un commerciante
-di valori mobiliari ai sensi della legge del 24 marzo 199580 sulle borse o presso
-un’infrastruttura del mercato finanziario ai sensi della legge del 19 giugno 201581
+di valori mobiliari ai sensi della legge del 24 marzo 199582 sulle borse o presso
+un’infrastruttura del mercato finanziario ai sensi della legge del 19 giugno 201583
 sull’infrastruttura finanziaria possono essere utilizzati esclusivamente per l’applicazione dell’imposta sul valore aggiunto. Il segreto professionale previsto dalla
 legge sulle banche, dalla legge sulle borse e dalla legge sull’infrastruttura finanziaria
-devono essere tutelati.82
+devono essere tutelati.84
 Art. 79
 
 Tassazione d’ufficio
@@ -2700,17 +2700,18 @@ Art. 81
 
 Principi
 
-1 Le disposizioni della PA83 sono applicabili. L’articolo 2 capoverso 1 PA non si
+1 Le disposizioni della PA85 sono applicabili. L’articolo 2 capoverso 1 PA non si
 
 applica alla procedura in materia di imposta sul valore aggiunto.
-2 Le autorità accertano d’ufficio i fatti giuridicamente rilevanti.
 
-79
 80
 81
 82
 83
+84
+85
 
+RU 2009 7129
 RS 952.0
 RS 954.1
 RS 958.1
@@ -2724,6 +2725,7 @@ RS 172.021
 
 Imposte
 
+2 Le autorità accertano d’ufficio i fatti giuridicamente rilevanti.
 3 Il principio del libero apprezzamento delle prove è applicabile. L’ammissione di
 
 una prova non può essere fatta dipendere esclusivamente dalla presentazione di
@@ -2785,11 +2787,9 @@ decorrendo infruttuoso, essa deciderà in base agli atti o, qualora manchino le 
 4 Se il reclamo è presentato contro una decisione già esaustivamente motivata del-
 
 l’AFC, quest’ultima, su richiesta o con il consenso del reclamante, lo trasmette come
-ricorso al Tribunale amministrativo federale.84
-5 La procedura di reclamo è continuata anche in caso di ritiro del reclamo, se vi sono
+ricorso al Tribunale amministrativo federale.86
 
-indizi che fanno supporre che la decisione impugnata non sia conforme alle disposizioni di legge determinanti.
-84
+86
 
 42
 
@@ -2799,6 +2799,9 @@ RU 2009 7129
 
 L sull’IVA
 
+5 La procedura di reclamo è continuata anche in caso di ritiro del reclamo, se vi sono
+
+indizi che fanno supporre che la decisione impugnata non sia conforme alle disposizioni di legge determinanti.
 Art. 84
 
 Spese procedurali e ripetibili
@@ -2813,7 +2816,7 @@ Art. 85
 
 Revisione, interpretazione e rettifica
 
-Gli articoli 66–69 PA85 si applicano alla revisione, all’interpretazione e alla rettifica
+Gli articoli 66–69 PA87 si applicano alla revisione, all’interpretazione e alla rettifica
 di avvisi di tassazione, decisioni e decisioni su reclamo dell’AFC.
 
 Capitolo 6: Riscossione
@@ -2844,15 +2847,11 @@ provvisoriamente dovuto per il quale è stata promossa l’esecuzione, la decisi
 reclamo è impugnabile con ricorso al Tribunale amministrativo federale. Il ricorso
 non ha effetto sospensivo, salvo che il Tribunale lo disponga su domanda motivata.
 Il Tribunale amministrativo federale decide definitivamente.
-6 L’articolo 85a della legge federale dell’11 aprile 188986 sulla esecuzione e sul
+6 L’articolo 85a della legge federale dell’11 aprile 188988 sulla esecuzione e sul
 fallimento (LEF) non è applicabile.
-7 La riscossione di un ammontare d’imposta secondo il capoverso 2 lascia impregiu-
 
-dicata la determinazione del credito fiscale definitivo. Quest’ultima è retta dagli
-articoli 72, 78 e 82.
-
-85
-86
+87
+88
 
 RS 172.021
 RS 281.1
@@ -2863,6 +2862,10 @@ RS 281.1
 
 Imposte
 
+7 La riscossione di un ammontare d’imposta secondo il capoverso 2 lascia impregiu-
+
+dicata la determinazione del credito fiscale definitivo. Quest’ultima è retta dagli
+articoli 72, 78 e 82.
 8 Invece
 
 di pagare l’imposta, il contribuente può prestare garanzie secondo
@@ -2925,20 +2928,17 @@ giudicato e sono contestati, l’AFC emana una decisione. La collocazione defini
 non si opera finché non esista una decisione passata in giudicato.
 3 L’opposizione del contribuente comporta l’apertura della procedura di rigetto.
 L’AFC è competente per l’eliminazione dell’opposizione.
-4 Le decisioni dell’AFC passate in giudicato, comprese quelle su reclamo, concer-
-
-nenti imposte, interessi, spese e multe sono equiparate a sentenze esecutive ai sensi
-dell’articolo 80 LEF87.
-87
 
 44
-
-RS 281.1
 
 641.20
 
 L sull’IVA
 
+4 Le decisioni dell’AFC passate in giudicato, comprese quelle su reclamo, concer-
+
+nenti imposte, interessi, spese e multe sono equiparate a sentenze esecutive ai sensi
+dell’articolo 80 LEF89.
 5 Il credito fiscale esiste indipendentemente dal fatto di essere prodotto in un inven-
 
 tario pubblico o insinuato in una diffida pubblica ai creditori.
@@ -2984,7 +2984,7 @@ parte dell’AFC, nonché da qualsiasi esercizio della pretesa da parte del cont
 dell’anno in cui la pretesa è passata in giudicato.
 6 Se per un credito fiscale è rilasciato un attestato di carenza di beni, la prescrizione
 
-del diritto di esigere il pagamento è retta dalle disposizioni della LEF88.
+del diritto di esigere il pagamento è retta dalle disposizioni della LEF90.
 Art. 92
 
 Condono dell’imposta
@@ -2992,13 +2992,12 @@ Condono dell’imposta
 1 L’AFC può condonare in tutto o in parte un’imposta accertata con decisione passa-
 
 ta in giudicato se:
-a.89 il contribuente non ha fatturato e incassato l’imposta per un motivo scusabile, un trasferimento successivo della stessa non è possibile o ragionevolmente esigibile e il pagamento dell’imposta risulterebbe estremamente gravoso per lui;
 
-88
 89
+90
 
 RS 281.1
-RU 2009 7129
+RS 281.1
 
 45
 
@@ -3006,6 +3005,7 @@ RU 2009 7129
 
 Imposte
 
+a.91 il contribuente non ha fatturato e incassato l’imposta per un motivo scusabile, un trasferimento successivo della stessa non è possibile o ragionevolmente esigibile e il pagamento dell’imposta risulterebbe estremamente gravoso per lui;
 b.
 
 il contribuente deve l’imposta unicamente perché non ha rispettato prescrizioni formali o ha commesso errori per motivi di organizzazione e risulta o
@@ -3040,6 +3040,11 @@ Garanzie
 1 L’AFC può esigere garanzie per le imposte, gli interessi e le spese, anche se non
 
 sono accertati con decisione passata in giudicato, né scaduti, se:
+
+91
+
+46
+
 a.
 
 l’esazione tempestiva sembra in pericolo;
@@ -3063,6 +3068,12 @@ e.
 il contribuente presenta rendiconti in cui figurano importi manifestamente
 troppo bassi.
 
+RU 2009 7129
+
+641.20
+
+L sull’IVA
+
 2 Se il contribuente rinuncia all’esenzione dall’assoggettamento (art. 11) o opta per
 
 l’imposizione di prestazioni escluse dall’imposta (art. 22), l’AFC può esigere che
@@ -3070,14 +3081,7 @@ presti garanzie conformemente al capoverso 7.
 3 La richiesta di garanzie deve indicare la causa giuridica delle stesse, l’importo da
 
 garantire e l’ufficio incaricato di riceverle; essa vale come decreto di sequestro ai
-
-46
-
-641.20
-
-L sull’IVA
-
-sensi dell’articolo 274 LEF90. Contro la richiesta di garanzie non è ammesso reclamo.
+sensi dell’articolo 274 LEF92. Contro la richiesta di garanzie non è ammesso reclamo.
 4 La richiesta di garanzie è impugnabile con ricorso al Tribunale amministrativo
 
 federale.
@@ -3123,10 +3127,8 @@ Art. 95
 Cancellazione dal registro di commercio
 
 Una persona giuridica o uno stabilimento di un’impresa estera possono essere cancellati dal registro svizzero di commercio soltanto se l’AFC ha comunicato
-all’ufficio incaricato della tenuta del registro che l’imposta dovuta è stata pagata o è
-coperta da garanzie.
 
-90
+92
 
 RS 281.1
 
@@ -3135,6 +3137,9 @@ RS 281.1
 641.20
 
 Imposte
+
+all’ufficio incaricato della tenuta del registro che l’imposta dovuta è stata pagata o è
+coperta da garanzie.
 
 Titolo sesto: Disposizioni penali
 Art. 96
@@ -3189,23 +3194,20 @@ dell’imposta,
 
 zione d’imposta è punibile soltanto se l’errore non è stato corretto entro il termine
 previsto (art. 72 cpv. 1).
+
+48
+
+641.20
+
+L sull’IVA
+
 Art. 97
 
 Commisurazione della pena e sottrazione d’imposta qualificata
 
 1 La multa è commisurata conformemente all’articolo 106 capoverso 3 del Codice
 
-penale (CP)91; l’articolo 34 CP può essere considerato per analogia. Se il profitto
-91
-
-48
-
-RS 311.0
-
-641.20
-
-L sull’IVA
-
+penale (CP)93; l’articolo 34 CP può essere considerato per analogia. Se il profitto
 fiscale ottenuto è superiore all’importo massimo della pena comminata e l’infrazione
 è intenzionale, la multa può essere aumentata sino al doppio del profitto fiscale.
 2 In caso di circostanze aggravanti, l’importo massimo della multa comminata è
@@ -3275,8 +3277,10 @@ Ricettazione fiscale
 
 Chiunque acquista, accetta in dono, in pegno o altrimenti in custodia, occulta, aiuta a
 spacciare o mette in commercio beni sapendo o dovendo supporre che l’imposta
-sull’importazione dovuta sugli stessi è stata sottratta intenzionalmente, è punito con
-la pena applicabile all’autore.
+
+93
+
+RS 311.0
 
 49
 
@@ -3284,12 +3288,14 @@ la pena applicabile all’autore.
 
 Imposte
 
+sull’importazione dovuta sugli stessi è stata sottratta intenzionalmente, è punito con
+la pena applicabile all’autore.
 Art. 100
 
 Infrazioni commesse nell’azienda
 
 Se la multa applicabile non supera i 100 000 franchi e se la determinazione delle
-persone punibili secondo l’articolo 6 DPA92 esigerebbe provvedimenti d’inchiesta
+persone punibili secondo l’articolo 6 DPA94 esigerebbe provvedimenti d’inchiesta
 sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento
 contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda
 (art. 7 DPA).
@@ -3297,7 +3303,7 @@ Art. 101
 
 Concorso di infrazioni
 
-1 Gli articoli 7, 9, 11, 12 capoverso 4 e 13 DPA93 non sono applicabili.
+1 Gli articoli 7, 9, 11, 12 capoverso 4 e 13 DPA95 non sono applicabili.
 2 Una condanna secondo l’articolo 98 lettera a della presente legge non esclude una
 
 condanna secondo gli articoli 96 e 97.
@@ -3322,7 +3328,7 @@ Autodenuncia
 il contribuente denuncia spontaneamente un’infrazione alla presente legge
 prima che sia nota all’autorità competente, si prescinde dall’aprire un procedimento
 penale nei suoi confronti, a condizione che:
-a.94 aiuti l’autorità, per quanto si possa ragionevolmente pretendere da lui, a
+a.96 aiuti l’autorità, per quanto si possa ragionevolmente pretendere da lui, a
 determinare l’ammontare dell’imposta dovuta o da restituire; e
 b.
 
@@ -3335,15 +3341,12 @@ penale nei suoi confronti.
 3 L’autodenuncia di una persona giuridica dev’essere presentata dai suoi organi o
 
 rappresentanti. La loro responsabilità solidale secondo l’articolo 12 capoverso 3
-DPA95 decade e non si procede penalmente nei loro confronti.
-4 Una correzione del rendiconto secondo l’articolo 72 capoverso 2 è considerata
+DPA97 decade e non si procede penalmente nei loro confronti.
 
-autodenuncia.
-
-92
-93
 94
 95
+96
+97
 
 50
 
@@ -3356,11 +3359,14 @@ RS 313.0
 
 L sull’IVA
 
+4 Una correzione del rendiconto secondo l’articolo 72 capoverso 2 è considerata
+
+autodenuncia.
 Art. 103
 
 Azione penale
 
-1 La DPA96, eccettuati gli articoli 63 capoversi 1 e 2, 69 capoverso 2, 73 capo-
+1 La DPA98, eccettuati gli articoli 63 capoversi 1 e 2, 69 capoverso 2, 73 capo-
 
 verso 1, ultimo periodo, nonché 77 capoverso 4, è applicabile all’azione penale.
 2 L’azione penale per le infrazioni in materia di imposta sulle prestazioni eseguite
@@ -3373,7 +3379,7 @@ competenza sia dell’AFC sia dell’AFD, l’AFC può, d’intesa con l’AFD, 
 riunire i procedimenti presso una delle due autorità.
 4 Si può prescindere dal procedimento penale se la colpa e le conseguenze del fatto
 
-sono di lieve entità (art. 52 CP97). In tal caso è emanato un decreto di non luogo a
+sono di lieve entità (art. 52 CP99). In tal caso è emanato un decreto di non luogo a
 procedere o di abbandono.
 5 Se l’autorità competente deve istruire o giudicare anche altre cause concernenti
 
@@ -3400,9 +3406,8 @@ Prescrizione dell’azione penale
 
 1 Il diritto di avviare un procedimento penale si prescrive:
 
-96
-97
 98
+99
 
 a.
 
@@ -3423,19 +3428,18 @@ d.
 
 per qualsiasi sottrazione dell’imposta sull’importazione, in sette anni;
 
-e.
-
-per i reati secondo l’articolo 99 e gli articoli 14–17 DPA98, in sette anni dalla
-fine del periodo fiscale interessato.
 RS 313.0
 RS 311.0
-RS 313.0
 
 51
 
 641.20
 
 Imposte
+
+per i reati secondo l’articolo 99 e gli articoli 14–17 DPA100, in sette anni dalla fine del periodo fiscale interessato.
+
+e.
 
 2 L’azione penale non si prescrive più se prima della scadenza del termine di pre-
 
@@ -3460,7 +3464,7 @@ Riscossione e prescrizione delle multe e delle spese
 
 1 Le multe e le spese stabilite nel procedimento penale fiscale sono riscosse secondo
 
-la procedura di cui agli articoli 86–90. L’articolo 36 CP99 è applicabile.
+la procedura di cui agli articoli 86–90. L’articolo 36 CP101 è applicabile.
 2 La prescrizione del diritto di riscossione è retta dall’articolo 91.
 
 Titolo settimo: Disposizioni finali
@@ -3474,7 +3478,7 @@ Consiglio federale
 a.
 
 disciplina lo sgravio dall’IVA per i beneficiari di esenzioni fiscali di cui
-all’articolo 2 della legge del 22 giugno 2007100 sullo Stato ospite;
+all’articolo 2 della legge del 22 giugno 2007102 sullo Stato ospite;
 
 b.
 
@@ -3488,25 +3492,29 @@ concernenti l’imposizione delle operazioni e dell’importazione di monete d�
 oro fino.
 3 Il Consiglio federale emana le prescrizioni di esecuzione.
 
-Art. 108
-
-Dipartimento federale delle finanze
-
-Il DFF:
-a.
-99
 100
+101
+102
 
 52
 
-stabilisce i tassi d’interesse moratorio e rimuneratorio conformi al mercato e
-li adegua periodicamente;
+RS 313.0
 RS 311.0
 RS 192.12
 
 641.20
 
 L sull’IVA
+
+Art. 108
+
+Dipartimento federale delle finanze
+
+Il DFF:
+a.
+
+stabilisce i tassi d’interesse moratorio e rimuneratorio conformi al mercato e
+li adegua periodicamente;
 
 b.
 
@@ -3537,13 +3545,13 @@ Art. 110
 
 Diritto previgente: abrogazione
 
-La legge del 2 settembre 1999101 sull’IVA è abrogata.
+La legge del 2 settembre 1999103 sull’IVA è abrogata.
 Art. 111
 
 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
-…102
+…104
 
 Capitolo 3: Disposizioni transitorie
 Art. 112
@@ -3555,6 +3563,20 @@ Applicazione del diritto anteriore
 d’esecuzione rimangono ancora applicabili a tutti i fatti e rapporti di diritto sorti
 durante la loro validità. La prescrizione continua a essere retta dagli ex articoli 49
 e 50.
+
+103
+
+[RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2,
+2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637
+all. n. II 5]
+104 Le mod. possono essere consultate alla RU 2009 5203.
+
+53
+
+641.20
+
+Imposte
+
 2 Il diritto anteriore è applicabile alle prestazioni effettuate prima dell’entrata in
 
 vigore della presente legge nonché alle importazioni di beni per i quali il debito
@@ -3562,19 +3584,7 @@ d’imposta sull’importazione è sorto prima dell’entrata in vigore della pr
 3 Le prestazioni effettuate parzialmente prima dell’entrata in vigore della presente
 
 legge sono imponibili secondo il diritto anteriore. Il nuovo diritto si applica alla parte di prestazioni effettuata dopo la sua entrata in vigore.
-101
-
-[RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2,
-2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637
-all. n. II 5]
-102 Le mod. possono essere consultate alla RU 2009 5203.
-
-53
-
-641.20
 Art. 113
-
-Imposte
 
 Applicazione del nuovo diritto
 
@@ -3618,29 +3628,24 @@ nell’articolo 37 capoverso 1.
 buenti sono accordati termini sufficientemente lunghi a seconda del genere dei
 contratti di fornitura di beni e di prestazione di servizi.
 
-Capitolo 4: Referendum ed entrata in vigore
-Art. 116
-1 La presente legge sottostà a referendum facoltativo.103
-2 Fatto salvo il capoverso 3, essa entra in vigore il 1° gennaio 2010. Il Consiglio
-
-federale determina l’entrata in vigore degli articoli 34 capoverso 3 e 78 capoverso
-4.104
-3 In caso di referendum e di accettazione della presente legge in votazione popolare,
-
-il Consiglio federale ne determina l’entrata in vigore.
-103
-
-Il termine di referendum per la presente L è scaduto inutilizzato il 1° ott. 2009
-(FF 2009 3789).
-104 L’art. 78 cpv. 4 è in vigore dal 1° gen. 2012 (RU 2011 4737).
-
 54
 
 L sull’IVA
 
 641.20
 
-Disposizione transitoria della modifica del 19 marzo 2010105
+Capitolo 4: Referendum ed entrata in vigore
+Art. 116
+1 La presente legge sottostà a referendum facoltativo.105
+2 Fatto salvo il capoverso 3, essa entra in vigore il 1° gennaio 2010. Il Consiglio
+
+federale determina l’entrata in vigore degli articoli 34 capoverso 3 e 78 capoverso
+4.106
+3 In caso di referendum e di accettazione della presente legge in votazione popolare,
+
+il Consiglio federale ne determina l’entrata in vigore.
+
+Disposizione transitoria della modifica del 19 marzo 2010107
 Fino all’entrata in vigore della corrispondente disposizione della legge sull’IVA,
 sono escluse dall’imposta sul valore aggiunto le prestazioni reciproche degli organi
 di esecuzione dell’assicurazione contro la disoccupazione nonché le prestazioni
@@ -3650,7 +3655,10 @@ professionali.
 
 105
 
-RU 2011 1167 II 3; FF 2008 6761. Correzione del 20 feb. 2013 (RU 2013 809).
+Il termine di referendum per la presente L è scaduto inutilizzato il 1° ott. 2009
+(FF 2009 3789).
+106 L’art. 78 cpv. 4 è in vigore dal 1° gen. 2012 (RU 2011 4737).
+107 RU 2011 1167 II 3; FF 2008 6761. Correzione del 20 feb. 2013 (RU 2013 809).
 
 55
 
