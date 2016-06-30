@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20160101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ penali cantonali1
 
 312.3
 
-del 10 novembre 2004 (Stato 1° gennaio 2016)
+del 10 novembre 2004 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 445 del Codice di diritto processuale penale svizzero2 (CPP),3
@@ -146,7 +146,7 @@ RS 171.10
 RS 170.32
 Vedi ora la LF del 16 dic. 2005 sugli stranieri (RS 142.20).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 
 Comunicazione di decisioni penali cantonali. O
@@ -206,16 +206,16 @@ per il trasporto di viaggiatori: comunicazione all’Ufficio federale dei traspo
 17
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in
-tutto il presente testo.
+dell’O del 17 nov. 2004 sulle pubblicazioni (RS RU 2004 4937). Di detta mod. è tenuto
+conto in tutto il presente testo.
 Vedi ora: legge del 17 giu. 2011 sulla promozione dello sport (RS 415.0).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in
-tutto il presente testo.
+dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto
+in tutto il presente testo.
 Vedi ora la LF del 16 dic. 2005 (RS 455).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
-2014. Di detta mod. è tenuto conto in tutto il presente testo.
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
+gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3159).
 Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3159).
 
@@ -259,12 +259,11 @@ all’Autorità di vigilanza dei mercati finanziari21;
 Introdotta dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal 1° set. 2007
 (RU 2007 3989).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni), con effetto dal 1° gen. 2013 (RS 170.512.1).
+dell’O del 17 nov. 2004 sulle pubblicazioni), con effetto dal 1° gen. 2013 (RU 2004 4937).
 Introdotto dal n. 1 dell’all. all’O del 19 mag. 2010 sull’immissione in commercio di
 prodotti conformi a prescrizioni tecniche estere, in vigore dal 1° lug. 2010 (RU 2010 2631).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è tenuto
-conto in tutto il presente testo.
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 
 Comunicazione di decisioni penali cantonali. O
 
@@ -336,44 +335,47 @@ concerne le cause deferite ai Cantoni in virtù dell’articolo 73 capoverso 1
 9.
 
 Legge federale del 4 ottobre 2002 sulla protezione della popolazione e sulla
-protezione civile, articolo 70 capoverso 2 (RS 520.1);
+protezione civile, articolo 70 capoverso 223 (RS 520.1);
 
 10. Legge dell’8 ottobre 1982 sull’approvvigionamento del Paese, articolo 50
 capoverso 3 (RS 531);
 11. ...
 12. Legge federale del 23 settembre 1953 sulla navigazione marittima sotto bandiera svizzera, articolo 15 capoverso 3 (RS 747.30);
-13. Legge federale del 3 ottobre 1951 sugli stupefacenti, articolo 28 capoverso 223
+13. Legge federale del 3 ottobre 1951 sugli stupefacenti, articolo 28 capoverso 224
 (RS 812.121);
-14. a 18. ...
-19. Legge del 29 aprile 1998 sull’agricoltura, articolo 166 capoverso 4
-(RS 910.1);
-
+14. Legge del 6 ottobre 1995 sul servizio civile, articolo 78a capoverso 1
+(RS 824.0);
+15 a 18. ...
 22
 
 23
+24
 
 6
 
 Aggiornato dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989), dal
-n. 4 dell’all. all’O del 19 ott. 2011 (RU 2011 4759) e n. I dell’O del 2 set. 2015, in vigore dal
-1° gen. 2016 (RU 2015 3159).
+n. 4 dell’all. all’O del 19 ott. 2011 (RU 2011 4759), dal n. I dell’O del 2 set. 2015 (RU 2015
+3159) e dal n. III 1 dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1897).
+Questo cpv. è abrogato.
 Vedi ora l’art. 28 cpv. 3.
 
 Comunicazione di decisioni penali cantonali. O
 
 312.3
 
+19. Legge del 29 aprile 1998 sull’agricoltura, articolo 166 capoverso 4
+(RS 910.1);
 20. Legge del 20 giugno 1986 sulla caccia, articolo 22 capoverso 1 (RS 922.0);
 21. Legge federale dell’8 giugno 1923 concernente le lotterie e le scommesse
 professionalmente organizzate, articolo 52 capoverso 1 (RS 935.51);
 21bis. Legge del 16 dicembre 2005 sui revisori, articolo 24 (RS 221.302);
 22. Legge federale del 26 settembre 1958 concernente la garanzia dei rischi delle
-esportazioni, articolo 16 capoverso 5 [RU 1959 385]24;
-23. Legge del 10 ottobre 1997 sul riciclaggio di denaro, articolo 29 capoverso 225
+esportazioni, articolo 16 capoverso 5 [RU 1959 385]25;
+23. Legge del 10 ottobre 1997 sul riciclaggio di denaro, articolo 29 capoverso 226
 (RS 955.0).
 
-24
 25
+26
 
 Vedi ora l’art 36 cpv. 4 della LF del 16 dic. 2005 sull’assicurazione contro i rischi delle
 esportazioni (RS 946.10).
