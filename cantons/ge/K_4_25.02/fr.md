@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/172034/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/172035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ ordonnances fédérales dans le canton de Genève. Les alinéas 2, 3 et 4 du pr�
 2 La direction générale de l’agriculture et de la nature du département de l'environnement, des transports et de l’agriculture est l'autorité compétente pour le contrôle des dispositions
 relatives à l'application des produits phytosanitaires en agriculture et horticulture productrice. En cas d'infraction à ces dispositions, elle dénonce les faits au pharmacien cantonal afin
 que ce dernier prenne les mesures prévues par la loi fédérale. (7)
-3 Le service de toxicologie de l'environnement bâti du département de l'environnement, des transports et de l’agriculture (6) est l'autorité compétente pour l'application de l'article 87,
-alinéa 5, de l'ordonnance fédérale sur les produits chimiques.(3)
+3 Le service de l'air, du bruit et des rayonnements non ionisants du département de l'environnement, des transports et de l’agriculture est l'autorité compétente pour l'application de
+l'article 87, alinéa 5, de l'ordonnance fédérale sur les produits chimiques.(8)
 4 L'office cantonal de l'inspection et des relations du travail du département de la sécurité et de l’économie (6) est l'autorité compétente pour le contrôle des dispositions relatives à la
 sécurité et à la santé des travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la loi fédérale sur l'assuranceaccidents, du 20 mars 1981, dans les entreprises et les établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25, alinéa 2, de la
 loi fédérale.
@@ -46,8 +46,8 @@ Art. 3 Contrôle ultérieur
 3 L'émolument est de 250 F par heure et par inspecteur.
 Art. 4 Prélèvement d'échantillon
 1 A titre d'expertise, les autorités peuvent prélever des échantillons ainsi que prévu à l'article 42 de la loi fédérale.
-2 Elles peuvent les faire analyser, notamment par le service de la consommation et des affaires vétérinaires ou le service de toxicologie de l’environnement bâti (1). Ces services sont
-consultés au préalable sur le choix des campagnes d'analyses.
+2 Elles peuvent les faire analyser, notamment par le service de la consommation et des affaires vétérinaires ou le service de l'air, du bruit et des rayonnements non ionisants. Ces
+services sont consultés au préalable sur le choix des campagnes d'analyses.(8)
 3 Les services précités facturent les analyses non conformes directement à la personne auprès de laquelle l'échantillon a été prélevé.
 Art. 5 Décisions et voie de recours
 Les décisions prises par les autorités cantonales d'exécution selon l'article 42 de la loi fédérale peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de
@@ -84,6 +84,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 25.11.2015
+15.06.2016
 
 11.11.2008
 18.05.2010
@@ -92,6 +93,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 17.05.2016
+01.07.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3, 4/2)
@@ -101,3 +103,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3)
 6. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3, 1/4)
 7. n.t. : 1/2
+8. n.t. : 1/3, 4/2
