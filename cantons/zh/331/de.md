@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331"
 title: "Straf- und Justizvollzugsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/331-071.html"
+version: "2016-07-01"
+source: "https://zh.odat.ch/cc/331-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22445"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -274,15 +274,17 @@ Zur Aufrechterhaltung oder Wiederherstellung der betrieblichen Sicherheit oder O
 
 <sup>3</sup> Lautet das Urteil oder der Vollzugsentscheid auf eine ambulante oder stationäre Massnahme und ist die verurteilte Person mit dem sofortigen Vollzugsantritt einverstanden, teilt das Gericht dem Amt diesen Entscheid unter Beilage der Akten unverzüglich mit.
 
-###### § 26 Bekanntgabe von Personendaten – a. An Amtsstellen und Betroffene
+###### § 26[^12] Bekanntgabe von Personendaten – a. An Amtsstellen und Betroffene
 
-<sup>1</sup> Nach rechtskräftiger Verurteilung einer Person stellen Strafverfolgungsbehörden und Gerichte der für den Strafvollzug zuständigen Verwaltungseinheit auf deren Verlangen sämtliche für den Vollzug erforderlichen Akten zu.
+<sup>1</sup> Nach rechtskräftiger Verurteilung einer Person und bei Vollzugsanordnungen in hängigen Verfahren stellen Strafverfolgungsbehörden und Gerichte der für den Vollzug zuständigen Amtsstelle auf deren Verlangen sämtliche für den Vollzug erforderlichen Akten zu.
 
-<sup>2</sup> Mitarbeitende der Direktion sind im Rahmen ihrer dienstlichen Tätigkeit berechtigt, alle über eine Person angelegten Untersuchungs-, Gerichts- und Vollzugsakten einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und erforderlich ist.
+<sup>2</sup> Mit dem Vollzug Beauftragte sind im Rahmen ihrer Tätigkeit berechtigt, alle über eine Person angelegten Untersuchungs-, Gerichts- und Vollzugsakten einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und erforderlich ist.
 
-<sup>3</sup> Jede Person hat Anspruch auf Zugang zu den über sie geführten Vollzugsakten. Nimmt sie ärztliche Hilfe in Anspruch, hat sie das Recht auf Zugang zu ihrer Krankengeschichte. § 18 des Datenschutzgesetzes[^12] bleibt vorbehalten.
+<sup>3</sup> Ärztliche Mitarbeitende der für den Vollzug zuständigen Amtsstelle und in ihrem Auftrag tätige Ärztinnen und Ärzte sind zur Einsichtnahme in die Patientendokumentation und ärztlichen Berichte über Personen, die sich im Straf- oder Massnahmenvollzug befinden, berechtigt, wenn dies für ihre Aufgabenerfüllung notwendig ist.
 
-<sup>4</sup> Die Vollzugsakten umfassen nebst den grundlegenden Akten des Untersuchungs- und Gerichtsverfahrens die für das Vollzugsverfahren wesentlichen Gutachten, Berichte, Protokolle und Verfügungen.
+<sup>4</sup> Jede Person hat Anspruch auf Zugang zu den über sie geführten Vollzugsakten. Nimmt sie ärztliche Hilfe in Anspruch, hat sie das Recht auf Zugang zu ihrer Patientendokumentation.
+
+<sup>5</sup> Die Vollzugsakten umfassen nebst den grundlegenden Akten des Untersuchungs- und Gerichtsverfahrens die für das Vollzugsverfahren wesentlichen Gutachten, Berichte, Protokolle und Verfügungen.
 
 ###### § 27 b. An Dritte
 
@@ -293,15 +295,36 @@ Zur Aufrechterhaltung oder Wiederherstellung der betrieblichen Sicherheit oder O
 
 <sup>2</sup> Die Verurteilten werden über die Mitteilung nicht informiert.
 
+###### § 27a[^13] Aktenaufbewahrung
+
+<sup>1</sup> Die für den Vollzug zuständige Amtsstelle bewahrt ihre Akten nach Abschluss des Vollzugsverfahrens während 15 Jahren auf.
+
+<sup>2</sup> Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte für die Zeit nach Ablauf von zehn Jahren.
+
+###### § 27b[^13] Zugriff auf Vollzugsdaten – a. Zugriffsberechtigte
+
+Die für den Vollzug zuständige Amtsstelle gewährt folgenden Stellen direkten elektronischen Zugriff auf die Vollzugsdaten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren:
+
+- a. den Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c GOG[^8],
+- b. der Kantonspolizei und den kommunalen Polizeien.
+
+###### § 27c[^13] b. Voraussetzungen und Umfang des Zugriffs
+
+<sup>1</sup> Der Zugriff ist zulässig, wenn die Daten der berechtigten Amtsstelle wesentliche Aufschlüsse geben können, insbesondere zur Erforschung des Aufenthaltsortes von Personen.
+
+<sup>2</sup> Der Regierungsrat stellt sicher, dass der Zugriff der berechtigten Amtsstelle auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt ist.
+
+<sup>3</sup> Er regelt die Einzelheiten des Zugriffs auf die Vollzugsdaten, erlässt Datensicherheitsvorschriften und regelt die Zugriffsrechte.
+
 ###### § 28 Kostenbeteiligung
 
 Der verurteilten Person zustehende Versicherungsleistungen für Behandlungen werden zur Kostendeckung verwendet.
 
 ###### § 29[^7] Rechtsmittel
 
-<sup>1</sup> Anordnungen der Verwaltungsbehörden können gemäss dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^11] angefochten werden.[^13]
+<sup>1</sup> Anordnungen der Verwaltungsbehörden können gemäss dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^11] angefochten werden.[^14]
 
-<sup>2</sup> Betrifft eine Anordnung Vollzugsöffnungen gemäss Art. 75a Abs. 2 StGB[^3] gegenüber einer verwahrten oder zu lebenslänglicher Freiheitsstrafe verurteilten Person, ist die Oberstaatsanwaltschaft zur Erhebung von Rechtsmitteln legitimiert.
+<sup>2</sup> Betrifft eine Anordnung Vollzugsöffnungen gemäss Art. 75 a Abs. 2 StGB[^3] gegenüber einer verwahrten oder zu lebenslänglicher Freiheitsstrafe verurteilten Person, ist die Oberstaatsanwaltschaft zur Erhebung von Rechtsmitteln legitimiert.
 
 ###### § 30 Aufsichtsbeschwerde
 
@@ -356,7 +379,7 @@ Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder Strafe durch Flu
 - a. Hausordnungen, Reglemente oder andere Vollzugsvorschriften,
 - b. im Rahmen der Vollzugsplanung auferlegte Verpflichtungen.
 
-<sup>2</sup> Unter Vorbehalt der nachfolgenden Bestimmungen gilt das Disziplinarrecht für Erwachsene sinngemäss (§§ 23 b ff.).
+<sup>2</sup> Unter Vorbehalt der nachfolgenden Bestimmungen gilt das Disziplinarrecht für Erwachsene sinngemäss (§§ 23 bff.).
 
 <sup>3</sup> Vorwiegend pädagogische Massnahmen von geringer Schwere oder Bedeutung können nicht mit Rechtsmitteln angefochten werden.
 
@@ -434,5 +457,7 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht
 [^9]: SR 312.1.
 [^10]: Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^11]: LS 175.2.
-[^12]: Heute § 23 des Gesetzes über die Information und den Datenschutz (IDG) vom 12. Februar 2007 (LS 170.4).
-[^13]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^12]: Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
+[^13]: Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
+[^14]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^15]: Obsolet.
