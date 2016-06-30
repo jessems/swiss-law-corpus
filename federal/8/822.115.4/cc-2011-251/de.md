@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Verordnung des WBF vom 21. April 2011 über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung"
 lang: "de"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20150501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20150501-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des WBF
 über die Ausnahmen vom Verbot von Nacht- und
 Sonntagsarbeit während der beruflichen Grundbildung
-vom 21. April 2011 (Stand am 1. Mai 2015)
+vom 21. April 2011 (Stand am 1. Juli 2016)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf Artikel 14 der Jugendarbeitsschutzverordnung vom
@@ -76,7 +76,7 @@ Systemgastronomiefachfrau EFZ/Systemgastronomiefachmann EFZ.
 AS 2011 1661
 1
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 2
 SR 822.115
 3
@@ -540,6 +540,27 @@ ab dem vollendeten 17. Altersjahr: höchstens 2 Sonn- oder Feiertage pro
 Monat und höchstens 12 Sonn- oder Feiertage pro Jahr, jedoch höchstens
 2 Feiertage pro Jahr, die nicht auf einen Sonntag fallen.
 
+Art. 11c14
+
+Logistik
+
+1 Lernende in den folgenden beruflichen Grundbildungen dürfen ab dem vollendeten
+
+16. Altersjahr höchstens 2 Nächte pro Woche und höchstens 10 Nächte pro Jahr
+arbeiten:
+a.
+
+Logistikerin EFZ/Logistiker EFZ mit der Fachrichtung Distribution und
+Lager;
+
+b.
+
+Logistikerin EBA/Logistiker EBA.
+
+2 Lernende in der beruflichen Grundbildung Logistikerin EFZ/Logistiker EFZ mit
+
+der Fachrichtung Verkehr dürfen ab dem vollendeten 17. Altersjahr höchstens
+2 Nächte pro Woche und höchstens 10 Nächte pro Jahr arbeiten.
 Art. 12
 
 Veranstaltungsbereich
@@ -564,6 +585,9 @@ Auf eine Woche mit Nachtarbeit folgt mindestens eine Woche ohne Nachtarbeit.
 2 Für den Einsatz von Lernenden an Sonntagen und den Sonntagen gleichgestellten
 
 Feiertagen gelten folgende Bestimmungen:
+
+14
+
 a.
 
 Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens einen Sonnoder Feiertag pro Monat arbeiten, jedoch höchstens 2 Feiertage pro Jahr, die
@@ -575,11 +599,19 @@ Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 2 Sonn- oder
 Feiertage pro Monat arbeiten, jedoch höchstens 2 Feiertage pro Jahr, die
 nicht auf einen Sonntag fallen.
 
+Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1411).
+
+7
+
+822.115.4
 Art. 13
+
+Arbeitnehmerschutz
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des WBF vom 29. Mai 200814 über die Ausnahmen vom Verbot
+Die Verordnung des WBF vom 29. Mai 200815 über die Ausnahmen vom Verbot
 von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
 Art. 14
 
@@ -587,14 +619,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 
-14
-
-[AS 2008 2473, 2009 1613, 2010 533 1507]
-
-7
-
-822.115.4
+15
 
 8
 
-Arbeitnehmerschutz
+[AS 2008 2473, 2009 1613, 2010 533 1507]
