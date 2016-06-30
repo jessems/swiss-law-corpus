@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.260"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/180730/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/180733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32090"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Informations- und Datenschutzgesetz
 
 Gesetz über die Information und den Datenschutz
 (Informations- und Datenschutzgesetz, IDG)
-Vom 9. Juni 2010 (Stand 1. Juli 2015)
+Vom 9. Juni 2010 (Stand 1. Juli 2016)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates
 Nr. 08.0637.01 vom 10. Februar 2009 sowie in den Bericht der Justiz-,
@@ -23,7 +23,7 @@ Sicherheits- und Sportkommission Nr. 08.0637.02 vom 14. April 2010,
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1.
+§ 1
 
 Gegenstand und Zweck
 
@@ -40,7 +40,7 @@ die Grundrechte von Personen zu schützen, über welche die
 öffentlichen Organe Personendaten bearbeiten.
 1
 
-§ 2.
+§ 2
 
 Geltungsbereich
 
@@ -65,7 +65,7 @@ gewährleisten.
 1
 
 153.260
-§ 3.
+§ 3
 
 Regierung und Verwaltung
 
@@ -111,7 +111,7 @@ das Einsichtgewähren, Weitergeben oder Veröffentlichen.
 1
 
 II. Allgemeine Grundsätze für den Umgang mit Informationen
-§ 4.
+§ 4
 
 Transparenzprinzip
 
@@ -119,7 +119,7 @@ Das öffentliche Organ gestaltet den Umgang mit Informationen so,
 dass es rasch, umfassend und sachlich informieren kann.
 1
 
-§ 5.
+§ 5
 
 Informationsverwaltung
 
@@ -130,7 +130,7 @@ Das öffentliche Organ verwaltet seine Informationen nach den Vorschriften über
 
 Informations- und Datenschutzgesetz
 
-§ 6.
+§ 6
 
 153.260
 
@@ -141,7 +141,7 @@ Die Verantwortung für den Umgang mit Informationen trägt dasjenige öffentlich
 Bearbeiten mehrere öffentliche Organe einen gemeinsamen Informationsbestand, regeln sie die Verantwortung.
 1
 
-§ 7.
+§ 7
 
 Bearbeiten im Auftrag
 
@@ -157,7 +157,7 @@ Es bleibt für den Umgang mit Informationen nach diesem Gesetz
 verantwortlich.
 1
 
-§ 8.
+§ 8
 
 Informationssicherheit
 
@@ -184,7 +184,7 @@ der Gemeinderat für die kommunale Verwaltung.
 1
 
 III. Besondere Grundsätze für den Umgang mit Personendaten
-§ 9.
+§ 9
 
 Voraussetzungen für das Bearbeiten von Personendaten
 
@@ -212,7 +212,7 @@ es für eine in einem Gesetz klar umschriebene Aufgabe zwingend notwendig ist.
 3
 Das Bearbeiten von Personendaten hat nach Treu und Glauben zu
 erfolgen und muss verhältnismässig sein.
-§ 9a. 1)
+§ 9a 1)
 
 Voraussetzungen für das Bearbeiten von besonderen Personendaten im Rahmen von Pilotversuchen
 
@@ -245,7 +245,7 @@ Der Regierungsrat regelt die Modalitäten der Datenbearbeitung in
 einer Verordnung.
 1
 
-§ 10.
+§ 10
 
 Voraussetzungen für das Bearbeiten von Personendaten
 zu einem nicht personenbezogenen Zweck
@@ -275,7 +275,7 @@ Informations- und Datenschutzgesetz
 
 … 2)
 
-§ 11.
+§ 11
 
 Richtigkeit
 
@@ -283,7 +283,7 @@ Personendaten müssen richtig und, soweit es der Verwendungszweck
 erfordert, vollständig sein.
 1
 
-§ 12.
+§ 12
 
 Zweckbindung
 
@@ -291,7 +291,7 @@ Personendaten dürfen nur zu dem Zweck bearbeitet werden, zu dem
 sie erhoben worden sind, soweit nicht eine gesetzliche Grundlage ausdrücklich eine weitere Verwendung vorsieht oder die betroffene Person im Einzelfall einwilligt.
 1
 
-§ 13.
+§ 13
 
 Vorabkontrolle
 
@@ -304,7 +304,7 @@ Die oder der Datenschutzbeauftragte gibt die Beurteilung in Form
 einer Empfehlung gemäss § 46 ab.
 1
 
-§ 14.
+§ 14
 
 Datenvermeidung und Datensparsamkeit bei IT-Systemen
 
@@ -317,7 +317,7 @@ der Aufwand in einem angemessenen Verhältnis zu dem angestrebten
 Schutzzweck steht.
 1
 
-§ 15.
+§ 15
 
 Erkennbarkeit der Beschaffung
 
@@ -341,7 +341,7 @@ Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Geschäftsnr.
 5
 
 153.260
-§ 16.
+§ 16
 
 Regierung und Verwaltung
 
@@ -351,7 +351,7 @@ Nicht mehr benötigte Personendaten, die von der gemäss Archivgesetz zuständig
 vom öffentlichen Organ zu vernichten.
 1
 
-§ 17.
+§ 17
 
 Besondere Voraussetzungen für den Einsatz von Videoüberwachung
 
@@ -372,7 +372,7 @@ Vorbehalten bleibt die Verwendung für ein straf- oder zivilrechtliches Verfahre
 der Anzeige oder der Klage den zuständigen Behörden zu übergeben.
 1
 
-§ 18.
+§ 18
 
 Reglement für das Videoüberwachungssystem
 
@@ -386,8 +386,8 @@ kantonaler öffentlicher Organe;
 b)
 der Gemeinderat bei Systemen im Verantwortungsbereich
 kommunaler öffentlicher Organe;
-c)
-das Appellationsgericht bei Systemen im Verantwortungsbereich von Gerichten;
+c) 3) der Gerichtsrat bei Systemen im Verantwortungsbereich von
+Gerichten;
 d)
 die Direktion selbständiger Anstalten und Körperschaften
 des öffentlichen Rechts bei Systemen in ihrem Verantwortungsbereich.
@@ -398,19 +398,24 @@ der Videoüberwachung zu evaluieren.
 4
 Vor dem Erlass und der Verlängerung eines Reglements ist das Vorhaben der oder dem Datenschutzbeauftragten zur Vorabkontrolle
 vorzulegen.
-5
-Der Regierungsrat regelt das Nähere für die kantonale Verwaltung.
-Für die Gerichte, die Gemeinden und die selbständigen Anstalten und
-Körperschaften gilt die Regelung des Kantons sinngemäss.
 1
+
+3)
 
 6
 
+Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
+
 Informations- und Datenschutzgesetz
 
-§ 19.
-
 153.260
+
+Der Regierungsrat regelt das Nähere für die kantonale Verwaltung.
+Für die Gerichte, die Gemeinden und die selbständigen Anstalten und
+Körperschaften gilt die Regelung des Kantons sinngemäss.
+5
+
+§ 19
 
 Qualitätssicherung
 
@@ -420,7 +425,7 @@ Stelle prüfen und bewerten lassen.
 1
 
 IV. Bekanntgabe von Informationen
-§ 20.
+§ 20
 
 Informationstätigkeit von Amtes wegen
 
@@ -435,7 +440,7 @@ Der Regierungsrat regelt die Informationstätigkeit für die kantonale
 Verwaltung, der Gemeinderat für die kommunale Verwaltung.
 1
 
-§ 21.
+§ 21
 
 Bekanntgabe von Personendaten
 
@@ -468,7 +473,7 @@ vorausgesetzt werden darf.
 7
 
 153.260
-§ 22.
+§ 22
 
 Regierung und Verwaltung
 
@@ -485,7 +490,7 @@ die Personendaten zu anonymisieren oder zu pseudonymisieren, sobald es der Bearb
 b)
 die Auswertungen nur so bekannt zu geben, dass keine Rückschlüsse auf betroffene Personen möglich sind.
 3
-… 3)
+… 4)
 4
 Privaten kann das öffentliche Organ Personendaten zur Bearbeitung
 für Zwecke der Wissenschaft und Forschung bekannt geben, sofern
@@ -501,11 +506,11 @@ für die Informationssicherheit zu sorgen.
 5
 Unter den gleichen Voraussetzungen kann die richterliche Behörde
 den in einem kantonalen Anwaltsregister nach dem Anwaltsgesetz des
-Bundes 4) eingetragenen Advokatinnen und Advokaten zum Zweck
+Bundes 5) eingetragenen Advokatinnen und Advokaten zum Zweck
 der Berufsausübung Urteile mit Personendaten bekannt geben.
 1
 
-§ 23.
+§ 23
 
 Grenzüberschreitende Bekanntgabe von Personendaten
 
@@ -526,9 +531,9 @@ unerlässlich ist oder
 § 22 Abs.2 aufgehoben durch § 19 Ziff. 2 des Gesetzes über die öffentliche
 Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Geschäftsnr.
 13.0634).
-4)
+5)
 SR 935.61.
-3)
+4)
 
 8
 
@@ -543,7 +548,7 @@ hat oder, falls sie dazu nicht in der Lage ist, die Bekanntgabe
 in ihrem Interesse liegt und ihre Zustimmung in guten Treuen
 vorausgesetzt werden darf.
 
-§ 24.
+§ 24
 
 Verzeichnis der Verfahren, bei denen Personendaten bearbeitet werden
 
@@ -555,7 +560,7 @@ Der Regierungsrat regelt in der Verordnung den Inhalt des Verzeichnisses und die
 1
 
 V. Informationszugangsrecht und andere Rechtsansprüche
-§ 25.
+§ 25
 
 Zugang zu Informationen
 
@@ -567,14 +572,14 @@ In hängigen Verwaltungs- und Verwaltungsrekursverfahren richtet
 sich der Anspruch auf Zugang zu Informationen nach dem massgeblichen Verfahrensrecht.
 1
 
-§ 26.
+§ 26
 
 Zugang zu den eigenen Personendaten
 
 Jede Person hat Anspruch darauf zu wissen, ob bei einem öffentlichen Organ Personendaten über sie vorhanden sind, und gegebenenfalls auf Zugang zu diesen eigenen Personendaten.
 1
 
-§ 27.
+§ 27
 
 Schutz der eigenen Personendaten
 
@@ -593,7 +598,7 @@ schriftlich feststellt.
 Der Regierungsrat regelt das Nähere.
 1
 
-§ 28.
+§ 28
 
 Sperrung der Bekanntgabe von Personendaten
 
@@ -620,7 +625,7 @@ c)
 die um Bekanntgabe ersuchende Person glaubhaft macht,
 dass die Personendaten zur Durchsetzung ihrer Rechtsansprüche erforderlich sind.
 4
-Ist ein Gesuch nach Abs. 3 5) lit. c nicht von vornherein abzuweisen,
+Ist ein Gesuch nach Abs. 3 6) lit. c nicht von vornherein abzuweisen,
 gibt das öffentliche Organ der betroffenen Person Gelegenheit zur
 Stellungnahme innert angemessener Frist. Den Entscheid eröffnet es
 in Form einer anfechtbaren Verfügung, wenn es die betroffene Person
@@ -629,7 +634,7 @@ oder die Gesuch stellende Person verlangt.
 
 VI. Einschränkungen bei der Bekanntgabe von und beim Zugang
 zu Informationen
-§ 29.
+§ 29
 
 Verweigerung oder Aufschub
 
@@ -662,7 +667,7 @@ die Bekanntgabe von oder der Zugang zu Informationen verlangt wird, die dem öff
 mitgeteilt worden sind und deren Geheimhaltung es zugesichert hat.
 1
 
-5)
+6)
 
 § 28 Abs. 4: Verweis redaktionell berichtigt.
 
@@ -678,7 +683,7 @@ Organs die betroffene Person zu stark belasten, kann er einer Person
 ihres Vertrauens gewährt werden. Sofern die betroffene Person es ausdrücklich wünscht, ist ihr direkt und umfassend Zugang zu ihren Personendaten zu gewähren.
 4
 
-§ 30.
+§ 30
 
 Anonymisierung von Personendaten
 
@@ -691,7 +696,7 @@ Personendaten.
 1
 
 VII. Verfahren auf Zugang zu Informationen
-§ 31.
+§ 31
 
 Gesuch
 
@@ -702,7 +707,7 @@ Die Person, die ein Gesuch auf Zugang zu den eigenen Personendaten stellt, muss 
 Identität für das ersuchte öffentliche Organ zweifelsfrei feststeht.
 1
 
-§ 32.
+§ 32
 
 Prüfung
 
@@ -716,7 +721,7 @@ angemessener Frist, ausser wenn es auch ohne deren Stellungnahme
 klar ist, dass der Zugang ganz oder teilweise verweigert werden muss.
 1
 
-§ 33.
+§ 33
 
 Entscheid
 
@@ -741,7 +746,7 @@ Innert 30 Tagen nach Eingang der Mitteilung gemäss den Abs. 2 und
 3 können die gesuchstellende Person und die Drittperson beim öffentlichen Organ den Erlass einer anfechtbaren Verfügung verlangen.
 3
 
-§ 34.
+§ 34
 
 Gewährung des Zugangs
 
@@ -758,7 +763,7 @@ Auf ein mündlich gestelltes Zugangsgesuch hin kann das öffentliche
 Organ der gesuchstellenden Person die Informationen mündlich mitteilen.
 1
 
-§ 35.
+§ 35
 
 Fristen
 
@@ -773,7 +778,7 @@ der Gründe mitzuteilen, bis wann der Entscheid vorliegen
 wird.
 1
 
-§ 36.
+§ 36
 
 Gebühren
 
@@ -804,7 +809,7 @@ Informations- und Datenschutzgesetz
 153.260
 
 VIII. Die oder der Datenschutzbeauftragte
-§ 37.
+§ 37
 
 Kantonale Aufsichtsstelle
 
@@ -814,7 +819,7 @@ oder «Der Datenschutzbeauftragte» eine unabhängige Aufsichtsstelle.
 Er kann die Aufsichtsstelle auf Grund eines Staatsvertrags gemeinsam mit anderen Kantonen führen.
 1
 
-§ 38.
+§ 38
 
 Stellung
 
@@ -825,13 +830,12 @@ zugeordnet.
 3
 Der Kontrolle durch die Datenschutzbeauftragte oder den Datenschutzbeauftragten unterstehen nicht:
 a)
-die Mitglieder des Grossen Rates und der Grosse Rat als
-Behörde und
+die Mitglieder des Grossen Rates und der Grosse Rat als Behörde und
 b)
 der Regierungsrat als Behörde.
 1
 
-§ 39.
+§ 39
 
 Leitung
 
@@ -846,7 +850,7 @@ Das Amt der oder des Beauftragten kann auf zwei Personen mit maximal 100 Stellen
 Die oder der Beauftragte kann bei schwerwiegender Amtspflichtverletzung oder bei fachlichem Ungenügen vom Grossen Rat mit Zweidrittelsmehrheit vor Ablauf der Amtsdauer abgewählt werden.
 1
 
-§ 40.
+§ 40
 
 Unvereinbarkeit
 
@@ -864,7 +868,7 @@ wenn wichtige Gründe entgegenstehen.
 13
 
 153.260
-§ 41. 6)
+§ 41 7)
 
 Regierung und Verwaltung
 
@@ -884,14 +888,14 @@ ein Verfahren betr. Einreihung durchzuführen, können innert 30 Tagen von der S
 beim Büro des Grossen Rates angefochten werden. Dieses entscheidet nach Anhörung der Begutachtungskommission.
 1
 
-§ 42. 7)
+§ 42 8)
 1
 
 Budget
 
 Die Aufsichtsstelle erstellt ihr Budget selbständig.
 
-§ 43.
+§ 43
 
 Kommunale Aufsichtsstelle
 
@@ -908,7 +912,7 @@ Die §§ 44 bis 50 gelten für die kommunale Aufsichtsstelle in ihrem
 Zuständigkeitsbereich.
 1
 
-§ 44.
+§ 44
 
 Aufgaben
 
@@ -926,14 +930,14 @@ berät die öffentlichen Organe in Fragen des Umgangs mit Informationen;
 d)
 berät die betroffenen Personen über ihre Rechte;
 
-6)
+7)
 
 § 41 in der Fassung von Abschn. II Ziff. 3 des GRB vom 13. 3. 2013 (wirksam
 seit 28. 4. 2013; Geschäftsnr. 12.1046).
 § 42 in der Fassung von Abschn. II Ziff. 3 des GRB vom 13. 3. 2013 (wirksam
 seit 28. 4. 2013; Geschäftsnr. 12.1046).
 
-7)
+8)
 
 14
 
@@ -942,7 +946,7 @@ Informations- und Datenschutzgesetz
 e)
 f)
 
-§ 45.
+§ 45
 
 153.260
 
@@ -960,10 +964,10 @@ Die öffentlichen Organe und die beauftragten Dritten sind verpflichtet, die Auf
 mit.
 3
 Die Berichte, welche die oder der Datenschutzbeauftragte im Rahmen der Kontrolltätigkeit erstellt, und die ihnen zugrunde liegenden
-Materialien sind nicht öffentlich zugänglich im Sinne von § 25 Abs. 1. 8)
+Materialien sind nicht öffentlich zugänglich im Sinne von § 25 Abs. 1. 9)
 1
 
-§ 46.
+§ 46
 
 Empfehlungen
 
@@ -974,7 +978,7 @@ gegenüber der oder dem Datenschutzbeauftragten zu erklären, ob es
 der Empfehlung folgen will.
 1
 
-§ 47.
+§ 47
 
 Weisungen zum Bearbeiten von Personendaten
 
@@ -999,7 +1003,7 @@ Werden schutzwürdige Interessen offensichtlich gefährdet oder verletzt, so kan
 durch das Appellationsgericht einschränkt oder einstellt.
 1
 
-8)
+9)
 
 § 45 Abs. 3 beigefügt durch Abschn. II Ziff. 3 des GRB vom 13. 3. 2013 (wirk sam seit 28. 4. 2013; Geschäftsnr. 12.1046).
 
@@ -1013,7 +1017,7 @@ Das öffentliche Organ, an welches die Weisung gerichtet ist, kann sie
 mit einem Rekurs nach den allgemeinen Vorschriften beim Appellationsgericht anfechten.
 5
 
-§ 48.
+§ 48
 
 Zusammenarbeit
 
@@ -1022,7 +1026,7 @@ oder seiner Aufgaben mit den Organen der anderen Kantone, des
 Bundes und des Auslandes, welche die gleichen Aufgaben erfüllen, zusammen.
 1
 
-§ 49.
+§ 49
 
 Verschwiegenheit
 
@@ -1032,7 +1036,7 @@ nehmen, der gleichen Pflicht zur Verschwiegenheit wie das bearbeitende öffentli
 Die Pflicht zur Verschwiegenheit gilt über die Beendigung der Funktion hinaus.
 1
 
-§ 50.
+§ 50
 
 Berichterstattung
 
@@ -1043,7 +1047,7 @@ Der Bericht wird veröffentlicht.
 1
 
 IX. Strafbestimmungen
-§ 51.
+§ 51
 
 Vertragswidriges Bearbeiten von Personendaten
 
@@ -1058,14 +1062,14 @@ mit Busse bestraft.
 1
 
 X. Änderung und Aufhebung bisherigen Rechts
-§ 52.
+§ 52
 
-Änderung bisherigen Rechts 9)
+Änderung bisherigen Rechts 10)
 
 1
 
 1. Aufenthaltsgesetz
-9)
+10)
 
 § 52: Die Änderungen werden hier nicht abgedruckt.
 
@@ -1076,23 +1080,23 @@ Informations- und Datenschutzgesetz
 153.260
 
 Das Gesetz über das Aufenthaltswesen (Aufenthaltsgesetz) vom 16.
-September 1998 10) wird wie folgt geändert:
+September 1998 11) wird wie folgt geändert:
 2. Organisationsgesetz
 Das Gesetz betreffend die Organisation des Regierungsrates und der
 Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22.
-April 1976 11) wird wie folgt geändert:
+April 1976 12) wird wie folgt geändert:
 3. Archivgesetz
 Das Gesetz über das Archivwesen (Archivgesetz) vom 11. September
-1996 12) wird wie folgt geändert:
+1996 13) wird wie folgt geändert:
 4. Personalgesetz
-Das Personalgesetz vom 17. November 1999 13) wird wie folgt geändert:
+Das Personalgesetz vom 17. November 1999 14) wird wie folgt geändert:
 5. Steuergesetz
 Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April
-2000 14) wird wie folgt geändert:
+2000 15) wird wie folgt geändert:
 6. Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt
-Das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt vom 19. Januar 1994 15) wird wie
+Das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt vom 19. Januar 1994 16) wird wie
 folgt geändert:
-§ 53.
+§ 53
 
 Aufhebung bisherigen Rechts
 
@@ -1102,39 +1106,38 @@ aufgehoben.
 1
 
 XI. Schlussbestimmungen
-§ 54.
+§ 54
 
 Fristen
 
 Innerhalb zweier Jahre nach Wirksamwerden dieses Gesetzes sind
-die Verzeichnisse der Informationsbestände mit Personendaten
-gemäss § 24 zu veröffentlichen.
+die Verzeichnisse der Informationsbestände mit Personendaten gemäss § 24 zu veröffentlichen.
 2
 Der Regierungsrat kann die Frist auf begründetes Gesuch hin um ein
 Jahr verlängern.
 1
 
-§ 55.
+§ 55
 
 Wirksamkeit
 
 Dieses Gesetz ist zu publizieren. Der Regierungsrat bestimmt nach
-Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 16)
+Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 17)
 1
 
 SG 122.200.
 SG 153.100.
 SG 153.600.
-13)
-SG 162.100.
 14)
-SG 640.100.
+SG 162.100.
 15)
-SG 832.500.
+SG 640.100.
 16)
+SG 832.500.
+17)
 Wirksam seit 1. 1. 2012.
-10)
 11)
 12)
+13)
 
 17
