@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.910"
 title: "Verordnung zum Allmendgebührengesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.910/versions/2775/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.910/versions/3887/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3924"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Allmendgebührengesetz
 
-Vom 26. November 2002 (Stand 1. Januar 2014)
+Vom 26. November 2002 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -126,7 +126,7 @@ Soweit das technische Equipment zu einer Antenne (Funksende-/ Empfangsanlage (RB
 <sup>1</sup> Wenn der Aufwand das Durchschnittsmass nicht übersteigt, werden anstelle der tatsächlichen Kosten folgende Gebühren erhoben:
 
 - 1. Für eine Kontrolle einschliesslich Mahnung
-- 2. Für eine Verzeigung
+- 2. \* Für eine Überweisung mit Antrag an die Staatsanwaltschaft
 
 # E. Verwaltungsgebühren
 
@@ -181,6 +181,7 @@ KB 04.12.2002
 | 04.05.2010 | 09.05.2010 | § 8 Abs. 4 | eingefügt | - |
 | 17.09.2013 | 01.01.2014 | § 2 | Titel geändert | - |
 | 17.09.2013 | 01.01.2014 | § 2 Abs. 1, lit. 3., c) | eingefügt | - |
+| 28.06.2016 | 01.07.2016 | § 7 Abs. 1, lit. 2. | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -191,6 +192,7 @@ KB 04.12.2002
 | § 2 Abs. 1, lit. 3., c) | 17.09.2013 | 01.01.2014 | eingefügt | - |
 | § 4 | 23.12.2008 | 01.01.2009 | eingefügt | - |
 | § 4 Abs. 2 | 23.12.2008 | 01.01.2009 | eingefügt | - |
+| § 7 Abs. 1, lit. 2. | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 8 Abs. 3 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 8 Abs. 4 | 04.05.2010 | 09.05.2010 | eingefügt | - |
 | Titel F. | 05.12.2006 | 14.12.2006 | eingefügt | - |
