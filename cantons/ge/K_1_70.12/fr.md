@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.12"
 title: "Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/171641/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/171642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31054"
 format: "pdf"
 ---
@@ -29,7 +29,8 @@ arrête :
 Chapitre I Autorités et procédures
 Art. 1 Autorités
 1 Sous réserve des alinéas suivants, le pharmacien cantonal est l'autorité compétente pour appliquer l'ordonnance fédérale.
-2 Le service de toxicologie de l’environnement bâti (2) est l'autorité compétente pour l'exécution des différentes annexes de l'ordonnance fédérale en relation avec les bâtiments.
+2 Le service de l'air, du bruit et des rayonnements non ionisants est l'autorité compétente pour l'exécution des différentes annexes de l'ordonnance fédérale en relation avec les
+bâtiments.(10)
 3 Le service de géologie, sols et déchets est l’autorité compétente pour le contrôle des installations de compostage ainsi que prévu au chapitre 2.3 de l’annexe 2.6 de l’ordonnance
 fédérale.(1)
 Art. 2 (9) Autorisations
@@ -38,7 +39,7 @@ nature.
 2 La direction générale de l’agriculture et de la nature délivre les autorisations exceptionnelles mentionnées au chapitre 1.2, alinéa 3, de l'annexe 2.5 de l'ordonnance fédérale.
 Art. 3 Prélèvements d'échantillons
 1 A titre d'expertise, les autorités visées à l'article 1 peuvent prélever des échantillons.
-2 Les analyses requises sont confiées au service de toxicologie de l’environnement bâti (2), qui est consulté au préalable sur le choix des campagnes d'analyses.
+2 Les analyses requises sont confiées au service de l'air, du bruit et des rayonnements non ionisants, qui est consulté au préalable sur le choix des campagnes d'analyses. (10)
 3 Ce service facture directement les frais d'analyses non conformes à la personne auprès de laquelle l'échantillon a été prélevé.
 Art. 4 Collaboration et échange de données
 1 Les autorités visées à l'article 1 peuvent requérir de toute autre autorité cantonale les informations, préavis ou expertises qui leur sont nécessaires pour exécuter leurs tâches.
@@ -53,9 +54,9 @@ Art. 7 Mesures, sanctions et voie de recours
 1 Les autorités visées à l'article 1 sont compétentes pour prendre les mesures prévues à l'article 42 de la loi sur les produits chimiques.
 2 Le pharmacien cantonal est l'autorité compétente pour prendre les sanctions prévues à l'article 11 de l'ordonnance fédérale.
 3 Les décisions prises par les autorités en application du présent règlement ainsi que les refus d'autorisations mentionnées à l'article 2 peuvent faire l'objet d'un recours auprès de la
-chambre administrative de la Cour de justice, à l'exception de celles prises par le service de toxicologie de l'environnement bâti et par la direction générale de l'agriculture et de la
-nature, qui peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance. Le recours auprès de la chambre administrative de la Cour de justice est régi par
-l'article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010, et par la loi sur la procédure administrative, du 12 septembre 1985.(9)
+chambre administrative de la Cour de justice, à l'exception de celles prises par le service de l'air, du bruit et des rayonnements non ionisants et par la direction générale de l’agriculture
+et de la nature, qui peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance. Le recours auprès de la chambre administrative de la Cour de justice est régi
+par l'article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010, et par la loi sur la procédure administrative, du 12 septembre 1985. (10)
 
 Chapitre II Dispositions finales et transitoires
 Art. 8 Clause abrogatoire
@@ -88,6 +89,7 @@ Entrée en vigueur
 29.10.2014
 15.04.2015
 25.11.2015
+15.06.2016
 
 01.01.2008
 11.11.2008
@@ -98,6 +100,7 @@ Entrée en vigueur
 05.11.2014
 22.04.2015
 17.05.2016
+01.07.2016
 
 Modifications :
 1. n.t. : 1/3
@@ -109,3 +112,4 @@ Modifications :
 7. n.t. : 2/2a
 8. a. : 2/2 (d. : 2/3 >> 2/2)
 9. n.t. : 2, 5, 7/3
+10. n.t. : 1/2, 3/2, 7/3
