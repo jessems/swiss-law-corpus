@@ -1,172 +1,149 @@
 ---
 jurisdiction: "UR"
 number: "2.4215"
-title: "REGLEMENT über die Mitarbeiterinnen- und Mitarbeitergespräche"
+title: "Reglement über die Mitarbeiterinnen- und Mitarbeitergespräche"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/87747/de"
+version: "2016-07-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.4215/versions/1003/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17793"
-format: "pdf"
+format: "lexwork"
 ---
 
 2.4215
-REGLEMENT
-über die Mitarbeiterinnen- und Mitarbeitergespräche
-(vom 13. März 2001 1 ; Stand am 1. November 2008)
+
+Reglement<br>über die Mitarbeiterinnen- und Mitarbeitergespräche
+
+Vom 13.03.2001 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 40 Absatz 5 der Personalverordnung 2 ,
+
+gestützt auf Artikel 40 Absatz 5 der Personalverordnung (RB 2.4211),
+
 beschliesst:
-Artikel 1
 
-Zweck
+###### Artikel 1 Zweck
 
-Die Mitarbeiterinnen- und Mitarbeitergespräche (MAG) bezwecken:
-a) die Angestellten zu motivieren und zu fördern, indem die Leistung und
-das Verhalten beurteilt, die Stärken aufgezeigt sowie Lob und Anerkennung für gute Leistungen ausgesprochen werden. Im Gespräch sollen
-weitere Verbesserungsmöglichkeiten aufgezeigt, Leistungsstandards
-und Leistungsziele vereinbart sowie Laufbahnvorstellungen erörtert werden;
-b) die Entwicklung der Organisation zu begünstigen, indem der Einsatz der
-Angestellten optimiert und Leistungshindernisse in der Arbeitsorganisation, in den Arbeitsmitteln oder in anderen Bereichen aufgezeigt werden.
-Im Gespräch werden allfällige neue Aufgaben zugeteilt und die Stellenbeschreibung entsprechend angepasst. Das MAG soll die Grundlage
-schaffen, um vorhandenes Potenzial mit Blick auf die Personalplanung
-zu erkennen;
-c) die Entwicklung der Beziehungen im Arbeitsteam und nach aussen zu
-begünstigen, indem allfällige Spannungen zwischen Angestellten unter
-sich oder zu Führungspersonen geklärt werden und auf die persönliche
-Situation der Angestellten eingegangen wird;
-d) die Grundlagen für einen leistungsgerechten Lohn zu schaffen.
-Artikel 2
+<sup>1</sup> Die Mitarbeiterinnen- und Mitarbeitergespräche (MAG) bezwecken:
 
-Geltungsbereich
+- a) die Angestellten zu motivieren und zu fördern, indem die Leistung und das Verhalten beurteilt, die Stärken aufgezeigt sowie Lob und Anerkennung für gute Leistungen ausgesprochen werden. Im Gespräch sollen weitere Verbesserungsmöglichkeiten aufgezeigt, Leistungsstandards und Leistungsziele vereinbart sowie Laufbahnvorstellungen erörtert werden
+- b) die Entwicklung der Organisation zu begünstigen, indem der Einsatz der Angestellten optimiert und Leistungshindernisse in der Arbeitsorganisation, in den Arbeitsmitteln oder in anderen Bereichen aufgezeigt werden. Im Gespräch werden allfällige neue Aufgaben zugeteilt und die Stellenbeschreibung entsprechend angepasst. Das MAG soll die Grundlage schaffen, um vorhandenes Potenzial mit Blick auf die Personalplanung zu erkennen
+- c) die Entwicklung der Beziehungen im Arbeitsteam und nach aussen zu begünstigen, indem allfällige Spannungen zwischen Angestellten unter sich oder zu Führungspersonen geklärt werden und auf die persönliche Situation der Angestellten eingegangen wird
+- d) die Grundlagen für einen leistungsgerechten Lohn zu schaffen
 
-1 Dieses
+###### Artikel 2 Geltungsbereich
 
-Reglement gilt für die Angestellten, die der Personalverordnung
-unterstellt sind, mit Ausnahme der vom Volk gewählten Personen.
-2 Der Regierungsrat kann für besondere Angestelltenkategorien, namentlich
-für Lehrpersonen, von den Bestimmungen dieses Reglements abweichen. 3
-___________
-1
+<sup>1</sup> Dieses Reglement gilt für die Angestellten, die der Personalverordnung unterstellt sind, mit Ausnahme der vom Volk gewählten Personen.
 
-AB vom 23. März 2001
-RB 2.4211
-3
-Eingefügt durch RRB vom 21. Oktober 2008, in Kraft gesetzt auf den 1. November 2008
-(AB vom 31. Oktober 2008).
-2
+<sup>2</sup> Der Regierungsrat kann für besondere Angestelltenkategorien, namentlich für Lehrpersonen, von den Bestimmungen dieses Reglements abweichen. \*
 
-1
+###### Artikel 3 Zuständigkeit
 
-2.4215
-Artikel 3
+<sup>1</sup> Die Direktionen sind zuständig, die MAG durchzuführen. Sie regeln die Einzelheiten.
 
-Zuständigkeit
+<sup>2</sup> Grundsätzlich führt die vorgesetzte Person das MAG.
 
-1 Die
+<sup>3</sup> Das Amt für Personal überprüft den Vollzug dieses Reglements.
 
-Direktionen sind zuständig, die MAG durchzuführen. Sie regeln die
-Einzelheiten.
-2 Grundsätzlich führt die vorgesetzte Person das MAG.
-3 Das Amt für Personal überprüft den Vollzug dieses Reglements.
-Artikel 4
+###### Artikel 4 Häufigkeit
 
-Häufigkeit
+<sup>1</sup> Das MAG muss mindestens einmal jährlich durchgeführt werden. Weitere Gespräche können vereinbart werden.
 
-Das MAG muss mindestens einmal jährlich durchgeführt werden. Weitere
-Gespräche können vereinbart werden.
-Artikel 5
+###### Artikel 5 \* Unterlagen und Vorbereitung
 
-Unterlagen und Vorbereitung
+<sup>1</sup> Das Amt für Personal stellt den Direktionen die erforderlichen Unterlagen, namentlich das MAG-Formular und die Wegleitung, zur Verfügung. In Absprache mit dem Amt für Personal können die Direktionen das MAG-Formular anpassen.
 
-1 Das Amt für Personal stellt den Direktionen die erforderlichen Unterlagen,
+<sup>2</sup> Die Angestellten benutzen zur Vorbereitung des MAG das gleiche Formular wie die Vorgesetzten.
 
-namentlich den Beurteilungs- und Vorbereitungsbogen sowie das Ergebnisblatt zur Verfügung. In Absprache mit dem Amt für Personal können die Direktionen den Beurteilungs- und Vorbereitungsbogen anpassen.
-2 Die Angestellten benutzen zur Vorbereitung des MAG den gleichen Beurteilungs- und Vorbereitungsbogen wie die Vorgesetzten.
-3 Die Vorbereitung der Leistungs- und Verhaltensbeurteilung stützt sich auf
-die in der Stellenbeschreibung festgelegten und im vorausgegangenen
-MAG vereinbarten Ziele, Aufgaben und Beurteilungsmerkmale.
-Artikel 6
+<sup>3</sup> Die Vorbereitung der Beurteilung von Leistung, Verhalten und Zielerreichung stützt sich auf die in der Stellenbeschreibung festgelegten Aufgaben und die im vorausgegangenen MAG vereinbarten Ziele.
 
-Leitfaden für die MAG
+###### Artikel 6 \* Wegleitung für die MAG
 
-1 Das Amt für Personal erlässt einen Leitfaden, der die Standardkriterien
+<sup>1</sup> Das Amt für Personal erlässt eine Wegleitung, die die Standardkriterien zum Arbeits- und Führungsverhalten sowie das Beurteilungsschema enthält.
 
-zum Arbeits- und Führungsverhalten sowie das Beurteilungsschema enthält.
-2 In Absprache mit dem Amt können die Direktionen die Kriterien und das
+<sup>2</sup> In Absprache mit dem Amt können die Direktionen die Kriterien nach Bedarf ändern oder ergänzen.
 
-Beurteilungsschema nach Bedarf ändern oder ergänzen.
-Artikel 7
+###### Artikel 7 \* Beurteilung
 
-Leistungs- und Verhaltensbeurteilung
+<sup>1</sup> Die Beurteilung erfolgt anhand der Kriterienbereiche:
 
-1 Die Leistungs- und Verhaltensbeurteilung erfolgt anhand der Kriterienbe-
+- a) Leistung:
+  -  Fachkompetenz
+- b) Verhalten:
+  -  Persönliche Kompetenzen
+  -  Sozialkompetenzen
+  -  Führungskompetenzen für Personen mit Führungsfunktion
+- c) Zielerreichung
 
-reiche:
-a) Hauptaufgaben;
-b) vereinbarte Ziele;
-c) Arbeitsverhalten.
-2 Bei Personen mit Führungsaufgaben wird zusätzlich das Führungsverhalten beurteilt.
-3 Die Leistungs- und Verhaltensbeurteilung mündet in eine zusammenfassende, nicht rechnerisch ermittelte Gesamtbeurteilung, die sich an folgenden Stufen orientiert: Anforderungen und Zielvorgaben sind
-a) deutlich und in allen wichtigen Bereichen übertroffen;
-b) erfüllt;
-2
+<sup>2</sup> Die Gesamtbeurteilung umfasst die Kriterien Leistung, Verhalten und Zielerreichung. Die Ermittlung geschieht nicht rechnerisch. Für die Gesamtbeurteilung stehen folgende fünf Beurteilungsstufen zur Verfügung:
 
-2.4215
-c) nur teilweise erfüllt;
-d) in wichtigen Bereichen nicht erfüllt.
-Artikel 8
+- a) A: ausgezeichnete, herausragende Leistungen; Zielvorgaben und Leistungserwartungen deutlich und in allen wichtigen Bereichen klar übertroffen
+- b) B+: sehr gute Leistungen; Zielvorgaben und Leistungserwartungen in wichtigen Bereichen übertroffen
+- c) B gute, für die betreffende Funktion erwartete Leistungen; Zielvorgaben und Leistungserwartungen erfüllt
+- d) C: teilweise nicht ausreichende Leistungen; Zielvorgaben und Leistungserwartungen teilweise erfüllt
+- e) D: schlechte, nicht ausreichende Leistungen; Zielvorgaben und Leistungserwartungen klar nicht erfüllt
 
-Ergebnis
+###### Artikel 8 \* Ergebnis
 
-1 Auf dem Ergebnisblatt werden festgehalten:
+<sup>1</sup> Im MAG-Formular werden festgehalten:
 
-a) die begründete Gesamtbeurteilung der Leistung und des Verhaltens;
-b) alle für die neue Periode vereinbarten Ziele, Hauptaufgaben und Beurteilungskriterien;
-c) die Massnahmen zur Optimierung der Arbeitssituation und der Arbeitsbedingungen sowie der Zusammenarbeit mit der vorgesetzten Person;
-d) die vereinbarten Ziele und Massnahmen zur beruflichen Laufbahn und
-zur persönlichen Entwicklung;
-e) Bemerkungen zum Verlauf des MAG.
-2 Das Ergebnisblatt wird von den am Gespräch beteiligten Personen im Sinne der Kenntnisnahme unterzeichnet und im Personaldossier abgelegt. Die
-Mitarbeiterinnen und Mitarbeiter erhalten eine Kopie.
-3 Einblick in das Ergebnisblatt haben ausschliesslich die am Gespräch beteiligten Personen sowie deren vorgesetzte Stellen. Bei einer allfälligen Differenzbereinigung steht dieses Recht allen am Verfahren beteiligten Personen zu.
-Artikel 9
+- a) Bemerkungen und Vorschläge zur Optimierung der Arbeitssituation und der Arbeitsbedingungen sowie der Zusammenarbeit mit der vorgesetzten Person
+- b) die einzelne Beurteilung der Leistung, des Verhaltens und der Zielerreichung und daraus abgeleitet die begründete Gesamtbeurteilung
+- c) alle für die neue Periode vereinbarten Ziele
+- d) Vorstellungen und vereinbarte Massnahmen zur beruflichen Laufbahn und zur persönlichen Entwicklung
+- e) weitere Bemerkungen
 
-Differenzbereinigung
+<sup>2</sup> Das MAG-Formular wird von den am Gespräch beteiligten Personen im Sinne der Kenntnisnahme unterzeichnet und im Personaldossier abgelegt. Die Mitarbeiterinnen und Mitarbeiter erhalten eine Kopie.
 
-1 Wird die Gesamtbeurteilung von der beurteilten Person als unzutreffend
+<sup>3</sup> Einblick in das MAG-Formular haben ausschliesslich die am Gespräch beteiligten Personen sowie deren vorgesetzte Stellen. Bei einer allfälligen Differenzbereinigung steht dieses Recht allen am Verfahren beteiligten Personen zu.
 
-oder unkorrekt betrachtet, kann sie eine Aussprache mit der vorgesetzten
-Person unter Leitung der nächst höheren Stelle verlangen. In dieser Aussprache legen die beiden am MAG beteiligten Personen ihren Standpunkt
-dar. Nach Möglichkeit wird der Konflikt durch eine Vereinbarung geregelt.
-2 Die beurteilte Person hat das Recht, zusätzlich zum Ergebnisblatt schriftlich darzulegen, in welchen Punkten und aus welchen Gründen sie eine Beurteilung als unzutreffend oder unkorrekt betrachtet. Die schriftlichen Erklärungen der Parteien sind dem Personaldossier beizulegen.
-3 Endgültig entscheidet der Direktionsvorsteher oder die Direktionsvorsteherin.
-Artikel 10
+###### Artikel 9 Differenzbereinigung
 
-Lohnwirksamkeit der Leistungs- und Verhaltensbeurteilung
+<sup>1</sup> Wird die Gesamtbeurteilung von der beurteilten Person als unzutreffend oder unkorrekt betrachtet, kann sie eine Aussprache mit der vorgesetzten Person unter Leitung der nächst höheren Stelle verlangen. In dieser Aussprache legen die beiden am MAG beteiligten Personen ihren Standpunkt dar. Nach Möglichkeit wird der Konflikt durch eine Vereinbarung geregelt.
 
-Ein Stufenanstieg nach Artikel 40 Absatz 3 der Personalverordnung setzt
-eine Qualifikation «Anforderungen und Zielvorgaben deutlich und in allen
-wichtigen Bereichen übertroffen» (Art. 7 Abs. 3 Bst. a) oder «Anforderungen
-und Zielvorgaben erfüllt» (Art. 7 Abs. 3 Bst. b) voraus.
+<sup>2</sup> Die beurteilte Person hat das Recht, zusätzlich zum MAG-Formular schriftlich darzulegen, in welchen Punkten und aus welchen Gründen sie eine Beurteilung als unzutreffend oder unkorrekt betrachtet. Die schriftlichen Erklärungen der Parteien sind dem Personaldossier beizulegen. \*
 
-3
+<sup>3</sup> Endgültig entscheidet der Direktionsvorsteher oder die Direktionsvorsteherin.
 
-2.4215
-Artikel 11
+###### Artikel 10 \* Lohnwirksamkeit der Gesamtbeurteilung
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Ein Stufenanstieg nach Artikel 40 Absatz 3 der Personalverordnung (RB 2.4211) wird bei einer Gesamtbewertung A, B+ oder B (Art. 7 Abs. 2) gewährt.
 
-Die Weisungen des Regierungsrates zur Durchführung der MAG vom
-20. Juli 1992 werden aufgehoben.
-Artikel 12
+<sup>2</sup> Bei der Bewertung C wird der nächstmögliche Stufenanstieg einmalig nicht gewährt. Bei nachfolgender guter Leistung mit mindestens einer Bewertung B wird der nicht gewährte Stufenanstieg mit einer Stufenbeschleunigung wieder korrigiert.
 
-Inkrafttreten
+<sup>3</sup> Bei der Bewertung D wird der Stufenanstieg bzw. der Jahresanstieg in einer mehrjährigen Stufe nicht gewährt. Eine Stufenbeschleunigung bei nachfolgender guter Leistung entfällt.
 
-Dieses Reglement tritt am 1. Mai 2001 in Kraft.
+###### Artikel 11 Aufhebung bisherigen Rechts
 
-Im Namen des Regierungsrates
-Der Landammann: Martin Furrer
-Der Kanzleidirektor: Dr. Peter Huber
+<sup>1</sup> Die Weisungen des Regierungsrates zur Durchführung der MAG vom 20. Juli 1992 werden aufgehoben.
 
-4
+###### Artikel 12 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt am 1. Mai 2001 in Kraft.
+
+AB 23.03.2001
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 13.03.2001 | 01.05.2001 | Erlass | Erstfassung | AB 23.03.2001 |
+| 21.10.2008 | 01.11.2008 | Artikel 2 Abs. 2 | eingefügt | AB 31.10.2008 |
+| 10.05.2016 | 01.07.2016 | Artikel 5 | totalrevidiert | AB 27.05.2016 |
+| 10.05.2016 | 01.07.2016 | Artikel 6 | totalrevidiert | AB 27.05.2016 |
+| 10.05.2016 | 01.07.2016 | Artikel 7 | totalrevidiert | AB 27.05.2016 |
+| 10.05.2016 | 01.07.2016 | Artikel 8 | totalrevidiert | AB 27.05.2016 |
+| 10.05.2016 | 01.07.2016 | Artikel 9 Abs. 2 | geändert | AB 27.05.2016 |
+| 10.05.2016 | 01.07.2016 | Artikel 10 | totalrevidiert | AB 27.05.2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.03.2001 | 01.05.2001 | Erstfassung | AB 23.03.2001 |
+| Artikel 2 Abs. 2 | 21.10.2008 | 01.11.2008 | eingefügt | AB 31.10.2008 |
+| Artikel 5 | 10.05.2016 | 01.07.2016 | totalrevidiert | AB 27.05.2016 |
+| Artikel 6 | 10.05.2016 | 01.07.2016 | totalrevidiert | AB 27.05.2016 |
+| Artikel 7 | 10.05.2016 | 01.07.2016 | totalrevidiert | AB 27.05.2016 |
+| Artikel 8 | 10.05.2016 | 01.07.2016 | totalrevidiert | AB 27.05.2016 |
+| Artikel 9 Abs. 2 | 10.05.2016 | 01.07.2016 | geändert | AB 27.05.2016 |
+| Artikel 10 | 10.05.2016 | 01.07.2016 | totalrevidiert | AB 27.05.2016 |
