@@ -3,21 +3,21 @@ jurisdiction: "BS"
 number: "RiE 164.420"
 title: "Spesenreglement der Gemeindeverwaltung Riehen"
 lang: "de"
-version: "2007-12-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20164.420/versions/3057/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20164.420/versions/3884/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4910"
 format: "lexwork"
 ---
 
 RiE 164.420
 
-Spesenreglement der Gemeindeverwaltung Riehen
+Spesenreglement der Gemeindeverwaltung Riehen[^1]
 
-Vom 4. Dezember 2007 (Stand 16. Dezember 2007)
+Vom 4. Dezember 2007 (Stand 1. Juli 2016)
 
 Der Gemeinderat Riehen
 
-erlässt gestützt auf § 49 Abs. 2 lit. k der Personalordnung vom 24. April 2002[^1] folgendes Reglement[^2]:
+erlässt gestützt auf § 49 Abs. 2 lit. k der Personalordnung vom 24. April 2002[^2] folgendes Reglement:
 
 # I. Allgemeine Bestimmungen
 
@@ -62,17 +62,17 @@ erlässt gestützt auf § 49 Abs. 2 lit. k der Personalordnung vom 24. April 200
 
 ###### § 5 Ersatz der Kosten für Privatfahrzeuge
 
-<sup>1</sup> Ist für Dienstfahrten die Benützung der öffentlichen Verkehrsmittel nicht möglich oder wirtschaftlich nicht vertretbar, werden den Mitarbeiterinnen und Mitarbeitern die Kosten für die Benützung eines Privatfahrzeugs oder eines Fahrzeugs einer Carsharing-Firma ersetzt.
+<sup>1</sup> Ist für Dienstfahrten die Benützung der öffentlichen Verkehrsmittel nicht möglich oder wirtschaftlich nicht vertretbar und die Benutzung der gemeindeeigenen Fahrzeuge im Rahmen der Verfügbarkeit nicht möglich, werden den Mitarbeiterinnen und Mitarbeitern die Kosten für die Benützung eines Privatfahrzeugs oder eines Fahrzeugs einer Carsharing-Firma ersetzt. \*
 
 <sup>2</sup> Die Kosten für die Benützung eines Privatfahrzeugs werden wie folgt ersetzt:
 
 - a) Auto
 - b) Motorräder
-- c) Mofas
-- d) Velos
+- c) \* Mofas
+- d) \* …
 - e) Car-Sharing
 
-<sup>3</sup> In Ausnahmefällen können die Kosten für die regelmässige dienstliche Benutzung eines Privatfahrzeugs auch in Form einer Pauschale ersetzt werden. Die Spesenpauschale bedarf der Genehmigung durch die Gemeindeverwalterin oder den Gemeindeverwalter. Die Pauschale ist periodisch zu überprüfen.
+<sup>3</sup> Bei durchschnittlich vier angeordneten Dienstfahrten pro Woche mit dem privaten Velo wird eine Pauschalentschädigung von CHF 300 pro Jahr gewährt. Bei weniger Dienstfahrten wird keine Entschädigung gewährt. \*
 
 # III. Kosten für Verpflegung und Unterkunft
 
@@ -106,7 +106,7 @@ erlässt gestützt auf § 49 Abs. 2 lit. k der Personalordnung vom 24. April 200
 
 ###### § 10 Repräsentationsauslagen
 
-<sup>1</sup> Sind auf Weisung der oder des zuständigen Vorgesetzten Repräsentationspflichten zu erfüllen (z.B. Einladungen zur Verpflegung im Restaurant, Repräsentationsgeschenk), so werden die nachgewiesenen Auslagen vergütet.
+<sup>1</sup> Sind im Rahmen der Aufgabenerfüllung Repräsentationspflichten zu erfüllen (z.B. Einladungen zur Verpflegung im Restaurant, Repräsentationsgeschenk), so werden die nachgewiesenen Auslagen vergütet. \*
 
 <sup>2</sup> Grundsätzlich ist Zurückhaltung zu üben. Die anfallenden Kosten müssen stets durch die Interessen der Gemeinde gedeckt sein.
 
@@ -118,7 +118,7 @@ erlässt gestützt auf § 49 Abs. 2 lit. k der Personalordnung vom 24. April 200
 
 – Datum und Geschäftszweck der Einladung.
 
-<sup>4</sup> Die Mitglieder der Geschäftsleitung sind befugt, für Repräsentationszwecke im Einzelfall bis maximal CHF 200 auszulegen. Sie vermerken auf dem Rückerstattungsbeleg den Verwendungszweck. Der unterzeichnete Beleg ist von der Gemeindeverwalterin oder vom Gemeindeverwalter zu visieren. Spesenbelege der Gemeindeverwalterin oder des Gemeindeverwalters visiert die Gemeindepräsidentin oder der Gemeindepräsident.
+<sup>4</sup> Die Mitglieder der Geschäftsleitung sind befugt, für Repräsentationszwecke im Einzelfall bis maximal CHF 200 auszulegen. Sie vermerken auf dem Rückerstattungsbeleg den Verwendungszweck. Die Verwaltungsleiterin oder der Verwaltungsleiter bzw. die Generalsekretärin oder der Generalsekretär visieren die unterzeichneten Belege der ihnen direkt unterstellten Mitglieder der Geschäftsleitung. Spesenbelege der Verwaltungsleiterin oder des Verwaltungsleiters und der Generalsekretärin oder des Generalsekretärs visiert die Gemeindepräsidentin oder der Gemeindepräsident. \*
 
 # V. Administrative Bestimmungen
 
@@ -130,9 +130,9 @@ erlässt gestützt auf § 49 Abs. 2 lit. k der Personalordnung vom 24. April 200
 
 ###### § 12 Spesenabrechnung
 
-<sup>1</sup> Die Spesenabrechnungen sind in der Regel nach Beendigung des Spesenereignisses, bei wiederkehrenden Auslagen mindestens jedoch halbjährlich zu erstellen und zusammen mit den entsprechenden Belegen der oder dem zuständigen Vorgesetzten zum Visum vorzulegen.
+<sup>1</sup> Die Spesenabrechnungen sind in der Regel nach Beendigung des Spesenereignisses, bei wiederkehrenden Auslagen mindestens jedoch halbjährlich zu erstellen und zusammen mit den entsprechenden Belegen der oder dem zuständigen Vorgesetzten zum Visum vorzulegen. Bei Spesen im Zusammenhang mit Weiterbildungen ist zusätzlich das Visum der Leitung des Fachbereichs Personal notwendig. \*
 
-<sup>2</sup> Die Vergütung der Auslagen erfolgt anhand eines Zahlungsauftrags an die Berechtigten.
+<sup>2</sup> Die Vergütung der Auslagen an die Berechtigten erfolgt nur gegen Einreichung eines gemäss Abs. 1 visierten Zahlungsauftrags oder Auszahlungsbelegs. \*
 
 <sup>3</sup> Als Belege sind der Spesenabrechnung die Originaldokumente beizulegen wie Quittungen, quittierte Rechnungen, Kassenbons, Kreditkartenbelege oder Fahrkostenbelege.
 
@@ -153,13 +153,29 @@ KB 15.12.2007
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.12.2007 | 16.12.2007 | Erlass | Erstfassung | KB 15.12.2007 |
+| 21.06.2016 | 01.07.2016 | § 5 Abs. 1 | geändert | KB 29.06.2016 |
+| 21.06.2016 | 01.07.2016 | § 5 Abs. 2, lit. c) | geändert | KB 29.06.2016 |
+| 21.06.2016 | 01.07.2016 | § 5 Abs. 2, lit. d) | aufgehoben | KB 29.06.2016 |
+| 21.06.2016 | 01.07.2016 | § 5 Abs. 3 | geändert | KB 29.06.2016 |
+| 21.06.2016 | 01.07.2016 | § 10 Abs. 1 | geändert | KB 29.06.2016 |
+| 21.06.2016 | 01.07.2016 | § 10 Abs. 4 | geändert | KB 29.06.2016 |
+| 21.06.2016 | 01.07.2016 | § 12 Abs. 1 | geändert | KB 29.06.2016 |
+| 21.06.2016 | 01.07.2016 | § 12 Abs. 2 | geändert | KB 29.06.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2007 | 16.12.2007 | Erstfassung | KB 15.12.2007 |
+| § 5 Abs. 1 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
+| § 5 Abs. 2, lit. c) | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
+| § 5 Abs. 2, lit. d) | 21.06.2016 | 01.07.2016 | aufgehoben | KB 29.06.2016 |
+| § 5 Abs. 3 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
+| § 10 Abs. 1 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
+| § 10 Abs. 4 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
+| § 12 Abs. 1 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
+| § 12 Abs. 2 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
 
-[^1]: RiE 162.100.
-[^2]: Dieses Spesenreglement wurde von der Steuerverwaltung des Kantons Basel-Stadt genehmigt. Aufgrund der Genehmigung verzichtet die Gemeindeverwaltung auf die betragsmässige Bescheinigung der nach diesem Reglement abgerechneten Spesen in den Lohnausweisen. Jede Änderung dieses Spesenreglements oder dessen Ersatz wird der Steuerverwaltung wiederum vorgängig zur Genehmigung unterbreitet.
+[^1]: Dieses Spesenreglement wurde von der Steuerverwaltung des Kantons Basel-Stadt genehmigt. Aufgrund der Genehmigung verzichtet die Gemeindeverwaltung auf die betragsmässige Bescheinigung der nach diesem Reglement abgerechneten Spesen in den Lohnausweisen. Jede Änderung dieses Spesenreglements oder dessen Ersatz wird der Steuerverwaltung wiederum vorgängig zur Genehmigung unterbreitet.
+[^2]: RiE 162.100.
 [^3]: Wirksam seit 16. 12. 2007.
