@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/13109/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/13110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -14,8 +14,10 @@ format: "pdf"
 131.1
 
 Dekret
-zum Gesetz über die Organisation und die Geschäftsführung des Landrats (Geschäftsordnung des Landrats)
-Vom 21. November 1994 (Stand 1. Juli 2015)
+zum Gesetz über die Organisation und die
+Geschäftsführung des Landrats (Geschäftsordnung des
+Landrats)
+Vom 21. November 1994 (Stand 1. Juli 2016)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Absatz 2 der Kantonsverfassung1),
@@ -42,8 +44,7 @@ Vorschlag der Landeskanzlei und im Einvernehmen mit den Fraktionen fest. *
 Ratsmitglieder, deren persönliche Interessen von einem Geschäft unmittelbar
 betroffen sind, weisen auf diese Interessenbindung hin, wenn sie sich im Landrat, in der Geschäftleitung, in einer Kommission oder in einer Fraktion dazu
 äussern. *
-
-1) GS 29.276, SGS 100
+1) SGS 100, GS 29.276
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -94,7 +95,7 @@ Sie kann Ratsmitgliedern die Teilnahme an Kursen ermöglichen, die von anderer S
 Zusammensetzung und Höhe der Entschädigung
 1
 Die Entschädigung setzt sich zusammen aus einem jährlichen Grundbetrag
-von 4400 Fr., einem Sitzungsgeld von 50 Fr. pro Stunde und einer Wegentschädigung von 70 Rp. pro Kilometer. *
+von CHF 4'360, einem Sitzungsgeld von CHF 49.50 pro Stunde und einer Wegentschädigung von CHF 0.70 pro Kilometer. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -120,10 +121,10 @@ Ausserordentliche Entschädigungen
 1
 Das Landratspräsidium und die Präsidien der Kommissionen und Subkommissionen erhalten das doppelte Sitzungsgeld. *
 2
-Das Landratspräsidium bezieht zusätzlich eine jährliche Repräsentationsentschädigung von 6000 Fr. *
+Das Landratspräsidium bezieht zusätzlich eine jährliche Repräsentationsentschädigung von CHF 5'940. *
 3
-Die Fraktionspräsidien erhalten eine zusätzliche Entschädigung von 2000 Fr.
-jährlich. *
+Die Fraktionspräsidien erhalten eine zusätzliche Entschädigung von
+CHF 1'980 jährlich. *
 4
 Über Entschädigungen für andere ausserordentliche Beanspruchungen entscheidet die Geschäftsleitung. *
 § 11 *
@@ -306,7 +307,7 @@ Stellvertretung
 1
 Die Fraktionen bestimmen für jede Kommission neben den ihnen zustehenden Mitgliedern einen Stellvertreter oder eine Stellvertreterin.
 
-1) GS 32.587, SGS 310.1
+1) SGS 310.1, GS 32.587
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -695,19 +696,19 @@ Kantonsgericht Aufträge im Rahmen des Finanzkontrollgesetzes erteilen. *
 § 45
 Behandlung von Motionen und Postulaten
 1
-Motionen und Postulate sind bis zum Beginn der Landratssitzung schriftlich
-und unterzeichnet beim Landratspräsidium einzureichen. Sie können an der
-gleichen Sitzung mündlich begründet werden.
+Motionen und Postulate sind bis 15 Minuten nach dem Beginn der Landratssitzung schriftlich und unterzeichnet beim Landratspräsidium einzureichen. Sie
+können an der gleichen Sitzung mündlich begründet werden.
 *
 2
 
-Der Landrat berät Motionen und Postulate an einer der folgenden Landratssitzungen im Anschluss an die Stellungnahme des Regierungsrats. Er entscheidet, ob sie an den Regierungsrat überwiesen werden sollen. Er kann sie
-jedoch vor diesem Entscheid an eine Kommission weisen.
+Der Landrat berät Motionen und Postulate an einer der folgenden Landratssitzungen im Anschluss an die Stellungnahme des Regierungsrats. Er entscheidet, ob sie an den Regierungsrat überwiesen werden sollen. Er kann sie jedoch
+vor diesem Entscheid an eine Kommission weisen.
 2bis
 Beantragt der Regierungsrat die Ablehnung einer Motion oder eines Postulats, oder die Umwandlung einer Motion in ein Postulat, so hat er seinen Antrag
 schriftlich zu begründen. *
 3
-Ist der Regierungsrat bereit, eine Motion als Motion oder ein Postulat entgegenzunehmen, findet eine Beratung nur statt, wenn aus der Mitte des Landrats ein gegenteiliger Antrag gestellt wird.
+Ist der Regierungsrat bereit, eine Motion als Motion oder ein Postulat entgegenzunehmen, findet eine Beratung nur statt, wenn aus der Mitte des Landrats
+ein gegenteiliger Antrag gestellt wird.
 4
 Besteht eine Motion oder ein Postulat aus mehreren Begehren, kann über
 diese einzeln abgestimmt werden.
@@ -747,13 +748,14 @@ den Antrag auf Abschreibung schriftlich zu begründen. *
 § 47
 Verfahrenspostulat
 1
-Verfahrenspostulate sind bis zum Beginn der Landratssitzung schriftlich und
-unterzeichnet beim Landratspräsidium einzureichen. Sie können an der gleichen Sitzung mündlich begründet werden. Die Geschäftsleitung hat an einer
-der folgenden Sitzungen dazu Stellung zu nehmen. *
+Verfahrenspostulate sind bis 15 Minuten nach dem Beginn der Landratssitzung schriftlich und unterzeichnet beim Landratspräsidium einzureichen. Sie
+können an der gleichen Sitzung mündlich begründet werden. Die Geschäftsleitung hat an einer der folgenden Sitzungen dazu Stellung zu nehmen. *
 § 48
 Interpellation
 1
-Interpellationen sind bis zum Beginn der Landratssitzung schriftlich und unterzeichnet beim Landratspräsidium einzureichen. Sie können an der gleichen Sitzung mündlich begründet werden. *
+Interpellationen sind bis 15 Minuten nach dem Beginn der Landratssitzung
+schriftlich und unterzeichnet beim Landratspräsidium einzureichen. Sie können
+an der gleichen Sitzung mündlich begründet werden. *
 2
 Der Interpellant oder die Interpellantin kann in jedem Fall zur Antwort des Regierungsrats in einer kurzen Erklärung Stellung nehmen. Eine Diskussion findet
 nur auf Beschluss des Landrates statt.
@@ -775,8 +777,9 @@ GS 32.77
 § 50
 Resolution
 1
-Resolutionsbegehren sind bis zum Beginn der Landratssitzung schriftlich und
-unterzeichnet beim Landratspräsidium einzureichen. Sie können an der gleichen Sitzung mündlich begründet werden. Sie werden, falls der Landrat es beschliesst, sofort beraten. *
+Resolutionsbegehren sind bis 15 Minuten nach dem Beginn der Landratssitzung schriftlich und unterzeichnet beim Landratspräsidium einzureichen. Sie
+können an der gleichen Sitzung mündlich begründet werden. Sie werden, falls
+der Landrat es beschliesst, sofort beraten. *
 2
 Vom Landrat beschlossene Resolutionen werden veröffentlicht und den
 Adressaten oder Adressatinnen zugestellt.
@@ -800,15 +803,15 @@ und dem Protokoll beigefügt. *
 Schriftliche Anfrage
 1
 Schriftliche Anfragen sind mit präzisen Fragen und kurzer Begründung bis
-zum Beginn der Landratssitzung unterzeichnet beim Landratspräsidium einzureichen. *
+15 Minuten nach dem Beginn der Landratssitzung unterzeichnet beim Landratspräsidium einzureichen. *
 2
 Die Antwort wird allen Ratsmitgliedern zugestellt.
 4.2 Parlamentarische Initiative
 § 53
 Einreichung und Überweisung
 1
-Parlamentarische Initiativen sind bis zum Beginn der Landratssitzung schriftlich und unterzeichnet beim Landratspräsidium einzureichen. Sie können an
-der gleichen Sitzung mündlich begründet werden. *
+Parlamentarische Initiativen sind bis 15 Minuten nach dem Beginn der Landratssitzung schriftlich und unterzeichnet beim Landratspräsidium einzureichen.
+Sie können an der gleichen Sitzung mündlich begründet werden. *
 2
 Der Landrat berät parlamentarische Initiativen an einer der folgenden Landratssitzungen im Anschluss an die Stellungnahme des Regierungsrats. Er entscheidet, ob die parlamentarische Initiative an eine Kommission überwiesen
 werden soll.
@@ -1037,7 +1040,7 @@ und zu Berichten aus der kantonalen Verwaltung oder von dritter Seite vor dem
 Landrat mündliche Erklärungen abgeben.
 2
 Der Landrat kann darüber eine Debatte durchführen.
-1) GS 29.704, SGS 160
+1) SGS 160, GS 29.704
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1057,8 +1060,9 @@ Liestal statt, so gibt die Landeskanzlei den Sitzungsort öffentlich bekannt.
 § 73
 Sitzungstage und Sitzungszeiten
 1
-Die Sitzungen des Landrats finden in der Regel vierzehntäglich an einem
-Donnerstag statt. Das Landratspräsidium lädt die Ratsmitglieder und die Mitglieder des Regierungsrats schriftlich unter Beilage der Traktandenliste mindestens 8 Tage vorher ein. *
+Die Sitzungen des Landrats finden in der Regel 14-täglich an einem Donnerstag statt. Das Landratspräsidium lädt die Ratsmitglieder und die Mitglieder des
+Regierungsrats schriftlich unter Beilage der Traktandenliste mindestens 8 Tage
+vorher ein. *
 2
 In der Sitzungseinladung sind die Sitzungszeiten verbindlich festgelegt. In
 Ausnahmefällen, insbesondere zur Beendigung der Beratung eines Geschäfts,
@@ -1152,9 +1156,9 @@ GS 32.77
 
 2
 
-Sie sind spätestens an der zweiten ordentlichen Oktober-Landratssitzung einzureichen. Sofern nur eine ordentliche Oktober-Landratssitzung stattfindet, sind
-sie spätestens an der ersten November-Landratssitzung einzureichen. Sie können an der Sitzung, an der sie dem Landrat bekanntgegeben werden, mündlich
-begründet werden. *
+Sie sind spätestens an der 2. ordentlichen Oktober-Landratssitzung einzureichen. Sofern nur eine ordentliche Oktober-Landratssitzung stattfindet, sind sie
+spätestens an der ersten November-Landratssitzung einzureichen. Sie können
+an der Sitzung, an der sie dem Landrat bekanntgegeben werden, mündlich begründet werden. *
 3
 Regierungsrat und Finanzkommission haben bei der Beratung des Voranschlags dazu Stellung zu nehmen. Weitergehende Anträge zum Voranschlag
 können nicht mehr gestellt werden.
@@ -3058,6 +3062,116 @@ Inhalt geändert
 
 GS 2015.011
 
+03.12.2015
+
+01.07.2016
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2015.080
+
+03.12.2015
+
+01.07.2016
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2015.080
+
+03.12.2015
+
+01.07.2016
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2015.080
+
+03.12.2015
+
+01.07.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2015.080
+
+16.06.2016
+
+01.07.2016
+
+§ 45 Abs. 1
+
+geändert
+
+GS 2016.021
+
+16.06.2016
+
+01.07.2016
+
+§ 47 Abs. 1
+
+geändert
+
+GS 2016.021
+
+16.06.2016
+
+01.07.2016
+
+§ 48 Abs. 1
+
+geändert
+
+GS 2016.021
+
+16.06.2016
+
+01.07.2016
+
+§ 50 Abs. 1
+
+geändert
+
+GS 2016.021
+
+16.06.2016
+
+01.07.2016
+
+§ 52 Abs. 1
+
+geändert
+
+GS 2016.021
+
+16.06.2016
+
+01.07.2016
+
+§ 53 Abs. 1
+
+geändert
+
+GS 2016.021
+
+16.06.2016
+
+01.07.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.021
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -3217,6 +3331,16 @@ geändert
 
 GS 36.393
 
+§ 9 Abs. 1
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2015.080
+
 § 9 Abs. 3
 
 10.04.2014
@@ -3257,6 +3381,16 @@ geändert
 
 GS 2014.100
 
+§ 10 Abs. 2
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2015.080
+
 § 10 Abs. 3
 
 01.12.2005
@@ -3276,6 +3410,16 @@ GS 35.762
 geändert
 
 GS 2014.100
+
+§ 10 Abs. 3
+
+03.12.2015
+
+01.07.2016
+
+geändert
+
+GS 2015.080
 
 § 10 Abs. 4
 
@@ -3427,6 +3571,23 @@ geändert
 
 GS 2014.100
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+32
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 13 Abs. 1, lit. e.
 
 07.02.2002
@@ -3456,23 +3617,6 @@ GS 2014.100
 Titel geändert
 
 GS 2014.100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-32
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 14 Abs. 1
 
@@ -3854,6 +3998,23 @@ eingefügt
 
 GS 35.251
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+33
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 34 Abs. 3
 
 10.04.2014
@@ -3883,23 +4044,6 @@ GS 2014.100
 totalrevidiert
 
 GS 36.632
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-33
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 36 Abs. 1, lit. b.
 
@@ -4021,6 +4165,16 @@ geändert
 
 GS 2014.100
 
+§ 45 Abs. 1
+
+16.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.021
+
 § 45 Abs. 2bis
 
 13.02.2014
@@ -4101,6 +4255,16 @@ geändert
 
 GS 2014.100
 
+§ 47 Abs. 1
+
+16.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.021
+
 § 48 Abs. 1
 
 10.04.2014
@@ -4110,6 +4274,16 @@ GS 2014.100
 geändert
 
 GS 2014.100
+
+§ 48 Abs. 1
+
+16.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.021
 
 § 49 Abs. 1
 
@@ -4130,6 +4304,16 @@ GS 2014.100
 geändert
 
 GS 2014.100
+
+§ 50 Abs. 1
+
+16.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.021
 
 § 51 Abs. 1
 
@@ -4181,6 +4365,16 @@ geändert
 
 GS 2014.100
 
+§ 52 Abs. 1
+
+16.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.021
+
 § 53 Abs. 1
 
 10.04.2014
@@ -4190,6 +4384,16 @@ GS 2014.100
 geändert
 
 GS 2014.100
+
+§ 53 Abs. 1
+
+16.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.021
 
 § 57 Abs. 2
 
@@ -4220,6 +4424,23 @@ GS 36.263
 eingefügt
 
 GS 35.762
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+34
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 58 Abs. 2
 
@@ -4310,23 +4531,6 @@ GS 2014.100
 eingefügt
 
 GS 34.40
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-34
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 69 Abs. 1
 
@@ -4648,6 +4852,23 @@ geändert
 
 GS 2014.100
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+35
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 86
 
 15.02.2007
@@ -4738,23 +4959,6 @@ geändert
 
 GS 2014.100
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-35
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang 1
 
 10.04.2014
@@ -4775,6 +4979,26 @@ Inhalt geändert
 
 GS 2015.011
 
+Anhang 1
+
+03.12.2015
+
+01.07.2016
+
+Inhalt geändert
+
+GS 2015.080
+
+Anhang 1
+
+16.06.2016
+
+01.07.2016
+
+Inhalt geändert
+
+GS 2016.021
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -4783,6 +5007,30 @@ Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats
 (Geschäftsordnung des Landrats)
 
 2
+02.05.2002
+
+34.521
+
+01.07.2002
+
+LRV 2002/058
+
+SGS-Nr.
+
+131.1
+
+07.02.2002
+
+34.514
+
+01.07.2002
+
+LRV 2001/295
+
+GS-Nr.
+
+32.77
+
 20.09.2001
 
 34.328
@@ -4791,10 +5039,6 @@ Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats
 
 LRV 2001/182
 
-SGS-Nr.
-
-131.1
-
 25.01.2001
 
 34.29
@@ -4802,10 +5046,6 @@ SGS-Nr.
 01.02.2002
 
 LRV 2000/233
-
-GS-Nr.
-
-32.77
 
 Erlasstitel
 
@@ -4826,6 +5066,22 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.06.2016
+
+2016.021
+
+01.07.2016
+
+LRV 2016/162
+
+03.12.2015
+
+2015.080
+
+01.07.2016
+
+LRV 2015/392
 
 12.02.2015
 
@@ -4937,22 +5193,6 @@ mit Finanzkontrollgesetz
 
 01.01.2005
 
-LRV 2004/080
-
-02.05.2002
-
-34.521
-
-01.07.2002
-
-LRV 2002/058
-
-07.02.2002
-
-34.514
-
-01.07.2002
-
-LRV 2001/295
-
 LRV 2007/021
+
+LRV 2004/080
