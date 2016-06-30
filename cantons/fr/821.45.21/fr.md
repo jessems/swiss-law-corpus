@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "821.45.21"
-title: "Verordnung über die Impfung gegen den Gebärmutterhalskrebs (Humanes Papillomavirus)"
+title: "Verordnung über die Impfung gegen das Humane Papillomavirus"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/30382/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/30388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 Ordonnance
 du 8 juillet 2008
 
-concernant la vaccination contre le cancer du col de
-l'utérus (papillomavirus humain)
+concernant la vaccination contre le papillomavirus humain
+
 Le Conseil d’Etat du canton de Fribourg
 Vu l’ordonnance fédérale du 29 septembre 1995 sur les prestations dans
 l’assurance obligatoire des soins en cas de maladie (OPAS) ;
@@ -37,43 +37,47 @@ Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 Art. 1
-
 But
-
 La présente ordonnance a pour but de régler de manière simple, pratique et
 économique l’organisation et la prise en charge par l'AOS des vaccinations
 contre le HPV (cancer du col de l’utérus) effectuées dans le cadre du
 programme cantonal de vaccination.
+Art. 2
+
+Champ d’application
 
 1
 
-Vaccination contre le cancer du col de l'utérus – O
+Le programme cantonal de vaccination contre le HPV s’applique aux
+filles de 11 à 14 ans, conformément aux recommandations de l’Office
+1
+
+Vaccination contre le papillomavirus humain – O
 
 821.45.21
 
-Art. 2
-Champ d’application
-1 Le programme cantonal de vaccination contre le HPV s’applique aux
-filles de 11 à 14 ans, conformément aux recommandations de l’Office
 fédéral de la santé publique (OFSP) et de la Commission fédérale pour les
 vaccinations (CFV). Pour la phase de transition allant du 1er janvier 2008
 au 31 décembre 2017, il s’applique également aux filles et jeunes femmes
 de 15 à 19 ans. Pour la phase de transition allant du 1er janvier 2011 au 31
 décembre 2017, il s’applique aussi aux filles et jeunes femmes de 20 à 26
 ans.
+1bis Le programme s’applique également aux garçons et jeunes hommes
+âgés de 11 à 26 ans.
 2 Dans la mesure du possible, les vaccinations se font au cycle d’orientation
-(CO), dans le cadre des programmes de vaccination scolaires. Les filles
-plus jeunes ne sont vaccinées avant le CO qu’en cas d’exception. Le cas
-échéant, elles sont vaccinées en cabinet privé, tout comme les filles ayant
-terminé le CO.
+(CO), dans le cadre des programmes de vaccination scolaires. Les filles et
+les garçons plus jeunes ne sont vaccinés avant le CO qu’en cas d’exception.
+Le cas échéant, ils sont vaccinés en cabinet privé, tout comme les
+personnes ayant terminé le CO.
 3 Afin que la vaccination complète soit prise en charge par l’AOS, la
 première dose du vaccin doit en tout cas être administrée avant la fin de la
-période durant laquelle la fille ou la jeune femme y a droit selon l’alinéa 1
-ci-dessus. Les doses suivantes doivent être administrées conformément aux
-recommandations de la Commission fédérale pour les vaccinations.
+période durant laquelle la personne concernée y a droit selon les alinéas 1
+et 1bis ci-dessus. Les doses suivantes doivent être administrées
+conformément aux recommandations de la Commission fédérale pour les
+vaccinations.
 Art. 3
 Médecins
-Les médecins qui souhaitent participer au programme cantonal de
+1 Les médecins qui souhaitent participer au programme cantonal de
 vaccination contre le HPV doivent s’annoncer auprès du Service du
 médecin cantonal. Peuvent être admis les médecins spécialistes en
 pédiatrie, en gynécologie, en médecine générale ou interne ainsi que les
@@ -88,19 +92,18 @@ vaccination subsistant à la fin de la participation au programme du ou de la
 médecin lui seront facturés au prix hors programme par le fournisseur du
 vaccin et pourront être utilisés par le ou la médecin en dehors du
 programme cantonal de vaccination.
-1
-
 Art. 4
 
 Conditions d’approvisionnement
 
+1
+
 Les médecins commandent les vaccins directement auprès du ou des
 fournisseurs admis par le canton, uniquement à l’aide des formules de
-1
 
 2
 
-Vaccination contre le cancer du col de l'utérus – O
+Vaccination contre le papillomavirus humain – O
 
 821.45.21
 
@@ -146,7 +149,7 @@ des livrets de vaccinations en vue de la commande du nombre exact de
 
 3
 
-Vaccination contre le cancer du col de l'utérus – O
+Vaccination contre le papillomavirus humain – O
 
 821.45.21
 
@@ -165,19 +168,16 @@ Art. 6
 
 Obligations des médecins
 
-1 Les vaccins doivent exclusivement être utilisés pour les filles et jeunes
+1 Les vaccins doivent exclusivement être utilisés pour les personnes qui y
 
-femmes qui y ont droit selon l'article 2 al. 1.
-
+ont droit selon l’article 2 al. 1 et 1bis.
 2 Le Service du médecin cantonal procède au contrôle systématique des
-
 vaccinations effectuées. A cette fin, il met à la disposition des médecins un
 tableau de contrôle que ceux-ci lui renvoient, dûment complété, à la fin de
 chaque mois.
-3 Le tableau contient les données suivantes de la fille ou jeune femme
-vaccinée :
+3 Le tableau contient les données suivantes de la personne vaccinée :
 a) nom et prénom ;
-b) date de naissance ;
+b) date de naissance et sexe ;
 c) commune de domicile ;
 d) canton de domicile ;
 e) statut de la vaccination.
@@ -186,7 +186,9 @@ complémentaires et édicter des directives en vue d’améliorer l’efficience
 programme de vaccination. Le ou la médecin est tenu-e de collaborer
 étroitement avec ce Service et de suivre ses directives.
 Art. 7
+
 Contrôle
+
 En cas d’irrégularités, concernant notamment l’utilisation de vaccins
 commandés dans le cadre du programme cantonal pour des personnes qui
 n'y ont pas droit, le Service du médecin cantonal prend les mesures qui
@@ -196,12 +198,14 @@ mesures sont à la charge du ou de la médecin concerné-e..
 
 4
 
-Vaccination contre le cancer du col de l'utérus – O
+Vaccination contre le papillomavirus humain – O
+
+Art. 8
 
 821.45.21
 
-Art. 8
 Mise en œuvre
+
 La Direction de la santé et des affaires sociales est chargée de la mise en
 œuvre de la présente ordonnance. A cette fin, elle est compétente pour
 adhérer, au nom du canton de Fribourg, aux contrats cadres passés entre la
