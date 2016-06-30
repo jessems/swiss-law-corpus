@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/351"
 title: "Verordnung vom 21. Mai 2008 über den Stab Bundesrat Nationale Alarmzentrale (VSBN)"
 short: "VSBN"
 lang: "de"
-version: "2008-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20080615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-351-20080615-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-351-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ Verordnung
 513.12
 
 (V Stab BR NAZ)
-vom 21. Mai 2008 (Stand am 15. Juni 2008)
+vom 21. Mai 2008 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 8 Absatz 2 der Verordnung der Bundesversammlung vom
 4. Oktober 20021 über die Organisation der Armee,
 verordnet:
+
 Art. 1
 
 Gegenstand und Geltungsbereich
@@ -59,8 +60,7 @@ trifft die Vorbereitungen für den Einsatz des Stabes;
 
 c.
 
-stellt in ihrem Voranschlag die für den Einsatz des Stabes notwendigen
-finanziellen Mittel ein, soweit sie nicht zulasten der Militärkredite gehen;
+stellt in ihrem Voranschlag die für den Einsatz des Stabes notwendigen finanziellen Mittel ein, soweit sie nicht zulasten der Militärkredite gehen;
 
 d.
 
@@ -147,15 +147,14 @@ Stabsangehörigen verbleiben bei ihrer Truppengattung oder ihrem Dienstzweig.
 
 5 Die Dauer der Einteilung von Hauptleuten und Stabsoffizieren, die nicht für eine
 
-Weiterausbildung vorgesehen sind, richtet sich in Abweichung von Artikel 50
-Absatz 1 Buchstabe b MDV nach dem Bedarf des Stabes.
+Weiterausbildung vorgesehen sind, richtet sich in Abweichung von Artikel 50 Absatz 1 Buchstabe b MDV nach dem Bedarf des Stabes.
 2
 
 2
 
 SR 512.21
 
-Stab Bundesrat Nationale Alarmzentrale
+Stab Bundesrat Nationale Alarmzentrale. V
 
 Art. 8
 
@@ -243,38 +242,20 @@ Beförderung
 Für die Beförderung von militärdienstpflichtigen Stabsangehörigen in stabseigenen
 Funktionen müssen in Abweichung von Artikel 57 Absatz 3 Buchstabe a MDV4 die
 im Anhang genannten Ausbildungsdienste bestanden sein.
-Art. 14
+Art. 145
 
 Militärisches Kontrollwesen
 
-Von den Stabsangehörigen werden in Abweichung von Artikel 22 Absatz 3 der
-Verordnung vom 10. Dezember 20045 über das militärische Kontrollwesen zwingend erfasst:
-a.
-
-besondere zivile Kenntnisse (wie Sprachen, Spezialausbildung);
-
-b.
-
-Telefon- und Telefaxnummern;
-
-c.
-
-Adresse der Erreichbarkeit mit elektronischer Post;
-
-d.
-
-Postzustelladresse, wenn diese nicht mit der Wohnadresse übereinstimmt.
-
-Art. 15
-
-Vollzug
-
+Von den Stabsangehörigen können in Abweichung von Artikel 33 der Verordnung
+vom 10. Dezember 20046 über das militärische Kontrollwesen und von Artikel 4
+Absatz 2 und Anhang 1 Ziffer 98 der Verordnung vom 16. Dezember 20097 über die
+militärischen Informationssysteme die besonderen zivilen Kenntnisse (wie Sprachen, Spezialausbildung) ohne deren Einwilligung erfasst werden.
 Das VBS vollzieht diese Verordnung.
 Art. 16
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. November 20006 über den Stab Bundesrat Nationale
+Die Verordnung vom 27. November 20008 über den Stab Bundesrat Nationale
 Alarmzentrale wird aufgehoben.
 Art. 17
 
@@ -285,16 +266,21 @@ Diese Verordnung tritt am 15. Juni 2008 in Kraft.
 4
 5
 6
+7
+8
 
 4
 
 SR 512.21
+Fassung gemäss Ziff. III der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
 SR 511.22
+SR 510.911
 [AS 2001 11]
 
 513.12
 
-Stab Bundesrat Nationale Alarmzentrale
+Stab Bundesrat Nationale Alarmzentrale. V
 
 Anhang
 (Art. 7 Abs. 3 und Art. 13)
@@ -303,20 +289,21 @@ Einteilung und Beförderung der militärdienstpflichtigen
 Stabsangehörigen in stabseigenen Funktionen
 Allgemeine Bestimmungen
 Für die nachfolgend nicht genannten Stabsfunktionen gelten die Beförderungs- und
-Einteilungsbedingungen der MDV7.
+Einteilungsbedingungen der MDV9.
 Je nach Herkunft oder zukünftiger Funktion kann der Kommandant oder die Kommandantin des Stabes in Absprache mit dem Führungsstab der Armee anstelle eines
 Stabslehrgangs (SLG) einen speziellen Dienst von gleicher Dauer in der Verwaltung
 im Interesse der NAZ anordnen.
 Stabsangehörige in Funktionen mit Doppelgrad können frühestens nach drei Jahren
 im tieferen Grad zum höheren Grad befördert werden. Leutnants können bereits
 nach zwei Wiederholungskursen zum Oberleutnant befördert werden.
+
 Stabseigene Funktionen
 Für die folgenden Grade sind folgende Ausbildungsdienste zu bestehen:
 Grad
 
 Funktionen
 
-Ausbildungsdienst8
+Ausbildungsdienst10
 
 1. Lt/Oblt
 
@@ -354,8 +341,8 @@ Kdt
 
 FLG II
 
-7
-8
+9
+10
 
 SR 512.21
 Wurde dieser Ausbildungsdienst bereits für den bisherigen Grad und die bisherige
