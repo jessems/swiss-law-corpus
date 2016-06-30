@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/96419/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/96421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -242,9 +242,13 @@ Bewilligung den Kommandanten betrifft, aussagen.
 Diese Bewilligung ist selbst nach erfolgtem Dienstaustritt erforderlich.
 Das Beschwerderecht an den Staatsrat innert zwanzig Tagen bleibt
 vorbehalten.
-Art. 20 5 Öffentliche Ämter und Nebenbeschäftigungen
-Die Angehörigen der Kantonspolizei dürfen keinerlei öffentliche Ämter
-ausüben.
+Art. 20 5
+
+Öffentliche Ämter und Nebenbeschäftigungen
+
+Die Angehörigen der Kantonspolizei dürfen keine öffentlichen Ämter auf
+Kantons- oder Bundesebene ausüben. Sie dürfen jedoch öffentliche Ämter auf
+Gemeindeebene bekleiden.7
 Die Angehörigen der Kantonspolizei dürfen keine Nebenbeschäftigung
 ausüben, welche mit ihrem Amt unvereinbar ist.
 Die Ausübung vereinbarer Nebenbeschäftigungen kann, wenn erforderlich,
@@ -456,17 +460,17 @@ So angenommen in zweiter Lesung in der Sitzung des Grossen Rates vom
 Der Präsident des Grossen Rates: F. Imhof
 Die Schriftführer: L. Stoffel, Al. Theytaz
 Titel und Änderungen
+Gesetz über die Kantonspolizei vom 20.
+Januar 1953
 1
-
-Änderung vom 23.11.1995
-
+Änderung vom 23. November 1995
 2
 
-Änderung vom 16.09.2004
+Änderung vom 16. September 2004
 
 3
 
-Änderung vom 15.03.2007
+Änderung vom 15. März 2007
 
 4
 
@@ -479,11 +483,18 @@ Straf-prozessordnung vom 11.02.2009
 Nov. 2010
 6
 Änderung vom 13. Dezember 2013
+7
 
 Powered by TCPDF (www.tcpdf.org)
 
+Änderung vom 11. September 2014
+
 Veröffentlichung
 GS/VS 1954, 11
+
+Inkrafftreten
+01.01.1955
+
 GS/VS 1996, 76 und
 491
 GS/VS 2005, 3 und
@@ -492,8 +503,6 @@ GS/VS 2007, 151
 und 505
 Abl. Nr. 26/2010
 
-Inkrafftreten
-01.01.1955
 01.05.1996
 
 Abl. Nr. 48/2010;
@@ -501,11 +510,15 @@ Abl. Nr. 48/2010;
 
 01.07.2011
 
-Abl. Nr. 4/2014,
+Abl. Nr. 4/2014;
 Abl. Nr. 34/2014
+Abl. Nr. 40/2014;
+Abl. Nr. 27/2016
 
-01.06.14
+01.06.2014
 
 01.05.2005
 01.07.2007
 01.01.2011
+
+01.07.2016
