@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.41"
 title: "Règlement du Tribunal civil"
 lang: "fr"
-version: "2014-08-22"
-source: "https://www.lexfind.ch/tolv/180295/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/180296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31968"
 format: "pdf"
 ---
@@ -93,6 +93,11 @@ c) la commission de conciliation en matière de baux et loyers.
 2 Le nombre de juges titulaires attribué à chaque section est déterminé par la séance plénière.
 Art. 16 Organisation
 Sous réserve des dispositions de la loi, du présent règlement et des décisions de la séance plénière, les sections s'organisent d'elles-mêmes.
+Art. 16A(1) Conduite de la procédure
+1 Les décisions relevant de la conduite du procès sont prises par le juge, respectivement le président de la composition à qui la procédure est attribuée. Il en va de même des décisions
+sur l'administration des preuves.
+2 Les jugements sont signés par le juge, respectivement le président de la composition, et par le greffier. Les ordonnances sont signées par le juge, respectivement le président de la
+composition à qui la procédure est attribuée.
 
 Chapitre II Vacance de poste
 Art. 17 Procédure
@@ -112,10 +117,17 @@ E 2 05.41
 
 R du Tribunal civil
 
-Modification : néant
-
 Date d'adoption
-02.06.2014
 
 Entrée en vigueur
+
+02.06.2014
+
 22.08.2014
+
+03.06.2016
+
+01.07.2016
+
+Modification :
+1. n. : 16A
