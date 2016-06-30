@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.550"
 title: "Loi sur la Caisse de pensions pour la fonction publique du canton de Neuchâtel"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/63839/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/63841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12196"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la Caisse de pensions pour la fonction publique du
 canton de Neuchâtel (LCPFPub)1)
 
 Etat au
-1er janvier 2016
+1er juillet 2016
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les préavis du Conseil d’administration de la Caisse de pensions de l’Etat
 de Neuchâtel, ainsi que des Comités de la Caisse de pensions du personnel
@@ -63,7 +63,6 @@ Types de plans
 
 Art. 45) 1Le plan de prévoyance de base est un plan en primauté des
 prestations au sens de l'article 16 de la loi fédérale sur le libre passage dans la
-
 1)
 
 er
@@ -82,9 +81,11 @@ RS 831.40
 5)
 er
 er
-Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014 et L du 1
+Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014, L du 1
 er
-décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016 et L du 24 mai 2016 (FO
+er
+2016 N° 23) avec effet au 1 juillet 2016
 
 1
 
@@ -98,15 +99,16 @@ au 1er janvier 2039, la Caisse institue un plan de prévoyance de base en
 primauté des cotisations.
 3
 
-Le découvert résiduel est réparti à charge des employeurs en proportion des
-engagements relatifs aux assurés actifs et pensionnés de chaque employeur.
+Abrogé.
+
 4
 
 L'Etat est tenu à une participation unique d'assainissement de la Caisse d'un
-montant de 100 millions de francs, établi à la date-valeur du 1er janvier 2014.
-Cette participation est exigée par la Caisse dès qu'elle institue un plan en
-primauté des cotisations au sens de l'article 4, alinéa 2, soit au plus tard le 1er
-janvier 2039.
+montant de 100 millions de francs augmenté des intérêts des années 2014 et
+2015 calculés au taux moyen des emprunts de l'Etat. Cette participation,
+destinée au découvert relatif au personnel actif et bénéficiaire de rentes de
+l'Etat, est exigée par la Caisse dès qu'elle institue un plan en primauté des
+cotisations au sens de l'article 4, alinéa 2, soit au plus tard le 1er janvier 2039.
 5
 
 La Caisse peut instituer d'autres types de plans.
@@ -902,12 +904,20 @@ Le versement des intérêts sur la participation unique d'assainissement de 100
 millions de francs que l'Etat est tenu du verser selon l'article 4, alinéa 4, est
 suspendu pour l'année 2016.
 
+Disposition transitoire à la modification du 24 mai 201646)
+À l'entrée en vigueur de la présente loi, et pour une période de trois ans au
+maximum, l'État garantit les prestations dues en vertu de la présente loi aux
+employé-e-s de tous les employeurs affiliés à la Caisse de pensions de l'État
+au 31 décembre 2009.
+
 43)
 
 RS 281.1
 RSN 601
 45)
 FO 2015 N° 50
+46)
+FO 2016 N° 23
 44)
 
 12
@@ -917,10 +927,10 @@ Annexe
 (art. 64)
 I.
 La loi concernant la Caisse de pensions de l'Etat de Neuchâtel, du 19 mars
-199046), est abrogée.
+199047), est abrogée.
 II.
 La loi concernant les mesures de prévoyance en faveur des magistrats de
-l'ordre judiciaire, du 20 mars 199047), est modifiée comme suit:
+l'ordre judiciaire, du 20 mars 199048), est modifiée comme suit:
 Art. 8
 Renvoi
 
@@ -928,8 +938,8 @@ Les dispositions de la loi instituant une Caisse de pensions unique pour
 la fonction publique du canton de Neuchâtel (LCPFPub), du 24 juin 2008,
 sont applicables pour le surplus.
 
-46)
 47)
+48)
 
 RLN XV 193
 RSN 162.612
