@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.321"
 title: "Weisung über die Leistung des Amtsgelübdes"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.321/versions/4524/show_as_json"
+version: "2016-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.321/versions/4536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14909"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisung über die Leistung des Amtsgelübdes
 
-Vom 19.04.2005 (Stand 01.08.2011)
+Vom 19.04.2005 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -43,6 +43,7 @@ beschliesst:
   -  Staatsschreiber oder Staatsschreiberin;
   -  Stellvertreter oder Stellvertreterin des Staatsschreibers oder der Staatsschreiberin;
   -  Chef oder Chefin der Finanzkontrolle;
+  -  Beauftragte oder Beauftragter für Information und Datenschutz.
 - c) Vor dem Präsidenten oder der Präsidentin des Obergerichtes
   -  Mitglieder oder Ersatzmitglieder des Obergerichtes;
   -  Ersatzmitglieder des Verwaltungsgerichtes;
@@ -73,7 +74,7 @@ beschliesst:
 
 ###### § 4
 
-<sup>1</sup> Die Präsidenten oder Präsidentinnen der Gerichte orientieren die Gerichtsverwaltungskommission über Amtsgelübde, die sie zu Beginn oder während einer Amtsperiode abgenommen haben. Die Gerichtsverwaltungskommission erstattet Meldung an das Ratssekretariat.
+<sup>1</sup> Die Präsidenten oder Präsidentinnen der Gerichte orientieren die Gerichtsverwaltungskommission über Amtsgelübde, die sie zu Beginn oder während einer Amtsperiode abgenommen haben.\*
 
 ###### § 5
 
@@ -96,6 +97,8 @@ GS 100, 109
 | 19.04.2005 | 01.08.2005 | Erlass | Erstfassung | GS 100, 109 |
 | 13.05.2011 | 01.08.2011 | § 1 Abs. 1 | geändert | GS 2011,22 |
 | 13.05.2011 | 01.08.2011 | § 2 Abs. 1, i) | aufgehoben | GS 2011,22 |
+| 31.05.2016 | 01.07.2016 | § 2 Abs. 1, b), 10. | eingefügt | GS 2016, 19 |
+| 31.05.2016 | 01.07.2016 | § 4 Abs. 1 | geändert | GS 2016, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -103,7 +106,9 @@ GS 100, 109
 |---|---|---|---|---|
 | Erlass | 19.04.2005 | 01.08.2005 | Erstfassung | GS 100, 109 |
 | § 1 Abs. 1 | 13.05.2011 | 01.08.2011 | geändert | GS 2011,22 |
+| § 2 Abs. 1, b), 10. | 31.05.2016 | 01.07.2016 | eingefügt | GS 2016, 19 |
 | § 2 Abs. 1, i) | 13.05.2011 | 01.08.2011 | aufgehoben | GS 2011,22 |
+| § 4 Abs. 1 | 31.05.2016 | 01.07.2016 | geändert | GS 2016, 19 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 126.3.
