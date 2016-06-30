@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI)"
 short: "ORNI"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20120701-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la protection contre le rayonnement non ionisant
 (ORNI)
-du 23 décembre 1999 (Etat le 1er juillet 2012)
+du 23 décembre 1999 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 12, al. 2, 13, al. 1, 16, al. 2, 38, al. 3, et 39, al. 1, de la loi
@@ -96,24 +96,24 @@ Définitions
 
 1 Une installation est réputée ancienne installation lorsque la décision permettant
 
-d’entamer les travaux de construction ou de mise en service avait force de chose
-jugée au moment de l’entrée en vigueur de la présente ordonnance.
-2 Une installation est réputée nouvelle installation lorsque:
+d’entamer les travaux de construction ou la mise en service avait force de chose
+jugée au moment de l’entrée en vigueur de la présente ordonnance. Une installation
+au sens de l’annexe 1, ch. 1, qui comporte plusieurs lignes électriques est réputée
+ancienne installation lorsque l’autorisation d’au moins une ligne avait force de chose
+jugée au moment de l’entrée en vigueur de la présente ordonnance.4
+2 Une installation est réputée nouvelle installation:
 
 a.
 
-la décision permettant d’entamer les travaux de construction ou de mise en
-service n’avait pas encore force de chose jugée au moment de l’entrée en
-vigueur de la présente ordonnance;
+lorsqu’elle ne remplit pas les conditions de l’al. 1,
 
 b.
 
-elle est réinstallée sur un autre site; ou
+lorsqu’elle est réinstallée sur un autre site, ou
 
 c.
 
-elle est remplacée sur son site actuel; les chemins de fer et les trams font
-exception (annexe 1, ch. 5).
+lorsqu’elle est remplacée sur son site actuel; les chemins de fer font exception (annexe 1, ch. 5).5
 
 3 Par lieu à utilisation sensible, on entend:
 
@@ -128,7 +128,7 @@ les places de jeux publiques ou privées, définies dans un plan d’aménagemen
 c.
 
 les parties de terrains non bâtis sur lesquelles des activités au sens des let. a
-et b sont permises.4
+et b sont permises.6
 
 4 Sont réalisables sur le plan de la technique et de l’exploitation les mesures per-
 
@@ -149,15 +149,17 @@ sont acceptables pour une entreprise moyenne, économiquement saine, de la branc
 concernée. Lorsqu’il y a dans une branche donnée des catégories très différentes
 d’entreprises, l’évaluation se fait à partir d’une entreprise moyenne de la catégorie
 correspondante.
-6 La valeur limite de l’installation est une limitation des émissions concernant le
-rayonnement émis par une installation donnée.
-7 Le courant de contact est le courant électrique qui circule lorsqu’une personne touche un objet conducteur qui n’est pas relié à une source de tension et qui se charge
-dans un champ électrique ou magnétique.
 
 4
+5
+6
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1135).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1135).
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le
 1er sept. 2009 (RO 2009 3565).
 
@@ -165,10 +167,12 @@ Rayonnement non ionisant
 
 814.710
 
-8 Le courant de fuite induit est le courant électrique qui circule d’une personne se
-
-trouvant dans un champ électrique vers la terre sans qu’un objet conducteur soit
-touché.5
+6 La valeur limite de l’installation est une limitation des émissions concernant le
+rayonnement émis par une installation donnée.
+7 Le courant de contact est le courant électrique qui circule lorsqu’une personne touche un objet conducteur qui n’est pas relié à une source de tension et qui se charge
+dans un champ électrique ou magnétique.
+8 Le courant de fuite7 est le courant électrique qui circule d’une personne se trouvant
+dans un champ électrique vers la terre sans qu’un objet conducteur soit touché.8
 9 La puissance apparente rayonnée (ERP) est la puissance transmise à une antenne,
 
 multipliée par le gain de l’antenne dans la direction principale de propagation, rapportée au dipôle de demi-onde.
@@ -197,16 +201,19 @@ d’autres installations, des immissions dépassant une ou plusieurs valeurs lim
 d’immissions de l’annexe 2, l’autorité impose une limitation d’émissions complémentaire ou plus sévère.
 2 L’autorité complète ou rend plus sévères les limitations d’émissions jusqu’à ce que
 
-les valeurs limites d’immissions ne soient plus dépassées.6
+les valeurs limites d’immissions ne soient plus dépassées.9
 3 S’il est établi ou à prévoir que la valeur limite d’immissions du ch. 13 ou du
 
 ch. 225 de l’annexe 2 pour le courant de contact est dépassée lors d’un contact avec
 des objets conducteurs, l’autorité ordonne des mesures qui concernent en premier
 lieu ces objets.
 
-5
-6
+7
+8
+9
 
+Nouvelle expression selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le
+1er juil. 2016 (RO 2016 1135). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le
 1er sept. 2009 (RO 2009 3565).
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le
@@ -238,9 +245,9 @@ Obligation d’assainir
 1 L’autorité veille à ce que les anciennes installations qui ne répondent pas aux exi-
 
 gences des art. 4 et 5 soient assainies.
-2 Elle édicte les dispositions nécessaires et fixe le délai d’assainissement au sens de
+2 Elle édicte les décisions nécessaires et fixe le délai d’assainissement au sens de
 
-l’art. 8. Au besoin, elle impose une réduction de l’activité pour la durée de l’assainissement ou l’arrêt de l’installation.
+l’art. 8.10 Au besoin, elle impose une réduction de l’activité pour la durée de l’assainissement ou l’arrêt de l’installation.
 3 Le détenteur peut être autorisé à renoncer à l’assainissement s’il s’engage à arrêter
 
 l’exploitation de l’installation avant l’échéance du délai d’assainissement.
@@ -257,27 +264,22 @@ des émissions durant le délai d’assainissement n’est pas supportable sur l
 
 mentaire ou plus sévère des émissions. L’autorité fixe des délais plus courts, mais
 d’au moins trois mois, lorsque les mesures peuvent être exécutées sans investissements importants.
-Art. 9
+Art. 911
 
 Modification des anciennes installations
 
-1 Lorsqu’une ancienne installation est modifiée au sens de l’annexe 1, les conditions
+Lorsqu’une ancienne installation est modifiée conformément à l’annexe 1, les dispositions relatives à la limitation des émissions pour les nouvelles installations lui sont
+applicables, à moins que l’annexe 1 n’en dispose autrement.
 
-suivantes doivent être remplies dans le mode d’exploitation déterminant:
-a.
-
-La densité de flux magnétique ou l’intensité de champ électrique ne doit pas
-augmenter dans les lieux à utilisation sensible dans lesquels la valeur limite
-de l’installation était dépassée avant la modification;
-
-b.
-
-La valeur limite de l’installation au sens de l’annexe 1 ne doit pas être
-dépassée dans les autres lieux à utilisation sensible.
-
-2 L’autorité accorde des dérogations conformément à l’annexe 1.
+10
+11
 
 4
+
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1135).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1135).
 
 Rayonnement non ionisant
 
@@ -305,7 +307,7 @@ qu’une installation pour laquelle des limitations d’émissions figurent à
 l’annexe 1 soit construite, réinstallée sur un autre site, remplacée sur son site ou
 modifiée au sens de l’annexe 1, le détenteur doit remettre à l’autorité compétente en
 matière d’autorisations une fiche de données spécifiques au site. Les installations
-électriques domestiques font exception (annexe 1, ch. 4).7
+électriques domestiques font exception (annexe 1, ch. 4).12
 
 2 La fiche de données spécifique au site doit contenir:
 
@@ -340,10 +342,10 @@ Contrôle
 
 dépassée, elle procède ou fait procéder à des mesures ou à des calculs, ou elle se
 base sur des données provenant de tiers. L’Office fédéral de l’environnement
-(OFEV)8 recommande des méthodes de mesure et de calcul appropriées.
+(OFEV)13 recommande des méthodes de mesure et de calcul appropriées.
 
-7
-8
+12
+13
 
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le
 1er sept. 2009 (RO 2009 3565).
@@ -381,7 +383,7 @@ Champ d’application des valeurs limites d’immissions
 
 1 Les valeurs limites d’immissions au sens de l’annexe 2 doivent être respectées
 
-partout où des personnes peuvent séjourner.9
+partout où des personnes peuvent séjourner.14
 2 Elles ne sont valables que pour le rayonnement qui agit de manière uniforme sur
 
 l’ensemble du corps humain.
@@ -401,8 +403,8 @@ mesure et de calcul appropriées.
 sions provenant de sources internes ne sont pas prises en compte.
 4 Les immissions sont déterminées en tant qu’intensité de champ électrique, intensité
 
-de champ magnétique, densité de flux magnétique, courant de fuite induit ou courant
-de contact pour le mode d’exploitation de l’installation qui en produit le plus.
+de champ magnétique, densité de flux magnétique, courant de fuite ou courant de
+contact pour le mode d’exploitation de l’installation qui en produit le plus.
 5 Si une durée d’appréciation est fixée dans l’annexe 2, les immissions s’expriment
 
 par la moyenne quadratique des valeurs des immissions durant la durée d’appréciation; sinon, c’est la valeur efficace maximale qui est déterminante.
@@ -413,7 +415,7 @@ Appréciation des immissions
 L’autorité apprécie si les immissions dépassent une ou plusieurs valeurs limites
 d’immissions de l’annexe 2.
 
-9
+14
 
 6
 
@@ -464,16 +466,16 @@ coordination.
 2 L’autorité de coordination se fonde sur les principes de la coordination de la loi du
 
 22 juin 1979 sur l’aménagement du territoire.
-Art. 19a10
+Art. 19a15
 
 Géoinformation
 
 L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est
 désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation11.
+l’ordonnance du 21 mai 2008 sur la géoinformation16.
 
-10
-11
+15
+16
 
 Introduit par le ch. 12 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
 vigueur depuis le 1er juillet 2008 (RO 2008 2809).
@@ -489,7 +491,7 @@ Section 2
 
 Disposition transitoire et entrée en vigueur
 
-Art. 2012
+Art. 2017
 
 Disposition transitoire de la modification du 1er juillet 2009
 
@@ -503,7 +505,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2000.
 
-12
+17
 
 8
 
@@ -514,14 +516,14 @@ Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis l
 
 Rayonnement non ionisant
 
-Annexe 113
+Annexe 118
 (art. 4, 6, 8, al. 1, 9, 11, 12 et 16)
 
 Limitation préventive des émissions
 1
 
-Lignes aériennes et lignes en câbles de transport
-d’énergie électrique
+Lignes aériennes et lignes en câbles de transport d’énergie
+électrique
 Champ d’application
 
 11
@@ -545,34 +547,34 @@ différents.
 Définitions
 
 1 Un conducteur de phase est un conducteur unique sous tension.
-2 Un terne comprend tous les conducteurs de phase qui appartiennent au même cir-
+2 Un terne comprend tous les conducteurs de phase qui appartiennent au même
 
-cuit électrique. Dans le cas des systèmes à trois phases, ce sont les trois conducteurs
-de phase R, S et T, et, dans le cas des systèmes à une phase, ce sont les deux
-conducteurs de phase U et V.
+circuit électrique. Dans le cas des systèmes à trois phases, ce sont les trois conducteurs de phase L1, L2 et L3, et, dans le cas des systèmes à une phase, ce sont les
+deux conducteurs de phase U et V.
 3 Une ligne électrique se compose de l’ensemble des conducteurs de phase et des
 
-conducteurs de terre se trouvant soit sur un pylône, soit dans une installation de
-câblage sous terre. Elle peut comporter un ou plusieurs ternes.
-4 Une installation comprend toutes les lignes électriques du tronçon à apprécier qui
+conducteurs de terre, y compris des supports pour les lignes électriques aériennes ou
+de l’enveloppe construite pour les lignes en câbles. Elle peut comporter un ou plusieurs ternes.
+4 Une installation comprend soit toutes les lignes aériennes soit toutes les lignes en
 
-se trouvent à proximité les unes des autres, indépendamment de l’ordre dans lequel
-elles sont construites ou modifiées.
-5 Deux lignes électriques sont à proximité l’une de l’autre lorsque leurs zones de
+câbles du tronçon à apprécier qui se trouvent à proximité les unes des autres,
+indépendamment de l’ordre dans lequel elles sont construites ou modifiées.
+5 Deux lignes aériennes ou deux lignes en câbles sont à proximité l’une de l’autre
 
-voisinage se touchent ou se recouvrent.
+lorsque leurs zones de voisinage se touchent ou se recouvrent.
 6 La zone de voisinage d’une ligne électrique est l’espace dans lequel la densité de
 
 flux magnétique générée par la seule ligne électrique dépasse la valeur limite de
 l’installation. Sont déterminants les courants au sens du ch. 13, al. 2 et 3, et l’ordre
-des phases optimisé.
+des phases optimisé lorsque les flux de puissance sont parallèles.
+7 Par modification d’une installation, on entend:
 
-13
+18
 
-Mise à jour selon le ch. IV 34 de l’O du 22 août 2007 relative à la mise à jour formelle
-du droit fédéral (RO 2007 4477), le ch. II de l’O du 1er juillet 2009 (RO 2009 3565) et le
-ch. II 6 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le 1er juillet 2012
-(RO 2011 6233).
+Mise à jour selon le ch. IV 34 de l’O du 22 août 2007 relative à la mise à jour formelle du
+droit fédéral (RO 2007 4477), le ch. II de l’O du 1er juil. 2009 (RO 2009 3565), le ch. II 6
+de l’annexe 2 à l’O du 16 nov. 2011 (RO 2011 6233) et le ch. II de l’O du 23 mars 2016,
+en vigueur depuis le 1er juil. 2016 (RO 2016 1135).
 
 9
 
@@ -580,18 +582,48 @@ ch. II 6 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le 1er juil
 
 Protection de l’équilibre écologique
 
-7 Le tracé de la ligne électrique est le domaine se situant sous une ligne électrique
+a.
 
-aérienne ou au-dessus d’une ligne en câbles souterraine. Il est limité sur les côtés par
-les conducteurs de phase externes.
-8 Par modification d’une installation, on entend la modification du nombre de ternes,
+les adaptations constructives qui consistent à réduire la distance au sol des
+conducteurs de phase d’une ligne aérienne ou la profondeur d’enfouissement
+des conducteurs de phase d’une ligne en câbles souterraine;
 
-de la disposition des conducteurs, de l’ordre des phases ou du mode d’exploitation
-déterminant.
+b.
+
+les adaptations constructives qui consistent à augmenter l’écart entre les
+conducteurs de phase de même fréquence d’une ligne électrique;
+
+c.
+
+la construction d’une nouvelle ligne électrique à proximité d’une ligne électrique existante;
+
+d.
+
+le démontage d’une ligne électrique à proximité d’une autre ligne électrique;
+
+e.
+
+la modification du nombre de ternes exploités en permanence;
+
+f.
+
+l’utilisation de ternes existants pour des systèmes de courant d’une autre
+fréquence, ou
+
+g.
+
+la modification durable du courant déterminant au sens du ch. 13, al. 2 et 3.
+
+8 Lorsqu’une ancienne installation comprend plusieurs lignes électriques, on entend
+
+par modification de l’installation le remplacement d’une ligne électrique par une
+ligne électrique de même technologie ou le démontage d’une ligne électrique à
+condition de maintenir au moins une ligne dont l’autorisation avait force de chose
+jugée au moment de l’entrée en vigueur de la présente ordonnance.
 
 13
 
-Mode d’exploitation déterminant
+Mode d’exploitation déterminant et courant déterminant
 
 1 Par mode d’exploitation déterminant, on entend celui dans lequel tous les ternes
 
@@ -608,11 +640,12 @@ pour les lignes électriques aériennes: le courant permanent maximal admissible
 b.
 
 pour les lignes électriques en câbles: le courant permanent maximal admissible, calculé selon l’état de la technique, notamment selon la norme IEC
-6028714.
+6028719.
 
 3 Dans l’arrêté d’approbation des plans, l’autorité peut fixer une valeur de courant
 
-déterminant inférieure à celle de l’al. 2.
+déterminant inférieure à celle de l’al. 2. Cette valeur doit être respectée pendant au
+moins 98 pour cent du temps sur une année.
 
 14
 
@@ -620,8 +653,18 @@ Valeur limite de l’installation
 
 La valeur limite de l’installation est de 1 µT pour la valeur efficace de la densité de
 flux magnétique.
+19
+
+10
+
+International Standard IEC 60287, Electric cables – Calculation of the current rating.
+Source: Electrosuisse (www.electrosuisse.ch)
+
+Rayonnement non ionisant
 
 15
+
+814.710
 
 Nouvelles installations
 
@@ -632,47 +675,79 @@ dans les lieux à utilisation sensible dans le mode d’exploitation déterminan
 
 a.
 
-14
-
-10
-
 que l’ordre des phases est optimisé, dans la mesure que permettent l’état de
-la technique et les conditions d’exploitation, de telle manière que la densité
-de flux magnétique soit minimisée à l’extérieur du tracé dans le mode
-d’exploitation déterminant; et
-
-International Standard IEC 60287, Electric cables – Calculation of the current rating.
-Source: Electrosuisse (www.electrosuisse.ch)
-
-Rayonnement non ionisant
+la technique et les conditions d’exploitation, et
 
 b.
 
-814.710
+que sont prises toutes les autres mesures de limitation de la densité de flux
+magnétique telles que la construction sur un autre site, la modification de la
+disposition des conducteurs, le câblage ou l’introduction de blindages, qui
+sont possibles du point de vue de la technique et de l’exploitation et économiquement supportables.
 
-que toutes les autres mesures de limitation du rayonnement telles que changement de site, modification de l’ordre des phases, câblage ou introduction
-de blindages, qui sont possibles du point de vue de la technique et de
-l’exploitation, et économiquement supportables, ont été prises.
+3 Les mesures au sens de l’al. 2 doivent être réalisées de manière à réduire autant que
+possible le dépassement de la valeur limite de l’installation dans le mode
+d’exploitation déterminant.
 
 16
 
 Anciennes installations
 
-1 Lorsque
+1 Lorsque la densité de flux magnétique d’une ancienne installation dans son mode
 
-le rayonnement émis par une ancienne installation dans son mode
 d’exploitation déterminant dépasse la valeur limite de l’installation dans les lieux à
-utilisation sensible, l’ordre des phases doit être optimisé, dans la mesure que permettent l’état de la technique et les conditions d’exploitation, de telle manière qu’en ces
-lieux, la densité de flux magnétique soit minimisée.
-
+utilisation sensible, l’ordre des phases doit être optimisé dans la mesure que permettent l’état de la technique et les conditions d’exploitation, de manière à réduire
+autant que possible ce dépassement.
 2 Le délai d’assainissement au sens de l’art. 8, al. 1, est de trois ans au plus.
 
 17
 
 Modification d’anciennes installations
 
-Lorsqu’une ancienne installation est modifiée, l’autorité accorde des dérogations aux
-exigences de l’art. 9, al. 1, lorsque les conditions du ch. 15, al. 2, sont remplies.
+1 Les anciennes installations modifiées ne doivent pas dépasser la valeur limite de
+
+l’installation dans les lieux à utilisation sensible dans le mode d’exploitation déterminant.
+2 La valeur limite de l’installation peut être dépassée lorsque le propriétaire de
+l’installation prouve:
+
+a.
+
+que l’ordre des phases est optimisé, dans la mesure que permettent l’état de
+la technique et les conditions d’exploitation, et
+
+b.
+
+que sont prises toutes les mesures au sens du ch. 15, al. 2, let. b, sous réserve
+de l’al. 3.
+
+3 Les mesures suivantes ne doivent pas être prises:
+
+a.
+
+le câblage de ternes d’une tension nominale égale ou supérieure à 220 kV;
+
+b.
+
+le câblage de ternes d’une fréquence de 16,7 Hz;
+
+c.
+
+le déplacement sur un autre site de lignes électriques dont les ternes ont une
+tension nominale égale ou supérieure à 220 kV, ou
+
+11
+
+814.710
+d.
+
+Protection de l’équilibre écologique
+
+le déplacement sur un autre site de lignes en câbles.
+
+4 Les mesures au sens de l’al. 2 doivent être réalisées de manière à réduire autant que
+
+possible le dépassement de la valeur limite de l’installation dans le mode
+d’exploitation déterminant.
 
 2
 21
@@ -700,13 +775,7 @@ Mode d’exploitation déterminant
 
 Par mode d’exploitation déterminant, on entend l’exploitation à la puissance nominale.
 
-11
-
-814.710
-
 24
-
-Protection de l’équilibre écologique
 
 Valeur limite de l’installation
 
@@ -723,19 +792,19 @@ de l’installation dans les lieux à utilisation sensible dans le mode d’expl
 déterminant.
 2 L’autorité accorde des dérogations lorsque le propriétaire de l’installation prouve
 
-que toutes les mesures de limitation du rayonnement telles que changement de site
-ou introduction de blindages, qui sont possibles du point de vue de la technique et de
-l’exploitation et économiquement supportables, ont été prises.
+que sont prises toutes les mesures de limitation de la densité de flux magnétique
+telles que la construction sur un autre site ou l’introduction de blindages, qui sont
+possibles du point de vue de la technique et de l’exploitation et économiquement
+supportables.
 
-26
+12
 
-Modification d’anciennes installations
-
-Lorsqu’une ancienne installation est modifiée, l’autorité accorde des dérogations aux
-exigences de l’art. 9, al. 1, lorsque la condition du ch. 25, al. 2, est remplie.
+Rayonnement non ionisant
 
 3
 31
+
+814.710
 
 Sous-stations et postes de couplage
 Champ d’application
@@ -748,9 +817,20 @@ haute tension.
 
 Définitions
 
-1 Une installation comprend toutes les parties d’une sous-station ou d’un poste de
+1 Une installation comprend:
 
-couplage sous haute tension.
+a.
+
+toutes les parties d’une sous-station ou d’un poste de couplage sous haute
+tension, et
+
+b.
+
+en ce qui concerne une sous-station ou une station de couplage pour
+l’alimentation des installations de la ligne de contact au sens de l’annexe 4,
+let. c, de l’ordonnance du 23 novembre 1983 sur les chemins de fer (OCF)20,
+les parties conduisant le courant de retour.
+
 2 Par
 
 modification d’une installation, on entend l’augmentation de la puissance
@@ -760,15 +840,16 @@ nominale, le déplacement ou l’extension de parties sous haute tension.
 
 Mode d’exploitation déterminant
 
-Par mode d’exploitation déterminant, on entend l’exploitation à la puissance nominale.
+1 Par mode d’exploitation déterminant, on entend l’exploitation à la puissance nomi-
 
-12
+nale.
+2 Dans le cas des installations d’alimentation des installations de la ligne de contact
 
-Rayonnement non ionisant
+au sens de l’annexe 4, let. c, OCF, le mode d’exploitation au sens de l’al. 1
+s’applique pour le côté tension supérieure, et le mode d’exploitation au sens du
+ch. 53 s’applique pour le côté tension inférieure.
 
 34
-
-814.710
 
 Valeur limite de l’installation
 
@@ -785,91 +866,87 @@ de l’installation dans les lieux à utilisation sensible dans le mode d’expl
 déterminant.
 2 L’autorité accorde des dérogations lorsque le propriétaire de l’installation prouve
 
-que toutes les mesures de limitation du rayonnement telles que changement de site
-ou introduction de blindages, qui sont possibles du point de vue de la technique et de
-l’exploitation, et économiquement supportables, ont été prises.
+que sont prises toutes les mesures de limitation de la densité de flux magnétique
+telles que la construction sur un autre site ou l’introduction de blindages, qui sont
+20
 
-36
-
-Modification d’anciennes installations
-
-Lorsqu’une ancienne installation est modifiée, l’autorité accorde des dérogations aux
-exigences de l’art. 9, al. 1, lorsque la condition du ch. 35, al. 2, est remplie.
-
-4
-41
-
-Installations électriques domestiques
-Champ d’application
-
-Les dispositions du présent chiffre s’appliquent aux installations domestiques au
-sens de l’art. 14 de la loi du 24 juin 1902 sur les installations électriques15, à
-l’exclusion du matériel électrique à connexion fixe ainsi que du matériel électrique
-stationnaire connecté par l’intermédiaire d’une prise.
-
-42
-
-Nouvelles installations
-
-Les nouvelles installations domestiques doivent être réalisées selon l’état reconnu de
-la technique. En particulier doivent être prises les mesures suivantes:
-
-15
-
-a.
-
-ordonner si possible les lignes d’alimentation en étoile à partir du tableau de
-distribution;
-
-b.
-
-éviter les boucles dans les lignes d’alimentation;
-
-c.
-
-ne pas placer le système de distribution principal à proximité des chambres à
-coucher.
-
-RS 734.0
+RS 742.141.1
 
 13
 
 814.710
 
+Protection de l’équilibre écologique
+
+possibles du point de vue de la technique et de l’exploitation et économiquement
+supportables.
+
+4
+
+Installations électriques domestiques
+
+1 Les dispositions du présent chiffre s’appliquent aux installations domestiques au
+
+sens de l’art. 14 de la loi du 24 juin 1902 sur les installations électriques21, à
+l’exclusion du matériel électrique à connexion fixe, ainsi que du matériel électrique
+stationnaire connecté par l’intermédiaire d’une prise.
+2 Les
+
+installations domestiques doivent être réalisées selon l’état reconnu de la
+technique de manière à réduire autant que possible la densité de flux magnétique
+dans les lieux à utilisation sensible.
+
+3 Sont en particulier considérées comme état reconnu de la technique les prescrip-
+
+tions de la norme sur les installations à basse tension (NIBT)22.
+
 5
 51
 
-Protection de l’équilibre écologique
-
-Chemins de fer et trams
+Chemins de fer
 Champ d’application
 
-Les dispositions du présent chiffre s’appliquent aux chemins de fer et aux trams à
-courant alternatif.
+Les dispositions du présent chiffre s’appliquent aux chemins de fer à courant alternatif.
 
 52
 
 Définitions
 
-1 Une installation comprend les installations de ligne de contact, les installations de
+1 Une installation comprend l’installation de la ligne de contact ainsi que les instal-
 
-retour du courant de traction et de mise à la terre conformément à l’annexe 4 de
-l’ordonnance du 23 novembre 1983 sur les chemins de fer16.
-2 Par modification d’une installation, on entend une extension du nombre de voies.
+lations de retour du courant de traction et de mise à la terre au sens de l’annexe 4,
+let. c et d, OCF, du tronçon à apprécier.
+2 Par modification d’une installation, on entend une extension du nombre des voies
+
+électrifiées.
 
 53
 
 Mode d’exploitation déterminant
 
-Par mode d’exploitation déterminant, on entend la circulation selon l’horaire des
-trains assurant le trafic voyageurs et le trafic marchandises.
+Par mode d’exploitation déterminant, on entend la circulation prévue des trains
+assurant le trafic voyageurs et le trafic marchandises avec le courant injecté dans
+l’installation de la ligne de contact moyenné sur 24 h nécessaire à cette fin.
+
+21
+22
+
+14
+
+RS 734.0
+SN 411000:2015. Il est possible de consulter gratuitement à l’Office fédéral de
+l’environnement, 3003 Berne, les normes techniques mentionnées dans la présente ordonnance ou de se les procurer contre émolument auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+
+Rayonnement non ionisant
 
 54
+
+814.710
 
 Valeur limite de l’installation
 
 La valeur limite de l’installation est de 1 T pour la valeur efficace de la densité de
-flux magnétique, mesuré en tant que moyenne sur 24 h.
+flux magnétique moyennée sur 24 h.
 
 55
 
@@ -880,54 +957,60 @@ Nouvelles installations
 dans les lieux à utilisation sensible dans le mode d’exploitation déterminant.
 2 L’autorité accorde des dérogations lorsque le propriétaire de l’installation prouve:
 
-56
-16
-
-14
-
 a.
 
 que l’installation est munie d’un conducteur de retour installé aussi près que
-possible de la ligne de contact; et
+possible des conducteurs d’alimentation qui conduisent les courants les plus
+importants, et
 
 b.
 
-que toutes les autres mesures de limitation du rayonnement telles que changement de site ou introduction de blindages, qui sont possibles du point de
-vue de la technique et de l’exploitation et, économiquement supportables,
-ont été prises.
+que sont prises toutes les autres mesures de limitation de la densité de flux
+magnétique telles que la construction sur un autre site ou l’introduction de
+blindages, qui sont possibles du point de vue de la technique et de l’exploitation et économiquement supportables.
+
+56
 
 Anciennes installations
-RS 742.141.1
 
-Rayonnement non ionisant
-
-814.710
-
-Lorsque le rayonnement émis par une ancienne installation dans son mode
+Lorsque la densité de flux magnétique d’une ancienne installation dans son mode
 d’exploitation déterminant dépasse la valeur limite de l’installation dans les lieux à
-utilisation sensible, l’installation doit être munie d’un conducteur de retour installé
-aussi près que possible de la ligne de contact.
+utilisation sensible, l’installation doit être munie d’un conducteur de retour.
 
 57
 
 Modification d’anciennes installations
 
-Lorsqu’une ancienne installation est modifiée, l’autorité accorde des dérogations aux
-exigences de l’art. 9, al. 1, lorsque les conditions du ch. 55, al. 2, sont remplies.
+1 Les anciennes installations modifiées doivent respecter les conditions suivantes
+
+dans le mode d’exploitation déterminant:
+a.
+
+la densité de flux magnétique ne doit pas augmenter dans les lieux à utilisation sensible dans lesquels la valeur limite de l’installation était dépassée
+avant la modification, et
+
+b.
+
+la valeur limite de l’installation ne doit pas être dépassée dans les autres
+lieux à utilisation sensible.
+
+2 L’autorité accorde des dérogations lorsque les conditions au sens du ch. 55, al. 2,
+
+sont remplies.
+
+15
+
+814.710
+
+Protection de l’équilibre écologique
 
 6
-
-Stations émettrices pour téléphonie mobile et
-raccordements téléphoniques sans fil
-Champ d’application
-
+Stations émettrices pour téléphonie mobile et raccordements
+téléphoniques sans fil
 61
-
+Champ d’application
 Les dispositions du présent chiffre s’appliquent aux installations émettrices des
 réseaux de téléphonie mobile cellulaires et aux installations émettrices pour raccordements téléphoniques sans fil; en sont exclues:
-
-62
-
 a.
 
 les antennes de radiocommunication à faisceaux hertziens;
@@ -945,6 +1028,8 @@ au sens du ch. 63, une ERP de 6 W ou moins et qui:
 2. sont éloignées de moins de 5 m des autres antennes émettrices, dans la
 mesure où l’ERP de toutes ces antennes ne dépasse pas au total 6 W.
 
+62
+
 Définitions
 
 1 Un groupe d’antennes comprend toutes les antennes émettrices fixées sur un mât
@@ -961,16 +1046,12 @@ groupe.
 4 Le périmètre d’un groupe d’antennes est une surface horizontale formée par les
 
 cercles de rayon r autour de chaque antenne du groupe d’antennes. La valeur du
-rayon r, exprimée en mètres, se calcule selon la formule: r  F ERP90
-
-15
-
-814.710
-
-Protection de l’équilibre écologique
-
+rayon r, exprimée en mètres, se calcule selon la formule:
+r  F ERP90
 Explication des symboles:
 a.
+
+16
 
 F: facteur de fréquence. Il vaut:
 1. 2,63 pour les groupes d’antennes qui émettent exclusivement dans la
@@ -979,7 +1060,11 @@ gamme de fréquence autour de 900 MHz ou dans des gammes de fréquence plus bass
 gamme de fréquence autour de 1800 MHz ou dans des gammes de fréquence plus élevées,
 3. 2,10 pour tous les autres groupes d’antennes;
 
+Rayonnement non ionisant
+
 b.
+
+814.710
 
 ERP90: ERP cumulée, exprimée en W, émise par les antennes d’un groupe
 d’antennes dans un secteur azimutal de 90°. Le secteur azimutal déterminant
@@ -1023,7 +1108,7 @@ Valeur limite de l’installation
 La valeur limite de l’installation pour la valeur efficace de l’intensité de champ
 électrique est de:
 
-16
+65
 
 a.
 
@@ -1039,22 +1124,22 @@ c.
 
 5,0 V/m pour les installations qui émettent à la fois dans la gamme de fréquence selon la let. a et dans la gamme de fréquence selon la let. b.
 
-Rayonnement non ionisant
-
-65
-
-814.710
-
 Nouvelles et anciennes installations
 
 Les nouvelles et les anciennes installations ne doivent pas dépasser la valeur limite
 de l’installation dans les lieux à utilisation sensible dans le mode d’exploitation
 déterminant.
 
+17
+
+814.710
+
 7
 
-Stations émettrices pour la radiodiffusion et
-d’autres applications de radiocommunication
+Protection de l’équilibre écologique
+
+Stations émettrices pour la radiodiffusion et d’autres
+applications de radiocommunication
 Champ d’application
 
 71
@@ -1076,8 +1161,6 @@ Définitions
 
 émettant dans des conditions de proximité spatiale.
 2 Par modification d’une installation, on entend:
-
-73
 
 a.
 
@@ -1101,6 +1184,8 @@ e.
 la modification des directions d’émission au-delà du domaine angulaire
 autorisé.
 
+73
+
 Mode d’exploitation déterminant
 
 Par mode d’exploitation déterminant, on entend le mode d’exploitation dans lequel
@@ -1112,11 +1197,8 @@ Valeur limite de l’installation
 
 La valeur limite de l’installation pour la valeur efficace de l’intensité de champ
 électrique est de:
-17
 
-814.710
-
-Protection de l’équilibre écologique
+75
 
 a.
 
@@ -1126,14 +1208,19 @@ b.
 
 3,0 V/m pour tous les autres émetteurs.
 
-75
-
 Nouvelles et anciennes installations
 
 1 Les nouvelles et les anciennes installations ne doivent pas dépasser la valeur limite
 
 de l’installation dans les lieux à utilisation sensible dans le mode d’exploitation
 déterminant.
+
+18
+
+Rayonnement non ionisant
+
+814.710
+
 2 L’autorité accorde des dérogations lorsque le propriétaire de l’installation prouve:
 
 a.
@@ -1143,16 +1230,10 @@ qui lui est nécessaire pour remplir sa fonction; et
 
 b.
 
-que toutes les autres mesures de limitation du rayonnement telles que changement de site ou introduction de blindages, qui sont possibles du point de
-vue de la technique et de l’exploitation, et économiquement supportables,
-ont été prises.
-
-76
-
-Modification d’anciennes installations
-
-Lorsqu’une ancienne installation est modifiée, l’autorité accorde des dérogations aux
-exigences de l’art. 9, al. 1, lorsque les conditions du ch. 75, al. 2, sont remplies.
+que sont prises toutes les autres mesures de limitation de l’intensité de
+champ électrique telles que la construction sur un autre site ou l’introduction
+de blindages, qui sont possibles du point de vue de la technique et de
+l’exploitation et économiquement supportables.
 
 8
 81
@@ -1173,7 +1254,7 @@ Définitions
 conditions de proximité spatiale.
 2 Par modification d’une installation, on entend:
 
-18
+83
 
 a.
 
@@ -1192,10 +1273,6 @@ d.
 
 l’augmentation de l’ERP au-delà de la valeur maximale autorisée;
 
-Rayonnement non ionisant
-
-814.710
-
 e.
 
 la modification des directions d’émission au-delà du domaine angulaire
@@ -1204,8 +1281,6 @@ autorisé; ou
 f.
 
 la modification du cycle de balayage.
-
-83
 
 Mode d’exploitation déterminant
 
@@ -1219,7 +1294,13 @@ La valeur limite de l’installation est de 5,5 V/m pour la valeur efficace de l
 de champ électrique, mesuré en tant que moyenne pendant un cycle de balayage
 complet.
 
+19
+
+814.710
+
 85
+
+Protection de l’équilibre écologique
 
 Nouvelles et anciennes installations
 
@@ -1229,7 +1310,7 @@ de l’installation dans les lieux à utilisation sensible dans le mode d’expl
 déterminant.
 2 L’autorité accorde des dérogations lorsque le propriétaire de l’installation prouve:
 
-86
+20
 
 a.
 
@@ -1238,20 +1319,14 @@ qui lui est nécessaire pour remplir sa fonction; et
 
 b.
 
-que toutes les autres mesures de limitation du rayonnement telles que changement de site ou introduction de blindages, qui sont possibles du point de
-vue de la technique et de l’exploitation, et économiquement supportables,
-ont été prises.
-
-Modification d’anciennes installations
-
-Lorsqu’une ancienne installation est modifiée, l’autorité accorde des dérogations aux
-exigences de l’art. 9, al. 1, lorsque les conditions du ch. 85, al. 2, sont remplies.
-
-19
+que sont prises toutes les autres mesures de limitation de l’intensité de
+champ électrique telles que la construction sur un autre site ou l’introduction
+de blindages, qui sont possibles du point de vue de la technique et de
+l’exploitation et économiquement supportables.
 
 814.710
 
-Protection de l’équilibre écologique
+Rayonnement non ionisant
 
 Annexe 2
 (art. 5, 13, 14, 15 et 19)
@@ -1261,17 +1336,19 @@ Valeurs limites d’immissions
 11
 
 Immissions d’une seule fréquence
-Valeurs limites d’immissions pour la valeur efficace
-de grandeurs de champs
+Valeurs limites d’immissions pour la valeur efficace de
+grandeurs de champs
 
 1 Les valeurs limites d’immissions relatives aux valeurs efficaces de l’intensité de
 champ électrique, de l’intensité de champ magnétique et de la densité de flux
 magnétique sont les suivantes:
 Fréquence
 
-< 1 Hz
-
 Valeur limite d’immissions pour la valeur efficace
+
+Durée
+d’appréciation
+
 de l’intensité de
 champ électrique
 EG,f (V/m)
@@ -1289,20 +1366,16 @@ BG,f (µT)
 32 000
 
 40 000
-2
-
-Durée
-d’appréciation
-(minutes)
 
 –a
-2
-
-1–8 Hz
 
 10 000
 
-32 000 / f
+32 000 / f 2
+
+40 000 / f 2
+
+–a
 
 8–25 Hz
 
@@ -1344,10 +1417,6 @@ d’appréciation
 
 –a
 
-40 000 / f
-
-–a
-
 100–150 kHz
 
 87
@@ -1370,7 +1439,7 @@ d’appréciation
 
 1–10 MHz
 
-87 / f
+87 /
 
 0,73 / f
 
@@ -1390,7 +1459,13 @@ d’appréciation
 
 400–2000 MHz
 
-1,375 ·
+1,375  f
+
+0,0037  f
+
+0,0046  f
+
+6
 
 2–10 GHz
 
@@ -1412,36 +1487,34 @@ d’appréciation
 
 68 / f 1.05
 
-f
-
-0,0037 ·
-
-f
-
-0,0046 ·
+< 1 Hz
+1–8 Hz
 
 f
 
-6
+(minutes)
 
 f est la fréquence exprimée dans l’unité qui figure dans la première colonne du tableau.
 a La valeur efficace la plus élevée est déterminante (art. 14, al. 5)
-
 2 Les valeurs limites d’immissions suivantes, en plus de celles de l’al. 1, s’appli-
 
 quent aux immissions pulsées relatives à la valeur efficace de l’intensité de champ
 électrique, de l’intensité de champ magnétique et de la densité de flux magnétique,
 la valeur efficace étant une moyenne portant sur la durée de l’impulsion:
 
-20
+21
 
 814.710
 
-Rayonnement non ionisant
-
 Fréquence
 
+Protection de l’équilibre écologique
+
 Valeur limite d’immissions pour la valeur efficace
+
+Durée
+d’appréciation
+
 de l’intensité de
 champ électrique
 EP,f (V/m)
@@ -1462,33 +1535,28 @@ BP,f (µT)
 
 2,9
 
+Durée
+d’impulsion
+
 400–2000 MHz
 
-44 ·
+44  f
+
+0,12  f
+
+0,15  f
+
+Durée
+d’impulsion
 
 2–300 GHz
 
 1950
 
-f
-
-0,12 ·
 5,1
 
-f
-
-0,15 ·
 6,4
 
-Durée
-d’appréciation
-
-Durée
-d’impulsion
-f
-
-Durée
-d’impulsion
 Durée
 d’impulsion
 
@@ -1496,7 +1564,7 @@ f est la fréquence exprimée en MHz.
 
 12
 
-Valeur limite d’immissions pour le courant de fuite induit
+Valeur limite d’immissions pour le courant de fuite
 
 La valeur limite d’immissions pour la valeur efficace du courant électrique traversant un membre est de 45 mA pour des fréquences allant de 10 à 110 MHz. La durée
 d’appréciation est de 6 minutes.
@@ -1518,7 +1586,7 @@ Valeur limite d’immissions pour la valeur efficace du courant de contact IB,G,
 0,2 f
 20
 
-f est la fréquence exprimée en kHz.
+f est la fréquence exprimée en MHz.
 
 2
 21
@@ -1534,20 +1602,18 @@ chaque fréquence.
 fréquence et sommées selon le ch. 22.
 3 La valeur limite d’immissions vaut 1 pour chaque somme calculée selon le ch. 22.
 
-21
-
-814.710
-
 22
-
-Protection de l’équilibre écologique
+22
 
 Prescriptions de sommation
 
+814.710
+
+Rayonnement non ionisant
+
 Chiffre
 
-Domaine de
-fréquence
+Domaine de fréquence
 
 Grandeur
 physique
@@ -1592,8 +1658,8 @@ magnétique
 intensité
 de champ
 électrique
-intensité de
-champ
+intensité
+de champ
 magnétique
 densité
 de flux
@@ -1601,8 +1667,8 @@ magnétique
 
 223
 
-En plus lors
-d’immissions
+En plus
+lors d’immissions
 pulsées
 
 intensité
@@ -1622,19 +1688,8 @@ magnétique
 
 10 MHz–110 MHz
 
-courant
-induit
-
-225
-
-1 Hz–110 MHz
-
 courant de
-contact
-
-
-
-
+fuite
 
 Hf
 H G, f
@@ -1645,8 +1700,16 @@ H G, f
 
 10 MHz
 
+
+
+
+
 Bf
 BG , f
+
+87
+
+10 MHz
 
 
 
@@ -1661,6 +1724,19 @@ BG , f
 Hf
 
  65kHz
+
+
+
+–a
+
+Ef
+
+1MHz
+
+
+
+Durée
+d’appréciation
 
 5
 
@@ -1687,13 +1763,12 @@ f 
 
 
  0,73   f 
-
-
-H
-G. f 
+ H G. f 
 
-100 kHz 
+
+100 kHz
 1MHz 
+
 
 2
 
@@ -1721,31 +1796,18 @@ G. f 
 
 
 
-1 MHz
-
- B
-
-
-
 
 
 2
 
-300 GHz 
-
-B
-
+300 GHz  B
 
-
- 1 MHz 
-
-G. f 
-
+ B 
   0,92f   f 2    B f 
-
-100 kHz 
-
 
+1 MHz  G . f 
+100 kHz 
+1 MHz
 
  Ef 
 
@@ -1756,21 +1818,19 @@ P, f 
 
  Hf 
 
- 
-10 MHz  H P , f 
+10 MHz
+P, f 
 
 2
 
  Bf 
 
-10 M Hz
-P, f 
+ 
+10 M Hz  B P , f 
 
 2
 
  IK, f 
- 
-10 MHz  45 
 
 2
 
@@ -1780,11 +1840,31 @@ P, f 
 
 300 GHz
 
+  H
+
 300 GHz
 
-  B
-
 110 MHz
+
+  45 
+
+Durée
+d’impulsion
+Durée
+d’impulsion
+Durée
+d’impulsion
+
+6 minutes
+
+10 MHz
+
+225
+
+1 Hz–110 MHz
+
+courant de
+contact
 
 110 MHz
 
@@ -1794,53 +1874,26 @@ I B, f
 
 B,G, f
 
-I
+ I
+
+–a
 
 a La valeur efficace la plus élevée est déterminante (art. 14, al. 5)
-
-22
-
-87
-
-10 MHz
-
-
-
-–a
-
-Ef
-
-1MHz
-
-
-
-Durée
-d’appréciation
-
-Durée
-d’impulsion
-Durée
-d’impulsion
-
-Durée
-d’impulsion
-
-6 minutes
-
-–a
-
-Rayonnement non ionisant
-
-814.710
 
 La sommation est toujours effectuée dans le domaine de fréquence indiqué près du
 symbole de sommation pour toutes les fréquences f qui sont présentes simultanément
 dans les immissions.
+23
+
+814.710
+
+Protection de l’équilibre écologique
+
 Explication des symboles:
 f
 fréquence en MHz
-Ef
 valeur efficace de l’intensité de champ électrique en V/m à la fréquence f
+Ef
 EG,f
 valeur limite d’immissions pour la valeur efficace de l’intensité de champ
 électrique en V/m à la fréquence f selon le ch. 11, al. 1
@@ -1852,8 +1905,8 @@ valeur efficace de l’intensité de champ magnétique en A/m à la fréquence f
 HG,f
 valeur limite d’immissions pour la valeur efficace de l’intensité de champ
 magnétique en A/m à la fréquence f selon le ch. 11, al. 1
-HP,f
 valeur limite d’immissions pour la valeur efficace de l’intensité de champ
+HP,f
 magnétique en A/m à la fréquence f selon le ch. 11, al. 2
 Bf
 valeur efficace de la densité de flux magnétique en µT à la fréquence f
@@ -1861,8 +1914,8 @@ BG,f
 valeur limite d’immissions pour la valeur efficace de la densité de flux magnétique en µT à la fréquence f selon le ch. 11, al. 1
 BP,f
 valeur limite d’immissions pour la valeur efficace de la densité de flux magnétique en µT à la fréquence f selon le ch. 11, al. 2
-IK,f
 valeur efficace en mA à la fréquence f du courant électrique traversant un
+IK,f
 membre
 IB,f
 valeur efficace du courant de contact en mA à la fréquence f
@@ -1870,10 +1923,4 @@ IB,G,f
 valeur limite d’immissions pour la valeur efficace du courant de contact en
 mA à la fréquence f selon le ch. 13
 
-23
-
-814.710
-
 24
-
-Protection de l’équilibre écologique
