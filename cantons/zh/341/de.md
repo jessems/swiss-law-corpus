@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "341"
 title: "Einführungsgesetz zum Opferhilfegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/126107/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/126109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22570"
 format: "pdf"
 ---
@@ -39,14 +39,13 @@ Aufsicht erforderlichen Auskünfte.
 stelle ist zur Beratung und Hilfeleistung verpflichtet und bleibt dafür für die
 Hilfeleistung
 verantwortlich, wenn sie mit anderen Stellen zusammenarbeitet.
-2 Sie kann das Opfer einer Straftat, das ihre Hilfe in Anspruch
-nehmen will, an eine andere anerkannte Beratungsstelle verweisen,
-wenn dadurch bessere Hilfe geleistet werden kann. Sie bleibt jedoch
-für die Beratung und Hilfeleistung verantwortlich, bis die neue Stelle
-den Fall übernimmt.
+2 Sie kann das Opfer einer Straftat, das ihre Hilfe in Anspruch nehmen will, an eine andere anerkannte Beratungsstelle verweisen, wenn
+dadurch bessere Hilfe geleistet werden kann. Sie bleibt jedoch für die
+Beratung und Hilfeleistung verantwortlich, bis die neue Stelle den Fall
+übernimmt.
 3 Die Beratungsstellen führen ein Register der Personen, die materielle Hilfe in Anspruch nehmen. Sie geben anderen anerkannten
 Beratungsstellen auf Anfrage darüber Auskunft, ob eine Person materielle Hilfe erhalten hat.
-1. 1. 11 - 71
+1. 7. 16 - 93
 
 1
 
@@ -76,8 +75,7 @@ Opferhilfestelle
 
 § 8. 1 Der Regierungsrat errichtet eine kantonale Opferhilfestelle.
 2 Die Opferhilfestelle setzt auf Gesuch des Opfers einer Straftat die
-Höhe von Entschädigung und Genugtuung im Sinne des Opferhilfegesetzes fest und richtet diese aus. Sie richtet sich dabei nach der
-Gerichtspraxis.
+Höhe von Entschädigung und Genugtuung im Sinne des Opferhilfegesetzes fest und richtet diese aus. Sie richtet sich dabei nach der Gerichtspraxis.
 3 Das Personal der kantonalen Opferhilfestelle unterliegt nicht der
 Anzeigepflicht gemäss § 167 GOG2.7
 4 Der Regierungsrat erlässt eine Verordnung über Unterstellung
@@ -90,31 +88,45 @@ Opfers, der Akten des Strafverfahrens und ihrer eigenen Abklärungen
 sowie der Berichte von Experten. Das Opfer ist verpflichtet, alle zur
 Beurteilung seines Gesuchs erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
-Vorschuss und
-Rückzahlung
+Zugriff auf
+Daten der
+Staatsanwaltschaften und
+Jugendanwaltschaften
+a. Grundsatz
 
-§ 10. Benötigt das Opfer sofortige finanzielle Hilfe oder können
-die Folgen der Straftat nicht kurzfristig mit hinreichender Sicherheit
-festgestellt werden, entscheidet die Opferhilfestelle innert vier Wochen
-über die Ausrichtung eines Vorschusses. Übersteigt der Vorschuss die
-Entschädigung, ist der Mehrbetrag zurückzuerstatten. Auf die Rückforderung wird verzichtet, wenn diese das Opfer in eine schwierige
-wirtschaftliche Lage bringen würde.
+§ 9 a.8 Staatsanwaltschaften und Jugendanwaltschaften gewähren
+der Opferhilfestelle direkten elektronischen Zugriff auf Daten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren.
 
-Berechnung der
-Entschädigung
+b. Voraussetzungen
+und Umfang
+des Zugriffs
 
-§ 11.6 1 Die Entschädigung richtet sich nach dem Schaden und
-den wirtschaftlichen Verhältnissen des Opfers.
-2 Bei der Bestimmung der anrechenbaren Einnahmen des Opfers
-werden Einkommen und Vermögen der Person, welche die Straftat
-begangen hat, nicht berücksichtigt, wenn diese und das Opfer verheiratet oder verwandt sind, eine eingetragene Partnerschaft bilden
-oder in Hausgemeinschaft leben.
+§ 9 b.8 1 Der Zugriff ist zulässig, wenn die Daten wesentliche Aufschlüsse für ein hängiges Opferhilfeverfahren geben können.
+2 Der Regierungsrat stellt sicher, dass
+a. der Zugriff der Opferhilfestelle auf die für ihre Aufgabenerfüllung
+notwendigen Daten beschränkt ist und
+b. der Untersuchungszweck durch den Zugriff nicht gefährdet wird.
+3 Er regelt die Einzelheiten des Zugriffs auf die Daten, erlässt
+Datensicherheitsvorschriften und regelt die Zugriffsrechte.
 2
 
 Einführungsgesetz zum Opferhilfegesetz (EG OHG)
 
 341
 
+§ 10. Benötigt das Opfer sofortige finanzielle Hilfe oder können Vorschuss und
+die Folgen der Straftat nicht kurzfristig mit hinreichender Sicherheit Rückzahlung
+festgestellt werden, entscheidet die Opferhilfestelle innert vier Wochen
+über die Ausrichtung eines Vorschusses. Übersteigt der Vorschuss die
+Entschädigung, ist der Mehrbetrag zurückzuerstatten. Auf die Rückforderung wird verzichtet, wenn diese das Opfer in eine schwierige
+wirtschaftliche Lage bringen würde.
+§ 11.6 1 Die Entschädigung richtet sich nach dem Schaden und Berechnung der
+Entschädigung
+den wirtschaftlichen Verhältnissen des Opfers.
+2 Bei der Bestimmung der anrechenbaren Einnahmen des Opfers
+werden Einkommen und Vermögen der Person, welche die Straftat
+begangen hat, nicht berücksichtigt, wenn diese und das Opfer verheiratet oder verwandt sind, eine eingetragene Partnerschaft bilden oder
+in Hausgemeinschaft leben.
 § 12. 1 Die Opferhilfestelle kann auf die Begründung verzichten Verzicht auf
 und den Entscheid nur im Dispositiv mitteilen. Statt einer Rechtsmittel- Begründung
 belehrung wird der gesuchstellenden Person angezeigt, dass sie innert
@@ -132,30 +144,31 @@ b. für Opfer, die zur Zeit der Straftat mit der Täterin oder dem Täter in
 Hausgemeinschaft lebten, mit dem Verlassen dieser Hausgemeinschaft.
 § 14. Hat die gesuchstellende Person weder Wohnsitz noch eine Zustelladresse
 Vertretung in der Schweiz, hat sie eine Zustelladresse im Kanton zu
-bezeichnen. Kommt sie dieser Aufforderung nicht nach, kann die
-Zustellung durch Veröffentlichung erfolgen oder mit der gleichen
-Wirkung unterbleiben.
+bezeichnen. Kommt sie dieser Aufforderung nicht nach, kann die Zustellung durch Veröffentlichung erfolgen oder mit der gleichen Wirkung unterbleiben.
 § 15. 1 Wird eine Entschädigung oder Genugtuung geleistet, macht Ansprüche
 die kantonale Opferhilfestelle die Ansprüche des Kantons gegenüber gegenüber der
 Täterin oder
 der Täterin oder dem Täter geltend.
 dem Täter
-2 Werden dadurch schützenswerte Interessen des Opfers verletzt
-oder wird die Wiedereingliederung des Täters gefährdet, kann die kantonale Opferhilfestelle auf die Geltendmachung verzichten.
 
-C. Rechtsmittel
-§ 16. Das Opfer kann gegen den Entscheid der kantonalen Opfer
-Opferhilfestelle über Entschädigung und Genugtuung sowie über die
-Soforthilfe und die Übernahme weiterer Kosten innert 30 Tagen ab
-Zustellung des begründeten Entscheids Beschwerde an das Sozialversicherungsgericht erheben.
-
-1. 1. 11 - 71
+1. 7. 16 - 93
 
 3
 
 341
 
 Einführungsgesetz zum Opferhilfegesetz (EG OHG)
+
+2 Werden dadurch schützenswerte Interessen des Opfers verletzt
+oder wird die Wiedereingliederung des Täters gefährdet, kann die kantonale Opferhilfestelle auf die Geltendmachung verzichten.
+
+C. Rechtsmittel
+Opfer
+
+§ 16. Das Opfer kann gegen den Entscheid der kantonalen
+Opferhilfestelle über Entschädigung und Genugtuung sowie über die
+Soforthilfe und die Übernahme weiterer Kosten innert 30 Tagen ab
+Zustellung des begründeten Entscheids Beschwerde an das Sozialversicherungsgericht erheben.
 
 D. Änderung bisherigen Rechts
 § 17. Die nachstehenden Gesetze werden wie folgt geändert: . . .4
@@ -183,11 +196,22 @@ LS 211.1.
 3 SR 312.0.
 4 Text siehe OS 53, 225.
 5 In Kraft seit 1. Januar 1996 (OS 53, 251).
-6 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+2
+
+4
+
+Einführungsgesetz zum Opferhilfegesetz (EG OHG)
+
+341
+
+6
+
+Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
 7 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489).
 In Kraft seit 1. Januar 2011.
-2
+8 Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-1115). In Kraft seit 1. Juli 2016.
+1. 7. 16 - 93
 
-4
+5
