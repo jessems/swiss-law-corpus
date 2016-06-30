@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "340.500"
 title: "Kantonale Verordnung betreffend Betäubungsmittel"
 lang: "de"
-version: "2004-09-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.500/versions/3662/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.500/versions/3876/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3760"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Verordnung betreffend Betäubungsmittel
 
 (Betäubungsmittelverordnung)
 
-Vom 7. September 2004 (Stand 16. September 2004)
+Vom 7. September 2004 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -27,13 +27,14 @@ beschliesst:
 
 <sup>1</sup> Zuständige kantonale Behörden im Sinne des Betäubungsmittelgesetzes sowie der Betäubungsmittelverordnung sind:
 
-- a) das Sanitätsdepartement[^3] für die Erteilung und den Entzug der Bewilligung zum Detailhandel mit Betäubungsmitteln gemäss Art. 9 Abs. 2a, 12 und 14 des BetmG;
+- a) \* das Sanitätsdepartement[^3] für die Erteilung und den Entzug der Bewilligung zum Detailhandel mit Betäubungsmitteln gemäss Art. 3e, 14 und 14a Abs. 1<sup>bis</sup> des BetmG;
 - b) die Gesundheitsdienste[^4] für die Entgegennahme der Meldungen über Fälle von Betäubungsmittelsucht und deren weitere Behandlung gemäss Art. 15 BetmG, für die Durchführung der Kontrolle gemäss Art. 16–18 BetmG und Art. 68a BetmV sowie für den Informationsaustausch zwischen dem Institut und den Kantonen gemäss Art. 22 Abs. 4 und 5 der BetmV;
-- c) die Staatsanwaltschaft für die Strafverfolgung und die Verzeigungen gemäss Art. 28 Abs. 1 BetmG.
+- c) \* die Staatsanwaltschaft für die Strafverfolgung und die Überweisungen mit Antrag an die Staatsanwaltschaft gemäss Art. 28 Abs. 1 BetmG;
+- d) \* die Kantonspolizei für das Ordnungsbussenverfahren nach Art. 28b BetmG.
 
 ###### § 2
 
-<sup>1</sup> Die Staatsanwaltschaft erstattet gemäss Art. 29 Abs. 1 BetmG dem Bundesamt für Polizei rechtzeitig Mitteilung über jede von ihr wegen Widerhandlung gegen das Betäubungsmittelgesetz eingeleitete Strafverfolgung.
+<sup>1</sup> Die Staatsanwaltschaft erstattet gemäss Art. 29e Abs. 2 BetmG dem Bundesamt für Polizei rechtzeitig Mitteilung über jede von ihr wegen Widerhandlung gegen das Betäubungsmittelgesetz eingeleitete Strafverfolgung. \*
 
 ###### § 3
 
@@ -54,12 +55,20 @@ KB 15.09.2004
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 07.09.2004 | 16.09.2004 | Erlass | Erstfassung | KB 15.09.2004 |
+| 28.06.2016 | 01.07.2016 | § 1 Abs. 1, lit. a) | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 1 Abs. 1, lit. c) | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 1 Abs. 1, lit. d) | eingefügt | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 2 Abs. 1 | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.09.2004 | 16.09.2004 | Erstfassung | KB 15.09.2004 |
+| § 1 Abs. 1, lit. a) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 1 Abs. 1, lit. c) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 1 Abs. 1, lit. d) | 28.06.2016 | 01.07.2016 | eingefügt | KB 02.07.2016 |
+| § 2 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 
 [^1]: SR 812.121.
 [^2]: Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Verordnung über die Beträubungsmittelkontrolle (Betäubungsmittelkontrollverordnung, BetmKV) vom 25. Mai 2011 (SR 812.121.1).
