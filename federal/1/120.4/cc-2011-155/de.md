@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Verordnung vom 4. März 2011 über die Personensicherheitsprüfungen (PSPV)"
 short: "PSPV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20150101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 120.4
 
 (PSPV)
-vom 4. März 2011 (Stand am 1. Januar 2015)
+vom 4. März 2011 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 19 Absätze 1, 3 und 4, 21 Absätze 1, 4 und 5 sowie 30 des
@@ -128,11 +128,14 @@ oder zu Schutzzone 2 oder 3 einer militärischen Anlage haben.
 2 Einer Personensicherheitsprüfung nach Artikel 113 Absatz 1 Buchstabe d MG
 
 werden auf Antrag des Führungsstabs der Armee unterzogen:
+a.
 
 6
 7
 
 2
+
+alle Stellungspflichtigen;
 
 Aufgehoben durch Ziff. I der V vom 15. Juni 2012, mit Wirkung seit 16. Juli 2012
 (AS 2012 3765).
@@ -142,10 +145,6 @@ Fassung gemäss Ziff. I der V vom 9. März 2012, in Kraft seit 1. April 2012
 Personensicherheitsprüfungen. V
 
 120.4
-
-a.
-
-alle Stellungspflichtigen;
 
 b.
 
@@ -200,6 +199,9 @@ Vorabklärung
 (SIBAD) nach den Artikeln 144–149 des Bundesgesetzes vom 3. Oktober 20088
 über die militärischen Informationssysteme fest, dass die zu prüfende Person innerhalb von fünf Jahren vor der Vorabklärung bereits einer Personensicherheitsprüfung
 unterzogen wurde, so kann sie auf die Personensicherheitsprüfung verzichten.
+2 Wurde die zu prüfende Person innerhalb von fünf Jahren vor der Vorabklärung
+
+keiner Personensicherheitsprüfung oder einer Personensicherheitsprüfung nach einer
 8
 
 SR 510.91
@@ -210,9 +212,6 @@ SR 510.91
 
 Sicherheit der Eidgenossenschaft
 
-2 Wurde die zu prüfende Person innerhalb von fünf Jahren vor der Vorabklärung
-
-keiner Personensicherheitsprüfung oder einer Personensicherheitsprüfung nach einer
 tieferen Prüfstufe unterzogen, so leitet die ersuchende Stelle die Personensicherheitsprüfung ein.
 Art. 9
 
@@ -269,6 +268,7 @@ Funktionen mit Zugang zu:
 3 Die Prüfbehörde erhebt die Daten nach Artikel 20 Absatz 2 Buchstaben a und d
 
 BWIS.
+
 9
 10
 
@@ -429,7 +429,7 @@ a.
 6
 
 vom Bundesrat ernannt werden; ausgenommen sind:
-
+1. die Vizekanzlerin und der Vizekanzler,
 SR 361.4
 Fassung gemäss Ziff. I der V vom 9. März 2012, in Kraft seit 1. April 2012
 (AS 2012 1153).
@@ -440,10 +440,8 @@ Personensicherheitsprüfungen. V
 
 120.4
 
-1.
 2.
 
-die Vizekanzlerin und der Vizekanzler,
 die oder der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte,
 3. die Mitglieder der ausserparlamentarischen Kommissionen; treffen auf
 die Mitglieder ausserparlamentarischer Kommissionen jedoch die Kriterien nach Absatz 1 Buchstabe a oder b zu, so wird die erweiterte Sicherheitsprüfung mit Befragung dennoch von der Fachstelle PSP BK
@@ -997,7 +995,8 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 Bereinigt gemäss Ziff. II der V vom 9. März 2012 (AS 2012 1153), Art. 15 Ziff. 1 der
 V vom 17. Okt. 2012 über die elektronische Kriegführung und die Funkaufklärung
 (AS 2012 5527), Ziff. I 1 der V vom 15. Juni 2012 (Neugliederung der Departemente)
-(AS 2012 3631) und Ziff. I 1 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+(AS 2012 3631), Ziff. I 1 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen) (AS 2013 3041) und Anhang Ziff. 1 der V vom
+3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1785).
 
 15
 
@@ -1072,45 +1071,37 @@ Personensicherheitsprüfungen. V
 2.4 Eidgenössisches Justiz- und Polizeidepartement
 Verwaltungseinheiten
 
-Funktionen
-
 GS-EJPD
 Stab:
 – Geschäfte
 – Sekretariat
 – Sprachdienste
-
-sämtliche
-sämtliche
-sämtliche
-
 Ressourcen:
 – HR
 – F&C
 – I+S
-
-sämtliche
-sämtliche
-sämtliche
-
 Informationsdienst
-
-sämtliche
-
 RIBA:
 – RD
 – FISP
 – Besondere Aufgaben
 – Informatik
+Informatik Service Center
+(ISC-EJPD)
 
+Funktionen
+
+sämtliche
+sämtliche
+sämtliche
+sämtliche
+sämtliche
+sämtliche
+sämtliche
 sämtliche
 sämtliche
 Öffentlichkeitsbeauftragte/r EJPD
 sämtliche
-
-Informatik Service Center
-(ISC-EJPD)
-
 sämtliche
 
 Bundesamt für Polizei (fedpol) sämtliche
@@ -1121,7 +1112,6 @@ Vizedirektorinnen/Vizedirektoren
 Informationschef/in
 Adjunktinnen/Adjunkte Direktion
 Übersetzer/innen
-
 Direktionsbereich Internationale Chef/in Direktionsbereich und Stv.
 Rechtshilfe
 Chef/in Fachbereiche und Stv.
@@ -1138,9 +1128,12 @@ Leiter/innen der Direktionsbereiche und Stv.
 Chef/in Stab der Amtsleitung und Stv.
 Chef/in Information und Kommunikation und
 Stv.
+Abteilungschefinnen/Abteilungschefs und Stv.
+Mitarbeiter/innen mit Zugang zu Informationen
+und Material ab Klassifizierungsstufe
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikatonsverordnung vom 17. Nov. 2014 (SR 170.512.1) auf den 1. Jan. 2015 angepasst.
+Publikatonsverordnung vom 17. Nov. 2014 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
 
 17
 
@@ -1152,9 +1145,6 @@ Sicherheit der Eidgenossenschaft
 
 Funktionen
 
-Abteilungschefinnen/Abteilungschefs und Stv.
-Mitarbeiter/innen mit Zugang zu Informationen
-und Material ab Klassifizierungsstufe
 VERTRAULICH oder zu militärischen Anlagen
 ab Schutzzone 2
 Adjunktinnen/Adjunkte der Direktionsbereichsleiter/innen
@@ -1163,54 +1153,30 @@ Adjunktinnen/Adjunkte der Abteilungschefinnen/Abteilungschefs
 Assistentinnen/Assistenten der Abteilungschefinnen/Abteilungschefs
 Migrationsattachés
 Sprachdienste
-
 sämtliche
-
 Dienst Personal
-
 sämtliche
-
 Sektion FACTS
-
 sämtliche mit Ausnahme der Funktionen Aufenthaltsnachforschung
-
 Sektion Informatik
-
 sämtliche
-
 Sektion Dokumentenmanagement sämtliche
 Sektion Betrieb und Sicherheit
-
 sämtliche
-
 Sektion Recht
-
 sämtliche
-
 Sektion Europa
-
 sämtliche
-
-Sektion Dritt- und Herkunftsstaaten
-
-sämtliche
-
+Sektion Dritt- und Herkunftssämtliche
+staaten
 Sektion Strategie, Forschung
+sämtliche
 und Analysen
-
-sämtliche
-
 Sektion Grundlagen Visa
-
 sämtliche
-
 Sektion Grundlagen Grenze
-
 sämtliche
-
-Sektion Anhörungsmanagement
-
-sämtliche
+Sektion Anhörungsmanagement sämtliche
 
 2.5 Eidgenössisches Departement für Verteidigung,
 Bevölkerungsschutz und Sport
@@ -1221,9 +1187,18 @@ Funktionen
 VBS
 Generell
 
+militärisches Personal nach Artikel 47 MG
+
+GS-VBS
+Support Chef/in VBS und GS
+Projekte und Führungsunterstützung
+Sicherheitspolitik
 18
 
-militärisches Personal nach Artikel 47 MG
+Sekretär/in Generalsekretär/in
+Sekretär/in Departementsleitung
+sämtliche
+sämtliche
 
 120.4
 
@@ -1233,105 +1208,71 @@ Verwaltungseinheiten
 
 Funktionen
 
-GS-VBS
-Support Chef/in VBS und GS
-
-Sekretärinnen/Sekretäre Chef/in VBS und GS
-
-Stab Chef/in VBS
-– Nachrichtendienstliche
-Aufsicht
-– Bundesratsgeschäfte
-– Parlamentsgeschäfte
-– Planung / Controlling
-– Inspektorat
-
-Chef/in und Stv.
-sämtliche
-sämtliche
-sämtliche
-sämtliche
-sämtliche
-
-Sicherheitspolitik
-
-sämtliche
-
+Informations- und Objektsicher- sämtliche
+heit
 Kommunikation VBS
-
-Chef/in, Stv., Mediensprecher/in und
 Mitarbeiter/innen Kommunikationsstrategie
-
+Chef/in der Bibliothek am Guisanplatz und Stellvertreter/in
 Finanzen VBS
-
-Chef/in und Stv.
-
+Chef/in und Stellvertreter/in
 Personal VBS
-– Personalrecht
-
-Chef/in und Stv.
-Chef/in
-
+Chef/in und Stellvertreter/in
 Informatik VBS
-
 sämtliche
-
 Raum und Umwelt VBS
-
 sämtliche
-
 Recht VBS
-
-Chef/in und Stv.
-
-Schadenzentrum VBS
-
-Chef/in und Stv.
-
+Chef/in und Stellvertreter/in
 Dienste GS
-– Geschäftsverwaltung
-
+Chef/in und Stellvertreter/in
+–
+Geschäftsverwaltung
 sämtliche
-
-– Informatik + Sicherheit GS
-
-Chef/in und Stv.
-
-– Sprachdienste
-
+–
+Sicherheit
 sämtliche
-
-Personal GS
-
+–
+Sprachdienste
 sämtliche
-
-Finanzen GS
-
-sämtliche
-
+Nachrichtendienstliche Aufsicht sämtliche
 Nachrichtendienst des Bundes sämtliche
 (NDB)
 Oberauditorat
-
-sämtliche
-
 Gruppe Verteidigung
 Armeestab
-
-sämtliche
-
 Führungsstab der Armee
-
-sämtliche
-
 Höhere Kaderausbildung
 der Armee
-
-sämtliche
-
 Heer
+Luftwaffe
+Logistikbasis der Armee
+Führungsunterstützungsbasis
+Gruppe armasuisse
+Bundesamt für Bevölkerungsschutz
+Direktion/Stab
+Konzeption und Koordination
+
+Labor Spiez
+Nationale Alarmzentrale
 
 sämtliche
+sämtliche
+sämtliche
+sämtliche
+sämtliche
+sämtliche
+sämtliche
+sämtliche
+sämtliche
+
+Mitarbeiter/innen
+Chef/in Konzeption und Koordination und Stv.
+Mitarbeiter/innen mit Zugang zu Informationen
+und Material ab Klassifizierungsstufe
+VERTRAULICH oder zu militärischen Anlagen
+ab Schutzzone 2
+Chef/in Labor Spiez und Mitarbeiter/innen
+Chef/in NAZ und Mitarbeiter/innen
 
 19
 
@@ -1343,72 +1284,27 @@ Verwaltungseinheiten
 
 Funktionen
 
-Luftwaffe
-
-sämtliche
-
-Logistikbasis der Armee
-
-sämtliche
-
-Führungsunterstützungsbasis
-
-sämtliche
-
-Gruppe armasuisse
-
-sämtliche
-
-Bundesamt für Bevölkerungsschutz
-Direktion/Stab
-
-Mitarbeiter/innen
-
-Konzeption und Koordination
-
-Chef/in Konzeption und Koordination und Stv.
-Mitarbeiter/innen mit Zugang zu Informationen
-und Material ab Klassifizierungsstufe
-VERTRAULICH oder zu militärischen Anlagen
-ab Schutzzone 2
-
-Labor Spiez
-
-Chef/in Labor Spiez und Mitarbeiter/innen
-
-Nationale Alarmzentrale
-
-Chef/in NAZ und Mitarbeiter/innen
-
 Ausbildung
+
+Support
 
 Chef/in Ausbildung und Stv.
 Mitarbeiter/innen mit Zugang zu Informationen
 und Material ab Klassifizierungsstufe
 VERTRAULICH oder zu militärischen Anlagen
 ab Schutzzone 2
-
-Infrastruktur
-
 Chef/in Infrastruktur und Stv.
 Mitarbeiter/innen mit Zugang zu Informationen
 und Material ab Klassifizierungsstufe
 VERTRAULICH oder zu militärischen Anlagen
 ab Schutzzone 2
-
-Support
-
 Chef/in Support und Mitarbeiter/innen
 
 Bundesamt für Sport
 
 keine zusätzlichen Funktionen
 
-20
-
-120.4
-
-Personensicherheitsprüfungen. V
+Infrastruktur
 
 2.6 Eidgenössisches Finanzdepartement
 Verwaltungseinheiten
@@ -1436,6 +1332,16 @@ Leiter/in Stab SIF und Stv.
 Kommunikationsverantwortliche im Stab SIF
 Assistent/in der Staatssekretärin/des Staatssekretärs
 
+20
+
+120.4
+
+Personensicherheitsprüfungen. V
+
+Verwaltungseinheiten
+
+Funktionen
+
 Eidgenössisches Personalamt
 
 Leiter/in Grundlagen und Systeme
@@ -1452,16 +1358,6 @@ Eidgenössische Finanzverwaltung
 
 sämtliche, ausgenommen Mitarbeiter/innen der
 Zentralen Ausgleichstelle
-
-21
-
-120.4
-
-Sicherheit der Eidgenossenschaft
-
-Verwaltungseinheiten
-
-Funktionen
 
 Eidgenössische Steuerverwaltung
 
@@ -1502,6 +1398,16 @@ und Telekommunikation
 
 sämtliche
 
+21
+
+120.4
+
+Sicherheit der Eidgenossenschaft
+
+Verwaltungseinheiten
+
+Funktionen
+
 Bundesamt für Bauten und
 Logistik
 
@@ -1516,12 +1422,6 @@ Eidgenössische
 Finanzmarktaufsicht
 
 Präsident/in Verwaltungsrat
-
-22
-
-120.4
-
-Personensicherheitsprüfungen. V
 
 2.7 Eidgenössisches Departement für Wirtschaft, Bildung und
 Forschung
@@ -1572,9 +1472,19 @@ ETH Lausanne
 
 Mitarbeiter/innen mit Zugang zu Informationen
 und Material ab Klassifizierungsstufe
+
+22
+
+120.4
+
+Personensicherheitsprüfungen. V
+
+Verwaltungseinheiten
+
+Funktionen
+
 VERTRAULICH oder zu militärischen Anlagen
 ab Schutzzone 2
-
 Paul-Scherrer-Institut
 
 Mitarbeiter/innen mit Zugang zu Informationen
@@ -1586,18 +1496,9 @@ Eidgenössische Materialprüfungsanstalt (EMPA)
 
 Mitarbeiter/innen mit Zugang zu Informationen
 und Material ab Klassifizierungsstufe
-23
-
-120.4
-
-Verwaltungseinheiten
-
-Sicherheit der Eidgenossenschaft
-
-Funktionen
-
 VERTRAULICH oder zu militärischen Anlagen
 ab Schutzzone 2
+
 Forschungsanstalt für Wald,
 Mitarbeiter/innen mit Zugang zu Informationen
 Schnee und Landschaft (WSL) und Material ab Klassifizierungsstufe
@@ -1639,33 +1540,28 @@ Mitarbeiter/innen Informatik
 Mitarbeiter/innen Safeguards
 Mitarbeiter/innen Kernenergie und Rohrleitungsrecht
 Mitarbeiter/innen Notfallschutz Talsperren
-Mitarbeiter/innen Sekretariat Kommission für
-nukleare Sicherheit (KNS)
 
-Bundesamt für Umwelt
-Sektion Landschaft und
-Infrastruktur
-
-Sektionschef/in und wissenschaftliche Mitarbeiter/innen
-
-Sektion Sicherheitstechnik
-
-Sektionschef/in und wissenschaftliche Mitarbei-
-
-24
+23
 
 120.4
 
-Personensicherheitsprüfungen. V
-
 Verwaltungseinheiten
+
+Sicherheit der Eidgenossenschaft
 
 Funktionen
 
-ter/innen
+Mitarbeiter/innen Sekretariat Kommission für
+nukleare Sicherheit (KNS)
+Bundesamt für Umwelt
+Sektion Landschaft und
+Infrastruktur
+Sektion Sicherheitstechnik
 Sektion Nichtionisierende
 Strahlung
 
+Sektionschef/in und wissenschaftliche Mitarbeiter/innen
+Sektionschef/in und wissenschaftliche Mitarbeiter/innen
 Sektionschef/in und wissenschaftliche Mitarbeiter/innen
 
 Bundesamt für Zivilluftfahrt
@@ -1711,90 +1607,63 @@ Generalsekretariat
 
 Generalsekretärinnen/-sekretäre der Bundesversammlung
 
-Geschäftsleitungsbereich
-Aufsichtskommissionen
-und -delegationen
-
-Stv. Generalsekretärinnen/-sekretäre der Bundesversammlung
-
-Sekretariat der Geschäftsprü-
-
-sämtliche
-
 32
+
+24
 
 Liste gemäss Meldung der Parlamentsdienste.
 
-25
-
 120.4
+
+Personensicherheitsprüfungen. V
 
 Verwaltungseinheiten
 
-Sicherheit der Eidgenossenschaft
-
 Funktionen
 
-fungskommissionen und der
+Geschäftsleitungsbereich
+Aufsichtskommissionen
+und -delegationen
+Sekretariat der Geschäftsprüfungskommissionen und der
 Geschäftsprüfungsdelegation
 Parlamentarische Verwaltungskontrolle
-
-sämtliche
-
 Sekretariat der
-sämtliche
 parlamentarischen Aufsicht über
 Finanzen und Alptransit
 Geschäftsleitungsbereich Information und Kommunikation
-
-Leiter/in Information und Kommunikation
-
 Geschäftsleitungsbereich
 Wissenschaftliche Dienste
-
-Leiter/in Wissenschaftliche Dienste
-Sekretär/in Nationalrat
-
 Sekretariat der Sicherheitspolitischen Kommissionen
-
-sämtliche
-
 Geschäftsbereich Internationale
 Beziehungen und Sprachen
-
-Leiter/in Internationale Beziehungen und
-Sprachen
-
 Sekretariat der Aussenpolitischen Kommissionen
-
-sämtliche
-
 Sprachdienst
-
-ausgewählte Mitarbeiter/innen
-
-Geschäftsleitungsbereich ResLeiter/in und administrative/r Sekretär/in
-sourcen, Sicherheit und Logistik
+Geschäftsleitungsbereich Ressourcen, Sicherheit und Logistik
 Dienst für Sicherheit und
 Infrastruktur
-
-sämtliche
-
 Dienst für Informatik und neue
 Technologien
-
-sämtliche, ausgenommen administrative Sekretärinnen/Sekretäre
-
 Betrieb und Weibeldienst
-
-ausgewählte Mitarbeiter/innen
-
 Projekt und Integrationsmanagement
-
-sämtliche
-
 Lernende
 
+Stv. Generalsekretärinnen/-sekretäre der Bundesversammlung
+sämtliche
+sämtliche
+sämtliche
+Leiter/in Information und Kommunikation
+Leiter/in Wissenschaftliche Dienste
+Sekretär/in Nationalrat
+sämtliche
+Leiter/in Internationale Beziehungen und
+Sprachen
+sämtliche
+ausgewählte Mitarbeiter/innen
+Leiter/in und administrative/r Sekretär/in
+sämtliche
+sämtliche, ausgenommen administrative Sekretärinnen/Sekretäre
+ausgewählte Mitarbeiter/innen
+sämtliche
 sämtliche
 
 4. Funktionen innerhalb des Bundesstrafgerichts33
@@ -1802,13 +1671,13 @@ Sämtliche, ausgenommen Richter/innen
 
 33
 
-26
-
 Liste gemäss Meldung des Bundesstrafgerichts.
 
-Personensicherheitsprüfungen. V
+25
 
 120.4
+
+Sicherheit der Eidgenossenschaft
 
 5. Funktionen innerhalb der Bundesanwaltschaft34
 Sämtliche, ausgenommen Bundesanwältin/Bundesanwalt und stellvertretende Bundesanwältin/stellvertretender Bundesanwalt
@@ -1823,13 +1692,13 @@ Informationen oder militärischen Sperrzonen erhalten soll.
 
 34
 
-Liste gemäss Meldung der Bundesanwaltschaft.
+26
 
-27
+Liste gemäss Meldung der Bundesanwaltschaft.
 
 120.4
 
-Sicherheit der Eidgenossenschaft
+Personensicherheitsprüfungen. V
 
 Anhang 235
 (Art. 5 Abs. 1)
@@ -1839,9 +1708,9 @@ eine Personensicherheitsprüfung durchgeführt werden muss
 1. Hauptquartier der Armee (HQA)
 Formationen
 
-Funktionen
-
 Armeestabsteile und ihre Betriebsdetachemente
+
+Funktionen
 
 sämtliche
 
@@ -1886,14 +1755,14 @@ Offiziere
 
 35
 
-28
-
 Bereinigt gemäss Ziff. III 1 der V vom 30. Nov. 2011 (AS 2011 5903) und Ziff. II der V
 vom 9. März 2012, in Kraft seit 1. April 2012 (AS 2012 1153).
 
+27
+
 120.4
 
-Personensicherheitsprüfungen. V
+Sicherheit der Eidgenossenschaft
 
 3. Infanterie (Inf)
 Formationen
@@ -1956,12 +1825,6 @@ Ristl Bat, BF
 
 sämtliche
 
-29
-
-120.4
-
-Sicherheit der Eidgenossenschaft
-
 7. Logistiktruppen (Log Trp)
 Formationen
 
@@ -1974,6 +1837,12 @@ sämtliche
 Infra Bat
 
 sämtliche
+
+28
+
+120.4
+
+Personensicherheitsprüfungen. V
 
 8. Sanitätstruppen (San Trp)
 Formationen
@@ -2030,13 +1899,13 @@ sämtliche
 
 36
 
-30
-
 Truppenrichter/in ist keine Funktion der Militärjustiz.
+
+29
 
 120.4
 
-Personensicherheitsprüfungen. V
+Sicherheit der Eidgenossenschaft
 
 12. Ausbildung und Support (Ausb u Sup)
 Formationen
@@ -2088,12 +1957,11 @@ Bei Funktionen, für deren Ausübung aufgrund internationaler Abkommen eine
 Personensicherheitsprüfung durchgeführt werden muss, richtet sich die Prüfstufe
 nach den Anforderungen des betreffenden internationalen Abkommens.
 
-31
+30
+
+Personensicherheitsprüfungen. V
 
 120.4
-
-Sicherheit der Eidgenossenschaft
-
 Anhang 3
 (Art. 31 Abs. 2)
 
@@ -2102,6 +1970,12 @@ Anhang 3
 
 37
 
+Die Änderungen können unter AS 2011 1031 konsultiert werden.
+
+31
+
+120.4
+
 32
 
-Die Änderungen können unter AS 2011 1031 konsultiert werden.
+Sicherheit der Eidgenossenschaft
