@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20160201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20160201-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 9 janvier 2012 (Etat le 1er février 2016)
+du 9 janvier 2012 (Etat le 1er juillet 2016)
 
 Le Département fédéral des finances (DFF),
 vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011
@@ -149,25 +149,25 @@ prot. n° 26
 Différence de prix
 déterminante Suisse – UE
 
-229.10
-364.20
-728.60
+216.20
+379.90
+762.45
 
-171.85
-273.15
-546.45
+129.75
+227.95
+457.50
 
 79.30
 255.55
 665.70
 
 79.30
-255.55
-546.45
+227.95
+457.50
 
-25
-25
-25
+40
+40
+40
 
  
 
@@ -203,32 +203,32 @@ réduction
 Différence de prix déterminante Suisse –
 autres pays
 
-224.30
-377.15
-742.70
+231.15
+391.50
+764.65
 
-25
-25
-25
+40
+40
+40
 
-168.25
-282.85
-557.05
+138.70
+234.90
+458.80
 
-168.25
-282.85
-557.05
+138.70
+234.90
+458.80
 
 fr./100 kg
 
 c 
 monde
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 2 juin 2014 (RO 2014 1395). Mise à
-jour selon le ch. I de l’O du DFF et du 25 fév. 2016, en vigueur depuis le 1er fév. 2016
-(RO 2016 719).
+Nouvelle teneur selon le ch. I de l’O du DFF du 2 juin 2014 (RO 2014 1395). Mise à jour
+selon le ch. I de l’O du DFF du 22 juil. 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 2723).
 RS 632.10, annexe
-Prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés
+Prot. no 2 du 22 juil. 1972 concernant certains produits agricoles transformés
 (RS 0.632.401.2).
 
 632.111.723.1
@@ -279,11 +279,11 @@ b
 
 =
 
-767.50
+660.30
 
 =
 
-224.00
+225.10
 
 3.2 Exportations vers d’autres pays, sous réserve de l’art. 2, al. 2
 Taux en fr.
@@ -323,11 +323,11 @@ MMP
 
 =
 
-621.00
+518.60
 
 =
 
-485.60
+400.20
 
 VMP
 
@@ -348,8 +348,6 @@ a
 
 BUT
 
-Taux protéine du lait UE =
-
 b
 
 BUT
@@ -364,6 +362,8 @@ BUT
 c UE  a
 BUT
 
+Taux protéine du lait UE =
+
 VMP
 
 VMP
@@ -373,11 +373,11 @@ VMP
 
 =
 
-662.30
+553.80
 
 =
 
-333.40
+335.80
 
 BUT
 
@@ -402,8 +402,6 @@ a
 
 BUT
 
-Taux protéine du lait monde =
-
 b
 
 BUT
@@ -418,6 +416,8 @@ BUT
 c monde  a
 BUT
 
+Taux protéine du lait monde =
+
 VMP
 
 VMP
@@ -427,11 +427,11 @@ VMP
 
 =
 
-674.10
+555.10
 
 =
 
-430.40
+362.30
 
 BUT
 
@@ -465,10 +465,10 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-35 %
+44 %
 15 %
 
-40 %
+43 %
 15 %
 
 Taux des contributions à l’exportation de produits agricoles de base.
@@ -511,35 +511,35 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-41.00a
-41.00a
-41.00a
-41.00a
-41.00a
-41.00a
-41.00a
-41.00a
-21.60c
+32.40a
+32.40a
+32.40a
+32.40a
+32.40a
+32.40a
+32.40a
+32.40a
+17.30c
 
-38.90b
-38.90b
-38.90b
-38.90b
-38.90b
-38.90b
-38.90b
-38.90b
-21.60c
+30.30b
+30.30b
+30.30b
+30.30b
+30.30b
+30.30b
+30.30b
+30.30b
+17.30c
 
 Le taux des contributions à l’exportation se calcule sur la base de la
 différence de prix Suisse – UE pour la farine de blé tendre reprise
-dans le prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2). Il est réduit de 25 %.
+dans le prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2). Il est réduit de 40 %.
 Le taux des contributions à l’exportation se calcule sur la base de la
 différence de prix Suisse – Marché mondial pour la farine de blé
-tendre. Il est réduit de 25 %.
+tendre. Il est réduit de 40 %.
 Le taux des contributions à l’exportation correspond au droit de
 douane perçu sur les germes de froment (blé) pour dégraissage partiel
-pour l’alimentation humaine. Il est réduit de 25 %.
+pour l’alimentation humaine. Il est réduit de 40 %.
 
 RS 632.10, annexe
 
