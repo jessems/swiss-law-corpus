@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2015-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4367/show_as_json"
+version: "2016-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4533/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 10.03.2010 (Stand 01.03.2015)
+Vom 10.03.2010 (Stand 01.07.2016)
 
 Der Kantonsrat von Solothurn
 
@@ -127,11 +127,7 @@ beschliesst:
 
 ## 1.5. Beweise
 
-###### § 12 Ausserprozessualer Schutz von Personen (Art. 156 StPO)
-
-<sup>1</sup> Die zuständige Stelle des Departements des Innern trifft für Personen im Sinne von Artikel 149 Absatz 1 StPO ausserhalb eines Verfahrens die geeigneten Schutzmassnahmen.
-
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
+###### § 12\* …
 
 ###### § 13 Ständig bestellte amtliche Sachverständige (Art. 183 Abs. 2 StPO)
 
@@ -389,6 +385,7 @@ GS 105, 51
 | 12.11.2014 | 01.03.2015 | § 24 Abs. 3 | geändert | GS 2014, 63 |
 | 12.11.2014 | 01.03.2015 | § 24 Abs. 4 | eingefügt | GS 2014, 63 |
 | 12.11.2014 | 01.03.2015 | § 35<sup>bis</sup> | eingefügt | GS 2014, 63 |
+| 16.12.2015 | 01.07.2016 | § 12 | aufgehoben | GS 2015, 60 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -402,6 +399,7 @@ GS 105, 51
 | § 9<sup>bis</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
 | § 9<sup>ter</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
 | § 10<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
+| § 12 | 16.12.2015 | 01.07.2016 | aufgehoben | GS 2015, 60 |
 | § 13 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 13 Abs. 1, a) | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 | § 13 Abs. 1, b) | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
