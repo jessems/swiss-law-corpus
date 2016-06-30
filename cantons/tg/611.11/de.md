@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "611.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/611.11/versions/1166/show_as_json"
+version: "2016-07-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/611.11/versions/1294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt
 
-vom 29.11.2011 (Stand 01.07.2015)
+vom 29.11.2011 (Stand 01.07.2016)
 
 # 1. Allgemeines und Grundsätze
 
@@ -163,6 +163,8 @@ Für die Verfügung über Budgetkredite ab Fr. 100 000.– ist grundsätzlich de
 - 3. Informatikinvestitionen
 - 4. Strassenbauten
 
+<sup>1<sup>bis</sup></sup> Für Informatikinvestitionen mit einer Nutzungsdauer von mehr als zehn Jahren gilt ein Mindestabschreibungssatz von 10 %. \*
+
 <sup>2</sup> Investitionsbeiträge und Strasseninvestitionen können sofort voll abgeschrieben werden.
 
 <sup>3</sup> Die Immobilien des Finanzvermögens sind mindestens alle zehn Jahre einer Neubewertung zu unterziehen.
@@ -223,7 +225,9 @@ Für die Verfügung über Budgetkredite ab Fr. 100 000.– ist grundsätzlich de
 
 <sup>1</sup> Zwecks Optimierung der Mittelbewirtschaftung wird der Zahlungsverkehr in der Regel von der Finanzverwaltung geführt.
 
-<sup>2</sup> Die dezentrale Führung von Post- und Bankkonten bedarf der Zustimmung der Finanzverwaltung. Die Verfügungsberechtigung über Geldkonten hat grundsätzlich mit Kollektivunterschrift zu erfolgen.
+<sup>2</sup> Die Eröffnung von Geschäftsbeziehungen mit Finanzinstituten sowie die dezentrale Führung von Post- und Bankkonten bedarf der Zustimmung der Finanzverwaltung. Die Verfügungsberechtigung über Geldkonten hat grundsätzlich mit Kollektivunterschrift zu erfolgen. \*
+
+<sup>3</sup> Vertragspartner für die Regelung sämtlicher Geschäftsbeziehungen mit Finanzinstituten sind die Generalsekretärin oder der Generalsekretär des zuständigen Departements beziehungsweise die Staatsschreiberin oder der Staatsschreiber für die Staatskanzlei jeweils gemeinsam mit der Chefin oder dem Chef der Finanzverwaltung. Sie regeln die Zeichnungsberechtigungen. \*
 
 ###### § 34 Forderungsabschreibungen
 
@@ -286,6 +290,7 @@ ABl. 49/2011
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 29.11.2011 | 01.01.2012 | Erstfassung | ABl. 49/2011 |
+| § 23 Abs. 1<sup>bis</sup> | 21.06.2016 | 01.07.2016 | eingefügt | 25/2016 |
 | § 25 | 26.05.2015 | 01.07.2015 | Titel geändert | 22/2015 |
 | § 25 Abs. 1 | 26.05.2015 | 01.07.2015 | geändert | 22/2015 |
 | § 25 Abs. 1, 1. | 26.05.2015 | 01.07.2015 | eingefügt | 22/2015 |
@@ -294,6 +299,8 @@ ABl. 49/2011
 | § 25 Abs. 2 | 26.05.2015 | 01.07.2015 | geändert | 22/2015 |
 | § 26 | 26.05.2015 | 01.07.2015 | Titel geändert | 22/2015 |
 | § 26 Abs. 1 | 26.05.2015 | 01.07.2015 | geändert | 22/2015 |
+| § 33 Abs. 2 | 21.06.2016 | 01.07.2016 | geändert | 25/2016 |
+| § 33 Abs. 3 | 21.06.2016 | 01.07.2016 | eingefügt | 25/2016 |
 
 [^1]: 611.1
 [^2]: 101
