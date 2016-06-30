@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.210"
 title: "Dekret über die Löhne der Lehrpersonen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/4568/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/4570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1279"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Löhne der Lehrpersonen (Lohndekret
 Lehrpersonen, LDLP)
-Vom 24. August 2004 (Stand 1. Januar 2016)
+Vom 24. August 2004 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung, § 66 Abs. 2 des Schulgesetzes
@@ -191,10 +191,10 @@ verfügen, erfolgt für eine befristete Übergangszeit von 5 Jahren ein Lohnabzu
 In besonders begründeten Fällen fehlender Qualifikation kann das zuständige Departement in Absprache mit der Anstellungsbehörde auf die Festsetzung eines Abzugs verzichten oder diesen auf maximal 10 % erhöhen. *
 § 10
 Zuständigkeiten
+1
 Der Regierungsrat erlässt die notwendigen Verfahrensvorschriften sowie die Richtlinien für die Festlegung und Anpassung der Löhne.
 2
 Er legt die zuständigen Stellen für die Festlegung der individuellen Löhne fest.
-1
 
 3. Steuerung der Lohnentwicklung
 § 11
@@ -291,13 +291,7 @@ Der Regierungsrat legt die Voraussetzungen und Kriterien für die Ausrichtung vo
 Prämien fest.
 1
 
-§ 16a * Mobilitätsbeitrag
-1
-Lehrpersonen an kantonalen Schulen, welche ihren Arbeitsweg ganz oder teilweise
-ohne privates Motorfahrzeug zurücklegen, können einen Mobilitätsbeitrag erhalten.
-2
-Der Regierungsrat regelt Voraussetzungen, Höhe und nähere Ausgestaltung dieses
-Beitrags.
+§ 16a * …
 § 17
 Ortszulagen
 1
@@ -314,16 +308,14 @@ Bei nachgewiesener Arbeitsunfähigkeit zufolge Krankheit und Unfall wird der
 Lohn während 6 Monaten in vollem Umfang ausgerichtet. *
 2
 Lohnersatzansprüche gegenüber Dritten, ausgenommen aus rein privaten Taggeldversicherungen, sind dem Kanton bis zum Umfang des ausgerichteten Lohns abzutreten.
+3
+Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann der
+Anspruch gekürzt werden.
 
 6
 
 411.210
-3
-
-Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann der
-Anspruch gekürzt werden.
 § 19a * Kranken- und Unfalltaggeld
-1
 Der Arbeitgeber stellt bei Krankheit und Unfall die Lohnersatzleistung für weitere
 18 Monate im Umfang des durchschnittlichen Nettolohns der letzten 12 Monate bei
 voller Arbeitsleistung sicher.
@@ -331,6 +323,8 @@ voller Arbeitsleistung sicher.
 Die Lohnersatzleistung wird über eine obligatorische Taggeldversicherung ausgerichtet.
 3
 Die Mitarbeitenden bezahlen die Hälfte der dafür erforderlichen Prämien.
+1
+
 § 20
 
 Lohnzahlung bei Militär-, Zivilschutz-, Feuerwehrdienst und zivilem Ersatzdienst
@@ -528,8 +522,8 @@ Die darüber hinausgehende zeitliche Inanspruchnahme durch das öffentliche Amt
 darf die Erfüllung des Berufsauftrags nicht einschränken.
 § 34
 Einnahmen
-1
 Die Einnahmen aus der Tätigkeit in öffentlichen Ämtern verbleiben den Lehrpersonen.
+1
 
 10. Besondere Kostentragung
 § 35
@@ -565,13 +559,12 @@ Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar
 2005 in Kraft.
 § 39
 Aufhebung geltenden Rechts
+1
 Mit dem Inkrafttreten dieses Dekrets werden das Dekret über das Dienstverhältnis
 und die Besoldung der Lehrer an den öffentlichen Schulen (Lehrerbesoldungsdekret
 I) vom 24. November 1971 1) und das Dekret über das Dienstverhältnis und die Besoldung der Fachlehrer, Lehrbeauftragten und Stellvertreter, die Entschädigung für
 die Schulämter, den freiwilligen Schulsport und die Überstunden an öffentlichen
 Schulen (Lehrerbesoldungsdekret II) vom 5. November 1991 2) aufgehoben.
-1
-
 § 40
 Änderung bisherigen Rechts
 Das Dekret über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 3) wird wie folgt geändert:
@@ -1041,6 +1034,7 @@ Beschluss
 15.09.2015
 15.09.2015
 15.09.2015
+05.01.2016
 
 16
 
@@ -1058,6 +1052,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2016
 
 Element
 § 41c
@@ -1073,6 +1068,7 @@ Anhang III
 § 32 Abs. 3
 § 41d
 Anhang II A
+§ 16a
 
 Änderung
 eingefügt
@@ -1088,6 +1084,7 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2013/1-6
@@ -1103,6 +1100,7 @@ AGS 2015/6-15
 AGS 2015/6-15
 AGS 2015/6-15
 AGS 2015/6-15
+AGS 2016/2-11
 
 411.210
 
@@ -1144,6 +1142,7 @@ Element
 § 14 Abs. 1
 § 14 Abs. 2
 § 16a
+§ 16a
 § 18
 § 19
 § 19 Abs. 1
@@ -1167,7 +1166,6 @@ Element
 § 41a
 § 41b
 § 41b
-§ 41c
 
 Beschluss
 03.05.2011
@@ -1260,6 +1258,7 @@ AGS 2011/3-24
 01.06.2010
 01.06.2010
 01.06.2010
+05.01.2016
 03.05.2011
 23.09.2008
 23.09.2008
@@ -1283,7 +1282,6 @@ AGS 2011/3-24
 03.05.2011
 22.11.2005
 03.05.2011
-08.11.2011
 
 01.08.2011
 01.08.2011
@@ -1304,6 +1302,7 @@ AGS 2011/3-24
 01.01.2011
 01.01.2011
 01.01.2011
+01.07.2016
 01.08.2011
 01.07.2009
 01.07.2009
@@ -1327,7 +1326,6 @@ AGS 2011/3-24
 01.08.2011
 01.01.2006
 01.08.2011
-01.08.2013
 
 geändert
 eingefügt
@@ -1349,6 +1347,7 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+aufgehoben
 Titel geändert
 geändert
 eingefügt
@@ -1371,7 +1370,6 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
 
 AGS 2011/3-24
 AGS 2011/3-24
@@ -1392,6 +1390,7 @@ AGS 2011/3-24
 AGS 2010/5-9
 AGS 2010/5-9
 AGS 2010/5-9
+AGS 2016/2-11
 AGS 2011/3-24
 AGS 2008 S. 495
 AGS 2008 S. 495
@@ -1415,12 +1414,12 @@ AGS 2005 S. 719
 AGS 2011/3-24
 AGS 2005 S. 719
 AGS 2011/3-24
-AGS 2013/1-6
 
 17
 
 411.210
 Element
+§ 41c
 § 41d
 § 42 Abs. 2
 Anhang I
@@ -1432,6 +1431,7 @@ Anhang II B
 Anhang II C
 
 Beschluss
+08.11.2011
 15.09.2015
 08.11.2011
 03.05.2011
@@ -1443,6 +1443,7 @@ Beschluss
 03.05.2011
 
 Inkrafttreten
+01.08.2013
 01.01.2016
 01.08.2013
 01.08.2011
@@ -1470,6 +1471,7 @@ Anhang IV
 Änderung
 eingefügt
 eingefügt
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1483,6 +1485,7 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+AGS 2013/1-6
 AGS 2015/6-15
 AGS 2013/1-6
 AGS 2011/3-24
