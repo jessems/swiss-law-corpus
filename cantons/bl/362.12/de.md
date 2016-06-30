@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/1379/show_as_json"
+version: "2016-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/1548/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Prämienverbilligung in der Krankenpflegeversicherung
 
 (Prämienverbilligungsverordnung, PVV)
 
-Vom 12.11.2002 (Stand 01.01.2016)
+Vom 12.11.2002 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -46,6 +46,12 @@ beschliesst:
 ###### § 4 Sozialhilfebehörden \*
 
 <sup>1</sup> Die Sozialhilfebehörden sind berechtigt, anstelle der von ihnen unterstützten Personen alle Rechtshandlungen für die Geltendmachung der Prämienverbilligung vorzunehmen.
+
+<sup>2</sup> Die Sozialhilfebehörden melden der Ausgleichskasse den Beginn und das Ende einer Sozialhilfeabhängigkeit von Personen, die Sozialhilfe beziehen. \*
+
+<sup>3</sup> Die Ausgleichskasse meldet der zuständigen Sozialhilfebehörde den Beginn und das Ende des Anspruchs auf Prämienverbilligung von Personen, die Sozialhilfe beziehen, sowie die Höhe des Anspruchs und jede Änderung dessen Höhe. \*
+
+<sup>4</sup> Die Meldungen gemäss Absatz 2 und 3 erfolgen unter Angabe der Sozialversicherungsnummer. \*
 
 ###### § 5 Richtprämie (§ 8a Abs. 2 EG KVG)
 
@@ -291,6 +297,9 @@ GS 34.0694
 | 27.10.2015 | 01.01.2016 | § 5 Abs. 1, Bst. a. | geändert | GS 2015.061 |
 | 27.10.2015 | 01.01.2016 | § 5 Abs. 1, Bst. b. | geändert | GS 2015.061 |
 | 27.10.2015 | 01.01.2016 | § 5 Abs. 1, Bst. c. | geändert | GS 2015.061 |
+| 28.06.2016 | 01.07.2016 | § 4 Abs. 2 | eingefügt | GS 2016.024 |
+| 28.06.2016 | 01.07.2016 | § 4 Abs. 3 | eingefügt | GS 2016.024 |
+| 28.06.2016 | 01.07.2016 | § 4 Abs. 4 | eingefügt | GS 2016.024 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -299,6 +308,9 @@ GS 34.0694
 | Erlass | 12.11.2002 | 01.01.2003 | Erstfassung | GS 34.0694 |
 | § 3a | 28.11.2006 | 01.01.2007 | eingefügt | GS 35.1040 |
 | § 4 | 20.12.2011 | 01.01.2012 | Titel geändert | GS 37.775 |
+| § 4 Abs. 2 | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.024 |
+| § 4 Abs. 3 | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.024 |
+| § 4 Abs. 4 | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.024 |
 | § 5 Abs. 1 | 20.10.2009 | 01.01.2010 | geändert | GS 36.1213 |
 | § 5 Abs. 1, Bst. a. | 30.09.2014 | 01.01.2015 | geändert | GS 2014.101 |
 | § 5 Abs. 1, Bst. a. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
