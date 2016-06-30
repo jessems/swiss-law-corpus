@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/81176/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/81178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zur Schweizerischen
 Strafprozessordnung und zur
 Schweizerischen
 Jugendstrafprozessordnung (EG StPO)
-Vom 10. März 2010 (Stand 1. März 2015)
+Vom 10. März 2010 (Stand 1. Juli 2016)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 445 der Schweizerischen Strafprozessordnung (StPO)
@@ -206,17 +206,14 @@ Datenbearbeitung gemäss ViCLAS-Konkordat2)
 in der Strafsache als letzte Instanz entschieden hat.
 
 1.5. Beweise
-§ 12
-Ausserprozessualer Schutz von Personen (Art. 156 StPO)
-1
-Die zuständige Stelle des Departements des Innern trifft für Personen im
-Sinne von Artikel 149 Absatz 1 StPO ausserhalb eines Verfahrens die geeigneten Schutzmassnahmen.
-2
-Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
+§ 12*
+
 1)
 2)
 
 4
+
+…
 
 SR 312.0.
 BGS 511.515.
@@ -367,7 +364,8 @@ Bundesgericht befugt.*
 § 25
 Gebührentarif, Kosten (Art. 424 StPO)
 1
-Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif1), soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
+Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif1), soweit die Schweizerische Strafprozessordnung keine Regelung
+enthält.
 
 1)
 
@@ -449,7 +447,8 @@ Jugendanwalt oder die Jugendanwältin in denjenigen Fällen, welche zu ei nem St
 § 34
 Nachträgliche Entscheide
 1
-Der Jugendanwalt oder die Jugendanwältin ist zuständig für die nachträglichen richterlichen Entscheide und die Vollzugsentscheide.
+Der Jugendanwalt oder die Jugendanwältin ist zuständig für die
+nachträglichen richterlichen Entscheide und die Vollzugsentscheide.
 2
 In folgenden Fällen ist das Jugendgericht zuständig:
 a)
@@ -608,6 +607,7 @@ Beschluss
 12.11.2014
 12.11.2014
 12.11.2014
+16.12.2015
 
 12
 
@@ -630,6 +630,7 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.03.2015
+01.07.2016
 
 Element
 § 9 Abs. 1bis
@@ -650,6 +651,7 @@ Element
 § 24 Abs. 3
 § 24 Abs. 4
 § 35bis
+§ 12
 
 Änderung
 eingefügt
@@ -670,6 +672,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 2011, 28
@@ -690,6 +693,7 @@ GS 2014, 63
 GS 2014, 63
 GS 2014, 63
 GS 2014, 63
+GS 2015, 60
 
 321.3
 * Änderungstabelle - Nach Artikel
@@ -701,6 +705,7 @@ Element
 § 9bis
 § 9ter
 § 10bis
+§ 12
 § 13 Abs. 1
 § 13 Abs. 1, a)
 § 13 Abs. 1, b)
@@ -721,6 +726,7 @@ Beschluss
 11.03.2012
 11.03.2012
 12.11.2014
+16.12.2015
 12.11.2014
 12.11.2014
 12.11.2014
@@ -741,6 +747,7 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.03.2015
+01.07.2016
 01.03.2015
 01.03.2015
 01.03.2015
@@ -761,6 +768,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -781,6 +789,7 @@ GS 2011, 28
 GS 2012, 16
 GS 2012, 16
 GS 2014, 63
+GS 2015, 60
 GS 2014, 63
 GS 2014, 63
 GS 2014, 63
