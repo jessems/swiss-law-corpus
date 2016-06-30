@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT)"
 short: "OITE-PT"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-843-20160101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-843-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT)
-del 18 novembre 2015 (Stato 1° gennaio 2016)
+del 18 novembre 2015 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6 capoverso 3, 7 capoverso 1, 9, 14 capoverso 1, 15a capoverso 2 e
@@ -1000,8 +1000,10 @@ veterinario di confine adibiti per simili casi.
 5 Devono garantire che gli animali siano curati durante la loro permanenza in aero-
 
 porto.
-6 ...24
+6 Per le imprese che prestano servizi di sdoganamento di animali vivi valgono per
 
+analogia i requisiti applicabili alle pensioni per animali fissati nella legislazione sulla
+protezione degli animali, in particolare gli articoli 101–102 OPAn24.
 Art. 36
 
 Esercenti degli aeroporti
@@ -1024,7 +1026,7 @@ frontaliero per il controllo veterinario di confine.
 
 14
 
-In vigore il 1° lug. 2016.
+RS 455.1
 
 Importazione, transito ed esportazione di animali e prodotti animali
 nel traffico con Paesi terzi. O

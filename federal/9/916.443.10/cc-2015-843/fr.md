@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordonnance du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT)"
 short: "OITE-PT"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-843-20160101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-843-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ avec les pays tiers
 916.443.10
 
 (OITE-PT)
-du 18 novembre 2015 (Etat le 1er janvier 2016)
+du 18 novembre 2015 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 6, al. 3, 7, al. 1, 9, 14, al. 1, 15a, al. 2, et 32, al. 1, de la loi
@@ -1045,13 +1045,16 @@ les locaux du Service vétérinaire de frontière prévus à cet effet.
 5 Ils doivent garantir que les animaux reçoivent les soins requis tant qu’ils restent à
 
 l’aéroport.
-6 …24
+6 Les exigences de la législation sur la protection des animaux concernant les pen-
+
+sions ou refuges, en particulier les art. 101 à 102 OPAn24, s’appliquent par analogie
+à la prise en charge des animaux vivants par les agents de manutention.
 
 24
 
 14
 
-Entre en vigueur le 1er juil. 2016.
+RS 455.1
 
 Echanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O
