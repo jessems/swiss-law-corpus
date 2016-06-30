@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.200"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.200/versions/1995/show_as_json"
+version: "2016-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.200/versions/2254/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1602"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gerichtsorganisationsgesetz
 
 (GOG)
 
-Vom 06.12.2011 (Stand 01.01.2013)
+Vom 06.12.2011 (Stand 01.07.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -568,6 +568,8 @@ Sie sind in Voll- oder Teilpensen tätig.
 
 <sup>1</sup> Das Obergericht ist in die Abteilungen Zivilgericht, Handelsgericht, Strafgericht, Versicherungsgericht und Verwaltungsgericht gegliedert.
 
+<sup>1<sup>bis</sup></sup> Die Aufgaben der Schiedsgerichte gemäss dem Sozialversicherungsrecht des Bundes werden dem Versicherungsgericht übertragen. Der Regierungsrat regelt Organisation und Verfahren durch Verordnung. \*
+
 <sup>2</sup> Die Abteilungen gliedern sich in die in der Geschäftsordnung bezeichneten Kammern und Kommissionen.
 
 ###### § 66 Zivilgericht, Strafgericht und Versicherungsgericht
@@ -636,12 +638,14 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 06.12.2011 | 01.01.2013 | Erlass | Erstfassung | 2012/5-02 |
+| 15.12.2015 | 01.07.2016 | § 65 Abs. 1<sup>bis</sup> | eingefügt | 2016/3-14 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2011 | 01.01.2013 | Erstfassung | 2012/5-02 |
+| § 65 Abs. 1<sup>bis</sup> | 15.12.2015 | 01.07.2016 | eingefügt | 2016/3-14 |
 
 [^1]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
 [^2]: SR 151.1
