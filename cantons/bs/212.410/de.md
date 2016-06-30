@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.410"
 title: "Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.410/versions/3789/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.410/versions/3860/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz
 
 (VoKESG)
 
-Vom 16. April 2013 (Stand 1. Mai 2016)
+Vom 16. April 2013 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -129,49 +129,19 @@ beschliesst:
 
 # IV. Rekurskommission für fürsorgerische Unterbringungen (FU-Rekurskommission)
 
-###### § 17 Organisation
+###### § 17 \* …
 
-<sup>1</sup> Die FU-Rekurskommission ist administrativ dem Appellationsgericht zugeordnet.
+###### § 18 \* …
 
-<sup>2</sup> Die bzw. der Vorsitzende der FU-Rekurskommission ist für die Organisation und korrekte Zusammensetzung entscheidenden Spruchkammer verantwortlich.
+###### § 19 \* …
 
-<sup>3</sup> Für die Mitglieder der FU-Rekurskommission gelten die Ausstandsbestimmungen gemäss Art. 47 ZPO sinngemäss. Ein Mitglied der FU-Rekurskommission hat insbesondere in Ausstand zu treten, wenn es jemals die zu beurteilende Person ärztlich oder psychotherapeutisch behandelt oder untersucht hat.
+###### § 20 \* …
 
-###### § 18 Instruktion des Beschwerdeverfahrens
-
-<sup>1</sup> Die bzw. der Vorsitzende der FU-Rekurskommission trifft sofort die erforderlichen Entscheide für die Durchführung des Beschwerdeverfahrens und legt den Termin für die Verhandlung fest.
-
-<sup>2</sup> Die bzw. der Vorsitzende gibt der KESB bzw. in Fällen von Art. 439 ZGB der Einrichtung umgehend vom Eingang der Beschwerde Kenntnis und fordert sie zur schriftlichen Stellungnahme auf.
-
-###### § 19 Gutachten und ärztliche Stellungnahmen
-
-<sup>1</sup> Die gemäss Art. 450e Abs. 3 ZGB einzuholenden fachärztlichen Gutachten können auch durch ein ärztliches Mitglied der FU-Rekurskommission erstellt werden. Dieses Mitglied kann der in derselben Sache entscheidenden Spruchkammer nicht angehören.
-
-<sup>2</sup> Die bzw. der Vorsitzende kann einen Bericht einer einweisenden, behandelnden oder vorbehandelnden Ärztin bzw. Arztes einholen.
-
-<sup>3</sup> Die bzw. der Vorsitzende kann Ärztinnen und Ärzte der Einrichtung als Experten zur Verhandlung vorladen.
-
-###### § 20 Durchführung der Verhandlung
-
-<sup>1</sup> Die Vorladung zu mündlichen Verhandlungen gemäss Art. 450e Abs. 4 ZGB und § 19 KESG richtet sich nach Art. 133 ff. ZPO.
-
-<sup>2</sup> Die anlässlich einer mündlichen Verhandlung getätigten Aussagen der Beschwerdeführerin bzw. des Beschwerdeführers und weiteren angehörten Personen werden in ihrem wesentlichen Inhalt zu Protokoll genommen. Das Protokoll ist von der das Protokoll verfassenden Person zu unterzeichnen.
-
-<sup>3</sup> Auf Anordnung der bzw. des Vorsitzenden der Spruchkammer können anstelle einer schriftlichen Protokollierung die Aussagen auf Tonband, auf Video oder mit anderen geeigneten technischen Hilfsmitteln aufgezeichnet werden.
-
-<sup>4</sup> Die Spruchkammer hört die Beschwerdeführerin bzw. den Beschwerdeführer an und führt die Verhandlung durch. Von dieser Anhörung kann nur abgesehen werden, wenn die Beschwerdeführerin bzw. der Beschwerdeführer sie ablehnt oder ihr unentschuldigt fern bleibt oder wenn gesundheitliche Gründe zwingend dagegen sprechen.
-
-###### § 21 Entscheid
-
-<sup>1</sup> Die Spruchkammer fällt ihre Entscheide durch Mehrheitsbeschluss.
-
-<sup>2</sup> Die gemäss § 19 Abs. 2 KESG eröffneten Entscheide werden schriftlich begründet.
-
-<sup>3</sup> Bei offensichtlich mutwilliger Beschwerdeführung kann eine Spruchgebühr von CHF 50 bis CHF 2'000 erhoben werden.
+###### § 21 \* …
 
 ###### § 22 Entschädigung der Mitglieder der FU-Rekurskommission
 
-<sup>1</sup> Die bzw. der Vorsitzende der FU-Rekurskommission wird in einem Teilzeitarbeitspensum wahrgenommen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Entschädigung der Mitglieder der FU-Rekurskommission entspricht der Entschädigung für ordentliche Richterinnen und Richter erstinstanzlicher Gerichte gemäss Verordnung betreffend Richterentschädigungen.
 
@@ -410,6 +380,12 @@ KB 20.04.2013
 | 26.04.2016 | 01.05.2016 | § 29 Abs. 2 | geändert | KB 04.05.2016 |
 | 26.04.2016 | 01.05.2016 | § 32 | Titel geändert | KB 04.05.2016 |
 | 26.04.2016 | 01.05.2016 | § 34 Abs. 1 | aufgehoben | KB 04.05.2016 |
+| 28.06.2016 | 01.07.2016 | § 17 | aufgehoben | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 18 | aufgehoben | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 19 | aufgehoben | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 20 | aufgehoben | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 21 | aufgehoben | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 22 Abs. 1 | aufgehoben | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -420,6 +396,12 @@ KB 20.04.2013
 | § 4 Abs. 3 | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
 | § 7 | 16.09.2014 | 01.01.2014 | totalrevidiert | - |
 | § 9 Abs. 1 | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
+| § 17 | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
+| § 18 | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
+| § 19 | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
+| § 20 | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
+| § 21 | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
+| § 22 Abs. 1 | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
 | § 23 Abs. 1, lit. 1.j., 1.ja. | 16.09.2014 | 01.07.2014 | geändert | - |
 | § 23 Abs. 1, lit. 1.j., 1.jb. | 16.09.2014 | 01.07.2014 | geändert | - |
 | § 23 Abs. 1, lit. 2.a. | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
