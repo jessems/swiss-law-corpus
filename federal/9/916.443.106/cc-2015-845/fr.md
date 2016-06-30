@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160603-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 3 juin 2016)
+du 18 novembre 2015 (Etat le 1er juillet 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -273,9 +273,8 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
 14 janv. 2016 (RO 2016 55), du 29 janv. 2016 (RO 2016 475), du 30 mars 2016
-(RO 2016 1045), du 31 mars 2016 (RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du
-8 avr. 2016 (RO 2016 1179), du 19 avr. 2016 (RO 2016 1201) et du 27 mai 2016, en
-vigueur depuis le 3 juin 2016 (RO 2016 1661).
+(RO 2016 1045), du 31 mars 2016 (RO 2016 1047), du 8 avr. 2016 (RO 2016 1179), du
+21 avr. 2016 (RO 2016 1203), du 27 mai 2016 (RO 2016 1661) et du 21 juin 2016, en vigueur depuis le 1er jui. 2016 (RO 2016 2261).
 
 4
 
@@ -296,9 +295,8 @@ Décision
 Décision 93/195/CEE de la Commission du 2 février 1993 relative aux
 conditions sanitaires et à la certification sanitaire requises pour la
 réadmission de chevaux enregistrés en vue des courses, de la compétition et de manifestations culturelles après exportation temporaire,
-JO L 86 du 6.4.1993, p. 1;
-modifiée en dernier lieu par la décision d’exécution (UE) 2015/2301,
-JO L 324 du 10.12.2015, p. 38.
+JO L 86 du 6.4.1993, p. 1; modifiée en dernier lieu par la décision
+d’exécution (UE) 2015/2301, JO L 324 du 10.12.2015, p. 38.
 
 8.
 
@@ -672,7 +670,7 @@ Décision 2007/777/CE de la Commission du 29 novembre 2007
 modèles de certificats pour l’importation de certains produits à base de
 viande et d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers, et abrogeant la décision
 2005/432/CE, JO L 312 du 30.11.2007, p. 49; modifiée en dernier lieu
-par la décision d’exécution (UE) 2016/41, JO L 11 du 16.1.2016, p. 8
+par la décision d’exécution (UE) 2016/887, JO L 148 du 4.6.2016, p. 6
 
 46. Décision
 2008/636/CE
@@ -812,7 +810,7 @@ ou territoires en provenance desquels l’introduction dans l’Union
 européenne de certains animaux et viandes fraîches est autorisée, et
 définissant les exigences applicables en matière de certification
 vétérinaire, JO L 73 du 20.3.2010, p. 1; modifié en dernier lieu par le
-règlement d’exécution (UE) 2016/535, JO L 89 du 6.4.2016, p. 8.
+règlement d’exécution (UE) 2016/922, JO L 154 du 11.6.2016, p. 21.
 
 60. Règlement (CE)
 no 605/2010
