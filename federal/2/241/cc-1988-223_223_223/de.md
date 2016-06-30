@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 lang: "de"
-version: "2015-12-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20151231/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20151231-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ gegen den unlauteren Wettbewerb
 241
 
 (UWG)
-vom 19. Dezember 1986 (Stand am 31. Dezember 2015)
+vom 19. Dezember 1986 (Stand am 1. Juli 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 96, 97 Absätze 1 und 2 und 122 Absatz 1
@@ -652,9 +652,9 @@ Art. 2343
 
 Unlauterer Wettbewerb
 
-1 Wer vorsätzlich unlauteren Wettbewerb nach Artikel 3, 4, 4a, 5 oder 6 begeht,
+1 Wer vorsätzlich unlauteren Wettbewerb nach Artikel 3, 4, 5 oder 6 begeht, wird
 
-wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.44
+auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.44
 2 Strafantrag stellen kann, wer nach den Artikeln 9 und 10 zur Zivilklage berechtigt
 
 ist.
@@ -678,8 +678,8 @@ SR 235.1
 Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
 Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption,
 in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Fassung gemäss Ziff. II 1 des BG vom 25. Sept. 2015 (Korruptionsstrafrecht), in Kraft
+seit 1. Juli 2016 (AS 2016 1287; BBl 2014 3591).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
 

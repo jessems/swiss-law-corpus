@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 lang: "it"
-version: "2015-12-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20151231/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20151231-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro la concorrenza sleale
 241
 
 (LCSl)
-del 19 dicembre 1986 (Stato 31 dicembre 2015)
+del 19 dicembre 1986 (Stato 1° luglio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 96, 97 capoversi 1 e 2 e 122 capoverso 1
@@ -667,8 +667,8 @@ Concorrenza sleale
 
 1 Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli
 
-articoli 3, 4, 4a, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre
-anni o con una pena pecuniaria.47
+articoli 3, 4, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre anni
+o con una pena pecuniaria.47
 2 Può sporgere querela chiunque è legittimato all’azione civile secondo gli articoli 9
 
 e 10.
@@ -696,8 +696,7 @@ RS 235.1
 Nuovo testo giusta il n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel
 diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot.
 aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).
-Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
-in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+Nuovo testo giusta il n. II 1 della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 (RU 2016 1287; FF 2014 3099).
 Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909;
 FF 2009 5337).
 Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
@@ -724,8 +723,8 @@ disattende l’obbligo di informare in materia d’indicazione dei prezzi
 (art. 19);
 
 e.51 contravviene alle disposizioni esecutive del Consiglio federale in merito
-all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16a
-e 20),
+all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16a e
+20),
 è punito con una multa sino a 20 000 franchi.52
 2 Se l’autore ha agito per negligenza, la pena è della multa.
 
