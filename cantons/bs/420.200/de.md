@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "420.200"
 title: "Kantonales Gesetz über die Berufsbildung"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/420.200/versions/3009/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/420.200/versions/3841/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3626"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonales Gesetz über die Berufsbildung
 
-Vom 12. September 2007 (Stand 26. Januar 2014)
+Vom 12. September 2007 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -425,7 +425,7 @@ Es kann für andere Ausbildungen spezielle Kommissionen bestellen.
 
 <sup>1</sup> Im Rahmen dieses Gesetzes erlassene Verfügungen bzw. Einspracheentscheide können vorbehältlich anderer Vorschriften nach den Bestimmungen des Organisationsgesetzes vom 22. April 1976 angefochten werden.
 
-###### § 51 Verzeigungen
+###### § 51 Überweisung mit Antrag \*
 
 <sup>1</sup> Das Strafverfahren richtet sich nach dem Bundesgesetz über die Berufsbildung vom 13. Dezember 2002, den Vorschriften des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 sowie der Strafprozessordnung vom 8. Januar 1997[^2].
 
@@ -473,6 +473,7 @@ KB 15.09.2007
 | 11.12.2013 | 26.01.2014 | Titel IX. | geändert | - |
 | 11.12.2013 | 26.01.2014 | § 45 | Titel geändert | - |
 | 11.12.2013 | 26.01.2014 | § 45 Abs. 4 | geändert | - |
+| 03.06.2015 | 01.07.2016 | § 51 | Titel geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -492,6 +493,7 @@ KB 15.09.2007
 | § 45 Abs. 1<sup>ter</sup> | 11.11.2009 | 29.12.2009 | eingefügt | - |
 | § 45 Abs. 4 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 50 | 14.10.2009 | 29.11.2009 | totalrevidiert | - |
+| § 51 | 03.06.2015 | 01.07.2016 | Titel geändert | KB 06.06.2015 |
 
 [^1]: SR 412.10.
 [^2]: § 51: Diese Strafprozessordnung (StPO) ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das Einführungsgesetz zur StPO vom 13. 10. 2010 (SG 257.100).
