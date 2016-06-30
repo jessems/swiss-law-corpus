@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 15.04"
 title: "Règlement sur la propreté, la salubrité et la sécurité publiques"
 lang: "fr"
-version: "2012-04-25"
-source: "https://www.lexfind.ch/tolv/175777/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/175778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31451"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ hermétiquement fermés.
 2 Il est interdit de répandre la vidange des fosses d’aisance et des fosses à purin à moins de 15 m des locaux habités.
 Art. 9 Livraisons
 1 Il est interdit de procéder, le samedi après-midi et le dimanche, à des livraisons de marchandises ou de matériaux pouvant salir la voie publique.
-2 Sont réservées les livraisons d’urgence pour lesquelles une autorisation doit être préalablement obtenue d’un poste de gendarmerie.
+2 Sont réservées les livraisons d’urgence pour lesquelles une autorisation doit être préalablement obtenue auprès d’un poste de la police cantonale chargé du secteur. (38)
 Art. 9A (27) Réparations sur la voie publique
 Tous travaux de réparation ou d’entretien de véhicules sur la voie publique sont interdits, cas d’urgence réservés.
 Art. 10 Transports des détritus (35)
@@ -268,6 +268,10 @@ Entrée en vigueur
 31.08.2010
 25.04.2012
 
+15.06.2016
+
+01.07.2016
+
 Modifications :
 1. n.t. : 41/3-4
 2. n.t. : 41/3
@@ -309,3 +313,4 @@ a. : 30, 31A
 37. n. : 4A, 20 (note), 21 (note);
 n.t. : 11;
 a. : 4/2
+38. n.t. : 9/2
