@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 162.110"
 title: "Personalreglement"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/3245/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/3793/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4957"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 162.110
 
 Personalreglement
 
-Vom 16. Juli 2002 (Stand 1. Januar 2015)
+Vom 16. Juli 2002 (Stand 1. Juli 2016)
 
 Der Gemeinderat Riehen
 
@@ -33,7 +33,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Der Gemeinderat kann das vorliegende Reglement durch Beschlüsse weiter ausführen.
 
-<sup>2</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter sowie die Abteilungsleitenden und die Leitung des Fachbereichs Personal können das vorliegende Reglement in ihrem Verantwortungsbereich durch generelle Weisungen konkretisieren. \*
+<sup>2</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär sowie die Abteilungsleitenden und die Leitung des Fachbereichs Personal können das vorliegende Reglement in ihrem Verantwortungsbereich durch generelle Weisungen konkretisieren. \*
 
 <sup>3</sup> Beschlüsse und generelle Weisungen unterliegen nicht der Publikation, sind aber den betroffenen Mitarbeiterinnen und Mitarbeitern in geeigneter Form zur Kenntnis zu bringen. Sie dürfen nichts enthalten, was der Personalordnung, dem vorliegenden Reglement oder den individuellen Zusicherungen im Arbeitsvertrag widerspricht.
 
@@ -67,7 +67,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Unterlagen mit Personendaten sind bei Nichtanstellung zurückzugeben oder zu vernichten. Vorbehalten bleibt eine weitere Aufbewahrung mit Zustimmung der betroffenen Person.
 
-<sup>4</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter regelt gemeinsam mit der Leitung des Fachbereichs Personal die Aufbewahrung von Personalakten und das Zugriffsrecht in einer Richtlinie. \*
+<sup>4</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter regelt gemeinsam mit der Leitung des Fachbereichs Personal die Aufbewahrung von Personalakten und das Zugriffsrecht in einer Richtlinie. \*
 
 # II. Anstellung, Stellenwechsel und Beförderung
 
@@ -81,11 +81,11 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 7 Anstellungsinstanz
 
-<sup>1</sup> Der Gemeinderat entscheidet über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse des Gemeindeverwalters oder der Gemeindeverwalterin, der Abteilungsleitenden und weiterer Personen, welche direkt der Gemeindeverwalterin oder dem Gemeindeverwalter unterstellt sind.
+<sup>1</sup> Der Gemeinderat entscheidet über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse der Verwaltungsleiterin oder des Verwaltungsleiters, der Generalsekretärin oder des Generalsekretärs, der Abteilungsleitenden sowie der Leitungen der Stabsstellen. \*
 
-<sup>2</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter entscheidet über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse der direkt den Abteilungsleitenden unterstellten Mitarbeiterinnen und Mitarbeiter. Bei der Anstellung, Beförderung oder Entlassung von Mitarbeiterinnen und Mitarbeitern, welche eine Kostenstelle leiten oder als Produktverantwortliche tätig sind, ist die Zustimmung des zuständigen Mitglieds des Gemeinderats notwendig.
+<sup>2</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter sowie die Generalsekretärin oder der Generalsekretär entscheiden in ihrem Zuständigkeitsbereich über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter, welche direkt den Abteilungsleitenden und den Leitungen der Stabsstellen unterstellt sind. Bei der Anstellung, Änderung oder Beendigung von Arbeitsverhältnissen von Mitarbeiterinnen und Mitarbeitern, welche eine Kostenstelle leiten oder als Produktverantwortliche tätig sind, ist die Zustimmung des zuständigen Mitglieds des Gemeinderats notwendig. \*
 
-<sup>3</sup> Die Abteilungsleitenden entscheiden über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse des übrigen Gemeindepersonals.
+<sup>3</sup> Die Abteilungsleitenden entscheiden über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse des übrigen Personals der Verwaltung. \*
 
 <sup>4</sup> Die Anstellungsinstanzen treffen ihren Entscheid unter Beizug der direkten Vorgesetzten der betroffenen Mitarbeiterinnen und Mitarbeiter sowie der Leitung des Fachbereichs Personal. \*
 
@@ -133,13 +133,13 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 14 Beschäftigung von Mitarbeiterinnen und Mitarbeitern im Pensionierungsalter
 
-<sup>1</sup> Ein Verlängerungsvertrag gemäss § 39 Abs. 2 der Personalordnung ist maximal auf die Dauer bis zum Erreichen des AHV-Alters zu befristen. Er kann bei Vorliegen von wichtigen Gründen nochmals um maximal zwei Jahre verlängert werden. \*
+<sup>1</sup> Aus betrieblichen Gründen kann gemäss § 39 Abs. 2 der Personalordnung im Ausnahmefall eine Weiterbeschäftigung über die ordentliche Altersgrenze hinaus vereinbart werden. Der Vertrag wird befristet auf ein Jahr abgeschlossen. Er kann im Bedarfsfall zweimal um höchstens je ein weiteres Jahr verlängert werden. \*
 
 <sup>2</sup> In der Regel ist vor Abschluss einer Vereinbarung eine vertrauensärztliche Untersuchung durchzuführen.
 
-<sup>3</sup> Die Weiterführung des Arbeitsverhältnisses muss durch betriebliche oder persönliche Umstände gerechtfertigt sein.
+<sup>3</sup> Die Gemeindepräsidentin oder der Gemeindepräsident bewilligt auf Antrag der Anstellungsinstanz und nach Rücksprache mit dem zuständigen Mitglied des Gemeinderats und der Leitung des Fachbereichs Personal die Weiterbeschäftigung. \*
 
-<sup>4</sup> Unter den Bedingungen von Abs. 2 und 3 vorstehend können auch neue Mitarbeiterinnen und Mitarbeiter, welche die ordentliche Altersgrenze erreicht haben, eingestellt werden.
+<sup>4</sup> Unter den Bedingungen von Abs. 1 bis 3 können auch neue oder ehemalige Mitarbeiterinnen und Mitarbeiter, welche die ordentliche Altersgrenze erreicht haben, angestellt werden. \*
 
 # III. Arbeitszeit
 
@@ -149,9 +149,9 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>2</sup> Die Jahresarbeitszeit dient der effizienten, termin- und qualitätsgerechten Erfüllung von Aufträgen und Dienstleistungen der Gemeinde. Zugleich soll sie den Mitarbeiterinnen und Mitarbeitern erlauben, ihre Arbeitszeit und ihren Tagesablauf flexibler zu gestalten.
 
-<sup>3</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter und die Leitung des Fachbereichs Personal können das Jahresarbeitszeitmodell durch generelle Weisungen weiter konkretisieren. \*
+<sup>3</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter und die Leitung des Fachbereichs Personal können das Jahresarbeitszeitmodell durch generelle Weisungen weiter konkretisieren. \*
 
-<sup>4</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter kann für gewisse Funktionen oder Funktionsgruppen Weisungen erlassen, die vom Grundmodell der Jahresarbeitszeit abweichen. Im Schulbereich regelt das Schulrecht die Zuständigkeiten für abweichende Regelungen. \*
+<sup>4</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter kann für gewisse Funktionen oder Funktionsgruppen Weisungen erlassen, die vom Grundmodell der Jahresarbeitszeit abweichen. Im Schulbereich regelt das Schulrecht die Zuständigkeiten für abweichende Regelungen. \*
 
 ###### § 15a \* Einsätze bei Wahlen und Abstimmungen
 
@@ -209,7 +209,21 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>4</sup> Die Bestimmungen betreffend Zuschläge für Arbeit in der Nacht sowie an Sonn- und Feiertagen sind beim Homeoffice nicht anwendbar, sofern die Arbeit nicht ausdrücklich für diese Zeiträume angeordnet wurde.
 
-<sup>5</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter regelt die Einzelheiten in einer Richtlinie.
+<sup>5</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter regelt die Einzelheiten in einer Richtlinie. \*
+
+###### § 19d \* Vertrauensarbeitszeit
+
+<sup>1</sup> Für die Verwaltungsleiterin oder den Verwaltungsleiter sowie für die Generalsekretärin oder den Generalsekretär gilt die Vertrauensarbeitszeit. Sie sind von der Erfassung der Arbeitszeit gemäss § 17 befreit.
+
+<sup>2</sup> Die Vertrauensarbeitszeit orientiert sich an der Jahresarbeitszeit auf der Basis von 41.5 Stunden pro Woche.
+
+<sup>3</sup> Die durchschnittliche wöchentliche Höchstarbeitszeit von 50 Stunden soll nicht überschritten werden. Die Aufgaben sind so zu organisieren, dass genügend Ruhe- und Erholungszeit gewährleistet ist.
+
+<sup>4</sup> Die §§ 18 Abs. 1 und 2, 19 bis 19b sowie 21 bis 23a kommen nicht zur Anwendung.
+
+<sup>5</sup> Abwesenheiten in Folge von Ferien, unverschuldeter Arbeitsunfähigkeit oder bezahltem Urlaub sind zu dokumentieren.
+
+<sup>6</sup> Die Arbeitsbelastung wird regelmässig mit der Gemeindepräsidentin oder dem Gemeindepräsidenten besprochen und schriftlich festgehalten. Bei einer länger dauernden Überbeanspruchung trifft der Gemeinderat entsprechende Massnahmen.
 
 ###### § 20 Zeiteinteilung
 
@@ -222,7 +236,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - c) die generelle Erreichbarkeit der Mitarbeiterin oder des Mitarbeiters,
 - d) die individuellen Bedürfnisse der Mitarbeiterinnen und Mitarbeiter.
 
-<sup>3</sup> Die Anstellungsinstanz ist befugt, im Sinne von Abs. 2 lit. a bis c hiervor bestimmte Präsenzzeiten für einzelne Mitarbeiterinnen und Mitarbeiter anzuordnen. Die Gemeindeverwalterin oder der Gemeindeverwalter ist davon in Kenntnis zu setzen. § 15 Abs. 3 und 4 dieses Reglements bleiben vorbehalten.
+<sup>3</sup> Die Anstellungsinstanz ist befugt, im Sinne von Abs. 2 lit. a bis c hiervor bestimmte Präsenzzeiten für einzelne Mitarbeiterinnen und Mitarbeiter anzuordnen. Die Verwaltungsleiterin oder der Verwaltungsleiter ist davon in Kenntnis zu setzen. § 15 Abs. 3 und 4 dieses Reglements bleiben vorbehalten. \*
 
 ###### § 21 Einschränkungen
 
@@ -267,7 +281,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Sollen Teilzeitbeschäftigte über einen längeren Zeitraum betrieblich bedingte Mehrleistungen erbringen, kann die Anstellungsinstanz einen befristeten Zusatzvertrag vereinbaren. Dauern die Mehrleistungen mehr als vier Monate, ist das Pensum anzupassen.
 
-<sup>4</sup> Wenn aus betrieblichen Gründen ein Zusatzvertrag gemäss Abs. 3 nicht sinnvoll ist, weil der zusätzliche Arbeitseinsatz zeitlich nicht planbar ist, kann die Gemeindeverwalterin oder der Gemeindeverwalter eine Barvergütung vereinbaren.
+<sup>4</sup> Wenn aus betrieblichen Gründen ein Zusatzvertrag gemäss Abs. 3 nicht sinnvoll ist, weil der zusätzliche Arbeitseinsatz zeitlich nicht planbar ist, kann die Verwaltungsleiterin oder der Verwaltungsleiter eine Barvergütung vereinbaren. \*
 
 <sup>5</sup> Insgesamt darf die Mehrarbeit das Pensum einer Vollzeitbeschäftigung nicht übersteigen.
 
@@ -297,7 +311,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Können Mehrleistungen im Ausnahmefall in den nächsten 12 Monaten nicht kompensiert werden, kann die Gemeindeverwalterin oder der Gemeindeverwalter bzw. die Gemeindepräsidentin oder der Gemeindepräsident als Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten und nach Rücksprache mit der Leitung des Fachbereichs Personal eine Barvergütung bewilligen.
 
-<sup>2</sup> Für Mehrleistungen der Gemeindeverwalterin oder des Gemeindeverwalters gewährt der Gemeinderat nur im Ausnahmefall eine Barvergütung gemäss Abs. 1.
+<sup>2</sup> … \*
 
 ###### § 24 Austritt
 
@@ -342,7 +356,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - c) Heiliger Abend
 - d) Silvester
 
-<sup>2</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter erklärt zwei weitere Tage für arbeitsfrei.
+<sup>2</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter erklärt zwei weitere Tage für arbeitsfrei. \*
 
 ###### § 31 Austritt und Todesfall
 
@@ -532,7 +546,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 51b \* Freiwillige Nebenleistungen
 
-<sup>1</sup> Auf Antrag der Gemeindeverwalterin oder des Gemeindeverwalters genehmigt der Gemeinderat einen Katalog von freiwilligen Nebenleistungen mit entsprechendem Budgetrahmen.
+<sup>1</sup> Auf Antrag der Verwaltungsleiterin oder des Verwaltungsleiters genehmigt der Gemeinderat einen Katalog von freiwilligen Nebenleistungen mit entsprechendem Budgetrahmen. \*
 
 ###### § 52 Arbeitskleider
 
@@ -577,7 +591,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Die Leitung des Fachbereichs Personal stellt die Beratung und Unterstützung der Vorgesetzten bei der Umsetzung der übergeordneten Personalpolitik und der Führungsrichtlinien sicher. Sie wirkt darauf hin, dass in der Gemeindeverwaltung professionelle und zeitgemässe Personalarbeit geleistet wird, und erbringt abteilungsübergreifende Dienstleistungen im Bereich des Personalmanagements. \*
 
-<sup>2</sup> Zur Erfüllung dieser Aufgaben hat die Leitung des Fachbereichs Personal fachliche Weisungskompetenz. Die Funktion ist direkt dem Gemeindeverwalter unterstellt. \*
+<sup>2</sup> Zur Erfüllung dieser Aufgaben hat die Leitung des Fachbereichs Personal fachliche Weisungskompetenz. Die Funktion ist direkt der Verwaltungsleiterin oder dem Verwaltungsleiter unterstellt. \*
 
 ###### § 58 Beratung und Ombudsstelle
 
@@ -632,7 +646,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 63 Orientierung der Mitarbeiterinnen und Mitarbeiter
 
-<sup>1</sup> Gemeindeverwalterin oder Gemeindeverwalter und Abteilungsleitende sorgen für eine gebührende Orientierung der Mitarbeiterinnen und Mitarbeiter.
+<sup>1</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter sowie die Abteilungsleitenden sorgen für eine gebührende Orientierung der Mitarbeiterinnen und Mitarbeiter. \*
 
 ###### § 64 Bildung von Personalausschüssen
 
@@ -642,7 +656,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 65 Mitwirkung der Personalverbände und Personalausschüsse
 
-<sup>1</sup> Beim Erlass von Beschlüssen des Gemeinderats und von generellen Weisungen der Gemeindeverwalterin oder des Gemeindeverwalters, welche eine Vielzahl von Mitarbeiterinnen und Mitarbeitern betreffen, werden Personalverbände und Personalausschüsse angehört. Weichen Gemeinderat, Gemeindeverwalterin oder Gemeindeverwalter von deren Stellungnahmen ab, so begründen sie ihre Haltung auf Verlangen schriftlich.
+<sup>1</sup> Beim Erlass von Beschlüssen des Gemeinderats und von generellen Weisungen der Verwaltungsleiterin oder des Verwaltungsleiters, welche eine Vielzahl von Mitarbeiterinnen und Mitarbeitern betreffen, werden Personalverbände und Personalausschüsse angehört. Weichen der Gemeinderat bzw. die Verwaltungsleiterin oder der Verwaltungsleiter von deren Stellungnahmen ab, so begründen sie ihre Haltung auf Verlangen schriftlich. \*
 
 <sup>2</sup> Bei Gesetzgebungsvorhaben und wichtigen Projekten kann der Gemeinderat zur Vorbereitung des Geschäfts eine paritätisch zusammengesetzte Kommission einsetzen.
 
@@ -650,7 +664,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 66 Ergänzende Richtlinien und Weisungen \*
 
-<sup>1</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter erlässt gemeinsam mit der Leitung des Fachbereichs Personal ergänzende Weisungen oder Richtlinien. \*
+<sup>1</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter erlässt gemeinsam mit der Leitung des Fachbereichs Personal ergänzende Weisungen oder Richtlinien. \*
 
 <sup>2</sup> Diese regeln insbesondere \*
 
@@ -669,9 +683,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Vorbehalten bleiben die besonderen Regelungen für einzelne Funktionen oder Funktionsgruppen mit besonders starken saisonalen Schwankungen.
 
-###### § 66b \* Beschäftigung im Pensionierungsalter
-
-<sup>1</sup> Bis Ende 2015 bewilligt die Gemeindeverwalterin oder der Gemeindeverwalter bzw. die Gemeindepräsidentin oder der Gemeindepräsident auf Antrag der Anstellungsinstanz und nach Rücksprache mit der Leitung des Fachbereichs Personal Vertragsverlängerungen oder Neuanstellungen gemäss § 39 Abs. 2 der Personalordnung.
+###### § 66b \* …
 
 ###### § 67 \* …
 
@@ -712,7 +724,6 @@ KB 24.07.2002
 | 09.12.2008 | 01.01.2009 | Titel I. | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 4 | Titel geändert | - |
 | 09.12.2008 | 01.01.2009 | § 5a | eingefügt | - |
-| 09.12.2008 | 01.01.2009 | § 14 Abs. 1 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 15a | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 18 Abs. 1 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 18 Abs. 3 | geändert | - |
@@ -744,10 +755,7 @@ KB 24.07.2002
 | 09.12.2008 | 01.01.2009 | § 72 | aufgehoben | - |
 | 09.12.2008 | 01.01.2009 | § 73 | aufgehoben | - |
 | 16.06.2009 | 01.08.2009 | § 26 Abs. 3 | aufgehoben | - |
-| 18.06.2013 | 27.06.2013 | § 15 Abs. 4 | geändert | - |
 | 17.12.2013 | 29.12.2013 | § 45a | eingefügt | - |
-| 23.12.2014 | 01.01.2015 | § 2 Abs. 2 | geändert | - |
-| 23.12.2014 | 01.01.2015 | § 5a Abs. 4 | geändert | - |
 | 23.12.2014 | 01.01.2015 | § 7 Abs. 4 | geändert | - |
 | 23.12.2014 | 01.01.2015 | § 12 | Titel geändert | - |
 | 23.12.2014 | 01.01.2015 | § 12 Abs. 1 | geändert | - |
@@ -770,15 +778,34 @@ KB 24.07.2002
 | 23.12.2014 | 01.01.2015 | § 51a | totalrevidiert | - |
 | 23.12.2014 | 01.01.2015 | § 55 Abs. 2 | geändert | - |
 | 23.12.2014 | 01.01.2015 | § 57 | Titel geändert | - |
-| 23.12.2014 | 01.01.2015 | § 57 Abs. 2 | geändert | - |
 | 23.12.2014 | 01.01.2015 | § 58 Abs. 1 | geändert | - |
 | 23.12.2014 | 01.01.2015 | § 60 Abs. 1 | geändert | - |
 | 23.12.2014 | 01.01.2015 | Titel XI. | geändert | - |
 | 23.12.2014 | 01.01.2015 | § 66 | Titel geändert | - |
-| 23.12.2014 | 01.01.2015 | § 66 Abs. 1 | geändert | - |
 | 23.12.2014 | 01.01.2015 | § 66a | eingefügt | - |
-| 23.12.2014 | 01.01.2015 | § 66b | eingefügt | - |
 | 23.12.2015 | 01.01.2015 | § 57 Abs. 1 | geändert | - |
+| 19.04.2016 | 01.07.2016 | § 2 Abs. 2 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 5a Abs. 4 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 7 Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 7 Abs. 2 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 7 Abs. 3 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 14 Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 14 Abs. 3 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 14 Abs. 4 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 15 Abs. 3 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 15 Abs. 4 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 19c Abs. 5 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 19d | eingefügt | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 20 Abs. 3 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 22a Abs. 4 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 23a Abs. 2 | aufgehoben | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 30 Abs. 2 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 51b Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 57 Abs. 2 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 63 Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 65 Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 66 Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 66b | aufgehoben | KB 30.04.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -786,17 +813,23 @@ KB 24.07.2002
 |---|---|---|---|---|
 | Erlass | 16.07.2002 | 01.07.2002 | Erstfassung | KB 24.07.2002 |
 | Titel I. | 09.12.2008 | 01.01.2009 | geändert | - |
-| § 2 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 2 Abs. 2 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 4 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
 | § 5a | 09.12.2008 | 01.01.2009 | eingefügt | - |
-| § 5a Abs. 4 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 5a Abs. 4 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 7 Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 7 Abs. 2 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 7 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 7 Abs. 4 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 12 | 23.12.2014 | 01.01.2015 | Titel geändert | - |
 | § 12 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 13 | 23.12.2014 | 01.01.2015 | aufgehoben | - |
-| § 14 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 14 Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 14 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 14 Abs. 4 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 15 Abs. 3 | 23.12.2014 | 01.01.2015 | geändert | - |
-| § 15 Abs. 4 | 18.06.2013 | 27.06.2013 | geändert | - |
+| § 15 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 15 Abs. 4 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 15a | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 18 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 18 Abs. 3 | 09.12.2008 | 01.01.2009 | geändert | - |
@@ -805,17 +838,23 @@ KB 24.07.2002
 | § 19a | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 19b | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 19c | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 19c Abs. 5 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 19d | 19.04.2016 | 01.07.2016 | eingefügt | KB 30.04.2016 |
+| § 20 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 21 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 21 Abs. 1<sup>bis</sup> | 23.12.2014 | 01.01.2015 | eingefügt | - |
 | § 21 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 21 Abs. 4 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 | § 22 | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
 | § 22a | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
+| § 22a Abs. 4 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 22b | 23.12.2014 | 01.01.2015 | eingefügt | - |
 | § 23 | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
 | § 23a | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 23a Abs. 2 | 19.04.2016 | 01.07.2016 | aufgehoben | KB 30.04.2016 |
 | § 25 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 | § 26 Abs. 3 | 16.06.2009 | 01.08.2009 | aufgehoben | - |
+| § 30 Abs. 2 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 32 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 35 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
 | § 36 Abs. 2, lit. a) | 09.12.2008 | 01.01.2009 | geändert | - |
@@ -835,19 +874,22 @@ KB 24.07.2002
 | § 51 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 51a | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
 | § 51b | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 51b Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 53 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
 | § 55 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 57 | 23.12.2014 | 01.01.2015 | Titel geändert | - |
 | § 57 Abs. 1 | 23.12.2015 | 01.01.2015 | geändert | - |
-| § 57 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 57 Abs. 2 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 58 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 60 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 63 Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 65 Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | Titel XI. | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 66 | 23.12.2014 | 01.01.2015 | Titel geändert | - |
-| § 66 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 66 Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 66 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 66a | 23.12.2014 | 01.01.2015 | eingefügt | - |
-| § 66b | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 66b | 19.04.2016 | 01.07.2016 | aufgehoben | KB 30.04.2016 |
 | § 67 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 | § 68 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 | § 69 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
