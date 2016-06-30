@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Ordonnance du 4 juillet 2007 concernant la protection des informations de la Confédération (Ordonnance concernant la protection des informations, OPrI)"
 short: "OPrI"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20150101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 510.411
 
 (Ordonnance concernant la protection des informations, OPrI)
-du 4 juillet 2007 (Etat le 1er janvier 2015)
+du 4 juillet 2007 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral,
 vu les art. 8, al. 1, et 43, al. 2, de la loi du 21 mars 1997 sur l’organisation
@@ -548,8 +548,8 @@ il peut faire appel à d’autres services.
 interne du comité et de l’organe de coordination.
 Art. 20a15
 
-Organe de coordination pour la protection des informations
-au sein de la Confédération
+Organe de coordination pour la protection des informations au sein
+de la Confédération
 
 1 Le comité de coordination est appuyé par l’organe de coordination. Celui-ci rem-
 
@@ -577,10 +577,8 @@ e.
 il peut effectuer les inspections relatives à la sécurité prévues dans les
 accords relevant du droit international public ou, en accord avec les départements ou la Chancellerie fédérale, procéder à d’autres contrôles.
 
-2 L’organe
-
-de coordination est rattaché administrativement à la Protection des
-informations et des objets au sein du Département fédéral de la défense, de la protection de la population et des sports.
+2 L’organe de coordination est rattaché administrativement au Secrétariat général du
+Département fédéral de la défense, de la protection de la population et des sports.16
 
 Section 6
 
@@ -603,15 +601,18 @@ a.
 14
 15
 16
+17
 
 8
 
 l’ordonnance du 10 décembre 1990 sur la classification et le traitement
-d’informations de l’administration civile16;
+d’informations de l’administration civile17;
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juin 2013
 (RO 2013 1341).
 Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 3 juin 2016, en vigueur depuis le
+1er juil. 2016 (RO 2016 1785).
 [RO 1991 44, 1999 2424 art. 27 ch. 1]
 
 O concernant la protection des informations
@@ -620,9 +621,9 @@ b.
 
 510.411
 
-l’ordonnance du 1er mai 1990 concernant la protection des informations17.
+l’ordonnance du 1er mai 1990 concernant la protection des informations18.
 
-2 …18
+2 …19
 
 Art. 23
 
@@ -644,15 +645,15 @@ Entrée en vigueur
 jusqu’au 31 décembre 2011.
 2 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
 
-2014.19
+2014.20
 3 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
 
-2017.20
+2017.21
 
-17
 18
 19
 20
+21
 
 [RO 1990 887, 1999 2424 art. 27 ch. 3]
 Les mod. peuvent être consultées au RO 2007 3401.
@@ -668,7 +669,7 @@ Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 
 Organisation et administration militaires
 
 Annexe
-(art. 18, al. 1)21
+(art. 18, al. 1)22
 
 Prescriptions de traitement
 SECRET
@@ -678,6 +679,15 @@ CONFIDENTIEL
 INTERNE
 
 Responsable
+
+Sous forme électronique:
+uniquement avec les moyens
+autorisés par l’organe de
+coordination (exception: armée)
+
+Libre
+
+Auteur
 
 Etablissement
 Moyens
@@ -689,13 +699,7 @@ l’exécution de l’O du 29 août 1990
 concernant la procédure à suivre lors
 de la passation de contrats dont le
 contenu est classifié du point de vue
-militaire22)
-
-Sous forme électronique: uniqueLibre
-ment avec les moyens autorisés par
-l’organe de coordination
-(exception: armée)
-
+militaire23)
 Mention de classification
 
 Mention SECRET sur chaque page Mention CONFIDENTIEL sur
@@ -721,15 +725,13 @@ Liste de distribution
 
 Facultatif
 
-21
 22
+23
 
 10
 
 Cf. également les directives de traitement détaillées de l’organe de coordination (art. 18, al. 2).
 RS 510.413
-
-Auteur
 
 510.411
 
@@ -741,26 +743,21 @@ CONFIDENTIEL
 
 INTERNE
 
-Uniquement avec les moyens
-autorisés par l’organe de
-coordination; sous forme chiffrée
-sur des systèmes de poste de
-travail ou sur des supports de
-données amovibles
-
-Sous forme chiffrée, sur des
-Accessible uniquement aux
-systèmes de poste de travail ou sur personnes autorisées
-des supports de données amovibles
-
 Responsable
 
 Sauvegarde et conservation
 Sous forme électronique
 
-Auteur et
-dépositaire du
-secret
+Uniquement avec les moyens
+Sous forme chiffrée, sur des
+Accessible uniquement aux
+autorisés par l’organe de coordina- systèmes de poste de travail ou sur personnes autorisées
+tion; sous forme chiffrée sur des
+des supports de données amovibles
+systèmes de poste de travail ou sur
+des supports de données amovibles
+
+Auteur et dépositaire du secret
 
 Les clés doivent être conservées sous clef séparément des informations
 chiffrées
@@ -791,8 +788,7 @@ Chiffré et traçable
 
 Chiffré
 
-Autorisé, protection
-nécessaire, p. ex. réseau de la
+Autorisé, protection nécessaire, p. ex. réseau de la
 Confédération
 
 Transfert de données
@@ -801,8 +797,7 @@ Chiffrement ou mode de transmission protégé
 
 Chiffrement ou mode de transmission protégé
 
-Autorisé, protection
-nécessaire, p. ex. réseau de la
+Autorisé, protection nécessaire, p. ex. réseau de la
 Confédération
 
 Déclarations orales
@@ -811,10 +806,8 @@ Uniquement à l’intention de personnes autorisées, dans des lieux protégés 
 
 11
 
-Codé ou réseau de la
-Confédération
-
-Auteur et dépositaire du secret
+Codé ou réseau de la Confédé- Auteur et déposiration
+taire du secret
 
 510.411
 
@@ -839,15 +832,12 @@ exemplaires numérotés
 
 Autorisée
 
-Auteur et
-dépositaire du
-secret
+Auteur et dépositaire du secret
 
 Poste, courrier
 
 Limité et uniquement avec le
-courrier spécial de la
-Confédération
+courrier spécial de la Confédération
 
 Autorisé de manière limitée, en
 recommandé pour les exemplaires
@@ -855,25 +845,20 @@ numérotés
 
 Autorisé de manière limitée
 
-Traitement avec des moyens
-informatiques
-(sous réserve des réglementations
-convenues dans le cadre de la
-procédure de sauvegarde du secret)
+Traitement avec des moyens informatiques (sous réserve des réglementations convenues dans le cadre
+de la procédure de sauvegarde du
+secret)
 
 Uniquement avec les moyens
-autorisés par l’organe de
-coordination et en se servant des
-logiciels de sécurité conforme aux
-normes de la Confédération
+autorisés par l’organe de coordination et en se servant des logiciels
+de sécurité conforme aux normes
+de la Confédération
 
 Uniquement avec les moyens
 Autorisé
-autorisés par l’organe de
-coordination (exception: armée) et
-en utilisant les logiciels de sécurité
-conforme aux normes de la
-Confédération
+autorisés par l’organe de coordination (exception: armée) et en
+utilisant les logiciels de sécurité
+conforme aux normes de la Confédération
 
 Impression
 
@@ -907,9 +892,7 @@ Utilisation
 
 12
 
-Auteur et
-dépositaire du
-secret
+Auteur et dépositaire du secret
 
 510.411
 
@@ -939,8 +922,7 @@ aux Archives fédérales (art. 14)
 
 Auteur
 
-Consignes pour le retrait et
-obligation de restituer
+Consignes pour le retrait et obligation de restituer
 
 Impératives
 
@@ -956,9 +938,7 @@ Archivage
 Obligation de proposer le transfert conformément à la législation sur l’archivage (art. 17)
 
 Destruction ou effacement (dans la
-mesure où il n’existe aucune
-obligation de remise en vertu de la
-législation sur l’archivage)
+mesure où il n’existe aucune obligation de remise en vertu de la législation sur l’archivage)
 
 Destruction uniquement par
 l’auteur et autorisée de manière
