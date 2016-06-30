@@ -3,176 +3,119 @@ jurisdiction: "TI"
 number: "550.100"
 title: "Legge sull’ordine pubblico"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/117686/it"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/117692/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21397"
 format: "pdf"
 ---
 
-1.4.1.1
+550.100
+
 Legge
 sull’ordine pubblico
-(del 29 maggio 1941)
+(LOrP)
+(del 23 novembre 2015)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-1
+–
+–
 
-visto il messaggio 60 del 15 novembre 1940 ,
+visto il messaggio 11 marzo 2015 n. 7055 del Consiglio di Stato,
+visto il rapporto 18 novembre 2015 n. 7055R della Commissione della legislazione,
 decreta:
-CAPITOLO I
-Misure per la tutela dell’ordine pubblico
+
+Scopo
 Art. 1
+La presente legge ha per scopo la tutela, sul territorio cantonale, dell’ordine, della
+tranquillità, della moralità, della salute e della sicurezza pubblici.
+Infrazioni
+a) di competenza del municipio
+1Sono puniti con la multa di competenza municipale coloro che, intenzionalmente:
 Art. 2
+a) praticano l’accattonaggio;
+b) lasciano vagare su suolo pubblico animali potenzialmente pericolosi che sono in loro custodia,
+omettono di adottare le misure necessarie onde evitarne la fuga oppure di avvertire senza
+indugio l’autorità quando è avvenuta;
+c) omettono, malgrado l’ingiunzione fatta loro dalla competente autorità: di riparare o di demolire
+gli edifici pericolanti; di effettuare lavori urgenti o ripari onde evitare un pericolo imminente;
+persistono, malgrado il divieto, a continuare in lavori od opere considerati pericolosi;
+d) sporcano, imbrattano o in altro modo insudiciano il suolo o beni pubblici, riservate le eventuali
+norme comunali in materia;
+e) disturbano, a causa del loro stato psico-fisico alterato, la tranquillità pubblica con atti, clamori
+od altre molestie;
+f) effettuano schiamazzi notturni nei luoghi abitati in violazione delle norme locali di quiete;
+g) esercitano la prostituzione nei luoghi pubblici o privati, turbando l’ordine, la tranquillità, la
+moralità, la salute o la sicurezza pubblici, siano essi all’aperto od al chiuso ma visibili al
+pubblico, riservato l’articolo 199 del Codice penale svizzero (CP);
+h) praticano l’adescamento su suolo pubblico o privato visibile al pubblico allo scopo di esercitare
+la prostituzione;
+i)
+dissimulano o coprono il viso su area pubblica o in luoghi, pubblici o privati, che offrono servizi
+al pubblico;
+l)
+obbligano, costringono o inducono in altro modo altri a dissimulare o coprire il viso su area
+pubblica o in luoghi, pubblici o privati, che offrono servizi al pubblico.
+2Il divieto di cui al capoverso 1 lettere i) e l) non si applica nel caso di uso di copricapi e di mezzi
+protettivi o difensivi consoni all’esercizio di una funzione pubblica o prescritti dalla legge o da altre
+norme particolari per motivi di salute, di sicurezza o di pratica sportiva, oppure in caso di usi e
+costumi locali in occasione di feste e manifestazioni religiose, culturali, artistiche, ricreative o
+commemorative.
+b) di competenza del ministero pubblico
 Art. 3
-
-2
-
-…
-3
-…
-4
-…
-CAPITOLO II
-5
-Accattonaggio, oziosità, vagabondaggio, atti contro la pubblica incolumità
-
-Accattonaggio e vagabondaggio
-6
+Sono puniti con la multa di competenza del ministero pubblico coloro che,
+intenzionalmente:
+a) sparano con armi da fuoco o lanciano oggetti pericolosi in zone abitate o in altre circostanze
+tali da creare pericolo pubblico;
+b) spargono su suolo pubblico o privato sostanze velenose od altri preparati allo scopo di far
+soffrire o perire animali selvatici o domestici.
+c) di competenza della magistratura dei minorenni
 Art. 4
-Chiunque è dedito all’accattonaggio ed al vagabondaggio è punito con la multa.
+Le infrazioni contemplate dalla presente legge commesse da minorenni sono di
+esclusiva competenza della magistratura dei minorenni.
+
+1
+
+550.100
+Ammontare della multa
+1Le infrazioni alla presente legge, sono punite con la multa da 100.– a 10’000.– franchi.
 Art. 5
-
-7
-
-…
-
-Atti contro la pubblica incolumità
-8
-9
+2La polizia può richiedere al contravventore residente all’estero una anticipata garanzia necessaria
+a coprire le spese procedurali e la multa, oppure a designare un recapito legale in Svizzera.
+Procedura e rimedi giuridici
+1La procedura e i rimedi giuridici sono retti:
 Art. 6
-Sono puniti con la multa:
-a) coloro che lasciano vagare animali pericolosi in loro detenzione od omettono di avvertire
-l’autorità della loro fuga;
-b) coloro che, malgrado l’intimazione loro fatta dalla competente autorità, trascurano di riparare o
-di demolire gli edilizi che minacciano rovina e coloro che, in onta alle dette intimazioni,
-trascurano di prevenire con pronti lavori e ripari un disastro o persistono contro il divieto, a
-continuare in lavori od opere pericolosi;
-c) ...
-d) coloro che nell’interno e nei pressi dell’abitato, scaricano armi da fuoco o lanciano pietre;
-e) coloro che nei casi di naufragi, inondazioni, valanghe, frane, incendi ed altre calamità e
-disastri, avranno trascurato di fare lavori o servizi o di prestare quei soccorsi che era in loro
-potere di fare e di cui furono richiesti dall’autorità o dai consueti segnali;
-f) coloro che spandono per le strade, cortili o fondi aperti anche propri, bocconi avvelenati allo
-scopo di uccidere animali selvatici o domestici.
-CAPITOLO III
-10
-Atti contro la pubblica quiete
-
-1
-
-Ingresso modificato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 372.
-Art. abrogato dalla L 16.10.2006; in vigore dal 1.1.2007 - BU 2006, 561; precedente modifica: BU 1997,
-372.
-3
-Art. abrogato dalla L 16.10.2006; in vigore dal 1.1.2007 - BU 2006, 561.
-4
-Art. abrogato dalla L 16.10.2006; in vigore dal 1.1.2007 - BU 2006, 561; precedente modifica: BU 1967,
-269.
-5
-Titolo del capitolo modificato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 372.
-6
-Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 16.
-7
-Art. abrogato dalla L 16.10.2006; in vigore dal 1.1.2007 - BU 2006, 561; precedente modifica: BU 1989,
-333.
-8
-Art. modificato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 372; precedenti modifiche: BU
-1978, 105; BU 1989, 333.
-9
-Frase modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 16.
-10
-Titolo del capitolo modificato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 372.
-2
-
-1
-
-Ubriachezza
-11
+a) dalla legge organica comunale del 10 marzo 1987 (LOC), nelle fattispecie di cui all’articolo 2;
+b) dal Codice di procedura penale del 5 ottobre 2007 (CPP), nelle fattispecie di cui all’articolo 3;
+c) dalla Procedura penale minorile del 20 marzo 2009 (PPMin), nelle fattispecie commesse da
+minorenni.
+2I municipi trasmettono d’ufficio al ministero pubblico o alla magistratura dei minorenni le denunce
+che esulano dalla loro competenza o che presentano caratteristiche di particolare gravità, di
+recidività o di concorso con altri reati non contemplati nell’articolo 2.
+Direttive di applicazione
 Art. 7
-Chi presentandosi in pubblico in istato di ubriachezza disturba la pubblica quiete con atti
-e clamori è punito con la multa.
-Schiamazzi notturni
-12
+Il Consiglio di Stato, tramite un regolamento, emana le necessarie direttive all’indirizzo
+delle autorità comunali.
+Abrogazione
 Art. 8
-Gli schiamazzi notturni nei luoghi abitati sono puniti con la multa.
-CAPITOLO IV
-Disposizioni comuni
-Dolo e negligenza
+
+La legge sull’ordine pubblico del 29 maggio 1941 è abrogata.
+
+Norma transitoria
 Art. 9
-Le contravvenzioni alle disposizioni previste ai capi II e III della presente legge sono
-punite anche se commesse per semplice negligenza.
-Competenza per il giudizio e procedura
-13
-Art. 10
-Il giudizio sulle contravvenzioni alla presente legge spetta alla Pretura penale in
-conformità della Legge sull’organizzazione giudiziaria. È applicabile il codice di procedura penale
-del 5 ottobre 2007.
-Multa
-
-14
-15
-
-Art. 11
-
-L’importo massimo della multa è di fr. 10’000.--.
-16
-
-Procedura applicabile
-17
-Art. 12
-Sono applicabili per analogia gli articoli 105 capoverso 1, 106, 107 e 109 del codice
-penale svizzero.
-Relazione con le leggi federali
-Art. 13
-Le disposizioni della presente legge non si applicano se la contravvenzione è già
-prevista da leggi, decreti ed ordinanze federali.
-Art. 14
-
-18
-
-...
-
-CAPITOLO V
-Disposizioni finali
+Le procedure pendenti al momento dell’entrata in vigore della presente legge sono
+disciplinate secondo il diritto anteriore.
 Entrata in vigore
-Art. 15
-La presente legge entra in vigore il 1° gennaio 1942, riservato l’esercizio del diritto di
-referendum.
-Disposizioni abrogate
-Art. 16
-È abrogata la legge 25 gennaio 1934 concernente provvedimenti straordinari per la
-tutela dell’ordine pubblico.
+1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
+Art. 10
+pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.1
+3Con l’entrata in vigore della legge, entrano in vigore anche i nuovi articoli 9a e 96 della
+Costituzione cantonale approvati il 22 settembre 2013.
 
-Pubblicata nel BU 1941, 208.
+Pubblicata nel BU 2016, 194.
 
-11
-
-Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 16.
-Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 16.
-13
-Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260; precedenti modifiche: BU
-2004, 387; BU 2006, 561.
-14
-Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 16.
-15
-Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 16.
-16
-Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 16.
-17
-Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 16.
-18
-Art. abrogato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 16; precedente modifica mai
-entrata in vigore: BU 2006, 561.
-12
+1
 
 2
+
+Entrata in vigore: 1° luglio 2016 - BU 2016, 194.
