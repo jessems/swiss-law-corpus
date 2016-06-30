@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "VIII B/21/4"
 title: "Verordnung zum Einführungsgesetz zum Gewässerschutzgesetz"
 lang: "de"
-version: "2006-06-28"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/21/4/versions/953/show_as_json"
+version: "2016-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/21/4/versions/1885/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6873"
 format: "lexwork"
 ---
 
 VIII B/21/4
 
-Verordnung zum Einführungsgesetz zum Gewässerschutzgesetz
+Verordnung zum Einführungsgesetz zum Gewässerschutzgesetz \*
 
-(Gewässerschutzverordnung)
+(Gewässerschutzverordnung, GSchV)
 
-Vom 20.12.1995 (Stand 28.06.2006)
+Vom 20.12.1995 (Stand 01.07.2016)
 
 Der Landrat,
 
@@ -129,9 +129,9 @@ Diese Bemessungsgrundlagen können miteinander verbunden werden.
 
 <sup>1</sup> Für Wasserentnahmen gemäss Artikel 13 Absatz 1 des Gesetzes zur Gewinnung von elektrischer Energie aus Oberflächengewässern ist dem Kanton eine einmalige Gebühr von 20 Franken pro Brutto-kW zu entrichten.
 
-<sup>2</sup> Für die Bewilligung von Erdsonden gemäss Artikel 14 Absatz 1 des Gesetzes ist dem Kanton eine einmalige Gebühr von 25 Franken pro kW-Leistung am Verdampfer zu entrichten. \*
+<sup>2</sup> Für die Bewilligung von Erdsonden gemäss Artikel 14 Absatz 1 des Gesetzes ist dem Kanton eine einmalige Gebühr von 50 Franken pro kW-Leistung am Verdampfer zu entrichten. \*
 
-<sup>3</sup> Für andere Wasserentnahmen gemäss Artikel 13 Absatz 1 des Gesetzes ist dem Kanton eine einmalige Gebühr von 6 Franken pro Minutenliter zu entrichten. \*
+<sup>3</sup> Für andere Wasserentnahmen gemäss Artikel 13 Absatz 1 des Gesetzes ist dem Kanton eine einmalige Gebühr von 15 Franken pro Minutenliter zu entrichten. \*
 
 <sup>4</sup> Für Anlagen zur Gewinnung von Energie mit einer elektrischen Leistung von mehr als 200 kW oder einer thermischen Leistung von mehr als 1000 kW richten sich die Gebühren nach der Energiegesetzgebung. \*
 
@@ -181,12 +181,16 @@ SBE VI/2 197
 | 28.06.2006 | 28.06.2006 | Art. 15 Abs. 2 | geändert | SBE X/2 125 |
 | 28.06.2006 | 28.06.2006 | Art. 15 Abs. 3 | geändert | SBE X/2 125 |
 | 28.06.2006 | 28.06.2006 | Art. 15 Abs. 4 | eingefügt | SBE X/2 125 |
+| 29.06.2016 | 01.07.2016 | Erlasstitel | geändert | SBE 2016 19 |
+| 29.06.2016 | 01.07.2016 | Art. 15 Abs. 2 | geändert | SBE 2016 19 |
+| 29.06.2016 | 01.07.2016 | Art. 15 Abs. 3 | geändert | SBE 2016 19 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.12.1995 | 01.01.1996 | Erstfassung | SBE VI/2 197 |
+| Erlasstitel | 29.06.2016 | 01.07.2016 | geändert | SBE 2016 19 |
 | Art. 1 Abs. 2 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 313 |
 | Art. 1 Abs. 3 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 313 |
 | Art. 1 Abs. 4 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 313 |
@@ -203,7 +207,9 @@ SBE VI/2 197
 | Art. 13 | 30.06.1999 | 01.07.1999 | aufgehoben | SBE VII/3 132 |
 | Art. 15 | 25.06.2003 | 01.07.2003 | totalrevidiert | SBE VIII/8 487 |
 | Art. 15 Abs. 2 | 28.06.2006 | 28.06.2006 | geändert | SBE X/2 125 |
+| Art. 15 Abs. 2 | 29.06.2016 | 01.07.2016 | geändert | SBE 2016 19 |
 | Art. 15 Abs. 3 | 28.06.2006 | 28.06.2006 | geändert | SBE X/2 125 |
+| Art. 15 Abs. 3 | 29.06.2016 | 01.07.2016 | geändert | SBE 2016 19 |
 | Art. 15 Abs. 4 | 28.06.2006 | 28.06.2006 | eingefügt | SBE X/2 125 |
 | Art. 16 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 313 |
 
