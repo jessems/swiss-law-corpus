@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/363"
 title: "Ordinanza del 7 giugno 2004 sul sistema di informazione Ordipro del Dipartimento federale degli affari esteri (Ordinanza Ordipro)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20100101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Dipartimento federale degli affari esteri
 235.21
 
 (Ordinanza Ordipro)
-del 7 giugno 2004 (Stato 1° gennaio 2010)
+del 7 giugno 2004 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 della legge federale del 24 marzo 20001 sul trattamento di dati
@@ -63,8 +63,8 @@ RS 235.2
 2
 RS 192.12
 3
-Nuovo testo giusta il n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
-1° gen. 2008 (RU 2007 6657).
+Nuovo testo giusta il n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
+gen. 2008 (RU 2007 6657).
 4
 RS 0.191.01
 5
@@ -261,11 +261,11 @@ la cassa cantonale di compensazione di Ginevra;
 Introdotto dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
 vigore dal 1° gen. 2008 (RU 2007 6719).
 RS 831.101
-Nuovo testo giusta il n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
-1° gen. 2008 (RU 2007 6657).
+Nuovo testo giusta il n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
+gen. 2008 (RU 2007 6657).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
+gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 
 3
 
@@ -329,7 +329,7 @@ tra i 20 ed i 30 anni;
 
 h.15 ai servizi competenti per la tenuta dei registri degli abitanti;
 i.16 all’UCC per l’attribuzione e la comunicazione del numero d’assicurato
-AVS.
+AVS;
 
 13
 14
@@ -342,8 +342,7 @@ AVS.
 Introdotta dal n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
 1° gen. 2008 (RU 2007 6657).
 Introdotta dal n. 11 dell’all. all’O del 12 dic. 2008 (RU 2008 6305). Nuovo testo giusta il
-n. II 11 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della
-Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+n. II 11 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 Introdotta dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
 vigore dal 1° gen. 2008 (RU 2007 6719).
 Introdotta dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
@@ -353,6 +352,8 @@ vigore dal 1° gen. 2008 (RU 2007 6719).
 
 O Ordipro
 
+j.17 all’organo di riscossione di cui all’articolo 69d della legge federale del
+24 marzo 200618 sulla radiotelevisione per la riscossione del canone radiotelevisivo presso le economie domestiche di tipo privato e le collettività.
 Art. 8
 
 Comunicazione dei dati a persone
@@ -381,7 +382,7 @@ Diritto di ricevere informazioni
 
 servizi competenti di cui all’articolo 4 informazioni sui dati raccolti che la concernono.
 2 Le informazioni sono rilasciate per scritto e sono gratuite.
-3 Ai sensi dell’articolo 9 della legge federale del 19 giugno 199217 sulla protezione
+3 Ai sensi dell’articolo 9 della legge federale del 19 giugno 199219 sulla protezione
 dei dati, le informazioni possono essere rifiutate, limitate o differite.
 
 Art. 11
@@ -399,7 +400,21 @@ sono responsabili i dati personali siano elaborati a norma di legge.
 2 Si accertano che i dati personali che inseriscono in Ordipro o che rendono pubblici
 
 sono esatti, completi e aggiornati.
+
+17
+18
+19
+
+Introdotta dal n. III dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+RS 784.40
+RS 235.1
+
+5
+
+235.21
 Art. 13
+
+Protezione dei dati
 
 Sicurezza dei dati
 
@@ -410,17 +425,6 @@ trattamento dei dati.
 2 Nei settori di loro competenza prendono adeguate misure organizzative e tecniche
 
 conformemente alle disposizioni relative al diritto sulla protezione dei dati.
-
-17
-
-RS 235.1
-
-5
-
-235.21
-
-Protezione dei dati
-
 3 Ogni trattamento di dati deve essere protetto con profili personali degli utenti e con
 
 parole di identificazione.
@@ -475,7 +479,7 @@ hanno trattato all’Archivio federale.
 
 O Ordipro
 
-Sezione 5:18 Disposizioni finali
+Sezione 5:20 Disposizioni finali
 Art. 17a
 
 Disposizioni transitorie concernenti la modifica del 21 novembre
@@ -484,15 +488,15 @@ Disposizioni transitorie concernenti la modifica del 21 novembre
 Il numero d’assicurato AVS delle persone già iscritte in Ordipro al momento della
 prima attribuzione e comunicazione completa del numero d’assicurato AVS viene
 registrato. La procedura è disciplinata dagli articoli 133bis e 134quater dell’ordinanza
-del 31 ottobre 194719 sull’assicurazione per la vecchiaia e per i superstiti.
+del 31 ottobre 194721 sull’assicurazione per la vecchiaia e per i superstiti.
 
-Sezione 6: 20 Entrata in vigore
+Sezione 6:22 Entrata in vigore
 Art. 18
 La presente ordinanza entra in vigore il 1° luglio 2004.
 
-18
-19
 20
+21
+22
 
 Introdotta dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
 vigore dal 1° gen. 2008 (RU 2007 6719).
@@ -579,16 +583,14 @@ a determinare lo statuto giuridico del Centro in Svizzera (RS 0.192.122.972.11).
 
 Protezione dei dati
 
-Allegato 221
+Allegato 223
 (art. 5 cpv. 4)
 
 Matrice di accesso
 
-21
+23
 
 10
 
-Il testo dell’all. 2 non è pubblicato né nella RU né nella RS. Se ne possono ordinare
-estratti alla Missione permanente della Svizzera presso l’Ufficio delle Nazioni Unite e
-presso le altre organizzazioni internazionali a Ginevra, casella postale 194, 1211 Ginevra
-20.
+Il testo dell’all. 2 non è pubblicato nella RU. Se ne possono ordinare estratti alla Missione
+permanente della Svizzera presso l’Ufficio delle Nazioni Unite e presso le altre organizzazioni internazionali a Ginevra, casella postale 194, 1211 Ginevra 20.
