@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2016-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/2775/show_as_json"
+version: "2016-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/2849/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die universitären Medizinalberufe
 
-vom 28.04.2009 (Stand 01.04.2016)
+vom 28.04.2009 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -234,7 +234,7 @@ Beginn und Ende des Praktikums sind der zuständigen Dienststelle gemäss § 3 A
 
 <sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie der Umgang mit daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach den Bestimmungen des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^14].
 
-<sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetzes für die Zustimmung zur Entnahme von Organen, Geweben oder Zellen ist die kantonale Ethikkommission.
+<sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetzes für die Zustimmung zur Entnahme von Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen ist die zuständige Kindes- und Erwachsenenschutzbehörde. \*
 
 # 5 Schlussbestimmungen
 
@@ -302,6 +302,7 @@ G 2009 89
 | § 18 Abs. 1, e. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 18 Abs. 1, f. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 18 Abs. 1, g. | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 19 Abs. 2 | 17.06.2016 | 01.07.2016 | geändert | G 2016 112 |
 | § 20 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -351,6 +352,7 @@ G 2009 89
 | 23.02.2016 | 01.04.2016 | § 18 Abs. 1, f. | geändert | G 2016 12 |
 | 23.02.2016 | 01.04.2016 | § 18 Abs. 1, g. | eingefügt | G 2016 12 |
 | 23.02.2016 | 01.04.2016 | § 20 Abs. 1 | geändert | G 2016 12 |
+| 17.06.2016 | 01.07.2016 | § 19 Abs. 2 | geändert | G 2016 112 |
 
 [^1]: SRL Nr. 800
 [^2]: SRL Nr. 830 (G 2009 113)
