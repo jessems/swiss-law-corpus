@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs (Droit pénal des mineurs, DPMin)"
 short: "DPMin"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20160101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ régissant la condition pénale des mineurs
 311.1
 
 (Droit pénal des mineurs, DPMin)
-du 20 juin 2003 (Etat le 1er janvier 2016)
+du 20 juin 2003 (Etat le 1er juillet 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123 de la Constitution1,
@@ -449,20 +449,20 @@ Fin des mesures
 
 Elle la lève si son objectif est atteint ou s’il est établi qu’elle n’a plus d’effet éducatif
 ou thérapeutique.
-2 Toutes les mesures prennent fin lorsque l’intéressé atteint l’âge de 22 ans.
+2 Toutes les mesures prennent fin lorsque l’intéressé atteint l’âge de 25 ans.19
 3 Si la fin d’une mesure expose l’intéressé à des inconvénients majeurs ou compro-
 
 met gravement la sécurité d’autrui et qu’il ne peut être paré d’une autre manière à
-ces risques, l’autorité d’exécution requiert en temps utile les mesures tutélaires19
+ces risques, l’autorité d’exécution requiert en temps utile les mesures tutélaires20
 appropriées.
 4 Si la levée d’une interdiction au sens de l’art. 16a compromet gravement la sécurité
 
 d’autrui, l’autorité d’exécution demande en temps utile au juge du domicile de la
 personne concernée d’examiner si les conditions d’une interdiction au sens de
-l’art. 67 ou 67b CP20 sont réunies. Si tel est le cas, le juge prononce une interdiction
+l’art. 67 ou 67b CP21 sont réunies. Si tel est le cas, le juge prononce une interdiction
 au sens du droit pénal applicable aux adultes. Si les conditions d’une interdiction au
 sens de l’art. 67, al. 3 ou 4, CP sont réunies, la durée de l’interdiction est de un à
-dix ans.21
+dix ans.22
 Art. 20
 
 Collaboration entre autorité civile et autorité pénale des mineurs
@@ -498,13 +498,15 @@ si une procédure de retrait de l’autorité parentale a été introduite.
 3 Si l’autorité civile renonce à ordonner elle-même des mesures afin d’assurer la
 
 cohérence de la démarche, elle peut demander à l’autorité pénale des mineurs
-d’ordonner, de changer ou de lever les mesures de protection visées à l’art. 10 et aux
-art. 12 à 19.
+
 19
-
 20
-21
 
+21
+22
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 juin 2015 (Réforme du droit des
+sanctions), en vigueur depuis le 1er juil. 2016 (RO 2016 1249; FF 2012 4385).
 Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des
 personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: mesures de protection
 de l’enfant.
@@ -519,6 +521,8 @@ l’interdiction de contact et l’interdiction géographique, en vigueur depuis
 
 Code pénal suisse
 
+d’ordonner, de changer ou de lever les mesures de protection visées à l’art. 10 et aux
+art. 12 à 19.
 4 L’autorité civile et l’autorité pénale des mineurs se communiquent leurs décisions.
 
 Section 3
@@ -563,7 +567,7 @@ si une période relativement longue s’est écoulée depuis l’acte, si le com
 
 tion est déjà poursuivie dans l’Etat étranger où le mineur a sa résidence habituelle ou
 si cet Etat s’est déclaré prêt à la poursuivre.
-3 … 22
+3 … 23
 
 Art. 22
 
@@ -580,8 +584,7 @@ mois à deux ans assorti de règles de conduite. Si, pendant le délai d’épre
 mineur commet de manière coupable un acte punissable ou ne se conforme pas aux
 règles de conduite, l’autorité de jugement peut prononcer une peine autre que la
 réprimande.
-
-22
+23
 
 8
 
@@ -674,7 +677,7 @@ une peine privative de liberté de trois ans au moins;
 
 b.
 
-s’il a commis une infraction prévue aux art. 122, 140, al. 3, ou 184 CP23 en
+s’il a commis une infraction prévue aux art. 122, 140, al. 3, ou 184 CP24 en
 faisant preuve d’une absence particulière de scrupules, notamment si son
 mobile, sa façon d’agir ou le but de l’acte révèlent des dispositions d’esprit
 hautement répréhensibles.
@@ -693,7 +696,7 @@ c. Exécution
 
 1 La privation de liberté qui ne dépasse pas un an peut être exécutée sous forme de
 
-semi-détention (art. 77b CP24). Celle qui ne dépasse pas un mois peut être exécutée
+semi-détention (art. 77b CP25). Celle qui ne dépasse pas un mois peut être exécutée
 sous forme de journées séparées (art. 79, al. 2, CP) ou sous forme de semi-détention.
 2 La privation de liberté est exécutée dans un établissement pour mineurs qui doit
 
@@ -712,10 +715,10 @@ y soit ouvert.
 
 requises et indépendante de l’institution accompagne le mineur et l’aide à faire
 valoir ses intérêts.
-6 L’exécution des peines peut être confiée à des établissements privés. 25
+6 L’exécution des peines peut être confiée à des établissements privés. 26
 
-23
 24
+25
 
 10
 
@@ -743,7 +746,7 @@ personne chargée d’accompagner le mineur. Si elle a l’intention de refuser 
 3 Si la privation de liberté a été prononcée en vertu de l’art. 25, al. 2, l’autorité
 
 d’exécution statue après avoir entendu une commission constituée conformément à
-l’art. 62d, al. 2, CP26.
+l’art. 62d, al. 2, CP27.
 4 Si la libération conditionnelle a été refusée, l’autorité compétente doit réexaminer
 
 au moins une fois tous les six mois la possibilité de l’accorder.
@@ -783,9 +786,9 @@ de conduite qui lui ont été imposées et qu’il y a lieu de craindre qu’il 
 nouvelles infractions, l’autorité qui connaît de la nouvelle infraction, ou l’autorité
 d’exécution s’il y a violation des règles de conduite, ordonne l’exécution de tout ou
 
-25
-
 26
+
+27
 
 Introduit par le ch. 1 de l’annexe à la Procédure pénale applicable aux mineurs du
 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
@@ -816,7 +819,7 @@ Si la prolongation intervient après l’expiration du délai d’épreuve, elle
 ration du délai d’épreuve.
 5 Si une nouvelle infraction commise pendant la libération conditionnelle doit être
 
-jugée d’après le CP27, l’autorité de jugement applique l’art. 89 CP à la révocation.
+jugée d’après le CP28, l’autorité de jugement applique l’art. 89 CP à la révocation.
 Art. 32
 
 Concours entre une mesure de protection et une privation de liberté
@@ -846,7 +849,7 @@ Cumul
 La prestation personnelle visée à l’art. 23, al. 2, et la privation de liberté peuvent être
 cumulées avec l’amende.
 
-27
+28
 
 12
 
@@ -914,14 +917,14 @@ c.
 par un an si l’infraction est passible d’une autre peine en vertu du droit
 applicable aux adultes.
 
-2 En cas d’infractions prévues aux art. 111 à 113, 122, 189 à 191, 195 et 196 CP28
+2 En cas d’infractions prévues aux art. 111 à 113, 122, 189 à 191, 195 et 196 CP29
 
 dirigées contre un enfant de moins de 16 ans, la prescription de l’action pénale court
 en tout cas jusqu’au jour où la victime a 25 ans. Il en va de même lorsqu’elles sont
 commises avant l’entrée en vigueur de la présente loi si la prescription de l’action
 pénale n’est pas encore échue à cette date.
 
-28
+29
 
 RS 311.0. Actuellement «aux art. 111 à 113, 122, 182, 189 à 191 et 195».
 
@@ -953,7 +956,7 @@ Chapitre 5
 
 …
 
-Art. 38 à 4329
+Art. 38 à 4330
 
 Chapitre 6
 Section 1
@@ -962,7 +965,7 @@ Dispositions finales
 Modification du droit en vigueur
 
 Art. 44
-…30
+…31
 
 Section 2
 
@@ -974,12 +977,12 @@ Enfants âgés de 7 à 10 ans
 
 1 Si les mesures éducatives, les traitements spéciaux et les punitions disciplinaires
 
-ordonnées en vertu des anciens art. 84, 85 et 87 CP31 à l’égard d’enfants qui avaient
+ordonnées en vertu des anciens art. 84, 85 et 87 CP32 à l’égard d’enfants qui avaient
 moins de dix ans le jour de l’infraction n’ont pas été exécutés ou ne l’ont été que
 partiellement, ils ne sont plus exécutés après l’entrée en vigueur de la présente loi.
 2 S’il apparaît que l’enfant a besoin d’une aide particulière, l’autorité d’exécution en
 
-informe l’autorité tutélaire32 ou le service d’aide à la jeunesse désigné par le droit
+informe l’autorité tutélaire33 ou le service d’aide à la jeunesse désigné par le droit
 cantonal.
 Art. 46
 
@@ -987,12 +990,12 @@ Exécution de la privation de liberté
 
 1 Les dispositions ci-après s’appliquent au mineur condamné à la détention en vertu
 
-de l’ancien art. 95, ch. 1, al. 1, CP33:
-29
-
+de l’ancien art. 95, ch. 1, al. 1, CP34:
 30
+
 31
 32
+33
 
 14
 
@@ -1027,7 +1030,7 @@ d.
 
 art. 28 à 31, en ce qui concerne la libération conditionnelle.
 
-2 L’ancien art. 95, ch. 3, al. 1, CP34 reste applicable jusqu’à ce que les cantons aient
+2 L’ancien art. 95, ch. 3, al. 1, CP35 reste applicable jusqu’à ce que les cantons aient
 
 mis en place les établissements destinés à l’exécution de la privation de liberté
 prévue à l’art. 27 de la présente loi (art. 48). La privation de liberté est exécutée dans
@@ -1042,7 +1045,7 @@ cables également aux actes commis ou jugés avant l’entrée en vigueur de la 
 loi. Les mesures de protection ordonnées pour des actes commis avant l’entrée en
 vigueur de la présente loi par des mineurs de moins de 15 ans prennent fin au plus
 tard lorsqu’ils atteignent l’âge de 20 ans.
-2 Les traitements spéciaux visés aux anciens art. 85 et 92 CP35 sont poursuivis sous
+2 Les traitements spéciaux visés aux anciens art. 85 et 92 CP36 sont poursuivis sous
 forme de traitement ambulatoire (art. 14) ou de placement (art. 15). Si les conditions
 d’application de ces mesures ne sont pas remplies, l’autorité d’exécution avise
 l’autorité civile compétente du canton.
@@ -1055,17 +1058,12 @@ Les cantons créent les établissements nécessaires à l’exécution du placem
 (art. 15) et de la privation de liberté (art. 27) au plus tard dix ans après l’entrée en
 vigueur de la présente loi.
 
-Section 3
+Section 2a37
+Disposition transitoire relative à la modification du 19 juin 2015
+Art. 48a
+L’art. 19, al. 2, dans sa version du 19 juin 2015, s’applique aux mineurs qui ont fait
+l’objet d’une mesure avant l’entrée en vigueur de la modification du 19 juin 2015.
 
-Référendum et entrée en vigueur
-
-Art. 49
-1 La présente loi est sujette au référendum.
-2 Elle entre en vigueur en même temps que les modifications du 13 décembre 2002
-du code pénal36 et du 21 mars 2003 du code pénal militaire37.
-3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-33
 34
 35
 36
@@ -1074,18 +1072,32 @@ du code pénal36 et du 21 mars 2003 du code pénal militaire37.
 RO 1971 777
 RO 1971 777
 RO 1971 777
-RO 2006 3459
-RO 2006 3389
+Introduite par le ch. 2 de l’annexe à la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er juil. 2016 (RO 2016 1249; FF 2012 4385).
 
 15
 
 311.1
-Date de l’entrée en vigueur: 1er janvier 200738
+
+Section 3
+
+Code pénal suisse
+
+Référendum et entrée en vigueur
+
+Art. 49
+1 La présente loi est sujette au référendum.
+2 Elle entre en vigueur en même temps que les modifications du 13 décembre 2002
+du code pénal38 et du 21 mars 2003 du code pénal militaire39.
+3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur: 1er janvier 200740
 
 38
+39
+40
 
 16
 
+RO 2006 3459
+RO 2006 3389
 ACF du 5 juil. 2006
-
-Code pénal suisse
