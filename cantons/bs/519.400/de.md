@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "519.400"
 title: "Verordnung über die Beglaubigungsgebühren sowie die Gebühren auf dem Gebiet der Einwohnerkontrolle und des Ausländerrechts"
 lang: "de"
-version: "2012-11-04"
-source: "https://www.lexfind.ch/tolv/15307/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/15309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3609"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Einwohnerkontrolle: Gebührenverordnung
 Verordnung über die Beglaubigungsgebühren sowie die
 Gebühren auf dem Gebiet der Einwohnerkontrolle und des
 Ausländerrechts 1) (GVo)
-Vom 3. Februar 2009 (Stand 4. November 2012)
+Vom 3. Februar 2009 (Stand 1. Juli 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die Verordnung über die Gebühren zum Bundesgesetz
 über die Ausländerinnen und Ausländer (Gebührenverordnung AuG,
@@ -34,8 +34,11 @@ Geltungsbereich
 Die im Bereich Bevölkerungsdienste und Migration zuständigen
 Stellen erheben für erbrachte Dienstleistungen und erlassene Verfügungen Gebühren gemäss den nachstehenden Ansätzen und Regelungen.
 2
-Für das Verzeigungsverfahren gemäss der Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren bleibt die kantonale
-Gebührenverordnung für die Strafverfolgungsbehörden vorbehalten.
+Für das polizeiliche Ermittlungsverfahren gemäss der Verordnung
+über die Durchführung des polizeilichen Ermittlungsverfahrens bei
+Vergehen und Übertretungen vom 21. Dezember 2010 bleibt die
+kantonale Gebührenverordnung für die Strafverfolgungsbehörden
+vorbehalten. 7)
 1
 
 § 2.
@@ -70,6 +73,8 @@ SG 122.200.
 SG 153.800.
 6)
 SG 153.810.
+7)
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 1)
 2)
 3)
@@ -77,7 +82,7 @@ SG 153.810.
 1
 
 519.400
-§ 2a. 7)
+§ 2a. 8)
 1
 
 Beglaubigungsgebühren
@@ -99,7 +104,7 @@ der Übereinstimmung von Bücher- und Protokollauszügen,
 Photokopien usw. mit dem Original, für die erste Seite CHF
 12
 5.a.
-für jede folgende Seite 8)
+für jede folgende Seite 9)
 CHF 4
 
 § 3.
@@ -110,8 +115,7 @@ Gebühren
 Gebühren auf dem Gebiet der Einwohnerkontrolle
 
 Die Gebühr beträgt:
-1. 9)
-Für Zeugnisse und Bescheinigungen, insbesondere
+1. 10) Für Zeugnisse und Bescheinigungen, insbesondere
 1.a)
 für die Wohnsitzbescheinigung
 CHF 20
@@ -178,10 +182,10 @@ CHF 25
 § 2a eingefügt durch RRB vom 30. 10. 2012 (wirksam seit 4. 11. 2012).
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
 -ziffern.
-9)
+10)
 § 3 Ziff. 1 in der Fassung des RRB vom 30. 10. 2012 (wirksam seit 4. 11. 2012).
-7)
 8)
+9)
 
 2
 
@@ -248,8 +252,8 @@ CHF 20
 Spruchgebühr betreffend Rekurse gegen Verfügungen des
 Untersuchungs- und des Ausschaffungsgefängnisses Basel-Stadt
 
-Für Entscheide betreffend Rekurse gegen Verfügungen des Untersuchungs- und des Ausschaffungsgefängnisses Basel-Stadt kann
-eine Spruchgebühr von CHF 20 bis CHF 100 erhoben werden.
+Für Entscheide betreffend Rekurse gegen Verfügungen des Untersuchungs- und des Ausschaffungsgefängnisses Basel-Stadt kann eine
+Spruchgebühr von CHF 20 bis CHF 100 erhoben werden.
 2
 Wenn die oder der Gebührenpflichtige die Verfügung böswillig oder
 offensichtlich leichtfertig anficht, kann ein Zuschlag bis CHF 100 erhoben werden.
@@ -290,7 +294,8 @@ je Stunde und erforderlicher Sachkenntnis
 4.
 Für Übersetzungen können die anfallenden Übersetzungshonorare berechnet werden.
 5.
-Kosten, die in einem ausländerrechtlichen Verfahren bei anderen Behörden, namentlich einer Schweizer Vertretungen
+Kosten, die in einem ausländerrechtlichen Verfahren bei
+anderen Behörden, namentlich einer Schweizer Vertretungen
 im Ausland, entstehen und der verfügenden Behörde berechnet werden, können dem Verfügungsadressaten auferlegt werden.
 
 § 9.
@@ -302,13 +307,14 @@ des Gesetzes über die Verwaltungsgebühren sowie der Verordnung
 zum Gesetz über die Verwaltungsgebühren zur Leistung eines Kostenvorschusses angehalten werden.
 2
 Die unentgeltliche Rechtspflege und der Gebührenerlass werden gemäss den Bestimmungen des Gesetzes über die Verwaltungsgebühren
-und der Verordnung zum Gesetz über die Verwaltungsgebühren gewährt.
+und der Verordnung zum Gesetz über die Verwaltungsgebühren
+gewährt.
 1
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 10) Auf
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 11) Auf
 den gleichen Zeitpunkt wird die Verordnung über die vom Kontrollbüro zu erhebenden Gebühren vom 15. Juni 1993 aufgehoben.
 
-10)
+11)
 
 4
 
