@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2015-11-01"
-source: "https://www.lexfind.ch/tolv/12439/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/12443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3099"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Steuergesetz
 640.100
 
 Gesetz über die direkten Steuern (Steuergesetz)
-Vom 12. April 2000 (Stand 1. November 2015)
+Vom 12. April 2000 (Stand 1. Juli 2016)
 Der Grosse Rat des Kantons Basel-Stadt
 beschliesst:
 
@@ -460,11 +460,13 @@ a) Grundsatz 16)
 Steuerbar sind alle Einkünfte aus privatrechtlichem oder öffentlich-rechtlichem Arbeitsverhältnis mit Einschluss der Nebeneinkünfte
 wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen,
 Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder,
-Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile. 17)
+Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und
+andere geldwerte Vorteile. 17)
 1bis
 Die von der Arbeitgeberin oder vom Arbeitgeber getragenen
 Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich
-Umschulungskosten, stellen unabhängig von deren Höhe keinen anderen geldwerten Vorteil im Sinne von Abs. 1 dar. 18)
+Umschulungskosten, stellen unabhängig von deren Höhe keinen
+anderen geldwerten Vorteil im Sinne von Abs. 1 dar. 18)
 2
 Kapitalabfindungen aus einer mit dem Arbeitsverhältnis verbundenen Vorsorgeeinrichtung oder gleichartige, der Vorsorge dienende Kapitalabfindungen des Arbeitgebers werden nach § 39 besteuert.
 1
@@ -2002,8 +2004,9 @@ Steuergesetz
 (1. Teil/3. Abschn./A.) IV. Besondere Verhältnisse, Haftung
 (1. Teil/3. Abschn./A./IV.) 1. Steuernachfolge
 § 64.
-Überträgt eine juristische Person Aktiven und Passiven auf eine andere juristische Person, sind die von ihr geschuldeten Steuern von der
-übernehmenden juristischen Person zu entrichten.
+Überträgt eine juristische Person Aktiven und Passiven auf eine
+andere juristische Person, sind die von ihr geschuldeten Steuern von
+der übernehmenden juristischen Person zu entrichten.
 1
 
 (1. Teil/3. Abschn./A./IV.) 2. Mithaftung
@@ -5644,9 +5647,10 @@ Die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches sind anwendba
 § 226.
 Zuständig für die nach diesem Gesetz zu ahndenden Steuervergehen
 sind die Strafverfolgungsbehörden im Sinne des Gesetzes betreffend
-die Wahl und Organisation der Gerichte und der richterlichen Beamtungen.
+die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 sowie des Gesetzes über
+die Einführung der Schweizerischen Strafprozessordnung. 200)
 2
-Das Verfahren richtet sich nach der kantonalen Strafprozessordnung 200).
+… 201)
 1
 
 § 223 Abs. 3 beigefügt durch GRB vom 11. 11. 2009 (wirksam seit 29. 12. 2009;
@@ -5654,8 +5658,9 @@ Ratschlag Nr. 09.0594.01, Kommissionsbericht Nr. 09.0594.02).
 § 224 Abs. 3 beigefügt durch GRB vom 11. 11. 2009 (wirksam seit 29. 12. 2009;
 Ratschlag Nr. 09.0594.01, Kommissionsbericht Nr. 09.0594.02).
 200)
-§ 226 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend ist jetzt das EG
-StPO (SG 253.100).
+Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
+201)
+Aufgehoben am 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
 198)
 
 199)
@@ -5666,7 +5671,7 @@ StPO (SG 253.100).
 
 Allgemeine Steuern
 
-Entscheide der letzten kantonalen Instanz unterliegen der Beschwerde in Strafsachen an das Bundesgericht. 201)
+Entscheide der letzten kantonalen Instanz unterliegen der Beschwerde in Strafsachen an das Bundesgericht. 202)
 3
 
 (3. Teil/B.) 5. Verjährung
@@ -5681,10 +5686,10 @@ werden.
 1
 
 4. Teil: Verhältnis zu den Einwohnergemeinden, Abgrenzung der
-Steuerhoheiten 202)
+Steuerhoheiten 203)
 (4. Teil) 1. Einkommens- und Vermögenssteuer der natürlichen
 Personen
-§ 228. 203)
+§ 228. 204)
 Der Kanton erhebt von den Steuerpflichtigen der Einwohnergemeinden Bettingen und Riehen 55% (Kantonssteuerquote) der nach
 den Bestimmungen dieses Gesetzes berechneten Einkommens- und
 Vermögenssteuer der natürlichen Personen. Den Einwohnergemeinden verbleiben 45% (Gemeindesteuerquote) zur Ausschöpfung. Auf
@@ -5705,12 +5710,12 @@ Abs. 1.
 2007; Ratschlag Nr. 07.0922.01, Kommissionsbericht Nr. 07.0922.02).
 Abschnittstitel 4. Teil in der Fassung von § 13 des Finanz- und Lastenausgleichsgesetzes vom 6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600; Ratschlag
 Nr. 03.1664.02 , Kommissionsbericht Nr. 03.1664.05 ).
-203)
+204)
 § 228 samt Titel 1. in der Fassung von § 13 des Finanz- und Lastenausgleichsgesetzes vom 6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600; Ratschlag
 Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
-201)
-
 202)
+
+203)
 
 106
 
@@ -5732,11 +5737,11 @@ Einwohnergemeinden bezahlt haben.
 Bei Verlegung des Sitzes oder der tatsächlichen Verwaltung oder bei
 Änderung der wirtschaftlichen Zugehörigkeit im Verhältnis zwischen
 der Stadt Basel und den Einwohnergemeinden Bettingen und Riehen
-oder zwischen den Gemeinden ist § 63 Abs. 3 sinngemäss anwendbar. 204)
+oder zwischen den Gemeinden ist § 63 Abs. 3 sinngemäss anwendbar. 205)
 1
 
 (4. Teil) 3. Grundstückgewinnsteuer
-§ 228b. 205)
+§ 228b. 206)
 Der Kanton erhebt auf Grundstücken natürlicher und juristischer
 Personen, die auf dem Gebiet der Einwohnergemeinden Bettingen
 und Riehen liegen, einen Anteil der nach den Bestimmungen dieses
@@ -5752,17 +5757,17 @@ Einwohnergemeinden Bettingen und Riehen ein Steuerpfandrecht
 nach § 205 zu.
 1
 
-§ 229. 206)
+§ 229. 207)
 
 § 228a samt Titel 2. eingefügt durch § 13 des Finanz- und Lastenausgleichsgesetzes vom 6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600; Ratschlag
 Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
-205)
+206)
 § 228b samt Titel 3. eingefügt durch § 13 des Finanz- und Lastenausgleichsgesetzes vom 6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600; Ratschlag
 Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
-206)
+207)
 § 229 aufgehoben durch § 13 des Finanz- und Lastenausgleichsgesetzes vom
 6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600; Ratschlag Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
-204)
+205)
 
 107
 
@@ -5787,24 +5792,24 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die direkten Steuern
 
 (5. Teil/II.) 2. Änderung des kantonalen Übertretungsstrafgesetzes
 § 232.
-§ 52 des kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 207)
+§ 52 des kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 208)
 wird aufgehoben.
 1
 
 (5. Teil/II.) 3. Änderung des Handänderungssteuergesetzes
 § 233.
-Das Gesetz über die Handänderungssteuer vom 26. Juni 1996 208) wird
-wie folgt geändert: 209)
+Das Gesetz über die Handänderungssteuer vom 26. Juni 1996 209) wird
+wie folgt geändert: 210)
 1
 
 (5. Teil) III. Übergangsbestimmungen
 
 SG 253.100.
 SG 650.100.
-209)
+210)
 § 233: Diese Änderung wird hier nicht abgedruckt.
-207)
 208)
+209)
 
 108
 
@@ -5814,13 +5819,13 @@ Steuergesetz
 
 (5. Teil/III.) 1. Wohnsitzwechsel im Verhältnis zu
 Praenumerandokantonen
-§ 233a. 210)
+§ 233a. 211)
 Bei Wechsel des steuerrechtlichen Wohnsitzes im Verhältnis zu einem Kanton mit zweijähriger Vergangenheitsbemessung (Praenumerandoveranlagung) sind für die zeitliche Bemessung und die Fälligkeit
 der Steuer die Regeln über den Wohnsitzwechsel im internationalen
 Verhältnis anwendbar.
 1
 
-(5. Teil/III.) 2. Erstmalige Anwendung des neuen Rechts 211)
+(5. Teil/III.) 2. Erstmalige Anwendung des neuen Rechts 212)
 § 234.
 Das neue Recht findet erstmals Anwendung:
 a)
@@ -5837,32 +5842,32 @@ neue Recht für die steuerpflichtige Person nicht als milder erweist.
 4
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 20. März 2002 finden erstmals Anwendung auf die Einkommenssteuer
-und den Finanzausgleich der Steuerperiode 2003. 212)
+und den Finanzausgleich der Steuerperiode 2003. 213)
 5
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 20. März 2002 finden erstmals Anwendung auf die Einkommens- und
-die Vermögenssteuer der Steuerperiode 2003. 213)
+die Vermögenssteuer der Steuerperiode 2003. 214)
 6
 Die Änderungen gemäss Grossratsbeschluss vom 13. November 2002
-finden erstmals Anwendung auf die Einkommenssteuer der Steuerperiode 2003. 214)
+finden erstmals Anwendung auf die Einkommenssteuer der Steuerperiode 2003. 215)
 1
 
 § 233a samt Titel 1. beigefügt durch GRB vom 6. 6. 2001 (wirksam seit 1. 1.
 2001, publiziert am 9. 6. 2001); dadurch wurden die bisherigen Titel 1.–6. zu
 Titel 2.–7.
-211)
+212)
 2. Titel: Durch Einfügen von § 233a samt Titel durch GRB vom 6. 6. 2001
 (wirksam seit 1. 6. 2001, publiziert am 9. 6. 2001) wurden die bisherigen Titel
 1.–6. zu Titel 2.–7.
-212)
+213)
 § 234 Abs. 4 beigefügt durch GRB vom 20. 3. 2002, angenommen in der
 Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003).
-213)
+214)
 § 234 Abs. 5 beigefügt durch GRB vom 20. 3. 2002, angenommen in der
 Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003).
-214)
+215)
 § 234 Abs. 6 beigefügt durch GRB vom 13. 11. 2002 (wirksam seit 1. 1. 2003).
-210)
+211)
 
 109
 
@@ -5875,54 +5880,54 @@ Grossratsbeschluss vom 24. Oktober 2002 transformierten «Initiative
 für eine familienfreundliche Erbschaftssteuer» treten sofort nach ihrer
 Annahme durch die Stimmbürgerinnen und Stimmbürger in Kraft.
 Entsprechend wird die Erbschafts- und Schenkungssteuer auf Erbschaften und Schenkungen zugunsten von Nachkommen, Adoptivund Pflegekindern, die nach dem Tag der Volksabstimmung anfallen,
-nicht mehr erhoben. 215)
+nicht mehr erhoben. 216)
 8
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 21. Mai 2003 finden erstmals Anwendung auf die steuerbaren Tatbestände, die sich am Tage nach Eintritt seiner Rechtskraft verwirklicht
-haben. 216)
+haben. 217)
 9
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
-22. Oktober 2003 finden erstmals Anwendung auf die steuerbaren Tatbestände, die sich am Tage nach Eintritt seiner Rechtskraft verwirklicht haben. 217)
+22. Oktober 2003 finden erstmals Anwendung auf die steuerbaren Tatbestände, die sich am Tage nach Eintritt seiner Rechtskraft verwirklicht haben. 218)
 10
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 18. Februar 2004 finden erstmals Anwendung auf die Einkommenssteuer der Steuerperiode 2005; vorbehalten bleibt die Änderung
-betreffend § 37, welche erstmals für die Steuerperiode 2004 anwendbar ist. 218)
+betreffend § 37, welche erstmals für die Steuerperiode 2004 anwendbar ist. 219)
 11
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
-21. Oktober 2004 finden erstmals Anwendung auf Umstrukturierungstatbestände, die sich ab dem 1. Juli 2004 verwirklicht haben. 219)
+21. Oktober 2004 finden erstmals Anwendung auf Umstrukturierungstatbestände, die sich ab dem 1. Juli 2004 verwirklicht haben. 220)
 12
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 14. September 2005 finden erstmals Anwendung auf die Steuern des
-Steuerjahres 2006, diejenigen zu den §§ 131 Abs. 2 und 197a mit Ein tritt ihrer Rechtskraft. 220)
+Steuerjahres 2006, diejenigen zu den §§ 131 Abs. 2 und 197a mit Ein tritt ihrer Rechtskraft. 221)
 13
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 6. Juni 2007 finden erstmals Anwendung auf die periodischen Steuern
 der Steuerperiode 2008 und für die Grundstückgewinnsteuer auf die
-Steuertatbestände, die sich im Jahre 2008 verwirklicht haben. 221)
+Steuertatbestände, die sich im Jahre 2008 verwirklicht haben. 222)
 7
 
 § 234 Abs. 7 beigefügt durch Volksabstimmung vom 9. 2. 2003 (wirksam seit
 10. 2. 2003).
 § 234 Abs. 8 beigefügt durch GRB vom 21. 5. 2003 (wirksam seit 6. 7. 2003).
-217)
+218)
 § 234 Abs. 9 beigefügt durch GRB vom 22. 10. 2003 (wirksam seit 11. 12.
 2003).
-218)
-§ 234 Abs. 10 beigefügt durch GRB vom 18. 2. 2004 (wirksam seit 4. 4. 2004).
 219)
+§ 234 Abs. 10 beigefügt durch GRB vom 18. 2. 2004 (wirksam seit 4. 4. 2004).
+220)
 § 234 Abs. 11 beigefügt durch GRB vom 21. 10. 2004 (wirksam seit 9. 12.
 2004; Ratschlag Nr. 9348).
-220)
+221)
 § 234 Abs. 12 (Nummerierung redaktionell berichtigt) beigefügt durch GRB
 vom 14. 9. 2005 (wirksam seit 30. 10. 2005; Ratschlag Nr. 04.1965.01 [9426],
 Kommissionsbericht Nr. 04.1965.02).
-221)
+222)
 § 234 Abs. 13 beigefügt durch § 13 des Finanz- und Lastenausgleichsgesetzes
 vom 6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600; Ratschlag Nr. 03.1664.02,
 Kommissionsbericht Nr. 03.1664.05).
-215)
-
 216)
+
+217)
 
 110
 
@@ -5935,15 +5940,15 @@ Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 Abs. 5, 48, 70 Abs.1 lit. c, 90 Abs. 1 und 241a sind erstmals für die Steuern des Steuerjahres 2008 und diejenigen betreffend die §§ 197a Abs.
 5 und 201 Abs. 2 erstmals ab 1. Januar 2009 anwendbar. Die übrigen
 Änderungen und Ergänzungen werden mit Eintritt der Rechtskraft
-des Grossratsbeschlusses wirksam. 222)
+des Grossratsbeschlusses wirksam. 223)
 15
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 13. Dezember 2007 finden erstmals Anwendung auf die Steuern der
 Steuerperiode 2008, sofern dieser Beschluss bis 15. Februar 2008 in
-Rechtskraft erwächst; ansonsten gelten sie erstmals für die Steuerperiode 2009. 223)
+Rechtskraft erwächst; ansonsten gelten sie erstmals für die Steuerperiode 2009. 224)
 16
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
-11. November 2009 werden erstmals wie folgt anwendbar: 224)
+11. November 2009 werden erstmals wie folgt anwendbar: 225)
 a)
 die §§ 15 Abs. 1, 49 Abs. 1 lit. a, 66 lit. h und 141 ab Eintritt der
 Rechtskraft des Grossratsbeschlusses;
@@ -5960,38 +5965,38 @@ b sowie 152 Abs. 3 für die Steuern der Steuerperiode 2011.
 Die Änderungen und Ergänzungen werden mit Eintritt der
 Rechtskraft des Grossratsbeschlusses vom 8. September 2010 wirksam. Sie gelten auch für Rekurse, die im Zeitpunkt der Inkraftsetzung
 bei der Steuerrekurskommission bereits hängig sind, für die jedoch
-noch kein Entscheid ergangen ist. 225)
+noch kein Entscheid ergangen ist. 226)
 18
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 10. November 2010 zur Einkommenssteuer betreffend § 35 Abs. 1 lit.
 h werden erstmals für die Steuerperiode 2011 anwendbar, diejenigen
 betreffend §§ 36 Abs. 1 und 2 und 239b erstmals für die Steuerperiode
-2012. 226)
+2012. 227)
 19
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 10. November 2010 zur Vermögenssteuer werden erstmals für die
-Steuerperiode 2012 anwendbar. 227)
+Steuerperiode 2012 anwendbar. 228)
 14
 
 § 234 Abs. 14 beigefügt durch GRB vom 7. 11. 2007 (wirksam seit 23. 12. 2007;
 Ratschlag Nr. 07.0922.01, Kommissionsbericht Nr. 07.0922.02).
 § 234 Abs. 15 beigefügt durch GRB vom 13. 12. 2007 (wirksam seit 3. 2. 2008;
 Ratschlag Nr. 07.1357.01, Kommissionsbericht Nr. 07.1357.02).
-224)
+225)
 § 234 Abs. 16 beigefügt durch GRB vom 11. 11. 2009 (wirksam seit 29. 12.
 2009; Ratschlag Nr. 09.0594.01, Kommissionsbericht Nr. 09.0594.02).
-225)
+226)
 § 234 Abs. 17 beigefügt durch GRB vom 8. 9. 2010 (wirksam seit 24. 10. 2010;
 Geschäftsnr. 10.0197).
-226)
+227)
 § 234 Abs. 18 beigefügt durch GRB vom 10. 11. 2010 (wirksam seit 20. 2. 2011;
 Geschäftsnr. 09.1118).
-227)
+228)
 § 234 Abs. 19 beigefügt durch GRB vom 10. 11. 2010 (wirksam seit 20. 2. 2011;
 Geschäftsnr. 09.1122).
-222)
-
 223)
+
+224)
 
 111
 
@@ -6000,72 +6005,72 @@ Geschäftsnr. 09.1122).
 Allgemeine Steuern
 
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
-10. November 2010 zur Gewinnsteuer werden erstmals für die Steuerperiode 2011 anwendbar. 228)
+10. November 2010 zur Gewinnsteuer werden erstmals für die Steuerperiode 2011 anwendbar. 229)
 21
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 2. März 2011 finden erstmals Anwendung auf die Einkommenssteuer
-der Steuerperiode 2011. 229)
+der Steuerperiode 2011. 230)
 22
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 21. September 2011 betreffend § 32 Abs. 1 lit. j werden erstmals für die
 Steuern der Steuerperiode 2012 anwendbar, die übrigen Änderungen
-und Ergänzungen mit Eintritt der Rechtskraft des Grossratsbeschlusses. 230)
+und Ergänzungen mit Eintritt der Rechtskraft des Grossratsbeschlusses. 231)
 23
 Die Änderungen gemäss Grossratsbeschluss vom 19. September
 2012 finden erstmals Anwendung auf die Steuern der Steuerperiode
-2014. 231)
+2014. 232)
 24
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
-24. Oktober 2012 232) sind erstmals für die Steuern der Steuerperiode
+24. Oktober 2012 233) sind erstmals für die Steuern der Steuerperiode
 2013 anwendbar, vorbehältlich der Änderungen und Ergänzungen zu
 den §§ 164 Abs. 2 und 171 Abs. 2 und 4, welche mit Eintritt der
-Rechtskraft des Grossratsbeschlusses wirksam werden. 233)
+Rechtskraft des Grossratsbeschlusses wirksam werden. 234)
 25
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 23. Oktober 2013 werden erstmals für die Steuern der Steuerperiode
 2014 anwendbar. Vorbehalten bleiben die Änderungen gemäss §§ 201
 bis 201b, welche für alle nach Inkrafttreten des Grossratsbeschlusses
-gestellten Erlassgesuche anwendbar sind. 234)
+gestellten Erlassgesuche anwendbar sind. 235)
 26
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
-16. September 2015 235) sind erstmals für die Steuern der Steuerperiode
-2016 anwendbar. 236)
+16. September 2015 236) sind erstmals für die Steuern der Steuerperiode
+2016 anwendbar. 237)
 27
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
-16. September 2015 237) sind erstmals für die Steuern der Steuerperiode
-2016 anwendbar. 238)
+16. September 2015 238) sind erstmals für die Steuern der Steuerperiode
+2016 anwendbar. 239)
 20
 
 § 234 Abs. 20 beigefügt durch GRB vom 10. 11. 2010 (wirksam seit 26. 12.
 2010; Geschäftsnr. 10.0902).
-229)
+230)
 § 234 Abs. 21 beigefügt durch GRB vom 2. 3. 2011 (wirksam seit 17. 4. 2011;
 Geschäftsnr. 10.1642).
-230)
+231)
 § 234 Abs. 22 beigefügt durch GRB vom 21. 9. 2011 (wirksam seit 6. 11. 2011;
 Geschäftsnr. 11.0152).
-231)
+232)
 § 234 Abs. 23 beigefügt durch GRB vom 19. 9. 2012 (wirksam seit 4. 11. 2012;
 Geschäftsnr. 12.0472).
-232)
-Datum redaktionell berichtigt.
 233)
+Datum redaktionell berichtigt.
+234)
 § 234 Abs. 24 (Nummerierung redaktionell berichtigt) beigefügt durch GRB
 vom 24. 10. 2012 (wirksam seit 9. 12. 2012; Geschäftsnr. 12.0895).
-234)
+235)
 § 204 Abs. 25 beigefügt durch GRB vom 23. 10. 2013 (wirksam seit 8. 12.
 2013; Geschäftsnr. 13.0779).
-235)
-GRB I.
 236)
-Eingefügt am 16. September 2015, wirksam seit 1. November 2015 (KB
-19.09.2015)
+GRB I.
 237)
-GRB II.
-238)
 Eingefügt am 16. September 2015, wirksam seit 1. November 2015 (KB
 19.09.2015)
-228)
+238)
+GRB II.
+239)
+Eingefügt am 16. September 2015, wirksam seit 1. November 2015 (KB
+19.09.2015)
+229)
 
 112
 
@@ -6073,13 +6078,13 @@ Eingefügt am 16. September 2015, wirksam seit 1. November 2015 (KB
 
 Steuergesetz
 
-(5. Teil/III.) 3. Kapitalversicherungen mit Einmalprämie 239)
+(5. Teil/III.) 3. Kapitalversicherungen mit Einmalprämie 240)
 § 235.
 § 21 Abs. 1 lit. a ist auf Kapitalversicherungen mit Einmalprämie anwendbar, die nach dem 31. Dezember 1998 abgeschlossen wurden.
 1
 
 (5. Teil/III.) 4. Kantonale Alters- und
-Hinterlassenenversicherung 240)
+Hinterlassenenversicherung 241)
 § 236.
 Die Leistungen der kantonalen Alters- und Hinterlassenenversicherung sind zu 60 Prozent steuerbar.
 2
@@ -6088,10 +6093,10 @@ Kapitalleistungen im Sinne von § 39 steuerbar und unterliegen einem
 Steuerabzug an der Quelle von 3 Prozent. Der Steuerabzug tritt an die
 Stelle der im ordentlichen Verfahren zu veranlagenden Steuer. Die
 Bestimmungen über das Verfahren und den Bezug der Quellensteuer
-gelten sinngemäss. 241)
+gelten sinngemäss. 242)
 1
 
-(5. Teil/III.) 5. Berufliche Vorsorge 242)
+(5. Teil/III.) 5. Berufliche Vorsorge 243)
 § 237.
 
 a) Renten
@@ -6113,18 +6118,18 @@ zum vollen Betrag in den übrigen Fällen.
 3. Titel: Durch Einfügen von § 233a samt Titel durch GRB vom 6. 6. 2001
 (wirksam seit 1. 6. 2001, publiziert am 9. 6. 2001) wurden die bisherigen Titel
 1.–6. zu Titel 2.–7.
-240)
+241)
 4. Titel: Durch Einfügen von § 233a samt Titel durch GRB vom 6. 6. 2001
 (wirksam seit 1. 6. 2001, publiziert am 9. 6. 2001) wurden die bisherigen Titel
 1.–6. zu Titel 2.–7.
-241)
+242)
 § 236 Abs. 2 beigefügt durch § 30 Ziff. 3 des Auflösungsgesetzes KAHV vom
 9. 5. 2007 (wirksam seit 10. 7. 2007, SG 832.150; Ratschlag Nr. 05.1927.02, Kommissionsbericht Nr. 05.1927.03).
-242)
+243)
 5. Titel: Durch Einfügen von § 233a samt Titel durch GRB vom 6. 6. 2001
 (wirksam seit 1. 6. 2001, publiziert am 9. 6. 2001) wurden die bisherigen Titel
 1.–6. zu Titel 2.–7.
-239)
+240)
 
 113
 
@@ -6159,13 +6164,13 @@ hat und die Altersleistungen vor dem 1. Januar 2002 zu laufen begonnen haben ode
 1
 
 (5. Teil/III.) 6. Steuerfuss
-§ 239a. 243)
+§ 239a. 244)
 Für die Steuerperiode 2003 beträgt die jährliche Einkommenssteuer
 97 Prozent der einfachen Steuer gemäss § 36.
 1
 
 (5. Teil/III.) 6a. Einkommenssteuersatz
-§ 239b. 244)
+§ 239b. 245)
 Die einfache Steuer auf dem steuerbaren Einkommen wird für die
 Steuerperiode 2012:
 a)
@@ -6186,10 +6191,10 @@ Von CHF 100 bis CHF 400'000: CHF 23 je CHF 100
 § 239a samt 6. Titel eingefügt durch GRB vom 20. 3. 2002, angenommen in
 der Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003); dadurch
 wurden die bisherigen Titel 6. und 7. zu 7. und 8.
-244)
+245)
 § 239b samt Titel 6a eingefügt durch GRB vom 10. 11. 2010 (wirksam seit 20.
 2. 2011; Geschäftsnr. 09.1118).
-243)
+244)
 
 114
 
@@ -6202,7 +6207,7 @@ bb)
 Die Steuersätze der ersten Tarifstufe der Tarife A und B gemäss Abs.
 1 nehmen für die weiteren Steuerperioden in einem ersten Schritt um
 0.5 Prozentpunkte auf 22.5 Prozent und in einem weiteren Schritt um
-0.25 Prozentpunkte auf 22.25 Prozent ab, jeweils wenn 245)
+0.25 Prozentpunkte auf 22.25 Prozent ab, jeweils wenn 246)
 a)
 das Wachstum des realen Bruttoinlandprodukts der Schweiz
 während des Zeitraums vom vierten Quartal des Vorvorjahres bis zum dritten Quartal des Kalenderjahres vor der jeweiligen Steuerperiode gemäss den vom Staatssekretariat für
@@ -6215,12 +6220,12 @@ mindestens einen Promillepunkt unter dem zulässigen Wert
 gemäss § 4 Abs. 1 des Finanzhaushaltsgesetzes lag.
 2
 
-(5.Teil/III.) 6b. Ausgleich der kalten Progression 246)
-§ 239c. 247)
-Für die Steuerperiode 2014 erfolgt der Ausgleich der kalten Progression nach Massgabe der vom 30. Juni 2008 bis 30. Juni 2013 eingetretenen Teuerung. 248)
+(5.Teil/III.) 6b. Ausgleich der kalten Progression 247)
+§ 239c. 248)
+Für die Steuerperiode 2014 erfolgt der Ausgleich der kalten Progression nach Massgabe der vom 30. Juni 2008 bis 30. Juni 2013 eingetretenen Teuerung. 249)
 1
 
-(5. Teil/III.) 7. Steuerermässigungen 249)
+(5. Teil/III.) 7. Steuerermässigungen 250)
 § 240.
 
 a) Bezüger und Bezügerinnen von Renten der eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung
@@ -6236,18 +6241,18 @@ für die Steuerperiode 2004 um 300 Franken,
 
 § 239b Abs. 2: Für die Steuerperiode 2014 beträgt der Steuersatz der ersten
 Tarifstufe für die ordentliche Veranlagung der Einkommenssteuer der natürlichen Personen 22.25 % (RRB vom 10. 12. 2013).
-246)
-Titel 6b eingefügt durch GRB vom 23. 10. 2013 (wirksam seit 8. 12. 2013; Geschäftsnr. 13.0779).
 247)
-§ 239c eingefügt durch GRB vom 23. 10. 2013 (wirksam seit 8. 12. 2013; Ge schäftsnr. 13.0779).
+Titel 6b eingefügt durch GRB vom 23. 10. 2013 (wirksam seit 8. 12. 2013; Geschäftsnr. 13.0779).
 248)
+§ 239c eingefügt durch GRB vom 23. 10. 2013 (wirksam seit 8. 12. 2013; Ge schäftsnr. 13.0779).
+249)
 § 239c: Für die Steuerperiode 2014 ist hinsichtlich der Einkommenssteuer
 der natürlichen Personen kein Ausgleich der kalten Progression vorgenommen worden (RRB vom 17. 12. 2013, KtBl 2013 2157).
-249)
+250)
 7. Titel: Durch Einfügen von § 233a samt Titel wurden die bisherigen Titel 1.–
 6. zu Titel 2.–7., durch Einfügen von § 239a samt Titel wurden die bisherigen
 Titel 6. und 7. zu Titel 7. und 8.
-245)
+246)
 
 115
 
@@ -6277,18 +6282,18 @@ Bei Dauer der Steuerpflicht nur während eines Teils der Steuerperiode wird die 
 1
 
 (5. Teil/III.) 7a. Rentenversicherungen
-§ 241a. 250)
+§ 241a. 251)
 Rentenversicherungen und ähnliche Forderungen auf periodische
 Leistungen, bei denen die Leistungen im Zeitpunkt der Steuerbemessung bereits laufen, unterliegen der Vermögenssteuer nicht, sofern sie
 vor dem 1. Januar 2008 abgeschlossen worden sind.
 1
 
 (5. Teil/III.) 8. Gewinnsteuersatz
-§ 241b. 251)
+§ 241b. 252)
 Der maximale Steuersatz der Gewinnsteuer gemäss § 76 Abs. 3 beträgt für die erste Steuerperiode, für die der Grossratsbeschluss vom
 13. Dezember 2007 erstmals zur Anwendung kommt, 23 Prozent.
 2
-Er beträgt für die Steuerperiode 2011 21 Prozent. 252)
+Er beträgt für die Steuerperiode 2011 21 Prozent. 253)
 1
 
 § 241a samt Titel 7a eingefügt durch GRB vom 7. 11. 2007 (wirksam seit 23.
@@ -6297,12 +6302,12 @@ Er beträgt für die Steuerperiode 2011 21 Prozent. 252)
 2008; Ratschlag Nr. 07.1357.01, Kommissionsbericht Nr. 07.1357.02); dadurch
 wurden die bisherigen Titel 8. (vor § 242) und 9. (vor § 242a) zu Titeln 9. und
 10.
-252)
+253)
 § 241b Abs. 2 beigefügt durch GRB vom 10. 11. 2010 (wirksam seit 26. 12.
 2010; Geschäftsnr. 10.0902).
-250)
-
 251)
+
+252)
 
 116
 
@@ -6311,7 +6316,7 @@ Steuergesetz
 640.100
 
 Er nimmt für zwei weitere Steuerperioden um jeweils 0,5 Prozentpunkte ab, wenn
-a) 253) das Wachstum des realen Bruttoinlandprodukts der Schweiz
+a) 254) das Wachstum des realen Bruttoinlandprodukts der Schweiz
 gemäss den vom Staatssekretariat für Wirtschaft veröffentlichten Quartalsschätzungen in dem der jeweiligen Steuerperiode vorangegangen Kalenderjahr nicht in zwei aufeinanderfolgenden Quartalen negativ war und
 b)
 die Nettoschuldenquote des Kantons am 31. Dezember des
@@ -6319,7 +6324,7 @@ der jeweiligen Steuerperiode vorangegangenen Kalenderjahrs mindestens einen Prom
 Wert gemäss § 4 Abs. 1 des Finanzhaushaltsgesetzes lag.
 3
 
-(5. Teil/III.) 9. Gemischte Beteiligungsgesellschaften 254)
+(5. Teil/III.) 9. Gemischte Beteiligungsgesellschaften 255)
 § 242.
 Kapitalgewinne auf Beteiligungen sowie der Erlös aus dem Verkauf
 von zugehörigen Bezugsrechten werden bei der Berechnung des Nettoertrags nach § 77 nicht berücksichtigt, wenn die betreffenden Beteiligungen schon vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren und die erwähnten Gewinne vor
@@ -6330,11 +6335,11 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 
 § 241b Abs. 3 beigefügt durch GRB vom 10. 11. 2010 (wirksam seit 26. 12.
 2010; Geschäftsnr. 10.0902). Für die Steuerperiode 2012 beträgt der maximale Gewinnsteuersatz für ordentlich steuerbare Kapitalgesellschaften und Genossenschaften 20.5% (RRB vom 24. 1. 2012). Ab Steuerperiode 2013 beträgt der maximale Gewinnsteuersatz für ordenltich steuerbare Kapitalgesellschaften und Genossenschaften 20.0% (RRB vom 12. 3. 2013).
-254)
+255)
 9. Titel: Durch Einfügen von § 233a samt Titel wurden die bisherigen Titel 1.–
 6. zu Titel 2.–7.; durch Einfügen von § 239a samt Titel wurden die bisherigen
 Titel 6. und 7. zu Titel 7. und 8.; durch Einfügen von § 241b wurden die bisherigen Titel 8. (vor § 242) und 9. (vor § 242a) zu Titeln 9. und 10.
-253)
+254)
 
 117
 
@@ -6358,19 +6363,19 @@ mindestens 20 Prozent am Grund- oder Stammkapital anderer Gesellschaften, die vo
 doch kann diese Abrechnung auf Antrag hin unterbleiben, sofern diese Beteiligungen nicht vor dem 1. Januar 2007 veräussert werden. Werden sie vor diesem Zeitpunkt veräussert, so wird auf den stillen Reserven zum Zeitpunkt der Statusänderung eine Jahressteuer von 15 Prozent erhoben; Abzüge werden keine gewährt.
 3
 
-(5. Teil/III.) 10. … 255)
-§ 242a. 256)
-§ 242b. 257)
+(5. Teil/III.) 10. … 256)
+§ 242a. 257)
+§ 242b. 258)
 
 10. Titel (ursprünglich 9. Titel) aufgehoben durch § 13 des Finanz- und Las tenausgleichsgesetzes vom 6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600;
 Ratschlag Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
-256)
+257)
 § 242a (beigefügt durch GRB vom 20. 3. 2002) aufgehoben durch § 13 des Finanz- und Lastenausgleichsgesetzes vom 6. 6. 2007 (wirksam seit 1. 1. 2008,
 SG 170.600; Ratschlag Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
-257)
+258)
 § 242b (beigefügt durch GRB vom 20. 3. 2002) aufgehoben durch § 13 des Fi nanz- und Lastenausgleichgesetzes vom 6. 6. 2007 (wirksam seit 1. 1. 2008, SG
 170.60; Ratschlag Nr. 03.1664.02, KommissionsberichtNr. 03.1664.05
-255)
+256)
 
 118
 
