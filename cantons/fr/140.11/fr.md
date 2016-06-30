@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/22176/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/22177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "pdf"
 ---
@@ -171,6 +171,23 @@ réitérées par leurs auteurs lors de l’assemblée.
 3 La proposition ou la question ainsi que la réponse du conseil communal
 sont inscrites dans le procès-verbal. Sur demande, le citoyen concerné en
 reçoit copie.
+Art. 8a
+
+Scrutin secret (art. 18 al. 2 LCo)
+
+1 Lorsque le vote se déroule au scrutin secret, les éléments suivants sont
+
+relevés et inscrits dans le procès-verbal :
+a) nombre de citoyens présents au moment du vote ;
+b) nombre de bulletins de vote distribués ;
+c) nombre de bulletins de vote rentrés ;
+d) nombre de bulletins de vote nuls ;
+e) nombre de bulletins de vote blancs ;
+f) nombre de bulletins de vote énonçant « oui » ;
+g) nombre de bulletins de vote énonçant « non ».
+2 Le bulletin de vote énonçant « abstention » est considéré comme un
+bulletin blanc.
+3 Le président proclame immédiatement le résultat du vote.
 Art. 9
 
 Election (art. 19 LCo)
@@ -179,7 +196,14 @@ Lorsque le nombre des membres d’une commission relevant de la
 compétence de l’assemblée communale ne découle pas de la loi ou d’un
 règlement de portée générale, l’assemblée détermine ce nombre avant de
 procéder à l’élection.
+
+4
+
+Communes – R
+
 Art. 9a
+
+140.11
 
 b) Candidatures
 
@@ -203,16 +227,7 @@ Art. 9c
 d) Scrutin de liste
 aa) Dispositions communes
 1 Seules les personnes dont la candidature a été annoncée sont éligibles.
-
-4
-
-Communes – R
-
-140.11
-
-2
-
-Lorsque le nombre de candidatures dépasse le nombre de sièges à
+2 Lorsque le nombre de candidatures dépasse le nombre de sièges à
 pourvoir, seuls des bulletins blancs contenant autant de lignes que de sièges
 à pourvoir peuvent être distribués.
 3 En cas de nombre de candidatures égal ou inférieur au nombre de sièges à
@@ -232,7 +247,15 @@ e) nombre de bulletins valables ;
 f) majorité absolue de bulletins valables ;
 g) noms des personnes candidates ayant obtenu des voix dans l’ordre et
 avec l’indication de leur nombre de voix.
+
+5
+
+Communes – R
+
+140.11
+
 2 La présidence proclame élues les personnes qui ont obtenu la majorité
+
 absolue.
 3 Lorsque trop de personnes candidates obtiennent la majorité absolue, sont
 élues celles qui comptabilisent le nombre le plus élevé de voix.
@@ -251,14 +274,7 @@ Elles peuvent être remplacées par une autre personne candidate.
 4 Lorsque le nombre de candidatures résultant de l’alinéa 2 et, le cas
 échéant, de l’alinéa 3 est égal ou inférieur au nombre des sièges encore à
 pourvoir, les personnes candidates sont proclamées élues sans scrutin.
-
-5
-
-Communes – R
-
 Art. 9f
-
-140.11
 
 dd) Deuxième tour d’élection
 
@@ -292,7 +308,13 @@ Procès-verbal (art. 22 LCo)
 a) Enregistrement en vue de la rédaction
 
 …
+6
+
+Communes – R
+
 Art. 13
+
+140.11
 
 b) Publicité du procès-verbal (art. 22 LCo)
 
@@ -311,12 +333,6 @@ Art. 14
 Mode de procéder en assemblée (art. 24 LCo)
 a) Entrée en matière
 L’assemblée vote en premier lieu, le cas échéant, les propositions de nonentrée en matière ou de renvoi.
-6
-
-Communes – R
-
-140.11
-
 Art. 14bis b) Délibérations
 1 Lorsqu’un projet a été examiné par une commission, la parole est donnée
 au président ou au rapporteur de la commission ; le cas échéant, le
@@ -326,7 +342,6 @@ lorsqu’il n’y a pas de commission.
 3 Pour le budget et les comptes, le représentant du conseil communal
 s’exprime le premier ; le président ou le rapporteur de la commission
 financière donne ensuite le préavis de celle-là.
-
 Art. 14ter c) Rapport de minorité
 Lorsqu’un projet a été examiné par une commission et qu’une proposition
 minoritaire obtient au moins les deux cinquièmes des voix, la minorité peut
@@ -338,12 +353,19 @@ d) Ordre des votes
 
 1 La proposition du conseil communal est soumise en premier au vote.
 2 Lorsque la proposition du conseil communal obtient la majorité des voix,
-
 les autres propositions ne sont plus soumises à l’assemblée.
 3 Lorsque la proposition du conseil communal n’obtient pas la majorité des
 voix, on vote selon la même procédure d’abord sur la proposition de la
 commission et, le cas échéant, sur les autres propositions.
+
+7
+
+Communes – R
+
+140.11
+
 4 Les communes peuvent toutefois, par un règlement de portée générale,
+
 prescrire un ordre des votes différent.
 2. Conseil général
 Art. 15a
@@ -355,13 +377,6 @@ nombre de membres que compterait ce dernier, dans les limites fixées par la
 loi.
 2 Le scrutin populaire doit avoir lieu au moins six mois avant les élections
 du renouvellement intégral.
-
-7
-
-Communes – R
-
-140.11
-
 Art. 15b
 
 b) Demande émanant du dixième des citoyens actifs
@@ -396,6 +411,12 @@ d) Demande émanant du conseil communal
 
 Si le conseil communal décide de soumettre au corps électoral la question
 de l’introduction du conseil général, il publie sa décision dans la Feuille
+8
+
+Communes – R
+
+140.11
+
 officielle en indiquant la date de la votation populaire ; celle-ci doit avoir
 lieu au plus tard dans les cent huitante jours à compter de cette publication.
 Art. 16
@@ -406,28 +427,21 @@ a) ...
 groupes représentés au conseil général.
 2 Les présidents des partis ou groupes présentent au bureau, par écrit, leurs
 propositions de candidats.
-
 Art. 17
 ...
 
 b) Organisation
 
-8
-
-Communes – R
-
 Art. 18
-
-140.11
 
 c) Rapport de minorité
 
 ...
 Art. 19
-…
 
 Elections (art. 46 LCo)
 
+…
 Art. 20 et 21
 ...
 Art. 22
@@ -435,28 +449,39 @@ Art. 22
 Renvoi (art. 51bis LCo)
 
 1 Pour le reste, les dispositions des articles 2 et 3 ainsi que 6 à 15 du présent
-
 règlement sont applicables par analogie au conseil général.
 2 Les tâches dévolues au conseil communal par l’article 13 sont exercées
 par le bureau.
+
 Art. 23
-
 Referendum (art. 52 LCo)
-
 Lorsque la totalité des dépenses d’investissement ne peut pas être couverte
 par le bénéfice du budget de fonctionnement, chacune des décisions
 d’investissement est soumise au referendum facultatif.
-Art. 23a Suppression du conseil général (art. 53 LCo)
+Art. 23a
+
+Suppression du conseil général (art. 53 LCo)
+
 La procédure prévue aux articles 15b et 15c du présent règlement
 s’applique par analogie à la demande du dixième des citoyens actifs tendant
 à la suppression du conseil général.
+
+9
+
+Communes – R
+
+140.11
+
 3. Conseil communal
 Art. 24
+…
 
 Devoir d’information (art. 60 al. 3 let. j LCo)
 
-…
-Art. 24a Règlement d’organisation (art. 61 LCo)
+Art. 24a
+
+Règlement d’organisation (art. 61 LCo)
+
 Le règlement d’organisation régit au moins les questions suivantes, en
 accord avec la loi sur la protection des données :
 a) délibérations du conseil communal : présentation des dossiers,
@@ -466,12 +491,6 @@ des dossiers hors des locaux communaux, prise de photocopies ;
 c) tenue des procès-verbaux : clarification des rôles en relation avec la
 rédaction, résumé des prises de position, récusation, modalités de
 correction ;
-9
-
-Communes – R
-
-140.11
-
 d) consultation des procès-verbaux : lieu de consultation, conditions de
 transmission par voie électronique ;
 e) répartition des affaires : constitution et attribution des dicastères,
@@ -494,33 +513,34 @@ a) Intérêt spécial
 A un intérêt spécial à une affaire celui pour qui elle a un effet direct, en
 particulier d’ordre financier, notamment la personne partie à un acte
 juridique lorsque l’autre partie est la commune.
-Art. 26
-b) Rapport étroit de parenté
-Il y a rapport étroit de parenté (parenté de sang ou d’adoption) :
-a) dans tous les cas de parenté en ligne directe ;
-b) dans la parenté en ligne collatérale jusqu’au deuxième degré
-inclusivement.
-
-Art. 27
-c) Rapport étroit d’alliance
-Le rapport d’alliance est étroit jusqu’au deuxième degré inclusivement.
-Art. 28
-
-d) Rapport étroit d’obligation ou de dépendance
-
-Il y a rapport étroit d’obligation ou de dépendance, notamment :
-a) entre le curateur et la personne protégée par une curatelle ;
-b) …
-c) …
-d) entre personnes qui vivent dans le même ménage.
 
 10
 
 Communes – R
 
-Art. 29
+Art. 26
 
 140.11
+
+b) Rapport étroit de parenté
+
+Il y a rapport étroit de parenté (parenté de sang ou d’adoption) :
+a) dans tous les cas de parenté en ligne directe ;
+b) dans la parenté en ligne collatérale jusqu’au deuxième degré
+inclusivement.
+Art. 27
+
+c) Rapport étroit d’alliance
+
+Le rapport d’alliance est étroit jusqu’au deuxième degré inclusivement.
+Art. 28
+d) Rapport étroit d’obligation ou de dépendance
+Il y a rapport étroit d’obligation ou de dépendance, notamment :
+a) entre le curateur et la personne protégée par une curatelle ;
+b) …
+c) …
+d) entre personnes qui vivent dans le même ménage.
+Art. 29
 
 e) Décision sur l’obligation de se récuser
 
@@ -531,29 +551,32 @@ e) Décision sur l’obligation de se récuser
 son ensemble, toutefois sans l’intéressé, a qualité pour décider de
 l’obligation de se récuser.
 Art. 30
-
 f) Sortie de la salle de séance
-
 1 La personne récusée doit quitter la salle de séance avant toute délibération
-
 sur l’objet qui la concerne.
 2 ...
 Art. 31
-
 g) Mention au procès-verbal
-
 Le procès-verbal mentionne les noms des personnes récusées et les motifs
 de leur récusation.
 Art. 32
-
 Procès-verbal (art. 66 LCo)
-
 Le procès-verbal d’une séance du conseil communal doit être mis à
 disposition des conseillers avant la séance suivante ou bien lu au début de
 celle-ci.
+
+11
+
+Communes – R
+
 Art. 33
+
+140.11
+
 Consultation des étrangers (art. 67 LCo)
+
 1 Lorsqu’un objet dont s’occupe une commission communale concerne les
+
 étrangers, le conseil communal peut adjoindre un étranger à la commission
 ou, si la commission n’est constituée que pour cet objet, désigner un
 étranger comme membre de la commission.
@@ -568,27 +591,19 @@ Entrée en fonction (art. 77 LCo)
 a) Secrétaire
 Le secrétaire sortant remet à son successeur les documents commis à sa
 garde et l’informe sur le classement des dossiers et la tenue des archives.
-
-11
-
-Communes – R
-
 Art. 35
-
-140.11
-
 b) Caissier
-
 1 Lorsque le caissier quitte sa fonction, le conseil communal procède ou fait
-
 procéder à une remise de caisse et fait dresser un inventaire des documents
 qui sont remis au nouveau caissier.
 2 Les documents non remis au successeur sont répertoriés et intégrés aux
 archives communales.
-
 Art. 36
+
 c) Remise de caisse
+
 1 Toute remise de caisse fait l’objet d’un procès-verbal, lequel mentionne
+
 au moins :
 a) les noms des personnes présentes, le lieu et la date de la remise ;
 b) le solde en caisse et celui du compte de chèques postaux ;
@@ -597,13 +612,18 @@ d) la balance intermédiaire.
 L’inventaire des documents est joint au procès-verbal.
 2 Le procès-verbal signé est communiqué au caissier sortant, au nouveau
 caissier, au Service des communes (ci-après : le Service) et au préfet.
+
 Art. 37
-
 d) Avis d’entrée en fonction
-
 La commune avise le Service et le préfet de l’entrée en fonction du
 secrétaire et du caissier.
+12
+
+Communes – R
+
 Art. 38
+
+140.11
 
 Récusation du secrétaire (art. 79 LCo)
 
@@ -627,12 +647,6 @@ b) Retraits de fonds
 
 de retrait d’avoirs bancaires et de remboursement de placements. Dans tous
 les cas, l’ordre de retrait ou de remboursement doit porter la signature d’un
-12
-
-Communes – R
-
-140.11
-
 membre du conseil communal et d’un collaborateur de l’administration ;
 pour des montants de minime importance, dont le seuil est fixé dans le
 règlement d’organisation, la double signature peut être le fait de deux
@@ -650,6 +664,13 @@ Art. 42
 d) Directives du conseil communal
 Pour le reste, le conseil communal fixe pour le caissier, au début de chaque
 législature, les directives en matière de perceptions et de paiements.
+
+13
+
+Communes – R
+
+140.11
+
 CHAPITRE IV
 Administration de la commune
 Art. 42a
@@ -666,22 +687,11 @@ principales décisions du conseil communal, les travaux importants de
 l’administration communale, les collaborations intercommunales et les
 éventuels établissements communaux.
 3 L’article 42b est en outre réservé.
-Art. 42b
-
-b) Site Internet
-
+Art. 42b b) Site Internet
 1 Les communes disposent, seules ou en commun avec d’autres, d’un site
-
 Internet sur lequel elles publient et mettent à jour au moins les informations
 et documents mentionnés à l’alinéa 2.
 2 Les sites Internet des communes contiennent notamment :
-
-13
-
-Communes – R
-
-140.11
-
 a) une information générale sur les principaux organes de la commune et
 leur composition, ainsi que sur l’administration communale ;
 b) les dates, heures, lieux et ordre du jour des séances de l’organe
@@ -698,6 +708,12 @@ g) les documents relatifs aux droits d’initiative et de referendum en
 matière communale qui sont publiés dans la Feuille officielle, ainsi que
 les documents analogues des associations de communes dont la
 commune est membre ;
+14
+
+Communes – R
+
+140.11
+
 h) les bulletins d’information communaux ;
 i) les postes mis au concours.
 3 Les communes qui ne disposent pas d’un site Internet transmettent à la
@@ -707,35 +723,25 @@ documents mentionnés à l’alinéa 2.
 sécurité des données personnelles ; au besoin, l’autorité cantonale ou
 communale de protection des données édicte des directives relatives à la
 protection des données sur Internet.
-Art. 42c c) Droit d’accès
+Art. 42c
+
+c) Droit d’accès
+
 1 Les dispositions de l’ordonnance du 14 décembre 2010 sur l’accès aux
+
 documents (OAD) sont applicables aux communes, dans les limites fixées
 par son article 1.
 2 Les articles 42d et 42g du présent règlement sont en outre réservés.
-Art. 42d
 
-d) Règlement communal
-
+Art. 42d d) Règlement communal
 1 Les communes édictent au besoin des dispositions de portée générale sur
-
 l’information du public et le droit d’accès aux documents ; celles-ci
 peuvent prévoir :
 a) l’organisation des activités d’information au sein de la commune ;
-14
-
-Communes – R
-
-140.11
-
-b)
-c)
-d)
-e)
-
-la mise en place d’un système d’accréditation ;
-les modalités d’exercice du droit d’accès ;
-la répartition de la compétence de traiter les demandes d’accès ;
-la mise en place d’un organe communal de mise en œuvre du droit
+b) la mise en place d’un système d’accréditation ;
+c) les modalités d’exercice du droit d’accès ;
+d) la répartition de la compétence de traiter les demandes d’accès ;
+e) la mise en place d’un organe communal de mise en œuvre du droit
 d’accès.
 2 A défaut d’un tel règlement, la compétence d’informer au sein de la
 commune est régie par les articles 42e à 42g, applicables à titre de droit
@@ -749,42 +755,34 @@ sur les affaires communales incombe :
 a) de manière générale, au syndic ;
 b) pour les affaires relevant de leur dicastère, aux membres du conseil
 communal.
-2 Toutefois :
-a) pour les affaires du conseil général, cette responsabilité incombe à la
-présidence ou à une autre personne désignée à cet effet par le bureau ;
-b) pour les commissions communales, cette responsabilité incombe à leur
-présidence ;
-c) pour les établissements communaux, à la présidence de leur organe
-directeur.
-Art. 42f
 
-b) Réponses aux demandes de renseignements
-
-1
-
-Les réponses aux demandes de renseignements sont fournies par le
-secrétaire communal et l’administration communale lorsqu’elles portent sur
-des questions d’ordre technique ou administratif ou lorsqu’elles relèvent de
-leur compétence décisionnelle.
-2 Dans les autres cas, les règles de compétence définies à l’article 42e sont
-applicables.
-Art. 42g
-
-c) Réponses aux demandes d’accès à un document
-
-1
-
-La commune saisie d’une demande d’accès à un document officiel
-détermine si elle est compétente pour y répondre ; les articles 17 et 18 de
-l’ordonnance du 14 décembre 2010 sur l’accès aux documents (OAD) sont
-applicables.
-2 Les demandes qui doivent être traitées par les communes le sont :
 15
 
 Communes – R
 
 140.11
 
+2 Toutefois :
+
+a) pour les affaires du conseil général, cette responsabilité incombe à la
+présidence ou à une autre personne désignée à cet effet par le bureau ;
+b) pour les commissions communales, cette responsabilité incombe à leur
+présidence ;
+c) pour les établissements communaux, à la présidence de leur organe
+directeur.
+Art. 42f b) Réponses aux demandes de renseignements
+1 Les réponses aux demandes de renseignements sont fournies par le
+secrétaire communal et l’administration communale lorsqu’elles portent sur
+des questions d’ordre technique ou administratif ou lorsqu’elles relèvent de
+leur compétence décisionnelle.
+2 Dans les autres cas, les règles de compétence définies à l’article 42e sont
+applicables.
+Art. 42g c) Réponses aux demandes d’accès à un document
+1 La commune saisie d’une demande d’accès à un document officiel
+détermine si elle est compétente pour y répondre ; les articles 17 et 18 de
+l’ordonnance du 14 décembre 2010 sur l’accès aux documents (OAD) sont
+applicables.
+2 Les demandes qui doivent être traitées par les communes le sont :
 a) par l’administration communale, lorsqu’elles ne soulèvent pas de
 difficultés particulières au sens de l’article 8 OAD ;
 b) conformément aux règles de compétence définies à l’article 42e, dans
@@ -807,6 +805,12 @@ Enregistrement des documents relatifs à la collaboration avec
 des tiers (art. 84 bis LCo)
 1 Le registre des documents de collaboration est organisé selon les chapitres
 de la classification fonctionnelle des comptes communaux ou selon les
+16
+
+Communes – R
+
+140.11
+
 dicastères du conseil communal. Il indique notamment, pour chaque objet,
 la tâche concernée, le ou les partenaires de la commune, la forme juridique
 de la collaboration, l’engagement financier de la commune, y compris les
@@ -828,13 +832,6 @@ la comptabilité ;
 d) publicité : le budget et les comptes sont publiés ;
 e) unité : un seul budget et un seul compte doivent consigner toutes les
 dépenses et toutes les recettes de la commune ;
-
-16
-
-Communes – R
-
-140.11
-
 f) clarté : chaque rubrique de la comptabilité doit être libellée de façon
 intelligible et non équivoque ;
 g) exactitude : les montants inscrits au budget doivent être estimés
@@ -853,10 +850,20 @@ k) spécialité qualitative : un crédit ne peut être affecté qu’au but pour
 lequel il est octroyé ;
 l) spécialité quantitative : une dépense ne peut être engagée que jusqu’à
 concurrence du montant arrêté dans le budget ;
+17
+
+Communes – R
+
+140.11
+
 m) spécialité temporelle : un crédit budgétaire non utilisé est périmé à la
 fin de l’exercice comptable.
-Art. 43b b) Pièces justificatives
+Art. 43b
+
+b) Pièces justificatives
+
 1 Chaque opération comptable doit être fondée sur une pièce justificative
+
 écrite, munie du visa de contrôle de la personne compétente.
 2 A défaut de précision dans le règlement d’organisation, la pièce doit être
 visée par le conseiller communal chargé du dicastère concerné.
@@ -876,12 +883,6 @@ Pour ce dernier, le plan financier précise, pour les charges :
 – les propres charges communales ;
 b) les rendements fiscaux, en tenant compte des dernières statistiques
 fiscales disponibles ;
-17
-
-Communes – R
-
-140.11
-
 c) les investissements et leurs conséquences financières sur le compte de
 fonctionnement pour la période considérée, à savoir les intérêts, les
 amortissements et les éventuelles charges d’exploitation ;
@@ -901,7 +902,14 @@ Budget (art. 87 et 88 LCo)
 a) Contenu et équilibre
 
 ...
+
+18
+
+Communes – R
+
 Art. 45
+
+140.11
 
 b) Procédure en cas de refus
 
@@ -910,9 +918,10 @@ b) Procédure en cas de refus
 qu’il soumet à l’assemblée communale ou au conseil général dans un délai
 de soixante jours à partir du refus.
 2 Le conseil communal avise du refus le Service et le préfet.
-
 Art. 46
+
 c) Transmission (art. 88 al. 5 LCo)
+
 Le budget est transmis au Service et au préfet au plus tard quinze jours
 après son adoption par l’assemblée communale ou le conseil général.
 Art. 47
@@ -922,23 +931,12 @@ a) En cas de refus du budget
 En cas de refus du budget, le conseil communal ne peut engager que les
 dépenses indispensables à la bonne marche de l’administration.
 Art. 48
-
 b) Rapport sur les projets d’investissement
-
-1
-
-Tout projet d’investissement soumis à l’assemblée communale ou au
+1 Tout projet d’investissement soumis à l’assemblée communale ou au
 conseil général fait l’objet d’un rapport indiquant :
 a) le but de la dépense ;
 b) le plan de financement (couverture financière et montant annuel du
 crédit) ;
-
-18
-
-Communes – R
-
-140.11
-
 c) le cas échéant, la durée et le montant annuel des charges financières
 (amortissements et intérêts) ainsi qu’une estimation des charges
 d’exploitation qu’il entraîne.
@@ -949,13 +947,22 @@ la dépense.
 communale ou du conseil général équivaut à une simple décision de
 principe.
 Art. 49
+
 c) Décision spéciale
+
 Si le budget des investissements prévoit plusieurs dépenses dont une partie
 seulement peut être couverte par le bénéfice du budget de fonctionnement,
 chacune de ces dépenses doit faire l’objet d’une décision séparée de
 l’assemblée communale ou du conseil général.
 Art. 50 et 51
 ...
+
+19
+
+Communes – R
+
+140.11
+
 Art. 52
 
 Amortissements (art. 93 LCo)
@@ -982,12 +989,6 @@ administratif ;
 eaux usées et des eaux de surface, station d’épuration des eaux,
 décharge contrôlée, aménagement routier complet, trottoir, chemin
 pédestre, orgue ;
-19
-
-Communes – R
-
-140.11
-
 - 7 % renouvellement ou renforcement de la couche d’usure d’une route ;
 - 10 % aménagement routier sommaire ;
 - 15 % mobilier, équipement et installation techniques, machine, véhicule,
@@ -1005,6 +1006,12 @@ associations de communes sont amorties selon le taux mentionné à l’alinéa
 2 Les taux ci-dessus ne sont toutefois pas applicables au remboursement des
 prêts octroyés en vertu de la législation fédérale et cantonale sur l’aide en
 matière d’investissements dans les régions de montagne ou celle qui
+20
+
+Communes – R
+
+140.11
+
 institue des mesures de promotion économique régionale. La durée
 d’amortissement de ces prêts est celle qui est fixée par les organes de prêt
 fédéraux et cantonaux.
@@ -1026,13 +1033,6 @@ n’existe pas d’autres espèces, comptes postaux, comptes bancaires ou
 autres.
 2 Les résultats détaillés du contrôle des valeurs au bilan sont consignés dans
 le formulaire établi par le Service.
-
-20
-
-Communes – R
-
-140.11
-
 Art. 55
 
 Comptes (art. 95 LCo)
@@ -1051,12 +1051,24 @@ d) de la liste des engagements hors bilan représentés par les
 cautionnements, les autres garanties et la part de la commune aux dettes
 des associations dont elle est membre.
 Art. 57
+
 c) Transmission (art. 95 al. 6 LCo)
+
 Les comptes sont transmis au Service et au préfet au plus tard quinze jours
 après leur approbation par l’assemblée communale ou le conseil général.
+
+21
+
+Communes – R
+
 Art. 58
+
+140.11
+
 d) Comptabilité des établissements communaux
+
 1 Les établissements communaux dotés de la personnalité morale tiennent
+
 une comptabilité séparée de celle de la commune. La comptabilité des
 autres établissements fait partie intégrante des comptes communaux.
 2 Sous réserve de la législation spéciale et des éventuelles dispositions
@@ -1077,13 +1089,6 @@ Art. 60
 b) Vérification comptable
 
 …
-
-21
-
-Communes – R
-
-140.11
-
 Art. 60a
 
 Organe de révision
@@ -1105,6 +1110,12 @@ c) la collaboration à la tenue de la comptabilité ainsi que la fourniture
 d’autres prestations qui entraînent le risque de devoir contrôler son
 propre travail en tant qu’organe de révision ;
 d) l’acceptation d’un mandat qui entraîne une dépendance économique ;
+22
+
+Communes – R
+
+140.11
+
 e) la conclusion d’un contrat à des conditions non conformes aux règles du
 marché ou d’un contrat par lequel l’organe de révision acquiert un
 intérêt au résultat du contrôle ;
@@ -1123,13 +1134,6 @@ de l’organe de révision, de personnes participant à la révision, de membres
 de l’organe supérieur de direction ou d’administration ou d’autres
 personnes qui exercent des fonctions décisionnelles ne remplissent pas les
 exigences relatives à l’indépendance.
-
-22
-
-140.11
-
-Communes – R
-
 Art. 60c
 
 c) Vérification des comptes (art. 98d LCo)
@@ -1153,7 +1157,14 @@ matière de sécurité financière ;
 i) les sécurités liées aux systèmes comptables informatisés.
 3 Le Service peut édicter des directives concrétisant les tâches de
 vérification énumérées à l’alinéa 2.
+23
+
+140.11
+
+Communes – R
+
 4 Pour effectuer ses tâches, l’organe de révision a accès à l’ensemble des
+
 pièces comptables ainsi que, notamment, aux dispositifs des taxations
 fiscales, aux registres des autres contributions publiques, aux dispositifs des
 décisions des commissions sociales et au registre du contrôle des habitants.
@@ -1174,20 +1185,12 @@ Travaux et fournitures (art. 99 LCo)
 
 …
 Art. 63
-…
 
 Procédure d’affermage (art. 101 LCo)
 
-23
-
-Communes – R
-
+…
 Art. 64
-
-140.11
-
 Archives (art. 103 LCo)
-
 Les pièces suivantes doivent être conservées par la commune :
 a) jusqu’à dix ans après la date de leur abrogation : les règlements
 communaux ;
@@ -1202,6 +1205,13 @@ e) pendant dix ans : les pièces comptables, les bordereaux des impôts et
 des autres contributions publiques.
 Art. 65 à 67
 ...
+
+24
+
+Communes – R
+
+140.11
+
 CHAPITRE V
 Affaires bourgeoisiales
 Art. 68
@@ -1226,13 +1236,6 @@ demandes de renseignements et aux demandes d’accès aux documents,
 incombe :
 a) pour les affaires bourgeoisiales ordinaires, à la présidence de
 l’assemblée ;
-
-24
-
-Communes – R
-
-140.11
-
 b) pour les affaires relevant d’une commission instituée par l’assemblée, à
 la présidence de cette commission.
 CHAPITRE Va
@@ -1250,7 +1253,14 @@ du comité de direction et d’un collaborateur de l’administration ; pour des
 montants de minime importance, dont le seuil est fixé par le comité de
 direction, la double signature peut être le fait de deux collaborateurs de
 l’administration. Il est interdit d’établir des ordres en blanc.
+
+25
+
+Communes – R
+
 Art. 69b
+
+140.11
 
 b) Information du public
 
@@ -1272,13 +1282,6 @@ CHAPITRE VI
 Fusion de communes
 Art. 70 à 73
 …
-
-25
-
-Communes – R
-
-140.11
-
 CHAPITRE VIa
 Haute surveillance des communes et des associations de communes
 Art. 73a
@@ -1287,7 +1290,10 @@ Surveillance des associations de communes
 (art. 146 LCo)
 Lorsque le préfet exerce une fonction au sein d’une association de
 communes, il en informe la Direction.
-Art. 73b Information du préfet (art. 150b LCo)
+Art. 73b
+
+Information du préfet (art. 150b LCo)
+
 Le devoir d’informer le préfet de l’ouverture de l’enquête, de sa clôture et
 des mesures prises incombe à l’organe qui a pris une mesure au sens des
 articles 150 et 150a LCo.
@@ -1298,7 +1304,14 @@ a) Instruction préliminaire
 1 Avant d’ouvrir formellement une enquête, le préfet dresse sans délai un
 état de la situation. Le cas échéant, il tente la conciliation entre les
 différentes parties intéressées.
+26
+
+Communes – R
+
+140.11
+
 2 Si ses démarches aboutissent, il en consigne le résultat dans un rapport
+
 qu’il adresse à la Direction.
 Art. 73d
 
@@ -1326,12 +1339,6 @@ l’ordonnance d’ouverture d’enquête.
 2 L’enquête a pour buts :
 a) de constater les irrégularités affectant la commune ou l’association de
 communes ;
-26
-
-Communes – R
-
-140.11
-
 b) d’en déterminer les causes ;
 c) de proposer les mesures propres à y remédier.
 Art. 73f d) Consultation du dossier
@@ -1353,6 +1360,13 @@ f) Rapport final et clôture de l’enquête
 
 a) un état de fait ;
 b) la qualification juridique des faits prouvés par l’enquête ;
+
+27
+
+Communes – R
+
+140.11
+
 c) les mesures prises, si elles ressortissent exclusivement à sa
 compétence ;
 d) le cas échéant, les mesures proposées à l’autorité de surveillance.
@@ -1374,12 +1388,6 @@ transmettre à la préfecture les informations et documents destinés à la
 publication.
 Art. 75 à 77
 ...
-27
-
-Communes – R
-
-140.11
-
 CHAPITRE VIII
 Dispositions finales
 Art. 78
@@ -1390,10 +1398,19 @@ Le règlement général du 27 octobre 1942 des écoles primaires du canton de
 Fribourg est modifié comme il suit :
 ...
 Art. 79
+
 b) du règlement d’exécution de la loi sur la police du commerce
+
 Le règlement du 17 février 1959 d’exécution de la loi sur la police du
 commerce est modifié comme il suit :
 ...
+
+28
+
+Communes – R
+
+140.11
+
 Art. 80
 
 c) du règlement d’exécution de la loi sur les établissements
@@ -1416,9 +1433,7 @@ Le règlement du 28 décembre 1965 sur la police du feu et la protection
 contre les éléments naturels est modifié comme il suit :
 ...
 Art. 83
-
 Abrogation
-
 Sont abrogés :
 a) l’arrêté du 1er février 1865 fixant le prix de réception bourgeoisiale des
 communes du canton ;
@@ -1426,12 +1441,6 @@ b) l’arrêté du 7 janvier 1867 concernant la rentrée des amendes
 prononcées en faveur des communes ;
 c) le règlement du 22 avril 1874 concernant le mode de procéder dans les
 assemblées communales ;
-28
-
-Communes – R
-
-140.11
-
 d) l’arrêté du 17 juillet 1877 sur l’administration des fonds d’école ;
 e) l’arrêté d’exécution du 9 octobre 1877 déterminant les attributions et les
 devoirs du secrétaire réviseur des comptes attaché à la Direction de
@@ -1445,6 +1454,12 @@ i) l’arrêté du 13 février 1970 créant des cours d’instruction obligatoir
 pour boursiers communaux ;
 j) l’arrêté du 17 septembre 1971 concernant l’utilisation des canalisations
 communales par les particuliers et rendant obligatoire, pour les
+29
+
+Communes – R
+
+140.11
+
 communes au bénéfice de l’aide spéciale de l’Etat, la perception de
 taxes de raccordement ;
 k) les directives et rappels du 10 octobre 1974 du Département des
@@ -1465,4 +1480,4 @@ Entrée en vigueur
 
 imprimé en livrets.
 
-29
+30
