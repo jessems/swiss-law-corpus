@@ -3,70 +3,94 @@ jurisdiction: "FR"
 number: "122.91.1"
 title: "Gesetz über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/28968/fr"
+version: "2016-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.91.1/versions/6388/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6119"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.91.1
-Loi
-du 11 février 1998
 
-sur les marchés publics
+Loi sur les marchés publics
+
+du 11.02.1998 (version entrée en vigueur le 01.07.2016)
 
 Le Grand Conseil du canton de Fribourg
-Vu l’accord intercantonal du 25 novembre 1994 sur les marchés publics
-(AIMP) ;
-Vu la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI) ;
-Vu le message du Conseil d’Etat du 6 janvier 1998 ;
+
+Vu l'accord intercantonal du 25 novembre 1994 sur les marchés publics (AIMP);
+
+Vu la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI);
+
+Vu le message du Conseil d'Etat du 6 janvier 1998;
+
 Sur la proposition de cette autorité,
 
-Décrète :
-Art. 1
-1 Les marchés publics de l’Etat, des communes et des autres organes
-assumant des tâches cantonales ou communales sont soumis aux règles de
-l’accord intercantonal sur les marchés publics, de la loi fédérale sur le
-marché intérieur et à leurs dispositions d’exécution.
-2 Les pouvoirs adjudicateurs définis par l’accord intercantonal sur les
-marchés publics sont soumis aux mêmes règles.
-Art. 2
-1 Les décisions relatives aux marchés publics sont sujettes à recours au
+Décrète:
 
-Tribunal cantonal.
-2 Les décisions rendues par les communes et les autres organes assumant
-des tâches communales font l’objet d’un recours préalable au préfet.
-Art. 3
-Les articles 15 à 18 de l’accord intercantonal du 25 novembre 1994 sur les
-marchés publics sont applicables par analogie aux marchés inférieurs aux
-valeurs seuils fixées par l’accord OMC sur les marchés publics.
-Art. 3a
-1 Les adjudicateurs sont responsables des dommages qu’ils ont causés par
-une décision dont l’illégalité a été constatée par l’instance de recours.
+###### Art. 1
 
-1
+<sup>1</sup> Les marchés publics de l'Etat, des communes et des autres organes assumant des tâches cantonales ou communales sont soumis aux règles de l'accord intercantonal sur les marchés publics, de la loi fédérale sur le marché intérieur et à leurs dispositions d'exécution.
 
-122.91.1
-2
+<sup>2</sup> Les pouvoirs adjudicateurs définis par l'accord intercantonal sur les marchés publics sont soumis aux mêmes règles.
 
-La responsabilité selon l’alinéa 1 se limite aux dépenses que le
-soumissionnaire a engagées en relation avec la procédure d’adjudication et
-de recours.
-3 Au surplus, la loi sur la responsabilité civile des collectivités publiques et
-de leurs agents est applicable.
-Art. 4
-Le Conseil d’Etat édicte au surplus les dispositions d’exécution relatives
-aux marchés publics.
-Art. 5
-La loi du 21 septembre 1995 d’application de l’accord intercantonal sur les
-marchés publics (RSF 122.91.3) est abrogée.
-Art. 6
-La loi du 25 septembre 1980 sur les communes (RSF 140.1) est modifiée
-comme il suit :
+###### Art. 2
+
+<sup>1</sup> Les décisions relatives aux marchés publics sont sujettes à recours au Tribunal cantonal.
+
+<sup>2</sup> Les décisions rendues par les communes et les autres organes assumant des tâches communales font l'objet d'un recours préalable au préfet.
+
+###### Art. 3
+
+<sup>1</sup> Les articles 15 à 18 de l'accord intercantonal du 25 novembre 1994 sur les marchés publics sont applicables par analogie aux marchés inférieurs aux valeurs seuils fixées par l'accord OMC sur les marchés publics.
+
+###### Art. 3a
+
+<sup>1</sup> Les adjudicateurs sont responsables des dommages qu'ils ont causés par une décision dont l'illégalité a été constatée par l'instance de recours.
+
+<sup>2</sup> La responsabilité selon l'alinéa 1 se limite aux dépenses que le soumissionnaire a engagées en relation avec la procédure d'adjudication et de recours.
+
+<sup>3</sup> Au surplus, la loi sur la responsabilité civile des collectivités publiques et de leurs agents est applicable.
+
+###### Art. 3b
+
+<sup>1</sup> Le pouvoir adjudicateur peut exiger des labels environnementaux ou des écolabels pour les marchés relatifs à la construction ou rénovation en bois d'un bâtiment propriété de l'Etat de Fribourg ou lorsque l'Etat y participe financièrement. Le Certificat d'origine bois Suisse (COBS) ou l'équivalent sont reconnus à ce titre.
+
+###### Art. 4
+
+<sup>1</sup> Le Conseil d'Etat édicte au surplus les dispositions d'exécution relatives aux marchés publics.
+
+###### Art. 5
+
+<sup>1</sup> La loi du 21 septembre 1995 d'application de l'accord intercantonal sur les marchés publics (RSF 122.91.3) est abrogée.
+
+###### Art. 6
+
+<sup>1</sup> La loi du 25 septembre 1980 sur les communes (RSF 140.1) est modifiée comme il suit:
+
 ...
-Art. 7
-Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
-date d’entrée en vigueur. 1)
-1) Date d’entrée en vigueur :1er juillet 1998 (ACE 3.6.1998).
 
-2
+###### Art. 7
+
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^1]
+
+BL/AGS 1998 f 76 / d 78
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 11.02.1998 | Acte | acte de base | 01.07.1998 | BL/AGS 1998 f 76 / d 78 |
+| 08.11.2001 | Art. 3a | introduit | 01.01.2002 | BL/AGS 2001 f 528 / d 536 |
+| 08.01.2008 | Art. 2 | modifié | 01.01.2008 | 2008_001 |
+| 03.02.2016 | Art. 3b | introduit | 01.07.2016 | 2016_013 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 11.02.1998 | 01.07.1998 | BL/AGS 1998 f 76 / d 78 |
+| Art. 2 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 3a | introduit | 08.11.2001 | 01.01.2002 | BL/AGS 2001 f 528 / d 536 |
+| Art. 3b | introduit | 03.02.2016 | 01.07.2016 | 2016_013 |
+
+[^1]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 1998 (ACE 03.06.1998).
