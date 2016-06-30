@@ -1,133 +1,96 @@
 ---
 jurisdiction: "NW"
 number: "232.12"
-title: "Vereinbarung des Kantons Schwyz mit den Kantonen Obwalden und Nidwalden über die Zusammenarbeit bei der Aufsicht im Datenschutz"
+title: "Vereinbarung der Kantone Schwyz, Obwalden und Nidwalden über die Zusammenarbeit im Datenschutz"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/68785/de"
+version: "2016-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/232.12/versions/502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13431"
-format: "pdf"
+format: "lexwork"
 ---
 
-232.12 Vereinbarung des Kantons Schwyz mit den Kantonen Obwalden und Nidwalden über die
-Zusammenarbeit bei der Aufsicht im Datenschutz
-vom 01. Oktober 2008 1
-Art. 1
-1 Die Kantone Schwyz, Obwalden und Nidwalden arbeiten bei der Aufsicht im Bereich des Datenschutzes zusammen,
+232.12
 
-um die Qualität des Datenschutzes zu gewährleisten, Synergien zu nutzen und gegenseitig von Erfahrungen zu
-profitieren.
-2 Die Zusammenarbeit gemäss diesem Vertrag umfasst die Aufsicht im Bereich des Datenschutzes nach Massgabe
-der Gesetzgebung der einzelnen Kantone.
+Vereinbarung<br>der Kantone Schwyz, Obwalden und Nidwalden über die Zusammenarbeit im Datenschutz
 
-Art. 2
-1 Der Regierungsrat des Kantons Schwyz wählt in Absprache mit den Regierungsräten der Kantone Obwalden und
-Nidwalden eine beauftragte Person für Datenschutz auf die im Kanton Schwyz geltende, vierjährige Amtsdauer.
-2 Die zuständigen Organe der beiden andern Vertragsparteien wählen dieselbe Person auf die gleiche Amtsdauer.
-3 Die beauftragte Person erfüllt ihre Aufgabe selbständig und unabhängig. Sie untersteht der Aufsicht der
-Kantonsparlamente und erstattet diesen über ihre Tätigkeit Bericht.
+vom 01.02.2016 (Stand 01.07.2016)
 
-Art. 3
-1 Die beauftragte Person für Datenschutz erfüllt die Aufgaben, die ihr durch die Gesetzgebung der
-Vereinbarungskantone übertragen sind.
-2 Sie stellt das für die Erfüllung dieser Aufgaben notwendige Personal an und beschafft sich die erforderliche
-Infrastruktur.
-3 Die beauftragte Person und ihr Personal unterstehen dem Personalrecht des Kantons Schwyz.
+###### Art. 1
 
-Art. 4
-1 Die Parlamente der Vereinbarungskantone legen für die Amtsdauer (Art. 2 Abs. 1) folgende Globalkredite fest:
+<sup>1</sup> Die Kantone Schwyz, Obwalden und Nidwalden arbeiten im Bereich des Datenschutzes zusammen, um die Qualität des Datenschutzes zu gewährleisten, Synergien zu nutzen und gegenseitig von Erfahrungen zu profitieren.
 
-a)
+<sup>2</sup> Die Zusammenarbeit gemäss dieser Vereinbarung umfasst die Tätigkeiten im Bereich des Datenschutzes nach Massgabe der Gesetzgebung der Vereinbarungskantone.
 
-Schwyz
+###### Art. 2
 
-Fr.
+<sup>1</sup> Das zuständige Organ des Kantons Schwyz wählt in Absprache mit den zuständigen Organen der beiden anderen Vereinbarungskantone eine beauftragte Person für Datenschutz und eine allfällige Stellvertretung. Die Wahl erfolgt auf die im Kanton Schwyz geltende, vierjährige Amtsdauer.
 
-1'260‘175.–
+<sup>2</sup> Die zuständigen Organe der beiden anderen Vertragsparteien wählen dieselben Personen auf die gleiche Amtsdauer.
 
-(10% nach Abs. 3 und 68,9% nach Einwohner)
+<sup>3</sup> Die beauftragte Person und ihre Stellvertretung erfüllen ihre Aufgaben selbständig und unabhängig. Sie unterstehen der Aufsicht der zuständigen Organe der Vereinbarungskantone und erstatten diesen über ihre Tätigkeit Bericht.
 
-b)
+###### Art. 3
 
-Obwalden
+<sup>1</sup> Die beauftragte Person und ihre Stellvertretung erfüllen die Aufgaben, die ihnen durch die Gesetzgebung der Vereinbarungskantone übertragen sind.
 
-Fr.
+<sup>2</sup> Die beauftragte Person stellt das für die Erfüllung dieser Aufgaben notwendige Personal an und beschafft sich die erforderliche Infrastruktur.
 
-225'225.–
+<sup>3</sup> Die beauftragte Person, ihre Stellvertretung und ihr Personal unterstehen dem Personalrecht des Kantons Schwyz.
 
-(14,3% nach Einwohner)
+###### Art. 4
 
-c)
+<sup>1</sup> Die Parlamente der Vereinbarungskantone bewilligen das jährliche Globalbudget. Nach Abzug von 10% gemäss Abs. 3 wird das Globalbudget nach Massgabe der ständigen Wohnbevölkerung wie folgt aufgeteilt:
 
-Nidwalden
+- a) Schwyz:
+- b) Obwalden:
+- c) Nidwalden:
 
-Fr.
+Für allfällige Nachtragskredite gilt der Verteilschlüssel gemäss Bst. a bis c.
 
-264‘600.–
+<sup>2</sup> Mit dem Globalbudget sind sämtliche zur Erfüllung der Aufgabe notwendigen Personal- und Sachaufwände der beauftragten Person, ihrer Stellvertretung und des Personals zu decken.
 
-(16,8% nach Einwohner)
+<sup>3</sup> Von den Gesamtkosten trägt der Kanton Schwyz vorab 10% als Zusatzkosten für die Aufgaben des Öffentlichkeitsprinzips und als Abgeltung eines Standortvorteils.
 
-2 Aus den Globalkrediten gemäss Abs. 1 sind sämtliche zur Erfüllung der Aufgabe notwendigen Personal- und
-Sachaufwände der beauftragten Person, ihrer Stellvertretung und des Personals zu decken.
-3 Von den Gesamtkosten trägt der Kanton die ersten 10% als Zusatzkosten für die Aufgaben des
-Öffentlichkeitsprinzips.
-4 Die Investitionskosten trägt der Kanton Schwyz im Sinne der Abgeltung eines Standortvorteils.
-5 Die Globalkredite gemäss Abs. 1 sind in 16 gleichen Raten vierteljährlich im Voraus zur Zahlung fällig.
+<sup>4</sup> Die beauftragte Person reicht den Entwurf des Globalbudgets rechtzeitig dem Regierungsrat des Kantons Schwyz zu Handen der zuständigen Organe der Vereinbarungskantone ein.
 
-Art. 5
-1 Die beauftragte Person stellt ein Programm für ihre Aufsichtstätigkeit auf, das den Parlamenten und Regierungsräten
-der Vereinbarungskantone zur Kenntnis gebracht wird.
-2 Sie führt über ihre Tätigkeit detailliert Buch. Sie weist namentlich ihre zeitliche Beanspruchung aus:
+###### Art. 5
 
-a)
+<sup>1</sup> Die beauftragte Person stellt ein Programm für ihre Aufsichtstätigkeit auf, das den zuständigen Organen der Vereinbarungskantone zur Kenntnis gebracht wird.
 
-für ihre Tätigkeit im Bereich des Öffentlichkeitsprinzips im Kanton Schwyz,
+<sup>2</sup> Sie führt über ihre Tätigkeit detailliert Buch. Sie weist namentlich ihre zeitliche Beanspruchung aus:
 
-b)
+- a) für ihre Tätigkeit im Bereich des Öffentlichkeitsprinzips im Kanton Schwyz,
+- b) für die ordentliche Aufsichtstätigkeit im Datenschutz in den einzelnen Gemeinwesen,
+- c) für Beratungen und Stellungnahmen in Datenschutzfragen, um die sie von Behörden und Verwaltungsstellen der einzelnen Gemeinwesen angegangen wird,
+- d) für die Beratung von Privaten in Datenschutzfragen,
+- e) für die Öffentlichkeitsarbeit und für die Erfüllung der Rechenschaftspflicht im Datenschutz.
 
-für die ordentliche Aufsichtstätigkeit im Datenschutz in den einzelnen Gemeinwesen,
+<sup>3</sup> Diese Aufzeichnungen stehen den zuständigen Organen der Vereinbarungskantone zur Verfügung. Personendaten werden zu diesem Zweck anonymisiert.
 
-c)
+###### Art. 6
 
-für Beratungen und Stellungnahmen in Datenschutzfragen, um die sie von Behörden und Verwaltungsstellen der
-einzelnen Gemeinwesen angegangen wird,
+<sup>1</sup> Der Kostenteiler nach Art. 4 Abs. 1 wird auf Beginn einer neuen Amtsdauer überprüft und nötigenfalls angepasst. Massgebend ist die ständige Wohnbevölkerung per Ende des Vorjahres.
 
-d)
+###### Art. 7
 
-für die Beratung von Privaten in Datenschutzfragen,
+<sup>1</sup> Diese Vereinbarung tritt nach der Genehmigung durch die zuständigen Organe der Vereinbarungskantone am 1. Juli 2016 in Kraft und ersetzt die Vereinbarung vom 1. Oktober 2008[^1].
 
-e)
+<sup>2</sup> Sie gilt bis 30. Juni 2020. Danach verlängert sich die Gültigkeitsdauer um jeweils weitere vier Jahre, sofern sie nicht von einem Vereinbarungskanton ein Jahr im Voraus gekündigt wird.
 
-für die Öffentlichkeitsarbeit und für die Erfüllung der Rechenschaftspflicht im Datenschutz.
+<sup>3</sup> Die Vereinbarung fällt dahin, wenn das zuständige Organ eines Vereinbarungskantons nicht dieselbe Person als beauftragte Person für Datenschutz wählt.
 
-3 Diese Aufzeichnungen stehen den Regierungsräten der Vereinbarungskantone zur Verfügung und können im
-Rahmen der parlamentarischen Aufsicht eingesehen werden. Personendaten werden zu diesem Zweck anonymisiert.
+A 2016, 782
 
-Art. 6
-Die Aufzeichnungen der beauftragten Person werden nach Ablauf von drei Jahren ausgewertet und analysiert.
-Gestützt darauf werden die Globalkredite und die Kostenverteilung (Art. 4 Abs. 1) überprüft und
-gegebenenfalls angepasst.
-Art. 7
-1 Diese Vereinbarung kommt nur unter der Bedingung zustande, dass
+# Änderungstabelle - Nach Beschluss
 
-a)
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.02.2016 | 01.07.2016 | Erlass | Erstfassung | A 2016, 782 |
 
-die Vereinbarungskantone die gleiche Person für Datenschutz auf die gleiche Amtsdauer wählen und
+# Änderungstabelle - Nach Artikel
 
-b)
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.02.2016 | 01.07.2016 | Erstfassung | A 2016, 782 |
 
-die Globalkredite gemäss Art. 4 Abs. 1 bewilligen.
-
-2 Sie tritt nach der Genehmigung durch die zuständigen Organe der Vereinbarungskantone mit dem Tag in Kraft, an
-dem die beauftragte Person ihre Tätigkeit aufnimmt, frühestens am 1. Juli 2008 2 .
-3 Sie gilt bis 30. Juni 2012. Danach verlängert sich die Gültigkeitsdauer um jeweils weitere vier Jahre, sofern sie nicht
-von einem Vereinbarungskanton acht Monate im Voraus gekündigt wird.
-
-Endnoten
-1
-
-A 2008, 2185
-
-2
-
-Im Kanton Nidwalden in Kraft ab 01. November 2008
+[^1]: A 2008, 2185
