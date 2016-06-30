@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/23020/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/23022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -43,8 +43,8 @@ d) les contributions pour l’Etablissement d’assurance des animaux de rente
 financées par le produit des patentes de commerce de bétail ;
 e) les contributions financées par le fonds spécial pour la protection des
 mineurs ;
-f) les contributions financées par le fonds de la faune.
-
+f) les contributions financées par le fonds de la faune, hormis celles qui
+sont couvertes par les apports budgétaires.
 1
 
 Subventions – R
@@ -940,9 +940,7 @@ Subventions – R
 
 921.1
 
-923.1
-
-940.2
+922.11
 
 Art. 21 al. 2 : contribution de l’Etat aux frais de lutte
 contre les épizooties et aux indemnités versées ainsi
@@ -975,10 +973,12 @@ Art. 64c : subventions pour les forêts protectrices
 Art. 64d : subventions pour la diversité biologique de
 la forêt
 Art. 64e : subventions pour la gestion des forêts
-Loi du 15 mai 1979 sur la pêche
-Art. 41 let. d : mesures financières en vue
-d’encourager l’écoulement du poisson indigène
-Loi du 17 mars 2010 sur l’exercice de la prostitution
+Loi du 14 novembre 1996 sur la chasse et la
+protection des mammifères, des oiseaux sauvages et
+de leurs biotopes (LCha)
+Art. 33, 39 al. 1 let. b et 40 al. 2 : prévention et
+indemnisation des dommages causés par les animaux
+sauvages
 
 616.11
 
@@ -995,16 +995,24 @@ I
 AF
 AF
 
-AF
+I
 
 16
 
 Subventions – R
 
+923.1
+
+940.2
+
 951.1
 
 97.1
 
+Loi du 15 mai 1979 sur la pêche
+Art. 41 let. d : mesures financières en vue
+d’encourager l’écoulement du poisson indigène
+Loi du 17 mars 2010 sur l’exercice de la prostitution
 Art. 15 et art. 16 : subventions pour les institutions et
 projets de soutien des personnes exerçant la
 prostitution
@@ -1022,6 +1030,8 @@ d’institutions privées et publiques qui répondent aux
 buts formulés dans la loi
 
 616.11
+
+AF
 
 AF
 

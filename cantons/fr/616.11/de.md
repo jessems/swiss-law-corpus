@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/23020/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/23022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -40,7 +40,8 @@ den Betriebsabgaben für öffentliche Gaststätten finanziert werden;
 d) die Beiträge an die Nutztierversicherungsanstalt, die mit dem Ertrag der
 Viehhandelspatente finanziert werden;
 e) die aus dem Spezialfonds für den Jugendschutz finanzierten Beiträge;
-f) die aus dem Fonds für das Wild finanzierten Beiträge.
+f) die aus dem Fonds für das Wild finanzierten Beiträge, abgesehen von
+denjenigen, die durch Einlagen aus dem Voranschlag gedeckt sind.
 
 1
 
@@ -1109,6 +1110,8 @@ FH
 
 Subventionsreglement
 
+922.11
+
 923.1
 
 940.2
@@ -1123,6 +1126,11 @@ Art. 64c: Subventionen für Schutzwälder
 Art. 64d: Subventionen für die biologische Vielfalt
 des Waldes
 Art. 64e: Subventionen für die Waldwirtschaft
+Gesetz vom 14. November 1996 über die Jagd sowie
+den Schutz wildlebender Säugetiere und Vögel und
+ihrer Lebensräume (JaG)
+Art. 33, 39 Abs. 1 Bst. b und 40 Abs. 2: Verhütung
+und Entschädigung von Wildschäden
 Gesetz vom 15. Mai 1979 über die Fischerei
 Art. 41 Bst. d: Finanzielle Massnahmen zur
 Förderung des Absatzes inländischer Fische
@@ -1150,6 +1158,8 @@ A
 A
 FH
 FH
+
+A
 
 FH
 
