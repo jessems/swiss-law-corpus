@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/172810/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/172812/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -25,16 +25,16 @@ arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 (9) Département de la sécurité et de l’économie (19)
-1 Le département de la sécurité et de l’économie (19) (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi), sous
-réserve des attributions conférées à la chancellerie d'Etat.
+1 Le département de la sécurité et de l'économie (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi). (24)
 2 Le département délègue cette tâche au service cantonal des naturalisations sous réserve des attributions conférées au service état civil et légalisations (22).
-Art. 2 (9) Autres autorités
-1 Le service Suisses (secteur passeports) est l'autorité compétente pour : (23)
+Art. 2 (24) Office cantonal de la population et des migrations
+Le service Suisses est l’autorité compétente pour :
 a) déterminer la nationalité genevoise d'une personne;
 b) tenir le registre des citoyens genevois;
 c) enregistrer les cas d'acquisition et de perte de la nationalité genevoise intervenant par seul effet de la loi;
-d) délivrer les certificats de nationalité portant la preuve de l'acquisition de l'origine genevoise.
-2 La chancellerie d'Etat règle la procédure de la prestation de serment des nouveaux citoyens majeurs.
+d) délivrer les certificats de nationalité portant la preuve de l'acquisition de l'origine genevoise;
+e) régler la procédure de la prestation de serment des nouveaux citoyens majeurs et percevoir un émolument de 380 F, notamment pour la délivrance de l'arrêté au sens de
+l'article 18, alinéa 1, de la loi.
 Art. 3 (9) Service état civil et légalisations(22)
 Le service état civil et légalisations (22) est chargé :
 a) de traiter la requête en réintégration d'un Genevois dans son droit de cité;
@@ -95,8 +95,8 @@ Art. 12(10) Taxes
 a) 920 F pour l'étranger de plus de 25 ans;
 b) 500 F pour l'étranger de moins de 25 ans.
 2 La taxe ordinaire est doublée pour l'étranger dont le revenu déterminant, au sens de la loi sur le revenu déterminant unifié, du 19 mai 2005, est compris entre 40 001 F et
-
 80 000 F.(21)
+
 3 La taxe est triplée lorsque le revenu déterminant est compris entre 80 001 F et 120 000 F.
 4 La taxe est quadruplée au-delà d'un revenu déterminant de 120 001 F.
 Art. 13 Procédure
@@ -177,6 +177,7 @@ Genevois ayant déjà une nationalité confédérée
 
 Le citoyen genevois qui possède déjà la nationalité d’un autre canton et qui désire être libéré des liens de la nationalité genevoise présente sa requête au Conseil d’Etat accompagnée
 d’actes officiels établissant son état civil, de la preuve de son droit de cité d’un canton confédéré, d’un certificat de domicile pour lui et les membres de sa famille et, le cas échéant,
+
 d’une déclaration de sa femme et de ses enfants mineurs âgés de plus de 16 ans demandant à être compris dans l’acte de libération.
 Art. 28 Genevois ayant en outre une nationalité étrangère acquise ou assurée
 Le citoyen genevois qui a en outre une nationalité étrangère acquise ou assurée et désire être libéré des liens de la nationalité suisse et genevoise présente sa requête au Conseil
@@ -199,11 +200,10 @@ Le Département fédéral de justice et police est compétent pour annuler et re
 Chapitre V Dispositions communes
 Art. 33 Communication des cas d’acquisition et de perte de la nationalité genevoise par décision de l’autorité
 Le département communique les cas d’acquisition et de perte de la nationalité genevoise par décision de l’autorité :
-a) à la chancellerie d’Etat;
-b) au service état civil et légalisations (22);
-c) à l’office cantonal de la population et des migrations (19);(1)
-d) à l'Office fédéral des migrations; (9)
-e) au service Suisses (secteur passeports). (23)
+a) au service état civil et légalisations; (24)
+b) à l’office cantonal de la population et des migrations; (24)
+c) au Secrétariat d’Etat aux migrations; (24)
+d) au service Suisses (secteur passeports). (24)
 
 Chapitre VI Disposition finale
 Art. 34 Clause abrogatoire
@@ -260,6 +260,8 @@ a. : 11/4
 21. n.t. : 12/2
 22. n.t. : Remplacement de « service de l’état civil » par « service état civil et légalisations » : 1/2, 3, 22/3, 26/1, 33/b
 23. n.t. : 2/1 phr. 1, 33/e
+24. n.t. : 1/1, 2, 33/c;
+a. : 33/a (d. : 33/b-e >> 33/a-d)
 
 24.02.1993
 22.12.1993
@@ -306,6 +308,7 @@ a. : 11/4
 27.08.2014
 17.12.2014
 28.01.2015
+29.06.2016
 
 03.09.2012
 18.05.2013
@@ -314,5 +317,6 @@ a. : 11/4
 06.09.2014
 01.01.2015
 01.03.2015
+01.07.2016
 
 Modifications :
