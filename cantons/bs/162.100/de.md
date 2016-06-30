@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.100/versions/3592/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.100/versions/3816/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalgesetz
 
-Vom 17. November 1999 (Stand 1. Januar 2016)
+Vom 17. November 1999 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen zu diesem Gesetz. Er kann für besondere Berufsgruppen oder für besondere Kategorien von Mitarbeiterinnen und Mitarbeitern, namentlich für Durchgangspositionen, Praktika und Volontariate zwecks beruflicher Aus-, Weiter- und Fortbildung sowie für Berufslehrgänge und Berufslehren, im Rahmen dieses Gesetzes spezielle Ausführungsbestimmungen vorsehen.
 
-<sup>2</sup> Das Appellationsgericht kann für das Personal der Gerichte eigene Ausführungsbestimmungen erlassen.
+<sup>2</sup> Der Gerichtsrat kann für das Personal der Gerichte eigene Ausführungsbestimmungen erlassen. \*
 
 ###### § 4 Subsidiäre Anwendung des Obligationenrechts
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben ein Mitspracherecht in allen sie betreffenden Fragen. Sie nehmen dieses Recht persönlich, durch Personalverbände oder durch Personalausschüsse wahr.
 
-<sup>2</sup> Die Paritätische Kommission für Personalangelegenheiten begutachtet auf Antrag des Regierungsrates, eines Departements, des Appellationsgerichts oder der Arbeitsgemeinschaft der baselstädtischen Staatspersonalverbände Vorschläge auf Änderung oder Ergänzung personalrechtlicher Erlasse sowie Fragen des Personalwesens. Die Einzelheiten werden in einer Verordnung geregelt.
+<sup>2</sup> Die Paritätische Kommission für Personalangelegenheiten begutachtet auf Antrag des Regierungsrates, eines Departements, des Gerichtsrats oder der Arbeitsgemeinschaft der baselstädtischen Staatspersonalverbände Vorschläge auf Änderung oder Ergänzung personalrechtlicher Erlasse sowie Fragen des Personalwesens. Die Einzelheiten werden in einer Verordnung geregelt. \*
 
 <sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter haben das Recht, Personalausschüsse einzusetzen. Zusammensetzung, Wahlberechtigung, Wählbarkeit sowie Einzelheiten des Wahlverfahrens werden auf dem Verordnungsweg geregelt.
 
@@ -135,7 +135,7 @@ beschliesst:
 
 ###### § 16
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter können bei der vorgesetzten Behörde schriftlich Beschwerde über ihr Arbeitsverhältnis führen.
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter können bei der vorgesetzten Behörde schriftlich Beschwerde über ihr Arbeitsverhältnis führen. Die Mitarbeiterinnen und Mitarbeiter der Gerichte richten ihre Beschwerde an die jeweilige Präsidienkonferenz. \*
 
 <sup>2</sup> In Fällen sexueller Belästigung am Arbeitsplatz können die von einer Belästigung betroffenen Personen bei der Personalrekurskommission schriftlich Beschwerde führen und geeignete Massnahmen beantragen. Die Personalrekurskommission erstattet der vorgesetzten Behörde gemäss Abs. 1 Bericht und empfiehlt allfällige Massnahmen. Das Beschwerderecht verjährt innert eines Jahres seit Vorfall; sofern die Belästigung ein Verbrechen oder ein Vergehen darstellt, ist die im Strafgesetz festgelegte Verjährung massgebend.
 
@@ -423,6 +423,9 @@ KB 20.11.1999
 | 09.06.2010 | 01.01.2012 | § 19 Abs. 3 | aufgehoben | - |
 | 10.04.2013 | 01.10.2013 | § 19a | eingefügt | - |
 | 04.06.2014 | 01.01.2016 | § 35 Abs. 5 | eingefügt | KB 12.06.2014 |
+| 03.06.2015 | 01.07.2016 | § 3 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 6 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 16 Abs. 1 | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -430,8 +433,11 @@ KB 20.11.1999
 |---|---|---|---|---|
 | Erlass | 17.11.1999 | 01.07.2000 | Erstfassung | KB 20.11.1999 |
 | § 1 Abs. 3 | 17.01.2007 | 04.03.2007 | eingefügt | - |
+| § 3 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 5 Abs. 2, lit. c) | 09.12.2009 | 24.01.2010 | geändert | - |
+| § 6 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 13 Abs. 1 | 14.01.2009 | 01.01.2009 | geändert | - |
+| § 16 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 16 Abs. 3 | 14.10.2009 | 29.11.2009 | geändert | - |
 | § 19 Abs. 1 | 09.06.2010 | 01.01.2012 | geändert | - |
 | § 19 Abs. 3 | 09.06.2010 | 01.01.2012 | aufgehoben | - |
