@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "7"
 title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/7/versions/2238/show_as_json"
+version: "2016-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/7/versions/3384/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11573"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz<br>zum Bundesgesetz über die Ausländerinnen und Ausländer
 
-vom 14.09.2009 (Stand 01.06.2013)
+vom 14.09.2009 (Stand 01.07.2016)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -137,9 +137,11 @@ beschliesst:
 
 <sup>3</sup> Die inhaftierte Person kann mit ihrem Rechtsbeistand unbeschränkt mündlich und schriftlich verkehren, im Rahmen der Hausordnung Besuche empfangen und mit Angehörigen und Bezugspersonen korrespondieren. Sie kann sich täglich eine Stunde im Freien aufhalten und ist nicht zur Arbeit verpflichtet. Den Bedürfnissen von Eltern mit Kindern ist besonders Rechnung zu tragen.
 
+<sup>3<sup>bis</sup></sup> Das Disziplinarrecht richtet sich nach den Bestimmungen der §§ 40 und 41 des Gesetzes über den Justizvollzug vom 14. September 2015[^8], soweit diese mit dem Haftzweck vereinbar sind. \*
+
 <sup>4</sup> Der Regierungsrat kann den Haftvollzug durch Verordnung näher regeln. Das Justiz- und Sicherheitsdepartement erlässt eine Hausordnung.
 
-<sup>5</sup> Anordnungen, Handlungen und Unterlassungen im Rahmen des Haftvollzugs können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^8] beim Justiz- und Sicherheitsdepartement angefochten werden.
+<sup>5</sup> Anordnungen, Handlungen und Unterlassungen im Rahmen des Haftvollzugs können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^9] beim Justiz- und Sicherheitsdepartement angefochten werden. Der Rechtsschutz gegen Disziplinarverfügungen richtet sich nach den Bestimmungen der §§ 42, 44 und 45 des Gesetzes über den Justizvollzug. \*
 
 ###### § 17 Haftentlassungsgesuch
 
@@ -181,7 +183,7 @@ beschliesst:
 
 <sup>2</sup> Die Luzerner Polizei nimmt die Durchsuchung vor.
 
-<sup>3</sup> Die Vorschriften der Artikel 241–245 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^9] sind sinngemäss anwendbar. \*
+<sup>3</sup> Die Vorschriften der Artikel 241–245 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^10] sind sinngemäss anwendbar. \*
 
 ## 4.4 Ergänzende Verfahrens- und Strafbestimmungen
 
@@ -219,11 +221,11 @@ beschliesst:
 
 # 6 Schlussbestimmungen
 
-###### § 28 Änderung von Erlassen[^10]
+###### § 28 Änderung von Erlassen[^11]
 
 ###### § 29 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 2010 in Kraft. Es unterliegt dem fakultativen Referendum.[^11]
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2010 in Kraft. Es unterliegt dem fakultativen Referendum.[^12]
 
 K 2009 2545 | G 2009 349
 
@@ -233,6 +235,8 @@ K 2009 2545 | G 2009 349
 |---|---|---|---|---|
 | Erlass | 14.09.2009 | 01.01.2010 | Erstfassung | K 2009 2545 \| G 2009 349 |
 | § 4 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
+| § 16 Abs. 3<sup>bis</sup> | 14.09.2015 | 01.07.2016 | eingefügt | G 2016 21 |
+| § 16 Abs. 5 | 14.09.2015 | 01.07.2016 | geändert | G 2016 21 |
 | § 21 Abs. 3 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 25 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 
@@ -244,15 +248,18 @@ K 2009 2545 | G 2009 349
 | 10.05.2010 | 01.01.2011 | § 4 | geändert | G 2010 129 |
 | 10.05.2010 | 01.01.2011 | § 21 Abs. 3 | geändert | G 2010 129 |
 | 10.05.2010 | 01.01.2011 | § 25 | geändert | G 2010 129 |
+| 14.09.2015 | 01.07.2016 | § 16 Abs. 3<sup>bis</sup> | eingefügt | G 2016 21 |
+| 14.09.2015 | 01.07.2016 | § 16 Abs. 5 | geändert | G 2016 21 |
 
 [^1]: KR 2009 1219
-[^2]: SR 142.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^2]: SR 142.20. Der Titel des Gesetzes lautet seit dem 1. Januar 2019 «Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (AIG)». Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 3, 9, 12 und 21 der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^4]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 4 und 25 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 [^5]: K 2009 2556. Gegen dieses Gesetz wurde das Referendum ergriffen. Es wurde in der Volksabstimmung vom 13. Juni 2010 abgelehnt und trat damit nicht in Kraft. Die kantonale Ansprechstelle wurde in der Folge in § 2a der Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz vom 27. November 2009 (SRL Nr. 8) bestimmt.
 [^6]: Dieses Gesetz trat nicht in Kraft; vgl. K 2009 2556.
 [^7]: Dieses Gesetz trat nicht in Kraft; vgl. K 2009 2556.
-[^8]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^9]: SR 312.0
-[^10]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^11]: Die Referendumsfrist lief am 18. November 2009 unbenützt ab (K 2009 3217).
+[^8]: SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^9]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^10]: SR 312.0
+[^11]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^12]: Die Referendumsfrist lief am 18. November 2009 unbenützt ab (K 2009 3217).
