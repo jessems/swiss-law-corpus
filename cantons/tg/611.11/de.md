@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "611.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/86404/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/86411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über den
 Finanzhaushalt
-vom 29. November 2011 (Stand 1. Juli 2015)
+vom 29. November 2011 (Stand 1. Juli 2016)
 
 1. Allgemeines und Grundsätze
 § 1
@@ -210,6 +210,8 @@ Informatikinvestitionen
 4.
 Strassenbauten
 2,5 %.
+1bis Für Informatikinvestitionen mit einer Nutzungsdauer von mehr als zehn Jahren
+gilt ein Mindestabschreibungssatz von 10 %. *
 2 Investitionsbeiträge und Strasseninvestitionen können sofort voll abgeschrieben
 werden.
 3 Die Immobilien des Finanzvermögens sind mindestens alle zehn Jahre einer Neubewertung zu unterziehen.
@@ -269,14 +271,19 @@ Gewährleistungsspiegel.
 Zahlungsverkehr
 1 Zwecks Optimierung der Mittelbewirtschaftung wird der Zahlungsverkehr in der
 Regel von der Finanzverwaltung geführt.
-2 Die dezentrale Führung von Post- und Bankkonten bedarf der Zustimmung der Finanzverwaltung. Die Verfügungsberechtigung über Geldkonten hat grundsätzlich
-mit Kollektivunterschrift zu erfolgen.
+2 Die Eröffnung von Geschäftsbeziehungen mit Finanzinstituten sowie die dezentrale
+Führung von Post- und Bankkonten bedarf der Zustimmung der Finanzverwaltung.
+Die Verfügungsberechtigung über Geldkonten hat grundsätzlich mit Kollektivunterschrift zu erfolgen. *
 
 6
 
 Finanzhaushalt - RRV (FHV)
 
 611.11
+
+Vertragspartner für die Regelung sämtlicher Geschäftsbeziehungen mit Finanzinstituten sind die Generalsekretärin oder der Generalsekretär des zuständigen Departe ments beziehungsweise die Staatsschreiberin oder der Staatsschreiber für die Staatskanzlei jeweils gemeinsam mit der Chefin oder dem Chef der Finanzverwaltung. Sie
+regeln die Zeichnungsberechtigungen. *
+3
 
 § 34
 Forderungsabschreibungen
@@ -303,10 +310,6 @@ Zusammenarbeit
 Ämtern und Betrieben direkt.
 2 Sie kann alle für eine einwandfreie Kontrolle des Rechnungswesens, einschliesslich der internen Kontrollsysteme, erforderlichen Belege und Auskünfte verlangen.
 3 Die Departemente und die Staatskanzlei sowie die Ämter und Betriebe sind verpflichtet, alle Entscheide mit finanzieller Tragweite der Finanzkontrolle unverzüg lich bekannt zu geben.
-§ 39
-Beizug von Sachverständigen
-1 Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem eigenen Personal
-nicht gewährleistet werden kann.
 
 7
 
@@ -314,10 +317,15 @@ nicht gewährleistet werden kann.
 
 Finanzhaushalt - RRV (FHV)
 
+§ 39
+Beizug von Sachverständigen
+1 Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem eigenen Personal
+nicht gewährleistet werden kann.
 § 40
 Revisionsberichte
 1 Über ausgeführte Revisionen wird ein Bericht erstellt. Der Bericht geht an die geprüfte Stelle, deren vorgesetzte Stelle (zuständiges Departement, Staatskanzlei,
-Obergericht oder Verwaltungsgericht) und an das Departement für Finanzen und Soziales.
+Obergericht oder Verwaltungsgericht) und an das Departement für Finanzen und
+Soziales.
 2 Die Kontrolle der Grundbuchämter und Notariate obliegt dem Grundbuch- und Notariatsinspektorat, diejenige der Betreibungsämter dem Konkursamt und Betreibungsinspektorat. Die Finanzkontrolle führt Finanzrevisionen durch.
 3 Das Departement für Finanzen und Soziales kann der Finanzkontrolle weitere Revisionsaufgaben übertragen. Die Finanzkontrolle kann Aufträge ablehnen, wenn die
 Abwicklung des ordentlichen Prüfprogramms oder ihre Unabhängigkeit gefährdet
@@ -350,6 +358,7 @@ Finanzhaushalt - RRV (FHV)
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 23 Abs. 1bis
 § 25
 § 25 Abs. 1
 § 25 Abs. 1, 1.
@@ -358,9 +367,12 @@ Erlass
 § 25 Abs. 2
 § 26
 § 26 Abs. 1
+§ 33 Abs. 2
+§ 33 Abs. 3
 
 Beschluss
 29.11.2011
+21.06.2016
 26.05.2015
 26.05.2015
 26.05.2015
@@ -369,9 +381,12 @@ Beschluss
 26.05.2015
 26.05.2015
 26.05.2015
+21.06.2016
+21.06.2016
 
 Inkrafttreten
 01.01.2012
+01.07.2016
 01.07.2015
 01.07.2015
 01.07.2015
@@ -380,9 +395,12 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
+01.07.2016
+01.07.2016
 
 Änderung
 Erstfassung
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -391,9 +409,12 @@ eingefügt
 geändert
 Titel geändert
 geändert
+geändert
+eingefügt
 
 Amtsblatt
 ABl. 49/2011
+25/2016
 22/2015
 22/2015
 22/2015
@@ -402,5 +423,7 @@ ABl. 49/2011
 22/2015
 22/2015
 22/2015
+25/2016
+25/2016
 
 9
