@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20160101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ indennità di perdita di guadagno
 834.11
 
 (OIPG)
-del 24 novembre 2004 (Stato 1° gennaio 2016)
+del 24 novembre 2004 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -182,8 +182,8 @@ risale a poco prima dell’entrata in servizio, fa stato il salario convenuto da
 più mesi, sono convertite in salario giornaliero medio e aggiunte al reddito determinato in base al capoverso 2.
 Art. 6
 
-Accertamento del reddito medio percepito prima del servizio
-per salariati con reddito irregolare
+Accertamento del reddito medio percepito prima del servizio per
+salariati con reddito irregolare
 (art. 11 LIPG)
 
 1 Per la persona che non percepisce un reddito regolare ai sensi dell’articolo 5, il
@@ -309,8 +309,8 @@ Ammontare degli assegni
 servizio.
 2 Spese inferiori a 20 franchi non sono rimborsate.
 
-Sezione 4: Assegni per l’azienda a favore di persone che lavorano
-per l’azienda agricola di famiglia
+Sezione 4: Assegni per l’azienda a favore di persone che lavorano per
+l’azienda agricola di famiglia
 (art. 8 cpv. 2 LIPG)
 
 Art. 14
@@ -401,9 +401,8 @@ sola.
 5 Nel caso sia stato consegnato un formulario per l’esercizio del diritto all’indennità
 
 sbagliato o il formulario sia andato perduto, la cassa di compensazione competente
-rilascia un formulario sostitutivo su cui attesta, sulla base del libretto di servizio o
-dell’attestazione di frequenza del corso, i giorni di servizio che danno diritto a
-un’indennità.
+rilascia un formulario sostitutivo. In tale formulario essa attesta, sulla base del
+libretto di servizio, dell’attestazione di frequenza del corso o di un estratto del sistema d’informazione del servizio civile, i giorni di servizio che danno diritto a un’indennità.6
 Art. 17
 
 Dichiarazione di salario da parte del datore di lavoro
@@ -425,18 +424,22 @@ dell’articolo 17 capoverso 1 LIPG, sono autorizzati ad esercitare il diritto a
 necessario, l’attestato dei giorni di servizio che danno diritto a un’indennità e la
 dichiarazione di salario. Gli articoli 15–17 si applicano per analogia.
 
+6
+
+6
+
+Nuovo testo giusta il n. III 2 dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1897).
+
+Indennità di perdita di guadagno. O
+
+834.11
+
 2 Nel caso sussista un diritto ad un assegno a favore di persone che lavorano per
 
 l’azienda di famiglia ai sensi dell’articolo 14, l’articolo 17 capoverso 1 lettera b
 LIPG è applicabile, per analogia, anche per il titolare dell’azienda.
-
-6
-
-Indennità di perdita di guadagno. O
-
 Art. 19
-
-834.11
 
 Cassa di compensazione competente
 (art. 17 cpv. 2 LIPG)
@@ -488,17 +491,11 @@ Pagamento dell’indennità
 
 1 Una volta ricevuto il formulario, la cassa di compensazione o il datore di lavoro
 
-paga senza indugio l’importo dovuto o lo compensa ai sensi dell’articolo 19 capoverso 2 LPGA o dell’articolo 20 capoverso 2 LAVS6.
+paga senza indugio l’importo dovuto o lo compensa ai sensi dell’articolo 19 capoverso 2 LPGA o dell’articolo 20 capoverso 2 LAVS7.
 2 L’articolo 19 capoverso 2 LPGA può essere applicato anche nel caso in cui il
 
 servizio abbia luogo del tutto o in parte durante il tempo libero del lavoratore salariato o il datore di lavoro sia domiciliato all’estero.
-3 Le indennità sono versate su un conto corrente bancario o postale. Su richiesta
-
-possono essere pagate in contanti.
-4 Come ricevute valgono i giustificativi interni delle casse, le attestazioni di conteg-
-
-gio di Postfinance e le distinte del conto bancario.
-6
+7
 
 RS 831.10
 
@@ -508,6 +505,12 @@ RS 831.10
 
 Indennità per perdita di guadagno
 
+3 Le indennità sono versate su un conto corrente bancario o postale. Su richiesta
+
+possono essere pagate in contanti.
+4 Come ricevute valgono i giustificativi interni delle casse, le attestazioni di conteg-
+
+gio di Postfinance e le distinte del conto bancario.
 Art. 22
 
 Indennità per persone all’estero
@@ -517,7 +520,7 @@ Indennità per persone all’estero
 2 Il pagamento dell’indennità ha luogo nella valuta del Paese di domicilio. Per la
 
 conversione in valuta straniera è applicato per analogia l’articolo 20 capoverso 2
-dell’ordinanza del 26 maggio 19617 concernente l’assicurazione facoltativa per la
+dell’ordinanza del 26 maggio 19618 concernente l’assicurazione facoltativa per la
 vecchiaia, i superstiti e l’invalidità.
 
 Capitolo 2: Indennità in caso di maternità
@@ -563,7 +566,7 @@ Estinzione del diritto in caso di ripresa dell’attività lucrativa
 
 Il diritto all’indennità si estingue il giorno in cui la madre riprende l’attività lucrativa, indipendentemente dal grado di occupazione.
 
-7
+8
 
 8
 
@@ -584,10 +587,10 @@ all’articolo 16b capoverso 1 lettera a LIPG si tiene conto anche dei periodi d
 quali la madre avente diritto è stata obbligatoriamente assicurata in uno Stato:
 a.
 
-che applica l’accordo del 21 giugno 19998 tra la Confederazione svizzera, da
+che applica l’accordo del 21 giugno 19999 tra la Confederazione svizzera, da
 una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
 libera circolazione delle persone, con il suo allegato II, e i regolamenti
-n. 1408/71 e n. 574/729 nella loro versione modificata10;
+n. 1408/71 e n. 574/7210 nella loro versione modificata11;
 
 b.
 
@@ -623,14 +626,14 @@ all’articolo 16b capoverso 1 lettera b LIPG si tiene conto anche dei periodi d
 quali la madre avente diritto ha esercitato un’attività lucrativa in uno Stato:
 a.
 
-8
 9
-
 10
 
 11
 
-che applica l’accordo del 21 giugno 199911 tra la Confederazione svizzera,
+12
+
+che applica l’accordo del 21 giugno 199912 tra la Confederazione svizzera,
 da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
 
 RS 0.142.112.681
@@ -648,7 +651,7 @@ RS 0.142.112.681
 Indennità per perdita di guadagno
 
 libera circolazione delle persone, con il suo allegato II, e i regolamenti
-n. 1408/71 e n. 574/7212 nella loro versione modificata13;
+n. 1408/71 e n. 574/7213 nella loro versione modificata14;
 b.
 Art. 29
 
@@ -666,7 +669,7 @@ contro la disoccupazione; oppure
 b.
 
 il giorno del parto adempie il periodo di contribuzione necessario per beneficiare di un’indennità giornaliera ai sensi della legge federale del 25 giugno
-198214 sull’assicurazione contro la disoccupazione.
+198215 sull’assicurazione contro la disoccupazione.
 
 Art. 30
 
@@ -691,11 +694,11 @@ un’indennità giornaliera dell’assicurazione per l’invalidità.
 
 ha comunque, pur avendo già perso il diritto a percepire il salario, diritto all’indennità nel caso in cui al momento del parto il suo rapporto di lavoro sia ancora valido.
 
-12
-
 13
 
 14
+
+15
 
 10
 
@@ -798,20 +801,20 @@ Fissazione e pagamento delle indennità
 2 L’indennità è versata mensilmente e posticipatamente. Un’indennità inferiore a
 
 200 franchi mensili è versata in una sola volta alla fine del diritto. È fatta salva la
-compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS15.
+compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS16.
 3 Per il pagamento dell’indennità è applicabile per analogia l’articolo 21 capoversi 3
 
 e 4.
 
 Capitolo 3: Disposizioni comuni
-Art. 3616
+Art. 3617
 
 Contributi
 (art. 27 LIPG)
 
 1 I contributi ammontano allo 0,45 per cento del reddito dell’attività lucrativa. Nei
 
-limiti della tavola scalare di cui all’articolo 21 OAVS17, i contributi sono calcolati
+limiti della tavola scalare di cui all’articolo 21 OAVS18, i contributi sono calcolati
 come segue:
 Reddito annuo dell’attività lucrativa
 
@@ -848,9 +851,9 @@ ma inferiore a fr.
 42 600
 44 900
 
-15
 16
 17
+18
 
 12
 
@@ -922,7 +925,7 @@ ta di guadagno e per l’assicurazione contro la disoccupazione prelevati sull�
 direttamente assieme al rimborso dell’indennità o attraverso un accredito ad hoc.
 3 I contributi per gli assegni familiari nell’agricoltura versati dal datore di lavoro
 
-sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF18. La cassa
+sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF19. La cassa
 di compensazione addebita il montante corrispondente al conto dei contributi prelevati in virtù della LAF.
 4 La cassa di compensazione deduce dalle indennità che versa o direttamente a
 lavoratori salariati oppure a datori di lavoro non soggetti all’obbligo di versare
@@ -933,11 +936,11 @@ persona assicurata come reddito da attività lucrativa.
 5 Sull’assegno per spese di custodia non sono prelevati contributi a carico dei lavora-
 
 tori salariati.
-6 L’articolo 34d OAVS19 concernente il salario di poco conto non è applicabile.20
+6 L’articolo 34d OAVS20 concernente il salario di poco conto non è applicabile.21
 
-18
 19
 20
+21
 
 RS 836.1
 RS 831.101
@@ -951,8 +954,8 @@ Art. 38
 
 Indennità per perdita di guadagno
 
-Conteggio dei contributi per i lavoratori indipendenti
-e per le persone che non esercitano un’attività lucrativa
+Conteggio dei contributi per i lavoratori indipendenti e per le
+persone che non esercitano un’attività lucrativa
 (art. 19a LIPG)
 
 1 La cassa di compensazione deduce dalle indennità i contributi per l’AVS, per
@@ -960,7 +963,7 @@ e per le persone che non esercitano un’attività lucrativa
 l’assicurazione per l’invalidità e per l’indennità di perdita di guadagno applicando la
 stessa aliquota valida per i lavoratori salariati. Inscrive l’indennità soggetta a contributi sul conto individuale della persona assicurata come reddito da attività lucrativa.
 2 Sull’assegno per spese di custodia non sono prelevati contributi.
-3 L’articolo 19 OAVS21 concernente le rimunerazioni di poco momento provenienti
+3 L’articolo 19 OAVS22 concernente le rimunerazioni di poco momento provenienti
 da attività accessorie non è applicabile.
 
 Art. 39
@@ -976,7 +979,7 @@ Crediti per restituzione di rendite irrecuperabili
 (art. 20 LIPG)
 
 Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 79bis
-OAVS22.
+OAVS23.
 Art. 41
 
 Copertura delle spese di amministrazione
@@ -996,11 +999,11 @@ Disposizioni applicabili
 
 Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili per
 analogia le disposizioni del capo quarto come pure degli articoli 34–43, 200–203,
-205–211, 212bis e 213 OAVS23.
+205–211, 212bis e 213 OAVS24.
 
-21
 22
 23
+24
 
 14
 
@@ -1022,7 +1025,7 @@ Esecuzione
 
 pure, d’accordo con il Dipartimento federale della difesa, della protezione della
 popolazione e dello sport e il Dipartimento federale dell’economia, della formazione
-e della ricerca24, raccomandazioni rivolte ai contabili dell’esercito e della protezione
+e della ricerca25, raccomandazioni rivolte ai contabili dell’esercito e della protezione
 civile, ai responsabili per l’organizzazione della formazione di monitori per Gioventù e Sport (G+S) e agli organi responsabili dell’esecuzione del servizio civile.
 Art. 44
 
@@ -1031,19 +1034,19 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 24 dicembre 195925 sulle indennità per perdita di guadagno
+ordinanza del 24 dicembre 195926 sulle indennità per perdita di guadagno
 (OIPG)
 
 2.
 
-ordinanza del 31 luglio 197226 sulle indennità per perdita di guadagno ai
+ordinanza del 31 luglio 197227 sulle indennità per perdita di guadagno ai
 partecipanti ai corsi per monitori di «Gioventù e Sport»
 
 Art. 45
 
 Modifica del diritto vigente
 
-…27
+…28
 Art. 46
 
 Disposizione transitoria
@@ -1057,15 +1060,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2005.
 
-24
-
 25
 
 26
+
 27
+28
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013.
 [RU 1959 2240, 1964 332, 1969 324, 1973 2056 2153, 1976 63, 1981 1020 art. 5,
 1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 app. 3 n. 9, 1999 1854,
