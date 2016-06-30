@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "322.100"
 title: "Gesetz betreffend Massnahmen gegen den Alkohol- und Medikamentenmissbrauch sowie gegen den Drogenkonsum und betreffend Einführung des revidierten Bundesgesetzes über die Betäubungsmittel vom 20. März 1975"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/322.100/versions/2369/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/322.100/versions/3833/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4249"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend Massnahmen gegen den Alkohol- und Medikamentenmissbrauch sowie
 
 (Alkohol- und Drogengesetz)
 
-Vom 19. Februar 1976 (Stand 1. Januar 2013)
+Vom 19. Februar 1976 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -90,9 +90,9 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Die KESB beauftragt mit dem Vollzug in der Regel die Fachstelle. Sie kann dafür die erforderliche Rechtshilfe in Anspruch nehmen.
 
-###### § 11 \*
+###### § 11
 
-<sup>1</sup> Gegen die fürsorgerische Unterbringung in einer Behandlungsinstitution kann gemäss Art. 450 ff. des Zivilgesetzbuches und § 17 Abs. 2 KESG die Rekurskommission für fürsorgerische Unterbringungen (FU-Rekurskommission) Beschwerde erhoben werden. Die Beschwerdefrist beträgt zehn Tage seit Mitteilung des Entscheids. Die Beschwerde muss nicht begründet werden.
+<sup>1</sup> Gegen die fürsorgerische Unterbringung in einer Behandlungsinstitution kann gemäss Art. 450 ff. des Zivilgesetzbuches und § 17 Abs. 2 KESG beim Gericht für fürsorgerische Unterbringungen (FU-Gericht) Beschwerde erhoben werden. Die Beschwerdefrist beträgt zehn Tage seit Mitteilung des Entscheids. Die Beschwerde muss nicht begründet werden. \*
 
 ###### § 12 \* …
 
@@ -144,7 +144,6 @@ KB 21.02.1976
 | 12.09.2012 | 01.01.2013 | § 8 | totalrevidiert | - |
 | 12.09.2012 | 01.01.2013 | § 9 | totalrevidiert | - |
 | 12.09.2012 | 01.01.2013 | § 10 | totalrevidiert | - |
-| 12.09.2012 | 01.01.2013 | § 11 | totalrevidiert | - |
 | 12.09.2012 | 01.01.2013 | § 12 | aufgehoben | - |
 | 12.09.2012 | 01.01.2013 | § 13 | aufgehoben | - |
 | 12.09.2012 | 01.01.2013 | § 14 | aufgehoben | - |
@@ -156,6 +155,7 @@ KB 21.02.1976
 | 12.09.2012 | 01.01.2013 | § 20 | aufgehoben | - |
 | 12.09.2012 | 01.01.2013 | § 21 | aufgehoben | - |
 | 12.09.2012 | 01.01.2013 | § 22 | aufgehoben | - |
+| 03.06.2015 | 01.07.2016 | § 11 Abs. 1 | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -169,7 +169,7 @@ KB 21.02.1976
 | § 8 | 12.09.2012 | 01.01.2013 | totalrevidiert | - |
 | § 9 | 12.09.2012 | 01.01.2013 | totalrevidiert | - |
 | § 10 | 12.09.2012 | 01.01.2013 | totalrevidiert | - |
-| § 11 | 12.09.2012 | 01.01.2013 | totalrevidiert | - |
+| § 11 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 12 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
 | § 13 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
 | § 14 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
