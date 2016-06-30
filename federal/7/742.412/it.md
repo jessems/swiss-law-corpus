@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Ordinanza del 31 ottobre 2012 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD)"
 short: "RSD"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20150101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ Ordinanza
 concernente il trasporto di merci pericolose per ferrovia
 e tramite impianti di trasporto a fune
 (RSD)
-del 31 ottobre 2012 (Stato 1° gennaio 2015)
+del 31 ottobre 2012 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
-visti gli articoli 5 capoverso 1, 10 capoverso 4 e 14 della legge del
-19 dicembre 20081 sul trasporto di merci;
+visti gli articoli 5 capoverso 1, 20 capoverso 3 e 24 capoverso 1 della legge del 25
+settembre 20151 sul trasporto di merci;
 visto l’articolo 48a capoverso 1 della legge del 21 marzo 19972 sull’organizzazione
-del Governo e dell’Amministrazione,
+del Governo e dell’Amministrazione,3
 ordina:
 
 Art. 1
@@ -52,7 +52,7 @@ Rapporto con l’ordinanza sugli addetti alla sicurezza
 
 Alle persone fisiche e giuridiche che trasportano, imballano, riempiono, spediscono,
 caricano o scaricano merci pericolose si applicano anche le disposizioni contenute
-nell’ordinanza del 15 giugno 20013 sugli addetti alla sicurezza.
+nell’ordinanza del 15 giugno 20014 sugli addetti alla sicurezza.
 
 RU 2012 6541
 1
@@ -60,6 +60,9 @@ RS 742.41
 2
 RS 172.010
 3
+Nuovo testo giusta il n. II 6 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in
+vigore dal 1° lug. 2016 (RU 2016 1859).
+4
 RS 741.622
 
 1
@@ -74,8 +77,8 @@ Diritto internazionale
 1 Al trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune
 
 si applica, anche nel traffico nazionale, il regolamento concernente il trasporto
-internazionale per ferrovia delle merci pericolose (RID), appendice C alla Convenzione del 9 maggio 19804 relativa ai trasporti internazionali ferroviari (COTIF) nella
-versione del Protocollo del 3 giugno 19995.
+internazionale per ferrovia delle merci pericolose (RID), appendice C alla Convenzione del 9 maggio 19805 relativa ai trasporti internazionali ferroviari (COTIF) nella
+versione del Protocollo del 3 giugno 19996.
 2 La versione del RID attualmente in vigore è indicata nell’allegato 1.
 
 Art. 4
@@ -113,7 +116,7 @@ zione che ne siano salvaguardate le finalità.
 
 delle merci pericolose secondo la parte 2 RID, insieme alla domanda il richiedente
 deve presentare un rapporto di perizia. Tale rapporto deve essere redatto da periti in
-possesso dei requisiti indicati nell’allegato 3 dell’ordinanza del 31 ottobre 20126 sui
+possesso dei requisiti indicati nell’allegato 3 dell’ordinanza del 31 ottobre 20127 sui
 mezzi di contenimento per merci pericolose.
 Art. 6
 
@@ -122,9 +125,9 @@ Modifiche del RID
 1 L’UFT decide se approvare le eventuali modifiche apportate al RID.
 2 Il DATEC adegua l’allegato 1 alle modifiche del RID.
 
-4
 5
 6
+7
 
 2
 
@@ -245,14 +248,14 @@ Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fun
 
 742.412
 
-Allegato 17
+Allegato 18
 (art. 3 cpv. 2)
 
 Versione applicabile del RID
-Si applicano le prescrizioni dell’edizione 2015 del RID8.
+Si applicano le prescrizioni dell’edizione 2015 del RID9.
 
-7
 8
+9
 
 Nuovo testo giusta il n. I cpv. 1 dell’O del DEFR del 19 nov. 2014, in vigore dal
 1° gen. 2015 (RU 2014 4349).
@@ -269,28 +272,41 @@ internazionali per ferrovia (OTIF), www.otif.org.
 
 Ferrovie
 
-Allegato 2.19
+Allegato 2.110
 (art. 5 cpv. 1)
 
-Deroghe a singole prescrizioni del RID per il trasporto
-di merci pericolose per ferrovia nel traffico nazionale
-Numeri delle
-prescrizioni del RID
-
-Prescrizioni deroganti al RID per il trasporto di merci pericolose
-per ferrovia nel traffico nazionale
+Deroghe a singole prescrizioni del RID per il trasporto di merci
+pericolose per ferrovia nel traffico nazionale
+Numeri delle prescrizioni del Prescrizioni deroganti al RID per il trasporto di merci pericolose per ferrovia nel
+RID
+traffico nazionale
 
 1.1.4.4
 
+2.2.1.2
+
+4.1.4.1 P200 (9)
+
+5.3.1.5
+5.3.6
+
+5.4.1.1.1
+
+10
+11
+12
+
+6
+
 I veicoli stradali trasportati per ferrovia (trasporto combinato) nonché
 il loro contenuto devono soddisfare anche i requisiti dell’allegato 3
-dell’ordinanza del 29 novembre 200210 concernente il trasporto di
+dell’ordinanza del 29 novembre 200211 concernente il trasporto di
 merci pericolose su strada (SDR).
 Gli esplosivi che sono destinati all’impiego su pendii a rischio valanga
 e che devono essere trasportati pronti per l’uso non soggiacciono alle
 prescrizioni del RID se sono soddisfatte le seguenti condizioni:
-– il trasporto avviene direttamente dal luogo di deposito al luogo
-di impiego previsto;
+– il trasporto avviene direttamente dal luogo di deposito al luogo di
+impiego previsto;
 – gli esplosivi sono imballati, caricati e scaricati dai responsabili
 degli esplosivi;
 – il trasporto è accompagnato dai responsabili degli esplosivi;
@@ -300,7 +316,7 @@ dell’orario pubblicato;
 impianto a fune) è presente solo il personale necessario per
 l’esecuzione del trasporto stesso;
 – i responsabili degli esplosivi dispongono del permesso necessario
-secondo gli articoli 51–60 dell’ordinanza del 27 novembre 200011
+secondo gli articoli 51–60 dell’ordinanza del 27 novembre 200012
 sugli esplosivi.
 I recipienti destinati alle immersioni sottomarine che contengono gas
 dei codici di classificazione 1A e 1O devono essere sottoposti a un
@@ -317,21 +333,7 @@ Entrambe le fiancate dei carri che trasportano sostanze radioattive
 della classe 7 in imballaggi o grandi imballaggi (salvo i colli esonerati) devono essere munite delle apposite placche.
 Per designare la merce nel documento di trasporto si può procedere
 come segue:
-
-2.2.1.2
-
-4.1.4.1 P200 (9)
-
-5.3.1.5
-5.3.6
-
-5.4.1.1.1
-
-9
-10
-11
-
-6
+Ad eccezione delle sostanze e degli oggetti della classe 7, è ammessa
 
 Aggiornato dal n. I cpv. 2 dell’O del DEFR del 19 nov. 2014, in vigore dal
 1° gen. 2015 (RU 2014 4349).
@@ -340,19 +342,16 @@ RS 941.411
 
 Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune. O
 
-Numeri delle
-prescrizioni del RID
+742.412
+
+Numeri delle prescrizioni del Prescrizioni deroganti al RID per il trasporto di merci pericolose per ferrovia nel
+RID
+traffico nazionale
 
 6
 
 7.6
 
-742.412
-
-Prescrizioni deroganti al RID per il trasporto di merci pericolose
-per ferrovia nel traffico nazionale
-
-Ad eccezione delle sostanze e degli oggetti della classe 7, è ammessa
 una rubrica collettiva a condizione che al documento di trasporto sia
 allegata una lista (p. es. una bolla di consegna o un «titolo per il
 trasporto stradale») contenente le indicazioni prescritte in 5.4.1.1.1
@@ -367,8 +366,9 @@ prescrizioni del numero 1.2.8.5 dell’appendice X, in vigore fino al
 a condizione che soddisfino le prescrizioni del RID: 6.5.3, 6.5.4.4,
 6.5.4.5 e 6.5.5.1 (eccezion fatta per 6.5.5.1.5 e 6.5.5.1.6).
 Container-cisterna di cantiere:
-I container-cisterna di cantiere possono essere impiegati per il
-trasporto di carburante diesel (n. ONU 1202) se conformi alle prescrizioni dei numeri 1.6 e 6.14 dell’allegato 1 SDR relative alla costruzione e ai controlli.
+I container-cisterna di cantiere possono essere impiegati per il trasporto di carburante diesel (n. ONU 1202) se conformi alle prescrizioni dei
+numeri 1.6 e 6.14 dell’allegato 1 SDR relative alla costruzione e ai
+controlli.
 La sezione 7.5.7 RID si applica per analogia.
 Ai sensi di questo capitolo Rail Express è considerato un collo
 espresso.
@@ -382,35 +382,18 @@ Ferrovie
 Allegato 2.2
 (art. 5 cpv. 1)
 
-Deroghe a singole prescrizioni del RID per il trasporto
-di merci pericolose tramite impianti di trasporto a fune
-nel traffico nazionale
+Deroghe a singole prescrizioni del RID per il trasporto di merci
+pericolose tramite impianti di trasporto a fune nel traffico
+nazionale
 In aggiunta alle deroghe elencate nell’allegato 2.1, al trasporto di merci pericolose
 tramite impianti di trasporto a fune nel traffico nazionale si applicano le seguenti
 deroghe:
-Numeri delle
-prescrizioni del RID
-
-Prescrizioni deroganti al RID per il trasporto di merci pericolose
-tramite impianti di trasporto a fune nel traffico nazionale
+Numeri delle prescrizioni del Prescrizioni deroganti al RID per il trasporto di merci pericolose tramite impianti di
+RID
+trasporto a fune nel traffico nazionale
 
 1.10.3
 3.3
-
-Le prescrizioni relative al piano di sicurezza non sono applicabili.
-La prescrizione speciale 640 non è applicabile al trasporto tramite
-impianti di trasporto a fune corrispondente al n. ONU 1202.
-Le prescrizioni non sono applicabili.
-Le prescrizioni riguardanti la caratterizzazione di colli contenenti
-sostanze pericolose per l’ambiente secondo i criteri del capoverso
-2.2.9.1.10 RID non sono applicabili.
-Cabine e seggiole di impianti di trasporto a fune non soggiacciono alle
-prescrizioni riguardanti la caratterizzazione.
-Le prescrizioni riguardanti la caratterizzazione di contenitori, contenitori intermedi per il trasporto alla rinfusa, CGEM, container-cisterna e
-cisterne mobili con il contrassegno delle sostanze pericolose per
-l’ambiente secondo i criteri del capoverso 2.2.9.1.10 RID non sono
-applicabili.
-
 3.4.13 a)
 5.2.1.8
 5.3.1.3
@@ -427,6 +410,20 @@ applicabili.
 
 8
 
+Le prescrizioni relative al piano di sicurezza non sono applicabili.
+La prescrizione speciale 640 non è applicabile al trasporto tramite
+impianti di trasporto a fune corrispondente al n. ONU 1202.
+Le prescrizioni non sono applicabili.
+Le prescrizioni riguardanti la caratterizzazione di colli contenenti
+sostanze pericolose per l’ambiente secondo i criteri del capoverso
+2.2.9.1.10 RID non sono applicabili.
+Cabine e seggiole di impianti di trasporto a fune non soggiacciono alle
+prescrizioni riguardanti la caratterizzazione.
+Le prescrizioni riguardanti la caratterizzazione di contenitori, contenitori intermedi per il trasporto alla rinfusa, CGEM, container-cisterna e
+cisterne mobili con il contrassegno delle sostanze pericolose per
+l’ambiente secondo i criteri del capoverso 2.2.9.1.10 RID non sono
+applicabili.
+
 Le prescrizioni non sono applicabili.
 Le cisterne devono soddisfare le prescrizioni del RID o le prescrizioni
 dell’ADR.
@@ -440,14 +437,14 @@ Allegato 3
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del DATEC del 3 dicembre 199612 concernente il trasporto di merci
+L’ordinanza del DATEC del 3 dicembre 199613 concernente il trasporto di merci
 pericolose per ferrovia e tramite impianti di trasporto a fune è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
-...13
+...14
 
-12
 13
+14
 
 [RU 1996 3436, 2008 5747 all. n. 19 5995]
 Le mod. possono essere consultate alla RU 2012 6541.
