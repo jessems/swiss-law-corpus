@@ -3,142 +3,200 @@ jurisdiction: "BS"
 number: "811.100"
 title: "Gesetz über öffentliche Ruhetage und Ladenöffnung"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/811.100/versions/3502/show_as_json"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/187270/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3594"
-format: "lexwork"
+format: "pdf"
 ---
+
+Ruhetage und Ladenöffnung: Gesetz
 
 811.100
 
 Gesetz über öffentliche Ruhetage und Ladenöffnung
-
 (RLG)
-
-Vom 29. Juni 2005 (Stand 1. Juli 2015)
-
+Vom 29. Juni 2005 (Stand 1. Juli 2016)
 Der Grosse Rat des Kantons Basel-Stadt,
-
-nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 04.1474.01 (9417) vom 14. Dezember 2004 sowie in den Bericht der Wirtschafts- und Abgabekommission Nr. 04.1474.02 vom 23. Mai 2005,
-
+nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 04.1474.01 vom 14. Dezember 2004
+sowie in den Bericht der Wirtschafts- und Abgabekommission Nr. 04.1474.02 vom 23. Mai 2005,
 beschliesst:
 
-# I. Allgemeines
+I. Allgemeines
+§ 1
 
-###### § 1 Zweck
+Zweck
 
-<sup>1</sup> Dieses Gesetz soll Rahmenbedingungen schaffen für allgemeine Ruhe, Besinnung und Erholung sowie für gemeinsame soziale, kulturelle und religiöse Betätigung und gemeinsame Freizeitgestaltung an den öffentlichen Ruhetagen und ausserhalb der allgemeinen Öffnungszeiten der Verkaufslokale an den Werktagen.
+Dieses Gesetz soll Rahmenbedingungen schaffen für allgemeine Ruhe, Besinnung und Erholung sowie für gemeinsame soziale, kulturelle und religiöse Betätigung und gemeinsame Freizeitgestaltung an
+den öffentlichen Ruhetagen und ausserhalb der allgemeinen Öffnungszeiten der Verkaufslokale an den
+Werktagen.
+1
 
-# II. Rahmenbedingungen für die öffentlichen Ruhetage
+II. Rahmenbedingungen für die öffentlichen Ruhetage
+§ 2
+1
 
-###### § 2 Ruhetage
+Ruhetage
 
-<sup>1</sup> Öffentliche Ruhetage sind:
+Öffentliche Ruhetage sind:
+a) 1) die hohen Feiertage: Karfreitag, Ostersonntag, Pfingstsonntag und Weihnachtstag;
+b) 2) die übrigen Feiertage: Neujahr, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, Stephanstag,
+Bettag sowie der 1. August;
+3)
+c)
+die übrigen Sonntage.
 
-- a) \* die hohen Feiertage: Karfreitag, Ostersonntag, Pfingstsonntag und Weihnachtstag;
-- b) \* die übrigen Feiertage: Neujahr, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, Stephanstag, Bettag sowie der 1. August;
-- c) \* die übrigen Sonntage.
+§ 3
 
-###### § 3 Ruhegebot
+Ruhegebot
 
-<sup>1</sup> An öffentlichen Ruhetagen sind alle Tätigkeiten untersagt, die geeignet sind, die Zweckbestimmungen dieses Gesetzes zu beeinträchtigen, oder die Lärm oder Störung im Übermass verursachen.
+An öffentlichen Ruhetagen sind alle Tätigkeiten untersagt, die geeignet sind, die Zweckbestimmungen dieses Gesetzes zu beeinträchtigen, oder die Lärm oder Störung im Übermass verursachen.
+1
 
-###### § 4 Ausnahmen
+§ 4
 
-<sup>1</sup> An den öffentlichen Ruhetagen sind folgende Betriebsöffnungen, Anlässe und Veranstaltungen erlaubt:
+Ausnahmen
 
-- a) Bäckereien, Konditoreien, Blumengeschäfte und Kioske: von 08.00 Uhr bis 17.00 Uhr;
-- b) Offene Verkaufsstände für Esswaren und alkoholfreie Getränke: von 10.00 Uhr bis 20.00 Uhr;
-- c) Anlässe, Veranstaltungen und Betriebe, die der Gesundheit, der Erholung, dem Sport, der Kultur oder der Unterhaltung dienen – an hohen Feiertagen jedoch nur, wenn eine Beeinträchtigung der besonderen Feiertagsruhe für die Nachbarschaft oder die weitere Umgebung ausgeschlossen ist: von 10.00 Uhr bis 24.00 Uhr;
-- d) \* Flohmärkte, an denen vorwiegend mit alten und gebrauchten Waren gehandelt wird: von 10.00 Uhr bis 18.00 Uhr einschliesslich Auf- und Abbau.
+An den öffentlichen Ruhetagen sind folgende Betriebsöffnungen, Anlässe und Veranstaltungen erlaubt:
+a)
+Bäckereien, Konditoreien, Blumengeschäfte und Kioske: von 08.00 Uhr bis 17.00 Uhr;
+b) Offene Verkaufsstände für Esswaren und alkoholfreie Getränke: von 10.00 Uhr bis 20.00
+Uhr;
+c)
+Anlässe, Veranstaltungen und Betriebe, die der Gesundheit, der Erholung, dem Sport, der
+Kultur oder der Unterhaltung dienen – an hohen Feiertagen jedoch nur, wenn eine Beeinträchtigung der besonderen Feiertagsruhe für die Nachbarschaft oder die weitere Umgebung
+ausgeschlossen ist: von 10.00 Uhr bis 24.00 Uhr;
+d) 4) Flohmärkte, an denen vorwiegend mit alten und gebrauchten Waren gehandelt wird: von
+10.00 Uhr bis 18.00 Uhr einschliesslich Auf- und Abbau.
+1
 
-<sup>2</sup> Wenn ein besonderer Bedarf vorliegt, kann das zuständige Departement im Rahmen einer Interessenabwägung mit den Zweckbestimmungen dieses Gesetzes zeitlich befristet weitere Ausnahmen bewilligen.
+1)
+2)
+3)
+4)
 
-###### § 4a \* Weitere Ausnahmen: Bewilligungsfreie verkaufsoffene Sonntage
+§ 2 lit. a in der Fassung des GRB vom 15. 5. 2013 (wirksam seit 1. 7. 2013; Geschäftsnr. 13.0434).
+§ 2 lit. b in der Fassung des GRB vom 15. 5. 2013 (wirksam seit 1. 7. 2013; Geschäftsnr. 13.0434).
+§ 2 lit. c in der Fassung des GRB vom 29. 6. 2005 (wirksam seit 14. 8. 2005; Geschäftsnr. 04.1474).
+Eingefügt am 15. April 2015, wirksam seit 1. Juli 2015 (KB 18.04.2015)
 
-<sup>1</sup> An zwei Adventssonntagen pro Kalenderjahr können die Verkaufslokale von 13.00 Uhr bis 18.00 Uhr bewilligungsfrei geöffnet haben und Arbeitnehmende beschäftigen.
+1
 
-<sup>2</sup> Das zuständige Departement legt die Daten nach Anhörung der Sozialpartner fest und publiziert diese zu Jahresbeginn im Kantonsblatt.
+Ruhetage und Ladenöffnung: Gesetz
 
-# III. Ladenöffnungszeiten an Werktagen
+811.100
 
-###### § 5 Grundsatz
+Wenn ein besonderer Bedarf vorliegt, kann das zuständige Departement im Rahmen einer Interessenabwägung mit den Zweckbestimmungen dieses Gesetzes zeitlich befristet weitere Ausnahmen bewilligen.
+2
 
-<sup>1</sup> Die Verkaufslokale können an Werktagen wie folgt geöffnet bleiben:
+§ 4a 5)
 
-- a) von Montag bis Freitag von 06.00 Uhr bis 20.00 Uhr;
-- b) an Samstagen und an Vortagen vor Feiertagen von 06.00 Uhr bis 18.00 Uhr;
-- c) an Heiligabend und Gründonnerstag von 06.00 Uhr bis 17.00 Uhr.
+Weitere Ausnahmen: Bewilligungsfreie verkaufsoffene Sonntage
 
-###### § 6 Ausnahmebewilligungen
+An zwei Adventssonntagen pro Kalenderjahr können die Verkaufslokale von 13.00 Uhr bis 18.00
+Uhr bewilligungsfrei geöffnet haben und Arbeitnehmende beschäftigen.
+2
+Das zuständige Departement legt die Daten nach Anhörung der Sozialpartner fest und publiziert diese
+zu Jahresbeginn im Kantonsblatt.
+1
 
-<sup>1</sup> Wenn ein besonderer Bedarf vorliegt, kann das zuständige Departement im Rahmen einer Interessenabwägung mit den Zweckbestimmungen dieses Gesetzes zeitlich befristet Ausnahmen bewilligen, insbesondere für Messen und Märkte, die Fasnacht oder andere besondere Anlässe.
+III. Ladenöffnungszeiten an Werktagen
+§ 5
+1
 
-# IV. Besondere Regelungen
+Grundsatz
 
-###### § 7 Familienbetriebe
+Die Verkaufslokale können an Werktagen wie folgt geöffnet bleiben:
+a)
+von Montag bis Freitag von 06.00 Uhr bis 20.00 Uhr;
+b) an Samstagen und an Vortagen vor Feiertagen von 06.00 Uhr bis 18.00 Uhr;
+c)
+an Heiligabend und Gründonnerstag von 06.00 Uhr bis 17.00 Uhr.
 
-<sup>1</sup> Das zuständige Departement kann Verkaufslokalen, welche die Voraussetzungen von Art. 4 Abs. 1 des Arbeitsgesetzes vom 13. März 1964 erfüllen, erweiterte Öffnungszeiten bewilligen.
+§ 6
 
-###### § 8 Bahnhöfe
+Ausnahmebewilligungen
 
-<sup>1</sup> Verkaufslokale an Bahnhöfen können an jedem Wochentag von 06.00 Uhr bis 22.00 Uhr geöffnet bleiben.
+Wenn ein besonderer Bedarf vorliegt, kann das zuständige Departement im Rahmen einer Interessenabwägung mit den Zweckbestimmungen dieses Gesetzes zeitlich befristet Ausnahmen bewilligen, insbesondere für Messen und Märkte, die Fasnacht oder andere besondere Anlässe.
+1
 
-<sup>2</sup> Der Regierungsrat legt den jeweiligen Bahnhofsperimeter fest.
+IV. Besondere Regelungen
+§ 7
 
-###### § 9 Messe Schweiz
+Familienbetriebe
 
-<sup>1</sup> Die Messe Schweiz ist ermächtigt, die Öffnungs- und Verkaufszeiten für die von ihr organisierten und zur Hauptsache in ihren Räumlichkeiten stattfindenden Fach- und Publikumsmessen an allen Wochentagen innerhalb des Zeitrahmens von 08.00 Uhr bis 22.00 Uhr selbst festzulegen.
+Das zuständige Departement kann Verkaufslokalen, welche die Voraussetzungen von Art. 4 Abs. 1
+des Arbeitsgesetzes vom 13. März 1964 erfüllen, erweiterte Öffnungszeiten bewilligen.
+1
 
-# V. Ausführungsgestimmungen
+§ 8
 
-###### § 10
+Bahnhöfe
 
-<sup>1</sup> Der Regierungsrat erlässt auf dem Verordnungswege die für den Vollzug dieses Gesetzes erforderlichen Bestimmungen.
+Verkaufslokale an Bahnhöfen können an jedem Wochentag von 06.00 Uhr bis 22.00 Uhr geöffnet
+bleiben.
+2
+Der Regierungsrat legt den jeweiligen Bahnhofsperimeter fest.
+1
 
-# VI. Sanktionen
+§ 9
 
-###### § 11 Entzug der Bewilligung
+Messe Schweiz
 
-<sup>1</sup> Die Bewilligungsbehörde kann Bewilligungen gemäss diesem Gesetz entziehen oder die Erteilung weiterer Bewilligungen verweigern, wenn die gesetzlichen Vorschriften verletzt werden.
+Die Messe Schweiz ist ermächtigt, die Öffnungs- und Verkaufszeiten für die von ihr organisierten
+und zur Hauptsache in ihren Räumlichkeiten stattfindenden Fach- und Publikumsmessen an allen Wochentagen innerhalb des Zeitrahmens von 08.00 Uhr bis 22.00 Uhr selbst festzulegen.
+1
 
-###### § 12 Verzeigungen
+V. Ausführungsgestimmungen
+§ 10
+Der Regierungsrat erlässt auf dem Verordnungswege die für den Vollzug dieses Gesetzes erforderli chen Bestimmungen.
+1
 
-<sup>1</sup> Verzeigungen wegen Zuwiderhandlungen gegen dieses Gesetz und seine Ausführungsbestimmungen erfolgen durch das zuständige Departement.
+5)
 
-<sup>2</sup> Das Strafverfahren richtet sich nach dem kantonalen Übertretungsstrafgesetz sowie der Strafprozessordnung[^1].
+§ 4a eingefügt durch GRB vom 15. 5. 2013 (wirksam seit 1. 7. 2013; Geschäftsnr. 13.0434).
 
-# VII. Schlussbestimmungen
+2
 
-###### § 13
+Ruhetage und Ladenöffnung: Gesetz
 
-<sup>1</sup> Durch dieses Gesetz wird das Gesetz betreffend die öffentlichen Ruhetage sowie die Ladenschlusszeiten der Verkaufslokale an Werktagen (Ruhetags- und Ladenschlussgesetz) vom 13. Oktober 1993 aufgehoben.
+811.100
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird mit Eintritt der Rechtskraft wirksam.[^2]
+VI. Sanktionen
+§ 11
 
-KB 02.07.2005
+Entzug der Bewilligung
 
-# Änderungstabelle - Nach Beschluss
+Die Bewilligungsbehörde kann Bewilligungen gemäss diesem Gesetz entziehen oder die Erteilung
+weiterer Bewilligungen verweigern, wenn die gesetzlichen Vorschriften verletzt werden.
+1
 
-| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
-|---|---|---|---|---|
-| 29.06.2005 | 14.08.2005 | Erlass | Erstfassung | KB 02.07.2005 |
-| 29.06.2005 | 14.08.2005 | § 2 Abs. 1, lit. c) | geändert | - |
-| 15.05.2013 | 01.07.2013 | § 2 Abs. 1, lit. a) | geändert | - |
-| 15.05.2013 | 01.07.2013 | § 2 Abs. 1, lit. b) | geändert | - |
-| 15.05.2013 | 01.07.2013 | § 4a | eingefügt | - |
-| 15.04.2015 | 01.07.2015 | § 4 Abs. 1, lit. d) | eingefügt | KB 18.04.2015 |
+§ 12
 
-# Änderungstabelle - Nach Artikel
+Überweisung mit Antrag 6)
 
-| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
-|---|---|---|---|---|
-| Erlass | 29.06.2005 | 14.08.2005 | Erstfassung | KB 02.07.2005 |
-| § 2 Abs. 1, lit. a) | 15.05.2013 | 01.07.2013 | geändert | - |
-| § 2 Abs. 1, lit. b) | 15.05.2013 | 01.07.2013 | geändert | - |
-| § 2 Abs. 1, lit. c) | 29.06.2005 | 14.08.2005 | geändert | - |
-| § 4 Abs. 1, lit. d) | 15.04.2015 | 01.07.2015 | eingefügt | KB 18.04.2015 |
-| § 4a | 15.05.2013 | 01.07.2013 | eingefügt | - |
+Überweisungen mit Antrag wegen Zuwiderhandlungen gegen dieses Gesetz und seine Ausführungsbestimmungen erfolgen durch das zuständige Departement. 7)
+2
+Das Strafverfahren richtet sich nach dem kantonalen Übertretungsstrafgesetz sowie der Strafprozessordnung 8).
+1
 
-[^1]: § 12 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
-[^2]: Wirksam seit 14. 8. 2005.
+VII. Schlussbestimmungen
+§ 13
+Durch dieses Gesetz wird das Gesetz betreffend die öffentlichen Ruhetage sowie die Ladenschlusszeiten der Verkaufslokale an Werktagen (Ruhetags- und Ladenschlussgesetz) vom 13. Oktober 1993
+aufgehoben.
+1
+
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird mit Eintritt der Rechtskraft
+wirksam. 9)
+
+6)
+7)
+8)
+9)
+
+Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
+Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
+§ 12 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010
+(SG 257.100).
+Wirksam seit 14. 8. 2005.
+
+3
