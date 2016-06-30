@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24.01"
 title: "Règlement d’exécution de la loi sur la vente à l'emporter des boissons alcooliques"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/177201/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/177202/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31579"
 format: "pdf"
 ---
@@ -41,8 +41,8 @@ a) vérifie les pièces produites;
 b) vérifie que le requérant soit de nationalité suisse, ou au bénéfice d'un permis d'établissement, ou visé par l'accord du 21 juin 1999 entre la Confédération suisse, d'une part, et
 la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes, ou par l'accord du 21 juin 2001 amendant la convention du 4 janvier 1960
 instituant l'Association européenne de libre échange (art. 6, lettre a, de la loi);
-c) sollicite le préavis de la gendarmerie afin de s'assurer que les locaux ne soient pas susceptibles de troubler l'ordre public, en particulier la tranquillité publique, du fait de leur
-construction, de leur aménagement et de leur implantation manifestement inappropriés (art. 7, lettre a, de la loi;
+c) sollicite le préavis de la police afin de s'assurer que les locaux ne soient pas susceptibles de troubler l'ordre public, en particulier la tranquillité publique, du fait de leur
+construction, de leur aménagement et de leur implantation manifestement inappropriés (art. 7, lettre a, de la loi);(9)
 d) sollicite le préavis du service de la consommation et des affaires vétérinaires (art. 7, lettre b, de la loi); (4)
 e) sollicite une enquête de police, aux fins de s'assurer que le requérant réponde à la condition prévue à l'article 6, lettre c, de la loi.
 Art. 4 Décision
@@ -92,6 +92,7 @@ Entrée en vigueur
 12.12.2012
 15.05.2014
 28.10.2015
+15.06.2016
 
 30.05.2006
 01.12.2006
@@ -101,6 +102,7 @@ Entrée en vigueur
 01.01.2013
 15.05.2014
 01.01.2016
+01.07.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -111,3 +113,4 @@ Modifications :
 6. n.t. : 2/2a
 7. n.t. : rectification selon 7C/1, B 2 05 (1)
 8. n. : (d. : 6 >> 7) 6
+9. n.t. : 3/c
