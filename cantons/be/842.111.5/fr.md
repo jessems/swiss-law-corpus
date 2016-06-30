@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.5"
 title: "Verordnung über die Ausnahmen von der Zulassungseinschränkung für Leistungserbringerinnen und Leistungserbringer zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "fr"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/103096/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/103098/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19914"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur les exceptions à la limitation de l’admission des fournisseurs de
 prestations à pratiquer à la charge de l’assurance-maladie obligatoire
 (OEA)
-du 29.01.2014 (état au 01.02.2014)
+du 29.01.2014 (état au 01.07.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 3, lettre a et l’article 4 de l’ordonnance fédérale du 3 juillet 2013 sur
@@ -86,7 +86,7 @@ Art. 6
 Entrée en vigueur, validité, publication extraordinaire
 1
 La présente ordonnance entre en vigueur le 1 er février 2014; sa validité est
-limitée au 30 juin 2016.
+limitée au 30 juin 2019. *
 2
 
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
@@ -111,10 +111,12 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 29.01.2014
+24.08.2016
 
 Entrée en
 vigueur
 01.02.2014
+01.07.2016
 
 Elément
 
@@ -123,10 +125,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 6 al. 1
 
 première version
+modifié
 
 14-22
+16-055
 
 842.111.5
 
@@ -138,17 +143,22 @@ Elément
 Décision
 
 Texte législatif
+Art. 6 al. 1
 
 29.01.2014
+24.08.2016
 
 Entrée en
 vigueur
 01.02.2014
+01.07.2016
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 14-22
+16-055
