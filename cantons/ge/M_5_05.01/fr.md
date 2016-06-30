@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 05.01"
 title: "Règlement d’application de la loi sur la faune"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/178215/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/178216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31683"
 format: "pdf"
 ---
@@ -43,8 +43,8 @@ Art. 5 Espèces occasionnant des perturbations
 Les taupes, rats, souris, mulots et campagnols, ainsi que les invertébrés, qui causent des dommages avérés aux cultures, aux forêts et aux biens, ou qui constituent une gêne grave
 pour l’homme ou pour les animaux domestiques, ou un danger pour leur santé, peuvent être éliminés, sans autorisation spéciale.
 Art. 6 Animaux blessés ou morts
-1 Les animaux sauvages trouvés blessés, péris ou tués accidentellement, doivent être laissés sur place et annoncés à la gendarmerie, au service de la consommation et des affaires
-vétérinaires ou à la direction générale(7).
+1 Les animaux sauvages trouvés blessés, péris ou tués accidentellement, doivent être laissés sur place et annoncés à la police, au service de la consommation et des affaires
+vétérinaires ou à la direction générale.(10)
 2 Leur appropriation est soumise à autorisation.
 Art. 7 Chasse photographique
 1 La chasse photographique ou cinématographique ne doit pas porter atteinte à la vie des animaux, ni perturber le milieu.
@@ -317,9 +317,11 @@ R d’application de la loi sur la faune
 
 30.11.2009
 25.11.2015
+15.06.2016
 
 08.12.2009
 17.05.2016
+01.07.2016
 
 Modifications :
 1. n.t. : 2; a. : chap. VI, 29
@@ -332,3 +334,4 @@ Modifications :
 24 (note), 24, 25, 28, 30, 30A, 31)
 8. n.t. : 25
 9. n.t. : 2
+10. n.t. : 6/1
