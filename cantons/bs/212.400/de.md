@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.400"
 title: "Kindes- und Erwachsenenschutzgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.400/versions/2542/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.400/versions/3819/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3866"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kindes- und Erwachsenenschutzgesetz[^1]
 
 (KESG)
 
-Vom 12. September 2012 (Stand 1. Januar 2013)
+Vom 12. September 2012 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -214,23 +214,41 @@ beschliesst:
 
 <sup>1</sup> Die gerichtliche Beschwerdeinstanz für alle Beschwerden gegen Entscheidungen der Kindes- und Erwachsenenschutzbehörde ist das Verwaltungsgericht, mit Ausnahme der in Abs. 2 genannten Fälle.
 
-<sup>2</sup> Die gerichtliche Beschwerdeinstanz gegen Entscheide im Zusammenhang mit der fürsorgerischen Unterbringung von Erwachsenen einschliesslich der in Art. 439 ZGB genannten Fälle sowie der Entscheidungen gemäss §§ 14 und 15 dieses Gesetzes ist die Rekurskommission für fürsorgerische Unterbringungen (nachfolgend FU-Rekurskommission genannt).
+<sup>2</sup> Die gerichtliche Beschwerdeinstanz gegen Entscheide im Zusammenhang mit der fürsorgerischen Unterbringung von Erwachsenen einschliesslich der in Art. 439 ZGB genannten Fälle sowie der Entscheidungen gemäss §§ 14 und 15 dieses Gesetzes ist das Gericht für fürsorgerische Unterbringungen. \*
 
-###### § 18 FU-Rekurskommission
+###### § 18 Gericht für fürsorgerische Unterbringungen \*
 
-<sup>1</sup> Die FU-Rekurskommission ist eine interdisziplinär zusammengesetzte gerichtliche Behörde. Sie besteht aus Fachärztinnen und Fachärzten für Psychiatrie und Psychotherapie, aus Fachleuten im psychosozialen Bereich sowie aus Juristinnen und Juristen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Vorsitzenden der FU-Rekurskommission sowie ihre Stellvertretung haben die gesetzlichen Wählbarkeitsvoraussetzungen für Gerichtspräsidien zu erfüllen. Für die übrigen Mitglieder gelten die Wählbarkeitsvoraussetzungen für Richterinnen und Richter, wobei für die ärztlichen Mitglieder und die Mitglieder aus dem psychosozialen Bereich von der Voraussetzung der Stimmberechtigung in kantonalen Angelegenheiten abgesehen werden kann.
+<sup>2</sup> … \*
 
-<sup>3</sup> Für die einzelnen Verfahren werden Spruchkammern gebildet, bestehend aus einem ärztlichen Mitglied, einem Mitglied aus dem psychosozialen Bereich und einem juristischen Mitglied. Ist der angefochtene Entscheid von der KESB ergangen, ist eine abweichende Zusammensetzung der Spruchkammer möglich.
+<sup>3</sup> … \*
 
-<sup>4</sup> Der Regierungsrat wählt die FU-Rekurskommission auf seine Amtszeit. Es sind genügend Mitglieder zu bestimmen, damit die in diesem Gesetz genannten Aufgaben fristgerecht erfüllt werden können.
+<sup>4</sup> … \*
 
 ###### § 19 Verfahren
 
 <sup>1</sup> Das Verfahren vor den gerichtlichen Beschwerdeinstanzen richtet sich nach dem Gesetz über die Verfassungs- und Verwaltungsrechtspflege (VRPG), soweit durch Bundesrecht oder dieses Gesetz nichts anderes bestimmt wird.
 
-<sup>2</sup> Das Verfahren vor der FU-Rekurskommission ist nicht öffentlich. Der Entscheid wird im Anschluss an die Beratung von der Vorsitzenden oder dem Vorsitzenden in der Regel mündlich eröffnet und kurz begründet. Anstelle der mündlichen Eröffnung kann auch eine schriftliche Eröffnung des Entscheids erfolgen. Das Verfahren ist kostenlos, doch kann bei offensichtlich mutwilliger Beschwerdeführung eine Spruchgebühr auferlegt werden.
+<sup>2</sup> Das Verfahren vor dem Gericht für fürsorgerische Unterbringungen ist nicht öffentlich. Der Entscheid wird im Anschluss an die Beratung von der Vorsitzenden oder dem Vorsitzenden des Spruchkörpers in der Regel mündlich eröffnet und kurz begründet. Anstelle der mündlichen Eröffnung kann auch eine schriftliche Eröffnung des Entscheids erfolgen. Die eröffneten Entscheide werden schriftlich begründet. Das Verfahren ist kostenlos, doch kann bei offensichtlich mutwilliger Beschwerdeführung eine Spruchgebühr auferlegt werden. \*
+
+###### § 19<sup>bis</sup> \* Gutachten und ärztliche Stellungnahmen
+
+<sup>1</sup> Die gemäss Art. 450e Abs. 3 ZGB einzuholenden fachärztlichen Gutachten können auch durch ein ärztliches Mitglied des Gerichts für fürsorgerische Unterbringungen erstellt werden. Dieses Mitglied kann dem in derselben Sache entscheidenden Spruchkörper nicht angehören.
+
+<sup>2</sup> Die bzw. der Vorsitzende des Spruchkörpers kann einen Bericht einer einweisenden, behandelnden oder vorbehandelnden Ärztin bzw. Arztes einholen.
+
+<sup>3</sup> Die bzw. der Vorsitzende des Spruchkörpers kann Ärztinnen und Ärzte der Einrichtung als Experten zur Verhandlung vorladen.
+
+###### § 19<sup>ter</sup> \* Durchführung der Verhandlung
+
+<sup>1</sup> Die Vorladung zu mündlichen Verhandlungen gemäss Art. 450e Abs. 4 ZGB und § 19 richtet sich nach Art. 133 ff. ZPO.
+
+<sup>2</sup> Die anlässlich einer mündlichen Verhandlung getätigten Aussagen der Beschwerdeführerin bzw. des Beschwerdeführers und weiteren angehörten Personen werden in ihrem wesentlichen Inhalt zu Protokoll genommen. Das Protokoll ist von der das Protokoll verfassenden Person zu unterzeichnen.
+
+<sup>3</sup> Auf Anordnung der bzw. des Vorsitzenden des Spruchkörpers können anstelle einer schriftlichen Protokollierung die Aussagen auf Tonband, auf Video oder mit anderen geeigneten technischen Hilfsmitteln aufgezeichnet werden.
+
+<sup>4</sup> Das Gericht hört die Beschwerdeführerin bzw. den Beschwerdeführer an und führt die Verhandlung durch. Von dieser Anhörung kann nur abgesehen werden, wenn die Beschwerdeführerin bzw. der Beschwerdeführer sie ablehnt oder ihr unentschuldigt fern bleibt oder wenn gesundheitliche Gründe zwingend dagegen sprechen.
 
 ###### § 20 Aufsicht
 
@@ -304,12 +322,30 @@ Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Das Gesetz wird 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 12.09.2012 | 01.01.2013 | Erlass | Erstfassung | 15.09.2012 |
+| 03.06.2015 | 01.07.2016 | § 17 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 18 | Titel geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 18 Abs. 1 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 18 Abs. 2 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 18 Abs. 3 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 18 Abs. 4 | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 19 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 19<sup>bis</sup> | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 19<sup>ter</sup> | eingefügt | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.09.2012 | 01.01.2013 | Erstfassung | 15.09.2012 |
+| § 17 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 18 | 03.06.2015 | 01.07.2016 | Titel geändert | KB 06.06.2015 |
+| § 18 Abs. 1 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 18 Abs. 2 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 18 Abs. 3 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 18 Abs. 4 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 19 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 19<sup>bis</sup> | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 19<sup>ter</sup> | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 
 [^1]: Vom Bundesamt für Justiz formell zur Kenntnis genommen am 7. 1. 2013.
 [^2]: SG 161.100.
