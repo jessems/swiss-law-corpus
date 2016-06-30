@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "812.900"
 title: "Verordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/19724/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/19729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4558"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Entsendeverordnung
 
 Verordnung zum Bundesgesetz über die in die Schweiz
 entsandten Arbeitnehmerinnen und Arbeitnehmer
-Vom 2. Dezember 2003 (Stand 1. Januar 2009)
+Vom 2. Dezember 2003 (Stand 1. Juli 2016)
 Der Regierungsrat des Kantons Basel-Stadt
 beschliesst gestützt auf das Bundesgesetz über die in die Schweiz
 entsandten Arbeitnehmerinnen und Arbeitnehmer vom 8. Oktober
@@ -24,7 +24,7 @@ Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen
 und Arbeitnehmer (EntsV) vom 21. Mai 2003 3) folgende Verordnung:
 
 I. Entsandte Arbeitnehmerinnen und Arbeitnehmer
-§ 1.
+§ 1
 
 Vollzugsbehörden (Art. 7 Abs. 1 lit. d EntsG)
 
@@ -32,7 +32,7 @@ Als zuständige kantonale Behörde gemäss Art. 7 Abs. 1 lit. d des
 Bundesgesetzes wird das Amt für Wirtschaft und Arbeit (AWA) bezeichnet.
 1
 
-§ 2.
+§ 2
 Die Kontrollorgane gemäss Art. 7 des Bundesgesetzes sowie die involvierten kantonalen Amtsstellen koordinieren ihre Tätigkeiten und
 arbeiten insbesondere auch mit den Kontrollorganen und Amtsstellen
 anderer Kantone zusammen. Es sind namentlich einheitliche Erhebungen und Beschaffung von Unterlagen, Informationen und Statistiken anzustreben.
@@ -40,7 +40,7 @@ anderer Kantone zusammen. Es sind namentlich einheitliche Erhebungen und Beschaf
 Sie tauschen untereinander die erforderlichen Auskünfte und Unterlagen aus.
 1
 
-§ 3.
+§ 3
 
 Finanzierung der paritätischen Kommission (Art. 7 Abs.
 5 EntsG)
@@ -62,7 +62,7 @@ SR 823.201.
 1
 
 812.900
-§ 4.
+§ 4
 
 Arbeitnehmerschutz
 
@@ -75,7 +75,7 @@ schriftlich in Form einer Verfügung eröffnet.
 Die Verfügung ist zu begründen und mit einer Rechtsmittelbelehrung zu versehen.
 1
 
-§ 4 a. 4)
+§ 4 a 4)
 Für Handlungen der tripartiten Kommission oder des Amtes für
 Wirtschaft und Arbeit (AWA) im Zusammenhang mit einer Betriebskontrolle werden folgende Gebühren beim kontrollierten Betrieb erhoben, sofern bei ihm ein Verstoss gegen das Bundesgesetz über die in
 die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer festgestellt wird:
@@ -119,7 +119,7 @@ Entsendeverordnung
 
 812.900
 
-§ 5.
+§ 5
 Gegen Verfügungen der zuständigen Behörde kann innert 10 Tagen
 seit Eröffnung beim zuständigen Departement Rekurs angemeldet
 werden. Innert 30 Tagen vom gleichen Zeitpunkt an gerechnet, ist die
@@ -133,16 +133,16 @@ verwaltungsgerichtliche Rekursverfahren nach dem Gesetz über die
 Verwaltungsrechtspflege 5).
 1
 
-§ 6.
+§ 6
 
 Strafbestimmungen (Art. 12 EntsG)
 
-Die Strafverfolgung richtet sich nach der Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren sowie sinngemäss
-nach der Strafprozessordnung 6) und dem Gerichtsorganisationsgesetz.
+Die Zuständigkeit zur Strafverfolgung richtet sich nach der Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens
+bei Vergehen und Übertretungen vom 21. Dezember 2010. 6)
 1
 
 II. Tripartite Kommission
-§ 7.
+§ 7
 
 Wahl und Organisation (Art. 360b OR)
 
@@ -168,8 +168,7 @@ Arbeit (AWA) geführt.
 1
 
 § 5 Abs. 3: Jetziger Titel: Gesetz über die Verfassungs- und Verwaltungsrechtspflege (VPRG).
-§ 6: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5.
-10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 7)
 § 7 Abs. 4 geändert durch § 3 Ziff. 103 der Zuständigkeitsverordnung vom 9.
 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
@@ -180,7 +179,7 @@ Arbeit (AWA) geführt.
 3
 
 812.900
-§ 8.
+§ 8
 
 Arbeitnehmerschutz
 
@@ -190,7 +189,7 @@ Die tripartite Kommission kann Expertinnen und Experten beiziehen. Sie kann zur 
 Ausschüsse bilden.
 1
 
-§ 9.
+§ 9
 
 Finanzierung
 
@@ -200,7 +199,7 @@ Kosten gehen zu Lasten des Staates.
 Der Regierungsrat regelt die Entschädigung der Mitglieder der tripartiten Kommission.
 1
 
-§ 10. 8)
+§ 10 8)
 
 Durchführung von Untersuchungen
 
@@ -210,7 +209,7 @@ im Streitfall, welche Unterlagen für die Durchführung von Untersuchungen gemä
 
 III. Änderung bisherigen Rechts, Übergangs- und
 Schlussbestimmungen
-§ 11.
+§ 11
 Die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren vom 16. Dezember 1997 wird wie folgt geändert: 9)
 1
 
