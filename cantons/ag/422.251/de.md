@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.251"
 title: "Verordnung über die Berufsmaturität an Berufsmittelschulen"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/4867/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/4868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1333"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Berufsmaturität an Berufsmittelschulen
 (V Berufsmaturität BMS)
-Vom 7. November 2007 (Stand 1. August 2014)
+Vom 7. November 2007 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 18 Abs. 2 und 35 Abs. 1 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1) sowie Art. 8 Abs. 2, 14 Abs. 1, 20 Abs. 1
@@ -27,15 +27,13 @@ beschliesst:
 Lehrbegleitende Berufsmittelschulen
 1
 In das erste Semester einer lehrbegleitenden Berufsmittelschule wird definitiv aufgenommen, wer *
-a)
-an der Abschlussprüfung der aargauischen Bezirksschule die Übertrittsberechtigung (Abschlussnote mindestens 4,4) erlangt hat oder über einen gleichwertigen Schulabschluss verfügt,
-b)
-im Zwischenbericht für das erste Semester der 4. Klasse der Bezirksschule in
-denjenigen Fächern, die bei der Abschlussprüfung den Erfahrungsteil bilden,
+a) * am Ende der Abschlussklasse der Bezirks- beziehungsweise Sekundarschule
+in den Fächern und nach Berechnung gemäss Anhang 1 beziehungsweise 3
 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von
-mindestens 4,4 erzielt hat. Die Noten in den Fächern Musik und Bildnerisches
-Gestalten werden dabei zu einer Note zusammengefasst.
-
+mindestens 4,4 beziehungsweise 5,3 erzielt hat oder über einen gleichwertigen
+Schulabschluss verfügt,
+b) * am Ende des 1. Semesters der Abschlussklasse der Bezirks- beziehungsweise
+Sekundarschule in den Fächern und nach Berechnung gemäss Anhang 2 beziehungsweise 4 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,4 beziehungsweise 5,3 erzielt hat.
 1)
 2)
 
@@ -51,10 +49,13 @@ AGS 2007 S. 463
 1bis
 
 Die in Absatz 1 aufgeführten Notendurchschnitte berechtigen zur einmaligen
-Aufnahme auf Beginn eines der beiden auf die Bezirksschulabschlussprüfung folgenden Schuljahre. *
+Aufnahme auf Beginn eines der beiden Schuljahre, die im Anschluss an die Abschlussklasse der Bezirks- oder Sekundarschule folgen. *
 2
 Wer die Voraussetzungen von Absatz 1 nicht erfüllt, hat eine Aufnahmeprüfung
 gemäss §§ 5 ff. zu bestehen.
+§ 1a * Übertritt vom Gymnasium in die Berufsmittelschule
+1
+Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden und im Laufe des ersten Schuljahrs austreten, sind berechtigt, in die Berufsmittelschule überzutreten.
 § 2
 Lehrgänge für gelernte Berufsleute (BM II)
 1
@@ -88,14 +89,16 @@ das Vorliegen einer dem entsprechenden Semester gleichwertigen Vorbildung.
 2
 Soweit der Nachweis nicht mit Studienleistungen an einer Berufsmaturitätsschule
 gleicher Richtung erbracht wird, kann die Schulleitung eine Aufnahmeprüfung anordnen. Inhalt und Umfang richten sich nach den Besonderheiten des Einzelfalls.
-§ 4
-Aufnahmeentscheid
-1
-Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
 
 2
 
 422.251
+§ 4
+Aufnahmeentscheid
+Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
+
+1
+
 1.2. Aufnahmeprüfung
 § 5
 Leitung und Anmeldetermin *
@@ -104,22 +107,20 @@ Die Aufnahmeprüfung steht unter der Leitung der Abteilung Berufsbildung und
 Mittelschule.
 2
 Die Abteilung Berufsbildung und Mittelschule publiziert den Anmeldetermin für
-die Aufnahmeprüfung auf Vorschlag der Schulleitungen der Berufsmittelschulen
-sowie der Handels- und der Informatikmittelschule. *
+die Aufnahmeprüfung auf Vorschlag der Schulleitungen der Berufsmittelschulen. *
 § 5a * Wegleitung
 1
-Die Berufsmittelschulen erstellen zusammen mit der Handels- und der Informatikmittelschule eine einheitliche Prüfungswegleitung und unterbreiten diese der Abteilung Berufsbildung und Mittelschule zur Genehmigung.
+Die Berufsmittelschulen erstellen eine einheitliche Prüfungswegleitung und unterbreiten diese der Abteilung Berufsbildung und Mittelschule zur Genehmigung. *
 § 6
 Ausarbeitung der Aufgaben und Validierung *
 1
-Die Berufsmittelschulen, die Handels- und die Informatikmittelschule lassen die
-Prüfungsaufgaben für die von ihnen angebotenen Berufsmaturitätslehrgänge unter
-Mitwirkung ihrer Lehrpersonen erarbeiten und sorgen für eine geeignete Validierung. *
+Die Berufsmittelschulen lassen die Prüfungsaufgaben für die von ihnen angebotenen Berufsmaturitätslehrgänge unter Mitwirkung ihrer Lehrpersonen erarbeiten und
+sorgen für eine geeignete Validierung. *
 § 7
 Aufnahmeprüfung für lehrbegleitende Berufsmittelschulen
 1
-Die Aufnahmeprüfung basiert auf dem Lehrplan der 4. Klasse der Sekundarschule.
-Sie ist an allen Berufsmittelschulen gleich und mit denselben Hilfsmitteln zu lösen. Geprüft werden folgende Fächer: *
+Die Aufnahmeprüfung basiert auf dem Lehrplan der Abschlussklasse der Sekundarschule. Sie ist an allen Berufsmittelschulen gleich und mit denselben Hilfsmitteln
+zu lösen. Geprüft werden folgende Fächer: *
 a)
 Deutsch: schriftlich, 90 Minuten
 b)
@@ -133,10 +134,9 @@ Mathematik: schriftlich, 60 Minuten
 Aufnahmeprüfung für gelernte Berufsleute
 (BM II)
 1
-Die Aufnahmeprüfung richtet sich nach den Basisvoraussetzungen, die durch den
-jeweils geltenden Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und
-Innovation (SBFI) vorgegeben sind. Die Aufnahmeprüfung ist für Fächer mit identischer Lektionendotation an allen Berufsmittelschulen gleich und mit denselben
-Hilfsmitteln zu lösen. *
+Die Aufnahmeprüfung für die Ausrichtung Wirtschaft und Dienstleistungen richtet
+sich nach den Basisvoraussetzungen, die durch den jeweils geltenden Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vorgegeben sind. Die Aufnahmeprüfung ist für Fächer mit identischer Lektionendotation an
+allen Berufsmittelschulen gleich und mit denselben Hilfsmitteln zu lösen. *
 
 3
 
@@ -152,13 +152,12 @@ c) * Englisch: schriftlich, 60 Minuten
 d)
 Finanz- und Rechnungswesen: schriftlich, 120 Minuten
 3
-Bei den übrigen Ausrichtungen werden folgende Fächer geprüft: *
-a)
-Deutsch: schriftlich, 90 Minuten
-b) * Französisch: schriftlich, 45 Minuten
-c) * Englisch: schriftlich, 45 Minuten
-d)
-Mathematik: schriftlich, 60 Minuten
+Bei den übrigen Ausrichtungen richtet sich die Aufnahmeprüfung nach den
+§§ 5–7. *
+a) * …
+b) * …
+c) * …
+d) * …
 § 9*
 Bestehensnormen
 1
@@ -173,9 +172,9 @@ von den drei Fachnoten nicht mehr als eine Note unter 4 erzielt wurde.
 Die Noten in sämtlichen Prüfungsfächern und die Fachnote Fremdsprachen werden
 auf halbe Noten gerundet. Der Durchschnitt der drei Fachnoten wird auf eine Dezimalstelle gerundet.
 § 10 * Gültigkeit
+1
 Eine bestandene Aufnahmeprüfung berechtigt zum Eintritt auf Beginn eines der
 beiden auf die Prüfung folgenden Schuljahre.
-1
 
 2. Unterricht und Promotion
 § 11
@@ -193,16 +192,18 @@ Dispensationen
 1
 Wer in einem Fach über die erforderlichen Kenntnisse und Fähigkeiten verfügt,
 kann auf Gesuch hin von der Schulleitung vom Unterricht in diesem Fach dispensiert werden. Im Semesterzeugnis wird der Vermerk «dispensiert» eingetragen. *
-2
-…*
+
 4
 
 422.251
+2
+
+…*
+
 § 13
 Promotionsentscheid
-Die Schulleitung entscheidet über die Promotion.
-
 1
+Die Schulleitung entscheidet über die Promotion.
 
 3. Berufsmaturitätsabschluss
 3.1. Allgemeine Bestimmungen
@@ -224,29 +225,29 @@ Life Sciences gilt dasselbe für das Fach Mathematik.
 2
 Die mündlichen Prüfungen werden von den jeweiligen Berufsmittelschulen individuell erarbeitet und organisiert.
 § 14b * Validierung
+1
 Die Validierung der Prüfungsaufgaben obliegt der Abteilung Berufsbildung und
 Mittelschule. Sie kann die Validierung Dritten übertragen.
-
-1
-
 § 15
 Fachexpertinnen und -experten *
+1
 Die Abteilung Berufsbildung und Mittelschule kann zur Qualitätssicherung Fachexpertinnen und -experten mit der Beurteilung von mündlichen und schriftlichen
 Prüfungen beauftragen. *
 2
 Fachexpertinnen und -experten können gleichzeitig auch die Funktion der Koexaminatorinnen beziehungsweise -examinatoren übernehmen. *
-1
-
-§ 16
-Information der Berufsmaturandinnen und Berufsmaturanden
-1
-Die Schulleitung gibt den Berufsmaturandinnen beziehungsweise Berufsmaturanden die Prüfungsfächer spätestens ein Semester vor dem jeweiligen Abschluss schriftlich bekannt.
 
 5
 
 422.251
+§ 16
+Information der Berufsmaturandinnen und Berufsmaturanden
+Die Schulleitung gibt den Berufsmaturandinnen beziehungsweise Berufsmaturanden die Prüfungsfächer spätestens ein Semester vor dem jeweiligen Abschluss
+schriftlich bekannt.
+1
+
 § 17
 Notenkonvent
+1
 Der Notenkonvent wird durch die Berufsmaturitätsleitung am Ende einer Prüfungsperiode einberufen und setzt sich aus den an Prüfungs- und Erfahrungsnoten
 beteiligten Lehrpersonen zusammen. Für die Ausrichtung Wirtschaft und Dienstleistungen nimmt die von der Abteilung Berufsbildung und Mittelschule eingesetzte
 Fachkommission die Funktion des Notenkonvents wahr. *
@@ -255,8 +256,6 @@ Die Expertinnen beziehungsweise Experten sowie die Koexaminatorinnen beziehungsw
 3
 Der Notenkonvent beziehungsweise die Fachkommission stellen der Abteilung
 Berufsbildung und Mittelschule Antrag auf Erteilung oder Verweigerung des Berufsmaturitätsausweises. Sie entscheiden mit einfachem Mehr. *
-1
-
 § 18
 Qualifikationsentscheid
 1
@@ -276,18 +275,18 @@ Subsidiäres Recht
 1
 Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 1) anwendbar.
 
-3.2. Fächer, Form und Dauer
-§ 22 *
-
 1)
 
 6
 
-…
-
 SAR 422.211
 
 422.251
+3.2. Fächer, Form und Dauer
+§ 22 *
+
+…
+
 § 22a * Dispensation
 Wer in einem Fach die erforderlichen Kenntnisse und Fähigkeiten nachweist, kann
 auf Gesuch hin durch die Abteilung Berufsbildung und Mittelschule von der Abschlussprüfung dispensiert werden. Im Berufsmaturitätszeugnis wird der Vermerk
@@ -331,17 +330,18 @@ Die Schulleitung ordnet für Berufsmaturandinnen beziehungsweise Berufsmaturande
 2
 Dauert die Hinderung länger als drei Monate, ist die Nachprüfung im Rahmen der
 nächsten ordentlichen Prüfungsperiode abzulegen.
-
 7
 
 422.251
 § 28
 Ersatzprüfung für Kaufleute
-Wer den Berufsmaturitätsabschluss (M-Profil) nicht bestanden hat, erhält das eidgenössische Fähigkeitszeugnis Kauffrau/Kaufmann erweiterte Grundbildung (EProfil), sofern die Bedingungen für dessen Erwerb erfüllt sind.
+Wer den Berufsmaturitätsabschluss (M-Profil) nicht bestanden hat, erhält das eidgenössische Fähigkeitszeugnis Kauffrau/Kaufmann erweiterte Grundbildung
+(E-Profil), sofern die Bedingungen für dessen Erwerb erfüllt sind.
 2
 Wer auch die Bedingungen für das E-Profil nicht erfüllt, kann dafür eine Ersatzprüfung absolvieren, wobei wahlweise entweder alle Fächer mit ungenügender Berufsmaturitätsfachnote oder alle für das E-Profil relevanten Fächer geprüft werden.
 3
-Wer die Bedingungen des M-Profils erfüllt, nicht aber die Bedingungen des EProfils, kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren.
+Wer die Bedingungen des M-Profils erfüllt, nicht aber die Bedingungen des
+E-Profils, kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren.
 4
 Die Ersatzprüfung kann unmittelbar im Anschluss an die Prüfungsperiode oder im
 Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden.
@@ -429,6 +429,19 @@ Beschluss
 14.05.2014
 14.05.2014
 14.05.2014
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
 
 Inkrafttreten
 01.01.2009
@@ -480,6 +493,19 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Element
 §9
@@ -531,6 +557,19 @@ Ingress
 § 24 Abs. 4
 § 25
 § 29 Abs. 2
+§ 1 Abs. 1, lit. a)
+§ 1 Abs. 1, lit. b)
+§ 1 Abs. 1bis
+§ 1a
+§ 5 Abs. 2
+§ 5a Abs. 1
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 8 Abs. 3, lit. a)
+§ 8 Abs. 3, lit. b)
+§ 8 Abs. 3, lit. c)
 
 Änderung
 totalrevidiert
@@ -582,6 +621,19 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS 2008 S. 549
@@ -633,8 +685,59 @@ AGS 2014/3-19
 AGS 2014/3-19
 AGS 2014/3-19
 AGS 2014/3-19
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
 
 9
+
+422.251
+Beschluss
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+
+10
+
+Inkrafttreten
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+
+Element
+§ 8 Abs. 3, lit. d)
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 4
+
+Änderung
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
 
 422.251
 
@@ -643,23 +746,37 @@ Element
 Ingress
 Ingress
 § 1 Abs. 1
+§ 1 Abs. 1, lit. a)
+§ 1 Abs. 1, lit. b)
 § 1 Abs. 1bis
+§ 1 Abs. 1bis
+§ 1a
 § 2 Abs. 3
 § 2 Abs. 3, lit. a)
 § 2 Abs. 3, lit. b)
 §5
 § 5 Abs. 2
+§ 5 Abs. 2
 § 5a
+§ 5a Abs. 1
 §6
 § 6 Abs. 1
+§ 6 Abs. 1
 § 7 Abs. 1
+§ 7 Abs. 1
+§ 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 2, lit. b)
 § 8 Abs. 2, lit. c)
 § 8 Abs. 3
+§ 8 Abs. 3
+§ 8 Abs. 3, lit. a)
+§ 8 Abs. 3, lit. b)
 § 8 Abs. 3, lit. b)
 § 8 Abs. 3, lit. c)
+§ 8 Abs. 3, lit. c)
+§ 8 Abs. 3, lit. d)
 §9
 § 10
 § 12 Abs. 1
@@ -688,31 +805,42 @@ Ingress
 § 24 Abs. 4
 § 24 Abs. 4
 § 25
-§ 29 Abs. 2
-
-10
 
 Beschluss
 19.05.2010
 14.05.2014
 19.05.2010
+03.06.2015
+03.06.2015
+14.05.2014
+03.06.2015
+03.06.2015
 14.05.2014
 14.05.2014
 14.05.2014
 14.05.2014
 14.05.2014
+03.06.2015
+14.05.2014
+03.06.2015
 14.05.2014
 14.05.2014
+03.06.2015
 14.05.2014
+03.06.2015
 14.05.2014
-14.05.2014
-14.05.2014
+03.06.2015
 14.05.2014
 27.06.2012
 27.06.2012
 14.05.2014
+03.06.2015
+03.06.2015
 27.06.2012
+03.06.2015
 27.06.2012
+03.06.2015
+03.06.2015
 19.11.2008
 19.11.2008
 14.05.2014
@@ -739,7 +867,6 @@ Beschluss
 19.11.2008
 14.05.2014
 19.11.2008
-14.05.2014
 14.05.2014
 14.05.2014
 
@@ -747,23 +874,37 @@ Inkrafttreten
 01.08.2010
 01.08.2014
 01.08.2010
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.07.2016
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
+01.07.2016
+01.08.2014
+01.07.2016
 01.08.2014
 01.08.2014
+01.07.2016
 01.08.2014
+01.07.2016
 01.08.2014
-01.08.2014
-01.08.2014
+01.07.2016
 01.08.2014
 01.01.2013
 01.01.2013
 01.08.2014
+01.07.2016
+01.07.2016
 01.01.2013
+01.07.2016
 01.01.2013
+01.07.2016
+01.07.2016
 01.01.2009
 01.01.2009
 01.08.2014
@@ -790,7 +931,6 @@ Inkrafttreten
 01.01.2009
 01.08.2014
 01.01.2009
-01.08.2014
 01.08.2014
 01.08.2014
 
@@ -798,13 +938,19 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
 Titel geändert
 eingefügt
+geändert
 eingefügt
+geändert
 Titel geändert
 geändert
 geändert
@@ -815,6 +961,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 totalrevidiert
 totalrevidiert
 geändert
@@ -843,29 +997,42 @@ aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
-geändert
 
 AGS Fundstelle
 AGS 2010 S. 113
 AGS 2014/3-19
 AGS 2010 S. 113
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2014/3-19
+AGS 2015/6-3
+AGS 2015/6-3
 AGS 2014/3-19
 AGS 2014/3-19
 AGS 2014/3-19
 AGS 2014/3-19
 AGS 2014/3-19
+AGS 2015/6-3
+AGS 2014/3-19
+AGS 2015/6-3
 AGS 2014/3-19
 AGS 2014/3-19
+AGS 2015/6-3
 AGS 2014/3-19
+AGS 2015/6-3
 AGS 2014/3-19
-AGS 2014/3-19
-AGS 2014/3-19
+AGS 2015/6-3
 AGS 2014/3-19
 AGS 2012/6-9
 AGS 2012/6-9
 AGS 2014/3-19
+AGS 2015/6-3
+AGS 2015/6-3
 AGS 2012/6-9
+AGS 2015/6-3
 AGS 2012/6-9
+AGS 2015/6-3
+AGS 2015/6-3
 AGS 2008 S. 549
 AGS 2008 S. 549
 AGS 2014/3-19
@@ -894,4 +1061,444 @@ AGS 2014/3-19
 AGS 2008 S. 549
 AGS 2014/3-19
 AGS 2014/3-19
+
+11
+
+422.251
+Element
+§ 29 Abs. 2
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 4
+
+12
+
+Beschluss
+14.05.2014
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+
+Inkrafttreten
+01.08.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
 AGS 2014/3-19
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2015/6-3
+
+422.251
+Anhang 1 * (Stand 1. Juli 2016)
+
+Definitive Aufnahme in eine 1. Klasse einer Berufsmittelschule
+am Ende der Abschlussklasse der Bezirksschule
+Grundlagen zur Berechnung des Notendurchschnitts:
+Massgebende Note 1)
+
+Note zählt
+
+Jahreszeugnis 3. Klasse
+
+doppelt
+
+Jahreszeugnis 3. Klasse
+
+doppelt
+
+Französisch
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Englisch
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Geschichte
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Geografie
+
+Jahreszeugnis 2. Klasse
+
+einfach
+
+Biologie
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Physik
+
+Jahreszeugnis 2. Klasse
+
+einfach
+
+Chemie
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Bildnerisches Gestalten
+
+Jahreszeugnis 3. Klasse
+
+Musik
+
+Jahreszeugnis 3. Klasse
+
+Bewegung und Sport
+
+Jahreszeugnis 3. Klasse
+
+Es zählen diejenigen zwei
+Fächer, in denen die
+besseren Noten erzielt
+wurden, je einfach.
+
+Fach
+Mathematik
+Deutsch
+
+2)
+
+3)
+
+1)
+
+Anstelle der Noten der 2. und 3. Klasse sind im Falle der Schülerinnen und Schüler, die im Schuljahr
+2016/17 eine 4. Klasse besuchen, die Noten der 3. und 4. Klasse massgebend.
+2)
+Es muss mindestens die Note 4 erzielt werden.
+3)
+Es muss mindestens die Note 4 erzielt werden.
+
+*
+
+Anhang 1 zur Verordnung über die Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November 2007 (SAR 422.251)
+
+1
+
+422.251
+Anhang 2 * (Stand 1. Juli 2016)
+
+Definitive Aufnahme in eine 1. Klasse einer Berufsmittelschule
+am Ende des 1. Semesters der Abschlussklasse der Bezirksschule
+Grundlagen zur Berechnung des Notendurchschnitts:
+Massgebende Note 1)
+
+Note zählt
+
+Zwischenbericht 3. Klasse
+
+doppelt
+
+Zwischenbericht 3. Klasse
+
+doppelt
+
+Französisch
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Englisch
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Geschichte
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Geografie
+
+Jahreszeugnis 2. Klasse
+
+einfach
+
+Biologie
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Physik
+
+Jahreszeugnis 2. Klasse
+
+einfach
+
+Chemie
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Bildnerisches Gestalten
+
+Zwischenbericht 3. Klasse
+
+Musik
+
+Zwischenbericht 3. Klasse
+
+Bewegung und Sport
+
+Zwischenbericht 3. Klasse
+
+Es zählen diejenigen zwei
+Fächer, in denen die
+besseren Noten erzielt
+wurden, je einfach.
+
+Fach
+Mathematik
+Deutsch
+
+2)
+
+3)
+
+1)
+
+Anstelle der Noten der 2. und 3. Klasse sind im Falle der Schülerinnen und Schüler, die im Schuljahr
+2016/17 eine 4. Klasse besuchen, die Noten der 3. und 4. Klasse massgebend.
+2)
+Es muss mindestens die Note 4 erzielt werden.
+3)
+Es muss mindestens die Note 4 erzielt werden.
+
+*
+
+Anhang 2 zur Verordnung über die Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November 2007 (SAR 422.251)
+
+1
+
+422.251
+Anhang 3 * (Stand 1. Juli 2016)
+
+Definitive Aufnahme in eine 1. Klasse einer Berufsmittelschule
+am Ende der Abschlussklasse der Sekundarschule
+Grundlagen zur Berechnung des Notendurchschnitts:
+Massgebende Note 1)
+
+Note zählt
+
+Jahreszeugnis 3. Klasse
+
+doppelt
+
+Jahreszeugnis 3. Klasse
+
+doppelt
+
+Französisch
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Englisch
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Geschichte
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Geografie
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Biologie
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Physik
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Chemie
+
+Jahreszeugnis 3. Klasse
+
+einfach
+
+Bildnerisches Gestalten
+
+Jahreszeugnis 3. Klasse
+
+Musik
+
+Jahreszeugnis 3. Klasse
+
+Bewegung und Sport
+
+Jahreszeugnis 3. Klasse
+
+Es zählen diejenigen zwei
+Fächer, in denen die
+besseren Noten erzielt
+wurden, je einfach.
+
+Fach
+Mathematik
+Deutsch
+
+2)
+
+3)
+
+1)
+
+Anstelle der Noten der 3. Klasse sind im Falle der Schülerinnen und Schüler, die im Schuljahr 2016/17
+eine 4. Klasse besuchen, die Noten der 4. Klasse massgebend.
+2)
+Es muss mindestens die Note 4 erzielt werden.
+3)
+Es muss mindestens die Note 4 erzielt werden.
+
+*
+
+Anhang 3 zur Verordnung über die Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November 2007 (SAR 422.251)
+
+1
+
+422.251
+Anhang 4 * (Stand 1. Juli 2016)
+
+Definitive Aufnahme in eine 1. Klasse einer Berufsmittelschule
+am Ende des 1. Semesters der Abschlussklasse der
+Sekundarschule
+Grundlagen zur Berechnung des Notendurchschnitts:
+Massgebende Note 1)
+
+Note zählt
+
+Zwischenbericht 3. Klasse
+
+doppelt
+
+Zwischenbericht 3. Klasse
+
+doppelt
+
+Französisch
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Englisch
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Geschichte
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Geografie
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Biologie
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Physik
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Chemie
+
+Zwischenbericht 3. Klasse
+
+einfach
+
+Bildnerisches Gestalten
+
+Zwischenbericht 3. Klasse
+
+Musik
+
+Zwischenbericht 3. Klasse
+
+Bewegung und Sport
+
+Zwischenbericht 3. Klasse
+
+Es zählen diejenigen zwei
+Fächer, in denen die
+besseren Noten erzielt
+wurden, je einfach.
+
+Fach
+Mathematik
+Deutsch
+
+2)
+
+3)
+
+1)
+
+Anstelle der Noten der 3. Klasse sind im Falle der Schülerinnen und Schüler, die im Schuljahr 2016/17
+eine 4. Klasse besuchen, die Noten der 4. Klasse massgebend.
+2)
+Es muss mindestens die Note 4 erzielt werden.
+3)
+Es muss mindestens die Note 4 erzielt werden.
+
+*
+
+Anhang 4 zur Verordnung über die Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November 2007 (SAR 422.251)
+
+1
