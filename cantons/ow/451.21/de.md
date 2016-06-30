@@ -1,37 +1,29 @@
 ---
 jurisdiction: "OW"
 number: "451.21"
-title: "Verordnung über den Schutz von Bau- und Kulturdenkmälern"
+title: "Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung, DSV)"
 lang: "de"
-version: "2008-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/451.21/versions/966/show_as_json"
+version: "2016-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/451.21/versions/1717/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12907"
 format: "lexwork"
 ---
 
 451.21
 
-Verordnung<br>über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung)
+Verordnung<br>über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung, DSV)
 
-vom 30.03.1990 (Stand 01.07.2008)
+vom 30.03.1990 (Stand 01.07.2016)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
-gestützt auf Artikel 31 und 72 Ziffer 1 und 2 der Kantonsverfassung vom 19. Mai1968[^1] sowie Artikel 132 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. April 1911[^2],
+gestützt auf Artikel 31 und 72 Ziffer 1 und 2 der Kantonsverfassung vom 19. Mai1968[^1] sowie Artikel 15 des Kulturgesetzes vom 10. März 2016, \*
 
 als Verordnung:
 
 # 1. Zweck und Inhalt
 
-###### Art. 1 \* Zweck
-
-<sup>1</sup> Diese Verordnung bezweckt, wertvolle Ortsbilder und Kulturobjekte, namentlich Bau- und Kulturdenkmäler und geschichtliche Stätten, einschliesslich deren Umgebung, zu erhalten sowie archäologische Fundstellen zu sichern.
-
-###### Art. 2 Allgemeine Verpflichtung
-
-<sup>1</sup> Private wie Behörden von Kanton und Gemeinden nehmen bei der Erfüllung ihrer Aufgaben Rücksicht auf die Erhaltung wertvoller Ortsbilder, Kulturobjekte und geschichtlicher Stätten sowie auf die Sicherung archäologischer Funde.
-
-<sup>2</sup> Zu diesem Zwecke ergreifen Kanton und Einwohnergemeinden[^3] Schutzmassnahmen. Sie können an Bewilligungen, Genehmigungen, Konzessionen und Beitragsgewährungen entsprechende Bedingungen und Auflagen knüpfen, insbesondere über Unterhalt, Pflege und Gestaltung der Umgebung des Objektes.
+###### Art. 1–2 \* …
 
 ###### Art. 3 \* Schutzkategorien
 
@@ -83,11 +75,11 @@ als Verordnung:
 
 ###### Art. 8 \* Nutzungsplanung a. Grundsatz
 
-<sup>1</sup> Schützenswerte Ortsbilder, schützenswerte Kulturobjekte samt ihrer Umgebung sowie archäologische Fundstellen und Gebiete werden im öffentlich-rechtlichen Verfahren der Nutzungsplanung[^4] durch die zuständigen Behörden unter Schutz gestellt. Sie werden damit zu Ortsbildschutzgebieten, Schutzobjekten, Umgebungsschutzgebieten und archäologischen Schutzgebieten.
+<sup>1</sup> Schützenswerte Ortsbilder, schützenswerte Kulturobjekte samt ihrer Umgebung sowie archäologische Fundstellen und Gebiete werden im öffentlich-rechtlichen Verfahren der Nutzungsplanung[^2] durch die zuständigen Behörden unter Schutz gestellt. Sie werden damit zu Ortsbildschutzgebieten, Schutzobjekten, Umgebungsschutzgebieten und archäologischen Schutzgebieten.
 
 ###### Art. 9 b. Vorsorgliche Massnahmen
 
-<sup>1</sup> Fehlt ein verbindlicher Gebiets- oder Objektschutz, so kann die zuständige Behörde für gefährdete, genau abgegrenzte Areale eine Planungszone[^5] als vorsorgliche Massnahme verfügen. Innerhalb der Planungszone darf nichts unternommen werden, was dem Schutzziel widerspricht.
+<sup>1</sup> Fehlt ein verbindlicher Gebiets- oder Objektschutz, so kann die zuständige Behörde für gefährdete, genau abgegrenzte Areale eine Planungszone[^3] als vorsorgliche Massnahme verfügen. Innerhalb der Planungszone darf nichts unternommen werden, was dem Schutzziel widerspricht.
 
 <sup>2</sup> Das Verfahren für die Planungszone richtet sich nach dem Baugesetz. Einsprachen gegen die Planungszone kommt keine aufschiebende Wirkung zu.
 
@@ -138,13 +130,13 @@ In jedem Fall sind die Schutzziele soweit möglich zu verwirklichen.
 
 <sup>1</sup> Der Schutzumfang im Einzelnen kann für Schutzobjekte durch öffentlich-rechtliche Vereinbarungen zwischen der zuständigen Behörde und dem betroffenen Grundeigentümer geregelt werden. Bei Schutzobjekten von lokaler Bedeutung ist die kantonale Fachstelle für Denkmalpflege vorgängig anzuhören. In dieser Vereinbarung sind die zu erhaltenden Teile zu bezeichnen und die Art und Weise von Unterhalt und Renovationsarbeiten festzulegen. Stehen solche Arbeiten in Aussicht, so ist die Kostenbeteiligung der öffentlichen Hand zu regeln. \*
 
-<sup>2</sup> Vereinbarungen werden auf Anmeldung der zuständigen Behörde im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung[^6] angemerkt.
+<sup>2</sup> Vereinbarungen werden auf Anmeldung der zuständigen Behörde im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung[^4] angemerkt.
 
 ###### Art. 16 Schutzverfügung
 
 <sup>1</sup> Kommt eine erforderliche Vereinbarung nicht zustande, so kann die zuständige Behörde den Schutzumfang nach Anhörung der kantonalen Fachstelle für Denkmalpflege durch Verfügung festlegen. Die Verfügung muss dem Schutzziel entsprechen und verhältnismässig sein.
 
-<sup>2</sup> Verfügungen werden auf Anmeldung der zuständigen Behörde im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung[^7] angemerkt.
+<sup>2</sup> Verfügungen werden auf Anmeldung der zuständigen Behörde im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung[^5] angemerkt.
 
 ###### Art. 17 Beiträge a. Grundsatz
 
@@ -178,9 +170,9 @@ In jedem Fall sind die Schutzziele soweit möglich zu verwirklichen.
 
 <sup>1</sup> Wird das Ziel der Schutzmassnahme nachträglich vereitelt, so sind die Beiträge zurückzuerstatten. Die zuständige Behörde verfügt die Rückforderung innert Jahresfrist, nachdem sie vom Anspruch Kenntnis erhalten hat.
 
-<sup>2</sup> Ändert ein Schutzobjekt, für das ein Kantons- oder Gemeindebeitrag gewährt wurde, innerhalb von zehn Jahren nach Auszahlung der Beiträge (nach der Schlusszahlung) mit Gewinn die Hand, so können die vom Kanton und der Gemeinde bezogenen Leistungen ganz oder teilweise zurückgefordert werden. Massgebend ist grundsätzlich der Veräusserungsgewinn nach der kantonalen Steuergesetzgebung[^8], wobei jedoch Beiträge von Bund, Kanton und Gemeinde von den Anlagekosten abgezogen werden, unabhängig davon, ob sie rückerstattungspflichtig werden oder nicht. \*
+<sup>2</sup> Ändert ein Schutzobjekt, für das ein Kantons- oder Gemeindebeitrag gewährt wurde, innerhalb von zehn Jahren nach Auszahlung der Beiträge (nach der Schlusszahlung) mit Gewinn die Hand, so können die vom Kanton und der Gemeinde bezogenen Leistungen ganz oder teilweise zurückgefordert werden. Massgebend ist grundsätzlich der Veräusserungsgewinn nach der kantonalen Steuergesetzgebung[^6], wobei jedoch Beiträge von Bund, Kanton und Gemeinde von den Anlagekosten abgezogen werden, unabhängig davon, ob sie rückerstattungspflichtig werden oder nicht. \*
 
-<sup>3</sup> Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung[^9] auf Anmeldung der beitragssprechenden Behörde im Grundbuch anzumerken.
+<sup>3</sup> Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung[^7] auf Anmeldung der beitragssprechenden Behörde im Grundbuch anzumerken.
 
 # 5. Zuständigkeiten
 
@@ -190,15 +182,15 @@ In jedem Fall sind die Schutzziele soweit möglich zu verwirklichen.
 
 <sup>2</sup> Die Unterschutzstellung von Kulturobjekten samt ihrer Umgebung fällt in die Zuständigkeit des Kantons, wenn es sich um Kulturobjekte von nationaler und regionaler Bedeutung, in jene der Einwohnergemeinden, wenn es sich um solche von lokaler Bedeutung handelt.
 
-<sup>3</sup> Die Unterschutzstellung durch den Kanton erfolgt im Rahmen kantonaler Schutzpläne[^10], jene durch die Einwohnergemeinden im Rahmen ihrer Zonenpläne[^11]. Die Einwohnergemeinden haben in ihren Zonenplänen auf vom Kanton geschützte Schutzobjekte hinzuweisen.
+<sup>3</sup> Die Unterschutzstellung durch den Kanton erfolgt im Rahmen kantonaler Schutzpläne[^8], jene durch die Einwohnergemeinden im Rahmen ihrer Zonenpläne[^9]. Die Einwohnergemeinden haben in ihren Zonenplänen auf vom Kanton geschützte Schutzobjekte hinzuweisen.
 
 ###### Art. 22 \* Vollzug
 
 <sup>1</sup> Soweit in dieser Verordnung keine andere Vollzugsbehörde bestimmt ist, obliegt der Vollzug der Schutzbestimmungen, Bedingungen und Auflagen der Behörde, die den Schutz verfügt hat.
 
-<sup>2</sup> Baugesuche und Quartierpläne[^12] die Ortsbildschutzgebiete, Schutzobjekte, Umgebungsschutzgebiete und archäologische Schutzgebiete betreffen, sind von der Baubewilligungs- bzw. Quartierplanbewilligungsbehörde an die Fachstelle für Denkmalpflege weiterzuleiten, die eine denkmalpflegerische Beurteilung vornimmt.
+<sup>2</sup> Baugesuche und Quartierpläne[^10] die Ortsbildschutzgebiete, Schutzobjekte, Umgebungsschutzgebiete und archäologische Schutzgebiete betreffen, sind von der Baubewilligungs- bzw. Quartierplanbewilligungsbehörde an die Fachstelle für Denkmalpflege weiterzuleiten, die eine denkmalpflegerische Beurteilung vornimmt.
 
-<sup>3</sup> Vom Gemeinderat aufgestellte oder genehmigte Quartierpläne[^13], vom Regierungsrat genehmigte Quartierpläne[^14] sowie Baubewilligungen und Vereinbarungen nach Art. 15 dieser Verordnung sind der kantonalen Fachstelle für Denkmalpflege zuzustellen, sofern sie Schutzgebiete oder Schutzobjekte betreffen.
+<sup>3</sup> Vom Gemeinderat aufgestellte oder genehmigte Quartierpläne[^11], vom Regierungsrat genehmigte Quartierpläne[^12] sowie Baubewilligungen und Vereinbarungen nach Art. 15 dieser Verordnung sind der kantonalen Fachstelle für Denkmalpflege zuzustellen, sofern sie Schutzgebiete oder Schutzobjekte betreffen.
 
 ###### Art. 23 Aufsicht und kantonale Vollzugsbehörden
 
@@ -206,17 +198,13 @@ In jedem Fall sind die Schutzziele soweit möglich zu verwirklichen.
 
 <sup>2</sup> Soweit in dieser Verordnung keine andere kantonale Vollzugsbehörde bestimmt ist und sich die Zuständigkeit auch nicht aus anderen kantonalen Erlassen ergibt, vollzieht das Bildungs- und Kulturdepartement die Aufgaben im Denkmalschutz.
 
-###### Art. 24 Kulturpflegekommission
-
-<sup>1</sup> Die kantonale Kulturpflegekommission hat das Antragsrecht bei der Erarbeitung von Inventaren und bei der Aufstellung der kantonalen Schutzpläne. Bei der Aufstellung von Zonenplänen der Einwohnergemeinden kommt ihr das Recht zu, sich vernehmen zu lassen.
-
-<sup>2</sup> Sie beurteilt auf Antrag der kantonalen Fachstelle Quartierplan- und Baubewilligungsgesuche von grundsätzlicher Bedeutung, sofern sie Ortsbildschutzgebiete, Schutzobjekte, Umgebungsschutzgebiete und archäologische Schutzgebiete betreffen, und beurteilt Grundsatzfragen. \*
+###### Art. 24 \* …
 
 ###### Art. 25 \* Kantonale Fachstelle für Denkmalpflege
 
-<sup>1</sup> Die kantonale Fachstelle bearbeitet Baubewilligungs- und Beitragsgesuche für Schutzobjekte, verfasst Vereinbarungsentwürfe und stellt Antrag zuhanden des Bildungs- und Kulturdepartements. Sie kann die kantonale Kulturpflegekommission zur Beratung beiziehen.
+<sup>1</sup> Die kantonale Fachstelle bearbeitet Baubewilligungs- und Beitragsgesuche für Schutzobjekte, verfasst Vereinbarungsentwürfe und stellt Antrag zuhanden des Bildungs- und Kulturdepartements. Sie kann die Denkmalpflegekommission zur Beratung beiziehen. \*
 
-<sup>2</sup> Die kantonale Fachstelle beurteilt Quartierplan- und Baubewilligungsgesuche in Ortsbild-, Umgebungs- und archäologischen Schutzgebieten und stellt der Kulturpflegekommission erforderlichenfalls Antrag. Bewilligungsgesuche von beschränkter Bedeutung bearbeitet die Fachstelle innerhalb der vorgesehenen Fristen[^15] selbstständig.
+<sup>2</sup> Die kantonale Fachstelle beurteilt Quartierplan- und Baubewilligungsgesuche in Ortsbild-, Umgebungs- und archäologischen Schutzgebieten und stellt der Denkmalpflegekommission erforderlichenfalls Antrag. Bewilligungsgesuche von beschränkter Bedeutung bearbeitet die Fachstelle innerhalb der vorgesehenen Fristen[^13] selbstständig. \*
 
 <sup>3</sup> Die kantonale Fachstelle ist zuständig für die Belange der Archäologie. \*
 
@@ -238,7 +226,7 @@ In jedem Fall sind die Schutzziele soweit möglich zu verwirklichen.
 
 <sup>2</sup> In schweren Fällen oder bei wiederholten Widerhandlungen kann mit der Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden.
 
-<sup>3</sup> Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung[^16].
+<sup>3</sup> Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung[^14].
 
 <sup>4</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -262,20 +250,20 @@ In jedem Fall sind die Schutzziele soweit möglich zu verwirklichen.
 
 ###### Art. 33 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^17]
+<sup>1</sup> ...[^15]
 
 ###### Art. 34 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, namentlich:
 
-- a. ...[^18]
-- b. ...[^19]
+- a. ...[^16]
+- b. ...[^17]
 
 ###### Art. 35 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^20]
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^18]
 
-<sup>2</sup> Artikel 15 Absatz 2, Artikel 16 Absatz 2 und Artikel 20 Absatz 3 dieser Verordnung bedürfen der Genehmigung des Bundesrates.[^21]
+<sup>2</sup> Artikel 15 Absatz 2, Artikel 16 Absatz 2 und Artikel 20 Absatz 3 dieser Verordnung bedürfen der Genehmigung des Bundesrates.[^19]
 
 **Informationen zum Erlass**
 
@@ -287,7 +275,8 @@ geändert durch
 - Nachtrag vom 18. Dezember 1997, in Kraft seit 1. Januar 1999 (OGS 1997, 117),
 - das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002 (OGS 2001, 83),
 - das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13 und 25),
-- Nachtrag vom 25. April 2008, in Kraft seit 1. Juli 2008 (OGS 2008, 37)
+- Nachtrag vom 25. April 2008, in Kraft seit 1. Juli 2008 (OGS 2008, 37),
+- Kulturgesetz vom 10. März 2016 (OGS 2016, 17), Botschaft und Vorlage des Regierungsrats vom 23. Juni 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.04), in Kraft seit 1. Juli 2016 (OGS 2016, 23)
 
 OGS 1991, 5
 
@@ -333,13 +322,22 @@ OGS 1991, 5
 | 25.04.2008 | 01.07.2008 | Art. 28a | eingefügt | OGS 2008, 37 |
 | 25.04.2008 | 01.07.2008 | Art. 31 | aufgehoben | OGS 2008, 37 |
 | 25.04.2008 | 01.07.2008 | Art. 32 | aufgehoben | OGS 2008, 37 |
+| 10.03.2016 | 01.07.2016 | Ingress | geändert | OGS 2016, 17 |
+| 10.03.2016 | 01.07.2016 | Art. 1 | aufgehoben | OGS 2016, 17 |
+| 10.03.2016 | 01.07.2016 | Art. 2 | aufgehoben | OGS 2016, 17 |
+| 10.03.2016 | 01.07.2016 | Art. 24 | aufgehoben | OGS 2016, 17 |
+| 10.03.2016 | 01.07.2016 | Art. 25 Abs. 1 | geändert | OGS 2016, 17 |
+| 10.03.2016 | 01.07.2016 | Art. 25 Abs. 2 | geändert | OGS 2016, 17 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.03.1990 | 01.11.1990 | Erstfassung | OGS 1991, 5 |
+| Ingress | 10.03.2016 | 01.07.2016 | geändert | OGS 2016, 17 |
 | Art. 1 | 25.04.2008 | 01.07.2008 | totalrevidiert | OGS 2008, 37 |
+| Art. 1 | 10.03.2016 | 01.07.2016 | aufgehoben | OGS 2016, 17 |
+| Art. 2 | 10.03.2016 | 01.07.2016 | aufgehoben | OGS 2016, 17 |
 | Art. 3 | 25.04.2008 | 01.07.2008 | totalrevidiert | OGS 2008, 37 |
 | Art. 4 Abs. 1 | 25.04.2008 | 01.07.2008 | geändert | OGS 2008, 37 |
 | Art. 5 | 25.04.2008 | 01.07.2008 | totalrevidiert | OGS 2008, 37 |
@@ -365,9 +363,12 @@ OGS 1991, 5
 | Art. 21 | 25.04.2008 | 01.07.2008 | totalrevidiert | OGS 2008, 37 |
 | Art. 22 | 25.04.2008 | 01.07.2008 | totalrevidiert | OGS 2008, 37 |
 | Art. 23 Abs. 1 | 25.04.2008 | 01.07.2008 | geändert | OGS 2008, 37 |
+| Art. 24 | 10.03.2016 | 01.07.2016 | aufgehoben | OGS 2016, 17 |
 | Art. 24 Abs. 2 | 25.03.1993 | 01.07.1993 | geändert | OGS 1993, 89 |
 | Art. 24 Abs. 2 | 25.04.2008 | 01.07.2008 | geändert | OGS 2008, 37 |
 | Art. 25 | 25.04.2008 | 01.07.2008 | totalrevidiert | OGS 2008, 37 |
+| Art. 25 Abs. 1 | 10.03.2016 | 01.07.2016 | geändert | OGS 2016, 17 |
+| Art. 25 Abs. 2 | 10.03.2016 | 01.07.2016 | geändert | OGS 2016, 17 |
 | Art. 25 Abs. 3 | 25.03.1993 | 01.07.1993 | geändert | OGS 1993, 89 |
 | Art. 26 | 25.04.2008 | 01.07.2008 | totalrevidiert | OGS 2008, 37 |
 | Titel 6. | 25.04.2008 | 01.07.2008 | geändert | OGS 2008, 37 |
@@ -378,23 +379,21 @@ OGS 1991, 5
 | Art. 32 | 25.04.2008 | 01.07.2008 | aufgehoben | OGS 2008, 37 |
 
 [^1]: GDB 101.0
-[^2]: GDB 210.1
-[^3]: Neuer Ausdruck gemäss Bereinigungsgesetz II (OGS 2007, 13 Anhang: Ziff. II., Verordnungen, 23.); diese Änderung ist im ganzen Erlass berücksichtigt
-[^4]: Art. 9 und 11 BauG (GDB 710.1)
-[^5]: Art. 25 BauG
-[^6]: Art. 702 ZGB, SR 210
+[^2]: Art. 9 und 11 BauG (GDB 710.1)
+[^3]: Art. 25 BauG
+[^4]: Art. 702 ZGB, SR 210
+[^5]: Art. 702 ZGB, SR 210
+[^6]: Art. 49 Abs. 1 StG, OGS 1980, 28 (heute Art. 148 StG, GDB 641.4)
 [^7]: Art. 702 ZGB, SR 210
-[^8]: Art. 49 Abs. 1 StG, OGS 1980, 28 (heute Art. 148 StG, GDB 641.4)
-[^9]: Art. 702 ZGB, SR 210
-[^10]: Art. 9 BauG
-[^11]: Art. 11 BauG
-[^12]: Art. 11 Verordnung zum Baugesetz (GDB 710.11)
-[^13]: Art. 14 Abs. 2 Verordnung zum Baugesetz (GDB 710.11)
-[^14]: Art. 14 Abs. 3 Verordnung zum Baugesetz (GDB 710.11)
-[^15]: Art. 32 Abs. 4 Verordnung zum Baugesetz (GDB 710.11)
-[^16]: GDB 320.11
-[^17]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 5 konsultiert werden
-[^18]: Die Verordnung über Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern vom 8. November 1932 (OGS 1932, 100, und 1962, 85) wurde durch die Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung) vom 30. März 1990 und die Verordnung über den Natur- und Landschaftsschutz (Naturschutzverordnung) vom 30. März 1990 (GDB 786.11) aufgehoben
-[^19]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1991, 5 konsultiert werden
-[^20]: Vom Regierungsrat auf 1. November 1990 in Kraft gesetzt
-[^21]: Art. 962 Abs. 2 ZGB, SR 210; vom Bundesrat am 12. Juni 1990 genehmigt
+[^8]: Art. 9 BauG
+[^9]: Art. 11 BauG
+[^10]: Art. 11 Verordnung zum Baugesetz (GDB 710.11)
+[^11]: Art. 14 Abs. 2 Verordnung zum Baugesetz (GDB 710.11)
+[^12]: Art. 14 Abs. 3 Verordnung zum Baugesetz (GDB 710.11)
+[^13]: Art. 32 Abs. 4 Verordnung zum Baugesetz (GDB 710.11)
+[^14]: GDB 320.11
+[^15]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 5 konsultiert werden
+[^16]: Die Verordnung über Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern vom 8. November 1932 (OGS 1932, 100, und 1962, 85) wurde durch die Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung) vom 30. März 1990 und die Verordnung über den Natur- und Landschaftsschutz (Naturschutzverordnung) vom 30. März 1990 (GDB 786.11) aufgehoben
+[^17]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1991, 5 konsultiert werden
+[^18]: Vom Regierungsrat auf 1. November 1990 in Kraft gesetzt
+[^19]: Art. 962 Abs. 2 ZGB, SR 210; vom Bundesrat am 12. Juni 1990 genehmigt
