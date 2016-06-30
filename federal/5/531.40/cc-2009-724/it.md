@@ -4,8 +4,8 @@ sr: "531.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/724"
 title: "Ordinanza del 4 novembre 2009 sull'impiego e i compiti delle imprese di trasporto concessionarie in situazioni particolari e straordinarie"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/724/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-724-20100101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/724/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-724-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,15 +13,17 @@ format: "pdf"
 Ordinanza
 sull’impiego e i compiti delle imprese di trasporto
 concessionarie in situazioni particolari e straordinarie
-del 4 novembre 2009 (Stato 1° gennaio 2010)
+del 4 novembre 2009 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
-visto l’articolo 6 della legge del 19 dicembre 20081 sul trasporto di merci;
+visto l’articolo 6 capoverso 2 della legge del 25 settembre 20151 sul trasporto di
+merci;
 visto l’articolo 41 della legge del 20 marzo 20092 sul trasporto di viaggiatori;
 visto l’articolo 97 della legge federale del 20 dicembre 19573 sulle ferrovie;
-visto l’articolo 22 della legge dell’8 ottobre 19824 sull’approvvigionamento
-del Paese,
+visto l’articolo 22 della legge dell’8 ottobre 19824 sull’approvvigionamento del
+Paese,5
 ordina:
+
 Art. 1
 
 Oggetto
@@ -39,10 +41,8 @@ una concessione per il trasporto regolare e professionale di viaggiatori o di
 merci mediante ferrovia, filovia, impianti di trasporto a fune, imbarcazioni o
 veicoli a motore; o
 
-b.
-
-un’autorizzazione ai sensi dell’articolo 9 della legge federale del 20 dicembre 1957 sulle ferrovie.
-
+b.6 un’autorizzazione ai sensi dell’articolo 8c della legge del 20 dicembre 1957
+sulle ferrovie.
 Art. 3
 
 Provvedimenti preparatori in vista di situazioni particolari
@@ -52,13 +52,6 @@ e straordinarie
 
 ratori al fine di assicurare, in situazioni particolari e straordinarie e con i mezzi a
 disposizione, l’esecuzione prioritaria dei trasporti nell’ambito della cooperazione
-nazionale per la sicurezza e, nella misura del possibile, l’effettuazione degli altri
-servizi di trasporto.
-2I
-
-provvedimenti preparatori devono essere idonei ad assicurare il trasporto di
-persone e di merci 24 ore su 24.
-
 RU 2009 5937
 1
 RS 742.41
@@ -68,12 +61,25 @@ RS 745.1
 RS 742.101
 4
 RS 531
+5
+Nuovo testo giusta il n. II 1 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in
+vigore dal 1° lug. 2016 (RU 2016 1859).
+6
+Nuovo testo giusta il n. II 1 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in
+vigore dal 1° lug. 2016 (RU 2016 1859).
 
 1
 
 531.40
 
 Approvvigionamento economico
+
+nazionale per la sicurezza e, nella misura del possibile, l’effettuazione degli altri
+servizi di trasporto.
+2I
+
+provvedimenti preparatori devono essere idonei ad assicurare il trasporto di
+persone e di merci 24 ore su 24.
 
 3 In particolare, i provvedimenti preparatori hanno lo scopo di:
 
@@ -146,6 +152,8 @@ persone e beni dislocati su ordine degli organi della protezione civile.
 
 5 Sono trasporti militari i trasporti di:
 
+2
+
 a.
 
 membri dell’esercito e delle formazioni complete;
@@ -162,19 +170,16 @@ d.
 
 animali dell’esercito.
 
+Impiego e compiti delle imprese di trasporto
+concessionarie in situazioni particolari e straordinarie. O
+
+531.40
+
 6 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
 cazioni può esonerare temporaneamente singole imprese dall’obbligo di effettuare i
 trasporti nell’ambito della cooperazione nazionale per la sicurezza in caso di difficoltà di esercizio particolari.
-
-2
-
-Impiego e compiti delle imprese di trasporto
-concessionarie in situazioni particolari e straordinarie
-
 Art. 5
-
-531.40
 
 Coordinamento
 
@@ -198,7 +203,7 @@ Art. 8
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 novembre 19955 concernente il coordinamento e l’esercizio delle
+L’ordinanza del 29 novembre 19957 concernente il coordinamento e l’esercizio delle
 aziende pubbliche di trasporto e delle aziende di trasporto con concessione federale
 in situazioni straordinarie è abrogata.
 Art. 9
@@ -207,7 +212,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-5
+7
 
 [RU 1995 5362, 1997 2779 n. II 34]
 
