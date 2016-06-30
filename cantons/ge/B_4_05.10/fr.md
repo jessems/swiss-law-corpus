@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/169801/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/169804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -43,13 +43,10 @@ b) la direction générale de l’intérieur, qui comprend :
 3° le service cantonal du développement durable,
 4° le bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques, (12)
 5° les Archives d’Etat de Genève;
-c) la direction générale de l’extérieur, qui comprend :
-1° le service de la Genève internationale,
-2° le service des affaires extérieures et fédérales, qui reprend les tâches précédemment effectuées par :
-– le service des affaires fédérales et intercantonales,
-– le service des affaires extérieures,
-– le service du projet d’agglomération,
-3° le bureau de la solidarité internationale;
+c) la direction générale de l'extérieur, qui comprend :
+1° le service des affaires extérieures et fédérales,
+2° le service de la Genève internationale,
+3° le service de la solidarité internationale; (14)
 d) le service communication et information, qui comprend :
 – le centre de documentation et publications;
 e) le service du protocole.
@@ -108,10 +105,10 @@ g) l'office des faillites, qui comprend :
 – le service d'audit interne de l'Etat de Genève. (5)
 3 Les organismes suivants sont placés sous la surveillance du département :
 a) l’autorité cantonale de surveillance des fondations et des institutions de prévoyance;
-
 b) les Rentes genevoises – Assurance pour la vieillesse;
 c) la caisse publique de prêts sur gages.
 4 L’office du personnel de l'Etat gère administrativement :
+
 a) le personnel du secrétariat général du Grand Conseil sur délégation du bureau du Grand Conseil;
 b) les magistrats et le personnel du pouvoir judiciaire sur délégation de la commission de gestion du pouvoir judiciaire;
 c) les magistrats et le personnel de la Cour des comptes sur délégation de la Cour des comptes.
@@ -154,8 +151,8 @@ j) la direction générale de l'enseignement obligatoire, qui comprend :
 k) la direction générale de l'enseignement secondaire II, qui comprend :
 1° les 11 établissements du collège de Genève y compris le collège pour adultes,
 2° les 3 établissements de l'école de culture générale y compris l'école de culture générale pour adultes,
-3° le service d'accueil de l’enseignement secondaire II,
-4° le centre de transition professionnelle,
+3° le service de l'accueil de l’enseignement secondaire II,
+4° le centre de la transition professionnelle,
 5° les 7 centres de formation professionnelle; (7)
 l) la direction générale de l'office pour l'orientation, la formation professionnelle et continue, qui comprend :
 1° le service d'information scolaire et professionnelle,
@@ -182,16 +179,19 @@ a) le secrétariat général, qui comprend :
 7° la cellule communication,
 8° le service de la promotion économique; (12)
 b) le corps de police, qui comprend :
-1° la gendarmerie,
+1° police-secours,
 2° la police judiciaire,
-3° la police de la sécurité internationale,
-4° la direction des opérations,
-5° la direction des services d’état-major,
-6° la direction du support et de la logistique,
-7° la direction de la stratégie,
-8° la direction financière,
-9° la direction des ressources humaines,
-10° l’inspection générale des services;
+3° la police de proximité,
+4° la police internationale,
+5° la police routière,
+6° la direction des opérations,
+7° la direction des services d’état-major,
+8° la direction du support et de la logistique,
+9° la direction de la stratégie,
+10° la direction des finances,
+11° la direction des ressources humaines,
+12° les commissaires de police,
+13° l'inspection générale des services; (14)
 c) l'office cantonal de la détention, qui comprend :
 1° la direction générale, (9)
 2° le service de l'application des peines et mesures, (9)
@@ -305,11 +305,10 @@ d) la direction générale des véhicules, qui comprend :
 e) la direction générale de l’environnement, qui comprend :
 1° le service de l'environnement et des risques majeurs, (1)
 2° le service de géologie, sols et déchets,
-3° le service de l’air, du bruit et des rayonnements non ionisants,
-4° le service de toxicologie de l’environnement bâti; (13)
+3° le service de l’air, du bruit et des rayonnements non ionisants;
 f) la direction générale de l’eau, qui comprend :
-
 1° le service de la planification de l’eau,
+
 2° le service de l’écologie de l’eau,
 3° le service du lac, de la renaturation des cours d'eau et de la pêche; (13)
 g) la direction générale de l'agriculture et de la nature, qui comprend :
@@ -359,8 +358,7 @@ e) l’Hospice général (HG);
 f) les établissements pour personnes handicapées (EPH);
 g) les établissements médico-sociaux (EMS);
 h) l’Institution de maintien, d’aide et de soins à domicile (IMAD);
-i) les Hôpitaux universitaires de Genève (HUG);
-j) les cliniques genevoises de Joli-Mont et de Montana.
+i) les établissements publics médicaux. (14)
 Art. 9 Chancellerie d’Etat (CHA)
 La chancellerie d’Etat comprend :
 a) le service des finances;
@@ -439,6 +437,7 @@ Entrée en vigueur
 
 01.01.2016
 17.05.2016
+01.07.2016
 
 Modifications :
 1. n.t. : 7/1e 1°;
@@ -460,5 +459,8 @@ a. : 5/1a 10°
 11. n.t. : 3/1a, 3/1c 6°, 3/1f, 3/1g, 6/1b 4°
 12. n.t. : 2/1b 4°;
 a. : 5/1a 8° (d. : 5/1a 9° >> 5/1a 8°)
-13. a. : 7/1e 4° (d. : 7/1e 5° >> 7/1e 4°;
+13. a. : 7/1e 4° (d. : 7/1e 5° >> 7/1e 4°);
 n.t. : 7/1f 3°, 7/1g; a. : 7/1h
+14. n.t. : 2/1c, 5/1b, 8/2i; a. : 7/1e 4°, 8/2j
+
+15.06.2016
