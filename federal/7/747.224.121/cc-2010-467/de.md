@@ -4,8 +4,8 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Verordnung des UVEK vom 11. Juni 2010 über die Inkraftsetzung der Verordnung über das Schiffspersonal auf dem Rhein"
 lang: "de"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20151201-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK
 
 747.224.121
 
-vom 11. Juni 2010 (Stand am 1. Dezember 2015)
+vom 11. Juni 2010 (Stand am 1. Juli 2016)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -41,11 +41,10 @@ AS 2010 3403
 1
 SR 747.201
 2
-Diese Verordnung und ihre Änd. werden nicht in der AS veröffentlicht. Sie kann beim
-Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet
-unter www.bav.admin.ch abgerufen werden. Separatdrucke sind beim BBL, Verkauf
-Bundespublikationen, 3003 Bern erhältlich (AS 2011 3655, 2012 703 7155, 2013 743,
-2015 367 2363).
+Der Text dieser Verordnung wird nicht in der AS veröffentlicht. Er kann beim Bundesamt
+für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter
+www.bav.admin.ch abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern erhältlich (AS 2011 3655, 2012 703 7155, 2013 743, 2015
+367 2361 2363).
 
 1
 
