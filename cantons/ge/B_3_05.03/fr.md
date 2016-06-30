@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 05.03"
 title: "Règlement relatif aux documents d'identité"
 lang: "fr"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/176371/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/176372/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31506"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 5 février 2003
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les documents d’identité des ressortissants suisses, du 22 juin 2001;
-vu l'ordonnance sur les documents d'identité des ressortissants suisses, du 20 septembre 2002 (ci-après : l’ordonnance),
+vu l’ordonnance fédérale sur les documents d'identité des ressortissants suisses, du 20 septembre 2002 (ci-après : l’ordonnance fédérale),
 arrête :
 Art. 1 Définition
 Le passeport et la carte d'identité sont les deux types de document d'identité auxquels a droit tout citoyen suisse.
@@ -29,12 +29,12 @@ Art. 2 (3) Autorités compétentes
 2 L'office cantonal de la population et des migrations, soit pour lui le service Suisses (secteur passeports) (ci-après : service), est l'autorité compétente auprès de laquelle tout citoyen
 suisse domicilié dans le canton peut déposer une demande d'établissement de passeport.(8)
 3 Le service est compétent en cas de demande simultanée de passeport et de carte d'identité.
-4 La police de la sécurité internationale de l'Aéroport international de Genève est l'autorité compétente auprès de laquelle tout citoyen suisse domicilié dans le canton peut déposer une
-demande d'établissement de passeport provisoire.
+4 La police internationale de l'Aéroport international de Genève est l'autorité compétente auprès de laquelle tout citoyen suisse domicilié dans le canton peut déposer une demande
+d'établissement de passeport provisoire.(9)
 5 La police est l'autorité compétente pour recevoir et enregistrer les déclarations de vol, de perte ou de destruction d'un document d'identité. (8)
 Art. 3 (3) Dépôt de la demande
-1 Tout citoyen suisse domicilié dans le canton désirant déposer une demande d'établissement de documents d'identité doit, sauf dispense prévue à l'article 12 de l'ordonnance, se
-présenter en personne auprès de l'autorité compétente au sens de l'article 2 du présent règlement.
+1 Tout citoyen suisse domicilié dans le canton désirant déposer une demande d'établissement de documents d'identité doit, sauf dispense prévue à l'article 12 de l’ordonnance fédérale,
+se présenter en personne auprès de l'autorité compétente au sens de l'article 2 du présent règlement.
 2 Pour les demandes de carte d'identité, il doit produire une photographie récente, de face et sans chapeau (format 4 x 6 cm), en noir et blanc ou en couleur. Pour les demandes de
 passeport, les données biométriques (photographie, empreintes digitales et signature) sont saisies par l'autorité compétente.
 3 Le requérant peut être amené à produire un document personnel de l’office de l’état civil.
@@ -50,10 +50,10 @@ Art. 7 (3) Changement de nom ou de sexe
 Un nouveau document d'identité doit être requis en cas de changement de nom ou de sexe.
 Art. 8 Remise et annulation de l'ancien document d'identité
 1 L'ancien document d'identité est remis à l'autorité auprès de laquelle la demande de nouveau document d'identité est déposée, sauf exception prévue à l'article 25, alinéa 2, de
-l'ordonnance. L'autorité annule l'ancien document d'identité avant l'établissement du nouveau document d'identité.
+l’ordonnance fédérale. L'autorité annule l'ancien document d'identité avant l'établissement du nouveau document d'identité.
 2 Sur demande, l'autorité peut restituer le document d'identité annulé à son titulaire ou le remettre aux parents d'une personne décédée, si aucun abus n'est à craindre.
 Art. 9 (8) Refus ou retrait
-Un document d'identité peut être refusé ou retiré par le service dans les cas prévus aux articles 6 et 7 de l'ordonnance.
+Un document d'identité peut être refusé ou retiré par le service dans les cas prévus aux articles 6 et 7 de l’ordonnance fédérale.
 Art. 10(8) Vol, perte ou destruction
 1 En cas de vol, de perte ou de destruction d'un document d'identité, son titulaire doit l'annoncer à la police.
 2 Le requérant d'un document d'identité de remplacement doit présenter une attestation de perte ou de vol d'une autorité de police suisse.
@@ -137,6 +137,10 @@ Entrée en vigueur
 15.05.2014
 01.03.2015
 
+15.06.2016
+
+01.07.2016
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12)
 2. n. : 10/4, 11/1 ch. 4
@@ -147,3 +151,4 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (2/2, 12/2)
 8. n. : 2/5;
 n.t. : 2/2, 4, 6/1, 9, 10, 11/1 ch. 1/c, 11/1 ch. 2/c
+9. n.t. : 2/4
