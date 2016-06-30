@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.21"
 title: "Verordnung über den Strassenverkehr und die Strassensignalisation"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/113030/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/113038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20910"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über den Strassenverkehr und die Strassensignalisation
-Vom 22. Februar 1977 (Stand 1. Januar 2016)
+Vom 22. Februar 1977 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 47 Bst. b und d der Kantonsverfassung 1), in Vollziehung des
@@ -112,64 +112,18 @@ a und c der Verkehrszulassungsverordnung (VZV)1) sowie der zu Untersuchungen gem
 20a VRV)2).
 § 4a *
 
-Vertrauensärzte, behandelnde Ärzte sowie
-Spezialuntersuchungsstellen
-1
-Als zuständig für die verkehrsmedizinischen Untersuchungen werden ernannt:
-1. * Für die ärztlichen Untersuchungen gemäss Art. 27 Abs. 1 Bst. b VZV3)
-die behandelnden Ärzte.
-2.
-Für die übrigen ärztlichen Untersuchungen gemäss Art. 11a und
-Art. 27 Abs. 1 Bst. a und c VZV die Vertrauensärzte.
-2
-Das Strassenverkehrsamt kann weitere Spezialstellen mit Untersuchungen
-betrauen.
-3
-Die Arztpersonen müssen über eine in der Schweiz gültige Berufsausübungsbewilligung als Arzt verfügen sowie eine vom Strassenverkehrsamt
-angebotene oder anerkannte Weiterbildung absolviert haben. *
-3a
-Von der Erfüllung der Weiterbildungsvoraussetzungen für die ärztlichen
-Untersuchungen gemäss Art. 27 Abs. 1 Bst. b VZV kann abgesehen werden,
-wenn Arztpersonen gegenüber dem Strassenverkehrsamt bestätigen, dass sie
-über die Kenntnisse und Fähigkeiten gemäss Anhang 14) verfügen. *
-4
-Das Strassenverkehrsamt kann verlangen, dass die Ergebnisse der verkehrsmedizinischen Abklärungen dem Strassenverkehrsamt von den Arztpersonen in einer vorgegebenen elektronischen Form ausgestellt und übermittelt werden. *
+…
+
 § 4b *
-Ernennungsverfahren
-1
-Ernennungsgesuche sind schriftlich mit Nachweis der gültigen Berufsausübungsbewilligung des Kantons Zug als Arzt unter Beilage einer Unbedenklichkeitserklärung (Certificate of Good Standing) der Aufsichtsbehörde sowie einer Bestätigung der absolvierten Weiterbildung oder Selbstdeklaration an das Strassenverkehrsamt zu richten. *
-1)
-2)
-3)
-4)
 
-SR 741.51.
-SR 741.11.
-SR 741.51.
-BGS 751.21-A1
-
-3
-
-751.21
-2
-
-Die Ernennung ist auf fünf Jahre befristet.
-Die Ernennung kann aus wichtigen Gründen widerrufen werden. Sie wird
-sofort hinfällig bei Wegfall der Ernennungsvoraussetzungen.
-4
-Der Rücktritt der unter § 4a genannten Personen kann jederzeit schriftlich,
-unter Wahrung einer Rücktrittsfrist von drei Monaten, eingereicht werden.
-5
-Das Strassenverkehrsamt führt eine Liste der behandelnden Ärzte sowie
-der Vertrauensärzte und publiziert diese.
-3
+…
 
 2. Verkehrsanordnungen *
 § 5
 Dauernde Verkehrsanordnungen *
 1
 Fahrverbote, Verkehrsbeschränkungen und Anordnungen zur Regelung des
-Verkehrs gemäss Art. 3 SVG1) werden nach Anhören der Baudirektion und
+Verkehrs gemäss Art. 3 SVG3) werden nach Anhören der Baudirektion und
 der betroffenen Gemeinde an Kantonsstrassen von der Sicherheitsdirektion,
 an Gemeindestrassen vom zuständigen Gemeinderat erlassen. *
 2
@@ -180,32 +134,33 @@ Vorübergehende Verkehrsanordnungen *
 Vorübergehende Verkehrsanordnungen an Kantonsstrassen werden in Absprache mit der Baudirektion von der Sicherheitsdirektion, an Gemeindestrassen vom zuständigen Gemeinderat erlassen. *
 2
 Bei Verkehrsunfällen und anderen unvorhersehbaren Ereignissen trifft die
-Zuger Polizei die zur Verkehrsregelung notwendigen Anordnungen. Vorbehalten bleiben Katastrophenfälle im Sinne des Notorganisationsgesetzes2). *
+Zuger Polizei die zur Verkehrsregelung notwendigen Anordnungen. Vorbehalten bleiben Katastrophenfälle im Sinne des Notorganisationsgesetzes4). *
 3
 Bei Bauarbeiten an Kantonsstrassen trifft die Zuger Polizei die notwendigen Verkehrsanordnungen und Umleitungen, soweit diese nicht länger als
-acht Tage dauern (Art. 107 Abs. 4 SSV)3). *
+acht Tage dauern (Art. 107 Abs. 4 SSV)5). *
 4
 Bei vorhersehbaren Umleitungen über Gemeindestrassen ist vorgängig die
 Zustimmung der betroffenen Gemeinde einzuholen. *
-§ 7
-Verfahren und Publikation *
-1
-Das Verfahren richtet sich nach den Vorschriften der Signalisationsverordnung (SSV)4). *
 1)
 2)
 3)
 4)
+5)
 
-4
-
+SR 741.51.
+SR 741.11.
 SR 741.01
 BGS 541.1
 SR 741.21
-SR 741.21
+
+3
 
 751.21
+§ 7
+Verfahren und Publikation *
+1
+Das Verfahren richtet sich nach den Vorschriften der Signalisationsverordnung (SSV)1). *
 2
-
 Dauernde Verkehrsanordnungen wie auch voraussehbare vorübergehende
 Verkehrsanordnungen sind zudem im Amtsblatt mit dem Hinweis auf
 die strafrechtlichen Sanktionen zu veröffentlichen. Von dieser Regelung
@@ -245,8 +200,11 @@ Vom Verbot ausgenommen ist ferner der Einsatz von Fahrzeugen zur Pistenbearbeitu
 Das Strassenverkehrsamt kann überdies auf Antrag des zuständigen
 Gemeinderates ausnahmsweise den Zubringerdienst zu abgelegenen Gebäuden gestatten, die nicht auf öffentlichen Strassen erreichbar sind, sofern die
 Eigentümer der befahrenen Grundstücke ihre Zustimmung erteilen. *
+1)
 
-5
+4
+
+SR 741.21
 
 751.21
 4. Besondere Bewilligungen
@@ -291,12 +249,12 @@ Gemeinderat vorgängig eine Stellungnahme der kantonalen Koordinationsstelle ein
 3)
 4)
 
-6
-
 SR 741.01
 SR 741.01
 SR 741.51
 BGS 721.11
+
+5
 
 751.21
 3
@@ -340,13 +298,13 @@ verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben. *
 4)
 5)
 
+6
+
 SR 741.01
 SR 741.013
 BGS 161.1
 BGS 161.3
 SR 741.51
-
-7
 
 751.21
 6. Strassensignalisationen
@@ -391,11 +349,11 @@ Zur Signalisation privater Strassen privater Eigentümer sowie von Privatwegen u
 2)
 3)
 
-8
+SR 741.21
+SR 741.21
+SR 741.21
 
-SR 741.21
-SR 741.21
-SR 741.21
+7
 
 751.21
 3
@@ -436,11 +394,11 @@ anwendbar ist, gemäss Übertretungsstrafgesetz3) bestraft. *
 2)
 3)
 
+8
+
 BGS 162.1
 SR 741.21
 BGS 312.1
-
-9
 
 751.21
 9. Schlussbestimmungen
@@ -458,10 +416,10 @@ Die Verordnung ist in die Gesetzessammlung aufzunehmen und im Amtsblatt zu publi
 1)
 2)
 
-10
-
 GS 17, 139
 GS 13, 451
+
+9
 
 751.21
 
@@ -504,6 +462,8 @@ Beschluss
 12.07.2011
 12.07.2011
 
+10
+
 Inkrafttreten
 22.02.1977
 02.05.1980
@@ -656,8 +616,6 @@ GS 30, 801
 GS 31, 199
 GS 31, 199
 
-11
-
 751.21
 Beschluss
 12.07.2011
@@ -699,8 +657,6 @@ Beschluss
 01.04.2014
 01.04.2014
 01.04.2014
-
-12
 
 Inkrafttreten
 01.08.2011
@@ -866,6 +822,8 @@ GS 2014/007
 GS 2014/007
 GS 2014/007
 
+11
+
 751.21
 Beschluss
 01.04.2014
@@ -895,6 +853,10 @@ Beschluss
 01.04.2014
 15.12.2015
 15.12.2015
+15.12.2015
+15.12.2015
+
+12
 
 Inkrafttreten
 01.01.2015
@@ -922,7 +884,9 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.07.2016
 01.01.2016
+01.07.2016
 01.01.2016
 
 Element
@@ -951,7 +915,9 @@ Element
 § 22 Abs. 1
 § 24
 § 24 Abs. 1
+§ 4a
 § 4a Abs. 3a
+§ 4b
 § 4b Abs. 1
 
 Änderung
@@ -980,7 +946,9 @@ geändert
 geändert
 Titel geändert
 geändert
+aufgehoben
 eingefügt
+aufgehoben
 geändert
 
 GS Fundstelle
@@ -1009,10 +977,10 @@ GS 2014/007
 GS 2014/007
 GS 2014/007
 GS 2014/007
+GS 2015/074
 GS 2015/072
+GS 2015/074
 GS 2015/072
-
-13
 
 751.21
 
@@ -1043,19 +1011,17 @@ Erlass
 § 4 Abs. 2, 6.
 § 4 Abs. 2, 7.
 § 4a
+§ 4a
 § 4a Abs. 1, 1.
 § 4a Abs. 3
 § 4a Abs. 3a
 § 4a Abs. 4
 § 4b
+§ 4b
 § 4b Abs. 1
 Titel 2.
 §5
 § 5 Abs. 1
-§ 5 Abs. 1
-§ 5 Abs. 2
-
-14
 
 Beschluss
 22.02.1977
@@ -1083,15 +1049,15 @@ Beschluss
 01.04.2014
 01.04.2014
 12.07.2011
+15.12.2015
 01.04.2014
 01.04.2014
 15.12.2015
 01.04.2014
 12.07.2011
 15.12.2015
+15.12.2015
 01.04.2014
-01.04.2014
-22.12.1998
 01.04.2014
 22.12.1998
 
@@ -1121,15 +1087,15 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.08.2011
+01.07.2016
 01.01.2015
 01.01.2015
 01.01.2016
 01.01.2015
 01.08.2011
+01.07.2016
 01.01.2016
 01.01.2015
-01.01.2015
-01.01.1999
 01.01.2015
 01.01.1999
 
@@ -1159,16 +1125,16 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 geändert
 geändert
 Titel geändert
-geändert
-geändert
 geändert
 
 GS Fundstelle
@@ -1197,20 +1163,24 @@ GS 31, 199
 GS 2014/007
 GS 2014/007
 GS 31, 199
+GS 2015/074
 GS 2014/007
 GS 2014/007
 GS 2015/072
 GS 2014/007
 GS 31, 199
+GS 2015/074
 GS 2015/072
 GS 2014/007
 GS 2014/007
 GS 26, 191
-GS 2014/007
-GS 26, 191
+
+13
 
 751.21
 Element
+§ 5 Abs. 1
+§ 5 Abs. 2
 § 5 Abs. 2
 §6
 § 6 Abs. 1
@@ -1248,11 +1218,13 @@ Element
 § 15 Abs. 2
 § 16 Abs. 1
 § 16 Abs. 1
-§ 17 Abs. 1
-§ 17 Abs. 1
+
+14
 
 Beschluss
 01.04.2014
+22.12.1998
+01.04.2014
 01.04.2014
 18.12.2001
 01.04.2014
@@ -1282,8 +1254,6 @@ Beschluss
 01.04.2014
 01.04.2014
 01.04.2014
-01.04.2014
-22.12.1998
 01.04.2014
 22.12.1998
 01.04.2014
@@ -1294,6 +1264,8 @@ Beschluss
 
 Inkrafttreten
 01.01.2015
+01.01.1999
+01.01.2015
 01.01.2015
 01.01.2002
 01.01.2015
@@ -1323,8 +1295,6 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.1999
 01.01.2015
 01.01.1999
 01.01.2015
@@ -1334,6 +1304,8 @@ Inkrafttreten
 01.01.2015
 
 Änderung
+geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -1371,10 +1343,10 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
 
 GS Fundstelle
+GS 2014/007
+GS 26, 191
 GS 2014/007
 GS 2014/007
 GS 27, 297
@@ -1412,13 +1384,11 @@ GS 26, 191
 GS 2014/007
 GS 26, 191
 GS 2014/007
-GS 26, 191
-GS 2014/007
-
-15
 
 751.21
 Element
+§ 17 Abs. 1
+§ 17 Abs. 1
 § 18 Abs. 1, 1.
 § 18 Abs. 1, 2.
 § 19 Abs. 1
@@ -1447,9 +1417,9 @@ Element
 § 24 Abs. 1
 § 25 Abs. 1
 
-16
-
 Beschluss
+22.12.1998
+01.04.2014
 01.04.2014
 01.04.2014
 29.04.1980
@@ -1479,6 +1449,8 @@ Beschluss
 03.09.2013
 
 Inkrafttreten
+01.01.1999
+01.01.2015
 01.01.2015
 01.01.2015
 02.05.1980
@@ -1512,6 +1484,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1537,6 +1511,8 @@ geändert
 geändert
 
 GS Fundstelle
+GS 26, 191
+GS 2014/007
 GS 2014/007
 GS 2014/007
 GS 21, 407
@@ -1564,3 +1540,5 @@ GS 2014/007
 GS 21, 407
 GS 2014/007
 GS 2013/053
+
+15
