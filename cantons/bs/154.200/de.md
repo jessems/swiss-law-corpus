@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.200"
 title: "Gesetz über das Sozialversicherungsgericht des Kantons Basel-Stadt und über das Schiedsgericht in Sozialversicherungssachen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.200/versions/2688/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.200/versions/6204/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3071"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Sozialversicherungsgericht des Kantons Basel-Stadt und über da
 
 (Sozialversicherungsgerichtsgesetz, SVGG)
 
-Vom 9. Mai 2001 (Stand 1. Januar 2011)
+Vom 9. Mai 2001 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -73,9 +73,9 @@ beschliesst:
 
 ###### § 1 Zuständigkeit
 
-<sup>1</sup> Das Sozialversicherungsgericht entscheidet über die in § 56a des Gesetzes betreffend Wahl und Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft (Gerichtsorganisationsgesetz) vom 27. Juni 1895[^21] aufgezählten Streitigkeiten.
+<sup>1</sup> Das Sozialversicherungsgericht entscheidet als einzige kantonale Instanz alle sich aus dem Bundesrecht oder kantonalem Recht ergebenden sozialversicherungsrechtlichen Streitigkeiten. \*
 
-<sup>2</sup> Das Sozialversicherungsgericht beurteilt ausserdem Rechtsverweigerungs- und Rechtsverzögerungsbeschwerden gemäss Art. 56 Abs. 2 ATSG[^22].
+<sup>2</sup> Das Sozialversicherungsgericht beurteilt ausserdem Rechtsverweigerungs- und Rechtsverzögerungsbeschwerden gemäss Art. 56 Abs. 2 ATSG[^21].
 
 <sup>3</sup> Das Schiedsgericht in Sozialversicherungssachen ist dem Sozialversicherungsgericht angegliedert.
 
@@ -85,10 +85,11 @@ beschliesst:
 
 <sup>2</sup> Die nachfolgenden Bestimmungen der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) finden ebenfalls Anwendung:
 
-- a) die Vorschriften des 3. Kapitels betreffend Ausstand (Art. 47 ff. ZPO) unter sinngemässer Anwendung von § 7 des Gesetzes über die Einführung der Schweizerischen Zivilprozessordnung (EG ZPO); Art. 50 Abs. 2 ZPO findet keine Anwendung.
+- a) \* Die Vorschriften des 3. Kapitels betreffend Ausstand (Art. 47 ff. ZPO) unter sinngemässer Anwendung des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015; Art. 50 Abs. 2 ZPO findet keine Anwendung,
 - b) Art. 98 ZPO betreffend Kostenvorschuss,
-- c) Art. 128 Abs. 1–3 ZPO betreffend Verfahrensdisziplin und mutwillige Prozessführung,
-- d) Art. 133–141 ZPO betreffend gerichtliche Vorladung und gerichtliche Zustellung.
+- c) \* …
+- d) \* Art. 133–141 ZPO betreffend gerichtliche Vorladung und gerichtliche Zustellung,
+- e) \* Art. 176 Abs. 2 und Art. 235 Abs. 2 ZPO betreffend Bild- und Tonaufnahmen.
 
 ###### § 3 \* Stillstand von Fristen
 
@@ -108,9 +109,11 @@ beschliesst:
 
 ###### § 6 Beschwerde- oder Klageschrift
 
-<sup>1</sup> Das Verfahren wird durch die Einreichung einer handschriftlich unterzeichneten Beschwerde- oder Klageschrift beim Sozialversicherungsgericht eingeleitet.
+<sup>1</sup> Das Verfahren wird durch die Einreichung einer unterzeichneten Beschwerde- oder Klageschrift beim Sozialversicherungsgericht eingeleitet. \*
 
 <sup>2</sup> Diese hat eine kurze Darstellung des Sachverhalts, ein klares Rechtsbegehren und dessen Begründung zu enthalten. Die Beweismittel sollen bezeichnet und soweit möglich eingereicht werden. Im Beschwerdeverfahren ist der angefochtene Entscheid der Vorinstanz beizulegen.
+
+<sup>2<sup>bis</sup></sup> Bei elektronischer Übermittlung der Eingaben richtet sich das Vorgehen nach Art. 21a des Bundesgesetzes über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz, VwVG) vom 20. Dezember 1968. Das Gericht kann verlangen, dass die Eingaben in Papierform nachgereicht werden. \*
 
 <sup>3</sup> Genügt die Eingabe diesen Anforderungen nicht, setzt das Sozialversicherungsgericht eine angemessene Frist zur Verbesserung an mit der Androhung, dass sonst auf die Beschwerde oder die Klage nicht eingetreten werde.
 
@@ -126,7 +129,7 @@ beschliesst:
 
 ###### § 9 Akteneinsicht
 
-<sup>1</sup> Die Parteien haben Anspruch auf Einsicht in die Akten (Art. 47 ATSG)[^23].
+<sup>1</sup> Die Parteien haben Anspruch auf Einsicht in die Akten (Art. 47 ATSG)[^22].
 
 ###### § 10 Beweisverfahren
 
@@ -160,7 +163,7 @@ beschliesst:
 
 ###### § 15 Wiedereinsetzung in den vorigen Stand
 
-<sup>1</sup> Für die Wiedereinsetzung in den vorigen Stand gilt Art. 41 ATSG[^24].
+<sup>1</sup> Für die Wiedereinsetzung in den vorigen Stand gilt Art. 41 ATSG[^23].
 
 <sup>2</sup> Über ein Wiedereinsetzungsbegehren entscheidet die Instruktionsrichterin oder der Instruktionsrichter endgültig.
 
@@ -237,31 +240,31 @@ Die Parteien haben Anspruch auf Einsicht in die Akten (Art. 26ff. VwVG).
 
 Hat eine Partei unverschuldet eine Frist versäumt oder ist sie unverschuldet nicht zur Gerichtsverhandlung erschienen, so kann sie die Wiedereinsetzung in den vorigen Stand verlangen. Sie hat binnen 10 Tagen nach Wegfall des Hindernisses ein begründetes Begehren um Wiedereinsetzung einzureichen. Wird die Wiedereinsetzung gewährt, so läuft die Frist für die versäumte Rechtshandlung von der Zustellung dieser Entscheidung an.
 
-II.[^25]
+II.[^24]
 
-1. Das Gesetz betreffend Wahl und Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft (Gerichtsorganisationsgesetz; GOG) vom 27. Juni 1895[^26] wird wie folgt geändert:
+1. Das Gesetz betreffend Wahl und Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft (Gerichtsorganisationsgesetz; GOG) vom 27. Juni 1895[^25] wird wie folgt geändert:
 
-2. Das Gesetz betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit vom 29. April 1992[^27] wird wie folgt geändert:
+2. Das Gesetz betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit vom 29. April 1992[^26] wird wie folgt geändert:
 
-3. Das Gesetz betreffend die Pensionskasse des Basler Staatspersonals (Pensionskassengesetz) vom 20. März 1980[^28] wird wie folgt geändert:
+3. Das Gesetz betreffend die Pensionskasse des Basler Staatspersonals (Pensionskassengesetz) vom 20. März 1980[^27] wird wie folgt geändert:
 
-4. Das Gesetz über Kinderzulagen für Arbeitnehmer vom 12. April 1962[^29] wird wie folgt geändert:
+4. Das Gesetz über Kinderzulagen für Arbeitnehmer vom 12. April 1962[^28] wird wie folgt geändert:
 
-5. Das Gesetz betreffend Kantonale Alters- und Hinterlassenenversicherung (Auslauf der Versicherung) vom 19. Dezember 1968[^30] wird wie folgt geändert:
+5. Das Gesetz betreffend Kantonale Alters- und Hinterlassenenversicherung (Auslauf der Versicherung) vom 19. Dezember 1968[^29] wird wie folgt geändert:
 
-6. Das Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 5. Juni 1991[^31] wird wie folgt geändert:
+6. Das Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 5. Juni 1991[^30] wird wie folgt geändert:
 
-7. Das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt vom 19. Januar 1994[^32] wird wie folgt geändert:
+7. Das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt vom 19. Januar 1994[^31] wird wie folgt geändert:
 
-8. Das Gesetz über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987[^33] wird wie folgt geändert:
+8. Das Gesetz über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987[^32] wird wie folgt geändert:
 
-9. Das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GVK) vom 15. November 1989[^34] wird wie folgt geändert:
+9. Das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GVK) vom 15. November 1989[^33] wird wie folgt geändert:
 
-10. Das Gesetz betreffend Einführung des Bundesgesetzes vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 27. September 1984[^35] wird wie folgt geändert:
+10. Das Gesetz betreffend Einführung des Bundesgesetzes vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 27. September 1984[^34] wird wie folgt geändert:
 
 III.
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.[^36]
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.[^35]
 
 KB 12.05.2001
 
@@ -275,14 +278,28 @@ KB 12.05.2001
 | 13.10.2010 | 01.01.2011 | § 16 | totalrevidiert | - |
 | 13.10.2010 | 01.01.2011 | Titel B. | eingefügt | - |
 | 13.10.2010 | 01.01.2011 | § 19 | totalrevidiert | - |
+| 03.06.2015 | 01.07.2016 | § 1 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 2 Abs. 2, lit. a) | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 2 Abs. 2, lit. c) | aufgehoben | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 2 Abs. 2, lit. d) | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 2 Abs. 2, lit. e) | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 6 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 6 Abs. 2<sup>bis</sup> | eingefügt | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.05.2001 | 01.04.2002 | Erstfassung | KB 12.05.2001 |
+| § 1 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 2 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
+| § 2 Abs. 2, lit. a) | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 2 Abs. 2, lit. c) | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 2 Abs. 2, lit. d) | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 2 Abs. 2, lit. e) | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 | § 3 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
+| § 6 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 6 Abs. 2<sup>bis</sup> | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 | § 16 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
 | Titel B. | 13.10.2010 | 01.01.2011 | eingefügt | - |
 | § 19 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
@@ -307,19 +324,18 @@ KB 12.05.2001
 [^18]: SG 832.100.
 [^19]: SG 832.700.
 [^20]: SG 834.400.
-[^21]: SG 154.100.
-[^22]: § 1 Abs. 2: Siehe Übergangsbestimmung in § 24.
-[^23]: § 9: Siehe Übergangsbestimmung in § 24.
-[^24]: § 15 Abs. 1: Siehe Übergangsbestimmung in § 24.
-[^25]: Abschn. II.: Die unter diesem Abschnitt zu findenden Änderungen anderer Erlasse werden hier nicht abgedruckt.
-[^26]: SG 154.100.
-[^27]: SG 165.100.
-[^28]: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz betreffend die Pensionskasse Basel-Stadt (Pensionskassengesetz) vom 28. 6. 2007 (wirksam seit 1. 1. 2008, SG 166.100).
-[^29]: SG 820.100.
-[^30]: SG 832.100.
-[^31]: SG 832.200.
-[^32]: SG 832.500.
-[^33]: SG 832.700.
-[^34]: SG 834.400.
-[^35]: SG 835.100.
-[^36]: Wirksam seit 1. 4. 2002.
+[^21]: § 1 Abs. 2: Siehe Übergangsbestimmung in § 24.
+[^22]: § 9: Siehe Übergangsbestimmung in § 24.
+[^23]: § 15 Abs. 1: Siehe Übergangsbestimmung in § 24.
+[^24]: Abschn. II.: Die unter diesem Abschnitt zu findenden Änderungen anderer Erlasse werden hier nicht abgedruckt.
+[^25]: SG 154.100.
+[^26]: SG 165.100.
+[^27]: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz betreffend die Pensionskasse Basel-Stadt (Pensionskassengesetz) vom 28. 6. 2007 (wirksam seit 1. 1. 2008, SG 166.100).
+[^28]: SG 820.100.
+[^29]: SG 832.100.
+[^30]: SG 832.200.
+[^31]: SG 832.500.
+[^32]: SG 832.700.
+[^33]: SG 834.400.
+[^34]: SG 835.100.
+[^35]: Wirksam seit 1. 4. 2002.
