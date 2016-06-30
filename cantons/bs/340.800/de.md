@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "340.800"
 title: "Verordnung über Chemikalien"
 lang: "de"
-version: "2006-12-24"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.800/versions/3663/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.800/versions/3877/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3793"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Chemikalien[^1]
 
 (Chemikalienverordnung)
 
-Vom 19. Dezember 2006 (Stand 24. Dezember 2006)
+Vom 19. Dezember 2006 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -91,7 +91,7 @@ beschliesst:
 
 <sup>1</sup> Zuwiderhandlungen gegen diese Verordnung werden nach Art. 49 bis 52 des Bundesgesetzes vom 15. Dezember 2000 betreffend den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) bestraft.
 
-<sup>2</sup> Die Zuständigkeit für die Strafverfolgung richtet sich nach der Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren vom 16. Dezember 1997.
+<sup>2</sup> Die Zuständigkeit für die Strafverfolgung richtet sich nach der Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen vom 21. Dezember 2010. \*
 
 ###### § 9 Aufhebung bisherigen Rechts
 
@@ -111,12 +111,14 @@ KB 23.12.2006
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.12.2006 | 24.12.2006 | Erlass | Erstfassung | KB 23.12.2006 |
+| 28.06.2016 | 01.07.2016 | § 8 Abs. 2 | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.2006 | 24.12.2006 | Erstfassung | KB 23.12.2006 |
+| § 8 Abs. 2 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 
 [^1]: Vom Bundesamt für Gesundheit formell zur Kenntnis genommen am 10. 1. 2007.
 [^2]: SR 813.1.
