@@ -4,21 +4,23 @@ sr: "312.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)"
 lang: "rm"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20160101-rm-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20160701/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20160701-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 312.0
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
-La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
+Confederaziun, numnadamain en la correspundenza cun persunas da lingua
+rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant
+nagina validitad legala.
 
 Cudesch da procedura penala svizzer
 (Cudesch da procedura penala, CPP)
-dals 5 dʼoctober 2007 (versiun dal 1. da schaner 2016)
+dals 5 dʼoctober 2007 (versiun dal 1. da fanadur 2016)
 
-Attenziun: Las midadas per ils 1.7.2016 n’èn betg anc integradas.
-Attenziun: Las midadas per ils 1.1.2018 n’èn betg anc integradas.
+Attenziun: Las midadas per il 01-10-2016 n’èn betg anc integradas.
+Attenziun: Las midadas per il 01-01-2018 n’èn betg anc integradas.
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 123 alinea 1 da la Constituziun federala1,
@@ -417,8 +419,7 @@ la dretgira d’appellaziun per il medem cas.
 
 revisiun per il medem cas.
 
-2. chapitel
-Cumpetenza materiala
+2. chapitel Cumpetenza materiala
 1. secziun
 Cunfinaziun da la cumpetenza tranter la Confederaziun ed ils chantuns
 Art. 22
@@ -653,9 +654,12 @@ penalas.
 
 Dretg da procedura penala
 
-3. chapitel: Dretgira cumpetenta
+3. chapitel
 1. secziun
+
+Dretgira cumpetenta
 Princips
+
 Art. 31
 
 Dretgira cumpetenta dal lieu dal malfatg
@@ -966,8 +970,8 @@ Cudesch da procedura penala
 312.0
 
 2. secziun
-Acts processuals sin dumonda da la Confederaziun u d’in auter
-chantun
+Acts processuals sin dumonda da la Confederaziun
+u d’in auter chantun
 Art. 49
 
 Princips
@@ -1410,8 +1414,8 @@ Rapportaders da dretgira
 La Confederaziun ed ils chantuns pon reglar l’admissiun sco er ils dretgs e las obligaziuns dals rapportaders da dretgira.
 
 3. secziun
-Mantegniment dal secret, orientaziun da la publicitad, communicaziun
-ad autoritads
+Mantegniment dal secret, orientaziun da la publicitad,
+communicaziun ad autoritads
 Art. 73
 
 Obligaziun da mantegnair il secret
@@ -1490,6 +1494,10 @@ proceduras penalas e davart las decisiuns relaschadas.
 proteger ina persuna inculpada u donnegiada ubain ses confamigliars.
 3 Sch’ellas persequiteschan malfatgs, als quals persunas minorennas16 èn involvidas,
 e constateschan che ulteriuras mesiras èn necessarias, infurmeschan ellas immediatamain las autoritads tutelaras17.
+3bis La direcziun da la procedura infurmescha il Stab directiv da l’armada davart
+proceduras penalas pendentas cunter militars u cunter persunas obligadas da far la
+mustra, sch’i existan infurmaziuns u indizis serius che questas persunas pudessan
+periclitar sasezzas u terzas persunas cun in’arma da fieu.18
 4 La Confederaziun ed ils chantuns pon obligar u autorisar las autoritads penalas da
 far ulteriuras communicaziuns a las autoritads.
 
@@ -1507,18 +1515,12 @@ auters acts processuals che na vegnan betg exequids en scrit, vegnan protocollad
 2 Il protocollist, la direcziun da la procedura ed in eventual translatur conferman
 
 ch’il protocol saja correct.
-3 La direcziun da la procedura è responsabla ch’ils acts processuals vegnian proto-
-
-collads en moda cumpletta e correcta.
-4 Ella po ordinar che tscherts acts processuals na vegnian betg mo protocollads en
-
-scrit, mabain er ch’i vegnian fatgas dal tuttafatg u per part registraziuns visualas u
-sonoras. Ella infurmescha ordavant las persunas preschentas.
-
 15
 
 16
 17
+
+18
 
 22
 
@@ -1529,12 +1531,22 @@ Questa adattaziun na concerna betg il text rumantsch.
 Dapi l'entrada en vigur da la LF dals 19 da december 2008 (protecziun da creschids, dretg
 da persunas e dretg dals uffants; CULF 2011 725) il 1. da schaner 2013: autoritads per la
 protecziun d'uffants.
+Integrà tras la cifra I 2 da la LF dals 25 da settember 2015 davart meglieraziuns dal barat
+d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il
+1. da fanadur 2016 (CULF 2016 1831; Fegl uffizial federal 2014 303)
 
 Cudesch da procedura penala
 
-Art. 77
-
 312.0
+
+3 La direcziun da la procedura è responsabla ch’ils acts processuals vegnian proto-
+
+collads en moda cumpletta e correcta.
+4 Ella po ordinar che tscherts acts processuals na vegnian betg mo protocollads en
+
+scrit, mabain er ch’i vegnian fatgas dal tuttafatg u per part registraziuns visualas u
+sonoras. Ella infurmescha ordavant las persunas preschentas.
+Art. 77
 
 Protocols da proceduras
 
@@ -1594,7 +1606,6 @@ persuna interrogada. Suenter avair prendì enconuschientscha dal protocol sto el
 suttascriver quel e visar quel sin mintga pagina. Sch’ella refusescha da leger tras u
 da suttascriver il protocol, vegnan la refusaziun ed ils motivs ch’ella inditgescha
 remartgads en il protocol.
-5bis Sche l’interrogaziun vegn registrada en la procedura principala cun meds auxiliars tecnics, po la dretgira desister da preleger il protocol a la persuna interrogada u
 
 23
 
@@ -1602,8 +1613,9 @@ remartgads en il protocol.
 
 Dretg da procedura penala
 
+5bis Sche l’interrogaziun vegn registrada en la procedura principala cun meds auxiliars tecnics, po la dretgira desister da preleger il protocol a la persuna interrogada u
 da laschar leger la persuna interrogada il protocol e da laschar suttascriver quel. Las
-registraziuns vegnan agiuntadas a las actas.18
+registraziuns vegnan agiuntadas a las actas.19
 6 En cas d’interrogaziuns sur videoconferenza vegnan la suttascripziun e la visada
 
 remplazzadas tras la decleranza a bucca da la persuna interrogada ch’ella haja prendì
@@ -1611,7 +1623,7 @@ enconuschientscha dal protocol. La decleranza vegn remartgada en il protocol.
 7 Sche protocols scrits a maun n’èn betg bain legibels u sche las deposiziuns èn
 
 vegnidas registradas stenograficamain, vegnan els immediatamain scrits giu da net.
-Las notizias vegnan conservadas fin a la terminaziun da la procedura.19
+Las notizias vegnan conservadas fin a la terminaziun da la procedura.20
 Art. 79
 
 Rectificaziun
@@ -1643,26 +1655,31 @@ scrittas da la direcziun da la procedura sco er dal protocollist e tramessas a l
 
 speziala ni vegnir motivads; i vegnan remartgads en il protocol e communitgads en
 moda adequata a las partidas.
-Art. 81
-
-Cuntegn da las decisiuns finalas
-
-1 Las sentenzias ed autras decisiuns che mainan a fin la procedura cuntegnan:
-
-a.
-18
 
 19
 
+20
+
 24
 
-ina introducziun;
 Integrà tras la cifra I 2 da la LF dals 28 da settember 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (CULF 2013 851; Fegl uffizial federal 2012 5707
 5719).
 Versiun tenor la cifra I 2 da la LF dals 28 da settember 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (CULF 2013 851; Fegl uffizial federal 2012 5707
 5719).
 
 Cudesch da procedura penala
+
+Art. 81
+
+312.0
+
+Cuntegn da las decisiuns finalas
+
+1 Las sentenzias ed autras decisiuns che mainan a fin la procedura cuntegnan:
+
+a.
+
+ina introducziun;
 
 b.
 
@@ -1675,8 +1692,6 @@ in dispositiv;
 d.
 
 sch’ellas èn contestablas: l’indicaziun dals meds legals.
-
-312.0
 
 2 L’introducziun cuntegna:
 
@@ -1746,6 +1761,8 @@ Restricziuns da l’obligaziun da motivaziun
 
 1 La dretgira d’emprima instanza renunzia ad ina motivaziun en scrit, sch’ella:
 
+21
+
 a.
 
 motivescha a bucca la sentenzia; e
@@ -1753,13 +1770,7 @@ motivescha a bucca la sentenzia; e
 b.
 
 na pronunzia betg in chasti che privescha da la libertad da passa 2 onns, in
-internament tenor l’artitgel 64 CP20, in tractament tenor l’artitgel 59 alinea 3
-CP u – en cas che sancziuns cundiziunadas ston vegnir revocadas a medem
-temp – ina privaziun da la libertad da passa 2 onns.
-
-2 La dretgira trametta posteriuramain ina sentenzia motivada a las partidas, sche:
-
-20
+internament tenor l’artitgel 64 CP21, in tractament tenor l’artitgel 59 alinea 3
 
 CS 311.0
 
@@ -1768,6 +1779,10 @@ CS 311.0
 312.0
 
 Dretg da procedura penala
+
+CP u – en cas che sancziuns cundiziunadas ston vegnir revocadas a medem
+temp – ina privaziun da la libertad da passa 2 onns.
+2 La dretgira trametta posteriuramain ina sentenzia motivada a las partidas, sche:
 
 a.
 
@@ -1824,16 +1839,15 @@ a la procura publica, a las autras partidas mo quellas parts da la sentenzia che
 5 L’autoritad penala communitgescha a las partidas en scrit u a bucca las disposi-
 
 ziuns ed ils conclus procedurals simpels.
-6 Las decisiuns ston vegnir communitgadas ad autras autoritads tenor las disposi-
-
-ziuns dal dretg federal e chantunal, las decisiuns da recurs er a l’instanza precedenta
-
 26
 
 Cudesch da procedura penala
 
 312.0
 
+6 Las decisiuns ston vegnir communitgadas ad autras autoritads tenor las disposi-
+
+ziuns dal dretg federal e chantunal, las decisiuns da recurs er a l’instanza precedenta
 e las decisiuns ch’èn entradas en vigur sche necessari a las autoritads d’execuziun ed
 a las autoritads dal register penal.
 Art. 85
@@ -1891,15 +1905,16 @@ Publicaziun uffiziala
 1 La consegna ha lieu tras ina publicaziun en il fegl uffizial designà tras la Confede-
 
 raziun u tras il chantun, sche:
-a.
-
-il lieu da dimora da l’adressat n’è betg enconuschent e na po betg vegnir
-eruì, malgrà retschertgas pretendiblas;
 27
 
 312.0
 
 Dretg da procedura penala
+
+a.
+
+il lieu da dimora da l’adressat n’è betg enconuschent e na po betg vegnir
+eruì, malgrà retschertgas pretendiblas;
 
 b.
 
@@ -1939,7 +1954,7 @@ ment cumenzan a currer il di suenter.
 
 il dretg federal u chantunal, finescha il termin l’emprim lavurdi suandant. Decisiv è
 il dretg dal chantun, en il qual la partida u ses assistent giuridic ha ses domicil u sia
-sedia.21
+sedia.22
 Art. 91
 
 Observaziun da termins
@@ -1954,11 +1969,8 @@ represchentanza svizra diplomatica u consulara u, en cas da persunas arrestadas,
 direcziun da l’instituziun.
 3 En cas d’ina transmissiun electronica è il termin observà, sch’il sistem d’informatica da l’autoritad penala ha confermà che l’inoltraziun saja entrada tar ella il pli tard
 l’ultim di dal termin.
-4 Il termin vala medemamain sco observà, sche l’inoltraziun entra il pli tard l’ultim
-di dal termin tar in’autoritad svizra betg cumpetenta. Quella trametta immediatamain
-vinavant l’inoltraziun a l’autoritad penala cumpetenta.
 
-21
+22
 
 28
 
@@ -1969,6 +1981,9 @@ Cudesch da procedura penala
 
 312.0
 
+4 Il termin vala medemamain sco observà, sche l’inoltraziun entra il pli tard l’ultim
+di dal termin tar in’autoritad svizra betg cumpetenta. Quella trametta immediatamain
+vinavant l’inoltraziun a l’autoritad penala cumpetenta.
 5 Il termin per in pajament ad in’autoritad penala è observà, sche l’import è vegnì
 
 surdà a la Posta svizra u pajà sin in conto da posta u da banca en Svizra a favur da
@@ -2019,7 +2034,6 @@ moda ch’è visibla per ella, sche quai na periclitescha betg la procedura u na
 
 tutgada, sto ella vegnir infurmada immediatamain en chaussa. Per proteger interess
 publics u privats predominants po l’infurmaziun vegnir tralaschada u suspendida.
-
 29
 
 312.0
@@ -2038,18 +2052,18 @@ datas possian furnir infurmaziuns essenzialas.
 
 a.
 
-ils artitgels 11, 13, 14 e 20 da la Lescha federala dals 21 da mars 199722
+ils artitgels 11, 13, 14 e 20 da la Lescha federala dals 21 da mars 199723
 davart mesiras per mantegnair la segirezza interna;
 
 b.
 
-las prescripziuns da la Lescha federala dals 13 da zercladur 200823 davart ils
+las prescripziuns da la Lescha federala dals 13 da zercladur 200824 davart ils
 sistems d’infurmaziun da polizia da la Confederaziun;
 
 c.
 
-las prescripziuns da la Lescha federala dals 7 d’october 199424 davart ils
-posts centrals da polizia criminala da la Confederaziun.25
+las prescripziuns da la Lescha federala dals 7 d’october 199425 davart ils
+posts centrals da polizia criminala da la Confederaziun.26
 
 Art. 97
 
@@ -2078,16 +2092,16 @@ nalas, la procedura e la protecziun giuridica tenor las disposiziuns dal dretg d
 2 La durada da la conservaziun da datas persunalas suenter la terminaziun d’ina pro-
 
 cedura sa drizza tenor l’artitgel 103.
-3 Resalvadas restan las prescripziuns da la Lescha federala dals 7 d’october 199426
+3 Resalvadas restan las prescripziuns da la Lescha federala dals 7 d’october 199427
 
 davart ils posts centrals da polizia criminala da la Confederaziun, da la Lescha federala
-dals 13 da zercladur 200827 davart ils sistems d’infurmaziun da polizia da la Confede22
-23
+dals 13 da zercladur 200828 davart ils sistems d’infurmaziun da polizia da la Confede23
 24
 25
-
 26
+
 27
+28
 
 30
 
@@ -2105,7 +2119,7 @@ Cudesch da procedura penala
 312.0
 
 raziun sco er las disposiziuns da questa lescha davart ils documents dal servetsch
-d’identificaziun e davart ils profils dal DNA.28
+d’identificaziun e davart ils profils dal DNA.29
 
 9. secziun
 
@@ -2163,7 +2177,7 @@ als assistents giuridics da las partidas vegnan ellas per regla tramessas.
 
 taxa – copias da las actas.
 
-28
+29
 
 Versiun tenor la cifra I 1 lit. a da l’agiunta 2 tar la LF dals 13 da zercladur 2008 davart ils
 sistems d’infurmaziun da polizia da la Confederaziun, en vigur dapi il 1. da schaner 2011
@@ -2191,7 +2205,7 @@ gnir returnads a las persunas autorisadas cunter ina quittanza, uschespert che l
 1. secziun
 
 Partidas ed autras persunas participadas a la procedura
-isposiziuns generalas
+Disposiziuns generalas
 Noziun e posiziun
 
 Art. 104
@@ -2577,7 +2591,7 @@ Successiun da dretg
 1 Sche la persuna donnegiada mora senza avair renunzià a ses dretgs processuals sco
 
 accusader privat, vegnan ses dretgs transferids sin ils confamigliars en il senn da
-l’artitgel 110 alinea 1 CP29 tenor l’urden da la successiun d’ierta.
+l’artitgel 110 alinea 1 CP30 tenor l’urden da la successiun d’ierta.
 2 Tgi ch’è entrà tras lescha en ils dretgs da la persuna donnegiada, è mo autorisà da
 purtar plant civil ed ha mo quels dretgs processuals che sa refereschan directamain a
 l’execuziun dal plant civil.
@@ -2621,7 +2635,7 @@ civila senza resguardar la valur en dispita.
 2 La persuna inculpada survegn il pli tard en la procedura principala d’emprima in-
 
 stanza la pussaivladad da s’exprimer davart il plant civil.
-29
+30
 
 CS 311.0
 
@@ -2739,7 +2753,7 @@ procedura.
 d’agir e che ha ina buna reputaziun; resalvadas restan las restricziuns dal dretg d’advocats.
 5 La defensiun da la persuna inculpada è resalvada als advocats ch’èn autorisads da
 
-represchentar partidas davant autoritads giudizialas tenor la Lescha dals 23 da zercladur 200030 davart las advocatas ed ils advocats; resalvadas restan disposiziuns divergentas dals chantuns per la defensiun en la procedura penala per surpassaments.
+represchentar partidas davant autoritads giudizialas tenor la Lescha dals 23 da zercladur 200031 davart las advocatas ed ils advocats; resalvadas restan disposiziuns divergentas dals chantuns per la defensiun en la procedura penala per surpassaments.
 
 2. secziun
 
@@ -2767,7 +2781,7 @@ Art. 130
 Defensiun obligatorica
 
 La persuna inculpada sto vegnir defendida, sche:
-30
+31
 
 CS 935.61
 
@@ -3497,11 +3511,11 @@ Art. 165
 
 Obligaziun da la perditga da taschair
 
-1 Renviond a la smanatscha da chasti da l’artitgel 292 CP31 po l’autoritad interro-
+1 Renviond a la smanatscha da chasti da l’artitgel 292 CP32 po l’autoritad interro-
 
 ganta obligar ina perditga da taschair davart l’interrogaziun intenziunada u realisada
 e davart ses object.
-31
+32
 
 CS 311.0
 
@@ -3567,19 +3581,19 @@ da la persuna inculpada;
 
 g.
 
-la persuna nominada sco avugada, sco consulenta u sco assistenta32 da la
+la persuna nominada sco avugada, sco consulenta u sco assistenta33 da la
 persuna inculpada.
 
 2 Il dretg da refusar da dar perditga tenor l’alinea 1 literas a ed f exista vinavant, er
 
 sche la lètg vegn schliada u sche la relaziun da tgira n’exista betg pli en ina famiglia
-da tgira33.
+da tgira34.
 3 Il partenadi registrà ha il medem status sco la lètg.
 4 Il dretg da refusar da dar perditga scroda, sche:
 
-32
-
 33
+
+34
 
 50
 
@@ -3593,8 +3607,8 @@ Cudesch da procedura penala
 
 312.0
 
-a.34 la procedura penala sa referescha ad in malfatg tenor ils artitgels 111–113,
-122, 124, 140, 184, 185, 187, 189, 190 u 191 CP35; e
+a.35 la procedura penala sa referescha ad in malfatg tenor ils artitgels 111–113,
+122, 124, 140, 184, 185, 187, 189, 190 u 191 CP36; e
 b.
 
 il malfatg è stà drizzà cunter ina persuna, cun la quala la perditga ha ina relaziun tenor ils alineas 1–3.
@@ -3631,7 +3645,7 @@ Art. 170
 
 Dretg da refusar da dar perditga sin basa d’in secret d’uffizi
 
-1 Funcziunaris en il senn da l’artitgel 110 alinea 3 CP36 sco er commembers d’auto-
+1 Funcziunaris en il senn da l’artitgel 110 alinea 3 CP37 sco er commembers d’auto-
 
 ritads pon refusar da dar perditga davart secrets ch’als èn vegnids confidads en lur
 qualitad uffiziala u ch’els han percepì exequind lur uffizi.
@@ -3648,9 +3662,9 @@ Dretg da refusar da dar perditga sin basa d’in secret professiunal
 
 pratichers, apotechers, spendreras, psicologs sco er lur persunal auxiliar pon refusar
 
-34
 35
 36
+37
 
 Versiun tenor la cifra III da la LF dals 30 da settember 2011, en vigur dapi il 1. da fanadur
 2012 (CULF 2012 2575; Fegl uffizial federal 2010 5651 5677).
@@ -3664,7 +3678,7 @@ CS 311.0
 Dretg da procedura penala
 
 da dar perditga davart secrets ch’als èn vegnids confidads pervia da lur professiun u
-ch’els han percepì exequind questa professiun.37
+ch’els han percepì exequind questa professiun.38
 2 Els ston far ina deposiziun, sch’els:
 
 a.
@@ -3673,7 +3687,7 @@ a.
 
 b.
 
-èn vegnids deliberads tenor l’artitgel 321 alinea 2 CP38 da l’obligaziun da
+èn vegnids deliberads tenor l’artitgel 321 alinea 2 CP39 da l’obligaziun da
 mantegnair il secret, e quai dal titular dal secret u en scrit dal post cumpetent.
 
 3 L’autoritad penala resguarda er il secret professiunal, sch’il titular dal secret è
@@ -3681,7 +3695,7 @@ mantegnair il secret, e quai dal titular dal secret u en scrit dal post cumpeten
 vegnì deliberà da l’obligaziun da mantegnair il secret, sch’el fa valair vardaivlamain
 che l’interess da mantegnair ses secret predomineschia l’interess da chattar la
 vardad.
-4 La Lescha dals 23 da zercladur 200039 davart las advocatas ed ils advocats resta
+4 La Lescha dals 23 da zercladur 200040 davart las advocatas ed ils advocats resta
 resalvada.
 
 Art. 172
@@ -3695,15 +3709,15 @@ pon refusar da dar perditga davart l’identitad d’in autur u davart il cunteg
 las funtaunas da lur infurmaziuns.
 2 Els ston far ina deposiziun, sche:
 
-37
-
 38
+
 39
 40
 41
-
 42
+
 43
+44
 
 52
 
@@ -3717,14 +3731,14 @@ b.
 in dals suandants malfatgs na pudess betg vegnir sclerì e la persuna che vegn
 inculpada d’avair commess il malfatg na pudess betg vegnir tschiffada senza
 la perditga:
-1. delicts da mazzament en il senn dals artitgels 111–113 CP40,
+1. delicts da mazzament en il senn dals artitgels 111–113 CP41,
 2. crims ch’èn chastiabels cun in chasti che privescha da la libertad da
 dapli che 3 onns,
-3.41 malfatgs tenor ils artitgels 187, 189, 190, 191, 197 alinea 4, 260ter,
+3.42 malfatgs tenor ils artitgels 187, 189, 190, 191, 197 alinea 4, 260ter,
 260quinquies, 305bis, 305ter e 322ter–322septies CP,
-42
+43
 4. malfatgs tenor l’artitgel 19 alinea 2 da la Lescha da narcotics dals 3
-d’october 195143.
+d’october 195144.
 
 Versiun tenor l’art. 48 cifra 2 da la LF dals 18 da mars 2001 davart las professiuns psicologicas, en vigur dapi il 1. d’avrigl 2013 (CULF 2012 1929, 2013 915 975; Fegl uffizial
 federal 2009 6897).
@@ -3753,19 +3767,19 @@ ziuns, sto far sia deposiziun mo, sche l’interess da chattar la vardad predomi
 l’interess da mantegnair il secret:
 a.
 
-artitgel 321bis CP44;
+artitgel 321bis CP45;
 
 b.
 
-artitgel 139 alinea 3 dal Cudesch civil svizzer45;
+artitgel 139 alinea 3 dal Cudesch civil svizzer46;
 
 c.
 
-artitgel 2 da la Lescha federala dals 9 d’october 198146 davart ils posts da
+artitgel 2 da la Lescha federala dals 9 d’october 198147 davart ils posts da
 cussegliaziun per dumondas da gravidanza;
 
-d.47 artitgel 11 da la Lescha dals 23 da mars 200748 davart l’agid a victimas;
-e.49 artitgel 3c alinea 4 da la Lescha da narcotics dals 3 d’october 195150.
+d.48 artitgel 11 da la Lescha dals 23 da mars 200749 davart l’agid a victimas;
+e.50 artitgel 3c alinea 4 da la Lescha da narcotics dals 3 d’october 195151.
 2 Titulars d’auters secrets protegids tras lescha èn obligads da far ina deposiziun. La
 
 direcziun da la procedura als po deliberar da l’obligaziun da dar perditga, sch’els
@@ -3802,14 +3816,14 @@ sia renunzia da tal.
 
 dretg da refusar da dar perditga pon vegnir duvradas sco cumprova er en cas che la
 perditga fa valair pli tard ses dretg da refusar da dar perditga u revochescha la renunzia al dretg da refusar da dar perditga.
-44
 45
 46
 47
-
 48
+
 49
 50
+51
 
 CS 311.0
 CS 210. Quest art. è ussa abolì
@@ -3836,7 +3850,7 @@ Dretg da refusar da dar perditga nungiustifitgà
 chastià cun ina multa disciplinara u po vegnir obligà da pajar ils custs e las indemnisaziuns ch’èn vegnids chaschunads tras sia refusaziun.
 2 Sche la perditga ch’è obligada da dar perditga insista sin sia refusaziun, vegn ella –
 
-renviond a l’artitgel 292 CP51 – intimada anc ina giada da far sia deposiziun.
+renviond a l’artitgel 292 CP52 – intimada anc ina giada da far sia deposiziun.
 Sch’ella refusescha anc ina giada da dar perditga, vegn averta ina procedura penala.
 
 3. secziun
@@ -3847,7 +3861,7 @@ Art. 177
 1 Al cumenzament da mintga interrogaziun renda l’autoritad interroganta attenta la
 
 perditga a las obligaziuns da dar perditga e da dir la vardad ed a la chastiabladad
-d’ina perditga faussa tenor l’artitgel 307 CP52. Sche questa indicaziun vegn tralaschada, è l’interrogaziun nunvalaivla.
+d’ina perditga faussa tenor l’artitgel 307 CP53. Sche questa indicaziun vegn tralaschada, è l’interrogaziun nunvalaivla.
 2 Al cumenzament da l’emprima interrogaziun dumonda l’autoritad interroganta la
 
 perditga davart las relaziuns ch’ella ha cun las partidas sco er davart autras circumstanzas che pudessan esser impurtantas per sia credibladad.
@@ -3866,8 +3880,8 @@ Noziun
 
 Sco infurmatur vegn interrogà tgi che:
 
-51
 52
+53
 
 54
 
@@ -4003,7 +4017,7 @@ il renviament a l’obligaziun da l’expert e da sias eventualas persunas auxil
 
 f.
 
-il renviament a las consequenzas penalas d’ina expertisa faussa tenor l’artitgel 307 CP53.
+il renviament a las consequenzas penalas d’ina expertisa faussa tenor l’artitgel 307 CP54.
 
 3 La
 
@@ -4037,7 +4051,7 @@ far dumondas a las persunas che duain vegnir interrogadas.
 
 correspundenta a la direcziun da la procedura.
 
-53
+54
 
 56
 
@@ -4643,7 +4657,7 @@ Cudesch da procedura penala
 
 312.0
 
-chʼella haja renunzià explicitamain da vegnir orientada.54 Lʼautoritad po renunziar
+chʼella haja renunzià explicitamain da vegnir orientada.55 Lʼautoritad po renunziar
 dʼorientar davart lʼannullaziun da lʼarrest, sche la persuna inculpada vegniss exponida ad in privel serius tras questa infurmaziun.
 
 2. secziun
@@ -4707,7 +4721,7 @@ territori d’ina autra vischnanca, d’in auter chantun ed, en il rom da contra
 
 tamain a l’autoritad ch’è cumpetenta al lieu, nua che la persuna è vegnida fermada.
 
-54
+55
 
 Versiun tenor la cifra I 1 da lʼagiunta tar la LF dals 13 da december 2013 davart il scumond dʼactivitad e davart il scumond da contact e dʼareal, en vigur dapi il 1. da schaner
 2015 (CULF 2014 2055; Fegl uffizial federal 2012 8819).
@@ -4856,7 +4870,7 @@ propi sia smanatscha da commetter in crim grev.
 67
 
 312.0
-Art. 22255
+Art. 22256
 
 Dretg da procedura penala
 
@@ -4915,7 +4929,7 @@ da las actas che stattan a sia disposiziun.
 3 Tgi che manca giustifitgadamain a la tractativa po inoltrar giavischs en scrit u
 
 renviar ad anteriuras inoltraziuns.
-55
+56
 
 68
 
@@ -5317,12 +5331,12 @@ da tschiffar la persuna inculpada.
 3 Davart la scrudada da la cauziun decida l’autoritad, davant la quala la chaussa è
 
 pendenta u è stada pendenta sco ultim.
-4 Ina cauziun scrudada vegn duvrada – applitgond tenor il senn l’artitgel 73 CP56 –
+4 Ina cauziun scrudada vegn duvrada – applitgond tenor il senn l’artitgel 73 CP57 –
 
 per cuvrir las pretensiuns da las persunas donnegiadas ed, en cas ch’i resta in surpli,
 per cuvrir ils chastis pecuniars, las multas ed ils custs da procedura. In eventual ulteriur surpli scroda a la Confederaziun u al chantun.
 
-56
+57
 
 74
 
@@ -5537,10 +5551,10 @@ das, sch’ellas na chaschunan betg dolurs spezialas e na pericliteschan betg la
 
 corporala cunter sia voluntad ultra da quai mo admessas, sch’ellas èn indispensablas
 per sclerir in malfatg tenor ils artitgels 111–113, 122, 124, 140, 184, 185, 187, 189,
-190 u 191 CP57.58
+190 u 191 CP58.59
 
-57
 58
+59
 
 CS 311.0
 Versiun tenor la cifra III da la LF dals 30 da settember 2011, en vigur dapi il 1. da fanadur
@@ -5674,7 +5688,7 @@ Art. 259
 
 Applitgabladad da la Lescha davart ils profils dal DNA
 
-Dal rest vegn applitgada la Lescha dals 20 da zercladur 200359 davart ils profils dal
+Dal rest vegn applitgada la Lescha dals 20 da zercladur 200360 davart ils profils dal
 DNA.
 
 6. chapitel
@@ -5691,7 +5705,7 @@ stics dal corp d’ina persuna e prendidas improntas da parts dal corp.
 
 cedura, pon ordinar las registraziuns dal servetsch d’identificaziun.
 
-59
+60
 
 CS 363
 
@@ -5816,19 +5830,19 @@ registraziuns persunalas e la correspundenza privata da la persuna inculpada,
 sche l’interess da proteger sia persunalitad predominescha l’interess da la
 persecuziun penala;
 
-c.60 objects e documents dal contact da la persuna inculpada cun persunas che
+c.61 objects e documents dal contact da la persuna inculpada cun persunas che
 pon refusar da dar perditga tenor ils artitgels 170–173 e che n’èn betg inculpadas sezzas en connex cun la medema chaussa;
-d.61 objects e documents dal contact d’ina autra persuna cun ses advocat, uschenavant che l’advocat è autorisà da represchentar partidas davant dretgiras
-svizras tenor la Lescha dals 23 da zercladur 200062 davart las advocatas ed
+d.62 objects e documents dal contact d’ina autra persuna cun ses advocat, uschenavant che l’advocat è autorisà da represchentar partidas davant dretgiras
+svizras tenor la Lescha dals 23 da zercladur 200063 davart las advocatas ed
 ils advocats ed uschenavant ch’el n’è betg inculpà sez en connex cun la medema chaussa.
 2 Las restricziuns tenor l’alinea 1 na valan betg per objects e per valurs da facultad
 
 che ston vegnir sequestrads per als restituir a la persuna donnegiada u per als confiscar.
-60
-
 61
 
 62
+
+63
 
 Versiun tenor la cifra I 6 da la LF dals 28 da settember 2012 davart l’adattaziun da disposiziuns da procedura concernent il secret professiunal dals advocats, en vigur dapi il 1. da
 matg 2013 (CULF 2013 847; Fegl uffizial federal 2011 8181).
@@ -5875,7 +5889,7 @@ da protecziun predominescha l’interess da la persecuziun penala.
 3 L’autoritad penala po intimar la persuna ch’è obligada a la consegna da consegnar
 
 ils objects u las valurs da facultad, la po fixar in termin e la po render attenta, en cas
-ch’ella n’observa betg quest termin, a la smanatscha da chasti da l’artitgel 292 CP63
+ch’ella n’observa betg quest termin, a la smanatscha da chasti da l’artitgel 292 CP64
 u a la pussaivladad d’ina multa disciplinara.
 4 Mesiras repressivas èn mo admessas, sche la consegna è vegnida refusada u sch’ins
 
@@ -5898,10 +5912,10 @@ ch’in pajament al creditur n’annulleschia betg l’obligaziun.
 5 Objects, dals quals la valur sa reducescha svelt u che pretendan in mantegniment
 
 fitg char, sco er vaglias ed autras valurs che han in pretsch da bursa u in pretsch da
-martgà pon vegnir duvrads immediatamain tenor las disposiziuns da la Lescha federala dals 11 d’avrigl 188964 davart la scussiun ed il concurs (LSC). Il retgav vegn
+martgà pon vegnir duvrads immediatamain tenor las disposiziuns da la Lescha federala dals 11 d’avrigl 188965 davart la scussiun ed il concurs (LSC). Il retgav vegn
 sequestrà.
-63
 64
+65
 
 82
 
@@ -5964,9 +5978,9 @@ ils chastis pecuniars e las multas.
 d’entrada e da facultad da la persuna inculpada e da sia famiglia.
 3 Exceptadas da la sequestraziun èn las valurs da facultad che n’èn betg impegnablas
 
-tenor ils artitgels 92–94 LSC65.
+tenor ils artitgels 92–94 LSC66.
 
-65
+66
 
 CS 281.1
 
@@ -6006,7 +6020,7 @@ fissan uschiglio invanas u vegnissan engrevgiadas sproporziunadamain.
 2 Ina surveglianza dastga vegnir ordinada per persequitar ils malfatgs ch’èn enume-
 
 rads en ils suandants artitgels:
-a.66 CP67: artitgels 111–113, 115, 118 alinea 2, 122, 124, 127, 129, 135, 138–
+a.67 CP68: artitgels 111–113, 115, 118 alinea 2, 122, 124, 127, 129, 135, 138–
 140, 143, 144 alinea 3, 144bis cifra 1 alinea 2 e cifra 2 alinea 2, 146–148,
 156, 157 cifra 2, 158 cifra 1 alinea 3 e cifra 2, 160, 163 cifra 1, 180, 181,
 182–185, 187, 188 cifra 1, 189–191, 192 alinea 1, 195–197, 221 alineas 1 e
@@ -6016,31 +6030,28 @@ a.66 CP67: artitgels 111–113, 115, 118 alinea 2, 122, 124, 127, 129, 135, 138�
 261bis, 264–267, 271, 272 cifra 2, 273, 274 cifra 1 alinea 2, 285, 301, 303
 cifra 1, 305, 305bis cifra 2, 310, 312, 314, 317 cifra 1, 319, 322ter, 322quater e
 322septies;
-b.68 Lescha federala dals 16 da december 200569 davart las persunas estras: artitgels 116 alinea 3 e 118 alinea 3;
+b.69 Lescha federala dals 16 da december 200570 davart las persunas estras: artitgels 116 alinea 3 e 118 alinea 3;
 c.
 
-Lescha federala dals 22 da zercladur 200170 tar la Convenziun da Den Haag
+Lescha federala dals 22 da zercladur 200171 tar la Convenziun da Den Haag
 davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns
 internaziunalas: artitgel 24;
 
-d.71 Lescha federala dals 13 da december 199672 davart il material da guerra:
+d.72 Lescha federala dals 13 da december 199673 davart il material da guerra:
 artitgels 33 alinea 2 e 34–35b;
-e.
-
-66
 
 67
-68
 
+68
 69
+
 70
 71
 72
+73
 
 84
 
-Lescha federala dals 21 da mars 200373 davart l’energia nucleara: artitgels
-88 alineas 1 e 2, 89 alineas 1 e 2 e 90 alinea 1;
 Versiun tenor la cifra 1 da l’agiunta tar il COF dals 27 da settember 2013 (Convenziun
 da Lanzarote), en vigur dapi il 1. da fanadur 2014 (CULF 2014 1159; Fegl uffizial federal
 2012 7571).
@@ -6057,29 +6068,47 @@ Cudesch da procedura penala
 
 312.0
 
-f.74 Lescha da narcotics dals 3 d’october 195175: artitgels 19 alinea 2 e 20 alinea 2;
+Lescha federala dals 21 da mars 200374 davart l’energia nucleara: artitgels
+88 alineas 1 e 2, 89 alineas 1 e 2 e 90 alinea 1;
+
+e.
+
+f.75 Lescha da narcotics dals 3 d’october 195176: artitgels 19 alinea 2 e 20 alinea 2;
 g.
 
-Lescha federala dals 7 d’october 198376 davart la protecziun da l’ambient:
+Lescha federala dals 7 d’october 198377 davart la protecziun da l’ambient:
 artitgel 60 alinea 1 literas g–i sco er m ed o;
 
 h.
 
-Lescha dals 13 da december 199677 davart la controlla da bains: artitgel 14
+Lescha dals 13 da december 199678 davart la controlla da bains: artitgel 14
 alinea 2;
 
-i.78 Lescha dals 17 da zercladur 201179 per promover il sport: artitgel 22 alinea 2;
-j.80 Lescha da las infrastructuras da finanzas dals 19 da zercladur 201581: artitgels 154 e 155.
+i.79 Lescha dals 17 da zercladur 201180 per promover il sport: artitgel 22 alinea 2;
+j.81 Lescha da las infrastructuras da finanzas dals 19 da zercladur 201582: artitgels 154 e 155.
 3 Sch’il giudicament d’in malfatg ch’è suttamess a la giurisdicziun militara vegn
 
 surdà a la giurisdicziun civila, po la surveglianza dal traffic da posta e da telecommunicaziun er vegnir ordinada per persequitar ils malfatgs che vegnan enumerads en
-l’artitgel 70 alinea 2 da la Procedura penala militara dals 23 da mars 197982.
+l’artitgel 70 alinea 2 da la Procedura penala militara dals 23 da mars 197983.
 Art. 270
 
 Object da la surveglianza
 
 I dastgan vegnir survegliads l’adressa postala e l’attatg da telecommunicaziun da
 suandantas persunas:
+
+74
+75
+76
+77
+78
+79
+80
+81
+
+82
+83
+
 a.
 
 da la persuna inculpada;
@@ -6090,26 +6119,6 @@ da terzas persunas, sch’i sto vegnir supponì sin basa da tscherts fatgs che:
 1. la persuna inculpada sa servia da l’adressa postala u da l’attatg da telecommunicaziun da la terza persuna, u
 2. la terza persuna prendia en consegna tschertas communicaziuns per la
 persuna inculpada u transmettia ad in’ulteriura persuna communicaziuns che derivan da tala.
-
-Art. 271
-
-Protecziun da secrets professiunals
-
-1 Sch’ina persuna che appartegna ad ina gruppa professiunala che vegn menziunada
-
-en ils artitgels 170–173 vegn survegliada, ston infurmaziuns che na stattan betg en
-connex cun l’object da las investigaziuns e cun il motiv, per il qual questa persuna
-73
-74
-75
-76
-77
-78
-79
-80
-
-81
-82
 
 CS 732.1
 Rectificaziun da la Cumissiun da redacziun da l’Assamblea federala dals 19 da settember
@@ -6131,6 +6140,14 @@ CS 322.1
 
 Dretg da procedura penala
 
+Art. 271
+
+Protecziun da secrets professiunals
+
+1 Sch’ina persuna che appartegna ad ina gruppa professiunala che vegn menziunada
+
+en ils artitgels 170–173 vegn survegliada, ston infurmaziuns che na stattan betg en
+connex cun l’object da las investigaziuns e cun il motiv, per il qual questa persuna
 vegn survegliada, vegnir zavradas sut la direcziun d’ina dretgira. En quest connex na
 dastga l’autoritad da persecuziun penala betg survegnir enconuschientscha da secrets
 professiunals.
@@ -6173,7 +6190,7 @@ Datas concernent la communicaziun e concernent la facturaziun,
 identificaziun dals utilisaders
 
 1 Sch’igl exista in suspect urgent ch’in crim u in delict u in surpassament tenor
-l’artitgel 179septies CP83 saja vegnì commess e sche las premissas tenor l’artitgel 269
+l’artitgel 179septies CP84 saja vegnì commess e sche las premissas tenor l’artitgel 269
 alinea 1 literas b e c èn ademplidas, po la procura publica pretender infurmaziuns:
 
 a.
@@ -6186,11 +6203,7 @@ b.
 davart las datas concernent la communicaziun e concernent la facturaziun.
 
 2 L’ordinaziun sto vegnir approvada da la dretgira da mesiras repressivas.
-3 Infurmaziuns tenor l’alinea 1 pon vegnir pretendidas independentamain da la du-
-
-rada da la surveglianza e retroactivamain fin a 6 mais.
-
-83
+84
 
 86
 
@@ -6198,9 +6211,12 @@ CS 311.0
 
 Cudesch da procedura penala
 
-Art. 274
-
 312.0
+
+3 Infurmaziuns tenor l’alinea 1 pon vegnir pretendidas independentamain da la du-
+
+rada da la surveglianza e retroactivamain fin a 6 mais.
+Art. 274
 
 Procedura d’approvaziun
 
@@ -6222,7 +6238,7 @@ dapi che la surveglianza è vegnida ordinada u dapi che infurmaziuns èn vegnida
 pretendidas. Ella po conceder l’approvaziun provisoricamain u cun cundiziuns u pretender ina cumplettaziun da las actas u ulteriurs scleriments.
 3 La dretgira da mesiras repressivas communitgescha immediatamain sia decisiun a
 
-la procura publica sco er al servetsch da surveglianza dal traffic da posta e da telecommunicaziun tenor l’artitgel 2 da la Lescha federala dals 6 d’october 200084 davart la surveglianza dal traffic da posta e da telecommunicaziun.
+la procura publica sco er al servetsch da surveglianza dal traffic da posta e da telecommunicaziun tenor l’artitgel 2 da la Lescha federala dals 6 d’october 200085 davart la surveglianza dal traffic da posta e da telecommunicaziun.
 4 L’approvaziun inditgescha explicitamain, sche:
 
 a.
@@ -6263,11 +6279,8 @@ Resultats betg duvrads
 
 rias per la procedura penala vegnan conservadas en moda separada da las actas da
 procedura e vegnan destruidas immediatamain suenter che la procedura è terminada.
-2 Spediziuns postalas dastgan vegnir messas en segirezza uschè ditg sco che quai è
 
-necessari per la procedura penala; ellas ston vegnir restituidas als adressats, uschespert ch’il stadi da la procedura permetta quai.
-
-84
+85
 
 CS 780.1
 
@@ -6277,6 +6290,9 @@ CS 780.1
 
 Dretg da procedura penala
 
+2 Spediziuns postalas dastgan vegnir messas en segirezza uschè ditg sco che quai è
+
+necessari per la procedura penala; ellas ston vegnir restituidas als adressats, uschespert ch’il stadi da la procedura permetta quai.
 Art. 277
 
 Utilisabladad da resultats da surveglianzas betg approvadas
@@ -6299,15 +6315,15 @@ duvradas cunter la persuna inculpada, sch’ina surveglianza avess dastgà vegni
 ordinada per persequitar quests malfatgs.
 
 1bis Sche la surveglianza tenor l’artitgel 3 da la Lescha federala dals 6 d’october
-200085 davart la surveglianza dal traffic da posta e da telecommunicaziun maina a la
-glisch malfatgs, dastgan questas enconuschientschas vegnir duvradas sut las premissas dals alineas 2 e 3.86
+200086 davart la surveglianza dal traffic da posta e da telecommunicaziun maina a la
+glisch malfatgs, dastgan questas enconuschientschas vegnir duvradas sut las premissas dals alineas 2 e 3.87
 2 Enconuschientschas da malfatgs d’ina persuna che na vegn betg suspectada en
 
 l’ordinaziun da surveglianza d’avair commess malfatgs pon vegnir duvradas, sche
 las premissas per survegliar questa persuna èn ademplidas.
 3 En cas tenor ils alineas 1, 1bis e 2 ordinescha la procura publica immediatamain la
 
-surveglianza ed iniziescha la procedura d’approvaziun.87
+surveglianza ed iniziescha la procedura d’approvaziun.88
 4 Registraziuns che na dastgan betg vegnir duvradas sco chats casuals ston vegnir
 
 conservads en moda separada da las actas da procedura e ston vegnir destruidas
@@ -6322,19 +6338,13 @@ Communicaziun
 1 Il pli tard a la terminaziun da la procedura preliminara communitgescha la procura
 
 publica a la persuna inculpada survegliada ed a terzas persunas ch’èn vegnidas survegliadas tenor l’artitgel 270 litera b il motiv, il gener e la durada da la surveglianza.
-2 Cun il consentiment da la dretgira da mesiras repressivas po questa communica-
 
-ziun vegnir suspendida u tralaschada, sche:
-a.
-
-85
 86
-
 87
 
 88
 
-las enconuschientschas na vegnan betg duvradas per motivs da cumprova; e
+88
 
 CS 780.1
 Integrà tras la cifra II 7 da l’agiunta tar la LF dals 19 da mars 2010 davart l’organisaziun
@@ -6345,9 +6355,16 @@ Fegl uffizial federal 2008 8125).
 
 Cudesch da procedura penala
 
-b.
-
 312.0
+
+2 Cun il consentiment da la dretgira da mesiras repressivas po questa communica-
+
+ziun vegnir suspendida u tralaschada, sche:
+a.
+
+las enconuschientschas na vegnan betg duvradas per motivs da cumprova; e
+
+b.
 
 la suspensiun u la tralaschada è necessaria per proteger interess publics u
 privats predominants.
@@ -6417,15 +6434,15 @@ Premissas
 
 secretamain persunas e chaussas a lieus ch’èn generalmain accessibels e far latiers
 registraziuns sonoras e visualas, sche:
-a.
-
-i sto vegnir supponì sin basa d’indizis concrets che crims u delicts sajan vegnids commess; e
-
 89
 
 312.0
 
 Dretg da procedura penala
+
+a.
+
+i sto vegnir supponì sin basa d’indizis concrets che crims u delicts sajan vegnids commess; e
 
 b.
 
@@ -6497,15 +6514,14 @@ main – a norma da l’artitgel 279 alineas 1 e 2 – davart la surveglianza.
 4 Persunas, da las qualas il traffic cun la banca è vegnì surveglià, pon far recurs tenor
 
 ils artitgels 393–397. Il termin da recurs cumenza a currer il mument che la communicaziun è vegnida retschavida.
-
 90
 
 Cudesch da procedura penala
 
 312.0
 
-5. secziun88 Investigaziun secreta
-Art. 285a89
+5. secziun89 Investigaziun secreta
+Art. 285a90
 
 Noziun
 
@@ -6537,24 +6553,24 @@ fissan uschiglio invanas u vegnissan engrevgiadas sproporziunadamain.
 2 L’investigaziun secreta po vegnir applitgada per persequitar ils malfatgs ch’èn enu-
 
 merads en ils suandants artitgels:
-a.90 CP91: artitgels 111–113, 122, 124, 129, 135, 138–140, 143 alinea 1, 144 alinea 3, 144bis cifra 1 alinea 2 e cifra 2 alinea 2, 146 alineas 1 e 2, 147 alineas
+a.91 CP92: artitgels 111–113, 122, 124, 129, 135, 138–140, 143 alinea 1, 144 alinea 3, 144bis cifra 1 alinea 2 e cifra 2 alinea 2, 146 alineas 1 e 2, 147 alineas
 1 e 2, 148, 156, 160, 182–185, 187, 188 cifra 1, 189 alineas 1 e 3, 190 alineas 1 e 3, 191, 192 alinea 1, 195, 196, 197 alineas 3–5, 221 alineas 1 e 2,
 223 cifra 1, 224 alinea 1, 227 cifra 1 alinea 1, 228 cifra 1 alinea 1, 230bis,
 231, 232 cifra 1, 233 cifra 1, 234 alinea 1, 237 cifra 1, 238 alinea 1, 240
 alinea 1, 242, 244 alinea 2, 251 cifra 1, 260bis–260quinquies, 264–267, 271,
 272 cifra 2, 273, 274 cifra 1 alinea 2, 301, 305bis cifra 2, 310, 322ter, 322quater
 e 322septies;
-b.92 Lescha federala dals 16 da december 200593 davart las persunas estras: artitgels 116 alinea 3 e 118 alinea 3;
+b.93 Lescha federala dals 16 da december 200594 davart las persunas estras: artitgels 116 alinea 3 e 118 alinea 3;
 
-88
 89
-
 90
 
 91
-92
 
+92
 93
+
+94
 
 Oriundamain avant l’art. 286.
 Integrà tras la cifra I da la LF dals 14 da december 2012 davart la retschertga e l’investigaziun secreta, en vigur dapi il 1. da matg 2013 (CULF 2013 1051; Fegl uffizial federal
@@ -6575,28 +6591,29 @@ Dretg da procedura penala
 
 c.
 
-Lescha federala dals 22 da zercladur 200194 tar la Convenziun da Den Haag
+Lescha federala dals 22 da zercladur 200195 tar la Convenziun da Den Haag
 davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns
 internaziunalas: artitgel 24
 
-d.95 Lescha federala dals 13 da december 199696 davart il material da guerra:
+d.96 Lescha federala dals 13 da december 199697 davart il material da guerra:
 artitgels 33 alinea 2 e 34–35b;
 e.
 
-Lescha federala dals 21 da mars 200397 davart l’energia nucleara: artitgels
+Lescha federala dals 21 da mars 200398 davart l’energia nucleara: artitgels
 88 alineas 1 e 2, 89 alineas 1 e 2 e 90 alinea 1;
 
-f.98 Lescha da narcotics dals 3 d’october 195199: artitgels 19 alinea 2 e 20 alinea 2;
+f.99 Lescha da narcotics dals 3 d’october 1951100: artitgels 19 alinea 2 e 20 alinea 2;
 g.
 
-Lescha dals 13 da december 1996100 davart la controlla da bains: artitgel 14
+Lescha dals 13 da december 1996101 davart la controlla da bains: artitgel 14
 alinea 2;
 
-h.101 Lescha dals 17 da zercladur 2011102 per promover il sport: artitgel 22 alinea 2.
+h.102 Lescha dals 17 da zercladur 2011103 per promover il sport: artitgel 22
+alinea 2.
 3 Sch’il giudicament d’in malfatg ch’è suttamess a la giurisdicziun militara vegn
 
 surdà a la giurisdicziun civila, po l’investigaziun secreta er vegnir ordinada per persequitar ils malfatgs che vegnan enumerads en l’artitgel 70 alinea 2 da la Procedura
-penala militara dals 23 da mars 1979103.
+penala militara dals 23 da mars 1979104.
 Art. 287
 
 Pretensiuns envers las persunas incaricadas
@@ -6619,7 +6636,6 @@ polizia.
 
 regla manads da lur persuna directiva vertenta.
 
-94
 95
 96
 97
@@ -6629,6 +6645,7 @@ regla manads da lur persuna directiva vertenta.
 101
 102
 103
+104
 
 92
 
@@ -6654,10 +6671,10 @@ Art. 288
 
 Identitad fictiva e garanzia da l’anonimitad
 
-1 Ad investigaturs secrets dat la polizia ina identitad fictiva.104
+1 Ad investigaturs secrets dat la polizia ina identitad fictiva.105
 2 La procura publica po garantir ad investigaturs secrets che lur vaira identitad na
 
-vegnia er alura betg tradida, sch’els cumparan en ina procedura giudiziala sco infurmaturs u sco perditgas.105
+vegnia er alura betg tradida, sch’els cumparan en ina procedura giudiziala sco infurmaturs u sco perditgas.106
 3 Sche investigaturs secrets commettan in malfatg durant lur incarica, decida la dre-
 
 tgira da mesiras repressivas, sut tge identitad che la procedura penala vegn manada.
@@ -6707,11 +6724,11 @@ la durada permessa è scadida.
 dumandada, terminescha la procura publica immediatamain l’incarica. Tut las registraziuns ston vegnir destruidas immediatamain. Enconuschientschas ch’èn vegnidas
 gudagnadas tras l’investigaziun secreta na dastgan betg vegnir duvradas.
 
-104
+105
 
 Versiun tenor la cifra I da la LF dals 14 da december 2012 davart la retschertga e l’investigaziun secreta, en vigur dapi il 1. da matg 2013 (CULF 2013 1051; Fegl uffizial federal
 2012 5591 5609).
-105 Versiun tenor la cifra I da la LF dals 14 da december 2012 davart la retschertga e l’investigaziun secreta, en vigur dapi il 1. da matg 2013 (CULF 2013 1051; Fegl uffizial federal
+106 Versiun tenor la cifra I da la LF dals 14 da december 2012 davart la retschertga e l’investigaziun secreta, en vigur dapi il 1. da matg 2013 (CULF 2013 1051; Fegl uffizial federal
 2012 5591 5609).
 
 93
@@ -6797,7 +6814,7 @@ Art. 294
 Intervenziun per persequitar delicts cunter la Lescha da narcotics
 
 Ils investigaturs secrets n’èn betg chastiabels tenor ils artitgels 19 sco er 20–22 da la
-Lescha da narcotics dals 3 d’october 1951106, uschenavant ch’els ageschan en il rom
+Lescha da narcotics dals 3 d’october 1951107, uschenavant ch’els ageschan en il rom
 d’ina investigaziun secreta permessa.
 Art. 295
 
@@ -6852,7 +6869,7 @@ l’intervenziun a la dretgira da mesiras repressivas.
 terzas persunas ch’èn vegnidas involvidas en l’investigaziun vegnian exposts a
 privels evitabels.
 
-106
+107
 
 CS 812.121
 
@@ -6886,7 +6903,7 @@ privats predominants.
 recurs tenor ils artitgels 393–397. Il termin da recurs cumenza a currer il mument
 che la communicaziun è vegnida retschavida.
 
-5a. secziun107 Retschertga secreta
+5a. secziun108 Retschertga secreta
 Art. 298a
 
 Noziun
@@ -6929,7 +6946,7 @@ Pretensiuns envers las persunas incaricadas e realisaziun
 1 Per las pretensiuns envers las persunas incaricadas vala l’artitgel 287 tenor il senn.
 
 L’engaschament da persunas tenor l’artitgel 287 alinea 1 litera b è exclus.
-107
+108
 
 96
 
@@ -7079,17 +7096,17 @@ publica u tar l’autoritad penala per surpassaments.
 
 Cudesch da procedura penala
 
-Art. 305108
+Art. 305109
 
 312.0
 
-Infurmaziun da la victima ed annunzia109
+Infurmaziun da la victima ed annunzia110
 
 1 La polizia e la procura publica infurmeschan la victima – mintgamai a chaschun da
 
 l’emprima interrogaziun – en moda cumplessiva davart ses dretgs e davart sias
 obligaziuns en la procura penala.
-2 Cun la medema chaschun infurmeschan ellas ultra da quai davart:110
+2 Cun la medema chaschun infurmeschan ellas ultra da quai davart:111
 
 a.
 
@@ -7103,7 +7120,7 @@ c.
 
 il termin per inoltrar dumondas d’indemnisaziun e da reparaziun;
 
-d.111 il dretg tenor l’artitgel 92a CP da pretender infurmaziuns davart las decisiuns ed ils fatgs concernent l’execuziun da chastis e da mesiras da la
+d.112 il dretg tenor l’artitgel 92a CP da pretender infurmaziuns davart las decisiuns ed ils fatgs concernent l’execuziun da chastis e da mesiras da la
 persuna sentenziada.
 3 Ellas communitgeschan il num e l’adressa da la victima ad in post da cusseglia-
 
@@ -7139,18 +7156,18 @@ c.
 
 sche quai è necessari, fermar ed arrestar persunas suspectadas u las tschertgar.
 
-108
+109
 
 Versiun tenor la cifra II 7 da l’agiunta tar la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schaner 2011 (CULF 2010 3267;
 Fegl uffizial federal 2008 8125).
-109 Versiun tenor la cifra I 3 da la LF dals 26 da settember 2014 davart il dretg da la victima
-da survegnir infurmaziuns, en vigur dapi il 1. da schaner 2016 (CULF 2015 1623;
-Fegl uffizial federal 2014 889 913).
 110 Versiun tenor la cifra I 3 da la LF dals 26 da settember 2014 davart il dretg da la victima
 da survegnir infurmaziuns, en vigur dapi il 1. da schaner 2016 (CULF 2015 1623;
 Fegl uffizial federal 2014 889 913).
-111 Integrà tras la cifra I 3 da la LF dals 26 da settember 2014 davart il dretg da la victima
+111 Versiun tenor la cifra I 3 da la LF dals 26 da settember 2014 davart il dretg da la victima
 da survegnir infurmaziuns, en vigur dapi il 1. da schaner 2016 (CULF 2015 1623;
+Fegl uffizial federal 2014 889 913).
+112 Integrà tras la cifra I 3 da la LF dals 26 da settember 2014 davart il dretg da la victima da
+survegnir infurmaziuns, en vigur dapi il 1. da schaner 2016 (CULF 2015 1623;
 Fegl uffizial federal 2014 889 913).
 
 99
@@ -7363,13 +7380,7 @@ Represa
 sch’il motiv da la suspensiun è crudà davent.
 2 La represa n’è betg contestabla.
 
-102
-
-Cudesch da procedura penala
-
 3. secziun
-
-312.0
 
 Enclegientscha
 
@@ -7378,12 +7389,18 @@ Art. 316
 
 che delicts, che vegnan persequitads sin plant, èn l’object da la
 procedura, po la procura publica citar la persuna petenta e la persuna inculpada ad
+
+102
+
+Cudesch da procedura penala
+
+312.0
+
 ina tractativa cun la finamira da cuntanscher in’enclegientscha. Sche la persuna
 petenta na cumpara betg, vala il plant penal sco retratg.
-
 2 Sch’i vegn en dumonda ina liberaziun dal chasti pervia da reparaziun tenor l’arti-
 
-tgel 53 CP112, envida la procura publica la persuna donnegiada e la persuna inculpada ad ina tractativa cun l’intent da cuntanscher ina reparaziun.
+tgel 53 CP113, envida la procura publica la persuna donnegiada e la persuna inculpada ad ina tractativa cun l’intent da cuntanscher ina reparaziun.
 3 Sch’i vegn cuntanschida ina reconciliaziun, sto quella vegnir fixada en il protocol e
 
 suttascritta dals participants. Alura sistescha la procura publica la procedura.
@@ -7421,7 +7438,7 @@ relaschada en scrit e sto vegnir motivada curtamain. Propostas da cumprova refus
 
 blas.
 
-112
+113
 
 CS 311.0
 
@@ -8117,8 +8134,8 @@ Cudesch da procedura penala
 
 c.
 
-terzas persunas ch’èn pertutgadas d’ina confiscaziun pretendida (art. 69–73
-CP113);
+terzas persunas ch’èn pertutgadas d’ina confiscaziun pretendida (art. 69–
+73 CP114);
 
 d.
 
@@ -8179,7 +8196,7 @@ ulteriuras consequenzas.
 commember è obligà da votar.
 3 Ella pronunzia sia sentenzia tenor las disposiziuns da l’artitgel 84.
 
-113
+114
 
 CS 311.0
 
@@ -8222,7 +8239,7 @@ in chasti che privescha da la libertad da maximalmain 6 mais.
 
 2 Mintgin da quests chastis po vegnir cumbinà cun ina mesira tenor ils artitgels 66 e
 
-67e–73 CP114.115
+67e–73 CP115.116
 3 Ils chastis tenor l’alinea 1 literas b–d pon vegnir cumbinads in cun l’auter, sch’il
 
 chasti total pronunzià correspunda ad in chasti che privescha da la libertad da maximalmain 6 mais. Ina cumbinaziun cun ina multa è adina pussaivla.
@@ -8270,8 +8287,8 @@ i.
 il renviament a la pussaivladad da far protesta ed a las consequenzas d’ina
 protesta tralaschada;
 
-114
 115
+116
 
 114
 
@@ -8727,7 +8744,7 @@ Premissas e cumpetenza
 
 312.0
 
-1 Sch’ina cauziun preventiva tenor l’artitgel 66 CP116 na po betg vegnir ordinada
+1 Sch’ina cauziun preventiva tenor l’artitgel 66 CP117 na po betg vegnir ordinada
 
 cunter ina persuna inculpada en il rom da la procedura penala, ha lieu ina procedura
 independenta.
@@ -8744,7 +8761,7 @@ Procedura
 
 1 La procura publica interroghescha las persunas participadas e transmetta silsuenter
 
-las actas a la dretgira da mesiras repressivas. Quella ordinescha las mesiras numnadas en l’artitgel 66 CP117. Cunter l’ordinaziun da l’arrest po la persuna pertutgada
+las actas a la dretgira da mesiras repressivas. Quella ordinescha las mesiras numnadas en l’artitgel 66 CP118. Cunter l’ordinaziun da l’arrest po la persuna pertutgada
 far recurs tar l’instanza da recurs.
 2 La persuna smanatschada ha ils medems dretgs sco l’accusader privat. En cas
 
@@ -8768,12 +8785,12 @@ Premissas e procedura
 
 1 Schʼina persuna inculpada è penalmain irresponsabla e sche lʼapplicaziun dals arti-
 
-tgels 19 alinea 4 u 263 CP118 na vegn betg en dumonda, pretenda la procura publica
+tgels 19 alinea 4 u 263 CP119 na vegn betg en dumonda, pretenda la procura publica
 en scrit da la dretgira dʼemprima instanza chʼella prendia ina mesira tenor ils artitgels
 
-116
 117
 118
+119
 
 CS 311.0
 CS 311.0
@@ -8786,7 +8803,7 @@ CS 311.0
 Dretg da procedura penala
 
 59–61, 63, 64, 67, 67b u 67e CP, senza chʼella mettia lʼemprim ad acta la procedura
-pervia dʼirresponsabladad penala.119
+pervia dʼirresponsabladad penala.120
 2 Resguardond il stadi da sanadad da la persuna inculpada ubain per proteger la
 
 persunalitad da quella po la dretgira d’emprima instanza:
@@ -8842,7 +8859,7 @@ dura independenta vegnan sequestrads.
 blica la confiscaziun cun in cumond da confiscaziun; ella dat a la persuna pertutgada
 la pussaivladad da prender posiziun.
 
-119
+120
 
 122
 
@@ -8926,7 +8943,7 @@ Dretg da procedura penala
 ziada.
 3 Suenter la mort da la persuna inculpada u sentenziada ubain da l’accusader privat
 
-pon ils confamigliars prender in med legal en il senn da l’artitgel 110 alinea 1 CP120
+pon ils confamigliars prender in med legal en il senn da l’artitgel 110 alinea 1 CP121
 tenor l’urden da la successiun d’ierta ubain cuntinuar cun la procedura da meds
 legals, uschenavant che lur interess legitims èn pertutgads.
 Art. 383
@@ -8990,7 +9007,7 @@ Renunzia e retratga
 1 Tgi ch’è autorisà da prender in med legal po renunziar a quest dretg, declerond
 
 quai en scrit u a bucca a l’autoritad che decida, e quai suenter che la decisiun contestabla è vegnida communitgada.
-120
+121
 
 124
 
@@ -9156,13 +9173,13 @@ c.
 las decisiuns da la dretgira da mesiras repressivas en ils cas ch’èn previs en
 questa lescha.
 
+2 Cun il recurs pon vegnir contestadas:
+
 126
 
 Cudesch da procedura penala
 
 312.0
-
-2 Cun il recurs pon vegnir contestadas:
 
 a.
 
@@ -9478,9 +9495,9 @@ l’obligaziun da surpigliar custs ed indemnisaziuns sco er l’obligaziun da re
 
 e.
 
-mesiras en il senn dals artitgels 66–73 CP121 èn vegnidas contestadas.
+mesiras en il senn dals artitgels 66–73 CP122 èn vegnidas contestadas.
 
-121
+122
 
 130
 
@@ -9591,7 +9608,7 @@ influenzà tras in malfatg; ina sentenzia n’è betg necessaria; sche la proced
 penala na po betg vegnir exequida, po la cumprova vegnir procurada en
 moda differenta.
 
-2 La revisiun pervia da la violaziun da la Convenziun dals 4 da november 1950122
+2 La revisiun pervia da la violaziun da la Convenziun dals 4 da november 1950123
 
 per la protecziun dals dretgs umans e da las libertads fundamentalas (CEDU) po
 vegnir pretendida, sche:
@@ -9628,7 +9645,7 @@ motivs da revisiun, als quals i vegn sa referì.
 fer 90 dis suenter l’enconuschientscha da la decisiun respectiva. En ils ulteriurs cas
 n’èn dumondas da revisiun betg liadas vi da termins.
 
-122
+123
 
 132
 
@@ -9839,7 +9856,7 @@ Princips
 1 Ils custs da procedura vegnan surpigliads da la Confederaziun u dal chantun che ha
 
 manà la procedura; disposiziuns divergentas da questa lescha restan resalvadas.
-2 e 3 ...123
+2 e 3 ...124
 
 Art. 424
 
@@ -9850,7 +9867,7 @@ Calculaziun e taxas
 fixeschan las taxas.
 2 Per cas simpels pon els fixar taxas pauschalas che cuvran er las spesas.
 
-123
+124
 
 Abolì tras la cifra II 7 da l’agiunta tar la LF dals 19 da mars 2010 davart l’organisaziun da
 las autoritads penalas, en vigur dapi il 1. da schaner 2011 (CULF 2010 3267; Fegl uffizial
@@ -10208,12 +10225,12 @@ Execuziun da chastis e da mesiras
 
 1 La Confederaziun ed ils chantuns determineschan las autoritads ch’èn cumpetentas
 
-per l’execuziun da chastis e da mesiras sco er da la procedura correspundenta; regulaziuns spezialas en questa lescha ed en il CP124 restan resalvadas.
+per l’execuziun da chastis e da mesiras sco er da la procedura correspundenta; regulaziuns spezialas en questa lescha ed en il CP125 restan resalvadas.
 2 L’autoritad executiva relascha in cumond d’execuziun.
 3 Chastis e mesiras che priveschan da la libertad cun vigur legala ston vegnir exe-
 
 quids immediatamain:
-124
+125
 
 140
 
@@ -10280,7 +10297,7 @@ ulteriuras prestaziuns finanzialas
 1 Custs da procedura, chastis pecuniars, multas ed ulteriuras prestaziuns finanzialas
 
 che ston vegnir furnidas en connex cun ina procedura penala vegnan incassadas
-tenor las disposiziuns da la LSC125.
+tenor las disposiziuns da la LSC126.
 2 Pretensiuns che resultan da custs da procedura suranneschan 10 onns suenter l’en-
 
 trada en vigur da la decisiun da custs. Il tschains da retard importa 5 pertschient.
@@ -10291,7 +10308,7 @@ las prestaziuns finanzialas.
 
 procedura cun ils dretgs sin indemnisaziun da la partida che sto pajar da la medema
 procedura penala sco er cun valurs da facultad sequestradas.
-125
+126
 
 CS 281.1
 
@@ -10305,7 +10322,7 @@ Dretg da procedura penala
 Execuziun da las sentenzias penalas davart l’aspect civil
 
 Uschenavant che la sentenzia pertutga pretensiuns civilas, vegn ella exequida tenor
-il dretg da procedura civila che vala al lieu da l’execuziun sco er tenor la LSC126.
+il dretg da procedura civila che vala al lieu da l’execuziun sco er tenor la LSC127.
 Art. 444
 
 Publicaziuns uffizialas
@@ -10359,7 +10376,7 @@ insatge auter.
 
 questa lescha, restan valaivels.
 
-126
+127
 
 142
 
@@ -10424,6 +10441,9 @@ Decisiuns prendidas avant l’entrada en vigur da questa lescha
 
 vegnan ils meds legals cunter questa decisiun giuditgads tenor il dretg vertent tras
 l’autoritad ch’è stada cumpetenta fin ussa.
+2 Sch’ina procedura vegn refusada da l’instanza da recurs u dal Tribunal federal per
+
+laschar far in nov giudicament, vegn applitgà il dretg nov. Il nov giudicament vegn
 
 143
 
@@ -10431,9 +10451,6 @@ l’autoritad ch’è stada cumpetenta fin ussa.
 
 Dretg da procedura penala
 
-2 Sch’ina procedura vegn refusada da l’instanza da recurs u dal Tribunal federal per
-
-laschar far in nov giudicament, vegn applitgà il dretg nov. Il nov giudicament vegn
 fatg tras l’autoritad che fiss stada cumpetenta tenor questa lescha per la decisiun
 annullada.
 Art. 454
@@ -10464,25 +10481,14 @@ tar ina dretgira d’emprima instanza il mument da l’entrada en vigur da quest
 vegnan cuntinuadas tenor il dretg vertent tras la dretgira ch’è stada cumpetenta fin
 ussa, fin che la procedura d’emprima instanza è terminada.
 
-5. secziun127
+5. secziun128
 Disposiziun transitorica tar la midada dals 28 da settember 2012
 Art. 456a
 En proceduras ch’èn pendentas il mument che la midada dals 28 da settember 2012
 da questa lescha entra en vigur, vegnan las interrogaziuns regladas tenor il dretg nov
 a partir dal mument da l’entrada en vigur.
 
-127
-
-144
-
-Integrà tras la cifra I 2 da la LF dals 28 da settember 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (CULF 2013 851; Fegl uffizial federal
-2012 5707 5719).
-
-Cudesch da procedura penala
-
 4. chapitel
-
-312.0
 
 Referendum ed entrada en vigur
 
@@ -10490,9 +10496,20 @@ Art. 457
 1 Questa lescha è suttamessa al referendum facultativ.
 2 Il Cussegl federal fixescha l’entrada en vigur.
 
-Entrada en vigur: 1. da schaner 2011128
-
 128
+
+144
+
+Integrà tras la cifra I 2 da la LF dals 28 da settember 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (CULF 2013 851;
+Fegl uffizial federal 2012 5707 5719).
+
+Cudesch da procedura penala
+
+312.0
+
+Entrada en vigur: 1. da schaner 2011129
+
+129
 
 COCF dals 31 da mars 2010
 
@@ -10510,17 +10527,17 @@ I
 Las leschas federalas qua sutvart vegnan abolidas:
 1.
 
-Lescha federala dals 15 da zercladur 1934129 davart la procedura penala
+Lescha federala dals 15 da zercladur 1934130 davart la procedura penala
 
 2.
 
-Lescha federala dals 20 da zercladur 2003130 davart l’investigaziun secreta
+Lescha federala dals 20 da zercladur 2003131 davart l’investigaziun secreta
 
 II
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
-…131
+…132
 
-129
+130
 
 [CRLF 3 303; CULF 1971 777 cifra III 4, 1974 1857 agiunta cifra 2, 1978 688 art. 88
 cifra 4, 1979 1170, 1992 288 agiunta cifra 15 2465 agiunta cifra 2, 1993 1993, 1997 2465
@@ -10528,9 +10545,9 @@ agiunta cifra 7, 2000 505 cifra I 3 2719 cifra II 3 2725 cifra II, 2001 118 cifr
 cifra II 1 3096 agiunta cifra 2 3308, 2003 2133 agiunta cifra 9, 2004 1633 cifra I 4,
 2005 5685 agiunta cifra 19, 2006 1205 agiunta cifra 10, 2007 6087, 2008 1607 agiunta
 cifra 1 4989 agiunta 1 cifra 6 5463 agiunta cifra 3, 2009 6605 agiunta cifra II 3]
-130 [CULF 2004 1409, 2006 2197 agiunta cifra 29, 2007 5437 agiunta cifra II 6, 2006 5437
+131 [CULF 2004 1409, 2006 2197 agiunta cifra 29, 2007 5437 agiunta cifra II 6, 2006 5437
 art. 2 cifra 2. CULF 2010 1881 agiunta 1 cifra I 2]
-131 Las midadas pon vegnir consultadas sut CULF 2010 1881.
+132 Las midadas pon vegnir consultadas sut CULF 2010 1881.
 
 146
 
@@ -10544,8 +10561,8 @@ Agiunta 2
 Disposiziuns da coordinaziun
 1. Coordinaziun da l’artitgel 305 alinea 2 litera b dal Cudesch da
 procedura penala svizzer cun la nova Lescha federala davart l’agid a
-victimas da delicts132
-Independentamain dal fatg, sche la nova Lescha federala dals 23 da mars 2007133
+victimas da delicts133
+Independentamain dal fatg, sche la nova Lescha federala dals 23 da mars 2007134
 davart l’agid a victimas da delicts (nova LAVi) u sch’il Cudesch da procedura
 penala svizzer dals 5 d’october 2007 (CPP) entra en vigur sco emprim, vegn midà
 l’artitgel 305 alinea 2 litera b CPP – tras la lescha che entra en vigur pli tard u en
@@ -10559,23 +10576,16 @@ entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem te
 e la nova LAVi vegn midada tenor la cifra 10 da l’agiunta 1 dal CPP.
 
 3. Coordinaziun da la Procedura penala militara dals 23 da mars
-1979134 (agiunta 1 cifra 12) cun la nova LAVi
+1979135 (agiunta 1 cifra 12) cun la nova LAVi
 Independentamain dal fatg, sche la nova LAVi u sch’il CPP entra en vigur sco
 emprim, vegnan midads ils artitgels 84a, 104 alinea 3 e 118 alinea 2 tenor la cifra
 12 da l’agiunta 1 dal CPP – tras la lescha che entra en vigur pli tard u en cas che
 las duas leschas entran en vigur a medem temp – sco suonda:
 …
 
-Cuntegn
-
-1. titel: Champ d’applicaziun e princips
-1. chapitel: Champ d’applicaziun ed execuziun
-da la giurisdicziun penala
-Champ d’applicaziun ......................................................................Art. 1
-Execuziun da la giurisdicziun penala .............................................Art. 2
-132
 133
 134
+135
 
 La nova LAVi è entrada en vigur il 1. da schaner 2009.
 CS 312.5
@@ -10587,7 +10597,16 @@ CS 322.1
 
 Dretg da procedura penala
 
-2. chapitel: Princips dal dretg da procedura penala
+Cuntegn
+
+1. titel Champ d’applicaziun e princips
+1. chapitel
+Champ d’applicaziun ed execuziun
+da la giurisdicziun penala
+Champ d’applicaziun ..................................................................... Art. 1
+Execuziun da la giurisdicziun penala ............................................ Art. 2
+
+2. chapitel Princips dal dretg da procedura penala
 Respect da la dignitad umana e princip da la
 procedura gista ............................................................................... Art. 3
 Independenza ................................................................................. Art. 4
@@ -10599,56 +10618,57 @@ Princip d’accusaziun .........................................................
 Presumziun d’innocenza ed appreziaziun da las cumprovas ....... Art. 10
 Scumond da la persecuziun penala dubla .................................... Art. 11
 
-2. titel: Autoritads penalas
-1. chapitel: Cumpetenzas
-1. secziun: Disposiziuns generalas
+2. titel Autoritads penalas
+1. chapitel Cumpetenzas
+1. secziun Disposiziuns generalas
 Autoritads da persecuziun penala ................................................ Art. 12
 Dretgiras ...................................................................................... Art. 13
 Designaziun ed organisaziun da las autoritads penalas ............... Art. 14
 
-2. secziun: Autoritads da persecuziun penala
+2. secziun Autoritads da persecuziun penala
 Polizia .......................................................................................... Art. 15
 Procura publica ............................................................................ Art. 16
 Autoritads penalas per surpassaments ......................................... Art. 17
 
-3. secziun: Dretgiras
+3. secziun Dretgiras
 Dretgira da mesiras repressivas ................................................... Art. 18
 Dretgira d’emprima instanza ....................................................... Art. 19
 Instanza da recurs ........................................................................ Art. 20
 Dretgira d’appellaziun ................................................................. Art. 21
 
-2. chapitel: Cumpetenza materiala
-1. secziun: Cunfinaziun da la cumpetenza tranter la
-Confederaziun ed ils chantuns
-Giurisdicziun chantunala ............................................................. Art. 22
-Giurisdicziun federala en general ................................................ Art. 23
-Giurisdicziun federala en cas da criminalitad organisada,
-da finanziaziun dal terrorissem e da criminalitad
-economica .................................................................................... Art. 24
-Delegaziun als chantuns .............................................................. Art. 25
 148
 
 Cudesch da procedura penala
 
 312.0
 
+2. chapitel Cumpetenza materiala
+1. secziun
+Cunfinaziun da la cumpetenza tranter la Confederaziun
+ed ils chantuns
+Giurisdicziun chantunala ..............................................................Art. 22
+Giurisdicziun federala en general .................................................Art. 23
+Giurisdicziun federala en cas da criminalitad organisada,
+da finanziaziun dal terrorissem e da criminalitad
+economica .....................................................................................Art. 24
+Delegaziun als chantuns ...............................................................Art. 25
 Cumpetenza multipla ....................................................................Art. 26
 Cumpetenza per emprimas investigaziuns ...................................Art. 27
 Conflicts .......................................................................................Art. 28
 
-2. secziun: Cumpetenza en cas da coincidenza
-da plirs malfatgs
+2. secziun
+Cumpetenza en cas da coincidenza da plirs malfatgs
 Princip da l’unitad da la procedura ...............................................Art. 29
 Excepziuns ....................................................................................Art. 30
 
-3. chapitel: Dretgira cumpetenta
-1. secziun: Princips
+3. chapitel Dretgira cumpetenta
+1. secziun Princips
 Dretgira cumpetenta dal lieu dal malfatg .....................................Art. 31
 Dretgira cumpetenta en cas da malfatgs commess
 a l’exteriur u en cas d’intschertezza davart il lieu
 dal malfatg ....................................................................................Art. 32
 
-2. secziun: Dretgiras cumpetentas spezialas
+2. secziun Dretgiras cumpetentas spezialas
 Dretgira cumpetenta en cas da pliras persunas participadas.........Art. 33
 Dretgira cumpetenta en cas da malfatgs commess
 en differents lieus .........................................................................Art. 34
@@ -10661,42 +10681,43 @@ Dretgira cumpetenta en cas da confiscaziuns
 independentas ...............................................................................Art. 37
 Fixaziun d’ina autra dretgira cumpetenta .....................................Art. 38
 
-3. secziun: Procedura per fixar la dretgira cumpetenta
+3. secziun Procedura per fixar la dretgira cumpetenta
 Examinaziun da la cumpetenza e cunvegna .................................Art. 39
 Conflicts davart la dretgira cumpetenta ........................................Art. 40
-Contestaziun da la dretgira cumpetenta tras las partidas ..............Art. 41
-Disposiziuns cuminaivlas .............................................................Art. 42
-
-4. chapitel: Assistenza giudiziala naziunala
-1. secziun: Disposiziuns generalas
-Champ d’applicaziun e noziun .....................................................Art. 43
-Obligaziun da prestar assistenza giudiziala ..................................Art. 44
-Sustegn .........................................................................................Art. 45
-Correspundenza directa ................................................................Art. 46
-Custs .............................................................................................Art. 47
 149
 
 312.0
 
 Dretg da procedura penala
 
+Contestaziun da la dretgira cumpetenta tras las partidas ............. Art. 41
+Disposiziuns cuminaivlas ............................................................ Art. 42
+
+4. chapitel Assistenza giudiziala naziunala
+1. secziun Disposiziuns generalas
+Champ d’applicaziun e noziun .................................................... Art. 43
+Obligaziun da prestar assistenza giudiziala ................................. Art. 44
+Sustegn ......................................................................................... Art. 45
+Correspundenza directa ............................................................... Art. 46
+Custs ............................................................................................ Art. 47
 Conflicts ....................................................................................... Art. 48
 
-2. secziun: Acts processuals sin dumonda
-da la Confederaziun u d’in auter chantun
+2. secziun
+Acts processuals sin dumonda da la Confederaziun
+u d’in auter chantun
 Princips ........................................................................................ Art. 49
 Dumonda da mesiras repressivas ................................................. Art. 50
 Dretg da participaziun.................................................................. Art. 51
 
-3. secziun: Acts processuals en in auter chantun
+3. secziun Acts processuals en in auter chantun
 Princips ........................................................................................ Art. 52
 Sustegn da la polizia .................................................................... Art. 53
 
-5. chapitel: Assistenza giudiziala internaziunala
+5. chapitel Assistenza giudiziala internaziunala
 Applitgabladad da questa lescha .................................................. Art. 54
 Cumpetenza ................................................................................. Art. 55
 
-6. chapitel: Recusaziun
+6. chapitel Recusaziun
 Motivs da recusaziun ................................................................... Art. 56
 Obligaziun d’annunzia ................................................................. Art. 57
 Dumonda da recusaziun d’ina partida ......................................... Art. 58
@@ -10704,24 +10725,12 @@ Decisiun .......................................................................
 Consequenzas da la violaziun da prescripziuns
 da recusaziun ............................................................................... Art. 60
 
-7. chapitel: Direcziun da la procedura
+7. chapitel Direcziun da la procedura
 Cumpetenza ................................................................................. Art. 61
 Incumbensas generalas ................................................................ Art. 62
 Mesiras polizialas durant la procedura ........................................ Art. 63
 Mesiras disciplinaras ................................................................... Art. 64
 Contestabladad d’ordinaziuns proceduralas da las dretgiras ....... Art. 65
-
-8. chapitel: Reglas generalas da procedura
-1. secziun: Tractativa a bucca; lingua
-Tractativa a bucca ........................................................................ Art. 66
-Lingua da procedura .................................................................... Art. 67
-Translaziuns ................................................................................. Art. 68
-
-2. secziun: Publicitad
-Princips ........................................................................................ Art. 69
-Restricziuns ed exclusiun da la publicitad ................................... Art. 70
-Registraziuns visualas e sonoras .................................................. Art. 71
-Rapportaders da dretgira .............................................................. Art. 72
 
 150
 
@@ -10729,113 +10738,128 @@ Cudesch da procedura penala
 
 312.0
 
-3. secziun: Mantegniment dal secret, orientaziun
-da la publicitad, communicaziun ad autoritads
+8. chapitel Reglas generalas da procedura
+1. secziun Tractativa a bucca; lingua
+Tractativa a bucca .........................................................................Art. 66
+Lingua da procedura .....................................................................Art. 67
+Translaziuns ..................................................................................Art. 68
+
+2. secziun Publicitad
+Princips .........................................................................................Art. 69
+Restricziuns ed exclusiun da la publicitad....................................Art. 70
+Registraziuns visualas e sonoras ..................................................Art. 71
+Rapportaders da dretgira...............................................................Art. 72
+
+3. secziun
+Mantegniment dal secret, orientaziun da la publicitad,
+communicaziun ad autoritads
 Obligaziun da mantegnair il secret ...............................................Art. 73
 Orientaziun da la publicitad..........................................................Art. 74
 Communicaziun ad autras autoritads............................................Art. 75
 
-4. secziun: Protocols
+4. secziun Protocols
 Disposiziuns generalas .................................................................Art. 76
 Protocols da proceduras ................................................................Art. 77
 Protocols d’interrogaziuns ............................................................Art. 78
 Rectificaziun .................................................................................Art. 79
 
-5. secziun: Decisiuns
+5. secziun Decisiuns
 Furma ............................................................................................Art. 80
 Cuntegn da las decisiuns finalas ...................................................Art. 81
 Restricziuns da l’obligaziun da motivaziun .................................Art. 82
 Explicaziun e rectificaziun da decisiuns.......................................Art. 83
 
-6. secziun: Communicaziun da las decisiuns e consegna
+6. secziun Communicaziun da las decisiuns e consegna
 Communicaziun da las decisiuns..................................................Art. 84
 Furma da las communicaziuns e da la consegna ..........................Art. 85
 Consegna electronica ....................................................................Art. 86
 Domicil da consegna ....................................................................Art. 87
 Publicaziun uffiziala .....................................................................Art. 88
 
-7. secziun: Termins e datas
+7. secziun Termins e datas
 Disposiziuns generalas .................................................................Art. 89
 Cumenzament e calculaziun dals termins.....................................Art. 90
 Observaziun da termins ................................................................Art. 91
-Prolungaziun da termins e spustament da datas ...........................Art. 92
-Negligientscha ..............................................................................Art. 93
-Restituziun ....................................................................................Art. 94
-
-8. secziun: Elavuraziun da datas
-Procuraziun da datas persunalas ...................................................Art. 95
-Communicaziun ed utilisaziun en cas da proceduras
-penalas pendentas .........................................................................Art. 96
-Dretgs da survegnir infurmaziuns en cas da proceduras
-pendentas ......................................................................................Art. 97
-Rectificaziun da datas ...................................................................Art. 98
-Elavuraziun e conservaziun da datas persunalas suenter
-la terminaziun da la procedura .....................................................Art. 99
 151
 
 312.0
 
 Dretg da procedura penala
 
-9. secziun: Gestiun, invista e conservaziun da las actas
+Prolungaziun da termins e spustament da datas .......................... Art. 92
+Negligientscha ............................................................................. Art. 93
+Restituziun ................................................................................... Art. 94
+
+8. secziun Elavuraziun da datas
+Procuraziun da datas persunalas .................................................. Art. 95
+Communicaziun ed utilisaziun en cas da proceduras
+penalas pendentas ........................................................................ Art. 96
+Dretgs da survegnir infurmaziuns en cas da proceduras
+pendentas ..................................................................................... Art. 97
+Rectificaziun da datas .................................................................. Art. 98
+Elavuraziun e conservaziun da datas persunalas suenter
+la terminaziun da la procedura ..................................................... Art. 99
+
+9. secziun Gestiun, invista e conservaziun da las actas
 Gestiun da las actas .................................................................... Art. 100
 Invista da las actas en cas da proceduras pendentas .................. Art. 101
 Proceder en cas da dumondas da prender invista
 da las actas ................................................................................. Art. 102
 Conservaziun da las actas .......................................................... Art. 103
 
-3. titel: Partidas ed autras persunas participadas
+3. titel
+Partidas ed autras persunas participadas
 a la procedura
-1. chapitel: Disposiziuns generalas
-1. secziun: Noziun e posiziun
+1. chapitel Disposiziuns generalas
+1. secziun Noziun e posiziun
 Partidas ...................................................................................... Art. 104
 Autras persunas participadas a la procedura .............................. Art. 105
 Capacitad da processar .............................................................. Art. 106
 Dretg sin attenziun giuridica ...................................................... Art. 107
 Restricziuns da l’attenziun giuridica ......................................... Art. 108
 
-2. secziun: Acts processuals da las partidas
+2. secziun Acts processuals da las partidas
 Inoltraziuns ................................................................................ Art. 109
 Furma ......................................................................................... Art. 110
 
-2. chapitel: Persuna inculpada
+2. chapitel Persuna inculpada
 Noziun........................................................................................ Art. 111
 Proceduras penalas cunter interpresas ....................................... Art. 112
 Posiziun...................................................................................... Art. 113
 Capacitad da sa participar a las tractativas ................................ Art. 114
-
-3. chapitel: Persuna donnegiada, victima
-ed accusader privat
-1. secziun: Persuna donnegiada
-................................................................................................... Art. 115
-
-2. secziun: Victima
-Noziuns ...................................................................................... Art. 116
-Posiziun...................................................................................... Art. 117
-
-3. secziun: Accusader privat
-Noziun e premissas .................................................................... Art. 118
-Furma e cuntegn da la decleranza .............................................. Art. 119
-Renunzia e retratga .................................................................... Art. 120
-Successiun da dretg.................................................................... Art. 121
 152
 
 Cudesch da procedura penala
 
 312.0
 
-4. secziun: Plant civil
+3. chapitel
+Persuna donnegiada, victima ed accusader privat
+1. secziun Persuna donnegiada
+....................................................................................................Art. 115
+
+2. secziun Victima
+Noziuns .......................................................................................Art. 116
+Posiziun ......................................................................................Art. 117
+
+3. secziun Accusader privat
+Noziun e premissas .....................................................................Art. 118
+Furma e cuntegn da la decleranza...............................................Art. 119
+Renunzia e retratga .....................................................................Art. 120
+Successiun da dretg ....................................................................Art. 121
+
+4. secziun Plant civil
 Disposiziuns generalas ...............................................................Art. 122
 Quantificaziun e motivaziun.......................................................Art. 123
 Cumpetenza e procedura ............................................................Art. 124
 Cauziun per ils dretgs envers l’accusader privat ........................Art. 125
 Decisiun ......................................................................................Art. 126
 
-4. chapitel: Assistenza giuridica
-1. secziun: Princips
+4. chapitel Assistenza giuridica
+1. secziun Princips
 ....................................................................................................Art. 127
 
-2. secziun: Defensiun
+2. secziun Defensiun
 Posiziun ......................................................................................Art. 128
 Defensiun privata........................................................................Art. 129
 Defensiun obligatorica................................................................Art. 130
@@ -10845,37 +10869,38 @@ Nominaziun da la defensiun uffiziala .........................................Ar
 Revocaziun e midada da la defensiun uffiziala ..........................Art. 134
 Indemnisaziun da la defensiun uffiziala .....................................Art. 135
 
-3. secziun: Giurisdicziun gratuita per l’accusader privat
+3. secziun Giurisdicziun gratuita per l’accusader privat
 Premissas ....................................................................................Art. 136
 Nominaziun, revocaziun e midada .............................................Art. 137
 Indemnisaziun e surpigliada dals custs.......................................Art. 138
 
-4. titel: Meds da cumprova
-1. chapitel: Disposiziuns generalas
-1. secziun: Registraziun ed utilisabladad
-da las cumprovas
-Princips .......................................................................................Art. 139
-Metodas scumandadas per registrar las cumprovas ....................Art. 140
-Utilisabladad da cumprovas acquistadas en moda illegala.........Art. 141
-
-2. secziun: Interrogaziuns
-Autoritad penala interroganta .....................................................Art. 142
-Execuziun da l’interrogaziun ......................................................Art. 143
-Interrogaziun per conferenza da video .......................................Art. 144
-Rapports en scrit .........................................................................Art. 145
-Interrogaziun da pliras persunas e confruntaziuns .....................Art. 146
 153
 
 312.0
 
 Dretg da procedura penala
 
-3. secziun: Dretgs da sa participar a registraziuns
-da las cumprovas
+4. titel Meds da cumprova
+1. chapitel Disposiziuns generalas
+1. secziun
+Registraziun ed utilisabladad da las cumprovas
+Princips ...................................................................................... Art. 139
+Metodas scumandadas per registrar las cumprovas ................... Art. 140
+Utilisabladad da cumprovas acquistadas en moda illegala ........ Art. 141
+
+2. secziun Interrogaziuns
+Autoritad penala interroganta .................................................... Art. 142
+Execuziun da l’interrogaziun ..................................................... Art. 143
+Interrogaziun per conferenza da video ...................................... Art. 144
+Rapports en scrit ........................................................................ Art. 145
+Interrogaziun da pliras persunas e confruntaziuns..................... Art. 146
+
+3. secziun
+Dretgs da sa participar a registraziuns da las cumprovas
 En general .................................................................................. Art. 147
 En la procedura d’assistenza giudiziala ..................................... Art. 148
 
-4. secziun: Mesiras da protecziun
+4. secziun Mesiras da protecziun
 En general .................................................................................. Art. 149
 Garanzia da l’anonimitad ........................................................... Art. 150
 Mesiras per proteger agents secrets ........................................... Art. 151
@@ -10886,7 +10911,7 @@ Mesiras spezialas per proteger uffants sco victimas .................. Art. 154
 Mesiras per proteger persunas cun in disturbi psichic ............... Art. 155
 Mesiras per proteger persunas ordaifer ina procedura ............... Art. 156
 
-2. chapitel: Interrogaziun da la persuna inculpada
+2. chapitel Interrogaziun da la persuna inculpada
 Princip ........................................................................................ Art. 157
 Infurmaziuns a chaschun da l’emprima interrogaziun............... Art. 158
 Interrogaziuns polizialas en la procedura d’investigaziun......... Art. 159
@@ -10894,29 +10919,28 @@ Interrogaziun d’ina persuna inculpada confessanta ................... Art. 160
 Scleriment da las relaziuns persunalas en la procedura
 preliminara ................................................................................. Art. 161
 
-3. chapitel: Perditgas
-1. secziun: Disposiziuns generalas
-Noziun........................................................................................ Art. 162
-Abilitad da dar perditga ed obligaziun da dar perditga.............. Art. 163
-Scleriments davart la perditga ................................................... Art. 164
-Obligaziun da la perditga da taschair......................................... Art. 165
-Interrogaziun da la persuna donnegiada .................................... Art. 166
-Indemnisaziun ............................................................................ Art. 167
-
-2. secziun: Dretgs da refusar da dar perditga
-Dretg da refusar da dar perditga pervia da relaziuns
-persunalas .................................................................................. Art. 168
-Dretg da refusar da dar perditga per proteger sasez
-u per proteger ses proxims ......................................................... Art. 169
-Dretg da refusar da dar perditga sin basa d’in secret
-d’uffizi ....................................................................................... Art. 170
-
 154
 
 Cudesch da procedura penala
 
 312.0
 
+3. chapitel Perditgas
+1. secziun Disposiziuns generalas
+Noziun ........................................................................................Art. 162
+Abilitad da dar perditga ed obligaziun da dar perditga ..............Art. 163
+Scleriments davart la perditga ....................................................Art. 164
+Obligaziun da la perditga da taschair .........................................Art. 165
+Interrogaziun da la persuna donnegiada .....................................Art. 166
+Indemnisaziun.............................................................................Art. 167
+
+2. secziun Dretgs da refusar da dar perditga
+Dretg da refusar da dar perditga pervia da relaziuns
+persunalas ...................................................................................Art. 168
+Dretg da refusar da dar perditga per proteger sasez
+u per proteger ses proxims ..........................................................Art. 169
+Dretg da refusar da dar perditga sin basa d’in secret
+d’uffizi ........................................................................................Art. 170
 Dretg da refusar da dar perditga sin basa d’in secret
 professiunal.................................................................................Art. 171
 Protecziun da las funtaunas dals collavuraturs
@@ -10928,50 +10952,51 @@ dar perditga ...................................................................
 Execuziun dal dretg da refusar da dar perditga ..........................Art. 175
 Dretg da refusar da dar perditga nungiustifitgà ..........................Art. 176
 
-3. secziun: Interrogaziun da perditgas
+3. secziun Interrogaziun da perditgas
 ....................................................................................................Art. 177
 
-4. chapitel: Infurmaturs
+4. chapitel Infurmaturs
 Noziun ........................................................................................Art. 178
 Infurmaturs tar interrogaziuns da la polizia................................Art. 179
 Posiziun ......................................................................................Art. 180
 Interrogaziun...............................................................................Art. 181
 
-5. chapitel: Experts
+5. chapitel Experts
 Premissas per consultar in expert ...............................................Art. 182
 Pretensiuns a l’expert .................................................................Art. 183
 Nominaziun ed incumbensa .......................................................Art. 184
 Elavuraziun da l’expertisa ..........................................................Art. 185
-Ospitalisaziun per far in’expertisa ..............................................Art. 186
-Furma da l’expertisa ...................................................................Art. 187
-Posiziun da las partidas ..............................................................Art. 188
-Cumplettaziun e correctura da l’expertisa ..................................Art. 189
-Indemnisaziun.............................................................................Art. 190
-Negligientscha da las obligaziuns ..............................................Art. 191
 
-6. chapitel: Meds da cumprova materials
-Objects da cumprova ..................................................................Art. 192
-Inspecziun ...................................................................................Art. 193
-Utilisaziun d’actas d’autras proceduras ......................................Art. 194
-Dumonda da rapports e d’infurmaziuns .....................................Art. 195
-
-5. titel: Mesiras repressivas
-1. chapitel: Disposiziuns generalas
-Noziun ........................................................................................Art. 196
 155
 
 312.0
 
 Dretg da procedura penala
 
+Ospitalisaziun per far in’expertisa ............................................. Art. 186
+Furma da l’expertisa .................................................................. Art. 187
+Posiziun da las partidas .............................................................. Art. 188
+Cumplettaziun e correctura da l’expertisa ................................. Art. 189
+Indemnisaziun ............................................................................ Art. 190
+Negligientscha da las obligaziuns .............................................. Art. 191
+
+6. chapitel Meds da cumprova materials
+Objects da cumprova ................................................................. Art. 192
+Inspecziun .................................................................................. Art. 193
+Utilisaziun d’actas d’autras proceduras ..................................... Art. 194
+Dumonda da rapports e d’infurmaziuns .................................... Art. 195
+
+5. titel Mesiras repressivas
+1. chapitel Disposiziuns generalas
+Noziun........................................................................................ Art. 196
 Princips ...................................................................................... Art. 197
 Cumpetenza ............................................................................... Art. 198
 Communicaziun da l’ordinaziun................................................ Art. 199
 Diever da violenza ..................................................................... Art. 200
 
-2. chapitel: Citaziun, cumparsa e tschertga
-da persunas
-1. secziun: Citaziun
+2. chapitel
+Citaziun, cumparsa e tschertga da persunas
+1. secziun Citaziun
 Furma e cuntegn ........................................................................ Art. 201
 Termin........................................................................................ Art. 202
 Excepziuns ................................................................................. Art. 203
@@ -10979,31 +11004,15 @@ Accumpagnament liber ...........................................................
 Obligaziun da sa preschentar, impediment e negligientscha ..... Art. 205
 Citaziuns da vart da la polizia .................................................... Art. 206
 
-2. secziun: Mandat polizial da manar ina persuna davant
+2. secziun
+Mandat polizial da manar ina persuna davant
 in’autoritad
 Premissas e cumpetenza ............................................................ Art. 207
 Furma da l’ordinaziun................................................................ Art. 208
 Proceder ..................................................................................... Art. 209
 
-3. secziun: Tschertga da persunas
+3. secziun Tschertga da persunas
 Princips ...................................................................................... Art. 210
-Cooperaziun da la publicitad ..................................................... Art. 211
-
-3. chapitel: Privaziun da la libertad, arrest
-d’inquisiziun ed arrest da segirezza
-1. secziun: Disposiziuns generalas
-Princips ...................................................................................... Art. 212
-Metter pe en localitads ............................................................... Art. 213
-Infurmaziun................................................................................ Art. 214
-
-2. secziun: Fermanza poliziala e dretg da persecuziun
-Fermanza poliziala ..................................................................... Art. 215
-Dretg da persecuziun ................................................................. Art. 216
-
-3. secziun: Arrestaziun provisorica
-Tras la polizia ............................................................................ Art. 217
-Tras persunas privatas................................................................ Art. 218
-Proceder da la polizia................................................................. Art. 219
 
 156
 
@@ -11011,14 +11020,34 @@ Cudesch da procedura penala
 
 312.0
 
-4. secziun: Arrest d’inquisiziun ed arrest da segirezza:
+Cooperaziun da la publicitad ......................................................Art. 211
+
+3. chapitel
+Privaziun da la libertad, arrest d’inquisiziun ed arrest
+da segirezza
+1. secziun Disposiziuns generalas
+Princips .......................................................................................Art. 212
+Metter pe en localitads................................................................Art. 213
+Infurmaziun ................................................................................Art. 214
+
+2. secziun Fermanza poliziala e dretg da persecuziun
+Fermanza poliziala......................................................................Art. 215
+Dretg da persecuziun ..................................................................Art. 216
+
+3. secziun Arrestaziun provisorica
+Tras la polizia .............................................................................Art. 217
+Tras persunas privatas ................................................................Art. 218
+Proceder da la polizia .................................................................Art. 219
+
+4. secziun
+Arrest d’inquisiziun ed arrest da segirezza:
 Disposiziuns generalas
 Noziuns .......................................................................................Art. 220
 Premissas ....................................................................................Art. 221
 Meds legals .................................................................................Art. 222
 Contacts cun la defensiun en la procedura d’arrest ....................Art. 223
 
-5. secziun: Arrest d’inquisiziun
+5. secziun Arrest d’inquisiziun
 Procedura d’arrest davant la procura publica .............................Art. 224
 Procedura d’arrest davant la dretgira da mesiras
 repressivas ..................................................................................Art. 225
@@ -11026,7 +11055,7 @@ Decisiun da la dretgira da mesiras repressivas ...........................Art. 2
 Dumonda da prolungar l’arrest ...................................................Art. 227
 Dumonda da vegnir relaschà or da l’arrest .................................Art. 228
 
-6. secziun: Arrest da segirezza
+6. secziun Arrest da segirezza
 Decisiun davart l’ordinaziun da l’arrest da segirezza.................Art. 229
 Relaschada or da l’arrest da segirezza durant la procedura
 d’emprima instanza ....................................................................Art. 230
@@ -11034,86 +11063,88 @@ Arrest da segirezza suenter la sentenzia d’emprima
 instanza .......................................................................................Art. 231
 Arrest da segirezza durant ina procedura davant la dretgira
 d’appellaziun ..............................................................................Art. 232
-Dumonda da vegnir relaschà or da l’arrest durant
-ina procedura davant la dretgira d’appellaziun...........................Art. 233
-
-7. secziun: Execuziun da l’arrest d’inquisiziun
-e da l’arrest da segirezza
-Stabiliment d’arrest ....................................................................Art. 234
-Execuziun da l’arrest ..................................................................Art. 235
-Execuziun anticipada da chastis e da mesiras ............................Art. 236
-
-8. secziun: Mesiras da cumpensaziun
-Disposiziuns generalas ...............................................................Art. 237
-Prestaziun d’ina cauziun .............................................................Art. 238
-Restituziun da la cauziun ............................................................Art. 239
-Scadenza da la cauziun ...............................................................Art. 240
-
-4. chapitel: Perquisiziuns ed inspecziuns
-1. secziun: Disposiziuns generalas
-Ordinaziun ..................................................................................Art. 241
-Realisaziun .................................................................................Art. 242
 157
 
 312.0
 
 Dretg da procedura penala
 
+Dumonda da vegnir relaschà or da l’arrest durant
+ina procedura davant la dretgira d’appellaziun .......................... Art. 233
+
+7. secziun
+Execuziun da l’arrest d’inquisiziun e da l’arrest da
+segirezza
+Stabiliment d’arrest .................................................................... Art. 234
+Execuziun da l’arrest ................................................................. Art. 235
+Execuziun anticipada da chastis e da mesiras............................ Art. 236
+
+8. secziun Mesiras da cumpensaziun
+Disposiziuns generalas............................................................... Art. 237
+Prestaziun d’ina cauziun ............................................................ Art. 238
+Restituziun da la cauziun ........................................................... Art. 239
+Scadenza da la cauziun .............................................................. Art. 240
+
+4. chapitel Perquisiziuns ed inspecziuns
+1. secziun Disposiziuns generalas
+Ordinaziun ................................................................................. Art. 241
+Realisaziun ................................................................................. Art. 242
 Chats casuals .............................................................................. Art. 243
 
-2. secziun: Perquisiziun da chasas
+2. secziun Perquisiziun da chasas
 Princip ........................................................................................ Art. 244
 Realisaziun ................................................................................. Art. 245
 
-3. secziun: Perquisiziun da registraziuns
+3. secziun Perquisiziun da registraziuns
 Princip ........................................................................................ Art. 246
 Realisaziun ................................................................................. Art. 247
 Sigillaziun .................................................................................. Art. 248
 
-4. secziun: Perquisiziun da persunas e d’objects
+4. secziun Perquisiziun da persunas e d’objects
 Princip ........................................................................................ Art. 249
 Realisaziun ................................................................................. Art. 250
 
-5. secziun: Inspecziuns da persunas
+5. secziun Inspecziuns da persunas
 Princip ........................................................................................ Art. 251
 Realisaziun vi dal corp............................................................... Art. 252
 
-6. secziun: Examinaziuns da baras
+6. secziun Examinaziuns da baras
 Mortoris extraordinaris .............................................................. Art. 253
 Exhumaziun ............................................................................... Art. 254
 
-5. chapitel: Analisas dal DNA
-Premissas en general .................................................................. Art. 255
-Examinaziuns en massa ............................................................. Art. 256
-Tar persunas sentenziadas.......................................................... Art. 257
-Realisaziun da las emprovas ...................................................... Art. 258
-Applitgabladad da la Lescha davart ils profils dal DNA ........... Art. 259
-
-6. chapitel: Registraziun dal servetsch
-d’identificaziun, emprovas da la scrittira e da la vusch
-Registraziun dal servetsch d’identificaziun ............................... Art. 260
-Conservar e duvrar documents dal servetsch
-d’identificaziun .......................................................................... Art. 261
-Emprovas da la scrittira e da la vusch ....................................... Art. 262
-
-7. chapitel: Sequestraziun
-Princip ........................................................................................ Art. 263
-Restricziuns................................................................................ Art. 264
-Obligaziun da consegna ............................................................. Art. 265
-Realisaziun ................................................................................. Art. 266
-Decisiun davart ils objects e davart las valurs da facultad
-sequestradas ............................................................................... Art. 267
 158
 
 Cudesch da procedura penala
 
 312.0
 
+5. chapitel Analisas dal DNA
+Premissas en general...................................................................Art. 255
+Examinaziuns en massa ..............................................................Art. 256
+Tar persunas sentenziadas ..........................................................Art. 257
+Realisaziun da las emprovas .......................................................Art. 258
+Applitgabladad da la Lescha davart ils profils dal DNA ............Art. 259
+
+6. chapitel
+Registraziun dal servetsch d’identificaziun, emprovas
+da la scrittira e da la vusch
+Registraziun dal servetsch d’identificaziun ................................Art. 260
+Conservar e duvrar documents dal servetsch
+d’identificaziun ...........................................................................Art. 261
+Emprovas da la scrittira e da la vusch ........................................Art. 262
+
+7. chapitel Sequestraziun
+Princip.........................................................................................Art. 263
+Restricziuns ................................................................................Art. 264
+Obligaziun da consegna ..............................................................Art. 265
+Realisaziun .................................................................................Art. 266
+Decisiun davart ils objects e davart las valurs da facultad
+sequestradas ................................................................................Art. 267
 Sequestraziun per cuvrir ils custs ...............................................Art. 268
 
-8. chapitel: Mesiras da surveglianza secretas
-1. secziun: Surveglianza dal traffic da posta
-e da telecommunicaziun
+8. chapitel Mesiras da surveglianza secretas
+1. secziun
+Surveglianza dal traffic da posta e da telecommunicaziun
 Premissas ....................................................................................Art. 269
 Object da la surveglianza............................................................Art. 270
 Protecziun da secrets professiunals ............................................Art. 271
@@ -11127,36 +11158,34 @@ Utilisabladad da resultats da surveglianzas
 betg approvadas ..........................................................................Art. 277
 Chats casuals ..............................................................................Art. 278
 Communicaziun ..........................................................................Art. 279
-
-2. secziun: Surveglianza cun apparats da
-surveglianza tecnics
-Intent da l’applicaziun ................................................................Art. 280
-Premissa e realisaziun.................................................................Art. 281
-
-3. secziun: Observaziun
-Premissas ....................................................................................Art. 282
-Communicaziun ..........................................................................Art. 283
-
-4. secziun: Surveglianza da relaziuns bancaras
-Princip.........................................................................................Art. 284
-Realisaziun .................................................................................Art. 285
-
-5. secziun: Investigaziun secreta
-Noziun ......................................................................................Art. 285a
-Premissas ....................................................................................Art. 286
-Pretensiuns envers las persunas incaricadas ...............................Art. 287
-Identitad fictiva e garanzia da l’anonimitad ...............................Art. 288
-Procedura d’approvaziun ............................................................Art. 289
-Instrucziun avant l’intervenziun .................................................Art. 290
-Persuna directiva ........................................................................Art. 291
-Obligaziuns da l’investigatur secret ...........................................Art. 292
-
 159
 
 312.0
 
 Dretg da procedura penala
 
+2. secziun
+Surveglianza cun apparats da surveglianza tecnics
+Intent da l’applicaziun ............................................................... Art. 280
+Premissa e realisaziun ................................................................ Art. 281
+
+3. secziun Observaziun
+Premissas ................................................................................... Art. 282
+Communicaziun ......................................................................... Art. 283
+
+4. secziun Surveglianza da relaziuns bancaras
+Princip ........................................................................................ Art. 284
+Realisaziun ................................................................................. Art. 285
+
+5. secziun Investigaziun secreta
+Noziun...................................................................................... Art. 285a
+Premissas ................................................................................... Art. 286
+Pretensiuns envers las persunas incaricadas .............................. Art. 287
+Identitad fictiva e garanzia da l’anonimitad .............................. Art. 288
+Procedura d’approvaziun ........................................................... Art. 289
+Instrucziun avant l’intervenziun ................................................ Art. 290
+Persuna directiva ........................................................................ Art. 291
+Obligaziuns da l’investigatur secret........................................... Art. 292
 Limits da l’intervenziun admissibla........................................... Art. 293
 Intervenziun per persequitar delicts cunter la Lescha
 da narcotics ................................................................................ Art. 294
@@ -11165,132 +11194,110 @@ Chats casuals ..................................................................
 Terminaziun da l’intervenziun ................................................... Art. 297
 Communicaziun ......................................................................... Art. 298
 
-5a. secziun: Retschertga secreta
+5a. secziun Retschertga secreta
 Noziun...................................................................................... Art. 298a
 Premissas ................................................................................. Art. 298b
 Pretensiuns envers las persunas incaricadas e realisaziun ........Art. 298c
 Finiziun e communicaziun ....................................................... Art. 298d
 
-6. titel: Procedura preliminara
-1. chapitel: Disposiziuns generalas
+6. titel Procedura preliminara
+1. chapitel Disposiziuns generalas
 Noziun ed intent ......................................................................... Art. 299
 Iniziaziun ................................................................................... Art. 300
 Dretg da denunzia ...................................................................... Art. 301
-Obligaziun da denunzia ............................................................. Art. 302
-Delicts che vegnan persequitads sin plant e delicts
-che vegnan persequitads sin autorisaziun .................................. Art. 303
-Furma dal plant penal ................................................................ Art. 304
-Infurmaziun da la victima ed annunzia ...................................... Art. 305
-
-2. chapitel: Procedura poliziala d’investigaziun
-Incumbensas da la polizia .......................................................... Art. 306
-Collavuraziun cun la procura publica ........................................ Art. 307
-
-3. chapitel: Inquisiziun tras la procura publica
-1. secziun: Incumbensas da la procura publica
-Noziun ed intent da l’inquisiziun ............................................... Art. 308
-Avertura ..................................................................................... Art. 309
-Disposiziun da betg avrir l’inquisiziun penala .......................... Art. 310
-
-2. secziun: Far l’inquisiziun
-Registraziun da las cumprovas ed extensiun
-da l’inquisiziun .......................................................................... Art. 311
-Incumbensas da la procura publica a la polizia ......................... Art. 312
-Registraziuns da las cumprovas en connex cun
-plants civils ................................................................................ Art. 313
 160
 
 Cudesch da procedura penala
 
 312.0
 
+Obligaziun da denunzia ..............................................................Art. 302
+Delicts che vegnan persequitads sin plant e delicts
+che vegnan persequitads sin autorisaziun ...................................Art. 303
+Furma dal plant penal .................................................................Art. 304
+Infurmaziun da la victima ed annunzia ......................................Art. 305
+
+2. chapitel Procedura poliziala d’investigaziun
+Incumbensas da la polizia ...........................................................Art. 306
+Collavuraziun cun la procura publica .........................................Art. 307
+
+3. chapitel Inquisiziun tras la procura publica
+1. secziun Incumbensas da la procura publica
+Noziun ed intent da l’inquisiziun ...............................................Art. 308
+Avertura ......................................................................................Art. 309
+Disposiziun da betg avrir l’inquisiziun penala ...........................Art. 310
+
+2. secziun Far l’inquisiziun
+Registraziun da las cumprovas ed extensiun
+da l’inquisiziun ...........................................................................Art. 311
+Incumbensas da la procura publica a la polizia ..........................Art. 312
+Registraziuns da las cumprovas en connex cun
+plants civils .................................................................................Art. 313
 Suspensiun ..................................................................................Art. 314
 Represa .......................................................................................Art. 315
 
-3. secziun: Enclegientscha
+3. secziun Enclegientscha
 ....................................................................................................Art. 316
 
-4. secziun: Terminaziun da l’inquisiziun
+4. secziun Terminaziun da l’inquisiziun
 Interrogaziun finala ....................................................................Art. 317
 Terminaziun ................................................................................Art. 318
 
-4. chapitel: Sistida da la procedura ed accusaziun
-1. secziun: Sistida da la procedura
+4. chapitel Sistida da la procedura ed accusaziun
+1. secziun Sistida da la procedura
 Motivs .........................................................................................Art. 319
 Disposiziun da sistida .................................................................Art. 320
 Communicaziun ..........................................................................Art. 321
 Approvaziun e meds legals .........................................................Art. 322
 Reavertura...................................................................................Art. 323
 
-2. secziun: Accusaziun
+2. secziun Accusaziun
 Princips .......................................................................................Art. 324
-Cuntegn da l’acta d’accusaziun ..................................................Art. 325
-Ulteriuras indicaziuns e pretensiuns ...........................................Art. 326
-Consegna da l’accusaziun...........................................................Art. 327
 
-7. titel: Procedura principala d’emprima instanza
-1. chapitel: Litispendenza, preparaziun da la
-tractativa principala, disposiziuns generalas
-per la tractativa principala
-Litispendenza ..............................................................................Art. 328
-Examinaziun da l’accusaziun; suspender e metter ad acta
-la procedura ................................................................................Art. 329
-Preparaziun da la tractativa principala........................................Art. 330
-Fixaziun da la tractativa principala.............................................Art. 331
-Tractativas preliminaras .............................................................Art. 332
-Midada ed extensiun da l’accusaziun .........................................Art. 333
-Surdada .......................................................................................Art. 334
-
-2. chapitel: Execuziun da la tractativa principala
-1. secziun: Dretgira e persunas participadas
-a la procedura
-Cumposiziun da la dretgira .........................................................Art. 335
 161
 
 312.0
 
 Dretg da procedura penala
 
+Cuntegn da l’acta d’accusaziun ................................................. Art. 325
+Ulteriuras indicaziuns e pretensiuns .......................................... Art. 326
+Consegna da l’accusaziun .......................................................... Art. 327
+
+7. titel Procedura principala d’emprima instanza
+1. chapitel
+Litispendenza, preparaziun da la tractativa
+principala, disposiziuns generalas per la tractativa
+principala
+Litispendenza ............................................................................. Art. 328
+Examinaziun da l’accusaziun; suspender e metter ad acta
+la procedura ............................................................................... Art. 329
+Preparaziun da la tractativa principala ....................................... Art. 330
+Fixaziun da la tractativa principala ............................................ Art. 331
+Tractativas preliminaras............................................................. Art. 332
+Midada ed extensiun da l’accusaziun ........................................ Art. 333
+Surdada ...................................................................................... Art. 334
+
+2. chapitel Execuziun da la tractativa principala
+1. secziun
+Dretgira e persunas participadas a la procedura
+Cumposiziun da la dretgira ........................................................ Art. 335
 Persuna inculpada, defensiun uffiziala e defensiun
 obligatorica ................................................................................ Art. 336
 Procura publica .......................................................................... Art. 337
 Accusader privat e terzas persunas ............................................ Art. 338
 
-2. secziun: Cumenzament da la tractativa principala
+2. secziun Cumenzament da la tractativa principala
 Avertura; dumondas pregiudizialas e dumondas
 intermediaras.............................................................................. Art. 339
 Cuntinuaziun da la tractativa ..................................................... Art. 340
 
-3. secziun: Procedura da cumprova
+3. secziun Procedura da cumprova
 Interrogaziuns ............................................................................ Art. 341
 Divisiun da la tractativa principala ............................................ Art. 342
 Administraziun da las cumprovas .............................................. Art. 343
 Appreziaziun giuridica divergenta ............................................. Art. 344
 Terminaziun da la procedura da cumprova ............................... Art. 345
-
-4. secziun: Pledoyers e terminaziun da las tractativas
-da las partidas
-Pledoyers.................................................................................... Art. 346
-Terminaziun da las tractativas da las partidas ........................... Art. 347
-
-5. secziun: Sentenzia
-Tractativa da la sentenzia........................................................... Art. 348
-Cumplettaziun da cumprovas .................................................... Art. 349
-Caracter liant da l’accusaziun; basa da la sentenzia .................. Art. 350
-Pronunzia e communicaziun da la sentenzia ............................. Art. 351
-
-8. titel: Proceduras spezialas
-1. chapitel: Procedura da mandat penal, procedura
-penala per surpassaments
-1. secziun: Procedura da mandat penal
-Premissas ................................................................................... Art. 352
-Cuntegn e communicaziun dal mandat penal ............................ Art. 353
-Protesta ...................................................................................... Art. 354
-Procedura en cas da protesta ...................................................... Art. 355
-Procedura davant la dretgira d’emprima instanza ..................... Art. 356
-
-2. secziun: Procedura penala per surpassaments
-................................................................................................... Art. 357
 
 162
 
@@ -11298,44 +11305,44 @@ Cudesch da procedura penala
 
 312.0
 
-2. chapitel: Procedura scursanida
+4. secziun
+Pledoyers e terminaziun da las tractativas da las partidas
+Pledoyers ....................................................................................Art. 346
+Terminaziun da las tractativas da las partidas ............................Art. 347
+
+5. secziun Sentenzia
+Tractativa da la sentenzia ...........................................................Art. 348
+Cumplettaziun da cumprovas .....................................................Art. 349
+Caracter liant da l’accusaziun; basa da la sentenzia ...................Art. 350
+Pronunzia e communicaziun da la sentenzia ..............................Art. 351
+
+8. titel Proceduras spezialas
+1. chapitel
+Procedura da mandat penal, procedura penala per
+surpassaments
+1. secziun Procedura da mandat penal
+Premissas ....................................................................................Art. 352
+Cuntegn e communicaziun dal mandat penal .............................Art. 353
+Protesta .......................................................................................Art. 354
+Procedura en cas da protesta.......................................................Art. 355
+Procedura davant la dretgira d’emprima instanza ......................Art. 356
+
+2. secziun Procedura penala per surpassaments
+....................................................................................................Art. 357
+
+2. chapitel Procedura scursanida
 Princips .......................................................................................Art. 358
 Iniziaziun ....................................................................................Art. 359
 Acta d’accusaziun .......................................................................Art. 360
 Tractativa principala ...................................................................Art. 361
 Sentenzia u refusaziun ................................................................Art. 362
 
-3. chapitel: Procedura en cas da decisiuns posteriuras
+3. chapitel
+Procedura en cas da decisiuns posteriuras
 independentas da la dretgira
 Cumpetenza ................................................................................Art. 363
 Procedura ....................................................................................Art. 364
 Decisiun ......................................................................................Art. 365
-
-4. chapitel: Procedura contumaziala
-1. secziun: Premissas ed execuziun
-Premissas ....................................................................................Art. 366
-Execuziun e decisiun ..................................................................Art. 367
-
-2. secziun: Nov giudicament
-Dumonda per in nov giudicament ..............................................Art. 368
-Procedura ....................................................................................Art. 369
-Nova sentenzia............................................................................Art. 370
-Relaziun tar l’appellaziun ...........................................................Art. 371
-
-5. chapitel: Procedura da mesiras independenta
-1. secziun: Ordinaziun da la cauziun preventiva
-Premissas e cumpetenza .............................................................Art. 372
-Procedura ....................................................................................Art. 373
-
-2. secziun: Procedura per persunas inculpadas penalmain
-irresponsablas
-Premissas e procedura ................................................................Art. 374
-Decisiun ......................................................................................Art. 375
-
-3. secziun: Procedura da confiscaziun independenta
-Premissas ....................................................................................Art. 376
-Procedura ....................................................................................Art. 377
-Utilisaziun a favur da la persuna donnegiada .............................Art. 378
 
 163
 
@@ -11343,8 +11350,35 @@ Utilisaziun a favur da la persuna donnegiada .............................Art. 3
 
 Dretg da procedura penala
 
-9. titel: Meds legals
-1. chapitel: Disposiziuns generalas
+4. chapitel Procedura contumaziala
+1. secziun Premissas ed execuziun
+Premissas ................................................................................... Art. 366
+Execuziun e decisiun ................................................................. Art. 367
+
+2. secziun Nov giudicament
+Dumonda per in nov giudicament.............................................. Art. 368
+Procedura ................................................................................... Art. 369
+Nova sentenzia ........................................................................... Art. 370
+Relaziun tar l’appellaziun .......................................................... Art. 371
+
+5. chapitel Procedura da mesiras independenta
+1. secziun Ordinaziun da la cauziun preventiva
+Premissas e cumpetenza ............................................................ Art. 372
+Procedura ................................................................................... Art. 373
+
+2. secziun
+Procedura per persunas inculpadas penalmain
+irresponsablas
+Premissas e procedura................................................................ Art. 374
+Decisiun ..................................................................................... Art. 375
+
+3. secziun Procedura da confiscaziun independenta
+Premissas ................................................................................... Art. 376
+Procedura ................................................................................... Art. 377
+Utilisaziun a favur da la persuna donnegiada ............................ Art. 378
+
+9. titel Meds legals
+1. chapitel Disposiziuns generalas
 Prescripziuns applitgablas ......................................................... Art. 379
 Decisiuns definitivas u incontestablas ....................................... Art. 380
 Legitimaziun da la procura publica ........................................... Art. 381
@@ -11356,43 +11390,43 @@ Renunzia e retratga ............................................................
 Effect suspensiv ......................................................................... Art. 387
 Mesiras proceduralas e preventivas ........................................... Art. 388
 Cumplettaziun da cumprovas .................................................... Art. 389
-Procedura en scrit ...................................................................... Art. 390
-Decisiun ..................................................................................... Art. 391
-Extensiun da l’effect da l’approvaziun d’in recurs .................... Art. 392
-
-2. chapitel: Recurs
-Admissibladad e motivs da recurs ............................................. Art. 393
-Exclusiun dal recurs ................................................................... Art. 394
-Dretgira colleghiala sco instanza da recurs ............................... Art. 395
-Furma e termin ........................................................................... Art. 396
-Procedura e decisiun .................................................................. Art. 397
-
-3. chapitel: Appellaziun
-1. secziun: Disposiziuns generalas
-Admissibladad e motivs d’appellaziun ...................................... Art. 398
-Annunzia da l’appellaziun e decleraziun d’appellaziun ............ Art. 399
-Examinaziun preliminara ........................................................... Art. 400
-Appellaziun adesiva ................................................................... Art. 401
-Effect da l’appellaziun ............................................................... Art. 402
-
-2. secziun: Procedura
-Entrada ....................................................................................... Art. 403
-Dimensiun da l’examinaziun ..................................................... Art. 404
-Procedura a bucca ...................................................................... Art. 405
-Procedura en scrit ...................................................................... Art. 406
-Negligientscha da las partidas ................................................... Art. 407
-
 164
 
 Cudesch da procedura penala
 
 312.0
 
-3. secziun: Decisiun d’appellaziun
+Procedura en scrit .......................................................................Art. 390
+Decisiun ......................................................................................Art. 391
+Extensiun da l’effect da l’approvaziun d’in recurs.....................Art. 392
+
+2. chapitel Recurs
+Admissibladad e motivs da recurs ..............................................Art. 393
+Exclusiun dal recurs ...................................................................Art. 394
+Dretgira colleghiala sco instanza da recurs ................................Art. 395
+Furma e termin ...........................................................................Art. 396
+Procedura e decisiun ...................................................................Art. 397
+
+3. chapitel Appellaziun
+1. secziun Disposiziuns generalas
+Admissibladad e motivs d’appellaziun .......................................Art. 398
+Annunzia da l’appellaziun e decleraziun d’appellaziun .............Art. 399
+Examinaziun preliminara............................................................Art. 400
+Appellaziun adesiva....................................................................Art. 401
+Effect da l’appellaziun ................................................................Art. 402
+
+2. secziun Procedura
+Entrada ........................................................................................Art. 403
+Dimensiun da l’examinaziun ......................................................Art. 404
+Procedura a bucca .......................................................................Art. 405
+Procedura en scrit .......................................................................Art. 406
+Negligientscha da las partidas ....................................................Art. 407
+
+3. secziun Decisiun d’appellaziun
 Nova sentenzia............................................................................Art. 408
 Annullaziun e refusaziun ............................................................Art. 409
 
-4. chapitel: Revisiun
+4. chapitel Revisiun
 Admissibladad e motivs da revisiun ...........................................Art. 410
 Furma e termin ...........................................................................Art. 411
 Examinaziun preliminara ed entrada ..........................................Art. 412
@@ -11400,118 +11434,124 @@ Decisiun .......................................................................
 Nova procedura ..........................................................................Art. 414
 Consequenzas d’ina nova decisiun .............................................Art. 415
 
-10. titel: Custs da procedura, indemnisaziun
-e reparaziun
-1. chapitel: Disposiziuns generalas
-Champ d’applicaziun ..................................................................Art. 416
-Adossament dals custs en cas d’acts processuals
-cun mancanzas ............................................................................Art. 417
-Participaziun da pliras persunas e responsabladad da terzas
-persunas ......................................................................................Art. 418
-Adossament dals custs a persunas ch’èn penalmain
-irresponsablas .............................................................................Art. 419
-Regress .......................................................................................Art. 420
-Decisiun da custs ........................................................................Art. 421
-
-2. chapitel: Custs da procedura
-Noziun ........................................................................................Art. 422
-Princips .......................................................................................Art. 423
-Calculaziun e taxas .....................................................................Art. 424
-Prorogaziun e relasch .................................................................Art. 425
-Adossament dals custs a la persuna inculpada
-ed a la partida en la procedura da mesiras independenta ............Art. 426
-Adossament dals custs a l’accusader privat ed a la persuna
-petenta.........................................................................................Art. 427
-Adossament dals custs en la procedura da meds legals ..............Art. 428
-
-3. chapitel: Indemnisaziun e reparaziun
-1. secziun: Persuna inculpada
-Pretensiuns ..................................................................................Art. 429
-
 165
 
 312.0
 
 Dretg da procedura penala
 
+10. titel
+Custs da procedura, indemnisaziun e reparaziun
+1. chapitel Disposiziuns generalas
+Champ d’applicaziun ................................................................. Art. 416
+Adossament dals custs en cas d’acts processuals
+cun mancanzas ........................................................................... Art. 417
+Participaziun da pliras persunas e responsabladad da terzas
+persunas ..................................................................................... Art. 418
+Adossament dals custs a persunas ch’èn penalmain
+irresponsablas ............................................................................ Art. 419
+Regress ....................................................................................... Art. 420
+Decisiun da custs ....................................................................... Art. 421
+
+2. chapitel Custs da procedura
+Noziun........................................................................................ Art. 422
+Princips ...................................................................................... Art. 423
+Calculaziun e taxas .................................................................... Art. 424
+Prorogaziun e relasch ................................................................. Art. 425
+Adossament dals custs a la persuna inculpada
+ed a la partida en la procedura da mesiras independenta ........... Art. 426
+Adossament dals custs a l’accusader privat ed a la persuna
+petenta ........................................................................................ Art. 427
+Adossament dals custs en la procedura da meds legals ............. Art. 428
+
+3. chapitel Indemnisaziun e reparaziun
+1. secziun Persuna inculpada
+Pretensiuns ................................................................................. Art. 429
 Reducziun u refusaziun da l’indemnisaziun
 u da la reparaziun ....................................................................... Art. 430
 Mesiras repressivas applitgadas illegalmain .............................. Art. 431
 Dretgs envers l’accusader privat ed envers la persuna
 petenta ........................................................................................ Art. 432
 
-2. secziun: Accusader privat e terzas persunas
+2. secziun Accusader privat e terzas persunas
 Accusader privat ........................................................................ Art. 433
 Terzas persunas .......................................................................... Art. 434
 
-3. secziun: Disposiziuns spezialas
+3. secziun Disposiziuns spezialas
 Surannaziun ............................................................................... Art. 435
 Indemnisaziun e reparaziun en la procedura da meds legals ..... Art. 436
 
-11. titel: Vigur legala ed execuziun da las
-decisiuns penalas
-1. chapitel: Vigur legala
-Entrada ....................................................................................... Art. 437
-Constataziun .............................................................................. Art. 438
-
-2. chapitel: Execuziun da las decisiuns penalas
-Execuziun da chastis e da mesiras ............................................. Art. 439
-Arrest da segirezza ..................................................................... Art. 440
-Surannaziun da l’execuziun ....................................................... Art. 441
-Execuziun da decisiuns davart ils custs da procedura
-e davart ulteriuras prestaziuns finanzialas ................................. Art. 442
-Execuziun da las sentenzias penalas davart l’aspect civil ......... Art. 443
-Publicaziuns uffizialas ............................................................... Art. 444
-
-12. titel: Disposiziuns finalas
-1. chapitel: Disposiziuns executivas
-................................................................................................... Art. 445
-
-2. chapitel: Adattaziun da leschas
-Aboliziun e midada dal dretg vertent......................................... Art. 446
-Disposiziuns da coordinaziun .................................................... Art. 447
-
-3. chapitel: Disposiziuns transitoricas
-1. secziun: Disposiziuns generalas da procedura
-Dretg applitgabel ....................................................................... Art. 448
-Cumpetenza ............................................................................... Art. 449
 166
 
 Cudesch da procedura penala
 
 312.0
 
-2. secziun: Procedura principala d’emprima instanza
-e proceduras spezialas
+11. titel
+Vigur legala ed execuziun da las decisiuns penalas
+1. chapitel Vigur legala
+Entrada ........................................................................................Art. 437
+Constataziun ...............................................................................Art. 438
+
+2. chapitel Execuziun da las decisiuns penalas
+Execuziun da chastis e da mesiras ..............................................Art. 439
+Arrest da segirezza......................................................................Art. 440
+Surannaziun da l’execuziun ........................................................Art. 441
+Execuziun da decisiuns davart ils custs da procedura
+e davart ulteriuras prestaziuns finanzialas ..................................Art. 442
+Execuziun da las sentenzias penalas davart l’aspect civil ..........Art. 443
+Publicaziuns uffizialas ................................................................Art. 444
+
+12. titel Disposiziuns finalas
+1. chapitel Disposiziuns executivas
+....................................................................................................Art. 445
+
+2. chapitel Adattaziun da leschas
+Aboliziun e midada dal dretg vertent .........................................Art. 446
+Disposiziuns da coordinaziun .....................................................Art. 447
+
+3. chapitel Disposiziuns transitoricas
+1. secziun Disposiziuns generalas da procedura
+Dretg applitgabel ........................................................................Art. 448
+Cumpetenza ................................................................................Art. 449
+
+2. secziun
+Procedura principala d’emprima instanza e proceduras
+spezialas
 Proceduras principalas d’emprima instanza ...............................Art. 450
 Decisiuns giudizialas independentas e posteriuras .....................Art. 451
 Procedura contumaziala..............................................................Art. 452
 
-3. secziun: Procedura da meds legals
+3. secziun Procedura da meds legals
 Decisiuns prendidas avant l’entrada en vigur da
 questa lescha ...............................................................................Art. 453
 Decisiuns prendidas suenter l’entrada en vigur da
 questa lescha ...............................................................................Art. 454
 
-4. secziun: Protestas cunter mandats penals; procedura
-da plant penal privata
-Protestas cunter mandats penals .................................................Art. 455
-Procedura da plant penal privata ................................................Art. 456
-
-5. secziun: Disposiziun transitorica tar la midada
-dals 28 da settember 2012
-..................................................................................................Art. 456a
-
-4. chapitel: Referendum ed entrada en vigur
-....................................................................................................Art. 457
-
-Agiunta 1: Aboliziun e midada dal dretg vertent
-Agiunta 2: Disposiziuns da coordinaziun
-
 167
 
 312.0
 
-168
-
 Dretg da procedura penala
+
+4. secziun
+Protestas cunter mandats penals; procedura da plant
+penal privata
+Protestas cunter mandats penals ................................................ Art. 455
+Procedura da plant penal privata................................................ Art. 456
+
+5. secziun
+Disposiziun transitorica tar la midada
+dals 28 da settember 2012
+................................................................................................. Art. 456a
+
+4. chapitel Referendum ed entrada en vigur
+................................................................................................... Art. 457
+
+Aboliziun e midada dal dretg vertent
+................................................................................................. Agiunta 1
+
+Disposiziuns da coordinaziun
+................................................................................................. Agiunta 2
+
+168
