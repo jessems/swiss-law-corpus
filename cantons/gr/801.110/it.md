@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "801.110"
 title: "Raumplanungsverordnung für den Kanton Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/42197/it"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/42204/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7977"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sulla pianificazione territoriale del Cantone dei
 Grigioni (OPTC)
-del 24 maggio 2005 (stato 1 gennaio 2016)
+del 24 maggio 2005 (stato 1 luglio 2016)
 
 emanata dal Governo il 24 maggio 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 105 della legge sulla pianificazione territoriale2) del Cantone dei Grigioni
@@ -23,7 +23,8 @@ visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 105 della legge s
 Art. 1
 Dipartimento competente, Servizio
 1
-Il Dipartimento competente per il settore di pianificazione territoriale è il Dipartimento dell'economia pubblica e socialità (Dipartimento). *
+Il Dipartimento competente per il settore di pianificazione territoriale è il Dipartimento dell'economia pubblica e socialità (Dipartimento). Esso vigila sull'esecuzione
+della legislazione federale sulle abitazioni secondarie. *
 2
 Il Servizio cantonale per la pianificazione territoriale è l'Ufficio per lo sviluppo del
 territorio (Servizio).
@@ -548,6 +549,61 @@ merito alla ripartizione dei costi, notificando la decisione agli interessati. A
 5
 Per la scadenza, l'incasso e la dilazione di quote parti alle spese fanno stato le di sposizioni inerenti la procedura contributiva.
 
+4.5. DISPOSIZIONI ESECUTIVE DELLA LEGISLAZIONE
+FEDERALE SULLE ABITAZIONI SECONDARIE *
+Art. 35a *
+
+Edifici tipici del sito all'interno di zone edificabili
+1. Principio
+1
+Gli edifici tipici del sito ai sensi della legislazione federale sulle abitazioni secondarie in linea di principio vengono determinati nel quadro della procedura per l'ordinamento base comunale sulla base di un concetto globale sui siti caratteristici.
+Art. 35b *
+2. Eccezione
+1
+A titolo di eccezione, l'autorità competente per il rilascio della licenza edilizia può
+designare un edificio come tipico del sito se:
+a)
+l'edificio costituisce l'oggetto di una procedura per il rilascio della licenza edi lizia per la sua trasformazione o il cambiamento di destinazione a scopi abitativi;
+b)
+l'ordinamento base comunale deciso prima del 1° gennaio 2016 prevede già
+una regolamentazione di conservazione per l'edificio sulla base di un concetto
+globale sui siti caratteristici; e
+c)
+è stato sentito il Servizio monumenti dei Grigioni.
+2
+La designazione di edificio tipico del sito deve essere inserita nella licenza edilizia.
+Art. 35c *
+Edifici protetti all'intero di zone edificabili
+1
+Edifici sono considerati protetti ai sensi della legislazione federale sulle abitazioni
+secondarie se sono posti sotto protezione nell'ordinamento base comunale o in base
+alla legislazione sulla protezione dell'ambiente e del paesaggio.
+Art. 35d *
+Prescrizioni comuni
+1
+Progetti per trasformazioni o cambiamenti di destinazione di edifici tipici del sito o
+protetti sono sottoposti alla consulenza in materia di strutturazione.
+2
+Gli intenti edilizi devono essere resi noti all'autorità competente per il rilascio della
+licenza edilizia prima dell'elaborazione dei piani di progetto. Insieme al committente
+e alla consulenza in materia di strutturazione, questa stabilisce le disposizioni di pro tezione e di conservazione tenendo conto degli obiettivi di conservazione nonché
+dell'inventario degli edifici.
+
+13
+
+801.110
+3
+
+Prima di concedere la licenza edilizia, l'autorità competente per il rilascio della li cenza edilizia presenta i piani di progetto al Servizio monumenti dei Grigioni per
+una presa di posizione finale.
+Art. 35e *
+Prescrizioni cantonali o comunali più severe
+1
+Per quanto il Cantone non legiferi in merito, le competenze concesse al Cantone
+dalla legislazione federale sulle abitazioni secondarie riguardo all'emanazione di
+prescrizioni che limitano la realizzazione, la modifica o l'uso di abitazioni in modo
+più severo rispetto alla legislazione federale vengono trasferite ai comuni.
+
 5. Norme edilizie cantonali
 5.1. DEFINIZIONI E PROCEDURE DI MISURAZIONE
 Art. 36 *
@@ -579,15 +635,14 @@ SFc
 Quale superficie di piano computabile valgono le seguenti superfici:
 1.
 Superfici utili principali (SUP);
-2.
-Superfici utili secondarie (SUS), superfici di circolazione (SCIR) e superfici
-di costruzione (SC), nella misura in cui riguardino spazi posti oltre 1,60 m sopra il terreno di riferimento o sopra il terreno posto più in basso.
-
-13
+14
 
 801.110
-3
+2.
 
+Superfici utili secondarie (SUS), superfici di circolazione (SCIR) e superfici
+di costruzione (SC), nella misura in cui riguardino spazi posti oltre 1,60 m sopra il terreno di riferimento o sopra il terreno posto più in basso.
+3
 Non vengono computate:
 1.
 Tutte le superfici la cui altezza in luce è inferiore a 1,60 m;
@@ -631,6 +686,10 @@ misure massime, qualora ciò sia indispensabile per un uso abitativo adeguato ai
 4
 Alloggi per anziani possono essere utilizzati temporaneamente a scopi abitativi non
 agricoli, nel periodo in cui essi non vengono utilizzati.
+
+15
+
+801.110
 Art. 39
 Spazio abitativo temporaneo
 1
@@ -639,9 +698,6 @@ a)
 capanna sul maggese: 50 m² SUL
 b)
 capanna per i falciatori: 15 m² SUL
-14
-
-801.110
 c)
 capanna d'alpe e dei pastori: SUL sec. necessità
 2
@@ -690,17 +746,18 @@ g)
 pubblicità stradale,
 h)
 pubblicità non luminose con una superficie fino a 5 m2 applicate ad infrastrutture turistiche;
+
+16
+
+801.110
 7.
+
 iglu, tipi e simili per pernottamenti in aree sciistiche durante la stagione invernale oppure in fattorie da maggio ad ottobre, qualora non vengano installati
 impianti sanitari fissi;
 8.
 impianti per la strutturazione del giardino quali sentieri, posti in giardino, tende parasole, scale, focolari da giardino, biotopi, trogoli per piante, opere
 d'arte, aste, escluso al di fuori delle zone edificabili;
-15
-
-801.110
 9.
-
 installazioni pubblicitarie come insegne di ditte, vetrine, pubblicità luminose e
 cartelli indicatori con una superficie fino a 1,5 m²;
 10. impianti di ricezione satellitare per radio e televisione con una superficie fino
@@ -735,17 +792,17 @@ per la vendita di prodotti;
 2
 L'esenzione dall'obbligo della licenza edilizia non vale per progetti di costruzione
 previsti in zone di pericolo destinati ad ospitare persone e animali, nonché in generale per progetti di costruzione che potrebbero minacciare corsi d'acqua e biotopi palustri.
+
+17
+
+801.110
 3
+
 L'esenzione dall'obbligo della licenza edilizia non esonera dall'osservanza delle
 prescrizioni materiali e dalla richiesta di altre autorizzazioni. Qualora vi fossero indizi che con un progetto di costruzione che non necessita di una licenza potrebbero
 venire lese prescrizioni materiali, l'autorità edilizia comunale avvia d'ufficio, su richiesta del Servizio o su indicazione di terzi, la procedura per il rilascio della licenza
 edilizia.
-
-16
-
-801.110
 4
-
 Edifici e impianti ai sensi del capoverso 1 numeri 6, 7, 19, 21 e 22 devono essere
 eliminati dopo la scadenza della durata ammessa, quelli ai sensi del numero 14 dopo
 l'uso. La superficie utilizzata deve essere riportata allo stato originario. Le parti di
@@ -779,14 +836,15 @@ di particolare importanza per la caratteristica del sito e del paesaggio può es
 Alle domande di costruzione per progetti di costruzione in zone di pericolo deve
 essere allegata una decisione dell'Assicurazione fabbricati del Cantone dei Grigioni
 relativa all'esame preliminare.
+
+18
+
+801.110
 4
+
 In caso di modifiche di edifici e impianti già esistenti, nonché di piani approvati,
 dai piani deve risultare evidente lo stato dei relativi elementi strutturali prima e dopo
 la modifica (esistente: grigio/nero; nuovo: rosso; demolizione: giallo).
-
-17
-
-801.110
 Art. 43
 Modine
 1
@@ -823,14 +881,14 @@ nota anche nel Foglio ufficiale cantonale.
 3
 La pubblicazione deve contenere indicazioni riguardo al committente, all'ubicazione del progetto di costruzione, alle zone di utilizzazione e agli inventari federali inte ressati secondo la legislazione in materia di protezione della natura e del paesaggio,
 alla durata e al luogo dell'esposizione, nonché alla possibilità d'opposizione.
+19
+
+801.110
 4
+
 Opposizioni devono essere inoltrate al comune durante il periodo dell'esposizione.
 Ai richiedenti deve essere data facoltà di prendere posizione in forma scritta entro 20
 giorni in merito a opposizioni.
-
-18
-
-801.110
 Art. 46
 Decisione edilizia
 1
@@ -872,8 +930,7 @@ Art. 49
 1
 Una volta inoltrati tutti i documenti il Servizio decide in merito alla domanda EFZ
 e ad eventuali opposizioni e rilascia il permesso EFZ, a condizione che siano soddisfatti i presupposti legali. In caso contrario esso respinge la domanda EFZ.
-
-19
+20
 
 801.110
 2
@@ -921,7 +978,7 @@ presa una decisione divergente.
 Per il resto fanno stato le disposizioni sulla procedura per il rilascio della licenza
 edilizia.
 
-20
+21
 
 801.110
 6.3. COORDINAMENTO
@@ -963,7 +1020,7 @@ la domanda EFZ.
 Per il resto fanno stato le prescrizioni sulla procedura per il rilascio della licenza
 edilizia.
 
-21
+22
 
 801.110
 6.3.2. Coordinamento delle decisioni
@@ -1004,7 +1061,7 @@ al Servizio mediante una presa di posizione provvisoria.
 2
 Qualora il Servizio ritenga soddisfatti i presupposti per il rilascio del permesso
 EFZ, esso svolge, insieme all'autorità interessata, un colloquio di conciliazione.
-22
+23
 
 801.110
 3
@@ -1047,7 +1104,7 @@ per l'autorizzazione supplementare. Essa controlla almeno la modinatura ed i pun
 fissi altimetrici. Allacciamenti ad impianti di approvvigionamento e di smaltimento
 pubblici vengono controllati prima della copertura.
 
-23
+24
 
 801.110
 2
@@ -1081,9 +1138,6 @@ Se l'autorità competente constata una violazione delle norme edilizie materiali
 corso dell'esame della domanda di costruzione inoltrata a posteriori, rispettivamente
 della domanda EFZ, essa dà l'avvio ad una procedura per il ripristino dello stato le gale e ad una procedura di contravvenzione.
 
-24
-
-801.110
 7. Disposizioni finali
 Art. 62
 Entrata in vigore, abrogazione del diritto previgente
@@ -1139,6 +1193,13 @@ Decisione
 23.06.2015
 30.06.2015
 30.06.2015
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
 
 26
 
@@ -1176,6 +1237,13 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Elemento
 atto normativo
@@ -1211,6 +1279,13 @@ Art. 11 cpv. 3
 Art. 11 cpv. 4
 Art. 5
 Art. 6
+Art. 1 cpv. 1
+Titolo 4.5.
+Art. 35a
+Art. 35b
+Art. 35c
+Art. 35d
+Art. 35e
 
 Cambiamento
 prima versione
@@ -1246,6 +1321,13 @@ modifica
 modifica
 abrogazione
 abrogazione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2006, 4299
@@ -1277,6 +1359,13 @@ Rimando AGS
 2015-019
 2015-021
 2015-021
+2016-011
+2016-011
+2016-011
+2016-011
+2016-011
+2016-011
+2016-011
 
 801.110
 
@@ -1284,6 +1373,7 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 1 cpv. 1
+Art. 1 cpv. 1
 Art. 4 cpv. 3
 Art. 5
 Art. 5 cpv. 2
@@ -1312,6 +1402,12 @@ Art. 31 cpv. 4
 Art. 32 cpv. 2
 Art. 33 cpv. 2
 Art. 35 cpv. 3
+Titolo 4.5.
+Art. 35a
+Art. 35b
+Art. 35c
+Art. 35d
+Art. 35e
 Art. 36
 Art. 37
 Art. 37a
@@ -1319,6 +1415,7 @@ Art. 37a
 Decisione
 24.05.2005
 24.10.2006
+31.05.2016
 23.06.2015
 30.06.2015
 23.06.2015
@@ -1347,6 +1444,12 @@ Decisione
 12.12.2006
 12.12.2006
 12.12.2006
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
 13.09.2011
 13.09.2011
 13.09.2011
@@ -1354,6 +1457,7 @@ Decisione
 Entrata in vigore
 01.11.2005
 01.01.2007
+01.07.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1382,6 +1486,12 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2007
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 01.10.2011
 01.10.2011
 01.10.2011
@@ -1390,10 +1500,10 @@ Cambiamento
 prima versione
 modifica
 modifica
-abrogazione
 modifica
 abrogazione
 modifica
+abrogazione
 modifica
 modifica
 modifica
@@ -1417,12 +1527,20 @@ modifica
 modifica
 modifica
 modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 revisione totale
 revisione totale
 introduzione
 
 Rimando AGS
 2006, 4299
+2016-011
 2015-019
 2015-021
 2015-019
@@ -1451,6 +1569,12 @@ Rimando AGS
 2006, 5031
 2006, 5031
 2006, 5031
+2016-011
+2016-011
+2016-011
+2016-011
+2016-011
+2016-011
 -
 
 27
