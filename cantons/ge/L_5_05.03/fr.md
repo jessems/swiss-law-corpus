@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.03"
 title: "Règlement sur les chantiers"
 lang: "fr"
-version: "2015-08-26"
-source: "https://www.lexfind.ch/tolv/177160/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/177161/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31576"
 format: "pdf"
 ---
@@ -375,8 +375,8 @@ recours à des bâches, à des filets, ou à l’arrosage.
 
 Art. 41 Lunettes
 1 Le port de lunettes de protection est obligatoire lors de tous travaux dangereux pour les yeux, notamment taille de pierre,
-soudure, nettoyage mécanique des plateaux.(19)
 
+soudure, nettoyage mécanique des plateaux.(19)
 2 L’entreprise doit fournir les lunettes en bon état, en exiger le port effectif et le contrôler le plus souvent possible.
 Art. 42 Masque
 Le port d’un masque approprié fourni par l’entreprise est obligatoire lors de tout travail malsain tel que sablage, peinture au
@@ -435,8 +435,8 @@ Art. 49 Généralités
 
 2 Les échelles verticales et les échelles de corde ou de câbles sont interdites, de même que les cordes à nœuds. Les échelles
 ne peuvent être utilisées comme poste de travail que dans des circonstances où le niveau de risque est faible et où les
-autres moyens de protection ne peuvent être utilisés.(21)
 
+autres moyens de protection ne peuvent être utilisés.(21)
 3 Les échelles de lattes ou de planches clouées sont interdites, sauf si elles sont appuyées sur toute leur longueur (échelles
 
 de couvreur) et fortement amarrées.
@@ -448,8 +448,8 @@ niveau desservi de 1 m(10) au moins ou être prolongées par un montant de même
 
 Art. 50 Echelles d’échafaudage
 1 Les échelles d’accès aux ponts d’un échafaudage doivent chevaucher et un palier de protection doit être aménagé à
-
 chaque étage.
+
 2 Les échelles inclinées, fixées latéralement à un échafaudage, sont assimilées aux échelles chevauchées. Elles doivent être
 
 supportées par un dispositif solide, fixées à chaque perche ou montant de l’échafaudage et munies d’un garde-corps du côté
@@ -573,6 +573,7 @@ Casque de protection(17)
 3 Le port du casque est obligatoire.(9)
 
 Art. 62 Chute de matériaux(17)
+
 1 Il est interdit, lors de démolitions, de travailler sans protection les uns au-dessous des autres.
 
 2 De solides auvents de protection inclinés à 45° débordant d’au moins 1,50 m du nu de la façade doivent être placés tout le
@@ -646,7 +647,6 @@ qui s’y rapportent.
 [Art. 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91](19)
 
 Chapitre III Echafaudages
-
 Section 1 Généralités
 Art. 92(19) Echafaudages obligatoires
 Des échafaudages, conformes aux prescriptions de l’ordonnance sur les travaux de construction, sont prescrits pour tout
@@ -721,9 +721,9 @@ Art. 102 Ponts montants
 1,20 m.
 
 Art. 103 Passage entre échafaudages
+
 Le passage d’un échafaudage à l’autre ne doit se faire que par un pont d’accès solidement fixé. L’emploi de plateaux volants
 est interdit.
-
 Art. 104 Platelage
 Le platelage des échafaudages doit être jointif. Il est interdit de poser des plateaux en bascule.
 Art. 105 Plateaux chevauchés
@@ -912,8 +912,8 @@ Art. 135 Hauteur
 Le pont supérieur ne doit pas se trouver à plus de 1,80 m au-dessous de la corniche. Cette hauteur doit être réduite à 1 m
 lorsque le pont est utilisé par des ferblantiers ou charpentiers. (Voir croquis art. 55.)
 Art. 136 Plateaux
-Les plateaux doivent être parfaitement jointifs sur toute la largeur du pont. Ils doivent chevaucher au droit des appuis
 
+Les plateaux doivent être parfaitement jointifs sur toute la largeur du pont. Ils doivent chevaucher au droit des appuis
 (consoles, boulins) et les dépasser de 20 cm au moins.
 
 § 2 Echafaudages à boulins(19)
@@ -1029,8 +1029,8 @@ Epaisseur : 3,5 4
 2 Les plateaux doivent être parfaitement jointifs sur toute la surface du pont. Ils doivent chevaucher au droit des appuis et
 les dépasser de 20 cm au moins.
 3 Le platelage doit être fixé de manière à ne pas pouvoir glisser pendant l’usage ou le déplacement de l’échafaudage.
-Art. 143 Garde-corps
 
+Art. 143 Garde-corps
 Des garde-corps réglementaires doivent être solidement fixés sur tout le pourtour des ponts de travail.
 Art. 144(19) Echelles
 Dès que la hauteur du pont de travail atteint 2 m, une échelle d’accès oblique doit être incorporée à l’intérieur de
@@ -2026,7 +2026,10 @@ l’office de contrôle des Services industriels de Genève.
 Chapitre VIII Explosifs et liquides inflammables
 Art. 328 Explosifs
 1 L’utilisation d’explosifs est subordonnée à une autorisation du département de la sécurité et de l’économie(28).
-2 Les formules de demande d’autorisation peuvent être obtenues dans les postes de gendarmerie.
+
+2 Les formules de demande d’autorisation peuvent être obtenues auprès du service des armes, explosifs et autorisations de
+la police.(30)
+
 Liquides inflammables
 
 3 Le dépôt et l’utilisation de liquides inflammables sont subordonnés à une autorisation du département(23).
@@ -2054,8 +2057,8 @@ Art. 333 Accident de chantier
 1 Tout accident de chantier qui provoque un décès ou appelle l’intervention d’un médecin ou l’évacuation d’un blessé doit être
 immédiatement annoncé par téléphone à la police et au service d’inspection des chantiers(25).
 2 Aucune modification ne doit être apportée à l’état des lieux avant que l’enquête et les constatations techniques aient pu
-être faites, sous réserve des mesures destinées à porter secours aux victimes.
 
+être faites, sous réserve des mesures destinées à porter secours aux victimes.
 3 Tout dégât matériel important avec ou sans victime doit être également annoncé au service d’inspection des
 chantiers(25).(11)
 
@@ -2315,3 +2318,9 @@ a. : 43/4, section 6 du chap. II, 76-91, paragraphes 1-2 de la section 2 du chap
 19.08.2015
 
 26.08.2015
+
+30. n.t. : 328/2
+
+15.06.2016
+
+01.07.2016
