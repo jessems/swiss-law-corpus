@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 153.100"
 title: "Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung"
 lang: "de"
-version: "2013-11-14"
-source: "https://www.lexfind.ch/tolv/21268/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/21270/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4847"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ RiE 153.100
 
 Reglement über die Organisation des Gemeinderats und der
 Gemeindeverwaltung (Organisationsreglement, OgR)
-Vom 17. Dezember 2002 (Stand 14. November 2013)
+Vom 17. Dezember 2002 (Stand 1. Juli 2016)
 Der Gemeinderat Riehen,
 gestützt auf § 23, § 24 Abs. 3 lit. e und g sowie § 28 der Gemeinde ordnung der Einwohnergemeinde Riehen vom 27. Februar 2002 1), das
 nachstehende Reglement über die Organisation des Gemeinderats
@@ -112,24 +112,20 @@ c)
 unterbreitet er dem Einwohnerrat weitere Vorlagen und Berichte sowie Antworten auf politische Vorstösse,
 d)
 steuert er in Konkretisierung der Leistungsaufträge die Tätigkeit der Gemeindeverwaltung durch jährliche Leistungsvereinbarungen (§ 34),
-e) 8) legt er auf Antrag der Gemeindeverwalterin oder des
-Gemeindeverwalters die Gliederung der Gemeindeverwaltung in Abteilungen und Stabsfunktionen fest und bestimmt
-die Stellvertretung der Gemeindeverwalterin oder des
-Gemeindeverwalters,
-f)
+e) 8) legt er auf Antrag der Verwaltungsleiterin oder des Verwaltungsleiters die Gliederung der Gemeindeverwaltung in Abteilungen und Stabsstellen fest und bestimmt die Stellvertretung der Verwaltungsleiterin oder des Verwaltungsleiters sowie der Generalsekretärin oder des Generalsekretärs,
+f) 9)
 entscheidet er über die Schaffung, Änderung und Aufhebung
-der Stellen der Gemeindeverwalterin oder des Gemeindeverwalters, der Abteilungsleitenden und der Stabsfunktionen,
-g)
-weist er den Abteilungsleitenden die Verantwortung für eine
-oder mehrere Produktgruppen zu,
+der Stellen der Verwaltungsleiterin oder des Verwaltungsleiters, der Generalsekretärin oder des Generalsekretärs sowie
+der Abteilungsleitenden und der Leitungen der Stabsstellen,
 1
 
 § 3 samt Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
 2013).
 § 5 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
 8)
-§ 5 Abs. 2 lit. e in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
-2013).
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+9)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
 6)
 
 7)
@@ -140,9 +136,11 @@ Organisationsreglement
 
 RiE 153.100
 
-h) 9)
+g)
 
-sorgt er für ein Risikomanagement und ein internes Kontrollsystem (IKS) in der Gemeindeverwaltung, wertet die an ihn
+weist er den Abteilungsleitenden die Verantwortung für eine
+oder mehrere Produktgruppen zu,
+h) 10) sorgt er für ein Risikomanagement und ein internes Kontrollsystem (IKS) in der Gemeindeverwaltung, wertet die an ihn
 gerichteten Controllingberichte aus und erlässt die erforderlichen Richtlinien und Beschlüsse,
 i)
 bestimmt er die Informationspolitik der Gemeinde.
@@ -150,15 +148,16 @@ bestimmt er die Informationspolitik der Gemeinde.
 Er nimmt weitere Zuständigkeiten wahr, die ihm Ordnungen oder
 Reglemente der Gemeinde Riehen oder das übergeordnete Recht zuweisen.
 4
-Er kann einzelne Aufgaben an ein Gemeinderatsmitglied delegieren. 10)
+Er kann einzelne Aufgaben an ein Gemeinderatsmitglied delegieren. 11)
 § 6.
 
 Handeln im Zuständigkeitsbereich der Gemeindeverwaltung
 
 Der Gemeinderat kann in Ausnahmesituationen oder im Rahmen
 seiner Aufsicht über die Gemeindeverwaltung auf Antrag eines seiner
-Mitglieder oder der Gemeindeverwalterin oder des Gemeindeverwalters in Angelegenheiten handeln, für die nach diesem Reglement die
-Gemeindeverwaltung zuständig ist. 11)
+Mitglieder, der Verwaltungsleiterin oder des Verwaltungsleiters oder
+der Generalsekretärin oder des Generalsekretärs in Angelegenheiten
+handeln, für die nach diesem Reglement die Gemeindeverwaltung zuständig ist. 12)
 2
 Sofern es sich nicht um eine besonders dringliche Angelegenheit
 handelt, holt er vorgängig die Stellungnahme der betroffenen Verwaltungsstellen ein.
@@ -170,7 +169,7 @@ bereits begründet worden sind.
 
 § 7.
 
-Gemeindepräsidium und Stellvertretung 12)
+Gemeindepräsidium und Stellvertretung 13)
 
 Die Gemeindepräsidentin oder der Gemeindepräsident
 a)
@@ -184,21 +183,21 @@ Gemeindeverwaltung in der Vorbereitung von Entscheiden
 d)
 bereitet die Entscheide des Gemeinderats vor, die sich keinem Geschäftskreis zuordnen lassen.
 2
-Bei Abwesenheit der Gemeindepräsidentin oder des Gemeindepräsidenten führt die Vizepräsidentin oder der Vizepräsident die Geschäfte gemäss Abs. 1. 13)
+Bei Abwesenheit der Gemeindepräsidentin oder des Gemeindepräsidenten führt die Vizepräsidentin oder der Vizepräsident die Geschäfte gemäss Abs. 1. 14)
 1
 
 § 5 Abs. 2 lit. h in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
 2013).
 § 5 Abs. 4 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-11)
-§ 6 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
 12)
-§ 7 Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
 13)
+§ 7 Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+14)
 § 7 Abs. 2 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-9)
-
 10)
+
+11)
 
 3
 
@@ -209,7 +208,7 @@ Riehen: Einwohnergemeinde
 
 Mitglieder des Gemeinderats
 
-Die Mitglieder des Gemeinderats nehmen ihre politische Verantwortung in Abstimmung mit den für die betreffende Produktgruppe fachverantwortlichen Abteilungsleitenden für das Produkt und die entsprechenden Kosten wahr. 14)
+Die Mitglieder des Gemeinderats nehmen ihre politische Verantwortung in Abstimmung mit den für die betreffende Produktgruppe fachverantwortlichen Abteilungsleitenden für das Produkt und die entsprechenden Kosten wahr. 15)
 a)
 …
 b)
@@ -219,7 +218,7 @@ c)
 d)
 …
 2
-Insbesondere erfüllen sie folgende Aufgaben: 15)
+Insbesondere erfüllen sie folgende Aufgaben: 16)
 a)
 Sie bereiten die Entscheide des Gemeinderats in ihrem Geschäftskreis vor, indem sie bei der Erarbeitung der Planungen, Leistungsaufträge, Leistungsberichte und weiterer Vorlagen an den Einwohnerrat sowie der Leistungsvereinbarungen, der Controllingberichte und weiterer Geschäfte ihre politische Sicht einbringen und im Gemeinderat die entsprechenden Anträge vertreten.
 b)
@@ -230,9 +229,9 @@ erläutern bei Bedarf der fachverantwortlichen Abteilungsleitung die sie betreff
 d)
 Sie nehmen die Zuständigkeiten wahr, die ihnen durch Leistungsvereinbarungen oder Gemeinderatsbeschluss zugewiesen werden.
 3
-Bei Abwesenheit vertreten sie sich gegenseitig. 16)
+Bei Abwesenheit vertreten sie sich gegenseitig. 17)
 4
-Können sich das zuständige Mitglied des Gemeinderats und die fachverantwortliche Abteilungsleitung in der Vorbereitung eines Geschäfts für den Gemeinderat oder bei einer Vollzugsaufgabe nicht einigen, werden dem Gemeinderat beide Auffassungen zur Beschlussfassung unterbreitet. 17)
+Können sich das zuständige Mitglied des Gemeinderats und die fachverantwortliche Abteilungsleitung in der Vorbereitung eines Geschäfts für den Gemeinderat oder bei einer Vollzugsaufgabe nicht einigen, werden dem Gemeinderat beide Auffassungen zur Beschlussfassung unterbreitet. 18)
 1
 
 1.3 Einberufung der Sitzungen, Verfahren
@@ -249,13 +248,13 @@ Sitzung verlangen.
 § 8 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013);
 lit. a bis d aufgehoben durch denselben GB.
 § 8 Abs. 2 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-16)
-§ 8 Abs. 3 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
 17)
+§ 8 Abs. 3 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+18)
 § 8 Abs. 4 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-14)
-
 15)
+
+16)
 
 4
 
@@ -264,7 +263,7 @@ Organisationsreglement
 RiE 153.100
 
 Die Einladung, die Traktandenliste und die Unterlagen zu den einzelnen Geschäften sollen in der Regel am vierten Tage vor der Sitzung
-im Besitz der Mitglieder des Gemeinderats sein. 18)
+im Besitz der Mitglieder des Gemeinderats sein. 19)
 3
 
 § 10.
@@ -272,16 +271,14 @@ im Besitz der Mitglieder des Gemeinderats sein. 18)
 Teilnahme weiterer Personen
 
 Neben den Mitgliedern des Gemeinderats nehmen an den Ratssitzungen teil
-a)
-die Gemeindeverwalterin oder der Gemeindeverwalter,
-b)
-die Sekretärin oder der Sekretär für die Protokollführung.
+a) 20) die Verwaltungsleiterin oder der Verwaltungsleiter,
+b) 21) die Generalsekretärin oder der Generalsekretär.
 2
 Der Gemeinderat kann Mitglieder der Geschäftsleitung und weitere
 Fachpersonen der Gemeindeverwaltung zur Teilnahme an den Sitzungen einladen. Der Gemeinderat entscheidet situativ, ob sie den Beratungen des Gemeinderats beiwohnen. Der Beschlussfassung wohnen
-sie nur im Ausnahmefall bei. 19)
+sie nur im Ausnahmefall bei. 22)
 3
-Bei Bedarf können externe Personen für Informationen und Auskünfte beigezogen werden. An der internen Beratung und Beschlussfassung des Gemeinderats wohnen sie in der Regel nicht bei. 20)
+Bei Bedarf können externe Personen für Informationen und Auskünfte beigezogen werden. An der internen Beratung und Beschlussfassung des Gemeinderats wohnen sie in der Regel nicht bei. 23)
 1
 
 § 11.
@@ -290,7 +287,7 @@ Traktandenliste
 
 Die Gemeindepräsidentin oder der Gemeindepräsident erstellt die
 Traktandenliste unter Berücksichtigung der Anträge der Mitglieder
-des Gemeinderats und der Gemeindeverwalterin oder des Gemeindeverwalters.
+des Gemeinderats, der Verwaltungsleiterin oder des Verwaltungsleiters oder der Generalsekretärin oder des Generalsekretärs. 24)
 2
 Ein Geschäft kann auf die Traktandenliste gesetzt werden, wenn
 a)
@@ -316,36 +313,41 @@ Abwesende Mitglieder des Gemeinderats werden über die gefassten
 Beschlüsse nach Abs. 2 unverzüglich informiert.
 1
 
-§ 13.
-
-Summarische Geschäfte
-
-Die Gemeindepräsidentin oder der Gemeindepräsident kann Geschäfte als summarische Geschäfte auf die Traktandenliste setzen.
-1
-
 § 9 Abs. 3 geändert durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+22)
 § 10 Abs. 2 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-20)
+23)
 § 10 Abs. 3 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-18)
+24)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
 19)
+
+20)
+21)
 
 5
 
 RiE 153.100
+§ 13.
 
 Riehen: Einwohnergemeinde
 
+Summarische Geschäfte
+
+Die Gemeindepräsidentin oder der Gemeindepräsident kann Geschäfte als summarische Geschäfte auf die Traktandenliste setzen.
+2
 Summarische Geschäfte gelten als beschlossen, wenn kein Mitglied
 des Gemeinderats dazu eine Beratung verlangt.
-2
+1
 
 § 14.
 
 Sitzungsleitung, Beschlussfassung
 
 Die Gemeindepräsidentin oder der Gemeindepräsident, bei Abwesenheit die Vizepräsidentin oder der Vizepräsident oder ein durch den
-Gemeinderat bezeichnetes Mitglied, leitet die Sitzungen. 21)
+Gemeinderat bezeichnetes Mitglied, leitet die Sitzungen. 25)
 2
 Der Gemeinderat kann gültig beschliessen, wenn mindestens vier
 Mitglieder anwesend sind.
@@ -395,18 +397,14 @@ d)
 das Ergebnis der Abstimmungen und Wahlen,
 e)
 die gefassten Beschlüsse,
-f) 22) bei Bedarf Erwägungen zur Beschlussfassung.
+f) 26) bei Bedarf Erwägungen zur Beschlussfassung.
 3
 Jedes Mitglied des Gemeinderats hat das Recht, seine von einem Beschluss der Mehrheit abweichende Meinung begründet zu Protokoll
 zu geben.
-4
-Der Gemeinderat genehmigt das Protokoll an der nächsten Sitzung.
-Änderungen und Ergänzungen werden im Protokoll dieser Sitzung
-vermerkt.
 1
 
-21)
-22)
+25)
+26)
 
 6
 
@@ -416,16 +414,21 @@ vermerkt.
 
 Organisationsreglement
 
-§ 18.
-
 RiE 153.100
+
+Der Gemeinderat genehmigt das Protokoll an der nächsten Sitzung.
+Änderungen und Ergänzungen werden im Protokoll dieser Sitzung
+vermerkt.
+4
+
+§ 18.
 
 Ausserordentliche Beschlussfassung
 
 Der Gemeinderat kann ausnahmsweise ohne Sitzung im Rahmen einer Telefonkonferenz, per E-Mail oder in ähnlicher Weise beschliessen, wenn kein Mitglied des Gemeinderats dagegen Einspruch erhebt.
 2
 Die ausserordentliche Beschlussfassung wird in der nachfolgenden
-Sitzung validiert. 23)
+Sitzung validiert. 27)
 1
 
 2. Kommissionen
@@ -458,7 +461,7 @@ ihren Auftrag erfüllt haben oder wenn auf ihre Tätigkeit verzichtet
 werden kann.
 4bis
 Die Kommissionssitzungen sind nicht öffentlich. Ihre Protokolle
-sind unter Vorbehalt der Bestimmungen des Informations- und Datenschutzgesetzes nicht öffentlich zugänglich. 24)
+sind unter Vorbehalt der Bestimmungen des Informations- und Datenschutzgesetzes nicht öffentlich zugänglich. 28)
 5
 Im Übrigen gelten für die Kommissionen sinngemäss die Bestimmungen über den Gemeinderat, soweit dieses Reglement oder andere
 Vorschriften nichts anderes vorsehen.
@@ -466,41 +469,37 @@ Vorschriften nichts anderes vorsehen.
 
 § 20.
 
-Information des Gemeinderats und der Gemeindeverwaltung 25)
+Information des Gemeinderats und der Gemeindeverwaltung 29)
 
 Die Sekretariate der Kommissionen bringen dem Gemeinderat und
-den zuständigen Mitgliedern der Geschäftsleitung sowie Fachpersonen der Gemeindeverwaltung die Sitzungsprotokolle zur Kenntnis. 26)
-2
-Vorbehalten bleiben abweichende Regelungen im Einsetzungsbeschluss oder gemäss anderweitigen Vorschriften. 27)
-a)
-…
+den zuständigen Mitgliedern der Geschäftsleitung sowie Fachpersonen der Gemeindeverwaltung die Sitzungsprotokolle zur Kenntnis. 30)
 1
 
 § 18 Abs. 2 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
 § 19 Abs. 4bis eingefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
 § 20 Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-26)
+30)
 § 20 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
 27)
-§ 20 Abs. 2 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013);
-lit. a und b aufgehoben durch denselben GB.
-23)
-24)
-25)
+28)
+29)
 
 7
 
 RiE 153.100
-3
-
-b)
-… 28)
-
-§ 21. 29)
 
 Riehen: Einwohnergemeinde
 
+Vorbehalten bleiben abweichende Regelungen im Einsetzungsbeschluss oder gemäss anderweitigen Vorschriften. 31)
+a)
 …
+b)
+…
+3
+… 32)
+2
+
+§ 21. 33)
 
 Entschädigung
 
@@ -526,7 +525,7 @@ Die Verantwortungen für Produkte und Kostenstellen werden klar
 zugewiesen.
 1
 
-§ 23. 30)
+§ 23. 34)
 
 Produktgruppen- und Produktverantwortung
 
@@ -538,7 +537,25 @@ zuständigen Mitglied des Gemeinderats erbracht werden.
 Sie planen die Aufgabenerfüllung gemäss Abs. 1, bestellen die Ausführung der Arbeiten bei den internen und externen Leistungserbringern und überprüfen regelmässig das Ergebnis, insbesondere hinsichtlich Qualität und Kosten.
 1
 
+§ 20 Abs. 2 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013);
+lit. a und b aufgehoben durch denselben GB.
+§ 20 Abs. 3 aufgehoben durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+33)
+§ 21 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+34)
+§ 23 samt Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
+2013).
+31)
+
+32)
+
+8
+
+Organisationsreglement
+
 § 24.
+
+RiE 153.100
 
 Kostenstellenverantwortung
 
@@ -549,60 +566,98 @@ Sie tätigen die erforderlichen Ausgaben und internen Beschaffungen
 im Rahmen der ihnen zur Verfügung gestellten Mittel.
 1
 
-28)
-29)
-30)
-
-8
-
-§ 20 Abs. 3 aufgehoben durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-§ 21 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-§ 23 samt Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
-2013).
-
-Organisationsreglement
-
-RiE 153.100
-
 3.2 Zuständigkeiten
 § 25.
 
-Gemeindeverwalterin oder Gemeindeverwalter
+Verwaltungsleiterin oder Verwaltungsleiter 35)
 
-Die Gemeindeverwalterin oder der Gemeindeverwalter
+Die Verwaltungsleiterin oder der Verwaltungsleiter 36)
 a)
 leitet die Gemeindeverwaltung,
-b)
-führt die Abteilungsleitenden und die Stabsfunktionen und
-steht der Geschäftsleitung vor,
+b) 37) führt die Abteilungsleitenden und die Leitungen der Stabsstellen Controlling und Personal und steht der Geschäftsleitung vor,
 c)
 vertritt den Gemeinderat gegenüber der Gemeindeverwaltung und sorgt dafür, dass die Entscheide des Gemeinderats
 ausgeführt werden,
 d)
 vertritt die Gemeindeverwaltung gegenüber dem Gemeinderat und nimmt mit beratender Stimme und Antragsrecht an
 dessen Sitzungen teil,
-e) 31) koordiniert die abteilungs- und produktgruppenübergreifenden Massnahmen und Tätigkeiten, namentlich in Bezug auf
+e) 38) koordiniert die abteilungs- und produktgruppenübergreifenden Massnahmen und Tätigkeiten, namentlich in Bezug auf
 die Leistungserbringung, die Planung, die Berichterstattung
-und die Kommunikation,
-f) 32) stellt ein Internes Kontrollsystem sicher,
+sowie die Kommunikation nach innen,
+f) 39) stellt ein Internes Kontrollsystem sicher,
 g)
 stellt sicher, dass die Abteilungsleitenden die Organisation ihrer Abteilung zweckmässig festlegen und die Zuständigkeiten
 eindeutig und umfassend zuweisen.
 2
-Die Gemeindeverwalterin oder der Gemeindeverwalter bezieht die
-Geschäftsleitung in die Entscheidfindung mit ein.
+Die Verwaltungsleiterin oder der Verwaltungsleiter bezieht die Geschäftsleitung in die Entscheidfindung mit ein. 40)
 3
-Soweit erforderlich kann sie oder er den Abteilungsleitenden und
-den Stabsmitarbeitenden im Bereich der Organisation einschliesslich
-der Zuweisung von Zuständigkeiten oder der Personalführung Weisungen erteilen. 33)
+Soweit erforderlich kann sie oder er der Generalsekretärin oder dem
+Generalsekretär, den Abteilungsleitenden und den Leitungen der
+Stabsstellen Personal und Controlling im Bereich der Organisation
+einschliesslich der Zuweisung von Zuständigkeiten oder der Personalführung Weisungen erteilen. 41)
 1
+
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+38)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+39)
+§ 25 Abs. 1 lit. f in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
+2013).
+40)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+41)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+35)
+36)
+37)
+
+9
+
+RiE 153.100
+§ 25a 42)
+1
+
+Riehen: Einwohnergemeinde
+
+Generalsekretärin oder Generalsekretär
+
+Die Generalsekretärin oder der Generalsekretär
+a)
+führt die Stabsstellen Recht, Kommunikation und Zentralsekretariat sowie den Ratsdienst des Einwohnerrats,
+b)
+sorgt für die Planung, Koordination und Kontrolle der Geschäfte des Gemeinderats und führt das Protokoll der
+Gemeinderatssitzungen,
+c)
+nimmt mit beratender Stimme und Antragsrecht an den Sitzungen des Gemeinderats teil und sorgt für die korrekten
+Verfahrensabläufe,
+d)
+ist verantwortlich für die Planung der Geschäfte des Einwohnerrats in Zusammenarbeit mit dem Ratsbüro und dem Ratsdienst des Einwohnerrats,
+e)
+organisiert das Protokollwesen für die Behörden,
+f)
+sorgt an der Schnittstelle zwischen Verwaltung und Behörden
+für die fristgerechte Erledigung der parlamentarischen Vorstösse,
+g)
+informiert im Zusammenhang mit den Geschäften des
+Gemeinderats und des Einwohnerrats die Geschäftsleitung,
+h)
+stellt zusammen mit der Stabsstelle Kommunikation sowie
+der Abteilungsleitung Publikums- und Behördendienste und
+in Absprache mit der Verwaltungsleiterin oder dem Verwaltungsleiter sowie den übrigen Abteilungsleitenden und Stabsstellen eine zweckmässige Kommunikationsstrategie sicher,
+i)
+koordiniert und steuert für den Gemeinderat die Behördenkommunikation,
+j)
+stellt in Zusammenarbeit mit der Stabsstelle Recht, der Verwaltungsleiterin oder dem Verwaltungsleiter sowie den Abteilungsleitenden und übrigen Stabsstellen die Aktualisierung
+der kommunalen Gesetzgebung sicher.
 
 § 26.
 
 Abteilungsleitende
 
 Die Abteilungsleitenden sorgen in ihrer Funktion als Produktgruppenverantwortliche zusammen mit ihren Mitarbeitenden für die Planung und den Vollzug der Gemeindeleistungen in dem ihnen zugewiesenen Politikbereich. Die Aufgabenerfüllung richtet sich nach den
-Vorgaben aus Gesetz, Leistungsauftrag und internen Leistungsvereinbarungen. 34)
+Vorgaben aus Gesetz, Leistungsauftrag und internen Leistungsvereinbarungen. 43)
 a)
 …
 b)
@@ -611,87 +666,16 @@ c)
 …
 2
 In ihrer Funktion als Kostenstellenverantwortliche erbringen sie zusammen mit den ihrer Abteilung zugeordneten Mitarbeitenden die
-bestellten Leistungen im Rahmen der verfügbaren Ressourcen. 35)
+bestellten Leistungen im Rahmen der verfügbaren Ressourcen. 44)
 1
 
-§ 25 Abs. 1 lit. e in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
-2013).
-§ 25 Abs. 1 lit. f in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
-2013).
-33)
-§ 25 Abs. 3 geändert durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-34)
+Eingefügt am 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
 § 26 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013);
 lit. a bis c aufgehoben durch denselben GB.
-35)
+44)
 § 26 Abs. 2 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-31)
-
-32)
-
-9
-
-RiE 153.100
-
-Riehen: Einwohnergemeinde
-
-Sie legen nach Rücksprache mit der Gemeindeverwalterin oder dem
-Gemeindeverwalter die Organisation ihrer Abteilung fest und bestimmen eindeutig und umfassend die Zuständigkeiten, namentlich die
-Produkt- und die Kostenstellenverantwortung. 36)
-4
-Sie führen ihre Abteilungen nach den Führungsgrundsätzen des
-Gemeinderats. 37)
-3
-
-§ 27.
-
-Geschäftsleitung
-
-Die Geschäftsleitung besteht aus der Gemeindeverwalterin oder
-dem Gemeindeverwalter und den Abteilungsleitenden. Das Statut
-kann vorsehen, dass der Geschäftsleitung weitere Personen angehören. 38)
-2
-Der Geschäftsleitung kommen insbesondere folgende Aufgaben
-zu: 39)
-a)
-Sie unterstützt den Gemeindeverwalter oder die Gemeindeverwalterin in der Gesamtführung der Verwaltung, in der Koordination und in der Entscheidfindung in allen Geschäften,
-die nicht ausschliesslich einzelne Abteilungen betreffen.
-b)
-Sie übernimmt Verantwortung für die Entwicklung der Gesamtorganisation, für die Strukturkosten sowie für übergeordnete Themen, namentlich aus den Bereichen Personal, Informatik, Kommunikation und Internes Kontrollsystem.
-c)
-Sie definiert allgemein gültige Vorgaben und Standards für
-die Aufgabenerfüllung der Verwaltung.
-d)
-Sie berät generelle Weisungen der Gemeindeverwalterin oder
-des Gemeindeverwalters sowie der Leitung des Fachbereichs
-Personal im Bereich Organisation und Personal und beschliesst abteilungsübergreifende Massnahmen.
-e)
-Sie sorgt für eine gute abteilungsübergreifende Zusammenarbeit.
-f)
-Sie definiert gemeinsam mit der oder dem Kommunikationsverantwortlichen die Themen und Projekte mit Kommunikationsbedarf nach Aussen und nach Innen.
-3
-Können sich die Mitglieder der Geschäftsleitung in einer Frage nicht
-einigen, entscheidet die Gemeindeverwalterin oder der Gemeindeverwalter.
-4
-Die Geschäftsleitung regelt die Einzelheiten in einem Statut.
-1
-
-§ 28.
-
-Schaffung, Änderung und Aufhebung von Stellen
-
-Soweit Stellen der Gemeindeverwaltung geschaffen, geändert oder
-aufgehoben werden, erfolgt dies im Rahmen der beschlossenen Globalkredite und der Leistungsvereinbarungen.
-1
-
-§ 26 Abs. 3 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-§ 26 Abs. 4 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-§ 27 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-39)
-§ 27 Abs. 2 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-36)
-37)
-38)
+42)
+43)
 
 10
 
@@ -699,19 +683,88 @@ Organisationsreglement
 
 RiE 153.100
 
+Sie legen nach Rücksprache mit der Verwaltungsleiterin oder dem
+Verwaltungsleiter die Organisation ihrer Abteilung fest und bestimmen eindeutig und umfassend die Zuständigkeiten, namentlich die
+Produkt- und die Kostenstellenverantwortung. 45)
+4
+Sie führen ihre Abteilungen nach den Führungsgrundsätzen des
+Gemeinderats. 46)
+3
+
+§ 27.
+
+Geschäftsleitung
+
+Die Geschäftsleitung besteht aus der Verwaltungsleiterin oder dem
+Verwaltungsleiter und der Generalsekretärin oder dem Generalsekretär sowie den Abteilungsleitenden. Das Statut kann vorsehen, dass der
+Geschäftsleitung weitere Personen angehören. 47)
+2
+Der Geschäftsleitung kommen insbesondere folgende Aufgaben
+zu: 48)
+a) 49) Sie unterstützt die Verwaltungsleiterin oder den Verwaltungsleiter in der Gesamtführung der Verwaltung, in der Koordination und in der Entscheidfindung in allen Geschäften, die
+nicht ausschliesslich einzelne Abteilungen betreffen.
+b) 50) Sie unterstützt die Verwaltungsleiterin oder den Verwaltungsleiter in der Verantwortung für die Entwicklung der Gesamtorganisation, für die Strukturkosten sowie für die Umsetzung
+der übergeordneten Themen, namentlich aus den Bereichen
+Personal, Informatik, Kommunikation und Internes Kontrollsystem.
+c)
+Sie definiert allgemein gültige Vorgaben und Standards für
+die Aufgabenerfüllung der Verwaltung.
+d) 51) Sie berät generelle Weisungen der Verwaltungsleiterin oder
+des Verwaltungsleiters sowie der Leitung des Fachbereichs
+Personal im Bereich Organisation und Personal und beschliesst abteilungsübergreifende Massnahmen.
+e)
+Sie sorgt für eine gute abteilungsübergreifende Zusammenarbeit.
+f) 52) Sie definiert gemeinsam mit der Stabsstelle Kommunikation
+Themen und Projekte mit Kommunikationsbedarf nach Aussen und nach Innen.
+3
+Können sich die Mitglieder der Geschäftsleitung in einer Frage nicht
+einigen, entscheidet die Verwaltungsleiterin oder der Verwaltungsleiter. 53)
+4
+Die Geschäftsleitung regelt die Einzelheiten in einem Statut.
+1
+
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+§ 26 Abs. 4 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+47)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+48)
+§ 27 Abs. 2 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+49)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+50)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+51)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+52)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+53)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+45)
+46)
+
+11
+
+RiE 153.100
+§ 28.
+
+Riehen: Einwohnergemeinde
+
+Schaffung, Änderung und Aufhebung von Stellen
+
+Soweit Stellen der Gemeindeverwaltung geschaffen, geändert oder
+aufgehoben werden, erfolgt dies im Rahmen der beschlossenen Globalkredite und der Leistungsvereinbarungen.
+2
 Zuständig ist
-a)
-der Gemeinderat für die Stellen der Gemeindeverwalterin
-oder des Gemeindeverwalters, der Abteilungsleitenden und
-der Stabsfunktionen,
-b)
-die Gemeindeverwalterin oder der Gemeindeverwalter auf
-Antrag der Abteilungsleitenden für die übrigen Stellen.
+a) 54) der Gemeinderat für die Stellen der Verwaltungsleiterin oder
+des Verwaltungsleiters, der Generalsekretärin oder des Generalsekretärs, der Abteilungsleitenden sowie der Leitungen der
+Stabsstellen,
+b) 55) die Verwaltungsleiterin oder der Verwaltungsleiter auf Antrag der Abteilungsleitenden sowie der Generalsekretärin
+oder des Generalsekretärs für die übrigen Stellen.
 3
 Die Zuständigkeiten für die Schaffung, Änderung und Aufhebung
 von Stellen im Schulbereich richten sich nach dem kommunalen
-Schulrecht. 40)
-2
+Schulrecht. 56)
+1
 
 § 29.
 
@@ -723,61 +776,73 @@ in Leistungsvereinbarungen besondere Zuständigkeiten vorsieht oder
 b)
 im Verfahren nach § 6 die Zuständigkeit an sich zieht.
 2
-Die Gemeindeverwalterin oder der Gemeindeverwalter und die Abteilungsleitenden können ihnen zugewiesene Zuständigkeiten für bestimmte Geschäfte an andere Stellen der Gemeindeverwaltung delegieren.
+Die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär sowie die Abteilungsleitenden können ihnen zugewiesene Zuständigkeiten für bestimmte Geschäfte an
+andere Stellen der Gemeindeverwaltung delegieren. 57)
 3
 Vorbehalten bleibt die Zuständigkeit zum Erlass von Verfügungen
 gemäss § 39.
 1
 
-40)
-
-§ 28 Abs. 3 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-
-11
-
-RiE 153.100
-
-Riehen: Einwohnergemeinde
-
-4. Information und Zugang zu Informationen 41)
+4. Information und Zugang zu Informationen 58)
 § 30.
 
 Information der Bevölkerung
 
 Der Gemeinderat und die Gemeindeverwaltung informieren die Bevölkerung in geeigneter Form über ihre Tätigkeit, soweit dies von allgemeinem Interesse oder für die Meinungsbildung und zur Wahrung
 der demokratischen Rechte erforderlich ist und nicht überwiegende
-öffentliche oder private Interessen entgegenstehen. 42)
+öffentliche oder private Interessen entgegenstehen. 59)
 2
 Die Information erfolgt den Umständen entsprechend rasch, umfassend, sachgerecht und klar.
-3
-Vorbehalten bleiben die Regelungen des kantonalen Informationsund Datenschutzrechts. 43)
 1
 
-§ 30a. 44)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+§ 28 Abs. 3 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+57)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+58)
+Abschnittstitel 4 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
+2013).
+59)
+§ 30 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+54)
+55)
+56)
+
+12
+
+Organisationsreglement
+
+RiE 153.100
+
+Vorbehalten bleiben die Regelungen des kantonalen Informationsund Datenschutzrechts. 60)
+3
+
+§ 30a. 61)
 
 Veröffentlichungen des Gemeinderats
 
 Der Gemeinderat informiert regelmässig aus seinen Sitzungen.
-2
 Er publiziert seine beschlossenen Reglemente und weitere zur Publikation bestimmte Beschlüsse im Kantonsblatt, in der Riehener Zeitung und im Internet.
 3
 Im Internet veröffentlicht werden zudem die an den Einwohnerrat
 verabschiedeten Vorlagen und Berichte.
 1
+2
 
 § 31.
 
-Zugang zu Informationen 45)
+Zugang zu Informationen 62)
 
 Jede Person hat Anspruch auf Zugang zu Informationen im Rahmen
 des kantonalen Informations- und Datenschutzrechts, soweit keine
-besondere gesetzliche Geheimhaltungspflicht oder kein überwiegendes öffentliches oder privates Interesse entgegenstehen. 46)
+besondere gesetzliche Geheimhaltungspflicht oder kein überwiegendes öffentliches oder privates Interesse entgegenstehen. 63)
 a)
 …
 b)
 …
 2
-Kein Anspruch auf Zugang besteht insbesondere zu 47)
+Kein Anspruch auf Zugang besteht insbesondere zu 64)
 a)
 Erwägungen zu Beschlüssen des Gemeinderats,
 b)
@@ -790,48 +855,48 @@ e)
 verfahrensleitenden Beschlüssen.
 3
 Zu den vom Gemeinderat als geheim oder vertraulich qualifizierten
-Beschlüssen wird nur Zugang gewährt, wenn keine Verweigerungsgründe gemäss § 29 des Informations- und Datenschutzgesetzes bestehen. 48)
+Beschlüssen wird nur Zugang gewährt, wenn keine Verweigerungsgründe gemäss § 29 des Informations- und Datenschutzgesetzes bestehen. 65)
+4
+Vorbehalten bleiben die Einsichtsrechte von Mitgliedern der Geschäftsprüfungskommission des Einwohnerrats gemäss den besonderen dafür geltenden Bestimmungen. 66)
 1
 
-Abschnittstitel 4 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
-2013).
-42)
-§ 30 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-43)
-§ 30 Abs. 3 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-44)
-§ 30a eingefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-45)
-§ 31 Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-46)
-§ 31 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013);
-lit. a und b aufgehoben durch denselben GB.
-47)
-§ 31 Abs. 2 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-48)
-§ 31 Abs. 3 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-41)
-
-12
-
-Organisationsreglement
-
-RiE 153.100
-
-Vorbehalten bleiben die Einsichtsrechte von Mitgliedern der Geschäftsprüfungskommission des Einwohnerrats gemäss den besonderen dafür geltenden Bestimmungen. 49)
-4
-
-§ 32. 50)
+§ 32. 67)
 
 Sitzungen und Protokolle
 
-§ 33. 51)
+§ 33. 68)
 
 Überwiegende Interessen
 
+§ 30 Abs. 3 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+§ 30a eingefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+62)
+§ 31 Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+63)
+§ 31 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013);
+lit. a und b aufgehoben durch denselben GB.
+64)
+§ 31 Abs. 2 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+65)
+§ 31 Abs. 3 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+66)
+§ 31 Abs. 4 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+67)
+§ 32 aufgehoben durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+68)
+§ 33 aufgehoben durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+60)
+61)
+
+13
+
+RiE 153.100
+
+Riehen: Einwohnergemeinde
+
 5. Führungsinstrumente
 5.1 Leistungsvereinbarungen
-§ 34. 52)
+§ 34. 69)
 
 Interne Leistungsvereinbarungen
 
@@ -849,7 +914,7 @@ ebenfalls jährlich eine Leistungsvereinbarung ab.
 Der Gemeinderat kann im Rahmen einer Leistungsvereinbarung unter Vorbehalt von § 39 besondere Vorgaben und Zuständigkeiten festlegen.
 1
 
-§ 35. 53)
+§ 35. 70)
 
 Leistungsvereinbarung mit Dritten
 
@@ -860,36 +925,36 @@ Die für die betreffende Produktgruppe verantwortlichen Abteilungsleitenden bere
 überwachen deren Vollzug.
 1
 
-§ 31 Abs. 4 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-§ 32 aufgehoben durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-§ 33 aufgehoben durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-52)
-§ 34 samt Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
-2013).
-53)
-§ 35 in der Fassung des GB vom 5. 11. 2013 (wirksam sesit 14. 11. 2013).
-49)
-50)
-51)
-
-13
-
-RiE 153.100
-
-Riehen: Einwohnergemeinde
-
 5.2 Berichtswesen
 § 36.
 
 Berichterstattung
 
-Die Gemeindeverwalterin oder der Gemeindeverwalter orientiert
-den Gemeinderat nach dem ersten Trimester über allfällige Abweichungen von den Jahresvorgaben, berichtet nach dem zweiten Trimester über die weitere Entwicklung und das erwartete Rechnungsergebnis und informiert in angemessener Weise über Entwicklungen im
-Personellen, namentlich über wichtige Veränderungen des Personalbestands. 54)
+Die Verwaltungsleiterin oder der Verwaltungsleiter orientiert den
+Gemeinderat nach dem ersten Trimester über allfällige Abweichungen von den Jahresvorgaben, berichtet nach dem zweiten Trimester
+über die weitere Entwicklung und das erwartete Rechnungsergebnis
+und informiert in angemessener Weise über Entwicklungen im Personellen, namentlich über wichtige Veränderungen des Personalbestands. 71)
 2
-Sie oder er ist verantwortlich für die Erstellung des jährlichen Politikplans sowie des Geschäftsberichts. 55)
+Sie oder er ist verantwortlich für die Erstellung des jährlichen Politikplans sowie des Geschäftsberichts. 72)
 a)
 …
+1
+
+§ 34 samt Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
+2013).
+§ 35 in der Fassung des GB vom 5. 11. 2013 (wirksam sesit 14. 11. 2013).
+71)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+69)
+
+70)
+
+14
+
+Organisationsreglement
+
+RiE 153.100
+
 b)
 …
 c)
@@ -898,14 +963,14 @@ c)
 Die Abteilungsleitenden und die Produktverantwortlichen sorgen
 dafür, dass die Mitglieder des Gemeinderats so informiert sind, dass
 sie die politische Verantwortung in ihrem Geschäftskreis wahrnehmen
-können. 56)
+können. 73)
 a)
 …
 b)
 …
 4
 Sie orientieren das zuständige Mitglied des Gemeinderats und die
-Gemeindeverwalterin oder dem Gemeindeverwalter regelmässig 57)
+Verwaltungsleiterin oder den Verwaltungsleiter regelmässig 74)
 a)
 über den Stand der Geschäfte und den Vollzug der Leistungsvereinbarungen im Allgemeinen,
 b)
@@ -913,8 +978,6 @@ inwiefern die vereinbarten Ziele erreicht oder nicht erreicht
 worden sind sowie
 c)
 über das Ergebnis der Kreditkontrolle.
-1
-
 § 37.
 
 Ausserordentliche Ereignisse
@@ -923,26 +986,9 @@ Wer von Ereignissen von grosser politischer oder finanzieller Bedeutung für die
 Tragweite für einzelne Personen Kenntnis erhält, orientiert unverzüglich ein Mitglied der Geschäftsleitung.
 1
 
-§ 36 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-§ 36 Abs. 2 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013);
-lit. a bis c aufgehoben durch denselben GB.
-56)
-§ 36 Abs. 3 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013);
-lit. a und b aufgehoben durch denselben GB.
-57)
-§ 36 Abs. 4 beigefügt durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-54)
-55)
-
-14
-
-Organisationsreglement
-
-RiE 153.100
-
 6. Zuständigkeiten im Geschäftsverkehr und Finanzhaushalt
 6.1 Vertretung nach aussen, Erlass von Verfügungen
-§ 38. 58)
+§ 38. 75)
 
 Vertretung der Gemeinde, Unterschrift
 
@@ -956,18 +1002,38 @@ Die Unterzeichnung wichtiger Verträge und anderer Rechtsgeschäfte
 sowie Korrespondenz von politischer Bedeutung bleibt dem Gemeinderat vorbehalten.
 3
 Für den Gemeinderat zeichnen die Gemeindepräsidentin oder der
-Gemeindepräsident und die Gemeindeverwalterin oder der Gemeindeverwalter gemeinsam. Der Gemeinderat kann für gewisse Geschäfte eine andere Regelung beschliessen.
+Gemeindepräsident und die Generalsekretärin oder der Generalsekretär gemeinsam. Der Gemeinderat kann für gewisse Geschäfte eine
+andere Regelung beschliessen. 76)
 1
 
+§ 36 Abs. 2 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013);
+lit. a bis c aufgehoben durch denselben GB.
+§ 36 Abs. 3 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013);
+lit. a und b aufgehoben durch denselben GB.
+74)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+75)
+§ 38 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+76)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+72)
+
+73)
+
+15
+
+RiE 153.100
 § 39.
+
+Riehen: Einwohnergemeinde
 
 Erlass von Verfügungen
 
 Der Gemeinderat, die Gemeindepräsidentin oder der Gemeindepräsident sowie die in der Sache zuständigen Mitarbeitenden der
 Gemeindeverwaltung können gemäss den gesetzlichen Vorgaben im
-Namen der Gemeinde hoheitlich handeln und namentlich Verfügungen erlassen. 59)
+Namen der Gemeinde hoheitlich handeln und namentlich Verfügungen erlassen. 77)
 2
-… 60)
+… 78)
 3
 Für die Form, den Inhalt und die Vollstreckbarkeit der Verfügungen
 gelten sinngemäss die Bestimmungen des kantonalen Rechts.
@@ -978,7 +1044,7 @@ aufgrund besonderer Bestimmungen.
 
 § 40.
 
-Rechtsmittel 61)
+Rechtsmittel 79)
 
 Verfügungen der Gemeindepräsidentin oder des Gemeindpräsidenten oder der Gemeindeverwaltung können mit Rekurs an den
 Gemeinderat angefochten werden.
@@ -991,21 +1057,6 @@ sich nach der Gemeindeordnung und nach dem kantonalen Recht.
 § 41.
 
 Ausweis der Folgekosten
-
-§ 38 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-§ 39 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-§ 39 Abs. 2 aufgehoben durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-61)
-§ 40 Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
-58)
-59)
-60)
-
-15
-
-RiE 153.100
-
-Riehen: Einwohnergemeinde
 
 Wer, namentlich bei Investitionen und bei Stellenschaffungen, Kreditbeschlüsse oder andere Entscheide mit wesentlichen finanziellen
 Folgen beantragt, orientiert das beschlussfassende Organ über die Folgekosten und die Auswirkungen auf den Finanzhaushalt.
@@ -1022,8 +1073,26 @@ bei Beträgen über 50'000 Franken im Einzelfall der Gemeinderat,
 b)
 bei Beträgen über 25'000 bis 50'000 Franken im Einzelfall die
 Gemeindepräsidentin oder der Gemeindepräsident, mit Zustimmung des für den betreffenden Geschäftskreis zuständigen Mitglieds des Gemeinderats,
-c) 62) bei Beträgen bis 25‘000 Franken im Einzelfall die Gemeindeverwalterin oder der Gemeindeverwalter, die Abteilungsleitenden oder die Leitung der Gemeindeschulen, jeweils begrenzt auf ihren Aufgaben- und Verantwortungsbereich.
-2
+c) 80) bei Beträgen bis 25‘000 Franken im Einzelfall die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär sowie die Abteilungsleitenden
+oder die Leitung der Gemeindeschulen, jeweils begrenzt auf
+ihren Aufgaben- und Verantwortungsbereich.
+1
+
+§ 39 Abs. 1 in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+§ 39 Abs. 2 aufgehoben durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+§ 40 Titel in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
+80)
+Fassung vom 26. April 2016, wirksam seit 1. Juli 2016 (KB 11.05.2016)
+77)
+78)
+79)
+
+16
+
+Organisationsreglement
+
+RiE 153.100
+
 Besteht im Fall von Abs. 1 lit. b Uneinigkeit, entscheidet der
 Gemeinderat.
 3
@@ -1034,11 +1103,11 @@ b)
 aufgrund vertraglicher Verpflichtungen,
 c)
 bezüglich Löhnen und Lohnnebenkosten,
-d) 63) aufgrund besonderer Bestimmungen in einem Gemeinderatsbeschluss oder in einer Leistungsvereinbarung.
+d) 81) aufgrund besonderer Bestimmungen in einem Gemeinderatsbeschluss oder in einer Leistungsvereinbarung.
 4
 Der Gemeinderat regelt die Einzelheiten. Er bestimmt, wer zum
 Vollzug des geschäftsauslösenden Entscheids mit der eigenen Unterschrift die entsprechenden Verpflichtungen gegenüber Dritten eingeht.
-1
+2
 
 § 43.
 
@@ -1057,22 +1126,7 @@ Grundsatz
 Eingehende Rechnungen werden so visiert und zur Zahlung angewiesen, dass sie rechtzeitig beglichen werden können.
 1
 
-62)
-
-63)
-
-§ 42 Abs. 1 lit. c in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
-2013).
-§ 42 Abs. 3 lit. d in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
-2013).
-
-16
-
-Organisationsreglement
-
 § 45.
-
-RiE 153.100
 
 Visum eingehender Rechnungen
 
@@ -1102,11 +1156,23 @@ a)
 der Rechnungsbetrag 5'000 Franken übersteigt oder
 b)
 es sich um eine eigene Spesenrechnung handelt.
-2
+1
+
+81)
+
+§ 42 Abs. 3 lit. d in der Fassung des GB vom 5. 11. 2013 (wirksam seit 14. 11.
+2013).
+
+17
+
+RiE 153.100
+
+Riehen: Einwohnergemeinde
+
 In den übrigen Fällen weist die visierende Person die Rechnung direkt zur Zahlung an.
 3
 Vorbehalten bleibt die Ausstandspflicht nach § 4 der Gemeindeordnung.
-1
+2
 
 § 47.
 
@@ -1132,29 +1198,20 @@ Dezember 1987.
 
 Wirksamkeit und Übergangsbestimmungen
 
-Dieses Reglement wird publiziert; es wird am 1. Januar 2003 wirksam. 64)
-1
-
-64)
-
-Publiziert am 4. 1. 2003.
-
-17
-
-RiE 153.100
-
-Riehen: Einwohnergemeinde
-
+Dieses Reglement wird publiziert; es wird am 1. Januar 2003 wirksam. 82)
+2
 Solange die Ordnung über die Besoldungen der Beamten und Angestellten der Gemeinde Riehen (Besoldungsordnung) vom 29. September 1971 wirksam ist, bleiben deren Bestimmungen, namentlich
 betreffend Zuständigkeit zur Festsetzung der Besoldung, vorbehalten.
 Der Gemeinderat entspricht Anträgen der Gemeindeverwaltung im
 Bereich der Besoldung, sofern diese sachlich gerechtfertigt sind.
 3
-… 65)
-2
+… 83)
+1
 
-65)
+82)
+83)
 
+Publiziert am 4. 1. 2003.
 § 49 Abs. 3 aufgehoben durch GB vom 5. 11. 2013 (wirksam seit 14. 11. 2013).
 
 18
