@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2016-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160601-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juin 2016)
+du 4 avril 2007 (Etat le 1er juillet 2016)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -817,8 +817,8 @@ brut
 2.40
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093). Mise à
-jour selon le ch. I de l’O de la DGD du 25 mai 2016, en vigueur depuis le 1er juin 2016
-(RO 2016 1605).
+jour selon le ch. I des O de la DGD du 25 mai 2016 (RO 2016 1605) et du 22 juin 2016,
+en vigueur depuis le 1er juil. 2016 (RO 2016 2263).
 
 11
 
@@ -1138,12 +1138,10 @@ résidus pour
 l’affouragement
 pour la fabrication de
 denrées alimentaires avec
-résidus pour
-l’affouragement
+résidus pour l’affouragement
 pour la fabrication de
 denrées alimentaires avec
-résidus pour
-l’affouragement
+résidus pour l’affouragement
 
 1001.
 
@@ -1237,9 +1235,9 @@ exempt
 
 1.50
 
-8. —
+9.––
 
-8. —
+9.––
 
 631.012
 
@@ -1261,8 +1259,7 @@ résidus pour
 l’affouragement
 pour la fabrication de
 denrées alimentaires avec
-résidus pour
-l’affouragement
+résidus pour l’affouragement
 pour l’alimentation
 humaine sans résidus pour
 l’affouragement
@@ -1367,7 +1364,7 @@ brut
 
 8.––
 
-8. —
+9.––
 
 20.—
 20.—
@@ -1413,13 +1410,6 @@ Grains aplatis ou en flocons d’orge
 1104.
 
 1104.
-1104.
-
-1104.
-1104.
-1104.
-
-16
 
 19 29
 19 99
@@ -1436,13 +1426,62 @@ Grains aplatis ou en flocons d’orge
 29 22
 
 29 22
-29 32
+
+1104.
+
+10.—
+
+Autres grains travaillés d’épeautre,
+mondés ou perlés
+Autres grains travaillés de froment
+(blé), de seigle, de méteil ou de triticale, mondés ou perlés
+Autres grains travaillés de millet
+
+pour usages techniques
+
+40.—
+
+pour usages techniques
+
+40.—
+
+pour la fabrication de
+denrées alimentaires avec
+résidus pour
+l’affouragement
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
+pour la fabrication de
+denrées alimentaires avec
+résidus pour
+l’affouragement
+
+—.35
+
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
+pour dégraissage partiel
+pour l’alimentation
+humaine
+
+10.—
+
+Autres grains travaillés de millet
+Autres grains travaillés d’orge
+
+1104.
+1104.
+
+16
 
 29 32
 29 99
 30 89
-
-Emploi
 
 Taux du droit
 Fr. par 100 kg
@@ -1482,47 +1521,10 @@ dégermés et mondés
 pour usages techniques
 Grains de maïs concassés
 
-10.—
+29 32
+1104.
 
-Autres grains travaillés d’épeautre,
-mondés ou perlés
-Autres grains travaillés de froment
-(blé), de seigle, de méteil ou de triticale, mondés ou perlés
-Autres grains travaillés de millet
-
-pour usages techniques
-
-40.—
-
-pour usages techniques
-
-40.—
-
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
-l’affouragement
-pour l’alimentation
-humaine sans résidus pour
-l’affouragement
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
-l’affouragement
-pour l’alimentation
-humaine sans résidus pour
-l’affouragement
-pour l’alimentation
-humaine sans résidus pour
-l’affouragement
-pour dégraissage partiel
-pour l’alimentation
-humaine
-
-—.35
-
-Autres grains travaillés de millet
-Autres grains travaillés d’orge
+Emploi
 
 Autres grains travaillés d’orge
 Autres grains travaillés d’autres céréales
@@ -1539,9 +1541,8 @@ Germes de froment (blé)
 1.—
 
 10.—
-13.80
+15.––
 
-10.—
 10.—
 28.80
 
@@ -1623,6 +1624,18 @@ pour usages techniques
 
 1107.
 1107.
+1107.
+1107.
+
+1107.
+1107.
+1108.
+1108.
+1108.
+1108.
+1108.
+1108.
+1108.
 
 30 89
 30 89
@@ -1632,32 +1645,7 @@ pour usages techniques
 
 10 12
 10 93
-
-1107.
 20 12
-1107.
-
-1107.
-1107.
-1108.
-1108.
-1108.
-1108.
-1108.
-1108.
-1108.
-
-Germes provenant du froment (blé)
-(y compris l’épeautre), du seigle,
-du méteil ou du triticale, entiers,
-aplatis, en flocons ou moulus
-Malt, non torréfié, non concassé
-Malt, non torréfié, non concassé
-
-Malt, non torréfié, non concassé
-Malt, non torréfié, concassé
-Malt, torréfié, non concassé
-
 20 12
 
 20 12
@@ -1670,6 +1658,16 @@ Malt, torréfié, non concassé
 14 90
 19 99
 
+Germes provenant du froment (blé)
+(y compris l’épeautre), du seigle,
+du méteil ou du triticale, entiers,
+aplatis, en flocons ou moulus
+Malt, non torréfié, non concassé
+Malt, non torréfié, non concassé
+
+Malt, non torréfié, non concassé
+Malt, non torréfié, concassé
+Malt, torréfié, non concassé
 Malt, torréfié, non concassé
 
 Malt, torréfié, non concassé

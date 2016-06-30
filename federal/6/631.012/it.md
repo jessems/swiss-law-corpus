@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2016-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160601-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° giugno 2016)
+del 4 aprile 2007 (Stato 1° luglio 2016)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -788,7 +788,8 @@ peso lordo
 —.10
 
 Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
-dal n. I dell’O della DGD del 25 mag. 2016, in vigore dal 1° giu. 2016 (RU 2016 1605).
+dal n. I delle O della DGD del 25 mag. 2016 (RU 2016 1605) e del 22 giu. 2016, in vigore
+dal 1° lug. 2016 (RU 2016 2263).
 
 11
 
@@ -937,47 +938,6 @@ Prugne
 per la fabbricazione
 di liquori
 
-—.10
-
-Frutta, anche cotta in acqua o al
-vapore, congelata, senza aggiunta di
-zuccheri o di altri dolcificanti
-Osservazione:
-Per poter essere ammessa all’aliquota
-ridotta la frutta deve subire un procedimento di lavorazione. Il semplice
-imballaggio in recipienti più piccoli
-non costituisce una lavorazione
-ulteriore ai sensi dell’ordinanza
-Altra frutta, anche cotta in acqua o
-al vapore, congelata, senza aggiunta
-di zuccheri o di altri dolcificanti
-Frumento (grano) duro
-
-per l’ulteriore lavorazione
-industriale
-
-—.10
-
-per la fabbricazione
-di prodotti della voce
-di tariffa 2007
-per la fabbricazione di
-grano soffiato o tostato
-per la fabbricazione
-di boulgour
-
-—.10
-
-per la fabbricazione
-di grano duro precotto
-
-5.28
-
-per la fabbricazione
-di enzimi per foraggi
-
-esente
-
 0811.
 
 0811.
@@ -1005,7 +965,27 @@ esente
 1001.
 19 39
 
+Frutta, anche cotta in acqua o al vapore,per l’ulteriore lavorazione
+congelata, senza aggiunta di zuccheri o industriale
+di altri dolcificanti
+Osservazione:
+Per poter essere ammessa all’aliquota
+ridotta la frutta deve subire un procedimento di lavorazione. Il semplice
+imballaggio in recipienti più piccoli
+non costituisce una lavorazione
+ulteriore ai sensi dell’ordinanza
+Altra frutta, anche cotta in acqua o
+per la fabbricazione
+al vapore, congelata, senza aggiunta
+di prodotti della voce
+di zuccheri o di altri dolcificanti
+di tariffa 2007
+per la fabbricazione di
 Frumento (grano) duro
+grano soffiato o tostato
+Frumento (grano) duro
+per la fabbricazione
+di boulgour
 Osservazione:
 L’agevolazione doganale è concessa
 se mediamente, durante un trimestre
@@ -1013,7 +993,9 @@ civile, almeno il 64 % dei prodotti
 della macinazione è ottenuto da grano
 duro e utilizzato conformemente
 all’impegno circa l’uso.
+per la fabbricazione
 Frumento (grano) duro
+di grano duro precotto
 Osservazione:
 L’agevolazione doganale è concessa
 se mediamente, durante un trimestre
@@ -1021,7 +1003,9 @@ civile, almeno il 64 % dei prodotti
 della macinazione è ottenuto da grano
 duro e utilizzato conformemente
 all’impegno circa l’uso.
+per la fabbricazione
 Frumento (grano) duro
+di enzimi per foraggi
 Osservazione:
 L’agevolazione doganale è concessa
 se mediamente, durante un trimestre
@@ -1034,8 +1018,17 @@ Dazio di favore
 Fr. / 100 kg
 peso lordo
 
+—.10
+
+—.10
+
+—.10
 11.—
 6.37
+
+5.28
+
+esente
 
 13
 
@@ -1292,13 +1285,13 @@ peso lordo
 
 1.50
 
-8.––
+9.––
+
+9.––
 
 8.––
 
-8.––
-
-8.––
+9.––
 
 20.—
 20.—
@@ -1497,8 +1490,7 @@ Impiego
 
 1104.
 
-Altri cereali lavorati,
-di orzo
+Altri cereali lavorati, di orzo
 
 per la fabbricazione
 di derrate alimentari,
@@ -1606,7 +1598,7 @@ Dazio di favore
 Fr. / 100 kg
 peso lordo
 
-13.80
+15.—
 
 10.—
 10.—
@@ -1769,7 +1761,11 @@ per usi tecnici
 
 Semi di colza
 
-Sugna
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+—.10
 
 come mezzo ausiliario
 nella fabbricazione del
@@ -1778,14 +1774,7 @@ Grassi di animali della specie bovina, per la fabbricazione di
 ovina o caprina, greggi o fusi, anche grassi commestibili
 pressati
 
-Dazio di favore
-Fr. / 100 kg
-peso lordo
-
-—.10
-
 20.—
-15.—
 
 Grassi di animali della specie bovina, per usi tecnici
 ovina o caprina, greggi o fusi, anche
@@ -1800,7 +1789,11 @@ né altrimenti preparati
 
 1.—
 
+Sugna
+
 per usi tecnici
+
+15.—
 
 631.012
 
@@ -2014,13 +2007,14 @@ per la fabbricazione
 industriale di prodotti
 della voce di tariffa
 2103.9000
-Altri oli e loro frazioni, ottenuti esclu- per usi tecnici
-sivamente dalle olive, anche raffinati,
+Altri oli e loro frazioni, ottenuti esclusi-per usi tecnici
+vamente dalle olive, anche raffinati,
 ma non modificati chimicamente e
 miscele di tali oli o frazioni con gli oli
 o le frazioni della voce 1509
-Altri oli e loro frazioni, ottenuti esclu- per la fabbricazione
-sivamente dalle olive, anche raffinati, industriale di prodotti
+Altri oli e loro frazioni, ottenuti esclusi-per la fabbricazione
+vamente dalle olive, anche raffinati,
+industriale di prodotti
 ma non modificati chimicamente e
 della voce di tariffa
 miscele di tali oli o frazioni con gli oli 2103.9000
@@ -2497,8 +2491,8 @@ per usi technici
 
 Grassi e oli animali o vegetali e loro
 frazioni, parzialmente o totalmente
-idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati,
-ma non altrimenti preparati
+idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati, ma
+non altrimenti preparati
 
 Dazio di favore
 Fr. / 100 kg
@@ -2527,8 +2521,8 @@ Designazione della merce
 Grassi e oli animali o vegetali e loro per raffinazione successifrazioni, diversi dagli oli di cocco o di va e poi fabbricazione di
 salmisti, parzialmente o totalmente
 grassi ed oli commestibili
-idrogenati, interesterificati, riesteri(La raffinazione successificati o elaidinizzati, anche raffinati, va comprende una o più
-ma non altrimenti preparati
+idrogenati, interesterificati, riesteri(La raffinazione successificati o elaidinizzati, anche raffinati, mava comprende una o più
+non altrimenti preparati
 delle seguenti fasi della
 raffinazione: desacidificazione, decolorazione,
 deodorizzazione)
@@ -2548,8 +2542,8 @@ basta.
 Grassi e oli animali o vegetali e loro per raffinazione successifrazioni, diversi dagli oli di cocco o di va e poi fabbricazione di
 grassi ed oli commestibili
 salmisti, parzialmente o totalmente
-idrogenati, interesterificati, riesteri(La raffinazione successificati o elaidinizzati, anche raffinati, va comprende una o più
-ma non altrimenti preparati
+idrogenati, interesterificati, riesteri(La raffinazione successificati o elaidinizzati, anche raffinati, mava comprende una o più
+non altrimenti preparati
 delle seguenti fasi della
 raffinazione: desacidificazione, decolorazione,
 deodorizzazione)
@@ -3629,12 +3623,28 @@ Voce di tariffa
 
 Designazione della merce
 
+Impiego
+
 7226.
 
 Lamiere di acciai al silicio dette
 «magnetici», di larghezza inferiore
 a 600 mm
 Leghe di alluminio greggio
+
+costruzione di parti
+elettriche di macchine ed
+apparecchi
+per la pressione, laminazione o trafilatura
+per la trafilatura e ulteriore lavorazione industriale
+per il montaggio nei
+carrelli a motore per
+l’agricoltura della voce di
+tariffa 8704
+per il montaggio in
+macchine, apparecchi e
+congegni meccanici del
+capitolo 84
 
 7601.
 7605.
@@ -3650,26 +3660,12 @@ Leghe di alluminio greggio
 
 20 90
 
-Impiego
-
-costruzione di parti
-elettriche di macchine ed
-apparecchi
-per la pressione, laminazione o trafilatura
 Fili di alluminio
-per la trafilatura e ulteriore lavorazione industriale
-per il montaggio nei
 Motori a pistone, con accensione
 per compressione (motori diesel)
-carrelli a motore per
-l’agricoltura della voce di
-tariffa 8704
 Motori diesel o semi-diesel dei tipi
-per il montaggio in
-utilizzati per la propulsione di veicoli macchine, apparecchi e
+utilizzati per la propulsione di veicoli
 del capitolo 87
-congegni meccanici del
-capitolo 84
 
 Dazio di favore
 Fr. / 100 kg
