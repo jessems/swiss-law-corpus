@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordonnance du 25 août 2004 sur le Bureau de communication en matière de blanchiment d'argent (OBCBA)"
 short: "OBCBA"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20160101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de blanchiment d’argent
 955.23
 
 (OBCBA)
-du 25 août 2004 (Etat le 1er janvier 2016)
+du 25 août 2004 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 8a, al. 5, et 41, al. 1, de la loi du 10 octobre 1997 sur le blanchiment
@@ -70,8 +70,6 @@ d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
 Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
 (RO 2013 3497).
 
-1
-
 955.23
 
 Blanchiment d’argent
@@ -102,22 +100,25 @@ f.6
 
 il exploite les informations liées au blanchiment d’argent, aux infractions
 préalables au blanchiment d’argent, à la criminalité organisée et au financement du terrorisme et établit des statistiques anonymisées qui lui permettent
-de procéder à des analyses opérationnelles et stratégiques.
+de procéder à des analyses opérationnelles et stratégiques;
+
+g.7 il reçoit des informations des personnes et des institutions visées à l’art. 7 de
+la loi du 18 décembre 2015 sur les valeurs patrimoniales d’origine illicite
+(LVP)8.
 
 Chapitre 2
 Section 1
 
-Traitement des communications et informations7
+Traitement des communications et informations9
 Enregistrement
 
-Art. 28
+Art. 210
 
 Provenance des données traitées
 
-Le bureau traite les communications et les informations:9
-a.10 selon les art. 9, al. 1, et 11a LBA de même que l’art. 305ter, al. 2, du code
-pénal (CP)11, lorsqu’elles émanent d’intermédiaires financiers;
-
+Le bureau traite les communications et les informations:11
+a.12 selon les art. 9, al. 1, et 11a LBA de même que l’art. 305ter, al. 2, du code
+pénal (CP)13, lorsqu’elles émanent d’intermédiaires financiers;
 5
 6
 7
@@ -125,21 +126,17 @@ pénal (CP)11, lorsqu’elles émanent d’intermédiaires financiers;
 9
 10
 11
+12
 
 2
 
-b.
-
-selon l’art. 27, al. 4, LBA, lorsqu’elles émanent d’organismes d’autorégulation;
-
-c.
-
-selon l’art. 16, al. 1, LBA, lorsqu’elles émanent de la FINMA;
-
 Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
 d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
 Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
 d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+Introduite par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1943).
+RS 196.1
 Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
 (RO 2013 3497).
 Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
@@ -148,20 +145,28 @@ Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1e
 (RO 2013 3497).
 Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
 d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-RS 311.0
 
 Bureau de communication en matière de blanchiment d’argent. O
 
-d.
+b.
 
 955.23
+
+selon l’art. 27, al. 4, LBA, lorsqu’elles émanent d’organismes d’autorégulation;
+
+c.
+
+selon l’art. 16, al. 1, LBA, lorsqu’elles émanent de la FINMA;
+
+d.
 
 selon l’art. 16, al. 1, LBA, lorsqu’elles émanent de la Commission fédérale
 des maisons de jeu;
 
-e.12 selon les art. 9, al. 1bis, et 15, al. 5, LBA, lorsqu’elles émanent de négociants
-ainsi que de leurs organes de révision.
-Art. 313
+e.14 selon les art. 9, al. 1bis, et 15, al. 5, LBA, lorsqu’elles émanent de négociants
+ainsi que de leurs organes de révision;
+f.15 selon l’art. 7, al. 1 et 2, LVP16.
+Art. 317
 
 Analyse des communications
 
@@ -209,6 +214,32 @@ liens avec d’autres relations d’affaires.
 2 Les communications au sens de l’art. 2 let. e doivent contenir par analogie au
 
 moins les indications visées à l’al. 1, let. a, c à e et h.
+
+13
+14
+15
+16
+17
+
+RS 311.0
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+Introduite par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1943).
+RS 196.1
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+
+3
+
+955.23
+
+Blanchiment d’argent
+
+2bis Si les personnes et les institutions qui effectuent une communication en vertu de
+l’art. 7, al. 1 et 2, LVP18 ne sont pas des intermédiaires financiers au sens de la LBA,
+leur communication doit contenir au moins les informations visées à l’al. 1, let. f,
+dans la mesure où elles leur sont connues.19
 3 Les communications doivent être établies sur le formulaire prévu à cet effet par le
 
 bureau. Les coordonnées de la personne de contact visée à l’al. 1, let. a, peuvent
@@ -220,21 +251,7 @@ réalisées, de même que les autres pièces justificatives, doivent être joint
 
 ci, les documents permettant de suivre la trace des transactions intervenues pendant
 l’analyse du bureau.
-12
-13
-
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-
-3
-
-955.23
-
-Blanchiment d’argent
-
-Art. 414
+Art. 420
 
 Enregistrement
 
@@ -253,14 +270,30 @@ légal dans lequel il décide, en vertu de l’art. 23, al. 5, LBA, de transmett
 tion de l’art. 9, al. 1, let. c, LBA, le bureau indique la date d’échéance du blocage
 des avoirs selon l’art. 10, al. 2, LBA.
 
+18
+19
+20
+
+4
+
+RS 196.1
+Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1943).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+
+Bureau de communication en matière de blanchiment d’argent. O
+
 Section 2
+
+955.23
 
 Analyse et recherches
 
-Art. 515
+Art. 521
 Art. 6
 
-Recherche d’informations en vertu de la LOC16
+Recherche d’informations en vertu de la LOC22
 
 Pour accomplir ses tâches légales, le bureau peut se procurer des informations selon
 l’art. 3, let. a à e, LOC.
@@ -271,16 +304,7 @@ Collaboration avec les autorités et les offices
 1 1 Le bureau peut exiger des autorités et des offices indiqués à l’art. 4, al. 1, LOC et
 
 à l’art. 29, al. 1 et 2, LBA les informations liées au blanchiment d’argent, aux infractions préalables au blanchiment d’argent, à la criminalité organisée ou au financement du terrorisme dont il a besoin pour accomplir ses tâches légales. Le bureau
-peut notamment vérifier si:17
-
-14
-15
-
-16
-17
-
-4
-
+peut notamment vérifier si:23
 a.
 
 la personne ou la société concernée fait ou a fait l’objet de poursuites judiciaires ou administratives;
@@ -289,26 +313,12 @@ b.
 
 la personne ou la société est connue des autorités policières;
 
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-Abrogé par le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi
-fédérale sur les systèmes d’information de police de la Confédération, avec effet au
-5 déc. 2008 (RO 2008 4943).
-Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3497).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-
-Bureau de communication en matière de blanchiment d’argent. O
-
-955.23
-
-c.18 la personne concernée par la communication a un domicile en Suisse et si
+c.24 la personne concernée par la communication a un domicile en Suisse et si
 elle est autorisée à y séjourner et à y exercer une activité lucrative;
-d. 19 l’intermédiaire financier qui dépose une communication est effectivement
+d. 25 l’intermédiaire financier qui dépose une communication est effectivement
 assujetti à la surveillance de la FINMA ou de la Commission fédérale des
 maisons de jeu.
-2 L’échange d’informations a lieu oralement, sous forme électronique ou par écrit.20
+2 L’échange d’informations a lieu oralement, sous forme électronique ou par écrit.26
 
 Section 3
 
@@ -321,30 +331,52 @@ Dénonciation aux autorités de poursuite pénale
 1 Sur la base de l’exploitation des informations récoltées, le bureau prend les mesu-
 
 res selon l’art. 23, al. 4, LBA.
+
+21
+
+22
+23
+24
+25
+26
+
+Abrogé par le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi
+fédérale sur les systèmes d’information de police de la Confédération, avec effet au
+5 déc. 2008 (RO 2008 4943).
+Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
+(RO 2013 3497).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
+(RO 2013 3497).
+
+5
+
+955.23
+
+Blanchiment d’argent
+
 2 Les communications qui n’ont pas été immédiatement transmises aux autorités de
 
 poursuite pénale selon l’art. 23, al. 4, LBA peuvent l’être en tout temps si, sur la
-base de nouveaux éléments, le bureau a des soupçons fondés.21
+base de nouveaux éléments, le bureau a des soupçons fondés.27
 Art. 9
 
 Information de l’intermédiaire financier
 
-1 Le bureau informe l’intermédiaire financier de la suite donnée à l’affaire.22
+1 Le bureau informe l’intermédiaire financier de la suite donnée à l’affaire.28
 2 Si l’affaire est transmise à une autorité de poursuite pénale, toute information ulté-
 
 rieure de l’intermédiaire financier est soumise à l’autorisation préalable de celle-ci.
-Art. 1023
+Art. 1029
 
 Information
 
 1 Le bureau peut informer:
-
-18
-19
-20
-21
-22
-23
 
 a.
 
@@ -360,28 +392,10 @@ c.
 la FINMA: des démarches entreprises sur la base de communications selon
 l’art. 2, let. c;
 
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3497).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5323).
-
-5
-
-955.23
 d.
 
-Blanchiment d’argent
-
 la Commission fédérale des maisons de jeu: des démarches entreprises sur la
-base de communications selon l’art. 2, let. d.24
+base de communications selon l’art. 2, let. d.30
 
 2 Lorsque
 
@@ -411,7 +425,27 @@ l’autorité de poursuite pénale saisie.
 
 3 Il peut informer l’autorité de poursuite pénale compétente saisie.
 
-Art. 1125
+27
+28
+29
+30
+
+6
+
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5323).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+
+Bureau de communication en matière de blanchiment d’argent. O
+
+955.23
+
+Art. 1131
 
 Chapitre 3
 
@@ -421,12 +455,12 @@ Art. 12
 
 Autorités nationales
 
-1 …26
+1 …32
 2 S’il apparaît qu’une autorité de poursuite pénale mène déjà une enquête contre des
 
 personnes mentionnées dans la demande, le bureau dirige l’autorité requérante vers
 l’autorité suisse pour l’obtention de nouvelles informations.
-Art. 1327
+Art. 1333
 
 Autorités étrangères
 
@@ -438,29 +472,9 @@ leur transmettre de telles données et informations de son propre chef, afin de 
 aider à accomplir leurs tâches légales:
 a.
 
-24
-25
-26
-27
-
-6
-
 autorités qui exécutent des tâches de poursuite pénale et de police, pour autant que les conditions de l’art. 13, al. 2, LOC soient remplies;
 
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-Abrogé par le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment d’argent,
-avec effet au 1er janv. 2016 (RO 2015 4819).
-Abrogé par le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment d’argent,
-avec effet au 1er janv. 2016 (RO 2015 4819).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-
-Bureau de communication en matière de blanchiment d’argent. O
-
 b.
-
-955.23
 
 autorités qui assument des tâches analogues à celles du bureau, pour autant
 que les conditions mentionnées à l’art. 30 LBA soient remplies.
@@ -485,6 +499,23 @@ lorsque la demande d’assistance administrative est motivée.
 
 tés étrangères.
 
+31
+32
+33
+
+Abrogé par le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment d’argent,
+avec effet au 1er janv. 2016 (RO 2015 4819).
+Abrogé par le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment d’argent,
+avec effet au 1er janv. 2016 (RO 2015 4819).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+
+7
+
+955.23
+
+Blanchiment d’argent
+
 Chapitre 4
 
 GEWA
@@ -498,12 +529,9 @@ a.
 
 accomplir les tâches d’information et de vérification prévues par la loi;
 
-b.28
-
-procéder aux vérifications dans les affaires de blanchiment d’argent,
+b.34 procéder aux vérifications dans les affaires de blanchiment d’argent,
 d’infractions préalables au blanchiment d’argent, de criminalité organisée et
 de financement du terrorisme;
-
 c.
 
 collaborer avec les autorités de poursuite pénale de la Confédération et des
@@ -513,22 +541,40 @@ d.
 
 collaborer avec les autorités étrangères analogues et les autorités de poursuite pénale étrangères;
 
-e.29 collaborer avec la FINMA et la Commission fédérale des maisons de jeu;
-f.30 élaborer des analyses stratégiques sur la base de statistiques anonymisées.
+e.35 collaborer avec la FINMA et la Commission fédérale des maisons de jeu;
+f.36 élaborer des analyses stratégiques sur la base de statistiques anonymisées.
 Art. 15
 
 Provenance des données
 
 Les données de GEWA proviennent:
-a.31 des communications et des informations selon l’art. 2;
+a.37 des communications et des informations selon l’art. 2;
 b.
 
-28
-29
-30
-31
-
 des demandes d’entraide administrative et judiciaire selon les art. 12 et 13;
+
+c.38 des annonces des autorités de police concernant des enquêtes effectuées
+avant l’ouverture d’une instruction;
+d.39 des annonces des autorités de poursuite pénale de la Confédération et des
+cantons selon l’art. 29a LBA;
+e.
+
+des annonces selon les art. 4 et 8, al. 1, LOC, pour autant qu’elles servent à
+remplir les tâches légales du bureau;
+
+f.40 des listes de personnes et de sociétés annexées à des résolutions du Conseil
+de sécurité de l’ONU en rapport avec des soupçons de blanchiment d’argent,
+d’infractions préalables au blanchiment d’argent, de criminalité organisée ou
+de financement du terrorisme;
+34
+35
+36
+37
+38
+39
+40
+
+8
 
 Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
 d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
@@ -538,34 +584,25 @@ Introduite par le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanc
 en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
 Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
 (RO 2013 3497).
+Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
+(RO 2013 3497).
+Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
+(RO 2013 3497).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
 
-7
+Bureau de communication en matière de blanchiment d’argent. O
 
 955.23
 
-Blanchiment d’argent
-
-c.32 des annonces des autorités de police concernant des enquêtes effectuées
-avant l’ouverture d’une instruction;
-d.33 des annonces des autorités de poursuite pénale de la Confédération et des
-cantons selon l’art. 29a LBA;
-e.
-
-des annonces selon les art. 4 et 8, al. 1, LOC, pour autant qu’elles servent à
-remplir les tâches légales du bureau;
-
-f.34 des listes de personnes et de sociétés annexées à des résolutions du Conseil
-de sécurité de l’ONU en rapport avec des soupçons de blanchiment d’argent,
-d’infractions préalables au blanchiment d’argent, de criminalité organisée ou
-de financement du terrorisme;
-g.35 des listes de personnes et de sociétés soupçonnées par les autorités suisses de
+g.41 des listes de personnes et de sociétés soupçonnées par les autorités suisses de
 blanchir de l’argent, d’avoir commis des infractions préalables au blanchiment d’argent, d’appartenir à une organisation criminelle ou de financer le
 terrorisme;
 h.
 
 des résultats des propres recherches du bureau.
 
-Art. 1636
+Art. 1642
 
 Données traitées
 
@@ -594,31 +631,7 @@ let. b.
 
 dans GEWA dans la mesure où cela s’avère nécessaire à la réalisation des buts
 mentionnés à l’art. 14.
-
-32
-33
-34
-35
-36
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3497).
-Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3497).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-
-Bureau de communication en matière de blanchiment d’argent. O
-
 Art. 17
-
-955.23
 
 Chiffrement
 
@@ -631,8 +644,12 @@ Structure
 1 La structure du système d’information GEWA est modulaire. Elle se compose des
 
 éléments suivants:
-a.37 gestion des communications (gestion des cas);
+a.43 gestion des communications (gestion des cas);
 b.
+
+41
+42
+43
 
 gestion des autres affaires;
 
@@ -647,6 +664,18 @@ gestion des intermédiaires financiers;
 e.
 
 gestion des opérations;
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+
+9
+
+955.23
+
+Blanchiment d’argent
 
 f.
 
@@ -674,43 +703,17 @@ Sécurité des données et journalisation
 
 1 La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
 
-fédérale sur la protection des données38 et l’ordonnance du 9 décembre 2011 sur
-l’informatique dans l’administration fédérale39.40
+fédérale sur la protection des données44 et l’ordonnance du 9 décembre 2011 sur
+l’informatique dans l’administration fédérale45.46
 2 L’Office fédéral de la police (fedpol) fixe, dans un règlement sur le traitement des
 
 données, les mesures organisationnelles et techniques à prendre pour éviter le traitement non autorisé des données et pour assurer la journalisation automatique du
-traitement des données.41
-Art. 2042
+traitement des données.47
+Art. 2048
 
 Accès à GEWA
 
 Ont accès à GEWA par procédure d’appel en ligne:
-37
-38
-39
-40
-41
-
-42
-
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-RS 235.11
-RS 172.010.58
-Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3497).
-Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de
-la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
-depuis le 5 déc. 2008 (RO 2008 4943).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-
-9
-
-955.23
-
-Blanchiment d’argent
-
 a.
 
 les personnes travaillant au sein du bureau;
@@ -720,9 +723,35 @@ b.
 les gestionnaires du système, pour les modifications et les aménagements du
 système.
 
-Art. 21 et 2243
+Art. 21 et 2249
 
-Chapitre 544 Données statistiques, rapport annuel et analyses
+44
+45
+46
+47
+
+48
+49
+
+10
+
+RS 235.11
+RS 172.010.58
+Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
+(RO 2013 3497).
+Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+Abrogés par le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment d’argent,
+avec effet au 1er janv. 2016 (RO 2015 4819).
+
+Bureau de communication en matière de blanchiment d’argent. O
+
+955.23
+
+Chapitre 550 Données statistiques, rapport annuel et analyses
 Art. 23
 1 Pour exploiter les informations liées au blanchiment d’argent, aux infractions
 préalables au blanchiment d’argent, à la criminalité organisée et au financement du
@@ -763,18 +792,6 @@ poursuite pénale.
 contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la
 criminalité organisée et le financement du terrorisme.
 
-43
-44
-
-10
-
-Abrogés par le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment d’argent,
-avec effet au 1er janv. 2016 (RO 2015 4819).
-Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
-d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-
-Bureau de communication en matière de blanchiment d’argent. O
-
 Chapitre 6
 
 Protection et archivage des données
@@ -783,11 +800,9 @@ Art. 24
 
 Contrôle
 
-955.23
-
 Les données personnelles sont transmises sur requête aux autorités de surveillance
 de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des
-données et à la transparence45, pour l’exercice de leurs fonctions de contrôle.
+données et à la transparence51, pour l’exercice de leurs fonctions de contrôle.
 Art. 25
 
 Communication des données
@@ -795,7 +810,23 @@ Communication des données
 1 Lors de toute communication de données de GEWA, les destinataires doivent être
 
 informés de la fiabilité et de l’actualité des données communiquées. Ils ne peuvent
-les utiliser que dans le but en vue duquel elles leur ont été communiquées. Ils doivent être prévenus des restrictions d’utilisation des données et du fait que le bureau
+les utiliser que dans le but en vue duquel elles leur ont été communiquées. Ils doi-
+
+50
+51
+
+Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+
+11
+
+955.23
+
+Blanchiment d’argent
+
+vent être prévenus des restrictions d’utilisation des données et du fait que le bureau
 se réserve le droit d’exiger des informations sur l’utilisation qui en aura été faite.
 2 En cas d’échange d’informations avec des autorités nationales ou étrangères, le
 
@@ -810,15 +841,15 @@ Restrictions concernant la communication de données
 l’utilisation doivent être respectées. Si le bureau envisage de communiquer à l’Etat
 d’origine ou de provenance des données relatives à un requérant d’asile, un réfugié
 reconnu ou une personne à protéger résidant en Suisse, les conditions mentionnées à
-l’art. 2 de l’ordonnance 3 du 11 août 1999 sur l’asile46 s’appliquent. Le bureau ne
+l’art. 2 de l’ordonnance 3 du 11 août 1999 sur l’asile52 s’appliquent. Le bureau ne
 peut communiquer à l’Etat d’origine ou de provenance des données concernant des
 personnes provisoirement admises que conformément aux conditions énoncées à
-l’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données47 et qu’après
-avoir consulté l’Office fédéral des migrations.48
+l’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données53 et qu’après
+avoir consulté l’Office fédéral des migrations.54
 2 Il refuse de communiquer des données de GEWA si des intérêts prépondérants,
 
 publics ou privés, s’y opposent.
-Art. 2749
+Art. 2755
 Art. 28
 
 Délai de conservation et effacement des données
@@ -826,26 +857,6 @@ Délai de conservation et effacement des données
 1 Les données de GEWA sont conservées pendant dix ans au plus à compter de leur
 
 enregistrement par le bureau. Les enregistrements sont effacés séparément.
-45
-46
-47
-48
-49
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-RS 142.314
-RS 235.1
-Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3497).
-Abrogé par le ch. I de l’O du 16 oct. 2013, avec effet au 1er nov. 2013 (RO 2013 3497).
-
-11
-
-955.23
-
-Blanchiment d’argent
-
 2 Si une personne est mentionnée dans plusieurs enregistrements, le bureau n’efface
 
 que ceux qui sont échus. Les données relatives à la personne sont effacées en même
@@ -855,7 +866,26 @@ Art. 29
 Remise des données et des documents aux Archives fédérales
 
 La remise des données et des documents du bureau aux Archives fédérale est régie
-par la loi fédérale du 26 juin 1998 sur l’archivage50 et ses ordonnances d’exécution51.
+par la loi fédérale du 26 juin 1998 sur l’archivage56 et ses ordonnances d’exécution57.
+
+52
+53
+54
+55
+56
+57
+
+12
+
+RS 142.314
+RS 235.1
+Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013
+(RO 2013 3497).
+Abrogé par le ch. I de l’O du 16 oct. 2013, avec effet au 1er nov. 2013 (RO 2013 3497).
+RS 152.1
+RS 152.11/.21
+
+Bureau de communication en matière de blanchiment d’argent. O
 
 Chapitre 7
 
@@ -865,33 +895,31 @@ Art. 30
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent52 est abrogée.
-Art. 3153
+955.23
+
+L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent58 est abrogée.
+Art. 3159
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2004.
 
-50
-51
-52
-53
+58
+59
 
-12
-
-RS 152.1
-RS 152.11/.21
 [RO 1998 905, 2000 1369 art. 30 ch. 2, 2002 96 art. 30 111 art. 19 ch. 2 4362, 2003 3687
 annexe ch. II 6]
 Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de
 la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
 depuis le 5 déc. 2008 (RO 2008 4943).
 
+13
+
 955.23
 
-Bureau de communication en matière de blanchiment d’argent. O
+Blanchiment d’argent
 
-Annexe 154
+Annexe 160
 (art. 18, al. 2)
 
 Catalogue des données
@@ -951,17 +979,17 @@ Motif de soupçon
 20. Mots clés
 21. PPE (oui/non)
 
-54
+60
+
+14
 
 Mise à jour selon le ch. II de l’O du 16 oct. 2013 (RO 2013 3497) et le ch. II 3 de
 l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le
 1er janv. 2016 (RO 2015 4819).
 
-13
+Bureau de communication en matière de blanchiment d’argent. O
 
 955.23
-
-Blanchiment d’argent
 
 Sous-catégorie «gestion des montants totaux»
 1.
@@ -1060,9 +1088,6 @@ Numéro de référence
 Article de loi
 
 B. Gestion des autres affaires
-
-14
-
 1.
 
 Numéro de l’affaire (numéro de système successif)
@@ -1079,9 +1104,11 @@ Date de saisie
 
 Catégorie
 
-Bureau de communication en matière de blanchiment d’argent. O
+15
 
 955.23
+
+Blanchiment d’argent
 
 4.1 Négociants
 4.2 Organes de révision
@@ -1155,6 +1182,8 @@ Sous-catégorie secondaire «gestion des personnes» relative aux fausses identi
 personnes physiques
 1.
 
+16
+
 Nom
 
 2.
@@ -1165,11 +1194,9 @@ Prénom
 
 Date de naissance
 
-15
+Bureau de communication en matière de blanchiment d’argent. O
 
 955.23
-
-Blanchiment d’argent
 
 Sous-catégorie «gestion des personnes» relative aux personnes morales
 1.
@@ -1261,11 +1288,11 @@ Interlocuteur
 12. Courrier électronique
 13. Remarques
 
-16
-
-Bureau de communication en matière de blanchiment d’argent. O
+17
 
 955.23
+
+Blanchiment d’argent
 
 E. Gestion des opérations
 1.
@@ -1278,6 +1305,8 @@ Remarques
 
 F. Comptes
 1.
+
+18
 
 Type
 
@@ -1293,17 +1322,20 @@ Date
 
 Précisions
 
-17
+Bureau de communication en matière de blanchiment d’argent. O
 
 955.23
+Annexe 261
 
-Blanchiment d’argent
-
-Annexe 255
-
-55
-
-18
+61
 
 Abrogée par le ch. II 3 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment d’argent,
 avec effet au 1er janv. 2016 (RO 2015 4819).
+
+19
+
+955.23
+
+20
+
+Blanchiment d’argent
