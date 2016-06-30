@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/59064/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/59066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 805
 Verordnung
 über die universitären Medizinalberufe
-vom 28. April 2009 (Stand 1. April 2016)
+vom 28. April 2009 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23
@@ -482,8 +482,8 @@ Zellen (Transplantationsgesetz) vom 8. Oktober 200414.
 2
 
 Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetzes
-für die Zustimmung zur Entnahme von Organen, Geweben oder Zellen ist die kantonale
-Ethikkommission.
+für die Zustimmung zur Entnahme von Gewebe oder Zellen bei urteilsunfähigen oder
+minderjährigen Personen ist die zuständige Kindes- und Erwachsenenschutzbehörde. *
 
 5 Schlussbestimmungen
 § 20
@@ -572,6 +572,7 @@ Erlass
 § 18 Abs. 1, e.
 § 18 Abs. 1, f.
 § 18 Abs. 1, g.
+§ 19 Abs. 2
 § 20 Abs. 1
 
 Beschlussdatum
@@ -617,6 +618,7 @@ Beschlussdatum
 23.02.2016
 23.02.2016
 23.02.2016
+17.06.2016
 23.02.2016
 
 Inkrafttreten
@@ -662,6 +664,7 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.04.2016
+01.07.2016
 01.04.2016
 
 Änderung
@@ -708,6 +711,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 
 Fundstelle G
 G 2009 89
@@ -752,6 +756,7 @@ G 2016 12
 G 2016 12
 G 2016 12
 G 2016 12
+G 2016 112
 G 2016 12
 
 12
@@ -803,6 +808,7 @@ Beschlussdatum
 23.02.2016
 23.02.2016
 23.02.2016
+17.06.2016
 
 Inkrafttreten
 01.06.2009
@@ -848,6 +854,7 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.04.2016
+01.07.2016
 
 Element
 Erlass
@@ -893,6 +900,7 @@ Erlass
 § 18 Abs. 1, f.
 § 18 Abs. 1, g.
 § 20 Abs. 1
+§ 19 Abs. 2
 
 Änderung
 Erstfassung
@@ -937,6 +945,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -983,3 +992,4 @@ G 2016 12
 G 2016 12
 G 2016 12
 G 2016 12
+G 2016 112
