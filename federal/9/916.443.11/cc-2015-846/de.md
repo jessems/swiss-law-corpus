@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/846"
 title: "Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU)"
 short: "EDAV-EU"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-846-20160101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-846-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 Tierprodukten im Verkehr mit den EU-Mitgliedstaaten,
 Island und Norwegen
 (EDAV-EU)
-vom 18. November 2015 (Stand am 1. Januar 2016)
+vom 18. November 2015 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6 Absatz 3, 7 Absatz 1, 9, 14 Absatz 1, 15a Absatz 2 und
@@ -138,8 +138,8 @@ SR 817.02
 SR 455.1
 SR 453.0
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den
-EU-Mitgliedstaaten, Island und Norwegen. V
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
 
 916.443.11
 
@@ -282,8 +282,8 @@ a.
 Tieren oder Tierprodukten, die nicht die harmonisierten Bedingungen der
 EU zum innergemeinschaftlichen Verkehr erfüllen, namentlich für die Wiedereinfuhr von Klauentieren nach Kurzaufenthalten im Rahmen von Ausstellungen oder ähnlichen Veranstaltungen;
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den
-EU-Mitgliedstaaten, Island und Norwegen. V
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
 
 916.443.11
 
@@ -430,8 +430,8 @@ d.
 
 besondere Transportanforderungen.
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den
-EU-Mitgliedstaaten, Island und Norwegen. V
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
 
 Art. 12
 
@@ -562,8 +562,8 @@ Dokumente fristgerecht zur Verfügung stellen. Er kann auch ein Speditionsuntern
 
 SR 817.190
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den
-EU-Mitgliedstaaten, Island und Norwegen. V
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
 
 Art. 22
 
@@ -575,8 +575,11 @@ Pflichten des Abfertigungsunternehmens
 2 Sie müssen sicherstellen, dass Tiere während des Verbleibs am Flughafen gepflegt
 
 werden.
-3 …16
+3 Für
 
+Abfertigungsunternehmen, die lebende Tiere abfertigen, gelten die in der
+Tierschutzgesetzgebung festgelegten Anforderungen an Tierheime, insbesondere die
+Artikel 101–102 TSchV16, sinngemäss.
 Art. 23
 
 Pflichten des Flughafenhalters
@@ -638,7 +641,7 @@ g.
 
 die Artikel 21–23 (Pflichten der beteiligten Personen).
 
-Tritt am 1. Juli 2016 in Kraft.
+SR 455.1
 
 9
 
@@ -724,8 +727,8 @@ der Ausfuhrbetrieb gewährleistet, dass die Einfuhrbedingungen des Bestimmungsst
 SR 916.441.22
 Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den
-EU-Mitgliedstaaten, Island und Norwegen. V
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
 
 916.443.11
 
@@ -861,8 +864,8 @@ d.
 
 Schweinen, bei denen Samen, Eizellen oder Embryonen ausländischer Herkunft eingesetzt worden sind.
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den
-EU-Mitgliedstaaten, Island und Norwegen. V
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
 
 916.443.11
 
@@ -999,8 +1002,8 @@ kantonalen Behörden in Bezug auf TRACES.
 
 14
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den
-EU-Mitgliedstaaten, Island und Norwegen. V
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
 
 916.443.11
 
