@@ -1,346 +1,213 @@
 ---
 jurisdiction: "VS"
 number: "747.204"
-title: "Reglement über den Tarif der Gebühren und Kosten"
+title: "Reglement über den Tarif der Gebühren und Kosten in der Binnenschifffahrt"
 lang: "fr"
-version: "2004-04-15"
-source: "https://www.lexfind.ch/tolv/98710/fr"
+version: "2016-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/747.204/versions/2050/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19328"
-format: "pdf"
+format: "lexwork"
 ---
 
 747.204
--1-
 
-Règlement
-fixant le tarif des émoluments et des frais en
-matière de navigation intérieure
-du 7 avril 2004
+Règlement<br>fixant le tarif des émoluments et des frais en matière de navigation intérieure
+
+du 22.06.2016 (état 01.07.2016)
+
 Le Conseil d'Etat du canton du Valais
-vu l'article 62 alinéa 1 de la loi fédérale sur la navigation intérieure du 3
-octobre 1975 et l'ordonnance sur la navigation dans les eaux suisses du 8
-novembre 1978;
-vu l'article 3 lettre f de la loi d'application du 2 juillet 1982 de la loi fédérale
-précitée et de l'accord franco-suisse concernant la navigation sur le Léman du
-7 décembre 1976;
-vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou
-administratives du 14 mai 1998;
-sur la proposition du département de l'économie, des institutions et de la
-sécurité,
+
+vu l'article 62 alinéa 1 de la loi fédérale sur la navigation intérieure du 3 octobre 1975 et l'ordonnance sur la navigation dans les eaux suisses du 8 novembre 1978;
+
+vu l'article 3 lettre f de la loi d'application de la loi fédérale sur la navigation intérieure et de l'accord franco-suisse concernant la navigation sur le Léman du 2 juillet 1982;
+
+vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 14 mai 1998;
+
+vu l'art. 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
+
+sur la proposition du Département de la formation et de la sécurité,
+
 arrête:
-Article premier
-Champ d'application
-1
-Le service de la circulation routière et de la navigation perçoit les
-émoluments et les frais énumérés aux articles 2 à 8 ci-après en matière de
-navigation intérieure.
-2
-Les droits de timbre sont perçus en sus.
-Art. 2
 
-Admission des personnes à la navigation
+###### Art. 1 Champ d'application
 
-2.1 Constitution du dossier
-Fr.
-2.2 Examen théorique:
-2.2.1 Catégories A et D
-Fr.
-2.2.2 Examen complémentaire pour catégories B, C et E
-Fr.
-2.2.3 Prolongation de la validité de l'examen théorique réussi
-Fr.
-2.3 Examen pratique:
-2.3.1 Catégorie A, bateaux à moteur
-Fr.
-2.3.2 Catégorie B, bateaux à passagers: selon le temps consacré, Fr.
-mais au minimum
-2.3.3 Catégorie C, bateaux à marchandises ainsi qu'engins
-Fr.
-flottants ayant leurs propres moyens de propulsion: selon le
-temps consacré, mais au minimum
-2.3.4 Catégorie D, bateaux à voile
-Fr.
-2.3.5 Catégorie E, bateaux de construction particulière: selon le Fr.
-temps consacré, mais au minimum
-2.3.6 Examen effectué sur demande hors du programme des
+<sup>1</sup> Le Service de la circulation routière et de la navigation perçoit les émoluments et les frais énumérés aux articles 2 à 8 ci-après en matière de navigation intérieure.
 
-30.-30.-75.-20.-130.-200.-250.-160.-200.--
+<sup>2</sup> Les droits de timbre sont perçus en sus.
 
-747.204
--2examens: selon le temps consacré et, en sus, les frais de
-déplacement
-2.4 Répétition d'un examen:
-2.4.1 Répétition de l'examen théorique ou pratique complet:
-émolument prévu sous chiffres 2.21, 2.22 et 2.31 à 2.36.
-2.4.2 Répétition de l'examen théorique ou pratique partiel: selon
-le temps consacré
-2.5 Examen théorique, pratique non décommandé 3 jours
-ouvrables avant le jour fixé: émolument minimal prévu
-pour l'examen sollicité
-2.6 Examen médical: à charge de l'intéressé
-2.7 Délivrance du permis de conduire
-2.8 Adjonction d'une catégorie supplémentaire
-2.9 Délivrance d'un duplicata ou d'un nouveau permis de
-conduire suite à des changements de faits annotés dans le
-document
-2.10 Echange, sans examen, d'un permis de conduire étranger
-contre un permis de conduire suisse
-2.11 Délivrance d'un permis de conduire international ou son
-renouvellement
-2.12 Autorisation de subir un examen théorique et/ou pratique
-dans un autre canton
-2.13 Changement d'adresse dans un permis de conduire
+# 1 Admission des personnes à la navigation
 
-Fr.
-Fr.
-Fr.
+###### Art. 2 Permis de conduire
 
-50.-25.-30.--
+<sup>1</sup> Permis de conduire:
 
-Fr.
+- a) admission des conducteurs:
+  -  constitution du dossier, carte d'autorisation comprise
+  -  délivrance d'une carte d'autorisation supplémentaire dans les 18 mois ou duplicata
+- b) examen théorique:
+  -  catégories A et D
+  -  examen complémentaire pour catégories B, C et E
+  -  prolongation de la validité de l'examen théorique réussi
+- c) examen pratique:
+  -  catégorie A, bateaux à moteur
+  -  catégorie B, bateaux à passagers: selon le temps consacré
+  -  catégorie C, bateaux à marchandises ainsi qu’engins flottants ayant leurs propres moyens de propulsion: selon le temps consacré
+  -  catégorie D, bateaux à voile
+  -  catégorie E, bateaux de construction particulière: selon le temps consacré
+  -  examen particulier effectué sur demande hors du programme des inspecteurs: selon le temps consacré
+- d) répétition d'un examen:
+  -  répétition de l'examen théorique ou pratique complet: émolument prévu sous lettre b chiffres 1. et 2. et lettre c chiffre 1. à 6.
+  -  répétition de l'examen théorique ou pratique partiel: selon le temps consacré
+- e) examen théorique, pratique ou particulier non décommandé 7 jour ouvrables avant le jour fixé: émolument prévu pour l'examen sollicité
+- f) frais des examens médicaux, des expertises médicales, psychotechniques, psychologiques, psychiatriques: à la charge de l'intéressé et paiement direct à la personne ou à l'institut chargé de l'examen ou de l'expertise
+- g) délivrance du permis de conduire
+- h) délivrance d'un duplicata ou d'un nouveau permis de conduire suite à des changements de faits annotés sur le document (décisions, adjonction catégorie, etc.) ou changement de canton
+- i) délivrance, sans examen, d'un permis de conduire suisse sur la base d'un permis de conduire étranger
+- j) délivrance d'un permis de conduire international ou son renouvement
+- k) autorisation de subir un examen théorique et/ou pratique dans un autre canton
+- l) changement d'adresse sur le permis de conduire suisse ou sur le permis international
+- m) moyens didactiques pour théorie navigation: selon le prix fixé par la VKS
 
-80.--
+# 2 Admission des bateaux à la navigation
 
-Fr.
+###### Art. 3 Permis de navigation
 
-30.--
+<sup>1</sup> Permis de navigation:
 
-Fr.
+- a) admission des bateaux:
+  -  constitution du dossier
+  -  constitution du dossier pour bateau neuf ou d'occasion étranger
+- b) délivrance d'un permis de navigation
+- c) délivrance d'un permis de navigation collectif
+- d) délivrance d’un duplicata ou d’un nouveau permis de navigation suite à des changements de faits annotés dans le document
+- e) changement d'adresse dans un permis de navigation
+- f) dépôt temporaire du permis de navigation et des écussons autocollants, renouvellement de ces derniers compris (Le permis de navigation déposé au bureau de la navigation est conservé durant deux ans. A l'échéance de ce délai, il sera annulé et retourné à son titulaire.)
+- g) autorisation temporaire de naviguer (maximum 48 heures) pour bateau suisse:
+  -  autorisation de naviguer pour un bateau ayant son lieu de stationnement à l'étranger
+  -  assurance responsabilité civile plaques temporaires (maximum 48 heures) et bateau ayant son lieu de stationnement à l'étranger: selon tarif de la compagnie d'assurance
+  -  caution pour plaques temporaires
+- h) autorisation provisoire de naviguer en raison d'une inspection technique non terminée
 
-40.--
+###### Art. 4 Plaques de contrôle
 
-Fr.
+<sup>1</sup> Plaques de contrôle:
 
-10.--
+- a) plaques de contrôle pour immatriculation normale, temporaire,bateaux ayant leur lieu de stationnement à l'étranger ou non dédouanés
+- b) plaque unique
+- c) émolument supplémentaire pour numéro de plaques de contrôle au choix du détenteur
+- d) plaques professionnelles
+- e) dépôt temporaire des plaques en métal auprès d'un office de poste, selon convention en vigueur. Les plaques en métal déposées auprès d'un office de poste sont conservées durant deux ans. A l'échéance de ce délai, elles seront annulées d'office.
 
-Constitution du dossier
-Fr.
-Délivrance d'un permis de navigation
-Fr.
-Délivrance d'un permis de navigation collectif
-Fr.
-Délivrance d'un duplicata ou d'un nouveau permis de
-Fr.
-navigation suite à des changements de faits annotés dans le
-document
-3.5 Changement d'adresse dans un permis de navigation
-Fr.
-3.6 Dépôt temporaire du permis de navigation et des écussons Fr.
-autocollants, renouvellement de ces derniers y compris
-Le permis de navigation déposé au bureau de la navigation
-est conservé durant deux ans. A l'échéance de ce délai, il
-sera annulé et retourné à son titulaire.
-3.7 Autorisation temporaire de naviguer (maximum 48 heures) Fr.
-pour bateaux suisses (prêt des plaques compris)
-3.7.1 Assurance responsabilité civile (maximum 48 heures):
-selon tarif de la compagnie d'assurance
-3.8 Autorisation de naviguer pour un bateau ayant son lieu de Fr.
-stationnement à l'étranger
+###### Art. 5 Inspections
 
-40.-50.-50.-30.--
+<sup>1</sup> Inspections:
 
-Art. 3
-3.1
-3.2
-3.3
-3.4
+- a) inspections d'admission:
+  -  inspection d'admission d'un bateau exclu de la Dir.2013/53/UE:
+  -  bateau de plaisance à rames ou bateau de plaisance se déplaçant par un autre système de transmission de la force humaine: selon le temps consacré, mais au minimum
+  -  bateau de plaisance motorisé ou à voiles: selon le temps consacré, mais au minimum
+  -  autres bateaux: selon le temps consacré, mais au minimum
+  -  inspection d'admission d'un bateau de sport au bénéfice d'un certificat CE:
+  -  établissement du procès-verbal d'admission
+  -  établissement du procès-verbal du contrôle technique
+  -  émoluments supplémentaires pour inspection d'admission:
+  -  par moteur fixe
+  -  par moteur hors-bord
+  -  par installation sanitaire fixe
+  -  par réservoir à carburant fixe
+  -  pour premier plombage
+  -  par plombage supplémentaire
+  -  mesure des émissions sonores et établissement du procès-verbal
+  -  mesurage de la surface vélique et établissement du procès-verbal
+  -  mesurage de la stabilité, du franc-bord, de la largeur à la ligne de flottaison
+  -  contrôle de l'insubmersibilité
+- b) inspection périodique et inspection d'office: (est considéré équipement supplémentaire chaque élément mentionné à l'article 5 lettre a chiffres 3.3. et 3.4.):
+  -  bateau à rames ou se déplaçant par un autre système de transmissionde la force humaine
+  -  bateau de plaisance ou de sport motorisé
+  -  bateau de plaisance ou de sport 1 mot. HB et plus de 3 équip. supplémentaires
+  -  bateau de plaisance ou de sport plus de 1 mot. HB et plus de 2 équip. supplémentaires
+  -  bateau de plaisance ou de sport plus de 1 mot. HB et plus de 5 équip. supplémentaires
+  -  bateau de plaisance ou de sport 1 mot. IB et plus de 2 équip. supplémentaires
+  -  bateau de plaisance ou de sport 1 mot. IB et plus de 5 équip. supplémentaires
+  -  bateau de plaisance ou de sport plus de 1 mot. IB et plus de 1 équip. supplémentaires
+  -  bateau de plaisance ou de sport plus de 1 mot. IB et plus de 3 équip. supplémentaires
+  -  autre bateau: selon le temps consacré, mais au minimum
+  -  bateau de louage, pour les inspections regroupées: selon le temps consacré
+- c) émoluments supplémentaires pour inspection périodique ou d'office:
+  -  pour premier plombage
+  -  par plombage supplémentaire
+  -  mesure des émissions sonores et établissement du procès-verbal
+  -  mesurage de la surface vélique et établissement du procès-verbal
+  -  mesurage de la stabilité, du franc-bord, de la largeur à la ligne de flottaison
+  -  contrôle de l'insubmersibilité
+- d) rendez-vous pour inspection non décommandé 4 jours ouvrables avant le jour fixé: émolument prévu pour l'inspection manquée
+- e) contrôle complémentaire (coque en bois, etc.) ou contrôle subséquent suite à une inspection non réussie: selon le temps consacré, mais au minimum
+- f) inspection effectuée sur demande hors du programme des inspecteurs ou dans un lieu choisi par le détenteur du bateau: selon le temps consacré
 
-Admission des bateaux à la navigation
+# 3 Mesures administratives, mesures d'exécution et sanctions pénales
 
-10.-30.--
+###### Art. 6 Mesures administratives - Mesures d'exécution
 
-70.--
+<sup>1</sup> Mesures administratives - Mesures d'exécution:
 
-50.--
+- a) décision ordonnant un examen médical, un nouvel examen théorique, pratique ou une course de contrôle
+- b) refus de délivrer une carte d'autorisation ou un permis de conduire
+- c) avertissement
+- d) retrait d'une carte autorisation ou du permis de conduire:
+  -  retrait préventif
+  -  retrait de sécurité ou d'admonestation
+- e) interdiction de faire usage d'un permis de conduire étranger
+- f) décision de restitution d'une carte d'autorisation ou du permis de conduire
+- g) décision de restitution provisoire d'une carte d'autorisation ou d'un permis de conduire saisi par la police
+- h) décision relative à l'exécution d'un retrait d'admonestation
+- i) retrait du permis de navigation
+- j) édition d'un ordre de séquestre
+- k) décision de retrait des droits et autorisations accordés selon article 8 lettre a
+- l) autres décisions non prévues par le présent règlement
+- m) les débours de l'autorité sont calculés conformément aux articles 2 et 5 à 9 de la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 14 mai 1998
 
-747.204
--33.9
-Art. 4
-4.1
-4.2
-4.3
-4.4
+###### Art. 7 Sanctions pénales
 
-Art. 5
+<sup>1</sup> Sanctions pénales:
 
-Autorisation provisoire de naviguer en raison d'une
-inspection technique non terminée
+- a) émolument de la décision pénale
+- b) les débours de l'autorité sont calculés conformément aux articles 2 et 5 à 9 de la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 14 mai 1998
 
-Fr.
+# 4 Dispositions diverses et finales
 
-25.--
+###### Art. 8 Autres émoluments et débours
 
-Plaques en métal avec lettres et chiffres noirs sur fond bleu Fr.
-ou plaques autocollantes avec lettres et chiffres noirs sur
-fond blanc
-Emolument supplémentaire pour numéro de plaques de
-Fr.
-contrôle au choix du détenteur
-Plaques professionnelles
-Fr.
-Dépôt temporaire des plaques en métal auprès d'un office Fr.
-de poste
-Les plaques en métal déposées auprès d'un office de poste
-sont conservées durant deux ans. A l'échéance de ce délai,
-elles seront annulées d'office.
+<sup>1</sup> Autres émoluments et débours:
 
-50.--
+- a) enquête en vue de la délivrance de plaques professionnelles, autorisation d'exploiter une entreprise de louage, autorisation pour contrôles subséquents par atelier reconnu, autorisation pour inspections d'admis- sion des bateaux homologués, autorisation pour services antipollution des moteurs, autorisation d'organiser une manifestation sportive ou une fête nautique: selon le temps consacré
+  -  délivrance d'une autorisation relative à l'article 8 lettre a
+  -  renouvellement annuel de l'autorisation d'exploiter une entreprise de louage:
+  -  sans modification
+  -  avec modification
+  -  contrôle subséquent des entreprises titulaires d'une autorisation ou de permis de circulation collectif: selon le temps consacré
+- b) attestations, déclarations
+- c) renseignements spéciaux et autres prestations non prévues par le présent règlement: selon leur importance
+- d) lois, arrêtés, imprimés: selon le prix du jour
+- e) photocopies: la page
+- f) chaque fois que le coût de la prestation doit être déterminé en fonction du temps consacré, le prix de l'heure est de Fr. 120 par personne
+- g) aux montants facturés en fonction du temps consacré, s'ajoutent les frais de déplacement qui comprennent une indemnité horaire calculée conformément à la lettre f ci-devant et une indemnité de Fr. 0.70 par kilomètre effectif parcouru
 
-Plaques de contrôle
+###### Art. 9 Dispositions finales
 
-30.-80.-30.--
+<sup>1</sup> Le règlement fixant le tarif des émoluments et des frais en matière de navigation intérieure du 7 avril 2004 est abrogé.
 
-Inspections
+<sup>2</sup> Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur le 1<sup>er</sup> juillet 2016.
 
-5.1 Emoluments de base:
-5.1.1 Inspection d'admission d'un bateau sans certificat CE: selon
-le temps consacré, mais au minimum:
-a) bateau de plaisance à rames ou bateau de plaisance se
-Fr. 50.-déplaçant par un autre système de transmission de la
-force humaine
-b) bateau de plaisance motorisé ou à voiles
-Fr. 85.-c) autres bateaux
-Fr. 100.-5.1.2 Inspection d'admission d'un bateau de sport au bénéfice
-d'un certificat CE:
-a) établissement du procès-verbal d'amission
-Fr. 50.-b) établissement du procès verbal du contrôle technique
-Fr. 50.-5.1.3 Inspection périodique et inspection d'office:
-a) bateau à rames ou bateau se déplaçant par un autre
-Fr. 35.-système de transmission de la force humaine
-b) autres bateaux de plaisance ou de sport
-Fr. 50.-c) autres bateaux: selon le temps consacré, mais au
-Fr. 70.-minimum
-d) bateaux de louage, pour les inspections regroupées:
-selon le temps consacré
-5.2 Emoluments supplémentaires:
-a) par moteur fixe
-Fr. 20.-b) par moteur hors-bord
-Fr. 10.-c) par installation sanitaire
-Fr. 10.-d) pour premier plombage
-Fr. 70.-e) par plombage supplémentaire
-Fr. 50.--
+RCV BO/Abl. 27/2016
 
-747.204
--4-
+# Tableau des modifications par date de décision
 
-5.3
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 22.06.2016 | 01.07.2016 | Acte législatif | première version | BO/Abl. 27/2016 |
 
-Art. 6
-6.1
-6.2
-6.3
-6.4
-6.5
-6.6
-6.7
-6.8
+# Tableau des modifications par disposition
 
-Art. 7
-7.1
-7.2
-
-Art. 8
-8.1
-8.2
-8.3
-
-f) mesure des émissions sonores et établissement du
-Fr. 170.-procès-verbal
-g) mesurage de la surface vélique et établissement du
-Fr. 70.-procès-verbal
-Inspection d'admission ou inspection périodique non
-décommandée 3 jours ouvrables avant le jour fixé:
-émolument prévu pour l'inspection manquée.
-Contrôle suite à une inspection non réussie: selon le temps Fr. 35.-consacré, mais au minimum
-Inspection effectuée sur demande hors du programme des
-inspections ou dans un lieu choisi par le détenteur du
-bateau: selon le temps consacré et, en sus, les frais de
-déplacement
-Mesures administratives et d'exécution
-Refus de délivrer un permis de conduire
-Fr. 80.-- à Fr. 300.-Avertissement
-Fr. 80.-- à Fr. 200.-Retrait du permis de conduire
-Fr. 120.-- à Fr. 300.-Interdiction de faire usage d'un permis de
-Fr. 120.-- à Fr. 300.-conduire étranger
-Retrait du permis de navigation
-Fr. 100.-- à Fr. 200.-Retrait d'une autorisation
-Fr. 100.-- à Fr. 200.-Autres décisions non prévues par le présent Fr. 80.-- à Fr. 300.-règlement
-Les débours de l'autorité sont calculés conformément aux articles 2 et 5
-à 9 de la loi fixant le tarif des frais et dépens devant les autorités
-judiciaires ou administratives du 14 mai 1998.
-Sanctions pénales
-Emolument de la décision pénale
-Fr. 60.-- à Fr. 200.-Les débours de l'autorité sont calculés conformément aux articles 2 et 5
-à 9 de la loi fixant le tarif des frais et dépens devant les autorités
-judiciaires ou administratives du 14 mai 1998.
-Autres émoluments et débours
-Enquête en vue de la délivrance d'une autorisation
-d'exploiter une entreprise de louage: selon le temps
-consacré et, en sus, les frais de déplacement
-Délivrance d'une autorisation initiale d'exploiter une
-entreprise de louage
-Renouvellement annuel de l'autorisation d'exploiter une
-entreprise de louage:
-- sans modification
-
-Fr. 100.--
-
-Fr.
-
-65.--
-
-747.204
--58.4
-
-8.5
-8.6
-8.7
-8.8
-8.9
-8.10
-8.11
-8.12
-8.13
-
-- avec modification
-Fr.
-Enquête en vue de la délivrance d'une autorisation
-d'organiser une manifestation sportive ou une fête nautique:
-selon le temps consacré et, en sus, les frais de déplacement
-et autres frais
-Délivrance d'une autorisation d'organiser une manifestation Fr.
-sportive ou une fête nautique
-Enquête en vue de la délivrance de plaques professionnelles Fr.
-Contrôle subséquent des entreprises titulaires d'un permis Fr.
-de circulation collectif et de plaques professionnelles
-Autres prestations non prévues par le présent règlement:
-selon le temps consacré
-Lois, arrêtés, imprimés: selon le prix de vente du jour
-Attestations, déclarations, renseignements spéciaux: selon
-temps consacré
-Photocopies: la page
-Fr.
-Chaque fois que le coût de la prestation doit être déterminé
-en fonction du temps consacré, le prix de l'heure est de Fr.
-100.-- par personne
-Les frais de déplacement comprennent une indemnité
-horaire calculée conformément au chiffre 8.12 ci-devant et
-une indemnité de Fr. 0,60 par kilomètre effectif parcouru.
-
-100.--
-
-100.-160.-100.--
-
-1.--
-
-Art. 9
-Dispositions finales
-1
-Le présent règlement abroge l'arrêté du 29 juin 1983 sur le même objet.
-2
-Il sera publié au Bulletin officiel et entrera en vigueur le 15 avril 2004.
-Ainsi arrêté en Conseil d'Etat, à Sion, le 7 avril 2004.
-Le président du Conseil d'Etat: Jean-Jacques Rey-Bellet
-Le chancelier d'Etat: Henri v. Roten
-
-Powered by TCPDF (www.tcpdf.org)
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 22.06.2016 | 01.07.2016 | première version | BO/Abl. 27/2016 |
