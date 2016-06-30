@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2015-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/4412/show_as_json"
+version: "2016-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/4535/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung des Kantons Solothurn
 
 (KV)
 
-Vom 08.06.1986 (Stand 01.07.2015)
+Vom 08.06.1986 (Stand 01.07.2016)
 
 Das Volk des Kantons Solothurn,
 
@@ -1054,6 +1054,7 @@ gibt sich folgende Verfassung:
 - i) Schiffssteuer;
 - k) Schenkungssteuer;
 - l) Hundesteuer.
+- m)\* Steuern von Gastwirtschafts-, Take-away/Imbiss-Betrieben, Beherbergungs- und Alkoholhandelsbetrieben sowie Betrieben der Sexarbeit.
 
 <sup>2</sup> Zweckgebundene Steuern dürfen nur so lange erhoben werden, als sie benötigt werden.
 
@@ -1219,7 +1220,9 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 
 14. April 2013 am 17. September 2014 (SR), 24. September 2014 (NR);
 
-18. Mai 2014 am 5. März 2015 (SR), 11. März 2015 (NR).
+18. Mai 2014 am 5. März 2015 (SR), 11. März 2015 (NR);
+
+8. März 2015 am 29. Februar 2016 (SR), 3. März 2016 (NR).
 
 GS 90, 453
 
@@ -1300,6 +1303,7 @@ GS 90, 453
 | 14.04.2013 | 01.01.2014 | Art. 105 Abs. 2 | geändert | GS 2013, 11 |
 | 18.05.2014 | 01.07.2015 | Art. 117 Abs. 1 | geändert | GS 2014, 21 |
 | 18.05.2014 | 01.07.2015 | Art. 117 Abs. 2 | eingefügt | GS 2014, 21 |
+| 08.03.2015 | 01.07.2016 | Art. 132 Abs. 1, m) | eingefügt | GS 2015, 62 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1375,6 +1379,7 @@ GS 90, 453
 | Art. 117 Abs. 2 | 18.05.2014 | 01.07.2015 | eingefügt | GS 2014, 21 |
 | Art. 121 Abs. 5 | 11.03.2012 | 11.03.2012 | eingefügt | GS 2012, 15 |
 | Art. 127 | 04.12.1994 | 16.12.1994 | aufgehoben | - |
+| Art. 132 Abs. 1, m) | 08.03.2015 | 01.07.2016 | eingefügt | GS 2015, 62 |
 | Art. 133 Abs. 1 | 12.06.1994 | 12.05.1995 | geändert | - |
 | Art. 133 Abs. 2 | 25.09.1988 | 21.06.1989 | geändert | - |
 | Art. 149 | 04.12.1994 | 14.03.1996 | eingefügt | - |
