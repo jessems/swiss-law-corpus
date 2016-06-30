@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.600"
 title: "Kantonale Verordnung betreffend die Bewilligungspflicht für den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.600/versions/3804/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.600/versions/3862/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3368"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Verordnung betreffend die Bewilligungspflicht für den Erwerb von Grundstücken durch Personen im Ausland[^1][^2]
 
-Vom 18. Dezember 1984 (Stand 1. Januar 2009)
+Vom 18. Dezember 1984 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Verzeigung und Strafverfolgung von Widerhandlungen gemäss Art. 28ff. des Bundesgesetzes erfolgen durch die Staatsanwaltschaft.
+<sup>1</sup> Die Strafverfolgung von Widerhandlungen gemäss Art. 28ff. des Bundesgesetzes erfolgt durch die Staatsanwaltschaft. \*
 
 ###### § 9
 
@@ -61,7 +61,7 @@ beschliesst:
 
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 1985 wirksam.[^5]
 
-² Die Verordnung bedarf der Genehmigung durch den Schweizerischen Bundesrat.[^6]
+Die Verordnung bedarf der Genehmigung durch den Schweizerischen Bundesrat.[^6]
 
 KB 26.01.1985
 
@@ -73,6 +73,7 @@ KB 26.01.1985
 | 22.12.1987 | 01.01.1988 | § 3 | aufgehoben | - |
 | 22.12.1987 | 01.01.1988 | § 4 | aufgehoben | - |
 | 06.07.2004 | 11.07.2004 | § 1 Abs. 2 | aufgehoben | - |
+| 28.06.2016 | 01.07.2016 | § 8 Abs. 1 | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -82,6 +83,7 @@ KB 26.01.1985
 | § 1 Abs. 2 | 06.07.2004 | 11.07.2004 | aufgehoben | - |
 | § 3 | 22.12.1987 | 01.01.1988 | aufgehoben | - |
 | § 4 | 22.12.1987 | 01.01.1988 | aufgehoben | - |
+| § 8 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 
 [^1]: Vom Bundesrat genehmigt am 11. 2. 1985.
 [^2]: Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 24 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 und 5 Abs. 1).
