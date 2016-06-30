@@ -5,18 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordinanza del 25 novembre 2015 sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Ordinanza sull'infrastruttura finanziaria, OInFi)"
 short: "OInFi"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-958.11
 Ordinanza
 sulle infrastrutture del mercato finanziario
 e il comportamento sul mercato nel commercio
 di valori mobiliari e derivati
+
+958.11
+
 (Ordinanza sull’infrastruttura finanziaria, OInFi)
-del 25 novembre 2015 (Stato 1° gennaio 2016)
+del 25 novembre 2015 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 vista la legge del 19 giugno 20151 sull’infrastruttura finanziaria (LInFi),
@@ -63,6 +65,10 @@ stati creati specialmente per singole controparti.
 2 Sono considerati derivati i contratti finanziari il cui prezzo è stabilito segnatamente
 in funzione di:
 
+a.
+
+valori patrimoniali come azioni, obbligazioni, materie prime e metalli preziosi;
+
 RU 2015 5413
 1
 RS 958.1
@@ -70,14 +76,9 @@ RS 958.1
 1
 
 958.11
+b.
 
 Infrastrutture finanziarie
-
-a.
-
-valori patrimoniali come azioni, obbligazioni, materie prime e metalli preziosi;
-
-b.
 
 valori di riferimento come valute, saggi di interesse e indici.
 
@@ -1449,8 +1450,8 @@ Fondi propri
 
 propri minimi) i rischi di credito, i rischi senza controparte, i rischi di mercato e i
 rischi operativi secondo l’articolo 42 OFoP5. La FINMA può esigere ulteriori fondi
-propri conformemente all’articolo 45 capoverso 4 OFoP. Per il calcolo si applicano i
-titoli primo, secondo e terzo dell’OFoP.
+propri conformemente all’articolo 45 OFoP. Per il calcolo si applicano i titoli primo,
+secondo e terzo dell’OFoP.6
 2 I fondi propri dedicati di cui all’articolo 53 capoverso 2 lettera c LInFi ammontano
 
 almeno al 25 per cento dei fondi propri necessari secondo il titolo terzo dell’OFoP.
@@ -1458,13 +1459,13 @@ almeno al 25 per cento dei fondi propri necessari secondo il titolo terzo dell�
 
 dell’attività o della ristrutturazione volontarie. Nel caso di controparti centrali di
 rilevanza sistemica tali fondi devono permettere di attuare il piano ai sensi dell’articolo 72, coprendo tuttavia almeno i costi di esercizio correnti durante sei mesi.
-4 In casi particolari la FINMA può allentare o inasprire i requisiti di cui ai capover-
-
-si 1–3.
 
 5
+6
 
 RS 952.03
+Nuovo testo giusta il n. 2 dell’appendice all’O dell’11 mag. 2016, in vigore dal
+1° lug. 2016 (RU 2016 1725).
 
 21
 
@@ -1472,6 +1473,9 @@ RS 952.03
 
 Infrastrutture finanziarie
 
+4 In casi particolari la FINMA può allentare o inasprire i requisiti di cui ai capover-
+
+si 1–3.
 5 La controparte centrale deve disporre di un piano che indichi come reperire altri
 
 fondi propri qualora i suoi fondi propri non soddisfino più i requisiti di cui ai capoversi 1–4. Il piano deve essere approvato dall’organo di alta direzione, vigilanza e
@@ -1488,7 +1492,7 @@ Ripartizione dei rischi
 
 La controparte centrale sorveglia i rischi di credito nei confronti di una singola
 controparte o di un gruppo di controparti associate basandosi sui principi di calcolo
-stabiliti alla sezione 4 del capitolo 1 del titolo quarto dell’OFoP6.
+stabiliti alla sezione 4 del capitolo 1 del titolo quarto dell’OFoP7.
 Art. 50
 
 Liquidità
@@ -1527,10 +1531,8 @@ finanziarie solvibili mediante linee di credito garantito o linee di pronti cont
 colo 52 capoverso 1 LInFi sulla base di diversi scenari di stress. A tal fine, applica
 alla liquidità scarti di garanzia adeguati anche in condizioni di mercato estreme ma
 plausibili. Essa diversifica i suoi fornitori di liquidità.
-3 La strategia d’investimento della controparte centrale deve essere in linea con la
 
-sua strategia di gestione dei rischi. La controparte è tenuta a evitare i rischi di concentrazione.
-6
+7
 
 22
 
@@ -1538,9 +1540,12 @@ RS 952.03
 
 O sull’infrastruttura finanziaria
 
-Art. 51
-
 958.11
+
+3 La strategia d’investimento della controparte centrale deve essere in linea con la
+
+sua strategia di gestione dei rischi. La controparte è tenuta a evitare i rischi di concentrazione.
+Art. 51
 
 Trasferibilità
 (art. 55 LInFi)
@@ -1599,12 +1604,6 @@ Garanzie
 1 Il depositario centrale deve disporre di sufficienti garanzie per coprire interamente
 
 i suoi rischi di credito correnti.
-2 Esso evita i rischi di concentrazione connessi con le garanzie e si assicura di poter
-
-disporre delle garanzie in modo tempestivo.
-3 Esso prevede procedure sulla base delle quali può verificare i modelli e i parametri
-
-impiegati per la gestione dei rischi ed effettua regolarmente tali verifiche.
 
 23
 
@@ -1612,6 +1611,12 @@ impiegati per la gestione dei rischi ed effettua regolarmente tali verifiche.
 
 Infrastrutture finanziarie
 
+2 Esso evita i rischi di concentrazione connessi con le garanzie e si assicura di poter
+
+disporre delle garanzie in modo tempestivo.
+3 Esso prevede procedure sulla base delle quali può verificare i modelli e i parametri
+
+impiegati per la gestione dei rischi ed effettua regolarmente tali verifiche.
 4 Il depositario centrale riduce al minimo i rischi connessi con i propri valori patri-
 
 moniali o con le garanzie e i valori patrimoniali dei partecipanti affidandoli in custodia a una parte terza. In particolare, esso affida in custodia le garanzie e i valori
@@ -1632,9 +1637,9 @@ Fondi propri
 1 Il depositario centrale deve coprire con fondi propri pari all’8 per cento (fondi
 
 propri minimi) i rischi di credito, i rischi senza controparte, i rischi di mercato e i
-rischi operativi secondo l’articolo 42 OFoP7. La FINMA può esigere ulteriori fondi
-propri conformemente all’articolo 45 capoverso 4 OFoP. Per il calcolo si applicano i
-titoli primo, secondo e terzo dell’OFoP.
+rischi operativi secondo l’articolo 42 OFoP8. La FINMA può esigere ulteriori fondi
+propri conformemente all’articolo 45 OFoP. Per il calcolo si applicano i titoli primo,
+secondo e terzo dell’OFoP.9
 2 Per il resto si applica per analogia l’articolo 48 capoversi 3–6.
 
 Art. 57
@@ -1643,7 +1648,7 @@ Ripartizione dei rischi
 (art. 66 LInFi)
 
 Il depositario centrale sorveglia i rischi di credito nei confronti di una singola controparte o di controparti associate a un gruppo basandosi sui principi di calcolo
-stabiliti alla sezione 4 del capitolo 1 del titolo quarto dell’OFoP8.
+stabiliti alla sezione 4 del capitolo 1 del titolo quarto dell’OFoP10.
 Art. 58
 
 Liquidità
@@ -1651,15 +1656,24 @@ Liquidità
 
 1 Per liquidità in una valuta secondo l’articolo 67 capoverso 1 LInFi si intendono:
 
-7
+a.
+
 8
+9
+10
 
 24
 
-a.
-
 il contante in detta valuta detenuto presso una banca centrale o un’istituzione
 finanziaria solvibile;
+RS 952.03
+Nuovo testo giusta il n. 2 dell’appendice all’O dell’11 mag. 2016, in vigore dal
+1° lug. 2016 (RU 2016 1725).
+RS 952.03
+
+O sull’infrastruttura finanziaria
+
+958.11
 
 b.
 
@@ -1670,13 +1684,6 @@ c.
 
 le linee di credito non garantito in detta valuta concordate contrattualmente,
 approvate e utilizzabili presso un’istituzione finanziaria solvibile senza ulteriore decisione creditizia;
-
-RS 952.03
-RS 952.03
-
-O sull’infrastruttura finanziaria
-
-958.11
 
 d.
 
@@ -1744,7 +1751,12 @@ d.
 
 una descrizione chiara della modifica.
 
+25
+
+958.11
 Art. 61
+
+Infrastrutture finanziarie
 
 Pubblicazione dei dati
 (art. 76 LInFi)
@@ -1755,11 +1767,6 @@ ni aperte, il volume delle transazioni e i valori per le seguenti categorie di d
 a.
 
 derivati su merci;
-25
-
-958.11
-
-Infrastrutture finanziarie
 
 b.
 
@@ -1832,17 +1839,17 @@ Accesso ai dati da parte di autorità estere
 
 mercati finanziari l’accesso ai dati relativi alle transazioni esclusivamente ai fini
 dell’esecuzione di loro competenza delle leggi sui mercati finanziari.
-2 Il repertorio di dati sulle negoziazioni respinge le domande che concernono transa-
-
-zioni e posizioni delle banche centrali.
 
 26
 
 O sull’infrastruttura finanziaria
 
-Art. 64
-
 958.11
+
+2 Il repertorio di dati sulle negoziazioni respinge le domande che concernono transa-
+
+zioni e posizioni delle banche centrali.
+Art. 64
 
 Procedura
 (art. 77 e 78 LInFi)
@@ -1907,6 +1914,12 @@ la descrizione dei dati richiesti.
 
 2 I dati trasmessi non devono permettere di identificare le parti contrattuali.
 
+27
+
+958.11
+
+Infrastrutture finanziarie
+
 Capitolo 6: Sistemi di pagamento
 Art. 66
 
@@ -1917,12 +1930,6 @@ Principi di compensazione e regolamento
 
 conformi alla legge delle obbligazioni di pagamento.
 2 Esso stabilisce il momento a partire dal quale:
-
-27
-
-958.11
-
-Infrastrutture finanziarie
 
 a.
 
@@ -1978,6 +1985,13 @@ Adempimento delle obbligazioni di pagamento
 1 Il sistema di pagamento permette il regolamento di pagamenti mediante trasferi-
 
 mento di depositi a vista detenuti presso una banca centrale.
+
+28
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 2 Qualora questo sia impossibile o non praticabile, utilizza un mezzo di pagamento
 
 con rischi di credito e di liquidità nulli o bassi. Il sistema di pagamento riduce al
@@ -1986,14 +2000,7 @@ minimo e sorveglia in modo continuativo tali rischi.
 
 partecipanti di evitare i rischi legati all’adempimento delle loro obbligazioni garantendo che il regolamento di un’obbligazione abbia luogo soltanto se è assicurato
 anche il regolamento dell’altra obbligazione.
-
-28
-
-O sull’infrastruttura finanziaria
-
 Art. 69
-
-958.11
 
 Fondi propri
 (art. 82 LInFi)
@@ -2041,6 +2048,13 @@ Verifica
 
 tima adempie le obbligazioni risultanti dalla legge, dalla presente ordinanza e dalle
 proprie basi contrattuali.
+
+29
+
+958.11
+
+Infrastrutture finanziarie
+
 2 La società di audit della sede di negoziazione coordina le sue verifiche con l’or-
 
 gano di sorveglianza del commercio e gli sottopone il rapporto di audit.
@@ -2053,12 +2067,6 @@ Restituzione volontaria dell’autorizzazione
 
 piano che indichi come concludere in modo ordinato i processi operativi di rilevanza
 sistemica in caso di cessazione volontaria dell’attività. Il piano tiene conto del tempo
-29
-
-958.11
-
-Infrastrutture finanziarie
-
 necessario affinché i partecipanti possano connettersi a un’infrastruttura alternativa.
 Deve essere approvato dall’organo di alta direzione, vigilanza e controllo.
 2 Il capoverso 1 si applica anche se la conclusione di un processo operativo di rile-
@@ -2103,7 +2111,14 @@ posizione seguita dalla riapertura di una posizione equivalente.
 sotto forma di valori mobiliari o di altri valori patrimoniali il cui valore può essere
 determinato in modo oggettivo passano, con il trasferimento di una posizione, al
 partecipante assuntore.
+
+30
+
+O sull’infrastruttura finanziaria
+
 Art. 75
+
+958.11
 
 Differimento della disdetta di contratti
 (art. 92 LInFi)
@@ -2112,15 +2127,9 @@ Differimento della disdetta di contratti
 
 a.
 
-30
-
 i contratti sull’acquisto, sulla vendita, sul riacquisto, sul prestito di valori
 mobiliari e diritti valori e sulla negoziazione di opzioni su valori mobiliari e
 diritti valori;
-
-O sull’infrastruttura finanziaria
-
-958.11
 
 b.
 
@@ -2168,7 +2177,13 @@ come unità giuridica.
 
 personalità giuridica secondo il diritto ad esse applicabile nonché i trust e altre
 strutture analoghe.
+
+31
+
+958.11
 Art. 78
+
+Infrastrutture finanziarie
 
 Succursali
 (art. 93 cpv. 5 LInFi)
@@ -2177,13 +2192,7 @@ Se constata che una succursale svizzera di una controparte estera sottostà a un
 regolamentazione che in punti essenziali non corrisponde ai requisiti di legge, la
 FINMA può assoggettare la succursale, per le operazioni in derivati effettuate da
 quest’ultima, agli articoli 93–117 LInFi relativi al commercio di derivati.
-
-31
-
-958.11
 Art. 79
-
-Infrastrutture finanziarie
 
 Eccezioni per altre istituzioni pubbliche
 (art. 94 cpv. 2 LInFi)
@@ -2248,9 +2257,13 @@ Adempimento di obblighi secondo il diritto estero
 
 commercio di derivati e le disposizioni sulla vigilanza sono paragonabili a quelle
 svizzere nei loro effetti sostanziali.
-2 Questa condizione è soddisfatta in riferimento a:
-
 32
+
+O sull’infrastruttura finanziaria
+
+958.11
+
+2 Questa condizione è soddisfatta in riferimento a:
 
 a.
 
@@ -2261,10 +2274,6 @@ OTC standardizzati;
 b.
 
 l’obbligo di comunicazione di cui all’articolo 104 LInFi, se la comunicazione contiene almeno le indicazioni di cui all’articolo 105 capoverso 2 LInFi;
-
-O sull’infrastruttura finanziaria
-
-958.11
 
 c.
 
@@ -2387,7 +2396,7 @@ O sull’infrastruttura finanziaria
 
 c.
 
-sono considerate operazioni di copertura secondo una norma contabile riconosciuta di cui all’articolo 1 dell’ordinanza del 21 novembre 20129 sulle
+sono considerate operazioni di copertura secondo una norma contabile riconosciuta di cui all’articolo 1 dell’ordinanza del 21 novembre 201211 sulle
 norme contabili riconosciute; o
 
 d.
@@ -2436,7 +2445,7 @@ Media di una posizione lorda
 Per il calcolo della media di una posizione lorda nelle operazioni in derivati OTC in
 corso si applicano le regole seguenti:
 
-9
+11
 
 a.
 
@@ -2861,9 +2870,9 @@ questione.
 4 Il margine iniziale per un «netting set» è calcolato secondo l’allegato 3.
 5 Le controparti finanziarie che applicano un approccio modello dei rischi di mercato
 
-autorizzato dalla FINMA secondo l’articolo 88 OFoP10 per il calcolo delle posizioni
+autorizzato dalla FINMA secondo l’articolo 88 OFoP12 per il calcolo delle posizioni
 ponderate in funzione del rischio o che applicano un modello di mercato autorizzato
-dalla FINMA per il calcolo della solvibilità nel quadro del Test svizzero di solvibilità (SST) secondo gli articoli 50a–50d dell’ordinanza del 9 novembre 200511 sulla
+dalla FINMA per il calcolo della solvibilità nel quadro del Test svizzero di solvibilità (SST) secondo gli articoli 50a–50d dell’ordinanza del 9 novembre 200513 sulla
 sorveglianza possono calcolare il margine iniziale su questa base fino a quando non
 si sarà affermato un modello standard riconosciuto in tutto il settore e armonizzato a
 livello internazionale. La FINMA disciplina i criteri tecnici che devono essere
@@ -2873,8 +2882,8 @@ soddisfatti dall’approccio modello o dal modello di mercato.
 derivati il metodo di calcolo secondo il capoverso 1 o secondo il capoverso 5, non lo
 possono più cambiare.
 
-10
-11
+12
+13
 
 RS 952.03
 RS 961.011
@@ -2914,7 +2923,7 @@ le obbligazioni fondiarie di elevata qualità e i titoli di credito coperti;
 
 e.
 
-le azioni di un indice principale secondo l’articolo 4 lettera b OFoP12, comprese le obbligazioni convertibili;
+le azioni di un indice principale secondo l’articolo 4 lettera b OFoP14, comprese le obbligazioni convertibili;
 
 f.
 
@@ -2947,7 +2956,7 @@ proprie della volatilità dei prezzi di mercato e dei corsi di cambio purché so
 gli standard minimi qualitativi e quantitativi indicati nell’allegato 5.
 4 Esse adottano misure per:
 
-12
+14
 
 42
 
@@ -3026,18 +3035,17 @@ b.
 
 dopo la scadenza di un termine di nove mesi, per le nuove operazioni in derivati che:
 1. i partecipanti a una controparte centrale autorizzata o riconosciuta concludono con altre controparti finanziarie, o
-2. le altre controparti finanziarie che non sono piccole concludono tra
-loro;
+2. le altre controparti finanziarie che non sono piccole concludono traloro;
 
-43
-
-958.11
 c.
-
-Infrastrutture finanziarie
 
 dopo la scadenza di un termine di 12 mesi, per tutte le altre nuove operazioni
 in derivati concluse.
+43
+
+958.11
+
+Infrastrutture finanziarie
 
 Art. 109
 
@@ -3085,12 +3093,6 @@ Operazioni infragruppo
 
 Alle operazioni infragruppo si applica l’articolo 91.
 
-44
-
-O sull’infrastruttura finanziaria
-
-958.11
-
 Sezione 6: Documentazione e verifica
 Art. 113
 
@@ -3100,6 +3102,9 @@ Documentazione
 1 Le controparti finanziarie e non finanziarie disciplinano per iscritto i processi con
 
 cui garantiscono l’adempimento degli obblighi per:
+
+44
+
 a.
 
 la compensazione per il tramite di una controparte centrale (art. 97 LInFi);
@@ -3107,6 +3112,10 @@ la compensazione per il tramite di una controparte centrale (art. 97 LInFi);
 b.
 
 la determinazione dei valori soglia (art. 100 LInFi);
+
+O sull’infrastruttura finanziaria
+
+958.11
 
 c.
 
@@ -3138,7 +3147,7 @@ misure per rispettare in particolare gli obblighi relativi al commercio di deriv
 menzionati all’articolo 113 capoverso 1 lettere a–e.
 2 In occasione della verifica, tiene conto dei principi dell’importanza e della verifica
 basata sul rischio.
-3 L’ufficio di revisione di cui all’articolo 727 del Codice delle obbligazioni (CO)13
+3 L’ufficio di revisione di cui all’articolo 727 del Codice delle obbligazioni (CO)15
 
 presenta al consiglio d’amministrazione il risultato della verifica in una relazione
 completa secondo l’articolo 728b capoverso 1 CO.
@@ -3153,8 +3162,12 @@ termine per l’eliminazione delle infrazioni comunicate.
 
 operazioni in derivati e al termine di tale periodo non sono in corso operazioni in
 derivati, il rendiconto secondo i capoversi 3 e 4 può essere tralasciato.
+7 Se la società non elimina entro il termine stabilito secondo il capoverso 5 le infra-
 
-13
+zioni che le sono state comunicate o se queste si ripetono, l’ufficio di revisione
+segnala le infrazioni al DFF.
+
+15
 
 RS 220
 
@@ -3163,11 +3176,6 @@ RS 220
 958.11
 
 Infrastrutture finanziarie
-
-7 Se la società non elimina entro il termine stabilito secondo il capoverso 5 le infra-
-
-zioni che le sono state comunicate o se queste si ripetono, l’ufficio di revisione
-segnala le infrazioni al DFF.
 
 Capitolo 2: Pubblicità delle partecipazioni
 Art. 115
@@ -3219,18 +3227,18 @@ ammonta al minimo a 50 000 franchi e al massimo a
 250 000 franchi. In casi particolari, a seconda dell’entità e della complessità della
 transazione, l’emolumento può essere ridotto o aumentato del 50 per cento al massimo.
 
-46
-
-O sull’infrastruttura finanziaria
-
-958.11
-
 4 Se vengono offerti valori mobiliari in permuta che sono quotati in una borsa,
 
 l’importo complessivo dell’offerta è determinato sulla base del corso medio ponderato in funzione del volume delle chiusure borsistiche degli ultimi 60 giorni che
 precedono la sottomissione dell’offerta o l’annuncio preliminare alla Commissione
 delle offerte pubbliche di acquisto. Per valori mobiliari illiquidi o non quotati,
 l’emolumento è determinato sulla base della valutazione effettuata dal controllore.
+46
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 5 In casi particolari, segnatamente quando la società bersaglio o un azionista qualifi-
 
 cato causa alla Commissione delle offerte pubbliche di acquisto oneri supplementari,
@@ -3276,12 +3284,6 @@ b.
 delle azioni che l’offerente detiene indirettamente o d’intesa con terzi al
 momento della richiesta di annullamento dei titoli restanti.
 
-47
-
-958.11
-
-Infrastrutture finanziarie
-
 Art. 121
 
 Procedura in caso di annullamento dei titoli di partecipazione
@@ -3293,6 +3295,13 @@ restanti
 titoli restanti, il tribunale ne informa il pubblico e comunica agli altri azionisti che
 possono partecipare alla procedura. A tale scopo fissa un termine minimo di tre mesi
 a contare dal giorno della prima pubblicazione.
+
+47
+
+958.11
+
+Infrastrutture finanziarie
+
 2 La pubblicazione prevista viene effettuata tre volte nel Foglio ufficiale svizzero di
 
 commercio. Il tribunale può prescrivere in via eccezionale altre forme adeguate di
@@ -3343,22 +3352,18 @@ precedenti la pubblicazione del programma di riacquisto;
 d.
 
 il prezzo di acquisto non supera:
-
-O sull’infrastruttura finanziaria
-
-1.
-2.
-
-958.11
-
-l’ultimo prezzo di chiusura realizzato indipendentemente sulla linea ordinaria di negoziazione, o
-il miglior prezzo corrente offerto indipendentemente sulla linea ordinaria di negoziazione, purché quest’ultimo sia inferiore al prezzo di cui al
+1. l’ultimo prezzo di chiusura realizzato indipendentemente sulla linea ordinaria di negoziazione, o
+2. il miglior prezzo corrente offerto indipendentemente sulla linea ordinaria di negoziazione, purché quest’ultimo sia inferiore al prezzo di cui al
 numero 1;
 
 e.
 
 durante le interruzioni della negoziazione e all’asta di apertura e di chiusura
 non vengono fissati corsi;
+
+O sull’infrastruttura finanziaria
+
+958.11
 
 f.
 
@@ -3405,13 +3410,6 @@ i singoli riacquisti sono pubblicati dall’emittente al più tardi il giorno di
 
 re riacquisti di un volume superiore a quello previsto dai capoversi 1 lettere b e c e 2
 lettera b, se ciò è conciliabile con gli interessi degli investitori.
-
-49
-
-958.11
-
-Infrastrutture finanziarie
-
 4 Si presume che gli articoli 142 capoverso 1 lettera a e 143 capoverso 1 LInFi non
 
 siano violati se il prezzo di acquisto pagato su una linea separata di negoziazione
@@ -3425,14 +3423,20 @@ b.
 il miglior prezzo corrente offerto sulla linea ordinaria di negoziazione, per
 quanto quest’ultimo sia inferiore al prezzo di cui alla lettera a.
 
+49
+
+958.11
+
+Infrastrutture finanziarie
+
 Art. 124
 
 Periodi di blackout
 (art. 142 cpv. 2 e art. 143 cpv. 2 LInFi)
 
 1 L’articolo 123 capoversi 1 e 2 non si applica al riacquisto di titoli di partecipazione
-propri, se il programma di riacquisto è annunciato o se il riacquisto di titoli di partecipazione propri è effettuato:
 
+propri, se il programma di riacquisto è annunciato o se il riacquisto di titoli di partecipazione propri è effettuato:
 a.
 
 mentre l’emittente rinvia la notifica di un fatto che potrebbe influenzare i
@@ -3486,15 +3490,15 @@ b.
 
 il tipo, lo scopo e l’oggetto del programma di riacquisto;
 
-O sull’infrastruttura finanziaria
-
 c.
-
-958.11
 
 il calendario.
 
+O sull’infrastruttura finanziaria
+
 Art. 126
+
+958.11
 
 Stabilizzazione dei prezzi dopo il collocamento pubblico di valori
 mobiliari
@@ -3538,6 +3542,9 @@ Altre operazioni in valori mobiliari ammesse
 
 campo d’applicazione degli articoli 142 capoverso 1 lettera a e 143 capoverso 1
 LInFi:
+
+16
+
 a.
 
 operazioni in valori mobiliari per attuare la propria decisione di effettuare
@@ -3552,17 +3559,16 @@ operazioni in valori mobiliari se sono effettuate nell’ambito di compiti pubbl
 1. la Confederazione, i Cantoni o i Comuni,
 2. la BNS,
 3. la BRI, e
+4. le banche multilaterali di sviluppo secondo l’articolo 63 capoverso 2
+lettera c OFoP16.
+
+RS 952.03
 
 51
 
 958.11
 
 Infrastrutture finanziarie
-
-4.
-
-le banche multilaterali di sviluppo secondo l’articolo 63 capoverso 2
-lettera c OFoP14.
 
 2 È possibile stabilire che il capoverso 1 venga applicato anche a operazioni in valori
 
@@ -3621,22 +3627,19 @@ Infrastrutture del mercato finanziario
 capoverso 2, 37 capoverso 1 lettera d e capoverso 2, 40 secondo periodo e 41–43
 devono essere adempiuti al più tardi 12 mesi dopo l’entrata in vigore della presente
 ordinanza.
-14
-
-52
-
-RS 952.03
-
-O sull’infrastruttura finanziaria
-
-958.11
-
 2 Fino al 1° gennaio 2017 la deroga all’obbligo di comunicazione di cui all’arti-
 
 colo 37 capoverso 4 può essere fatta valere senza un accordo secondo l’articolo 37
 capoverso 4 LInFi o uno scambio di informazioni tra la FINMA e la competente
 autorità estera di vigilanza.
+
+52
+
+O sull’infrastruttura finanziaria
+
 Art. 130
+
+958.11
 
 Comunicazione a un repertorio di dati sulle negoziazioni
 
@@ -3695,17 +3698,18 @@ a.
 
 dal 1° settembre 2016 alle controparti la cui media aggregata della posizione
 lorda a fine mese dei derivati OTC non compensati centralmente a livello di
+gruppo finanziario o assicurativo o di gruppo in ciascuno dei mesi di marzo,
+aprile e maggio 2016 supera i 3000 miliardi di franchi;
+
+b.
+
+dal 1° settembre 2017 a tutte le altre controparti.
+
 53
 
 958.11
 
 Infrastrutture finanziarie
-
-gruppo finanziario o assicurativo o di gruppo in ciascuno dei mesi di marzo,
-aprile e maggio 2016 supera i 3000 miliardi di franchi;
-b.
-
-dal 1° settembre 2017 a tutte le altre controparti.
 
 5 L’obbligo di scambiare un margine iniziale si applica alle controparti la cui media
 
@@ -3743,7 +3747,7 @@ Art. 133
 Istituti di previdenza e fondazioni d’investimento
 
 Per gli istituti di previdenza e le fondazioni d’investimento secondo gli articoli 48 e
-seguenti della legge federale del 25 giugno 198215 sulla previdenza professionale per
+seguenti della legge federale del 25 giugno 198217 sulla previdenza professionale per
 la vecchiaia, i superstiti e l’invalidità, l’obbligo di compensazione secondo
 l’articolo 97 LInFi non si applica fino al 16 agosto 2017 alle operazioni in derivati
 effettuate ai fini della riduzione dei rischi secondo l’articolo 87.
@@ -3758,7 +3762,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
-15
+17
 
 54
 
@@ -3772,9 +3776,9 @@ Allegato 1
 
 Modifica di altri atti normativi
 Gli atti normativi qui appresso sono modificati come segue:
-...16
+...18
 
-16
+18
 
 Le mod. possono essere consultate alla RU 2015 5413.
 
@@ -3789,8 +3793,8 @@ Allegato 2
 
 Indicazioni da comunicare ai repertori di dati sulle negoziazioni
 Legenda relativa alla colonna «Convalida per T / P / V»:
-T: Comunicazione di una transazione singola17
-P: Comunicazione di una posizione18
+T: Comunicazione di una transazione singola19
+P: Comunicazione di una posizione20
 V: Comunicazione di una valutazione
 Campo
 
@@ -3801,8 +3805,8 @@ Parti contraenti
 controparte soggetta
 all’obbligo di comunicazione
 
-17
-18
+19
+20
 
 56
 
@@ -3926,14 +3930,14 @@ N
 
 Per controparti finanziarie:
 – A = banche secondo l’articolo 1 capoverso 1 della legge dell’8 novembre
-193419 sulle banche
+193421 sulle banche
 – B = commercianti di valori mobiliari
 secondo l’articolo 2 lettera d della legge
-federale del 24 marzo 199520 sulle
+federale del 24 marzo 199522 sulle
 borse
 
-19
-20
+21
+22
 
 57
 
@@ -3959,27 +3963,27 @@ Valori ammessi
 
 – C = imprese di assicurazione e di
 riassicurazione secondo l’articolo 2 capoverso 1 della legge del 17 dicembre
-200421 sulla sorveglianza degli assicuratori
+200423 sulla sorveglianza degli assicuratori
 – D = società madri di un gruppo finanziario o assicurativo o di un conglomerato finanziario o assicurativo
 – E = direzioni dei fondi e gestori patrimoniali di investimenti collettivi di capitale secondo l’articolo 13 capoverso 2
 lettere a e f della legge del 23 giugno
-200622 sugli investimenti collettivi
+200624 sugli investimenti collettivi
 (LICol)
 – F = investimenti collettivi di capitale ai
 sensi della LICol
 – G = istituti di previdenza e fondazioni
 d’investimento secondo gli articoli 48
 segg. della legge federale del 25 giugno
-198223 sulla previdenza professionale
+198225 sulla previdenza professionale
 per la vecchiaia, i superstiti e
 l’invalidità
 Per controparti non finanziarie:
 – H = petrolio e gas naturale
 – I = sostanze di base (chimica, materie
 prime)
-21
-22
 23
+24
+25
 
 58
 
@@ -6081,10 +6085,10 @@ nd
 
 nd
 
-I titoli che rientrerebbero nelle classi di rating 6 o 7 secondo l’allegato 2 OFoP24 di
+I titoli che rientrerebbero nelle classi di rating 6 o 7 secondo l’allegato 2 OFoP26 di
 regola non sono riconosciuti come garanzie.
 
-24
+26
 
 82
 
