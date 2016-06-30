@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.2"
 title: "Gesetz über die Agglomerationen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/20125/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/20127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4627"
 format: "pdf"
 ---
@@ -551,6 +551,7 @@ Art. 34
 Folgende Bestimmungen des Gesetzes über die Gemeinden gelten
 sinngemäss:
 a) der Artikel 7b über die massgebliche Bevölkerungszahl;
+abis)Artikel 40 über die Anwesenheit des Gemeinderats;
 b) die Artikel 56 Abs. 2, 59, 61, 61a und 64–66 über den Gemeinderat;
 bbis) die Artikel 9bis und 38 Abs. 4 über die Öffentlichkeit der Sitzungen der
 Gemeindeversammlung bzw. des Generalrats sowie den öffentlichen
@@ -558,7 +559,6 @@ Charakter der entsprechenden Dokumente;
 c) der Artikel 83 über die Vertretung;
 cbis) die Artikel 83a Abs. 1 und 125a über die Information, den Zugang zu
 amtlichen Dokumenten und die Konsultation der Bevölkerung;
-d) der Artikel 83b über das Amtsgeheimnis;
 1
 
 11
@@ -567,6 +567,7 @@ Agglomerationen – G
 
 140.2
 
+d) der Artikel 83b über das Amtsgeheimnis;
 e) der Artikel 83c über die Haftung;
 f) die Artikel 84 und 84bis über die Reglemente und die Dokumente über
 die Zusammenarbeit mit Dritten;
@@ -587,10 +588,10 @@ p) der Artikel 132 über die Zusammenarbeit mit Gemeinden anderer
 Kantone.
 2 Sehen die Statuten oder ein Reglement nichts anderes vor, so gelten
 folgende Bestimmungen des Gesetzes über die Gemeinden sinngemäss:
-a) die Artikel 16, 17 und 117 Abs. 1 und 3 über die Beratungen;
-b) der Artikel 18 Abs. 1, 2 und 4 über die Beschlussfassung;
-c) der Artikel 19 über die Wahlen;
-d) der Artikel 22 über das Protokoll;
+a) Artikel 117 Abs. 1 und 2 über die Beratungen;
+b) …
+c) …
+d) …
 dbis)der Artikel 29a über die Vereidigung der Generalratsmitglieder;
 e) die Artikel 57, 58, 62 und 63 über den Gemeinderat;
 f) die Artikel 15bis und 67 über die Kommissionen;
