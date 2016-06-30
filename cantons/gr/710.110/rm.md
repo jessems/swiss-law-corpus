@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/43601/rm"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/43608/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Ordinaziun da finanzas dal chantun Grischun (OFC)
-dals 25-09-2012 (versiun dals 01-01-2016)
+dals 25-09-2012 (versiun dals 01-07-2016)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 25 da settember 2012
@@ -650,8 +650,8 @@ El fixescha annualmain las tariffas da tschains per ils chapitals activs e passi
 tschains da retard e da bunificaziun, las taxas d'admoniziun e d'incassament sco er
 las taxas ch'èn decisivas per las restituziuns. Ils tschains da retard importan
 maximalmain 6 pertschient, las taxas per admoniziuns maximalmain 30 francs, las
-taxas per dumondas da scussiun maximalmain 50 francs e las taxas per dumondas
-d'iniziar la procedura da dretg maximalmain 200 francs.
+taxas per dumondas da scussiun maximalmain 100 francs e las taxas per dumondas
+d'iniziar la procedura da dretg maximalmain 200 francs. *
 3
 El autorisescha advocatas ed advocats da substituir il chantun en fatgs da
 pretensiuns.
@@ -989,6 +989,7 @@ Conclus
 15-12-2015
 15-12-2015
 15-12-2015
+15-02-2016
 
 18
 
@@ -1039,6 +1040,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-07-2016
 
 Element
 relasch
@@ -1087,6 +1089,7 @@ Art. 34 al. 4
 Art. 34 al. 5
 Art. 34 al. 6
 Agiunta 1
+Art. 37 al. 2
 
 Modificaziun
 emprima versiun
@@ -1135,6 +1138,7 @@ aboliziun
 aboliziun
 aboliziun
 midada dal cuntegn
+midada
 
 Publicaziun en la CUL
 2014-039
@@ -1182,6 +1186,7 @@ Publicaziun en la CUL
 2015-050
 2015-050
 2015-050
+2016-002
 
 710.110
 
@@ -1218,6 +1223,7 @@ Art. 36 al. 2
 Art. 36 al. 2, a)
 Art. 36 al. 2, b)
 Art. 36 al. 3
+Art. 37 al. 2
 Art. 44 al. 1
 Art. 44 al. 2
 Art. 44 al. 3
@@ -1266,6 +1272,7 @@ Conclus
 16-12-2014
 16-12-2014
 16-12-2014
+15-02-2016
 16-12-2014
 16-12-2014
 16-12-2014
@@ -1314,6 +1321,7 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-07-2016
 01-01-2015
 01-01-2015
 01-01-2015
@@ -1366,6 +1374,7 @@ midada
 midada
 midada
 midada
+midada
 midada dal titel
 midada
 midada
@@ -1409,6 +1418,7 @@ Publicaziun en la CUL
 2014-039
 2014-039
 2014-039
+2016-002
 2014-039
 2014-039
 2014-039

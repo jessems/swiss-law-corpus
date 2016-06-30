@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/43601/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/43608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Verordnung über den kantonalen Finanzhaushalt (FHV)
-Vom 25. September 2012 (Stand 1. Januar 2016)
+Vom 25. September 2012 (Stand 1. Juli 2016)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 25. September 2012
@@ -270,8 +270,7 @@ Art. 17
 Aufbau des Rechnungswesens
 1
 Die Bilanz mit Finanz- und Verwaltungsvermögen sowie Fremd- und Eigenkapital,
-der Anhang mit dem Eigenkapitalnachweis, dem Rückstellungs-, Beteiligungs-,
-Gewährleistungs- und Anlagespiegel sowie die Arten- und Funktionengliederung der
+der Anhang mit dem Eigenkapitalnachweis, dem Rückstellungs-, Beteiligungs-, Gewährleistungs- und Anlagespiegel sowie die Arten- und Funktionengliederung der
 Erfolgs- und Investitionsrechnung sind im Detail gemäss dem Anhang dieser Verordnung auszugestalten. *
 Art. 18
 Erfolgsrechnung
@@ -553,7 +552,7 @@ zu koordinieren.
 Es setzt jährlich die Zinssätze für die Aktiv- und Passivkapitalien, die Verzugs- und
 Vergütungszinsen, die Mahn- und Inkassogebühren sowie die massgebenden Gebühren für Rückerstattungen fest. Die Verzugszinsen betragen höchstens sechs Prozent,
 die Gebühren für Mahnungen höchstens 30 Franken, für Betreibungsbegehren
-höchstens 50 Franken und für Rechtsöffnungsbegehren höchstens 200 Franken.
+höchstens 100 Franken und für Rechtsöffnungsbegehren höchstens 200 Franken. *
 3
 Es erteilt Vollmachten an Rechtsanwälte für die Vertretung des Kantons in Forde rungssachen.
 
@@ -851,6 +850,7 @@ Beschluss
 15.12.2015
 15.12.2015
 15.12.2015
+15.02.2016
 
 Inkrafttreten
 01.12.2012
@@ -899,6 +899,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2016
 
 Element
 Erlass
@@ -947,6 +948,7 @@ Art. 34 Abs. 4
 Art. 34 Abs. 5
 Art. 34 Abs. 6
 Anhang 1
+Art. 37 Abs. 2
 
 Änderung
 Erstfassung
@@ -995,6 +997,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 Inhalt geändert
+geändert
 
 AGS Fundstelle
 2014-039
@@ -1042,6 +1045,7 @@ AGS Fundstelle
 2015-050
 2015-050
 2015-050
+2016-002
 
 17
 
@@ -1080,6 +1084,7 @@ Art. 36 Abs. 2
 Art. 36 Abs. 2, a)
 Art. 36 Abs. 2, b)
 Art. 36 Abs. 3
+Art. 37 Abs. 2
 Art. 44 Abs. 1
 Art. 44 Abs. 2
 Art. 44 Abs. 3
@@ -1130,6 +1135,7 @@ Beschluss
 16.12.2014
 16.12.2014
 16.12.2014
+15.02.2016
 16.12.2014
 16.12.2014
 16.12.2014
@@ -1178,6 +1184,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.07.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1230,6 +1237,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1273,6 +1281,7 @@ AGS Fundstelle
 2014-039
 2014-039
 2014-039
+2016-002
 2014-039
 2014-039
 2014-039
