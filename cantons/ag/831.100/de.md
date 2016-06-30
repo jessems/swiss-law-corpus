@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.100"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/338/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/243973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/70"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zu den Bundesgesetzen über die Altersund Hinterlassenenversicherung und die
 Invalidenversicherung (EG AHVG/IVG)
-Vom 15. März 1994 (Stand 1. Januar 2016)
+Vom 15. März 1994 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 1) und Art. 54 des Bundesgesetzes über die
@@ -41,7 +41,6 @@ SR 831.10
 SR 831.20
 
 * Änderungstabellen am Schluss des Erlasses
-AGS Bd. 14 S. 685
 
 1
 
@@ -69,21 +68,21 @@ Die Verwaltungskommission besteht aus fünf bis sieben Mitgliedern. Der Regierun
 2bis
 Wählbar sind Personen, die bei Amtsantritt das 70. Altersjahr noch nicht vollendet und noch nicht 16 Jahre der Verwaltungskommission angehört haben. *
 3
-Der Regierungsrat setzt die Entschädigungen für die Mitglieder der Verwaltungs kommission fest.
+Der Regierungsrat setzt die Entschädigungen für die Mitglieder der Verwaltungskommission fest.
 § 6
 Aufgaben
 1
 Der Verwaltungskommission obliegen namentlich:
 a)
-die Wahl der Vizepräsidentin oder des Vizepräsidenten und der Protokollfüh rerin oder des Protokollführers;
+die Wahl der Vizepräsidentin oder des Vizepräsidenten und der Protokollführerin oder des Protokollführers;
 b)
-die grundsätzliche Leitung und Überwachung der Geschäftsführung von Sozialversicherungsanstalt 1) und Gemeindezweigstellen;
+die grundsätzliche Leitung und Überwachung der Geschäftsführung von Sozialversicherungsanstalt 3) und Gemeindezweigstellen;
 c)
 der Erlass des Geschäftsreglementes;
 d)
 der Erlass personalrechtlicher Vorschriften im Rahmen der Personalgesetzgebung;
 e)
-die Wahl der Revisionsstelle für die Sozialversicherungsanstalt 2) und die
+die Wahl der Revisionsstelle für die Sozialversicherungsanstalt 4) und die
 Arbeitgeberkontrolle;
 f)
 die Festsetzung der Verwaltungskostenbeiträge;
@@ -97,8 +96,8 @@ Amtsdauer
 Die Amtsdauer der Verwaltungskommission und der Revisionsstelle beträgt ein
 Jahr. *
 
-1)
-2)
+3)
+4)
 
 2
 
@@ -153,9 +152,9 @@ führen. *
 2
 Die Aufgaben und Befugnisse der Gemeindezweigstellen werden durch Beschluss
 des Regierungsrates festgesetzt, soweit sie nicht in Art. 116 der Verordnung über die
-Alters- und Hinterlassenenversicherung 1) geregelt sind.
+Alters- und Hinterlassenenversicherung 5) geregelt sind.
 
-1)
+5)
 
 SR 831.101
 
@@ -170,39 +169,25 @@ aus. Die Verwaltungskommission setzt den verhältnismässigen Anteil an den Verw
 § 12
 IV-Stelle
 1
-Die IV-Stelle kann zum Vollzug ihrer Aufgaben Aussenstellen errichten und mit IVStellen anderer Kantone zusammenarbeiten.
+Die IV-Stelle kann zum Vollzug ihrer Aufgaben Aussenstellen errichten und mit
+IV-Stellen anderer Kantone zusammenarbeiten.
 2
 Die Leitung der IV-Stelle verkehrt bei der Aufgabenerfüllung direkt mit den Bundesbehörden.
 
-1bis. Kantonales Schiedsgericht gemäss IVG *
-§ 12a * Zusammensetzung und Wahl
-1
-Das Schiedsgericht besteht aus der Präsidentin oder dem Präsidenten des Versicherungsgerichts (Vorsitz) und zwei oder vier Mitgliedern, die vom Regierungsrat
-von Fall zu Fall nach Anhören der Beteiligten paritätisch bestellt werden.
-2
-Eine Obergerichtsschreiberin oder ein Obergerichtsschreiber erledigt die Gerichtsschreiberarbeiten; die Obergerichtskanzlei besorgt die Kanzleigeschäfte.
-§ 12b * Verfahren
-1
-Das Verfahren richtet sich nach den Vorschriften über das Klageverfahren vor Versicherungsgericht.
+1bis. … *
+§ 12a * …
+§ 12b * …
 
 2. Verschiedene Bestimmungen
 § 13
 Rückgriffsrecht des Kantons
 1
 Wird der Kanton auf Grund von Art. 70 AHVG oder Art. 66 IVG ersatzpflichtig,
-steht ihm der Rückgriff zu auf die Organe und das Personal der Sozialversicherungs anstalt 1) oder der Gemeinde, die den Schaden verursacht haben.
+steht ihm der Rückgriff zu auf die Organe und das Personal der Sozialversicherungsanstalt 6) oder der Gemeinde, die den Schaden verursacht haben.
 § 14 * Beitragserlass
 1
 Der Kanton übernimmt die Bezahlung von Beiträgen, die Versicherten gemäss
 Art. 11 Abs. 2 AHVG erlassen worden sind.
-
-1)
-
-4
-
-Heute: SVA Aargau
-
-831.100
 § 15 * Rechtspflege
 1
 Gegen die von der Ausgleichskasse und der IV-Stelle erlassenen Einspracheentscheide oder Verfügungen, gegen welche eine Einsprache ausgeschlossen ist, kann
@@ -210,58 +195,47 @@ beim kantonalen Versicherungsgericht innert 30 Tagen seit Zustellung Beschwerde
 geführt werden.
 § 16 *
 
+6)
+
+4
+
 …
 
+Heute: SVA Aargau
+
+831.100
 3. Schluss- und Übergangsbestimmungen
 § 17
 Aufhebung bisherigen Rechts
 1
 Es sind aufgehoben:
 a)
-das Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 6. Dezember 1947 1);
+das Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 6. Dezember 1947 7);
 b)
 das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung vom
-12. April 1960 2);
+12. April 1960 8);
 c)
 die Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über
-die Alters- und Hinterlassenenversicherung vom 26. Oktober 1956 3);
+die Alters- und Hinterlassenenversicherung vom 26. Oktober 1956 9);
 d)
-der Regierungsbeschluss über die Errichtung einer Regionalstelle der Invalidenversicherung vom 15. Juni 1962 4).
+der Regierungsbeschluss über die Errichtung einer Regionalstelle der Invalidenversicherung vom 15. Juni 1962 10).
 § 18
 Änderung bisherigen Rechts
 1
 Das Dekret über die Geschäftsführung des Grossen Rates (Geschäftsordnung
-[GO]) vom 4. Juni 1991 5) wird wie folgt geändert:
+[GO]) vom 4. Juni 1991 11) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 19
 Übergangsbestimmungen
 1
-Der Regierungsrat erlässt Übergangsbestimmungen, welche die rechtzeitige Inbetriebnahme der Sozialversicherungsanstalt 6) sicherstellen und die Übernahme der
-Ausgleichskasse des Kantons Aargau durch die Sozialversicherungsanstalt 7) regeln.
+Der Regierungsrat erlässt Übergangsbestimmungen, welche die rechtzeitige Inbetriebnahme der Sozialversicherungsanstalt 12) sicherstellen und die Übernahme der
+Ausgleichskasse des Kantons Aargau durch die Sozialversicherungsanstalt 13) regeln.
 § 20
 Inkrafttreten
 1
 Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft
 gesetzt und ist in der Gesetzessammlung zu publizieren.
-1)
-2)
-3)
-4)
-5)
-6)
-7)
 
-AGS Bd. 3 S. 545; Bd. 9 S. 119
-AGS Bd. 4 S. 803
-AGS Bd. 4 S. 471
-AGS Bd. 5 S. 329
-SAR 152.210
-Heute: SVA Aargau
-Heute: SVA Aargau
-
-5
-
-831.100
 Aarau, den 15. März 1994
 
 Präsidentin des Grossen Rates
@@ -269,11 +243,30 @@ SAILER
 Staatsschreiber
 i.V. MEIER
 
+7)
+
+AGS Bd. 3 S. 545; Bd. 9 S. 119
+AGS Bd. 4 S. 803
+9)
+AGS Bd. 4 S. 471
+10)
+AGS Bd. 5 S. 329
+11)
+SAR 152.210
+12)
+Heute: SVA Aargau
+13)
+Heute: SVA Aargau
+8)
+
+5
+
+831.100
 Angenommen in der Volksabstimmung vom 12. Juni 1994.
 Genehmigt durch den Bund: 14. November 1994.
-Inkrafttreten: 1. Januar 1995 1)
+Inkrafttreten: 1. Januar 1995 14)
 
-1)
+14)
 
 6
 
@@ -283,6 +276,7 @@ RRB vom 6. Juli 1994 (AGS Bd. 14 S. 691).
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+15.03.1994
 22.02.2005
 26.06.2007
 30.10.2007
@@ -306,8 +300,12 @@ Beschluss
 30.06.2015
 30.06.2015
 30.06.2015
+15.12.2015
+15.12.2015
+15.12.2015
 
 Inkrafttreten
+01.01.1995
 01.01.2006
 01.01.2008
 01.01.2008
@@ -331,8 +329,12 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Element
+Erlass
 § 14
 § 16
 §1
@@ -356,8 +358,12 @@ Titel 1bis.
 § 5 Abs. 2bis
 § 7 Abs. 1
 § 8 Abs. 1
+Titel 1bis.
+§ 12a
+§ 12b
 
 Änderung
+Erstfassung
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -381,31 +387,38 @@ geändert
 eingefügt
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
-AGS 2005 S. 572
-AGS 2007 S. 336
-AGS 2008 S. 34
-AGS 2008 S. 34
-AGS 2008 S. 34
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 371
-AGS 2008 S. 371
-AGS 2008 S. 371
-AGS 2008 S. 371
-AGS 2015/6-10
-AGS 2015/6-10
-AGS 2015/6-10
-AGS 2015/6-10
+Bd. 14 S. 685
+2005 S. 572
+2007 S. 336
+2008 S. 34
+2008 S. 34
+2008 S. 34
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 371
+2008 S. 371
+2008 S. 371
+2008 S. 371
+2015/6-10
+2015/6-10
+2015/6-10
+2015/6-10
+2016/3-14
+2016/3-14
+2016/3-14
 
 7
 
@@ -413,6 +426,7 @@ AGS 2015/6-10
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 §1
 §2
 §3
@@ -431,7 +445,10 @@ Element
 § 10 Abs. 2
 § 11 Abs. 1
 Titel 1bis.
+Titel 1bis.
 § 12a
+§ 12a
+§ 12b
 § 12b
 § 14
 § 15
@@ -440,6 +457,7 @@ Titel 1bis.
 8
 
 Beschluss
+15.03.1994
 30.10.2007
 30.10.2007
 30.10.2007
@@ -458,13 +476,17 @@ Beschluss
 30.10.2007
 30.10.2007
 04.12.2007
+15.12.2015
 04.12.2007
+15.12.2015
 04.12.2007
+15.12.2015
 22.02.2005
 04.12.2007
 26.06.2007
 
 Inkrafttreten
+01.01.1995
 01.01.2008
 01.01.2008
 01.01.2008
@@ -483,13 +505,17 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2009
+01.07.2016
 01.01.2009
+01.07.2016
 01.01.2009
+01.07.2016
 01.01.2006
 01.01.2009
 01.01.2008
 
 Änderung
+Erstfassung
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -508,33 +534,40 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 totalrevidiert
 totalrevidiert
 aufgehoben
 
 AGS Fundstelle
-AGS 2008 S. 34
-AGS 2008 S. 34
-AGS 2008 S. 34
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2015/6-10
-AGS 2015/6-10
-AGS 2015/6-10
-AGS 2008 S. 35
-AGS 2015/6-10
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 35
-AGS 2008 S. 371
-AGS 2008 S. 371
-AGS 2008 S. 371
-AGS 2005 S. 572
-AGS 2008 S. 371
-AGS 2007 S. 336
+Bd. 14 S. 685
+2008 S. 34
+2008 S. 34
+2008 S. 34
+2008 S. 35
+2008 S. 35
+2015/6-10
+2015/6-10
+2015/6-10
+2008 S. 35
+2015/6-10
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 35
+2008 S. 371
+2016/3-14
+2008 S. 371
+2016/3-14
+2008 S. 371
+2016/3-14
+2005 S. 572
+2008 S. 371
+2007 S. 336
