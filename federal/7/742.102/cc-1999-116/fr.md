@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/116"
 title: "Ordonnance du 25 novembre 1998 sur les émoluments pour les transports publics (OEmol-TP)"
 short: "OEmol-TP"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20130701-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’Office fédéral des transports
 742.102
 
 (Ordonnance sur les émoluments de l’OFT, OseOFT)1
-du 25 novembre 1998 (Etat le 1er juillet 2013)
+du 25 novembre 1998 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 63, al. 2, de la loi fédérale du 20 mars 2009 sur le transport
@@ -41,7 +41,8 @@ des chemins de fer, des automobiles, des trolleybus, de la navigation, des
 installations de transport à câbles et des moyens de transport similaires;
 b.
 
-les émoluments requis pour les prestations de services et les décisions relatives à l’exécution des traités internationaux sur les transports routiers de personnes et de marchandises;
+les émoluments requis pour les prestations de services et les décisions relatives à l’exécution des traités internationaux sur les transports routiers de
+personnes et de marchandises;
 
 c.
 
@@ -60,7 +61,7 @@ RS 172.010
 Nouvelle teneur selon le ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011
 (RO 2011 4509).
 5
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 6
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 15 mars 2007
@@ -131,16 +132,16 @@ Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 15 mars 2
 RS 172.041.1
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 15 mars 2007
 (RO 2007 617).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
-Abrogé par le ch. I de l’O du 16 mars 2001, avec effet au 1er avril 2001 (RO 2001 1081).
+Abrogé par le ch. I de l’O du 16 mars 2001, avec effet au 1er avr. 2001 (RO 2001 1081).
 Abrogé par le ch. I de l’O du 16 sept. 2011, avec effet au 1er nov. 2011 (RO 2011 4509).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 
-Emoluments de l’OFT
+O sur les émoluments de l’OFT
 
 742.102
 
@@ -155,7 +156,8 @@ contrôles, contrôles subséquents et inspections, effectués régulièrement,
 de nature technique ou portant sur l’exploitation des véhicules des
 entreprises concessionnaires d’automobiles et de trolleybus;
 c.17 émoluments administratifs particuliers: les autres émoluments pour les procédures administratives ainsi que pour les autres prestations de services et
-décisions dans le domaine des concessions, de l’approbation, de la surveillance ou d’autres activités administratives, notamment les réclamations écrites faisant suite aux anomalies constatées lors d’audits, les examens, les
+décisions dans le domaine des concessions, de l’approbation, de la surveillance ou d’autres activités administratives, notamment les réclamations
+écrites faisant suite aux anomalies constatées lors d’audits, les examens, les
 expertises, les enquêtes sur les accidents, les conseils d’une certaine envergure et la consultation des dossiers;
 d.18 taxe annuelle de surveillance: la taxe forfaitaire perçue chaque année pour
 les contrôles et audits de nature technique ou portant sur l’exploitation de
@@ -173,10 +175,10 @@ professionnel.
 18
 19
 
-Abrogé par le ch. I de l’O du 16 mars 2001, avec effet au 1er avril 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Abrogé par le ch. I de l’O du 16 mars 2001, avec effet au 1er avr. 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Introduite par le ch. I de l’O du 16 mars 2001 (RO 2001 1081). Nouvelle teneur selon le
 ch. I de l’O du 28 fév. 2007, en vigueur depuis le 15 mars 2007 (RO 2007 617).
@@ -241,7 +243,7 @@ d’ampleur.27
 4
 
 Abrogé par le ch. I de l’O du 28 fév. 2007, avec effet au 15 mars 2007 (RO 2007 617).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 15 mars 2007
 (RO 2007 617).
@@ -251,12 +253,12 @@ Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1
 (RO 2007 617).
 Introduit par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5993).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Nouvelle teneur selon le ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011
 (RO 2011 4509).
 
-Emoluments de l’OFT
+O sur les émoluments de l’OFT
 
 742.102
 
@@ -314,15 +316,15 @@ b.
 c.
 
 entièrement, lorsqu’il n’est pas donné suite à la demande parce que la Confédération se charge de la construction et de l’exploitation.
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 15 mars 2007
 (RO 2007 617).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Nouvelle expression selon le ch. I de l’O du 16 sept. 2011, en vigueur depuis le
 1er nov. 2011 (RO 2011 4509). Il a été tenu compte de cette mod. dans tout le texte.
@@ -389,7 +391,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 15 mars 2007
 (RO 2007 617).
 
-Emoluments de l’OFT
+O sur les émoluments de l’OFT
 
 742.102
 
@@ -451,15 +453,15 @@ octroi d’une concession ou d’une autorisation
 
 b.
 
-renouvellement ou modification d’une concession ou
-d’une autorisation
+renouvellement ou modification d’une concession ou d’une
+autorisation
 
 1200
 
 c.
 
-renouvellement ou modification d’une concession ou
-d’une autorisation demandant peu de travail
+renouvellement ou modification d’une concession ou d’une
+autorisation demandant peu de travail
 
 500
 
@@ -502,7 +504,7 @@ sitant un travail administratif extraordinaire.
 40
 41
 
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Nouvelle teneur selon le ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011
 (RO 2011 4509).
@@ -560,7 +562,8 @@ prestations commandées par les pouvoirs publics ou qui circulent sur des
 infrastructures indemnisées par les pouvoirs publics;
 d.
 
-les chemins de fer à but non lucratif qui proposent essentiellement des courses à bord de véhicules historiques.
+les chemins de fer à but non lucratif qui proposent essentiellement des
+courses à bord de véhicules historiques.
 
 Section 3
 
@@ -595,7 +598,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er
 (RO 2013 1643).
 RS 742.122
 
-Emoluments de l’OFT
+O sur les émoluments de l’OFT
 
 Art. 2147
 
@@ -613,6 +616,7 @@ est calculé en fonction du temps consacré.
 3 Les émoluments de base suivants sont perçus pour un certificat de sécurité selon
 
 l’ordonnance du 23 novembre 1983 sur les chemins de fer:
+
 Francs
 
 a.
@@ -647,11 +651,8 @@ ouvrés (approbation du gestionnaire d’infrastructure disponible)
 
 f.
 
-extension d’urgence du certificat de sécurité, partie B, en six à
-dix jours ouvrés (approbation du gestionnaire d’infrastructure
-disponible)
-
-1500
+extension d’urgence du certificat de sécurité, partie B, en six à dix 1500
+jours ouvrés (approbation du gestionnaire d’infrastructure disponible)
 
 4 L’émolument pour la révocation d’un certificat ou d’un agrément de sécurité est
 
@@ -663,10 +664,9 @@ et pour la formation des examinateurs50
 
 1 Les conducteurs de véhicules moteurs acquittent les émoluments suivants:
 
-a.51 …
-
 Francs
 
+a.51 …
 b.52 première délivrance du permis
 
 150
@@ -680,6 +680,7 @@ modification ou renouvellement du permis
 1bis Un émolument fixé en fonction du temps consacré est perçu pour l’admission
 
 d’une catégorie spéciale.53
+
 47
 48
 49
@@ -691,7 +692,7 @@ d’une catégorie spéciale.53
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1643).
 RS 742.141.1
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 15 mars 2007
 (RO 2007 617).
@@ -764,14 +765,14 @@ des plans des installations ferroviaires, en vigueur depuis le 1er mars 2000 (RO
 Nouvelle teneur selon le ch. I de l’O du 26 sept. 2011, en vigueur depuis le 1er nov. 2011
 (RO 2011 4509).
 
-Emoluments de l’OFT
+O sur les émoluments de l’OFT
 
 Art. 25
 
 742.102
 
-Emoluments pour les approbations de véhicules, d’installations
-et de dérogations aux prescriptions d’exploitation60
+Emoluments pour les approbations de véhicules, d’installations et de
+dérogations aux prescriptions d’exploitation60
 
 1 L’émolument d’examen et d’approbation des cahiers des charges, des croquis de
 
@@ -818,20 +819,20 @@ d’émolument.
 66
 67
 
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Nouvelle teneur selon l’art. 10 ch. 2 de l’O du 2 fév. 2000 sur la procédure d’approbation
 des plans des installations ferroviaires, en vigueur depuis le 1er mars 2000 (RO 2000 741).
 Abrogé par l’art. 10 ch. 2 de l’O du 2 fév. 2000 sur la procédure d’approbation des plans
 des installations ferroviaires, avec effet au 1er mars 2000 (RO 2000 741).
 RS 742.141.1
-Introduit par le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Introduit par le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Introduit par le ch. I de l’O du 28 fév. 2007 (RO 2007 617). Nouvelle teneur selon le ch. I
 de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5993).
 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1643).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 
 11
@@ -845,8 +846,8 @@ Longueur du réseau en km
 
 Taxe de base en francs
 
-Taxe additionnelle en francs
-par kilomètre supplémentaire
+Taxe additionnelle en francs par kilomètre
+supplémentaire
 
 1–10
 
@@ -959,11 +960,11 @@ Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1643).
 
-742.102
-
-Emoluments de l’OFT
+O sur les émoluments de l’OFT
 
 Art. 27a70
+
+742.102
 
 Emolument de licence d’entreprise de transport par route
 
@@ -1076,7 +1077,7 @@ Introduit par le ch. I de l’O du 16 mars 2001 (RO 2001 1081). Nouvelle teneur 
 ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6153).
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1643).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1643).
@@ -1132,9 +1133,8 @@ délivrance de l’autorisation d’exploiter
 
 250
 
-2bis L’émolument mentionné à l’al. 2 peut être augmenté en fonction du temps
-consacré pour les bateaux d’un type de construction spécial ou nécessitant un travail
-de contrôle accru. Il peut être diminué si le temps consacré est réduit.78
+2bis L’émolument mentionné à l’al. 2 peut être augmenté en fonction du temps consacré pour les bateaux d’un type de construction spécial ou nécessitant un travail de
+contrôle accru. Il peut être diminué si le temps consacré est réduit.78
 3 L’émolument pour l’approbation des plans de transformation, la réception des
 
 travaux de transformation et les révisions se calcule en fonction du temps consacré.
@@ -1158,7 +1158,7 @@ de débarquement se calcule en fonction du temps consacré.
 
 14
 
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1643).
@@ -1166,14 +1166,14 @@ Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1
 (RO 2007 617).
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 15 mars 2007
 (RO 2007 617).
-Introduit par le ch. I de l’O du 28 fév. 2007 (RO 2007 617). Nouvelle teneur selon le
-ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011 (RO 2011 4509).
+Introduit par le ch. I de l’O du 28 fév. 2007 (RO 2007 617). Nouvelle teneur selon le ch. I
+de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011 (RO 2011 4509).
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 15 mars 2007
 (RO 2007 617).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 
-Emoluments de l’OFT
+O sur les émoluments de l’OFT
 
 Art. 3381
 
@@ -1236,7 +1236,7 @@ bateau se calculent en fonction du temps consacré.
 86
 87
 
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1643).
@@ -1246,8 +1246,8 @@ Nouvelle teneur selon le ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1
 (RO 2011 4509).
 Introduit par le ch. I de l’O du 16 mars 2001 (RO 2001 1081). Nouvelle teneur selon le
 ch. I de l’O du 28 fév. 2007 (RO 2007 617).
-Introduit par le ch. I de l’O du 28 fév. 2007 (RO 2007 617). Nouvelle teneur selon le
-ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1643).
+Introduit par le ch. I de l’O du 28 fév. 2007 (RO 2007 617). Nouvelle teneur selon le ch. I
+de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1643).
 Introduit par le ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011
 (RO 2011 4509).
 
@@ -1309,7 +1309,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1
 (RO 2007 617).
 RS 711
 
-Emoluments de l’OFT
+O sur les émoluments de l’OFT
 
 742.102
 
@@ -1395,29 +1395,27 @@ Litiges selon l’art. 40 LCdF
 
 Dans les litiges visés à l’art. 40 LCdF, les frais et l’obligation de verser des indemnités sont régis par l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
 procédure administrative98.
-Art. 44
+Art. 4499
 
 Voies de raccordement
 
-1 L’émolument
+1 L’émolument dû par le requérant pour l’évaluation du point de vue de la technique
 
-dû par le raccordé pour l’octroi de l’accord concernant le plan
-d’affectation ou l’autorisation de construire des voies de raccordement est fixé en
-fonction du temps consacré. Il s’élève à 500 francs au moins et à 10 000 francs au
-plus.99
+ferroviaire dans le cadre de l’autorisation de construire des voies de raccordement
+est fixé en fonction du temps consacré. Il s’élève à 500 francs au moins et à 10 000
+francs au plus.
+2 L’émolument pour la délivrance de l’autorisation d’exploiter et l’émolument pour
 
-2 L’émolument pour la délivrance de l’autorisation d’exploiter et l’approbation des
-
-prescriptions de service est compris entre 300 et 5000 francs.
+l’approbation des prescriptions d’exploitation sont tous deux compris entre 300 et
+5000 francs.
 Art. 45100
 
-Prise en charge des frais administratifs par le bénéficiaire
-de la garantie fédérale, prime de risque
+Prise en charge des frais administratifs par le bénéficiaire de la
+garantie fédérale, prime de risque
 
 1 Les coûts liés à la vérification des risques et à la surveillance de la solvabilité du
 bénéficiaire de la garantie fédérale ainsi qu’au risque de perte encouru par la
-Confédération sont couverts par un émolument (art. 34, al. 1, LTV).
-
+Confédération sont couverts par un émolument (art. 34, al. 1, LTV101).
 93
 94
 
@@ -1432,19 +1430,20 @@ Nouvelle teneur selon le ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1
 96
 RS 745.1
 97
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1081).
 98
 RS 172.041.0
 99
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5993).
+Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 25 mai 2016 sur le transport de
+marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
 100 Nouvelle teneur selon ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011
 (RO 2011 4509).
+101 Actuellement: art. 31, al. 1, LTV.
 
 18
 
-Emoluments de l’OFT
+O sur les émoluments de l’OFT
 
 742.102
 
@@ -1474,7 +1473,7 @@ titres ou de radiation du gage, il est perçu un émolument compris entre 200 et
 4 Pour des extraits du registre des gages, des légalisations et des prestations analo-
 
 gues, il est perçu un émolument compris entre 100 et 300 francs.
-Art. 47101
+Art. 47102
 
 Réclamations, expertises et conseils d’une certaine envergure
 
@@ -1486,8 +1485,8 @@ annuelle de surveillance et la situation financière de l’assujetti sont aussi
 considération.
 Art. 48
 
-Fixation d’un délai en cas d’inobservation de prescriptions
-et d’injonctions
+Fixation d’un délai en cas d’inobservation de prescriptions et
+d’injonctions
 
 L’émolument pour la fixation d’un délai aux entreprises de transport et aux tiers
 pour satisfaire aux obligations découlant de la loi, de la concession, de l’autorisation
@@ -1499,7 +1498,7 @@ Demandes rejetées
 L’émolument pour le rejet de demandes de prestations soumises à émolument est
 déterminé:
 a.
-101
+102
 
 en matière de concession et d’autorisation par l’émolument de base;
 Nouvelle teneur selon ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011
@@ -1533,22 +1532,22 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 20
 
-Emoluments de l’OFT
+O sur les émoluments de l’OFT
 
 742.102
 Annexe
 
 Abrogation et modification du droit en vigueur
-1. L’ordonnance du 1er juillet 1987 sur les émoluments de l’OFT102
-est abrogée.
+1. L’ordonnance du 1er juillet 1987 sur les émoluments de l’OFT103 est
+abrogée.
 2. à 7.
-…103
+…104
 
-102
+103
 
 [RO 1987 1052, 1992 573 art. 25 al. 3, 1993 1375 art. 7 2599, 1996 146 ch. I 3 470
 art. 55 al. 3]
-103 Les mod. peuvent être consultées au RO 1999 754.
+104 Les mod. peuvent être consultées au RO 1999 754.
 
 21
 
