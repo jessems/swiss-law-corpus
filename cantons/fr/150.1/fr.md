@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/27385/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/27388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
@@ -134,22 +134,28 @@ Art. 7a
 Droit à un contrôle juridictionnel
 
 Le recours prévu à l’article 114 al. 2 let. b peut être invoqué même en
-dehors du champ d’application du présent code.
+dehors du champ d’application du présent code. Au besoin, le Tribunal
+cantonal peut déroger aux règles du présent code pour garantir le contrôle
+juridictionnel exigé par le droit fédéral ou international.
 CHAPITRE 2
 Principes régissant l’activité des autorités
 Art. 8
+
 Principes généraux
+
 1 L’autorité pourvoit à la réalisation de l’intérêt public, dans le respect des
+
 droits des particuliers.
 2 Elle observe les principes suivants :
-a) la légalité ;
-b) l’égalité de traitement ;
+
 3
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
+a) la légalité ;
+b) l’égalité de traitement ;
 c) la proportionnalité ;
 d) la bonne foi ;
 e) l’interdiction de l’arbitraire.
@@ -168,14 +174,15 @@ Art. 10
 Application du droit
 
 1 L’autorité applique le droit d’office.
-2 Elle contrôle, d’office ou sur requête, la validité des dispositions
+2
+
+Elle contrôle, d’office ou sur requête, la validité des dispositions
 applicables au cas d’espèce.
 3 Elle n’applique pas les dispositions contraires au droit fédéral, à la
 Constitution cantonale ou à un acte législatif cantonal de rang supérieur.
 4 Toutefois, une autorité administrative inférieure, statuant en première
 instance ou sur recours, doit appliquer une disposition légale, à moins que
 celle-ci ne soit manifestement irrégulière.
-
 CHAPITRE 3
 Parties et mandataires
 Art. 11
@@ -190,7 +197,6 @@ b) les autres sujets de droit, organisations et autorités auxquels la loi
 reconnaît la qualité de partie.
 2 Dans une procédure de recours, l’autorité qui a pris la décision attaquée a
 aussi qualité de partie.
-
 4
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -1772,30 +1778,45 @@ introduite à la légère.
 fixés conformément aux articles 131 à 133, applicables par analogie.
 3 Les frais relatifs à une décision rendue à la suite d’une procédure de
 constatation sont fixés conformément à l’article 130.
-Art. 135
+Art. 134a Procédures en matière de personnel
+1 La procédure de recours hiérarchique est gratuite lorsqu’elle porte sur les
 
-Procédures devenues sans objet
-
+rapports de travail du personnel de l’Etat et de ses établissements.
+2 La procédure de recours devant le Tribunal cantonal est gratuite dans la
+mesure prévue en matière de prud’hommes ainsi que dans les cas soumis à
+la législation sur l’égalité entre femmes et hommes. Cette règle vaut
+également pour les recours devant le préfet et devant le Tribunal cantonal
+qui portent sur les rapports de travail du personnel soumis à la loi sur les
+communes.
+3 Dans tous les cas, des frais peuvent être mis à la charge de la partie qui les
+a occasionnés par sa faute ou en cas de procédure téméraire, abusive ou
+introduite à la légère.
+Art. 135 Procédures devenues sans objet
 1 Lorsqu’une procédure devient sans objet par suite de retrait ou pour toute
-
 autre raison, seuls les frais déjà engagés peuvent être pris en considération.
 2 Lorsqu’un recours devient sans objet parce que l’autorité de première
 instance a pris une nouvelle décision (art. 85 al. 2), aucun frais n’est mis à
 la charge du recourant, sauf si la nouvelle décision repose sur des faits ou
 des moyens de preuve que le recourant aurait déjà pu invoquer dans la
 procédure antérieure.
-Art. 136 Exemption
+Art. 136
+
+Exemption
+
 Les dispositions légales qui prévoient l’exemption totale ou partielle des
 frais de procédure sont réservées, notamment celles en matière d’assurances
 sociales.
+
+35
+
+Code de procédure et de juridiction administrative (CPJA)
+
+150.1
+
 CHAPITRE 2
 Indemnité de partie
-Art. 137
-
-Principe
-
+Art. 137 Principe
 1 En cas de recours, de révision ou d’interprétation devant une autorité
-
 statuant en dernière instance cantonale et en cas d’action, l’autorité de la
 juridiction administrative alloue, sur requête, à la partie qui obtient gain de
 cause une indemnité pour les frais nécessaires qu’elle a engagés pour la
@@ -1804,13 +1825,7 @@ défense de ses intérêts.
 décision.
 3 L’indemnité de partie est fixée conformément à un tarif arrêté par le
 Conseil d’Etat.
-35
-
-Code de procédure et de juridiction administrative (CPJA)
-
 Art. 138
-
-150.1
 
 Exclusion et réduction
 
@@ -1840,6 +1855,13 @@ Lorsque plusieurs parties sont tenues au paiement de l’indemnité, la
 répartition s’opère conformément à l’article 132, applicable par analogie.
 2 Les frais de représentation et d’assistance des avocats sont dus
 directement à ceux-ci par la partie condamnée à les supporter.
+
+36
+
+Code de procédure et de juridiction administrative (CPJA)
+
+150.1
+
 CHAPITRE 3
 Assistance judiciaire gratuite
 Art. 142 Principe
@@ -1857,13 +1879,6 @@ Contenu
 1 L'assistance judiciaire comprend, pour le bénéficiaire, la dispense totale
 
 ou partielle :
-
-36
-
-Code de procédure et de juridiction administrative (CPJA)
-
-150.1
-
 a) des frais de procédure ;
 b) de l'obligation de fournir une avance de frais ou des sûretés.
 2 Elle comprend également, si la difficulté de l'affaire le rend nécessaire, la
@@ -1873,23 +1888,31 @@ représenter les parties.
 contribution mensuelle aux prestations de la collectivité publique.
 4 L'assistance judiciaire ne dispense pas du versement de l'indemnité de
 partie visée aux articles 137 et suivants.
-Art. 144
-
-Compétence
-
+Art. 144 Compétence
 1 Les décisions concernant le droit à l'assistance judiciaire relèvent de la
-
 compétence de l'autorité saisie de la cause au fond ou de l'autorité déléguée
 à l'instruction (art. 86ss).
 2 Les décisions fixant le montant de l'indemnité relèvent de la compétence
 de l'autorité saisie de la cause au fond (art. 146 al. 2).
-Art. 145 Procédure
-1 La demande d'assistance judiciaire est adressée par écrit à l'autorité
+Art. 145
+
+Procédure
+
+1
+
+La demande d'assistance judiciaire est adressée par écrit à l'autorité
 compétente. Celle-ci statue à bref délai.
 2 La demande doit contenir des renseignements suffisants sur l'état des
 ressources du requérant et être accompagnée des pièces permettant d'en
 établir le bien-fondé.
+37
+
+Code de procédure et de juridiction administrative (CPJA)
+
+150.1
+
 3 La procédure relative à l'assistance judiciaire est gratuite. Toutefois, en
+
 cas d'abus, l'autorité compétente peut mettre totalement ou partiellement les
 frais à la charge du requérant.
 4…
@@ -1897,18 +1920,12 @@ frais à la charge du requérant.
 procédure de recours et dans les affaires transmises par le juge civil en
 matière d’assurances sociales.
 Art. 145a Liste de frais
+
 Le défenseur désigné doit faire parvenir à l'autorité un récapitulatif des
 opérations effectuées et, au besoin, les pièces justificatives des débours
 engagés. L'autorité invite le défenseur à déposer sa liste de frais. Si l'autorité
 ne la reçoit pas avant le prononcé de la décision, elle fixe l'indemnité
 d'office, selon sa libre appréciation.
-
-37
-
-Code de procédure et de juridiction administrative (CPJA)
-
-150.1
-
 Art. 145b Paiement et remboursement
 1 Le défenseur désigné est indemnisé par la collectivité publique au nom de
 laquelle agit l'autorité qui a accordé l'assistance judiciaire. Toutefois,
@@ -1934,6 +1951,13 @@ judiciaire et de fixation des listes de frais des défenseurs désignés.
 remboursement sont remplies, le service chargé des relations avec le
 Pouvoir judiciaire peut accéder, par voie d’appel, aux données du service
 cantonal chargé des impôts directs 2) et aux données des offices de
+
+38
+
+Code de procédure et de juridiction administrative (CPJA)
+
+150.1
+
 poursuite, sous réserve de l’observation des règles découlant de la
 protection des données. Le Conseil d’Etat en fixe les modalités par voie de
 règlement.
@@ -1943,40 +1967,45 @@ règlement.
 Art. 145c Voies de droit
 Les décisions sont sujettes à réclamation ou à recours conformément aux
 articles 88, 120 et 148.
-
-38
-
-Code de procédure et de juridiction administrative (CPJA)
-
-150.1
-
 CHAPITRE 4
 Dispositions communes
-Art. 146 Fixation des montants
-1 Les montants des frais de procédure, de l’indemnité de partie et de
+Art. 146
+
+Fixation des montants
+
+1
+
+Les montants des frais de procédure, de l’indemnité de partie et de
 l’indemnité allouée au défenseur désigné sont fixés dans les limites des
 tarifs édictés en la matière.
 2 Ils sont indiqués dans le dispositif de la décision.
-Art. 147 Tarifs
+Art. 147
+
+Tarifs
+
 1 Le Conseil d’Etat édicte, après consultation du Tribunal cantonal :
+
 a) le tarif des frais de procédure devant les autorités de la juridiction
 administrative ;
 b) le tarif des indemnités de partie ;
 c) le tarif des indemnités allouées aux défenseurs désignés.
 2 Les tarifs des frais de procédure en première instance sont édictés
 conformément à la législation spéciale.
-Art. 148
-
-Voie de droit
-
+Art. 148 Voie de droit
 1 La fixation du montant des frais de procédure, de l’indemnité de partie ou
-
 de l’indemnité allouée au défenseur désigné peut faire l’objet d’une
 réclamation auprès de l’autorité qui a statué, lorsque seule cette partie de la
 décision est contestée.
 2 Lorsque la décision sur réclamation émane d’une autorité qui ne statue
 pas en dernière instance cantonale, elle peut être attaquée auprès de
 l’autorité de recours compétente sur le fond.
+
+39
+
+Code de procédure et de juridiction administrative (CPJA)
+
+150.1
+
 TITRE V
 Dispositions finales
 Art. 149 Adaptation de la législation
@@ -1985,14 +2014,7 @@ nécessaires par l’entrée en vigueur du présent code sont opérées par une 
 et un arrêté d’adaptation.
 2 Le droit transitoire nécessaire est également réglé par la loi et l’arrêté
 d’adaptation.
-
-39
-
-Code de procédure et de juridiction administrative (CPJA)
-
 Art. 150
-
-150.1
 
 Entrée en vigueur
 
