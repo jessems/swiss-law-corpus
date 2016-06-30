@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Verordnung vom 10. November 2004 über die Mitteilung kantonaler Strafentscheide"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20160101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 312.3
 
-vom 10. November 2004 (Stand am 1. Januar 2016)
+vom 10. November 2004 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 445 der Strafprozessordnung2 (StPO),3
@@ -146,7 +146,7 @@ SR 171.10
 SR 170.32
 Heute: das BG vom 16. Dez. 2005 über die Ausländerinnen und Ausländer (SR 142.20).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 
 Mitteilung kantonaler Strafentscheide. V
@@ -199,11 +199,11 @@ Bundesamt für Umwelt;
 
 Heute: Sportförderungsgesetz vom 17. Juni 2011 (SR 415.0).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 Heute: das BG vom 16. Dez. 2005 (SR 455).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 3159).
 Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016
@@ -245,16 +245,16 @@ Eidgenössische Zollverwaltung;
 4
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 Eingefügt durch Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
 in Kraft seit 1. Sept. 2007 (AS 2007 3989).
 Heute: das BG vom 17. Juni 2011 (SR 941.20).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 Eingefügt durch Anhang Ziff. 1 der V vom 19. Mai 2010 über das Inverkehrbringen von
 Produkten nach ausländischen Vorschriften, in Kraft seit 1. Juli 2010 (AS 2010 2631).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 
 Mitteilung kantonaler Strafentscheide. V
@@ -322,7 +322,7 @@ Bundesgesetz vom 22. März 1974 über das Verwaltungsstrafrecht, Artikel 79 Absa
 
 9.
 
-Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002, Artikel 70 Absatz 2 (SR 520.1);
+Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002, Artikel 70 Absatz 224 (SR 520.1);
 
 10. Landesversorgungsgesetz vom 8. Oktober 1982, Artikel 50 Absatz 3
 (SR 531);
@@ -330,33 +330,37 @@ Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002, Artikel 70 Absatz 2 (S
 12. Seeschifffahrtsgesetz vom 23. September 1953, Artikel 15 Absatz 3
 (SR 747.30);
 13. Betäubungsmittelgesetz vom 3. Oktober 1951, Artikel 28 Absatz 2
-(SR 812.121) 24;
-14.–18. …
-19. Landwirtschaftsgesetz vom 29. April 1998, Artikel 166 Absatz 4 (SR 910.1);
-20. Jagdgesetz vom 20. Juni 1986, Artikel 22 Absatz 1 (SR 922.0);
+(SR 812.121)25;
+14. Zivildienstgesetz vom 6. Oktober 1995, Artikel 78a Absatz 1 (SR 824.0);
+15.–18. …
 23
 
 24
+25
 
 6
 
 Bereinigt gemäss Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
-(AS 2007 3989), Anhang Ziff. 4 der V vom 19. Okt. 2011 (AS 2011 4759) und Ziff. I der
-V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3159).
+(AS 2007 3989), Anhang Ziff. 4 der V vom 19. Okt. 2011 (AS 2011 4759), Ziff. I der V
+vom 2. Sept. 2015 (AS 2015 3159) und Ziff. III 1 der V vom 3. Juni 2016, in Kraft seit
+1. Juli 2016 (AS 2016 1897).
+Dieser Abs. ist heute aufgehoben.
 Heute: Art. 28 Abs. 3.
 
 Mitteilung kantonaler Strafentscheide. V
 
 312.3
 
+19. Landwirtschaftsgesetz vom 29. April 1998, Artikel 166 Absatz 4 (SR 910.1);
+20. Jagdgesetz vom 20. Juni 1986, Artikel 22 Absatz 1 (SR 922.0);
 21. Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten, Artikel 52 Absatz 1 (SR 935.51);
 21bis. Revisionsaufsichtsgesetz vom 16. Dezember 2005, Artikel 24 (SR 221.302);
-22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 [AS 1959 391]25;
-23. Geldwäschereigesetz vom 10. Oktober 1997, Artikel 29 Absatz 226
+22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 [AS 1959 391]26;
+23. Geldwäschereigesetz vom 10. Oktober 1997, Artikel 29 Absatz 227
 (SR 955.0).
 
-25
 26
+27
 
 Heute: Art. 36 Abs. 4 des BG vom 16. Dez. 2005 über die Schweizerische Exportrisikoversicherung (SR 946.10).
 Heute: Art. 29a Abs. 1 und 2.

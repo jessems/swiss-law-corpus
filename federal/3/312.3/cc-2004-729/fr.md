@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordonnance du 10 novembre 2004 réglant la communication des décisions pénales prises par les autorités cantonales"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20160101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ prises par les autorités cantonales1
 
 312.3
 
-du 10 novembre 2004 (Etat le 1er janvier 2016)
+du 10 novembre 2004 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 445 du code de procédure pénale (CPP)2,3
@@ -149,7 +149,7 @@ RS 171.10
 RS 170.32
 Actuellement: LF du 16 déc. 2005 sur les étrangers (RS 142.20).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 Communication des décisions pénales prises par les autorités cantonales. O
@@ -210,11 +210,11 @@ pour transport de voyageurs: communication à l’Office fédéral des transport
 
 Actuellement: L du 17 juin 2011 sur l’encouragement du sport (RS 415.0).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
 de cette mod. dans tout le texte.
 Actuellement: LF du 16 déc. 2005 (RS 455).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 3159).
@@ -265,7 +265,7 @@ l’Autorité fédérale de surveillance des marchés financiers20;
 Introduit par le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de
 la révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 Introduit par le ch. 1 de l’annexe à l’O du 19 mai 2010 sur la mise sur le marché de
 produits fabriqués selon des prescriptions étrangères, en vigueur depuis le 1er juil. 2010
 (RO 2010 2631).
@@ -291,7 +291,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2005.
 20
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
 de cette mod. dans tout le texte.
 
 5
@@ -347,43 +347,47 @@ en relation avec l’art. 74, al. 1, en ce qui concerne les causes pénales tran
 9.
 
 Loi fédérale du 4 octobre 2002 sur la protection de la population et sur la
-protection civile, art. 70, al. 2 (RS 520.1);
+protection civile, art. 70, al. 222 (RS 520.1);
 
 10. Loi du 8 octobre 1982 sur l’approvisionnement du pays, art. 50, al. 3
 (RS 531);
 11. …
 12. Loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon
 suisse, art. 15, al. 3 (RS 747.30);
-13. Loi du 3 octobre 1951 sur les stupéfiants, art. 28, al. 222 (RS 812.121);
-14. à 18 …
+13. Loi du 3 octobre 1951 sur les stupéfiants, art. 28, al. 223 (RS 812.121);
+14. Loi fédérale du 6 octobre 1995 sur le service civil, art. 78a, al. 1 (RS 824.0);
+15. à 18 …
 19. Loi du 29 avril 1998 sur l’agriculture, art. 166, al. 4 (RS 910.1);
-20. Loi du 20 juin 1986 sur la chasse, art. 22, al. 1 (RS 922.0);
-21. Loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels, art. 52,
-al. 1 (RS 935.51);
+
 21
 
 22
+23
 
 6
 
 Mise à jour selon le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de la
-révision (RO 2007 3989), le ch. 4 de l’annexe à l’O du 19 oct. 2011 (RO 2011 4759) et le
-ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 3159).
+révision (RO 2007 3989), le ch. 4 de l’annexe à l’O du 19 oct. 2011 (RO 2011 4759), le
+ch. I de l’O du 2 sept. 2015 (RO 2015 3159) et le ch. III 1 de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+Cet al. est abrogé.
 Actuellement: l’art 28 al. 3.
 
 Communication des décisions pénales prises par les autorités cantonales. O
 
 312.3
 
+20. Loi du 20 juin 1986 sur la chasse, art. 22, al. 1 (RS 922.0);
+21. Loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels, art. 52,
+al. 1 (RS 935.51);
 21bis. Loi fédérale du 16 décembre 2005 sur la surveillance de la révision, art. 24
 (RS 221.302);
 22. Loi fédérale du 26 septembre 1958 sur la garantie contre les risques à
-l’exportation, art. 16, al. 5 [RO 1959 409]23;
-23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 224
+l’exportation, art. 16, al. 5 [RO 1959 409]24;
+23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 225
 (RS 955.0).
 
-23
 24
+25
 
 Actuellement: l’art 36 al. 4 de la LF du 16 déc. 2005 sur l’Assurance suisse contre les
 risques à l’exportation (RS 946.10).
