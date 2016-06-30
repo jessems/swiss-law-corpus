@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/23115/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/23116/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -283,9 +283,9 @@ qui les concerne.
 personnel et d’organisation ou à l’entité de gestion pour s’informer ou
 demander conseil ; au besoin, il ou elle peut solliciter un entretien,
 notamment en cas de cessation des rapports de service.
-3 Sont en outre réservées les dispositions relatives à la protection contre le
-harcèlement sexuel et psychologique ainsi que celles qui sont relatives au
-fonds d’entraide sociale.
+3 Sont en outre réservées l’ordonnance relative au harcèlement et aux
+difficultés relationnelles sur le lieu de travail ainsi que les dispositions
+relatives au fonds d’entraide sociale.
 CHAPITRE III
 Procédure d’engagement
 Art. 14
