@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.140"
 title: "Verordnung über die Inanspruchnahme der Allmend"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.140/versions/2701/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.140/versions/3883/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3559"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Inanspruchnahme der Allmend
 
 (Allmendverordnung)
 
-Vom 4. August 2009 (Stand 1. Januar 2014)
+Vom 4. August 2009 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -281,8 +281,8 @@ beschliesst:
 <sup>1</sup> Zur Vollstreckung von Verfügungen ergreift das Tiefbauamt folgende Massnahmen:
 
 - a) Ersatzvornahme durch das Tiefbauamt selbst oder durch beauftragte Dritte auf Kosten der säumigen oder verhinderten Pflichtigen. Die Kosten sind durch besondere Verfügung festzusetzen.
-- b) Verzeigungen wegen Widerhandlung gegen § 56 Übertretungsstrafgesetz Basel-Stadt nach den Vorschriften der Strafprozessordnung[^4].
-- c) Verzeigung wegen Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung anwendbar ist.
+- b) \* Überweisung mit Antrag an die Staatsanwaltschaft wegen Widerhandlung gegen § 56 Übertretungsstrafgesetz.
+- c) \* Überweisung mit Antrag an die Staatsanwaltschaft wegen Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung anwendbar ist.
 
 <sup>2</sup> Bevor das Tiefbauamt zu Zwangsmitteln greift, droht es sie den Pflichtigen an und räumt ihnen eine angemessene Erfüllungsfrist ein.
 
@@ -448,6 +448,8 @@ KB 08.08.2009
 | 04.08.2009 | 01.09.2009 | Erlass | Erstfassung | KB 08.08.2009 |
 | 04.05.2010 | 09.05.2010 | § 33a | eingefügt | - |
 | 17.09.2013 | 01.01.2014 | § 2a | eingefügt | - |
+| 28.06.2016 | 01.07.2016 | § 33 Abs. 1, lit. b) | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 33 Abs. 1, lit. c) | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -455,9 +457,10 @@ KB 08.08.2009
 |---|---|---|---|---|
 | Erlass | 04.08.2009 | 01.09.2009 | Erstfassung | KB 08.08.2009 |
 | § 2a | 17.09.2013 | 01.01.2014 | eingefügt | - |
+| § 33 Abs. 1, lit. b) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 33 Abs. 1, lit. c) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 33a | 04.05.2010 | 09.05.2010 | eingefügt | - |
 
 [^1]: SG 724.100.
 [^2]: SG 730.100.
 [^3]: Softwarebedingte redaktionelle Einfügung von Gliederungsziffern in den Titeln.
-[^4]: § 33 Abs. 1 lit. b: Diese O ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
