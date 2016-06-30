@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Convention internationale du 15 décembre 1997 pour la répression des attentats terroristes à l'explosif"
 lang: "fr"
-version: "2013-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20130423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20130423-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,7 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 23
-
-avril 2013)
+(Etat le 1er juillet 2016)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -64,6 +62,7 @@ l’exclusion de certains actes du champ d’application de la Convention n’ex
 ne rend licites des actes par ailleurs illicites et n’empêche pas davantage l’exercice
 de poursuites sous l’empire d’autres lois,
 sont convenus de ce qui suit:
+
 Art. 1
 Aux fins de la présente Convention:
 1. «Installation gouvernementale ou publique» s’entend de tout équipement ou de
@@ -92,13 +91,14 @@ leur autorité et leur responsabilité.
 5. «Lieu public» s’entend des parties de tout bâtiment, terrain, voie publique, cours
 d’eau, et autre endroit qui sont accessibles ou ouvertes au public, de façon continue,
 périodique ou occasionnelle, et comprend tout lieu à usage commercial, culturel,
-historique, éducatif, religieux, officiel, ludique, récréatif ou autre qui est ainsi accessible ou ouvert au public.
+
 2
 
-Répression des attentats terroristes à l'explosif
+Répression des attentats terroristes à l’explosif. Conv. internationale
 
 0.353.21
 
+historique, éducatif, religieux, officiel, ludique, récréatif ou autre qui est ainsi accessible ou ouvert au public.
 6. «Système de transport public» s’entend de tous les équipements, véhicules et
 moyens, publics ou privés, qui sont utilisés dans le cadre de services de transport de
 personnes ou de marchandises accessibles au public.
@@ -141,6 +141,8 @@ l’intérieur d’un seul Etat, que l’auteur présumé et les victimes de l�
 des nationaux de cet Etat, que l’auteur présumé de l’infraction se trouve sur le territoire de cet Etat, et qu’aucun autre Etat n’a de raison, en vertu du par. 1 ou du par. 2
 de l’art. 6 de la présente Convention, d’établir sa compétence étant entendu que les
 dispositions des art. 10 à 15, selon qu’il convient, s’appliquent en pareil cas.
+Art. 4
+Chaque Etat partie prend les mesures qui peuvent être nécessaires pour:
 
 3
 
@@ -148,8 +150,6 @@ dispositions des art. 10 à 15, selon qu’il convient, s’appliquent en pareil
 
 Extradition
 
-Art. 4
-Chaque Etat partie prend les mesures qui peuvent être nécessaires pour:
 a)
 
 qualifier d’infraction pénale au regard de son droit interne les infractions visées à l’art. 2 de la présente Convention;
@@ -209,14 +209,14 @@ dudit Etat.
 3. Lors de la ratification, de l’acceptation ou de l’approbation de la présente Convention ou de l’adhésion à celle-ci, chaque Etat partie informe le Secrétaire général de
 l’Organisation des Nations Unies de la compétence qu’il a établie en vertu de sa
 législation interne conformément au par. 2 du présent article. En cas de modification, l’Etat partie concerné en informe immédiatement le Secrétaire général.
+4. Chaque Etat partie adopte également les mesures qui peuvent être nécessaires
+pour établir sa compétence en ce qui concerne les infractions visées à l’art. 2 dans
 4
 
-Répression des attentats terroristes à l'explosif
+Répression des attentats terroristes à l’explosif. Conv. internationale
 
 0.353.21
 
-4. Chaque Etat partie adopte également les mesures qui peuvent être nécessaires
-pour établir sa compétence en ce qui concerne les infractions visées à l’art. 2 dans
 les cas où l’auteur présumé de l’infraction se trouve sur son territoire et où il ne
 l’extrade pas vers l’un quelconque des Etats parties qui ont établi leur compétence
 conformément aux par. 1 et 2 du présent article.
@@ -296,27 +296,27 @@ par. 1 et 2 de l’art. 6.
 5. Les dispositions de tous les traités ou accords d’extradition conclus entre Etats
 parties relatives aux infractions visées à l’art. 2 sont réputées être modifiées entre
 Etats parties dans la mesure où elles sont incompatibles avec la présente Convention.
+Art. 10
+1. Les Etats parties s’accordent l’entraide judiciaire la plus large possible pour toute
+enquête ou procédure pénale ou procédure d’extradition relative aux infractions vi-
 
 6
 
-Répression des attentats terroristes à l'explosif
+Répression des attentats terroristes à l’explosif. Conv. internationale
 
 0.353.21
 
-Art. 10
-1. Les Etats parties s’accordent l’entraide judiciaire la plus large possible pour toute
-enquête ou procédure pénale ou procédure d’extradition relative aux infractions visées à l’art. 2, y compris pour l’obtention des éléments de preuve dont ils disposent
+sées à l’art. 2, y compris pour l’obtention des éléments de preuve dont ils disposent
 et qui sont nécessaires aux fins de la procédure.
 2. Les Etats parties s’acquittent des obligations qui leur incombent en vertu du par. 1
 du présent article en conformité avec tout traité ou accord d’entraide judiciaire qui
 peut exister entre eux. En l’absence d’un tel traité ou accord, les Etats parties
 s’accordent cette entraide en conformité avec leur législation interne.
 Art. 11
-Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats parties, aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique,
-comme une infraction connexe à une infraction politique ou comme une infraction
-inspirée par des mobiles politiques. En conséquence, une demande d’extradition ou
-d’entraide judiciaire fondée sur une telle infraction ne peut être refusée pour la seule
-raison qu’elle concerne une infraction politique, une infraction connexe à une infraction politique, ou une infraction inspirée par des mobiles politiques.
+Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats parties, aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique, comme une infraction connexe à une infraction politique ou comme une infraction inspirée par des mobiles politiques. En conséquence, une demande d’extradition
+ou d’entraide judiciaire fondée sur une telle infraction ne peut être refusée pour la
+seule raison qu’elle concerne une infraction politique, une infraction connexe à une
+infraction politique, ou une infraction inspirée par des mobiles politiques.
 Art. 12
 Aucune disposition de la présente Convention ne doit être interprétée comme impliquant une obligation d’extradition ou d’entraide judiciaire si l’Etat partie requis a
 des raisons sérieuses de croire que la demande d’extradition pour les infractions visées à l’art. 2 ou la demande d’entraide concernant de telles infractions a été présentée aux fins de poursuivre ou de punir une personne pour des considérations de
@@ -343,22 +343,22 @@ a)
 
 l’Etat vers lequel le transfert est effectué a le pouvoir et l’obligation de garder l’intéressé en détention, sauf demande ou autorisation contraire de la part
 de l’Etat à partir duquel la personne a été transférée;
+
+b)
+
+l’Etat vers lequel le transfert est effectué s’acquitte sans retard de l’obligation de remettre l’intéressé à la garde de l’Etat à partir duquel le transfert a
+
 7
 
 0.353.21
 
 Extradition
 
-b)
-
-l’Etat vers lequel le transfert est effectué s’acquitte sans retard de l’obligation de remettre l’intéressé à la garde de l’Etat à partir duquel le transfert a
 été effectué, conformément à ce qui aura été convenu au préalable ou à ce
 que les autorités compétentes des deux Etats auront autrement décidé;
-
 c)
 
-l’Etat vers lequel le transfert est effectué ne peut exiger de l’Etat à partir duquel le transfert est effectué qu’il engage une procédure d’extradition
-concernant l’intéressé;
+l’Etat vers lequel le transfert est effectué ne peut exiger de l’Etat à partir duquel le transfert est effectué qu’il engage une procédure d’extradition concernant l’intéressé;
 
 d)
 
@@ -366,11 +366,10 @@ il est tenu compte de la période que l’intéressé a passée en détention da
 l’Etat vers lequel il a été transféré aux fins du décompte de la peine à purger
 dans l’Etat à partir duquel il a été transféré.
 
-3. A moins que l’Etat partie à partir duquel une personne doit être transférée,
-conformément aux dispositions du présent article, ne donne son accord, ladite personne, quelle qu’en soit la nationalité, ne peut pas être poursuivie ou détenue ou
-soumise à d’autres restrictions à sa liberté de mouvement sur le territoire de l’Etat
-auquel elle est transférée à raison d’actes ou condamnations antérieures à son départ
-du territoire de l’Etat à partir duquel elle a été transférée.
+3. A moins que l’Etat partie à partir duquel une personne doit être transférée, conformément aux dispositions du présent article, ne donne son accord, ladite personne,
+quelle qu’en soit la nationalité, ne peut pas être poursuivie ou détenue ou soumise à
+d’autres restrictions à sa liberté de mouvement sur le territoire de l’Etat auquel elle
+est transférée à raison d’actes ou condamnations antérieures à son départ du territoire de l’Etat à partir duquel elle a été transférée.
 Art. 14
 Toute personne placée en détention ou contre laquelle toute autre mesure est prise ou
 une procédure est engagée en vertu de la présente Convention se voit garantir un
@@ -394,11 +393,7 @@ en échangeant des renseignements exacts et vérifiés en conformité avec les
 dispositions de leur législation interne et en coordonnant les mesures administratives et autres prises, le cas échéant, afin de prévenir la perpétration des
 infractions visées à l’art. 2;
 
-Répression des attentats terroristes à l'explosif
-
 c)
-
-0.353.21
 
 le cas échéant, grâce à la recherche-développement portant sur les méthodes
 de détection d’explosifs et d’autres substances dangereuses pouvant causer
@@ -406,6 +401,10 @@ la mort ou provoquer des dommages corporels, à des consultations sur l’établ
 l’origine lors des enquêtes effectuées à la suite d’explosions, à des échanges
 d’informations relatives aux mesures de prévention, à la coopération et au
 transfert de technologie, de matériel et de moyens connexes.
+
+Répression des attentats terroristes à l’explosif. Conv. internationale
+
+0.353.21
 
 Art. 16
 L’Etat partie dans lequel une action pénale a été engagée contre l’auteur présumé de
@@ -433,17 +432,18 @@ de la présente Convention qui ne peut pas être réglé par voie de négociatio
 délai raisonnable est soumis à l’arbitrage, à la demande de l’un de ces Etats. Si, dans
 les six mois qui suivent la date de la demande d’arbitrage, les parties ne parviennent
 pas à se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre
+elles peut soumettre le différend à la Cour internationale de Justice, en déposant une
+requête conformément au Statut de la Cour.
+2. Tout Etat peut, au moment où il signe, ratifie, accepte ou approuve la présente
+Convention ou y adhère, déclarer qu’il ne se considère pas lié par les dispositions du
+par. 1 du présent article. Les autres Etats parties ne sont pas liés par lesdites dispositions envers tout Etat partie qui a formulé une telle réserve.
+
 9
 
 0.353.21
 
 Extradition
 
-elles peut soumettre le différend à la Cour internationale de Justice, en déposant une
-requête conformément au Statut de la Cour.
-2. Tout Etat peut, au moment où il signe, ratifie, accepte ou approuve la présente
-Convention ou y adhère, déclarer qu’il ne se considère pas lié par les dispositions du
-par. 1 du présent article. Les autres Etats parties ne sont pas liés par lesdites dispositions envers tout Etat partie qui a formulé une telle réserve.
 3. Tout Etat qui a formulé une réserve conformément aux dispositions du par. 2 du
 présent article peut à tout moment lever cette réserve par une notification adressée
 au Secrétaire général de l’Organisation des Nations Unies.
@@ -472,22 +472,31 @@ Art. 24
 L’original de la présente Convention, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général
 de l’Organisation des Nations Unies, qui en fera tenir copie certifiée conforme à tous
 les Etats.
+
 10
 
-0.353.21
+Répression des attentats terroristes à l’explosif. Conv. internationale
 
-Répression des attentats terroristes à l'explosif
+0.353.21
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont signé la présente Convention, qui a été ouverte à la signature au Siège
 de l’Organisation des Nations Unies à New York, le 12 janvier 1998.
 (Suivent les signatures)
 
-Champ d’application le 23 avril 20133
+11
+
+0.353.21
+
+Extradition
+
+Champ d’application le 1er juillet 20163
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Afghanistan
 Afrique du Sud
@@ -499,10 +508,10 @@ Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine
 Arménie
-Australie* **
+Australie**
 Autriche**
 Azerbaïdjan
-Bahamas
+Bahamas*
 Bahreïn*
 Bangladesh
 Barbade
@@ -510,7 +519,7 @@ Bélarus
 Belgique
 Belize
 Bénin
-Bolivie*
+Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil*
@@ -519,6 +528,13 @@ Bulgarie
 Burkina Faso
 Cambodge
 Cameroun
+Canada* **
+Cap-Vert
+Chili
+Chine*
+Hong Kong
+Macao
+Chypre
 
 24 septembre
 1er mai
@@ -550,8 +566,17 @@ Cameroun
 1er octobre
 31 juillet
 21 mars
+3 avril
+10 mai
+10 novembre
+13 novembre
+13 novembre
+13 novembre
+24 janvier
 
 3
+
+12
 
 Entrée en vigueur
 
@@ -585,6 +610,13 @@ Entrée en vigueur
 2003 A
 2006 A
 2005 A
+2002
+2002 A
+2001 A
+2001 A
+2001
+2001
+2001
 
 24 octobre
 31 mai
@@ -616,6 +648,13 @@ Entrée en vigueur
 31 octobre
 30 août
 20 avril
+3 mai
+9 juin
+10 décembre
+13 décembre
+13 décembre
+13 décembre
+23 mai
 
 2003
 2003
@@ -647,30 +686,28 @@ Entrée en vigueur
 2003
 2006
 2005
+2002
+2002
+2001
+2001
+2001
+2001
+2001
 
-RO 2004 2531, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603, 2010 3459,
-2013 1321.
+RO 2004 2521, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603, 2010 3459,
+2013 1321, 2016 2551.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-11
-
-0.353.21
-
-Extradition
+Répression des attentats terroristes à l’explosif. Conv. internationale
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
-Canada* **
-Cap-Vert
-Chili*
-Chine*
-Hong Kong
-Macao
-Chypre*
 Colombie*
 Comores
 Congo (Kinshasa)
@@ -679,19 +716,19 @@ Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba*
-Danemark* ** a
+Danemark** a
 Djibouti
 Dominique
 Egypte*
 El Salvador*
 Emirats arabes unis*
 Espagne* **
-Estonie*
+Estonie
 Etats-Unis* **
 Ethiopie*
 Fidji
 Finlande**
-France* **
+France**
 Gabon
 Géorgie
 Ghana
@@ -703,20 +740,18 @@ Guinée équatoriale
 Guinée-Bissau
 Guyana
 Honduras
-Hongrie*
+Hongrie
 Iles Marshall
+Iles Salomon
 Inde* **
 Indonésie*
-Irlande**
-Islande*
+Iraq
+Irlande
+Islande
+Israël* **
+Italie**
+Jamaïque
 
-3 avril
-10 mai
-10 novembre
-13 novembre
-13 novembre
-13 novembre
-24 janvier
 14 septembre
 25 septembre
 27 juin
@@ -751,22 +786,20 @@ Islande*
 25 mars
 13 novembre
 27 janvier
+24 septembre
 22 septembre
 29 juin
+30 juillet
 30 juin
 15 avril
+10 février
+16 avril
+9 août
 
-12
+0.353.21
 
 Entrée en vigueur
 
-2002
-2002 A
-2001 A
-2001 A
-2001
-2001
-2001
 2004 A
 2003
 2008 A
@@ -801,18 +834,16 @@ Entrée en vigueur
 2003 A
 2001
 2003 A
+2009 A
 1999
 2006 A
+2013 A
 2005
 2002
+2003
+2003
+2005 A
 
-3 mai
-9 juin
-10 décembre
-13 décembre
-13 décembre
-13 décembre
-23 mai
 14 octobre
 25 octobre
 27 juillet
@@ -847,18 +878,16 @@ Entrée en vigueur
 24 avril
 13 décembre
 26 février
+24 octobre
 23 mai
 29 juillet
+29 août
 30 juillet
 15 mai
+12 mars
+16 mai
+8 septembre
 
-2002
-2002
-2001
-2001
-2001
-2001
-2001
 2004
 2003
 2008
@@ -893,23 +922,29 @@ Entrée en vigueur
 2003
 2001
 2003
+2009
 2001
 2006
+2013
 2005
 2002
+2003
+2003
+2005
+
+13
 
 0.353.21
 
-Répression des attentats terroristes à l'explosif
+Extradition
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
-Israël* **
-Italie**
-Jamaïque
 Japon**
 Kazakhstan
 Kenya
@@ -937,7 +972,7 @@ Mauritanie
 Mexique
 Micronésie
 Moldova* **
-Monaco*
+Monaco
 Mongolie
 Monténégro
 Mozambique
@@ -945,17 +980,15 @@ Myanmar*
 Nauru
 Nicaragua
 Niger
+Nigéria
 Nioué
-Norvège
+Norvège**
 Nouvelle-Zélande** b
 Ouganda
 Ouzbékistan
 Pakistan*
 Palaos
 
-10 février
-16 avril
-9 août
 16 novembre
 6 novembre
 16 novembre
@@ -991,6 +1024,7 @@ Palaos
 2 août
 17 janvier
 26 octobre
+24 septembre
 22 juin
 20 septembre
 4 novembre
@@ -999,11 +1033,10 @@ Palaos
 13 août
 14 novembre
 
+14
+
 Entrée en vigueur
 
-2003
-2003
-2005 A
 2001
 2002 A
 2001 A
@@ -1039,6 +1072,7 @@ Entrée en vigueur
 2005 A
 2003 A
 2004 A
+2013 A
 2009 A
 1999
 2002 A
@@ -1047,87 +1081,106 @@ Entrée en vigueur
 2002 A
 2001 A
 
-12 mars
-2003
-16 mai
-2003
-8 septembre 2005
-16 décembre 2001
-6 décembre 2002
-16 décembre 2001
+16 décembre
+6 décembre
+16 décembre
 31 mai
-2001
 15 octobre
-2005
 19 mai
-2004
-21 septembre 2002
-12 décembre 2001
-25 décembre 2002
+21 septembre
+12 décembre
+25 décembre
 4 avril
-2003
 23 mai
-2001
-26 décembre 2002
+26 décembre
 16 avril
-2004
 7 mars
-2004
-29 septembre 2004
+29 septembre
 24 octobre
-2003
 24 octobre
-2003
-10 septembre 2003
+10 septembre
 23 mai
-2001
 27 avril
-2002
-11 décembre 2001
+11 décembre
 8 juin
-2007
 23 février
-2003
 30 mai
-2003
 19 février
-2003
 23 octobre
-2002
-9 novembre 2002
+9 novembre
 6 octobre
-2001
 23 mai
-2001
 3 juin
-2006
 13 février
-2003
-12 décembre 2001
-1er septembre 2005
+12 décembre
+1er septembre
 16 février
-2003
-25 novembre 2004
+25 novembre
+24 octobre
 22 juillet
+23 mai
+4 décembre
+5 décembre
+23 mai
+12 septembre
+14 décembre
+
+2001
+2002
+2001
+2001
+2005
+2004
+2002
+2001
+2002
+2003
+2001
+2002
+2004
+2004
+2004
+2003
+2003
+2003
+2001
+2002
+2001
+2007
+2003
+2003
+2003
+2002
+2002
+2001
+2001
+2006
+2003
+2001
+2005
+2003
+2004
+2013
 2009
-23 mai
 2001
-4 décembre 2002
-5 décembre 2003
-23 mai
+2002
+2003
 2001
-12 septembre 2002
-14 décembre 2001
-13
+2002
+2001
 
 0.353.21
 
-Extradition
+Répression des attentats terroristes à l’explosif. Conv. internationale
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
 
 Panama
 Papouasie-Nouvelle-Guinée
@@ -1140,7 +1193,7 @@ Sint Eustatius et Saba)*
 Sint Maarten*
 Pérou
 Philippines
-Pologne**
+Pologne
 Portugal*
 Qatar*
 République centrafricaine
@@ -1150,13 +1203,12 @@ Roumanie
 Royaume-Uni**
 Ile de Man
 Jersey
-Russie
+Russie*
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
 Sainte-Lucie*
-Salomon, Iles
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -1173,7 +1225,6 @@ Swaziland
 Tadjikistan
 Tanzanie
 Thaïlande*
-Togo
 
 5 mars
 30 septembre
@@ -1223,7 +1274,6 @@ Togo
 12 mars
 15 septembre
 17 octobre
-24 septembre
 12 avril
 27 octobre
 31 juillet
@@ -1240,7 +1290,6 @@ Togo
 29 juillet
 22 janvier
 12 juin
-10 mars
 
 2010
 2010
@@ -1262,7 +1311,6 @@ Togo
 2002 A
 2005 A
 2012 A
-2009 A
 2006 A
 2003 A
 2003 A
@@ -1279,7 +1327,6 @@ Togo
 2002 A
 2003 A
 2007 A
-2003
 
 22 mars
 22 mars
@@ -1301,7 +1348,6 @@ Togo
 11 avril
 15 octobre
 16 novembre
-24 octobre
 12 mai
 26 novembre
 30 août
@@ -1318,7 +1364,6 @@ Togo
 28 août
 21 février
 12 juillet
-9 avril
 
 2010
 2010
@@ -1340,7 +1385,6 @@ Togo
 2002
 2005
 2012
-2009
 2006
 2003
 2003
@@ -1357,21 +1401,21 @@ Togo
 2002
 2003
 2007
-2003
 
-14
-
-Entrée en vigueur
+15
 
 0.353.21
 
-Répression des attentats terroristes à l'explosif
+Extradition
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Togo
 Tonga
 Trinité-et-Tobago
 Tunisie*
@@ -1380,8 +1424,10 @@ Turquie*
 Ukraine*
 Uruguay*
 Venezuela*
+Vietnam*
 Yémen
 
+10 mars
 9 décembre
 2 avril
 22 avril
@@ -1390,17 +1436,12 @@ Yémen
 26 mars
 10 novembre
 23 septembre
+9 janvier
 23 avril
-
-*
-**
-
-a
-b
-c
 
 Entrée en vigueur
 
+2003
 2002 A
 2001 A
 2005 A
@@ -1409,8 +1450,10 @@ Entrée en vigueur
 2002 A
 2001
 2003
+2014 A
 2001 A
 
+9 avril
 8 janvier
 23 mai
 22 mai
@@ -1419,8 +1462,10 @@ Entrée en vigueur
 25 avril
 10 décembre
 23 octobre
+8 février
 23 mai
 
+2003
 2003
 2001
 2005
@@ -1429,22 +1474,17 @@ Entrée en vigueur
 2002
 2001
 2003
+2014
 2001
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-La convention ne s’applique pas aux îles Féroé et au Groenland.
-La convention ne s’applique pas aux Tokélaou.
-Pour le Royaume en Europe.
-
-15
-
-0.353.21
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les notifications des
+Etats parties relatives à leurs compétences en vertu du par. 3 de l’art. 6 ne figurent pas
+comme * dans le champ d’application ci-dessus. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou
+obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a La convention ne s’applique pas aux îles Féroé et au Groënland.
+b La convention ne s’applique pas aux Tokélaou.
+c Pour le Royaume en Europe.
 
 16
-
-Extradition
