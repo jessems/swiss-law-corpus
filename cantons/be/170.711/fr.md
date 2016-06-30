@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.711"
 title: "Direktionsverordnung über die Verwaltung und Archivierung der Unterlagen von öffentlich-rechtlichen Körperschaften nach Gemeindegesetz und deren Anstalten"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/133747/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/133749/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23860"
 format: "pdf"
 ---
@@ -17,13 +17,13 @@ Ordonnance de Direction
 sur la gestion et l'archivage des documents des collectivités de droit
 public au sens de la loi sur les communes et de leurs établissements
 (ODArch communes)
-du 20.10.2014 (état au 01.01.2015)
+du 20.10.2014 (état au 01.07.2016)
 
 La Direction de la justice, des affaires communales et des affaires
 ecclésiastiques du canton de Berne,
 vu l'article 11, alinéas 1, lettre b et 2 de la loi du 31 mars 2009 sur l'archivage
-(LArch) [RSB 108.1] et l'article 1, alinéa 2, lettre b de l'ordonnance du 4
-novembre 2009 sur l'archivage (OArch)1),
+(LArch)1) et l'article 1, alinéa 2, lettre b de l'ordonnance du 4 novembre 2009
+sur l'archivage (OArch)2), *
 arrête:
 
 1 Dispositions générales
@@ -32,7 +32,7 @@ Objet et champ d'application
 1
 La présente ordonnance de Direction règle la gestion et l'archivage des
 documents des collectivités de droit public au sens de l'article 2, alinéa 1 de la
-loi du 16 mars 1998 sur les communes (LCo) 2) et de leurs établissements au
+loi du 16 mars 1998 sur les communes (LCo) 3) et de leurs établissements au
 sens de l'article 65 LCo (ci-après «communes»).
 2
 
@@ -53,7 +53,9 @@ l'activité, aux décisions des organes ou à l'administration des communes.
 
 1)
 
+RSB 108.1
 RSB 108.111
+3)
 RSB 170.11
 * Tableaux des modifications à la fin du document
 14-94
@@ -169,7 +171,8 @@ Art. 6
 Délais de conservation minimaux et évaluation
 1
 Les délais de conservation minimaux ainsi qu'une recommandation
-d'évaluation pour certains types de documents figurent dans l'annexe.
+d'évaluation pour certains types de documents figurent dans les annexes1 à
+4. *
 2
 
 Les communes peuvent évaluer les documents à l'expiration du délai de
@@ -179,23 +182,23 @@ classement conformément à l'article 5, alinéa 3, lettre b.
 3
 
 Les communes évaluent la valeur archivistique des documents qui ne sont
-pas mentionnés dans l'annexe conformément à l'article 3, alinéa 4. Les délais
-de conservation et l'évaluation doivent être inscrits dans le système de
-classement conformément à l'article 5, alinéa 3, lettres b et c.
+pas mentionnés dans l'annexe correspondante conformément à l'article 3,
+alinéa 4. Les délais de conservation et l'évaluation doivent être inscrits dans le
+système de classement conformément à l'article 5, alinéa 3, lettres b et c. *
 4
 
 La conservation en vertu des alinéas 2 et 3 de documents contenant des
 données personnelles conformément à l'article 30 n'est admissible que sous
 réserve de l'article 21, alinéa 2.
-5
-
-Les documents dépourvus de valeur archivistique peuvent être éliminés à
-l'expiration du délai de conservation.
 
 170.711
 
 4
 
+5
+
+Les documents qui sont considérés comme étant dépourvus de valeur
+archivistique doivent être éliminés à l'expiration du délai de conservation. *
 6
 
 Les délais de conservation légaux spéciaux prévus par le droit fédéral ou le
@@ -207,9 +210,7 @@ Les documents sont classés, conservés et archivés sur support papier ou sur
 support électronique.
 2
 
-Les organes responsables de la surveillance de la gestion et de l'archivage
-des documents décident de la forme adéquate pour le classement, la
-conservation et l'archivage des documents.
+…*
 
 2 Responsabilités
 Art. 8
@@ -328,9 +329,8 @@ pour la gestion des documents afin qu'ils le conservent.
 3
 
 Les services compétents pour la gestion des documents contrôlent que le
-dossier a été nettoyé, suppriment les documents qui ne sont pas pertinents et
-transmettent le dossier sous une forme archivable. Ils veillent à ce que les
-dossiers restent accessibles aux personnes autorisées.
+dossier a été nettoyé et le transmettent sous une forme archivable. Ils veillent à
+ce que les dossiers restent accessibles aux personnes autorisées. *
 4
 
 Après sa clôture, le dossier et les documents s'y trouvant ne peuvent plus
@@ -342,7 +342,7 @@ Art. 15
 Conservation (archives intermédiaires)
 1
 La clôture du dossier marque le début du délai de conservation prévu dans
-l'annexe ou déterminé par la commune.
+l'annexe correspondante ou déterminé par la commune. *
 2
 
 Le dossier, après sa clôture, est placé dans les archives intermédiaires.
@@ -384,7 +384,7 @@ Conservation de procès-verbaux sur support papier
 1
 Lorsque les procès-verbaux de l'assemblée communale, du conseil
 communal et du parlement communal sont conservés et archivés sur support
-papier, ils doivent être reliés ou agrafés.
+papier, ils doivent être reliés. *
 
 3.3 Traitement et conservation des documents électroniques
 Art. 18
@@ -422,8 +422,9 @@ documents électroniques (CECO).
 Art. 20
 Evaluation
 1
-A l'expiration du délai de conservation minimal prévu par l'annexe, la décision
-d'évaluation conformément à l'article 6, alinéas 2 à 6 est appliquée.
+A l'expiration du délai de conservation minimal prévu par l'annexe
+correspondante, la décision d'évaluation conformément à l'article 6, alinéas 2 à
+6 est appliquée. *
 2
 
 Les documents ayant une valeur archivistique sont conservés de manière
@@ -442,7 +443,7 @@ des documents.
 Art. 21
 Elimination
 1
-Les documents dépourvus de valeur archivistique peuvent être éliminés.
+Les documents dépourvus de valeur archivistique sont éliminés. *
 2
 
 Les documents dépourvus de valeur archivistique contenant des données
@@ -450,7 +451,7 @@ personnelles doivent être éliminés s'ils ne sont plus utilisés (art. 19 LCPD
 Cela vaut également pour les fonds comprenant une part importante de
 données personnelles, lorsque seuls quelques-uns ont une valeur
 archivistique. L'obligation d'éliminer ces documents est mentionnée
-explicitement dans l'annexe.
+explicitement dans l'annexe correspondante. *
 3
 
 Les services compétents pour la gestion des documents établissent un
@@ -477,8 +478,8 @@ Le procès-verbal empêche la reconstitution de données personnelles.
 Art. 22
 Fond d'archives
 1
-Le plan d'archivage reflète le classement des archives, qui s'effectue par
-ordre chronologique et en fonction des tâches de la commune.
+Le plan d'archivage reflète le classement des archives, qui s'effectue en
+fonction des tâches de la commune et par ordre chronologique. *
 2
 
 Les archives peuvent être organisées chronologiquement en plusieurs
@@ -550,8 +551,9 @@ Reprise des documents électroniques
 1
 Les documents issus de domaines d'activité qui font l'objet d'un traitement
 exclusivement électronique peuvent être archivés durablement sur un support
-électronique, dans la mesure où le système utilisé répond aux exigences
-techniques du CECO, qui font office de normes minimales.
+électronique dans la mesure où les systèmes utilisés pour la gestion des
+affaires et l'archivage électroniques répondent aux exigences techniques du
+CECO, qui font office de normes minimales. *
 
 170.711
 
@@ -768,10 +770,44 @@ Neuhaus
 Tableau des modifications par date de décision
 Décision
 20.10.2014
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 Entrée en
 vigueur
 01.01.2015
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Elément
 
@@ -780,10 +816,61 @@ Modification
 Référence ROB
 
 Texte législatif
+Préambule
+Art. 6 al. 1
+Art. 6 al. 3
+Art. 6 al. 5
+Art. 7 al. 2
+Art. 14 al. 3
+Art. 15 al. 1
+Art. 17 al. 1
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 22 al. 1
+Art. 26 al. 1
+Annexe 1
+Annexe 2
+Annexe 3
+Annexe 4
 
 première version
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+Contenu modifié
+introduit
+introduit
+introduit
 
 14-94
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
 
 15
 
@@ -795,248 +882,486 @@ Elément
 Décision
 
 Texte législatif
+Préambule
+Art. 6 al. 1
+Art. 6 al. 3
+Art. 6 al. 5
+Art. 7 al. 2
+Art. 14 al. 3
+Art. 15 al. 1
+Art. 17 al. 1
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 22 al. 1
+Art. 26 al. 1
+Annexe 1
+Annexe 2
+Annexe 3
+Annexe 4
 
 20.10.2014
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 Entrée en
 vigueur
 01.01.2015
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+Contenu modifié
+introduit
+introduit
+introduit
 
 14-94
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
 
 1
 
 170.711-A1
 
 Annexe 1 à l’article 6, alinéa 1
-(état au 01.01.2015)
+(état au 01.07.2016)
 
-Délais de conservation minimaux
-Objet Délai de conservation Début
-minimal
+Délais de conservation minimaux destinés aux communes
+municipales, aux communes mixtes, aux syndicats de communes,
+aux sections de commune, aux corporations de digue et à leurs
+établissements
+
+Objet
+
+Délai de conservation minimal
+
 1.
+
 Généralités
+
 1.1
+
+Systématique du clas- Définitivement
+sement, plans
+d’archivage et procèsverbaux de l’élimination
+des documents selon
+l’article 21, alinéa 3
 Règlements abrogés
-définitivement
+Définitivement
+
 1.2
 1.3
+
 1.4
+
 1.5
 
 1.6
 
-1.7
-
-2.
-2.1
-
-1
-2
-
-Actes de classification définitivement
-et documents s’y rapportant
-Contrats de vente et de définitivement
-servitude, autres
-contrats importants
+Actes de classification Définitivement
+et documents s’y
+rapportant
+Contrats de vente et de Définitivement
+servitude, autres contrats importants
 Procès-verbaux de
 10 ans
 remise des pouvoirs
 Dossiers de procédure
 et de recours
 
-Prescriptions relatives Proposition
-à l’élimination
-d’évaluation
-valeur archivistique
-valeur archivistique
-valeur archivistique
-démission de la personne qui avait remis les
-pouvoirs
-entrée en force de la
-décision
+Début
 
-tant que les effets
-juridiques doivent
+Démission de la
+personne qui avait
+remis les pouvoirs
+Tant que les effets Entrée en force de la
+juridiques doivent décision
 pouvoir être prouvés et que le délai
 de prescription
 court
-Procès-verbaux de
-définitivement (art.
-l’assemblée communa- 2 et 65 de la loi sur
-le, du parlement com- les communes
-munal, du conseil
-[LCo]1)
-communal ainsi que
-des commissions Procès-verbaux des organes de toutes les collectivités de droit public au
-sens de l’article 2 LCo
-et de leurs établissements au sens de
-l’article 65 LCo
-Liste des organes
-définitivement (art. registre courant
-7 de l’ordonnance
-sur les communes
-[OCo]2)
-Votations et élections
-Procès-verbaux des
-définitivement
-votations et des élections communales
 
-destruction selon
-l’article 21, alinéa
-2
-destruction partielle selon
-l’article 21, alinéa
-2
-
-valeur archivistique
-
-modification
-(ajout) ou transformation en
-données anonymes sur requête
-selon l’article 14,
-alinéa 4
-
-valeur archivistique
-
-Loi du 16 mars 1998 sur les communes (LCo; RSB 170.11)
-Ordonnance du 16 décembre 1998 sur les communes (OCo; RSB 170.111).
-
-valeur archivistique partielle
-
-valeur archivistique
-
-valeur archivistique
-
-2
-
-170.711-A1
-
-Objet Délai de conservation Début
-Prescriptions relatives
-minimal
-à l’élimination
-2.2
-Autre matériel de vote jusqu’à la validation du résultat (art.
-pour les votations et
-18 de l’ordonnance
-élections fédérales,
-cantonales et commu- sur les droits politiques, ODP1)
-nales Les procèsverbaux no 1 et no 2
-(communication téléphonique et procèsverbal), les bulletins et
-les cartes de légitimation doivent être détruits
-après l’entrée en force
-des résultats s’ils
-contiennent des résultats partiels (sans vote
-électronique). La commune peut conserver
-les procès-verbaux pour
-autant qu’ils contiennent des résultats
-globaux. Il en va de
-même pour les bulletins
-des élections au
-Conseil national.
-2.3
-Formulaires de signatu- jusqu’à l’entrée en
-re d’initiatives et de
-force de la décision
-référendums commuconstatant que le
-naux Contrôles des
-référendum ou
-signatures d’initiatives l’initiative a abouti
-et de référendums
-cantonaux et fédéraux
-3.
-Contrôle des habitants/registre des ressortissants
-3.1
-Registre des ressortis- définitivement
-sants et registre des
-bourgeois (ainsi que
-procès-verbal de
-transmission à l’office
-de l’état civil s’ils ne
-sont plus mis à jour)
-Autre possibilité: remise
-à l’office de l’état civil
-en cas de transfert de la
-tenue du registre
-3.2
-Actes de naturalisation 50 ans (art. 19, al.
-ou d’admission au droit 2 de l’ordonnance
-de cité
-sur la naturalisation
-[ONat]2)
-
-1
-2
+Prescriptions
+relatives à
+l’élimination
 
 Proposition
 d’évaluation
-destruction selon aucune valeur
-l’article 21, alinéa archivistique
+
+Valeur archivistique
+
+Valeur archivistique
+Valeur archivistique
+Valeur archivistique
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination
+partielle selon
+l’article 21, alinéas 2 à 5
+
+Valeur archivistique
+Valeur archivistique partielle
+
 2
 
-destruction selon aucune valeur
-l’article 21, alinéa archivistique
+170.711-A1
+Objet
+
+1.7
+
+1.8
+
+Procès-verbaux des
+organes de toutes les
+collectivités de droit
+public au sens de
+l’article 2 LCo et de
+leurs établissements au
+sens de l’article 65 LCo
+Liste des organes
+Définitivement
+(art. 7 de
+l’ordonnance sur
+les communes,
+OCo 2)
+Votations et élections
+
+2.1
+
+Procès-verbaux des
+votations et des élections communales
+Autre matériel de vote
+pour les votations et
+élections communales
+
+2.3
+
+1
 2
+3
 
-valeur archivistique
+Début
 
-destruction selon valeur archil’article 21, alinéa vistique
-2
+Procès-verbaux de
+Définitivement
+l’assemblée commu(art. 2 et 65 de la
+nale, du parlement
+loi sur les comcommunal, du conseil
+munes, LCo 1)
+communal ainsi que des
+commissions
 
-Ordonnance du 4 septembre 2013 sur les droits politiques (ODP; RSB 141.112).
-Ordonnance du 1er mars 2006 sur la procédure de naturalisation et d’admission au droit de cité
-(Ordonnance sur la naturalisation, ONat; RSB 121.111).
+2.
+
+2.2
+
+Délai de conservation minimal
+
+Prescriptions
+relatives à
+l’élimination
+Rectification sur
+requête selon
+l’article 14, alinéa 4
+
+Valeur archivistique
+
+(La modification
+[ajout] ou transformation en
+données anonymes est aussi
+admissible sur
+requête)
+
+Registre courant
+
+Valeur archivistique
+
+Définitivement
+
+Jusqu’à la validation du résultat (art.
+18 de l’ordonnance
+sur les droits
+politiques, ODP 3)
+Jusqu’à confirmaMatériel de vote pour
+tion par la Chancelles votations et éleclerie d’Etat que le
+tions fédérales et
+matériel peut être
+cantonales (bulletins
+éliminé (après la
+des votations et élections ainsi que cartes de validation du
+résultat selon l’art.
+légitimation)
+18, al. 3 ODP)
+Il en va de même pour
+les bulletins des élections au Conseil national.
+
+Proposition
+d’évaluation
+
+Valeur archivistique
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Loi du 16 mars 1998 sur les communes (LCo; RSB 170.11)
+Ordonnance du 16 décembre 1998 sur les communes (OCo; RSB 170.111)
+Ordonnance du 4 septembre 2013 sur les droits politiques (ODP; RSB 141.112)
 
 3
 
+2.4
+
+2.5
+
+2.6
+
+2.7
+
+3.
+3.1
+
 170.711-A1
+Objet
 
-Objet Délai de conservation Début
-minimal
+Délai de conservation minimal
+
+Procès-verbaux n° 1 et
+n° 2 (communication
+téléphonique et procèsverbal) pour les votations et élections fédérales et cantonales
+
+Jusqu’à confirmation par la Chancellerie d’Etat que le
+matériel peut être
+éliminé (après la
+validation du
+résultat)
+
+Début
+
+Jusqu’à confirmaProcès-verbaux indiquant le nombre exact tion par la Chanceldes ayants droit au vote lerie d’Etat que le
+matériel peut être
+pour les votations et
+éliminé (après la
+élections fédérales et
+cantonales (clôture du validation du
+registre des électeurs) résultat)
+Jusqu’à l’entrée en
+Formulaires de signaforce de la décision
+ture d’initiatives et de
+constatant que le
+référendums commuréférendum ou
+naux
+l’initiative a abouti
+Contrôles des signaJusqu’à l’entrée en
+tures d’initiatives et de force de la décision
+référendums cantonaux constatant que le
+et fédéraux
+référendum ou
+l’initiative a abouti
+Contrôle des habitants / registre des ressortissants
+Registres des ressortis- Définitivement
+sants contenant des
+données postérieures
+au 31 décembre 1928
+Définitivement
+(Il est possible de
+transmettre ces registres à l’office de l’état
+civil. Dans ce cas, il
+convient de conserver
+le procès-verbal de
+transmission.)
+
+Prescriptions
+relatives à
+l’élimination
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Proposition
+d’évaluation
+Aucune valeur
+archivistique
+
+Les bulletins et
+les cartes de
+légitimation
+doivent être
+éliminés après la
+validation des
+résultats s’ils
+contiennent des
+résultats partiels
+(sans vote électronique). La
+commune peut
+conserver les
+procès-verbaux
+pour autant qu’ils
+contiennent des
+résultats globaux.
+Elimination selon Aucune valeur
+archivistique
+l’article 21, alinéas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+IMPORTANT: les Valeur archivisregistres des
+tique
+ressortissants qui
+contiennent des
+données antérieures au 1er
+janvier 1929 et
+qui ne sont plus
+tenus à jour par la
+commune doivent
+être transmis à
+l’office de l’état
+civil.
+
+4
+
+170.711-A1
+Objet
+
+3.2
+
 3.3
-Registre des habitants définitivement
-et contrôle des étrangers: cartes
-d’inscription ou extraits
-du registre des habitants sur support papier
+
+Délai de conservation minimal
+
+Début
+
+Actes de naturalisation 50 ans
+ou d’admission au droit (art. 19, al. 2 de
+de cité
+l’ordonnance sur la
+naturalisation,
+ONat 1)
+Registre des habitants Définitivement
+et contrôle des étrangers (p. ex. registre des
+cartes d'inscription ou
+extraits du registre
+électronique des habitants)
+
+Prescriptions
+relatives à
+l’élimination
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Proposition
+d’évaluation
+Valeur archivistique
+
+Rectification ou
+Valeur archivistransformation en tique
+données anonymes sur requête, selon
+l’article 14, alinéa 4
+Communication
+en cas de départ
+
 4.
-4.1
-
-4.2
-
-4.3
-
-4.4
-
-4.5
-4.6
 
 Affaires de tutelle et de succession
-documents relatifs
+
+4.1
+
 Documents relatifs à
-des mesures tutélaires aux tutelles: définitivement
-levées avant le 31
+Documents relatifs
+des mesures tutélaires aux tutelles: définilevées avant le 31
+tivement
 décembre 2012 tels que
 comptes de tutelle, de
 curatelle et de conseil
 légal, rapports, correspondance, dossiers de
 procédure et autres
+Documents relatifs Levée de la mesure
 pièces en matière de
+aux curatelles et
 tutelle, de curatelle et
+aux conseils
 de conseil légal
+légaux: 30 ans
+
+4.2
+
+1
+
 (Les prescriptions
-documents relatifs
-concernant les pièces aux curatelles et
-justificatives sont réser- aux conseils lévées; conservation
-gaux: 30 ans
-selon les ch. 12.2 et
-12.3)
+concernant les pièces
+justificatives sont
+réservées; conservation
+selon le ch. 12.2)
 Documents relatifs à
 30 ans
 l’état des tutelles,
@@ -1044,82 +1369,130 @@ contrôles effectués
 avant le 31 décembre
 2012
 Contrôle des enfants
-placés Contrôles des
-titres des pupilles
-Documents relatifs à
-définitivement
-des mesures de protection de l’enfant levées
-avant le 31 décembre
-2012
-Conventions
-30 ans
-d’entretien, documents
-relatifs à l’autorité parentale
-Dossiers d’adoption
-définitivement
-Dossiers des recherdéfinitivement
-ches en paternité si ces réserve: données
-documents sont néces- personnelles de
-saires pour prouver le tiers qui ne sont
-statut juridique
-plus nécessaires
+placés
+Contrôles des titres des
+pupilles
 
-Prescriptions relatives Proposition
-à l’élimination
-d’évaluation
-valeur architoute modification
-rectification ou
-transformation en vistique
-données anonymes sur requête,
-selon l’article 14,
-alinéa 4 communication en cas de
-départ
+Clôture des comptes
+annuels de l’exercice
+concerné
+
 Tutelle selon
 l’ancien droit:
 valeur archivistique
 
-levée de la mesure
-
-destruction selon Curatelle et
-l’article 21, alinéa conseil légal
-2
-selon l’ancien
+Elimination selon Curatelle et
+conseil légal
+l’article 21, aliselon l’ancien
+néas 2 à 5
 droit: valeur
 archivistique
 partielle
-levée de la tutelle ou fin destruction selon valeur archivisdu placement
-l’article 21, alinéa tique
-2 Exception pour
+
+Levée de la tutelle ou Elimination selon Valeur archivisfin du placement
+l’article 21, alitique
+néas 2 à 5
+Exception pour
 les registres en
-vigueur: destruction seulement
+vigueur: élimination seulement
 sur demande
-valeur archivistique
 
-conclusion de la convention ou fixation de la
-contribution
+Ordonnance du 1er mars 2006 sur la procédure de naturalisation et d’admission au droit de cité
+(Ordonnance sur la naturalisation, ONat; RSB 121.111)
 
-valeur archivistique partielle
+5
 
-destruction immédiate des
+170.711-A1
+Objet
+
+4.3
+
+4.4
+
+Délai de conservation minimal
+
+Documents relatifs à
+Définitivement
+des mesures de protection de l’enfant levées
+avant le 31 décembre
+2012
+Conventions d’entretien, 30 ans
+documents relatifs à
+l’autorité parentale
+
+4.5
+
+Dossiers d’adoption
+
+4.6
+
+Dossiers des reDéfinitivement
+cherches en paternité si
+ces documents sont
+Réserve: données
+nécessaires pour
+personnelles de
+prouver le statut juritiers qui ne sont
+dique
+plus nécessaires
+
+Début
+
+Prescriptions
+relatives à
+l’élimination
+
+Proposition
+d’évaluation
+Valeur archivistique
+
+Conclusion de la
+Elimination selon Valeur archivisconvention ou fixation l’article 21, alitique partielle
+de la contribution
+néas 2 à 5
+
+Définitivement
+
+Valeur archivistique
+Valeur archivistique
+Elimination des
 données personnelles de tiers qui
 ne sont plus
 nécessaires selon
-l’article 21, alinéa
-2
+l’article 21, alinéas 2 à 5
+Clôture du dossier
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Clôture du dossier
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Décès du disposant Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Décès du disposant Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Décès du disposant Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Date de la déclaration Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
 
-valeur archivistique
-valeur archivistique
-
-4
-
-170.711-A1
-
-Objet Délai de conservation Début
-minimal
 4.7
+
 Dossiers d’institution
-30 ans
 comme héritier
+
+30 ans
+
 4.8
 
 Inventaires successoraux
@@ -1154,144 +1527,289 @@ nant des successions
 
 4.13
 
+4.14
+
 Documents concernant 30 ans
 les successions en
 déshérence
 Déclarations d’absence 30 ans
 
-4.14
 5.
+
+Fondations / fondations dépendantes gérées par la collectivité (legs)
+
+6
+
+170.711-A1
+Objet
+
 5.1
 
 5.2
+
+Actes constitutifs et
+10 ans
+règlements, y compris
+leurs modifications
+ultérieures
+Autres dossiers concer- 10 ans
+nant les fondations
+
+5.3
+
+Documents / charges
+relatifs aux fondations
+dépendantes affectées
+à un but déterminé
+(legs)
+
 6.
+
+Aide sociale
+
 6.1
 
+Aide sociale, généralités (documents sans
+relation directe avec
+des personnes concernant des décisions de
+principe, des précédents, les lignes directrices de la commune,
+etc.)
+Aide sociale: dossiers
+concernant les cas
+
 6.2
+
 6.3
+
 6.4
+
 6.5
-7.
 
 1
 2
 
-Prescriptions relatives Proposition
-à l’élimination
-d’évaluation
-clôture du dossier
-destruction selon
-l’article 21, alinéa
-2
-clôture du dossier
-destruction selon
-l’article 21, alinéa
-2
-destruction selon
-l’article 21, alinéa
-2
-décès du disposant
-destruction selon
-l’article 21, alinéa
-2
-décès du disposant
-destruction selon
-l’article 21, alinéa
-2
-décès du disposant
-destruction selon
-l’article 21, alinéa
-2
-destruction selon
-l’article 21, alinéa
-2
-date de la déclaration
+Délai de conservation minimal
 
-Fondations
-Actes constitutifs et
 10 ans
-dissolution de la fondarèglements, y compris
-tion (art. 88 s. du Code
-leurs modifications
-civil suisse [CCS]1)
-ultérieures
-Autres dossiers concer- 10 ans
-nant les fondations
-Aide sociale
-Dossiers d’aide sociale 15 ans (art. 45, al. fin de l’octroi des presta- destruction selon
-1 de la loi sur l’aide tions de l’aide sociale ou l’article 21, alinéa
-départ du/de la bénéfi2
-sociale [LASoc]2)
-ciaire de l’aide sociale
+
+Début
+
+Prescriptions
+relatives à
+l’élimination
+Dissolution de la
+Elimination selon
+fondation selon les
+l’article 21, aliarticles 88 s. du Code néas 2 à 5
+1
+civil suisse (CC)
+Elimination selon
+l’article 21, alinéas 2 à 5
+Moment où le but est Elimination selon
+atteint
+l’article 21, alinéas 2 à 5
+
+Définitivement
+
+10 ans
+(art. 45, al. 1 de la
+loi sur l’aide sociale, LASoc 2)
+
 Rubriques ou fiches de 10 ans
-datation de la pièce
-destruction selon
-compte des bénéficiaijustificative
-l’article 21, alinéa
-res de l’aide sociale
-2
-Documents concernant 20 ans
-destruction selon
-les avances de contril’article 21, alinéa
-butions d’entretien
-2
-Documents issus du
-15 ans
-destruction selon
-domaine de l’asile
-l’article 21, alinéa
-(dossiers, etc.)
-2
-Pièces concernant les définitivement
-gages immobiliers et les
-cédules hypothécaires
-Bâtiments, ponts et chaussées, cadastre
+compte des bénéficiaires de l’aide sociale
+Documents concernant 10 ans
+les avances de contributions d’entretien
+Asile, généralités
+10 ans
+(documents sans
+relation directe avec
+des personnes concernant des décisions de
+principe, des précédents, des lignes
+directrices, des stratégies, la location de
+locaux au canton, les
+procédures, etc.)
 
-Code civil suisse du 10 décembre 1907 (CCS; RS 210).
-Loi du 11 juin 2001 sur l’aide sociale (LASoc; RSB 860.1).
+Proposition
+d’évaluation
+Valeur archivistique
 
-aucune valeur
+Aucune valeur
 archivistique
-aucune valeur
-archivistique
-aucune valeur
-archivistique
-aucune valeur
-archivistique
+Valeur archivistique
 
-aucune valeur
-archivistique
-aucune valeur
-archivistique
-valeur archivistique
-valeur archivistique
-aucune valeur
-archivistique
-valeur archivistique partielle
-aucune valeur
-archivistique
-valeur archivistique partielle
-valeur archivistique partielle
-(procédure)
-valeur archivistique
+Valeur archivistique
 
-5
+Fin de l’octroi des
+Elimination selon
+prestations de l’aide l’article 21, alisociale ou départ
+néas 2 à 5
+du/de la bénéficiaire
+de l’aide sociale
+Clôture des comptes Elimination selon
+annuels de l’exercice l’article 21, aliconcerné
+néas 2 à 5
+Clôture du dossier
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Code civil suisse du 10 décembre 1907 (CC; RS 210).
+Loi du 11 juin 2001 sur l’aide sociale (LASoc; RSB 860.1)
+
+Valeur archivistique partielle
+
+Aucune valeur
+archivistique
+Valeur archivistique partielle
+Valeur archivistique partielle
+
+7
 
 170.711-A1
 
-Objet Délai de conservation Début
-minimal
+6.6
+
+6.7
+
+1
+2
+3
+
+Objet
+
+Délai de conservation minimal
+
+Début
+
+Documents relatifs à
+l’intégration de la
+population étrangère
+(p. ex. documents issus
+du premier entretien au
+sens de l’art. 5 de la loi
+sur l’intégration de la
+population étrangère
+[LInt] 1et documents
+concernant la transmission à une antenne
+d’intégration)
+
+10 ans
+(art. 34, al. 2, lit. a
+de la loi fédérale
+sur les étrangers,
+2
+LEtr )
+
+Premier entretien ou
+fin de l’aide à
+l’intégration
+
+Pour les antennes
+d’intégration: documents liés à l’aide à
+l’intégration au sens des
+articles 7 ss LInt
+Pièces et documents
+5 ans
+Fin d’un événement
+liés à l’animation de
+(art. 32, al. 2 et 3
+ou d’un suivi
+jeunesse bénéficiant
+de la loi sur la
+d’un cofinancement
+péréquation financantonal (documents
+cière et la compenconcernant des événe- sation des charges,
+ments et des actions,
+LPFC 3)
+dans la mesure où ils
+n’ont pas été transmis à
+un service cantonal, p.
+ex. à une autorité de
+protection de l’enfant et
+de l’adulte, à l’autorité
+disciplinaire d’une
+école, au service
+psychologique pour
+enfants et adolescents,
+au tribunal des mineurs
+ou à la Division Famille
+de l’Office des affaires
+sociales)
+
+Prescriptions
+relatives à
+l’élimination
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Proposition
+d’évaluation
+Aucune valeur
+archivistique
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Loi du 25 mars 2013 sur l’intégration de la population étrangère (LInt; RSB 124.1)
+Loi fédérale du 16 décembre 2005 sur les étrangers (LEtr; RS 142.20)
+Loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges (LPFC;
+RSB 631.1)
+
+8
+
+170.711-A1
+Objet
+
+6.8
+
+6.9
+
+6.10
+
+Délai de conservation minimal
+
+Pièces et documents
+5 ans
+relatifs aux programmes (art. 32, al. 2 et 3
+de développement de la LPFC)
+petite enfance bénéficiant d’un cofinancement cantonal (p. ex.
+documents relatifs au
+programme petits:pas)
+Documents des struc5 ans
+tures d’accueil collectif (art. 32, al. 2 et 3
+de jour (documents
+LPFC)
+relatifs au calcul des
+tarifs pour les places
+subventionnées, dossiers d’inscription, etc.)
+Documents liés à
+5 ans
+l’accueil familial de jour (art. 32, al. 2 et 3
+(documents relatifs au LPFC)
+calcul des tarifs pour les
+places subventionnées,
+dossiers d’inscription,
+etc.)
+
+7.
+
+Bâtiments, ponts et chaussées, cadastre
+
 7.1
-Plans des ouvrages de 1 exemplaire défigénie civil appartenant nitivement
+
+Plans des ouvrages de 1 exemplaire
+génie civil appartenant définitivement
 à la commune, notamment des routes communales, des corrections de cours d’eau,
-des conduites de service propres à la commune, etc.
-7.2
+des conduites de
+service propres à la
+commune, etc.
 Autres documents
 concernant les bâtiments et ouvrages de
 génie civil appartenant
-à la commune :
-documents relatifs à
-définitivement
+à la commune:
+a) Documents relatifs à Définitivement
 des constructions d’une
 importance particulière
 (bâtiments communaux,
@@ -1299,215 +1817,308 @@ bâtiments scolaires,
 rues, ponts, réseaux
 d’alimentation en eau,
 canalisations, etc.)
-autorisations de la
-définitivement
+
+7.2
+
+Début
+
+Fin du programme
+
+Prescriptions
+relatives à
+l’élimination
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Proposition
+d’évaluation
+Aucune valeur
+archivistique
+
+Départ
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Fin de la collaboration
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Valeur archivistique
+
+Valeur archivistique
+
+9
+
+170.711-A1
+Objet
+
+7.3
+
+7.4
+
+7.5
+7.6
+
+7.7
+
+7.8
+
+1
+
+Délai de conservation minimal
+
+b) Autorisations de la
+Définitivement
 police des eaux, documents des procès et
 procédures de recours
 liés à des bâtiments et
-ouvrages de génie civil,
-au cadastre, aux plans
+ouvrages de génie civil
+et au cadastre, plans
 d’aménagement des
-eaux, à des règlements,
-etc.
-autres documents
+eaux, règlements, etc.
+c) Autres documents
 10 à 30 ans
-7.3
-Plans de zones, plans 1 exemplaire défide quartier, plans
-nitivement
+Plans directeurs, plans 1 exemplaire
+de zones, plans de
+définitivement
+quartier, plans
 d’agencement, prescriptions spéciales en
 matière de construction,
 rapport technique
 concernant les plans
 d’aménagement local
-7.4
+ayant force obligatoire
+pour les autorités et les
+propriétaires fonciers
 Plans et listes des
-définitivement
-contributions des propriétaires fonciers
-7.5
-Œuvres cadastrales
-définitivement
-7.6
-7.7
-
-Plans et cadastres des
-canalisations
-Contrôles des contributions des propriétaires
-fonciers en matière de
-raccordement à la
-canalisation
-
-définitivement
-Contrôles des
+Définitivement
 contributions des
-propriétaires fonciers en matière de
-raccordement à la
-canalisation
+propriétaires fonciers
+Œuvres cadastrales
+Définitivement
+Plans et cadastres des Définitivement
+canalisations, cadastre
+de l’alimentation en eau
+Contrôles des contribu- Définitivement
+tions uniques des
+propriétaires fonciers en
+matière de raccordement à la canalisation et
+à l’alimentation en eau
+Plans généraux
+Définitivement
+d’évacuation des eaux (art. 9 de la loi
+et plans généraux
+cantonale sur la
+d'alimentation en eau
+protection des
+eaux, LCPE 1 )
 
-Prescriptions relatives Proposition
-à l’élimination
+Début
+
+Prescriptions
+relatives à
+l’élimination
+
+Proposition
 d’évaluation
-valeur archivistique
 
-valeur archivistique
+Valeur archivistique
 
-valeur archivistique
+Valeur archivistique
+Valeur archivistique
+Valeur archivistique
+Valeur archivistique
 
-valeur archivistique
-valeur archivistique
-valeur archivistique
-valeur archivistique
+Valeur archivistique
 
-6
+Loi cantonale du 11 novembre 1996 sur la protection des eaux (LCPE; RSB 821.0)
+
+10
 
 170.711-A1
+Objet
 
-Objet Délai de conservation Début
-Prescriptions relatives
-minimal
-à l’élimination
-7.8
-Plans généraux
-définitivement (art.
-d’évacuation des eaux 9 de la loi cantonale sur la protection
-des eaux [LCPE]1 )
 7.9
-Dossiers des permis de définitivement
-construire, y compris
-les procédures
+
+7.10
+
+7.11
+
+Délai de conservation minimal
+
+Début
+
+Dossiers des permis de Définitivement
+construire, y compris les
+procédures
 d’approbation des plans
 (oppositions) et les
 autres procédures
 administratives
-Contrôle des permis de définitivement
+Contrôle des permis de
 construire et des dossiers s’y rapportant
-7.10 Documents relatifs aux 3 ans après la fin
+Documents relatifs aux 3 ans après la fin
 soumissions
 de la procédure
 (art. 38 de
 l’ordonnance sur
-les marchés publics [OCMP]2)
-8.
+les marchés pu1
+blics, OCMP )
+Géodonnées relevant
+Selon les annexes Selon les annexes 1
+de la compétence des 1 et 2 de
+et 2 OCGéo
+communes
+l’ordonnance
+cantonale sur la
+géoinformation
+2
+(OCGéo)
 Enseignement et formation
+
 8.1
-Données concernant
-15 ans
-fin de la scolarité
-les élèves
+
+Données concernant les 15 ans
+élèves
+
 8.2
-8.3
+
+Pour tous les degrés de 15 ans
+Fin de la scolarité
+l’école obligatoire:
+(art. 13, al. 5 de
+l’ordonnance de
+Dossiers: rapports
+Direction concerd’évaluation, début et
+nant l’évaluation et
+fin de la scolarité
+les décisions
+d’orientation à
+l’école obligatoire,
+ODED 3)
+Documents de
+Jusqu’à la fin de la
+l’admission dans
+scolarité
+l’enseignement secondaire du premier degré
+Cartes des services
+15 ans
+Fin de la scolarité
+médical et dentaire
+scolaires (fiches de
+santé)
 
 8.4
+
+1
+2
+3
+
+Proposition
+d’évaluation
+Valeur archivistique
+
+8.
+
+8.3
+
+Prescriptions
+relatives à
+l’élimination
+
+Fin de la scolarité
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+(documents des
+soumissionnaires)
+Selon les annexes 1 et 2
+OCGéo
+
+Selon les annexes 1 et 2
+OCGéo
+
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Valeur archivistique
+Aucune valeur
+archivistique
+
+Elimination selon Aucune valeur
+archivistique
+l’article 21, alinéas 2 à 5
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Ordonnance du 16 octobre 2002 sur les marchés publics (OCMP; RSB 731.21).
+Ordonnance cantonale du 11 novembre 2015 sur la géoinformation (OCGéo; RSB 215.341.2)
+Ordonnance de Direction du 14 mai 2013 concernant l’évaluation et les décisions d’orientation à
+l’école obligatoire (ODED; RSB 432.213.11)
+
+11
+
+170.711-A1
+Objet
+
 8.5
 
 8.6
 
-1
-2
+Délai de conservation minimal
 
-Dossiers: rapports
-15 ans
-d’évaluation, début et
-fin de la scolarité
-Documents de
-jusqu’à la fin de la
-l’admission dans
-scolarité
-l’enseignement secondaire du premier
-degré
-Cartes des services
-10 ans
-médical et dentaire
-scolaires
 Documents liés au
-10 ans
-travail social en milieu
-scolaire (dossiers,
-données concernant les
-élèves, etc.)
-Documents des structu- 10 ans
-res d’accueil collectif de
-jour (demandes, pièces
-justificatives, dossiers,
-données concernant les
-enfants et les parents,
-etc.)
+Jusqu’à la fin de la
+travail social en milieu scolarité
+scolaire (documents
+concernant des événements et des actions,
+dans la mesure où ils
+n’ont pas été transmis à
+un service cantonal, p.
+ex. à une autorité de
+protection de l’enfant et
+de l’adulte, à l’autorité
+disciplinaire d’une
+école, au service
+psychologique pour
+enfants et adolescents
+ou au tribunal des
+mineurs)
+Documents des écoles 5 ans
+Sortie
+à journée continue
+(art. 32, al. 2 et 3
+(demandes, pièces
+LPFC)
+justificatives, dossiers
+d’inscription, etc.)
 
-fin de la scolarité
-
-Proposition
-d’évaluation
-valeur archivistique
-valeur archivistique
-
-destruction selon valeur archivisl’article 21, alinéa tique
-2 (documents des
-soumissionnaires)
-
-destruction selon valeur archivisl’article 21, alinéa tique
-2
-aucune valeur
-archivistique
-destruction selon aucune valeur
-l’article 21, alinéa archivistique
-2
-
-fin de la scolarité
-fin de la scolarité
-
-sortie
-
-destruction selon
-l’article 21, alinéa
-2
-destruction partielle selon
-l’article 21, alinéa
-2
-
-destruction partielle selon
-l’article 21, alinéa
-2
-
-aucune valeur
-archivistique
-valeur archivistique partielle
-(Attention:
-données personnelles à
-traiter avec
-précaution)
-aucune valeur
-archivistique
-
-Loi cantonale du 11 novembre 1996 sur la protection des eaux (LCPE; RSB 821.0).
-Ordonnance du 16 octobre 2002 sur les marchés publics (OCMP; RSB 731.21).
-
-7
-
-170.711-A1
-
-Objet Délai de conservation Début
-minimal
-8.7
-Pièces et documents
-10 ans
-liés à l’animation de
-jeunesse (dossiers,
-données concernant les
-enfants et les parents,
-etc.)
 9.
+
 Police
+
 9.1
+
 Rapports et données
-5 ans
 personnelles, si leur
 conservation n’est pas
 réglée séparément ciaprès
-9.2
-Mandats de comparu- 5 ans
-tion sous la contrainte
+Mandats de comparution sous la contrainte
+
+5 ans
+
 9.3
 
 Prononcés d’amende
+
+5 ans
 
 9.4
 
@@ -1524,123 +2135,196 @@ Contrôles des établissements d’hôtellerie et
 de restauration et du
 commerce de boissons
 alcooliques
-a) documents concernant la personne responsable
-b) documents concernant l’établissement
-Contrôle de l’eau potable
-a) résultats des examens de contrôle
-b) résultats des examens de contrôle
-Registres des décès
+
+9.2
 
 9.5
+
+Début
+
+Inscription
+
+5 ans
+
+Inscription
+
+Prescriptions
+relatives à
+l’élimination
+Elimination
+partielle selon
+l’article 21, alinéas 2 à 5
+
+Proposition
+d’évaluation
+
+Elimination
+partielle selon
+l’article 21, alinéas 2 à 5
+
+Aucune valeur
+archivistique
+
+Aucune valeur
+archivistique
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Aucune valeur
+archivistique
+Aucune valeur
+archivistique
+Aucune valeur
+archivistique
+
+5 ans
+
+Conservation dans
+le cadre de la
+procédure administrative ou pénale
+5 ans
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+12
+
+170.711-A1
+Objet
 
 9.6
 
 9.7
+
+a) documents concernant la personne responsable
+b) documents concernant l’établissement
+Contrôles de l’eau
+potable
+a) résultats des examens de contrôle
+b) registres et autres
+documents
+Registres des décès
+
+Délai de conservation minimal
+
+Début
+
+Prescriptions
+relatives à
+l’élimination
+
+Proposition
+d’évaluation
+
+Départ de la personne responsable
+Fermeture de
+l’établissement
+10 ans
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Fin de la validité;
+Dernière inscription
+
+50 ans
+
+Elimination selon Valeur archivistique
+l’article 21, alinéas 2 à 5
+Valeur archivistique
+
 9.8
+
+Livrets de contrôle de
+l’inspecteur du feu
+
 10.
 
-5 ans
-
-Prescriptions relatives Proposition
-à l’élimination
-d’évaluation
-fin de la collaboration
-destruction selon valeur archivisl’article 21, alinéa tique partielle
-2
-
-inscription
-
-inscription
-
-destruction selon aucune valeur
-l’article 21, alinéa archivistique
-2
-destruction selon
-l’article 21, alinéa
-2
-destruction selon
-l’article 21, alinéa
-2
-
-aucune valeur
-archivistique
-aucune valeur
-archivistique
-aucune valeur
-archivistique
-
-5ans
-conservation dans
-le cadre de la
-procédure administrative ou pénale
-
-5 ans
-
-départ de la personne
-responsable
-
-5 ans
-
-fermeture de
-l’établissement
-
-10 ans
-
-fin de la validité;
-
-destruction selon aucune valeur
-l’article 21, alinéa archivistique
-2
-aucune valeur
-archivistique
-
-aucune valeur
-archivistique
-10 ans
-dernière inscription
-aucune valeur
-archivistique
-50 ans
-dernière inscription
-valeur archivistique
-Livrets de contrôle de
-définitivement
-valeur archivisl’inspecteur du feu
-tique
 Défense militaire, protection civile, secours en cas de catastrophe, approvisionnement économique
 
-8
-Objet Délai de conservation Début
-Prescriptions relatives
-minimal
-à l’élimination
-10.1 Dossiers concernant les définitivement
+10.1
+
+Dossiers concernant les Définitivement
 places de tir et
 d’exercice
-10.2 Dossiers et plans
-définitivement
+Dossiers et plans
+Définitivement
 concernant les locaux
 de la protection civile
-10.3 Mesures préventives
-définitivement
+Mesures préventives
+Définitivement
 concernant l’emploi
 dans l’agriculture
+
+10.2
+
+10.3
+
+Définitivement
+
+Dernière inscription
+
 11.
-Impôts
-11.1 Procès-verbaux
-définitivement
+
+Impôt
+
+11.1
+
+Procès-verbaux
+Définitivement
 d’évaluation des immeubles et des forces
 hydrauliques
-11.2 Contrôles de perception 10 ans (pour autant
-de la taxe immobilière que l’impôt communal extraordinaire soit levé au
+Contrôles de perception 10 ans (pour autant
+de la taxe immobilière
+que l’impôt communal extraordinaire soit levé au
 moyen d’un système de facturation
 propre à la commune)
-11.3 Contrôles de perception 10 ans (pour autant
-des impôts municipaux que l’impôt comextraordinaires
+Contrôles de perception 10 ans (pour autant
+des impôts communaux que l’impôt comextraordinaires
 munal extraordinaire soit levé au
 moyen d’un système de facturation
 propre à la commune)
-11.4 Instructions et commu- 10 ans
+
+11.2
+
+11.3
+
+Valeur archivistique
+Valeur archivistique
+Valeur archivistique
+
+Valeur archivistique
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+13
+
+170.711-A1
+Objet
+
+11.4
+
+11.5
+
+Délai de conservation minimal
+
+Instructions et commu- 10 ans
 nications de
 l’Intendance cantonale
 des impôts adressées à
@@ -1648,215 +2332,315 @@ la commune, qui ne
 contiennent pas de
 directives de nature
 permanente
-11.5 Contrôles des scellés
+Contrôles des scellés
 10 ans
-dernière inscription
 (Les procès-verbaux
 des scellés sont transmis à la préfecture, qui
 les conserve)
+
 12.
+
 Administration financière
 
-170.711-A1
-Proposition
-d’évaluation
-valeur archivistique
-valeur archivistique
-valeur archivistique
-valeur archivistique
-destruction selon aucune valeur
-l’article 21, alinéa archivistique
-2
+12.1
 
-destruction selon aucune valeur
-l’article 21, alinéa archivistique
-2
-
-destruction selon aucune valeur
-l’article 21, alinéa archivistique
-2
-
-destruction selon aucune valeur
-l’article 21, alinéa archivistique
-2
-
-9
-Objet Délai de conservation Début
-minimal
-12.1 Originaux des comptes définitivement
-communaux reliés avec
-table des matières
-Rapport préliminaire
-Aperçu du compte
-administratif Tableau
-des dépréciations
-Contrôle des crédits
-d’engagement Tableau
-des crédits additionnels
-et des dépassements
-de crédits budgétaires
-Récapitulation détaillée
-du compte de fonctionnement, du compte des
-investissements et du
-bilan Rapport succinct
-de la commission de
-vérification des comptes
-Extrait de procès-verbal
-certifiant l’approbation
-du compte annuel par
-l’organe compétent
-Pour les communes
-municipales et les
-communes mixtes, à
-titre supplémentaire:
-Aperçu du bilan Analyse du financement
-Tableau d’analyse des
-indicateurs harmonisés
-Aperçu du compte de
-fonctionnement selon
-les tâches et selon les
-natures Aperçu du
-compte des investissements selon les natures
-12.2 Documents comptables 10 ans
+Originaux des comptes Définitivement
+annuels reliés avec tous
+les éléments mentionnés à l’article 30 de
+l’ordonnance de Direction sur la gestion
+financière des communes, ODGFCo 1
+Documents comptables 10 ans
 Pièces justificatives
 Fiches de compte
-Journal Inventaires
-Livres auxiliaires (livres
-de caisse, contrôles des
-comptes de chèques et
-contrôles bancaires
-autres livres auxiliaires)
-12.3 Pièces justificatives
-10 ans
+Journaux
+Inventaires
+Livres de caisse, contrôles des comptes
+postaux et bancaires et
+autres livres auxiliaires
+Mandats de paiement
 Contrôles des recettes
 Listes de perception
-Ordres permanents et
-contrôle des revenus du
-patrimoine
 
-170.711-A1
-Prescriptions relatives Proposition
-à l’élimination
-d’évaluation
-valeur archivistique
+12.2
 
-destruction selon aucune valeur
-l’article 21, al. 2 archivistique
+1
 
-destruction selon aucune valeur
-l’article 21, al. 2 archivistique
+Début
 
-10
-Objet Délai de conservation Début
-Prescriptions relatives
-minimal
-à l’élimination
-12.4 Justificatifs de factures 20 ans (art. 58 de
-d’affaires soumises à la la loi sur la TVA
-TVA (p. ex. biens im[LTVA] [Loi fédéramobiliers, objets suble du 12 juin 2009
-ventionnés, gestion des régissant la taxe
-places de stationnesur la valeur ajoument, etc.)
-tée (Loi sur la TVA,
-LTVA; RS
-641.20)])
-12.5 Documents généraux
-10 ans
-de vérification des
-comptes Rapport succinct de la commission
-de vérification des
-comptes: cf. supra
-12.6 Correspondance
-10 ans
-concernant
-l’administration financière et la comptabilité
-12.7 Dossiers concernant le 10 ans
-budget
-12.8 Dossiers concernant la 10 ans
-planification financière
-12.9 Polices d’assurance
-jusqu’à la disparition des droits et
-des charges
-12.10 Titres de créances et de jusqu’à la disparidettes
-tion des droits et
-des charges
-13.
-Services communaux
-Pour autant que la
-conservation des documents ne soit pas
-réglée sous d’autres
-chiffres
-Forêts Service des
-les données pereaux Approvisionnesonnelles ne doivent pas être
-ment en énergie Stations d’épuration Trai- conservées sans
-tement des déchets
-base légale
-Abattoirs Transports
-publics Piscines Téléréseaux etc.
-14.
-Dossiers du personnel
-Documents relatifs au 5 ans
-fin des rapports de
-personnel, dossiers du
-service
-personnel, etc.
-15.
-Agence AVS
+Dernière inscription
 
-170.711-A1
+Prescriptions
+relatives à
+l’élimination
+Elimination selon
+l’article 21, alinéas 2 à 5
+
 Proposition
 d’évaluation
-aucune valeur
+Aucune valeur
 archivistique
 
-destruction selon aucune valeur
-l’article 21, al. 2 archivistique
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
 
-destruction selon aucune valeur
-l’article 21, al. 2 archivistique
-aucune valeur
-archivistique
-aucune valeur
-archivistique
-aucune valeur
-archivistique
-aucune valeur
+Valeur archivistique
+
+Clôture des comptes Elimination selon Aucune valeur
+annuels de l’exercice l’article 21, aliarchivistique
+concerné
+néas 2 à 5
+
+Ordonnance de Direction du 23 février 2005 sur la gestion financière des communes (ODGFCo;
+RSB 170.511)
+
+14
+
+170.711-A1
+Objet
+
+12.3
+
+12.4
+
+12.5
+
+12.6
+
+12.7
+
+12.8
+
+12.9
+
+1
+
+Délai de conservation minimal
+
+Justificatifs de factures 20 ans
+d’affaires soumises à la (art. 70, al. 3 de la
+TVA qui sont nécesloi fédérale sur la
+saires au calcul des
+TVA, LTVA 1)
+prestations à soi-même
+ou du montant du
+dégrèvement ultérieur
+de l’impôt sur les biens
+immobiliers (p. ex. biens
+immobiliers, objets
+subventionnés ou
+gestion des places de
+stationnement)
+Documents généraux
+10 ans
+de vérification des
+comptes (rapport
+succinct de l’organe de
+vérification des
+comptes)
+Correspondance con10 ans
+cernant l’administration
+financière et la comptabilité (p. ex. correspondance avec l’OACOT
+dans le cas où la
+commune ne dispose
+pas d’un budget, corapports, rappels administratifs, courriers relatifs
+aux émoluments, prises
+de position, etc.)
+Budget avec rapport
+10 ans
+préliminaire et documents y relatifs
+Planification financière 10 ans
+avec rapport préliminaire et documents y
+relatifs
+Polices d’assurance
+Jusqu’à la disparition des droits et
+des charges (au
+plus tard 10 ans
+après la fin du
+contrat)
+Titres de créances et de Jusqu’à la disparidettes
+tion des droits et
+des charges
+
+Début
+
+Prescriptions
+relatives à
+l’élimination
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Proposition
+d’évaluation
+Aucune valeur
 archivistique
 
-valeur archivistique ou valeur
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Aucune valeur
 archivistique
-partielle
+Aucune valeur
+archivistique
 
-destruction selon aucune valeur
-l’article 21, alinéa archivistique
-2
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
 
-11
-Objet Délai de conservation Début
-Prescriptions relatives
-minimal
-à l’élimination
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Loi fédérale du 12 juin 2009 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA;
+RS 641.20)
+
+15
+
+170.711-A1
+Objet
+
+Délai de conservation minimal
+
+Début
+
+Prescriptions
+relatives à
+l’élimination
+
+12.10 Pièces concernant les Définitivement
+gages immobiliers et les
+cédules hypothécaires
+13.
+
+Dossiers du personnel
+
+13.1
+
+Documents relatifs au
+personnel, dossiers du
+personnel, etc.
+
+13.2
+
+14.
+
+(Exceptions:
+ch. 13.2)
+Dossiers de personnali- 10 ans
+tés exceptionnelles
+
+Valeur archivistique
+
+Fin des rapports de
+service
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Fin des rapports de
+service
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+
+Agence AVS
 Dossiers
-selon les directives
 AVS/AI/APG/PC/AFA
+
+15.
+
+5 ans
+
+Proposition
+d’évaluation
+
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Selon les directives
 de la Caisse de
 compensation du
 canton de Berne,
 circulaire no 74/14
 du 30.9.2014 avec
 annexe
+
+Services communaux (entreprises communales / établissements indépendants)
+Cf. autres chiffres
+Les entreprises communales juridiquement de la présente
+annexe
+indépendantes et
+dotées de la personnalité juridique selon
+l’article 65 LCo sont
+soumises à l’obligation
+d’archiver. Leurs archives doivent être
+centralisées, et
+l’annexe 1 est applicable.
+Les domaines suivants
+notamment peuvent
+être confiés à de telles
+organisations:
+Forêts
+Alimentation en eau
+Approvisionnement en
+énergie
+Stations d'épuration
+Traitement des déchets
+Abattoirs
+Piscines
+Téléréseaux
+Institutions culturelles
+Bibliothèques
+
+Cf. autres chiffres de
+la présente annexe
+
+Elimination
+selon l’article
+21, alinéas 2
+à5
+IMPORTANT:
+Si l’entreprise
+communale est
+supprimée ou si
+elle renonce à
+assumer la
+tâche qui lui
+était confiée, les
+archives doivent
+être proposées
+à la commune.
+
+Valeur archivistique ou valeur
+archivistique
+partielle
+
+16
+
 16.
+
+170.711-A1
+
 Dossiers des syndicats de communes
 L’archivage relève du
 seul syndicat de communes. Ses archives
 doivent être centralisées.
+
 17.
-Dossiers des conférences régionales
-L’archivage relève de la
-seule conférence régionale. Ses archives
-doivent être centralisées.
-18.
+
 Dossiers des feuilles officielles d’avis
-Les communes munici- définitivement (art.
+Les communes munici- Définitivement (art.
 pales et les communes 49g, al. 3 LCo)
 mixtes désignent les
 services tenus de
@@ -1865,9 +2649,2465 @@ officielles des feuilles
 officielles d’avis les
 concernant.
 
-170.711-A1
+1
+
+170.711-A2
+
+Annexe 2 à l’article 6, alinéa 1
+(état au 01.07.2016)
+
+Délais de conservation minimaux destinés aux communes et
+corporations bourgeoises
+
+Objet
+
+Délai de conservation minimal
+
+1.
+
+Généralités
+
+1.1
+
+Systématique du clas- Définitivement
+sement, plans
+d’archivage et procèsverbaux de l’élimination
+des documents selon
+l’article 21, alinéa 3
+Règlements abrogés
+Définitivement
+
+1.2
+1.3
+
+1.4
+
+1.5
+
+1.6
+
+Actes de classification Définitivement
+et documents s’y
+rapportant
+Contrats de vente et de Définitivement
+servitude, autres contrats importants
+Procès-verbaux de
+10 ans
+remise des pouvoirs
+Dossiers de procédure
+et de recours
+
+Début
+
+Démission de la
+personne qui avait
+remis les pouvoirs
+Tant que les effets Entrée en force de la
+juridiques doivent décision
+pouvoir être prouvés et que le délai
+de prescription
+court
+
+Prescriptions
+relatives à
+l’élimination
+
 Proposition
 d’évaluation
-destruction selon
-l’article 21, alinéa
+
+Valeur archivistique
+
+Valeur archivistique
+Valeur archivistique
+Valeur archivistique
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination
+partielle selon
+l’article 21, alinéas 2 à 5
+
+Valeur archivistique
+Valeur archivistique partielle
+
 2
+
+170.711-A2
+Objet
+
+1.7
+
+1.8
+
+2.
+
+Votations et élections
+
+2.1
+
+Procès-verbaux des
+votations et des élections de la commune /
+corporation bourgeoise
+Autre matériel de vote
+pour les votations et
+élections
+
+2.3
+
+1
+2
+3
+
+Début
+
+Procès-verbaux des
+Définitivement
+séances de l’assemblée (art. 2 et 65 de la
+bourgeoise, du parleloi sur les comment ou de l’organe
+munes, LCo 1)
+législatif de la corporation bourgeoise, du
+conseil de bourgeoisie
+ainsi que des commissions
+Procès-verbaux des
+séances des organes
+de toutes les collectivités de droit public au
+sens de l’article 2 LCo
+et de leurs établissements au sens de
+l’article 65 LCo
+Liste des organes
+
+2.2
+
+Délai de conservation minimal
+
+Définitivement
+(art. 7 de
+l’ordonnance sur
+les communes,
+OCo 2)
+
+Prescriptions
+relatives à
+l’élimination
+Rectification sur
+requête selon
+l’article 14, alinéa 4
+
+Valeur archivistique
+
+(La modification
+[ajout] ou transformation en
+données anonymes est aussi
+admissible sur
+requête.)
+
+Registre courant
+
+Valeur archivistique
+
+Définitivement
+
+Jusqu’à la validation du résultat (art.
+18 de l’ordonnance
+sur les droits
+politiques, ODP 3)
+Jusqu'à l'entrée en
+Formulaires de signaforce de la décision
+ture d'initiatives et de
+constatant que le
+référendums de la
+commune / corporation référendum ou
+l'initiative a abouti
+bourgeoise
+
+Proposition
+d’évaluation
+
+Valeur archivistique
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Loi du 16 mars 1998 sur les communes (LCo; RSB 170.11)
+Ordonnance du 16 décembre 1998 sur les communes (OCo; RSB 170.111).
+Ordonnance du 4 septembre 2013 sur les droits politiques (ODP; RSB 141.112).
+
+3
+
+170.711-A2
+
+3.
+
+Contrôle et registre des ressortissants
+
+3.1
+
+Registres des ressortis- Définitivement
+sants contenant des
+données postérieures
+au 31 décembre 1928
+
+IMPORTANT: les Valeur archivisregistres des
+tique
+ressortissants qui
+contiennent des
+données antérieures au 1er
+janvier 1929 et
+qui ne sont plus
+tenus à jour par la
+commune doivent
+être transmis à
+l’office de l’état
+civil.
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+
+(Il est possible de
+Définitivement
+transmettre ces registres à l’office de l’état
+civil. Dans ce cas, il
+convient de conserver
+le procès-verbal de
+transmission.)
+3.2
+
+Actes de naturalisation 50 ans
+ou d’admission au droit (art. 19, al. 2 de
+de cité
+l’ordonnance sur la
+naturalisation,
+1
+ONat )
+
+4.
+
+Affaires de tutelle et de succession
+
+4.1
+
+Documents relatifs à
+Documents relatifs
+des mesures tutélaires aux tutelles: définilevées avant le 31
+tivement
+décembre 2012 tels que
+comptes de tutelle, de
+curatelle et de conseil
+légal, rapports, correspondance, dossiers de
+procédure et autres
+Documents relatifs Levée de la mesure
+pièces en matière de
+aux curatelles et
+tutelle, de curatelle et
+aux conseils
+de conseil légal
+légaux: 30 ans
+
+4.2
+
+Clôture des
+(Les prescriptions
+comptes annuels
+concernant les pièces
+de l’exercice
+justificatives sont
+réservées; conservation concerné
+selon le ch. 8.2)
+Documents relatifs à
+30 ans
+l’état des tutelles,
+contrôles effectués
+avant le 31 décembre
+2012
+Contrôle des enfants
+placés, contrôles des
+titres des pupilles
+
+1
+
+Tutelle selon
+l’ancien droit:
+valeur archivistique
+
+Elimination selon Curatelle et
+l’article 21, aliconseil légal
+néas 2 à 5
+selon l’ancien
+droit: valeur
+archivistique
+partielle
+
+Levée de la tutelle ou Elimination selon Valeur archivisfin du placement
+l’article 21, alitique
+néas 2 à 5
+Exception pour
+les registres en
+vigueur: élimination seulement
+sur demande
+
+Ordonnance du 1er mars 2006 sur la procédure de naturalisation et d’admission au droit de cité
+(Ordonnance sur la naturalisation, ONat; RSB 121.111).
+
+4
+
+170.711-A2
+
+4.3
+
+4.4
+
+Documents relatifs à
+Définitivement
+des mesures de protection de l’enfant levées
+avant le 31 décembre
+2012
+Conventions d’entretien, 30 ans
+documents relatifs à
+l’autorité parentale
+
+4.5
+
+Dossiers d’adoption
+
+4.6
+
+Définitivement
+Dossiers des recherches en paternité si
+Réserve: données
+ces documents sont
+personnelles de
+nécessaires pour
+tiers qui ne sont
+prouver le statut juriplus nécessaires
+dique
+
+Valeur archivistique
+
+Conclusion de la
+Elimination selon Valeur archivisconvention ou fixation l’article 21, alitique partielle
+de la contribution
+néas 2 à 5
+
+Définitivement
+
+Valeur archivistique
+Valeur archivistique
+Elimination des
+données personnelles de tiers qui
+ne sont plus
+nécessaires selon
+l’article 21, alinéas 2 à 5
+Clôture du dossier
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Décès du disposant Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Date de la déclaration Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+
+4.7
+
+Inventaires successoraux
+
+30 ans
+
+4.8
+
+Testaments et pactes
+successoraux
+
+30 ans
+
+4.9
+
+Déclarations d’absence 30 ans
+
+5.
+
+Fondations / fondations dépendantes gérées par la collectivité (legs)
+
+5.1
+
+Actes constitutifs et
+10 ans
+règlements, y compris
+leurs modifications
+ultérieures
+Autres dossiers concer- 10 ans
+nant les fondations
+
+5.2
+
+5.3
+
+Documents / charges
+relatifs aux fondations
+dépendantes affectées
+à un but déterminé
+(legs)
+
+6.
+
+Aide sociale
+
+1
+
+10 ans
+
+Dissolution de la
+Elimination selon
+fondation selon les
+l’article 21, aliarticles 88 s. du Code néas 2 à 5
+1
+civil suisse (CC)
+Elimination selon
+l’article 21, alinéas 2 à 5
+Moment où le but est Elimination selon
+atteint
+l’article 21, alinéas 2 à 5
+
+Code civil suisse du 10 décembre 1907 (CC; RS 210).
+
+Valeur archivistique
+
+Aucune valeur
+archivistique
+Valeur archivistique
+
+5
+
+170.711-A2
+
+6.1
+
+6.2
+
+6.3
+
+6.4
+
+Aide sociale, généralités (documents sans
+relation directe avec
+des personnes concernant des décisions de
+principe, des précédents, des lignes
+directrices, etc.)
+Aide sociale: dossiers
+concernant les cas
+
+Définitivement
+
+10 ans
+(art. 45, al. 1 de la
+loi sur l’aide sociale, LASoc 1)
+
+Rubriques ou fiches de 10 ans
+compte des bénéficiaires de l’aide sociale
+Documents concernant 10 ans
+les avances de contributions d’entretien
+
+7.
+
+Bâtiments, ponts et chaussées, cadastre
+
+7.1
+
+Plans des ouvrages de 1 exemplaire
+génie civil appartenant définitivement
+à la commune / corporation bourgeoise,
+notamment des routes,
+des corrections de
+cours d’eau, des conduites de service
+propres à la commune /
+corporation bourgeoise,
+etc.
+Autres documents
+concernant les bâtiments et ouvrages de
+génie civil appartenant
+à la commune / corporation bourgeoise:
+a) Documents relatifs à Définitivement
+des constructions d’une
+importance particulière
+(bâtiments communaux,
+bâtiments scolaires,
+rues, ponts, réseaux
+d’alimentation en eau,
+canalisations, etc.)
+
+7.2
+
+1
+
+Valeur archivistique
+
+Fin de l’octroi des
+Elimination selon
+prestations de l’aide l’article 21, alisociale ou départ
+néas 2 à 5
+du/de la bénéficiaire
+de l’aide sociale
+Clôture des comptes Elimination selon
+annuels de l’exercice l’article 21, aliconcerné
+néas 2 à 5
+Clôture du dossier
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Loi du 11 juin 2001 sur l’aide sociale (LASoc; RSB 860.1).
+
+Valeur archivistique partielle
+
+Aucune valeur
+archivistique
+Valeur archivistique partielle
+
+Valeur archivistique
+
+Valeur archivistique
+
+6
+
+170.711-A2
+
+7.3
+
+b) Autorisations de la
+police des eaux, documents des procès et
+procédures de recours
+liés à des bâtiments et
+ouvrages de génie civil
+et au cadastre, plans
+d’aménagement des
+eaux, règlements, etc.
+c) Autres documents
+Documents relatifs aux
+soumissions
+
+Définitivement
+
+10 à 30 ans
+3 ans après la fin
+de la procédure
+(art. 38 de
+l’ordonnance sur
+les marchés publics, OCMP 1)
+Selon les annexes Selon les annexes 1
+1 et 2 de
+et 2 OCGéo
+l’ordonnance
+cantonale sur la
+géoinformation
+2
+(OCGéo)
+
+7.4
+
+Géodonnées relevant
+de la compétence des
+communes
+
+8.
+
+Administration financière
+
+8.1
+
+Originaux des comptes Définitivement
+annuels reliés avec tous
+les éléments mentionnés à l’article 30 de
+l’ordonnance de Direction sur la gestion
+financière des communes, ODGFCo 3
+Documents comptables 10 ans
+Pièces justificatives
+Fiches de compte
+Journaux
+Inventaires
+Livres de caisse, contrôles des comptes
+postaux et bancaires et
+autres livres auxiliaires
+Mandats de paiement
+Contrôles des recettes
+Listes de perception
+Contrôles des revenus Définitivement
+du patrimoine
+
+8.2
+
+8.3
+
+1
+2
+3
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+(documents des
+soumissionnaires)
+Selon les annexes 1 et 2
+OCGéo
+
+Selon les annexes 1 et 2
+OCGéo
+
+Valeur archivistique
+
+Clôture des comptes Elimination selon Aucune valeur
+annuels de l’exercice l’article 21, aliarchivistique
+concerné
+néas 2 à 5
+
+Valeur archivistique
+
+Ordonnance du 16 octobre 2002 sur les marchés publics (OCMP; RSB 731.21).
+Ordonnance cantonale du 11 novembre 2015 sur la géoinformation (OCGéo; RSB 215.341.2)
+Ordonnance de Direction du 23 février 2005 sur la gestion financière des communes (ODGFCo;
+RSB 170.511)
+
+7
+
+170.711-A2
+
+8.4
+
+8.5
+
+8.6
+
+8.7
+
+8.8
+
+8.9
+
+8.10
+
+8.11
+
+1
+
+Justificatifs de factures 20 ans
+d’affaires soumises à la (art. 70, al. 3 de la
+TVA qui sont nécesloi fédérale sur la
+saires au calcul des
+TVA, LTVA 1)
+prestations à soi-même
+ou du montant du
+dégrèvement ultérieur
+de l’impôt sur les biens
+immobiliers (p. ex. biens
+immobiliers, objets
+subventionnés ou
+gestion des places de
+stationnement)
+10 ans
+Documents généraux
+de vérification des
+comptes (rapport
+succinct de l’organe de
+vérification des
+comptes)
+10 ans
+Correspondance concernant l’administration
+financière et la comptabilité (p. ex. correspondance avec l’OACOT
+dans le cas où la
+commune ne dispose
+pas d’un budget, corapports, rappels administratifs, courriers relatifs
+aux émoluments, prises
+de position, etc.)
+Budget avec rapport
+10 ans
+préliminaire et documents y relatifs
+Planification financière 10 ans
+avec rapport préliminaire et documents y
+relatifs
+Polices d’assurance
+Jusqu’à la disparition des droits et
+des charges (au
+plus tard 10 ans
+après la fin du
+contrat)
+Titres de créances et de Jusqu’à la disparidettes
+tion des droits et
+des charges
+Pièces concernant les Définitivement
+gages immobiliers et les
+cédules hypothécaires
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Aucune valeur
+archivistique
+Aucune valeur
+archivistique
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Valeur archivistique
+
+Loi fédérale du 12 juin 2009 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA;
+RS 641.20)
+
+8
+
+170.711-A2
+
+9.
+
+Dossiers du personnel
+
+9.1
+
+Documents relatifs au
+personnel, dossiers du
+personnel, etc.
+
+9.2
+
+10.
+
+5 ans
+
+(Exceptions:
+ch. 9.2)
+Dossiers de personnali- 10 ans
+tés exceptionnelles
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Fin des rapports de
+service
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+
+Services communaux (entreprises communales / établissements indépendants)
+Les entreprises des
+communes / corporations bourgeoises
+juridiquement indépendantes et dotées de la
+personnalité juridique
+selon l’article 65 LCo
+sont soumises à
+l’obligation d’archiver.
+Leurs archives doivent
+être centralisées, et
+l’annexe 1 est applicable.
+Les domaines suivants
+notamment peuvent
+être confiés à de telles
+organisations:
+
+Cf. annexe 1
+
+Forêts
+Alimentation en eau
+Approvisionnement en
+énergie
+Stations d'épuration
+Traitement des déchets
+Piscines
+Institutions culturelles
+Bibliothèques
+11.
+
+Fin des rapports de
+service
+
+Dossiers des syndicats de communes
+L’archivage relève du
+seul syndicat de communes. Ses archives
+doivent être centralisées.
+
+Cf. annexe 1
+
+Elimination
+selon l’article
+21, alinéas 2
+à5
+IMPORTANT:
+Si l’entreprise
+de la commune
+/ corporation
+bourgeoise est
+supprimée ou si
+elle renonce à
+assumer la
+tâche qui lui
+était confiée, les
+archives doivent
+être proposées
+à la commune /
+corporation
+bourgeoise.
+
+Valeur archivistique ou valeur
+archivistique
+partielle
+
+1
+
+170.711-A3
+
+Annexe 3 à l’article 6, alinéa 1
+(état au 01.07.2016)
+
+Délais de conservation minimaux destinés aux paroisses et aux
+paroisses générales des Eglises nationales
+Généralités:
+-
+
+-
+
+L’archivage des documents des paroisses et paroisses générales de
+l’Eglise catholique romaine est régi par les directives de l’Evêché de
+Bâle, et plus précisément celles de l’ordinariat épiscopal.
+L’archivage des documents des paroisses et paroisses générales de
+l’Eglise réformée évangélique est régi par les directives des Eglises réformées Berne – Jura – Soleure, et plus précisément celles du Conseil
+synodal.
+Objet
+
+1.
+1.1
+
+1.2
+
+Délai de conservation minimal
+
+Prescriptions
+Proposition
+relatives à
+d’évaluation
+l’élimination
+Documents antérieurs à 1900 et documents relatifs à l’histoire de la paroisse ou de la paroisse
+générale
+Documents manuscrits Définitivement
+et documents antérieurs
+à 1900 (p. ex. manuels
+des tribunaux de
+mœurs et consistoires,
+actes authentiques et
+contrats, terriers, textes
+des liturgies, missels,
+etc.) ainsi que documents relatifs à l’origine,
+à la recherche et à la
+restauration des manuscrits et des facsimilés
+Documents imprimés
+Définitivement
+avant 1850 (p. ex.
+bibles, textes des
+liturgies, livres de
+cantiques, etc.) ainsi
+que documents relatifs
+à l’origine, à la recherche et à la restauration des manuscrits et
+des facsimilés
+
+Début
+
+Valeur archivistique
+Cf. directives
+complémentaires
+de l’Eglise nationale
+
+Valeur archivistique
+Cf. directives
+complémentaires
+de l’Eglise nationale
+
+2
+
+170.711-A3
+Objet
+
+1.3
+1.4
+
+1.5
+
+1.6
+
+1.7
+
+1.8
+
+Délai de conservation minimal
+
+Documents archéoloDéfinitivement
+giques
+Autres documents
+Définitivement
+historiques, plans
+relatifs aux installations
+telles qu’Eglises, chapelles, maisons paroissiales, cures, objets
+commémoratifs et
+cultuels
+Documents relatifs à la Définitivement
+création ou à des
+modifications de la
+paroisse, de la paroisse
+générale ou de la cure
+Documents relatifs aux Définitivement
+biens culturels, aux
+objets de valeur et aux
+objets d’art de la paroisse
+Documents liés au
+10 ans
+patronage, aux personnalités d’importance
+supra-régionale issues
+du clergé et à la direction de la paroisse ou
+de la paroisse générale
+Documents relatifs à
+Définitivement
+des événements importants, des anniversaires, des fondations
+auxquelles la paroisse
+ou la paroisse générale
+participe, ou échos
+médiatiques y relatifs.
+Publications sur la
+paroisse ou la paroisse
+générale
+
+2.
+
+Généralités
+
+2.1
+
+Systématique du clas- Définitivement
+sement, plans
+d’archivage et procèsverbaux de l’élimination
+des documents selon
+l’article 21, alinéa 3
+
+Début
+
+Prescriptions
+relatives à
+l’élimination
+
+Proposition
+d’évaluation
+Valeur archivistique
+Valeur archivistique
+
+Valeur archivistique
+
+Valeur archivistique
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+
+Valeur archivistique
+
+Valeur archivistique
+
+3
+
+170.711-A3
+Objet
+
+2.2
+
+2.3
+2.4
+
+2.5
+
+2.6
+
+Délai de conservation minimal
+
+Début
+
+Prescriptions
+relatives à
+l’élimination
+
+Inventaires des objets Définitivement
+d’art (vitraux, peintures
+murales, cloches,
+horloges, orgues,
+stalles, reliques, objets
+de valeur, etc.) et autres
+objets
+Règlements abrogés
+Définitivement
+Actes de classification Définitivement
+et documents s’y
+rapportant
+Contrats de vente et de Définitivement
+servitude, autres contrats importants (p. ex.
+relatifs à des services
+techniques ou administratifs, à la collaboration
+ou à l’externalisation,
+conventions de prestations dans la mesure où
+elles ne font pas partie
+d’un dossier en particulier)
+Procès-verbaux de
+10 ans
+remise des pouvoirs
+
+2.7
+
+Dossiers de procédure
+et de recours
+
+2.8
+
+Rapports de gestion /
+d’activité (s’ils sont
+disponibles)
+
+Démission de la
+personne qui avait
+remis les pouvoirs
+Tant que les effets Entrée en force de la
+juridiques doivent décision
+pouvoir être prouvés et que le délai
+de prescription
+court
+Définitivement
+
+Proposition
+d’évaluation
+Valeur archivistique
+Cf. directives
+complémentaires
+de l’Eglise nationale
+Valeur archivistique
+Valeur archivistique
+Valeur archivistique
+
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination
+partielle selon
+l’article 21, alinéas 2 à 5
+
+Valeur archivistique
+Valeur archivistique partielle
+
+Valeur archivistique
+
+4
+
+170.711-A3
+Objet
+
+2.9
+
+2.10
+
+2.11
+
+2.12
+
+2.13
+
+1
+2
+
+Délai de conservation minimal
+
+Début
+
+Procès-verbaux des
+Définitivement
+séances de l'assemblée
+paroissiale, des parle- (uniquement
+ments de la paroisse et procès-verbaux
+de la paroisse générale, des «organes»,
+des exécutifs de la
+art. 2 et 65 de la loi
+paroisse et de la pasur les communes,
+roisse générale ainsi
+LCo 1)
+que des commissions
+Procès-verbaux des
+organes de toutes les
+collectivités de droit
+public au sens de
+l’article 2 LCo et de
+leurs établissements au
+sens de l’article 65 LCo
+Liste des organes
+Définitivement
+Registre courant
+(noms et mandats)
+(art. 7 de
+l’ordonnance sur
+les communes,
+OCo 2)
+Liste des fonctions
+Définitivement
+dirigeantes et des
+postes au sein de
+l’Eglise (noms et mandats)
+Liste des délégués et
+10 ans
+Fin du mandat
+représentants de la
+paroisse dans des
+organes, fondations,
+associations et organisations supérieurs,
+associés ou soutenus
+(p. ex. synode, commission, arrondissement)
+Documents des insSelon les directives
+tances ecclésiastiques des Eglises natiosupérieures (p. ex.
+nales
+unités régionales telles
+que les arrondissements), rapports de la
+décennie, rapports
+d’activité, procèsverbaux, recommandations, directives, lettres
+pastorales, etc.
+
+Prescriptions
+relatives à
+l’élimination
+Rectification sur
+requête selon
+l’article 14, alinéa 4
+
+Proposition
+d’évaluation
+Valeur archivistique
+
+(La modification
+[ajout] ou transformation en
+données anonymes est aussi
+admissible sur
+requête)
+
+Valeur archivistique
+
+Valeur archivistique
+
+Elimination
+partielle selon
+l’article 21, alinéas 2 à 5
+
+Aucune valeur
+archivistique
+
+Elimination
+partielle selon
+l’article 21, alinéas 2 à 5
+
+Cf. directives
+complémentaires
+de l’Eglise nationale
+
+Loi du 16 mars 1998 sur les communes (LCo; RSB 170.11)
+Ordonnance du 16 décembre 1998 sur les communes (OCo; RSB 170.111)
+
+5
+
+170.711-A3
+
+2.14
+
+Objet
+
+Délai de conservation minimal
+
+Organes de publication
+officiels des paroisses
+(p. ex. circulaire des
+Eglises réformées
+Berne–Jura–Soleure,
+bulletin paroissial)
+
+Définitivement
+
+Votations et élections
+
+3.1
+
+Procès-verbaux des
+Définitivement
+votations et élections
+concernant la paroisse /
+la paroisse générale
+Procès-verbaux des
+Jusqu’à la validavotations et élections
+tion du résultat
+concernant l’Eglise
+selon l’article 18,
+nationale
+alinéa 3 de
+l’ordonnance sur
+les droits politiques, ODP 1
+
+3.3
+
+4.
+4.1
+
+1
+2
+
+Prescriptions
+relatives à
+l’élimination
+
+Proposition
+d’évaluation
+Valeur archivistique
+
+Selon les directives
+des Eglises nationales
+
+3.
+
+3.2
+
+Début
+
+Valeur archivistique
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+et selon les directives des Eglises
+nationales
+Formulaires de signaJusqu'à l'entrée en
+Elimination selon Aucune valeur
+ture d'initiatives et de
+force de la décision
+l’article 21, aliarchivistique
+référendums dans la
+constatant que le
+néas 2 à 5
+paroisse / la paroisse
+référendum ou
+générale
+l'initiative a abouti
+Contrôles des membres, registres des électeurs, registres paroissiaux
+Liste des membres
+Définitivement
+(pour autant que la
+commune politique ne
+dresse pas une telle
+liste, cf. art. 4 de
+l’ordonnance concernant les indemnités
+versées aux communes
+pour la tenue de registre ecclésiastiques 2),
+y compris critères
+d’octroi du droit de vote
+et d’élection et / ou, de
+manière séparée,
+registre des électeurs
+
+Valeur archivistique
+
+Ordonnance du 4 septembre 2013 sur les droits politiques (ODP; RSB 141.112)
+Ordonnance du 19 octobre 1994 concernant les indemnités versées aux communes pour la
+tenue des registres ecclésiastiques (RSB 415.11)
+
+6
+
+170.711-A3
+Objet
+
+4.2
+
+4.3
+
+Délai de conservation minimal
+
+Début
+
+Documents relatifs aux Définitivement
+adhésions et aux
+départs
+Registres paroissiaux à Définitivement
+er
+partir du 1 janvier
+1876, rôles paroissiaux, Cf. directives
+registres concernant les complémentaires
+baptêmes, les commu- de l’Eglise nationions, les confirmations, nale
+les mariages, les
+funérailles, etc.
+
+Prescriptions
+relatives à
+l’élimination
+
+Valeur archivistique
+Les registres
+Valeur archivisparoissiaux
+tique
+jusqu’au 31
+décembre 1875
+doivent être remis
+aux Archives de
+l’Etat (motion
+Meinen de 1979).
+
+5.
+
+Fondations / fondations dépendantes gérées par la collectivité (legs)
+
+5.1
+
+Actes constitutifs et
+10 ans
+règlements, y compris
+leurs modifications
+ultérieures, relatifs aux
+fondations propres et
+aux fondations auxquelles la paroisse
+participe
+Rapports annuels
+Autres dossiers concer- 10 ans
+nant les fondations
+
+5.2
+
+5.3
+
+1
+
+Documents / charges
+relatifs aux fondations
+dépendantes affectées
+à un but déterminé
+(legs)
+
+10 ans
+
+Proposition
+d’évaluation
+
+Elimination selon Valeur archivisDissolution de la
+tique
+l’article 21, alifondation selon les
+articles 88 s. du Code néas 2 à 5
+1
+civil suisse (CC)
+
+Elimination selon
+l’article 21, alinéas 2 à 5
+Moment où le but est Elimination selon
+atteint
+l’article 21, alinéas 2 à 5
+
+Code civil suisse du 10 décembre 1907 (CC; RS 210)
+
+Aucune valeur
+archivistique
+Valeur archivistique
+
+7
+
+170.711-A3
+
+6.
+
+Aide sociale / diaconie
+
+6.1
+
+Aide sociale: dossiers
+concernant les cas
+
+6.2
+
+6.3
+
+7.
+7.1
+
+1
+
+10 ans
+
+Elimination selon Aucune valeur
+Fin de l'octroi des
+l’article 21, aliarchivistique
+prestations de soutien ou départ du / de néas 2 à 5
+la bénéficiaire
+
+(art. 45, al. 1 de la
+(Documents relatifs aux loi sur l’aide sociale, LASoc 1)
+consultations sociales
+et aux aides financières,
+même dans le cas où
+celles-ci sont financées
+au moyen d’un fond ou
+d’une organisation
+caritative propre à la
+paroisse, ainsi que
+documents concernant
+des sécurités versées
+pour des remboursements)
+Rubriques ou fiches de 10 ans
+Clôture des comptes
+compte des bénéfiannuels de l’exercice
+ciaires de l’aide sociale
+concerné
+Documents relatifs à la Selon les directives
+de l’Eglise natiodiaconie, à
+l’encadrement, au suivi, nale
+au travail auprès des
+personnes âgées, à
+l’intégration sociale, aux
+organisations caritatives
+Bâtiments, ponts et chaussées, cadastre
+Définitivement
+Dossiers relatifs aux
+biens immobiliers:
+documents et plans
+fondamentaux ainsi que
+plans de mise à jour et
+d’audit en cas de
+transformation ou de
+rénovation
+
+Loi du 11 juin 2001 sur l’aide sociale (LASoc; RSB 860.1)
+
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Aucune valeur
+archivistique
+Aucune valeur
+archivistique
+Sauf prescription
+contraire des
+directives de
+l’Eglise nationale
+
+Valeur archivistique
+
+8
+
+170.711-A3
+
+7.2
+
+7.3
+
+7.4
+
+7.5
+
+Plans et documents (p. Définitivement
+ex. contrats
+d’entreprise) des ouContrats: 25 ans
+vrages de génie civil
+appartenant à la paroisse, plans de mise à
+jour, documents relatifs
+aux rénovations et aux
+investissements dans
+les bâtiments
+Dossiers des permis de
+construire des installations appartenant à la
+paroisse, y compris les
+documents relatifs à la
+procédure et les décisions, doivent être
+déposés dans le dossier.
+Décomptes de travaux,
+factures relatives aux
+rénovations et décomptes pour des
+investissements ultérieurs, s’ils sont importants, doivent être
+ajoutés au dossier.
+Documents relatifs aux
+soumissions pour les
+installations et achats
+de la paroisse
+(Documents à classer
+dans le dossier de
+l’objet concerné.)
+Géodonnées relevant
+de la compétence des
+communes
+
+Définitivement
+
+Approbation de la
+facture ou du dé(sauf pièces justifi- compte
+catives: 10 ans, cf.
+ch. 10.2)
+
+Valeur archivistique
+
+3 ans après la fin
+de la procédure
+(art. 38 de
+l’ordonnance sur
+les marchés publics, OCMP 1)
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5 (documents des
+soumissionnaires)
+
+Selon les annexes Selon les annexes 1
+et 2 OCGéo
+1 et 2 de
+l’ordonnance
+cantonale sur la
+géoinformation
+(OCGéo) 2
+
+Selon les annexes 1 et 2
+OCGéo
+
+Enseignement et formation
+
+8.1
+
+Données concernant les 15 ans
+élèves suivant un
+enseignement religieux
+
+2
+
+Valeur archivistique
+
+Définitivement
+
+8.
+
+1
+
+Fin des travaux
+
+Fin de la scolarité
+
+Selon les annexes 1 et 2
+OCGéo
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+
+Ordonnance du 16 octobre 2002 sur les marchés publics (OCMP; RSB 731.21)
+Ordonnance cantonale du 11 novembre 2015 sur la géoinformation (OCGéo; RSB 215.341.2)
+
+9
+
+170.711-A3
+
+8.2
+
+8.3
+
+9.
+
+5 ans
+Pièces et documents
+liés à l’animation de
+jeunesse (dossiers,
+données concernant les
+enfants et les parents,
+etc.)
+Documents liés à la vie Pour l’usage
+de la paroisse, aux
+courant
+manifestations culturelles et à la formation
+des adultes
+
+Fin de la collaboration
+
+Elimination selon Valeur archivisl’article 21, alitique partielle
+néas 2 à 5
+
+Elimination selon Valeur archivisl’article 21, alitique partielle
+néas 2 à 5
+
+Défense militaire, protection civile, secours en cas de catastrophe, approvisionnement économique
+Conventions passées
+10 ans
+avec des tiers et documents relatifs à
+l’utilisation des infrastructures des paroisses
+en cas de catastrophe
+
+Expiration de la
+convention
+
+Elimination selon Valeur archivisl’article 21, alitique en cas de
+néas 2 à 5
+risque particulier
+
+Conventions relatives
+aux tâches des paroisses en cas de
+catastrophe
+10.
+
+Administration financière
+
+10.1
+
+Originaux des comptes Définitivement
+annuels reliés avec tous
+les éléments mentionnés à l’article 30 de
+l’ordonnance de Direction sur la gestion
+financière des communes, ODGFCo 1
+Documents comptables 10 ans
+Pièces justificatives
+Fiches de compte
+Journaux
+Inventaires
+Livres de caisse, contrôles des comptes
+postaux et bancaires et
+autres livres auxiliaires
+Mandats de paiement
+Contrôles des recettes
+Listes de perception
+
+10.2
+
+1
+
+Valeur archivistique
+
+Clôture des comptes Elimination selon Aucune valeur
+annuels de l’exercice l’article 21, aliarchivistique
+concerné
+néas 2 à 5
+
+Ordonnance de Direction du 23 février 2005 sur la gestion financière des communes (ODGFCo;
+RSB 170.511)
+
+10
+10.3
+
+Justificatifs de factures 20 ans
+d’affaires soumises à la
+TVA qui sont néces(art. 70, al. 3 de la
+saires au calcul des
+loi fédérale sur la
+prestations à soi-même TVA,
+ou du montant du
+LTVA 1)
+dégrèvement ultérieur
+de l’impôt sur les biens
+immobiliers (p. ex. biens
+immobiliers, objets
+subventionnés ou
+gestion des places de
+stationnement)
+10 ans
+10.4 Documents généraux
+de vérification des
+comptes (rapport
+succinct de l’organe de
+vérification des
+comptes)
+10 ans
+10.5 Correspondance concernant l’administration
+financière et la comptabilité (p. ex. correspondance avec l’OACOT
+dans le cas où la
+commune ne dispose
+pas d’un budget, corapports, rappels administratifs, courriers relatifs
+aux émoluments, prises
+de position, etc.)
+10.6 Budget avec rapport
+10 ans
+préliminaire et documents y relatifs
+10.7 Planification financière 10 ans
+avec rapport préliminaire et documents y
+relatifs
+10.8 Polices d’assurance
+Jusqu’à la disparition des droits et
+des charges (au
+plus tard 10 ans
+après la fin du
+contrat)
+10.9 Titres de créances et de Jusqu’à la disparidettes
+tion des droits et
+des charges
+10.10 Pièces concernant les Définitivement
+gages immobiliers et les
+cédules hypothécaires
+
+1
+
+170.711-A3
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Aucune valeur
+archivistique
+Aucune valeur
+archivistique
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+Valeur archivistique
+
+Loi fédérale du 12 juin 2009 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA;
+RS 641.20)
+
+11
+
+170.711-A3
+
+11.
+
+Dossiers du personnel
+
+11.1
+
+Documents relatifs au
+personnel, dossiers du
+personnel, etc.
+
+11.2
+
+12.
+
+5 ans
+
+(Exceptions:
+ch. 11.2)
+Dossiers de personnali- 10 ans
+tés exceptionnelles
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Fin des rapports de
+service
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+
+Services communaux (entreprises communales / établissements indépendants)
+Les entreprises de la
+Cf. annexe 1
+paroisse juridiquement
+indépendantes et
+dotées de la personnalité juridique selon
+l’article 65 LCo sont
+soumises à l’obligation
+d’archiver. Leurs archives doivent être
+centralisées, et
+l’annexe 1 est applicable.
+Les domaines suivants
+notamment peuvent
+être confiés à de telles
+organisations:
+Institutions culturelles
+Bibliothèques
+
+13.
+
+Fin des rapports de
+service
+
+Dossiers des syndicats de communes
+L’archivage relève du
+seul syndicat de communes. Ses archives
+doivent être centralisées.
+
+Cf. annexe 1
+
+Elimination
+selon l’article
+21, alinéas 2
+à5
+IMPORTANT:
+Si l’entreprise
+est supprimée
+ou si elle renonce à assumer la tâche qui
+lui était confiée,
+les archives
+doivent être
+proposées à la
+paroisse.
+
+Valeur archivistique ou valeur
+archivistique
+partielle
+
+1
+
+170.711-A4
+
+Annexe 4 à l’article 6, alinéa 1
+(état au 01.07.2016)
+
+Délais de conservation minimaux destinés aux conférences
+régionales
+
+Objet
+
+Délai de conservation minimal
+
+1.
+
+Généralités
+
+1.1
+
+Systématique du clas- Définitivement
+sement, plans
+d’archivage et procèsverbaux de l’élimination
+des documents selon
+l’article 21, alinéa 3
+Règlements abrogés
+Définitivement
+
+1.2
+1.3
+
+1.4
+
+1.5
+
+1.6
+
+Début
+
+Contrats de vente et de Définitivement
+servitude, autres contrats importants
+Procès-verbaux de
+10 ans
+remise des pouvoirs
+
+Démission de la
+personne qui avait
+remis les pouvoirs
+Dossiers de procédure Tant que les effets Entrée en force de la
+et de recours
+juridiques doivent décision
+pouvoir être prouvés et que le délai
+de prescription
+court
+Définitivement (art.
+Procès-verbaux des
+séances de l'assemblée 2 et 65 de la loi sur
+régionale, du directoire les communes,
+ainsi que des commis- LCo 1)
+sions
+
+Prescriptions
+relatives à
+l’élimination
+
+Valeur archivistique
+
+Valeur archivistique
+Valeur archivistique
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination
+partielle selon
+l’article 21, alinéas 2 à 5
+
+Valeur archivistique
+
+Rectification sur
+requête selon
+l’article 14, alinéa 4
+
+Valeur archivistique
+
+(La modification
+[ajout] ou transformation en
+données anonymes est aussi
+admissible sur
+requête)
+
+1
+
+Loi du 16 mars 1998 sur les communes (LCo; RSB 170.11)
+
+Proposition
+d’évaluation
+
+Valeur archivistique partielle
+
+2
+
+170.711-A4
+
+1.7
+
+Objet
+
+Délai de conservation minimal
+
+Début
+
+Liste des organes
+
+Définitivement
+
+Registre courant
+
+Prescriptions
+relatives à
+l’élimination
+
+Proposition
+d’évaluation
+Valeur archivistique
+
+(art. 7 de
+l’ordonnance sur
+les communes,
+OCo 1)
+2.
+
+Votations et élections
+
+2.1
+
+Procès-verbaux des
+élections de la conférence régionale et des
+votations populaires
+régionales
+
+Définitivement
+
+2.2
+
+Autre matériel de vote
+pour les votations
+populaires et élections
+régionales ainsi que
+pour les votations et
+élections des organes
+de la conférence régionale
+
+Jusqu’à la validation du résultat
+(art. 139, al. 5 LCo
+en relation avec
+l’art. 18 de
+l’ordonnance sur
+les droits politiques, ODP 2)
+Jusqu'à l'entrée en
+force de la décision
+constatant que le
+référendum ou
+l'initiative a abouti
+
+2.3
+
+Formulaires de signature des initiatives
+populaires et des
+initiatives des autorités
+ainsi que des référendums populaires et des
+référendums des
+autorités au niveau
+régional
+
+3.
+
+Transports et organisation du territoire
+
+3.1
+
+Plans directeurs et
+1 exemplaire
+plans sectoriels régiodéfinitivement
+naux ainsi que plans
+directeurs partiels, y
+compris procédure
+d’approbation des
+plans, procédure de
+participation et autres
+procédures administratives
+
+1
+2
+
+Valeur archivistique
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Ordonnance du 16 décembre 1998 sur les communes (OCo; RSB 170.111).
+Ordonnance du 4 septembre 2013 sur les droits politiques (ODP; RSB 141.112).
+
+Valeur archivistique
+
+3
+
+170.711-A4
+Objet
+
+3.2
+
+3.3
+
+3.4
+
+3.5
+
+3.6
+
+3.7
+
+3.8
+
+1
+
+Délai de conservation minimal
+
+Conceptions régionales 1 exemplaire
+des transports et de
+définitivement
+l'urbanisation
+Projets d’agglomération 1 exemplaire
+«transports et urbanisa- définitivement
+tion»
+Plans régionaux d'ex1 exemplaire
+traction de matériaux,
+définitivement
+de décharges et de
+transports
+Plans de quartier
+1 exemplaire
+régionaux contraignants définitivement
+pour les propriétaires
+fonciers ainsi que
+documents relatifs aux
+autres plans régionaux
+(pôles d’activités,
+densification, réseau de
+chemins piétonniers,
+etc.)
+Conceptions de l’offre
+10 ans
+régionale en matière de
+TP, stratégies régionales pour la mobilité
+douce, pour les routes
+de contournement, etc.
+Autres documents
+10 ans
+relatifs à des projets en
+matière de transports
+(transports publics,
+transports individuels
+motorisés et mobilité
+douce), tels que plans
+concernant le réseau
+pour le trafic cycliste,
+l’exploitation des places
+de stationnement, les
+zones 30, le transport
+d’élèves, les études de
+corridors, etc.
+Documents relatifs aux 3 ans après la fin
+soumissions dans le
+de la procédure
+cas d’adjudication de
+(art. 38 de
+mandats à des tiers
+l’ordonnance sur
+les marchés publics, OCMP 1)
+
+Début
+
+Prescriptions
+relatives à
+l’élimination
+
+Proposition
+d’évaluation
+Valeur archivistique
+Valeur archivistique
+Valeur archivistique
+
+Valeur archivistique
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+
+Fin du projet ou fin
+Elimination selon
+des travaux effectués l’article 21, alipar la région dans le néas 2 à 5
+cadre du projet (pour
+les avant-projets dont
+la mise en œuvre ne
+dépend pas de la
+région)
+
+Valeur archivistique partielle
+(p. ex. grands
+projets, projets
+coûteux, de
+grande envergure
+ou de longue
+durée)
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5 (documents des
+soumissionnaires)
+
+Ordonnance du 16 octobre 2002 sur les marchés publics (OCMP; RSB 731.21)
+
+4
+
+170.711-A4
+
+4.
+
+Energie et environnement
+
+4.1
+
+1 exemplaire
+Plans directeurs et
+définitivement
+stratégies en matière
+d’énergie (énergie
+éolienne, énergie
+renouvelable, chauffage
+à distance, etc.)
+
+4.2
+
+Documents relatifs à
+des projets dans le
+domaine de l’énergie
+placés sous la responsabilité d’une conférence régionale (p. ex.
+conseil en matière
+d’énergie et énergies
+renouvelables)
+
+5.
+
+Nouvelle politique régionale
+
+5.1
+
+Projets de promotion du 10 ans
+tourisme, projets de
+commercialisation en
+tant que destination,
+etc. placés sous la
+responsabilité d’une
+conférence régionale
+
+Fin du projet
+
+5.2
+
+Documents relatifs à
+d’autres projets participant à la promotion
+économique de la
+région placés sous la
+responsabilité d’une
+conférence régionale
+(p. ex. organisation de
+manifestations économiques importantes)
+
+Fin du projet
+
+6.
+
+Encouragement des activités culturelles au niveau régional
+
+6.1
+
+Contrats de prestations 5 ans
+passés avec des institutions culturelles
+d’importance régionale
+
+Valeur archivistique
+
+Elimination selon Valeur archivistique partielle
+l’article 21, ali(dans la mesure
+néas 2 à 5
+où des projets
+revêtant une
+importance
+régionale, politique ou historique sont concernés)
+
+10 ans
+
+10 ans
+
+Fin du contrat
+
+Elimination selon Valeur archivisl’article 21, alitique partielle (p.
+néas 2 à 5
+ex. grands projets, projets
+coûteux, de
+grande envergure
+ou de longue
+durée)
+Elimination selon Valeur archivisl’article 21, alitique partielle (p.
+néas 2 à 5
+ex. grands projets, projets
+coûteux, de
+grande envergure
+ou de longue
+durée)
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+partielle (lorsque
+l’institution a une
+importance
+historique pour la
+région)
+
+5
+
+170.711-A4
+
+6.2
+
+Projets dans le domaine 10 ans
+de l’encouragement des
+activités culturelles
+placés sous la responsabilité d’une conférence régionale (p. ex.
+projets de rénovation
+par des institutions
+culturelles importantes)
+
+7.
+
+Administration financière
+
+7.1
+
+Originaux des comptes Définitivement
+annuels reliés avec tous
+les éléments mentionnés à l’article 30 de
+l’ordonnance de Direction sur la gestion
+financière des com1
+munes, ODGFCo
+Documents comptables 10 ans
+Pièces justificatives
+Fiches de compte
+Journaux
+Inventaires
+Livres de caisse, contrôles des comptes
+postaux et bancaires et
+autres livres auxiliaires
+Mandats de paiement
+Contrôles des recettes
+Listes de perception
+Justificatifs de factures 20 ans
+d’affaires soumises à la (art. 70, al. 3 de la
+TVA qui pourraient être loi fédérale sur la
+nécessaires au calcul
+TVA, LTVA 2)
+des prestations à soimême ou du montant
+du dégrèvement ultérieur de l’impôt sur les
+biens immobiliers (p. ex.
+biens immobiliers,
+objets subventionnés ou
+gestion des places de
+stationnement)
+
+7.2
+
+7.3
+
+1
+
+2
+
+Dès la fin du projet de Elimination selon Valeur archivisrénovation
+l’article 21, alitique partielle
+néas 2 à 5
+(lorsque
+l’institution à une
+importance
+historique)
+
+Valeur archivistique
+
+Clôture des comptes Elimination selon Aucune valeur
+annuels de l’exercice l’article 21, aliarchivistique
+concerné
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Ordonnance de Direction du 23 février 2005 sur la gestion financière des communes (ODGFC;
+RSB 170.511)
+Loi fédérale du 12 juin 2009 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA;
+RS 641.20)
+
+6
+7.4
+
+7.5
+
+7.6
+
+7.7
+
+7.8
+
+7.9
+
+170.711-A4
+10 ans
+Documents généraux
+de vérification des
+comptes (rapport
+succinct de l’organe de
+vérification des
+comptes)
+Correspondance con10 ans
+cernant l’administration
+financière et la comptabilité (p. ex. correspondance avec l’OACOT
+dans le cas où la
+commune ne dispose
+pas d’un budget, corapports, rappels administratifs, courriers relatifs
+aux émoluments, prises
+de position, etc.)
+Budget avec rapport
+10 ans
+préliminaire et documents y relatifs
+Planification financière 10 ans
+avec rapport préliminaire et documents y
+relatifs
+Polices d’assurance
+Jusqu’à la disparition des droits et
+des charges (au
+plus tard 10 ans
+après la fin du
+contrat)
+Titres de créances et de Jusqu’à la disparidettes
+tion des droits et
+des charges
+
+8.
+
+Dossiers du personnel
+
+8.1
+
+Documents relatifs au
+personnel, dossiers du
+personnel, etc.
+
+8.2
+
+9.
+
+5 ans
+
+(Exceptions:
+ch. 8.2)
+Dossiers de personnali- 10 ans
+tés exceptionnelles
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Elimination selon
+l’article 21, alinéas 2 à 5
+Elimination selon
+l’article 21, alinéas 2 à 5
+
+Aucune valeur
+archivistique
+Aucune valeur
+archivistique
+
+Elimination selon Aucune valeur
+archivistique
+l’article 21, alinéas 2 à 5
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Fin des rapports de
+service
+
+Elimination selon Aucune valeur
+l’article 21, aliarchivistique
+néas 2 à 5
+
+Fin des rapports de
+service
+
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
+
+Rapports de gestion
+Rapports de gestion
+selon l’article 153 LCo
+
+Définitivement
+
+Valeur archivistique
+
+7
+
+10.
+
+170.711-A4
+
+Documents issus de l’accomplissement des tâches non obligatoires
+Si les communes
+délèguent d’autres
+tâches aux conférences
+régionales en vertu de
+l’article 142 LCo, la
+conservation des
+documents issus de
+l’accomplissement de
+ces tâches est régie par
+l’annexe 1.
