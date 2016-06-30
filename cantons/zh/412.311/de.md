@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2015-08-01"
-source: "https://zh.odat.ch/cc/412.311-089.html"
+version: "2016-07-01"
+source: "https://zh.odat.ch/cc/412.311-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -308,7 +308,9 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 <sup>4</sup> Ab Lohnstufe 23 kann mit der Qualifikation «Sehr gut» eine Individuelle Lohnerhöhung um eine Lohnstufe gewährt werden.
 
-<sup>5</sup> Lehrpersonen sowie Schulleiterinnen und Schulleiter, die mit «Ungenügend» qualifiziert werden, können durch das Volksschulamt auf Antrag der Schulpflege in eine tiefere Stufe zurückversetzt werden. Voraussetzung für die Rückstufung ist die Einräumung einer Bewährungsfrist von drei bis sechs Monaten. Nach Ablauf der Bewährungsfrist ist eine neuerliche Mitarbeiterbeurteilung durchzuführen. Diese beschränkt sich auf die beanstandeten Tätigkeiten.[^8]
+<sup>5</sup> Eine Lohnerhöhung gemäss Abs. 2–4 wird nur gestützt auf die aktuelle, im laufenden oder in den drei vorangegangenen Schuljahren durchgeführte Mitarbeiterbeurteilung gewährt.[^31]
+
+<sup>6</sup> Lehrpersonen sowie Schulleiterinnen und Schulleiter, die mit «Ungenügend» qualifiziert werden, können durch das Volksschulamt auf Antrag der Schulpflege in eine tiefere Stufe zurückversetzt werden. Voraussetzung für die Rückstufung ist die Einräumung einer Bewährungsfrist von drei bis sechs Monaten. Nach Ablauf der Bewährungsfrist ist eine neuerliche Mitarbeiterbeurteilung durchzuführen. Diese beschränkt sich auf die beanstandeten Tätigkeiten.[^8]
 
 ###### § 25[^23] Ergänzende Bestimmungen
 
@@ -327,7 +329,7 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 <sup>2</sup> Die Gesuche sind in der Regel spätestens 14 Tage vor der geplanten Abweichung einzureichen.
 
-<sup>3</sup> Fehlt eine Lehrperson unvorhergesehen an einer Klasse, übernehmen die anderen Lehrpersonen oder die Schulleitung im Rahmen ihres Pensums die Stellvertretung, bis ein Ersatz zur Verfügung steht. Die Wochenlektionenzahl der betroffenen Klasse kann angemessen eingeschränkt werden, sofern die Betreuungszeiten gemäss § 26 Abs. 3 der Volksschulverordnung[^31] gewährleistet sind. In Ausnahmefällen kann die Schulpflege von der Stellvertretung absehen, insbesondere bei Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.
+<sup>3</sup> Fehlt eine Lehrperson unvorhergesehen an einer Klasse, übernehmen die anderen Lehrpersonen oder die Schulleitung im Rahmen ihres Pensums die Stellvertretung, bis ein Ersatz zur Verfügung steht. Die Wochenlektionenzahl der betroffenen Klasse kann angemessen eingeschränkt werden, sofern die Betreuungszeiten gemäss § 26 Abs. 3 der Volksschulverordnung[^32] gewährleistet sind. In Ausnahmefällen kann die Schulpflege von der Stellvertretung absehen, insbesondere bei Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.
 
 <sup>4</sup> Die Gemeinde sorgt unverzüglich für einen Ersatz.
 
@@ -362,7 +364,7 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 Werden im Rahmen einer Fachaufsicht Berufspflichtverletzungen festgestellt, kann das Volksschulamt die Erlaubnis zur Fortführung oder Aufnahme der Lehrtätigkeit in einer anderen Gemeinde mit Auflagen versehen.
 
-# VI. Besondere Bestimmungen für Schulleitungen[^32]
+# VI. Besondere Bestimmungen für Schulleitungen[^33]
 
 ###### § 29b[^1] Nicht anwendbare Bestimmungen
 
@@ -376,7 +378,9 @@ Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 und 29 diese
 
 <sup>3</sup> Es kann im Einzelfall gleichwertige Ausbildungen oder berufsspezifische Aus- und Weiterbildungen in Kombination mit Berufserfahrung als Schulleiterin oder Schulleiter als genügende Ausbildung anerkennen.
 
-###### § 29d[^33] Einreihung und Einstufung der Schulleitung
+###### § 29 Einreihung und Einstufung der Schulleitung
+
+- d. [^34]
 
 <sup>1</sup> Schulleiterinnen und Schulleiter mit entsprechender Ausbildung werden in der Lohnkategorie V gemäss Teil A des Anhangs eingereiht. Ohne Ausbildung werden sie in der Lohnkategorie IV eingereiht.
 
@@ -391,13 +395,13 @@ Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 und 29 diese
 - a. ein Lehrdiplom für die Primarstufe verfügt: um eine Lohnstufe,
 - b. ein Lehrdiplom für die Sekundarstufe verfügt: um zwei Lohnstufen.
 
-###### § 29e[^32] Ferien und unbezahlter Urlaub
+###### § 29e[^33] Ferien und unbezahlter Urlaub
 
 <sup>1</sup> Die Schulleiterinnen und Schulleiter beziehen ihre Ferien während der Schulferien.
 
 <sup>2</sup> Für die Bewilligung von unbezahltem Urlaub ist die Schulpflege zuständig.
 
-###### § 29f[^32] Stellvertretung
+###### § 29f[^33] Stellvertretung
 
 <sup>1</sup> Bei längeren Abwesenheiten kann die Schulpflege die Stellvertretung der Schulleitung einer anderen in der entsprechenden Schule tätigen Lehrperson oder einer anderen Schulleitung wie folgt übertragen:
 
@@ -418,7 +422,7 @@ Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 und 29 diese
 
 ###### § 31 Lohnanspruch
 
-<sup>1</sup> Der Lohn wird für die tatsächlich erteilten Unterrichtslektionen ausgerichtet. Die Lektionenansätze gemäss Teil C des Anhangs enthalten die Vergütungen für Sonntage, weitere Ruhetage und Ferien.[^33]
+<sup>1</sup> Der Lohn wird für die tatsächlich erteilten Unterrichtslektionen ausgerichtet. Die Lektionenansätze gemäss Teil C des Anhangs enthalten die Vergütungen für Sonntage, weitere Ruhetage und Ferien.[^34]
 
 <sup>2</sup> Als Berechnungsgrundlage dienen die §§ 7, 14 und 18 sowie die Stufen 1 der Lohnskalen gemäss Anhang.
 
@@ -430,7 +434,7 @@ Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 und 29 diese
 
 <sup>4</sup> Steht vor der Abordnung fest, dass das Vikariat länger als 16 Schulwochen dauern wird, kann ab Beginn des Vikariats der Lohn einer Lehrperson ausbezahlt werden.
 
-###### § 31a[^34]
+###### § 31a[^35]
 
 # VIII. Schlussbestimmungen[^3]
 
@@ -440,7 +444,7 @@ Die Schulpflegen[^3] erlassen bis spätestens Ende 2000 Anstellungsverfügungen 
 
 ###### § 33 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung der §§ 14 und 19 sowie den Teilen A und B des Anhanges durch den Kantonsrat[^35] am 1. Oktober 2000 in Kraft.
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung der §§ 14 und 19 sowie den Teilen A und B des Anhanges durch den Kantonsrat[^36] am 1. Oktober 2000 in Kraft.
 
 <sup>2</sup> Die §§ 8 Abs. 1, 9 und 10 treten am 16. August 2001 in Kraft. Für Lehrpersonen mit Geburtsdatum vor 16. August 1944 gelten die Regeln der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfällt der Besitzstand.[^20]
 
@@ -529,7 +533,7 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 
 ## A. Lohnskala
 
-(§§ 14–29 d)[^36]
+(§§ 14–29 d)[^37]
 
 |  | Stufe | Kategorie I<br>in Franken | Kategorie II<br>in Franken | Kategorie III<br>in Franken | Kategorie IV<br>in Franken | Kategorie V<br>in Franken |
 |---|---|---|---|---|---|---|
@@ -561,9 +565,9 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 | Anlaufstufen | 2 | 76 930 | 88 185 | 94 109 | 99 758 | 106 749 |
 |  | 1 | 74 197 | 85 047 | 90 754 | 96 168 | 102 905 |
 
-## B.[^37]
+## B.[^38]
 
-## C. Vikariate, Lektionenansatz[^36]
+## C. Vikariate, Lektionenansatz[^37]
 
 <sup>1</sup> Vikarinnen und Vikare mit Lehrdiplom erhalten folgenden Lohn:
 
@@ -594,7 +598,7 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 
 <sup>3</sup> Die Pensenreduktion gemäss § 9 wird anteilmässig berücksichtigt.
 
-## D.[^34]
+## D.[^35]
 
 [^1]: Fassung gemäss RRB vom 23. April 2008 (OS 63, 191; ABl 2008, 652). In Kraft seit 1. Mai 2008.
 [^2]: OS 56, 309.
@@ -626,11 +630,12 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 [^28]: LS 177.11.
 [^29]: Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. Januar 2012.
 [^30]: Aufgehoben durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 31. Dezember 2007.
-[^31]: LS 412.101.
-[^32]: Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 16. August 2007.
-[^33]: Fassung gemäss RRB vom 27. November 2013 (OS 68, 522; ABl 2013-12-06). In Kraft seit 1. Januar 2014.
-[^34]: Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2011.
-[^35]: Vom Kantonsrat genehmigt am 25. September 2000.
-[^36]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^37]: Aufgehoben durch RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
-[^38]: Wortlaut siehe Anhang.
+[^31]: Eingefügt durch RRB vom 25. Mai 2016 (OS 71, 232; ABl 2016-06-03). In Kraft seit 1. Juli 2016.
+[^32]: LS 412.101.
+[^33]: Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 16. August 2007.
+[^34]: Fassung gemäss RRB vom 27. November 2013 (OS 68, 522; ABl 2013-12-06). In Kraft seit 1. Januar 2014.
+[^35]: Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2011.
+[^36]: Vom Kantonsrat genehmigt am 25. September 2000.
+[^37]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^38]: Aufgehoben durch RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
+[^39]: Wortlaut siehe Anhang.
