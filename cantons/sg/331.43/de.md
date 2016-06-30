@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.43"
 title: "Regierungsbeschluss über die Spitalliste Rehabilitation"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/85074/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/85076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17249"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Rehabilitation
-vom 23. Dezember 2014 (Stand 1. April 2015)
+vom 23. Dezember 2014 (Stand 1. Juli 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -60,35 +60,55 @@ nGS 2015-084
 Bestimmung
 Erlass
 Anhang –
+Anhang –
 
-Änderungstyp nGS-Fundstelle
+Änderungstyp
 Grunderlass
-2015-084
-Inhalt geändert 2015-085
+Inhalt geändert
+Inhalt geändert
 
-Erlassdatum Vollzugsbeginn
+nGS-Fundstelle
+2015-084
+2015-085
+2016-080
+
+Erlassdatum
 23.12.2014
-01.01.2015
 05.05.2015
+31.05.2016
+
+Vollzugsbeginn
+01.01.2015
 01.04.2015
+01.07.2016
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2015-084
+2015-085
+2016-080
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 23.12.2014
-01.01.2015
 05.05.2015
-01.04.2015
+31.05.2016
 
 2
+
+Vollzugsbeginn
+01.01.2015
+01.04.2015
+01.07.2016
 
 Bestimmung
 Erlass
 Anhang –
-
-Änderungstyp nGS-Fundstelle
-Grunderlass
-2015-084
-Inhalt geändert 2015-085
+Anhang –
 
 331.43
 Anhang
@@ -140,7 +160,7 @@ Rheinburg-Klinik
 BS REHAB Basel
 GL RehaClinic Glarus
 RehaClinic Braunwald
-GR Reha Seewis
+GR Reha Seewis1
 Zürcher Höhenklinik Davos
 LU
 
@@ -150,14 +170,13 @@ c
 
 TG kneipp-hof Dussnang
 Rehaklinik Zihlschlacht
-ZH Zürcher Höhenklinik Wald1
+ZH Zürcher Höhenklinik Wald2
 Universitätsklinik Balgrist
 RehaClinic Zollikerberg
 RehaClinic Kilchberg
 Rehazentrum Affoltern a. A.
 
 Leistungsauftrag gültig bis 31. Dezember 2017
-Leistungsauftrag gültig bis 30. Juni 2016
 MS: Muskuloskelettale Rehabilitation
 Q: Paraplegiologische Rehabilitation
 PS: Psychosomatisch-sozialmedizinische
@@ -178,5 +197,7 @@ b:	Der Leistungsauftrag an das REHAB Basel beschränkt sich auf Wachkomapatient
 (Doppeltrauma spinal und cranial).
 c:	Der Leistungsauftrag in Frührehabilitation an das Schweizer Paraplegikerzentrum Nottwil beschränkt sich auf das in der paraplegiologischen Rehabilitation definierte Leistungsspektrum.
 1
+2
 
+Geändert durch II. Nachtrag vom 31. Mai 2016, nGS 2016-080.
 Geändert durch Nachtrag vom 5. Mai 2015, nGS 2015-085.
