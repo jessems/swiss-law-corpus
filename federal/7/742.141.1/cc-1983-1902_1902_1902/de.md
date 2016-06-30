@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Verordnung vom 23. November 1983 über Bau und Betrieb der Eisenbahnen (Eisenbahnverordnung, EBV)"
 short: "EBV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20160101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 742.141.1
 
 (Eisenbahnverordnung, EBV)
-vom 23. November 1983 (Stand am 1. Januar 2016)
+vom 23. November 1983 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 17 Absatz 2 und 97 des Eisenbahngesetzes
@@ -153,16 +153,17 @@ Störfallverordnung vom 27. Februar 199114;
 
 c.
 
-Verordnung vom 23. Dezember 199915 über den Schutz vor nichtionisierender Strahlung.
+Verordnung vom 23. Dezember 199915 über den Schutz vor nichtionisierender Strahlung;
 
-Art. 516
+d.16 Stromversorgungsverordnung vom 14. März 200817.
+Art. 518
 
 Abweichungen von den Vorschriften
 
 1 Das BAV kann in Ausnahmefällen Abweichungen von Vorschriften dieser Verord-
 
 nung und ihrer Ausführungsbestimmungen anordnen, um Gefahren für Menschen,
-Sachen oder wichtige Rechtsgüter abzuwenden.17
+Sachen oder wichtige Rechtsgüter abzuwenden.19
 2 Es kann in Einzelfällen Abweichungen bewilligen, wenn der Gesuchsteller nach-
 
 weist, dass die Interoperabilität im grenzüberschreitenden und im nationalen Verkehr
@@ -173,12 +174,12 @@ der gleiche Grad an Sicherheit gewährleistet ist; oder
 
 b.
 
-kein inakzeptables Risiko entsteht und alle verhältnismässigen risikoreduzierenden Massnahmen ergriffen werden.18
+kein inakzeptables Risiko entsteht und alle verhältnismässigen risikoreduzierenden Massnahmen ergriffen werden.20
 
 3 Es kann Plangenehmigungs- und Betriebsbewilligungsgesuche auf Grundlage der
 
 Vorschriften bewilligen, die bei Eingang des vollständigen Gesuchs gelten, sofern
-die Sicherheit und die Interoperabilität nicht beeinträchtigt werden.19
+die Sicherheit und die Interoperabilität nicht beeinträchtigt werden.21
 
 12
 13
@@ -188,12 +189,17 @@ die Sicherheit und die Interoperabilität nicht beeinträchtigt werden.19
 17
 18
 19
+20
+21
 
 Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
 (AS 2014 3169).
 SR 742.142.1
 SR 814.012
 SR 814.710
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016
+(AS 2015 4961).
+SR 734.71
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
 (AS 2009 5991).
 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
@@ -206,7 +212,7 @@ Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 3
 
 742.141.1
-Art. 5a20
+Art. 5a22
 
 Eisenbahnen
 
@@ -215,8 +221,8 @@ Sicherheitsgenehmigung
 1 Das Gesuch der Infrastrukturbetreiberin um Erteilung oder Erneuerung einer Si-
 
 cherheitsgenehmigung nach Artikel 8a EBG muss den Anforderungen nach Anhang
-II der Verordnung (EU) Nr. 1169/201021 entsprechen. Entspricht es zusätzlich den
-Anforderungen nach Anhang III der Verordnung (EU) Nr. 1158/201022, so erstreckt
+II der Verordnung (EU) Nr. 1169/201023 entsprechen. Entspricht es zusätzlich den
+Anforderungen nach Anhang III der Verordnung (EU) Nr. 1158/201024, so erstreckt
 sich die Sicherheitsgenehmigung auch auf Interventionsfahrten sowie auf Fahrten auf
 eigener Infrastruktur zu deren Instandhaltung.
 2 Will die Infrastrukturbetreiberin den Betrieb oder die Infrastruktur so ändern, dass
@@ -227,13 +233,13 @@ dann, wenn sich Art oder Umfang des Betriebs wesentlich ändert.
 3 Das BAV entscheidet über das Gesuch um Erteilung oder Erneuerung der Sicher-
 
 heitsgenehmigung innerhalb von vier Monaten nach Eingang.
-Art. 5b23
+Art. 5b25
 
 Sicherheitsbescheinigung
 
 1 Das Gesuch des Eisenbahnverkehrsunternehmens um Erteilung, Erneuerung oder
 
-Erweiterung einer Sicherheitsbescheinigung nach Artikel 8e EBG muss den Anforderungen nach den Anhängen II und III der Verordnung (EU) Nr. 1158/201024
+Erweiterung einer Sicherheitsbescheinigung nach Artikel 8e EBG muss den Anforderungen nach den Anhängen II und III der Verordnung (EU) Nr. 1158/201026
 entsprechen.
 2 Will das Eisenbahnverkehrsunternehmen den Betrieb so ändern, dass die Voraus-
 
@@ -248,13 +254,13 @@ eines Monats nach Eingang.
 
 Erteilung nicht in der vorgesehenen Weise genutzt wurde.
 
-20
-21
-
 22
-
 23
+
 24
+
+25
+26
 
 4
 
@@ -272,7 +278,7 @@ Siehe Fussnote zu Art. 5a Abs. 1 zweiter Satz.
 
 Eisenbahnverordnung
 
-Art. 5c25
+Art. 5c27
 
 742.141.1
 
@@ -286,7 +292,7 @@ gesteuert werden.
 
 die Anforderungen nach Artikel 5a Absatz 1 oder Artikel 5b Absatz 1 erfüllt, muss
 er ergänzende Nachweise erbringen.
-Art. 5d26
+Art. 5d28
 
 Erleichterungen
 
@@ -299,10 +305,10 @@ gelten soll.
 2 Das Gesuch eines Anschlussgleisbenutzers um Erteilung, Erneuerung oder Erwei-
 
 terung einer Sicherheitsbescheinigung muss den Anforderungen nach Anhang III der
-Verordnung (EU) Nr. 1158/201027 entsprechen, sofern der Fahrweg zwischen dem
+Verordnung (EU) Nr. 1158/201029 entsprechen, sofern der Fahrweg zwischen dem
 Anschlussgleis und dem benutzten Bahnhofgleis spurbewirkten Flankenschutz
 gegenüber den möglichen Zugfahrstrassen aufweist.
-Art. 5e28
+Art. 5e30
 
 Verfahren des BAV
 
@@ -310,27 +316,27 @@ Das Verfahren des BAV richtet sich:
 a.
 
 für Infrastrukturbetreiberinnen nach Anhang I der Verordnung (EU)
-Nr. 1169/201029;
+Nr. 1169/201031;
 
 b.
 
 für Eisenbahnverkehrsunternehmen nach Anhang I der Verordnung (EU)
-Nr. 1158/201030.
+Nr. 1158/201032.
 
-Art. 5f31
+Art. 5f33
 
 Grenznahe Strecken
 
 Ausländische Sicherheitsgenehmigungen und -bescheinigungen können vom BAV
 für grenznahe Strecken und Fahrten darauf anerkannt werden, ohne dass dafür ein
 zwischenstaatliches Abkommen über die gegenseitige Anerkennung solcher Genehmigungen und Bescheinigungen erforderlich ist.
-25
-26
 27
 28
 29
 30
 31
+32
+33
 
 Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1659).
@@ -347,7 +353,7 @@ Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 5
 
 742.141.1
-Art. 5g32
+Art. 5g34
 
 Eisenbahnen
 
@@ -355,9 +361,9 @@ Jährlicher Bericht der Eisenbahnunternehmen
 
 Die Eisenbahnunternehmen müssen dem BAV jährlich bis zum 31. Mai über das
 vorhergehende Kalenderjahr einen Bericht mit den Angaben nach Artikel 9 Absatz 4
-der Richtlinie 2004/49/EG33 sowie Artikel 9 Absatz 1 der Verordnung (EG)
-Nr. 352/200934 vorlegen.
-Art. 5h35
+der Richtlinie 2004/49/EG35 sowie Artikel 9 Absatz 1 der Verordnung (EG)
+Nr. 352/200936 vorlegen.
+Art. 5h37
 
 Sicherheitsbericht des BAV
 
@@ -367,31 +373,42 @@ behörde.
 2 Der
 
 Bericht enthält mindestens die Angaben nach Artikel 18 der Richtlinie
-2004/49/EG36.
-Art. 5i37
+2004/49/EG38.
+Art. 5i39
 
 Register der zugelassenen Fahrzeuge
 
 1 Die Halter müssen in das Register der zugelassenen Fahrzeuge nach Artikel 17a
 
-EBG die in Ziffer 1 des Anhangs zum Beschluss der Kommission 2011/107/EU38 als
+EBG die in Ziffer 1 des Anhangs zum Beschluss der Kommission 2011/107/EU40 als
 obligatorisch gekennzeichneten Daten ihrer Fahrzeuge eintragen.
 2 Sie können die übrigen in Ziffer 1 des Anhangs vorgesehenen Daten in das Regis-
 
 ter eintragen.
 3 Die Zugriffsrechte richten sich nach Ziffer 3.3 des Anhangs.
-
-32
-33
+4 Nicht in das Register einzutragen sind Dienstfahrzeuge (Art. 57), die:
 
 34
-
 35
+
 36
+
 37
 38
+39
+40
+
+41
 
 6
+
+a.
+
+sowohl auf Schienen als auch auf der Strasse verkehren können (Zweiwegefahrzeuge);
+
+b.
+
+ein- und ausgleisbar sind.41
 
 Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1659).
@@ -412,10 +429,12 @@ Siehe Fussnote zu Art. 5g.
 Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1659).
 Beschluss 2011/107/EU der Kommission vom 10. Febr. 2011 zur Änderung der Entscheidung 2007/756/EG zur Annahme einer gemeinsamen Spezifikation für das nationale Einstellungsregister, ABl. L 43 vom 17.2.2011 S. 33.
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016
+(AS 2015 4961).
 
 Eisenbahnverordnung
 
-Art. 5j39
+Art. 5j42
 
 742.141.1
 
@@ -423,7 +442,7 @@ Instandhaltung von Güterwagen
 
 1 Die nach Artikel 17b EBG für die Instandhaltung von Güterwagen verantwortliche
 
-Person muss dafür nach der Verordnung (EU) Nr. 445/201140 zertifiziert sein, wenn:
+Person muss dafür nach der Verordnung (EU) Nr. 445/201143 zertifiziert sein, wenn:
 a.
 
 die Güterwagen auf interoperablen Strecken verkehren; oder
@@ -436,15 +455,15 @@ Güterwagen verantwortlich ist.
 2 Wer Grund zur Annahme hat, dass die verantwortliche Person den Anforderungen
 
 nicht genügt, muss die Zertifizierungsstelle darüber informieren. Die Zertifizierungsstelle informiert das BAV unverzüglich über getroffene Massnahmen.
-Art. 5k41
+Art. 5k44
 
 Kontrollverfahren
 
 Für Eisenbahnunternehmen und die für die Instandhaltung von Güterwagen verantwortlichen Personen gelten die in den Artikeln 3–5 und dem Anhang der Verordnung
-(EU) Nr. 1078/201242 enthaltenen Pflichten über das Kontrollverfahren.
+(EU) Nr. 1078/201245 enthaltenen Pflichten über das Kontrollverfahren.
 
-3. Abschnitt: Planung, Bau und Betrieb43
-Art. 644
+3. Abschnitt: Planung, Bau und Betrieb46
+Art. 647
 
 Plangenehmigung für Bauten und Anlagen
 
@@ -452,21 +471,21 @@ Plangenehmigung für Bauten und Anlagen
 
 Anlagen, die ganz oder überwiegend dem Bau und Betrieb einer Eisenbahn dienen
 (Eisenbahnanlagen). Das Plangenehmigungsverfahren richtet sich nach der
-VPVE45.46
+VPVE48.49
 2 Mit der Plangenehmigung stellt das BAV fest, dass die genehmigten Unterlagen die
 
 Erstellung einer vorschriftskonformen Baute oder Anlage erlauben.
 
-39
-40
-
-41
 42
-
 43
+
 44
 45
+
 46
+47
+48
+49
 
 Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1659).
@@ -493,16 +512,16 @@ Eisenbahnen
 
 3 Das BAV kann Unterlagen selbst prüfen, oder durch fachlich kompetente, unab-
 
-hängige Personen (Sachverständige) prüfen lassen sowie vom Gesuchsteller Nachweise und Prüfberichte Sachverständiger verlangen.47
+hängige Personen (Sachverständige) prüfen lassen sowie vom Gesuchsteller Nachweise und Prüfberichte Sachverständiger verlangen.50
 4 Es
 
 kann im Rahmen der Plangenehmigung festlegen, für welche Bauten oder
-Anlagen oder Teile davon Sicherheitsnachweise nach Artikel 8a einzureichen sind.48
+Anlagen oder Teile davon Sicherheitsnachweise nach Artikel 8a einzureichen sind.51
 
-5 ... 49
+5 ... 52
 6 Die Plangenehmigung für Bauten und Anlagen gilt als Baubewilligung.
 
-Art. 6a50
+Art. 6a53
 
 Zwischenverfügungen zu Fahrzeugen
 
@@ -516,7 +535,7 @@ b.
 
 zu anderen Teilaspekten des Fahrzeugs, von denen die Typenzulassung abhängt.
 
-Art. 751
+Art. 754
 
 Typenzulassung
 
@@ -536,14 +555,14 @@ beziehungsweise auf die vorgesehenen Einsatzbedingungen anwendbar ist.
 
 Konformitätserklärung für Fahrzeuge, die auf interoperablen Strecken
 (Art. 15a Abs. 1) eingesetzt werden sollen, richtet sich nach Artikel 26 Absätze 4
-und 5 der Richtlinie 2008/57/EG52.
+und 5 der Richtlinie 2008/57/EG55.
 
-47
-48
-49
 50
 51
 52
+53
+54
+55
 
 8
 
@@ -564,7 +583,7 @@ vom 12.3.2013, S. 55.
 
 Eisenbahnverordnung
 
-Art. 853
+Art. 856
 
 742.141.1
 
@@ -600,13 +619,13 @@ stellen und jede notwendige Auskunft erteilen.
 7 Das BAV erlässt für Eisenbahnanlagen Richtlinien über Art, Beschaffenheit, Inhalt
 
 und Anzahl der einzureichenden Unterlagen.
-Art. 8a54
+Art. 8a57
 
 Sicherheitsnachweis
 
 1 Der Sicherheitsnachweis nach Artikel 18w Absatz 2 EBG ist durch Fachleute zu
 
-erstellen und durch diese zu unterzeichnen.55
+erstellen und durch diese zu unterzeichnen.58
 2 Das BAV prüft die Vollständigkeit des Sicherheitsnachweises. Zudem prüft es
 
 anhand des Sicherheitsnachweises, ob die im Sicherheitsbericht aufgezeigten Massnahmen umgesetzt sind.
@@ -617,12 +636,12 @@ selbst vornimmt.
 
 durch Sachverständige. Es verzichtet insbesondere dann auf solche Prüfungen, wenn
 sie nicht dazu beitragen können, Fehler mit Auswirkungen auf die Sicherheit zu
-vermeiden.56
+vermeiden.59
 
-53
-54
-55
 56
+57
+58
+59
 
 Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1659).
@@ -636,7 +655,7 @@ Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 9
 
 742.141.1
-Art. 8b57
+Art. 8b60
 
 Eisenbahnen
 
@@ -655,17 +674,18 @@ dabei sind alle sicherheitsrelevanten Aspekte des Fahrzeugs oder der Eisenbahnan
 
 rung (Art. 8c Abs. 1) handelt, mit welchen Massnahmen den Risiken begegnet und
 wie sichergestellt werden kann, dass das geplante Vorhaben den Vorschriften entsprechen wird und der Sicherheitsnachweis (Art. 8a) erbracht werden kann.
-Art. 8c58
+Art. 8c61
 
 Signifikante Änderungen
 
-1 Bei innovativen oder komplexen Vorhaben mit hoher Sicherheitsrelevanz (signifi-
+1 Bei innovativen oder komplexen Vorhaben mit hoher Sicherheitsrelevanz (signi-
 
-kanten Änderungen) muss das Eisenbahnunternehmen das Risikomanagementverfahren nach Anhang I der Verordnung (EG) Nr. 352/200959 durchführen.
+fikanten Änderungen) muss das Eisenbahnunternehmen das Risikomanagementverfahren nach Anhang I der Verordnung (EG) Nr. 352/200962, ausgenommen die
+Nummern 2.5.1 und 2.5.4–2.5.7, und nach dem Anhang der Durchführungsverordnung (EU) 2015/113663 durchführen.64
 2 Die ordnungsgemässe Anwendung des Risikomanagementverfahrens sowie dessen
 
 Ergebnisse sind von einer Risikobewertungsstelle in einem Sicherheitsbewertungsbericht zu beurteilen.
-Art. 8d60
+Art. 8d65
 
 Überprüfung durch das BAV
 
@@ -674,7 +694,34 @@ Art. 8d60
 Sicherheitsbericht und gegebenenfalls den Sicherheitsbewertungsbericht vorlegen.
 2 Das BAV überprüft die Berichte risikoorientiert mit Stichproben.
 
-Art. 961
+60
+61
+62
+63
+
+64
+65
+
+10
+
+Eingefügt durch Ziff. I der V vom 16. Juni 2003 (AS 2003 2482). Fassung gemäss Ziff. I
+der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1659).
+Eingefügt durch Ziff. I der V vom 16. Juni 2003 (AS 2003 2482). Fassung gemäss Ziff. I
+der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1659).
+Siehe Fussnote zu Art. 5g.
+Durchführungsverordnung (EU) 2015/1136 der Kommission vom 13. Juli 2015 zur
+Änderung der Durchführungsverordnung (EU) Nr. 402/2013 über die gemeinsame Sicherheitsmethode für die Evaluierung und Bewertung von Risiken, Fassung gemäss AB1. L
+185 vom 14.7.2015, S. 6.
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016
+(AS 2015 4961).
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1659).
+
+Eisenbahnverordnung
+
+Art. 966
+
+742.141.1
 
 Überwachung
 
@@ -688,32 +735,8 @@ verlangen, soweit dies für seine Aufsichtstätigkeit erforderlich ist.
 
 3 Nach sicherheitsrelevanten Ereignissen kann es im Rahmen seiner Aufsichtstätig-
 
-keit technisch-betriebliche Abklärungen zu den Ursachen und Umständen durchfüh-
-
-57
-58
-59
-60
-61
-
-10
-
-Eingefügt durch Ziff. I der V vom 16. Juni 2003 (AS 2003 2482). Fassung gemäss Ziff. I
-der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1659).
-Eingefügt durch Ziff. I der V vom 16. Juni 2003 (AS 2003 2482). Fassung gemäss Ziff. I
-der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1659).
-Siehe Fussnote zu Art. 5g.
-Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1659).
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-
-Eisenbahnverordnung
-
-742.141.1
-
-ren oder anordnen. Vorbehalten bleibt die Zuständigkeit der Unfalluntersuchungsstelle nach Artikel 15a EBG.
-Art. 1062
+keit technisch-betriebliche Abklärungen zu den Ursachen und Umständen durchführen oder anordnen. Vorbehalten bleibt die Zuständigkeit der Unfalluntersuchungsstelle nach Artikel 15a EBG.
+Art. 1067
 
 Verantwortlichkeiten
 
@@ -727,7 +750,9 @@ müssen bestehende Bauten, Anlagen und Fahrzeuge neuen Erkenntnissen,
 veränderten Rahmenbedingungen oder geänderten Vorschriften anpassen, soweit es
 die Sicherheit zwingend erfordert.
 
-3 Sie sorgen für einen energieeffizienten Betrieb.
+3 Sie sorgen für eine energieoptimierte Auslegung ihrer Bauten, Anlagen und Fahr-
+
+zeuge sowie für einen energieeffizienten Betrieb.68
 4 Bei elektrischen Anlagen tritt der Betriebsinhaber nach Artikel 46 an die Stelle des
 
 Eisenbahnunternehmens.
@@ -736,16 +761,42 @@ Art. 11
 Betriebsorganisation
 
 Betriebsorganisation und Personalbestand der Bahnunternehmen müssen den Eigenheiten der Bahn sowie dem technischen Stand der Anlagen und Fahrzeuge entsprechen und die Instandhaltung gewährleisten.
-Art. 11a63
+Art. 11a69
 
 Fahrdienstvorschriften
 
-1 Das BAV erlässt die schweizerischen Fahrdienstvorschriften.
+1 Das
+
+BAV erlässt die schweizerischen Fahrdienstvorschriften. Es berücksichtigt
+dabei auch die anschlussgleisspezifischen Anforderungen.70
+
 2 Es kann zur Erleichterung des grenzüberschreitenden Verkehrs auf kurzen, grenz-
 
 nahen Strecken die Fahrdienstvorschriften des angrenzenden Staates für anwendbar
 erklären.
-Art. 1264
+66
+67
+68
+69
+70
+
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016
+(AS 2015 4961).
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 1083).
+Fassung gemäss Anhang Ziff. II 5 der Gütertransportverordnung vom 25. Mai 2016, in
+Kraft seit 1. Juli 2016 (AS 2016 1859).
+
+11
+
+742.141.1
+Art. 1271
+
+Eisenbahnen
 
 Betriebsvorschriften
 
@@ -756,29 +807,9 @@ Benutzerfreundlichkeit.
 2 Sie stellen die Betriebsvorschriften frühzeitig, in der Regel drei Monate vor der
 
 beabsichtigten Inkraftsetzung, dem BAV als Grundlage für dessen Aufsichtstätigkeit
-zur Verfügung.65 Betriebsvorschriften, die von den vom BAV gestützt auf Artikel 17
+zur Verfügung.72 Betriebsvorschriften, die von den vom BAV gestützt auf Artikel 17
 Absatz 3 EBG erlassenen Fahrdienstvorschriften abweichen, sind mindestens drei
 Monate vor der beabsichtigten Inkraftsetzung dem BAV zur Genehmigung zu unterbreiten.
-62
-63
-64
-65
-
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 1083).
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1659).
-
-11
-
-742.141.1
-
-Eisenbahnen
-
 3 Die Eisenbahnunternehmen sorgen dafür, dass die notwendigen Unterlagen den
 
 Anwenderinnen und Anwendern zur Verfügung stehen.
@@ -826,7 +857,7 @@ zur elektromagnetischen Verträglichkeit.
 5 Das BAV sorgt für möglichst einheitliche Betriebsvorschriften für den Betrieb der
 
 Eisenbahn.
-Art. 12a66
+Art. 12a73
 
 Technisch-betriebliche Empfehlungen
 
@@ -835,8 +866,24 @@ Benützung der Infrastruktur. Die Empfehlungen dienen dazu, Betriebsstörungen z
 minimieren und die Netzbenutzerinnen auf mögliche Schadenfälle aufmerksam zu
 machen. Sie enthalten insbesondere Hinweise:
 a.
+71
+72
+73
+
+12
 
 zur Traktion auf grossen bzw. langen Steigungen;
+
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1659).
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 1083).
+
+Eisenbahnverordnung
+
+742.141.1
 
 b.
 
@@ -850,7 +897,7 @@ d.
 
 zum Schutz der Güter gegen Ladungsverschiebung und Beschädigung.
 
-Art. 12b67
+Art. 12b74
 
 Datenbearbeitung durch das BAV
 
@@ -860,24 +907,9 @@ streckenbezogene Daten nach Anhang 3 verlangen.
 2 Diese Daten dürfen auch für Studien und Statistiken verwendet und dafür auch an
 
 andere Stellen des Bundes oder der Kantone weitergegeben werden.
-
-66
-67
-
-12
-
-Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 1083).
-Eingefügt durch Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft
-seit 1. Jan. 2010 (AS 2009 5959).
-
-Eisenbahnverordnung
-
 Art. 13
 
-742.141.1
-
-Instandhaltungsgrundsätze68
+Instandhaltungsgrundsätze75
 
 1 Instandhaltung und Erneuerung müssen den für die Betriebssicherheit erforder-
 
@@ -895,7 +927,7 @@ die Verantwortlichen jederzeit den Zustand der Bauten, Anlagen und Fahrzeuge üb
 3 Die Instandhaltung ist zu planen und durch Arbeitsabläufe und -anweisungen zu
 
 regeln.
-Art. 1469
+Art. 1476
 
 Personal für Planung, Bau, Betrieb und Instandhaltung
 
@@ -915,7 +947,23 @@ kenntnisse und Gesundheitszustand des Personals periodisch zu überprüfen.
 4 Die Eisenbahnunternehmen ernennen für die Leitung von Betrieb und Instandhal-
 
 tung mindestens eine verantwortliche Person sowie eine Stellvertretung.
+74
+75
+76
+
+Eingefügt durch Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft
+seit 1. Jan. 2010 (AS 2009 5959).
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+
+13
+
+742.141.1
 Art. 15
+
+Eisenbahnen
 
 Meldungen über Betrieb und Instandhaltung
 
@@ -923,30 +971,12 @@ Meldungen über Betrieb und Instandhaltung
 
 Anlagen und Fahrzeuge. Das Eidgenössische Departement für Umwelt, Verkehr,
 Energie und Kommunikation (UVEK) bestimmt, welche Meldungen sie dem BAV
-periodisch übermitteln müssen.70
-
-68
-69
-70
-
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-Fassung gemäss Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft
-seit 1. Jan. 2010 (AS 2009 5959).
-
-13
-
-742.141.1
-
-Eisenbahnen
-
+periodisch übermitteln müssen.77
 1bis Die Bahnunternehmen orientieren die für die Aufsicht über die amtliche Vermessung zuständige kantonale Stelle innert 30 Tagen über Veränderungen, die eine
-Nachführung der amtlichen Vermessung notwendig machen.71
-2 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200072.73
+Nachführung der amtlichen Vermessung notwendig machen.78
+2 Im Übrigen gilt die Verordnung vom 17. Dezember 201479 über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen.80
 
-1a. Kapitel:74 Interoperabilität
+1a. Kapitel:81 Interoperabilität
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 15a
 
@@ -960,11 +990,7 @@ a.
 
 normalspurigen Strecken, soweit diese nicht in Anhang 5 aufgeführt sind (interoperable Strecken);
 
-b.
-
-auf den interoperablen Strecken eingesetzten Fahrzeuge, ausgenommen
-Dienstfahrzeuge.
-
+b.82 auf den interoperablen Strecken eingesetzten Fahrzeuge, ausgenommen Spezialfahrzeuge (Art. 56–58).
 2 Auf den interoperablen Strecken ausserhalb des interoperablen Hauptnetzes nach
 
 Anhang 6 muss die Einhaltung der technischen Spezifikationen Interoperabilität
@@ -976,7 +1002,33 @@ Richtlinien über den Nachweis.
 es für die Herstellung der Interoperabilität erforderlich ist, verfügt das
 BAV, bis wann welche Strecken und Fahrzeuge bestimmten Anforderungen der TSI
 entsprechen müssen.
+
+77
+78
+79
+80
+81
+82
+
+14
+
+Fassung gemäss Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft
+seit 1. Jan. 2010 (AS 2009 5959).
+Eingefügt durch Anhang Ziff. 3 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2745).
+SR 742.161
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016
+(AS 2015 4961).
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1659).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016
+(AS 2015 4961).
+
+Eisenbahnverordnung
+
 Art. 15b
+
+742.141.1
 
 Grundlegende Anforderungen,
 technische Ausführungsbestimmungen
@@ -986,35 +1038,11 @@ technische Ausführungsbestimmungen
 
 grundlegenden Anforderungen an das Eisenbahnsystem, Teilsysteme und
 Interoperabilitätskomponenten einschliesslich der Schnittstellen richten sich nach
-Anhang III der Richtlinie 2008/57/EG75.
+Anhang III der Richtlinie 2008/57/EG83.
 
 2 Als technische Ausführungsbestimmungen gelten die in Anhang 7 aufgeführten
 
 TSI.
-71
-72
-
-73
-74
-75
-
-14
-
-Eingefügt durch Anhang Ziff. 3 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2745).
-[AS 2000 2103, 2006 4705 Ziff. II 68, 2011 4573 Art. 2 Bst. b 4575. AS 2015 215 Art. 52
-Ziff. 2]. Siehe heute: die V vom 17. Dezember 2014 über die Sicherheitsuntersuchung von
-Zwischenfällen im Verkehrswesen (SR 742.161).
-Fassung gemäss Anhang Ziff. II 2 der Unfalluntersungsverordnung vom 28. Juni 2000,
-in Kraft seit 1. Okt. 2000 (AS 2000 2103).
-Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1659).
-Siehe Fussnote zu Art. 7 Abs. 4.
-
-Eisenbahnverordnung
-
-742.141.1
-
 3 Soweit keine Sonderfälle vorliegen oder Abweichungen von TSI bewilligt wurden,
 
 gehen die TSI den übrigen Bestimmungen der EBV vor.
@@ -1025,7 +1053,7 @@ Inbetriebnahme von Teilsystemen
 
 Neue Teilsysteme der Bereiche Infrastruktur, Energie, Zugsteuerung, Zugsicherung,
 Signalgebung und Fahrzeuge (strukturelle Teilsysteme nach Anhang II der Richtlinie
-2008/57/EG76), dürfen nur in Betrieb genommen werden, wenn das BAV eine Betriebsbewilligung für die Eisenbahnanlage oder das Fahrzeug erteilt hat, deren oder
+2008/57/EG84), dürfen nur in Betrieb genommen werden, wenn das BAV eine Betriebsbewilligung für die Eisenbahnanlage oder das Fahrzeug erteilt hat, deren oder
 dessen Bestandteil sie sind.
 Art. 15d
 
@@ -1040,7 +1068,7 @@ Abweichungen von den TSI
 
 1 Die Einhaltung der TSI ist bei Neubauten, Änderungen und Erneuerungen insoweit
 
-erforderlich, als kein Ausnahmegrund nach Artikel 9 der Richtlinie 2008/57/EG77
+erforderlich, als kein Ausnahmegrund nach Artikel 9 der Richtlinie 2008/57/EG85
 vorliegt.
 2 Das BAV kann auf Gesuch hin Abweichungen von bestimmten Anforderungen der
 
@@ -1055,34 +1083,28 @@ enthalten.
 
 wenn deren Einhaltung nicht für den Einsatz auf interoperablen Strecken erforderlich
 ist und der Gesuchsteller den Nachweis nach Artikel 5 Absatz 2 erbringt.
+
+83
+84
+85
+
+Siehe Fussnote zu Art. 7 Abs. 4.
+Siehe Fussnote zu Art. 7 Abs. 4.
+Siehe Fussnote zu Art. 7 Abs. 4.
+
+15
+
+742.141.1
 Art. 15f
+
+Eisenbahnen
 
 Infrastrukturregister
 (Art. 23l EBG)
 
 1 Das BAV führt ein Register mit den für das Befahren der Infrastruktur erforder-
 
-lichen Informationen, das den Anforderungen des Anhangs zum Durchführungsbeschluss 2014/880/EU78 entspricht (Infrastrukturregister).79
-76
-77
-78
-
-79
-
-Siehe Fussnote zu Art. 7 Abs. 4.
-Siehe Fussnote zu Art. 7 Abs. 4.
-Durchführungsbeschluss 2014/880/EU der Kommission vom 26. Nov. 2014 zu gemeinsamen Spezifikationen für das Eisenbahn-Infrastrukturregister und zur Aufhebung des
-Durchführungsbeschlusses 2011/633/EU der Kommission, Fassung gemäss ABl. L 356
-vom 12.12.2014, S 489.
-Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4961).
-
-15
-
-742.141.1
-
-Eisenbahnen
-
+lichen Informationen, das den Anforderungen des Anhangs zum Durchführungsbeschluss 2014/880/EU86 entspricht (Infrastrukturregister).87
 2 Die
 
 Infrastrukturbetreiberinnen müssen die für den Netzzugang erforderlichen
@@ -1099,7 +1121,7 @@ Europäisches Register genehmigter Fahrzeugtypen
 1 Das
 
 BAV teilt dem Europäischen Register genehmigter Fahrzeugtypen die in
-Anhang II des Durchführungsbeschlusses 2011/665/EU80 genannten Daten innert der
+Anhang II des Durchführungsbeschlusses 2011/665/EU88 genannten Daten innert der
 in dessen Anhang I genannten Fristen mit.
 
 2 Das Register ist für die nationalen Sicherheitsbehörden und die Europäische Eisen-
@@ -1132,8 +1154,22 @@ Sicherheitsnachweis
 
 konformität des Vorhabens folgende Unterlagen einreichen:
 a.
+86
+
+87
+88
+
+16
 
 Konformitätsbescheinigungen;
+Durchführungsbeschluss 2014/880/EU der Kommission vom 26. Nov. 2014 zu gemeinsamen Spezifikationen für das Eisenbahn-Infrastrukturregister und zur Aufhebung des
+Durchführungsbeschlusses 2011/633/EU der Kommission, Fassung gemäss ABl. L 356
+vom 12.12.2014, S 489.
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4961).
+Durchführungsbeschluss 2011/655/EU der Kommission vom 4. Okt. 2011 über das Europäische Register genehmigter Schienenfahrzeugtypen, ABl. L 264 vom 8.10.2011, S. 32.
+
+Eisenbahnverordnung
 
 b.
 
@@ -1143,29 +1179,20 @@ c.
 
 Nachweis der vorschriftskonformen Ausführung.
 
+742.141.1
+
 2 Das BAV kann weitere Unterlagen zum Nachweis der Einhaltung der Vorschriften
 
 verlangen.
-
-80
-
-16
-
-Durchführungsbeschluss 2011/655/EU der Kommission vom 4. Okt. 2011 über das Europäische Register genehmigter Schienenfahrzeugtypen, ABl. L 264 vom 8.10.2011, S. 32.
-
-Eisenbahnverordnung
-
 Art. 15j
-
-742.141.1
 
 Konformitätsbewertung
 (Art. 23j EBG)
 
 1 Die Konformitätsbewertung von Interoperabilitätskomponenten richtet sich nach
 
-Artikel 13 der Richtlinie 2008/57/EG81, nach den TSI sowie nach Artikel 5 und
-Anhang I des Beschlusses 2010/713/EU82.
+Artikel 13 der Richtlinie 2008/57/EG89, nach den TSI sowie nach Artikel 5 und
+Anhang I des Beschlusses 2010/713/EU90.
 2 Die Konformitätsbewertung von Teilsystemen richtet sich nach Artikel 18 und
 
 Anhang VI der Richtlinie 2008/57/EG, nach den TSI sowie nach Artikel 6 und
@@ -1210,12 +1237,8 @@ nationalen Vorschriften
 
 strukturelle Teilsystem erforderlich, das sich auf den Strecken des interoperablen
 Hauptnetzes nach Anhang 6 befindet oder hierauf eingesetzt wird.
-2 Sie bescheinigt die Übereinstimmung des Teilsystems und seiner Schnittstellen mit
-
-den grundlegenden Anforderungen, soweit diese durch notifizierte nationale Vorschriften konkretisiert sind.
-
-81
-82
+89
+90
 
 Siehe Fussnote zu Art. 7 Abs. 4.
 Beschluss 2010/713/EU der Kommission vom 9. Nov. 2010 über Module für die Verfahren der Konformitäts- und Gebrauchstauglichkeitsbewertung sowie der EG-Prüfung, die
@@ -1225,9 +1248,13 @@ L 319 vom 4.12.2010, S. 1.
 17
 
 742.141.1
-Art. 15m
 
 Eisenbahnen
+
+2 Sie bescheinigt die Übereinstimmung des Teilsystems und seiner Schnittstellen mit
+
+den grundlegenden Anforderungen, soweit diese durch notifizierte nationale Vorschriften konkretisiert sind.
+Art. 15m
 
 Prüfberichte Sachverständiger
 
@@ -1272,7 +1299,7 @@ sicher betrieben werden kann.
 chen:
 a.
 
-für strukturelle Teilsysteme nach Anhang II Ziffer 1 Buchstabe a der Richtlinie 2008/57/EG83: EG-Prüferklärungen nach Anhang V der Richtlinie
+für strukturelle Teilsysteme nach Anhang II Ziffer 1 Buchstabe a der Richtlinie 2008/57/EG91: EG-Prüferklärungen nach Anhang V der Richtlinie
 2008/57/EG;
 
 b.
@@ -1294,15 +1321,8 @@ durch TSI spezifiziert sind.
 
 Fahrzeugen, für die ergänzende nationale Bestimmungen gelten, wird die
 Einhaltung der TSI sowie übereinstimmender nationaler Anforderungen nicht überprüft, soweit dies aus der ausländischen Betriebsbewilligung hervorgeht.
-Art. 15p
 
-Prüfungen des BAV
-
-1 Das BAV überprüft, ob der Gesuchsteller alle für den Sicherheitsnachweis erfor-
-
-derlichen Dokumente eingereicht hat. Es prüft insbesondere, ob:
-
-83
+91
 
 18
 
@@ -1310,8 +1330,15 @@ Siehe Fussnote zu Art. 7 Abs. 4.
 
 Eisenbahnverordnung
 
+Art. 15p
+
 742.141.1
 
+Prüfungen des BAV
+
+1 Das BAV überprüft, ob der Gesuchsteller alle für den Sicherheitsnachweis erfor-
+
+derlichen Dokumente eingereicht hat. Es prüft insbesondere, ob:
 a.
 
 die Einhaltung der grundlegenden Anforderungen einschliesslich aller TSI
@@ -1360,31 +1387,31 @@ entscheidet über die Einsprache innerhalb von zwei Monaten.
 3 Entscheidet das BAV nicht innerhalb von fünf Monaten nach Eingang über ein
 vom Gesuchsteller für vollständig erklärtes Gesuch um Erteilung einer Betriebsbewilligung für ein Fahrzeug, so darf es der Gesuchsteller danach in Betrieb nehmen.
 
-1b. Kapitel:84 Unabhängige Prüfstellen
+1b. Kapitel:92 Unabhängige Prüfstellen
 1. Abschnitt: Benannte Stellen
 Art. 15r
 
 Anforderungen
 
 Benannte Stellen müssen für den betreffenden Fachbereich:
-a.
 
-84
-85
-
-nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199685 akkreditiert sein und gegen die Folgen der Haftpflicht eine Versicherung nachweisen; oder
+92
 
 Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1659).
-SR 946.512
 
 19
 
 742.141.1
-b.
 
 Eisenbahnen
+
+a.
+
+nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
+199693 akkreditiert sein und gegen die Folgen der Haftpflicht eine Versicherung nachweisen; oder
+
+b.
 
 von der Schweiz im Rahmen eines internationalen Abkommens anerkannt
 sein und eine auch in der Schweiz gültige Versicherung gegen die Folgen der
@@ -1394,9 +1421,9 @@ Art. 15s
 
 Rechte und Pflichten
 
-1 Die benannten Stellen haben die in Anhang VI der Richtlinie 2008/57/EG86, in den
+1 Die benannten Stellen haben die in Anhang VI der Richtlinie 2008/57/EG94, in den
 
-TSI sowie im Beschluss 2010/713/EU87 vorgesehenen Rechte und Pflichten.
+TSI sowie im Beschluss 2010/713/EU95 vorgesehenen Rechte und Pflichten.
 2 Insbesondere unterrichten sie das BAV in den vorgesehenen Fällen unverzüglich
 
 über die Einschränkung, Aussetzung, Aufhebung und Verweigerung der Erteilung
@@ -1418,7 +1445,7 @@ der Sicherheitsrelevanz des zu prüfenden Vorhabens angemessen sind.
 objekte selbst realisiert oder begutachtet haben.
 3 Für Risikobewertungsstellen gelten zudem die in Anhang II Ziffern 3 und 4 der
 
-Verordnung (EG) Nr. 352/200988 genannten Anforderungen.
+Verordnung (EG) Nr. 352/200996 genannten Anforderungen.
 Art. 15u
 
 Unabhängigkeit
@@ -1430,27 +1457,27 @@ Personen ausüben, dürfen sich nicht vorher in anderer Funktion mit dem Bewilli
 
 sie diesbezüglich weder Weisungen unterworfen sein, noch darf ihre Vergütung vom
 Ergebnis abhängig sein.
-3 Für Risikobewertungsstellen gelten zudem die in Anhang II Ziffern 1, 2 und 5 der
 
-Verordnung (EG) Nr. 352/200989 genannten Anforderungen.
-
-86
-87
-88
-89
+93
+94
+95
+96
 
 20
 
+SR 946.512
 Siehe Fussnote zu Art. 7 Abs. 4.
 Siehe Fussnote zu Art. 15j Abs. 1.
-Siehe Fussnote zu Art. 5g.
 Siehe Fussnote zu Art. 5g.
 
 Eisenbahnverordnung
 
-Art. 15v
-
 742.141.1
+
+3 Für Risikobewertungsstellen gelten zudem die in Anhang II Ziffern 1, 2 und 5 der
+
+Verordnung (EG) Nr. 352/200997 genannten Anforderungen.
+Art. 15v
 
 Anerkennung
 
@@ -1506,18 +1533,20 @@ Prüfungen
 Das BAV überprüft projektspezifisch:
 a.
 
+97
+
 bei nicht anerkannten Stellen nach Artikel 15t, ob sie die fachlichen Anforderungen erfüllen;
-
-b.
-
-bei anerkannten Stellen nach Artikel 15t, ob die Anerkennung den konkreten
-Prüfungsauftrag umfasst;
+Siehe Fussnote zu Art. 5g.
 
 21
 
 742.141.1
+b.
 
 Eisenbahnen
+
+bei anerkannten Stellen nach Artikel 15t, ob die Anerkennung den konkreten
+Prüfungsauftrag umfasst;
 
 c.
 
@@ -1527,7 +1556,7 @@ d.
 
 risikoorientiert mit Stichproben Sicherheitsbewertungsberichte, Konformitätsbescheinigungen anerkannter Stellen und Prüfberichte Sachverständiger.
 
-2. Kapitel: Bauten und Anlagen90
+2. Kapitel: Bauten und Anlagen98
 1. Abschnitt: Geometrische Gestaltung der Fahrbahn
 Art. 16
 
@@ -1559,20 +1588,15 @@ Raum und die Sicherheitsräume.
 2 Die Grenzlinie fester Anlagen wird anhand einer ideellen, vom BAV im Einver-
 
 nehmen mit den Eisenbahnen festzulegenden Bezugslinie gemäss Anhang 1 bestimmt. In den von der Grenzlinie fester Anlagen umschriebenen Raum dürfen keine
-festen Gegenstände hineinragen.91
+festen Gegenstände hineinragen.99
 3 Sicherheitsräume sind Fensterbereich, Dienstweg, Schlupfweg, Raum für Reisende
 
 in Stationen und elektrische Sicherheitsräume. Weitere Räume, zum Beispiel für
 Instandhaltung, Schneeräumung, Sendungen mit Lademassüberschreitungen, Sicht
 auf Signale und weitere betriebliche Bedürfnisse, sind im Einzelfall festzulegen.
-4 Die
 
-Bahnen bestimmen für zusammenhängende Teile des Eisenbahnnetzes die
-Grenzlinie fester Anlagen und das Lichtraumprofil und unterbreiten sie dem BAV
-zur Genehmigung.
-
-90
-91
+98
+99
 
 22
 
@@ -1583,9 +1607,14 @@ Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
 
 Eisenbahnverordnung
 
-Art. 19
-
 742.141.1
+
+4 Die
+
+Bahnen bestimmen für zusammenhängende Teile des Eisenbahnnetzes die
+Grenzlinie fester Anlagen und das Lichtraumprofil und unterbreiten sie dem BAV
+zur Genehmigung.
+Art. 19
 
 Parallelgleise auf offener Strecke
 
@@ -1612,17 +1641,17 @@ muss.
 
 Art. 21
 
-Abstände auf Perrons92
+Abstände auf Perrons100
 
 1 Auf Perrons sind Stützen, Masten und dergleichen so zu stellen, dass der Personen-
 
-verkehr sowie der Gepäck- und der Postumlad möglichst wenig behindert werden.93
+verkehr sowie der Gepäck- und der Postumlad möglichst wenig behindert werden.101
 2 Wo regelmässig ein- und ausgestiegen wird, ist zwischen längeren Hindernissen
 
 und der Grenzlinie fester Anlagen ein Raum für Reisende vorzusehen.
 3 Der Abstand zwischen der Perronkante und der Grenzlinie fester Anlagen soll
 
-möglichst klein gehalten sein.94
+möglichst klein gehalten sein.102
 Art. 22
 
 Sicherheitszeichen
@@ -1638,38 +1667,35 @@ Abstände von Strassen
 
 Strassen zwischen dem Rand des nächsten Fahrstreifens und der nächsten Gleisachse
 genügend Abstand einzuhalten.
-2 …95
-3 Das Bahntrassee muss gegenüber einer parallel verlaufenden Strasse sichtbar abge-
 
-grenzt sein.
-92
-93
-94
-95
+100
 
 Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 1083).
-Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
+101 Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 1083).
-Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
+102 Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 1083).
-Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Juli 2010
-(AS 2009 5991).
 
 23
 
 742.141.1
-Art. 24
 
 Eisenbahnen
+
+2 …103
+3 Das Bahntrassee muss gegenüber einer parallel verlaufenden Strasse sichtbar abge-
+
+grenzt sein.
+Art. 24
 
 Freihalten des Bahntrassees
 
 Neben dem Bahntrassee dürfen keine Bäume, Stangen oder Konstruktionen stehen,
 die dem Wind und den Witterungseinflüssen nicht genügend Widerstand leisten und
-auf die Eisenbahnanlage96 stürzen könnten.
+auf die Eisenbahnanlage104 stürzen könnten.
 
-3. Abschnitt: Unterbau, Kunstbauten und Schutzeinrichtungen97
+3. Abschnitt: Unterbau, Kunstbauten und Schutzeinrichtungen105
 Art. 25
 
 Unterbau
@@ -1691,7 +1717,7 @@ seren Schaden an den Haupttragelementen aufnehmen können.
 3 Die Gleisbettung auf der Brücke ist derjenigen der anschliessenden Strecke anzu-
 
 gleichen.
-Art. 2798
+Art. 27106
 
 Bauten an, über und unter der Eisenbahn
 
@@ -1702,6 +1728,24 @@ Gefahren entgleister und abkommender Schienenfahrzeuge aufweisen.
 2 Erhöht sich das Anprallrisiko für eine bestehende Baute durch Änderung der Ei-
 
 senbahninfrastruktur oder des Eisenbahnbetriebs erheblich, so muss das Eisenbahnunternehmen für einen angemessenen Schutz sorgen.
+
+103
+
+Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Juli 2010
+(AS 2009 5991).
+104 Ausdruck gemäss Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in
+Kraft seit 1. Jan. 2010 (AS 2009 5959). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+105 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5991).
+106 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5991).
+
+24
+
+Eisenbahnverordnung
+
+742.141.1
+
 3 Erhöht sich das Anprallrisiko für eine bestehende Baute durch Änderung der Baute
 oder ihrer Nutzung erheblich, so muss der Eigentümer für einen angemessenen
 Schutz sorgen.
@@ -1710,32 +1754,18 @@ Schutz sorgen.
 auf das Eisenbahntrassee geraten können, muss der Eigentümer der Strassen- oder
 Eisenbahnanlage, der die Gefahr verursacht, für geeignete Schutzeinrichtungen
 sorgen.
-96
-
-97
-98
-
-24
-
-Ausdruck gemäss Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in
-Kraft seit 1. Jan. 2010 (AS 2009 5959). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
-
-Eisenbahnverordnung
-
-742.141.1
-
 5 Rohrleitungsanlagen an, über und unter der Eisenbahn sind so zu erstellen, dass
 
 statische, dynamische, elektrische oder elektrochemische Einwirkungen die Sicherheit der Eisenbahn nicht beeinträchtigen.
-Art. 28
+Art. 28107
 
-Tunnel und Galerien
+Tunnel, andere unterirdische Eisenbahnanlagen und Galerien
 
-In Tunneln und Galerien sind in regelmässigen Abständen Schutznischen für das
+1 In Tunneln, anderen unterirdischen Eisenbahnanlagen und Galerien sind spezifi-
+
+sche Massnahmen zur Rettung von Personen zu treffen.
+2 In Tunneln und Galerien sind in regelmässigen Abständen Schutznischen für das
+
 Personal anzubringen und gut sichtbar zu kennzeichnen. Es darf darauf verzichtet
 werden, wenn die Sicherheit des Personals mit anderen Massnahmen gewährleistet
 ist.
@@ -1744,23 +1774,40 @@ Art. 29
 Schutzmassnahmen gegen elektrische Einflüsse
 
 Es sind geeignete Schutzmassnahmen gegen die Gefahren und schädigenden Einflüsse des elektrischen Stromes zu treffen.
-Art. 3099
+Art. 30108
 
 4. Abschnitt: Oberbau
-Art. 31100
+Art. 31109
 
 Gleisbau und -material
 
-Das UVEK101 bezeichnet die Reglemente, Normalien und Pflichtenhefte, die für das
+Das UVEK110 bezeichnet die Reglemente, Normalien und Pflichtenhefte, die für das
 Oberbaumaterial und dessen Verlegung gelten.
+
+107
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016
+(AS 2015 4961).
+108 Aufgehoben durch Ziff. I der V vom 12. Nov. 2003, mit Wirkung seit 14. Dez. 2003
+(AS 2003 4289).
+109 Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 1083).
+110 Ausdruck gemäss Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in
+Kraft seit 1. Jan. 2010 (AS 2009 5959). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+25
+
+742.141.1
 Art. 32
+
+Eisenbahnen
 
 Weichen
 
 1 Die Weichen müssen eine einwandfreie Führung und einen möglichst ruhigen Lauf
 
 der Räder aller auf der betreffenden Strecke fahrenden Fahrzeuge gewährleisten.
-2 …102
+2 …111
 
 Art. 33
 
@@ -1773,22 +1820,6 @@ Fahrzeuge beeinträchtigen.
 2 Die Zahnstangenstrecken sind so festzulegen, dass in jedem Fall sicher ein- und
 
 ausgefahren sowie angehalten werden kann.
-99
-
-Aufgehoben durch Ziff. I der V vom 12. Nov. 2003, mit Wirkung seit 14. Dez. 2003
-(AS 2003 4289).
-100 Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 1083).
-101 Ausdruck gemäss Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in
-Kraft seit 1. Jan. 2010 (AS 2009 5959). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-102 Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Juli 2010
-(AS 2009 5991).
-
-25
-
-742.141.1
-
-Eisenbahnen
 
 5. Abschnitt: Stationen
 Art. 34
@@ -1803,10 +1834,10 @@ digkeit befahren werden können.
 oder Wagen abgestellt werden, soll nicht grösser als 2 Promille sein.
 3 Die Zugänge zu den Perrons sollen wenn möglich kein Überschreiten der Gleise
 
-erfordern.103
+erfordern.112
 4 Perrons sind so zu gestalten und auszurüsten, dass sie von der Öffentlichkeit sicher
 
-benützt werden können.104
+benützt werden können.113
 5 Die Stationsnamen sind für die Reisenden gut sichtbar anzuschreiben.
 
 Art. 35
@@ -1824,26 +1855,15 @@ räumen auszurüsten.
 2 Den Reisenden soll ein Warteraum zur Verfügung stehen. Bei Strassenbahnen und
 
 Bahnen mit dichter Zugfolge kann darauf verzichtet werden.
-3 Bei der Gestaltung der Stationsbauten sind die Gefahren der Fahrleitungsanlage zu
 
-berücksichtigen.
+111
 
-6. Abschnitt:105 Sicherung und Signalisation von Bahnübergängen
-Art. 37
-Begriff
-Bahnübergänge sind höhengleiche Kreuzungen von Bahngleisen auf unabhängigem
-Bahnkörper mit Strassen oder Wegen.
-Art. 37a
-Verbot
-Auf Streckenabschnitten und in Stationen mit einer zugelassenen Höchstgeschwindigkeit von mehr als 160 km/h sind keine Bahnübergänge zugelassen.
-103
-
-Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 1083).
-104 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Juli 2010
 (AS 2009 5991).
-105 Aufgehoben durch Ziff. I der V vom 25. Nov. 1998 (AS 1999 1083). Fassung gemäss
-Ziff. I der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003 (AS 2003 4289).
+112 Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 1083).
+113 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5991).
 
 26
 
@@ -1851,6 +1871,18 @@ Eisenbahnverordnung
 
 742.141.1
 
+3 Bei der Gestaltung der Stationsbauten sind die Gefahren der Fahrleitungsanlage zu
+
+berücksichtigen.
+
+6. Abschnitt:114 Sicherung und Signalisation von Bahnübergängen
+Art. 37
+Begriff
+Bahnübergänge sind höhengleiche Kreuzungen von Bahngleisen auf unabhängigem
+Bahnkörper mit Strassen oder Wegen.
+Art. 37a
+Verbot
+Auf Streckenabschnitten und in Stationen mit einer zugelassenen Höchstgeschwindigkeit von mehr als 160 km/h sind keine Bahnübergänge zugelassen.
 Art. 37b
 Allgemeines
 1 Bahnübergänge sind entsprechend der Verkehrsbelastung und der Gefahrensituation entweder aufzuheben oder so mit Signalen oder Anlagen auszurüsten, dass sie
@@ -1861,20 +1893,38 @@ Art. 37c
 
 Signale und Anlagen
 
-1 Bahnübergänge sind mit Schranken- oder Halbschrankenanlagen auszurüsten.106
+1 Bahnübergänge sind mit Schranken- oder Halbschrankenanlagen auszurüsten.115
 2 An Bahnübergängen mit Halbschrankenanlagen sind die Trottoirs mit Schlagbäu-
 
 men auszurüsten.
 3 Folgende Ausnahmen von Absatz 1 sind möglich:
 
-a.107 An Bahnübergängen, wo das Anbringen von Schranken- oder Halbschrankenanlagen einen unverhältnismässigen Aufwand erfordern würde und kein
+a.116 An Bahnübergängen, wo das Anbringen von Schranken- oder Halbschrankenanlagen einen unverhältnismässigen Aufwand erfordern würde und kein
 oder nur schwacher Fussgängerverkehr herrscht, können auf der einen Seite
 des Bahntrassees Blinklichtsignale und auf der anderen Seite eine Halbschrankenanlage erstellt werden.
-b.108 An Bahnübergängen mit schwachem Strassenverkehr kann eine Blinklichtsignalanlage oder eine Bedarfsschrankenanlage erstellt werden.
-bbis.109 An Bahnübergängen über eingleisige Strecken mit sehr schwachem Strassenverkehr und genügenden Sichtverhältnissen kann eine Lichtsignalanlage
+b.117 An Bahnübergängen mit schwachem Strassenverkehr kann eine Blinklichtsignalanlage oder eine Bedarfsschrankenanlage erstellt werden.
+
+114
+
+Aufgehoben durch Ziff. I der V vom 25. Nov. 1998 (AS 1999 1083). Fassung gemäss
+Ziff. I der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003 (AS 2003 4289).
+115 Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
+(AS 2014 3169).
+116 Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
+(AS 2014 3169).
+117 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5991).
+
+27
+
+742.141.1
+
+Eisenbahnen
+
+bbis.118 An Bahnübergängen über eingleisige Strecken mit sehr schwachem Strassenverkehr und genügenden Sichtverhältnissen kann eine Lichtsignalanlage
 ohne Schlagbäume mit fehlersicherer Sperrung des Strassenverkehrs erstellt
 werden.
-c.110 An Bahnübergängen können, falls die Sichtverhältnisse genügend sind oder
+c.119 An Bahnübergängen können, falls die Sichtverhältnisse genügend sind oder
 die Schienenfahrzeuge bei zeitweise ungenügenden Sichtverhältnissen
 zweckdienliche Achtungssignale abgeben, Andreaskreuze als einziges Signal
 angebracht werden, sofern:
@@ -1885,34 +1935,11 @@ dieser schwach ist,
 dient (Feldweg), keine bewohnte Liegenschaft erschliesst und aufgrund
 der Signalisation nur einem beschränkten Personenkreis offensteht; die
 Infrastrukturbetreiberin hat diesen Personenkreis zu instruieren.
-106
-107
-108
-109
-110
-
-Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
-(AS 2014 3169).
-Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
-(AS 2014 3169).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
-Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
-
-27
-
-742.141.1
-
-Eisenbahnen
-
-d.111 Werden die Gleise nach den Bestimmungen der Fahrdienstvorschriften über
+d.120 Werden die Gleise nach den Bestimmungen der Fahrdienstvorschriften über
 den Strassenbahnbetrieb befahren, so genügt das Signal «Strassenbahn» nach
-Artikel 10 Absatz 4 der Signalisationsverordnung vom 5. September 1979112.
+Artikel 10 Absatz 4 der Signalisationsverordnung vom 5. September 1979121.
 Dieses ist wenn nötig mit einer Lichtsignalanlage zu ergänzen.
-e.113 Werden die Gleise ausschliesslich für Rangierbewegungen benützt, so müssen weder Signale noch Anlagen erstellt werden, wenn während der Rangierbewegungen der Strassenverkehr durch Betriebspersonal geregelt wird.
+e.122 Werden die Gleise ausschliesslich für Rangierbewegungen benützt, so müssen weder Signale noch Anlagen erstellt werden, wenn während der Rangierbewegungen der Strassenverkehr durch Betriebspersonal geregelt wird.
 4 Anstelle von Blinklichtsignalen können Lichtsignale eingesetzt werden, sofern der
 
 Bahnübergang:
@@ -1923,33 +1950,25 @@ durch Lichtsignale geregelten Verzweigung liegt; oder
 
 b.
 
-beidseits des Bahntrassees mit einer Schranken- oder Bedarfsschrankenanlage versehen ist.114
+beidseits des Bahntrassees mit einer Schranken- oder Bedarfsschrankenanlage versehen ist.123
 
 4bis An Bahnübergängen mit Halbschrankenanlagen dürfen die Blinklichtsignale
-durch Lichtsignale ergänzt werden, sofern der Bahnübergang in einer durch Lichtsignale geregelten Verzweigung liegt.115
-5 …116
-6 Die für die Gewährleistung der Sicherheit am Bahnübergang erforderlichen stras-
+durch Lichtsignale ergänzt werden, sofern der Bahnübergang in einer durch Lichtsignale geregelten Verzweigung liegt.124
 
-senseitigen Vorsignale und Markierungen werden nach der SSV angebracht.
-Art. 37d117
-
-Bahnübergangsanlagen
-
-Für Anlagen zur Steuerung und Überwachung von Bahnübergängen gelten die
-Artikel 38 und 39. Ausgenommen sind Lichtsignalanlagen zur Ergänzung von Bahnübergängen nach Artikel 37c Absatz 3 Buchstabe d.
-Art. 37e118
-
-111
-112
-113
-114
-115
-116
-117
 118
+119
+120
+121
+122
+123
+124
 
 28
 
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5991).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5991).
 Eingefügt durch Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
 (AS 2014 3169).
 SR 741.21
@@ -1959,28 +1978,33 @@ Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
 (AS 2009 5991).
 Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
 (AS 2009 5991).
-Aufgehoben durch Ziff. I der V vom 19. Sept. 2014, mit Wirkung seit 1. Nov. 2014
-(AS 2014 3169).
-Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
-(AS 2014 3169).
-Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Juli 2010
-(AS 2009 5991).
 
 Eisenbahnverordnung
 
-Art. 37f119
-
 742.141.1
+
+5 …125
+6 Die für die Gewährleistung der Sicherheit am Bahnübergang erforderlichen stras-
+
+senseitigen Vorsignale und Markierungen werden nach der SSV angebracht.
+Art. 37d126
+
+Bahnübergangsanlagen
+
+Für Anlagen zur Steuerung und Überwachung von Bahnübergängen gelten die
+Artikel 38 und 39. Ausgenommen sind Lichtsignalanlagen zur Ergänzung von Bahnübergängen nach Artikel 37c Absatz 3 Buchstabe d.
+Art. 37e127
+Art. 37f128
 
 Ersatzmassnahmen bei Aufhebungen von Bahnübergängen
 
 Wird durch die Aufhebung eines Bahnüberganges ein Teil des in den kantonalen
 Plänen enthaltenen Fuss- und Wanderwegnetzes nicht mehr frei begehbar, so richtet
-sich der Ersatz nach Artikel 7 des Bundesgesetzes vom 4. Oktober 1985120 über
+sich der Ersatz nach Artikel 7 des Bundesgesetzes vom 4. Oktober 1985129 über
 Fuss- und Wanderwege (FWG).
 
-7. Abschnitt: Sicherungsanlagen und Telematikanwendungen121
-Art. 38122
+7. Abschnitt: Sicherungsanlagen und Telematikanwendungen130
+Art. 38131
 
 Grundsätze
 
@@ -1994,7 +2018,36 @@ Anwendungen, die in direktem Zusammenhang mit der Sicherheit und der Zuverlässi
 3 Sicherungsanlagen und Telematikanwendungen können sowohl Teile der Infra-
 
 struktur als auch der Fahrzeuge sein. Eigenschaften, Betrieb und Instandhaltung
-dieser Sicherungsanlagen und Telematikanwendungen sind aufeinander abzustimmen.123
+
+125
+126
+127
+128
+129
+130
+131
+
+Aufgehoben durch Ziff. I der V vom 19. Sept. 2014, mit Wirkung seit 1. Nov. 2014
+(AS 2014 3169).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
+(AS 2014 3169).
+Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Juli 2010
+(AS 2009 5991).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
+(AS 2014 3169).
+SR 704
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5991).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5991).
+
+29
+
+742.141.1
+
+Eisenbahnen
+
+dieser Sicherungsanlagen und Telematikanwendungen sind aufeinander abzustimmen.132
 4 Das BAV kann, soweit es dem Ziel der Sicherheit der Eisenbahnen oder anderen
 
 übergeordneten Zielen dient verfügen:
@@ -2006,42 +2059,13 @@ und Telematikanwendungen zum Einsatz kommen;
 b.
 
 inwieweit die Sicherungsanlagen und Telematikanwendungen mit anderen
-Anlagen oder Anwendungen und mit Fahrzeugen kompatibel sein müssen.124
+Anlagen oder Anwendungen und mit Fahrzeugen kompatibel sein müssen.133
 
-Art. 39125
+Art. 39134
 
 Sicherungsanlagen
 
 1 Fahrten auf Gleisanlagen sind mit Sicherungsanlagen zu steuern und zu sichern.
-
-119
-120
-121
-122
-123
-124
-125
-
-Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
-(AS 2014 3169).
-SR 704
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
-
-29
-
-742.141.1
-
-Eisenbahnen
-
 2 Sicherungsanlagen sind so zu planen, zu erstellen, zu betreiben und instand zu
 
 halten, dass die Steuerung und Sicherung der Zugfahrten und Rangierbewegungen
@@ -2089,7 +2113,7 @@ f.
 
 Steuerung und Überwachung von Bahnübergängen.
 
-Art. 40126
+Art. 40135
 
 Zugkontrolleinrichtungen
 
@@ -2097,6 +2121,23 @@ Zugkontrolleinrichtungen
 
 die Fahrzeuge den Anforderungen eines sicheren Betriebs genügen, einsetzen. Diese
 kontrollieren die durchfahrenden Züge auf Unregelmässigkeiten wie Heissläufer,
+132
+
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+133 Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+134 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
+(AS 2009 5991).
+135 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+
+30
+
+Eisenbahnverordnung
+
+742.141.1
+
 Festbremser, Ladeverschiebungen, Überlasten, Profilverletzungen, Brandherde,
 Austritt von Chemikalien und unzulässige Anpresskraft von Stromabnehmern.
 2 Das Erfordernis von Zugkontrolleinrichtungen sowie deren Standorte, Art, Ausbau
@@ -2107,22 +2148,9 @@ und Vernetzung richten sich nach den Gefährdungen, den betrieblichen Verhältni
 und Betrieb ihrer Zugkontrolleinrichtungen. Sie erstellen ein netzweites Konzept und
 unterbreiten es dem BAV zur Genehmigung.
 
-8. Abschnitt: Personenwarnsysteme im Gleisbereich127
-Art. 41128
+8. Abschnitt: Personenwarnsysteme im Gleisbereich136
+Art. 41137
 1 Warnsysteme für Arbeiten im Gleisbereich müssen gewährleisten, dass:
-126
-
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-127 Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5991).
-128 Ursprünglich Art. 44. Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit
-1. Juli 2010 (AS 2009 5991).
-
-30
-
-Eisenbahnverordnung
-
-742.141.1
 
 a.
 
@@ -2134,23 +2162,43 @@ die Sicherheit des Eisenbahnbetriebs im Bereich der Arbeitsstellen nicht beeintr
 
 2 Für mobile Warnsysteme ist eine Betriebsbewilligung des BAV erforderlich.
 
-9. Abschnitt: Elektrische Anlagen129
-Art. 42130
+9. Abschnitt: Elektrische Anlagen138
+Art. 42139
 
 Anforderungen an die Sicherheit
 
-1 Elektrische
+1 Elektrische Anlagen von Eisenbahnen sowie elektrische Teile von Trolleybusanla-
 
-Anlagen von Eisenbahnen sowie elektrische Teile von Trolleybusanlagen und -fahrzeugen (elektrische Anlagen) sind so zu planen, zu bauen, zu
-betreiben und instand zu halten, dass Personen und Sachen bei bestimmungsgemässem Betrieb sowie bei voraussehbaren Störungen vor Gefährdungen geschützt werden. Die elektrischen Anlagen sind in Anhang 4 näher umschrieben.
-
+gen sind so zu planen, zu bauen, zu betreiben und instand zu halten, dass Personen
+und Sachen bei bestimmungsgemässem Betrieb sowie bei voraussehbaren Störungen
+vor Gefährdungen geschützt werden. Die elektrischen Anlagen sind in Anhang 4
+näher umschrieben.140
 2 Es sind alle verhältnismässigen Schutzmassnahmen zur Vermeidung von Gefähr-
 
 dungen zu treffen.
 3 Die sicherheitstechnischen und bahnbetrieblichen Anforderungen gehen anderen,
 
 insbesondere ästhetischen Anforderungen, vor.
-Art. 43131
+
+136
+137
+
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5991).
+Ursprünglich Art. 44. Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit
+1. Juli 2010 (AS 2009 5991).
+138 Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+139 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+140 Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016
+(AS 2015 4961).
+
+31
+
+742.141.1
+Art. 43141
+
+Eisenbahnen
 
 Anforderungen an den Störschutz
 
@@ -2166,7 +2214,7 @@ b.
 ihr Betrieb nicht durch andere elektrotechnische Anlagen und Einrichtungen
 in unzumutbarer Weise gestört wird.
 
-Art. 44132
+Art. 44142
 
 Planung und Bau
 
@@ -2179,23 +2227,6 @@ Bahnstromerzeugungs- und -umformungsanlagen;
 b.
 
 Bahnstromverteilungsanlagen;
-
-129
-
-Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-130 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-131 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-132 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-
-31
-
-742.141.1
-
-Eisenbahnen
 
 c.
 
@@ -2215,9 +2246,9 @@ Schutztechnik und Leittechnikanlagen;
 
 g.
 
-elektrische Teile von Fahrzeugen.
+…143
 
-Art. 45133
+Art. 45144
 
 Arbeiten an elektrischen Anlagen oder in deren Nähe
 
@@ -2231,7 +2262,25 @@ sein.
 3 Bei der Planung und Ausführung der Arbeiten müssen Sicherheitsabstände und
 
 besondere Sicherheitsmassnahmen eingehalten werden.
-Art. 46134
+
+141
+
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+142 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+143 Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Juli 2016
+(AS 2015 4961).
+144 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+
+32
+
+Eisenbahnverordnung
+
+Art. 46145
+
+742.141.1
 
 Betrieb und Instandhaltung der elektrischen Anlagen
 
@@ -2252,78 +2301,40 @@ legt sie dem BAV auf Verlangen vor.
 
 werdenden Dritten die Schutzmassnahmen zur Vermeidung von Gefährdungen fest.
 
-133
-
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-134 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-
-32
-
-Eisenbahnverordnung
-
-742.141.1
-
-3. Kapitel: Fahrzeuge
-1. Abschnitt: Grundlagen des Fahrzeugbaus135
-Art. 47136
+3. Kapitel:146 Fahrzeuge
+1. Abschnitt: Grundlegende Anforderungen
+Art. 47
 
 Belastungsannahmen sowie Begrenzung der Fahrzeuge
 und Ladungen
 
-1 Die Fahrzeuge sind auf den Oberbau, die Bauwerke und die Betriebsverhältnisse
-
-abzustimmen.
+1 Fahrzeuge sind so zu planen, zu erstellen, zu betreiben und instand zu halten, dass
+ein sicherer und zuverlässiger Eisenbahnbetrieb auf der zu befahrenden Infrastruktur
+möglich ist.
 2 Die Begrenzung der Fahrzeuge und Ladungen bestimmt sich nach der Bezugslinie
 
 gemäss Anhang 1.
-3 Die Bezugslinie darf unter Berücksichtigung des in den Ausführungsbestimmungen
 
-definierten Fahrzeugverhaltens in der Regel von keinem Teil der Fahrzeuge und
-Ladungen überschritten werden.
+2. Abschnitt: Interoperable Fahrzeuge
 Art. 48
+1 Interoperable Fahrzeuge sind Fahrzeuge, die auf interoperablen Strecken (Art. 15a
 
-Konstruktionsgrundsätze
+Abs. 1 Bst. a) eingesetzt werden.
+2 Für
 
-1 Werkstoffe, Konstruktion und Abmessungen der Laufwerke müssen den sicheren
+interoperable Fahrzeuge gelten die Bestimmungen des 1a. Kapitels. Ausgenommen sind Spezialfahrzeuge (Art. 56–58).
 
-Lauf der Fahrzeuge gewährleisten.
-2 Die Fahrzeuge müssen federnd auf ihren Achsen ruhen. Bei keinem zulässigen
+3 Das
 
-Belastungszustand darf die Radlastverteilung die Sicherheit vor Entgleisung beeinträchtigen.
-3 Konstruktion, Werkstoffe und Innenausstattung der Wagenkasten sollen grösst-
+BAV veröffentlicht die notifizierten nationalen technischen Vorschriften
+(Art. 23f Abs. 2 EBG).
 
-möglichen Personenschutz und angemessenen Komfort gewähren.
-4 Steuer- und Überwachungseinrichtungen sind wenn möglich so aufzubauen, dass
+145
 
-sich eine Störung im Interesse der Sicherheit bemerkbar macht.
-5 Die Fahrzeuge sind mit geeigneten Zug- und Stossvorrichtungen sowie Angriffs-
-
-punkten für Hebevorrichtungen zu versehen.
-6 Gegen Wärmewirkung und Funkenwurf der Bremsen sind Massnahmen zu treffen.
-7 Für
-
-Dienstfahrzeuge sind unter bestimmten Voraussetzungen Vereinfachungen
-zulässig.
-
-8 Stromabnehmer sind so zu positionieren, dass sie eine möglichst kleine Kurven-
-
-erweiterung im Lichtraumprofil zur Folge haben.137
-9 Die Fahrzeuge sind auf die Sicherungsanlagen und Telematikanwendungen abzu-
-
-stimmen. Die Anforderungen an die auf den Fahrzeugen installierten Sicherungsanlagen und Telematikanwendungen richten sich nach den Artikeln 38 und 39.138
-
-135
-136
-
-Ursprünglich vor Art. 46.
 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
 (AS 2011 6233).
-137 Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
-138 Eingefügt durch Ziff. I der V vom 4. Nov. 2009 (AS 2009 5991). Fassung gemäss Ziff. I
-der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
+146 Ursprünglich vor Art. 46. Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit
+1. Juli 2016 (AS 2015 4961).
 
 33
 
@@ -2331,439 +2342,76 @@ der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
 
 Eisenbahnen
 
-10 Soweit dieses Kapitel keine besonderen Vorschriften enthält, richten sich die
-Anforderungen an die elektrischen Teile von Fahrzeugen nach den Artikeln 42–
-46.139
-
+3. Abschnitt: Nicht interoperable Fahrzeuge
 Art. 49
 
-Bremsen
+Allgemeines
 
-1 Die Bremsen der Eisenbahnfahrzeuge müssen:
+1 Nicht interoperable Fahrzeuge sind Fahrzeuge, die auf nicht interoperablen Stre-
 
-a.
+cken eingesetzt werden.
+2 Normalspurige Fahrzeuge, die nur in einem eng begrenzten Einsatzgebiet wie in
 
-jederzeit das sichere Anhalten der Fahrzeuge gewährleisten;
+einem Bahnhof oder auf einem Anschlussgleis interoperable Strecken befahren,
+können auf Gesuch hin bei Erfüllung der Anforderungen dieses Abschnitts zugelassen werden, soweit diese der Interoperabilität innerhalb des Einsatzgebiets nicht
+entgegenstehen.
+Art. 50
 
-b.
+Elektrische Teile und Systeme
 
-das sichere Fahren mit der zulässigen Geschwindigkeit erlauben;
+1 Elektrische Teile und Systeme von Fahrzeugen sind so zu planen, zu bauen, zu
 
-c.
+betreiben und instand zu halten, dass Personen und Sachen bei bestimmungsgemässem Betrieb sowie bei voraussehbaren Störungen vor Gefährdungen geschützt werden.
+2 Triebfahrzeuge und Steuerwagen sind mit einer Sicherheitssteuerung auszurüsten.
 
-das unbeabsichtigte Wegrollen der Fahrzeuge verhindern.140
+Sie sind auf die Sicherungsanlagen und Telematikanwendungen abzustimmen. Die
+Anforderungen an die auf den Fahrzeugen installierten Sicherungsanlagen und
+Telematikanwendungen richten sich nach den Artikeln 38 und 39.
+Art. 51
 
-1bis Die Eisenbahnfahrzeuge sind in der Regel mit folgenden Bremsen auszurüsten:
+Mechanische Teile und Systeme
 
-a.
+1 Mechanische Teile und Systeme von Fahrzeugen sind so zu planen, zu bauen, zu
 
-mit einer automatischen Bremse:
-1. mit der jederzeit angehalten werden kann,
-2. die bei Zugtrennung auf jedem Zugteil selbsttätig wirkt,
-3. die von jedem Fahrzeug aus betätigt werden kann, auf dem sich während der Fahrt Personen befinden, und
-4. die unabhängig von einer Energiequelle ausserhalb des Fahrzeugs ausreichend lange wirksam ist;
+betreiben und instand zu halten, dass es zu keinen Gefährdungen von Personen und
+Sachen kommt und dass sie den Beanspruchungen während der geplanten Lebensdauer gewachsen sind.
+2 Führerstände und Personenabteile von Fahrzeugen sind hinsichtlich ihres Defor-
 
-b.
+mationsverhaltens so zu gestalten, dass Personen und Sachen bei bestimmungsgemässem Betrieb sowie bei voraussehbaren Störungen vor Gefährdungen geschützt
+werden.
+Art. 52
 
-mit einer Feststellbremse, mit der das Fahrzeug gegen unbeabsichtigtes Wegrollen gesichert werden kann; für Fahrzeuge des internationalen Verkehrs
-gelten die entsprechenden Vereinbarungen.141
+Bremssysteme
 
-2 Für
+1 Die Bremsen der Fahrzeuge müssen das sichere Fahren mit der zulässigen Ge-
 
-Triebfahrzeuge und Zugskompositionen der Adhäsionsbahnen gilt zudem
-Artikel 52, für die Zahnradbahnen Artikel 60.
+schwindigkeit erlauben und jederzeit das sichere Anhalten der Fahrzeuge gewährleisten.
+2 Die Bremskraft muss auf die im Mittel verfügbare Reibung zwischen Rad und
 
-3 Die Bremsen müssen folgenden Anforderungen genügen:
+Schiene abgestimmt sein.
+3 Die Bremswirkung darf durch Abnützung, Spiel und andere Systeme nicht beein-
 
-139
+trächtigt werden. Sie muss im Stillstand prüfbar sein.
+4 Eine Feststellbremse muss das unbeabsichtigte Wegrollen der Fahrzeuge verhin-
 
-a.
-
-Die Bremskraft muss auf die im Mittel verfügbare Reibung zwischen Rad
-und Schiene abgestimmt sein.
-
-b.
-
-Die Bremswirkung muss über den ganzen Bereich der zulässigen Abnützung
-erhalten bleiben.
-
-c.
-
-Die Bremswirkung darf durch das Federspiel des Fahrzeuges nicht beeinträchtigt werden.
-
-d.
-
-Das richtige Funktionieren der Bremsen muss durch eine Bremsprobe im
-Stillstand kontrollierbar sein.
-
-e.
-
-Die Benützung von Teilen des Bremssystems für weitere Funktionen darf die
-Wirkung der Bremsen nicht beeinträchtigen.
-
-Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-140 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
-141 Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
+dern.
 
 34
 
 Eisenbahnverordnung
 
-Art. 50
-
-742.141.1
-
-Ausrüstung und Kennzeichnung
-
-1 Die Fahrzeuge haben die für Betrieb und Sicherheit nötigen Ausrüstungsgegen-
-
-stände mitzuführen.
-2 Zugskompositionen müssen mit Bahnräumern ausgerüstet sein. An der Spitze von
-
-Strassenbahnzügen sind an Stelle der Bahnräumer Schutzvorrichtungen anzubringen,
-die verhindern, dass Personen überfahren werden können.
-3 Spitze und Schluss jedes Zuges müssen vorschriftsgemäss signalisierbar sein; auf
-
-die vor dem Zug liegende Strecke müssen akustische Warnsignale abgegeben werden können.
-4 Die Fahrzeuge haben die für Betrieb und Benützer notwendigen Anschriften zu
-
-tragen.
-
-2. Abschnitt:
-Triebfahrzeuge und Zugskompositionen der Adhäsionsbahnen
-Art. 51
-
-Allgemeines
-
-1 Die Streckentriebfahrzeuge sollen Vorrichtungen aufweisen, die das Schleudern
-
-und Gleiten der Räder vermindern.
-2 Für
-
-den wagenbaulichen Teil der Triebwagen gelten die Bestimmungen des
-4. Abschnittes.
-Art. 52
-
-Bremsen
-
-1 Triebfahrzeuge müssen in der Regel zusätzlich zur automatischen Bremse eine
-
-Bremse besitzen, mit der das alleinfahrende Fahrzeug jederzeit angehalten werden
-kann.
-2 Zugskompositionen sind mit einer von der Reibung zwischen Rad und Schiene
-
-unabhängigen Sicherheitsbremse auszurüsten:
-a.
-
-auf Strecken ohne unabhängigen Bahnkörper, auf denen die Geschwindigkeit
-nicht angemessen reduziert wird, sowie bei Strassenbahnen;
-
-b.
-
-auf Strecken mit unabhängigem Bahnkörper, die mehr als 60 Promille Neigung aufweisen.
-
 Art. 53
 
-Führerstand
-
-1 Zugskompositionen müssen mindestens einen Führerstand aufweisen, der sämtliche
-
-Einrichtungen enthält, um den Zug sicher führen zu können.
-2 Zugskompositionen für führerlosen Betrieb sind mit einem Hilfsführerstand auszu-
-
-rüsten.
-
-35
-
-742.141.1
-Art. 54
-
-Eisenbahnen
-
-Geschwindigkeitsmesser
-
-1 Zugskompositionen
-
-müssen einen registrierenden Geschwindigkeitsmesser mit
-bleibender Aufzeichnung sowie, im besetzten Führerstand, eine Geschwindigkeitsanzeige aufweisen.
-
-2 Bei Zugskompositionen, die zahlreiche Bahnübergänge oder Strecken ohne unab-
-
-hängigen Bahnkörper zu befahren haben und bei Strassenbahnzügen, muss der
-Geschwindigkeitsverlauf während des Bremsvorganges mit erhöhter Genauigkeit
-ausgewertet werden können.
-3 Für Strassenbahnzüge und mit Rangiertriebfahrzeugen geführte Züge genügt ein
-
-Geschwindigkeitsmesser, der nur den Verlauf der Geschwindigkeit auf der zuletzt
-zurückgelegten Wegstrecke aufzeichnet.
-Art. 55142
-
-Sicherheitssteuerung und Zugbeeinflussung
-
-1 Zugskompositionen müssen in der Regel eine Sicherheitssteuerung aufweisen, die
-
-bei Dienstunfähigkeit des Triebfahrzeugführers oder der Triebfahrzeugführerin den
-Zug auf jedem Streckenabschnitt zum Stillstand bringen kann.
-2 Auf den entsprechend ausgerüsteten Streckenabschnitten muss die Zugbeeinflus-
-
-sung den Zug zum Stillstand bringen können.
-3 Geeignete Massnahmen müssen bewirken, dass nach Ansprechen von Sicherheits-
-
-steuerung oder Zugbeeinflussung die dadurch ausgelöste Bremswirkung ausreichend
-lange erhalten bleibt.
-4 Eine Fahr- und Bremsautomatik darf die Wirkung der Sicherheitseinrichtungen
-
-nicht beeinträchtigen.
-Art. 56
-
-Informationsübertragung zwischen festen Anlagen und Fahrzeugen
-
-Sofern die Informationsübertragung zwischen festen Anlagen und Fahrzeugen sicherheitstechnische Funktionen erfüllt, müssen angemessene Sicherheit und Verfügbarkeit gewährleistet sein.
-Art. 57
-
-Thermische Triebfahrzeuge
-
-Die Anforderungen an die besonderen Einrichtungen thermischer Triebfahrzeuge
-werden in den Ausführungsbestimmungen143 festgelegt.
-
-142
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5991).
-143 SR 742.141.11
-
-36
-
-Eisenbahnverordnung
-
 742.141.1
 
-3. Abschnitt:
-Triebfahrzeuge und Zugskompositionen der Zahnradbahnen
-Art. 58
+Türsysteme
 
-Allgemeines
+1 Einstiegstüren müssen auf den Betrieb abgestimmt sein, ohne Gefährdung benützt
 
-1 Für Triebfahrzeuge und Zugskompositionen der Zahnradbahnen gelten die gleichen
+werden können, zuverlässig wirkende Verschlüsse aufweisen und gegen unbeabsichtigtes Öffnen gesichert sein.
+2 Türen müssen den geschlossenen Zustand im Führerstand anzeigen und Schutz-
 
-Bestimmungen wie für die Adhäsionsbahnen, soweit die Bestimmungen dieses
-Abschnittes nichts anderes vorschreiben.
-2 Die Sicherheit vor Entgleisung muss in den auf der ganzen Strecke voraussehbaren
-
-Extremfällen gewährleistet sein.
-3 Die
-
-Zug- und Stossvorrichtungen müssen den besonderen Anforderungen der
-Zahnradbahnen entsprechen.
-Art. 59
-
-Besondere Ausrüstung der Triebfahrzeuge
-
-1 Triebfahrzeuge sind mit wenigstens zwei bremsbaren, in die Zahnstange eingrei-
-
-fenden Zahnrädern zu versehen. Diese müssen bei Drehgestellfahrzeugen auf mindestens zwei Drehgestelle verteilt sein. Alle Zahnräder haben genügende Eingriffsverhältnisse aufzuweisen.
-2 Triebfahrzeuge, deren Antriebe bei Störungen grössere Bremskräfte entwickeln
-
-können als die der Untersuchung der Entgleisungssicherheit zugrunde gelegten,
-müssen in der Kraftübertragung zwischen Antrieb und Zahnrad ein DrehmomentBegrenzungsorgan besitzen. Dieses darf nicht zwischen dem Bremsorgan der mechanischen Anhaltebremse und dem Zahnrad liegen. Beträgt das Gefälle auf keinem
-Streckenabschnitt mehr als 125 Promille, so kann auf das Organ unter den in den
-Ausführungsbestimmungen144 festgelegten Voraussetzungen verzichtet werden.
-3 Die Triebfahrzeuge sind mit einer sicheren Übergeschwindigkeitsauslösung auszu-
-
-rüsten, der mittels einer der mechanischen Anhaltebremsen den Zug selbsttätig zum
-Stillstand bringt, sobald in Talrichtung die höchstzulässige Fahrgeschwindigkeit
-überschritten wird.145
-4 Triebfahrzeuge müssen eine Rücklaufsicherung aufweisen, die während der Berg-
-
-fahrt ein unbeabsichtigtes Rückwärtsrollen des Zuges selbsttätig verhindert. Dies gilt
-auch für Fahrzeuge, die in derselben Fahrrichtung sowohl Steigungen wie Gefälle
-befahren.146
-Art. 60
-
-Bremsen
-
-1 Zugskompositionen müssen folgende Bremseinrichtungen besitzen:
-
-a.
-
-eine Beharrungsbremse, mit der die normale Geschwindigkeit des vollbeladenen Zuges bei Talfahrt gehalten, auf mindestens 50 Prozent der für das
-
-144
-145
-
-SR 742.141.11
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-146 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-
-37
-
-742.141.1
-
-Eisenbahnen
-
-betreffende Gefälle zulässigen Fahrgeschwindigkeit ermässigt und diese ermässigte Geschwindigkeit gehalten werden kann;
-b.
-
-zwei voneinander unabhängige mechanische Anhaltebremsen für die Talfahrt.
-
-2 Die mechanischen Anhaltebremsen müssen folgenden Bedingungen genügen:147
-
-a.
-
-Mindestens eine dieser Bremsen muss eine reine Zahnradbremse sein.
-
-b.
-
-Jede dieser Bremsen muss bei Talfahrt in der Lage sein, den Zug sicher anzuhalten; auf Neigungen von höchstens 125 Promillen und unter den in den
-Ausführungsbestimmungen148 festgelegten Voraussetzungen sind Erleichterungen durch Kombination mit einer der übrigen Bremsen zulässig.
-
-c.
-
-Nur eine dieser Bremsen muss bei der Fahrt in Steigungen, auf horizontalen
-Teilstrecken sowie in schwachen Gegengefällen wirksam sein.
-
-d.
-
-Eine dieser Bremsen muss für die Talfahrt und in der Regel auch für die
-Bergfahrt beim Bremsen und Lösen regulierbar sein.
-
-e.149 Eine dieser Bremsen muss jederzeit auch direkt betätigt werden können.
-f.
-
-Beide Bremsen müssen vom besetzten Führerstand aus betätigt werden können, sofern nicht diejenige Bremse, welche die Rücklaufsicherung gewährleistet, bereits vor der Bergfahrt wirksam gemacht werden kann. Sie müssen
-durch den Triebfahrzeugführer über zwei voneinander vollständig getrennte
-Systeme bedient werden können.
-
-3 Auf den Zahnstangen-Ein- und -Ausfahrten der Bahnen mit Zahnstangen- und
-
-Adhäsionsstrecken muss die zum Anhalten des Zuges nötige Bremskraft jederzeit
-vorhanden sein.
-Art. 61
-
-Mehrfachtraktion
-
-1 Bei
-
-Mehrfachtraktion müssen Beharrungsbremse und Anhaltebremsen sowohl
-jeder Teil-Zugskomposition als auch, bei gleichzeitiger Wirkung der entsprechenden
-Bremse aller Fahrzeuge, der Gesamt-Zugskomposition den Bedingungen von Artikel
-60 genügen.
-
-2 Bei Zugskompositionen, die für Mehrfachtraktion vorgesehen sind, ist dafür zu
-
-sorgen, dass die betreffende mechanische Anhaltebremse im ganzen Zug gleichzeitig
-wirkt, wenn sie durch eine Überwachungseinrichtung oder durch Notbremsung in
-Funktion gesetzt wird.
-3 Auf Neigungen über 125 Promille ist Mehrfachtraktion ohne Fernsteuerung nicht
-
-zulässig.
-
-147
-
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-148 SR 742.141.11
-149 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-
-38
-
-Eisenbahnverordnung
-
-Art. 62
-
-742.141.1
-
-Ziehen von Wagen
-
-1 Damit bei Bergfahrt auf Steigungen bis höchstens 250 Promille Wagen gezogen
-
-werden dürfen, müssen folgende Bedingungen erfüllt sein:
-a.
-
-Der Zug muss mit einer automatischen Bremse nach Artikel 49 Absatz 1
-Buchstabe a ausgerüstet sein.
-
-b.
-
-Jeder beliebige Zugteil muss innerhalb nützlicher Zeit und auf der grössten
-Neigung einwandfrei gegen Entlaufen gesichert werden können.
-
-2 Diese Bedingungen gelten sinngemäss auch bei Talfahrt mit bergseitig eingereih-
-
-tem Triebfahrzeug.
-Art. 63
-
-Sicherheitseinrichtungen der Zugskompositionen
-
-1 Zugskompositionen müssen folgende Sicherheitseinrichtungen aufweisen:
-
-a.150 eine Sicherheitssteuerung mit Wachsamkeitskontrolle, die bewirkt, dass der
-Zug auf jedem Streckenabschnitt sicher zum Stillstand kommt; die Wachsamkeitskontrolle kann entfallen, wenn Einrichtungen auf der Strecke eine
-gleichwertige Sicherheit gewährleisten;
-b.
-
-eine Einrichtung, die den Reisenden ermöglicht, den Zug direkt anzuhalten
-oder den Triebfahrzeugführer zum Anhalten zu veranlassen;
-
-c.
-
-eine Einrichtung (z. B. Schaltungsabhängigkeit), die automatisch eine mechanische Anhaltebremse betätigt oder dem Triebfahrzeugführer ein Anhaltesignal gibt, falls durch einen Ausfall der Steuermittel (Spannung,
-Druck) die Beharrungsbremse, der Übergeschwindigkeitsauslöser, die Sicherheitssteuerung oder die Wachsamkeitskontrolle in ihrer Funktion beeinträchtigt sind.
-
-2 Die Sicherheitssteuerung muss auf eine von Energiequellen ausserhalb des Fahr-
-
-zeuges vollständig unabhängige Bremse wirken, oder es muss, nachdem der Zug
-durch eine erste Bremse zum Stillstand gekommen ist, eine zweite Bremse wirksam
-werden, deren Bremskraft einerseits zum Sichern des angehaltenen Zuges gegen
-Entlaufen genügt und andererseits von Energiequellen ausserhalb des Fahrzeuges
-vollständig unabhängig ist. Auf diese Massnahmen kann verzichtet werden, wenn
-sich neben dem Triebfahrzeugführer weiteres Zugpersonal auf dem Zug befindet.
-3 Diese Bestimmungen gelten sinngemäss, wenn eine Fahr- und Bremsautomatik
-eingebaut wird.
-4 In der Regel muss der Übergeschwindigkeitsauslöser auf die eine, die Sicherheits-
-
-steuerung auf die andere der beiden mechanischen Anhaltebremsen wirken.
-Art. 64
-
-Bergseitiger Führerstand
-
-Für die Bergfahrt kann der Führerstand an der Spitze des Zuges durch eine vereinfachte Einrichtung ersetzt sein, die es erlaubt, den Zug einwandfrei zu führen.
-150
-
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-
-39
-
-742.141.1
-
-Eisenbahnen
-
-4. Abschnitt: Wagen der Adhäsionsbahnen
-Art. 65
-
-Allgemeines
-
-Die Personen- und Gepäckwagen müssen in der Regel geschlossen gebaut und
-durchgehend begehbar sein. Der Übergang von Wagen zu Wagen muss möglich sein,
-sofern die betrieblichen Verhältnisse oder bauliche Gegebenheiten der Strecke dies
-erfordern.
-Art. 66
-
-Türen
-
-1 Einstiegtüren müssen ohne Gefährdung benützt werden können, zuverlässig wir-
-
-kende Verschlüsse aufweisen und gegen unbeabsichtigtes Öffnen gesichert sein.
-2 Ferngesteuerte Türen müssen den geschlossenen Zustand im Führerstand anzeigen
-
-und Schutzfunktionen gegen das Festklemmen von Personen aufweisen.151
+funktionen gegen das Festklemmen von Personen aufweisen.
 3 Die seitlichen Schiebetüren der Gepäckwagen und -abteile sind mit einer Einrich-
 
 tung zu versehen, die ein unbeabsichtigtes Schliessen verhindert. Im geöffneten
@@ -2771,69 +2419,115 @@ Zustand muss eine Geländerstange eingelegt werden können.
 4 Die Übergangstüren an den Zugenden müssen gegen unbeabsichtigtes Öffnen gesi-
 
 chert werden können.
-Art. 67
+Art. 54
 
-Spezialfahrzeuge
+Besondere Anforderungen an Zahnradbahnen
 
-Spezialfahrzeuge, insbesondere solche, die den Übergang von Eisenbahnwagen zwischen Strecken verschiedener Spurweite ermöglichen, sowie Güterwagen müssen
-sinngemäss den Vorschriften dieser Verordnung entsprechen.
+1 Die
 
-5. Abschnitt: Wagen der Zahnradbahnen
-Art. 68
+Sicherheit der Fahrzeuge und Zugskompositionen von Zahnradbahnen vor
+Entgleisung muss auf der ganzen Strecke in allen voraussehbaren Extremfällen
+gewährleistet sein.
+
+2 Das UVEK regelt die besonderen Anforderungen an:
+
+a.
+
+Zug- und Stossvorrichtungen:
+1. gekuppelter Fahrzeuge,
+2. nicht gekuppelter Fahrzeuge;
+
+b.
+
+Bremsen:
+1. von Triebfahrzeugen,
+2. von Zugskompositionen,
+3. von Wagen,
+4. beim Ziehen von Wagen,
+5. bei Mehrfachtraktion;
+
+c.
+
+Sicherheitseinrichtungen von Zugskompositionen.
+
+Art. 55
+
+Besondere Anforderungen an Strassenbahnfahrzeuge
+
+Das UVEK legt die besonderen Anforderungen an Strassenbahnfahrzeuge in folgenden Bereichen fest:
+a.
+
+Bremsen;
+
+b.
+
+Kollisionsschutz.
+
+35
+
+742.141.1
+
+Eisenbahnen
+
+4. Abschnitt: Spezialfahrzeuge
+Art. 56
 
 Allgemeines
 
-1 Für Wagen der Zahnradbahnen gelten die gleichen Bestimmungen wie für Wagen
+1 Als Spezialfahrzeuge gelten Dienstfahrzeuge sowie Dampffahrzeuge und histori-
 
-der Adhäsionsbahnen, soweit die Artikel 68 und 69 oder die Ausführungsbestimmungen152 nichts anderes vorschreiben.
-2 Die Sicherheit vor Entgleisung muss sinngemäss wie für die Triebfahrzeuge der
+sche Fahrzeuge.
+2 Spezialfahrzeuge können sowohl auf interoperablen wie auf nicht interoperablen
 
-Zahnradbahnen gewährleistet sein.
-Art. 69
+Strecken eingesetzt werden.
+3 Sie sind so zu planen, zu bauen, zu betreiben und instand zu halten, dass Personen
 
-Bremsen
+und Sachen bei bestimmungsgemässem Betrieb sowie bei voraussehbaren Störungen
+vor Gefährdungen geschützt werden.
+4 Sie werden bei Erfüllung der Anforderungen des 3. Abschnitts zugelassen, soweit
 
-1 Die Wagen müssen ausgerüstet sein mit
+diese der Interoperabilität innerhalb des Einsatzgebiets nicht entgegenstehen.
+Art. 57
 
-151
+Dienstfahrzeuge
 
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-152 SR 742.141.11
+1 Dienstfahrzeuge sind Spezialfahrzeuge, die insbesondere für Bau-, Instandhaltungs-
 
-40
+, Inspektions- und Interventionstätigkeiten auf Eisenbahnanlagen eingesetzt werden.
+2 Werden Dienstfahrzeuge als Arbeitsgerät eingesetzt, so sind die dazu notwendigen
+
+Sicherheitsnachweise zu erstellen.
+Art. 58
+
+Dampffahrzeuge und historische Fahrzeuge
+
+1 Dampffahrzeuge und historische Fahrzeuge sind so zu betreiben und instand zu
+
+halten, dass ein sicherer Eisenbahnbetrieb auf der zu befahrenden Infrastruktur
+möglich ist.
+2 Dampffahrzeuge sind so zu planen, zu bauen, zu betreiben und instand zu halten,
+
+dass den spezifischen Gefahren der Dampf- und Druckkessel Rechnung getragen
+wird.
+3 Für den Einbau neuer Systeme in historische Fahrzeuge und den Umbau von Sys-
+
+temen in solchen Fahrzeugen sind die im Zeitpunkt des Ein- oder Umbaus gültigen
+Vorschriften massgebend.
+4 Im Übrigen gelten die Artikel 50–55.
+
+Art. 59–70
+Aufgehoben
+
+36
 
 Eisenbahnverordnung
 
 742.141.1
 
-a.
-
-Zahnradbremse oder kombinierter Adhäsions- und Zahnradbremse für den
-Betrieb auf Zahnstangenstrecken;
-
-b.
-
-Adhäsionsbremse für den Betrieb auf Adhäsionsstrecken.
-
-2 Durch direkte Betätigung der in Absatz 1 Buchstabe a verlangten Bremse muss der
-
-vollgeladene Wagen auf dem maximalen Gefälle gegen Entlaufen gesichert werden
-können.
-3 In begründeten Fällen kann auf die Zahnradbremse verzichtet werden.
-
-6. Abschnitt: Unter Druck stehende Anlagen der Fahrzeuge
-Art. 70
-1 Unter Druck stehende Teile der Luft-, Hydraulik- und Dampfanlagen, die mit dem
-
-Fahrzeug fest verbunden sind und seinem Betrieb dienen, müssen so ausgelegt sein,
-dass wirksame Kontrollen durchgeführt werden können.
-2 Diese Teile sind vor ihrer Inbetriebnahme Druckproben zu unterziehen.
-
 4. Kapitel: Bahnbetrieb
 1. Abschnitt: Voraussetzungen für den Bahnbetrieb
-Art. 71153
-Art. 72154
+Art. 71147
+Art. 72148
 
 Betriebspersonal auf den Bahnhöfen
 
@@ -2849,19 +2543,7 @@ Bezeichnung der Eisenbahnanlagen und Züge
 für dienstliche Zwecke zu kennzeichnen.
 2 Jeder Zug ist entsprechend seiner Aufgabe zu bezeichnen.
 
-153
-
-Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Juli 2010
-(AS 2009 5991).
-154 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-
-41
-
-742.141.1
 Art. 74
-
-Eisenbahnen
 
 Ausschluss Unbefugter
 
@@ -2869,7 +2551,7 @@ An den für die Sicherheit wichtigen Einsatzorten – wie Stellwerk, Relaisraum,
 Bewilligung des Bahnunternehmens.
 
 2. Abschnitt: Bilden und Bedienen der Züge
-Art. 75155
+Art. 75149
 
 Bilden der Züge
 
@@ -2879,9 +2561,24 @@ dung die Voraussetzungen eines sicheren Betriebes erfüllen.
 2 Bestehen Zweifel bezüglich physikalischer Grenzen oder der Betriebssicherheit der
 
 einzusetzenden Züge, sind vor Betriebsaufnahme Probe- bzw. Messfahrten durchzuführen.
+
+147
+
+Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Juli 2010
+(AS 2009 5991).
+148 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+149 Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 1083).
+
+37
+
+742.141.1
 Art. 76
 
-Fahrgeschwindigkeit156
+Eisenbahnen
+
+Fahrgeschwindigkeit150
 
 1 Die höchstzulässige Fahrgeschwindigkeit ist nach folgenden Gesichtspunkten fest-
 
@@ -2912,30 +2609,12 @@ betriebliche Verhältnisse.
 
 2 Das UVEK legt die generellen Höchstgeschwindigkeiten (insbesondere aufgrund
 
-von Neigung, Anlagen, Fahrzeugen) in den Ausführungsbestimmungen fest.157
+von Neigung, Anlagen, Fahrzeugen) in den Ausführungsbestimmungen fest.151
 3 Für die Festlegung der Höchstgeschwindigkeiten pro Zug oder Rangierbewegung
 
 im operativen Betrieb sind zusätzlich die gestützt auf Artikel 17 Absatz 3 EBG vom
-BAV erlassenen Fahrdienstvorschriften und die Betriebsvorschriften der Infrastrukturbetreiberin und des Eisenbahnverkehrsunternehmens massgebend.158
-
-155
-
-Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 1083).
-156 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-157 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-158 Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-
-42
-
-Eisenbahnverordnung
-
+BAV erlassenen Fahrdienstvorschriften und die Betriebsvorschriften der Infrastrukturbetreiberin und des Eisenbahnverkehrsunternehmens massgebend.152
 Art. 77
-
-742.141.1
 
 Bremsordnung
 
@@ -2945,11 +2624,39 @@ und in der Regel nach Änderungen in deren Zusammensetzung zu prüfen.
 2 Die Wirkung der Bremsen eines Zuges muss den betrieblichen Erfordernissen ent-
 
 sprechen.
-3–5 …159
+3–5 …153
 
-Art. 78160
-Art. 78a und 78b161
-Art. 79162
+Art. 78154
+Art. 78a und 78b155
+
+150
+151
+152
+153
+154
+155
+
+38
+
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
+(AS 2011 6233).
+Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Juli 2012
+(AS 2011 6233).
+Aufgehoben durch Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), mit
+Wirkung seit 1. Jan. 2010 (AS 2009 5959).
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998 (AS 1999 1083). Aufgehoben durch
+Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), mit Wirkung seit
+1. Jan. 2010 (AS 2009 5959).
+
+Eisenbahnverordnung
+
+Art. 79156
+
+742.141.1
 
 Zugbegleitung
 
@@ -2965,74 +2672,67 @@ Massnahmen mit Rücksicht auf die Reisenden
 2 Die Reisenden sind über besondere Vorkommnisse rechtzeitig zu informieren.
 
 5. Kapitel: Schlussbestimmungen
-Art. 81163
+Art. 81157
 
 Ausführungsbestimmungen
 
-Das UVEK erlässt die Ausführungsbestimmungen164.
+Das UVEK erlässt die Ausführungsbestimmungen. Es berücksichtigt dabei auch die
+anschlussgleisspezifischen Anforderungen.
 Art. 82
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
+156
+157
+158
 159
 160
 161
-
 162
-163
-164
 
-Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Juli 2012
-(AS 2011 6233).
-Aufgehoben durch Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), mit
-Wirkung seit 1. Jan. 2010 (AS 2009 5959).
-Eingefügt durch Ziff. I der V vom 25. Nov. 1998 (AS 1999 1083). Aufgehoben durch
-Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), mit Wirkung seit
-1. Jan. 2010 (AS 2009 5959).
+a.
+
+die Verordnung vom 19. März 1929158 betreffend Bau und Betrieb der
+schweizerischen Nebenbahnen;
+
+b.
+
+die Verordnung vom 12. November 1929159 über die Begrenzung des lichten
+Raumes und der Fahrzeuge der schweizerischen Normalspurbahnen;
+
+c.
+
+die Verordnung vom 14. Juli 1910160 betreffend den Unterhalt des Rollmaterials der schweizerischen Hauptbahnen;
+
+d.
+
+die Verordnung vom 19. Februar 1929161 betreffend Festsetzung der höchsten Fahrgeschwindigkeiten auf den schweizerischen Hauptbahnen;
+
+e.
+
+die Verordnung vom 24. April 1929162 betreffend die Einführung der durchgehenden Güterzugsbremse im Bereiche der Schweizerischen Bundesbahnen
+und der normalspurigen Privatbahnen.
+
 Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 1083).
-Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 1083).
-SR 742.141.11
+Fassung gemäss Anhang Ziff. II 5 der Gütertransportverordnung vom 25. Mai 2016, in
+Kraft seit 1. Juli 2016 (AS 2016 1859).
+[BS 7 121]
+[BS 7 43]
+[BS 7 84]
+[BS 7 88]
+[BS 7 42]
 
-43
+39
 
 742.141.1
 
 Eisenbahnen
 
-a.
-
-die Verordnung vom 19. März 1929165 betreffend Bau und Betrieb der
-schweizerischen Nebenbahnen;
-
-b.
-
-die Verordnung vom 12. November 1929166 über die Begrenzung des lichten
-Raumes und der Fahrzeuge der schweizerischen Normalspurbahnen;
-
-c.
-
-die Verordnung vom 14. Juli 1910167 betreffend den Unterhalt des Rollmaterials der schweizerischen Hauptbahnen;
-
-d.
-
-die Verordnung vom 19. Februar 1929168 betreffend Festsetzung der höchsten Fahrgeschwindigkeiten auf den schweizerischen Hauptbahnen;
-
-e.
-
-die Verordnung vom 24. April 1929169 betreffend die Einführung der durchgehenden Güterzugsbremse im Bereiche der Schweizerischen Bundesbahnen
-und der normalspurigen Privatbahnen.
-
-Art. 83170
-
-Übergangsbestimmung
-
-Fahrzeuge, die vor dem 1. Januar 1999 in der Schweiz in Betrieb gesetzt wurden,
-gelten als zugelassen und werden in das Register nach Artikel 5i aufgenommen.
-Art. 83a171
+Art. 83163
+Art. 83a164
 
 Übergangsbestimmungen zur Änderung vom 29. Mai 2013:
 Sicherheitsgenehmigung
@@ -3049,7 +2749,7 @@ die nicht normalspurige Strecken betreiben: erstmals ab dem 1. Juli 2016.
 
 2 Das Gesuch muss zwölf Monate vor dem geplanten Betrieb eingereicht werden.
 
-Art. 83b172
+Art. 83b165
 
 Übergangsbestimmungen zur Änderung vom 29. Mai 2013:
 Sicherheitsbescheinigung
@@ -3063,40 +2763,15 @@ die ausschliesslich eigene Strecken befahren,
 benötigen eine Sicherheitsbescheinigung nach Artikel 5b für:
 a.
 
-165
-166
-167
-168
-169
-170
-
 normalspurige Strecken: erstmals ab dem 1. Januar 2015;
 
-[BS 7 121]
-[BS 7 43]
-[BS 7 84]
-[BS 7 88]
-[BS 7 42]
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1659).
-171 Eingefügt durch Ziff. I der V vom 25. Nov. 1998 (AS 1999 1083). Fassung gemäss Ziff. I
-der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1659).
-172 Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1659).
-
-44
-
-Eisenbahnverordnung
-
 b.
-
-742.141.1
 
 nicht normalspurige Strecken: erstmals ab dem 1. Januar 2016.
 
 3 Das Gesuch muss zwölf Monate vor dem geplanten Betrieb eingereicht werden.
 
-Art. 83c173
+Art. 83c166
 
 Übergangsbestimmungen zur Änderung vom 29. Mai 2013:
 Berichterstattung
@@ -3104,7 +2779,7 @@ Berichterstattung
 Der jährliche Bericht der Eisenbahnunternehmen nach Artikel 5g ist erstmals für das
 erste volle Kalenderjahr nach Erteilung der Sicherheitsbescheinigung oder
 -genehmigung einzureichen.
-Art. 83d174
+Art. 83d167
 
 Übergangsbestimmungen zur Änderung vom 29. Mai 2013:
 Instandhaltung von Güterwagen
@@ -3112,10 +2787,34 @@ Instandhaltung von Güterwagen
 1 Für Güterwagen, die ausschliesslich in der Schweiz eingesetzt werden, gilt die
 
 Zertifizierungspflicht nach Artikel 5j Absatz 1 ab dem 1. Juli 2014.
+
+163
+164
+165
+166
+167
+
+40
+
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Juli 2016
+(AS 2015 4961).
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998 (AS 1999 1083). Fassung gemäss Ziff. I
+der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1659).
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1659).
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1659).
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1659).
+
+Eisenbahnverordnung
+
+742.141.1
+
 2 Die Anerkennung von nicht zertifizierten Instandhaltungsstellen richtet sich nach
 
-den Übergangsbestimmungen von Artikel 12 der Verordnung (EU) Nr. 445/2011175.
-Art. 83e176
+den Übergangsbestimmungen von Artikel 12 der Verordnung (EU) Nr. 445/2011168.
+Art. 83e169
 
 Übergangsbestimmungen zur Änderung vom 29. Mai 2013:
 Interoperabilität
@@ -3129,7 +2828,7 @@ galten, soweit die Sicherheit und die Interoperabilität dem nicht entgegenstehe
 
 schriften zugelassen werden, die für den Einsatz auf nicht interoperablen Strecken
 gelten.
-3 …177
+3 …170
 4 Das BAV kann schon vor Inkrafttreten entsprechender internationaler Abkommen
 
 Konformitätsbescheinigungen nach Artikel 15k von ausländischen Konformitätsbewertungsstellen anerkennen.
@@ -3139,35 +2838,13 @@ können bis zum 31. Dezember 2015 auch durch nicht anerkannte unabhängige Prüf
 6 Das BAV kann bis zum 31. Dezember 2015 in begründeten Fällen auf Gesuch hin
 
 auf einen Prüfbericht Sachverständiger nach Artikel 15m verzichten und selbst
-173
-174
-175
-176
-177
-
-Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1659).
-Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1659).
-Siehe Fussnote zu Art. 5j Abs. 1.
-Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1659).
-Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016
-(AS 2015 4961).
-
-45
-
-742.141.1
-
-Eisenbahnen
-
 risikoorientiert mit Stichproben den Erstellernachweis überprüfen, sofern es die
 fachlichen Anforderungen erfüllt und keine anerkannten Sachverständigen konkurrenziert.
 7 Es meldet der Europäischen Kommission erstmals bis zum 31. Dezember 2015,
 
 welche nationalen Anforderungen in den TSI als Sonderfall berücksichtigt werden
 sollten oder abweichender nationaler Bestimmungen bedürfen.
-Art. 83f178
+Art. 83f171
 
 Übergangsbestimmung zur Änderung vom 19. September 2014:
 Aufhebung und Anpassung von Bahnübergängen
@@ -3178,7 +2855,24 @@ Behörde einzureichen.
 2 Der Bahnübergang ist innerhalb eines Jahres, nachdem die rechtskräftige Plange-
 
 nehmigungsverfügung oder Baubewilligung vorliegt, aufzuheben oder anzupassen.
-3 Aufhebungen und Anpassungen, die nach Artikel 1a Absatz 1 VPVE179 genehmi-
+168
+169
+
+Siehe Fussnote zu Art. 5j Abs. 1.
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1659).
+170 Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4961).
+171 Eingefügt durch Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
+(AS 2014 3169).
+
+41
+
+742.141.1
+
+Eisenbahnen
+
+3 Aufhebungen und Anpassungen, die nach Artikel 1a Absatz 1 VPVE172 genehmi-
 
 gungsfrei durchgeführt werden können, sind bis spätestens 31. Dezember 2014
 abzuschliessen.
@@ -3186,11 +2880,17 @@ abzuschliessen.
 
 alle verhältnismässigen risikoreduzierenden Massnahmen ergriffen werden. Für
 diese Massnahmen ist kein Gesuch nach Artikel 5 Absatz 2 erforderlich.
-Art. 83g180
+Art. 83g173
 
 Übergangsbestimmungen zur Änderung vom 18. November 2015
 
-1 und 2 …181
+1 Fahrzeuge, die am 1. Januar 1999 in der Schweiz in Betrieb waren, gelten als
+
+zugelassen und werden in das Register nach Artikel 5i aufgenommen.
+2 Bestehende Triebfahrzeuge mit Umrichtern müssen bis zum 31. Dezember 2021 so
+
+umgebaut werden, dass sie sich bei einer Frequenz von über 87 Hertz gegenüber dem
+Bahnstromnetz passiv verhalten.
 3 Das BAV baut das Infrastrukturregister nach Artikel 15f bis zum 30. Juni 2017 auf.
 
 Die Infrastrukturbetreiberinnen müssen die erforderlichen Angaben bis zum
@@ -3201,16 +2901,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-178
+172
+173
 
-Eingefügt durch Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014
-(AS 2014 3169).
-179 SR 742.142.1
-180 Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4961).
-181 Diese Abs. treten erst am 1. Juli 2016 in Kraft.
+42
 
-46
+SR 742.142.1
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, Abs. 3 in Kraft seit 1. Jan. 2016,
+Abs. 1 und 2 seit 1. Juli 2016 (AS 2015 4961).
 
 Eisenbahnverordnung
 
@@ -3220,247 +2918,32 @@ Anhang 1
 
 Lichtraumprofil, Bezugslinie: Begriffe
 
-47
+43
 
 742.141.1
 
 Eisenbahnen
 
-Anhang 2182
-(Art. 8 Abs. 3)
+Anhang 2174
 
-Zeichen für die Zusammensetzung der Typenbezeichnung
-Erläuterung: Grossbuchstaben haben eine einzige Bedeutung. Kleinbuchstaben
-können verschiedene Bedeutungen annehmen, abhängig von den Grossbuchstaben,
-vor oder nach denen sie verwendet werden.
-1. Triebfahrzeuge, Einzelfahrzeuge von Triebzügen und Steuerwagen:
-M
+174
 
-tragen Triebfahrzeuge an erster Stelle, gefolgt von der Traktionsart oder den
-Traktionsarten:
-e
-elektrisch ab Fahrdraht
-a
-elektrisch mit Akkumulator
-m mit Verbrennungsmotor
-v mit Dampfmaschine
-g mit Gasturbine
-z
-vor Traktionsart: reiner Zahnradbetrieb
-nach Traktionsart: Zahnrad- und Adhäsionsbetrieb
-t
-Steuerwagen
-u Zwischenwagen von Triebzügen
-ohne führenden Buchstaben: übrige Wagen
+44
 
-2. Anschliessend: die Zeichen für die Nutzungsarten des Fahrzeuges:
-A
+Eingefügt durch Ziff. II der V vom 25. Nov. 1998 (AS 1999 1083). Aufgehoben durch
+Ziff. II Abs. 1 der V vom 18. Nov. 2015, mit Wirkung seit 1. Juli 2016 (AS 2015 4961).
 
-mit Abteilen 1. Klasse oder Abteilen, die für Reisende reserviert sind, welche
-einen erhöhten Fahrpreis bezahlen
-Kleinbuchstaben wie bei B
-
-B
-
-mit Abteilen 2. Klasse oder Abteilen, die allen Reisenden zugänglich sind:
-c
-Couchetteabteile
-l
-Schlafabteile
-r
-Restaurationseinrichtung
-b Einrichtung für ambulante Verpflegung (Minibarstation)
-s
-Sondereinrichtungen
-
-C
-
-mit offenen Personenabteilen
-
-D
-
-mit Abteilen für den Gepäck- und Posttransport
-
-E
-
-offener Güterwagen einer Regelbauart
-
-F
-
-offener Güterwagen einer Sonderbauart, offener Gepäckwagen
-
-G
-
-gedeckter Güterwagen einer Regelbauart
-
-182
-
-48
-
-Eingefügt durch Ziff. II der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 1083).
+742.141.1
 
 Eisenbahnverordnung
 
-H
-
-gedeckter Güterwagen einer Sonderbauart
-
-I
-
-Kühlwagen
-
-K
-
-Flachwagen einer Regelbauart
-
-L
-
-Flachwagen einer Sonderbauart, Behältertragwagen
-
-742.141.1
-
-N
-O
-
-Hybrid aus Typ E und K (abklappbare Seitenwände, in der Schweiz nicht
-gebräuchlich)
-
-P
-Q
-R
-
-Flachwagen mit Drehgestellen einer Regelbauart
-
-S
-
-Flachwagen mit Drehgestellen einer Sonderbauart
-
-T
-
-Güterwagen mit öffnungsfähigem Dach
-
-U
-
-Sonder-Güterwagen (Silowagen, Schwerlastwagen, Rollschemel)
-
-V
-
-anderen Grossbuchstaben vorangestellt: Fahrzeug darf nur für unternehmensinterne Zwecke verwendet werden (kein kommerzieller Einsatz zugelassen)
-
-W
-X
-
-Dienstwagen (aber: Dienst-Transportwagen sind nach A … Z einzureihen,
-evtl. mit V)
-
-Y
-Z
-
-Kesselwagen (für Flüssigkeiten und Gase)
-
-Die Unternehmen dürfen weitere Kleinbuchstaben anbringen.
-3. Anschliessend: die Bauartbezeichnung für Triebfahrzeuge:
-0
-
-Dampf-Triebfahrzeuge
-00 Triebwagen
-01 mit einer Triebachse
-02 mit zwei Triebachsen
-03 mit drei Triebachsen
-04 mit vier Triebachsen
-05 mit fünf Triebachsen
-06 mit sechs Triebachsen
-08 Schneeschleudern
-09 für reinen Zahnradbetrieb
-
-49
-
-742.141.1
-2
-
-Eisenbahnen
-
-Elektrolokomotiven und elektrische Traktoren mit zwei Triebachsen
-20 Ma
-21 Me
-22 Mem
-24 Mea
-29 für reinen Zahnradbetrieb
-
-3
-
-Elektrolokomotiven mit drei Triebachsen
-30 mit Laufachsen oder Rangierlok
-33 mit Thyristorsteuerung
-34 Mea
-35 mit Umrichter
-39 für reinen Zahnradbetrieb
-
-4
-
-Elektrolokomotiven mit vier Triebachsen
-40 mit Laufachsen oder Rangierlok
-41 mit elektromechanischer Steuerung, Leistung < 4 MW
-42 mit elektromechanischer Steuerung, Leistung > 4 MW
-43 mit Thyristorsteuerung, Leistung < 4 MW
-44 mit Thyristorsteuerung, Leistung > 4 MW
-45 mit Umrichter, Leistung < 4 MW
-46 mit Umrichter, Leistung > 4 MW
-
-5
-
-Elektrotriebwagen und Triebzüge
-50 Triebzüge Fernverkehr
-51 Triebzüge Regionalverkehr
-52 Triebwagen mit elektromechanischer Steuerung, Leistung < 1 MW
-53 Triebwagen mit elektromechanischer Steuerung, Leistung 1 bis 1,8 MW
-54 Triebwagen mit elektromechanischer Steuerung, Leistung ca. 2 MW
-55 Leichttriebwagen
-56 Triebwagen mit Thyristorsteuerung
-57 Triebwagen mit Umrichter
-59 für reinen Zahnradbetrieb
-
-6
-
-Elektrolokomotiven mit mehr als vier Triebachsen
-60 mit Laufachsen oder Rangierlok
-61 mit elektromechanischer Steuerung, Leistung < 1 MW/Triebachse
-62 mit elektromechanischer Steuerung, Leistung > 1 MW/Triebachse
-
-50
-
-Eisenbahnverordnung
-
-8
-
-742.141.1
-
-Thermische Triebfahrzeuge
-82 mit zwei Triebachsen
-83 mit drei Triebachsen
-84 mit vier Triebachsen
-85 Triebwagen
-86 mit sechs Triebachsen
-87 selbstfahrende Dienstfahrzeuge
-88 Schneeschleudern
-89 für reinen Zahnradbetrieb
-
-51
-
-742.141.1
-
-Eisenbahnen
-
-Anhang 3183
+Anhang 3175
 (Art. 12b Abs. 1)
 
 Streckenbezogene Daten
 Als streckenbezogene Daten gelten:
 
-183
-
-52
+175
 
 a.
 
@@ -3489,18 +2972,22 @@ Zugstypen.
 Eingefügt durch Ziff. I 5 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft
 seit 1. Jan. 2010 (AS 2009 5959).
 
-Eisenbahnverordnung
+45
 
 742.141.1
-Anhang 4184
+
+Eisenbahnen
+
+Anhang 4176
 (Art. 42 Abs. 1)
 
 Elektrische Anlagen
 Elektrische Anlagen sind feste oder mobile elektrische Anlagen und Anlagenteile
-von Eisenbahnanlagen und Schienenfahrzeugen oder von Trolleybusanlagen und
--fahrzeugen. Sie umfassen:
+von Eisenbahnanlagen oder von Trolleybusanlagen. Sie umfassen:
 
-184
+176
+
+46
 
 a.
 
@@ -3539,14 +3026,13 @@ Verbindungen derselben zu leitfähigen Teilen;
 
 e.
 
-bahnspezifische elektrische Anlagen, das heisst elektrische Anlagen und Anlagenteile, die sich ausserhalb der Fahrzeuge befinden und aufgrund beEingefügt durch Ziff. II der V vom 16. Nov. 2011 (AS 2011 6233). Bereinigt gemäss Ziff.
-II Abs. 1 der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1659).
+bahnspezifische elektrische Anlagen, das heisst elektrische Anlagen und Anlagenteile, die sich ausserhalb der Fahrzeuge befinden und aufgrund beEingefügt durch Ziff. II der V vom 16. Nov. 2011 (AS 2011 6233). Bereinigt gemäss
+Ziff. II Abs. 1 der V vom 29. Mai 2013 (AS 2013 1659) und Ziff. II Abs. 2 der V vom
+18. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2015 4961).
 
-53
+Eisenbahnverordnung
 
 742.141.1
-
-Eisenbahnen
 
 sonderer technischer oder betrieblicher Verhältnisse nach den Anforderungen
 für Eisenbahnanlagen erstellt oder betrieben werden müssen, um einen vorschriftsgemässen Eisenbahnbetrieb zu erlauben und für diesen den grösstmöglichen Nutzen zu erzielen, insbesondere:
@@ -3557,9 +3043,6 @@ Weichenheizungen, auch wenn sie vom allgemeinen Landesnetz versorgt sind),
 Stellwerk mit Aussenanlagen (Signale, Weichen, Zugabfertigung auf
 Perron) und deren Stromversorgungsanlagen,
 4. Stromversorgungen allgemeiner Art ab dem Bahnstromsystem (zwischen Bahnstromerzeugungsanlage und Niederspannungs-Leistungsschalter);
-
-54
-
 f.
 
 Schutztechnik und Leittechnikanlagen:
@@ -3570,15 +3053,13 @@ Signalisierung oder Anzeige bewirken.
 2. Leittechnikanlagen umfassen im Zusammenhang mit dem Bahnstromversorgungsnetz insbesondere die ganz oder überwiegend dem Eisenbahnbetrieb dienende Netzleittechnik und die örtlichen Leitsysteme. Sie
 schliessen die zugehörige Datenfernübertragung ein.
 
-g
-
-Elektrische Teile von Fahrzeugen, insbesondere die elektrischen Teile von
-Schienenfahrzeugen und Trolleybussen.
-
-Eisenbahnverordnung
+47
 
 742.141.1
-Anhang 5185
+
+Eisenbahnen
+
+Anhang 5177
 (Art. 15a Abs. 1)
 
 Nicht interoperable normalspurige Strecken:
@@ -3599,21 +3080,20 @@ Arth-Goldau–Rigi–Vitznau
 Niederbipp–Oberbipp
 Wohlen–Villmergen
 
-185
+177
+
+48
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1659).
 
-55
+Eisenbahnverordnung
 
 742.141.1
-
-Eisenbahnen
-
-Anhang 6186
+Anhang 6178
 (Art. 15a Abs. 2)
 
-Interoperables Hauptnetz:
+Interoperables Hauptnetz
 Lausanne–Vevey
 Vevey–Les Paluds (bif)–St-Maurice
 St-Maurice–Martigny
@@ -3629,7 +3109,7 @@ Denges-Echandens–Renens VD
 Renens VD–Lausanne
 Châtelaine (bif)–La Plaine–Front. (–Bellegarde)
 St-Jean (bif)–Genève La Praille
-Genève La Praille–Stade–La Praille (cul-du-sac)
+Genève La Praille–Stade–La Praille (cul-de-sac)
 Chatelaîne (bif)–Genève La Praille
 Lonay-Préveranges–Lausanne-Triage
 Lausanne-Triage–Renens VD
@@ -3641,18 +3121,20 @@ Denges-Echandens–Lécheires (bif)
 Lécheires (bif)–Bussigny
 Renens VD–Lausanne Sébeillon–Lausanne
 Renens VD–Bussigny
-Bussigny–Cossonay–Daillens (bif)
-186
 
-56
+178
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1659).
+Eingefügt durch Ziff. II Abs. 2 der V vom 29. Mai 2013 (AS 2013 1659).
+Fassung gemäss Ziff. II Abs. 3 der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016
+(AS 2015 4961).
 
-Eisenbahnverordnung
+49
 
 742.141.1
 
+Eisenbahnen
+
+Bussigny–Cossonay–Daillens (bif)
 Daillens (bif)–Chavornay
 Chavornay–Yverdon
 Yverdon–Auvernier
@@ -3686,13 +3168,13 @@ Frutigen Nordportal (Abzw)–Lötschberg-Basistunnel–St. German (Abzw)
 Frutigen–Frutigen Nordportal (Abzw)
 Thun–Spiez
 Biel/Bienne–Biel Mett (Abzw)
-Biel Mett (Abzw)–Lengnau
-57
+50
+
+Eisenbahnverordnung
 
 742.141.1
 
-Eisenbahnen
-
+Biel Mett (Abzw)–Lengnau
 Lengnau–Solothurn West
 Solothurn West–Solothurn
 Solothurn–Niederbipp
@@ -3726,13 +3208,10 @@ Basel Bad Bf RB W 568–Infrastrukturgrenze HBS–Basel Kleinhüningen Hafen
 Basel Bad Bf RB W 568–Basel Bad Rbf Staatsgrenze
 Muttenz–Gellert (Abzw)
 Pratteln–Basel SBB RB
-Basel SBB RB–Ruchfeld (Abzw)
-58
-
-Eisenbahnverordnung
+51
 
 742.141.1
-
+Basel SBB RB–Ruchfeld (Abzw)
 Basel SBB RB–Basel SBB GB
 Basel SBB GB–Basel SBB
 Ruchfeld (Abzw)–Basel GB
@@ -3766,10 +3245,15 @@ Taverne-Torricella–Lugano Vedeggio
 Balerna–Chiasso Sm
 Rupperswil–Lenzburg
 Lenzburg–Gexi (Abzw)
-Gexi (Abzw)–Othmarsingen
-59
+52
+
+Eisenbahnen
+
+Eisenbahnverordnung
 
 742.141.1
+
+Gexi (Abzw)–Othmarsingen
 Othmarsingen–Gruemet (Abzw)
 Gruemet (Abzw)–Heitersberg-Tunnel–Killwangen-Spreitenbach
 Gexi (Abzw)–Hendschiken
@@ -3796,22 +3280,20 @@ Dietikon–Zürich Mülligen–Zürich Altstetten
 Zürich Altstetten–Hard (Abzw)–Zürich Oerlikon
 Killwangen-Spreitenbach–Zürich Altstetten
 Zürich Altstetten–Zürich HB
-Zürich Altstetten–Zürich Hardbrücke–Zürich HB (Gl. 21–24)
+Zürich Altstetten–Zürich Hardbrücke–Zürich HB (Gl. 41-44)
 Zürich Altstetten–Zürich GB
 Zürich GB–Zürich Aussersihl (Abzw)
 Wallisellen–Zürich Oerlikon
 Zürich Oerlikon–Zürich Wipkingen–Zürich HB
 Winterthur–Effretikon
 Effretikon–Hürlistein (Abzw) –Bassersdorf
-Bassersdorf–Zürich Flughafen–Opfikon (Abzw)
-60
-
-Eisenbahnen
-
-Eisenbahnverordnung
+53
 
 742.141.1
 
+Eisenbahnen
+
+Bassersdorf–Zürich Flughafen–Opfikon (Abzw)
 Opfikon (Abzw)–Zürich Oerlikon
 Zürich Oerlikon–Hard (Abzw)–Zürich Hardbrücke–Zürich HB
 Effretikon–Hürlistein (Abzw)–Dietlikon
@@ -3823,7 +3305,8 @@ Eglisau–Bülach
 Bülach–Oberglatt
 Oberglatt–Glattbrugg
 Glattbrugg–Zürich Oerlikon
-Zürich Oerlikon–Hard (Abzw)–Zürich Hardbrücke–Zürich HB (Gl. 21–24)
+Zürich Oerlikon–Hard (Abzw)–Zürich Hardbrücke–Zürich HB (Gl. 41-44)
+Zürich Oerlikon–Weinbergtunnel–Zürich HB (Gl. 31–34 und A-Gruppe) (Durchmesserlinie)
 Glattbrugg–Opfikon Süd (Abzw)–Zürich Seebach
 Schaffhausen–Infrastrukturgrenze Gemeinschaftsbahnhof–Thayngen Staatsgrenze
 St. Margrethen–Grenze (–Lustenau)
@@ -3834,17 +3317,18 @@ St. Gallen–St. Gallen St. Fiden
 St. Gallen St. Fiden–Rorschach
 Rorschach–St. Margrethen
 Zürich HB–Zürich Aussersihl (Abzw)
+Zürich HB (Gl. 31–34 und A-Gruppe)–Kohlendreieckbrücke–Zürich Vorbahnhof–
+Letzigrabenbrücke–Zürich Altstetten (Durchmesserlinie)
 Zürich Aussersihl (Abzw)–Zürich Wiedikon
 Zürich Wiedikon–Thalwil
 Zürich Aussersihl (Abzw)–Zimmerberg-Basistunnel–Thalwil
 
-61
+54
+
+Eisenbahnverordnung
 
 742.141.1
-
-Eisenbahnen
-
-Anhang 7187
+Anhang 7179
 (Art. 15b Abs. 2)
 
 Technische Spezifikationen Interoperabilität
@@ -3897,16 +3381,16 @@ Verordnung (EU) Nr. 1301/2014 der Kommission vom 18. November 2014
 über die technische Spezifikation für die Interoperabilität des Teilsystems
 «Energie» des Eisenbahnsystems in der Europäischen Union, Fassung gemäss ABl. L 356 vom 12.12.2014; S. 179.
 
-187
+179
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 29. Mai 2013 (AS 2013 1659). Fassung gemäss
-Ziff. II Abs. 3 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4961).
+Ziff. II Abs. 3 der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2015 4961).
 
-62
-
-Eisenbahnverordnung
+55
 
 742.141.1
+
+Eisenbahnen
 
 8.
 
@@ -3938,10 +3422,4 @@ Verordnung (EU) Nr. 1305/2014 der Kommission vom 11. Dezember 2014
 Europäischen Union und zur Aufhebung der Verordnung (EG) Nr. 62/2006
 der Kommission, Fassung gemäss ABl. L 356 vom 12.12.2014, S. 438.
 
-63
-
-742.141.1
-
-64
-
-Eisenbahnen
+56
