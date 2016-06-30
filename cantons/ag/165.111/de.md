@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4128/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/4129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "pdf"
 ---
@@ -12,24 +12,23 @@ format: "pdf"
 165.111
 
 Personal- und Lohnverordnung (PLV)
-Vom 25. September 2000 (Stand 1. Januar 2013)
+Vom 25. September 2000 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 1, 6, 15 Abs. 2, 23 Abs. 3, 25 Abs. 1 und 37 Abs. 3 des
 Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
-16. Mai 2000 1), die §§ 5 Abs. 4, 9 Abs. 1 und 3, 14 Abs. 2, 16 Abs. 3, 20 Abs. 1
-und 2, 29 Abs. 2 sowie Anhang III Ziffer 1 Abs. 2 des Dekrets über die Löhne des
-kantonalen Personals (Lohndekret) vom 30. November 1999 2) und auf § 5 Abs. 1
-des Organisationsgesetzes vom 26. März 1985 3),
+16. Mai 2000 1), die §§ 5 Abs. 4, 9 Abs. 1 und 3, 14 Abs. 2, 16 Abs. 3, 20 Abs. 1 und
+2, 29 Abs. 2 sowie Anhang III Ziffer 1 Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 2) und auf § 5 Abs. 1 des
+Organisationsgesetzes vom 26. März 1985 3),
 beschliesst:
 
 1. Geltungsbereich 4)
 § 1
 Geltungsbereich
-1
 Diese Verordnung gilt für alle Mitarbeiterinnen und Mitarbeiter des Kantons.
 2
 Vorbehalten bleiben abweichende und ergänzende Regelungen in andern Erlassen.
+1
 
 1)
 2)
@@ -51,7 +50,6 @@ AGS 2000 S. 256
 2. Anstellungsbehörden und Vorgesetzte 1)
 § 2
 Aufgaben und Kompetenzen der Anstellungsbehörden
-1
 Die Anstellungsbehörden haben folgende Aufgaben und Kompetenzen:
 a) * Begründung und Auflösung des Anstellungsverhältnisses;
 b)
@@ -64,6 +62,8 @@ weitere Kompetenzen gemäss dieser Verordnung.
 Ist der Regierungsrat Anstellungsbehörde, nehmen die Vorgesetzen der Mitarbeiterin oder des Mitarbeiters die Kompetenzen gemäss Absatz 1 lit. c und d wahr. Für
 die Staatsschreiberin oder den Staatsschreiber übernimmt der Landammann die
 Funktion des Vorgesetzten.
+1
+
 § 3
 Aufgaben und Kompetenzen der Vorgesetzten
 Die Vorgesetzten tragen die Führungsverantwortung für die ihnen unterstellten
@@ -133,7 +133,6 @@ die Funktionen der Anstellungsbehörde wahr.
 3. Begründung des Anstellungsverhältnisses 1)
 § 7
 Ausschreibung
-1
 Offene Stellen sind von den Anstellungsbehörden auszuschreiben.
 2
 In begründeten Einzelfällen kann die Anstellungsbehörde auf eine Ausschreibung
@@ -143,6 +142,7 @@ Schutzes der Persönlichkeitsrechte einer Mitarbeiterin oder eines Mitarbeiters.
 Die Ausschreibung erfolgt im Auftrag der Anstellungsbehörde durch die Abteilung
 Personal und Organisation oder gemäss den Vorgaben der Abteilung Personal und
 Organisation durch die Anstellungsbehörde.
+1
 
 1)
 
@@ -153,7 +153,6 @@ Inkrafttreten: 1. November 2000
 165.111
 § 8
 Anstellungsvertrag
-1
 Das Anstellungsverhältnis wird durch öffentlich-rechtlichen Vertrag zwischen der
 Anstellungsbehörde als Vertreterin des Kantons und der Mitarbeiterin oder dem
 Mitarbeiter begründet. *
@@ -161,6 +160,8 @@ Mitarbeiter begründet. *
 Die Anstellungsbehörde stellt den Anstellungsvertrag gemäss den formellen Vorgaben der Abteilung Personal und Organisation aus.
 3
 Vertragsänderungen sind schriftlich zu vereinbaren.
+1
+
 § 9
 Probezeit
 1
@@ -172,6 +173,7 @@ Während der Probezeit kann das Anstellungsverhältnis beidseitig jederzeit mit
 einer Frist von 7 Tagen gekündigt werden. *
 § 10
 Befristung des Vertrags
+1
 Das Anstellungsverhältnis ist in der Regel unbefristet. *
 2
 Die Befristung eines Vertrags und dessen Verlängerung sind nur in begründeten
@@ -180,8 +182,6 @@ werden.
 3
 Wird ein befristetes Anstellungsverhältnis in ein unbefristetes überführt, so ist ein
 neuer Anstellungsvertrag abzuschliessen. *
-1
-
 § 11
 Interner Stellenwechsel
 1
@@ -197,7 +197,6 @@ Der Zeitpunkt des Stellenwechsels kann einvernehmlich festgesetzt werden. Andern
 4. Beendigung des Anstellungsverhältnisses
 § 12
 Beendigungsarten
-1
 Das Anstellungsverhältnis endet durch:
 a)
 Auflösung im gegenseitigen Einvernehmen;
@@ -213,22 +212,21 @@ f)
 Auflösung infolge Arbeitsunfähigkeit wegen Krankheit oder Unfall;
 g)
 Tod.
+1
+
 § 13
 Auflösung im gegenseitigen Einvernehmen
+1
 Das Anstellungsverhältnis kann durch schriftliche Vereinbarung zwischen der
 Anstellungsbehörde und der Mitarbeiterin oder dem Mitarbeiter jederzeit aufgelöst
 werden. *
-
-1
-
 § 14
 Ordentliche Kündigung
+1
 Das Anstellungsverhältnis kann beidseitig unter Einhaltung der gesetzlichen Fristen auf das Ende eines Monats durch schriftliche Mitteilung gekündigt werden.
 2
 Die Anstellungsbehörde muss die Kündigung schriftlich begründen und mit einer
 Rechtsmittelbelehrung versehen.
-1
-
 § 15
 Fristlose Auflösung
 1
@@ -237,6 +235,7 @@ Die fristlose Auflösung erfolgt schriftlich und ist zu begründen.
 Die fristlose Auflösung durch die Anstellungsbehörde ist mit einer Rechtsmittelbelehrung zu versehen.
 § 16
 Auflösung eines befristeten Anstellungsverhältnisses *
+1
 Das befristete Anstellungsverhältnis endet:
 a)
 mit dem Ablauf der Frist;
@@ -245,14 +244,10 @@ durch fristlose Auflösung;
 c)
 durch Kündigung, wo ein Kündigungsvorbehalt vertraglich vereinbart worden
 ist.
-
-1
-
 § 17
 Erreichen der Altersgrenze
 Das Anstellungsverhältnis endet ohne Kündigung am letzten Tag des Monats, in
 dem die Mitarbeiterin oder der Mitarbeiter das 65. Altersjahr vollendet. *
-
 1
 
 5
@@ -262,25 +257,25 @@ dem die Mitarbeiterin oder der Mitarbeiter das 65. Altersjahr vollendet. *
 
 Nach Erreichen der Altersgrenze kann das Anstellungsverhältnis als befristetes
 Anstellungsverhältnis weitergeführt werden. *
-
 § 18
 Auflösung infolge Arbeitsunfähigkeit durch Krankheit oder Unfall
+1
 Das Arbeitsverhältnis endet ohne Kündigung im Zeitpunkt der Ausrichtung einer
 vollen Invalidenrente gemäss den Bestimmungen des Bundesgesetzes über die Invalidenversicherung 1).
 2
 Bei andauernder teilweiser Arbeitsunfähigkeit, spätestens aber im Zeitpunkt der
 Zusprechung einer Teilinvalidenrente klärt die Anstellungsbehörde die Möglichkeiten einer Umgestaltung des Anstellungsverhältnisses oder eines internen Stellenwechsels ab. *
-1
 
 5. Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
 § 19
 Schutz der Persönlichkeit
-1
 Der Kanton trifft alle Massnahmen, die zur Verhinderung von sexueller Belästigung und Mobbing notwendig und angemessen sind und informiert die Mitarbeiterinnen und Mitarbeiter über die Möglichkeiten zur Wahrnehmung ihrer Rechte.
 2
 Die Departemente, die Staatskanzlei, die Justizbehörden und die unselbstständigen
 Anstalten bezeichnen je eine interne Anlaufstelle für Mitarbeiterinnen und Mitarbeiter, die von sexueller Belästigung oder von Mobbing betroffen sind. Sie melden
 diese Stelle der Abteilung Personal und Organisation.
+1
+
 § 20
 Schutz vor ungerechtfertigten Angriffen
 1
@@ -293,13 +288,12 @@ Gerichts- und Anwaltskosten werden übernommen, wenn eine rechtliche Vertretung 
 der Mitarbeiterin oder des Mitarbeiters zu wahren oder finanziellen Schaden abzuwenden oder zu beseitigen.
 § 21
 Personalakten, Datenschutz
+1
 Die Departemente, die Staatskanzlei, die Justizbehörden sowie die Direktionen der
 unselbstständigen Anstalten bezeichnen die zuständigen Stellen für die Führung der
 Personalakten.
 2
 Personendaten dürfen nur so weit bearbeitet werden, als sie für das Anstellungsverhältnis relevante Daten enthalten. *
-1
-
 1)
 
 6
@@ -314,26 +308,26 @@ und Mitarbeitern auf Gesuch hin Auskunft und Einsicht in ihre persönlichen Akte
 und entscheidet über eine allfällige Berichtigung oder Beseitigung der darin enthaltenen Daten.
 § 22
 Mitarbeiterinnen- und Mitarbeitergespräch
-1
 Das Mitarbeiterinnen- und Mitarbeitergespräch wird durch die Vorgesetzten geführt. Auf Grund einer Vereinbarung mit der Mitarbeiterin oder dem Mitarbeiter
 können weitere Personen beigezogen werden.
+
+1
+
 § 23
 Vertrauensärztliche Untersuchung
+1
 Die Anstellungsbehörde kann eine vertrauensärztliche Untersuchung anordnen,
 wenn berechtigte Zweifel an der Arbeitsfähigkeit oder der Arbeitsunfähigkeit der
 Mitarbeiterin oder des Mitarbeiters bestehen.
 2
 Der Regierungsrat kann auf Antrag der Departemente, der Staatskanzlei, der Justizbehörden sowie der Direktionen der unselbstständigen Anstalten eine vertrauensärztliche Untersuchung für einzelne Berufsgruppen als obligatorisch erklären.
-1
-
 § 24
 Befreiung vom Amtsgeheimnis
 Mitarbeiterinnen und Mitarbeiter können vom Amtsgeheimnis befreit werden,
 wenn sie als Partei, Zeugin bzw. Zeuge oder gerichtliche Sachverständige vor einem
 Organ der Rechtspflege aussagen sollen.
 2
-Die Ermächtigung zur Äusserung wird auf Gesuch hin von der Departementsvorsteherin oder dem Departementsvorsteher, der Staatsschreiberin oder dem
-Staatsschreiber sowie den zuständigen Organen der Justizbehörden erteilt.
+Die Ermächtigung zur Äusserung wird auf Gesuch hin von der Departementsvorsteherin oder dem Departementsvorsteher, der Staatsschreiberin oder dem Staatsschreiber sowie den zuständigen Organen der Justizbehörden erteilt.
 3
 Die Ermächtigung darf verweigert werden, wenn wichtige Interessen des Kantons
 es verlangen oder wenn die Ermächtigung die Verwaltung in der Durchführung ihrer
@@ -342,6 +336,7 @@ Aufgaben wesentlich beeinträchtigen würde.
 
 § 25
 Nebenbeschäftigungen und öffentliche Ämter
+1
 Wird für Nebenbeschäftigungen Arbeitszeit in Anspruch genommen, so muss die
 beanspruchte Arbeitszeit kompensiert oder das Arbeitspensum reduziert werden.
 2
@@ -351,17 +346,17 @@ kompensiert werden.
 3
 Die Einnahmen aus Nebenbeschäftigungen und öffentlichen Ämtern verbleiben
 den Mitarbeiterinnen und Mitarbeitern.
-1
 
 7
 
 165.111
 § 26
 Arbeitszeugnis
-1
 Das Arbeitszeugnis muss der Mitarbeiterin oder dem Mitarbeiter spätestens am
 letzten Arbeitstag ausgehändigt werden. Zwischenzeugnisse werden innerhalb von
 14 Tagen ausgestellt.
+1
+
 § 26a * Disziplinarmassnahmen gegen Staatsanwältinnen und Staatsanwälte sowie
 gegen Jugendanwältinnen und Jugendanwälte
 1
@@ -403,7 +398,6 @@ An Angestellte sowie Beamtinnen und Beamte ab Lohnstufe 16 gemäss Einreihungspl
 
 § 28
 Ferienanspruch
-1
 Der jährliche Ferienanspruch beträgt: *
 a)
 25 Tage bis und mit dem Kalenderjahr, in dem der 20. Geburtstag begangen
@@ -415,15 +409,17 @@ e) * 30 Tage vom Beginn des Kalenderjahres an, in dem der 60. Geburtstag begange
 2
 Vorbehalten bleiben zusätzliche Ferientage auf Grund des von der Mitarbeiterin
 oder dem Mitarbeiter ausgewählten Arbeitszeitmodells.
+1
+
 § 29
 Berechnung der Ferien
+1
 Der Ferienanspruch wird für das Kalenderjahr berechnet.
 2
 Im Eintritts- und Austrittsjahr berechnet sich der Anspruch nach Massgabe der
 Dauer des Anstellungsverhältnisses, aufgerundet auf einen halben Tag. *
-1
-
 § 30 * Bezug der Ferien
+1
 Die Ferien sind in der Regel im Laufe des Kalenderjahres zu beziehen; dabei sollten wenigstens zwei Ferienwochen zusammenhängen.
 2
 Die bzw. der Vorgesetzte entscheidet über den Zeitpunkt der Ferien und nimmt
@@ -431,8 +427,6 @@ dabei auf die Wünsche der Mitarbeiterin bzw. des Mitarbeiters soweit Rücksicht
 dies mit den betrieblichen Bedürfnissen der einzelnen Organisationseinheiten vereinbar ist.
 3
 Nicht bezogene Ferien werden nur bei Austritt entschädigt.
-1
-
 § 31
 Kürzung der Ferien
 Bei unbezahltem Urlaub werden die Ferien für jeden vollen Monat um ein Zwölftel
@@ -442,9 +436,9 @@ Bei bezahlter Abwesenheit, welche länger als 4 Monate dauert, erfolgt eine Kür
 1
 
 § 32 * Feiertage
-1
 Feiertage sind den Wochenendtagen gleichgestellt. Als Feiertage gelten Karfreitag,
 Ostermontag, Auffahrtstag, Pfingstmontag, sowie Neujahr, Berchtoldstag, Weihnachten, Stephanstag, der Bundesfeiertag und der Nachmittag des 1. Mai.
+1
 
 9
 
@@ -452,10 +446,11 @@ Ostermontag, Auffahrtstag, Pfingstmontag, sowie Neujahr, Berchtoldstag, Weihnach
 2
 
 Der Maienzug Aarau, der Rutenzug Brugg, das Jugendfest Lenzburg, das Kinderfest Zofingen sowie der Verenatag Zurzach gelten ebenfalls als Feiertage. An den
-anderen Arbeitsorten können die Mitarbeitenden individuell einen zusätzlichen freien Tag beziehen.
-
+anderen Arbeitsorten können die Mitarbeitenden individuell einen zusätzlichen
+freien Tag beziehen.
 § 33
 Bezahlter Kurzurlaub *
+1
 Die Mitarbeiterinnen und Mitarbeiter erhalten bezahlten Kurzurlaub für:
 a) * Eigene Heirat oder Eintragung der eigenen Partnerschaft
 3 Tage
@@ -492,16 +487,14 @@ Die Anstellungsbehörde kann bei Vorliegen wichtiger persönlicher Gründe weite
 Mitarbeitende bis zum 30. Altersjahr haben für ausserschulische, unentgeltliche
 Jugendarbeit Anspruch auf einen unbezahlten Urlaub bis maximal 5 Tage pro Jahr.
 Der gewünschte Zeitpunkt des Jugendurlaubes ist der Anstellungsbehörde mindestens drei Monate im Voraus mitzuteilen. *
-1
-
 § 33a * Bezahlter Urlaub für ausserschulische Jugendarbeit
+1
 Handelt es sich bei den Mitarbeitenden gemäss § 33 Abs. 4 um Berufslernende
 beziehungsweise um Personen in einem in Bezug auf den Lohn in einer Berufslehre
 vergleichbaren, mindestens sechsmonatigen Praktikum, so besteht Anspruch auf
 einen bezahlten Urlaub in demselben Ausmass.
 2
 Der Zeitpunkt des Urlaubs gemäss Absatz 1 ist mit der Anstellungsbehörde mindestens drei Monate im Voraus zu vereinbaren.
-1
 
 1)
 
@@ -512,7 +505,6 @@ Verordnung über die Rekrutierung (VREK) vom 10. April 2002 (SR 511.11).
 165.111
 § 34
 Unbezahlter und bezahlter Urlaub
-1
 Die Departemente, die Staatskanzlei, die Justizbehörden sowie die Direktionen der
 unselbstständigen Anstalten können ihren Mitarbeiterinnen und Mitarbeitern unbezahlten Urlaub gewähren, wenn die betrieblichen Verhältnisse dies erlauben. Die
 maximale Dauer beträgt ein Jahr.
@@ -523,13 +515,15 @@ unselbstständigen Anstalten können bezahlten Urlaub gewähren für unbezahlte 
 Bei den Beamtinnen und Beamten der Justizbehörden entscheidet die Justizleitung,
 bei den übrigen Beamtinnen und Beamten das zuständige Departement über die
 Urlaubsgewährung gemäss § 33 Abs. 3 und 4 sowie § 34 Abs. 1 und 2. *
+1
+
 § 34a * Bezug des Schwangerschafts- und Mutterschaftsurlaubes
+1
 Mindestens 14 Wochen des bezahlten Schwangerschafts- und Mutterschaftsurlaubes sind ab der Niederkunft zu beziehen.
 2
 Schiebt die Mitarbeiterin den Anspruch auf die Mutterschaftsentschädigung gemäss Art. 16c Abs. 2 EOG 1) zufolge längeren Spitalaufenthaltes des Neugeborenen
 auf, wird der bezahlte Urlaub unterbrochen. Für die betreffende Zeit sind Überstunden zu kompensieren, Ferien zu beziehen, positive Gleitzeitsaldi abzubauen, oder es
 ist unbezahlter Urlaub zu beziehen.
-1
 
 7. Lohn 2)
 § 35
@@ -598,28 +592,24 @@ Die Funktionszulage kann auf mehrere Personen aufgeteilt werden, wenn diese die
 zusätzliche Funktion gemeinsam übernehmen.
 § 39
 Dienstaltersgeschenke
+1
 Die Berechnung der Dienstjahre erfolgt unabhängig vom Beschäftigungsgrad. Bei
 Arbeitsunterbruch werden frühere Anstellungsjahre inklusive Lehrjahre angerechnet.
 Unbezahlter Urlaub wird abgezogen.
 2
-Die Höhe des Dienstaltersgeschenks bemisst sich nach dem aktuellen Lohn. Bei
-wechselnden Arbeitspensen wird das Dienstaltersgeschenk auf Grund des durchschnittlichen Lohns der vorangegangenen 12 Monate berechnet. Falls der Lohn in
-den letzen 12 Monaten vor der Fälligkeit ohne Verschulden der Mitarbeiterin oder
-des Mitarbeiters reduziert wurde, wird das Dienstaltersgeschenk auf der Basis des
-früheren Beschäftigungsgrades ausgerichtet.
-1
-
-12
-
-165.111
+…*
 3
-
 Mitarbeiterinnen und Mitarbeiter erhalten kein Dienstaltersgeschenk, falls das
 Anstellungsverhältnis im Zeitpunkt der Fälligkeit gekündigt ist. *
 4
 Die Anstellungsbehörde entscheidet, ob das Dienstaltersgeschenk wegen ungenügenden Leistungen nicht gewährt wird.
+
+12
+
+165.111
 § 40
 Einmalige Prämien
+1
 Die Anstellungsbehörde entscheidet auf Antrag der Vorgesetzten im Rahmen der
 ihr zur Verfügung stehenden ordentlichen Mittel über die Ausrichtung von einmaligen Prämien. Kriterien sind Qualität und bzw. oder Quantität der Leistungen sowie
 das Arbeitsverhalten.
@@ -638,10 +628,9 @@ In Spezialfonds vorgesehene Prämien zugunsten bestimmter Personalgruppen oder
 einzelner Personen dürfen mit Prämien gemäss Absatz 1 und 2 kumuliert werden,
 sofern sie sich nicht auf dieselben ausserordentlichen Leistungen oder speziellen
 Arbeiten beziehen. *
-1
-
 § 41
 Funktionsänderung und neue Arbeitsplatzbewertung
+1
 Eine neue Arbeitsplatzbewertung wird vorgenommen bei einer wesentlichen und
 dauernden Veränderung der Funktion während der Dauer des Anstellungsverhältnisses oder bei einer wesentlichen Veränderung der Funktion im Rahmen einer Neubesetzung der Stelle. *
 2
@@ -652,27 +641,25 @@ Bewertungskommission durchgeführt.
 Sind die Departemente, die Staatskanzlei, die Justizbehörden oder die Direktionen
 der unselbstständigen Anstalten mit einem Entscheid der Bewertungskommission
 nicht einverstanden, entscheidet der Regierungsrat.
-1
-
 § 42
 Arbeitsmarktzulage
+1
 Auf Antrag der Departemente, der Staatskanzlei und der Justizbehörden klärt die
 Abteilung Personal und Organisation ab, ob die Voraussetzungen für die Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen gegeben sind.
 2
 Der Regierungsrat entscheidet auf Antrag des Departements Finanzen und Ressourcen über die Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen
 und legt die Zeitdauer und die Höhe der Arbeitsmarktzulage fest. *
-1
-
-13
-
-165.111
 § 43
 Naturalleistungen
 1
 Die Departemente, die Staatskanzlei, die Justizbehörden sowie die Direktionen der
 unselbstständigen Anstalten entscheiden, ob für Mahlzeiten, die am Arbeitsort eingenommen werden müssen und zu Lasten des Arbeitgebers gehen, Abzüge vom
 Lohn vorgenommen werden. Die Höhe der Abzüge bestimmt sich nach den Vorschriften der Sozialversicherungsgesetzgebung.
+13
+
+165.111
 2
+
 Der Mietzins für Dienstwohnungen wird durch das Departement Finanzen und
 Ressourcen festgelegt, soweit dieses die Kompetenz nicht an andere Stellen übertragen hat; allfällige Inkonvenienzen durch die Verpflichtung, eine bestimmte Wohnung zu benutzen, können in Absprache mit den für die Anstellung zuständigen
 Stellen durch einen Mietzinsabzug gemäss den Richtlinien des Regierungsrates berücksichtigt werden. *
@@ -702,27 +689,26 @@ oder der Mitarbeiter die für den Bezug notwendigen Unterlagen nicht einreicht.
 8. Organisation des Personalwesens
 § 46
 Aufgaben und Kompetenzen der Abteilung Personal und Organisation
-1
 Die Abteilung Personal und Organisation unterstützt den Regierungsrat in Fragen
 der Personalpolitik. Sie erbringt Dienstleistungen für die Departemente, die Staatskanzlei, die Justizbehörden sowie für die unselbstständigen Anstalten. Sie formuliert
 die Grundlagen der Personalentwicklung und organisiert Bildungsveranstaltungen.
 Sie sorgt für einen einheitlichen Vollzug der personal- und lohnrechtlichen Bestimmungen und ist zuständig für ein entsprechendes Controlling.
+1
 
-14
-
-165.111
 § 47
 Aufgaben und Kompetenzen der Personalverantwortlichen
-1
 Die Departemente, die Staatskanzlei und die Justizbehörden bezeichnen ihre Personalverantwortlichen.
 2
 Die Personalverantwortlichen sind im Rahmen der personalpolitischen und personalrechtlichen Vorschriften sowie der departementalen Regelungen zuständig für die
 Belange des Personalwesens.
+1
 
+14
+
+165.111
 9. Rechtsschutz 1)
 § 48
 Verfügungen und Entscheide vertraglicher Natur
-1
 In der Form der Verfügung werden erlassen:
 a)
 Einreihung in die Lohnstufe,
@@ -739,6 +725,8 @@ f)
 Entscheid über die Nichtgewährung von Dienstaltersgeschenken.
 2
 Alle anderen personalrechtlichen Belange sind vertraglich zu regeln.
+1
+
 § 49
 
 Schlichtungskommission
@@ -748,10 +736,8 @@ Der Regierungsrat wählt die Präsidentin beziehungsweise den Präsidenten und d
 Mitglieder der Schlichtungskommission auf 4 Jahre. *
 § 50
 b) Sekretariat
-Die Staatskanzlei führt das Sekretariat der Schlichtungskommission.
-
 1
-
+Die Staatskanzlei führt das Sekretariat der Schlichtungskommission.
 § 51 *
 
 …
@@ -760,22 +746,11 @@ Die Staatskanzlei führt das Sekretariat der Schlichtungskommission.
 d) Entschädigung
 1
 Die Entschädigung der Präsidentin oder des Präsidenten der Schlichtungskommission richtet sich nach Anhang II zum Lohndekret 2).
-
-1)
-2)
-
-Inkrafttreten: 1. November 2000
-SAR 165.130
-
-15
-
-165.111
 2
-
 Die Entschädigung der übrigen Mitglieder der Schlichtungskommission richtet
 sich nach den für die Bezirksgerichte geltenden Ansätzen gemäss Dekret über die
 Entschädigung der nebenamtlichen Richterinnen und Richter vom 21. September
-2010 1). *
+2010 3). *
 § 53
 e) Besetzung
 1
@@ -784,6 +759,17 @@ Präsidentin oder dem Präsidenten und 2 von ihnen bezeichneten Mitgliedern zusa
 2
 Ist die Präsidentin oder der Präsident verhindert, übernimmt ein Mitglied der
 Schlichtungskommission den Vorsitz.
+1)
+2)
+3)
+
+Inkrafttreten: 1. November 2000
+SAR 165.130
+SAR 155.560
+
+15
+
+165.111
 § 54
 
 Schlichtungsverfahren
@@ -793,6 +779,7 @@ Das Begehren um Durchführung des Schlichtungsverfahrens ist schriftlich einzure
 Begründung enthalten.
 § 55
 b) Sachverhaltsfeststellung; Beweismittel
+1
 Die Parteien haben die für die Behandlung des Streitfalles notwendigen Unterlagen
 einzureichen.
 2
@@ -800,10 +787,9 @@ Die Schlichtungskommission stellt den Sachverhalt von Amtes wegen fest. Sie
 würdigt die eingereichten Unterlagen nach freiem Ermessen und kann die Parteien
 und von diesen bezeichnete Personen formlos befragen, schriftliche Auskünfte einholen und einen Augenschein durchführen. Sie gibt den Beteiligten Gelegenheit zur
 schriftlichen Stellungnahme.
-1
-
 § 56
 c) Empfehlung
+1
 Die Schlichtungskommission eröffnet den am Verfahren Beteiligten das Ergebnis
 spätestens 3 Monate nach Eingang des Gesuches in schriftlicher Form. Die Empfehlung enthält folgende Angaben:
 a)
@@ -823,15 +809,10 @@ Bezeichnung der den Parteien zur Verfügung stehenden Rechtsmittel,
 h)
 Unterschrift der Präsidentin oder des Präsidenten.
 
-1
-
-1)
-
 16
 
-SAR 155.560
-
 165.111
+
 10. Schluss- und Übergangsbestimmungen
 § 57
 Aufhebung geltenden Rechts
@@ -858,11 +839,10 @@ Waldarbeiter der Staatsforstverwaltung (Forstpersonalverordnung) vom
 13. Januar 1975 6).
 § 58
 Änderung geltenden Rechts
+1
 Die Vollziehungsverordnung zum Bundesgesetz über die Gleichstellung von Frau
 und Mann vom 3. Juli 1996 7) wird wie folgt geändert: 8)
 Text im betreffenden Erlass eingefügt.
-1
-
 § 58a * Publikation von Änderungen
 1
 Änderungen, welche eine Verschlechterung der Stellung der Mitarbeiterinnen und
@@ -975,6 +955,7 @@ Beschluss
 24.10.2012
 24.10.2012
 24.10.2012
+04.11.2015
 
 Inkrafttreten
 01.04.2001
@@ -1030,6 +1011,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.07.2016
 
 Element
 § 57 Abs. 1, lit. d)
@@ -1085,6 +1067,7 @@ Element
 § 44 Abs. 2
 § 44 Abs. 3
 § 49 Abs. 1
+§ 39 Abs. 2
 
 Änderung
 geändert
@@ -1140,6 +1123,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2001 S. 37
@@ -1195,6 +1179,7 @@ AGS 2012/7-24
 AGS 2012/7-24
 AGS 2012/7-24
 AGS 2012/7-24
+AGS 2016/2-8
 
 19
 
@@ -1241,6 +1226,7 @@ Element
 § 34 Abs. 3
 § 34a
 § 35 Abs. 2
+§ 39 Abs. 2
 § 39 Abs. 3
 § 40 Abs. 2bis
 § 40 Abs. 3
@@ -1298,6 +1284,7 @@ Beschluss
 27.06.2012
 16.08.2006
 27.06.2012
+04.11.2015
 24.10.2012
 17.12.2008
 27.02.2002
@@ -1353,6 +1340,7 @@ Inkrafttreten
 01.01.2013
 01.01.2007
 01.01.2013
+01.07.2016
 01.01.2013
 01.01.2009
 01.04.2002
@@ -1408,6 +1396,7 @@ eingefügt
 geändert
 eingefügt
 geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -1463,6 +1452,7 @@ AGS 2012/7-24
 AGS 2012/5-9
 AGS 2006 S. 166
 AGS 2012/5-9
+AGS 2016/2-8
 AGS 2012/7-24
 AGS 2009 S. 33
 AGS 2002 S. 82
