@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 153.100"
 title: "Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung"
 lang: "de"
-version: "2013-11-14"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.100/versions/3425/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.100/versions/3803/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4847"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung
 
 (Organisationsreglement, OgR)
 
-Vom 17. Dezember 2002 (Stand 14. November 2013)
+Vom 17. Dezember 2002 (Stand 1. Juli 2016)
 
 Der Gemeinderat Riehen,
 
@@ -71,8 +71,8 @@ erlässt:
 - b) bereitet er die Leistungsaufträge und Globalkredite zu Handen des Einwohnerrats vor,
 - c) unterbreitet er dem Einwohnerrat weitere Vorlagen und Berichte sowie Antworten auf politische Vorstösse,
 - d) steuert er in Konkretisierung der Leistungsaufträge die Tätigkeit der Gemeindeverwaltung durch jährliche Leistungsvereinbarungen (§ 34),
-- e) \* legt er auf Antrag der Gemeindeverwalterin oder des Gemeindeverwalters die Gliederung der Gemeindeverwaltung in Abteilungen und Stabsfunktionen fest und bestimmt die Stellvertretung der Gemeindeverwalterin oder des Gemeindeverwalters,
-- f) entscheidet er über die Schaffung, Änderung und Aufhebung der Stellen der Gemeindeverwalterin oder des Gemeindeverwalters, der Abteilungsleitenden und der Stabsfunktionen,
+- e) \* legt er auf Antrag der Verwaltungsleiterin oder des Verwaltungsleiters die Gliederung der Gemeindeverwaltung in Abteilungen und Stabsstellen fest und bestimmt die Stellvertretung der Verwaltungsleiterin oder des Verwaltungsleiters sowie der Generalsekretärin oder des Generalsekretärs,
+- f) \* entscheidet er über die Schaffung, Änderung und Aufhebung der Stellen der Verwaltungsleiterin oder des Verwaltungsleiters, der Generalsekretärin oder des Generalsekretärs sowie der Abteilungsleitenden und der Leitungen der Stabsstellen,
 - g) weist er den Abteilungsleitenden die Verantwortung für eine oder mehrere Produktgruppen zu,
 - h) \* sorgt er für ein Risikomanagement und ein internes Kontrollsystem (IKS) in der Gemeindeverwaltung, wertet die an ihn gerichteten Controllingberichte aus und erlässt die erforderlichen Richtlinien und Beschlüsse,
 - i) bestimmt er die Informationspolitik der Gemeinde.
@@ -83,7 +83,7 @@ erlässt:
 
 ###### § 6 Handeln im Zuständigkeitsbereich der Gemeindeverwaltung
 
-<sup>1</sup> Der Gemeinderat kann in Ausnahmesituationen oder im Rahmen seiner Aufsicht über die Gemeindeverwaltung auf Antrag eines seiner Mitglieder oder der Gemeindeverwalterin oder des Gemeindeverwalters in Angelegenheiten handeln, für die nach diesem Reglement die Gemeindeverwaltung zuständig ist. \*
+<sup>1</sup> Der Gemeinderat kann in Ausnahmesituationen oder im Rahmen seiner Aufsicht über die Gemeindeverwaltung auf Antrag eines seiner Mitglieder, der Verwaltungsleiterin oder des Verwaltungsleiters oder der Generalsekretärin oder des Generalsekretärs in Angelegenheiten handeln, für die nach diesem Reglement die Gemeindeverwaltung zuständig ist. \*
 
 <sup>2</sup> Sofern es sich nicht um eine besonders dringliche Angelegenheit handelt, holt er vorgängig die Stellungnahme der betroffenen Verwaltungsstellen ein.
 
@@ -134,8 +134,8 @@ erlässt:
 
 <sup>1</sup> Neben den Mitgliedern des Gemeinderats nehmen an den Ratssitzungen teil
 
-- a) die Gemeindeverwalterin oder der Gemeindeverwalter,
-- b) die Sekretärin oder der Sekretär für die Protokollführung.
+- a) \* die Verwaltungsleiterin oder der Verwaltungsleiter,
+- b) \* die Generalsekretärin oder der Generalsekretär.
 
 <sup>2</sup> Der Gemeinderat kann Mitglieder der Geschäftsleitung und weitere Fachpersonen der Gemeindeverwaltung zur Teilnahme an den Sitzungen einladen. Der Gemeinderat entscheidet situativ, ob sie den Beratungen des Gemeinderats beiwohnen. Der Beschlussfassung wohnen sie nur im Ausnahmefall bei. \*
 
@@ -143,7 +143,7 @@ erlässt:
 
 ###### § 11 Traktandenliste
 
-<sup>1</sup> Die Gemeindepräsidentin oder der Gemeindepräsident erstellt die Traktandenliste unter Berücksichtigung der Anträge der Mitglieder des Gemeinderats und der Gemeindeverwalterin oder des Gemeindeverwalters.
+<sup>1</sup> Die Gemeindepräsidentin oder der Gemeindepräsident erstellt die Traktandenliste unter Berücksichtigung der Anträge der Mitglieder des Gemeinderats, der Verwaltungsleiterin oder des Verwaltungsleiters oder der Generalsekretärin oder des Generalsekretärs. \*
 
 <sup>2</sup> Ein Geschäft kann auf die Traktandenliste gesetzt werden, wenn
 
@@ -273,21 +273,36 @@ erlässt:
 
 ## 3.2 Zuständigkeiten
 
-###### § 25 Gemeindeverwalterin oder Gemeindeverwalter
+###### § 25 Verwaltungsleiterin oder Verwaltungsleiter \*
 
-<sup>1</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter
+<sup>1</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter \*
 
 - a) leitet die Gemeindeverwaltung,
-- b) führt die Abteilungsleitenden und die Stabsfunktionen und steht der Geschäftsleitung vor,
+- b) \* führt die Abteilungsleitenden und die Leitungen der Stabsstellen Controlling und Personal und steht der Geschäftsleitung vor,
 - c) vertritt den Gemeinderat gegenüber der Gemeindeverwaltung und sorgt dafür, dass die Entscheide des Gemeinderats ausgeführt werden,
 - d) vertritt die Gemeindeverwaltung gegenüber dem Gemeinderat und nimmt mit beratender Stimme und Antragsrecht an dessen Sitzungen teil,
-- e) \* koordiniert die abteilungs- und produktgruppenübergreifenden Massnahmen und Tätigkeiten, namentlich in Bezug auf die Leistungserbringung, die Planung, die Berichterstattung und die Kommunikation,
+- e) \* koordiniert die abteilungs- und produktgruppenübergreifenden Massnahmen und Tätigkeiten, namentlich in Bezug auf die Leistungserbringung, die Planung, die Berichterstattung sowie die Kommunikation nach innen,
 - f) \* stellt ein Internes Kontrollsystem sicher,
 - g) stellt sicher, dass die Abteilungsleitenden die Organisation ihrer Abteilung zweckmässig festlegen und die Zuständigkeiten eindeutig und umfassend zuweisen.
 
-<sup>2</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter bezieht die Geschäftsleitung in die Entscheidfindung mit ein.
+<sup>2</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter bezieht die Geschäftsleitung in die Entscheidfindung mit ein. \*
 
-<sup>3</sup> Soweit erforderlich kann sie oder er den Abteilungsleitenden und den Stabsmitarbeitenden im Bereich der Organisation einschliesslich der Zuweisung von Zuständigkeiten oder der Personalführung Weisungen erteilen. \*
+<sup>3</sup> Soweit erforderlich kann sie oder er der Generalsekretärin oder dem Generalsekretär, den Abteilungsleitenden und den Leitungen der Stabsstellen Personal und Controlling im Bereich der Organisation einschliesslich der Zuweisung von Zuständigkeiten oder der Personalführung Weisungen erteilen. \*
+
+###### § 25a \* Generalsekretärin oder Generalsekretär
+
+<sup>1</sup> Die Generalsekretärin oder der Generalsekretär
+
+- a) führt die Stabsstellen Recht, Kommunikation und Zentralsekretariat sowie den Ratsdienst des Einwohnerrats,
+- b) sorgt für die Planung, Koordination und Kontrolle der Geschäfte des Gemeinderats und führt das Protokoll der Gemeinderatssitzungen,
+- c) nimmt mit beratender Stimme und Antragsrecht an den Sitzungen des Gemeinderats teil und sorgt für die korrekten Verfahrensabläufe,
+- d) ist verantwortlich für die Planung der Geschäfte des Einwohnerrats in Zusammenarbeit mit dem Ratsbüro und dem Ratsdienst des Einwohnerrats,
+- e) organisiert das Protokollwesen für die Behörden,
+- f) sorgt an der Schnittstelle zwischen Verwaltung und Behörden für die fristgerechte Erledigung der parlamentarischen Vorstösse,
+- g) informiert im Zusammenhang mit den Geschäften des Gemeinderats und des Einwohnerrats die Geschäftsleitung,
+- h) stellt zusammen mit der Stabsstelle Kommunikation sowie der Abteilungsleitung Publikums- und Behördendienste und in Absprache mit der Verwaltungsleiterin oder dem Verwaltungsleiter sowie den übrigen Abteilungsleitenden und Stabsstellen eine zweckmässige Kommunikationsstrategie sicher,
+- i) koordiniert und steuert für den Gemeinderat die Behördenkommunikation,
+- j) stellt in Zusammenarbeit mit der Stabsstelle Recht, der Verwaltungsleiterin oder dem Verwaltungsleiter sowie den Abteilungsleitenden und übrigen Stabsstellen die Aktualisierung der kommunalen Gesetzgebung sicher.
 
 ###### § 26 Abteilungsleitende
 
@@ -299,24 +314,24 @@ erlässt:
 
 <sup>2</sup> In ihrer Funktion als Kostenstellenverantwortliche erbringen sie zusammen mit den ihrer Abteilung zugeordneten Mitarbeitenden die bestellten Leistungen im Rahmen der verfügbaren Ressourcen. \*
 
-<sup>3</sup> Sie legen nach Rücksprache mit der Gemeindeverwalterin oder dem Gemeindeverwalter die Organisation ihrer Abteilung fest und bestimmen eindeutig und umfassend die Zuständigkeiten, namentlich die Produkt- und die Kostenstellenverantwortung. \*
+<sup>3</sup> Sie legen nach Rücksprache mit der Verwaltungsleiterin oder dem Verwaltungsleiter die Organisation ihrer Abteilung fest und bestimmen eindeutig und umfassend die Zuständigkeiten, namentlich die Produkt- und die Kostenstellenverantwortung. \*
 
 <sup>4</sup> Sie führen ihre Abteilungen nach den Führungsgrundsätzen des Gemeinderats. \*
 
 ###### § 27 Geschäftsleitung
 
-<sup>1</sup> Die Geschäftsleitung besteht aus der Gemeindeverwalterin oder dem Gemeindeverwalter und den Abteilungsleitenden. Das Statut kann vorsehen, dass der Geschäftsleitung weitere Personen angehören. \*
+<sup>1</sup> Die Geschäftsleitung besteht aus der Verwaltungsleiterin oder dem Verwaltungsleiter und der Generalsekretärin oder dem Generalsekretär sowie den Abteilungsleitenden. Das Statut kann vorsehen, dass der Geschäftsleitung weitere Personen angehören. \*
 
 <sup>2</sup> Der Geschäftsleitung kommen insbesondere folgende Aufgaben zu: \*
 
-- a) Sie unterstützt den Gemeindeverwalter oder die Gemeindeverwalterin in der Gesamtführung der Verwaltung, in der Koordination und in der Entscheidfindung in allen Geschäften, die nicht ausschliesslich einzelne Abteilungen betreffen.
-- b) Sie übernimmt Verantwortung für die Entwicklung der Gesamtorganisation, für die Strukturkosten sowie für übergeordnete Themen, namentlich aus den Bereichen Personal, Informatik, Kommunikation und Internes Kontrollsystem.
+- a) \* Sie unterstützt die Verwaltungsleiterin oder den Verwaltungsleiter in der Gesamtführung der Verwaltung, in der Koordination und in der Entscheidfindung in allen Geschäften, die nicht ausschliesslich einzelne Abteilungen betreffen.
+- b) \* Sie unterstützt die Verwaltungsleiterin oder den Verwaltungsleiter in der Verantwortung für die Entwicklung der Gesamtorganisation, für die Strukturkosten sowie für die Umsetzung der übergeordneten Themen, namentlich aus den Bereichen Personal, Informatik, Kommunikation und Internes Kontrollsystem.
 - c) Sie definiert allgemein gültige Vorgaben und Standards für die Aufgabenerfüllung der Verwaltung.
-- d) Sie berät generelle Weisungen der Gemeindeverwalterin oder des Gemeindeverwalters sowie der Leitung des Fachbereichs Personal im Bereich Organisation und Personal und beschliesst abteilungsübergreifende Massnahmen.
+- d) \* Sie berät generelle Weisungen der Verwaltungsleiterin oder des Verwaltungsleiters sowie der Leitung des Fachbereichs Personal im Bereich Organisation und Personal und beschliesst abteilungsübergreifende Massnahmen.
 - e) Sie sorgt für eine gute abteilungsübergreifende Zusammenarbeit.
-- f) Sie definiert gemeinsam mit der oder dem Kommunikationsverantwortlichen die Themen und Projekte mit Kommunikationsbedarf nach Aussen und nach Innen.
+- f) \* Sie definiert gemeinsam mit der Stabsstelle Kommunikation Themen und Projekte mit Kommunikationsbedarf nach Aussen und nach Innen.
 
-<sup>3</sup> Können sich die Mitglieder der Geschäftsleitung in einer Frage nicht einigen, entscheidet die Gemeindeverwalterin oder der Gemeindeverwalter.
+<sup>3</sup> Können sich die Mitglieder der Geschäftsleitung in einer Frage nicht einigen, entscheidet die Verwaltungsleiterin oder der Verwaltungsleiter. \*
 
 <sup>4</sup> Die Geschäftsleitung regelt die Einzelheiten in einem Statut.
 
@@ -326,8 +341,8 @@ erlässt:
 
 <sup>2</sup> Zuständig ist
 
-- a) der Gemeinderat für die Stellen der Gemeindeverwalterin oder des Gemeindeverwalters, der Abteilungsleitenden und der Stabsfunktionen,
-- b) die Gemeindeverwalterin oder der Gemeindeverwalter auf Antrag der Abteilungsleitenden für die übrigen Stellen.
+- a) \* der Gemeinderat für die Stellen der Verwaltungsleiterin oder des Verwaltungsleiters, der Generalsekretärin oder des Generalsekretärs, der Abteilungsleitenden sowie der Leitungen der Stabsstellen,
+- b) \* die Verwaltungsleiterin oder der Verwaltungsleiter auf Antrag der Abteilungsleitenden sowie der Generalsekretärin oder des Generalsekretärs für die übrigen Stellen.
 
 <sup>3</sup> Die Zuständigkeiten für die Schaffung, Änderung und Aufhebung von Stellen im Schulbereich richten sich nach dem kommunalen Schulrecht. \*
 
@@ -338,7 +353,7 @@ erlässt:
 - a) in Leistungsvereinbarungen besondere Zuständigkeiten vorsieht oder
 - b) im Verfahren nach § 6 die Zuständigkeit an sich zieht.
 
-<sup>2</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter und die Abteilungsleitenden können ihnen zugewiesene Zuständigkeiten für bestimmte Geschäfte an andere Stellen der Gemeindeverwaltung delegieren.
+<sup>2</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär sowie die Abteilungsleitenden können ihnen zugewiesene Zuständigkeiten für bestimmte Geschäfte an andere Stellen der Gemeindeverwaltung delegieren. \*
 
 <sup>3</sup> Vorbehalten bleibt die Zuständigkeit zum Erlass von Verfügungen gemäss § 39.
 
@@ -407,7 +422,7 @@ erlässt:
 
 ###### § 36 Berichterstattung
 
-<sup>1</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter orientiert den Gemeinderat nach dem ersten Trimester über allfällige Abweichungen von den Jahresvorgaben, berichtet nach dem zweiten Trimester über die weitere Entwicklung und das erwartete Rechnungsergebnis und informiert in angemessener Weise über Entwicklungen im Personellen, namentlich über wichtige Veränderungen des Personalbestands. \*
+<sup>1</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter orientiert den Gemeinderat nach dem ersten Trimester über allfällige Abweichungen von den Jahresvorgaben, berichtet nach dem zweiten Trimester über die weitere Entwicklung und das erwartete Rechnungsergebnis und informiert in angemessener Weise über Entwicklungen im Personellen, namentlich über wichtige Veränderungen des Personalbestands. \*
 
 <sup>2</sup> Sie oder er ist verantwortlich für die Erstellung des jährlichen Politikplans sowie des Geschäftsberichts. \*
 
@@ -420,7 +435,7 @@ erlässt:
 - a) …
 - b) …
 
-<sup>4</sup> Sie orientieren das zuständige Mitglied des Gemeinderats und die Gemeindeverwalterin oder dem Gemeindeverwalter regelmässig \*
+<sup>4</sup> Sie orientieren das zuständige Mitglied des Gemeinderats und die Verwaltungsleiterin oder den Verwaltungsleiter regelmässig \*
 
 - a) über den Stand der Geschäfte und den Vollzug der Leistungsvereinbarungen im Allgemeinen,
 - b) inwiefern die vereinbarten Ziele erreicht oder nicht erreicht worden sind sowie
@@ -440,7 +455,7 @@ erlässt:
 
 <sup>2</sup> Die Unterzeichnung wichtiger Verträge und anderer Rechtsgeschäfte sowie Korrespondenz von politischer Bedeutung bleibt dem Gemeinderat vorbehalten.
 
-<sup>3</sup> Für den Gemeinderat zeichnen die Gemeindepräsidentin oder der Gemeindepräsident und die Gemeindeverwalterin oder der Gemeindeverwalter gemeinsam. Der Gemeinderat kann für gewisse Geschäfte eine andere Regelung beschliessen.
+<sup>3</sup> Für den Gemeinderat zeichnen die Gemeindepräsidentin oder der Gemeindepräsident und die Generalsekretärin oder der Generalsekretär gemeinsam. Der Gemeinderat kann für gewisse Geschäfte eine andere Regelung beschliessen. \*
 
 ###### § 39 Erlass von Verfügungen
 
@@ -470,7 +485,7 @@ erlässt:
 
 - a) bei Beträgen über 50'000 Franken im Einzelfall der Gemeinderat,
 - b) bei Beträgen über 25'000 bis 50'000 Franken im Einzelfall die Gemeindepräsidentin oder der Gemeindepräsident, mit Zustimmung des für den betreffenden Geschäftskreis zuständigen Mitglieds des Gemeinderats,
-- c) \* bei Beträgen bis 25‘000 Franken im Einzelfall die Gemeindeverwalterin oder der Gemeindeverwalter, die Abteilungsleitenden oder die Leitung der Gemeindeschulen, jeweils begrenzt auf ihren Aufgaben- und Verantwortungsbereich.
+- c) \* bei Beträgen bis 25‘000 Franken im Einzelfall die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär sowie die Abteilungsleitenden oder die Leitung der Gemeindeschulen, jeweils begrenzt auf ihren Aufgaben- und Verantwortungsbereich.
 
 <sup>2</sup> Besteht im Fall von Abs. 1 lit. b Uneinigkeit, entscheidet der Gemeinderat.
 
@@ -606,6 +621,33 @@ KB 04.01.2003
 | 05.11.2013 | 14.11.2013 | § 42 Abs. 1, lit. c) | geändert | - |
 | 05.11.2013 | 14.11.2013 | § 42 Abs. 3, lit. d) | geändert | - |
 | 05.11.2013 | 14.11.2013 | § 49 Abs. 3 | aufgehoben | - |
+| 26.04.2016 | 01.07.2016 | § 5 Abs. 2, lit. e) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 5 Abs. 2, lit. f) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 6 Abs. 1 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 10 Abs. 1, lit. a) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 10 Abs. 1, lit. b) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 11 Abs. 1 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 25 | Titel geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 25 Abs. 1 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 25 Abs. 1, lit. b) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 25 Abs. 1, lit. e) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 25 Abs. 2 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 25 Abs. 3 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 25a | eingefügt | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 26 Abs. 3 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 27 Abs. 1 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 27 Abs. 2, lit. a) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 27 Abs. 2, lit. b) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 27 Abs. 2, lit. d) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 27 Abs. 2, lit. f) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 27 Abs. 3 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 28 Abs. 2, lit. a) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 28 Abs. 2, lit. b) | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 29 Abs. 2 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 36 Abs. 1 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 36 Abs. 4 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 38 Abs. 3 | geändert | KB 11.05.2016 |
+| 26.04.2016 | 01.07.2016 | § 42 Abs. 1, lit. c) | geändert | KB 11.05.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -619,9 +661,12 @@ KB 04.01.2003
 | § 3 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
 | § 5 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 5 Abs. 2, lit. e) | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 5 Abs. 2, lit. e) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 5 Abs. 2, lit. f) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 5 Abs. 2, lit. h) | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 5 Abs. 4 | 05.11.2013 | 14.11.2013 | eingefügt | - |
 | § 6 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 6 Abs. 1 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 7 | 05.11.2013 | 14.11.2013 | Titel geändert | - |
 | § 7 Abs. 2 | 05.11.2013 | 14.11.2013 | eingefügt | - |
 | § 8 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
@@ -629,8 +674,11 @@ KB 04.01.2003
 | § 8 Abs. 3 | 05.11.2013 | 14.11.2013 | eingefügt | - |
 | § 8 Abs. 4 | 05.11.2013 | 14.11.2013 | eingefügt | - |
 | § 9 Abs. 3 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 10 Abs. 1, lit. a) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 10 Abs. 1, lit. b) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 10 Abs. 2 | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 10 Abs. 3 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 11 Abs. 1 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 14 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 17 Abs. 2, lit. f) | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 18 Abs. 2 | 05.11.2013 | 14.11.2013 | eingefügt | - |
@@ -641,16 +689,33 @@ KB 04.01.2003
 | § 20 Abs. 3 | 05.11.2013 | 14.11.2013 | aufgehoben | - |
 | § 21 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
 | § 23 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
+| § 25 | 26.04.2016 | 01.07.2016 | Titel geändert | KB 11.05.2016 |
+| § 25 Abs. 1 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 25 Abs. 1, lit. b) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 25 Abs. 1, lit. e) | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 25 Abs. 1, lit. e) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 25 Abs. 1, lit. f) | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 25 Abs. 2 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 25 Abs. 3 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 25 Abs. 3 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 25a | 26.04.2016 | 01.07.2016 | eingefügt | KB 11.05.2016 |
 | § 26 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 26 Abs. 2 | 05.11.2013 | 14.11.2013 | eingefügt | - |
 | § 26 Abs. 3 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 26 Abs. 3 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 26 Abs. 4 | 05.11.2013 | 14.11.2013 | eingefügt | - |
 | § 27 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 27 Abs. 1 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 27 Abs. 2 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 27 Abs. 2, lit. a) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 27 Abs. 2, lit. b) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 27 Abs. 2, lit. d) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 27 Abs. 2, lit. f) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 27 Abs. 3 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 28 Abs. 2, lit. a) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 28 Abs. 2, lit. b) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 28 Abs. 3 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 29 Abs. 2 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | Titel 4. | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 30 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 30 Abs. 3 | 05.11.2013 | 14.11.2013 | geändert | - |
@@ -665,14 +730,18 @@ KB 04.01.2003
 | § 34 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
 | § 35 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
 | § 36 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 36 Abs. 1 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 36 Abs. 2 | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 36 Abs. 3 | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 36 Abs. 4 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 36 Abs. 4 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 38 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
+| § 38 Abs. 3 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 39 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 39 Abs. 2 | 05.11.2013 | 14.11.2013 | aufgehoben | - |
 | § 40 | 05.11.2013 | 14.11.2013 | Titel geändert | - |
 | § 42 Abs. 1, lit. c) | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 42 Abs. 1, lit. c) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 42 Abs. 3, lit. d) | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 49 Abs. 3 | 05.11.2013 | 14.11.2013 | aufgehoben | - |
 
