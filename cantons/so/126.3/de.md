@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/77995/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/78015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Juni 2016)
+vom 25. Oktober 2004 (Stand 1. Juli 2016)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -116,19 +116,21 @@ SR 220.
 126.3
 2. Geltungsbereich
 § 5.
-Geltungsbereich (§§ 2, 3 und 45bis Abs. 2 StPG, § 7quater LBG)
+Geltungsbereich (§§ 2, 3, und 45bis Abs. 2 StPG, § 51bis VSG)1)
 1
 Dieser GAV gilt für das gesamte voll- und teilzeitlich beschäftigte Personal der kantonalen Verwaltung, der Gerichte, der kantonalen Schulen, der
 kantonalen Anstalten und des kantonalen Polizeikorps, für das Personal
 der im Kanton Solothurn gelegenen und von ihm massgeblich subventionierten oder rechtlich oder wirtschaftlich kontrollierten Spitäler, für das
 Personal der Zentralbibliothek Solothurn sowie für die Lehrpersonen der
-Volksschule.1)
+Volksschule.2)
 2
 Auf die Mitglieder des Regierungsrates ist der GAV sinngemäss anwendbar.
 3
 Der GAV gilt nicht für die Lernenden und für die privatrechtlich angestellten Arbeitnehmenden. Privatrechtlich dürfen nur Aushilfen für kürzere Zeit (max. 6 Monate) angestellt werden.
 4
 Für die Chefärzte, die Chefärztinnen, die Leitenden Ärzte und die Leitenden Ärztinnen der kantonalen Spitäler gelten zusätzlich vertragliche Regelungen.
+5
+Der GAV gilt nicht für das Personal der Pensionskasse Kanton Solothurn.3)
 
 3. Begriffe
 § 6.
@@ -137,7 +139,7 @@ In diesem Gesamtarbeitsvertrag bedeuten:
 - «die Vertragsparteien»: der Kanton Solothurn und die Personalverbände, die den GAV unterzeichnen;
 - «die Personalverbände»: die Personalverbände, die den GAV unterzeichnen;
 - «die Arbeitgeber»: der Kanton Solothurn und seine Anstalten, die in § 5
-GAV genannten Spitäler, die Zentralbibliothek Solothurn sowie, bezüglich der Lehrpersonen der Volksschule, die Einwohnergemeinden und ihre Zusammenschlüsse;2)
+GAV genannten Spitäler, die Zentralbibliothek Solothurn sowie, bezüglich der Lehrpersonen der Volksschule, die Einwohnergemeinden und ihre Zusammenschlüsse;4)
 - «die Anstellungsbehörde»: die Behörde oder die Stelle, die vom Arbeitgeber ermächtigt ist, Anstellungsverträge abzuschliessen.
 
 4. Aufbau der Vereinbarung
@@ -146,21 +148,27 @@ Aufbau des GAV
 1
 Die Schuldrechtlichen Bestimmungen (SB) regeln das Verhältnis unter den
 Vertragsparteien.
-2
-Die Normativen Bestimmungen (NB) regeln die arbeitsrechtlichen Beziehungen zwischen den Arbeitgebern und den Arbeitnehmenden. Sie gelten
 1
 
 )
 )
-
+3
+)
+4
+)
 2
 
+Sachüberschrift Fassung vom 7. Juni 2016.
 § 5 Absatz 1 Fassung vom 26. Juni 2012.
+§ 5 Absatz 5 angefügt am 7. Juni 2016.
 § 6 Lemma 3 Fassung vom 26. Juni 2012.
 
 3
 
 126.3
+2
+
+Die Normativen Bestimmungen (NB) regeln die arbeitsrechtlichen Beziehungen zwischen den Arbeitgebern und den Arbeitnehmenden. Sie gelten
 zwingend und dürfen nicht zuungunsten der Arbeitnehmenden verändert
 werden.
 3
@@ -207,10 +215,7 @@ GAV-Kommission (GAVKO)
 Es wird eine GAV-Kommission (GAVKO) eingesetzt. Sie besteht aus je
 sieben Vertretern der Arbeitgeber- und der Arbeitnehmerseite. Sowohl die
 Arbeitgeber als auch die Arbeitnehmenden haben das Recht, für spezifische Fragen weitere Personen beizuziehen.
-2
-Die GAVKO wird auf Antrag der Vertragsparteien tätig. Sie überwacht
-die Anwendung des GAV und behandelt Streitigkeiten (Auslegung und
-Anwendung des GAV) sowie die Weiterentwicklung des GAV.
+
 1
 
 1
@@ -226,11 +231,15 @@ Anwendung des GAV) sowie die Weiterentwicklung des GAV.
 § 7 Absatz 4 Ziffer XI aufgehoben am 8. Mai 2012.
 
 126.3
+2
+Die GAVKO wird auf Antrag der Vertragsparteien tätig. Sie überwacht
+die Anwendung des GAV und behandelt Streitigkeiten (Auslegung und
+Anwendung des GAV) sowie die Weiterentwicklung des GAV.
 3
-
 Die GAVKO kann für Vorabklärungen und Vorarbeiten Ad-hocAusschüsse bilden.
 4
 Einzelheiten werden in einer besonderen Regelung festgehalten.
+
 § 10. Aufgaben der GAVKO
 Die GAVKO nimmt insbesondere die folgenden Aufgaben wahr:
 a) Überwachung des Vollzuges und der Anwendung der Bestimmungen des
@@ -267,16 +276,17 @@ dürfen keinem Arbeitnehmenden Nachteile erwachsen.
 Die BEKO befassen sich auf der Stufe der jeweiligen Organisationseinheit
 mit Fragen betrieblicher Natur. Sie können direkt wie auch über einen
 oder mehrere der beteiligten Verbände Anträge an die GAVKO stellen.
-2
-Die BEKO pflegen den Kontakt mit den durch sie vertretenen Arbeitnehmenden. Sie nehmen deren Anliegen, Wünsche und Kritik entgegen
-und vertreten diese gegenüber dem Arbeitgeber.
+
 1
 
 5
 
 126.3
-3
+2
 
+Die BEKO pflegen den Kontakt mit den durch sie vertretenen Arbeitnehmenden. Sie nehmen deren Anliegen, Wünsche und Kritik entgegen
+und vertreten diese gegenüber dem Arbeitgeber.
+3
 Die BEKO und die Leitung der Organisationseinheit treffen sich zu regelmässigen Gesprächen. Die BEKO ist frühzeitig über betriebliche Neuerungen und Änderungen der Arbeitsorganisation zu informieren.
 § 14. Mitarbeit in den Betriebskommissionen
 Die Teilnahme an den Sitzungen einer BEKO gilt im Umfange von maximal
@@ -755,8 +765,7 @@ Das Anstellungsverhältnis von Lehrpersonen endet mit dem Ende des
 Semesters, in dem die Lehrperson das Alter von 65 Jahren vollendet.
 2
 Der Regierungsrat kann das Anstellungsverhältnis der Arbeitnehmenden
-mit ihrem Einverständnis ausnahmsweise um höchstens 2 Jahre verlängern,
-wenn ein betriebliches Bedürfnis ausgewiesen wird. Das Anstellungsverhältnis ist auf jeweils maximal 6 Monate befristet.
+mit ihrem Einverständnis ausnahmsweise bis zu maximal 2 Jahre verlängern, wenn ein betriebliches Bedürfnis ausgewiesen ist.2)
 3
 Vorbehalten bleibt die geltende Regelung für das Personal der Solothurner Spitäler AG sowie für die Lehrpersonen der Kantonsschulen Solothurn
 und Olten. In diesen Bereichen gilt bis Ende Juli 2013 die Altersgrenze von
@@ -797,8 +806,12 @@ b) dem Alter des oder der Arbeitnehmenden;
 1
 
 )
+)
+
+2
 
 § 49 Fassung vom 8. Juni 2010.
+§ 49 Absatz 2 Fassung vom 17. Mai 2016.
 
 17
 
@@ -812,8 +825,7 @@ Es werden keine Beiträge an die Sozialversicherungen abgezogen.
 Bei wechselndem Pensum bemisst sich der Monatslohn nach Absatz 1
 nach dem Durchschnitt des Beschäftigungsgrades in den letzten drei Jahren vor der Beendigung des Anstellungsverhältnisses. Bei einer vom Arbeitgeber angeordneten Pensenreduktion gilt der Durchschnitt des Beschäftigungsgrades in den letzten drei Jahren vor dieser Reduktion.
 6
-Wer eine Rente wegen unverschuldeter Entlassung nach den Statuten der
-Kantonalen Pensionskasse Solothurn vom 3. Juni 1992 (BGS 126.582) beansprucht, hat keinen Anspruch auf eine Entschädigung nach Absatz 1.
+…1)
 § 53.
 
 Abgangsentschädigung bei Stellenaufhebung und Nichterneuerung
@@ -848,29 +860,33 @@ berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
 Bei wechselndem Pensum bemisst sich die Höhe des Monatslohnes nach
 Absatz 1 nach dem Durchschnitt des Beschäftigungsgrades in den letzten
 drei Jahren vor der Beendigung des Anstellungsverhältnisses. Bei einer
+1
+
+)
+
 18
+
+§ 52 Absatz 6 aufgehoben am 7. Juni 2016.
 
 126.3
 vom Arbeitgeber angeordneten Pensenreduktion gilt der Durchschnitt des
 Beschäftigungsgrades in den letzten drei Jahren vor dieser Reduktion.
 4
-Wer eine Rente wegen unverschuldeter Entlassung oder Nichtwiederwahl
-nach den Statuten der Kantonalen Pensionskasse Solothurn beansprucht,
-hat keinen Anspruch auf eine Entschädigung nach Absatz 1.
-§ 53bis.1) Abgangsentschädigung für Arbeitnehmende, deren
+…1)
+§ 53bis.2) Abgangsentschädigung für Arbeitnehmende, deren
 Bruttojahreseinkommen das BVG-Minimum nicht erreicht
 Endet das Anstellungsverhältnis einer oder eines mindestens fünfzig Jahre
 alten Arbeitnehmenden nach 20 oder mehr Dienstjahren, so hat er oder
 sie Anspruch auf eine Abgangsentschädigung in der Höhe von 6 Monatslöhnen, sofern kein Anspruch auf eine Altersrente der Pensionskasse besteht. Maßgebend für ein Monatsgehalt ist der Durchschnitt des in den
 letzten 12 Monaten erzielten Verdienstes.
-§ 53ter.2) Sozialmassnahmen (§ 50ter StPG)
+§ 53ter.3) Sozialmassnahmen (§ 50ter StPG)
 1
 Der Regierungsrat erlässt nach Anhören der Personalverbände einen Sozialplan, wenn infolge wirtschaftlicher oder betrieblicher Massnahmen
 grösseren Personalbeständen gekündigt werden muss.
 2
 Er kann weitere Massnahmen oder Leistungen zur sozialen Sicherung der
 Arbeitnehmenden vorsehen, insbesondere die Unterstützung bei beruflicher Umorientierung oder Überbrückungsleistungen bei vorzeitiger Pensionierung.
-§ 53quater.3) Sozialplan
+§ 53quater.4) Sozialplan
 Als Kündigung von grösseren Personalbeständen gelten solche, welche
 die Anstellungsbehörden innert drei Monaten aus Gründen aussprechen,
 die in keinem Zusammenhang mit der Person des oder der Arbeitnehmenden stehen und von denen betroffen werden
@@ -888,8 +904,11 @@ Die Bestimmung gilt auch für die Kündigung von befristeten Anstellungsverhält
 )
 3
 )
+4
+)
 2
 
+§ 53 Absatz 4 aufgehoben am 7. Juni 2016.
 § 53bis eingefügt am 4. November 2008.
 § 53ter eingefügt am 8. Juni 2010.
 § 53quater eingefügt am 8. Juni 2010.
@@ -2412,8 +2431,8 @@ werden.
 Nach Ablauf der Lohnfortzahlung im Fall andauernder krankheitsbedingter Arbeitsunfähigkeit von mindestens 25 Prozent haben die Arbeitnehmenden, welche sich nicht mehr in der Probezeit befinden, Anspruch auf
 ein Krankentaggeld in der Höhe von 80 Prozent des im letzten Jahr der
 Anstellung ausgerichteten durchschnittlichen Bruttomonatslohnes inkl.
-Anteil 13. Monatslohn ohne Leistungsbonus. Die §§ 174 Absatz 3 und 176
-Absatz 3bis gelangen zur Anwendung. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen
+Anteil 13. Monatslohn ohne Leistungsbonus. Die §§ 174 Absatz 3 und
+176 Absatz 3bis gelangen zur Anwendung. Leistungen der Invalidenversicherung, der Pensionskasse Kanton Solothurn und anderer Pensionskassen
 sind anzurechnen.6)
 2
 Für die unbefristet angestellten Arbeitnehmenden beginnt der Anspruch
@@ -2436,7 +2455,7 @@ auf das Krankentaggeld nach Ablauf der Lohnfortzahlung nach § 174 Ab1
 § 176 Absatz 3bis eingefügt am 29. Oktober 2013.
 § 176 Absatz 4 Fassung vom 29. Oktober 2013.
 § 177 Fassung vom 29. Oktober 2013.
-§ 177 Absatz 1 Fassung vom 9. Mai 2016.
+§ 177 Absatz 1 Fassung vom 7. Juni 2016.
 
 49
 
@@ -2825,14 +2844,12 @@ Angaben über die Art und Dauer des Anstellungsverhältnisses zu beschränken.
 
 126.3
 h. Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-§ 203. Grundsatz
-Die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, insbesondere die Zuständigkeit zum Erlass der Statuten, richtet sich nach den Statuten der Kantonalen Pensionskasse Solothurn vom 3. Juni 1992
-(BGS 126.582).
+§ 203. Grundsatz1)
+Die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, insbesondere die Zuständigkeit zum Erlass der Reglemente, richtet sich nach den geltenden Bestimmungen der Pensionskasse Kanton Solothurn.
 § 204. Anspruch auf eine AHV-Ersatzrente
-Der Anspruch auf die AHV-Ersatzrente richtet sich nach § 26 der Statuten
-der Kantonalen Pensionskasse Solothurn vom 3. Juni 1992 (Statuten; BGS
-126.582).
-§ 205. 1 )Beteiligung des Arbeitgebers an der Finanzierung der
+Der Anspruch auf die AHV-Ersatzrente richtet sich nach § 25 des Vorsorgereglementes der Pensionskasse Kanton Solothurn (VOR) vom 5. Januar
+2015.2)
+§ 205. 3 )Beteiligung des Arbeitgebers an der Finanzierung der
 AHV-Ersatzrente
 1
 Die Finanzierung der AHV-Ersatzrente richtet sich nach § 25 des Vorsorgereglementes der Pensionskasse Kanton Solothurn. Zusätzlich beteiligt
@@ -2862,7 +2879,13 @@ dem Verantwortlichkeitsgesetz (VG; BGS 124.21)
 1
 
 )
+)
+3
+)
+2
 
+§ 203 Fassung vom 7. Juni 2016.
+§ 204 Fassung vom 7. Juni 2016.
 § 205 Fassung vom 17. Februar 2015.
 
 57
@@ -8922,7 +8945,6 @@ A. ...2)
 § 520. - 521. ...3)
 
 Inkrafttreten GAV am 1. Januar 2005 (§ 21).4)
-
 1
 
 )
@@ -8971,6 +8993,8 @@ Bst. d);
 - 18. August 2015 am 1. August 2015;
 - 25. Januar 2016 am 1. November 2015;
 - 12. Januar 2016 am 1. Januar 2016;
-- 9. Mai 2016 am 1. Juni 2016.
+- 9. Mai 2016 am 1. Juni 2016;
+- 17. Mai 2016 am 1. Juli 2016;
+- 7. Juni 2016 am 1. Juli 2016.
 
 151
