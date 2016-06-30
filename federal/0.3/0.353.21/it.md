@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Convenzione internazionale del 15 dicembre 1997 per la repressione degli attentati terroristici con esplosivo"
 lang: "it"
-version: "2013-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20130423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20130423-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 12 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 Entrata in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 23 aprile 2013)
+(Stato 1° luglio 2016)
 
 Gli Stati Parte della presente Convenzione,
 avendo presenti gli obiettivi e i principi della Carta delle Nazioni Unite3 relativi al
@@ -49,8 +49,7 @@ notando inoltre che gli strumenti giuridici multilaterali esistenti non trattano
 
 RU 2004 2521; FF 2002 4815
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 lett. b del DF del 12 mar. 2003 (RU 2004 2519).
 3
@@ -72,6 +71,7 @@ diritto internazionale che esulano dall’ambito della presente Convenzione e ch
 l’esclusione di alcuni atti dal campo di applicazione della Convenzione non giustifica né legittima atti peraltro illeciti e non impedisce l’esercizio di azioni giudiziarie in
 virtù di altre leggi,
 convengono quanto segue:
+
 Art. 1
 Ai fini della presente Convenzione:
 1. Per «installazione governativa o pubblica» s’intende ogni attrezzatura o ogni
@@ -102,13 +102,15 @@ fini della difesa nazionale o della sicurezza nazionale, nonché le persone che 
 autorità e responsabilità.
 5. Per «luogo pubblico» s’intendono le parti di qualsiasi edificio, terreno, pubblica
 via, corso d’acqua, e altro luogo accessibili o aperte al pubblico in modo continuato,
-periodico o occasionale, e comprende ogni luogo adibito ad uso commerciale, culturale, storico, educativo, religioso, ufficiale, ludico, ricreativo o altro, pertanto accessibile o aperto al pubblico.
+periodico o occasionale, e comprende ogni luogo adibito ad uso commerciale, cultu-
+
 2
 
-Repressione degli attentati terroristici con esplosivo
+Repressione degli attentati terroristici con esplosivo. Conv. internazionale
 
 0.353.21
 
+rale, storico, educativo, religioso, ufficiale, ludico, ricreativo o altro, pertanto accessibile o aperto al pubblico.
 6. Per «sistema di trasporto pubblico» s’intendono tutte le attrezzature, veicoli e
 mezzi, pubblici o privati, utilizzati nell’ambito di servizi di trasporto di persone o di
 merci accessibili al pubblico.
@@ -158,16 +160,14 @@ a)
 
 qualificare come reato secondo il proprio diritto interno i reati di cui
 all’articolo 2 della presente Convenzione;
-
-b)
-
-punire detti reati con pene che tengano debitamente conto della loro gravità.
-
 3
 
 0.353.21
+b)
 
 Estradizione
+
+punire detti reati con pene che tengano debitamente conto della loro gravità.
 
 Art. 5
 Ogni Stato Parte adotta le misure necessarie e, eventualmente, una legislazione
@@ -229,7 +229,7 @@ stabilita da uno Stato Parte conformemente al suo diritto interno.
 
 4
 
-Repressione degli attentati terroristici con esplosivo
+Repressione degli attentati terroristici con esplosivo. Conv. internazionale
 
 0.353.21
 
@@ -318,7 +318,7 @@ assistenza in conformità alla loro legislazione interna.
 
 6
 
-Repressione degli attentati terroristici con esplosivo
+Repressione degli attentati terroristici con esplosivo. Conv. internazionale
 
 0.353.21
 
@@ -426,7 +426,7 @@ dalle procedure applicabili, il risultato definitivo al Segretario Generale dell
 
 8
 
-Repressione degli attentati terroristici con esplosivo
+Repressione degli attentati terroristici con esplosivo. Conv. internazionale
 
 0.353.21
 
@@ -503,11 +503,11 @@ York il 12 gennaio 1998.
 
 10
 
+Repressione degli attentati terroristici con esplosivo. Conv. internazionale
+
 0.353.21
 
-Repressione degli attentati terroristici con esplosivo
-
-Campo d’applicazione il 23 aprile 20134
+Campo d’applicazione il 1° luglio 20164
 Stati partecipanti
 
 Ratifica
@@ -523,10 +523,10 @@ Antigua e Barbuda
 Arabia Saudita*
 Argentina
 Armenia
-Australia* **
+Australia**
 Austria**
 Azerbaigian
-Bahamas
+Bahama*
 Bahrein*
 Bangladesh
 Barbados
@@ -534,7 +534,7 @@ Belarus
 Belgio
 Belize
 Benin
-Bolivia*
+Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile*
@@ -546,10 +546,12 @@ Camerun
 Canada* **
 Capo Verde
 Ceca, Repubblica
-Cile*
+Cile
 Cina*
 Hong Kong
 Macao
+Cipro
+Colombia*
 
 24 settembre
 22 gennaio
@@ -586,6 +588,8 @@ Macao
 13 novembre
 13 novembre
 13 novembre
+24 gennaio
+14 settembre
 
 4
 
@@ -626,6 +630,8 @@ Entrata in vigore
 2001 A
 2001
 2001
+2001
+2004 A
 
 24 ottobre
 21 febbraio
@@ -662,6 +668,8 @@ Entrata in vigore
 13 dicembre
 13 dicembre
 13 dicembre
+23 maggio
+14 ottobre
 
 2003
 2002
@@ -698,9 +706,11 @@ Entrata in vigore
 2001
 2001
 2001
+2001
+2004
 
-RU 2004 2521, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603, 2010 3459 e
-2013 1321.
+RU 2004 2521, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603, 2010 3459,
+2013 1321 e 2016 2551.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -717,27 +727,25 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Cipro*
-Colombia*
 Comore
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba*
-Danimarca* ** a
+Danimarca** a
 Dominica
 Dominicana, Repubblica
 Egitto*
 El Salvador*
 Emirati Arabi Uniti*
-Estonia*
+Estonia
 Etiopia*
 Figi
 Filippine
 Finlandia**
-Francia* **
+Francia**
 Gabon
 Georgia
 Germania* **
@@ -755,11 +763,14 @@ Guyana
 Honduras
 India* **
 Indonesia*
-Irlanda**
-Islanda*
+Iraq
+Irlanda
+Islanda
+Israele* **
+Italia**
+Kazakstan
+Kenya
 
-24 gennaio
-14 settembre
 25 settembre
 27 giugno
 17 febbraio
@@ -796,15 +807,18 @@ Islanda*
 25 marzo
 22 settembre
 29 giugno
+30 luglio
 30 giugno
 15 aprile
+10 febbraio
+16 aprile
+6 novembre
+16 novembre
 
 12
 
 Entrata in vigore
 
-2001
-2004 A
 2003
 2008 A
 2004
@@ -841,11 +855,14 @@ Entrata in vigore
 2003 A
 1999
 2006 A
+2013 A
 2005
 2002
+2003
+2003
+2002 A
+2001 A
 
-23 maggio
-14 ottobre
 25 ottobre
 27 luglio
 18 marzo
@@ -882,11 +899,14 @@ Entrata in vigore
 24 aprile
 23 maggio
 29 luglio
+29 agosto
 30 luglio
 15 maggio
+12 marzo
+16 maggio
+6 dicembre
+16 dicembre
 
-2001
-2004
 2003
 2008
 2004
@@ -923,12 +943,17 @@ Entrata in vigore
 2003
 2001
 2006
+2013
 2005
 2002
+2003
+2003
+2002
+2001
+
+Repressione degli attentati terroristici con esplosivo. Conv. internazionale
 
 0.353.21
-
-Repressione degli attentati terroristici con esplosivo
 
 Stati partecipanti
 
@@ -937,10 +962,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Israele* **
-Italia**
-Kazakstan
-Kenya
+Entrata in vigore
+
 Kirghizistan
 Kiribati
 Kuwait*
@@ -966,7 +989,7 @@ Maurizio
 Messico
 Micronesia
 Moldova* **
-Monaco*
+Monaco
 Mongolia
 Montenegro
 Mozambico*
@@ -974,14 +997,17 @@ Myanmar*
 Nauru
 Nicaragua
 Niger
+Nigeria
 Niue
-Norvegia
+Norvegia**
 Nuova Zelanda** b
+Paesi Bassi c
+Aruba
+Curaçao*
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)*
+Sint Maarten*
 
-10 febbraio
-16 aprile
-6 novembre
-16 novembre
 1° maggio
 15 settembre
 19 aprile
@@ -1015,16 +1041,14 @@ Nuova Zelanda** b
 2 agosto
 17 gennaio
 26 ottobre
+24 settembre
 22 giugno
 20 settembre
 4 novembre
+7 febbraio
+8 febbraio
+22 marzo
 
-Entrata in vigore
-
-2003
-2003
-2002 A
-2001 A
 2001 A
 2005 A
 2004 A
@@ -1058,14 +1082,14 @@ Entrata in vigore
 2005 A
 2003 A
 2004 A
+2013 A
 2009 A
 1999
 2002 A
+2002
+2005
+2010
 
-12 marzo
-16 maggio
-6 dicembre
-16 dicembre
 31 maggio
 15 ottobre
 19 maggio
@@ -1099,14 +1123,14 @@ Entrata in vigore
 1° settembre
 16 febbraio
 25 novembre
+24 ottobre
 22 luglio
 23 maggio
 4 dicembre
+9 marzo
+8 febbraio
+22 marzo
 
-2003
-2003
-2002
-2001
 2001
 2005
 2004
@@ -1140,9 +1164,25 @@ Entrata in vigore
 2005
 2003
 2004
+2013
 2009
 2001
 2002
+2002
+2005
+2010
+
+22 marzo
+22 marzo
+
+2010
+2010
+
+22 marzo
+22 marzo
+
+2010
+2010
 
 13
 
@@ -1157,19 +1197,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Paesi Bassic
-Aruba
-Curaçao*
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)*
-Sint Maarten*
 Pakistan*
 Palau
 Panama
 Papua Nuova Guinea
 Paraguay
 Perù
-Polonia**
+Polonia
 Portogallo*
 Qatar*
 Regno Unito**
@@ -1178,7 +1212,7 @@ Man, Isola di
 Rep. Centrafricana
 Romania
 Ruanda
-Russia
+Russia*
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Salomone, Isole
@@ -1198,25 +1232,15 @@ Stati Uniti* **
 Sudafrica
 Sudan*
 Svezia**
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia*
+Togo
+Tonga
+Trinidad e Tobago
 
-7 febbraio
-8 febbraio
-22 marzo
-
-2002
-2005
-2010
-
-9 marzo
-8 febbraio
-22 marzo
-
-2002
-2005
-2010
-
-22 marzo
-22 marzo
 13 agosto
 14 novembre
 5 marzo
@@ -1252,9 +1276,19 @@ Svezia**
 1° maggio
 8 settembre
 6 settembre
+23 settembre
+4 aprile
+29 luglio
+22 gennaio
+12 giugno
+10 marzo
+9 dicembre
+2 aprile
 
-2010
-2010
+14
+
+Entrata in vigore
+
 2002 A
 2001 A
 1999
@@ -1290,9 +1324,15 @@ Svezia**
 2003
 2000
 2001
+2003 A
+2003 A
+2002 A
+2003 A
+2007 A
+2003
+2002 A
+2001 A
 
-22 marzo
-22 marzo
 12 settembre
 14 dicembre
 23 maggio
@@ -1328,9 +1368,15 @@ Svezia**
 31 maggio
 23 maggio
 6 ottobre
+23 ottobre
+4 maggio
+28 agosto
+21 febbraio
+12 luglio
+9 aprile
+8 gennaio
+23 maggio
 
-2010
-2010
 2002
 2001
 2001
@@ -1366,14 +1412,16 @@ Svezia**
 2003
 2001
 2001
+2003
+2003
+2002
+2003
+2007
+2003
+2003
+2001
 
-14
-
-Entrata in vigore
-
-0.353.21
-
-Repressione degli attentati terroristici con esplosivo
+Repressione degli attentati terroristici con esplosivo. Conv. internazionale
 
 Stati partecipanti
 
@@ -1382,33 +1430,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Thailandia*
-Togo
-Tonga
-Trinidad e Tobago
 Tunisia*
 Turchia*
 Turkmenistan
 Ucraina*
 Uganda
-Ungheria*
+Ungheria
 Uruguay*
 Uzbekistan
 Venezuela*
+Vietnam*
 Yemen
 
-23 settembre
-4 aprile
-29 luglio
-22 gennaio
-12 giugno
-10 marzo
-9 dicembre
-2 aprile
 22 aprile
 30 maggio
 25 giugno
@@ -1418,25 +1451,13 @@ Yemen
 10 novembre
 30 novembre
 23 settembre
+9 gennaio
 23 aprile
 
-*
-**
-
-a
-b
-c
+0.353.21
 
 Entrata in vigore
 
-2003 A
-2003 A
-2002 A
-2003 A
-2007 A
-2003
-2002 A
-2001 A
 2005 A
 2002
 1999
@@ -1446,16 +1467,9 @@ Entrata in vigore
 2001
 1998
 2003
+2014 A
 2001 A
 
-23 ottobre
-4 maggio
-28 agosto
-21 febbraio
-12 luglio
-9 aprile
-8 gennaio
-23 maggio
 22 maggio
 29 giugno
 23 maggio
@@ -1465,16 +1479,9 @@ Entrata in vigore
 10 dicembre
 23 maggio
 23 ottobre
+8 febbraio
 23 maggio
 
-2003
-2003
-2002
-2003
-2007
-2003
-2003
-2001
 2005
 2002
 2001
@@ -1484,16 +1491,20 @@ Entrata in vigore
 2001
 2001
 2003
+2014
 2001
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese e
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Le notifiche degli Stati Parte relative alle loro competenze in virtù dell’art. 6
+par. 3 non figurano come * nel presente campo d’applicazione. Il testo, in francese e
 inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Conv. non s’applica né alle isole Faröe, né alla Groenlandia.
-La Conv. non vale per Tokelau.
-Per il Regno in Europa.
+http://treaties.un.org/ od ottenere alla Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
+a La Conv. non s’applica né alle isole Faröe, né alla Groenlandia.
+b La Conv. non vale per Tokelau.
+c Per il Regno in Europa.
 
 15
 
