@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Verordnung vom 4. Juli 2007 über den Schutz von Informationen des Bundes (Informationsschutzverordnung, ISchV)"
 short: "ISchV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20150101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.411
 
 (Informationsschutzverordnung, ISchV)
-vom 4. Juli 2007 (Stand am 1. Januar 2015)
+vom 4. Juli 2007 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 Absatz 1 und 43 Absatz 2 des Regierungs- und
@@ -57,6 +57,16 @@ d.
 
 eidgenössische und kantonale Gerichte, die klassifizierte Informationen bearbeiten, soweit dies im Bundesrecht vorgesehen ist.
 
+Art. 3
+
+Begriffe
+
+In dieser Verordnung bedeuten:
+a.
+
+Informationen:
+Aufzeichnungen auf Informationsträgern und mündliche Äusserungen;
+
 AS 2007 3401
 1
 SR 172.010
@@ -68,20 +78,8 @@ SR 172.010.1
 1
 
 510.411
-Art. 3
 
 Militärische Organisation und Verwaltung
-
-Begriffe
-
-In dieser Verordnung bedeuten:
-
-2
-
-a.
-
-Informationen:
-Aufzeichnungen auf Informationsträgern und mündliche Äusserungen;
 
 b.
 
@@ -139,10 +137,6 @@ Verschlüsselung:
 technische Umformung von Klartext, welche eine dem Stand der Technik
 entsprechende Qualität aufweist.
 
-Informationsschutzverordnung
-
-510.411
-
 2. Abschnitt: Klassifizierungen
 Art. 4
 
@@ -151,6 +145,9 @@ Klassifizierungsstufen
 1 Wer schutzwürdige Informationen verfasst oder herausgibt, weist sie entsprechend
 
 dem Grad ihrer Schutzwürdigkeit einer der folgenden Klassifizierungsstufen zu:
+
+2
+
 a.
 
 GEHEIM;
@@ -162,6 +159,10 @@ VERTRAULICH;
 c.
 
 INTERN.
+
+Informationsschutzverordnung
+
+510.411
 
 2 Werden Informationsträger physisch zu einem Sammelwerk zusammengefasst, ist
 
@@ -224,11 +225,6 @@ die zielkonforme Durchführung konkreter behördlicher Massnahmen beeinträchtig
 c.
 
 die Sicherheit der Bevölkerung beeinträchtigen kann;
-3
-
-510.411
-
-Militärische Organisation und Verwaltung
 
 d.
 
@@ -248,7 +244,12 @@ g.
 
 die Beziehungen zwischen Bund und Kantonen oder zwischen Kantonen beeinträchtigen kann;
 
+3
+
+510.411
 h.
+
+Militärische Organisation und Verwaltung
 
 wirtschafts-, geld- und währungspolitische Interessen der Schweiz beeinträchtigen kann.
 
@@ -286,20 +287,6 @@ Befristete Klassifizierung
 
 Die Klassifizierung ist zu befristen, wenn voraussehbar ist, wann die Schutzwürdigkeit dahinfallen wird.
 
-4
-5
-
-4
-
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-
-Informationsschutzverordnung
-
-510.411
-
 3. Abschnitt: Geheimnisträgerinnen und Geheimnisträger
 Art. 10
 
@@ -324,7 +311,23 @@ entsprechend aus- und weiterzubilden.
 
 oder als VERTRAULICH klassifizierten Informationen erhalten sollen, einer Personensicherheitsprüfung unterziehen müssen, richtet sich nach der Verordnung vom
 19. Dezember 20016 über die Personensicherheitsprüfungen.
+4
+5
+6
+
+4
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+SR 120.4
+
+Informationsschutzverordnung
+
 Art. 11
+
+510.411
 
 Aus- und Weiterbildung
 
@@ -362,18 +365,6 @@ der Verwaltung zu gewähren, zu beschränken, aufzuschieben oder zu verweigern i
 4 Die Bearbeitung klassifizierter Informationen aus dem Ausland richtet sich nach
 
 dem entsprechenden Informationsschutzabkommen. Liegt kein solches vor, so
-6
-7
-
-SR 120.4
-SR 152.3
-
-5
-
-510.411
-
-Militärische Organisation und Verwaltung
-
 richtet sich die Bearbeitung nach den Bearbeitungsvorschriften der mit der ausländischen Klassifizierungsstufe äquivalenten schweizerischen Klassifizierung.
 Art. 14
 
@@ -392,7 +383,16 @@ licherweise nicht klassifiziert sind, hat deren Schutz bis zur Änderung der Kla
 2 Sie oder er benachrichtigt unverzüglich die Verfasserin oder den Verfasser. Diese
 
 oder dieser trifft sofort die erforderlichen Massnahmen.
+7
+
+SR 152.3
+
+5
+
+510.411
 Art. 16
+
+Militärische Organisation und Verwaltung
 
 Meldung bei Verlust, Missbrauch oder Gefährdung
 
@@ -422,21 +422,7 @@ Informationsträgern sind im Anhang geregelt.
 
 richtendienste und der Polizei nach deren Bedürfnissen; dabei wahrt sie einen hinreichenden Informationsschutz nach dieser Verordnung.9
 4 Die Bearbeitung von als GEHEIM klassifizierten Informationen im Rahmen des
-Mitberichtsverfahrens nach Artikel 15 des Regierungs- und Verwaltungsorganisa8
-9
-
-6
-
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-
-Informationsschutzverordnung
-
-510.411
-
-tionsgesetzes vom 21. März 199710 wird von der Bundeskanzlei geregelt; dabei
+Mitberichtsverfahrens nach Artikel 15 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199710 wird von der Bundeskanzlei geregelt; dabei
 wahrt sie einen hinreichenden Informationsschutz nach dieser Verordnung.11
 
 5. Abschnitt: Sicherheitsorgane
@@ -454,9 +440,28 @@ Informationsschutzbeauftragten nehmen insbesondere folgende Aufgaben
 wahr:
 a.
 
+8
+9
+10
+11
+
+6
+
 Sie sorgen für die Umsetzung des Informationsschutzes in ihrem Zuständigkeitsbereich.
 
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+SR 172.010
+Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3543).
+
+Informationsschutzverordnung
+
 b.
+
+510.411
 
 Sie kontrollieren periodisch das Vorhandensein und die Vollständigkeit der
 als GEHEIM klassifizierten Informationsträger.
@@ -499,32 +504,18 @@ Er kann weitere Dienststellen beibeziehen.
 3 Er gibt sich und der Koordinationsstelle im Einvernehmen mit den Departementen
 
 und der Bundeskanzlei ein Geschäftsreglement.
-
-10
-11
-12
-13
-
-SR 172.010
-Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3543).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juni 2013
-(AS 2013 1341).
-
-7
-
-510.411
 Art. 20a14
-
-Militärische Organisation und Verwaltung
 
 Koordinationsstelle für den Informationsschutz im Bund
 
 1 Der Koordinationsausschuss wird unterstützt von der Koordinationsstelle. Diese
 
 hat die folgenden Aufgaben:
+
+12
+13
+14
+
 a.
 
 Sie führt das Sekretariat des Koordinationsausschusses.
@@ -548,10 +539,22 @@ e.
 Sie kann die in völkerrechtlichen Verträgen vorgesehenen Sicherheitsinspektionen und im Einvernehmen mit den Departementen und der Bundeskanzlei
 weitere Kontrollen durchführen.
 
-2 Die Koordinationsstelle ist der Informations- und Objektsicherheit im Eidgenös-
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juni 2013
+(AS 2013 1341).
+Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
 
-sischen Departement für Verteidigung, Bevölkerungsschutz und Sport administrativ
-zugeordnet.
+7
+
+510.411
+
+Militärische Organisation und Verwaltung
+
+2 Die Koordinationsstelle ist dem Generalsekretariat des Eidgenössischen Departe-
+
+ments für Verteidigung, Bevölkerungsschutz und Sport administrativ zugeordnet.15
 
 6. Abschnitt: Schlussbestimmungen
 Art. 21
@@ -567,13 +570,13 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 10. Dezember 199015 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich;
+die Verordnung vom 10. Dezember 199016 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich;
 
 b.
 
-die Verordnung vom 1. Mai 199016 über den Schutz militärischer Informationen (Informationsschutzverordnung).
+die Verordnung vom 1. Mai 199017 über den Schutz militärischer Informationen (Informationsschutzverordnung).
 
-2 …17
+2 …18
 
 Art. 23
 
@@ -582,24 +585,6 @@ Art. 23
 1 Der Klassifizierungsvermerk INTERN ist nur auf Informationsträgern anzubrin-
 
 gen, welche nach dem Inkrafttreten dieser Verordnung erstellt werden.
-
-14
-15
-16
-17
-
-8
-
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-[AS 1991 44, 1999 2424 Art. 27 Ziff. 1]
-[AS 1990 887, 1999 2424 Art. 27 Ziff. 3]
-Die Änderungen können unter AS 2007 3401 konsultiert werden.
-
-Informationsschutzverordnung
-
-510.411
-
 2 Technische Anpassungen für die Gewährleistung des Schutzes von Informationen,
 
 insbesondere für deren Klassifizierung und Bearbeitung, sind bis zum 31. Dezember
@@ -613,27 +598,36 @@ Inkrafttreten
 31. Dezember 2011.
 2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2014 verlän-
 
-gert.18
+gert.19
 3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2017 verlän-
 
-gert.19
+gert.20
 
+15
+16
+17
 18
 19
+20
 
+8
+
+Fassung gemäss Anhang Ziff. 2 der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1785).
+[AS 1991 44, 1999 2424 Art. 27 Ziff. 1]
+[AS 1990 887, 1999 2424 Art. 27 Ziff. 3]
+Die Änderungen können unter AS 2007 3401 konsultiert werden.
 Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3207).
 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3543).
 
-9
-
 510.411
 
-Militärische Organisation und Verwaltung
+Informationsschutzverordnung
 
 Anhang
-(Art. 18 Abs. 1)20
+(Art. 18 Abs. 1)21
 
 Bearbeitungsvorschriften
 GEHEIM
@@ -649,7 +643,7 @@ elektronisch: nur mit von der
 (vorbehalten bleiben die im Rahmen Koordinationsstelle bewilligten
 Mitteln
 des Vollzuges der V vom 29. Aug.
-199021 über das Geheimschutzverfahren bei Aufträgen mit militärisch
+199022 über das Geheimschutzverfahren bei Aufträgen mit militärisch
 klassifiziertem Inhalt vereinbarten
 Regelungen)
 
@@ -689,17 +683,17 @@ fakultativ
 
 Erstellung
 
-20
 21
+22
 
-10
+9
 
 Vgl. auch die detaillierten Bearbeitungsvorschriften der Koordinationsstelle (Art. 18 Abs. 2).
 SR 510.413
 
 510.411
 
-Informationsschutzverordnung
+Militärische Organisation und Verwaltung
 
 GEHEIM
 
@@ -779,14 +773,14 @@ Mündliche Äusserungen
 
 Nur gegenüber Berechtigten, in abhörsicheren Bereichen
 
-11
+10
 
 Verfasser bzw.
 Geheimnisträger
 
 510.411
 
-Militärische Organisation und Verwaltung
+Informationsschutzverordnung
 
 GEHEIM
 
@@ -856,14 +850,14 @@ Eingeschränkt zulässig
 
 Zulässig
 
-12
+11
 
 Verfasser bzw.
 Geheimnisträger
 
 510.411
 
-Informationsschutzverordnung
+Militärische Organisation und Verwaltung
 
 GEHEIM
 
@@ -913,7 +907,7 @@ und eingeschränkt zulässig
 
 Informationsverwaltung
 
-13
+12
 
 Eingeschränkt zulässig, bei
 nummerierten Exemplaren nur
@@ -922,9 +916,3 @@ durch den Verfasser
 Verfasser bzw.
 Geheimnisträger
 Eingeschränkt zulässig
-
-510.411
-
-14
-
-Militärische Organisation und Verwaltung

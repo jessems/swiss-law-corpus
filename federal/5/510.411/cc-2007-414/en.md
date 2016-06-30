@@ -4,8 +4,8 @@ sr: "510.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Verordnung vom 4. Juli 2007 über den Schutz von Informationen des Bundes (Informationsschutzverordnung, ISchV)"
 lang: "en"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20150101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20150101-en-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20160701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20160701-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,18 @@ provided for information purposes only and has no legal force.
 Ordinance on the
 Protection of Federal Information
 (Information Protection Ordinance, IPO)
-of 4 July 2007 (Status as of 1 January 2015)
-
-Please note: this translation does not yet include the amendments of 1.7.2016
+of 4 July 2007 (Status as of 1 July 2016)
 
 The Swiss Federal Council,
-on the basis of Article 8 paragraph 1 of the Government and Administration
-Organisation Act of 21 March 19971 and Article 150 paragraph 3 of the Armed
-Forces Act of 3 February 19952,
+on the basis of Articles 8 paragraph 1 and 43 paragraph 2 of the Government and
+Administration Organisation Act of 21 March 19971
+and Article 150 paragraph 3 of the Armed Forces Act of 3 February 19952,
 ordains:
 
-Section 1: General Remarks
+Section 1
+
+General Remarks
+
 Art. 1
 
 Subject matter
@@ -72,7 +73,7 @@ SR 172.010.1
 510.411
 Art. 3
 
-Organisation and Administration
+Military Organisation and Administration
 
 Definitions
 
@@ -116,7 +117,7 @@ IT and telecommunication systems means systems and their integrated applications
 
 i.
 
-IT security means IT security safeguards confidentiality, availability , integrity and reproducibility in electronic data processing;
+IT security means IT security safeguards confidentiality, availability, integrity and reproducibility in electronic data processing;
 
 j.
 
@@ -126,7 +127,10 @@ k.
 
 Encryption means state-of-the-art technical transformation of plain text.
 
-Section 2: Classifications
+Section 2
+
+Classifications
+
 Art. 4
 
 Classification levels
@@ -158,12 +162,11 @@ Art. 5
 
 510.411
 
-SECRET information
+«SECRET» information
 
-1 Information is classified as SECRET if its disclosure to unauthorised persons may
+1 Information is classified as «SECRET» if its disclosure to unauthorised persons
 
-seriously harm national interests. The foregoing applies in particular to information,
-the disclosure of which may seriously compromise;
+may seriously harm national interests. The foregoing applies in particular to information, the disclosure of which may seriously compromise;
 a.
 
 the capacity to act of the Federal Assembly or Federal Council;
@@ -189,13 +192,13 @@ f.
 
 the protection of sources or individuals or the secrecy of operational resources and methods of the intelligence services.
 
-2 Carriers of information classified as SECRET must be numbered.
+2 Carriers of information classified as «SECRET» must be numbered.
 
 Art. 6
 
-CONFIDENTIAL information
+«CONFIDENTIAL» information
 
-1 Information is classified as CONFIDENTIAL if its disclosure to unauthorised
+1 Information is classified as «CONFIDENTIAL» if its disclosure to unauthorised
 
 persons may harm national interests. The foregoing applies in particular to information, the disclosure of which may compromise:
 a.
@@ -233,13 +236,13 @@ h.
 
 Switzerland’s economic, monetary and currency policy interests.
 
-2 Carriers of information classified as CONFIDENTIAL may be numbered.
+2 Carriers of information classified as «CONFIDENTIAL» may be numbered.
 
 Art. 7
 
-INTERNAL information
+«INTERNAL» information
 
-1 Information is classified as INTERNAL:
+1 Information is classified as «INTERNAL»:
 
 a.
 
@@ -251,13 +254,13 @@ interests; and
 510.411
 b.
 
-Organisation and Administration
+Military Organisation and Administration
 
-if it need neither be classified as SECRET nor CONFIDENTIAL.4
+if it need neither be classified as «SECRET» nor «CONFIDENTIAL».4
 
-2 Information from abroad that is classified as ‘RESTRICTED’ or equivalent shall
+2 Information from abroad that is classified as «RESTRICTED» or equivalent shall
 
-be processed as INTERNAL information.
+be processed as «INTERNAL» information.
 Art. 85
 
 List of classification criteria
@@ -271,7 +274,10 @@ Classification subject to a time limit
 Classification must be made subject to a time limit if it can be predicted when it will
 no longer be sensitive.
 
-Section 3: Holders of Classified Information
+Section 3
+
+Holders of Classified Information
+
 Art. 10
 
 Requirements
@@ -291,11 +297,11 @@ c.
 
 correspondingly trained and specialised.
 
-2 Whether holders of classified information that are to be granted access to SECRET
+2 Whether
 
-or CONFIDENTIAL information must undergo a personnel security screening
-procedure, is governed by the Ordinance of 19. December 20016 on Personnel
-Security Screening.
+holders of classified information that are to be granted access to
+«SECRET» or «CONFIDENTIAL» information must undergo a personnel security
+screening procedure, is governed by the Ordinance of 19. December 20016 on Personnel Security Screening.
 Art. 11
 
 Basic and continuing education and training
@@ -324,12 +330,15 @@ SR 120.4
 
 Information Protection Ordinance
 
-510.411
+Section 4
 
-Section 4: Processing Classified Information
+Processing Classified Information
+
 Art. 13
 
 Principles
+
+510.411
 
 1 Compiling, disclosing and making accessible of classified information must be
 
@@ -349,8 +358,9 @@ Art. 14
 
 Evaluation of protection requirement and recipients
 
-The author of SECRET information or CONFIDENTIAL information that is numbered shall check its sensitivity and its recipients every five years at least and always
-with due regard to the obligation to offer to the Federal Archives.
+The author of «SECRET» information or «CONFIDENTIAL» information that is
+numbered shall check its sensitivity and its recipients every five years at least and
+always with due regard to the obligation to offer to the Federal Archives.
 Art. 15
 
 Protection in the case of incorrect or missing classification
@@ -388,7 +398,7 @@ SR 152.3
 510.411
 Art. 18
 
-Organisation and Administration
+Military Organisation and Administration
 
 Processing regulations
 
@@ -399,13 +409,17 @@ carriers is regulated in the Annex.
 3 It regulates simplified handling of information by the intelligence services and the
 
 police according to their requirements; in doing so, it shall preserve adequate protection of information in accordance with this Ordinance.9
-4 The processing of information classified as SECRET in the joint reporting proce-
+4 The
 
-dure under Article 15 of the Government and Administration Organisation Act of 21
-March 199710 is regulated by the Federal Chancellery; in doing so, it shall provide
-adequate information protection in accordance with this Ordinance.11
+processing of information classified as «SECRET» in the joint reporting
+procedure under Article 15 of the Government and Administration Organisation Act
+of 21 March 1997 is regulated by the Federal Chancellery; in doing so, it shall
+provide adequate information protection in accordance with this Ordinance.10
 
-Section 5: Security Bodies
+Section 5
+
+Security Bodies
+
 Art. 19
 
 Information protection delegate
@@ -423,7 +437,7 @@ b.
 
 They periodically check the presence and completeness of information carriers that are classified as SECRET.
 
-Art. 2012
+Art. 2011
 
 Coordination Committee for Federal Information Protection
 
@@ -432,23 +446,25 @@ Coordination Committee for Federal Information Protection
 lery form the Coordination Committee for Federal Information Protection (Coordination Committee).
 2 The Coordination Committee has the following tasks:
 
-a.
-
 8
 9
 10
 11
-12
 
 6
 
+a.
+
 It prepares for the General Secretaries Conference a list of classification criteria, handling regulations and regulations for simplified handling of information by the intelligence services and the police.
+
+b.
+
+It ensures a uniform information protection practice within the Confederation.
 
 Amended by No I of the Ordinance of 30 June 2010, in force since 1 August 2010
 (AS 2010 3207).
 Amended by No I of the Ordinance of 30 June 2010, in force since 1 August 2010
 (AS 2010 3207).
-SR 172.010
 Inserted by No I of the Ordinance of 29 Oct. 2014, in force since 1 Jan. 2015
 (AS 2014 3543).
 Amended by No I of the Ordinance of 30 June 2010, in force since 1 August 2010
@@ -456,11 +472,7 @@ Amended by No I of the Ordinance of 30 June 2010, in force since 1 August 2010
 
 Information Protection Ordinance
 
-b.
-
 510.411
-
-It ensures a uniform information protection practice within the Confederation.
 
 c.
 
@@ -471,7 +483,7 @@ d.
 It guarantees the provision of the information to the General Secretaries
 Conference.
 
-e.13 Every two years, it reports to the General Secretaries Conference on strategic concerns of the Information Protection Report.
+e.12 Every two years, it reports to the General Secretaries Conference on strategic concerns of the Information Protection Report.
 f.
 
 It may consult other services.
@@ -479,7 +491,7 @@ It may consult other services.
 3 In agreement with the Departments and the Federal Chancellery, it draws up busi-
 
 ness regulations for itself and the Coordination Agency.
-Art. 20a14
+Art. 20a13
 
 Coordination Agency for Federal Information Protection
 
@@ -509,12 +521,14 @@ It may carry out the security inspections required by international treaties
 and further checks in consultation with the Departments and the Federal
 Chancellery.
 
-2 The Coordination Agency is assigned in administrative terms to the Information
+2 The Coordination Agency is assigned in administrative terms to the General Secre-
 
-and Facility Protection unit in the Federal Department of Defence, Civil Protection
-and Sport.
+tariat of the Federal Department of Defence, Civil Protection and Sport.14
 
-Section 6: Final Provisions
+Section 6
+
+Final Provisions
+
 Art. 21
 
 Implementation
@@ -526,25 +540,27 @@ Repeal and amendment of current law
 
 1 The following are repealed:
 
+a.
+12
 13
 14
+15
 
+Ordinance of 10 December 199015 on the Classification and Handling of Information from the Civilian Administrative Sector;
 Amended by No I of the Ordinance of 1 May 2013, in force since 1 June 2013
 (AS 2013 1341).
 Inserted by let. I of the Ordinance of 30 June 2010, in force since 1 August. 2010
 (AS 2010 3207).
+Amended by Annex No 2 of the Ordinance of 3 June 2016, in force since 1 July 2016
+(AS 2016 1785).
+[AS 1991 44, 1999 2424 Art. 27 No 1]
 
 7
 
 510.411
-
-Organisation and Administration
-
-a.
-
-Ordinance of 10 December 199015 on the Classification and Handling of Information from the Civilian Administrative Sector;
-
 b.
+
+Military Organisation and Administration
 
 Ordinance of the Federal Department of Defence of 1 May 199016 on the
 Protection of Military Information (Information Protection Ordinance).
@@ -555,9 +571,9 @@ Art. 23
 
 Transitional provisions
 
-1 The classification INTERNAL may only be applied to information carriers that are
+1 The classification «INTERNAL» may only be applied to information carriers that
 
-created after this Ordinance comes into force.
+are created after this Ordinance comes into force.
 2 Technical adjustments to ensure the protection of information, in particular con-
 
 cerning its classification and handling, must be carried out by 31 December 2009.
@@ -571,7 +587,6 @@ Commencement
 2 The validity of this Ordinance will be extended until 31 December 2014.18
 3 The validity of this Ordinance will be extended until 31 December 2017.19
 
-15
 16
 17
 18
@@ -579,10 +594,9 @@ Commencement
 
 8
 
-[AS 1991 44, 1999 2424 Art. 27 No 1]
 [AS 1990 887, 1999 2424 Art. 27 No 3]
 These amendments may be consulted under AS 2007 3401.
-Inserted by No I of the Ordinance of 30. June 2010, in force since 1 August 2010
+Inserted by No I of the Ordinance of 30 June 2010, in force since 1 August 2010
 (AS 2010 3207).
 Inserted by No I of the Ordinance of 29 Oct. 2014, in force since 1 Jan. 2015
 (AS 2014 3543).
@@ -591,7 +605,8 @@ Inserted by No I of the Ordinance of 29 Oct. 2014, in force since 1 Jan. 2015
 
 Information Protection Ordinance
 
-Annex(Art. 18 para. 1)20
+Annex
+(Art. 18 para. 1)20
 
 Handling regulations
 SECRET
@@ -600,28 +615,26 @@ CONFIDENTIAL
 
 INTERNAL
 
-Person Responsible
-
 Creation
 Electronically: only with resources Electronically: only with resources Arbitrary
 Resources
 authorised by the Coordination
-authorised by the Coordination
-(the regulations agreed on implementing the Ordinance of 29 August Agency (exception: armed forces) Agency (exception: armed forces)
-21
-1990 on Classification Procedure
-for Assignments with Classified
-Military Content apply.
+(the regulations agreed on implemen authorised by the Coordination
+Agency (exception: armed forces) Agency (exception: armed forces)
+ting the Ordinance of
+29 August 199021 on Classification
+Procedure for Assignments with
+Classified Military Content apply.
 Classification
 
 Mark every page with:
-‘SECRET’
+«SECRET»
 
 Mark every page with:
-‘CONFIDENTIAL’
+«CONFIDENTIAL»
 
 Mark every page with:
-‘INTERNAL’
+«INTERNAL»
 
 Numbering
 
@@ -639,6 +652,19 @@ List of recipients
 
 Optional
 
+Storage or preservation
+Electronic
+
+Only on resources authorised by
+Encrypted on workplace systems
+the Coordination Agency;
+or encrypted on removable data
+encrypted on workplace systems or carriers
+encrypted on removable data
+carriers
+Keys are stored separately from the encrypted information and kept under
+lock and key
+
 20
 21
 
@@ -647,7 +673,15 @@ Optional
 See also detailed processing regulations for the Coordination Agency (Art. 18, para 2).
 SR 510.413
 
+Accessible to authorised
+persons only
+
+Person Responsible
+
 Author
+
+Author or
+confidant
 
 510.411
 
@@ -659,28 +693,6 @@ CONFIDENTIAL
 
 INTERNAL
 
-Person Responsible
-
-Author or confidant
-
-Storage or preservation
-Electronic
-
-Only on resources authorised by
-Encrypted on workplace systems
-the Coordination Agency; encrypt- or encrypted on removable data
-ed on workplace systems or
-carriers
-encrypted on removable data
-carriers
-Keys are stored separately from the encrypted information and kept under
-lock and key
-
-Accessible to authorised
-persons only
-
-Physical
-
 Safe
 
 Secured container
@@ -690,7 +702,6 @@ persons only
 
 Transfer or transmission and reception
 Telephone, mobile
-
 Encrypted or protected transfer
 pathway or security concept
 
@@ -715,8 +726,8 @@ Encrypted and reproducible
 
 Encrypted
 
-Permitted, protection necessary,
-e g. federal network
+Permitted, protection
+necessary, e g. federal network
 
 Data transmission
 
@@ -726,16 +737,59 @@ pathway
 Encryption or protected transfer
 pathway
 
-Permitted, protection necessary,
-e.g. federal network
+Permitted, protection
+necessary, e.g. federal network
 
 Oral statements
 
 Only to authorised persons, in areas where eavesdropping is impossible
 
+Physical
+
+Transmission or dispatch and reception
+Personal hand-over
+Only permitted against receipt
+Postal system, courier
+
+Use
+Processing with IT applications
+(with the exception of arrangements
+made pertaining to secrecy
+protection procedures)
+
 10
 
-Author or confidant
+Permitted, in the case of numbered Permitted
+editions against receipt only
+
+Restricted and only permitted by
+special federal courier
+
+Permitted in restricted cases, in the Permitted in restricted cases
+case of numbered editions by
+registered letter
+
+Only with resources authorised by
+the Coordination Agency and with
+the use of security software that
+satisfies federal standards
+
+Only with resources authorised by Permitted
+the Coordination Agency
+(exception: armed forces) and with
+the use of security software that
+satisfies federal standards
+
+Person Responsible
+
+Author or
+confidant
+
+Author or
+confidant
+
+Author or
+confidant
 
 510.411
 
@@ -744,47 +798,6 @@ Information Protection Ordinance
 SECRET
 
 CONFIDENTIAL
-
-INTERNAL
-
-Person Responsible
-
-Author or confidant
-
-Transmission or dispatch and reception
-Personal hand-over
-
-Only permitted against receipt
-
-Permitted, in the case of numbered Permitted
-editions against receipt only
-
-Postal system, courier
-
-Restricted and only permitted by
-special federal courier
-
-Permitted in restricted cases,
-in the case of numbered editions
-by registered letter
-
-Permitted in restricted cases
-
-Processing with IT applications
-(with the exception of arrangements
-made pertaining to secrecy protection procedures)
-
-Only with resources authorised by
-the Coordination Agency and with
-the use of security software that
-satisfies federal standards
-
-Only with resources authorised by
-the Coordination Agency (exception: armed forces) and with the
-use of security software that
-satisfies federal standards
-
-Permitted
 
 Printing
 
@@ -796,7 +809,8 @@ Permitted
 
 Copying
 
-Restricted and exclusively permitted at the author’s consent
+Restricted and exclusively
+permitted at the author’s consent
 
 Permitted in restricted cases
 
@@ -810,11 +824,10 @@ Permitted in restricted cases
 
 Permitted
 
-Regular evaluation of classification
-and recipients
-
 At least every five years and
-always with due regard to obligation to offer to the Federal Archives (Art. 14)
+always with due regard to
+obligation to offer to the Federal
+Archives (Art. 14)
 
 For numbered editions only: at
 None
@@ -825,30 +838,15 @@ offer to the Federal Archives
 
 Author
 
-Withdrawal and withdrawal obligation
+Withdrawal and withdrawal
+obligation
 
 Compulsory
 
 Compulsory if numbered
 
-Author or confidant
-
-Use
-Author or confidant
-
-Information management
-
-11
-
-None
-
-510.411
-
-Organisation and Administration
-
-SECRET
-
-CONFIDENTIAL
+Author or
+confidant
 
 Archiving
 
@@ -861,9 +859,15 @@ the archiving legislation)
 Destruction by author only and
 Permitted in restricted cases
 
-12
+Information management
+Regular evaluation of classification
+and recipients
+
+11
 
 INTERNAL
+
+None
 
 Permitted in restricted cases, in the Permitted in restricted cases
 case of numbered editions by
@@ -871,4 +875,11 @@ author only
 
 Person Responsible
 
-author or confidant
+author or
+confidant
+
+Organisation and Administration
+
+12
+
+510.411

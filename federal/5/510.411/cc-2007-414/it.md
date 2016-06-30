@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Ordinanza del 4 luglio 2007 sulla protezione delle informazioni della Confederazione (Ordinanza sulla protezione delle informazioni, OPrI)"
 short: "OPrI"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20150101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla protezione delle informazioni della Confederazione
 (Ordinanza sulla protezione delle informazioni, OPrI)
-del 4 luglio 2007 (Stato 1° gennaio 2015)
+del 4 luglio 2007 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoverso 1 e 43 capoverso 2 della legge del 21 marzo 19971
@@ -481,8 +481,8 @@ informazioni classificati SEGRETO.
 
 Art. 2012
 
-Comitato di coordinamento per la protezione delle informazioni
-in seno alla Confederazione
+Comitato di coordinamento per la protezione delle informazioni in
+seno alla Confederazione
 
 1 Gli incaricati della protezione delle informazioni dei dipartimenti e della Cancel-
 
@@ -536,8 +536,8 @@ Art. 20a14
 
 Organizzazione e amministrazione militare
 
-Organo di coordinamento per la protezione delle informazioni
-in seno alla Confederazione
+Organo di coordinamento per la protezione delle informazioni in
+seno alla Confederazione
 
 1 L’organo di coordinamento assiste il comitato di coordinamento. Esso ha i compiti
 seguenti:
@@ -565,9 +565,10 @@ e.
 può eseguire le ispezioni di sicurezza previste in accordi internazionali e altri
 controlli d’intesa con i dipartimenti e la Cancelleria federale.
 
-2 L’organo di coordinamento è aggregato amministrativamente alla Protezione delle
+2 L’organo di coordinamento è aggregato amministrativamente alla Segreteria gene-
 
-informazioni e delle opere in seno al Dipartimento federale della difesa, della protezione della popolazione e dello sport.
+rale del Dipartimento federale della difesa, della protezione della popolazione e
+dello sport.15
 
 Sezione 6: Disposizioni finali
 Art. 21
@@ -584,14 +585,14 @@ Abrogazione e modifica del diritto previgente
 
 a.
 
-l’ordinanza del 10 dicembre 199015 sulla classificazione e il trattamento delle informazioni nel settore civile dell’amministrazione;
+l’ordinanza del 10 dicembre 199016 sulla classificazione e il trattamento delle informazioni nel settore civile dell’amministrazione;
 
 b.
 
-l’ordinanza del 1° maggio 199016 sulla protezione d’informazioni militari
+l’ordinanza del 1° maggio 199017 sulla protezione d’informazioni militari
 (Ordinanza sulla protezione d’informazioni).
 
-2 ...17
+2 ...18
 
 Art. 23
 
@@ -605,10 +606,13 @@ supporti di informazioni allestiti dopo l’entrata in vigore della presente ord
 15
 16
 17
+18
 
 8
 
 Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+Nuovo testo giusta il n. 2 dell’all. all’O del 3 giu. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1785).
 [RU 1991 44, 1999 2424 art. 27 n. 1]
 [RU 1990 887, 1999 2424 art. 27 n. 3]
 Le mod. possono essere consultate alla RU 2007 3401.
@@ -629,12 +633,12 @@ Entrata in vigore
 
 al 31 dicembre 2011.
 2 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
-2014.18
+2014.19
 3 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
-2017.19
+2017.20
 
-18
 19
+20
 
 Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
 Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3543).
@@ -646,7 +650,7 @@ Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2
 Organizzazione e amministrazione militare
 
 Allegato
-(art. 18 cpv. 1)20
+(art. 18 cpv. 1)21
 
 Prescrizioni in materia di trattamento
 SEGRETO
@@ -663,15 +667,14 @@ elettronicamente: unicamente con
 coordinamento
 convenute nel quadro
 dell’esecuzione dell’O del 29 ago.
-199021 sulla procedura di tutela del
+199022 sulla procedura di tutela del
 segreto in occasione di mandati con
 contenuto classificato dal punto di
 vista militare)
 
 elettronicamente: unicamente con
 mezzi autorizzati dall’organo di
-coordinamento (eccezione:
-esercito)
+coordinamento (eccezione: esercito)
 
 a libera scelta
 
@@ -706,8 +709,8 @@ facoltativa
 
 Produzione
 
-20
 21
+22
 
 10
 
