@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "230.100"
 title: "Gesetz betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/230.100/versions/2696/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/230.100/versions/3825/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3481"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs
 
-Vom 22. Juni 1891 (Stand 1. Januar 2011)
+Vom 22. Juni 1891 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt
 
@@ -39,13 +39,13 @@ hat zur Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11
 
 <sup>2</sup> Das Zivilgericht ernennt ein Mitglied zur vorsitzenden Person der Aufsichtsbehörde und bezeichnet aus der Zahl seiner Mitglieder drei Ersatzpersonen, aus welchen sich die Aufsichtsbehörde im Fall der Verhinderung eines ihrer Mitglieder ergänzt.
 
-<sup>3</sup> Ein Ausschuss des Appellationsgerichts amtet als obere Aufsichtsbehörde.
+<sup>3</sup> Das Appellationsgericht amtet als obere Aufsichtsbehörde. \*
 
 <sup>4</sup> Das Verfahren vor den kantonalen Aufsichtsbehörden richtet sich nach Art. 20a SchKG; im Übrigen gelten die Vorschriften der ZPO sinngemäss.
 
 ###### § 6 \*
 
-<sup>1</sup> Für die im Bundesgesetz dem Gericht zugewiesenen Entscheidungen sind die gerichtlichen Behörden nach Massgabe des Gesetzes über die Einführung der Schweizerischen Zivilprozessordnung (EG ZPO) zuständig, soweit dieses Gesetz nichts Abweichendes bestimmt.
+<sup>1</sup> Für die im Bundesgesetz dem Gericht zugewiesenen Entscheidungen sind die gerichtlichen Behörden nach Massgabe des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 zuständig, soweit dieses Gesetz nichts Abweichendes bestimmt. \*
 
 ###### § 7 \*
 
@@ -216,6 +216,8 @@ KB 04.07.1891
 | 13.10.2010 | 01.01.2011 | § 9 | aufgehoben | - |
 | 13.10.2010 | 01.01.2011 | § 14 | aufgehoben | - |
 | 13.10.2010 | 01.01.2011 | § 15 | aufgehoben | - |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 3 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 6 Abs. 1 | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -225,7 +227,9 @@ KB 04.07.1891
 | § 2 | 18.09.1996 | 01.01.1997 | aufgehoben | - |
 | § 4 | 18.09.1996 | 01.01.1997 | aufgehoben | - |
 | § 5 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
+| § 5 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 6 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
+| § 6 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 7 | 18.09.1996 | 01.01.1997 | aufgehoben | - |
 | § 7a | 13.10.2010 | 01.01.2011 | aufgehoben | - |
 | § 7b | 13.10.2010 | 01.01.2011 | aufgehoben | - |
