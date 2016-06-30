@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242.2"
 title: "Verordnung des Obergerichtes über die Geschäftsführung der Notariate"
 lang: "de"
-version: "2013-04-01"
-source: "https://zh.odat.ch/cc/242.2-080.html"
+version: "2016-07-01"
+source: "https://zh.odat.ch/cc/242.2-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21775"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -413,13 +413,7 @@ Die Auslieferung archivierter Bücher und Akten richtet sich nach den Bestimmung
 
 Depositen jeder Art (Barschaft, Wertpapiere und andere Wertsachen, Akten usw.) darf der Notar nur in Empfang nehmen, wenn die Übergabe an das Amt durch gerichtliche Verfügung angeordnet ist oder mit der Besorgung eines notariellen oder grundbuchlichen Geschäftes im Zusammenhang steht.
 
-###### § 70 II. Verwahrung und Verwaltung – 1. Bargeld
-
-Für die Verbuchung und Verwahrung der Bargeldbeträge ist das Reglement des Obergerichtes über das Rechnungs- und Kassenwesen der Notariate, Grundbuch- und Konkursämter[^15] massgeblich.
-
-###### § 71 2. Bank- und Postcheck-Guthaben
-
-In die Verwaltung des Notariates gelangende Bank- und Postcheck-Guthaben und die Veränderungen dieser Konti sind nach den Vorschriften des in § 70 genannten Reglementes durch die Amtsbuchhaltung auszuweisen.
+§§ 70 und 71.[^15]
 
 ###### § 72 3. Andere Depositen
 
@@ -507,17 +501,26 @@ Zuhanden des Statistischen Amtes der Stadt Zürich (bezüglich des Grundstückve
 
 ## K. Amtsübergaben
 
-###### § 86 I. Verfahren
+###### § 86[^17] I. Verfahren
 
-<sup>1</sup> Beim Wechsel in der Verantwortung für die Amtsführung vollzieht der Notariatsinspektor die Amtsübergabe.
+<sup>1</sup> Beim Wechsel in der Verantwortung für die Amtsführung wird die Amtsübergabe unter der Leitung des Notariatsinspektorates vollzogen.
 
-<sup>2</sup> Dabei ist das Journal-Hauptbuch abzuschliessen, die Rechnungsführung nachzuprüfen und das Vorhandensein der Barschaft, der Kontokorrentguthaben, Depositen, Testamente, der in der Titelkontrolle eingetragenen Pfandtitel, der noch nicht zugestellten neuerrichteten oder erhöhten Pfandtitel und der Schuldbriefformulare festzustellen.
+<sup>2</sup> Diese umfasst:
 
-<sup>3</sup> Das Enddatum der Amtstätigkeit des bisherigen und das Anfangsdatum derjenigen des neuen Beamten sind im Journal-Hauptbuch und in den Tagebüchern zu verurkunden.
+- a. die Vornahme einer Monatsbilanz,
+- b. die Überprüfung der Barschaft, der Kontokorrentguthaben, der Wertsachen, der Pfandtitel nach der Schuldbriefkontrolle, der Schuldbriefformulare, der hinterlegten Verfügungen von Todes wegen, der hängigen Konkursverfahren und Rechtsgeschäfte in Erbschaftssachen,
+- c. weitere vom Notariatsinspektorat angeordnete Bestandeskontrollen.
 
-###### § 87[^4] II. Protokoll
+###### § 87[^17] II. Protokoll
 
-Über den Übergabeakt ist ein Protokoll aufzunehmen. Je eine von den Mitwirkenden unterzeichnete Ausfertigung erhalten: der abtretende Beamte oder seine Erben, der neugewählte Beamte, das Notariatsinspektorat und das stellvertretende Amt, falls dieses bei der Übergabe mitgewirkt hat.
+<sup>1</sup> Die Amtsübergabe wird protokolliert.
+
+<sup>2</sup> Das Protokoll verbleibt beim Notariat. Eine Abschrift ohne Anhänge erhalten:
+
+- a. die bisherige Notarin oder der bisherige Notar,
+- b. die neue Notarin oder der neue Notar,
+- c. das Notariatsinspektorat,
+- d. das stellvertretende Amt, falls dieses bei der Übergabe mitwirkte.
 
 ###### § 88 III. Unterzeichnung von Urkunden nach der Amtsübergabe
 
@@ -619,7 +622,7 @@ Ehegatten, die ihre Ehe vor dem 1. Januar 1988 geschlossen haben, sind auf die �
 
 ###### § 105[^11] III. Rechtswahl
 
-Wählen Ehegatten im Hinblick auf die Verlegung ihres Wohnsitzes ins Ausland einen Güterstand im Sinne von Art. 52 IPRG[^17] in der Form eines Ehevertrages, so ist in den Vertrag eine ausdrückliche Vereinbarung aufzunehmen (Art. 53 Abs. 1 IPRG[^17]).
+Wählen Ehegatten im Hinblick auf die Verlegung ihres Wohnsitzes ins Ausland einen Güterstand im Sinne von Art. 52 IPRG[^18] in der Form eines Ehevertrages, so ist in den Vertrag eine ausdrückliche Vereinbarung aufzunehmen (Art. 53 Abs. 1 IPRG[^18]).
 
 §§ 106–108.
 
@@ -629,9 +632,9 @@ Die Beurkundung der Errichtung einer Familienstiftung (Art. 335 ZGB[^8]) und des
 
 ###### § 110[^11] VI. Erwachsenenschutzrechtliches öffentliches Inventar
 
-<sup>1</sup> Die auf Anordnung der Erwachsenenschutzbehörde (§ 17 Abs. 4 EG KESR[^18]) vom Notar durchzuführende Aufnahme des erwachsenenschutzrechtlichen öffentlichen Inventars gemäss Art. 405 Abs. 3 ZGB[^8] erfolgt nach den Vorschriften über das erbrechtliche öffentliche Inventar (§ 145 dieser Verordnung, Art. 580 ff. ZGB[^8], § 130 EG zum ZGB[^6]).
+<sup>1</sup> Die auf Anordnung der Erwachsenenschutzbehörde (§ 17 Abs. 4 EG KESR[^19]) vom Notar durchzuführende Aufnahme des erwachsenenschutzrechtlichen öffentlichen Inventars gemäss Art. 405 Abs. 3 ZGB[^8] erfolgt nach den Vorschriften über das erbrechtliche öffentliche Inventar (§ 145 dieser Verordnung, Art. 580 ff. ZGB[^8], § 130 EG zum ZGB[^6]).
 
-<sup>2</sup> ...[^19]
+<sup>2</sup> ...[^20]
 
 <sup>3</sup> Das Geschäft ist im Geschäftsverzeichnis (§ 58) einzutragen, und es sind Protokolle und Akten gemäss den §§ 54–56 anzulegen.
 
@@ -658,7 +661,7 @@ Der Notar nimmt zur Aufbewahrung entgegen (§ 1 Abs. 1 lit. a Ziff. 3 NotG[^5]):
 
 <sup>2</sup> Wird sie unverschlossen zugesandt oder persönlich überbracht, so soll sich der Notar davon überzeugen, dass die Formvorschriften des Art. 505 ZGB[^8] erfüllt sind.
 
-###### § 114[^20] c. Meldungen
+###### § 114[^21] c. Meldungen
 
 <sup>1</sup> Erklärt sich der Testator damit einverstanden, teilt der Notar die Aufbewahrung der Einwohnerkontrolle der Gemeinde am Wohnsitz des Testators im Kanton Zürich mit und stellt die Einwohnerkontrolle gestützt auf die Mitteilung in ihrem Registersystem sicher, dass der Notar von der Abmeldung infolge Wegzugs des Testators aus der Gemeinde oder von dessen Ableben Kenntnis erhält.
 
@@ -744,7 +747,7 @@ Zu Lebzeiten des Testators darf die Verfügung nur ihm selbst oder einer von ihm
 
 Muss eine Urkunde, die mehrere Verfügungen enthält (z. B. bei Erbverträgen), zur Eröffnung einer derselben der Behörde ausgeliefert werden, so ist diese zu ersuchen, die Urkunde nachher zur weitern Aufbewahrung an das Notariat zurückzugeben. Sie ist alsdann unter Verweisung auf die alte Ordnungsnummer neu einzutragen.
 
-###### § 127[^20] 9. Testamentsrevisionen – a. Durchführung und Ausnahmen
+###### § 127[^21] 9. Testamentsrevisionen – a. Durchführung und Ausnahmen
 
 <sup>1</sup> Der Notar unterzieht die Testatorenkartei jedes Jahr einer eingehenden Durchsicht daraufhin, ob die Testatoren noch am Leben sind. Er macht hiefür nötigenfalls Erhebungen beim Zivilstandsamt des Heimatortes oder bei andern Ämtern und ausnahmsweise auch bei Privatpersonen.
 
@@ -752,9 +755,9 @@ Muss eine Urkunde, die mehrere Verfügungen enthält (z. B. bei Erbverträgen), 
 
 <sup>3</sup> Die jährliche Abklärung gemäss Abs. 1 entfällt für diejenigen Testatoren, die den Meldungen gemäss § 114 Abs. 1 zugestimmt haben.
 
-###### § 128[^21]
+###### § 128[^22]
 
-###### § 129[^20] b. Auslagen
+###### § 129[^21] b. Auslagen
 
 Die dem Notariat durch die Revisionen entstandenen Auslagen sind dem Testator periodisch, in der Regel alle vier Jahre, in Rechnung zu stellen. Bei Herausgabe der Verfügung von Todes wegen ist ein allfällig ausstehender Betrag vom Empfänger zu beziehen.
 
@@ -850,7 +853,7 @@ Bei Beginn jeder Erbschaftsverwaltung und bei Erbenvertretungen, in welchen Akti
 
 <sup>1</sup> Bei der Errichtung eines öffentlichen Inventars gemäss Art. 581–584 ZGB[^8] ist ein Einvernahmeprotokoll der Erben über die Vermögensverhältnisse des Erblassers zu erstellen und von den Erben zu unterzeichnen.
 
-<sup>2</sup> Die Erben sind hierbei auf ihre Verantwortlichkeit gemäss Art. 581 Abs. 2 und 3 ZGB[^8] und auf die Straffolgen unwahrer Aussagen oder der Beseitigung von Vermögensstücken hinzuweisen (§ 1 Abs. 1 und § 2 lit. c Ordnungsstrafengesetz[^22], Art. 253 StGB[^10]).[^11]
+<sup>2</sup> Die Erben sind hierbei auf ihre Verantwortlichkeit gemäss Art. 581 Abs. 2 und 3 ZGB[^8] und auf die Straffolgen unwahrer Aussagen oder der Beseitigung von Vermögensstücken hinzuweisen (§ 1 Abs. 1 und § 2 lit. c Ordnungsstrafengesetz[^23], Art. 253 StGB[^10]).[^11]
 
 <sup>3</sup> Der Notar legt das abgeschlossene Inventar den Beteiligten zur Einsicht auf und macht dies in geeigneter Weise durch Veröffentlichung oder besondere Anzeigen bekannt.
 
@@ -930,7 +933,7 @@ Auch bei den mit der Grundbuchführung zusammenhängenden weitern Geschäften, d
 
 <sup>2</sup> Der Notar lehnt die Beurkundung von Bürgschaften ab, die keinen zahlenmässig festgesetzten Höchstbetrag der Haftung des Bürgen enthalten oder sonst offensichtlich den gesetzlichen Vorschriften nicht entsprechen (Art. 492 ff., insbesondere 499 Abs. 1 OR[^9]).
 
-###### § 162[^20] 2. Bürgschaften von Ehegatten und Personen in eingetragener Partnerschaft
+###### § 162[^21] 2. Bürgschaften von Ehegatten und Personen in eingetragener Partnerschaft
 
 <sup>1</sup> Der Bürge ist zu veranlassen, sich über seinen Zivilstand auszusprechen. Wird seine Aussage nicht urkundenmässig nachgewiesen (§§ 36 und 37), so ist in der Beurkundung deutlich darzustellen, dass es sich um eine nicht nachgeprüfte Aussage des Bürgen handelt.
 
@@ -948,19 +951,19 @@ Die öffentliche Urkunde über das Nutzniessungsinventar gemäss Art. 763 ZGB[^8
 
 ###### § 164a[^16] IV. Vermögensvertrag bei eingetragener Partnerschaft
 
-<sup>1</sup> Für die Beurkundung eines Vermögensvertrages von Personen in eingetragener Partnerschaft (Art. 25 PartG[^23]) gelten die Vorschriften des Abschnittes B des ersten Teils (§§ 12–34).
+<sup>1</sup> Für die Beurkundung eines Vermögensvertrages von Personen in eingetragener Partnerschaft (Art. 25 PartG[^24]) gelten die Vorschriften des Abschnittes B des ersten Teils (§§ 12–34).
 
 <sup>2</sup> Für den Vermögensvertrag gilt § 99 Abs. 2 sinngemäss.
 
 ###### § 164b[^16] V. Inventar bei eingetragener Partnerschaft
 
-Für das Inventar von Personen in eingetragener Partnerschaft (Art. 20 PartG[^23]) gilt § 102 sinngemäss.
+Für das Inventar von Personen in eingetragener Partnerschaft (Art. 20 PartG[^24]) gilt § 102 sinngemäss.
 
-###### § 164c[^24] VI. Vollstreckbare öffentliche Urkunde
+###### § 164c[^25] VI. Vollstreckbare öffentliche Urkunde
 
 Für die Beurkundung einer vollstreckbaren öffentlichen Urkunde wird die Willenserklärung der verpflichtenden Partei in den Formen der §§ 12–32 beurkundet.
 
-###### § 164d[^25] VII. Vorsorgeauftrag
+###### § 164d[^26] VII. Vorsorgeauftrag
 
 <sup>1</sup> Für die Beurkundung des Vorsorgeauftrages wird die Willenserklärung der verpflichteten Partei in den Formen der §§ 12–32 beurkundet.
 
@@ -1084,13 +1087,13 @@ Bei der Ausstellung von Zeugnissen und Bescheinigungen, die nicht mit den Förml
 
 ###### § 184 II. Ursprungszeugnisse
 
-<sup>1</sup> Die Ausstellung von Ursprungszeugnissen zu zollamtlichen Zwecken ist (gemäss Art. 1 der Verordnung über die Ursprungszeugnisse der Handelsabteilung des EVD vom 2. Juni 1976[^26]) Sache der Handelskammer in Zürich, mit Ausnahme des Bezirkes Winterthur, für den die Kaufmännische Gesellschaft – Handelskammer – in Winterthur zuständig ist.
+<sup>1</sup> Die Ausstellung von Ursprungszeugnissen zu zollamtlichen Zwecken ist (gemäss Art. 1 der Verordnung über die Ursprungszeugnisse der Handelsabteilung des EVD vom 2. Juni 1976[^27]) Sache der Handelskammer in Zürich, mit Ausnahme des Bezirkes Winterthur, für den die Kaufmännische Gesellschaft – Handelskammer – in Winterthur zuständig ist.
 
 <sup>2</sup> Wird vom Notar zu andern Zwecken die Ausstellung von Herkunfts- oder Ursprungszeugnissen verlangt, so soll er (im Sinne der §§ 35–38) nur das bezeugen, was er durch eigene Wahrnehmung aus den ihm vorgelegten Büchern und Belegen und nötigenfalls durch Augenschein im Fabrikationsbetrieb hat feststellen können.
 
 ###### § 185 III. Freiwillige öffentliche Versteigerungen
 
-<sup>1</sup> Freiwillige öffentliche Versteigerungen führt der Notar nur durch, wenn er im Rahmen eines ihm erteilten amtlichen Auftrages kraft eigenen Rechts (z. B. als amtlicher Erbschaftsverwalter, bei der amtlichen Erbschaftsliquidation) oder aus besonderem Auftrag des Einzelgerichts (z. B. bei der Erbenvertretung) Mobilien und Immobilien zu veräussern hat (§ 223 Satz 2 EG zum ZGB[^6]).[^3]
+<sup>1</sup> Freiwillige öffentliche Versteigerungen führt der Notar nur durch, wenn er im Rahmen eines ihm erteilten amtlichen Auftrages kraft eigenen Rechts (z. B. als amtlicher Erbschaftsverwalter, bei der amtlichen Erbschaftsliquidation) oder aus besonderem Auftrag des Einzelgerichts (z.B. bei der Erbenvertretung) Mobilien und Immobilien zu veräussern hat (§ 223 Satz 2 EG zum ZGB[^6]).[^3]
 
 <sup>2</sup> Wollen die Beteiligten (z. B. die Erben) aus eigenem Entschluss dem Notar den Auftrag zur öffentlichen Versteigerung erteilen, so verweist er sie an den gemäss § 223 Satz 1 EG zum ZGB[^6] zuständigen Gemeindeammann.
 
@@ -1122,15 +1125,17 @@ Die Verwaltungskommission des Obergerichts ist ermächtigt, über die Ausgestalt
 [^12]: LS 252.
 [^13]: Aufgehoben durch V des Obergerichts vom 24. Juni 1992 (OS 52, 181).
 [^14]: LS 244.
-[^15]: Aufgehoben. Heute: Rechnungswesenverordnung vom 25. Juni 2003 (LS 242.26).
+[^15]: Aufgehoben durch B des Obergerichts vom 2. März 2016 (OS 71, 183; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
 [^16]: Eingefügt durch B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
-[^17]: SR 291.
-[^18]: LS 232.3.
-[^19]: Aufgehoben durch B des Obergerichts vom 5. Dezember 2012 (OS 68, 100; ABl 2012-12-14). In Kraft seit 1. April 2013.
-[^20]: Fassung gemäss B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
-[^21]: Aufgehoben durch B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
-[^22]: LS 312.
-[^23]: SR 211.231.
-[^24]: Eingefügt durch B des Obergerichts vom 3. November 2010 (OS 65, 856; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
-[^25]: Eingefügt durch B des Obergerichts vom 5. Dezember 2012 (OS 68, 100; ABl 2012-12-14). In Kraft seit 1. April 2013.
-[^26]: SR 946.311.
+[^17]: Fassung gemäss B des Obergerichts vom 2. März 2016 (OS 71, 183; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
+[^18]: SR 291.
+[^19]: LS 232.3.
+[^20]: Aufgehoben durch B des Obergerichts vom 5. Dezember 2012 (OS 68, 100; ABl 2012-12-14). In Kraft seit 1. April 2013.
+[^21]: Fassung gemäss B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
+[^22]: Aufgehoben durch B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
+[^23]: LS 312.
+[^24]: SR 211.231.
+[^25]: Eingefügt durch B des Obergerichts vom 3. November 2010 (OS 65, 856; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
+[^26]: Eingefügt durch B des Obergerichts vom 5. Dezember 2012 (OS 68, 100; ABl 2012-12-14). In Kraft seit 1. April 2013.
+[^27]: SR 946.311.
+[^28]: Obsolet.
