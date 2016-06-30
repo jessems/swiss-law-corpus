@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 30.08"
 title: "Règlement concernant la protection de la santé et la sécurité du travail au sein de l’administration cantonale"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/174310/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/174311/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31319"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ remplissent les conditions énoncées à l’article 11d de l’ordonnance féd�
 sur la formation des médecins du travail et autres spécialistes de la sécurité au travail.
 Art. 3 Services spécialisés
 1 Le service de la santé du personnel de l’Etat est le service spécialisé en matière de sécurité au travail, de prévention et de promotion de la santé.
-2 Le service de toxicologie de l’environnement bâti (2) est le service spécialisé en matière d’hygiène du travail.
+2 Le service de l'air, du bruit et des rayonnements non ionisants est le service spécialisé en matière d’hygiène du travail. (9)
 
 Chapitre III Responsabilités – Compétences
 Art. 4 Autorité d’exécution
@@ -147,6 +147,7 @@ Entrée en vigueur
 15.05.2014
 29.10.2014
 16.12.2015
+15.06.2016
 
 28.02.2006
 11.11.2008
@@ -156,6 +157,7 @@ Entrée en vigueur
 15.05.2014
 05.11.2014
 19.12.2015
+01.07.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (7/5)
@@ -166,3 +168,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (7/5)
 7. n.t. : 7/5
 8. n.t. : 10/1
+9. n.t. : 3/2
