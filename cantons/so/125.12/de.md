@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2015-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4363/show_as_json"
+version: "2016-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.03.2015)
+Vom 13.03.1977 (Stand 01.07.2016)
 
 Der Kantonsrat von Solothurn
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 2 1. eidgenössische Ordnungsbussen
 
-<sup>1</sup> Der Vollzug des Bundesgesetzes und der Verordnung über Ordnungsbus sen im Strassenverkehr obliegt der Kantonspolizei und den Polizeikorps der Städte Solothurn, Grenchen und Olten.
+<sup>1</sup> Die Erhebung von Ordnungsbussen, zu der die Kantone nach der Bundesgesetzgebung ermächtigt sind, obliegt der Kantonspolizei und den Polizeikorps der Einwohnergemeinden.\*
 
 <sup>2</sup> Der Regierungsrat ist ermächtigt, diese Aufgabe weiteren Polizeikorps zu übertragen.
 
@@ -290,7 +290,10 @@ beschliesst:
 
 ###### § 33<sup>bis</sup>\* f) Beschwerdekammer
 
-<sup>1</sup> Die Beschwerdekammer beurteilt die Beschwerden, die gemäss der Schweizerischen Strafprozessordnung sowie der Schweizerischen Jugendstrafprozessordnung in die Zuständigkeit der Beschwerdeinstanz fallen.
+<sup>1</sup> Die Beschwerdekammer beurteilt:\*
+
+- a)\* Beschwerden, die gemäss der Schweizerischen Strafprozessordnung sowie der Schweizerischen Jugendstrafprozessordnung in die Zuständigkeit der Beschwerdeinstanz fallen;
+- b)\* Beschwerden gemäss § 3 Absatz 1 Einführungsgesetz zum Bundesgesetz über den ausserprozessualen Zeugenschutz (EG ZeugSG) vom 16. Dezember 2015[^10].
 
 ###### § 34\* 8. Verfahrensleitung und Prozessinstruktion
 
@@ -310,7 +313,7 @@ beschliesst:
 
 ###### § 34<sup>ter</sup>\* 2. Sachliche Zuständigkeit
 
-<sup>1</sup> Die kantonale Schlichtungsbehörde ist bei Streitigkeiten nach dem Gleichstellungsgesetz[^10] im Bereich der privatrechtlichen Arbeitsverhältnisse zuständig.
+<sup>1</sup> Die kantonale Schlichtungsbehörde ist bei Streitigkeiten nach dem Gleichstellungsgesetz[^11] im Bereich der privatrechtlichen Arbeitsverhältnisse zuständig.
 
 ###### § 34<sup>quater</sup>\* 3. Sekretariat
 
@@ -400,15 +403,15 @@ beschliesst:
 
 <sup>2</sup> Es beurteilt auch Beschwerden gegen Verfügungen und Entscheide der Kantonalen Schätzungskommission und ihres Präsidenten.\*
 
-<sup>3</sup> In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes über die politischen Rechte[^11] Beschwerde beim Verwaltungsgericht geführt werden.
+<sup>3</sup> In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes über die politischen Rechte[^12] Beschwerde beim Verwaltungsgericht geführt werden.
 
-<sup>4</sup> In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegesetzes[^12] Beschwerde beim Verwaltungsgericht geführt werden.
+<sup>4</sup> In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegesetzes[^13] Beschwerde beim Verwaltungsgericht geführt werden.
 
 ###### § 50\* c) Ausschluss
 
 <sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Kantonsrates, ausgenommen solche betreffend Disziplinarmassnahmen und Auflösung von Dienstverhältnissen.
 
-<sup>2</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Regierungsrates über[^13]
+<sup>2</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Regierungsrates über[^14]
 
 - a) Begnadigungen;
 - b) Behördenwahlen;
@@ -457,7 +460,7 @@ beschliesst:
 
 <sup>2</sup> Der Präsident kann Streitsachen von grundsätzlicher Bedeutung dem Gesamtgericht übertragen.
 
-<sup>3</sup> Das Gesamtgericht beurteilt sämtliche Streitigkeiten nach der Gesetzgebung über die Familienzulagen[^14], Forderungen nach Artikel 52 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^15] und Klagen gegen die Staatliche Pensionskasse.\*
+<sup>3</sup> Das Gesamtgericht beurteilt sämtliche Streitigkeiten nach der Gesetzgebung über die Familienzulagen[^15], Forderungen nach Artikel 52 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^16] und Klagen gegen die Staatliche Pensionskasse.\*
 
 ###### § 54<sup>ter</sup>\* 4. Verfahren
 
@@ -465,7 +468,7 @@ beschliesst:
 
 <sup>2</sup> Er bestimmt Organisation und Verfahren der Schiedsgerichte.
 
-## 3.14. Kantonales Steuergericht[^16]
+## 3.14. Kantonales Steuergericht[^17]
 
 ###### § 55 1. Bestand, Wahlart, Stellvertretung und Beschlussfähigkeit
 
@@ -511,7 +514,7 @@ beschliesst:
 - a) Entschädigungen für Enteignungen und öffentlich-rechtliche Eigentumsbeschränkungen;
 - b) Beiträge und Gebühren der Grundeigentümer an öffentliche Anlagen;
 - c)\* …
-- d) Ersatz- und Ausgleichsabgaben nach § 5 des Waldgesetzes vom 29. Januar 1995[^17];
+- d) Ersatz- und Ausgleichsabgaben nach § 5 des Waldgesetzes vom 29. Januar 1995[^18];
 - e) weitere durch Gesetz oder Beschluss des Kantonsrates bezeichnete Gegenstände.
 
 <sup>2</sup> Der Präsident beurteilt als Einzelrichter Streitfälle bis zu einem Streitwert von 6000 Franken.\*
@@ -790,8 +793,8 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 <sup>2</sup> Amtssitz für die Amtsgerichtspräsidenten und die Amtsgerichte ist für die Amteien\*
 
 - a) Solothurn-Lebern: Solothurn;
-- b) Bucheggberg-Wasseramt[^18]: Solothurn;
-- c) Thal-Gäu[^19]: Balsthal;
+- b) Bucheggberg-Wasseramt[^19]: Solothurn;
+- c) Thal-Gäu[^20]: Balsthal;
 - d) Olten-Gösgen: Olten;
 - e) Dorneck-Thierstein: Dornach.
 
@@ -1384,6 +1387,10 @@ GS 87, 195
 | 12.11.2014 | 01.03.2015 | § 54<sup>bis</sup> Abs. 3 | geändert | GS 2014, 63 |
 | 12.11.2014 | 01.03.2015 | § 71 Abs. 2 | eingefügt | GS 2014, 63 |
 | 12.11.2014 | 01.03.2015 | § 105<sup>bis</sup> Abs. 1<sup>bis</sup> | eingefügt | GS 2014, 63 |
+| 16.12.2015 | 01.07.2016 | § 2 Abs. 1 | geändert | GS 2015, 60 |
+| 16.12.2015 | 01.07.2016 | § 33<sup>bis</sup> Abs. 1 | geändert | GS 2015, 60 |
+| 16.12.2015 | 01.07.2016 | § 33<sup>bis</sup> Abs. 1, a) | eingefügt | GS 2015, 60 |
+| 16.12.2015 | 01.07.2016 | § 33<sup>bis</sup> Abs. 1, b) | eingefügt | GS 2015, 60 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1391,6 +1398,7 @@ GS 87, 195
 |---|---|---|---|---|
 | Erlass | 13.03.1977 | 01.05.1977 | Erstfassung | GS 87, 195 |
 | § 1<sup>bis</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
+| § 2 Abs. 1 | 16.12.2015 | 01.07.2016 | geändert | GS 2015, 60 |
 | § 4 Abs. 1 | 16.02.1992 | 01.07.1992 | geändert | - |
 | § 4 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 4 Abs. 2 | 16.05.2006 | 01.01.2007 | geändert | - |
@@ -1457,6 +1465,9 @@ GS 87, 195
 | § 31 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 32 | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 33<sup>bis</sup> | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
+| § 33<sup>bis</sup> Abs. 1 | 16.12.2015 | 01.07.2016 | geändert | GS 2015, 60 |
+| § 33<sup>bis</sup> Abs. 1, a) | 16.12.2015 | 01.07.2016 | eingefügt | GS 2015, 60 |
+| § 33<sup>bis</sup> Abs. 1, b) | 16.12.2015 | 01.07.2016 | eingefügt | GS 2015, 60 |
 | § 34 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | Titel 3.9<sup>bis</sup>. | 10.03.2010 | 01.01.2011 | eingefügt | - |
 | § 34<sup>bis</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
@@ -1662,13 +1673,14 @@ GS 87, 195
 [^7]: SR 312.0.
 [^8]: SR 312.1.
 [^9]: SR 221.411.
-[^10]: SR 151.1.
-[^11]: GS 93, 1060 (BGS 113.111).
-[^12]: GS 92, 325 (BGS 131.1).
-[^13]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^14]: SR 836.1 und SR 836.2.
-[^15]: SR 831.10.
-[^16]: Fassung im ganzen Erlass nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
-[^17]: BGS 931.11.
-[^18]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
+[^10]: BGS 323.1.
+[^11]: SR 151.1.
+[^12]: GS 93, 1060 (BGS 113.111).
+[^13]: GS 92, 325 (BGS 131.1).
+[^14]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^15]: SR 836.1 und SR 836.2.
+[^16]: SR 831.10.
+[^17]: Fassung im ganzen Erlass nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
+[^18]: BGS 931.11.
 [^19]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
+[^20]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
