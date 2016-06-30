@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/179608/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/179609/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ g) officier chef d'un corps comprenant plusieurs autres officiers : capitaine, o
 2 Le maire ou le Conseil administratif informe le département des grades qu'il confère.
 Art. 5 Habillement et équipement
 1 L'uniforme doit être représentatif du corps des agents de la police municipale et permettre d'identifier la commune à laquelle appartient l'agent.
-2 L'équipement doit être harmonisé avec celui en usage dans la gendarmerie.
+2 L'équipement doit être harmonisé avec celui en usage à la police cantonale. (10)
 3 L'uniforme, les insignes et l'équipement sont approuvés par le département, sur proposition de la commission consultative de sécurité municipale.
 Art. 6 Moyens de défense
 Les moyens de défense dont les agents de la police municipale peuvent être équipés sont :
@@ -179,6 +179,7 @@ Entrée en vigueur
 19.08.2015
 28.10.2015
 09.12.2015
+15.06.2016
 
 01.06.2010
 30.08.2011
@@ -189,6 +190,7 @@ Entrée en vigueur
 01.09.2015
 01.01.2016
 16.12.2015
+01.07.2016
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
@@ -200,3 +202,4 @@ Modifications :
 7. n.t. : 9, 12, 15/3; a. : 11/3
 8. n.t. : 8/i; a. : 8/k
 9. n. : 8/s
+10. n.t. : 5/2
