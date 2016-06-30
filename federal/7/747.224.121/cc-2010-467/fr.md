@@ -4,8 +4,8 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Ordonnance du DETEC du 11 juin 2010 portant mise en vigueur du règlement relatif au personnel de la navigation sur le Rhin"
 lang: "fr"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20151201-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ personnel de la navigation sur le Rhin
 
 747.224.121
 
-du 11 juin 2010 (Etat le 1er décembre 2015)
+du 11 juin 2010 (Etat le 1er juillet 2016)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -47,8 +47,9 @@ RO 2010 3403
 RS 747.201
 2
 RS 747.224.121. Ce R et ses mod ne sont pas publiés au RO (RO 2011 3653 3655,
-2012 703 7155, 2013 743, 2015 367 2363). Consultation gratuite: Office fédéral des
-transports, Mühlestrasse 6, 3063 Ittigen. Téléchargement: www.bav.admin.ch. Commande: OFCL, Vente des publications fédérales, 3003 Berne.
+2012 703 7155, 2013 743, 2015 367 2363 2361). Consultation gratuite: Office fédéral des
+transports, Mühlestrasse 6, 3063 Ittigen. Téléchargement: www.bav.admin.ch.
+Commande: OFCL, Vente des publications fédérales, 3003 Berne.
 3
 [RO 2007 5045, 2008 4083, 2009 3561, 2010 589]
 4
