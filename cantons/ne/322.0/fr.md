@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.0"
 title: "Loi d’introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/58379/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/58381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11037"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d’introduction du Code de procédure pénale suisse
 
 Etat au
 er
-1 avril 2015
+1 juillet 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code de procédure pénale suisse (code de procédure pénale, CPP), du 5
@@ -381,10 +381,14 @@ La décision est notifiée au défenseur d'office ou au conseil juridique gratui
 ainsi qu'au bénéficiaire et au département désigné par le Conseil d'Etat (ciaprès: le département).
 4. Acomptes
 
-Art. 21 Le défenseur d'office ou le conseil juridique gratuit demande à
-l'autorité compétente au moins chaque semestre le versement d'un acompte
-en justifiant de son activité.
+Art. 2112) 1Dans les cas où la rémunération prévisible est supérieure à 50'000
+francs, le défenseur d'office ou le conseil juridique gratuit demande, au moins
+une fois par an, à l'autorité saisie le versement d'un acompte en justifiant de
+son activité.
+2
 
+Il a la faculté de formuler une telle demande, si la rémunération prévisible est
+inférieure à 50'000 francs.
 Remboursement
 des prestations de
 l'Etat (art. 135
@@ -418,10 +422,14 @@ par voie d'exécution forcée.
 Le dispositif du jugement ou de la décision fixant les frais d'honoraires,
 dûment attestés, valent titre exécutoire en faveur de l'Etat, au sens de l'article
 80 de la loi fédérale sur la poursuite pour dettes et la faillite (LP), du 11 avril
-188912 ).
+188913 ).
 
 12)
+13)
 
+er
+
+Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet au 1 juillet 2016
 RS 281.1
 
 5
@@ -430,7 +438,7 @@ RS 281.1
 CHAPITRE 7
 Moyens de preuve
 Auditions par les
-Art. 2513) Les greffières et les greffiers rédacteurs ainsi que les procureures et
+Art. 2514) Les greffières et les greffiers rédacteurs ainsi que les procureures et
 collaborateurs (art. les procureurs assistants peuvent procéder à toute audition sur délégation de
 142, al. 1 CPP)
 
@@ -510,7 +518,7 @@ aux particuliers ayant apporté une contribution déterminante aux recherches.
 
 Elle en fixe le montant définitivement.
 
-13)
+14)
 
 6
 
@@ -553,7 +561,7 @@ Conduite de
 l’instruction (art.
 311, al. 1 CPP)
 
-Art. 3414) 1Hormis les mesures de contrainte qui doivent être soumises au
+Art. 3415) 1Hormis les mesures de contrainte qui doivent être soumises au
 tribunal des mesures de contrainte, les procureurs peuvent confier tous actes
 d'instruction aux greffières ou aux greffiers rédacteurs du ministère public ou
 aux procureures ou procureurs assistants.
@@ -570,7 +578,7 @@ Ministère public
 (art. 381, al. 2
 CPP)
 
-Art. 3515) Le procureur général et le procureur qui a procédé en première
+Art. 3516) Le procureur général et le procureur qui a procédé en première
 instance ont qualité pour:
 a) former recours;
 b) former des appels;
@@ -593,8 +601,8 @@ Art. 36 1Le Grand Conseil fixe le tarif des frais de procédure et des
 
 Ce tarif est établi par décret.
 
-14)
 15)
+16)
 
 er
 
@@ -621,21 +629,21 @@ en vigueur
 
 Les textes législatifs suivants sont abrogés:
 
-a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194516);
+a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194517);
 b) loi portant adhésion au concordat sur l'entraide judiciaire et la coopération
-intercantonale en matière pénale, du 1er février 199417).
+intercantonale en matière pénale, du 1er février 199418).
 
-Entrée en vigueur: 1er janvier 201118).
+Entrée en vigueur: 1er janvier 201119).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-16)
+17)
 
 RLN II 3
 FO 1994 N° 12
-18)
+19)
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
 27 janvier 2010 (FO 2010 N° 5).
-17)
+18)
 
 8
