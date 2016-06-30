@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/43130/it"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/43131/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legislazione sulle imposte
 (DELIG)
-del 27 novembre 2007 (stato 1 gennaio 2016)
+del 27 novembre 2007 (stato 1 luglio 2016)
 
 emanate dal Governo il 27 novembre 2007
 
@@ -745,7 +745,7 @@ LIG) *
 1
 La tassa per la seconda diffida ammonta a 30 franchi.
 2
-La tassa di esecuzione ammonta a 50 franchi.
+La tassa di esecuzione ammonta a 100 franchi. *
 Art. 51
 5. Tassazione zero (art. 156a LIG) *
 1
@@ -1332,6 +1332,7 @@ Decisione
 15.02.2016
 15.02.2016
 15.02.2016
+15.02.2016
 
 24
 
@@ -1355,6 +1356,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1388,6 +1390,7 @@ Art. 45a
 Art. 46a
 Art. 48a cpv. 1
 Art. 48a cpv. 2
+Art. 50 cpv. 2
 Art. 53 cpv. 1, c)
 Art. 53 cpv. 1, d)
 Art. 54 cpv. 2
@@ -1422,6 +1425,7 @@ introduzione
 modifica
 abrogazione
 modifica
+modifica
 introduzione
 modifica
 modifica
@@ -1436,6 +1440,7 @@ introduzione
 
 Rimando AGS
 2014-019
+2016-002
 2016-002
 2016-002
 2016-002
@@ -1747,6 +1752,7 @@ Rimando AGS
 720.015
 Elemento
 Art. 50
+Art. 50 cpv. 2
 Art. 51
 Art. 51 cpv. 1
 Art. 52
@@ -1782,6 +1788,7 @@ Allegato 2
 
 Decisione
 18.12.2012
+15.02.2016
 18.12.2012
 22.12.2009
 15.10.2013
@@ -1815,6 +1822,7 @@ Decisione
 
 Entrata in vigore
 01.01.2013
+01.07.2016
 01.01.2013
 01.01.2010
 01.01.2014
@@ -1848,6 +1856,7 @@ Entrata in vigore
 
 Cambiamento
 modifica titolo
+modifica
 modifica titolo
 modifica
 modifica titolo
@@ -1880,6 +1889,7 @@ introduzione
 introduzione
 
 Rimando AGS
+2016-002
 2016-002
 2016-002
 2016-002
