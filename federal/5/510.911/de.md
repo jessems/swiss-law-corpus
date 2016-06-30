@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/824"
 title: "Verordnung vom 16. Dezember 2009 über militärische und andere Informationssysteme im VBS (MIV)"
 short: "MIV"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-824-20150201-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-824-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ Verordnung
 510.911
 
 (MIV)
-vom 16. Dezember 2009 (Stand am 1. Februar 2015)
+vom 16. Dezember 2009 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 186 des Bundesgesetzes vom 3. Oktober 20081
-über die militärischen Informationssysteme (MIG)
-und Artikel 27c Absatz 7 des Bundespersonalgesetzes vom 24. März 20002 (BPG),3
+gestützt auf Artikel 186 des Bundesgesetzes vom 3. Oktober 20081 über die
+militärischen Informationssysteme (MIG)
+und auf die Artikel 27 Absatz 2 und 27c Absatz 7 des Bundespersonalgesetzes
+vom 24. März 20002,3
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -67,7 +68,8 @@ SR 510.91
 2
 SR 172.220.1
 3
-Fassung gemäss Anhang 4 Ziff. I der V vom 26. Okt. 2011 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2012 (AS 2011 5589).
+Fassung gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
 
 1
 
@@ -114,7 +116,10 @@ Datenbeschaffung
 
 1 Der Führungsstab der Armee und die Kreiskommandanten beschaffen die Daten
 
-für das PISA bei den Stellen und Personen nach Artikel 15 MIG.
+für das PISA bei den Stellen und Personen nach Artikel 15 MIG. Zudem beschafft
+der Führungsstab der Armee als zuständige Stelle der Militärverwaltung nach Artikel 32c Absatz 4 des Waffengesetzes vom 20. Juni 19974 (WG) die Meldungen der
+Zentralstelle automatisiert über eine Schnittstelle aus dem Informationssystem
+integrierte Ressourcenbewirtschaftung (PSN).5
 2 Verwaltungseinheiten des Bundes, der Kantone und der Gemeinden, militärische
 
 Kommandos sowie Dritte, die Daten nach Militärrecht, Wehrpflichtersatzabgaberecht, Militärversicherungsrecht, Militärstrafrecht oder Zivildienstrecht bearbeiten,
@@ -123,17 +128,29 @@ sind verpflichtet, diese Daten dem Führungsstab der Armee kostenlos zu melden.
 
 zuständigen Behörden melden dem zuständigen Kreiskommandanten zuhanden des
 Führungsstabs der Armee bezüglich der Stellungspflichtigen nach den Artikeln 11
-und 27 des Militärgesetzes vom 3. Februar 19954 (MG):5
-a.6 am Ende eines Jahres die Schweizer Bürger, die während des Jahres das
-17. Altersjahr vollendet haben, mit Namen, Vornamen, Wohnadresse und
-AHV-Versichertennummer;
+und 27 des Militärgesetzes vom 3. Februar 19956 (MG):7
 
 4
 5
 6
+7
 
 2
 
+SR 514.54
+Satz eingefügt durch Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+SR 510.10
+Fassung gemäss Ziff. I 5 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+
+Militärische Informationssysteme. V
+
+510.911
+
+a.8 am Ende eines Jahres die Schweizer Bürger, die während des Jahres das
+17. Altersjahr vollendet haben, mit Namen, Vornamen, Wohnadresse und
+AHV-Versichertennummer;
 b.
 
 die Hinterlegung oder die Herauslösung der Ausweisschriften;
@@ -142,17 +159,7 @@ c.
 
 die Änderung der Wohnadresse innerhalb der Gemeinde;
 
-SR 510.10
-Fassung gemäss Ziff. I 5 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-Fassung gemäss Ziff. I 5 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-
-Militärische Informationssysteme. V
-
-510.911
-
-d.7 die Aufnahme von Männern im militärdienstpflichtigen Alter in das Schweizer Bürgerrecht;
+d.9 die Aufnahme von Männern im militärdienstpflichtigen Alter in das Schweizer Bürgerrecht;
 e.
 
 Änderungen des Namens;
@@ -165,7 +172,7 @@ g.
 
 den Eintritt des Todes;
 
-h. 8 ….
+h. 10 ….
 4 Die
 
 schweizerischen Vertretungen im Ausland melden dem Führungsstab der
@@ -186,10 +193,18 @@ unverzüglich Unteroffiziere, Offiziere und Fachoffiziere, die leichtsinnig oder
 auf Anfrage Auskunft über hängige und abgeschlossene Strafverfahren gegen Stellungspflichtige und Angehörige der Armee, sofern die Auskunft benötigt wird zur
 Erwägung eines Aufgebotsstopps, einer Nichtrekrutierung, eines Ausschlusses von
 der Militärdienstleistung, einer Mutation, einer Einberufung zu Ausbildungsdiensten
-für einen höheren Grad oder zur Prüfung von Hinderungsgründen für die Überlassung der persönlichen Waffe.9
+für einen höheren Grad oder zur Prüfung von Hinderungsgründen für die Abgabe11
+der persönlichen Waffe.12
 7 Das Oberauditorat meldet dem Führungsstab der Armee über Stellungspflichtige
 
 und Militärdienstpflichtige:
+
+8
+9
+10
+11
+12
+
 a.
 
 angeordnete militärgerichtliche Voruntersuchungen und vorläufige Beweisaufnahmen;
@@ -197,6 +212,23 @@ angeordnete militärgerichtliche Voruntersuchungen und vorläufige Beweisaufnahm
 b.
 
 rechtskräftige Einstellungsverfügungen;
+
+Fassung gemäss Ziff. I 5 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I 5 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Aufgehoben durch Ziff. I 5 der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5971).
+Ausdruck gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+
+3
+
+510.911
+
+Militärische Organisation und Verwaltung
 
 c.
 
@@ -215,24 +247,8 @@ von der Militärjustiz verhängte Disziplinarstrafen.
 pflichtige und Militärdienstpflichtige unverzüglich:
 a.
 
-7
-8
-9
-
 die rechtskräftigen Verurteilungen zu Freiheitsstrafen, Geldstrafen und gemeinnütziger Arbeit wegen eines Verbrechens oder Vergehens sowie die
 freiheitsentziehenden Massnahmen;
-Fassung gemäss Ziff. I 5 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-Aufgehoben durch Ziff. I 5 der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011
-(AS 2010 5971).
-Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-3
-
-510.911
-
-Militärische Organisation und Verwaltung
 
 b.
 
@@ -292,6 +308,10 @@ f.
 
 den zivilen Ärzten und Ärztinnen, die Stellungspflichtige, Militärdienstpflichtige und Zivildienstpflichtige behandeln, aus ärztlichen Unterlagen;
 
+Militärische Informationssysteme. V
+
+510.911
+
 g.
 
 der Vollzugsstelle für den Zivildienst und den von ihr beigezogenen Vertrauensärzten und -ärztinnen;
@@ -304,12 +324,9 @@ i.
 
 dem Bundesamt für Bevölkerungsschutz aus amtlichen Schreiben und ärztlichen Unterlagen;
 
-Militärische Informationssysteme. V
-
-510.911
-
-j.10 der Fachstelle für Personensicherheitsprüfungen im Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) aus Prüfungsergebnissen, die sich auf den körperlichen oder geistigen Gesundheitszustand der zu beurteilenden Person beziehen;
-k.11 bei den Stellen und Personen nach Artikel 113 Absatz 2 MG12, die ernstzunehmende Anzeichen oder Hinweise zu Hinderungsgründen für die Überlassung der persönlichen Waffe oder der Leihwaffe melden.
+j.13 der Fachstelle für Personensicherheitsprüfungen im Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) aus Prüfungsergebnissen, die sich auf den körperlichen oder geistigen Gesundheitszustand der zu beurteilenden Person beziehen;
+k.14 bei den Stellen und Personen nach Artikel 113 Absatz 2 MG15, die ernstzunehmende Anzeichen oder Hinweise zu Hinderungsgründen für die Abgabe
+der persönlichen Waffe oder der Leihwaffe melden.
 
 3. Abschnitt: Daten weiterer Personalinformationssysteme
 Art. 8
@@ -332,25 +349,18 @@ Falldokumentationsdatenbank Psychologisch-pädagogischer Dienst
 
 Die in der Falldokumentationsdatenbank des Psychologisch-pädagogischen Dienstes
 (FallDok PPD) enthaltenen Personendaten sind im Anhang 5 aufgeführt.
-Art. 10a13
+Art. 10a16
 
 Informationssystem Flugmedizin
 (Art. 42 MIG)
 
 Die im Informationssystem Flugmedizin (FAI-PIS) enthaltenen Personendaten sind
 im Anhang 5a aufgeführt.
-Art. 11
 
-Informationssystem Evaluation Armee-Aufklärungsdetachement
-(Art. 50 MIG)
-
-Die im Informationssystem Evaluation Armee-Aufklärungsdetachement (EAAD)
-enthaltenen Personendaten sind im Anhang 6 aufgeführt.
-
-10
-11
-12
 13
+14
+15
+16
 
 Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
@@ -363,9 +373,16 @@ Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 5
 
 510.911
-Art. 12
+Art. 11
 
 Militärische Organisation und Verwaltung
+
+Informationssystem Evaluation Armee-Aufklärungsdetachement
+(Art. 50 MIG)
+
+Die im Informationssystem Evaluation Armee-Aufklärungsdetachement (EAAD)
+enthaltenen Personendaten sind im Anhang 6 aufgeführt.
+Art. 12
 
 Informationssystem Sozialer Bereich
 (Art. 56 MIG)
@@ -394,7 +411,7 @@ Zweck und verantwortliches Organ
 
 1 Das
 
-Informationssystem Auslandkontakte (OpenIBV) dient dem Bewilligungsverfahren für alle Auslandkontakte von Personen nach Artikel 1 Absatz 2 der Verordnung vom 24. Juni 200914 über internationale militärische Kontakte sowie der
+Informationssystem Auslandkontakte (OpenIBV) dient dem Bewilligungsverfahren für alle Auslandkontakte von Personen nach Artikel 1 Absatz 2 der Verordnung vom 24. Juni 200917 über internationale militärische Kontakte sowie der
 Auswertung dieser Kontakte und der Reiseberichte.
 
 2 Der Armeestab betreibt das OpenIBV.
@@ -410,13 +427,8 @@ Datenbeschaffung
 
 Der Armeestab beschafft die Daten für das OpenIBV bei den direkten und indirekten
 Vorgesetzten der betroffenen Person.
-Art. 18
 
-Datenbekanntgabe
-
-Der Armeestab macht die Daten des OpenIBV den für die Auslandkontakte zuständigen Stellen und Personen, den direkten und indirekten Vorgesetzten der betroffenen Person sowie der Bundesreisezentrale durch Abrufverfahren zugänglich.
-
-14
+17
 
 6
 
@@ -424,9 +436,14 @@ SR 510.215
 
 Militärische Informationssysteme. V
 
-Art. 19
+Art. 18
 
 510.911
+
+Datenbekanntgabe
+
+Der Armeestab macht die Daten des OpenIBV den für die Auslandkontakte zuständigen Stellen und Personen, den direkten und indirekten Vorgesetzten der betroffenen Person sowie der Bundesreisezentrale durch Abrufverfahren zugänglich.
+Art. 19
 
 Datenaufbewahrung
 
@@ -476,18 +493,17 @@ sonen, die für die Organisation für Sicherheit und Zusammenarbeit in Europa od
 die Vereinten Nationen Verifikationseinsätze leisten.
 2 Der Armeestab betreibt das IVE.
 
+7
+
+510.911
 Art. 26
+
+Militärische Organisation und Verwaltung
 
 Daten
 
 Die im IVE enthaltenen Personendaten sind im Anhang 12 aufgeführt.
-
-7
-
-510.911
 Art. 27
-
-Militärische Organisation und Verwaltung
 
 Datenbeschaffung
 
@@ -537,19 +553,19 @@ Datenbekanntgabe
 digen Kommandos, den Pontonier- und Wasserfahrvereinen, den Pontonieroffizieren, den Pontonierinstruktoren und den Rekrutierungszentren bekannt.
 2 Es kann die Daten durch Abrufverfahren zugänglich machen.
 
+8
+
+Militärische Informationssysteme. V
+
 Art. 34
+
+510.911
 
 Datenaufbewahrung
 
 Die Daten des IPont werden während zehn Jahren aufbewahrt.
 
-8
-
-Militärische Informationssysteme. V
-
-510.911
-
-8. Abschnitt:15 Informationssystem Auslandeinsatzadministration
+8. Abschnitt:18 Informationssystem Auslandeinsatzadministration
 Art. 34a
 
 Verantwortliches Organ
@@ -608,7 +624,7 @@ Datenaufbewahrung
 Die Daten im HYDRA werden längstens bis zum Erreichen der Altersgrenze für
 einen Friedensförderungseinsatz aufbewahrt.
 
-15
+18
 
 Eingefügt durch Anhang 4 Ziff. I der V vom 26. Okt. 2011 über den Schutz von
 Personendaten des Bundespersonals (AS 2011 5589). Fassung gemäss Ziff. I der V
@@ -635,22 +651,68 @@ enthaltenen Personendaten sind im Anhang 14 aufgeführt.
 Daten des IES-KSD werden im Rahmen der Tauglichkeitsbeurteilung in
 Rekrutierungszentren den zuständigen externen Gutachterinnen und Gutachtern
 bekannt gegeben.
-Art. 3616
+Art. 3619
 
-Art. 3717
+Art. 3720
 
 Informationssystem Kommandantenbüro
 (Art. 86 MIG)
 
 Die im Informationssystem Kommandantenbüro (MIL Office) enthaltenen Personendaten sind im Anhang 16 aufgeführt.
-Art. 38
+Art. 3821
 
 Informationssystem Kaderentwicklung
 (Art. 92 MIG)
 
-Die im Informationssystem Kaderentwicklung (ISKE) enthaltenen Personendaten
+1 Die im Informationssystem Kaderentwicklung (ISKE) enthaltenen Personendaten
+
 sind im Anhang 17 aufgeführt.
-Art. 3918
+2 Die Daten für das ISKE können über eine Schnittstelle beschafft werden aus:
+
+a.
+
+dem PISA;
+
+b.
+
+dem Informationssystem Ausbildungsmanagement (Learning Management
+System VBS; LMS VBS);
+
+c.
+
+dem Personalinformationssystem der Bundesverwaltung (BV-PLUS).
+
+3 Die Daten des ISKE werden zugänglich gemacht:
+
+19
+20
+21
+
+10
+
+a.
+
+der betreffenden Person für die Einsicht in ihre Daten und für deren Bearbeitung;
+
+b.
+
+den zivilen und militärischen Vorgesetzten der betreffenden Person zur Erfüllung ihrer gesetzlichen Aufgaben;
+
+c.
+
+den zuständigen Personalfachstellen und Personalverantwortlichen zur Erfüllung ihrer gesetzlichen Aufgaben.
+Aufgehoben durch Ziff. I der V vom 26. Juni 2013, mit Wirkung seit 1. Aug. 2013
+(AS 2013 2209).
+Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+Fassung gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+
+Militärische Informationssysteme. V
+
+510.911
+
+Art. 3922
 Art. 40
 
 Führungsinformationssystem Heer
@@ -665,25 +727,7 @@ Führungsinformationssystem Luftwaffe
 
 Die im Führungsinformationssystem Luftwaffe (FIS LW) enthaltenen Personendaten
 sind im Anhang 20 aufgeführt.
-
-16
-17
-18
-
-10
-
-Aufgehoben durch Ziff. I der V vom 26. Juni 2013, mit Wirkung seit 1. Aug. 2013
-(AS 2013 2209).
-Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-Aufgehoben durch Ziff. I der V vom 26. Juni 2013, mit Wirkung seit 1. Aug. 2013
-(AS 2013 2209).
-
-Militärische Informationssysteme. V
-
 Art. 42
-
-510.911
 
 Führungsinformationssystem Soldat
 (Art. 116 MIG)
@@ -691,7 +735,7 @@ Führungsinformationssystem Soldat
 Die im Führungsinformationssystem Soldat (IMESS) enthaltenen Personendaten
 sind im Anhang 21 aufgeführt.
 
-2. Abschnitt:19
+2. Abschnitt:23
 Journal- und Rapportsystem der Militärischen Sicherheit
 Art. 43
 
@@ -699,7 +743,7 @@ Zweck und verantwortliches Organ
 
 1 Das Journal- und Rapportsystem der Militärischen Sicherheit (JORASYS) dient
 
-zur Erfüllung der Aufgaben nach Artikel 100 Absatz 2 MG20. Es umfasst:
+zur Erfüllung der Aufgaben nach Artikel 100 Absatz 2 MG24. Es umfasst:
 a.
 
 die Journalführung der Einsatzzentralen der Militärischen Sicherheit;
@@ -725,6 +769,23 @@ Daten
 
 sowie Daten von Drittpersonen, die infolge von Vorfällen im Zusammenhang mit
 der Armee oder mit Angehörigen der Armee erfasst werden.
+
+22
+23
+24
+
+Aufgehoben durch Ziff. I der V vom 26. Juni 2013, mit Wirkung seit 1. Aug. 2013
+(AS 2013 2209).
+Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+SR 510.10
+
+11
+
+510.911
+
+Militärische Organisation und Verwaltung
+
 2 Die im JORASYS enthaltenen Daten sind im Anhang 21a aufgeführt.
 
 Art. 45
@@ -752,19 +813,8 @@ den zivilen und militärischen Strafbehörden sowie den Verwaltungsrechtspflegeb
 2 Sie hat durch Abrufverfahren Zugang zu folgenden Registern und Datenbanken:
 
 a.
-19
-20
 
 dem nationalen Polizeiindex;
-Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-SR 510.10
-
-11
-
-510.911
-
-Militärische Organisation und Verwaltung
 
 b.
 
@@ -788,7 +838,7 @@ den Mitarbeitern und Mitarbeiterinnen der Einsatzzentralen der Militärischen Si
 
 b.
 
-den Mitarbeitern und Mitarbeiterinnen der Militärischen Sicherheit zur Erfüllung ihrer Aufgaben nach Artikel 100 MG21;
+den Mitarbeitern und Mitarbeiterinnen der Militärischen Sicherheit zur Erfüllung ihrer Aufgaben nach Artikel 100 MG25;
 
 c.
 
@@ -811,6 +861,16 @@ Datenaufbewahrung
 längstens während zehn Jahren aufbewahrt.
 2 Die Daten Dritter werden spätestens zehn Jahre nach dem Vorfall gelöscht.
 
+25
+
+12
+
+SR 510.10
+
+Militärische Informationssysteme. V
+
+510.911
+
 3. Abschnitt: Auftragsinformationssystem
 Art. 48
 
@@ -818,29 +878,13 @@ Zweck und verantwortliches Organ
 
 1 Das Auftragsinformationssystem (AIS) dient der Verwaltung der Benutzer und
 
-deren Konten des Datennetzwerkes des VBS.22
+deren Konten des Datennetzwerkes des VBS.26
 1bis Bestimmte, nicht besonders schützenswerte Personendaten des AIS (Anhang 23
 Ziff. 1, 2, 4, 5 und 14) werden zwecks Bekanntgabe an externe Leistungserbringer in
-einer Hilfsdatenbank des AIS bearbeitet.23
+einer Hilfsdatenbank des AIS bearbeitet.27
 2 Die Führungsunterstützungsbasis der Armee (FUB) betreibt das AIS.
 
-21
-22
-23
-
-12
-
-SR 510.10
-Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-Militärische Informationssysteme. V
-
 Art. 49
-
-510.911
 
 Daten
 
@@ -868,13 +912,30 @@ die Daten nach Anhang 23 Ziffern 27–31.
 
 2 Sie macht die Daten der Hilfsdatenbank des AIS externen Leistungserbringern
 
-durch Abrufverfahren zugänglich.24
+durch Abrufverfahren zugänglich.28
 Art. 52
 
 Datenaufbewahrung
 
 Die Daten des AIS werden längstens während zehn Jahren nach Erlöschen des
 Benutzungsrechtes aufbewahrt.
+
+26
+27
+28
+
+Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+
+13
+
+510.911
+
+Militärische Organisation und Verwaltung
 
 4. Abschnitt:
 Informationssystem Swiss Defence Public Key Infrastructure
@@ -890,7 +951,7 @@ a.
 der Informatik der Waffensysteme und der Führungs- und Einsatzsysteme
 der Armee, und
 
-b.25 …
+b.29 …
 2 Die FUB betreibt das SD-PKI.
 
 Art. 54
@@ -898,20 +959,7 @@ Art. 54
 Daten
 
 Die im SD-PKI enthaltenen Personendaten sind in Anhang 24 aufgeführt.
-
-24
-25
-
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-Siehe Art. 78 Abs. 2.
-
-13
-
-510.911
 Art. 55
-
-Militärische Organisation und Verwaltung
 
 Datenbeschaffung
 
@@ -934,7 +982,7 @@ Datenaufbewahrung
 Die Daten des SD-PKI werden längstens während zehn Jahren nach Ablauf der
 Gültigkeit des Zertifikats aufbewahrt.
 
-5. Abschnitt:26 Militärisches Dosimetriesystem
+5. Abschnitt:30 Militärisches Dosimetriesystem
 Art. 57a
 
 Zweck und verantwortliches Organ
@@ -944,6 +992,20 @@ Zweck und verantwortliches Organ
 Warn- und Grenzwerte von Strahlendosen, denen Angehörige der Armee sowie
 Mitarbeiter und Mitarbeiterinnen des VBS während der Ausbildung oder einem
 Einsatz ausgesetzt sind.
+
+29
+30
+
+14
+
+Siehe Art. 78 Abs. 2.
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+
+Militärische Informationssysteme. V
+
+510.911
+
 2 Das Kompetenzzentrum der Armee zur Beseitigung von atomaren, biologischen
 
 und chemischen Kampfmitteln sowie zur Minenräumung (Komp Zen ABCKAMIR) betreibt das militärische Dosimetriesystem.
@@ -960,11 +1022,6 @@ Datenbeschaffung
 Die für das militärische Dosimetriesystem zuständigen Angehörigen der Armee
 sowie die entsprechenden Mitarbeiter und Mitarbeiterinnen des VBS beschaffen die
 Daten für das militärische Dosimetriesystem:
-
-26
-
-14
-
 a.
 
 bei den betreffenden Angehörigen der Armee aus dem PISA;
@@ -977,14 +1034,8 @@ deren Vorgesetzten;
 c.
 
 durch den Einsatz elektronischer Dosimeter.
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-Militärische Informationssysteme. V
 
 Art. 57d
-
-510.911
 
 Datenbekanntgabe
 
@@ -1007,12 +1058,23 @@ Datenaufbewahrung
 Die Daten im militärischen Dosimetriesystem werden nach der Erfassung längstens
 während fünf Jahren aufbewahrt.
 
-6. Abschnitt:27 Geolokalisierungssysteme
+6. Abschnitt:31 Geolokalisierungssysteme
 Art. 57f
 1 Die Gruppe Verteidigung kann zum Zweck der aktuellen Standortbestimmung von
 
 Fahrzeugen und Kommunikationsgeräten sowie der zeitgerechten Dienstleistungserbringung ausschaltbare Geolokalisierungssysteme einsetzen.
 2 Aufgezeichnete Standortdaten werden innerhalb von 24 Stunden vernichtet.
+
+31
+
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+
+15
+
+510.911
+
+Militärische Organisation und Verwaltung
 
 4. Kapitel: Ausbildungsinformationssysteme
 1. Abschnitt: Daten der Ausbildungsinformationssysteme nach MIG
@@ -1036,17 +1098,7 @@ Informationssystem Schulungsnachweis Gute Herstellungspraxis
 
 Die im Informationssystem Schulungsnachweis Gute Herstellungspraxis (ISGMP)
 enthaltenen Personendaten sind im Anhang 27 aufgeführt.
-27
-
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-15
-
-510.911
 Art. 61
-
-Militärische Organisation und Verwaltung
 
 Informationssystem Militärische Fahrberechtigungen
 (Art. 140 MIG)
@@ -1074,6 +1126,9 @@ Art. 64
 Datenbeschaffung
 
 Der Führungsstab der Armee beschafft die Daten für das ISFA:
+
+16
+
 a.
 
 bei der betreffenden Person;
@@ -1081,6 +1136,8 @@ bei der betreffenden Person;
 b.
 
 bei den militärischen Vorgesetzten der betreffenden Person;
+
+Militärische Informationssysteme. V
 
 c.
 
@@ -1091,6 +1148,8 @@ d.
 aus dem PISA.
 
 Art. 65
+
+510.911
 
 Datenbekanntgabe
 
@@ -1123,13 +1182,7 @@ Datenaufbewahrung
 
 Die Daten der ISFA werden während fünf Jahren aufbewahrt.
 
-16
-
-Militärische Informationssysteme. V
-
-510.911
-
-3. Abschnitt:28 Informationssystem Ausbildungsmanagement
+3. Abschnitt:32 Informationssystem Ausbildungsmanagement
 Art. 66a
 
 Zweck und verantwortliches Organ
@@ -1151,6 +1204,9 @@ Art. 66c
 Datenbeschaffung
 
 Der Führungsstab der Armee beschafft die Daten für das LMS VBS:
+
+32
+
 a.
 
 von Angehörigen der Armee aus dem PISA;
@@ -1163,8 +1219,15 @@ betreffenden Person;
 c.
 
 bei der betreffenden Person.
+Eingefügt durch Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3323).
 
+17
+
+510.911
 Art. 66d
+
+Militärische Organisation und Verwaltung
 
 Datenbekanntgabe
 
@@ -1187,9 +1250,6 @@ Art. 66e
 Datenaufbewahrung
 
 Die Daten im LMS VBS werden längstens aufbewahrt bis zur:
-
-28
-
 a.
 
 Entlassung der Angehörigen der Armee aus der Militärdienstpflicht;
@@ -1198,16 +1258,7 @@ b.
 
 Beendigung des Arbeitsverhältnisses der Angestellten des VBS.
 
-Eingefügt durch Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
-(AS 2011 3323).
-
-17
-
-510.911
-
-Militärische Organisation und Verwaltung
-
-4. Abschnitt:29 Informationssystem fliegerische Aus- und
+4. Abschnitt:33 Informationssystem fliegerische Aus- und
 Weiterbildung
 Art. 66f
 
@@ -1246,7 +1297,19 @@ Art. 66g
 Daten
 
 Die im SPHAIR-Expert enthaltenen Daten sind im Anhang 29b aufgeführt.
+
+33
+
+18
+
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+
+Militärische Informationssysteme. V
+
 Art. 66h
+
+510.911
 
 Datenbeschaffung
 
@@ -1277,19 +1340,8 @@ Datenbekanntgabe
 sonen durch Abrufverfahren zugänglich:
 a.
 
-29
-
-18
-
 den für die Durchführung der Tests zuständigen militärischen Stellen der
 Luftwaffe;
-
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-Militärische Informationssysteme. V
-
-510.911
 
 b.
 
@@ -1320,9 +1372,15 @@ Datenaufbewahrung
 Die Daten im SPHAIR-Expert werden nach Abschluss des letzten SPHAIR-Kurses
 längstens während zehn Jahren aufbewahrt.
 
+19
+
+510.911
+
+Militärische Organisation und Verwaltung
+
 5. Kapitel: Sicherheitsinformationssysteme
-1. Abschnitt: Daten der Sicherheitsinformationssysteme nach dem
-MIG30
+1. Abschnitt:
+Daten der Sicherheitsinformationssysteme nach dem MIG34
 Art. 67
 
 Informationssystem Personensicherheitsprüfung
@@ -1351,17 +1409,6 @@ Informationssystem Besuchsanträge
 1 Die im Informationssystem Besuchsanträge (SIBE) enthaltenen Personendaten sind
 
 im Anhang 32 aufgeführt.
-30
-
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-19
-
-510.911
-
-Militärische Organisation und Verwaltung
-
 2 Mit dem Prüfungsentscheid und der Sicherheitsstufe dürfen den für die Bearbei-
 
 tung der Besuchsanträge zuständigen Sicherheitsbehörden des zu besuchenden
@@ -1374,7 +1421,18 @@ Informationssystem Zutrittskontrolle
 Die im Informationssystem Zutrittskontrolle (ZUKO) enthaltenen Personendaten
 sind im Anhang 33 aufgeführt.
 
-2. Abschnitt:31
+34
+
+20
+
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+
+Militärische Informationssysteme. V
+
+510.911
+
+2. Abschnitt:35
 Elektronisches Alarmierungssystem Krisenmanagement Verteidigung
 Art. 70a
 
@@ -1390,23 +1448,18 @@ Art. 70b
 Daten
 
 Die im elektronischen Alarmierungssystem Krisenmanagement Verteidigung enthaltenen Daten sind im Anhang 33a aufgeführt.
-Art. 70c
+Art. 70c36
 
 Datenbeschaffung
 
 Die für das elektronische Alarmierungssystem Krisenmanagement Verteidigung
 verantwortlichen Personen beschaffen die Daten bei den betreffenden Mitarbeitern
-und Mitarbeiterinnen des VBS und aus dem Personalinformationssystem der Bundesverwaltung (BV-PLUS).
+und Mitarbeiterinnen des VBS und aus dem BV-PLUS.
 Art. 70d
 
 Datenbekanntgabe
 
 Die Daten des elektronischen Alarmierungssystems Krisenmanagement Verteidigung sind folgenden Stellen und Personen zugänglich:
-
-31
-
-20
-
 a.
 
 dem Führungsstab der Armee;
@@ -1424,21 +1477,28 @@ d.
 
 den verantwortlichen Personen der Verwaltungseinheiten im VBS.
 
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-Militärische Informationssysteme. V
-
 Art. 70e
-
-510.911
 
 Datenaufbewahrung
 
 Die im elektronischen Alarmierungssystem Krisenmanagement Verteidigung erfassten Daten werden längstens bis zum Ausscheiden der Mitglieder aus dem jeweiligen
 Krisenstab aufbewahrt.
 
-3. Abschnitt:32 Flugsicherheitsmeldesystem
+35
+36
+
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+Fassung gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+
+21
+
+510.911
+
+Militärische Organisation und Verwaltung
+
+3. Abschnitt:37 Flugsicherheitsmeldesystem
 Art. 70f
 
 Zweck und verantwortliches Organ
@@ -1481,18 +1541,7 @@ Datenaufbewahrung
 Personenbezogene Daten werden zehn Jahre nach der Meldung anonymisiert und
 ohne zeitliche Befristung aufbewahrt.
 
-32
-
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-21
-
-510.911
-
-Militärische Organisation und Verwaltung
-
-4. Abschnitt:33 Informationssystem «Führung ab Bern»
+4. Abschnitt:38 Informationssystem «Führung ab Bern»
 Art. 70l
 
 Zweck und verantwortliches Organ
@@ -1503,7 +1552,21 @@ rung der Armee über alle Lagen als Führungsinformationssystem. Darin werden
 Daten zum Schutz kritischer Infrastrukturen (SKI) bearbeitet.
 2 Der Führungsstab der Armee betreibt das FABIS.
 
+37
+38
+
+22
+
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+Eingefügt durch Anhang Ziff. 1 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+
+Militärische Informationssysteme. V
+
 Art. 70m
+
+510.911
 
 Daten
 
@@ -1549,33 +1612,33 @@ dieser Funktion.
 das betreffende Objekt als kritische Infrastruktur bezeichnet wird, längstens jedoch
 bis vier Jahre nach Aufhebung der Bezeichnung als kritische Infrastruktur.
 
-33
-
-22
-
-Eingefügt durch Anhang Ziff. 1 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 195).
-
-Militärische Informationssysteme. V
-
-510.911
-
 6. Kapitel: Übrige Informationssysteme
-1. Abschnitt: Daten der übrigen Informationssysteme nach MIG34
+1. Abschnitt: Daten der übrigen Informationssysteme nach MIG39
 Art. 71
 
 Informationssystem Schadenzentrum VBS
 (Art. 170 MIG)
 
 Die im Informationssystem Schadenzentrum VBS (SCHAWE) enthalten Personendaten sind im Anhang 34 aufgeführt.
+
+39
+
+Eingefügt durch Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3323).
+
+23
+
+510.911
 Art. 72
+
+Militärische Organisation und Verwaltung
 
 Strategisches Informationssystem Logistik
 (Art. 176 MIG)
 
 Die im Strategisches Informationssystem Logistik (SISLOG) enthalten Personendaten sind im Anhang 35 aufgeführt.
 
-2. Abschnitt:35 Informationssystem Verkehr und Transport
+2. Abschnitt:40 Informationssystem Verkehr und Transport
 Art. 72a
 
 Zweck und verantwortliches Organ
@@ -1596,10 +1659,6 @@ Art. 72c
 Datenbeschaffung
 
 Die Logistikbasis der Armee beschafft die Daten für das VT-FSPW:
-
-34
-35
-
 a.
 
 bei der betreffenden Person;
@@ -1612,17 +1671,7 @@ c.
 
 beim IPV.
 
-Eingefügt durch Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
-(AS 2011 3323).
-Eingefügt durch Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
-(AS 2011 3323).
-
-23
-
-510.911
 Art. 72d
-
-Militärische Organisation und Verwaltung
 
 Datenbekanntgabe
 
@@ -1635,7 +1684,18 @@ Datenaufbewahrung
 Die Daten des VT-FSPW werden nach Beendigung des Arbeitsverhältnisses bei der
 Gruppe Verteidigung während fünf Jahren aufbewahrt.
 
-3. Abschnitt:36
+40
+
+24
+
+Eingefügt durch Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3323).
+
+Militärische Informationssysteme. V
+
+510.911
+
+3. Abschnitt:41
 Informationssystem Vereins- und Verbandsadministration
 Art. 72f
 
@@ -1685,11 +1745,6 @@ Daten
 1 Das VVAdmin enthält die für die Kontrolle von obligatorischen und nicht obliga-
 
 torischen Schiessübungen benötigten Daten von:
-
-36
-
-24
-
 a.
 
 schiesspflichtigen Angehörigen der Armee;
@@ -1697,11 +1752,6 @@ schiesspflichtigen Angehörigen der Armee;
 b.
 
 Funktionären und Funktionärinnen im Schiesswesen ausser Dienst;
-
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-Militärische Informationssysteme. V
 
 c.
 
@@ -1711,8 +1761,6 @@ d.
 
 Leihwaffenbesitzern und Leihwaffenbesitzerinnen.
 
-510.911
-
 2 Die in der VVAdmin enthaltenen Personendaten sind im Anhang 35b aufgeführt.
 
 Art. 72fter
@@ -1720,6 +1768,9 @@ Art. 72fter
 Datenbeschaffung
 
 Die Daten für das VVAdmin werden beschafft:
+
+41
+
 a.
 
 bei den anerkannten Schiessvereinen;
@@ -1727,6 +1778,15 @@ bei den anerkannten Schiessvereinen;
 b.
 
 bei den Militärbehörden;
+
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+
+25
+
+510.911
+
+Militärische Organisation und Verwaltung
 
 c.
 
@@ -1792,13 +1852,7 @@ e.
 
 Tod.
 
-25
-
-510.911
-
-Militärische Organisation und Verwaltung
-
-4. Abschnitt:37
+4. Abschnitt:42
 Informationssystem integrierte Ressourcenbewirtschaftung
 Art. 72g
 
@@ -1813,6 +1867,18 @@ Zweck
 
 Das PSN dient der logistischen, finanziellen und personellen Führung der Armee
 sowie der Verwaltungseinheiten der Gruppe Verteidigung. Es bezweckt:
+
+42
+
+26
+
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+
+Militärische Informationssysteme. V
+
+510.911
+
 a.
 
 die Sicherstellung der materiellen Bereitschaft sowie der Abrüstung der Angehörigen der Armee und der Truppe;
@@ -1827,11 +1893,8 @@ c.
 die Kontrolle der Abgabe, der Rücknahme, der Hinterlegung, der Abnahme
 und des Entzugs der persönlichen Waffe und der Leihwaffe sowie die Kontrolle der Abgabe zu Eigentum;
 
-d.
-
-den Austausch von Daten zwischen militärischen Informationssystemen und
-den Austausch mit Informationssystemen nach Artikel 32a des Waffengesetzes vom 20. Juni 199738;
-
+d.43 den Austausch von Daten zwischen militärischen Informationssystemen und
+den Austausch mit Informationssystemen nach Artikel 32a WG44;
 e.
 
 die Verwaltung, Bewirtschaftung und Ablage von Personal- und Abrechnungsdaten des zivilen und des militärischen Personals.
@@ -1845,7 +1908,7 @@ Daten
 a.
 
 Personalien und Kontrolldaten mit Einteilung, Grad, Funktion, Ausbildung,
-Einsatz und Ausrüstung sowie Status nach dem MG39;
+Einsatz und Ausrüstung sowie Status nach dem MG45;
 
 b.
 
@@ -1866,22 +1929,6 @@ freiwillig gemeldete Daten.
 2 Es enthält folgende Daten von Stellungspflichtigen und Militärdienstpflichtigen
 
 sowie von Besitzern und Besitzerinnen einer persönlichen Waffe oder einer Leihwaffe:
-
-37
-38
-39
-
-26
-
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-SR 514.54
-SR 510.10
-
-Militärische Informationssysteme. V
-
-510.911
-
 a.
 
 Personalien;
@@ -1903,8 +1950,24 @@ Daten zur Überlassung zu Eigentum sowie Hinderungsgründe dazu.
 
 Armeematerial an Mitarbeiter und Mitarbeiterinnen der Bundesverwaltung und
 Dritte.
-4 Es enthält die Daten der Angestellten nach den Artikeln 27b und 27c des Bundespersonalgesetzes vom 24. März 200040 für das Bewerbungsdossier und das Personaldossier.
+4 Es enthält die Daten der Angestellten nach den Artikeln 27b und 27c des Bundespersonalgesetzes vom 24. März 200046 für das Bewerbungsdossier und das Personaldossier.
 5 Die im PSN enthaltenen Personendaten sind im Anhang 35c aufgeführt.
+43
+44
+45
+46
+
+Fassung gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+SR 514.54
+SR 510.10
+SR 172.220.1
+
+27
+
+510.911
+
+Militärische Organisation und Verwaltung
 
 Art. 72gquater Datenbeschaffung
 Die Verwaltungseinheiten der Gruppe Verteidigung beschaffen die Daten für das
@@ -1921,11 +1984,8 @@ c.
 
 den betreffenden Mitarbeitern und Mitarbeiterinnen der Gruppe Verteidigung und den direkten Vorgesetzten;
 
-d.
-
-den zuständigen Verwaltungseinheiten des Bundes und der Kantone aus den
-militärischen Informationssystemen, dem BV-PLUS sowie aus den Informationssystemen nach Artikel 32a des Waffengesetzes vom 20. Juni 199741.
-
+d.47 den zuständigen Verwaltungseinheiten des Bundes und der Kantone aus den
+militärischen Informationssystemen, dem BV-PLUS sowie aus den Informationssystemen nach Artikel 32a WG48.
 Art. 72gquinquies
 
 Datenbekanntgabe
@@ -1933,10 +1993,6 @@ Datenbekanntgabe
 1 Die Verwaltungseinheiten der Gruppe Verteidigung machen die Daten des PSN
 
 folgenden Stellen und Personen durch Abrufverfahren zugänglich:
-
-40
-41
-
 a.
 
 den Mitarbeitern und Mitarbeiterinnen von Bund und Kantonen, die für die
@@ -1955,15 +2011,6 @@ d.
 
 den Personalfachstellen für die Bearbeitung der Daten der Mitarbeiter und
 Mitarbeiterinnen in ihrem Bereich;
-
-SR 172.220.1
-SR 514.54
-
-27
-
-510.911
-
-Militärische Organisation und Verwaltung
 
 e.
 
@@ -1984,10 +2031,23 @@ a.
 
 den militärischen Kommandos und den Militärbehörden;
 
-b.
+b.49 der Zentralstelle Waffen für die Bearbeitung in den Informationssystemen
+nach Artikel 32a WG50;
+47
+48
+49
+50
 
-der Zentralstelle Waffen für die Bearbeitung in den Informationssystemen
-nach Artikel 32a des Waffengesetzes vom 20. Juni 199742;
+28
+
+Fassung gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+SR 514.54
+Fassung gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+SR 514.54
+
+Militärische Informationssysteme. V
 
 c.
 
@@ -1997,6 +2057,10 @@ d.
 
 dem BV-PLUS über eine Schnittstelle;
 
+510.911
+
+dbis.51 dem PISA über eine Schnittstelle: die Meldungen der Zentralstelle Waffen
+nach Artikel 32c Absatz 4 WG;
 e.
 
 Dritten, soweit dies zur Erfüllung ihrer gesetzlichen oder vertraglichen Aufgaben notwendig ist.
@@ -2026,24 +2090,115 @@ werden längstens während fünf Jahren aufbewahrt. Leistungsbeurteilungen sowie
 Entscheide, die auf einer Beurteilung beruhen, werden längstens während fünf
 Jahren aufbewahrt, während eines laufenden Rechtsstreits längstens bis zum Abschluss des Verfahrens.
 
-42
+4a. Abschnitt:52
+Informationssystem über das Personal der Armeeapotheke
+Art. 72gsepties
 
-28
+Zweck und verantwortliches Organ
 
-SR 514.54
+1 Das Informationssystem über das Personal der Armeeapotheke (PSA) dient der
 
-Militärische Informationssysteme. V
+Bearbeitung von Daten der Zeit- und Leistungswirtschaft des zivilen und militärischen Personals der Armeeapotheke sowie der Übermittlung von Personendaten an
+das PSN.
+2 Die Gruppe Verteidigung betreibt das PSA.
+
+Art. 72gocties
+
+Daten
+
+Die im PSA enthaltenen Personendaten sind im Anhang 35cbis aufgeführt.
+51
+52
+
+Eingefügt durch Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+Eingefügt durch Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+
+29
 
 510.911
+Art. 72gnonies
 
-5. Abschnitt:43 Hilfsdatensammlungen
+Militärische Organisation und Verwaltung
+
+Datenbeschaffung
+
+Die Daten im PSA werden beschafft:
+a.
+
+bei den betreffenden Mitarbeitern und Mitarbeiterinnen der Armeeapotheke
+und deren Vorgesetzten;
+
+b.
+
+aus dem BV-PLUS;
+
+c.
+
+bei Dritten.
+
+Art. 72gdecies
+
+Datenbekanntgabe
+
+1 Die Gruppe Verteidigung macht die Daten des PSA folgenden Stellen und Per-
+
+sonen durch Abrufverfahren zugänglich:
+a.
+
+den Mitarbeitern und Mitarbeiterinnen der Gruppe Verteidigung für die Einsicht in ihre Daten und für deren Bearbeitung;
+
+b.
+
+den Personalfachstellen für die Bearbeitung der Daten der Mitarbeiter und
+Mitarbeiterinnen in ihrem Bereich;
+
+c.
+
+den Vorgesetzten zur Einsicht in die Daten der ihnen unterstellten Mitarbeiter und Mitarbeiterinnen sowie zur Kontrolle und Genehmigung der Daten,
+die durch die ihnen unterstellten Mitarbeiter und Mitarbeiterinnen bearbeitet
+werden.
+
+2 Die Gruppe Verteidigung gibt zur Erfüllung gesetzlicher oder vertraglicher Auf-
+
+gaben bekannt:
+a.
+
+alle im PSA enthaltenen Personendaten mit Ausnahme der Daten der Zeitund Leistungswirtschaft nach Anhang 35cbis Ziffern 2.2, 2.3 und 8.3: dem
+PSN in unveränderter Form über eine Schnittstelle;
+
+b.
+
+die Daten der Zeitwirtschaft nach Anhang 35cbis Ziffern 2.2 und 8.3: dem
+BV-PLUS.
+
+Art. 72gundecies
+
+Datenaufbewahrung
+
+Die Personendaten des PSA werden nach Austritt eines Mitarbeiters oder einer
+Mitarbeiterin längstens während zehn Jahren aufbewahrt.
+
+5. Abschnitt:53 Hilfsdatensammlungen
 Art. 72h
 
 Zweck und verantwortliches Organ
 
 Die Verwaltungseinheiten der Gruppe Verteidigung und die militärischen Kommandos dürfen zur Bewirtschaftung von Adressen, Lehrgängen und Ressourcen in dafür
 notwendigen Hilfsdatensammlungen nicht besonders schützenswerte Personendaten
-bearbeiten, sofern die Bearbeitung internen Zwecken dient. Diese Hilfsdatensammlungen dienen der Organisation der Arbeitsabläufe sowie der Planung und Führung
+bearbeiten, sofern die Bearbeitung internen Zwecken dient. Diese Hilfsdatensamm53
+
+30
+
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+
+Militärische Informationssysteme. V
+
+510.911
+
+lungen dienen der Organisation der Arbeitsabläufe sowie der Planung und Führung
 von Schulen, Kursen und Anlässen und bedürfen keiner eigenständigen Grundlage.
 Art. 72hbis
 
@@ -2084,18 +2239,7 @@ Die Daten in Hilfsdatensammlungen dürfen nach Abschluss der Schule, des Kurses
 oder des Anlasses und nach Auflösung des Lieferanten- und Arbeitsverhältnisses
 längstens während zwei Jahren aufbewahrt werden.
 
-43
-
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-29
-
-510.911
-
-Militärische Organisation und Verwaltung
-
-6. Abschnitt:44 Informationssystem historisches Armeematerial
+6. Abschnitt:54 Informationssystem historisches Armeematerial
 Art. 72i
 
 Zweck und verantwortliches Organ
@@ -2103,6 +2247,9 @@ Zweck und verantwortliches Organ
 1 Das Informationssystem historisches Armeematerial (ISHAM) dient der Verwal-
 
 tung von historischem Material der Schweizer Armee, das als Kulturgut ausgeschieden wurde. Es dient zur Erfüllung folgender Aufgaben:
+
+54
+
 a.
 
 der Registrierung des historischen Materials der Schweizer Armee;
@@ -2116,6 +2263,14 @@ c.
 
 der Kontrolle der Abgabe von historischem Material der Schweizer Armee
 an qualifizierte Museen, Sammler, Sammlerinnen und Traditionsvereine;
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
+
+31
+
+510.911
+
+Militärische Organisation und Verwaltung
 
 d.
 
@@ -2134,12 +2289,13 @@ Art. 72ibis
 Daten
 
 Die im ISHAM enthaltenen Daten sind im Anhang 35e aufgeführt.
-Art. 72iter
+Art. 72iter 55
 
 Datenbeschaffung
 
 Die ZSHAM beschafft die Personendaten für das ISHAM bei den qualifizierten
-Museen, Sammlern, Sammlerinnen und Traditionsvereinen. Sie beschafft die Materialdaten bei der Logistikbasis der Armee (LBA) und der armasuisse.
+Museen, Sammlern, Sammlerinnen und Traditionsvereinen. Sie beschafft die Materialdaten bei der Logistikbasis der Armee (LBA) und dem Bundesamt für Rüstung
+(armasuisse).
 Art. 72iquater
 
 Datenbekanntgabe
@@ -2154,27 +2310,111 @@ gungsbehörden bekannt, sofern dies für die Untersuchung notwendig ist.
 
 gibt die Daten von qualifizierten Museen, Sammlern, Sammlerinnen und
 Traditionsvereinen mit deren Einverständnis der armasuisse bekannt.
-
-44
-
-30
-
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-Militärische Informationssysteme. V
-
 Art. 72iquinquies
-
-510.911
 
 Datenaufbewahrung
 
 Personenbezogene Daten werden nach der Rückgabe des historischen Materials an
 die ZSHAM längstens während zwei Jahren aufbewahrt.
 
+7. Abschnitt:56
+Informationssystem über das Personal der Verwaltungseinheiten des
+VBS ausserhalb der Gruppe Verteidigung
+Art. 72j
+
+Verantwortliches Organ
+
+Die armasuisse betreibt für die Verwaltungseinheiten des VBS, die nicht der Gruppe
+Verteidigung angehören, das Informationssystem über das Personal der Verwal55
+56
+
+32
+
+Fassung gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+Eingefügt durch Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+
+Militärische Informationssysteme. V
+
+510.911
+
+tungseinheiten des VBS ausserhalb der Gruppe Verteidigung (PSB) und stellt es
+diesen zur Verfügung.
+Art. 72jbis
+
+Zweck
+
+Das PSB dient der Bearbeitung von Daten der Zeit- und Leistungswirtschaft des
+Personals der Verwaltungseinheiten des VBS ausserhalb der Gruppe Verteidigung,
+der Abwicklung der Supportprozesse Finanzen und Logistik sowie der Erfüllung der
+Aufgaben des Immobilienmanagements.
+Art. 72jter
+
+Daten
+
+Die im PSB enthaltenen Personendaten sind im Anhang 35f aufgeführt.
+Art. 72jquater
+
+Datenbeschaffung
+
+Die Verwaltungseinheiten des VBS ausserhalb der Gruppe Verteidigung beschaffen
+die Daten für das PSB:
+a.
+
+bei den betreffenden Mitarbeitern und Mitarbeiterinnen dieser Verwaltungseinheiten;
+
+b.
+
+bei den direkten Vorgesetzten der betreffenden Mitarbeiter und Mitarbeiterinnen;
+
+c.
+
+aus dem BV-PLUS.
+
+Art. 72jquinquies
+
+Datenbekanntgabe
+
+1 Die Verwaltungseinheiten des VBS ausserhalb der Gruppe Verteidigung machen
+
+die Daten des PSB folgenden Stellen und Personen durch Abrufverfahren zugänglich:
+a.
+
+den Mitarbeitern und Mitarbeiterinnen dieser Verwaltungseinheiten für die
+Einsicht in ihre Daten und für deren Bearbeitung;
+
+b.
+
+den Personalfachstellen für die Bearbeitung der Daten der Mitarbeiter und
+Mitarbeiterinnen in ihrem Bereich;
+
+c.
+
+den Vorgesetzten zur Einsicht in die Daten der ihnen unterstellten Mitarbeiter und Mitarbeiterinnen sowie zur Kontrolle und Genehmigung der Daten,
+die durch die ihnen unterstellten Mitarbeiter und Mitarbeiterinnen bearbeitet
+werden;
+
+d.
+
+bei Übertritten des Personals innerhalb des VBS den neu zuständigen Personalfachstellen und Vorgesetzten nach den Buchstaben b und c.
+
+2 Sie geben die Daten des PSB dem BV-PLUS bekannt.
+
+33
+
+510.911
+Art. 72jsexies
+
+Militärische Organisation und Verwaltung
+
+Datenaufbewahrung
+
+Die Personaldaten der Mitarbeiter und Mitarbeiterinnen werden nach Beendigung
+des Arbeitsverhältnisses mit einer Verwaltungseinheit ausserhalb der Gruppe Verteidigung längstens während zehn Jahren aufbewahrt.
+
 7. Kapitel: Aufhebung von Informationssystemen
-Art. 7345
+Art. 7357
 Folgende Informationssysteme sind aufgehoben:
 a.
 
@@ -2222,18 +2462,18 @@ Verdeckter Einsatz
 der Aufgaben gefährdet wäre; insbesondere:
 a.
 
-45
+57
+
+34
 
 wenn Informationen beschafft werden müssen, die bei einem offenen Einsatz nicht preisgegeben würden;
 
 Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
 
-31
+Militärische Informationssysteme. V
 
 510.911
-
-Militärische Organisation und Verwaltung
 
 b.
 
@@ -2269,12 +2509,13 @@ Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 2 Artikel 53 Absatz 1 Buchstabe b gilt längstens bis am 30. Juni 2011.
 
-32
-
-Militärische Informationssysteme. V
+35
 
 510.911
-Anhang 146
+
+Militärische Organisation und Verwaltung
+
+Anhang 158
 (Art. 4)
 
 Daten des PISA
@@ -2323,24 +2564,31 @@ Heimatgemeinde(n)
 13b. Körpergrösse
 13c. Augen- und Haarfarbe
 13d. Passfoto
+13e. Telefon- und Telefaxnummern
+13f. E-Mail-Adresse
+13g. Postzustelladresse
+
 Kontrolldaten
 14. Datum der An- und Abmeldung bei der zuständigen kantonalen Militärbehörde
 15. Nachforschung über den Aufenthalt
 16. Frühere Wohngemeinde(n)
 17. Auslandurlaub
-18. Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL) bei unbekanntem Aufenthalt
-19. Status als Grenzgänger/in
-20. Vermisstenerklärung
-46
 
-Bereinigt gemäss Ziff. II Abs. 1 der V vom 6. Juli 2011 (AS 2011 3323) und vom
-26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
+58
 
-33
+36
+
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 6. Juli 2011 (AS 2011 3323), vom
+26. Juni 2013, in Kraft seit 1. Aug. 213 (AS 2013 2209) und Ziff. II Abs. 3 der V vom
+10. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2101).
+
+Militärische Informationssysteme. V
 
 510.911
 
-Militärische Organisation und Verwaltung
+18. Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL) bei unbekanntem Aufenthalt
+19. Status als Grenzgänger/in
+20. Vermisstenerklärung
 
 Rekrutierungsdaten
 21. Daten zur Ausstellung des Marschbefehls für den Orientierungstag und die
@@ -2359,6 +2607,7 @@ Rekrutierung
 32. Anzahl geleistete Rekrutierungstage
 33. Tauglichkeit für den Zivilschutz, mit Datum und Angabe der Grundfunktion
 im Zivilschutz
+
 Einteilung, Grad, Funktion und Ausbildung
 34. Zugehörigkeit zu einer Truppengattung, einem Dienst oder einem Dienstzweig sowie zum Generalstab oder Rotkreuzdienst, mit Datum
 35. Einteilungsformation mit Datum der Einteilung
@@ -2371,18 +2620,22 @@ Funktionen, Graden, Sollbeständen
 41. Ausübung einer Funktion in Vertretung, Übertragung eines Kommandos oder einer Funktion ad interim
 42. Funktion mit Datum der Übernahme
 43. Neueinteilung und Versetzung, mit Datum
+37
+
+510.911
+
+Militärische Organisation und Verwaltung
+
 44. Besondere militärische Ausbildung
 45. Besondere Ausrüstung, mit Angabe allfälliger Nummer der Gegenstände
 46. Hinterlegung oder Abnahme der Ausrüstung (inkl. Taschenmunition) mit
 Datum
-34
-
-Militärische Informationssysteme. V
-
-510.911
-
-46a. Abgabe, Hinterlegung, Rücknahme, vorsorgliche Abnahme und Entzug der
-persönlichen Waffe sowie Übernahme ins Eigentum
+46a. Abgabe, Hinterlegung, Rücknahme, Abnahme und Entzug der persönlichen
+Waffe sowie Übernahme ins Eigentum
+46b. Abgabe, Rücknahme, Abnahme und Entzug der Leihwaffe
+46c. die mit Abgabe, Hinterlegung, Abnahme und Entzug der persönlichen Waffe
+oder Leihwaffe zusammenhängenden Abklärungen und Umstände
+46d. Meldungen der Zentralstelle nach Artikel 32c Absatz 4 WG
 47. Militärische Fach- oder Fähigkeitsausweise, mit Jahr des Erwerbs oder der
 Erneuerung
 48. Erstmalige Verleihung einer Auszeichnung
@@ -2394,7 +2647,7 @@ Datum der Prüfung
 vom Erwerb oder Besitz eines militärischen Führerausweises
 52. Besondere Bezeichnung der Angehörigen der Armee, die Einsätze im Friedensförderungsdienst leisten
 53. Zugehörigkeit zu den nicht in Formationen Eingeteilten nach Artikel 3 der
-Verordnung vom 26. November 200347 über die Organisation der Armee
+Verordnung vom 26. November 200359 über die Organisation der Armee
 54. Status der Erfüllung der ausserdienstlichen Schiesspflicht
 55. Aufgebot vor eine sanitarische Untersuchungskommission
 56. Verfügungen sanitarischer Untersuchungskommissionen über die Tauglichkeit nach der Rekrutierung samt medizinisch bedingter Abgabe- oder Bezugseinschränkung (R-Flag)
@@ -2403,22 +2656,23 @@ oder zum Zivildienst, mit Datum des Eingangs des Gesuches bei der Entscheidstell
 58. Prüfung eines Ausschlusses von der Militärdienstleistung oder einer Enthebung vom Kommando oder von der Funktion (Ausschluss pendent)
 59. Daten für die Vorbereitung der Entlassung aus der Militärdienstpflicht
 60. Entlassung aus der Militärdienstpflicht oder aus dem Rotkreuzdienst
-61. Verlust des Schweizer Bürgerrechts
-62. Tod
-Dienstleistungen
-63. Daten für die Ausstellung des Marschbefehls (militärisches Aufgebotstableau und Detailangaben)
-64. Verschiebung und Dispensation von Dienstleistungen mit Angabe des Grundes und des Jahres der Verschiebung oder der Dispensation
+59
 
-47
+38
 
 SR 513.11
 
-35
+Militärische Informationssysteme. V
 
 510.911
 
-Militärische Organisation und Verwaltung
+61. Verlust des Schweizer Bürgerrechts
+62. Tod sowie Dienstbemerkung und Information zum Todeszeitpunkt wie
+«Verstorben im GAD», «Verstorben im FDT», «Verstorben im Auslandeinsatz» oder «Verstorben ausser Dienst»
 
+Dienstleistungen
+63. Daten für die Ausstellung des Marschbefehls (militärisches Aufgebotstableau und Detailangaben)
+64. Verschiebung und Dispensation von Dienstleistungen mit Angabe des Grundes und des Jahres der Verschiebung oder der Dispensation
 65. Nichteinrücken in Dienstleistungen, Entlassung am Einrückungstag oder
 vorzeitige Entlassung, mit Angabe des Grundes
 66. Nicht bestandener Ausbildungsdienst mit Angabe der Art des Dienstes und
@@ -2433,89 +2687,95 @@ Funktion, mit Angaben über Art, Herkunft und Datum des Vorschlags, Zeitpunkt, A
 und noch leisten muss
 71. Schulungsprogramme, Kontingente, Kursanmeldung, -übersicht und Warteliste
 72. Karriere- und Laufbahnplanung, -ziele, -möglichkeiten sowie Anforderungsprofile
+
 Status nach Militärgesetz
-73. Befreiung von der Militärdienstpflicht nach den Artikeln 4, 18, und 49 Absatz 2 MG48; bei Artikel 18 MG mit Angabe der Nummer des Antragstellers
+73. Befreiung von der Militärdienstpflicht nach den Artikeln 4, 18 und 49 Absatz 2 MG; bei Artikel 18 MG mit Angaben (Nummer, Bezeichnung/Name,
+Kontaktangaben) zum Gesuchsteller oder zur Gesuchstellerin
 74. Zuweisung zu den nicht eingeteilten Doppelbürgern nach Artikel 5 MG
 75. Zuteilung und Zuweisung von Personen an die Armee nach Artikel 6 MG
-76. Befreiung von der Rekrutierung nach Artikel 8 MG
+76. Befreiung von der Rekrutierung nach Artikel 9 MG
 77. Verlängerung der Militärdienstpflicht oder Status als Spezialist nach Artikel 13 MG
 78. Zulassung zum waffenlosen Militärdienst nach Artikel 16 MG
+39
+
+510.911
+
+Militärische Organisation und Verwaltung
+
 79. Befreiung vom Ausbildungsdienst und vom Assistenzdienst nach Artikel 17
 MG
 80. Ausschluss von der Militärdienstleistung nach den Artikeln 21–24 MG
 81. Enthebung vom Kommando oder von der Funktion nach Artikel 24 MG
 82. Dienstuntauglichkeit
-83. Freistellung vom Militärdienst nach Artikel 61 MG
-
-48
-
-36
-
-SR 510.10
-
-Militärische Informationssysteme. V
-
-510.911
-
+83. Freistellung vom Militärdienst nach Artikel 61 MG; mit Angaben (Nummer,
+Bezeichnung/Name, Kontaktangaben) zum Gesuchsteller oder zur Gesuchstellerin
 84. Dispensation vom Assistenz- und Aktivdienst nach Artikel 145 MG, mit
 Angabe des Datums der Anordnung, der Nummer des Antragstellers und der
 unentbehrlichen Tätigkeit
 85. Zulassung zum Zivildienst nach Artikel 10 des Zivildienstgesetzes vom
-6. Oktober 199549
+6. Oktober 199560
 86. Aufhebung einer Zuweisung zu den nicht eingeteilten Doppelbürgern oder
 einer Befreiung von der Militärdienstpflicht
 87. Wiederzulassung zur Militärdienstpflicht
-88. Status als militärisches Personal oder als Richter oder Ersatzrichter nach Militärstrafprozess vom 23. März 197950
+88. Status als militärisches Personal oder als Richter oder Ersatzrichter nach Militärstrafprozess vom 23. März 197961
 89. Datum der Statusbegründung oder -änderung
-Strafen, Nebenstrafen und strafrechtliche Massnahmen
+
+Strafen, Nebenstrafen, strafrechtliche Massnahmen, Strafverfahren
+und
+Meldungen nach Artikel 113 MG
 90. Rechtskräftige Disziplinarstrafen für Disziplinarfehler, die ausserhalb der
 Dienstzeit begangen werden, mit Art und Grund der Disziplinarstrafe und
 Strafmass
 91. Militärgerichtliche Handlungen (Beweisaufnahmen, Voruntersuchungen)
 92. Rechtskräftige Verurteilungen mit Sanktion, verletztem Gesetz, Art der Strafe, Strafmass, Art des Vollzuges und Vollzugskanton
 92a. Gemeldete Daten über hängige Strafverfahren
-93. Ausschluss aus der Armee gestützt auf das Militärstrafgesetz51
+92b. Daten aus Strafverfahren nach Artikel 14 Absatz 1 Buchstabe ebis MIG
+93. Ausschluss aus der Armee gestützt auf das Militärstrafgesetz62
 94. Degradation
 95. Antritt des Strafvollzuges und Entlassung aus dem Strafvollzug
 96. Datum des Urteils
-97. Aufgebotsstopp nach Artikel 22 oder 66 Absatz 2 der Verordnung vom
-19. November 200352 über die Militärdienstpflicht
-Mit Einwilligung der betreffenden Person erhobene Daten
-98. Besondere zivile Kenntnisse (wie Sprachen, Spezialausbildung)
-99. Telefon- und Telefaxnummern
-100. E-Mail-Adresse
-101. Postzustelladresse
-101a. Adresse von Angehörigen oder Notfalladresse samt Telefon- und Faxnummern sowie E-Mail-Adresse
 
-49
-50
-51
-52
+60
+61
+62
+
+40
 
 SR 824.0
 SR 322.1
 SR 321.0
-SR 512.21
 
-37
+Militärische Informationssysteme. V
 
 510.911
 
-Militärische Organisation und Verwaltung
+97. Aufgebotsstopp nach Artikel 22 oder 66 Absatz 2 der Verordnung vom
+19. November 200363 über die Militärdienstpflicht
+97a. Meldungen nach Artikel 113 Absätze 7 und 8 MG
 
+Mit Einwilligung der betreffenden Person erhobene Daten
+98. Besondere zivile Kenntnisse (wie Sprachen, Spezialausbildung)
+99.–101. …
+101a. Adresse von Angehörigen oder Notfalladresse samt Telefon- und Faxnummern sowie E-Mail-Adresse
 102. Freiwillige Verlängerung der Militärdienstpflicht
 103. Sperrung der Weitergabe von Daten nach Artikel 147 Absatz 4 MG
+
 Geschäftskontrolle und Korrespondenzverwaltung
 104. Geschäftskontrolle, mit Datum der einzelnen Geschäftsvorfälle und mutierender Dienststelle
 105. Elektronisches Dokumenten-Management samt Korrespondenz zum Dienstverschiebungs-, Kontroll- und Qualifikationswesen sowie die Einverständniserklärung zur Durchführung einer Personensicherheitsprüfung
 106. Daten für die Kaderselektion und die Kontrolle des Verfahrens für das Qualifikations- und Mutationswesen in der Armee
 
-38
+63
 
-Militärische Informationssysteme. V
+SR 512.21
+
+41
 
 510.911
-Anhang 253
+
+Militärische Organisation und Verwaltung
+
+Anhang 264
 (Art. 6)
 
 Daten des MEDISA
@@ -2556,7 +2816,9 @@ h. körperliche Leistungsfähigkeit (Sportresultate).
 Wenn vorhanden:
 4.
 
-53
+64
+
+42
 
 freiwillige Untersuchungen bei der Rekrutierung:
 a. Laboruntersuchung (Blutparameter: Hämatologie, Chemie, Infektiologie);
@@ -2565,13 +2827,12 @@ b. Thoraxröntgen;
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
 
-39
+Militärische Informationssysteme. V
 
-510.911
 c.
 d.
 
-Militärische Organisation und Verwaltung
+510.911
 
 Röntgen anderer Strukturen (bei Indikation);
 Impfungen.
@@ -2618,13 +2879,12 @@ b. Zeugnisse sowie Stellungnahmen von nichtärztlichen Fachpersonen
 nach Ziffer 7;
 c. Korrespondenz mit der zivildienstpflichtigen Person zur Arbeitsfähigkeit;
 
-40
-
-Militärische Informationssysteme. V
-
-d.
+43
 
 510.911
+d.
+
+Militärische Organisation und Verwaltung
 
 Befund der Ärzte und Ärztinnen der für den Sanitätsdienst der Armee
 zuständigen Stelle über das Ausmass der Arbeitsfähigkeit der zivildienstpflichtigen Person und Angaben über die sich aufdrängenden
@@ -2632,15 +2892,13 @@ Massnahmen.
 
 12. Daten, die sich auf den körperlichen oder geistigen Gesundheitszustand beziehen und die für die medizinische und psychologische Beurteilung notwendig sind:
 a. aus Prüfungsergebnissen der Risikoanalysen der Fachstelle für Personensicherheitsprüfungen im VBS;
-b. aus Hinweisen zu Hinderungsgründen betreffend die Überlassung der
-persönlichen Waffe oder Leihwaffe.
+b. aus Hinweisen zu Hinderungsgründen betreffend die Abgabe der persönlichen Waffe oder Leihwaffe.
 
-41
+44
+
+Militärische Informationssysteme. V
 
 510.911
-
-Militärische Organisation und Verwaltung
-
 Anhang 3
 (Art. 8)
 
@@ -2687,16 +2945,19 @@ Rekrutierungszone
 13. Militärische Funktion
 14. Zivilschutzfunktion
 
-42
-
-Militärische Informationssysteme. V
+45
 
 510.911
+
+Militärische Organisation und Verwaltung
+
 Anhang 4
 (Art. 9)
 
 Daten des ISPE
 1.
+
+46
 
 Personalien
 
@@ -2724,12 +2985,9 @@ verfügte Dispensationen
 
 durchgeführte Untersuchungen
 
-43
+Militärische Informationssysteme. V
 
 510.911
-
-Militärische Organisation und Verwaltung
-
 Anhang 5
 (Art. 10)
 
@@ -2781,13 +3039,13 @@ Ausbildung in der Armee
 18. Aktuelle Situation Rekrutenschule
 19. Schulen
 
-44
+47
 
 510.911
 
-Militärische Informationssysteme. V
+Militärische Organisation und Verwaltung
 
-Anhang 5a54
+Anhang 5a65
 (Art. 10a)
 
 Daten des FAI-PIS
@@ -2836,18 +3094,17 @@ Berichte externer Spezialisten und Spezialistinnen
 getroffen wurden
 16. Entscheide zur Einteilung sowie zur Flug- und Sprungtauglichkeit
 
-54
+65
+
+48
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
 
-45
+Militärische Informationssysteme. V
 
 510.911
-
-Militärische Organisation und Verwaltung
-
-Anhang 655
+Anhang 666
 (Art. 11)
 
 Daten des EAAD
@@ -2895,7 +3152,7 @@ Wohnadresse und -gemeinde
 15. Resultate der Eignungsprüfungen mit Datum
 16. Daten über die Durchführung und das Ergebnis von Personensicherheitsüberprüfungen
 17. Daten nach den Artikeln 27 und 28 des Bundespersonalgesetzes vom
-24. März 200056
+24. März 200067
 Zusätzlich bei einer Anstellung im AAD 10:
 18. Angaben zum Arbeitsverhältnis, insbesondere Arbeitsvertrag
 19. Arbeitsort
@@ -2905,18 +3162,18 @@ die für die Aufgabenerfüllung notwendig sind
 22. Daten über die erworbenen Brevets und Ausbildungen mit Erwerbsdatum,
 Resultat und Verfalldatum
 23. Daten für den Verstorbenen- und Vermisstendienst
-55
-56
-
-46
+66
+67
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
 SR 172.220.1
 
-Militärische Informationssysteme. V
+49
 
 510.911
+
+Militärische Organisation und Verwaltung
 
 Mit Einwilligung der betreffenden Person erhobene Daten:
 24. Detailangaben über Personaldokumente (Pass, ID, Führerschein, Fahrzeugausweis, Personalausweis etc.)
@@ -2928,12 +3185,11 @@ Mit Einwilligung der betreffenden Person erhobene Daten:
 30. Daten der Karriere- und Nachfolgeplanung
 31. weitere Daten, die von der betreffenden Person freiwillig gemeldet wurden
 
-47
+50
+
+Militärische Informationssysteme. V
 
 510.911
-
-Militärische Organisation und Verwaltung
-
 Anhang 7
 (Art. 12)
 
@@ -2977,13 +3233,13 @@ Sprachkenntnisse
 10. Geschlecht
 11. Daten, die von der betreffenden Person freiwillig gemeldet wurden
 
-48
+51
 
 510.911
 
-Militärische Informationssysteme. V
+Militärische Organisation und Verwaltung
 
-Anhang 857
+Anhang 868
 (Art. 13)
 
 Daten des IPV
@@ -3030,17 +3286,16 @@ Dienstleistungsplanung mit den geplanten Einsätzen, Ausbildungen und ferienbedi
 12. Daten über die Organisation der Gruppe Verteidigung und den Stellenplan
 13. Berufliche sowie Aus- und Weiterbildungsinteressen
 
-57
+68
+
+52
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
 
-49
+Militärische Informationssysteme. V
 
 510.911
-
-Militärische Organisation und Verwaltung
-
 Anhang 9
 (Art. 14)
 
@@ -3086,20 +3341,21 @@ Angaben zu den Arbeitsverhältnissen, insbesondere Arbeitsvertrag, Stellenbeschr
 10. von Partnerorganisationen abgegebene Qualifikationen der betreffenden Person
 11. Daten über die Durchführung und das Ergebnis der Personensicherheitsprüfung
 12. Daten nach den Artikeln 27 und 28 des Bundespersonalgesetzes vom
-24. März 200058
+24. März 200069
 13. Daten, die von der betreffenden Person freiwillig gemeldet wurden
 14. Daten für den Verstorbenen- und Vermisstendienst
 15. Religionszugehörigkeit
 
-58
-
-50
+69
 
 SR 172.220.1
 
-Militärische Informationssysteme. V
+53
 
 510.911
+
+Militärische Organisation und Verwaltung
+
 Anhang 10
 (Art. 16)
 
@@ -3143,12 +3399,11 @@ Reisemittel
 10. Bekleidung (Uniform, zivil)
 11. Reisebericht
 
-51
+54
+
+Militärische Informationssysteme. V
 
 510.911
-
-Militärische Organisation und Verwaltung
-
 Anhang 11
 (Art. 21)
 
@@ -3191,11 +3446,12 @@ zivile Weiterbildungen
 
 10. militärische Weiterbildungen
 
-52
-
-Militärische Informationssysteme. V
+55
 
 510.911
+
+Militärische Organisation und Verwaltung
+
 Anhang 12
 (Art. 26)
 
@@ -3240,19 +3496,15 @@ Sprachkenntnisse
 11. bisherige Einsätze
 12. absolvierte Ausbildungskurse für Verifikatoren/Verifikatorinnen
 
-53
+56
+
+Militärische Informationssysteme. V
 
 510.911
-
-Militärische Organisation und Verwaltung
-
 Anhang 13
 (Art. 31)
 
 Daten des IPont
-
-54
-
 1.
 
 Personalien
@@ -3290,10 +3542,13 @@ Militärdiensttauglichkeit (ja/nein)
 Personalien, Adressen, Telefonnummern und AHV-Versichertennummern
 der Inspektoren und Inspektorinnen der Leistungsprüfungen
 
-Militärische Informationssysteme. V
+57
 
 510.911
-Anhang 13a59
+
+Militärische Organisation und Verwaltung
+
+Anhang 13a70
 (Art. 34c)
 
 Daten des HYDRA
@@ -3342,17 +3597,16 @@ Einteilung und militärischer Grad im nationalen Einsatz
 Arbeitsunfähigkeitsdauer)
 16. Zeitraum und Beiträge der Pensionskasse
 
-59
+70
+
+58
 
 Eingefügt durch Anhang 4 Ziff. II der V vom 26. Okt. 2011 über den Schutz von Personendaten des Bundespersonals (AS 2011 5589). Bereinigt gemäss Ziff. II Abs. 1 der V
 vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
 
-55
+Militärische Informationssysteme. V
 
 510.911
-
-Militärische Organisation und Verwaltung
-
 Anhang 14
 (Art. 35)
 
@@ -3374,7 +3628,7 @@ a. Daten über die zivile oder militärische Funktion und Ausbildung;
 b. Daten über den Einsatz in der Armee und im Zivilschutz;
 c. Daten über den militärischen Status sowie über die Zulassung zum Zivildienst;
 d. Daten nach Artikel 51 des Medizinalberufegesetzes vom 23. Juni
-200660, die für die Sicherstellung des medizinischen und technischen
+200671, die für die Sicherstellung des medizinischen und technischen
 Betriebs von sanitäts- und veterinärdienstlichen Einrichtungen sowie
 der Rettungs- und Blutspendedienste des Gesundheitswesens unentbehrlich sind;
 e. Daten, die von der betreffenden Person freiwillig gemeldet wurden.
@@ -3388,30 +3642,30 @@ d. Transportprotokoll;
 e. Signalement;
 f. Änderungsjournal.
 
-60
-
-56
+71
 
 SR 811.11
 
-510.911
-
-Militärische Informationssysteme. V
-
-Anhang 1561
-
-61
-
-Aufgehoben durch Ziff. II Abs. 2 der V vom 26. Juni 2013, mit Wirkung seit
-1. Aug. 2013 (AS 2013 2209).
-
-57
+59
 
 510.911
 
 Militärische Organisation und Verwaltung
 
-Anhang 1662
+Anhang 1572
+
+72
+
+60
+
+Aufgehoben durch Ziff. II Abs. 2 der V vom 26. Juni 2013, mit Wirkung seit
+1. Aug. 2013 (AS 2013 2209).
+
+510.911
+
+Militärische Informationssysteme. V
+
+Anhang 1673
 (Art. 37)
 
 Daten des Mil Office
@@ -3453,90 +3707,126 @@ Daten, die von der betreffenden Person freiwillig gemeldet wurden
 
 10. Daten des Disziplinarstrafwesens (Strafkontrolle)
 
-62
-
-58
+73
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
 
-Militärische Informationssysteme. V
-
-510.911
-Anhang 1763
-(Art. 38)
-
-Daten des ISKE
-1.
-
-Name
-
-2.
-
-Vorname
-
-3.
-
-Geburtsdatum
-
-4.
-
-AHV-Versichertennummer
-
-4a. Personalnummer
-5.
-
-Geschlecht
-
-6.
-
-Adresse
-
-7.
-
-E-Mail-Adresse
-
-8.
-
-Telefonnummern
-
-9.
-
-Staatsangehörigkeit
-
-10. Bürgerort
-11. Religionszugehörigkeit
-12. Familienstand
-13. schulische und berufliche Aus- und Weiterbildungen, Zertifizierungen
-13a. Informatikkenntnisse
-13b. Projekt- und Führungserfahrung
-14. gegenwärtige sowie frühere berufliche Funktionen und ausserberufliche Tätigkeiten
-15. Sprachkenntnisse
-16. Einteilung
-17. Grad
-18. Funktion
-19. Militärische und zivile Ausbildung
-20. Werdegang in der Armee
-21. Mitarbeiterprofil mit Selbst-, Sozial-, Führungs- und Fachkompetenzen
-22. Daten zur Nachfolgeeignung und -planung
-Mit Einwilligung der betreffenden Person erhobene Daten
-23. digitales Passfoto
-63
-
-Bereinigt gemäss Ziff. II Abs. 1 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
-
-59
+61
 
 510.911
 
 Militärische Organisation und Verwaltung
 
-Anhang 1864
+Anhang 1774
+(Art. 38 Abs. 1)
+
+Daten des ISKE
+1.
+
+Vorname und Nachname*
+
+2.
+
+Personalnummer*
+
+3.
+
+AHV-Versichertennummer*
+
+4.
+
+Geschlecht*
+
+5.
+
+Familienstand*
+
+6.
+
+Geburtsdatum* und Alter
+
+7.
+
+Staatsangehörigkeit*
+
+8.
+
+Bürgerort*
+
+9.
+
+geschäftliche und private Postadresse*
+
+10. geschäftliche E-Mail-Adresse* / private E-Mail-Adresse
+11. geschäftliche Telefonnummer* / private Telefonnummer
+12. Notfallkontakte
+13. militärische Informationen
+14. Grad
+15. Funktion
+16. Einteilung
+17. Personalkategorie
+18. zivile und militärische Aus- und Weiterbildung
+19. Zertifizierungen
+20. beruflicher Werdegang
+21. Führungserfahrung
+22. internationale Erfahrung
+23. Projekterfahrung
+24. Informatikkenntnisse
+25. Muttersprache
+26. Korrespondenzsprache
+27. Sprachkenntnisse
+28. ausserberufliche Tätigkeiten
+74
+
+62
+
+Fassung gemäss Ziff. II Abs. 2 der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+
+Militärische Informationssysteme. V
+
+510.911
+
+29. lohnrelevante Leistungsbeurteilung
+30. Mitarbeiterprofil
+31. Selbstkompetenzen
+32. Sozialkompetenzen
+33. Führungskompetenzen
+34. Fachkompetenzen
+35. Nachfolgeeignung und -planung
+36. Entwicklungsmassnahmen
+37. Potenzialerfassung
+38. Assessments
+39. Poolbewirtschaftung
+40. militärische Laufbahn
+41. Einsatzgruppen
+42. Ab- und Einsatzkommandierungen
+43. Stammhaus
+44. Diensttage
+45. Code und Bezeichnung der Planstelle*
+46. Lohnklasse*
+47. Beschäftigungsgrad*
+48. Funktionsdauer*
+49. Eintritts- und Austrittsdatum*
+50. Mitarbeiterstatus*
+51. Departementsbereich*
+52. Verwaltungseinheit*
+Mit Einwilligung der betreffenden Person erhobene Daten
+53. digitales Passfoto
+* aus BV-PLUS bezogene Daten
+
+63
+
+510.911
+
+Militärische Organisation und Verwaltung
+
+Anhang 1875
+
+75
 
 64
-
-60
 
 Aufgehoben durch Ziff. II Abs. 2 der V vom 26. Juni 2013, mit Wirkung seit
 1. Aug. 2013 (AS 2013 2209).
@@ -3591,7 +3881,7 @@ Grad
 13. Daten des Führungsinformationssystems Soldat (IMESS)
 14 Daten, die von der betreffenden Person freiwillig gemeldet werden
 
-61
+65
 
 510.911
 
@@ -3640,7 +3930,7 @@ Ausbildung
 10. Passnummer
 11. Daten, die von der betreffenden Person gemeldet werden
 
-62
+66
 
 Militärische Informationssysteme. V
 
@@ -3689,13 +3979,13 @@ Ausbildung
 11. Leistungsprofile
 12. taktische Einsatzdaten und Bilder
 
-63
+67
 
 510.911
 
 Militärische Organisation und Verwaltung
 
-Anhang 21a65
+Anhang 21a76
 (Art. 44 Abs. 2)
 
 Daten des JORASYS
@@ -3748,9 +4038,9 @@ oder des Entzugs
 17. Einkommens- und Vermögensverhältnisse
 18. Verzeichnis der beschlagnahmten Gegenstände
 
-65
+76
 
-64
+68
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
@@ -3758,14 +4048,14 @@ Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 
 Militärische Informationssysteme. V
 
 510.911
-Anhang 2266
+Anhang 2277
 
-66
+77
 
 Aufgehoben durch Ziff. II Abs. 2 der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011
 (AS 2011 3323).
 
-65
+69
 
 510.911
 
@@ -3832,7 +4122,7 @@ Anwendungen)
 27. Geburtsdatum
 28. Konto Gültigkeitsdauer
 
-66
+70
 
 Militärische Informationssysteme. V
 
@@ -3843,7 +4133,7 @@ Militärische Informationssysteme. V
 31. Datum letzte Passwortänderung
 32. Passwort
 
-67
+71
 
 510.911
 
@@ -3854,7 +4144,7 @@ Anhang 24
 
 Daten des SD-PKI
 
-68
+72
 
 1.
 
@@ -3891,12 +4181,12 @@ Zertifikate
 Militärische Informationssysteme. V
 
 510.911
-Anhang 24a67
+Anhang 24a78
 (Art. 57b)
 
 Daten des militärischen Dosimetriesystems
 
-67
+78
 
 1.
 
@@ -3933,13 +4223,13 @@ Grenz- und Warnschwellen
 Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
 
-69
+73
 
 510.911
 
 Militärische Organisation und Verwaltung
 
-Anhang 2568
+Anhang 2579
 (Art. 58)
 
 Daten der Informationssysteme von Simulatoren
@@ -3983,9 +4273,9 @@ Qualifikation
 11. Daten über die an den Simulatoren absolvierten Ausbildungen und deren Ergebnisse
 12. Bild- und Filmaufnahmen
 
-68
+79
 
-70
+74
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
@@ -4041,7 +4331,7 @@ Sprachkenntnisse
 14. Status des/der Angehörigen der Armee (Aktiv, Reserve, Entlassen)
 15. Beruf
 
-71
+75
 
 510.911
 
@@ -4052,7 +4342,7 @@ Anhang 27
 
 Daten des ISGMP
 
-72
+76
 
 1.
 
@@ -4129,7 +4419,7 @@ Muttersprache
 
 Fahrberechtigungskategorien
 
-73
+77
 
 510.911
 
@@ -4188,13 +4478,13 @@ Vorname
 20. Prüfungsergebnis Modul 4 (bestanden/nicht bestanden/nicht teilgenommen)
 21. Prüfungsergebnis Modul 5 (bestanden/nicht bestanden/nicht teilgenommen)
 
-74
+78
 
 510.911
 
 Militärische Informationssysteme. V
 
-Anhang 29a69
+Anhang 29a80
 (Art. 66b)
 
 Daten des LMS VBS
@@ -4241,18 +4531,18 @@ erfasst)
 13. Lernerfolg bei Tests («erfüllt/nicht erfüllt»)
 14. Lernfortschritt (absolvierte Lerneinheiten in prozentualen Anteilen)
 
-69
+80
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
 (AS 2011 3323).
 
-75
+79
 
 510.911
 
 Militärische Organisation und Verwaltung
 
-Anhang 29b70
+Anhang 29b81
 (Art. 66g)
 
 Daten des SPHAIR-Expert
@@ -4297,9 +4587,9 @@ Piloten und Pilotinnen oder Fallschirmaufklärer/innen
 11. Angaben über die Kleidergrösse
 12. Telefonnummern (privat/Mobiltelefon)
 
-70
+81
 
-76
+80
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
@@ -4353,7 +4643,7 @@ Geburtsort
 13. Name und Vorname des Ehepartners oder der Ehepartnerin bzw. des Lebenspartners oder der Lebenspartnerin
 14. Funktion
 15. die für die Personensicherheitsprüfung erhobenen Daten nach Artikel 20 des
-Bundesgesetzes vom 21. März 199771 über Massnahmen zur Wahrung der
+Bundesgesetzes vom 21. März 199782 über Massnahmen zur Wahrung der
 inneren Sicherheit
 16. die Risikoanalyse
 17. Prüfergebnis
@@ -4361,11 +4651,11 @@ inneren Sicherheit
 19. Auftraggeber und dessen Adresse
 20. Projekt
 
-71
+82
 
 SR 120
 
-77
+81
 
 510.911
 
@@ -4416,6 +4706,7 @@ Name
 10. Vorname
 11. Geschlecht
 12. E-Mail-Adresse
+
 Prüfungsdaten
 13. Datum der Vorabklärung
 14. Branchencode zur wirtschaftlichen Tätigkeit der Firma (NOGA-Code)
@@ -4423,6 +4714,7 @@ Prüfungsdaten
 16. Kontrolle (Datum, chronologisch mit Textvermerk)
 17. Betriebssicherheitserklärung (Datum, Ausstellung, Widerruf, Rückgabe)
 18. Sicherheitsprotokoll (Datum chronologisch)
+
 Akten
 19. Exemplarnummer
 20. Absender/in
@@ -4431,7 +4723,8 @@ Akten
 23. Kontrolldatum
 24. Rückgabedatum
 25. Bezeichnung
-78
+
+82
 
 Militärische Informationssysteme. V
 
@@ -4448,7 +4741,7 @@ Aufträge
 33. Kurzbezeichnung (Branche)
 34. Branchencode zur wirtschaftlichen Tätigkeit der Firma (NOGA-Code)
 
-79
+83
 
 510.911
 
@@ -4496,7 +4789,7 @@ Passnummer
 
 10. Entscheid über die Personensicherheitsprüfung
 
-80
+84
 
 510.911
 
@@ -4549,6 +4842,7 @@ Militärischer Grad
 13. Firma
 14. besondere biometrische Personenmerkmale wie Irisbild, Fingerabdruck,
 Handabdruck oder Stimmerkennung
+
 Daten im ZUKO Personenstamm
 15. Personen Nummer
 16. Ausweis Nummer
@@ -4559,10 +4853,11 @@ Daten im ZUKO Personenstamm
 21. Dienst bei (Einteilung)
 22. Funktion
 23. Stammsatzverwaltung
+
 Daten im berechtigten ZUKO-Personenstamm
 24. Zutrittsberechtigung
 
-81
+85
 
 510.911
 
@@ -4571,31 +4866,35 @@ Militärische Organisation und Verwaltung
 Daten im bewilligten ZUKO-Personenstamm
 25. Zutrittsbewilligung
 26. Bewilligung für Anlage XY
+
 Eintrag von Rollen- und Rollenträgerfunktionen
 27. Rolle
 28. Rollenträger
+
 Anlagedaten
 29. Zutrittsprofile
 30. Rollenträgerprofile
 31. Bedienstellenprofile
 32. Anlagekonfigurationsdaten
+
 Systemdaten
 33. Systemkonfigurationsdaten
+
 Logdaten
 34. Systemlogdaten (Protokoll aller Begehungen, Mutationen, Zustandsänderungen etc.)
 
-82
+86
 
 Militärische Informationssysteme. V
 
 510.911
-Anhang 33a72
+Anhang 33a83
 (Art. 70b)
 
 Daten des elektronischen Alarmierungssystems
 Krisenmanagement Verteidigung
 
-72
+83
 
 1.
 
@@ -4632,20 +4931,20 @@ E-Mail-Adresse Geschäft
 Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
 
-83
+87
 
 510.911
 
 Militärische Organisation und Verwaltung
 
-Anhang 33b73
+Anhang 33b84
 (Art. 70g)
 
 Daten des HARAM
 
-73
-
 84
+
+88
 
 1.
 
@@ -4686,12 +4985,12 @@ Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 
 Militärische Informationssysteme. V
 
 510.911
-Anhang 33c74
+Anhang 33c85
 (Art. 70m)
 
 Daten des FABIS
 
-74
+85
 
 1.
 
@@ -4723,7 +5022,7 @@ Name, Vornamen, Geschäftsadresse, Geschäfts-E-Mail, Geschäftstelefonnummer de
 Eingefügt durch Anhang Ziff. 1 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
 (AS 2015 195).
 
-85
+89
 
 510.911
 
@@ -4775,12 +5074,13 @@ Gesundheit
 12. Kapital
 13. Versicherungen
 14. sanitätsdienstliche Daten
+
 über das Schadenereignis
 15. Angaben zum Schadensereignis
 16. Angaben zur Schadensbemessung
 17. Abklärungen von Sachverständigen
 
-86
+90
 
 Militärische Informationssysteme. V
 
@@ -4840,13 +5140,13 @@ Heimatkanton
 22. letztes Einrückungsdatum
 23. Daten nach den Anhängen 1–32, ausschliesslich während des Datenaustauschs nach Artikel 175 Buchstabe c MIG
 
-87
+91
 
 510.911
 
 Militärische Organisation und Verwaltung
 
-Anhang 35a75
+Anhang 35a86
 (Art. 72b)
 
 Daten des VT-FSPW
@@ -4899,9 +5199,9 @@ Dienststelle
 20. Langzeitabwesenheit
 21. Pensionierung, Austritt
 
-75
+86
 
-88
+92
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
 (AS 2011 3323).
@@ -4910,7 +5210,7 @@ Eingefügt durch Ziff. II Abs. 3 der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2
 
 Militärische Informationssysteme. V
 
-Anhang 35b76
+Anhang 35b87
 (Art. 72fbis Abs. 2)
 
 Daten des VVAdmin
@@ -4956,23 +5256,24 @@ Gradzusatz (i Gst/RKD/aD/Asg)
 13. Codierte Dienstbemerkung für medizinische Untauglichkeit oder Schiessuntauglichkeit (R-Flag)
 14. Mutationscode (Neuzugang/Löschung/Mutation)
 
-76
+87
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
 
-89
+93
 
 510.911
 
 Militärische Organisation und Verwaltung
 
-Anhang 35c77
+Anhang 35c88
 (Art. 72gter Abs. 5)
 
 Daten des PSN
-Daten über Stellungspflichtige, Angehörige der Armee (AdA), ehemalige AdA,
-militärisches Personal und Dritte, die eine Leihwaffe besitzen
+Daten über Stellungspflichtige, Angehörige der Armee (AdA),
+ehemalige AdA, militärisches Personal und Dritte, die eine Leihwaffe
+besitzen
 1
 
 Personalien
@@ -5007,12 +5308,11 @@ Administration
 3.10 Mahnung
 3.11 Abtretung an LBA
 3.12 Abtretung an Militärische Sicherheit
-77
+88
 
-90
+94
 
-Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2209).
+Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013 (AS 2013 2209). Bereinigt gemäss Ziff. II Abs. 3 der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2101).
 
 Militärische Informationssysteme. V
 
@@ -5057,6 +5357,7 @@ Waffe zu Eigentum
 7.2 Geändert von/am
 7.3 Material
 7.4 Waffennummer
+
 Daten über Stellungspflichtige, AdA, ehemalige AdA und militärisches
 Personal
 8
@@ -5066,7 +5367,7 @@ Administration
 8.1 Dienstbüchlein erhalten von
 8.2 Dienstbüchlein abgegeben an
 
-91
+95
 
 510.911
 9
@@ -5079,11 +5380,17 @@ Status nach Militärgesetz
 10 Dienstbemerkungen Katalog
 10.1 Dienstbemerkung Code
 10.2 Gültigkeitsdatum und -status
-11 Dienstbemerkungen Waffe
+11 Dienstbemerkungen und weitere Angaben zur Waffe
 11.1 Codierte Dienstbemerkung zur Waffe mit Datum und Befristung
 11.2 R-Flag: medizinische Untauglichkeit
 11.3 Code 91: vorsorgliche Abnahme der persönlichen Waffe oder Leihwaffe
 11.4 Code 90: definitive Abnahme (Entzug) der persönlichen Waffe oder Leihwaffe
+11.5 Zwecks Bekanntgabe an die Datenbank nach Artikel 32a Absatz 1 Buchstabe d WG gemäss den Artikeln 16 Absatz 3bis und 28 Absatz 2bis MIG:
+medizinische und andere Hinderungsgründe betreffend die Abgabe der persönlichen Waffe
+11.6 Zwecks Bekanntgabe an die Datenbank nach Artikel 32a Absatz 1 Buchstabe d WG gemäss den Artikeln 16 Absatz 3bis und 28 Absatz 2bis MIG:
+medizinische und andere Gründe für die Rücknahme, die Abnahme oder den
+Entzug der persönlichen Waffe
+11.7 Meldungen der Zentralstelle nach Artikel 32c Absatz 4 WG
 12 Waffenlos
 12.1 Gültig ab/bis
 12.2 Geändert von/am
@@ -5095,35 +5402,37 @@ Status nach Militärgesetz
 14 Weitere Daten
 14.1 Brillenträger/in
 14.2 Führerausweiskategorie
+
 Daten über AdA, ehemalige AdA und militärisches Personal
 15 Stammdaten
 15.1 Mutationscode des Datensatzes (Code Funktion/Ausbildung/Einheit)
 15.2 Einheitsnummer mit aktueller/letzter Einteilung
+96
+
+Militärische Informationssysteme. V
+
+510.911
+
 15.3 Funktion und Grad mit Gradzusatz
 15.4 Noch zu leistende Diensttage
 15.5 Spezialausbildung
 15.6 Auszeichnungen (maximal 10)
 15.7 Truppengattung
 15.8 Anrechenbare Diensttage
-
-92
-
-Militärische Informationssysteme. V
-
-510.911
-
 16 Dienstvormerk
 16.1 Einheit/Schule/Kurs
 16.2 Art des Dienstes
 16.3 Fremde Einheit
 16.4 Kontrolle Dienstpflicht
 16.5 Entlassungsdatum
+
 Daten über militärisches Personal
 17 Militärisches Personal
 17.1 Gültig ab/bis
 17.2 Geändert von/am
 17.3 Zusatzausbildung militärisches Personal
 17.4 Gutschein militärisches Personal
+
 Daten der Mitarbeiter und Mitarbeiterinnen
 18 Personalgewinnung
 18.1 Bewerbungsdossier
@@ -5139,18 +5448,17 @@ Daten der Mitarbeiter und Mitarbeiterinnen
 19.7 Bewilligungen
 19.8 Öffentliche Ämter und Nebenbeschäftigungen
 20 Personalhonorierung
-20.1 Lohn/Zulagen
-20.2 Spesen
-20.3 Prämien
-20.4 Lohnnebenleistungen/Vergünstigungen
-20.5 Familienergänzende Kinderbetreuung
-
-93
+97
 
 510.911
 
 Militärische Organisation und Verwaltung
 
+20.1 Lohn/Zulagen
+20.2 Spesen
+20.3 Prämien
+20.4 Lohnnebenleistungen/Vergünstigungen
+20.5 Familienergänzende Kinderbetreuung
 21 Sozialversicherungen
 21.1 Alters- und Hinterlassenenversicherung/Invalidenversicherung/Erwerbsersatzordnung/Arbeitslosenversicherung
 21.2 Schweizerische Unfallversicherungsanstalt/Unfallversicherung
@@ -5178,17 +5486,16 @@ Militärische Organisation und Verwaltung
 25 Austritt/Übertritt
 25.1 Kündigung Arbeitgeber
 25.2 Kündigung Arbeitnehmer
-25.3 Pensionierung
-25.4 Todesfall
-25.5 Austrittsformalitäten/Austrittsinterview
-25.6 Übertrittsformalitäten
-
-94
+98
 
 Militärische Informationssysteme. V
 
 510.911
 
+25.3 Pensionierung
+25.4 Todesfall
+25.5 Austrittsformalitäten/Austrittsinterview
+25.6 Übertrittsformalitäten
 26 Militärisches Personal
 26.1 Einteilung/Grad/Ausrüstung
 26.2 Militärische Prüfungs- und Testresultate
@@ -5202,13 +5509,106 @@ Militärische Informationssysteme. V
 27.4 Leihgaben
 27.5 Weitere relevante betriebliche Daten
 
-95
+99
 
 510.911
 
 Militärische Organisation und Verwaltung
 
-Anhang 35d78
+Anhang 35cbis89
+(Art. 72gocties)
+
+Daten des PSA
+Daten der Mitarbeiter und Mitarbeiterinnen
+1
+
+Personalgewinnung
+
+1.1 Anstellungsdaten* und -unterlagen
+2
+
+Personalführung
+
+2.1 Personaldaten und Daten zu Familie und Bezugspersonen*
+2.2 Arbeitszeit, Absenzen
+2.3 Leistungserfassung
+2.4 Personaleinsatz
+2.5 Bewilligungen
+2.6 Öffentliche Ämter und Nebenbeschäftigungen
+3
+
+Personalhonorierung
+
+3.1 Lohn/Zulagen*
+3.2 Spesen*
+3.3 Prämien*
+3.4 Lohnnebenleistungen/Vergünstigungen*
+3.5 Familienergänzende Kinderbetreuung*
+4
+
+Sozialversicherungen
+
+4.1 Alters- und Hinterlassenenversicherung/Invalidenversicherung/Erwerbsersatzordnung/Arbeitslosenversicherung*
+4.2 Schweizerische Unfallversicherungsanstalt/Unfallversicherung*
+4.3 Familienzulagen*
+4.4 Militärversicherung*
+5
+
+Personalentwicklung
+
+5.1 Aus- und Weiterbildung
+6
+
+Austritt/Übertritt
+
+6.1 Kündigung Arbeitgeber/Arbeitgeberin*
+
+89
+
+100
+
+Eingefügt durch Ziff. II Abs. 1 der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+
+Militärische Informationssysteme. V
+
+510.911
+
+6.2 Kündigung Arbeitnehmer/Arbeitnehmerin*
+6.3 Pensionierung*
+6.4 Todesfall*
+6.5 Austrittsformalitäten
+6.6 Übertrittsformalitäten
+7
+
+Militärisches Personal
+
+7.1 Einteilung*/Grad*/Ausrüstung
+7.2 Vorruhestand*
+7.3 Zeitmilitär: betriebliche Funktion*
+8
+
+Betriebliche Daten
+
+8.1 Organisation der Gruppe Verteidigung/Stellenplan*
+8.2 Organisatorische Zuordnung*
+8.3 Zeit- und Leistungswirtschaft
+8.4 Leihgaben
+8.5 Weitere relevante betriebliche Daten*
+9
+
+Sonstige Daten
+
+9.1 Von der betreffenden Person freiwillig gemeldete Daten
+* aus BV-PLUS bezogene Daten
+
+101
+
+510.911
+
+Militärische Organisation und Verwaltung
+
+Anhang 35d90
 (Art. 72hbis)
 
 Daten der Hilfsdatensammlungen
@@ -5263,9 +5663,9 @@ Korrespondenz-, Notfall- und E-Mailadresse
 22. Inventar, Bestellungen, Reservationen, Ausleihen
 23. Ressourcenbeschreibung (Fahrzeuge, Materialien, Räume, Geräte)
 
-78
+90
 
-96
+102
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
@@ -5274,7 +5674,7 @@ Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 
 
 Militärische Informationssysteme. V
 
-Anhang 35e79
+Anhang 35e91
 (Art. 72ibis)
 
 Daten des Informationssystems historisches Armeematerial
@@ -5321,32 +5721,132 @@ des oder der Sicherheitsbeauftragten
 11. Name, Vorname, Adresse, Telefon- und Faxnummer, E-Mail-Adresse und
 Bewilligungsnummer des oder der Strahlenschutzsachverständigen
 12. Sicherheitseinrichtungen zum Schutz vor Zerstörung und Diebstahl
+
 Daten über Leihgaben, Schenkungen, Auflagen und Bewilligungen
 13. Materialart, -typ, Seriennummer und Hersteller/in
 14. Vertrag über die Leihgabe oder Schenkung
 15. Verzeichnis der Leihgaben und Schenkungen
 16. Verpflichtungen, Auflagen und Bewilligungen
 
-79
+91
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
 
-97
+103
 
 510.911
 
 Militärische Organisation und Verwaltung
 
+Anhang 35f92
+(Art. 72jter)
+
+Daten des PSB
+Daten folgender Informationstypen des BV-PLUS gemäss Anhang 1 der Verordnung vom 26. Oktober 201193 über den Schutz von Personendaten des Bundespersonals werden im PSB bearbeitet und aus BV-PLUS bezogen:
+–
+
+Personalmassnahmen
+
+–
+
+Organisatorische Zuordnung
+
+–
+
+Daten zur Person
+
+–
+
+Abrechnungsstatus
+
+–
+
+Anschriften
+
+–
+
+Bankverbindungen
+
+–
+
+Reiseprivilegien
+
+–
+
+Familie/Bezugsperson
+
+–
+
+Betriebsinterne Daten
+
+–
+
+Betriebliche Funktionen
+
+–
+
+Datumsangaben
+
+–
+
+Wehr-/Zivildienst
+
+–
+
+Vorschlagswerte Arbeitszeitblatt
+
+–
+
+Objekt (Org-Einheit, Planstelle)
+
+–
+
+Objekt (Stelle)
+
+–
+
+Verknüpfung Objekt Org-Einheit, Planstelle, Stellen, Person, Kostenstelle
+
+–
+
+Verbale Beschreibung (Org-Einheit, Planstelle, Trainingstyp)
+
+–
+
+Vakanz (Planstelle)
+
+–
+
+Mitarbeitergruppe/-kreis (Planstelle)
+
+92
+93
+
+104
+
+Eingefügt durch Ziff. II Abs. 1 der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2101).
+SR 172.220.111.4
+
+Militärische Informationssysteme. V
+
+510.911
 Anhang 36
 (Art. 77)
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-…80
+…94
 
-80
-
-98
+94
 
 Die Änderungen können unter AS 2009 6667 konsultiert werden.
+
+105
+
+510.911
+
+106
+
+Militärische Organisation und Verwaltung
