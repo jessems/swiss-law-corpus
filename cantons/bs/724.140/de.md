@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.140"
 title: "Verordnung über die Inanspruchnahme der Allmend"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/15010/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/15011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3559"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Allmendverordnung
 
 Verordnung über die Inanspruchnahme der Allmend
 (Allmendverordnung)
-Vom 4. August 2009 (Stand 1. Januar 2014)
+Vom 4. August 2009 (Stand 1. Juli 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Inanspruchnahme der Allmend
 durch die Verwaltung und durch Private vom 24. März 1927 1) und auf
@@ -226,7 +226,8 @@ kann das Tiefbauamt eine Verlängerung der Frist für eine mitwirkende Behörde 
 d) Fristüberschreitung
 
 Werden Bearbeitungsfristen nicht eingehalten, kann das Tiefbauamt
-die säumige Behörde nochmals zur Stellungnahme aufbieten oder andere Behörden oder Sachverständige mit den Beurteilungen beauftragen, die es für seinen Entscheid braucht.
+die säumige Behörde nochmals zur Stellungnahme aufbieten oder
+andere Behörden oder Sachverständige mit den Beurteilungen beauftragen, die es für seinen Entscheid braucht.
 1
 
 § 18.
@@ -412,10 +413,9 @@ Massnahmen:
 a)
 Ersatzvornahme durch das Tiefbauamt selbst oder durch beauftragte Dritte auf Kosten der säumigen oder verhinderten
 Pflichtigen. Die Kosten sind durch besondere Verfügung festzusetzen.
-b)
-Verzeigungen wegen Widerhandlung gegen § 56 Übertretungsstrafgesetz Basel-Stadt nach den Vorschriften der Strafprozessordnung 5).
-c)
-Verzeigung wegen Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung anwendbar ist.
+b) 5) Überweisung mit Antrag an die Staatsanwaltschaft wegen Widerhandlung gegen § 56 Übertretungsstrafgesetz.
+c) 6) Überweisung mit Antrag an die Staatsanwaltschaft wegen
+Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung anwendbar ist.
 2
 Bevor das Tiefbauamt zu Zwangsmitteln greift, droht es sie den
 Pflichtigen an und räumt ihnen eine angemessene Erfüllungsfrist ein.
@@ -425,7 +425,7 @@ und die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im
 Verzug ist.
 1
 
-§ 33a. 6)
+§ 33a. 7)
 Das zuständige Vollzugsorgan kann unrechtmässig auf Allmend angebrachte Plakate ohne vorgängige Androhung und Einräumung einer Erfüllungsfrist entfernen, bzw. ihre Entfernung veranlassen.
 2
 Die Kosten für die Entfernung werden der Verursacherin oder dem
@@ -442,11 +442,12 @@ IX. Vorschriften über Arbeiten in der Allmend
 Für die Vornahme der Grabarbeiten in der Allmend und die Wiederherstellung aufgebrochener Strassen, Trottoirs, Plätze und Promenaden erlässt das Bau- und Verkehrsdepartement besondere Vorschriften.
 1
 
-§ 33 Abs. 1 lit. b: Diese O ist aufgehoben. Massgebend sind jetzt die StPO
-vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
-6)
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+7)
 § 33a eingefügt durch RRB vom 4. 5. 2010 (wirksam seit 9. 5. 2010).
 5)
+6)
 
 9
 
