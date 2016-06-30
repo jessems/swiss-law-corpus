@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "292.110"
 title: "Verordnung zum Notariatsgesetz des Kantons Basel-Stadt"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/292.110/versions/2260/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/292.110/versions/3874/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4649"
 format: "lexwork"
 ---
@@ -15,15 +15,15 @@ Verordnung zum Notariatsgesetz des Kantons Basel-Stadt
 
 (Notariatsverordnung, NoVo)
 
-Vom 18. Dezember 2007 (Stand 1. Januar 2011)
+Vom 18. Dezember 2007 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 5 Abs. 3, § 13 Abs. 2, § 14, § 38 Abs. 2, § 56 Abs. 3 und § 57 Abs. 1 des Notariatsgesetzes des Kantons Basel-Stadt vom 18. Januar 2006[^1] und auf Antrag der Justizkommission,
+gestützt auf § 5a Abs. 2, § 13 Abs. 2, § 14, § 38 Abs. 2, § 56 Abs. 3 und § 57 Abs. 1 des Notariatsgesetzes des Kantons Basel-Stadt vom 18. Januar 2006[^1] und auf Antrag der Justizkommission, \*
 
 beschliesst:
 
-# I. Notariatsprüfung (§§ 3–5 Notariatsgesetz)
+# I. Notariatsprüfung (§§ 3–5a Notariatsgesetz) \*
 
 ###### § 1 Gegenstand und Ablauf der Prüfung
 
@@ -81,7 +81,7 @@ beschliesst:
 
 <sup>2</sup> Wird für die Notarin oder den Notar ein Zustand der Unvereinbarkeit erkennbar, so hat sie oder er innert angemessener Frist entweder für die notwendigen Änderungen beim betreffenden Unternehmen zu sorgen oder sich aus der betreffenden Funktion zurückzuziehen.
 
-<sup>3</sup> Die Justizkommission prüft die Einhaltung dieser Vorschrift im Rahmen der periodischen Prüfungen bei den Notarinnen und Notaren (§ 14 Abs. 1 Notariatsgesetz), oder wenn sie Kenntnis von Umständen erhält, welche auf einen Verstoss gegen diese Vorschrift hindeuten. Gegebenenfalls ergreift sie disziplinarische Massnahmen. Die Gültigkeit der gefertigten Urkunden wird durch die Missachtung der Vorschrift nicht berührt.
+<sup>3</sup> Die Notariatsaufsichtskommission prüft die Einhaltung dieser Vorschrift im Rahmen der periodischen Prüfungen bei den Notarinnen und Notaren (§ 14 Abs. 3 Notariatsgesetz), oder wenn sie Kenntnis von Umständen erhält, welche auf einen Verstoss gegen diese Vorschrift hindeuten. Gegebenenfalls ergreift sie disziplinarische Massnahmen. Die Gültigkeit der gefertigten Urkunden wird durch die Missachtung der Vorschrift nicht berührt. \*
 
 # III. Notariatssiegel (§ 13 Notariatsgesetz)
 
@@ -157,7 +157,7 @@ beschliesst:
 <sup>1</sup> Alle notariellen Akte, d.h. alle öffentlichen Urkunden, Leistungsaufforderungen gemäss Art. 350 Abs. 1 ZPO, Bescheinigungen gemäss Art. 57 Abs. 4 LugÜ[^4] und Beglaubigungen, sind in einem der folgenden chronologischen Register einzutragen:
 
 - a) allgemeines Register (für alle Akte, die nicht unter b. oder c. fallen);
-- b) Erbrechts- und Güterrechtsregister (für Ehe- und Vermögensverträge, öffentliche letztwillige Verfügungen und Erbverträge);
+- b) \* Erbrechts- und Güterrechtsregister (für Ehe- und Vermögensverträge, öffentliche letztwillige Verfügungen und Vorsorgeaufträge sowie Erbverträge);
 - c) Beglaubigungsregister.
 
 <sup>2</sup> Auf jedem Akt ist dessen Zuordnung zum einschlägigen Register und die Registernummer anzugeben.
@@ -237,7 +237,7 @@ zu inventarisieren und mitsamt einem Exemplar des Inventars dem Staatsarchiv abz
 
 ###### § 24
 
-<sup>1</sup> Die Gebühren, die die Justizkommission für die gemäss § 57 Abs. 3 und 4 des Notariatsgesetzes vorzunehmenden Beurteilungen von Streitigkeiten über tarifarische und nicht-tarifarische Bemühungen erhebt, richten sich nach den Bestimmungen der Verordnung vom 20. Juni 1972 zum Gesetz über die Verwaltungsgebühren.
+<sup>1</sup> Die Gebühren, die die Notariatsaufsichtskommission für die gemäss § 57 Abs. 3 und 4 des Notariatsgesetzes vorzunehmenden Beurteilungen von Streitigkeiten über tarifarische und nicht-tarifarische Bemühungen erhebt, richten sich nach den Bestimmungen der Verordnung vom 20. Juni 1972 zum Gesetz über die Verwaltungsgebühren. \*
 
 # VII<sup>bis</sup>. Zuständigkeit \*
 
@@ -276,24 +276,34 @@ KB 22.12.2007
 | 06.12.2011 | 01.01.2011 | § 19 | totalrevidiert | - |
 | 06.12.2011 | 01.01.2011 | § 20 | Titel geändert | - |
 | 06.12.2011 | 01.01.2011 | § 21 | Titel geändert | - |
+| 28.06.2016 | 01.07.2016 | Ingress | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | Titel I. | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 9 Abs. 3 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 16 Abs. 1, lit. b) | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 24 Abs. 1 | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.2007 | 01.01.2008 | Erstfassung | KB 22.12.2007 |
+| Ingress | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| Titel I. | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 7 Abs. 1 | 20.01.2009 | 03.12.2009 | aufgehoben | - |
+| § 9 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 16 | 06.12.2011 | 01.01.2011 | totalrevidiert | - |
+| § 16 Abs. 1, lit. b) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 17 | 06.12.2011 | 01.01.2011 | totalrevidiert | - |
 | § 18 | 06.12.2011 | 01.01.2011 | totalrevidiert | - |
 | § 19 | 06.12.2011 | 01.01.2011 | totalrevidiert | - |
 | § 20 | 06.12.2011 | 01.01.2011 | Titel geändert | - |
 | § 21 | 06.12.2011 | 01.01.2011 | Titel geändert | - |
 | § 21 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 24 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | Titel VII<sup>bis</sup>. | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 24a | 09.12.2008 | 01.01.2009 | eingefügt | - |
 
-[^1]: SG 292.100.
+[^1]: SG 292.100
 [^2]: § 5 Abs. 4: Datum redaktionell berichtigt.
 [^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
 [^4]: § 16 Abs. 1: Übereinkommen über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen, LugÜ) vom 30. 10. 2007 (SR 0.275.12).
