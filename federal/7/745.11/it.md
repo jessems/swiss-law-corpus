@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Ordinanza del 4 novembre 2009 sul trasporto di viaggiatori (OTV)"
 short: "OTV"
 lang: "it"
-version: "2016-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20160405/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20160405-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasporto di viaggiatori
 745.11
 
 (OTV)
-del 4 novembre 2009 (Stato 5 aprile 2016)
+del 4 novembre 2009 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20a capoverso 6 e 63 capoverso 1 della legge federale del
@@ -1368,13 +1368,8 @@ Bagagli a mano esclusi
 
 1 Non possono essere portati come bagagli a mano:
 
-a.
-
-le materie e gli oggetti il cui trasporto è vietato, in particolare in base
-all’ordinanza del 29 novembre 200226 concernente il trasporto di merci pericolose su strada (SDR) oppure alle disposizioni d’esecuzione emanate dal
-DATEC in virtù dell’articolo 1 dell’ordinanza del 4 novembre 200927 sul
-trasporto di merci (OTM);
-
+a.26 le materie e gli oggetti il cui trasporto è vietato, in particolare in base
+all’ordinanza del 29 novembre 200227 concernente il trasporto di merci pericolose su strada (SDR);
 b.
 
 le cose che non soddisfano le disposizioni tariffali su massa, dimensioni e
@@ -1403,12 +1398,8 @@ Bagagli esclusi dal trasporto nel traffico concessionario
 
 1 Non possono essere inviati come bagagli:
 
-a.
-
-le materie e gli oggetti il cui trasporto è vietato, in particolare in base alla
-SDR28 oppure alle disposizioni d’esecuzione emanate dal DATEC in virtù
-dell’articolo 1 OTM29;
-
+a. 28 le materie e gli oggetti il cui trasporto è vietato, in particolare in base alla
+SDR29;
 b.
 
 le cose che non soddisfano le disposizioni tariffali su massa, dimensioni e
@@ -1427,10 +1418,12 @@ ispezionare i bagagli.
 28
 29
 
+Nuovo testo giusta il n. II 7 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in
+vigore dal 1° lug. 2016 (RU 2016 1859).
 RS 741.621
-RS 742.411
+Nuovo testo giusta il n. II 7 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in
+vigore dal 1° lug. 2016 (RU 2016 1859).
 RS 741.621
-RS 742.411
 
 19
 
@@ -1783,7 +1776,7 @@ in caso di mancato adempimento, saranno disposte sanzioni amministrative.
 24
 
 [RU 2000 2103, 2006 4705 II 68, 2011 4573 art. 2 lett. b 4575. RU 2015 215 art. 59. n.
-2]. Vedi ora l'o del 17 dic. 2014 concernente le inchieste sulla sicurezza in caso di eventi
+2]. Vedi ora l’o del 17 dic. 2014 concernente le inchieste sulla sicurezza in caso di eventi
 imprevisti nei trasporti (RS 742.161).
 
 Trasporto di viaggiatori. O
