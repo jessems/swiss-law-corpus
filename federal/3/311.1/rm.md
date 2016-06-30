@@ -4,21 +4,22 @@ sr: "311.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG)"
 lang: "rm"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20160101-rm-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20160701/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20160701-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 311.1
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
-La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
+Confederaziun, numnadamain en la correspundenza cun persunas da lingua
+rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant
+nagina validitad legala.
 
 Lescha federala
 davart il dretg penal per giuvenils
 (Dretg penal per giuvenils, DPG)
-dals 20 da zercladur 2003 (versiun dal 1. da schaner 2016)
+dals 20 da zercladur 2003 (versiun dal 1. da fanadur 2016)
 
-Attenziun: Las midadas per ils 1.7.2016 n’èn betg anc integradas.
 Attenziun: Las midadas per ils 1.1.2018 n’èn betg anc integradas.
 
 L’Assamblea federala da la Confederaziun svizra,
@@ -54,24 +55,6 @@ b.
 
 ils artitgels 47, 48 e 51 (fixaziun dal chasti);
 
-CULF 2006 3545
-1
-CS 101
-2
-Fegl uffizial federal 1999 1979
-3
-CS 311.0
-4
-Abolì tras la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da mars
-2009, en vigur dapi il 1. da schaner 2011 (CULF 2010 1573; Fegl uffizial federal
-2006 1085, 2008 3121)
-
-1
-
-311.1
-
-Cudesch penal svizzer
-
 c.
 
 lʼartitgel 56 alineas 2, 5 e 6 sco er lʼartitgel 56a (princips en connex cun
@@ -80,6 +63,23 @@ mesiras);
 d.
 
 ils artitgels 69–73 (confiscaziun ed utilisaziun a favur dal donnegià);
+
+AS 2006 3545
+1
+SR 101
+2
+BBl 1999 1979
+3
+SR 311.0
+4
+Abolì tras la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da mars
+2009, en vigur dapi il 1. da schaner 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+
+1
+
+311.1
+
+Cudesch penal svizzer
 
 e.
 
@@ -132,7 +132,13 @@ venil.
 2 A las relaziuns da vita e da famiglia dal giuvenil sco er al svilup da sia persunalitad
 
 sto vegnir dada attenziun particulara.
+Art. 3
 
+Champ dʼapplicaziun persunal
+
+1 Questa lescha vala per persunas che han commess in malfatg chastiabel tranter il
+
+10avel ed il 18avel onn da vegliadetgna cumplenì.
 5
 
 6
@@ -144,29 +150,22 @@ sto vegnir dada attenziun particulara.
 
 2
 
-Integrà tras la cifra I 2 da la LF dals 26 da settember 2014 davart il dretg da la victima
-da survegnir infurmaziuns, en vigur dapi il 1. da schaner 2016 (CULF 2015 1623;
-Fegl uffizial federal 2014 889 913)
-Versiun tenor la cifra I 2 da la LF dals 15 da zercladur 2012 (nunsurannaziun da malfatgs
-sexuals e pornografics cunter uffants avant la pubertad), en vigur dapi il 1. da schaner
-2013 (CULF 2012 5951; Fegl uffizial federal 2011 5977)
-CULF 2009 6103
-Versiun tenor la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da
-mars 2009, en vigur dapi il 1. da schaner 2011 (CULF 2010 1573; Fegl uffizial federal
-2006 1085, 2008 3121)
-CS 311.0 a la fin
+Integrà tras la cifra I 2 da la LF dals 26 da settember 2014 davart il dretg da la victima da
+survegnir infurmaziuns, en vigur dapi il 1. da schaner 2016 (AS 2015 1623; BBl 2014 889
+913).
+Versiun tenor la cifra I 2 da la LF dals 15 da zercladur 2012 (Nunsurannaziun da malfatgs
+sexuals e pornografics cunter uffants avant la pubertad), en vigur dapi il
+1. da schaner 2013 (AS 2012 5951; BBl 2011 5977).
+AS 2009 6103
+Versiun tenor la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals
+20 da mars 2009, en vigur dapi il 1. da schaner 2011 (AS 2010 1573; BBl 2006 1085,
+2008 3121).
+SR 311.0 a la fin
 
 Dretg penal per giuvenils
 
-Art. 3
-
 311.1
 
-Champ dʼapplicaziun persunal
-
-1 Questa lescha vala per persunas che han commess in malfatg chastiabel tranter il
-
-10avel ed il 18avel onn da vegliadetgna cumplenì.
 2 Schʼi ston vegnir giuditgads il medem mument in malfatg commess avant ed in
 
 suenter la cumplenida dal 18avel onn da vegliadetgna, è applitgabel mo il CP10 areguard ils chastis. Quai vala er per il chasti supplementar (art. 49 al. 2 CP) che sto
@@ -205,31 +204,28 @@ Scleriment da las relaziuns persunalas, observaziun ed expertisa
 protecziun u dʼin chasti, sclerescha lʼautoritad cumpetenta las relaziuns persunalas
 dal giuvenil, en spezial areguard la famiglia, lʼeducaziun, la scola e la professiun.
 Per quest intent po ella er ordinar inʼobservaziun ambulanta u staziunara.
-
+2 Lʼincumbensa da far il scleriment po vegnir surdada ad ina persuna u ad in post
+che garantescha ina realisaziun professiunala.
+3 Schʼi dat motivs serius da dubitar da la sanadad fisica u psichica dal giuvenil u
+schʼi para inditgà da plazzar il giuvenil en ina instituziun averta per tractar in disturbi psichic u dʼal plazzar en ina instituziun serrada, ordinescha lʼautoritad cumpetenta
+inʼexpertisa medicinala u psicologica.
 10
 11
 
 12
 
-CS 311.0
-Dapi lʼentrada en vigur da la LF dals 19 da december 2008 (protecziun da creschids, dretg
-da persunas e dretg dals uffants; CULF 2011 725) il 1. da schaner 2013: autoritad per la
-protecziun dʼuffants
+SR 311.0
+Dapi lʼentrada en vigur da la LF dals 19 da december 2008 (Protecziun da creschids,
+dretg da persunas e dretg dals uffants; AS 2011 725) il 1. da schaner 2013: autoritad per
+la protecziun dʼuffants.
 Abolì tras la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da mars
-2009, en vigur dapi il 1. da schaner 2011 (CULF 2010 1573; Fegl uffizial federal
-2006 1085, 2008 3121)
+2009, en vigur dapi il 1. da schaner 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
 
 3
 
 311.1
 
 Cudesch penal svizzer
-
-2 Lʼincumbensa da far il scleriment po vegnir surdada ad ina persuna u ad in post
-che garantescha ina realisaziun professiunala.
-3 Schʼi dat motivs serius da dubitar da la sanadad fisica u psichica dal giuvenil u
-schʼi para inditgà da plazzar il giuvenil en ina instituziun averta per tractar in disturbi psichic u dʼal plazzar en ina instituziun serrada, ordinescha lʼautoritad cumpetenta
-inʼexpertisa medicinala u psicologica.
 
 3. chapitel
 1. secziun
@@ -276,17 +272,7 @@ Lʼautoritad giuditganta po dar directivas als geniturs.
 3 Suenter chʼil giuvenil è daventà maioren13, po la surveglianza vegnir ordinada mo
 cun ses consentiment.
 
-13
-
-4
-
-Questa adattaziun na concerna betg il text rumantsch
-
-Dretg penal per giuvenils
-
 Art. 13
-
-311.1
 
 Assistenza persunala
 
@@ -297,6 +283,17 @@ ditganta ina persuna adattada che sustegna ils geniturs en lur incumbensa dʼedu
 
 tschertas cumpetenzas areguard lʼeducaziun, il tractament e la scolaziun dal giuvenil
 e restrenscher correspundentamain la tgira genituriala. En divergenza da lʼartitgel
+
+13
+
+4
+
+Questa adattaziun na concerna betg il text rumantsch.
+
+Dretg penal per giuvenils
+
+311.1
+
 323 alinea 1 dal Cudesch civil (CCS)14 po lʼautoritad giuditganta surdar a questa
 persuna er lʼadministraziun da las entradas da gudogn dal giuvenil.
 3 Schʼil giuvenil è sut avugà, na dastga vegnir ordinada nagina assistenza persunala.
@@ -339,23 +336,25 @@ quai è necessari per evitar chʼil giuvenil pericliteschia grevamain terzas per
 u avant che al plazzar en ina instituziun serrada, ordinescha lʼautoritad giuditganta
 inʼexpertisa medicinala u psicologica, nun che quella saja gia vegnida fatga sin basa
 da lʼartitgel 9 alinea 3.
+4 Schʼil giuvenil è sut avugà, communitgescha lʼautoritad giuditganta a lʼautoritad
+tutelara16 chʼella haja ordinà in plazzament.
 
 14
 15
+16
 
-CS 210
-Questa adattaziun na concerna betg il text rumantsch
+SR 210
+Questa adattaziun na concerna betg il text rumantsch.
+Dapi lʼentrada en vigur da la LF dals 19 da december 2008 (Protecziun da creschids,
+dretg da persunas e dretg dals uffants; AS 2011 725) il 1. da schaner 2013: autoritad per
+la protecziun dʼuffants.
 
 5
 
 311.1
+Art. 16
 
 Cudesch penal svizzer
-
-4 Schʼil giuvenil è sut avugà, communitgescha lʼautoritad giuditganta a lʼautoritad
-tutelara16 chʼella haja ordinà in plazzament.
-
-Art. 16
 
 b. Execuziun
 
@@ -393,40 +392,33 @@ Disposiziuns cuminaivlas per lʼexecuziun da las mesiras
 1 Lʼautoritad executiva fixescha, tgi che vegn incumbensà cun lʼexecuziun dal trac-
 
 tament ambulant e dal plazzament.
-
-16
-
-17
-18
-19
-
-20
-
-6
-
-Dapi lʼentrada en vigur da la LF dals 19 da december 2008 (protecziun da creschids, dretg
-da persunas e dretg dals uffants; CULF 2011 725) il 1. da schaner 2013: autoritad per la
-protecziun dʼuffants
-CS 210
-CS 311.0
-Integrà tras la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da mars
-2009, en vigur dapi il 1. da schaner 2011 (CULF 2010 1573; Fegl uffizial federal
-2006 1085, 2008 3121)
-Integrà tras la cifra I 3 da la LF dals 13 da december 2013 davart il scumond
-dʼactivitad e davart il scumond da contact e dʼareal, en vigur dapi il 1. da schaner 2015
-(CULF 2014 2055; Fegl uffizial federal 2012 8819)
-
-Dretg penal per giuvenils
-
-311.1
-
 2 Ella surveglia lʼexecuziun da tut las mesiras. Ella decretescha las directivas neces-
 
 sarias e fixescha, quant savens chʼi sto vegnir rapportà ad ella.
 3 Exequind las mesiras stoi vegnir procurà chʼil giuvenil survegnia ina instrucziun ed
 
 ina scolaziun adequata.
+
+17
+18
+19
+20
+
+6
+
+SR 210
+SR 311.0
+Integrà tras la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da mars
+2009, en vigur dapi il 1. da schaner 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+Integrà tras la cifra I 3 da la LF dals 13 da december 2013 davart il scumond dʼactivitad
+e davart il scumond da contact e dʼareal, en vigur dapi il 1. da schaner 2015
+(AS 2014 2055; BBl 2012 8819).
+
+Dretg penal per giuvenils
+
 Art. 18
+
+311.1
 
 Midada da las mesiras
 
@@ -445,18 +437,18 @@ Terminaziun da las mesiras
 
 abolida. Ella abolescha la mesira, sche ses intent è cuntanschì u schʼigl è cler chʼella
 nʼha pli nagins effects educativs u terapeutics.
-2 Tut las mesiras fineschan cun la cumplenida dal 22avel onn da vegliadetgna.
+2 Tut las mesiras fineschan cun la cumplenida dal 25avel onn da vegliadetgna.21
 3 Sche la terminaziun dʼina mesira da protecziun è colliada cun dischavantatgs gra-
 
 vants per la persuna pertutgada sezza u per la segirezza da terzas persunas e sche
 quests dischavantatgs na pon betg vegnir evitads autramain, dumonda lʼautoritad
-executiva a temp lʼordinaziun da mesiras tutelaras21 adattadas.
+executiva a temp lʼordinaziun da mesiras tutelaras22 adattadas.
 4 Sche lʼaboliziun dʼin scumond tenor lʼartitgel 16a signifitga dischavantatgs gravants
 
 per la segirezza da terzas persunas, dumonda lʼautoritad executiva a temp la dretgira
-al domicil dal giuvenil dʼexaminar, sche las premissas per in scumond tenor ils artitgels 67 u 67b CP22 èn ademplidas. Sche quai è il cas, vegn ordinà in scumond tenor
+al domicil dal giuvenil dʼexaminar, sche las premissas per in scumond tenor ils artitgels 67 u 67b CP23 èn ademplidas. Sche quai è il cas, vegn ordinà in scumond tenor
 il dretg da la protecziun da creschids. Sche las premissas per in scumond tenor lʼartitgel 67 alineas 3 u 4 CP èn ademplidas, fixescha la dretgira in termin tranter 1 e 10
-onns.23
+onns.24
 Art. 20
 
 Collavuraziun tranter lʼautoritad civila e lʼautoritad penala per
@@ -466,27 +458,8 @@ giuvenils
 
 a.
 
-21
-
-22
-23
-
 dumandar lʼautoritad civila dʼordinar, midar u abolir mesiras, per las qualas
 ella nʼè betg cumpetenta;
-
-Dapi lʼentrada en vigur da la LF dals 19 da december 2008 (protecziun da creschids,
-dretg da persunas e dretg dals uffants; CULF 2011 725) il 1. da schaner 2013: mesiras
-per la protecziun da lʼuffant
-CS 311.0
-Integrà tras la cifra I 3 da la LF dals 13 da december 2013 davart il scumond
-dʼactivitad e davart il scumond da contact e dʼareal, en vigur dapi il 1. da schaner 2015
-(CULF 2014 2055; Fegl uffizial federal 2012 8819)
-
-7
-
-311.1
-
-Cudesch penal svizzer
 
 b.
 
@@ -495,6 +468,28 @@ represchentant legal.
 
 2 Lʼautoritad penala per giuvenils po surdar a lʼautoritad civila la cumpetenza dʼordinar mesiras da protecziun, sche motivs impurtants giustifitgeschan quai, en spezial
 sche:
+
+21
+22
+
+23
+24
+
+Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da zercladur 2015 (Midadas dal
+dretg da sancziuns), en vigur dapi il 1. da fanadur 2016 (AS 2016 1249; BBl 2012 4721).
+Dapi lʼentrada en vigur da la LF dals 19 da december 2008 (Protecziun da creschids,
+dretg da persunas e dretg dals uffants; AS 2011 725) il 1. da schaner 2013: mesiras per la
+protecziun da lʼuffant.
+SR 311.0
+Integrà tras la cifra I 3 da la LF dals 13 da december 2013 davart il scumond dʼactivitad
+e davart il scumond da contact e dʼareal, en vigur dapi il 1. da schaner 2015
+(AS 2014 2055; BBl 2012 8819).
+
+7
+
+311.1
+
+Cudesch penal svizzer
 
 a.
 
@@ -559,16 +554,20 @@ penala è minim.
 2 Dʼin chasti poi plinavant vegnir desistì, schʼil stadi ester, nua chʼil giuvenil ha sia
 dimora ordinaria, ha gia instradà ina procedura u è sa declerà pront dʼinstradar ina
 tala pervia dal malfatg dal giuvenil.
+3 …25
+
+25
 
 8
 
+Abolì tras la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da mars
+2009, en vigur dapi il 1. da schaner 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+
 Dretg penal per giuvenils
 
-311.1
-
-3 …24
-
 Art. 22
+
+311.1
 
 Reprimanda
 
@@ -609,8 +608,6 @@ dʼina persuna designada da tala.
 6 Sche lʼadmoniziun nʼha nagin success e schʼil giuvenil ha cumplenì il 15avel onn
 da vegliadetgna il mument chʼel ha commess il malfatg, transfurma lʼautoritad giuditganta:
 
-24
-
 a.
 
 ina prestaziun da fin 10 dis en ina multa;
@@ -619,16 +616,6 @@ b.
 
 ina prestaziun da passa 10 dis en ina multa u en ina detenziun; la detenziun
 na dastga betg durar pli ditg che la prestaziun transfurmada.
-
-Abolì tras la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da mars
-2009, en vigur dapi il 1. da schaner 2011 (CULF 2010 1573; Fegl uffizial federal
-2006 1085, 2008 3121)
-
-9
-
-311.1
-
-Cudesch penal svizzer
 
 Art. 24
 
@@ -639,6 +626,13 @@ Multa
 mess il malfatg, po vegnir chastià cun ina multa. Quella importa maximalmain 2000
 francs. Ella sto vegnir fixada resguardond las relaziuns persunalas dal giuvenil.
 2 Lʼautoritad executiva fixescha il termin da pajament; ella po conceder prolungaziuns dal termin e pajaments en ratas.
+
+9
+
+311.1
+
+Cudesch penal svizzer
+
 3 Sin dumonda dal giuvenil po lʼautoritad executiva transfurmar la multa dal tutta-
 
 fatg u per part en ina prestaziun persunala, nun che la multa saja vegnida pronunziada empè dʼina prestaziun persunala betg furnida.
@@ -667,7 +661,7 @@ prevesa in chasti da detenziun dʼalmain 3 onns;
 
 b.
 
-ha commess in malfatg tenor ils artitgels 122, 140 cifra 3 u 184 CP25 ed ha
+ha commess in malfatg tenor ils artitgels 122, 140 cifra 3 u 184 CP26 ed ha
 agì cun particularmain paucs scrupels, en spezial schʼil motiv dal giuvenil,
 lʼintent dal malfatg u la maniera co chʼel lʼha commess, mussan ina mentalitad spezialmain condemnabla.
 
@@ -684,33 +678,33 @@ c. Execuziun
 
 1 La detenziun da fin 1 onn po vegnir exequida en furma da la mesa-praschunia
 
-(art. 77b CP26). La detenziun da fin 1 mais po vegnir exequida ubain a dis (art. 79
+(art. 77b CP27). La detenziun da fin 1 mais po vegnir exequida ubain a dis (art. 79
 al. 2 CP) ubain en furma da la mesa-praschunia.
-25
+2 La detenziun sto vegnir exequida en ina instituziun per giuvenils, nua che mintga
+
+giuvenil survegn in sustegn educativ tenor sia persunalitad e vegn en spezial preparà
+per lʼintegraziun sociala suenter la relaschada.
+3 Lʼinstituziun sto esser adattada per promover il svilup da la persunalitad dal giuvenil. Schʼi nʼè betg pussaivel dad ir a scola, da far in emprendissadi u dad ir a lavurar
+
 26
+27
 
 10
 
-CS 311.0
-CS 311.0
+SR 311.0
+SR 311.0
 
 Dretg penal per giuvenils
 
 311.1
 
-2 La detenziun sto vegnir exequida en ina instituziun per giuvenils, nua che mintga
-
-giuvenil survegn in sustegn educativ tenor sia persunalitad e vegn en spezial preparà
-per lʼintegraziun sociala suenter la relaschada.
-
-3 Lʼinstituziun sto esser adattada per promover il svilup da la persunalitad dal giuvenil. Schʼi nʼè betg pussaivel dad ir a scola, da far in emprendissadi u dad ir a lavurar
 ordaifer lʼinstituziun, sto il giuvenil avair la pussaivladad en lʼinstituziun sezza da
 cumenzar, cuntinuar u terminar ina scolaziun u inʼactivitad da gudogn.
 4 In tractament terapeutic sto vegnir garantì, schʼil giuvenil ha basegn dʼin tal ed è er
 disponibel per in tal.
 5 Sche la detenziun dura pli ditg che 1 mais, vegn il giuvenil accumpagnà dʼina persuna adattada chʼè independenta da lʼinstituziun e che gida il giuvenil a far valair ses
 interess.
-6 Lʼexecuziun da chastis po vegnir surdada ad instituziuns privatas.27
+6 Lʼexecuziun da chastis po vegnir surdada ad instituziuns privatas.28
 
 Art. 28
 
@@ -724,10 +718,9 @@ commettia ulteriurs crims u delicts.
 da lʼinstituziun sco er da la persuna che accumpogna il giuvenil. Il giuvenil sto vegnir tadlà, sche lʼautoritad executiva ha lʼintenziun da refusar la relaschada cundiziunada.
 3 Sche la detenziun è vegnida pronunziada tenor lʼartitgel 25 alinea 2, decida lʼauto-
 
-ritad executiva suenter avair tadlà ina cumissiun tenor lʼartitgel 62d alinea 2 CP28.
-4 Sche la relaschada cundiziunada vegn refusada, sto lʼautoritad cumpetenta exami-
+ritad executiva suenter avair tadlà ina cumissiun tenor lʼartitgel 62d alinea 2 CP29.
+4 Sche la relaschada cundiziunada vegn refusada, sto lʼautoritad cumpetenta examinar danovamain almain mintga mez onn, sche tala po vegnir concedida.
 
-nar danovamain almain mintga mez onn, sche tala po vegnir concedida.
 Art. 29
 
 b. Temp dʼemprova
@@ -737,22 +730,6 @@ b. Temp dʼemprova
 prova dʼina durada che correspunda al chasti restant, almain dentant 6 mais e maximalmain 2 onns.
 2 Al giuvenil relaschà cundiziunadamain po lʼautoritad executiva dar directivas.
 Quellas concernan en spezial la participaziun ad occurrenzas dal temp liber, la
-
-27
-
-28
-
-Integrà tras la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da mars
-2009, en vigur dapi il 1. da schaner 2011 (CULF 2010 1573; Fegl uffizial federal
-2006 1085, 2008 3121)
-CS 311.0
-
-11
-
-311.1
-
-Cudesch penal svizzer
-
 reparaziun dal donn, la frequentaziun da locals, il manar in vehichel a motor u
 lʼabstinenza da substanzas che restrenschan il giudizi.
 3 Lʼautoritad executiva designescha ina persuna adattada che accumpogna il giuvenil
@@ -764,7 +741,19 @@ c. Success dal temp dʼemprova
 
 Schʼil giuvenil chʼè vegnì relaschà cundiziunadamain sa cumprova fin a la fin dal
 temp dʼemprova, è el relaschà definitivamain.
+28
+29
+
+Integrà tras la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da mars
+2009, en vigur dapi il 1. da schaner 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+SR 311.0
+
+11
+
+311.1
 Art. 31
+
+Cudesch penal svizzer
 
 d. Nunsuccess dal temp dʼemprova
 
@@ -787,7 +776,7 @@ dʼina cuntravenziun cunter las directivas, lʼautoritad executiva da reprender 
 cumenza ella il di da lʼordinaziun.
 4 La represa da lʼexecuziun na dastga betg pli vegnir ordinada, schʼi èn passads
 2 onns dapi chʼil temp dʼemprova è scadì.
-5 Schʼil CP29 è applitgabel per giuditgar il nov malfatg, applitgescha lʼautoritad giuditganta lʼartitgel 89 CP areguard la revocaziun.
+5 Schʼil CP30 è applitgabel per giuditgar il nov malfatg, applitgescha lʼautoritad giuditganta lʼartitgel 89 CP areguard la revocaziun.
 
 Art. 32
 
@@ -798,17 +787,6 @@ Coincidenza da mesiras da protecziun e da la detenziun
 dʼina detenziun exequibla pervia dʼina revocaziun u pervia dʼina represa da lʼexecuziun.
 2 Schʼil plazzament vegn abolì, perquai chʼel ha cuntanschì sia finamira, na vegn la
 detenziun betg pli exequida.
-
-29
-
-12
-
-CS 311.0
-
-Dretg penal per giuvenils
-
-311.1
-
 3 Schʼil plazzament vegn abolì per in auter motiv, decida lʼautoritad giuditganta,
 sche e quant enavant che la detenziun sto anc vegnir exequida. En quest cas vegn
 messa a quint la restricziun da la libertad chʼè colliada cun il plazzament.
@@ -816,7 +794,17 @@ messa a quint la restricziun da la libertad chʼè colliada cun il plazzament.
 medem temp u dʼina detenziun exequibla pervia dʼina revocaziun u dʼina represa da
 lʼexecuziun a favur dʼin tractament ambulant, dʼina assistenza persunala u dʼina surveglianza. En cas che questas mesiras da protecziun vegnan abolidas, valan ils alineas 2 e 3 tenor il senn.
 
+30
+
+12
+
+SR 311.0
+
+Dretg penal per giuvenils
+
 Art. 33
+
+311.1
 
 Colliaziun da chastis
 
@@ -865,11 +853,6 @@ a.
 
 5 onns, schʼil dretg applitgabel per persunas creschidas prevesa in chasti da
 detenziun da passa 3 onns per il malfatg;
-13
-
-311.1
-
-Cudesch penal svizzer
 
 b.
 
@@ -881,12 +864,21 @@ c.
 1 onn, schʼil dretg applitgabel per persunas creschidas prevesa in auter chasti
 per il malfatg.
 
-2 En cas da malfatgs tenor ils artitgels 111–113, 122, 189–191, 195 e 196 CP30 che
+2 En cas da malfatgs tenor ils artitgels 111–113, 122, 189–191, 195 e 196 CP31 che
 sa drizzan cunter in uffant sut 16 onns, dura la surannaziun da la persecuziun penala
 en mintga cas almain fin che la victima ha cumplenì il 25avel onn da vita. Quai vala
+31
+
+SR 311.0. Ussa: tenor ils art. 111–113, 122, 182, 189–191 e 195.
+
+13
+
+311.1
+
+Cudesch penal svizzer
+
 er, sche tals malfatgs èn vegnids commess avant lʼentrada en vigur da questa lescha
 e sche la persecuziun penala nʼè betg anc surannada quel mument.
-
 Art. 37
 
 Surannaziun da lʼexecuziun
@@ -902,13 +894,14 @@ b.
 2 onns, schʼigl è vegnì pronunzià in auter chasti.
 
 2 Lʼexecuziun da mintga chasti pronunzià tenor questa lescha finescha il pli tard, cur
+
 chʼil giuvenil sentenzià ha cumplenì il 25avel onn da vegliadetgna.
 
 5. chapitel
 
 …
 
-Art. 38–4331
+Art. 38–4332
 
 6. chapitel
 1. secziun
@@ -917,7 +910,7 @@ Disposiziuns finalas
 Midada dal dretg vertent
 
 Art. 44
-…32
+…33
 
 2. secziun
 
@@ -929,40 +922,40 @@ Uffants en la vegliadetgna tranter 7 e 10 onns
 
 1 Mesiras dʼeducaziun, tractaments spezials e chastis disciplinars, chʼèn vegnids or-
 
-dinads tenor ils vegls artitgels 84, 85 u 87 CP33 envers uffants che nʼavevan betg anc
-30
-31
-
-32
-33
-
-14
-
-CS 311.0. Ussa: tenor ils art. 111–113, 122, 182, 189–191 e 195
-Abolì tras la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da mars
-2009, en vigur dapi il 1. da schaner 2011 (CULF 2010 1573; Fegl uffizial federal
-2006 1085, 2008 3121)
-Las midadas pon vegnir consultadas en la CULF 2006 3545
-CULF 1971 777
-
-Dretg penal per giuvenils
-
-311.1
-
+dinads tenor ils vegls artitgels 84, 85 u 87 CP34 envers uffants che nʼavevan betg anc
 cumplenì il 10avel onn da vegliadetgna il mument chʼels han commess il malfatg,
 ma che nʼèn betg vegnids exequids u vegnids exequids mo per part, na vegnan betg
 pli exequids suenter lʼentrada en vigur da questa lescha.
 2 Schʼi dat indizis che lʼuffant dovria agid spezial, infurmescha lʼautoritad executiva
-lʼautoritad tutelara34 u il post spezialisà per lʼagid a la giuventetgna designà tenor il
+lʼautoritad tutelara35 u il post spezialisà per lʼagid a la giuventetgna designà tenor il
 dretg chantunal.
 
+32
+33
+34
+35
+
+14
+
+Abolì tras la cifra 1 da lʼagiunta tar la Procedura penala per giuvenils dals 20 da mars
+2009, en vigur dapi il 1. da schaner 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+Las midadas pon vegnir consultadas en la AS 2006 3545.
+AS 1971 777
+Dapi lʼentrada en vigur da la LF dals 19 da december 2008 (Protecziun da creschids,
+dretg da persunas e dretg dals uffants; AS 2011 725) il 1. da schaner 2013: autoritad per
+la protecziun dʼuffants.
+
+Dretg penal per giuvenils
+
 Art. 46
+
+311.1
 
 Execuziun da la detenziun
 
 1 Per giuvenils chʼeran vegnids sentenziads ad ina detenziun tenor il vegl artitgel 95
 
-cifra 1 alinea 1 CP35 èn applitgablas las suandantas disposiziuns da questa lescha:
+cifra 1 alinea 1 CP36 èn applitgablas las suandantas disposiziuns da questa lescha:
 a.
 
 lʼartitgel 26 davart lʼexecuziun da la detenziun en furma dʼina prestaziun
@@ -983,7 +976,7 @@ ils artitgels 28–31 davart la relaschada cundiziunada.
 2 Fin chʼils chantuns han creà las instituziuns necessarias per exequir la detenziun
 
 tenor lʼartitgel 27 da questa lescha (art. 48), resta applitgabel il vegl artitgel 95 cifra
-3 alinea 1 CP36. La detenziun sto vegnir exequida uschenavant sco pussaivel tenor
+3 alinea 1 CP37. La detenziun sto vegnir exequida uschenavant sco pussaivel tenor
 lʼartitgel 27 alineas 2–4 da questa lescha.
 Art. 47
 
@@ -994,36 +987,37 @@ Ordinaziun ed execuziun da mesiras da protecziun
 er, schʼin malfatg è vegnì commess u giuditgà avant lʼentrada en vigur da questa
 lescha. Mesiras da protecziun chʼèn vegnidas ordinadas pervia da malfatgs chʼil giuvenil ha commess avant la cumplenida da ses 15avel onn da vegliadetgna ed avant
 lʼentrada en vigur da questa lescha fineschan il pli tard, cur chʼil giuvenil ha cumplenì il 20avel onn da vegliadetgna.
-2 Tractaments spezials en il senn dals vegls artitgels 85 e 92 CP37 vegnan cuntinuads
+2 Tractaments spezials en il senn dals vegls artitgels 85 e 92 CP38 vegnan cuntinuads
 
 sco tractaments ambulants (art. 14) u sco plazzaments (art. 15). Sche las premissas
 per questas mesiras da protecziun nʼèn betg ademplidas, infurmescha lʼautoritad
 executiva lʼautoritad civila chantunala cumpetenta.
-
-34
-
-35
-36
-37
-
-Dapi lʼentrada en vigur da la LF dals 19 da december 2008 (protecziun da creschids,
-dretg da persunas e dretg dals uffants; CULF 2011 725) il 1. da schaner 2013: autoritad
-per la protecziun dʼuffants
-CULF 1971 777
-CULF 1971 777
-CULF 1971 777
-
-15
-
-311.1
 Art. 48
-
-Cudesch penal svizzer
 
 Instituziuns per lʼexecuziun dal plazzament e da la detenziun
 
 Fin il pli tard 10 onns suenter lʼentrada en vigur da questa lescha creeschan ils chantuns las instituziuns necessarias per exequir il plazzament (art. 15) e la detenziun
 (art. 27).
+
+36
+37
+38
+
+AS 1971 777
+AS 1971 777
+AS 1971 777
+
+15
+
+311.1
+
+Cudesch penal svizzer
+
+2a. secziun39
+Disposiziun transitorica tar la midada dals 19 da zercladur 2015
+Art. 48a
+Per giuvenils, envers ils quals è vegnida ordinada ina mesira avant l’entrada en vigur
+da la midada dals 19 da zercladur 2015, vegn applitgà l’artitgel 19 alinea 2 en la versiun dals 19 da zercladur 2015.
 
 3. secziun
 
@@ -1031,18 +1025,21 @@ Referendum ed entrada en vigur
 
 Art. 49
 1 Questa lescha è suttamessa al referendum facultativ.
-2 Ella entra en vigur a medem temp sco las midadas dals 13 da december 200238 dal
-Cudesch penal e sco las midadas dals 21 da mars 200339 da la Lescha penala militara.
+2 Ella entra en vigur a medem temp sco las midadas dals 13 da december 200240 dal
+Cudesch penal e sco las midadas dals 21 da mars 200341 da la Lescha penala militara.
 3 Il Cussegl federal fixescha lʼentrada en vigur.
 
-Data da lʼentrada en vigur: 1. da schaner 200740
+Data da lʼentrada en vigur: 1. da schaner 200742
 
-38
 39
 40
+41
+42
 
 16
 
-CULF 2006 3459
-CULF 2006 3389
-COCF dals 5 da fanadur 2006
+Integrà tras la cifra 2 da l’agiunta tar la LF dals 19 da zercladur 2015 (Midadas dal dretg
+da sancziuns), en vigur dapi il 1. da fanadur 2016 (AS 2016 1249; BBl 2012 4721).
+AS 2006 3459
+AS 2006 3389
+COCF dals 5 da fanadur 2006.
