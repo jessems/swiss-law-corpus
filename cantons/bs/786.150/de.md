@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "786.150"
 title: "Verordnung über Abfallsammlungen in der Stadt Basel"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.150/versions/3755/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.150/versions/3892/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3620"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Abfallsammlungen in der Stadt Basel
 
 (ASV)
 
-Vom 11. Mai 1993 (Stand 1. Januar 2009)
+Vom 11. Mai 1993 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -213,7 +213,7 @@ beschliesst:
 
 - a) durch speziell beauftragtes Personal von auf frischer Tat Ertappten die Personalien aufzunehmen sowie widerrechtlich abgelagerte oder nicht zugelassene Kehrichtsäcke und andere Gebinde zur Ermittlung der Verantwortlichen zu öffnen;
 - b) für die Beseitigung des widerrechtlich abgelagerten Abfalls von den Verantwortlichen eine Gebühr zu erheben;
-- c) gestützt auf die §§ 25, 54b und 55 des Kantonalen Übertretungsstrafgesetzes und Art. 61 des Bundesgesetzes über den Umweltschutz Verzeigung zu erstatten.
+- c) \* gestützt auf die §§ 25, 54b und 55 des Kantonalen Übertretungsstrafgesetzes und Art. 61 des Bundesgesetzes über den Umweltschutz Überweisung mit Antrag an die Staatsanwaltschaft zu erlassen.
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam. Die Verordnung über die Abfallbeseitigung in der Stadt Basel vom 12. November 1985 ist aufgehoben.
 
@@ -250,6 +250,7 @@ KB 26.05.1993
 | 06.08.2002 | 15.08.2002 | § 18 Abs. 1, lit. f) | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 17 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 19 | eingefügt | - |
+| 28.06.2016 | 01.07.2016 | § 19 Abs. 1, lit. c) | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -282,6 +283,7 @@ KB 26.05.1993
 | § 18 Abs. 1, lit. f) | 06.08.2002 | 15.08.2002 | eingefügt | - |
 | § 18 Abs. 2 | 30.11.1993 | 01.01.1994 | aufgehoben | - |
 | § 19 | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 19 Abs. 1, lit. c) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 
 [^1]: SR 814.01.
 [^2]: SR 814.015.
