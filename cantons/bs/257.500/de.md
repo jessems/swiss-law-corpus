@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.500"
 title: "Gesetz über die Einführung der Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.500/versions/2367/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.500/versions/3828/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2910"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz über die Einführung der Schweizerischen Jugendstrafprozessordnung
 
 (EG JStPO)
 
-Vom 13. Oktober 2010 (Stand 1. Januar 2013)
+Vom 13. Oktober 2010 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
-gestützt auf Art. 339 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^1] und auf Art. 3 der Schweizerischen Jugendstrafprozessordnung (JStPO)[^2] vom 20. März 2009 resp. Art. 445 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^3] und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0466.01 vom 30. März 2010[^4] sowie in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 10.0466.02 vom 8. September 2010[^5],
+gestützt auf Art. 339 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^1] und auf Art. 3 der Schweizerischen Jugendstrafprozessordnung (JStPO)[^2] vom 20. März 2009 resp. Art. 445 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^3] und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0466.01 vom 30. März 2010 Geschäftsnr. 10.0466 sowie in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 10.0466.02 vom 8. September 2010 Geschäftsnr. 10.0466,
 
 beschliesst:
 
@@ -57,13 +57,13 @@ beschliesst:
 - c) das Beschwerdegericht des Appellationsgerichts;
 - d) das Berufungsgericht des Appellationsgerichts.
 
-<sup>2</sup> Als Zwangsmassnahmengericht amtiert in der Regel ein Mitglied des Jugendgerichtspräsidiums als Einzelgericht (§ 15 EG StPO).
+<sup>2</sup> Als Zwangsmassnahmengericht amtiert in der Regel ein Mitglied des Jugendgerichtspräsidiums als Einzelgericht (§ 76 Abs. 2 Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft [Gerichtsorganisationsgesetz, GOG] vom 3. Juni 2015). \*
 
-<sup>3</sup> Die Verfahren vor Beschwerde- und Berufungsgericht richten sich nach den §§ 17ff. EG StPO.
+<sup>3</sup> Die Verfahren vor Beschwerde- und Berufungsgericht richten sich nach dem Gerichtsorganisationsgesetz (GOG). \*
 
 ###### § 5 Wahl, Zusammensetzung, Organisation und Aufsicht über die Jugendstrafbehörden (Art. 8 JStPO)
 
-<sup>1</sup> Wahl, Zusammensetzung, Organisation und Aufsicht über die Jugendstrafbehörden regeln[^6]
+<sup>1</sup> Wahl, Zusammensetzung, Organisation und Aufsicht über die Jugendstrafbehörden regeln[^4]
 
 - a) das Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996;
 - b) das Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976;
@@ -109,7 +109,7 @@ beschliesst:
 
 ###### § 11 Zuständigkeit bei Gerichtshängigkeit (Art. 26 JStPO)
 
-<sup>1</sup> Zuständig für die Anordnung von Zwangsmassnahmen ist ein juristisch ausgebildetes Mitglied des Jugendgerichts als Einzelrichter.
+<sup>1</sup> Zuständig für die Anordnung von Zwangsmassnahmen ist in der Regel ein Mitglied des Jugendgerichtspräsidiums. \*
 
 ###### § 12 Strafbefehl (Art. 32 JStPO)
 
@@ -141,7 +141,7 @@ beschliesst:
 
 ###### § 18 Änderung bisherigen Rechts
 
-<sup>1</sup> § 1 Abs. 1 des Gesetzes über die Gerichtsgebühren vom 16. Januar1975[^7] wird wie folgt geändert:[^8]
+<sup>1</sup> § 1 Abs. 1 des Gesetzes über die Gerichtsgebühren vom 16. Januar1975[^5] wird wie folgt geändert:[^6]
 
 *Publikation, Referendum und Wirksamkeit*
 
@@ -155,19 +155,23 @@ KB 16.10.2010
 |---|---|---|---|---|
 | 13.10.2010 | 01.01.2011 | Erlass | Erstfassung | KB 16.10.2010 |
 | 12.09.2012 | 01.01.2013 | § 5 Abs. 1, lit. d) | aufgehoben | - |
+| 03.06.2015 | 01.07.2016 | § 4 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 4 Abs. 3 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 11 Abs. 1 | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.10.2010 | 01.01.2011 | Erstfassung | KB 16.10.2010 |
+| § 4 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 4 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 5 Abs. 1, lit. d) | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 11 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 
 [^1]: SR 311.0.
 [^2]: SR 311.1.
 [^3]: SR 312.0.
-[^4]: Geschäftsnr. 10.0466.
-[^5]: Geschäftsnr. 10.0466.
-[^6]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
-[^7]: SG 154.800.
-[^8]: Diese Änderung wird hier nicht abgedruckt.
+[^4]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
+[^5]: SG 154.800.
+[^6]: Diese Änderung wird hier nicht abgedruckt.
