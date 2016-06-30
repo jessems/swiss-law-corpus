@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Internationales Übereinkommen vom 15. Dezember 1997 zur Bekämpfung terroristischer Bombenanschläge"
 lang: "de"
-version: "2013-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20130423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20130423-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 23. September 2003
 In Kraft getreten für die Schweiz am 23. Oktober 2003
 
-(Stand am 23. April 2013)
+(Stand am 1. Juli 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend
@@ -41,10 +41,10 @@ umfassenden rechtlichen Rahmen gibt, der alle Aspekte der Frage erfasst,
 unter Hinweis auf die Resolution 51/210 der Generalversammlung vom 17. Dezember 1996 und die Erklärung zur Ergänzung der Erklärung von 1994 über Massnahmen zur Beseitigung des internationalen Terrorismus, die dieser als Anlage beigefügt ist,
 ferner im Hinblick darauf, dass terroristische Anschläge mit Sprengsätzen oder
 anderen tödlichen Vorrichtungen immer häufiger geworden sind,
+
 AS 2004 2521; BBl 2002 5390
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 Art. 1 Abs. 1 Bst. b des BB vom 12. März 2003 (AS 2004 2519).
 3
@@ -66,6 +66,7 @@ unter Hinweis darauf, dass die Tätigkeiten der Streitkräfte der Staaten durch 
 des Völkerrechts erfasst werden, die ausserhalb des Rahmens dieses Übereinkommens liegen, und dass das Ausnehmen bestimmter Handlungen vom Geltungsbereich des Übereinkommens nicht bedeutet, dass ansonsten rechtswidrige
 Handlungen entschuldigt oder für rechtmässig erklärt werden oder dass die Strafverfolgung nach anderen Gesetzen verhindert wird,
 sind wie folgt übereingekommen:
+
 Art. 1
 Im Sinne dieses Übereinkommens
 1. umfasst der Ausdruck «staatliche oder öffentliche Einrichtung» alle ständigen
@@ -91,13 +92,13 @@ Stoffe oder Strahlung oder radioaktive Stoffe freigesetzt, verbreitet oder zur
 Wirkung gebracht werden;
 
 4. bedeutet «Streitkräfte eines Staates» die Streitkräfte eines Staates, die nach Massgabe des innerstaatlichen Rechts hauptsächlich für die nationale Verteidigung oder
-Sicherheit organisiert, ausgebildet und ausgerüstet sind, sowie Personen, die diese
 2
 
-Bekämpfung terroristischer Bombenanschläge
+Bekämpfung terroristischer Bombenanschläge. Internationales Übereink.
 
 0.353.21
 
+Sicherheit organisiert, ausgebildet und ausgerüstet sind, sowie Personen, die diese
 Streitkräfte unterstützen und deren Befehlsgewalt, Aufsicht und Verantwortung
 förmlich unterstellt sind;
 5. bedeutet «öffentlicher Ort» die Teile eines Gebäudes, eines Geländes, einer Strasse, einer Wasserstrasse oder einer sonstigen Örtlichkeit, die der Öffentlichkeit ständig, zu bestimmten Zeiten oder gelegentlich zugänglich sind oder offen stehen, und
@@ -140,13 +141,13 @@ Gruppe zu fördern, oder im Wissen um die Absicht der Gruppe, die betreffende St
 
 Art. 3
 Dieses Übereinkommen findet keine Anwendung, wenn die Straftat in einem einzigen Staat begangen wird, der Verdächtige und die Opfer Angehörige dieses Staates
-sind, der Verdächtige im Hoheitsgebiet dieses Staates aufgefunden wird und kein
 3
 
 0.353.21
 
 Auslieferung
 
+sind, der Verdächtige im Hoheitsgebiet dieses Staates aufgefunden wird und kein
 anderer Staat nach Artikel 6 Absatz 1 oder 2 seine Gerichtsbarkeit begründen kann,
 wobei in diesen Fällen die jeweils zutreffenden Bestimmungen der Artikel 10–15
 Anwendung finden.
@@ -207,13 +208,13 @@ d)
 die Straftat in der Absicht begangen wird, diesen Staat zu einem Tun oder
 Unterlassen zu nötigen, oder
 
+Bekämpfung terroristischer Bombenanschläge. Internationales Übereink.
+
 e)
 
-die Straftat an Bord eines Luftfahrzeugs begangen wird, das von der Regierung dieses Staates betrieben wird.
-
-Bekämpfung terroristischer Bombenanschläge
-
 0.353.21
+
+die Straftat an Bord eines Luftfahrzeugs begangen wird, das von der Regierung dieses Staates betrieben wird.
 
 3. Bei der Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder
 dem Beitritt zu diesem notifiziert jeder Vertragsstaat dem Generalsekretär der Vereinten Nationen, für welche Fälle er in Übereinstimmung mit Absatz 2 seine Gerichtsbarkeit nach seinem innerstaatlichen Recht begründet hat. Der betreffende
@@ -255,14 +256,15 @@ Vorschriften die volle Verwirklichung der Zwecke gestatten müssen, für welche 
 Rechte nach Absatz 3 gewährt werden.
 5. Die Absätze 3 und 4 lassen das Recht jedes Vertragsstaats, der nach Artikel 6
 Absatz 1 Buchstabe c oder Artikel 6 Absatz 2 Buchstabe c Gerichtsbarkeit beanspruchen kann, unberührt, das Internationale Komitee vom Roten Kreuz zu ersuchen, mit dem Verdächtigen Verbindung aufzunehmen und ihn zu besuchen.
-6. Hat ein Vertragsstaat eine Person auf Grund dieses Artikels in Haft genommen, so
-zeigt er unverzüglich den Vertragsstaaten, die nach Artikel 6 Absätze 1 und 2 Gerichtsbarkeit begründet haben, sowie, wenn er es für angebracht hält, jedem anderen
+
 5
 
 0.353.21
 
 Auslieferung
 
+6. Hat ein Vertragsstaat eine Person auf Grund dieses Artikels in Haft genommen, so
+zeigt er unverzüglich den Vertragsstaaten, die nach Artikel 6 Absätze 1 und 2 Gerichtsbarkeit begründet haben, sowie, wenn er es für angebracht hält, jedem anderen
 interessierten Vertragsstaat unmittelbar oder über den Generalsekretär der Vereinten
 Nationen die Tatsache, dass diese Person in Haft ist, und die Umstände an, welche
 die Haft rechtfertigen. Der Staat, der die Untersuchung nach Absatz 1 durchführt,
@@ -297,15 +299,16 @@ Rechtsgrundlage für die Auslieferung anzusehen. Die Auslieferung unterliegt im
 abhängig machen, erkennen unter sich die in Artikel 2 genannten Straftaten als
 auslieferungsfähige Straftaten vorbehältlich der im Recht des ersuchten Staates
 vorgesehenen Bedingungen an.
-4. Falls erforderlich, werden die in Artikel 2 genannten Straftaten für die Zwecke der
-Auslieferung zwischen Vertragsstaaten so behandelt, als seien sie nicht nur am Ort,
-an dem sie sich ereignet haben, sondern auch in den Hoheitsgebieten der Staaten
+
 6
 
-Bekämpfung terroristischer Bombenanschläge
+Bekämpfung terroristischer Bombenanschläge. Internationales Übereink.
 
 0.353.21
 
+4. Falls erforderlich, werden die in Artikel 2 genannten Straftaten für die Zwecke der
+Auslieferung zwischen Vertragsstaaten so behandelt, als seien sie nicht nur am Ort,
+an dem sie sich ereignet haben, sondern auch in den Hoheitsgebieten der Staaten
 begangen worden, die nach Artikel 6 Absätze 1 und 2 Gerichtsbarkeit begründet
 haben.
 5. Die Bestimmungen aller Auslieferungsverträge und Übereinkünfte über Auslieferung zwischen den Vertragsstaaten gelten hinsichtlich der in Artikel 2 genannten
@@ -334,16 +337,17 @@ Gründe zur Annahme hat, dass das Auslieferungsersuchen wegen in Artikel 2 genan
 gestellt worden ist, um eine Person wegen ihrer Rasse, ihrer Religion, ihrer Staatsangehörigkeit, ihrer ethnischen Herkunft oder ihrer politischen Anschauungen zu
 verfolgen oder zu bestrafen, oder dass die Lage dieser Person aus einem dieser
 Gründe erschwert werden könnte, wenn dem Ersuchen stattgegeben würde.
-Art. 13
-1. Eine Person, die im Hoheitsgebiet eines Vertragsstaats in Haft gehalten wird oder
-eine Strafe verbüsst und um deren Anwesenheit in einem anderen Vertragsstaat zum
-Zweck der Zeugenaussage, der Identifizierung oder einer sonstigen Form der Unter7
+
+7
 
 0.353.21
 
 Auslieferung
 
-stützung bei der Beweiserhebung im Rahmen von Ermittlungen oder der Strafverfolgung wegen Straftaten im Sinne dieses Übereinkommens ersucht wird, darf unter
+Art. 13
+1. Eine Person, die im Hoheitsgebiet eines Vertragsstaats in Haft gehalten wird oder
+eine Strafe verbüsst und um deren Anwesenheit in einem anderen Vertragsstaat zum
+Zweck der Zeugenaussage, der Identifizierung oder einer sonstigen Form der Unterstützung bei der Beweiserhebung im Rahmen von Ermittlungen oder der Strafverfolgung wegen Straftaten im Sinne dieses Übereinkommens ersucht wird, darf unter
 den folgenden Bedingungen überstellt werden:
 a)
 
@@ -388,22 +392,22 @@ sie sich befindet, und mit den anwendbaren Bestimmungen des Völkerrechts, einsc
 Art. 15
 Die Vertragsstaaten arbeiten bei der Verhütung der in Artikel 2 genannten Straftaten
 insbesondere auf folgende Weise zusammen:
-a)
-
 8
+
+Bekämpfung terroristischer Bombenanschläge. Internationales Übereink.
+
+0.353.21
+
+a)
 
 indem sie alle durchführbaren Massnahmen treffen, wozu erforderlichenfalls
 auch eine Anpassung ihrer innerstaatlichen Rechtsvorschriften gehört, um
 Vorbereitungen in ihren jeweiligen Hoheitsgebieten für die Begehung dieser
 Straftaten innerhalb oder ausserhalb ihrer Hoheitsgebiete zu verhindern und
-
-Bekämpfung terroristischer Bombenanschläge
-
-0.353.21
-
 zu bekämpfen, einschliesslich Massnahmen, um in ihren Hoheitsgebieten
 rechtswidrige Tätigkeiten von Personen, Gruppen und Organisationen zu
 verbieten, welche die Begehung von in Artikel 2 genannten Straftaten fördern, organisieren, wissentlich finanzieren, durchführen oder andere zur Begehung solcher Straftaten anstiften;
+
 b)
 
 indem sie genaue, nachgeprüfte Informationen in Übereinstimmung mit ihrem innerstaatlichen Recht austauschen und Verwaltungs- und andere Massnahmen, die sie gegebenenfalls treffen, um die Begehung von in Artikel 2
@@ -434,16 +438,16 @@ die nach dem innerstaatlichen Recht dieses anderen Vertragsstaats ausschliesslic
 dessen Behörden vorbehalten sind.
 Art. 19
 1. Dieses Übereinkommen berührt nicht die sonstigen Rechte, Verpflichtungen und
-Verantwortlichkeiten von Staaten und Einzelpersonen nach dem Völkerrecht, insbesondere den Zielen und Grundsätzen der Charta der Vereinten Nationen und dem
-humanitären Völkerrecht.
-2. Die Tätigkeiten von Streitkräften während eines bewaffneten Konflikts im Sinne
-des humanitären Völkerrechts, die von jenem Recht erfasst werden, sind von diesem
-9
+Verantwortlichkeiten von Staaten und Einzelpersonen nach dem Völkerrecht, insbe9
 
 0.353.21
 
 Auslieferung
 
+sondere den Zielen und Grundsätzen der Charta der Vereinten Nationen und dem
+humanitären Völkerrecht.
+2. Die Tätigkeiten von Streitkräften während eines bewaffneten Konflikts im Sinne
+des humanitären Völkerrechts, die von jenem Recht erfasst werden, sind von diesem
 Übereinkommen nicht erfasst; die Tätigkeiten, die Streitkräfte eines Staates in Erfüllung ihrer dienstlichen Pflichten ausüben, sind von diesem Übereinkommen ebenfalls nicht erfasst, soweit sie von anderen Regeln des Völkerrechts erfasst sind.
 Art. 20
 1. Jede Streitigkeit zwischen zwei oder mehr Vertragsstaaten über die Auslegung
@@ -473,15 +477,14 @@ Art. 22
 Generalsekretär der Vereinten Nationen in Kraft.
 2. Für jeden Staat, der dieses Übereinkommen nach Hinterlegung der zweiundzwanzigsten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde ratifiziert,
 annimmt, genehmigt oder ihm beitritt, tritt es am dreissigsten Tag nach Hinterlegung
-der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch diesen
-Staat in Kraft.
-
 10
 
-Bekämpfung terroristischer Bombenanschläge
+Bekämpfung terroristischer Bombenanschläge. Internationales Übereink.
 
 0.353.21
 
+der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch diesen
+Staat in Kraft.
 Art. 23
 1. Jeder Vertragsstaat kann dieses Übereinkommen durch eine an den Generalsekretär der Vereinten Nationen gerichtete schriftliche Notifikation kündigen.
 2. Die Kündigung wird ein Jahr nach Eingang der Notifikation beim Generalsekretär
@@ -501,11 +504,13 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 Auslieferung
 
-Geltungsbereich am 23. April 20134
+Geltungsbereich am 1. Juli 20164
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
@@ -520,8 +525,8 @@ Argentinien
 Armenien
 Aserbaidschan
 Äthiopien*
-Australien* **
-Bahamas
+Australien**
+Bahamas*
 Bahrain*
 Bangladesch
 Barbados
@@ -529,24 +534,25 @@ Belarus
 Belgien
 Belize
 Benin
-Bolivien*
+Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien*
 Brunei
 Bulgarien
 Burkina Faso
-Chile*
+Chile
 China*
 Hongkong
 Macau
 Costa Rica
 Côte d’Ivoire
-Dänemark* ** a
+Dänemark** a
 Deutschland* **
 Dominica
 Dominikanische Republik
 Dschibuti
+El Salvador*
 
 24. September 2003 B
 9. August
@@ -609,6 +615,8 @@ Dschibuti
 2008 B
 1. Juni
 2004 B
+15. Mai
+2003 B
 
 24. Oktober
 2003
@@ -674,30 +682,33 @@ Dschibuti
 20. November 2008
 1. Juli
 2004
+14. Juni
+2003
 
 4
 
 12
 
-AS 2004 2531, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603, 2010 3459 und
-2013 1321. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2004 2521, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603, 2010 3459, 2013
+1321, 2016 2551. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+Bekämpfung terroristischer Bombenanschläge. Internationales Übereink.
 
 0.353.21
-
-Bekämpfung terroristischer Bombenanschläge
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
-El Salvador*
-Estland*
+Estland
 Fidschi
 Finnland**
-Frankreich* **
+Frankreich**
 Gabun
 Georgien
 Ghana
@@ -710,8 +721,9 @@ Guyana
 Honduras
 Indien* **
 Indonesien*
-Irland**
-Island*
+Irak
+Irland
+Island
 Israel* **
 Italien**
 Jamaika
@@ -736,9 +748,8 @@ Kuwait*
 Laos*
 Lesotho
 Lettland
+Liberia
 
-15. Mai
-2003 B
 10. April
 2002
 15. Mai
@@ -766,6 +777,8 @@ Lettland
 22. September 1999
 29. Juni
 2006 B
+30. Juli
+2013 B
 30. Juni
 2005
 15. April
@@ -809,9 +822,9 @@ Lettland
 2002 B
 12. November 2001 B
 25. November 2002 B
+5. März
+2003 B
 
-14. Juni
-2003
 10. Mai
 2002
 14. Juni
@@ -843,6 +856,8 @@ Lettland
 2001
 29. Juli
 2006
+29. August
+2013
 30. Juli
 2005
 15. Mai
@@ -887,7 +902,8 @@ Lettland
 21. September 2002
 12. Dezember 2001
 25. Dezember 2002
-
+4. April
+2003
 13
 
 0.353.21
@@ -898,10 +914,11 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
-Liberia
 Libyen
 Liechtenstein
 Litauen
@@ -920,7 +937,7 @@ Mazedonien
 Mexiko
 Mikronesien
 Moldau* **
-Monaco*
+Monaco
 Mongolei
 Montenegro
 Mosambik*
@@ -935,8 +952,9 @@ Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba*
 Sint Maarten*
 Niger
+Nigeria
 Niue
-Norwegen
+Norwegen**
 Österreich**
 Pakistan*
 Palau
@@ -944,9 +962,8 @@ Panama
 Papua-Neuguinea
 Paraguay
 Peru
+Philippinen
 
-5. März
-2003 B
 22. September 2000 B
 26. November 2002 B
 17. März
@@ -995,8 +1012,6 @@ Peru
 22. März
 2010
 
-4. April
-2003
 23. Mai
 2001
 26. Dezember 2002
@@ -1054,6 +1069,7 @@ Peru
 2010
 26. Oktober
 2004 B
+24. September 2013 B
 22. Juni
 2009 B
 20. September 1999
@@ -1066,12 +1082,16 @@ Peru
 30. September 2003 B
 22. September 2004 B
 10. November 2001 B
+7. Januar
+2004
 
 22. März
 2010
 22. März
 2010
 25. November 2004
+24. Oktober
+2013
 22. Juli
 2009
 23. Mai
@@ -1087,26 +1107,29 @@ Peru
 22. Oktober
 2004
 10. Dezember 2001
+6. Februar
+2004
 
 14
 
-0.353.21
+Bekämpfung terroristischer Bombenanschläge. Internationales Übereink.
 
-Bekämpfung terroristischer Bombenanschläge
+0.353.21
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
-Philippinen
-Polen**
+Polen
 Portugal*
 Ruanda
 Rumänien
-Russland
+Russland*
 Salomoninseln
 San Marino
 São Tomé und Príncipe
@@ -1140,15 +1163,13 @@ Türkei*
 Turkmenistan
 Uganda
 Ukraine*
-Ungarn*
+Ungarn
 Uruguay*
 Usbekistan
 Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten* **
 
-7. Januar
-2004
 3. Februar
 2004
 10. November 2001
@@ -1219,8 +1240,6 @@ Vereinigte Staaten* **
 26. Juni
 2002
 
-6. Februar
-2004
 4. März
 2004
 10. Dezember 2001
@@ -1310,53 +1329,56 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
 Vereinigtes Königreich**
 Insel Man
 Jersey
+Vietnam*
 Zentralafrikanische Republik
-Zypern*
+Zypern
 
 7. März
 1. Juni
 16. April
+9. Januar
 19. Februar
 24. Januar
-
-*
-**
-
-a
-b
-c
-
-16
 
 Inkrafttreten
 
 2001
 2012
 2013
+2014 B
 2008 B
 2001
 
 23. Mai
 1. Juli
 16. Mai
+8. Februar
 20. März
 23. Mai
 
 2001
 2012
 2013
+2014
 2008
 2001
 
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
-Das Übereink. gilt nicht für die Färöer-Inseln und Grönland.
-Das Übereink. gilt nicht für Tokelau.
-Für das Königreich in Europa.
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die Notifikationen gemäss
+Artikel 6 Absatz 3 der Vertragsstaaten über ihre Gerichtsbarkeit, sind im oben erwähnten
+Geltungsbereich nicht mit * aufgeführt. Die französischen und englischen Texte können auf
+der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Übereink. gilt nicht für die Färöer-Inseln und Grönland.
+b Das Übereink. gilt nicht für Tokelau.
+c Für das Königreich in Europa.
+
+16
