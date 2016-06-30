@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242.25"
 title: "Verordnung über die Notariatsverwaltung"
 lang: "de"
-version: "2015-03-01"
-source: "https://zh.odat.ch/cc/242.25-088.html"
+version: "2016-07-01"
+source: "https://zh.odat.ch/cc/242.25-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23165"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -84,7 +84,7 @@ Das Notariatsinspektorat ist Anstellungsbehörde bezüglich seiner eigenen Anges
 
 ###### § 12 b. Übrige Angestellte
 
-<sup>1</sup> Das Notariat ist im Rahmen des Stellenplanes Anstellungsbehörde für die ührigen Angestellten.
+<sup>1</sup> Das Notariat ist im Rahmen des Stellenplanes Anstellungsbehörde für die übrigen Angestellten.
 
 <sup>2</sup> Das Notariatsinspektorat kann den Notariaten im Rahmen der zur Verfügung stehenden Mittel die Anstellung von Personal ausserhalb des Stellenplans für das einzelne Notariat bewilligen.
 
@@ -166,15 +166,15 @@ Dem Notar oder der Notarin obliegt die Führung des Amtes. Er oder sie erfüllt 
 
 Dem Notariatsinspektorat steht ein Geschäftsleiter oder eine Geschäftsleiterin vor. Die Stellvertretung wird von einem Notariatsinspektor oder von einer Notariatsinspektorin ausgeübt. Bei mehreren bestimmt die Verwaltungskommission die Stellvertretung.
 
-###### § 29 Aufsicht
+###### § 29[^11] Aufsicht
 
-<sup>1</sup> Das Notariatsinspektorat inspiziert in der Regel einmal jährlich jedes seiner Aufsicht unterstehende Amt und lässt die Rechnungsführung dieser Ämter durch den Notariatsrevisor prüfen.
+<sup>1</sup> Das Notariatsinspektorat inspiziert in der Regel einmal jährlich jedes seiner Aufsicht unterstehende Amt.
 
-<sup>2</sup> Über Inspektionen und Revisionen werden der Verwaltungskommission schriftliche Berichte erstattet.
+<sup>2</sup> Es erstattet der Verwaltungskommission schriftlichen Bericht.
 
 ###### § 30 Anweisungen
 
-<sup>1</sup> Das Notariatsinspektorat kann den Ämtern im Einzelfall, insbesondere im Zusammenhang mit Inspektionen und Revisionen, verbindliche Anweisungen, auch über die Rechtsanwendung, erteilen und Auflagen machen oder der Verwaltungskommission entsprechende Anträge stellen.
+<sup>1</sup> Das Notariatsinspektorat kann den Ämtern im Einzelfall, insbesondere im Zusammenhang mit Inspektionen, verbindliche Anweisungen, auch über die Rechtsanwendung, erteilen und Auflagen machen oder der Verwaltungskommission entsprechende Anträge stellen.[^11]
 
 <sup>2</sup> Der Erlass allgemeiner Dienstanweisungen in der Form von Kreisschreiben und Reglementen ist der Verwaltungskommission vorbehalten.
 
@@ -239,3 +239,4 @@ Der erweiterten Geschäftsleitung obliegen:
 [^8]: LS 177.11.
 [^9]: LS 177.10.
 [^10]: Fassung gemäss B vom 3. Dezember 2014 (OS 70, 7; ABl 2014-12-12). In Kraft seit 1. März 2015.
+[^11]: Fassung gemäss B vom 2. März 2016 (OS 71, 185; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
