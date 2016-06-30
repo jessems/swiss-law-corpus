@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.800"
 title: "Gesetz über die Gerichtsgebühren"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.800/versions/2689/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.800/versions/3815/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3532"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Gerichtsgebühren
 
-Vom 16. Januar 1975 (Stand 1. Januar 2011)
+Vom 16. Januar 1975 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Die Gebühren für die Verrichtungen des Appellationsgerichtes, des Zivilgerichtes, des Gerichtes für Strafsachen, des Jugendgerichts, der Aufsichtsbehörde über das Erbschaftsamt und der Zivilgerichtsschreiberei werden durch den Regierungsrat im Einvernehmen mit dem Appellationsgericht auf dem Verordnungswege festgesetzt. \*
+<sup>1</sup> Die Gebühren für die Verrichtungen des Appellationsgerichts, des Zivilgerichts, des Strafgerichts, des Jugendgerichts, der Schlichtungsbehörden der Gerichte, der Aufsichtsbehörde über das Erbschaftsamt, der Zivilgerichtsschreiberei und der Aufsichtskommission über die Anwältinnen und Anwälte werden vom Gerichtsrat durch Reglement festgesetzt. \*
 
 <sup>2</sup> Hiebei soll das Interesse des Rechtsuchenden an einer Inanspruchnahme der Rechtspflege zu erschwinglichen Ansätzen gewahrt bleiben.
 
@@ -56,15 +56,15 @@ KB 18.01.1975
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.01.1975 | 04.03.1975 | Erlass | Erstfassung | KB 18.01.1975 |
-| 13.10.2010 | 01.01.2011 | § 1 Abs. 1 | geändert | - |
 | 13.10.2010 | 01.01.2011 | § 2 | aufgehoben | - |
+| 03.06.2015 | 01.07.2016 | § 1 Abs. 1 | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.01.1975 | 04.03.1975 | Erstfassung | KB 18.01.1975 |
-| § 1 Abs. 1 | 13.10.2010 | 01.01.2011 | geändert | - |
+| § 1 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 2 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
 
 [^1]: SR 281.1.
