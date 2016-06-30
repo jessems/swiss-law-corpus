@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.2"
 title: "Opernhausgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/440.2-075.html"
+version: "2016-07-01"
+source: "https://zh.odat.ch/cc/440.2-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22141"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -46,19 +46,23 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat schliesst mit dem Opernhaus eine Leistungsvereinbarung ab, in der die vom Opernhaus und vom Kanton zu erbringenden Leistungen festgelegt werden. Die Leistungsvereinbarung ist unter Wahrung der betrieblichen Kontinuität des Opernhauses jährlich anpassbar.
 
-###### § 4 Mittel
+###### § 4[^3] Mittel
 
 <sup>1</sup> Das Opernhaus trifft geeignete Vorkehrungen, um einen angemessenen Teil seiner Ausgaben insbesondere mit Vorstellungseinnahmen, Drittmitteln und Erträgen aus betriebsnahen Tätigkeiten zu decken.
 
-<sup>2</sup> Für den Betrieb des Opernhauses bewilligt der Kantonsrat jährlich einen Kostenbeitrag im Rahmen des Budgets. Mit dem Kostenbeitrag sind auch Neu-, Um- und Erweiterungsbauten zu finanzieren.
+<sup>2</sup> Für den Betrieb des Opernhauses bewilligt der Kantonsrat jährlich einen Kostenbeitrag im Rahmen des Budgets.
 
-<sup>3</sup> Für den Unterhalt der Liegenschaften und der technischen Infrastruktur leistet der Kanton dem Opernhaus einen Kostenanteil von jährlich 2% des Gebäudeversicherungswertes von dessen Liegenschaften.
+<sup>3</sup> Der Kanton kann an die Finanzierung von Neu-, Um- und Erweiterungsbauten Subventionen bewilligen.
 
-<sup>4</sup> Der Kanton unterstützt auf eigene Kosten das Opernhaus durch Beratungs- und Planungsdienstleistungen beim Unterhalt, beim Erwerb, bei der Erstellung und bei der Miete von Liegenschaften.
+<sup>4</sup> Für den Unterhalt der Liegenschaften und der technischen Infrastruktur leistet der Kanton dem Opernhaus einen Kostenanteil von jährlich 2% des Gebäudeversicherungswertes von dessen Liegenschaften.
 
-###### § 5 Leistungs- und Finanzplan
+<sup>5</sup> Der Kanton unterstützt auf eigene Kosten das Opernhaus durch Beratungs- und Planungsdienstleistungen beim Unterhalt, beim Erwerb, bei der Erstellung und bei der Miete von Liegenschaften.
 
-Das Opernhaus erstellt einen Leistungs- und Finanzplan, in dem es die Ziele sowie die Schwerpunkte seiner Tätigkeiten und deren Finanzierung darstellt.
+###### § 5 Leistungs-, Finanz- und Investitionsplanung
+
+<sup>1</sup> Das Opernhaus erstellt einen Leistungs- und Finanzplan, in dem es die Ziele sowie die Schwerpunkte seiner Tätigkeiten und deren Finanzierung darstellt.
+
+<sup>2</sup> Es erstellt eine langfristige Investitionsplanung.[^4]
 
 ###### § 6 Schlussbestimmungen
 
@@ -70,3 +74,5 @@ Das Opernhaus erstellt einen Leistungs- und Finanzplan, in dem es die Ziele sowi
 
 [^1]: OS 65, 439.
 [^2]: ABl 2009, 2237.
+[^3]: Fassung gemäss G vom 14. Dezember 2015 (OS 71, 188; ABl 2016-11-06). In Kraft seit 1. Juli 2016.
+[^4]: Eingefügt durch G vom 14. Dezember 2015 (OS 71, 188; ABl 2016-11-06). In Kraft seit 1. Juli 2016.
