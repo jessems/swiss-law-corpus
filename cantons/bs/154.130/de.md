@@ -3,94 +3,73 @@ jurisdiction: "BS"
 number: "154.130"
 title: "Verordnung betreffend das Arbeitsgericht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/12634/de"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.130/versions/3858/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3134"
-format: "pdf"
+format: "lexwork"
 ---
 
 154.130
 
-Arbeitsgericht: Verordnung
+Verordnung betreffend das Arbeitsgericht \*
 
-Verordnung betreffend das Arbeitsgericht 1)
-Vom 19. September 1989 (Stand 1. Januar 2011)
+Vom 19. September 1989 (Stand 1. Juli 2016)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 4 Abs. 2 des Gesetzes betreffend Wahl und Organisation der Gerichte und der richterlichen Beamtungen (Gerichtsorganisationsgesetz) vom 27. Juni 1895 2),
+
+gestützt auf § 23 des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015[^1], \*
+
 beschliesst:
 
-§ 1. 3)
-Zum Zweck der Aufstellung des Arbeitsgerichts werden folgende
-Berufsgruppen gebildet:
-1
+###### § 1 \*
 
-Gruppe 1
+<sup>1</sup> Zum Zweck der Aufstellung des Arbeitsgerichts werden folgende Berufsgruppen gebildet:
 
-Bau, Immobilien, Reinigung,
-Gewerbe und Industrie (soweit
-nicht anderweitig eingeteilt)
+| Gruppe 1 | Bau, Immobilien, Reinigung, Gewerbe und Industrie (soweit nicht anderweitig eingeteilt) |
+|---|---|
+| Gruppe 2 | Gastgewerbe |
+| Gruppe 3 | Handel, Verwaltung, Verkauf, Elektronische Datenverarbeitung (EDV), Chemische Industrie |
+| Gruppe 4 | Transport, Autogewerbe |
+| Gruppe 5 | Gesundheit und Erziehung |
+| Gruppe 6 | Medien, Theater, Druck und Papier |
 
-Gruppe 2
+###### § 2
 
-Gastgewerbe
+<sup>1</sup> Angehörige von Berufsarten, welche in die unter § 1 aufgezählten Gruppen nicht eingereiht sind, werden vom Vorsitzenden des Arbeitsgerichts derjenigen Gruppe zugewiesen, welche der Natur des betreffenden Berufs entspricht. Dabei finden sowohl die Richtlinien des zuständigen Bundesamtes als auch die in Basel-Stadt bestehenden Gesamtarbeits- und Normalarbeitsverträge Berücksichtigung. Die Richterinnen und Richter können ausnahmsweise auch in anderen Gruppen eingesetzt werden. \*
 
-Gruppe 3
+<sup>2</sup> Sämtliche Berufsbezeichnungen gelten für männliche und weibliche Berufsangehörige.
 
-Handel, Verwaltung, Verkauf,
-Elektronische Datenverarbeitung
-(EDV), Chemische Industrie
+###### § 3 \*
 
-Gruppe 4
+<sup>1</sup> Für die Gruppen 1, 2 und 3 sind je fünf Arbeitgeberinnen oder Arbeitgeber und Arbeitnehmerinnen oder Arbeitnehmer, für die übrigen Gruppen je drei Arbeitgeberinnen oder Arbeitgeber und Arbeitnehmerinnen oder Arbeitnehmer als Richterinnen und Richter zu wählen.
 
-Transport, Autogewerbe
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^2]
 
-Gruppe 5
+Die Verordnung vom 13. November 1984 betreffend die Gewerblichen Schiedsgerichte wird aufgehoben.
 
-Gesundheit und Erziehung
+KB 04.10.1989
 
-Gruppe 6
+# Änderungstabelle - Nach Beschluss
 
-Medien, Theater, Druck und Papier
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.09.1989 | 05.10.1989 | Erlass | Erstfassung | KB 04.10.1989 |
+| 11.03.2002 | 01.07.2003 | § 3 | totalrevidiert | - |
+| 21.12.2010 | 01.01.2011 | Erlasstitel | geändert | - |
+| 21.12.2010 | 01.01.2011 | § 1 | totalrevidiert | - |
+| 21.12.2010 | 01.01.2011 | § 2 Abs. 1 | geändert | - |
+| 28.06.2016 | 01.07.2016 | Ingress | geändert | KB 02.07.2016 |
 
-§ 2.
-Angehörige von Berufsarten, welche in die unter § 1 aufgezählten
-Gruppen nicht eingereiht sind, werden vom Vorsitzenden des Arbeitsgerichts derjenigen Gruppe zugewiesen, welche der Natur des betreffenden Berufs entspricht. Dabei finden sowohl die Richtlinien des zuständigen Bundesamtes als auch die in Basel-Stadt bestehenden Gesamtarbeits- und Normalarbeitsverträge Berücksichtigung. Die Richterinnen und Richter können ausnahmsweise auch in anderen Gruppen eingesetzt werden. 4)
-1
+# Änderungstabelle - Nach Artikel
 
-Titel in der Fassung des RRB vom 21. 12. 2010 (wirksam seit 1. 1. 2011).
-SG 154.100. Siehe jetzt die §§ 4–4h dieses Gesetzes.
-§ 1 in der Fassung des RRB vom 11. 3. 2002 (wirksam seit 1. 7. 2003) und ge ändert durch RRB vom 21. 12. 2010 (wirksam seit 1. 1. 2011).
-4)
-§ 2 Abs. 1 in der Fassung des RRB vom 11. 3. 2002 (wirksam seit 1. 7. 2003)
-und geändert durch RRB vom 21. 12. 2010 (wirksam seit 1. 1. 2011).
-1)
-2)
-3)
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.09.1989 | 05.10.1989 | Erstfassung | KB 04.10.1989 |
+| Erlasstitel | 21.12.2010 | 01.01.2011 | geändert | - |
+| Ingress | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 1 | 21.12.2010 | 01.01.2011 | totalrevidiert | - |
+| § 2 Abs. 1 | 21.12.2010 | 01.01.2011 | geändert | - |
+| § 3 | 11.03.2002 | 01.07.2003 | totalrevidiert | - |
 
-1
-
-154.130
-
-Gerichte / Staatsanwaltschaft / Strafverfolgungsbehörden
-
-Sämtliche Berufsbezeichnungen gelten für männliche und weibliche
-Berufsangehörige.
-2
-
-§ 3. 5)
-Für die Gruppen 1, 2 und 3 sind je fünf Arbeitgeberinnen oder
-Arbeitgeber und Arbeitnehmerinnen oder Arbeitnehmer, für die übrigen Gruppen je drei Arbeitgeberinnen oder Arbeitgeber und Arbeitnehmerinnen oder Arbeitnehmer als Richterinnen und Richter zu
-wählen.
-1
-
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 6)
-Die Verordnung vom 13. November 1984 betreffend die Gewerblichen
-Schiedsgerichte wird aufgehoben.
-
-5)
-6)
-
-2
-
-§ 3 in der Fassung des RRB vom 11. 3. 2002 (wirksam seit 1. 7. 2003).
-Wirksam seit 5. 10. 1989.
+[^1]: SG 154.100. Siehe jetzt die §§ 4–4h dieses Gesetzes.
+[^2]: Wirksam seit 5. 10. 1989.
