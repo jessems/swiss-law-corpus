@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/846"
 title: "Ordonnance du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les États membres de l'UE, l'Islande, la Norvège et l’Irlande du Nord (OITE-UE)"
 short: "OITE-UE"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-846-20160101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-846-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux avec
 les Etats membres de l’UE, l’Islande et la Norvège
 (OITE-UE)
-du 18 novembre 2015 (Etat le 1er janvier 2016)
+du 18 novembre 2015 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 6, al. 3, 7, al. 1, 9, 14, al. 1, 15a, al. 2, et 32, al. 1, de la loi du
@@ -602,8 +602,10 @@ déclarer.
 2 Il doit garantir que les animaux reçoivent les soins requis tant qu’ils restent à
 
 l’aéroport.
-3 …16
+3 Les exigences de la législation sur la protection des animaux concernant les pen-
 
+sions ou refuges, en particulier les art. 101 à 102 OPAn16, s’appliquent par analogie
+à la prise en charge des animaux vivants par les agents de manutention.
 Art. 23
 
 Obligations de l’exploitant de l’aéroport
@@ -661,6 +663,14 @@ e.
 
 l’art. 15, al. 1 (conditions d’hygiène durant le transport);
 
+RS 455.1
+
+9
+
+916.443.11
+
+Production agricole
+
 f.
 
 l’art. 16 (températures durant le transport);
@@ -668,14 +678,6 @@ l’art. 16 (températures durant le transport);
 g.
 
 les art. 21 à 23 (obligations des personnes concernées).
-
-Entre en vigueur le 1er juil. 2016
-
-9
-
-916.443.11
-
-Production agricole
 
 Section 4
 
@@ -730,6 +732,12 @@ Autorisation pour les sous-produits animaux
 1 Les sous-produits animaux ci-après ne peuvent être exportés qu’avec une autorisa-
 
 tion de l’OSAV:
+
+17
+18
+
+10
+
 a.
 
 sous-produits animaux des catégories 1 et 2 visés aux art. 5 et 6 OESPA17, à
@@ -742,12 +750,15 @@ b.
 sous-produits animaux de catégorie 3 visés à l’art. 7 OESPA, à l’exception
 des produits visés à l’art. 39, al. 3, OESPA.
 
+RS 916.441.22
+Cf. note de bas de page relative à l’art. 7, al. 1, let. b
+
+Echanges d’importation, de transit et d’exportation d’animaux et de produits
+animaux avec les Etats membres de l’UE, l’Islande et la Norvège. O
+
+916.443.11
+
 2 L’OSAV délivre l’autorisation aux conditions suivantes:
-
-17
-18
-
-10
 
 a.
 
@@ -757,14 +768,6 @@ b.
 
 l’établissement d’exportation garantit que les conditions d’importation du
 pays de destination seront respectées;
-
-RS 916.441.22
-Cf. note de bas de page relative à l’art. 7, al. 1, let. b
-
-Echanges d’importation, de transit et d’exportation d’animaux et de produits
-animaux avec les Etats membres de l’UE, l’Islande et la Norvège. O
-
-916.443.11
 
 c.
 
@@ -820,20 +823,11 @@ Enregistrement dans TRACES
 1 Lors
 
 d’une exportation d’animaux ou de produits animaux qui requiert
-l’établissement via TRACES d’un certificat sanitaire selon les conditions harmonisées de l’UE sur les échanges intracommunautaires, les personnes physiques ou
-morales suivantes doivent se faire enregistrer au préalables dans TRACES:
+l’établissement via TRACES d’un certificat sanitaire selon les conditions harmoni-
 
 19
 20
 21
-
-a.
-
-établissements de provenance des animaux et des produits animaux;
-
-b.
-
-exportateurs;
 
 Cf. note de bas de page relative à l’art. 7, al. 1, let. b
 RS 916.441.22
@@ -842,9 +836,20 @@ Cf. note de bas de page relative à l’art. 7, al. 1, let. b
 11
 
 916.443.11
-c.
 
 Production agricole
+
+sées de l’UE sur les échanges intracommunautaires, les personnes physiques ou
+morales suivantes doivent se faire enregistrer au préalables dans TRACES:
+a.
+
+établissements de provenance des animaux et des produits animaux;
+
+b.
+
+exportateurs;
+
+c.
 
 transitaires.
 
@@ -894,6 +899,8 @@ Surveillance vétérinaire officielle
 
 1 Une surveillance vétérinaire officielle est effectuée en fonction des risques sur:
 
+12
+
 a.
 
 les animaux à onglons importés;
@@ -906,7 +913,12 @@ c.
 
 les abeilles mellifères européennes et les bourdons importés;
 
+Echanges d’importation, de transit et d’exportation d’animaux et de produits
+animaux avec les Etats membres de l’UE, l’Islande et la Norvège. O
+
 d.
+
+916.443.11
 
 les truies ayant fait l’objet d’une insémination artificielle ou d’un transfert
 d’embryons avec des semences, des ovules ou des embryons importés.
@@ -914,14 +926,6 @@ d’embryons avec des semences, des ovules ou des embryons importés.
 2 L’OSAV édicte des directives techniques où il définit les cas dans lesquels une
 
 surveillance vétérinaire officielle s’impose et les modalités de son exécution.
-
-12
-
-Echanges d’importation, de transit et d’exportation d’animaux et de produits
-animaux avec les Etats membres de l’UE, l’Islande et la Norvège. O
-
-916.443.11
-
 3 Le vétérinaire cantonal ordonne la surveillance vétérinaire. Il est responsable du
 
 déroulement des contrôles à effectuer lors de la surveillance vétérinaire officielle.
@@ -991,6 +995,11 @@ f.
 
 les inspecteurs cantonaux des denrées alimentaires désignés par les chimistes
 cantonaux.
+13
+
+916.443.11
+
+Production agricole
 
 2 L’enregistrement
 
@@ -1000,12 +1009,7 @@ effectués par l’OSAV.
 3 Les autorités et les personnes enregistrées doivent annoncer sans délai à l’OSAV
 
 tout changement d’adresse.
-13
-
-916.443.11
 Art. 39
-
-Production agricole
 
 Accès
 
@@ -1062,7 +1066,6 @@ Art. 43
 Principe
 
 Tous les émoluments et coûts découlant de l’importation, du transit ou de l’exportation sont facturés à la personne responsable.
-
 14
 
 Echanges d’importation, de transit et d’exportation d’animaux et de produits
