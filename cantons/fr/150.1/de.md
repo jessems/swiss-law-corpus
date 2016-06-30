@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/27385/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/27388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
@@ -145,6 +145,9 @@ Art. 7a
 Anspruch auf richterliche Überprüfung
 Die Beschwerdemöglichkeit nach Artikel 114 Abs. 2 Bst. b kann auch
 ausserhalb des Geltungsbereichs dieses Gesetzes geltend gemacht werden.
+Wenn nötig kann das Kantonsgericht von den Bestimmungen dieses
+Gesetzes abweichen, um die vom Bundesrecht oder vom internationalen
+Recht verlangte richterliche Überprüfung zu gewährleisten.
 
 3
 
@@ -1913,7 +1916,29 @@ mutwillig, missbräuchlich oder leichtfertig ein Verfahren eingeleitet hat.
 Kosten unter sinngemässer Anwendung der Artikel 131-133 festgesetzt.
 3 Bei einem Entscheid, der ein Feststellungsverfahren abschliesst, werden
 die Kosten nach Artikel 130 festgesetzt.
+Art. 134a Verfahren in Personalangelegenheiten
+
+1
+Das verwaltungsinterne Beschwerdeverfahren ist kostenlos bei
+Streitigkeiten über das Arbeitsverhältnis des Staatspersonals und der
+Anstalten des Staates.
+2 Das Beschwerdeverfahren vor dem Kantonsgericht ist kostenlos, soweit
+dies bei privatrechtlichen Arbeitsstreitigkeiten vorgesehen ist, und in den
+Fällen, die der Gesetzgebung über die Gleichstellung von Frau und Mann
+unterstehen. Diese Bestimmung gilt auch für Beschwerden an den
+Oberamtmann oder an das Kantonsgericht über das Arbeitsverhältnis des
+Personals, das dem Gesetz über die Gemeinden untersteht.
+3 In allen Fällen können einer Partei Verfahrenskosten auferlegt werden,
+wenn diese durch ihr Verschulden entstanden sind oder wenn sie mutwillig,
+missbräuchlich oder leichtfertig ein Verfahren eingeleitet hat.
+
+37
+
+Gesetz über die Verwaltungsrechtspflege (VRG)
+
 Art. 135
+
+150.1
 
 Gegenstandslos gewordene Verfahren
 
@@ -1928,14 +1953,7 @@ Beschwerdeführer keine Verfahrenskosten auferlegt, ausser wenn der neue
 Entscheid auf Tatsachen oder Beweismitteln beruht, die der
 Beschwerdeführer schon im vorangegangenen Verfahren hätte geltend
 machen können.
-
-37
-
-Gesetz über die Verwaltungsrechtspflege (VRG)
-
 Art. 136
-
-150.1
 
 Kostenfreiheit
 
@@ -1944,8 +1962,12 @@ von Verfahrenskosten ganz oder teilweise ausschliessen, insbesondere
 diejenigen im Bereich der Sozialversicherungen.
 2. KAPITEL
 Parteientschädigung
-Art. 137 Grundsatz
+Art. 137
+
+Grundsatz
+
 1 In den Beschwerde-, Revisions- und Erläuterungsverfahren vor einer als
+
 letzter kantonaler Instanz entscheidenden Behörde sowie in den
 Klageverfahren spricht die Verwaltungsjustizbehörde der obsiegenden
 Partei auf Gesuch eine Entschädigung für die zur Wahrung ihrer Interessen
@@ -1968,6 +1990,12 @@ verhältnismässig herabgesetzt.
 Art. 139 Gemeinwesen
 Den in Artikel 133 aufgeführten Gemeinwesen wird keine
 Parteientschädigung zugesprochen, ausser wenn ihre Vermögensinteressen
+38
+
+Gesetz über die Verwaltungsrechtspflege (VRG)
+
+150.1
+
 betroffen sind oder wenn besondere Umstände die Beiziehung
 aussenstehender Vertreter oder Beistände nötig gemacht haben.
 Art. 140
@@ -1977,20 +2005,8 @@ Inhalt
 Die Parteientschädigung umfasst:
 a) die Kosten der Vertretung oder Verbeiständung;
 b) die übrigen Auslagen der Partei, insbesondere ihre Reisekosten.
-
-38
-
-Gesetz über die Verwaltungsrechtspflege (VRG)
-
-Art. 141
-
-150.1
-
-Auferlegung der Entschädigung
-
-1
-
-Die Parteientschädigung wird der oder den unterliegenden Parteien
+Art. 141 Auferlegung der Entschädigung
+1 Die Parteientschädigung wird der oder den unterliegenden Parteien
 auferlegt. Sind mehrere Parteien zur Zahlung der Entschädigung
 verpflichtet, so ist für die Verteilung Artikel 132 sinngemäss anwendbar.
 2 Die Kosten der Vertretung oder Verbeiständung durch einen Anwalt
@@ -2007,20 +2023,23 @@ für eine vernünftige Prozesspartei von vornherein aussichtslos erscheint.
 3
 Die unentgeltliche Rechtspflege wird entzogen, wenn die
 Voraussetzungen für ihre Gewährung im Verlauf des Verfahrens wegfallen.
-Art. 143
-
-Inhalt
-
-1
-
-Die unentgeltliche Rechtspflege umfasst für den Berechtigten die
+Art. 143 Inhalt
+1 Die unentgeltliche Rechtspflege umfasst für den Berechtigten die
 vollständige oder teilweise Befreiung von:
 a) den Verfahrenskosten;
 b) der Verpflichtung, einen Kostenvorschuss oder Sicherheiten zu leisten.
 2 Ist es aufgrund der Schwierigkeit der Angelegenheit nötig, so umfasst die
 unentgeltliche Rechtspflege auch die Zuweisung eines Rechtsbeistands aus
 den zur Parteivertretung befugten Personen.
+
+39
+
+Gesetz über die Verwaltungsrechtspflege (VRG)
+
+150.1
+
 3 Die Gewährung der unentgeltlichen Rechtspflege kann von der Bezahlung
+
 eines monatlichen Beitrags an die Leistungen des Gemeinwesens abhängig
 gemacht werden.
 4 Die unentgeltliche Rechtspflege befreit nicht von der Zahlung der
@@ -2029,14 +2048,7 @@ Art. 144 Zuständigkeit
 1 Über den Anspruch auf unentgeltliche Rechtspflege entscheidet die mit
 der Hauptsache betraute Behörde oder die mit der Instruktion beauftragte
 Behörde (Art. 86 ff.).
-39
-
-Gesetz über die Verwaltungsrechtspflege (VRG)
-
-150.1
-
 2 Über die Höhe der Entschädigung entscheidet die mit der Hauptsache
-
 betraute Behörde (Art. 146 Abs. 2).
 Art. 145
 
@@ -2063,11 +2075,21 @@ Auslagen. Die Behörde fordert den Rechtsbeistand auf, seine Kostenliste
 einzureichen. Erhält die Behörde sie nicht vor Erlass des Entscheides, so
 setzt sie die Entschädigung von Amtes wegen nach freiem Ermessen fest.
 Art. 145b Zahlung und Rückerstattung
-1 Der zugewiesene Rechtsbeistand wird von dem Gemeinwesen
+1
+
+Der zugewiesene Rechtsbeistand wird von dem Gemeinwesen
 entschädigt, in dessen Namen die Behörde handelt, die die unentgeltliche
 Rechtspflege gewährt hat. Die Entschädigung wird ihm jedoch nur soweit
 ausgezahlt, als sie nicht durch die Parteientschädigung gedeckt ist.
+
+40
+
+Gesetz über die Verwaltungsrechtspflege (VRG)
+
+150.1
+
 1bis
+
 Die Entschädigungen, die dem bezeichneten Rechtsbeistand
 ausgerichtet werden, werden gemäss den in Zivilverfahren anwendbaren
 Bestimmungen über die unentgeltliche Rechtspflege festgesetzt. Es wird
@@ -2079,13 +2101,6 @@ dem für die Beziehungen zur richterlichen Gewalt zuständigen Amt 1)
 ausgezahlt.
 3 Gelangt der Berechtigte später zu hinreichenden Mitteln oder wird
 nachgewiesen, dass seine Bedürftigkeit nicht bestand, so kann das
-
-40
-
-Gesetz über die Verwaltungsrechtspflege (VRG)
-
-150.1
-
 Gemeinwesen von ihm die Vergütung seiner Leistungen verlangen. Der
 Anspruch ist innert zehn Jahren seit Abschluss des Verfahrens geltend zu
 machen.
@@ -2113,29 +2128,23 @@ Art. 146 Festsetzung der Beiträge
 1 Die Höhe der Verfahrenskosten, der Parteientschädigung und der
 Entschädigung des zugewiesenen Rechtsbeistands werden im Rahmen der
 dafür erlassenen Tarife festgesetzt.
-2 Die Beiträge werden in der Entscheidformel angegeben.
-Art. 147 Tarife
-1 Der Staatsrat erlässt nach Anhören des Kantonsgerichts:
-a) den Tarif der Verfahrenskosten vor den Verwaltungsjustizbehörden;
-b) den Tarif der Parteientschädigungen;
-c) den Tarif der Entschädigungen der zugewiesenen Rechtsbeistände.
-
 41
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
 
 150.1
 
-2
+2 Die Beiträge werden in der Entscheidformel angegeben.
 
-Die Tarife der erstinstanzlichen Verfahrenskosten werden gemäss der
+Art. 147 Tarife
+1 Der Staatsrat erlässt nach Anhören des Kantonsgerichts:
+a) den Tarif der Verfahrenskosten vor den Verwaltungsjustizbehörden;
+b) den Tarif der Parteientschädigungen;
+c) den Tarif der Entschädigungen der zugewiesenen Rechtsbeistände.
+2 Die Tarife der erstinstanzlichen Verfahrenskosten werden gemäss der
 Spezialgesetzgebung erlassen.
-Art. 148
-
-Rechtsmittel
-
+Art. 148 Rechtsmittel
 1
-
 Gegen die Festsetzung der Höhe der Verfahrenskosten, der
 Parteientschädigung oder der Entschädigung des zugewiesenen
 Rechtsbeistands ist die Einsprache an die Behörde, die entschieden hat,
@@ -2145,25 +2154,20 @@ kantonale Instanz entscheidet, so kann er bei der für die Hauptsache
 zuständigen Beschwerdeinstanz angefochten werden.
 5. TITEL
 Schlussbestimmungen
-Art. 149 Anpassung der Gesetzgebung
+Art. 149
+
+Anpassung der Gesetzgebung
+
 1 Die wegen des Inkrafttretens dieses Gesetzes erforderlichen Aufhebungen
+
 und Änderungen der kantonalen Gesetzgebung werden in einem
 Anpassungsgesetz und einem Anpassungsbeschluss vorgenommen.
 2 Das erforderliche Übergangsrecht wird ebenfalls im Anpassungsgesetz
 und im Anpassungsbeschluss geregelt.
-Art. 150
-
-Inkrafttreten
-
+Art. 150 Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Es tritt
 gleichzeitig mit dem Gesetz über die Organisation des Verwaltungsgerichts
 sowie dem Anpassungsgesetz und dem Anpassungsbeschluss in Kraft. 1)
 1) Datum des Inkrafttretens: 1. Januar 1992 (StRB 30.12.1991).
 
 42
-
-Gesetz über die Verwaltungsrechtspflege (VRG)
-
-150.1
-
-43
