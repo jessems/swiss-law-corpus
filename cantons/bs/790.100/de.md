@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "790.100"
 title: "Gesetz betreffend die Baurekurskommission"
 lang: "de"
-version: "2007-10-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/790.100/versions/2693/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/790.100/versions/3846/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Baurekurskommission
 
 (BRKG)
 
-Vom 7. Juni 2000 (Stand 28. Oktober 2007)
+Vom 7. Juni 2000 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat wählt fünf Mitglieder sowie vier Ersatzmitglieder der Baurekurskommission auf eine Amtsdauer von sechs Jahren. Aus den ordentlichen Mitgliedern wählt er die Präsidentin oder den Präsidenten sowie die Vizepräsidentin oder den Vizepräsidenten.
 
-<sup>2</sup> Die Mitglieder der Baurekurskommission dürfen weder dem Grossen Rat, dem Regierungsrat noch der kantonalen Verwaltung angehören. Für die Wählbarkeit gelten sinngemäss die Voraussetzungen von § 7 des Gesetzes betreffend Wahl und Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft.
+<sup>2</sup> Die Mitglieder der Baurekurskommission dürfen weder dem Grossen Rat, dem Regierungsrat noch der kantonalen Verwaltung angehören. Für die Wählbarkeit gelten die Bestimmungen der §§ 12 und 13 des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 sinngemäss. \*
 
 <sup>3</sup> Die Baurekurskommission wird bei Bedarf durch Sachverständige erweitert, deren fachliche Ausrichtung und Anzahl durch den Regierungsrat festgelegt wird. § 2 Abs. 1 und 2 gelten sinngemäss.
 
@@ -85,12 +85,14 @@ KB 10.06.2000
 |---|---|---|---|---|
 | 07.06.2000 | 01.07.2001 | Erlass | Erstfassung | KB 10.06.2000 |
 | 12.09.2007 | 28.10.2007 | § 5 Abs. 4 | geändert | - |
+| 03.06.2015 | 01.07.2016 | § 2 Abs. 2 | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.06.2000 | 01.07.2001 | Erstfassung | KB 10.06.2000 |
+| § 2 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 5 Abs. 4 | 12.09.2007 | 28.10.2007 | geändert | - |
 
 [^1]: § 3 Abs. 3: Siehe Geschäftsordnung der Baurekurskommission vom 26. 6. 2007, die unter http://www.baurekurskommission.bs.ch/brk-geschaeftsordnung.htm einsehbar ist.
