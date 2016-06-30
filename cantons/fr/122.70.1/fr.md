@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/28867/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/28875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "pdf"
 ---
@@ -125,14 +125,13 @@ CHAPITRE III
 Organisation
 Art. 8
 Conseil d’Etat
-Le Conseil d’Etat exerce les attributions suivantes :
+1 Le Conseil d’Etat exerce les attributions suivantes :
 a) il adopte les dispositions d’exécution de la présente loi et approuve
 celles qui sont édictées par les Directions et établissements ;
 b) il prend toutes les décisions de principe relatives à l’ensemble du
 personnel de l’Etat ;
-c) il engage les directeurs et directrices d’établissements et les chef-fe-s
-des services centraux et prend toutes les décisions les concernant en
-application de la présente loi ;
+c) il engage les directeurs et directrices d’établissement et les chef-fe-s des
+services centraux ;
 d) il approuve l’engagement des autres cadres supérieurs dépendant des
 Directions ;
 e) il approuve les délégations de compétence aux chef-fe-s de service,
@@ -142,21 +141,28 @@ f) il représente l’Etat-employeur face à la Fédération des associations du
 personnel des services publics du canton de Fribourg, à l’Association
 des cadres supérieurs et magistrats, magistrates de l’Etat de Fribourg,
 aux associations professionnelles et aux organisations syndicales, pour
-
+toute question de portée générale ou entrant dans ses attributions en
+vertu de la présente disposition ;
 3
 
 Personnel de l'Etat – L
 
 122.70.1
 
-toute question de portée générale ou entrant dans ses attributions en
-vertu de la présente disposition ;
 g) il exerce toutes les autres attributions qui lui sont expressément
 dévolues par la présente loi et ses dispositions d’exécution ou par les
 lois spéciales.
+2 Le Conseil d’Etat est compétent pour suspendre, renvoyer ou mettre à la
+retraite (art. 33 à 48 et 52 à 54) les personnes qu’il a engagées. Pour le
+reste, la Direction concernée exerce à leur égard les compétences dévolues
+à l’autorité d’engagement.
 Art. 9
+
 Directions et établissements
-1 Les Directions et les établissements exercent toutes les attributions
+
+1
+
+Les Directions et les établissements exercent toutes les attributions
 découlant de la présente loi, qui ne sont pas expressément dévolues à une
 autre autorité par des dispositions spéciales.
 2 Le Secrétariat du Grand Conseil et la Chancellerie d’Etat ont les mêmes
@@ -166,8 +172,11 @@ directeur ou la directrice d’établissement peut déléguer à des unités d�
 l’établissement en matière de gestion du personnel. L’approbation par le
 Conseil d’Etat selon l’article 8 let. e est réservée.
 Art. 10
+
 Chef-fe de service
+
 1 Le ou la chef-fe de service a les attributions suivantes :
+
 a) donner les instructions nécessaires pour que le personnel du service
 puisse planifier et organiser son travail en vue d’atteindre les objectifs
 fixés ;
@@ -185,7 +194,6 @@ collaboratrice de son service ;
 g) exercer toutes les autres attributions qui lui sont expressément dévolues
 par la présente loi et ses dispositions d’exécution ou par les lois
 spéciales.
-
 4
 
 Personnel de l'Etat – L
@@ -1201,9 +1209,11 @@ Art. 81
 
 122.70.1
 
-Adaptation 1)
+Adaptation
 
-1 Chaque année, le Conseil d’Etat examine s’il y a lieu d’adapter les
+1 Chaque
+
+année, le Conseil d’Etat examine s’il y a lieu d’adapter les
 échelles de traitement.
 2 L’examen se fait, après consultation du personnel, en tenant compte des
 éléments suivants :
@@ -1215,15 +1225,13 @@ d) la situation économique et sociale.
 consommation au moins tous les trois ans ; lorsque la situation financière
 de l’Etat le justifie, l’adaptation peut n’être que partielle.
 4 Selon la même périodicité que celle qui est prévue à l’alinéa 3, le Conseil
-d’Etat procède à une adaptation des échelles à l’évolution des salaires
-réels. Lorsque l’évolution est négative, l’adaptation peut toutefois tenir
-compte des aspects sociaux. Lorsqu’elle est positive, elle peut n’être que
-partielle, si la situation financière de l’Etat le justifie.
-5 Lorsque l’Etat subventionne les charges salariales de certains secteurs,
-les subventions y relatives sont adaptées dans la même proportion que les
+d’Etat procède à une adaptation des échelles à l’évolution des salaires réels.
+Lorsque l’évolution est négative, l’adaptation peut toutefois tenir compte
+des aspects sociaux. Lorsqu’elle est positive, elle peut n’être que partielle,
+si la situation financière de l’Etat le justifie.
+5 Lorsque l’Etat subventionne les charges salariales de certains secteurs, les
+subventions y relatives sont adaptées dans la même proportion que les
 traitements du personnel de l’Etat.
-1) Dérogations pour les années 2014 à 2016, voir art. 138a.
-
 Art. 82
 
 Prestations en nature
@@ -1243,14 +1251,15 @@ salaire.
 Art. 84
 
 Prestation liée au marché du travail
+
+1 Lorsque
+
 le marché du travail est tel que le traitement octroyé à un
 collaborateur ou une collaboratrice, ou encore à une catégorie de personnel,
 ne permet plus d’engager ou de conserver des collaborateurs ou
 collaboratrices qualifiés, le Conseil d’Etat peut, par mesure temporaire,
 accorder une prestation supplémentaire égale, au plus, à 20 % du maximum
 de la classe déterminante pour la fixation du traitement ordinaire.
-
-1 Lorsque
 
 24
 
@@ -1295,16 +1304,15 @@ traitement initial est fixé dans une classe inférieure à la classe ou aux
 classes attribuées à la fonction. Dès que le collaborateur ou la collaboratrice
 répond aux exigences précitées, son traitement est fixé à l’intérieur des
 classes attribuées à la fonction, conformément à l’alinéa 1.
-Augmentation annuelle 1)
-a) Principe
-1 Lorsque le traitement est fixé dans l’échelle générale des traitements, le
-collaborateur ou la collaboratrice a droit, au début de chaque année civile,
-à une augmentation correspondant à un ou plusieurs paliers, jusqu’à
-l’obtention du maximum de sa classe, lorsque les conditions suivantes sont
-remplies :
-
 Art. 88
 
+Augmentation annuelle
+a) Principe
+1 Lorsque le traitement est fixé dans l’échelle générale des traitements, le
+collaborateur ou la collaboratrice a droit, au début de chaque année civile, à
+une augmentation correspondant à un ou plusieurs paliers, jusqu’à
+l’obtention du maximum de sa classe, lorsque les conditions suivantes sont
+remplies :
 25
 
 Personnel de l'Etat – L
@@ -1313,8 +1321,8 @@ Personnel de l'Etat – L
 
 a) le traitement est fixé dans la classe ou l’une des classes attribuées à la
 fonction ;
-b) le collaborateur ou la collaboratrice n’est plus en période probatoire
-au sens de l’article 31 ;
+b) le collaborateur ou la collaboratrice n’est plus en période probatoire au
+sens de l’article 31 ;
 c) par son comportement, ses aptitudes et la qualité de ses prestations, le
 collaborateur ou la collaboratrice répond pleinement aux exigences de
 la fonction et du poste de travail.
@@ -1322,22 +1330,16 @@ la fonction et du poste de travail.
 augmentation pendant une durée déterminée, notamment pour des motifs
 liés au marché du travail ou en raison du caractère temporaire de
 l’engagement.
-3 Lorsque le traitement du collaborateur ou de la collaboratrice est fixé
-dans l’échelle spéciale, le contrat d’engagement détermine le droit à
+3 Lorsque le traitement du collaborateur ou de la collaboratrice est fixé dans
+l’échelle spéciale, le contrat d’engagement détermine le droit à
 l’augmentation, la périodicité et les modalités d’octroi.
-4 Lorsque le traitement du collaborateur ou de la collaboratrice est fixé
-dans un barème particulier, le Conseil d’Etat détermine, par voie de
-règlement, le droit à l’augmentation, la périodicité et les modalités
-d’octroi. Les lois spéciales sont en outre réservées.
-1) Dérogations pour les années 2014 à 2016, voir art. 138a.
-
+4 Lorsque le traitement du collaborateur ou de la collaboratrice est fixé dans
+un barème particulier, le Conseil d’Etat détermine, par voie de règlement,
+le droit à l’augmentation, la périodicité et les modalités d’octroi. Les lois
+spéciales sont en outre réservées.
 Art. 89
-
 b) Refus de l’augmentation ou report dans l’année
-
-1
-
-Lorsque le collaborateur ou la collaboratrice ne répond pas ou que
+1 Lorsque le collaborateur ou la collaboratrice ne répond pas ou que
 partiellement aux exigences de la fonction sous l’angle des prestations, du
 comportement ou des aptitudes, l’augmentation n’est pas octroyée, n’est
 octroyée que partiellement ou est reportée dans l’année.
@@ -1349,24 +1351,24 @@ SECTION 5
 Naissance et extinction du droit au traitement
 Art. 90
 1 Le droit au traitement naît le jour de l’entrée du collaborateur ou de la
-collaboratrice au service de l’Etat.
-2 Il prend fin avec la cessation des rapports de service. Toutefois, en cas de
-décès du collaborateur ou de la collaboratrice, le droit au traitement ne
 
+collaboratrice au service de l’Etat.
+
+2 Il prend fin avec la cessation des rapports de service. Toutefois, en cas de
+
+décès du collaborateur ou de la collaboratrice, le droit au traitement ne
+s’éteint qu’à la fin du mois suivant celui au cours duquel le décès est
+survenu.
 26
 
 Personnel de l'Etat – L
 
 122.70.1
 
-s’éteint qu’à la fin du mois suivant celui au cours duquel le décès est
-survenu.
 SECTION 6
 Heures supplémentaires et services spéciaux
 Art. 91
-1 Sous
-
-réserve de l’alinéa 2, le collaborateur ou la collaboratrice qui
+1 Sous réserve de l’alinéa 2, le collaborateur ou la collaboratrice qui
 accomplit des heures supplémentaires qui ne peuvent être compensées
 conformément à l’article 59 a droit à leur rémunération au taux horaire
 majoré d’une rétribution supplémentaire. Les heures supplémentaires
@@ -1482,7 +1484,6 @@ SECTION 10
 Contributions d’employeur aux assurances sociales
 Art. 103
 1 Sont considérées comme faisant partie de la rémunération du collaborateur
-
 ou de la collaboratrice les contributions d’employeur que l’Etat verse aux
 caisses chargées de leur encaissement pour le compte, notamment :
 a) de l’assurance-vieillesse et survivants (AVS) ;
@@ -1872,20 +1873,27 @@ Le Conseil d’Etat édicte des règles relatives au réexamen par l’autorité
 hiérarchique supérieure de l’évaluation des prestations du collaborateur ou
 de la collaboratrice. Il peut limiter le réexamen jusqu’au niveau des
 chef-fe-s de service et des directeurs et directrices d’établissements.
+Art. 131a Préavis du Service du personnel
+1 L’autorité d’engagement requiert le préavis du Service du personnel et
+d’organisation avant de rendre une décision à l’égard d’un collaborateur ou
+d’une collaboratrice.
+2 La décision mentionne ce préavis sous une forme appropriée et, le cas
+échéant, indique les motifs pour lesquels l’autorité d’engagement s’en est
+écartée.
+
 Art. 132
 
 Recours
 a) Objet
-1 Toute décision, au sens de l’article 4 du code de procédure et de
-juridiction administrative, prise par une autorité en application de la
-présente loi à l’égard d’un collaborateur ou d’une collaboratrice est
-susceptible de recours auprès de l’autorité hiérarchique supérieure, jusqu’au
-Conseil d’Etat.
-2 Les décisions prises en première instance ou sur recours par le Conseil
-d’Etat sont susceptibles de recours auprès du Tribunal cantonal.
-3 Toutefois, les décisions relatives à l’évaluation des prestations ne sont pas
+1 Toute décision prise en application de la présente loi à l’égard d’un
+collaborateur ou d’une collaboratrice est susceptible de recours
+conformément au code de procédure et de juridiction administrative.
+2 Le recours préalable au Conseil d’Etat peut être prévu par voie
+réglementaire contre des décisions ne touchant pas au statut d’un
+collaborateur ou d’une collaboratrice (p. ex. l’octroi d’une place de
+stationnement).
+3 Les décisions relatives à l’évaluation des prestations ne sont pas
 susceptibles de recours séparé.
-4 Les lois spéciales sont réservées.
 Art. 133
 
 b) Procédure
@@ -1897,10 +1905,7 @@ juridiction administrative, sous réserve des alinéas suivants.
 2 Le recours n’a pas d’effet suspensif. L’autorité de recours peut cependant,
 sur requête du recourant ou de la recourante, attribuer un effet suspensif au
 recours.
-3 La procédure de recours hiérarchique est gratuite. Des frais peuvent
-cependant être mis à la charge du recourant ou de la recourante s’il ou si
-elle les a occasionnés par sa faute ou en cas de procédure téméraire,
-abusive ou introduite à la légère.
+3…
 
 37
 
@@ -1969,30 +1974,9 @@ Personnel de l'Etat – L
 2 En principe, l’ancien droit reste applicable.
 
 Art. 138a Mesures d’économies 2014–2016
-1 Durant les années 2014, 2015 et 2016, le Conseil d’Etat est autorisé à
-
-déroger aux articles 81 et 88 comme il suit.
-2 Le Conseil d’Etat n’est pas tenu de procéder à l’indexation des salaires
-tant que l’indice de référence de 112,0 points (base mai 2000 = 100 pts) des
-prix à la consommation n’est pas atteint. Si la situation financière
-s’améliore entre-temps, le Conseil d’Etat peut toutefois procéder à une
-adaptation partielle ou totale.
-3 Le Conseil d’Etat peut renoncer à l’octroi de l’augmentation annuelle ou
-le reporter dans le courant de l’année civile.
-4 Lorsque l’Etat subventionne les charges salariales de certains secteurs, les
-subventions y relatives sont adaptées dans la même proportion que les
-traitements du personnel de l’Etat.
+…
 Art. 138b Mesures d’économies 2014–2016
-1 Durant les années 2014, 2015 et 2016, l’ensemble du personnel de l’Etat
-
-est appelé à participer à l’effort de redressement des finances cantonales.
-2 La contribution temporaire de solidarité visée à l’alinéa 1 consiste en une
-réduction des traitements égale à 1,3 % en 2014 et à 1 % en 2015 et 2016
-sur la part du traitement de base dépassant le montant annuel de 39 000
-francs.
-3 Lorsque l’Etat subventionne les charges salariales de certains secteurs, les
-subventions y relatives sont adaptées dans la même proportion que les
-traitements du personnel de l’Etat.
+…
 Art. 139
 
 Abrogation et modification d’autres lois
@@ -2006,19 +1990,9 @@ b) Loi sur les traitements
 La loi du 26 février 1987 sur les traitements du personnel de l’Etat (RSF
 122.72.1) est abrogée, sous réserve des dispositions transitoires de la
 présente loi.
-Art. 141
-
-c) Loi sur la Caisse de prévoyance
-
+Art. 141 c) Loi sur la Caisse de prévoyance
 La loi du 29 septembre 1993 sur la Caisse de prévoyance du personnel de
 l’Etat (RSF 122.73.1) est modifiée comme il suit :
-
-39
-
-Personnel de l'Etat – L
-
-122.70.1
-
 ...
 Art. 142 d) Autres lois
 Les modifications d’autres lois et règlements rendues nécessaires par
@@ -2039,4 +2013,4 @@ la date d’entrée en vigueur. 1)
 janvier 2004 (O 3.11.2003) et des art. 92 à 94 dont l’entrée en vigueur sera
 fixée ultérieurement (O 25.6.2002).
 
-40
+39

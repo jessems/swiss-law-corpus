@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/28867/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/28875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "pdf"
 ---
@@ -138,14 +138,14 @@ Art. 8
 
 Staatsrat
 
-Der Staatsrat hat folgende Aufgaben:
+1 Der Staatsrat hat folgende Aufgaben:
+
 a) Er erlässt die Ausführungsbestimmungen zu diesem Gesetz und
 genehmigt diejenigen der Direktionen und Anstalten.
 b) Er trifft alle Grundsatzentscheide, die das gesamte Staatspersonal
 betreffen.
 c) Er stellt die Direktorinnen und Direktoren der Anstalten und die
-Chefinnen und Chefs der zentralen Dienste an und fällt alle sie in
-Anwendung dieses Gesetzes betreffenden Entscheide.
+Chefinnen und Chefs der zentralen Dienste an.
 d) Er genehmigt die Anstellung der übrigen höheren Kader, die den
 Direktionen unterstellt sind.
 e) Er genehmigt die in Anwendung dieses Gesetzes von den Direktionen
@@ -155,6 +155,7 @@ beschlossenen
 Kompetenzdelegationen
 an
 Dienstchefinnen und -chefs.
+
 3
 
 Staatspersonal – G
@@ -170,6 +171,10 @@ Zuständigkeit fallen.
 g) Er nimmt alle übrigen Aufgaben wahr, die ihm dieses Gesetz und seine
 Ausführungsbestimmungen oder die Spezialgesetze ausdrücklich
 zuweisen.
+2 Der Staatsrat ist zuständig, Personen, die er angestellt hat, vorläufig vom
+Dienst zu entheben, zu entlassen oder in den Ruhestand zu versetzen (Art.
+33–48 und 52–54). Im Übrigen übt die zuständige Direktion ihnen
+gegenüber die Befugnisse der Anstellungsbehörde aus.
 Art. 9
 
 Direktionen und Anstalten
@@ -203,8 +208,6 @@ c) Sie gewährleisten die Kontrolle der Arbeitsergebnisse des Personals der
 Dienststelle.
 d) Sie stellen bei der Personalbewirtschaftung die nötige Koordination mit
 den andern Dienststellen des Staates und seinen Anstalten sicher.
-e) Sie üben die Kompetenzen aus, die ihnen in Anwendung von Artikel 9
-Abs. 3 übertragen werden.
 
 4
 
@@ -212,6 +215,8 @@ Staatspersonal – G
 
 122.70.1
 
+e) Sie üben die Kompetenzen aus, die ihnen in Anwendung von Artikel 9
+Abs. 3 übertragen werden.
 f) Sie nehmen im Voraus Stellung zu allen Entscheiden, die von einer
 anderen Behörde in Anwendung dieses Gesetzes über Mitarbeiterinnen
 und Mitarbeiter ihrer Dienststelle gefällt werden.
@@ -254,8 +259,7 @@ Fachstellen bei den Direktionen und Anstalten
 für die Personalbewirtschaftung.
 Fachstelle ist bei den Direktionen oder Anstalten die fachliche
 Ansprechpartnerin für das Amt für Personal und Organisation.
-3 Das Amt für Personal und Organisation hilft bei der Organisation dieser
-Einheit mit.
+
 2 Diese
 
 5
@@ -264,6 +268,9 @@ Staatspersonal – G
 
 122.70.1
 
+3 Das Amt für Personal und Organisation hilft bei der Organisation dieser
+
+Einheit mit.
 Art. 14
 
 Beratende Kommission
@@ -308,7 +315,6 @@ Beschrieb, Bewertung und Einreihung der Funktionen
 a) Grundsatz
 1 Die für den Staat oder seine Anstalten ausgeübten Funktionen werden
 beschrieben, bewertet und in Gehaltsklassen eingereiht.
-
 6
 
 Staatspersonal – G
@@ -1258,7 +1264,7 @@ Staatsrat festgesetzt wird.
 Differenz zwischen diesen Beträgen ist in Stufen unterteilt.
 Art. 81
 
-Anpassung 1)
+Anpassung
 
 1 Der Staatsrat prüft jedes Jahr, ob die Gehaltsskalen angepasst werden
 
@@ -1289,21 +1295,13 @@ erfolgen, wenn die finanzielle Lage des Staates dies rechtfertigt.
 5 Subventioniert der Staat die Lohnkosten gewisser Sektoren, so werden die
 entsprechenden Subventionen im selben Verhältnis wie die Gehälter des
 Staatspersonals angepasst.
-1) Abweichungen für die Jahre 2014 bis 2016, siehe Art. 138a.
-
 Art. 82
-
 Naturalleistungen
-
 Naturalleistungen sind Teil des Funktionsgehalts. Ihr Wert wird vom
 Staatsrat festgesetzt.
 Art. 83
-
 13. Monatsgehalt
-
-1 Zusätzlich
-
-zum innerhalb der Gehaltsskalen festgesetzten Jahresgehalt
+1 Zusätzlich zum innerhalb der Gehaltsskalen festgesetzten Jahresgehalt
 haben die Mitarbeiterinnen und Mitarbeiter Anspruch auf ein 13.
 Monatsgehalt.
 2 Das dreizehnte Monatsgehalt entspricht einem Zwölftel des Jahresgehalts.
@@ -1353,7 +1351,9 @@ des Arbeitsplatzes, so wird das Anfangsgehalt unterhalb der der Funktion
 zugeordneten Klassen festgesetzt. Sobald die Mitarbeiterin oder der
 Mitarbeiter diesen Anforderungen entspricht, wird das Gehalt nach Absatz
 1 innerhalb der der Funktion zugeordneten Klassen festgesetzt.
-Jährliche Gehaltserhöhung 1)
+Art. 88
+
+Jährliche Gehaltserhöhung
 a) Grundsatz
 1 Ist das Gehalt in der allgemeinen Gehaltsskala festgesetzt, so hat die
 Mitarbeiterin oder der Mitarbeiter jeweils zu Beginn eines Kalenderjahres
@@ -1371,10 +1371,8 @@ fixes Gehalt ohne Gehaltserhöhung vorsehen, insbesondere auf Grund der
 Arbeitsmarktlage oder bei vorübergehender Anstellung.
 3 Ist das Gehalt der Mitarbeiterin oder des Mitarbeiters in der
 Sondergehaltsskala festgesetzt, so bestimmt der Anstellungsvertrag den
-Anspruchauf Gehaltserhöhung, deren zeitliche Abfolge und die Einzelheiten
-für die Gewährung.
-Art. 88
-
+Anspruchauf Gehaltserhöhung, deren zeitliche Abfolge und die
+Einzelheiten für die Gewährung.
 26
 
 Staatspersonal – G
@@ -1388,8 +1386,6 @@ ausserordentlichen Gehaltsskala festgesetzt, so bestimmt der Staatsrat in
 einem Reglement den Anspruch auf Gehaltserhöhung, deren zeitliche
 Abfolge und die Einzelheiten für die Gewährung. Die Spezialgesetze
 bleiben im Übrigen vorbehalten.
-1) Abweichungen für die Jahre 2014 bis 2016, siehe Art. 138a.
-
 Art. 89
 
 b) Verweigerung der Gehaltserhöhung oder Aufschub innerhalb
@@ -1408,6 +1404,7 @@ eines Mitarbeiters.
 Entstehen und Erlöschen des Gehaltsanspruchs
 Art. 90
 1 Der Gehaltsanspruch entsteht mit dem Tag, an dem die Mitarbeiterin oder
+
 der Mitarbeiter in den Staatsdienst eintritt.
 2 Er erlischt mit der Beendigung des Dienstverhältnisses. Im Falle des
 Todes einer Mitarbeiterin oder eines Mitarbeiters erlischt der
@@ -1416,22 +1413,19 @@ Gehaltsanspruch jedoch erst am Ende des auf den Tod folgenden Monats.
 Überstunden und besondere Dienstzeiten
 Art. 91
 1 Mitarbeiterinnen und Mitarbeiter, die Überstunden leisten, die nicht nach
-
 Artikel 59 ausgeglichen werden können, haben unter Vorbehalt von Absatz
 2 Anspruch auf deren Vergütung zum Stundenansatz und auf eine
 zusätzliche Entschädigung. In der Nacht oder an einem dienstfreien Tag
 geleistete Überstunden berechtigen ebenfalls zu einer zusätzlichen
 Entschädigung, selbst wenn sie ausgeglichen worden sind.
-
+2 Die Überstunden des höheren Kaders werden nur dann vergütet, wenn sie
+sich innerhalb einer im Ausführungsreglement festgelegten Unter- und
 27
 
 Staatspersonal – G
 
 122.70.1
 
-2 Die Überstunden des höheren Kaders werden nur dann vergütet, wenn sie
-
-sich innerhalb einer im Ausführungsreglement festgelegten Unter- und
 Obergrenze bewegen. Die Entschädigung entspricht dem Stundenansatz.
 Nach Auszahlung der Überstunden werden restliche Überstunden
 gestrichen.
@@ -1447,26 +1441,17 @@ Art. 92 bis 94 1)
 1) Diese Bestimmungen sind noch nicht in Kraft, siehe Anmerkung zu Artikel 143.
 
 Art. 95
-
 Belohnung für Erfindungen und Vorschläge
-
 1 Für Erfindungen oder Vorschläge zur Verbesserung der Arbeitsmethoden
-
 haben die Mitarbeiterinnen und Mitarbeiter Anspruch auf eine Belohnung.
-
 2 Für Erfindungen, deren Nutzung für den Staat gewinnbringend ist, haben
-
 die Mitarbeiterinnen und Mitarbeiter ausserdem Anspruch auf eine
 angemessene Entschädigung.
 8. ABSCHNITT
 Zulagen und Gratifikationen
 Art. 96
-
 Arbeitgeberzulage für Kinder
-
-1
-
-Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine
+1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine
 Arbeitgeberzulage für Kinder, sofern sie für deren Unterhalt aufkommen.
 2 Die Anspruchsberechtigung für eine Arbeitgeberzulage für Kinder richtet
 sich nach Artikel 7 des Gesetzes vom 26. September 1990 über die
@@ -1476,6 +1461,7 @@ ausgerichtet; für Kinder in Ausbildung oder invalide Kinder wird der
 Anspruch auf die Zulage bis zum vollendeten 25. Altersjahr verlängert.
 4 Die Ausführungsbestimmungen legen ausserdem fest :
 a) die Höhe der Zulage sowie die Einzelheiten für die Gewährung ;
+
 28
 
 Staatspersonal – G
@@ -1947,41 +1933,40 @@ Personalbeurteilung einer Mitarbeiterin oder eines Mitarbeiters durch die
 vorgesetzte Behörde. Er kann die Dienstchefinnen oder -chefs und die
 Direktorinnen oder Direktoren der Anstalten als letzte Stufe zur
 Behandlung von Wiedererwägungsgesuchen bezeichnen.
+Art. 131a Stellungnahme des Amtes für Personal und Organisation
+1 Die Anstellungsbehörde holt die Stellungnahme des Amtes für Personal
+
+und Organisation ein, bevor sie gegenüber einer Mitarbeiterin oder einem
+Mitarbeiter einen Entscheid trifft.
+2 Der Entscheid hält diese Stellungnahme in geeigneter Weise fest und führt
+gegebenenfalls die Gründe an, aus denen die Anstellungsbehörde davon
+abgewichen ist.
 Art. 132
 
 Beschwerde
 a) Gegenstand
-1 Jeder Entscheid im Sinne von Artikel 4 VRG, den eine Behörde in
-Anwendung dieses Gesetzes über eine Mitarbeiterin oder einen Mitarbeiter
-fällt, kann mit einer Beschwerde an die jeweils vorgesetzte Behörde, bis hin
-zum Staatsrat, angefochten werden.
-2 Die erstinstanzlichen Entscheide und Beschwerdeentscheide des Staatsrats
-können mit einer Beschwerde an das Kantonsgericht angefochten werden.
-3 Entscheide, die eine Personalbeurteilung betreffen, können jedoch nicht
-selbständig Gegenstand einer Beschwerde sein.
-4 Die Spezialgesetze bleiben vorbehalten.
-Art. 133 b) Verfahren
+1 Jeder Entscheid, der in Anwendung dieses Gesetzes gegenüber einer
+Mitarbeiterin oder einem Mitarbeiter getroffen wird, kann mit Beschwerde
+nach dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
+2 Bei Entscheiden, die das Dienstverhältnis einer Mitarbeiterin oder eines
+Mitarbeiters nicht betreffen (z. B. bei der Zuteilung von Parkplätzen), kann
+auf dem Verordnungsweg eine vorgängige Beschwerde an den Staatsrat
+eingeführt werden.
+3 Entscheide, die eine Personalbeurteilung betreffen, sind nicht selbständig
+mit Beschwerde anfechtbar.
+Art. 133
+
+b) Verfahren
+
+1
+
 Das Beschwerdeverfahren richtet sich nach dem Gesetz über die
 Verwaltungsrechtspflege; vorbehalten bleiben die folgenden Absätze.
 2
 Die Beschwerde hat keine aufschiebende Wirkung. Die
 Beschwerdebehörde kann jedoch der Beschwerde auf Antrag der
 Beschwerdeführenden aufschiebende Wirkung verleihen.
-3 Das verwaltungsinterne Beschwerdeverfahren ist kostenlos. Den
-Gesuchstellerinnen und Gesuchstellern können jedoch Verfahrenskosten
-auferlegt werden, wenn diese durch ihr Verschulden entstanden sind oder
-wenn sie mutwillig, missbräuchlich oder leichtfertig ein Verfahren
-eingeleitet haben.
-1
-
-15. KAPITEL
-Schluss- und Übergangsbestimmungen
-Art. 134 Übergang vom alten zum neuen Dienstverhältnis
-Bis zum Ablauf der in der Anstellungsverfügung oder im
-Anstellungsvertrag festgesetzten Probezeit bleibt das alte Gesetz auf die
-Mitarbeiterinnen und Mitarbeiter anwendbar.
-
-1
+3…
 
 38
 
@@ -1989,9 +1974,14 @@ Staatspersonal – G
 
 122.70.1
 
-2
-
-Nach Ablauf der Probezeit nach altem Recht unterstehen die
+15. KAPITEL
+Schluss- und Übergangsbestimmungen
+Art. 134 Übergang vom alten zum neuen Dienstverhältnis
+1 Bis
+zum Ablauf der in der Anstellungsverfügung oder im
+Anstellungsvertrag festgesetzten Probezeit bleibt das alte Gesetz auf die
+Mitarbeiterinnen und Mitarbeiter anwendbar.
+2 Nach Ablauf der Probezeit nach altem Recht unterstehen die
 Mitarbeiterinnen und Mitarbeiter der in Artikel 31 vorgesehenen
 einjährigen Probezeit. Die bereits nach altem Recht geleistete Probezeit
 wird dabei angerechnet.
@@ -2036,38 +2026,18 @@ Gehaltsanspruch
 Mitarbeiterinnen und Mitarbeiter, die bei Inkrafttreten dieses Gesetzes
 einen Gehaltsanspruch wegen Krankheit, Unfall, Schwangerschaft,
 Mutterschaft oder Militärdienst haben.
-2 Grundsätzlich bleibt das alte Gesetz anwendbar.
-Art. 138a Sparmassnahmen 2014–2016
-1 Der Staatsrat wird ermächtigt, in den Jahren 2014, 2015 und 2016 von den
-
-Artikeln 81 und 88 wie folgt abzuweichen.
-2 Der Staatsrat muss die Gehälter nicht an die Teuerung anpassen, solange
-der als Referenz dienende Konsumentenpreisindex 112,0 Punkte (Basis Mai
-2000 = 100 Pkt.) nicht erreicht. Bessert sich die finanzielle Lage
 39
 
 Staatspersonal – G
 
 122.70.1
 
-zwischenzeitlich, so kann der Staatsrat jedoch eine teilweise oder
-vollständige Anpassung vornehmen.
-3 Der Staatsrat kann auf die Gewährung der jährlichen Gehaltserhöhung
-verzichten oder sie innerhalb des Kalenderjahres verschieben.
-4 In den Sektoren, deren Personalkosten vom Staat subventioniert werden,
-werden die Subventionen im gleichen Verhältnis angepasst wie die
-Gehälter des Staatspersonals.
-Art. 138b Sparmassnahmen 2014–2016
-1 In den Jahren 2014, 2015 und 2016 muss sich das gesamte Staatspersonal
+2 Grundsätzlich bleibt das alte Gesetz anwendbar.
 
-an den Sanierungsbemühungen für die Kantonsfinanzen beteiligen.
-2 Der temporäre Solidaritätsbeitrag nach Absatz 1 besteht in einer
-Gehaltskürzung um 1,3 % im Jahr 2014 und um 1 % in den Jahren 2015
-und 2016 auf dem Teil des Grundgehalts, der 39 000 Franken im Jahr
-übersteigt.
-3 Subventioniert der Staat die Lohnkosten gewisser Sektoren, so werden die
-entsprechenden Subventionen im gleichen Verhältnis wie die Gehälter des
-Staatspersonals angepasst.
+Art. 138a Sparmassnahmen 2014–2016
+…
+Art. 138b Sparmassnahmen 2014–2016
+…
 Art. 139
 
 Aufhebung und Änderung anderer Gesetze
@@ -2080,10 +2050,7 @@ wird
 aufgehoben,
 die
 Übergangsbestimmungen dieses Gesetzes bleiben vorbehalten.
-Art. 140
-
-b) Gesetz über die Besoldung des Staatspersonals
-
+Art. 140 b) Gesetz über die Besoldung des Staatspersonals
 Das Gesetz vom 26. Februar 1987 über die Besoldungen des
 Staatspersonals
 (SGF
@@ -2092,22 +2059,21 @@ wird
 aufgehoben,
 die
 Übergangsbestimmungen dieses Gesetzes bleiben vorbehalten.
-Art. 141 c) Gesetz über die Pensionskasse des Staatspersonals
+Art. 141
+
+c) Gesetz über die Pensionskasse des Staatspersonals
+
 Das Gesetz vom 29. September 1993 über die Pensionskasse des
 Staatspersonals (PKG, SGF 122.73.1) wird wie folgt geändert:
 ...
-Art. 142 d) Andere Gesetze
+Art. 142
+
+d) Andere Gesetze
+
 Die mit Inkrafttreten dieses Gesetzes erforderlichen Änderungen anderer
 Gesetze und Reglemente erfolgen in einem Gesetz und in einem
 Anpassungsbeschluss.
-
-40
-
-Staatspersonal – G
-
 Art. 143
-
-122.70.1
 
 Inkrafttreten
 
@@ -2123,4 +2089,4 @@ Artikel 48 Abs. 2, 78–90, 96–107, 110, 136–138 und 140, die am 1. Januar
 2004 in Kraft getreten sind (V 3.11.2003). Das Datum des Inkrafttretens der
 Artikel 92–94 wird zu einem späteren Zeitpunkt festgelegt.
 
-41
+40
