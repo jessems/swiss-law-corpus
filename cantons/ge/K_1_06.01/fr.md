@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 06.01"
 title: "Règlement d'application de la loi sur le réseau de soins et le maintien à domicile"
 lang: "fr"
-version: "2016-04-27"
-source: "https://www.lexfind.ch/tolv/179679/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/179680/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31846"
 format: "pdf"
 ---
@@ -31,12 +31,11 @@ Art. 1 Partenaires
 a) des médecins traitants;
 b) de l’Institution de maintien, d'aide et de soins à domicile (IMAD) (2);
 c) de la Coopérative de soins infirmiers (CSI) et des autres organisations d'aide et de soins à domicile;
-d) des Hôpitaux universitaires de Genève (HUG);
-e) des cliniques de Joli-Mont et de Montana;
-f) des établissements médico-sociaux (EMS);
-g) des structures intermédiaires;
-h) des cliniques privées;
-i) des associations représentant les proches aidants.
+d) des établissements publics médicaux; (4)
+e) des établissements médico-sociaux (EMS); (4)
+f) des structures intermédiaires;(4)
+g) des cliniques privées; (4)
+h) des associations représentant les proches aidants. (4)
 3 Les partenaires formalisent leur engagement dans le réseau de soins en adoptant des règles communes de fonctionnement élaborées au sein de la commission de coordination
 visée à l'article 6 du présent règlement ainsi que des conventions de collaboration.
 4 Des collaborations peuvent être mises en place avec d'autres organismes œuvrant dans le domaine du maintien à domicile, en particulier avec les communes, l'Hospice général et les
@@ -98,8 +97,8 @@ soins.
 Procédure
 
 4 A réception du dossier, la délégation désignée auditionne le bénéficiaire et/ou ses proches, l'institution concernée et les professionnels du programme d'accès aux soins et procède
-aux investigations complémentaires nécessaires.
 
+aux investigations complémentaires nécessaires.
 5 A l'issue de ces démarches, la délégation propose au bénéficiaire la solution d'orientation la plus adéquate compte tenu de ses besoins.
 6 Les demandes sont traitées avec toute la célérité requise dans un délai maximum défini par la commission de coordination.
 7 Le groupe d'experts s'assure de l'harmonisation des pratiques des différentes délégations.
@@ -113,9 +112,9 @@ d'accès aux soins.
 les partenaires du réseau.
 3 Le programme d'accès aux soins est mis en œuvre par le biais d'équipes composées d'infirmiers et d'assistants sociaux de liaison formés à l'évaluation des besoins et à l'orientation
 des bénéficiaires.
-4 L'équipe d'infirmiers et d'assistants sociaux de liaison chargée de l'évaluation est répartie dans les centres de maintien à domicile (CMD) de l’Institution de maintien, d’aide et de soins
-à domicile(2), les Hôpitaux universitaires de Genève et les cliniques de Joli-Mont et de Montana. Elle se déplace à la demande des professionnels des autres institutions d'aide et de
-soins à domicile, des structures intermédiaires, des cliniques privées et des EMS.
+4 L'équipe d'infirmiers et d'assistants sociaux de liaison chargée de l'évaluation est répartie dans les centres de maintien à domicile (CMD) de l'Institution de maintien, d'aide et de soins
+à domicile (IMAD) et les établissements publics médicaux.(4) Elle se déplace à la demande des professionnels des autres institutions d'aide et de soins à domicile, des structures
+intermédiaires, des cliniques privées et des EMS.
 5 Les rôles et responsabilités des partenaires du réseau relativement au programme d'accès aux soins sont précisés dans le cadre de conventions de collaboration conclues avec
 l’Institution de maintien, d’aide et de soins à domicile(2).
 Art. 10 Communication
@@ -180,8 +179,8 @@ Art. 19 Planification des locaux et subventions aux communes
 2 Celles-ci peuvent obtenir une subvention pour :
 a) la construction, l'acquisition, la location, la rénovation et la transformation des locaux destinés à l'aide et aux soins à domicile fournis par l’Institution de maintien, d’aide et de
 soins à domicile(2);
-b) la location de locaux pour les foyers de jour existants et la location de surfaces pour de nouveaux foyers de jour et/ou une antenne d'un centre de maintien à domicile dans les
 
+b) la location de locaux pour les foyers de jour existants et la location de surfaces pour de nouveaux foyers de jour et/ou une antenne d'un centre de maintien à domicile dans les
 immeubles avec encadrement pour personnes âgées (IEPA).
 3 Les institutions qui occupent les locaux financent le mobilier et l'intendance courante des locaux.
 4 Les communes assument quant à elles les frais de consommation d'électricité et d'eau, de chauffage et les frais de nettoyage de ces locaux.
@@ -268,8 +267,8 @@ c) l'absence momentanée de proches aidants;
 d) l'hospitalisation d'un proche aidant;
 e) une mesure de répit pour les proches aidants ou pour la personne elle-même;
 f) les travaux d'aménagement d'un appartement ou d'un immeuble avec encadrement pour les personnes nécessitant des prestations d'aide et de soins à domicile.
-2 Les admissions peuvent se faire soit depuis le domicile du bénéficiaire, soit depuis le service des urgences des Hôpitaux universitaires de Genève ou, exceptionnellement, depuis un
 
+2 Les admissions peuvent se faire soit depuis le domicile du bénéficiaire, soit depuis le service des urgences des Hôpitaux universitaires de Genève ou, exceptionnellement, depuis un
 autre service des Hôpitaux universitaires de Genève. Elles sont planifiées en coordination avec le programme d'accès aux soins.
 3 La durée de séjour est au minimum de 5 jours et au maximum de 45 jours par année. Des dérogations peuvent être accordées d'entente entre l'unité d’accueil temporaire de répit, le
 bénéficiaire, le programme d'accès aux soins et le médecin traitant.
@@ -362,7 +361,6 @@ Relations entre l'exploitant et le fournisseur
 
 6 Une convention de collaboration entre l’exploitant et le fournisseur précise le rôle de chacun pour ce qui a trait à la fourniture des prestations déléguées (notamment aspects
 logistiques et financiers, intendance, prestations, ressources humaines, qualité et responsabilité). Copie de cette convention est transmise au propriétaire, ainsi qu'au département.
-
 Relations entre le propriétaire et le fournisseur
 
 7 Une convention de collaboration entre le propriétaire et le fournisseur précise le rôle de chacun pour ce qui a trait à la fourniture des prestations déléguées (notamment aspects
@@ -440,12 +438,16 @@ Entrée en vigueur
 12.12.2012
 01.01.2013
 20.04.2016
+15.06.2016
 
 01.01.2013
 01.01.2013
 27.04.2016
+01.07.2016
 
 Modifications :
 1. n.t. : 13, 31/2b 3°
 2. n.t. : rectification selon 7C/1, B 2 05 (1/2b, 9/2, 9/4, 9/5, 19/2a)
 3. n. : 32A, 32B, 32C, 32D, 32E; n.t. : 31, 32
+4. n.t. : 1/2d, 9/4 phr. 1;
+a. : 1/2e (d. : 1/2f-i >> 1/2e-h)
