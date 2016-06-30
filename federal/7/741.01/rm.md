@@ -4,8 +4,8 @@ sr: "741.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)"
 lang: "rm"
-version: "2015-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20150520/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20150520-rm-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20160701/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20160701-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
