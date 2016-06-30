@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/101417/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/101433/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "pdf"
 ---
 
-Adopté le 08.05.2007, entrée en vigueur le 01.07.2007 - Etat au 01.01.2014 (en vigueur)
+Adopté le 08.05.2007, entrée en vigueur le 01.07.2007 - Etat au 01.07.2016 (en vigueur)
 
 LOI
 sur le Grand Conseil
@@ -926,7 +926,7 @@ second.
 Une fois constituée, la commission s'organise elle-même et désigne son président et son vice-président. Chacune de ces
 deux fonctions ne peut être occupée par la même personne que pour une durée de cinq ans.
 Art. 63b
-Experts 8
+Experts 8, 14
 1
 La commission établit une liste d'experts pris en dehors du Grand Conseil et ratifiée par le Conseil d'Etat. Demeure
 réservé l'article 39, alinéa 5 de la présente loi.
@@ -1017,7 +1017,7 @@ visite.
 Pendant la visite, la commission, ou une délégation de celle-ci, peut se faire accompagner par l'une ou plusieurs des
 personnes indiquées à l'article 63f, alinéa 4 de la présente loi.
 Art. 63h
-Audition des détenus 8
+Audition des détenus 8, 14
 1
 Les personnes privées de liberté dans les lieux de détention du canton ou placées hors du canton par une autorité vaudoise
 sont avisées du fait qu'elles peuvent s'adresser à la commission en s'inscrivant sur une liste en vue d'une visite annoncée ou
@@ -1054,7 +1054,7 @@ dernières sont jointes au dit rapport.
 Le secrétariat de la commission adresse également le rapport à la direction des lieux de détention visités, ainsi qu'aux
 chefs des départements chargés des affaires pénitentiaires des cantons dont relèvent ces lieux de détention.
 Art. 63k
-Règlement interne 8
+Règlement interne 8, 14
 1
 Sous réserve des précédents articles, la commission adopte un règlement interne fixant son organisation. Elle le soumet au
 Bureau du Grand Conseil pour approbation.
@@ -1116,7 +1116,7 @@ des propositions.
 Les articles 68, 72, 73, 76 à 79 s'appliquent par analogie aux autorités et aux collaborateurs et collaboratrices judiciaires,
 ainsi qu'au Ministère public.
 Art. 68
-Constitution et désignation des membres
+Constitution et désignation des membres13
 1
 La commission d'enquête est instituée sur requête de vingt députés, après que le Conseil d'Etat aura été entendu, par une
 décision du Grand Conseil qui en définit le mandat. Cette décision nécessite la majorité absolue des membres du Grand
@@ -2175,7 +2175,7 @@ SECTION III
 COMMISSION DE PRÉSENTATION
 
 Art. 160
-Nomination 3
+Nomination 3, 13
 1
 La Commission de présentation est composée de neuf députés et quatre experts indépendants. Les experts ne sont pas les
 mêmes selon qu'il s'agisse d'une part de l'élection des juges cantonaux et du procureur général et d'autre part de l'élection
@@ -2258,7 +2258,7 @@ lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la dat
 Entrée en vigueur : 01.07.2007
 
 en vigueur
-Etat au 01.01.2014
+Etat au 01.07.2016
 
 Tableau des modifications ( LGC )
 
@@ -2285,8 +2285,6 @@ Législature 2002-2007, TOME Mai-juin 2007 Grand
 pm 11477. Législature 2002- Conseil 68
 2007, TOME Maijuin 2007 Grand Conseil 16
 
-ev le 01.07.2007
-
 171.01-01
 
 modif. en
@@ -2294,30 +2292,42 @@ bloc le 28.10.2008
 
 (RA/FAO 11.11.2008)
 
-ev le 01.01.2009
+EMPL :
+Législature 2007-2012,
+TOME 6 Conseil d'Etat 368
 
-(RA/FAO 03.07.2007)
+1er débat :
+TOME 6 Grand Conseil 356
 
-(RA/FAO 30.12.2008)
-Actes liés
+2ème débat :
+TOME 6 Grand Conseil 499
 
 Art.
 71
+
+En vigueur le
+
+Etat
+Modification
 
 Alinéa(s)
 2
 
 171.01-02
 
-En vigueur le
-
 modif. en
 bloc le 05.05.2009
 
-Etat
-Modification
-
 (RA/FAO 15.05.2009)
+
+ev le 01.07.2007
+
+ev le 01.01.2009
+
+(RA/FAO 03.07.2007)
+
+(RA/FAO 30.12.2008)
+Actes liés
 
 historique
 
@@ -2481,7 +2491,7 @@ historique
 modif. en
 bloc le 08.03.2011
 
-(RA/FAO 17.05.2011)
+(RA/FAO 22.03.2011)
 
 ev le 01.06.2011
 
@@ -3069,7 +3079,7 @@ En vigueur le
 modif. en
 bloc le 29.05.2012
 
-(RA/FAO 21.08.2012)
+(RA/FAO 26.06.2012)
 
 ev le 01.07.2012
 
