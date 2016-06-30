@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/363"
 title: "Verordnung vom 7. Juni 2004 über das Informationssystem Ordipro des Eidgenössischen Departements für auswärtige Angelegenheiten (Ordipro-Verordnung)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20100101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Angelegenheiten
 235.21
 
 (Ordipro-Verordnung)
-vom 7. Juni 2004 (Stand am 1. Januar 2010)
+vom 7. Juni 2004 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 20001 über die
@@ -53,10 +53,6 @@ a.
 als Grundlage für die administrative Abwicklung der Akkreditierung und des
 Aufenthalts der erfassten Personen;
 
-b.
-
-der Ausstellung und Verwaltung der verschiedenen Kategorien von Legitimationskarten.
-
 AS 2004 2951
 1
 SR 235.2
@@ -73,8 +69,11 @@ SR 0.191.02
 1
 
 235.21
+b.
 
 Datenschutz
+
+der Ausstellung und Verwaltung der verschiedenen Kategorien von Legitimationskarten.
 
 2 Es umfasst die Datensammlungen des Protokolls und der Mission.
 3 Das Departement ist ermächtigt, Anhang 1 nachzuführen.
@@ -330,7 +329,7 @@ den Behörden für die Wehrpflichtersatzabgabe des Bundes und der Kantone,
 ausschliesslich für die Schweizerbürger im Alter zwischen 20 und 30 Jahren;
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf 1. Jan. 2015
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf 1. Jan. 2015
 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 Eingefügt durch Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 6657).
@@ -338,14 +337,17 @@ Eingefügt durch Anhang Ziff. 11 der V vom 12. Dez. 2008 (AS 2008 6305). Fassung
 gemäss Anhang 4 Ziff. II 11 der V vom 4. Dez. 2009 über den Nachrichtendienst des
 Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 
 Ordipro-Verordnung
 
 235.21
 
 h.16 den für die Führung der Einwohnerregister zuständigen Stellen;
-i.17 der ZAS für die Zuweisung und Bekanntgabe der AHV-Versichertennummer.
+i.17 der ZAS für die Zuweisung und Bekanntgabe der AHV-Versichertennummer;
+j.18 der Erhebungsstelle nach Artikel 69d des Bundesgesetzes vom 24. März
+200619 über Radio und Fernsehen für die Erhebung der Abgabe für Radio
+und Fernsehen bei den Haushalten.
 Art. 8
 
 Bekanntgabe der Daten an Personen
@@ -376,7 +378,7 @@ Auskunftsrecht
 
 Ausweisung ihrer Identität Auskunft über die von ihr erfassten Daten verlangen.
 2 Die Auskunft erfolgt schriftlich und kostenlos.
-3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 199218 über
+3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 199220 über
 den Datenschutz verweigert, eingeschränkt oder aufgeschoben werden.
 
 Art. 11
@@ -384,7 +386,28 @@ Art. 11
 Berichtigungsrecht
 
 Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
+
+16
+17
+18
+19
+20
+
+Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+Eingefügt durch Ziff. III der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2151).
+SR 784.40
+SR 235.1
+
+5
+
+235.21
 Art. 12
+
+Datenschutz
 
 Sorgfaltspflichten
 
@@ -394,22 +417,7 @@ Personendaten vorschriftsgemäss bearbeitet werden.
 2 Sie vergewissern sich, dass die Personendaten, die sie in das Ordipro eingeben
 
 oder die sie bekannt geben, richtig, vollständig und nachgeführt sind.
-16
-17
-18
-
-Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-SR 235.1
-
-5
-
-235.21
 Art. 13
-
-Datenschutz
 
 Datensicherheit
 
@@ -459,42 +467,41 @@ Benachrichtigung von der Abreise einer Person mit dem Status «abgemeldet» vers
 die mit dem Status «abgemeldet» versehen werden, sind nach
 Ablauf eines Jahres nur noch für das Protokoll und die Mission verfügbar.
 
+6
+
+Ordipro-Verordnung
+
+235.21
+
 3 Sie werden nach fünf Jahren vernichtet, sofern keine Pendenzen nach Artikel 3
 
 Buchstaben t und u bestehen.
 4 Der Hersteller der Legitimationskarten vernichtet alle gespeicherten Daten spätes-
 
 tens zehn Tage, nachdem er sie erhalten hat.
-
-6
-
-Ordipro-Verordnung
-
 Art. 17
-
-235.21
 
 Anbietepflicht an das Bundesarchiv
 
 Das Protokoll und die Mission bieten die von ihnen bearbeiteten Personendaten vor
 ihrer Vernichtung dem Bundesarchiv an.
 
-5. Abschnitt:19 Schlussbestimmungen
+5. Abschnitt:21 Schlussbestimmungen
 Art. 17a
 
 Übergangsbestimmung zur Änderung vom 21. November 2007
 
 Für die im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekanntgabe
 der AHV-Versichertennummer in Ordipro verzeichneten Personen wird die AHVVersichertennummer erfasst. Das Verfahren richtet sich nach den Artikeln 133bis
-und 134quater der Verordnung vom 31. Oktober 194720 über die Alters- und Hinterlassenenversicherung.
+und 134quater der Verordnung vom 31. Oktober 194722 über die Alters- und Hinterlassenenversicherung.
 
-6. Abschnitt:21 Inkrafttreten
+6. Abschnitt:23 Inkrafttreten
 Art. 18
 Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 
-19
-20
 21
+22
+23
 
 Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
@@ -592,16 +599,16 @@ Schweiz (SR 0.192.122.972.11).
 
 Datenschutz
 
-Anhang 222
+Anhang 224
 (Art. 5 Abs. 4)
 
 Zugriffsmatrix
 
-22
+24
 
 10
 
-Der Text dieses Anhanges wird in der Amtlichen und der Systematischen Sammlungen
-des Bundesrechts nicht veröffentlicht. Separatdrucke sind bei der Ständigen Mission
-der Schweiz beim Büro der Vereinten Nationen und den anderen internationalen
-Organisationen in Genf, Postfach 194, 1211 Genf 20 erhältlich.
+Der Text dieses Anhanges wird in der Amtlichen Sammlung des Bundesrechts nicht
+veröffentlicht. Separatdrucke sind bei der Ständigen Mission der Schweiz beim
+Büro der Vereinten Nationen und den anderen internationalen Organisationen in Genf,
+Postfach 194, 1211 Genf 20 erhältlich.
