@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.100"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2016-02-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.100/versions/3749/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.100/versions/3842/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3007"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den kantonalen Finanzhaushalt
 
 (Finanzhaushaltgesetz)
 
-Vom 14. März 2012 (Stand 29. Februar 2016)
+Vom 14. März 2012 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -425,9 +425,9 @@ beschliesst:
 
 # V. Besondere Kompetenzen
 
-###### § 49 Kompetenzen betreffend die direkt dem Grossen Rat unterstellten oder zugeordneten Behörden und Abteilungen \*
+###### § 49 Kompetenzen betreffend die direkt dem Grossen Rat unterstellten oder zugeordneten Behörden und Abteilungen und der Gerichte \*
 
-<sup>1</sup> Für die direkt dem Grossen Rat unterstellten oder zugeordneten Behörden und Abteilungen entsprechen die Kompetenzen des Grossen Rates denjenigen des Regierungsrates.
+<sup>1</sup> Für die direkt dem Grossen Rat unterstellten oder zugeordneten Behörden und Abteilungen und die Gerichte entsprechen die Kompetenzen des Grossen Rates und des Gerichtsrates denjenigen des Regierungsrates. \*
 
 ###### § 50 Zuständigkeit des Regierungsrates im Bereich des Finanzvermögens
 
@@ -535,7 +535,8 @@ KB 17.03.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 14.03.2012 | 01.04.2012 | Erlass | Erstfassung | KB 17.03.2012 |
-| 13.03.2013 | 28.04.2013 | § 49 | Titel geändert | - |
+| 03.06.2015 | 01.07.2016 | § 49 | Titel geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 49 Abs. 1 | geändert | KB 06.06.2015 |
 | 28.02.2016 | 29.02.2016 | § 50 Abs. 1 | geändert | - |
 | 28.02.2016 | 29.02.2016 | § 50a | eingefügt | - |
 | 28.02.2016 | 29.02.2016 | § 50b | eingefügt | - |
@@ -545,7 +546,8 @@ KB 17.03.2012
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.03.2012 | 01.04.2012 | Erstfassung | KB 17.03.2012 |
-| § 49 | 13.03.2013 | 28.04.2013 | Titel geändert | - |
+| § 49 | 03.06.2015 | 01.07.2016 | Titel geändert | KB 06.06.2015 |
+| § 49 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 50 Abs. 1 | 28.02.2016 | 29.02.2016 | geändert | - |
 | § 50a | 28.02.2016 | 29.02.2016 | eingefügt | - |
 | § 50b | 28.02.2016 | 29.02.2016 | eingefügt | - |
