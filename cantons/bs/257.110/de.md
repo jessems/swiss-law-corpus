@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/12127/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/12129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ermittlungsverfahren: Verordnung
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 1. Juli 2014)
+Vom 21. Dezember 2010 (Stand 1. Juli 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen
 Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober
@@ -61,9 +61,22 @@ SG 257.100.
 1
 
 257.110
-§ 3.
+§ 2a. 4)
 
 Strafprozess / Rechtshilfe / Opferhilfe
+
+Zuständigkeit zur Durchführung des polizeilichen Ermittlungsverfahrens bei von Jugendlichen begangenen
+Vergehen und Übertretungen
+
+Die Bestimmungen zur Verfolgung von Jugendlichen gemäss
+§ 2 Abs. 2 des Gesetzes über die Einführung der Schweizerischen Jugendstrafprozessordnung bleiben vorbehalten.
+2
+Kantonspolizei und Verwaltungsbehörden mit Ermittlungsbefugnis
+sind nur in den in Anhang 3 zugewiesenen oder auf Einzelverfügungen der Jugendanwaltschaft in anderen Fällen gemäss Anhängen 1
+und 2 zur Durchführung des polizeilichen Ermittlungsverfahrens zuständig.
+1
+
+§ 3.
 
 Kompetenzen der Kantonspolizei und der Verwaltungsbehörden mit Ermittlungsbefugnis
 
@@ -102,7 +115,20 @@ die Beschreibung der vorgeworfenen Taten, namentlich Ort,
 Zeit, Art und Folgen der Tatausführung;
 d)
 die Auflistung der sichergestellten und beschlagnahmten Gegenstände und Vermögenswerte;
+1
+
+4)
+
+2
+
+Eingefügt am 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+
+Ermittlungsverfahren: Verordnung
+
+257.110
+
 e)
+
 den Antrag, das Verfahren einzustellen, einen Strafbefehl zu
 erlassen oder Anklage zu erheben;
 f)
@@ -112,13 +138,6 @@ die Aufstellung über die Verfahrenskosten.
 3
 Die Überweisung mit Antrag ist der beschuldigten Person durch die
 überweisende Strafverfolgungsbehörde anzukündigen.
-1
-
-2
-
-Ermittlungsverfahren: Verordnung
-
-257.110
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2011 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren vom 16. Dezember 1997
@@ -144,7 +163,7 @@ AuG (SR 142.20)
 
 115 Abs. 1 und 2
 116 Abs. 1
-117 Abs. 1
+117 Abs. 1 und 2
 118 Abs. 1 und 2
 119 Abs. 1
 
@@ -157,6 +176,7 @@ StGB (SR 311.0)
 238 Abs. 2
 239
 252
+291
 
 TSchG (SR 455)
 
@@ -199,6 +219,45 @@ Sprengstoffgesetz (SR 941.41)
 
 Ermittlungsverfahren: Verordnung
 
+Anhang 3
+
+257.110
+
+Anhang 3
+Zuständigkeit bei von Jugendlichen begangenen Vergehen und
+Übertretungen
+Erlass
+
+Artikel / §
+
+Zuständige Behörde
+
+AuG (SR 142.20)
+
+115 Abs. 1
+und 2
+
+JSD
+
+118 Abs. 1
+und 2
+
+JSD
+
+119 Abs. 1
+
+JSD
+
+SVG (SR 741.01)
+
+VerkehrsunJSD
+fälle
+Art. 93 Abs. 2
+
+1
+
+Ermittlungsverfahren: Verordnung
+
 Anhang 2
 
 257.110
@@ -221,6 +280,10 @@ JSD, WSU, GWK
 
 JSD, WSU, GWK
 
+117 Abs. 3
+
+JSD, WSU, GWK
+
 120
 
 JSD, WSU, GWK
@@ -237,11 +300,23 @@ ZStV (SR 211.112.2)
 
 JSD
 
+DSG (SR 235.1)
+
+34, 35
+
+JSD
+
 UWG (SR 241)
 
 24
 
 WSU
+
+ZPO (SR 272)
+
+258 Abs. 1
+
+JSD
 
 StGB (SR 311.0)
 
@@ -251,14 +326,18 @@ JSD
 
 282bis
 
-JSD
+PD
 
 292
 
 PD, BVD, ED, FD,
 JSD, GD, WSU,
-Gebäudeversicherung
-/ Abteilung Feuerpolizei
+Gebäudeversicherung /
+Abteilung Feuerpolizei
+
+295
+
+JSD, Appellationsgericht, Strafgericht
 
 323
 
@@ -267,14 +346,11 @@ Appellationsgericht
 Betreibungs- und
 Konkursamt)
 
-restliche
-Übertretungen
-
-Stawa
-
 Bundeserlasse
 AuG (SR 142.20)
 
+restliche Über- Stawa
+tretungen
 BBG (SR 412.10)
 
 62 und 63
@@ -289,9 +365,7 @@ BVD
 
 TSchG (SR 455)
 
-Übertretungen
-
-JSD, GD
+Übertretungen JSD, GD
 
 WG (SR 514.54)
 
@@ -300,22 +374,6 @@ WG (SR 514.54)
 JSD
 
 34 Abs. 1 lit. f GWK, EZV
-BZG (SR 520.1)
-
-68 Abs. 3 und JSD
-4, 69
-
-Alkoholgesetz (SR 680)
-
-57 Abs. 3
-
-BVD, JSD
-
-SVG (SR 741.01) und zuge-
-
-Übertretun-
-
-BVD, JSD, GWK,
 1
 
 257.110 Anhang 2
@@ -328,64 +386,53 @@ Artikel / §
 
 Zuständige Behörde
 
-hörige Verordnungen
-(SR 741.11 ff.)
+BZG (SR 520.1)
 
-gen
+68 Abs. 3 und
+4, 69 Abs. 1
+und 2
 
-EZV
+JSD
 
-91
+WPEG (SR 661)
 
-GWK, EZV
+Art. 41 und 43 JSD
 
-96 Ziff. 1
-Abs. 3 i.V.m.
-67 VRV
+Alkoholgesetz (SR 680)
 
-GWK, EZV
+57
 
-99 Ziff. 8
-i.V.m.
-57b Abs. 1
+BVD, JSD
 
-GWK, EZV
-
-99 Ziff. 8
-i.V.m. 91
-Abs. 1, 2 und
-3 lit. a
-und c
-VRV
-
-GWK, EZV
-
-42 Abs. 3bis
-lit. a
-VZV
-
-GWK, EZV
-
+SVG (SR 741.01) und zugehö- Übertretungen BVD, JSD, GWK, EZV
+rige Verordnungen (SR 741.11
+ff.)
 SDR (SR 741.621)
 
 19 ff.
 
 JSD
 
+Eisenbahngesetz 86 (EGB, SR
+742.101)
+
+86
+
+JSD, Transportunternehmungen der öffentlichen Hand (wie BVB
+und die SBB)
+
 PBG (SR 745.1)
 
-57 Abs. 1 lit.
-a
-und Abs. 2
+57 Abs. 3 und
+4
 
-Transportunternehmungen der öffentlichen Hand (wie die
+Transportunternehmungen der öffentlichen
+Hand (wie die
 BVB und die SBB)
 
 BSG (SR 747.201)
 
-Übertretungen
-
-JSD, WSU
+Übertretungen JSD, WSU
 
 FMedG (SR 810.11)
 
@@ -414,31 +461,17 @@ GD
 
 BetmG (SR 812.121)
 
+19a, 19c, 21
+Abs. 2 und 22
+
 Stawa
-19a, 19c, 20
-Ziff. 2, 21
-Ziff. 1 und 22
 
 Heilmittelgesetz
 (SR 812.21)
 
 87
 
-2
-
 GD
-
-Ermittlungsverfahren: Verordnung
-
-Anhang 2
-
-257.110
-
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
 
 ChemG (SR 813.1)
 
@@ -472,24 +505,32 @@ GD
 Epidemiengesetz
 (SR 818.101)
 
-35 Abs. 2
+83
 
 GD
 
-BG über die Sicherheit von
-technischen Einrichtungen
-und Geräten (SR 819.1)
+2
 
-13
+Ermittlungsverfahren: Verordnung
 
+Erlass
+
+Anhang 2
+
+Artikel / §
+
+BG über die Produktesicherheit 17
+(PrSG, SR 930.11)
+
+257.110
+
+Zuständige Behörde
 WSU
 
 Arbeitsgesetz
 (SR 822.11)
 
-Übertretungen
-
-WSU
+Übertretungen WSU
 
 AZG (SR 822.21)
 
@@ -518,10 +559,9 @@ AVG (SR 823.11)
 WSU
 
 BG über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer
-(SR 823.20)
-
 12
+entsandten Arbeitnehmerinnen
+und Arbeitnehmer (SR 823.20)
 
 JSD, WSU
 
@@ -557,47 +597,29 @@ WSU
 
 TSG (SR 916.40)
 
-47 Übertretungen und
-48
+47 ÜbertreJSD, GD
+tungen und 48
 
-JSD, GD
-
-3
-
-257.110 Anhang 2
-
-Strafprozess Rechtshilfe Opferhilfe
-
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
-
-JSG (SR 922.0
+JSG (SR 922.0)
 
 18
 
 JSD
 
 BG betreffend die Lotterien
-und die gewerbsmässigen
-Wetten (SR 935.51)
-
-Übertretungen
-
-JSD
-
+Übertretungen JSD
+und die gewerbsmässigen Wetten (SR 935.51)
 Sprengstoffgesetz
 (SR 941.41)
 
-JSD
 37 Ziff. 1
-Übertretungen und Ziff.
-2
-38
-
 JSD
+Übertretungen
+und Ziff. 2
+38 Ziff. 1
+JSD
+Übertretungen
+und Ziff. 2
 
 Waldgesetz
 (SR 921.0)
@@ -613,6 +635,18 @@ Fischereigesetz
 
 WSU
 
+3
+
+257.110 Anhang 2
+
+Strafprozess Rechtshilfe Opferhilfe
+
+Erlass
+
+Artikel / §
+
+Zuständige Behörde
+
 BG über das Messwesen
 (SR 941.20)
 
@@ -621,7 +655,8 @@ BG über das Messwesen
 WSU
 
 BG über das Gewerbe der
-Reisenden (SR 943.1)
+Reisenden
+(SR 943.1)
 
 14
 
@@ -633,107 +668,91 @@ Ermittlungsverfahren: Verordnung
 
 Erlass
 
-Artikel / §
-
 Anhang 2
 
 257.110
 
+Artikel / §
+
 Zuständige Behörde
 
-Kantonale Erlasse 1 )
-Gesetz betreffend das 23
+Gesetz betreffend das
 Aufenthaltswesen
 (SG 122.200)
 
-JSD
-
-Übertretungsstrafgesetz (SG 253.100)
-Gestützt auf § 37
-Gesetz über die Einführung der Schweizerischen Strafprozessordnung
-(EG StPO)
-vom 13. Oktober
-2010 (SG 257.100)
-und die Baselstädtische Ordnungsbussenverordnung vom
-6. Dezember 2005
-(SG 257.115) sind die
-ihre Dienstuniform
-tragenden Angehörigen der Kantonspolizei berechtigt, für die
-mit einem Stern (*)
-bezeichneten Übertretungen Bussen bis
-CHF 300 direkt zu
-verhängen und einzukassieren. Dasselbe gilt für Mitarbeitende des Amts für
-Umwelt und Energie,
-die durch ihre Kleidung als solche gekennzeichnet sind,
-für die mit (X) bezeichneten Übertretungen.
-
-16 Diensterschwerung
+28
 
 JSD
 
+IDG (SG 153.260)
+
+51
+
+JSD
+
+Kantonale Erlasse1)
+
+Übertretungsstrafgesetz 16 Diensterschwerung
+(SG 253.100) Gestützt
 17 Unterlassung
+auf § 37 Gesetz über
 der Nothilfe
-
-JSD
-
-18 Selbsthilfe
-
-JSD
-
-19 Menschenansammlungen
-
-JSD
-
-20 gefährliche
-Einrichtungen
-
-JSD, BVD
-
-21 (*) Betreten
+die Einführung der
+Schweizerischen Straf- 18 Selbsthilfe
+prozessordnung
+19 Menschenansamm(EG StPO)
+vom 13. Oktober 2010 lungen
+(SG 257.100) und die 20 Gefährliche
+Baselstädtische OrdEinrichtungen
+nungsbussenverordnung vom 6. Dezember 21 (*) Betreten
 verbotener Orte
-
-JSD
-
-22 (*,x) Strassenanschläge
-
-JSD, WSU
-
-22a Plakatwerbung
-für Alkohol und Tabak auf privatem
-Grund
-
-GD
-
+2005 (SG 257.115)
+sind die ihre Dienstuni22 (*,x) Strassenanform tragenden Angeschläge
+hörigen der Kantonspolizei berechtigt, für die 22a Plakatwerbung
+mit einem Stern (*)
+für Alkohol und Tabak
+bezeichneten Übertre- auf privatem Grund
+tungen Bussen bis
 23 (*) Strassenverkehr
-
-JSD
-
-24 Unterhalt der
-Erschliessungsanlagen
-
-BVD
-
+CHF 300 direkt zu
+verhängen und einzu- 23a Anwerbung auf
+kassieren. Dasselbe gilt öffentlichem Raum
+für Mitarbeitende des
+Amts für Umwelt und 24 Unterhalt der ErEnergie, die durch ihre schliessungsanlagen
+Kleidung als solche
 25 (*,x) Kehrichtabfuhr
-
-JSD, WSU
-
-26 (*) Verrichten
+gekennzeichnet sind,
+X
+für die mit ( ) bezeich- 26 (*) Verrichten
+neten Übertretungen.
 der Notdurft
-
-JSD
-
-27 (*) öffentliches
+27 (*) Öffentliches
 Baden
-
-JSD
 
 1)
 
-Abschn. „Kantonale Erlasse“ geändert durch RRB vom 31. 1. 2012 (wirksam
-seit 1. 7. 2012) und durch § 11 Ziff. 3 der Verordnung über den Abbruch und
-die Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014 (wirksam
-seit 1. 7. 2014, SG 730.400) sowie durch die Verordnung über die Wohnraumförderung (Wohnraumförderverordnung, WRFV) vom 17. 6. 2014
-(wirksam seit 1. 7. 2014, SG 861.520).
+JSD
+JSD
+JSD
+JSD
+JSD, BVD
+JSD
+JSD, WSU
+GD
+
+JSD
+JSD
+BVD
+JSD, WSU
+JSD
+JSD
+
+Abschn. „Kantonale Erlasse“ geändert durch RRB vom 31. 1. 2012 (wirksam seit
+1. 7. 2012) und durch § 11 Ziff. 3 der Verordnung über den Abbruch und die
+Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014 (wirksam seit 1. 7.
+2014, SG 730.400) sowie durch die Verordnung über die Wohnraumförderung
+(Wohnraumförderverordnung, WRFV) vom 17. 6. 2014 (wirksam seit 1. 7. 2014,
+SG 861.520).
 5
 
 257.110 Anhang 2
@@ -745,18 +764,19 @@ Artikel / §
 
 Zuständige Behörde
 
-27 Abs. 1 öffentliches GD
+27 Abs. 1 Öffentliches
 Baden
-ED
-27 Abs. 2 Benützungsvorschriften der
-öffentlichen Badeanstalten
+
+GD
+
+27 Abs. 2 Benützungs- ED
+vorschriften der öffentlichen Badeanstalten
 28 (*) Betteln
 und Kollektieren
 
-JSD (Betteln),
-BVD (Kollektieren)
+JSD (Betteln)
 
-29 öffentliche
+29 Öffentliche
 Ruhetage
 
 JSD
@@ -770,31 +790,46 @@ Unfug
 
 JSD
 
-32 Lautsprecheranla- JSD
-gen
-33 (*) lärmende
+32 Lautsprecheranlagen
+
+JSD
+
+33 (*) Lärmende
 Tätigkeit während
 der Nacht
 
 JSD, WSU
 
-35 (*) Rauschzustand JSD
+35 (*) Rauschzustand
+
+JSD
+
 35a Verkaufsverbot
 von Tabakwaren
 an Minderjährige
 
 GD
 
-38 Strassenprostitution
+35b Filmvorführungen
+und Medienprodukte
+
+ED
+
+37 Verkehr mit Gefangenen
 
 JSD
 
-38a Salonprostitution JSD
-39 nicht bewilligte
-Versammlungen
-und Demonstrationen
+38 Strassenprostitution JSD
 
 6
+
+38a Salonprostitution
+
+JSD
+
+39 Nicht bewilligte
+Versammlungen
+und Demonstrationen
 
 JSD
 
@@ -816,7 +851,7 @@ Versammlungen
 
 JSD
 
-41 öffentliche
+41 Öffentliche
 Veranstaltungen
 
 JSD
@@ -830,12 +865,10 @@ und Schifffahrt
 
 WSU
 
-45 öffentliche
+45 Öffentliche
+WSU
 Gas-, Wasser und
 Elektrizitätseinrichtungen
-
-WSU
-
 46 Bestattungs- und
 Friedhofwesen
 
@@ -844,20 +877,17 @@ BVD
 47 Niederlassung
 und Aufenthalt
 
-JSD, Gemeinden
-Bettingen und Riehen
+JSD, Gemeinden Bettingen und Riehen
 
-48 amtliche Ausweise JSD, Gemeinden
-Bettingen und Riehen
-50 Feuerwehrdienstpflicht
+48 Amtliche Ausweise
 
-JSD
+JSD, Gemeinden Bettingen und Riehen
 
 51 Namensführung
 
 JSD
 
-53 öffentliche
+53 Öffentliche
 Versicherungen
 
 GD, WSU
@@ -870,8 +900,11 @@ FD
 
 WSU
 
-54b Abs. 2-7 und 9-13 WSU
+54b Abs. 2-7 und 9-13
 Umweltschutz
+
+WSU
+
 54b Abs. 8 Umweltschutz (*,x)
 
 JSD, WSU
@@ -892,17 +925,19 @@ Artikel / §
 
 Zuständige Behörde
 
-55 Schutz von öffent- BVD, JSD
-lichem und privatem
+55 Schutz von öffentli- BVD, JSD
+chem und privatem
 Eigentum
 56 (*) Schutz der
-BVD, JSD
 Allmend und der
 öffentlichen Anlagen
+
+BVD, JSD
+
 56aWassernutzung
 BVD, WSU
 und Abwassergebühren
-57 öffentliche
+57 Öffentliche
 Brunnen
 
 WSU
@@ -911,10 +946,7 @@ WSU
 
 JSD
 
-59 Alarmeinrichtungen
-
-JSD
-
+59 Alarmeinrichtungen JSD
 60 Grenzzeichen
 
 BVD
@@ -925,7 +957,7 @@ und Flüssigkeiten
 
 BVD
 
-62 gesundheitswidriges Wohnen
+62 Gesundheitswidriges Wohnen
 
 GD
 
@@ -934,8 +966,8 @@ Privatboden
 
 JSD
 
-64 akademische Gra- ED
-de und Diplome
+64 Akademische Grade ED
+und Diplome
 65 Advokatur
 und Notariat
 
@@ -957,6 +989,8 @@ Artikel / §
 Zuständige Behörde
 
 66 Medizinalberufe
+und Tätigkeiten im
+Bereich der Komplementärmedizin
 
 GD
 
@@ -964,7 +998,7 @@ GD
 
 GD
 
-68 berufliche Leistungsfähigkeit
+68 Berufliche Leistungsfähigkeit
 
 ED
 
@@ -972,12 +1006,9 @@ ED
 
 BVD, JSD, WSU
 
-70 öffentliche
-Ruhetage, Ladenschlusszeiten der
-Verkaufslokale
-
-WSU
-
+70 Öffentliche Ruheta- WSU
+ge, Ladenschlusszeiten
+der Verkaufslokale
 71 Preisangaben
 
 WSU
@@ -990,15 +1021,18 @@ PD
 74 Ganten
 
 Appellationsgericht
-(Verfolgung durch
-die Zivilgerichtsschreiberei)
+(Verfolgung durch die
+Zivilgerichtsschreiberei)
 
 75 Handel mit
 Wertgegenständen
 
 JSD
 
-76 Wertpapierhandel WSU
+76 Wertpapierhandel
+
+WSU
+
 77 Wach- und
 Schliessgeschäfte
 
@@ -1010,10 +1044,10 @@ JSD
 
 79 Kaminfeger
 
-Gebäudeversicherung / Abteilung
-Feuerpolizei
+Gebäudeversicherung /
+Abteilung Feuerpolizei
 
-80 Trödeln
+80 Pfandleihgewerbe
 
 JSD
 
@@ -1025,8 +1059,6 @@ ED
 
 257.110 Anhang 2
 Erlass
-
-10
 
 Strafprozess Rechtshilfe Opferhilfe
 
@@ -1048,7 +1080,7 @@ Stempel
 
 JSD
 
-86 baupolizeiliche
+86 Baupolizeiliche
 Bestimmungen, Vorschriften über die
 Zweckentfremdung
 von Wohnraum und
@@ -1056,13 +1088,14 @@ Sicherungsmassnahmen, bei Bauten
 
 BVD
 
-87 Halten gefährlicher Tiere
+87 Halten gefährlicher
+Tiere
 
 JSD, GD
 
 88 Scheumachen
-Hetzen und Lärm
-von Tieren
+Hetzen und Lärm von
+Tieren
 
 JSD, GD
 
@@ -1080,10 +1113,11 @@ JSD, WSU
 BVD
 
 91 Abs. 2 Natur und
+WSU
 Landschaftsschutz;
 Schädlingsbekämpfung
 
-WSU
+10
 
 93 Schiessen und
 Feuerwerk
@@ -1093,8 +1127,8 @@ Feuerpolizei
 
 94 Feuergefahr
 
-Gebäudeversicherung / Abteilung
-Feuerpolizei
+Gebäudeversicherung /
+Abteilung Feuerpolizei
 
 Ermittlungsverfahren: Verordnung
 
@@ -1108,47 +1142,10 @@ Artikel / §
 
 Zuständige Behörde
 
-Nicht-ärztliche Medizinalberufe-Verordnung 2 )
-(SG 310.150)
+Gesundheitsgesetz
+(GesG, SG 300.100)
 
-28
-
-GD
-
-Reglement betreffend die
-Stellvertretung und Assistenz
-von Ärzten, Zahnärzten und
-Tierärzten (SG 310.220)
-
-14
-
-GD
-
-Verordnung betreffend die
-Zahnärzte 3 ) (SG 310.240)
-
-15
-
-GD
-
-Verordnung betreffend die
-selbständige Berufsausübung
-der Psychotherapeuten 4 )
-(SG 310.400)
-
-14 Abs. 2
-
-GD
-
-Verordnung betreffend Mass- 33
-nahmen gegen die Tuberkulose (SG 321.900)
-
-GD
-
-Arzneimittelverordnung
-(SG 340.100)
-
-12
+63
 
 GD
 
@@ -1159,26 +1156,18 @@ Chemikalienverordnung
 
 GD
 
-Apothekenverordnung 5 )
-(SG 349.100)
-
-30
-
-GD
-
 Vollziehungsverordnung zum
-BG über Lebensmittel und
-Gebrauchsgegenstände
+BG über Lebensmittel und Gebrauchsgegenstände
 (SG 351.100)
 
 12
 
 GD
 
-30
-Verordnung betreffend die
-Bekämpfung von Tierseuchen
+Verordnung betreffend die Bekämpfung von Tierseuchen
 (SG 361.300)
+
+19
 
 GD
 
@@ -1190,46 +1179,19 @@ Kantons Basel-Stadt
 
 GD
 
-Viehversicherungsgesetz
-(SG 361.800)
-
-20
-
-GD
-
-2)
-
-Diese Verordnung ist aufgehoben.
-Diese Verordnung ist aufgehoben.
-4)
-Diese Verordnung ist aufgehoben.
-5)
-Diese Verordnung ist aufgehoben.
-3)
-
-11
-
-257.110 Anhang 2
-
-Strafprozess Rechtshilfe Opferhilfe
-
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
-
 Hundegesetz (SG 365.100)
 
 21
 
-BVD, JSD, GD,
-Gemeinden Bettingen und Riehen
+BVD, JSD, GD, Gemeinden Bettingen
+und Riehen
 
-Tierschutzverordnung 6 )
+Tierschutzverordnung2)
 (SG 365.500)
 
-20
+Verweis auf
+Strafbestimmung (§ 87
+ÜStG) im Ingress
 
 GD
 
@@ -1245,7 +1207,7 @@ Reglement über den Betrieb
 einer Tierkörpersammelstelle
 (TKS) (SG 369.200)
 
-13
+10
 
 GD
 
@@ -1256,42 +1218,13 @@ Friedhofordnung
 
 BVD
 
-7 und 8
-Absenzen- und Disziplinarverordnung der Berufsschulen
-(SG 420.220)
-
-ED
-
-Kollektiergesetz 7 )
-(SG 561.800)
-
-8
-
-BVD
-
 Verordnung betreffend
-Messen und Märkte in der
-Stadt Basel (SG 562.320)
+Messen und Märkte in der Stadt
+Basel (SG 562.320)
 
 44
 
 PD
-
-Gesetz über das Hausierwesen, die Wanderlager, den
-zeitweiligen Gewerbebetrieb,
-die öffentlichen Aufführungen und Schaustellungen sowie das Trödel- und Pfandleihgewerbe 8 ) (SG 562.520)
-
-43
-
-JSD
-
-Polizeiliche Vorschriften
-betreffend Hausierwagen
-(SG 562.550)
-
-5
-
-JSD
 
 Gastgewerbegesetz
 (SG 563.100)
@@ -1307,20 +1240,15 @@ Taxigesetz (SG 563.200)
 
 JSD
 
-6)
+2)
 
-Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Tierschutzverordnung vom 7. 2. 2012.
-7)
-Dieses Gesetz ist aufgehoben.
-8)
-Dieses Gesetz ist aufgehoben.
-12
+Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Tierschutzverordnung
+vom 7. 2. 2012.
+11
 
-Ermittlungsverfahren: Verordnung
+257.110 Anhang 2
 
-Anhang 2
-
-257.110
+Strafprozess Rechtshilfe Opferhilfe
 
 Erlass
 
@@ -1336,18 +1264,29 @@ Spielcasinogesetz
 JSD
 
 Gesetz betreffend den
+18
 Vollzug des Bundesgesetzes
 über die baulichen
-Massnahmen im Zivilschutz
-(SG 576.200)
-
-18
+Massnahmen im Zivilschutz (SG
+576.200)
 
 JSD
 
-Bau- und Planungsverordnung (SG 730.110)
+Gesetz über die Nutzung des
+öffentlichen Raums (NöRG,
+SG 724.100)
 
-66 Abs. 1 lit. b BVD
+48
+
+BVD
+
+Bau- und Planungsverordnung
+(SG 730.110)
+
+66 Abs. 1 lit. b
+und c
+
+BVD
 
 Baumschutzgesetz
 (SG 789.700)
@@ -1372,21 +1311,22 @@ die Heimarbeit
 WSU
 
 Gesetz betreffend das
-ständige staatliche Einigungsamt (SG 813.300)
-
-35
+35 - 37
+ständige staatliche Einigungsamt
+(SG 813.300)
 
 WSU
 
 Familienzulagengesetz
 (SG 820.100)
 
-30
-
 WSU
 
-20
-Gesetz über die Wohnraumförderung (Wohnraumfördergesetz, WRFG; SG 861.500)
+30
+
+Gesetz über die Wohnraumför- 20
+derung (Wohnraumfördergesetz,
+WRFG; SG 861.500)
 
 FD/WSU
 
@@ -1401,26 +1341,27 @@ für Forstrevier Bettingen und Riehen
 Jagdverordnung
 (SG 912.210)
 
-30 Abs. 2
+30
 
 JSD, Gemeinden
 Bettingen und Riehen
 
-Kleinschifffahrtsverordnung
-(SG 955.100)
+Kleinschifffahrtsverordnung (SG 7
+955.100)
 
-7
+12
 
 JSD, WSU
 
-13
+Ermittlungsverfahren: Verordnung
 
-257.110 Anhang 2
 Erlass
 
-Strafprozess Rechtshilfe Opferhilfe
+Anhang 2
 
 Artikel / §
+
+257.110
 
 Zuständige Behörde
 
@@ -1432,31 +1373,39 @@ Viehhandelskonkordat
 
 GD
 
+Interkantonale Vereinbarung
+über die Anerkennung von Ausbildungsabschlüssen
+(SG 419.900)
+
+11
+
+ED, GD
+
 Hafenordnung für die
 Rheinhäfen beider Basel
 (SG 955.460)
 
 5 Abs. 1 Über- WSU
 tretungen von
-schifffahrtsund hafenpolizeilichen
-Vorschriften
+schifffahrtsund hafenpolizeilichen Vorschriften
 
-Interkantonalen Vereinbarung 10 Abs. 2 lit. d WSU
+Interkantonalen Vereinbarung
+10 Abs. 2 lit. d WSU
 zwischen den Kantonen BaselStadt, Basel-Landschaft und
-Aargau in Rheinschifffahrtsund Hafenangelegenheiten
-(SG 955.700)
+Aargau in Rheinschifffahrts- und
+Hafenangelegenheiten (SG
+955.700)
 Kommunale Erlasse
-Ordnung betreffend Gartenarbeiten mit motorisch
+Ordnung betreffend Gartenarbei- Übertretungen
+ten mit motorisch
 betriebenen Geräten
 (BeE 253.150)
 
-Übertretungen
-
 Gemeinde Bettingen
 
-Ordnung der Abfallbehandlung in der Gemeinde Bettingen (BeE 786.100)
-
-25
+Ordnung der Abfallbehandlung 25
+in der Gemeinde Bettingen (BeE
+786.100)
 
 Gemeinde Bettingen
 
@@ -1475,31 +1424,28 @@ Allmendordnung
 
 Gemeinde Riehen
 
-Reglement über die Strassenreinigung in der Gemeinde
-Riehen (RiE 727.200)
+Reglement über die Strassenreinigung in der Gemeinde Riehen
+(RiE 727.200)
 
 9
 
 Gemeinde Riehen
 
-14
+13
 
-Ermittlungsverfahren: Verordnung
-
+257.110 Anhang 2
 Erlass
 
-Anhang 2
+Strafprozess Rechtshilfe Opferhilfe
 
 Artikel / §
 
-257.110
-
 Zuständige Behörde
 
-Ordnung betreffend Strassen- 19
-und Kanalisationsbeiträge
-sowie Gebühren über die
-Ableitung von Abwassern
+Ordnung betreffend Strassen19
+und Kanalisationsbeiträge sowie
+Gebühren über die Ableitung
+von Abwassern
 (RiE 750.100)
 
 Gemeinde Riehen
@@ -1513,7 +1459,8 @@ Immenbächlein
 
 Gemeinde Riehen
 
-Ordnung der Abfallbehandlung in der Gemeinde Riehen
+Ordnung der Abfallbehandlung
+in der Gemeinde Riehen
 (RiE 786.100)
 
 25
@@ -1548,4 +1495,4 @@ Staatsanwaltschaft des Kantons Basel-Stadt
 WSU
 Departement für Wirtschaft, Soziales und Umwelt
 
-15
+14
