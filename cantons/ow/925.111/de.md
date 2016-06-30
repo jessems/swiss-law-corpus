@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "925.111"
 title: "Ausführungsbestimmungen zum bäuerlichen Boden- und Pachtrecht"
 lang: "de"
-version: "2011-10-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/925.111/versions/597/show_as_json"
+version: "2016-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/925.111/versions/1684/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13276"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum bäuerlichen Boden- und Pachtrecht
 
-vom 26.08.2008 (Stand 01.10.2011)
+(AB BGBB)
+
+vom 26.08.2008 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -23,11 +25,11 @@ beschliesst:
 
 ###### Art. 1 Landwirtschaftliches Gewerbe
 
-<sup>1</sup> Als landwirtschaftliche Gewerbe im Sinne von Art. 5 Bst. a des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB)[^2] gelten landwirtschaftliche Betriebe, die mindestens ein Arbeitsaufkommen von einer Standardarbeitskraft (SAK) aufweisen.
+<sup>1</sup> Als landwirtschaftliche Gewerbe im Sinne von Art. 5 Bst. a des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB)[^2] gelten landwirtschaftliche Betriebe, die mindestens ein Arbeitsaufkommen von 0,8 Standardarbeitskräften (SAK) aufweisen. \*
 
 <sup>2</sup> Für die Berechnung des erforderlichen Arbeitsaufkommens in SAK gelten die Faktoren gemäss Art. 2a der Verordnung über das bäuerliche Bodenrecht (VBB)[^3]. An die SAK werden nicht angerechnet:
 
-- a. Tiere, für welche Hofdüngerabnahmeverträge zur Erfüllung des ökologischen Leistungsnachweises notwendig sind;
+- a. \* …
 - b. bei Bauvorhaben für Wohnbauten: Flächen, die mit Bauverbot belegt sind.
 
 ###### Art. 2 Ortsüblicher Bewirtschaftungsbereich
@@ -72,7 +74,8 @@ Ursprüngliche Fundstelle: OGS 2008, 67
 
 geändert durch
 
-- Nachtrag vom 20. September 2011, in Kraft seit 1. Oktober 2011 (OGS 2011, 48)
+- Nachtrag vom 20. September 2011, in Kraft seit 1. Oktober 2011 (OGS 2011, 48),
+- Nachtrag vom 14. Juni 2016, in Kraft seit 1. Juli 2016 (OGS 2016, 41)
 
 OGS 2008, 67
 
@@ -83,12 +86,16 @@ OGS 2008, 67
 | 26.08.2008 | 01.09.2008 | Erlass | Erstfassung | OGS 2008, 67 |
 | 20.09.2011 | 01.10.2011 | Art. 4 | totalrevidiert | OGS 2011, 48 |
 | 20.09.2011 | 01.10.2011 | Art. 7 Abs. 2 | eingefügt | OGS 2011, 48 |
+| 14.06.2016 | 01.07.2016 | Art. 1 Abs. 1 | geändert | OGS 2016, 41 |
+| 14.06.2016 | 01.07.2016 | Art. 1 Abs. 2, a. | aufgehoben | OGS 2016, 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.08.2008 | 01.09.2008 | Erstfassung | OGS 2008, 67 |
+| Art. 1 Abs. 1 | 14.06.2016 | 01.07.2016 | geändert | OGS 2016, 41 |
+| Art. 1 Abs. 2, a. | 14.06.2016 | 01.07.2016 | aufgehoben | OGS 2016, 41 |
 | Art. 4 | 20.09.2011 | 01.10.2011 | totalrevidiert | OGS 2011, 48 |
 | Art. 7 Abs. 2 | 20.09.2011 | 01.10.2011 | eingefügt | OGS 2011, 48 |
 
