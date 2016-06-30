@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.010"
 title: "Verordnung zum Kindes- und Erwachsenenschutz"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/52487/it"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/52491/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9871"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza relativa alla protezione dei minori e degli adulti
 (OPMinA)
-del 11 dicembre 2012 (stato 1 gennaio 2013)
+del 11 dicembre 2012 (stato 1 luglio 2016)
 
 emanata dal Governo l'11 dicembre 2012
 visto l'art. 66 della legge d'introduzione al Codice civile svizzero 1)
@@ -62,15 +62,16 @@ CSC 210.100
 È considerato diploma riconosciuto un diploma a livello di bachelor conseguito
 presso un'università o un'alta scuola pedagogica, una scuola universitaria professionale o un istituto di formazione equivalente.
 Art. 3
-2. Rimunerazione dei membri a titolo accessorio dell'autorità
+2. Compenso per i membri a titolo accessorio dell'autorità *
 1
-I membri a titolo accessorio dell'autorità sono rimunerati per le sedute, lo studio
-degli atti o altre attività tramite una retribuzione per giorno oppure, in caso sia stato
-stabilito un volume d'impiego fisso o minimo, tramite una forfetaria mensile.
+Per le sedute, lo studio degli atti o altre attività, i membri a titolo accessorio
+dell'autorità ricevono un compenso per giorno oppure, in caso sia stato stabilito un
+volume d'impiego fisso o minimo, una forfetaria mensile. *
 2
-L'indennità lavorativa per giorno si colloca tra 500 e 800 franchi. Il Governo stabilisce l'aliquota concreta al momento della nomina, in considerazione del tempo richiesto e delle conoscenze specialistiche necessarie.
+Il compenso per giorno si colloca tra 500 e 800 franchi. Il Governo stabilisce l'aliquota concreta al momento della nomina, in considerazione del tempo richiesto e
+delle conoscenze specialistiche necessarie. *
 3
-Per il resto fanno stato le prescrizioni dell'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni.
+Per il resto fanno stato le prescrizioni dell'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni1). *
 Art. 4
 3. Incompatibilità
 1
@@ -86,34 +87,31 @@ e la costante reperibilità.
 Art. 6
 Direzione
 1
-Oltre ai compiti elencati nella legge, la direzione stabilisce in particolare:
-a)
-l'attività generale, lo svolgimento delle pratiche e delle procedure, nonché le
-competenze e le responsabilità all'interno dell'autorità di protezione dei minori
-e degli adulti;
-b)
-la collaborazione generale con le autorità e le istituzioni interessate.
+La direzione disciplina la propria organizzazione e i compiti tramessile per legge in
+un regolamento interno. *
+a) * …
+b) * …
 2
 La direzione è l'autorità centrale per le Convenzioni dell'Aia sulla protezione dei
-minori e degli adulti1), nonché l'autorità d'esecuzione per il ritorno di minori 2).
+minori e degli adulti2), nonché l'autorità d'esecuzione per il ritorno di minori 3).
 3
-Il segretariato è diretto dal servizio di supporto dell'autorità di protezione dei minori e degli adulti di cui fa parte il presidente.
-
-1)
-
-2)
-
-2
-
-Art. 2 cpv. 1 della legge federale sul rapimento internazionale dei minori e sulle Convenzioni dell'Aia sulla protezione dei minori e degli adulti (LF-RMA; RS 211.222.32)
-Art. 12 cpv. 1 LF-RMA
-
-215.010
+…*
 Art. 7
 Competenze di diritto del personale
 1
 Le facoltà spettanti al servizio secondo la legge sul personale cantonale vengono ri levate dal direttore delle singole autorità di protezione dei minori e degli adulti.
+1)
+2)
 
+3)
+
+2
+
+CSC 170.420
+Art. 2 cpv. 1 della legge federale sul rapimento internazionale dei minori e sulle Convenzioni dell'Aia sulla protezione dei minori e degli adulti (LF-RMA; RS 211.222.32)
+Art. 12 cpv. 1 LF-RMA
+
+215.010
 1.2. PROCEDURA
 Art. 8
 Tipo di procedura
@@ -134,35 +132,32 @@ Art. 10
 2. in caso di gravi ingerenze nei diritti della personalità
 1
 Sono considerati una grave ingerenza nei diritti della personalità in particolare la
-revoca dell'esercizio dei diritti civili, nonché la revoca della custodia o la revoca
-dell'autorità parentale.
+revoca dell'esercizio dei diritti civili, nonché la privazione del diritto di determinare
+il luogo di dimora o la revoca dell'autorità parentale. *
 Art. 11
-3. del comune di domicilio
+3. dell'ente pubblico *
 1
-Prima della decisione, al comune di domicilio va data la possibilità di prendere posizione, se la misura prevista tocca in misura sostanziale gli interessi del comune, in
-particolare quelli di tipo finanziario. In caso di pericolo nel ritardo, gli va concessa
-la possibilità di prendere posizione a posteriori.
+Prima della decisione, all'ente pubblico competente per l'assistenza di diritto pubblico va data la possibilità di prendere posizione, se la misura prevista tocca in misu ra sostanziale i suoi interessi, in particolare quelli di tipo finanziario. In caso di pericolo nel ritardo, gli va concessa la possibilità di prendere posizione a posteriori. *
 Art. 12
 Comunicazioni ufficiali
 1
-Il dispositivo delle decisioni va comunicato in particolare:
-a)
-ai comuni di domicilio, se le decisioni hanno o possono avere per loro conseguenze a livello di costi;
+Il dispositivo delle decisioni o un suo estratto va comunicato in particolare: *
+a) * agli enti pubblici competenti per l'assistenza di diritto pubblico, se le decisioni
+hanno o possono avere per loro conseguenze a livello di costi;
 b)
 agli uffici controllo abitanti, se è necessario un aggiornamento dei dati nel registro degli abitanti o nel catalogo elettorale;
-c)
-alle autorità scolastiche, se vi è stata una revoca della custodia o se è interessata l'autorità parentale;
+c) * alle autorità scolastiche, se vi è stata una privazione del diritto di determinare
+il luogo di dimora o se è interessata l'autorità parentale;
 d)
 agli uffici del registro fondiario, se viene limitato l'esercizio dei diritti civili di
 un proprietario fondiario;
-3
-
-215.010
 e)
-
 all'Amministrazione delle imposte, se è stata concessa assistenza giudiziaria
 gratuita.
 
+3
+
+215.010
 Art. 13
 Termine di conservazione
 1
@@ -202,6 +197,7 @@ Facoltà di impartire istruzioni
 L'autorità di protezione dei minori e degli adulti impartisce le istruzioni necessarie
 alla gestione delle curatele e delle tutele, in particolare riguardo all'allestimento
 dell'inventario, al tipo e all'estensione della gestione contabile e del rendiconto.
+
 4
 
 215.010
@@ -232,7 +228,7 @@ Art. 20
 Rendiconto
 1. Contenuto
 1
-Il rendiconto comprende il rapporto e il conto.
+Il rendiconto comprende il rapporto ed eventualmente il conto. *
 2
 Il conto comprende:
 a)
@@ -326,11 +322,10 @@ fr. 100.– fino a fr. 10 000.–
 3
 In procedimenti che causano un onere particolarmente elevato può essere prelevata
 una tassa di decisione fino a 100 000 franchi.
-Art. 26
-Spese per l'accertamento della fattispecie
-1
-Le spese fatturate da terzi per l'accertamento della fattispecie sono parte integrante
-delle spese procedurali.
+Art. 26 *
+
+…
+
 Art. 27
 Assunzione delle spese
 1
@@ -346,11 +341,14 @@ Rinuncia alla riscossione delle spese
 Particolari circostanze tali da giustificare la rinuncia parziale o totale alla riscossione delle spese procedurali possono sussistere in particolare in caso di:
 a)
 rinuncia a disporre una misura;
-b)
-misure di protezione dei minori, se il patrimonio dei genitori si colloca al di
-sotto della parte non computabile di 10 000 franchi e se il loro reddito è appena sufficiente per far fronte ai loro impegni e al loro mantenimento;
+b) * misure di protezione dei minori, se il reddito dei genitori, di chi detiene l'autorità parentale o del genitore tenuto al mantenimento è appena sufficiente per
+far fronte agli impegni e al mantenimento e se il patrimonio si colloca al di
+sotto della parte non computabile di 10 000 franchi;
 c)
 persone per le quali è dimostrata la dipendenza dall'assistenza sociale pubblica.
+2
+La persona interessata, i genitori oppure il genitore che detiene l'autorità parentale
+o è tenuto al mantenimento devono rendere nota la situazione di reddito e patrimoniale all'autorità di protezione dei minori e degli adulti. *
 
 4.2. COSTI DELLE MISURE
 Art. 29
@@ -359,30 +357,34 @@ Compenso e rimborso spese
 1. In generale
 1
 Il compenso per la gestione di curatele e tutele si calcola di norma in base all'onere
-di tempo necessario per adempiere i compiti in modo appropriato.
+di tempo necessario per adempiere i compiti in modo appropriato nonché alla situa zione personale della persona interessata. *
 2
 L'autorità di protezione dei minori e degli adulti può prevedere un tetto di spesa
-nella sua decisione relativa alla costituzione di una misura.
+nella sua decisione. *
 3
 Il compenso concreto e il rimborso spese vengono fissati dall'autorità di protezione
-dei minori e degli adulti, di norma con l'accettazione del rendiconto.
+dei minori e degli adulti, di norma su richiesta, con l'accettazione del rendiconto. *
 
 7
 
 215.010
 Art. 30
-2. Curatori professionali
+2. Compenso per curatori professionali *
 1
-Il compenso dei curatori professionali viene calcolato sulla base di una tariffa oraria. Questa si colloca tra 90 e 120 franchi ed è fissata dall'autorità di protezione dei
-minori e degli adulti.
+Il compenso avviene secondo tariffa oraria. Questa si colloca tra 90 e 120 franchi
+ed è fissata dall'autorità di protezione dei minori e degli adulti. *
+1bis
+Il compenso nella protezione degli adulti si colloca di norma tra 500 e
+10 000 franchi all'anno. In casi straordinari ci si può scostare dal limite superiore
+pari a 10 000 franchi. *
 2
-La gestione di curatele e tutele nella protezione dei minori viene di norma compensata con una forfetaria. Questa si colloca tra 500 e 5 000 franchi all'anno e può essere adeguatamente aumentata, tuttavia al massimo raddoppiata, in caso di particolare
-sollecitazione.
+Il compenso nella protezione dei minori avviene di norma tramite una forfetaria.
+Questa si colloca tra 500 e 5000 franchi all'anno e può essere adeguatamente aumentata, tuttavia al massimo raddoppiata, in caso di particolare sollecitazione. *
 3
-Il compenso rappresenta un contributo ai costi salariali e infrastrutturali, nonché
-alle spese.
+Il compenso rappresenta un contributo alle spese d'esercizio dell'ufficio dei curatori
+professionali. *
 Art. 31
-3. Curatori privati
+3. Compenso per curatori privati *
 1
 I curatori privati vengono di norma indennizzati con una forfetaria.
 2
@@ -392,36 +394,37 @@ Per provvedimenti straordinari può essere fissato un compenso dipendente dall'o
 4
 Se la curatela richiede la nomina di uno specialista, per i provvedimenti specialistici concreti questi può essere indennizzato secondo la tariffa oraria usuale per la ri spettiva professione.
 5
-Spese ed esborsi in contanti vengono rimborsati se vengono dimostrati e se erano
-necessari. Un indennizzo forfetario delle spese può essere convenuto in anticipo con
-l'autorità di protezione dei minori e degli adulti.
-Art. 32
-Rinuncia alla riscossione delle spese nella protezione dei minori
-1
-Si può rinunciare del tutto o in parte alla riscossione di spese per le misure, se il patrimonio dei genitori si colloca al di sotto della parte non computabile di
-10 000 franchi e se il loro reddito è appena sufficiente per far fronte ai loro impegni
-e al loro mantenimento.
-Art. 33
+…*
+Art. 32 *
 
-Incasso
-1. Curatore professionale
+…
+
+Art. 32a *
+4. Rimborso spese
 1
-Per l'incasso del compenso, del rimborso spese e degli esborsi in contanti dei cura tori professionali è competente l'ente responsabile del rispettivo ufficio dei curatori
-professionali.
+Le spese vengono rimborsate se vengono dimostrate e se erano necessarie.
+2
+Un rimborso spese forfetario può essere convenuto in anticipo con l'autorità di protezione dei minori e degli adulti.
+Art. 33
+Incasso a favore dell'ufficio dei curatori professionali *
+1
+Per l'incasso del compenso e del rimborso spese dei curatori professionali è competente l'ente responsabile del rispettivo ufficio dei curatori professionali. *
+Art. 34
+
+Assunzione provvisoria delle spese e incasso a favore di curatori privati *
+1
+L'autorità di protezione dei minori e degli adulti di norma anticipa il compenso e il
+rimborso spese dei curatori privati. *
 
 8
 
 215.010
-Art. 34
-2. Titolari di mandati privati
-1
-Se non vi sono terzi tenuti al pagamento e se non sussiste un obbligo di assistenza
-di diritto pubblico da parte dell'ente pubblico, il compenso, il rimborso spese e gli
-esborsi in contanti dei curatori privati sono di norma provvisoriamente a carico
-dell'autorità di protezione dei minori e degli adulti.
 2
-Se l'autorità di protezione dei minori e degli adulti si fa carico provvisoriamente dei
-costi per il compenso, il rimborso spese e gli esborsi in contanti, il diritto al rimbor so passa a questa autorità.
+
+Se l'autorità di protezione dei minori e degli adulti anticipa il compenso e il rimborso spese, il diritto al rimborso passa a questa autorità. *
+3
+Per l'incasso del compenso e del rimborso spese dei curatori privati è competente
+l'Amministrazione delle finanze. *
 Art. 35
 Mandato precauzionale
 1
@@ -488,6 +491,9 @@ Disposizione transitoria
 1
 Il compenso e il rimborso spese per la gestione di mandati fino al momento
 dell'entrata in vigore della presente ordinanza sono calcolati secondo il diritto previgente.
+2
+Procedimenti pendenti al momento dell'entrata in vigore delle modifiche vengono
+proseguiti secondo il nuovo diritto. *
 Art. 41
 Entrata in vigore
 1
@@ -504,18 +510,202 @@ L'appendice non è contenuta nella CSC, vedi FUC 2012, p. 4080 segg.
 Tabella modifiche - Secondo decisione
 Decisione
 11.12.2012
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
 
 Entrata in vigore
 01.01.2013
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Elemento
 atto normativo
+Art. 3
+Art. 3 cpv. 1
+Art. 3 cpv. 2
+Art. 3 cpv. 3
+Art. 6 cpv. 1
+Art. 6 cpv. 1, a)
+Art. 6 cpv. 1, b)
+Art. 6 cpv. 3
+Art. 10 cpv. 1
+Art. 11
+Art. 11 cpv. 1
+Art. 12 cpv. 1
+Art. 12 cpv. 1, a)
+Art. 12 cpv. 1, c)
+Art. 20 cpv. 1
+Art. 26
+Art. 28 cpv. 1, b)
+Art. 28 cpv. 2
+Art. 29 cpv. 1
+Art. 29 cpv. 2
+Art. 29 cpv. 3
+Art. 30
+Art. 30 cpv. 1
+Art. 30 cpv. 1bis
+Art. 30 cpv. 2
+Art. 30 cpv. 3
+Art. 31
+Art. 31 cpv. 5
+Art. 32
+Art. 32a
+Art. 33
+Art. 33 cpv. 1
+Art. 34
+Art. 34 cpv. 1
+Art. 34 cpv. 2
+Art. 34 cpv. 3
+Art. 40 cpv. 2
 
 Cambiamento
 prima versione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+modifica
+modifica
+modifica titolo
+abrogazione
+abrogazione
+introduzione
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
 
 Rimando AGS
--
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
 
 11
 
@@ -524,17 +714,201 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 3
+Art. 3 cpv. 1
+Art. 3 cpv. 2
+Art. 3 cpv. 3
+Art. 6 cpv. 1
+Art. 6 cpv. 1, a)
+Art. 6 cpv. 1, b)
+Art. 6 cpv. 3
+Art. 10 cpv. 1
+Art. 11
+Art. 11 cpv. 1
+Art. 12 cpv. 1
+Art. 12 cpv. 1, a)
+Art. 12 cpv. 1, c)
+Art. 20 cpv. 1
+Art. 26
+Art. 28 cpv. 1, b)
+Art. 28 cpv. 2
+Art. 29 cpv. 1
+Art. 29 cpv. 2
+Art. 29 cpv. 3
+Art. 30
+Art. 30 cpv. 1
+Art. 30 cpv. 1bis
+Art. 30 cpv. 2
+Art. 30 cpv. 3
+Art. 31
+Art. 31 cpv. 5
+Art. 32
+Art. 32a
+Art. 33
+Art. 33 cpv. 1
+Art. 34
+Art. 34 cpv. 1
+Art. 34 cpv. 2
+Art. 34 cpv. 3
+Art. 40 cpv. 2
 
 12
 
 Decisione
 11.12.2012
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
 
 Entrata in vigore
 01.01.2013
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Cambiamento
 prima versione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+modifica
+modifica
+modifica titolo
+abrogazione
+abrogazione
+introduzione
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
 
 Rimando AGS
--
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
