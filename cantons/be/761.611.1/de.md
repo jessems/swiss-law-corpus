@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.611.1"
 title: "Verordnung über die Besteuerung der Strassenfahrzeuge und den Bezug von Forderungen durch das Strassenverkehrs- und Schifffahrtsamt"
 lang: "de"
-version: "2013-10-28"
-source: "https://www.lexfind.ch/tolv/106435/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/202064/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20235"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Besteuerung der Strassenfahrzeuge und den Bezug von
 Forderungen durch das Strassenverkehrs- und Schifffahrtsamt * (BSFV)
-vom 28.10.1998 (Stand 28.10.2013)
+vom 28.10.1998 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12d, 17, 19 und 21 des Gesetzes vom 12. März 1998 über
@@ -120,11 +120,7 @@ Die Hinterlegung der Kontrollschilder ist Voraussetzung für die Rückerstattung
 
 Bei der Auflösung von Wechselschildern erfolgt die Revision der Veranlagung
 aufgrund der Annullation des Fahrzeugausweises.
-Art. 6 *
-
-…
-
-Art. 7 *
+Art. 6–7 *
 
 …
 
@@ -276,7 +272,7 @@ Invalidität
 1
 Die Voraussetzungen für eine Ausnahme von der Steuerpflicht nach Artikel 3
 Absatz 2 Buchstabe d des Gesetzes vom 12. März 1998 über die Besteuerung
-der Strassenfahrzeuge (BSFG3)) gelten als erfüllt, wenn eine Behinderung der
+der Strassenfahrzeuge (BSFG1)) gelten als erfüllt, wenn eine Behinderung der
 Fortbewegungsfähigkeit in dem Sinne vorliegt, dass
 a
 
@@ -292,8 +288,9 @@ eine Behinderung der Fortbewegungsfähigkeit im Sinne von Absatz 1 bestätigt,
 oder die Verfügung einer Behörde über die Ausrichtung von Hilflosenentschädigung aufgrund einer Behinderung in der Fähigkeit zur Fortbewegung und Kontaktaufnahme.
 3
 
-Bestehen Zweifel über das Vorliegen der Voraussetzungen für die Ausnahme
-von der Motorfahrzeugsteuerpflicht, kann die Bestätigung durch eine vertrauensärztliche Untersuchung verlangt werden.
+Mangelt es dem qualifizierten ärztlichen Zeugnis an Aussagekraft oder bestehen Zweifel über das Vorliegen der Voraussetzungen für die Ausnahme von der
+Motorfahrzeugsteuerpflicht, kann die Bezugsbehörde eine Untersuchung und
+einen Bericht durch eine weitere Ärztin oder einen weiteren Arzt verlangen. *
 Art. 15a * Gemeinsamer Haushalt
 1
 Ist eine Person infolge Invalidität auf ein Motorfahrzeug angewiesen, ohne
@@ -306,7 +303,7 @@ a
 b*
 c*
 
-3)
+1)
 
 gemeinsamer Wohnung,
 einer anderen Wohnung im gleichen Gebäude,
@@ -743,19 +740,23 @@ Beschluss
 18.09.2013
 18.09.2013
 18.09.2013
+16.03.2016
 
 761.611.1
 Inkrafttreten
 28.10.2013
 28.10.2013
 28.10.2013
+01.07.2016
 
 Element
 Art. 15a Abs. 2, b
 Art. 15a Abs. 2, c
 Art. 15a Abs. 3
+Art. 15 Abs. 3
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -764,6 +765,7 @@ BAG-Fundstelle
 13-75
 13-75
 13-75
+16-027
 
 761.611.1
 
@@ -798,6 +800,7 @@ Art. 14 Abs. 1
 Art. 14 Abs. 4
 Art. 15
 Art. 15
+Art. 15 Abs. 3
 Art. 15a
 Art. 15a Abs. 2, b
 Art. 15a Abs. 2, c
@@ -812,7 +815,6 @@ Art. 23b
 Art. 23c
 Art. 23d
 Art. 23e
-Titel T1
 
 Beschluss
 28.10.1998
@@ -842,6 +844,7 @@ Beschluss
 31.10.2012
 20.10.2004
 28.04.2010
+16.03.2016
 28.04.2010
 18.09.2013
 18.09.2013
@@ -856,7 +859,6 @@ Beschluss
 31.10.2012
 31.10.2012
 31.10.2012
-28.04.2010
 
 Inkrafttreten
 01.01.1999
@@ -886,6 +888,7 @@ Inkrafttreten
 01.01.2013
 01.01.2005
 01.01.2011
+01.07.2016
 01.01.2011
 28.10.2013
 28.10.2013
@@ -900,7 +903,6 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2011
 
 Änderung
 Erstfassung
@@ -930,15 +932,15 @@ geändert
 aufgehoben
 geändert
 geändert
-eingefügt
-geändert
 geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -974,6 +976,7 @@ BAG-Fundstelle
 12-102
 04-84
 10-38
+16-027
 10-38
 13-75
 13-75
@@ -988,10 +991,10 @@ BAG-Fundstelle
 12-102
 12-102
 12-102
-10-38
 
 15
 Element
+Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
@@ -999,10 +1002,12 @@ Art. T2-1
 761.611.1
 Beschluss
 28.04.2010
+28.04.2010
 31.10.2012
 31.10.2012
 
 Inkrafttreten
+01.01.2011
 01.01.2011
 01.01.2013
 01.01.2013
@@ -1011,8 +1016,10 @@ Inkrafttreten
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 BAG-Fundstelle
+10-38
 10-38
 12-102
 12-102
