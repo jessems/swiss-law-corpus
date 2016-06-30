@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.110"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2009-11-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.110/versions/3196/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.110/versions/3859/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3437"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Personalgesetz \*
 
-Vom 27. Juni 2000 (Stand 29. November 2009)
+Vom 27. Juni 2000 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel Stadt,
 
@@ -53,7 +53,7 @@ erlässt folgende Verordnung:
 
 - a) Sachbearbeiterinnen / Sachbearbeiter des Bürgerrechtsdienstes
 - b) Funktionen des Militärs Basel-Stadt, welche Disziplinargewalt gegenüber Angehörigen der Armee auszuüben haben
-- c) Funktionen des Bevölkerungsschutzes Basel-Stadt, welche Verzeigungsverfahren durchführen und/oder im Instruktionsbereich tätig sind
+- c) \* Funktionen des Bevölkerungsschutzes Basel-Stadt, welche die Überweisungen mit Antrag an die Staatsanwaltschaft vornehmen und/oder im Instruktionsbereich tätig sind
 - d) \* ...
 
 # C. Nebenämter
@@ -228,6 +228,7 @@ KB 08.07.2000
 | 11.12.2007 | 16.12.2007 | § 13 Abs. 5 | eingefügt | - |
 | 11.12.2007 | 16.12.2007 | § 19 Abs. 2 | geändert | - |
 | 24.11.2009 | 29.11.2009 | § 16 | totalrevidiert | - |
+| 28.06.2016 | 01.07.2016 | § 4 Abs. 1, lit. c) | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -237,6 +238,7 @@ KB 08.07.2000
 | Erlasstitel | 11.12.2007 | 16.12.2007 | geändert | - |
 | § 1 | 11.12.2007 | 16.12.2007 | totalrevidiert | - |
 | § 3 | 11.12.2007 | 16.12.2007 | totalrevidiert | - |
+| § 4 Abs. 1, lit. c) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 4 Abs. 1, lit. d) | 11.12.2007 | 16.12.2007 | aufgehoben | - |
 | § 9 | 11.12.2007 | 16.12.2007 | totalrevidiert | - |
 | § 13 Abs. 5 | 11.12.2007 | 16.12.2007 | eingefügt | - |
