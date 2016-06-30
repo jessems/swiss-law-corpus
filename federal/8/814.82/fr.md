@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150701-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ sur la procédure de consentement préalable en connaissance de cause
 applicable à certains produits chimiques qui font l’objet
 d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 1er juillet 2015)
+du 10 novembre 2004 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -163,7 +163,7 @@ e.
 
 le pays d’importation;
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
 de cette mod. dans tout le texte.
 
 O PIC
@@ -392,8 +392,8 @@ a.
 
 s’agissant de la première exportation suivant l’inscription de la substance ou
 de la préparation à l’annexe 1: au plus tard 15 jours avant l’exportation;
-Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 5
 
@@ -480,8 +480,8 @@ O PIC
 
 Art. 1710
 
-Tâches d’exécution des bureaux de douane
-et collaboration de l’OFEV
+Tâches d’exécution des bureaux de douane et
+collaboration de l’OFEV
 
 1 Les bureaux de douane contrôlent par sondage ou à la demande de l’OFEV si les
 
@@ -508,8 +508,8 @@ La présente ordonnance entre en vigueur le 1er janvier 2005.
 11
 12
 
-Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 RS 813.153.1
@@ -558,8 +558,8 @@ Dichloro-1,2 éthane #
 Produit à usage
 industriel
 
-Acide trichloro-2,4,5 phénoxyacétique
-et ses sels #
+Acide trichloro-2,4,5 phénoxyacétique et
+ses sels #
 
 93-76-5
 
@@ -810,8 +810,8 @@ Oxyde d’éthylène #
 Pesticide
 
 Tous les chlorofluorocarbures totalement
-halogénés avec au plus 3 atomes
-de carbone (CFC)
+halogénés avec au plus 3 atomes de carbone
+(CFC)
 Fénitrothion
 
 Catégorie
@@ -846,9 +846,9 @@ X=halogène et 0  n  7)
 Produit à usage
 industriel
 
-Tous les fluorocarbures bromés
-totalement halogénés avec au plus
-3 atomes de carbone (halons)
+Tous les fluorocarbures bromés totalement
+halogénés avec au plus 3 atomes de carbone
+(halons)
 
 Produit à usage
 industriel
@@ -877,16 +877,16 @@ Hexachlorobenzène #
 
 Pesticide
 
-Tous les fluorocarbures bromés
-partiellement halogénés avec au
-plus 3 atomes de carbone (HBFC)
+Tous les fluorocarbures bromés partiellement
+halogénés avec au plus 3 atomes de carbone
+(HBFC)
 
 Produit à usage
 industriel
 
-Tous les chlorofluorocarbures
-partiellement halogénés avec au
-plus 3 atomes de carbone (HCFC)
+Tous les chlorofluorocarbures partiellement
+halogénés avec au plus 3 atomes de carbone
+(HCFC)
 
 Produit à usage
 industriel
@@ -937,9 +937,8 @@ Mirex
 
 2385-85-5
 
-Pesticide,
-produit à usage
-industriel
+Pesticide, produit à
+usage industriel
 
 Monolinuron
 
@@ -979,15 +978,13 @@ industriel
 
 Nonylphénol
 
-Pesticide,
-produit à usage
-industriel
+Pesticide, produit à
+usage industriel
 
 Nonylphénol éthoxylate
 
-Pesticide,
-produit à usage
-industriel
+Pesticide, produit à
+usage industriel
 
 Octabromodiphényléther #
 
@@ -996,15 +993,13 @@ industriel
 
 Octylphénol
 
-Pesticide,
-produit à usage
-industriel
+Pesticide, produit à
+usage industriel
 
 Octylphénol éthoxylate
 
-Pesticide,
-produit à usage
-industriel
+Pesticide, produit à
+usage industriel
 
 Paraquat
 
@@ -1023,24 +1018,18 @@ Pentabromodiphényléther #
 Produit à usage
 industriel
 
-Pentachlorophénol et ses sels et composés
-de pentachlorophénoxy #
+Pentachlorophénol et ses sels et composés de 87-86-5
+pentachlorophénoxy #
 
-87-86-5
-
-Pesticide,
-produit à usage
-industriel
+Pesticide, produit à
+usage industriel
 
 Sulfonates de perfluorooctane (PFOS)
-C8F17SO2X
-(X = OH, sel métallique [O–M+],
-halogénure, amide ou autres dérivés,
-y compris les polymères) #
-
 1763-23-1
-2795-39-3
+C8F17SO2X (X = OH, sel métallique [O–M+], 2795-39-3
+halogénure, amide ou autres dérivés, y
 et autres
+compris les polymères) #
 
 Produit à usage
 industriel
@@ -1056,19 +1045,6 @@ Perthane
 72-56-0
 
 Pesticide
-
-11
-
-814.82
-
-Protection de l’équilibre écologique
-
-Substance/préparation
-
-N° CAS
-correspondant(s)
-
-Catégorie
 
 Biphényles polybromés (PBB) #
 
@@ -1095,10 +1071,22 @@ Terphényles polychlorés (PCT) #
 
 Produit à usage
 industriel
+11
+
+814.82
+
+Substance/préparation
+
+Protection de l’équilibre écologique
+
+N° CAS
+correspondant(s)
 
 Composés du mercure, y compris composés
 inorganiques, composés du type alkylmercure, alkyloxyalkyle et arylmercure #
 Quintozène
+
+Catégorie
 
 Pesticide
 
@@ -1146,8 +1134,8 @@ Tétrachlorure de carbone
 Produit à usage
 industriel
 
-Tétrachlorophénol et ses sels et
-composés de tétrachlorophénoxy
+Tétrachlorophénol et ses sels et composés de
+tétrachlorophénoxy
 Toxaphène (camphéchlore) #
 
 8001-35-2
@@ -1180,19 +1168,6 @@ Vamidothion
 
 Pesticide
 
-12
-
-814.82
-
-O PIC
-
-Substance/préparation
-
-N° CAS
-correspondant(s)
-
-Catégorie
-
 Zinèbe
 
 12122-67-7
@@ -1207,11 +1182,11 @@ et autres
 
 Pesticide
 
-13
+12
 
 814.82
 
-Protection de l’équilibre écologique
+O PIC
 
 Annexe 214
 (art. 2, al. 1, let. b)
@@ -1298,8 +1273,8 @@ Dieldrine
 Pesticide
 
 Dinitro-ortho-crésol (DNOC) et ses sels
-(tels que le sel d’ammonium,
-le sel de potassium et le sel de sodium)
+(tels que le sel d’ammonium, le sel de
+potassium et le sel de sodium)
 
 534-52-1
 2980-64-5
@@ -1370,30 +1345,38 @@ Pesticide
 
 14
 
-14
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 11 avr. 2016, en vigueur depuis le
+1er juil. 2016 (RO 2016 1405).
 
-Nouvelle teneur selon le ch. I de l’O de l’OFEV du 1er déc. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4503).
+13
 
 814.82
 
-O PIC
-
 Substance/préparation
+
+Protection de l’équilibre écologique
 
 N° CAS
 correspondant(s)
 
 Composés de mercure, y compris composés
-inorganiques et composés du type alkylmercure, alkyl-oxyalkyle et arylmercure
+inorganiques et composés du type alkylmercure, alkyloxyalkyle et arylmercure
 
 Catégorie
+
+Pesticide
+
+Methamidophos
+
+10265-92-6
 
 Pesticide
 
 Monocrotophos
 
 6923-22-4
+
+Pesticide
 
 Parathion
 
@@ -1411,6 +1394,8 @@ Toxaphène
 
 8001-35-2
 
+Pesticide
+
 Tous les composés du tributylétain,
 en particulier:
 – l’oxyde de tributylétain
@@ -1422,10 +1407,6 @@ en particulier:
 – le naphténate de tributylétain
 
 Pesticide
-
-Pesticide
-Pesticide
-
 56-35-9
 1983-10-4
 2155-70-6
@@ -1436,26 +1417,14 @@ Pesticide
 
 Formulations de poudres pour poudrage
 contenant un mélange:
-– de bénomyle à une concentration égale
 17804-35-2
+– de bénomyle à une concentration égale
 ou supérieure à 7 %
-– de carbofurane à une concentration égale
-1563-66-2
+– de carbofurane à une concentration égale 1563-66-2
 ou supérieure à 10 %
-– de thiram à une concentration égale ou
 137-26-8
+– de thiram à une concentration égale ou
 supérieure à 15 %
-
-Préparation pesticide
-extrêmement
-dangereuse
-
-Methamidophos
-(formulations liquides solubles de la
-substance qui contiennent plus de 600 g
-de principe actif par litre)
-
-10265-92-6
 
 Préparation pesticide
 extrêmement
@@ -1463,8 +1432,8 @@ dangereuse
 
 Phosphamidon
 (formulations liquides solubles de la
-substance qui contiennent plus de 1000 g
-de principe actif par litre)
+substance qui contiennent plus de 1000 g de
+principe actif par litre)
 
 Préparation pesticide
 13171-21-6
@@ -1485,13 +1454,15 @@ contenant 1,5 % ou plus de principe actif)
 
 298-00-0
 
+14
+
 Préparation pesticide
 extrêmement
 dangereuse
 
-15
-
 814.82
+
+O PIC
 
 Substance/préparation
 
@@ -1509,8 +1480,26 @@ Pentabromodiphényléther commercial, y
 compris les substances suivantes:
 – tétrabromodiphényléther
 – pentabromodiphényléther
-
-Protection de l’équilibre écologique
+Acide perfluorooctane sulfonique,
+perfluorooctane sulfonates, perfluorooctane
+sulfonamides et perfluorooctane sulfonyles,
+y compris les substances suivantes:
+– acide perfluorooctane sulfonique
+– perfluorooctane sulfonate de potassium
+– perfluorooctane sulfonate de lithium
+– perfluorooctane sulfonate d’ammonium
+– perfluorooctane sulfonate de
+diéthanolammonium
+– perfluorooctane sulfonate de
+tétraéthylammonium
+– perfluorooctane sulfonate de
+didécyldiméthylammonium
+– N-éthylperfluorooctane sulfonamide
+– N-méthylperfluorooctane sulfonamide
+– N-éthyl-N-(2-hydroxyéthyl)
+perfluorooctane sulfonamide
+– N-(2-hydroxyéthyl)-Nméthylperfluorooctane sulfonamide
+– fluorure de perfluorooctane sulfonyle
 
 N° CAS
 correspondant(s)
@@ -1534,38 +1523,20 @@ Produit à usage
 industriel
 40088-47-9
 32534-81-9
-
-Acide perfluorooctane sulfonique, perfluorooctane sulfonates, perfluorooctane sulfonamides et perfluorooctane sulfonyles, y compris les substances suivantes:
-1763-23-1
-– acide perfluorooctane sulfonique
-2795-39-3
-– perfluorooctane sulfonate de potassium
-29457-72-5
-– perfluorooctane sulfonate de lithium
-– perfluorooctane sulfonate d’ammonium 29081-56-9
-– perfluorooctane sulfonate de
-70225-14-8
-diéthanolammonium
-– perfluorooctane sulfonate de
-56773-42-3
-tétraéthylammonium
-– perfluorooctane sulfonate de
-251099-16-8
-didécyldiméthylammonium
-4151-50-2
-– N-éthylperfluorooctane sulfonamide
-31506-32-8
-– N-méthylperfluorooctane sulfonamide
-– N-éthyl-N-(2-hydroxyéthyl)
-1691-99-2
-perfluorooctane sulfonamide
-– N-(2-hydroxyéthyl)-N24448-09-7
-méthylperfluorooctane sulfonamide
-307-35-7
-– fluorure de perfluorooctane sulfonyle
-
 Produit à usage
 industriel
+1763-23-1
+2795-39-3
+29457-72-5
+29081-56-9
+70225-14-8
+56773-42-3
+251099-16-8
+4151-50-2
+31506-32-8
+1691-99-2
+24448-09-7
+307-35-7
 
 Biphényles polybromés (PBB)
 
@@ -1585,12 +1556,11 @@ Biphényles polychlorés (PCB)
 
 Produit à usage
 industriel
-
-16
+15
 
 814.82
 
-O PIC
+Protection de l’équilibre écologique
 
 Substance/préparation
 
@@ -1627,20 +1597,15 @@ Phosphate de tri-2,3-dibromopropyle
 Produit à usage
 industriel
 
-* Seuls les numéros du service des résumés analytiques de chimie des composés parents sont
-indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés analytiques de chimie, on pourra se référer au document d’orientation de décision
+* Seuls les numéros du service des résumés analytiques de chimie des composés parents
+sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés
+analytiques de chimie, on pourra se référer au document d’orientation de décision
 pertinent15.
 
 15
 
+16
+
 Ces documents peuvent être obtenus contre paiement auprès de l’Office fédéral de
 l’environnement, 3003 Berne, ou être consultés gratuitement à l’adresse Internet
 www.pic.int > La convention > Produits chimiques.
-
-17
-
-814.82
-
-18
-
-Protection de l’équilibre écologique

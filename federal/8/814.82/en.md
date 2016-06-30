@@ -4,8 +4,8 @@ sr: "814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 lang: "en"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150701-en-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20160701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20160701-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,9 +18,7 @@ on the Rotterdam Convention on the Prior Informed
 Consent Procedure for Certain Chemicals
 in International Trade
 (PIC Ordinance, ChemPICO)
-of 10 November 2004 (Status as of 1 July 2015)
-
-Please note: this translation does not yet include the amendments of 01.07.2016
+of 10 November 2004 (Status as of 1 July 2016)
 
 The Swiss Federal Council,
 based on Article 19 paragraph 2 letters a and d and Art. 38 of the Chemicals Act of
@@ -32,7 +30,7 @@ and in implementation of the Rotterdam Convention on the Prior Informed Consent
 Trade of 10 September 19983 (PIC Convention),
 ordains:
 
-Section 1:
+Section 1
 
 General Provisions
 
@@ -48,7 +46,13 @@ subject to severe restrictions owing to their effects on human health or on the 
 
 the international prior informed consent procedure (PIC procedure) for certain
 hazardous chemicals and preparations in accordance with the PIC Convention.
+Art. 2
 
+Scope
+
+1 This Ordinance applies to substances and preparations which belong to one of the
+
+categories in Annex III of the PIC Convention (pesticides, severely hazardous pesticide formulations or industrial chemicals) and which:
 AS 2004 4787
 1
 SR 813.1
@@ -63,13 +67,6 @@ SR 0.916.21
 
 Protection of the Ecological Balance
 
-Art. 2
-
-Scope
-
-1 This Ordinance applies to substances and preparations which belong to one of the
-
-categories in Annex III of the PIC Convention (pesticides, severely hazardous pesticide formulations or industrial chemicals) and which:
 a.
 
 are banned or subject to severe restrictions in Switzerland for reasons of
@@ -113,10 +110,10 @@ h.
 
 substances and preparations imported in quantities appropriate to their use
 and so small that there is no risk of damage to human health or the environment and imported for the following purposes:
-1. for analysis and research purposes or
+1. for analysis and research purposes; or
 2. by an individual for his own personal use.
 
-Section 2:
+Section 2
 
 Obligations of Exporters and Importers
 
@@ -155,13 +152,6 @@ the expected quantity to be exported in the current year;
 e.
 
 the importing country;
-The designation of the administrative body was modified in application of Art. 16 para. 3
-of the Publications Ordinance of 17 November 2004 (SR 170.512.1). This modification
-has been made throughout the text.
-
-814.82
-
-PIC Ordinance
 
 f.
 
@@ -171,6 +161,14 @@ g.
 
 advice on countermeasures in the event of an accident, on measures for safe
 disposal and on other precautionary measures, particularly to reduce exposure and emissions;
+
+The designation of the administrative body was modified in application of Art. 16 para. 3
+of the Publications Ordinance of 17 November 2004 (AS 2004 4937). This modification
+has been made throughout the text.
+
+814.82
+
+PIC Ordinance
 
 h.
 
@@ -233,11 +231,21 @@ Accompanying information
 1 Any person exporting a substance or preparation under Annex 1 or 2 must label
 
 them at least with the following information, taking into account the relevant international standards:
-a.
+
 5
 6
 
+a.
+
 name of the manufacturer;
+
+b.
+
+chemical name or trade name;
+
+c.
+
+labels showing the hazards to humans and the environment and the appropriate protective measures.
 
 Amended by Annex 6 No 5 of the Chemicals Ordinance of 5 June 2015, in force since
 1 July 2015 (AS 2015 1903).
@@ -248,14 +256,6 @@ SR 813.11
 814.82
 
 Protection of the Ecological Balance
-
-b.
-
-chemical name or trade name;
-
-c.
-
-labels showing the hazards to humans and the environment and the appropriate protective measures.
 
 2 Any person exporting a substance or preparation under Annex 1 or 2 for profes-
 
@@ -296,7 +296,7 @@ Import restrictions
 
 The importers must comply with the import decisions from Switzerland in accordance with Article 14.
 
-Section 3:
+Section 3
 
 Duties of the Authorities
 
@@ -305,7 +305,14 @@ Art. 8
 Designated national authority for Switzerland
 
 The FOEN is the designated national authority under Article 4 of the PIC Convention.
+Art. 9
 
+Cooperation between authorities
+
+1 With regard to the notification and information procedures provided for in this
+
+Ordinance, the FOEN shall obtain the opinions of those federal agencies whose
+areas of responsibility are affected.
 7
 
 4
@@ -316,14 +323,6 @@ SR 946.202.1
 
 PIC Ordinance
 
-Art. 9
-
-Cooperation between authorities
-
-1 With regard to the notification and information procedures provided for in this
-
-Ordinance, the FOEN shall obtain the opinions of those federal agencies whose
-areas of responsibility are affected.
 2 The federal agencies shall keep one another informed about facts and knowledge
 
 relating to implementation of the PIC Convention.
@@ -372,11 +371,16 @@ in the case of subsequent exports: no later than 15 days before the first export
 
 PIC Party within 30 days of dispatch of the export notification, the FOEN shall
 repeat the notification.
+Art. 13
+
+Acknowledgement of receipt
+
+The FOEN shall send an acknowledgement of receipt of a PIC Party’s export notification to the national authority designated by this Party within 30 days.
 
 8
 
-Amended by Annex 4 No 46 of the Customs Ordinance of 1 November 2006,
-in force since 1 May 2007 (SR 631.01).
+Amended by Annex 4 No 46 of the Customs Ordinance of 1 November 2006, in force
+since 1 May 2007 (AS 2007 1469).
 
 5
 
@@ -384,11 +388,6 @@ in force since 1 May 2007 (SR 631.01).
 
 Protection of the Ecological Balance
 
-Art. 13
-
-Acknowledgement of receipt
-
-The FOEN shall send an acknowledgement of receipt of a PIC Party’s export notification to the national authority designated by this Party within 30 days.
 Art. 14
 
 Import decision, interim response
@@ -423,7 +422,7 @@ every six months, the responses of the PIC Parties sent to the PIC Secretariat.
 
 tion and add appropriate notes to Annex 1.
 
-Section 4:
+Section 4
 
 Final Provisions
 
@@ -443,6 +442,9 @@ Enforcement by the customs offices and calling-in of the FOEN
 
 shall monitor whether the obligations under Articles 3, 4, 5 and 7 are being met in
 respect of the import and export of substances and preparations.
+2 If there is any suspicion of a violation, they have the right to detain the goods. In
+
+this case, they shall call in the FOEN. The FOEN shall carry out further investigations and take the necessary action.
 
 9
 10
@@ -450,17 +452,14 @@ respect of the import and export of substances and preparations.
 6
 
 The list can be obtained against payment from the FOEN, 3003 Bern, or accessed free of
-charge on the Internet at http://www.umwelt-schweiz.ch.
-Amended by Annex 4 No 46 of the Customs Ordinance of 1 November 2006,
-in force since 1 May 2007 (SR 631.01).
+charge on the Internet at www.umwelt-schweiz.ch.
+Amended by Annex 4 No 46 of the Customs Ordinance of 1 November 2006, in force
+since 1 May 2007 (AS 2007 1469).
 
 814.82
 
 PIC Ordinance
 
-2 If there is any suspicion of a violation, they have the right to detain the goods. In
-
-this case, they shall call in the FOEN. The FOEN shall carry out further investigations and take the necessary action.
 Art. 18
 
 Charges
@@ -571,9 +570,32 @@ and others
 
 Pesticide
 
+Asbestos:
+Actinolite #
+Anthophyllite #
+Amosite #
+Crocidolite #
+Tremolite #
+Chrysotile
+
+77536-66-4
+77536-67-5
+12172-73-5
+12001-28-4
+77536-68-6
+
+Atrazine
+
+1912-24-9
+
 13
 
 8
+
+Industrial chemical
+
+12001-29-5
+Pesticide
 
 Amended by No I of the FOEN Ordinance of 1 Dec. 2014, in force since 1 Jan. 2015
 (AS 2014 4503).
@@ -587,39 +609,7 @@ Substance/preparation
 Relevant
 CAS number(s)
 
-Asbestos:
-
-Industrial chemical
-
-Actinolite #
-
-77536-66-4
-
-Anthophyllite #
-
-77536-67-5
-
-Amosite #
-
-12172-73-5
-
-Crocidolite #
-
-12001-28-4
-
-Tremolite #
-
-77536-68-6
-
-Chrysotile
-Atrazine
-
 Category
-
-12001-29-5
-1912-24-9
-
-Pesticide
 
 Bensultap
 
@@ -718,25 +708,11 @@ DDE
 
 72-55-9
 
-Pesticide
-
 DDT #
 
 50-29-3
 
 Pesticide
-9
-
-814.82
-
-Protection of the Ecological Balance
-
-Substance/preparation
-
-Relevant
-CAS number(s)
-
-Category
 
 Di--oxo-n-butyl-stannyl-hydroxyborane
 (DBB)
@@ -763,6 +739,8 @@ Dimethenamid
 
 Pesticide
 
+Pesticide
+
 Dinoseb, its acetates and salts #
 
 88-85-7
@@ -780,6 +758,18 @@ DNOC #
 534-52-1
 
 Pesticide
+9
+
+814.82
+
+Protection of the Ecological Balance
+
+Substance/preparation
+
+Relevant
+CAS number(s)
+
+Category
 
 Endosulfan
 
@@ -888,30 +878,18 @@ Malathion
 
 121-75-5
 
+Methidathion
+
+Pesticide
+Pesticide
+
 Mercury compounds, including inorganic
-10
-
-Pesticide
-Pesticide
-
-814.82
-
-PIC Ordinance
-
-Substance/preparation
-
-Relevant
-CAS number(s)
-
-Category
-
+mercury compounds, alkyl mercury compounds and alkyloxyalkyl and aryl mercury
+compounds #
 950-37-8
 
 Pesticide
 
-mercury compounds, alkyl mercury compounds and alkyloxyalkyl and aryl mercury
-compounds #
-Methidathion
 Methoxychlor
 
 72-43-5
@@ -935,18 +913,30 @@ Monolinuron
 
 1746-81-2
 
+10
+
+814.82
+
+PIC Ordinance
+
+Substance/preparation
+
+Relevant
+CAS number(s)
+
+Category
+
 Monomethyl-dibromo-diphenyl methane
 
 99688-47-8
 
 Industrial chemical
 
-76253-60-6
-
-Industrial chemical
-
 Monomethyl-dichloro-diphenyl methane
 Monomethyl-tetrachloro-diphenyl methane
+
+Industrial chemical
+76253-60-6
 
 Industrial chemical
 
@@ -986,21 +976,22 @@ Parathion #
 
 Pesticide
 
+Pentachlorophenol and its salts as well as
+pentachlorophenoxy compounds #
+
 87-86-5
 
 Pesticide,
 industrial chemical
 
-Pentabromodiphenyl ether #
-Pentachlorophenol and its salts as well as
-pentachlorophenoxy compounds #
-
 Perfluorooctane sulfonates (PFOS)
-1763-23-1
 C8F17SO2X (X = OH, Metal salt (O-M+),
+halide, amide, and other derivatives
+including polymers) #
+
+1763-23-1
 2795-39-3
-halide, amide, and other derivatives including and other
-polymers) #
+and other
 
 Industrial chemical
 
@@ -1010,24 +1001,13 @@ Permethrin
 
 Pesticide
 
+Pentabromodiphenyl ether #
+
 Perthane
 
 72-56-0
 
 Pesticide
-
-11
-
-814.82
-
-Protection of the Ecological Balance
-
-Substance/preparation
-
-Relevant
-CAS number(s)
-
-Category
 
 Polybrominated biphenyls (PBBs) #
 
@@ -1076,6 +1056,21 @@ Telodrin
 
 Pesticide
 
+11
+
+814.82
+
+Substance/preparation
+
+Protection of the Ecological Balance
+
+Relevant
+CAS number(s)
+
+Category
+
+Tetrachlorophenol and its salts as well as
+tetrachlorophenoxy compounds
 Toxaphene (Camphechlor) #
 
 8001-35-2
@@ -1118,9 +1113,6 @@ Zineb
 
 Pesticide
 
-Tetrachlorophenol and its salts as well as
-tetrachlorophenoxy compounds
-
 12
 
 814.82
@@ -1128,7 +1120,7 @@ tetrachlorophenoxy compounds
 PIC Ordinance
 
 Annex 214
-(Art. 2 para 1 letter b)
+(Art. 2 para. 1 let. b)
 
 Substances and preparations subject to the prior informed
 consent procedure
@@ -1277,8 +1269,8 @@ Pesticide
 
 14
 
-Amended by No I of the FOEN Ordinance of 1 Dec. 2014, in force since 1 Jan. 2015
-(AS 2014 4503).
+Amended by No I of the FOEN Ordinance of 11 April 2016, in force since 1 July 2016
+(AS 2016 1405).
 
 13
 
@@ -1297,6 +1289,12 @@ compounds and alkyloxyalkyl and aryl
 mercury compounds
 
 Category
+
+Pesticide
+
+Methamidophos
+
+10265-92-6
 
 Pesticide
 
@@ -1333,7 +1331,6 @@ All Tributyltin compounds including:
 – Tributyltin linoleate
 – Tributyltin naphthenate
 
-Pesticide
 56-35-9
 1983-10-4
 2155-70-6
@@ -1342,40 +1339,43 @@ Pesticide
 24124-25-2
 85409-17-2
 
+Pesticide
+
 Dustable powder formulations (DP)
 containing a combination of:
+
+Severely hazardous
+pesticide
+formulation
+
 – Benomyl at or above 7 per cent,
 – Carbofuran at or above 10 per cent, and
 – Thiram at or above 15 per cent
 
-Severely hazardous
-pesticide
-formulation
 17804-35-2
 1563-66-2
 137-26-8
 
-Methamidophos
-10265-92-6
-(Soluble liquid formulations of the substance
-that exceed 600 g active ingredient/l)
+Phosphamidon (soluble liquid formulations
+of the substance that exceed 1000 g active
+ingredient/l)
+
+13171-21-6
+(mixture,
+(E)&(Z)
+isomers)
+23783-98-4
+([Z]-isomer)
+297-99-4
+([E]-isomer)
 
 Severely hazardous
 pesticide
 formulation
 
-Severely hazardous
-Phosphamidon
-13171-21-6
-(Soluble liquid formulations of the substance (mixture,
-pesticide formulathat exceed 1000 g active ingredient/l)
-(E)&(Z) isotion
-mers)
-23783-98-4 ([Z]isomer)
-297-99-4 ([E]isomer)
 Methyl-parathion (emulsifiable concentrates 298-00-0
-(EC) at or above 19.5 % active ingredient
-and dusts at or above 1.5 % active ingredient)
+(EC) at or above 19.5 % active ingredient and
+dusts at or above 1.5 % active ingredient)
 
 Severely hazardous
 pesticide
@@ -1385,6 +1385,8 @@ Asbestos:
 – Actinolite
 – Anthophyllite
 – Amosite
+– Crocidolite
+– Tremolite
 
 Industrial
 
@@ -1393,21 +1395,14 @@ Industrial
 77536-66-4
 77536-67-5
 12172-73-5
+12001-28-4
+77536-68-6
 
 814.82
 
 PIC Ordinance
 
 Chemical
-
-Relevant
-CAS number(s)
-
-– Crocidolite
-– Tremolite
-
-12001-28-4
-77536-68-6
 
 Commercial Octabromodiphenyl ether
 including:
@@ -1417,24 +1412,9 @@ Commercial Pentabromodiphenyl ether
 including:
 – Tetrabromodiphenyl ether
 – Pentabromodiphenyl ether
-Perfluorooctane sulfonic acid, Perfluorooctane sulfonate, Perfluorooctane sulfonamide
-and
-Perfluorooctane sulfonyl, including:
-– Perfluorooctane sulfonic acid
-– Potassium perfluorooctane sulfonate
-– Lithium perfluorooctane sulfonate
-– Ammonium perfluorooctane sulfonate
-– Diethanolammonium
-perfluorooctane sulfonate
-– Tetraethylammonium
-perfluorooctane sulfonate
-– Didecyldimethylammonium
-perfluorooctane sulfonate
-– N-ethyl-perfluorooctane sulfonamide
-– N-methyl-perfluorooctane sulfonamide
-– N-ethyl-N-(2-hydroxyethyl)perfluorooctane sulfonamide
-– N-(2-hydroxyethyl)-N-methylperfluorooctane sulfonamide
-– Perfluorooctane sulfonyl fluoride
+
+Relevant
+CAS number(s)
 
 Category
 
@@ -1444,19 +1424,29 @@ Industrial
 Industrial
 40088-47-9
 32534-81-9
-Industrial
+
+Perfluorooctane sulfonic acid,
+Perfluorooctane sulfonate, Perfluorooctane
+sulfonamide and Perfluorooctane sulfonyl,
+including:
+– Perfluorooctane sulfonic acid
+– Potassium perfluorooctane sulfonate
+– Lithium perfluorooctane sulfonate
+– Ammonium perfluorooctane sulfonate
+– Diethanolammonium Perfluorooctane
+sulfonate
+– Tetraethylammonium
+Didecyldimethylammonium
+perfluorooctane sulfonate
+– N-ethyl-perfluorooctane sulfonamide
+– N-methyl-perfluorooctane sulfonamide
+– N-ethyl-N-(2-hydroxyethyl)perfluorooctane sulfonamide
+– N-(2-hydroxyethyl)-N-methylperfluorooctane sulfonamide
+– Perfluorooctane sulfonyl fluoride
+
 1763-23-1
-2795-39-3
-29457-72-5
-29081-56-9
-70225-14-8
-56773-42-3
-251099-16-8
-4151-50-2
-31506-32-8
-1691-99-2
-24448-09-7
-307-35-7
+
+Industrial
 
 Polybrominated biphenyls
 
@@ -1487,6 +1477,18 @@ Tetraethyl lead
 
 Industrial
 
+2795-39-3
+29457-72-5
+29081-56-9
+70225-14-8
+56773-42-3
+251099-16-8
+4151-50-2
+31506-32-8
+1691-99-2
+24448-09-7
+307-35-7
+
 15
 
 814.82
@@ -1512,15 +1514,13 @@ Tris(2,3-dibromopropyl) phosphate
 
 Industrial
 
-*
-
-Only the CAS numbers of parent compounds are listed. For a list of other relevant CAS
+* Only the CAS numbers of parent compounds are listed. For a list of other relevant CAS
 numbers, refer to the relevant decision guidance document15.
 
 15
 
+16
+
 The texts of these documents may be obtained against payment or consulted free of
 charge at FOEN, 3003 Bern. They can be accessed on the Internet at www.pic.int >
 The Convention > Chemicals.
-
-16
