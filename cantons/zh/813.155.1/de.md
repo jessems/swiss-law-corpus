@@ -3,128 +3,245 @@ jurisdiction: "ZH"
 number: "813.155.1"
 title: "Vollzugsverordnung zur Taxordnung des Universitätsspitals Zürich"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/132715/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/132718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23641"
 format: "pdf"
 ---
 
-813.155.1
+VVO TO USZ
 
-VVO zur Taxordnung des Universitätsspitals Zürich
+813.155.1
 
 Vollzugsverordnung
 zur Taxordnung des Universitätsspitals Zürich
-(vom 28. Oktober 2011)1
+(VVO TO USZ)
+(vom 9. März 2016)1
 Die Spitaldirektion,
-gestützt auf § 29 der Taxordnung USZ vom 25. März 20092,5
+gestützt auf § 29 der Taxordnung USZ (TO USZ) vom 25. März 20092,
 beschliesst:
 
 A. Allgemeine Bestimmungen
-a.
-b.
-c.
-d.
-
-§ 1. 1 Als stationäre Behandlung gelten Aufenthalte im Spital
+§ 1. 1 Als stationäre Behandlung gelten Aufenthalte im Spital:
 Begriffe
-von mindestens 24 Stunden zur Untersuchung, Behandlung und
+a. von mindestens 24 Stunden zur Untersuchung, Behandlung und
 Pflege,
-von weniger als 24 Stunden zur Untersuchung, Behandlung und
+b. von weniger als 24 Stunden zur Untersuchung, Behandlung und
 Pflege, wenn während einer Nacht ein Bett belegt wird,
-wenn eine Patientin oder ein Patient in ein anderes Spital überwiesen wird,
-wenn eine Patientin oder ein Patient stirbt.
+c. wenn eine Patientin oder ein Patient in ein anderes Spital überwiesen wird,
+d. wenn eine Patientin oder ein Patient stirbt.
 2 Alle übrigen Behandlungen gelten als ambulante Behandlungen.
+§ 2. Weitere Leistungen gemäss § 9 TO USZ werden gemäss An- Weitere
+hang 1 verrechnet, soweit sie nicht bereits durch die Grundtaxe bzw. Leistungen
+die Entschädigung für die Basisleistung abgegolten sind.
+§ 3. 1 Im Rechnungsverkehr zwischen Zahlungspflichtigen und Kleinbeträge
+dem Spital können Saldobeträge bis zu Fr. 50 erlassen werden.
+2 Beträge bis Fr. 50 zugunsten des Zahlungspflichtigen sind beim
+Spital abzuholen.
+§ 4. Schuldet eine Patientin oder ein Patient dem Spital Taxen, so Ablehnung der
+kann das Spital die Aufnahme verweigern, soweit der Verweigerung Aufnahme
+offener
+keine gesetzlichen oder vertraglichen Aufnahmepflichten entgegen- wegen
+Rechnungen
+stehen.
 
-§ 2. Weitere Leistungen, soweit sie nicht bereits durch die Grund- Sondertaxe bzw. die Entschädigung für die Basisleistung abgegolten sind, wer- leistungen
-den gemäss § 9 der Taxordnung USZ2 wie folgt verrechnet:6
-Leistung:
-
-Taxe:
-
-1.
-
-Einstandspreis, zuzüglich
-Bewirtschaftungszuschlag von 10%
-
-Prothesen, soweit es sich nicht um Implantate
-handelt, Materialien und andere Instrumente oder
-Gegenstände, die dem Patienten mitgegeben
-werden
-2. Bei Spitalaustritt mitgegebene Arzneimittel
-sowie von der Patientin oder vom Patienten
-gewünschte Arzneimittel, die nicht im
-Zusammenhang mit der Spitalbehandlung
-stehen
-3.a Fremdtransport
-3.b Repatriierung ins Ausland
-
-1. 4. 15 - 88
-
-Publikumspreis,
-zuzüglich 10%
-
-Rechnungsbetrag
-nach Aufwand
+1. 7. 16 - 93
 
 1
 
 813.155.1
 
-VVO zur Taxordnung des Universitätsspitals Zürich
+VVO TO USZ
 
-4.
+B. Ambulante Behandlungen
+Ambulant Basis
+
+§ 5. 1 Das Spital verrechnet Leistungen der Kategorie ambulant
+Basis nach § 10 TO USZ.
+2 Für die Behandlung von schweizerischen und ausländischen Patientinnen und Patienten gemäss § 10 Abs. 4 TO USZ werden Zuschläge
+von bis zu 20% erhoben.
+
+Ambulant
+Privat
+
+§ 6. 1 Bei Zusatzleistungen nach § 6 Abs. 2 TO USZ erhebt das
+Spital einen Zuschlag von 20% für Patientinnen und Patienten nach
+§ 3 Abs. 1 lit. c TO USZ.
+2 Für die ambulante Behandlung durch eine honorarberechtigte
+Ärztin oder einen honorarberechtigten Arzt gemäss § 11 Abs. 3 TO
+USZ können Honorare gemäss Honorarordnung Anhang 4 in Rechnung gestellt werden.
+
+Ambulante
+Fallpauschale
+für Ästhetische
+Chirurgie
+und weitere
+Leistungen
+
+§ 7. 1 In der Kategorie ambulant Basis werden für ästhetische Eingriffe und weitere Leistungen sowie die Kombination mehrerer Eingriffe Fallpauschalen gemäss Anhang 2 verrechnet.
+2 Werden die Leistungen in der Kategorie ambulant Privat erbracht,
+können Zuschläge gemäss § 6 in Rechnung gestellt werden.
+
+C. Stationäre Behandlung
+Elemente der
+Grundtaxe
+
+§ 8. 1 Die Grundtaxe nach § 13 TO USZ ermittelt sich aus einem
+für das gesamte Universitätsspital Zürich gültigen Basisfallwert (SpitalBaserate genannt) sowie definierten Zusatzentgelten.
+2 Die Spital-Baserate wird in Anhang 3 definiert. Sie wird mit einem
+aufgrund der jeweiligen Fallschwere pro stationäre Behandlung ermittelten Wert multipliziert und ergibt, zuzüglich allfälliger Zusatzentgelte, den Rechnungsbetrag aus der Grundtaxe.
+
+Sonderregelung
+Taxen
+
+§ 9. In definierten Fällen gemäss Anhang 3 werden die Taxen abweichend berechnet (z. B. Frührehabilitationen, Hotellerie-Taxen für
+Pflegepatientinnen oder Pflegepatienten, Psychiatriepatientinnen oder
+Psychiatriepatienten).
+
+Zusatztaxe
+halbprivate
+und private
+Abteilung
+
+§ 10. 1 In der stationären Behandlung können Zusatztaxen nach
+§ 14 der Taxordnung USZ
+a. für Hotellerie-Zusatztaxen gemäss Anhang 3 und
+b. für ärztliche Zusatzhonorare gemäss Anhang 4 erhoben werden.
+2 Während der Zeit auf der Intensiv-, Verbrennungs- oder Sterilpflegestation wird die Hotellerie-Zusatztaxe nicht verrechnet.
+2
+
+VVO TO USZ
+
+813.155.1
+
+§ 11. 1 Bei einer Überweisung in ein anderes Spital und bei einer Verlegung
+Aufnahme von einem anderen Spital rechnet das Universitätsspital
+diejenigen Fallpauschalen ab, die sich aus der Behandlung am Universitätsspital ergeben.
+2 Auf dem Betrag gemäss Abs. 1 wird ein Abschlag gewährt, wenn
+die Aufenthaltsdauer der Patientin oder des Patienten im Universitätsspital unterhalb der mittleren Verweildauer der abgerechneten Fallgruppe gemäss Fallpauschalenkatalog liegt. Der Abschlag berechnet
+sich nach den Regeln und Definitionen zur Fallabrechnung unter
+SwissDRG.
+§ 12. 1 Grundsätzlich wird jeder Wiedereintritt als neuer Fall be- Wiedereintritt
+trachtet.
+2 Erfolgt innerhalb von 18 Kalendertagen seit Austritt aus dem
+Universitätsspital ein Wiedereintritt ins Universitätsspital und fallen
+beide Fälle in dieselbe Hauptdiagnose-Kategorie (MDC = Major Diagnostic Category), so werden die Fälle nach den Regeln und Definitionen zur Fallabrechnung unter SwissDRG zusammengeführt.
+
+D. Schlussbestimmung
+§ 13. Diese Vollzugsverordnung tritt am 1. Juli 2016 in Kraft und Inkrafttreten
+ersetzt die Vollzugsverordnung zur Taxordnung des Universitätsspitals
+Zürich vom 28. Oktober 2011.
+
+1
+2
+
+OS 71, 190; Begründung siehe ABl 2016-04-08.
+LS 813.155.
+
+1. 7. 16 - 93
+
+3
+
+813.155.1
+
+VVO TO USZ
+
+Anhang 1
+Weitere Leistungen nach § 9 Taxordnung USZ (§ 2 VVO TO USZ)
+Leistung
+
+Tarif
+
+Prothesen, soweit es sich nicht um Implantate
+handelt, Materialien und andere Instrumente oder
+Gegenstände, die der Patientin oder dem Patienten
+mitgegeben werden
+
+Einstandspreis, zuzüglich
+Bewirtschaftungszuschlag von 10%
+
+Bei Spitalaustritt mitgegebene Arzneimittel
+sowie von der Patientin oder vom Patienten
+gewünschte Arzneimittel, die nicht im
+Zusammenhang mit der Spitalbehandlung
+stehen
+
+Publikumspreis,
+zuzüglich 10%
+
+Fremdtransport
+Repatriierung ins Ausland
+
+Rechnungsbetrag
+Rechnungsbetrag
 
 Transportbegleitung, soweit nicht bereits
 durch die Grundtaxe bzw. die Entschädigung für die Basisleistung abgegolten
-5.a Versäumte, unentschuldigte ambulante
-Konsultationen
-
-5.b Versäumte, unentschuldigte ambulante
-Konsultationen Gruppensitzungen
-5.c Abmeldung von einer geplanten Operation/
-Behandlung unter 24 Stunden
-5.d Nichterscheinen zu einer geplanten Operation/
-Behandlung
-6. Blutentnahme für Blutalkoholuntersuchung
-tagsüber 08.00–18.00 Uhr
-7. Blutentnahme mit Blutalkoholuntersuchung
-nachts 18.00–08.00 Uhr
-8. Bereitstellung eines Geburtsscheins
-
-9. Zeugnisse zuhanden des Arbeitgebers
-10. Zeugnisse und Gutachten, soweit nicht
-in der Pauschale enthalten
-
-11. Persönliche Sonderleistungen wie
-a. Kosten für Telekommunikationsdienstleistungen, wie Telefon/Internet
-b. Todesfallkosten
-
-2
 
 Fr. 100 pro Person
-und Stunde
+
+Unentschuldigte, versäumte, ambulante Termine
+
 Fr. 80, zuzüglich Kosten
 von Substanzen, die nicht
 mehr verwendet werden
 können
+
+Unentschuldigte, versäumte, ambulante
+Gruppentherapiesitzungen
+
 Fr. 40
+
+Abmeldung von einer geplanten ambulanten,
+tagesstationären oder stationären
+Operation/Behandlung unter 24 Stunden
+
 Fr. 200
+
+Nichterscheinen zu einer geplanten ambulanten,
+tagesstationären oder stationären Operation/
+Behandlung
+
 Fr. 500
+
+Blutentnahme für Blutalkoholuntersuchung
+
 nach Analysenliste:
 Fr. 60
+
+Blutentnahme mit Blutalkoholuntersuchung
+
 nach Analysenliste:
 Fr. 120
+
+4
+
+813.155.1
+
+VVO TO USZ
+
+Leistung
+
+Tarif
+
+Bereitstellung eines Geburtsscheins
+
 Gebühren gemäss
 Verordnung über die
 Gebühren im Zivilstandswesen
+
+Zeugnisse zuhanden des Arbeitgebers
+
 Fr. 15
+
+Zeugnisse und Gutachten, soweit nicht
+in der Pauschale enthalten
+
 Leistungen für Zeugnisse,
 Berichte und Gutachten
-der Kategorien A–D
-werden nach Tarmed
-zu den jeweils gültigen
-Taxpunktwerten
+der Kat. A–D werden nach
+Tarmed zu den jeweils
+gültigen Taxpunktwerten
 abgerechnet.
 Für Gutachten der Kat. E
 erfolgt eine Vereinbarung
@@ -133,175 +250,419 @@ Für Aktenstudien und
 Aktenkonsilien erfolgt
 eine Vereinbarung mit
 dem Auftraggeber.
-Grundtaxe pro Gespräch
-Fr. 0.60 plus Gebühren
-nach Aufwand
 
-813.155.1
-
-VVO zur Taxordnung des Universitätsspitals Zürich
-
-c. Abklärung der Garantieverhältnisse,
-USZ-intern erbrachte Dolmetscherleistungen und Übersetzungen, Ermitteln
-von Nachbetreuungsplätzen usw.
-d. USZ-extern erbrachte Dolmetscherleistungen
+Persönliche Sonderleistungen wie
+– Kosten für Telekommunikationsdienstleistungen, wie Telefon/Internet
+– Todesfallkosten
+– Abklärung und Begleitungen
+(Abklärung von Garantieverhältnissen,
+USZ-intern erbrachte Dolmetscherleistungen und Übersetzungen, Transportbegleitung, Begleitung von Patientinnen und
+Patienten an den Wohnort, zu Ämtern usw.)
+– USZ-extern erbrachte Dolmetscherleistungen
 und Übersetzungen
-e. Instandstellung von Einrichtungen
-f. Begleitung der Patientin oder des Patienten
-an den Wohnort, zu Ämtern oder dergleichen
-12. Geburtsvorbereitungskurse
-a. Geburtsvorbereitung einzeln (4 × 2 Std.)
+– Instandstellung von Einrichtungen
+Geburtsvorbereitungskurse
+– Geburtsvorbereitung einzeln (4 × 2 Std.)
 Geburtsvorbereitung Paare (4 × 2 Std.)
-b. Geburtsvorbereitung in deutscher Sprache
+– Geburtsvorbereitung in deutscher Sprache
 am Wochenende einzeln (10 Std.)
 Geburtsvorbereitung in deutscher Sprache
 am Wochenende Paare (10 Std.)
-c. Geburtsvorbereitung Wochenende in Englisch
+
+1. 7. 16 - 93
+
+Grundtaxe pro Gespräch
+Fr. 0.60 plus Gebühren
+Rechnungsbetrag
+Fr. 100 pro Stunde
+
+Rechnungsbetrag
+Rechnungsbetrag
+pro Kurs
+Fr. 200
+Fr. 400
+Fr. 250
+Fr. 500
+
+5
+
+813.155.1
+
+VVO TO USZ
+
+Leistung
+
+Tarif
+
+–
+
+Fr. 275
+
+–
+
+–
+–
+–
+
+Geburtsvorbereitung Wochenende in Englisch
 einzeln (11 Std.)
 Geburtsvorbereitung Wochenende in Englisch
 Paare (11 Std.)
-d. Geburtsvorbereitung im Wasser für Frauen
-(6 × 75 Min.)
-e. Geburtsvorbereitung bei geplantem Kaiserschnitt (2 × 3 Std.)
+Geburtsvorbereitung bei geplantem Kaiserschnitt (2 × 3 Std.)
 Einzeln
 Paare
-f. Rückbildung (8 × 70 Min.)
-g. Neugeborenen-Pflege einzeln (3 Std.)
+Rückbildung (8 × 70 Min.)
+Neugeborenen-Pflege einzeln (3 Std.)
 Neugeborenen-Pflege Paare (3 Std.)
-h. Yoga in der Schwangerschaft (8 × 70 Min.)
-13. Familienzimmer in der Geburtshilfe
-14. Kosmetische Behandlung
-15. Sitzwache
-16. Zusatzbett für Begleitperson
-17. Alle weiteren Leistungen, für die keine Tarifpositionen in einem Tarifregelwerk vorhanden
-sind
-18.7 Von Patienten gewünschte Kopien der
+Yoga in der Schwangerschaft (8 × 70 Min.)
+
+Fr. 550
+
+Fr. 180
+Fr. 300
+Fr. 250
+Fr. 75
+Fr. 150
+Fr. 250
+
+Kosmetische Behandlung
+
+Rechnungsbetrag
+
+Sitzwache
+
+Fr. 60 pro Stunde
+
+Zusatzbett für Begleitperson
+
+Fr. 100 pro Nacht
+
+Von Patientin oder Patienten gewünschte Kopien der
 Patientendokumentation
 
-1. 4. 15 - 88
-
-Fr. 100 pro Stunde
-
-nach Aufwand
-Rechnungsbetrag
-Fr. 100 pro Person
-und Stunde
-pro Kurs in Franken
-200
-400
-250
-500
-275
-550
-250
-
-180
-300
-250
-75
-150
-250
-Fr. 400 pro Nacht
-Rechnungsbetrag
-Fr. 60 pro Stunde
-Fr. 100 pro Nacht
-Fr. 120 pro Stunde,
-zuzüglich Sachkosten
 Fr. 1 pro Kopie /
 Fr. 50 pro Datenträger
 
-3
+Alle weiteren Leistungen, für die keine Tarifpositionen in einem Tarifregelwerk vorhanden
+sind
+
+Fr. 120 pro Stunde,
+zuzüglich Sachkosten
+
+Leistungen, die nicht oder noch nicht in der Vollzugsverordnung und deren Anhängen abgebildet sind, werden gemäss ambulanter oder stationärer Tarifstruktur des
+USZ bewertet und abgerechnet. Die Patientin oder der Patient wird vorgängig über
+die zu erwartenden Kosten informiert.
+
+6
+
+VVO TO USZ
 
 813.155.1
 
-VVO zur Taxordnung des Universitätsspitals Zürich
+Anhang 2
+Ambulante Gebühren gemäss § 8 VVO TO USZ
+1. Für ästhetische Eingriffe und weitere Leistungen in der Kategorie
+ambulant Basis werden folgende Fallpauschalen verrechnet:
+Leistung
 
-Schulunterricht
+Fallpauschale
 
-§ 3. Schulunterricht wird den Schulgemeinden zu den Ansätzen
-der Bildungsdirektion verrechnet.
-
-Kleinbeträge
-
-§ 4.5 Im Rechnungsverkehr zwischen Zahlungspflichtigen und dem
-Spital können Saldobeträge bis zu Fr. 50 ausgebucht werden. Beträge
-zugunsten des Zahlungspflichtigen können beim Spital abgeholt werden.
-
-Ablehnung von
-Patientinnen
-oder Patienten
-
-§ 5.6 Schuldet eine Patientin oder ein Patient dem Spital Taxen,
-so kann das Spital die Aufnahme verweigern, vorbehalten sind gesetzliche Aufnahmepflichten.
-
-B. Ambulante Behandlungen
-Ambulant Basis
-
-§ 6. Das Spital verrechnet Leistungen der Kategorie ambulant
-Basis nach § 10 der Taxordnung USZ. Für die Behandlung von schweizerischen und ausländischen Patienten werden Zuschläge von 20%
-erhoben.
-
-Ambulant
-Privat
-
-§ 7. 1 Bei Zusatzleistungen nach § 6 Abs. 2 der Taxordnung erhebt
-das Spital einen Zuschlag von 20% für Patienten nach § 3 Abs. 1 lit. c
-der Taxordnung.
-2 Die Rechnungsstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich
-nach der von der Spitaldirektion bezeichneten Vorgehensweise in der
-Taxordnung § 16.
-
-Ambulante
-Fallpauschalen
-für ästhetische
-Chirurgie
-und weitere
-Leistungen
-
-§ 8. 1 In der Kategorie ambulant Basis werden für folgende Eingriffe nachstehende Fallpauschalen/Pauschalen verrechnet (in Franken):8
-1. Face Lift partiell
+Ästhetische Eingriffe und Behandlungen
+Facelift partiell
 
 6 000
 
-2. Rhinoplastik (einfach)
+Facelift partiell TKL in Vollnarkose
+
+4 000
+
+Rhinoplastik (einfach)
 
 4 400
 
-3. Ohrenanlegeplastik
-beidseitig in Lokalanästhesie
-beidseitig in Vollnarkose
+Ohrenanlegeplastik
+
+Ohrenanlegeplastik bds. in Lokalanästhesie
 
 3 000
+
+Ohrenanlegeplastik bds. in Vollnarkose
+
 3 500
 
-4. Blepharoplastik
-ambulant in Lokalanästhesie*
-in der Tagesklinik in Lokalanästhesie*
-in der Tagesklinik in Vollnarkose*
-* Der Preis gilt immer für die Behandlung von 2 Lidern
+Blepharoplastiken
 
-4
+Blepharoplastik 1 Unterlid ambulant in Lokalanästhesie
 
 3 000
+
+Blepharoplastik 1 Unterlid
+in der Tagesklinik in Lokalanästhesie
+
+3 375
+
+Blepharoplastik 1 Unterlid in der Tagesklinik in Vollnarkose
+
+3 750
+
+Blepharoplastik 2 Unterlider ambulant in Lokalanästhesie
+
 4 000
+
+Blepharoplastik 2 Unterlider
+in der Tagesklinik in Lokalanästhesie
+
+4 500
+
+Blepharoplastik 2 Unterlider
+in der Tagesklinik in Vollnarkose
+
 5 000
 
-VVO zur Taxordnung des Universitätsspitals Zürich
+Blepharoplastik 1 Oberlid ambulant in Lokalanästhesie
+
+2 250
+
+Blepharoplastik 1 Oberlid
+in der Tagesklinik in Lokalanästhesie
+
+2 625
+
+Blepharoplastik 1 Oberlid
+in der Tagesklinik in Vollnarkose
+
+3 000
+
+Blepharoplastik 2 Oberlider ambulant in Lokalanästhesie
+
+3 000
+
+1. 7. 16 - 93
+
+7
 
 813.155.1
 
-5. Botulinumtoxinbehandlungen
-Stirne
-Stirne und Augen
+VVO TO USZ
+
+Blepharoplastik 2 Oberlider
+in der Tagesklinik in Lokalanästhesie
+
+3 500
+
+Blepharoplastik 2 Oberlider
+in der Tagesklinik in Vollnarkose
+
+4 000
+
+1 Brauenanhebung ambulant in Lokalanästhesie
+
+750
+
+1 Brauenanhebung in der Tagesklinik in Lokalanästhesie
+
+940
+
+1 Brauenanhebung in der Tagesklinik in Vollnarkose
+
+1 125
+
+2 Brauenanhebungen ambulant in Lokalanästhesie
+
+1 000
+
+2 Brauenanhebungen in der Tagesklinik in Lokalanästhesie
+
+1 250
+
+2 Brauenanhebungen in der Tagesklinik in Vollnarkose
+
+1 500
+
+Xanthelasmen-Entfernung einseitig
+
+300
+
+Xanthelasmen-Entfernung beidseitig
+
+500
+
+Personalized Cell Therapy
+
+800
+
+Ästh. Behandl. OP Fibrome/15 Min.
+
+500
+
+Ästh. Behandl. OP Probebehandlung
+
+100
+
+Ästh. Behandl. OP Seborrhoische Keratose/15 Min.
+
+250
+
+Ästh. Behandl. OP Syringome beidseits
+
+500
+
+Ästh. Behandl. OP Talgdrüsenhyperplasie/15 Min.
+
+250
+
+Ästh. Lasertherapie jede weitere Behandlung
+
+450
+
+Ästh. Lasertherapie Probelaser
+
+250
+
+Ästh. Lasertherapie vermehrter Zeitaufwand
+
+150
+
+Lasertherapie klein
+
+250
+
+Lasertherapie mittel
+
+450
+
+Lasertherapie gross
+
+700
+
+Laser CO2 Fractional, ganzes Gesicht, gross
+
+1 100
+
+Laser CO2 Fractional, Teilbereich
+
+750
+
+Laser CO2 Fractional, Teilbereich klein
+
+550
+
+Sklerotherapie Besenreiser 1 Sitzung pauschal
+
+110
+
+Narbenkorrektur klein ambulant in Lokalanästhesie
+
+800
+
+Narbenkorrektur klein in Tagesklinik
+
+4 000
+
+Narbenkorrektur/Weichteilkorrektur klein ambulant in LA
+
+800
+
+Narbenkorrektur/Weichteilkorrektur gross ambulant in LA
+
+2 000
+
+8
+
+VVO TO USZ
+
+813.155.1
+
+Eigenfettunterspritzung ambulant in Lokalanästhesie
+
+4 000
+
+Eigenfettunterspritzung in Tagesklinik in Vollnarkose
+
+4 000
+
+Eigenfettunterspritzung klein ambulant in LA
+
+800
+
+Eigenfettunterspritzung gross ambulant in LA
+
+2 000
+
+Eigenfettunterspritzung TKL in Vollnarkose
+
+4 000
+
+Mammaaugmentation mit Eigenfett,
+Ersteingriff (in der Tagesklinik)
+
+9 500
+
+Mammaaugmentation mit Eigenfett,
+Folgeeingriff (in der Tagesklinik)
+
+6 000
+
+Liposuction eine Region
+
+4 500
+
+Liposuction pro weitere Region
+
+800
+
+Liposuction ambulant in LA 1 Region
+
+2 000
+
+Zuschlag Zusatznacht pro Nacht
+
+1 000
+
+Cellulite Single Procedure Set
+
+2 900
+
+Mini-Abdominoplastik ambulant in LA
+
+2 000
+
+Mini-Abdominoplastik (in Vollnarkose)
+
+4 000
+
+Oberarmstraffung (in Vollnarkose)
+
+4 000
+
+Lidstraffung ambulant in LA
+
+3 000
+
+Lidstraffung TKL in Vollnarkose
+
+4 000
+
+Venen-Laser-Therapie pro 10 cm
+
+70
+
+Venen-Clarivein-Therapie pro 10 cm
+
+70
+
+Botulinumtoxin-Behandlungen
+
+Stirn
+Stirn und Augen
 einzelne kleine Region
 Hyperhidrosetherapie Achseln
 Hyperhidrosetherapie Hände und Füsse
-Filler
-bei Kombination mehrerer Botulinumtoxinbehandlungen Preisreduktion
-6. Xanthelasmen Entfernung einseitig
-Xanthelasmen Entfernung beidseitig
-7. Narbenkorrektur klein ambulant in Lokalanästhesie
-8. Narbenkorrektur klein in Tagesklinik
+Filler pro Spritze
+Bei Kombination mehrerer Botulinumtoxin-Behandlungen
+Preisreduktion
+
+1. 7. 16 - 93
 
 450
 500
@@ -310,159 +671,196 @@ Xanthelasmen Entfernung beidseitig
 1 200
 450
 100
-300
-500
-800
-4 000
 
-9. Eigenfettunterspritzung in Lokalanästhesie
-
-4 000
-
-10. Eigenfettunterspritzung in Tagesklinik in Vollnarkose
-
-6 000
-
-11. Liposuction eine Region
-Liposuction pro weitere Region
-
-4 500
-800
-
-12. Zuschlag Zusatznacht pro Nacht
-
-1 000
-
-13. Celulite Single Procedure Set
-
-2 900
-
-14. Laparoskopische Sterilisation
-
-1 900
-
-15. Einlage Gynefix
-
-400
-
-16. Einlage Kupferspirale (ohne Operationssaalbenutzung)
-
-350
-
-17. Einlage Hormonspirale (ohne Operationssaalbenutzung)
-
-550
-
-18. ambulante Beratung und Abgabe Pille danach
-19. PraenaTest®
-
-60
-1 500
-
-20. Vaso Vasostomie
-
-7 500
-
-21. Vasektomie
-
-1 200
-
-22. Hodenbiopsie
-
-1 500
-
-23. O-Arm/Iso-C (CT-ähnliche Bildgebung), 1 Region
-O-Arm/Iso-C, pro weitere Region
-
-1 000
-200
-
-24. Excor Mobile Gerätewechsel
-
-7 000
-
-25. SIRT Therapie
-
-32 000
-
-26. Zirkumzision in Lokalanästhesie
-
-1 300
-
-1. 4. 15 - 88
-
-5
+9
 
 813.155.1
 
-VVO zur Taxordnung des Universitätsspitals Zürich
+VVO TO USZ
 
-27. Endobarrier (Implantat) bei nichtoperativer Behandlung
-zur Gewichtsabnahme
+Gynäkologische Leistungen und Behandlungen
+Laparoskopische Sterilisation
+Einlage Gynefix (ohne Operationssaalbenutzung)
+Einlage Kupferspirale (ohne Operationssaalbenutzung)
+Einlage Hormonspirale (ohne Operationssaalbenutzung)
+ambulante Beratung und Abgabe Pille danach
+PraenaTest®
+
+1 900
+400
+350
+550
+60
+1 500
+
+Geburtshilfliche Leistungen
+Hörscreening bei Neugeborenen
+
+20
+
+Urologische Leistungen und Behandlungen
+Vasektomie
+Vaso-Vasostomie
+Hodenbiopsie
+Abstandhalter (Spacer) für Strahlentherapie der Prostata
+Zirkumzision
+
+1 200
+7 500
+2 500
+1 500
+1 300
+
+Radiologische-/Nukleramedizinische Leistungen und Behandlungen
+O-Arm/Iso-C (CT-ähnliche Bildgebung), 1. Region
+O-Arm/Iso-C, pro weitere Region
+SIRT-Therapie
+Zuschlag Laborleistungen für ambulante Barzahler 1
+Zuschlag Laborleistungen für ambulante Barzahler 2
+Zuschlag Radiologieleistungen für ambulante Selbstzahler 1
+Zuschlag Radiologieleistungen für ambulante Selbstzahler 2
+
+1 000
+200
+32 000
+100
+200
+150
+300
+
+Rheumatologische Leistungen und Behandlungen
+Feldenkrais pro Stunde
+Radiofrequenztherapie lumbal
+Whole Body Composition
+10
+
+120
+300
+300
+
+VVO TO USZ
+
+Stosswellentherapie bei Verkalkungen
+und Entzündungen von Sehnen und Gelenken
+
+813.155.1
+1 500
+
+Kardiologische/Herzchirurgische Leistungen
+Excor-Mobile-Gerätewechsel
+
+7 000
+
+Gastroenterologische Leistungen und Behandlungen
+Endobarrier (Implantat) bei nichtoperativer
+Behandlung zur Gewichtsabnahme
+Kapsel-Videoendoskopie des Dünndarms
+(nur Kamera-Kapsel)
 
 4 600
+900
 
-28. Zuschlag Labor-Leistungen für ambulante Barzahler 1
+Notfallbehandlungen
+Notfallbehandlung Kategorie 1 (kleiner Aufwand)
+Notfallbehandlung Kategorie 2 (mittlerer Aufwand)
+Notfallbehandlung Kategorie 3 (grosser Aufwand)
+Notfallbehandlung Kategorie 4
+(Aufwand grösser als Kategorie 3)
 
-100
+pauschal 400
+pauschal 800
+pauschal 1200
+nach Aufwand
 
-29. Zuschlag Labor-Leistungen für ambulante Barzahler 2
-
-200
-
-30. Zuschlag Radiologie-Leistungen für ambulante Selbstzahler 1 150
-31. Zuschlag Radiologie-Leistungen für ambulante Selbstzahler 2 300
-2 Für die Kombination mehrerer Eingriffe werden deren Taxen wie
+2. Für die Kombination mehrerer Eingriffe werden deren Taxen wie
 folgt verrechnet:
 a. Kombination mehrerer ästhetischer Eingriffe
 teuerster Eingriff
 zu 100%
 ab dem zweiten Eingriff
 zu 50%
-b. Kombination von Pflicht- und ästhetischen Leistungen
-in gleicher Körperregion
+b. Kombination von Pflicht- und ästhetischen
+Leistungen in gleicher Körperregion
 Hauptleistung (Pflichtleistung)
 zu 100%
 erste zusätzliche Nichtpflichtleistung
 zu 75%
 zweite zusätzliche Nichtpflichtleistung
 zu 50%
-3 Für die Korrektur eines ästhetischen Eingriffs werden 40% der
-betreffenden Fallpauschale nach § 13 Abs. 1 lit. b verrechnet.
+3. Für die ambulante Korrektur eines am USZ durchgeführten ästhetischen Eingriffs werden 40% der betreffenden Fallpauschale nach
+Ziff. 1 verrechnet bzw. der betreffenden Fallpauschale nach Anhang 3 Ziff. 3 bei ambulanten Korrekturen stationärer Leistungen.
 
-C. Stationäre Behandlungen
-Elemente der
-Grundtaxe
+1. 7. 16 - 93
 
-§ 9. 1 Die Grundtaxe nach § 13 der Taxordnung USZ ermittelt sich
-aus einem für das gesamte Universitätsspital Zürich gültigen Basisfallwert (Spital-Baserate genannt) sowie definierten Zusatzentgelten gemäss § 12 der Taxordnung. Die Baserate wird mit einem aufgrund der
-jeweiligen Fallschwere pro stationäre Behandlung ermittelten Wert
-multipliziert und ergibt den Rechnungsbetrag aus der Grundtaxe.
-2 Bei Leistungen nach § 13 dieser Verordnung berechnet sich die
-Grundtaxe ausschliesslich nach den dort genannten Ansätzen.
-
-Zusätzlich
-verrechenbare
-Grundleistungen
-
-§ 10. Besondere diagnostische oder therapeutische Leistungen, die
-im Bereich der obligatorischen Krankenpflegeversicherung im Sinne
-von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung3
-nicht oder teilweise nicht in den allgemeinen Pauschalen enthalten
-sind (z. B. im SwissDRG Tarif unbewertete Transplantationsleistungen,
-Psychiatriepflege), werden gesondert in Rechnung gestellt.
-
-6
+11
 
 813.155.1
 
-VVO zur Taxordnung des Universitätsspitals Zürich
+VVO TO USZ
 
-§ 11. Die Spital-Baserate beträgt (in Franken pro Fall):
+4. Für die Durchführung eines einseitigen Eingriffs gemäss Ziff. 1 bei
+einer Pauschale, die beide Seiten umfasst, werden 75% der Pauschale verrechnet.
+5. Im Tarmed nichttarifierte Leistungen, die im engeren Zusammenhang mit Transplantationen stehen, werden nach den Ansätzen gemäss den gesamtschweizerisch geltenden Verträgen über die Fallabwicklung und Abgeltung von nicht durch SwissDRG geregelten
+Leistungen im Zusammenhang mit der Transplantation von Soliden Organen und hämatopoietischen Stammzellen abgegolten.
+6. Nichtpauschalierte Leistungen in der Kategorie ambulant Basis werden gemäss § 10 der Taxordnung nach dem Tarifregelwerk Tarmed
+mit folgenden Taxpunktwerten abgerechnet.
+Zürcherische Schweizerische
+Patientinnen
+Patientinnen
+und
+und
+Patienten
+Patienten
+
+Taxpunktwert
+
+1.00
+
+1.00
+
+Ausländische
+Patientinnen
+und
+Patienten
+
+1.20
+
+Nichtpauschalierte Leistungen in der Kategorie ambulant Privat
+werden gemäss § 10 der Taxordnung nach dem Tarifregelwerk Tarmed mit folgenden Taxpunktwerten abgerechnet.
+Ärztliche Zusatzhonorare gemäss § 16 der Taxordnung werden zusätzlich verrechnet.
+Zürcherische Schweizerische
+Patientinnen
+Patientinnen
+und
+und
+Patienten
+Patienten
+
+Taxpunktwert
+
+12
+
+1.20
+
+1.20
+
+Ausländische
+Patientinnen
+und
+Patienten
+
+1.20
+
+813.155.1
+
+VVO TO USZ
+
+Anhang 3
+Stationäre Gebühren gemäss § 9 VVO TO USZ
+1. Die Spital-Baserate gemäss § 13 TO USZ beträgt
+(in Franken pro Fall):
 
 Baserate
-
-Spital-Baserate
 
 Zürcherische
 Patientinnen
@@ -485,8 +883,7 @@ Patienten
 
 15 900
 
-§ 12. Die Tagespauschalen für Psychiatriepatienten betragen (in Tagespauschalen
-Franken pro Tag):
+2. Für Psychiatriepatientinnen und -patienten werden Tagespauschalen erhoben. Sie betragen (in Franken pro Tag):
 
 Psychiatrie
 
@@ -505,144 +902,147 @@ Patientinnen
 und
 Patienten
 
-1190
+1 190
 
-1308
+1 308
 
-1427
+1 427
 
-§ 13. 1 Für die nachfolgenden Behandlungen und Eingriffe be- Sonderregelung
-Grundtaxe
-stimmt sich die Grundtaxe wie folgt:
-a. Im SwissDRG Tarif unbewertete Transplantationsleistungen werden
-nach den Ansätzen (Gesamtkosten) gemäss den gesamtschweizerisch geltenden Verträgen über die Fallabwicklung und Abgeltung
-von nicht durch SwissDRG geregelten Leistungen im Zusammenhang mit der Transplantation von Soliden Organen und hämatopoietischen Stammzellen abgegolten,
-b.8 weitere Eingriffe, Leistungen und Implantate gemäss nachstehenden Fallpreispauschalen (in Franken):
-1. Face Lift Total
+3. Nachfolgende Leistungen werden nach Fallpreispauschalen abgerechnet. Diese betragen (in Franken):
+Leistung
+
+Fallpreispauschale
+
+Ästhetische Eingriffe und Behandlungen
+Facelift total
+Facelift partiell stationär
+Nasenkorrektur einfach (Rhinoplastik Tip)
+Rhinoplastik
+Oberarmlift (beidseits)
+Mammareduktionsplastik (beidseits)
+Mammaaugmentationsplastik*, Mammadeformität*
+Mammaimplantatewechsel*
+* Brustimplantat (pro Implantat)
+Reimplantation Prothesen
+Mastopexie
+periareoläre Mastopexie
+
+1. 7. 16 - 93
+
 12 000
-2. Rhinoplastik
-7 800
-3. Oberarmlift (beidseits)
-7 000
-4. Mammareduktionsplastik (beidseits)
-11 000
-5. Mammaaugmentationsplastik*, Mammadeformität*
-8 000
-6. Mammaimplantatewechsel*
 6 000
-7. Mammaaugmentation mit Eigenfett Ersteingriff
-12 000
-8. Mammaaugmentation mit Eigenfett Folgeeingriff
+4 400
 8 000
-9. Mastopexie
-9 000
-10. periareoläre Mastopexie
 7 000
+10 000
+7 500
+7 500
+1 000
+2 500
+8 000
+7 000
+13
+
+813.155.1
 Subkutane Mastektomie (beidseits)
+Abdominoplastik
+Mini-Abdominoplastik
+Oberschenkelstraffung (beidseits)
+Narben-/Weichteilkorrektur mittel (in Vollnarkose)
+Narben-/Weichteilkorrektur gross (in Vollnarkose)
+Beltlipectomie
+Lower Bodylift
+Upper Bodylift
+Eigenfettunterspritzung stationär
+Cellulite Single Procedure Set
+
+VVO TO USZ
+
 7 000
-11. Abdominoplastik
-11 000
-12. Mini Abdominoplastik
-7 000
-13. Oberschenkellift (beidseitig)
-12 000
-14. Narben-/Weichteilkorrektur mittel
-6 000
-15. Narben-/Weichteilkorrektur gross
 8 000
+4 000
+8 000
+6 000
+8 000
+10 000
+14 000
+10 000
+6 000
+2 900
 
-1. 4. 15 - 88
+Gynäkologische Leistungen und Behandlungen
+Laparoskopische Sterilisation (Einzeleingriff)
+Laparoskopische Sterilisation (Zusatzeingriff)
+Gelegenheitssterilisation
+(bei gynäkologischen Laparoskopieeingriffen
+oder bei Kaiserschnitt)
+Abdominale Sterilisation post partum
+PraenaTest®
+Einlage Spirale während geplanten Eingriffs*
+Einlage Implanon während geplanten Eingriffs*
+* Verrechnung von Spirale oder Implanon zusätzlich
 
-7
+1 900
+950
+
+200
+800
+1 500
+30
+50
+Preis je
+nach Modell
+
+Kardiologische Leistungen und Behandlungen
+Renale Symphatikusdenervation
+
+13 000
+
+Radiologische Leistungen und Behandlungen
+O-Arm/Iso-C (CT-ähnliche Bildgebung), 1. Region
+O-Arm/Iso-C pro weitere Region
+
+14
+
+1 000
+200
 
 813.155.1
 
-VVO zur Taxordnung des Universitätsspitals Zürich
+VVO TO USZ
 
-16. Eigenfettunterspritzung stationär
-8 000
-17. Celulite Single Procedure Se
-2 900
-18. Laparoskopische Sterilisation (Einzeleingriff)
-1 900
-19. Laparoskopische Sterilisation (Zusatzeingriff)
-950
-20. Gelegenheitssterilisation (bei gynäkologischen
-200
-Laparoskopieeingriffen oder bei Kaiserschnitt)
-21. Abdominale Sterilisation post partum
-800
-®
-22. PraenaTest
-1 500
-23. Einlage Spirale während geplantem Eingriff**
-30
-24. Einlage Implanon während geplantem Eingriff**
-50
-25. renale Symphatikusdenervation
-13 000
-26. O-Arm/Iso-C (CT ähnliche Bildgebung), 1. Region
-1 000
-O-Arm/Iso-C pro weitere Region
-200
-27. Excor Mobile Gerätewechsel
-7 000
-28. Endobarrier (Implantat) bei nichtoperativer
+Gastroenterologische Leistungen und Behandlungen
+Endobarrier (Implantat)
+bei nichtoperativer Behandlung zur Gewichtsabnahme
+Bei Eingriffen mit Implantaten werden diese separat
+verrechnet.
+
 4 600
-Behandlung zur Gewichtsabnahme
-2 Bei Eingriffen gemäss § 13 lit. b mit Implantaten werden diese
-separat verrechnet.
-* Brustimplantat (pro Implantat)
-1 000
-** Verrechnung von Spirale oder
-Implanon zusätzlich
-Preis je nach Modell
-3 Für die Durchführung eines einseitigen Eingriffs bei einer Pauschale, die beide Seiten umfasst, werden 75% der Pauschale verrechnet.
-4 Für die Kombination mehrerer Eingriffe und für die Korrektur
-ästhetischer Operationen richten sich die Preise nach § 8 Abs. 2 und 3
-dieser Verordnung.
-§ 13 a.7
 
-Unbewertete
-DRG
-
-Zürcherische Schweizerische
-Patientinnen
-Patientinnen
-und
-und
-Patienten
-Patienten
+4. Für die Durchführung eines einseitigen Eingriffs gemäss Ziff. 3 bei
+einer Pauschale, die beide Seiten umfasst, werden 75% der Pauschale verrechnet.
+5. Für die Kombination mehrerer Eingriffe gemäss Ziff. 3 werden deren Taxen wie folgt verrechnet:
+a. Kombination mehrerer ästhetischer Eingriffe
+teuerster Eingriff
+zu 100%
+ab dem zweiten Eingriff
+zu 50%
+b. Kombination von Pflicht- und ästhetischen
+Leistungen in gleicher Körperregion
+Hauptleistung (Pflichtleistung)
+zu 100%
+erste zusätzliche Nichtpflichtleistung
+zu 75%
+zweite zusätzliche Nichtpflichtleistung
+zu 50%
+6. Für die stationäre Korrektur eines am USZ durchgeführten ästhetischen Eingriffs gemäss Ziff. 3 werden 40% der betreffenden Fallpauschale nach Ziff. 3 verrechnet.
+7. Unbewertete DRG werden mit nachfolgenden Tagespauschalen
+abgerechnet:
 
 Frührehabilitationen
-(in Franken pro Tag):
-Hotellerie-Leistungen für Pflegepatienten (in Franken pro Tag):
 
-8
+1. 7. 16 - 93
 
-Ausländische
-Patientinnen
-und
-Patienten
-
-2786
-
-3065
-
-3371
-
-500
-
-500
-
-500
-
-VVO zur Taxordnung des Universitätsspitals Zürich
-
-813.155.1
-
-§ 14. 1 Die Zusatztaxen nach § 14 der Taxordnung USZ betragen Zusatztaxe
-(in Franken pro Tag):
 Zürcherische
 Patientinnen
 und
@@ -658,60 +1058,347 @@ Patientinnen
 und
 Patienten
 
-Halbprivatabteilung
-570
-570
-590
-Privatabteilung
-1010
-1010
-1070
-2 Wenn der Patient / die Patientin auf der Intensiv-, Verbrennungsoder Sterilpflegestation liegt, wird während dieser Zeit die Zusatztaxe
-nicht verrechnet.8
-§ 15. Bei einer Überweisung in ein anderes Spital und bei einer Verlegung
-Aufnahme von einem anderen Spital rechnet jedes involvierte Spital
-diejenigen Fallpauschalen ab, welche sich aus der Behandlung ergeben.
-Sowohl das verlegende als auch das aufnehmende Spital gewähren
-einen Abschlag, wenn die Aufenthaltsdauer des Patienten im betreffenden Spital unterhalb der mittleren Verweildauer der abgerechneten
-Fallgruppe gemäss Fallpauschalenkatalog liegt. Der Abschlag berechnet sich nach den Regeln und Definitionen zur Fallabrechnung unter
-SwissDRG.
-§ 16. 1 Grundsätzlich wird jeder Wiedereintritt als neuer Fall be- Wiedereintritt
-trachtet.
-2 Erfolgt innerhalb von 18 Kalendertagen seit Austritt eine Wiederaufnahme in dasselbe Spital und fallen beide Fälle in dieselbe Hauptdiagnosekategorie (MDC = Major Diagnostic Categories), so werden
-die Fälle nach den Regeln und Definitionen zur Fallabrechnung unter
-SwissDRG zusammengeführt.
+2 786
 
-D. Schlussbestimmung
-§ 17. Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+3 065
 
-Inkrafttreten
+3 371
 
-1
-
-OS 66, 945; Begründung siehe ABl 2011, 3203.
-LS 813.155.
-3 SR 832.10.
-2
-
-1. 4. 15 - 88
-
-9
+15
 
 813.155.1
 
+VVO TO USZ
+
+8. Hotellerie-Leistungen für Pflegepatientinnen und -patienten werden mit nachfolgenden Tagespauschalen abgerechnet:
+Zürcherische Schweizerische
+Patientinnen
+Patientinnen
+und
+und
+Patienten
+Patienten
+
+Hotellerie-Taxen für Pflegepatientinnen und -patienten
+
+500
+
+500
+
+Ausländische
+Patientinnen
+und
+Patienten
+
+500
+
+9. Zusatztaxen nach § 14 der Taxordnung USZ betragen (in Franken
+pro Tag):
+Zürcherische Schweizerische
+Patientinnen
+Patientinnen
+und
+und
+Patienten
+Patienten
+
+Halbprivatabteilung
+Privatabteilung
+
+Ausländische
+Patientinnen
+und
+Patienten
+
+570
+
+570
+
+590
+
+1 010
+
+1 010
+
+1 070
+
+10. In SwissDRG unbewertete Transplantationsleistungen werden nach
+den Ansätzen gemäss den gesamtschweizerisch geltenden Verträgen
+über die Fallabwicklung und Abgeltung von nicht durch SwissDRG
+geregelten Leistungen im Zusammenhang mit der Transplantation
+von Soliden Organen und hämatopoietischen Stammzellen abgegolten.
+
+16
+
+813.155.1
+
+VVO TO USZ
+
+Anhang 4
+Übersicht ärztliche Zusatzhonorare
+1.
+1.1
+
+Stationäre Behandlung
+Betreuung und Konsilien
+
+Leistung
+
+Arzthonorar Pauschaltarif (Fr.)1
+
+Betreuung von nichtoperativen und psychiatrischen Patienten2
+1.1.1 Aufnahmeuntersuchung3
+1.1.2 Laufende Visiten4, 5
+1.1.3 Abschlussvisite inkl. Bericht6
+
+300–700
+70–200
+100–300
+
+Betreuung von operativen Patienten2
+1.1.4 Aufnahmeuntersuchung7
+1.1.5 Tagespauschale (inkl. Operations- und Abschlusstag)*
+
+100–300
+70–300
+
+Betreuung von Intermediate-Care-Patienten (operativ und nichtoperativ)
+1.1.6 Aufnahmeuntersuchung7
+330–660
+1.1.7 Tagespauschale*
+150–400
+Betreuung von nichtchirurgischen IPS-Patienten8
+1.1.8 Aufnahmeuntersuchung9
+1.1.9 SGI-Kategorie III, Tagespauschale10, 14
+1.1.10 SGI-Kategorie II, Tagespauschale11, 14
+1.1.11 SGI-Kategorie Ib, Tagespauschale12, 14
+1.1.12 SGI-Kategorie Ia, Tagespauschale13, 14
+
+330–660
+150–400
+350–700
+570–930
+790–1140
+
+Betreuung von chirurgischen IPS-Patienten15
+1.1.13 Aufnahmeuntersuchung9
+1.1.14 SGI-Kategorie III, Tagespauschale10, 14
+1.1.15 SGI-Kategorie II, Tagespauschale11, 14
+1.1.16 SGI-Kategorie Ib, Tagespauschale12, 14
+1.1.17 SGI-Kategorie Ia, Tagespauschale13, 14
+
+390–730
+165–440
+385–770
+630–1020
+870–1255
+
+Konsilien
+1.1.18 Erstkonsilium16
+1.1.19 Folgekonsilium16
+
+250–600
+120–300
+
+1. 7. 16 - 93
+
+17
+
+813.155.1
+
+VVO TO USZ
+
+1.2
+Eingriffe17, 18, 19
+1.2.1 Eingriff Kategorie 1: klein
+1.2.2 Eingriff Kategorie 2: klein, aufwendig
+1.2.3 Eingriff Kategorie 3: einfach
+1.2.4 Eingriff Kategorie 4: einfach, aufwendig
+1.2.5 Eingriff Kategorie 5: mittelschwer
+1.2.6 Eingriff Kategorie 6: mittelschwer, aufwendig
+1.2.7 Eingriff Kategorie 7: mittelschwer bis schwierig
+1.2.8 Eingriff Kategorie 8: schwierig
+1.2.9 Eingriff Kategorie 9: sehr schwierig
+1.2.10 Eingriff Kategorie 10: ausserordentlich gross und komplex
+1.3
+1.3.1
+
+Korrektur- und Ergänzungsfaktoren für Eingriffspauschalen:
+Notfalleingriff
+– Wochentag (tagsüber, 07.00–19.00)20
+– Nacht, Wochenende, Feiertag
+
+50–200
+150–400
+300–700
+600–1200
+1000–2100
+1900–3200
+2900–4500
+4100–5600
+5300–6800
+6400–8000
+
++ 30%
++ 50%
+
+1.3.2
+
+Mehrfachoperation (= zusätzliche Operationen,
+die grundsätzlich nicht mit dem Primäreingriff im
+Zusammenhang stehen. Gleiches Operationsgebiet.
+Gleiche Fachrichtung. Ebenso beidseitig
+durchgeführte Operationen)21
+
+50% der
+entsprechenden
+Operationstarife
+
+1.3.3
+
+Kombinierte Operationen (= zusätzliche Operationen,
+die grundsätzlich nicht mit dem Primäreingriff
+im Zusammenhang stehen. Anderes Operationsgebiet oder andere Fachrichtung)22
+
+100% der
+entsprechenden
+Operationstarife
+
+2.
+2.1
+
+Ambulante Behandlung
+Nicht-KVG-Leistungen, bei denen die Obligatorische Krankenpflegeversicherung nicht für Basisleistungen in Anspruch genommen wird23:
+Das Arzthonorar wird auf Verhandlungsbasis mit der Patientin bzw. dem
+Patienten vereinbart und vor Behandlungsbeginn schriftlich festgelegt.
+
+1
+
+2
+
+Der empfohlene Tarifrahmen umfasst im unteren Bereich Standardmassnahmen von durchschnittlichem Zeitaufwand, im oberen Bereich von überdurchschnittlich stark erhöhtem Zeitaufwand (in der Regel bei sehr hohen
+Anforderungen).
+Für Notfälle kann ein Zuschlag verrechnet werden. Der Notfallzuschlag gilt
+nur für Massnahmen, die notfallmässig ausgeführt werden müssen. (Folgevisiten und zusätzliche Massnahmen sind im Rahmen der üblichen Betreuung zu
+verrechnen):
+Wochentag (tagsüber, 07.00–19.00): + 30%
+Nacht, Wochenende, Feiertag:
++ 50%
+
+18
+
+VVO TO USZ
+3
+
 4
 
-VVO zur Taxordnung des Universitätsspitals Zürich
+5
 
-Eingefügt durch B vom 12. Dezember 2012 (OS 68, 76; ABl 2012-12-21). In
-Kraft seit 1. Januar 2013.
-5 Fassung gemäss B vom 12. Dezember 2012 (OS 68, 76; ABl 2012-12-21). In
-Kraft seit 1. Januar 2013.
-6 Fassung gemäss B vom 16. Oktober 2013 (OS 68, 445; ABl 2013-10-25). In
-Kraft seit 1. Januar 2014.
-7 Eingefügt durch B vom 12. November 2014 (OS 70, 3; ABl 2014-11-28). In Kraft
-seit 1. März 2015.
-8 Fassung gemäss B vom 12. November 2014 (OS 70, 3; ABl 2014-11-28). In Kraft
-seit 1. März 2015.
+6
 
-10
+7
+
+813.155.1
+
+Einmal, nicht mit laufenden Visiten am selben Tag kumulierbar, hinzugezogene klinikfremde Ärzte verrechnen Konsilien (gemäss Honorarmodell,
+1.1.18 und 1.1.19). Umfasst eine ausführliche Anamnese inkl. Aktenstudium
+sowie die klinische Untersuchung. Zusätzliche Massnahmen wie technische
+Untersuchungen oder Eingriffe werden separat verrechnet (siehe Ziff. 1.2).
+Beträge über Fr. 600 sind nur in begründeten Ausnahmefällen verrechenbar.
+Vorgängige Regel gilt auch bei Wechsel der Klinik innerhalb des USZ, die
+aufnehmende Klinik kann die Aufnahmeuntersuchung verrechnen, sofern
+eine solche durchgeführt wurde. Die abgebende Klinik erfasst entweder laufende Visiten, sofern eine oder mehrere durchgeführt wurden, oder eine Abschlussvisite inkl. Bericht (am selben Tag nicht kumulierbar), wenn gemacht.
+Beim Wechsel von der Bettenstation auf eine IMC oder IPS erfasst die abgebende Klinik laufende Visiten, sofern eine oder mehrere durchgeführt wurden, oder eine Abschlussvisite inkl. Bericht (am selben Tag nicht kumulierbar), wenn gemacht.
+Beim Wechsel einer Patientin oder eines Patienten direkt vom Schockraum
+auf eine IMC oder IPS erfasst die abgebende Klinik eine Aufnahmeuntersuchung bzw. die aufnehmende IMC oder IPS die dafür vorgesehene Tagespauschale.
+Mehrere pro Tag möglich, sofern eine oder mehrere stattgefunden haben.
+Technische Aktivitäten wie z. B. Infiltrationen sind inbegriffen, sofern sie während der Visite ohne speziellen Aufwand durchgeführt werden können. Andernfalls werden sie separat verrechnet (siehe Ziff. 1.2). Beträge über Fr. 150
+sind nur bei ausserordentlichem Zeitaufwand verrechenbar. Hinzugezogene
+klinikfremde Ärzte verrechnen Konsilien und/oder Eingriffe gemäss Eingriffsliste. Eingriffe ausserhalb von Visiten werden gemäss der Eingriffsliste
+zusätzlich erfasst und in Rechnung gestellt.
+Für Visiten, an denen mehrere Ärzte, die der gleichen Klinik angehören, teilnehmen, kann diese jeweils nur einmal abgerechnet werden.
+Bei psychiatrischen Patienten auch Gespräche mit Dritten wie Angehörigen,
+Behörden, Einweisern usw. ohne schriftliche Berichte.
+Einmal, nicht mit laufenden Visiten am selben Tag kumulierbar (gilt auch
+dann, wenn zu Beginn des Tages noch nicht feststand, dass der Patient im
+Laufe des Tages entlassen wird). Enthält die abschliessende Besprechung,
+einen ausführlichen Bericht sowie die notwendigen organisatorischen Punkte
+(Spitex, Physiotherapie, Rezeptausstellung usw.) und eine Standortbestimmung für die zukünftige Betreuung des Patienten.
+Beinhaltet auch die Tagespauschale für den Eintrittstag. Die aufnehmende
+Klinik erfasst die Aufnahmeuntersuchung, sofern eine solche gemacht wurde.
+Diese ist klinikintern nicht mit der Tagespauschale (inkl. Operations- und
+Abschlusstag) am selben Tag kumulierbar. Die aufnehmende Klinik kann die
+Aufnahmeuntersuchung verrechnen, sofern eine solche durchgeführt wurde.
+Wurde keine Aufnahmeuntersuchung durchgeführt, kann eine Tagespauschale
+(inkl. Operations- und Abschlusstag) verrechnet werden.
+Beim Wechsel auf eine IMC oder IPS erfasst die abgebende Klinik eine Tagespauschale (inkl. Operations- und Abschlusstag).
+Hinzugezogene klinikfremde Ärzte verrechnen Konsilien und/oder Eingriffe
+gemäss Eingriffsliste.
+
+1. 7. 16 - 93
+
+19
+
+813.155.1
+
+VVO TO USZ
+
+Bei Wechsel von Klinik oder IPS auf IMC oder von IMC zu IMC erfasst die
+abgebende IMC die Tagespauschale, die abgebende IPS die Tagespauschale
+der entsprechenden SGI-Kategorie.
+* Tagespauschalen (inkl. Operations- und Abschlusstag) und Tagespauschalen für IMC-Patienten sollen durchgängig für jeden Tag (exkl. Aufnahmetag [Aufnahmeuntersuchung]) auch an Wochentagen oder Wochenenden,
+wenn der honorarberechtigte Arzt nicht beim Patienten war bzw. nur Pikettdienst (Hintergrunddienst) hat, erfasst werden. Die Erfassung erfolgt dann
+immer auf den honorarberechtigten verantwortlichen Arzt (OA/LA/KD).
+Allfällige Eingriffe werden gemäss Eingriffsliste zusätzlich erfasst und in
+Rechnung gestellt.
+8 Die empfohlenen Tarife gelten für geschlossene Intensivstationen. Bei offenen Intensivstationen werden vom mitbehandelnden Internisten zusätzlich
+die Pauschalen für Konsilien (Ziff. 1.1.18 und 1.1.19) in Rechnung gestellt.
+9 Nur bei Notfallaufnahme und Aufnahme von instabilen Patienten, nicht verrechenbar bei stabilen oder postoperativen Patienten. Vorgängige Regel gilt
+auch bei Wechsel der IPS innerhalb des USZ. Aufnahmeuntersuchungen
+werden immer erfasst, sofern eine solche durchgeführt wurde, falls nicht, wird
+nur eine Tagespauschale gemäss SGI-Kategorie erfasst und verrechnet. Letzteres gilt auch bei Wechsel von Klinik oder IMC auf eine IPS. Bei Wechsel
+von IPS zu IPS innerhalb des USZ wird die Tagespauschale gemäss SGIKategorie nur durch die aufnehmende IPS erfasst, die abgebende IPS erfasst
+nur die Aufnahmeuntersuchung, sofern gemacht.
+10 Betreuungsaufwand in SGI-Kategorie III: 2 normale Visiten/Besuche, tagsüber, 15 Minuten (30 min/IPS-Tag).
+Tagespauschalen gemäss SGI-Kategorie bei IPS-Patienten sollen durchgängig für jeden Tag (inkl. Aufnahmetag zusätzlich zur Aufnahmeuntersuchung),
+auch an Wochentagen oder Wochenenden, wenn der honorarberechtigte Arzt
+nicht beim Patienten war bzw. nur Pikettdienst (Hintergrunddienst) hat,
+erfasst werden. Die Erfassung erfolgt dann immer auf den honorarberechtigten verantwortlichen Arzt (OA/LA/KD). Vorgängige Regel gilt für alle SGIKategorien Tagespauschalen (10, 11, 12, 13, 14).
+11 Betreuungsaufwand in SGI-Kategorie II: 2 normale Visiten/Besuche, tagsüber, 15 Minuten; plus 2 dringende fachärztliche Besuche tags/nachts, 15 Minuten (60 min/IPS-Tag).
+12 Betreuungsaufwand in SGI-Kategorie Ib: 2 normale Visiten/Besuche, tagsüber, 15 Minuten; plus 2 dringende fachärztliche Besuche tags/nachts, 15 Minuten; plus 2× zusätzlicher Zeitaufwand 15 Minuten (90 min/IPS-Tag).
+13 Betreuungsaufwand in SGI-Kategorie Ia: 2 normale Visiten/Besuche, tagsüber, 15 Minuten; plus 2 dringende fachärztliche Besuche tags/nachts, 15 Minuten; plus 4× zusätzlicher Zeitaufwand 15 Minuten (120 min/IPS-Tag).
+14 Zusätzlicher Betreuungsaufwand wird nicht verrechnet. Bei deutlicher Abweichung des Betreuungsaufwands wird der Patient neu kategorisiert. Eingriffe werden zusätzlich in Rechnung gestellt (siehe Ziff. 1.2 Eingriffe).
+15 Die empfohlenen Tarife beinhalten das Betreuungshonorar des mitbehandelnden Chirurgen. Hinzugezogene klinikfremde Ärzte verrechnen Konsilien und/
+oder Eingriffe gemäss Eingriffsliste.
+
+20
+
+VVO TO USZ
+
+813.155.1
+
+16
+
+Beinhaltet den gesamten Aufwand inkl. Aktenstudium, Einholen von Auskünften usw.
+17 Die empfohlenen Höchstansätze der einzelnen Kategorien gelten für besonders aufwendige und/oder problematische Eingriffe (= TARMED-Risikoklasse III und IV) sowie beim Vorliegen zusätzlicher patientenbedingter
+Risikofaktoren (= patientenspezifische Faktoren, die den Eingriff erheblich
+erschweren oder verlängern oder die aussergewöhnliche Komplikationen
+verursachen können, d. h. ASA-Klasse 3–5 [American Society of Anesthesiologists]).
+18 Für den Einsatz von honorarberechtigten ärztlichen OP-Assistenten können
+zusätzlich je max. 30%, gesamthaft jedoch max. 50% des Pauschaltarifs in
+Rechnung gestellt werden.
+19 Kategorienbildung siehe Anhang.
+20 Bei der Versorgung von Patienten, bei denen ein Notfall den Standard darstellt (Neurochirurgie, Geburtshilfe, allgemeinchirurgischer Notfall) wird kein
+Notfallzuschlag verrechnet. Bei Hinzuzug einer fachspezifischen Expertise
+(z. B. Viszeralchirurg, Thoraxchirurg, Unfallchirurg) gilt der Notfall nicht mehr
+als Standard und wird gemäss Punkt 1.3.1 verrechnet.
+21 Z. B. Adhäsiolyse bei Darmoperation, Cholecystektomie bei Leberresektion
+usw. sowie beidseitige Operationen wie beidseitige Mammaplastik, beidseitige Inguinalhernie usw.
+22 Z. B. Laparotomie und Extremitätenfrakturversorgung, Leberresektion und
+Rektumresektion usw.
+23 Leistungen, die für Selbstzahler erbracht werden, sowie Leistungen, die nicht
+im Pflichtleistungskatalog nach KVG enthalten sind.
+
+1. 7. 16 - 93
+
+21
