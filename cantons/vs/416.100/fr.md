@@ -3,459 +3,401 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "fr"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/94707/fr"
+version: "2016-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2325/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
-format: "pdf"
+format: "lexwork"
 ---
 
 416.100
--1-
 
-Ordonnance
-sur les allocations de formation (bourses et prêts
-d'études)
-du 24 juin 2011
+Ordonnance<br>sur les allocations de formation (bourses et prêts d'études) \*
+
+(OAF)
+
+du 24.06.2011 (état 01.07.2016)
+
 Le Conseil d'Etat du canton du Valais
+
 vu la loi sur les allocations de formation du 18 novembre 2010;
+
 sur la proposition du Département de l’éducation, de la culture et du sport,
+
 ordonne:
 
-Section 1:
+# 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet et champ d'application
 
-Art. 1
-Objet et champ d’application
-La présente ordonnance fixe les modalités d’application de la loi sur les
-allocations de formation (LAF).
-Art. 2
-Egalité
-Dans la présente ordonnance, toute désignation de personne, de statut ou de
-fonction vise indifféremment l’homme ou la femme.
-Art. 3
+<sup>1</sup> La présente ordonnance fixe les modalités d’application de la loi sur les allocations de formation (LAF).
 
-Formations reconnues
+###### Art. 2 Egalité
 
-Les personnes suivant une formation reconnue au sens des articles 7 et 8 de la
-LAF d’une durée d’au moins un semestre peuvent bénéficier d’une allocation
-de formation (ci-après allocation).3
+<sup>1</sup> Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.
 
-Section 2:
-Art. 4
-1
+###### Art. 3 Formations reconnues
 
-3
+<sup>1</sup> Les personnes suivant une formation reconnue au sens des articles 7 et 8 de la LAF d’une durée d’au moins un semestre peuvent bénéficier d’une allocation de formation (ci-après: allocation). \*
 
-Mode de calcul
-Calcul de l’allocation
+# 2 Mode de calcul
 
-Les éléments pris en compte dans le calcul de l’allocation sont les suivants:
-a) les frais maximums admis en fonction du type de formation figurant dans
-l’annexe I de la présente ordonnance;
-b) les ressources financières du requérant, soit:
-1. les revenus personnels;
-2. le cinq pour cent de la fortune nette;
-3. la contribution des parents.
-2
-L’allocation est calculée sur la base des frais maximums admis, déduction
-faite des ressources financières du requérant.
-3Pour les formations ayant un écolage annuel de plus de 6'000 francs, les frais
-maximums admis figurant dans l’annexe I de la présente ordonnance sont
-augmentés de la part de l’écolage dépassant 6'000 francs. Cette part ne peut
-être supérieure à 5'000 francs.
+###### Art. 4 \* Calcul de l'allocation
 
-416.100
--23
+<sup>1</sup> Les éléments pris en compte dans le calcul de l’allocation sont les suivants:
 
-Art. 5
-Ressources financières
-Les ressources financières du requérant sont:
-a) les revenus personnels, soit:
-1. les revenus bruts, notamment les salaires, gains accessoires, rentes,
-contributions d’entretien, autres bourses, acquis pendant l’année pour
-laquelle il demande une aide, après déduction d’une franchise de 30
-pour cent, mais au minimum 6'000 francs. Pour un requérant qui
-respecte les dispositions de l’article 12 de la présente ordonnance, la
-franchise minimale est de 30'000 francs;
-2. pour un requérant marié ou en partenariat enregistré, les revenus bruts
-ainsi que ceux de son conjoint acquis pendant l’année pour laquelle il
-demande une aide, après déduction d’une franchise de 50 pour cent,
-mais au minimum 12'000 francs. Pour un requérant qui respecte les
-dispositions de l’article 12 de la présente ordonnance, la franchise
-minimale est de 45'000 francs;
-3. pour un orphelin de père et de mère, les revenus bruts acquis pendant
-l’année pour laquelle il demande une aide, après déduction d’une
-franchise de 30 pour cent, mais au minimum 30'000 francs.
-b) le cinq pour cent de la fortune nette;
-c) la contribution des parents sous réserve des dispositions de l’article 12 de
-la présente ordonnance.
-Art. 6 3
-1
+- a) les frais maximums admis en fonction du type de formation figurant dans l'annexe 1 de la présente ordonnance;
+- b) les ressources financières du requérant, soit:
+  -  les revenus personnels,
+  -  le cinq pour cent de la fortune nette,
+  -  la contribution des parents.
 
-Revenu déterminant des parents
+<sup>2</sup> L’allocation est calculée sur la base des frais maximums admis, déduction faite des ressources financières du requérant.
 
-Le revenu déterminant des parents est calculé sur la base de la taxation
-fiscale définitive qui précède de deux ans le début de l'année scolaire pour
-laquelle une demande est formulée. Il se compose:
-a) du revenu net avant les déductions personnelles (chiffre 2400);
-b) s'ajoutent les cinq pour cent de la fortune revalorisée nette, les cotisations à
-des formes reconnues de prévoyance individuelle liée (pilier 3a) jusqu'à
-concurrence du montant maximal admis pour les salariés, les éléments de
-revenu et de fortune acquis à l'étranger ainsi que les revenus de la fortune
-immobilière négatifs;
-c) se déduisent les pensions alimentaires versées en vertu du droit de la
-famille ou d'une convention ainsi que les prestations en capital reçues
-(chiffres 1010 et 1020).
-2
-Pour les personnes imposées à la source, le revenu déterminant correspond
-aux 80 pour cent du revenu brut soumis à l'impôt l'année précédente ou
-l'année pour laquelle la demande est formulée, auquel s'ajoutent le cinq pour
-cent de la fortune revalorisée nette.
-3
-Si les parents ne sont pas mariés et ne vivent pas en ménage commun, vivent
-séparés suite à une décision judiciaire ou sont divorcés, les revenus
-déterminants des deux parents sont calculés indépendamment.
-4
-Si l’un des parents est tenu de verser au requérant une contribution
-d’entretien fixée par une décision judiciaire, il n’est pas tenu compte du revenu
-du parent débiteur.
-5
-Demeure réservée la période fiscale retenue en cas de demande spéciale au
-sens de l’article 6ter de la présente ordonnance.
+<sup>3</sup> Pour les formations ayant un écolage annuel de plus de 6'000 francs, les frais maximums admis figurant dans l’annexe 1 de la présente ordonnance sont augmentés de la part de l’écolage dépassant 6'000 francs. Cette part ne peut être supérieure à 5'000 francs.
 
-416.100
--3Art. 6bis
+###### Art. 5 \* Ressources financières
 
-3
+<sup>1</sup> Les ressources financières du requérant sont:
 
-Fortune revalorisée brute et nette
+- a) les revenus personnels, soit:
+  -  les revenus bruts, notamment les salaires, gains accessoires, rentes, contributions d'entretien, autres bourses, acquis pendant l'année pour laquelle il demande une aide, après déduction d'une franchise de 30 pour cent, mais au minimum 6'000 francs. Pour un requérant qui respecte les dispositions de l'article 12 de la présente ordonnance, la franchise minimale est de 30'000 francs,
+  -  pour un requérant marié ou en partenariat enregistré, les revenus bruts ainsi que ceux de son conjoint acquis pendant l'année pour laquelle il demande une aide, après déduction d'une franchise de 50 pour cent, mais au minimum 12'000 francs. Pour un requérant qui respecte les dispositions de l'article 12 de la présente ordonnance, la franchise minimale est de 45'000 francs,
+  -  pour un orphelin de père et de mère, les revenus bruts acquis pendant l'année pour laquelle il demande une aide, après déduction d'une franchise de 30 pour cent, mais au minimum 30'000 francs;
+- b) le cinq pour cent de la fortune nette;
+- c) la contribution des parents sous réserve des dispositions de l'article 12 de la présente ordonnance.
 
-1
+###### Art. 6 \* Revenu déterminant des parents
 
-La fortune revalorisée brute se base sur le chiffre 3500 de la taxation fiscale
-prise en considération auquel une réévaluation de la valeur des bâtiments
-privés (chiffres 2920 et 2922) est appliquée sur la base d'un coefficient de 145
-pour cent. Les premiers 100'000 francs des bâtiments privés ne sont pas
-revalorisés et sont pris en compte à leur valeur fiscale.
-2
-La fortune revalorisée nette correspond à la fortune revalorisée brute
-diminuée des dettes et de la déduction forfaitaire (chiffre 4000).
-Art. 6ter 3 Demandes spéciales
-Les demandes spéciales dûment motivées peuvent notamment concerner:
-a) les changements d’état civil, par exemple célibataire, marié, veuf, séparé
-judiciairement, divorcé, partenaire enregistré;
-b) les modifications de revenu d’au moins 30 pour cent pendant deux années
-consécutives.
-Art. 7 3
+<sup>1</sup> Le revenu déterminant des parents est calculé sur la base de la taxation fiscale définitive qui précède de deux ans le début de l'année scolaire pour laquelle une demande est formulée. Il se compose:
 
-Contribution des parents
+- a) du revenu net avant les déductions personnelles (chiffre 2400);
+- b) s'ajoutent les cinq pour cent de la fortune revalorisée nette, les cotisations à des formes reconnues de prévoyance individuelle liée (pilier 3a) jusqu'à concurrence du montant maximal admis pour les salariés, les éléments de revenu et de fortune acquis à l'étranger ainsi que les revenus de la fortune immobilière négatifs;
+- c) se déduisent les pensions alimentaires versées en vertu du droit de la famille ou d'une convention ainsi que les prestations en capital reçues (chiffres 1010 et 1020).
 
-1
+<sup>2</sup> Pour les personnes imposées à la source, le revenu déterminant correspond aux 80 pour cent du revenu brut soumis à l'impôt l'année précédente ou l'année pour laquelle la demande est formulée, auquel s'ajoutent le cinq pour cent de la fortune revalorisée nette.
 
-La contribution totale des parents pour la formation de leurs enfants résulte
-de la différence entre le revenu déterminant et les besoins minimaux admis
-figurant à l’annexe II de la présente ordonnance.
-2
-Un supplément de 1’800 francs par enfant en formation post-obligatoire est
-ajouté aux besoins minimaux admis figurant à l’annexe II de la présente
-ordonnance.
-3
-La contribution par enfant est calculée en divisant la contribution totale des
-parents par le nombre d’enfants à charge.
-4
-Lorsque l’un ou les deux parents sont remariés, leur(s) contribution(s) est
-réduite de 50 pour cent.
-Art. 8
+<sup>3</sup> Si les parents ne sont pas mariés et ne vivent pas en ménage commun, vivent séparés suite à une décision judiciaire ou sont divorcés, les revenus déterminants des deux parents sont calculés indépendamment.
 
-Répartition de l’allocation
+<sup>4</sup> Si l’un des parents est tenu de verser au requérant une contribution d’entretien fixée par une décision judiciaire, il n’est pas tenu compte du revenu du parent débiteur.
 
-L’allocation est répartie de la manière suivante:3
-a) sous forme de bourse pour la fréquentation d’une classe de l’enseignement
-secondaire I dans une autre région linguistique ou d’une structure
-sport-arts-formation, la préparation à la formation, à condition qu’elle
-débute après l’achèvement de la scolarité obligatoire, l’apprentissage et la
-formation secondaire II;3
-b) sous forme de bourse ou de prêt pour les formations initiales du degré
-tertiaire. La part de bourse et de prêt dépend des disponibilités budgétaires
-ainsi que des dispositions de l’article 12 de la LAF;1,2,3
-c) sous forme de prêt pour notamment les formations dépassant de plus de
-deux semestres la durée réglementaire des études, le perfectionnement
-professionnel en cours d’emploi, les deuxièmes formations universitaires,
-les formations postgrades, par exemple le Certificate of Advanced Studies
-(CAS), le Diploma of Advanced Studies (DAS) et le Master of Advanced
-Studies (MAS), les formations continues, les doctorats et les stages
-préparant aux professions d’avocat ou de notaire. 3
+<sup>5</sup> Demeure réservée la période fiscale retenue en cas de demande spéciale au sens de l’article 6b de la présente ordonnance.
 
-416.100
--4Art. 9
-Limitation de l’aide
-1
-Abrogé.3
-2
-Lorsque la fortune revalorisée brute, calculée selon l’article 6bis alinéa 1 de
-la présente ordonnance est supérieure à 1’000’000 francs, l’aide éventuelle ne
-sera allouée que sous forme de prêt pour les formations tertiaires.3
-3
-Ne seront pas alloué:3
-a) les bourses d'un montant inférieur à 500 francs;
-b) les prêts d'un montant inférieur à 1’000 francs.
-4
-Le total des prêts octroyés par l’Etat pour l’ensemble des formations suivies
-par le même bénéficiaire ne peut pas être supérieur à 50’000 francs.3
-Art. 9bis 3 Durée du droit à l’allocation pour les doctorats
-La durée de formation donnant droit à une allocation est de trois ans au
-maximum pour les doctorats.
+###### Art. 6a \* Fortune revalorisée brute et nette
 
-Section 3:
+<sup>1</sup> La fortune revalorisée brute se base sur le chiffre 3500 de la taxation fiscale prise en considération auquel une réévaluation de la valeur des bâtiments privés (chiffres 2920 et 2922) est appliquée sur la base d'un coefficient de 145 pour cent. Les premiers 100'000 francs des bâtiments privés ne sont pas revalorisés et sont pris en compte à leur valeur fiscale.
 
-Dispositions spéciales
+<sup>2</sup> La fortune revalorisée nette correspond à la fortune revalorisée brute diminuée des dettes et de la déduction forfaitaire (chiffre 4000).
 
-Art. 10 3 Requérant avec enfant
-Un forfait de 4'000 francs par enfant à la charge du requérant est ajouté aux
-montants des frais maximums admis figurant à l’annexe I de la présente
-ordonnance.
-Art. 11 3
-Abrogé
-Art. 12 3
+###### Art. 6b \* Demandes spéciales
 
-Calcul partiellement indépendant des prestations parentales
+<sup>1</sup> Les demandes spéciales dûment motivées peuvent notamment concerner:
 
-1
+- a) les changements d'état civil (p.ex. célibataire, marié, veuf, séparé judiciairement, divorcé, partenaire enregistré);
+- b) les modifications de revenu d'au moins 30 pour cent pendant deux années consécutives.
 
-Le revenu des parents n’est pas pris en compte, sous réserve de l’alinéa 3 du
-présent article, lorsque le requérant, au début de sa nouvelle formation,
-remplit les conditions cumulatives suivantes:3
-a) il a 25 ans révolus;
-b) il a terminé une première formation donnant accès à un métier;
-c) il a été indépendant financièrement pendant au moins deux ans.
-2
-Pour les requérants qui satisfont aux dispositions de l’alinéa précédent,
-l’allocation est versée pour deux tiers sous forme de prêt et pour un tiers sous
-forme de bourse.3
-3
-La limite de revenu déterminant des parents à partir de laquelle aucune
-allocation n’est allouée est fixée à 180’000 francs.3
-4
-Abrogé.3
-Art. 13 3
-Abrogé
-Art. 13bis 3
-Cours de langue
-Les cours de langue donnant droit à une allocation doivent avoir une durée
-d’au moins un semestre de 16 semaines avec au minimum 20 heures de cours
+###### Art. 7 Contribution des parents
 
-416.100
--5hebdomadaires.
-Art. 14 3
+<sup>1</sup> La contribution totale des parents pour la formation de leurs enfants résulte de la différence entre le revenu déterminant et les besoins minimaux admis figurant à l’annexe 2 de la présente ordonnance. \*
 
-Perfectionnement en emploi, formations postgrades et formations
-continues
-1
-Les personnes fréquentant notamment des cours de perfectionnement, de
-réinsertion ou de réorientation professionnelle, des formations postgrades et
-des formations continues en emploi, par exemple en vue de l’obtention d‘un
-brevet fédéral, diplôme/maîtrise fédéral, peuvent bénéficier d'une allocation
-sous forme de prêt
-2
-Les cours suivis doivent conduire à l'obtention d'un certificat ou d’un
-diplôme reconnu par le département dont relève la formation. L'aide
-correspond aux frais à la charge du requérant pour les taxes ou finances
-d'inscription, les livres, le matériel scolaire ou instruments de travail, les
-repas, les transports et les autres frais éventuels liés aux cours, à l'exception
-notamment des pertes de salaire. La participation de l’employeur aux frais de
-perfectionnement en emploi est déduite.
-3
-Aucune aide n'est allouée si les frais prévus à l’alinéa 2 du présent article
-sont inférieurs à 4'000 francs. La limite maximale annuelle des prêts accordés
-se monte à 16'000 francs.
-4
-Aucune aide n'est accordée si le requérant dispose d'un revenu brut supérieur
-à 36'000 francs acquis pendant l'année pour laquelle il demande une aide. Pour
-les personnes mariées, le revenu brut du couple ne doit pas dépasser 54'000
-francs. Ces deux limites sont augmentées de 6'000 francs par enfant à charge.
-Art. 15 3
-1
+<sup>2</sup> Un supplément de 1’800 francs par enfant en formation post-obligatoire est ajouté aux besoins minimaux admis figurant à l’annexe 2 de la présente ordonnance. \*
 
-Remboursement des prêts et paiement des intérêts
+<sup>3</sup> La contribution par enfant est calculée en divisant la contribution totale des parents par le nombre d’enfants à charge. \*
 
-L’obligation de remboursement des prêts débute dès la troisième année civile
-suivant la fin des études.3
-1bis
-Pour les doctorats, l’obligation de rembourser débute dès la sixième année
-civile après le début du doctorat.3
-1ter
-Le remboursement des prêts doit être effectué dans un délai maximum de
-dix ans. Les mensualités minimales sont fixées par le Service en charge des
-allocations de formation. Les mensualités sont d’au moins 300 francs les trois
-premières années et d’au moins 400 francs par la suite.3
-2
-Les prêts sont accordés sans intérêt jusqu’au début de l’obligation de
-remboursement. Dès le début de l’obligation de remboursement le taux
-d’intérêt est de trois pour cent.3
-2bis
-Les taux d’intérêt pratiqués par les banques pour les crédits de formation
-mentionnés à l’article 21 alinéa 3 de la LAF doivent être comparés aux taux
-mentionnés à l’alinéa 2 du présent article.3
-3
-L’intérêt est calculé à la fin de chaque année et communiqué à l’intéressé.
-Les intérêts courus sont exigibles à chaque échéance de cinq ans à compter du
-début de l’obligation de rembourser mais au plus tard à l’échéance du contrat
-de prêt.
-4
-Pour un requérant ayant travaillé au moins deux ans après la fin de sa
-formation et qui débute une nouvelle formation, les mensualités peuvent être
-suspendues sur demande dûment motivée. Les intérêts des prêts dont les
+<sup>4</sup> Lorsque l’un ou les deux parents sont remariés, leur(s) contribution(s) est réduite de 50 pour cent. \*
 
-416.100
--6mensualités ont été suspendues continuent à courir.3
+###### Art. 8 Répartition de l'allocation
 
-Section 4:
+<sup>1</sup> L’allocation est répartie de la manière suivante: \*
 
-Procédure
+- a) \* sous forme de bourse pour la fréquentation d'une classe de l'enseignement secondaire I dans une autre région linguistique ou d'une structure sport-arts-formation, la préparation à la formation, à condition qu'elle débute après l'achèvement de la scolarité obligatoire, l'apprentissage et la formation secondaire II;
+- b) \* sous forme de bourse ou de prêt pour les formations initiales du degré tertiaire. La part de bourse et de prêt dépend des disponibilités budgétaires ainsi que des dispositions de l'article 12 de la LAF;
+- c) \* sous forme de prêt pour notamment les formations dépassant de plus de deux semestres la durée réglementaire des études, le perfectionnement professionnel en cours d'emploi, les deuxièmes formations universitaires, les formations postgrades, par exemple le Certificate of Advanced Studies (CAS), le Diploma of Advanced Studies (DAS) et le Master of Advanced Studies (MAS), les formations continues, les doctorats et les stages préparant aux professions d'avocat ou de notaire.
 
-Art. 16
-Présentation des demandes
-1
-Les demandes d’allocation doivent être adressées au service en charge des
-allocations de formation, en principe, avant le début de la formation, mais au
-plus tard dans les délais suivants:3
-a) jusqu'au 30 novembre pour l’année scolaire complète ou pour le semestre
-d’automne;3
-b) jusqu'au 31 mars pour le semestre de printemps.3
-2
-Elles doivent être renouvelées annuellement.
-3
-Selon les cas, les pièces suivantes seront jointes au dossier:
-a) une déclaration officielle attestant l’inscription à l’école ou l’établissement
-fréquenté;
-b) le contrat d’apprentissage;
-c) un plan financier.
-4
-L’organe compétent peut exiger d’autres pièces justificatives et requérir, si
-nécessaire, l’avis d’un expert en matière d’orientation professionnelle.
-5
-En principe, les demandes sont traitées dans leur ordre d’arrivée.3
-6
-Abrogé3
-Art. 17
+###### Art. 9 Limitation de l'aide
 
-Notification des décisions
+<sup>1</sup> … \*
 
-En principe, les décisions sont notifiées dans un délai de trois mois à compter
-du dépôt de la demande complète.3
-Art. 18
-Dispositions finales
-La présente ordonnance abroge le règlement pour le calcul des bourses et des
-prêts d’honneur du 16 juin 2000. Elle sera publiée au Bulletin officiel pour
-entrer en vigueur le 1er juillet 2011.
-Ainsi arrêté en Conseil d'Etat, à Sion, le 24 juin 2011.
-Le président du Conseil d’Etat: Jacques Melly
-Le chancelier d’Etat: Philipp Spörri
-Intitulé et modifications
-1
+<sup>2</sup> Lorsque la fortune revalorisée brute, calculée selon l’article 6a alinéa 1 de la présente ordonnance est supérieure à 1'000'000 francs, l’aide éventuelle ne sera allouée que sous forme de prêt pour les formations tertiaires. \*
 
-Modification du 20.06.2012
-2
-Modification du 19.06.2013
-3
-Modification du 3 septembre 2014
-Titre, modification du 3 septembre 2014
+<sup>3</sup> Ne seront pas alloué: \*
 
-Publication
-BO No 27/2011
-BO No 27/2012
-BO No 26/2013
-BO No 37/2014
-BO No 37/2014
+- a) \* les bourses d'un montant inférieur à 500 francs;
+- b) \* les prêts d'un montant inférieur à 1'000 francs.
 
-Entrée en
-vigueur
-01.07.2011
-01.09.2012
-01.09.2013
-01.08.14
-01.08.14
+<sup>4</sup> Le total des prêts octroyés par l’Etat pour l’ensemble des formations suivies par le même bénéficiaire ne peut pas être supérieur à 50’000 francs. \*
 
-416.100
--7-
+###### Art. 9a \* Durée du droit à l'allocation pour les doctorats
 
-Annexe I
+<sup>1</sup> La durée de formation donnant droit à une allocation est de trois ans au maximum pour les doctorats.
 
-Montants maximums des frais annuels admis par type de
-formation:3
-Types de formation
+# 3 Dispositions spéciales
 
-1. Secondaire I (cycle
-d’orientation), dans une
-autre région linguistique
-ou dans une structure
-Sport-Art-Formation
+###### Art. 10 \* Requérant avec enfant
 
-Frais de formation avec:
+<sup>1</sup> Un forfait de 4'000 francs par enfant à la charge du requérant est ajouté aux montants des frais maximums admis figurant à l’annexe 1 de la présente ordonnance.
 
-Repas de midi à domicile
-Repas de midi hors domicile
-Pension et logement hors de la
-famille dans le canton
-Pension et logement hors du
-canton
-2. Secondaire II:
-Repas de midi à domicile
-- général et professionnel Repas de midi hors domicile
-(notamment collèges,
-Pension et logement hors de la
-écoles professionnelles,
-famille dans le canton
-écoles de commerce et de Pension et logement hors du
-culture générale) ;
-canton
-- écoles préparatoires
-(notamment écoles
-préprofessionnelles)
-3. Tertiaire (notamment Repas de midi à domicile
-hautes écoles spécialisées, Repas de midi hors domicile
-universités, écoles
-Pension et logement hors de la
-polytechniques fédérales) famille dans le canton
-Pension et logement hors du
-canton
-4. Formation à distance
-Frais admis
+###### Art. 11 \* …
 
-Frais
-maximum
-admis
-(francs)
-4'500.-7'000.-10'500.-12'000.-4'500.-7'000.-10'500.-12'000.--
+###### Art. 12 Calcul partiellement indépendant des prestations parentales
 
-5’000.-7’500.-13’500.-16’000.-5’000.--
+<sup>1</sup> Le revenu des parents n’est pas pris en compte, sous réserve de l’alinéa 3 du présent article, lorsque le requérant, au début de sa nouvelle formation, remplit les conditions cumulatives suivantes: \*
 
-416.100
--8-
+- a) \* il a 25 ans révolus;
+- b) \* il a terminé une première formation donnant accès à un métier;
+- c) \* il a été indépendant financièrement pendant au moins deux ans.
 
-Annexe II
+<sup>2</sup> Pour les requérants qui satisfont aux dispositions de l’alinéa précédent, l’allocation est versée pour deux tiers sous forme de prêt et pour un tiers sous forme de bourse. \*
 
-Besoins minimaux admis3
-Nombre de personnes
-dans le ménage
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
+<sup>3</sup> La limite de revenu déterminant des parents à partir de laquelle aucune allocation n’est allouée est fixée à 180'000 francs. \*
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>4</sup> … \*
 
-Besoins minimaux admis (francs)
-35’000.-46’500.-57’000.-66’000.-75’500.-83’500.-91’500.-99’500.-107’500.-115’500.-123’500.-132’000.-140’000.-148’000.-156’000.--
+###### Art. 13 \* …
+
+###### Art. 13a \* Cours de langue
+
+<sup>1</sup> Les cours de langue donnant droit à une allocation doivent avoir une durée d’au moins un semestre de 16 semaines avec au minimum 20 heures de cours hebdomadaires.
+
+###### Art. 14 \* Perfectionnement en emploi, formations postgrades et formations continues
+
+<sup>1</sup> Les personnes fréquentant notamment des cours de perfectionnement, de réinsertion ou de réorientation professionnelle, des formations postgrades et des formations continues en emploi, par exemple en vue de l’obtention d‘un brevet fédéral, diplôme/maîtrise fédéral, peuvent bénéficier d'une allocation sous forme de prêt.
+
+<sup>2</sup> Les cours suivis doivent conduire à l'obtention d'un certificat ou d’un diplôme reconnu par le département dont relève la formation. L'aide correspond aux frais à la charge du requérant pour les taxes ou finances d'inscription, les livres, le matériel scolaire ou instruments de travail, les repas, les transports et les autres frais éventuels liés aux cours, à l'exception notamment des pertes de salaire. La participation de l’employeur aux frais de perfectionnement en emploi est déduite.
+
+<sup>3</sup> Aucune aide n'est allouée si les frais prévus à l’alinéa 2 du présent article sont inférieurs à 4'000 francs. La limite maximale annuelle des prêts accordés se monte à 16'000 francs.
+
+<sup>4</sup> Aucune aide n'est accordée si le requérant dispose d'un revenu brut supérieur à 36'000 francs acquis pendant l'année pour laquelle il demande une aide. Pour les personnes mariées, le revenu brut du couple ne doit pas dépasser 54'000 francs. Ces deux limites sont augmentées de 6'000 francs par enfant à charge.
+
+###### Art. 15 Remboursement des prêts et paiement des intérêts
+
+<sup>1</sup> L’obligation de remboursement des prêts débute dès la troisième année civile suivant la fin des études. \*
+
+<sup>1<sup>bis</sup></sup> Pour les doctorats, l’obligation de rembourser débute dès la sixième année civile après le début du doctorat. \*
+
+<sup>1<sup>ter</sup></sup> Le remboursement des prêts doit être effectué dans un délai maximum de dix ans. Les mensualités minimales sont fixées par le Service en charge des allocations de formation. Les mensualités sont d’au moins 300 francs les trois premières années et d’au moins 400 francs par la suite. \*
+
+<sup>2</sup> Les prêts sont accordés sans intérêt jusqu’au début de l’obligation de remboursement. Dès le début de l’obligation de remboursement le taux d’intérêt est de trois pour cent. \*
+
+<sup>2<sup>bis</sup></sup> Les taux d’intérêt pratiqués par les banques pour les crédits de formation mentionnés à l’article 21 alinéa 3 de la LAF doivent être comparés aux taux mentionnés à l’alinéa 2 du présent article. \*
+
+<sup>3</sup> L’intérêt est calculé à la fin de chaque année et communiqué à l’intéressé. Les intérêts courus sont exigibles à chaque échéance de cinq ans à compter du début de l’obligation de rembourser mais au plus tard à l’échéance du contrat de prêt.
+
+<sup>4</sup> Pour un requérant ayant travaillé au moins deux ans après la fin de sa formation et qui débute une nouvelle formation, les mensualités peuvent être suspendues sur demande dûment motivée. Les intérêts des prêts dont les mensualités ont été suspendues continuent à courir. \*
+
+# 4 Procédure
+
+###### Art. 16 Présentation des demandes
+
+<sup>1</sup> Les demandes d’allocation doivent être adressées au service en charge des allocations de formation, en principe, avant le début de la formation, mais au plus tard dans les délais suivants: \*
+
+- a) \* jusqu'au 30 novembre pour l'année scolaire complète ou pour le semestre d'automne;
+- b) \* jusqu'au 31 mars pour le semestre de printemps.
+
+<sup>2</sup> Elles doivent être renouvelées annuellement.
+
+<sup>3</sup> Selon les cas, les pièces suivantes seront jointes au dossier:
+
+- a) une déclaration officielle attestant l'inscription à l'école ou l'établissement fréquenté;
+- b) le contrat d'apprentissage;
+- c) un plan financier.
+
+<sup>4</sup> L’organe compétent peut exiger d’autres pièces justificatives et requérir, si nécessaire, l’avis d’un expert en matière d’orientation professionnelle.
+
+<sup>5</sup> En principe, les demandes sont traitées dans leur ordre d’arrivée. \*
+
+<sup>6</sup> … \*
+
+###### Art. 17 Notification des décisions
+
+<sup>1</sup> En principe, les décisions sont notifiées dans un délai de trois mois à compter du dépôt de la demande complète. \*
+
+###### Art. 18 Dispositions finales
+
+<sup>1</sup> La présente ordonnance abroge le règlement pour le calcul des bourses et des prêts d’honneur du 16 juin 2000. Elle sera publiée au Bulletin officiel pour entrer en vigueur le 1<sup>er</sup> juillet 2011.
+
+# A1 Annexe 1 aux articles 4 et 10
+
+###### Art. A1-1 \* Montants maximums des frais annuels admis par type de formation:
+
+<sup>1</sup> Secondaire I (cycle d’orientation), dans une autre région linguistique ou dans une structure Sport-Art-Formation:
+
+| Frais de formation avec | Frais maximum admis |
+|---|---|
+| Repas de midi à domicile | Fr. 4'000 \* |
+| Repas de midi hors domicile | Fr. 6'000 \* |
+| Pension et logement hors de la famille dans le canton | Fr. 10'500 |
+| Pension et logement hors du canton | Fr. 12'000 |
+
+<sup>2</sup> Secondaire II: général et professionnel (notamment collèges, écoles professionnelles, écoles de commerce et de culture générale); écoles préparatoires (notamment écoles préprofessionnelles):
+
+| Frais de formation avec | Frais maximum admis |
+|---|---|
+| Repas de midi à domicile | Fr. 4'000 \* |
+| Repas de midi hors domicile | Fr. 6'000 \* |
+| Pension et logement hors de la famille dans le canton | Fr. 10'500 |
+| Pension et logement hors du canton | Fr. 12'000 |
+
+<sup>3</sup> Tertiaire (notamment hautes écoles spécialisées, universités, écoles polytechniques fédérales):
+
+| Frais de formation avec | Frais maximum admis |
+|---|---|
+| Repas de midi à domicile | Fr. 5'000 |
+| Repas de midi hors domicile | Fr. 7'500 |
+| Pension et logement hors de la famille dans le canton | Fr. 13'500 |
+| Pension et logement hors du canton | Fr. 16'000 |
+
+<sup>4</sup> Formation à distance:
+
+| Frais de formation avec | Frais maximum admis |
+|---|---|
+| Frais admis | Fr. 5'000 |
+
+# A2 Annexe 2 à l'article 7
+
+###### Art. A2-1 \*
+
+<sup>1</sup> Besoins minimaux admis:
+
+| Nombre de personnes dans le ménage | Besoins minimaux admis |
+|---|---|
+| 1 | Fr. 35'000 |
+| 2 | Fr. 46'500 |
+| 3 | Fr. 57'000 |
+| 4 | Fr. 66'000 |
+| 5 | Fr. 75'500 |
+| 8 | Fr. 83'500 |
+| 7 | Fr. 91'500 |
+| 8 | Fr. 99'500 |
+| 9 | Fr. 107'500 |
+| 10 | Fr. 115'500 |
+| 11 | Fr. 123'500 |
+| 12 | Fr. 132'000 |
+| 13 | Fr. 140'000 |
+| 14 | Fr. 148'000 |
+| 15 | Fr. 156'000 |
+
+RCV BO/Abl. 27/2011
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 24.06.2011 | 01.07.2011 | Acte législatif | première version | BO/Abl. 27/2011 |
+| 20.06.2012 | 01.09.2012 | Art. 8 al. 1, b) | modifié | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. A1-1 | révisé totalement | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. A2-1 | révisé totalement | BO/Abl. 27/2012 |
+| 19.06.2013 | 01.09.2013 | Art. 8 al. 1, b) | modifié | BO/Abl. 26/2013 |
+| 03.09.2014 | 01.08.2014 | Titre de l'acte législatif | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 3 al. 1 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 4 | révisé totalement | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 5 | révisé totalement | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 6 | révisé totalement | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 6a | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 6b | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 7 al. 1 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 7 al. 2 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 7 al. 3 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 7 al. 4 | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 8 al. 1 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 8 al. 1, a) | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 8 al. 1, b) | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 8 al. 1, c) | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 9 al. 1 | abrogé | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 9 al. 2 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 9 al. 3 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 9 al. 3, a) | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 9 al. 3, b) | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 9 al. 4 | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 9a | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 10 | révisé totalement | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 11 | abrogé | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 12 al. 1 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 12 al. 1, a) | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 12 al. 1, b) | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 12 al. 1, c) | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 12 al. 2 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 12 al. 3 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 12 al. 4 | abrogé | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 13 | abrogé | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 13a | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 14 | révisé totalement | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 15 al. 1 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 15 al. 1<sup>bis</sup> | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 15 al. 1<sup>ter</sup> | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 15 al. 2 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 15 al. 2<sup>bis</sup> | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 15 al. 4 | introduit | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 16 al. 1 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 16 al. 1, a) | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 16 al. 1, b) | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 16 al. 5 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 16 al. 6 | abrogé | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. 17 al. 1 | modifié | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. A1-1 | révisé totalement | BO/Abl. 37/2014 |
+| 03.09.2014 | 01.08.2014 | Art. A2-1 | révisé totalement | BO/Abl. 37/2014 |
+| 22.06.2016 | 01.07.2016 | Art. A1-1 al. 1, Tableau, "Repas de midi à domicile" / "Frais maximum admis" | modifié | BO/Abl. 27/2016 |
+| 22.06.2016 | 01.07.2016 | Art. A1-1 al. 1, Tableau, "Repas de midi hors domicile" / "Frais maximum admis" | modifié | BO/Abl. 27/2016 |
+| 22.06.2016 | 01.07.2016 | Art. A1-1 al. 2, Tableau, "Repas de midi à domicile" / "Frais maximum admis" | modifié | BO/Abl. 27/2016 |
+| 22.06.2016 | 01.07.2016 | Art. A1-1 al. 2, Tableau, "Repas de midi hors domicile" / "Frais maximum admis" | modifié | BO/Abl. 27/2016 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 24.06.2011 | 01.07.2011 | première version | BO/Abl. 27/2011 |
+| Titre de l'acte législatif | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 3 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 4 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
+| Art. 5 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
+| Art. 6 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
+| Art. 6a | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 6b | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 7 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 7 al. 2 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 7 al. 3 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 7 al. 4 | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 8 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 8 al. 1, a) | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 8 al. 1, b) | 20.06.2012 | 01.09.2012 | modifié | BO/Abl. 27/2012 |
+| Art. 8 al. 1, b) | 19.06.2013 | 01.09.2013 | modifié | BO/Abl. 26/2013 |
+| Art. 8 al. 1, b) | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 8 al. 1, c) | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 9 al. 1 | 03.09.2014 | 01.08.2014 | abrogé | BO/Abl. 37/2014 |
+| Art. 9 al. 2 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 9 al. 3 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 9 al. 3, a) | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 9 al. 3, b) | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 9 al. 4 | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 9a | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 10 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
+| Art. 11 | 03.09.2014 | 01.08.2014 | abrogé | BO/Abl. 37/2014 |
+| Art. 12 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 12 al. 1, a) | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 12 al. 1, b) | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 12 al. 1, c) | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 12 al. 2 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 12 al. 3 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 12 al. 4 | 03.09.2014 | 01.08.2014 | abrogé | BO/Abl. 37/2014 |
+| Art. 13 | 03.09.2014 | 01.08.2014 | abrogé | BO/Abl. 37/2014 |
+| Art. 13a | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 14 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
+| Art. 15 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 15 al. 1<sup>bis</sup> | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 15 al. 1<sup>ter</sup> | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 15 al. 2 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 15 al. 2<sup>bis</sup> | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 15 al. 4 | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 16 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 16 al. 1, a) | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 16 al. 1, b) | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 16 al. 5 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 16 al. 6 | 03.09.2014 | 01.08.2014 | abrogé | BO/Abl. 37/2014 |
+| Art. 17 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. A1-1 | 20.06.2012 | 01.09.2012 | révisé totalement | BO/Abl. 27/2012 |
+| Art. A1-1 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
+| Art. A1-1 al. 1, Tableau, "Repas de midi à domicile" / "Frais maximum admis" | 22.06.2016 | 01.07.2016 | modifié | BO/Abl. 27/2016 |
+| Art. A1-1 al. 1, Tableau, "Repas de midi hors domicile" / "Frais maximum admis" | 22.06.2016 | 01.07.2016 | modifié | BO/Abl. 27/2016 |
+| Art. A1-1 al. 2, Tableau, "Repas de midi à domicile" / "Frais maximum admis" | 22.06.2016 | 01.07.2016 | modifié | BO/Abl. 27/2016 |
+| Art. A1-1 al. 2, Tableau, "Repas de midi hors domicile" / "Frais maximum admis" | 22.06.2016 | 01.07.2016 | modifié | BO/Abl. 27/2016 |
+| Art. A2-1 | 20.06.2012 | 01.09.2012 | révisé totalement | BO/Abl. 27/2012 |
+| Art. A2-1 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
