@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS)"
 short: "EDAV-DS"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-843-20160101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-843-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Tierprodukten im Verkehr mit Drittstaaten
 916.443.10
 
 (EDAV-DS)
-vom 18. November 2015 (Stand am 1. Januar 2016)
+vom 18. November 2015 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6 Absatz 3, 7 Absatz 1, 9, 14 Absatz 1, 15a Absatz 2 und
@@ -997,7 +997,11 @@ Räumen des grenztierärztlichen Dienstes unterbringen.
 5 Sie müssen sicherstellen, dass Tiere während des Verbleibs am Flughafen gepflegt
 
 werden.
-6 …24
+6 Für
+
+Abfertigungsunternehmen, die lebende Tiere abfertigen, gelten die in der
+Tierschutzgesetzgebung festgelegten Anforderungen an Tierheime, insbesondere die
+Artikel 101–102 TSchV24, sinngemäss.
 
 Art. 36
 
@@ -1019,7 +1023,7 @@ Es liegt in der Verantwortung der Fluggesellschaften, die Öffnungszeiten der Gr
 
 14
 
-In Kraft seit 1. Juli 2016.
+SR 455.1
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 im Verkehr mit Drittstaaten. V
@@ -1097,15 +1101,17 @@ Dienst.
 
 Drittstaat muss das GVDE nicht ausgefüllt werden. Das BLV bestimmt, in welcher
 Form in diesen Fällen die Voranmeldung erfolgen muss.
-3 Soll eine Sendung bei der Durchfuhr von einem Flugzeug in ein anderes umgela-
 
-den werden, so müssen bei der Voranmeldung zusätzlich Angaben über den geplanten Umladezeitpunkt gemacht werden.
 15
 
 916.443.10
-Art. 41
 
 Landwirtschaftliche Produktion
+
+3 Soll eine Sendung bei der Durchfuhr von einem Flugzeug in ein anderes umgela-
+
+den werden, so müssen bei der Voranmeldung zusätzlich Angaben über den geplanten Umladezeitpunkt gemacht werden.
+Art. 41
 
 Umlad auf dem Flughafen
 
@@ -1166,7 +1172,6 @@ c.
 
 Tierprodukte müssen in amtlich versiegelten Fahrzeugen oder Behältern
 transportiert werden.
-
 Richtlinie 97/78/EG des Rates vom 18. Dezember 1997 zur Festlegung von Grundregeln
 für die Veterinärkontrollen von aus Drittländern in die Gemeinschaft eingeführten Erzeugnissen, ABl. L 24 vom 30.1.1998, S. 9; zuletzt geändert durch Richtlinie
 2013/20/EU, ABl. L 158 vom 10.6.2013, S. 234.
