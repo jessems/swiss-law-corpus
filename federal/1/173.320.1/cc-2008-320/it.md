@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF)"
 short: "RTAF"
 lang: "it"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20140401-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Regolamento
 del Tribunale amministrativo federale
-(RTAF)
 
 173.320.1
 
-del 17 aprile 2008 (Stato 1° aprile 2014)
+(RTAF)
+del 17 aprile 2008 (Stato 1° luglio 2016)
 
 Il Tribunale amministrativo federale,
 visto l’articolo 16 capoverso 1 lettera a della legge del 17 giugno 20051
@@ -93,12 +93,7 @@ k.
 
 altri compiti che le sono attribuite dalla LTAF.
 
-Art. 2
-
-Commissione della Corte plenaria
-
-La Corte plenaria istituisce una commissione incaricata di preparare la trattazione di
-affari importanti, di elaborare pareri e di proporre questioni d’interesse generale.
+Art. 22
 Art. 3
 
 Convocazione
@@ -157,7 +152,12 @@ Corte plenaria al più tardi cinque giorni prima della nomina.
 
 2
 
-Regolamento del Tribunale amministrativo federale
+2
+
+Abrogato dal n. I della D del TAF del 17 nov. 2015, con effetto dal 1° lug. 2016
+(RU 2016 1373).
+
+Tribunale amministrativo federale. R
 
 173.320.1
 
@@ -192,7 +192,7 @@ sull’espropriazione
 
 1 Le candidature per la nomina quale presidente e vicepresidente di una commissio-
 
-ne di stima secondo l’articolo 59 della legge federale del 20 giugno 19302 sull’espropriazione (LEspr), nonché quale membro della commissione superiore di stima
+ne di stima secondo l’articolo 59 della legge federale del 20 giugno 19303 sull’espropriazione (LEspr), nonché quale membro della commissione superiore di stima
 secondo l’articolo 80 LEspr, devono essere presentate alla prima corte.
 2 La corte esamina le candidature presentate.
 3 Le sue proposte di nomina devono essere comunicate ai membri della Corte plena-
@@ -213,7 +213,7 @@ Procedura di nomina
 te scrutinio segreto.
 2 Sono nominati i candidati che hanno ricevuto più della metà dei voti validi.
 
-2
+3
 
 RS 711
 
@@ -302,7 +302,7 @@ e.
 
 designare i giudici chiamati a prestare il proprio concorso in un’altra corte;
 
-Regolamento del Tribunale amministrativo federale
+Tribunale amministrativo federale. R
 
 173.320.1
 
@@ -415,16 +415,65 @@ di un membro, va prevista una supplenza (art. 20 cpv. 2 LTAF).
 
 bri o al segretariato generale.
 
+Sezione 4a:4 Presidenza di corte
+Art. 14a
+1 Il presidente della corte dirige la corte dal punto di vista amministrativo e organiz-
+
+zativo.
+2 Egli è competente segnatamente per:
+
+4
+
+6
+
+a.
+
+assicurare il coordinamento della giurisprudenza in seno alla corte;
+
+b.
+
+vegliare all’adempimento degli obiettivi della corte;
+
+c.
+
+vigilare affinché gli affari siano trattati in modo sollecito;
+
+d.
+
+provvedere a una ripartizione equilibrata del carico di lavoro in seno alla
+corte;
+
+e.
+
+convocare e presiedere le sedute dei membri della corte;
+
+f.
+
+esercitare la funzione di superiore gerarchico del capo della cancelleria della
+corte;
+
+Introdotta dal n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+
+Tribunale amministrativo federale. R
+
+g.
+
+173.320.1
+
+svolgere tutte le altre mansioni amministrative e organizzative, sempreché
+esse non siano di competenza dell’insieme dei membri della corte.
+
+3 Il presidente della corte è sgravato dall’attività giurisprudenziale nella misura in
+
+cui le attività presidenziali lo richiedono.
+
 Sezione 5: Segretariato generale
 Art. 15
 1 Il segretario generale dirige l’amministrazione del Tribunale, ivi inclusi i servizi
 scientifici. È competente per la preparazione e l’esecuzione delle decisioni dalla
 Corte plenaria, della Commissione amministrativa e della Conferenza dei presidenti.
 Il segretario generale è segnatamente competente per:
-
-3
-
-6
 
 a.
 
@@ -441,13 +490,7 @@ preparare il consuntivo, il preventivo e il piano finanziario nonché controllar
 
 d.
 
-informare e provvedere alle relazioni pubbliche conformemente al regolamento del Tribunale amministrativo federale del 21 febbraio 20083 concernente l’informazione;
-
-RS 173.320.4
-
-Regolamento del Tribunale amministrativo federale
-
-173.320.1
+informare e provvedere alle relazioni pubbliche conformemente al regolamento del Tribunale amministrativo federale del 21 febbraio 20085 concernente l’informazione;
 
 e.
 
@@ -480,6 +523,16 @@ amministrativa e della Conferenza dei presidenti con voto consultivo ed è respo
 
 al segretariato generale.
 
+5
+
+RS 173.320.4
+
+7
+
+173.320.1
+
+Autorità giudiziarie federali
+
 Sezione 6: Comitato di conciliazione
 Art. 16
 1 Per la risoluzione di conflitti tra i giudici è costituito un Comitato di conciliazione.
@@ -507,12 +560,6 @@ Art. 17
 
 collettivamente negli affari di competenza della Corte plenaria o della Commissione
 amministrativa.
-7
-
-173.320.1
-
-Autorità giudiziarie federali
-
 2 Il presidente della Conferenza dei presidenti e il segretario generale firmano collet-
 
 tivamente negli affari di competenza della Conferenza dei presidenti, mentre il
@@ -524,13 +571,19 @@ l’affare è di sua esclusiva competenza.
 
 tiva. Per determinati affari può delegare il diritto di firma ad altre persone.
 
+8
+
+Tribunale amministrativo federale. R
+
+173.320.1
+
 Capitolo 2: Organizzazione dell’attività giudiziaria
 Sezione 1: Corti
 Art. 18
 
 Numero e composizione
 
-1 Il Tribunale amministrativo federale consta di cinque corti.
+1 Il Tribunale amministrativo federale consta di sei corti.6
 2 Le corti sono composte dai giudici attribuiti loro dalla Corte plenaria.
 3 La Commissione amministrativa può ordinare ai giudici di prestare il loro concorso
 
@@ -559,14 +612,7 @@ Art. 21
 Organizzazione
 
 Le corti si organizzano autonomamente nella misura in cui i compiti e l’organizzazione non siano definiti dalla LTAF o dal presente regolamento.
-
-8
-
-Regolamento del Tribunale amministrativo federale
-
-Art. 224
-
-173.320.1
+Art. 227
 
 Corti riunite
 
@@ -580,10 +626,25 @@ corte interessata.
 4 In caso di parità di voti è determinante il voto del presidente se egli partecipa alla
 
 votazione; altrimenti, la decisione gli spetta.
-5 La Conferenza dei presidenti regola la procedura delle corti riunite in una direttiva.
-6 Le Corti IV e V regolano la procedura delle corti IV e V riunite. A questa proce-
 
-dura non si applica il capoverso 1.
+6
+7
+
+Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+Nuovo testo giusta il n. I della D del TAF del 18 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 695).
+
+9
+
+173.320.1
+
+Autorità giudiziarie federali
+
+5 La Conferenza dei presidenti regola la procedura delle corti riunite in una direttiva.
+6 Le corti IV, V e VI regolano la procedura delle corti IV, V e VI riunite. A questa
+
+procedura non si applica il capoverso 1.8
 Art. 23
 
 Competenze
@@ -594,11 +655,16 @@ l’ambiente, i tributi e il personale. Esercita la vigilanza sull’attività d
 2 La seconda corte giudica le cause che riguardano principalmente l’economia, la
 
 concorrenza e la formazione.
-3 La terza corte giudica le cause che riguardano principalmente il diritto degli stra-
+3 La terza corte giudica le cause che riguardano principalmente le assicurazioni
 
-nieri, le assicurazioni sociali e la sanità.
-4 La quarta e la quinta corte giudicano le cause che riguardano il diritto d’asilo.
-5 La ripartizione delle cause è regolata dettagliatamente nell’allegato.
+sociali e la sanità.9
+4 La quarta e la quinta corte giudicano le cause che riguardano principalmente il
+
+diritto d’asilo.10
+5 La sesta corte giudica le cause che riguardano principalmente il diritto degli strani-
+
+eri e la cittadinanza.11
+6 La ripartizione delle cause è regolata dettagliatamente nell’allegato.12
 
 Art. 24
 
@@ -618,16 +684,28 @@ capoverso 1 e 2. In caso di disaccordo, decide il presidente del Tribunale ammin
 ripartire temporaneamente anche interi gruppi di cause, in deroga all’articolo 23 e
 relativo allegato, allo scopo d’equilibrare il volume del lavoro.
 
-4
-
-Nuovo testo giusta il n. I della D del TAF del 18 mar. 2014, in vigore dal 1° apr. 2014
-(RU 2014 695).
-
+8
 9
+10
+11
+12
+
+10
+
+Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+Introdotto dal n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+
+Tribunale amministrativo federale. R
 
 173.320.1
-
-Autorità giudiziarie federali
 
 Sezione 2: Camere
 Art. 25
@@ -699,13 +777,12 @@ domanda, con il suo preavviso, alla Commissione amministrativa a destinazione
 della Corte plenaria.
 3 Non vi è alcun diritto alla modifica del grado d’occupazione.
 
-10
-
-Regolamento del Tribunale amministrativo federale
-
-Art. 28
+11
 
 173.320.1
+Art. 28
+
+Autorità giudiziarie federali
 
 Esercizio di un’attività al di fuori del Tribunale
 
@@ -766,11 +843,11 @@ mento, attribuiscono le cause ad un giudice ai fini dell’istruzione e dell’e
 
 di riparto stabilita in precedenza dalle corti medesime. Questa chiave di riparto è
 sottoposta alla Commissione amministrativa per approvazione. L’ordine d’entrata
-11
+12
+
+Tribunale amministrativo federale. R
 
 173.320.1
-
-Autorità giudiziarie federali
 
 delle cause è decisivo per stabilire la chiave di riparto. Occorre inoltre tenere adeguatamente conto delle lingue ufficiali, del grado d’occupazione dei giudici, della
 mole di lavoro loro occasionata da compiti che sono chiamati a svolgere in seno ad
@@ -832,11 +909,11 @@ Approvazione della motivazione della sentenza
 1 Se una sentenza è resa in procedura per circolazione degli atti, è possibile modifi-
 
 care la motivazione della sentenza soltanto con il consenso di tutti i giudici interessati, riservate le modifiche di carattere meramente redazionale.
-12
-
-Regolamento del Tribunale amministrativo federale
+13
 
 173.320.1
+
+Autorità giudiziarie federali
 
 2 Se una sentenza è pronunciata nell’ambito di una deliberazione, la motivazione
 
@@ -878,30 +955,31 @@ Art. 38
 
 Diritto previgente: abrogazione e modifica
 
-1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 20065 è
+1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 200613 è
 
 abrogato.
 2 Il regolamento del 6 agosto 2007 concernente l’organo di conciliazione del Tribu-
 
 nale amministrativo federale qui appresso è modificato come segue:
-…6
+…14
 
-5
-6
+13
+14
+
+14
 
 [RU 2006 5287]
 La mod. può essere consultata alla RU 2008 2189.
 
-13
+Tribunale amministrativo federale. R
 
-173.320.1
 Art. 39
 
-Autorità giudiziarie federali
+173.320.1
 
 Disposizione transitoria dell’articolo 19
 
-L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 20027 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
+L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 200215 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
 Sono fatti salvi trasferimenti per motivi rilevanti secondo l’articolo 19 capoverso 3.
 Art. 40
 
@@ -918,7 +996,7 @@ Disposizioni transitorie degli articoli 32 e 35
 1 Ai procedimenti pendenti si applica il nuovo diritto.
 2 I collegi giudicanti costituiti secondo l’articolo 25 capoversi 1–3 del regolamento
 
-dell’11 dicembre 20068 del Tribunale amministrativo federale prima dell’entrata in
+dell’11 dicembre 200616 del Tribunale amministrativo federale prima dell’entrata in
 vigore del presente regolamento rimangono intatti.
 Art. 42
 
@@ -926,19 +1004,20 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° giugno 2008.
 
-7
-8
-
-14
+15
+16
 
 RS 171.10
 [RU 2006 5287]
 
-Regolamento del Tribunale amministrativo federale
+15
 
 173.320.1
-Allegato
-(art. 23 cpv. 5)
+
+Autorità giudiziarie federali
+
+Allegato17
+(art. 23 cpv. 6)
 
 Ripartizione delle cause
 1
@@ -946,6 +1025,11 @@ Ripartizione delle cause
 Prima corte
 
 La prima corte giudica le cause in materia di:
+
+17
+
+16
+
 –
 
 responsabilità dello Stato e regresso;
@@ -1000,6 +1084,10 @@ alcol;
 
 –
 
+previdenza professionale per la vecchiaia, i superstiti e l’invalidità;
+
+–
+
 progetti riguardanti infrastrutture;
 
 –
@@ -1042,6 +1130,13 @@ poste e telecomunicazioni;
 
 radio e televisione;
 
+Nuovo testo giusta il n. II della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+
+Tribunale amministrativo federale. R
+
+173.320.1
+
 –
 
 foreste;
@@ -1050,12 +1145,6 @@ foreste;
 
 caccia;
 
-15
-
-173.320.1
-
-Autorità giudiziarie federali
-
 –
 
 assistenza amministrativa o giudiziaria (in quanto sia di competenza della
@@ -1063,15 +1152,13 @@ prima corte);
 
 –
 
-rapporti di lavoro dei giudici e dei cancellieri del Tribunale penale federale.
+rapporti di lavoro dei giudici e del personale del Tribunale penale federale.
 
 2
 
 Seconda corte
 
-La seconda corte giudica le cause in materia di:
-
-16
+1 La seconda corte giudica le cause in materia di:
 
 –
 
@@ -1099,11 +1186,23 @@ formazione professionale;
 
 –
 
+formazione e perfezionamento delle professioni mediche;
+
+–
+
+esami svizzeri di maturità;
+
+–
+
 promovimento delle scuole universitarie;
 
 –
 
 fondazione Pro Helvetia;
+
+–
+
+lingue, arti, cultura;
 
 –
 
@@ -1127,8 +1226,16 @@ legislazione sul lavoro;
 
 –
 
+assicurazione contro la disoccupazione;
+
+–
+
 promozione dell’alloggio, della costruzione di abitazioni e dell’accesso alla
 proprietà;
+
+–
+
+aiuti finanziari per la custodia di bambini complementare alla famiglia;
 
 –
 
@@ -1153,6 +1260,11 @@ lotterie, giochi d’azzardo e case da gioco, sempre che non si tratti di tribut
 –
 
 accreditamento e designazione di laboratori di prova e di organismi di valutazione della conformità, di registrazione e d’omologazione;
+17
+
+173.320.1
+
+Autorità giudiziarie federali
 
 –
 
@@ -1161,6 +1273,10 @@ controllo dei metalli preziosi;
 –
 
 esplosivi;
+
+–
+
+prodotti chimici;
 
 –
 
@@ -1178,10 +1294,6 @@ vigilanza sugli istituti di credito e sulle borse;
 
 riciclaggio di denaro;
 
-Regolamento del Tribunale amministrativo federale
-
-173.320.1
-
 –
 
 sorveglianza delle assicurazioni private;
@@ -1191,103 +1303,26 @@ sorveglianza delle assicurazioni private;
 assistenza amministrativa o giudiziaria (in quanto sia di competenza della
 seconda corte).
 
+2 Alla seconda corte sono inoltre attribuite tutte le cause che secondo il presente alle-
+
+gato non possono essere affidate a un’altra corte.
+
 3
 
 Terza corte
 
-1 La terza corte giudica le cause in materia di:
-
-9
-
-–
-
-cittadinanza;
-
-–
-
-riconoscimento dell’apolidia;
-
-–
-
-diritto degli stranieri;
-
-–
-
-esercizio dei centri di registrazione;
-
-–
-
-garanzie e conteggi dei conti di garanzia;
-
-–
-
-assistenza ai sensi della legge del 26 giugno 19989 sull’asilo (LAsi);
-
-–
-
-rilascio di passaporti svizzeri all’estero;
-
-–
-
-documenti di viaggio per stranieri;
-
-–
-
-archiviazione;
-
-–
-
-aiuto finanziario ai cittadini svizzeri che soggiornano temporaneamente
-all’estero;
-
-–
-
-collocamento in vista d’adozione;
-
-–
-
-ripartizione dei valori patrimoniali confiscati;
-
-–
-
-prestazioni della Confederazione per l’esecuzione delle pene e delle misure;
-
-–
-
-esami federali di maturità;
-
-–
-
-cultura;
-
-–
-
-protezione dei monumenti;
-
-–
-
-legislazione sulle armi;
-
-–
-
-formazione e perfezionamento delle professioni mediche;
-
+La terza corte giudica le cause in materia di:
 –
 
 sostanze terapeutiche;
 
 –
 
-stupefacenti, prodotti chimici, protezione contro le radiazioni, procreazione
-medicalmente assistita, derrate alimentari, lotta contro le malattie e le epidemie;
+stupefacenti, protezione contro le radiazioni, procreazione medicalmente assistita, derrate alimentari, lotta contro le malattie e le epidemie;
 
 –
 
 AVS/AI per persone domiciliate all’estero;
-
-–
-
-previdenza professionale per la vecchiaia, i superstiti e l’invalidità;
 
 –
 
@@ -1296,13 +1331,6 @@ prestazioni collettive dell’AVS/AI;
 –
 
 assicurazione contro le malattie (incluso l’elenco delle specialità);
-RS 142.31
-
-17
-
-173.320.1
-
-Autorità giudiziarie federali
 
 –
 
@@ -1310,28 +1338,27 @@ assicurazione contro gli infortuni;
 
 –
 
-assicurazione contro la disoccupazione;
+archiviazione;
 
 –
 
-assistenza ai sensi della legge federale del 21 marzo 197310 su prestazioni
-assistenziali agli Svizzeri all’estero;
+protezione dei monumenti;
 
 –
 
 assistenza amministrativa o giudiziaria (in quanto sia di competenza della
 terza corte).
 
-2 Alla terza corte sono inoltre attribuite tutte le cause che secondo il presente alle-
-
-gato non possono essere affidate a un’altra corte.
-
 4
 
 Quarta e quinta corte
 
-1 La quarta e quinta corte giudicano le cause nell’ambito della legislazione in materia d’asilo, in quanto non sia competente la terza corte.
-2 La quarta e la quinta corte sono, in particolare, competenti per:
+1 La quarta e quinta corte giudicano le cause nell’ambito della legislazione in mate-
+
+ria d’asilo, in quanto non sia competente la sesta corte.
+2 La quarta e la quinta corte sono inoltre competenti per:
+
+18
 
 –
 
@@ -1340,9 +1367,13 @@ la revoca di un’ammissione provvisoria pronunciata nell’ambito della procedu
 –
 
 il diniego provvisorio d’entrata in Svizzera e l’assegnazione di un luogo di
-soggiorno all’aeroporto;
+soggiorno all’aeroporto (diritto d’asilo);
+
+Tribunale amministrativo federale. R
 
 –
+
+173.320.1
 
 l’assistenza amministrativa o giudiziaria (in quanto di competenza della
 quarta e quinta corte).
@@ -1350,8 +1381,91 @@ quarta e quinta corte).
 3 Le cause sono ripartite, di norma, in egual numero tra le due corti secondo il principio della casualità, fatti salvi determinate esigenze linguistiche e accordi speciali
 tra le due corti.
 
-10
+5
+
+Sesta corte
+
+1 La sesta corte giudica tutte le cause in materia di diritto degli stranieri e di cittadi-
+
+nanza, in quanto non siano competenti la quarta o la quinta corte.
+2 La sesta corte giudica inoltre le cause in materia di:
+
+–
+
+riconoscimento dell’apolidia;
+
+–
+
+documenti d’identità;
+
+–
+
+costi dell’asilo;
+
+–
+
+funzionamento dei centri di registrazione;
+
+–
+
+assegnazione dei richiedenti l’asilo ai Cantoni;
+
+–
+
+collocamento in vista d’adozione;
+
+–
+
+prestazioni della Confederazione nel campo dell’esecuzione delle pene e
+delle misure;
+
+–
+
+aiuto finanziario ai cittadini svizzeri che soggiornano temporaneamente
+all’estero;
+
+–
+
+aiuto sociale giusta la legge federale del 26 settembre 201418 concernente
+persone e istituzioni svizzere all’estero;
+
+–
+
+rifiuto provvisorio dell’entrata in Svizzera e assegnazione di un luogo di
+soggiorno all’aeroporto (diritto degli stranieri);
+
+–
+
+divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 199719
+sulle misure per la salvaguardia della sicurezza interna;
+
+–
+
+ripartizione dei valori patrimoniali confiscati;
+
+–
+
+legislazione sulle armi;
+
+–
+
+assistenza amministrativa o giudiziaria (in quanto di competenza della sesta
+corte).
+
+3 La sesta corte può giudicare altre cause nell’ambito della legislazione in materia
+
+d’asilo.
 
 18
+19
 
-RS 852.1
+RS 195.1
+RS 120
+
+19
+
+173.320.1
+
+20
+
+Autorità giudiziarie federali
