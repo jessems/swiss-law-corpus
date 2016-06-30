@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.13"
 title: "Verordnung über Abschluss und Vollzug privatrechtlicher Verträge"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/16293/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/16298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3791"
 format: "pdf"
 ---
@@ -15,41 +15,41 @@ format: "pdf"
 
 Verordnung
 über Abschluss und Vollzug privatrechtlicher Verträge
-Vom 17. Juni 2008 (Stand 1. Januar 2012)
-
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+Vom 17. Juni 2008 (Stand 1. Juli 2016)
+Der Regierungsrat des Kantons Basel-Landschaft
+beschliesst:
 § 1
 Regelungsbereich
 1
 Die Verordnung regelt Zuständigkeit und Verfahren für Abschluss und Vollzug
 privatrechtlicher Verträge, an denen Verwaltungsbehörden im Sinne von
-§ 2 Absatz 3 Buchstaben a und b des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 1988 (VwVG BL) beteiligt sind.
+§ 2 Absatz 3 Buchstaben a und b des Verwaltungsverfahrensgesetzes BaselLandschaft vom 13. Juni 1988 (VwVG BL) beteiligt sind.
 2
 Die Verordnung gilt für die Gerichte und Strafvollzugsbehörden, soweit nicht
 prozessrechtliche Bestimmungen vorgehen. Sie gilt insbesondere nicht für Gutachtensaufträge, für unentgeltliche Prozessführungen sowie für Offizialverteidigungen.
 3
 Die Verordnung gilt für:
 a.
-Aufträge (Artikel 394 ff. OR);
+Aufträge (Art. 394 ff. OR);
 b.
-Werkverträge (Artikel 363 ff. OR);
+Werkverträge (Art. 363 ff. OR);
 c.
-Fahrniskaufverträge (Artikel 187 ff. OR);
+Fahrniskaufverträge (Art. 187 ff. OR);
 d.
-Mietverträge (Artikel 253 ff. OR);
+Mietverträge (Art. 253 ff. OR);
 e.
 Leasingverträge.
 4
-Die Verordnung gilt nicht für Geschäfte von geringfügigem Wert.
+Die Verordnung gilt nicht für Geschäfte mit einem Auftragswert kleiner als
+CHF 10'000. *
 § 2
 Zuständigkeit für Vergabe und Vertragsunterzeichnung
 1
-Die Zuständigkeit für die Vergabe richtet sich unter Vorbehalt von Absatz 2
-nach den Schwellenwerten des Beschaffungsrechts (§ 27 Beschaffungsverordnung).
+Die Zuständigkeit für die Vergabe richtet sich: *
+a. * nach den Bestimmungen des Beschaffungsrechts oder
+b. * nach den Regelungen in den Dienstordnungen.
 2
-Der Regierungsrat bzw. die Geschäftsleitung des Kantonsgerichts kann in
-den Dienstordnungen bzw. im Reglement für die Vergabezuständigkeit tiefere
-Schwellenwerte vorsehen.
+…*
 3
 Zuständig für die Vertragsunterzeichnung ist die durch den Vergabeentscheid
 ermächtigte Instanz oder, sofern nicht anderes bestimmt ist, die Dienststelle für
@@ -58,7 +58,6 @@ die Verwaltungsbehörden beziehungsweise die Gerichte für die Gerichtsbehörden
 Als Vertragspartei ist der Kanton Basel-Landschaft zu bezeichnen.
 5
 Die Verträge sind in der Regel kollektiv zu unterzeichnen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0704
@@ -70,16 +69,27 @@ GS 36.0704
 § 3
 Verfahren betreffend Vertragsabschluss
 1
-Die Auswahl der Vertragspartei richtet sich nach den Bestimmungen des Beschaffungsrechts, soweit dieses anwendbar ist.
+Die Auswahl der Vertragspartei richtet sich nach den Bestimmungen des Beschaffungsrechts. *
 2
-Für die Verwaltungsbehörden mit Ausnahme der Spitäler und für die Gerichtsbehörden besteht Pflichtkonsum für Raumbeschaffung, Raumbewirtschaftung
-und Büromöbel beim Hochbauamt, für Motorfahrzeugbeschaffung und
-Motorfahrzeugbewirtschaftung beim Tiefbauamt und für Büromaterial bei der
-Schul- und Büromaterialverwaltung.
+Es besteht Pflichtkonsum für: *
+a. * Raumbeschaffung, Raumbewirtschaftung und Büromobiliar sowie Standard-Klassenzimmer-Mobiliar
+beim Hochbauamt;
+b. * für Motorfahrzeugbeschaffung und Motorfahrzeugbewirtschaftung
+beim
+Tiefbauamt;
+c. * für Büromaterial
+bei der Schul- und Büromaterialverwaltung;
+*
+d.
+für IT Hard- und Software
+bei der Zentralen Informatik;
+e. * für IT Hard- und Software der kantonalen Schulen
+beim Stab Informatik
+der BKSD.
 3
-Soweit zweckmässig, sind mehrere Offerten einzuholen.
+Das Einholen von Offerten richtet sich nach den Bestimmungen des Beschaffungsrechts und der Verordnung vom 28. Juni 2016 1) über die Beschaffungsorganisation in der Verwaltung des Kantons Basel-Landschaft. *
 4
-Wird nur eine Offerte eingeholt, ist dies zu begründen. Diese Offerte ist aufgrund von branchenüblichen Kennzahlen zu bewerten, und der Verhandlungsspielraum ist zu nutzen.
+Wird nur 1 Offerte eingeholt, ist dies zu begründen und der Verhandlungsspielraum ist zu nutzen. *
 5
 Nach Möglichkeit sind die von den Rechtsabteilungen geprüften Musterverträge zu verwenden.
 6
@@ -103,30 +113,31 @@ Regelung der Arbeits- und Reisezeiten sowie, sofern zutreffend, der Reaktionszei
 d.
 Regelung der Preise (Pauschale bzw. Globale bzw. Honoraransätze mit
 Kostendach), Währung, Nebenkosten, Spesen, Reisekosten etc.;
+1) GS 2016.026, SGS 420.21
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0704
+
+3
+
+175.13
+
 e.
+
 Zahlungsfristen, sofern zutreffend, die Regelung von Rabatten und Skonti, Mehrwertsteuerregelung, Kontierung;
 f.
 Vertragsbeginn, Vertragsende bzw. Vertragsdauer, Vertragsverlängerung
 und Kündigung;
 g.
 Folgen der Nichterfüllung; Gewährleistungs- und Garantieansprüche, Haftung, sofern nicht dispositives Gesetzesrecht anwendbar ist;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0704
-
-175.13
-
-3
 h.
-
 Bezeichnung der für Vertragsabwicklung und Vertragskontrolle massgebenden Ansprechpersonen;
 i.
 Regelung der Sozialversicherungsleistungen (AHV, AlV, BVG, UVG);
 j.
 Nennung der Vertragsbestandteile;
-k.
-Gerichtsstand, nach Möglichkeit Gerichtsstand Liestal;
+k. * Gerichtsstand, nach Möglichkeit Zivilkreisgericht Basel-Landschaft Ost;
 l.
 Regelung von Nachträgen und Änderungen betreffend Leistungen;
 m. Ort und Datum des Vertragsschlusses.
@@ -147,6 +158,9 @@ Vertragsform
 Die Verträge sind in schriftlicher Form abzuschliessen.
 2
 Vertragsänderungen sind nur gültig, wenn sie in Schriftform erfolgen.
+3
+Bestellungsänderungen bzw. Nachträge zum Vertrag sind grundsätzlich vor
+Leistungserbringung schriftlich zu vereinbaren. *
 § 7
 Pflicht zur Verschwiegenheit, Datenschutz-Revers
 1
@@ -154,21 +168,7 @@ Bei Angelegenheiten, die ihrer Natur nach oder gemäss besonderer Vorschrift
 geheim zu halten sind und von denen die Vertragspartei durch die Vertragsabwicklung Kenntnis erhält, ist diese zur Verschwiegenheit verpflichtet.
 2
 Allenfalls hat die Vertragspartei einen Datenschutz-Revers zu unterzeichnen.
-§ 8
-Informatikdienstleistungen
-1
-Bei den Informatikverträgen sind nach Möglichkeit die Allgemeinen Geschäftsbedingungen der Schweizerischen Informatikkonferenz (SIK) zu verwenden. Vorbehalten bleiben Vereinbarungen, die für den Kanton Basel-Landschaft eine günstigere Regelung als die AGB der SIK enthalten.
-2
-Überjährige oder unbefristete Informatikdienstleistungen sind periodisch auf
-deren Notwendigkeit zu überprüfen.
-§ 9
-Beratungsdienstleistungen
-1
-Als Beratungsdienstleistungen in Sinne dieser Verordnung gelten:
-a.
-strategisch-politische Beratungen;
-b.
-Beratungen im Öffentlichkeits- und Kommunikationsbereich;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0704
@@ -177,10 +177,24 @@ GS 36.0704
 
 175.13
 
+§ 8
+Informatikdienstleistungen
+1
+Bei den Informatikverträgen sind nach Möglichkeit die Allgemeinen Geschäftsbedingungen der Schweizerischen Informatikkonferenz (SIK) zu verwenden. Vorbehalten bleiben Vereinbarungen, die für den Kanton Basel-Landschaft eine günstigere Regelung als die AGB der SIK enthalten.
+2
+Überjährige Informatikdienstleistungen sind periodisch auf deren Notwendigkeit und Neuausschreibung zu überprüfen. *
+§ 9
+Beratungsdienstleistungen
+1
+Die Definition relevanter Dienstleistungen richtet sich nach den Bestimmungen des Beschaffungsrechts. Als Beratungsdienstleistungen in Sinne dieser
+Verordnung und in Ergänzung zur Liste der relevanten Dienstleistungen gemäss Beschaffungsrecht gelten: *
+a.
+strategisch-politische Beratungen;
+b.
+Beratungen im Öffentlichkeits- und Kommunikationsbereich;
 c.
-d.
-
 Beratungen betreffend Organisations- und Prozessentwicklungen;
+d.
 Beratungen betreffend Qualitätsmanagement, Interne Kontrollsysteme,
 Wirtschaftlichkeits- und Wirksamkeitsberechnungen, Risikoerhebungen;
 e.
@@ -196,24 +210,32 @@ b.
 Ersetzung der vertraglich definierten Projektleitungen sowie Beraterinnen
 und Berater oder der Beizug Dritter im Untervertragsverhältnis nur mit Zustimmung des Auftragsgebers.
 3
-Überjährige oder unbefristete Beratungsdienstleistungen sind periodisch auf
-deren Notwendigkeit zu überprüfen. Bei Verträgen betreffend Coaching beträgt
-die Vertragsdauer höchstens 1 Jahr.
+Überjährige Beratungsdienstleistungen sind periodisch auf deren Notwendigkeit und Neuausschreibung zu überprüfen. Bei Verträgen betreffend Coaching
+beträgt die Vertragsdauer höchstens 1 Jahr. *
 4
-Der Abschluss von Verträgen über Beratungsdienstleistungen ist für die Direktionen dem Regierungsrat beziehungsweise für die Gerichte der Geschäftsleitung des Kantonsgerichts zu melden. Bei Verträgen mit Vertragssummen
-über CHF 100'000 ist die Meldung vor Vertragsabschluss vorzunehmen. *
+Der Abschluss von Verträgen über Beratungsdienstleistungen ist für die Direktionen dem Direktionsvorsteher, der Direktionsvorsteherin beziehungsweise
+für die Gerichte der Geschäftsleitung des Kantonsgerichts zu melden. Bei Ver trägen mit Vertragssummen über CHF 100'000 ist die Meldung vor Vertragsabschluss vorzunehmen. *
 § 10
 Integritätsklausel
 1
 Nach Möglichkeit ist eine Integritätsklausel aufzunehmen, wonach sich die
 Parteien verpflichten, alle erforderlichen Massnahmen zur Vermeidung von
 Korruption zu ergreifen, insbesondere keine Zuwendungen oder andere Vorteile anzubieten oder anzunehmen.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0704
+
+5
+
+175.13
+
 Nach Möglichkeit ist zu vereinbaren, dass die Verletzung der Integritätsklausel die Vertragspartner berechtigt:
 a.
 eine zum Voraus vereinbarte Konventionalstrafe zu fordern, und
 b.
 den Vertrag vorzeitig auszulösen.
+2
+
 § 11
 Vertragserfüllung
 1
@@ -228,28 +250,19 @@ d.
 Massnahmen zur Wahrung der Rechte im Falle fehlender oder mangelhafter Vertragserfüllung seitens der Vertragspartei;
 e.
 Massnahmen zur richtigen Vertragserfüllung seitens des Kantons;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0704
-
-175.13
-
-5
 f.
-
 Abwicklung von Nachträgen und Änderungen betreffend Leistungen.
-
 § 12
 Aufhebung bisherigen Rechts
 1
-Untertitel E sowie §§ 24 bis 28 der Verordnung vom 26. November 19961) zum
+Untertitel E sowie §§ 24-28 der Verordnung vom 26. November 19961) zum
 Finanzhaushaltsgesetz werden aufgehoben.
 § 13
 Inkrafttreten
 1
 Die Verordnung tritt am 1. Juli 2008 in Kraft.
 
-1) SGS 310.11, GS 32.669
+1) GS 32.669, SGS 310.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -320,6 +333,206 @@ geändert
 
 GS 37.685
 
+28.06.2016
+
+01.07.2016
+
+§ 1 Abs. 4
+
+geändert
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 2 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 2 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 2 Abs. 2
+
+aufgehoben
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 3 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 3 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 3 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 3 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 3 Abs. 2, lit. e.
+
+eingefügt
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 3 Abs. 4
+
+geändert
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 5 Abs. 1, lit. k.
+
+geändert
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 6 Abs. 3
+
+eingefügt
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 9 Abs. 3
+
+geändert
+
+GS 2016.027
+
+28.06.2016
+
+01.07.2016
+
+§ 9 Abs. 4
+
+geändert
+
+GS 2016.027
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0704
@@ -349,7 +562,207 @@ Erstfassung
 
 GS 36.0704
 
+§ 1 Abs. 4
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.027
+
+§ 2 Abs. 1
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.027
+
+§ 2 Abs. 1, lit. a.
+
+28.06.2016
+
+01.07.2016
+
+eingefügt
+
+GS 2016.027
+
+§ 2 Abs. 1, lit. b.
+
+28.06.2016
+
+01.07.2016
+
+eingefügt
+
+GS 2016.027
+
+§ 2 Abs. 2
+
+28.06.2016
+
+01.07.2016
+
+aufgehoben
+
+GS 2016.027
+
 § 2 Abs. 3
+
+08.11.2011
+
+01.01.2012
+
+geändert
+
+GS 37.685
+
+§ 3 Abs. 1
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.027
+
+§ 3 Abs. 2
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.027
+
+§ 3 Abs. 2, lit. a.
+
+28.06.2016
+
+01.07.2016
+
+eingefügt
+
+GS 2016.027
+
+§ 3 Abs. 2, lit. b.
+
+28.06.2016
+
+01.07.2016
+
+eingefügt
+
+GS 2016.027
+
+§ 3 Abs. 2, lit. c.
+
+28.06.2016
+
+01.07.2016
+
+eingefügt
+
+GS 2016.027
+
+§ 3 Abs. 2, lit. d.
+
+28.06.2016
+
+01.07.2016
+
+eingefügt
+
+GS 2016.027
+
+§ 3 Abs. 2, lit. e.
+
+28.06.2016
+
+01.07.2016
+
+eingefügt
+
+GS 2016.027
+
+§ 3 Abs. 3
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.027
+
+§ 3 Abs. 4
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.027
+
+§ 5 Abs. 1, lit. k.
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.027
+
+§ 6 Abs. 3
+
+28.06.2016
+
+01.07.2016
+
+eingefügt
+
+GS 2016.027
+
+§ 8 Abs. 2
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.027
+
+§ 9 Abs. 1
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.027
+
+§ 9 Abs. 3
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+GS 2016.027
+
+§ 9 Abs. 4
 
 08.11.2011
 
@@ -361,13 +774,13 @@ GS 37.685
 
 § 9 Abs. 4
 
-08.11.2011
+28.06.2016
 
-01.01.2012
+01.07.2016
 
 geändert
 
-GS 37.685
+GS 2016.027
 
 § 11 Abs. 1
 
