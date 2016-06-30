@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/96419/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/96421/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ sur la proposition du Conseil d'Etat,
 ordonne:
 
 Chapitre 1: Dispositions générales
-Article premier 1
+Art. 1 1
 Missions
 La police cantonale a pour missions de veiller, dans les limites de la loi, au
 maintien de l'ordre, de la sécurité et de la tranquillité publics ainsi qu'à la
@@ -213,9 +213,13 @@ cantonale si l'autorisation concerne le commandant.
 Cette autorisation est nécessaire, même après la cessation des rapports de
 service.
 Le recours au Conseil d'Etat dans les vingt jours est réservé.
-Art. 20 5 Charges publiques et activités accessoires
-Les membres de la police cantonale ne peuvent exercer aucune charge
-publique.
+Art. 20 5
+
+Charges publiques et activités accessoires
+
+Les membres de la police cantonale ne sont pas autorisés à exercer des
+fonctions publiques au niveau cantonal ou fédéral. Ils peuvent cependant
+assumer des fonctions publiques au niveau communal.7
 Les membres de la police cantonale ne peuvent exercer aucune activité
 accessoire incompatible avec leur fonction.
 L'exercice d’activités accessoires compatibles peut être autorisé, cas échéant,
@@ -413,15 +417,18 @@ Ainsi adoptée en seconds débats, en Grand Conseil, à Sion, le 20 janvier 1953
 Le président du Grand Conseil: F. Imhof
 Les secrétaires: Al. Theytaz, L. Stoffel
 Intitulé et modifications
+Loi sur la police cantonale du 20 janvier
+1953
 1
-
-Nouvelle teneur selon la modification du
-23.11.1995
+Modification du 23 novembre 1995
 2
-Nouvelle teneur selon modification du
-16.09.2004
+
+Modification du 16 septembre 2004
+
 3
-Introduit par la modification du 15 mars 2007
+
+Modification du 15 mars 2007
+
 4
 
 Nouvelle teneur selon l'art. 47 ch. 7 de la loi
@@ -432,11 +439,17 @@ Modification selon l'art. 71 ch. 3 de la loi sur
 le personnel de l'Etat du Valais 19.11.2010
 6
 Modification du 13 décembre 2013
+7
 
-Powered by TCPDF (www.tcpdf.org)
+Modification du 11 septembre 2014
 
 Publication
 RO/VS, 1954, 11
+
+Entrée en
+vigueur
+01.01.1955
+
 RO/VS 1996, 77 et
 484
 RO/VS 2005, 3 et
@@ -444,17 +457,25 @@ RO/VS 2005, 3 et
 RO/VS, 2007, 149
 et 493
 BO No 26/2010
+
+01.05.1996
+
 BO No 48/2010;
 26/2011
 BO No 4/2014, BO
 No 34/2014
+BO No 40/2014; BO
 
-Entrée en
-vigueur
-01.01.1955
-01.05.1996
+01.07.2011
+
 01.05.2005
 01.07.2007
 01.01.2011
-01.07.2011
-01.06.14
+
+01.06.2014
+01.07.2016
+
+550.1
+-9No 27/2016
+
+Powered by TCPDF (www.tcpdf.org)
