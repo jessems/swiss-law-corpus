@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2016-03-30"
-source: "https://www.lexfind.ch/tolv/176726/fr"
+version: "2016-07-02"
+source: "https://www.lexfind.ch/tolv/176727/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -91,8 +91,8 @@ Art. 16 Droits des personnes handicapées
 3 La langue des signes est reconnue.
 Art. 17 Interdiction de l’arbitraire et protection de la bonne foi
 Toute personne a le droit d’être traitée sans arbitraire et conformément aux règles de la bonne foi.
-
 Art. 18 Droit à la vie et à l’intégrité
+
 1 Toute personne a droit à la sauvegarde de sa vie et de son intégrité physique et psychique.
 2 La torture et tout autre traitement ou peine cruels, inhumains ou dégradants sont interdits.
 3 Nul ne peut être refoulé sur le territoire d’un Etat dans lequel il risque la torture ou tout autre traitement ou peine cruels et inhumains ou toute autre atteinte grave à son intégrité.
@@ -169,9 +169,9 @@ Art. 40 Garanties de procédure
 2 Le droit d’être entendu est garanti.
 3 Toute personne qui ne dispose pas de ressources suffisantes a droit à l’assistance juridique gratuite pour autant que sa cause ne paraisse pas dépourvue de toute chance de succès.
 Art. 41 Mise en œuvre
-
 1 Les droits fondamentaux doivent être respectés, protégés et réalisés dans l’ensemble de l’ordre juridique.
 2 Quiconque assume une tâche publique est tenu de respecter, de protéger et de réaliser les droits fondamentaux.
+
 3 Dans la mesure où ils s’y prêtent, les droits fondamentaux s’appliquent aux rapports entre particuliers.
 4 L’Etat dispense une éducation au respect de la dignité humaine et des droits fondamentaux.
 Art. 42 Evaluation
@@ -252,9 +252,9 @@ Art. 57 Initiative législative
 2 L’initiative peut être formulée ou non formulée. Une initiative partiellement formulée est considérée comme non formulée.
 Art. 58 Clause de retrait
 L’initiative indique la composition du comité d’initiative compétent pour la retirer.
-
 Art. 59 Délai
 Les signatures à l’appui d’une initiative doivent être déposées dans un délai de 4 mois dès la publication de son lancement.
+
 Art. 60 Examen de la validité
 1 La validité de l’initiative est examinée par le Conseil d’Etat.
 2 L’initiative qui ne respecte pas l’unité du genre est déclarée nulle.
@@ -338,9 +338,9 @@ Art. 76 Concrétisation
 Si le corps électoral accepte une initiative ou un contreprojet non formulé, le conseil municipal est tenu d’adopter une délibération conforme dans un délai de 12 mois.
 
 Chapitre VI Référendum communal
-
 Art. 77 Délibérations des conseils municipaux
 1 Les délibérations des conseils municipaux sont soumises au corps électoral communal si le référendum est demandé par :
+
 a) 20% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
 b) 10% des titulaires des droits politiques, mais au moins 1 000 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
 c) 5% des titulaires des droits politiques, mais au moins 3 000 et au plus 4 000 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.
@@ -416,15 +416,15 @@ Art. 93 Conventions intercantonales
 2 Les conventions intercantonales font l’objet d’une évaluation périodique.
 3 Le présent article ne s’applique pas aux conventions intercantonales concernant des sujets de rang réglementaire.
 Art. 94 Haute surveillance
-Le Grand Conseil exerce la haute surveillance sur le Conseil d’Etat, l’administration et les institutions cantonales de droit public, ainsi que sur la gestion et l’administration du pouvoir judiciaire et de
-la Cour des comptes.
+Le Grand Conseil exerce la haute surveillance sur le Conseil d’Etat, l’administration et les institutions cantonales de droit public, ainsi que sur la gestion et l’administration du pouvoir judiciaire et de la
+Cour des comptes.
 Art. 95 Poursuite pénale
 La poursuite pénale des membres du Conseil d’Etat, de la magistrature du pouvoir judiciaire et de la Cour des comptes pour des infractions commises dans l’exercice de leurs fonctions est soumise à
 l’autorisation préalable du Grand Conseil.
-
 Art. 96 Finances
 Le Grand Conseil adopte le budget annuel, autorise les dépenses et approuve les comptes annuels. Il fixe les impôts.
 Art. 97 Vote du budget
+
 En adoptant le budget, le Grand Conseil ne peut dépasser la somme totale des dépenses inscrites dans le projet qui lui est soumis sans prévoir concurremment la couverture financière de ce
 dépassement. L’emprunt ne peut être considéré comme une couverture financière.
 Art. 98 Aliénation d’immeubles
@@ -504,7 +504,6 @@ Art. 114 Chancellerie d’Etat
 3 La chancelière ou le chancelier dirige la chancellerie d’Etat et a voix consultative lors des séances du Conseil d’Etat.
 4 L’article 103 est applicable.
 Art. 115 Instance de médiation
-
 1 Une instance de médiation indépendante est compétente pour traiter de façon extrajudiciaire les différends entre l’administration et les administrés.
 2 Le Grand Conseil élit la personne responsable de l’instance de médiation après consultation du Conseil d’Etat pour la durée de la législature.
 
@@ -585,9 +584,9 @@ Art. 133 Tâches
 Art. 134 Participation
 Les communes encouragent la population à participer à l’élaboration de la planification et des décisions communales. Les autorités en rendent compte dans la motivation de leurs décisions.
 Art. 135 Concertation
-
 1 Le canton tient compte des conséquences de son activité pour les communes.
 2 Il met en place un processus de concertation avec les communes, dès le début de la procédure de planification et de décision.
+
 Art. 136 Collaboration intercommunale
 1 En vue de l’accomplissement de leurs tâches, les communes peuvent collaborer entre elles, ainsi qu’avec des collectivités voisines situées de l’autre côté de la frontière cantonale ou nationale.
 2 La loi définit les instruments de la collaboration intercommunale.
@@ -667,10 +666,10 @@ Art. 151 Evaluation
 Chapitre II Finances publiques
 Art. 152 Principes
 1 L’Etat établit une planification financière globale.
-
 2 La gestion des finances publiques est économe et efficace.
 3 En règle générale, l’Etat équilibre son budget de fonctionnement.
 4 Il tient compte de la situation conjoncturelle et se dote de réserves anticycliques. Les déficits doivent être compensés à moyen terme.
+
 5 Le budget et les comptes du canton, des communes et des institutions de droit public sont publiés.
 Art. 153 Patrimoine public
 L’Etat administre, conserve, protège et développe le patrimoine public.
@@ -752,9 +751,9 @@ Art. 170 Sous-sol et géothermie
 2 Il peut l’exercer lui-même ou le confier à des tiers.
 
 Section 4 Santé
-
 Art. 171 Principes
 1 L’Etat garantit l’accès au système de santé et aux soins.
+
 2 Il répond de la planification sanitaire d’ensemble et de la satisfaction des besoins en matière hospitalière et ambulatoire, d’établissements médicaux, de soins et médico-sociaux, ainsi que d’aide et
 de soins à domicile.
 3 Les droits des patientes et des patients sont garantis.
@@ -832,16 +831,22 @@ Art. 190 Principes
 3 Il garantit la liberté individuelle du choix du mode de transport.
 4 Il encourage la mobilité douce.
 Art. 191 Transports publics
-
 1 L’Etat développe le réseau des transports publics et l’offre au niveau de l’agglomération.
 2 Il favorise l’utilisation de transports publics respectueux de l’environnement.
 3 Il veille à ce qu’ils soient accessibles à l’ensemble de la population et couvrent ses besoins prépondérants.
+
 4 Un établissement autonome de droit public gère les transports publics.
 Art. 192 Infrastructures
 1 Le canton planifie à long terme et réalise les infrastructures nécessaires au développement de l’agglomération.
 2 La conception et la réalisation des voies de communication, des infrastructures de transport public et de mobilité douce accompagnent les projets de constructions dédiés au logement, à l’emploi,
 au commerce et aux loisirs.
 3 L’Etat peut conclure des partenariats avec le secteur privé.
+Art. 192A(2) Traversée du Lac
+1 Pour lutter contre l’engorgement des voies de communication, renforcer la prospérité de la région et améliorer la qualité de vie, le canton réalise une Traversée du Lac permettant l’achèvement du
+contournement de Genève.
+2 Afin d’accélérer sa réalisation, un partenariat avec le secteur privé est envisagé parallèlement au mode de financement prévu par la Confédération.
+3 L’Etat prend des mesures d’accompagnement. En particulier, il s’appuie sur la Traversée du Lac pour aménager les rives avec les communes concernées, réduire les nuisances dans les zones
+urbanisées, renforcer l’efficacité des transports publics, favoriser la mobilité douce et créer de nouveaux espaces publics.
 
 Section 9 Enseignement et recherche
 Art. 193 Principes
@@ -913,7 +918,6 @@ Art. 211 Associations et bénévolat
 
 Section 12 Action sociale
 Art. 212 Principes
-
 1 L’Etat prend soin des personnes dans le besoin.
 2 Il encourage la prévoyance et l’entraide, combat les causes de la pauvreté et prévient les situations de détresse sociale.
 3 Il veille à l’intégration des personnes vulnérables.
@@ -977,43 +981,51 @@ Art. 227 Autorités
 2 Leur renouvellement est régi par le nouveau droit.
 
 Chapitre II Dispositions particulières
-Art. 228 Disposition transitoire ad art. 48, al. 4 (titularité)
+Art. 228 Disposition transitoire ad art. 48, al. 4
+(titularité)
 1 Dans l’attente d’une loi d’application, l’autorité judiciaire compétente en matière de protection de l’adulte peut suspendre les droits politiques en vertu de l’article 48, alinéa 4. Elle statue sur
 l’étendue de la suspension.
 2 Les personnes privées des droits politiques à l’entrée en vigueur de la présente constitution le restent jusqu’à décision d’une autorité judiciaire, mais au plus tard durant 3 ans. Elles peuvent
 s’adresser en tout temps à l’autorité visée à l’alinéa précédent ou à l’autorité judiciaire désignée par la loi d’application, qui statuera sur la suspension ou non des droits politiques et le cas échéant sur
 son étendue.
-Art. 229 Disposition transitoire ad art. 56 à 64 et 71 à 76 (initiatives populaires)
+Art. 229 Disposition transitoire ad art. 56 à 64 et 71 à 76
+(initiatives populaires)
 1 L’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant l’entrée en vigueur de la présente constitution.
 2 Les initiatives constitutionnelles pendantes sont transformées par le Grand Conseil en projet de révision de la présente constitution. (a)
-Art. 230 Disposition transitoire ad art. 65 à 70 et 77 à 79 (référendums)
+Art. 230 Disposition transitoire ad art. 65 à 70 et 77 à 79
+(référendums)
 1 L’ancien droit s’applique aux demandes de référendum portant sur les actes adoptés avant l’entrée en vigueur de la présente constitution.
+
 2 La législation visée par l’article 67, alinéa 2, lettre b, comporte, à l’entrée en vigueur de la présente constitution, les lois suivantes :
 a) la loi sur l’organisation judiciaire, du 26 septembre 2010, dans la mesure où elle concerne la commission de conciliation en matière de baux et loyers ou les compétences et la composition
 du Tribunal et de la chambre des baux et loyers, soit les articles 1, lettre b, chiffres 2 et 3, 83, alinéas 3 et 4, 88 à 90, 117, alinéa 3, 121 et 122;
 b) la loi organisant la commission de conciliation en matière de baux et loyers, du 28 novembre 2010;
 c) la loi générale sur le logement et la protection des locataires, du 4 décembre 1977;
 d) la loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi), du 25 janvier 1996;
-
 e) la loi sur les plans d’utilisation du sol, soit les articles 15A à 15G de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 26 juin 1983;
 f) les articles 10, 17, alinéa 1, et 26 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
 Art. 231 (a) Disposition transitoire ad art. 56, al. 1, art. 57, al. 1, art. 67, al. 1, art. 71, al. 1, et art. 77, al. 1
 Au plus tard 30 jours avant l’entrée en vigueur de la présente constitution, le Conseil d’Etat arrête le nombre de signatures requis pour l’aboutissement d’une initiative ou d’une demande de
 référendum conformément aux articles 56, alinéa 1, 57, alinéa 1, 67, alinéa 1, 71, alinéa 1, et 77, alinéa 1.
-Art. 232 Disposition transitoire ad art. 81, al. 2, et art. 102, al. 2 (date des élections cantonales)
+Art. 232 Disposition transitoire ad art. 81, al. 2, et art. 102, al. 2
+(date des élections cantonales)
 1 L’élection du Grand Conseil et le premier tour de l’élection du Conseil d’Etat ont lieu en octobre 2013, à l’issue de la législature en cours.
 2 Les élections suivantes ont lieu entre le mois de mars et le mois de mai 2018.
-Art. 233 Disposition transitoire ad art. 82 (suppléance)
+Art. 233 Disposition transitoire ad art. 82
+(suppléance)
 Tant qu’une législation d’application n’aura pas été adoptée, les députées et députés suppléants sont élus conformément aux principes suivants :
 a) chaque liste ayant obtenu des sièges a droit à un nombre de députées et députés suppléants correspondant à un tiers du nombre de ses sièges;
 b) sont députées ou députés suppléants les candidates et candidats ayant obtenu le plus de suffrages après le dernier élu de la liste;
 c) en cas d’absence lors d’une séance plénière ou de commission, un membre du Grand Conseil peut se faire remplacer par une députée ou un député suppléant.
-Art. 234 Disposition transitoire ad art. 126 (désignation du Conseil supérieur de la magistrature)
+Art. 234 Disposition transitoire ad art. 126
+(désignation du Conseil supérieur de la magistrature)
 Le premier renouvellement du Conseil supérieur de la magistrature intervenant après l’entrée en vigueur de la présente constitution est soumis à l’ancien droit si la législation d’application n’a pas été
 adoptée dans l’intervalle.
-Art. 235 Disposition transitoire ad art. 138 et 139 (fusion de communes)
+Art. 235 Disposition transitoire ad art. 138 et 139
+(fusion de communes)
 Le Grand Conseil adopte les dispositions d’application des articles 138 et 139 dans un délai de 3 ans dès l’entrée en vigueur de la présente constitution.
-Art. 236 Disposition transitoire ad art. 200 à 203 (accueil préscolaire)
+Art. 236 Disposition transitoire ad art. 200 à 203
+(accueil préscolaire)
 L’offre de places d’accueil de jour est adaptée aux besoins dans un délai de 4 ans dès l’entrée en vigueur de la présente constitution.
 Art. 237 Publicité des débats de l’Assemblée constituante
 Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
@@ -1036,10 +1048,13 @@ Entrée en vigueur
 
 14.10.2012
 28.02.2016
+05.06.2016
 
 14.10.2012
 30.03.2016
+02.07.2016
 
-Modification et commentaire :
+Modifications et commentaire :
 a. ad 229/2, 231 : (autre date d’entrée en vigueur)
 1. n.t. : 222/2
+2. n. : 192A
