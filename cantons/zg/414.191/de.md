@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.191"
 title: "Reglement über die Abschlussprüfungen an der Fachmittelschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.191/versions/1460/show_as_json"
+version: "2016-07-02"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.191/versions/1554/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20660"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Abschlussprüfungen an der Fachmittelschule
 
-Vom 18. Juli 2008 (Stand 1. August 2015)
+Vom 18. Juli 2008 (Stand 2. Juli 2016)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -327,7 +327,7 @@ beschliesst:
 <sup>1</sup> Zur Fachmaturität Soziale Arbeit werden Kandidatinnen und Kandidaten zugelassen
 
 - a) die den Fachmittelschulausweis im Profil Soziales erworben haben oder
-- b) die den Fachmittelschulausweis in einem anderen Berufsfeld erworben haben und vorweisen können, dass das Fach Psychologie/Pädagogik während zwei Jahren als berufsfeldbezogenes Fach besucht und die selbstständige Arbeit im Bereich der Sozialwissenschaften geschrieben wurde.
+- b) \* die den Fachmittelschulausweis in einem anderen Berufsfeld erworben haben und vorweisen können, dass das Fach Psychologie/Pädagogik während zwei Jahren als berufsfeldbezogenes Fach besucht wurde.
 
 <sup>2</sup> Die Fachmaturität Soziale Arbeit umfasst das Absolvieren eines Praktikums, das Verfassen einer Fachmaturitätsarbeit und deren mündliche Präsentation.
 
@@ -580,6 +580,8 @@ GS 29, 887
 | 01.08.2015 | 01.08.2015 | § 2 Abs. 2 | aufgehoben | GS 2015/038 |
 | 01.08.2015 | 01.08.2015 | § 3 Abs. 1 | geändert | GS 2015/038 |
 | 01.08.2015 | 01.08.2015 | § 22 Abs. 7 | geändert | GS 2015/038 |
+| 21.06.2016 | 02.07.2016 | Ingress | geändert | GS 2016/023 |
+| 21.06.2016 | 02.07.2016 | § 29 Abs. 1, b) | geändert | GS 2016/023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -587,6 +589,7 @@ GS 29, 887
 |---|---|---|---|---|
 | Erlass | 18.07.2008 | 01.08.2008 | Erstfassung | GS 29, 887 |
 | Ingress | 17.09.2010 | 01.10.2010 | geändert | GS 30, 605 |
+| Ingress | 21.06.2016 | 02.07.2016 | geändert | GS 2016/023 |
 | § 2 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/038 |
 | § 2 Abs. 2 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/038 |
 | § 3 Abs. 1 | 17.09.2010 | 01.10.2010 | geändert | GS 30, 605 |
@@ -613,6 +616,7 @@ GS 29, 887
 | § 27 Abs. 3 | 31.08.2013 | 01.08.2013 | aufgehoben | GS 2013/054 |
 | Titel 5. | 17.09.2010 | 01.10.2010 | geändert | GS 30, 605 |
 | § 29 | 17.09.2010 | 01.10.2010 | totalrevidiert | GS 30, 605 |
+| § 29 Abs. 1, b) | 21.06.2016 | 02.07.2016 | geändert | GS 2016/023 |
 | § 30 | 17.09.2010 | 01.10.2010 | totalrevidiert | GS 30, 605 |
 | § 31 | 17.09.2010 | 01.10.2010 | totalrevidiert | GS 30, 605 |
 | § 32 | 17.09.2010 | 01.10.2010 | eingefügt | GS 30, 605 |
