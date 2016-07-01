@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160701-de-pdf-a.pdf"
+version: "2016-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160702/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160702-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 1. Juli 2016)
+vom 18. November 2015 (Stand am 2. Juli 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -251,8 +251,8 @@ ABl. L 232 vom 5.8.2014, S. 5.
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 29. Jan. 2016 (AS 2016 475), vom 30. März 2016
 (AS 2016 1045), vom 31. März 2016 (AS 2016 1047), vom 21. April 2016
-(AS 2016 1203), vom 8. April 2016 (AS 2016 1179), vom 27. Mai 2016 (AS 2016 1661)
-und vom 21. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2261).
+(AS 2016 1203), vom 27. Mai 2016 (AS 2016 1661), vom 21. Juni 2016 (AS 2016 2261)
+und vom 30. Juni 2016, in Kraft seit 2. Juli 2016 (AS 2016 2309).
 
 4
 
@@ -449,7 +449,7 @@ denen die Mitgliedstaaten die Einfuhr von lebenden Equiden sowie
 von Equidensperma, -eizellen und -embryonen zulassen, und zur
 Änderung der Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73
 vom 11.3.2004, S. 1; zuletzt geändert durch Durchführungsbeschluss
-(EU) 2016/361, ABl. L 67 vom 12.3.2016, S. 57.
+(EU) 2016/1030, ABl. L 168 vom 25.6.2016, S. 17.
 
 25. Verordnung (EG)
 Nr. 136/2004

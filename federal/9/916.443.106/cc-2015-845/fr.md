@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160701-fr-pdf-a.pdf"
+version: "2016-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160702/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160702-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 1er juillet 2016)
+du 18 novembre 2015 (Etat le 2 juillet 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -273,8 +273,9 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
 14 janv. 2016 (RO 2016 55), du 29 janv. 2016 (RO 2016 475), du 30 mars 2016
-(RO 2016 1045), du 31 mars 2016 (RO 2016 1047), du 8 avr. 2016 (RO 2016 1179), du
-21 avr. 2016 (RO 2016 1203), du 27 mai 2016 (RO 2016 1661) et du 21 juin 2016, en vigueur depuis le 1er jui. 2016 (RO 2016 2261).
+(RO 2016 1045), du 31 mars 2016 (RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du
+27 mai 2016 (RO 2016 1661), du 21 juin 2016 (RO 2016 2261) et du 30 juin 2016, en
+vigueur depuis le 2 juil. 2016 (RO 2016 2309).
 
 4
 
@@ -439,7 +440,7 @@ la liste des pays tiers et des parties de territoires de ces pays en provenance 
 d’équidés vivants et de sperme, d’ovules et d’embryons de l’espèce
 équine, et modifiant les décisions 93/195/CEE et 94/63/CE, JO L 73
 du 11.3.2004, p. 1; modifiée en dernier lieu par la décision
-d’exécution (UE) 2016/361, JO L 67 du 12.3.2016, p. 57.
+d’exécution (UE) 2016/1030, JO L 168 du 25.6.2016, p. 17.
 
 6
 
