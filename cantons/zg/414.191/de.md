@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.191"
 title: "Reglement über die Abschlussprüfungen an der Fachmittelschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/110744/de"
+version: "2016-07-02"
+source: "https://www.lexfind.ch/tolv/110749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20660"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ Kanton Zug
 
 Reglement
 über die Abschlussprüfungen an der Fachmittelschule
-Vom 18. Juli 2008 (Stand 1. August 2015)
+Vom 18. Juli 2008 (Stand 2. Juli 2016)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
-gestützt auf § 3 Bst. d des Gesetzes über die kantonalen Schulen vom 27.
-September 19901) und in Ausführung des Reglements der Konferenz der
+gestützt auf § 3 Bst. d des Gesetzes über die kantonalen Schulen vom
+27. September 19901) und in Ausführung des Reglements der Konferenz der
 kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der
-Abschlüsse von Fachmittelschulen vom 12. Juni 2003 2), der EDK-Richtlinien über den Vollzug des Reglements über die Anerkennung der Abschlüsse
+Abschlüsse von Fachmittelschulen vom 12. Juni 20032), der EDK-Richtlinien über den Vollzug des Reglements über die Anerkennung der Abschlüsse
 von Fachmittelschulen vom 22. Januar 2004 sowie der Richtlinien für die
 Umsetzung der Fachmaturität im Berufsfeld Pädagogik vom 30. April
 2007, *
@@ -93,10 +93,8 @@ Expertinnen und Experten.
 § 4
 Prüfungskonferenz
 1
-Die Schulleitung leitet die Prüfungskonferenz mit einem Mitglied der
-Prüfungskommission sowie mit jenen Lehrpersonen, welche die Prüfungen
-abgenommen und in den für die Abschlussprüfungen relevanten Fächern
-den abschliessenden Unterricht erteilt haben.
+Die Schulleitung leitet die Prüfungskonferenz mit einem Mitglied der Prüfungskommission sowie mit jenen Lehrpersonen, welche die Prüfungen abgenommen und in den für die Abschlussprüfungen relevanten Fächern den
+abschliessenden Unterricht erteilt haben.
 2
 Die Prüfungskonferenz stellt die Ergebnisse fest und prüft diese auf Korrektheit.
 
@@ -177,7 +175,8 @@ Sozialwissenschaften
 4.
 Musische Aktivitäten und Sport.
 2
-Mindestens eines und höchstens zwei der Fächer gemäss Bst. d müssen berufsfeldbezogene Fächer sein.
+Mindestens eines und höchstens zwei der Fächer gemäss Bst. d müssen
+berufsfeldbezogene Fächer sein.
 3
 Die Schulleitung legt fest, welche der Lernbereiche und Fächer geprüft
 werden.
@@ -187,8 +186,7 @@ Inhalte
 Die Schülerinnen und Schüler haben sich durch die Abschlussprüfung über
 die von der Schule vermittelten Kenntnisse und die von Höheren Fachschulen, Pädagogischen Hochschulen bzw. Fachhochschulen geforderte allgemeine Bildung auszuweisen. *
 2
-Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu
-prüfen.
+Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
 3
 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechendem Lehrplan und werden von den Fachlehrpersonen festgelegt.
 
@@ -253,8 +251,8 @@ Dezimalstelle.
 2
 Prüfungsfächer:
 a) Die Erfahrungsnote entspricht dem arithmetischen Mittel der Einzelwertungen des letzten Jahres, in welchem das jeweilige Fach unterrichtet wurde, gerundet auf eine Dezimalstelle.
-b) * Im Fach Sozialwissenschaften entspricht die Erfahrungsnote dem arithmetischen Mittel der je auf eine Dezimalstelle gerundeten Jahresnoten der beiden Fächer Psychologie und Gesellschaftskunde, gerundet
-auf eine Dezimalstelle.
+b) * Im Fach Sozialwissenschaften entspricht die Erfahrungsnote dem
+arithmetischen Mittel der je auf eine Dezimalstelle gerundeten Jahresnoten der beiden Fächer Psychologie und Gesellschaftskunde, gerundet auf eine Dezimalstelle.
 c) * Die schriftlichen und mündlichen Prüfungen werden mit ganzen oder
 halben Noten bewertet.
 d) * Die Prüfungsnote in den schriftlich und mündlich bzw. praktisch geprüften Fächern entspricht dem arithmetischen Mittel der Noten der
@@ -307,8 +305,7 @@ Staatsangehörigkeit) sowie Geburtsdatum der Absolventin bzw. des
 Absolventen,
 c) den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»,
 d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
-e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen
-Fächer,
+e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer,
 f)
 das Thema und die Bewertung der selbstständigen Arbeit.
 
@@ -330,8 +327,7 @@ Die Lernenden haben sich durch die Prüfung über die Kenntnisse aus der
 zusätzlichen Allgemeinbildung auszuweisen, die für das Studium an einer
 Pädagogischen Hochschule erforderlich sind.
 2
-Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu
-prüfen.
+Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
 3
 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen
 den Richtlinien für die Umsetzung der Fachmaturität im Berufsfeld Pädagogik der EDK vom 30. April 2007 und den Lehrplänen der Fachmittelschulrektorenkonferenz der Zentralschweiz vom 8. Mai 2008.
@@ -383,8 +379,7 @@ Prüfungsfächer und Dauer
 Geprüft wird in folgenden Fächern:
 a) Deutsch; schriftlich und mündlich
 b) Französisch oder Englisch; Prüfung im Rahmen eines externen
-Sprachzertifikats; mindestens Niveau B2. Für die Berechnung der
-Prüfungsnoten sind die Umrechnungstabellen der Eidgenössischen
+Sprachzertifikats; mindestens Niveau B2. Für die Berechnung der Prüfungsnoten sind die Umrechnungstabellen der Eidgenössischen
 Berufsmaturitätskommission (Aide Mémoire IV) massgebend.
 c) * Mathematik; schriftlich und mündlich
 d) Naturwissenschaften: Biologie, Chemie, Physik; schriftlich
@@ -411,8 +406,7 @@ Zur Feststellung des Prüfungsergebnisses zählen ausser der Note der Fachmaturi
 3
 Die Noten aus Geschichte und Geografie werden zu einer Note in Sozialwissenschaften verrechnet.
 4
-Die Noten aus Biologie, Chemie und Physik werden zu einer Note in
-Naturwissenschaften verrechnet. *
+Die Noten aus Biologie, Chemie und Physik werden zu einer Note in Naturwissenschaften verrechnet. *
 
 9
 
@@ -430,7 +424,8 @@ Expertenwesen
 1
 Die Aufgaben für die schriftlichen Prüfungen werden durch Dozierende einer Pädagogischen Hochschule validiert. *
 2
-Für die mündlichen Abschlussprüfungen werden Dozierende einer Pädagogischen Hochschule als Expertinnen und Experten eingesetzt. *
+Für die mündlichen Abschlussprüfungen werden Dozierende einer
+Pädagogischen Hochschule als Expertinnen und Experten eingesetzt. *
 3
 …*
 § 28
@@ -446,8 +441,7 @@ Staatsangehörigkeit) sowie Geburtsdatum der Absolventin bzw. des
 Absolventen,
 c) den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»
 d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
-e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen
-Fächer,
+e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer,
 f)
 die Bestätigung von Thema und Bewertung der selbstständigen Arbeit,
 g) die Bewertungen der Abschlussprüfungen für die Fachmaturität,
@@ -464,8 +458,7 @@ Zur Fachmaturität Soziale Arbeit werden Kandidatinnen und Kandidaten
 zugelassen
 a) die den Fachmittelschulausweis im Profil Soziales erworben haben
 oder
-b) die den Fachmittelschulausweis in einem anderen Berufsfeld erworben haben und vorweisen können, dass das Fach Psychologie/Pädagogik während zwei Jahren als berufsfeldbezogenes Fach besucht und
-die selbstständige Arbeit im Bereich der Sozialwissenschaften geschrieben wurde.
+b) * die den Fachmittelschulausweis in einem anderen Berufsfeld erworben haben und vorweisen können, dass das Fach Psychologie/Pädagogik während zwei Jahren als berufsfeldbezogenes Fach besucht wurde.
 2
 Die Fachmaturität Soziale Arbeit umfasst das Absolvieren eines Praktikums, das Verfassen einer Fachmaturitätsarbeit und deren mündliche Präsentation.
 § 30 *
@@ -492,13 +485,12 @@ Leistungsnachweis Praktikum
 1
 Die Qualifikation der Praktikumsleistungen im sozialen Betrieb erfolgt
 durch die Praktikumsleitung in Form eines Beurteilungsgesprächs und anhand des Qualifikationsbogens.
+2
+Das im nichtsozialen Bereich absolvierte Praktikum muss vom Praktikumsbetrieb schriftlich bestätigt werden.
 
 11
 
 414.191
-2
-
-Das im nichtsozialen Bereich absolvierte Praktikum muss vom Praktikumsbetrieb schriftlich bestätigt werden.
 § 33 *
 Bewertung Fachmaturitätsarbeit
 1
@@ -531,10 +523,6 @@ a) das Praktikum im sozialen Bereich mit dem Prädikat «erfüllt» abgeschlosse
 b) im Falle einer zweiten Praktikumsstelle im nichtsozialen Bereich die
 schriftliche Bestätigung des Praktikumsbetriebs vorliegt,
 c) die Fachmaturitätsarbeit mindestens mit der Gesamtnote von 4.0 bewertet wird.
-
-12
-
-414.191
 § 35 *
 Wiederholung des Praktikums
 1
@@ -543,6 +531,9 @@ Betrieb absolviert werden.
 2
 Ein Praktikum, welches nicht mit dem Prädikat «erfüllt» abgeschlossen
 wurde, kann einmal wiederholt werden.
+12
+
+414.191
 § 36 *
 Wiederholung der Fachmaturitätsarbeit
 1
@@ -580,24 +571,18 @@ a) die Bezeichnung Kanton Zug und den Namen der Schule;
 b) Name, Vorname, Heimatort (für Ausländerinnen und Ausländer:
 Staatsangehörigkeit) sowie Geburtsdatum der Absolventin bzw. des
 Absolventen;
-
+c) den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
+d) die Bestätigung und Bewertung der Allgemeinbildung aus dem Fachmittelschulausweis;
+e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer aus dem Fachmittelschulausweis;
+f)
+die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
+g) die Bestätigung und Bewertung des Praktikums;
 13
 
 414.191
-c)
-d)
-e)
-f)
-g)
 h)
 i)
 
-den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
-die Bestätigung und Bewertung der Allgemeinbildung aus dem Fachmittelschulausweis;
-die Bestätigung und Bewertung der belegten berufsfeldbezogenen
-Fächer aus dem Fachmittelschulausweis;
-die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
-die Bestätigung und Bewertung des Praktikums;
 den Titel und die Bewertung der Fachmaturitätsarbeit sowie
 den Ort und das Datum.
 
@@ -618,17 +603,14 @@ Höheren Fachschule erworben werden. Die Schulleitung regelt die Zusammenarbeit 
 Zweck und Inhalt Praktikum
 1
 Die Lernenden erhalten einen vielfältigen Einblick in die Berufsrealität in
-einem Betrieb im Gesundheitswesen und machen erste Erfahrungen im Berufsleben.
+einem Betrieb im Gesundheitswesen und machen erste Erfahrungen im
+Berufsleben.
 2
 Die Rahmenvorgaben zur Fachmaturität Berufsfeld Gesundheit geben die
 Ziele des Praktikums vor.
 3
 Das Praktikum dauert 26 Wochen (bei einem Anstellungsgrad von 100 %,
 inklusive Ferien).
-
-14
-
-414.191
 § 41 *
 Zweck und Inhalt Fachmaturitätsarbeit
 1
@@ -636,6 +618,10 @@ Mit der Fachmaturitätsarbeit weisen die Lernenden nach, dass sie eine mit
 dem Praktikum im Gesundheitswesen verknüpfte Fragestellung selbstständig bearbeiten, ihre Erfahrungen und Erkenntnisse reflektieren und vor Publikum präsentieren können.
 2
 Die Schulleitung erlässt dazu eine Wegleitung.
+
+14
+
+414.191
 § 42 *
 Leistungsnachweis Praktikum
 1
@@ -664,16 +650,16 @@ Der schriftliche Teil der Fachmaturitätsarbeit zählt zu zwei Dritteln für die
 Note der Fachmaturitätsarbeit, die mündliche Präsentation zählt zu einem
 Drittel für die Note der Fachmaturitätsarbeit. Die daraus resultierende Gesamtnote für die Fachmaturitätsarbeit wird auf eine halbe bzw. ganze Note
 gerundet.
-
-15
-
-414.191
 § 44 *
 Bestehensnormen
 1
 Die Fachmaturität wird erteilt, wenn gleichzeitig
 a) das Praktikum in einem Betrieb im Gesundheitswesen mit dem Prädikat «erfüllt» abgeschlossen wurde,
 b) die Fachmaturitätsarbeit mindestens mit der Gesamtnote von 4.0 bewertet wird.
+
+15
+
+414.191
 § 45 *
 Wiederholung des Praktikums
 1
@@ -707,10 +693,6 @@ Die Expertinnen und Experten sind in der Regel Fachpersonen des entsprechenden P
 Die Expertin bzw. der Experte hat die Aufgabe, eine unabhängige und faire
 Beurteilung der Präsentation, die Vergleichbarkeit mit der Beurteilung anderer Präsentationen sowie die Einhaltung der formalen Prüfungsbedingungen
 sicher zu stellen.
-
-16
-
-414.191
 § 48 *
 Fachmaturitätszeugnis
 1
@@ -722,15 +704,24 @@ a) die Bezeichnung Kanton Zug und den Namen der Schule;
 b) Name, Vorname, Heimatort (für Ausländerinnen und Ausländer:
 Staatsangehörigkeit) sowie Geburtsdatum der Absolventin bzw. des
 Absolventen;
-c) den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
-d) die Bestätigung und Bewertung der Allgemeinbildung aus dem Fachmittelschulausweis;
-e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen
-Fächer aus dem Fachmittelschulausweis;
+
+16
+
+414.191
+c)
+d)
+e)
 f)
-die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
-g) die Bestätigung und Bewertung des Fachmaturitätspraktikums;
-h) den Titel und die Bewertung der Fachmaturitätsarbeit sowie
+g)
+h)
 i)
+
+den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
+die Bestätigung und Bewertung der Allgemeinbildung aus dem Fachmittelschulausweis;
+die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer aus dem Fachmittelschulausweis;
+die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
+die Bestätigung und Bewertung des Fachmaturitätspraktikums;
+den Titel und die Bewertung der Fachmaturitätsarbeit sowie
 den Ort und das Datum.
 
 7. Schlussbestimmungen *
@@ -973,6 +964,8 @@ Beschluss
 01.08.2015
 01.08.2015
 01.08.2015
+21.06.2016
+21.06.2016
 
 Inkrafttreten
 01.08.2012
@@ -1001,6 +994,8 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+02.07.2016
+02.07.2016
 
 Element
 § 37 Abs. 1
@@ -1029,6 +1024,8 @@ Titel 6.
 § 2 Abs. 2
 § 3 Abs. 1
 § 22 Abs. 7
+Ingress
+§ 29 Abs. 1, b)
 
 Änderung
 geändert
@@ -1055,6 +1052,8 @@ eingefügt
 aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 
@@ -1085,6 +1084,8 @@ GS 2015/038
 GS 2015/038
 GS 2015/038
 GS 2015/038
+GS 2016/023
+GS 2016/023
 
 19
 
@@ -1093,6 +1094,7 @@ GS 2015/038
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 § 2 Abs. 1
 § 2 Abs. 2
@@ -1120,20 +1122,20 @@ Ingress
 § 27 Abs. 3
 Titel 5.
 § 29
+§ 29 Abs. 1, b)
 § 30
 § 31
 § 32
 § 33
 § 33 Abs. 1
 § 33 Abs. 5
-§ 34
-§ 35
 
 20
 
 Beschluss
 18.07.2008
 17.09.2010
+21.06.2016
 01.08.2015
 01.08.2015
 17.09.2010
@@ -1160,18 +1162,18 @@ Beschluss
 31.08.2013
 17.09.2010
 17.09.2010
+21.06.2016
 17.09.2010
 17.09.2010
 17.09.2010
 17.09.2010
 27.06.2012
 27.06.2012
-17.09.2010
-17.09.2010
 
 Inkrafttreten
 01.08.2008
 01.10.2010
+02.07.2016
 01.08.2015
 01.08.2015
 01.10.2010
@@ -1198,56 +1200,56 @@ Inkrafttreten
 01.08.2013
 01.10.2010
 01.10.2010
+02.07.2016
 01.10.2010
 01.10.2010
 01.10.2010
 01.10.2010
 01.08.2012
 01.08.2012
-01.10.2010
-01.10.2010
 
 Änderung
 Erstfassung
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
 totalrevidiert
+geändert
 totalrevidiert
 totalrevidiert
 eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
 
 GS Fundstelle
 GS 29, 887
 GS 30, 605
+GS 2016/023
 GS 2015/038
 GS 2015/038
 GS 30, 605
@@ -1274,17 +1276,18 @@ GS 31, 565
 GS 2013/054
 GS 30, 605
 GS 30, 605
+GS 2016/023
 GS 30, 605
 GS 30, 605
 GS 30, 605
 GS 30, 605
 GS 31, 565
 GS 31, 565
-GS 30, 605
-GS 30, 605
 
 414.191
 Element
+§ 34
+§ 35
 § 36
 § 37
 § 37 Abs. 1
@@ -1315,6 +1318,8 @@ Titel 7.
 Beschluss
 17.09.2010
 17.09.2010
+17.09.2010
+17.09.2010
 27.06.2012
 27.06.2012
 27.06.2012
@@ -1341,6 +1346,8 @@ Beschluss
 27.06.2012
 
 Inkrafttreten
+01.10.2010
+01.10.2010
 01.10.2010
 01.10.2010
 01.08.2012
@@ -1371,6 +1378,8 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1397,6 +1406,8 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 30, 605
+GS 30, 605
 GS 30, 605
 GS 30, 605
 GS 31, 565
