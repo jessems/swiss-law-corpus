@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.26"
 title: "Verordnung über den Kostenersatz für polizeiliche Leistungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/115309/de"
+version: "2016-07-02"
+source: "https://www.lexfind.ch/tolv/115313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21134"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über den Kostenersatz für polizeiliche Leistungen
-Vom 11. Dezember 2007 (Stand 1. Januar 2016)
+Vom 11. Dezember 2007 (Stand 2. Juli 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung1) und auf § 25 des
@@ -44,7 +44,7 @@ b) * Sicherheitsassistentinnen und -assistenten Fr. 60.–;
 c) * Mitarbeitende des Verkehrskontrolldienstes Fr. 48.–;
 1. * …
 d) * …
-
+e) * Fachspezialistinnen und -spezialisten Fr. 140.–.
 1)
 2)
 
@@ -184,6 +184,10 @@ Inkrafttreten
 
 01.01.2016
 
+21.06.2016
+
+02.07.2016
+
 Element
 Erlass
 § 2 Abs. 1
@@ -213,6 +217,8 @@ d), 1.
 a)
 § 2 Abs. 2,
 d)
+§ 2 Abs. 2,
+e)
 
 Änderung
 Erstfassung
@@ -271,6 +277,10 @@ GS 2015/055
 aufgehoben
 
 GS 2015/055
+
+eingefügt
+
+GS 2016/022
 
 512.26
 
@@ -290,6 +300,7 @@ Erlass
 § 2 Abs. 2, d)
 § 2 Abs. 2, d)
 § 2 Abs. 2, d), 1.
+§ 2 Abs. 2, e)
 § 2 Abs. 2a
 § 2 Abs. 2b
 § 2 Abs. 3
@@ -309,6 +320,7 @@ Beschluss
 18.09.2012
 25.08.2015
 18.09.2012
+21.06.2016
 18.09.2012
 18.09.2012
 18.09.2012
@@ -328,6 +340,7 @@ Inkrafttreten
 01.01.2013
 01.01.2016
 01.01.2013
+02.07.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -349,6 +362,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
 geändert
 
 GS Fundstelle
@@ -366,6 +380,7 @@ GS 31, 629
 GS 31, 629
 GS 2015/055
 GS 31, 629
+GS 2016/022
 GS 31, 629
 GS 31, 629
 GS 31, 629
