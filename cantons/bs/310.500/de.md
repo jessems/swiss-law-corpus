@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.500"
 title: "Verordnung betreffend Vollzug der eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2013-08-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.500/versions/3658/show_as_json"
+version: "2016-07-03"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.500/versions/3857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5163"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Vollzug der eidgenössischen Verordnung über die Einschr�
 
 (Zulassungs-Einschränkungs-Verordnung)
 
-Vom 13. August 2013 (Stand 18. August 2013)
+Vom 13. August 2013 (Stand 3. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -35,6 +35,16 @@ beschliesst:
 - b) Ärztinnen und Ärzte, die ihre Tätigkeit in Einrichtungen nach Art. 36a KVG ausüben und nicht mindestens drei Jahre an einer anerkannten schweizerischen Weiterbildungsstätte gearbeitet haben;
 - c) Ärztinnen und Ärzte, die ihre Tätigkeit im ambulanten Bereich von Spitälern nach Art. 39 KVG ausüben und nicht mindestens drei Jahre an einer anerkannten schweizerischen Weiterbildungsstätte gearbeitet haben.
 
+###### § 2a \* Generelle Ausnahmen
+
+<sup>1</sup> Von der Zulassungseinschränkung ausgenommen sind Ärztinnen und Ärzte mit folgendem Weiterbildungstitel, sofern diese Personen nachweislich mindestens ein Jahr an einer anerkannten schweizerischen Weiterbildungsstätte gearbeitet haben:
+
+- a) Allgemeine Innere Medizin als einziger Weiterbildungstitel;
+- b) Praktische Ärztin oder praktischer Arzt als einziger Weiterbildungstitel;
+- c) Kinder- und Jugendmedizin als einziger Weiterbildungstitel.
+
+<sup>2</sup> Verfügt eine Person zusätzlich über einen spezialärztlichen Weiterbildungstitel, so erfolgt die Zulassung unter Vorbehalt von Ausnahmen in begründeten Einzelfällen nur für den betreffenden Weiterbildungstitel gemäss Abs. 1 lit. a – c.
+
 ###### § 3 Ausnahmen in begründeten Fällen
 
 <sup>1</sup> Das Gesundheitsdepartement entscheidet in begründeten Einzelfällen über die Zulassung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung.
@@ -47,9 +57,9 @@ beschliesst:
 
 ###### § 5 Verfahren
 
-<sup>1</sup> Das Gesundheitsdepartement ist ermächtigt, bei der Medizinischen Gesellschaft Basel, bei den einzelnen organisierten Fachgruppen dieser Gesellschaft, bei Berufsorganisationen sowie bei Santésuisse Basel als Vertreterin der Krankenversicherer im Kanton Basel-Stadt eine nicht bindende Stellungnahme zu Gesuchen einzuholen.
+<sup>1</sup> Das Gesundheitsdepartement ist ermächtigt, bei der Medizinischen Gesellschaft Basel, bei den einzelnen organisierten Fachgruppen dieser Gesellschaft, bei Berufsorganisationen sowie bei den Krankenversicherern im Kanton Basel-Stadt eine nicht bindende Stellungnahme zu Gesuchen einzuholen. \*
 
-<sup>2</sup> Die rechtskräftige Verfügung des Gesundheitsdepartements wird der Medizinischen Gesellschaft Basel und Santésuisse zur Kenntnis gebracht.
+<sup>2</sup> Die rechtskräftige Verfügung des Gesundheitsdepartements wird der Medizinischen Gesellschaft Basel und den Krankenversicherern zur Kenntnis gebracht. \*
 
 ###### § 6 Gesundheitspolizeiliche Bewilligungen
 
@@ -59,7 +69,7 @@ beschliesst:
 
 <sup>1</sup> Das Gesundheitsdepartement kann Umfragen bei den Bewilligungsinhaberinnen und Bewilligungsinhabern betreffend Art und Status ihrer Praxistätigkeit durchführen.
 
-<sup>2</sup> Einrichtungen nach Art. 36a KVG melden gestützt auf Art. 7 Abs. 2 VEZL dem Bereich Gesundheitsdienste[^4] innert Monatsfrist die Personalien der bei Ihnen tätigen Ärztinnen und Ärzte sowie jede Änderung ihrer Zahl, der Anstellungsperiode und der Fachgebiete nach Anhang 1 der VEZL, in denen die Ärztinnen und Ärzte tätig sind.
+<sup>2</sup> Einrichtungen nach Art. 36a KVG melden gestützt auf Art. 7 Abs. 2 VEZL den Medizinischen Diensten innert Monatsfrist die Personalien der bei ihnen tätigen Ärztinnen und Ärzte sowie jede Änderung ihrer Zahl, der Anstellungsperiode und der Fachgebiete nach Anhang 1 der VEZL, in denen die Ärztinnen und Ärzte tätig sind. \*
 
 <sup>3</sup> Spitäler nach Art. 39 KVG melden gestützt auf Art. 7 Abs. 3 VEZL dem Gesundheitsdepartement innert Monatsfrist die Personalien der Ärztinnen und Ärzte, die in ihrem ambulanten Bereich gestützt auf Absatz 2 der Übergangsbestimmungen zur Änderung vom 21. Juni 2013 des KVG ihre Tätigkeit weiter ausüben, die Fachgebiete nach Anhang 1 der VEZL, in denen diese Ärztinnen und Ärzte tätig sind, sowie das Pensum, das sie für den ambulanten Bereich aufwenden.
 
@@ -84,7 +94,7 @@ beschliesst:
 
 <sup>2</sup> Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des KVG vom 21. Juni 2013 ihre Tätigkeit in einer Einrichtung nach Art. 36a KVG oder im ambulanten Bereich eines Spitals nach Art. 39 KVG ausgeübt haben, müssen den Bedürfnisnachweis nicht erbringen, wenn sie ihre Tätigkeit in der gleichen Einrichtung oder im ambulanten Bereich des gleichen Spitals weiter ausüben.
 
-Diese Verordnung ist zu publizieren. Sie wird sofort wirksam[^5] und gilt bis zum 30. Juni 2016
+Diese Änderung ist zu publizieren. Sie wird per sofort wirksam und gilt bis zum 30. Juni 2019.[^4]
 
 KB 17.08.2013
 
@@ -93,15 +103,22 @@ KB 17.08.2013
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.08.2013 | 18.08.2013 | Erlass | Erstfassung | KB 17.08.2013 |
+| 28.06.2016 | 03.07.2016 | § 2a | eingefügt | KB 02.07.2016 |
+| 28.06.2016 | 03.07.2016 | § 5 Abs. 1 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 03.07.2016 | § 5 Abs. 2 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 03.07.2016 | § 7 Abs. 2 | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.08.2013 | 18.08.2013 | Erstfassung | KB 17.08.2013 |
+| § 2a | 28.06.2016 | 03.07.2016 | eingefügt | KB 02.07.2016 |
+| § 5 Abs. 1 | 28.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
+| § 5 Abs. 2 | 28.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
+| § 7 Abs. 2 | 28.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
 
 [^1]: SG 300.100.
 [^2]: SR 832.10.
 [^3]: SR 832.103.
-[^4]: § 7 Abs. 2: Umbenennung «Bereich Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
-[^5]: Wirksam seit 18. 8. 2013.
+[^4]: Wirksamkeit verlängert durch RRB vom 28. 6. 2016 (wirksam seit 3.7.2016).
