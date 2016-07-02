@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2015-09-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/3558/show_as_json"
+version: "2016-07-03"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/3856/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rate
 
 (AB)
 
-Vom 29. Juni 2006 (Stand 13. September 2015)
+Vom 29. Juni 2006 (Stand 3. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
-gestützt auf § 86 des Gesetzes über die Geschäftsordnung des Grossen Rates (GO) vom 29. Juni 2006[^1], nach Einsichtnahme in den Bericht der Spezialkommission für die Umsetzung der neuen Verfassung Nr. 06.5165.02, vom 23. Mai 2006,
+gestützt auf § 86 des Gesetzes über die Geschäftsordnung des Grossen Rates (GO) vom 29. Juni 2006[^1], nach Einsichtnahme in den Bericht der Spezialkommission für die Umsetzung der neuen Verfassung Nr. 06.5165.02, vom 23. Mai 2006, \*
 
 erlässt folgende Ausführungsbestimmungen:
 
@@ -182,7 +182,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>1</sup> Die Behandlung einer Vorlage oder eines Berichtes beginnt mit der Eintretensdebatte. Auf den Eintretensbeschluss folgt die Detailberatung.
 
-<sup>2</sup> Wer für den Regierungsrat und, bei Kommissionsberichten, für eine Kommission referiert, hat das erste Votum und das Schlusswort. Zur Auskunftserteilung kann ihr oder ihm jederzeit das Wort erteilt werden.
+<sup>2</sup> Wer für den Regierungsrat, die Gerichte und, bei Kommissionsberichten, für eine Kommission referiert, hat das erste Votum und das Schlusswort. Zur Auskunftserteilung kann ihr oder ihm jederzeit das Wort erteilt werden. \*
 
 <sup>3</sup> Die Referierenden sind befugt, Personen aus der Verwaltung und Sachverständige zur Auskunftserteilung beizuziehen.
 
@@ -220,7 +220,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 ###### § 26 Redezeit
 
-<sup>1</sup> Sofern die Ausführungsbestimmungen nichts anderes vorsehen, ist die Redezeit für die Fraktionssprecherinnen und Fraktionssprecher auf zehn Minuten, für alle übrigen Votierenden auf fünf Minuten beschränkt. Ausgenommen sind die Referentinnen und Referenten des Regierungsrates und der Kommissionen.
+<sup>1</sup> Sofern die Ausführungsbestimmungen nichts anderes vorsehen, ist die Redezeit für die Fraktionssprecherinnen und Fraktionssprecher auf zehn Minuten, für alle übrigen Votierenden auf fünf Minuten beschränkt. Ausgenommen sind die Referentinnen und Referenten des Regierungsrates, der Gerichte und der Kommissionen. \*
 
 <sup>2</sup> Die Redezeit für die Begründung von Interpellationen und für die Befriedigterklärungen der Interpellantinnen und Interpellanten, sowie für alle Voten im Zusammenhang mit der Überweisung von Motionen, Anzügen, Planungsanzügen, Budgetpostulaten, Vorgezogenen Budgetpostulaten und Anträgen auf Einreichung von Standesinitiativen ist auf fünf Minuten beschränkt. \*
 
@@ -230,13 +230,13 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>1</sup> Mit zwei Dritteln der Stimmen kann der Grosse Rat die Rednerliste schliessen. Bereits für Voten eingeschriebenen Ratsmitgliedern ist das Wort noch zu erteilen.
 
-###### § 28 Voten der Mitglieder des Regierungsrates
+###### § 28 Voten der Mitglieder des Regierungsrates und der Gerichte \*
 
-<sup>1</sup> Die Mitglieder des Regierungsrates sind, soweit keine besonderen Regelungen gelten, den Mitgliedern des Grossen Rates gleichgestellt bezüglich Worterteilung, Antragstellung und Redezeit.
+<sup>1</sup> Die Mitglieder des Regierungsrates und die Vertreterinnen und Vertreter der Gerichte sind, soweit keine besonderen Regelungen gelten, den Mitgliedern des Grossen Rates gleichgestellt bezüglich Worterteilung, Antragstellung und Redezeit. \*
 
 ###### § 29 Zwischenfrage
 
-<sup>1</sup> Jedes Ratsmitglied und die Vertreterin oder der Vertreter des Regierungsrates können am Schluss eines Votums der Rednerin oder dem Redner zu einem bestimmten Punkt der Ausführungen eine kurze und präzise Zwischenfrage stellen; inhaltliche Ausführungen und eine Begründung sind nicht zulässig.
+<sup>1</sup> Jedes Ratsmitglied, die Vertreterin oder der Vertreter des Regierungsrates und der Gerichte können am Schluss eines Votums der Rednerin oder dem Redner zu einem bestimmten Punkt der Ausführungen eine kurze und präzise Zwischenfrage stellen; inhaltliche Ausführungen und eine Begründung sind nicht zulässig. \*
 
 <sup>2</sup> Die Zwischenfrage darf erst gestellt werden, wenn die Rednerin oder der Redner diese auf eine entsprechende Frage der Präsidentin oder des Präsidenten zulässt. Nicht zulässig sind Zwischenfragen bei der Beantwortung von Interpellationen. \*
 
@@ -400,9 +400,9 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>3</sup> Beschlüsse können mit einfachem Mehr in Wiedererwägung gezogen werden.
 
-###### § 46 Teilnahme von Mitgliedern des Regierungsrates
+###### § 46 Teilnahme von Mitgliedern des Regierungsrates und der Gerichte \*
 
-<sup>1</sup> Zu den Kommissionsberatungen können Mitglieder des Regierungsrates beigezogen werden. Zu Regierungsvorlagen ist die Referentin oder der Referent des Regierungsrates anzuhören.
+<sup>1</sup> Zu den Kommissionsberatungen können Mitglieder des Regierungsrates sowie Vertreterinnen und Vertreter der Gerichte beigezogen werden. Zu Regierungsvorlagen ist die Referentin oder der Referent des Regierungsrates anzuhören. \*
 
 <sup>2</sup> Die Kommissionen sind berechtigt, vom Regierungsrat oder von einzelnen seiner Mitglieder sowie, unter Anzeige an das zuständige Mitglied des Regierungsrates, von Amtsstellen und Verwaltungsabteilungen nähere Aufschlüsse und Ergänzungen zu den Akten zu verlangen.
 
@@ -434,7 +434,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 ###### § 50 Einsichtnahme in die Protokolle
 
-<sup>1</sup> Den Mitgliedern des Regierungsrates und der Vertretung der Verwaltung sind die Protokolle derjenigen Sitzungen zuzustellen, zu denen sie eingeladen worden sind.
+<sup>1</sup> Den Mitgliedern des Regierungsrates und der Vertretung der Verwaltung sowie der Gerichte sind die Protokolle derjenigen Sitzungen zuzustellen, zu denen sie eingeladen worden sind. \*
 
 <sup>2</sup> Zugezogenen Sachverständigen ausserhalb der Verwaltung ist auf Wunsch das Protokoll zuzustellen, soweit es sich auf Kommissionsberatungen bezieht, an denen sie teilgenommen haben.
 
@@ -442,7 +442,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 ###### § 51 Geheimhaltung von Protokollen
 
-<sup>1</sup> Beschliesst eine Kommission Geheimhaltung gemäss § 61 der Geschäftsordnung, so gehen die Protokolle ausschliesslich an die Kommissionsmitglieder sowie an die Mitglieder des Regierungsrates und der Verwaltung, die in diesem Beschluss ausdrücklich als Empfängerinnen und Empfänger genannt werden.
+<sup>1</sup> Beschliesst eine Kommission Geheimhaltung gemäss § 61 der Geschäftsordnung, so gehen die Protokolle ausschliesslich an die Kommissionsmitglieder sowie an die Mitglieder des Regierungsrates, der Verwaltung und der Gerichte, die in diesem Beschluss ausdrücklich als Empfängerinnen und Empfänger genannt werden. \*
 
 ###### § 52 Zwischenberichte
 
@@ -525,12 +525,23 @@ KB 05.07.2006
 | 09.09.2015 | 13.09.2015 | § 40 Abs. 2 | geändert | - |
 | 09.09.2015 | 13.09.2015 | § 46a | Titel geändert | - |
 | 09.09.2015 | 13.09.2015 | § 55 | totalrevidiert | - |
+| 29.06.2016 | 03.07.2016 | Ingress | geändert | KB 02.07.2016 |
+| 29.06.2016 | 03.07.2016 | § 21 Abs. 2 | geändert | KB 02.07.2016 |
+| 29.06.2016 | 03.07.2016 | § 26 Abs. 1 | geändert | KB 02.07.2016 |
+| 29.06.2016 | 03.07.2016 | § 28 | Titel geändert | KB 02.07.2016 |
+| 29.06.2016 | 03.07.2016 | § 28 Abs. 1 | geändert | KB 02.07.2016 |
+| 29.06.2016 | 03.07.2016 | § 29 Abs. 1 | geändert | KB 02.07.2016 |
+| 29.06.2016 | 03.07.2016 | § 46 | Titel geändert | KB 02.07.2016 |
+| 29.06.2016 | 03.07.2016 | § 46 Abs. 1 | geändert | KB 02.07.2016 |
+| 29.06.2016 | 03.07.2016 | § 50 Abs. 1 | geändert | KB 02.07.2016 |
+| 29.06.2016 | 03.07.2016 | § 51 Abs. 1 | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2006 | 09.09.2006 | Erstfassung | KB 05.07.2006 |
+| Ingress | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
 | § 5 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 6 Abs. 1 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 7 Abs. 1, lit. d) | 17.10.2012 | 01.02.2013 | geändert | - |
@@ -545,9 +556,14 @@ KB 05.07.2006
 | § 14 | 05.12.2007 | 01.02.2009 | totalrevidiert | - |
 | § 20 | 17.10.2012 | 01.02.2013 | Titel geändert | - |
 | § 20 Abs. 1 | 17.10.2012 | 01.02.2013 | geändert | - |
+| § 21 Abs. 2 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
 | § 22a | 19.01.2011 | 23.01.2011 | eingefügt | - |
+| § 26 Abs. 1 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
 | § 26 Abs. 2 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 26 Abs. 3 | 12.11.2008 | 01.02.2009 | eingefügt | - |
+| § 28 | 29.06.2016 | 03.07.2016 | Titel geändert | KB 02.07.2016 |
+| § 28 Abs. 1 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
+| § 29 Abs. 1 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
 | § 29 Abs. 2 | 12.11.2008 | 01.02.2009 | geändert | - |
 | § 30 | 07.12.2011 | 06.06.2012 | totalrevidiert | - |
 | § 30 Abs. 2 | 17.10.2012 | 01.02.2013 | geändert | - |
@@ -557,10 +573,14 @@ KB 05.07.2006
 | § 42a | 12.11.2008 | 01.02.2009 | eingefügt | - |
 | § 43a | 11.05.2011 | 01.02.2013 | eingefügt | - |
 | § 44 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
+| § 46 | 29.06.2016 | 03.07.2016 | Titel geändert | KB 02.07.2016 |
+| § 46 Abs. 1 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
 | § 46a | 12.11.2008 | 01.02.2009 | eingefügt | - |
 | § 46a | 09.09.2015 | 13.09.2015 | Titel geändert | - |
 | § 47 Abs. 3 | 12.11.2008 | 01.02.2009 | geändert | - |
 | § 48 | 12.11.2008 | 01.02.2009 | aufgehoben | - |
+| § 50 Abs. 1 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
+| § 51 Abs. 1 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
 | § 54 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 55 | 09.09.2015 | 13.09.2015 | totalrevidiert | - |
 
