@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Europäisches Übereinkommen vom 1. Juli 1970 über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals (AETR) (mit Anhang)"
 short: "AETR"
 lang: "de"
-version: "2014-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20141007/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20141007-de-pdf-a.pdf"
+version: "2016-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20160705/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20160705-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19992
 Ratifikationsurkunde von der Schweiz hinterlegt am 7. April 2000
 In Kraft getreten für die Schweiz am 4. Oktober 2000
 
-(Stand am 7. Oktober 2014)
+(Stand am 5. Juli 2016)
 
 Die Vertragsparteien,
 von dem Wunsche geleitet, die Entwicklung und Verbesserung des internationalen
@@ -314,23 +314,24 @@ auf den Strassenverkehr mit Fahrzeugen aus Nichtvertragsstaaten
 
 1. Jede Vertragspartei wendet in ihrem Hoheitsgebiet auf den internationalen Strassenverkehr mit Fahrzeugen, die in Nichtvertragsstaaten zugelassen sind, mindestens
 ebenso strenge Bestimmungen an, wie in den Artikeln 5–10 vorgesehen sind.
+2. a)
 
-5
+Es bleibt jedoch jeder Vertragspartei überlassen, bei einem Fahrzeug, das in
+einem Nichtvertragsstaat zugelassen ist, anstelle eines Kontrollgeräts, das den
+Spezifikationen im Anhang dieses Übereinkommens entspricht, nur Tages5
 
 0.822.725.22
 
 Arbeitnehmerschutz
 
-2.18 a) Es bleibt jedoch jeder Vertragspartei überlassen, bei einem Fahrzeug, das in
-einem Nichtvertragsstaat zugelassen ist, anstelle eines Kontrollgeräts, das den
-Spezifikationen im Anhang dieses Übereinkommens entspricht, nur Tageskontrollblätter zu verlangen. Diese sind von jedem Mitglied des Fahrpersonals handschriftlich auszufüllen, und zwar für den Zeitraum seit der Einfahrt
+kontrollblätter zu verlangen. Diese sind von jedem Mitglied des Fahrpersonals handschriftlich auszufüllen, und zwar für den Zeitraum seit der Einfahrt
 in das Hoheitsgebiet der ersten Vertragspartei.
 b)
 
 Art. 4
 
 Zu diesem Zweck erfasst jedes Mitglied des Fahrpersonals auf dem Einlageblatt die Zeit, die es für seine berufliche Tätigkeit und seine Ruhezeiten aufgewendet hat. Dabei sind die entsprechenden grafischen Symbole zu verwenden, wie sie in Artikel 12 des Anhangs zu diesem Übereinkommen
-definiert werden.
+definiert werden.18
 Allgemeine Grundsätze
 
 Jede Vertragspartei kann höhere Mindestwerte oder niedrigere Höchstwerte als nach
@@ -358,15 +359,21 @@ anzuwenden sind, soweit sie unter dieses Übereinkommen fallen.
 2. Die im Personenverkehr eingesetzten Fahrer müssen mindestens 21 Jahre alt sein.
 Die im Personenverkehr im Umkreis von mehr als 50 km um den Standort des
 Fahrzeugs eingesetzten Fahrer müssen ausserdem
-a)
 
 18
 
 6
 
+a)
+
 mindestens ein Jahr lang die Tätigkeit eines im Güterverkehr eingesetzten
 Fahrers von Fahrzeugen mit einem zulässigen Höchstgewicht von mehr als
 3,5 Tonnen ausgeübt haben, oder
+
+b)
+
+mindestens ein Jahr lang die Tätigkeit eines Fahrers ausgeübt haben, der im
+Personenverkehr im Umkreis von bis zu 50 km um den Standort des Fahrzeugs oder in anderen Arten der Personenbeförderung eingesetzt war, die
 
 Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
 (AS 2010 5727).
@@ -376,12 +383,7 @@ Europäisches Übereink.
 
 0.822.725.22
 
-b)
-
-mindestens ein Jahr lang die Tätigkeit eines Fahrers ausgeübt haben, der im
-Personenverkehr im Umkreis von bis zu 50 km um den Standort des Fahrzeugs oder in anderen Arten der Personenbeförderung eingesetzt war, die
 nicht unter dieses Übereinkommen fallen, aber nach Auffassung der zuständigen Behörde die erforderliche Erfahrung verliehen haben, oder
-
 c)
 
 Inhaber eines Befähigungsnachweises über den erfolgreichen Abschluss
@@ -409,13 +411,15 @@ Art. 7
 
 Unterbrechungen
 
-1.20
+1. Nach einer Lenkzeit von viereinhalb Stunden muss der Fahrer eine ununterbrochene Pause von mindestens 45 Minuten einlegen, sofern er keine Ruhezeit nimmt.20
+2. Diese Unterbrechung im Sinne von Artikel 1 Buchstabe n dieses Übereinkommens
+kann durch eine Unterbrechung von 15 Minuten, gefolgt von einer Unterbrechung
+von mindestens 30 Minuten, ersetzt werden. Jede dieser beiden Unterbrechungen ist
+in die Lenkzeit oder unmittelbar danach so einzufügen, dass die Bestimmungen von
+Absatz 1 eingehalten werden.21
+3. Für die Anwendung dieses Artikels gelten die Wartezeit und die Nicht-Lenkzeit,
+die in einem fahrenden Fahrzeug, auf einer Fähre oder in einem Zug verbracht
 
-Nach einer Lenkzeit von viereinhalb Stunden muss der Fahrer eine ununterbrochene Pause von mindestens 45 Minuten einlegen, sofern er keine Ruhezeit
-nimmt.
-
-2.21 Diese Unterbrechung im Sinne von Artikel 1 Buchstabe n dieses Übereinkommens kann durch eine Unterbrechung von 15 Minuten, gefolgt von einer Unterbrechung von mindestens 30 Minuten, ersetzt werden. Jede dieser beiden Unterbrechungen ist in die Lenkzeit oder unmittelbar danach so einzufügen, dass die
-Bestimmungen von Absatz 1 eingehalten werden.
 19
 20
 21
@@ -433,9 +437,7 @@ Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sep
 
 Arbeitnehmerschutz
 
-3.22 Für die Anwendung dieses Artikels gelten die Wartezeit und die Nicht-Lenkzeit,
-die in einem fahrenden Fahrzeug, auf einer Fähre oder in einem Zug verbracht
-werden, nicht als «andere Aufgaben» im Sinne Artikel 1 Buchstabe q dieses Übereinkommens und können als «Unterbrechungen» betrachtet werden.
+werden, nicht als «andere Aufgaben» im Sinne Artikel 1 Buchstabe q dieses Übereinkommens und können als «Unterbrechungen» betrachtet werden.22
 4. Nach diesem Artikel eingelegte Unterbrechungen dürfen nicht als tägliche Ruhezeit betrachtet werden.
 Art. 823
 
@@ -458,11 +460,6 @@ wöchentliche Ruhezeit oder eine reduzierte wöchentliche Ruhezeit ergibt.
 5. Der Fahrer darf zwischen zwei wöchentlichen Ruhezeiten höchstens drei reduzierte tägliche Ruhezeiten einlegen.
 6. a)
 
-22
-23
-
-8
-
 In zwei jeweils aufeinander folgenden Wochen hat der Fahrer mindestens
 folgende Ruhezeiten einzuhalten:
 i) zwei regelmässige wöchentliche Ruhezeiten; oder
@@ -470,6 +467,18 @@ ii) eine regelmässige wöchentliche Ruhezeit und eine reduzierte wöchentliche 
 jedoch durch eine gleichwertige und ununterbrochene Ruhezeit innerhalb der folgenden drei Wochen auszugleichen.
 Eine wöchentliche Ruhezeit muss spätestens am Ende von sechs
 24-Stunden-Zeiträumen nach dem Ende der vorangegangenen wöchentlichen Ruhezeit beginnen.
+
+b)
+
+Abweichend von Absatz 6 Buchstabe a darf ein Fahrer im grenzüberschreitenden Personenverkehr für eine einzelne Personentransportfahrt, nicht aber
+für den Linienverkehr, seine wöchentliche Ruhezeit auf bis zu zwölf
+24-Stunden-Zeiträume nach dem Ende der vorangegangenen wöchentlichen
+Ruhezeit verschieben, sofern folgende Voraussetzungen erfüllt sind:
+
+22
+23
+
+8
 
 Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
 (AS 2010 5727).
@@ -481,13 +490,9 @@ Europäisches Übereink.
 
 0.822.725.22
 
-b)
+i)
 
-Abweichend von Absatz 6 Buchstabe a darf ein Fahrer im grenzüberschreitenden Personenverkehr für eine einzelne Personentransportfahrt, nicht aber
-für den Linienverkehr, seine wöchentliche Ruhezeit auf bis zu zwölf
-24-Stunden-Zeiträume nach dem Ende der vorangegangenen wöchentlichen
-Ruhezeit verschieben, sofern folgende Voraussetzungen erfüllt sind:
-i) die Fahrt dauert mindestens 24 aufeinander folgende Stunden im Hoheitsgebiet einer Vertragspartei oder eines anderen Staats als desjenigen,
+die Fahrt dauert mindestens 24 aufeinander folgende Stunden im Hoheitsgebiet einer Vertragspartei oder eines anderen Staats als desjenigen,
 in dem die Fahrt begonnen wurde; und
 ii) der Fahrer bezieht nach Verschiebung der wöchentlichen Ruhezeit die
 folgenden Ruhezeiten:
@@ -502,7 +507,6 @@ Anhangs zu diesem Übereinkommen ausgerüstet; und
 iv) das Fahrzeug wird nach dem 1. Januar 2014 bei Fahrten zwischen 22.00
 Uhr und 06.00 Uhr mit einer Mehrfachbesatzung ausgestattet oder die in
 Artikel 7 erwähnte Lenkzeit wird auf drei Stunden verkürzt.
-
 c)
 
 Abweichend von Absatz 6 Buchstabe a muss jeder Fahrer, der Teil einer
@@ -607,8 +611,8 @@ Art. 11
 
 Überwachung durch das Unternehmen
 
-1.27 Das Unternehmen muss seinen Fahrbetrieb so einrichten und den Mitgliedern
-des Fahrpersonals Anweisungen solcher Art erteilen, dass die Mitglieder des Fahrpersonals die Bestimmungen dieses Übereinkommens einhalten können.
+1. Das Unternehmen muss seinen Fahrbetrieb so einrichten und den Mitgliedern des
+Fahrpersonals Anweisungen solcher Art erteilen, dass die Mitglieder des Fahrpersonals die Bestimmungen dieses Übereinkommens einhalten können.27
 2. Das Unternehmen hat die Dauer der Lenkzeiten und der weiteren Arbeiten sowie
 die Ruhezeiten regelmässig zu überwachen und sich hierbei aller ihm zur Verfügung
 stehenden Unterlagen zu bedienen, wie zum Beispiel der persönlichen Kontrollbücher. Stellt das Unternehmen Verstösse gegen dieses Übereinkommen fest, so
@@ -619,14 +623,15 @@ Fahrstrecken.
 und/oder der Menge der beförderten Güter entlohnt werden, auch nicht in Form von
 Prämien oder Zuschlägen für diese Fahrstrecke oder Gütermengen, es sei denn, dass
 diese Entgelte nicht geeignet sind, die Sicherheit im Strassenverkehr zu beeinträchtigen oder zu Verstössen gegen dieses Übereinkommen zu verleiten.28
-4.29 Das Verkehrsunternehmen haftet für Verstösse von Fahrern des Unternehmens,
+4. Das Verkehrsunternehmen haftet für Verstösse von Fahrern des Unternehmens,
 selbst wenn der Verstoss im Hoheitsgebiet einer anderen Vertragspartei oder eines
 Nichtvertragsstaats begangen wurde.
 Unbeschadet des Rechts der Vertragsparteien, Verkehrsunternehmen uneingeschränkt haftbar zu machen, können die Vertragsparteien diese Haftung von einem
-Verstoss des Unternehmens gegen die Absätze 1 und 2 abhängig machen. Die Ver26
+Verstoss des Unternehmens gegen die Absätze 1 und 2 abhängig machen. Die Ver-
+
+26
 27
 28
-29
 
 Fassung gemäss Änd. vom 27. Febr. 2004/16. Juni 2006, in Kraft getreten für die Schweiz
 am 16. Juni 2006 (AS 2007 2209).
@@ -634,8 +639,6 @@ Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sep
 (AS 2010 5727).
 Fassung des letzten Satzes gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit
 20. Sept. 2010 (AS 2010 5727).
-Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
-(AS 2010 5727).
 
 11
 
@@ -643,10 +646,10 @@ Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Se
 
 Arbeitnehmerschutz
 
-tragsparteien können alle Beweise prüfen, die belegen, dass das Verkehrsunternehmen billigerweise nicht für den begangenen Verstoss haftbar gemacht werden kann.
-5.30 Unternehmen, Spediteure, Verlader, Reiseveranstalter, Speditionsunternehmen,
+tragsparteien können alle Beweise prüfen, die belegen, dass das Verkehrsunternehmen billigerweise nicht für den begangenen Verstoss haftbar gemacht werden kann.29
+5. Unternehmen, Spediteure, Verlader, Reiseveranstalter, Speditionsunternehmen,
 Subunternehmer und Fahrervermittlungsagenturen stellen sicher, dass die vertraglich
-vereinbarten Beförderungszeitpläne nicht gegen dieses Übereinkommen verstossen.
+vereinbarten Beförderungszeitpläne nicht gegen dieses Übereinkommen verstossen.30
 Art. 1231
 
 Durchführungsmassnahmen
@@ -674,7 +677,7 @@ Diese Kontrollen sind ohne Diskriminierung nach gebietsansässigen oder
 gebietsfremden Fahrzeugen, Unternehmen und Fahrern sowie unabhängig
 von Ausgangspunkt und Ziel der Fahrt sowie vom Typ des Fahrtschreibers
 durchzuführen.
-
+29
 30
 31
 32
@@ -682,6 +685,8 @@ durchzuführen.
 
 12
 
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
 Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
 (AS 2010 5727).
 Fassung gemäss Änd. vom 27. Febr. 2004/16. Juni 2006, in Kraft getreten für die Schweiz
@@ -728,27 +733,24 @@ zusammen.
 5. Die Europäische Wirtschaftskommission der Vereinten Nationen veröffentlicht
 alle zwei Jahre einen Bericht über die Einhaltung des Absatzes 1 dieses Artikels durch
 die Vertragsparteien.
-6.35 a) Die Vertragsparteien ermächtigen die zuständigen Behörden, gegen einen
-Fahrer bei einem in ihrem Hoheitsgebiet festgestellten Verstoss gegen dieses
-Übereinkommen eine Sanktion zu verhängen, sofern hierfür noch keine
-Sanktion verhängt wurde, und zwar selbst dann, wenn der Verstoss im Ho-
+6. a)
 
 34
-35
+
+Die Vertragsparteien ermächtigen die zuständigen Behörden, gegen einen
+Fahrer bei einem in ihrem Hoheitsgebiet festgestellten Verstoss gegen dieses
+Übereinkommen eine Sanktion zu verhängen, sofern hierfür noch keine
+Sanktion verhängt wurde, und zwar selbst dann, wenn der Verstoss im Hoheitsgebiet einer anderen Vertragspartei oder eines Nichtvertragsstaats begangen wurde.
 
 Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
-(AS 2010 5727).
-Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
 (AS 2010 5727).
 
 13
 
 0.822.725.22
+b)
 
 Arbeitnehmerschutz
-
-heitsgebiet einer anderen Vertragspartei oder eines Nichtvertragsstaats begangen wurde.
-b)
 
 Die Vertragsparteien ermächtigen die zuständigen Behörden, gegen ein Unternehmen bei einem in ihrem Hoheitsgebiet festgestellten Verstoss gegen
 dieses Übereinkommen eine Sanktion zu verhängen, sofern hierfür noch
@@ -763,12 +765,12 @@ Strassenverkehrsabkommen zwischen diesen beiden Vertragsparteien vorgesehenen
 Verfahren verhängt.
 Die Vertragsparteien prüfen ab 2011 die Möglichkeit, die in Absatz 6 Buchstabe b
 vorgesehene Ausnahmeregelung aufzuheben; dies unter der Voraussetzung, dass alle
-Vertragsparteien dies wünschen.
-7.36 Leitet eine Vertragspartei in Bezug auf einen bestimmten Verstoss ein Verfahren
+Vertragsparteien dies wünschen.35
+7. Leitet eine Vertragspartei in Bezug auf einen bestimmten Verstoss ein Verfahren
 ein oder verhängt eine Sanktion, so muss sie dem Fahrer angemessene schriftliche
-Belege vorlegen.
-8.37 Die Vertragsparteien stellen sicher, dass ein System verhältnismässiger Sanktionen, die finanzielle Sanktionen umfassen können, für den Fall besteht, dass Unternehmen oder mit ihnen verbundene Spediteure, Verlader, Reiseveranstalter, Speditionsunternehmen, Subunternehmer und Fahrervermittlungsagenturen gegen das
-vorliegende Übereinkommen verstossen.
+Belege vorlegen.36
+8. Die Vertragsparteien stellen sicher, dass ein System verhältnismässiger Sanktionen, die finanzielle Sanktionen umfassen können, für den Fall besteht, dass Unternehmen oder mit ihnen verbundene Spediteure, Verlader, Reiseveranstalter, Speditionsunternehmen, Subunternehmer und Fahrervermittlungsagenturen gegen das
+vorliegende Übereinkommen verstossen.37
 Art. 12bis 38
 
 Vorlagen Musterformulare
@@ -782,12 +784,15 @@ verwendet, dann ist ihr Inhalt zu übernehmen, insbesondere bezüglich Nummerier
 3. Die Vertragsparteien können diese Angaben mit weiteren Informationen ergänzen,
 um damit nationalen oder regionalen Anforderungen zu entsprechen. Diese zusätzlichen Informationen dürfen jedoch keinesfalls für Transporte aus dem Hoheitsgebiet
 einer anderen Vertragspartei oder eines Drittstaats verlangt werden. Deshalb müssen
+35
 36
 37
 38
 
 14
 
+Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
+(AS 2010 5727).
 Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
 (AS 2010 5727).
 Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
@@ -862,7 +867,7 @@ Schlussbestimmungen
 1. Dieses Übereinkommen liegt bis zum 31. März 1971 zur Unterzeichnung auf, nach
 diesem Tag liegt es für die Mitgliedstaaten der Wirtschaftskommission für
 Europa und für Staaten, die nach Absatz 8 der Statuten in beratender Eigenschaft zu
-dieser Kommission zugelassen sind, zum Beitritt auf.
+dieser Kommission zugelassen sind, zum Beitritt auf.41
 2. Das Übereinkommen bedarf der Ratifikation.
 3. Die Ratifikations- oder Beitrittsurkunden sind beim Generalsekretär der Vereinten
 Nationen zu hinterlegen.
@@ -880,11 +885,14 @@ der Vertragsparteien während zwölf aufeinander folgender Monate weniger als dr
 beträgt.
 
 40
+41
 
 16
 
 Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010
 (AS 2010 5727).
+Fassung gemäss Änd. vom 5. April 2016, in Kraft für die Schweiz seit 5. Juli 2016
+(AS 2016 1503).
 
 Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals.
 Europäisches Übereink.
@@ -1001,9 +1009,8 @@ diesem Zeitpunkt notifiziert worden sind;
 
 5bis. Tritt ein Staat diesem Übereinkommen zwischen der Übermittlung eines Änderungsvorschlags und dessen Annahme bei, so informiert das Sekretariat der Arbeitsgruppe Strassenverkehr der Europäischen Wirtschaftskommission den neuen
 Vertragsstaat unverzüglich über den Änderungsvorschlag. Dieser Vertragsstaat kann
-den Generalsekretär vor Ablauf der Frist von sechs Monaten ab der Übermittlung des
-ursprünglichen Änderungsvorschlags an alle Vertragsparteien über seine allfällige
-Einsprache in Kenntnis setzen.41
+den Generalsekretär vor Ablauf der Frist von sechs Monaten ab der Übermittlung
+des ursprünglichen Änderungsvorschlags an alle Vertragsparteien über seine allfällige Einsprache in Kenntnis setzen.42
 6. Jede Änderung tritt drei Monate nach dem Zeitpunkt in Kraft, zu dem sie als
 angenommen gilt.
 7. Der Generalsekretär notifiziert sobald als möglich allen Vertragsparteien, ob
@@ -1022,7 +1029,7 @@ als nicht erteilt, bis diese Verwaltung dem Generalsekretär notifiziert hat, da
 erforderliche Ermächtigung oder Billigung erteilt worden ist. Die Vereinbarung
 zwischen den zuständigen Verwaltungen legt den Tag des Inkrafttretens des geänderten Anhangs fest und kann vorsehen, dass während einer Übergangszeit der alte
 Anhang ganz oder teilweise neben dem neuen in Kraft bleibt.
-41
+42
 
 Eingefügt durch Änd. vom 27. Febr. 2004/16. Juni 2006, in Kraft getreten für die Schweiz
 am 16. Juni 2006 (AS 2007 2209).
@@ -1047,12 +1054,11 @@ Monaten nach dieser Mitteilung weniger als ein Drittel der zuständigen Behörde
 Vertragsparteien dem Generalsekretär ihren Einspruch gegen diese Änderung bekannt geben.
 4bis. Tritt ein Staat diesem Übereinkommen zwischen der Übermittlung eines Änderungsvorschlags und dessen Annahme bei, so informiert das Sekretariat der Arbeitsgruppe Strassenverkehr der Europäischen Wirtschaftskommission den neuen
 Vertragsstaat unverzüglich über den Änderungsvorschlag. Dieser Vertragsstaat kann
-den Generalsekretär vor Ablauf der Frist von sechs Monaten ab der Übermittlung des
-ursprünglichen Änderungsvorschlags an alle Vertragsparteien über seine allfällige
-Einsprache in Kenntnis setzen.42
+den Generalsekretär vor Ablauf der Frist von sechs Monaten ab der Übermittlung
+des ursprünglichen Änderungsvorschlags an alle Vertragsparteien über seine allfällige Einsprache in Kenntnis setzen.43
 5. Jede angenommene Änderung wird durch den Generalsekretär allen Vertragsparteien mitgeteilt und tritt drei Monate nach dem Zeitpunkt ihrer Bekanntmachung in
 Kraft.
-Art. 22bis 43
+Art. 22bis 44
 
 Verfahren zur Änderung der Anlage 1B
 
@@ -1062,11 +1068,11 @@ diesem Artikel festgelegten Verfahren geändert.
 Sekretariat der Arbeitsgruppe teilt diese Änderungen dem Generalsekretär mit, der sie
 allen Vertragsparteien mitteilt. Die Änderungen treten drei Monate nach dieser
 Mitteilung in Kraft.
-3. Angesichts der Tatsache, dass die Anlage 1B, die gemäss Artikel 10 dieses Übereinkommens dem Anhang 1B44 der Verordnung (EWG) Nr. 3821/85 entspricht und
+3. Angesichts der Tatsache, dass die Anlage 1B, die gemäss Artikel 10 dieses Übereinkommens dem Anhang 1B45 der Verordnung (EWG) Nr. 3821/85 entspricht und
 damit direkt von weiteren Änderungen dieses Anhangs durch die Europäischen Union
-42
 43
 44
+45
 
 20
 
@@ -1099,7 +1105,7 @@ Mitteilung an die Vertragsparteien in Kraft.
 Änderung der Anlage 1B beinhaltet, treten die Änderungen der Anlage nicht vor den
 Änderungen des Anhangs in Kraft. In solchen Fällen wird das Inkrafttreten von
 Änderungen der Anlage 1B gemäss dem Vorgehen nach Artikel 21 bestimmt.
-Art. 22ter 45
+Art. 22ter 46
 
 Verfahren zur Änderung der Anlage 3
 
@@ -1117,7 +1123,7 @@ werden.
 Art. 23
 Ausser den Notifikationen, die nach den Artikeln 20 und 21 vorgesehen sind, notifiziert der Generalsekretär der Vereinten Nationen den in Artikel 14 Absatz 1 bezeichneten Staaten:
 
-45
+46
 
 a)
 
@@ -1175,7 +1181,7 @@ Europäisches Übereink.
 
 0.822.725.22
 
-Anhang46
+Anhang47
 
 Kontrollgerät
 Allgemeine Vorschriften
@@ -1201,7 +1207,7 @@ Art. 3
 Die Vertragsparteien erteilen dem Antragsteller für jedes gemäss Artikel 2 zugelassene Kontrollgerät-, Einlageblatt- oder Kontrollgerätkarten-Muster ein Prüfzeichen
 entsprechend dem Muster in der Anlage 2.
 
-46
+47
 
 Fassung gemäss Änd. vom 27. Febr. 2004/16. Juni 2006 (AS 2007 2209). Bereinigt gemäss
 Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010 (AS 2010 5727).
@@ -1925,6 +1931,7 @@ Auf einem Zeigermessgerät darf der Abstand zwischen Zeiger und Skala
 3. Zeitmessgerät (Uhr)
 Die Zeitanzeige muss auf dem Gerät von aussen sichtbar sein und sich zuverlässig,
 leicht und unmissverständlich ablesen lassen.
+
 C. Schreibeinrichtungen
 1. Allgemeines
 
@@ -2059,6 +2066,7 @@ D. Verschlusseinrichtungen
 1. Das Gehäuse, welches das Einlageblatt (die Einlageblätter) und die Stelleinrichtung der Uhr enthält, muss mit einem Schloss versehen sein.
 2. Jedes Öffnen des Gehäuses, welches das Einlageblatt (die Einlageblätter) und die
 Stelleinrichtung der Uhr enthält, muss automatisch auf dem Einlageblatt (den Einlageblättern) registriert werden.
+
 E. Bezeichnungen
 1. Auf dem Skalenblatt des Gerätes müssen folgende Bezeichnungen angebracht
 sein:
@@ -2080,12 +2088,13 @@ Typenschild des Gerätes erscheint.
 Diese Vorschriften gelten jedoch nicht für Kontrollgeräte, für die die Bauartgenehmigung vor dem 10. August 1970 erteilt wurde.
 2. Das mit dem Gerät verbundene Typenschild muss folgende Angaben enthalten, die
 auf dem eingebauten Gerät leicht ablesbar sein müssen:
-
+–
 40
 
-–
-
 Name und Adresse des Herstellers;
+
+Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals.
+Europäisches Übereink.
 
 –
 
@@ -2094,9 +2103,6 @@ Fabriknummer und Baujahr;
 –
 
 Prüfzeichen des Gerätetyps;
-
-Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals.
-Europäisches Übereink.
 
 0.822.725.22
 
@@ -2116,6 +2122,7 @@ Fehlergrenzen bei den Angaben des Geräts überschritten werden: die zulässige 
 wobei  der von der waagerechten Stellung der (nach oben geneigten) Vorderseite des betreffenden Gerätes aus gemessene Winkel ist;  und  sind die
 höchstzulässigen Neigungsausschläge nach oben und unten gegenüber dem
 Winkel.
+
 F. Zulässige Fehlergrenzen (Anzeige- und Schreibeinrichtungen)
 1. Prüfstandversuch vor dem Einbau
 a)
@@ -2161,17 +2168,16 @@ b)
 
 Geschwindigkeit:
 tatsächliche Geschwindigkeit ±6 km/h;
+41
 
+0.822.725.22
 c)
+
+Arbeitnehmerschutz
 
 Zeit:
 ±2 Minuten pro Tag oder
 ±10 Minuten nach 7 Tagen.
-41
-
-0.822.725.22
-
-Arbeitnehmerschutz
 
 4. Die unter den Nummern 1, 2 und 3 genannten zulässigen Fehlergrenzen gelten für
 Temperaturen zwischen 0 und 40 °C; die Temperaturen werden unmittelbar am Gerät
@@ -2222,7 +2228,6 @@ Sind mehrere Einlageblätter miteinander verbunden, um die mögliche Dauer der
 eingriffsfreien Aufzeichnungen zu verlängern, so müssen die Verbindungen der
 einzelnen Einlageblätter so ausgeführt sein, dass die Aufzeichnungen an den Übergangsstellen von einem Einlageblatt zum nächsten weder Unterbrechungen noch
 Überlappungen aufweisen.
-
 42
 
 Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals.
@@ -2254,6 +2259,7 @@ Messbereichs übereinstimmen.
 eingeteilt sein, dass die Anzahl der zurückgelegten Kilometer leicht ablesbar ist.
 4. Das Schreibfeld (die Schreibfelder) für die Aufzeichnung der Zeiten nach Nummer 1 muss (müssen) Hinweise enthalten, die eine eindeutige Unterscheidung der
 einzelnen Zeitgruppen ermöglichen.
+
 C. Angaben auf dem Einlageblatt
 Jedes Einlageblatt muss folgende Aufdrucke tragen:
 –
@@ -2276,6 +2282,7 @@ obere Grenze des Geschwindigkeitsmessbereichs in km/h.
 Auf jedem Einlageblatt muss ausserdem mindestens eine Zeitskala aufgedruckt sein,
 die ein direktes Ablesen der Uhrzeit im Abstand von 15 Minuten sowie eine einfache
 Ermittlung der Abschnitte von 5 Minuten ermöglicht.
+
 D. Freier Raum für handschriftliche Eintragungen
 Auf dem Einlageblatt muss Raum für mindestens folgende handschriftliche Eintragungen des Führers vorgesehen sein:
 –
@@ -2290,7 +2297,6 @@ Zeitpunkt sowie Ort des Beginns und des Endes der Benutzung des Einlageblatts;
 
 amtliches (amtliche) Kennzeichen des Fahrzeugs (der Fahrzeuge), das (die)
 dem Führer während der Benutzung des Einlageblatts zugewiesen ist (sind);
-
 43
 
 0.822.725.22
@@ -2361,14 +2367,14 @@ c)
 die eigentliche Justiereinrichtung und deren Anschluss an die übrigen Teile
 der Anlage;
 
-d)
-
-die Umschaltvorrichtung bei Motorfahrzeugen mit mehreren Hinterachsuntersetzungen;
-
 Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals.
 Europäisches Übereink.
 
 0.822.725.22
+
+d)
+
+die Umschaltvorrichtung bei Motorfahrzeugen mit mehreren Hinterachsuntersetzungen;
 
 e)
 
@@ -2413,17 +2419,19 @@ erfolgen mindestens alle zwei Jahre und können unter anderem im Rahmen
 der technischen Überwachung der Kraftfahrzeuge durchgeführt werden.
 Überprüft werden insbesondere:
 – ordnungsgemässe Arbeitsweise des Gerätes;
-– Vorhandensein des Prüfzeichens auf den Geräten;
-– Vorhandensein des Einbauschildes;
 45
 
 0.822.725.22
+–
+–
 –
 –
 b)
 
 Arbeitnehmerschutz
 
+Vorhandensein des Prüfzeichens auf den Geräten;
+Vorhandensein des Einbauschildes;
 Unversehrtheit der Plomben des Gerätes und der anderen Einbauteile;
 wirksamer Umfang der Reifen.
 
@@ -2461,7 +2469,7 @@ Europäisches Übereink.
 
 0.822.725.22
 
-Anlage 1B47
+Anlage 1B48
 
 Vorschriften über Bau, Prüfung, Einbau und Kontrolle
 des im Strassentransport verwendeten digitalen
@@ -2471,7 +2479,7 @@ Art. 1
 Präambel
 
 1. Diese Anlage ist eine Anpassung des Anhangs 1B der Verordnung (EWG)
-Nr. 3821/85 vom 20. Dezember 1985 über das Kontrollgerät im Strassenverkehr48.
+Nr. 3821/85 vom 20. Dezember 1985 über das Kontrollgerät im Strassenverkehr49.
 Der Inhalt dieses Anhangs wird im AETR wegen seines Umfangs und äusserst
 technischen Charakters nicht wiedergegeben. Den offiziellen Gesetzestext finden die
 Vertragsparteien im Amtsblatt der Europäischen Union.
@@ -2501,8 +2509,8 @@ Im Rahmen der Anlage 1B:
 Die Begriffe in der linken Spalte werden durch die Begriffe in der rechten
 Spalte ersetzt:
 
-47
 48
+49
 
 Eingefügt durch Änd. vom 27. Febr. 2004/16. Juni 2006, in Kraft getreten für die Schweiz
 am 16. Juni 2006 (AS 2007 2209).
@@ -2631,7 +2639,7 @@ Der Text der Ziffer 172 wird gelöscht und ersetzt durch: «Vorbehalten».
 2.4.2
 
 Ziffer 174 wird wie folgt geändert:
-«das Unterscheidungszeichen der ausstellenden Vertragspartei. Die Unterscheidungszeichen von Nicht-EU-Staaten entsprechen den im Wiener Übereinkommen von 1968 über den Strassenverkehr49 und im Genfer Abkommen
+«das Unterscheidungszeichen der ausstellenden Vertragspartei. Die Unterscheidungszeichen von Nicht-EU-Staaten entsprechen den im Wiener Übereinkommen von 1968 über den Strassenverkehr50 und im Genfer Abkommen
 von 1949 über den Strassenverkehr definierten Unterscheidungszeichen.»
 
 2.4.3
@@ -2668,7 +2676,7 @@ folgt geändert:
 «Die Bauartgenehmigung von Kontrollgeräten (oder deren Komponenten)
 oder einer Fahrtschreiberkarte beruht auf:»
 
-49
+50
 
 SR 0.741.10
 
@@ -2678,7 +2686,7 @@ SR 0.741.10
 
 Arbeitnehmerschutz
 
-Anlage 250
+Anlage 251
 
 Prüfzeichen und Bauartgenehmigungsbögen
 
@@ -2820,6 +2828,11 @@ Monaco
 – 41
 
 Nachfolgende Nummern werden zugeteilt:
+
+51
+
+50
+
 i)
 
 Ländern, die Vertragspartei des Abkommens von 1958 über die Annahme
@@ -2831,12 +2844,7 @@ ii)
 
 Ländern, die Nichtvertragspartei des Abkommens von 1958 sind, in der
 chronologischen Reihenfolge der Ratifizierung oder des Beitritts zu diesem
-Abkommen
-und
-
-50
-
-50
+Abkommen; und
 
 Bereinigt gemäss Änd. vom 27. Febr. 2004/16. Juni 2006 (AS 2007 2209) und vom
 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010 (AS 2010 5727).
@@ -2846,9 +2854,9 @@ Europäisches Übereink.
 
 0.822.725.22
 
-aus einer Bauartgenehmigungsnummer, die der Nummer des für das Muster
-des Kontrollgeräts oder des Einlageblatts ausgestellten Bauartgenehmigungsbogens entspricht und an einer beliebigen Stelle in der Nähe des
-Rechtecks anzubringen ist.
+aus einer Bauartgenehmigungsnummer, die der Nummer des für das Muster des
+Kontrollgeräts oder des Einlageblatts ausgestellten Bauartgenehmigungsbogens entspricht und an einer beliebigen Stelle in der Nähe des Rechtecks
+anzubringen ist.
 Anmerkung: Um eine künftige Übereinstimmung zwischen den Ländernummern im
 Abkommen von 1958 und den im AETR-Abkommen festgelegten Nummern zu
 gewährleisten, sollte neu beitretenden Ländern in beiden Abkommen dieselbe
@@ -2955,7 +2963,7 @@ Nr. der Bauartgenehmigung
 
 Arbeitnehmerschutz
 
-Anlage 351
+Anlage 352
 
 Musterformulare
 Gemäss Artikel 12bis dieses Übereinkommens können die Verkehrsunternehmer die
@@ -3005,7 +3013,7 @@ wird (siehe beigefügte Formularvorlage).
 
 2. (Reserviert für ein eventuelles weiteres Formular)
 
-51
+52
 
 54
 
@@ -3102,7 +3110,7 @@ Nur ein Kästchen ankreuzen/Choose only one box.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 7. Oktober 201452
+Geltungsbereich am 7. Oktober 201453
 Vertragsstaaten
 
 Ratifikation
@@ -3287,7 +3295,7 @@ Schweiz
 4. Oktober
 2000
 
-52
+53
 
 56
 
@@ -3360,8 +3368,6 @@ Zypern
 18. August
 3. März
 
-*
-
 1992
 1993
 1991
@@ -3376,7 +3382,7 @@ Zypern
 1978
 2004
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
