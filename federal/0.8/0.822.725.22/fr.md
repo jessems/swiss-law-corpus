@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Accord européen du 1<sup>er</sup> juillet 1970 relatif au travail des équipages des véhicules effectuant des transports internationaux par route (AETR) (avec annexe)"
 short: "AETR"
 lang: "fr"
-version: "2014-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20141007/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20141007-fr-pdf-a.pdf"
+version: "2016-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20160705/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20160705-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,9 +23,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification déposé par la Suisse le 7 avril 2000
 Entré en vigueur pour la Suisse le 4 octobre 2000
 
-(Etat le 7
-
-octobre 2014)
+(Etat le 5 juillet 2016)
 
 Les Parties contractantes,
 désireuses de favoriser le développement et l’amélioration des transports internationaux par route de voyageurs et de marchandises,
@@ -128,12 +126,12 @@ d’un véhicule transportant des personnes et qui est notamment chargé
 de délivrer ou de contrôler les billets ou d’autres documents donnant
 droit aux passagers de voyager dans le véhicule;
 
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
+20 sept. 2010 (RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
+20 sept. 2010 (RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
+20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
 par route. Ac. européen
@@ -177,16 +175,16 @@ considérés comme une «autre tâche»;
 8
 9
 
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
-Introduite par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
 20 sept. 2010 (RO 2010 5727).
-Introduite par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
-Introduite par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
-Introduite par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
+Introduite par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Introduite par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Introduite par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Introduite par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
 
 3
 
@@ -212,8 +210,9 @@ au moins deux conducteurs à bord du véhicule pour assurer la relève. Au
 cours de la première heure de conduite en équipage, la présence d’un autre
 ou d’autres conducteurs est facultative, mais elle est obligatoire pour le reste
 de la période à courir;
-w)15par «entreprise de transport», toute personne physique ou morale, toute association ou tout groupe de personnes sans personnalité juridique, à but lucratif
-ou non, ou tout organisme public doté de la personnalité juridique ou dépendant d’une autorité dotée de la personnalité juridique qui effectue des transports par route, pour compte d’autrui ou pour compte propre;
+w)15 par «entreprise de transport», toute personne physique ou morale, toute association ou tout groupe de personnes sans personnalité juridique, à but lucratif ou non, ou tout organisme public doté de la personnalité juridique ou
+dépendant d’une autorité dotée de la personnalité juridique qui effectue des
+transports par route, pour compte d’autrui ou pour compte propre;
 Art. 216
 
 Champ d’application
@@ -231,20 +230,20 @@ transport international par route effectué par tout véhicule immatriculé sur 
 
 4
 
-Introduite par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
+Introduite par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Introduite par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Introduite par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Introduite par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Introduite par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Introduite par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
 20 sept. 2010 (RO 2010 5727).
-Introduite par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
-Introduite par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
-Introduite par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
-Introduite par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
-Introduite par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
 par route. Ac. européen
@@ -327,17 +326,21 @@ celles qui sont prévues par les art. 5 à 10 du présent Accord.
 
 Protection des travailleurs
 
-2.17a) Toutefois, toute Partie contractante pourra, dans le cas d’un véhicule immatriculé dans un État non Partie contractante au présent Accord, n’exiger, au
+2. a)
+
+Toutefois, toute Partie contractante pourra, dans le cas d’un véhicule immatriculé dans un État non Partie contractante au présent Accord, n’exiger, au
 lieu de l’appareil de contrôle conforme aux spécifications de l’annexe au
 présent Accord, que des feuilles d’enregistrement quotidien remplies à la
 main par chaque membre d’équipage pour la période de temps écoulée à partir de son entrée sur le territoire de la première Partie contractante.
-b)
 
-Art. 4
+b)
 
 A cette fin, chaque membre d’équipage inscrira, sur sa feuille d’enregistrement, les indications se rapportant à ses périodes d’activités professionnelles
 et de repos, en utilisant les symboles graphiques appropriés tels que définis à
-l’art. 12 de l’Annexe au présent Accord.
+l’art. 12 de l’Annexe au présent Accord.17
+
+Art. 4
+
 Principes généraux
 
 Chaque Partie contractante peut appliquer des minima plus élevés ou des maxima
@@ -371,8 +374,8 @@ rayon de 50 kilomètres autour du point d’attache habituel du véhicule doiven
 
 6
 
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
+20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
 par route. Ac. européen
@@ -420,17 +423,18 @@ Art. 7
 
 Interruptions
 
-1.19 Après une durée de conduite de quatre heures et demie, un conducteur doit
-observer une pause ininterrompue d’au moins 45 minutes, à moins qu’il ne prenne
-un temps de repos.
+1. Après une durée de conduite de quatre heures et demie, un conducteur doit observer une pause ininterrompue d’au moins 45 minutes, à moins qu’il ne prenne un
+temps de repos.19
+2. Cette interruption, au sens de l’art. 1 (n) du présent Accord, peut être remplacée
+par une interruption de 15 minutes suivie d’une interruption d’au moins 30 minutes,
 
 18
 19
 
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
+20 sept. 2010 (RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
+20 sept. 2010 (RO 2010 5727).
 
 7
 
@@ -438,14 +442,11 @@ le 20 sept. 2010 (RO 2010 5727).
 
 Protection des travailleurs
 
-2.20 Cette interruption, au sens de l’art. 1 (n) du présent Accord, peut être remplacée
-par une interruption de 15 minutes suivie d’une interruption d’au moins 30 minutes,
 chacune intercalée dans le temps de conduite ou prise immédiatement après, de
-manière à respecter les dispositions du par. 1.
-3.21 Aux fins du présent article, le temps d’attente et le temps non consacré à la
-conduite passée dans un véhicule en marche, un ferry-boat ou un train ne sont pas
+manière à respecter les dispositions du par. 1.20
+3. Aux fins du présent article, le temps d’attente et le temps non consacré à la conduite passée dans un véhicule en marche, un ferry-boat ou un train ne sont pas
 considérés comme d’autres travaux, au sens de l’art. 1 (q) du présent Accord, et
-pourront être qualifiés «d’interruptions».
+pourront être qualifiés «d’interruptions».21
 4. Les interruptions observées au titre du présent article ne peuvent être considérées
 comme repos journaliers.
 Art. 822
@@ -469,32 +470,32 @@ hebdomadaire normal ou un temps de repos hebdomadaire réduit.
 5. Un conducteur ne peut pas prendre plus de trois temps de repos journaliers réduits entre deux temps de repos hebdomadaires.
 6. a)
 
+Au cours de deux semaines consécutives, un conducteur prend au moins:
+i) Deux temps de repos hebdomadaire normaux, ou
+ii) Un temps de repos hebdomadaire normal et un temps de repos hebdomadaire réduit d’au moins vingt-quatre heures. Toutefois, la réduction
+est compensée par une période de repos équivalente prise en bloc avant
+la fin de la troisième semaine suivant la semaine en question.
+Un temps de repos hebdomadaire commence au plus tard à la fin de
+six périodes de vingt-quatre heures à compter du temps de repos hebdomadaire précédent.
+
 20
 21
 22
 
 8
 
-Au cours de deux semaines consécutives, un conducteur prend au moins:
-i) Deux temps de repos hebdomadaire normaux, ou
-ii) Un temps de repos hebdomadaire normal et un temps de repos hebdomadaire réduit d’au moins vingt-quatre heures. Toutefois, la réduction
-est compensée par une période de repos équivalente prise en bloc avant
-la fin de la troisième semaine suivant la semaine en question.
-
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
+20 sept. 2010 (RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
+20 sept. 2010 (RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
+20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
 par route. Ac. européen
 
 0.822.725.22
 
-Un temps de repos hebdomadaire commence au plus tard à la fin de
-six périodes de vingt-quatre heures à compter du temps de repos hebdomadaire précédent.
 b)
 
 Par dérogation au par. 6 a), un conducteur effectuant un seul service de
@@ -528,10 +529,11 @@ repos hebdomadaire réduits, pris hors du point d’attache, peuvent être pris 
 véhicule, à condition que ledit véhicule soit équipé, pour chaque conducteur, d’un
 matériel de couchage convenable comme prévu par le constructeur lors de la conception du véhicule, et qu’il soit à l’arrêt.
 9. Un temps de repos hebdomadaire à cheval sur deux semaines peut être comptabilisé dans l’une ou l’autre semaine, mais pas dans les deux.
+
 9
 
 0.822.725.22
-Art. 8bis23
+Art. 8bis 23
 
 Protection des travailleurs
 
@@ -574,17 +576,17 @@ d’atteindre un point d’arrêt approprié, le conducteur peut déroger au pr�
 dans la mesure nécessaire pour assurer la sécurité des personnes, du véhicule ou de
 son chargement. Le conducteur doit mentionner le genre et le motif de la dérogation
 sur la feuille d’enregistrement ou sur une sortie imprimée de l’appareil de contrôle
-ou dans le registre de service, au plus tard à son arrivée au point d’arrêt approprié. 24
+ou dans le registre de service, au plus tard à son arrivée au point d’arrêt approprié.24
 
 23
 24
 
 10
 
-Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
-Nouvelle teneur de la dernière phrase selon la modification du 20 sept. 2010, en vigueur
-pour la Suisse depuis le 20 sept. 2010 (RO 2010 5727).
+Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Nouvelle teneur de la dernière phrase selon la mod. du 20 sept. 2010 , en vigueur pour la
+Suisse depuis le 20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
 par route. Ac. européen
@@ -608,8 +610,8 @@ Art. 11
 
 Contrôles effectués par l’entreprise
 
-1.26 L’entreprise doit organiser le service de transport routier et donner des instructions appropriées aux membres de l’équipage de telle façon que ces derniers puissent
-se conformer aux dispositions du présent Accord.
+1. L’entreprise doit organiser le service de transport routier et donner des instructions appropriées aux membres de l’équipage de telle façon que ces derniers puissent
+se conformer aux dispositions du présent Accord.26
 2. Elle doit surveiller régulièrement les périodes de conduite et des autres travaux,
 ainsi que les heures de repos, en se servant de tous les documents dont elle dispose,
 par exemple les livrets individuels de contrôle. Si elle constate des infractions au
@@ -618,14 +620,14 @@ qu’elles ne se reproduisent, par exemple en modifiant les horaires et les itin
 3. Il est interdit de rémunérer, même par l’octroi de primes ou de majorations de
 salaire, les conducteurs salariés en fonction des distances parcourues et/ou du volume des marchandises transportées, à moins que ces rémunérations ne soient pas de
 nature à compromettre la sécurité routière ou à inciter à commettre des infractions au
-présent accord. 27
-4.28 Une entreprise de transport est tenue pour responsable des infractions commises
+présent accord.27
+4. Une entreprise de transport est tenue pour responsable des infractions commises
 par des conducteurs de l’entreprise, même si l’infraction a été commise sur le territoire d’un autre Partie contractante ou d’un pays non Partie contractante.
 Sans préjudice du droit des Parties contractantes de tenir les entreprises de transport
 pour pleinement responsables, les Parties contractantes peuvent lier cette responsabilité au non-respect par l’entreprise des par. 1 et 2. Les Parties contractantes peuvent
 prendre en considération tout élément de preuve établissant que l’entreprise de
 transport ne peut pas raisonnablement être tenue pour responsable de l’infraction
-commise.
+commise.28
 25
 26
 27
@@ -633,12 +635,12 @@ commise.
 
 Nouvelle teneur selon les mod. des 27 fév. 2004/16 juin 2006, en vigueur depuis le
 16 juin 2006 (RO 2007 2209).
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
-Dernière partie de phrase introduite par la modification du 20 sept. 2010, en vigueur pour
-la Suisse depuis le 20 sept. 2010 (RO 2010 5727).
-Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
 20 sept. 2010 (RO 2010 5727).
+Dernière partie de phrase introduite par la mod. du 20 sept. 2010 , en vigueur pour la
+Suisse depuis le 20 sept. 2010 (RO 2010 5727).
+Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
 
 11
 
@@ -646,9 +648,9 @@ Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
 
 Protection des travailleurs
 
-5.29 Les entreprises, expéditeurs, chargeurs, tour opérateurs, commissionnaires de
+5. Les entreprises, expéditeurs, chargeurs, tour opérateurs, commissionnaires de
 transport, sous-traitants et agences employant des conducteurs veillent à ce que les
-horaires de transport convenus par contrat soient conformes au présent Accord.
+horaires de transport convenus par contrat soient conformes au présent Accord.29
 Art. 1230
 
 Mesures pour assurer l’application de l’Accord
@@ -657,7 +659,9 @@ Mesures pour assurer l’application de l’Accord
 assuré le respect des dispositions du présent Accord, en particulier par des contrôles
 d’un niveau adéquat effectués sur les routes et dans les locaux des entreprises couvrant annuellement une part importante et représentative des conducteurs, des entreprises et des véhicules de toutes les catégories de transport entrant dans le champ
 d’application du présent Accord.
-a)31 Les administrations compétentes des Parties contractantes doivent organiser
+a)
+
+Les administrations compétentes des Parties contractantes doivent organiser
 les contrôles de manière à ce que:
 i) au cours d’une année civile, 1 % au moins des jours de travail effectués
 par les conducteurs de véhicules auxquels s’applique le présent Accord
@@ -665,13 +669,16 @@ soit contrôlé; à partir du 1er janvier 2010, ce pourcentage sera d’au
 moins 2 % et à partir du 1er janvier 2012 d’au moins 3 %;
 ii) au moins 15 % du nombre total des jours ouvrés contrôlés le sont sur la
 route et au moins 25 % dans les locaux des entreprises. A partir du
-1er janvier 2010 au moins 30 % du nombre total des jours ouvrés contrôlés le seront sur la route et au moins 50 % dans les locaux des entreprises.
-b)32 Les contrôles effectués sur les routes doivent porter sur les éléments suivants:
+1er janvier 2010 au moins 30 % du nombre total des jours ouvrés contrôlés le seront sur la route et au moins 50 % dans les locaux des entreprises.31
+
+b)
+
+Les contrôles effectués sur les routes doivent porter sur les éléments suivants:
 i) les temps de conduite journaliers et hebdomadaires, les interruptions et
 les temps de repos journaliers et hebdomadaires;
 ii) les feuilles d’enregistrement des jours précédents, qui doivent se trouver à bord du véhicule, et/ou les données mémorisées pour la même période dans la carte du conducteur et/ou dans la mémoire de l’appareil de
 contrôle et/ou sur les sorties imprimées, le cas échéant;
-iii) le fonctionnement correct de l’appareil de contrôle.
+iii) le fonctionnement correct de l’appareil de contrôle.32
 Ces contrôles sont effectués sans discrimination des véhicules, des entreprises et des conducteurs résidents ou non résidents, et quelque soit le point
 de départ et d’arrivée du trajet ou le type de tachygraphe.
 
@@ -682,21 +689,23 @@ de départ et d’arrivée du trajet ou le type de tachygraphe.
 
 12
 
-Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
+Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
 Nouvelle teneur selon les mod. des 27 fév. 2004/16 juin 2006 en vigueur depuis le
 16 juin 2006 (RO 2007 2209).
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
+20 sept. 2010 (RO 2010 5727).
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
+20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
 par route. Ac. européen
 
+c)
+
 0.822.725.22
 
-c)33 Les éléments à contrôler dans les locaux des entreprises, outre les éléments
+Les éléments à contrôler dans les locaux des entreprises, outre les éléments
 soumis aux contrôles sur route et le respect des dispositions du par. 2 de
 l’art. 11 de l’annexe, doivent porter sur:
 i) les temps de repos hebdomadaires et les temps de conduite entre ces périodes de repos;
@@ -704,7 +713,8 @@ ii) la limitation sur deux semaines des heures de conduite;
 iii) la compensation pour la réduction des temps de repos hebdomadaires
 en application du par. 6 de l’art. 8;
 iv) l’utilisation des feuilles d’enregistrement et/ou des données et des copies papier provenant de l’unité embarquée et de la carte du conducteur
-et/ou l’organisation du temps de travail des conducteurs.
+et/ou l’organisation du temps de travail des conducteurs.33
+
 2. Dans le cadre d’une assistance mutuelle, les autorités compétentes des Parties
 contractantes se communiquent régulièrement toutes les informations disponibles
 concernant:
@@ -731,17 +741,17 @@ routes.
 5. Tous les deux ans, la Commission Economique pour l’Europe des Nations Unies
 publie un rapport sur l’application, par les Parties contractantes, du par. 1 du présent
 article.
-6.34a) Toute Partie contractante permet aux autorités compétentes d’infliger une
+6. a)
+
+33
+
+Toute Partie contractante permet aux autorités compétentes d’infliger une
 sanction à un conducteur pour une infraction au présent Accord constatée sur
 son territoire et n’ayant pas déjà donné lieu à sanction, même si l’infraction
 a été commise sur le territoire d’une autre Partie contractante ou d’un pays
 non Partie contractante.
-33
-34
 
-Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
-le 20 sept. 2010 (RO 2010 5727).
-Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
+Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le
 20 sept. 2010 (RO 2010 5727).
 
 13
@@ -755,20 +765,21 @@ Toute Partie contractante permet aux autorités compétentes d’infliger une
 sanction à une entreprise pour une infraction au présent Accord constatée sur
 son territoire et n’ayant pas déjà donné lieu à sanction, même si l’infraction
 a été commise sur le territoire d’une autre Partie contractante ou d’un pays
-non Partie contractante.
+non Partie contractante.34
 
 A titre d’exception, lorsqu’il est constaté une infraction qui a été commise par une
 entreprise sise dans une autre Partie contractante ou dans un pays non Partie contractante, la sanction sera infligée conformément à la procédure prévue dans l’accord
 bilatéral de transport routier conclu entre les Parties en cause.
 Les Parties contractantes examineront, à compter de 2011, l’éventualité de supprimer l’exception prévue au par. 6 b), à condition qu’elles le souhaitent toutes.
-7.35 Lorsqu’une Partie contractante ouvre une procédure ou inflige une sanction
-pour une infraction donnée, elle en fournit la preuve par écrit en bonne et due forme
-au conducteur.
-8.36 Les Parties contractantes veillent à ce qu’un système de sanctions proportionnées, qui peut inclure des sanctions financières, soit mis en place en cas d’infraction
-au présent Accord par des entreprises ou des expéditeurs associés, chargeurs, tour
+7. Lorsqu’une Partie contractante ouvre une procédure ou inflige une sanction pour
+une infraction donnée, elle en fournit la preuve par écrit en bonne et due forme au
+conducteur.35
+8. Les Parties contractantes veillent à ce qu’un système de sanctions proportionnées,
+qui peut inclure des sanctions financières, soit mis en place en cas d’infraction au
+présent Accord par des entreprises ou des expéditeurs associés, chargeurs, tour
 opérateurs, commissionnaires de transport, sous-traitants et agences employant des
-conducteurs qui leur sont associés.
-Art. 12bis37
+conducteurs qui leur sont associés.36
+Art. 12bis 37
 
 Modèles de formulaire type
 
@@ -784,19 +795,21 @@ d’une autre Partie contractante ou d’un pays tiers. A cette fin, elles devro
 sur le formulaire de manière totalement séparée des données définies pour la circulation internationale.
 4. Ces formulaires devront être acceptés en cas de présentation lors d’un contrôle
 routier effectué sur le territoire des Parties contractantes au présent Accord.
-
+34
 35
 36
 37
 
 14
 
-Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
-Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
-Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
+Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
 par route. Ac. européen
@@ -855,7 +868,7 @@ Nouvelle teneur selon les mod. des 27 fév. 2004/16 juin 2006, en vigueur depuis
 15
 
 0.822.725.22
-Art. 13bis39
+Art. 13bis 39
 
 Protection des travailleurs
 
@@ -869,8 +882,9 @@ Dispositions finales
 
 1. Le présent Accord est ouvert à la signature jusqu’au 31 mars 1971 et, après cette
 date, à l’adhésion des Etats membres de la Commission économique pour l’Europe
-et des Etats admis à la Commission à titre consultatif conformément au par. 8 du
-mandat de cette Commission.
+et des Etats admis à la Commission à titre consultatif conformément au par. 8 ou 11
+du mandat de cette Commission. L’adhésion en vertu du par. 11 du mandat de la
+Commission doit être réservée aux Etats suivants: Algérie, Jordanie, Maroc et Tunisie.40
 2. Le présent Accord sera ratifié.
 3. Les instruments de ratification ou d’adhésion seront déposés auprès du Secrétaire
 général de l’Organisation des Nations Unies.
@@ -889,21 +903,23 @@ Le présent Accord cessera de produire ses effets si, après son entrée en vigu
 nombre des Parties contractantes est inférieur à trois pendant une période quelconque de douze mois consécutifs.
 Art. 17
 1. Tout Etat pourra, lorsqu’il signera le présent Accord ou lors du dépôt de son instrument de ratification ou d’adhésion ou à tout moment ultérieur, déclarer, par notification adressée au Secrétaire général de l’Organisation des Nations Unies, que la
-validité du présent Accord sera étendue à tout ou partie des territoires qu’il représente sur le plan international. Le présent Accord s’appliquera au territoire ou aux
-territoires mentionnés dans la notification à dater du cent quatre-vingtième jour
-
 39
+40
 
 16
 
-Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
+Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+Nouvelle teneur selon la mod. du 5 avr. 2016, en vigueur pour la Suisse depuis le
+5 juil. 2016 (RO 2016 1503).
 
 Travail des équipages des véhicules effectuant des transports internationaux
 par route. Ac. européen
 
 0.822.725.22
 
+validité du présent Accord sera étendue à tout ou partie des territoires qu’il représente sur le plan international. Le présent Accord s’appliquera au territoire ou aux
+territoires mentionnés dans la notification à dater du cent quatre-vingtième jour
 après réception de cette notification par le Secrétaire général ou, si à ce jour le présent Accord n’est pas encore entré en vigueur, à dater de son entrée en vigueur.
 2. Tout Etat qui aura fait, conformément au paragraphe précédent, une déclaration
 ayant pour effet de rendre le présent Accord applicable à un territoire qu’il représente sur le plan international pourra, conformément à l’art. 15 du présent Accord,
@@ -935,14 +951,14 @@ compte de l’opposition des Etats dont l’adhésion ou la ratification serait 
 en vertu du présent paragraphe, du fait des réserves qu’ils auraient formulées.
 3. Toute Partie contractante dont la réserve aura été adoptée dans le Protocole de
 signature du présent Accord ou qui aura formulé une réserve conformément au
-par. 1 du présent article ou fait une réserve qui aura été acceptée conformément au
-par. 2 du présent article pourra, à tout moment, lever cette réserve par une notification adressée au Secrétaire général.
 17
 
 0.822.725.22
 
 Protection des travailleurs
 
+par. 1 du présent article ou fait une réserve qui aura été acceptée conformément au
+par. 2 du présent article pourra, à tout moment, lever cette réserve par une notification adressée au Secrétaire général.
 Art. 20
 1. Après que le présent Accord aura été en vigueur pendant trois ans, toute Partie
 contractante pourra, par notification adressée au Secrétaire général de l’Organisation
@@ -975,9 +991,6 @@ elle pourra, pendant un délai de neuf mois à partir de l’expiration du déla
 mois prévu pour la communication, présenter une objection à l’amendement proposé.
 4. Si une objection est formulée au projet d’amendement dans les conditions prévues aux par. 2 et 3 du présent article, l’amendement sera considéré comme n’ayant
 pas été accepté et sera sans effet.
-5. Si aucune objection n’a été formulée au projet d’amendement dans les conditions
-prévues aux par. 2 et 3 du présent article, l’amendement sera réputé accepté à la date
-suivante:
 
 18
 
@@ -986,6 +999,9 @@ par route. Ac. européen
 
 0.822.725.22
 
+5. Si aucune objection n’a été formulée au projet d’amendement dans les conditions
+prévues aux par. 2 et 3 du présent article, l’amendement sera réputé accepté à la date
+suivante:
 a)
 
 lorsqu’aucune Partie contractante n’a adressé de communication en application du par. 2b) du présent article, à l’expiration du délai de six mois visé à
@@ -1008,7 +1024,7 @@ accepté, le secrétariat du Groupe de travail des transports routiers de la Com
 économique pour l’Europe notifiera le plus tôt possible l’amendement
 proposé au nouvel Etat partie. Ce dernier peut faire part de son objection éventuelle
 au Secrétaire général avant l’expiration du délai de six mois à compter de la date de
-circulation de la communication d’amendement originale à toutes les Parties contractantes.40
+circulation de la communication d’amendement originale à toutes les Parties contractantes.41
 6. Tout amendement réputé accepté entrera en vigueur trois mois après la date à
 laquelle il aura été réputé accepté.
 7. Le Secrétaire général adressera le plus tôt possible à toutes les Parties contractantes une notification pour leur faire savoir si une objection a été formulée contre le
@@ -1020,9 +1036,7 @@ adressé une telle communication, il notifiera ultérieurement à toutes les Par
 article, l’annexe au présent Accord pourra être modifiée par accord entre les administrations compétentes de toutes les Parties contractantes; si l’administration compétente d’une Partie contractante a déclaré que son droit national l’oblige à subordonner son accord à l’obtention d’une autorisation spéciale à cet effet ou à
 l’approbation d’un organe législatif, le consentement de l’administration compétente
 de la Partie contractante en cause à la modification de l’annexe ne sera considéré
-comme donné qu’au moment où cette administration compétente aura déclaré au
-Secrétaire général que les autorisations ou les approbations requises ont été obtenues. L’accord entre les administrations compétentes fixera la date d’entrée en vigueur de l’annexe modifiée et pourra prévoir que, pendant une période transitoire,
-40
+41
 
 Introduit par les mod. des 27 fév. 2004/16 juin 2006, en vigueur depuis le 16 juin 2006
 (RO 2007 2209).
@@ -1033,6 +1047,8 @@ Introduit par les mod. des 27 fév. 2004/16 juin 2006, en vigueur depuis le 16 j
 
 Protection des travailleurs
 
+comme donné qu’au moment où cette administration compétente aura déclaré au
+Secrétaire général que les autorisations ou les approbations requises ont été obtenues. L’accord entre les administrations compétentes fixera la date d’entrée en vigueur de l’annexe modifiée et pourra prévoir que, pendant une période transitoire,
 l’ancienne annexe restera en vigueur, en tout ou partie, simultanément avec l’annexe
 modifiée.
 Art. 22
@@ -1052,10 +1068,10 @@ notification d’un projet d’amendement et le moment où il aura été réput�
 secrétariat du Groupe de travail des transports routiers de la Commission économique pour l’Europe notifiera le plus tôt possible l’amendement proposé au nouvel
 Etat partie. Ce dernier peut faire part de son objection éventuelle au Secrétaire
 général avant l’expiration du délai de six mois à compter de la date de circulation de
-la communication d’amendement originale à toutes les Parties contractantes.41
+la communication d’amendement originale à toutes les Parties contractantes.42
 5. Tout amendement accepté sera communiqué par le Secrétaire général à toutes les
 Parties contractantes et entrera en vigueur trois mois après la date de cette notification.
-Art. 22bis42
+Art. 22bis 43
 
 Procédure d’amendement de l’Appendice 1B
 
@@ -1064,11 +1080,8 @@ définie dans le présent article.
 2. Toute proposition d’amendement aux articles introductifs de l’appendice 1B sera
 adoptée par le Groupe de travail des transports routiers de la Commission économique pour l’Europe à la majorité des Parties contractantes présentes et votantes.
 L’amendement ainsi adopté sera transmis par le secrétariat du Groupe de travail
-précité au Secrétaire général pour notification à toutes les Parties contractantes. Il
-entrera en vigueur trois mois après la date de sa notification aux Parties contractantes.
-
-41
 42
+43
 
 20
 
@@ -1082,7 +1095,9 @@ par route. Ac. européen
 
 0.822.725.22
 
-3. L’appendice 1B, adaptation au présent Accord de l’annexe 1B43 du Règlement
+précité au Secrétaire général pour notification à toutes les Parties contractantes. Il
+entrera en vigueur trois mois après la date de sa notification aux Parties contractantes.
+3. L’appendice 1B, adaptation au présent Accord de l’annexe 1B44 du Règlement
 (CEE) 3821/85 visé à l’art. 10 du présent Accord, dépendant directement des évolutions introduites dans cette annexe 1B par les instances de l’Union européenne, tout
 amendement apporté à cette annexe sera applicable à l’appendice 1B dans les conditions suivantes:
 –
@@ -1105,7 +1120,7 @@ appendice ne pourront entrer en vigueur avant ceux relatifs à l’annexe. Lorsq
 dans ce cadre, les amendements à l’appendice 1B sont présentés en même temps que
 ceux afférents à l’annexe, leur date d’entrée en vigueur sera déterminée par celle
 résultant de la procédure mise en œuvre en application de l’art. 21.
-Art. 22ter44
+Art. 22ter 45
 
 Procédure d’amendement de l’appendice 3
 
@@ -1118,19 +1133,16 @@ acceptée si elle est adoptée à la majorité des Parties contractantes présen
 Le secrétariat de la Commission économique pour l’Europe des Nations Unies
 informera officiellement les autorités compétentes de toutes les Parties contractantes
 à l’Accord de l’adoption de ces amendements et, concomitamment, communiquera
-cette information au Secrétaire général en l’accompagnant d’une copie du texte y
-afférent.
-3. Tout formulaire type ainsi adopté pourra être utilisé trois mois après la date de la
-communication de l’information aux Parties contractantes à l’Accord.
-43
 
 44
+
+45
 
 Modifiée en dernier lieu par les R de la Commission (CE) no 1360/2002 du 13 juin 2002
 (JO L 207 du 5 août 2002, corrigendum JO L 77 du 13 mars 2004) et no 432/2004 du
 5 mars 2004 (JO L 71 du 10 mars 2004)
-Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
+Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
 
 21
 
@@ -1138,6 +1150,10 @@ Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
 
 Protection des travailleurs
 
+cette information au Secrétaire général en l’accompagnant d’une copie du texte y
+afférent.
+3. Tout formulaire type ainsi adopté pourra être utilisé trois mois après la date de la
+communication de l’information aux Parties contractantes à l’Accord.
 Art. 23
 Outre les notifications prévues aux art. 20 et 21 du présent Accord, le Secrétaire général de l’Organisation des Nations Unies notifiera aux Etats visés au par. 1 de
 l’art. 14 du présent Accord:
@@ -1190,7 +1206,7 @@ par route. Ac. européen
 
 0.822.725.22
 
-Annexe45
+Annexe46
 
 Appareil de contrôle
 Dispositions générales
@@ -1222,10 +1238,10 @@ Les Parties contractantes attribuent au demandeur une marque d’homologation
 conforme au modèle établi à l’appendice 2 pour chaque modèle d’appareil de contrôle ou de feuille d’enregistrement ou de carte à mémoire qu’elles homologuent en
 vertu de l’art. 2.
 
-45
+46
 
 Nouvelle teneur selon les mod. des 27 fév. 2004/16 juin 2006 (RO 2007 2209). Mise à
-jour selon la mod. du 20 sept. 2010, en vigueur pour la Suisse depuis le 20 sept. 2010
+jour selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
 (RO 2010 5727).
 
 23
@@ -1370,14 +1386,15 @@ b)
 Toute entreprise de transport exploitant des véhicules équipés d’un appareil
 de contrôle conforme à l’Appendice 1B de la présente annexe et entrant dans
 le champ d’application du présent Accord:
-i) Veille à ce que toutes les données soient téléchargées à partir de l’unité
+i) veille à ce que toutes les données soient téléchargées à partir de l’unité
 embarquée et de la carte de conducteur aussi régulièrement que l’exige
 la Partie contractante et que les données pertinentes soient téléchargées
 plus fréquemment pour faire en sorte que toutes les activités effectuées
 par ou pour cette entreprise soient téléchargées;
-ii) Veille à ce que toutes les données téléchargées à partir de l’unité embarquée et de la carte de conducteur soient conservées au moins
-12 mois après l’enregistrement et qu’au cas où un agent de contrôle en
-ferait la demande ces données soient consultables, directement ou à distance, dans les locaux de l’entreprise;
+ii) veille à ce que toutes les données téléchargées à partir de l’unité embarquée et de la carte de conducteur soient conservées au moins 12 mois
+après l’enregistrement et qu’au cas où un agent de contrôle en ferait la
+demande ces données soient consultables, directement ou à distance,
+dans les locaux de l’entreprise;
 
 Aux fins du présent paragraphe, le terme «téléchargées» est interprété conformément
 à la définition figurant au point s) du chapitre I de l’Appendice 1B.
@@ -1389,20 +1406,20 @@ présent Accord ayant sa résidence normale sur son territoire soit détenteur d
 de conducteur:
 a)
 
-Aux fins du présent Accord, on entend par résidence normale le lieu où une
+aux fins du présent Accord, on entend par résidence normale le lieu où une
 personne demeure habituellement, c’est-à-dire pendant au moins 185 jours
 par année civile, en raison d’attaches personnelles et professionnelles ou,
 dans le cas d’une personne sans attaches professionnelles, en raison
 d’attaches personnelles, révélant des liens étroits entre celle-ci et l’endroit où
 elle habite;
-Toutefois, la résidence normale d’une personne dont les attaches professionnelles sont situées dans un lieu différent de celui de ses attaches personnelles, et qui, de ce fait, est amenée à séjourner alternativement dans les
+toutefois, la résidence normale d’une personne dont les attaches professionnelles sont situées dans un lieu différent de celui de ses attaches personnelles, et qui, de ce fait, est amenée à séjourner alternativement dans les
 lieux différents situés dans deux ou plusieurs Parties contractantes, est censée se trouver au lieu de ses attaches personnelles, à condition qu’elle y retourne régulièrement. Cette dernière condition n’est pas requise lorsque la
 personne effectue un séjour dans une Partie contractante pour l’exécution
 d’une mission d’une durée déterminée;
 
 b)
 
-Les conducteurs apportent la preuve du lieu de leur résidence normale, par
+les conducteurs apportent la preuve du lieu de leur résidence normale, par
 tous moyens, notamment par leur carte d’identité, ou par tout autre document valable;
 
 27
@@ -1413,13 +1430,13 @@ Protection des travailleurs
 
 c)
 
-Dans le cas où les autorités compétentes de la Partie contractante de délivrance de la carte de conducteur ont des doutes sur la validité de la déclaration de la résidence normale effectuée conformément au point b), ou aux fins
+dans le cas où les autorités compétentes de la Partie contractante de délivrance de la carte de conducteur ont des doutes sur la validité de la déclaration de la résidence normale effectuée conformément au point b), ou aux fins
 de certains contrôles spécifiques, elles peuvent demander des éléments
 d’information ou des preuves supplémentaires;
 
 d)
 
-Les autorités compétentes de la Partie contractante de délivrance s’assurent,
+les autorités compétentes de la Partie contractante de délivrance s’assurent,
 autant que faire se peut, que le demandeur n’est pas déjà titulaire d’une carte
 de conducteur en cours de validité.
 
@@ -1427,17 +1444,18 @@ de conducteur en cours de validité.
 
 L’autorité compétente de la Partie contractante personnalise la carte de
 conducteur conformément aux dispositions de l’appendice 1B;
-La durée de validité administrative de la carte de conducteur ne peut dépasser cinq ans;
-Le conducteur ne peut être titulaire que d’une seule carte en cours de validité. Il n’est autorisé à utiliser que sa propre carte personnalisée. Il ne doit pas
-utiliser de carte défectueuse ou dont la validité a expiré;
-Lorsqu’une nouvelle carte est délivrée au conducteur en remplacement de
+la durée de validité administrative de la carte de conducteur ne peut dépasser
+cinq ans;
+le conducteur ne peut être titulaire que d’une seule carte en cours de validité.
+Il n’est autorisé à utiliser que sa propre carte personnalisée. Il ne doit pas utiliser de carte défectueuse ou dont la validité a expiré;
+lorsqu’une nouvelle carte est délivrée au conducteur en remplacement de
 l’ancienne, la nouvelle carte porte le même numéro de série de carte de conducteur, mais l’indice est majoré d’une unité. L’autorité délivrant la carte
 tient un registre des cartes délivrées, volées, perdues ou défectueuses durant
 une période correspondant au moins à la durée de validité;
-En cas d’endommagement, de mauvais fonctionnement, de perte ou de vol
-de la carte de conducteur, l’autorité fournit une carte de remplacement dans
-un délai de cinq jours ouvrables suivant la réception d’une demande circonstanciée à cet effet;
-En cas de demande de renouvellement d’une carte dont la date de validité
+en cas d’endommagement, de mauvais fonctionnement, de perte ou de vol de
+la carte de conducteur, l’autorité fournit une carte de remplacement dans un
+délai de cinq jours ouvrables suivant la réception d’une demande circonstanciée à cet effet;
+en cas de demande de renouvellement d’une carte dont la date de validité
 arrive à expiration, l’autorité fournit une nouvelle carte avant la date
 d’échéance pour autant que cette demande lui ait été adressée dans les délais
 prévus à l’art. 12, par. 1, al. 4;
@@ -1446,11 +1464,11 @@ prévus à l’art. 12, par. 1, al. 4;
 
 b)
 
-Les cartes de conducteur ne sont délivrées qu’aux demandeurs qui sont soumis aux dispositions du présent Accord;
+les cartes de conducteur ne sont délivrées qu’aux demandeurs qui sont soumis aux dispositions du présent Accord;
 
 c)
 
-La carte de conducteur est personnelle. Elle ne peut faire l’objet, pendant la
+la carte de conducteur est personnelle. Elle ne peut faire l’objet, pendant la
 durée de sa validité administrative, d’un retrait ou d’une suspension pour
 quelque motif que ce soit, sauf si l’autorité compétente d’une Partie contractante constate que la carte a été falsifiée, que le conducteur utilise une carte
 dont il n’est pas titulaire ou que la carte détenue a été obtenue sur la base de
@@ -1465,22 +1483,22 @@ d)
 
 0.822.725.22
 
-Les cartes de conducteur délivrées par les Parties contractantes sont mutuellement reconnues;
-Lorsque le titulaire d’une carte de conducteur en cours de validité délivrée
+les cartes de conducteur délivrées par les Parties contractantes sont mutuellement reconnues;
+lorsque le titulaire d’une carte de conducteur en cours de validité délivrée
 par une Partie contractante a fixé sa résidence normale dans une autre Partie
 contractante, il peut demander l’échange de sa carte contre une carte de conducteur équivalente; il appartient à la Partie contractante qui effectue
 l’échange de vérifier, au besoin, si la carte présentée est effectivement encore en cours de validité;
-Les Parties contractantes qui effectuent un échange renvoient l’ancienne
-carte aux autorités de la Partie contractante qui l’ont délivrée et indiquent les
-raisons de cette restitution;
+les Parties contractantes qui effectuent un échange renvoient l’ancienne carte
+aux autorités de la Partie contractante qui l’ont délivrée et indiquent les raisons de cette restitution;
 
 e)
 
-Lorsqu’une Partie contractante remplace ou échange une carte de conducteur, ce remplacement ou cet échange, ainsi que tout remplacement ou renouvellement ultérieur, est enregistré dans cette Partie contractante;
+lorsqu’une Partie contractante remplace ou échange une carte de conducteur,
+ce remplacement ou cet échange, ainsi que tout remplacement ou renouvellement ultérieur, est enregistré dans cette Partie contractante;
 
 f)
 
-Les Parties contractantes prennent toutes les mesures nécessaires pour éviter
+les Parties contractantes prennent toutes les mesures nécessaires pour éviter
 tout risque de falsification des cartes de conducteur.
 
 5. Les Parties contractantes veillent à ce que les données nécessaires au contrôle du
@@ -1526,7 +1544,7 @@ Lorsque, par suite de leur éloignement du véhicule, les conducteurs ne peuvent
 i) si le véhicule est équipé d’un appareil de contrôle conforme à
 l’appendice 1, inscrits sur la feuille d’enregistrement de façon lisible
 et sans souillures, manuellement, automatiquement ou par d’autres
-moyens; ou
+moyens, ou
 ii) si le véhicule est équipé d’un appareil de contrôle conforme à l’Appendice 1B, inscrits sur la carte de conducteur à l’aide de fonctions de saisie manuelles dont dispose l’appareil de contrôle;
 
 c)
@@ -1597,28 +1615,28 @@ visées au par. 3 second tiret, points b) et c) du présent article soient toute
 5. Chaque membre d’équipage doit porter sur la feuille d’enregistrement les indications suivantes:
 a)
 
-Ses nom et prénom au début d’utilisation de la feuille;
+ses nom et prénom au début d’utilisation de la feuille;
 
 b)
 
-La date et le lieu au début et à la fin d’utilisation de la feuille;
+la date et le lieu au début et à la fin d’utilisation de la feuille;
 
 c)
 
-Le numéro de la plaque d’immatriculation du véhicule auquel il est affecté
+le numéro de la plaque d’immatriculation du véhicule auquel il est affecté
 avant le premier voyage enregistré sur la feuille et ensuite, en cas de changement de véhicule, pendant l’utilisation de la feuille;
 
 d)
 
-Le relevé du compteur kilométrique:
-– Avant le premier voyage enregistré sur la feuille;
-– A la fin du dernier voyage enregistré sur la feuille;
-– En cas de changement de véhicule pendant la journée de service (compteur du véhicule auquel il a été affecté et compteur du véhicule auquel il
+le relevé du compteur kilométrique:
+– avant le premier voyage enregistré sur la feuille,
+– à la fin du dernier voyage enregistré sur la feuille,
+– en cas de changement de véhicule pendant la journée de service (compteur du véhicule auquel il a été affecté et compteur du véhicule auquel il
 va être affecté);
 
 e)
 
-Le cas échéant, l’heure du changement de véhicule.
+le cas échéant, l’heure du changement de véhicule.
 
 5bis. Le conducteur introduit dans l’appareil de contrôle conforme à l’appendice 1B
 le symbole du pays où il commence et celui du pays où il finit sa période de travail
@@ -1711,7 +1729,7 @@ Lorsqu’une carte de conducteur est détériorée, ne fonctionne pas, est perdu
 ou n’est pas en possession du conducteur, ce dernier doit:
 i) au début de son trajet, imprimer les données détaillées relatives au véhicule qu’il conduit et faire figurer sur cette sortie imprimée:
 – les données détaillées permettant d’identifier le conducteur (nom,
-numéro de carte de conducteur ou de permis de conduire), y compris sa signature;
+numéro de carte de conducteur ou de permis de conduire), y compris sa signature,
 – les périodes visées au par. 3, second tiret, points b), c) et d) de
 l’art. 12;
 ii) à la fin de son trajet, imprimer les informations concernant les périodes
@@ -2058,28 +2076,21 @@ i)
 
 sous le signe
 
-:
+: le temps de conduite;
 
 ii)
 
 sous le signe
 
-:
-
-tous les autres temps de travail;
+: tous les autres temps de travail;
 
 iii) sous le signe
-
-:
-
-le temps de disponibilité à savoir:
-
 –
 
 –
 –
 
-le temps de conduite;
+: le temps de disponibilité à savoir:
 
 le temps d’attente, c’est-à-dire la période pendant laquelle les conducteurs ne sont pas tenus de rester à leur poste de travail, sauf
 pour répondre à des appels éventuels afin d’entreprendre ou de reprendre la conduite ou de faire d’autres travaux;
@@ -2090,14 +2101,11 @@ le temps passé sur une couchette pendant la marche du véhicule;
 
 0.822.725.22
 
-iv) sous le signe
-
 Protection des travailleurs
 
-:
+iv) sous le signe
 
-les interruptions de conduite et les
-périodes de repos journalier.
+: les interruptions de conduite et les périodes de repos journalier.
 Chaque Partie contractante peut permettre pour les feuilles d’enregistrement utilisées sur les véhicules immatriculés sur son territoire, que
 les périodes de temps visées aux points ii) et iii) ci-dessus soient toutes
 enregistrées sous le signe
@@ -2511,17 +2519,17 @@ par route. Ac. européen
 
 0.822.725.22
 
-Appendice 1B46
+Appendice 1B47
 
-Dispositions relatives à la construction, l’essai, l’installation et
-le contrôle du matériel d’enregistrement numérique utilisé dans
-les transports routiers
+Dispositions relatives à la construction, l’essai, l’installation et le
+contrôle du matériel d’enregistrement numérique utilisé dans les
+transports routiers
 Art. 1
 
 Préambule
 
 1. Etant donné que le présent appendice est une adaptation de l’annexe 1B du Règlement (CEE) no 3821/85 du Conseil, en date du 20 décembre 1985, concernant
-l’appareil de contrôle dans le domaine des transports par route47, le contenu de cette
+l’appareil de contrôle dans le domaine des transports par route48, le contenu de cette
 annexe n’est pas reproduit dans l’AETR en raison de son volume et de son caractère
 très technique. Pour obtenir le texte officiel complet ainsi que ses amendements
 ultérieurs, les Parties contractantes devront se reporter au Journal officiel de l’Union
@@ -2554,8 +2562,8 @@ l’appareil de contrôle dans le domaine des transports par route.
 
 Aux fins de l’appendice 1B:
 
-46
 47
+48
 
 Introduit par les mod. des 27 fév. 2004/16 juin 2006, en vigueur depuis le 16 juin 2006
 (RO 2007 2209).
@@ -2591,15 +2599,13 @@ Appendice
 Remplacé par
 
 Règlement
-
-Accord ou AETR
-CEE-ONU
-
 Communauté
 2.2
 
 Appendice (1B)
 Sous-appendice
+Accord ou AETR
+CEE-ONU
 
 Les références aux textes juridiques figurant dans la colonne de gauche
 ci-dessous doivent être remplacées par celles figurant dans la colonne de
@@ -2612,25 +2618,23 @@ Textes juridiques relevant de la
 Commission économique pour
 l’Europe
 
-Règlement
-no 3820/85/CEE
+Règlement no 3820/85/CEE
 du Conseil
 
 AETR
 
-Directive
-no 92/23/CEE
+Directive no 92/23/CEE
 du Conseil
 
 Règlement CEE no 54
 
+Remplacé par
 Directive no 95/54/CE
 de la Commission portant
-adaptation au progrès
-technique de la directive
-n°72/245/CEE du Conseil
+adaptation au progrès technique
+de la directive n°72/245/CEE du
+Conseil
 
-Remplacé par
 Règlement CEE no 10
 
 2.3
@@ -2693,7 +2697,7 @@ La disposition 174 est modifiée comme suit:
 «le signe distinctif de la Partie contractante ayant délivré la carte. Les signes
 distinctifs des Parties contractantes non membres de l’Union européenne
 sont ceux définis dans la Convention de Vienne sur la circulation routière de
-196848 et dans la Convention de Genève sur la circulation routière de 1949.»
+196849 et dans la Convention de Genève sur la circulation routière de 1949.»
 
 2.4.3
 
@@ -2724,8 +2728,10 @@ Les dispositions 291 à 295 sont supprimées et remplacées par la mention
 Dans l’appendice 9/sous-appendice 9 de l’AETR (Homologation par type –
 Liste des essais minimums prescrits), 1, 1-1, la phrase d’introduction est
 modifiée comme suit:
+«L’homologation par type du matériel (ou d’un élément) d’enregistrement
+ou de la carte du tachygraphe est fondée sur:».
 
-48
+49
 
 RS 0.741.10
 
@@ -2735,17 +2741,7 @@ RS 0.741.10
 
 Protection des travailleurs
 
-«L’homologation par type du matériel (ou d’un élément) d’enregistrement
-ou de la carte du tachygraphe est fondée sur:».
-
-50
-
-0.822.725.22
-
-Travail des équipages des véhicules effectuant des transports internationaux
-par route. Ac. européen
-
-Appendice 249
+Appendice 250
 
 Marque et fiches d’homologation
 I. Marque d’homologation
@@ -2897,16 +2893,17 @@ l’ordre chronologique dans lequel ils ratifient le présent Accord ou y adhèr
 et
 un numéro d’homologation correspondant au numéro de la fiche d’homologation établie pour le prototype de l’appareil de contrôle ou de la feuille
 
-49
+50
+
+50
 
 Mise à jour selon les mod. des 27 fév. 2004/16 juin 2006 (RO 2007 2209) et du
-20 sept. 2010, en vigueur pour la Suisse depuis le 20 sept. 2010 (RO 2010 5727).
+20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010 (RO 2010 5727).
 
-51
+Travail des équipages des véhicules effectuant des transports internationaux
+par route. Ac. européen
 
 0.822.725.22
-
-Protection des travailleurs
 
 d’enregistrement, placé dans une position quelconque à proximité immédiate
 du rectangle.
@@ -2922,60 +2919,59 @@ doivent être respectés.
 
 (1) Ces chiffres sont donnés à titre indicatif uniquement.
 
+51
+
+0.822.725.22
+
+Protection des travailleurs
+
 II. Fiche d’homologation pour les produits conformes à l’appendice 1
 La Partie contractante ayant procédé à une homologation délivre au demandeur une
-fiche d’homologation, établie selon le modèle figurant ci-après. Pour la communi52
+fiche d’homologation, établie selon le modèle figurant ci-après. Pour la communication aux autres Parties contractantes des homologations accordées ou des retraits
+éventuels, chaque Partie contractante utilise des copies de ce document.
+Fiche d’homologation
+Nom de l’administration compétente .............................................................................
+Communication concernant *
+– l’homologation d’un modèle d’appareil de contrôle;
+– le retrait d’homologation d’un modèle d’appareil de contrôle;
+– l’homologation de feuille d’enregistrement;
+– le retrait d’homologation de feuille d’enregistrement.
+Numéro d’homologation ................................................................................................
+1. Marque de fabrique ou de commerce ....................................................................
+2. Dénomination du modèle .......................................................................................
+3. Nom du fabricant ...................................................................................................
+4. Adresse du fabricant ..............................................................................................
+5. Présenté à l’homologation le..................................................................................
+6. Laboratoire d’essai .................................................................................................
+7. Date et numéro du procès-verbal du laboratoire ....................................................
+8. Date de l’homologation .........................................................................................
+9. Date du retrait de l’homologation ..........................................................................
+10. Modèle(s) d’appareil(s) de contrôle sur lequel/lesquels la feuille est destinée à
+être utilisée .............................................................................................................
+11. Lieu ........................................................................................................................
+12. Date ........................................................................................................................
+13. En annexe, documents descriptifs ..........................................................................
+14. Remarques
+............................................................
+(Signature)
+*
+
+52
+
+Rayer les mentions inutiles.
 
 Travail des équipages des véhicules effectuant des transports internationaux
 par route. Ac. européen
 
 0.822.725.22
 
-cation aux autres Parties contractantes des homologations accordées ou des retraits
-éventuels, chaque Partie contractante utilise des copies de ce document.
-Fiche d’homologation
-Nom de l’administration compétente ............................................................................
-Communication concernant *
-– l’homologation d’un modèle d’appareil de contrôle;
-– le retrait d’homologation d’un modèle d’appareil de contrôle;
-– l’homologation de feuille d’enregistrement;
-– le retrait d’homologation de feuille d’enregistrement.
-Numéro d’homologation................................................................................................
-1. Marque de fabrique ou de commerce ....................................................................
-2. Dénomination du modèle.......................................................................................
-3. Nom du fabricant ...................................................................................................
-4. Adresse du fabricant ..............................................................................................
-5. Présenté à l’homologation le .................................................................................
-6. Laboratoire d’essai.................................................................................................
-7. Date et numéro du procès-verbal du laboratoire....................................................
-8. Date de l’homologation .........................................................................................
-9. Date du retrait de l’homologation ..........................................................................
-10. Modèle(s) d’appareil(s) de contrôle sur lequel/lesquels la feuille est destinée
-à être utilisée ..........................................................................................................
-11. Lieu ........................................................................................................................
-12. Date ........................................................................................................................
-13. En annexe, documents descriptifs..........................................................................
-14. Remarques
-............................................................
-(Signature)
-*
-
-Rayer les mentions inutiles.
-
 III. Fiche d’homologation pour les produits conformes à l’appendice 1B
 La Partie contractante ayant procédé à une homologation délivre au demandeur une
 fiche d’homologation, établie selon le modèle ci-après. Pour la communication aux
-
-53
-
-0.822.725.22
-
-Protection des travailleurs
-
 autres Parties contractantes des homologations accordées ou des retraits éventuels,
 chaque Partie contractante utilise des copies de ce document.
 Fiche d’homologation pour les produits conformes à l’appendice 1B
-Nom de l’administration compétente .............................................................................
+Nom de l’administration compétente ............................................................................
 Communication concernant (1):
  l’homologation
  le retrait d’homologation
@@ -2985,12 +2981,12 @@ Communication concernant (1):
  d’une carte d’atelier
  d’une carte d’entreprise
  d’une carte de contrôleur
-Numéro d’homologation ................................................................................................
+Numéro d’homologation................................................................................................
 1. Marque de fabrique ou de commerce ....................................................................
-2. Dénomination du modèle .......................................................................................
+2. Dénomination du modèle.......................................................................................
 3. Nom du fabriquant .................................................................................................
 4. Adresse du fabriquant ............................................................................................
-5. Présenté à l’homologation le..................................................................................
+5. Présenté à l’homologation le .................................................................................
 6. Laboratoire(s) d’essai ............................................................................................
 7. Date et numéro des procès-verbaux .......................................................................
 8. Date de l’homologation .........................................................................................
@@ -2998,21 +2994,20 @@ Numéro d’homologation .......................................................
 10. Modèle(s) de composant(s) d’appareil de contrôle sur lequel/lesquels le composant est destiné à être utilisée .................................................................................
 11. Lieu ........................................................................................................................
 12. Date ........................................................................................................................
-13. Documents descriptifs joints en annexe.................................................................
+13. Documents descriptifs joints en annexe ................................................................
 14. Remarques (y compris l’emplacement des scellements si applicable)
 ............................................................
 (Signature)
 (1) Cocher les cases pertinentes.
 (2) Préciser le composant concerné par la communication.
 
-54
-
-Travail des équipages des véhicules effectuant des transports internationaux
-par route. Ac. européen
+53
 
 0.822.725.22
 
-Appendice 350
+Protection des travailleurs
+
+Appendice 351
 
 Formulaires types
 Conformément à l’art. 12bis du présent Accord, les transporteurs routiers peuvent
@@ -3059,16 +3054,17 @@ original est fait dans une autre langue que l’anglais (voir le modèle joint).
 
 2. (réservé pour un éventuel autre formulaire)
 
-50
+51
 
-Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis le
-20 sept. 2010 (RO 2010 5727).
+54
 
-55
+Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010
+(RO 2010 5727).
+
+Travail des équipages des véhicules effectuant des transports internationaux
+par route. Ac. européen
 
 0.822.725.22
-
-Protection des travailleurs
 
 Appendice 3 de l’annexe à l’AETR
 Formulaire d’attestation d’activités*/attestation of activities*
@@ -3146,8 +3142,6 @@ Signature du conducteur (signature of the driver):
 **
 ***
 
-56
-
 Ce formulaire peut être obtenu en version électronique et en version imprimable à l’adresse suivante/This form is
 available in electronic and printable versions at the following address:
 http://www.unece.org/trans/main/sc1/aetr.html
@@ -3155,12 +3149,13 @@ Accord européen relatif au travail des équipages des véhicules effectuant des
 European Agreement concerning the Work of Crews of Vehicles engaged in International Road Transport.
 Ne cocher qu’une des cases/Choose only one box.
 
-Travail des équipages des véhicules effectuant des transports internationaux
-par route. Ac. européen
+55
 
 0.822.725.22
 
-Champ d’application le 7 octobre 201451
+Protection des travailleurs
+
+Champ d’application le 7 octobre 201452
 Etats parties
 
 Ratification
@@ -3246,7 +3241,9 @@ République tchèque*
 20 septembre
 2 juin
 
-51
+52
+
+56
 
 Entrée en vigueur
 
@@ -3367,14 +3364,12 @@ Entrée en vigueur
 1976
 1993
 
-RO 2003 1798, 2007 2059, 2011 1611, 2014 3287. Une version du champ d’application
-mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2003 1798, 2007 2059, 2011 1611, 2014 3287.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
-57
-
-0.822.725.22
-
-Protection des travailleurs
+Travail des équipages des véhicules effectuant des transports internationaux
+par route. Ac. européen
 
 Etats parties
 
@@ -3411,9 +3406,7 @@ Ukraine
 16 janvier
 3 février
 
-*
-
-58
+0.822.725.22
 
 Entrée en vigueur
 
@@ -3445,12 +3438,6 @@ Entrée en vigueur
 16 juillet
 2 août
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-
 1995
 1978
 1979
@@ -3465,9 +3452,15 @@ Section des traités internationaux, 3003 Berne.
 2001
 2006
 
-Travail des équipages des véhicules effectuant des transports internationaux
-par route. Ac. européen
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+57
 
 0.822.725.22
 
-59
+58
+
+Protection des travailleurs
