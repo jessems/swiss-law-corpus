@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Accordo europeo del 1° luglio 1970 modificato relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) (con allegato)"
 short: "AETR"
 lang: "it"
-version: "2014-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20141007/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20141007-it-pdf-a.pdf"
+version: "2016-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20160705/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20160705-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19992
 Ratificato con strumenti depositati dalla Svizzera il 7 aprile 2000
 Entrato in vigore per la Svizzera il 4 ottobre 2000
 
-(Stato 7 ottobre 2014)
+(Stato 5 luglio 2016)
 
 Le parti contraenti,
 desiderose di favorire lo sviluppo e il miglioramento dei trasporti internazionali su
@@ -62,7 +62,7 @@ automobile;
 
 RU 2003 1765; FF 1999 5052
 1
-Dall’originale francese.
+Dal testo originale francese.
 2
 RU 2003 1764
 
@@ -307,30 +307,26 @@ contraenti
 1. Ciascuna parte contraente applicherà sul suo territorio, nei confronti dei trasporti
 internazionali su strada effettuati da qualsiasi veicolo immatricolato sul territorio di
 uno Stato non parte contraente del presente accordo, disposizioni per lo meno altrettanto rigide di quelle previste dagli articoli 5–10 del presente accordo.
-2.18 a) Tuttavia, ogni parte contraente potrà, nel caso di un veicolo immatricolato in
+2. a)
+
+Tuttavia, ogni parte contraente potrà, nel caso di un veicolo immatricolato in
 uno Stato non parte contraente del presente accordo, esigere, invece
 dell’apparecchio di controllo conforme alle specificazioni dell’allegato al
-18
-
-Nuovo testo giusta la mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
-(RU 2010 5727).
-
-5
-
-0.822.725.22
-
-Tutela dei lavoratori
-
 presente accordo, solo fogli di registrazione quotidiana compilati a mano da
 ogni membro dell’equipaggio per il periodo di tempo trascorso a partire
 dall’entrata sul territorio della prima parte contraente.
+5
+
+0.822.725.22
 b)
 
 Art. 4
 
+Tutela dei lavoratori
+
 A tal fine, ogni membro dell’equipaggio iscriverà sul foglio di registrazione
 le indicazioni relative ai suoi periodi di attività professionale e di riposo utilizzando i corrispondenti simboli grafici definiti all’articolo 12 dell’allegato
-al presente accordo.
+al presente accordo.18
 Principi generali
 
 Ogni parte contraente può applicare minimi più elevati o massimi più bassi di quelli
@@ -362,6 +358,8 @@ I conducenti adibiti ai trasporti di viaggiatori su percorsi che superano un rag
 50 chilometri dal luogo di stazionamento abituale del veicolo devono soddisfare
 anche una delle seguenti condizioni:
 
+18
+
 6
 
 a)
@@ -375,6 +373,9 @@ aver esercitato per almeno un anno l’attività di conducente adibito al traspo
 luogo di stazionamento abituale del veicolo o ad altri tipi di trasporto di
 viaggiatori che non sono soggetti al presente accordo, sempreché l’autorità
 competente ritenga che essi abbiano in tal modo acquisito l’esperienza necessaria;
+
+Nuovo testo giusta la mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
+(RU 2010 5727).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
 internazionali su strada. Acc. europeo
@@ -410,16 +411,16 @@ Art. 7
 
 Interruzioni
 
-1.20 Dopo un periodo di guida di quattro ore e mezza, il conducente deve osservare
+1. Dopo un periodo di guida di quattro ore e mezza, il conducente deve osservare
 un’interruzione di almeno 45 minuti consecutivi, a meno che non inizi un periodo di
-riposo.
-2.21 Questa interruzione conforme all’articolo 1 lettera n) del presente accordo può
+riposo.20
+2. Questa interruzione conforme all’articolo 1 lettera n) del presente accordo può
 essere suddivisa in un’interruzione di 15 minuti, seguita da un’interruzione di almeno 30 minuti, intercalate nel periodo di guida o immediatamente dopo tale periodo,
-in modo da assicurare l’osservanza del paragrafo 1.
-3.22 A norma del presente articolo, il tempo di attesa e il tempo non dedicato alla
+in modo da assicurare l’osservanza del paragrafo 1.21
+3. A norma del presente articolo, il tempo di attesa e il tempo non dedicato alla
 guida trascorso in un veicolo in movimento, una nave traghetto o un treno non sono
 considerati «altre mansioni» ai sensi dell’articolo 1 lettera q) del presente accordo e
-potranno essere considerate «interruzioni».
+potranno essere considerate «interruzioni».22
 
 19
 20
@@ -572,7 +573,7 @@ A condizione di non compromettere la sicurezza della circolazione stradale e per
 poter raggiungere un punto di arresto appropriato, il conducente può derogare al
 presente accordo nei limiti necessari alla protezione della sicurezza delle persone,
 del veicolo o del suo carico. Il conducente deve menzionare sul foglio di registrazione dell’apparecchio di controllo o nel tabulato dell’apparecchio di controllo o nel
-registro di servizio il genere i il motivo della deroga a dette disposizioni al più tardi
+registro di servizio il genere e il motivo della deroga a dette disposizioni al più tardi
 nel momento in cui raggiunge il punto di sosta appropriato.25
 Art. 1026
 
@@ -607,8 +608,8 @@ Art. 11
 
 Controlli effettuati dall’impresa
 
-1.27 L’impresa deve organizzare il servizio di trasporto su strada e dare opportune
-istruzioni ai membri dell’equipaggio in modo tale che questi ultimi possano conformarsi alle disposizioni del presente accordo.
+1. L’impresa deve organizzare il servizio di trasporto su strada e dare opportune
+istruzioni ai membri dell’equipaggio in modo tale che questi ultimi possano conformarsi alle disposizioni del presente accordo.27
 2. Essa deve sorvegliare regolarmente i periodi di guida e di altri lavori, nonché le
 ore di riposo, servendosi di tutti i documenti di cui dispone, come ad esempio i
 libretti individuali di controllo. Se essa constata infrazioni al presente accordo, deve
@@ -618,14 +619,14 @@ modificando gli orari e gli itinerari.
 o maggiorazioni di salario, in base alle distanze percorse e/o al volume delle merci
 trasportate, a meno che queste retribuzioni non siano tali da compromettere la sicurezza della circolazione stradale o da incitare a commettere infrazioni al presente
 accordo.28
-4.29 Le imprese di trasporto sono responsabili per le infrazioni commesse dai rispettivi conducenti, anche qualora l’infrazione sia stata commessa sul territorio di
-un’altra parte contraente o di uno Stato non parte contraente.
+4. Le imprese di trasporto sono responsabili per le infrazioni commesse dai rispettivi
+conducenti, anche qualora l’infrazione sia stata commessa sul territorio di un’altra
+parte contraente o di uno Stato non parte contraente.
 Fatto salvo il diritto delle parti contraenti di considerare le imprese di trasporto
 pienamente responsabili, dette parti contraenti possono subordinare tale responsabilità all’infrazione dei paragrafi 1 e 2 da parte dell’impresa. Le parti contraenti possono tener conto di ogni prova per dimostrare che l’impresa di trasporto non può
-essere ragionevolmente considerata responsabile dell’infrazione commessa.
-5.30 Le imprese, i caricatori, gli spedizionieri, gli operatori turistici, i capifila, i
-subappaltatori e le agenzie di collocamento di conducenti si assicurano che gli orari
-di lavoro concordati contrattualmente siano conformi al presente accordo.
+essere ragionevolmente considerata responsabile dell’infrazione commessa. 29
+5. Le imprese, i caricatori, gli spedizionieri, gli operatori turistici, i capifila, i subappaltatori e le agenzie di collocamento di conducenti si assicurano che gli orari di
+lavoro concordati contrattualmente siano conformi al presente accordo.30
 Art. 1231
 
 Misure per assicurare l’applicazione dell’accordo
@@ -728,11 +729,14 @@ strade.
 5. Ogni due anni, la Commissione economica per l’Europa delle Nazioni Unite
 pubblica un rapporto concernente l’applicazione, nelle parti contraenti, del paragrafo
 1 del presente articolo.
-6.35a) Ogni parte contraente autorizza le autorità competenti a infliggere una
+6. a)
+
+Ogni parte contraente autorizza le autorità competenti a infliggere una
 sanzione a un conducente per un’infrazione al presente accordo rilevata sul
 suo territorio e per la quale non sia già stata imposta una sanzione, anche
 qualora detta infrazione sia stata commessa sul territorio di un’altra parte
 contraente o di uno Stato non parte contraente.
+
 b)
 
 Ogni parte contraente autorizza le autorità competenti a infliggere una sanzione a un’impresa per un’infrazione al presente accordo rilevata sul suo territorio e per la quale non sia già stata imposta una sanzione, anche qualora
@@ -744,17 +748,15 @@ in un’altra parte contraente o in uno Stato non parte contraente, sarà applic
 sanzione sulla base della procedura prevista nell’accordo bilaterale sul trasporto su
 strada concluso tra le parti in questione.
 Le parti contraenti esamineranno, a partire dal 2011, l’eventualità di sopprimere la
-deroga prevista al paragrafo 6 b), a condizione che lo auspichino tutte.
-7.36 La parte contraente che avvia procedimenti o infligge una sanzione per una
-particolare infrazione fornisce per iscritto al conducente le debite prove.
-8.37 Le parti contraenti provvedono affinché un sistema di sanzioni proporzionate,
-che possono includere sanzioni pecuniarie, si applichi nei casi di inosservanza del
+deroga prevista al paragrafo 6 b), a condizione che lo auspichino tutte.35
+7. La parte contraente che avvia procedimenti o infligge una sanzione per una
+particolare infrazione fornisce per iscritto al conducente le debite prove.36
+8. Le parti contraenti provvedono affinché un sistema di sanzioni proporzionate, che
+possono includere sanzioni pecuniarie, si applichi nei casi di inosservanza del pre-
+
 35
 36
-37
 
-Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
-(RU 2010 5727).
 Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
 (RU 2010 5727).
 Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
@@ -766,8 +768,7 @@ Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 20
 
 Tutela dei lavoratori
 
-presente accordo da parte delle imprese o dei caricatori, spedizionieri, operatori
-turistici, capifila, subappaltatori e agenzie di collocamento conducenti ad esse associati.
+sente accordo da parte delle imprese o dei caricatori, spedizionieri, operatori turistici, capifila, subappaltatori e agenzie di collocamento conducenti ad esse associati.37
 Art. 12bis 38
 
 Formulari tipo
@@ -797,6 +798,7 @@ parti contraenti che non avranno ancora applicato tali disposizioni dovranno acc
 già muniti dell’apparecchio di controllo digitale in questione.
 2. a)
 
+37
 38
 39
 
@@ -809,7 +811,9 @@ anni di cui al paragrafo 1. Questo termine minimo di tre mesi deve essere
 rispettato anche nel caso in cui una parte contraente applichi le disposizioni
 relative all’apparecchio di controllo digitale, conformemente all’appendice
 1B dell’allegato al presente accordo, prima della scadenza del termine di
-quattro anni. La parte contraente deve in questo caso informare il SegretariaIntrodotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
+Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
+(RU 2010 5727).
+Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
 (RU 2010 5727).
 Nuovo testo giusta le mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
 16 giu. 2014 (RU 2007 2209).
@@ -819,10 +823,10 @@ internazionali su strada. Acc. europeo
 
 0.822.725.22
 
-to del Sottocomitato dei trasporti stradali della Commissione economica per
+quattro anni. La parte contraente deve in questo caso informare il Segretariato del Sottocomitato dei trasporti stradali della Commissione economica per
 l’Europa del modo in cui procede, sul suo territorio, l’introduzione
 dell’apparecchio di controllo digitale conformemente all’appendice 1B
-dell’allegato al presente accordo;
+dell’allegato al presente accordo.
 b)
 
 Nell’attesa che le parti contraenti rilascino le carte di cui al comma a), le
@@ -855,18 +859,19 @@ Disposizioni finali
 
 1. Il presente accordo è aperto alla firma fino al 31 marzo 1971 e, dopo tale data,
 all’adesione degli Stati membri della Commissione economica per l’Europa e degli
-Stati ammessi alla Commissione a titolo consultivo conformemente al paragrafo 8
-del mandato di detta Commissione.
+Stati ammessi alla Commissione a titolo consultivo conformemente al paragrafo 8 o
+11 del mandato di detta Commissione. L’adesione in virtù del paragrafo 11 del
+mandato della Commissione è limitata ai seguenti Stati: Algeria, Giordania,
+Marocco e Tunisia.41
 2. Il presente accordo sarà ratificato.
-3. Gli strumenti di ratifica o d’adesione saranno depositati presso il segretario
-generale dell’Organizzazione delle Nazioni Unite.
-4. Il presente accordo entrerà in vigore il centottantesimo giorno dopo il deposito
-dell’ottavo strumento di ratifica o d’adesione.
 
 40
+41
 
 Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
 (RU 2010 5727).
+Nuovo testo giusta la mod. del 5 apr. 2016, in vigore per la Svizzera dal 5 lug. 2016
+(RU 2016 1503).
 
 15
 
@@ -874,6 +879,10 @@ Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 20
 
 Tutela dei lavoratori
 
+3. Gli strumenti di ratifica o d’adesione saranno depositati presso il segretario
+generale dell’Organizzazione delle Nazioni Unite.
+4. Il presente accordo entrerà in vigore il centottantesimo giorno dopo il deposito
+dell’ottavo strumento di ratifica o d’adesione.
 5. Per ciascuno Stato che ratificherà il presente accordo o vi aderirà dopo il deposito
 dell’ottavo strumento di ratifica o d’adesione di cui al paragrafo 4 del presente
 articolo, il presente accordo entrerà in vigore centottanta giorni dopo la data del
@@ -901,17 +910,16 @@ Art. 18
 1. Qualsiasi controversia fra due o più parti contraenti che riguardi l’interpretazione
 o l’applicazione del presente accordo sarà, per quanto possibile, regolata mediante
 negoziato fra le parti in lite.
-2. Qualsiasi controversia che non sia stata regolata mediante negoziato sarà sottoposta ad arbitraggio se lo domanderà una delle parti contraenti in lite e sarà, di conseguenza, devoluta a uno o più arbitri scelti di comune accordo dalle parti in lite. Se,
-entro tre mesi a decorrere dalla richiesta di arbitraggio, le parti in lite non riusciranno a mettersi d’accordo sulla scelta di un arbitro o degli arbitri, una qualsiasi di
-queste parti potrà domandare al segretario generale dell’Organizzazione delle
-
-16
+2. Qualsiasi controversia che non sia stata regolata mediante negoziato sarà sottoposta ad arbitraggio se lo domanderà una delle parti contraenti in lite e sarà, di conse16
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
 internazionali su strada. Acc. europeo
 
 0.822.725.22
 
+guenza, devoluta a uno o più arbitri scelti di comune accordo dalle parti in lite. Se,
+entro tre mesi a decorrere dalla richiesta di arbitraggio, le parti in lite non riusciranno a mettersi d’accordo sulla scelta di un arbitro o degli arbitri, una qualsiasi di
+queste parti potrà domandare al segretario generale dell’Organizzazione delle
 Nazioni Unite di designare un arbitro unico al quale sarà devoluta la controversia per
 una decisione.
 3. La sentenza dell’arbitro o degli arbitri designati conformemente al paragrafo
@@ -942,16 +950,16 @@ quattro mesi a decorrere dalla notifica da lui inviata, almeno un terzo delle pa
 contraenti gli avranno comunicato il loro consenso a tale richiesta.
 2. Qualora sia convocata una conferenza conformemente al paragrafo che precede,
 il segretario generale ne informerà tutte le parti contraenti e le inviterà a presentare,
-entro un termine di tre mesi, le proposte che esse desiderino vedere esaminate da
-parte della conferenza. Il segretario generale comunicherà a tutte le parti contraenti
-l’ordine del giorno provvisorio della conferenza, nonché il testo di tali proposte,
-almeno tre mesi prima della data d’inizio della conferenza.
 17
 
 0.822.725.22
 
 Tutela dei lavoratori
 
+entro un termine di tre mesi, le proposte che esse desiderino vedere esaminate da
+parte della conferenza. Il segretario generale comunicherà a tutte le parti contraenti
+l’ordine del giorno provvisorio della conferenza, nonché il testo di tali proposte,
+almeno tre mesi prima della data d’inizio della conferenza.
 3. Il segretario generale inviterà a ogni conferenza convocata conformemente al
 presente articolo tutti gli Stati di cui al paragrafo 1 dell’articolo 14 del presente
 accordo.
@@ -966,7 +974,7 @@ del segretario generale del progetto di emendamento, qualsiasi parte contraente 
 far conoscere al segretario generale:
 a)
 
-che ha un’obiezione circa l’emendamento proposto, o
+che ha un’obiezione circa l’emendamento proposto; o
 
 b)
 
@@ -982,6 +990,9 @@ del termine di sei mesi previsto per l’invio della comunicazione, presentare u
 5. Se non viene formulata alcuna obiezione al progetto di emendamento secondo le
 condizioni previste dai paragrafi 2 e 3 del presente articolo, l’emendamento sarà
 considerato accettato alla data seguente:
+
+18
+
 a)
 
 se nessuna parte contraente ha inviato comunicazioni in applicazione del
@@ -995,23 +1006,24 @@ seguenti:
 – data alla quale tutte le parti contraenti che hanno inviato tale comunicazione avranno notificato al segretario generale la loro accettazione
 del progetto, data che sarà tuttavia differita alla scadenza del termine di
 sei mesi previsto dal paragrafo 2 del presente articolo, qualora tutte le
-accettazioni siano state notificate prima della scadenza di detto termine;
-– scadenza del termine di nove mesi previsto dal paragrafo 3 del presente
-articolo.
-
-5bis. Se un Paese diventa parte contraente del presente accordo tra il momento della
-notifica di un progetto di emendamento e il momento in cui esso è accettato, il
-18
+accettazioni siano state notificate prima della scadenza di detto termine,
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
 internazionali su strada. Acc. europeo
 
+–
+
 0.822.725.22
 
+scadenza del termine di nove mesi previsto dal paragrafo 3 del presente
+articolo.
+
+5bis. Se un Paese diventa parte contraente del presente accordo tra il momento della
+notifica di un progetto di emendamento e il momento in cui esso è accettato, il
 Segretariato del Sottocomitato dei trasporti stradali della Commissione economica
 per l’Europa notifica al più presto l’emendamento proposto al nuovo Stato parte.
 Quest’ultimo può comunicare la sua eventuale obiezione al Segretariato generale,
-entro un termine di sei mesi a partire dal momento in cui la comunicazione di emendamento originale è stata messa in circolazione tra tutte le parti contraenti.41
+entro un termine di sei mesi a partire dal momento in cui la comunicazione di emendamento originale è stata messa in circolazione tra tutte le parti contraenti.42
 6. Ogni emendamento giudicato accettato entrerà in vigore tre mesi dopo la data in
 cui sarà stato giudicato accettato.
 7. Il segretario generale invierà il più presto possibile una notifica a tutte le parti
@@ -1038,11 +1050,8 @@ secondo la procedura definita nel presente articolo.
 2. A richiesta di una parte contraente, ogni emendamento alle appendici 1 e 2
 dell’allegato del presente accordo proposto da questa parte sarà esaminato dal gruppo di lavoro principale dei trasporti stradali della Commissione economica per
 l’Europa.
-3. Se è adottato dalla maggioranza dei membri presenti e votanti e se questa maggioranza comprende la maggioranza delle parti contraenti e votanti, l’emendamento
-sarà comunicato per approvazione alle amministrazioni competenti di tutte le parti
-contraenti dal segretario generale.
 
-41
+42
 
 Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
 16 giu. 2014 (RU 2007 2209).
@@ -1053,6 +1062,9 @@ Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera d
 
 Tutela dei lavoratori
 
+3. Se è adottato dalla maggioranza dei membri presenti e votanti e se questa maggioranza comprende la maggioranza delle parti contraenti e votanti, l’emendamento
+sarà comunicato per approvazione alle amministrazioni competenti di tutte le parti
+contraenti dal segretario generale.
 4. L’emendamento sarà accettato se, entro sei mesi dalla data di questa comunicazione, meno di un terzo delle amministrazioni competenti delle parti contraenti
 notifica al segretario generale la sua obiezione all’emendamento.
 4bis. Se un Paese diventa parte contraente del presente accordo tra il momento della
@@ -1060,10 +1072,10 @@ notifica di un progetto di emendamento e il momento in cui esso è accettato, il
 Segretariato del Sottocomitato dei trasporti stradali della Commissione economica
 per l’Europa notifica al più presto l’emendamento proposto al nuovo Stato parte.
 Quest’ultimo può comunicare la sua eventuale obiezione al Segretariato generale,
-entro un termine di sei mesi a partire dal momento in cui la comunicazione di emendamento originale è stata messa in circolazione tra tutte le parti contraenti.42
+entro un termine di sei mesi a partire dal momento in cui la comunicazione di emendamento originale è stata messa in circolazione tra tutte le parti contraenti.43
 5. Ogni emendamento accettato sarà comunicato dal segretario generale a tutte le
 parti contraenti ed entrerà in vigore tre mesi dopo la data di questa notifica.
-Art. 22bis 43
+Art. 22bis 44
 
 Procedura di emendamento dell’appendice 1B
 
@@ -1075,29 +1087,22 @@ l’Europa alla maggioranza delle parti contraenti presenti e votanti. L’emend
 così adottato sarà trasmesso dal Segretariato del Sottocomitato summenzionato al
 Segretario generale per la notifica a tutte le parti contraenti ed entrerà in vigore tre
 mesi dopo la data di tale notifica.
-3. L’appendice 1B costituisce l’adattamento al presente accordo dell’allegato 1B44
+3. L’appendice 1B costituisce l’adattamento al presente accordo dell’allegato 1B45
 del regolamento (CEE) n. 3821/85 di cui dall’articolo 10. Poiché essa dipende
 pertanto direttamente dalle evoluzioni introdotte dalle istanze dell’Unione europea in
 tale allegato, ogni emendamento a quest’ultimo le sarà applicabile alle condizioni
 seguenti:
+–
 
-42
 43
 44
+45
 
 20
-
-–
 
 il Segretariato del Sottocomitato dei trasporti stradali della Commissione
 economica per l’Europa informerà ufficialmente le amministrazioni competenti di tutte le parti contraenti che la Gazzetta ufficiale delle Comunità
 europee ha pubblicato emendamenti all'allegato 1B del regolamento comunitario e, nel contempo, comunicherà questa informazione al Segretario generale, fornendo una copia dei testi in questione;
-
-–
-
-tali emendamenti entreranno direttamente in vigore a livello di appendice 1B
-tre mesi dopo la data in cui l’informazione è stata comunicata alle parti contraenti.
-
 Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
 16 giu. 2014 (RU 2007 2209).).
 Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
@@ -1109,12 +1114,17 @@ n. 432/2004 del 5 mar. 2004 (GU L 71 del 10 mar. 2004).
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
 internazionali su strada. Acc. europeo
 
+–
+
 0.822.725.22
+
+tali emendamenti entreranno direttamente in vigore a livello di appendice 1B
+tre mesi dopo la data in cui l’informazione è stata comunicata alle parti contraenti.
 
 4. Se una proposta di emendamento concernente l’allegato del presente accordo
 implica un emendamento dell’appendice 1B, gli emendamenti relativi a tale appendice non potranno entrare in vigore prima di quelli relativi all’allegato. Nel caso in
 cui, in tale contesto, gli emendamenti all’appendice 1B saranno presentati contemporaneamente a quelli concernenti l’allegato, la loro entrata in vigore sarà determinata dalla data risultante dall’applicazione della procedura di cui all’articolo 21.
-Art. 22ter 45
+Art. 22ter 46
 
 Procedura di emendamento dell’appendice 3
 
@@ -1134,46 +1144,44 @@ Oltre alle notifiche previste dagli articoli 20 e 21 del presente accordo, il se
 generale dell’Organizzazione delle Nazioni Unite notificherà agli Stati di cui al
 paragrafo 1 dell’articolo 14 del presente accordo:
 
-45
+46
 
 a)
 
-le ratifiche e le adesioni ai sensi dell’articolo 14 del presente accordo,
+le ratifiche e le adesioni ai sensi dell’articolo 14 del presente accordo;
 
 b)
 
-le date in cui entrerà in vigore il presente accordo conformemente all’articolo 14 del presente accordo,
+le date in cui entrerà in vigore il presente accordo conformemente all’articolo 14 del presente accordo;
 
 c)
 
-le denunce ai sensi dell’articolo 15 del presente accordo,
+le denunce ai sensi dell’articolo 15 del presente accordo;
 
 d)
 
-l’abrogazione del presente accordo conformemente all’articolo 16 del presente accordo,
+l’abrogazione del presente accordo conformemente all’articolo 16 del presente accordo;
 
 e)
 
-le notifiche ricevute conformemente all’articolo 17 del presente accordo,
+le notifiche ricevute conformemente all’articolo 17 del presente accordo;
 
 f)
 
 le dichiarazioni e notifiche ricevute conformemente all’articolo 19 del
-presente accordo,
-
-g)
-
-l’entrata in vigore di qualsiasi emendamento conformemente all’articolo 21
-del presente accordo.
-
+presente accordo;
 Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
 (RU 2010 5727).
 
 21
 
 0.822.725.22
+g)
 
 Tutela dei lavoratori
+
+l’entrata in vigore di qualsiasi emendamento conformemente all’articolo 21
+del presente accordo.
 
 Art. 24
 Il protocollo di firma del presente accordo avrà la stessa efficacia, valore e durata del
@@ -1196,11 +1204,10 @@ internazionali su strada. Acc. europeo
 
 0.822.725.22
 
-Allegato46
+Allegato47
 
 Apparecchio di controllo
 Disposizioni generali
-
 I. Omologazione
 Art. 1
 Ai sensi del presente capitolo, il termine «apparecchio di controllo» indica
@@ -1227,7 +1234,7 @@ Le parti contraenti assegnano al richiedente un marchio di omologazione conforme
 al modello, fissato nell’appendice 2, per ogni modello di apparecchio di controllo, di
 foglio di registrazione o di carta intelligente da esse omologato ai sensi dell’articolo 2.
 
-46
+47
 
 Nuovo testo giusta le mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209). Aggiornato
 dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010 (RU 2010 5727).
@@ -1606,8 +1613,8 @@ numero di immatricolazione del veicolo al quale è assegnato prima del primo via
 d)
 
 la lettura del tachimetro:
-– prima del primo viaggio registrato sul foglio;
-– alla fine dell’ultimo viaggio registrato sul foglio;
+– prima del primo viaggio registrato sul foglio,
+– alla fine dell’ultimo viaggio registrato sul foglio,
 – in caso di cambiamento di veicolo durante la giornata di servizio (contatore del veicolo al quale è stato assegnato e contatore del veicolo al
 quale sarà assegnato);
 
@@ -1632,8 +1639,8 @@ Il conducente al volante di un veicolo munito di un apparecchio di controllo
 conforme all’appendice 1 deve essere in grado di presentare ogni qualvolta
 gli agenti di controllo lo richiedano:
 i) i fogli di registrazione della settimana in corso e quelli utilizzati dal
-conducente stesso nei quindici giorni precedenti,
-ii) la carta del conducente se è titolare di una siffatta carta, e
+conducente stesso nei quindici giorni precedenti;
+ii) la carta del conducente se è titolare di una siffatta carta; e
 iii) ogni registrazione manuale e tabulato fatti nella settimana in corso e nei
 quindici giorni precedenti, come richiesto dal presente accordo.
 A partire dalla data di applicazione definita all’articolo 13bis del presente
@@ -1707,7 +1714,7 @@ internazionali su strada. Acc. europeo
 ii)
 
 informazioni dettagliate che consentono di identificare il conducente (nome, numero della carta del conducente o della patente di
-guida), compresa la firma;
+guida), compresa la firma,
 – i periodi di cui al paragrafo 3, secondo trattino, lettere b), c) e d)
 dell’articolo 12;
 al termine del viaggio, stampare le informazioni relative ai periodi di
@@ -1766,7 +1773,6 @@ internazionali su strada. Acc. europeo
 Appendice 1
 
 Condizioni di costruzione, di prova, di montaggio e di controllo
-
 I. Definizioni
 Ai sensi del presente allegato, s’intende per:
 a) apparecchio di controllo:
@@ -1803,16 +1809,14 @@ distanza percorsa dal veicolo;
 2.
 
 velocità del veicolo;
-35
-
-0.822.725.22
-
-Tutela dei lavoratori
 
 3.
 
 tempo di guida;
 
+35
+
+0.822.725.22
 4.
 
 altri tempi di lavoro e tempo di disponibilità;
@@ -1820,6 +1824,8 @@ altri tempi di lavoro e tempo di disponibilità;
 5.
 
 interruzioni di lavoro e tempi di riposo giornaliero;
+
+Tutela dei lavoratori
 
 6.
 
@@ -1891,7 +1897,7 @@ dell’uso, dall’autorità che ha omologato l’apparecchio.
 Le distanze percorse possono essere totalizzate e registrate:
 –
 
-in marcia avanti e in marcia indietro, oppure
+in marcia avanti e in marcia indietro; oppure
 
 –
 
@@ -1979,6 +1985,7 @@ superare 3 mm.
 3. Indicatore del tempo (orologio)
 L’indicatore di tempo deve essere visibile dall’esterno dell’apparecchio e la lettura
 deve essere sicura, facile e non ambigua.
+
 C. Dispositivi registratori
 1. Prescrizioni generali
 
@@ -2000,15 +2007,16 @@ c)
 Il dispositivo di avanzamento del foglio di registrazione, nel caso in cui
 quest’ultimo abbia forma di disco, sarà comandato dal meccanismo dell’orologio. In questo caso il movimento di rotazione del foglio sarà continuo ed
 uniforme con una velocità minima di 7 mm/h misurata sul bordo interno della corona circolare che delimita la zona di registrazione della velocità. Negli
-apparecchi del tipo a nastro, se il dispositivo di avanzamento dei fogli è comandato dal meccanismo dell’orologio, la velocità di avanzamento in linea
-retta sarà di 10 mm/h almeno.
+apparecchi del tipo a nastro, se il dispositivo di avanzamento dei fogli è co-
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
 internazionali su strada. Acc. europeo
 
-d)
-
 0.822.725.22
+
+mandato dal meccanismo dell’orologio, la velocità di avanzamento in linea
+retta sarà di 10 mm/h almeno.
+d)
 
 Le registrazioni della distanza percorsa, della velocità del veicolo e
 dell’apertura della custodia contenente il foglio (i fogli) di registrazione
@@ -2077,8 +2085,6 @@ il tempo di disponibilità, ovvero:
 
 il tempo d’attesa, ossia il periodo durante il quale ai conducenti è
 richiesta la permanenza sul posto di lavoro soltanto per rispondere
-ad eventuali chiamate al fine di iniziare o riprendere la guida o di
-eseguire altri lavori;
 
 39
 
@@ -2088,6 +2094,8 @@ Tutela dei lavoratori
 
 –
 
+ad eventuali chiamate al fine di iniziare o riprendere la guida o di
+eseguire altri lavori;
 il tempo trascorso a fianco di un conducente durante la marcia del
 veicolo;
 il tempo trascorso in cuccetta durante la marcia del veicolo;
@@ -2125,6 +2133,7 @@ D. Dispositivi di chiusura
 1. La custodia contenente il foglio o i fogli di registrazione e il comando del dispositivo per rimettere l’orologio deve essere munita di una serratura.
 2. Ogni apertura della custodia contenente il foglio o i fogli di registrazione e il
 comando del dispositivo per rimettere l’orologio deve essere marcata automaticamente sul foglio o sui fogli.
+
 E. Iscrizioni
 1. Sul quadrante dell’apparecchio devono figurare le seguenti iscrizioni
 –
@@ -2143,11 +2152,16 @@ segnaletica dell’apparecchio.
 
 Queste prescrizioni non si applicano tuttavia agli apparecchi di controllo omologati
 prima del 10 agosto 1970.
-2. Sulla targa segnaletica incorporata nell’apparecchio devono figurare le seguenti
-indicazioni, visibili sull’apparecchio montato:
 
 40
 
+Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
+internazionali su strada. Acc. europeo
+
+0.822.725.22
+
+2. Sulla targa segnaletica incorporata nell’apparecchio devono figurare le seguenti
+indicazioni, visibili sull’apparecchio montato:
 –
 
 nome e indirizzo del fabbricante dell’apparecchio,
@@ -2159,11 +2173,6 @@ numero di fabbricazione e anno di costruzione,
 –
 
 marchio di omologazione del modello dell’apparecchio,
-
-Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada. Acc. europeo
-
-0.822.725.22
 
 –
 
@@ -2184,6 +2193,7 @@ dove  rappresenta un angolo misurato a partire dalla posizione orizzontale
 della faccia anteriore (orientata verso l’alto) dell’apparecchio per il quale è
 regolato lo strumento, e  e  rappresentano rispettivamente gli scarti limite
 ammissibili verso l’alto e verso il basso rispetto all’angolo .
+
 F. Tolleranze massime (dispositivi indicatori e registratori)
 1. Al banco di prova del montaggio:
 a)
@@ -2219,6 +2229,11 @@ c)
 tempi:
 ±2 minuti al giorno, oppure
 ±10 minuti ogni 7 giorni.
+41
+
+0.822.725.22
+
+Tutela dei lavoratori
 
 3. In uso:
 a)
@@ -2231,12 +2246,7 @@ b)
 velocità:
 6 km/h rispetto alla velocità reale;
 
-41
-
-0.822.725.22
 c)
-
-Tutela dei lavoratori
 
 tempi:
 ±2 minuti al giorno, oppure
@@ -2285,10 +2295,6 @@ In condizioni normali di conservazione, le registrazioni devono potersi leggere 
 precisione durante almeno un anno.
 2. La capacità minima di registrazione dei fogli, indipendente dalla loro forma, deve
 essere di 24 ore.
-Se più dischi sono collegati fra di loro allo scopo di aumentare la capacità di registrazione continua ottenibile senza intervento del personale, i raccordi fra i differenti
-dischi devono essere attuati in modo che le registrazioni, nel passaggio da un disco
-all’altro, non presentino né interruzioni né sovrapposizioni.
-
 42
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
@@ -2296,16 +2302,20 @@ internazionali su strada. Acc. europeo
 
 0.822.725.22
 
+Se più dischi sono collegati fra di loro allo scopo di aumentare la capacità di registrazione continua ottenibile senza intervento del personale, i raccordi fra i differenti
+dischi devono essere attuati in modo che le registrazioni, nel passaggio da un disco
+all’altro, non presentino né interruzioni né sovrapposizioni.
+
 B. Zone delle registrazioni e loro graduazioni
 1. I fogli di registrazione presentano le seguenti zone di registrazione:
 –
 
-una zona riservata esclusivamente alle indicazioni relative alla velocità,
+una zona riservata esclusivamente alle indicazioni relative alla velocità;
 
 –
 
 una zona riservata esclusivamente alle indicazioni relative alle distanze
-percorse,
+percorse;
 
 –
 
@@ -2322,19 +2332,20 @@ permettere una facile lettura del numero di chilometri percorsi.
 4. La zona (o le zone) riservata(e) alla registrazione dei tempi di cui al punto 1 deve
 (devono) recare le indicazioni necessarie per individuare senza ambiguità i vari
 gruppi di tempi.
+
 C. Indicazioni stampate sui fogli di registrazione
 Ciascun foglio deve recare stampate le seguenti indicazioni:
 –
 
-nome e indirizzo o marchio del fabbricante,
+nome e indirizzo o marchio del fabbricante;
 
 –
 
-marchio di omologazione del modello del foglio,
+marchio di omologazione del modello del foglio;
 
 –
 
-marchio di omologazione del (o dei) modello(i) di apparecchio(i) nel quale(i) il foglio è utilizzabile,
+marchio di omologazione del (o dei) modello(i) di apparecchio(i) nel quale(i) il foglio è utilizzabile;
 
 –
 
@@ -2343,21 +2354,6 @@ limite superiore della velocità registrabile stampata in chilometri per ora.
 Inoltre su ciascun foglio deve essere impressa almeno una linea di indicazione dei
 tempi graduata in modo da permettere la lettura immediata del tempo per intervalli
 di 15 minuti, nonché un’agevole determinazione degli intervalli di 5 minuti.
-D. Spazio libero per iscrizioni manoscritte
-Uno spazio libero sui fogli deve essere previsto per permettere al conducente di
-riportarvi almeno le seguenti indicazioni manoscritte:
-–
-
-cognome e nome del membro dell’equipaggio,
-
-–
-
-data e luogo dell’inizio e della fine di utilizzazione del foglio,
-
-–
-
-numero (numeri) della targa d’immatricolazione del veicolo (dei veicoli) al
-quale (ai quali) il conducente è assegnato durante l’utilizzazione del foglio,
 
 43
 
@@ -2365,10 +2361,26 @@ quale (ai quali) il conducente è assegnato durante l’utilizzazione del foglio
 
 Tutela dei lavoratori
 
+D. Spazio libero per iscrizioni manoscritte
+Uno spazio libero sui fogli deve essere previsto per permettere al conducente di
+riportarvi almeno le seguenti indicazioni manoscritte:
+–
+
+cognome e nome del membro dell’equipaggio;
+
+–
+
+data e luogo dell’inizio e della fine di utilizzazione del foglio;
+
+–
+
+numero (numeri) della targa d’immatricolazione del veicolo (dei veicoli) al
+quale (ai quali) il conducente è assegnato durante l’utilizzazione del foglio;
+
 –
 
 rilevamenti del contatore chilometrico del veicolo (dei veicoli) al quale (ai
-quali) il conducente è assegnato durante l’utilizzazione del foglio,
+quali) il conducente è assegnato durante l’utilizzazione del foglio;
 
 –
 
@@ -2388,28 +2400,33 @@ dell’apparecchio, o sull’apparecchio stesso, dopo la verifica durante il pri
 che richieda una modifica della regolazione dell’installazione vera e propria, deve
 essere apposta una nuova targhetta in sostituzione della precedente.
 Sulla targhetta devono essere riportate almeno le seguenti indicazioni:
+
+44
+
 –
 
-nome, indirizzo o marchio del montatore o dell’officina autorizzati,
+nome, indirizzo o marchio del montatore o dell’officina autorizzati;
 
 –
 
 coefficiente caratteristico del veicolo sotto forma «w = … giri/km» o
-«w = … imp/km»,
+«w = … imp/km»;
 
 –
 
-circonferenza effettiva dei pneumatici delle ruote sotto forma «1 = … mm»,
+circonferenza effettiva dei pneumatici delle ruote sotto forma «1 = … mm»;
 
 –
 
 data del rilevamento del coefficiente caratteristico del veicolo e della misurazione della circonferenza effettiva dei pneumatici delle ruote.
 
+Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
+internazionali su strada. Acc. europeo
+
+0.822.725.22
+
 B. Sigilli
 I seguenti elementi devono essere sigillati:
-
-44
-
 a)
 
 la targhetta di montaggio, a meno che sia applicata in modo da non poter
@@ -2436,11 +2453,6 @@ f)
 
 gli involucri di cui al capitolo III sezione A punto 7b).
 
-Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada. Acc. europeo
-
-0.822.725.22
-
 In casi particolari possono essere previsti, in occasione dell’omologazione del modello dell’apparecchio, altri sigilli, e sulla scheda di omologazione deve essere
 menzionata la posizione di tali sigilli.
 Soltanto i sigilli di collegamento di cui alle lettere b), c) ed e) possono essere tolti in
@@ -2461,16 +2473,23 @@ complesso debbono essere conformi alle disposizioni relative agli errori massimi
 tollerati, di cui al capitolo III sezione F punto 2.
 Le relative prove di controllo sono eseguite dal montatore o dall’officina autorizzati,
 sotto la loro responsabilità.
+
+45
+
+0.822.725.22
+
+Tutela dei lavoratori
+
 3. Controlli periodici
 a)
 
 Ogni due anni almeno si procede a controlli periodici degli apparecchi montati, che possono essere effettuati in occasione delle ispezioni tecniche degli
 autoveicoli.
 Saranno in particolare controllati:
-– lo stato di buon funzionamento dell’apparecchio,
-– la presenza del marchio di omologazione sugli apparecchi,
-– la presenza della targhetta di montaggio,
-– l’integrità dei sigilli dell’apparecchio e degli altri elementi di montaggio,
+– lo stato di buon funzionamento dell’apparecchio;
+– la presenza del marchio di omologazione sugli apparecchi;
+– la presenza della targhetta di montaggio;
+– l’integrità dei sigilli dell’apparecchio e degli altri elementi di montaggio;
 – la circonferenza effettiva dei pneumatici.
 
 b)
@@ -2478,13 +2497,8 @@ b)
 Il controllo dell’osservanza delle disposizioni di cui al capitolo III sezione F
 punto 3 relativo agli errori massimi tollerati in esercizio, verrà eseguito
 almeno una volta ogni sei anni, ma ciascuno stato membro ha facoltà di
-prescrivere un termine più breve per i veicoli immatricolati nel proprio terri45
+prescrivere un termine più breve per i veicoli immatricolati nel proprio territorio. Questo controllo comporta obbligatoriamente la sostituzione della targhetta di montaggio.
 
-0.822.725.22
-
-Tutela dei lavoratori
-
-torio. Questo controllo comporta obbligatoriamente la sostituzione della targhetta di montaggio.
 4. Determinazione degli errori
 La determinazione degli errori all’atto del montaggio e durante l’uso si effettua nelle
 seguenti condizioni, che devono essere considerate normali condizioni di prova:
@@ -2492,15 +2506,15 @@ seguenti condizioni, che devono essere considerate normali condizioni di prova:
 
 46
 
-veicolo a vuoto, in normali condizioni di marcia,
+veicolo a vuoto, in normali condizioni di marcia;
 
 –
 
-pressione dei pneumatici conforme alle indicazioni fornite dal fabbricante,
+pressione dei pneumatici conforme alle indicazioni fornite dal fabbricante;
 
 –
 
-usura dei pneumatici nei limiti ammessi dalle prescrizioni in vigore,
+usura dei pneumatici nei limiti ammessi dalle prescrizioni in vigore;
 
 –
 
@@ -2514,19 +2528,18 @@ internazionali su strada. Acc. europeo
 
 0.822.725.22
 
-Appendice 1B47
+Appendice 1B48
 
 Disposizioni relative a costruzione, prova, montaggio e controllo
 del materiale di registrazione digitale utilizzato nei trasporti
 su strada
-
 Art. 1
 
 Preambolo
 
 1. Poiché la presente appendice è un adattamento dell’allegato 1B del regolamento
 (CEE) n. 3821/85 del Consiglio del 20 dicembre 1985 relativo all’apparecchio di
-controllo nel settore dei trasporti su strada48, il contenuto di tale allegato non è
+controllo nel settore dei trasporti su strada49, il contenuto di tale allegato non è
 riprodotto nell’AETR in considerazione del suo volume e del suo carattere estremamente tecnico. Per ottenere il testo ufficiale completo e i suoi ulteriori emendamenti,
 le parti contraenti devono riferirsi alla Gazzetta ufficiale dell’Unione europea.
 Il contenuto della presente appendice si limita pertanto a un’introduzione che rinvia
@@ -2555,8 +2568,13 @@ all’apparecchio di controllo nel settore dei trasporti su strada.
 
 Ai fini della presente appendice:
 
-47
+2.1
+
+I termini che figurano nella colonna di sinistra devono essere sostituiti con i
+termini corrispondenti che figurano nella colonna di destra:
+
 48
+49
 
 Introdotta dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
 16 giu. 2014 (RU 2007 2209).
@@ -2568,12 +2586,8 @@ n. 432/2004 del 5 mar. 2004 (GU L 71 del 10 mar. 2004).
 47
 
 0.822.725.22
-2.1
 
 Tutela dei lavoratori
-
-I termini che figurano nella colonna di sinistra devono essere sostituiti con i
-termini corrispondenti che figurano nella colonna di destra:
 
 Termini utilizzati nell’allegato 1B
 
@@ -2653,18 +2667,18 @@ La misurazione delle distanze, come stabilita dall’allegato 1B/dall’appendic
 1B punto I (Definizioni) lettera u), è conforme alle disposizioni della direttiva n. 97/27/CE del Consiglio del 22 luglio 1997, così come emendata
 nell’ultima versione (GU L 233 del 25/08/1997).
 
+2.3.3
+
+L’identificazione del veicolo, come stabilita dall’allegato 1B/dall’appendice
+1B punto I (Definizioni) lettera nn), è conforme alle disposizioni della direttiva n. 76/114/CEE del Consiglio del 18 dicembre 1975 (GU L 24 del
+30/01/1976).
+
 48
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
 internazionali su strada. Acc. europeo
 
 0.822.725.22
-
-2.3.3
-
-L’identificazione del veicolo, come stabilita dall’allegato 1B/dall’appendice
-1B punto I (Definizioni) lettera nn), è conforme alle disposizioni della direttiva n. 76/114/CEE del Consiglio del 18 dicembre 1975 (GU L 24 del
-30/01/1976).
 
 2.3.4
 
@@ -2693,7 +2707,7 @@ il tenore della disposizione 172 è abrogato e sostituito dalla menzione
 la disposizione 174 è modificata come segue:
 «il segno distintivo della parte contraente che ha rilasciato la carta. I segni
 distintivi delle parti contraenti che non sono membro dell’Unione europea
-sono quelli definiti dalla convenzione di Vienna del 196849 sulla circolazione stradale e dalla convenzione di Ginevra del 1949 sulla circolazione stradale.»;
+sono quelli definiti dalla convenzione di Vienna del 196850 sulla circolazione stradale e dalla convenzione di Ginevra del 1949 sulla circolazione stradale.»;
 
 2.4.3
 
@@ -2723,8 +2737,10 @@ le disposizioni 291–295 sono abrogate e sostituite dalla menzione «riservato�
 nell’appendice 9/nella sotto-appendice 9 dell’AETR (Omologazione per tipo
 – Lista dei test minimi prescritti), 1, 1-1, il periodo introduttivo è modificato
 come segue:
+«L’omologazione per tipo del materiale (o di un elemento) di registrazione o
+della carta del tachigrafo si fonda su:».
 
-49
+50
 
 RS 0.741.10
 
@@ -2734,20 +2750,9 @@ RS 0.741.10
 
 Tutela dei lavoratori
 
-«L’omologazione per tipo del materiale (o di un elemento) di registrazione o
-della carta del tachigrafo si fonda su:».
-
-50
-
-Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada. Acc. europeo
-
-0.822.725.22
-
-Appendice 250
+Appendice 251
 
 Marchio e schede di omologazione
-
 I. Marchio di omologazione
 1. Il marchio di omologazione è composto:
 –
@@ -2897,21 +2902,22 @@ numeri attribuiti a tali Paesi nel presente accordo;
 ii)
 
 ai Paesi che non sono parti contraenti dell’accordo del 1958, secondo
-l’ordine cronologico nel quale ratificano il presente accordo o vi aderiscono
+l’ordine cronologico nel quale ratificano il presente accordo o vi aderiscono;
 e
 un numero di omologazione corrispondente al numero della scheda di omologazione stabilita per il prototipo dell’apparecchio di controllo o del foglio
 di registrazione, posto in una posizione qualsiasi in prossimità del rettangolo.
+
+51
 
 50
 
 Aggiornata dalle mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209) e del 20 set. 2010,
 in vigore per la Svizzera dal 20 set. 2010 (RU 2010 5727).
 
-51
+Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
+internazionali su strada. Acc. europeo
 
 0.822.725.22
-
-Tutela dei lavoratori
 
 Nota: Affinché in futuro vi sia conformità tra i segni convenzionali dell’accordo del
 1958 e quelli definiti nell’AETR, bisognerà attribuire lo stesso numero alle nuove
@@ -2923,15 +2929,13 @@ rapporti fra queste dimensioni.
 
 (1) Queste cifre sono state scelte unicamente a titolo di esempio.
 
-II. Scheda di omologazione per i prodotti conformi all’appendice 1
-
-52
-
-Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada. Acc. europeo
+51
 
 0.822.725.22
 
+Tutela dei lavoratori
+
+II. Scheda di omologazione per i prodotti conformi all’appendice 1
 La parte contraente che ha effettuato l’omologazione rilascia al richiedente una
 scheda di omologazione di cui viene riprodotto un modello qui di seguito. Per la
 comunicazione alle altre parti contraenti delle omologazioni accordate o degli eventuali ritiri, ciascuna parte contraente utilizza copie di questo documento.
@@ -2942,14 +2946,14 @@ Comunicazione concernente*
 – il ritiro di omologazione di un modello di apparecchio di controllo;
 – l’omologazione del foglio di registrazione;
 – il ritiro dell’omologazione del foglio di registrazione.
-N. di omologazione........................................................................................................
-1. Marchio di fabbrica o di commercio .....................................................................
+N. di omologazione ........................................................................................................
+1. Marchio di fabbrica o di commercio......................................................................
 2. Denominazione del modello ..................................................................................
 3. Nome del fabbricante .............................................................................................
 4. Indirizzo del fabbricante ........................................................................................
-5. Presentato all’omologazione il ..............................................................................
+5. Presentato all’omologazione il...............................................................................
 6. Laboratorio di prova ..............................................................................................
-7. Data e numero del verbale di laboratorio ..............................................................
+7. Data e numero del verbale di laboratorio...............................................................
 8. Data dell’omologazione .........................................................................................
 9. Data del ritiro dell’omologazione ..........................................................................
 10. Modello (i) di apparecchio(i) di controllo sul(i) quale (i) il foglio è destinato
@@ -2962,19 +2966,19 @@ ad essere utilizzato ...........................................................
 (Firma)
 *
 
+52
+
 Cancellare le menzioni inutili.
 
-III. Scheda di omologazione per i prodotti conformi all’appendice 1B
-53
+Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
-Tutela dei lavoratori
-
+III. Scheda di omologazione per i prodotti conformi all’appendice 1B
 La parte contraente che ha effettuato l’omologazione rilascia al richiedente una
 scheda di omologazione di cui viene riprodotto un modello qui di seguito. Per la
 comunicazione alle altre parti contraenti delle omologazioni accordate o degli eventuali ritiri, ciascuna parte contraente utilizza copie di questo documento.
-
 Scheda di omologazione per i prodotti conformi all’appendice 1B
 Nome dell’amministrazione competente .......................................................................
 Comunicazione concernente (1):
@@ -2988,13 +2992,13 @@ il ritiro dell’omologazione di
  una carta dell’officina
  una carta dell’azienda
  una carta di controllo
-N. di omologazione ........................................................................................................
-1. Marchio di fabbrica o di commercio......................................................................
+N. di omologazione........................................................................................................
+1. Marchio di fabbrica o di commercio .....................................................................
 2. Denominazione del modello ..................................................................................
 3. Nome del fabbricante .............................................................................................
 4. Indirizzo del fabbricante ........................................................................................
-5. Presentato all’omologazione il...............................................................................
-6. Laboratorio(i) di prova...........................................................................................
+5. Presentato all’omologazione il ..............................................................................
+6. Laboratorio(i) di prova ..........................................................................................
 7. Data e numero dei verbali di laboratorio ...............................................................
 8. Data dell’omologazione .........................................................................................
 9. Data del ritiro dell’omologazione ..........................................................................
@@ -3009,14 +3013,13 @@ componente è destinato a essere utilizzato ....................................
 (1) Apporre una croce a ciò che fa al caso.
 (2) Precisare il componente cui si riferisce la comunicazione.
 
-54
-
-Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada. Acc. europeo
+53
 
 0.822.725.22
 
-Appendice 351
+Tutela dei lavoratori
+
+Appendice 352
 
 Formulari tipo
 Conformemente all’articolo 12bis del presente accordo, i trasportatori stradali possono utilizzare i seguenti formulari tipo per facilitare i controlli sulle strade:
@@ -3060,16 +3063,17 @@ lingua diversa dall’inglese (vedi il modello allegato).
 
 2. (Spazio riservato a un eventuale altro formulario)
 
-51
+52
+
+54
 
 Introdotta dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
 (RU 2010 5727).
 
-55
-
 0.822.725.22
 
-Tutela dei lavoratori
+Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
+internazionali su strada. Acc. europeo
 
 Appendice 3 dell’allegato all’AETR
 Formulaire d’attestation d’activités*/Attestation of activities*
@@ -3145,8 +3149,6 @@ Firma del conducente (signature of the driver):
 **
 ***
 
-56
-
 Il presente formulario è disponibile in formato elettronico e stampabile al seguente indirizzo/
 This Form is available in electronic and printable versions at the following address:
 http://www.unece.org/trans/main/sc1/aetr.html.
@@ -3154,12 +3156,13 @@ Accordo europeo relativo alle prestazioni lavorative degli equipaggi dei veicoli
 strada/European Agreement concerning the Work of Crews of Vehicles engaged in International Road Transport.
 Contrassegnare una sola casella/Choose only one box.
 
-Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada. Acc. europeo
+55
 
 0.822.725.22
 
-Campo d’applicazione il 7 ottobre 201452
+Tutela dei lavoratori
+
+Campo d’applicazione il 7 ottobre 201453
 Stati partecipanti
 
 Ratifica
@@ -3204,6 +3207,7 @@ Polonia
 Portogallo
 Regno Unito*
 Romania
+Russia*
 
 20 luglio
 13 febbraio
@@ -3242,8 +3246,11 @@ Romania
 20 settembre
 4 gennaio
 8 dicembre
+31 luglio
 
-52
+53
+
+56
 
 Entrata in vigore
 
@@ -3284,6 +3291,7 @@ Entrata in vigore
 1973
 1978
 1994 A
+1978 A
 
 16 gennaio
 12 agosto
@@ -3322,6 +3330,11 @@ Entrata in vigore
 5 gennaio
 18 agosto
 6 giugno
+27 gennaio
+
+RU 2003 1765, 2007 2059, 2011 1611 e 2014 3287.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2007
 1997
@@ -3360,16 +3373,10 @@ Entrata in vigore
 1976
 1978
 1995
+1979
 
-RU 2003 1765, 2007 2059, 2011 1611 e 2014 3287.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
-57
-
-0.822.725.22
-
-Tutela dei lavoratori
+Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
+internazionali su strada. Acc. europeo
 
 Stati partecipanti
 
@@ -3378,7 +3385,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Russia*
 San Marino
 Serbia
 Slovacchia*
@@ -3393,7 +3399,6 @@ Ucraina
 Ungheria
 Uzbekistan
 
-31 luglio
 25 aprile
 12 marzo
 28 maggio
@@ -3410,11 +3415,10 @@ Uzbekistan
 
 *
 
-58
+0.822.725.22
 
 Entrata in vigore
 
-1978 A
 2007 A
 2001 S
 1993 S
@@ -3429,7 +3433,6 @@ Entrata in vigore
 1999 A
 1998 A
 
-27 gennaio
 21 ottobre
 27 aprile
 1° gennaio
@@ -3444,7 +3447,6 @@ Entrata in vigore
 19 aprile
 19 aprile
 
-1979
 2007
 1992
 1993
@@ -3464,3 +3466,11 @@ Le riserve e le dichiarazioni non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+57
+
+0.822.725.22
+
+58
+
+Tutela dei lavoratori
