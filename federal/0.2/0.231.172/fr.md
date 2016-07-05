@@ -4,8 +4,8 @@ sr: "0.231.172"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718"
 title: "Convention du 29 octobre 1971 pour la protection des producteurs de phonogrammes contre la reproduction non autorisée de leurs phonogrammes"
 lang: "fr"
-version: "2009-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20090407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20090407-fr-pdf-a.pdf"
+version: "2016-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20160706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20160706-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 4 juin 19921
 Instrument de ratification déposé par la Suisse le 24 juin 1993
 Entrée en vigueur pour la Suisse le 30 septembre 1993
 
-(Etat le 25 mai 2009)
+(Etat le 6 juillet 2016)
 
 Les Etats contractants,
 préoccupés par l’expansion croissante de la reproduction non autorisée des phonogrammes et par le tort qui en résulte pour les intérêts des auteurs, des artistes interprètes ou exécutants et des producteurs de phonogrammes;
@@ -35,6 +35,7 @@ de la Propriété Intellectuelle;
 soucieux de ne porter atteinte en aucune façon aux conventions internationales en
 vigueur et, en particulier, de n’entraver en rien une plus large acceptation de la Convention de Rome du 26 octobre 1961 qui accorde une protection aux artistes interprètes ou exécutants et aux organismes de radiodiffusion, aussi bien qu’aux producteurs de phonogrammes;
 sont convenus de ce qui suit:
+
 Art. 1
 Aux fins de la présente Convention, on entend par:
 a)
@@ -100,8 +101,8 @@ législation nationale, apporter des limitations à la protection des producteur
 
 2
 
-Protection des producteurs de phonogrammes
-contre la reproduction non autorisée de leurs phonogrammes
+Protection des producteurs de phonogrammes contre la reproduction
+non autorisée de leurs phonogrammes. Conv.
 
 0.231.172
 
@@ -189,8 +190,8 @@ est rendue applicable par un autre Etat contractant en vertu dudit alinéa.
 
 RS 0.193.501
 
-Protection des producteurs de phonogrammes
-contre la reproduction non autorisée de leurs phonogrammes
+Protection des producteurs de phonogrammes contre la reproduction
+non autorisée de leurs phonogrammes. Conv.
 
 0.231.172
 
@@ -246,7 +247,7 @@ Fait à Genève, ce vingt-neuf octobre 1971.
 
 Droit d’auteur
 
-Champ d’application le 25 mai 20093
+Champ d’application le 6 juillet 20163
 Etats parties
 
 Ratification
@@ -254,6 +255,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Albanie
 Allemagne
 Argentine
 Arménie
@@ -292,6 +294,7 @@ Hongrie
 Inde
 Israël
 
+26 mars
 7 février
 19 mars
 31 octobre
@@ -336,6 +339,7 @@ Israël
 
 Entrée en vigueur
 
+2001
 1974
 1973 A
 2002 A
@@ -374,6 +378,7 @@ Entrée en vigueur
 1974
 1978
 
+26 juin
 18 mai
 30 juin
 31 janvier
@@ -412,6 +417,7 @@ Entrée en vigueur
 12 février
 1er mai
 
+2001
 1974
 1973
 2003
@@ -450,11 +456,12 @@ Entrée en vigueur
 1975
 1978
 
+RO 1993 2718, 2003 2505, 2006 4203, 2009 2505, 2016 2619.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-Protection des producteurs de phonogrammes
-contre la reproduction non autorisée de leurs phonogrammes
+Protection des producteurs de phonogrammes contre la reproduction
+non autorisée de leurs phonogrammes. Conv.
 
 Etats parties
 
@@ -503,6 +510,7 @@ Slovaquie
 Slovénie
 Suède
 Suisse
+Tadjikistan
 Togo
 Trinité-et-Tobago
 
@@ -546,6 +554,7 @@ Trinité-et-Tobago
 9 juillet
 18 janvier
 24 juin
+26 novembre
 10 mars
 27 juin
 
@@ -593,6 +602,7 @@ Entrée en vigueur
 1996 A
 1973
 1993
+2012 A
 2003 A
 1988 A
 
@@ -636,6 +646,7 @@ Entrée en vigueur
 15 octobre
 18 avril
 30 septembre
+26 février
 10 juin
 1er octobre
 
@@ -679,9 +690,9 @@ Entrée en vigueur
 1996
 1973
 1993
+2013
 2003
 1988
-
 7
 
 0.231.172
@@ -705,8 +716,6 @@ Vietnam
 30 juillet
 6 avril
 
-*
-
 Entrée en vigueur
 
 1999 A
@@ -724,7 +733,7 @@ Entrée en vigueur
 1982
 2005
 
-Réserves et déclarations, voir ci-après.
+* Réserves et déclarations, voir ci-après.
 
 Réserves et déclarations
 Chine (Hong Kong)
@@ -734,11 +743,14 @@ base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
 de la République populaire de Chine. En vertu de la déclaration chinoise du 17 juin
 1997, la convention est également applicable à la RAS Hong Kong à partir du 1er
 juillet 1997.
+
 Finlande
 La Finlande a déclaré, conformément à l’art. 7.4) de la convention, qu’elle appliquera le critère selon lequel elle assure aux producteurs de phonogrammes une protection établie seulement en fonction du lieu de la première fixation au lieu de celui
 de la nationalité du producteur.
+
 Italie
 Même déclaration que la Finlande.
+
 Pays-Bas
 La convention est applicable au Royaume en Europe.
 

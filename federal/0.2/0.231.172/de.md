@@ -4,8 +4,8 @@ sr: "0.231.172"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718"
 title: "Übereinkommen vom 29. Oktober 1971 zum Schutz der Hersteller von Tonträgern gegen die unerlaubte Vervielfältigung ihrer Tonträger"
 lang: "de"
-version: "2009-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20090407/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20090407-de-pdf-a.pdf"
+version: "2016-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20160706/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20160706-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Ratifikationsurkunde hinterlegt am 24. Juni 1993
 In Kraft getreten für die Schweiz am 30. September 1993
 
-(Stand am 25. Mai 2009)
+(Stand am 6. Juli 2016)
 
 Die Vertragsstaaten,
 in Sorge über die weit verbreitete und zunehmende unerlaubte Vervielfältigung von
@@ -60,10 +60,11 @@ d)
 «Verbreitung an die Öffentlichkeit» jede Handlung, durch die Vervielfältigungsstücke eines Tonträgers der Allgemeinheit oder einem Teil der Allgemeinheit unmittelbar oder mittelbar angeboten werden.
 
 AS 1993 2718; BBl 1989 III 477
-1
 Art. 1 Abs. 1 Bst. c des BB vom 4. Juni 1992 (AS 1993 2634).
-2
 SR 0.231.171
+
+1
+2
 
 1
 
@@ -105,7 +106,7 @@ werden, wenn alle folgenden Bedingungen erfüllt sind:
 2
 
 Schutz der Hersteller von Tonträgern gegen die unerlaubte
-Vervielfältigung ihrer Tonträger
+Vervielfältigung ihrer Tonträger. Übereink.
 
 0.231.172
 
@@ -199,7 +200,7 @@ anderen Vertragsstaat aufgrund von Absatz (3) anwendbar gemacht wird.
 SR 0.193.501
 
 Schutz der Hersteller von Tonträgern gegen die unerlaubte
-Vervielfältigung ihrer Tonträger
+Vervielfältigung ihrer Tonträger. Übereink.
 
 0.231.172
 
@@ -256,7 +257,7 @@ Geschehen zu Genf am 29. Oktober 1971.
 
 Urheberrecht
 
-Geltungsbereich am 25. Mai 20094
+Geltungsbereich am 6. Juli 20164
 Vertragsstaaten
 
 Ratifikation
@@ -266,6 +267,7 @@ Nachfolgeerklärung (N)
 Inkrafttreten
 
 Ägypten
+Albanien
 Argentinien
 Armenien
 Aserbaidschan
@@ -302,10 +304,10 @@ Kenia
 Kirgisistan
 Kolumbien
 Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
 
 15. Dezember 1977 B
+26. März
+2001
 19. März
 1973 B
 31. Oktober
@@ -370,13 +372,11 @@ Kroatien
 1994
 25. Juli
 1977 B
-1. Juli
-1987 B
-20. Januar
-2000 B
 
 23. April
 1978
+26. Juni
+2001
 30. Juni
 1973
 31. Januar
@@ -444,22 +444,19 @@ Kroatien
 16. Mai
 1994
 29. November 1977
-10. Oktober
-1987
-20. April
-2000
 
 4
 
 6
 
+AS 1993 2718, 2003 2505, 2006 4203, 2009 2505 und 2016 2619.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+(www.eda.admin.ch/vertraege).
 
 0.231.172
 
 Schutz der Hersteller von Tonträgern gegen die unerlaubte
-Vervielfältigung ihrer Tonträger
+Vervielfältigung ihrer Tonträger. Übereink.
 
 Vertragsstaaten
 
@@ -469,6 +466,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Korea (Süd-)
+Kroatien
 Lettland
 Liberia
 Liechtenstein
@@ -496,6 +495,7 @@ Slowakei
 Slowenien
 Spanien
 St. Lucia
+Tadschikistan
 Togo
 Trinidad und Tobago
 Tschechische Republik
@@ -509,9 +509,11 @@ Bermudas
 Britische Jungferninseln
 Gibraltar
 Insel Man
-Kaimaninseln
-Montserrat
 
+1. Juli
+1987 B
+20. Januar
+2000 B
 29. April
 1997 B
 16. September 2005 B
@@ -561,6 +563,7 @@ Montserrat
 1974
 2. Januar
 2001 B
+26. November 2012 B
 10. März
 2003 B
 27. Juni
@@ -579,9 +582,11 @@ Montserrat
 4. Dezember 1974
 4. Dezember 1974
 4. Dezember 1974
-4. Dezember 1974
-4. Dezember 1974
 
+10. Oktober
+1987
+20. April
+2000
 23. August
 1997
 16. Dezember 2005
@@ -632,6 +637,8 @@ Montserrat
 1974
 2. April
 2001
+26. Februar
+2013
 10. Juni
 2003
 1. Oktober
@@ -657,11 +664,6 @@ Montserrat
 1975
 4. März
 1975
-4. März
-1975
-4. März
-1975
-
 7
 
 0.231.172
@@ -674,24 +676,29 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Kaimaninseln
+Montserrat
 Vietnam
 Zypern
 
+4. Dezember 1974
+4. Dezember 1974
 6. April
-25. Juni
-
-*
-
-Inkrafttreten
-
 2005 B
+25. Juni
 1993 B
 
+4. März
+1975
+4. März
+1975
 6. Juli
 2005
 30. September 1993
 
-Vorbehalte und Erklärungen siehe hiernach.
+* Vorbehalte und Erklärungen siehe hiernach.
 
 Vorbehalte und Erklärungen
 China
