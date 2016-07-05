@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.01"
 title: "Règlement d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/179455/fr"
+version: "2016-07-06"
+source: "https://www.lexfind.ch/tolv/179457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31816"
 format: "pdf"
 ---
@@ -103,44 +103,40 @@ Art. 12 Office cantonal de l'inspection et des relations du travail
 de l'ordonnance.
 2 Le montant de l'émolument est fixé selon la nature de l'autorisation de travail sollicitée.
 3 Le barème suivant est applicable :
-a) demandes de courte durée (art. 19, al. 4, lettre b, et 34 de l’ordonnance)
+a) demandes de courte durée (art. 19, al. 4, lettre b, de l'ordonnance)
 b) demandes d'autorisation pour l'exercice d'une première activité des requérants d'asile et des personnes admises à titre provisoire
 
-75 F(6)
-50 F
+75 fr.(7)
+50 fr.
 
-c) demandes d'autorisation pour frontalier, séjour de courte durée et exercice d'une première activité dans le cadre du regroupement familial 250 F (6)
+c) demandes d'autorisation pour frontalier, demandes d'autorisation de courte durée et exercice d'une première activité dans le cadre du regroupement familial 250 fr.(7)
 d) demande de passage d'une activité salariée à une activité indépendante
 
-250 F (6)
+250 fr.(6)
 
 e) demandes d'autorisation de séjour à l'année
 
-350 F (6)
+350 fr.(6)
 
 f) demande de changement d'emploi soumise à contrôle pour les ressortissants étrangers résidents et les frontaliers
 
-75 F(6)
+75 fr.(6)
 
 g) demande de prolongation et de renouvellement de l'autorisation ne nécessitant pas un examen approfondi
 
-75 F(6)
+75 fr.(6)
 
 h) demande de prolongation et de renouvellement de l’autorisation nécessitant un examen approfondi
 
-200 F (6)
+200 fr.(6)
 
 i) menace de sanction (art. 122, al. 2, de la loi fédérale)
 
-300 F (6)
+300 fr.(6)
 
 j) sanction (art. 122, al. 1, de la loi fédérale)
 
-600 F (6)
-
-k) décision fixant ou modifiant le nombre maximal d'artistes de cabaret par établissement
-
-250 F (6)
+600 fr.(6)
 
 4 Les demandes en reconsidération sont soumises aux mêmes émoluments que ceux applicables aux demandes initiales.
 5 L'office cantonal de l'inspection et des relations du travail facture l'émolument dès réception du dossier de l'office cantonal de la population et des migrations. Il peut en exiger le
@@ -210,6 +206,10 @@ Entrée en vigueur
 02.07.2014
 01.07.2015
 
+29.06.2016
+
+06.07.2016
+
 Modifications :
 1. n.t. : 4/3
 2. n.t. : 5/2
@@ -218,3 +218,4 @@ Modifications :
 5. n.t. : 2, 3/1, 6/1, 6/2, 6/3, 6/6, 8, 10/1, 10/2, 11, 12/5, 14/2, 15
 6. n. : 12/7;
 n.t. : 12/3a, 12/3c, 12/3d, 12/3e, 12/3f, 12/3g, 12/3h, 12/3i, 12/3j, 12/3k, 12/6
+7. n.t. : 12/3a, 12/3c; a. : 12/3k
