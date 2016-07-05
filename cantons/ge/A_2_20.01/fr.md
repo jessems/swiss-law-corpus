@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2016-05-25"
-source: "https://www.lexfind.ch/tolv/179774/fr"
+version: "2016-07-06"
+source: "https://www.lexfind.ch/tolv/179775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -84,7 +84,7 @@ s) la commission d'examens instituée par le règlement d’exécution de la loi
 t) la commission consultative instituée par la loi sur les taxis et limousines;
 u) la commission d’examen instituée par la loi sur les taxis et limousines pour l’obtention de la carte professionnelle;
 v) la commission de discipline instituée par la loi sur les taxis et limousines;
-w) la commission d'examens des avocats;
+w) (36)
 x) la commission en matière d’honoraires d’avocat;
 y) la commission d'examens des notaires;
 z) la commission de surveillance des notaires;
@@ -106,8 +106,8 @@ e) la chambre des architectes et des ingénieurs;
 f) (34)
 g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
 h) la commission consultative sur les questions énergétiques;
-i) la commission du standard énergétique;
 
+i) la commission du standard énergétique;
 j) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les économies d’énergie;
 k) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
 l) la commission des monuments, de la nature et des sites;
@@ -196,8 +196,8 @@ Le fonctionnement de la commission émarge au budget du département auquel elle
 Art. 14 Règlement interne
 Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 Art. 15 Présidence
-La présidence de la commission :
 
+La présidence de la commission :
 a) assure la planification des tâches et leur suivi;
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
 c) traite les affaires courantes;
@@ -238,13 +238,10 @@ avant et après les séances, y compris celui de rapporter sur un dossier, n’e
 a) pour la présidence, à raison de 85 F par heure;
 b) pour les membres, à raison de 65 F par heure.
 3 En dérogation à l’alinéa 2, la présidence des commissions suivantes est rémunérée à raison de 150 F par heure :
-a) commission d'examens des avocats;
-b) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;
-c) chambre des architectes et des ingénieurs;
-d) commission de surveillance des professions de la santé et des droits des patients. (16)
-4 En dérogation à l’alinéa 2, les membres des commissions suivantes sont rémunérés à raison de 125 F par heure :
-a) commission d'examens des avocats;
-b) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions.
+a) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions; (36)
+b) chambre des architectes et des ingénieurs;(36)
+c) commission de surveillance des professions de la santé et des droits des patients. (36)
+4 En dérogation à l’alinéa 2, les membres de l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux victimes d’infractions sont rémunérés à raison de 125 F par heure. (36)
 5 En dérogation à l'alinéa 2, les membres et les suppléants de la commission de surveillance des professions de la santé et des droits des patients sont rémunérés à raison de 85 F par
 heure.(16)
 6 En dérogation à l’alinéa 1, le membre de la commission foncière agricole, exerçant la fonction de secrétaire-juriste en application de l’article 2, alinéa 2, du règlement d’exécution de la
@@ -278,8 +275,8 @@ par analogie en ce qui concerne le remboursement aux membres de la commission de
 Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
-
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
+
 indemnités et les aides financières, du 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus de l’institution ou dépasse
 100 000 F.
 
@@ -379,6 +376,7 @@ Entrée en vigueur
 28.10.2015
 16.12.2015
 18.05.2016
+29.06.2016
 
 29.08.2012
 01.01.2013
@@ -403,6 +401,7 @@ Entrée en vigueur
 01.01.2016
 19.12.2015
 25.05.2016
+06.07.2016
 
 Modifications :
 1. n. : 7/k
@@ -444,3 +443,5 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 33. n. : 4/hh; n.t. : 4/s
 34. n.t. : 1, 3; a. : 2/d, 4/a, 4/e, 4/m, 5/f, 6/b, 6/s
 35. n. : 4/a
+36. n.t. : 24/4;
+a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
