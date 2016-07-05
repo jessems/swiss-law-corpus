@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convenzione del 5 ottobre 1961 che sopprime la legalizzazione degli atti pubblici esteri (con. all. e elenchi)"
 lang: "it"
-version: "2015-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20150611/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20150611-it-pdf-a.pdf"
+version: "2016-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20160706/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20160706-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 10 gennaio 1973
 Entrata in vigore per la Svizzera l’11 marzo 1973
 
-(Stato 11 giugno 2015)
+(Stato 6 luglio 2016)
 
 Gli Stati firmatari della presente Convenzione,
 desiderosi di sopprimere la legalizzazione diplomatica o consolare degli atti pubblici
@@ -69,7 +69,7 @@ Art. 1 cpv. 1 del DF del 27 apr. 1972 (RU 1973 348).
 
 0.172.030.4
 
-Legalizzazioni
+Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
 
 Art. 2
 Ciascuno Stato contraente dispensa dalla legalizzazione gli atti cui si applica la presente Convenzione e che devono essere prodotti sul proprio territorio. La legalizzazione, giusta la presente Convenzione, concerne solo la formalità secondo la quale
@@ -101,7 +101,7 @@ momento del deposito del suo strumento di ratifica o d’adesione o della sua di
 
 2
 
-Abolizione degli atti pubblici esteri. Conv.
+Soppressione della legalizzazione degli atti pubblici esteri. Conv.
 
 0.172.030.4
 
@@ -149,7 +149,7 @@ Bassi.
 
 0.172.030.4
 
-Legalizzazioni
+Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
 
 Nondimeno l’adesione avrà effetto solo rispetto agli Stati contraenti che non
 l’avranno impugnata entro sei mesi dalla ricezione della notifica prevista nell’articolo 15 lettera d). Una tale impugnazione dovrà essere notificata al Ministero degli
@@ -199,7 +199,7 @@ d)
 le adesioni e obiezioni di cui all’articolo 12 e la data in cui le adesioni
 avranno effetto;
 
-Abolizione degli atti pubblici esteri. Conv.
+Soppressione della legalizzazione degli atti pubblici esteri. Conv.
 
 e)
 
@@ -224,7 +224,7 @@ al Liechtenstein e alla Turchia.
 
 0.172.030.4
 
-Legalizzazioni
+Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
 
 Allegato
 
@@ -274,15 +274,17 @@ Sigillo/bollo
 
 6
 
+Soppressione della legalizzazione degli atti pubblici esteri. Conv.
+
 0.172.030.4
 
-Abolizione degli atti pubblici esteri. Conv.
-
-Elenco delle autorità svizzere competenti a postillare giusta
-la Convenzione che sopprime la legalizzazione degli atti pubblici esteri
+Elenco delle autorità svizzere competenti a postillare giusta la
+Convenzione che sopprime la legalizzazione degli atti pubblici esteri
 Approvato dal Consiglio federale il 21 dicembre 1972
+
 A. Autorità della Confederazione:
 La Cancelleria federale
+
 B. Autorità cantonali:
 Cantone di Zurigo
 Cantone di Berna
@@ -328,8 +330,7 @@ Die Staatskanzlei
 Die Kantonskanzlei
 Die Ratskanzlei
 Die Staatskanzlei
-Die Standeskanzlei
-(La Cancelleria dello Stato)
+Die Standeskanzlei (La Cancelleria dello Stato)
 Pass- und Patentamt
 Die Staatskanzlei
 La Cancelleria dello Stato
@@ -357,7 +358,7 @@ La designazione è stata adattata in applicazione dell’art. 12 cpv. 2 della L 
 
 0.172.030.4
 
-Legalizzazioni
+Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
 
 Elenco delle autorità estere competenti a postillare giusta l’articolo
 3 capoverso 1 della convenzione7
@@ -372,11 +373,11 @@ http://hcch.e-vision.nl/index_fr.php?act=conventions.authorities&cid=41
 od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
 internazionali, 3003 Berna (RU 2006 619, 2011 4609).
 
+Soppressione della legalizzazione degli atti pubblici esteri. Conv.
+
 0.172.030.4
 
-Abolizione degli atti pubblici esteri. Conv.
-
-Campo d’applicazione l’11 giugno 20158
+Campo d’applicazione del 6 luglio 20168
 Stati partecipanti
 
 Ratifica
@@ -384,14 +385,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Albaniaa
+Albania a
 Andorra
 Antigua e Barbuda
 Argentina*
 Armenia
 Australia*
 Austria
-Azerbaigianb
+Azerbaigian b
 Bahamas
 Bahrein*
 Barbados
@@ -400,27 +401,27 @@ Belgio
 Belize
 Bosnia e Erzegovina*
 Botswana
+Brasile*
 Brunei
 Bulgaria
-Burundic
+Burundi c
 Capo Verde
 Ceca Repubblica
+Cile
 Cina
-Hong Kongd*
-Macaoe
+Hong Kong d*
+Macao e
 Cipro
 Colombia*
 Corea (Sud)
 Costa Rica
 Croazia
-Danimarcaf
+Danimarca f
 Dominica
-Dominicana, Repubblicag
+Dominicana, Repubblica g
 Ecuador*
 El Salvador
 Estonia
-Figi
-Finlandia
 
 3 settembre
 15 aprile
@@ -438,11 +439,13 @@ Finlandia
 17 luglio
 1° ottobre
 16 settembre
+2 dicembre
 23 febbraio
 1° agosto
 10 giugno
 7 maggio
 23 giugno
+16 dicembre
 
 2003 A
 1996 A
@@ -460,11 +463,13 @@ Finlandia
 1992 A
 1993 S
 1968 S
+2015 A
 1987 A
 2000 A
 2014 A
 2009 A
 1998 A
+2015 A
 
 9 maggio
 2004
@@ -493,6 +498,8 @@ Finlandia
 6 marzo
 1992
 30 settembre 1966
+14 agosto
+2016
 3 dicembre 1987
 29 aprile
 2001
@@ -502,6 +509,8 @@ Finlandia
 2010
 16 marzo
 1999
+30 agosto
+2016
 
 12 giugno
 10 dicembre
@@ -516,8 +525,6 @@ Finlandia
 2 luglio
 14 settembre
 11 dicembre
-29 marzo
-27 giugno
 
 1985
 1999
@@ -532,8 +539,6 @@ Finlandia
 2004 A
 1995 A
 2000 A
-1971 S
-1985
 
 1° luglio
 20 dicembre
@@ -548,8 +553,6 @@ Finlandia
 2 aprile
 31 maggio
 30 settembre
-10 ottobre
-26 agosto
 
 8
 
@@ -568,12 +571,10 @@ Entrata in vigore
 2005
 1996
 2001
-1970
-1985
 
 RU 1973 349, 1976 477, 1977 765, 1978 210 1718, 1980 669, 1982 154, 1983 1175, 1986
 175, 1987 317, 1988 1177, 1993 973, 1998 2318, 2003 2401, 2006 619, 2007 3345, 2010
-783, 2011 4609, 2013 1235 e 2015 2121.
+783, 2011 4609, 2013 1235, 2015 2121, 2016 2615.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -581,7 +582,7 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.172.030.4
 
-Legalizzazioni
+Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
 
 Stati partecipanti
 
@@ -590,25 +591,25 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Figi
+Finlandia
 Francia
-Comoreh
+Comore h
 Guadalupa
 Guayana francese
 Isole Wallis e Futuna
 Martinica
 Nuova Caledonia
-Nuove Ebridi (Condominio
-franco-britannico)h
 Polinesia francese
 Riunione
 St. Pierre e Miquelon
-Georgiai *
+Georgia*
 Germania
 Giappone
 Grecia
 Grenada
 Honduras
-Indiaj
+India i
 Irlanda
 Islanda
 Isole Cook
@@ -616,25 +617,27 @@ Isole Marshall
 Israele
 Italia
 Kazakistan*
-Kirghizistank
+Kirghizistan j
+Kosovo k
 Lesotho
 Lettonia
-Liberial
+Liberia l
 Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
 Malawi
 Malta
+Marocco m
 Maurizio
 Messico
-Moldovam
+Moldova n
 Monaco
-Mongolian
+Mongolia o
 Montenegro
-Namibia
-Nicaragua
 
+29 marzo
+27 giugno
 25 novembre
 25 novembre
 25 novembre
@@ -642,24 +645,6 @@ Nicaragua
 25 novembre
 25 novembre
 25 novembre
-
-1964
-1964
-1964
-1964
-1964
-1964
-1964
-
-24 gennaio
-24 gennaio
-24 gennaio
-24 gennaio
-24 gennaio
-24 gennaio
-24 gennaio
-
-17 dicembre
 25 novembre
 25 novembre
 25 novembre
@@ -678,6 +663,7 @@ Nicaragua
 13 dicembre
 5 aprile
 15 novembre
+6 novembre
 24 aprile
 11 maggio
 24 maggio
@@ -687,16 +673,27 @@ Nicaragua
 23 settembre
 24 febbraio
 12 giugno
+27 novembre
 20 dicembre
 1° dicembre
 19 giugno
 24 aprile
 2 aprile
 30 gennaio
-25 aprile
-7 settembre
 
-1965 A
+10
+
+Entrata in vigore
+
+1971 S
+1985
+1964
+1964
+1964
+1964
+1964
+1964
+1964
 1964
 1964
 1964
@@ -715,6 +712,7 @@ Nicaragua
 1977
 2000 A
 2010 A
+2015 A
 1972 S
 1995 A
 1995 A
@@ -724,17 +722,32 @@ Nicaragua
 1993 S
 1967 A
 1967 A
+2015 A
 1968 S
 1994 A
 2006 A
 2002 A
 2009 A
 2007 S
-2000 A
-2012 A
 
-15 febbraio
-1966
+10 ottobre
+1970
+26 agosto
+1985
+24 gennaio
+1965
+24 gennaio
+1965
+24 gennaio
+1965
+24 gennaio
+1965
+24 gennaio
+1965
+24 gennaio
+1965
+24 gennaio
+1965
 24 gennaio
 1965
 24 gennaio
@@ -769,6 +782,8 @@ Nicaragua
 2001
 31 luglio
 2011
+14 luglio
+2016
 4 ottobre
 1966
 30 gennaio
@@ -784,6 +799,8 @@ Nicaragua
 2 dicembre 1967
 3 marzo
 1968
+14 agosto
+2016
 12 marzo
 1968
 14 agosto
@@ -794,26 +811,10 @@ Nicaragua
 31 dicembre 2009
 3 giugno
 2006
-30 gennaio
-2001
-14 maggio
-2013
 
-10
-
-Entrata in vigore
-
-1965
-1965
-1965
-1965
-1965
-1965
-1965
+Soppressione della legalizzazione degli atti pubblici esteri. Conv.
 
 0.172.030.4
-
-Abolizione degli atti pubblici esteri. Conv.
 
 Stati partecipanti
 
@@ -824,6 +825,8 @@ successione (S)
 
 Entrata in vigore
 
+Namibia
+Nicaragua
 Niue
 Norvegia
 Nuova Zelanda*
@@ -835,29 +838,27 @@ Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
 Panama
-Paraguayo
-Perùp
+Paraguay p
+Perù q
 Polonia
 Portogallo
 Territori portoghesi
 Regno Unito
 Anguilla
 Bermuda
-Gibilterraq
+Gibilterra r
 Guernesey
-Guiana britannicah
+Guiana britannica h
 Isola di Man
 Isole Caimane
 Isole Falkland
-Isole Gilbert e Elliceh
-Isole Salomone britannicheh
+Isole Gilbert e Ellice h
+Isole Salomone britanniche h
 Isole Turche e Caicos
 Isole Vergini britanniche
 Jersey
 Montserrat
-Nuove Ebridi (Condominio
-franco-britannico)h
-Rodesia del Sudh
+Rodesia del Sud h
 Sant’Elena e dipendenze
 (Ascension e Tristan da
 Cunha)
@@ -869,6 +870,8 @@ Saint Lucia
 Saint Vincent e Grenadine
 Samoa
 
+25 aprile
+7 settembre
 10 giugno
 30 maggio
 7 febbraio
@@ -877,6 +880,8 @@ Samoa
 1° marzo
 1° marzo
 
+2000 A
+2012 A
 1998 A
 1983
 2001 A
@@ -885,6 +890,8 @@ Samoa
 1967 A
 1967 A
 
+30 gennaio
+14 maggio
 2 marzo
 29 luglio
 22 novembre
@@ -893,6 +900,8 @@ Samoa
 30 aprile
 30 aprile
 
+2001
+2013
 1999
 1983
 2001
@@ -924,6 +933,7 @@ Samoa
 24 febbraio
 21 agosto
 24 febbraio
+24 febbraio
 
 1967 A
 1967 A
@@ -947,6 +957,7 @@ Samoa
 1965 A
 1965 A
 1964 A
+1965 A
 1965 A
 
 30 aprile
@@ -972,6 +983,7 @@ Samoa
 25 aprile
 24 gennaio
 25 aprile
+25 aprile
 
 1967
 1967
@@ -995,17 +1007,6 @@ Samoa
 1965
 1965
 1965
-1965
-
-24 febbraio
-24 febbraio
-
-1965 A
-1965 A
-
-25 aprile
-25 aprile
-
 1965
 1965
 
@@ -1048,7 +1049,7 @@ Samoa
 
 0.172.030.4
 
-Legalizzazioni
+Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
 
 Stati partecipanti
 
@@ -1070,13 +1071,14 @@ Suriname
 Svezia
 Svizzera
 Swaziland
+Tagikistan s
 Tonga*
 Trinidad e Tobago
 Turchia
-Ucraina
+Ucraina*
 Ungheria*
 Uruguay
-Uzbekistanr
+Uzbekistan t
 Vanuatu
 Venezuela
 
@@ -1093,6 +1095,7 @@ Venezuela
 2 marzo
 10 gennaio
 17 luglio
+20 febbraio
 28 ottobre
 28 ottobre
 31 luglio
@@ -1132,6 +1135,7 @@ Entrata in vigore
 1999
 1973
 1978 S
+2015 A
 1971 S
 1999 A
 1985
@@ -1155,6 +1159,7 @@ Entrata in vigore
 1° maggio
 11 marzo
 6 settembre
+31 ottobre
 4 giugno
 14 luglio
 29 settembre
@@ -1178,6 +1183,7 @@ Entrata in vigore
 1999
 1973
 1968
+2015
 1970
 2000
 1985
@@ -1189,10 +1195,9 @@ Entrata in vigore
 1999
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet della Conferenza dell’Aja: http://hcch.evision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-L’adesione dell’Albania non è stata accettata dalla Germania, dal Belgio, dalla Spagna e
-dalla Grecia.
+Le riserve e dichiarazione non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet della Conferenza dell’Aja: http://hcch.evision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+L’adesione dell’Albania non è stata accettata dalla Germania, dalla Spagna e dalla Grecia.
 L’adesione dell’Azerbaigian non è stata accettata dalla Germania.
 L’adesione del Burundi non è stata accettata dalla Germania, dall’Austria, dalla Polonia e
 dalla Repubblica Ceca.
@@ -1208,7 +1213,7 @@ La Conv. non si applica alle Isole Faeröer né alla Groenlandia.
 L’adesione della Repubblica Dominicana non è stata accettata dalla Germania, dai Paesi
 Bassi, dall’Austria e dal Belgio.
 
-Abolizione degli atti pubblici esteri. Conv.
+Soppressione della legalizzazione degli atti pubblici esteri. Conv.
 
 Stati partecipanti
 
@@ -1227,20 +1232,27 @@ Questo paese é diventato indipendente. Nessuna dichiarazione é stata fatta sul
 mantenimento in vigore della Convenzione. Data dell’indipendenza: la Guyana britannica é
 diventa la Repubblica di Guyana (26 mag. 1966); le Isole Salomone britanniche sono
 diventata le Isole Salomone (7 lug. 1978); le Isole Gilbert ed Ellice sono diventate Kiribati
-(12 lug. 1979), rispettivamente Tuvalu (1° ott. 1978); le Nuove Ebridi sono diventate Repubblica di Vanuatu (30 lug. 1980); la Rhodesia del Sud é diventata la Repubblica dello
-Zimbabwe (18 apr. 1980).
-i L’adesione della Georgia non è stata accettata dalla Grecia.
-j L’adesione dell’India non è stata accettata dalla Germania.
-k L’adesione del Kirghizistan non è stata accettata dal Belgio, dalla Germania, dall’Austria e
+(12 lug. 1979), rispettivamente Tuvalu (1° ott. 1978); la Rhodesia del Sud é diventata la
+Repubblica dello Zimbabwe (18 apr. 1980).
+i L’adesione dell’India non è stata accettata dalla Germania.
+j L’adesione del Kirghizistan non è stata accettata dal Belgio, dalla Germania, dall’Austria e
 dalla Grecia.
+k L’adesione del Kosovo non è stata accettata dalla Germania, dall’Argentina, dall’Australia,
+dall’Azerbaigian, dal Belarus, dalla Cina (Honk Kong e Macao), da Cipro, dall’Ecuador,
+dalla Spagna, dalla Georgia, dalla Grecia, dall’India, da Israele, da Maurizio, dal Messico,
+dalla Moldova, dalla Namibia, dal Nicaragua, dall’Uzbekistan, dal Paraguay, dal Perù, dalla
+Polonia, dalla Romania, dalla Russia, dalla Serbia, dalla Slovacchia, dall’Ucraina e dal
+Venezuela.
 l L’adesione della Liberia non è stata accettata dalla Germania e dal Belgio.
-m L’adesione della Moldova non è stata accettata dalla Germania.
-n L’adesione della Mongolia non è stata accettata dalla Germania, dall’Austria, dal Belgio,
+m L’adesione di Marocco non è stata accettata dalla Germania.
+n L’adesione della Moldova non è stata accettata dalla Germania.
+o L’adesione della Mongolia non è stata accettata dalla Germania, dall’Austria, dal Belgio,
 dalla Finlandia e dalla Grecia.
-o L’adesione del Paraguay non è stata accettata dalla Germania.
-p L’adesione del Perù non è stata accettata dalla Grecia.
-q L’adesione di Gibilterra non è stata accettata dalla Spagna.
-r L’adesione dell’Uzbekistan non è stata accettata dal Belgio, dalla Germania, dall’Austria e
+p L’adesione del Paraguay non è stata accettata dalla Germania.
+q L’adesione del Perù non è stata accettata dalla Grecia.
+r L’adesione di Gibilterra non è stata accettata dalla Spagna.
+s L’adesione di Tagikistan non è stata accettata dall’Austria, dal Belgio e dalla Germania.
+t L’adesione dell’Uzbekistan non è stata accettata dal Belgio, dalla Germania, dall’Austria e
 dalla Grecia.
 
 13
@@ -1249,4 +1261,4 @@ dalla Grecia.
 
 14
 
-Legalizzazioni
+Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
