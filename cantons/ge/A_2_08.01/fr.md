@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/179985/fr"
+version: "2016-07-06"
+source: "https://www.lexfind.ch/tolv/179986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -263,8 +263,8 @@ Etablissements scolaires
 parascolaires, sauf autorisation expresse contraire du département de l'instruction publique, de la culture et du sport.(2)
 Surveillance du trafic routier
 
-8 Les caméras affectées à la vidéosurveillance du trafic routier n’enregistrent pas les images en continu mais peuvent procéder à des enregistrements ponctuels, aux fins d’analyses et
-d’études du trafic. Elles constituent un système de vidéosurveillance sur le domaine public.
+8 Les caméras affectées à la vidéosurveillance du trafic routier peuvent enregistrer les images en continu, aux fins d’analyses et d’études du trafic. Elles constituent un système de
+vidéosurveillance sur le domaine public.(13)
 Délégation à un tiers
 
 9 La délégation à un tiers par l’institution publique exploitant le système de surveillance de l’enregistrement de la visualisation des images ou d’une manière générale de l’exploitation du
@@ -479,6 +479,7 @@ données personnelles
 08.10.2014
 04.03.2015
 20.01.2016
+29.06.2016
 
 03.09.2012
 20.03.2013
@@ -492,6 +493,7 @@ données personnelles
 15.10.2014
 11.03.2015
 27.01.2016
+06.07.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
@@ -506,3 +508,4 @@ Modifications :
 10. n.t. : 1°cons., 13/1b, 22A/1, 22A/9, 22A/11
 11. n.t. : 10/12
 12. n.t. : 6°cons.
+13. n.t. : 16/8
