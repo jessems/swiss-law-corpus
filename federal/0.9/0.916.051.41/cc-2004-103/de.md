@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/103"
 title: "Vereinbarung in Form eines Notenaustauschs vom 31. Januar 2003 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zur Regelung der Beteiligung Liechtensteins an Markt- und Preisstützungsmassnahmen der schweizerischen Landwirtschaftspolitik (mit Anlage und Anhängen)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20160101-de-pdf-a.pdf"
+version: "2016-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20160706/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20160706-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -102,7 +102,8 @@ Beitragsverfügungen sowie die Weiterleitung an die zuständigen schweizerischen
 
 b)
 
-die Auszahlung allfälliger Beiträge an liechtensteinische Antragsteller erfolgt direkt durch das Bundesamt für Landwirtschaft;
+die Auszahlung allfälliger Beiträge an liechtensteinische Antragsteller
+erfolgt direkt durch das Bundesamt für Landwirtschaft;
 
 Beteiligung an Markt- und Preisstützungsmassnahmen
 der schweizerischen Landwirtschaftspolitik. Vereinb. mit Liechtenstein
@@ -233,7 +234,7 @@ der Basis des effektiven Jahresergebnisses bereinigt.
 6
 
 Fassung gemäss Notenaustausch vom 30. Nov. 2011, in Kraft seit 1. Jan. 2011
-(AS 2011 6541). Siehe den Text am Schluss des Anhangs.
+(AS 2011 6541).
 
 5
 
@@ -317,7 +318,8 @@ Anlage7
 8
 
 Diese Anlage wird in der AS nicht veröffentlich (AS 2016 2717). Separatdrucke der
-regelmässig bereinigten Anlage können beim Eidgenössischen Departement für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern bezogen werden
+regelmässig bereinigten Anlage können beim Eidgenössischen Departement für
+auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern bezogen werden
 
 Beteiligung an Markt- und Preisstützungsmassnahmen
 der schweizerischen Landwirtschaftspolitik. Vereinb. mit Liechtenstein
@@ -390,8 +392,8 @@ Viehwirtschaft
 
 8
 
-Bereinigt gemäss Notenaustausch vom 30. Nov. 2011 (AS 2011 6541) und vom
-18./20. Dez. 2017, rückwirkend in Kraft seit 1. Jan. 2016 (AS 2018 545).
+Bereinigt gemäss Notenaustausch vom 30. Nov. 2011, in Kraft seit 1. Jan. 2011
+(AS 2011 6541).
 
 9
 
@@ -435,12 +437,12 @@ Einnahmen
 84
 100
 
-Verwaltungskostenpauschale gemäss Ziff. 3.3 der Vereinbarung:
+Verwaltungskostenpauschale gemäss Ziff. 3.3 der Vereinbarung
 Die von Liechtenstein im Zusammenhang mit der Umsetzung dieser Vereinbarung
 zu entrichtende jährliche Verwaltungskostenpauschale beträgt ab dem Kalenderjahr
-2016 CHF 40 000.–.
+2012 50 000 Franken.
 Die nächste Überprüfung der Verwaltungskostenpauschale durch die zuständigen
-schweizerischen und liechtensteinischen Behörden wird für das Kalenderjahr 2020
+schweizerischen und liechtensteinischen Behörden wird für das Kalenderjahr 2016
 erfolgen.
 
 10
