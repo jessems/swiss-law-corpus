@@ -4,14 +4,13 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/103"
 title: "Accordo sotto forma di uno scambio di note del 31 gennaio 2003 tra la Confederazione Svizzera, da una parte, e il Principato del Liechtenstein, dall'altra, relativo al disciplinamento della partecipazione del Liechtenstein alle misure di sostegno del mercato e dei prezzi della politica agricola svizzera (con appendice e allegati)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20160101-it-pdf-a.pdf"
+version: "2016-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20160706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20160706-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.916.051.41
-
-Traduzione
+Traduzione1
 
 Accordo
 sotto forma di uno scambio di note del 31 gennaio 2003
@@ -19,7 +18,7 @@ tra la Confederazione Svizzera, da una parte, e il Principato
 del Liechtenstein, dall’altra, relativo al disciplinamento
 della partecipazione del Liechtenstein alle misure di sostegno
 del mercato e dei prezzi della politica agricola svizzera
-Approvato dall’Assemblea federale l’11 dicembre 20031
+Approvato dall’Assemblea federale l’11 dicembre 20032
 Entrato in vigore tramite scambio di note il 23 dicembre 2003
 
 (Stato 6 luglio 2016)
@@ -37,20 +36,18 @@ del tenore seguente:
 «Il Dipartimento federale degli affari esteri esprime all’Ambasciata del Principato
 del Liechtenstein la sua massima considerazione e ha l’onore di sottoporle il seguente affare:
 Riferendosi alla legislazione agricola svizzera, applicabile nel Liechtenstein in forza
-del Trattato di unione doganale del 29 marzo 19232 conchiuso tra la Confederazione
+del Trattato di unione doganale del 29 marzo 19233 conchiuso tra la Confederazione
 Svizzera e il Principato del Liechtenstein (Trattato doganale) e tenuto conto in
 particolare dell’articolo 4 capoverso 2 del Trattato doganale, il Dipartimento propone la conclusione di un accordo tra la Svizzera e il Principato del Liechtenstein
 che disciplini la partecipazione di quest’ultimo alle misure di sostegno del mercato e
 dei prezzi della politica agricola svizzera, nel seguente modo.
 
-1. Scopo/Principi
-Il presente Accordo mira a disciplinare la partecipazione del Liechtenstein alle
-misure di sostegno del mercato e dei prezzi della politica agricola svizzera, ivi
-compresa l’applicazione uniforme delle misure collaterali volte ad assicurare condizioni di concorrenza paragonabili nello spazio economico comune SvizzeraLiechtenstein.
 RU 2004 905; FF 2003 5458
 1
-RU 2004 903
+Dal testo originale tedesco.
 2
+RU 2004 903
+3
 RS 0.631.112.514
 
 1
@@ -59,6 +56,10 @@ RS 0.631.112.514
 
 Produzione agricola
 
+1. Scopo/Principi
+Il presente Accordo mira a disciplinare la partecipazione del Liechtenstein alle
+misure di sostegno del mercato e dei prezzi della politica agricola svizzera, ivi
+compresa l’applicazione uniforme delle misure collaterali volte ad assicurare condizioni di concorrenza paragonabili nello spazio economico comune SvizzeraLiechtenstein.
 La partecipazione del Liechtenstein concerne le misure nei settori della produzione e
 dello smercio di prodotti agricoli nonché dell’allevamento, e inoltre le spese dell’Ufficio federale dell’agricoltura (UFAG) nel settore del miglioramento delle basi
 di produzione.
@@ -88,6 +89,11 @@ Si applicano i seguenti principi:
 
 2
 
+Misure di sostegno del mercato e dei prezzi della politica agricola.
+Acc. con il Liechtenstein
+
+0.916.051.41
+
 a)
 
 l’Ufficio dell’agricoltura liechtensteinense effettua il rilevamento dei documenti e dei dati necessari a emanare le decisioni relative alla concessione dei
@@ -98,12 +104,7 @@ b)
 l’Ufficio federale dell’agricoltura effettua direttamente il pagamento di
 eventuali contributi ai richiedenti liechtensteinensi;
 
-Misure di sostegno del mercato e dei prezzi della politica agricola.
-Acc. con il Liechtenstein
-
 c)
-
-0.916.051.41
 
 le autorità competenti e i servizi incaricati si accordano reciprocamente
 l’accesso ai dati, sempre che ciò sia indispensabile all’esecuzione del presente Accordo.
@@ -118,7 +119,7 @@ quando vengono compiuti questi atti d’ufficio.
 
 2.5 Applicabilità della legge svizzera sull’agricoltura
 Riguardo alla partecipazione del Liechtenstein alle misure di cui all’allegato, la
-legge federale del 29 aprile 19983 sull’agricoltura è applicabile nei limiti fissati in
+legge federale del 29 aprile 19984 sull’agricoltura è applicabile nei limiti fissati in
 appendice.
 L’articolo 166 capoverso 2 della legge federale sull’agricoltura non è applicabile,
 sempre che le autorità liechtensteinensi adottino proprie misure equivalenti. L’Ufficio dell’agricoltura liechtensteinense adotta misure amministrative in virtù dell’articolo 169 della suddetta legge, sempre che il Liechtenstein non abbia proprie prescrizioni equivalenti.
@@ -131,16 +132,9 @@ finanziari servono alla protezione, diretta o indiretta, dell’esportazione di 
 svizzeri esclusivamente.
 La quota del Liechtenstein alle singole voci di bilancio è riportata nell’allegato.
 
-2.74 Proprie misure del Liechtenstein
-La partecipazione del Liechtenstein alle misure svizzere non esclude misure supplementari liechtensteinensi volte a garantire condizioni di concorrenza uguali.
-Il Liechtenstein adotta misure di sostegno supplementari, non fondate sui quantitativi, nel settore dell’economia lattiera:
-
-3
 4
 
 RS 910.1
-Nuovo testo giusta lo scambio di note del 30 nov. 2011, in vigore dal 1° gen. 2011
-(RU 2011 6541).
 
 3
 
@@ -148,6 +142,9 @@ Nuovo testo giusta lo scambio di note del 30 nov. 2011, in vigore dal 1° gen. 2
 
 Produzione agricola
 
+2.75 Proprie misure del Liechtenstein
+La partecipazione del Liechtenstein alle misure svizzere non esclude misure supplementari liechtensteinensi volte a garantire condizioni di concorrenza uguali.
+Il Liechtenstein adotta misure di sostegno supplementari, non fondate sui quantitativi, nel settore dell’economia lattiera:
 a)
 
 per compensare sostanziali differenze del prezzo del latte tra la Svizzera
@@ -182,10 +179,6 @@ disposizione i dati relativi al bilancio e al conteggio con il più elevato grad
 dettaglio possibile.
 La quota del Liechtenstein alle singole voci di bilancio è riportata nell’allegato.
 
-3.35 Somma forfettaria per le spese amministrative
-In relazione con l’attuazione del presente Accordo, il Liechtenstein paga una somma
-forfettaria per le spese amministrative, la quale è definita nell’allegato.
-
 5
 
 4
@@ -198,8 +191,11 @@ Acc. con il Liechtenstein
 
 0.916.051.41
 
+3.36 Somma forfettaria per le spese amministrative
+In relazione con l’attuazione del presente Accordo, il Liechtenstein paga una somma
+forfettaria per le spese amministrative, la quale è definita nell’allegato.
 L’ammontare della somma forfettaria è verificato periodicamente, di norma ogni
-quattro anni, dalle competenti autorità svizzere e del Liechtenstein e ridefinita secondo l’onere effettivo. Essa è confermata mediante scambio di note diplomatiche6.
+quattro anni, dalle competenti autorità svizzere e del Liechtenstein e ridefinita secondo l’onere effettivo. Essa è confermata mediante scambio di note diplomatiche.
 
 4. Partecipazione del Liechtenstein a determinati proventi dell’Ufficio
 federale dell’agricoltura
@@ -226,12 +222,10 @@ I contributi del Liechtenstein di cui al numero 5.1 sono versati annualmente a m
 anno sulla base dei crediti di pagamento approvati; l’anno seguente essi vengono
 stabiliti in via definitiva sulla base del risultato annuo effettivo.
 
-6. Modifiche ed evoluzione
-6.1 Modifiche dell’appendice
-L’Ufficio federale dell’agricoltura comunica per scritto i complementi o le modifiche della legislazione agricola svizzera determinanti per il presente Accordo
 6
 
-Vedi anche all. qui avanti.
+Nuovo testo giusta lo scambio di note del 30 nov. 2011, in vigore dal 1° gen. 2011
+(RU 2011 6541).
 
 5
 
@@ -239,6 +233,9 @@ Vedi anche all. qui avanti.
 
 Produzione agricola
 
+6. Modifiche ed evoluzione
+6.1 Modifiche dell’appendice
+L’Ufficio federale dell’agricoltura comunica per scritto i complementi o le modifiche della legislazione agricola svizzera determinanti per il presente Accordo
 all’Ufficio dell’agricoltura liechtensteinense, che li conferma dopo che è stata raggiunta un’intesa sulla loro integrazione nell’appendice. L’appendice riveduta viene
 pubblicata nel «Landesgesetzblatt» (Gazzetta ufficiale) liechtensteinense.
 
@@ -314,8 +311,7 @@ Appendice7
 8
 
 L’appendice non è pubblicata nella RU (RU 2016 2717). Estratti dell’appendice si
-possono richiedere al Dipartimento federale degli affari esteri, Direzione del diritto
-internazionale pubblico, 3003 Berna.
+possono richiedere al Dipartimento federale degli affari esteri, Direzione del diritto internazionale pubblico, 3003 Berna.
 
 Misure di sostegno del mercato e dei prezzi della politica agricola.
 Acc. con il Liechtenstein
@@ -325,7 +321,8 @@ Acc. con il Liechtenstein
 Allegato8
 Voce/Designazione
 
-Tasso di partecipazione
+Tasso di
+partecipazione
 del Liechtenstein
 in percentuale
 
@@ -363,9 +360,9 @@ Promozione dello smercio
 Economia lattiera
 708.3180.212 Amministrazione valorizzazione del latte
 50
-708.3601.210 Supplemento di prezzo sul latte trasformato in
-formaggio
+708.3601.210 Supplemento di prezzo sul latte trasformato
 50
+in formaggio
 708.3602.210 Supplemento per foraggiamento senza insilati
 50
 708.3603.210 Aiuti indigeni per il burro
@@ -385,8 +382,8 @@ e da reddito
 100
 100
 
-Aggiornato dagli scambi di note del 30 nov. 2011 (RU 2011 6541) e dei 18 e 20 dic.
-2017, in vigore il 1° gen. 2016 (RU 2018 545).
+Aggiornato dallo scambio di note del 30 nov. 2011, in vigore dal 1° gen. 2011
+(RU 2011 6541).
 
 9
 
@@ -396,7 +393,8 @@ Produzione agricola
 
 Voce/Designazione
 
-Tasso di partecipazione
+Tasso di
+partecipazione
 del Liechtenstein
 in percentuale
 
@@ -433,11 +431,12 @@ Proventi
 84
 100
 
-Somma forfettaria per le spese amministrative secondo il n. 3.3 dell’accordo
-La somma forfettaria annuale che il Liechtenstein è tenuto a versare in relazione
-all’esecuzione del presente accordo ammonta a CHF 40 000 a partire dall’anno
-civile 2016.
-La prossima verifica della somma forfettaria da parte delle competenti autorità
-svizzere e del Liechtenstein avrà luogo nell’anno civile 2020.
+Somma forfettaria per le spese amministrative secondo il n. 3.3
+dell’accordo
+La somma forfettaria annuale che il Liechtenstein è tenuto a versare in relazione con
+l’esecuzione del presente accordo ammonta a CHF 50 000 a partire dall’anno civile
+2012.
+La prossima verifica della somma forfettaria ad opera delle competenti autorità
+svizzere e del Liechtenstein avrà luogo nell’anno civile 2016.
 
 10
