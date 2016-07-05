@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2016-02-15"
-source: "https://www.lexfind.ch/tolv/173980/fr"
+version: "2016-07-06"
+source: "https://www.lexfind.ch/tolv/173981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -30,7 +30,13 @@ règlement.
 3 Sur délégation du Conseil d’Etat, le département est compétent pour approuver :
 a) les règlements adoptés par l’Association des communes genevoises;
 b) les décisions prises par l’Association des communes genevoises au titre de l’article 27, alinéa 2, de la loi sur le renforcement de la péréquation financière intercommunale et le
-développement de l’intercommunalité, du 3 avril 2009.(15)
+développement de l’intercommunalité, du 3 avril 2009;(15)
+c) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel de la Ville de Genève; (22)
+d) l'exercice d'un droit de préemption; (22)
+e) la clause d’urgence; (22)
+f) le règlement du conseil municipal fixant la procédure des délibérations; (22)
+g) la création ou la dissolution d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune; (22)
+h) la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait d'une commune. (22)
 
 Chapitre II Conseil municipal
 Art. 2 Séance d’installation
@@ -88,7 +94,6 @@ Chapitre IV Dispositions comptables
 Section 1(2) Dispositions générales
 Art. 18(2) Champ d’application
 1 Les dispositions comptables s’appliquent à l’établissement du budget de fonctionnement et du plan d’investissement, à la tenue des comptes, au contrôle des crédits d’engagement, à
-
 la statistique financière, au contrôle de la comptabilité des communes.
 2 Le présent règlement s’applique également aux groupements intercommunaux.
 Art. 19(2) Base légale
@@ -161,6 +166,7 @@ Art. 29C(20) Vote du budget
 Section 3(2) Crédit d’engagement
 Art. 30(2) Définition
 1 Un crédit d’engagement est une autorisation d’investir dans un but précis un montant fixé qui ne figure pas au budget de fonctionnement.
+
 2 Un crédit d’engagement doit être demandé pour toute dépense d’investissement excédant 100 000 F pour un seul objet, notamment pour :
 a) les dépenses pour l’achat, la réalisation et l’amélioration de biens du patrimoine administratif;
 b) les prestations fournies par l’administration communale pour la création et l’amélioration de tels biens;
@@ -169,7 +175,6 @@ d) l’octroi de prêts et l’acquisition de participations dans le cadre de l�
 e) les transferts du patrimoine financier dans le patrimoine administratif.
 3 Un investissement est une dépense destinée à des biens dont l’existence et l’usage doivent être garantis pendant une certaine durée.
 4 Une dépense d’investissement jusqu’à 100 000 F pour un seul objet peut, le cas échéant, être incluse dans un crédit budgétaire, sauf lorsque le crédit est prévu pour l’étude et la
-
 réalisation d’installation de vidéosurveillance.(14)
 5 Un crédit doit également être demandé au conseil municipal pour tout placement du patrimoine financier, sous réserve de l’article 48, lettre j, de la loi qui donne la compétence au
 conseil administratif, au maire après consultation de ses adjoints ou à un adjoint dans le cadre de ses fonctions déléguées, d’opérer des placements financiers.
@@ -245,13 +250,13 @@ Art. 39(2) Définition
 5 Les comptes sont commentés dans le rapport financier annuel.
 Art. 40(2) Bouclement des comptes
 Le département élabore à l’intention des communes les directives relatives au bouclement des comptes.
+
 Art. 41(2) Informations des départements concernés
 Le département des finances, (5) de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au
 bouclement des comptes.
 Art. 42(2) Comptes tenus par le département des finances (5)
 1 Le département des finances (5) tient les comptes relatifs aux opérations financières que les communes effectuent avec l’Etat de Genève.
 2 En fin d’exercice un relevé des comptes communaux et des avances consenties par l’Etat est envoyé aux communes.
-
 Art. 43(2) Comptes communaux
 Contenu
 
@@ -330,12 +335,12 @@ a) le budget;
 b) les crédits supplémentaires;
 c) les crédits d’engagement et les crédits complémentaires;
 d) les comptes.
+
 2 La commission a accès à toutes les pièces nécessaires à l’exercice du contrôle, à l’exception des documents relatifs aux salaires.
 3 La commission propose au conseil municipal l’approbation ou le refus des délibérations portant sur les objets mentionnés à l’alinéa 1.
 
 Section 3(2) Contrôle fiduciaire
 Art. 56(2) Organe de contrôle
-
 1 Le conseil administratif ou le maire désigne un organe de contrôle fiduciaire, soit :
 a) le service du contrôle financier de la Ville de Genève, pour les comptes de la Ville de Genève;
 b) les membres de l’un des groupes affiliés à la Chambre suisse des sociétés fiduciaires et des experts-comptables, ainsi que les membres de l’Association suisse des expertscomptables universitaires;
@@ -430,6 +435,7 @@ vigueur
 20.08.2014
 02.12.2015
 15.02.2016
+29.06.2016
 
 03.12.2001
 06.03.2003
@@ -444,6 +450,7 @@ vigueur
 27.08.2014
 09.12.2015
 15.02.2016
+06.07.2016
 
 Modifications :
 1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
@@ -472,3 +479,4 @@ n.t. : 34/1-3, 34/6, 34/7b
 19. n.t. : 34/1, 34/9
 20. n. : 29A, 29B, 29C
 21. n.t. : rectification selon 7C/1, B 2 05 (52/2, 53/2, 61)
+22. n. : 1/3c, 1/3d, 1/3e, 1/3f, 1/3g, 1/3h
