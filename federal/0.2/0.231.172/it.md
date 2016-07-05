@@ -4,13 +4,14 @@ sr: "0.231.172"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718"
 title: "Convenzione del 29 ottobre 1971 per la protezione dei produttori di fonogrammi contro la riproduzione non autorizzata dei loro fonogrammi"
 lang: "it"
-version: "2009-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20090407/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20090407-it-pdf-a.pdf"
+version: "2016-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20160706/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20160706-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.231.172
 Testo ufficiale italiano1
+
+0.231.172
 
 Convenzione
 per la protezione dei produttori di fonogrammi
@@ -21,7 +22,7 @@ Approvata dall’Assemblea federale il 4 giugno 19922
 Ratificata dalla Svizzera con strumento depositato il 24 giugno 1993
 Entrata in vigore per la Svizzera il 30 settembre 1993
 
-(Stato 25 maggio 2009)
+(Stato 6 luglio 2016)
 
 Gli Stati contraenti,
 preoccupati dell’espansione crescente della riproduzione non autorizzata dei fonogrammi e per il danno che ne risulta per gli interessi degli autori, degli artisti interpreti o esecutori e dei produttori di fonogrammi;
@@ -34,6 +35,7 @@ preoccupati di non arrecare pregiudizio in alcun modo alle convenzioni internazi
 artisti interpreti o esecutori e agli organismi di radiodiffusione, nonché ai produttori
 di fonogrammi;
 hanno convenuto quanto segue:
+
 Art. 1
 Ai fini della presente convenzione, s’intende per:
 a)
@@ -54,7 +56,7 @@ Art. 1 cpv. 1 lett. c del DF del 4 giu. 1992 (RU 1993 2634).
 
 0.231.172
 
-Diritti d’autore
+Diritto d’autore
 
 c)
 
@@ -98,7 +100,8 @@ anche il nome del produttore, del suo avente diritto o del titolare della licenz
 
 2
 
-Protezione dei produttori di fonogrammi
+Protezione dei produttori di fonogrammi contro la riproduzione
+non autorizzata dei loro fonogrammi. Conv.
 
 0.231.172
 
@@ -147,7 +150,7 @@ testo di ogni nuova legge nonché tutti i testi ufficiali concernenti tale quest
 
 0.231.172
 
-Diritti d’autore
+Diritto d’autore
 
 2. L’Ufficio internazionale fornisce a ogni Stato contraente, dietro sua richiesta,
 informazioni sulle questioni relative alla presente convenzione; esso procede anche a
@@ -180,19 +183,19 @@ strumento di ratifica, d’accettazione o d’adesione.
 2. Nei confronti di ciascuno Stato che ratifica o accetta la presente convenzione o vi
 aderisce dopo il deposito del quinto strumento di ratifica, d’accettazione o d’adesione, la presente convenzione entrerà in vigore tre mesi dopo la data in cui il Direttore generale dell’Organizzazione mondiale per la proprietà intellettuale avrà informato gli Stati, in conformità con l’articolo 13 paragrafo 4) del deposito del suo
 strumento.
-
+3. Qualsiasi Stato può, al momento della ratifica, dell’accettazione o dell’adesione,
+o in qualsiasi successivo momento, dichiarare mediante notifica indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite che la presente convenzione
 3
 
 4
 
 RS 0.193.501
 
-Protezione dei produttori di fonogrammi
+Protezione dei produttori di fonogrammi contro la riproduzione
+non autorizzata dei loro fonogrammi. Conv.
 
 0.231.172
 
-3. Qualsiasi Stato può, al momento della ratifica, dell’accettazione o dell’adesione,
-o in qualsiasi successivo momento, dichiarare mediante notifica indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite che la presente convenzione
 vie applicata all’insieme o a uno qualsiasi dei territori di cui esso assicura le relazioni internazionali. Tale notifica avrà effetto tre mesi dopo la data del suo ricevimento.
 4. Tuttavia, il paragrafo precedente non dovrà in alcun caso essere interpretato come
 se sottintendesse il riconoscimento o l’accettazione tacita, da parte di uno qualunque
@@ -235,18 +238,19 @@ e)
 
 il ricevimento delle notifiche di denuncia.
 
-5
-
-0.231.172
-
-Diritti d’autore
-
 4. Il Direttore generale dell’Organizzazione mondiale per la proprietà intellettuale
 informa gli Stati previsti nell’articolo 9, paragrafo 1), delle notifiche ricevute in
 applicazione del paragrafo precedente, nonché delle dichiarazioni fatte ai sensi
 dell’articolo 7 paragrafo 4). Egli notifica dette dichiarazioni anche al Direttore
 generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la
 cultura e al Direttore generale dell’Ufficio internazionale del lavoro.
+
+5
+
+0.231.172
+
+Diritto d’autore
+
 5. Il Segretario generale dell’Organizzazione delle Nazioni Unite trasmetterà due
 copie certificate conformi della presente convenzione agli Stati previsti nell’articolo
 9 paragrafo 1).
@@ -257,11 +261,12 @@ Fatto a Ginevra il 29 ottobre 197 l.
 
 6
 
+Protezione dei produttori di fonogrammi contro la riproduzione
+non autorizzata dei loro fonogrammi. Conv.
+
 0.231.172
 
-Protezione dei produttori di fonogrammi
-
-Campo d'applicazione il 25 maggio 20094
+Campo d’applicazione il 6 luglio 20164
 Stati partecipanti
 
 Ratifica
@@ -271,6 +276,7 @@ successione (S)
 
 Entrata in vigore
 
+Albania
 Argentina
 Armenia
 Australia
@@ -284,8 +290,8 @@ Bulgaria
 Burkina Faso
 Ceca, Repubblica
 Cile
-Cina
-Hong Konga
+Cina*
+Hong Kong
 Cipro
 Colombia
 Congo (Kinshasa)
@@ -307,8 +313,9 @@ Grecia
 Guatemala
 Honduras
 India
-Israele
 
+26 marzo
+2001
 19 marzo
 1973 A
 31 ottobre
@@ -372,9 +379,8 @@ Israele
 1976 A
 16 novembre 1989 A
 1° novembre 1974
-10 gennaio
-1978
 
+26 giugno
 30 giugno
 31 gennaio
 22 giugno
@@ -411,10 +417,10 @@ Israele
 1° febbraio
 6 marzo
 12 febbraio
-1° maggio
 
 4
 
+2001
 1973
 2003
 1974
@@ -451,8 +457,8 @@ Israele
 1977
 1990
 1975
-1978
 
+RU 1993 2718, 2003 2505, 2006 4203, 2009 2505 e 2016 2619.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -460,7 +466,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 
 0.231.172
 
-Diritti d’autore
+Diritto d’autore
 
 Stati partecipanti
 
@@ -469,6 +475,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Israele
 Italia*
 Kazakstan
 Kenya
@@ -486,7 +493,7 @@ Montenegro
 Nicaragua
 Norvegia
 Nuova Zelanda
-Paesi Bassib
+Paesi Bassi*
 Panama
 Paraguay
 Perù
@@ -508,11 +515,11 @@ Spagna
 Stati Uniti
 Svezia
 Svizzera
+Tagikistan
 Togo
 Trinidad e Tobago
-Ucraina
-Ungheria
 
+10 gennaio
 20 dicembre
 3 maggio
 6 gennaio
@@ -552,15 +559,15 @@ Ungheria
 26 novembre
 18 gennaio
 24 giugno
+26 novembre
 10 marzo
 27 giugno
-18 novembre
-24 febbraio
 
 8
 
 Entrata in vigore
 
+1978
 1976
 2001 A
 1976
@@ -600,11 +607,11 @@ Entrata in vigore
 1973
 1973
 1993
+2012 A
 2003 A
 1988 A
-1999 A
-1975 A
 
+1° maggio
 24 marzo
 3 agosto
 21 aprile
@@ -644,11 +651,11 @@ Entrata in vigore
 10 marzo
 18 aprile
 30 settembre
+26 febbraio
 10 giugno
 1° ottobre
-18 febbraio
-28 maggio
 
+1978
 1977
 2001
 1976
@@ -688,14 +695,12 @@ Entrata in vigore
 1974
 1973
 1993
+2013
 2003
 1988
-2000
-1975
 
-0.231.172
-
-Protezione dei produttori di fonogrammi
+Protezione dei produttori di fonogrammi contro la riproduzione
+non autorizzata dei loro fonogrammi. Conv.
 
 Stati partecipanti
 
@@ -704,48 +709,58 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ucraina
+Ungheria
 Uruguay
 Venezuela
 Vietnam
 
+18 novembre
+24 febbraio
 6 ottobre
 30 luglio
 6 aprile
 
 *
-a
 
-b
+0.231.172
 
 Entrata in vigore
 
+1999 A
+1975 A
 1982
 1982 A
 2005 A
 
+18 febbraio
+28 maggio
 18 gennaio
 18 novembre
 6 luglio
 
+2000
+1975
 1983
 1982
 2005
 
 Riserve e dichiarazioni, vedi qui appresso.
-Dal 4 mar. 1975 al 30 giug. 1997, la Conv. era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese del 17 giu. 1997, la Conv. è applicabile anche alla RAS
-Hong Kong dal 1° lug. 1997.
-Al Regno in Europa.
 
 Riserve e dichiarazioni
+Cina (Hong Kong)
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong
+Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica
+Popolare Cinese. In virtù della dichiarazione cinese del 17 giu. 1997, la Conv. è
+applicabile anche alla RAS Hong Kong dal 1° lug. 1997.
 Finlandia
 Conformemente all’articolo 7 paragrafo 4 della Convenzione, la Finlandia ha dichiarato che applicherà il criterio secondo cui essa garantirà ai produttori di fonogrammi
 una protezione stabilita soltanto in funzione del luogo della prima registrazione
 invece di quello della nazionalità del produttore.
 Italia
 La stessa dichiarazione della Finlandia.
+Paesi Bassi
+La convezione si applica al Regno in Europa.
 
 9
 
@@ -753,4 +768,4 @@ La stessa dichiarazione della Finlandia.
 
 10
 
-Diritti d’autore
+Diritto d’autore
