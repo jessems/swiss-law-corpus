@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2016-06-08"
-source: "https://www.lexfind.ch/tolv/123942/it"
+version: "2016-07-06"
+source: "https://www.lexfind.ch/tolv/123946/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -635,6 +635,25 @@ dipendenti dagli oppiacei tramite metadone e/o buprenorfina (subutex) - 8 giugno
 DE conc. le convenzioni e i relativi allegati sottoscritti tra l’Ente ospedaliero cantonale e gli
 assicuratori malattie, per quanto attiene al valore del punto TarMed per le prestazioni ambulatoriali
 - 8 giugno 2016 (BU 2016, 362).
+
+DE conc. le convenzioni e i relativi allegati sottoscritti tra la Fondazione Cardiocentro Ticino e gli
+assicuratori malattie (ad eccezione del gruppo CSS), per quanto attiene al valore del punto
+TarMed per le prestazioni ambulatoriali - 28 giugno 2016 (BU 2016, 389).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Ente ospedaliero cantonale e il gruppo
+Helsana Assicurazioni SA (Helsana, Progrès, Sansan, Avanex, Indivo) per la remunerazione di
+prestazioni non disciplinate da SwissDRG in relazione al trapianto di cellule staminali
+ematopoietiche - 28 giugno 2016 (BU 2016, 390).
+DE conc. le convenzioni e i relativi allegati stipulati tra gli istituti ospedalieri elencati all’art. 1 cpv. 1
+del presente decreto e gli assicuratori malattie, per quanto attiene alla remunerazione delle
+prestazioni per cure ambulatoriali ospedaliere ad eccezione di quanto previsto nel TarMed - 6
+luglio 2016 (BU 2016, 391).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Associazione Svizzera dei Chiropratici
+(ASC) ChiroSuisse e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) per la
+remunerazione delle prestazioni dei chiropratici - 6 luglio 2016 (BU 2016, 392).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Ente ospedaliero cantonale e la
+Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per la riabilitazione stazionaria - 6 luglio
+2016 (BU 2016, 393).
+
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
 091/814.30.10.
