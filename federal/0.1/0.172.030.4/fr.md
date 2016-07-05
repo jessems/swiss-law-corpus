@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convention du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers (avec annexe et listes)"
 lang: "fr"
-version: "2015-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20150611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20150611-fr-pdf-a.pdf"
+version: "2016-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20160706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20160706-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,13 +21,14 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 10 janvier 1973
 Entrée en vigueur pour la Suisse le 11 mars 1973
 
-(Etat le 11 juin 2015)
+(Etat le 6 juillet 2016)
 
 Les Etats signataires de la présente Convention,
-Désirant supprimer l’exigence de la légalisation diplomatique ou consulaire des
-actes publics étrangers,
-Ont résolu de conclure une Convention à cet effet et sont convenus des dispositions
-suivantes:
+désirant supprimer l’exigence de la légalisation diplomatique ou consulaire des actes
+publics étrangers,
+ont résolu de conclure une Convention à cet effet et
+sont convenus des dispositions suivantes:
+
 Art. 1
 La présente Convention s’applique aux actes publics qui ont été établis sur le territoire d’un Etat contractant et qui doivent être produits sur le territoire d’un autre Etat
 contractant.
@@ -61,12 +62,9 @@ b)
 
 aux documents administratifs ayant trait directement à une opération commerciale ou douanière.
 
-Art. 2
-Chacun des Etats contractants dispense de légalisation les actes auxquels s’applique
-la présente Convention et qui doivent être produits sur son territoire.
 RO 1973 347
 1
-Art. 1 al. 1 de l’AF du 27 avril 1972 (RO 1973 346)
+Art. 1 al. 1 de l’AF du 27 avr. 1972 (RO 1973 346)
 
 1
 
@@ -74,6 +72,9 @@ Art. 1 al. 1 de l’AF du 27 avril 1972 (RO 1973 346)
 
 Légalisation. Responsabilité de l’Etat. Marchés publics
 
+Art. 2
+Chacun des Etats contractants dispense de légalisation les actes auxquels s’applique
+la présente Convention et qui doivent être produits sur son territoire.
 La légalisation au sens de la présente Convention ne recouvre que la formalité par
 laquelle les agents diplomatiques ou consulaires du pays sur le territoire duquel
 l’acte doit être produit attestent la véracité de la signature, la qualité en laquelle le
@@ -104,16 +105,17 @@ Art. 6
 Chaque Etat contractant désignera les autorités prises ès qualités, auxquelles est
 attribuée compétence pour délivrer l’apostille prévue à l’art. 3, al. 1.
 Il notifiera cette désignation au Ministère des Affaires Etrangères des Pays-Bas au
-moment du dépôt de son instrument de ratification ou d’adhésion ou de sa déclaration d’extension. Il lui notifiera aussi toute modification dans la désignation de ces
-autorités.
+moment du dépôt de son instrument de ratification ou d’adhésion ou de sa déclara-
 
 2
 
-Suppression de l’exigence de la légalisation
-pour les actes publics étrangers. Conv.
+Suppression de l’exigence de la légalisation pour des actes publics étrangers.
+Conv.
 
 0.172.030.4
 
+tion d’extension. Il lui notifiera aussi toute modification dans la désignation de ces
+autorités.
 Art. 7
 Chacune des autorités désignées conformément à l’article 6 doit tenir un registre ou
 fichier dans lequel elle prend note des apostilles délivrées en indiquant:
@@ -146,10 +148,6 @@ Art. 11
 La présente Convention entrera en vigueur le soixantième jour après le dépôt du
 troisième instrument de ratification prévu par l’art. 10, al. 2.
 La Convention entrera en vigueur, pour chaque Etat signataire ratifiant postérieurement, le soixantième jour après le dépôt de son instrument de ratification.
-Art. 12
-Tout Etat non visé par l’art. 10 pourra adhérer à la présente Convention après son
-entrée en vigueur en vertu de l’art. 11, al. 1. L’instrument d’adhésion sera déposé
-auprès du Ministère des Affaires Etrangères des Pays-Bas.
 
 3
 
@@ -157,6 +155,10 @@ auprès du Ministère des Affaires Etrangères des Pays-Bas.
 
 Légalisation. Responsabilité de l’Etat. Marchés publics
 
+Art. 12
+Tout Etat non visé par l’art. 10 pourra adhérer à la présente Convention après son
+entrée en vigueur en vertu de l’art. 11, al. 1. L’instrument d’adhésion sera déposé
+auprès du Ministère des Affaires Etrangères des Pays-Bas.
 L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats
 contractants qui n’auront pas élevé d’objection à son encontre dans les six mois
 après la réception de la notification prévue à l’art. 15, let. d. Une telle objection sera
@@ -188,12 +190,15 @@ Art. 15
 Le Ministère des Affaires Etrangères des Pays-Bas notifiera aux Etats visés à
 l’art. 10, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de
 l’art. 12:
-
+a)
 4
 
-a)
-
 les notifications visées à l’art. 6, al. 2;
+
+Suppression de l’exigence de la légalisation pour des actes publics étrangers.
+Conv.
+
+0.172.030.4
 
 b)
 
@@ -204,12 +209,7 @@ c)
 la date à laquelle la présente Convention entrera en vigueur conformément
 aux dispositions de l’art. 11, al. 1;
 
-Suppression de l’exigence de la légalisation
-pour les actes publics étrangers. Conv.
-
 d)
-
-0.172.030.4
 
 les adhésions et objections visées à l’art. 12 et la date à laquelle les adhésions auront effet;
 
@@ -284,10 +284,10 @@ Sceau/timbre:
 
 6
 
-0.172.030.4
+Suppression de l’exigence de la légalisation pour des actes publics étrangers.
+Conv.
 
-Suppression de l’exigence de la légalisation
-pour les actes publics étrangers. Conv.
+0.172.030.4
 
 Liste des autorités de la Suisse compétentes pour délivrer l’apostille
 prévue par la Convention supprimant l’exigence de la légalisation des
@@ -355,16 +355,16 @@ La Chancellerie d’Etat
 
 RO 1973 354, 1982 155, 2003 2401, 2008 85, 2009 1657
 2
-La désignation a été adaptée en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur
+La désignation a été adaptée en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur
 les publications officielles (RS 170.512).
 3
-La désignation a été adaptée en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur
+La désignation a été adaptée en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur
 les publications officielles (RS 170.512).
 4
-La désignation a été adaptée en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur
+La désignation a été adaptée en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur
 les publications officielles (RS 170.512).
 5
-La désignation a été adaptée en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur
+La désignation a été adaptée en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur
 les publications officielles (RS 170.512).
 
 7
@@ -373,8 +373,8 @@ les publications officielles (RS 170.512).
 
 Légalisation. Responsabilité de l’Etat. Marchés publics
 
-Liste des autorités étrangères compétentes pour délivrer l’apostille
-en vertu de l’art. 3, al. 1, de la Convention6
+Liste des autorités étrangères compétentes pour délivrer l’apostille en
+vertu de l’art. 3, al. 1, de la Convention6
 
 6
 
@@ -386,12 +386,12 @@ http://hcch.e-vision.nl/index_fr.php?act=conventions.authorities&cid=41 ou obten
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 
+Suppression de l’exigence de la légalisation pour des actes publics étrangers.
+Conv.
+
 0.172.030.4
 
-Suppression de l’exigence de la légalisation
-pour les actes publics étrangers. Conv.
-
-Champ d’application le 11 juin 20157
+Champ d’application le 6 juillet 20167
 Etats parties
 
 Ratification
@@ -417,10 +417,12 @@ Belgique
 Belize
 Bosnie et Herzégovine*
 Botswana
+Brésil*
 Brunéi
 Bulgarie
 Burundi c
 Cap-Vert
+Chili
 Chine
 Hong Kong* d
 Macao e
@@ -433,8 +435,6 @@ Danemark f
 Dominique
 El Salvador
 Equateur*
-Espagne*
-Estonie
 
 3 août
 3 septembre
@@ -454,10 +454,12 @@ Estonie
 17 juillet
 1er octobre
 16 septembre
+2 décembre
 23 février
 1er août
 10 juin
 7 mai
+16 décembre
 
 1994 A
 2003 A
@@ -477,10 +479,12 @@ Estonie
 1992 A
 1993 S
 1968 S
+2015 A
 1987 A
 2000 A
 2014 A
 2009 A
+2015 A
 
 30 avril
 9 mai
@@ -500,10 +504,12 @@ Estonie
 11 avril
 6 mars
 30 septembre
+14 août
 3 décembre
 29 avril
 13 février
 13 février
+30 août
 
 1995
 2004
@@ -523,10 +529,12 @@ Estonie
 1993
 1992
 1966
+2016
 1987
 2001
 2015
 2010
+2016
 
 12 juin
 10 décembre
@@ -539,8 +547,6 @@ Estonie
 22 octobre
 14 septembre
 2 juillet
-27 juillet
-11 décembre
 
 1985
 1999
@@ -553,8 +559,6 @@ Estonie
 2002 S
 1995 A
 2004 A
-1978
-2000 A
 
 1er juillet
 20 décembre
@@ -567,8 +571,6 @@ Estonie
 3 novembre
 31 mai
 2 avril
-25 septembre
-30 septembre
 
 1997
 1999
@@ -581,8 +583,6 @@ Estonie
 1978
 1996
 2005
-1978
-2001
 
 7
 
@@ -590,7 +590,7 @@ Entrée en vigueur
 
 RO 1973 352, 1976 477, 1977 765, 1978 210 1718, 1980 669, 1982 154, 1983 1175, 1986
 175, 1987 317, 1988 1177, 1993 973, 1998 2318, 2003 2401, 2006 619, 2007 3345,
-2010 4609, 2010 783, 2011 4609, 2013 1235, 2015 2121.
+2010 4609, 2010 783, 2011 4609, 2013 1235, 2015 2121, 2016 2615.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -607,6 +607,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Espagne*
+27 juillet
+Estonie
+11 décembre
 Etats-Unis*
 24 décembre
 Fidji
@@ -627,10 +631,6 @@ Martinique
 25 novembre
 Nouvelle-Calédonie
 25 novembre
-Nouvelles Hébrides g
-(condominium
-franco-britannique)
-17 décembre
 Polynésie française
 25 novembre
 Réunion
@@ -642,7 +642,7 @@ française des Somalis
 (aussi territoire français des Afars
 et des Issas ou Djibouti)
 25 novembre
-Géorgie* h
+Géorgie*
 21 août
 Grèce
 19 mars
@@ -656,7 +656,7 @@ Iles Cook
 13 juillet
 Iles Marshall
 18 novembre
-Inde i
+Inde h
 26 octobre
 Irlande
 8 janvier
@@ -670,8 +670,10 @@ Japon
 28 mai
 Kazakhstan*
 5 avril
-Kirghizistan j
+Kirghizistan i
 15 novembre
+Kosovo j
+6 novembre
 Lesotho
 24 avril
 Lettonie
@@ -694,6 +696,8 @@ Malte
 
 Entrée en vigueur
 
+1978
+2000 A
 1980 A
 1971 S
 1985
@@ -704,7 +708,12 @@ Entrée en vigueur
 1964
 1964
 1964
+1964
+1964
+1964
 
+25 septembre
+30 septembre
 15 octobre
 10 octobre
 26 août
@@ -715,7 +724,12 @@ Entrée en vigueur
 24 janvier
 24 janvier
 24 janvier
+24 janvier
+24 janvier
+24 janvier
 
+1978
+2001
 1981
 1970
 1985
@@ -726,18 +740,6 @@ Entrée en vigueur
 1965
 1965
 1965
-
-1965 A
-1964
-1964
-1964
-
-15 février
-24 janvier
-24 janvier
-24 janvier
-
-1966
 1965
 1965
 1965
@@ -758,6 +760,7 @@ Entrée en vigueur
 1970
 2000 A
 2010 A
+2015 A
 1972 S
 1995 A
 1995 A
@@ -784,6 +787,7 @@ Entrée en vigueur
 27 juillet
 30 janvier
 31 juillet
+14 juillet
 4 octobre
 30 janvier
 8 février
@@ -810,6 +814,7 @@ Entrée en vigueur
 1970
 2001
 2011
+2016
 1966
 1996
 1996
@@ -820,10 +825,10 @@ Entrée en vigueur
 1967
 1968
 
-0.172.030.4
+Suppression de l’exigence de la légalisation pour des actes publics étrangers.
+Conv.
 
-Suppression de l’exigence de la légalisation
-pour les actes publics étrangers. Conv.
+0.172.030.4
 
 Etats parties
 
@@ -834,11 +839,12 @@ succession (S)
 
 Entrée en vigueur
 
+Maroc l
 Maurice
 Mexique
-Moldova l
+Moldova m
 Monaco
-Mongolie m
+Mongolie n
 Monténégro
 Namibie
 Nicaragua
@@ -846,26 +852,26 @@ Nioué
 Norvège
 Nouvelle-Zélande*
 Oman
-Ouzbékistan n
+Ouzbékistan o
 Panama
-Paraguay o
+Paraguay p
 Pays-Bas
 Aruba
 Curaçao
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Sint Maarten
-Pérou p
+Pérou q
 Pologne
 Portugal
 Territoires portugais
-République dominicaine q
+République dominicaine r
 République tchèque
 Roumanie
 Royaume-Uni
 Anguilla
 Bermudes
-Gibraltar r
+Gibraltar s
 Guernesey
 Guyane britannique g
 Ile de Man
@@ -876,8 +882,8 @@ Iles Salomon britanniques g
 Iles Turques et Caïques
 Iles Vierges britanniques
 Jersey
-Montserrat
 
+27 novembre
 20 décembre
 1er décembre
 19 juin
@@ -897,6 +903,7 @@ Montserrat
 1er mars
 1er mars
 
+2015 A
 1968 S
 1994 A
 2006 A
@@ -916,6 +923,7 @@ Montserrat
 1967 A
 1967 A
 
+14 août
 12 mars
 14 août
 16 mars
@@ -935,6 +943,7 @@ Montserrat
 30 avril
 30 avril
 
+2016
 1968
 1995
 2007
@@ -977,7 +986,6 @@ Montserrat
 24 février
 24 février
 21 août
-24 février
 
 1967 A
 1967 A
@@ -1002,7 +1010,6 @@ Montserrat
 1965 A
 1965 A
 1964 A
-1965 A
 
 30 avril
 30 avril
@@ -1027,7 +1034,6 @@ Montserrat
 25 avril
 25 avril
 24 janvier
-25 avril
 
 1967
 1967
@@ -1038,7 +1044,6 @@ Montserrat
 2009
 1999
 2001
-1965
 1965
 1965
 1965
@@ -1066,9 +1071,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Nouvelles-Hébrides g
-(condominium
-franco-britannique)
+Montserrat
 Rhodésie du Sud g
 Sainte-Hélène et dépendances
 (Ascension et Tristan da Cunha)
@@ -1089,15 +1092,14 @@ Suède
 Suisse
 Suriname
 Swaziland
+Tadjikistan t
 Tonga*
 Trinité-et-Tobago
 Turquie
-Ukraine
+Ukraine*
 Uruguay
 Vanuatu
 Venezuela
-
-Entrée en vigueur
 
 24 février
 24 février
@@ -1135,6 +1137,7 @@ Entrée en vigueur
 10 janvier
 11 novembre
 17 juillet
+20 février
 28 octobre
 28 octobre
 31 juillet
@@ -1159,6 +1162,7 @@ Entrée en vigueur
 1973
 1976 S
 1978 S
+2015 A
 1971 S
 1999 A
 1985
@@ -1183,6 +1187,7 @@ Entrée en vigueur
 11 mars
 25 novembre
 6 septembre
+31 octobre
 4 juin
 14 juillet
 29 septembre
@@ -1207,6 +1212,7 @@ Entrée en vigueur
 1973
 1975
 1968
+2015
 1970
 2000
 1985
@@ -1215,13 +1221,14 @@ Entrée en vigueur
 1980
 1999
 
+Entrée en vigueur
+
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet de la Conférence de la Haye:
+peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye:
 http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
-a L’adhésion de l’Albanie n’a pas été acceptée par l’Allemagne, la Belgique, l’Espagne et la
-Grèce.
+a L’adhésion de l’Albanie n’a pas été acceptée par l’Allemagne, l’Espagne et la Grèce.
 b L’adhésion de l’Azerbaïdjan n’a pas été acceptée par l’Allemagne.
 c L’adhésion du Burundi n’a pas été acceptée par l’Allemagne, l’Autriche, la Pologne et la
 République tchèque.
@@ -1233,8 +1240,8 @@ Convention est également applicable à la RAS Hong Kong à partir du 1er juille
 
 12
 
-Suppression de l’exigence de la légalisation
-pour les actes publics étrangers. Conv.
+Suppression de l’exigence de la légalisation pour des actes publics étrangers.
+Conv.
 
 Etats parties
 
@@ -1260,24 +1267,28 @@ g Ce pays est devenu indépendant. Aucune déclaration n’a été faite sur le 
 de la Convention. Date de l’indépendance: la Guyane britannique est devenue la
 République du Guyana (26 mai 1966); les Iles Salomon britanniques sont devenues les Iles
 Salomon (7 Juillet 1978); les Iles Gilbert et Ellice sont devenues respectivement Kiribati
-(12 juillet 1979) et Tuvalu (1er oct. 1978); les Nouvelles Hébrides sont devenues la
-République de Vanuatu (30 juillet 1980); Sainte-Lucie (22 février 1979); la Rhodésie du
-Sud est devenue la République du Zimbabwe (18 avril 1980).
-h L’adhésion de la Géorgie n’a pas été acceptée par la Grèce.
-i L’adhésion de l’Inde n’a pas été acceptée par l’Allemagne.
-j L’adhésion du Kirghizistan n’a pas été acceptée par la Belgique, l’Allemagne, l’Autriche et
+(12 juillet 1979) et Tuvalu (1er oct. 1978).
+h L’adhésion de l’Inde n’a pas été acceptée par l’Allemagne.
+i L’adhésion du Kirghizistan n’a pas été acceptée par la Belgique, l’Allemagne, l’Autriche et
 la Grèce.
+j L’adhésion du Kosovo n’a pas été acceptée par l’Allemagne, l’Argentine, l’Arménie,
+l’Autriche, l’Azerbaïdjan, le Bélarus, la Chine (pour les Régions administratives spéciales
+de Hong Kong et de Macao), Chypre, l’Equateur, l’Espagne, la Géorgie, la Grèce, l’Inde,
+Israël, Maurice, le Mexique, Moldova, Namibie, le Nicaragua, l’Ouzbékistan, le Paraguay,
+le Pérou, la Pologne, la Roumanie, la Russie, la Serbie, la Slovaquie, l’Ukraine et le Venezuela.
 k L’adhésion du Libéria n’a pas été acceptée par l’Allemagne et la Belgique.
-l L’adhésion de la Moldova n’a pas été acceptée par l’Allemagne.
-m L’adhésion de la Mongolie n’a pas été acceptée par l’Allemagne, l’Autriche, la Belgique, la
+l L’adhésion du Maroc n’a pas été acceptée par l’Allemagne.
+m L’adhésion de la Moldova n’a pas été acceptée par l’Allemagne.
+n L’adhésion de la Mongolie n’a pas été acceptée par l’Allemagne, l’Autriche, la Belgique, la
 Finlande et la Grèce.
-n L’adhésion de l’Ouzbékistan n’a pas été acceptée par la Belgique, l’Allemagne, l’Autriche
+o L’adhésion de l’Ouzbékistan n’a pas été acceptée par la Belgique, l’Allemagne, l’Autriche
 et la Grèce.
-o L’adhésion du Paraguay n’a pas été acceptée par l’Allemagne.
-p L’adhésion du Pérou n’a pas été acceptée par la Grèce.
-q L’adhésion de la République dominicaine n’a pas été acceptée par l’Allemagne, l’Autriche,
+p L’adhésion du Paraguay n’a pas été acceptée par l’Allemagne.
+q L’adhésion du Pérou n’a pas été acceptée par la Grèce.
+r L’adhésion de la République dominicaine n’a pas été acceptée par l’Allemagne, l’Autriche,
 la Belgique et les Pays-Bas.
-r L’adhésion de Gibraltar n’a pas été acceptée par l’Espagne.
+s L’adhésion de Gibraltar n’a pas été acceptée par l’Espagne.
+t L’adhésion du Tadjikistan n’a pas été acceptée par l’Autriche, la Belgique et l’Allemagne.
 
 13
 
