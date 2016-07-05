@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.02"
 title: "Règlement d'application de l'ordonnance fédérale sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, l’Union européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/179527/fr"
+version: "2016-07-06"
+source: "https://www.lexfind.ch/tolv/179529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31829"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ circulation des personnes entre, d'une part, la
 Confédération suisse et, d'autre part, l’Union
 européenne et ses Etats membres, ainsi qu'entre
 les Etats membres de l'Association européenne
-de libre-échange(a) (9)
+de libre-échange(9)
 (RaOLCP)
 
 F 2 10.02
@@ -51,9 +51,10 @@ examinées.
 présent règlement.
 5 L'office cantonal de la population et des migrations et l'office cantonal de l’inspection et des relations du travail instruisent les demandes, conformément aux titres II et III du présent
 règlement.
-Art. 3 Compétence de la commission tripartite pour l'économie
+Art. 3 (11) Compétence de la commission tripartite pour l'économie
 La commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, instituée par l'article 16, alinéa 2, de la loi sur le service de l'emploi, du 18
-septembre 1992, est chargée de rendre un préavis concernant les demandes d'autorisation de travail qui relèvent de l'office cantonal de l’inspection et des relations du travail(2).
+septembre 1992, est chargée de rendre un préavis concernant les demandes d'autorisation de travail qui relèvent de l'office cantonal de l'inspection et des relations du travail. La
+commission tripartite pour l'économie peut toutefois renoncer à examiner certaines catégories de demandes.
 Art. 4 (9) Autorisations
 Les demandes d'autorisation de séjour B UE/AELE, les demandes d'autorisation de séjour de courte durée L UE/AELE ainsi que leurs prolongations et renouvellements, les demandes
 d'autorisation de travail pour frontaliers G UE/AELE, doivent parvenir à l'office cantonal de la population et des migrations au moyen du formulaire officiel.
@@ -65,10 +66,10 @@ logement est mis à disposition par l’employeur.
 Art. 6 Professions réglementées
 Sont réservées les dispositions fédérales et cantonales applicables aux professions réglementées.
 
-Titre II(7) Dispositions applicables aux ressortissants des pays suivants : Allemagne, Autriche, Belgique,
-Chypre, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Italie, Lettonie, Lituanie,
-Luxembourg, Malte, Pays-Bas, Pologne, Portugal, République tchèque, Royaume-Uni, Slovaquie, Slovénie,
-Suède, Islande, Liechtenstein et Norvège
+Titre II(11) Dispositions applicables aux ressortissants des pays suivants : Allemagne, Autriche, Belgique,
+Bulgarie, Chypre, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Italie, Lettonie,
+Lituanie, Luxembourg, Malte, Pays-Bas, Pologne, Portugal, République tchèque, Roumanie, Royaume-Uni,
+Slovaquie, Slovénie, Suède, Islande, Liechtenstein et Norvège
 Chapitre I(3) Prise d'emploi
 Art. 7 (9) Obligation d'annonce (durée inférieure à 3 mois)
 La prise d'emploi auprès d'un employeur établi en Suisse, dont la durée n'excède pas 3 mois par année civile, doit être annoncée à l'office cantonal de la population et des migrations
@@ -81,18 +82,13 @@ Chapitre II(3) Prestations de services inférieures à 90 jours ou à 3 mois con
 Art. 9 Travailleurs détachés
 Les prestations de services exécutées par des travailleurs détachés, dont la durée n’excède pas 90 jours par année civile ou 3 mois consécutifs, sont régies par la loi sur les travailleurs
 détachés et son ordonnance d'application, ainsi que par la loi sur l'inspection et les relations du travail, du 12 mars 2004.
-Art. 10(4) Prestataires de services indépendants
-1 Les prestations de service effectuées par un indépendant, dont la durée n'excède pas 90 jours par année civile ou 3 mois consécutifs, doivent être annoncées à l'office cantonal de
-l'inspection et des relations du travail au moyen du formulaire officiel lorsque la durée de la prestation est supérieure à 8 jours par année civile, conformément à l'article 9, alinéa 1,
+Art. 10(11) Prestataires de services indépendants
+1 Les prestations de services effectuées par un indépendant, dont la durée n'excède pas 90 jours par année civile ou 3 mois consécutifs, doivent être annoncées à l'office cantonal de
+l'inspection et des relations du travail au moyen du formulaire officiel lorsque la durée de la prestation est supérieure à 8 jours par année civile, conformément à l'article 9, alinéa 1bis,
 OLCP.
-2 L'annonce est obligatoire dès le premier jour d'activité lorsque le travail relève :
-a) de la construction, du génie civil et du second œuvre;
-b) de l'hôtellerie et de la restauration;
-c) du nettoyage industriel ou domestique;
+2 L'annonce est obligatoire dès le premier jour lorsque le travail relève des secteurs d'activité visés à l'article 6 de l'ordonnance fédérale sur les travailleurs détachés en Suisse, du 21
+mai 2003.
 
-d) du secteur de la surveillance et de la sécurité;
-e) du commerce itinérant selon l'article 2, alinéa 1, lettres a et b, de la loi fédérale sur le commerce itinérant, du 23 mars 2001;
-f) de l'industrie du sexe.
 Art. 11(4) Prestations de services soumises à autorisation
 1 La procédure d’annonce ne s’applique ni aux activités des agences de placement et de location de services établies à l'étranger, ni aux services financiers dont l’exercice exige une
 autorisation préalable sur le territoire suisse et dont le prestataire est soumis à un contrôle des autorités publiques.
@@ -101,16 +97,13 @@ transmise à l'office cantonal de l'inspection et des relations du travail pour 
 l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre 2007.(9)
 
 Chapitre III(3) Prestations de services supérieures à 90 jours ou à 3 mois consécutifs
-Art. 12 Travailleurs détachés
-1 Les prestations de services exécutées par des travailleurs détachés, dont la durée excède 90 jours par année civile ou 3 mois consécutifs, sont soumises à autorisation.
+Art. 12 Travailleurs détachés et prestataires de services indépendants (11)
+1 Les prestations de services exécutées par des travailleurs détachés ou des prestataires de services indépendants, dont la durée excède 90 jours par année civile ou 3 mois
+consécutifs, sont soumises à autorisation. (11)
 2 Les demandes d'autorisations doivent parvenir à l'office cantonal de la population et des migrations au moyen du formulaire officiel. Elles sont transmises à l'office cantonal de
 l'inspection et des relations du travail pour décision et sont régies par la loi fédérale sur les étrangers et l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une
 activité lucrative, du 24 octobre 2007.(9)
-Art. 13 Prestataires de services indépendants
-1 Les prestations de services exécutées par des indépendants, dont la durée excède 90 jours par année civile ou 3 mois consécutifs, sont soumises à autorisation.
-2 Les demandes d'autorisations doivent parvenir à l'office cantonal de la population et des migrations au moyen du formulaire officiel. Elles sont transmises à l'office cantonal de
-l'inspection et des relations du travail pour décision et sont régies par la loi fédérale sur les étrangers et l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une
-activité lucrative, du 24 octobre 2007.(9)
+Art. 13(11)
 
 Chapitre IV(3) Autorisations pour indépendants
 Art. 14(9) Activité indépendante (3)
@@ -118,80 +111,11 @@ Les demandes d'autorisations de séjour B UE/AELE ou d'autorisations pour fronta
 population et des migrations au moyen du formulaire officiel.
 [Art. 15, 16] (3)
 
-Titre III(7) Dispositions applicables aux ressortissants des pays suivants : Bulgarie et Roumanie
-Chapitre I Nombres maximums
-Art. 17 Contingent
-Les contingents spécifiques à ces pays sont utilisés pour satisfaire principalement les demandes qui tendent à pourvoir des postes de travail pour lesquels le marché de l'emploi est
-particulièrement restreint, pour autant que les conditions de rémunération et de travail soient respectées.
-
-Chapitre II Autorisations contingentées
-Art. 18 Autorisations de séjour de longue durée B UE/AELE (9)
-1 L'office cantonal de la population et des migrations transmet les demandes d'octroi d'unités nouvelles à l'office cantonal de l’inspection et des relations du travail pour décision. (9)
-2 L'office cantonal de l’inspection et des relations du travail (2) prend sa décision après consultation de la commission tripartite pour l'économie, sous la forme d'un préavis.
-Art. 19(3)
-Art. 20 Autorisations de séjour de courte durée L UE/AELE (pour une durée supérieure à 4 mois) (9)
-1 L'office cantonal de la population et des migrations transmet les demandes d'octroi d'unités nouvelles à l'office cantonal de l’inspection et des relations du travail pour décision. (9)
-2 L'office cantonal de l’inspection et des relations du travail (2) prend sa décision après consultation de la commission tripartite pour l'économie, sous la forme d'un préavis.
-3 Un mois avant l'échéance de l'autorisation, l'employeur doit informer par écrit le travailleur de ses intentions relatives à la conclusion d'un nouveau contrat de travail.
-Art. 21 Autorisations de séjour de courte durée L UE/AELE (durée inférieure à 4 mois – travailleurs non qualifiés) (9)
-1 L'office cantonal de la population et des migrations transmet les demandes d'octroi d'unité nouvelle à l'office cantonal de l’inspection et des relations du travail pour décision. (9)
-2 Les autorisations de courte durée d'une durée inférieure à 4 mois sont imputées sur le contingent lorsque les conditions de qualification au sens de l'article 23 de la loi fédérale sur
-les étrangers ne sont pas remplies.(4)
-3 L'office cantonal de l’inspection et des relations du travail (2) décide si les conditions de qualification sont remplies.
-4 Sont soumises au préavis de la commission tripartite pour l'économie les demandes concernant les travailleurs prenant emploi pour la première fois.
-
-Chapitre III Autorisations non contingentées
-Art. 22 Autorisations de travail pour frontaliers G UE/AELE (9)
-1 L'office cantonal de la population et des migrations transmet les demandes d'autorisations à l'office cantonal de l’inspection et des relations du travail pour décision. (9)
-2 Sont soumises au préavis de la commission tripartite pour l'économie les demandes concernant les travailleurs frontaliers prenant emploi pour la première fois.
-Art. 23 Autorisations de séjour de courte durée L UE/AELE (durée inférieure à 4 mois – travailleurs qualifiés) (9)
-1 L'office cantonal de la population et des migrations transmet les demandes d'octroi d'unités nouvelles à l'office cantonal de l’inspection et des relations du travail pour décision. (9)
-2 Les autorisations de courte durée d'une durée inférieure à 4 mois ne sont pas imputées sur le contingent lorsque les conditions de qualification au sens de l'article 23 de la loi
-fédérale sur les étrangers sont remplies.(4)
-3 L'office cantonal de l’inspection et des relations du travail (2) décide si les conditions de qualification sont remplies.
-4 Sont soumises au préavis de la commission tripartite pour l'économie les demandes concernant les travailleurs prenant emploi pour la première fois.
-Art. 23A(5)
-Art. 24(4) Autorisations délivrées à l'occasion du regroupement familial
-Sont soumises au préavis de la commission tripartite pour l'économie, sous l'angle des conditions de rémunération et de travail uniquement, les demandes concernant la première prise
-d'emploi des membres de la famille entrés en Suisse au titre du regroupement familial avec le titulaire d'une autorisation de séjour de courte durée.
-
-Chapitre IIIA(5) Activité indépendante
-Art. 24A(9) Activité indépendante
-Les demandes d'autorisations de séjour B UE/AELE ou d'autorisations pour frontaliers G UE/AELE en vue d'exercer une activité indépendante doivent parvenir à l'office cantonal de la
-population et des migrations au moyen du formulaire officiel.
-
-Chapitre IV Prestations de services inférieures à 90 jours ou à 3 mois consécutifs
-Art. 25 Principe
-Les dispositions du titre II, chapitre III, s'appliquent aux prestations de services dont la durée n'excède pas 90 jours par année civile ou 3 mois consécutifs.
-
-Art. 26 Cas particuliers soumis à autorisation (3)
-1 Les prestations de services sont soumises à autorisation lorsqu’elles touchent les secteurs de la culture et aménagement des paysages, de la construction et des branches qui y sont
-liées, de la surveillance et de la sécurité ou du nettoyage.
-2 Les demandes d'autorisation doivent parvenir à l'office cantonal de la population et des migrations au moyen du formulaire officiel. Elles sont transmises à l'office cantonal de
-l'inspection et des relations du travail pour décision et sont soumises aux principes de l'article 29 du présent règlement, ainsi qu'aux conditions de qualification au sens de l'article 23 de
-la loi fédérale sur les étrangers.(9)
-
-Chapitre V Prestations de services supérieures à 90 jours ou à 3 mois consécutifs
-Art. 27 Autorisation
-Les dispositions du titre II, chapitre IV, s'appliquent aux prestations de services dont la durée excède 90 jours par année civile ou 3 mois consécutifs.
-
-Chapitre VI Procédure
-Art. 28 Prise d'emploi
-Durant la procédure d'examen et jusqu'à décision définitive, les employeurs ne peuvent occuper le travailleur en cause.
-Art. 29(4) Principes régissant l'examen de la demande
-1 Toute autorisation en vue d'exercer une première activité lucrative ne peut être octroyée à un étranger que :
-a) si l'employeur a apporté la preuve qu'il n'a pas trouvé de main-d'œuvre en Suisse capable de satisfaire aux exigences requises, en dépit d'efforts déployés pour son
-recrutement sur le marché du travail national;
-b) si l'employeur accorde au travailleur le même salaire et les mêmes conditions de travail en usage à Genève et dans la profession; à cet égard, il peut être tenu de signer un
-engagement correspondant auprès de l'office cantonal de l'inspection et des relations du travail.
-2 Les exceptions au contrôle de la priorité des travailleurs indigènes prévues dans les dispositions de l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une activité
-lucrative, du 24 octobre 2007, demeurent réservées.
-
-Titre IV Emoluments administratifs
-Art. 30(9) Office cantonal de la population et des migrations
+Titre III(11) Emoluments administratifs
+Art. 17(11) Office cantonal de la population et des migrations
 L'office cantonal de la population et des migrations perçoit une taxe conformément au règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de
 diverses taxes, par l’office cantonal de la population et des migrations et les communes, du 23 janvier 1974.
-Art. 31 Office cantonal de l’inspection et des relations du travail (2)
+Art. 18(11) Office cantonal de l’inspection et des relations du travail (2)
 1 Un émolument administratif est perçu auprès des employeurs pour chaque demande instruite par l'office cantonal de l'inspection et des relations du travail. (7)
 2 Le montant de l'émolument est fixé selon la nature de l’autorisation de travail sollicitée.
 3 Le barème suivant est applicable :
@@ -205,21 +129,21 @@ b) demande d’autorisation de séjour de longue durée
 5 L'émolument est dû pour chaque demande soumise à l'office cantonal de l'inspection et des relations du travail, quelle que soit son issue. (10)
 6 Les dispositions générales figurant à l’article 66 du règlement d’application de la loi sur l’inspection et les relations du travail, du 23 février 2005, sont applicables pour le surplus. (10)
 
-Titre V Recours et sanctions
-Art. 32(9) Recours contre les décisions de l'office cantonal de l’inspection et des relations du travail et de l'office cantonal de la population et des migrations
+Titre IV(11) Recours et sanctions
+Art. 19(11) Recours contre les décisions de l'office cantonal de l’inspection et des relations du travail et de l'office cantonal de la population et des migrations
 Les décisions de l'office cantonal de l'inspection et des relations du travail et de l'office cantonal de la population et des migrations, dans leurs domaines de compétences respectifs,
 peuvent faire l'objet d'un recours dans un délai de 30 jours dès la notification de la décision, conformément à la loi d'application de la loi fédérale sur les étrangers, du 16 juin 1988.
-Art. 33(9) Autorisations provisoires
+Art. 20(11) Autorisations provisoires
 Durant la procédure de recours, l'office cantonal de la population et des migrations ne peut délivrer d'autorisation provisoire en faveur du ressortissant étranger faisant l'objet de la
 décision contre laquelle le recours est interjeté.
-Art. 34(4) Sanctions
+Art. 21(11) Sanctions
 Les violations du présent règlement sont punies conformément aux dispositions du chapitre 16 de la loi fédérale sur les étrangers.
 
-Titre VI Dispositions finales et transitoires
-Art. 35 Clause abrogatoire
+Titre V(11) Dispositions finales et transitoires
+Art. 22(11) Clause abrogatoire
 Le règlement d'application de l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre
 part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 26 mai 2004, est abrogé.
-Art. 36 Entrée en vigueur
+Art. 23(11) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
 RSG
@@ -256,6 +180,8 @@ a. : 24A/2, 24A/3, 24A/4, 31/3c
 9. n.t. : intitulé du règlement, 5°cons., 1, 2, 4, 7, 8/2, 11/2, 12/2, 13/2, 14, 18 (note), 18/1, 20 (note), 20/1, 21 (note), 21/1, 22 (note), 22/1, 23 (note), 23/1, 24A, 26/2, 30, 32,
 33
 10. n. : 31/6; n.t. : 31/3, 31/5
+11. n.t. : 3, titre II, 10, 12 (note), 12/1;
+a. : 13, titre III ( d. : titres IV-VI >> titres III-V), 17, 18, 20, 21, 22, 23, 24, 24A, 25, 26, 27, 28, 29 ( d. : 30-36 >> 17-23)
 
 07.02.2007 15.02.2007
 20.02.2007 20.02.2007
@@ -270,3 +196,4 @@ a. : 24A/2, 24A/3, 24A/4, 31/3c
 03.09.2012 03.09.2012
 25.06.2014 02.07.2014
 24.06.2015 01.07.2015
+29.06.2016 06.07.2016
