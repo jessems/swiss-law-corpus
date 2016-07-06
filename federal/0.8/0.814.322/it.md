@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protocollo del 28 settembre 1984 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e valutazione del trasporto a lunga distanza di inquinanti atmosferici in Europa (EMEP) (con All.)"
 lang: "it"
-version: "2013-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20130220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20130220-it-pdf-a.pdf"
+version: "2016-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20160707/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20160707-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -28,25 +28,24 @@ Entrato in vigore per la Svizzera il 28 gennaio 1988
 Le Parti contraenti,
 richiamata la Convenzione2 sull’inquinamento atmosferico attraverso le frontiere a
 lunga distanza (detta qui di seguito «Convenzione»), entrata in vigore il 16 marzo
-1983,
+1983;
 consci dell’importanza del «Programma concertato di sorveglianza continua e valutazione del trasporto a lunga distanza di inquinanti atmosferici in Europa» (detto qui
-di seguito «EMEP»), di cui agli articoli 9 e 10 della Convenzione,
+di seguito «EMEP»), di cui agli articoli 9 e 10 della Convenzione;
 consci dei risultati positivi finora ottenuti nell’attuazione dell’EMEP,
 riconosciuto che l’attuazione dell’EMEP è stata finora possibile grazie ai fondi
-forniti dal Programma delle Nazioni Unite per l’ambiente (PNUE) e grazie ai contributi volontari dei governi,
+forniti dal Programma delle Nazioni Unite per l’ambiente (PNUE) e grazie ai contributi volontari dei governi;
 consapevoli che il contributo del PNUE sarà versato soltanto sino alla fine del 1984
 e che, sommato con i contributi volontari dei governi, non copre integralmente i
-costi dell’applicazione del piano di lavoro dell’EMEP, donde la necessità di prendere disposizioni per assicurare il finanziamento a lungo termine dopo il 1984,
+costi dell’applicazione del piano di lavoro dell’EMEP, donde la necessità di prendere disposizioni per assicurare il finanziamento a lungo termine dopo il 1984;
 considerato l’appello lanciato dalla Commissione economica per l’Europa ai governi
 dei Paesi membri della CEE nella decisione B (XXXVIII), nella quale si chiede loro
 vivamente di fornire, secondo le modalità che saranno convenute nella prima riunione dell’Organo esecutivo della Convenzione (detto qui di seguito «Organo esecutivo»), i fondi di cui questo abbisogna per svolgere le sue attività, in particolare quelle
-inerenti ai lavori dell’EMEP,
+inerenti ai lavori dell’EMEP;
 osservato che la Convenzione non contiene alcuna disposizione relativa al finanziamento dell’EMEP, donde la necessità di prendere disposizioni appropriate in merito,
 
 RU 1988 867
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RS 0.814.32
 
@@ -59,6 +58,7 @@ Protezione dell’equilibrio ecologico
 tenuto conto degli elementi che occorre prendere in considerazione per l’elaborazione di uno strumento ufficiale inteso a completare la Convenzione, elementi enunciati nelle raccomandazioni adottate dall’Organo esecutivo nella sua prima sessione
 (7–10 giugno 1983),
 hanno convenuto quanto segue:
+
 Art. 1
 
 Definizioni
@@ -94,7 +94,6 @@ Protocollo e dai Firmatari anche se il loro territorio si trova fuori della zona
 dell’EMEP e fatta salva l’approvazione dell’Organo esecutivo, da qualsiasi altro
 Paese, organizzazione o privato che intenda versare contributi al programma di
 lavoro.
-
 3
 
 2
@@ -102,8 +101,7 @@ lavoro.
 Presentemente: Centro di coordinamento per le questioni chimiche, Centro di sintesi
 meteorologica-Est e Centro di sintesi meteorologica-Ovest.
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza.
-Prot. del 1984
+Finanziamento a lungo termine del EMEP. Prot.
 
 0.814.322
 
@@ -160,13 +158,13 @@ della Commissione economica per l’Europa, almeno novanta giorni prima.
 adottati per consenso dai rappresentanti delle Parti contraenti del presente Protocollo
 e entra in vigore, per le Parti contraenti che l’hanno accettato, il novantesimo giorno
 a contare dalla data in cui i due terzi di queste Parti contraenti hanno depositato il
+loro strumento di accettazione presso il depositario. Per ogni altra Parte contraente,
 3
 
 0.814.322
 
 Protezione dell’equilibrio ecologico
 
-loro strumento di accettazione presso il depositario. Per ogni altra Parte contraente,
 l’emendamento entra in vigore il novantesimo giorno a contare dalla data in cui detta
 Parte contraente ha depositato il proprio strumento di accettazione dell’emendamento medesimo.
 Art. 7
@@ -216,8 +214,7 @@ gli strumenti di ratifica, accettazione, approvazione o adesione sono stati
 depositati da almeno diciannove Stati e organizzazioni di cui all’articolo 8
 paragrafo 1, situati nella zona geografica delle attività dell’EMEP, e
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza.
-Prot. del 1984
+Finanziamento a lungo termine del EMEP. Prot.
 
 b)
 
@@ -318,6 +315,9 @@ Irlanda
 Italia
 Lussemburgo
 Paesi Bassi
+Regno Unito
+Comunità economica europea
+Totale
 
 6
 
@@ -330,21 +330,13 @@ Paesi Bassi
 6,89
 0,10
 3,28
-
-0.814.322
-
-Inquinamento atmosferico attraverso le frontiere a lunga distanza.
-Prot. del 1984
-
-In %
-
-Regno Unito
-Comunità economica europea
-Totale
-
 8,61
 3,33
 100,00
+
+Finanziamento a lungo termine del EMEP. Prot.
+
+0.814.322
 
 L’ordine in cui le Parti contraenti figurano nell’Allegato si riferisce specificamente
 al sistema di ripartizione delle spese quale convenuto dall’Organo esecutivo della
@@ -357,7 +349,7 @@ finanziamento dell’EMEP.
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 20 febbraio 20134
+Campo d’applicazione il 7 luglio 20164
 Stati partecipanti
 
 Ratifica
@@ -366,6 +358,7 @@ Dichiarazione di
 successione (S)
 
 Albania
+Armenia
 Austria
 Belarus
 Belgio
@@ -393,7 +386,7 @@ Malta
 Monaco
 Montenegro
 Norvegia
-Paesi Bassia
+Paesi Bassi a
 Polonia
 Portogallo
 Regno Unito
@@ -402,9 +395,9 @@ Russia
 Serbia
 Slovacchia
 Slovenia
-Spagna
 
 6 settembre
+21 gennaio
 4 giugno
 4 ottobre
 5 agosto
@@ -441,7 +434,6 @@ Spagna
 12 marzo
 28 maggio
 6 luglio
-11 agosto
 
 4
 
@@ -450,6 +442,7 @@ Spagna
 Entrata in vigore
 
 2011 A
+2014 A
 1987 A
 1985
 1987
@@ -486,9 +479,9 @@ Entrata in vigore
 2001 S
 1993 S
 1992 S
-1987 A
 
 5 dicembre
+21 aprile
 28 gennaio
 28 gennaio
 28 gennaio
@@ -525,13 +518,13 @@ Entrata in vigore
 27 aprile
 1° gennaio
 25 giugno
-28 gennaio
 
-RU 1988 867, 1989 1117, 2004 119, 2006 851, 2010 247 e 2013 761.
+RU 1988 867, 1989 1117, 2004 119, 2006 851, 2010 247, 2013 761, 2016 2625.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 2011
+2014
 1988
 1988
 1988
@@ -568,12 +561,10 @@ DFAE (www.dfae.admin.ch/trattati).
 1992
 1993
 1991
-1988
 
 0.814.322
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza.
-Prot. del 1984
+Finanziamento a lungo termine del EMEP. Prot.
 
 Stati partecipanti
 
@@ -582,6 +573,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Spagna
 Stati Uniti
 Svezia
 Svizzera
@@ -590,6 +582,7 @@ Ucraina
 Ungheria
 Unione europea
 
+11 agosto
 29 ottobre
 12 agosto
 26 luglio
@@ -598,8 +591,11 @@ Unione europea
 8 maggio
 17 luglio
 
+a
+
 Entrata in vigore
 
+1987 A
 1984
 1985
 1985
@@ -615,6 +611,7 @@ Entrata in vigore
 28 gennaio
 28 gennaio
 28 gennaio
+28 gennaio
 
 1988
 1988
@@ -623,8 +620,9 @@ Entrata in vigore
 1988
 1988
 1988
+1988
 
-a Per il Regno in Europa
+Per il Regno in Europa
 
 9
 

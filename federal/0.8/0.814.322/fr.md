@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protocole du 28 septembre 1984 à la convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif au financement à long terme du programme concerté de surveillance continue et d'évaluation du transport à longue distance des polluants atmosphériques en Europe (EMEP) (avec annexe)"
 lang: "fr"
-version: "2013-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20130220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20130220-fr-pdf-a.pdf"
+version: "2016-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20160707/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20160707-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclu à Genève le 28 septembre 1984
 Instrument de ratification déposé par la Suisse le 26 juillet 1985
 Entré en vigueur pour la Suisse le 28 janvier 1988
 
-(Etat le 20 février 2013)
+(Etat le 7 juillet 2016)
 
 Les Parties contractantes,
 rappelant que la Convention1 sur la pollution atmosphérique transfrontière à longue
@@ -61,6 +61,7 @@ Protection de l’équilibre écologique
 
 tenant compte des éléments à prendre en considération pour l’élaboration d’un instrument officiel complétant la Convention, qui sont énoncés dans les recommandations adoptées par l’Organe exécutif à sa première session (7–10 juin 1983),
 sont convenues de ce qui suit:
+
 Art. 1
 
 Définitions
@@ -94,16 +95,14 @@ des activités de l’EMEP.
 3. Des contributions volontaires peuvent être versées par les Parties contractantes au
 présent Protocole et par les Signataires, même si leur territoire se trouve en dehors
 de la zone géographique des activités de l’EMEP, ainsi que sur la recommandation
-de l’Organe directeur de l’EMEP et sous réserve de l’approbation de l’Organe exé-
-
-2
+de l’Organe directeur de l’EMEP et sous réserve de l’approbation de l’Organe exé2
 
 2
 
 Ces centres internationaux sont actuellement le Centre de coordination pour les questions
 chimiques, le Centre de synthèse météorologique-Est et le Centre de synthèse météorologique-Ouest.
 
-Pollution atmosphérique transfrontière à longue distance. Prot. du 1984
+Financement à long terme du EMEP. Prot. à la Conv. de 1979
 
 0.814.322
 
@@ -209,7 +208,7 @@ déposés auprès du Secrétaire général de l’Organisation des Nations Unies
 
 4
 
-Pollution atmosphérique transfrontière à longue distance. Prot. du 1984
+Financement à long terme du EMEP. Prot. à la Conv. de 1979
 
 Art. 10
 
@@ -264,8 +263,7 @@ Protection de l’équilibre écologique
 
 Annexe
 (art. 4)
-Les contributions obligatoires pour la répartition des dépenses du Programme
-concerté de surveillance continue et d’évaluation du transport à longue distance des
+Les contributions obligatoires pour la répartition des dépenses du Programme concerté de surveillance continue et d’évaluation du transport à longue distance des
 polluants atmosphériques en Europe (EMEP) sont calculées selon le barème
 ci-après:
 En %
@@ -348,7 +346,7 @@ Total
 
 100,00
 
-Pollution atmosphérique transfrontière à longue distance. Prot. du 1984
+Financement à long terme du EMEP. Prot. à la Conv. de 1979
 
 0.814.322
 
@@ -362,7 +360,7 @@ Protocole sur le financement de l’EMEP.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 20 février 20133
+Champ d’application le 7 juillet 20163
 Etats parties
 
 Ratification
@@ -372,6 +370,7 @@ succession (S)
 
 Albanie
 Allemagne
+Arménie
 Autriche
 Bélarus
 Belgique
@@ -380,7 +379,6 @@ Bulgarie
 Canada
 Chypre
 Union européenne
-(CE/UE/CEE)
 Croatie
 Danemark
 Espagne
@@ -402,7 +400,7 @@ Malte
 Monaco
 Monténégro
 Norvège
-Pays-Basa
+Pays-Bas a
 Pologne
 Portugal
 République tchèque
@@ -411,6 +409,7 @@ Royaume-Uni
 
 6 septembre
 7 octobre
+21 janvier
 4 juin
 4 octobre
 5 août
@@ -418,37 +417,6 @@ Royaume-Uni
 26 septembre
 4 décembre
 20 novembre
-
-2011 A
-1986
-1987 A
-1985
-1987
-1993 S
-1986
-1985
-1991 A
-
-5 décembre
-28 janvier
-28 janvier
-28 janvier
-28 janvier
-6 mars
-28 janvier
-28 janvier
-18 février
-
-2011
-1988
-1988
-1988
-1988
-1992
-1988
-1988
-1992
-
 17 juillet
 21 septembre
 29 avril
@@ -478,6 +446,22 @@ Royaume-Uni
 28 avril
 12 août
 
+3
+
+8
+
+Entrée en vigueur
+
+2011 A
+1986
+2014 A
+1987 A
+1985
+1987
+1993 S
+1986
+1985
+1991 A
 1986
 1992 S
 1986
@@ -507,6 +491,16 @@ Royaume-Uni
 2003 A
 1985
 
+5 décembre
+28 janvier
+21 avril
+28 janvier
+28 janvier
+28 janvier
+6 mars
+28 janvier
+28 janvier
+18 février
 28 janvier
 8 octobre
 28 janvier
@@ -536,6 +530,16 @@ Royaume-Uni
 27 juillet
 28 janvier
 
+2011
+1988
+2014
+1988
+1988
+1988
+1992
+1988
+1988
+1992
 1988
 1991
 1988
@@ -565,19 +569,13 @@ Royaume-Uni
 2003
 1988
 
-3
-
-8
-
-Entrée en vigueur
-
-RO 1988 867, 1989 1117, 2004 119, 2006 851, 2010 247, 2013 761.
+RO 1988 867, 1989 1117, 2004 119, 2006 851, 2010 247, 2013 761, 2016 2625.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.814.322
 
-Pollution atmosphérique transfrontière à longue distance. Prot. du 1984
+Financement à long terme du EMEP. Prot. à la Conv. de 1979
 
 Etats parties
 
