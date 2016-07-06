@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protokoll vom 28. September 1984 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa (EMEP) (mit Anhang)"
 lang: "de"
-version: "2013-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20130220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20130220-de-pdf-a.pdf"
+version: "2016-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20160707/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20160707-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen in Genf am 28. September 1984
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juli 1985
 In Kraft getreten für die Schweiz am 28. Januar 1988
 
-(Stand am 20. Februar 2013)
+(Stand am 7. Juli 2016)
 
 Die Vertragsparteien
 unter Hinweis darauf, dass das Übereinkommen2 über weiträumige grenzüberschreitende Luftverunreinigung (im folgenden als «Übereinkommen» bezeichnet) am
@@ -60,6 +60,7 @@ Schutz des ökologischen Gleichgewichts
 im Hinblick auf die bei der Ausarbeitung einer förmlichen Übereinkunft zur Ergänzung des Übereinkommens zu berücksichtigenden Faktoren, die in den vom Exekutivorgan auf seiner ersten Tagung (7.–10. Juni 1983) angenommenen Empfehlungen
 aufgeführt sind,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Begriffsbestimmungen
@@ -93,7 +94,6 @@ dieses Protokolls geleistet, die sich im geographischen Anwendungsbereich des
 EMEP befinden.
 3. Freiwillige Beiträge können von den Vertragsparteien oder Unterzeichnern dieses
 Protokolls geleistet werden, selbst wenn sich ihr Hoheitsgebiet ausserhalb des geographischen Anwendungsbereichs des EMEP befindet, sowie auf Empfehlung des
-Lenkungsorgans des EMEP und vorbehaltlich der Zustimmung des Exekutivorgans
 3
 
 2
@@ -102,10 +102,11 @@ Diese internationalen Zentren sind zurzeit das Koordinierungszentrum für chemis
 Fragen, das Zentrum für meteorologische Synthesen Ost und das Zentrum für
 meteorologische Synthesen West.
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1984
+Langfristige Finanzierung des EMEP. Prot.
 
 0.814.322
 
+Lenkungsorgans des EMEP und vorbehaltlich der Zustimmung des Exekutivorgans
 von anderen Ländern, Organisationen oder Einzelpersonen, die zum Arbeitsprogramm beizutragen wünschen.
 4. Die jährlichen Ausgaben für das Arbeitsprogramm werden durch die Pflichtbeiträge gedeckt. Die Bar- und Sachleistungen, wie beispielsweise die der Gastländer
 der internationalen Zentren, werden im Arbeitsprogramm aufgeführt. Die freiwilligen Beiträge können auf Empfehlung des Lenkungsorgans und vorbehaltlich der
@@ -199,7 +200,7 @@ des Depositars.
 
 4
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1984
+Langfristige Finanzierung des EMEP. Prot.
 
 Art. 10
 
@@ -332,7 +333,7 @@ Insgesamt
 3,33
 100,00
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1984
+Langfristige Finanzierung des EMEP. Prot.
 
 0.814.322
 
@@ -347,7 +348,7 @@ Bestandteil des Protokolls über die Finanzierung des EMEP.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 20. Februar 20134
+Geltungsbereich am 7. Juli 20164
 Vertragsstaaten
 
 Ratifikation
@@ -357,6 +358,7 @@ Nachfolgeerklärung (N)
 Inkrafttreten
 
 Albanien
+Armenien
 Belarus
 Belgien
 Bosnien und Herzegowina
@@ -381,7 +383,7 @@ Malta
 Mazedonien
 Monaco
 Montenegro
-Niederlandea
+Niederlande a
 Norwegen
 Österreich
 Polen
@@ -393,9 +395,10 @@ Schweiz
 Serbien
 Slowakei
 Slowenien
-Spanien
 
 6. September 2011 B
+21. Januar
+2014 B
 4. Oktober
 1985
 5. August
@@ -461,10 +464,10 @@ Spanien
 1993 N
 6. Juli
 1992 N
-11. August
-1987 B
 
 5. Dezember 2011
+21. April
+2014
 28. Januar
 1988
 28. Januar
@@ -534,20 +537,18 @@ Spanien
 1993
 25. Juni
 1991
-28. Januar
-1988
 
 4
 
 8
 
-AS 1988 867, 1989 1117, 2004 119, 2006 851, 2010 247 und 2013 761.
+AS 1988 867, 1989 1117, 2004 119, 2006 851, 2010 247, 2013 761 und 2016 2625.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1984
-
 0.814.322
+
+Langfristige Finanzierung des EMEP. Prot.
 
 Vertragsstaaten
 
@@ -557,6 +558,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Spanien
 Tschechische Republik
 Türkei
 Ukraine
@@ -565,6 +567,8 @@ Vereinigte Staaten
 Vereinigtes Königreich
 Zypern
 
+11. August
+1987 B
 30. September 1993 N
 20. Dezember 1985
 30. August
@@ -577,6 +581,7 @@ Zypern
 1985
 20. November 1991 B
 
+28. Januar
 1. Januar
 28. Januar
 28. Januar
@@ -587,6 +592,7 @@ Zypern
 
 a
 
+1988
 1993
 1988
 1988
