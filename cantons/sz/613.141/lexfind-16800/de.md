@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.141"
 title: "Weisungen über die Sonderschulung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82959/de"
+version: "2016-07-08"
+source: "https://www.lexfind.ch/tolv/82965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16800"
 format: "pdf"
 ---
@@ -20,6 +20,7 @@ Der Erziehungsrat des Kantons Schwyz,
 gestützt auf §§ 30, 31 und 55 des Volksschulgesetzes vom 19. Oktober 2005, 2
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -53,33 +54,25 @@ privaten Institution zu suchen.
 Aufsicht
 
 Die Aufsicht über das gesamte Sonderschulwesen obliegt dem Amt für Volksschulen und Sport.
+
+SRSZ 1.2.2017
+
+1
+
+613.141
 II. Arten der Sonderschulung
 §6
 
 Arten
 
 Es werden Sonderschulungen unterschieden für:
-SRSZ 1.1.2015
-
-1
-
-613.141
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-
-geistige Behinderung,
-Körperbehinderung,
-schwere Verhaltens- und Beziehungsschwierigkeiten,
-Hörbehinderung,
-Sehbehinderung,
-Sprachbehinderung,
-Mehrfachbehinderung.
-
+a) geistige Behinderung,
+b) Körperbehinderung,
+c) schwere Verhaltens- und Beziehungsschwierigkeiten,
+d) Hörbehinderung,
+e) Sehbehinderung,
+f) Sprachbehinderung,
+g) Mehrfachbehinderung.
 §7
 
 Formen
@@ -108,24 +101,32 @@ Das Amt für Volksschulen und Sport legt die maximale Anzahl Lektionen für
 Unterstützung und Begleitung im Rahmen der integrierten Sonderschulung fest.
 4
 Die Schülerbeurteilung richtet sich nach den Richtlinien der kantonalen Sonderschulen.
-5
+1
+
+2
+
+613.141
 Die zusätzlichen Unterstützungs- und Begleitpersonen gemäss Abs. 2 Bst. c
 werden bei verhaltensauffälligen Kindern oder Jugendlichen vom Schulträger
 und in den übrigen Fällen von den Heilpädagogischen Zentren angestellt.
 6
 Die integrierte Schulung wird abgebrochen, wenn die Voraussetzungen nach
 Abs. 2 nicht mehr erfüllt sind.
-1
+5
 
-2
+§ 8b 7
 
-613.141
+2. Unterstützung, Begleitung und Beratung
+
+Bei Fachlehrpersonen für zusätzliche Unterstützung und Begleitung, die sowohl
+von den Heilpädagogischen Zentren (Kanton) als auch von einem Schulträger
+eingesetzt werden, kann die Anstellung durch einen Arbeitgeber mit entsprechender Vereinbarung erfolgen.
 §9
 
 c) Separierte Sonderschulung
 
 Die Sonderschulung in einer spezialisierten Tagesschule oder einem Schulinternat gewährleistet die individuelle Bildung, Förderung und Erziehung des behinderten Kindes oder Jugendlichen.
-§ 10 7
+§ 10 8
 
 d) Einzelunterricht
 
@@ -137,7 +138,7 @@ Abteilung Schulpsychologie legt im Einzelfall die weiteren Einzelheiten fest.
 1
 
 III. Kantonale Sonderschulen
-§ 11 8
+§ 11 9
 
 Auftrag
 
@@ -157,6 +158,12 @@ Organisationsform
 
 Für die Sonderschulen gilt die im Schulkonzept beschriebene Gliederung in
 Stufen und Klassen.
+
+SRSZ 1.2.2017
+
+3
+
+613.141
 § 13
 
 Zusammenarbeit mit den Erziehungsberechtigten
@@ -174,18 +181,12 @@ Tagesschulen.
 Die Unterrichts- und Betreuungszeit der Schülerinnen und Schüler wird von der
 Schulleitung festgelegt. Wegleitend sind die geltenden Lektionentafeln der
 Regelklassen der öffentlichen Volksschule.
-SRSZ 1.1.2015
-
 3
-
-613.141
 Die jährliche Unterrichtszeit und die Schulferien entsprechen den Regelungen
 der öffentlichen Volksschule.
 4
 Bei kurzfristigen Schulausfällen haben die Sonderschulen für den ersten Tag
 eine Betreuung zu organisieren.
-3
-
 § 15
 
 Schülerbeurteilung
@@ -197,14 +198,15 @@ jährlichen Schulbericht.
 Lehrmittel, Materialien
 
 Die Sonderschulen sorgen für die unentgeltliche Abgabe der notwendigen Lehrmittel, Verbrauchsmaterialien und die in der Schule benötigten Hilfsmittel.
+
 IV. Schlussbestimmung
 § 17
 
 Inkrafttreten
 
-Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft. 9
+Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft. 10
 Mit ihrem Inkrafttreten werden die Weisungen über die Führung und Verwaltung der kantonalen Sonderschulen Schwyz und Freienbach vom 5. September
-1978 10 aufgehoben.
+1978 11 aufgehoben.
 3
 Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
@@ -213,7 +215,7 @@ aufgenommen.
 
 1
 
-GS 21-83 mit Änderung vom 2. Juli 2008 (GS 22-26).
+GS 21-83 mit Änderungen vom 2. Juli 2008 (GS 22-26) und vom 15. Juni 2016 (GS 24-76).
 SRSZ 611.210.
 3
 Fassung vom 2. Juli 2008.
@@ -221,16 +223,26 @@ Fassung vom 2. Juli 2008.
 Fassung vom 2. Juli 2008.
 5
 Fassung vom 2. Juli 2008.
-6
-Abs. 1, 2 Bst. b und c, 3 bis 6 in der Fassung vom 2. Juli 2008.
-7
-Abs. 2 in der Fassung vom 2. Juli 2008.
-8
-Abs. 1 in der Fassung vom 2. Juli 2008.
-9
-Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1513) in Kraft getreten.
-10
-GS 17-74.
 2
 
 4
+
+613.141
+6
+
+Abs. 1, 2 Bst. b und c, 3 bis 6 in der Fassung vom 2. Juli 2008.
+Neu eingefügt am 15. Juni 2016.
+8
+Abs. 2 in der Fassung vom 2. Juli 2008.
+9
+Abs. 1 in der Fassung vom 2. Juli 2008.
+10
+Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1513) und vom 15. Juni 2016 am
+8. Juli 2016 (Abl 2016 1644) in Kraft getreten.
+11
+GS 17-74.
+7
+
+SRSZ 1.2.2017
+
+5
