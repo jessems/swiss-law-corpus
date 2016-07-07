@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.141"
 title: "Weisungen über die Sonderschulung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82959/de"
+version: "2016-07-08"
+source: "https://www.lexfind.ch/tolv/82965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16800"
 format: "pdf-layout"
 ---
@@ -79,11 +79,15 @@ Die heilpädagogische Früherziehung umfasst als pädagogisch-therapeutische Mas
 
 <sup>6</sup> Die integrierte Schulung wird abgebrochen, wenn die Voraussetzungen nach Abs. 2 nicht mehr erfüllt sind.
 
+###### § 8b[^7] 2. Unterstützung, Begleitung und Beratung
+
+Bei Fachlehrpersonen für zusätzliche Unterstützung und Begleitung, die sowohl von den Heilpädagogischen Zentren (Kanton) als auch von einem Schulträger eingesetzt werden, kann die Anstellung durch einen Arbeitgeber mit entsprechender Vereinbarung erfolgen.
+
 ###### § 9 c) Separierte Sonderschulung
 
 Die Sonderschulung in einer spezialisierten Tagesschule oder einem Schulinternat gewährleistet die individuelle Bildung, Förderung und Erziehung des behinderten Kindes oder Jugendlichen.
 
-###### § 10[^7] d) Einzelunterricht
+###### § 10[^8] d) Einzelunterricht
 
 <sup>1</sup> Kinder oder Jugendliche, die vorübergehend keiner der obgenannten Sonderschulmassnahmen zugeführt werden können, haben Anspruch auf Einzelförderung im Umfang von höchstens einem Drittel des ihrer Stufe entsprechenden Pensums in der Regelklasse.
 
@@ -91,7 +95,7 @@ Die Sonderschulung in einer spezialisierten Tagesschule oder einem Schulinternat
 
 # III. Kantonale Sonderschulen
 
-###### § 11[^8] Auftrag
+###### § 11[^9] Auftrag
 
 <sup>1</sup> Die kantonalen Sonderschulen unterrichten und fördern Kinder und Jugendliche ab vollendetem 4. Altersjahr bis maximal 20. Altersjahr. Ihre Tätigkeit richtet sich nach in den Schulkonzepten definierten Grundsätzen.
 
@@ -131,19 +135,20 @@ Die Sonderschulen sorgen für die unentgeltliche Abgabe der notwendigen Lehrmitt
 
 ###### § 17 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^9]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^10]
 
-<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Führung und Verwaltung der kantonalen Sonderschulen Schwyz und Freienbach vom 5. September 1978[^10] aufgehoben.
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Führung und Verwaltung der kantonalen Sonderschulen Schwyz und Freienbach vom 5. September 1978[^11] aufgehoben.
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-83 mit Änderung vom 2. Juli 2008 (GS 22-26).
+[^1]: GS 21-83 mit Änderungen vom 2. Juli 2008 (GS 22-26) und vom 15. Juni 2016 (GS 24-76).
 [^2]: SRSZ 611.210.
 [^3]: Fassung vom 2. Juli 2008.
 [^4]: Fassung vom 2. Juli 2008.
 [^5]: Fassung vom 2. Juli 2008.
 [^6]: Abs. 1, 2 Bst. b und c, 3 bis 6 in der Fassung vom 2. Juli 2008.
-[^7]: Abs. 2 in der Fassung vom 2. Juli 2008.
-[^8]: Abs. 1 in der Fassung vom 2. Juli 2008.
-[^9]: Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1513) in Kraft getreten.
-[^10]: GS 17-74.
+[^7]: Neu eingefügt am 15. Juni 2016.
+[^8]: Abs. 2 in der Fassung vom 2. Juli 2008.
+[^9]: Abs. 1 in der Fassung vom 2. Juli 2008.
+[^10]: Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1513) und vom 15. Juni 2016 am 8. Juli 2016 (Abl 2016 1644) in Kraft getreten.
+[^11]: GS 17-74.
