@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.110"
 title: "Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern"
 lang: "de"
-version: "2013-07-07"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.110/versions/3671/show_as_json"
+version: "2016-07-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.110/versions/3885/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3254"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern
 
 (Tagesbetreuungsverordnung, TBV)
 
-Vom 25. November 2008 (Stand 7. Juli 2013)
+Vom 25. November 2008 (Stand 10. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -403,9 +403,9 @@ beschliesst:
 
 ###### § 52
 
-<sup>1</sup> Ist die Betreuung noch nicht schulpflichtiger Kinder durch einen Elternteil kostengünstiger als die Angebote der familienergänzenden Tagesbetreuung, kann die zuständige Stelle des zuständigen Departements dem Elternteil auf dessen Antrag einen Betreuungsbeitrag gewähren, unter der Voraussetzung, dass der antragstellende Elternteil seit mindestens zwei Jahren im Kanton Basel-Stadt Wohnsitz hat.
+<sup>1</sup> … \*
 
-<sup>2</sup> Das zuständige Departement erlässt entsprechende Richtlinien.
+<sup>2</sup> … \*
 
 # XI. Entschädigungen, Gebühren und Kosten für Inkassomassnahmen
 
@@ -511,6 +511,8 @@ KB 29.11.2008
 | 02.07.2013 | 01.07.2013 | § 35 Abs. 6 | geändert | - |
 | 02.07.2013 | 01.07.2013 | § 41 Abs. 1 | geändert | - |
 | 02.07.2013 | 01.07.2013 | § 41 Abs. 1 | geändert | - |
+| 05.07.2016 | 10.07.2016 | § 52 Abs. 1 | aufgehoben | KB 09.07.2016 |
+| 05.07.2016 | 10.07.2016 | § 52 Abs. 2 | aufgehoben | KB 09.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -558,6 +560,8 @@ KB 29.11.2008
 | § 51 | 19.04.2011 | 01.08.2011 | aufgehoben | - |
 | § 51 Abs. 1 | 19.01.2010 | 09.08.2010 | geändert | - |
 | § 51a | 19.04.2011 | 01.08.2011 | totalrevidiert | - |
+| § 52 Abs. 1 | 05.07.2016 | 10.07.2016 | aufgehoben | KB 09.07.2016 |
+| § 52 Abs. 2 | 05.07.2016 | 10.07.2016 | aufgehoben | KB 09.07.2016 |
 
 [^1]: SG 815.100.
 [^2]: SG 890.700.
