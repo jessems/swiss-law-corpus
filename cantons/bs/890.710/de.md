@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.710"
 title: "Verordnung über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/20355/de"
+version: "2016-07-10"
+source: "https://www.lexfind.ch/tolv/20357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4675"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Harmonisierung von Sozialleistungen: Verordnung
 
 Verordnung über die Harmonisierung und Koordination von
 bedarfsabhängigen Sozialleistungen (SoHaV)
-Vom 25. November 2008 (Stand 1. Juli 2015)
+Vom 25. November 2008 (Stand 10. Juli 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Harmonisierung und Koordination
 von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008 1),
@@ -85,9 +85,7 @@ haben keine Kinder.
 Eine Erstausbildung im Sinn dieser Verordnung liegt vor und dauert
 längstens bis zum
 a)
-Erwerb eines vom Bund oder vom Kanton anerkannten
-Fähigkeitszeugnisses bzw. eines vom Bund oder vom Kanton
-anerkannten Berufsattests,
+Erwerb eines vom Bund oder vom Kanton anerkannten Fähigkeitszeugnisses bzw. eines vom Bund oder vom Kanton anerkannten Berufsattests,
 b)
 Erwerb eines Diploms einer vom Bund oder vom Kanton anerkannten höheren Fachschule,
 c)
@@ -137,8 +135,7 @@ Führt diese Vermutung im Einzelfall zu einem stossenden Ergebnis, kann das zust
 von dieser Vermutung abweichen und eine einzellfallgerechte
 Lösung erarbeiten.
 Sind die Kinder bei keinem Elternteil angemeldet, werden sie
-der Haushaltseinheit jenes Elternteils zugerechnet, der
-gemäss privater Vereinbarung bzw. gerichtlichem Urteil in finanzieller Hinsicht für den Unterhalt der Kinder überwiegend aufzukommen hat.
+der Haushaltseinheit jenes Elternteils zugerechnet, der gemäss privater Vereinbarung bzw. gerichtlichem Urteil in finanzieller Hinsicht für den Unterhalt der Kinder überwiegend aufzukommen hat.
 Hat kein Elternteil für den Unterhalt der Kinder in finanzieller Hinsicht überwiegend aufzukommen, obliegt es
 ca)
 bei minderjährigen Kindern den Eltern gemeinsam,
@@ -146,8 +143,7 @@ dem zuständigen Durchführungsorgan von Leistungen und Verbilligungen gemäss �
 Zurechnung stattfinden soll;
 cb)
 bei volljährigen Kindern in Erstausbildung und unter
-25 Jahren diesen selbst, dem zuständigen Durchführungsorgan von Leistungen und Verbilligungen
-gemäss § 1 Abs. 1 lit. a–f SoHaG mitzuteilen, zu welcher Haushaltseinheit eine Zurechnung stattfinden
+25 Jahren diesen selbst, dem zuständigen Durchführungsorgan von Leistungen und Verbilligungen gemäss § 1 Abs. 1 lit. a–f SoHaG mitzuteilen, zu welcher Haushaltseinheit eine Zurechnung stattfinden
 soll.
 Kommen die Eltern bzw. die volljährigen Kinder in Erstausbildung und unter 25 Jahren der Obliegenheit gemäss Abs. 2
 lit. c nicht in angemessener Frist nach, entscheidet das zuständige Durchführungsorgan über eine entsprechende Zurechnung.
@@ -250,8 +246,7 @@ Die Erbringung des in Abs. 1 genannten Nachweises über den getrennten Haushalt 
 
 Personen mit Wohnsitz im Ausland
 
-Personen mit Wohnsitz im Ausland werden der Haushaltseinheit
-gemäss § 5 SoHaG nicht zugerechnet, es sei denn, die konkreten Umstände des Einzelfalls gebieten es.
+Personen mit Wohnsitz im Ausland werden der Haushaltseinheit gemäss § 5 SoHaG nicht zugerechnet, es sei denn, die konkreten Umstände des Einzelfalls gebieten es.
 1
 
 5
@@ -277,7 +272,7 @@ eine allfällig fünfte Person um CHF 6'000 und für jede weitere Person
 um CHF 4'000 erhöht wird.
 3
 Der in Abs. 2 genannte Berechnungsmodus findet auf folgende Leistungen gemäss § 1 Abs. 1 lit. e SoHaG keine Anwendung: Die Härtefallrechnung der Tagesbetreuung, die Unterbringung von Kindern und
-Jugendlichen in Heimen und Pflegefamilien, die Betreuungsbeiträge.
+Jugendlichen in Heimen und Pflegefamilien. 3)
 1
 
 § 12.
@@ -293,9 +288,7 @@ Personen, die bei der zuständigen Ausgleichskasse als solche registriert sind.
 
 Berechnungsgrundlage
 
-Als Berechnungsgrundlage für das anrechenbare Einkommen
-gemäss § 7 SoHaG dient in der Regel die jeweils letzt vorliegende
-Steuerverfügung.
+Als Berechnungsgrundlage für das anrechenbare Einkommen gemäss § 7 SoHaG dient in der Regel die jeweils letzt vorliegende Steuerverfügung.
 2
 Fehlt eine Steuerverfügung (z.B. bei neu zugezogenen Personen)
 oder ist diese nicht aktuell, sind die aktuellen Einkommens- und Vermögensverhältnisse der Haushaltseinheit gemäss § 5 SoHaG für die
@@ -303,26 +296,29 @@ Berechnung des anrechenbaren Einkommens gemäss § 7 SoHaG
 hochgerechnet auf ein Jahr massgebend (manuelle Berechnung).
 1
 
+3)
+
+6
+
+Fassung vom 5. Juli 2016, wirksam seit 10. Juli 2016 (KB 09.07.2016)
+
+Harmonisierung von Sozialleistungen: Verordnung
+
 § 14.
+
+890.710
 
 Berechnungsperiodizität
 
 Laufende Ansprüche auf Leistungen gemäss § 1 Abs. 1 lit. a–e SoHaG werden in der Regel mindestens alle 18 Monate gestützt auf die
 neue Steuerverfügung überprüft und bei Veränderungen neu berechnet.
-1
-
-6
-
-Harmonisierung von Sozialleistungen: Verordnung
-
-890.710
-
+2
 Liegt nach Ablauf von 18 Monaten keine neue Steuerverfügung vor
 und ist nicht davon auszugehen, dass eine solche in absehbarer Zeit
 vorliegen wird, sind die aktuellen Einkommens- und Vermögensverhältnisse der Haushaltseinheit gemäss § 5 SoHaG hochgerechnet auf
 ein Jahr für die Berechnung der laufenden Ansprüche auf Leistungen
 gemäss § 1 Abs. 1 lit. a–e SoHaG massgebend.
-2
+1
 
 § 15.
 
@@ -343,8 +339,7 @@ bei Veränderung der Zusammensetzung der Haushaltseinheit
 gemäss § 5 SoHaG;
 c)
 wenn sich das anrechenbare Einkommen gemäss § 7 SoHaG
-um mehr als 20 Prozent verändert und die Veränderung
-während mindestens dreier Monate angedauert hat;
+um mehr als 20 Prozent verändert und die Veränderung während mindestens dreier Monate angedauert hat;
 d)
 wenn sich das massgebliche Einkommen gemäss § 6 SoHaG
 um mehr als 20 Prozent verändert.
@@ -375,16 +370,14 @@ d)
 
 Sozialhilfe / Sozialbeiträge
 
-Führt eine Veränderung des anrechenbaren Einkommens
-gemäss Abs. 1 lit. c zu einer Erhöhung des Anspruchs, findet
+Führt eine Veränderung des anrechenbaren Einkommens gemäss Abs. 1 lit. c zu einer Erhöhung des Anspruchs, findet
 eine Neuberechnung ab dem ersten Tag des vierten Monats
 nach Eintritt der Veränderung für die Zukunft statt. In Härtefällen kann eine Neuberechnung bereits auf den ersten Tag
 des Folgemonats nach Eintritt der Veränderung vorgenommen werden. Führt eine Veränderung des anrechenbaren Einkommens zu einer Verminderung des Anspruchs, erfolgt eine
 Neuberechnung ab Datum der jeweiligen Leistungsverfügung
 für die Zukunft, frühestens jedoch ab dem ersten Tag des
 vierten Monats ab Eintritt der Veränderung.
-Führt eine Veränderung des massgeblichen Einkommens
-gemäss Abs. 1 lit. d zu einer Erhöhung des Anspruchs, findet
+Führt eine Veränderung des massgeblichen Einkommens gemäss Abs. 1 lit. d zu einer Erhöhung des Anspruchs, findet
 eine Neuberechnung ab dem ersten Tag des zweiten Monats
 nach Eintritt der Veränderung für die Zukunft statt. Führt
 eine Veränderung des massgeblichen Einkommens zu einer
@@ -441,8 +434,7 @@ Harmonisierung von Sozialleistungen: Verordnung
 
 Familienzulagen (wie Kinder-, Ausbildungs-, Unterhaltszulagen usw.);
 Sitzungsgelder, Verwaltungsratshonorare sowie vergleichbare Einkünfte;
-bei teilweisem oder vollem Verzicht auf Erwerbseinkommen ein hypothetisches Erwerbseinkommen
-gemäss den §§ 19–27 dieser Verordnung;
+bei teilweisem oder vollem Verzicht auf Erwerbseinkommen ein hypothetisches Erwerbseinkommen gemäss den §§ 19–27 dieser Verordnung;
 familienrechtliche Unterhaltsbeiträge (gerichtlich
 festgelegt oder privat vereinbart) es sei denn, die anspruchsberechtigte Person kann nachweisen, dass
 eine Eintreibung der familienrechtlichen Unterhaltsbeiträge trotz erheblichen Inkassobemühungen erfolglos blieb und kein Anspruch auf Alimentenbevorschussung besteht.
@@ -469,13 +461,15 @@ familienrechtliche Unterhaltsbeiträge (gerichtlich
 festgelegt oder privat vereinbart);
 cb)
 Schuldzinsen auf Privatvermögen, höchstens jedoch
-im Umfang der Summe der Vermögenserträge
-gemäss § 16 lit. c Ziff. (1) dieser Verordnung. Unterhaltkosten für Liegenschaften können nicht abgezogen werden.
+im Umfang der Summe der Vermögenserträge gemäss § 16 lit. c Ziff. (1) dieser Verordnung. Unterhaltkosten für Liegenschaften können nicht abgezogen
+werden.
 2
 Im Durchführungsbereich der Leistung gemäss § 1 Abs. 1 lit. e SoHaG kann das zuständige Departement für die Härtefallrechnung der
-Tagesbetreuung, die Unterbringung von Kindern und Jugendlichen in
-Heimen und Pflegefamilien sowie die Betreuungsbeiträge weitere
-Abzüge vorsehen.
+Tagesbetreuung sowie die Unterbringung von Kindern und Jugendlichen in Heimen und Pflegefamilien weitere Abzüge vorsehen. 4)
+
+4)
+
+Fassung vom 5. Juli 2016, wirksam seit 10. Juli 2016 (KB 09.07.2016)
 
 9
 
@@ -507,8 +501,7 @@ hypothetischen Erwerbseinkommens
 
 Anrechnung eines hypothetischen Erwerbseinkommens
 
-Die Durchführungsorgane von Leistungen und Verbilligungen
-gemäss § 1 Abs. 1 lit. a–f SoHaG rechnen bei Verzicht auf Erwerbseinkommen gemäss den Regelungen dieser Verordnung ein hypothetisches Erwerbseinkommen an.
+Die Durchführungsorgane von Leistungen und Verbilligungen gemäss § 1 Abs. 1 lit. a–f SoHaG rechnen bei Verzicht auf Erwerbseinkommen gemäss den Regelungen dieser Verordnung ein hypothetisches Erwerbseinkommen an.
 2
 Hat ein Durchführungsorgan von Leistungen oder Verbilligungen
 gemäss § 1 Abs. 1 lit. a–f SoHaG ein hypothetisches Erwerbseinkommen angerechnet, ist dieses von den Durchführungsorganen der anderen Leistungen und Verbilligungen zu übernehmen.
@@ -779,7 +772,7 @@ e)
 das Durchführungsorgan der Arbeitslosenhilfe gemäss dem
 Gesetz betreffend kantonale Arbeitslosenhilfe (ALHG) vom
 24. Juni 2004;
-ebis) 3) Das Durchführungsorgan der Ausbildungsbeiträge gemäss
+ebis) 5) Das Durchführungsorgan der Ausbildungsbeiträge gemäss
 dem Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober
 1967;
 f)
@@ -795,7 +788,7 @@ Datensicherheit
 Hinsichtlich der Datensicherheit gilt die Verordnung zur Informatiksicherheit (ISV) vom 9. April 2002 inkl. der darauf gestützten Weisungen der Informatikkonferenz.
 1
 
-3)
+5)
 
 § 32 lit. ebis eingefügt durch RRB vom 20. 12. 2011 (wirksam seit 26. 2. 2012,
 publiziert am 12. 5. 2012).
@@ -829,16 +822,14 @@ d)
 Überwachung der Zugriffsberechtigung gemäss den §§ 36
 und 37 in Verbindung mit Anhang I dieser Verordnung;
 e)
-Überwachung der Datenaufbewahrung und -vernichtung
-gemäss § 34 dieser Verordnung;
+Überwachung der Datenaufbewahrung und -vernichtung gemäss § 34 dieser Verordnung;
 f)
 Datensicherheit gemäss § 33 dieser Verordnung;
-g) 4) Vollzug und Überwachung der der Bekanntgabe von Daten
+g) 6) Vollzug und Überwachung der der Bekanntgabe von Daten
 gemäss § 25 SoHaG;
 h)
-Schlichtungsinstanz bei Streitigkeiten zwischen Durchführungsorganen von Leistungen gemäss § 1 Abs. 1 lit. a–e
-SoHaG in Bezug auf Daten der zentralen Datenbank gemäss
-§ 9 SoHaG.
+Schlichtungsinstanz bei Streitigkeiten zwischen Durchführungsorganen von Leistungen gemäss § 1 Abs. 1 lit. a–e SoHaG in Bezug auf Daten der zentralen Datenbank gemäss §
+9 SoHaG.
 1
 
 (Kap.III.)II. Zugriffsberechtigung
@@ -846,19 +837,16 @@ SoHaG in Bezug auf Daten der zentralen Datenbank gemäss
 
 Zugriffsberechtigung im Allgemeinen
 
-Eine Zugriffsberechtigung auf Daten der zentralen Datenbank
-gemäss § 9 SoHaG haben neben den Durchführungsorganen von
-Leistungen und Verbilligungen gemäss § 1 Abs. 1 lit. a bis f SoHaG die
+Eine Zugriffsberechtigung auf Daten der zentralen Datenbank gemäss § 9 SoHaG haben neben den Durchführungsorganen von Leistungen und Verbilligungen gemäss § 1 Abs. 1 lit. a bis f SoHaG die
 weiteren Behörden, Organe und Dienststellen gemäss § 32 lit. a bis e bis
-dieser Verordnung sowie die Familienausgleichskasse Basel-Stadt
-gemäss dem Einführungsgesetz zum Bundesgesetz über die Familienzulagen (Familienzulagengesetz; EG FamZG) vom 4. Juni 2008. 5)
+dieser Verordnung sowie die Familienausgleichskasse Basel-Stadt gemäss dem Einführungsgesetz zum Bundesgesetz über die Familienzulagen (Familienzulagengesetz; EG FamZG) vom 4. Juni 2008. 7)
 2
-Die Zugriffsberechtigung ist personenbezogen denjenigen Mitarbeitenden von in Abs. 1 genannten Durchführungsorganen, weiteren
-Behörden, Organen und Dienststellen zu gewähren, die sie zur Erfüllung ihrer Aufgaben benötigen.
+Die Zugriffsberechtigung ist personenbezogen denjenigen Mitarbeitenden von in Abs. 1 genannten Durchführungsorganen, weiteren Behörden, Organen und Dienststellen zu gewähren, die sie zur Erfüllung
+ihrer Aufgaben benötigen.
 1
 
-4)
-5)
+6)
+7)
 
 Fassung vom 12. Mai 2015, wirksam seit 1. Juli 2015 (KB 23.05.2015)
 § 36 Abs. 1 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 26. 2.
@@ -923,8 +911,7 @@ b)
 
 Sozialhilfe / Sozialbeiträge
 
-Führt eine Veränderung des anrechenbaren Einkommens
-gemäss Abs. 1 lit. b zu einer Erhöhung des Anspruchs, findet
+Führt eine Veränderung des anrechenbaren Einkommens gemäss Abs. 1 lit. b zu einer Erhöhung des Anspruchs, findet
 eine Neuberechnung ab dem ersten Tag des Folgemonats der
 Meldung bzw. dem ersten Tag des Folgemonats ab Kenntnisnahme der Veränderung durch eines der Durchführungsorgane von Leistungen gemäss § 1 Abs. 1 lit. a–e SoHaG für die
 Zukunft statt; frühstens jedoch ab dem ersten Tag des vierten
@@ -954,7 +941,7 @@ Abs. 1 lit. a–e SoHaG stellen eine einheitliche Anwendungspraxis sicher.
 § 40.
 1
 
-6)
+8)
 
 Rückerstattungspflichtige Personen
 
@@ -963,7 +950,7 @@ a)
 Personen, denen Leistungen gemäss § 1 Abs. 1 lit. a–e SoHaG
 unrechtmässig gewährt wurden sowie deren Erbinnen und
 Erben;
-b) 6) Dritte oder Behörden, an welche die unrechtmässig bezogenen Leistungen gemäss § 1 Abs. 1 lit. a-e SoHaG ausbezahlt
+b) 8) Dritte oder Behörden, an welche die unrechtmässig bezogenen Leistungen gemäss § 1 Abs. 1 lit. a-e SoHaG ausbezahlt
 wurden. Von der Rückerstattungspflicht ausgenommen sind
 die Beiständin oder der Beistand bzw. bei minderjährigen
 Kindern die Vormundin oder der Vormund.
@@ -1012,8 +999,7 @@ begründen, mit den nötigen Belegen zu versehen und bei dem zuständigen Durchf
 SoHaG einzureichen.
 6
 Wird in Bezug auf mehrere zu viel bezogene Leistungen gemäss § 1
-Abs. 1 lit. a–e SoHaG ein Erlassgesuch gestellt, koordinieren die
-zuständigen Durchführungsorgane ihr Vorgehen untereinander.
+Abs. 1 lit. a–e SoHaG ein Erlassgesuch gestellt, koordinieren die zuständigen Durchführungsorgane ihr Vorgehen untereinander.
 7
 Über den Erlass wird eine Verfügung ausgestellt.
 1
@@ -1023,19 +1009,20 @@ zuständigen Durchführungsorgane ihr Vorgehen untereinander.
 
 Gesuch
 
-Das Gesuch um Akteneinsicht ist an das für das Verfahren zuständige Durchführungsorgan von Leistungen gemäss § 1 Abs. 1 lit. a-e SoHaG zu richten. Dieses kann die Akteneinsicht von einem schriftlichen Gesuch abhängig machen. 7)
+Das Gesuch um Akteneinsicht ist an das für das Verfahren zuständige Durchführungsorgan von Leistungen gemäss § 1 Abs. 1 lit. a-e SoHaG zu richten. Dieses kann die Akteneinsicht von einem schriftlichen Gesuch abhängig machen. 9)
 2
-Die Einsichtnahme wird am Sitz des zuständigen Durchführungsorgans gewährt. Auf Wunsch der gesuchstellenden Person können Kopien der Akten erstellt und dieser zugesendet werden. 8)
+Die Einsichtnahme wird am Sitz des zuständigen Durchführungsorgans gewährt. Auf Wunsch der gesuchstellenden Person können Kopien der Akten erstellt und dieser zugesendet werden. 10)
 3
-… 9)
+… 11)
 1
 
 Fassung vom 12. Mai 2015, wirksam seit 1. Juli 2015 (KB 23.05.2015)
 Fassung vom 12. Mai 2015, wirksam seit 1. Juli 2015 (KB 23.05.2015)
-9)
+11)
 Aufgehoben am 12. Mai 2015, wirksam seit 1. Juli 2015 (KB 23.05.2015)
-7)
-8)
+9)
+
+10)
 
 19
 
@@ -1047,10 +1034,9 @@ Sozialhilfe / Sozialbeiträge
 Kosten
 
 Die Akteneinsicht ist grundsätzlich kostenlos.
-Ist die Gewährung der Akteneinsicht für das zuständige Durchführungsorgan von Leistungen gemäss § 1 Abs. 1 lit. a-e SoHaG mit
-einem besonders grossen Arbeitsaufwand verbunden, kann es gemäss
+Ist die Gewährung der Akteneinsicht für das zuständige Durchführungsorgan von Leistungen gemäss § 1 Abs. 1 lit. a-e SoHaG mit einem besonders grossen Arbeitsaufwand verbunden, kann es gemäss
 dem Gesetz über die Verwaltungsgebühren vom 9. März 1972 eine
-Gebühr erheben. 10)
+Gebühr erheben. 12)
 1
 2
 
@@ -1066,33 +1052,32 @@ September 1996 bzw. wo vorhanden nach den individuellen Vereinbarungen mit dem S
 1
 
 Kapitel V: Bekanntgabe von Daten für nicht personenbezogene
-Zwecke 11)
+Zwecke 13)
 § 46.
 
-Statistische Auswertungen und Entscheidungszuständigkeiten 12)
+Statistische Auswertungen und Entscheidungszuständigkeiten 14)
 
 Das statistische Amt des Kantons Basel-Stadt wird beauftragt, die
 Daten aus der Datenbank gemäss § 9 SoHaG regelmässig auszuwerten. Es spricht sich dabei mit dem gemäss § 35 dieser Verordnung für
 die Datenbank zuständigen Organ ab.
 2
 Der Entscheid über eine allfällige Bekanntgabe von Daten aus der
-zentralen Datenbank für statistische und weitere nicht personenbezogene Zwecke gemäss § 25 SoHaG liegt in der ausschliesslichen Kompetenz des für die Datenbank zuständigen Organs. 13)
+zentralen Datenbank für statistische und weitere nicht personenbezogene Zwecke gemäss § 25 SoHaG liegt in der ausschliesslichen Kompetenz des für die Datenbank zuständigen Organs. 15)
 1
 
 Kapitel VI: Vollzug
 § 47.
-Die Durchführungsorgane von Leistungen und Verbilligungen
-gemäss § 1 Abs. 1 lit. a–f des Gesetzes werden mit dem Vollzug beauftragt.
+Die Durchführungsorgane von Leistungen und Verbilligungen gemäss § 1 Abs. 1 lit. a–f des Gesetzes werden mit dem Vollzug beauftragt.
 1
 
 Fassung vom 12. Mai 2015, wirksam seit 1. Juli 2015 (KB 23.05.2015)
 Fassung vom 12. Mai 2015, wirksam seit 1. Juli 2015 (KB 23.05.2015)
 Fassung vom 12. Mai 2015, wirksam seit 1. Juli 2015 (KB 23.05.2015)
-13)
+15)
 Fassung vom 12. Mai 2015, wirksam seit 1. Juli 2015 (KB 23.05.2015)
-10)
-11)
 12)
+13)
+14)
 
 20
 
@@ -1104,7 +1089,7 @@ Kapitel VII: Übergangs- und Schlussbestimmungen
 § 48.
 
 Vorläufige teilweise Ausnahme der Ausbildungsbeiträge
-vom SoHaG 14)
+vom SoHaG 16)
 
 Die Ausbildungsbeiträge gemäss § 1 Abs. 1 lit. b SoHaG werden mit
 Ausnahme folgender Paragraphen vorläufig vom SoHaG ausgenommen: § 5 Abs. 1, 2 und 4; § 10 Abs. 4; §§ 11, 12, 20, 21.
@@ -1120,8 +1105,7 @@ Harmonisierung der Ausbildungsbeiträge auf Bundesebene erlaubt.
 Laufende Ansprüche auf Leistungen und/oder Verbilligungen gemäss § 1 Abs. 1 lit. a–f SoHaG im Zeitpunkt
 des Wirksamwerdens des Gesetzes
 
-Die Durchführungsorgane von Leistungen und Verbilligungen
-gemäss § 1 Abs. 1 lit. a–f SoHaG stellen in der von § 28 Abs. 2 SoHaG
+Die Durchführungsorgane von Leistungen und Verbilligungen gemäss § 1 Abs. 1 lit. a–f SoHaG stellen in der von § 28 Abs. 2 SoHaG
 genannten Frist eine sach- und systemgerechte Anpassung der beim
 Wirksamwerden des SoHaG laufenden Ansprüche auf Leistungen
 und/oder Verbilligungen gemäss § 1 Abs. 1 lit. a–f SoHaG an die Regelungen des SoHaG und der vorliegenden Verordnung sicher.
@@ -1134,7 +1118,7 @@ Wirksamkeit
 Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2009 wirksam.
 1
 
-14)
+16)
 
 § 48: Mit Änderung vom 26. 2. 2012 des Harmonisierungsgesetzes Sozialleistungen (SG 890.700) sind die Ausbildungsbeiträge definitiv vom Gesetz ausgenommen worden. Damit ist § 48 hinfällig geworden.
 
