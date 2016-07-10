@@ -4,1139 +4,275 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protokoll vom 3. Dezember 1982 zur Änderung des Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
 lang: "de"
-version: "2013-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20130620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20130620-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20160711/de/xml/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20160711-de-xml-2.xml"
+format: "akn"
 ---
 
-Übersetzung 1
-
 0.451.451
 
-Protokoll
-zur Änderung des Übereinkommens über Feuchtgebiete,
-insbesondere als Lebensraum für Wasser- und Watvögel,
-von internationaler Bedeutung
-Abgeschlossen in Paris am 3. Dezember 1982
-Von der Schweiz unterzeichnet am 30. Mai 19842
-In Kraft getreten für die Schweiz am 1. Oktober 1986
+Übersetzung*[^1]*
 
-(Stand am 20. Juni 2013)
+Protokoll<br>zur Änderung des Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser‑ und Watvögel, von internationaler Bedeutung
+
+Abgeschlossen in Paris am 3. Dezember 1982<br>Von der Schweiz unterzeichnet am 30. Mai 1984[^2]<br>In Kraft getreten für die Schweiz am 1. Oktober 1986
+
+(Stand am 11. Juli 2016)
 
 Die Vertragsparteien,
-in der Erwägung, dass es für die Wirksamkeit des am 2. Februar 19713 in Ramsar
-beschlossenen Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum
-für Wasser- und Watvögel, von internationaler Bedeutung (im folgenden als «Übereinkommen» bezeichnet) unerlässlich ist, die Zahl der Vertragsparteien zu erhöhen,
-in dem Bewusstsein, dass die Aufnahme weiterer verbindlicher Sprachfassungen
-eine grössere Teilnahme an dem Übereinkommen erleichtern würde,
-sowie in der Erwägung, dass das Übereinkommen kein Änderungsverfahren vorsieht, so dass eine gegebenenfalls für erforderlich erachtete Änderung des Wortlauts
-schwierig ist
+
+in der Erwägung, dass es für die Wirksamkeit des am 2. Februar 1971[^3] in Ramsar beschlossenen Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser‑ und Watvögel, von internationaler Bedeutung (im folgenden als «Übereinkommen» bezeichnet) unerlässlich ist, die Zahl der Vertragsparteien zu erhöhen,
+
+in dem Bewusstsein, dass die Aufnahme weiterer verbindlicher Sprachfassungen eine grössere Teilnahme an dem Übereinkommen erleichtern würde,
+
+sowie in der Erwägung, dass das Übereinkommen kein Änderungsverfahren vorsieht, so dass eine gegebenenfalls für erforderlich erachtete Änderung des Wortlauts schwierig ist
+
 sind wie folgt übereingekommen:
-Art. 1
-Zwischen Artikel 10 und Artikel 11 des Übereinkommens wird folgender Artikel
-eingefügt:
-Art. 10 bis
-. . .4
-Art. 2
-In dem auf Artikel 12 des Übereinkommens folgenden Geschehen-Vermerk werden
-die Worte «wobei im Falle einer Abweichung der englische Wortlaut massgebend
-ist» gestrichen und durch die Worte «wobei jeder Wortlaut gleichermassen verbindlich ist» ersetzt.
 
-AS 1987 380
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
-Ohne Ratifikationsvorbehalt.
-3
-SR 0.451.45
-4
-Text eingefügt im genannten Übereink
+###### Art. 1
 
-1
+Zwischen Artikel 10 und Artikel 11 des Übereinkommens wird folgender Artikel eingefügt:
 
-0.451.451
+## Art. 10<sup>bis</sup>
 
-Natur- und Heimatschutz
+...[^4]
 
-Art. 3
+###### Art. 2
+
+In dem auf Artikel 12 des Übereinkommens folgenden Geschehen‑Vermerk werden die Worte «wobei im Falle einer Abweichung der englische Wortlaut massgebend ist» gestrichen und durch die Worte «wobei jeder Wortlaut gleichermassen verbindlich ist» ersetzt.
+
+###### Art. 3
+
 Der revidierte Wortlaut der ursprünglichen französischen Fassung des Übereinkommens wird in der Anlage dieses Protokolls wiedergegeben.
-Art. 4
-Dieses Protokoll liegt vom 3. Dezember 1982 an am Sitz der Unesco in Paris zur
-Unterzeichnung auf.
-Art. 5
-1. Jeder in Artikel 9 Absatz 2 des Übereinkommens genannte Staat kann Vertragspartei dieses Protokolls werden durch
-a)
 
-Unterzeichnung ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung;
+###### Art. 4
 
-b)
+Dieses Protokoll liegt vom 3. Dezember 1982 an am Sitz der Unesco in Paris zur Unterzeichnung auf.
 
-Unterzeichnung vorbehaltlich der Ratifikation, Annahme oder Genehmigung
-und nachfolgende Ratifikation, Annahme oder Genehmigung;
+###### Art. 5
 
-c)
+<sup>1.</sup> Jeder in Artikel 9 Absatz 2 des Übereinkommens genannte Staat kann Vertragspartei dieses Protokolls werden durch
 
-Beitritt.
+- a) Unterzeichnung ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung;
+- b) Unterzeichnung vorbehaltlich der Ratifikation, Annahme oder Genehmigung und nachfolgende Ratifikation, Annahme oder Genehmigung;
+- c) Beitritt.
 
-2. Ratifikation, Annahme, Genehmigung oder Beitritt erfolgt durch Hinterlegung
-einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wissenschaft
-und Kultur (im folgenden als «Verwahrer» bezeichnet).
-3. Jeder Staat, der nach Inkrafttreten dieses Protokolls Vertragspartei des Übereinkommens wird, gilt, sofern er zum Zeitpunkt der Unterzeichnung oder der Hinterlegung der in Artikel 9 des Übereinkommens genannten Urkunde keine gegenteilige
-Absicht bekundet hat, als Vertragspartei des Übereinkommens in seiner durch dieses
-Protokoll geänderten Fassung.
-4. Jeder Staat, der Vertragspartei dieses Protokolls wird, ohne Vertragspartei des
-Übereinkommens zu sein, gilt mit Wirkung von dem Zeitpunkt, zu dem dieses
-Protokoll für den betreffenden Staat in Kraft tritt, als Vertragspartei des Übereinkommens in seiner durch dieses Protokoll geänderten Fassung.
-Art. 6
-1. Dieses Protokoll tritt am ersten Tag des vierten Monats nach dem Zeitpunkt in
-Kraft, zu dem zwei Drittel der Staaten, die zu dem Zeitpunkt Vertragsparteien des
-Übereinkommens sind, zu dem das Protokoll zur Unterzeichnung aufgelegt wird, es
-ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnet oder es
-ratifiziert, angenommen oder genehmigt haben oder ihm beigetreten sind.
-2. Für jeden Staat, der in der in Artikel 5 Absätze 1 und 2 beschriebenen Weise
-Vertragspartei dieses Protokolls wird, nachdem es in Kraft getreten ist, tritt dieses
-Protokoll zum Zeitpunkt der Unterzeichnung ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung oder zum Zeitpunkt der Ratifikation, Annahme oder
-Genehmigung oder des Beitritts in Kraft.
+<sup>2.</sup> Ratifikation, Annahme, Genehmigung oder Beitritt erfolgt durch Hinterlegung einer Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunde beim Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (im folgenden als «Verwahrer» bezeichnet).
 
-2
+<sup>3.</sup> Jeder Staat, der nach Inkrafttreten dieses Protokolls Vertragspartei des Übereinkommens wird, gilt, sofern er zum Zeitpunkt der Unterzeichnung oder der Hinterlegung der in Artikel 9 des Übereinkommens genannten Urkunde keine gegenteilige Absicht bekundet hat, als Vertragspartei des Übereinkommens in seiner durch dieses Protokoll geänderten Fassung.
 
-Feuchtgebiete als Lebensraum für Wasser- und Watvögel – Protokoll
+<sup>4.</sup> Jeder Staat, der Vertragspartei dieses Protokolls wird, ohne Vertragspartei des Übereinkommens zu sein, gilt mit Wirkung von dem Zeitpunkt, zu dem dieses Protokoll für den betreffenden Staat in Kraft tritt, als Vertragspartei des Übereinkommens in seiner durch dieses Protokoll geänderten Fassung.
 
-0.451.451
+###### Art. 6
 
-3. Für jeden Staat, der in der Zeit zwischen dem Tag, an dem dieses Protokoll zur
-Unterzeichnung aufgelegt wird, und dem Tag seines Inkrafttretens in der in Artikel 5
-Absätze 1 und 2 beschriebenen Weise Vertragspartei dieses Protokolls wird, tritt es
-zu dem in Absatz 1 festgelegten Zeitpunkt in Kraft.
-Art. 7
-1. Die Urschrift dieses Protokolls in englischer und französischer Sprache, wobei
-jede Fassung gleichermassen verbindlich ist, wird beim Verwahrer hinterlegt. Der
-Verwahrer übermittelt allen Staaten, die dieses Protokoll unterzeichnet oder Beitrittsurkunden hinterlegt haben, beglaubigte Abschriften jeder dieser Fassungen.
-2. Der Verwahrer unterrichtet alle Vertragsparteien des Übereinkommens sowie alle
-Staaten, die dieses Protokoll unterzeichnet haben und ihm beigetreten sind, so bald
-wie möglich von
-a)
+<sup>1.</sup> Dieses Protokoll tritt am ersten Tag des vierten Monats nach dem Zeitpunkt in Kraft, zu dem zwei Drittel der Staaten, die zu dem Zeitpunkt Vertragsparteien des Übereinkommens sind, zu dem das Protokoll zur Unterzeichnung aufgelegt wird, es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnet oder es ratifiziert, angenommen oder genehmigt haben oder ihm beigetreten sind.
 
-Unterzeichnungen dieses Protokolls;
+<sup>2.</sup> Für jeden Staat, der in der in Artikel 5 Absätze 1 und 2 beschriebenen Weise Vertragspartei dieses Protokolls wird, nachdem es in Kraft getreten ist, tritt dieses Protokoll zum Zeitpunkt der Unterzeichnung ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung oder zum Zeitpunkt der Ratifikation, Annahme oder Genehmigung oder des Beitritts in Kraft.
 
-b)
+<sup>3.</sup> Für jeden Staat, der in der Zeit zwischen dem Tag, an dem dieses Protokoll zur Unterzeichnung aufgelegt wird, und dem Tag seines Inkrafttretens in der in Artikel 5 Absätze 1 und 2 beschriebenen Weise Vertragspartei dieses Protokolls wird, tritt es zu dem in Absatz 1 festgelegten Zeitpunkt in Kraft.
 
-Hinterlegungen von Ratifikations-, Annahme- oder Genehmigungsurkunden
-zu diesem Protokoll;
+###### Art. 7
 
-c)
+<sup>1.</sup> Die Urschrift dieses Protokolls in englischer und französischer Sprache, wobei jede Fassung gleichermassen verbindlich ist, wird beim Verwahrer hinterlegt. Der Verwahrer übermittelt allen Staaten, die dieses Protokoll unterzeichnet oder Beitrittsurkunden hinterlegt haben, beglaubigte Abschriften jeder dieser Fassungen.
 
-Hinterlegungen von Beitrittsurkunden zu diesem Protokoll;
+<sup>2.</sup> Der Verwahrer unterrichtet alle Vertragsparteien des Übereinkommens sowie alle Staaten, die dieses Protokoll unterzeichnet haben und ihm beigetreten sind, so bald wie möglich von
 
-d)
+- a) Unterzeichnungen dieses Protokolls;
+- b) Hinterlegungen von Ratifikations‑, Annahme‑ oder Genehmigungsurkunden zu diesem Protokoll;
+- c) Hinterlegungen von Beitrittsurkunden zu diesem Protokoll;
+- d) dem Zeitpunkt des Inkrafttretens dieses Protokolls.
 
-dem Zeitpunkt des Inkrafttretens dieses Protokolls.
+<sup>3.</sup> Sobald dieses Protokoll in Kraft getreten ist, lässt der Verwahrer es nach Artikel 102 der Charta[^5] beim Sekretariat der Vereinten Nationen registrieren.
 
-3. Sobald dieses Protokoll in Kraft getreten ist, lässt der Verwahrer es nach Artikel
-102 der Charta5 beim Sekretariat der Vereinten Nationen registrieren.
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
+*Zu Urkund dessen* haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
+
 Geschehen zu Paris am 3. Dezember 1982.
+
 (Es folgen die Unterschriften)
 
-5
-
-SR 0.120
-
-3
-
-0.451.451
-
-Natur- und Heimatschutz
-
-Geltungsbereich am 20. Juni 20136
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
-
-Ägypten
-Albanien
-Antigua und Barbuda
-Äquatorialguinea
-Ägypten
-Argentinien
-Armenien
-Aserbaidschan
-Australien
-Bahamas
-Bahrain
-Bangladesch
-Barbados
-Belarus
-Belize
-Benin
-Bhutan
-Bolivien
-Botsuana
-Brasilien
-Bulgarien
-Burkina Faso
-Burundi
-Chile
-China
-Hongkonga
-Costa Rica
-Côte d’Ivoire
-Dänemark
-Deutschland
-Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
-Estland
-Fidschi
-
-9. September
-31. Oktober
-2. Juni
-2. Juni
-9. September
-4. Mai
-6. Juli
-21. Mai
-12. August
-7. Februar
-27. Oktober
-21. Mai
-12. Dezember
-10. September
-22. April
-24. Januar
-7. Mai
-27. Juni
-9. Dezember
-24. Mai
-27. Februar
-27. Juni
-5. Juni
-14. Februar
-31. März
-9. Juni
-27. Dezember
-27. Februar
-3. Dezember
-13. Januar
-15. Mai
-22. November
-7. September
-22. Januar
-29. März
-11. April
-
-6
-
-4
-
-Inkrafttreten
-
-1988 B
-1995 B
-2005 B
-2003 B
-1988 B
-1992
-1993 B
-2001 B
-1983 B
-1997
-1997 B
-1992 B
-2005 B
-1999 N
-1998 B
-2000 B
-2012 B
-1990 B
-1996 B
-1993 B
-1986 U
-1990 B
-2002 B
-1985
-1992 B
-1997
-1991
-1996 B
-1982 U
-1983 U
-2002 B
-2002 B
-1990 B
-1999
-1994
-2006 B
-
-9. September
-29. Februar
-2. Oktober
-2. Oktober
-9. Januar
-4. September
-6. November
-21. September
-1. Oktober
-7. Juni
-27. Februar
-21. September
-12. April
-21. Dezember
-22. August
-24. Mai
-7. September
-27. Oktober
-9. April
-24. September
-1. Oktober
-27. Oktober
-5. Oktober
-1. Oktober
-31. Juli
-1. Juli
-27. April
-27. Juni
-1. Oktober
-1. Oktober
-15. September
-22. März
-7. Januar
-22. Mai
-29. Juli
-11. August
-
-1988
-1996
-2005
-2003
-1989
-1992
-1993
-2001
-1986
-1997
-1998
-1992
-2006
-1991
-1998
-2000
-2012
-1990
-1997
-1993
-1986
-1990
-2002
-1986
-1992
-1997
-1992
-1996
-1986
-1986
-2002
-2003
-1991
-1999
-1994
-2006
-
-AS 1987 380 1008, 1989 185, 1990 1193, 1991 969, 2004 3247, 2005 1523, 2006 4253,
-2008 2175, 2010 3637 und 2013 2299. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
-
-0.451.451
-
-Feuchtgebiete als Lebensraum für Wasser- und Watvögel – Protokoll
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
-
-Finnland
-Frankreich
-Gabun
-Gambia
-Georgien
-Ghana
-Grenada
-Griechenland
-Guatemala
-Guinea
-Guinea-Bissau
-Honduras
-Indien
-Indonesien
-Irak
-Iran
-Irland
-Island
-Israel
-Italien
-Jamaika
-Japan
-Jemen
-Jordanien
-Kambodscha
-Kamerun
-Kanada
-Kap Verde
-Kasachstan
-Kenia
-Kirgisistan
-Kolumbien
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Süd-)
-Kuba
-Lesotho
-Lettland
-Libanon
-Liberia
-Libyen
-Liechtenstein
-
-15. Mai
-26. Juli
-30. Dezember
-16. September
-7. Februar
-22. Februar
-22. Mai
-2. Juni
-26. Juni
-18. November
-14. Mai
-23. Juni
-9. März
-8. April
-17. Oktober
-29. April
-15. November
-11. Juni
-12. November
-27. Juli
-7. Oktober
-26. Juni
-8. Oktober
-15. März
-23. Juni
-20. März
-2. Juni
-18. Juli
-2. Januar
-5. Juni
-12. November
-18. Juni
-9. Februar
-18. Juni
-18. Januar
-28. März
-12. April
-1. Juli
-25. Juli
-16. April
-2. Juli
-5. April
-6. August
-
-Inkrafttreten
-
-1984
-1984
-1986 U
-1996
-1997 B
-1988 B
-2012
-1988 B
-1990 B
-1992 B
-1990 B
-1993 B
-1984 B
-1992 B
-2007 B
-1986 B
-1984 U
-1986 U
-1996
-1987
-1997 B
-1987 B
-2008 B
-1984 U
-1999 B
-2006 B
-1983 U
-2005
-2007
-1990 B
-2002 B
-1998 B
-1995 B
-1998 B
-1996 B
-1997 B
-2001
-2004 B
-1995 B
-1999 B
-2003 B
-2000 B
-1991 B
-
-1. Oktober
-1. Oktober
-30. April
-16. Januar
-7. Juni
-22. Juni
-22. September
-2. Juni
-26. Oktober
-18. März
-14. Mai
-23. Oktober
-1. Oktober
-8. August
-17. Februar
-1. Oktober
-1. Oktober
-1. Oktober
-12. März
-27. Juli
-7. Februar
-26. Juni
-8. Februar
-1. Oktober
-23. Oktober
-20. Juli
-1. Oktober
-18. November
-2. Mai
-5. Oktober
-12. Februar
-18. Oktober
-9. Juni
-18. Oktober
-18. Mai
-28. Juli
-12. August
-1. November
-25. November
-16. August
-2. November
-5. August
-6. Dezember
-
-1986
-1986
-1987
-1997
-1997
-1988
-2012
-1988
-1990
-1993
-1990
-1993
-1986
-1992
-2008
-1986
-1986
-1986
-1997
-1987
-1998
-1987
-2008
-1986
-1999
-2006
-1986
-2005
-2007
-1990
-2003
-1998
-1995
-1998
-1996
-1997
-2001
-2004
-1995
-1999
-2003
-2000
-1991
-5
-
-0.451.451
-
-Natur- und Heimatschutz
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
-
-Litauen
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Malta
-Marokko
-Marshallinseln
-Mauretanien
-Mauritius
-Mexiko
-Moldau
-Monaco
-Mongolei
-Montenegro
-Mosambik
-Myanmar
-Namibia
-Nepal
-Neuseeland
-Nicaragua
-Niederlande
-Aruba
-Curaçao
-Karibische Gebiete
-(Bonaire, Sint Eustatius
-und Saba)
-Sint Maarten
-Niger
-Nigeria
-Norwegen
-Österreich
-Pakistan
-Palau
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-
-20. August
-15. April
-25. September
-14. November
-10. November
-30. September
-3. Oktober
-13. Juli
-31. Mai
-30. Mai
-4. Juli
-20. Juni
-20. August
-8. Dezember
-26. April
-3. August
-17. November
-23. August
-17. Dezember
-9. Februar
-30. Juli
-12. Oktober
-12. Oktober
-12. Oktober
-
-1993 B
-1998
-1998 B
-1996 B
-1994
-1988 B
-1985 U
-2004 B
-1989 B
-2001
-1986 B
-2000 B
-1997
-1997 B
-2007 N
-2004 B
-2004 B
-1995 B
-1987 B
-1987 U
-1997 B
-1983
-1983
-1983
-
-20. Dezember
-15. August
-25. Januar
-14. März
-10. März
-30. September
-1. Oktober
-13. November
-31. Mai
-30. September
-1. Oktober
-20. Oktober
-20. Dezember
-8. April
-3. Juni
-3. Dezember
-17. März
-23. Dezember
-17. April
-9. Februar
-30. November
-1. Oktober
-1. Oktober
-1. Oktober
-
-1993
-1998
-1999
-1997
-1995
-1988
-1986
-2004
-1989
-2001
-1986
-2000
-1997
-1998
-2006
-2004
-2005
-1995
-1988
-1987
-1997
-1986
-1986
-1986
-
-12. Oktober
-12. Oktober
-30. April
-2. Oktober
-3. Dezember
-18. Dezember
-13. August
-18. Oktober
-26. November
-16. März
-7. Juni
-30. März
-8. Juli
-8. Februar
-18. Dezember
-1. Dezember
-21. Mai
-
-1983
-1983
-1987 U
-2000 B
-1982 U
-1992
-1985 B
-2002 B
-1990 B
-1993 B
-1995
-1992
-1994 B
-1984 B
-1984 B
-2005 B
-1991 B
-
-1. Oktober
-1. Oktober
-30. August
-2. Februar
-1. Oktober
-18. Dezember
-1. Oktober
-18. Februar
-26. November
-16. Juli
-7. Oktober
-30. März
-8. November
-1. Oktober
-1. Oktober
-1. April
-21. Mai
-
-1986
-1986
-1987
-2001
-1986
-1992
-1986
-2003
-1990
-1993
-1995
-1992
-1994
-1986
-1986
-2006
-1991
-
-6
-
-Inkrafttreten
-
-0.451.451
-
-Feuchtgebiete als Lebensraum für Wasser- und Watvögel – Protokoll
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
-
-Inkrafttreten
-
-Russland
-Sambia
-Samoa
-São Tomé und Príncipe
-Schweden
-Schweiz
-Senegal
-Seychellen
-Sierra Leone
-Simbabwe
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-St. Lucia
-Südafrika
-Syrien
-Tadschikistan
-Tansania
-Thailand
-Togo
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Turkmenistan
-Türkei
-Uganda
-Ukraine
-Ungarn
-Usbekistan
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich*
-Akrotiri und Dhekelia
-Bermudas
-Britisches Territorium im
-Indischen Ozean
-Falkland-Inseln und
-abhängige Gebiete
-(Südgeorgien und Südliche Sandwich-Inseln)
-
-11. Februar
-28. August
-6. Oktober
-21. August
-3. Mai
-30. Mai
-15. Mai
-22. November
-13. Dezember
-3. Januar
-31. März
-13. April
-27. Mai
-15. Juni
-19. Februar
-26. Mai
-5. März
-18. Juli
-13. April
-13. Mai
-4. Juli
-21. Dezember
-13. Juni
-26. März
-15. Mai
-3. März
-13. Juli
-4. März
-15. Juli
-28. August
-8. Oktober
-23. November
-29. August
-18. Dezember
-19. April
-28. Juni
-19. April
-
-1992 B
-1991 B
-2004 B
-2006
-1984 U
-1984 U
-1985
-2004 B
-1999 B
-2013 B
-1993 N
-2004 B
-1987
-1990 B
-2002 B
-1983 U
-1998 B
-2001 B
-2000 B
-1998
-1995 B
-1992 B
-1990
-1993 N
-1987 B
-2009 B
-1994 B
-1988
-1997 N
-1986 B
-2001 B
-1988 B
-2007
-1986
-1984
-2002 B
-1984
-
-11. Februar
-28. Dezember
-6. Februar
-21. Dezember
-1. Oktober
-1. Oktober
-1. Oktober
-22. März
-13. April
-3. Mai
-1. Januar
-13. August
-27. Mai
-15. Oktober
-19. Juni
-1. Oktober
-5. Juli
-18. November
-13. August
-13. September
-4. November
-21. April
-13. Oktober
-1. Januar
-15. Mai
-3. Juli
-13. November
-4. Juli
-11. Februar
-1. Oktober
-8. Februar
-23. November
-29. Dezember
-18. Dezember
-1. Oktober
-28. Oktober
-1. Oktober
-
-1992
-1991
-2005
-2006
-1986
-1986
-1986
-2005
-2000
-2013
-1993
-2004
-1987
-1990
-2002
-1986
-1998
-2001
-2000
-1998
-1995
-1993
-1990
-1993
-1987
-2009
-1994
-1988
-1977
-1986
-2002
-1988
-2007
-1986
-1986
-2002
-1986
-
-8. September
-
-1998
-
-8. Januar
-
-1999
-
-19. April
-
-1984
-
-1. Oktober
-
-1986
-7
-
-0.451.451
-
-Vertragsstaaten
-
-Natur- und Heimatschutz
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
-
-Gibraltar
-19. April
-Guernsey
-8. September
-Jersey
-19. April
-Kaimaninseln
-19. April
-Montserrat
-19. April
-Pitcairn-Inseln (Ducie,
-Oeno, Henderson und
-Pitcairn)
-19. April
-St. Helena und Nebengebiete
-(Ascension und Tristan
-da Cunha)
-19. April
-Turks- und Caicosinseln
-19. April
-Vietnam
-20. September
-Zentralafrikanische Republik 5. Dezember
-Zypern
-11. Juli
-*
-
-a
-
-8
-
-Inkrafttreten
-
-1984
-1998
-1984
-1984
-1984
-
-1. Oktober
-8. Januar
-1. Oktober
-1. Oktober
-1. Oktober
-
-1986
-1999
-1986
-1986
-1986
-
-1984
-
-1. Oktober
-
-1986
-
-1984
-1984
-1988 B
-2005 B
-2001 B
-
-1. Oktober
-1. Oktober
-20. Januar
-5. April
-11. November
-
-1986
-1986
-1989
-2006
-2001
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der UNESCO eingesehen werden:
-http://www.unesco.org/new/en/unesco/
-Vom 1. Okt. 1986 bis zum 30. Juni 1997 war das Prot. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
-Grund der chinesischen Erklärung vom 9. Juni 1997 ist das Prot. seit dem 1. Juli 1997
-auch in der SAR Hongkong anwendbar.
+Geltungsbereich am 11. Juli 2016
+
+| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Ägypten | 9. September | 1988 B | 9. September | 1988 |
+| Albanien | 31. Oktober | 1995 B | 29. Februar | 1996 |
+| Antigua und Barbuda | 2. Juni | 2005 B | 2. Oktober | 2005 |
+| Äquatorialguinea | 2. Juni | 2003 B | 2. Oktober | 2003 |
+| Ägypten | 9. September | 1988 B | 9. Januar | 1989 |
+| Argentinien | 4. Mai | 1992 | 4. September | 1992 |
+| Armenien | 6. Juli | 1993 B | 6. November | 1993 |
+| Aserbaidschan | 21. Mai | 2001 B | 21. September | 2001 |
+| Australien | 12. August | 1983 B | 1. Oktober | 1986 |
+| Bahamas | 7. Februar | 1997 | 7. Juni | 1997 |
+| Bahrain | 27. Oktober | 1997 B | 27. Februar | 1998 |
+| Bangladesch | 21. Mai | 1992 B | 21. September | 1992 |
+| Barbados | 12. Dezember | 2005 B | 12. April | 2006 |
+| Belarus | 10. September | 1999 N | 21. Dezember | 1991 |
+| Belize | 22. April | 1998 B | 22. August | 1998 |
+| Benin | 24. Januar | 2000 B | 24. Mai | 2000 |
+| Bhutan | 7. Mai | 2012 B | 7. September | 2012 |
+| Bolivien | 27. Juni | 1990 B | 27. Oktober | 1990 |
+| Botsuana | 9. Dezember | 1996 B | 9. April | 1997 |
+| Brasilien | 24. Mai | 1993 B | 24. September | 1993 |
+| Bulgarien | 27. Februar | 1986 U | 1. Oktober | 1986 |
+| Burkina Faso | 27. Juni | 1990 B | 27. Oktober | 1990 |
+| Burundi | 5. Juni | 2002 B | 5. Oktober | 2002 |
+| Chile | 14. Februar | 1985 | 1. Oktober | 1986 |
+| China | 31. März | 1992 B | 31. Juli | 1992 |
+| Hongkong<sup>a</sup> | 9. Juni | 1997 | 1. Juli | 1997 |
+| Costa Rica | 27. Dezember | 1991 | 27. April | 1992 |
+| Côte d’Ivoire | 27. Februar | 1996 B | 27. Juni | 1996 |
+| Dänemark | 3. Dezember | 1982 U | 1. Oktober | 1986 |
+| Deutschland | 13. Januar | 1983 U | 1. Oktober | 1986 |
+| Dominikanische Republik | 15. Mai | 2002 B | 15. September | 2002 |
+| Dschibuti | 22. November | 2002 B | 22. März | 2003 |
+| Ecuador | 7. September | 1990 B | 7. Januar | 1991 |
+| El Salvador | 22. Januar | 1999 | 22. Mai | 1999 |
+| Estland | 29. März | 1994 | 29. Juli | 1994 |
+| Fidschi | 11. April | 2006 B | 11. August | 2006 |
+| Finnland | 15. Mai | 1984 | 1. Oktober | 1986 |
+| Frankreich | 26. Juli | 1984 | 1. Oktober | 1986 |
+| Gabun | 30. Dezember | 1986 U | 30. April | 1987 |
+| Gambia | 16. September | 1996 | 16. Januar | 1997 |
+| Georgien | 7. Februar | 1997 B | 7. Juni | 1997 |
+| Ghana | 22. Februar | 1988 B | 22. Juni | 1988 |
+| Grenada | 22. Mai | 2012 | 22. September | 2012 |
+| Griechenland | 2. Juni | 1988 B | 2. Juni | 1988 |
+| Guatemala | 26. Juni | 1990 B | 26. Oktober | 1990 |
+| Guinea | 18. November | 1992 B | 18. März | 1993 |
+| Guinea-Bissau | 14. Mai | 1990 B | 14. Mai | 1990 |
+| Honduras | 23. Juni | 1993 B | 23. Oktober | 1993 |
+| Indien | 9. März | 1984 B | 1. Oktober | 1986 |
+| Indonesien | 8. April | 1992 B | 8. August | 1992 |
+| Irak | 17. Oktober | 2007 B | 17. Februar | 2008 |
+| Iran | 29. April | 1986 B | 1. Oktober | 1986 |
+| Irland | 15. November | 1984 U | 1. Oktober | 1986 |
+| Island | 11. Juni | 1986 U | 1. Oktober | 1986 |
+| Israel | 12. November | 1996 | 12. März | 1997 |
+| Italien | 27. Juli | 1987 | 27. Juli | 1987 |
+| Jamaika | 7. Oktober | 1997 B | 7. Februar | 1998 |
+| Japan | 26. Juni | 1987 B | 26. Juni | 1987 |
+| Jemen | 8. Oktober | 2008 B | 8. Februar | 2008 |
+| Jordanien | 15. März | 1984 U | 1. Oktober | 1986 |
+| Kambodscha | 23. Juni | 1999 B | 23. Oktober | 1999 |
+| Kamerun | 20. März | 2006 B | 20. Juli | 2006 |
+| Kanada | 2. Juni | 1983 U | 1. Oktober | 1986 |
+| Kap Verde | 18. Juli | 2005 | 18. November | 2005 |
+| Kasachstan | 2. Januar | 2007 | 2. Mai | 2007 |
+| Kenia | 5. Juni | 1990 B | 5. Oktober | 1990 |
+| Kirgisistan | 12. November | 2002 B | 12. Februar | 2003 |
+| Kolumbien | 18. Juni | 1998 B | 18. Oktober | 1998 |
+| Komoren | 9. Februar | 1995 B | 9. Juni | 1995 |
+| Kongo (Brazzaville) | 18. Juni | 1998 B | 18. Oktober | 1998 |
+| Kongo (Kinshasa) | 18. Januar | 1996 B | 18. Mai | 1996 |
+| Korea (Süd-) | 28. März | 1997 B | 28. Juli | 1997 |
+| Kuba | 12. April | 2001 | 12. August | 2001 |
+| Kuwait | 5. Mai | 2015 B | 5. September | 2015 |
+| Lesotho | 1. Juli | 2004 B | 1. November | 2004 |
+| Lettland | 25. Juli | 1995 B | 25. November | 1995 |
+| Libanon | 16. April | 1999 B | 16. August | 1999 |
+| Liberia | 2. Juli | 2003 B | 2. November | 2003 |
+| Libyen | 5. April | 2000 B | 5. August | 2000 |
+| Liechtenstein | 6. August | 1991 B | 6. Dezember | 1991 |
+| Litauen | 20. August | 1993 B | 20. Dezember | 1993 |
+| Luxemburg | 15. April | 1998 | 15. August | 1998 |
+| Madagaskar | 25. September | 1998 B | 25. Januar | 1999 |
+| Malawi | 14. November | 1996 B | 14. März | 1997 |
+| Malaysia | 10. November | 1994 | 10. März | 1995 |
+| Malta | 30. September | 1988 B | 30. September | 1988 |
+| Marokko | 3. Oktober | 1985 U | 1. Oktober | 1986 |
+| Marshallinseln | 13. Juli | 2004 B | 13. November | 2004 |
+| Mauretanien | 31. Mai | 1989 B | 31. Mai | 1989 |
+| Mauritius | 30. Mai | 2001 | 30. September | 2001 |
+| Mexiko | 4. Juli | 1986 B | 1. Oktober | 1986 |
+| Moldau | 20. Juni | 2000 B | 20. Oktober | 2000 |
+| Monaco | 20. August | 1997 | 20. Dezember | 1997 |
+| Mongolei | 8. Dezember | 1997 B | 8. April | 1998 |
+| Montenegro | 26. April | 2007 N | 3. Juni | 2006 |
+| Mosambik | 3. August | 2004 B | 3. Dezember | 2004 |
+| Myanmar | 17. November | 2004 B | 17. März | 2005 |
+| Namibia | 23. August | 1995 B | 23. Dezember | 1995 |
+| Nepal | 17. Dezember | 1987 B | 17. April | 1988 |
+| Neuseeland | 9. Februar | 1987 U | 9. Februar | 1987 |
+| Nicaragua | 30. Juli | 1997 B | 30. November | 1997 |
+| Niederlande | 12. Oktober | 1983 | 1. Oktober | 1986 |
+| Aruba | 12. Oktober | 1983 | 1. Oktober | 1986 |
+| Curaçao | 12. Oktober | 1983 | 1. Oktober | 1986 |
+| Karibische Gebiete <br> (Bonaire, Sint Eustatius <br> und Saba) | 12. Oktober | 1983 | 1. Oktober | 1986 |
+| Sint Maarten | 12. Oktober | 1983 | 1. Oktober | 1986 |
+| Niger | 30. April | 1987 U | 30. August | 1987 |
+| Nigeria | 2. Oktober | 2000 B | 2. Februar | 2001 |
+| Norwegen | 3. Dezember | 1982 U | 1. Oktober | 1986 |
+| Oman | 19. April | 2013 B | 19. August | 2013 |
+| Österreich | 18. Dezember | 1992 | 18. Dezember | 1992 |
+| Pakistan | 13. August | 1985 B | 1. Oktober | 1986 |
+| Palau | 18. Oktober | 2002 B | 18. Februar | 2003 |
+| Panama | 26. November | 1990 B | 26. November | 1990 |
+| Papua-Neuguinea | 16. März | 1993 B | 16. Juli | 1993 |
+| Paraguay | 7. Juni | 1995 | 7. Oktober | 1995 |
+| Peru | 30. März | 1992 | 30. März | 1992 |
+| Philippinen | 8. Juli | 1994 B | 8. November | 1994 |
+| Polen | 8. Februar | 1984 B | 1. Oktober | 1986 |
+| Portugal | 18. Dezember | 1984 B | 1. Oktober | 1986 |
+| Ruanda | 1. Dezember | 2005 B | 1. April | 2006 |
+| Rumänien | 21. Mai | 1991 B | 21. Mai | 1991 |
+| Russland | 11. Februar | 1992 B | 11. Februar | 1992 |
+| Sambia | 28. August | 1991 B | 28. Dezember | 1991 |
+| Samoa | 6. Oktober | 2004 B | 6. Februar | 2005 |
+| São Tomé und Príncipe | 21. August | 2006 | 21. Dezember | 2006 |
+| Schweden | 3. Mai | 1984 U | 1. Oktober | 1986 |
+| Schweiz | 30. Mai | 1984 U | 1. Oktober | 1986 |
+| Senegal | 15. Mai | 1985 | 1. Oktober | 1986 |
+| Seychellen | 22. November | 2004 B | 22. März | 2005 |
+| Sierra Leone | 13. Dezember | 1999 B | 13. April | 2000 |
+| Simbabwe | 3. Januar | 2013 B | 3. Mai | 2013 |
+| Slowakei | 31. März | 1993 N | 1. Januar | 1993 |
+| Slowenien | 13. April | 2004 B | 13. August | 2004 |
+| Spanien | 27. Mai | 1987 | 27. Mai | 1987 |
+| Sri Lanka | 15. Juni | 1990 B | 15. Oktober | 1990 |
+| St. Lucia | 19. Februar | 2002 B | 19. Juni | 2002 |
+| Südafrika | 26. Mai | 1983 U | 1. Oktober | 1986 |
+| Südsudan | 10. Juni | 2013 B | 10. Juni | 2013 |
+| Syrien | 5. März | 1998 B | 5. Juli | 1998 |
+| Tadschikistan | 18. Juli | 2001 B | 18. November | 2001 |
+| Tansania | 13. April | 2000 B | 13. August | 2000 |
+| Thailand | 13. Mai | 1998 | 13. September | 1998 |
+| Togo | 4. Juli | 1995 B | 4. November | 1995 |
+| Trinidad und Tobago | 21. Dezember | 1992 B | 21. April | 1993 |
+| Tschad | 13. Juni | 1990 | 13. Oktober | 1990 |
+| Tschechische Republik | 26. März | 1993 N | 1. Januar | 1993 |
+| Tunesien | 15. Mai | 1987 B | 15. Mai | 1987 |
+| Turkmenistan | 3. März | 2009 B | 3. Juli | 2009 |
+| Türkei | 13. Juli | 1994 B | 13. November | 1994 |
+| Uganda | 4. März | 1988 | 4. Juli | 1988 |
+| Ukraine | 15. Juli | 1997 N | 11. Februar | 1977 |
+| Ungarn | 28. August | 1986 B | 1. Oktober | 1986 |
+| Usbekistan | 8. Oktober | 2001 B | 8. Februar | 2002 |
+| Venezuela | 23. November | 1988 B | 23. November | 1988 |
+| Vereinigte Arabische Emirate | 29. August | 2007 | 29. Dezember | 2007 |
+| Vereinigte Staaten | 18. Dezember | 1986 | 18. Dezember | 1986 |
+| Vereinigtes Königreich* | 19. April | 1984 | 1. Oktober | 1986 |
+| Akrotiri und Dhekelia | 28. Juni | 2002 B | 28. Oktober | 2002 |
+| Bermudas | 19. April | 1984 | 1. Oktober | 1986 |
+| Britisches Territorium im <br> Indischen Ozean | 8. September | 1998 | 8. Januar | 1999 |
+| Falkland-Inseln und <br> abhängige Gebiete <br> (Südgeorgien und Südli- <br> che Sandwich-Inseln) | 19. April | 1984 | 1. Oktober | 1986 |
+| Gibraltar | 19. April | 1984 | 1. Oktober | 1986 |
+| Guernsey | 8. September | 1998 | 8. Januar | 1999 |
+| Jersey | 19. April | 1984 | 1. Oktober | 1986 |
+| Kaimaninseln | 19. April | 1984 | 1. Oktober | 1986 |
+| Montserrat | 19. April | 1984 | 1. Oktober | 1986 |
+| Pitcairn-Inseln (Ducie, <br> Oeno, Henderson und <br> Pitcairn) | 19. April | 1984 | 1. Oktober | 1986 |
+| St. Helena und Nebengebiete <br> (Ascension und Tristan <br> da Cunha) | 19. April | 1984 | 1. Oktober | 1986 |
+| Turks- und Caicosinseln | 19. April | 1984 | 1. Oktober | 1986 |
+| Vietnam | 20. September | 1988 B | 20. Januar | 1989 |
+| Zentralafrikanische Republik | 5. Dezember | 2005 B | 5. April | 2006 |
+| Zypern | 11. Juli | 2001 B | 11. November | 2001 |
+| * Vorbehalte und Erklärungen. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der UNESCO eingesehen werden: http://www.unesco.org/new/en/unesco/ |  |  |  |  |
+| <sup>a</sup> Vom 1. Okt. 1986 bis zum 30. Juni 1997 war das Prot. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 <br>bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. <br>Auf Grund der chinesischen Erklärung vom 9. Juni 1997 ist das Prot. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+
+[^1]: AS 1987 380 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
+[^2]: Ohne Ratifikationsvorbehalt.
+[^3]: SR 0.451.45
+[^4]: Text eingefügt im genannten Übereink.
+[^5]: SR 0.120
