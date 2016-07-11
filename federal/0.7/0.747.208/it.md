@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accordo europeo del 26 maggio 2000 sul trasporto internazionale di merci pericolose per via navigabile interna (ADN) (con R)"
 short: "ADN"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20150101-it-pdf-a.pdf"
+version: "2016-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20160712/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20160712-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 1° ottobre 20102
 Ratificato dalla Svizzera con strumento depositato l’8 febbraio 2011
 Entrato in vigore per la Svizzera l’8 marzo 2011
 
-(Stato 1° gennaio 2015)
+(Stato 12 luglio 2016)
 
 Le Parti Contraenti,
 desiderando stabilire di comune accordo dei principi e delle regole uniformi allo
@@ -57,10 +57,10 @@ Campo d’applicazione
 nave sulle vie navigabili interne.
 (2) Il presente Accordo non si applica al trasporto internazionale di merci pericolose
 con navi marittime su rotte di navigazione marittima che facciano parte di vie navigabili interne.
+
 RU 2011 1015; FF 2010 827
 1
-I testi originali francese e tedesco sono pubblicati sotto lo stesso numero nell’ediz. franc.,
-rispettivamente ted., della presente Raccolta.
+Dai testi originali francese e tedesco.
 2
 Art. 1 cpv. 1 del DF del 1° ott. 2010 (RU 2011 1013).
 
@@ -650,13 +650,14 @@ Acc. europeo
 
 0.747.208
 
-Campo d’applicazione il 15 gennaio 20145
+Campo d’applicazione il 12 luglio 20165
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Austria*
+Belgio*
 Bulgaria
 Ceca, Repubblica
 Croazia
@@ -675,6 +676,7 @@ Ucraina*
 Ungheria
 
 9 novembre
+17 giugno
 7 marzo
 21 settembre
 4 marzo
@@ -692,11 +694,10 @@ Ungheria
 28 gennaio
 4 maggio
 
-*
-
 Entrata in vigore
 
 2004 A
+2014 A
 2006
 2011
 2009
@@ -715,6 +716,7 @@ Entrata in vigore
 2004 A
 
 29 febbraio
+17 luglio
 29 febbraio
 21 ottobre
 4 aprile
@@ -733,6 +735,7 @@ Entrata in vigore
 29 febbraio
 
 2008
+2014
 2008
 2011
 2009
@@ -750,10 +753,9 @@ Entrata in vigore
 2010
 2008
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 Dichiarazioni
 Svizzera6
@@ -769,12 +771,11 @@ ai laghi di Costanza, Lemano, Maggiore e di Lugano.
 
 Art. 14 cpv. 3 lett. b
 La Svizzera dichiara che l’applicazione del presente Accordo al Reno a valle del
-ponte «Mittlere Rheinbrücke» di Basilea è subordinata alla conformità con le procedure previste dallo statuto della Commissione centrale per la navigazione sul Reno.
-5
+ponte «Mittlere Rheinbrücke» di Basilea è subordinata alla conformità con le proce5
 
 6
 
-RU 2011 1015 e 2014 315.
+RU 2011 1015, 2014 315 e 2016 2775.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 RU 2011 2015
@@ -785,6 +786,7 @@ RU 2011 2015
 
 Navigazione
 
+dure previste dallo statuto della Commissione centrale per la navigazione sul Reno.
 Di conseguenza le disposizioni dell’Accordo e dei suoi allegati nonché le relative
 modifiche devono essere attuate conformemente alla Convenzione riveduta per la
 navigazione sul Reno, firmata a Mannheim il 17 ottobre 18687, tra il Granducato di
