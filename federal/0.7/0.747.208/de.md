@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Europäisches Übereinkommen vom 26. Mai 2000 über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN) (mit V)"
 short: "ADN"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20150101-de-pdf-a.pdf"
+version: "2016-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20160712/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20160712-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20101
 Schweizerische Beitrittsurkunde hinterlegt am 8. Februar 2011
 In Kraft getreten für die Schweiz am 8. März 2011
 
-(Stand am 1. Januar 2015)
+(Stand am 12. Juli 2016)
 
 Die Vertragsparteien,
 in dem Wunsche, gemeinsam einheitliche Prinzipien und Regeln aufzustellen mit
@@ -614,7 +614,7 @@ veranlassen.
 Internationale Beförderung von gefährlichen Gütern
 auf Binnenwasserstrassen. Europäisches Übereink.
 
-Geltungsbereich am 15. Januar 20144
+Geltungsbereich am 12. Juli 20164
 Vertragsstaaten
 
 Ratifikation
@@ -622,6 +622,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Belgien*
 Bulgarien
 Deutschland*
 Frankreich*
@@ -640,6 +641,8 @@ Tschechische Republik
 Ukraine*
 Ungarn
 
+17. Juni
+2014 B
 7. März
 2006
 31. Januar
@@ -672,6 +675,8 @@ Ungarn
 4. Mai
 2004 B
 
+17. Juli
+2014
 29. Februar
 2008
 29. Februar
@@ -706,18 +711,14 @@ Ungarn
 29. Februar
 2008
 
-*
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 4
 
-AS 2011 1015 und 2014 315. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2011 1015, 2014 315 und 2016 2775. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 

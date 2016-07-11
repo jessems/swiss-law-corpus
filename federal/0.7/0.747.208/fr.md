@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) (avec R)"
 short: "ADN"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20150101-fr-pdf-a.pdf"
+version: "2016-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20160712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20160712-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 1er octobre 20101
 Instrument d’adhésion déposé par la Suisse le 8 février 2011
 Entré en vigueur pour la Suisse le 8 mars 2011
 
-(Etat le 1er janvier 2015)
+(Etat le 12 juillet 2016)
 
 Les Parties Contractantes,
 désireuses d’établir d’un commun accord des principes et des règles uniformes aux
@@ -140,7 +140,7 @@ R modifié par les D du Secrétaire général de l’ONU du 2 oct. 2012 (RO 2012
 l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen, ou téléchargé sur le site
 www.bav.admin.ch/grundlagen.
 
-Transport international des marchandisesdangereuses
+Transport international des marchandises dangereuses
 par voies de navigation intérieures. Ac. européen
 
 0.747.208
@@ -252,7 +252,7 @@ jusqu’à leur expiration, dans les mêmes conditions, notamment en ce qui conc
 leur reconnaissance par d’autres Etats, que celles qui prévalaient jusqu’à cette date
 4
 
-Transport international des marchandisesdangereuses
+Transport international des marchandises dangereuses
 par voies de navigation intérieures. Ac. européen
 
 0.747.208
@@ -358,7 +358,7 @@ bateaux-citernes, qui serait en contradiction avec l’une quelconque des dispos
 de cet accord mondial serait, dans les rapports entre les Parties au présent Accord
 6
 
-Transport international des marchandisesdangereuses
+Transport international des marchandises dangereuses
 par voies de navigation intérieures. Ac. européen
 
 0.747.208
@@ -454,7 +454,7 @@ pour les questions qui les intéressent, assister à ses sessions en qualité d�
 
 8
 
-Transport international des marchandisesdangereuses
+Transport international des marchandises dangereuses
 par voies de navigation intérieures. Ac. européen
 
 0.747.208
@@ -552,7 +552,7 @@ acceptation aux Parties contractantes par le Secrétaire général de l’Organi
 Nations Unies.
 10
 
-Transport international des marchandisesdangereuses
+Transport international des marchandises dangereuses
 par voies de navigation intérieures. Ac. européen
 
 0.747.208
@@ -641,10 +641,10 @@ invité à établir une traduction du Règlement annexé en langue allemande.
 
 0.747.208
 
-Transport international des marchandisesdangereuses
+Transport international des marchandises dangereuses
 par voies de navigation intérieures. Ac. européen
 
-Champ d’application le 15 janvier 20144
+Champ d’application le 12 juillet 20164
 Etats parties
 
 Ratification
@@ -652,6 +652,7 @@ Adhésion (A)
 
 Allemagne*
 Autriche*
+Belgique*
 Bulgarie
 Croatie
 France*
@@ -670,6 +671,7 @@ Ukraine*
 
 31 janvier
 9 novembre
+17 juin
 7 mars
 4 mars
 3 avril
@@ -690,6 +692,7 @@ Entrée en vigueur
 
 2008
 2004 A
+2014 A
 2006
 2009
 2008
@@ -708,6 +711,7 @@ Entrée en vigueur
 
 29 février
 29 février
+17 juillet
 29 février
 4 avril
 3 mai
@@ -726,6 +730,7 @@ Entrée en vigueur
 
 2008
 2008
+2014
 2008
 2009
 2008
@@ -750,7 +755,7 @@ Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit inte
 
 4
 
-RO 2011 1015 et 2014 315.
+RO 2011 1015, 2014 315, 2016 2775.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
