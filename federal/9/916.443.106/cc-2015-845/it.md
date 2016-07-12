@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160702/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160702-it-pdf-a.pdf"
+version: "2016-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160713/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160713-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 2 luglio 2016)
+del 18 novembre 2015 (Stato 13 luglio 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -267,8 +267,8 @@ della GU L 195 del 2.6.2004, pag. 12.
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del 14 gen.
 2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475), del 30 mar. 2016 (RU 2016 1045),
 del 31 mar. 2016 (RU 2016 1047), del 21 apr. 2016 (RU 2016 1203), del 27 mag. 2016
-(RU 2016 1661), del 21 giu. 2016 (RU 2016 2261) e del 30 giu. 2016, in vigore dal 2 lug.
-2016 (RU 2016 2309).
+(RU 2016 1661), del 21 giu. 2016 (RU 2016 2261), del 30 giu. 2016 (RU 2016 2309)
+e dell’11 lug. 2016, in vigore dal 13 lug. 2016 (RU 2016 2557).
 
 4
 
@@ -621,8 +621,8 @@ Decisione 2007/453/CE della Commissione, del 29 giugno 2007, che
 fissa la qualifica sanitaria con riguardo alla BSE di uno Stato membro,
 di un paese terzo o di una delle loro regioni sulla base del loro rischio
 di BSE, GU L 172 del 30.6.2007, pag. 84; modificata da ultimo dalla
-decisione di esecuzione (UE) 2016/701, GU L 121 dell’11.5.2016,
-pag. 22.
+decisione di esecuzione (UE) 2016/1100, GU L 182 del 7.7.2016,
+pag. 47.
 
 44. Decisione
 2007/642/CE
@@ -1002,7 +1002,7 @@ pag. 13.
 
 Produzione agricola
 
-Allegato 2
+Allegato 25
 (art. 2 cpv. 2)
 
 Condizioni per il riconoscimento delle garanzie sanitarie
@@ -1012,7 +1012,7 @@ Garanzie sanitarie per gli animali della specie bovina
 
 Le garanzie sanitarie di cui all’articolo 2 capoverso 1 lettera a sono riconosciute
 soltanto se rispondono ai requisiti definiti negli articoli 2 e 3 della decisione
-2004/558/CE5.
+2004/558/CE6.
 
 2
 
@@ -1020,19 +1020,22 @@ Garanzie sanitarie per gli animali della specie suina
 
 Le garanzie sanitarie di cui all’articolo 2 capoverso 1 lettera b sono riconosciute
 soltanto se rispondono ai requisiti definiti nell’articolo 1 della decisione
-2008/185/CE6.
+2008/185/CE7.
 
 5
-
 6
+
+7
 
 14
 
+Aggiornato dal n. I dell’O dell’USAV dell’11 lug. 2016, in vigore dal 13 lug. 2016
+(RU 2016 2557).
 Decisione 2004/558/CE della Commissione, del 15 luglio 2004, che stabilisce le modalità
 d’applicazione della direttiva 64/432/CEE del Consiglio per quanto riguarda le garanzie
 complementari per gli scambi intracomunitari di animali della specie bovina in relazione
 alla rinotracheite bovina infettiva e l’approvazione dei programmi di eradicazione presentati da alcuni Stati membri, GU L 249 del 23.7.2004, pag. 20; modificata da ultimo dalla
-decisione di esecuzione (UE) 2015/1765, GU L 257 del 2.10.2015, pag. 44.
+decisione di esecuzione (UE) 2016/1101, GU L 182 del 7.7.2016, pag. 51.
 Decisione 2008/185/CE della Commissione, del 21 febbraio 2008, che stabilisce garanzie
 supplementari per la malattia di Aujeszky negli scambi intracomunitari di suini, e fissa i
 criteri relativi alle informazioni da fornire su tale malattia, GU L 59 del 4.3.2008, pag. 19;
@@ -1053,13 +1056,13 @@ I prodotti animali che comportano rischi più elevati di epizoozie e per l’igi
 derrate alimentari secondo l’articolo 8 capoverso 1 lettera a OITE-PT sono prodotti
 per i quali è indispensabile uno dei seguenti documenti di accompagnamento:
 
-7
+8
 
 1.
 
 Certificato per la spedizione / il transito di alimenti greggi per animali da
 compagnia destinati alla vendita diretta o di sottoprodotti di origine animale
-per lʼalimentazione di animali da pelliccia secondo lʼallegato XV capoverso 3 (D) del regolamento (UE) n. 142/20117.
+per lʼalimentazione di animali da pelliccia secondo lʼallegato XV capoverso 3 (D) del regolamento (UE) n. 142/20118.
 
 2.
 
@@ -1621,13 +1624,13 @@ j.
 attrezzature adeguate che consentano scambi rapidi di informazioni
 mediante TRACES;
 k. i servizi di unʼazienda che sia in grado di effettuare i trattamenti previsti
-nell’ordinanza del 25 maggio 20118 concernente l’eliminazione dei sottoprodotti di origine animale;
+nell’ordinanza del 25 maggio 20119 concernente l’eliminazione dei sottoprodotti di origine animale;
 l. prodotti, attrezzature e impianti di pulizia e disinfezione correttamente
 situati e adeguati alle necessità del posto, oppure un sistema documentato ed efficace di pulizia e disinfezione ad opera di unʼimpresa esterna;
 m. strutture per il magazzinaggio temporaneo dei campioni sottoposti a
 controllo della temperatura in attesa del loro invio al laboratorio, nonché contenitori adeguati al trasporto di tali campioni.
 
-8
+9
 
 RS 916.441.22
 
