@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160702/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160702-de-pdf-a.pdf"
+version: "2016-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160713/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160713-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 2. Juli 2016)
+vom 18. November 2015 (Stand am 13. Juli 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -251,8 +251,9 @@ ABl. L 232 vom 5.8.2014, S. 5.
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 29. Jan. 2016 (AS 2016 475), vom 30. März 2016
 (AS 2016 1045), vom 31. März 2016 (AS 2016 1047), vom 21. April 2016
-(AS 2016 1203), vom 27. Mai 2016 (AS 2016 1661), vom 21. Juni 2016 (AS 2016 2261)
-und vom 30. Juni 2016, in Kraft seit 2. Juli 2016 (AS 2016 2309).
+(AS 2016 1203), vom 27. Mai 2016 (AS 2016 1661), vom 21. Juni 2016 (AS 2016 2261),
+vom 30. Juni 2016 (AS 2016 2309) und vom 11. Juli 2016, in Kraft seit 13. Juli 2016
+(AS 2016 2557).
 
 4
 
@@ -649,8 +650,8 @@ Fassung gemäss ABl. L 28 vom 3.2.2007, S. 25.
 Entscheidung 2007/453/EG der Kommission vom 29. Juni 2007 zur
 Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder
 Gebieten davon nach ihrem BSE-Risiko, ABl. L 172 vom 30.6.2007,
-S. 84; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/701,
-ABl. L 121 vom 11.5.2016, S. 22.
+S. 84; zuletzt geändert durch Durchführungsbeschluss (EU)
+2016/1100, ABl. L 182 vom 7.7.2016, S. 47.
 
 44. Entscheidung
 2007/642/EG
@@ -1045,7 +1046,7 @@ Fassung gemäss ABl. L 126 vom 14.5.2016, S. 13.
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
 
-Anhang 2
+Anhang 25
 (Art. 2 Abs. 2)
 
 Voraussetzungen für die Anerkennung von
@@ -1055,24 +1056,27 @@ Gesundheitsgarantien
 Gesundheitsgarantien für Tiere der Rindergattung
 
 Die Gesundheitsgarantien nach Artikel 2 Absatz 1 Buchstabe a werden nur anerkannt, wenn die Anforderungen nach den Artikeln 2 und 3 der Entscheidung
-2004/558/EG5 erfüllt sind.
+2004/558/EG6 erfüllt sind.
 
 2
 
 Gesundheitsgarantien für Tiere der Schweinegattung
 
-Die Gesundheitsgarantien nach Artikel 2 Absatz 1 Buchstabe b werden nur anerkannt, wenn die Anforderungen nach Artikel 1 der Entscheidung 2008/185/EG6
+Die Gesundheitsgarantien nach Artikel 2 Absatz 1 Buchstabe b werden nur anerkannt, wenn die Anforderungen nach Artikel 1 der Entscheidung 2008/185/EG7
 erfüllt sind.
 
 5
-
 6
 
+7
+
+Bereinigt gemäss Ziff. I der V des BLV vom 11. Juli 2016, in Kraft seit 13. Juli 2016
+(AS 2016 2557).
 Entscheidung 2004/558/EG der Kommission vom 15. Juli 2004 zur Umsetzung der
 Richtlinie 64/432/EWG des Rates hinsichtlich ergänzender Garantien im innergemeinschaftlichen Handel mit Rindern in Bezug auf die infektiöse bovine Rhinotracheitis und
 der Genehmigung der von einigen Mitgliedstaaten vorgelegten Tilgungsprogramme,
 ABl. L 249 vom 23.7.2004, S. 20; zuletzt geändert durch Durchführungsbeschluss (EU)
-2015/1765, ABl. L 257 vom 2.10.2015, S. 44.
+2016/1101, ABl. L 182 vom 7.7.2016, S. 51.
 Entscheidung 2008/185/EG der Kommission vom 21. Februar 2008 zur Festlegung
 zusätzlicher Garantien für den innergemeinschaftlichen Handel mit Schweinen hinsichtlich der Aujeszky-Krankheit und der Kriterien für die Informationsübermittlung,
 ABl. L 59 vom 4.3.2008, S. 19; zuletzt geändert durch Durchführungsbeschluss (EU)
@@ -1093,14 +1097,14 @@ Tierprodukte mit erhöhtem tierseuchenpolizeilichem oder lebensmittelhygienische
 Risiko nach Artikel 8 Absatz 1 Buchstabe a EDAV-DS sind Tierprodukte, für die
 eines der folgenden Begleitdokumente erforderlich ist:
 
-7
+8
 
 16
 
 1.
 
 Bescheinigung für die Einfuhr oder Durchfuhr von rohem Heimtierfutter zur
-Abgabe an den Endverbraucher oder die Endverbraucherin oder von tierischen Nebenprodukten zur Verfütterung an Pelztiere nach Anhang XV Kapitel 3 Buchstabe D der Verordnung (EU) Nr. 142/20117.
+Abgabe an den Endverbraucher oder die Endverbraucherin oder von tierischen Nebenprodukten zur Verfütterung an Pelztiere nach Anhang XV Kapitel 3 Buchstabe D der Verordnung (EU) Nr. 142/20118.
 
 2.
 
@@ -1622,14 +1626,14 @@ andere Tierprodukte und für die verschiedenen Temperaturkategorien;
 j. eine angemessene Ausrüstung für einen raschen Informationsaustausch
 über TRACES;
 k. die Dienste eines Betriebs, der in der Lage ist, die in der Verordnung
-vom 25. Mai 20118 über die Entsorgung von tierischen Nebenprodukten vorgesehenen Behandlungen durchzuführen;
+vom 25. Mai 20119 über die Entsorgung von tierischen Nebenprodukten vorgesehenen Behandlungen durchzuführen;
 l. an geeigneten Orten aufbewahrte Reinigungs- und Desinfektionsmittel,
 -geräte und -vorrichtungen oder Vergabe der Reinigungs- und Desinfektionsarbeiten an eine unabhängige Reinigungsfirma, wobei die
 Wirksamkeit der Arbeiten nachweislich dokumentiert sein muss; und
 m. Vorrichtungen, in denen Proben unter kontrollierten Temperaturbedingungen vor ihrer Weitersendung zum Labor vorübergehend gelagert
 werden können, sowie geeignete Transportbehälter für diese Proben.
 
-8
+9
 
 26
 

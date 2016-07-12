@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160702/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160702-fr-pdf-a.pdf"
+version: "2016-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160713/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160713-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 2 juillet 2016)
+du 18 novembre 2015 (Etat le 13 juillet 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -274,8 +274,8 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
 14 janv. 2016 (RO 2016 55), du 29 janv. 2016 (RO 2016 475), du 30 mars 2016
 (RO 2016 1045), du 31 mars 2016 (RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du
-27 mai 2016 (RO 2016 1661), du 21 juin 2016 (RO 2016 2261) et du 30 juin 2016, en
-vigueur depuis le 2 juil. 2016 (RO 2016 2309).
+27 mai 2016 (RO 2016 1661), du 21 juin 2016 (RO 2016 2261), du 30 juin 2016
+(RO 2016 2309) et du 11 juil. 2016, en vigueur depuis le 13 juil. 2016 (RO 2016 2557).
 
 4
 
@@ -654,7 +654,7 @@ Décision 2007/453/CE de la Commission du 29 juin 2007 déterminant
 le statut au regard de l’ESB des Etats membres ou des pays tiers, ou de
 leurs régions, en fonction de leur risque d’ESB, JO L 172 du
 30.6.2007, p. 84; modifiée en dernier lieu par la décision d’exécution
-(UE) 2016/701, JO L 121 du 11.5.2016, p. 22.
+(UE) 2016/1100, JO L 182 du 7.7.2016, p. 47.
 
 44. Décision
 2007/642/CE
@@ -1054,7 +1054,7 @@ abrogeant la décision 2003/812/CE, version du JO L 126 du
 
 Production agricole
 
-Annexe 2
+Annexe 25
 (art. 2, al. 2)
 
 Conditions d’acceptation des garanties sanitaires additionnelles
@@ -1063,7 +1063,7 @@ Conditions d’acceptation des garanties sanitaires additionnelles
 Garanties sanitaires additionnelles pour les animaux de l’espèce
 bovine
 
-Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. a, ne sont acceptées que si les conditions fixées aux art. 2 et 3 de la décision 2004/558/CE5 sont
+Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. a, ne sont acceptées que si les conditions fixées aux art. 2 et 3 de la décision 2004/558/CE6 sont
 remplies.
 
 2
@@ -1071,20 +1071,23 @@ remplies.
 Garanties sanitaires additionnelles pour les animaux de l’espèce
 porcine
 
-Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. b, ne sont acceptées que si les conditions fixées à l’art. 1 de la décision 2008/185/CE6 sont remplies.
+Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. b, ne sont acceptées que si les conditions fixées à l’art. 1 de la décision 2008/185/CE7 sont remplies.
 
 5
-
 6
+
+7
 
 14
 
+Mise à jour selon le ch. I de l’O de l’OSAV du 11 juil. 2016, en vigueur depuis le
+13 juil. 2016 (RO 2016 2557).
 Décision 2004/558/CE de la Commission du 15 juillet 2004 mettant en œuvre la directive
 64/432/CEE du Conseil en ce qui concerne des garanties additionnelles pour les échanges
 intracommunautaires de bovins en rapport avec la rhinotrachéite infectieuse bovine et
 l’approbation des programmes d’éradication présentés par certains Etats membres,
-JO L 249 du 23.7.2004, p. 20 ; modifiée en dernier lieu par la décision d’exécution (UE)
-no 2015/1765, JO L 257 du 2.10.2015, p. 44.
+JO L 249 du 23.7.2004, p. 20; modifiée en dernier lieu par la décision d’exécution (UE)
+no 2016/1101, JO L 182 du 7.7.2016, p. 51.
 Décision 2008/185/CE de la Commission du 21 février 2008 établissant des garanties
 supplémentaires concernant la maladie d’Aujeszky pour les porcs destinés aux échanges
 intracommunautaires et fixant les critères relatifs aux renseignements à fournir sur cette
@@ -1106,13 +1109,13 @@ Les produits d’origine animale qui présentent un risque élevé sur le plan d
 des épizooties ou de l’hygiène des denrées alimentaires visés à l’art. 8, al. 1, let. a,
 OITE-PT sont des produits qui doivent être munis d’un des documents d’accompagnement suivants:
 
-7
+8
 
 1.
 
 Certificat sanitaire pour les aliments crus pour animaux familiers destinés à
 la vente directe ou pour les sous-produits animaux devant servir à l’alimentation des animaux à fourrure, destinés à être expédiés vers l’UE ou à transiter par celle-ci conformément à l’annexe XV, chap. 3, let. D, du règlement
-(UE) no 142/20117.
+(UE) no 142/20118.
 
 2.
 
@@ -1697,7 +1700,7 @@ i. de locaux de réfrigération et d’installations où sont conservés sépar�
 chaque catégorie de produits;
 j. d’équipements appropriés permettant des échanges d’informations rapides, par le biais de TRACES;
 k. des services d’une entreprise apte à procéder aux traitements prévus par
-l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux8;
+l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux9;
 l. d’un équipement et de produits de nettoyage et de désinfection rangés
 dans un lieu approprié et adaptés aux besoins du poste, ou d’un système
 éprouvé de nettoyage et de désinfection par une entreprise externe;
@@ -1706,7 +1709,7 @@ et documentée; et
 m. d’installations pour l’entreposage temporaire des échantillons sous contrôle de la température dans l’attente de leur envoi au laboratoire, ainsi
 que de conteneurs adaptés au transport de ces échantillons.
 
-8
+9
 
 RS 916.441.22
 
