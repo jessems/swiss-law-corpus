@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.62"
 title: "Verordnung über Steuern und Gebühren für Motorfahrzeuge, Fahrräder und Schiffe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/79901/de"
+version: "2016-07-15"
+source: "https://www.lexfind.ch/tolv/79904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16125"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über Steuern und Gebühren
 für Motorfahrzeuge, Fahrräder und
 Schiffe1)
-KRB vom 1. Oktober 1962 (Stand 1. Januar 2014)
+KRB vom 1. Oktober 1962 (Stand 15. Juli 2016)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 105 des Bundesgesetzes über den Strassenverkehr vom
@@ -102,8 +102,6 @@ bundesrechtlichen Vorschriften, speziell der Verordnung des Bundesrates
 Bei Verwendung von Wechselschildern wird für das Fahrzeug mit dem
 höchsten Steueransatz der ganze Steuerbetrag erhoben. Für die weiteren
 Fahrzeuge ist eine jährliche Zuschlagssteuer zu entrichten.9)
-3
-....1)
 ________________
 
 1
@@ -142,9 +140,12 @@ ________________
 § 9 Absatz 2 Fassung vom 16. März 1993; GS 92, 723.
 
 614.62
-4
+3
 
+....1)
 Bei missbräuchlicher Verwendung der Wechselschilder ist für die weiteren Fahrzeuge die Normalsteuer nachzubezahlen.2)
+
+4
 
 § 10. 3) Steuerbezug
 1
@@ -185,6 +186,8 @@ a) auf den Ehegatten
 b) bei Zusammenschlüssen, Aufteilungen und Wechsel der Rechtsform
 von Unternehmungen, die im Handelsregister eintragungspflichtig oder -bedürftig sind.
 1
+
+________________
 
 1
 
@@ -748,7 +751,8 @@ Dazu kommen Ausstellungsgebühr und Versicherungsprämie.
 Für die weiteren Fahrzeuge beträgt die jährliche Zuschlagssteuer für:
 Fr. 15% Zuschlag4)
 1. leichte Motorwagen
-55 schlag58)
+55
+8
 2. schwere Motorwagen
 165
 25
@@ -758,30 +762,20 @@ Fr. 15% Zuschlag4)
 4. andere Fahrzeugkategorien
 22
 3
-§ 32.6) Fahrzeugausweis
+§ 32.5) Fahrzeugausweis
 1
 Ausstellen eines Fahrzeugausweises oder eines Duplikates
 a) für Motorfahrzeuge aller Kategorien
-b) für Motorfahrräder ,
+b) für Motorfahrräder,
 2
-Ausstellen eines internationalen Fahrzeugausweises7)
+Ausstellen eines internationalen Fahrzeugausweises6)
 3
 Ausstellen eines Fahrzeugausweises bei Wechsel des
-Haftpflichtversicherers8)
+Haftpflichtversicherers7)
 4
-Ausstellen eines Beiblattes für bewilligte Änderung9)
+Ausstellen eines Beiblattes für bewilligte Änderung8)
 5
-Ausstellen einer Ausfuhrbewilligung10)
-§ 33.11) Lernfahrausweis
-1
-Ausstellen eines Lernfahrausweises für alle Kategorien
-2
-Ausstellen eines Duplikates12)
-3
-Gleichzeitiges Ausstellen von weiteren Lernfahrausweisen
-pro Ausweis zusätzlich13)
-4
-Verlängerung der Gültigkeitsdauer
+Ausstellen einer Ausfuhrbewilligung9)
 
 Franken
 50
@@ -791,10 +785,22 @@ Franken
 50
 100-500
 
+§ 33.10) Lernfahrausweis
+Ausstellen eines Lernfahrausweises für alle Kategorien
 60
+2
+Ausstellen eines Duplikates11)
 50
+3
+Gleichzeitiges Ausstellen von weiteren Lernfahrausweisen
+pro Ausweis zusätzlich12)
 50
+4
+Verlängerung der Gültigkeitsdauer
 40–100
+5
+Die Verkehrsvorschriften werden zum Selbstkostenpreis abgegeben.
+1
 
 ________________
 
@@ -803,64 +809,37 @@ ________________
 )
 )
 
-2
-
-3
-
-)
-)
-
-4
-
-5
-
-)
-
-6
-
-)
-)
-)
-9
-)
-7
-8
-
-10
-
-)
-)
-)
-13
-)
-11
-12
-
 § 30 Absatz 1 Fassung vom 16. März 1993.
 Zuschlag gemäss Volksabstimmung vom 2. Juni 2002 zur Finanzierung der
 Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten".
-§ 31 Fassung vom 16. März 1993.
-Zuschlag gemäss Volksabstimmung vom 2. Juni 2002 zur Finanzierung der
+3
+) § 31 Fassung vom 16. März 1993.
+4
+) Zuschlag gemäss Volksabstimmung vom 2. Juni 2002 zur Finanzierung der
 Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten".
-Zuschlag gemäss Volksabstimmung vom 2. Juni 2002 zur Finanzierung der
-Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten".
-§ 32 Fassung vom 16. März 1993; GS 92, 723.
-§ 32 Absatz 2 Fassung vom 28. August 1996; GS 93, 1032.
-§ 32 Absatz 3 Fassung vom 28. August 1996.
-§ 32 Absatz 4 eingefügt am 28. August 1996.
-§ 32 Absatz 5 eingefügt am 28. August 1996.
-§ 33 Fassung vom 16. März 1993.
-§ 33 Absatz 2 Fassung vom 28. August 1996.
-§ 33 Absatz 3 Fassung vom 28. August 1996.
+5
+) § 32 Fassung vom 16. März 1993; GS 92, 723.
+6
+) § 32 Absatz 2 Fassung vom 28. August 1996; GS 93, 1032.
+7
+) § 32 Absatz 3 Fassung vom 28. August 1996.
+8
+) § 32 Absatz 4 eingefügt am 28. August 1996.
+9
+) § 32 Absatz 5 eingefügt am 28. August 1996.
+10
+) § 33 Fassung vom 16. März 1993.
+11
+) § 33 Absatz 2 Fassung vom 28. August 1996.
+12
+) § 33 Absatz 3 Fassung vom 28. August 1996.
+2
 
 9
 
 614.62
-5
-
-Die Verkehrsvorschriften werden zum Selbstkostenpreis abgegeben.
-
 § 34.1) Führerausweis
+1
 Ausstellen eines Führerausweises oder eines Duplikates
 a) für Motorfahrzeuge aller Kategorien
 b) für Motorfahrräder2)
@@ -870,7 +849,6 @@ Ausstellen eines internationalen Führerausweises3)
 Umtausch eines ausländischen Führerausweises4)
 4
 Ausstellen eines Fahrlehrerausweises oder eines Duplikates
-1
 
 Franken
 50
@@ -1161,8 +1139,8 @@ ________________
 1
 Portospesen trägt, mit Ausnahme der Taxe für die Zustellung mit B-Post,
 der Empfänger.
-2
-Die erste Mahnung ist kostenlos. Für die zweite Mahnung wird eine Gebühr von 100 Franken erhoben.2)
+2 2
+... )
 § 44ter.3)
 Beträge unter 10 Franken werden nicht zurückerstattet.
 2
@@ -1232,7 +1210,7 @@ ________________
 2
 
 § 44bis eingefügt am 16. März 1993.
-§ 44bis Absatz 2 Fassung vom 28. August 1996.
+§ 44bis Absatz 2 aufgehoben am 8. März 2016.
 § 44ter eingefügt am 16. März 1993.
 § 44ter Absatz 2 Fassung vom 28. August 1996.
 § 44ter Absatz 3 Fassung vom 28. August 1996.
@@ -1373,6 +1351,7 @@ Inkrafttreten der Änderungen vom:
 - 27. August 2002 am 1. Januar 2003;
 - 2. Juni 2002 am 1. Januar 2003. Der Zuschlag entfällt, wenn die Nettokosten
 des Kantons bezahlt sind, spätestens aber 20 Jahre nach Inkraftsetzung;
-- 26. Juni 2013 am 1. Januar 2014.
+- 26. Juni 2013 am 1. Januar 2014;
+- 8. März 2016 am 15. Juli 2016.
 
 15
