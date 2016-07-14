@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "413.110"
 title: "Regolamento della pedagogia speciale"
 lang: "it"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/130743/it"
+version: "2016-07-15"
+source: "https://www.lexfind.ch/tolv/130746/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23238"
 format: "pdf"
 ---
@@ -53,7 +53,8 @@ direttive emanate dal Dipartimento o delle decisioni della Divisione della scuol
 pedagogia speciale.
 2Esso vigila e sovrintende all’insegnamento e all’organizzazione scolastica sia nel settore pubblico
 sia in quello privato e all’esecuzione dei provvedimenti di pedagogia speciale; l’Ufficio può
-avvalersi della collaborazione degli ispettori delle scuole speciali, dei capiservizio dell’educazione
+avvalersi della collaborazione dei direttori di scuola speciale, dei capiservizio dell’educazione
+1
 precoce speciale e degli operatori scolastici di ogni ordine e grado.
 3Per i beneficiari delle misure di pedagogia speciale che frequentano una scuola postobbligatoria
 fino al raggiungimento del ventesimo anno di età l’Ufficio opera anche in collaborazione con
@@ -64,14 +65,16 @@ a) coordina e pianifica le risorse per un’adeguata copertura dei bisogni in co
 servizi cantonali competenti;
 b) studia ed esamina l’evoluzione della pedagogia speciale e promuove iniziative e innovazioni
 nel rispetto delle disposizioni della legge della scuola del 1° febbraio 1990;
-c) decide le misure di pedagogia speciale e preavvisa quelle svolte presso istituti riconosciuti di
-altri cantoni o presso istituti all’estero;
-
 1
 
+Cpv. modificato dal R 12.7.2016; in vigore dal 15.7.2016 - BU 2016, 349.
+
+c)
 d)
 e)
 
+decide le misure di pedagogia speciale e preavvisa quelle svolte presso istituti riconosciuti di
+altri cantoni o presso istituti all’estero;
 definisce i compiti dei professionisti qualificati della pedagogia speciale se non già precisati
 altrove;
 verifica periodicamente le condizioni per il rilascio dell’autorizzazione per le scuole speciali
@@ -131,11 +134,10 @@ modalità di utilizzo.
 4Le misure supplementari sono decise dall’Ufficio sentito il preavviso della Commissione
 consultiva.
 5Le decisioni non possono avere carattere retroattivo.
+
 6Le misure supplementari sono rivalutate periodicamente; i tempi di verifica sono indicati nella
+
 decisione dell’Ufficio.
-
-2
-
 Compiti della Commissione consultiva
 Art. 9
 La Commissione consultiva nel rispetto dei principi definiti dall’Accordo, dalla
@@ -194,9 +196,10 @@ Art. 15
 La scolarizzazione speciale si attua secondo le seguenti modalità:
 a) gruppi educativi per bambini e giovani non scolarizzabili;
 b) classi di scuola speciale;
-c) classi di scuola speciale per la preparazione all’inserimento professionale.
 
-3
+c)
+
+classi di scuola speciale per la preparazione all’inserimento professionale.
 
 Professionisti qualificati
 1Il professionista qualificato che opera nell’ambito dell’educazione precoce speciale,
@@ -256,15 +259,15 @@ Art. 23
 2Le classi di scuola speciale fanno parte dell’istituto regionale del Sopraceneri rispettivamente del
 Sottoceneri.
 3I compiti principali degli istituti regionali sono di:
-a) promuovere l’integrazione, finalizzando e migliorando il funzionamento e l’organizzazione
-regionale delle classi;
-b) differenziare le risposte alle esigenze specifiche degli allievi con delle attività particolari;
 
-4
-
+a)
+b)
 c)
 d)
 
+promuovere l’integrazione, finalizzando e migliorando il funzionamento e l’organizzazione
+regionale delle classi;
+differenziare le risposte alle esigenze specifiche degli allievi con delle attività particolari;
 incentivare la collaborazione delle classi con l’istituto scolastico che le ospita;
 favorire la partecipazione dell’autorità parentale, la loro collaborazione e il loro
 coinvolgimento.
@@ -275,12 +278,13 @@ Le forme organizzative della scolarizzazione speciale sono le seguenti:
 a) classi o gruppi organizzati in modo autonomo oppure organizzati a tempo parziale in
 collaborazione con classi di scuola regolare;
 b) gruppi di insegnamento speciale inclusi in classi di scuola regolare.
-Direzione degli Istituti regionali
-e compiti dell’ispettore
-1La direzione dell’istituto regionale spetta all’ispettore.
+Direzione degli Istituti2
+3
+1Alla direzione dell’istituto sono applicabili gli artt. 27 e segg. della legge della scuola
 Art. 25
-2Nell’ambito dell’organizzazione regionale l’ispettore svolge in particolare i seguenti compiti:
-a) assunzione e dimissione degli allievi;
+del 1° febbraio 1990.
+2Il direttore svolge in particolare i seguenti compiti:
+a) ammissione e dimissione degli allievi;
 b) composizione delle classi;
 c) assegnazione dei docenti alle classi;
 d) verifica del progetto individualizzato per l’allievo assicurandone l’adeguata applicazione;
@@ -290,24 +294,23 @@ g) vigilanza sull’attività dei docenti;
 h) promozione e pianificazione, anche in collaborazione con il Consiglio di direzione, della
 formazione continua all’interno dell’istituto regionale come pure delle attività in favore dei
 genitori o dell’autorità parentale.
-3L’ispettore è coadiuvato nelle sue attività da un docente collaboratore di direzione a metà tempo.
-Collaboratore di direzione
-1Ogni istituto regionale di scuola speciale dispone di un docente collaboratore di
+4
+
+Vicedirettore e consiglio di direzione
+5
+1Il direttore è coadiuvato nelle sue attività da un vicedirettore e da due membri
 Art. 26
-direzione che assume i compiti stabiliti dall’Ufficio tenendo conto delle disposizioni previste dall’art.
-35 lett. b) ed e) della legge della scuola e di altre necessità.
-2Il docente collaboratore può completare il suo orario con un onere di insegnamento nelle scuole
-speciali.
+designati dal collegio dei docenti.
+2Per il resto sono applicabili le norme della legge della scuola del 1° febbraio 1990 e del relativo
+regolamento di applicazione.
 3Per l’incarico di collaboratore di direzione è richiesta un’esperienza di almeno quattro anni quale
 docente di scuola speciale.
 4L’incarico, su proposta dell’Ufficio, è ratificato dal Consiglio di Stato, ha durata biennale e può
 essere rinnovato.
-Consiglio di direzione
-1Il Consiglio di direzione è composto dall’ispettore, che lo presiede, dal collaboratore di
 Art. 27
-direzione e da almeno due membri designati dal collegio dei docenti.
-2I compiti sono definiti dall’Ufficio facendo riferimento alle disposizioni previste dall’art. 35 della
-legge della scuola e ad altre necessità.
+
+…6
+
 Collegio dei docenti
 1I docenti di un istituto formano il collegio dei docenti.
 Art. 28
@@ -323,19 +326,28 @@ modo da favorire la collaborazione tra i docenti, il contatto e la socializzazio
 sede scolastica.
 3Le autorità scolastiche comunali e le direzioni scolastiche cantonali collaborano con l’Ufficio per
 la sistemazione logistica delle classi di scuola speciale.
+
+2
+
+Nota marginale modificata dal R 12.7.2016; in vigore dal 15.7.2016 - BU 2016, 349.
+Art. modificato dal R 12.7.2016; in vigore dal 15.7.2016 - BU 2016, 349.
+4
+Nota marginale modificata dal R 12.7.2016; in vigore dal 15.7.2016 - BU 2016, 349.
+5
+Art. modificato dal R 12.7.2016; in vigore dal 15.7.2016 - BU 2016, 349.
+6
+Art. abrogato dal R 12.7-2016; in vigore dal 15.7.2016 - BU 2016, 349.
+3
+
 C. Disposizioni particolari per le scuole speciali private
 Ammissione e dimissione degli allievi
-
-5
-
 Art. 30
-
 Le ammissioni e le dimissioni degli allievi devono essere preavvisate dall’Ufficio.
-
 Direttore e docenti
-1Il direttore della scuola speciale deve disporre degli stessi requisiti e assumere gli
+1Il direttore della scuola speciale privata deve disporre degli stessi requisiti e assumere
 Art. 31
-stessi compiti previsti per l’ispettore delle scuole speciali.
+7
+gli stessi compiti previsti per il direttore dell’istituto della scuola speciale pubblica.
 2I docenti e i professionisti qualificati sono assunti dalla scuola speciale previo esame degli atti di
 concorso da parte dell’Ufficio.
 3Ai docenti e a professionisti qualificati si applicano i requisiti e i compiti previsti per i
@@ -386,18 +398,21 @@ Compiti degli operatori del Servizio
 Art. 37
 Gli operatori:
 a) collaborano con il caposervizio nella valutazione dei bambini;
-b) preparano un programma di intervento e applicano i necessari provvedimenti ai bambini loro
-assegnati;
-c) mantengono una documentazione aggiornata relativa ai documenti del bambino, agli
-interventi eseguiti e al programma di attività;
+7
 
-6
+Cpv. modificato dal R 12.7.2016; in vigore dal 15.7.2016 - BU 2016, 349.
 
+b)
+c)
 d)
 e)
 f)
 g)
 
+preparano un programma di intervento e applicano i necessari provvedimenti ai bambini loro
+assegnati;
+mantengono una documentazione aggiornata relativa ai documenti del bambino, agli
+interventi eseguiti e al programma di attività;
 collaborano con l’autorità parentale quali partner attivi nella definizione del progetto
 individualizzato, degli obiettivi di intervento, delle risorse e dei bisogni necessari;
 redigono un rapporto con gli obiettivi del progetto pedagogico individualizzato all’inizio e uno
@@ -455,12 +470,12 @@ sanità e della socialità che si occupano della stipulazione formale dei contra
 2Per analogia le modalità e le procedure per la determinazione del contributo globale, sono
 stabilite dagli art. 13 e 13a della legge sull’integrazione sociale e professionale degli invalidi del 14
 marzo 1979 e dal relativo regolamento di applicazione.
-3La quota parte dei costi di cui al cpv. 1 viene ripartita annualmente fra i due dipartimenti
+
+3La quota parte dei costi
+
+di cui al cpv. 1 viene ripartita annualmente fra i due dipartimenti
 interessati, sulla base di un calcolo analitico.
 Finanziamento degli investimenti
-
-7
-
 delle scuole speciali private
 1La modalità e le procedure per il finanziamento degli investimenti sono stabilite dagli
 Art. 45
@@ -478,5 +493,3 @@ Art. 46
 agosto 2012.
 
 Pubblicato nel BU 2012, 284.
-
-8
