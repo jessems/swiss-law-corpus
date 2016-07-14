@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Ordonnance de l'OFAG du 12 juin 2013 sur les catalogues et les listes de variétés végétales utilisées à des fins agricoles (Ordonnance sur les variétés)"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-417-20150701-fr-pdf-a.pdf"
+version: "2016-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20160715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-417-20160715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFAG
 sur les catalogues et les listes de variétés végétales utilisées
 à des fins agricoles
 (Ordonnance sur les variétés)
-du 12 juin 2013 (Etat le 1er juillet 2015)
+du 12 juin 2013 (Etat le 15 juillet 2016)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu les art. 4, al. 3, et 9, al. 3, de l’ordonnance du 7 décembre 1998 sur le matériel
@@ -33,11 +33,11 @@ Annexe
 a. Variétés de céréales
 1. dont la production, la certification et la commercialisation Annexe 1, liste A
 des semences en tant que matériel certifié sont autorisées
-2. dont la production et la certification des semences,
+2. dont la production et la certification des semences, mais
 Annexe 1, liste B
-mais non leur commercialisation, sont autorisées
-b. Variétés de pommes de terre dont la certification et
-la commercialisation des plants en tant que matériel certifié
+non leur commercialisation, sont autorisées
+b. Variétés de pommes de terre dont la certification et la
+commercialisation des plants en tant que matériel certifié
 sont autorisées
 
 Annexe 2
@@ -47,17 +47,20 @@ Annexe 3
 commercialisation des semences en tant que matériel certifié
 sont autorisées
 d. Variétés de plantes oléagineuses et à fibres dont la
-certifi-cation et la commercialisation des semences en tant
+certification et la commercialisation des semences en tant
 que matériel certifié sont autorisées
 
 Annexe 4
 
-Annexe 5
 e. Variétés de betteraves dont la certification et la
-commercialisation des semences en tant que matériel certifié
-sont autorisées
-f. Variétés de légumes dont la certification et la commercialisation des semences en tant que matériel certifié et
-que matériel standard sont autorisées
+commercialisation des semences en tant que matériel
+certifié sont autorisées
+
+Annexe 5
+
+f. Variétés de légumes dont la certification et la
+commercialisation des semences en tant que matériel
+certifié et que matériel standard sont autorisées
 
 Annexe 6
 
@@ -75,29 +78,29 @@ Catalogue / liste
 
 Annexe
 
-g. Variétés de fruits dont la certification et la
-commercialisation du matériel de multiplication en tant
-que matériel certifié sont autorisées
-
-Annexe 7
-
+g. Variétés de fruits dont la certification et la commercialisation Annexe 7
+du matériel de multiplication en tant que matériel certifié sont
+autorisées
 h. Variétés de cépages
-1. dont la certification et la commercialisation du matériel de Annexe 8, liste A
-multiplication en tant que matériel certifié sont autorisées
-2. dont la production et la commercialisation du matériel de Annexe 8, liste B
-multiplication en tant que matériel standard sont autorisées
-i. Variétés qui ont été supprimées du catalogue, mais dont
-la commercialisation des semences est encore autorisée
-jusqu’à la date indiquée
+1. dont la certification et la commercialisation du matériel
+de multiplication en tant que matériel certifié sont
+autorisées
+2. dont la production et la commercialisation du matériel
+de multiplication en tant que matériel standard sont
+autorisées
 
+Annexe 8, liste A
+Annexe 8, liste B
+
+i. Variétés qui ont été supprimées du catalogue, mais dont la
 Annexe 9
-
+commercialisation des semences est encore autorisée jusqu’à
+la date indiquée
 j. Responsables de la sélection conservatrice des variétés
 visées aux annexes 1 à 6
+Art. 2
 
 Annexe 10
-
-Art. 2
 
 Abrogation du droit en vigueur
 
@@ -130,8 +133,8 @@ Annexe 14
 
 Catalogue des variétés de céréales
 Liste A:
-Variétés dont la production, la certification et la commercialisation
-des semences en tant que matériel certifié sont autorisées
+Variétés dont la production, la certification et la commercialisation des
+semences en tant que matériel certifié sont autorisées
 Dénomination
 de la variété
 
@@ -143,36 +146,31 @@ sélection conservatrice
 
 1. Avoine/Avena sativa L.
 Ebène
-President
 
 1990
-2003
 
-Avoine à grain noir, forme de printemps 134
-Avoine à grain blanc, forme de printemps 156
+Avoine à grain noir, forme de printemps
+
+134
 
 2. Orge/Hordeum vulgare L.
 Estérel
 Eunova
-Jasmin
 Landi
 Plaisant
 
 1997
 2001
-1996
 1997
 1993
 
 Forme d’automne, 6 rangs
 Forme de printemps, 2 rangs
-Forme d’automne, 2 rangs
 Forme d’automne, 6 rangs
 Forme d’automne, 6 rangs
 
 131
 154
-120
 150
 54
 
@@ -196,14 +194,15 @@ Arolla
 Ataro
 Balmi
 Bardan
+Baretta
 Camadra
 Cambrena
 Campanin
+Campello
 Campioni
 Caral
 Carasso
 Caroti
-Casana
 Cassia
 Cervino
 Chaumont
@@ -221,14 +220,15 @@ CH Camedo
 2004
 1994
 2014
+2016
 2012
 2009
 2010
+2016
 2011
 2014
 2005
 2010
-2006
 2007
 2011
 2012
@@ -245,14 +245,15 @@ Forme d’automne
 Forme d’automne
 Forme de printemps
 Forme d’automne
-Forme de printemps
 Forme d’automne
 Forme de printemps
 Forme d’automne
 Forme de printemps
-Forme de printemps
+Forme d’automne
 Forme d’automne
 Forme de printemps
+Forme de printemps
+Forme d’automne
 Forme d’automne
 Forme de printemps
 Forme d’automne
@@ -267,6 +268,8 @@ Forme d’automne
 41
 41
 56
+41
+41
 41
 41
 41
@@ -276,15 +279,15 @@ Forme d’automne
 41
 41
 266
-41
 56
 41
 41
 41
 41
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015, en vigueur depuis le
-1er juil. 2015 (RO 2015 1765).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015 (RO 2015 1765). Mise à
+jour selon le ch. I de l’O de l’OFAG du 24 juin 2016, en vigueur depuis le 15 juil. 2016
+(RO 2016 2359).
 
 3
 
@@ -315,14 +318,15 @@ Corbetta
 Delloro
 Digana
 Fiorina
-Fluela
 Forel
 Galaxie
 Greina
 Hanswin
 Harry
 Jazzi
+Lagalp
 Lambro
+Lamotta
 Laurin
 Levis
 Logia
@@ -334,6 +338,7 @@ Mayen
 Moiry
 Molera
 Molinera
+Montalbano
 Montalto
 Montdor
 Muretto
@@ -342,7 +347,7 @@ Nadro
 Nendaz
 Orsino
 Orzival
-Pegassos
+Paradisin
 Piotta
 Pizol
 Pizza
@@ -350,13 +355,11 @@ Poesie
 Pollux
 Prosa
 Rigi
+Royal
 Runal
 Scaletta
 Scaro
 Segor
-Sella
-Sertori
-Siala
 
 2008
 2007
@@ -372,14 +375,15 @@ Siala
 2007
 2011
 2001
-2006
 2007
 1991
 1994
 2013
 2014
 2011
+2016
 2013
+2016
 2006
 1997
 2006
@@ -391,6 +395,7 @@ Siala
 2013
 1997
 2010
+2016
 2014
 2015
 2007
@@ -399,7 +404,7 @@ Siala
 2014
 1997
 2010
-1998
+2016
 2004
 1997
 2013
@@ -407,13 +412,11 @@ Siala
 2004
 2011
 2004
+2016
 1995
 2005
 2006
 2003
-2007
-2009
-2005
 
 41
 41
@@ -430,11 +433,12 @@ Siala
 41
 41
 41
-41
 116
 41
 41
 61
+41
+41
 41
 41
 56
@@ -456,20 +460,19 @@ Siala
 41
 41
 41
-121
-41
-41
-56
-56
-56
 41
 41
 41
 41
 56
+56
+56
 41
 41
+56
 41
+41
+56
 41
 
 4
@@ -490,11 +493,12 @@ Forme de printemps
 Forme de printemps
 Forme d’automne
 Forme d’automne
-Forme d’automne
 Forme de printemps
 Forme d’automne
 Forme d’automne
 Forme d’automne
+Forme d’automne
+Forme de printemps
 Forme de printemps
 Forme d’automne
 Forme d’automne
@@ -511,15 +515,6 @@ Forme d’automne
 Forme d’automne
 Forme d’automne
 Forme d’automne
-Forme de printemps
-Forme d’automne
-Forme d’automne
-Forme d’automne
-Forme d’automne
-Forme d’automne
-Forme de printemps
-Forme d’automne
-Forme d’automne
 Forme d’automne
 Forme de printemps
 Forme d’automne
@@ -528,6 +523,14 @@ Forme d’automne
 Forme d’automne
 Forme d’automne
 Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme d’automne
 Forme d’automne
 Forme d’automne
 
@@ -544,6 +547,9 @@ ment
 Responsable de la
 sélection conservatrice
 
+Sella
+Sertori
+Siala
 Simano
 Soliat
 Stanga
@@ -553,17 +559,18 @@ Taneda
 Tanelin
 Tengri
 Terri
-Terza
 Tirone
 Titlis
 Togano
 Toronit
-Trovat
 Vanilnoir
 Vully
 Wiwa
 Zinal
 
+2007
+2009
+2005
 2011
 2010
 2011
@@ -573,12 +580,10 @@ Zinal
 2011
 2007
 2010
-1996
 2002
 1996
 2004
 1996
-2008
 2014
 2012
 2005
@@ -591,9 +596,10 @@ Zinal
 41
 41
 41
+41
+41
+41
 56
-41
-41
 41
 41
 41
@@ -604,19 +610,20 @@ Zinal
 56
 41
 
-Forme d’automne
-Forme de printemps
-Forme de printemps
-Forme d’automne
-Forme d’automne
-Forme d’automne
-Forme d’automne
-Forme d’automne
 Forme de printemps
 Forme d’automne
 Forme d’automne
 Forme d’automne
 Forme de printemps
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
 Forme de printemps
 Forme de printemps
 Forme d’automne
@@ -629,8 +636,8 @@ Alkor
 2002
 Hubel
 1992
-1990
 Lueg
+1990
 Oberkulmer Rotkorn 1948
 Ostro
 1978
@@ -660,7 +667,6 @@ Dorena
 Larossa
 Prader
 Sandro
-Timbo
 Trado
 Trialdo
 Tridel
@@ -673,7 +679,6 @@ Villars
 1997
 1992
 1998
-1998
 2011
 1994
 2013
@@ -684,23 +689,10 @@ Forme d’automne
 Forme d’automne
 Forme d’automne
 Forme de printemps
-Forme d’automne
 Forme alternative
 Forme d’automne
 Forme d’automne
 Forme de printemps
-
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
 
 Dénomination
 de la variété
@@ -714,32 +706,44 @@ Région
 Précocité
 d’examen**
 
-M.G.
-M.E.
-M.G./M.E.
-
-N
-N
-N
-
 Responsable de la
 sélection conservatrice
 
+M.G./M.E.
+M.G.
+M.E.
+
+N
+N
+N
+
+41
+41
+41
+
 7. Maïs/Zea mays L.
-Banguy
-
-1996
-
 Ceresia
+Delcampo
+Delizia
 
 2011
+2011
+2009
 
-mi-tardive
-mi-précoce
-mi-précoce
-
-132
 41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+
+mi-précoce
+mi-tardive
+précoce
 
 5
 
@@ -762,12 +766,9 @@ d’examen**
 Responsable de la
 sélection conservatrice
 
-Delcampo
-Delizia
 Farmgold
 Fox
 Gottardo KWS
-Maeva
 Poya
 Pralinia
 Quattro
@@ -775,12 +776,9 @@ Stuard
 Suvitan
 Tiago
 
-2011
-2009
 2012
 2013
 2014
-2006
 2010
 2008
 2015
@@ -790,13 +788,10 @@ Tiago
 
 M.G.
 M.E.
-M.G.
-M.E.
 M.G./M.E.
 M.E.
 M.E.
 M.E.
-M.E.
 M.G.
 M.G.
 M.E.
@@ -810,16 +805,10 @@ N
 N
 N
 N
-N
-N
-N
 
-41
-41
 255
 41
 78
-41
 41
 41
 41
@@ -835,9 +824,6 @@ M.E.:
 N:
 S:
 
-mi-tardive
-précoce
-précoce
 précoce
 précoce
 précoce
@@ -854,8 +840,8 @@ aptitude à la culture principale testée au nord des Alpes
 aptitude à la culture principale testée au sud des Alpes
 
 Liste B:
-Variétés dont la production et la certification des semences,
-mais non leur commercialisation, sont autorisées
+Variétés dont la production et la certification des semences, mais non
+leur commercialisation, sont autorisées
 Dénomination de la variété
 
 Enregistrement
@@ -866,47 +852,15 @@ Responsable de la
 sélection conservatrice
 
 Forme de printemps
-Forme de printemps
-Forme de printemps
-Forme de printemps
-Forme de printemps
 
 41
-41
-41
-41
-41
 
-Forme de printemps
-Forme de printemps
-Forme de printemps
-
-41
-41
-41
-
-1. Blé tendre (blé)/Triticum aestivum L.
-Cornera
-Quantum
-Turelli
-Toretta
-Valbona
-
-2006
-1998
-2006
-2008
-2007
-
+1. …
 2. Triticale/X Triticosecale Wittm.
-Abaco
-Activo
 Vidor
 
 6
 
-1998
-1998
 2007
 
 916.151.6
@@ -982,15 +936,12 @@ Pizza
 2013
 Prato
 1986
-Reda
-1976
 
 mi-tardive à tardive
 mi-tardive à tardive
 mi-tardive à tardive
 mi-tardive à tardive
 mi-tardive à tardive
-précoce à mi-précoce
 
 Fétuque élevée/Festuca arundinacea Schreber
 Barolex
@@ -1006,7 +957,6 @@ Otaria
 116
 116
 192
-162
 162
 262
 162
@@ -1039,8 +989,9 @@ Tetrax
 162
 162
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015, en vigueur depuis le
-1er juil. 2015 (RO 2015 1765).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015 (RO 2015 1765). Mise à
+jour selon le ch. I de l’O de l’OFAG du 24 juin 2016, en vigueur depuis le 15 juil. 2016
+(RO 2016 2359).
 
 916.151.6
 
@@ -1064,45 +1015,42 @@ Felovia
 Ray-grass d’Italie/Ray-Grass Westerwold/Lolium multiflorum Lam.
 Ray-grass d’Italie:
 Alces
-Axis
 Caribu
-Ellire
 Elvis
 Gemini
 Lipurus
 Meribel
 Midas
 Morunga
+Numida
 Oryx
 Rabiosa
-Rangifer
+Xanthia
 Zebra
 Zebu
 
 2000
-1990
 2005
-1985
 2012
 2000
 1995
 1995
 2011
 2010
+2016
 2000
 2015
-2000
+2016
 2011
 2000
 
-162
-162
 162
 162
 263
 202
 162
 202
+162
 162
 162
 162
@@ -1139,31 +1087,25 @@ Arara
 Arcturus
 2013
 précoce
-précoce
 Arolus
 2007
+précoce
+précoce
 Artesia
 2006
-précoce
-Arvella
-2001
-précoce
-précoce
 Arvicola
 1996
+précoce
 Calibra
 2001
 tardive
+précoce
 Lacerta
 1996
-précoce
-2001
-précoce
 Lipresso
-Premium
 2001
-tardive
-Proton
+précoce
+Premium
 2001
 tardive
 précoce
@@ -1190,12 +1132,10 @@ tardive
 162
 162
 162
-162
 192
 162
 182
 21
-192
 162
 162
 162
@@ -1205,10 +1145,19 @@ tardive
 Ray-grass hybride/Lolium x boucheanum Kunth
 1995
 Antilope
-Daboya
+Bobak
+2016
 2010
+Daboya
+Delicial
+2000
+Dorcas
+1995
 
 162
+162
+162
+116
 162
 
 9
@@ -1219,35 +1168,29 @@ Production agricole
 
 Dénomination de la variété Enregistrement
 
-Delicial
-Dorcas
 Ibex
 Leonis
 Marmota
 Ocadia
+Palio
 Palmata
-Redunca
 Rusa
 Sorex
 
 Remarques
 
 2000
-1995
-2000
 2005
 2001
 2010
+2016
 2011
-1995
 2000
 2011
 
 Responsable de la
 sélection conservatrice
 
-116
-162
 162
 162
 162
@@ -1258,10 +1201,10 @@ sélection conservatrice
 162
 
 Fléole des prés/Phleum pratense L.
-2005
 Anjo
-Comer
+2005
 1998
+Comer
 Moverdi
 2004
 
@@ -1315,8 +1258,8 @@ Elite II
 1980
 pour 1 seule coupe
 Tabor
-2001
 Winner
+2001
 
 219
 222
@@ -1324,20 +1267,29 @@ Winner
 
 Trèfle violet/Trifolium pratense L.
 1999
-Longue durée, tétraploïde
 Astur
 Carbo
 2010
-Longue durée, tétraploïde
+Columba
+2016
 Corvus
 1999
-Longue durée, diploïde
+Dafila
+2008
 
+162
+162
 162
 162
 162
 
 10
+
+Longue durée, tétraploïde
+Longue durée, tétraploïde
+Longue durée, diploïde
+Longue durée, diploïde
+Longue durée, diploïde
 
 916.151.6
 
@@ -1350,7 +1302,7 @@ Remarques
 Responsable de la
 sélection conservatrice
 
-Dafila
+Forelia
 Formica
 Fregata
 Larus
@@ -1358,13 +1310,16 @@ Lestris
 Maro
 Merula
 Merviot
+Milonia
 Milvus
 Monaco
 Pastor
 Pavo
+Pavona
+Semperina
 Tedi
 
-Longue durée, diploïde
+Longue durée, tétraploïde
 Longue durée, diploïde
 Longue durée, diploïde
 Longue durée, tétraploïde
@@ -1373,8 +1328,11 @@ Courte durée, tétraploïde
 Longue durée, diploïde
 Courte durée, diploïde
 Longue durée, diploïde
+Longue durée, diploïde
 Courte durée, diploïde
 Longue durée, diploïde
+Longue durée, diploïde
+Longue durée, tétraploïde
 Longue durée, diploïde
 Courte durée, tétraploïde
 
@@ -1386,6 +1344,9 @@ Courte durée, tétraploïde
 228
 162
 202
+162
+162
+162
 162
 162
 162
@@ -1414,7 +1375,7 @@ Feuilles petites à moyennes
 232
 234
 
-2008
+2016
 1993
 2008
 1999
@@ -1422,10 +1383,13 @@ Feuilles petites à moyennes
 1998
 2004
 1988
+2016
 1993
 2012
 2011
 2003
+2016
+2016
 1998
 
 Trèfle blanc/Trifolium repens L.
@@ -1676,8 +1640,7 @@ Prunus Jaspi Fereley
 Prunus St. Julien W 61
 Prunus St. Julien
 GF 655-2
-Prunus cerasifera
-Myrobolana
+Prunus cerasifera Myrobolana
 Prunus St. Julien A
 Prunus St. Julien
 Wangenheims
@@ -1726,8 +1689,8 @@ Boskoop
 Bielaar
 Braeburn
 Hillwell
-Braeburn
 MaririRed
+Braeburn
 Bramley’s Seedling
 Brettacher
 Champagner Reinette
@@ -1787,8 +1750,7 @@ Golden Orange
 Goldlane
 Reine des Reinettes
 Reine des Reinettes
-Goldreinette von
-Blenheim
+Goldreinette von Blenheim
 Goldstar
 Goro
 Grahams Jubiläumsapfel
@@ -2105,9 +2067,8 @@ Samba
 Schattenmorelle
 Schauenburger
 Schneiders Späte Knorpel
-Nordwunder
-Schneiders Späte
-Knorpelkirsche
+Schneiders Späte Knor- Nordwunder
+pelkirsche
 Skeena
 Somerset
 Star
@@ -2244,6 +2205,7 @@ Production agricole
 Annexe 88
 (art. 1, let. h)
 
+Liste des cépages
 Liste A:
 Variétés de cépages dont la certification et la commercialisation du
 matériel de multiplication en tant que matériel certifié sont autorisées
@@ -2304,8 +2266,9 @@ ENTAV 264
 762
 FR 78
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015, en vigueur depuis le
-1er juil. 2015 (RO 2015 1765).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015 (RO 2015 1765). Mise à
+jour selon le ch. I de l’O de l’OFAG du 24 juin 2016, en vigueur depuis le 15 juil. 2016
+(RO 2016 2359).
 
 916.151.6
 
@@ -2316,6 +2279,7 @@ Dénomination de la variété
 
 Amigne B
 Arvine B
+
 Carminoir N
 Chardonnay B
 
@@ -2328,6 +2292,11 @@ Synonyme/Remarques
 
 RAC 32
 RAC 22
+RAC 42
+RAC 43
+RAC 44
+RAC 45
+RAC 46
 
 Petite Arvine
 
@@ -2370,18 +2339,16 @@ RAC 9
 RAC 10
 RAC 23
 RAC 37
+
+Färbertraube/Gamay teinturier
+
 RAC 15
 
 Gewürztraminer RS
 RAC 25
-RMW 97-43
-Humagne blanc B
 
-Färbertraube/Gamay teinturier
-
-Roter Traminer/Savagnin rose aromatique/Traminer
-
-RAC 33
+Roter Traminer/Savagnin rose
+aromatique/Traminer
 
 25
 
@@ -2389,30 +2356,38 @@ RAC 33
 
 Dénomination de la variété
 
-Humagne rouge N
-Johanniter B
-
 Production agricole
 
 Clone
 
-RAC 38
-FR 340
+Synonyme/Remarques
 
+RMW 97-43
+Humagne blanc B
+Humagne rouge N
+IRAC 2060
+Johanniter B
 Mara N
-RAC 31
 Marsanne B
 Merlot N
 
 Müller-Thurgau B
 
+RAC 33
+RAC 38
+RAC 47
+
+FR 340
+RAC 31
 RAC 35
 RAC 36
 
 FR1
 FR2
 FR3
+RAC 48
 RMW 50/30
+
 FR 70
 RAC 28
 RAC 18
@@ -2428,15 +2403,11 @@ RMW Classic
 RMW M891
 RMW M903
 Pinotage N
+Räuschling B
 Rheinriesling B
-Savagnin blanc B
-Solaris B
 
 26
 
-Enregistrement provisoire conformément à
-l’art. 9, al. 6, de l’ordonnance du DEFR sur les
-plants de vigne (RS 916.151.3)
 Ermitage/Hermitage/Marsanne blanche
 
 ENTAV 181
@@ -2449,9 +2420,11 @@ Pinot blanc B
 
 Pinot gris G
 
-Synonyme/Remarques
+Enregistrement provisoire conformément à
+l’art. 9, al. 6, de l’ordonnance du DEFR sur les
+plants de vigne (RS 916.151.3)
 
-Rivaner
+Riesling x Sylvaner
 
 Weissburgunder/Weisser Burgunder/
 Pinot bianco
@@ -2461,13 +2434,10 @@ Spätburgunder/Clevner/Frühburgunder/Klevner/
 Pinot nero
 
 48C
+RAC 49
 FR 52
-Gm 239-25
-RAC 34
-FR 240-75
 
 Weisser Riesling
-Heida/Païen/Weisser Traminer
 
 916.151.6
 
@@ -2478,6 +2448,15 @@ Dénomination de la variété
 Clone
 
 Synonyme/Remarques
+
+Gm 239-25
+Savagnin blanc B
+Solaris B
+
+Heida/Païen/Weisser Traminer
+
+RAC 34
+FR 240-75
 
 Sylvaner B
 
@@ -2493,7 +2472,7 @@ Liste B:
 Variétés de cépages dont la production et la commercialisation du
 matériel de multiplication en tant que matériel standard sont autorisées
 Outre le matériel de multiplication des variétés suivantes, il est également permis de
-produire et de commercialiser le matériel de multiplication des greffons visés à la
+produire et de commercialiser le matériel de multiplication des greffons selon la
 liste A en tant que matériel standard:
 Dénomination de la variété
 
@@ -2528,12 +2507,6 @@ Dirju Campbell early N
 Dornfelder N
 Dunkelfelder N
 Durize N
-Early Campbell N
-Elbling B
-Excelsior B
-Ferdinand de Lesseps B
-Freisa N
-Freisamer B
 
 Synonyme
 
@@ -2543,18 +2516,18 @@ VB 91-26-17
 
 Gutedel Rot
 
-Freiburger
-
 27
 
 916.151.6
 
-Production agricole
-
 Dénomination de la variété
 
-Synonyme
-
+Early Campbell N
+Elbling B
+Excelsior B
+Ferdinand de Lesseps B
+Freisa N
+Freisamer B
 Gamay de Bouze N
 Gamay Fréaux N
 Gf Ga 48-12 N
@@ -2584,7 +2557,6 @@ Perle von Csaba B
 Pinotin N
 Pirovano 15 N
 Porza B
-Räuschling B
 Regent N
 Rèze B
 Riesling B
@@ -2605,11 +2577,15 @@ Viognier B
 Zalagyöngye B
 Zweigelt N
 
-Färbertraube/Gamay teinturier
-Färbertraube/Gamay teinturier
-
 28
 
+Production agricole
+
+Synonyme
+
+Freiburger
+Färbertraube/Gamay teinturier
+Färbertraube/Gamay teinturier
 Gwäss
 
 Blauer Lemberger/Blaufränkisch/Lemberger
@@ -2635,9 +2611,9 @@ O sur les variétés
 Annexe 99
 (art. 1, let. i)
 
-Variétés qui ont été supprimées du catalogue,
-mais dont la commercialisation des semences est encore autorisée
-jusqu’à la date indiquée
+Variétés qui ont été supprimées du catalogue, mais dont
+la commercialisation des semences est encore autorisée jusqu’à
+la date indiquée
 Dénomination de la variété
 
 Commercialisable jusqu’au
@@ -2647,20 +2623,32 @@ Expander
 
 30 juin 2017
 
+Blé tendre (blé)/Triticum aestivum L.
+Casana
+Fluela
+Terza
+
+30 juin 2018
+30 juin 2018
+30 juin 2018
+
 Maïs /Zea mays L.
 Cecilia
+Maeva
 
 30 juin 2017
+30 juin 2018
 
 Dactyle/Dactylis glomerata L.
-Barexcel
+Reda
 
-30 juin 2016
+30 juin 2018
 
 9
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015, en vigueur depuis le
-1er juil. 2015 (RO 2015 1765).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015 (RO 2015 1765). Mise à
+jour selon le ch. I de l’O de l’OFAG du 24 juin 2016, en vigueur depuis le 15 juil. 2016
+(RO 2016 2359).
 
 29
 
@@ -2668,7 +2656,7 @@ Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015, en vigueur d
 
 Production agricole
 
-Annexe 10
+Annexe 1010
 (art. 1, let. j)
 
 Responsables de la sélection conservatrice des variétés visées
@@ -2705,7 +2693,7 @@ Betrieb Realta, Rothenbrunnen, CH
 Böhm Nordkartoffel, Böhlendorf, DE
 Bretagne Plants, Hanvec, FR
 C. Meijer B.V., ZG Kruiningen, NL
-Innoseeds BV, Vlijmen, NL
+DLF B.V., Dijkwelsestraat 70, 4421 AS Kapelle, NL
 Ciba Geigy Semences S.A., Rueil-Malmaison Cedex, FR
 Ciba-Geigy AG, Basel, CH
 Coop de Pau, Lescar, FR
@@ -2744,9 +2732,6 @@ Novartis Seeds SA, Saint Sauveur, FR
 Novartis Seeds SA, Lombez, FR
 Offereins H., Norg, NL
 PBI, UK-Cambridge CB2 ZLQ, GB
-Petersen P. H. (Inst. Asmus Sören Petersen), Lundsgaard, DE
-Pflanzenzucht Saka GbR, Hamburg, DE
-Pioneer Genetique SARL, Oucques, FR
 
 54
 55
@@ -2773,11 +2758,12 @@ Pioneer Genetique SARL, Oucques, FR
 95
 97
 101
-102
-103
-106
+10
 
 30
+
+Mise à jour selon le ch. I de l’O de l’OFAG du 24 juin 2016, en vigueur depuis le
+15 juil. 2016 (RO 2016 2359).
 
 O sur les variétés
 
@@ -2785,6 +2771,9 @@ No
 
 Responsable de la sélection conservatrice
 
+102
+103
+106
 107
 108
 110
@@ -2839,10 +2828,10 @@ Responsable de la sélection conservatrice
 176
 177
 178
-179
-180
-181
 
+Petersen P. H. (Inst. Asmus Sören Petersen), Lundsgaard, DE
+Pflanzenzucht Saka GbR, Hamburg, DE
+Pioneer Genetique SARL, Oucques, FR
 Pioneer Hi-Bred, Freiburg Munzingen, DE
 Pioneer Hi-Bred International, Des Moines, IA, US
 Poznanska Hodowla Roslin PP, Tulce, PL
@@ -2897,9 +2886,6 @@ Syngenta Seeds AB, Landskrona, SE
 Dairyland Seed Co, Sloughhouse, CA, US
 IG Saatzucht GmbH & Co KG, Biendorf, DE
 IG Saatzucht GmbH & Co KG, Bocksee, DE
-Advanta France, Nerac, FR
-Van der Have France S.A.R.L., Lectoure, FR
-ZNRO, PL
 
 916.151.6
 
@@ -2913,6 +2899,9 @@ No
 
 Responsable de la sélection conservatrice
 
+179
+180
+181
 182
 183
 184
@@ -2967,10 +2956,10 @@ Responsable de la sélection conservatrice
 234
 235
 236
-237
-238
-239
 
+Advanta France, Nerac, FR
+Van der Have France S.A.R.L., Lectoure, FR
+ZNRO, PL
 Euro Grass Breeding, Lippstadt, DE
 OSEVA, CZ
 Saatzucht Steinach GmbH, Steinach, DE
@@ -2981,7 +2970,7 @@ Grasslands Research Centre, Palmerston North, NZ
 Ministère de l’Agriculture – INRA, Paris Cedex 07, FR
 Pyne Gould, NZ
 IGER/AFRC, UK-Dyfed SY23 3EB, GB
-DLF-Trifolium A/S, Store Heddinge, DK
+DLF Seeds A/S, 4660 Store Heddinge, DK
 Barenbrug Holland B.V., ZG Oosterhout (Gld), NL
 Advanta Seeds B.V., Rilland, NL
 Brasov, RO
@@ -3025,9 +3014,6 @@ Szarvas Research Institute, Szarvas, HU
 Agrogen, Troubsko, CZ
 Saatzucht M. Herz, DE
 CFIAHPD, CA
-Asgrow Seed Co., Kalamazoo, Michigan, US
-Dekalb France C/O RAGT, Rodez Cedex 9, FR
-RAPS GbR, Grundhof, DE
 
 32
 
@@ -3037,6 +3023,9 @@ No
 
 Responsable de la sélection conservatrice
 
+237
+238
+239
 240
 241
 242
@@ -3058,6 +3047,9 @@ Responsable de la sélection conservatrice
 267
 271
 
+Asgrow Seed Co., Kalamazoo, Michigan, US
+Dekalb France C/O RAGT, Rodez Cedex 9, FR
+RAPS GbR, Grundhof, DE
 CPB Twyford Ltd., Royston, Hertfordshire, GB
 Saatzucht Bauer GmbH & Co. KG, Niedertraubling, DE
 Nordsaat Saatzuchtgesellschaft mbH, Gudow-Segrahn, DE
