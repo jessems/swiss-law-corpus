@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.132"
 title: "Promotionsordnung für das Langzeitgymnasium der Kantonsschule Menzingen"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.132/versions/1441/show_as_json"
+version: "2016-07-16"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.132/versions/1555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21586"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Promotionsordnung für das Langzeitgymnasium der Kantonsschule Menzingen
 
 (PO LZG KSM)
 
-Vom 26. März 2015 (Stand 1. August 2015)
+Vom 26. März 2015 (Stand 16. Juli 2016)
 
 Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
 
@@ -121,7 +121,7 @@ beschliesst:
 <sup>1</sup> Die Promotionsfächer sind:
 
 - a) 1. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geografie, Mathematik, Biologie, Bildnerisches Gestalten, Musik, Religionskunde (2. Semester);
-- b) 2. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geografie, Mathematik, Chemie (1. Semester), Physik (2. Semester), Bildnerisches Gestalten, Musik, Naturwissenschaftliches Praktikum, Sprachwelten (1. Semester), geistes- und sozialwissenschaftliches Propädeutikum (2. Semester), Religionskunde (1. Semester);
+- b) \* 2. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geografie, Mathematik, Chemie (1. Semester), Physik (2. Semester), Bildnerisches Gestalten, Musik, Naturwissenschaftliches Praktikum, Sprachwelten (ein Semester), Religionskunde (1. Semester);
 - c) 3. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Basissprache Latein oder Italienisch), Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
 - d) 4. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Italienisch oder Latein), Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
 - e) 5. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Italienisch oder Latein), Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach;
@@ -178,12 +178,14 @@ GS 2015/026
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 26.03.2015 | 01.08.2015 | Erlass | Erstfassung | GS 2015/026 |
+| 06.06.2016 | 16.07.2016 | § 10 Abs. 1, b) | geändert | GS 2016/024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.03.2015 | 01.08.2015 | Erstfassung | GS 2015/026 |
+| § 10 Abs. 1, b) | 06.06.2016 | 16.07.2016 | geändert | GS 2016/024 |
 
 [^1]: BGS 414.11
 [^2]: BGS 412.114
