@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.717"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern in sozialen und gesellschaftlichen Bereichen an das Kantonale Sozialamt"
 lang: "de"
-version: "2014-06-06"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.717/versions/1351/show_as_json"
+version: "2016-07-16"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.717/versions/1556/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern in sozialen und gesellschaftlichen Bereichen an das Kantonale Sozialamt \*
 
-Vom 27. Juni 2011 (Stand 6. Juni 2014)
+Vom 27. Juni 2011 (Stand 16. Juli 2016)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -23,7 +23,7 @@ verfügt:
 
 ###### Ziff. 1
 
-<sup>1</sup> Der Leiterin oder dem Leiter des kantonalen Sozialamtes wird gestützt auf § 9 Abs. 4 der Verordnung über die Zeichnungs- und Anweisungsberechtigung vom 20. November 2007[^4] und dem Verzeichnis der Anweisungsberechtigten inklusive Stellvertretungen gemäss § 40 Abs. 2 des Finanzhaushaltgesetzes vom 31. August 2006[^5] die Entscheidungsbefugnis übertragen, eine befristete individuelle Kostenübernahmegarantie für Beiträge an einen Aufenthalt in einer sozialen Einrichtung bis zu einer Summe von Fr. 50’000.– pro Jahr zu gewähren.
+<sup>1</sup> Der Leiterin oder dem Leiter des kantonalen Sozialamtes wird gestützt auf § 9 Abs. 4 der Verordnung über die Zeichnungs- und Anweisungsberechtigung vom 20. November 2007[^4] und das Verzeichnis der Anweisungsberechtigten inklusive Stellvertretungen gemäss § 40 Abs. 2 des Finanzhaushaltgesetzes vom 31. August 2006[^5] die Entscheidungsbefugnis übertragen, eine befristete individuelle Kostenübernahmegarantie für Beiträge an einen Aufenthalt in einer sozialen Einrichtung bis zu einer Summe von Fr. 150’000.– pro Kostengutsprache zu gewähren. Bei verspätet eingereichten Gesuchen entscheidet die Direktionsvorsteherin oder der Direktionsvorsteher. \*
 
 ###### Ziff. 2
 
@@ -58,6 +58,7 @@ GS 31, 215
 | 06.06.2014 | 06.06.2014 | Ziff. 3 Abs. 1, c) | eingefügt | GS 2014/038 |
 | 06.06.2014 | 06.06.2014 | Ziff. 3 Abs. 1, d) | eingefügt | GS 2014/038 |
 | 06.06.2014 | 06.06.2014 | Ziff. 4 | eingefügt | GS 2014/038 |
+| 07.07.2016 | 16.07.2016 | Ziff. 1 Abs. 1 | geändert | GS 2016/025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -66,6 +67,7 @@ GS 31, 215
 | Erlass | 27.06.2011 | 01.08.2011 | Erstfassung | GS 31, 215 |
 | Erlasstitel | 06.06.2014 | 06.06.2014 | geändert | GS 2014/038 |
 | Ingress | 06.06.2014 | 06.06.2014 | geändert | GS 2014/038 |
+| Ziff. 1 Abs. 1 | 07.07.2016 | 16.07.2016 | geändert | GS 2016/025 |
 | Ziff. 2 Abs. 1 | 06.09.2013 | 01.10.2013 | geändert | GS 2013/056 |
 | Ziff. 3 Abs. 1 | 06.06.2014 | 06.06.2014 | geändert | GS 2014/038 |
 | Ziff. 3 Abs. 1, a) | 06.06.2014 | 06.06.2014 | eingefügt | GS 2014/038 |
