@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.132"
 title: "Promotionsordnung für das Langzeitgymnasium der Kantonsschule Menzingen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/119074/de"
+version: "2016-07-16"
+source: "https://www.lexfind.ch/tolv/119077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21586"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Promotionsordnung für das Langzeitgymnasium der
 Kantonsschule Menzingen
 (PO LZG KSM)
-Vom 26. März 2015 (Stand 1. August 2015)
+Vom 26. März 2015 (Stand 16. Juli 2016)
 
 Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
 gestützt auf § 4 Abs. 4 Bst. c des Gesetzes über die kantonalen Schulen vom
@@ -142,8 +142,8 @@ Promotionsfächer
 Die Promotionsfächer sind:
 a) 1. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geografie,
 Mathematik, Biologie, Bildnerisches Gestalten, Musik, Religionskunde (2. Semester);
-b) 2. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geografie,
-Mathematik, Chemie (1. Semester), Physik (2. Semester), Bildnerisches Gestalten, Musik, Naturwissenschaftliches Praktikum, Sprachwelten (1. Semester), geistes- und sozialwissenschaftliches Propädeutikum (2. Semester), Religionskunde (1. Semester);
+b) * 2. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geografie,
+Mathematik, Chemie (1. Semester), Physik (2. Semester), Bildnerisches Gestalten, Musik, Naturwissenschaftliches Praktikum, Sprachwelten (ein Semester), Religionskunde (1. Semester);
 c) 3. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Basissprache Latein oder Italienisch),
 Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
 d) 4. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Italienisch oder Latein), Geschichte,
@@ -193,8 +193,7 @@ Freiwillige Repetition
 1
 Die Schülerinnen und Schüler können beim zuständigen Schulleitungsmitglied einen Antrag auf freiwillige Repetition stellen.
 2
-Bei einer freiwilligen Repetition besteht kein Anspruch auf die
-Neuführung eines bisher besuchten Fachs.
+Bei einer freiwilligen Repetition besteht kein Anspruch auf die Neuführung eines bisher besuchten Fachs.
 
 5
 
@@ -229,18 +228,24 @@ BGS 412.114
 Änderungstabelle - Nach Beschluss
 Beschluss
 26.03.2015
+06.06.2016
 
 Inkrafttreten
 01.08.2015
+16.07.2016
 
 Element
 Erlass
+§ 10 Abs. 1,
+b)
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2015/026
+GS 2016/024
 
 7
 
@@ -249,17 +254,22 @@ GS 2015/026
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 10 Abs. 1, b)
 
 8
 
 Beschluss
 26.03.2015
+06.06.2016
 
 Inkrafttreten
 01.08.2015
+16.07.2016
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2015/026
+GS 2016/024
