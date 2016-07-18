@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocollo del 26 giugno 1999 di emendamento della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l'armonizzazione dei regimi doganali (appendici)"
 lang: "it"
-version: "2013-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20131212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20131212-it-pdf-a.pdf"
+version: "2016-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20160719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20160719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dal Consiglio federale il 7 giugno 2004
 Ratificato con strumenti depositati dalla Svizzera il 26 giugno 2004
 Entrato in vigore per la Svizzera il 3 febbraio 2006
 
-(Stato 12 dicembre 2013)
+(Stato 19 luglio 2016)
 
 Le Parti contraenti della Convenzione internazionale per la semplificazione e
 l’armonizzazione dei regimi doganali (firmata a Kyoto il 18 maggio 19732 ed
@@ -60,10 +60,14 @@ modificata;
 
 deve dotare la dogana di procedure efficienti sostenute da metodi di controllo adeguati ed efficaci; e
 
+–
+
+consentirà di raggiungere un alto grado di semplificazione e armonizzazione
+dei regimi e delle pratiche doganali, il che rappresenta un obiettivo essenziale del Consiglio, e quindi contribuirà in misura rilevante a facilitare il commercio internazionale,
+
 RU 2007 2431
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RS 0.631.20
 
@@ -73,11 +77,8 @@ RS 0.631.20
 
 Ordinamento generale delle dogane
 
-–
-
-consentirà di raggiungere un alto grado di semplificazione e armonizzazione
-dei regimi e delle pratiche doganali, il che rappresenta un obiettivo essenziale del Consiglio, e quindi contribuirà in misura rilevante a facilitare il commercio internazionale,
 hanno convenuto quanto segue:
+
 Art. 1
 Il preambolo e gli articoli della Convenzione sono modificati secondo il testo contenuto nell’appendice I del presente protocollo.
 Art. 2
@@ -102,6 +103,8 @@ dopo che essa lo ha firmato senza riserva di ratifica o ha depositato il proprio
 Art. 4
 Una Parte contraente può, quando esprime il suo consenso a essere vincolata dal
 presente protocollo, accettare uno o più allegati specifici o capitoli degli allegati
+specifici contenuti nell’appendice III e notifica al segretario generale del Consiglio
+tale accettazione nonché le pratiche raccomandate per le quali formula riserve.
 
 3
 
@@ -114,8 +117,6 @@ Prot. di emendamento
 
 0.631.21
 
-specifici contenuti nell’appendice III e notifica al segretario generale del Consiglio
-tale accettazione nonché le pratiche raccomandate per le quali formula riserve.
 Art. 5
 Dopo l’entrata in vigore del presente protocollo, il segretario generale del Consiglio
 non accetta nessuno strumento di ratifica o di adesione alla Convenzione.
@@ -154,16 +155,17 @@ l’armonizzazione dei regimi doganali
 (modificata)
 
 Preambolo
-Le Parti contraenti della presente Convenzione elaborata sotto gli auspici del Consiglio di cooperazione doganale,
+Le Parti contraenti della presente Convenzione elaborata sotto gli auspici del
+Consiglio di cooperazione doganale,
 cercando di eliminare le divergenze tra i regimi e le pratiche doganali delle Parti
 contraenti, che possono ostacolare il commercio internazionale e gli altri scambi
-internazionali,
+internazionali;
 desiderando contribuire efficacemente allo sviluppo del commercio e degli scambi
 suddetti semplificando e armonizzando i regimi e le pratiche doganali e favorendo la
-cooperazione internazionale,
+cooperazione internazionale;
 osservando che i notevoli vantaggi derivanti dalla facilitazione del commercio
 internazionale si possono ottenere senza compromettere le norme appropriate in
-materia di controllo doganale,
+materia di controllo doganale;
 riconoscendo che tale obiettivo di semplificazione e armonizzazione si può realizzare applicando in particolare i principi seguenti:
 
 4
@@ -200,7 +202,7 @@ attuazione di norme internazionali pertinenti,
 
 –
 
-messa a disposizione delle parti interessate di procedure di revisione amministrativa e giudiziaria facilmente accessibili,
+messa a disposizione delle parti interessate di procedure di revisione amministrativa e giudiziaria facilmente accessibili;
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
@@ -263,6 +265,7 @@ facilitazioni nella misura del possibile.
 Art. 3
 Le disposizioni della presente Convenzione non precludono l’applicazione della
 legislazione nazionale per quanto riguarda i divieti o le restrizioni sulle merci soggette a controllo doganale.
+
 Struttura della Convenzione
 Art. 4
 1. La Convenzione comprende un corpo, un allegato generale e allegati specifici.
@@ -271,6 +274,7 @@ comprendono:
 (a) definizioni; e
 (b) norme, alcune delle quali, nell’allegato generale, sono norme transitorie.
 3. Ciascun allegato specifico contiene anche pratiche raccomandate.
+
 5
 
 6
@@ -316,14 +320,13 @@ capitoli e l’inclusione di nuovi capitoli nell’allegato generale, e
 specifici;
 (b) può decidere di modificare le pratiche raccomandate o di incorporare nuove
 pratiche raccomandate negli allegati specifici o nei loro capitoli conformemente all’articolo 16;
-
+(c) prende in considerazione l’attuazione delle disposizioni della presente Convenzione conformemente all’articolo 13, paragrafo 4;
 7
 
 0.631.21
 
 Ordinamento generale delle dogane
 
-(c) prende in considerazione l’attuazione delle disposizioni della presente Convenzione conformemente all’articolo 13, paragrafo 4;
 (d) rivede e aggiorna gli orientamenti;
 (e) esamina qualsiasi altra questione attinente alla presente Convenzione ad esso
 sottoposta;
@@ -359,14 +362,13 @@ all’interpretazione, all’applicazione o alla modifica del corpo e dell’all
 generale della Convenzione.
 (b) Per quanto riguarda questioni relative ad un allegato specifico o ad un capitolo di un allegato specifico già in vigore, soltanto le Parti contraenti che
 hanno accettato tale allegato specifico o capitolo hanno la facoltà di votare.
+(c) Ogni Parte contraente ha la facoltà di votare i progetti di nuovi allegati specifici o di nuovi capitoli di un allegato specifico.
 8
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
 
 0.631.21
-
-(c) Ogni Parte contraente ha la facoltà di votare i progetti di nuovi allegati specifici o di nuovi capitoli di un allegato specifico.
 
 Capitolo IV
 Parte contraente
@@ -392,6 +394,10 @@ inoltre informa il depositario di qualsiasi modifica sostanziale dell’ambito
 della sua competenza.
 (b) Un’unione doganale o economica che è Parte contraente della presente Convenzione esercita, per le questioni che rientrano nella sua sfera di competenza, i diritti e le responsabilità che la Convenzione conferisce ai membri di tale unione che sono Parti contraenti della presente Convenzione. In tal caso, i
 membri dell’unione non hanno la facoltà di esercitare individualmente i suddetti diritti, compreso il diritto di voto.
+Art. 9
+1. La Parte contraente che ratifica la presente Convenzione o vi aderisce è vincolata
+dagli emendamenti della Convenzione, compreso l’allegato generale, entrati in
+vigore alla data del deposito del suo strumento di ratifica o di adesione.
 
 9
 
@@ -399,16 +405,13 @@ membri dell’unione non hanno la facoltà di esercitare individualmente i sudde
 
 Ordinamento generale delle dogane
 
-Art. 9
-1. La Parte contraente che ratifica la presente Convenzione o vi aderisce è vincolata
-dagli emendamenti della Convenzione, compreso l’allegato generale, entrati in
-vigore alla data del deposito del suo strumento di ratifica o di adesione.
 2. La Parte contraente che accetta un allegato specifico o un capitolo di un allegato
 specifico è vincolata dagli emendamenti delle norme contenute in tale allegato
 specifico o capitolo entrati in vigore alla data in cui essa notifica la sua accettazione
 al depositario. La Parte contraente che accetta un allegato specifico o un capitolo di
 un allegato specifico è vincolata dagli emendamenti delle pratiche raccomandate ivi
 contenute, entrati in vigore alla data in cui essa notifica la sua accettazione al depositario, salvo se formula riserve su una o più di tali pratiche raccomandate conformemente all’articolo 12 della presente Convenzione.
+
 Applicazione della convenzione
 Art. 10
 1. Al momento della firma della presente Convenzione senza riserva di ratifica o del
@@ -423,13 +426,17 @@ territorio cesserà di applicare la Convenzione.
 Art. 11
 Per l’applicazione della presente Convenzione, un’unione doganale o economica che
 sia una Parte contraente notifica al segretario generale del Consiglio i territori di cui
-è costituita e tali territori devono essere considerati come un unico territorio.
+è costituita
+
 Accettazione delle disposizioni e delle riserve
 Art. 12
 1. Tutte le Parti contraenti sono vincolate dall’allegato generale.
 2. Una Parte contraente può accettare uno o più allegati specifici o uno o più dei
 capitoli in essi contenuti. La Parte contraente che accetta un allegato specifico o uno
 o più capitoli di un allegato specifico è vincolata da tutte le norme che vi figurano.
+La Parte contraente che accetta un allegato specifico o uno o più capitoli di un
+allegato specifico è vincolata da tutte le pratiche raccomandate che vi figurano, a
+meno che, al momento dell’accettazione o successivamente, essa notifichi al depositario la o le pratiche raccomandate per le quali formula riserve, indicando le divergenze tra le disposizioni della propria legislazione nazionale e quelle della o delle
 10
 
 Semplificazione e armonizzazione dei regimi doganali.
@@ -437,9 +444,6 @@ Prot. di emendamento
 
 0.631.21
 
-La Parte contraente che accetta un allegato specifico o uno o più capitoli di un
-allegato specifico è vincolata da tutte le pratiche raccomandate che vi figurano, a
-meno che, al momento dell’accettazione o successivamente, essa notifichi al depositario la o le pratiche raccomandate per le quali formula riserve, indicando le divergenze tra le disposizioni della propria legislazione nazionale e quelle della o delle
 pratiche raccomandate in questione. La Parte contraente che abbia espresso riserve
 può, in qualsiasi momento, scioglierle in tutto o in parte mediante notifica al depositario, indicando la data alla quale le riserve sono sciolte.
 3. Ogni Parte contraente vincolata da un allegato specifico o da uno o più capitoli di
@@ -449,6 +453,7 @@ ogni periodo di tre anni a decorrere dalla data di entrata in vigore per essa de
 presente Convenzione, notifica al segretario generale del Consiglio i risultati
 dell’esame specificando le disposizioni della propria legislazione nazionale che, a
 suo avviso, sono contrarie allo scioglimento delle riserve.
+
 Attuazione delle disposizioni
 Art. 13
 1. Ciascuna Parte contraente attua le norme dell’allegato generale e dello o degli
@@ -485,6 +490,7 @@ parti in causa al comitato di gestione, che la esamina e formula raccomandazioni
 la sua composizione.
 3. Le Parti contraenti in causa possono convenire preventivamente di accettare le
 raccomandazioni del comitato di gestione come vincolanti.
+
 Emendamenti della Convenzione
 Art. 15
 1. Il testo di ogni emendamento raccomandato alle Parti contraenti dal comitato di
@@ -539,9 +545,10 @@ Art. 16
 1. Fatta salva la procedura di emendamento di cui all’articolo 15 della presente
 Convenzione, il comitato di gestione conformemente all’articolo 6 può decidere di
 modificare qualsiasi pratica raccomandata o di inserire nuove pratiche raccomandate
-in qualsiasi allegato specifico o capitolo di un allegato specifico. Ogni Parte contraente è invitata dal segretario generale del Consiglio a partecipare alla discussione del
-comitato di gestione. Il testo dell’emendamento o della nuova pratica raccomandata
-così decisi viene comunicato dal segretario generale del Consiglio alle Parti contraenti e ai membri del Consiglio che non sono Parti contraenti della presente Convenzione.
+in qualsiasi allegato specifico o capitolo di un allegato specifico. Ogni Parte contraente è invitata dal segretario generale del Consiglio a partecipare alla discussione
+del comitato di gestione. Il testo dell’emendamento o della nuova pratica raccomandata così decisi viene comunicato dal segretario generale del Consiglio alle Parti
+contraenti e ai membri del Consiglio che non sono Parti contraenti della presente
+Convenzione.
 2. L’emendamento o l’inserimento di nuove pratiche raccomandate deciso ai sensi
 del paragrafo 1 del presente articolo entra in vigore sei mesi dopo che ne è stata data
 comunicazione dal segretario generale del Consiglio. Si presume che ogni Parte
@@ -643,10 +650,10 @@ conformi a tutti i soggetti di cui all’articolo 8, paragrafo 1 della presente 
 
 RS 0.120
 
-0.631.21
-
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
+
+0.631.21
 
 Appendice II
 
@@ -694,7 +701,9 @@ A. Informazioni di applicazione generale
 B. Informazioni specifiche
 C. Decisioni
 
-Capitolo 10 Ricorsi in materia doganale
+Capitolo 10
+
+Ricorsi in materia doganale
 A. Diritto di ricorso
 B. Forma e motivi del ricorso
 C. Esame del ricorso
@@ -724,11 +733,10 @@ nazionali e degli accordi internazionali.
 Capitolo 2
 Definizioni
 Ai fini degli allegati della presente Convenzione si intende:
-E1./F23.7
+E1./F237
 
-per «ricorso»: l’atto con cui una persona che si ritenga lesa da una
-decisione o omissione della dogana che la riguardi direttamente si
-rivolge ad un’autorità competente;
+per «ricorso»: l’atto con cui una persona che si ritenga lesa da una decisione o omissione della dogana che la riguardi direttamente si rivolge ad
+un’autorità competente;
 
 E2./F19.
 
@@ -738,19 +746,24 @@ dazi e tasse da riscuotere;
 E3./F4.
 
 per «controllo basato sulla revisione»: le misure con cui la dogana
-accerta l’accuratezza e l’autenticità delle dichiarazioni mediante l’esame dei pertinenti registri, documenti, sistemi di gestione e dati commerciali in possesso delle persone interessate;
+accerta l’accuratezza e l’autenticità delle dichiarazioni mediante l’esame
+dei pertinenti registri, documenti, sistemi di gestione e dati commerciali
+in possesso delle persone interessate;
 
 E4./F15.
 
 per «esame della dichiarazione di merci»: le operazioni effettuate dalla
-dogana per accertare la corretta compilazione della dichiarazione e
-verificare che i documenti giustificativi richiesti soddisfino ai requisiti
-previsti;
+dogana per accertare la corretta compilazione della dichiarazione e verificare che i documenti giustificativi richiesti soddisfino ai requisiti previsti;
 
 E5./F9.
 
 per «sdoganamento»: l’espletamento delle formalità doganali necessarie
 perché le merci possano essere immesse in consumo, esportate o vincolate ad un altro regime doganale;
+
+E6./F10.
+
+per «dogana»: il servizio statale competente per l’applicazione della
+normativa doganale e la riscossione dei dazi e tasse nonché per
 
 7
 
@@ -763,12 +776,7 @@ Prot. di emendamento
 
 0.631.21
 
-E6./F10.
-
-per «dogana»: il servizio statale competente per l’applicazione della
-normativa doganale e la riscossione dei dazi e tasse nonché per
 l’applicazione delle altre leggi e regolamentazioni in materia di importazione, esportazione, movimento o immagazzinamento delle merci;
-
 E7./F3.
 
 per «controllo doganale»: le misure prese dalla dogana per assicurare
@@ -782,26 +790,22 @@ soggette le merci all’entrata o all’uscita dal territorio doganale;
 E9./F16.
 
 per «formalità doganali»: tutte le operazioni che devono essere svolte
-dalle persone interessate e dalla dogana ai fini dell’osservanza del
-diritto doganale;
+dalle persone interessate e dalla dogana ai fini dell’osservanza del diritto
+doganale;
 
-E10./F18.
-
-per «normativa doganale»: le disposizioni legislative e regolamentari in
-materia di importazione, esportazione, movimento o immagazzinamento delle merci, la cui applicazione spetta specificamente alla dogana, e
-le regolamentazioni da questa emanate in virtù dei poteri ad essa conferiti dalla legge;
-
+E10./F18. per «normativa doganale»: le disposizioni legislative e regolamentari in
+materia di importazione, esportazione, movimento o immagazzinamento
+delle merci, la cui applicazione spetta specificamente alla dogana, e le
+regolamentazioni da questa emanate in virtù dei poteri ad essa conferiti
+dalla legge;
 E11./F2.
 
 per «ufficio doganale»: l’unità amministrativa doganale competente per
 l’espletamento della formalità doganali e i locali o altre aree destinati a
 tal fine su approvazione delle autorità competenti;
 
-E12./F25.
-
-per «territorio doganale»: il territorio in cui è applicabile la normativa
+E12./F25. per «territorio doganale»: il territorio in cui è applicabile la normativa
 doganale di una Parte contraente;
-
 E13./F6.
 
 per «decisione»: il singolo atto con il quale la dogana decide in merito a
@@ -816,79 +820,51 @@ E15./F5.
 
 per «scadenza»: data alla quale è dovuto il pagamento dei dazi e tasse;
 
-E16./F12.
-
-per «dazi e tasse»: dazi e tasse all’importazione e/o dazi e tasse all’esportazione;
-
-E17./F27.
-
-per «verifica delle merci»: l’operazione con cui la dogana procede
-all’esame fisico delle merci per accertare che la loro natura, la loro
-origine, il loro stato, la loro quantità e il loro valore siano conformi ai
-dati contenuti nella dichiarazione di merci;
-
-E18./F13.
-
-per «dazi e tasse all’esportazione»: i dazi doganali e tutti gli altri diritti,
+E16./F12. per «dazi e tasse»: dazi e tasse all’importazione e/o dazi e tasse all’esportazione;
+E17./F27. per «verifica delle merci»: l’operazione con cui la dogana procede
+all’esame fisico delle merci per accertare che la loro natura, la loro origine, il loro stato, la loro quantità e il loro valore siano conformi ai dati
+contenuti nella dichiarazione di merci;
+E18./F13. per «dazi e tasse all’esportazione»: i dazi doganali e tutti gli altri diritti,
 tasse o imposizioni che vengono riscossi all’esportazione o in occasione
 dell’esportazione delle merci, eccettuate le imposizioni il cui importo è
 limitato al costo approssimativo dei servizi prestati o che sono riscosse
 dalla dogana per conto di un’altra autorità nazionale;
-
 E19./F8.
 
 per «dichiarazione di merci»: l’atto compilato nel modo prescritto dalla
-dogana col quale gli interessati indicano il regime doganale da assegnare alle merci e comunicano gli elementi che la dogana richiede ai fini
+dogana col quale gli interessati indicano il regime doganale da assegnare
+alle merci e comunicano gli elementi che la dogana richiede ai fini
 dell’applicazione di tale regime;
-19
+
+E20./F14. per «dazi e tasse all’importazione»: i dazi doganali e tutti gli altri diritti,
+tasse o altre imposizioni che vengono riscossi all’importazione o in oc19
 
 0.631.21
 
 Ordinamento generale delle dogane
 
-E20./F14.
-
-per «dazi e tasse all’importazione»: i dazi doganali e tutti gli altri diritti,
-tasse o altre imposizioni che vengono riscossi all’importazione o in
-occasione dell’importazione, eccettuate le imposizioni il cui importo è
-limitato al costo approssimativo dei servizi prestati o che sono riscosse
+casione dell’importazione, eccettuate le imposizioni il cui importo è limitato al costo approssimativo dei servizi prestati o che sono riscosse
 dalla dogana per conto di un’altra autorità nazionale;
-
 E21./F1.
 
 per «mutua assistenza amministrativa»: le misure prese da un’amministrazione doganale per conto di o in collaborazione con un’altra
-amministrazione doganale ai fini della corretta applicazione della normativa doganale e della prevenzione, dell’accertamento e della repressione delle infrazioni doganali;
+amministrazione doganale ai fini della corretta applicazione della normativa doganale e della prevenzione, dell’accertamento e della repressione
+delle infrazioni doganali;
 
-E22./F21.
-
-per «omissione»: la mancata esecuzione di un atto o adozione di una
-decisione, spettante in virtù della normativa doganale alla dogana, in
-ordine ad una questione debitamente sottoposta a quest’ultima, entro un
+E22./F21. per «omissione»: la mancata esecuzione di un atto o adozione di una
+decisione, spettante in virtù della normativa doganale alla dogana, in ordine ad una questione debitamente sottoposta a quest’ultima, entro un
 adeguato periodo di tempo;
-
-E23./F22.
-
-per «persona»: sia un persona fisica sia una persona giuridica, sempreché il contesto non disponga altrimenti;
-
-E24./F20.
-
-per «svincolo»: l’atto con cui la dogana consente alle persone interessate di disporre delle merci che sono oggetto di sdoganamento;
-
-E25./F24.
-
-per «rimborso»: la restituzione, totale o parziale, dei dazi e tasse pagati
+E23./F22. per «persona»: sia un persona fisica sia una persona giuridica, sempreché il contesto non disponga altrimenti;
+E24./F20. per «svincolo»: l’atto con cui la dogana consente alle persone interessate
+di disporre delle merci che sono oggetto di sdoganamento;
+E25./F24. per «rimborso»: la restituzione, totale o parziale, dei dazi e tasse pagati
 sulle merci e lo sgravio totale o parziale dei dazi e tasse nel caso in cui
 essi non siano stati pagati;
-
-E26./F17.
-
-per «garanzia»: ciò che assicura, in modo ritenuto sufficiente dalla
+E26./F17. per «garanzia»: ciò che assicura, in modo ritenuto sufficiente dalla
 dogana, l’adempimento di un obbligo nei confronti di quest’ultima. La
-garanzia si dice «globale» quando assicura l’adempimento degli obblighi derivanti da più operazioni;
-
-E27./F26.
-
-per «terzo»: la persona che tratta direttamente con la dogana, in nome e
+garanzia si dice «globale» quando assicura l’adempimento degli obblighi
+derivanti da più operazioni;
+E27./F26. per «terzo»: la persona che tratta direttamente con la dogana, in nome e
 per conto di un’altra persona, per quanto riguarda l’importazione,
 l’esportazione, il movimento o l’immagazzinamento delle merci.
 
@@ -903,6 +879,9 @@ di lavoro, tenendo conto, tra l’altro, delle particolari necessità del commer
 Su richiesta della persona interessata e per ragioni considerate valide dalla dogana,
 questa, subordinatamente alla disponibilità di risorse, svolge le funzioni prescritte
 per un regime o una pratica doganale fuori dell’orario di lavoro fissato o in un luogo
+diverso dagli uffici doganali. Le spese addebitabili dalla dogana si limitano al costo
+approssimativo dei servizi prestati.
+
 20
 
 Semplificazione e armonizzazione dei regimi doganali.
@@ -910,8 +889,6 @@ Prot. di emendamento
 
 0.631.21
 
-diverso dagli uffici doganali. Le spese addebitabili dalla dogana si limitano al costo
-approssimativo dei servizi prestati.
 3.3. Norma
 Nel caso di uffici doganali situati ad un valico di frontiera comune, le amministrazioni doganali interessate armonizzano l’orario di lavoro e le competenze degli uffici
 in questione.
@@ -923,6 +900,7 @@ Qualora la dogana intenda creare un nuovo ufficio doganale o convertirne uno
 esistente ad un valico di frontiera comune, essa collabora, ovunque possibile, con la
 dogana vicina per creare un ufficio doganale giustapposto in modo da facilitare i
 controlli congiunti.
+
 Il dichiarante
 (a) Persone che possono agire in veste di dichiaranti
 3.6. Norma
@@ -944,6 +922,7 @@ Prima di presentare la dichiarazione di merci il dichiarante è autorizzato, all
 La dogana non richiede che i campioni il cui prelevamento è autorizzato sotto il suo
 controllo siano oggetto di una dichiarazione di merci separata, a condizione che essi
 vengano menzionati nella dichiarazione della partita di merci da cui provengono.
+
 21
 
 0.631.21
@@ -979,8 +958,7 @@ La dogana richiede la presentazione della dichiarazione di merci originale e il 
 A sostegno della dichiarazione di merci la dogana esige unicamente i documenti
 necessari per consentire il controllo dell’operazione e per accertarsi che siano state
 osservate tutte le prescrizioni relative all’applicazione della normativa doganale.
-3.17. Norma
-Se all’atto della presentazione della dichiarazione di merci taluni documenti giustificativi non possono essere presentati per motivi ritenuti validi dalla dogana, quest’ultima autorizza la presentazione di tali documenti entro un dato termine.
+
 22
 
 Semplificazione e armonizzazione dei regimi doganali.
@@ -988,11 +966,14 @@ Prot. di emendamento
 
 0.631.21
 
+3.17. Norma
+Se all’atto della presentazione della dichiarazione di merci taluni documenti giustificativi non possono essere presentati per motivi ritenuti validi dalla dogana, quest’ultima autorizza la presentazione di tali documenti entro un dato termine.
 3.18. Norma transitoria
 La dogana consente la presentazione dei documenti giustificativi per via elettronica.
 3.19. Norma
 La dogana non richiede la traduzione dei dati figuranti nei documenti giustificativi, a
 meno che non sia necessaria per consentire di trattare la dichiarazione.
+
 Presentazione, registrazione e controllo della dichiarazione di merci
 3.20. Norma
 La dogana permette la presentazione della dichiarazione di merci in qualunque
@@ -1015,9 +996,6 @@ dell’arrivo delle merci.
 3.26. Norma
 Qualora la dogana non possa registrare la dichiarazione di merci, ne espone i motivi
 al dichiarante.
-3.27. Norma
-La dogana consente al dichiarante di modificare la dichiarazione di merci già presentata, purché quando riceve la richiesta del dichiarante essa non abbia iniziato a
-controllare la dichiarazione o ad esaminare le merci.
 
 23
 
@@ -1025,6 +1003,9 @@ controllare la dichiarazione o ad esaminare le merci.
 
 Ordinamento generale delle dogane
 
+3.27. Norma
+La dogana consente al dichiarante di modificare la dichiarazione di merci già presentata, purché quando riceve la richiesta del dichiarante essa non abbia iniziato a
+controllare la dichiarazione o ad esaminare le merci.
 3.28. Norma transitoria
 Qualora riceva la suddetta richiesta dopo che il controllo della dichiarazione di
 merci è iniziato, la dogana consente al dichiarante di rettificare la dichiarazione se
@@ -1038,6 +1019,7 @@ La dichiarazione di merci viene controllata al momento della sua registrazione o
 quanto prima possibile dopo la registrazione.
 3.31. Norma
 Ai fini del controllo della dichiarazione di merci la dogana effettua soltanto le operazioni che ritiene indispensabili per garantire l’osservanza della normativa doganale.
+
 Procedure speciali per le persone autorizzate
 3.32. Norma transitoria
 Per le persone autorizzate che soddisfano i criteri specificati dalla dogana, in particolare la comprovata osservanza degli obblighi doganali e l’uso di un valido sistema di
@@ -1067,16 +1049,16 @@ uso da parte delle persone autorizzate dei propri documenti commerciali per
 liquidare esse stesse i dazi e tasse da pagare e, all’occorrenza, per assicurare
 il rispetto degli altri obblighi doganali;
 
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
 –
+
+0.631.21
 
 presentazione della dichiarazione di merci mediante una registrazione nei
 documenti della persona autorizzata da convalidare successivamente con una
 dichiarazione di merci supplementare.
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
-0.631.21
 
 Verifica delle merci
 (a) Tempi per la verifica delle merci
@@ -1103,6 +1085,13 @@ tale verifica.
 3.38. Norma
 Si procede al prelevamento di campioni soltanto quando la dogana lo ritenga necessario per accertare la designazione tariffaria e/o il valore delle merci dichiarate o per
 assicurare l’applicazione di altre disposizioni della legislazione nazionale. I campioni prelevati devono essere il più piccoli possibile.
+
+25
+
+0.631.21
+
+Ordinamento generale delle dogane
+
 Errori
 3.39. Norma
 In caso di errori la dogana non impone sanzioni gravi se ha elementi per ritenere che
@@ -1110,12 +1099,6 @@ si tratta di errori involontari e non determinati da intento fraudolento o colpa
 Se la dogana lo ritiene necessario per scoraggiare il ripetersi di tali errori, può essere
 imposta una sanzione che comunque non deve essere più grave di quanto occorra a
 tal fine.
-
-25
-
-0.631.21
-
-Ordinamento generale delle dogane
 
 Svincolo delle merci
 3.40. Norma
@@ -1155,6 +1138,14 @@ merci senza aspettare la conclusione dell’azione amministrativa o legale, purc
 merci non siano passibili di confisca o non possano essere successivamente necessarie come elemento di prova e purché il dichiarante paghi i dazi e le tasse e presti una
 garanzia per assicurare la riscossione dei dazi e tasse supplementari nonché delle
 sanzioni eventualmente imposti.
+
+26
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
+
 Abbandono o distruzione delle merci
 3.44. Norma
 Qualora le merci non siano ancora state svincolate per l’immissione in consumo o
@@ -1162,15 +1153,8 @@ siano state vincolate a un altro regime doganale e sempreché non siano state co
 ad ottenerne il rimborso:
 –
 
-26
-
 quando, su sua richiesta, tali merci sono abbandonate all’Erario o distrutte o
 rese prive di valore commerciale sotto controllo doganale, secondo la decisione della dogana. I relativi costi sono a carico della persona interessata;
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
-0.631.21
 
 –
 
@@ -1204,6 +1188,12 @@ seguito ad altre circostanze.
 4.3. Norma
 I fattori sui quali si basa la liquidazione dei dazi e tasse e le condizioni alle quali
 vengono determinati sono specificati dalla legislazione nazionale.
+27
+
+0.631.21
+
+Ordinamento generale delle dogane
+
 4.4. Norma
 Le aliquote dei dazi e tasse sono indicate nelle pubblicazioni ufficiali.
 4.5. Norma
@@ -1212,12 +1202,6 @@ determinare le aliquote dei dazi e tasse.
 4.6. Norma
 La legislazione nazionale specifica i metodi che si possono usare per pagare i dazi e
 le tasse.
-27
-
-0.631.21
-
-Ordinamento generale delle dogane
-
 4.7. Norma
 La legislazione nazionale specifica la o le persone responsabili del pagamento dei
 dazi e tasse.
@@ -1246,21 +1230,20 @@ dazi e tasse al di sotto del quale non viene riscosso nessun dazio o tassa.
 Qualora constati che errori nella dichiarazione di merci o nella liquidazione dei dazi
 e tasse daranno o abbiano dato luogo alla riscossione o al recupero di un importo di
 dazi e tasse inferiore a quello legalmente dovuto, la dogana rettifica gli errori e
-riscuote l’importo non pagato. Tuttavia, se l’importo in questione è inferiore all’importo minimo specificato dalla legislazione nazionale, la dogana non ne effettua la
-riscossione o il recupero.
-
-B. Dilazione del pagamento dei dazi e tasse
-4.15. Norma
-Qualora la legislazione nazionale preveda il pagamento differito dei dazi e tasse,
-essa specifica le condizioni alle quali tale agevolazione è consentita.
-
-28
+riscuote l’importo non pagato. Tuttavia, se l’importo in questione è inferiore all’im28
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
 
 0.631.21
 
+porto minimo specificato dalla legislazione nazionale, la dogana non ne effettua la
+riscossione o il recupero.
+
+B. Dilazione del pagamento dei dazi e tasse
+4.15. Norma
+Qualora la legislazione nazionale preveda il pagamento differito dei dazi e tasse,
+essa specifica le condizioni alle quali tale agevolazione è consentita.
 4.16. Norma
 La dilazione di pagamento è concessa per quanto possibile senza interessi.
 4.17. Norma
@@ -1292,13 +1275,6 @@ Invece di essere riesportate o reimportate, le merci possono essere abbandonate
 all’Erario o distrutte o rese prive di valore commerciale sotto controllo doganale,
 secondo la decisione della dogana. L’abbandono o la distruzione non comportano
 costi per l’Erario.
-4.20. Norma transitoria
-Quando la dogana permette che merci inizialmente dichiarate per un regime doganale con pagamento di dazi e tasse siano vincolate ad un altro regime doganale, si
-procede al rimborso dei dazi e tasse addebitati in eccesso rispetto all’importo dovuto
-per il nuovo regime.
-4.21. Norma
-Le decisioni riguardo alle domande di rimborso sono senza indugio adottate e notificate per iscritto alle persone interessate, e il rimborso degli addebiti eccedentari si
-effettua quanto prima possibile dopo la verifica delle domande.
 
 29
 
@@ -1306,6 +1282,13 @@ effettua quanto prima possibile dopo la verifica delle domande.
 
 Ordinamento generale delle dogane
 
+4.20. Norma transitoria
+Quando la dogana permette che merci inizialmente dichiarate per un regime doganale con pagamento di dazi e tasse siano vincolate ad un altro regime doganale, si
+procede al rimborso dei dazi e tasse addebitati in eccesso rispetto all’importo dovuto
+per il nuovo regime.
+4.21. Norma
+Le decisioni riguardo alle domande di rimborso sono senza indugio adottate e notificate per iscritto alle persone interessate, e il rimborso degli addebiti eccedentari si
+effettua quanto prima possibile dopo la verifica delle domande.
 4.22. Norma
 Qualora la dogana constati che l’addebito eccessivo è stato causato da un errore
 commesso dalla dogana stessa in sede di liquidazione dei dazi e tasse, si procede al
@@ -1333,20 +1316,19 @@ Quando la legislazione nazionale lo preveda, la dogana non richiede una garanzia
 ha elementi sufficienti per ritenere che un obbligo doganale sarà rispettato.
 5.5. Norma
 Quando viene chiesta una garanzia per assicurare l’adempimento degli obblighi
-risultanti da un regime doganale, la dogana accetta una garanzia globale, in particolare dai dichiaranti che regolarmente dichiarano merci presso diversi uffici del
-territorio doganale.
-5.6. Norma
-Quando è richiesta una garanzia, l’importo della garanzia da fornire è quanto più
-basso possibile e, in rapporto al pagamento dei dazi e tasse, non supera l’importo
-potenzialmente addebitabile.
-
-30
+risultanti da un regime doganale, la dogana accetta una garanzia globale, in partico30
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
 
 0.631.21
 
+lare dai dichiaranti che regolarmente dichiarano merci presso diversi uffici del
+territorio doganale.
+5.6. Norma
+Quando è richiesta una garanzia, l’importo della garanzia da fornire è quanto più
+basso possibile e, in rapporto al pagamento dei dazi e tasse, non supera l’importo
+potenzialmente addebitabile.
 5.7. Norma
 Quando è stata costituita una garanzia, essa viene svincolata appena possibile una
 volta che la dogana ha elementi sufficienti per ritenere che gli obblighi in relazione
@@ -1373,10 +1355,6 @@ I sistemi di controllo doganale comprendono controlli basati sulla revisione.
 6.7. Norma
 La dogana cerca di collaborare con le altre amministrazioni doganali e di concludere
 accordi di mutua assistenza amministrativa per migliorare il controllo doganale.
-6.8. Norma
-La dogana cerca di collaborare con gli operatori commerciali e di concludere protocolli di intesa per migliorare il controllo doganale.
-6.9. Norma transitoria
-La dogana utilizza per quanto possibile la tecnologia dell’informazione e il commercio elettronico per migliorare il controllo doganale.
 
 31
 
@@ -1384,6 +1362,10 @@ La dogana utilizza per quanto possibile la tecnologia dell’informazione e il c
 
 Ordinamento generale delle dogane
 
+6.8. Norma
+La dogana cerca di collaborare con gli operatori commerciali e di concludere protocolli di intesa per migliorare il controllo doganale.
+6.9. Norma transitoria
+La dogana utilizza per quanto possibile la tecnologia dell’informazione e il commercio elettronico per migliorare il controllo doganale.
 6.10. Norma
 La dogana valuta i sistemi commerciali degli operatori ove tali sistemi incidano sulle
 operazioni doganali per garantire l’osservanza delle prescrizioni doganali.
@@ -1421,11 +1403,6 @@ Relazioni tra la dogana e i terzi
 8.1. Norma
 Le persone interessate hanno la facoltà di trattare con la dogana direttamente o
 tramite un terzo da esse designato affinché agisca per loro conto.
-8.2. Norma
-La legislazione nazionale precisa le condizioni alle quali una persona può agire in
-nome e per conto di un’altra persona nelle relazioni con la dogana e stabilisce la
-responsabilità dei terzi nei confronti della dogana in materia di dazi, tasse ed eventuali irregolarità.
-
 32
 
 Semplificazione e armonizzazione dei regimi doganali.
@@ -1433,6 +1410,10 @@ Prot. di emendamento
 
 0.631.21
 
+8.2. Norma
+La legislazione nazionale precisa le condizioni alle quali una persona può agire in
+nome e per conto di un’altra persona nelle relazioni con la dogana e stabilisce la
+responsabilità dei terzi nei confronti della dogana in materia di dazi, tasse ed eventuali irregolarità.
 8.3. Norma
 Le operazioni doganali che la persona interessata sceglie di eseguire per proprio
 conto non sono oggetto di un trattamento meno favorevole né sono soggette a condizioni più rigorose di quelle eseguite da un terzo per conto della persona interessata.
@@ -1461,17 +1442,17 @@ conto, salvo preclusione di una loro diffusione anticipata.
 9.3. Norma transitoria
 La dogana si avvale dell’informatica per migliorare la diffusione delle informazioni.
 
-B. Informazioni specifiche
-9.4. Norma
-Su richiesta della persona interessata, la dogana fornisce, quanto più rapidamente e
-accuratamente possibile, informazioni relative a questioni specifiche sollevate da
-tale persona riguardo alla normativa doganale.
 33
 
 0.631.21
 
 Ordinamento generale delle dogane
 
+B. Informazioni specifiche
+9.4. Norma
+Su richiesta della persona interessata, la dogana fornisce, quanto più rapidamente e
+accuratamente possibile, informazioni relative a questioni specifiche sollevate da
+tale persona riguardo alla normativa doganale.
 9.5. Norma
 La dogana fornisce non solo le informazioni specificamente richieste, ma anche ogni
 altro elemento pertinente di cui a suo avviso la persona interessata dovrebbe essere
@@ -1502,11 +1483,6 @@ La legislazione nazionale prevede il diritto di ricorso in materia doganale.
 10.2. Norma
 Il diritto di ricorso può essere esercitato da ogni persona direttamente interessata da
 una decisione o omissione della dogana.
-10.3. Norma
-La persona direttamente interessata da una decisione o omissione della dogana viene
-informata, dopo averne fatto richiesta alla dogana, dei motivi della decisione o
-omissione entro un termine precisato dalla legislazione nazionale. Ciò può dar luogo
-o meno alla presentazione di un ricorso.
 
 34
 
@@ -1515,6 +1491,11 @@ Prot. di emendamento
 
 0.631.21
 
+10.3. Norma
+La persona direttamente interessata da una decisione o omissione della dogana viene
+informata, dopo averne fatto richiesta alla dogana, dei motivi della decisione o
+omissione entro un termine precisato dalla legislazione nazionale. Ciò può dar luogo
+o meno alla presentazione di un ricorso.
 10.4. Norma
 La legislazione nazionale prevede il diritto di proporre un primo ricorso alla dogana.
 10.5. Norma
@@ -1542,10 +1523,6 @@ La dogana emette una decisione in merito al ricorso e la notifica per iscritto a
 In caso di rigetto di un ricorso alla dogana, questa ne indica le ragioni per iscritto e
 informa il ricorrente del suo diritto a proporre un ulteriore ricorso a un’autorità
 amministrativa o indipendente nonché del termine per la presentazione di tale ricorso.
-10.12. Norma
-Quando un ricorso viene accolto, la dogana dà attuazione quanto prima alla sua
-decisione o a quella dell’autorità indipendente o giudiziaria, tranne nei casi in cui
-propone essa stessa ricorso avverso la decisione.
 
 35
 
@@ -1553,93 +1530,140 @@ propone essa stessa ricorso avverso la decisione.
 
 Ordinamento generale delle dogane
 
+10.12. Norma
+Quando un ricorso viene accolto, la dogana dà attuazione quanto prima alla sua
+decisione o a quella dell’autorità indipendente o giudiziaria, tranne nei casi in cui
+propone essa stessa ricorso avverso la decisione.
+
+36
+
+0.631.21
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
 Appendice III8
 
 Allegati specifici
 Indice
 Allegato A
-Capitolo 1
-Capitolo 2
 
 Arrivo delle merci nel territorio doganale
-Formalità doganali precedenti alla presentazione della dichiarazione
-delle merci
+
+Capitolo 1
+
+Formalità doganali precedenti alla presentazione della
+dichiarazione delle merci
+
+Capitolo 2
+
 Deposito temporaneo delle merci
 
 Allegato B
-Capitolo 1
-Capitolo 2
-Capitolo 3
 
 Importazione
+
+Capitolo 1
+
 Immissione in consumo
+
+Capitolo 2
+
 Reimportazione allo stato originario
+
+Capitolo 3
+
 Ammissione in franchigia di dazi e tasse all’importazione
 
 Allegato C
-Capitolo 1
 
 Esportazione
+
+Capitolo 1
+
 Esportazione definitiva
 
 Allegato D
-Capitolo 1
-Capitolo 2
 
 Depositi doganali e zone franche
+
+Capitolo 1
+
 Depositi doganali
+
+Capitolo 2
+
 Zone franche
 
 Allegato E
-Capitolo 1
 
 Transito
+
+Capitolo 1
+
 Transito doganale
 
 Allegato F
-Capitolo 2
-Capitolo 3
 
 Trasformazione
+
+Capitolo 2
+
 Perfezionamento passivo
+
+Capitolo 3
+
 Drawback
 
 Allegato G
-Capitolo 1
 
 Ammissione temporanea
+
+Capitolo 1
+
 Ammissione temporanea
 
 Allegato J
-Capitolo 1
-Capitolo 2
-Capitolo 5
 
 Procedure speciali
+
+Capitolo 1
+
 Viaggiatori
+
+Capitolo 2
+
 Traffico postale
+
+Capitolo 5
+
 Invii di soccorso
 
 Allegato K
-Capitolo 1
-Capitolo 2
-Capitolo 3
 
 Origine
+
+Capitolo 1
+
 Regole d’origine
+
+Capitolo 2
+
 Prove documentarie dell’origine
+
+Capitolo 3
+
 Controllo delle prove documentarie dell’origine
 
 8
 
-36
-
 In vigore per la Svizzera dall’8 dic. 2008 (RU 2009 1195).
 
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
+37
 
 0.631.21
+
+Ordinamento generale delle dogane
 
 Allegato specifico A
 
@@ -1649,23 +1673,13 @@ Formalità doganali precedenti alla presentazione della dichiarazione
 delle merci
 Definizioni
 Ai fini del presente Capitolo si intende:
-F1./E1.
-
-per «dichiarazione di carico», le informazioni trasmesse prima o al
-momento dell’arrivo o della partenza di un mezzo di trasporto ad uso
-commerciale che contengono i dati richiesti dalla dogana inerenti al
-carico che sta entrando o uscendo dal territorio doganale;
-
-F2./E3.
-
-per «formalità doganali precedenti alla presentazione della dichiarazione delle merci», l’insieme delle operazioni che devono essere svolte
-dalla persona interessata e dalla dogana dall’introduzione delle merci
-nel territorio doganale fino al momento in cui queste sono sottoposte a
-un regime doganale;
-
-F3./E2.
-
-per «vettore», la persona che trasporta effettivamente le merci, che ha
+F1./E1. per «dichiarazione di carico», le informazioni trasmesse prima o al momento dell’arrivo o della partenza di un mezzo di trasporto ad uso commerciale che contengono i dati richiesti dalla dogana inerenti al carico che
+sta entrando o uscendo dal territorio doganale;
+F2./E3. per «formalità doganali precedenti alla presentazione della dichiarazione
+delle merci», l’insieme delle operazioni che devono essere svolte dalla
+persona interessata e dalla dogana dall’introduzione delle merci nel territorio doganale fino al momento in cui queste sono sottoposte a un regime
+doganale;
+F3./E2. per «vettore», la persona che trasporta effettivamente le merci, che ha
 l’incarico di trasportare le merci o la responsabilità del mezzo di trasporto.
 
 Principi
@@ -1683,6 +1697,7 @@ Pratica raccomandata
 Le formalità doganali precedenti alla presentazione della dichiarazione delle merci
 devono essere applicate a prescindere dal Paese d’origine o di provenienza delle
 merci.
+
 Introduzione delle merci nel territorio doganale
 a) Luoghi d’introduzione delle merci nel territorio doganale
 1.3
@@ -1693,11 +1708,12 @@ La legislazione nazionale designa i luoghi d’introduzione delle merci nel terr
 doganale. Se lo ritiene necessario ai fini del controllo, la dogana stabilisce gli itinerari da seguire per istradare direttamente le merci verso l’ufficio doganale o qualsiasi
 altro luogo da essa designato. Nel determinare tali luoghi e itinerari, si tiene conto in
 particolare delle esigenze del commercio.
-37
+38
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
 
 0.631.21
-
-Ordinamento generale delle dogane
 
 Questa norma non si applica alle merci trasportate per via marittima o aerea che
 entrano nel territorio doganale senza fare scalo in un porto o in un aeroporto del
@@ -1730,6 +1746,7 @@ Se il trasporto delle merci dal luogo d’introduzione nel territorio doganale v
 l’ufficio doganale o un altro luogo designato è interrotto in seguito a incidente o a
 cause di forza maggiore, il vettore è tenuto ad adottare ogni provvedimento ragionevole volto ad evitare che le merci circolino in condizioni non autorizzate come pure
 ad informare le autorità doganali o altre autorità competenti sulla natura dell’incidente o sulle altre circostanze che hanno interrotto il trasporto.
+
 Presentazione delle merci alla dogana
 a) Documentazione
 1.7
@@ -1747,21 +1764,20 @@ Norma
 Se esige un documento per la presentazione delle merci alla dogana, la dogana
 accetta che questo documento non contenga altre informazioni che quelle necessarie
 all’identificazione della merce e del mezzo di trasporto.
+
+39
+
+0.631.21
 1.9
+
+Ordinamento generale delle dogane
 
 Pratica raccomandata
 
 La dogana deve limitare le informazioni richieste a quelle figuranti nei documenti
 abituali del vettore e deve basarsi a tal fine sulle esigenze previste dagli accordi
 internazionali in materia di trasporti.
-38
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
 1.10
-
-0.631.21
 
 Pratica raccomandata
 
@@ -1797,6 +1813,7 @@ Pratica raccomandata
 Su richiesta del vettore e per motivi ritenuti validi dalla dogana, quest’ultima deve
 permettere, per quanto possibile, che le formalità doganali precedenti alla presentazione della dichiarazione delle merci siano espletate al di fuori degli orari d’apertura
 fissati dall’Amministrazione delle dogane.
+
 Scarico
 a) Luoghi di scarico
 1.15
@@ -1811,6 +1828,14 @@ Pratica raccomandata
 Su richiesta della persona interessata e per motivi ritenuti validi dalla dogana,
 quest’ultima deve permettere che lo scarico sia effettuato anche nei luoghi non
 appositamente autorizzati.
+
+40
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
+
 b) Inizio dello scarico
 1.17
 
@@ -1818,19 +1843,14 @@ Norma
 
 L’inizio dello scarico è autorizzato il più presto possibile dopo l’arrivo del mezzo di
 trasporto nel luogo di scarico.
-
-39
-
-0.631.21
 1.18
-
-Ordinamento generale delle dogane
 
 Pratica raccomandata
 
 Su richiesta della persona interessata e per motivi ritenuti validi dalla dogana,
 quest’ultima deve permettere, per quanto possibile, che lo scarico sia effettuato al di
 fuori degli orari di apertura fissati dall’Amministrazione delle dogane.
+
 Spese
 1.19
 
@@ -1855,18 +1875,10 @@ Capitolo 2
 Deposito temporaneo delle merci
 Definizioni
 Ai fini del presente Capitolo si intende:
-F1./E1.
-
-per «dichiarazione di carico», le informazioni trasmesse prima o al
-momento dell’arrivo o della partenza di un mezzo di trasporto ad uso
-commerciale che contengono i dati richiesti dalla dogana inerenti al
-carico che sta entrando o uscendo dal territorio doganale;
-
-F2./E2.
-
-per «deposito temporaneo delle merci», l’immagazzinamento temporaneo delle merci sotto controllo doganale in locali e luoghi chiusi o non,
-designati dalla dogana (qui di seguito denominati depositi temporanei),
-in attesa della presentazione della dichiarazione delle merci.
+F1./E1. per «dichiarazione di carico», le informazioni trasmesse prima o al momento dell’arrivo o della partenza di un mezzo di trasporto ad uso commerciale che contengono i dati richiesti dalla dogana inerenti al carico che
+sta entrando o uscendo dal territorio doganale;
+F2./E2. per «deposito temporaneo delle merci», l’immagazzinamento temporaneo
+delle merci sotto controllo doganale in locali e luoghi chiusi o non, designati dalla dogana (qui di seguito denominati depositi temporanei), in attesa della presentazione della dichiarazione delle merci.
 
 Principi
 2.1
@@ -1875,7 +1887,13 @@ Norma
 
 Il deposito temporaneo delle merci è disciplinato dalle disposizioni del presente
 Capitolo e, se sono applicabili, dalle disposizioni dell’allegato generale.
+
+41
+
+0.631.21
 2.2
+
+Ordinamento generale delle dogane
 
 Norma
 
@@ -1887,17 +1905,9 @@ Pratica raccomandata
 
 Il deposito temporaneo deve essere autorizzato per tutte le merci a prescindere dalla
 quantità, dal Paese d’origine o di provenienza. Tuttavia le merci che presentano
-pericoli, che possono alterare altre merci o che richiedono impianti particolari devo-
-
-40
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
-0.631.21
-
-no essere ammesse unicamente in depositi temporanei appropriatamente attrezzati e
+pericoli, che possono alterare altre merci o che richiedono impianti particolari devono essere ammesse unicamente in depositi temporanei appropriatamente attrezzati e
 designati dalle autorità competenti.
+
 Documentazione
 2.4
 
@@ -1912,6 +1922,7 @@ Pratica raccomandata
 La dogana deve accettare la dichiarazione di carico o un altro documento commerciale come unico documento richiesto per le merci destinate al deposito temporaneo,
 a condizione che tutte le merci menzionate nella dichiarazione di carico o in
 quest’altro documento commerciale siano collocate nel deposito temporaneo.
+
 Gestione dei depositi temporanei
 2.6
 
@@ -1920,6 +1931,7 @@ Norma
 Le esigenze relative alla costruzione, sistemazione e gestione dei depositi temporanei, le disposizioni applicabili all’immagazzinamento delle merci e alla tenuta degli
 inventari e della contabilità come pure le condizioni per l’esercizio del controllo
 doganale sono fissate dalla dogana.
+
 Operazioni autorizzate
 2.7
 
@@ -1935,6 +1947,14 @@ Pratica raccomandata
 Le merci collocate nei depositi temporanei devono, per motivi ritenuti validi dalla
 dogana, essere oggetto di operazioni usuali destinate a facilitare il loro prelevamento
 dal deposito temporaneo e il loro istradamento ulteriore.
+
+42
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
+
 Durata della giacenza nel deposito temporaneo
 2.9
 
@@ -1950,12 +1970,6 @@ Pratica raccomandata
 Su richiesta della persona interessata e per motivi ritenuti validi dalla dogana,
 quest’ultima deve prorogare il termine fissato inizialmente.
 
-41
-
-0.631.21
-
-Ordinamento generale delle dogane
-
 Merci deteriorate o danneggiate
 2.11
 
@@ -1965,6 +1979,7 @@ Le merci deteriorate, avariate o danneggiate in seguito a incidente o a cause di
 maggiore, prima della loro uscita dal deposito temporaneo, devono poter essere
 sdoganate come se fossero state importate nello stato in cui si trovano, a condizione
 che le circostanze siano state debitamente stabilite con soddisfazione della dogana.
+
 Uscita dal deposito temporaneo
 2.12
 
@@ -1980,12 +1995,11 @@ Norma
 La legislazione nazionale stabilisce la procedura da seguire nei casi in cui le merci
 non sono ritirate dal deposito temporaneo entro il termine prescritto.
 
-42
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
+43
 
 0.631.21
+
+Ordinamento generale delle dogane
 
 Allegato specifico B
 
@@ -2001,11 +2015,10 @@ restrizioni dal punto di vista doganale;
 
 F2./E1.
 
-per «immissione in consumo», il regime doganale che permette alle
-merci importate d’essere poste in libera circolazione nel territorio
-doganale al momento del pagamento di dazi e tasse all’importazione
-eventualmente esigibili nonché dell’espletamento di tutte le formalità
-doganali necessarie.
+per «imissione in consumo», il regime doganale che permette alle merci
+importate d’essere poste in libera circolazione nel territorio doganale al
+momento del pagamento di dazi e tasse all’importazione eventualmente
+esigibili nonché dell’espletamento di tutte le formalità doganali necessarie.
 
 Principio
 1.1
@@ -2014,6 +2027,7 @@ Norma
 
 L’immissione in consumo è disciplinata dalle disposizioni del presente Capitolo e,
 se sono applicabili, dalle disposizioni dell’allegato generale.
+
 Documentazione
 1.2
 
@@ -2037,37 +2051,34 @@ F2./E3.
 
 per «merci esportate con riserva di reintroduzione», le merci che sono
 designate dal dichiarante come merci destinate alla reimportazione e per
-le quali la dogana può adottare misure d’identificazione allo scopo di
-facilitare la loro reimportazione allo stato originario;
-43
+le quali la dogana può adottare misure d’identificazione allo scopo di facilitare la loro reimportazione allo stato originario;
+
+44
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
 
 0.631.21
 
-Ordinamento generale delle dogane
-
 F3./E1.
 
-per «immissione in consumo», il regime doganale che permette alle
-merci importate d’essere poste in libera circolazione nel territorio
-doganale al momento del pagamento di dazi e tasse all’importazione
-eventualmente esigibili nonché dell’espletamento di tutte le formalità
-doganali necessarie;
+per «immissione in consumo», il regime doganale che permette alle merci
+importate d’essere poste in libera circolazione nel territorio doganale al
+momento del pagamento di dazi e tasse all’importazione eventualmente
+esigibili nonché dell’espletamento di tutte le formalità doganali necessarie;
 
 F4./E5.
 
-per «reimportazione allo stato originario», il regime doganale che
-permette d’immettere in consumo, in franchigia di dazi e tasse
-all’importazione, merci esportate, a condizione che non abbiano subito
-all’estero alcuna trasformazione, lavorazione o riparazione e che siano
-pagate tutte le somme esigibili a titolo di rimborso, sgravio, sospensione
-di dazi e tasse oppure di sovvenzione o altro importo concesso al
-momento dell’esportazione. Le merci beneficianti della reimportazione
-allo stato originario possono essere merci che si trovavano in libera
-circolazione o che costituivano dei prodotti perfezionati.
+per «reimportazione allo stato originario», il regime doganale che permette d’immettere in consumo, in franchigia di dazi e tasse all’importazione,
+merci esportate, a condizione che non abbiano subito all’estero alcuna trasformazione, lavorazione o riparazione e che siano pagate tutte le somme
+esigibili a titolo di rimborso, sgravio, sospensione di dazi e tasse oppure di
+sovvenzione o altro importo concesso al momento dell’esportazione. Le
+merci beneficianti della reimportazione allo stato originario possono essere merci che si trovavano in libera circolazione o che costituivano dei prodotti perfezionati.
 
 F5./E2.
 
-per «prodotti perfezionati», i prodotti che scaturiscono dalla trasformazione, lavorazione o riparazione delle merci per le quali è stato autorizzato il regime del perfezionamento attivo.
+per «prodotti perfezionati», i prodotti che scaturiscono dalla trasformazione, lavorazione o riparazione delle merci per le quali è stato autorizzato il
+regime del perfezionamento attivo.
 
 Principio
 2.1
@@ -2076,6 +2087,7 @@ Norma
 
 La reimportazione allo stato originario è disciplinata dalle disposizioni del presente
 Capitolo e, se sono applicabili, dalle disposizioni dell’allegato generale.
+
 Campo d’applicazione
 2.2
 
@@ -2101,16 +2113,14 @@ Norma
 
 La reimportazione allo stato originario non è rifiutata per il fatto che le merci abbiano subito all’estero operazioni necessarie al loro mantenimento in buono stato di
 conservazione o alla loro manutenzione, purché in seguito a tali operazioni il loro
-valore non sia aumentato rispetto al valore che avevano al momento dell’esportazione.
-
-44
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
-2.6
+45
 
 0.631.21
+
+Ordinamento generale delle dogane
+
+valore non sia aumentato rispetto al valore che avevano al momento dell’esportazione.
+2.6
 
 Norma
 
@@ -2121,6 +2131,7 @@ Norma
 
 La reimportazione allo stato originario non è rifiutata per il fatto che le merci siano
 state esportate senza riserva di reintroduzione.
+
 Termine per la reimportazione allo stato originario
 2.8
 
@@ -2129,6 +2140,7 @@ Norma
 Se è fissato un termine alla cui scadenza la reimportazione allo stato originario non
 può più essere accordata, detto termine deve essere sufficiente per tenere conto delle
 circostanze particolari di ogni caso.
+
 Uffici doganali competenti
 2.9
 
@@ -2136,6 +2148,7 @@ Norma
 
 La dogana esige la presentazione delle merci reimportate allo stato originario presso
 l’ufficio doganale di esportazione delle merci stesse solo se tale presentazione facilita la reimportazione.
+
 Dichiarazione delle merci
 2.10
 
@@ -2147,6 +2160,7 @@ che sono in corso di utilizzazione per il trasporto internazionale di merci, pur
 stabilito, con soddisfazione della dogana, che imballaggi, contenitori, palette e mezzi
 di trasporto ad uso commerciale si trovino in libera circolazione al momento
 dell’esportazione.
+
 Merci esportate con riserva di reintroduzione
 2.11
 
@@ -2155,7 +2169,15 @@ Norma
 La dogana autorizza, su richiesta del dichiarante, l’esportazione delle merci con
 riserva di reintroduzione e prende i provvedimenti necessari per facilitare la loro
 reimportazione allo stato originario.
+
+46
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
 2.12
+
+0.631.21
 
 Norma
 
@@ -2167,12 +2189,7 @@ natura delle merci e dell’importanza degli interessi in gioco.
 Pratica raccomandata
 
 Le merci esportate con riserva di reintroduzione devono beneficiare della sospensione di dazi e tasse all’esportazione eventualmente applicabili.
-45
-
-0.631.21
 2.14
-
-Ordinamento generale delle dogane
 
 Norma
 
@@ -2192,21 +2209,15 @@ Capitolo 3
 Ammissione in franchigia di dazi e tasse all’importazione
 Definizioni
 Ai fini del presente Capitolo si intende:
-F1./E2.
-
-per «ammissione in franchigia di dazi e tasse all’importazione»,
+F1./E2. per «ammissione in franchigia di dazi e tasse all’importazione»,
 l’immissione in consumo delle merci esonerate da dazi e tasse
 all’importazione, indipendentemente dalla loro classificazione tariffale
-normale o dall’importo di dazi e tasse di cui sono normalmente passibili, purché siano importate a determinate condizioni e per uno scopo
-definito;
-
-F2./E1.
-
-per «immissione in consumo», il regime doganale che permette alle
-merci importate d’essere poste in libera circolazione nel territorio
-doganale al momento del pagamento di dazi e tasse all’importazione
-eventualmente esigibili nonché dell’espletamento di tutte le formalità
-doganali necessarie.
+normale o dall’importo di dazi e tasse di cui sono normalmente passibili,
+purché siano importate a determinate condizioni e per uno scopo definito;
+F2./E1. per «immissione in consumo», il regime doganale che permette alle merci
+importate d’essere poste in libera circolazione nel territorio doganale al
+momento del pagamento di dazi e tasse all’importazione eventualmente
+esigibili nonché dell’espletamento di tutte le formalità doganali necessarie.
 
 Principio
 3.1
@@ -2216,6 +2227,12 @@ Norma
 L’ammissione in franchigia di dazi e tasse all’importazione delle merci destinate
 all’immissione in consumo è disciplinata dalle disposizioni del presente Capitolo e,
 se sono applicabili, dalle disposizioni dell’allegato generale.
+47
+
+0.631.21
+
+Ordinamento generale delle dogane
+
 Campo d’applicazione
 3.2
 
@@ -2223,15 +2240,7 @@ Norma
 
 La legislazione nazionale enumera i casi un cui l’ammissione in franchigia di dazi e
 tasse all’importazione è accordata.
-
-46
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
 3.3
-
-0.631.21
 
 Norma
 
@@ -2269,6 +2278,9 @@ L’ammissione in franchigia di dazi e tasse all’importazione, senza divieti n
 restrizioni di carattere economico, deve essere accordata alle merci elencate qui di
 seguito, alle condizioni indicate, ed essere subordinata al rispetto di qualsiasi altra
 prescrizione prevista a tale scopo dalla legislazione nazionale:
+
+48
+
 a)
 
 sostanze terapeutiche d’origine umana e reattivi per la determinazione dei
@@ -2287,6 +2299,11 @@ o agricolo, destinati all’uso personale o professionale di una persona o dei
 membri della sua famiglia che detta persona porta con sé nel Paese allo scopo di trasferirvi la residenza o provvede a far portare successivamente in tale
 Paese;
 
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
+
 d)
 
 beni acquisiti per successione da una persona avente, alla data del decesso
@@ -2298,13 +2315,6 @@ e)
 regali personali, ad esclusione di alcol, bevande alcoliche e tabacco, il cui
 valore totale non supera il valore fissato dalla legislazione nazionale sulla
 base del prezzo al dettaglio;
-47
-
-0.631.21
-
-48
-
-Ordinamento generale delle dogane
 
 f)
 
@@ -2339,10 +2349,11 @@ interamente consumati durante lo svolgimento delle prove o che i prodotti
 non consumati siano riesportati o trattati sotto il controllo doganale in modo
 tale da privarli di qualsiasi valore commerciale.
 
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
+49
 
 0.631.21
+
+Ordinamento generale delle dogane
 
 Allegato specifico C
 
@@ -2351,11 +2362,9 @@ Capitolo 1
 Esportazione definitiva
 Definizione
 Ai fini del presente Capitolo si intende:
-F1./E1.
-
-per «esportazione definitiva», il regime doganale applicabile alle merci
-in libera circolazione che lasciano il territorio doganale e che sono
-destinate a rimanere al di fuori di quest’ultimo.
+F1./E1. per «esportazione definitiva», il regime doganale applicabile alle merci in
+libera circolazione che lasciano il territorio doganale e che sono destinate a
+rimanere al di fuori di quest’ultimo.
 
 Principio
 1.1
@@ -2364,6 +2373,7 @@ Norma
 
 L’esportazione definitiva è disciplinata dalle disposizioni del presente Capitolo e, se
 sono applicabili, dalle disposizioni dell’allegato generale.
+
 Documentazione
 1.2
 
@@ -2372,6 +2382,7 @@ Pratica raccomandata
 La legislazione nazionale prevede la possibilità di dichiarare le merci in forma
 diversa da quella della dichiarazione delle merci del modello standard, purché tale
 dichiarazione contenga i dati richiesti inerenti alle merci da esportare definitivamente.
+
 Prova dell’arrivo a destinazione
 1.3
 
@@ -2380,11 +2391,12 @@ Norma
 La dogana non esige sistematicamente una prova dell’arrivo delle merci nel Paese
 estero.
 
-49
+50
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
 
 0.631.21
-
-Ordinamento generale delle dogane
 
 Allegato specifico D
 
@@ -2393,12 +2405,10 @@ Capitolo 1
 Depositi doganali
 Definizione
 Ai fini del presente Capitolo si intende:
-F1./E1.
-
-per «regime di deposito doganale», il regime doganale in applicazione
-del quale le merci importate sono immagazzinate sotto controllo della
-dogana in un luogo designato a tale scopo (deposito doganale) senza
-pagamento di dazi e tasse all’importazione.
+F1./E1. per «regime di deposito doganale», il regime doganale in applicazione del
+quale le merci importate sono immagazzinate sotto controllo della dogana
+in un luogo designato a tale scopo (deposito doganale) senza pagamento di
+dazi e tasse all’importazione.
 
 Principio
 1.1
@@ -2407,6 +2417,7 @@ Norma
 
 Il regime di deposito doganale è disciplinato dalle disposizioni del presente Capitolo
 e, se sono applicabili, dalle disposizioni dell’allegato generale.
+
 Categorie di depositi doganali
 1.2
 
@@ -2420,6 +2431,7 @@ Norma
 
 La legislazione nazionale prevede depositi doganali riservati all’uso esclusivo di
 determinate persone (depositi doganali privati) se particolari esigenze del commercio lo giustificano.
+
 Istituzione, gestione e controllo
 1.4
 
@@ -2429,6 +2441,13 @@ La dogana stabilisce le condizioni relative all’istituzione, all’idoneità e
 dei depositi doganali nonché i provvedimenti ai fini del controllo della dogana.
 I provvedimenti concernenti lo stoccaggio delle merci nel deposito doganale,
 l’inventario e la contabilità sono assoggettati all’autorizzazione della dogana.
+
+51
+
+0.631.21
+
+Ordinamento generale delle dogane
+
 Ammissione delle merci
 1.5
 
@@ -2436,14 +2455,6 @@ Pratica raccomandata
 
 Nei depositi doganali pubblici devono essere ammesse le merci importate di qualsiasi genere, passibili di dazi e tasse all’importazione oppure soggette a restrizioni o
 divieti diversi da quelli:
-
-50
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
-0.631.21
-
 –
 
 fondati su considerazioni concernenti la moralità, l’ordine pubblico, la sicurezza pubblica, l’igiene o la salute pubbliche o su considerazioni di carattere
@@ -2487,6 +2498,7 @@ Qualora siano destinate all’esportazione, le merci passibili di dazi o tasse i
 alle quali sono già stati applicati dazi o tasse interni, possono essere ammesse nel
 deposito doganale per ottenerne l’esenzione o il rimborso, purché tali merci siano
 destinate ad essere successivamente esportate.
+
 Operazioni autorizzate
 1.10
 
@@ -2495,10 +2507,16 @@ Norma
 Chiunque abbia il diritto di disporre delle merci depositate è autorizzato, per motivi
 ritenuti validi dalla dogana:
 a)
+52
 
 ad esaminarle;
 
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
 b)
+
+0.631.21
 
 a prelevarne campioni, all’occorrenza previo pagamento di dazi e tasse
 all’importazione;
@@ -2511,14 +2529,8 @@ d)
 
 ad eseguire qualsiasi altra manipolazione usuale necessaria a migliorare la
 loro presentazione o qualità commerciale o a prepararle per il trasporto,
-
-51
-
-0.631.21
-
-Ordinamento generale delle dogane
-
 come la suddivisione o il raggruppamento di pacchi, l’assortimento e la classificazione delle merci e il cambiamento d’imballaggio.
+
 Durata della giacenza
 1.11
 
@@ -2526,12 +2538,14 @@ Norma
 
 La dogana stabilisce la durata massima del deposito in funzione delle esigenze del
 commercio e non fissa scadenze inferiori a un anno per le merci non deperibili.
+
 Cessione
 1.12
 
 Norma
 
 Le merci depositate devono poter essere cedute.
+
 Deterioramento delle merci
 1.13
 
@@ -2541,6 +2555,7 @@ Le merci deteriorate o avariate in seguito a incidente o a cause di forza maggio
 periodo in cui sono in regime di deposito doganale devono poter essere dichiarate
 per l’immissione in consumo come se fossero state importate nello stato in cui si
 trovano, purché il deterioramento o l’avaria siano debitamente accertati con soddisfazione della dogana.
+
 Ritiro delle merci
 1.14
 
@@ -2555,6 +2570,13 @@ Norma
 
 La legislazione nazionale stabilisce la procedura da seguire nei casi in cui le merci
 non sono ritirate dal deposito doganale entro il termine prescritto.
+
+53
+
+0.631.21
+
+Ordinamento generale delle dogane
+
 Chiusura del deposito doganale
 1.16
 
@@ -2565,22 +2587,13 @@ un termine sufficiente per trasferire le proprie merci in un altro deposito doga
 per assoggettarle a un altro regime doganale, purché siano soddisfatte le condizioni
 ed espletate le formalità previste in tal caso.
 
-52
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
-0.631.21
-
 Capitolo 2
 Zone franche
 Definizione
 Ai fini del presente Capitolo si intende:
-F1./E1.
-
-per «zona franca», la parte di territorio di una Parte contraente nella
-quale le merci introdotte sono considerate generalmente non situate nel
-territorio doganale per quanto concerne i dazi e le tasse all’importazione.
+F1./E1. per «zona franca», la parte di territorio di una Parte contraente nella quale
+le merci introdotte sono considerate generalmente non situate nel territorio
+doganale per quanto concerne i dazi e le tasse all’importazione.
 
 Principio
 2.1
@@ -2589,6 +2602,7 @@ Norma
 
 Le prescrizioni doganali valide per le zone franche si basano sulle disposizioni del
 presente Capitolo e, se sono applicabili, sulle disposizioni dell’allegato generale.
+
 Istituzione e controllo
 2.2
 
@@ -2610,6 +2624,14 @@ Norma
 
 La dogana ha il diritto di controllare in qualsiasi momento le merci depositate nella
 zona franca.
+
+54
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
+
 Ammissione delle merci
 2.5
 
@@ -2629,12 +2651,7 @@ rifiutata perché tali merci sono assoggettate a restrizioni o divieti diversi d
 fondati su considerazioni concernenti la moralità, l’ordine pubblico, la sicurezza pubblica, l’igiene o la salute pubbliche o su considerazioni di carattere
 veterinario o fitosanitario, oppure
 
-53
-
-0.631.21
 –
-
-Ordinamento generale delle dogane
 
 relativi alla protezione dei brevetti, dei marchi di fabbrica, dei diritti d’autore
 o di riproduzione,
@@ -2663,6 +2680,7 @@ Pratica raccomandata
 La dogana non deve esigere la dichiarazione delle merci introdotte nella zona franca
 direttamente dall’estero se le informazioni necessarie figurano già nei documenti che
 accompagnano tali merci.
+
 Garanzia
 2.10
 
@@ -2670,6 +2688,13 @@ Pratica raccomandata
 
 La dogana non deve esigere la garanzia per l’ammissione delle merci nella zona
 franca.
+
+55
+
+0.631.21
+
+Ordinamento generale delle dogane
+
 Operazioni autorizzate
 2.11
 
@@ -2689,13 +2714,6 @@ combinando queste due varianti, in un regolamento la cui applicabilità è estes
 tutta la zona franca oppure nell’autorizzazione rilasciata all’azienda che effettua tali
 operazioni.
 
-54
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
-0.631.21
-
 Merci consumate all’interno della zona franca
 2.13
 
@@ -2704,6 +2722,7 @@ Norma
 La legislazione nazionale enumera i casi in cui le merci consumate all’interno della
 zona franca possono essere ammesse in franchigia di dazi e tasse e stabilisce le
 condizioni che devono essere soddisfatte per beneficiare di tale franchigia.
+
 Durata della giacenza
 2.14
 
@@ -2711,12 +2730,14 @@ Norma
 
 Salvo circostanze eccezionali, la durata della giacenza delle merci nella zona franca
 non è limitata.
+
 Cessioni
 2.15
 
 Norma
 
 Le merci ammesse nella zona franca devono poter essere cedute.
+
 Ritiro delle merci
 2.16
 
@@ -2726,7 +2747,15 @@ Tutte le merci o parti di esse ammesse o prodotte nella zona franca devono poter
 essere ritirate e trasferite in un’altra zona franca o assoggettate a un altro regime
 doganale, purché siano soddisfatte le condizioni ed espletate le formalità previste in
 tal caso.
+
+56
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
 2.17
+
+0.631.21
 
 Norma
 
@@ -2738,6 +2767,7 @@ Pratica raccomandata
 Se un documento deve essere presentato alla dogana per le merci che, all’uscita della
 zona franca, sono destinate direttamente all’estero, la dogana non deve esigere altre
 informazioni oltre a quelle già figuranti sui documenti che accompagnano tali merci.
+
 Determinazione di dazi e tasse
 2.19
 
@@ -2752,16 +2782,9 @@ all’importazione o di dazi e tasse interni applicabili a tali merci.
 Norma
 
 La legislazione nazionale precisa le regole per la determinazione, a seconda dei casi,
-di dazi e tasse all’importazione o di dazi e tasse interni applicabili alle merci immes-
-
-55
-
-0.631.21
-
-Ordinamento generale delle dogane
-
-se in consumo dopo essere state sottoposte a diversi trattamenti o operazioni di
+di dazi e tasse all’importazione o di dazi e tasse interni applicabili alle merci immesse in consumo dopo essere state sottoposte a diversi trattamenti o operazioni di
 perfezionamento all’interno della zona franca.
+
 Chiusura della zona franca
 2.21
 
@@ -2772,12 +2795,11 @@ termine sufficiente per trasferire le proprie merci in un’altra zona franca o 
 assoggettarle a un altro regime doganale, purché siano soddisfatte le condizioni ed
 espletate le formalità previste in tal caso.
 
-56
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
+57
 
 0.631.21
+
+Ordinamento generale delle dogane
 
 Allegato specifico E
 
@@ -2786,47 +2808,22 @@ Capitolo 1
 Transito doganale
 Definizioni
 Ai fini del presente Capitolo si intende:
-F1./E3.
-
-per «ufficio di controllo», l’ufficio doganale cui fanno capo uno o più
-«speditori autorizzati» o «destinatari autorizzati» che esercitano una
-funzione di controllo particolare per tutte le operazioni di transito
-doganale;
-
-F2./E6.
-
-per «ufficio di partenza», l’ufficio doganale in cui ha inizio un’operazione di transito doganale;
-
-F3./E7.
-
-per «ufficio di destinazione», l’ufficio doganale in cui ha termine
+F1./E3. per «ufficio di controllo», l’ufficio doganale cui fanno capo uno o più
+«speditori autorizzati» o «destinatari autorizzati» che esercitano una funzione di controllo particolare per tutte le operazioni di transito doganale;
+F2./E6. per «ufficio di partenza», l’ufficio doganale in cui ha inizio un’operazione
+di transito doganale;
+F3./E7. per «ufficio di destinazione», l’ufficio doganale in cui ha termine
 un’operazione di transito doganale;
-
-F4./E1.
-
-per «destinatario autorizzato», la persona autorizzata dalla dogana a
-ricevere merci direttamente nei propri locali senza dover presentare tali
-merci all’ufficio di destinazione;
-
-F5./E2.
-
-per «speditore autorizzato», la persona autorizzata dalla dogana a spedire merci direttamente dai propri locali senza dover presentare tali
-merci all’ufficio di partenza;
-
-F6./E5.
-
-per «operazione di transito doganale», il trasporto di merci in transito
+F4./E1. per «destinatario autorizzato», la persona autorizzata dalla dogana a ricevere merci direttamente nei propri locali senza dover presentare tali merci
+all’ufficio di destinazione;
+F5./E2. per «speditore autorizzato», la persona autorizzata dalla dogana a spedire
+merci direttamente dai propri locali senza dover presentare tali merci
+all’ufficio di partenza;
+F6./E5. per «operazione di transito doganale», il trasporto di merci in transito
 doganale da un ufficio di partenza a un ufficio di destinazione;
-
-F7./E4.
-
-per «transito doganale», il regime doganale al quale sono assoggettate le
-merci trasportate sotto controllo doganale da un ufficio doganale
-all’altro;
-
-F8./E8.
-
-per «unità di trasporto»,
+F7./E4. per «transito doganale», il regime doganale al quale sono assoggettate le
+merci trasportate sotto controllo doganale da un ufficio doganale all’altro;
+F8./E8. per «unità di trasporto»,
 a) i contenitori aventi una capacità minima di un metro cubo, ivi
 comprese le carrozzerie amovibili;
 b) i veicoli stradali, ivi compresi i rimorchi e i semirimorchi;
@@ -2842,11 +2839,12 @@ Norma
 Il transito doganale è disciplinato dalle disposizioni del presente Capitolo e, se sono
 applicabili, dalle disposizioni dell’allegato generale.
 
-57
+58
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
 
 0.631.21
-
-Ordinamento generale delle dogane
 
 Campo d’applicazione
 1.2
@@ -2890,6 +2888,7 @@ Pratica raccomandata
 
 La dogana deve accordare alle persone lo statuto di speditore o di destinatario autorizzato se è garantito che le persone interessate soddisfano le condizioni stabilite
 dalla dogana.
+
 Formalità presso l’ufficio di partenza
 a) Dichiarazione delle merci per il transito doganale
 1.6
@@ -2906,6 +2905,13 @@ Pratica raccomandata
 La dogana deve accettare come dichiarazione di merci per il transito doganale qualsiasi documento commerciale o documento di trasporto relativo all’invio di tali
 merci che soddisfa le condizioni stabilite dalla dogana. Tale accettazione è annotata
 sul documento.
+
+59
+
+0.631.21
+
+Ordinamento generale delle dogane
+
 b) Sigilli e identificazione degli invii
 1.8
 
@@ -2913,14 +2919,7 @@ Norma
 
 La dogana dell’ufficio di partenza adotta tutte le misure necessarie per permettere
 all’ufficio di destinazione d’identificare l’invio e di rilevare, all’occorrenza, qualsiasi manipolazione non autorizzata.
-58
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
 1.9
-
-0.631.21
 
 Pratica raccomandata
 
@@ -2979,6 +2978,9 @@ Norma
 Se un invio deve essere istradato in linea di principio con i sigilli doganali e l’unità
 di trasporto non può essere sigillata in modo efficace, l’identificazione è assicurata e
 le manipolazioni non autorizzate sono rese facilmente rilevabili mediante:
+
+60
+
 –
 
 verifica completa delle merci con menzione del risultato sul documento di
@@ -2987,6 +2989,11 @@ transito;
 –
 
 apposizione dei sigilli doganali ad ogni pacco;
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
 
 –
 
@@ -3000,12 +3007,6 @@ definizione di un itinerario e di termini rigidi; oppure
 –
 
 trasporto sotto scorta doganale.
-
-59
-
-0.631.21
-
-Ordinamento generale delle dogane
 
 La decisione di rinunciare a sigillare l’unità di trasporto compete esclusivamente alla
 dogana.
@@ -3065,6 +3066,13 @@ beneficiare su tale territorio della stessa protezione giuridica dei sigilli naz
 Pratica raccomandata
 
 Quando verificano i sigilli doganali o esaminano le merci, gli uffici doganali interessati devono annotare i risultati di tali verifiche sul documento di transito.
+
+61
+
+0.631.21
+
+Ordinamento generale delle dogane
+
 Formalità di viaggio
 1.19
 
@@ -3078,14 +3086,7 @@ Norma
 
 Le merci possono essere trasferite da un mezzo di trasporto all’altro senza autorizzazione della dogana, a condizione che i sigilli doganali eventualmente presenti non
 siano né rotti né manipolati.
-60
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
 1.21
-
-0.631.21
 
 Pratica raccomandata
 
@@ -3098,6 +3099,7 @@ Pratica raccomandata
 
 La dogana deve esigere che la persona interessata segnali rapidamente all’ufficio
 doganale o alle altre autorità competenti più vicine gli incidenti o altri eventi imprevisti afferenti direttamente l’operazione di transito doganale.
+
 Conclusione di un’operazione di transito doganale
 1.23
 
@@ -3122,6 +3124,14 @@ Il fatto che l’itinerario prescritto non sia stato seguito o che il termine fi
 stato rispettato non determina la riscossione di dazi e tasse all’importazione o
 all’esportazione eventualmente esigibili, sempreché tutte le altre condizioni siano
 state adempiute con soddisfazione della dogana.
+
+62
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
+
 Accordi internazionali relativi al transito doganale
 1.26
 
@@ -3130,7 +3140,7 @@ Pratica raccomandata
 Le Parti contraenti devono prevedere la possibilità di aderire agli strumenti internazionali relativi al transito doganale. Se non sono in grado di aderire a tali strumenti internazionali, esse devono tenere conto, nel quadro della conclusione di accordi
 bilaterali o multilaterali diretti a istituire un regime di transito doganale internazionale, delle norme e delle pratiche raccomandate nel presente Capitolo.
 
-61
+63
 
 0.631.21
 
@@ -3155,7 +3165,7 @@ una volta, salvo il caso in cui i sigilli siano destinati a più usi (ad es. i
 sigilli elettronici);
 f) essere tali da rendere difficile, per quanto possibile, la copia o la contraffazione.
 
-62
+64
 
 2.
 
@@ -3203,7 +3213,7 @@ transito doganale miranti a garantire la sicurezza doganale devono offrire una s
 d’identificare la persona che ha provveduto alla loro apposizione per il tramite dei
 numeri riportati sul documento di transito.
 
-63
+65
 
 0.631.21
 
@@ -3216,16 +3226,10 @@ Capitolo 2
 Perfezionamento passivo
 Definizioni
 Ai fini del presente Capitolo si intende:
-F1./E2.
-
-per «perfezionamento passivo», il regime doganale che consente di
-esportare temporaneamente merci che si trovano in libera circolazione
-nel territorio doganale, allo scopo di sottoporle a trasformazione, lavorazione o riparazione all’estero e di reimportarle in seguito in esenzione
-integrale o parziale da dazi e tasse all’importazione;
-
-F2./E1.
-
-per «prodotti perfezionati», i prodotti ottenuti all’estero dalla trasformazione, lavorazione o riparazione delle merci per le quali è stato autorizzato il regime del perfezionamento passivo.
+F1./E2. per «perfezionamento passivo», il regime doganale che consente di esportare temporaneamente merci che si trovano in libera circolazione nel territorio doganale, allo scopo di sottoporle a trasformazione, lavorazione o riparazione all’estero e di reimportarle in seguito in esenzione integrale o
+parziale da dazi e tasse all’importazione;
+F2./E1. per «prodotti perfezionati», i prodotti ottenuti all’estero dalla trasformazione, lavorazione o riparazione delle merci per le quali è stato autorizzato
+il regime del perfezionamento passivo.
 
 Principio
 2.1
@@ -3234,6 +3238,7 @@ Norma
 
 Il perfezionamento passivo è disciplinato dalle disposizioni del presente Capitolo e,
 se sono applicabili, dalle disposizioni dell’allegato generale.
+
 Campo d’applicazione
 2.2
 
@@ -3248,6 +3253,7 @@ Norma
 
 L’esportazione temporanea delle merci per perfezionamento passivo non è riservata
 al proprietario di tali merci.
+
 Assoggettamento delle merci al regime del perfezionamento passivo
 a) Formalità precedenti all’esportazione temporanea delle merci
 2.4
@@ -3256,8 +3262,7 @@ Norma
 
 La legislazione nazionale enumera i casi nei quali per il perfezionamento passivo è
 necessaria un’autorizzazione e designa le autorità abilitate a rilasciare detta autorizzazione. Questi casi devono essere limitati il più possibile.
-
-64
+66
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
@@ -3287,6 +3292,7 @@ Le esigenze relative all’identificazione delle merci per perfezionamento passi
 sono fissate dalla dogana. A tal fine, si tiene debitamente conto della natura delle
 merci, dell’operazione che deve essere effettuata e dell’importanza degli interessi in
 gioco.
+
 Soggiorno delle merci al di fuori del territorio doganale
 2.8
 
@@ -3299,6 +3305,7 @@ Pratica raccomandata
 
 Su richiesta dell’interessato e per motivi ritenuti validi dalla dogana, quest’ultima è
 tenuta a prorogare il termine inizialmente fissato.
+
 Importazione di prodotti perfezionati
 2.10
 
@@ -3321,8 +3328,7 @@ per perfezionamento passivo nel caso in cui siano rispedite allo stato originale
 Questa esenzione non è applicabile ai dazi e alle tasse all’importazione per i quali
 sono stati accordati un rimborso o una restituzione in occasione dell’esportazione
 temporanea delle merci per perfezionamento passivo.
-
-65
+67
 
 0.631.21
 2.13
@@ -3336,6 +3342,7 @@ delle merci esportate temporaneamente per perfezionamento passivo, la conclusion
 del perfezionamento passivo deve poter essere ottenuta dalla dichiarazione delle
 merci per esportazione definitiva a condizione che siano soddisfatte le condizioni e
 le formalità applicabili in questo caso.
+
 Dazi e tasse applicabili ai prodotti perfezionati
 2.14
 
@@ -3374,30 +3381,21 @@ Capitolo 3
 Drawback
 Definizioni
 Ai fini del presente Capitolo si intende:
-F1./E1.
-
-per «drawback», l’importo dei dazi e delle tasse all’importazione rimborsato in applicazione del regime di drawback (rimborso);
-
-F2./E3.
-
-per «merci equivalenti», le merci nazionali o importate identiche nella
-loro specie, qualità e caratteristiche tecniche a quelle poste in regime di
-drawback che sostituiscono;
-
-F3./E2.
-
-per «regime del drawback», il regime doganale che, all’esportazione di
-
-66
+F1./E1. per «drawback», l’importo dei dazi e delle tasse all’importazione rimborsato in applicazione del regime di drawback (rimborso);
+F2./E3. per «merci equivalenti», le merci nazionali o importate identiche nella loro
+specie, qualità e caratteristiche tecniche a quelle poste in regime di drawback che sostituiscono;
+68
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
 
 0.631.21
 
-merci, permette di ottenere il rimborso (totale o parziale) dei dazi e
-delle tasse all’importazione riscossi sulle merci esportate, sui prodotti in
-esse contenuti, o su quelle consumate durante la loro produzione.
+F3./E2. per «regime del drawback», il regime doganale che, all’esportazione di
+merci, permette di ottenere il rimborso (totale o parziale) dei dazi e delle
+tasse all’importazione riscossi sulle merci esportate, sui prodotti in esse
+contenuti, o su quelle consumate durante la loro produzione.
+
 Principio
 3.1
 
@@ -3405,6 +3403,7 @@ Norma
 
 Il regime di drawback è disciplinato dalle disposizioni del presente Capitolo e, se
 sono applicabili, dalle disposizioni dell’allegato generale.
+
 Campo d’applicazione
 3.2
 
@@ -3418,6 +3417,7 @@ Pratica raccomandata
 La legislazione nazionale deve comprendere disposizioni d’applicazione del regime
 di drawback nel caso in cui le merci che sono state assoggettate a dazi e tasse
 all’importazione sono state sostituite da merci equivalenti utilizzate per la produzione di merci esportate.
+
 Condizioni obbligatorie
 3.4
 
@@ -3426,6 +3426,7 @@ Norma
 La dogana non interrompe il pagamento del drawback adducendo quale unico motivo il fatto che al momento dell’importazione delle merci per l’immissione in consumo l’importatore non ha comunicato l’intenzione di chiedere il drawback
 all’esportazione. Allo stesso modo, l’esportazione delle merci non è obbligatoria se
 la dichiarazione è stata fatta al momento dell’importazione.
+
 Durata del soggiorno delle merci nel territorio doganale
 3.5
 
@@ -3441,6 +3442,12 @@ Pratica raccomandata
 Se le domande di drawback non sono più accettate alla scadenza di un termine
 prefissato, questo deve poter essere prorogato per motivi, segnatamente di ordine
 commerciale, ritenuti validi dalla dogana.
+69
+
+0.631.21
+
+Ordinamento generale delle dogane
+
 Pagamento del drawback
 3.7
 
@@ -3448,13 +3455,7 @@ Norma
 
 Il drawback è pagato il più presto possibile previa verifica degli elementi della
 richiesta.
-
-67
-
-0.631.21
 3.8
-
-Ordinamento generale delle dogane
 
 Pratica raccomandata
 
@@ -3473,7 +3474,7 @@ Pratica raccomandata
 
 Su richiesta, la dogana deve versare periodicamente il drawback per le merci esportate in un determinato lasso di tempo.
 
-68
+70
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
@@ -3487,14 +3488,10 @@ Capitolo 1
 Ammissione temporanea
 Definizione
 Ai fini del presente Capitolo si intende:
-F1./E1.
-
-per «ammissione temporanea», il regime doganale che permette di
-ricevere in un territorio doganale in sospensione totale o parziale dei
-dazi e delle tasse all’importazione, talune merci importate a uno scopo
-definito e destinate a essere riesportate entro un dato termine, senza
-aver subito modifiche, ad eccezione del normale deprezzamento a
-seguito dell’uso che ne è stato fatto.
+F1./E1. per «ammissione temporanea», il regime doganale che permette di ricevere
+in un territorio doganale in sospensione totale o parziale dei dazi e delle
+tasse all’importazione, talune merci importate a uno scopo definito e destinate a essere riesportate entro un dato termine, senza aver subito modifiche, ad eccezione del normale deprezzamento a seguito dell’uso che ne è
+stato fatto.
 
 Principio
 1.1
@@ -3503,6 +3500,7 @@ Norma
 
 L’ammissione temporanea è disciplinata dalle disposizioni del presente Capitolo e,
 se sono applicabili, dalle disposizioni dell’allegato generale.
+
 Campo d’applicazione
 1.2
 
@@ -3529,17 +3527,18 @@ Pratica raccomandata
 
 L’ammissione temporanea dovrebbe essere accordata senza riguardo al Paese
 d’origine, di provenienza o di destinazione delle merci.
+
+71
+
+0.631.21
 1.6
+
+Ordinamento generale delle dogane
 
 Norma
 
 Le merci in ammissione temporanea possono subire le operazioni necessarie alla
 loro conservazione durante il loro soggiorno nel territorio doganale.
-69
-
-0.631.21
-
-Ordinamento generale delle dogane
 
 Formalità necessarie per l’ammissione temporanea
 1.7
@@ -3568,6 +3567,7 @@ Le Parti contraenti devono esaminare attentamente la possibilità di aderire agl
 strumenti internazionali relativi all’ammissione temporanea, allo scopo di permettere
 loro di accettare i documenti e le garanzie emessi dalle organizzazioni internazionali
 in vece dei documenti doganali nazionali e della garanzia.
+
 Misure di identificazione
 1.11
 
@@ -3582,13 +3582,22 @@ Pratica raccomandata
 Per l’identificazione delle merci poste in ammissione temporanea, la dogana deve
 adottare misure di identificazione proprie unicamente se i mezzi commerciali non
 sono sufficienti.
+
 Termine per la riesportazione
 1.13
 
 Norma
 
 L’autorità doganale fissa, per ogni caso, il termine di ammissione temporanea.
+
+72
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
 1.14
+
+0.631.21
 
 Pratica raccomandata
 
@@ -3602,13 +3611,6 @@ Se le merci assoggettate al regime dell’ammissione temporanea non possono esse
 riesportate in seguito a sequestro e che tale sequestro non sia stato effettuato dietro
 richiesta di privati, l’obbligo di riesportazione deve essere sospeso per la durata del
 sequestro.
-
-70
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
-0.631.21
 
 Trasferimento dell’ammissione temporanea
 1.16
@@ -3657,6 +3659,12 @@ Pratica raccomandata
 
 Se la garanzia è stata costituita sotto forma di consegna di denaro contante, il rimborso di questa garanzia deve poter essere effettuato dall’ufficio d’uscita, anche se è
 differente dall’ufficio d’entrata.
+73
+
+0.631.21
+
+Ordinamento generale delle dogane
+
 Casi di ammissione temporanea
 a) Sospensione totale dei dazi e delle tasse all’importazione
 1.22
@@ -3665,17 +3673,7 @@ Pratica raccomandata
 
 L’ammissione temporanea in sospensione totale dei dazi e delle tasse all’importazione deve essere accordata alle merci riprese nei seguenti allegati della Convenzione del 26 giugno 19909 relativa all’importazione temporanea (Convenzione di
 Istanbul):
-
-9
-
-RS 0.631.24
-
-71
-
-0.631.21
 1)
-
-Ordinamento generale delle dogane
 
 «Merci destinate a essere presentate o utilizzate in occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga», allegato B.1;
 
@@ -3721,7 +3719,11 @@ Le merci non contemplate dalla pratica raccomandata 22 e le merci di cui alla pr
 di una sospensione totale, devono beneficiare dell’ammissione temporanea almeno
 in sospensione parziale dei dazi e tasse all’importazione.
 
-72
+9
+
+74
+
+RS 0.631.24
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
@@ -3738,35 +3740,33 @@ Ai fini del presente Capitolo s’intende:
 F1./E5.
 
 per «ammissione temporanea», il regime doganale in applicazione del
-quale si possono ricevere nel territorio doganale, con sospensione dei
-dazi e tasse all’importazione, taluni beni importati per un determinato
-scopo e destinati ad essere riesportati, entro un termine stabilito, senza
-aver subito modifiche, ad eccezione del normale deprezzamento a causa
-dell’uso che ne è stato fatto;
+quale si possono ricevere nel territorio doganale, con sospensione dei dazi
+e tasse all’importazione, taluni beni importati per un determinato scopo e
+destinati ad essere riesportati, entro un termine stabilito, senza aver subito
+modifiche, ad eccezione del normale deprezzamento a causa dell’uso che
+ne è stato fatto;
 
 F2./E1.
 
 per «doppio circuito», il sistema di controllo doganale semplificato che
-permette ai viaggiatori, al loro arrivo, di dichiarare scegliendo tra due
-tipi di circuito: l’uno (circuito verde) per i viaggiatori privi di merci o
-che hanno unicamente merci ammissibili in franchigia dei dazi e tasse
-all’importazione e che non sono soggette a divieti o restrizioni all’importazione; l’altro (circuito rosso) per i viaggiatori che non soddisfano
-tali condizioni;
+permette ai viaggiatori, al loro arrivo, di dichiarare scegliendo tra due tipi
+di circuito: l’uno (circuito verde) per i viaggiatori privi di merci o che
+hanno unicamente merci ammissibili in franchigia dei dazi e tasse
+all’importazione e che non sono soggette a divieti o restrizioni all’importazione; l’altro (circuito rosso) per i viaggiatori che non soddisfano tali
+condizioni;
 
 F3./E4.
 
 per «effetti personali», tutti i beni, nuovi od usati di cui un viaggiatore
-possa ragionevolmente aver bisogno per uso personale durante il viaggio, in considerazione di tutte le circostanze del viaggio, ad esclusione
-di qualunque bene importato o esportato a fini commerciali;
+possa ragionevolmente aver bisogno per uso personale durante il viaggio,
+in considerazione di tutte le circostanze del viaggio, ad esclusione di qualunque bene importato o esportato a fini commerciali;
 
 F4./E2.
 
 per «mezzi di trasporto ad uso privato», i veicoli stradali a motore e i
-rimorchi, battelli, ed aeronavi, nonché i relativi pezzi di ricambio,
-accessori ed attrezzature normali, importati o esportati dall’interessato
-esclusivamente per uso personale, e non per il trasporto a titolo oneroso
-di persone né per il trasporto industriale o commerciale di merci, a titolo
-oneroso o gratuito;
+rimorchi, battelli, ed aeronavi, nonché i relativi pezzi di ricambio, accessori ed attrezzature normali, importati o esportati dall’interessato esclusivamente per uso personale, e non per il trasporto a titolo oneroso di persone
+né per il trasporto industriale o commerciale di merci, a titolo oneroso o
+gratuito;
 
 F5./E3.
 
@@ -3778,7 +3778,7 @@ questo territorio; e
 normale («residente che lascia il proprio Paese») o che vi ritorna
 («residente di ritorno nel proprio Paese»).
 
-73
+75
 
 0.631.21
 
@@ -3796,6 +3796,7 @@ generale.
 Norma
 
 Le agevolazioni doganali previste dal presente Capitolo sono accordate ai viaggiatori indipendentemente dalla loro cittadinanza/nazionalità.
+
 Campo d’applicazione
 1.3
 
@@ -3842,7 +3843,7 @@ La dogana, in collaborazione con altri servizi e le aziende, deve sforzarsi d’
 le informazioni preliminari a livello internazionale disponibili, concernenti i viaggiatori, allo scopo di facilitare il controllo doganale dei viaggiatori e lo sdoganamento
 delle merci trasportate.
 
-74
+76
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
@@ -3912,7 +3913,7 @@ Pratica raccomandata
 Le carte di credito e le carte bancarie devono essere accettate, ogni volta per quanto
 possibile, come mezzo di pagamento dei servizi resi dalla dogana anche per il pagamento di dazi e tasse.
 
-75
+77
 
 0.631.21
 
@@ -3981,7 +3982,7 @@ Norma
 Oltre agli abiti, agli articoli da toeletta e agli altri oggetti aventi manifestamente
 carattere personale, sono considerati effetti personali i seguenti oggetti:
 
-76
+78
 
 –
 
@@ -4085,7 +4086,7 @@ mezzi di trasporto appartenenti ai non residenti, presi a noleggio o in prestito
 arrivino contemporaneamente al viaggiatore sia che vengano introdotti prima o dopo
 il suo arrivo.
 
-77
+79
 
 0.631.21
 1.26
@@ -4125,6 +4126,7 @@ Norma
 
 I pezzi di ricambio necessari per riparare un mezzo di trasporto ad uso privato che si
 trova temporaneamente nel Paese beneficiano dell’ammissione temporanea.
+
 Riesportazione
 1.31
 
@@ -4138,6 +4140,7 @@ Norma
 
 La dogana non deve esigere dai non residenti la riesportazione dei loro mezzi di
 trasporto ad uso privato o dei loro effetti personali che sono stati gravemente danneggiati o distrutti in seguito ad incidente o a forza maggiore.
+
 Partenza
 1.33
 
@@ -4145,19 +4148,20 @@ Norma
 
 Le formalità doganali applicabili ai viaggiatori che lasciano il Paese devono essere
 più semplici possibile.
-1.34
 
-Norma
-
-I viaggiatori sono autorizzati ad esportare merci a fini commerciali, purché si conformino alle formalità necessarie e paghino dazi e tasse all’esportazione eventualmente esigibili.
-78
+80
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
 
-1.35
+1.34
 
 0.631.21
+
+Norma
+
+I viaggiatori sono autorizzati ad esportare merci a fini commerciali, purché si conformino alle formalità necessarie e paghino dazi e tasse all’esportazione eventualmente esigibili.
+1.35
 
 Norma
 
@@ -4176,6 +4180,7 @@ Pratica raccomandata
 Se la garanzia è stata costituita da deposito in denaro, il rimborso della garanzia deve
 poter essere effettuato dall’ufficio di riesportazione, anche se è diverso da quello
 d’entrata.
+
 Viaggiatori in transito
 1.38
 
@@ -4185,7 +4190,9 @@ I viaggiatori in transito che non lasciano la zona di transito non sono soggetti
 alcun controllo doganale. Tale disposizione non impedisce alla dogana di esercitare
 una vigilanza generale nelle zone di transito e di prendere le misure necessarie
 qualora si sospetti un’infrazione doganale.
-Informazioni concernenti le agevolazioni doganali applicabili ai viaggiatori
+
+Informazioni concernenti le agevolazioni doganali applicabili ai
+viaggiatori
 1.39
 
 Pratica raccomandata
@@ -4194,6 +4201,12 @@ Le informazioni relative alle agevolazioni doganali applicabili ai viaggiatori d
 essere stampate nelle lingue ufficiali del Paese, e in qualsiasi altra lingua ritenuta
 utile.
 
+81
+
+0.631.21
+
+Ordinamento generale delle dogane
+
 Capitolo 2
 Traffico postale
 Definizioni
@@ -4201,38 +4214,29 @@ Ai fini del presente Capitolo s’intende:
 F1./E1.
 
 per «CN22/23», i moduli speciali di dichiarazione applicabili agli invii
-postali e descritti negli Atti dell’Unione postale universale attualmente
-in vigore;
+postali e descritti negli Atti dell’Unione postale universale attualmente in
+vigore;
 
 F2./E3.
 
-per «invii postali», gli invii della posta-lettere e i pacchi portati dai
-servizi postali o per conto di questi ultimi nel modo descritto negli atti
+per «invii postali», gli invii della posta-lettere e i pacchi portati dai servizi
+postali o per conto di questi ultimi nel modo descritto negli atti
 dell’Unione postale universale attualmente in vigore;
 
 F3./E2.
 
 per «formalità doganali applicabili agli invii postali», tutte le operazioni
-da svolgere dalla parte interessata e dalla dogana in materia di traffico
-postale;
-79
-
-0.631.21
-
-Ordinamento generale delle dogane
+da svolgere dalla parte interessata e dalla dogana in materia di traffico postale;
 
 F4./E5.
 
-per «Unione postale universale», l’organizzazione intergovernativa
-fondata nel 1874 dal Trattato di Berna sotto il nome di «Unione generale delle poste», che nel 1878 assunse la denominazione di «Unione
-postale universale (UPU)» e che, dal 1948, è un’istituzione specializzata
-delle Nazioni Unite;
+per «Unione postale universale», l’organizzazione intergovernativa fondata nel 1874 dal Trattato di Berna sotto il nome di «Unione generale delle
+poste», che nel 1878 assunse la denominazione di «Unione postale universale (UPU)» e che, dal 1948, è un’istituzione specializzata delle Nazioni
+Unite;
 
 F5./E4.
 
-per «servizio postale», l’organismo pubblico o privato abilitato dal
-governo a fornire servizi internazionali retti dagli Atti dell’Unione
-postale universale attualmente in vigore.
+per «servizio postale», l’organismo pubblico o privato abilitato dal governo a fornire servizi internazionali retti dagli Atti dell’Unione postale universale attualmente in vigore.
 
 Principi
 2.1
@@ -4248,6 +4252,7 @@ Norma
 La legislazione nazionale precisa le responsabilità e gli obblighi rispettivi della
 dogana e del servizio postale per quanto concerne il trattamento doganale degli invii
 postali.
+
 Sdoganamento degli invii postali
 2.3
 
@@ -4257,7 +4262,14 @@ Gli invii postali sono sdoganati al più presto possibile.
 a) Situazione delle merci nei confronti della dogana
 2.4
 
+82
+
 Norma
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
 
 L’esportazione di merci negli invii postali è autorizzata, tanto nel caso in cui le
 merci si trovino in libera circolazione oppure sotto regime doganale.
@@ -4281,14 +4293,6 @@ Norma
 
 La dogana non esige che gli invii postali le siano presentati ai fini del controllo,
 salvo se:
-
-80
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
-0.631.21
-
 –
 
 contengono delle merci la cui esportazione deve essere attestata;
@@ -4343,18 +4347,25 @@ all’esportazione;
 
 le merci di cui l’esportazione deve essere attestata;
 
+83
+
+0.631.21
 –
+
+Ordinamento generale delle dogane
 
 le merci importate destinate a essere immesse sotto un altro regime doganale
 diverso dall’immissione in consumo.
 
 In questi casi è richiesta una dichiarazione distinta di merci.
+
 Invii postali in transito
 2.10
 
 Norma
 
 Le formalità doganali non sono applicabili agli invii postali in transito.
+
 Copertura dei dazi e delle tasse
 2.11
 
@@ -4363,27 +4374,23 @@ Norma
 La dogana prevede disposizioni le più semplici possibili per la copertura dei dazi e
 delle tasse applicabili alle merci contenute negli invii postali.
 
-81
-
-0.631.21
-
-Ordinamento generale delle dogane
-
 Capitolo 5
 Invii di soccorso
 Definizione
 Ai fini del presente Capitolo s’intende:
-F1./E1.
+F1./E1. per «invii di soccorso»,
+-
 
-per «invii di soccorso»,
-– le merci, compresi i veicoli o altri mezzi di trasporto, le derrate
-alimentari, i medicamenti, i vestiti, le coperte, le tende, le case
-prefabbricate, il materiale di purificazione o d’immagazzinamento
-dell’acqua o altre merci di prima necessità portate per aiutare le
-vittime di catastrofi; e
-– tutto il materiale, i veicoli e altri mezzi di trasporto, gli animali
-addestrati a scopi particolari, i viveri, le forniture, gli effetti personali e altre merci destinate al personale di soccorso per permettergli di portare a termine la missione o d’aiutarlo a vivere e lavorare
-durante la durata della sua missione nel Paese colpito dalla catastrofe.
+le merci, compresi i veicoli o altri mezzi di trasporto, le derrate alimentari, i
+medicamenti, i vestiti, le coperte, le tende, le case prefabbricate, il materiale
+di purificazione o d’immagazzinamento dell’acqua o altre merci di prima
+necessità portate per aiutare le vittime di catastrofi; e
+
+-
+
+tutto il materiale, i veicoli e altri mezzi di trasporto, gli animali addestrati a
+scopi particolari, i viveri, le forniture, gli effetti personali e altre merci destinate al personale di soccorso per permettergli di portare a termine la missione o d’aiutarlo a vivere e lavorare durante la durata della sua missione nel
+Paese colpito dalla catastrofe.
 
 Principi
 5.1
@@ -4397,15 +4404,20 @@ Norma
 
 Lo sdoganamento degli invii di soccorso per l’esportazione, il transito, l’ammissione
 temporanea e l’importazione deve essere effettuato con priorità.
+
+84
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
+
 Campo d’applicazione
 5.3
 
 Norma
 
 In caso d’invii di soccorso, la dogana prevede:
-
-82
-
 –
 
 il deposito di una dichiarazione di merci semplificata, provvisoria o incompleta, con riserva che la dichiarazione venga completata in un termine stabilito;
@@ -4426,12 +4438,7 @@ tributi normalmente dovuti in tale contesto; e
 
 la verifica delle merci o il prelevamento di campioni, o le due cose alla volta, unicamente in circostanze eccezionali.
 
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
 5.4
-
-0.631.21
 
 Pratica raccomandata
 
@@ -4453,7 +4460,7 @@ organismo o sotto il suo controllo devono essere ammessi in franchigia di dazi e
 tasse all’importazione e liberi da ogni divieto o restrizione di carattere economico
 all’importazione.
 
-83
+85
 
 0.631.21
 
@@ -4466,26 +4473,13 @@ Capitolo 1
 Regole d’origine
 Definizioni
 Ai fini del presente Capitolo s’intende:
-F1./E3.
-
-per «criterio della trasformazione sostanziale», il criterio secondo il
-quale l’origine delle merci viene determinata considerando come Paese
-di origine quello in cui è stata effettuata l’ultima trasformazione o
-lavorazione sostanziale giudicata sufficiente per conferire alle merci il
-proprio carattere essenziale;
-
-F2./E1.
-
-per «Paese d’origine delle merci» il Paese nel quale le merci sono state
-prodotte o fabbricate, secondo i criteri stabiliti per l’applicazione della
-tariffa doganale, per le restrizioni quantitative, nonché per qualsiasi
-altra misura connessa con gli scambi;
-
-F3./E2.
-
-per «regole d’origine», le disposizioni specifiche applicate da un Paese
-per determinare l’origine delle merci e derivanti da principi fissati dalla
-legislazione nazionale o da accordi internazionali («criteri d’origine»).
+F1./E3. per «criterio della trasformazione sostanziale», il criterio secondo il quale
+l’origine delle merci viene determinata considerando come Paese di origine quello in cui è stata effettuata l’ultima trasformazione o lavorazione sostanziale giudicata sufficiente per conferire alle merci il proprio carattere
+essenziale;
+F2./E1. per «Paese d’origine delle merci» il Paese nel quale le merci sono state
+prodotte o fabbricate, secondo i criteri stabiliti per l’applicazione della tariffa doganale, per le restrizioni quantitative, nonché per qualsiasi altra misura connessa con gli scambi;
+F3./E2. per «regole d’origine», le disposizioni specifiche applicate da un Paese per
+determinare l’origine delle merci e derivanti da principi fissati dalla legislazione nazionale o da accordi internazionali («criteri d’origine»).
 
 Principio
 1.1
@@ -4496,6 +4490,7 @@ Le regole d’origine necessarie per l’attuazione delle misure della cui appli
 responsabile la dogana, sia all’importazione sia all’esportazione, sono disciplinate
 dalle disposizioni del presente Capitolo e, se sono applicabili, dalle disposizioni
 dell’allegato generale.
+
 Regole d’origine
 1.2
 
@@ -4504,7 +4499,7 @@ Norma
 Le merci interamente prodotte in un determinato Paese sono considerate originarie
 di tale Paese. Si considerano interamente ottenuti in un determinato Paese soltanto:
 
-84
+86
 
 a)
 
@@ -4527,15 +4522,15 @@ e)
 
 i prodotti della caccia e della pesca ivi praticate;
 
-f)
-
-i prodotti della pesca marittima e gli altri prodotti estratti dal mare da navi di
-tale Paese;
-
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
 
 0.631.21
+
+f)
+
+i prodotti della pesca marittima e gli altri prodotti estratti dal mare da navi di
+tale Paese;
 
 g)
 
@@ -4601,17 +4596,19 @@ b)
 
 manipolazioni dirette a migliorare la presentazione o la qualità commerciale
 dei prodotti o a condizionarli per il trasporto, come l’apertura dei colli,
-l’estrazione del contenuto e la suddivisione per voce doganale, il ricondizionamento dei colli;
 
+87
+
+0.631.21
+
+Ordinamento generale delle dogane
+
+l’estrazione del contenuto e la suddivisione per voce doganale, il ricondizionamento dei colli;
 c)
 
 semplici operazioni di montaggio;
-85
 
-0.631.21
 d)
-
-Ordinamento generale delle dogane
 
 miscugli di merci di origine diversa, purché le caratteristiche del prodotto
 ottenuto non siano essenzialmente differenti dalle caratteristiche delle merci
@@ -4657,6 +4654,14 @@ Norma
 Ai fini della determinazione dell’origine delle merci, non si tiene conto dell’origine
 dei prodotti energetici, degli impianti, delle macchine e delle attrezzature utilizzati
 durante la trasformazione o la lavorazione delle merci.
+
+88
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
+
 Regola del trasporto diretto
 1.12
 
@@ -4667,13 +4672,6 @@ dal Paese di origine, devono essere accordate deroghe, in particolare per ragion
 geografiche (ad esempio, nel caso di Paesi privi di sbocco diretto al mare), e nel caso
 delle merci che rimangono sotto il controllo della dogana nei Paesi terzi (ad esempio, nel caso di merci esposte in fiere o esposizioni ovvero collocate in depositi
 doganali).
-
-86
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
-0.631.21
 
 Informazioni sulle regole di origine
 1.13
@@ -4690,18 +4688,14 @@ Definizioni
 Ai fini del presente Capitolo s’intende:
 F1./E5.
 
-per «certificato di denominazione regionale», un certificato redatto
-secondo le regole stabilite da un’autorità o da un organismo riconosciuto e attestante che le merci che ivi figurano possono beneficiare di
-una denominazione propria di una determinata regione (ad esempio,
-vini di Champagne, Porto, formaggio Parmigiano, ecc.);
+per «certificato di denominazione regionale», un certificato redatto secondo le regole stabilite da un’autorità o da un organismo riconosciuto e attestante che le merci che ivi figurano possono beneficiare di una denominazione propria di una determinata regione (ad esempio, vini di Champagne,
+Porto, formaggio Parmigiano, ecc.);
 
 F2./E1.
 
-per «certificato di origine», un modulo specifico che consente l’identificazione delle merci e nel quale l’autorità o l’organismo autorizzato a
-rilasciarlo certifica espressamente che le merci cui il certificato si
-riferisce sono originarie di un determinato Paese. Tale certificato può
-anche comportare una dichiarazione del fabbricante, del produttore, del
-fornitore, dell’esportatore o di altra persona competente;
+per «certificato di origine», un modulo specifico che consente l’identificazione delle merci e nel quale l’autorità o l’organismo autorizzato a rilasciarlo certifica espressamente che le merci cui il certificato si riferisce
+sono originarie di un determinato Paese. Tale certificato può anche comportare una dichiarazione del fabbricante, del produttore, del fornitore,
+dell’esportatore o di altra persona competente;
 
 F3./E2.
 
@@ -4712,12 +4706,18 @@ F4./E3.
 
 per «dichiarazione di origine», un’appropriata dichiarazione riguardante
 l’origine delle merci, che il fabbricante, il produttore, il fornitore,
-l’esportatore o altra persona competente iscrive sulla fattura commerciale o su altro documento relativo alle merci in occasione dell’esportazione;
+l’esportatore o altra persona competente iscrive sulla fattura commerciale
+o su altro documento relativo alle merci in occasione dell’esportazione;
 
 F5./E4.
 
 per «prova documentaria dell’origine», un certificato di origine, una
 dichiarazione certificata di origine o una dichiarazione di origine.
+89
+
+0.631.21
+
+Ordinamento generale delle dogane
 
 Principio
 2.1
@@ -4726,12 +4726,6 @@ Norma
 
 Le condizioni alle quali vengono richieste, stabilite e rilasciate le prove documentarie relative all’origine delle merci sono disciplinate dalle disposizioni del presente
 Capitolo e, se sono applicabili, dalle disposizioni dell’allegato generale.
-
-87
-
-0.631.21
-
-Ordinamento generale delle dogane
 
 Caso di esigibilità di prove documentarie dell’origine
 2.2
@@ -4789,21 +4783,22 @@ Pratica raccomandata
 Le prove documentarie fornite dalle autorità competenti del Paese di origine possono
 essere richieste solo nei casi in cui la dogana del Paese di importazione ha sospetti di
 frode.
-Casi di applicazione e forme dei vari tipi di prove documentarie dell’origine
-a) Certificato di origine
-Forma e contenuto
-2.6
-
-Pratica raccomandata
-
-Quando le Parti contraenti riprendono in esame i moduli attualmente in uso o elaborano nuovi modelli di certificato d’origine, possono utilizzare il modello di formula88
+90
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
 
 0.631.21
 
-rio che figura nell’appendice I del presente Capitolo, conformemente alle note di cui
+Casi di applicazione e forme dei vari tipi di prove documentarie
+dell’origine
+a) Certificato di origine
+Forma e contenuto
+2.6
+
+Pratica raccomandata
+
+Quando le Parti contraenti riprendono in esame i moduli attualmente in uso o elaborano nuovi modelli di certificato d’origine, possono utilizzare il modello di formulario che figura nell’appendice I del presente Capitolo, conformemente alle note di cui
 all’appendice II e tenendo conto delle regole di cui all’appendice III.
 Le Parti contraenti che avessero adeguato i propri modelli di certificato d’origine al
 modello che figura nell’appendice I del presente Capitolo dovrebbero notificarlo al
@@ -4841,7 +4836,13 @@ inoltrate attraverso un Paese terzo, la compilazione dei certificati d’origine
 essere effettuata dalle autorità o dagli organismi abilitati a rilasciarli in quel Paese
 terzo sulla base di un certificato d’origine precedentemente rilasciato nel Paese
 d’origine delle merci.
+
+91
+
+0.631.21
 2.11
+
+Ordinamento generale delle dogane
 
 Pratica raccomandata
 
@@ -4859,14 +4860,8 @@ a)
 
 merci oggetto di piccole spedizioni, dirette a privati o contenute nei bagagli
 dei viaggiatori, purché si tratti di importazioni di carattere non commerciale
-
-89
-
-0.631.21
-
-Ordinamento generale delle dogane
-
 e il valore globale dell’importazione non sia superiore a un importo di almeno 500 dollari USA;
+
 b)
 
 merci oggetto di spedizioni commerciali, il cui valore globale non sia superiore a un importo di almeno 300 dollari USA.
@@ -4888,11 +4883,9 @@ Definizioni
 Ai fini del presente Capitolo s’intende:
 F1./E1.
 
-per «certificato di origine», un modulo specifico che consente l’identificazione delle merci e nel quale l’autorità o l’organismo autorizzato a
-rilasciarlo certifica espressamente che le merci cui il certificato si
-riferisce sono originarie di un determinato Paese. Tale certificato può
-anche comportare una dichiarazione del fabbricante, del produttore, del
-fornitore, dell’esportatore o di altra persona competente;
+per «certificato di origine», un modulo specifico che consente l’identificazione delle merci e nel quale l’autorità o l’organismo autorizzato a rilasciarlo certifica espressamente che le merci cui il certificato si riferisce
+sono originarie di un determinato Paese. Tale certificato può anche comportare una dichiarazione del fabbricante, del produttore, del fornitore,
+dell’esportatore o di altra persona competente;
 
 F2./E2.
 
@@ -4903,8 +4896,16 @@ F3./E3.
 
 per «dichiarazione di origine», un’appropriata dichiarazione riguardante
 l’origine delle merci, che il fabbricante, il produttore, il fornitore,
-l’esportatore o altra persona competente iscrive sulla fattura commerciale o su altro documento relativo alle merci in occasione dell’esportazione;
+l’esportatore o altra persona competente iscrive sulla fattura commercia-
 
+92
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
+
+le o su altro documento relativo alle merci in occasione dell’esportazione;
 F4./E4.
 
 per «prova documentaria dell’origine», un certificato di origine, una
@@ -4920,13 +4921,6 @@ prove documentarie dell’origine sono disciplinate dalle disposizioni del prese
 Capitolo e, nella misura in cui esse sono applicate, dalle disposizioni dell’Allegato
 generale.
 
-90
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
-0.631.21
-
 Reciprocità
 3.2
 
@@ -4934,6 +4928,7 @@ Norma
 
 È lasciata facoltà di non dare seguito alla richiesta all’autorità competente della
 Parte contraente alla quale è indirizzata una domanda nel caso in cui la Parte contraente stessa non sia in grado, nel caso inverso, di fornire l’assistenza domandata.
+
 Richiesta di controllo
 3.3
 
@@ -4961,7 +4956,13 @@ Norma
 Le richieste di controllo per sondaggio che mirano alla Pratica raccomandata 3,
 paragrafo c) summenzionata, sono formulate come tali e vanno limitate al minimo
 indispensabile per assicurare il controllo adeguato.
+
+93
+
+0.631.21
 3.5
+
+Ordinamento generale delle dogane
 
 Norma
 
@@ -4992,12 +4993,7 @@ L’autorità competente che riceve una richiesta di controllo rilasciata da una
 contraente che ha accettato il presente Capitolo risponde a questa richiesta dopo
 avere proceduto lei stessa al controllo richiesto oppure affida lo svolgimento delle
 inchieste sia ad altre unità amministrative sia a un organo abilitato a quest’effetto.
-91
-
-0.631.21
 3.7
-
-Ordinamento generale delle dogane
 
 Norma
 
@@ -5017,6 +5013,7 @@ Norma
 
 La richiesta di controllo deve essere fatta in un termine determinato che, salvo
 circostanze eccezionali, non dovrà sorpassare un anno a contare dalla data di presentazione del documento all’ufficio doganale della Parte contraente richiedente.
+
 Ritiro della merce
 3.10
 
@@ -5025,6 +5022,14 @@ Norma
 La richiesta di controllo non ostacola il ritiro della merce, nella misura in cui queste
 merci non siano considerate oggetto di divieti o restrizioni all’importazione e che
 non sussista nessun sospetto di frode.
+
+94
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+0.631.21
+
 Disposizioni diverse
 3.11
 
@@ -5049,12 +5054,11 @@ autorità competenti per ricevere le richieste di controllo e comunicano l’ind
 Segretario generale del Consiglio. Lo stesso trasmette le notifiche ricevute in tale
 ambito alle altre Parti contraenti che hanno accettato il presente Capitolo.
 
-92
+95
 
 0.631.21
 
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
+Ordinamento generale delle dogane
 
 Appendice I
 1. Exporter (name, address, country
@@ -5097,6 +5101,8 @@ Marchi e numeri:
 Numero e natura dei colli:
 Designazione delle merci
 
+96
+
 6. Gross weight
 Poids brut
 Bruttogewicht
@@ -5104,16 +5110,15 @@ Peso lordo
 
 7.
 
-93
-
-0.631.21
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
 
 8. Other information
 Autres renseignements
 Weitere Angaben
 Altre indicazioni
 
-Ordinamento generale delle dogane
+0.631.21
 
 It is hereby certified that the abovementioned goods originate in:
 Il est certifié par la présente que les
@@ -5145,8 +5150,6 @@ Luogo e data del rilascio
 
 Stamp – Timbre – Stempel – Timbro
 
-94
-
 Authorised signature
 Signature autorisée
 Rechtsgültige Unterschrift
@@ -5154,10 +5157,11 @@ Firma autorizzata
 ……………………………………………
 ……………………………………………
 
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
+97
 
 0.631.21
+
+Ordinamento generale delle dogane
 
 Appendice II
 
@@ -5183,88 +5187,52 @@ possano essere presentate domande di controllo a posteriori, uno spazio può ess
 previsto a tal fine sul retro del certificato.
 6. Le osservazioni che seguono riguardano i riquadri che figurano sul modello di
 formulario:
-Riquadro n. 1:
-
-La dicitura «esportatore» può essere sostituita con «speditore»,
+Riquadro n. 1: La dicitura «esportatore» può essere sostituita con «speditore»,
 «produttore», «fornitore» ecc.
-
-Riquadro n. 2:
-
-Un solo esemplare di certificato d’origine può essere contraddistinto dalla parola «originale» posta accanto al titolo del documento.
-Qualora venga rilasciato un certificato d’origine per sostituire un
-certificato originale andato perduto, il certificato sostituivo deve
-essere contraddistinto dalla parola «duplicato» posta accanto al
-titolo del documento. Le copie di un certificato originale o di un
-duplicato debbono recare la dicitura «copia» accanto al titolo.
+Riquadro n. 2: Un solo esemplare di certificato d’origine può essere contraddistinto
+dalla parola «originale» posta accanto al titolo del documento. Qualora venga rilasciato un certificato d’origine per sostituire un certificato originale andato perduto, il certificato sostituivo deve essere
+contraddistinto dalla parola «duplicato» posta accanto al titolo del
+documento. Le copie di un certificato originale o di un duplicato
+debbono recare la dicitura «copia» accanto al titolo.
 Questo riquadro è altresì destinato ad accogliere il nome (logotipo,
-emblema ecc.) dell’autorità che rilascia il certificato. Occorre
-inoltre lasciare uno spazio libero per altri usi ufficiali.
+emblema ecc.) dell’autorità che rilascia il certificato. Occorre inoltre
+lasciare uno spazio libero per altri usi ufficiali.
+Riquadro n. 3: Le indicazioni previste in questo riquadro possono essere sostituite
+dalla dicitura «all’ordine», eventualmente seguita dal nome del Paese di destinazione.
 
-Riquadro n. 3:
-
-Le indicazioni previste in questo riquadro possono essere sostituite
-dalla dicitura «all’ordine», eventualmente seguita dal nome del
-Paese di destinazione.
-
-95
-
-0.631.21
-
-Ordinamento generale delle dogane
-
-Riquadro n. 4:
-
-Questo riquadro può essere utilizzato per fornire indicazioni supplementari sul mezzo di trasporto, sull’itinerario ecc., che possono
-essere inserite, se necessario, anche dall’autorità che emette il
-certificato.
-
-Riquadro n. 5:
-
-Qualora sia necessario contrassegnare con un numero articoli
-differenti, questa indicazione può essere inserita preferibilmente a
-margine di questo riquadro, oppure all’inizio di ciascuna riga del
-riquadro stesso. L’espressione «marchi e numeri» può essere
-separata da «numero e natura dei colli» e da «designazione delle
-merci» con una linea verticale. In mancanza di tale linea, queste
-diciture dovranno essere separate da spazi sufficientemente grandi.
-La designazione delle merci può essere completata dal numero
-della voce della nomenclatura di Bruxelles applicabile, posto
-preferibilmente nella parte destra della colonna. Qualora siano
-richieste, le indicazioni relative ai criteri di origine dovranno
-quindi essere separate dalle altre mediante una linea verticale.
-
-Riquadro n. 6:
-
-In genere, il peso lordo dovrebbe essere sufficiente per assicurare
-l’identificazione delle merci.
-
-Riquadro n. 7:
-
-Questa colonna viene lasciata in bianco per ricevere le indicazioni
-complementari quali misurazioni o per i riferimenti ad altri documenti (ad esempio, fatture commerciali).
-
-Riquadri n. 6
-e n. 7:
-
-Gli altri quantitativi che l’esportatore può indicare per facilitare
-l’identificazione delle merci possono essere indicati nell’uno e
-nell’altro riquadro, a seconda dei casi.
-
-Riquadro n. 8:
-
-Questa parte è riservata all’apposizione dell’attestazione dell’autorità competente (formulazione dell’attestazione, timbri, firme, data,
-luogo del rilascio, ecc.). La formulazione esatta dei testi, ecc. è
-lasciata alla discrezione dell’autorità che rilascia il certificato, in
-quanto la formulazione del modello di modulo è data soltanto a
-titolo di esempio. In questo riquadro può eventualmente figurare
-anche una dichiarazione firmata dall’esportatore (oppure del fornitore o del fabbricante).
-
-96
+98
 
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
 
 0.631.21
+
+Riquadro n. 4: Questo riquadro può essere utilizzato per fornire indicazioni supplementari sul mezzo di trasporto, sull’itinerario ecc., che possono essere inserite, se necessario, anche dall’autorità che emette il certificato.
+Riquadro n. 5: Qualora sia necessario contrassegnare con un numero articoli differenti, questa indicazione può essere inserita preferibilmente a margine di questo riquadro, oppure all’inizio di ciascuna riga del riquadro
+stesso. L’espressione «marchi e numeri» può essere separata da
+«numero e natura dei colli» e da «designazione delle merci» con una
+linea verticale. In mancanza di tale linea, queste diciture dovranno
+essere separate da spazi sufficientemente grandi. La designazione
+delle merci può essere completata dal numero della voce della nomenclatura di Bruxelles applicabile, posto preferibilmente nella parte
+destra della colonna. Qualora siano richieste, le indicazioni relative
+ai criteri di origine dovranno quindi essere separate dalle altre mediante una linea verticale.
+Riquadro n. 6: In genere, il peso lordo dovrebbe essere sufficiente per assicurare
+l’identificazione delle merci.
+Riquadro n. 7: Questa colonna viene lasciata in bianco per ricevere le indicazioni
+complementari quali misurazioni o per i riferimenti ad altri documenti (ad esempio, fatture commerciali).
+Riquadri n. 6 e n. 7: Gli altri quantitativi che l’esportatore può indicare per facilitare
+l’identificazione delle merci possono essere indicati nell’uno e
+nell’altro riquadro, a seconda dei casi.
+Riquadro n. 8: Questa parte è riservata all’apposizione dell’attestazione dell’autorità
+competente (formulazione dell’attestazione, timbri, firme, data, luogo del rilascio, ecc.). La formulazione esatta dei testi, ecc. è lasciata
+alla discrezione dell’autorità che rilascia il certificato, in quanto la
+formulazione del modello di modulo è data soltanto a titolo di esempio. In questo riquadro può eventualmente figurare anche una dichiarazione firmata dall’esportatore (oppure del fornitore o del fabbricante).
+
+99
+
+0.631.21
+
+Ordinamento generale delle dogane
 
 Appendice III
 
@@ -5291,17 +5259,19 @@ l’ha effettuata e vistata dalle autorità o dagli organismi abilitati.
 Gli spazi non utilizzati devono essere sbarrati, in modo da rendere impossibile ogni ulteriore aggiunta.
 
 4.
-Se le esigenze del commercio di esportazione lo richiedono, possono
-essere rilasciate, oltre al certificato, una o più copie di esso.
 
-97
+Se le esigenze del commercio di esportazione lo richiedono, possono essere
+rilasciate, oltre al certificato, una o più copie di esso.
+
+100
 
 0.631.21
 
-Ordinamento generale delle dogane
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
 
 Campo d’applicazione della Convenzione di Kyoto riveduta,
-il 12 dicembre 201310
+il 19 luglio 201610
 Stati partecipanti
 
 Ratifica
@@ -5312,6 +5282,7 @@ di ratifica (Fi)
 Albania
 Algeria
 Arabia Saudita
+Argentina
 Armenia
 Australia
 Austria
@@ -5320,8 +5291,11 @@ Bahrein
 Bangladesh
 Belarus
 Belgio
+Bhutan
 Botswana
 Bulgaria
+Cambogia
+Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
@@ -5342,14 +5316,11 @@ Finlandia
 Francia
 Gabon
 Germania
-Giappone
-Giordania
-Grecia
-India
 
 4 giugno
 26 giugno
 4 maggio
+19 giugno
 19 luglio
 10 ottobre
 30 aprile
@@ -5358,8 +5329,11 @@ India
 27 settembre
 10 gennaio
 30 aprile
+15 settembre
 26 giugno
 17 marzo
+28 giugno
+18 novembre
 9 novembre
 27 giugno
 17 settembre
@@ -5380,20 +5354,15 @@ India
 22 luglio
 15 novembre
 30 aprile
-26 giugno
-8 dicembre
-30 aprile
-3 novembre
 
 10
-
-98
 
 Entrata in vigore
 
 2013 A
 1999 Fi
 2011 A
+2015 A
 2013 A
 2000
 2004 Fi
@@ -5402,8 +5371,11 @@ Entrata in vigore
 2012 A
 2011 A
 2004 Fi
+2014 A
 2006 A
 2004 A
+2014 A
+2014 A
 2000 Fi
 2013 A
 2001
@@ -5424,14 +5396,11 @@ Entrata in vigore
 2004 A
 2012 A
 2004 Fi
-2001 Fi
-2006 A
-2004 Fi
-2005 A
 
 4 settembre
 3 febbraio
 4 agosto
+19 settembre
 19 ottobre
 3 febbraio
 3 febbraio
@@ -5440,8 +5409,11 @@ Entrata in vigore
 27 dicembre
 10 aprile
 3 febbraio
+15 dicembre
 26 settembre
 3 febbraio
+28 settembre
+18 febbraio
 3 febbraio
 27 settembre
 3 febbraio
@@ -5462,18 +5434,11 @@ Entrata in vigore
 3 febbraio
 15 febbraio
 3 febbraio
-3 febbraio
-8 marzo
-3 febbraio
-3 febbraio
-
-RU 2007 2431, 2011 3551, 2012 411 e 2014 93.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
 
 2013
 2006
 2011
+2015
 2013
 2006
 2006
@@ -5482,8 +5447,11 @@ DFAE (www.dfae.admin.ch/trattati).
 2012
 2011
 2006
+2014
 2006
 2006
+2014
+2015
 2006
 2013
 2006
@@ -5504,15 +5472,16 @@ DFAE (www.dfae.admin.ch/trattati).
 2006
 2013
 2006
-2006
-2007
-2006
-2006
+
+RU 2007 2431, 2011 3551, 2012 411, 2014 93, 2016 2765.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+101
 
 0.631.21
 
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
+Ordinamento generale delle dogane
 
 Stati partecipanti
 
@@ -5521,8 +5490,14 @@ Adesione (A)
 Firma senza riserva
 di ratifica (Fi)
 
+Giappone
+Giordania
+Grecia
+India
+Indonesia
 Iran
 Irlanda
+Islanda
 Italia
 Kazakistan
 Kenya
@@ -5542,10 +5517,14 @@ Mongolia
 Montenegro
 Mozambico
 Namibia
+Niger
+Nigeria
 Norvegia
 Nuova Zelanda
+Oman
 Paesi Bassi
 Pakistan
+Papua Nuova Guinea
 Polonia
 Portogallo
 Qatar
@@ -5555,18 +5534,15 @@ Ruanda
 Russia
 Senegal
 Serbia
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Svezia
-Svizzera
 
+26 giugno
+8 dicembre
+30 aprile
+3 novembre
+22 agosto
 20 luglio
 30 aprile
+8 ottobre
 30 aprile
 19 giugno
 25 giugno
@@ -5586,10 +5562,14 @@ Svizzera
 23 giugno
 11 luglio
 3 febbraio
+13 febbraio
+28 giugno
 9 gennaio
 7 luglio
+6 gennaio
 30 aprile
 1° ottobre
+31 gennaio
 9 luglio
 15 aprile
 13 luglio
@@ -5599,20 +5579,19 @@ Svizzera
 4 aprile
 21 marzo
 18 settembre
-19 settembre
-27 aprile
-30 aprile
-26 giugno
-6 dicembre
-18 maggio
-16 agosto
-30 aprile
-26 giugno
+
+102
 
 Entrata in vigore
 
+2001 Fi
+2006 A
+2004 Fi
+2005 A
+2014 A
 2011 A
 2004 Fi
+2015 A
 2004 Fi
 2009 A
 2010 A
@@ -5632,10 +5611,14 @@ Entrata in vigore
 2008 A
 2012 A
 2006 A
+2015 A
+2012 A
 2007 A
 2000 A
+2015 A
 2004 Fi
 2004
+2014 A
 2004
 2005 A
 2009 A
@@ -5645,18 +5628,15 @@ Entrata in vigore
 2011 A
 2006 A
 2007 A
-2002
-2004 A
-2004 Fi
-2009
-2005 A
-2004 A
-2009 A
-2004 Fi
-2004
 
+3 febbraio
+8 marzo
+3 febbraio
+3 febbraio
+22 novembre
 20 ottobre
 3 febbraio
+8 gennaio
 3 febbraio
 19 settembre
 25 settembre
@@ -5676,10 +5656,14 @@ Entrata in vigore
 23 settembre
 11 ottobre
 3 febbraio
+13 maggio
+28 settembre
 9 aprile
 3 febbraio
+6 aprile
 3 febbraio
 3 febbraio
+30 aprile
 3 febbraio
 3 febbraio
 13 ottobre
@@ -5689,18 +5673,15 @@ Entrata in vigore
 4 luglio
 21 giugno
 18 dicembre
-3 febbraio
-3 febbraio
-3 febbraio
-26 settembre
-3 febbraio
-3 febbraio
-16 novembre
-3 febbraio
-3 febbraio
 
+2006
+2007
+2006
+2006
+2014
 2011
 2006
+2016
 2006
 2009
 2010
@@ -5720,10 +5701,14 @@ Entrata in vigore
 2008
 2012
 2006
+2015
+2012
 2007
 2006
+2015
 2006
 2006
+2014
 2006
 2006
 2009
@@ -5733,20 +5718,11 @@ Entrata in vigore
 2011
 2006
 2007
-2006
-2006
-2006
-2009
-2006
-2006
-2009
-2006
-2006
-99
 
 0.631.21
 
-Ordinamento generale delle dogane
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
 
 Stati partecipanti
 
@@ -5755,7 +5731,19 @@ Adesione (A)
 Firma senza riserva
 di ratifica (Fi)
 
+Sierra Leone
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti
+Sudafrica
+Sudan
+Svezia
+Svizzera
 Swaziland
+Thailandia
+Togo
 Turchia
 Ucraina
 Uganda
@@ -5766,7 +5754,19 @@ Yemen
 Zambia
 Zimbabwe
 
+12 giugno
+19 settembre
+27 aprile
+30 aprile
+26 giugno
+6 dicembre
+18 maggio
+16 agosto
+30 aprile
+26 giugno
 31 ottobre
+12 giugno
+28 giugno
 3 maggio
 15 giugno
 27 giugno
@@ -5777,13 +5777,21 @@ Zimbabwe
 1° luglio
 10 febbraio
 
-*
-
-100
-
 Entrata in vigore
 
+2015 A
+2002
+2004 A
+2004 Fi
+2009
+2005 A
+2004 A
+2009 A
+2004 Fi
+2004
 2012 A
+2015 A
+2014 A
 2006 A
 2011 A
 2002 Fi
@@ -5794,7 +5802,19 @@ Entrata in vigore
 2006
 2003
 
+12 settembre
+3 febbraio
+3 febbraio
+3 febbraio
+26 settembre
+3 febbraio
+3 febbraio
+16 novembre
+3 febbraio
+3 febbraio
 31 gennaio
+12 settembre
+28 settembre
 3 agosto
 15 settembre
 3 febbraio
@@ -5805,12 +5825,19 @@ Entrata in vigore
 1° ottobre
 3 febbraio
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
+2015
+2006
+2006
+2006
+2009
+2006
+2006
+2009
+2006
+2006
 2013
+2015
+2014
 2006
 2011
 2006
@@ -5821,15 +5848,15 @@ internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 2006
 2006
 
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+103
 
 0.631.21
 
-101
-
-0.631.21
-
-102
+104
 
 Ordinamento generale delle dogane

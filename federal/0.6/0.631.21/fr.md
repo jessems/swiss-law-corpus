@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocole d'amendement du 26 juin 1999 à la Convention internationale du 18 mai 1973 pour la simplification et l'harmonisation des régimes douaniers (avec appendices)"
 lang: "fr"
-version: "2013-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20131212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20131212-fr-pdf-a.pdf"
+version: "2016-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20160719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20160719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,26 +22,22 @@ Approuvé par le Conseil fédéral le 7 juin 2004
 Instrument de ratification déposé par la Suisse le 26 juin 2004
 Entré en vigueur pour la Suisse le 3 février 2006
 
-(Etat le 12
-
-décembre 2013)
+(Etat le 19 juillet 2016)
 
 Les Parties contractantes à la Convention internationale pour la simplification et
-l’harmonisation des régimes douaniers (faite à Kyoto le 18 mai 1973 et entrée
-en vigueur le 25 septembre 1974)1,
+l’harmonisation des régimes douaniers (faite à Kyoto le 18 mai 1973 et entrée en
+vigueur le 25 septembre 1974)1,
 ci-après dénommée «la Convention»,
 établie sous les auspices du Conseil de coopération douanière,
 ci-après dénommé «le Conseil»,
 considérant que, en vue d’atteindre les objectifs qui consistent:
 –
 
-à éliminer les disparités entre les régimes douaniers et les pratiques douanières des Parties contractantes, qui peuvent entraver le commerce international
-et les autres échanges internationaux;
+à éliminer les disparités entre les régimes douaniers et les pratiques douanières des Parties contractantes, qui peuvent entraver le commerce international et les autres échanges internationaux;
 
 –
 
-à répondre aux besoins du commerce international et de la douane en matière de facilitation, de simplification et d’harmonisation des régimes douaniers
-et des pratiques douanières;
+à répondre aux besoins du commerce international et de la douane en matière de facilitation, de simplification et d’harmonisation des régimes douaniers et des pratiques douanières;
 
 –
 
@@ -57,8 +53,7 @@ considérant également que la Convention amendée:
 –
 
 doit assurer que les principes fondamentaux régissant cette simplification et
-cette harmonisation ont un caractère contraignant à l’égard des Parties
-contractantes à cette Convention;
+cette harmonisation ont un caractère contraignant à l’égard des Parties contractantes à cette Convention;
 
 –
 
@@ -73,13 +68,14 @@ RS 0.631.20
 
 0.631.21
 
-Régime général
+Régime général douanier
 
 –
 
 permettra de parvenir à un degré élevé de simplification et d’harmonisation
 des régimes douaniers et des pratiques douanières, ce qui est un objectif essentiel du Conseil, et d’apporter ainsi une contribution majeure à la facilitation du commerce international,
 sont convenues de ce qui suit:
+
 Art. 1
 Le préambule et les articles de la Convention sont amendés conformément au texte
 figurant à l’appendice I du présent Protocole.
@@ -113,7 +109,8 @@ ratification ou ont déposé leurs instruments de ratification ou d’adhésion.
 le présent Protocole, conformément au par. 1, une Partie contractante à la Convention accepte les amendements à la Convention uniquement en devenant partie au
 présent Protocole. Le Protocole entre en vigueur à l’égard de cette Partie contractante trois mois après qu’elle l’a signé sans réserve de ratification ou après qu’elle a
 déposé un instrument de ratification ou d’adhésion.
-
+Art. 4
+Une Partie contractante à la Convention peut, au moment où elle exprime son consentement à être liée par le présent Protocole, accepter une ou plusieurs des Annexes
 2
 
 2
@@ -124,12 +121,8 @@ Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
-Art. 4
-Une Partie contractante à la Convention peut, au moment où elle exprime son
-consentement à être liée par le présent Protocole, accepter une ou plusieurs des
-Annexes spécifiques ou des Chapitres de celles-ci figurant à l’appendice III et elle
-informe le Secrétaire général du Conseil de cette acceptation ainsi que des pratiques
-recommandées à l’égard desquelles elle a émis des réserves.
+spécifiques ou des Chapitres de celles-ci figurant à l’appendice III et elle informe le
+Secrétaire général du Conseil de cette acceptation ainsi que des pratiques recommandées à l’égard desquelles elle a émis des réserves.
 Art. 5
 Après l’entrée en vigueur du présent Protocole, le Secrétaire général du Conseil
 n’accepte aucun instrument de ratification ou d’adhésion à la Convention.
@@ -146,6 +139,12 @@ Conformément à l’art. 102 de la Charte des Nations Unies3, le présent Proto
 ses appendices sera enregistré au Secrétariat des Nations Unies à la requête du
 Secrétaire général du Conseil.
 En foi de quoi, les soussignés à ce dûment autorisés ont signé le présent Protocole.
+Fait à Bruxelles, le vingt-six juin mil neuf cent quatre-vingt dix-neuf, en langues
+française et anglaise, les deux textes faisant également foi, en un seul exemplaire qui
+sera déposé auprès du Secrétaire général du Conseil qui en transmettra des copies
+certifiées conformes à toutes les entités visées au par. 1 de l’art. 8 figurant à
+l’appendice I du présent Protocole.
+(Suivent les signatures)
 
 3
 
@@ -155,20 +154,8 @@ RS 0.120
 
 0.631.21
 
-Régime général
+Régime général douanier
 
-Fait à Bruxelles, le vingt-six juin mil neuf cent quatre-vingt dix-neuf, en langues
-française et anglaise, les deux textes faisant également foi, en un seul exemplaire qui
-sera déposé auprès du Secrétaire général du Conseil qui en transmettra des copies
-certifiées conformes à toutes les entités visées au par. 1 de l’art. 8 figurant à
-l’appendice I du présent Protocole.
-(Suivent les signatures)
-
-4
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
 Appendice I
 
 Convention internationale
@@ -209,7 +196,8 @@ possible de la technologie de l’information,
 
 –
 
-la coopération, lorsqu’il y a lieu, avec les autres autorités nationales, les autres administrations des douanes et les milieux commerciaux,
+la coopération, lorsqu’il y a lieu, avec les autres autorités nationales, les
+autres administrations des douanes et les milieux commerciaux,
 
 –
 
@@ -220,24 +208,26 @@ la mise en œuvre de normes internationales pertinentes,
 l’ouverture aux parties lésées de voies de recours administratives et judiciaires d’un accès facile,
 
 convaincues qu’un instrument international reprenant les objectifs et les principes cidessus que les Parties contractantes s’engagent à mettre en œuvre est de nature à
-conduire au haut degré de simplification et d’harmonisation des régimes douaniers et
-5
+4
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
-Régime général
-
+conduire au haut degré de simplification et d’harmonisation des régimes douaniers et
 des pratiques douanières qui est l’un des principaux buts du Conseil de coopération
 douanière, apportant ainsi une contribution majeure à la facilitation du commerce
 international,
 sont convenues de ce qui suit:
 
-Chapitre I
+Chapitre 1
+
 Définitions
+
 Art. 1
 Pour l’application de la présente Convention, on entend par:
 
-6
+4
 
 a)
 
@@ -266,8 +256,7 @@ e)
 
 f)
 
-«Annexe spécifique»: un ensemble de dispositions applicables à un ou plusieurs régimes douaniers et pratiques douanières visés par la présente
-Convention;
+«Annexe spécifique»: un ensemble de dispositions applicables à un ou plusieurs régimes douaniers et pratiques douanières visés par la présente Convention;
 
 g)
 
@@ -280,26 +269,26 @@ h)
 
 «Comité technique permanent»: le Comité technique permanent du Conseil;
 
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 ij)
 
 «Conseil»: l’organisation établie par la Convention portant création d’un
 Conseil de coopération douanière4, conclue à Bruxelles le 15 décembre
 1950;
 
+RS 0.631.121.2
+
+5
+
+0.631.21
 k)
+
+Régime général douanier
 
 «Union douanière ou économique»: une Union constituée et composée par
 des Etats ayant compétence pour adopter sa propre réglementation qui est
-obligatoire pour ces Etats dans les matières couvertes par la présente
-Convention et pour décider, selon ses procédures internes, de signer ou de
-ratifier la présente Convention ou d’y adhérer.
+obligatoire pour ces Etats dans les matières couvertes par la présente Convention et pour décider, selon ses procédures internes, de signer ou de ratifier la présente Convention ou d’y adhérer.
 
-Chapitre II
-Champ d’application et structure
+Chapitre 2 Champ d’application et structure
 Champ d’application de la Convention
 Art. 2
 Chaque Partie contractante s’engage à promouvoir la simplification et l’harmonisation des régimes douaniers et, à cette fin, à se conformer, dans les conditions
@@ -312,22 +301,12 @@ Art. 3
 Les dispositions de la présente Convention ne font pas obstacle à l’application de la
 législation nationale pour ce qui concerne, soit les prohibitions, soit les restrictions
 portant sur les marchandises assujetties à un contrôle douanier.
+
 Structure de la Convention
 Art. 4
 1. La Convention comprend un Corps, une Annexe générale et des Annexes spécifiques.
 2. L’Annexe générale et chaque Annexe spécifique de la présente Convention se
 composent de Chapitres qui constituent une subdivision de l’Annexe et comprennent:
-
-4
-
-RS 0.631.121.2
-
-7
-
-0.631.21
-
-Régime général
-
 a)
 
 des définitions; et
@@ -339,48 +318,48 @@ des normes, dont certaines, contenues dans l’Annexe générale, sont transitoi
 3. Chaque Annexe spécifique contient également des pratiques recommandées.
 4. Chaque Annexe est accompagnée de Directives dont les textes ne lient pas les
 Parties contractantes.
+
+6
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 Art. 5
-Pour l’application de la présente Convention, les Annexes spécifiques et les Chapitres de celles-ci en vigueur à l’égard d’une Partie contractante sont considérés comme faisant partie intégrante de la Convention et en ce qui concerne cette Partie
+Pour l’application de la présente Convention, les Annexes spécifiques et les Chapitres de celles-ci en vigueur à l’égard d’une Partie contractante sont considérés
+comme faisant partie intégrante de la Convention et en ce qui concerne cette Partie
 contractante, toute référence à la Convention est considérée comme faisant également référence à ces Annexes et Chapitres.
 
-Chapitre III
-Gestion de la convention
+Chapitre 3 Gestion de la convention
 Comité de gestion
 Art. 6
-1. Un Comité de gestion est créé pour examiner la mise en application de la présente Convention et étudier toute mesure destinée à en assurer une interprétation et une
-application uniformes ainsi que tout amendement proposé.
+1. Un Comité de gestion est créé pour examiner la mise en application de la présente Convention et étudier toute mesure destinée à en assurer une interprétation et
+une application uniformes ainsi que tout amendement proposé.
 2. Les Parties contractantes sont membres du Comité de gestion.
 3. L’administration compétente de toute entité qui, aux termes de l’art. 8, remplit les
 conditions pour devenir Partie contractante à la présente Convention ou de tout
 Membre de l’Organisation mondiale du commerce, peut assister aux sessions du
 Comité de gestion en qualité d’observateur. Le statut et les droits de ces observateurs sont définis par une Décision du Conseil. Les droits visés ci-avant ne peuvent
 être exercés avant l’entrée en vigueur de la Décision.
-4. Le Comité de gestion peut inviter les représentants d’organisations internationales, gouvernementales et non gouvernementales à assister aux sessions du Comité de
-gestion en qualité d’observateurs.
+4. Le Comité de gestion peut inviter les représentants d’organisations internationales, gouvernementales et non gouvernementales à assister aux sessions du Comité
+de gestion en qualité d’observateurs.
 5. Le Comité de gestion:
 a)
 
-8
-
 recommande aux Parties contractantes:
 i) les amendements à apporter au Corps de la présente Convention,
-ii) les amendements à apporter à l’Annexe générale, aux Annexes spécifiques et aux Chapitres de celles-ci, l’adjonction de nouveaux Chapitres à
-l’Annexe générale, et
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
+ii) les amendements à apporter à l’Annexe générale, aux Annexes spécifiques et aux Chapitres de celles-ci, l’adjonction de nouveaux Chapitres
+à l’Annexe générale, et
 iii) l’adjonction de nouvelles Annexes spécifiques et de nouveaux Chapitres dans les Annexes spécifiques;
+
 b)
 
-peut décider d’amender les pratiques recommandées ou d’insérer de nouvelles pratiques recommandées dans les Annexes spécifiques ou Chapitres de
-celles-ci, conformément à l’art. 16;
+peut décider d’amender les pratiques recommandées ou d’insérer de nouvelles pratiques recommandées dans les Annexes spécifiques ou Chapitres
+de celles-ci, conformément à l’art. 16;
 
 c)
 
-envisage la mise en œuvre des dispositions de la présente Convention
-conformément au par. 4 de l’art. 13;
+envisage la mise en œuvre des dispositions de la présente Convention conformément au par. 4 de l’art. 13;
 
 d)
 
@@ -390,8 +369,12 @@ e)
 
 prend en considération toute autre question qui lui est soumise en rapport
 avec la présente Convention;
+7
 
+0.631.21
 f)
+
+Régime général douanier
 
 informe le Comité technique permanent et le Conseil de ses décisions.
 
@@ -420,11 +403,7 @@ Art. 7
 Aux fins du vote au sein du Comité de gestion, il est procédé séparément au vote sur
 chaque Annexe spécifique et sur chaque Chapitre d’une Annexe spécifique.
 
-9
-
-0.631.21
-
-Régime général
+8
 
 a)
 
@@ -442,8 +421,11 @@ c)
 Chaque Partie contractante est habilitée à voter s’agissant des projets de
 nouvelles Annexes spécifiques ou de nouveaux Chapitres d’une Annexe spécifique.
 
-Chapitre IV
-Partie contractante
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
+Chapitre 4 Partie contractante
 Ratification de la Convention
 Art. 8
 1. Tout Membre du Conseil et tout Membre de l’Organisation des Nations Unies ou
@@ -473,19 +455,13 @@ nouveau Chapitre d’une Annexe spécifique le notifient au dépositaire conform
 au par. 3 du présent article.
 5. a)
 
-10
-
 Toute Union douanière ou économique peut, conformément aux dispositions
 des par. 1, 2 et 3 du présent article, devenir Partie contractante à la présente
 Convention. Elle informe alors le dépositaire de sa compétence en relation
 avec les matières couvertes par la présente Convention. Elle informe également le dépositaire de toute modification substantielle apportée à l’étendue
 de sa compétence.
 
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
 b)
-
-0.631.21
 
 Les Unions douanières ou économiques Parties contractantes à la présente
 Convention exercent, pour les questions qui relèvent de leur compétence, en
@@ -499,11 +475,18 @@ Art. 9
 par les amendements à la présente Convention, y compris l’Annexe générale, entrés
 en vigueur à la date du dépôt de son instrument de ratification ou d’adhésion.
 2. Toute Partie contractante qui accepte une Annexe spécifique ou un Chapitre de
-celle-ci est liée par les amendements aux normes figurant dans cette Annexe spécifique ou dans ce Chapitre entrés en vigueur à la date à laquelle elle notifie son acceptation au dépositaire. Toute Partie contractante qui accepte une Annexe spécifique
-ou un Chapitre de celle-ci est liée par les amendements aux pratiques recommandées
-qui y figurent et qui sont entrés en vigueur à la date à laquelle la Partie contractante
-notifie son acceptation au dépositaire, sauf si elle formule des réserves conformément à l’art. 12 de la présente Convention à l’égard d’une ou de plusieurs de ces
-pratiques recommandées.
+celle-ci est liée par les amendements aux normes figurant dans cette Annexe spécifique ou dans ce Chapitre entrés en vigueur à la date à laquelle elle notifie son
+9
+
+0.631.21
+
+Régime général douanier
+
+acceptation au dépositaire. Toute Partie contractante qui accepte une Annexe spécifique ou un Chapitre de celle-ci est liée par les amendements aux pratiques recommandées qui y figurent et qui sont entrés en vigueur à la date à laquelle la Partie
+contractante notifie son acceptation au dépositaire, sauf si elle formule des réserves
+conformément à l’art. 12 de la présente Convention à l’égard d’une ou de plusieurs
+de ces pratiques recommandées.
+
 Application de la Convention
 Art. 10
 1. Toute Partie contractante peut, soit au moment de la signature sans réserve de
@@ -520,28 +503,32 @@ Art. 11
 Aux fins de l’application de la présente Convention, les Unions douanières ou économiques qui sont Parties contractantes notifient au Secrétaire général du Conseil les
 territoires qui constituent l’Union douanière ou économique, et ces territoires sont à
 considérer comme un seul territoire.
-11
-
-0.631.21
-
-Régime général
 
 Acceptation des dispositions et formulation des réserves
 Art. 12
 1. Chaque Partie contractante est liée par l’Annexe générale.
 2. Une Partie contractante peut accepter une ou plusieurs Annexes spécifiques ou
-n’accepter qu’un ou plusieurs Chapitres d’une Annexe spécifique. Une Partie
-contractante qui accepte une Annexe spécifique ou un ou plusieurs Chapitres de
-celle-ci est liée par toutes les normes y figurant. Une Partie contractante qui accepte
-une Annexe spécifique ou un ou plusieurs Chapitres de celle-ci est liée par l’ensemble des pratiques recommandées figurant dans cette Annexe ou ce ou ces Chapitres, à moins qu’elle ne notifie au dépositaire, au moment de l’acceptation ou ultérieurement, la ou les pratiques recommandées pour laquelle ou lesquelles elle
-formule des réserves en indiquant les différences existant entre les dispositions de sa
-législation nationale et celles de la ou des pratiques recommandées en cause. Toute
-Partie contractante ayant formulé des réserves peut, à tout moment, les lever, en tout
-ou en partie, par notification au dépositaire en indiquant la date à laquelle ces réserves sont levées.
+n’accepter qu’un ou plusieurs Chapitres d’une Annexe spécifique. Une Partie contractante qui accepte une Annexe spécifique ou un ou plusieurs Chapitres de celle-ci
+est liée par toutes les normes y figurant. Une Partie contractante qui accepte une
+Annexe spécifique ou un ou plusieurs Chapitres de celle-ci est liée par l’ensemble
+des pratiques recommandées figurant dans cette Annexe ou ce ou ces Chapitres, à
+moins qu’elle ne notifie au dépositaire, au moment de l’acceptation ou ultérieurement, la ou les pratiques recommandées pour laquelle ou lesquelles elle formule des
+réserves en indiquant les différences existant entre les dispositions de sa législation
+10
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
+nationale et celles de la ou des pratiques recommandées en cause. Toute Partie
+contractante ayant formulé des réserves peut, à tout moment, les lever, en tout ou en
+partie, par notification au dépositaire en indiquant la date à laquelle ces réserves sont
+levées.
 3. Chaque Partie contractante liée par une Annexe spécifique ou un ou des Chapitres de celle-ci examine la possibilité de renoncer aux réserves formulées à l’égard
 des pratiques recommandées aux termes du par. 2, et notifie au Secrétaire général du
 Conseil les résultats de cet examen à l’issue de chaque période de trois ans commençant à partir de l’entrée en vigueur de cette Convention pour cette Partie contractante, en précisant quelles sont les dispositions de sa législation nationale qui
 s’opposent, selon elle, à la levée des réserves émises.
+
 Mise en œuvre des dispositions
 Art. 13
 1. Chaque Partie contractante met en application les normes de l’Annexe générale
@@ -558,18 +545,13 @@ son égard à moins que des réserves n’aient été émises à l’égard d’
 de ces pratiques recommandées.
 4. a)
 
-12
-
 Lorsque la période prévue au par. 1 ou 2 du présent article pourrait, dans la
-pratique, se révéler insuffisante pour une Partie contractante souhaitant mettre en oeuvre les dispositions de l’Annexe générale, cette Partie contractante
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
-peut, avant la fin de la période visée au par. 1 ou 2 du présent article, en demander la prolongation au Comité de gestion. Au moment d’introduire sa
-demande, la Partie contractante indique la ou les dispositions de l’Annexe
+pratique, se révéler insuffisante pour une Partie contractante souhaitant
+mettre en oeuvre les dispositions de l’Annexe générale, cette Partie contractante peut, avant la fin de la période visée au par. 1 ou 2 du présent article,
+en demander la prolongation au Comité de gestion. Au moment d’introduire
+sa demande, la Partie contractante indique la ou les dispositions de l’Annexe
 générale pour lesquelles une prolongation du délai est demandée en précisant les motifs de cette demande.
+
 b)
 
 Dans des circonstances exceptionnelles, le Comité de gestion peut décider
@@ -578,6 +560,12 @@ visant à accorder cette prolongation contiendra un énoncé des circonstances
 exceptionnelles qui ont motivé sa décision et ce délai ne dépassera en aucun
 cas une durée d’un an. A l’expiration du délai prorogé, la Partie contractante
 informe le dépositaire de l’entrée en vigueur des dispositions à l’égard desquelles la prolongation a été accordée.
+
+11
+
+0.631.21
+
+Régime général douanier
 
 Règlement des différends
 Art. 14
@@ -589,6 +577,7 @@ les Parties contractantes en cause devant le Comité de gestion qui l’examine 
 formule des recommandations en vue de son règlement.
 3. Les Parties contractantes en cause peuvent convenir d’avance d’accepter les
 recommandations du Comité de gestion et de les considérer comme contraignantes.
+
 Amendements à la Convention
 Art. 15
 1. Le texte de tout amendement recommandé aux Parties contractantes par le Comité de gestion conformément au par. 5 a) i) et ii) de l’art. 6 est communiqué par le
@@ -602,12 +591,6 @@ compter de la date de communication de ces amendements.
 3. Tout amendement recommandé à l’Annexe générale, aux Annexes spécifiques et
 aux Chapitres de celles-ci est considéré comme ayant été accepté six mois après la
 date de communication de la recommandation d’amendement aux Parties contractantes, à moins:
-13
-
-0.631.21
-
-Régime général
-
 a)
 
 qu’une objection n’ait été formulée par une Partie contractante ou, dans le
@@ -625,6 +608,13 @@ prévue au par. 3 b) du présent article n’a pas notifié son acceptation au S
 général du Conseil, elle peut, pendant un délai de 18 mois à partir de l’expiration du
 délai de six mois prévu au par. 3 du présent article, présenter une objection à
 l’amendement recommandé.
+
+12
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 5. Si une objection à l’amendement recommandé est notifiée dans les conditions
 prévues aux par. 3 a) ou 4 du présent article, l’amendement est considéré comme
 n’ayant pas été accepté et reste sans effet.
@@ -656,12 +646,6 @@ toute pratique recommandée d’une Annexe spécifique ou d’un Chapitre de cel
 ou d’y insérer de nouvelles pratiques recommandées. Chaque Partie contractante est
 invitée, par le Secrétaire général du Conseil, à prendre part aux délibérations du
 Comité de gestion. Le texte de tout amendement et de toute nouvelle pratique recommandée ainsi arrêté est communiqué par le Secrétaire général du Conseil aux
-14
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 Parties contractantes et aux Membres du Conseil qui ne sont pas Parties contractantes à la présente Convention.
 2. Tout amendement ou adjonction de nouvelles pratiques recommandées qui a fait
 l’objet d’une décision en application du par. 1 du présent article entre en vigueur six
@@ -670,6 +654,13 @@ Chaque Partie contractante liée par une Annexe spécifique ou un Chapitre d’u
 Annexe spécifique faisant l’objet de tels amendements, adjonctions de nouvelles
 pratiques recommandées est réputée avoir accepté ces amendements ou ces nouvelles pratiques recommandées sauf si elle formule des réserves dans les conditions
 prévues à l’art. 12 de la présente Convention.
+
+13
+
+0.631.21
+
+Régime général douanier
+
 Durée de l’adhésion
 Art. 17
 1. La présente Convention est conclue pour une durée illimitée. Toutefois, toute
@@ -685,8 +676,7 @@ date de leur entrée en vigueur.
 réputée avoir dénoncé la Convention. Dans ce cas, les dispositions des par. 2 et 3
 sont également applicables.
 
-Chapitre V
-Dispositions finales
+Chapitre 5 Dispositions finales
 Entrée en vigueur de la Convention
 Art. 18
 1. La présente Convention entre en vigueur trois mois après que cinq des entités
@@ -695,12 +685,6 @@ réserve de ratification ou ont déposé leur instrument de ratification ou d’
 2. La présente Convention entre en vigueur à l’égard de toute Partie contractante
 trois mois après que celle-ci est devenue Partie contractante conformément aux
 dispositions de l’art. 8.
-15
-
-0.631.21
-
-Régime général
-
 3. Les Annexes spécifiques de la présente Convention ou leurs Chapitres entrent en
 vigueur trois mois après que cinq Parties contractantes les ont acceptés.
 4. Après l’entrée en vigueur d’une Annexe spécifique ou d’un Chapitre de celle-ci
@@ -709,14 +693,18 @@ entre en vigueur à l’égard de toute Partie contractante trois mois après qu
 notifié son acceptation. Toutefois, les Annexes spécifiques ou les Chapitres
 n’entrent en vigueur à l’égard d’une Partie contractante que lorsque la Convention
 entre elle-même en vigueur à l’égard de cette Partie contractante.
+
+14
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 Dépositaire de la Convention
 Art. 19
 1. La présente Convention, toutes les signatures avec ou sans réserve de ratification
 et tous les instruments de ratification ou d’adhésion sont déposés auprès du Secrétaire général du Conseil.
 2. Le dépositaire:
-
-16
-
 a)
 
 reçoit les textes originaux de la présente Convention et en assure la garde;
@@ -754,23 +742,20 @@ Annexe spécifique ou Chapitre de celle-ci entre en vigueur conformément à l�
 – les notifications reçues conformément aux art. 8, 10, 11, 12 et 13 de la
 présente Convention,
 – le retrait de l’acceptation des Annexes/Chapitres par les Parties contractantes,
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-–
-–
-
-0.631.21
-
-les dénonciations reçues conformément à l’art. 17 de la présente
-Convention, et
-les amendements acceptés conformément à l’art. 15 de la présente
-Convention ainsi que la date de leur entrée en vigueur.
+– les dénonciations reçues conformément à l’art. 17 de la présente Convention, et
+– les amendements acceptés conformément à l’art. 15 de la présente Convention ainsi que la date de leur entrée en vigueur.
 
 3. Lorsqu’une divergence apparaît entre une Partie contractante et le dépositaire au
 sujet de l’accomplissement des fonctions de ce dernier, le dépositaire ou cette Partie
 contractante doit porter la question à l’attention des autres Parties contractantes et
 des signataires ou, selon le cas, du Comité de gestion ou du Conseil.
+
+15
+
+0.631.21
+
+Régime général douanier
+
 Enregistrement et textes faisant foi
 Art. 20
 Conformément à l’art. 102 de la Charte des Nations Unies5, la présente Convention
@@ -785,13 +770,13 @@ conformes à toutes les entités visées au par. 1 de l’art. 8 de la présente
 
 5
 
-RS 0.120
+16
 
-17
+RS 0.120
 
 0.631.21
 
-Régime général
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 Appendice II
 
@@ -844,20 +829,22 @@ A. Droit de recours
 B. Formes et motifs du recours
 C. Examen du recours
 
-18
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
+17
 
 0.631.21
 
+Régime général douanier
+
 Chapitre 1
+
 Principes généraux
+
 1.1. Norme
 Les définitions, normes et normes transitoires de la présente Annexe s’appliquent
 aux régimes douaniers et pratiques douanières couverts par celle-ci et, dans la mesure où ils s’appliquent, aux régimes et pratiques couverts par les Annexes spécifiques.
 1.2. Norme
-Les conditions à remplir et les formalités douanières à accomplir aux fins des régimes et pratiques couverts par la présente Annexe et par les Annexes spécifiques sont
-définies dans la législation nationale et sont aussi simples que possible.
+Les conditions à remplir et les formalités douanières à accomplir aux fins des régimes et pratiques couverts par la présente Annexe et par les Annexes spécifiques
+sont définies dans la législation nationale et sont aussi simples que possible.
 1.3. Norme
 La douane institue et entretient officiellement des relations d’ordre consultatif avec
 le commerce afin de renforcer la coopération et de faciliter la participation, en
@@ -865,40 +852,27 @@ le commerce afin de renforcer la coopération et de faciliter la participation, 
 méthodes de travail les plus efficaces.
 
 Chapitre 2
+
 Définitions
+
 Pour l’application des Annexes de la présente Convention, on entend par:
-F1./E21. 6
-
-«assistance mutuelle administrative»: les mesures prises par une administration douanière pour le compte d’une autre administration douanière ou en collaboration avec celle-ci, en vue de l’application correcte de
-la législation douanière et de la prévention, de la recherche et de la
-répression des infractions douanières;
-
+F1./E21.6 «assistance mutuelle administrative»: les mesures prises par une administration douanière pour le compte d’une autre administration douanière
+ou en collaboration avec celle-ci, en vue de l’application correcte de la
+législation douanière et de la prévention, de la recherche et de la répression des infractions douanières;
 F2./E11.
 
 «bureau de douane»: l’unité administrative compétente pour la réalisation des formalités douanières ainsi que les locaux et autres emplacements approuvés à cet effet par les autorités compétentes;
 
 F3./E7.
 
-«contrôle de la douane»: l’ensemble des mesures prises par la douane
-en vue d’assurer l’application de la législation douanière;
+«contrôle de la douane»: l’ensemble des mesures prises par la douane en
+vue d’assurer l’application de la législation douanière;
 
 F4./E3.
 
 «contrôle par audit»: les mesures grâce auxquelles la douane s’assure de
 l’exactitude et de l’authenticité des déclarations en examinant les livres,
-registres, systèmes comptables et données commerciales pertinents
-détenus par les personnes concernées;
-
-6
-
-Numérotation de l’expression selon l’ordre alphabétique des versions originales française
-et anglaise.
-
-19
-
-0.631.21
-
-Régime général
+registres, systèmes comptables et données commerciales pertinents détenus par les personnes concernées;
 
 F5./E15
 
@@ -909,6 +883,17 @@ F6./E13.
 
 «décision»: l’acte particulier par lequel la douane règle une question
 relative à la législation douanière;
+
+6
+
+18
+
+Numérotation de l’expression selon l’ordre alphabétique des versions originales française
+et anglaise.
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
 
 F7./E14.
 
@@ -937,114 +922,72 @@ marchandises;
 F11./E8.
 
 «droits de douane»: les droits inscrits au tarif des douanes et dont sont
-passibles les marchandises qui entrent sur le territoire douanier ou qui
-en sortent;
+passibles les marchandises qui entrent sur le territoire douanier ou qui en
+sortent;
 
-F12./E16.
-
-«droits et taxes»: les droits et taxes à l’importation ou les droits et taxes
+F12./E16. «droits et taxes»: les droits et taxes à l’importation ou les droits et taxes
 à l’exportation ou les deux à la fois;
-
-F13./E18.
-
-«droits et taxes à l’exportation»: les droits de douane et tous autres
+F13./E18. «droits et taxes à l’exportation»: les droits de douane et tous autres
 droits, taxes ou impositions diverses qui sont perçus à l’exportation ou à
 l’occasion de l’exportation des marchandises, à l’exception des impositions dont le montant est limité au coût approximatif des services rendus
-ou qui sont perçues par la douane pour le compte d’une autre autorité
-nationale;
-
-F14./E20.
-
-«droits et taxes à l’importation»: les droits de douane et tous autres
-droits, taxes ou impositions diverses qui sont perçus à l’importation ou
-à l’occasion de l’importation des marchandises, à l’exception des impositions dont le montant est limité au coût approximatif des services
-rendus ou qui sont perçues par la douane pour le compte d’une autre
-autorité nationale;
-
+ou qui sont perçues par la douane pour le compte d’une autre autorité nationale;
+F14./E20. «droits et taxes à l’importation»: les droits de douane et tous autres
+droits, taxes ou impositions diverses qui sont perçus à l’importation ou à
+l’occasion de l’importation des marchandises, à l’exception des impositions dont le montant est limité au coût approximatif des services rendus
+ou qui sont perçues par la douane pour le compte d’une autre autorité nationale;
 F15./E4.
 
 «examen de la déclaration de marchandises»: les opérations effectuées
-par la douane pour s’assurer que la déclaration de marchandises est
-correctement établie, et que les documents justificatifs requis répondent
-aux conditions prescrites;
+par la douane pour s’assurer que la déclaration de marchandises est correctement établie, et que les documents justificatifs requis répondent aux
+conditions prescrites;
 
 F16./E9.
 
 «formalités douanières»: l’ensemble des opérations qui doivent être
 effectuées par les intéressés et par la douane pour satisfaire à la législation douanière;
 
-20
+F17./E26. «garantie»: ce qui assure, à la satisfaction de la douane, l’exécution
+d’une obligation envers celle-ci. La garantie est dite «globale» lorsqu’elle assure l’exécution des obligations résultant de plusieurs opérations;
 
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
+19
 
 0.631.21
 
-F17./E26.
+Régime général douanier
 
-«garantie»: ce qui assure, à la satisfaction de la douane, l’exécution
-d’une obligation envers celle-ci. La garantie est dite «globale» lorsqu’elle assure l’exécution des obligations résultant de plusieurs opérations;
-
-F18./E10.
-
-«législation douanière»: l’ensemble des prescriptions législatives et
+F18./E10. «législation douanière»: l’ensemble des prescriptions législatives et
 réglementaires concernant l’importation, l’exportation, l’acheminement
-ou le stockage des marchandises que la douane est expressément chargée d’appliquer et des réglementations éventuellement arrêtées par la
-douane en vertu des pouvoirs qui lui ont été attribués par la loi;
-
+ou le stockage des marchandises que la douane est expressément chargée
+d’appliquer et des réglementations éventuellement arrêtées par la douane
+en vertu des pouvoirs qui lui ont été attribués par la loi;
 F19./E2.
 
 «liquidation des droits et taxes»: la détermination du montant des droits
 et taxes à percevoir;
 
-F20./E24.
-
-«mainlevée»: l’acte par lequel la douane permet aux intéressés de
-disposer des marchandises qui font l’objet d’un dédouanement;
-
-F21./E22.
-
-«omission»: le fait pour la douane de ne pas agir ou ne pas prendre dans
+F20./E24. «mainlevée»: l’acte par lequel la douane permet aux intéressés de disposer des marchandises qui font l’objet d’un dédouanement;
+F21./E22. «omission»: le fait pour la douane de ne pas agir ou ne pas prendre dans
 un délai raisonnable les mesures que lui impose la législation douanière
 sur une question dont elle a été régulièrement saisie;
-
-F22./E23.
-
-«personne»: une personne physique aussi bien qu’une personne morale,
+F22./E23. «personne»: une personne physique aussi bien qu’une personne morale,
 à moins que le contexte n’en dispose autrement;
-
 F23./E1.
 
 «recours»: l’acte par lequel une personne directement concernée qui
-s’estime lésée par une décision ou une omission de la douane se pourvoit devant une autorité compétente;
+s’estime lésée par une décision ou une omission de la douane se pourvoit
+devant une autorité compétente;
 
-F24./E25.
-
-«remboursement»: la restitution, totale ou partielle, des droits et taxes
+F24./E25. «remboursement»: la restitution, totale ou partielle, des droits et taxes
 acquittés sur les marchandises et la remise, totale ou partielle, des droits
 et taxes dans le cas où ils n’auraient pas été acquittés;
-
-F25./E12.
-
-«territoire douanier»: le territoire dans lequel la législation douanière
+F25./E12. «territoire douanier»: le territoire dans lequel la législation douanière
 d’une Partie contractante s’applique;
-
-F26./E27.
-
-«tiers»: toute personne qui, agissant pour le compte d’une autre personne, traite directement avec la douane en ce qui concerne l’importation,
-l’exportation, l’acheminement ou le stockage des marchandises;
-
-F27./E17.
-
-«vérification des marchandises»: l’opération par laquelle la douane
-procède à l’examen physique des marchandises afin de s’assurer que
-leur nature, leur origine, leur état, leur quantité et leur valeur sont
-conformes aux données de la déclaration de marchandises.
-
-21
-
-0.631.21
-
-Régime général
+F26./E27. «tiers»: toute personne qui, agissant pour le compte d’une autre personne, traite directement avec la douane en ce qui concerne
+l’importation, l’exportation, l’acheminement ou le stockage des marchandises;
+F27./E17. «vérification des marchandises»: l’opération par laquelle la douane
+procède à l’examen physique des marchandises afin de s’assurer que leur
+nature, leur origine, leur état, leur quantité et leur valeur sont conformes
+aux données de la déclaration de marchandises.
 
 Chapitre 3
 Formalités de dédouanement et autres formalités douanières
@@ -1054,6 +997,13 @@ La douane désigne les bureaux de douane dans lesquels les marchandises peuvent
 être présentées ou dédouanées. Elle détermine la compétence et l’implantation de
 ces bureaux de douane et en fixe les jours et heures d’ouverture, en tenant compte,
 notamment, des nécessités du commerce.
+
+20
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 3.2. Norme
 Sur demande de l’intéressé pour des raisons jugées valables par la douane, cette
 dernière s’acquitte des fonctions qui lui incombent aux fins d’un régime douanier ou
@@ -1070,6 +1020,7 @@ Lorsque la douane souhaite établir un nouveau bureau de douane ou transformer u
 bureau existant à un point de passage commun, elle collabore, chaque fois que
 possible, avec la douane voisine en vue d’établir un bureau de douane juxtaposé
 permettant de faciliter les contrôles communs.
+
 Le déclarant
 a)
 
@@ -1081,14 +1032,7 @@ autorisée à agir en qualité de déclarant.
 3.7. Norme
 Toute personne ayant le droit de disposer des marchandises peut agir en qualité de
 déclarant.
-
-22
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
 b)
-
-0.631.21
 
 Responsabilité du déclarant
 
@@ -1102,6 +1046,10 @@ Droits du déclarant
 3.9. Norme
 Avant le dépôt de la déclaration de marchandises et dans les conditions fixées par la
 douane, le déclarant est autorisé:
+
+21
+
+0.631.21
 a)
 
 à examiner les marchandises, et
@@ -1110,11 +1058,14 @@ b)
 
 à prélever des échantillons.
 
+Régime général douanier
+
 3.10. Norme
 La douane n’exige pas que les échantillons dont le prélèvement est autorisé sous son
 contrôle fassent l’objet d’une déclaration de marchandises distincte, à condition que
 lesdits échantillons soient repris dans la déclaration de marchandises relative au lot
 de marchandises dont ils proviennent.
+
 La déclaration de marchandises
 a)
 
@@ -1138,12 +1089,6 @@ tous les renseignements nécessaires pour établir la déclaration de marchandis
 autorisé à déposer une déclaration de marchandises provisoire ou incomplète, sous
 réserve qu’elle comporte les éléments jugés nécessaires par la douane et que le
 déclarant s’engage à compléter la déclaration de marchandises dans un délai déterminé.
-23
-
-0.631.21
-
-Régime général
-
 3.14. Norme
 L’enregistrement par la douane d’une déclaration de marchandises provisoire ou
 incomplète n’a pas pour effet d’accorder aux marchandises un traitement tarifaire
@@ -1151,6 +1096,13 @@ différent de celui qui aurait été appliqué si une déclaration de marchandis
 de façon complète et exacte avait été déposée directement.
 La mainlevée des marchandises n’est pas différée à condition que la garantie éventuellement exigée ait été fournie pour assurer le recouvrement des droits et taxes
 exigibles.
+
+22
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 3.15. Norme
 La douane exige le dépôt de la déclaration de marchandises originale et le nombre
 minimum d’exemplaires supplémentaires nécessaires.
@@ -1171,6 +1123,7 @@ La douane permet le dépôt des documents justificatifs par voie électronique.
 3.19. Norme
 La douane exige une traduction des renseignements figurant sur les documents justificatifs uniquement lorsque cela s’avère nécessaire pour permettre le traitement de la
 déclaration de marchandises.
+
 Dépôt, enregistrement et examen de la déclaration de marchandises
 3.20. Norme
 La douane permet le dépôt de la déclaration de marchandises dans tous les bureaux
@@ -1180,18 +1133,18 @@ La douane permet le dépôt de la déclaration de marchandises par voie électro
 3.22. Norme
 La déclaration de marchandises doit être déposée pendant les heures fixées par la
 douane.
-
-24
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 3.23. Norme
 Lorsque la législation nationale prévoit que la déclaration de marchandises doit être
 déposée dans un délai déterminé, elle fixe ce délai de façon à permettre au déclarant
 de compléter la déclaration de marchandises et d’obtenir les documents justificatifs
 requis.
+
+23
+
+0.631.21
+
+Régime général douanier
+
 3.24. Norme
 Sur demande du déclarant et pour des raisons jugées valables par la douane, cette
 dernière proroge le délai fixé pour le dépôt de la déclaration de marchandises.
@@ -1223,18 +1176,18 @@ enregistrement ou dès que possible après celui-ci.
 La douane limite ses opérations en vue de l’examen de la déclaration de marchandises à celles qu’elle juge indispensables pour assurer l’application de la législation
 douanière.
 
-25
-
-0.631.21
-
-Régime général
-
 Procédures spéciales pour les personnes agréées
 3.32. Norme transitoire
 Pour les personnes agréées qui remplissent certains critères fixés par la douane,
 notamment du fait qu’elles ont des antécédents satisfaisants en matière douanière et
 utilisent un système efficace pour la gestion de leurs écritures commerciales, la
 douane prévoit:
+24
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 –
 
 la mainlevée des marchandises sur la base du minimum de renseignements
@@ -1255,7 +1208,8 @@ opérations sont réalisées fréquemment par la même personne;
 
 la possibilité pour les personnes agréées de liquider elles-mêmes les droits et
 taxes en se référant à leurs propres écritures commerciales, sur lesquelles la
-douane s’appuie, le cas échéant, pour s’assurer de la conformité avec les autres prescriptions douanières;
+douane s’appuie, le cas échéant, pour s’assurer de la conformité avec les
+autres prescriptions douanières;
 
 –
 
@@ -1278,20 +1232,20 @@ marchandises dont le caractère urgent est accepté par la douane.
 Lorsque les marchandises doivent être soumises à un contrôle par d’autres autorités
 compétentes et que la douane prévoit également une vérification, cette dernière
 prend les dispositions utiles pour une intervention coordonnée, et si possible simultanée, des contrôles.
-
-26
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
 b)
-
-0.631.21
 
 Présence du déclarant lors de la vérification des marchandises
 
 3.36. Norme
 La douane prend en considération les demandes du déclarant qui souhaite être présent ou être représenté lors de la vérification des marchandises. Ces demandes sont
 acceptées, sauf circonstances exceptionnelles.
+
+25
+
+0.631.21
+
+Régime général douanier
+
 3.37. Norme
 Lorsque la douane le juge utile, elle exige du déclarant qu’il assiste à la vérification
 des marchandises ou qu’il s’y fasse représenter, afin de fournir à la douane
@@ -1306,6 +1260,7 @@ opération est nécessaire pour établir l’espèce tarifaire ou la valeur des 
 déclarées ou pour assurer l’application des autres dispositions de la législation
 nationale. Les quantités de marchandises qui sont prélevées à titre d’échantillons
 doivent être réduites au minimum.
+
 Erreurs
 3.39. Norme
 La douane n’inflige pas de lourdes pénalités en cas d’erreurs lorsqu’il est établi à sa
@@ -1313,6 +1268,7 @@ satisfaction que ces erreurs ont été commises de bonne foi, sans intention dé
 ni négligence grave. Lorsqu’elle juge nécessaire d’éviter toute récidive, elle peut
 infliger une pénalité qui ne devra cependant pas être trop lourde par rapport au but
 recherché.
+
 Mainlevée des marchandises
 3.40. Norme
 La mainlevée est accordée pour les marchandises déclarées dès que la douane en a
@@ -1334,18 +1290,18 @@ que toutes les autorisations relatives au régime considéré aient été commun
 que les droits et taxes aient été acquittés ou que les mesures nécessaires aient
 été prises en vue d’assurer leur recouvrement.
 
-27
-
-0.631.21
-
-Régime général
-
 3.41. Norme
 Lorsque la douane a l’assurance que toutes les formalités de dédouanement seront
 remplies ultérieurement par le déclarant, elle accorde la mainlevée, sous réserve que
 le déclarant produise un document commercial ou administratif acceptable par la
 douane et contenant les principales données relatives à l’envoi en cause, ainsi qu’une
 garantie, le cas échéant, en vue d’assurer le recouvrement des droits et taxes exigibles.
+26
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 3.42. Norme
 Lorsque la douane décide que les marchandises nécessitent une analyse d’échantillons en laboratoire, une documentation technique détaillée ou l’avis d’experts, elle
 accorde la mainlevée des marchandises avant de connaître les résultats de cette
@@ -1358,6 +1314,7 @@ que preuves matérielles à un stade ultérieur de la procédure et que le décl
 acquitte les droits et taxes et fournisse une garantie pour assurer le recouvrement de
 tous droits et taxes supplémentaires exigibles ainsi que de toute pénalité dont il
 pourrait être passible.
+
 Abandon ou destruction des marchandises
 3.44. Norme
 Lorsque des marchandises n’ont pas encore obtenu la mainlevée pour la mise à la
@@ -1385,23 +1342,22 @@ la douane.
 Les déchets et débris résultant, le cas échéant, de la destruction, sont assujettis, en
 cas de mise à la consommation ou d’exportation, aux droits et taxes qui seraient
 applicables à ces déchets et débris s’ils étaient importés ou exportés dans cet état.
-
-28
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 3.45. Norme transitoire
 Lorsque la douane procède à la vente de marchandises qui n’ont pas été déclarées
 dans le délai prescrit ou pour lesquelles la mainlevée n’a pu être accordée bien
 qu’aucune infraction n’ait été relevée, le produit de la vente, déduction faite des
 droits et taxes applicables ainsi que de tous autres frais ou redevances encourus, est
+
+27
+
+0.631.21
+
+Régime général douanier
+
 remis aux ayants droit ou, lorsque cela n’est pas possible, tenu à la disposition de
 ceux-ci pendant un délai déterminé.
 
-Chapitre 4
-Droits et taxes
+Chapitre 4 Droits et taxes
 A. Liquidation, recouvrement et paiement des droits et taxes
 4.1. Norme
 La législation nationale définit les conditions dans lesquelles les droits et taxes sont
@@ -1428,17 +1384,18 @@ droits et taxes.
 4.8. Norme
 La législation nationale détermine la date d’échéance ainsi que le lieu où le paiement
 doit être effectué.
-29
-
-0.631.21
-
-Régime général
-
 4.9. Norme
 Lorsque la législation nationale précise que la date d’échéance peut être fixée après
 la mainlevée des marchandises, cette date doit être située au moins dix jours après la
 mainlevée. Aucun intérêt n’est perçu pour la période écoulée entre la date de la
 mainlevée et la date d’échéance.
+
+28
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 4.10. Norme
 La législation nationale fixe le délai pendant lequel la douane peut poursuivre le
 recouvrement des droits et taxes qui n’ont pas été payés à la date d’échéance.
@@ -1470,15 +1427,16 @@ Le paiement différé est accordé, dans la mesure du possible, sans exiger des 
 4.17. Norme
 Le délai accordé pour le paiement différé des droits et taxes est d’au moins quatorze
 jours.
-30
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
 
 C. Remboursement des droits et taxes
 4.18. Norme
 Le remboursement est accordé lorsqu’il est établi que la prise en compte excédentaire des droits et taxes résulte d’une erreur commise lors de la liquidation.
+29
+
+0.631.21
+
+Régime général douanier
+
 4.19. Norme
 Le remboursement est accordé pour les marchandises importées ou exportées dont il
 est reconnu, qu’au moment de l’importation ou de l’exportation, elles étaient défectueuses ou, pour toute autre cause, non conformes aux caractéristiques prévues et
@@ -1517,30 +1475,33 @@ de la demande ont été vérifiés.
 4.22. Norme
 Lorsqu’il est établi par la douane que la prise en compte excédentaire résulte d’une
 erreur commise par la douane lors de la liquidation des droits et taxes, le remboursement est effectué en priorité.
-
-31
-
-0.631.21
-
-Régime général
-
 4.23. Norme
 Lorsqu’il est fixé des délais au-delà desquels les demandes de remboursement ne
 sont plus acceptées, ces délais doivent être suffisants pour tenir compte des circonstances particulières aux différents cas dans lesquels le remboursement des droits et
 taxes est susceptible d’être accordé.
+
+30
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 4.24. Norme
 Le remboursement n’est pas accordé lorsque le montant en cause est inférieur au
 montant minimal fixé par la législation nationale.
 
 Chapitre 5
+
 Garantie
+
 5.1. Norme
 La législation nationale énumère les cas dans lesquels une garantie est exigée et
 détermine les formes dans lesquelles la garantie doit être constituée.
 5.2. Norme
 La douane détermine le montant de la garantie.
 5.3. Norme
-Toute personne tenue de constituer une garantie doit pouvoir choisir l’une des formes de garantie proposées, à condition qu’elle soit acceptable par la douane.
+Toute personne tenue de constituer une garantie doit pouvoir choisir l’une des
+formes de garantie proposées, à condition qu’elle soit acceptable par la douane.
 5.4. Norme
 Lorsque la législation nationale le permet, la douane n’exige pas de garantie lorsqu’elle est convaincue que l’intéressé remplira toutes ses obligations envers elle.
 5.5. Norme
@@ -1555,18 +1516,21 @@ Lorsqu’une garantie a été constituée, la décharge de cette garantie est ac
 plus rapidement possible après que la douane a estimé que les obligations qui ont
 nécessité la mise en place de la garantie ont été dûment remplies.
 
-32
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 Chapitre 6
+
 Contrôle douanier
+
 6.1. Norme
 Toutes les marchandises, y compris les moyens de transport, qui sont introduites sur
 le territoire douanier ou quittent celui-ci sont soumises au contrôle de la douane,
 qu’elles soient passibles ou non de droits et taxes.
+
+31
+
+0.631.21
+
+Régime général douanier
+
 6.2. Norme
 Les contrôles douaniers sont limités au minimum nécessaire pour assurer
 l’application de la législation douanière.
@@ -1594,18 +1558,21 @@ et au commerce électronique pour améliorer les contrôles douaniers.
 La douane évalue les systèmes commerciaux des entreprises qui ont une incidence
 sur les opérations douanières afin de s’assurer qu’ils sont conformes aux prescriptions douanières.
 
-33
-
-0.631.21
-
-Régime général
-
 Chapitre 7
+
 Application de la technologie de l’information
+
 7.1 Norme
 La douane utilise la technologie de l’information à l’appui des opérations douanières
 lorsque celle-ci est efficace et rentable tant pour la douane que pour le commerce. La
 douane en fixe les conditions d’application.
+
+32
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 7.2. Norme
 Lorsque la douane adopte des systèmes informatiques, elle utilise les normes pertinentes acceptées à l’échelon international.
 7.3. Norme
@@ -1627,7 +1594,9 @@ le droit pour la douane de détenir des renseignements pour ses propres besoins 
 prévues par la loi au moyen des techniques du commerce électronique.
 
 Chapitre 8
+
 Relations entre la douane et les tiers
+
 8.1. Norme
 Les personnes intéressées ont la faculté de traiter avec la douane, soit directement,
 soit par l’intermédiaire d’un tiers qu’elles désignent pour agir en leur nom.
@@ -1639,13 +1608,6 @@ ce qui est des droits et taxes et des irrégularités éventuelles.
 8.3. Norme
 Les opérations douanières que la personne intéressée choisit d’effectuer pour son
 propre compte ne font pas l’objet d’un traitement moins favorable, et ne sont pas
-
-34
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 soumises à des conditions plus rigoureuses que les opérations qui sont effectuées par
 un tiers pour le compte de la personne intéressée.
 8.4. Norme
@@ -1654,14 +1616,20 @@ avec la douane, les mêmes droits que la personne qui l’a désignée.
 8.5. Norme
 La douane prévoit la participation des tiers aux consultations officielles qu’elle a
 avec le commerce.
+
+33
+
+0.631.21
+
+Régime général douanier
+
 8.6. Norme
 La douane précise les circonstances dans lesquelles elle n’est pas disposée à traiter
 avec un tiers.
 8.7. Norme
 La douane notifie par écrit au tiers toute décision de ne pas traiter avec lui.
 
-Chapitre 9
-Renseignements et décisions communiqués par la douane
+Chapitre 9 Renseignements et décisions communiqués par la douane
 A. Renseignements de portée générale
 9.1. Norme
 La douane fait en sorte que toute personne intéressée puisse se procurer sans difficulté tous renseignements utiles de portée générale concernant la législation douanière.
@@ -1671,12 +1639,6 @@ dans un délai suffisant avant leur entrée en vigueur afin que les personnes in
 9.3. Norme transitoire
 La douane utilise la technologie de l’information afin d’améliorer la communication
 des renseignements.
-
-35
-
-0.631.21
-
-Régime général
 
 B. Renseignements spécifiques
 9.4. Norme
@@ -1691,6 +1653,12 @@ Lorsque la douane fournit des renseignements, elle veille à ne divulguer aucun
 élément d’information de caractère privé ou confidentiel affectant la douane ou des
 tiers, à moins que cette divulgation ne soit exigée ou autorisée par la législation
 nationale.
+34
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 9.7. Norme
 Lorsque la douane n’est pas en mesure de fournir des renseignements gratuitement,
 la rémunération exigée est limitée au coût approximatif des services rendus.
@@ -1702,21 +1670,13 @@ par écrit, dans les délais fixés par la législation nationale. Lorsque cette
 défavorable à l’intéressé, celui-ci est informé des motifs de cette décision et de la
 possibilité d’introduire un recours.
 9.9. Norme
-La douane communique des renseignements contraignants à la demande des personnes intéressées, pour autant qu’elle dispose de tous les renseignements qu’elle juge
-nécessaires.
+La douane communique des renseignements contraignants à la demande des personnes intéressées, pour autant qu’elle dispose de tous les renseignements qu’elle
+juge nécessaires.
 
-Chapitre 10
-Recours en matière douanière
+Chapitre 10 Recours en matière douanière
 A. Droit de recours
 10.1. Norme
 La législation nationale prévoit un droit de recours en matière douanière.
-
-36
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 10.2. Norme
 Toute personne directement concernée par une décision ou une omission de la
 douane dispose d’un droit de recours.
@@ -1730,6 +1690,13 @@ douane.
 10.5. Norme
 Lorsqu’un recours introduit devant la douane est rejeté, le requérant a le droit
 d’introduire un nouveau recours devant une autorité indépendante de l’administration des douanes.
+
+35
+
+0.631.21
+
+Régime général douanier
+
 10.6. Norme
 En dernière instance, le requérant dispose d’un droit de recours devant une autorité
 judiciaire.
@@ -1750,13 +1717,6 @@ C. Examen du recours
 10.10 Norme
 La douane statue sur le recours et notifie sa décision au requérant par écrit, dès que
 possible.
-
-37
-
-0.631.21
-
-Régime général
-
 10.11. Norme
 Lorsqu’un recours adressé à la douane est rejeté, cette dernière notifie également au
 requérant, par écrit, les raisons qui motivent sa décision, et l’informe de son droit
@@ -1767,7 +1727,7 @@ ce nouveau recours doit être introduit.
 Lorsqu’il a été fait droit au recours, la douane se conforme à sa décision ou au
 jugement des autorités indépendantes ou judiciaires dès que possible, sauf lorsqu’elle introduit elle-même un recours à l’égard de ce jugement.
 
-38
+36
 
 0.631.21
 
@@ -1778,108 +1738,142 @@ Appendice III7
 Annexes spécifiques
 Table des matières
 Annexe A
-Chapitre 1
-Chapitre 2
 
 Arrivée des marchandises sur let territoire douaner
-Formalités douanières antérieures au dépôt de la déclaration de
-marchandises
+
+Chapitre 1
+
+Formalités douanières antérieures au dépôt de la déclaration de marchandises
+
+Chapitre 2
+
 Dépôt temporaire des marchandises
 
 Annexe B
-Chapitre 1
-Chapitre 2
-Chapitre 3
 
 Importation
+
+Chapitre 1
+
 Mise à la consommation
+
+Chapitre 2
+
 Réimportation en l’état
+
+Chapitre 3
+
 Admission en franchise des droits et taxes à l’importation
 
 Annexe C
-Chapitre 1
 
 Exportation
+
+Chapitre 1
+
 Exportation à titre définitif
 
 Annexe D
-Chapitre 1
-Chapitre 2
 
 Entrepôts de douane et zones franches
+
+Chapitre 1
+
 Entrepôts de douane
+
+Chapitre 2
+
 Zones franches
 
 Annexe E
-Chapitre 1
 
 Transit
+
+Chapitre 1
+
 Transit douanier
 
 Annexe F
-Chapitre 2
-Chapitre 3
 
 Transformation
+
+Chapitre 2
+
 Perfectionnement passif
+
+Chapitre 3
+
 Drawback
 
 Annexe G
-Chapitre 1
 
 Admission temporaire
+
+Chapitre 1
+
 Admission temporaire
 
 Annexe J
-Chapitre 1
-Chapitre 2
-Chapitre 5
 
 Procédures spéciales
+
+Chapitre 1
+
 Voyageurs
+
+Chapitre 2
+
 Trafic postal
+
+Chapitre 5
+
 Envois de secours
 
 Annexe K
-Chapitre 1
-Chapitre 2
-Chapitre 3
 
 Origine
+
+Chapitre 1
+
 Règles d’origine
+
+Chapitre 2
+
 Preuves documentaires de l’origine
+
+Chapitre 3
+
 Contrôle des preuves documentaires de l’origine
 
 7
 
 En vigueur pour la Suisse depuis le 8 déc. 2008 (RO 2009 1195).
 
-39
+37
 
 0.631.21
 
-Régime général
+Régime général douanier
 
 Annexe spécifique A
 
 Arrivée des marchandises sur le territoire douanier
 Chapitre 1
-Formalités douanières antérieures au dépôt de la déclaration
-de marchandises
+Formalités douanières antérieures au dépôt de la
+déclaration de marchandises
 Définitions
 Pour l’application du présent Chapitre, on entend par:
 F1./E1.
 
 «déclaration de chargement»: les renseignements transmis avant ou au
 moment de l’arrivée ou du départ d’un moyen de transport à usage
-commercial, qui contiennent les données exigées par la douane en ce
-qui concerne le chargement introduit sur le territoire douanier ou quittant celui-ci;
+commercial, qui contiennent les données exigées par la douane en ce qui
+concerne le chargement introduit sur le territoire douanier ou quittant celui-ci;
 
 F2./E3.
 
-«formalités douanières antérieures au dépôt de la déclaration de marchandises»: l’ensemble des opérations à effectuer par la personne intéressée et par la douane depuis l’introduction des marchandises sur le
-territoire douanier jusqu’au moment où elles sont placées sous un
-régime douanier;
+«formalités douanières antérieures au dépôt de la déclaration de marchandises»: l’ensemble des opérations à effectuer par la personne intéressée et par la douane depuis l’introduction des marchandises sur le territoire douanier jusqu’au moment où elles sont placées sous un régime
+douanier;
 
 F3./E2.
 
@@ -1899,6 +1893,7 @@ Pratique recommandée
 
 Les formalités douanières antérieures au dépôt de la déclaration de marchandises
 devraient être appliquées sans égard au pays d’origine ou de provenance des marchandises.
+
 Introduction des marchandises sur le territoire douanier
 a) Lieux d’introduction des marchandises sur le territoire douanier
 1.3
@@ -1908,14 +1903,13 @@ Norme
 La législation nationale désigne les lieux d’introduction des marchandises sur le
 territoire douanier. La douane désigne les itinéraires à suivre pour acheminer les
 marchandises directement au bureau de douane ou dans tout autre lieu désigné par
-elle, uniquement lorsqu’elle l’estime nécessaire pour les besoins du contrôle. Pour
-
-40
+38
 
 Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
+elle, uniquement lorsqu’elle l’estime nécessaire pour les besoins du contrôle. Pour
 déterminer ces lieux et itinéraires, il est tenu compte notamment des nécessités du
 commerce.
 Cette norme ne s’applique pas aux marchandises transportées par des navires ou des
@@ -1948,6 +1942,7 @@ douanier au bureau de douane ou en un autre lieu désignés est interrompu par s
 d’accident ou de force majeure, le transporteur est tenu de prendre toutes les dispositions raisonnables pour éviter que les marchandises ne circulent dans des conditions
 non autorisées et d’informer les autorités douanières ou les autres autorités compétentes de la nature de l’accident ou des autres circonstances qui ont interrompu le
 transport.
+
 Présentation des marchandises à la douane
 a) Documentation
 1.7
@@ -1965,13 +1960,13 @@ Norme
 Lorsque la douane exige un document pour la présentation des marchandises à la
 douane, elle accepte que ce document ne contienne pas d’autres renseignements que
 ceux qui sont nécessaires pour identifier les marchandises et le moyen de transport.
-
-41
+39
 
 0.631.21
+
 1.9
 
-Régime général
+Régime général douanier
 
 Pratique recommandée
 
@@ -2011,6 +2006,7 @@ A la demande du transporteur, et pour des raisons jugées valables par la douane
 celle-ci devrait, dans la mesure du possible, permettre que les formalités douanières
 antérieures au dépôt de la déclaration de marchandises soient accomplies en dehors
 des heures d’ouverture fixées par l’administration des douanes.
+
 Déchargement
 a) Lieux de déchargement
 1.15
@@ -2026,7 +2022,7 @@ A la demande de la personne intéressée, et pour des raisons jugées valables p
 douane, celle-ci devrait permettre que le déchargement soit effectué en dehors des
 emplacements autorisés à cet effet.
 
-42
+40
 
 Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
@@ -2046,6 +2042,7 @@ Pratique recommandée
 A la demande de la personne intéressée, et pour des raisons jugées valables par la
 douane, celle-ci devrait, dans la mesure du possible, autoriser le déchargement en
 dehors des heures d’ouverture fixées par l’administration des douanes.
+
 Frais
 1.19
 
@@ -2070,23 +2067,28 @@ par la douane;
 se limitent au coût approximatif des services rendus.
 
 Chapitre 2
-Dépôt temporaire des marchandises
 Définitions
+
+Dépôt temporaire des marchandises
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E1.
 
 «déclaration de chargement»: les renseignements transmis avant ou au
 moment de l’arrivée ou du départ d’un moyen de transport à usage
-commercial, qui contiennent les données exigées par la douane en ce
-qui concerne le chargement introduit sur le territoire douanier ou quittant celui-ci;
+commercial, qui contiennent les données exigées par la douane en ce qui
+concerne le chargement introduit sur le territoire douanier ou quittant celui-ci;
 
 F2./E2.
 
-«dépôt temporaire des marchandises»: le stockage temporaire des
-marchandises sous le contrôle de la douane, dans des locaux et des
-emplacements clôturés ou non, désignés par la douane (ci-après
-dénommés dépôts temporaires), en attendant le dépôt de la déclaration
-de marchandises.
+«dépôt temporaire des marchandises»: le stockage temporaire des marchandises sous le contrôle de la douane, dans des locaux et des emplacements clôturés ou non, désignés par la douane (ci-après dénommés
+dépôts temporaires), en attendant le dépôt de la déclaration de marchandises.
+
+41
+
+0.631.21
+
+Régime général douanier
 
 Principes
 2.1
@@ -2095,12 +2097,7 @@ Norme
 
 Le dépôt temporaire des marchandises est régi par les dispositions du présent Chapitre
 et, dans la mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
-43
-
-0.631.21
 2.2
-
-Régime général
 
 Norme
 
@@ -2116,6 +2113,7 @@ marchandises qui présentent un danger ou sont susceptibles d’altérer les aut
 marchandises ou exigent des installations particulières, ne devraient être admises
 que dans les dépôts temporaires spécialement équipés et désignés par les autorités
 compétentes pour les recevoir.
+
 Documentation
 2.4
 
@@ -2131,6 +2129,7 @@ La douane devrait accepter la déclaration de chargement ou un autre document
 commercial comme seul document exigé pour placer les marchandises en dépôt
 temporaire, à condition que toutes les marchandises mentionnées sur cette déclaration de chargement ou cet autre document commercial soient placées en dépôt
 temporaire.
+
 Gestion des dépôts temporaires
 2.6
 
@@ -2140,6 +2139,13 @@ Les exigences relatives à la construction, à l’aménagement et à la gestion
 temporaires, les dispositions applicables au stockage des marchandises et à la tenue
 des inventaires et de la comptabilité ainsi que les conditions dans lesquelles s’exerce
 le contrôle de la douane sont fixées par la douane.
+
+42
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 Opérations autorisées
 2.7
 
@@ -2155,12 +2161,6 @@ Pratique recommandée
 Les marchandises placées en dépôt temporaire devraient pouvoir, pour des raisons
 jugées valables par la douane, faire l’objet des opérations usuelles destinées à faciliter leur enlèvement du dépôt temporaire et leur acheminement ultérieur.
 
-44
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 Durée du séjour en dépôt temporaire
 2.9
 
@@ -2175,6 +2175,7 @@ Pratique recommandée
 
 A la demande de la personne intéressée, et pour des raisons jugées valables par la
 douane, celle-ci devrait proroger le délai fixé initialement.
+
 Marchandises détériorées ou endommagées
 2.11
 
@@ -2182,6 +2183,7 @@ Pratique recommandée
 
 Les marchandises détériorées, avariées ou endommagées par suite d’accident ou de
 force majeure avant leur sortie du dépôt temporaire, devraient pouvoir être dédouanées comme si elles avaient été importées dans l’état où elles se trouvent, à condition que les faits soient dûment établis à la satisfaction de la douane.
+
 Sortie du dépôt temporaire
 2.12
 
@@ -2197,18 +2199,20 @@ Norme
 La législation nationale fixe la procédure à suivre dans les cas où les marchandises
 ne sont pas retirées du dépôt temporaire dans le délai prescrit.
 
-45
+43
 
 0.631.21
 
-Régime général
+Régime général douanier
 
 Annexe spécifique B
 
 Importation
 Chapitre 1
-Mise à la consommation
 Définitions
+
+Mise à la consommation
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E2.
 
@@ -2217,8 +2221,7 @@ disposé sans restrictions du point de vue de la douane;
 
 F2./E1.
 
-«mise à la consommation»: le régime douanier qui permet aux marchandises importées d’être mises en libre circulation dans le territoire
-douanier lors de l’acquittement des droits et taxes à l’importation éventuellement exigibles et de l’accomplissement de toutes les formalités
+«mise à la consommation»: le régime douanier qui permet aux marchandises importées d’être mises en libre circulation dans le territoire douanier lors de l’acquittement des droits et taxes à l’importation éventuellement exigibles et de l’accomplissement de toutes les formalités
 douanières nécessaires.
 
 Principe
@@ -2228,6 +2231,7 @@ Norme
 
 La mise à la consommation est régie par les dispositions du présent Chapitre et, dans
 la mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
+
 Documentation
 1.2
 
@@ -2238,8 +2242,10 @@ sous une forme autre que la déclaration de marchandises de modèle standard, à
 condition qu’elle contienne les données requises afférentes aux marchandises destinées à être mises à la consommation.
 
 Chapitre 2
-Réimportation en l’état
 Définitions
+
+Réimportation en l’état
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E4.
 
@@ -2250,36 +2256,36 @@ F2./E3.
 
 «marchandises exportées avec réserve de retour»: les marchandises qui
 sont désignées par le déclarant comme devant être réimportées et à
-l’égard desquelles des mesures d’identification peuvent être prises par
-la douane en vue de faciliter leur réimportation en l’état;
+l’égard desquelles des mesures d’identification peuvent être prises par la
+douane en vue de faciliter leur réimportation en l’état;
 
-46
+F3./E1.
+
+«mise à la consommation»: le régime douanier qui permet aux marchandises importées d’être mises en libre circulation dans le territoire doua-
+
+44
 
 Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
-F3./E1.
-
-«mise à la consommation»: le régime douanier qui permet aux marchandises importées d’être mises en libre circulation dans le territoire
-douanier lors de l’acquittement des droits et taxes à l’importation éventuellement exigibles et de l’accomplissement de toutes les formalités
-douanières nécessaires;
-
+nier lors de l’acquittement des droits et taxes à l’importation éventuellement exigibles et de l’accomplissement de toutes les formalités douanières nécessaires;
 F4./E5.
 
 «réimportation en l’état»: le régime douanier qui permet de mettre à la
-consommation, en franchise des droits et taxes à l’importation, des
-marchandises qui ont été exportées, à condition qu’elles n’aient subi à
+consommation, en franchise des droits et taxes à l’importation, des marchandises qui ont été exportées, à condition qu’elles n’aient subi à
 l’étranger aucune transformation, ouvraison ou réparation et à condition
 que toutes les sommes exigibles en raison d’un remboursement, d’une
-remise ou d’une suspension des droits et taxes ou de toute subvention
-ou autre montant accordé à l’occasion de l’exportation, soient acquittées. Les marchandises qui peuvent bénéficier d’une réimportation en
-l’état peuvent être des marchandises qui se trouvaient en libre circulation ou constituaient des produits compensateurs;
+remise ou d’une suspension des droits et taxes ou de toute subvention ou
+autre montant accordé à l’occasion de l’exportation, soient acquittées.
+Les marchandises qui peuvent bénéficier d’une réimportation en l’état
+peuvent être des marchandises qui se trouvaient en libre circulation ou
+constituaient des produits compensateurs;
 
 F5./E2.
 
-«produits compensateurs»: les produits résultant de la transformation,
-de l’ouvraison ou de la réparation des marchandises pour lesquelles
+«produits compensateurs»: les produits résultant de la transformation, de
+l’ouvraison ou de la réparation des marchandises pour lesquelles
 l’utilisation du régime du perfectionnement actif a été autorisée.
 
 Principe
@@ -2289,6 +2295,7 @@ Norme
 
 La réimportation en l’état est régie par les dispositions du présent Chapitre et, dans
 la mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
+
 Champ d’application
 2.2
 
@@ -2317,13 +2324,12 @@ subi pendant leur séjour à l’étranger, des opérations nécessaires à leur
 bon état de conservation ou à leur entretien, à condition toutefois que leur valeur ne
 soit pas devenue, du fait de ces opérations, supérieure à celle qu’elles avaient au
 moment de leur exportation.
-
-47
+45
 
 0.631.21
 2.6
 
-Régime général
+Régime général douanier
 
 Norme
 
@@ -2336,6 +2342,7 @@ Norme
 
 La réimportation en l’état n’est pas refusée pour le motif que les marchandises ont
 été exportées sans réserve de retour.
+
 Délai pour la réimportation en l’état
 2.8
 
@@ -2343,6 +2350,7 @@ Norme
 
 Lorsqu’un délai est fixé, au-delà duquel la réimportation en l’état n’est plus susceptible d’être accordée, ce délai doit être suffisant pour tenir compte des circonstances
 particulières propres à chaque cas.
+
 Bureaux de douane compétents
 2.9
 
@@ -2351,6 +2359,7 @@ Norme
 La douane exige la présentation des marchandises réimportées en l’état au même
 bureau de douane que celui par lequel elles ont été exportées uniquement lorsque
 cette présentation est susceptible de faciliter la réimportation.
+
 Déclaration de marchandises
 2.10
 
@@ -2361,6 +2370,7 @@ l’état des emballages, des conteneurs, des palettes et des moyens de transpor
 usage commercial qui sont en cours d’utilisation pour le transport international de
 marchandises, sous réserve qu’il soit établi à la satisfaction de la douane, que les
 emballages, les conteneurs, les palettes et les moyens de transport à usage commercial se trouvaient en libre circulation lors de l’exportation.
+
 Marchandises exportées avec réserve de retour
 2.11
 
@@ -2368,7 +2378,14 @@ Norme
 
 La douane autorise, à la demande du déclarant, que les marchandises soient exportées avec réserve de retour et prend les mesures nécessaires en vue de faciliter leur
 réimportation en l’état.
+
+46
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
 2.12
+
+0.631.21
 
 Norme
 
@@ -2380,13 +2397,7 @@ marchandises et de l’importance des intérêts en jeu.
 Pratique recommandée
 
 Les marchandises exportées avec réserve de retour devraient bénéficier de la suspension des droits et taxes à l’exportation éventuellement applicables.
-48
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
 2.14
-
-0.631.21
 
 Norme
 
@@ -2404,8 +2415,10 @@ lors de la première exportation, soit rendue valable pour couvrir les réimport
 les exportations ultérieures de la marchandise pendant une période déterminée.
 
 Chapitre 3
-Admission en franchise des droits et taxes à l’importation
 Définitions
+
+Admission en franchise des droits et taxes à l’importation
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E2.
 
@@ -2418,8 +2431,7 @@ dans un but défini;
 
 F2./E1.
 
-«mise à la consommation»: le régime douanier qui permet aux marchandises importées d’être mises en libre circulation dans le territoire
-douanier lors de l’acquittement des droits et taxes à l’importation éventuellement exigibles et de l’accomplissement de toutes les formalités
+«mise à la consommation»: le régime douanier qui permet aux marchandises importées d’être mises en libre circulation dans le territoire douanier lors de l’acquittement des droits et taxes à l’importation éventuellement exigibles et de l’accomplissement de toutes les formalités
 douanières nécessaires.
 
 Principe
@@ -2429,6 +2441,13 @@ Norme
 
 L’admission en franchise des droits et taxes à l’importation des marchandises destinées à la mise à la consommation est régie par les dispositions du présent Chapitre
 et, dans la mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
+
+47
+
+0.631.21
+
+Régime général douanier
+
 Champ d’application
 3.2
 
@@ -2436,13 +2455,7 @@ Norme
 
 La législation nationale énumère les cas dans lesquels l’admission en franchise des
 droits et taxes à l’importation est accordée.
-
-49
-
-0.631.21
 3.3
-
-Régime général
 
 Norme
 
@@ -2461,7 +2474,8 @@ instruments internationaux prévoient une clause de réciprocité.
 Norme
 
 La législation nationale énumère les cas dans lesquels l’admission en franchise des
-droits et taxes à l’importation est subordonnée à une autorisation préalable et désigne les autorités habilitées à délivrer cette autorisation. Ces cas sont aussi peu nombreux que possible.
+droits et taxes à l’importation est subordonnée à une autorisation préalable et désigne les autorités habilitées à délivrer cette autorisation. Ces cas sont aussi peu
+nombreux que possible.
 3.6
 
 Pratique recommandée
@@ -2478,7 +2492,7 @@ restriction de caractère économique, devrait être accordée aux marchandises
 ci-après, dans les conditions indiquées et sous réserve du respect de toute autre
 prescription prévue à cette fin par la législation nationale:
 
-50
+48
 
 a)
 
@@ -2495,6 +2509,10 @@ biens mobiliers, à l’exclusion des matériels de caractère industriel, comme
 temps que cette personne ou à un autre moment aux fins du transfert de sa
 résidence dans ce pays;
 
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 d)
 
 biens recueillis par voie de succession par une personne ayant, à la date du
@@ -2505,10 +2523,6 @@ e)
 cadeaux personnels, à l’exclusion de l’alcool, des boissons alcoolisées et des
 tabacs, dont la valeur ne dépasse pas une valeur totale fixée par la législation
 nationale sur la base des prix de détail;
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
 
 f)
 
@@ -2544,18 +2558,20 @@ soient entièrement consommés au cours des essais ou que les produits non
 consommés soient réexportés ou traités, sous le contrôle de la douane, de
 manière à leur ôter toute valeur commerciale.
 
-51
+49
 
 0.631.21
 
-Régime général
+Régime général douanier
 
 Annexe spécifique C
 
 Exportation
 Chapitre 1
-Exportation à titre définitif
 Définition
+
+Exportation à titre définitif
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E1.
 
@@ -2569,6 +2585,7 @@ Norme
 
 L’exportation à titre définitif est régie par les dispositions du présent Chapitre et,
 dans la mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
+
 Documentation
 1.2
 
@@ -2578,6 +2595,7 @@ La législation nationale devrait prévoir que les marchandises puissent être d
 sous une forme autre que la déclaration de marchandises de modèle standard, à
 condition qu’elle contienne les données requises afférentes aux marchandises à
 exporter à titre définitif.
+
 Preuve de l’arrivée à destination
 1.3
 
@@ -2586,7 +2604,7 @@ Norme
 La douane n’exige pas systématiquement une preuve de l’arrivée des marchandises
 en pays étranger.
 
-52
+50
 
 Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
@@ -2595,8 +2613,10 @@ Annexe spécifique D
 
 Entrepôts de douane et zones franches
 Chapitre 1
-Entrepôts de douane
 Définition
+
+Entrepôts de douane
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E1.
 
@@ -2611,6 +2631,7 @@ Norme
 
 Le régime de l’entrepôt de douane est régi par les dispositions du présent Chapitre
 et, dans la mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
+
 Catégories d’entrepôts de douane
 1.2
 
@@ -2624,6 +2645,7 @@ Norme
 
 La législation nationale prévoit des entrepôts de douane réservés à l’usage exclusif
 de certaines personnes déterminées (entrepôts de douane privés) lorsque les nécessités particulières du commerce le justifient.
+
 Etablissement, gestion et contrôle
 1.4
 
@@ -2634,6 +2656,13 @@ gestion des entrepôts de douane ainsi que les mesures prises en vue du contrôl
 douane.
 Les mesures prises en matière de stockage des marchandises dans les entrepôts de
 douane, d’inventaire et de comptabilité sont soumises à l’agrément de la douane.
+
+51
+
+0.631.21
+
+Régime général douanier
+
 Admission des marchandises
 1.5
 
@@ -2642,12 +2671,6 @@ Pratique recommandée
 Devraient être admises dans les entrepôts de douane publics, les marchandises
 importées de toute espèce, passibles de droits et taxes à l’importation ou soumises à
 des prohibitions ou restrictions autres que celles:
-53
-
-0.631.21
-
-Régime général
-
 –
 
 fondées sur des considérations de moralité ou d’ordre publics, de sécurité
@@ -2690,6 +2713,7 @@ Pratique recommandée
 Lorsqu’elles sont destinées à l’exportation, les marchandises qui sont passibles de
 droits ou de taxes internes ou qui les ont supportés, peuvent être admises en entrepôt de
 douane afin d’obtenir l’exonération ou le remboursement de ces droits et taxes internes, à condition que ces marchandises soient destinées à être exportées ultérieurement.
+
 Opérations autorisées
 1.10
 
@@ -2697,7 +2721,11 @@ Norme
 
 Toute personne ayant le droit de disposer des marchandises entreposées est autorisée, pour des raisons jugées valables par la douane:
 
-54
+52
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
 
 a)
 
@@ -2719,10 +2747,6 @@ présentation ou leur qualité marchande ou les conditionner pour le transport,
 telles que la division ou la réunion de colis, l’assortiment et le classement
 des marchandises, le changement d’emballage.
 
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 Durée de séjour
 1.11
 
@@ -2730,12 +2754,14 @@ Norme
 
 La douane fixe la durée maximale d’entreposage en fonction des besoins du commerce et, dans le cas de marchandises non périssables, ne fixe pas de délai inférieur
 à un an.
+
 Cession
 1.12
 
 Norme
 
 Les marchandises entreposées doivent pouvoir faire l’objet de cessions.
+
 Détérioration des marchandises
 1.13
 
@@ -2746,6 +2772,7 @@ pendant qu’elles se trouvent sous le régime de l’entrepôt de douane doiven
 être déclarées pour la mise à la consommation comme si elles avaient été importées
 dans l’état où elles se trouvent, à condition que la détérioration ou l’avarie soit
 dûment établie à la satisfaction de la douane.
+
 Retrait des marchandises
 1.14
 
@@ -2760,6 +2787,12 @@ Norme
 
 La législation nationale fixe la procédure à suivre dans les cas où les marchandises
 ne sont pas retirées de l’entrepôt de douane dans le délai prescrit.
+53
+
+0.631.21
+
+Régime général douanier
+
 Fermeture d’un entrepôt de douane
 1.16
 
@@ -2769,22 +2802,17 @@ En cas de fermeture d’un entrepôt de douane, les personnes intéressées doiv
 disposer d’un délai suffisant pour transférer leurs marchandises dans un autre entrepôt de douane ou les placer sous un autre régime douanier, sous réserve qu’il soit
 satisfait aux conditions et formalités applicables dans chacun de ces cas.
 
-55
-
-0.631.21
-
-Régime général
-
 Chapitre 2
-Zones franches
 Définition
+
+Zones franches
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E1.
 
 «zone franche»: une partie du territoire d’une Partie contractante dans
-laquelle les marchandises qui y sont introduites sont généralement
-considérées comme n’étant pas sur le territoire douanier au regard des
-droits et taxes à l`importation.
+laquelle les marchandises qui y sont introduites sont généralement considérées comme n’étant pas sur le territoire douanier au regard des droits
+et taxes à l`importation.
 
 Principe
 2.1
@@ -2794,6 +2822,7 @@ Norme
 Les prescriptions douanières applicables aux zones franches sont régies par les
 dispositions du présent Chapitre et, dans la mesure où elles s’appliquent, par les
 dispositions de l’Annexe générale.
+
 Etablissement et contrôle
 2.2
 
@@ -2808,12 +2837,20 @@ peuvent être créées; elle détermine les catégories de marchandises suscepti
 Norme
 
 La douane énonce les conditions d’exercice du contrôle de la douane, y compris les
-exigences en matière de conception, construction et aménagement des zones franches.
+exigences en matière de conception, construction et aménagement des zones
+franches.
 2.4
 
 Norme
 
 La douane a le droit d’effectuer à tout moment un contrôle des marchandises détenues dans une zone franche.
+
+54
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 Admission des marchandises
 2.5
 
@@ -2829,13 +2866,6 @@ Pratique recommandée
 L’admission dans une zone franche de marchandises en provenance de l’étranger ne
 doit pas être refusée pour la raison que les marchandises à introduire sont soumises à
 des prohibitions ou restrictions autres que celles:
-
-56
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 –
 
 fondées sur des considérations de moralité ou d’ordre publics, de sécurité
@@ -2871,6 +2901,7 @@ introduites dans la zone franche.
 Pratique recommandée
 
 La douane ne devrait pas exiger de déclaration de marchandises pour les marchandises introduites dans une zone franche directement depuis l’étranger, si les renseignements nécessaires figurent déjà sur les documents accompagnant lesdites marchandises.
+
 Garantie
 2.10
 
@@ -2878,6 +2909,12 @@ Pratique recommandée
 
 La douane ne devrait pas exiger de garantie pour l’admission de marchandises dans
 une zone franche.
+55
+
+0.631.21
+
+Régime général douanier
+
 Opérations autorisées
 2.11
 
@@ -2894,14 +2931,9 @@ Norme
 Lorsque les autorités compétentes acceptent que des opérations de perfectionnement
 ou de transformation soient effectuées dans une zone franche, elles indiquent
 expressément à quelles opérations les marchandises peuvent être soumises, soit en
-57
-
-0.631.21
-
-Régime général
-
 termes généraux, soit sous forme détaillée, soit encore en combinant ces deux possibilités, dans un règlement applicable sur toute l’étendue de la zone franche ou dans
 l’autorisation délivrée à l’entreprise qui effectue ces opérations.
+
 Marchandises consommées à l’intérieur de la zone franche
 2.13
 
@@ -2911,6 +2943,7 @@ La législation nationale énumère les cas dans lesquels les marchandises qui s
 consommées à l’intérieur des zones franches peuvent être admises en franchise des
 droits et taxes et fixe les conditions qui doivent être remplies pour bénéficier de cette
 franchise.
+
 Durée de séjour
 2.14
 
@@ -2918,6 +2951,7 @@ Norme
 
 Sauf circonstances exceptionnelles, la durée du séjour des marchandises dans une
 zone franche n’est pas limitée.
+
 Cessions
 2.15
 
@@ -2925,12 +2959,19 @@ Norme
 
 Les marchandises admises dans une zone franche doivent pouvoir faire l’objet de
 cessions.
+
 Retrait des marchandises
 2.16
 
 Norme
 
 Tout ou partie des marchandises admises ou produites dans une zone franche doivent pouvoir en être retirées et transférées dans une autre zone franche ou placées
+56
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 sous un régime douanier, sous réserve qu’il soit satisfait aux conditions et formalités
 applicables dans chacun de ces cas.
 2.17
@@ -2949,12 +2990,6 @@ sortie d’une zone franche, sont acheminées directement à destination de l’
 la douane ne devrait pas exiger davantage de renseignements que ceux figurant déjà
 sur les documents accompagnant lesdites marchandises.
 
-58
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 Liquidation des droits et taxes
 2.19
 
@@ -2972,6 +3007,7 @@ La législation nationale précise les règles à appliquer pour déterminer le 
 droits et taxes à l’importation ou des droits et taxes internes, selon le cas, applicables
 aux marchandises mises à la consommation après avoir subi divers traitements ou
 opérations de perfectionnement dans une zone franche.
+
 Fermeture d’une zone franche
 2.21
 
@@ -2982,25 +3018,27 @@ d’un délai suffisant pour transférer leurs marchandises dans une autre zone 
 ou les placer sous un régime douanier, sous réserve qu’il soit satisfait aux conditions
 et formalités applicables dans chacun de ces cas.
 
-59
+57
 
 0.631.21
 
-Régime général
+Régime général douanier
 
 Annexe spécifique E
 
 Transit
 Chapitre 1
-Transit douanier
 Définitions
+
+Transit douanier
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E3.
 
 «bureau de contrôle»: le bureau de douane auquel sont rattachés un ou
-plusieurs «expéditeurs agréés» ou «destinataires agréés» et exerçant à
-ce titre une fonction de contrôle particulière pour toutes les opérations
-de transit douanier;
+plusieurs «expéditeurs agréés» ou «destinataires agréés» et exerçant à ce
+titre une fonction de contrôle particulière pour toutes les opérations de
+transit douanier;
 
 F2./E6.
 
@@ -3020,8 +3058,7 @@ bureau de destination;
 F5./E2.
 
 «expéditeur agréé»: la personne habilitée par la douane à expédier des
-marchandises directement de ses locaux sans devoir les présenter au
-bureau de départ;
+marchandises directement de ses locaux sans devoir les présenter au bureau de départ;
 
 F6./E5.
 
@@ -3031,8 +3068,8 @@ douanier, d’un bureau de départ à un bureau de destination;
 F7./E4.
 
 «transit douanier»: le régime douanier sous lequel sont placées des
-marchandises transportées sous contrôle douanier d’un bureau de
-douane à un autre bureau de douane;
+marchandises transportées sous contrôle douanier d’un bureau de douane
+à un autre bureau de douane;
 
 F8./E4.
 
@@ -3051,7 +3088,7 @@ Norme
 
 Le transit douanier est régi par les dispositions du présent Chapitre et, dans la mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
 
-60
+58
 
 Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
@@ -3091,8 +3128,7 @@ Norme
 
 La législation nationale désigne les personnes responsables vis-à-vis de la douane de
 l’accomplissement des obligations découlant du transit douanier, afin d’assurer
-notamment la présentation des marchandises intactes au bureau de destination
-conformément aux conditions fixées par la douane.
+notamment la présentation des marchandises intactes au bureau de destination conformément aux conditions fixées par la douane.
 1.5
 
 Pratique recommandée
@@ -3100,6 +3136,7 @@ Pratique recommandée
 La douane devrait accorder aux personnes le statut d’expéditeur ou de destinataire
 agréé lorsqu’elle est assurée que les personnes concernées remplissent les conditions
 fixées par la douane.
+
 Formalités au bureau de départ
 a) Déclaration de marchandises pour le transit douanier
 1.6
@@ -3116,6 +3153,13 @@ Pratique recommandée
 La douane devrait accepter comme déclaration de marchandises pour le transit
 douanier tout document commercial ou de transport relatif à l’envoi en cause qui
 répond aux conditions fixées par elle. Cette acceptation est annotée sur le document.
+
+59
+
+0.631.21
+
+Régime général douanier
+
 b) Scellement et identification des envois
 1.8
 
@@ -3124,12 +3168,7 @@ Norme
 La douane du bureau de départ prend toutes les mesures nécessaires pour permettre
 au bureau de destination d’identifier l’envoi et de déceler, le cas échéant, toute
 manipulation non autorisée.
-61
-
-0.631.21
 1.9
-
-Régime général
 
 Pratique recommandée
 
@@ -3191,13 +3230,16 @@ Norme
 Si un envoi doit en principe être acheminé sous scellement douanier et que l’unité de
 transport ne peut pas être scellée de manière efficace, l’identification est assurée et
 les manipulations non autorisées rendues aisément décelables par:
-
-62
-
 –
+
+60
 
 la vérification complète des marchandises avec mention du résultat de la
 vérification sur le document de transit;
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
 
 –
 
@@ -3216,10 +3258,6 @@ la fixation d’un itinéraire et de délais stricts; ou
 –
 
 le transport sous escorte douanière.
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
 
 La décision de dispenser l’unité de transport du scellement est toutefois du ressort
 exclusif de la douane.
@@ -3277,13 +3315,20 @@ que la douane procède à la vérification des marchandises.
 
 Lorsque des scellements douaniers étrangers ont été acceptés sur un territoire douanier, ils devraient bénéficier sur ce territoire de la même protection juridique que les
 scellements nationaux.
+
+61
+
+0.631.21
 1.18
+
+Régime général douanier
 
 Pratique recommandée
 
 Lorsque les bureaux de douane concernés vérifient les scellements douaniers ou
 examinent les marchandises, ils devraient consigner les résultats de ces vérifications
 sur le document de transit.
+
 Formalités en cours de route
 1.19
 
@@ -3291,13 +3336,7 @@ Norme
 
 Un changement de bureau de destination est accepté sans notification préalable sauf
 lorsque la douane a spécifié qu’un accord préalable était nécessaire.
-
-63
-
-0.631.21
 1.20
-
-Régime général
 
 Norme
 
@@ -3319,6 +3358,7 @@ Pratique recommandée
 La douane devrait exiger que la personne concernée signale rapidement les accidents
 ou autres événements imprévus affectant directement l’opération de transit douanier
 au bureau de douane ou aux autres autorités compétentes les plus proches.
+
 Apurement du transit douanier
 1.23
 
@@ -3341,8 +3381,15 @@ Pratique recommandée
 
 Le fait que l’itinéraire prescrit n’ait pas été suivi ou que le délai fixé n’ait pas été
 respecté ne devrait pas entraîner le recouvrement des droits et taxes éventuellement
+62
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 exigibles, dès lors que toutes les autres conditions ont été remplies à la satisfaction
 de la douane.
+
 Accords internationaux relatifs au transit douanier
 1.26
 
@@ -3354,11 +3401,12 @@ en mesure d’adhérer à ces instruments internationaux devraient, dans le cadr
 accords bilatéraux ou multilatéraux qu’elles concluraient en vue de créer un régime
 de transit douanier international, tenir compte des normes et pratiques recommandées du présent Chapitre.
 
-64
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
+63
 
 0.631.21
+
+Régime général douanier
+
 Appendice
 
 Conditions minimales auxquelles doivent répondre
@@ -3372,7 +3420,8 @@ a) être solides et durables;
 b) pouvoir être apposés rapidement et aisément;
 c) être d’un contrôle et d’une identification faciles;
 d) être tels qu’il soit impossible de les enlever ou de les défaire sans les
-briser ou d’effectuer des manipulations irrégulières sans laisser de traces;
+briser ou d’effectuer des manipulations irrégulières sans laisser de
+traces;
 e) être tels qu’il soit impossible d’utiliser le même scellement plus d’une
 fois, sauf dans le cas des scellements destinés à plusieurs usages (scellements électroniques, par exemple);
 f) être constitués de telle manière que la copie ou la contrefaçon en soit
@@ -3396,22 +3445,28 @@ b) la longueur du lien utilisé doit être calculée de manière qu’il soit im
 briser le scellé ou le lien, ou sans les détériorer de façon visible;
 c) la matière à utiliser doit être choisie en fonction du système de scellement adopté.
 
-65
-
-0.631.21
 4.
-
-Régime général
 
 Marques d’identification:
 Le scellement doit comporter des marques:
-a) indiquant qu’il s’agit d’un scellement douanier par l’emploi du mot
+
+64
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+a)
+b)
+c)
+
+0.631.21
+
+indiquant qu’il s’agit d’un scellement douanier par l’emploi du mot
 «douane», de préférence dans une des langues officielles du Conseil (le
 français ou l’anglais);
-b) indiquant le pays qui a apposé le scellement, de préférence au moyen
+indiquant le pays qui a apposé le scellement, de préférence au moyen
 des signes distinctifs utilisés pour indiquer le pays d’immatriculation
 des véhicules automobiles dans la circulation internationale;
-c) permettant de déterminer le bureau de douane par lequel ou sous
+permettant de déterminer le bureau de douane par lequel ou sous
 l’autorité duquel le scellement a été apposé, par exemple, au moyen de
 lettres ou de chiffres conventionnels.
 
@@ -3421,31 +3476,33 @@ une sûreté matérielle comparable à celle des scellements apposés par la dou
 permettre d’identifier la personne qui les a apposés au moyen de numéros qui seront
 reportés sur le document de transit.
 
-66
+65
 
 0.631.21
 
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
+Régime général douanier
 
 Annexe spécifique F
 
 Transformation
 Chapitre 2
-Perfectionnement passif
 Définitions
+
+Perfectionnement passif
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E2.
 
 «perfectionnement passif»: le régime douanier qui permet d’exporter
 temporairement des marchandises qui se trouvent en libre circulation
 dans le territoire douanier, en vue de leur faire subir à l’étranger une
-transformation, une ouvraison ou une réparation et de les réimporter
-ensuite en exonération totale ou partielle des droits et taxes à l’importation;
+transformation, une ouvraison ou une réparation et de les réimporter ensuite en exonération totale ou partielle des droits et taxes à l’importation;
 
 F2./E1.
 
-«produits compensateurs»: les produits obtenus à l’étranger qui résultent de la transformation, de l’ouvraison ou de la réparation des marchandises pour lesquels l’utilisation du régime du perfectionnement
-passif a été autorisée.
+«produits compensateurs»: les produits obtenus à l’étranger qui résultent
+de la transformation, de l’ouvraison ou de la réparation des marchandises pour lesquels l’utilisation du régime du perfectionnement passif a
+été autorisée.
 
 Principe
 2.1
@@ -3454,6 +3511,7 @@ Norme
 
 Le perfectionnement passif est régi par les dispositions du présent Chapitre et, dans
 la mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
+
 Champ d’application
 2.2
 
@@ -3467,6 +3525,7 @@ Norme
 
 L’exportation temporaire des marchandises pour perfectionnement passif n’est pas
 réservée au propriétaire de ces marchandises.
+
 Placement des marchandises sous le régime du perfectionnement passif
 a) Formalités antérieures à l’exportation temporaire des marchandises
 2.4
@@ -3476,13 +3535,13 @@ Norme
 La législation nationale énumère les cas dans lesquels le perfectionnement passif est
 subordonné à une autorisation préalable et désigne les autorités habilitées à délivrer
 cette autorisation. Ces cas doivent être aussi peu nombreux que possible.
+66
 
-67
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
-0.631.21
 2.5
 
-Régime général
+0.631.21
 
 Pratique recommandée
 
@@ -3505,6 +3564,7 @@ Norme
 Les exigences relatives à l’identification des marchandises pour perfectionnement
 passif sont fixées par la douane. A cet effet, il est tenu dûment compte de la nature
 des marchandises, de l’opération à effectuer et de l’importance des intérêts en jeu.
+
 Séjour des marchandises hors du territoire douanier
 2.8
 
@@ -3517,6 +3577,7 @@ Pratique recommandée
 
 Sur demande de l’intéressé et pour des raisons jugées valables par la douane, celle-ci
 devrait proroger le délai initialement fixé.
+
 Importation des produits compensateurs
 2.10
 
@@ -3540,19 +3601,19 @@ temporairement pour perfectionnement passif si elles sont renvoyées en l’éta
 Cette exonération n’est pas applicable aux droits et taxes à l’importation pour lesquels un remboursement ou une remise a été accordée à l’occasion de l’exportation
 temporaire des marchandises pour perfectionnement passif.
 
-68
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-2.13
+67
 
 0.631.21
+2.13
+
+Régime général douanier
 
 Norme
 
 A l’exception des cas dans lesquels la législation nationale impose la réimportation
 des marchandises exportées temporairement pour perfectionnement passif, l’apurement du perfectionnement passif doit pouvoir être obtenu par la déclaration des
 marchandises pour l’exportation définitive sous réserve qu’il soit satisfait aux conditions et aux formalités applicables dans ce cas.
+
 Droits et taxes applicables aux produits compensateurs
 2.14
 
@@ -3589,8 +3650,10 @@ L’exonération des droits et taxes à l’importation devrait être accordée 
 compensateurs ont fait l’objet d’une cession avant leur mise à la consommation.
 
 Chapitre 3
-Drawback
 Définitions
+
+Drawback
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E1.
 
@@ -3601,17 +3664,19 @@ F2/E3.
 
 «marchandises équivalentes»: les marchandises nationales ou importées
 identiques par leur espèce, leur qualité et leurs caractéristiques techniques à celles placées sous le régime du drawback qu’elles remplacent;
-69
 
-0.631.21
+68
 
-Régime général
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 F3./E2.
 
-«régime du drawback»: le régime douanier qui permet, lors de l’exportation de marchandises, d’obtenir le remboursement (total ou partiel)
-des droits et taxes à l’importation qui ont frappé, soit ces marchandises,
-soit les produits contenus dans les marchandises exportées ou consommées au cours de leur production.
+0.631.21
+
+«régime du drawback»: le régime douanier qui permet, lors de l’exportation de marchandises, d’obtenir le remboursement (total ou partiel) des
+droits et taxes à l’importation qui ont frappé, soit ces marchandises, soit
+les produits contenus dans les marchandises exportées ou consommées
+au cours de leur production.
 
 Principe
 3.1
@@ -3620,6 +3685,7 @@ Norme
 
 Le régime du drawback est régi par les dispositions du présent Chapitre et, dans la
 mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
+
 Champ d’application
 3.2
 
@@ -3634,6 +3700,7 @@ La législation nationale devrait comprendre des dispositions pour l’applicati
 régime du drawback lorsque les marchandises qui ont été soumises à des droits et
 taxes à l’importation ont été remplacées par des marchandises équivalentes qui ont
 été utilisées pour la production des marchandises exportées.
+
 Conditions à remplir
 3.4
 
@@ -3641,6 +3708,7 @@ Norme
 
 La douane ne suspend pas le paiement du drawback pour le seul motif qu’au moment de l’importation des marchandises pour la mise à la consommation, l’importateur n’a pas signalé qu’il avait l’intention de demander le drawback à l’exportation.
 De la même manière, l’exportation des marchandises n’est pas obligatoire lorsqu’une telle déclaration a été faite au moment de l’importation.
+
 Durée du séjour des marchandises dans le territoire douanier
 3.5
 
@@ -3649,18 +3717,18 @@ Pratique recommandée
 Lorsqu’il est fixé, pour l’exportation des marchandises, un délai au-delà duquel elles
 ne sont plus susceptibles de bénéficier du drawback, ce délai devrait, sur demande,
 être prorogé pour des raisons jugées valables par la douane.
+
+69
+
+0.631.21
 3.6
+
+Régime général douanier
 
 Pratique recommandée
 
 Lorsque les demandes de drawback ne sont plus acceptées à l’expiration d’un délai
 déterminé, ce délai devrait pouvoir être prorogé pour des raisons, d’ordre commercial notamment, jugées valables par la douane.
-
-70
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
 
 Paiement du drawback
 3.7
@@ -3688,27 +3756,28 @@ Pratique recommandée
 
 La douane devrait, sur demande, verser le drawback périodiquement pour les marchandises exportées au cours d’une période déterminée.
 
-71
+70
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
-
-Régime général
-
 Annexe spécifique G
 
 Admission temporaire
 Chapitre 1
-Admission temporaire
 Définition
+
+Admission temporaire
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E1.
 
-«admission temporaire»: le régime douanier qui permet de recevoir
-dans un territoire douanier en suspension totale ou partielle des droits et
-taxes à l’importation, certaines marchandises importées dans un but
-défini et destinées à être réexportées, dans un délai déterminé, sans
-avoir subi de modification, exception faite de leur dépréciation normale
-par suite de l’usage qui en est fait.
+«admission temporaire»: le régime douanier qui permet de recevoir dans
+un territoire douanier en suspension totale ou partielle des droits et taxes
+à l’importation, certaines marchandises importées dans un but défini et
+destinées à être réexportées, dans un délai déterminé, sans avoir subi de
+modification, exception faite de leur dépréciation normale par suite de
+l’usage qui en est fait.
 
 Principe
 1.1
@@ -3717,6 +3786,7 @@ Norme
 
 L’admission temporaire est régie par les dispositions du présent Chapitre et, dans la
 mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
+
 Champ d’application
 1.2
 
@@ -3750,12 +3820,11 @@ Norme
 
 Les marchandises en admission temporaire peuvent subir les opérations nécessaires
 pour assurer leur conservation pendant leur séjour dans le territoire douanier.
-
-72
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
+71
 
 0.631.21
+
+Régime général douanier
 
 Formalités à accomplir avant la mise en admission temporaire
 1.7
@@ -3784,6 +3853,7 @@ Pratique recommandée
 
 Les Parties contractantes devraient examiner attentivement la possibilité d’adhérer
 aux instruments internationaux relatifs à l’admission temporaire, afin de leur permettre d’accepter les documents et les garanties émis par les organisations internationales en lieu et place des documents douaniers nationaux et de la garantie.
+
 Mesures d’identification
 1.11
 
@@ -3799,6 +3869,7 @@ Pratique recommandée
 Pour l’identification des marchandises placées en admission temporaire, la douane
 devrait prendre ses propres mesures d’identification uniquement quand les moyens
 commerciaux ne sont pas suffisants.
+
 Délai de réexportation
 1.13
 
@@ -3811,18 +3882,20 @@ Pratique recommandée
 
 Sur demande de l’intéressé et pour des raisons jugées valables par la douane, cette
 dernière devrait proroger le délai initialement prévu.
+
+72
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
 1.15
+
+0.631.21
 
 Pratique recommandée
 
 Lorsque des marchandises placées en admission temporaire ne peuvent être réexportées par suite d’une saisie et que cette saisie n’a pas été pratiquée à la requête de
 particuliers, l’obligation de réexportation devrait être suspendue pendant la durée de
 la saisie.
-73
-
-0.631.21
-
-Régime général
 
 Transfert de l’admission temporaire
 1.16
@@ -3865,13 +3938,21 @@ cas.
 Pratique recommandée
 
 Si les prohibitions ou restrictions en vigueur lors de l’admission temporaire sont
-abrogées pendant le délai de validité du document d’admission temporaire, la douane devrait accepter une demande d’apurement par mise à la consommation.
+abrogées pendant le délai de validité du document d’admission temporaire, la
+douane devrait accepter une demande d’apurement par mise à la consommation.
 1.21
 
 Pratique recommandée
 
 Si la garantie a été constituée sous la forme d’une consignation en espèces, le remboursement de cette garantie devrait pouvoir être effectué par le bureau de sortie,
 même si ce bureau est différent de celui d’entrée.
+
+73
+
+0.631.21
+
+Régime général douanier
+
 Cas d’admission temporaire
 a) Suspension totale des droits et taxes à l’importation
 1.22
@@ -3880,13 +3961,6 @@ Pratique recommandée
 
 L’admission temporaire en suspension totale des droits et taxes à l’importation
 devrait être accordée aux marchandises reprises dans les annexes suivantes de la
-
-74
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 Convention relative à l’admission temporaire (Convention d’Istanbul) du 26 juin
 19908:
 1)
@@ -3942,37 +4016,39 @@ l’importation.
 
 8
 
+74
+
 RS 0.631.24
 
-75
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
-
-Régime général
-
 Annexe spécifique J
 
 Procédures spéciales
 Chapitre 1
-Voyageurs
 Définitions
+
+Voyageurs
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E5.
 
-«admission temporaire»: le régime douanier qui permet de recevoir
-dans le territoire douanier, en suspension des droits et taxes à l’importation, certaines marchandises importées dans un but défini et destinées
-à être réexportées, dans un délai déterminé, sans avoir subi de modification, exception faite de la dépréciation normale des marchandises par
-suite de l’usage qui en est fait;
+«admission temporaire»: le régime douanier qui permet de recevoir dans
+le territoire douanier, en suspension des droits et taxes à l’importation,
+certaines marchandises importées dans un but défini et destinées à être
+réexportées, dans un délai déterminé, sans avoir subi de modification,
+exception faite de la dépréciation normale des marchandises par suite de
+l’usage qui en est fait;
 
 F2./E1.
 
 «double circuit»: le système de contrôle douanier simplifié permettant
-aux voyageurs à l’arrivée de faire acte de déclaration en choisissant
-entre deux types de circuit. L’un, désigné par des symboles de couleur
-verte, est destiné aux voyageurs ne transportant pas de marchandises en
-quantité ou en valeur excédant celles admissibles en franchise et dont
-l’importation n’est ni prohibée ni soumise à restrictions. L’autre, désigné par des symboles de couleur rouge, est destiné aux voyageurs ne se
-trouvant pas dans cette situation;
+aux voyageurs à l’arrivée de faire acte de déclaration en choisissant entre
+deux types de circuit. L’un, désigné par des symboles de couleur verte,
+est destiné aux voyageurs ne transportant pas de marchandises en quantité ou en valeur excédant celles admissibles en franchise et dont
+l’importation n’est ni prohibée ni soumise à restrictions. L’autre, désigné
+par des symboles de couleur rouge, est destiné aux voyageurs ne se trouvant pas dans cette situation;
 
 F3./E4.
 
@@ -3986,23 +4062,22 @@ F4./E2.
 «moyens de transport à usage privé»: les véhicules routiers et les
 remorques, bateaux et aéronefs, ainsi que leurs pièces de rechange, leurs
 accessoires et équipements normaux, importés ou exportés par l’intéressé exclusivement pour son usage personnel, à l’exclusion de tout
-transport de personnes à titre onéreux et du transport industriel ou
-commercial de marchandises à titre onéreux ou non;
+transport de personnes à titre onéreux et du transport industriel ou commercial de marchandises à titre onéreux ou non;
 
 F5./E3.
 
 «voyageur»:
 1. toute personne qui entre temporairement sur le territoire d’un pays
-où elle n’a pas sa résidence normale («non-résident»), ou qui quitte
-ce territoire, et
+où elle n’a pas sa résidence normale («non-résident»), ou qui
+quitte ce territoire, et
 2. toute personne qui quitte le territoire d’un pays où elle a sa résidence normale («résident quittant son pays») ou qui retourne dans
 le territoire de son pays («résident de retour dans son pays»).
 
-76
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
+75
 
 0.631.21
+
+Régime général douanier
 
 Principes
 1.1
@@ -4017,6 +4092,7 @@ l’Annexe générale.
 Norme
 
 Les facilités douanières prévues par le présent Chapitre sont accordées aux voyageurs indépendamment de leur citoyenneté/nationalité.
+
 Champ d’application
 1.3
 
@@ -4060,14 +4136,15 @@ Pratique recommandée
 
 La douane, en collaboration avec d’autres services et les entreprises, devrait
 s’efforcer d’utiliser les renseignements préalables concernant les voyageurs, normalisés à l’échelon international, lorsqu’ils sont disponibles, en vue de faciliter le
-contrôle douanier des voyageurs et le dédouanement des marchandises qu’ils transportent.
 
-77
+76
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
-1.9
 
-Régime général
+contrôle douanier des voyageurs et le dédouanement des marchandises qu’ils transportent.
+1.9
 
 Pratique recommandée
 
@@ -4125,19 +4202,19 @@ pour la mise à la consommation au titre des facilités applicables aux voyageur
 condition qu’il ne s’agisse pas d’une importation de nature commerciale et que la
 valeur ou la quantité globale des marchandises ne dépasse pas les limites fixées par
 la législation nationale.
+
+77
+
+0.631.21
 1.15
+
+Régime général douanier
 
 Pratique recommandée
 
 Chaque fois que possible, l’utilisation des cartes de crédit ou cartes de banque
 devrait être acceptée comme moyen de paiement pour les services offerts par la
 douane, de même que pour le paiement des droits et taxes.
-
-78
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
 
 Entrée
 1.16
@@ -4188,6 +4265,9 @@ trouvaient en libre circulation.
 Norme
 
 La douane n’exige pas de document douanier ou de garantie pour l’admission temporaire des effets personnels des non-résidents, sauf:
+
+78
+
 –
 
 lorsque leur valeur ou leur quantité excède les limites fixées par la législation nationale; ou
@@ -4196,20 +4276,17 @@ lorsque leur valeur ou leur quantité excède les limites fixées par la législ
 
 lorsque la douane estime qu’ils présentent un risque pour le Trésor public.
 
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
 1.20
+
+0.631.21
 
 Norme
 
 Outre les vêtements, les articles de toilette et les autres articles ayant manifestement
 un caractère personnel, sont notamment considérés comme effets personnels des
 non-résidents, les objets suivants:
-
-79
-
-0.631.21
-
-Régime général
-
 –
 
 bijoux personnels;
@@ -4294,20 +4371,19 @@ Norme
 
 Les non-résidents bénéficient de l’admission temporaire en ce qui concerne leurs
 moyens de transport à usage privé.
+
+79
+
+0.631.21
 1.24
+
+Régime général douanier
 
 Norme
 
 Le carburant se trouvant dans les réservoirs dont le moyen de transport à usage privé
 est normalement équipé est admis en franchise des droits et taxes à l’importation.
-
-80
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
 1.25
-
-0.631.21
 
 Norme
 
@@ -4350,6 +4426,7 @@ Norme
 
 Les pièces de rechange nécessaires pour réparer un moyen de transport à usage privé
 se trouvant temporairement dans le pays bénéficient de l’admission temporaire.
+
 Réexportation
 1.31
 
@@ -4363,6 +4440,13 @@ Norme
 
 La douane n’exige pas de la part des non-résidents la réexportation de leurs moyens
 de transport à usage privé ou de leurs effets personnels qui ont été gravement endommagés ou détruits par suite d’accident ou de force majeure.
+
+80
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 Départ
 1.33
 
@@ -4370,12 +4454,7 @@ Norme
 
 Les formalités douanières applicables aux voyageurs quittant le pays sont aussi
 simples que possible.
-81
-
-0.631.21
 1.34
-
-Régime général
 
 Norme
 
@@ -4401,6 +4480,7 @@ d’exportation temporaire uniquement dans des cas exceptionnels.
 Pratique recommandée
 
 Si la garantie a été constituée sous la forme d’une consignation en espèces, le remboursement de cette garantie devrait pouvoir être effectué par le bureau de réexportation, même si ce bureau est différent de celui d’entrée.
+
 Voyageurs en transit
 1.38
 
@@ -4410,7 +4490,9 @@ Les voyageurs en transit qui ne quittent pas la zone de transit ne sont soumis �
 contrôle de la douane. Toutefois, la douane peut exercer une surveillance générale
 dans les zones de transit, et prendre les mesures nécessaires lorsqu’elle soupçonne
 l’existence d’une infraction douanière.
-Renseignements concernant les facilités douanières applicables aux voyageurs
+
+Renseignements concernant les facilités douanières applicables
+aux voyageurs
 1.39
 
 Pratique recommandée
@@ -4419,27 +4501,26 @@ Les renseignements concernant les facilités douanières applicables aux voyageu
 devraient être mis à disposition dans la ou les langues officielles du pays, et dans
 toute autre langue jugée utile.
 
-Chapitre 2
-Trafic postal
-Définitions
-Pour l’application du présent Chapitre, on entend par:
-F1./E1.
-
-82
-
-«CN22/23»: les formules spéciales de déclaration applicables aux
-envois postaux et décrites dans les Actes de l’Union postale universelle
-actuellement en vigueur;
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
+81
 
 0.631.21
 
+Régime général douanier
+
+Chapitre 2
+Définitions
+
+Trafic postal
+
+Pour l’application du présent Chapitre, on entend par:
+F1./E1.
+
+«CN22/23»: les formules spéciales de déclaration applicables aux envois
+postaux et décrites dans les Actes de l’Union postale universelle actuellement en vigueur;
+
 F2./E3.
 
-«envois postaux»: les envois de la poste aux lettres et les colis acheminés par les services postaux ou pour le compte de ceux-ci, tels que
-décrits dans les Actes de l’Union postale universelle actuellement en
-vigueur;
+«envois postaux»: les envois de la poste aux lettres et les colis acheminés par les services postaux ou pour le compte de ceux-ci, tels que décrits dans les Actes de l’Union postale universelle actuellement en vigueur;
 
 F3./E2.
 
@@ -4449,10 +4530,11 @@ de trafic postal;
 
 F4./E5.
 
-«Union postale universelle»: l’organisation intergouvernementale
-fondée en 1874 par le Traité de Berne sous le nom d’«Union générale
-des postes», qui prit en 1878 la dénomination d’«Union postale universelle (UPU)» et qui, depuis 1948, est une institution spécialisée des
-Nations Unies;
+«Union postale universelle»: l’organisation intergouvernementale fondée
+en 1874 par le Traité de Berne sous le nom d’«Union générale des
+postes», qui prit en 1878 la dénomination d’«Union postale universelle
+(UPU)» et qui, depuis 1948, est une institution spécialisée des Nations
+Unies;
 
 F5./E4.
 
@@ -4472,12 +4554,20 @@ Norme
 La législation nationale précise les responsabilités et les obligations respectives de la
 douane et du service postal en ce qui concerne le traitement douanier des envois
 postaux.
+
 Dédouanement des envois postaux
 2.3
 
 Norme
 
 Les envois postaux sont dédouanés aussi rapidement que possible.
+
+82
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
+
 a) Situation des marchandises à l’égard de la douane
 2.4
 
@@ -4490,13 +4580,6 @@ Norme
 
 L’importation de marchandises dans des envois postaux est autorisée, que ces marchandises soient destinées à être dédouanées pour la mise à la consommation ou à
 être placées sous un autre régime douanier.
-
-83
-
-0.631.21
-
-Régime général
-
 b)
 
 Présentation à la douane
@@ -4548,8 +4631,7 @@ c)
 
 les imprimés non passibles de droits et taxes à l’importation.
 
-c) Dédouanement au vu des formules CN22 ou CN23 ou d’une déclaration
-de marchandises
+c) Dédouanement au vu des formules CN22 ou CN23 ou d’une déclaration de marchandises
 2.9
 
 Norme
@@ -4561,6 +4643,11 @@ déclaration de marchandises, sauf dans les cas suivants:
 
 les marchandises d’une valeur supérieure à un montant fixé par la législation
 nationale;
+83
+
+0.631.21
+
+Régime général douanier
 
 –
 
@@ -4578,18 +4665,13 @@ autre que la mise à la consommation.
 
 Dans ces cas, une déclaration de marchandises distincte est exigée.
 
-84
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
-
 Envois postaux en transit
 2.10
 
 Norme
 
 Les formalités douanières ne sont pas applicables aux envois postaux en transit.
+
 Recouvrement des droits et taxes
 2.11
 
@@ -4599,23 +4681,29 @@ La douane prévoit des dispositions aussi simples que possible pour le recouvrem
 des droits et taxes applicables aux marchandises contenues dans des envois postaux.
 
 Chapitre 5
-Envois de secours
 Définitions
+
+Envois de secours
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E1.
 
+84
+
 «envois de secours»:
 – les marchandises, y compris les véhicules ou autres moyens de
-transport, les denrées alimentaires, les médicaments, les vêtements,
-les couvertures, les tentes, les maisons préfabriquées, le matériel de
-purification ou de stockage de l’eau ou les autres marchandises de
-première nécessité, acheminées pour aider les victimes de catastrophes; et
+transport, les denrées alimentaires, les médicaments, les vêtements, les couvertures, les tentes, les maisons préfabriquées, le
+matériel de purification ou de stockage de l’eau ou les autres marchandises de première nécessité, acheminées pour aider les victimes de catastrophes; et
 – tout le matériel, les véhicules et autres moyens de transport, les
 animaux dressés à des fins particulières, les vivres, les fournitures,
 les effets personnels et autres marchandises destinées au personnel
 de secours pour lui permettre de s’acquitter de sa mission ou
 l’aider à vivre et à travailler pendant la durée de sa mission dans le
 pays touché par la catastrophe.
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
 
 Principes
 5.1
@@ -4631,12 +4719,6 @@ Norme
 
 Le dédouanement des envois de secours pour l’exportation, le transit, l’admission
 temporaire et l’importation doit être effectué en priorité.
-
-85
-
-0.631.21
-
-Régime général
 
 Champ d’application
 5.3
@@ -4683,31 +4765,34 @@ destinés à être utilisés ou à être distribués gratuitement par cet organi
 son contrôle devraient être admis en franchise des droits et taxes à l’importation et
 libres de toutes prohibitions ou restrictions de caractère économique à l’importation.
 
-86
+85
 
 0.631.21
 
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
+Régime général douanier
 
 Annexe spécifique K
 
 Origine
 Chapitre 1
-Règles d’origine
 Définitions
+
+Règles d’origine
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E3.
 
 «critère de la transformation substantielle»: le critère selon lequel
 l’origine des marchandises est déterminée en considérant comme pays
-d’origine celui où a été effectuée la dernière transformation ou ouvraison substantielle réputée suffisante pour conférer à la marchandise son
-caractère essentiel;
+d’origine celui où a été effectuée la dernière transformation ou ouvraison
+substantielle réputée suffisante pour conférer à la marchandise son caractère essentiel;
 
 F2./E1.
 
-«pays d’origine des marchandises»: le pays dans lequel les marchandises ont été produites ou fabriquées, selon les critères énoncés aux fins
-de l’application du tarif douanier, des restrictions quantitatives, ainsi
-que de toute autre mesure relative aux échanges;
+«pays d’origine des marchandises»: le pays dans lequel les marchandises
+ont été produites ou fabriquées, selon les critères énoncés aux fins de
+l’application du tarif douanier, des restrictions quantitatives, ainsi que de
+toute autre mesure relative aux échanges;
 
 F3./E2.
 
@@ -4722,6 +4807,7 @@ Norme
 Les règles d’origine nécessaires à la mise en œuvre des mesures que la douane est
 chargée d’appliquer tant à l’importation qu’à l’exportation, sont fixées conformément aux dispositions du présent Chapitre et, dans la mesure où elles s’appliquent,
 par les dispositions de l’Annexe générale.
+
 Règles d’origine
 1.2
 
@@ -4729,6 +4815,9 @@ Norme
 
 Les marchandises entièrement obtenues dans un pays ont pour origine ce pays. Sont
 considérés comme entièrement obtenus dans un pays uniquement:
+
+86
+
 a)
 
 les produits minéraux extraits de son sol, de ses eaux territoriales ou de son
@@ -4750,11 +4839,9 @@ e)
 
 les produits de la chasse et de la pêche pratiquées dans ce pays;
 
-87
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
-
-Régime général
 
 f)
 
@@ -4818,9 +4905,6 @@ Ne devraient pas être considérées comme transformation ou ouvraison substanti
 les opérations qui ne contribuent en rien ou qui ne contribuent que faiblement à donner
 aux marchandises leurs caractéristiques ou propriétés essentielles et notamment les
 opérations constituées exclusivement d’un ou de plusieurs éléments suivants:
-
-88
-
 a)
 
 manipulations nécessaires pour assurer la conservation des marchandises
@@ -4831,10 +4915,11 @@ b)
 manipulations destinées à améliorer la présentation ou la qualité marchande
 des produits ou à les conditionner pour le transport, telles que la division ou
 la réunion de colis, l’assortiment et le classement des marchandises, le changement d’emballage;
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
+87
 
 0.631.21
+
+Régime général douanier
 
 c)
 
@@ -4884,6 +4969,7 @@ Norme
 Pour la détermination de l’origine des marchandises, il n’est pas tenu compte de
 l’origine des produits énergétiques, installations, machines et outils utilisés au cours
 de leur transformation ou de leur ouvraison.
+
 Règle du transport direct
 1.12
 
@@ -4893,13 +4979,14 @@ Lorsque des dispositions imposant le transport direct des marchandises depuis le
 pays d’origine sont prévues, des dérogations devraient être accordées, notamment
 pour des raisons géographiques (cas des pays sans littoral, par exemple), ainsi que
 dans le cas des marchandises qui restent sous le contrôle de la douane dans les pays
-tiers (marchandises exposées dans les foires ou expositions ou placées en entrepôt de
-douane, par exemple).
-89
+88
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
-Régime général
+tiers (marchandises exposées dans les foires ou expositions ou placées en entrepôt de
+douane, par exemple).
 
 Renseignements concernant les règles d’origine
 1.13
@@ -4912,23 +4999,22 @@ bien sur les marchés d’exportation que dans les pays fournisseurs, le temps d
 compte des nouvelles dispositions applicables.
 
 Chapitre 2
-Preuves documentaires de l’origine
 Définitions
+
+Preuves documentaires de l’origine
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E5.
 
 «certificat d’appellation régionale»: un certificat établi selon les formes
 prescrites par une autorité ou par un organisme agréé et attestant que les
-marchandises qu’il vise répondent aux conditions prévues pour bénéficier d’une dénomination propre à une région déterminée (vins de
-Champagne, de Porto, fromage de Parmigiano, etc.);
+marchandises qu’il vise répondent aux conditions prévues pour bénéficier d’une dénomination propre à une région déterminée (vins de Champagne, de Porto, fromage de Parmigiano, etc.);
 
 F2./E1
 
-«certificat d’origine»: une formule déterminée qui permet d’identifier
-les marchandises et dans laquelle l’autorité ou l’organisme habilité à la
-délivrer certifie expressément que les marchandises auxquelles le certificat se rapporte sont originaires d’un pays donné. Ce certificat peut
-également comporter une déclaration du fabricant, du producteur, du
-fournisseur, de l’exportateur ou de toute autre personne compétente;
+«certificat d’origine»: une formule déterminée qui permet d’identifier les
+marchandises et dans laquelle l’autorité ou l’organisme habilité à la délivrer certifie expressément que les marchandises auxquelles le certificat
+se rapporte sont originaires d’un pays donné. Ce certificat peut également comporter une déclaration du fabricant, du producteur, du fournisseur, de l’exportateur ou de toute autre personne compétente;
 
 F3./E2.
 
@@ -4939,8 +5025,7 @@ F4./E3.
 
 «déclaration d’origine»: une mention appropriée relative à l’origine des
 marchandises portée, à l’occasion de l’exportation, par le fabricant, le
-producteur, le fournisseur, l’exportateur ou toute autre personne compétente, sur la facture commerciale ou tout autre document relatif aux
-marchandises;
+producteur, le fournisseur, l’exportateur ou toute autre personne compétente, sur la facture commerciale ou tout autre document relatif aux marchandises;
 
 F5./E4.
 
@@ -4952,14 +5037,15 @@ Principe
 Norme
 
 Les conditions dans lesquelles sont exigées, établies et délivrées les preuves documentaires relatives à l’origine des marchandises sont régies par les dispositions du
-présent Chapitre et, dans la mesure où elles s’appliquent, par les dispositions de
-l’Annexe générale.
 
-90
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
+89
 
 0.631.21
+
+Régime général douanier
+
+présent Chapitre et, dans la mesure où elles s’appliquent, par les dispositions de
+l’Annexe générale.
 
 Cas d’exigibilité des preuves documentaires de l’origine
 2.2
@@ -5019,13 +5105,14 @@ Des preuves documentaires émanant des autorités compétentes du pays d’origi
 devraient être exigées que dans les cas où la douane du pays d’importation a des
 soupçons de fraude.
 
-91
+90
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
-Régime général
-
-Cas d’application et forme des différentes preuves documentaires de l’origine
+Cas d’application et forme des différentes preuves documentaires
+de l’origine
 a) Certificat d’origine
 Forme et contenu
 2.6
@@ -5050,7 +5137,8 @@ devraient être imprimées également en français ou en anglais.
 
 Pratique recommandée
 
-Lorsque la langue utilisée pour remplir le certificat d’origine est différente de celle(s) du pays d’importation, les autorités douanières de ce pays ne devraient pas
+Lorsque la langue utilisée pour remplir le certificat d’origine est différente de
+celle(s) du pays d’importation, les autorités douanières de ce pays ne devraient pas
 systématiquement exiger une traduction des mentions portées sur le certificat
 d’origine.
 Autorités ou organismes habilités à délivrer les certificats d’origine
@@ -5077,11 +5165,11 @@ Pratique recommandée
 Les autorités ou organismes habilités à délivrer les certificats d’origine devraient
 conserver, pendant une période d’au moins deux ans, les demandes ou les exemplaires de contrôle relatifs aux certificats d’origine qu’ils ont délivrés.
 
-92
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
+91
 
 0.631.21
+
+Régime général douanier
 
 b) Preuves documentaires autres que le certificat d’origine
 2.12
@@ -5114,16 +5202,16 @@ Des sanctions sont prévues à l’encontre de toute personne qui établit ou fa
 un document contenant des données inexactes en vue d’obtenir une preuve documentaire de l’origine.
 
 Chapitre 3
-Contrôle des preuves documentaires de l’origine
 Définitions
+
+Contrôle des preuves documentaires de l’origine
+
 Pour l’application du présent Chapitre, on entend par:
 F1./E1.
 
-«certificat d’origine»: une formule déterminée qui permet d’identifier
-les marchandises et dans laquelle l’autorité ou l’organisme habilité à la
-délivrer certifie expressément que les marchandises auxquelles le certificat se rapporte sont originaires d’un pays donné. Ce certificat peut
-également comporter une déclaration du fabricant, du producteur, du
-fournisseur, de l’exportateur ou de toute autre personne compétente;
+«certificat d’origine»: une formule déterminée qui permet d’identifier les
+marchandises et dans laquelle l’autorité ou l’organisme habilité à la délivrer certifie expressément que les marchandises auxquelles le certificat
+se rapporte sont originaires d’un pays donné. Ce certificat peut également comporter une déclaration du fabricant, du producteur, du fournisseur, de l’exportateur ou de toute autre personne compétente;
 
 F2./E2.
 
@@ -5134,17 +5222,17 @@ F3./E3.
 
 «déclaration d’origine»: une mention appropriée, relative à l’origine des
 marchandises, portée, à l’occasion de l’exportation, par le fabricant, le
-producteur, le fournisseur, l’exportateur ou toute autre personne compétente, sur la facture commerciale ou tout autre document relatif aux
-marchandises;
+producteur, le fournisseur, l’exportateur ou toute autre personne compétente, sur la facture commerciale ou tout autre document relatif aux marchandises;
 
 F4./E4.
 
 «preuve documentaire de l’origine»: un certificat d’origine, une déclaration certifiée de l’origine ou une déclaration d’origine.
-93
+
+92
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
-
-Régime général
 
 Principe
 3.1
@@ -5155,6 +5243,7 @@ Les conditions dans lesquelles s’exerce l’assistance administrative pour le 
 des preuves documentaires de l’origine sont régies par les dispositions du présent
 Chapitre et, dans la mesure où elles s’appliquent, par les dispositions de l’Annexe
 générale.
+
 Réciprocité
 3.2
 
@@ -5163,6 +5252,7 @@ Norme
 Faculté est laissée à l’autorité compétente de la Partie contractante à qui une demande de contrôle est adressée de ne pas donner suite à cette demande si l’autorité
 compétente de la Partie contractante requérante n’est pas en mesure, dans le cas
 inverse, de fournir l’assistance demandée.
+
 Demandes de contrôle
 3.3
 
@@ -5189,15 +5279,13 @@ c)
 
 Norme
 
-Les demandes de contrôle par sondage visées à la pratique recommandée 3, paragraphe c) ci-dessus sont formulées en tant que telles et sont limitées au minimum nécessaire pour assurer un contrôle adéquat.
+Les demandes de contrôle par sondage visées à la pratique recommandée 3, paragraphe c) ci-dessus sont formulées en tant que telles et sont limitées au minimum
+nécessaire pour assurer un contrôle adéquat.
 3.5
 
 Norme
 
 La demande de contrôle:
-
-94
-
 a)
 
 indique les raisons sur lesquelles l’administration des douanes requérante se
@@ -5210,18 +5298,18 @@ b)
 précise, en cas de besoin, les règles d’origine applicables aux marchandises
 dans le pays d’importation, ainsi que, éventuellement, les éléments d’information complémentaires souhaités par ce pays;
 
+93
+
+0.631.21
 c)
+
+3.6
+
+Régime général douanier
 
 est accompagnée de la preuve documentaire de l’origine à contrôler, ou
 d’une photocopie de celle-ci, ainsi qu’éventuellement de documents tels que
 factures, correspondance, etc., susceptibles de faciliter le contrôle.
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-3.6
-
-0.631.21
-
 Norme
 
 L’autorité compétente qui reçoit une demande de contrôle émanant d’une Partie
@@ -5247,6 +5335,7 @@ six mois, elle en informe l’administration des douanes requérante.
 Norme
 
 La demande de contrôle doit être faite dans un délai déterminé qui, sauf circonstances exceptionnelles, ne devrait pas dépasser un an à compter de la date de présentation du document au bureau de douane de la Partie contractante requérante.
+
 Mainlevée des marchandises
 3.10
 
@@ -5254,6 +5343,7 @@ Norme
 
 La demande de contrôle ne fait pas obstacle à la mainlevée des marchandises, pour
 autant que ces marchandises ne soient pas considérées comme étant frappées de prohibitions ou de restrictions à l’importation et qu’il n’existe pas de soupçon de fraude.
+
 Dispositions diverses
 3.11
 
@@ -5269,7 +5359,14 @@ Les documents permettant d’effectuer les contrôles des preuves documentaires 
 l’origine délivrées par les autorités compétentes ou les organismes habilités sont
 conservés par eux pendant un délai suffisant qui ne devrait pas être inférieur à deux
 ans à compter de la délivrance desdites preuves.
+
+94
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
 3.13
+
+0.631.21
 
 Norme
 
@@ -5277,11 +5374,12 @@ Les Parties contractantes qui acceptent le présent Chapitre spécifient quelles
 autorités qui sont compétentes pour recevoir les demandes de contrôle et en communiquent l’adresse au Secrétaire général du Conseil. Le Secrétaire général du Conseil
 transmet les notifications reçues à cet égard aux autres Parties contractantes ayant
 accepté le présent Chapitre.
+
 95
 
 0.631.21
 
-Régime général
+Régime général douanier
 
 Appendice I
 1. Exporter (name, address, country
@@ -5366,7 +5464,7 @@ Rechtsgültige Unterschrift
 
 0.631.21
 
-Régime général
+Régime général douanier
 
 Appendice II
 
@@ -5398,76 +5496,73 @@ La mention «exportateur» peut être remplacée par «expéditeur»,
 Case no 2:
 
 Il ne devrait y avoir qu’un seul exemplaire de certificat d’origine
-identifié par la mention «original» placée à côté du titre du document.
-En cas de perte du certificat original, l’exemplaire éventuellement
-établi pour remplacer ce document devra porter la mention «duplicata» à côté du titre du document. Sur les exemplaires supplémentaires de l’original ou du duplicata du certificat d’origine, la mention
-«copie» devra figurer à côté du titre du document.
+identifié par la mention «original» placée à côté du titre du document. En cas de perte du certificat original, l’exemplaire éventuellement établi pour remplacer ce document devra porter la mention
+«duplicata» à côté du titre du document. Sur les exemplaires supplémentaires de l’original ou du duplicata du certificat d’origine, la
+mention «copie» devra figurer à côté du titre du document.
 Cette case est destinée, d’autre part, à recevoir le nom (logotype,
-emblème, etc.) de l’autorité émettrice. Il y a lieu, en outre, de disposer
-d’un espace libre pour usage officiel.
+emblème, etc.) de l’autorité émettrice. Il y a lieu, en outre, de disposer d’un espace libre pour usage officiel.
 
 Case no 3:
 
-98
-
-Les indications prévues dans cette case peuvent être remplacées par la
-mention «à ordre» suivie, éventuellement, du nom du pays de destination.
-
-Simplification et harmonisation des régimes douaniers. Prot. d’am.
-
-0.631.21
+Les indications prévues dans cette case peuvent être remplacées
+par la mention «à ordre» suivie, éventuellement, du nom du pays
+de destination.
 
 Case no 4:
 
-Cette case peut être utilisée pour fournir des renseignements supplémentaires sur le moyen de transport, l’itinéraire, etc., qui peuvent être
-insérés, en cas de besoin, notamment par l’autorité émettrice.
+Cette case peut être utilisée pour fournir des renseignements supplémentaires sur le moyen de transport, l’itinéraire, etc., qui peu-
 
+98
+
+0.631.21
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+vent être insérés, en cas de besoin, notamment par l’autorité émettrice.
 Case no 5:
 
-S’il est nécessaire de numéroter des articles différents, cette indication
-peut être insérée de préférence dans la marge ou au début de chaque
-ligne dans la case elle-même. Il est possible de prévoir une ligne
-verticale afin de séparer les «Marques et numéros des colis» du
-«Nombre et nature des colis» et «Désignation des marchandises». A
-défaut de ligne verticale, ces mentions devraient être séparées par des
-intervalles suffisants. La désignation des marchandises peut être
-complétée par le numéro de la position adéquate du Système harmonisé, de préférence dans la partie droite de la colonne. Lorsqu’elles
-sont requises, les indications relatives aux critères d’origine devraient
-figurer dans cette case. Ces indications devraient alors être séparées
-des autres indications par une ligne verticale.
+S’il est nécessaire de numéroter des articles différents, cette indication peut être insérée de préférence dans la marge ou au début de
+chaque ligne dans la case elle-même. Il est possible de prévoir une
+ligne verticale afin de séparer les «Marques et numéros des colis»
+du «Nombre et nature des colis» et «Désignation des marchandises». A défaut de ligne verticale, ces mentions devraient être séparées par des intervalles suffisants. La désignation des marchandises peut être complétée par le numéro de la position adéquate du
+Système harmonisé, de préférence dans la partie droite de la colonne. Lorsqu’elles sont requises, les indications relatives aux critères d’origine devraient figurer dans cette case. Ces indications
+devraient alors être séparées des autres indications par une ligne
+verticale.
 
 Case no 6:
 
-D’ordinaire, le poids brut devrait suffire pour assurer l’identification
-des marchandises.
+D’ordinaire, le poids brut devrait
+l’identification des marchandises.
 
 Case no 7:
 
-Cette colonne est laissée en blanc pour recevoir les indications complémentaires telles que le cubage, ou pour les renvois à d’autres
-documents (facture commerciale, par exemple).
+Cette colonne est laissée en blanc pour recevoir les indications
+complémentaires telles que le cubage, ou pour les renvois à
+d’autres documents (facture commerciale, par exemple).
 
-Cases nos 6
-et 7:
+suffire
 
-Les autres quantités que l’exportateur peut indiquer en vue de faciliter
-l’identification des marchandises peuvent être portées dans l’une ou
-l’autre case, selon le cas.
+pour
 
+assurer
+
+Cases nos 6 et 7: Les autres quantités que l’exportateur peut indiquer en vue de
+faciliter l’identification des marchandises peuvent être portées
+dans l’une ou l’autre case, selon le cas.
 Case no 8:
 
 Cette partie est réservée à l’apposition de l’attestation de l’autorité
-compétente (libellé de l’attestation, cachets, signatures, date, lieu de
-délivrance, etc.). Le libellé exact des textes, etc. est laissé à
-l’appréciation de l’autorité émettrice, le libellé du modèle de formule
-n’étant donné qu’à titre d’exemple. Eventuellement, cette case peut
-contenir aussi une déclaration signée, faite par l’exportateur (ou le
-fournisseur ou le fabricant).
+compétente (libellé de l’attestation, cachets, signatures, date, lieu
+de délivrance, etc.). Le libellé exact des textes, etc. est laissé à
+l’appréciation de l’autorité émettrice, le libellé du modèle de formule n’étant donné qu’à titre d’exemple. Eventuellement, cette
+case peut contenir aussi une déclaration signée, faite par
+l’exportateur (ou le fournisseur ou le fabricant).
 
 99
 
 0.631.21
 
-Régime général
+Régime général douanier
 
 Appendice III
 
@@ -5505,7 +5600,7 @@ en plus de l’original, une ou plusieurs copies.
 Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 Champ d’application de la Convention de Kyoto révisée,
-le 12 décembre 20139
+le 19 juillet 20169
 Etats parties
 
 Ratification
@@ -5521,6 +5616,7 @@ Albanie
 Algérie
 Allemagne
 Arabie Saoudite
+Argentine
 Arménie
 Australie
 Autriche
@@ -5530,7 +5626,10 @@ Bélarus
 Bangladesh
 Belgique
 Botswana
+Bhoutan
 Bulgarie
+Cambodge
+Cameroun
 Canada
 Cap-Vert
 Chine
@@ -5548,13 +5647,13 @@ Etats-Unis
 Fidji
 Finlande
 France
-Gabon
 
 18 mai
 4 juin
 26 juin
 30 avril
 4 mai
+19 juin
 19 juillet
 10 octobre
 30 avril
@@ -5564,7 +5663,10 @@ Gabon
 27 septembre
 30 avril
 26 juin
+15 septembre
 17 mars
+28 juin
+18 novembre
 9 novembre
 27 juin
 15 juin
@@ -5582,13 +5684,13 @@ Gabon
 26 janvier
 30 avril
 22 juillet
-15 novembre
 
 3 février
 4 septembre
 3 février
 3 février
 4 août
+19 septembre
 19 octobre
 3 février
 3 février
@@ -5598,7 +5700,10 @@ Gabon
 27 décembre
 3 février
 26 septembre
+15 décembre
 3 février
+28 septembre
+18 février
 3 février
 27 septembre
 3 février
@@ -5616,7 +5721,6 @@ Gabon
 26 avril
 3 février
 3 février
-15 février
 
 9
 
@@ -5625,6 +5729,7 @@ Gabon
 1999 Si
 2004 Si
 2011 A
+2015 A
 2013 A
 2000
 2004 Si
@@ -5634,7 +5739,10 @@ Gabon
 2012 A
 2004 Si
 2006 A
+2014 A
 2004 A
+2014 A
+2014 A
 2000 Si
 2013 A
 2000 Si
@@ -5652,13 +5760,13 @@ Gabon
 2010 A
 2004 Si
 2004 A
-2012 A
 
 2006
 2013
 2006
 2006
 2011
+2015
 2013
 2006
 2006
@@ -5668,7 +5776,10 @@ Gabon
 2012
 2006
 2006
+2014
 2006
+2014
+2015
 2006
 2013
 2006
@@ -5686,17 +5797,16 @@ Gabon
 2010
 2006
 2006
-2013
 
-La présente publication complète celles qui figurent au RO 2007 2468, 2011 3551,
-2012 411 et 2014 93. Une version du champ d’application mise à jour est publiée sur le
-site web du DFAE (www.dfae.admin.ch/traites).
+RO 2007 2431, 2011 3551, 2012 411, 2014 93, 2016 2765.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 101
 
 0.631.21
 
-Régime général
+Régime général douanier
 
 Etats parties
 
@@ -5708,11 +5818,14 @@ réserve de ratification
 
 Entrée en vigueur
 
+Gabon
 Grèce
 Hongrie
 Inde
+Indonésie
 Iran
 Irlande
+Islande
 Italie
 Japon
 Jordanie
@@ -5734,29 +5847,29 @@ Mongolie
 Monténégro
 Mozambique
 Namibie
+Niger
+Nigéria
 Norvège
 Nouvelle-Zélande
+Oman
 Ouganda
 Pakistan
+Papouasie-Nouvelle-Guinée
 Pays-Bas
 Philippines*
 Pologne
 Portugal
 Qatar
 République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
-Russie
-Rwanda
-Sénégal
-Serbie
 
+15 novembre
 30 avril
 29 avril
 3 novembre
+22 août
 20 juillet
 30 avril
+8 octobre
 30 avril
 26 juin
 8 décembre
@@ -5778,29 +5891,29 @@ Serbie
 23 juin
 11 juillet
 3 février
+13 février
+28 juin
 9 janvier
 7 juillet
+6 janvier
 27 juin
 1er octobre
+31 janvier
 30 avril
 25 juin
 9 juillet
 15 avril
 13 juillet
 28 juin
-17 septembre
-22 février
-30 avril
-4 avril
-21 novembre
-21 mars
-18 septembre
 
+15 février
 3 février
 3 février
 3 février
+22 novembre
 20 octobre
 3 février
+8 janvier
 3 février
 3 février
 8 mars
@@ -5822,31 +5935,31 @@ Serbie
 23 septembre
 11 octobre
 3 février
+13 mai
+28 septembre
 9 avril
 3 février
+6 avril
 3 février
 3 février
+30 avril
 3 février
 25 septembre
 3 février
 3 février
 13 octobre
 28 septembre
-3 février
-22 mai
-3 février
-4 juillet
-21 février
-21 juin
-18 décembre
 
 102
 
+2012 A
 2004 Si
 2004 A
 2005 A
+2014 A
 2011 A
 2004 Si
+2015 A
 2004 Si
 2001 Si
 2006 A
@@ -5868,29 +5981,29 @@ Serbie
 2008 A
 2012 A
 2006 A
+2015 A
+2012 A
 2007 A
 2000 A
+2015 A
 2002 Si
 2004
+2014 A
 2004 Si
 2010 A
 2004
 2005 A
 2009 A
 2012 A
-2001
-2011 A
-2004 Si
-2011 A
-2011 A
-2006 A
-2007 A
 
+2013
 2006
 2006
 2006
+2014
 2011
 2006
+2016
 2006
 2006
 2007
@@ -5912,23 +6025,20 @@ Serbie
 2008
 2012
 2006
+2015
+2012
 2007
 2006
+2015
 2006
 2006
+2014
 2006
 2010
 2006
 2006
 2009
 2012
-2006
-2011
-2006
-2011
-2012
-2006
-2007
 
 Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
@@ -5944,6 +6054,14 @@ réserve de ratification
 
 Entrée en vigueur
 
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Rwanda
+Sénégal
+Serbie
+Sierra Leone
 Slovaquie
 Slovénie
 Soudan
@@ -5951,6 +6069,8 @@ Sri Lanka
 Suède
 Suisse
 Swaziland
+Thaïlande
+Togo
 Turquie
 Ukraine
 Union européenne (UE)
@@ -5959,6 +6079,14 @@ Yémen
 Zambie
 Zimbabwe
 
+17 septembre
+22 février
+30 avril
+4 avril
+21 novembre
+21 mars
+18 septembre
+12 juin
 19 septembre
 27 avril
 16 août
@@ -5966,6 +6094,8 @@ Zimbabwe
 30 avril
 26 juin
 31 octobre
+12 juin
+28 juin
 3 mai
 15 juin
 30 avril
@@ -5975,12 +6105,22 @@ Zimbabwe
 10 février
 
 3 février
+22 mai
+3 février
+4 juillet
+21 février
+21 juin
+18 décembre
+12 septembre
+3 février
 3 février
 16 novembre
 26 septembre
 3 février
 3 février
 31 janvier
+12 septembre
+28 septembre
 3 août
 15 septembre
 3 février
@@ -5989,8 +6129,14 @@ Zimbabwe
 1er octobre
 3 février
 
-*
-
+2001
+2011 A
+2004 Si
+2011 A
+2011 A
+2006 A
+2007 A
+2015 A
 2002
 2004 A
 2009 A
@@ -5998,6 +6144,8 @@ Zimbabwe
 2004 Si
 2004
 2012 A
+2015 A
+2014 A
 2006 A
 2011 A
 2004 A
@@ -6007,12 +6155,22 @@ Zimbabwe
 2003
 
 2006
+2011
+2006
+2011
+2012
+2006
+2007
+2015
+2006
 2006
 2009
 2009
 2006
 2006
 2013
+2015
+2014
 2006
 2011
 2006
@@ -6021,10 +6179,10 @@ Zimbabwe
 2006
 2006
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
 
 103
 
@@ -6032,4 +6190,4 @@ Section des traités internationaux, 3003 Berne.
 
 104
 
-Régime général
+Régime général douanier
