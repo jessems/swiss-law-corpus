@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordonnance du 4 décembre 2015 sur la limitation et l'élimination des déchets (Ordonnance sur les déchets, OLED)"
 short: "OLED"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20160101-fr-pdf-a.pdf"
+version: "2016-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20160719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20160719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la limitation et l’élimination des déchets
 814.600
 
 (Ordonnance sur les déchets, OLED)
-du 4 décembre 2015 (Etat le 1er janvier 2016)
+du 4 décembre 2015 (Etat le 19 juillet 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 29, 30a, let. c, 30b, al. 1, 30c, al. 3, 30d, let. a, 30h, al. 1, 39, al. 1, 45 et
@@ -713,11 +713,12 @@ Exploitation
 
 1 Les détenteurs d’installations d’élimination des déchets doivent:
 
+a.7 exploiter leurs installations de manière que, dans la mesure du possible, il
+n’en résulte aucune atteinte nuisible ou incommodante pour l’environnement;
+
+7
+
 10
-
-a.
-
-exploiter leurs installations de manière qu’il n’en résulte aucune atteinte nuisible ou incommodante pour l’environnement;
 
 b.
 
@@ -751,14 +752,16 @@ g.
 contrôler régulièrement les installations et en assurer la maintenance, en particulier vérifier, par des mesures des émissions, si les exigences de la législation sur la protection de l’environnement et sur la protection des eaux sont
 respectées;
 
-h.
-
-s’assurer, s’il s’agit d’installations mobiles, que sont traités uniquement des
-déchets provenant du lieu où elles sont utilisées.
+Erratum du 19 juil. 2016 (RO 2016 2629).
 
 814.600
 
 O sur les déchets
+
+h.
+
+s’assurer, s’il s’agit d’installations mobiles, que sont traités uniquement des
+déchets provenant du lieu où elles sont utilisées.
 
 2 Les détenteurs d’installations d’élimination des déchets où sont éliminées plus de
 
@@ -824,17 +827,18 @@ a.
 
 de déchets verts provenant des jardins;
 
+11
+
+814.600
+
+Protection de l’équilibre écologique
+
 b.
 
 de déchets destinés au compostage ou à la méthanisation près des installations de compostage ou de méthanisation correspondantes, pendant une
 durée maximale de six mois;
 
-11
-
-814.600
 c.
-
-Protection de l’équilibre écologique
 
 de déchets pressés en balles près d’installations de traitement thermique de
 déchets fermentescibles ou putrescibles et dans les décharges des types C
@@ -898,16 +902,16 @@ Exploitation
 que des déchets se prêtant au procédé thermique utilisé.
 2 Les détenteurs d’installations doivent les exploiter:
 
-a.
-
 12
-
-de sorte qu’au moins 55 % du potentiel énergétique des déchets urbains et
-des déchets de composition analogue soient utilisés en dehors de l’installation;
 
 814.600
 
 O sur les déchets
+
+a.
+
+de sorte qu’au moins 55 % du potentiel énergétique des déchets urbains et
+des déchets de composition analogue soient utilisés en dehors de l’installation;
 
 b.
 
@@ -973,7 +977,13 @@ des mesures adéquates.
 trois mois au moins pour le compost et le digestat solide, et de cinq mois au moins
 pour le digestat liquide. L’autorité peut ordonner une capacité de stockage supérieure pour les installations situées en région de montagne ou dans des zones soumises à des conditions climatiques défavorables ou des conditions particulières en
 termes de production végétale.
+
+13
+
+814.600
 Art. 34
+
+Protection de l’équilibre écologique
 
 Exploitation
 
@@ -982,14 +992,8 @@ Exploitation
 100 t de déchets par an, il n’est permis de laisser décomposer ou de méthaniser que
 des biodéchets se prêtant au procédé concerné de par leurs caractéristiques, en
 particulier leur teneur en nutriments et en polluants, et à la valorisation comme
-13
-
-814.600
-
-Protection de l’équilibre écologique
-
 engrais au sens de l’art. 5 de l’ordonnance du 10 janvier 2001 sur les engrais
-(OEng)7. Ne doivent pas nécessairement se prêter à l’utilisation comme engrais les
+(OEng)8. Ne doivent pas nécessairement se prêter à l’utilisation comme engrais les
 déchets qui sont destinés à la co-digestion dans des stations d’épuration des eaux
 usées.
 2 Les biodéchets emballés ne peuvent être décomposés ou méthanisés dans des
@@ -1004,7 +1008,7 @@ b.
 
 si les emballages sont éliminés au maximum avant ou pendant la décomposition ou la méthanisation.
 
-3 Au surplus, les dispositions de l’OEng et de l’ORRChim8 concernant le compost et
+3 Au surplus, les dispositions de l’OEng et de l’ORRChim9 concernant le compost et
 
 le digestat s’appliquent.
 
@@ -1051,10 +1055,17 @@ Site et ouvrage d’une décharge
 
 peuvent être aménagées sous terre avec l’accord de l’OFEV:
 
-7
 8
+9
 
 14
+
+RS 916.171
+RS 814.81
+
+814.600
+
+O sur les déchets
 
 a.
 
@@ -1065,13 +1076,6 @@ b.
 
 s’il est prouvé que les décharges ne peuvent pas porter atteinte à l’environnement jusqu’à la fin de la phase de gestion après fermeture; sont exceptées
 les décharges du type A;
-
-RS 916.171
-RS 814.81
-
-814.600
-
-O sur les déchets
 
 c.
 
@@ -1142,6 +1146,12 @@ b.
 si les exigences de l’art. 36 concernant le site et l’ouvrage de la décharge
 sont respectées.
 
+15
+
+814.600
+
+Protection de l’équilibre écologique
+
 2 Elle fixe dans l’autorisation d’aménager:
 
 a.
@@ -1155,12 +1165,8 @@ les éventuelles restrictions concernant les déchets admis selon l’annexe 5;
 c.
 
 les autres charges et conditions requises pour assurer le respect de la législation sur la protection de l’environnement et sur la protection des eaux.
-15
 
-814.600
 Art. 40
-
-Protection de l’équilibre écologique
 
 Autorisation d’exploiter
 
@@ -1232,6 +1238,13 @@ percolation captées.
 
 une surveillance est nécessaire pour protéger les eaux en raison des conditions
 hydrogéologiques. Dans le cas des décharges du type A, cette surveillance n’est
+
+16
+
+814.600
+
+O sur les déchets
+
 nécessaire que si elles se situent au-dessus d’eaux souterraines exploitables ou dans
 les zones attenantes nécessaires à leur protection.
 3 Si une surveillance des eaux souterraines selon l’al. 2 est nécessaire, ils doivent
@@ -1239,12 +1252,6 @@ les zones attenantes nécessaires à leur protection.
 prévoir des emplacements permettant le prélèvement d’échantillons d’eaux souterraines à proximité immédiate de la décharge ou du compartiment, si possible en trois
 endroits en aval et en un endroit en amont de la décharge.
 4 Ils doivent documenter les analyses et les remettre à l’autorité.
-
-16
-
-814.600
-
-O sur les déchets
 
 Art. 42
 
@@ -1311,14 +1318,14 @@ cinq ans qui suivent la fermeture de la décharge ou du compartiment.
 4 L’autorité cantonale définit, à l’occasion de la dernière autorisation d’exploiter
 
 délivrée pour une décharge ou un compartiment, la durée de la phase de gestion
-après fermeture et les obligations du détenteur selon les al. 2 et 3. Elle peut exempter
-les décharges ou compartiments du type A des obligations découlant des al. 2 et 3.
-
 17
 
 814.600
 
 Protection de l’équilibre écologique
+
+après fermeture et les obligations du détenteur selon les al. 2 et 3. Elle peut exempter
+les décharges ou compartiments du type A des obligations découlant des al. 2 et 3.
 
 Chapitre 5
 Section 1
@@ -1343,7 +1350,7 @@ Art. 45
 Géoinformation
 
 L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est
-désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation9.
+désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation10.
 Art. 46
 
 Aide à l’exécution de l’OFEV
@@ -1361,15 +1368,15 @@ Art. 47
 
 Abrogation d’un autre acte
 
-L’ordonnance du 10 décembre 1990 sur le traitement des déchets10 est abrogée.
+L’ordonnance du 10 décembre 1990 sur le traitement des déchets11 est abrogée.
 Art. 48
 
 Modification d’autres actes
 
 La modification d’autres actes est réglée dans l’annexe 6.
 
-9
 10
+11
 
 18
 
@@ -1458,7 +1465,7 @@ fermeture (estimation de la mise en danger). Les détenteurs de décharges fourn
 3 Il n’est pas permis de poursuivre l’exploitation des décharges et des compartiments
 
 pour lesquels l’estimation de la mise en danger révèle des atteintes nuisibles ou
-incommodantes à l’environnement ou un risque réel d’atteintes, tant que ces installations n’ont pas été assainies selon les consignes de l’Osites11.
+incommodantes à l’environnement ou un risque réel d’atteintes, tant que ces installations n’ont pas été assainies selon les consignes de l’Osites12.
 4 Il est permis de poursuivre l’exploitation des décharges et des compartiments pour
 
 lesquels l’estimation de la mise en danger révèle que des atteintes nuisibles ou
@@ -1498,7 +1505,7 @@ Entrée en vigueur
 Art. 55
 La présente ordonnance entre en vigueur le 1er janvier 2016.
 
-11
+12
 
 20
 
@@ -1621,12 +1628,12 @@ Description des déchets
 
 4201
 
-Matériaux d’excavation pollués qui ne contiennent pas de substances dangereuses12
+Matériaux d’excavation pollués qui ne contiennent pas de substances dangereuses13
 Matériaux bitumineux de démolition dont la teneur en HAP se situe entre 250
 et 1000 mg/kg
 Déchets de chantier non triés et pollués ne contenant pas de substances dangereuses
-Matériaux d’excavation non pollués13
-Matériaux d’excavation faiblement pollués14
+Matériaux d’excavation non pollués14
+Matériaux d’excavation faiblement pollués15
 Béton de démolition
 Matériaux de démolition non triés
 Tessons de tuiles
@@ -1706,9 +1713,9 @@ Fractions légères combustibles provenant du broyage de déchets métalliques
 
 6201
 
-12
 13
 14
+15
 
 22
 
@@ -2348,7 +2355,7 @@ Protection de l’équilibre écologique
 1.2
 
 L’autorité peut, au cas par cas, autoriser des teneurs supérieures en composés organiques, s’il est prouvé que des mesures appropriées sont prises pour
-respecter les exigences de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)15 en matière de limitation des émissions des substances
+respecter les exigences de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)16 en matière de limitation des émissions des substances
 concernées.
 
 1.3
@@ -2409,7 +2416,7 @@ traitement intensif avec des produits de conservation du bois tels que le
 pentachlorophénol, pour autant qu’ils ne soient pas traités dans un foyer
 à une température d’au moins 1100 °C pendant au moins 2 secondes;
 
-15
+16
 
 32
 
@@ -2607,7 +2614,7 @@ de l’annexe 3, ch. 1, pour autant que les fractions valorisables aient été
 retirées au préalable;
 b. les boues provenant du lavage du gravier issu du traitement des matériaux d’excavation et de percement selon la let. a;
 c. les matériaux terreux issus du décapage de la couche supérieure et de la
-couche sous-jacente du sol lorsqu’ils ne dépassent pas les valeurs indicatives selon les annexes 1 et 2 de l’OSol16;
+couche sous-jacente du sol lorsqu’ils ne dépassent pas les valeurs indicatives selon les annexes 1 et 2 de l’OSol17;
 d. le gravier retenu par les bassins de rétention de matériaux charriés.
 
 2
@@ -2636,7 +2643,7 @@ Il est permis de stocker définitivement les résidus vitrifiés dans une décha
 ou un compartiment de type B si un échange de substances avec d’autres
 déchets est exclu et que les exigences suivantes sont respectées:
 
-16
+17
 
 36
 
@@ -3204,9 +3211,9 @@ Annexe 6
 
 Modification d’autres actes
 Les actes mentionnés ci-après sont modifiés comme suit.
-…17
+…18
 
-17
+18
 
 Les mod. peuvent être consultées au RO 2015 5699.
 
