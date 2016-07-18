@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinanza del 4 dicembre 2015 sulla prevenzione e lo smaltimento dei rifiuti (Ordinanza sui rifiuti, OPSR)"
 short: "OPSR"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20160101-it-pdf-a.pdf"
+version: "2016-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20160719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20160719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla prevenzione e lo smaltimento dei rifiuti
 814.600
 
 (Ordinanza sui rifiuti, OPSR)
-del 4 dicembre 2015 (Stato 1° gennaio 2016)
+del 4 dicembre 2015 (Stato 19 luglio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29, 30a lettera c, 30b capoverso 1, 30c capoverso 3, 30d lettera a,
@@ -119,9 +119,9 @@ i.
 impianti di compostaggio: gli impianti nei quali i rifiuti biogeni vengono
 decomposti mediante insufflazione d’aria;
 
-j.
+j.4
 
-impianti di fermentazione: gli impianti nei quali i rifiuti biogeni sono sottoposti a un procedimento di decomposizione aerobica;
+impianti di fermentazione: gli impianti nei quali i rifiuti biogeni sono sottoposti a un procedimento di decomposizione anaerobica;
 
 k.
 
@@ -142,10 +142,12 @@ altri impianti o attività, e
 sostenere sotto il profilo economico.
 
 3
+4
 
 2
 
 RS 814.610
+Correzione del 19 lug. 2016 (RU 2016 2629).
 
 814.600
 
@@ -213,11 +215,8 @@ a.
 
 la quantità dei tipi di rifiuti di cui all’allegato 1 smaltiti sul loro territorio;
 
-b.
-
-gli impianti per i rifiuti di rifiuti edili, presenti sul loro territorio, nei quali
-sono trattate ogni anno più di 1000 t di rifiuti;
-
+b.5 gli impianti per il trattamento di rifiuti edili, presenti sul loro territorio, nei
+quali sono trattate ogni anno più di 1000 t di rifiuti;
 c.
 
 gli altri impianti per i rifiuti, presenti sul loro territorio, nei quali vengono
@@ -227,6 +226,9 @@ smaltite ogni anno più di 100 t di rifiuti.
 
 cazioni (DATEC) può aggiornare i tipi di rifiuti di cui all’allegato 1 in conformità
 con lo stato degli sviluppi in ambito tecnico.
+5
+
+Correzione del 19 lug. 2016 (RU 2016 2629).
 
 3
 
@@ -402,7 +404,7 @@ farine non siano impiegate come alimenti per animali.
 3 Se il residuo fosforico viene impiegato come concime, le sostanze nocive prodotte
 
 dal processo di recupero del fosforo devono essere eliminate in misura tale da fare in
-modo che il concime soddisfi i requisiti di cui all’allegato 2.6 numero 2.2 dell’ordinanza del 18 maggio 20054 concernente la riduzione dei rischi nell’utilizzazione di
+modo che il concime soddisfi i requisiti di cui all’allegato 2.6 numero 2.2 dell’ordinanza del 18 maggio 20056 concernente la riduzione dei rischi nell’utilizzazione di
 determinate sostanze, preparati e oggetti particolarmente pericolosi (ORRPChim).
 Art. 16
 
@@ -428,7 +430,7 @@ piombo o amianto.
 lavori di costruzione, su richiesta dell’autorità preposta al rilascio dell’autorizzazione edilizia, il committente deve fornirle la prova che i rifiuti prodotti sono stati
 smaltiti conformemente alle prescrizioni da essa emanate.
 
-4
+6
 
 6
 
@@ -473,9 +475,9 @@ f.
 
 altri rifiuti.
 
-2 Se le condizioni di lavoro non permettono di separare gli altri rifiuti edili sul can-
+2 Se le condizioni di lavoro non permettono di separare i restanti rifiuti edili sul
 
-tiere, la separazione deve avvenire in impianti idonei.
+cantiere, la separazione deve avvenire in impianti idonei.7
 3 L’autorità può esigere la separazione di ulteriori categorie se, così facendo, è
 
 possibile riciclare altre parti dei rifiuti.
@@ -493,7 +495,7 @@ in ragione delle sue caratteristiche, si presta al riciclaggio previsto;
 b.
 
 è conforme ai valori indicativi di cui agli allegati 1 e 2 dell’ordinanza del
-1° luglio 19985 contro il deterioramento del suolo (O suolo); e
+1° luglio 19988 contro il deterioramento del suolo (O suolo); e
 
 c.
 
@@ -512,7 +514,8 @@ Materiale di scavo e di sgombero
 numero 1 (materiale di scavo e di sgombero non inquinato) dev’essere riciclato nella
 misura più completa possibile e nel modo seguente:
 
-5
+7
+8
 
 a.
 
@@ -522,6 +525,7 @@ b.
 
 come materia prima, per la fabbricazione di materiali da costruzione;
 
+Correzione del 19 lug. 2016 (RU 2016 2629).
 RS 814.12
 
 7
@@ -559,7 +563,7 @@ d.
 
 per i lavori del genio civile, sul sito inquinato da rifiuti in cui si accumula il
 materiale, a condizione che quest’ultimo sia trattato, se necessario, sul sito
-stesso; è fatto salvo l’articolo 3 dell’ordinanza del 26 agosto 19986 sui siti
+stesso; è fatto salvo l’articolo 3 dell’ordinanza del 26 agosto 19989 sui siti
 contaminati (OSiti).
 
 3 Non è ammesso riciclare il materiale di scavo e di sgombero che non soddisfa i
@@ -570,12 +574,8 @@ a.
 
 come materiale da costruzione in discariche di tipo CE; oppure
 
-b.
-
-nell’ambito del risanamento del sito inquinato in cui è prodotto il materiale;
-se necessario, il trattamento del materiale dev’essere effettuato sul sito stesso
-o nelle sue immediate vicinanze.
-
+b.10 nell’ambito del risanamento del sito contaminato in cui è prodotto il materiale; se necessario, il trattamento del materiale dev’essere effettuato sul sito
+stesso o nelle sue immediate vicinanze.
 Art. 20
 
 Rifiuti minerali provenienti dalla demolizione di opere
@@ -601,11 +601,13 @@ Frazione leggera derivante dalla frantumazione di rifiuti metallici
 Dalla frazione più leggera ricavata dalla frantumazione di rottami metallici (frazione
 leggera) devono essere rimossi e riciclati i pezzi di metallo.
 
-6
+9
+10
 
 8
 
 RS 814.680
+Correzione del 19 lug. 2016 (RU 2016 2629).
 
 814.600
 
@@ -951,7 +953,7 @@ anno più di 100 t di rifiuti possono essere decomposti o fatti fermentare solta
 rifiuti biogeni che, in ragione delle loro caratteristiche e soprattutto del loro tenore di
 sostanze nutritive e sostanze nocive, possono essere sottoposti al trattamento in
 questione e si prestano a essere riciclati come concime ai sensi dell’articolo 5
-dell’ordinanza del 10 gennaio 20017 sui concimi (OCon). Non devono soddisfare il
+dell’ordinanza del 10 gennaio 200111 sui concimi (OCon). Non devono soddisfare il
 requisito dell’idoneità al riciclaggio come concime i rifiuti destinati alla cofermentazione in impianti di depurazione delle acque di scarico.
 2I
 
@@ -967,11 +969,11 @@ b.
 può essere rimosso il più completamente possibile prima o durante la
 decomposizione o la fermentazione.
 
-3 Per il resto si applicano le prescrizioni dell’OCon e della ORRPChim8 concernenti
-il compost e il digestato.
+3 Per il resto si applicano le prescrizioni dell’OCon e della ORRPChim12 concernenti
 
-7
-8
+il compost e il digestato.
+11
+12
 
 RS 916.171
 RS 814.81
@@ -1307,7 +1309,7 @@ Geoinformazione
 L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
 geodati di base secondo la presente ordinanza per i quali è designato quale servizio
 specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-20089 sulla geoinformazione.
+200813 sulla geoinformazione.
 Art. 46
 
 Aiuto all’esecuzione dell’UFAM
@@ -1318,7 +1320,7 @@ organizzazioni dell’economia interessate.
 
 Sezione 2: Abrogazione e modifica di altri atti normativi
 Art. 47
-L’ordinanza tecnica del 10 dicembre 199010 sui rifiuti è abrogata.
+L’ordinanza tecnica del 10 dicembre 199014 sui rifiuti è abrogata.
 Art. 48
 La modifica di altri atti normativi è disciplinata nell’allegato 6.
 
@@ -1342,8 +1344,8 @@ Rifiuti contenenti fosforo
 
 L’obbligo di recuperare il fosforo dai rifiuti secondo l’articolo 15 vige dal 1° gennaio 2026.
 
-9
-10
+13
+14
 
 18
 
@@ -1395,7 +1397,7 @@ possono presumibilmente manifestarsi nell’arco di 50 anni dalla loro chiusura 
 discariche e i compartimenti che secondo la valutazione della pericolosità
 possono avere effetti dannosi o molesti sull’ambiente o rappresentano un pericolo
 concreto in tal senso non possono essere mantenuti in esercizio finché non sono stati
-risanati secondo le prescrizioni dell’OSiti11.
+risanati secondo le prescrizioni dell’OSiti15.
 
 4 Le
 
@@ -1415,7 +1417,7 @@ Altri impianti per i rifiuti esistenti
 
 prima dell’entrata in vigore della presente ordinanza devono soddisfare i requisiti
 della presente ordinanza che riguardano adeguamenti edilizi entro e non oltre il
-11
+15
 
 RS 814.680
 
@@ -1560,12 +1562,12 @@ Descrizione del rifiuto
 4201
 4202
 
-Materiale di scavo inquinato non contenente sostanze pericolose12
+Materiale di scavo inquinato non contenente sostanze pericolose16
 Asfalto di demolizione con un tenore di PAH al kg compreso tra 250 e
 1000 mg
 Rifiuti edili misti e inquinati non contenenti sostanze pericolose
-Materiale di scavo non inquinato13
-Materiale di scavo lievemente inquinato14
+Materiale di scavo non inquinato17
+Materiale di scavo lievemente inquinato18
 Calcestruzzo di demolizione
 Materiale di demolizione non separato
 Scarti di mattoni
@@ -1615,9 +1617,9 @@ Altri rifiuti minerali non soggetti all’obbligo di controllo secondo l’OTRif
 7106
 7107
 7108
-12
-13
-14
+16
+17
+18
 
 22
 
@@ -2262,7 +2264,7 @@ Protezione dell'equilibrio ecologico
 1.2
 
 Nei singoli casi, l’autorità può autorizzare tenori più elevati di sostanze
-organiche se è provato che, adottando misure idonee, sono rispettati i requisiti concernenti la limitazione delle emissioni della sostanza interessata stabiliti nell’ordinanza del 16 dicembre 198515 contro l’inquinamento atmosferico (OIAt).
+organiche se è provato che, adottando misure idonee, sono rispettati i requisiti concernenti la limitazione delle emissioni della sostanza interessata stabiliti nell’ordinanza del 16 dicembre 198519 contro l’inquinamento atmosferico (OIAt).
 
 1.3
 
@@ -2318,7 +2320,7 @@ la protezione del legno mediante un procedimento a getto o ricoperti
 con un rivestimento contenente composti organo-alogenati oppure trattati in modo intensivo con prodotti per la protezione del legno come il
 pentaclorofenolo, il legname di scarto e i rifiuti di legname possono
 
-15
+19
 
 32
 
@@ -2497,7 +2499,7 @@ della legislazione sulla protezione dell’ambiente e delle acque.
 
 Protezione dell'equilibrio ecologico
 
-Allegato 5
+Allegato 520
 (art. 19 cpv. 3, 25 cpv. 1, 35 cpv. 1, 39 cpv. 2 e 40 cpv. 3)
 
 Requisiti applicabili ai rifiuti in vista del deposito definitivo
@@ -2511,8 +2513,8 @@ all’allegato 3 numero 1, se sono state precedentemente rimosse le frazioni ric
 b. i fanghi di lavaggio della ghiaia provenienti dal trattamento di materiale
 di scavo e di sgombero secondo la lettera a;
 c. il materiale asportato dallo strato superiore e da quello inferiore del
-suolo, se non supera i valori indicativi di cui agli allegati 1 e 2 O suolo16;
-d. i detriti provenienti da piazze di deposito.
+suolo, se non supera i valori indicativi di cui agli allegati 1 e 2 O suolo21;
+d. i materiali detritici provenienti da bacini di ritenuta.
 
 2
 
@@ -2539,21 +2541,23 @@ condizione che le frazioni riciclabili siano precedentemente state rimosse secon
 I residui vetrificati possono essere depositati in discariche e compartimenti
 di tipo B se si può escludere uno scambio di sostanze con altri rifiuti e sono
 soddisfatti i requisiti seguenti:
-a. i residui vetrificati devono derivare da un processo dal quale risulta una
-massa fusa omogenea. Di norma ciò è garantito se la massa fusa raggiunge una temperatura di almeno 1200 °C;
 
-16
+20
+21
 
 36
 
+Aggiornato dalla correzione del 19 lug. 2016 (RU 2016 2629).
 RS 814.12
 
 O sui rifiuti
 
 814.600
 
-b.
+a.
 
+i residui vetrificati devono derivare da un processo dal quale risulta una
+massa fusa omogenea. Di norma ciò è garantito se la massa fusa raggiunge una temperatura di almeno 1200 °C;
 il tenore di ossido di silicio dev’essere almeno pari al 25 per cento in
 peso e il rapporto di peso tra l’ossido di silicio e l’ossido di calcio
 dev’essere almeno pari a 0,54;
@@ -2570,6 +2574,7 @@ durante o dopo il processo termico;
 il tenore di metalli pesanti nei residui vetrificati (tenori totali) non può
 superare i valori limite seguenti:
 
+b.
 c.
 d.
 
@@ -2611,9 +2616,6 @@ Arsenico
 Piombo
 Cadmio
 Cromo totale
-Cromo VI
-Rame
-Nichel
 
 Valore limite in mg/kg
 di sostanza secca
@@ -2622,9 +2624,6 @@ di sostanza secca
 30
 500
 10
-500
-0,1
-500
 500
 37
 
@@ -2637,6 +2636,9 @@ Sostanza
 Valore limite in mg/kg
 di sostanza secca
 
+Cromo VI
+Rame
+Nichel
 Mercurio
 Zinco
 Idroclorofluorocarburi volatili (HCFC)*
@@ -2649,6 +2651,9 @@ Idrocarburi aromatici policiclici (PAH)*****
 Benzo(a)pirene
 Carbonio organico totale (COT)
 
+0,1
+500
+500
 2
 1000
 1
@@ -3110,9 +3115,9 @@ Allegato 6
 
 Modifica di altri atti normativi
 Gli atti normativi qui appresso sono modificati come segue:
-...17
+...22
 
-17
+22
 
 44
 

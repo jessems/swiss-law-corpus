@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)"
 short: "VVEA"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20160101-de-pdf-a.pdf"
+version: "2016-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20160719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20160719-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Vermeidung und die Entsorgung von Abfällen
 (Abfallverordnung, VVEA)
-vom 4. Dezember 2015 (Stand am 1. Januar 2016)
+vom 4. Dezember 2015 (Stand am 19. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29, 30a Buchstabe c, 30b Absatz 1, 30c Absatz 3, 30d
@@ -110,7 +110,7 @@ i.
 Kompostierungsanlagen: Abfallanlagen, in denen biogene Abfälle unter
 Luftzufuhr verrottet werden;
 
-j.
+j.4
 
 Vergärungsanlagen: Abfallanlagen, in denen biogene Abfälle unter Luftabschluss vergärt werden;
 
@@ -130,10 +130,12 @@ und nach den Regeln der Technik auf andere Anlagen oder Tätigkeiten
 2. für einen mittleren und wirtschaftlich gesunden Betrieb der betreffenden Branche wirtschaftlich tragbar ist.
 
 3
+4
 
 2
 
 SR 814.610
+Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
 
 Abfallverordnung
 
@@ -195,10 +197,7 @@ a.
 
 Mengen der in Anhang 1 genannten Abfallarten, die auf ihrem Gebiet entsorgt werden;
 
-b.
-
-Anlagen zur Behandlung von Bauabfällen auf ihrem Gebiet, in denen jährlich mehr als 1000 t Abfälle behandelt werden;
-
+b.5 Anlagen zur Behandlung von Bauabfällen auf ihrem Gebiet, in denen jährlich mehr als 1000 t Abfälle behandelt werden;
 c.
 
 übrige Abfallanlagen auf ihrem Gebiet, in denen jährlich mehr als 100 t Abfälle entsorgt werden.
@@ -207,15 +206,20 @@ c.
 
 kation (UVEK) kann die Abfallarten nach Anhang 1 den technischen Entwicklungen
 anpassen.
-3 Die Kantone erstatten dem BAFU alle fünf Jahre Bericht über Betrieb und Zustand
 
-der Deponien auf ihrem Gebiet. Der Bericht enthält insbesondere folgende Angaben:
+5
+
+Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
+
 3
 
 814.600
 
 Schutz des ökologischen Gleichgewichts
 
+3 Die Kantone erstatten dem BAFU alle fünf Jahre Bericht über Betrieb und Zustand
+
+der Deponien auf ihrem Gebiet. Der Bericht enthält insbesondere folgende Angaben:
 a.
 
 Menge und Art der abgelagerten Abfälle sowie Restvolumen bestehender
@@ -266,7 +270,6 @@ Pflicht zur thermischen Behandlung
 Siedlungsabfälle und Abfälle vergleichbarer Zusammensetzung, Klärschlamm,
 brennbare Anteile von Bauabfällen und andere brennbare Abfälle müssen in geeigneten Anlagen thermisch behandelt werden, soweit sie nicht stofflich verwertet
 werden können.
-
 4
 
 Abfallverordnung
@@ -371,7 +374,7 @@ das Tier- und Knochenmehl nicht als Futtermittel verwendet wird.
 3 Soll der phosphorhaltige Rückstand als Dünger verwendet werden, so sind bei der
 
 Rückgewinnung des Phosphors Schadstoffe so weit zu entfernen, dass der Dünger
-die Anforderungen von Anhang 2.6 Ziffer 2.2 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 20054 (ChemRRV) erfüllt.
+die Anforderungen von Anhang 2.6 Ziffer 2.2 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 20056 (ChemRRV) erfüllt.
 Art. 16
 
 Angaben zur Entsorgung von Bauabfällen
@@ -396,7 +399,7 @@ sie der für die Baubewilligung zuständigen Behörde auf deren Verlangen nach
 Abschluss der Bauarbeiten nachweisen, dass die angefallenen Abfälle entsprechend
 den Vorgaben der Behörde entsorgt wurden.
 
-4
+6
 
 6
 
@@ -441,7 +444,7 @@ andere Abfälle.
 
 2 Soweit die Trennung der übrigen Bauabfälle auf der Baustelle betrieblich nicht
 
-möglich ist, sind die Abfälle in geeigneten Anlagen zu trennen.
+möglich ist, sind die Abfälle in geeigneten Anlagen zu trennen.7
 3 Die Behörde kann eine weitergehende Trennung verlangen, wenn dadurch zusätz-
 
 liche Anteile der Abfälle verwertet werden können.
@@ -459,7 +462,7 @@ sich aufgrund seiner Eigenschaften für die vorgesehene Verwertung eignet;
 b.
 
 die Richtwerte nach den Anhängen 1 und 2 der Verordnung vom 1. Juli
-19985 über Belastungen des Bodens (VBBo) einhält; und
+19988 über Belastungen des Bodens (VBBo) einhält; und
 
 c.
 
@@ -477,7 +480,8 @@ Aushub- und Ausbruchmaterial
 erfüllt (unverschmutztes Aushub- und Ausbruchmaterial), ist möglichst vollständig
 wie folgt zu verwerten:
 
-5
+7
+8
 
 a.
 
@@ -491,17 +495,17 @@ c.
 
 für die Wiederauffüllung von Materialentnahmestellen; oder
 
-d.
-
-für bewilligte Terrainveränderungen.
-
+Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
 SR 814.12
 
 7
 
 814.600
+d.
 
 Schutz des ökologischen Gleichgewichts
+
+für bewilligte Terrainveränderungen.
 
 2 Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2
 
@@ -523,7 +527,7 @@ d.
 
 bei Tiefbauarbeiten auf dem durch Abfälle belasteten Standort, auf dem das
 Material anfällt, sofern eine allenfalls notwendige Behandlung des Materials
-auf dem belasteten Standort erfolgt; vorbehalten bleibt Artikel 3 der Altlasten-Verordnung vom 26. August 19986 (AltlV).
+auf dem belasteten Standort erfolgt; vorbehalten bleibt Artikel 3 der Altlasten-Verordnung vom 26. August 19989 (AltlV).
 
 3 Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2
 
@@ -534,7 +538,7 @@ a.
 
 als Baustoff auf Deponien der Typen C–E; oder
 
-b.
+b.10
 
 im Rahmen der Sanierung der Altlast, auf der das Material anfällt; eine dafür
 allenfalls notwendige Behandlung des Materials muss auf oder direkt neben
@@ -560,19 +564,22 @@ Leichtfraktion aus der Zerkleinerung metallhaltiger Abfälle
 Aus der leichtesten Fraktion, die bei der Zerkleinerung von metallhaltigen Abfällen
 entsteht (Leichtfraktion), sind Metallstücke zu entfernen und stofflich zu verwerten.
 Art. 22
-1 Aus
 
 Strassensammlerschlämme und –wischgut
+
+1 Aus
 
 Strassensammlerschlämmen und aus Strassenwischgut mit überwiegend
 mineralischer Zusammensetzung sind verwertbare Anteile wie Splitt, Sand und Kies
 abzutrennen und stofflich zu verwerten.
 
-6
+9
+10
 
 8
 
 SR 814.680
+Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
 
 Abfallverordnung
 
@@ -651,11 +658,8 @@ Betrieb
 
 1 Inhaberinnen und Inhaber von Abfallanlagen müssen:
 
-a.
-
-die Anlagen so betreiben, dass möglichst keine schädlichen oder lästigen
+a.11 die Anlagen so betreiben, dass möglichst keine schädlichen oder lästigen
 Einwirkungen auf die Umwelt entstehen;
-
 b.
 
 die Abfälle bei der Entgegennahme kontrollieren und sicherstellen, dass nur
@@ -701,14 +705,19 @@ Art. 28
 1 Die Behörde kontrolliert regelmässig, ob eine Abfallanlage die Umweltvorschrif-
 
 ten einhält.
-2 Stellt sie Mängel fest, fordert sie die Inhaberin oder den Inhaber der Anlage auf,
+11
 
-diese innert angemessener Frist zu beheben.
 10
+
+Die Berichtigung vom 19. Juli 2016 betrifft nur den französischen Text (AS 2016 2629).
 
 Abfallverordnung
 
 814.600
+
+2 Stellt sie Mängel fest, fordert sie die Inhaberin oder den Inhaber der Anlage auf,
+
+diese innert angemessener Frist zu beheben.
 
 2. Abschnitt: Zwischenlager
 Art. 29
@@ -771,17 +780,16 @@ a.
 
 auf Deponien des Typs B: Abfälle, die auf Deponien der Typen A und B zur
 Ablagerung zugelassen sind;
-
-b.
-
-auf Deponien des Typs C: Abfälle, die auf Deponien der Typen A–C zur
-Ablagerung zugelassen sind sowie zu Ballen gepresste gär- und fäulnisfähige Abfälle;
-
 11
 
 814.600
 
 Schutz des ökologischen Gleichgewichts
+
+b.
+
+auf Deponien des Typs C: Abfälle, die auf Deponien der Typen A–C zur
+Ablagerung zugelassen sind sowie zu Ballen gepresste gär- und fäulnisfähige Abfälle;
 
 c.
 
@@ -846,14 +854,14 @@ f.
 
 im Falle einer Betriebsstörung alle Abfälle, die sich im Raum der thermischen Behandlung befinden, fertig behandelt werden;
 
+Abfallverordnung
+
 g.
+
+814.600
 
 bei Anlagen, in denen Siedlungsabfälle oder Abfälle vergleichbarer Zusammensetzung verbrannt werden, Metalle aus der Filterasche zurückgewonnen
 werden.
-
-Abfallverordnung
-
-814.600
 
 4. Abschnitt: Kompostierungs- und Vergärungsanlagen
 Art. 33
@@ -891,13 +899,16 @@ Betrieb
 
 annehmen, dürfen nur biogene Abfälle verrottet oder vergärt werden, die sich aufgrund ihrer Eigenschaften, insbesondere ihrer Nähr- und Schadstoffgehalte, für das
 entsprechende Verfahren und für die Verwertung als Dünger im Sinne von Artikel 5
-der Dünger-Verordnung vom 10. Januar 20017 (DüV) eignen. Ausgenommen vom
+der Dünger-Verordnung vom 10. Januar 200112 (DüV) eignen. Ausgenommen vom
 Erfordernis der Eignung als Dünger sind Abfälle, die in Anlagen zur Co-Vergärung
 in Abwasserreinigungsanlagen vergärt werden.
 2 Verpackte biogene Abfälle dürfen in Kompostierungs- und Vergärungsanlagen
 
 nach Absatz 1 ausserhalb von Abwasserreinigungsanlagen nur verrottet oder vergärt
 werden, wenn:
+
+12
+
 a.
 
 die Verpackung biologisch abbaubar ist und sich für das entsprechende Verfahren eignet; oder
@@ -907,19 +918,16 @@ b.
 die Verpackung vor oder während der Verrottung oder Vergärung möglichst
 vollständig entfernt wird.
 
-3 Im Übrigen gelten die Vorschriften der DüV und der ChemRRV8 betreffend Kompost und Gärgut.
-
-7
-8
-
 SR 916.171
-SR 814.81
 
 13
 
 814.600
 
 Schutz des ökologischen Gleichgewichts
+
+3 Im Übrigen gelten die Vorschriften der DüV und der ChemRRV13 betreffend
+Kompost und Gärgut.
 
 5. Abschnitt: Deponien
 Art. 35
@@ -981,6 +989,11 @@ Anlagen stammt, in denen Siedlungsabfälle oder Abfälle vergleichbarer Zusammen
 3 Sofern eine Umlegung eines Fliessgewässers für die Errichtung einer Deponie
 
 nach den Vorschriften der Gewässerschutzgesetzgebung zulässig ist, muss:
+
+13
+
+14
+
 a.
 
 das Gewässer um die Deponie herum geleitet werden;
@@ -989,13 +1002,17 @@ b.
 
 sichergestellt werden, dass kein Wasser in die Deponie eindringen kann.
 
+SR 814.81
+
+Abfallverordnung
+
 Art. 37
+
+814.600
 
 Mindestgrösse
 
 1 Deponien müssen mindestens die folgenden nutzbaren Volumen aufweisen:
-
-14
 
 a.
 
@@ -1008,10 +1025,6 @@ Typ B und Typ C: 100 000 m3;
 c.
 
 Typ D und Typ E: 300 000 m3.
-
-Abfallverordnung
-
-814.600
 
 2 Wenn Deponien aus Kompartimenten verschiedener Typen bestehen, so ist für die
 Mindestgrösse der ganzen Deponie der Kompartimentstyp mit dem grössten nutzbaren Mindestvolumen massgebend.
@@ -1074,20 +1087,18 @@ b.
 
 ein Betriebsreglement gemäss Artikel 27 Absatz 2 vorliegt; und
 
+15
+
+814.600
 c.
+
+Schutz des ökologischen Gleichgewichts
 
 ein Vorprojekt für den Abschluss vorliegt und der Nachweis über die Deckung der Kosten für den Abschluss gemäss Vorprojekt und für die voraussichtlich notwendige Nachsorge erbracht ist.
 
 2 Sie prüft die Einhaltung von Absatz 1 Buchstabe a anhand einer Dokumentation
 
 des Gesuchstellers und mittels einer Kontrolle des Deponiebauwerks vor Ort.
-
-15
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
-
 3 Die Behörde legt in der Betriebsbewilligung fest:
 
 a.
@@ -1154,6 +1165,10 @@ Ende der Ablagerung ein Projekt zur Ausführung der notwendigen Abschlussarbeite
 
 16
 
+Abfallverordnung
+
+814.600
+
 a.
 
 es den Anforderungen gemäss Anhang 2 Ziffer 2.5 an den Oberflächenabschluss genügt;
@@ -1163,11 +1178,7 @@ b.
 sichergestellt ist, dass die Anforderungen an die Anlagen gemäss Anhang 2
 Ziffer 2.1–2.4 während der gesamten Nachsorgephase erfüllt werden;
 
-Abfallverordnung
-
 c.
-
-814.600
 
 es die nach Artikel 53 Absatz 4 gegebenenfalls notwendigen Massnahmen
 zur Verhinderung möglicher schädlicher oder lästiger Einwirkungen der Deponie auf die Umwelt vorsieht.
@@ -1223,20 +1234,20 @@ Bund überträgt.
 2 Wenden
 
 Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU und der
-Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten
-bleiben vorbehalten.
-
 17
 
 814.600
-Art. 45
 
 Schutz des ökologischen Gleichgewichts
+
+Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten
+bleiben vorbehalten.
+Art. 45
 
 Geoinformation
 
 Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 20089 als Fachstelle des Bundes bezeichnet ist.
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200814 als Fachstelle des Bundes bezeichnet ist.
 Art. 46
 
 Vollzugshilfe des BAFU
@@ -1251,7 +1262,7 @@ Art. 47
 
 Aufhebung eines anderen Erlasses
 
-Die Technische Verordnung vom 10. Dezember 199010 über Abfälle wird aufgehoben.
+Die Technische Verordnung vom 10. Dezember 199015 über Abfälle wird aufgehoben.
 Art. 48
 
 Änderung anderer Erlasse
@@ -1272,14 +1283,9 @@ Art. 50
 Berichterstattung
 
 Die Pflicht zur Berichterstattung nach Artikel 6 gilt ab dem 1. Januar 2019.
-Art. 51
 
-Phosphorreiche Abfälle
-
-Die Pflicht zur Rückgewinnung von Phosphor nach Artikel 15 gilt ab dem 1. Januar 2026.
-
-9
-10
+14
+15
 
 18
 
@@ -1291,9 +1297,14 @@ SR 510.620
 
 Abfallverordnung
 
-Art. 52
+Art. 51
 
 814.600
+
+Phosphorreiche Abfälle
+
+Die Pflicht zur Rückgewinnung von Phosphor nach Artikel 15 gilt ab dem 1. Januar 2026.
+Art. 52
 
 Ausbauasphalt
 
@@ -1332,7 +1343,7 @@ voraussichtlich zu schädlichen oder lästigen Einwirkungen führen können (Gef
 
 von ihnen schädliche oder lästige Einwirkungen auf die Umwelt ausgehen oder dass
 eine konkrete Gefahr solcher Einwirkungen besteht, dürfen nicht weiterbetrieben
-werden, solange sie nicht nach den Vorgaben der AltlV11 saniert sind.
+werden, solange sie nicht nach den Vorgaben der AltlV16 saniert sind.
 4 Deponien und Kompartimente, bei denen die Gefährdungsabschätzung ergibt, dass
 
 sie innerhalb von 50 Jahren nach deren Abschluss voraussichtlich zu schädlichen
@@ -1342,19 +1353,19 @@ werden.
 5 Die Inhaberin oder der Inhaber einer bestehenden Deponie oder eines bestehenden
 
 Kompartiments mit Entgasungsanlagen muss diese Anlagen bis zum Ende der
-Betriebszeit regelmässig von einer sachverständigen Person kontrollieren lassen und
-mindestens zweimal jährlich die Deponiegase analysieren.
-
-11
+16
 
 SR 814.680
 
 19
 
 814.600
-Art. 54
 
 Schutz des ökologischen Gleichgewichts
+
+Betriebszeit regelmässig von einer sachverständigen Person kontrollieren lassen und
+mindestens zweimal jährlich die Deponiegase analysieren.
+Art. 54
 
 Andere bestehende Abfallanlagen
 
@@ -1502,11 +1513,11 @@ Abfallbeschreibung
 4202
 4203
 
-Verschmutztes Aushubmaterial, das keine gefährlichen Stoffe enthält12
+Verschmutztes Aushubmaterial, das keine gefährlichen Stoffe enthält17
 Ausbauasphalt mit einem Gehalt von 250 bis 1000 mg PAK pro kg
 Gemischte und verschmutzte Bauabfälle, die keine gefährlichen Stoffe enthalten
-Unverschmutztes Aushubmaterial13
-Schwach verschmutztes Aushubmaterial14
+Unverschmutztes Aushubmaterial18
+Schwach verschmutztes Aushubmaterial19
 Betonabbruch
 Mischabbruch
 Ziegelbruch
@@ -1591,9 +1602,9 @@ Andere Schlämme und Industrieabwässer
 
 6201
 
-12
-13
-14
+17
+18
+19
 
 22
 
@@ -2177,7 +2188,7 @@ Schutz des ökologischen Gleichgewichts
 1.2
 
 Die Behörde kann im Einzelfall höhere Gehalte an organischen Stoffen
-zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 198515 (LRV)
+zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 198520 (LRV)
 an die Emissionsbegrenzung der betroffenen Stoffe eingehalten werden.
 
 1.3
@@ -2237,7 +2248,7 @@ aufweisen oder intensiv mit Holzschutzmitteln wie Pentachlorphenol
 behandelt wurden, sofern sie nicht in der Feuerung bei einer Mindesttemperatur von 1100 °C während mindestens 2 Sekunden behandelt
 werden;
 
-15
+20
 
 32
 
@@ -2413,7 +2424,7 @@ BAFU im Einzelfall nach den Vorschriften der Umwelt- und Gewässerschutzgesetzge
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 5
+Anhang 521
 (Art. 19 Abs. 3, 25 Abs. 1, 35 Abs. 1, 39 Abs. 2 und 40 Abs. 3)
 
 Anforderungen an Abfälle zur Ablagerung
@@ -2426,7 +2437,7 @@ a. Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3
 Ziffer 1 erfüllt, sofern verwertbare Anteile vorgängig entfernt wurden;
 b. Kieswaschschlamm aus der Behandlung von Aushub- und Ausbruchmaterial nach Buchstabe a;
 c. abgetragener Ober- und Unterboden, wenn er die Richtwerte nach den
-Anhängen 1 und 2 VBBo16 einhält;
+Anhängen 1 und 2 VBBo22 einhält;
 d. Geschiebe aus Geschiebesammlern.
 
 2
@@ -2457,10 +2468,12 @@ dem eine homogene Schmelze resultiert. Eine solche resultiert in der
 Regel dann, wenn die Schmelze eine Temperatur von mindestens
 1200 °C erreicht.
 
-16
+21
+22
 
 36
 
+Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
 SR 814.12
 
 814.600
@@ -2999,9 +3012,9 @@ Anhang 6
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…17
+…23
 
-17
+23
 
 Die Änderungen können unter AS 2015 5699 konsultiert werden.
 
