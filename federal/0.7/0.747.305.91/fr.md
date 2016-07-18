@@ -4,36 +4,39 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Convention du 6 mars 1948 portant création de l'organisation maritime internationale (avec annexes)"
 lang: "fr"
-version: "2014-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20140602/fr/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20140602-fr-xml.xml"
+version: "2016-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20160719/fr/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20160719-fr-xml.xml"
 format: "akn"
 ---
 
 0.747.305.91
 
-RO **1958** 1025; FF **1954** II 473
+<sup></sup> RO **1958** 1025; FF **1954** II 473
 
 Texte original
 
 Convention<br>portant création de l’organisation maritime internationale<sup>[^1]</sup>
 
-Conclue à Genève le 6 mars 1948<br>Approuvée par l’Assemblée fédérale le 6 juin 1955[^2]<br>Entrée en vigueur le 17 mars 1958
+Conclue à Genève le 6 mars 1948
 
-(État le 2 juin 2014)
+Approuvée par l’Assemblée fédérale le 6 juin 1955[^2]
+
+Entrée en vigueur le 17 mars 1958
+
+(État le 19 juillet 2016)
 
 Les états parties à la présente convention
 
-décident de créer l’Organisation maritime internationale[^3] (ci-après dénommée «Organisation»)
+décident de créer l’Organisation maritime internationale[^3] <br>(ci-après dénommée «Organisation»)
 
-# Première partie Buts de l’Organisation
+# Partie I Buts de l’Organisation
 
 ###### Art. 1
 
 Les buts de l’Organisation sont:
 
 - a)[^4] d’instituer un système de collaboration entre les gouvernements dans le domaine de la réglementation et des usages gouvernementaux ayant trait aux questions techniques de toutes sortes qui intéressent la navigation commerciale internationale, d’encourager et de faciliter l’adoption générale de normes aussi élevées que possible en ce qui concerne la sécurité maritime, l’efficacité de la navigation, la prévention de la pollution des mers par les navires et la lutte contre cette pollution et de traiter des questions administratives et juridiques liées aux objectifs énoncés dans le présent article;
-- b) d’encourager l’abandon des mesures discriminatoires et des restrictions non indispensables appliquées par les Gouvernements à la navigation commerciale internationale, en vue de mettre les ressources des services maritimes à la disposition du commerce mondial sans discrimination; l’aide et l’encouragement donnés par un Gouvernement en vue du développement de sa marine marchande nationale et pour des fins de sécurité ne constituent pas
-- eux-mêmes une discrimination, à condition que cette aide et ces encouragements ne soient pas fondés sur des mesures conçues en vue de restreindre la liberté, pour les navires de tous pavillons, de participer au commerce international;
+- b) d’encourager l’abandon des mesures discriminatoires et des restrictions non indispensables appliquées par les Gouvernements à la navigation commerciale internationale, en vue de mettre les ressources des services maritimes à la disposition du commerce mondial sans discrimination; l’aide et l’encouragement donnés par un Gouvernement en vue du développement de sa marine marchande nationale et pour des fins de sécurité ne constituent pas eux-mêmes une discrimination, à condition que cette aide et ces encouragements ne soient pas fondés sur des mesures conçues en vue de restreindre la liberté, pour les navires de tous pavillons, de participer au commerce international;
 - c) d’examiner conformément à la Partie II les questions relatives aux pratiques restrictives déloyales d’entreprises de navigation maritime;
 - d)[^5] d’examiner toutes questions relatives à la navigation maritime et à ses effets sur le milieu marin dont elle pourra être saisie par tout organisme ou toute institution spécialisée des Nations Unies;
 - e) de permettre l’échange de renseignements entre Gouvernements sur les questions étudiées par l’Organisation.
@@ -58,7 +61,7 @@ Pour les questions qu’elle estime susceptibles de règlement par les méthodes
 
 ###### Art. 4
 
-Tous les États peuvent devenir membres de l’Organisation aux conditions prévues à la Partie III.
+Tous les Etats peuvent devenir membres de l’Organisation aux conditions prévues à la Partie III.
 
 ###### Art. 5
 
@@ -66,11 +69,11 @@ Les Membres des Nations Unies peuvent devenir membres de l’Organisation en adh
 
 ###### Art. 6
 
-Les États non membres des Nations Unies qui ont été invités à envoyer des représentants à la Conférence maritime des Nations Unies convoquée à Genève le 19 février 1948 peuvent devenir membres en adhérant à la Convention conformément aux dispositions de l’art. 71.
+Les Etats non membres des Nations Unies qui ont été invités à envoyer des représentants à la Conférence maritime des Nations Unies convoquée à Genève le 19 février 1948 peuvent devenir membres en adhérant à la Convention conformément aux dispositions de l’art. 71.
 
 ###### Art. 7
 
-Tout État qui n’a pas qualité pour devenir membre en vertu de l’art. 5 ou de l’art. 6 peut demander, par l’intermédiaire du Secrétaire général de l’Organisation, à devenir membre; il sera admis comme membre quand il aura adhéré à la Convention conformément aux dispositions de l’art. 71, à condition que, sur la recommandation du Conseil, sa demande d’admission ait été agréée par les deux tiers des membres de l’Organisation autres que les membres associés.
+Tout Etat qui n’a pas qualité pour devenir membre en vertu de l’art. 5 ou de l’art. 6 peut demander, par l’intermédiaire du Secrétaire général de l’Organisation, à devenir membre; il sera admis comme membre quand il aura adhéré à la Convention conformément aux dispositions de l’art. 71, à condition que, sur la recommandation du Conseil, sa demande d’admission ait été agréée par les deux tiers des membres de l’Organisation autres que les membres associés.
 
 ###### Art. 8
 
@@ -82,7 +85,7 @@ Un Membre associé a les droits et obligations reconnus à tout Membre par la Co
 
 ###### Art. 10
 
-Aucun État ou territoire ne peut devenir ou rester membre de l’Organisation contrairement à une résolution de l’Assemblée générale des Nations Unies.
+Aucun Etat ou territoire ne peut devenir ou rester membre de l’Organisation contrairement à une résolution de l’Assemblée générale des Nations Unies.
 
 # Partie IV Organes
 
@@ -133,9 +136,9 @@ Le Conseil se compose de quarante membres élus par l’Assemblée.
 
 En élisant les Membres du Conseil, l’Assemblée observe les principes suivants:
 
-- a) dix sont des États qui sont le plus intéressés à fournir des services internationaux de navigation maritime;
-- b) dix sont d’autres États qui sont le plus intéressés dans le commerce international maritime;
-- c) vingt sont des États qui n’ont pas été élus au titre des al. a) ou b) ci-dessus, qui ont des intérêts particuliers dans le transport maritime ou la navigation et dont l’élection garantit que toutes les grandes régions géographiques du monde sont représentées au Conseil.
+- a) dix sont des Etats qui sont le plus intéressés à fournir des services internationaux de navigation maritime;
+- b) dix sont d’autres Etats qui sont le plus intéressés dans le commerce international maritime;
+- c) vingt sont des Etats qui n’ont pas été élus au titre des al. a) ou b) ci-dessus, qui ont des intérêts particuliers dans le transport maritime ou la navigation et dont l’élection garantit que toutes les grandes régions géographiques du monde sont représentées au Conseil.
 
 ###### Art. 18
 
@@ -254,7 +257,7 @@ Le Comité de la protection du milieu marin doit examiner toutes les questions q
 
 - a) exercer les fonctions conférées ou susceptibles d’être conférées à l’Organisation aux termes ou en vertu de conventions internationales visant à prévenir et à combattre la pollution par les navires, notamment en ce qui concerne l’adoption et la modification de règles ou d’autres dispositions, conformément aux dispositions desdites conventions;
 - b) examiner les mesures propres à faciliter la mise en œuvre des conventions visées au par. a) ci-dessus;
-- c) prendre les dispositions nécessaires en vue d’obtenir des données scientifiques, techniques et autres données pratiques sur la prévention de la pollution des mers par les navires et sur la lutte contre cette pollution pour les diffuser aux États, notamment aux pays en voie de développement; le cas échéant, faire des recommandations et élaborer des directives;
+- c) prendre les dispositions nécessaires en vue d’obtenir des données scientifiques, techniques et autres données pratiques sur la prévention de la pollution des mers par les navires et sur la lutte contre cette pollution pour les diffuser aux Etats, notamment aux pays en voie de développement; le cas échéant, faire des recommandations et élaborer des directives;
 - d) favoriser, en tenant compte des dispositions de l’art. 25, la coopération avec les organismes régionaux exerçant des activités dans le domaine de la prévention de la pollution des mers par les navires et de la lutte contre cette pollution;
 - e) examiner toutes autres questions du ressort de l’Organisation susceptibles de favoriser la prévention de la pollution des mers par les navires et la lutte contre cette pollution, et notamment la coopération avec d’autres organisations internationales sur des questions intéressant l’environnement; prendre les mesures opportunes à cet égard, en tenant compte des dispositions de l’art. 25.
 
@@ -531,7 +534,7 @@ Section 3
 
 Pour l’application des dispositions des sections 1 et 2 de la présente Annexe, les membres se conformeront, dans la mesure du possible, aux clauses types de la Convention générale sur les privilèges et immunités des institutions spécialisées.
 
-Champ d’application le 2 juin 2014
+Champ d’application le 19 juillet 2016
 
 | Etats parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -564,8 +567,8 @@ Champ d’application le 2 juin 2014
 | Cap-Vert | 24 août | 1976 | 24 août | 1976 |
 | Chili | 17 février | 1972 | 17 février | 1972 |
 | Chine | 1<sup>er</sup> mars | 1973 | 1<sup>er</sup> mars | 1973 |
-| [tab] Hong Kong<sup>a</sup> | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
-| [tab] Macao<sup>b</sup> | 19 décembre | 1999 | 19 décembre | 1999 |
+| [tab] Hong Kong <sup>a</sup> | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
+| [tab] Macao <sup>b</sup> | 19 décembre | 1999 | 19 décembre | 1999 |
 | Chypre | 21 novembre | 1973 | 21 novembre | 1973 |
 | Colombie | 19 novembre | 1974 | 19 novembre | 1974 |
 | Comores | 3 août | 2001 | 3 août | 2001 |
@@ -660,7 +663,7 @@ Champ d’application le 2 juin 2014
 | Papouasie-Nouvelle-Guinée | 6 mai | 1976 | 6 mai | 1976 |
 | Paraguay | 15 mars | 1993 | 15 mars | 1993 |
 | Pays-Bas | 31 mars | 1949 | 17 mars | 1958 |
-| [tab] Aruba<sup>c</sup> | 1<sup>er</sup> janvier | 1986 | 1<sup>er</sup> janvier | 1986 |
+| [tab] Aruba <sup>c</sup> | 1<sup>er</sup> janvier | 1986 | 1<sup>er</sup> janvier | 1986 |
 | Curaçao | 3 octobre | 1949 | 17 mars | 1958 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 3 octobre | 1949 | 17 mars | 1958 |
 | Sint Maarten | 3 octobre | 1949 | 17 mars | 1958 |
@@ -690,7 +693,7 @@ Champ d’application le 2 juin 2014
 | Slovénie | 10 février | 1993 | 10 février | 1993 |
 | Somalie | 4 avril | 1978 | 4 avril | 1978 |
 | Soudan | 5 juillet | 1974 | 5 juillet | 1974 |
-| Sri Lanka | 6 avril | 1972 | 6 avril | 1972 |
+| Sri Lanka<sup>*</sup> | 6 avril | 1972 | 6 avril | 1972 |
 | Suède<sup>*</sup> | 27 avril | 1959 | 27 avril | 1959 |
 | Suisse<sup>*</sup> | 20 juillet | 1955 | 17 mars | 1958 |
 | Suriname | 14 octobre | 1976 | 14 octobre | 1976 |
@@ -709,144 +712,55 @@ Champ d’application le 2 juin 2014
 | Uruguay | 10 mai | 1968 Si | 10 mai | 1968 |
 | Vanuatu | 21 octobre | 1986 | 21 octobre | 1986 |
 | Venezuela | 27 octobre | 1975 | 27 octobre | 1975 |
-| Vietnam | 12 juin | 1984 | 12 juin | 1984 |
+| Vietnam<sup>*</sup> | 12 juin | 1984 | 12 juin | 1984 |
 | Yémen | 14 mars | 1979 | 14 mars | 1979 |
+| Zambie | 2 octobre | 2014 | 2 octobre | 2014 |
 | Zimbabwe | 16 août | 2005 | 16 août | 2005 |
-| * | Réserves et déclarations, voir ci-après. |  |  |  |
-| a | Du 7 juin 1967 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 19 décembre 1984, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |
-| b | Du 2 février 1990 au 19 décembre 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 décembre 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 avril 1987, la Convention est également applicable à la RAS Macao à partir du 20 décembre 1999 |  |  |  |
-| c | Au 1<sup>er</sup> janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le fonctionnement des relations constitutionnelles internes au sein du Royaume. |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| a Du 7 juin 1967 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 19 décembre 1984, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| b Du 2 février 1990 au 19 décembre 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 décembre 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 avril 1987, la Convention est également applicable à la RAS Macao à partir du 20 décembre 1999 |  |  |  |  |
+| c Au 1<sup>er</sup> janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le fonctionnement des relations constitutionnelles internes au sein du Royaume. |  |  |  |  |
 
 Réserves et déclarations
 
-Cambodge
+**Suisse**
 
-Le Gouvernement Royal du Cambodge, en acceptent la Convention portant création de l’Organisation intergouvernementale consultative de la navigation maritime, déclare que les mesures qu’il a adoptées ou pourrait adopter en vue d’encourager ou d’aider sa marine marchande nationale et des entreprises nationales de transports maritimes (telles que, par exemple, le financement de compagnies nationales de navigation maritime par l’octroi de prêts à des taux d’intérêts raisonnables ou même privilégiés, ou l’attribution aux navires cambodgiens des cargaisons appartenant au Gouvernement Royal ou contrôlées par lui, ou le fait de réserver le cabotage à la marine marchande nationale) ainsi que toutes autres dispositions qu’il pourrait prendre en vue de favoriser le développement de la marine marchande cambodgienne, sont compatibles avec les buts de l’Organisation intergouvernementale consultative de la navigation maritime, tels qu’ils sont définis à l’art. 1, b, de la Convention.
+A l’occasion du dépôt de son instrument de ratification de la convention relative à la création d’une Organisation maritime (IMCO), la Suisse fait la réserve générale, que sa collaboration à l’IMCO, notamment en ce qui concerne les relations de cette organisation avec l’Organisation des Nations Unies, ne peut dépasser le cadre que lui assigne sa position d’Etat perpétuellement neutre. C’est dans le sens de cette réserve générale qu’elle formule une réserve particulière, tant à l’égard du texte de l’art. VI, tel qu’il figure dans l’accord, actuellement à l’état de projet entre l’IMCO et l’ONU, qu’à l’égard de toute clause analogue qui pourrait remplacer ou compléter cette disposition, dans ledit accord ou dans un autre arrangement.
 
-En conséquence, le Gouvernement Royal procéderait à un nouvel examen, avant leur mise en application, de toutes recommandations que cette Organisation pourrait adopter en la matière.
-
-Le Gouvernement Royal déclare en outre que son acceptation de la Convention susmentionnée n’a pas et n’aura pas pour effet de modifier ou d’amender de quelque manière que ce soir la législation en vigueur dans le territoire du Royaume du Cambodge.
-
-Cuba
-
-En acceptant la convention relative à la création d’une organisation intergouvernementale consultative de la navigation maritime, le Gouvernement révolutionnaire de la République de Cuba déclare que sa législation actuelle, qui contient les dispositions voulues pour encourager et développer sa marine marchande, est conforme aux buts généraux de l’Organisation intergouvernementale consultative de la navigation maritime, définis à l’art. 1, b, de la Convention. Par conséquent, toute recommandation à ce sujet qui viendrait à être adoptée par l’Organisation sera réexaminée par le Gouvernement cubain compte tenu de sa politique nationale en la matière.
-
-Danemark
-
-Le Gouvernement danois approuve le programme de travail adopté à la première Assemblée de l’Organisation en janvier 1959 et estime que c’est dans les domaines technique et nautique que l’Organisation peut contribuer au développement du commerce et de la navigation maritimes dans le monde.
-
-Si l’Organisation venait à s’occuper de question revêtant un caractère purement commercial ou économique, le Gouvernement danois pourrait être amené à invoquer les dispositions de l’art. 59 de la Convention, relatif au retrait des membres de l’Organisation.
-
-Equateur
-
-Le Gouvernement équatorien déclare que les mesures protectionnistes adoptées en ce qui concerne sa marine marchande nationale et la flotte marchande de la Grande Colombie (Flotta Mercante Grancolombiana), dont les navires sont considérés comme équatoriens du fait de la participation que le Gouvernement Equatorien possède dans ladite flotte, ont uniquement pour objet de favoriser le développement de la marine marchande nationale et de la flotte marchande de la Grande Colombie et sont conformes aux buts de l’Organisation maritime intergouvernementale, tels qu’ils sont définis à l’art. 1, b, de la Convention. En conséquence, le Gouvernement équatorien examinera à nouveau toutes recommandations que l’Organisation pourra formuler à ce sujet.
-
-Espagne
-
-… l’Organisation maritime consultative intergouvernementale ne pourra étendre son action à des questions d’ordre économique ou commercial et devra se limiter à l’examen des questions de caractère technique.
-
-Etats-Unis
-
-Etant entendu qu’aucune des dispositions de la Convention relative à la création d’une Organisation intergouvernementale consultative de la navigation maritime ne vise à modifier la législation nationale concernant les pratiques commerciales restrictives, il est déclaré par la présente que la ratification de la Convention par le Gouvernement des Etats-Unis n’a et n’aura pas pour effet de changer ou de modifier en aucune façon l’application des lois des Etats-Unis dirigées contre les trusts.
-
-Finlande
-
-Déclaration analogue à celle du Danemark.
-
-Grèce
-
-Déclaration analogue à celle du Danemark.
-
-Inde
-
-En acceptant la Convention relative à la création d’une Organisation intergouvernementale consultative de la navigation maritime, le Gouvernement indien déclare que toutes mesures qu’il pourrait adopter ou avoir adoptées en vue d’encourager et d’aider sa marine marchande nationale et ses entreprises nationales de transports maritimes (telles que, par exemple, le financement de compagnies nationales de navigation maritime par l’octroi de prêts à des taux d’intérêt raisonnables ou même privilégiés, ou l’attribution aux navires indiens des cargaisons appartenant au Gouvernement ou contrôlées par lui, ou encore le fait de réserver le cabotage à la marine marchande nationale) ainsi que toutes autres dispositions que le Gouvernement indien pourrait prendre, à seule fin de favoriser le développement de la marine marchande indienne, sont compatibles avec les buts de l’organisation intergouvernementale consultative de la navigation maritime, tels qu’ils sont définis à l’art. 1, par. b, de la Convention. En conséquence, toutes recommandations que l’Organisation pourrait adopter en la matière seront sujettes à un nouvel examen de la part du Gouvernement indien. Le Gouvernement indien déclare expressément, en outre, que son acceptation de la Convention susmentionnée n’a pas et n’aura pas pour effet de modifier ou d’amender de quelque manière que ce soit la législation en vigueur dans les territoires de la République de l’Inde.
-
-Indonésie
-
-En acceptant la Convention, le Gouvernement de la République d’Indonésie déclare que c’est dans le domaine des questions techniques et nautiques que l’Organisation peut contribuer au développement de la navigation et du commerce maritimes dans le monde.
-
-Quant aux questions de nature purement commerciale ou économique, le Gouvernement estime que l’assistance et l’encouragement aux entreprises de marine marchande du pays pour l’expansion de son commerce intérieur et extérieur et en vue de sa sécurité correspondent aux buts de l’Organisation tels qu’ils sont définis à l’art. 1, b, de la Convention.
-
-En conséquence, l’acceptation n’aura jamais pour effet d’altérer ou de modifier de quelque façon que ce soit la législation en vigueur dans la République d’Indonésie et toute recommandation qui serait adoptée par l’Organisation à cet égard devra être réexaminée par le Gouvernement de la République d’Indonésie.
-
-Irak
-
-L’Irak déclare que les dispositions du par. b) de l’article premier ne sont pas incompatibles avec les mesures adoptées par l’Irak, soit en vue d’encourager et d’aider ses compagnies nationales de navigation maritime, telles que l’octroi de prêts, le transport de marchandises déterminées à bord de navires de charge battant son pavillon, l’utilisation de la marine marchande nationale pour le cabotage, soit en vue de développer et d’accroître la flotte ou les transports maritimes à l’échelon national.
-
-Islande
-
-… l’Islande se réserve le droit de revenir sur sa ratification s’il était décidé par la suite d’étendre la compétence de l’OMCI à des questions de nature purement commerciale ou financière.
-
-… l’Islande accorde une grande importance à la validité réelle de l’art. 59 de la Convention, concernant le retrait.
-
-Malaisie
-
-En acceptant la convention relative à la création d’une Organisation maritime consultative intergouvernementale, le Gouvernement malaisien déclare que toutes mesures qu’il pourrait adopter en vue d’encourager et d’aider sa marine marchande nationale et ses entreprises nationales de transport maritime (par exemple, telles que le financement de compagnies nationales de navigation maritime par l’octroi de prêts à des taux d’intérêts raisonnables ou même privilégiés, ou l’attribution aux navires malaisiens des cargaisons appartenant au Gouvernement ou contrôlées par lui, ou encore le fait de réserver le cabotage à la marine marchande nationale) ainsi que toutes autres dispositions que le Gouvernement malaisien pourrait prendre, à seule fin de favoriser le développement de la marine marchande malaisienne, sont compatibles avec les buts de l’Organisation intergouvernementale consultative de la navigation maritime, tels qu’ils sont définis à l’art. 1b, de la convention. En conséquence, toutes recommandations que l’Organisation pourrait adopter en la matière seront sujettes à un nouvel examen de la part du Gouvernement malaisien. Le Gouvernement malaisien déclare expressément, en outre, que son acceptation de la convention susmentionnée n’a pas et n’aura pas pour effet de modifier ou d’amender de quelque manière que ce soit la législation en vigueur en Malaisie.
-
-Maroc
-
-En devenant membre de l’Organisation, le Gouvernement du Royaume du Maroc tient à déclarer qu’il n’accepte pas l’idée d’un élargissement éventuel des activités de l’Organisation qui, du domaine purement technique et nautique, seraient étendues à des questions de caractère économique et commercial, ainsi qu’il est prévu aux al. b et c de l’art. 1 de la convention relative à la création d’une Organisation intergouvernementale consultative de la navigation maritime. Dans l’éventualité d’un tel élargissement des activités de l’Organisation, le Gouvernement du Royaume du Maroc se réserve le droit de reconsidérer sa position compte tenu de la situation qui en résulterait, et pourrait être amené notamment à invoquer les dispositions de l’art. 59 de la Convention relatives au retrait des Membres de l’Organisation.
-
-Mexique
-
-le Gouvernement des Etats-Unis du Mexique, en adhérant à la Convention relative à la création d’une Organisation intergouvernementale consultative de la navigation maritime, considère qu’aucune disposition de ladite Convention ne vise à modifier les législations nationales touchant les pratiques commerciales restrictives et déclare expressément que l’adhésion du Mexique à cet instrument n’a pas et n’aura pas pour effet de modifier en quoi que ce soit l’application des lois contre les monopoles en vigueur sur le territoire de la République mexicaine.
-
-Norvège
-
-Déclaration analogue à celle du Danemark.
-
-Pologne
-
-En acceptant la Convention relative à la création d’une Organisation intergouvernementale consultative de la navigation maritime, signée à Genève le 6 mars 1948, le Gouvernement de la République populaire de Pologne déclare qu’il approuve le programme de travail de l’Organisation adopté par l’Assemblée lors de sa première session, tenue en janvier 1959.
-
-Le Gouvernement de la République populaire de Pologne estime que c’est dans les domaines technique et nautique que l’Organisation doit contribuer au développement du commerce et de la navigation maritimes dans le monde.
-
-Suède
-
-Déclaration analogue à celle du Danemark.
-
-Suisse
-
-A l’occasion du dépôt de son instrument de ratification de la convention relative à la création d’une Organisation maritime (IMCO), la Suisse fait la réserve générale, que sa collaboration à l’IMCO, notamment en ce qui concerne les relations de cette organisation avec l’Organisation des Nations Unies, ne peut dépasser le cadre que lui assigne sa position d’État perpétuellement neutre. C’est dans le sens de cette réserve générale qu’elle formule une réserve particulière, tant à l’égard du texte de l’art. VI, tel qu’il figure dans l’accord, actuellement à l’état de projet entre l’IMCO et l’ONU, qu’à l’égard de toute clause analogue qui pourrait remplacer ou compléter cette disposition, dans ledit accord ou dans un autre arrangement.
-
-Turquie
-
-… l’acceptation n’aura aucun effet sur les dispositions de lois turques concernant le cabotage et le monopole.
-
-[^1]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1982 671 670; FF 1980 II 721).
+[^1]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1982 671 670; FF 1980 II 721).
 [^2]: RO 1958 1023
-[^3]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1982 671 670; FF 1980 II 721).
-[^4]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
-[^5]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980, et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
-[^6]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721). Selon la même disp., les anciens articles 3 à 31 deviennent les articles 2 à 30 et les références aux articles qui figurent dans le texte de la convention pour modifiées en conséquence.
+[^3]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1982 671 670; FF 1980 II 721).
+[^4]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
+[^5]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980,, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
+[^6]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721). Selon la même disp., les anciens articles 3 à 31 deviennent les articles 2 à 30 et les références aux articles qui figurent dans le texte de la convention pour modifiées en conséquence.
 [^7]: Nouvelle référence selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
 [^8]: Nouvelle référence selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
-[^9]: Nouvelle teneur selon la Résolution de l’Assemblée de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd. le 24 sept. 1975 et en vigueur pour la Suisse depuis le 1er avril 1978 (RO 1978 365, 1977 1074 art. 1er let. d; FF 1975 I 937).
+[^9]: Nouvelle teneur selon la Résolution de l’Assemblée de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd. le 24 sept. 1975, en vigueur pour la Suisse depuis le 1er avr. 1978 (RO 1978 365, 1977 1074 art. 1er let. d; FF 1975 I 937).
 [^10]: Nouvelle teneur selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
 [^11]: Nouvelle teneur adaptée par l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
 [^12]: Nouvelle référence selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
 [^13]: Nouvelle teneur selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
 [^14]: Nouvelle teneur selon le ch. I des Amendements de l’Assemblée de l’Organisation du 4 nov. 1993, en vigueur depuis le 7 nov. 2002 (RO 2004 3291).
 [^15]: Nouvelle teneur selon le ch. I des Amendements de l’Assemblée de l’Organisation du 4 nov. 1993, en vigueur depuis le 7 nov. 2002 (RO 2004 3291).
-[^16]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 15 nov. 1979, approuvée par l’Ass. féd. Le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1276, 1982 670; FF 1980 II 721).
+[^16]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 15 nov. 1979, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1276, 1982 670; FF 1980 II 721).
 [^17]: Nouvelle teneur selon le ch. I des Amendements de l’Assemblée de l’Organisation du 4 nov. 1993, en vigueur depuis le 7 nov. 2002 (RO 2004 3291).
 [^18]: Nouvelle teneur selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
-[^19]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd, le 9 déc. 1980 et en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
-[^20]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
+[^19]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd, le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
+[^20]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
 [^21]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977 approuvée par l’Ass. féd. le 9 dec.1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
 [^22]: Nouvelle référence selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
 [^23]: Nouvelle teneur selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
-[^24]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
-[^25]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd, le 24 sept. 1975 et en vigueur pour la Suisse depuis le 19 avril 1978 (RO 1978 365, 1977 1074 art.1er let.d; FF 1975 I 937).
-[^26]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
-[^27]: Mots introduits par le Résolution de l’Assemblé générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov.1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
-[^28]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
-[^29]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd. le 24 sept. 1975 et en vigueur pour la Suisse depuis le 1er avril 1978 (RO 1978 365, 1977 1074 art. 1er let. d; FF 1975 I 937).
-[^30]: Abrogé par la Résolution de l’Assemblée générale de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd. le 24 sept. 1975 (RO 1978 365, 1977 1074 art. 1er let. d; FF 1975 I 937). Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721) et selon le Résolution du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur paour la Suisse depuis le 10 nov. 1984, les anciens articles 32 à 42 deviennent les art. 31 à 41 et les références aux articles qui figurent dans le texte de la convention sont modifiées en conséquence (RO 1984 1268, 1982 670; FF 1980 II 721).
-[^31]: Introduit par la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
-[^32]: Mots introduits par le Résolution de l’Assemblé générale de l’OMCI du 17 nov. 1977 approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov.1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
-[^33]: Introduit par la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
-[^34]: Introduit par la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
+[^24]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
+[^25]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd, le 24 sept. 1975, en vigueur pour la Suisse depuis le 19 avr. 1978 (RO 1978 365, 1977 1074 art.1er let.d; FF 1975 I 937).
+[^26]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
+[^27]: Mots introduits par le Résolution de l’Assemblé générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
+[^28]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
+[^29]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd. le 24 sept. 1975, en vigueur pour la Suisse depuis le 1er avr. 1978 (RO 1978 365, 1977 1074 art. 1er let. d; FF 1975 I 937).
+[^30]: Abrogé par la Résolution de l’Assemblée générale de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd. le 24 sept. 1975 (RO 1978 365, 1977 1074 art. 1er let. d; FF 1975 I 937). Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721) et selon le Résolution du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur paour la Suisse depuis le 10 nov. 1984, les anciens articles 32 à 42 deviennent les art. 31 à 41 et les références aux articles qui figurent dans le texte de la convention sont modifiées en conséquence (RO 1984 1268, 1982 670; FF 1980 II 721).
+[^31]: Introduit par la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
+[^32]: Mots introduits par le Résolution de l’Assemblé générale de l’OMCI du 17 nov. 1977 approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
+[^33]: Introduit par la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
+[^34]: Introduit par la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
 [^35]: Introduite par les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
 [^36]: Anciennement Partie XI, art. 47 à 52 (RO 2025 438). Selon la Résolution de l’Assemblée générale du l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984, les parties VIII à XVII deviennent les parties XI à XX, les art. 33 à 63 deviennent les art. 47 à 77 et les références aux parties et aux articles qui figurent dans le texte de la convention sont modifiées en conséquence (RO 1984 1268, 1982 670; FF 1980 II 721).
 [^37]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 22 mai 1992 (RO 1982 671 670; FF 1980 II 721).
