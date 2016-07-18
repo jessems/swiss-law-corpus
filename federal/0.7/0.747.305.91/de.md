@@ -4,8 +4,8 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Abkommen vom 6. März 1948 zur Schaffung einer Internationalen Seeschifffahrts-Organisation (mit Anhängen)"
 lang: "de"
-version: "2014-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20140602/de/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20140602-de-xml.xml"
+version: "2016-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20160719/de/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20160719-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen zur Schaffung einer <br>Internationalen Seeschiffahrts-Organisation<sup
 
 Abgeschlossen in Genf am 6. März 1948 <br>Von der Bundesversammlung genehmigt am 6. Juni 1955[^2] <br>In Kraft getreten am 17. März 1958
 
-(Stand am 2. Juni 2014)
+(Stand am 19. Juli 2016)
 
 Die am vorliegenden Abkommen beteiligten Staaten
 
@@ -529,9 +529,9 @@ b. Die Vertreter der Mitglieder, einschliesslich der Stellvertreter und Experten
 
 Für die Anwendung der Bestimmungen des 1. und 2. Abschnitts dieses Anhanges passen sich die Mitgliedstaaten möglichst den Standardklauseln des allgemeinen Abkommens betreffend die Privilegien und Immunitäten der Spezialorganisationen an.
 
-Geltungsbereich am 2. Juni 2014
+## Geltungsbereich am 19. Juli 2016[^55]
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 17. März | 1958 | 17. März | 1958 |
 | Albanien | 24. Mai | 1993 | 24. Mai | 1993 |
@@ -561,7 +561,7 @@ Geltungsbereich am 2. Juni 2014
 | [tab]Macau <sup>b</sup> | 19. Dezember | 1999 | 19. Dezember | 1999 |
 | Cook-Inseln | 18. Juli | 2008 | 18. Juli | 2008 |
 | Costa Rica | 4. März | 1981 | 4. März | 1981 |
-| Côte d’Ivoire | 4. November | 1960 | 4. November | 1960 |
+| Côte d'Ivoire | 4. November | 1960 | 4. November | 1960 |
 | Dänemark<sup>*</sup> | 3. Juni | 1959 | 3. Juni | 1959 |
 | [tab]Färöer | 18. Dezember | 2002 | 18. Dezember | 2002 |
 | Deutschland | 7. Januar | 1959 U | 7. Januar | 1959 |
@@ -644,7 +644,7 @@ Geltungsbereich am 2. Juni 2014
 | Neuseeland | 9. November | 1960 | 9. November | 1960 |
 | Nicaragua | 17. März | 1982 | 17. März | 1982 |
 | Niederlande | 31. März | 1949 | 17. März | 1958 |
-| [tab]Aruba<sup>c</sup> | 1. Januar | 1986 | 1. Januar | 1986 |
+| [tab]Aruba <sup>c</sup> | 1. Januar | 1986 | 1. Januar | 1986 |
 | Curaçao | 3. Oktober | 1949 | 17. März | 1958 |
 | Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 3. Oktober | 1949 | 17. März | 1958 |
 | Sint Maarten | 3. Oktober | 1949 | 17. März | 1958 |
@@ -664,6 +664,7 @@ Geltungsbereich am 2. Juni 2014
 | Rumänien | 28. April | 1965 | 28. April | 1965 |
 | Russland | 24. Dezember | 1958 | 24. Dezember | 1958 |
 | Salomoninseln | 27. Juni | 1988 | 27. Juni | 1988 |
+| Sambia | 2. Oktober | 2014 | 2. Oktober | 2014 |
 | Samoa | 25. Oktober | 1996 | 25. Oktober | 1996 |
 | San Marino | 12. März | 2002 | 12. März | 2002 |
 | São Tomé und Príncipe | 9. Juli | 1990 | 9. Juli | 1990 |
@@ -680,7 +681,7 @@ Geltungsbereich am 2. Juni 2014
 | Slowenien | 10. Februar | 1993 | 10. Februar | 1993 |
 | Somalia | 4. April | 1978 | 4. April | 1978 |
 | Spanien<sup>*</sup> | 23. Januar | 1962 | 23. Januar | 1962 |
-| Sri Lanka | 6. April | 1972 | 6. April | 1972 |
+| Sri Lanka<sup>*</sup> | 6. April | 1972 | 6. April | 1972 |
 | St. Kitts und Nevis | 8. Oktober | 2001 | 8. Oktober | 2001 |
 | St. Lucia | 10. April | 1980 | 10. April | 1980 |
 | St. Vincent und die Grenadinen | 29. April | 1981 | 29. April | 1981 |
@@ -708,112 +709,15 @@ Geltungsbereich am 2. Juni 2014
 | Vereinigte Arabische Emirate | 4. März | 1980 | 4. März | 1980 |
 | Vereinigte Staaten<sup>*</sup> | 17. August | 1950 | 17. März | 1958 |
 | Vereinigtes Königreich | 14. Februar | 1949 | 17. März | 1958 |
-| Vietnam | 12. Juni | 1984 | 12. Juni | 1984 |
+| Vietnam<sup>*</sup> | 12. Juni | 1984 | 12. Juni | 1984 |
 | Zypern | 21. November | 1973 | 21. November | 1973 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 7. Juni 1967 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 19. Dezember 1984 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 2. Februar 1990 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. April 1987 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs. |  |  |  |  |
 
-* Vorbehalte und Erklärungen siehe hiernach.
+# Vorbehalte und Erklärungen
 
-<sup>a</sup> Vom 7. Juni 1967 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 19. Dezember 1984 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-
-<sup>b</sup> Vom 2. Februar 1990 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. April 1987 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
-
-<sup>c</sup> Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs.
-
-Vorbehalte und Erklärungen
-
-Dänemark
-
-Die dänische Regierung unterstützt das während der ersten Versammlung der Organisation im Januar 1959 angenommene Arbeitsprogramm und ist der Auffassung, dass die Organisation ihren Beitrag zur Entwicklung der Schiffahrt und des Seehandels in der ganzen Welt auf dem Gebiet der technischen und nautischen Fragen leisten kann.
-
-Sollte die Organisation ihre Tätigkeit auf Angelegenheiten rein kommerzieller oder wirtschaftlicher Art ausdehnen, so könnte eine Lage eintreten, in welcher die dänische Regierung erwägen müsste, die Bestimmungen des Artikels 59 des Übereinkommens über den Austritt in Anspruch zu nehmen.
-
-Ecuador
-
-Die Regierung von Ecuador erklärt, dass Schutzmassnahmen, die im Interesse seiner nationalen Handelsmarine und der grosskolumbianischen Handelsflotte (Flota Mercante Grancolombiana) getroffen werden, deren Schiffe wegen der Beteiligung der Regierung von Ecuador an dieser Flotte als ekuadorianisch gelten, ausschliesslich dazu bestimmt sind, die Entwicklung der nationalen Handelsmarine und der grosskolumbianischen Handelsflotte zu fördern und dass diese Schutzmassnahmen mit den in Artikel 1b des Übereinkommens bezeichneten Zielen der Zwischenstaatlichen Beratenden Seeschiffahrts-Organisation in Einklang stehen. Alle von der Organisation angenommenen diesbezüglichen Empfehlungen werden daher von der Regierung von Ecuador überprüft werden.
-
-Finnland
-
-Gleiche Erklärung wie Dänemark.
-
-Griechenland
-
-Gleiche Erklärung wie Dänemark.
-
-Indien
-
-Bei der Annahme des Übereinkommens über die Zwischenstaatliche Beratende Seeschiffahrts-Organisation erklärt die indische Regierung, dass alle Massnahmen, die sie getroffen hat oder treffen wird, um ihre einheimische Schiffahrt und ihre Schiffahrtsindustrien zu fördern oder zu unterstützen (z. B. die Anleihefinanzierung einheimischer Schiffahrtsgesellschaften zu angemessenen oder begünstigten Zinssätzen oder die Zuteilung von Schiffsfrachten, die der Regierung gehören oder ihrer Kontrolle unterstehen, an einheimische Schiffe oder die Reservierung des Küstenhandels für die einheimische Schiffahrt), und alle anderen Massnahmen, welche die indische Regierung ausschliesslich zur Förderung der Entwicklung ihrer nationalen Schiffahrt trifft, mit den Zielen der Zwischenstaatlichen Beratenden Seeschiffahrts-Organisation im Sinne des Artikels 1b des Übereinkommens in Einklang stehen. Alle von der Organisation angenommenen diesbezüglichen Empfehlungen werden daher von der indischen Regierung überprüft werden. Die indische Regierung erklärt ferner ausdrücklich, dass die Annahme des genannten Übereinkommens weder jetzt noch künftig eine Änderung der in den Hoheitsgebieten der Republik Indien geltenden einschlägigen Rechtsvorschriften bewirkt.
-
-Indonesien
-
-Bei der Annahme des Übereinkommens erklärt die Regierung der Republik Indonesien, dass die Organisation ihren Beitrag zur Entwicklung der Schiffahrt und des Seehandels in der ganzen Welt auf dem Gebiet der technischen und nautischen Angelegenheiten leisten kann.
-
-In Angelegenheiten rein kommerzieller oder wirtschaftlicher Art ist die Regierung der Auffassung, dass die Unterstützung und Förderung ihrer einheimischen Schifffahrtsindustrien zur Entwicklung ihres Binnen- und Aussenhandels und für Sicherheitszwecke mit den Zielen der Organisation im Sinne des Artikels 1*b* des Übereinkommens in Einklang stehen.
-
-Die Annahme bewirkt daher keine Änderung der in der Republik Indonesien geltenden Rechtsvorschriften, und jede von der Organisation angenommene diesbezügliche Empfehlung unterliegt der Überprüfung durch die Regierung der Republik Indonesien.
-
-Irak
-
-Die Republik Irak erklärt hiermit, dass Artikel 1 Buchstabe b des Abkommens nicht im Widerspruch zu Massnahmen steht, die sie zur Förderung und Unterstützung der einheimischen Reedereien trifft, z. B. Gewährung finanzieller Darlehen, Beförderung bestimmter Güter auf Frachtschiffen, die ihre Flagge führen, und Übertragung der Küstenschiffahrt auf einheimische Handelsschiffe, sowie zu allen sonstigen Massnahmen zur Entwicklung und Vergrösserung der einheimischen Flotte oder der einheimischen Schiffahrt.
-
-Island
-
-... Island wird seine Ratifikation erneut überprüfen, wenn in der Folge beschlossen werden sollte, die Zuständigkeit von IMCO so zu erweitern, dass diese sich auch mit Fragen rein finanzieller und kommerzieller Art zu befassen hätte.
-
-... Island legt grossen Nachdruck auf die wirkliche Tragweite von Artikel 59 des Übereinkommens betreffend den Austritt.
-
-Kambodscha
-
-Bei der Annahme des Übereinkommens über die Zwischenstaatliche Beratende Seeschiffahrts-Organisation erklärt die Königliche Regierung von Kambodscha, dass die Massnahmen, die sie getroffen hat oder treffen wird, um ihre einheimische Schiffahrt und ihre Schiffahrtsindustrien zu fördern oder zu unterstützen (z. B. Anleihenfinanzierung einheimischer Schiffahrtsgesellschaften zu angemessenen oder begünstigten Zinssätzen oder die Zuteilung von Schiffsfrachten, die der Königlichen Regierung gehören oder ihrer Kontrolle unterstehen, an kambodschanische Schiffe oder die Reservierung des Küstenhandels für die einheimische Schiffahrt), und alle anderen Massnahmen, die sie etwa zur Förderung der Entwicklung ihrer nationalen Schiffahrt treffen wird, mit den Zielen der Zwischenstaatlichen Beratenden Seeschiffahrts-Organisation im Sinne des Artikel 1b des Übereinkommens in Einklang stehen.
-
-Die Königliche Regierung wird deshalb alle von der Organisation angenommenen diesbezüglichen Empfehlungen überprüfen, ehe sie sie durchführt.
-
-Die Königliche Regierung erklärt ferner, dass ihre Annahme des genannten Übereinkommens weder jetzt noch künftig eine Änderung der im Hoheitsgebiet des Königreichs Kambodscha geltenden Rechtsvorschriften bewirkt.
-
-Kuba
-
-Bei der Annahme des Übereinkommens über die Zwischenstaatliche Beratende Seeschiffahrts-Organisation erklärt die Revolutionsregierung der Republik Kuba, dass ihre gegenwärtigen Rechtsvorschriften, die gebührend auf die Förderung und Entwicklung ihrer Handelsmarine ausgerichtet sind, mit den in Artikel 1 Buchstabe b des Übereinkommens bezeichneten allgemeinen Zielen der Zwischenstaatlichen Beratenden Seeschiffahrts-Organisation übereinstimmen. Daher werden alle etwa von der Organisation angenommenen einschlägigen Empfehlungen von der Regierung Kubas unter Berücksichtigung ihrer diesbezüglichen staatlichen Politik überprüft werden, und die Regierung Kubas wird diesen Vertrag weder zur Zeit der Annahme noch künftig für sich als verbindlich anerkennen, wenn diese Empfehlungen ihrem innerstaatlichen positiven Recht zuwiderlaufen.
-
-Malaysia
-
-Mit der Annahme des Übereinkommens über die Zwischenstaatliche Beratende Seeschiffahrts-Organisation erklärt die malaysische Regierung, dass alle Mass-nahmen, die sie gegebenenfalls trifft, um ihre einheimische Schiffahrt und verladende Wirtschaft zu fördern oder zu unterstützen (wie etwa Finanzierung der Anleihen einheimischer Reedereien zu angemessenen oder sogar Vorzugs-Zinssätzen oder die Zuweisung malaysischen Frachtguts an Schiffe, die der malaysischen Regierung gehören oder von ihr kontrolliert werden, oder die ausschliessliche Überlassung der Küstenschiffahrt an malaysische Schiffe) sowie sonstige Massnahmen, welche sie zur Entwicklungsförderung ihrer einheimische Schiffahrt trifft, mit den Zielen der Zwischenstaatlichen Beratenden Seeschiffahrts-Organisation im Sinne des Artikels 1b des Übereinkommens in Einklang stehen. Alle von der Organisation angenommenen diesbezüglichen Empfehlungen werden daher von der malaysischen Regierung überprüft werden. Die malaysische Regierung erklärt ferner ausdrücklich, dass die Annahme des genannten Übereinkommens weder jetzt noch künftig eine Änderung der in Malaysia geltenden einschlägigen Rechtsvorschriften bewirkt.
-
-Marokko
-
-Beim Beitritt zu der Organisation legt die Regierung des Königreichs Marokko Wert darauf zu erklären, dass sie die Möglichkeit einer Ausweitung des Tätigkeitsbereichs der Organisation über das rein technische und nautische Gebiet hinaus auf wirtschaftliche und kommerzielle Angelegenheiten gemäss Artikel 1 Buchstaben b und c des Übereinkommens über die Zwischenstaatliche Beratende Seeschiffahrts-Organisation zurückweist. Sollte eine derartige Ausweitung des Tätigkeitsbereichs der Organisation erfolgen, so behält sich die Regierung des Königreichs Marokko vor, ihre Haltung unter Berücksichtigung der so entstandenen Lage zu überprüfen; insbesondere könnte sie sich dann veranlasst sehen, sich auf Artikel 59 des Übereinkommens über den Austritt von Mitgliedern aus der Organisation zu berufen.
-
-Mexiko
-
-Die Regierung der Vereinigten Mexikanischen Staaten ist bei der Annahme des Übereinkommens über die Zwischenstaatliche Beratende Seeschiffahrts-Organisation der Auffassung, dass die Bestimmungen dieses Übereinkommens kein Änderung innerstaatlicher Rechtsvorschriften über einschränkende Geschäftsgebaren bezwecken, und erklärt ausdrücklich, dass ihre Annahme der genannten internationale Übereinkunft weder jetzt noch künftig eine Änderung in der Anwendung der Gesetze gegen Monopole im Hoheitsgebiet der Republik Mexiko bewirkt.
-
-Norwegen
-
-Gleiche Erklärung wie Dänemark.
-
-Polen
-
-Bei der Annahme des am 6. März 1948 in Genf unterzeichneten Übereinkommens über die Zwischenstaatliche Beratende Seeschiffahrts-Organisation erklärt die Regierung der Polnischen Volksrepublik, dass sie das von der Versammlung während ihrer ersten Tagung im Januar 1959 genehmigte Arbeitsprogramm der Organisation unterstützt.
-
-Die Regierung der Polnischen Volksrepublik ist der Auffassung, dass die Organisation ihren Beitrag zur Entwicklung der Schiffahrt und des Seehandels in der ganzen Welt auf dem Gebiet der technischen und nautischen Angelegenheiten zu leisten hat.
-
-Schweden
-
-Gleiche Erklärung wie Dänemark.
-
-Schweiz
+**Schweiz**
 
 Bei Anlass der Hinterlegung ihrer Ratifikationsurkunde in bezug auf das Abkommen zur Schaffung der Intergouvernementalen Beratenden Seeschiffahrts-Organisation (IMCO) bringt die Schweiz in allgemeiner Hinsicht den Vorbehalt an, dass ihre Mitarbeit an der IMCO, insbesondere was die Beziehungen dieser Organisation zur Organisation der Vereinten Nationen anbelangt, nicht über den Rahmen hinausgehen kann, der von ihrer Stellung als immerwährend neutraler Staat vorgezeichnet ist. Im Sinne dieses allgemeinen Vorbehalts bringt sie im speziellen ihre Reserve gegenüber dem Wortlaut des Artikels VI zu Ausdruck, wie er gegenwärtig in der im Entwurf vorliegenden Vereinbarung zwischen der IMCO und der UNO enthalten ist, oder gegenüber jeder ähnlichen Bestimmung, welche die erwähnte Bestimmung in der genannten oder einer andern Vereinbarung ersetzen oder ergänzen könnte.
-
-Spanien
-
-Spanien erklärt, dass die Zwischenstaatliche Beratende Seeschiffahrts-Organisation ihre Tätigkeit nicht auf wirtschaftliche und kommerzielle Fragen ausdehnen kann, sondern sich auf Fragen technischer Art beschränken muss.
-
-Türkei
-
-Die Annahme hat keinerlei Wirkung auf die Vorschriften der türkischen Kabotage- und Monopolgesetze.
-
-Vereinigte Staaten
-
-Davon ausgehend, dass die Bestimmungen des Übereinkommens über die Zwischenstaatliche Beratende Seeschiffahrts-Organisation keine Änderung innerstaatlicher Rechtsvorschriften über einschränkende Geschäftsgebaren bezwecken, wird hiermit erklärt, dass die Ratifizierung dieses Übereinkommens durch die Regierung der Vereinigten Staaten von Amerika weder jetzt noch künftig eine Änderung in der Anwendung der Antitrustgesetze der Vereinigten Staaten von Amerika bewirkt.
 
 [^1]: Fassung gemäss Resolution der Generalversammlung der IMCO vom 14. Nov. 1975, von der BVers genehmigt am 9. Dez. 1980, in Kraft getreten für die Schweiz am 22. Mai 1982 (AS 1982 671 670; BBl 1980 II 709).
 [^2]: AS 1958 981
@@ -869,3 +773,4 @@ Davon ausgehend, dass die Bestimmungen des Übereinkommens über die Zwischensta
 [^52]: Verweis gemäss Änderung der Generalversammlung der IMCO vom 7. Nov. 1991, in Kraft getreten für die Schweiz am 7. Dez. 2008 (AS 2025 438).
 [^53]: Verweis gemäss Änderung der Generalversammlung der IMCO vom 7. Nov. 1991, in Kraft getreten für die Schweiz am 7. Dez. 2008 (AS 2025 438).
 [^54]: Verweis gemäss Änderung der Generalversammlung der IMCO vom 7. Nov. 1991, in Kraft getreten für die Schweiz am 7. Dez. 2008 (AS 2025 438).
+[^55]: AS 1976 1853; 1978 364; 1980 1661; 1982 1550; 1984 270, 1268; 1987 1147, 1174; 1989 404; 1990 1700; 2003 3537; 2004 3291; 2007 4407; 2014 1425; 2016 2859. Eine aktualisierte Fassung des Geltungsbereichs ist auf der Publikationsplattform des Bundesrechts «Fedlex» unter folgender Adresse veröffentlicht: www.fedlex.admin.ch/de/treaty .
