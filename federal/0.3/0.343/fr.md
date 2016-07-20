@@ -4,8 +4,8 @@ sr: "0.343"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/761_761_761"
 title: "Convention du 21 mars 1983 sur le transfèrement des personnes condamnées"
 lang: "fr"
-version: "2010-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20100719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20100719-fr-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20160721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20160721-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,10 +20,11 @@ Approuvée par l’Assemblée fédérale le 18 juin 19871
 Instrument de ratification déposé par la Suisse le 15 janvier 1988
 Entrée en vigueur pour la Suisse le 1er mai 1988
 
-(Etat le 19 juillet 2010)
+(Etat le 21 juillet 2016)
 
-Les Etats membres du Conseil de l’Europe et les autres Etats, signataires
-de la présente Convention,
+Les Etats membres du Conseil de l’Europe
+et
+les autres Etats, signataires de la présente Convention,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres;
 désireux de développer davantage la coopération internationale en matière pénale;
@@ -35,6 +36,7 @@ leur milieu social d’origine;
 considérant que le meilleur moyen d’y parvenir est de les transférer vers leur propre
 pays,
 sont convenus de ce qui suit:
+
 Art. 1
 
 Définitions
@@ -129,7 +131,7 @@ fins de la présente Convention.
 
 2
 
-Transfèrement des personnes condamnées – conv.
+Transfèrement des personnes condamnées. Conv.
 
 Art. 4
 
@@ -210,8 +212,7 @@ une copie certifiée conforme du jugement et des dispositions légales appliqué
 
 b.
 
-l’indication de la durée de la condamnation déjà subie, y compris des renseignements sur toute détention provisoire, remise de peine ou autre acte
-concernant l’exécution de la condamnation;
+l’indication de la durée de la condamnation déjà subie, y compris des renseignements sur toute détention provisoire, remise de peine ou autre acte concernant l’exécution de la condamnation;
 
 c.
 
@@ -256,23 +257,21 @@ Conséquences du transfèrement pour l’Etat d’exécution
 
 a.
 
-soit poursuivre l’exécution de la condamnation immédiatement ou sur la base d’une décision judiciaire ou administrative, dans les conditions énoncées
-à l’art. 10;
+soit poursuivre l’exécution de la condamnation immédiatement ou sur la
+base d’une décision judiciaire ou administrative, dans les conditions énoncées à l’art. 10;
 
 b.
 
 soit convertir la condamnation, par une procédure judiciaire ou administrative, en une décision de cet Etat, substituant ainsi à la sanction infligée dans
 
-Transfèrement des personnes condamnées – conv.
+Transfèrement des personnes condamnées. Conv.
 
 0.343
 
 l’Etat de condamnation une sanction prévue par la législation de l’Etat
 d’exécution pour la même infraction, dans les conditions énoncées à
 l’art. 11.
-2. L’Etat d’exécution doit, si la demande lui en est faite, indiquer à l’Etat de
-condamnation, avant le transfèrement de la personne condamnée, laquelle de ces
-procédures il suivra.
+2. L’Etat d’exécution doit, si la demande lui en est faite, indiquer à l’Etat de condamnation, avant le transfèrement de la personne condamnée, laquelle de ces procédures il suivra.
 3. L’exécution de la condamnation est régie par la loi de l’Etat d’exécution et cet
 Etat est seul compétent pour prendre toutes les décisions appropriées.
 4. Tout Etat dont le droit interne empêche de faire usage de l’une des procédures
@@ -390,7 +389,7 @@ mentionnées aux dispositions de l’art. 5.2 et 3.
 transfèrement vers ou à partir de son territoire.
 6
 
-Transfèrement des personnes condamnées – conv.
+Transfèrement des personnes condamnées. Conv.
 
 0.343
 
@@ -487,7 +486,7 @@ soit avant soit après son entrée en vigueur.
 
 RS 0.192.030
 
-Transfèrement des personnes condamnées – conv.
+Transfèrement des personnes condamnées. Conv.
 
 Art. 22
 
@@ -533,9 +532,7 @@ Art. 25
 
 Notification
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
-Conseil de l’Europe, aux Etats non membres qui ont participé à l’élaboration de la
-présente Convention ainsi qu’à tout Etat ayant adhéré à celle-ci:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, aux Etats non membres qui ont participé à l’élaboration de la présente Convention ainsi qu’à tout Etat ayant adhéré à celle-ci:
 a.
 
 toute signature;
@@ -574,9 +571,9 @@ Etat invité à adhérer à celle-ci.
 
 0.343
 
-Transfèrement des personnes condamnées – conv.
+Transfèrement des personnes condamnées. Conv.
 
-Champ d’application le 19 juillet 20103
+Champ d’application le 21 juillet 20163
 Etats parties
 
 Ratification
@@ -619,6 +616,8 @@ Italie*
 Japon*
 Lettonie*
 Liechtenstein*
+Lituanie*
+Luxembourg*
 
 4 avril
 31 octobre
@@ -657,6 +656,8 @@ Liechtenstein*
 17 février
 2 mai
 14 janvier
+24 mai
+9 octobre
 
 3
 
@@ -699,6 +700,8 @@ Entrée en vigueur
 2003 A
 1997
 1998
+1996
+1987
 
 1er août
 1er février
@@ -737,6 +740,8 @@ Entrée en vigueur
 1er juin
 1er septembre
 1er mai
+1er septembre
+1er février
 
 2000
 1992
@@ -775,10 +780,12 @@ Entrée en vigueur
 2003
 1997
 1998
+1996
+1988
 
-RO 1988 771 2074, 1990 1068, 1991 945, 2004 4305, 2007 1373 et 2010 3455.
+RO 1988 771 2074, 1990 1068, 1991 945, 2004 4305, 2007 1373, 2010 3455, 2016 2851.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 11
 
@@ -791,10 +798,6 @@ Exécution des peines
 Ratification
 Adhésion (A)
 
-Lituanie*
-24 mai
-Luxembourg*
-9 octobre
 Macédoine
 28 juillet
 Malte*
@@ -805,6 +808,8 @@ Mexique*
 13 juillet
 Moldova*
 12 mai
+Mongolie*
+7 avril
 Monténégro
 6 juin
 Norvège*
@@ -813,15 +818,20 @@ Panama*
 5 juillet
 Pays-Bas*
 30 septembre
-Antilles néerlandaises*
+Aruba
 28 février
-Aruba*
+Curaçao
+28 février
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+28 février
+Sint Maarten
 28 février
 Pologne*
 8 novembre
 Portugal*
 28 juin
-République tchèquea
+République tchèque a
 15 avril
 Roumanie*
 23 août
@@ -873,22 +883,49 @@ Tonga
 3 juillet
 Trinité-et-Tobago
 22 mars
-
 12
 
 Entrée en vigueur
 
-1996
-1987
 1999
 1991
 2004 A
 2007 A
 2004
+2016 A
 2006 S
 1992
 1999 A
 1987
+1996
+1996
+
+1er novembre
+1er juillet
+1er octobre
+1er novembre
+1er septembre
+1er août
+6 juin
+1er avril
+1er novembre
+1er janvier
+1er juin
+1er juin
+
+1999
+1991
+2004
+2007
+2004
+2016
+2006
+1993
+1999
+1988
+1996
+1996
+
 1996
 1996
 1994
@@ -904,17 +941,6 @@ Entrée en vigueur
 1987
 1987
 
-1er septembre
-1er février
-1er novembre
-1er juillet
-1er octobre
-1er novembre
-1er septembre
-6 juin
-1er avril
-1er novembre
-1er janvier
 1er juin
 1er juin
 1er mars
@@ -930,17 +956,6 @@ Entrée en vigueur
 1er mai
 1er mai
 
-1996
-1988
-1999
-1991
-2004
-2007
-2004
-2006
-1993
-1999
-1988
 1996
 1996
 1995
@@ -1009,7 +1024,7 @@ Entrée en vigueur
 
 0.343
 
-Transfèrement des personnes condamnées – conv.
+Transfèrement des personnes condamnées. Conv.
 
 Etats parties
 
@@ -1019,7 +1034,7 @@ Adhésion (A)
 Entrée en vigueur
 
 Turquie*
-Ukraine
+Ukraine*
 Venezuela
 
 3 septembre 1987
@@ -1031,22 +1046,17 @@ Venezuela
 1er janvier
 1er octobre
 
-*
-**
-
-a
-
 1988
 1996
 2003
 
-Réserves et déclarations.
-Ojections.
+* Réserves et déclarations.
+** Ojections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-Date du dépôt de l’instrument de ratification par la Tchécoslovaquie.
+site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Date du dépôt de l’instrument de ratification par la Tchécoslovaquie.
 
 Réserves et déclarations
 Suisse4
@@ -1069,13 +1079,14 @@ d. Art. 7, par. 1
 La Suisse considère que le consentement au transfèrement est irrévocable dès le
 moment où, en raison de l’accord des Etats concernés, l’Office fédéral de la justice a
 statué sur le transfèrement;
+
 4
 5
 
 Art. 1 al. 2 de l’AF du 18 juin 1987 (RO 1988 759).
 La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
-modification dans tout le présent texte.
+17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette
+mod. dans tout le texte.
 
 13
 
