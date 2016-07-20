@@ -4,8 +4,8 @@ sr: "0.172.030.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207"
 title: "Convenzione europea del 7 giugno 1968 sulla soppressione della legalizzazione di atti compilati dagli agenti diplomatici o consolari"
 lang: "it"
-version: "2013-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20130530/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20130530-it-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20160721/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20160721-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 18 marzo 19702
 Istrumento di ratificazione depositato dalla Svizzera il 19 agosto 1970
 Entrata in vigore per la Svizzera il 20 novembre 1970
 
-(Stato 30 maggio 2013)
+(Stato 21 luglio 2016)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 considerando che il Consiglio d’Europa persegue lo scopo di consolidare i vincoli tra
@@ -30,8 +30,9 @@ considerando che le relazioni tra gli Stati membri, come anche tra i loro agenti
 diplomatici. o consolari, sono vieppiù fondati sulla reciproca fiducia;
 considerando che la soppressione della legalizzazione tende a corroborare i vincoli
 tra gli Stati membri, consentendo l’utilizzazione di documenti esteri alla stessa stregua di quelli emananti dalle autorità nazionali;
-convinti della necessità di sopprimere l’esigenza della legalizzazione degli atti compilati dai loro agenti diplomatici o consolari;
+convinti della necessità di sopprimere l’esigenza della legalizzazione degli atti compilati dai loro agenti diplomatici o consolari,
 hanno convenuto quanto segue:
+
 Art. 1
 La legalizzazione, giusta la presente Convenzione, copre soltanto la formalità intesa
 ad attestare la veridicità della firma apposta ad un atto, la qualità in cui ha agito il
@@ -45,8 +46,7 @@ dagli agenti diplomatici o consolari di una Parte Contraente, esercitanti le lor
 Convenzione.
 RU 1970 1207; FF 1969 II 207
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
-della presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 18 mar. 1970 (RU 1970 1205).
 
@@ -54,7 +54,7 @@ Art. 1 cpv. 1 del DF del 18 mar. 1970 (RU 1970 1205).
 
 0.172.030.3
 
-Legalizzazioni
+Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
 
 2. Essa si applica parimente alle dichiarazioni ufficiali, come menzioni di registrazioni, visti per una data e certificati di firma, apposti dagli agenti diplomatici e
 consolari su atti diversi da quelli di cui al paragrafo precedente.
@@ -88,7 +88,8 @@ giorno del deposito.
 
 2
 
-Abolizione per gli atti di agenti diplomatici o consolari
+Soppressione della legalizzazione di atti compilati dagli agenti diplomatici
+o consolari. Conv. europea
 
 0.172.030.3
 
@@ -116,34 +117,34 @@ Consiglio e a qualsiasi Stato che ha aderito alla presente Convenzione:
 (c) qualsiasi data d’entrata in vigore della presente Convenzione;
 (d) qualsiasi dichiarazione ricevuta in applicazione delle disposizioni dell’articolo 8;
 (e) qualsiasi notificazione ricevuta in applicazione delle disposizioni dell’articolo 9 e la data in cui avrà effetto la disdetta.
-
+In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
+Fatto a Londra, il 7 giugno 1968, nelle lingue francese e inglese, i due testi facendo
+ugualmente fede, in un solo esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale del Consiglio d’Europa ne comunicherà una
 3
 
 0.172.030.3
 
-Legalizzazioni
+Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
 
-In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
-Fatto a Londra, il 7 giugno 1968, nelle lingue francese e inglese, i due testi facendo
-ugualmente fede, in un solo esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale del Consiglio d’Europa ne comunicherà una
 copia certificata conforme a ciascuno degli Stati che hanno firmato la presente Convenzione o vi hanno aderito.
 (Seguono le firme)
 
 4
 
+Soppressione della legalizzazione di atti compilati dagli agenti diplomatici
+o consolari. Conv. europea
+
 0.172.030.3
 
-Abolizione per gli atti di agenti diplomatici o consolari
-
-Campo d’applicazione il 30 maggio 20133
+Campo d’applicazione il 21 luglio 20163
 Stati partecipanti
 
 Ratifica
+Accettazione (a)
 Adesione (A)
 
-Entrata in vigore
-
 Austria
+Belgio
 Ceca, Repubblica
 Cipro
 Estonia
@@ -175,6 +176,7 @@ Svizzera
 Turchia
 
 9 aprile
+14 marzo
 24 giugno
 16 aprile
 16 marzo
@@ -192,10 +194,11 @@ Turchia
 9 luglio
 
 1973
+2016
 1998
 1969
 2011
-1970 A
+1970 a
 1971
 1979
 1998
@@ -209,6 +212,7 @@ Turchia
 1970
 
 10 luglio
+15 giugno
 25 settembre
 14 agosto
 17 giugno
@@ -226,6 +230,7 @@ Turchia
 10 ottobre
 
 1973
+2016
 1998
 1970
 2011
@@ -262,7 +267,7 @@ Turchia
 1982
 1969
 1971
-1969 A
+1969
 1971
 2012
 1982
@@ -298,17 +303,20 @@ Turchia
 1970
 1987
 
-* Riserve e dichiarazioni.
+*
 
+3
+
+Entrata in vigore
+
+Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet del Consiglio d'Europa: http://conventions.coe.int
 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
 Sezione Trattati internazionali, 3003 Berna.
 
-3
-
-RU 1976 1495, 1979 2106, 1982 2073, 1983 1174, 1988 569, 2001 466, 2006 2017 e
-2013 1583.
+RU 1976 1495, 1979 2106, 1982 2073, 1983 1174, 1988 569, 2001 466, 2006 2017, 2013
+1583, 2016 2741.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -318,4 +326,4 @@ DFAE (www.dfae.admin.ch/trattati).
 
 6
 
-Legalizzazioni
+Legalizzazioni. Responsabilità dello Stato. Appalti pubblici

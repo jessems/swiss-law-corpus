@@ -4,8 +4,8 @@ sr: "0.172.030.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207"
 title: "Europäisches Übereinkommen vom 7. Juni 1968 zur Befreiung der von diplomatischen oder konsularischen Vertretern errichteten Urkunden von der Beglaubigung"
 lang: "de"
-version: "2013-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20130530/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20130530-de-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20160721/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20160721-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 19702
 Schweizerische Ratifikationsurkunde hinterlegt am 19. August 1970
 In Kraft getreten für die Schweiz am 20. November 1970
 
-(Stand am 30. Mai 2013)
+(Stand am 21. Juli 2016)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnet
 haben,
@@ -34,6 +34,7 @@ Bande zwischen den Mitgliedstaaten zu stärken, indem sie es ermöglicht, auslä
 in der Überzeugung, dass es notwendig ist, Urkunden, die von ihren diplomatischen
 oder konsularischen Vertretern errichtet werden, von der Beglaubigung zu befreien,
 haben folgendes vereinbart:
+
 Art. 1
 Unter Beglaubigung im Sinne dieses Übereinkommens ist nur die Formalität zu verstehen, die dazu bestimmt ist, die Echtheit der Unterschrift auf einer Urkunde, die
 Eigenschaft, in welcher der Unterzeichner der Urkunde gehandelt hat, und gegebenenfalls die Echtheit des Siegels oder Stempels, mit dem die Urkunde versehen ist, zu
@@ -41,19 +42,18 @@ bestätigen.
 Art. 2
 1. Dieses Übereinkommen ist auf Urkunden anzuwenden, die von den diplomatischen oder konsularischen Vertretern einer Vertragspartei in ihrer amtlichen Eigenschaft und in Wahrnehmung ihrer Aufgaben im Hoheitsgebiet irgendeines Staates
 errichtet worden sind und die vorgelegt werden sollen:
-
 AS 1970 1211; BBl 1969 II 821
-1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden
 Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 des BB vom 18. März 1970 (AS 1970 1209)
+1
 
 1
 
 0.172.030.3
 
-Beglaubigung
+Beglaubigung. Staatshaftung. Öffentliches Beschaffungswesen
 
 (a) im Hoheitsgebiet einer anderen Vertragspartei oder
 (b) vor diplomatischen oder konsularischen Vertretern einer anderen Vertragspartei, die ihre Aufgaben im Hoheitsgebiet eines Staates wahrnehmen, der
@@ -85,8 +85,8 @@ annimmt, tritt es drei Monate nach Hinterlegung seiner Ratifikations- oder Annah
 
 2
 
-Befreiung der von diplomatischen und konsularischen Vertretern
-errichteten Urkunden
+Befreiung der von diplomatischen oder konsularischen Vertretern
+errichteten Urkunden von der Beglaubigung. Europäisches Übereink.
 
 0.172.030.3
 
@@ -121,7 +121,7 @@ die Kündigung wirksam wird.
 
 0.172.030.3
 
-Beglaubigung
+Beglaubigung. Staatshaftung. Öffentliches Beschaffungswesen
 
 Zu Urkund dessen haben die hiezu gehörig befugten Unterzeichneten dieses Übereinkommens unterzeichnet.
 Geschehen zu London am 7. Juni 1968, in englischer und französischer Sprache,
@@ -134,10 +134,10 @@ die im Archiv des Europarates hinterlegt wird. Der Generalsekretär des Europara
 
 0.172.030.3
 
-Befreiung der von diplomatischen und konsularischen Vertretern
-errichteten Urkunden
+Befreiung der von diplomatischen oder konsularischen Vertretern
+errichteten Urkunden von der Beglaubigung. Europäisches Übereink.
 
-Geltungsbereich am 30. Mai 20133
+Geltungsbereich am 21. Juli 20163
 Vertragsstaaten
 
 Ratifikation
@@ -146,6 +146,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Belgien
 Deutschland*
 Estland
 Frankreich
@@ -177,6 +178,8 @@ Insel Man
 Jersey
 Zypern
 
+14. März
+2016
 18. Juni
 1971
 16. März
@@ -199,6 +202,8 @@ Zypern
 9. Juli
 1970
 
+15. Juni
+2016
 19. September 1971
 17. Juni
 2011
@@ -279,9 +284,7 @@ Zypern
 14. August
 1970
 
-*
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden weder in der AS noch der SR veröffentlicht. Die
 französischen und englischen Texte können auf der Internetseite des Europarates:
 http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
@@ -289,8 +292,9 @@ Staatsverträge, 3003 Bern, bezogen werden.
 
 3
 
-AS 1976 1495, 1979 2106, 1982 2073, 1983 1174, 1988 569, 2001 466, 2006 2017 und
-2013 1583. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1976 1495, 1979 2106, 1982 2073, 1983 1174, 1988 569, 2001 466, 2006 2017,
+2013 1583 und 2016 2741. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -298,4 +302,4 @@ AS 1976 1495, 1979 2106, 1982 2073, 1983 1174, 1988 569, 2001 466, 2006 2017 und
 
 6
 
-Beglaubigung
+Beglaubigung. Staatshaftung. Öffentliches Beschaffungswesen

@@ -4,8 +4,8 @@ sr: "0.172.030.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207"
 title: "Convention européenne du 7 juin 1968 relative à la suppression de la légalisation des actes établis par les agents diplomatiques ou consulaires"
 lang: "fr"
-version: "2013-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20130530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20130530-fr-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20160721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20160721-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,14 @@ Texte original
 0.172.030.3
 
 Convention européenne
-relative à la suppression de la légalisation des actes
-établis par les agents diplomatiques ou consulaires
+relative à la suppression de la légalisation des actes établis
+par les agents diplomatiques ou consulaires
 Conclue à Londres le 7 juin 1968
 Approuvée par l’Assemblée fédérale le 18 mars 19701
 Instrument de ratification déposé par la Suisse le 19 août 1970
 Entrée en vigueur pour la Suisse le 20 novembre 1970
 
-(Etat le 30 mai 2013)
+(Etat le 21 juillet 2016)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
@@ -33,6 +33,7 @@ Etats membres en permettant l’utilisation de documents étrangers au même tit
 ceux qui émanent des autorités nationales;
 convaincus de la nécessité de supprimer l’exigence de la légalisation des actes établis par leurs agents diplomatiques ou consulaires,
 sont convenus de ce qui suit:
+
 Art. 1
 La légalisation, au sens de la présente Convention, ne recouvre que la formalité destinée à attester la véracité de la signature apposée sur un acte, la qualité en laquelle
 le signataire de l’acte a agi et, le cas échéant, l’identité du sceau ou timbre dont cet
@@ -42,8 +43,6 @@ Art. 2
 les agents diplomatiques ou consulaires d’une Partie Contractante exerçant leurs
 fonctions sur le territoire de tout Etat et qui doivent être produits:
 (a) sur le territoire d’une autre Partie Contractante, ou
-(b) devant des agents diplomatiques ou consulaires d’une autre Partie Contractante, exerçant leurs fonctions sur le territoire d’un Etat qui n’est pas partie à
-la présente Convention.
 
 RO 1970 1207; FF 1969 II 844
 1
@@ -53,8 +52,10 @@ RO 1970 1205
 
 0.172.030.3
 
-Légalisation. Computation des délais. Responsabilité de l’Etat
+Légalisation. Responsabilité de l’Etat. Marchés publics
 
+(b) devant des agents diplomatiques ou consulaires d’une autre Partie Contractante, exerçant leurs fonctions sur le territoire d’un Etat qui n’est pas partie à
+la présente Convention.
 2. Elle s’applique également aux déclarations officielles, telles que mentions
 d’enregistrement, visas pour date certaine et certifications de signature, apposés par
 les agents diplomatiques ou consulaires sur des actes autres que ceux visés au paragraphe précédent.
@@ -84,16 +85,17 @@ Art. 7
 1. Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe pourra inviter tout Etat non membre du Conseil à adhérer à la
 présente Convention.
-2. L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de
-l’Europe, d’un instrument d’adhésion qui prendra effet trois mois après la date de
-son dépôt.
 
 2
 
-Suppression pour les actes des agents diplomatiques ou consulaires
+Suppression pour les actes des agents diplomatiques ou consulaires.
+Conv. européenne
 
 0.172.030.3
 
+2. L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de
+l’Europe, d’un instrument d’adhésion qui prendra effet trois mois après la date de
+son dépôt.
 Art. 8
 1. Toute Partie Contractante peut, au moment de la signature ou au moment du
 dépôt de son instrument de ratification, d’acceptation ou d’adhésion, désigner le ou
@@ -120,27 +122,37 @@ Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
 laquelle la dénonciation prendra effet.
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
-Fait à Londres, le 7 juin 1968, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
-l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
-certifiée conforme à chacun des Etats signataires et adhérents.
-(Suivent les signatures)
+
 3
 
 0.172.030.3
 
-Légalisation. Computation des délais. Responsabilité de l’Etat
+Légalisation. Responsabilité de l’Etat. Marchés publics
 
-Champ d’application le 30 mai 20132
+Fait à Londres, le 7 juin 1968, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
+l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
+certifiée conforme à chacun des Etats signataires et adhérents.
+(Suivent les signatures)
+
+4
+
+Suppression pour les actes des agents diplomatiques ou consulaires.
+Conv. européenne
+
+0.172.030.3
+
+Champ d’application le 21 juillet 20162
 Etats parties
 
 Ratification
-Acceptation (A)
-Adhésion (a)
+Acceptation (a)
+Adhésion (A)
 
 Entrée en vigueur
 
 Allemagne*
 Autriche
+Belgique
 Chypre
 Espagne
 Estonie
@@ -171,6 +183,7 @@ Turquie
 
 18 juin
 9 avril
+14 mars
 16 avril
 10 juin
 16 mars
@@ -188,14 +201,15 @@ Turquie
 
 1971
 1973
+2016
 1969
 1982
 2011
-1970 A
+1970 a
 1979
 1998
 1971
-1972 a
+1972 A
 1979
 2002
 1981
@@ -205,6 +219,7 @@ Turquie
 
 19 septembre
 10 juillet
+15 juin
 14 août
 11 septembre
 17 juin
@@ -222,6 +237,7 @@ Turquie
 
 1971
 1973
+2016
 1970
 1982
 2011
@@ -290,16 +306,22 @@ Turquie
 1987
 
 * Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO.
-Les textes en français et en anglais pourront être consultés à l'adresse du site Internet du
-Conseil de l'Europe : http://conventions.coe.int ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+pourront être consultés à l'adresse du site Internet du Conseil de l'Europe :
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 
 2
 
-4
-
 RO 1976 1495, 1979 2106, 1982 2073, 1983 1174, 1988 569, 2001 466, 2006 2017,
-2013 1583.
+2013 1583, 2016 2741.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
+
+5
+
+0.172.030.3
+
+6
+
+Légalisation. Responsabilité de l’Etat. Marchés publics
