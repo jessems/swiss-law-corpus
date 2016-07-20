@@ -4,8 +4,8 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Protocole additionnel du 18 décembre 1997 à la Convention sur le transfèrement des personnes condamnées"
 lang: "fr"
-version: "2010-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20100719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20100719-fr-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20160721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20160721-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,18 +21,19 @@ Approuvé par l’Assemblée fédérale le 19 décembre 20031
 Instrument de ratification déposé par la Suisse le 18 juin 2004
 Entré en vigueur pour la Suisse le 1er octobre 2004
 
-(Etat le 19 juillet 2010)
+(Etat le 21 juillet 2016)
 
 Préambule
-Les Etats membres du Conseil de l’Europe, et les autres Etats signataires
-du présent Protocole,
-Désireux de faciliter l’application de la Convention sur le transfèrement des personnes condamnées2, qui a été ouverte à la signature à Strasbourg le 21 mars 1983 (ciaprès dénommée «la Convention») et, en particulier, de poursuivre ses objectifs
+Les Etats membres du Conseil de l’Europe,
+et les autres Etats signataires du présent Protocole,
+désireux de faciliter l’application de la Convention sur le transfèrement des personnes condamnées2, qui a été ouverte à la signature à Strasbourg le 21 mars 1983 (ciaprès dénommée «la Convention») et, en particulier, de poursuivre ses objectifs
 énoncés de servir les intérêts d’une bonne administration de la justice et de favoriser
 la réinsertion sociale des personnes condamnées;
-Conscients du fait que de nombreux Etats ne peuvent pas extrader leurs propres ressortissants;
-Considérant qu’il est par ailleurs souhaitable de compléter la Convention à certains
+conscients du fait que de nombreux Etats ne peuvent pas extrader leurs propres ressortissants;
+considérant qu’il est par ailleurs souhaitable de compléter la Convention à certains
 égards,
 sont convenus de ce qui suit:
+
 Art. 1
 
 Dispositions générales
@@ -46,11 +47,9 @@ Personnes évadées de l’Etat de condamnation
 
 1. Lorsqu’un ressortissant d’une Partie, qui a fait l’objet d’une condamnation définitive prononcée sur le territoire d’une autre Partie, vise à se soustraire à l’exécution
 ou à la poursuite de l’exécution de la condamnation dans l’Etat de condamnation, en
-se réfugiant sur le territoire de la première Partie avant d’avoir accompli la condamnation, l’Etat de condamnation peut adresser à la première Partie une requête tendant
-à ce que celle-ci se charge de l’exécution de la condamnation.
-RO 2004 4307; FF 2002 4036
+se réfugiant sur le territoire de la première Partie avant d’avoir accompli la condamRO 2004 4307; FF 2002 4036
 1
-Art. 1 al. 1 de l’AF du 19 déc. 2003 (RO 2004 4161)
+Art. 1 al. 1 de l’AF du 19 déc. 2003 (RO 2004 4161).
 2
 RS 0.343
 
@@ -60,26 +59,25 @@ RS 0.343
 
 Exécution des peines
 
+nation, l’Etat de condamnation peut adresser à la première Partie une requête tendant
+à ce que celle-ci se charge de l’exécution de la condamnation.
 2. A la demande de la Partie requérante, la Partie requise peut, avant la réception
 des pièces à l’appui de la requête ou dans l’attente de la décision relative à cette requête, procéder à l’arrestation de la personne condamnée ou prendre toute autre mesure propre à garantir qu’elle demeure sur son territoire dans l’attente d’une décision
 concernant la requête. Toute demande dans ce sens est accompagnée des informations mentionnées dans le par. 3 de l’art. 4 de la Convention. L’arrestation à ce titre
 de la personne condamnée ne peut pas conduire à une aggravation de sa situation
 pénale.
-3. Le transfert de l’exécution ne nécessite pas le consentement de la personne
-condamnée.
+3. Le transfert de l’exécution ne nécessite pas le consentement de la personne condamnée.
 Art. 3
 
-Personnes condamnées frappées d’une mesure d’expulsion
-ou de reconduite à la frontière
+Personnes condamnées frappées d’une mesure d’expulsion ou de
+reconduite à la frontière
 
 1. Sur demande de l’Etat de condamnation, l’Etat d’exécution peut, sous réserve de
 l’application des dispositions de cet article, donner son accord au transfèrement
-d’une personne condamnée sans le consentement de cette dernière lorsque la
-condamnation prononcée à l’encontre de celle-ci, ou une décision administrative
-prise à la suite de cette condamnation, comportent une mesure d’expulsion ou de
-reconduite à la frontière ou toute autre mesure en vertu de laquelle cette personne,
-une fois mise en liberté, ne sera plus admise à séjourner sur le territoire de l’Etat de
-condamnation.
+d’une personne condamnée sans le consentement de cette dernière lorsque la condamnation prononcée à l’encontre de celle-ci, ou une décision administrative prise à
+la suite de cette condamnation, comportent une mesure d’expulsion ou de reconduite
+à la frontière ou toute autre mesure en vertu de laquelle cette personne, une fois mise
+en liberté, ne sera plus admise à séjourner sur le territoire de l’Etat de condamnation.
 2. L’Etat d’exécution ne donne son accord aux fins du par. 1 qu’après avoir pris en
 considération l’avis de la personne condamnée.
 3. Aux fins de l’application de cet article, l’Etat de condamnation fournit à l’Etat
@@ -90,8 +88,9 @@ une déclaration contenant l’avis de la personne condamnée en ce qui concerne
 
 b)
 
-une copie de la mesure d’expulsion ou de reconduite à la frontière ou de toute autre mesure en vertu de laquelle la personne condamnée, une fois mise
-en liberté, ne sera plus admise à séjourner sur le territoire de l’Etat de
+une copie de la mesure d’expulsion ou de reconduite à la frontière ou de
+toute autre mesure en vertu de laquelle la personne condamnée, une fois
+mise en liberté, ne sera plus admise à séjourner sur le territoire de l’Etat de
 condamnation.
 
 4. Toute personne qui a été transférée en application de cet article n’est ni poursuivie, ni jugée, ni détenue en vue de l’exécution d’une peine ou d’une mesure de sûreté, ni soumise à toute autre restriction de sa liberté individuelle, pour un fait quelconque antérieur au transfèrement, autre que celui ayant motivé la condamnation
@@ -104,14 +103,14 @@ lorsque l’Etat de condamnation l’autorise: une demande est présentée à ce
 effet, accompagnée des pièces pertinentes et d’un procès-verbal judiciaire
 consignant les déclarations de la personne condamnée; cette autorisation est
 donnée lorsque l’infraction pour laquelle elle est demandée entraînerait ellemême l’extradition aux termes de la législation de l’Etat de condamnation,
-ou lorsque l’extradition serait exclue uniquement à raison du montant de la
-peine;
 
-Transfèrement des personnes condamnées - Prot. add.
-
-b)
+Transfèrement des personnes condamnées. Prot. add.
 
 0.343.1
+
+ou lorsque l’extradition serait exclue uniquement à raison du montant de la
+peine;
+b)
 
 lorsque, ayant eu la possibilité de le faire, la personne condamnée n’a pas
 quitté, dans les 45 jours qui suivent son élargissement définitif, le territoire
@@ -150,7 +149,6 @@ Application territoriale
 2. Tout Etat contractant peut, à tout autre moment par la suite, par une déclaration
 adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application du présent Protocole à tout autre territoire désigné dans la déclaration. Le Protocole entrera
 en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration
-d’une période de trois mois après la date de réception de la déclaration par le Secrétaire Général.
 
 3
 
@@ -158,6 +156,7 @@ d’une période de trois mois après la date de réception de la déclaration p
 
 Exécution des peines
 
+d’une période de trois mois après la date de réception de la déclaration par le Secrétaire Général.
 3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification
 adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois qui
 suit l’expiration d’une période de trois mois après la date de réception de la notification par le Secrétaire Général.
@@ -175,16 +174,14 @@ Dénonciation
 2. La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’une
 période de trois mois après la date de réception de la notification par le Secrétaire
 Général.
-3. Toutefois, le présent Protocole continuera à s’appliquer à l’exécution des
-condamnations de personnes transférées conformément aux dispositions de la
-Convention ou du présent Protocole avant que la dénonciation ne prenne effet.
+3. Toutefois, le présent Protocole continuera à s’appliquer à l’exécution des condamnations de personnes transférées conformément aux dispositions de la Convention ou du présent Protocole avant que la dénonciation ne prenne effet.
 4. La dénonciation de la Convention entraîne de plein droit celle du présent Protocole.
 Art. 9
 
 Notifications
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
-Conseil de l’Europe, à tout Signataire, à toute Partie et à tout autre Etat qui a été invité à adhérer à la Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à tout Signataire, à toute Partie et à tout autre Etat qui a été invité à
+adhérer à la Convention:
 a)
 
 toute signature;
@@ -207,9 +204,9 @@ En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le 
 
 4
 
-0.343.1
+Transfèrement des personnes condamnées. Prot. add.
 
-Transfèrement des personnes condamnées - Prot. add.
+0.343.1
 
 Fait à Strasbourg, le 18 décembre 1997, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du
 Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe,
@@ -217,11 +214,18 @@ aux autres Etats signataires de la Convention et à tout Etat invité à adhére
 Convention.
 (Suivent les signatures)
 
-Champ d'application le 19 juillet 20103
+5
+
+0.343.1
+
+Exécution des peines
+
+Champ d’application le 21 juillet 20163
 Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
 Allemagne
 Autriche
@@ -250,6 +254,13 @@ Norvège
 Pays-Bas*
 Pologne
 République tchèque
+Roumanie*
+Royaume-Uni*
+Russie*
+Saint-Marin
+Serbie
+Slovénie
+Suède
 
 17 avril
 7 décembre
@@ -278,8 +289,17 @@ République tchèque
 18 juin
 1er février
 2 octobre
+7 décembre
+17 juillet
+28 août
+25 juin
+30 septembre
+26 septembre
+24 novembre
 
 3
+
+6
 
 Entrée en vigueur
 
@@ -310,115 +330,127 @@ Entrée en vigueur
 2002
 2000
 2002
-
-1er août
-2007
-1er avril
-2001
-1er septembre 2005
-1er juillet
-2004
-1er octobre 2001
-1er février
-2009
-1er janvier
-2002
-1er juin
-2000
-1er août
-2001
-1er mai
-2006
-1er août
-2000
-1er janvier
-2006
-1er septembre 2001
-1er avril
-2007
-1er septembre 2000
-1er octobre 2005
-1er septembre 2003
-1er mai
-2001
-1er novembre 2003
-1er juin
-2000
-1er mars
-2004
-1er septembre 2004
-6 juin
-2006
-1er janvier
-2001
-1er octobre 2002
-1er juin
-2000
-1er février
-2003
-
-RO 2004 4312, 2007 1375 et 2010 3457.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-5
-
-0.343.1
-
-Exécution des peines
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Roumanie*
-Royaume-Uni
-Russie*
-Saint-Marin
-Serbie
-Suède
-Suisse
-Ukraine
-
-7 décembre
-17 juillet
-28 août
-25 juin
-30 septembre
-24 novembre
-18 juin
-1er juillet
-
-*
-
-6
-
-Entrée en vigueur
-
 2001
 2009
 2007
 2004
 2002 A
+2013
+2000
+
+1er août
+1er avril
+1er septembre
+1er juillet
+1er octobre
+1er février
+1er janvier
+1er juin
+1er août
+1er mai
+1er août
+1er janvier
+1er septembre
+1er avril
+1er septembre
+1er octobre
+1er septembre
+1er mai
+1er novembre
+1er juin
+1er mars
+1er septembre
+6 juin
+1er janvier
+1er octobre
+1er juin
+1er février
+1er avril
+1er novembre
+1er décembre
+1er octobre
+1er janvier
+1er janvier
+1er mars
+
+2007
+2001
+2005
+2004
+2001
+2009
+2002
+2000
+2001
+2006
+2000
+2006
+2001
+2007
+2000
+2005
+2003
+2001
+2003
 2000
 2004
+2004
+2006
+2001
+2002
+2000
+2003
+2002
+2009
+2007
+2004
+2003
+2014
+2001
+
+RO 2004 4312, 2007 1375, 2010 3457, 2016 2853.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+0.343.1
+
+Transfèrement des personnes condamnées. Prot. add.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Succession (S)
+
+Suisse
+Turquie*
+Ukraine*
+
+18 juin
+2 mai
+1er juillet
+
+Entrée en vigueur
+
+2004
+2016
 2003
 
-1er avril
-2002
-1er novembre 2009
-1er décembre 2007
-1er octobre 2004
-1er janvier
-2003
-1er mars
-2001
-1er octobre 2004
+1er octobre
+2004
+1er septembre 2016
 1er novembre 2003
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+
+7
+
+0.343.1
+
+8
+
+Exécution des peines
