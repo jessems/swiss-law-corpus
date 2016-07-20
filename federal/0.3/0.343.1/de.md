@@ -4,8 +4,8 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Zusatzprotokoll vom 18. Dezember 1997 zum Übereinkommen über die Überstellung verurteilter Personen"
 lang: "de"
-version: "2010-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20100719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20100719-de-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20160721/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20160721-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. Dezember 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 18. Juni 2004
 In Kraft getreten für die Schweiz am 1. Oktober 2004
 
-(Stand am 19. Juli 2010)
+(Stand am 21. Juli 2016)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die anderen Staaten, die dieses Protokoll
@@ -34,6 +34,7 @@ in Anbetracht dessen, dass viele Staaten ihre eigenen Staatsangehörigen nicht a
 in der Erwägung, dass es wünschenswert ist, das Übereinkommen in bestimmten
 Punkten zu ergänzen
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Allgemeine Bestimmungen
@@ -47,7 +48,7 @@ Art. 2
 Personen, die aus dem Urteilsstaat geflohen sind
 
 1. Versucht ein Staatsangehöriger einer Vertragspartei, gegen den im Hoheitsgebiet
-einer anderen Vertragspartei als Bestandteil eines rechtskräftigen Urteils eine Sanktion verhängt wurde, sich der Vollstreckung oder weiteren Vollstreckung der SankAS 2004 4307; BBl 2004 4340
+einer anderen Vertragspartei als Bestandteil eines rechtskräftigen Urteils eine SankAS 2004 4307; BBl 2004 4340
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
@@ -62,7 +63,7 @@ SR 0.343
 
 Strafvollzug
 
-tion im Urteilsstaat zu entziehen, indem er in das Hoheitsgebiet der ersteren Vertragspartei flieht, bevor er die Sanktion verbüsst hat, so kann der Urteilsstaat die
+tion verhängt wurde, sich der Vollstreckung oder weiteren Vollstreckung der Sanktion im Urteilsstaat zu entziehen, indem er in das Hoheitsgebiet der ersteren Vertragspartei flieht, bevor er die Sanktion verbüsst hat, so kann der Urteilsstaat die
 andere Vertragspartei ersuchen, die Vollstreckung der Sanktion zu übernehmen.
 2. Auf Ersuchen des Urteilsstaats kann der Vollstreckungsstaat vor Eingang der
 Unterlagen zum Ersuchen oder vor der Entscheidung über das Ersuchen die verurteilte Person festnehmen oder auf andere Weise sicherstellen, dass sie in seinem
@@ -99,23 +100,21 @@ darf.
 Sanktion zugrunde liegt, nur dann verfolgt, abgeurteilt, zur Vollstreckung einer
 Strafe oder sichernden Massnahme4 in Haft gehalten oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen werden,
 a)
-
 4
 
 2
 
 wenn der Urteilsstaat dies genehmigt; zu diesem Zweck ist ein Ersuchen zu
 stellen, dem alle zweckdienlichen Unterlagen und ein gerichtliches Protokoll
-über alle Erklärungen der verurteilten Person beizufügen sind. Die Geneh-
 
 Deutschland: «Massregel der Besserung und Sicherung», Österreich: «vorbeugenden
 Massnahme».
 
-Überstellung verurteilter Personen - Zusatzprot.
+Überstellung verurteilter Personen. Zusatzprotokoll
 
 0.343.1
 
-migung wird erteilt, wenn die strafbare Handlung, derentwegen darum ersucht wird, nach dem Recht des Urteilsstaats zur Auslieferung Anlass geben
+über alle Erklärungen der verurteilten Person beizufügen sind. Die Genehmigung wird erteilt, wenn die strafbare Handlung, derentwegen darum ersucht wird, nach dem Recht des Urteilsstaats zur Auslieferung Anlass geben
 könnte oder die Auslieferung nur wegen des Strafmasses ausgeschlossen wäre;
 b)
 
@@ -154,7 +153,6 @@ Räumlicher Geltungsbereich
 
 1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
 Hoheitsgebiete bezeichnen, auf die dieses Protokoll anwendbar ist.
-
 3
 
 0.343.1
@@ -211,7 +209,7 @@ d)
 
 jede andere Handlung, Erklärung, Notifikation oder Mitteilung im Zusammenhang mit diesem Protokoll.
 
-Überstellung verurteilter Personen - Zusatzprot.
+Überstellung verurteilter Personen. Zusatzprotokoll
 
 0.343.1
 
@@ -228,11 +226,12 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Strafvollzug
 
-Geltungsbereich am 19. Juli 20105
+Geltungsbereich am 21. Juli 20165
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Belgien*
 Bulgarien
@@ -264,8 +263,10 @@ San Marino
 Schweden
 Schweiz
 Serbien
+Slowenien
 Tschechische Republik
-Ukraine
+Türkei*
+Ukraine*
 Ungarn
 
 26. Mai
@@ -298,7 +299,9 @@ Ungarn
 24. November
 18. Juni
 30. September
+26. September
 2. Oktober
+2. Mai
 1. Juli
 4. Mai
 
@@ -338,7 +341,9 @@ Inkrafttreten
 2000
 2004
 2002 B
+2013
 2002
+2016
 2003
 2001
 
@@ -372,7 +377,9 @@ Inkrafttreten
 1. März
 1. Oktober
 1. Januar
+1. Januar
 1. Februar
+1. September
 1. November
 1. September
 
@@ -406,28 +413,31 @@ Inkrafttreten
 2001
 2004
 2003
+2014
 2003
+2016
 2003
 2001
 
-AS 2004 4312, 2007 1375 und 2010 3457. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2004 4307, 2007 1375, 2010 3457 und 2016 2853.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.343.1
 
-Überstellung verurteilter Personen - Zusatzprot.
+Überstellung verurteilter Personen. Zusatzprotokoll
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
-Vereinigtes Königreich
+Vereinigtes Königreich*
 Zypern
 
 17. Juli
 1. Juni
-
-*
 
 Inkrafttreten
 
@@ -440,7 +450,7 @@ Inkrafttreten
 2009
 2001
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite des Europarates:
 http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,

@@ -4,8 +4,8 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Protocollo addizionale del 18 dicembre 1997 alla Convenzione sul trasferimento dei condannati"
 lang: "it"
-version: "2010-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20100719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20100719-it-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20160721/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20160721-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 19 dicembre 20032
 Ratificato con strumenti depositati dalla Svizzera il 18 giugno 2004
 Entrato in vigore per la Svizzera il 1° ottobre 2004
 
-(Stato 19 luglio 2010)
+(Stato 21 luglio 2016)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa e gli altri Stati, firmatari del presente
@@ -31,6 +31,7 @@ gli interessi di una buona amministrazione della giustizia e di favorire il rein
 consapevoli del fatto che molti Stati non possono estradare i propri cittadini;
 considerato che è altresì opportuno completare la Convenzione su alcuni punti,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Disposizioni generali
@@ -47,12 +48,10 @@ pronunciata nel territorio di un’altra Parte, tenta di sottrarsi all’esecuzi
 continuazione dell’esecuzione della condanna nello Stato di condanna, rifugiandosi
 nel territorio della prima Parte prima di aver scontato la pena, lo Stato di condanna
 può chiedere alla prima Parte di incaricarsi dell’esecuzione di detta condanna.
-2. Su richiesta dello Stato di condanna, lo Stato d’esecuzione può, prima di ricevere
-la documentazione a sostegno della richiesta, o in attesa della decisione relativa a
+
 RU 2004 4307; FF 2002 3864
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 19 dic. 2003 (RU 2004 4161).
 3
@@ -62,8 +61,10 @@ RS 0.343
 
 0.343.1
 
-Esecuzione
+Esecuzione delle pene
 
+2. Su richiesta dello Stato di condanna, lo Stato d’esecuzione può, prima di ricevere
+la documentazione a sostegno della richiesta, o in attesa della decisione relativa a
 tale richiesta, procedere all’arresto del condannato, o adottare qualsiasi altra misura
 idonea a garantire che esso rimanga nel suo territorio in attesa di una decisione
 relativa alla richiesta. Le domande in tal senso sono accompagnate dalle informazioni di cui al paragrafo 3 dell’articolo 4 della Convenzione. L’arresto a tale titolo del
@@ -72,8 +73,8 @@ stesso.
 3. Per il trasferimento dell’esecuzione non è necessario il consenso del condannato.
 Art. 3
 
-Condannati oggetto di un provvedimento di espulsione
-o di riaccompagnamento alla frontiera
+Condannati oggetto di un provvedimento di espulsione o di
+riaccompagnamento alla frontiera
 
 1. Su richiesta dello Stato di condanna, lo Stato d’esecuzione può, fatta salva l’applicazione delle disposizioni del presente articolo, dare il proprio consenso al trasferimento di un condannato senza il consenso di quest’ultimo quando la condanna
 pronunciata nei suoi confronti, o una decisione amministrativa presa in seguito a tale
@@ -91,13 +92,15 @@ b)
 
 una copia del provvedimento di espulsione o di riaccompagnamento alla
 frontiera o di qualsiasi altra misura in applicazione della quale il condannato,
-dopo la sua scarcerazione, non potrà più soggiornare nel territorio dello
-Stato di condanna.
+dopo la sua scarcerazione, non potrà più soggiornare nel territorio dello Stato di condanna.
 
 4. Ogni persona trasferita in applicazione del presente articolo non sarà perseguita,
 giudicata, detenuta ai fini dell’esecuzione di una pena o di una misura di sicurezza, o
 sottoposta ad altra restrizione della libertà personale, per un qualsiasi fatto, anteriore
 al trasferimento, diverso da quello che ha motivato la condanna esecutiva, ad eccezione dei seguenti casi:
+
+2
+
 a)
 
 quando lo Stato di condanna lo autorizza: a tale scopo viene presentata una
@@ -108,16 +111,13 @@ sarebbe esclusa solo in ragione dell’entità della pena;
 b)
 
 quando, avendo avuto la possibilità di farlo, il condannato non ha lasciato,
-nei quarantacinque giorni successivi alla sua scarcerazione definitiva, il
-territorio dello Stato d’esecuzione, o se vi è ritornato dopo averlo lasciato.
+nei quarantacinque giorni successivi alla sua scarcerazione definitiva, il territorio dello Stato d’esecuzione, o se vi è ritornato dopo averlo lasciato.
 
-5. Nonostante le disposizioni del paragrafo 4 del presente articolo, lo Stato d’esecuzione può adottare le misure necessarie, conformemente alla propria legislazione, ivi
-2
-
-Transferimento dei condannati. Prot. add. alla Conv.
+Transferimento dei condannati. Prot. add.
 
 0.343.1
 
+5. Nonostante le disposizioni del paragrafo 4 del presente articolo, lo Stato d’esecuzione può adottare le misure necessarie, conformemente alla propria legislazione, ivi
 compreso il ricorso ad un procedimento in contumacia, ai fini di una interruzione
 della prescrizione.
 6. Ogni Stato contraente può, per mezzo di una dichiarazione indirizzata al Segretario Generale del Consiglio d’Europa, indicare che non procederà all’esecuzione di
@@ -159,14 +159,13 @@ mese successivo alla scadenza di un periodo di tre mesi a decorrere dalla data d
 ricevimento della dichiarazione da parte del Segretario Generale.
 3. Ogni dichiarazione fatta in applicazione dei due paragrafi precedenti può essere
 ritirata, per quanto riguarda qualsiasi territorio indicato in tale dichiarazione,
-mediante notifica indirizzata al Segretario Generale. Il ritiro ha efficacia dal primo
-
 3
 
 0.343.1
 
-Esecuzione
+Esecuzione delle pene
 
+mediante notifica indirizzata al Segretario Generale. Il ritiro ha efficacia dal primo
 giorno del mese successivo alla scadenza di un periodo di tre mesi a decorrere dalla
 data di ricevimento della notifica da parte del Segretario Generale.
 Art. 7
@@ -213,7 +212,7 @@ d)
 ogni altro atto, dichiarazione, notifica o comunicazione relativi al presente
 Protocollo.
 
-Transferimento dei condannati. Prot. add. alla Conv.
+Transferimento dei condannati. Prot. add.
 
 0.343.1
 
@@ -230,13 +229,15 @@ della Convenzione e ad ogni Stato invitato ad aderire alla Convenzione.
 
 0.343.1
 
-Esecuzione
+Esecuzione delle pene
 
-Campo d'applicazione il 19 luglio 20104
+Campo d’applicazione il 21 luglio 20164
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Austria
 Belgio*
@@ -264,13 +265,15 @@ Montenegro
 Norvegia
 Paesi Bassi*
 Polonia
-Regno Unito
+Regno Unito*
 Romania*
 Russia*
 San Marino
 Serbia
+Slovenia
 Svezia
 Svizzera
+Turchia*
 
 7 dicembre
 26 maggio
@@ -303,8 +306,10 @@ Svizzera
 28 agosto
 25 giugno
 30 settembre
+26 settembre
 24 novembre
 18 giugno
+2 maggio
 
 4
 
@@ -343,8 +348,10 @@ Entrata in vigore
 2007
 2004
 2002 A
+2013
 2000
 2004
+2016
 
 1° aprile
 2001
@@ -395,31 +402,33 @@ Entrata in vigore
 1° ottobre
 2004
 1° gennaio 2003
+1° gennaio 2014
 1° marzo
 2001
 1° ottobre
 2004
+1° settembre 2016
 
-RU 2004 4312 e 2007 1375 e 2010 3457.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 2004 4307, 2007 1375, 2010 3457 e 2016 2853.
+Una versione del campo di applicazione aggiornata è pubblicata sul Sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.343.1
 
-Transferimento dei condannati. Prot. add. alla Conv.
+Transferimento dei condannati. Prot. add.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
-Ucraina
+Ucraina*
 Ungheria
 
 1° luglio
 4 maggio
-
-*
 
 Entrata in vigore
 
@@ -429,7 +438,7 @@ Entrata in vigore
 1° novembre 2003
 1° settembre 2001
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
@@ -441,4 +450,4 @@ Trattati internazionali, 3003 Berna.
 
 8
 
-Esecuzione
+Esecuzione delle pene
