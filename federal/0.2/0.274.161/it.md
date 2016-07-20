@@ -4,8 +4,8 @@ sr: "0.274.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229"
 title: "Convenzione europea del 7 giugno 1968 nel campo dell'informazione sul diritto estero"
 lang: "it"
-version: "2011-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229/20111208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1233_1229_1229-20111208-it-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229/20160721/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1233_1229_1229-20160721-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 marzo 19702
 Istrumento di ratificazione depositato dalla Svizzera il 19 agosto 1970
 Entrata in vigore per la Svizzera il 20 novembre 1970
 
-(Stato 8 dicembre 2011)
+(Stato 21 luglio 2016)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -55,8 +55,7 @@ soddisfare tali domande, conformemente all’articolo 6.
 Tale organo dev’essere un servizio ministeriale o un altro ente statale.
 RU 1970 1229; FF 1969 II 207
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 18 mar. 1970 (RU 1970 1205).
 3
@@ -66,7 +65,7 @@ In Svizzera: «l’Ufficio federale della giustizia».
 
 0.274.161
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 2. Ciascuna Parte Contraente ha facoltà d’istituire o designare uno o più organi4
 (appresso: «organi di trasmissione»), incaricati di ricevere le domande d’informazione, provenienti dalle sue autorità giudiziarie, e di trasmetterle al competente
@@ -166,7 +165,7 @@ all’articolo 12.
 0.274.161
 Art. 11
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Deroghe all’obbligo di rispondere
 
@@ -267,7 +266,7 @@ Durata della Convenzione e disdetta
 0.274.161
 Art. 21
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Funzioni del Segretario Generale del Consiglio d’Europa
 
@@ -306,7 +305,7 @@ copia certificata conforme a ciascuno degli Stati che hanno firmato la presente 
 
 Informazione sul diritto estero. Conv. europea
 
-Campo d’applicazione della convenzione l’8 dicembre 20115
+Campo d’applicazione il 21 luglio 20165
 Stati partecipanti
 
 Ratifica
@@ -318,16 +317,18 @@ Austria
 Azerbaigian
 Belarus
 Belgio
+Bosnia ed Erzegovina*
 Bulgaria
 Ceca, Repubblica
 Cipro
 Costa Rica
+Croazia*
 Danimarca
 Estonia
 Finlandia
 Francia
-Dipartimenti e territori
-d’oltra mare
+Dipartimenti e territori d’oltre
+mare
 Georgia
 Germania
 Grecia
@@ -339,6 +340,7 @@ Lituania
 Lussemburgo
 Macedonia
 Malta
+Marocco
 Messico
 Moldova*
 Montenegro
@@ -347,21 +349,18 @@ Paesi Bassi
 Aruba
 Polonia
 Portogallo
-Regno Unito
-Jersey
-Romania
-Russia
-Serbia
 
 17 maggio
 4 ottobre
 26 giugno
 2 luglio
 16 ottobre
+17 maggio
 31 gennaio
 24 giugno
 16 aprile
 15 marzo
+6 febbraio
 9 marzo
 28 aprile
 4 luglio
@@ -372,10 +371,12 @@ Serbia
 2000 A
 1997 A
 1973
+2013
 1991 A
 1998
 1969
 1976 A
+2014
 1970
 1997
 1990
@@ -386,10 +387,12 @@ Serbia
 27 settembre
 3 ottobre
 17 gennaio
+18 agosto
 1° maggio
 25 settembre
 17 dicembre
 16 giugno
+7 maggio
 10 giugno
 29 luglio
 5 ottobre
@@ -400,10 +403,12 @@ Serbia
 2000
 1997
 1974
+2013
 1991
 1998
 1969
 1976
+2014
 1970
 1997
 1990
@@ -421,6 +426,7 @@ Serbia
 14 settembre
 15 gennaio
 22 gennaio
+19 giugno
 21 febbraio
 14 marzo
 6 giugno
@@ -429,11 +435,6 @@ Serbia
 1° gennaio
 14 settembre
 7 agosto
-16 settembre
-12 marzo
-26 aprile
-12 febbraio
-30 maggio
 
 1972
 1999 A
@@ -447,6 +448,7 @@ Serbia
 1977
 2003
 1969
+2013
 2003 A
 2002
 2006 S
@@ -455,11 +457,6 @@ Serbia
 1986 A
 1992
 1978
-1969
-1970
-1991 A
-1991 A
-2002 A
 
 11 luglio
 19 giugno
@@ -473,6 +470,7 @@ Serbia
 15 dicembre
 16 aprile
 17 dicembre
+20 settembre
 22 maggio
 15 giugno
 6 giugno
@@ -481,11 +479,6 @@ Serbia
 1° gennaio
 15 dicembre
 8 novembre
-17 dicembre
-12 marzo
-27 luglio
-13 maggio
-31 agosto
 
 1972
 1999
@@ -499,6 +492,7 @@ Serbia
 1977
 2003
 1969
+2013
 2003
 2002
 2006
@@ -507,17 +501,13 @@ Serbia
 1986
 1992
 1978
-1969
-1970
-1991
-1991
-2002
 
 5
 
 Entrata in vigore
 
-RU 1976 1946, 1978 72, 1984 228, 1987 769, 1991 942, 2004 3661 e 2012 103.
+RU 1976 1946, 1978 72, 1984 228, 1987 769, 1991 942, 2004 3661, 2012 103,
+2016 2743.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -525,7 +515,7 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.274.161
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Stati partecipanti
 
@@ -533,15 +523,25 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Regno Unito
+Jersey
+Romania
+Russia
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Svezia
 Svizzera
 Turchia
-Ucraina
+Ucraina*
 Ungheria
 
+16 settembre
+12 marzo
+26 aprile
+12 febbraio
+30 maggio
 5 dicembre
 1° aprile
 19 novembre
@@ -557,15 +557,25 @@ Ungheria
 
 Entrata in vigore
 
+1969
+1970
+1991 A
+1991 A
+2002 A
 1996
 1998
 1973 A
 1969
 1970
 1975
-1994 A
+1994
 1989 A
 
+17 dicembre
+12 marzo
+27 luglio
+13 maggio
+31 agosto
 6 marzo
 2 luglio
 20 febbraio
@@ -575,6 +585,11 @@ Entrata in vigore
 14 settembre
 17 febbraio
 
+1969
+1970
+1991
+1991
+2002
 1997
 1998
 1974
@@ -584,8 +599,8 @@ Entrata in vigore
 1994
 1990
 
-Riserve e dichiarazioni
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito Internet del Consiglio d’Europa: www.conventions.coe.int
-oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
 Trattati internazionali, 3003 Berna.
