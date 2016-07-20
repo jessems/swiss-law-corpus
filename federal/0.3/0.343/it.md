@@ -4,8 +4,8 @@ sr: "0.343"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/761_761_761"
 title: "Convenzione del 21 marzo 1983 sul trasferimento dei condannati"
 lang: "it"
-version: "2010-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20100719/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20100719-it-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20160721/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20160721-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 giugno 19872
 Istrumento di ratificazione depositato dalla Svizzera il 15 gennaio 1988
 Entrata in vigore per la Svizzera il 1° maggio 1988
 
-(Stato 19 luglio 2010)
+(Stato 21 luglio 2016)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati, firmatari della presente
 Convenzione,
@@ -33,6 +33,7 @@ seguito ad un reato abbiano la possibilità di subire la condanna nel loro ambie
 sociale d’origine;
 considerato che il miglior modo per giungervi è trasferirli nel proprio Paese,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Definizioni
@@ -59,8 +60,7 @@ stato trasferito per subirvi la propria condanna.
 
 RU 1988 761; FF 1986 III 601
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1988 759
 
@@ -69,7 +69,7 @@ RU 1988 759
 0.343
 Art. 2
 
-Esecuzione
+Esecuzione delle pene
 
 Principi generali
 
@@ -201,7 +201,7 @@ una dichiarazione contenente le informazioni di cui all’articolo 9.2.
 
 0.343
 
-Esecuzione
+Esecuzione delle pene
 
 2. Quando vi sia domanda di trasferimento, lo Stato di condanna deve fornire allo
 Stato di esecuzione i documenti seguenti, salvo che l’uno o l’altro dei due Stati abbia
@@ -316,7 +316,7 @@ non aggrava la situazione penale del condannato, e non è vincolata dalla sanzio
 
 0.343
 
-Esecuzione
+Esecuzione delle pene
 
 2. Quando la procedura di conversione ha luogo dopo il trasferimento del condannato, lo Stato d’esecuzione tiene quest’ultimo in stato di detenzione o prende altri
 provvedimenti per assicurarne la presenza nello Stato d’esecuzione fino al termine di
@@ -426,7 +426,7 @@ d’Europa.
 
 0.343
 
-Esecuzione
+Esecuzione delle pene
 
 2. La presente Convenzione entrerà in vigore il primo giorno del mese che segue la
 scadenza di un periodo di tre mesi dalla data in cui tre Stati membri del Consiglio
@@ -530,7 +530,7 @@ adesione;
 
 0.343
 
-Esecuzione
+Esecuzione delle pene
 
 c.
 
@@ -556,7 +556,7 @@ Stato invitato ad aderirvi.
 
 Trasferimento dei condannati. Conv.
 
-Campo d'applicazione il 19 luglio 20104
+Campo d’applicazione il 21 luglio 20164
 Stati partecipanti
 
 Ratifica
@@ -574,7 +574,7 @@ Bolivia*
 Bosnia e Erzegovina
 Bulgaria*
 Canada
-Ceca, Repubblicaa
+Ceca, Repubblica a
 Cile
 Cipro
 Corea (Sud)*
@@ -746,9 +746,10 @@ Entrata in vigore
 1° luglio
 1991
 
-RU 1988 771 2074, 1990 1068, 1991 945, 2004 4305 e 2007 1373 e 2010 3457.
+RU 1988 761 2074, 1990 1068, 1991 945, 2004 4305, 2007 1373, 2010 3455 e 2016
+2851.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 11
 
@@ -756,7 +757,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 
 Stati partecipanti
 
-Esecuzione
+Esecuzione delle pene
 
 Ratifica
 Adesione (A)
@@ -767,15 +768,22 @@ Messico*
 13 luglio
 Moldova*
 12 maggio
+Mongolia*
+7 aprile
 Montenegro
 6 giugno
 Norvegia*
 9 dicembre
 Paesi Bassi*
 30 settembre
-Antille olandesi*
+Aruba
 28 febbraio
-Aruba*
+Curaçao
+28 febbraio
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+28 febbraio
+Sint Maarten
 28 febbraio
 Panama*
 5 luglio
@@ -839,9 +847,6 @@ Trinidad e Tobago
 22 marzo
 Turchia*
 3 settembre
-Ucraina
-28 settembre
-
 12
 
 Entrata in vigore
@@ -849,9 +854,29 @@ Entrata in vigore
 2004 A
 2007 A
 2004
+2016 A
 2006 S
 1992
 1987
+1996
+1996
+
+1° ottobre
+2004
+1° novembre 2007
+1° settembre 2004
+1° agosto
+2016
+6 giugno
+2006
+1° aprile
+1993
+1° gennaio 1988
+1° giugno
+1996
+1° giugno
+1996
+
 1996
 1996
 1999 A
@@ -863,15 +888,6 @@ Entrata in vigore
 2002
 1987
 
-1° ottobre
-2004
-1° novembre 2007
-1° settembre 2004
-6 giugno
-2006
-1° aprile
-1993
-1° gennaio 1988
 1° giugno
 1996
 1° giugno
@@ -932,7 +948,6 @@ Entrata in vigore
 2000 A
 1994 A
 1987
-1995 A
 
 1° maggio
 1987
@@ -956,7 +971,6 @@ Entrata in vigore
 1° luglio
 1994
 1° gennaio 1988
-1° gennaio 1996
 
 0.343
 
@@ -967,32 +981,31 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Ucraina*
 Ungheria*
 Venezuela
 
+28 settembre
 13 luglio
 11 giugno
 
-a
-
 Entrata in vigore
 
+1995 A
 1993
 2003 A
 
+1° gennaio 1996
 1° novembre 1993
 1° ottobre
 2003
 
-Data di deposito dello strumento di ratificazione della Cecoslovacchia
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, eccetto quelle della Svizzera, non sono pubblicate
-nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-*
-**
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, eccetto quelle della Svizzera, non
+sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Data di deposito dello strumento di ratificazione della Cecoslovacchia
 
 Riserve e dichiarazioni
 Svizzera5
@@ -1028,19 +1041,20 @@ La Svizzera interpreta l’articolo 6 paragrafo 2 lettera a nel senso che la cop
 d. Ad articolo 7 paragrafo 1
 La Svizzera considera irrevocabile il consenso al trasferimento a partire dal momento in cui l’Ufficio federale di giustizia, in virtù dell’accordo con gli Stati interessati,
 ha deciso il trasferimento.
+
 5
 6
 
 Art. 1 cpv. 2 del DF del 18 giu. 1987 (RU 1988 759).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Di detta modifica è stato tenuto conto in tutto il presente testo.
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
+Di detta mod. è stato tenuto conto in tutto il presente testo.
 
 13
 
 0.343
 
-Esecuzione
+Esecuzione delle pene
 
 e. Ad articolo 17 paragrafo 3
 La Svizzera esige che le domande di trasferimento e gli atti a sostegno siano accompagnati da una traduzione in lingua italiana, tedesca o francese, nella misura in cui
