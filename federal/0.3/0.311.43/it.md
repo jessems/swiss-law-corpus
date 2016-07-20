@@ -4,8 +4,8 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Convenzione del 23 novembre 2001 sulla cibercriminalità"
 lang: "it"
-version: "2013-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20130827/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20130827-it-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20160721/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20160721-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 marzo 20112
 Strumento di ratifica depositato dalla Svizzera il 21 settembre 2011
 Entrata in vigore per la Svizzera il 1° gennaio 2012
 
-(Stato 27 agosto 2013)
+(Stato 21 luglio 2016)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa
@@ -45,10 +45,10 @@ contro la segretezza, l’integrità e la disponibilità di sistemi, reti e dati
 così come l’uso improprio di questi sistemi, reti e dati, rendendo punibili i comportamenti in essa descritti e istituendo poteri sufficienti per combattere efficacemente
 questi reati, facilitandone l’individuazione, l’investigazione e il perseguimento su
 scala sia nazionale che internazionale e adottando provvedimenti per una cooperazione internazionale rapida e affidabile;
+
 RU 2011 6297; FF 2010 4119
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 18 mar. 2011 (RU 2011 6293).
 
@@ -105,9 +105,9 @@ RS 0.107
 RS 0.822.728
 RS 0.351.1
 
-0.311.43
+Cibercriminalità. Conv.
 
-Cibercriminalità
+0.311.43
 
 Comitato europeo per i problemi della criminalità (CDPC) al fine di uniformare le
 legislazioni penali nazionali e di consentire l’uso di strumenti d’indagine efficaci in
@@ -165,8 +165,8 @@ Repressione di taluni reati
 Capitolo II: Provvedimenti da adottare a livello nazionale
 Sezione 1: Diritto penale materiale
 Titolo 1:
-Reati contro la riservatezza, l’integrità e la disponibilità di dati
-e sistemi informatici
+Reati contro la riservatezza, l’integrità e la disponibilità di dati e
+sistemi informatici
 Art. 2
 
 Accesso illecito
@@ -219,12 +219,12 @@ a.
 
 la produzione, la vendita, il procurare per l’uso, l’importazione, la distribuzione o la messa a disposizione in altro modo di:
 
-0.311.43
-
-Cibercriminalità
+Cibercriminalità. Conv.
 
 i.
 ii.
+
+0.311.43
 
 dispositivi, inclusi programmi informatici, concepiti o predisposti principalmente per commettere un reato di cui agli articoli 2–5,
 password di un computer, codici d’accesso o analoghe informazioni
@@ -359,9 +359,9 @@ proprietà intellettuale attinenti al commercio10, nonché al Trattato OMPI sul 
 RS 0.231.15
 RS 0.632.20 all. 1.C
 
-0.311.43
+Cibercriminalità. Conv.
 
-Cibercriminalità
+0.311.43
 
 d’autore11, fatta eccezione per tutti i diritti morali conferiti da queste convenzioni, se
 tali atti sono commessi deliberatamente, su scala commerciale e utilizzando un
@@ -492,11 +492,11 @@ quello dei reati ai quali le Parti applicano le misure di cui all’articolo 21.
 Parti verificano la possibilità di limitare tale riserva in modo da consentire
 un’applicazione quanto più ampia possibile della misura di cui all’articolo 20.
 
-0.311.43
-
-Cibercriminalità
+Cibercriminalità. Conv.
 
 b.
+
+0.311.43
 
 Le Parti che, a causa dei limiti previsti dalla loro legislazione in vigore al
 momento dell’adozione della presente Convenzione, non siano in grado di
@@ -617,9 +617,9 @@ coli 14 e 15.
 designa ogni informazione detenuta sotto forma di dati informatici o sotto altra
 forma da un fornitore di servizi e riguardante gli utenti dei suoi servizi, fatta ecce10
 
-0.311.43
+Cibercriminalità. Conv.
 
-Cibercriminalità
+0.311.43
 
 zione per i dati relativi al traffico informatico o al contenuto, e che permette di
 stabilire:
@@ -753,9 +753,9 @@ i. raccogliere o registrare in tempo reale tali dati, e
 ii. cooperare con le autorità competenti e assisterle nella raccolta e nella
 registrazione in tempo reale di tali dati.
 
-0.311.43
+Cibercriminalità. Conv.
 
-Cibercriminalità
+0.311.43
 
 2 Qualora le Parti, a causa dei principi stabiliti nel loro ordinamento giuridico nazio-
 
@@ -875,9 +875,9 @@ Parte richiesta può rifiutare di concedere l’estradizione.
 
 RS 0.353.1
 
-0.311.43
+Cibercriminalità. Conv.
 
-Cibercriminalità
+0.311.43
 
 6 Se l’estradizione per un reato secondo il paragrafo 1 è rifiutata esclusivamente in
 virtù della nazionalità della persona in questione o perché la Parte richiesta si ritiene
@@ -958,12 +958,12 @@ decide se le informazioni vadano comunque fornite. Se la Parte ricevente accetta
 informazioni alle condizioni indicate, deve attenervisi.
 
 Titolo 4:
-Procedure relative alle domande di assistenza giudiziaria
-in assenza di accordi internazionali applicabili
+Procedure relative alle domande di assistenza giudiziaria in assenza di
+accordi internazionali applicabili
 Art. 27
 
-Procedure di assistenza giudiziaria in assenza
-di accordi internazionali applicabili
+Procedure di assistenza giudiziaria in assenza di accordi
+internazionali applicabili
 
 1 Qualora tra la Parte richiedente e la Parte richiesta non siano in vigore trattati di
 
@@ -998,7 +998,7 @@ che queste siano incompatibili con la legislazione della Parte richiesta.
 
 16
 
-Cibercriminalità
+Cibercriminalità. Conv.
 
 0.311.43
 
@@ -1138,11 +1138,11 @@ e.
 
 la necessità della conservazione; e
 
-0.311.43
-
-Cibercriminalità
+Cibercriminalità. Conv.
 
 f.
+
+0.311.43
 
 che la Parte intende presentare una domanda di assistenza giudiziaria per la
 perquisizione o un accesso con metodi simili, per il sequestro o un’acquisizione con metodi simili o per la trasmissione dei dati informatici memorizzati.
@@ -1183,8 +1183,8 @@ domanda e in attesa che sulla stessa sia emanata una decisione, i dati continuan
 essere conservati.
 Art. 30
 
-Trasmissione rapida di dati memorizzati relativi
-al traffico informatico
+Trasmissione rapida di dati memorizzati relativi al traffico
+informatico
 
 1 Qualora, nel corso dell’esecuzione di una domanda, presentata in base all’arti-
 
@@ -1269,17 +1269,17 @@ procedure previste dal diritto interno.
 
 20
 
-0.311.43
+Cibercriminalità. Conv.
 
-Cibercriminalità
+0.311.43
 
 2 Le Parti forniscono assistenza giudiziaria almeno per i reati per i quali la raccolta
 
 in tempo reale dei dati relativi al traffico informatico sarebbe possibile in una situazione analoga a livello nazionale.
 Art. 34
 
-Assistenza giudiziaria per l’intercettazione di dati relativi
-al contenuto
+Assistenza giudiziaria per l’intercettazione di dati relativi al
+contenuto
 
 Nella misura consentita dai trattati e dalle leggi nazionali applicabili, le Parti si
 forniscono reciprocamente assistenza giudiziaria per la raccolta o la registrazione in
@@ -1402,9 +1402,9 @@ multilaterali o bilaterali applicabili esistenti tra le Parti, incluse le dispos
 
 22
 
-0.311.43
+Cibercriminalità. Conv.
 
-Cibercriminalità
+0.311.43
 
 –
 
@@ -1530,9 +1530,9 @@ Risoluzione delle controversie
 Convenzione.
 24
 
-0.311.43
+Cibercriminalità. Conv.
 
-Cibercriminalità
+0.311.43
 
 2 In caso di controversia tra le Parti in merito all’interpretazione o all’applicazione
 
@@ -1634,12 +1634,13 @@ invitati ad aderirvi.
 
 0.311.43
 
-Cibercriminalità
+Cibercriminalità. Conv.
 
-Campo d’applicazione il 27 agosto 201316
+Campo d’applicazione il 21 luglio 201616
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
 Albania
 Armenia
@@ -1649,6 +1650,7 @@ Azerbaigian*
 Belgio*
 Bosnia e Erzegovina
 Bulgaria*
+Canada*
 Ceca, Repubblica*
 Cipro
 Croazia
@@ -1659,24 +1661,27 @@ Finlandia*
 Francia*
 Germania*
 Islanda*
+Israele*
 Italia
 Lettonia*
+Liechtenstein*
 Lituania*
+Lussemburgo**
 Macedonia
 Malta*
+Maurizio*
 Moldavia*
 Montenegro*
 Norvegia*
-Paesi Bassib
+Paesi Bassi b
+Panama*
+Polonia*
 Portogallo*
 Regno Unito*
 Romania
 Serbia
 Slovacchia*
 Slovenia
-Spagna*
-Stati Uniti*
-Svizzera*
 
 20 giugno
 12 ottobre
@@ -1686,6 +1691,7 @@ Svizzera*
 20 agosto
 19 maggio
 7 aprile
+8 luglio
 22 agosto
 19 gennaio
 17 ottobre
@@ -1696,24 +1702,27 @@ Svizzera*
 10 gennaio
 9 marzo
 29 gennaio
+9 maggio
 5 giugno
 14 febbraio
+27 gennaio
 18 marzo
+16 ottobre
 15 settembre
 12 aprile
+15 novembre
 12 maggio
 3 marzo
 30 giugno
 16 novembre
+5 marzo
+20 febbraio
 24 marzo
 25 maggio
 12 maggio
 14 aprile
 8 gennaio
 8 settembre
-3 giugno
-29 settembre
-21 settembre
 
 16
 
@@ -1727,6 +1736,7 @@ Entrata in vigore
 2012
 2006
 2005
+2015
 2013
 2005
 2002
@@ -1737,100 +1747,99 @@ Entrata in vigore
 2006
 2009
 2007
+2016
 2008
 2007
+2016
 2004
+2014
 2004
 2012
+2013 A
 2009
 2010
 2006
 2006
+2014 A
+2015
 2010
 2011
 2004
 2009
 2008
 2004
-2010
-2006
-2011
 
 1° luglio
-1° febbraio
+2004
+1° febbraio 2007
 1° marzo
+2013
 1° ottobre
+2012
 1° luglio
-1° dicembre
-1° settembre
+2010
+1° dicembre 2012
+1° settembre 2006
 1° agosto
-1° dicembre
+2005
+1° novembre 2015
+1° dicembre 2013
 1° maggio
+2005
 1° luglio
+2004
 1° ottobre
+2005
 1° giugno
+2013
 1° luglio
-1° settembre
+2004
+1° settembre 2007
 1° maggio
+2006
 1° luglio
+2009
 1° maggio
+2007
+1° settembre 2016
 1° ottobre
+2008
 1° giugno
+2007
+1° maggio
+2016
 1° luglio
-1° gennaio
+2004
+1° febbraio 2015
+1° gennaio 2005
 1° agosto
-1° settembre
-1° luglio
-1° ottobre
+2012
 1° marzo
+2014
+1° settembre 2009
 1° luglio
-1° settembre
-1° settembre
-1° agosto
-1° maggio
-1° gennaio
+2010
 1° ottobre
-1° gennaio
-1° gennaio
-
-2004
+2006
+1° marzo
 2007
-2013
-2012
+1° luglio
+2014
+1° giugno
+2015
+1° luglio
 2010
-2012
-2006
-2005
-2013
-2005
-2004
-2005
-2013
-2004
-2007
-2006
+1° settembre 2011
+1° settembre 2004
+1° agosto
 2009
-2007
+1° maggio
 2008
-2007
-2004
-2005
-2012
-2009
-2010
-2006
-2007
-2010
-2011
-2004
-2009
-2008
-2005
-2010
-2007
-2012
+1° gennaio 2005
 
-RU 2011 6297 e 2013 2825. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
+RU 2011 6297, 2013 2825 e 2016 2847.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 27
 
@@ -1841,36 +1850,57 @@ Repressione di taluni reati
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Spagna*
+Sri Lanka*
+Stati Uniti*
+Svizzera*
+Turchia*
 Ucraina*
 Ungheria*
 
+3 giugno
+29 maggio
+29 settembre
+21 settembre
+29 settembre
 10 marzo
 4 dicembre
 
-*
-
-a
-b
-
 Entrata in vigore
 
+2010
+2015 A
+2006
+2011
+2014
 2006
 2003
 
+1° ottobre
+1° settembre
+1° gennaio
+1° gennaio
+1° gennaio
 1° luglio
 1° luglio
 
+2010
+2015
+2007
+2012
+2015
 2006
 2004
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Conv. non si applica alle Isole Feröe né alla Groenlandia.
-La Conv. si applica unicamente al Regno in Europa.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
+d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La Conv. non si applica alle Isole Feröe né alla Groenlandia.
+b La Conv. si applica unicamente al Regno in Europa.
 
 Riserve e dichiarazioni
 Svizzera17
@@ -1891,10 +1921,6 @@ oppure di arrecare un danno.
 e. dichiarazione in merito all’articolo 9 paragrafo 3:
 La Svizzera dichiara che, ai fini dell’articolo 9 paragrafo 2, considera «minori» tutti
 i soggetti di età inferiore a 16 anni.
-f. riserva relativa all’articolo 9 paragrafo 4:
-La Svizzera si riserva il diritto di non applicare l’articolo 9 paragrafo 2 lettera b.
-g. riserva relativa all’articolo 14 paragrafo 3:
-La Svizzera si riserva il diritto di applicare le misure di cui all’articolo 20 esclusivamente ai crimini e ai delitti ai sensi del Codice penale.
 
 17
 
@@ -1902,10 +1928,14 @@ La Svizzera si riserva il diritto di applicare le misure di cui all’articolo 2
 
 Art. 1 cpv. 3 e 4 del DF del 18 mar. 2011 (RU 2011 6293).
 
-Cibercriminalità
+Cibercriminalità. Conv.
 
 0.311.43
 
+f. riserva relativa all’articolo 9 paragrafo 4:
+La Svizzera si riserva il diritto di non applicare l’articolo 9 paragrafo 2 lettera b.
+g. riserva relativa all’articolo 14 paragrafo 3:
+La Svizzera si riserva il diritto di applicare le misure di cui all’articolo 20 esclusivamente ai crimini e ai delitti ai sensi del Codice penale.
 h. dichiarazione in merito all’articolo 27 paragrafo 9:
 La Svizzera dichiara che, nei casi urgenti ai sensi dell’articolo 27 paragrafo 9,
 l’autorità centrale competente per ricevere tutte le domande di assistenza giudiziaria
