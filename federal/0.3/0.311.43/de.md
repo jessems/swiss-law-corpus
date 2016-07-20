@@ -4,8 +4,8 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Übereinkommen vom 23. November 2001 über die Cyberkriminalität"
 lang: "de"
-version: "2013-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20130827/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20130827-de-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20160721/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20160721-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. März 20113
 Schweizerische Ratifikationsurkunde hinterlegt am 21. September 2011
 In Kraft getreten für die Schweiz am 1. Januar 2012
 
-(Stand am 27. August 2013)
+(Stand am 21. Juli 2016)
 
 Präambel
 Die Mitgliedstaaten des Europarats
@@ -230,8 +230,7 @@ nahmen, um folgende Handlungen, wenn vorsätzlich und unbefugt begangen, nach
 ihrem innerstaatlichen Recht als Straftaten zu umschreiben:
 a.
 
-das Herstellen, Verkaufen, Beschaffen zwecks Gebrauchs, Einführen,
-Verbreiten oder anderweitige Verfügbarmachen:
+das Herstellen, Verkaufen, Beschaffen zwecks Gebrauchs, Einführen, Verbreiten oder anderweitige Verfügbarmachen:
 i. einer Vorrichtung einschliesslich eines Computerprogramms, die in erster Linie dafür ausgelegt oder hergerichtet worden ist, eine nach den
 Artikeln 2–5 umschriebene Straftat zu begehen,
 ii. eines Computerpassworts, eines Zugangscodes oder ähnlicher Daten,
@@ -1315,8 +1314,7 @@ mit Zustimmung oder wenn diese öffentlich zugänglich sind
 Eine Vertragspartei darf ohne die Genehmigung einer anderen Vertragspartei:
 a.
 
-auf öffentlich zugängliche gespeicherte Computerdaten (offene Quellen)
-zugreifen, gleichviel, wo sich die Daten geographisch befinden; oder
+auf öffentlich zugängliche gespeicherte Computerdaten (offene Quellen) zugreifen, gleichviel, wo sich die Daten geographisch befinden; oder
 
 b.
 
@@ -1698,10 +1696,11 @@ diesem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 27. August 201317
+Geltungsbereich am 21. Juli 201617
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
@@ -1719,17 +1718,24 @@ Estland
 Finnland*
 Frankreich*
 Island*
+Israel*
 Italien
+Kanada*
 Kroatien
 Lettland*
+Liechtenstein*
 Litauen*
+Luxemburg**
 Malta*
+Mauritius*
 Mazedonien
 Moldau*
 Montenegro*
-Niederlandeb
+Niederlande b
 Norwegen*
 Österreich*
+Panama*
+Polen*
 Portugal*
 Rumänien
 Schweiz*
@@ -1737,10 +1743,7 @@ Serbien
 Slowakei*
 Slowenien
 Spanien*
-Tschechische Republik*
-Ukraine*
-Ungarn*
-Vereinigte Staaten*
+Sri Lanka*
 
 20. Juni
 2002
@@ -1769,16 +1772,25 @@ Vereinigte Staaten*
 2006
 29. Januar
 2007
+9. Mai
+2016
 5. Juni
 2008
+8. Juli
+2015
 17. Oktober
 2002
 14. Februar
 2007
+27. Januar
+2016
 18. März
 2004
+16. Oktober
+2014
 12. April
 2012
+15. November 2013 B
 15. September 2004
 12. Mai
 2009
@@ -1789,6 +1801,10 @@ Vereinigte Staaten*
 2006
 13. Juni
 2012
+5. März
+2014 B
+20. Februar
+2015
 24. März
 2010
 12. Mai
@@ -1801,12 +1817,8 @@ Vereinigte Staaten*
 8. September 2004
 3. Juni
 2010
-22. August
-2013
-10. März
-2006
-4. Dezember 2003
-29. September 2006
+29. Mai
+2015 B
 
 1. Juli
 2004
@@ -1833,16 +1845,24 @@ Vereinigte Staaten*
 2006
 1. Mai
 2007
+1. September 2016
 1. Oktober
 2008
+1. November 2015
 1. Juli
 2004
 1. Juni
 2007
+1. Mai
+2016
 1. Juli
 2004
+1. Februar
+2015
 1. August
 2012
+1. März
+2014
 1. Januar
 2005
 1. September 2009
@@ -1854,6 +1874,10 @@ Vereinigte Staaten*
 2006
 1. Oktober
 2012
+1. Juli
+2014
+1. Juni
+2015
 1. Juli
 2010
 1. September 2004
@@ -1867,20 +1891,13 @@ Vereinigte Staaten*
 2005
 1. Oktober
 2010
-1. Dezember 2013
-1. Juli
-2006
-1. Juli
-2004
-1. Januar
-2007
+1. September 2015
 
 17
 
 30
 
-AS 2011 6297 und 2013 2825. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2011 6297, 2013 2825 und 2016 2847. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.311.43
 
@@ -1889,33 +1906,51 @@ Cyberkriminalität. Übereink.
 Vertragsstaaten
 
 Ratifikation
-
-Vereinigtes Königreich*
-Zypern
-
-25. Mai
-19. Januar
-
-*
-
-a
-b
+Beitritt (B)
 
 Inkrafttreten
 
+Tschechische Republik*
+Türkei*
+Ukraine*
+Ungarn*
+Vereinigte Staaten*
+Vereinigtes Königreich*
+Zypern
+
+22. August
+2013
+29. September 2014
+10. März
+2006
+4. Dezember 2003
+29. September 2006
+25. Mai
 2011
+19. Januar
 2005
 
+1. Dezember 2013
+1. Januar
+2015
+1. Juli
+2006
+1. Juli
+2004
+1. Januar
+2007
 1. September 2011
 1. Mai
 2005
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für Färöer-Inseln und Grönland.
-Das Übereinkommen gilt nur für das Königreich in Europa.
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
+Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Das Übereinkommen gilt nicht für Färöer-Inseln und Grönland.
+b Das Übereinkommen gilt nur für das Königreich in Europa.
 
 Vorbehalte und Erklärungen
 Schweiz18
@@ -1936,8 +1971,6 @@ verschaffen oder einen Schaden zu verursachen.
 e. Erklärung gemäss Art. 9 Abs. 3:
 Die Schweiz erklärt, dass sie für die Bestimmung einer «minderjährigen Person» im
 Sinne von Artikel 9 Absatz 2 eine Altersgrenze von 16 Jahren vorsieht.
-f. Vorbehalt gemäss Art. 9 Abs. 4:
-Die Schweiz behält sich das Recht vor, Artikel 9 Absatz 2 Buchstabe b nicht anzuwenden.
 
 18
 
@@ -1949,6 +1982,8 @@ Art. 1 Abs. 3 und 4 des BB vom 18. März 2011 (AS 2011 6293)
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+f. Vorbehalt gemäss Art. 9 Abs. 4:
+Die Schweiz behält sich das Recht vor, Artikel 9 Absatz 2 Buchstabe b nicht anzuwenden.
 g. Vorbehalt gemäss Art. 14 Abs. 3:
 Die Schweiz behält sich das Recht vor, die in Artikel 20 bezeichneten Massnahmen
 nur auf Verbrechen oder Vergehen im Sinne des Schweizerischen Strafgesetzbuches
