@@ -4,14 +4,14 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Zweites Zusatzprotokoll vom 8. November 2001 zum Europäischen Übereinkommen über die Rechtshilfe in Strafsachen"
 lang: "de"
-version: "2013-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20130424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20130424-de-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20160721/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20160721-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
-
 0.351.12
+
+Übersetzung1
 
 Zweites Zusatzprotokoll
 zum Europäischen Übereinkommen
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. März 20042
 Ratifikationsurkunde von der Schweiz hinterlegt am 4. Oktober 2004
 Inkrafttreten für die Schweiz am 1. Februar 2005
 
-(Stand am 24. April 2013)
+(Stand am 21. Juli 2016)
 
 Die Mitgliedstaaten des Europarats,
 die dieses Protokoll unterzeichnen,
@@ -36,10 +36,16 @@ unter Berücksichtigung der am 4. November 19506 in Rom beschlossenen Konvention
 der automatischen Verarbeitung personenbezogener Daten,
 sind wie folgt übereingekommen:
 
+Kapitel I
+Art. 1
+
+Geltungsbereich
+
+Artikel 1 des Übereinkommens wird durch folgende Bestimmungen ersetzt:
+«1. Die Vertragsparteien verpflichten sich, einander in Übereinstimmung mit diesem Übereinkommen innerhalb kürzester Frist und so weit wie möglich Rechtshilfe
 AS 2005 333; BBl 2003 3267
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 2005 331
 3
@@ -59,13 +65,6 @@ SR 0.235.1
 
 Rechtshilfe
 
-Kapitel I
-Art. 1
-
-Geltungsbereich
-
-Artikel 1 des Übereinkommens wird durch folgende Bestimmungen ersetzt:
-«1. Die Vertragsparteien verpflichten sich, einander in Übereinstimmung mit diesem Übereinkommen innerhalb kürzester Frist und so weit wie möglich Rechtshilfe
 zu leisten in allen Verfahren hinsichtlich strafbarer Handlungen, zu deren Verfolgung in dem Zeitpunkt, in dem um Rechtshilfe ersucht wird, die Justizbehörden der
 ersuchenden Vertragspartei zuständig sind.
 2. Dieses Übereinkommen findet keine Anwendung auf Verhaftungen, auf die
@@ -97,15 +96,16 @@ Gericht zu verantworten, so wird dieser – vorbehaltlich der Bestimmungen des
 Artikels 12, soweit anwendbar – unter der Bedingung seiner Zurückstellung innerhalb der von der ersuchten Vertragspartei bestimmten Frist zeitweilig in das Hoheitsgebiet der ersuchenden Vertragspartei überstellt.
 Die Überstellung kann abgelehnt werden:
 (a) wenn der Häftling ihr nicht zustimmt;
-2
-
-Zweites Zusatzprot. zum Europäischen Übereinkommen
-
-0.351.12
-
 (b) wenn seine Anwesenheit in einem im Hoheitsgebiet der ersuchten Vertragspartei anhängigen Strafverfahren notwendig ist;
 (c) wenn die Überstellung geeignet ist, seine Haft zu verlängern, oder
 (d) wenn andere gebieterische Erwägungen seiner Überstellung in das Hoheitsgebiet der ersuchenden Vertragspartei entgegenstehen.
+
+2
+
+Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+
+0.351.12
+
 2. Im Falle des Absatzes 1 und vorbehaltlich der Bestimmungen des Artikels 2 wird
 die Durchbeförderung des Häftlings durch das Hoheitsgebiet einer dritten Vertragspartei bewilligt auf Grund eines Ersuchens, das mit allen erforderlichen Schriftstücken vom Justizministerium der ersuchenden Vertragspartei an das Justizministerium der um Durchbeförderung ersuchten Vertragspartei gerichtet wird. Eine
 Vertragspartei kann es ablehnen, die Durchbeförderung ihrer eigenen Staatsangehörigen zu bewilligen.
@@ -131,15 +131,16 @@ ersuchten Vertragspartei übermittelt werden.
 5. Die in Artikel 13 Absatz 1 dieses Übereinkommens erwähnten Ersuchen können
 von den Justizbehörden unmittelbar den zuständigen Stellen der ersuchten Vertragspartei übermittelt und von diesen unmittelbar beantwortet werden. Die in Artikel 13
 Absatz 2 dieses Übereinkommens erwähnten Ersuchen werden vom Justizministerium der ersuchenden Vertragspartei dem Justizministerium der ersuchten Vertragspartei übermittelt.
+6. Ersuchen um Abschriften von Urteilen und Massnahmen nach Artikel 4 des
+Zusatzprotokolls zum Übereinkommen können unmittelbar den zuständigen Behörden übermittelt werden. Jeder Vertragsstaat kann jederzeit durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Behörden bezeichnen, die er als
+zuständige Behörden im Sinne dieses Absatzes betrachtet.
+
 3
 
 0.351.12
 
 Rechtshilfe
 
-6. Ersuchen um Abschriften von Urteilen und Massnahmen nach Artikel 4 des
-Zusatzprotokolls zum Übereinkommen können unmittelbar den zuständigen Behörden übermittelt werden. Jeder Vertragsstaat kann jederzeit durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Behörden bezeichnen, die er als
-zuständige Behörden im Sinne dieses Absatzes betrachtet.
 7. In dringenden Fällen und wenn die unmittelbare Übermittlung durch dieses
 Übereinkommen zugelassen ist, kann sie durch Vermittlung der Internationalen
 Kriminalpolizeilichen Organisation (Interpol) erfolgen.
@@ -169,19 +170,20 @@ Artikel 20 des Übereinkommens wird durch folgende Bestimmungen ersetzt:
 «1. Die Vertragsparteien verlangen nicht gegenseitig die Erstattung von Kosten aus
 der Anwendung dieses Übereinkommens oder seiner Protokolle; hiervon ausgenommen sind:
 (a) durch die Beiziehung Sachverständiger im Hoheitsgebiet der ersuchten Vertragspartei verursachte Kosten;
+(b) durch die Überstellung von Häftlingen nach Artikel 13 oder 14 des Zweiten
+Zusatzprotokolls zu diesem Übereinkommen oder Artikel 11 dieses Übereinkommens verursachte Kosten;
+(c) erhebliche oder aussergewöhnliche Kosten.
+
 8
 
 4
 
 Deutschland: Eilbedürftigkeit
 
-Zweites Zusatzprot. zum Europäischen Übereinkommen
+Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
 
 0.351.12
 
-(b) durch die Überstellung von Häftlingen nach Artikel 13 oder 14 des Zweiten
-Zusatzprotokolls zu diesem Übereinkommen oder Artikel 11 dieses Übereinkommens verursachte Kosten;
-(c) erhebliche oder aussergewöhnliche Kosten.
 2. Die Kosten für die Herstellung einer Video- oder Telefonverbindung, die Kosten
 für den Betrieb einer Video- oder Telefonverbindung im Hoheitsgebiet der ersuchten
 Vertragspartei, die Vergütung der von dieser bereitgestellten Dolmetscher und die
@@ -215,13 +217,7 @@ dem Ersuchen teilweise oder vorbehaltlich von ihr für erforderlich erachteter B
 begründen. Die ersuchte Vertragspartei unterrichtet die ersuchende Vertragspartei
 auch über die Gründe, welche die Erledigung des Ersuchens unmöglich machen oder
 wahrscheinlich erheblich verzögern.
-
-5
-
-0.351.12
 Art. 8
-
-Rechtshilfe
 
 Verfahren
 
@@ -229,7 +225,12 @@ Werden in Ersuchen Formvorschriften oder Verfahren genannt, die nach dem Recht
 der ersuchenden Vertragspartei erforderlich sind, so erledigt die ersuchte Vertragspartei, selbst wenn ihr diese Formvorschriften oder Verfahren nicht bekannt sind,
 diese Ersuchen ungeachtet des Artikels 3 des Übereinkommens und – sofern in
 diesem Protokoll nichts anderes vorgesehen ist – insoweit, als die ersuchte Erledigung den Grundprinzipien ihrer Rechtsordnung nicht zuwiderläuft.
+5
+
+0.351.12
 Art. 9
+
+Rechtshilfe
 
 Einvernahme9 per Videokonferenz
 
@@ -255,6 +256,12 @@ Vertragspartei bei der Einvernahme die Grundprinzipien der Rechtsordnung
 der ersuchten Vertragspartei verletzt, so trifft sie sofort die Massnahmen, die
 erforderlich sind, damit bei der weiteren Einvernahme diese Prinzipien beachtet werden;
 (b) zwischen den zuständigen Behörden der ersuchenden und der ersuchten Vertragspartei werden gegebenenfalls Massnahmen zum Schutz der einzuvernehmenden Person vereinbart;
+(c) die Einvernahme wird unmittelbar von oder unter Leitung der Justizbehörde
+der ersuchenden Vertragspartei nach deren innerstaatlichen Rechtsvorschriften durchgeführt;
+(d) auf Wunsch der ersuchenden Vertragspartei oder der einzuvernehmenden
+Person sorgt die ersuchte Vertragspartei dafür, dass die einzuvernehmende
+Person bei Bedarf von einem Dolmetscher unterstützt wird;
+
 9
 
 6
@@ -262,15 +269,10 @@ erforderlich sind, damit bei der weiteren Einvernahme diese Prinzipien beachtet 
 Deutschland: Anstelle von «Einvernahme» bzw. «einvernehmen» wird «Vernehmung»
 bzw. «vernehmen» verwendet (gilt für den ganzen Text).
 
-Zweites Zusatzprot. zum Europäischen Übereinkommen
+Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
 
 0.351.12
 
-(c) die Einvernahme wird unmittelbar von oder unter Leitung der Justizbehörde
-der ersuchenden Vertragspartei nach deren innerstaatlichen Rechtsvorschriften durchgeführt;
-(d) auf Wunsch der ersuchenden Vertragspartei oder der einzuvernehmenden
-Person sorgt die ersuchte Vertragspartei dafür, dass die einzuvernehmende
-Person bei Bedarf von einem Dolmetscher unterstützt wird;
 (e) die einzuvernehmende Person kann sich auf das Aussageverweigerungsrecht
 berufen, das ihr nach dem Recht der ersuchten oder der ersuchenden Vertragspartei zusteht.
 6. Unbeschadet etwaiger zum Schutz von Personen vereinbarter Massnahmen
@@ -304,19 +306,18 @@ Person als Zeuge oder Sachverständiger von einer Justizbehörde einer anderen
 Vertragspartei einvernommen werden, so kann Letztere, sofern ihr innerstaatliches
 Recht dies vorsieht, die erstgenannte Vertragspartei ersuchen, die Einvernahme per
 Telefonkonferenz, wie in den Absätzen 2–6 vorgesehen, zu ermöglichen.
-
-7
-
-0.351.12
-
-Rechtshilfe
-
 2. Eine Einvernahme per Telefonkonferenz darf nur mit Zustimmung des Zeugen
 oder des Sachverständigen erfolgen.
 3. Die ersuchte Vertragspartei bewilligt die Einvernahme per Telefonkonferenz,
 wenn der Rückgriff auf dieses Verfahren den Grundprinzipien ihrer Rechtsordnung
 nicht zuwiderläuft.
 4. Ersuchen um Einvernahme per Telefonkonferenz enthalten ausser den in Artikel 14 des Übereinkommens genannten Angaben die Bezeichnung der Justizbehörde
+7
+
+0.351.12
+
+Rechtshilfe
+
 und die Namen der Personen, welche die Einvernahme durchführen werden, sowie
 eine Angabe, dass der Zeuge oder Sachverständige einer Einvernahme per Telefonkonferenz zustimmt.
 5. Die praktischen Modalitäten der Einvernahme werden zwischen den betroffenen
@@ -344,18 +345,7 @@ Rechts Bedingungen für die Verwendung dieser Informationen durch die empfangend
 4. Ein Vertragsstaat kann jedoch jederzeit durch eine an den Generalsekretär des
 Europarats gerichtete Erklärung mitteilen, dass er sich das Recht vorbehält, nicht an
 die Bedingungen gebunden zu sein, die nach Absatz 2 von der übermittelnden Vertragspartei festgelegt worden sind, sofern er nicht zuvor über die Art dieser Informationen unterrichtet worden ist und deren Übermittlung zustimmt.
-
-10
-
-8
-
-Deutschland: vorheriges (gilt für den ganzen Text)
-
-Zweites Zusatzprot. zum Europäischen Übereinkommen
-
 Art. 12
-
-0.351.12
 
 Rückgabe
 
@@ -366,6 +356,16 @@ rechtmässigen Eigentümer zur Verfügung stellen.
 2. Bei der Anwendung der Artikel 3 und 6 des Übereinkommens kann die ersuchte
 Vertragspartei auf die Rückgabe der Gegenstände verzichten, und zwar entweder vor
 oder nach deren Übergabe an die ersuchende Vertragspartei, wenn dadurch die
+10
+
+8
+
+Deutschland: vorheriges (gilt für den ganzen Text)
+
+Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+
+0.351.12
+
 Rückgabe dieser Gegenstände an den rechtmässigen Eigentümer erleichtert wird.
 Rechte gutgläubiger Dritter bleiben unberührt.
 3. Verzichtet die ersuchte Vertragspartei auf die Rückgabe der Gegenstände, bevor
@@ -398,13 +398,6 @@ Vertragspartei unterliegt oder unterliegen wird, angerechnet.
 6. Artikel 11 Absatz 2 und Artikel 12 des Übereinkommens finden entsprechend
 Anwendung.
 7. Jeder Vertragsstaat kann jederzeit durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass für das Zustandekommen der Vereinbarung
-
-9
-
-0.351.12
-
-Rechtshilfe
-
 nach Absatz 1 generell oder unter bestimmten in der Erklärung genannten Voraussetzungen die Zustimmung nach Absatz 3 erforderlich ist.
 Art. 14
 
@@ -413,7 +406,12 @@ Persönliches Erscheinen überstellter verurteilter Personen
 Die Artikel 11 und 12 des Übereinkommens finden entsprechend auch auf Personen
 Anwendung, die im Hoheitsgebiet der ersuchten Vertragspartei nach ihrer Überstellung zur Verbüssung einer im Hoheitsgebiet der ersuchenden Vertragspartei verhängten Strafe inhaftiert sind, wenn ihr persönliches Erscheinen zur Revision des
 Urteils von der ersuchenden Vertragspartei verlangt wird.
+9
+
+0.351.12
 Art. 15
+
+Rechtshilfe
 
 Sprache der zuzustellenden Verfahrensurkunden und
 Gerichtsentscheidungen
@@ -444,14 +442,7 @@ Absatz 3 findet auf dieses Schreiben Anwendung.
 Postweg entsprechend Anwendung.
 4. Artikel 15 Absätze 1, 2 und 3 findet auch auf die Zustellung auf dem Postweg
 Anwendung.
-
-10
-
-Zweites Zusatzprot. zum Europäischen Übereinkommen
-
 Art. 17
-
-0.351.12
 
 Grenzüberschreitende Observation
 
@@ -463,6 +454,13 @@ fortzusetzen, wenn diese der grenzüberschreitenden Observation auf der Grundlag
 eines zuvor gestellten Rechtshilfeersuchens zugestimmt hat. Die Zustimmung kann
 mit Auflagen verbunden werden.
 Auf Verlangen ist die Observation den Beamten der Vertragspartei, in deren Hoheitsgebiet die Observation stattfindet, zu übergeben.
+
+10
+
+Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+
+0.351.12
+
 Das Rechtshilfeersuchen nach Satz 1 ist an die durch jede der Vertragsparteien
 bezeichnete Behörde zu richten, die befugt ist, die erbetene Zustimmung zu erteilen
 oder zu übermitteln.
@@ -489,17 +487,19 @@ erteilt worden ist.
 (c) Die observierenden Beamten müssen in der Lage sein, jederzeit ihre amtliche Funktion nachzuweisen.
 (d) Die observierenden Beamten dürfen während der Observation ihre Dienstwaffe mit sich führen, es sei denn, die ersuchte Vertragspartei hat dem ausdrücklich widersprochen; der Gebrauch der Dienstwaffe ist ausser im Fall
 von Notwehr nicht zulässig.
+(e) Das Betreten von Wohnungen und öffentlich nicht zugänglichen Grundstücken ist nicht zulässig.
+(f) Die observierenden Beamten sind nicht befugt, die zu observierende Person
+anzuhalten oder festzunehmen.
+(g) Über jeden Einsatz wird den Behörden der Vertragspartei, in deren Hoheitsgebiet der Einsatz stattgefunden hat, Bericht erstattet; dabei kann das persönliche Erscheinen der observierenden Beamten gefordert werden.
+(h) Die Behörden der Vertragspartei, aus deren Hoheitsgebiet die observierenden Beamten stammen, unterstützen auf Ersuchen die nachträglichen Ermitt-
+
 11
 
 0.351.12
 
 Rechtshilfe
 
-(e) Das Betreten von Wohnungen und öffentlich nicht zugänglichen Grundstücken ist nicht zulässig.
-(f) Die observierenden Beamten sind nicht befugt, die zu observierende Person
-anzuhalten oder festzunehmen.
-(g) Über jeden Einsatz wird den Behörden der Vertragspartei, in deren Hoheitsgebiet der Einsatz stattgefunden hat, Bericht erstattet; dabei kann das persönliche Erscheinen der observierenden Beamten gefordert werden.
-(h) Die Behörden der Vertragspartei, aus deren Hoheitsgebiet die observierenden Beamten stammen, unterstützen auf Ersuchen die nachträglichen Ermittlungen einschliesslich gerichtlicher Verfahren der Vertragspartei, in deren
+lungen einschliesslich gerichtlicher Verfahren der Vertragspartei, in deren
 Hoheitsgebiet die Observation stattgefunden hat.
 4. Jede Vertragspartei gibt bei der Unterzeichnung oder bei der Hinterlegung ihrer
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch eine an den
@@ -510,77 +510,67 @@ Erklärung ändern.
 5. Die Vertragsparteien können im Wege bilateraler Vereinbarungen den Anwendungsbereich dieses Artikels erweitern und zusätzliche Regelungen zu seiner Durchführung treffen.
 6. Eine Observation nach Absatz 2 ist nur zulässig, wenn eine der nachstehenden
 Straftaten zugrunde liegt:
+–
 
-11
-
-12
+Mord;
 
 –
 
-Mord,
+Totschlag;
 
 –
 
-Totschlag,
+Vergewaltigung;
 
 –
 
-Vergewaltigung,
+vorsätzliche Brandstiftung;
 
 –
 
-vorsätzliche Brandstiftung,
+Falschmünzerei;
 
 –
 
-Falschmünzerei,
+schwerer Diebstahl, Hehlerei und Raub;
 
 –
 
-schwerer Diebstahl, Hehlerei und Raub,
+Erpressung;
 
 –
 
-Erpressung,
+Entführung und Geiselnahme;
 
 –
 
-Entführung und Geiselnahme,
+Menschenhandel;
 
 –
 
-Menschenhandel,
+unerlaubter Verkehr mit Betäubungsmitteln;
 
 –
 
-unerlaubter Verkehr mit Betäubungsmitteln,
+Verstoss gegen die gesetzlichen Vorschriften über Waffen und Sprengstoffe;
 
 –
 
-Verstoss gegen die gesetzlichen Vorschriften über Waffen und Sprengstoffe,
+Vernichtung durch Sprengstoffe;
 
 –
 
-Vernichtung durch Sprengstoffe,
+unerlaubter Verkehr mit giftigen und schädlichen Abfällen;
 
 –
 
-unerlaubter Verkehr mit giftigen und schädlichen Abfällen,
-
-–
-
-Menschenschmuggel11,
+Menschenschmuggel11;
 
 –
 
 sexueller Missbrauch von Kindern.
-Deutschland: Schleusung von Ausländern
-
-Zweites Zusatzprot. zum Europäischen Übereinkommen
 
 Art. 18
-
-0.351.12
 
 Kontrollierte Lieferung
 
@@ -591,6 +581,16 @@ werden können.
 2. Die Entscheidung über die Durchführung kontrollierter Lieferungen wird in
 jedem Einzelfall von den zuständigen Behörden der ersuchten Vertragspartei unter
 Beachtung ihres innerstaatlichen Rechts getroffen.
+11
+
+12
+
+Deutschland: Schleusung von Ausländern
+
+Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+
+0.351.12
+
 3. Die kontrollierten Lieferungen werden gemäss den von der ersuchten Vertragspartei vorgesehenen Verfahren durchgeführt. Die Befugnis zum Einschreiten, zur
 Leitung und zur Kontrolle des Einsatzes liegt bei den zuständigen Behörden der
 ersuchten Vertragspartei.
@@ -621,13 +621,7 @@ Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch eine an den
 Generalsekretär des Europarats gerichtete Erklärung die Behörden an, die sie für die
 Zwecke des Absatzes 2 als zuständig bezeichnet. Später kann jede Vertragspartei
 jederzeit und in gleicher Weise den Wortlaut ihrer Erklärung ändern.
-
-13
-
-0.351.12
 Art. 20
-
-Rechtshilfe
 
 Gemeinsame Ermittlungsgruppen
 
@@ -638,6 +632,13 @@ Ermittlungsgruppe zur Durchführung strafrechtlicher Ermittlungen im Hoheitsgebi
 einer oder mehrerer der an der Gruppe beteiligten Vertragsparteien bilden. Die
 Zusammensetzung der Ermittlungsgruppe wird in der Vereinbarung angegeben.
 Eine gemeinsame Ermittlungsgruppe kann insbesondere gebildet werden, wenn:
+
+13
+
+0.351.12
+
+Rechtshilfe
+
 (a) im Ermittlungsverfahren einer Vertragspartei zur Aufdeckung von Straftaten
 schwierige und aufwändige Ermittlungen mit Bezügen zu anderen Vertragsparteien durchzuführen sind;
 (b) mehrere Vertragsparteien Ermittlungen zur Aufdeckung von Straftaten
@@ -666,19 +667,18 @@ Gruppe erfolgt, als «Mitglieder», während die aus anderen Vertragsparteien al
 Einsatzvertragspartei stammenden Mitglieder als «entsandte Mitglieder» gelten.
 5. Die in die gemeinsame Ermittlungsgruppe entsandten Mitglieder sind berechtigt,
 bei Ermittlungsmassnahmen im Hoheitsgebiet der Einsatzvertragspartei anwesend
-14
-
-Zweites Zusatzprot. zum Europäischen Übereinkommen
-
-0.351.12
-
 zu sein. Der Gruppenleiter kann jedoch aus besonderen Gründen nach Massgabe des
 Rechts der Vertragspartei, in deren Hoheitsgebiet der Einsatz der Gruppe erfolgt,
 anders entscheiden.
 6. Die in die gemeinsame Ermittlungsgruppe entsandten Mitglieder können nach
 Massgabe des Rechts der Vertragspartei, in deren Hoheitsgebiet der Einsatz der
-Gruppe erfolgt, vom Gruppenleiter mit der Durchführung bestimmter Ermittlungsmassnahmen betraut werden, sofern dies von den zuständigen Behörden der
-Einsatzvertragspartei und von der entsendenden Vertragspartei gebilligt worden ist.
+Gruppe erfolgt, vom Gruppenleiter mit der Durchführung bestimmter Ermittlungsmassnahmen betraut werden, sofern dies von den zuständigen Behörden der Einsatzvertragspartei und von der entsendenden Vertragspartei gebilligt worden ist.
+14
+
+Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+
+0.351.12
+
 7. Benötigt die gemeinsame Ermittlungsgruppe Ermittlungsmassnahmen, die im
 Hoheitsgebiet einer der Vertragsparteien, welche die Gruppe gebildet haben, zu
 ergreifen sind, so können die von dieser Vertragspartei in die Gruppe entsandten
@@ -708,18 +708,18 @@ gebildet haben, so vereinbart worden ist.
 11. Andere bestehende Bestimmungen oder Vereinbarungen über die Bildung oder
 den Einsatz gemeinsamer Ermittlungsgruppen werden von diesem Artikel nicht
 berührt.
-15
-
-0.351.12
-
-Rechtshilfe
-
 12. Soweit die Rechtsvorschriften der betreffenden Vertragsparteien oder die zwischen ihnen anwendbaren Übereinkünfte dies gestatten, kann vereinbart werden,
 dass sich Personen an den Tätigkeiten der gemeinsamen Ermittlungsgruppe beteiligen, die keine Vertreter der zuständigen Behörden der Vertragsparteien sind, welche
 die Gruppe gebildet haben. Die den Mitgliedern oder den entsandten Mitgliedern der
 Gruppe kraft dieses Artikels verliehenen Rechte gelten nicht für diese Personen, es
 sei denn, dass die Vereinbarung ausdrücklich etwas anderes vorsieht.
+
+15
+
+0.351.12
 Art. 21
+
+Rechtshilfe
 
 Strafrechtliche Verantwortlichkeit bei Beamten
 
@@ -755,14 +755,7 @@ ein Rechtshilfeersuchen in Bezug auf einen Zeugen, welcher der Gefahr der Bedroh
 der ersuchenden Vertragspartei und die der ersuchten Vertragspartei, Massnahmen
 zum Schutz der betroffenen Person nach Massgabe ihres innerstaatlichen Rechts zu
 vereinbaren.
-
-16
-
-Zweites Zusatzprot. zum Europäischen Übereinkommen
-
 Art. 24
-
-0.351.12
 
 Vorläufige Massnahmen
 
@@ -772,7 +765,14 @@ rechtlicher Interessen ergreifen.
 2. Die ersuchte Vertragspartei kann dem Ersuchen teilweise oder unter bestimmten
 Voraussetzungen, insbesondere durch Befristung der ergriffenen Massnahmen,
 stattgeben.
+
+16
+
+Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+
 Art. 25
+
+0.351.12
 
 Vertraulichkeit
 
@@ -808,19 +808,19 @@ den Daten den Schutz zu gewähren, den die erste Vertragspartei verlangt.
 
 4. Jede Vertragspartei, die infolge der Erledigung eines Ersuchens nach dem Übereinkommen oder einem seiner Protokolle erlangte Daten übermittelt, kann von der
 Vertragspartei, der die Daten übermittelt werden, verlangen, über deren Verwendung unterrichtet zu werden.
-17
-
-0.351.12
-
-Rechtshilfe
-
 5. Jede Vertragspartei kann durch eine an den Generalsekretär des Europarats
 gerichtete Erklärung verlangen, dass im Rahmen von Verfahren, bei denen sie die
 Übermittlung oder Verwendung personenbezogener Daten nach dem Übereinkommen oder einem seiner Protokolle hätte verweigern oder einschränken können,
 die personenbezogenen Daten, die sie einer anderen Vertragspartei übermittelt,
 von dieser nur nach ihrer vorgängigen Zustimmung zu den in Absatz 1 genannten
 Zwecken genutzt werden.
+
+17
+
+0.351.12
 Art. 27
+
+Rechtshilfe
 
 Verwaltungsbehörden
 
@@ -841,7 +841,8 @@ Gütliche Einigung
 Der Europäische Ausschuss für Strafrechtsfragen verfolgt die Auslegung
 und Anwendung des Übereinkommens und seiner Protokolle und unternimmt alles
 Notwendige, um die gütliche Behebung aller Schwierigkeiten, die sich aus der
-Anwendung des Übereinkommens und seiner Protokolle ergeben können, zu erleichtern.
+Anwendung des Übereinkommens und seiner Protokolle ergeben können, zu
+erleichtern.
 
 Kapitel III
 Art. 30
@@ -857,20 +858,20 @@ Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekret
 2. Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der dritten Ratifikations-, Annahmeoder Genehmigungsurkunde folgt.
 3. Für jeden Unterzeichnerstaat, der seine Ratifikations-, Annahme- oder Genehmigungsurkunde später hinterlegt, tritt das Protokoll am ersten Tag des Monats in
 Kraft, der auf einen Zeitabschnitt von drei Monaten nach der Hinterlegung folgt.
-
-18
-
-Zweites Zusatzprot. zum Europäischen Übereinkommen
-
 Art. 31
-
-0.351.12
 
 Beitritt
 
 1. Jeder Nichtmitgliedstaat, der dem Übereinkommen beigetreten ist, kann diesem
 Protokoll beitreten, nachdem es in Kraft getreten ist.
 2. Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generalsekretär des Europarats.
+
+18
+
+Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+
+0.351.12
+
 3. Für jeden beitretenden Staat tritt das Protokoll am ersten Tag des Monats in
 Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Beitrittsurkunde folgt.
 Art. 32
@@ -901,13 +902,6 @@ oder teilweise zurückziehen; die Erklärung wird mit ihrem Eingang wirksam.
 4. Eine Vertragspartei, die einen Vorbehalt zu einem der in Absatz 2 erwähnten
 Artikel dieses Protokolls angebracht hat, kann nicht verlangen, dass eine andere
 Vertragspartei diesen Artikel anwendet. Sie kann jedoch, wenn es sich um einen
-
-19
-
-0.351.12
-
-Rechtshilfe
-
 Teilvorbehalt oder einen bedingten Vorbehalt handelt, die Anwendung des betreffenden Artikels insoweit verlangen, als sie selbst den Artikel angenommen hat.
 Art. 34
 
@@ -915,6 +909,12 @@ Kündigung
 
 1. Jede Vertragspartei kann dieses Protokoll durch eine an den Generalsekretär des
 Europarats gerichtete Notifikation für sich kündigen.
+19
+
+0.351.12
+
+Rechtshilfe
+
 2. Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär
 folgt.
 3. Die Kündigung des Übereinkommens hat ohne weiteres auch die Kündigung
@@ -941,9 +941,9 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 0.351.12
 
-Zweites Zusatzprot. zum Europäischen Übereinkommen
+Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
 
-Geltungsbereich am 24. April 201312
+Geltungsbereich am 21. Juli 201612
 Vertragsstaaten
 
 Ratifikation
@@ -957,8 +957,10 @@ Bosnien und Herzegowina*
 Bulgarien*
 Chile*
 Dänemark*
+Deutschland*
 Estland*
 Frankreich*
+Georgien*
 Irland*
 Israel*
 Kroatien*
@@ -966,12 +968,14 @@ Lettland*
 Litauen*
 Malta*
 Mazedonien*
+Moldau*
 Montenegro*
 Niederlande*
 Norwegen*
 Polen*
 Portugal*
 Rumänien*
+Schweden*
 Schweiz*
 Serbien*
 Slowakei*
@@ -979,6 +983,7 @@ Slowenien*
 Tschechische Republik*
 Ukraine*
 Vereinigtes Königreich*
+Zypern*
 
 20. Juni
 2002
@@ -992,9 +997,13 @@ Vereinigtes Königreich*
 2011 B
 15. Januar
 2003
+20. Februar
+2015
 9. September 2004
 6. Februar
 2012
+10. Januar
+2014
 26. Juli
 2011
 20. März
@@ -1008,6 +1017,8 @@ Vereinigtes Königreich*
 12. April
 2012
 16. Dezember 2008
+8. August
+2013
 20. Oktober
 2008
 20. Dezember 2010
@@ -1017,6 +1028,8 @@ Vereinigtes Königreich*
 16. Januar
 2007
 29. November 2004
+20. Januar
+2014
 4. Oktober
 2004
 26. April
@@ -1030,6 +1043,8 @@ Vereinigtes Königreich*
 14. September 2011
 30. Juni
 2010
+12. Februar
+2015
 
 1. Februar
 2004
@@ -1043,10 +1058,14 @@ Vereinigtes Königreich*
 1. September 2011
 1. Februar
 2004
+1. Juni
+2015
 1. Januar
 2005
 1. Juni
 2012
+1. Mai
+2014
 1. November 2011
 1. Juli
 2006
@@ -1060,6 +1079,7 @@ Vereinigtes Königreich*
 2012
 1. April
 2009
+1. Dezember 2013
 1. Februar
 2009
 1. April
@@ -1072,6 +1092,8 @@ Vereinigtes Königreich*
 2007
 1. März
 2005
+1. Mai
+2014
 1. Februar
 2005
 1. August
@@ -1086,17 +1108,20 @@ Vereinigtes Königreich*
 2012
 1. Oktober
 2010
+1. Juni
+2015
 
-*
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
+Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 12
 
-AS 2005 353, 2007 1377, 2010 3119 und 2013 1319. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2005 333, 2007 1377, 2010 3119, 2013 1319, 2016 2855.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1159,19 +1184,20 @@ http://www.rhf.admin.ch/etc/medialib/data/rhf.Par.0002.File.tmp/direktverkehrd.p
 Art. 17 Abs. 4 (Grenzüberschreitende Observation)
 Die Schweiz erklärt, dass für die Erledigung von Ersuchen nach Artikel 17 folgende
 Behörden zuständig sind:
-–
 
 22
 
-das Bundesamt für Polizei in Bern;
+–
 
-Zweites Zusatzprot. zum Europäischen Übereinkommen
+das Bundesamt für Polizei in Bern;
 
 –
 
-0.351.12
-
 die Polizeikommandos der Kantone.
+
+Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+
+0.351.12
 
 Ersuchen an die Schweiz nach Artikel 17 Absätze 1 und 2 sind zu richten:
 –
