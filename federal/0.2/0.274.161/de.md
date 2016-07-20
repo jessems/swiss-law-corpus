@@ -4,8 +4,8 @@ sr: "0.274.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229"
 title: "Europäisches Übereinkommen vom 7. Juni 1968 betreffend Auskünfte über ausländisches Recht"
 lang: "de"
-version: "2011-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229/20111208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1233_1229_1229-20111208-de-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229/20160721/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1233_1229_1229-20160721-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. März 19702
 Schweizerische Ratifikationsurkunde hinterlegt am 19. August 1970
 In Kraft getreten für die Schweiz am 20. November 1970
 
-(Stand am 8. Dezember 2011)
+(Stand am 21. Juli 2016)
 
 Präambel
 Die Mitgliedstaaten des Europarates, die dieses Übereinkommen
@@ -30,6 +30,7 @@ in der Überzeugung, dass die Einrichtung eines Systems zwischenstaatlicher Hilf
 das den gerichtlichen Behörden die Beschaffung von Auskünften über ausländisches
 Recht erleichtern soll, dazu beitragen wird, dieses Ziel zu erreichen,
 haben folgendes vereinbart:
+
 Art. 1
 
 Anwendungsbereich des Übereinkommens
@@ -59,9 +60,10 @@ In der Schweiz: das Bundesamt für Justiz.
 
 1
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 0.274.161
+
 b)
 
 zu derartigen Ersuchen das Weitere gemäss Artikel 6 zu veranlassen.
@@ -99,19 +101,20 @@ wenn dies zum besseren Verständnis des Ersuchens notwendig ist.
 andere als die in Artikel 1 Absatz 1 angeführten Rechtsgebiete betreffen, sofern
 diese Punkte mit denen im Zusammenhang stehen, auf die sich das Ersuchen in
 erster Linie bezieht.
-4. Ist das Ersuchen nicht von einer gerichtlichen Behörde abgefasst, so ist ihm die
-gerichtliche Entscheidung beizufügen, durch die es genehmigt worden ist.
+
 4
 
 2
 
 In der Schweiz: das Bundesamt für Justiz.
 
-Auskünfte über ausländisches Recht
-
-Art. 5
+Auskünfte über ausländisches Recht. Europäisches Übereink.
 
 0.274.161
+
+4. Ist das Ersuchen nicht von einer gerichtlichen Behörde abgefasst, so ist ihm die
+gerichtliche Entscheidung beizufügen, durch die es genehmigt worden ist.
+Art. 5
 
 Übermittlung des Auskunftsersuchens
 
@@ -161,9 +164,10 @@ die Empfangsstelle gewandt hat, der gerichtlichen Behörde zu übermitteln.
 
 3
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 0.274.161
+
 Art. 10
 
 Pflicht zur Beantwortung
@@ -214,10 +218,9 @@ Kosten
 1. Mit Ausnahme der in Artikel 6 Absatz 3 angeführten Kosten, die der ersuchende
 Staat zu zahlen hat, dürfen für die Antwort Gebühren oder Auslagen irgendwelcher
 Art nicht erhoben werden.
-
 4
 
-Auskünfte über ausländisches Recht
+Auskünfte über ausländisches Recht. Europäisches Übereink.
 
 0.274.161
 
@@ -265,7 +268,7 @@ Geltungsdauer des Übereinkommens und Kündigung
 
 5
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 0.274.161
 
@@ -308,11 +311,11 @@ die im Archiv des Europarates hinterlegt wird. Der Generalsekretär des Europara
 
 6
 
-Auskünfte über ausländisches Recht
+Auskünfte über ausländisches Recht. Europäisches Übereink.
 
 0.274.161
 
-Geltungsbereich am 8. Dezember 20115
+Geltungsbereich am 21. Juli 20165
 Vertragsstaaten
 
 Ratifikation
@@ -325,6 +328,7 @@ Albanien
 Aserbaidschan
 Belarus
 Belgien
+Bosnien und Herzegowina*
 Bulgarien
 Costa Rica
 Dänemark
@@ -338,11 +342,13 @@ Georgien
 Griechenland
 Island
 Italien
+Kroatien*
 Lettland
 Liechtenstein
 Litauen
 Luxemburg
 Malta
+Marokko
 Mazedonien
 Mexiko
 Moldau*
@@ -356,9 +362,6 @@ Portugal
 Rumänien
 Russland
 Schweden
-Schweiz
-Serbien
-Slowakei
 
 17. Mai
 2001
@@ -368,6 +371,8 @@ Slowakei
 1997 B
 16. Oktober
 1973
+17. Mai
+2013
 31. Januar
 1991 B
 15. März
@@ -389,6 +394,8 @@ Slowakei
 1997
 17. Januar
 1974
+18. August
+2013
 1. Mai
 1991
 16. Juni
@@ -414,6 +421,8 @@ Slowakei
 1969
 10. April
 1972
+6. Februar
+2014
 5. August
 1998
 6. November 1972 B
@@ -422,6 +431,8 @@ Slowakei
 14. September 1977
 22. Januar
 1969
+19. Juni
+2013
 15. Januar
 2003
 21. Februar
@@ -446,11 +457,6 @@ Slowakei
 1991 B
 30. Oktober
 1969
-19. August
-1970
-30. Mai
-2002 B
-5. Dezember 1996
 
 11. Juli
 1972
@@ -462,6 +468,8 @@ Slowakei
 1970
 11. Juli
 1972
+7. Mai
+2014
 6. November 1998
 7. Februar
 1973
@@ -469,6 +477,7 @@ Slowakei
 1997
 15. Dezember 1977
 17. Dezember 1969
+20. September 2013
 16. April
 2003
 22. Mai
@@ -493,21 +502,15 @@ Slowakei
 1991
 1. Februar
 1970
-20. November 1970
-31. August
-2002
-6. März
-1997
 
 5
 
-AS 1976 1946, 1978 73, 1984 228, 1987 769, 1991 942, 2004 3661 und 2012 103.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 1976 1946, 1978 73, 1984 228, 1987 769, 1991 942, 2004 3661, 2012 103 und
+2016 2743. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 0.274.161
 
@@ -519,16 +522,24 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Schweiz
+Serbien
+Slowakei
 Slowenien
 Spanien
 Tschechische Republik
 Türkei
-Ukraine
+Ukraine*
 Ungarn
 Vereinigtes Königreich
 Jersey
 Zypern
 
+19. August
+1970
+30. Mai
+2002 B
+5. Dezember 1996
 1. April
 1998
 19. November 1973 B
@@ -536,7 +547,7 @@ Zypern
 1998
 19. Dezember 1975
 13. Juni
-1994 B
+1994
 16. November 1989 B
 16. September 1969
 12. März
@@ -544,6 +555,11 @@ Zypern
 16. April
 1969
 
+20. November 1970
+31. August
+2002
+6. März
+1997
 2. Juli
 1998
 20. Februar
@@ -559,12 +575,9 @@ Zypern
 1970
 17. Dezember 1969
 
-*
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
+Eu
 
 8
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite des Europarates:
-www.conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.

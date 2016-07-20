@@ -4,8 +4,8 @@ sr: "0.274.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229"
 title: "Convention européenne du 7 juin 1968 dans le domaine de l'information sur le droit étranger"
 lang: "fr"
-version: "2011-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229/20111208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1233_1229_1229-20111208-fr-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229/20160721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1233_1229_1229-20160721-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,16 +20,17 @@ Approuvée par l’Assemblée fédérale le 18 mars 19701
 Instrument de ratification déposé par la Suisse le 19 août 1970
 Entrée en vigueur pour la Suisse le 20 novembre 1970
 
-(Etat le 8 décembre 2011)
+(Etat le 21 juillet 2016)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
-Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses Membres;
-Convaincus que l’établissement d’un système d’entraide internationale en vue de
+convaincus que l’établissement d’un système d’entraide internationale en vue de
 faciliter l’obtention par les autorités judiciaires d’informations sur le droit étranger
 contribuerait à la réalisation de ce but,
 sont convenus de ce qui suit:
+
 Art. 1
 
 Champ d’application de la Convention
@@ -57,11 +58,9 @@ b)
 
 de donner suite à ces demandes, conformément à l’art. 6.
 
-Cet organe devra être un service ministériel ou un autre organe étatique.
-
 RO 1970 1229 ; FF 1969 II 827
 1
-Art. 1er al. 1 de l’AF du 18 mars 1970 (RO 1970 1205)
+Art. 1er al. 1 de l’AF du 18 mars 1970 (RO 1970 1205).
 2
 En Suisse: l’Office fédéral de la justice.
 
@@ -69,8 +68,9 @@ En Suisse: l’Office fédéral de la justice.
 
 0.274.161
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
+Cet organe devra être un service ministériel ou un autre organe étatique.
 2. Chaque Partie Contractante aura la faculté de créer ou désigner un ou plusieurs
 organes3 (ci-après dénommés «organes de transmission») chargés de recevoir les
 demandes de renseignements provenant de ses autorités judiciaires et de les transmettre à l’organe de réception étranger compétent. La tâche dévolue à l’organe de
@@ -115,7 +115,7 @@ connexité avec les points principaux de la demande.
 
 En Suisse: l’Office fédéral de la justice.
 
-Information sur le droit étranger
+Information sur le droit étranger. Conv. européenne
 
 Art. 5
 
@@ -170,7 +170,7 @@ dispositions de l’art. 11, l’obligation d’y donner suite, conformément au
 
 0.274.161
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 2. Lorsque la réponse n’est pas formulée par l’organe de réception lui-même, celuici restera notamment tenu de veiller à ce qu’une réponse soit fournie dans les conditions prévues à l’art. 12.
 Art. 11
@@ -219,7 +219,7 @@ entre Elles, aux dispositions du paragraphe précédent.
 
 4
 
-Information sur le droit étranger
+Information sur le droit étranger. Conv. européenne
 
 Art. 16
 
@@ -274,7 +274,7 @@ Convention en adressant une notification au Secrétaire Général du Conseil de 
 
 0.274.161
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 3. La dénonciation prendra effet six mois après la date de la réception de la notification par le Secrétaire Général.
 Art. 21
@@ -315,9 +315,9 @@ l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera co
 
 0.274.161
 
-Information sur le droit étranger
+Information sur le droit étranger. Conv. européenne
 
-Champ d’application de la convention le 8 décembre 20114
+Champ d’application le 21 juillet 20164
 Etats parties
 
 Ratification
@@ -330,9 +330,11 @@ Autriche
 Azerbaïdjan
 Bélarus
 Belgique
+Bosnie et Herzégovine*
 Bulgarie
 Chypre
 Costa Rica
+Croatie*
 Danemark
 Espagne
 Estonie
@@ -351,6 +353,7 @@ Lituanie
 Luxembourg
 Macédoine
 Malte
+Maroc
 Mexique
 Moldova*
 Monténégro
@@ -360,9 +363,6 @@ Aruba
 Pologne
 Portugal
 République tchèque
-Roumanie
-Royaume-Uni
-Jersey
 
 17 mai
 18 décembre
@@ -370,9 +370,11 @@ Jersey
 26 juin
 2 juillet
 16 octobre
+17 mai
 31 janvier
 16 avril
 15 mars
+6 février
 9 mars
 19 novembre
 28 avril
@@ -385,9 +387,11 @@ Jersey
 2000 A
 1997 A
 1973
+2013
 1991 A
 1969
 1976 A
+2014
 1970
 1973 A
 1997
@@ -400,9 +404,11 @@ Jersey
 27 septembre
 3 octobre
 17 janvier
+18 août
 1er mai
 17 décembre
 16 juin
+7 mai
 10 juin
 20 février
 29 juillet
@@ -415,9 +421,11 @@ Jersey
 2000
 1997
 1974
+2013
 1991
 1969
 1976
+2014
 1970
 1974
 1997
@@ -436,6 +444,7 @@ Jersey
 14 septembre
 15 janvier
 22 janvier
+19 juin
 21 février
 14 mars
 6 juin
@@ -445,9 +454,6 @@ Jersey
 14 septembre
 7 août
 24 juin
-26 avril
-16 septembre
-12 mars
 
 1972
 1999 A
@@ -461,6 +467,7 @@ Jersey
 1977
 2003
 1969
+2013
 2003 A
 2002
 2006 S
@@ -470,9 +477,6 @@ Jersey
 1992
 1978
 1998
-1991 A
-1969
-1970 A
 
 11 juillet
 19 juin
@@ -486,6 +490,7 @@ Jersey
 15 décembre
 16 avril
 17 décembre
+20 septembre
 22 mai
 15 juin
 6 juin
@@ -495,9 +500,6 @@ Jersey
 15 décembre
 8 novembre
 25 septembre
-27 juillet
-17 décembre
-12 mars
 
 1972
 1999
@@ -511,6 +513,7 @@ Jersey
 1977
 2003
 1969
+2013
 2003
 2002
 2006
@@ -520,23 +523,20 @@ Jersey
 1992
 1978
 1998
-1991
-1969
-1970
 
 4
 
 Entrée en vigueur
 
-RO 1976 1946, 1978 72, 1984 228, 1987 769, 1991 942, 2004 3661 et 2012 103. Une
-version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites)
+RO 1976 1946, 1978 72, 1984 228, 1987 769, 1991 942, 2004 3661, 2012 103,
+2016 2743. Une version du champ d’application mise à jour est publiée sur le site web du
+DFAE (www.dfae.admin.ch/traites)
 
 7
 
 0.274.161
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Etats parties
 
@@ -544,6 +544,9 @@ Ratification
 Adhésion (A)
 Succession (S)
 
+Roumanie
+Royaume-Uni
+Jersey
 Russie
 Serbie
 Slovaquie
@@ -551,8 +554,11 @@ Slovénie
 Suède
 Suisse
 Turquie
-Ukraine
+Ukraine*
 
+26 avril
+16 septembre
+12 mars
 12 février
 30 mai
 5 décembre
@@ -562,12 +568,11 @@ Ukraine
 19 décembre
 13 juin
 
-*
-
-8
-
 Entrée en vigueur
 
+1991 A
+1969
+1970 A
 1991 A
 2002 A
 1996
@@ -575,8 +580,11 @@ Entrée en vigueur
 1969
 1970
 1975
-1994 A
+1994
 
+27 juillet
+17 décembre
+12 mars
 13 mai
 31 août
 6 mars
@@ -587,6 +595,9 @@ Entrée en vigueur
 14 septembre
 
 1991
+1969
+1970
+1991
 2002
 1997
 1998
@@ -595,7 +606,10 @@ Entrée en vigueur
 1976
 1994
 
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe
-(www.conventions.coe.int) ou obtenus à la Direction du droit international public (DDIP),
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe:
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+
+8
