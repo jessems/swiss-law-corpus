@@ -4,13 +4,12 @@ sr: "0.101.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807"
 title: "Protocole n<sup>o</sup> 6 du 28 avril 1983 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales concernant l'abolition de la peine de mort"
 lang: "fr"
-version: "2008-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20080117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20080117-fr-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20160721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20160721-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.101.06
-
 Texte original
 
 Protocole no 6
@@ -23,15 +22,18 @@ Instrument de ratification déposé par la Suisse le 13 octobre 1987
 Entré en vigueur pour la Suisse le 1er novembre 1987
 Amendé par le Protocole no 11 du 11 mai 19942
 
-(Etat le 17 janvier 2008)
+(Etat le 21
+
+juillet 2016)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole à la
 Convention de sauvegarde des droits de l’homme et des libertés fondamentales,
 signée à Rome le 4 novembre 19503 (ci-après dénommée «la Convention»),
-Considérant que les développements intervenus dans plusieurs Etats membres du
+considérant que les développements intervenus dans plusieurs Etats membres du
 Conseil de l’Europe expriment une tendance générale en faveur de l’abolition de la
 peine de mort;
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
+
 Art. 1
 
 Abolition de la peine de mort
@@ -113,7 +115,7 @@ du dépôt de l’instrument de ratification, d’acceptation ou d’approbation
 
 2
 
-Abolition de la peine de mort – Prot. no 6
+Abolition de la peine de mort. Prot. no 6
 
 Art. 9
 
@@ -121,7 +123,8 @@ Art. 9
 
 Fonctions du dépositaire
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
+Conseil:
 a)
 
 toute signature;
@@ -152,10 +155,13 @@ certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 17 janvier 20084
+Champ d’application le 21 juillet 20164
 Etats parties
 
 Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
 
 Albanie
 Allemagne*
@@ -189,12 +195,6 @@ Moldova
 Monaco
 Monténégro
 Norvège
-Pays-Bas*
-Antilles néerlandaises
-Aruba
-Pologne
-Portugal
-Roumanie
 
 21 septembre
 5 juillet
@@ -228,12 +228,6 @@ Roumanie
 30 novembre
 6 juin
 25 octobre
-25 avril
-25 avril
-25 avril
-30 octobre
-2 octobre
-20 juin
 
 4
 
@@ -273,12 +267,6 @@ Entrée en vigueur
 2005
 2006 S
 1988
-1986
-1986
-1986
-2000
-1986
-1994
 
 1er octobre
 1er août
@@ -312,12 +300,6 @@ Entrée en vigueur
 1er décembre
 6 juin
 1er novembre
-1er mai
-1er mai
-1er mai
-1er novembre
-1er novembre
-1er juillet
 
 2000
 1989
@@ -351,24 +333,34 @@ Entrée en vigueur
 2005
 2006
 1988
-1986
-1986
-1986
-2000
-1986
-1994
 
+RO 1987 1807, 1990 228, 1991 792, 1993 2989, 2002 683, 2006 589, 2008 643,
+2016 2735.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.101.06
 
-Abolition de la peine de mort – Prot. no 6
+Abolition de la peine de mort. Prot. no 6
 
 Etats parties
 
 Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
 
+Entrée en vigueur
+
+Pays-Bas*
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Pologne
+Portugal
+Roumanie
 Royaume-Uni
 Guernesey
 Ile de Man
@@ -383,6 +375,27 @@ République tchèque
 Turquie
 Ukraine*
 
+25 avril
+25 avril
+25 avril
+
+1986
+1986
+1986
+
+1er mai
+1er mai
+1er mai
+
+1986
+1986
+1986
+
+25 avril
+25 avril
+30 octobre
+2 octobre
+20 juin
 20 mai
 20 mai
 20 mai
@@ -397,10 +410,11 @@ Ukraine*
 12 novembre
 4 avril
 
-*
-
-Entrée en vigueur
-
+1986
+1986
+2000
+1986
+1994
 1999
 1999
 1999
@@ -415,6 +429,11 @@ Entrée en vigueur
 2003
 2000
 
+1er mai
+1er mai
+1er novembre
+1er novembre
+1er juillet
 1er juin
 1er juin
 1er juin
@@ -429,6 +448,11 @@ Entrée en vigueur
 1er décembre
 1er mai
 
+1986
+1986
+2000
+1986
+1994
 1999
 1999
 1999
@@ -443,12 +467,11 @@ Entrée en vigueur
 2003
 2000
 
-Réserves et déclaration.
-Les réserves et déclarations ne sont pas publiées au RO.
-Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du
-Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+* Réserves et déclaration.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe:
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 5
 

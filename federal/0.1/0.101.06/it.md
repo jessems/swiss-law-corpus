@@ -4,8 +4,8 @@ sr: "0.101.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807"
 title: "Protocollo n. 6 del 28 aprile 1983 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali relativo all'abolizione della pena di morte"
 lang: "it"
-version: "2008-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20080117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20080117-it-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20160721/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20160721-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,14 +23,16 @@ Strumenti di ratificazione depositati dalla Svizzera il 13 ottobre 1987
 Entrato in vigore per la Svizzera il 1° novembre 1987
 Emendato dal Prot. n. 11 dell’11 mag. 19943
 
-(Stato 17 gennaio 2008)
+(Stato 21 luglio 2016)
 
-Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo alla Convenzione per la salvaguardia dei Diritti dell’uomo e delle Libertà fondamentali,
+Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo alla
+Convenzione per la salvaguardia dei Diritti dell’uomo e delle Libertà fondamentali,
 firmata a Roma il 4 novembre 19504 (qui di seguito denominata «la Convenzione»),
 considerando che gli sviluppi verificatisi in vari Stati membri del Consiglio
 d’Europa esprimono una tendenza generale a favore dell’abolizione della pena di
 morte:
 hanno convenuto quanto segue:
+
 Art. 1
 
 Abolizione della pena di morte
@@ -53,8 +55,7 @@ dell’articolo 15 della Convenzione.
 
 RU 1987 1807; FF 1986 II 417
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 20 mar. 1987 (RU 1987 1806).
 3
@@ -116,7 +117,7 @@ vincolato dal Protocollo, questo entrerà in vigore il primo giorno del mese suc
 
 2
 
-Abolizione della pena di morte – Prot. n.6
+Abolizione della pena di morte. Prot. n. 6
 
 Art. 9
 
@@ -154,10 +155,13 @@ ugualmente fede, in un solo esemplare che sarà depositato negli archivi del Con
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 17 gennaio 20085
+Campo d'applicazione il 21 luglio 20165
 Stati partecipanti
 
 Ratifica
+
+Entrata in vigore
+
 Dichiarazione di
 successione (S)
 
@@ -193,13 +197,15 @@ Monaco
 Montenegro
 Norvegia
 Paesi Bassi*
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia
-Portogallo
-Regno Unito
-Guernesey
-Isola di Man
+5
+
+4
 
 21 settembre
 22 gennaio
@@ -232,20 +238,6 @@ Isola di Man
 30 novembre
 6 giugno
 25 ottobre
-25 aprile
-25 aprile
-25 aprile
-30 ottobre
-2 ottobre
-20 maggio
-20 maggio
-20 maggio
-
-5
-
-4
-
-Entrata in vigore
 
 2000
 1996
@@ -278,14 +270,6 @@ Entrata in vigore
 2005
 2006 S
 1988
-1986
-1986
-1986
-2000
-1986
-1999
-1999
-1999
 
 1° ottobre
 2000
@@ -340,34 +324,54 @@ Entrata in vigore
 6 giugno
 2006
 1° novembre 1988
-1° maggio
+
+25 aprile
+25 aprile
+
 1986
+1986
+
+1° maggio
+1° maggio
+
+25 aprile
+25 aprile
+30 ottobre
+
+1986
+1986
+2000
+
 1° maggio
 1986
 1° maggio
 1986
 1° novembre 2000
-1° novembre 1986
-1° giugno
-1999
-1° giugno
-1999
-1° giugno
-1999
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 1987 1807, 1990 228, 1991 792, 1993 2989, 2002 683, 2006 589, 2008 643,
+2016 2735. Una versione aggiornata del campo d’applicazione è pubblicata sul
+sito Internet del DFAE (www.dfae.admin.ch/trattati).
+
+1986
+1986
 
 0.101.06
 
-Abolizione della pena di morte – Prot. n.6
+Abolizione della pena di morte. Prot. n. 6
 
 Stati partecipanti
 
 Ratifica
+
+Entrata in vigore
+
 Dichiarazione di
 successione (S)
 
+Portogallo
+Regno Unito
+Guernesey
+Isola di Man
 Jersey
 Romania
 San Marino
@@ -381,6 +385,10 @@ Turchia
 Ucraina*
 Ungheria
 
+2 ottobre
+20 maggio
+20 maggio
+20 maggio
 20 maggio
 20 giugno
 22 marzo
@@ -394,10 +402,10 @@ Ungheria
 4 aprile
 5 novembre
 
-*
-
-Entrata in vigore
-
+1986
+1999
+1999
+1999
 1999
 1994
 1989
@@ -411,6 +419,13 @@ Entrata in vigore
 2000
 1992
 
+1° novembre 1986
+1° giugno
+1999
+1° giugno
+1999
+1° giugno
+1999
 1° giugno
 1999
 1° luglio
@@ -432,9 +447,9 @@ Entrata in vigore
 2000
 1° dicembre 1992
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francese, ed inglese, si
-possono consultare sul sito internet del Consiglio d’Europa:
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francese, ed inglese,
+si possono consultare sul sito internet del Consiglio d’Europa:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione
 del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
