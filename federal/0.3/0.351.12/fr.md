@@ -4,12 +4,13 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Deuxième Protocole additionnel du 8 novembre 2001 à la Convention européenne d'entraide judiciaire en matière pénale"
 lang: "fr"
-version: "2013-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20130424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20130424-fr-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20160721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20160721-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.351.12
+
 Texte original
 
 Deuxième Protocole additionnel
@@ -20,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 4 octobre 2004
 Entré en vigueur pour la Suisse le 1er février 2005
 
-(Etat le 24 avril 2013)
+(Etat le 21 juillet 2016)
 
 Les Etats membres du Conseil de l’Europe,
 signataires du présent Protocole,
@@ -38,6 +39,15 @@ pour la protection des personnes à l’égard du traitement automatisé des don
 caractère personnel6, faite à Strasbourg le 28 janvier 1981,
 sont convenus de ce qui suit:
 
+Chapitre I
+Art. 1
+
+Champ d’application
+
+L’art. 1 de la Convention est remplacé par les dispositions suivantes:
+«1. Les Parties s’engagent à s’accorder mutuellement, selon les dispositions de la
+présente Convention et dans les meilleurs délais, l’entraide judiciaire la plus large
+possible dans toute procédure visant des infractions dont la répression est, au
 RO 2005 333; FF 2003 2873
 1
 RO 2005 331
@@ -46,7 +56,7 @@ RS 0.192.030
 3
 RS 0.351.1
 4
-Non publié dans le RO.
+Non publié au RO.
 5
 RS 0.101
 6
@@ -58,15 +68,6 @@ RS 0.235.1
 
 Entraide judiciaire
 
-Chapitre I
-Art. 1
-
-Champ d’application
-
-L’art. 1 de la Convention est remplacé par les dispositions suivantes:
-«1. Les Parties s’engagent à s’accorder mutuellement, selon les dispositions de la
-présente Convention et dans les meilleurs délais, l’entraide judiciaire la plus large
-possible dans toute procédure visant des infractions dont la répression est, au
 moment où l’entraide est demandée, de la compétence des autorités judiciaires de la
 Partie requérante.
 2. La présente Convention ne s’applique ni à l’exécution des décisions d’arrestation
@@ -90,8 +91,8 @@ demande d’entraide réponde mieux aux besoins de la Partie requérante et, de 
 permet d’éviter des demandes d’entraide supplémentaires.»
 Art. 3
 
-Transfèrement temporaire de personnes détenues, sur le territoire
-de la Partie requérante
+Transfèrement temporaire de personnes détenues, sur le territoire de
+la Partie requérante
 
 L’art. 11 de la Convention est remplacé par les dispositions suivantes:
 «1. Toute personne détenue dont la comparution personnelle aux fins d’instruction,
@@ -103,18 +104,19 @@ Le transfèrement pourra être refusé:
 (a) si la personne détenue n’y consent pas;
 (b) si sa présence est nécessaire dans une procédure pénale en cours sur le territoire de la Partie requise;
 (c) si son transfèrement est susceptible de prolonger sa détention, ou
-2
-
-Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
-
-0.351.12
-
 (d) si d’autres considérations impérieuses s’opposent à son transfèrement sur le
 territoire de la Partie requérante.
 2. Sous réserve des dispositions de l’art. 2 de la présente Convention, dans un cas
 prévu au par. 1, le transit de la personne détenue par un territoire d’un Etat tiers sera
 accordé sur demande, accompagnée de tous les documents utiles, adressée par le
 Ministère de la Justice de la Partie requérante au Ministère de la Justice de la Partie
+
+2
+
+Entraide judiciaire en matière pénale. 2e Prot. add.
+
+0.351.12
+
 requise du transit. Toute Partie pourra refuser d’accorder le transit de ses ressortissants.
 3. La personne transférée devra rester en détention sur le territoire de la Partie
 requérante et, le cas échéant, sur le territoire de la Partie requise du transit, à moins
@@ -148,15 +150,17 @@ la Justice de la Partie requise.
 additionnel à la Convention peuvent être adressées directement aux autorités compétentes. Tout Etat contractant pourra, à tout moment, par déclaration adressée au
 Secrétaire Général du Conseil de l’Europe, indiquer les autorités qu’il considérera
 compétentes aux fins du présent paragraphe.
+7. En cas d’urgence et lorsque la transmission directe est admise par la présente
+Convention, elle pourra s’effectuer par l’intermédiaire de l’Organisation internationale de police criminelle (Interpol).
+8. Toute Partie pourra, à tout moment, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, se réserver le droit de soumettre l’exécution des deman-
+
 3
 
 0.351.12
 
 Entraide judiciaire
 
-7. En cas d’urgence et lorsque la transmission directe est admise par la présente
-Convention, elle pourra s’effectuer par l’intermédiaire de l’Organisation internationale de police criminelle (Interpol).
-8. Toute Partie pourra, à tout moment, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, se réserver le droit de soumettre l’exécution des demandes d’entraide judiciaire, ou de certaines d’entre elles, à une ou plusieurs des conditions suivantes:
+des d’entraide judiciaire, ou de certaines d’entre elles, à une ou plusieurs des conditions suivantes:
 (a) une copie de la demande doit être adressée à l’autorité centrale y désignée;
 (b) la demande, sauf lorsqu’elle est urgente, doit être adressée à l’autorité centrale y désignée;
 (c) dans le cas d’une transmission directe pour motif d’urgence, une copie soit
@@ -187,17 +191,17 @@ application des art. 13 ou 14 du Deuxième Protocole additionnel à la présente
 liés à la mise à disposition de la liaison vidéo ou téléphonique dans la Partie requise,
 la rémunération des interprètes qu’elle fournit et les indemnités versées aux témoins
 ainsi que leurs frais de déplacement dans la Partie requise sont remboursés par la
-
-4
-
-Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
-
-0.351.12
-
 Partie requérante à la Partie requise, à moins que les Parties n’en conviennent
 autrement.
 3. Les Parties se consultent en vue de déterminer les conditions de paiement des
 frais susceptibles d’être réclamés en vertu des dispositions du par. 1, let. c, du présent article.
+
+4
+
+Entraide judiciaire en matière pénale. 2e Prot. add.
+
+0.351.12
+
 4. Les dispositions du présent article s’appliquent sans préjudice de l’application
 des dispositions de l’art. 10, par. 3, de la présente Convention.»
 Art. 6
@@ -231,24 +235,23 @@ Procédure
 Nonobstant les dispositions de l’art. 3 de la Convention, lorsqu’une demande prescrit une formalité ou une procédure donnée qu’impose la législation de la Partie
 requérante, même si la formalité ou la procédure demandée n’est pas familière à la
 Partie requise, cette Partie donne satisfaction à la demande dans la mesure où cela
-n’est pas contraire aux principes fondamentaux de son droit, sauf dispositions
-contraires du présent Protocole.
+n’est pas contraire aux principes fondamentaux de son droit, sauf dispositions contraires du présent Protocole.
 Art. 9
 
 Audition par vidéoconférence
 
 1. Si une personne qui se trouve sur le territoire d’une Partie doit être entendue
 comme témoin ou expert par les autorités judiciaires d’une autre Partie, cette dernière peut demander, s’il est inopportun ou impossible pour la personne à entendre
+de comparaître en personne sur son territoire, que l’audition ait lieu par vidéoconférence, conformément aux par. 2 à 7.
+2. La Partie requise consent à l’audition par vidéoconférence pour autant que le
+recours à cette méthode ne soit pas contraire aux principes fondamentaux de son
+droit et à condition qu’elle dispose des moyens techniques permettant d’effectuer
 5
 
 0.351.12
 
 Entraide judiciaire
 
-de comparaître en personne sur son territoire, que l’audition ait lieu par vidéoconférence, conformément aux par. 2 à 7.
-2. La Partie requise consent à l’audition par vidéoconférence pour autant que le
-recours à cette méthode ne soit pas contraire aux principes fondamentaux de son
-droit et à condition qu’elle dispose des moyens techniques permettant d’effectuer
 l’audition. Si la Partie requise ne dispose pas des moyens techniques permettant une
 vidéoconférence, la Partie requérante peut les mettre à la disposition de la Partie
 requise avec l’accord de cette dernière.
@@ -283,16 +286,16 @@ transmis par l’autorité compétente de la Partie requise à l’autorité com
 Partie requérante.
 7. Chaque Partie prend les mesures nécessaires pour que, lorsque des témoins ou
 des experts sont entendus sur son territoire, conformément au présent article, et refusent de témoigner alors qu’ils sont tenus de le faire, ou font de fausses dépositions,
-6
-
-Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
-
-0.351.12
-
 son droit national s’applique comme il s’appliquerait si l’audition avait lieu dans le
 cadre d’une procédure nationale.
 8. Les Parties peuvent, si elles le souhaitent, appliquer également les dispositions du
-présent article, lorsqu’il y a lieu et avec l’accord de leurs autorités judiciaires compétentes, aux auditions par vidéoconférence auxquelles participe la personne poursuivie pénalement ou le suspect. Dans ce cas, la décision de tenir la vidéoconférence
+présent article, lorsqu’il y a lieu et avec l’accord de leurs autorités judiciaires compétentes, aux auditions par vidéoconférence auxquelles participe la personne pour6
+
+Entraide judiciaire en matière pénale. 2e Prot. add.
+
+0.351.12
+
+suivie pénalement ou le suspect. Dans ce cas, la décision de tenir la vidéoconférence
 et la manière dont elle se déroule doivent faire l’objet d’un accord entre les Parties
 concernées et être conformes à leur droit national et aux instruments internationaux
 en la matière. Les auditions auxquelles participe la personne poursuivie pénalement
@@ -324,13 +327,7 @@ Parties concernées. Lorsqu’elle accepte ces modalités, la Partie requise s�
 (c) à vérifier que le témoin ou l’expert accepte l’audition par conférence téléphonique.
 6. L’Etat requis peut donner son consentement sous réserve de l’application, en tout
 ou en partie, des dispositions pertinentes de l’art. 9, par. 5 et 7.
-
-7
-
-0.351.12
 Art. 11
-
-Entraide judiciaire
 
 Transmission spontanée d’informations
 
@@ -338,6 +335,12 @@ Transmission spontanée d’informations
 compétentes d’une autre Partie des informations recueillies dans le cadre de leur
 propre enquête lorsqu’elles estiment que la communication de ces informations
 pourrait aider la Partie destinataire à engager ou à mener à bien des investigations ou
+7
+
+0.351.12
+
+Entraide judiciaire
+
 des procédures, ou lorsque ces informations pourraient aboutir à une demande formulée par cette Partie en vertu de la Convention ou de ses Protocoles.
 2. La Partie qui fournit l’information peut, conformément à son droit national, soumettre à certaines conditions son utilisation par la Partie destinataire.
 3. La Partie destinataire est tenue de respecter ces conditions.
@@ -364,26 +367,25 @@ recours découlant de la législation fiscale ou douanière sur ces objets.
 requise de percevoir auprès du propriétaire légitime des taxes ou droits de douane.
 Art. 13
 
-Transfèrement temporaire de personnes détenues, sur le territoire
-de la Partie requise
+Transfèrement temporaire de personnes détenues, sur le territoire de
+la Partie requise
 
 1. En cas d’accord entre les autorités compétentes des Parties concernées, une Partie
 qui a demandé une mesure d’instruction nécessitant la présence d’une personne
 détenue sur son territoire peut transférer temporairement cette personne sur le territoire de la Partie où l’instruction doit avoir lieu.
 2. L’accord prévoit les modalités du transfèrement temporaire de la personne et le
 délai dans lequel elle doit être renvoyée sur le territoire de la Partie requérante.
-
-8
-
-Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
-
-0.351.12
-
 3. S’il est exigé que la personne concernée consente à son transfèrement, une déclaration de consentement ou une copie de celle-ci est fournie sans tarder à la Partie
 requise.
 4. La personne transférée devra rester en détention sur le territoire de la Partie
 requise et, le cas échéant, sur le territoire de la Partie du transit, à moins que la Partie
 requérante du transfèrement ne demande sa mise en liberté.
+8
+
+Entraide judiciaire en matière pénale. 2e Prot. add.
+
+0.351.12
+
 5. La période de détention sur le territoire de la Partie requise est déduite de la durée
 de la détention que doit ou devra subir la personne concernée sur le territoire de la
 Partie requérante.
@@ -421,6 +423,11 @@ Art. 16
 Remise par voie postale
 
 1. Les autorités judiciaires compétentes de toute Partie peuvent envoyer directement, par voie postale, des actes de procédure et des décisions judiciaires, aux personnes qui se trouvent sur le territoire de toute autre Partie.
+2. Les actes de procédure et les décisions judiciaires sont accompagnés d’une note
+indiquant que le destinataire peut obtenir de l’autorité identifiée dans la note des
+informations sur ses droits et obligations concernant la remise des pièces. Les dispositions du par. 3 de l’art. 15 du présent Protocole s’appliquent à cette note.
+3. Les dispositions des art. 8, 9 et 12 de la Convention s’appliquent par analogie à la
+remise par voie postale.
 
 9
 
@@ -428,11 +435,6 @@ Remise par voie postale
 
 Entraide judiciaire
 
-2. Les actes de procédure et les décisions judiciaires sont accompagnés d’une note
-indiquant que le destinataire peut obtenir de l’autorité identifiée dans la note des
-informations sur ses droits et obligations concernant la remise des pièces. Les dispositions du par. 3 de l’art. 15 du présent Protocole s’appliquent à cette note.
-3. Les dispositions des art. 8, 9 et 12 de la Convention s’appliquent par analogie à la
-remise par voie postale.
 4. Les dispositions des par. 1, 2 et 3 de l’art. 15 du présent Protocole s’appliquent
 également à la remise par voie postale.
 Art. 17
@@ -463,16 +465,17 @@ de la frontière.
 3. L’observation visée aux par. 1 et 2 ne peut être exercée qu’aux conditions générales suivantes:
 (a) Les agents observateurs doivent se conformer aux dispositions du présent
 article et au droit de la Partie sur le territoire de laquelle ils opèrent; ils doivent obtempérer aux injonctions des autorités localement compétentes.
-10
-
-Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
-
-0.351.12
-
 (b) Sous réserve des situations prévues au par. 2, les agents se munissent durant
 l’observation d’un document attestant que l’autorisation a été accordée.
 (c) Les agents observateurs devront être en mesure de justifier à tout moment de
 leur qualité officielle.
+
+10
+
+Entraide judiciaire en matière pénale. 2e Prot. add.
+
+0.351.12
+
 (d) Les agents observateurs peuvent emporter leur arme de service pendant
 l’observation, sauf décision contraire expresse de la Partie requise; son utilisation est interdite sauf en cas de légitime défense.
 (e) L’entrée dans les domiciles et les lieux non accessibles au public est interdite.
@@ -533,11 +536,6 @@ trafic illicite de stupéfiants et substances psychotropes;
 –
 
 infractions aux dispositions légales en matière d’armes et explosifs;
-11
-
-0.351.12
-
-Entraide judiciaire
 
 –
 
@@ -554,8 +552,12 @@ trafic d’étrangers;
 –
 
 abus sexuel d’enfant.
+11
 
+0.351.12
 Art. 18
+
+Entraide judiciaire
 
 Livraison surveillée
 
@@ -591,14 +593,7 @@ adressée au Secrétaire Général du Conseil de l’Europe, indiquera les autor
 qu’elle désigne comme compétentes aux fins du par. 2 du présent article. Par la
 suite, toute Partie peut, à tout moment et de la même manière, changer les termes de
 sa déclaration.
-
-12
-
-Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
-
 Art. 20
-
-0.351.12
 
 Equipes communes d’enquête
 
@@ -606,6 +601,12 @@ Equipes communes d’enquête
 accord, créer une équipe commune d’enquête, avec un objectif précis et pour une
 durée limitée pouvant être prolongée avec l’accord de toutes les Parties, pour effectuer des enquêtes pénales dans une ou plusieurs des Parties qui créent l’équipe. La
 composition de l’équipe est arrêtée dans l’accord.
+12
+
+Entraide judiciaire en matière pénale. 2e Prot. add.
+
+0.351.12
+
 Une équipe commune d’enquête peut notamment être créée lorsque:
 (a) dans le cadre d’une procédure d’enquête menée par une Partie pour détecter
 des infractions, il y a lieu d’effectuer des enquêtes difficiles et impliquant la
@@ -635,19 +636,18 @@ de laquelle l’équipe intervient sont désignés comme «membres détachés».
 Toutefois, le responsable de l’équipe peut, pour des raisons particulières, en décider
 autrement, dans le respect du droit de la Partie sur le territoire de laquelle l’équipe
 intervient.
-
-13
-
-0.351.12
-
-Entraide judiciaire
-
 6. Les membres détachés de l’équipe commune d’enquête peuvent, conformément
 au droit de la Partie d’intervention, se voir confier, par le responsable de l’équipe, la
 tâche de prendre certaines mesures d’enquête, moyennant le consentement des autorités compétentes de la Partie d’intervention et de la Partie qui a procédé au détachement.
 7. Lorsque l’équipe commune d’enquête a besoin que des mesures d’enquête soient
 prises dans une des Parties qui l’ont créée, les membres détachés auprès de l’équipe
 par ladite Partie peuvent demander à leurs autorités compétentes de prendre ces
+13
+
+0.351.12
+
+Entraide judiciaire
+
 mesures. Ces mesures sont considérées dans la Partie en question selon les conditions qui s’appliqueraient si elles étaient demandées dans le cadre d’une enquête
 nationale.
 8. Lorsque l’équipe commune d’enquête a besoin de l’aide d’une Partie autre que
@@ -676,13 +676,6 @@ ou arrangements existants relatifs à la création ou à l’intervention d’é
 12. Dans la mesure où le droit des Parties concernées ou les dispositions de tout
 instrument juridique applicable entre elles le permettent, des arrangements peuvent
 être conclus pour que des personnes autres que des représentants des autorités compétentes des Parties qui créent l’équipe commune d’enquête prennent part aux activités de l’équipe. Les droits conférés aux membres et aux membres détachés auprès
-
-14
-
-Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
-
-0.351.12
-
 de l’équipe en vertu du présent article ne s’appliquent pas à ces personnes, sauf disposition contraire figurant explicitement dans l’accord.
 Art. 21
 
@@ -692,7 +685,14 @@ Au cours des opérations visées aux art. 17 à 20, les fonctionnaires d’une P
 que la Partie d’intervention sont assimilés aux agents de celle-ci en ce qui concerne
 les infractions dont ils seraient victimes ou qu’ils commettraient, à moins qu’il n’en
 soit convenu autrement entre les Parties concernées.
+
+14
+
+Entraide judiciaire en matière pénale. 2e Prot. add.
+
 Art. 22
+
+0.351.12
 
 Responsabilité civile en ce qui concerne les fonctionnaires
 
@@ -726,13 +726,7 @@ preuve, de maintenir une situation existante, ou de protéger des intérêts jur
 menacés.
 2. La Partie requise peut faire droit à la demande partiellement ou sous réserve de
 conditions, notamment en limitant la durée des mesures prises.
-
-15
-
-0.351.12
 Art. 25
-
-Entraide judiciaire
 
 Confidentialité
 
@@ -744,6 +738,13 @@ Art. 26
 Protection des données
 
 1. Les données à caractère personnel transmises d’une Partie à une autre en conséquence de l’exécution d’une demande faite au titre de la Convention ou de l’un de
+
+15
+
+0.351.12
+
+Entraide judiciaire
+
 ses Protocoles ne peuvent être utilisées par la Partie à laquelle elles ont été transmises:
 (a) qu’aux fins des procédures auxquelles s’applique la Convention ou l’un de
 ses Protocoles,
@@ -775,14 +776,7 @@ de l’Europe, exiger que, dans le cadre de procédures pour lesquelles elle aur
 refuser ou limiter la transmission ou l’utilisation de données à caractère personnel
 conformément aux dispositions de la Convention ou d’un de ses Protocoles, les données à caractère personnel qu’elle transmet à une autre Partie ne soient utilisées par
 cette dernière aux fins visées au par. 1 qu’avec son accord préalable.
-
-16
-
-Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
-
 Art. 27
-
-0.351.12
 
 Autorités administratives
 
@@ -795,7 +789,14 @@ Rapports avec d’autres traités
 Les dispositions du présent Protocole ne font pas obstacle aux règles plus détaillées
 contenues dans les accords bilatéraux ou multilatéraux conclus entre des Parties en
 application de l’art. 26, par. 3, de la Convention.
+
+16
+
+Entraide judiciaire en matière pénale. 2e Prot. add.
+
 Art. 29
+
+0.351.12
 
 Règlement amiable
 
@@ -824,13 +825,7 @@ Protocole après l’entrée en vigueur de celui-ci.
 2. Une telle adhésion se fera par le dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
 3. Pour tout Etat adhérent, le Protocole entrera en vigueur le premier jour du mois
 qui suit l’expiration d’une période de trois mois après la date de dépôt de l’instrument d’adhésion.
-
-17
-
-0.351.12
 Art. 32
-
-Entraide judiciaire
 
 Application territoriale
 
@@ -841,6 +836,13 @@ Secrétaire Général du Conseil de l’Europe, étendre l’application du pré
 Protocole entrera en vigueur le premier jour du mois suivant l’expiration d’une
 période de trois mois après la date de réception de la déclaration par le Secrétaire
 Général.
+
+17
+
+0.351.12
+
+Entraide judiciaire
+
 3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification
 adressée au Secrétaire Général du Conseil de l’Europe. Ledit retrait prendra effet le
 premier jour du mois qui suit l’expiration d’une période de trois mois après la date
@@ -871,13 +873,7 @@ d’une période de trois mois après la date à laquelle le Secrétaire Génér
 reçu notification.
 3. La dénonciation de la Convention entraîne automatiquement la dénonciation du
 présent Protocole.
-18
-
-Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
-
 Art. 35
-
-0.351.12
 
 Notifications
 
@@ -888,6 +884,12 @@ de l’Europe et à tout Etat ayant adhéré au présent Protocole:
 d’adhésion;
 (c) toute date d’entrée en vigueur du présent Protocole, conformément aux
 art. 30 et 31;
+18
+
+Entraide judiciaire en matière pénale. 2e Prot. add.
+
+0.351.12
+
 (d) tous autres actes, déclarations, notifications ou communications ayant trait
 au présent Protocole.
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
@@ -902,28 +904,32 @@ ainsi qu’à tout Etat non membre ayant adhéré à la Convention.
 
 Entraide judiciaire
 
-Champ d’application le 24 avril 20137
+Champ d’application le 21 juillet 20167
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie
+Allemagne*
 Arménie*
 Belgique*
 Bosnie et Herzégovine*
 Bulgarie*
 Chili*
+Chypre*
 Croatie*
 Danemark*
 Estonie*
 France*
+Géorgie*
 Irlande*
 Israël*
 Lettonie*
 Lituanie*
 Macédoine*
 Malte*
+Moldova*
 Monténégro*
 Norvège*
 Pays-Bas*
@@ -935,25 +941,30 @@ Royaume-Uni*
 Serbie*
 Slovaquie*
 Slovénie*
+Suède*
 Suisse*
 Ukraine*
 
 20 juin
+20 février
 8 décembre
 9 mars
 7 novembre
 11 mai
 30 mai
+12 février
 28 mars
 15 janvier
 9 septembre
 6 février
+10 janvier
 26 juillet
 20 mars
 30 mars
 6 avril
 16 décembre
 12 avril
+8 août
 20 octobre
 6 novembre
 20 décembre
@@ -965,27 +976,32 @@ Ukraine*
 26 avril
 11 janvier
 26 mars
+20 janvier
 4 octobre
 14 septembre
 
 Entrée en vigueur
 
 2002
+2015
 2010
 2009
 2007
 2004
 2011 A
+2015
 2007
 2003
 2004
 2012
+2014
 2011
 2006 A
 2004
 2004
 2008
 2012
+2013
 2008
 2012
 2010
@@ -997,81 +1013,94 @@ Entrée en vigueur
 2007
 2005
 2013
+2014
 2004
 2011
 
 1er février
-2004
-1er avril
-2011
-1er juillet
-2009
-1er mars
-2008
-1er septembre 2004
-1er septembre 2011
-1er juillet
-2007
-1er février
-2004
-1er janvier
-2005
 1er juin
-2012
-1er novembre 2011
-1er juillet
-2006
-1er juillet
-2004
-1er août
-2004
 1er avril
-2009
-1er août
-2012
-1er février
-2009
-1er mars
-2013
-1er avril
-2011
-1er février
-2004
-1er mai
-2007
 1er juillet
-2006
 1er mars
-2005
-1er octobre 2010
-1er août
-2007
-1er mai
-2005
+1er septembre
+1er septembre
+1er juin
 1er juillet
-2013
 1er février
-2005
 1er janvier
+1er juin
+1er mai
+1er novembre
+1er juillet
+1er juillet
+1er août
+1er avril
+1er août
+1er décembre
+1er février
+1er mars
+1er avril
+1er février
+1er mai
+1er juillet
+1er mars
+1er octobre
+1er août
+1er mai
+1er juillet
+1er mai
+1er février
+1er janvier
+
+2004
+2015
+2011
+2009
+2008
+2004
+2011
+2015
+2007
+2004
+2005
+2012
+2014
+2011
+2006
+2004
+2004
+2009
+2012
+2013
+2009
+2013
+2011
+2004
+2007
+2006
+2005
+2010
+2007
+2005
+2013
+2014
+2005
 2012
 
-*
-
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 7
 
-RO 2005 352, 2007 1377, 2010 3119, 2013 1319.
+20
+
+RO 2005 333 1821, 2007 1377, 2010 3119, 2013 1319, 2016 2855.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-20
-
-Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
+Entraide judiciaire en matière pénale. 2e Prot. add.
 
 0.351.12
 
