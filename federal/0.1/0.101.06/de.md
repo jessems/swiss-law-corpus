@@ -4,8 +4,8 @@ sr: "0.101.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807"
 title: "Protokoll Nr. 6 vom 28. April 1983 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten über die Abschaffung der Todesstrafe"
 lang: "de"
-version: "2008-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20080117/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20080117-de-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20160721/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20160721-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,12 +23,15 @@ Schweizerische Ratifikationsurkunde hinterlegt am 13. Oktober 1987
 In Kraft getreten für die Schweiz am 1. November 1987
 Geändert durch das Protokoll Nr. 11 vom 11. Mai 19943
 
-(Stand am 17. Januar 2008)
+(Stand am 21. Juli 2016)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll zu der am
-4. November 19504 in Rom unterzeichneten Konvention zum Schutz der Menschenrechte und Grundfreiheiten (im folgenden als «Konvention» bezeichnet)
-unterzeichnen in der Erwägung, dass die in verschiedenen Mitgliedstaaten des Europarats eingetretene Entwicklung eine allgemeine Tendenz zugunsten der Abschaffung der Todesstrafe zum Ausdruck bringt –
+4. November 19504 in Rom unterzeichneten Konvention zum Schutz der
+Menschenrechte und Grundfreiheiten (im folgenden als «Konvention» bezeichnet)
+unterzeichnen –
+in der Erwägung, dass die in verschiedenen Mitgliedstaaten des Europarats eingetretene Entwicklung eine allgemeine Tendenz zugunsten der Abschaffung der Todesstrafe zum Ausdruck bringt –
 haben folgendes vereinbart:
+
 Art. 1
 
 Abschaffung der Todesstrafe
@@ -50,8 +53,7 @@ Von diesem Protokoll darf nicht nach Artikel 15 der Konvention abgewichen werden
 
 AS 1987 1807; BBl 1986 II 589
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 1987 1806
 3
@@ -74,7 +76,9 @@ Art. 5
 
 Räumlicher Geltungsbereich
 
-(1) Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme- oder Genehmigungsurkunde einzelne oder mehrere Hoheitsgebiete bezeichnen, auf die dieses Protokoll Anwendung findet.
+(1) Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner
+Ratifikations-, Annahme- oder Genehmigungsurkunde einzelne oder mehrere
+Hoheitsgebiete bezeichnen, auf die dieses Protokoll Anwendung findet.
 (2) Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Protokolls auf jedes weitere in der
 Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses
 Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf den Eingang der Erklärung
@@ -103,11 +107,14 @@ Inkrafttreten
 (1) Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf den Tag folgt, an
 dem fünf Mitgliedstaaten des Europarats nach Artikel 7 ihre Zustimmung ausgedrückt
 haben, durch das Protokoll gebunden zu sein.
-(2) Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch das Protokoll gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der auf die Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
+(2) Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch das
+Protokoll gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der auf die
+Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
 
 2
 
-Abschaffung der Todessstrafe - Protokoll Nr. 6
+Konvention zum Schutz der Menschenrechte und
+Grundfreiheiten über die Abschaffung der Todessstrafe. Prot. Nr. 6
 
 Art. 9
 
@@ -126,8 +133,8 @@ jede Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde;
 
 c)
 
-jeden Zeitpunkt des Inkrafttretens dieses Protokolls nach den Artikeln 5 und
-8;
+jeden Zeitpunkt des Inkrafttretens dieses Protokolls nach den Artikeln 5
+und 8;
 
 d)
 
@@ -147,10 +154,12 @@ Mitgliedstaaten des Europarats beglaubigte Abschriften.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 17. Januar 20085
+Geltungsbereich am 21. Juli 20165
 Vertragsstaaten
 
 Ratifikation
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
@@ -183,18 +192,15 @@ Monaco
 Montenegro
 Niederlande*
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen
 Österreich
 Polen
 Portugal
 Rumänien
-San Marino
-Schweden
-Schweiz
-Serbien
-Slowakei
-Slowenien
 
 21. September 2000
 22. Januar
@@ -245,28 +251,6 @@ Slowenien
 1986
 25. April
 1986
-25. Oktober
-1988
-5. Januar
-1984
-30. Oktober
-2000
-2. Oktober
-1986
-20. Juni
-1994
-22. März
-1989
-9. Februar
-1984
-13. Oktober
-1987
-3. März
-2004
-18. März
-1992
-28. Juni
-1994
 
 1. Oktober
 2000
@@ -325,6 +309,19 @@ Slowenien
 1986
 1. Mai
 1986
+
+25. April
+25. April
+25. Oktober
+5. Januar
+30. Oktober
+2. Oktober
+20. Juni
+
+1. Mai
+1986
+1. Mai
+1986
 1. November 1988
 1. März
 1985
@@ -332,35 +329,42 @@ Slowenien
 1. November 1986
 1. Juli
 1994
-1. April
-1989
-1. März
-1985
-1. November 1987
-1. April
-2004
-1. Januar
-1993
-1. Juli
-1994
 
 5
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+1986
+1986
+1988
+1984
+2000
+1986
+1994
+
+AS 1987 1807, 1990 228, 1991 792, 1993 2989, 2002 683, 2006 589, 2008 643,
+2016 2735. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.101.06
 
-Abschaffung der Todessstrafe - Protokoll Nr. 6
+Konvention zum Schutz der Menschenrechte und
+Grundfreiheiten über die Abschaffung der Todessstrafe. Prot. Nr. 6
 
 Vertragsstaaten
 
 Ratifikation
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
+San Marino
+Schweden
+Schweiz
+Serbien
+Slowakei
+Slowenien
 Spanien
 Tschechische Republik
 Türkei
@@ -372,6 +376,18 @@ Insel Man
 Jersey
 Zypern*
 
+22. März
+1989
+9. Februar
+1984
+13. Oktober
+1987
+3. März
+2004
+18. März
+1992
+28. Juni
+1994
 14. Januar
 1985
 18. März
@@ -391,6 +407,17 @@ Zypern*
 19. Januar
 2000
 
+1. April
+1989
+1. März
+1985
+1. November 1987
+1. April
+2004
+1. Januar
+1993
+1. Juli
+1994
 1. März
 1985
 1. Januar
@@ -410,13 +437,11 @@ Zypern*
 1. Februar
 2000
 
-*
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 
 5
 
