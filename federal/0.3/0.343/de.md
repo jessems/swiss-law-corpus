@@ -4,8 +4,8 @@ sr: "0.343"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/761_761_761"
 title: "Übereinkommen vom 21. März 1983 über die Überstellung verurteilter Personen"
 lang: "de"
-version: "2010-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20100719/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20100719-de-pdf-a.pdf"
+version: "2016-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20160721/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20160721-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Januar 1988
 In Kraft getreten für die Schweiz am 1. Mai 1988
 
-(Stand am 19. Juli 2010)
+(Stand am 21. Juli 2016)
 
 Die Mitgliedstaaten des Europarats und die anderen Staaten, die dieses
 Übereinkommen unterzeichnen,
@@ -32,6 +32,7 @@ verhängte Sanktion in ihrer Heimat zu verbüssen;
 in der Erwägung, dass dieses Ziel am besten dadurch erreicht werden kann, dass sie
 in ihr eigenes Land überstellt werden,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Begriffsbestimmungen
@@ -53,12 +54,6 @@ c.
 «Urteilsstaat» den Staat, in dem die Sanktion gegen die Person, die überstellt
 werden kann oder überstellt worden ist, verhängt worden ist;
 
-d.
-
-«Vollstreckungsstaat» den Staat, in den die verurteilte Person zum Vollzug
-der gegen sie verhängten Sanktion überstellt werden kann oder überstellt
-worden ist.
-
 AS 1988 761; BBl 1986 III 769
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
@@ -69,9 +64,16 @@ AS 1988 759
 1
 
 0.343
-Art. 2
 
 Strafvollzug
+
+d.
+
+«Vollstreckungsstaat» den Staat, in den die verurteilte Person zum Vollzug
+der gegen sie verhängten Sanktion überstellt werden kann oder überstellt
+worden ist.
+
+Art. 2
 
 Allgemeine Grundsätze
 
@@ -115,17 +117,17 @@ dass sich der Urteils- und der Vollstreckungsstaat auf die Überstellung geeinig
 2. In Ausnahmefällen können sich die Vertragsparteien auch dann auf eine Überstellung einigen, wenn die Dauer der an der verurteilten Person noch zu vollziehenden Sanktion kürzer ist als die in Absatz 1 Buchstabe c vorgesehene.
 3. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung seine Absicht bekanntgeben, in seinen Beziehungen zu anderen Vertragsparteien die Anwendung eines der in Artikel 9
 Absatz 1 Buchstaben a und b vorgesehenen Verfahren auszuschliessen.
-4. Jeder Staat kann jederzeit durch eine an den Generalsekretär des Europarats
-gerichtete Erklärung für seinen Bereich den Begriff «Staatsangehöriger» im Sinne
-dieses Übereinkommens bestimmen.
 
 2
 
 Überstellung verurteilter Personen. Übereink.
 
-Art. 4
-
 0.343
+
+4. Jeder Staat kann jederzeit durch eine an den Generalsekretär des Europarats
+gerichtete Erklärung für seinen Bereich den Begriff «Staatsangehöriger» im Sinne
+dieses Übereinkommens bestimmen.
+Art. 4
 
 Informationspflicht
 
@@ -173,16 +175,17 @@ Art. 6
 Unterlagen
 
 1. Auf Ersuchen des Urteilsstaats stellt ihm der Vollstreckungsstaat folgende Unterlagen zur Verfügung:
-a.
-
-ein Schriftstück oder eine Erklärung, woraus hervorgeht, dass die verurteilte
-Person Staatsangehöriger des Vollstreckungsstaats ist;
 
 3
 
 0.343
 
 Strafvollzug
+
+a.
+
+ein Schriftstück oder eine Erklärung, woraus hervorgeht, dass die verurteilte
+Person Staatsangehöriger des Vollstreckungsstaats ist;
 
 b.
 
@@ -234,15 +237,15 @@ Art. 8
 Wirkungen der Überstellung für den Urteilsstaat
 
 1. Durch die Übernahme der verurteilten Person durch die Behörden des Vollstreckungsstaats wird der Vollzug der Sanktion im Urteilsstaat ausgesetzt.
-2. Der Urteilsstaat darf die Sanktion nicht weiter vollziehen, wenn der Vollstreckungsstaat den Vollzug der Sanktion für abgeschlossen erachtet.
 
 4
 
 Überstellung verurteilter Personen. Übereink.
 
-Art. 9
-
 0.343
+
+2. Der Urteilsstaat darf die Sanktion nicht weiter vollziehen, wenn der Vollstreckungsstaat den Vollzug der Sanktion für abgeschlossen erachtet.
+Art. 9
 
 Wirkungen der Überstellung für den Vollstreckungsstaat
 
@@ -540,7 +543,7 @@ dieses Übereinkommens beteiligt haben, sowie allen zum Beitritt zu diesem Über
 
 Überstellung verurteilter Personen. Übereink.
 
-Geltungsbereich am 19. Juli 20104
+Geltungsbereich am 21. Juli 20164
 Vertragsstaaten
 
 Ratifikation
@@ -586,7 +589,6 @@ Malta*
 Mauritius*
 Mazedonien
 Mexiko*
-Moldau*
 
 4. April
 2000
@@ -660,8 +662,6 @@ Moldau*
 1999 N
 13. Juli
 2007 B
-12. Mai
-2004
 
 1. August
 2000
@@ -726,13 +726,11 @@ Moldau*
 2004
 1. November 1999
 1. November 2007
-1. September 2004
 
 4
 
-AS 1988 771 2074, 1990 1068, 1991 945, 2004 4305, 2007 1373 und 2010 3455.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1988 761 2074, 1990 1068, 1991 945, 2004 4305, 2007 1373, 2010 3455 und
+2016 2851. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 11
 
@@ -747,10 +745,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Moldau*
+Mongolei*
 Montenegro
-Niederlande*
-Aruba*
-Niederländische Antillen*
+Niederlande
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen*
 Österreich*
 Panama*
@@ -769,7 +772,7 @@ Tonga
 Trinidad und Tobago
 Tschechische Republika
 Türkei*
-Ukraine
+Ukraine*
 Ungarn*
 Venezuela
 Vereinigte Staaten*
@@ -788,9 +791,30 @@ Montserrat*
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)*
 
+12. Mai
+2004
+7. April
+2016 B
 6. Juni
 2006 N
 30. September 1987
+28. Februar
+1996
+28. Februar
+1996
+
+1. September 2004
+1. August
+2016
+6. Juni
+2006
+1. Januar
+1988
+1. Juni
+1996
+1. Juni
+1996
+
 28. Februar
 1996
 28. Februar
@@ -842,10 +866,6 @@ Henderson und Pitcairn)*
 10. September 2002
 2. September 1988
 
-6. Juni
-2006
-1. Januar
-1988
 1. Juni
 1996
 1. Juni
@@ -942,20 +962,15 @@ Henderson und Pitcairn)*
 
 Vertragsstaaten
 
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)*
-Zypern
-*
-**
-
-Inkrafttreten
-
 Ratifikation
 Beitritt (B)
 
-23. Januar
+St. Helena und Nebengebiete
+(Ascension und Tristan da Cunha)* 23. Januar
+Zypern
 18. April
+
+Inkrafttreten
 
 1987
 1986
@@ -966,14 +981,13 @@ Beitritt (B)
 1987
 1986
 
-Vorbehalte und Erklärungen siehe hiernach.
-Einwendungen siehe hiernach.
+* Vorbehalte und Erklärungen.
+** Einwendungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Datum der Hinterlegung der Ratifikationsurkunde durch die Tschechoslowakei.
-
-a
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
+Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Datum der Hinterlegung der Ratifikationsurkunde durch die Tschechoslowakei.
 
 Vorbehalte und Erklärungen
 Schweiz5
@@ -1012,7 +1026,7 @@ muss;
 
 Art. 1 Abs. 2 des BB vom 18. Juni 1987 (AS 1988 759)
 Die Bezeichnung der Verwaltungseinheit in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 
 13
