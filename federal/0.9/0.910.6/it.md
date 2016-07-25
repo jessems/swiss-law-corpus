@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Trattato internazionale del 3 novembre 2001 sulle risorse fitogenetiche per l'alimentazione e l'agricoltura (con allegati)"
 lang: "it"
-version: "2014-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20140617/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20140617-it-pdf-a.pdf"
+version: "2016-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20160726/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20160726-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 18 giugno 20042
 Ratificato con strumenti depositati dalla Svizzera il 22 novembre 2004
 Entrato in vigore per la Svizzera il 20 febbraio 2005
 
-(Stato 17 giugno 2014)
+(Stato 26 luglio 2016)
 
 Preambolo
 Le Parti contraenti,
@@ -34,8 +34,7 @@ ultimi dipendono tutti in modo rilevante da risorse fitogenetiche per l’alimen
 l’agricoltura provenienti dall’esterno;
 riconoscendo che la conservazione, la ricerca, la raccolta, la caratterizzazione, la
 valutazione e la documentazione delle risorse fitogenetiche per l’alimentazione e
-l’agricoltura sono essenziali per il conseguimento degli obiettivi fissati nella
-Dichiarazione di Roma sulla sicurezza alimentare mondiale e nel Piano d’azione del
+l’agricoltura sono essenziali per il conseguimento degli obiettivi fissati nella Dichiarazione di Roma sulla sicurezza alimentare mondiale e nel Piano d’azione del
 Vertice mondiale dell’alimentazione nonché per la realizzazione di uno sviluppo
 agricolo sostenibile per le generazioni presenti e future e riconoscendo, altresì, che
 occorre rafforzare urgentemente la capacità dei paesi in via di sviluppo e dei paesi in
@@ -53,8 +52,7 @@ umani;
 
 RU 2005 1789; FF 2003 6351
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 2
 RU 2005 1787
 
@@ -97,16 +95,6 @@ delle Nazioni Unite per l’alimentazione e l’agricoltura (in prosieguo «FAO�
 dell’articolo XIV del suo atto costitutivo3;
 convengono quanto segue:
 
-3
-
-2
-
-RS 0.910.5
-
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
-
-0.910.6
-
 Parte I: Introduzione
 Art. 1
 
@@ -115,6 +103,16 @@ Obiettivi
 1.1 Gli obiettivi del presente Trattato sono la conservazione e l’uso sostenibile delle
 risorse fitogenetiche per l’alimentazione e l’agricoltura e la ripartizione giusta ed equa
 dei vantaggi derivanti dalla loro utilizzazione al fine di perseguire un’agricoltura
+3
+
+2
+
+RS 0.910.5
+
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
+
+0.910.6
+
 sostenibile e la sicurezza alimentare in conformità alla Convenzione sulla diversità
 biologica4.
 1.2 Per raggiungere tali obiettivi occorre stabilire dei legami stretti tra il presente
@@ -145,6 +143,12 @@ Per «centro d’origine» si intende una zona geografica in cui una specie vege
 coltivata o selvatica, ha sviluppato per la prima volta le sue caratteristiche distintive.
 Per «centro di diversità vegetale» si intende una zona geografica caratterizzata da un
 alto livello di diversità genetica per le specie coltivate in condizioni in situ.
+Art. 3
+
+Campo di applicazione
+
+Il presente Trattato ha per oggetto le risorse fitogenetiche per l’alimentazione e
+l’agricoltura.
 
 4
 
@@ -153,14 +157,8 @@ RS 0.451.43
 3
 
 0.910.6
-Art. 3
 
 Promozione dell’agricoltura in generale
-
-Campo di applicazione
-
-Il presente Trattato ha per oggetto le risorse fitogenetiche per l’alimentazione e
-l’agricoltura.
 
 Parte II: Disposizioni generali
 Art. 4
@@ -171,17 +169,14 @@ Ciascuna delle Parti contraenti provvede a conformare le proprie leggi, i propri
 regolamenti e le proprie procedure agli obblighi contratti in virtù del presente Trattato.
 Art. 5
 
-Conservazione, ricerca, raccolta, caratterizzazione, valutazione
-e documentazione delle risorse fitogenetiche per l’alimentazione
-e l’agricoltura
+Conservazione, ricerca, raccolta, caratterizzazione, valutazione e
+documentazione delle risorse fitogenetiche per l’alimentazione e
+l’agricoltura
 
 5.1 Ogni Parte contraente, fatte salve le disposizioni della propria legislazione
 nazionale e in collaborazione con altre Parti contraenti, promuove, se del caso, un
 approccio integrato alla ricerca, alla conservazione e all’uso sostenibile delle risorse
 fitogenetiche per l’alimentazione e l’agricoltura e, se del caso, si adopera, in particolare, per:
-
-4
-
 a)
 
 censire e inventariare le risorse fitogenetiche per l’alimentazione e l’agricoltura, tenendo conto del loro stato e del loro grado di variazione nell’ambito
@@ -218,13 +213,16 @@ f)
 verificare il mantenimento della vitalità, del grado di variazione e dell’integrità genetica delle raccolte di risorse fitogenetiche per l’alimentazione e
 l’agricoltura.
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
-
-0.910.6
-
 5.2 Le Parti contraenti adottano, se necessario, provvedimenti volti a limitare o, se
 possibile, eliminare i rischi che minacciano le risorse fitogenetiche per l’alimentazione e l’agricoltura.
+
+4
+
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
+
 Art. 6
+
+0.910.6
 
 Uso sostenibile delle risorse fitogenetiche
 
@@ -280,13 +278,14 @@ programmi agricoli e di sviluppo rurale le attività di cui agli articoli 5 e 6 
 con le altre Parti contraenti, direttamente o tramite la FAO e altre organizzazioni
 internazionali competenti, alla conservazione e all’uso sostenibile delle risorse
 fitogenetiche per l’alimentazione e l’agricoltura.
+7.2 La cooperazione internazionale mira in particolare a:
+
 5
 
 0.910.6
 
 Promozione dell’agricoltura in generale
 
-7.2 La cooperazione internazionale mira in particolare a:
 a)
 
 sviluppare o rafforzare la capacità dei paesi in via sviluppo e dei paesi in
@@ -346,14 +345,14 @@ b)
 il diritto di partecipare equamente alla ripartizione dei vantaggi derivanti
 dall’utilizzazione delle risorse fitogenetiche per l’alimentazione e l’agricoltura;
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
-
 c)
-
-0.910.6
 
 il diritto di partecipare all’adozione di decisioni, a livello nazionale, sulle
 questioni relative alla conservazione e all’uso sostenibile delle risorse fitogenetiche per l’alimentazione e l’agricoltura.
+
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
+
+0.910.6
 
 9.3 Fatta salva la legislazione nazionale, nessuna disposizione del presente articolo
 comporta una limitazione del diritto degli agricoltori di conservare, utilizzare, scambiare e vendere sementi o materiale di moltiplicazione.
@@ -392,14 +391,15 @@ multilaterale.
 11.4 Entro due anni dall’entrata in vigore del Trattato, l’organo direttivo valuta i
 progressi realizzati a livello di inclusione nel sistema multilaterale delle risorse
 fitogenetiche per l’alimentazione e l’agricoltura di cui all’articolo 11.3. In seguito a
+tale valutazione, l’organo direttivo decide se l’accesso debba continuare ad essere
+facilitato per le persone fisiche e giuridiche di cui all’articolo 11.3 che non abbiano
+
 7
 
 0.910.6
 
 Promozione dell’agricoltura in generale
 
-tale valutazione, l’organo direttivo decide se l’accesso debba continuare ad essere
-facilitato per le persone fisiche e giuridiche di cui all’articolo 11.3 che non abbiano
 incluso dette risorse fitogenetiche per l’alimentazione e l’agricoltura nel sistema
 multilaterale o se sia il caso di adottare ogni altra misura che ritenga opportuna.
 11.5 Il sistema multilaterale comprende anche le risorse fitogenetiche per l’alimentazione e l’agricoltura elencate nell’allegato I e mantenute nelle raccolte ex situ dei
@@ -408,8 +408,8 @@ agricola internazionale (GCRAI), come previsto all’articolo 15.1 a), e presso 
 istituzioni internazionali conformemente all’articolo 15.5.
 Art. 12
 
-Accesso facilitato alle risorse fitogenetiche per l’alimentazione
-e l’agricoltura nell’ambito del sistema multilaterale
+Accesso facilitato alle risorse fitogenetiche per l’alimentazione e
+l’agricoltura nell’ambito del sistema multilaterale
 
 12.1 Le Parti contraenti convengono che l’accesso facilitato alle risorse fitogenetiche
 per l’alimentazione e l’agricoltura nell’ambito del sistema multilaterale, così come
@@ -453,16 +453,16 @@ altro diritto che limiti l’accesso facilitato alle risorse fitogenetiche per
 l’alimentazione e l’agricoltura o a loro parti o componenti genetiche nella
 forma ricevuta dal sistema multilaterale;
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
-
-0.910.6
-
 e)
 
 La concessione dell’accesso alle risorse fitogenetiche per l’alimentazione e
 l’agricoltura in corso di sviluppo, compreso il materiale oggetto di sviluppo
 da parte degli agricoltori, resta a discrezione dei costitutori, durante il periodo
 di sviluppo;
+
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
+
+0.910.6
 
 f)
 
@@ -509,15 +509,16 @@ equo conformemente alle disposizioni del presente articolo.
 13.2 Le Parti contraenti convengono che i vantaggi derivanti dall’utilizzazione,
 compresa quella commerciale, delle risorse fitogenetiche per l’alimentazione e
 l’agricoltura nell’ambito del sistema multilaterale debbano essere ripartiti in modo
+giusto ed equo mediante i seguenti meccanismi: scambio di informazioni, accesso alle
+tecnologie e trasferimento di queste ultime, rafforzamento delle capacità e ripartizione
+dei vantaggi derivanti dalla commercializzazione, tenendo conto dei settori di attività
+
 9
 
 0.910.6
 
 Promozione dell’agricoltura in generale
 
-giusto ed equo mediante i seguenti meccanismi: scambio di informazioni, accesso alle
-tecnologie e trasferimento di queste ultime, rafforzamento delle capacità e ripartizione
-dei vantaggi derivanti dalla commercializzazione, tenendo conto dei settori di attività
 prioritari del Piano d’azione mondiale a evoluzione continua e degli orientamenti
 espressi dall’organo direttivo:
 a)
@@ -556,14 +557,15 @@ iii) L’accesso alle tecnologie, comprese le tecnologie protette da diritti di
 proprietà intellettuale, e il loro trasferimento, come indicato ai paragrafi i) e ii), ai paesi in via di sviluppo che siano Parti contraenti, in particolare ai paesi meno sviluppati e ai paesi in transizione, sono assicurati
 e/o facilitati a condizioni giuste e il più possibile favorevoli, soprattutto
 nel caso delle tecnologie utilizzate a fini di conservazione e delle tecnologie destinate agli agricoltori dei paesi in via di sviluppo e, in particolare, dei paesi meno sviluppati e dei paesi in transizione, ivi comprese
+condizioni preferenziali e di favore, se convenute di comune accordo,
+specialmente mediante partenariati di ricerca e sviluppo nell’ambito del
+sistema multilaterale. L’accesso e il trasferimento in questione sono as-
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
 
 0.910.6
 
-condizioni preferenziali e di favore, se convenute di comune accordo,
-specialmente mediante partenariati di ricerca e sviluppo nell’ambito del
-sistema multilaterale. L’accesso e il trasferimento in questione sono assicurati nel rispetto dei diritti di proprietà intellettuale, garantendo una
+sicurati nel rispetto dei diritti di proprietà intellettuale, garantendo una
 protezione adeguata ed efficace degli stessi.
 c)
 
@@ -578,7 +580,8 @@ sostenibile delle risorse fitogenetiche per l’alimentazione e l’agricoltura,
 ii) allo sviluppo e al rafforzamento di impianti destinati alla conservazione e
 all’uso sostenibile delle risorse fitogenetiche per l’alimentazione e l’agricoltura, in particolare nei paesi in via di sviluppo e nei paesi in transizione e
 iii) alla ricerca scientifica condotta preferibilmente e, se possibile, nei paesi
-in via di sviluppo e nei paesi in transizione, in collaborazione con le istituzioni di tali paesi, nonché allo sviluppo della capacità di condurre
+in via di sviluppo e nei paesi in transizione, in collaborazione con le
+istituzioni di tali paesi, nonché allo sviluppo della capacità di condurre
 simili ricerche nei settori in cui sono necessarie.
 
 d)
@@ -598,15 +601,15 @@ di selezione, nel qual caso il beneficiario che commercializza il prodotto
 è incoraggiato ad effettuare tale pagamento.
 Nella sua prima riunione, l’organo direttivo determina l’importo, la
 forma e le modalità del pagamento conformemente alle prassi commerciali. L’organo direttivo ha la facoltà di stabilire importi diversi per le
+singole categorie di beneficiari che commercializzano detti prodotti; esso
+può anche decidere di esonerare da tali pagamenti i piccoli agricoltori dei
+paesi in via di sviluppo e dei paesi in transizione. L’organo direttivo può,
 11
 
 0.910.6
 
 Promozione dell’agricoltura in generale
 
-singole categorie di beneficiari che commercializzano detti prodotti; esso
-può anche decidere di esonerare da tali pagamenti i piccoli agricoltori dei
-paesi in via di sviluppo e dei paesi in transizione. L’organo direttivo può,
 di tanto in tanto, rivedere l’importo del pagamento per garantire una ripartizione giusta ed equa dei vantaggi e inoltre, nel corso di un periodo di
 cinque anni a decorrere dall’entrata in vigore del presente Trattato, può
 valutare l’opportunità di applicare la disposizione dell’ATM che prevede
@@ -645,16 +648,16 @@ trasferimento delle tecnologie e lo scambio di informazioni in conformità alle 
 
 12
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
 
 Art. 15
 
 0.910.6
 
-Raccolte ex situ di risorse fitogenetiche per l’alimentazione
-e l’agricoltura custodite dai Centri internazionali di ricerca
-agronomica del Gruppo consultivo per la ricerca agricola
-internazionale e da altre istituzioni internazionali
+Raccolte ex situ di risorse fitogenetiche per l’alimentazione e
+l’agricoltura custodite dai Centri internazionali di ricerca agronomica
+del Gruppo consultivo per la ricerca agricola internazionale e da altre
+istituzioni internazionali
 
 15.1 Le Parti contraenti riconoscono l’importanza, per il presente Trattato, delle
 raccolte ex situ di risorse fitogenetiche per l’alimentazione e l’agricoltura custodite in
@@ -750,14 +753,14 @@ ricerca e di selezione o altre istituzioni a partecipare alle reti internazional
 
 RS 0.451.43
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
 
 Art. 17
 
 0.910.6
 
-Sistema mondiale d’informazione sulle risorse fitogenetiche
-per l’alimentazione e l’agricoltura
+Sistema mondiale d’informazione sulle risorse fitogenetiche per
+l’alimentazione e l’agricoltura
 
 17.1 Le Parti contraenti collaborano allo sviluppo e al rafforzamento di un sistema
 mondiale d’informazione che, avvalendosi dei sistemi informativi esistenti, faciliti gli
@@ -862,15 +865,15 @@ rappresentate tutte le Parti contraenti.
 non venga approvato all’unanimità un altro metodo per l’adozione di decisioni su
 talune misure che non riguardino le questioni di cui agli articoli 23 e 24, per le quali è
 sempre necessaria l’unanimità.
-19.3 La funzione dell’organo direttivo è quella di promuovere la piena attuazione del
-presente Trattato attraverso il perseguimento dei suoi obiettivi e, in particolare:
 
 16
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
 
 0.910.6
 
+19.3 La funzione dell’organo direttivo è quella di promuovere la piena attuazione del
+presente Trattato attraverso il perseguimento dei suoi obiettivi e, in particolare:
 a)
 
 di fornire indicazioni e orientamenti generali che consentano di adottare e
@@ -939,14 +942,10 @@ organi istituiti da trattati delle questioni relative all’attuazione del prese
 Trattato;
 n)
 
+7
+
 di approvare i termini degli accordi con i CIRA ed altre istituzioni internazionali di cui all’articolo 15 e di riesaminare ed emendare l’ATM cui si fa
 riferimento nello stesso articolo.
-
-19.4 Fatto salvo il disposto dell’articolo 19.6, ciascuna Parte contraente dispone di un
-voto e può essere rappresentata alle sessioni dell’organo direttivo da un delegato, che
-può essere accompagnato da un supplente, nonché da esperti e consulenti. I supplenti,
-gli esperti e i consulenti possono prender parte alle deliberazioni dell’organo direttivo
-7
 
 RS 0.451.43
 
@@ -956,6 +955,10 @@ RS 0.451.43
 
 Promozione dell’agricoltura in generale
 
+19.4 Fatto salvo il disposto dell’articolo 19.6, ciascuna Parte contraente dispone di un
+voto e può essere rappresentata alle sessioni dell’organo direttivo da un delegato, che
+può essere accompagnato da un supplente, nonché da esperti e consulenti. I supplenti,
+gli esperti e i consulenti possono prender parte alle deliberazioni dell’organo direttivo
 ma non dispongono del diritto di voto, salvo nei casi in cui siano stati debitamente
 autorizzati a sostituire un delegato.
 19.5 L’Organizzazione delle Nazioni Unite, le sue agenzie specializzate e l’Agenzia
@@ -991,10 +994,14 @@ Segretariato
 
 20.1 Il segretario dell’organo direttivo è nominato dal direttore generale della FAO
 con l’approvazione dell’organo direttivo. Il segretario dispone dei necessari collaboratori.
-20.2 Il segretario assolve le seguenti funzioni:
 
 18
 
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
+
+0.910.6
+
+20.2 Il segretario assolve le seguenti funzioni:
 a)
 
 organizzare le sessioni dell’organo direttivo e degli eventuali organi sussidiari
@@ -1005,11 +1012,7 @@ b)
 aiutare l’organo direttivo a svolgere le sue funzioni ed assolvere tutti i compiti
 specifici che l’organo direttivo decida di affidargli;
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
-
 c)
-
-0.910.6
 
 relazionare l’organo direttivo sulle proprie attività;
 
@@ -1049,6 +1052,9 @@ in qualsiasi momento successivo, una Parte contraente può dichiarare per iscrit
 depositario che, in caso di controversia non risolta ai sensi dell’articolo 22.1 o 22.2,
 accetta come obbligatorie l’una o l’altra delle seguenti procedure di composizione
 della controversia oppure entrambe:
+
+8
+
 a)
 
 l’arbitrato, ai sensi della procedura stabilita nella parte 1 dell’allegato II del
@@ -1058,21 +1064,19 @@ b)
 
 la presentazione della controversia alla Corte internazionale di giustizia.
 
-22.4 Qualora le parti in causa non abbiano accettato la stessa procedura o entrambe le
-procedure ai sensi dell’articolo 22.3, la controversia viene sottoposta a conciliazione
-conformemente alla parte 2 dell’allegato II del presente Trattato, a meno che le parti
-non convengano diversamente.
-
-8
-
 RS 0.451.43
 
 19
 
 0.910.6
-Art. 23
 
 Promozione dell’agricoltura in generale
+
+22.4 Qualora le parti in causa non abbiano accettato la stessa procedura o entrambe le
+procedure ai sensi dell’articolo 22.3, la controversia viene sottoposta a conciliazione
+conformemente alla parte 2 dell’allegato II del presente Trattato, a meno che le parti
+non convengano diversamente.
+Art. 23
 
 Emendamenti al Trattato
 
@@ -1115,7 +1119,14 @@ Ratifica, accettazione o approvazione
 Il presente Trattato è sottoposto alla ratifica, all’accettazione o all’approvazione dei
 membri e dei non membri della FAO menzionati all’articolo 25. Gli strumenti di
 ratifica, accettazione o approvazione sono depositati presso il depositario.
+
+20
+
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
+
 Art. 27
+
+0.910.6
 
 Adesione
 
@@ -1124,13 +1135,7 @@ che, pur non essendo membri della FAO, sono membri dell’Organizzazione delle
 Nazioni Unite, di una delle sue agenzie specializzate o dell’Agenzia internazionale
 dell’energia atomica a partire dalla data in cui il Trattato non è più aperto alla firma.
 Gli strumenti di adesione sono depositati presso il depositario.
-20
-
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
-
 Art. 28
-
-0.910.6
 
 Entrata in vigore
 
@@ -1167,19 +1172,19 @@ Art. 30
 Riserve
 
 Il presente Trattato non può essere oggetto di alcuna riserva.
+
+21
+
+0.910.6
 Art. 31
+
+Promozione dell’agricoltura in generale
 
 Parti non contraenti
 
 Le Parti contraenti incoraggiano ogni Stato membro della FAO o qualsiasi altro Stato
 che non sia Parte contraente del presente Trattato ad aderirvi.
-
-21
-
-0.910.6
 Art. 32
-
-Promozione dell’agricoltura in generale
 
 Denuncia
 
@@ -1215,10 +1220,9 @@ parimenti fede.
 
 22
 
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
+
 0.910.6
-
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
-
 Allegato I
 
 Elenco delle specie coltivate incluse nel sistema multilaterale
@@ -1282,8 +1286,8 @@ Manihot
 Banana/banana da farinaMusa
 Riso
 Oryza
-Pennisetum
 Miglio perlato
+Pennisetum
 Fagiolo
 Phaseolus
 Pisello
@@ -1308,13 +1312,12 @@ Vicia
 Vigna
 Zea
 
-Sono compresi i generi Brassica, Armoracia,
-Barbarea, Camelina, Crambe, Diplotaxis, Eruca,
-Isatis, Lepidium, Raphanobrassica, Raphanus,
-Rorippa e Sinapis. Si tratta di oleaginose e ortaggi
-quali il cavolo, la colza, la senape, il crescione, la
-rucola, il ravanello, la rapa. La specie Lepidium
-meyenii (maca) è esclusa.
+Sono compresi i generi Brassica, Armoracia, Barbarea, Camelina, Crambe, Diplotaxis, Eruca, Isatis,
+Lepidium, Raphanobrassica, Raphanus, Rorippa e
+Sinapis. Si tratta di oleaginose e ortaggi quali il
+cavolo, la colza, la senape, il crescione, la rucola, il
+ravanello, la rapa. La specie Lepidium meyenii
+(maca) è esclusa.
 Compresi, come portainnesto, Poncirus e Fortunella.
 Principali aracee: taro, colocasia, cavolo caraibico,
 malanga
@@ -1322,8 +1325,8 @@ malanga
 Unicamente la Manihot esculenta.
 Tranne la Musa textilis.
 Tranne il Phaseolus polyanthus.
-Compresa la sezione Tuberosa ed esclusa la
-Solanum phureja.
+Compresa la sezione Tuberosa ed esclusa la Solanum
+phureja.
 Compresa la sezione Melongena.
 Compresi Agropyron, Elymus e Secale.
 Ad eccezione di Zea perennis, Zea diploperennis e
@@ -1411,19 +1414,17 @@ vermiculata
 
 24
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
 
 0.910.6
 Allegato II
 
 Parte 1: Arbitrato
 Art. 1
-La parte ricorrente notifica al segretario che le parti in causa sottopongono la
-controversia ad arbitrato ai sensi dell’articolo 22. La notifica indica l’oggetto
-dell’arbitrato e in particolare gli articoli del Trattato la cui interpretazione o applicazione è controversa. Qualora le parti non si accordino sull’oggetto della controversia
-prima che venga designato il presidente del tribunale arbitrale, sarà quest’ultimo a
-determinarlo. Il segretario comunica le informazioni così ricevute a tutte le Parti
-contraenti del presente Trattato.
+La parte ricorrente notifica al segretario che le parti in causa sottopongono la controversia ad arbitrato ai sensi dell’articolo 22. La notifica indica l’oggetto dell’arbitrato e in particolare gli articoli del Trattato la cui interpretazione o applicazione è
+controversa. Qualora le parti non si accordino sull’oggetto della controversia prima
+che venga designato il presidente del tribunale arbitrale, sarà quest’ultimo a determinarlo. Il segretario comunica le informazioni così ricevute a tutte le Parti contraenti
+del presente Trattato.
 Art. 2
 2.1 In caso di controversia tra due parti, il tribunale arbitrale si compone di tre
 membri. Ognuna delle parti in causa nomina un arbitro e i due arbitri così nominati
@@ -1493,7 +1494,7 @@ difenda la sua causa, l’altra parte può chiedere al tribunale di continuare i
 presente dinanzi al tribunale o si astenga dal far valere i propri diritti non costituisce
 26
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
 
 0.910.6
 
@@ -1555,11 +1556,11 @@ commissione a decidere se è competente o meno.
 
 28
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
 
 0.910.6
 
-Campo d’applicazione il 17 giugno 20149
+Campo d’applicazione il 26 luglio 20169
 Stati partecipanti
 
 Ratifica
@@ -1570,6 +1571,7 @@ Albania
 Algeria
 Angola
 Arabia Saudita
+Argentina*
 Armenia
 Australia
 Austria*
@@ -1586,6 +1588,7 @@ Camerun
 Canada
 Ceca, Repubblica
 Ciad
+Cile
 Cipro
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -1602,14 +1605,13 @@ El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
-Etiopia
-Figi
 
 9 novembre
 12 maggio
 13 dicembre
 14 marzo
 17 ottobre
+17 maggio
 20 marzo
 12 dicembre
 4 novembre
@@ -1626,6 +1628,7 @@ Figi
 10 giugno
 31 marzo
 14 marzo
+14 gennaio
 15 settembre
 14 settembre
 5 giugno
@@ -1642,8 +1645,6 @@ Figi
 16 febbraio
 10 giugno
 31 marzo
-18 giugno
-9 luglio
 
 9
 
@@ -1654,6 +1655,7 @@ Entrata in vigore
 2002 A
 2006
 2005 A
+2016
 2007 A
 2005
 2005
@@ -1670,6 +1672,7 @@ Entrata in vigore
 2002
 2004 A
 2006
+2016
 2003
 2004 A
 2003 A
@@ -1686,14 +1689,13 @@ Entrata in vigore
 2004 A
 2002
 2004 A
-2003
-2008 A
 
 7 febbraio
 10 agosto
 29 giugno
 12 giugno
 15 gennaio
+15 agosto
 18 giugno
 14 marzo
 2 febbraio
@@ -1710,6 +1712,7 @@ Entrata in vigore
 29 giugno
 29 giugno
 12 giugno
+13 aprile
 29 giugno
 13 dicembre
 29 giugno
@@ -1726,14 +1729,13 @@ Entrata in vigore
 29 giugno
 29 giugno
 29 giugno
-29 giugno
-6 ottobre
 
 2007
 2010
 2004
 2006
 2006
+2016
 2007
 2006
 2006
@@ -1750,6 +1752,7 @@ Entrata in vigore
 2004
 2004
 2006
+2016
 2004
 2004
 2004
@@ -1766,12 +1769,10 @@ Entrata in vigore
 2004
 2004
 2004
-2004
-2008
 
-RU 2005 1789, 2008 37, 2010 507, 2013 2199 e 2014 2289.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+RU 2005 1789, 2008 37, 2010 507, 2013 2199, 2014 2289, 2016 2861.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 
 29
 
@@ -1784,6 +1785,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Etiopia
+Figi
 Filippine
 Finlandia*
 Francia
@@ -1798,10 +1801,12 @@ Grecia*
 Guatemala
 Guinea
 Guinea-Bissau
+Guyana
 Honduras
 India
 Indonesia
 Iran
+Iraq
 Irlanda*
 Islanda
 Isole Cook
@@ -1824,11 +1829,10 @@ Malaysia
 Maldive
 Mali
 Marocco
-Mauritania
-Maurizio
-Myanmar*
-Namibia
+Marshall, Isole
 
+18 giugno
+9 luglio
 28 settembre
 31 marzo
 11 luglio
@@ -1843,10 +1847,12 @@ Namibia
 1° febbraio
 11 giugno
 1° febbraio
+31 dicembre
 14 gennaio
 10 giugno
 10 marzo
 28 aprile
+29 agosto
 31 marzo
 7 agosto
 2 dicembre
@@ -1869,15 +1875,14 @@ Namibia
 2 marzo
 5 maggio
 14 luglio
-11 febbraio
-27 marzo
-4 dicembre
-7 ottobre
+15 luglio
 
 30
 
 Entrata in vigore
 
+2003
+2008 A
 2006 A
 2004
 2005
@@ -1892,10 +1897,12 @@ Entrata in vigore
 2006
 2002
 2006 A
+2015 A
 2004 A
 2002
 2006 A
 2006
+2014 A
 2004
 2007 A
 2004 A
@@ -1918,11 +1925,10 @@ Entrata in vigore
 2006 A
 2005
 2006
-2003 A
-2003 A
-2002 A
-2004
+2014
 
+29 giugno
+6 ottobre
 27 dicembre
 29 giugno
 9 ottobre
@@ -1937,10 +1943,12 @@ Entrata in vigore
 1° maggio
 29 giugno
 1° maggio
+30 giugno
 29 giugno
 29 giugno
 8 giugno
 27 luglio
+27 novembre
 29 giugno
 5 novembre
 2 marzo
@@ -1963,11 +1971,10 @@ Entrata in vigore
 31 maggio
 3 agosto
 12 ottobre
-29 giugno
-29 giugno
-29 giugno
-29 giugno
+13 ottobre
 
+2004
+2008
 2006
 2004
 2005
@@ -1982,10 +1989,12 @@ Entrata in vigore
 2006
 2004
 2006
+2016
 2004
 2004
 2006
 2006
+2014
 2004
 2007
 2005
@@ -2008,18 +2017,20 @@ Entrata in vigore
 2006
 2006
 2006
-2004
-2004
-2004
-2004
+2014
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Tratt. internazionale
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Mauritania
+Maurizio
+Moldova
+Myanmar*
+Namibia
 Nepal
 Nicaragua
 Niger
@@ -2029,6 +2040,7 @@ Paesi Bassi
 Pakistan
 Palau
 Panama
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia*
@@ -2055,16 +2067,16 @@ Svizzera
 Swaziland
 Tanzania
 Togo
+Tonga
 Trinidad e Tobago
 Tunisia
 Turchia
-Uganda
-Ungheria
-Unione europea*
-Uruguay
-Venezuela
-Yemen
 
+11 febbraio
+27 marzo
+3 agosto
+4 dicembre
+7 ottobre
 10 gennaio
 22 novembre
 27 ottobre
@@ -2074,6 +2086,7 @@ Yemen
 2 settembre
 5 agosto
 13 marzo
+5 febbraio
 3 gennaio
 5 giugno
 7 febbraio
@@ -2100,20 +2113,20 @@ Yemen
 23 ottobre
 30 aprile
 23 ottobre
+16 dicembre
 27 ottobre
 8 giugno
 7 giugno
-25 marzo
-4 marzo
-31 marzo
-1° marzo
-17 maggio
-1° marzo
 
 0.910.6
 
 Entrata in vigore
 
+2003 A
+2003 A
+2015 A
+2002 A
+2004
 2010 A
 2002 A
 2004
@@ -2123,6 +2136,7 @@ Entrata in vigore
 2003 A
 2008 A
 2006 A
+2015 A
 2003
 2003
 2005 A
@@ -2149,16 +2163,20 @@ Entrata in vigore
 2012
 2004 A
 2007
+2014 A
 2004 A
 2004
 2007
-2003 A
-2004 A
-2004
-2006
-2005
-2006 A
 
+29 giugno
+2004
+29 giugno
+2004
+1° novembre 2015
+29 giugno
+2004
+29 giugno
+2004
 9 aprile
 2010
 29 giugno
@@ -2175,6 +2193,8 @@ Entrata in vigore
 2 novembre 2008
 11 giugno
 2006
+6 maggio
+2016
 29 giugno
 2004
 29 giugno
@@ -2224,24 +2244,13 @@ Entrata in vigore
 2004
 21 gennaio
 2008
+16 marzo
+2015
 25 gennaio
 2005
 29 giugno
 2004
 5 settembre 2007
-29 giugno
-2004
-29 giugno
-2004
-29 giugno
-2004
-30 maggio
-2006
-15 agosto
-2005
-30 maggio
-2006
-
 31
 
 0.910.6
@@ -2253,29 +2262,63 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Tuvalu
+Uganda
+Ungheria
+Unione europea*
+Uruguay
+Venezuela
+Yemen
 Zambia
 Zimbabwe
 
+7 marzo
+25 marzo
+4 marzo
+31 marzo
+1° marzo
+17 maggio
+1° marzo
 13 marzo
 5 luglio
 
-*
-
-32
-
 Entrata in vigore
 
+2016 A
+2003 A
+2004 A
+2004
+2006
+2005
+2006 A
 2006
 2005
 
+6 giugno
+29 giugno
+29 giugno
+29 giugno
+30 maggio
+15 agosto
+30 maggio
 11 giugno
 3 ottobre
 
+2016
+2004
+2004
+2004
+2006
+2005
+2006
 2006
 2005
 
-Dichiarazioni.
+* Dichiarazioni.
 Le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
 consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’alimentazione e
-l’agricoltura: www.fao.org/Legal/treaties/en oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+l’agricoltura: www.fao.org/legal/traites/traites-en-vertu-de-larticle-xiv/fr/ oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+
+32

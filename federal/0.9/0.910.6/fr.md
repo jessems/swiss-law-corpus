@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Traité international du 3 novembre 2001 sur les ressources phytogénétiques pour l'alimentation et l'agriculture (avec appendices)"
 lang: "fr"
-version: "2014-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20140617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20140617-fr-pdf-a.pdf"
+version: "2016-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20160726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20160726-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,16 +14,16 @@ Texte original
 0.910.6
 
 Traité international
-sur les ressources phytogénétiques pour l’alimentation
-et l’agriculture
+sur les ressources phytogénétiques pour
+l’alimentation et l’agriculture
 Conclu à Rome le 3 novembre 2001
 Approuvé par l’Assemblée fédérale le 18 juin 20041
 Instrument de ratification déposé par la Suisse le 22 novembre 2004
 Entré en vigueur pour la Suisse le 20 février 2005
 
-(Etat le 17
+(Etat le 26
 
-juin 2014)
+juillet 2016)
 
 Préambule
 Les Parties contractantes,
@@ -50,7 +50,6 @@ qu’elles jouent un rôle essentiel dans l’adaptation aux changements écolog
 aux évolutions imprévisibles des besoins humains;
 affirmant que les contributions passées, présentes et futures des agriculteurs de
 toutes les régions du monde, notamment de ceux vivant dans les centres d’origine et
-de diversité, à la conservation, l’amélioration et la mise à disposition de ces ressources, sont le fondement des droits des agriculteurs;
 RO 2005 1789; FF 2003 6685
 1
 RO 2005 1787
@@ -61,6 +60,7 @@ RO 2005 1787
 
 Promotion de l’agriculture en général
 
+de diversité, à la conservation, l’amélioration et la mise à disposition de ces ressources, sont le fondement des droits des agriculteurs;
 affirmant également que les droits reconnus par le présent Traité de conserver,
 utiliser, échanger et vendre des semences de ferme et d’autres matériels de multiplication et de participer à la prise de décisions concernant l’utilisation des ressources
 phytogénétiques pour l’alimentation et l’agriculture ainsi qu’au partage juste et
@@ -99,7 +99,6 @@ Objectifs
 1.1 Les objectifs du présent Traité sont la conservation et l’utilisation durable des
 ressources phytogénétiques pour l’alimentation et l’agriculture, et le partage juste et
 équitable des avantages découlant de leur utilisation en harmonie avec la Convention
-
 2
 
 2
@@ -168,9 +167,9 @@ Obligations générales
 Chaque Partie contractante veille à la conformité de ses lois, règlements et procédures aux obligations qui lui incombent au titre du présent Traité.
 Art. 5
 
-Conservation, prospection, collecte, caractérisation, évaluation
-et documentation des ressources phytogénétiques pour l’alimentation
-et l’agriculture
+Conservation, prospection, collecte, caractérisation, évaluation et
+documentation des ressources phytogénétiques pour l’alimentation et
+l’agriculture
 
 5.1 Chaque Partie contractante, sous réserve de sa législation nationale, et en coopération avec d’autres Parties contractantes, selon qu’il convient, promeut une approche intégrée de la prospection, de la conservation et de l’utilisation durable des
 ressources phytogénétiques pour l’alimentation et l’agriculture et s’emploie en particulier, selon qu’il convient, à:
@@ -251,8 +250,7 @@ d)
 
 e)
 
-promouvoir, selon qu’il convient, une utilisation accrue des plantes cultivées, des variétés et des espèces sous-utilisées, locales ou adaptées aux
-conditions locales;
+promouvoir, selon qu’il convient, une utilisation accrue des plantes cultivées, des variétés et des espèces sous-utilisées, locales ou adaptées aux conditions locales;
 
 f)
 
@@ -295,8 +293,8 @@ ressources phytogénétiques pour l’alimentation et l’agriculture;
 b)
 
 de renforcer les activités internationales visant à promouvoir la conservation,
-l’évaluation, la documentation, l’amélioration génétique, la sélection végétale, la multiplication des semences ainsi que, conformément à la Partie IV, le
-partage, l’accès à et l’échange de ressources phytogénétiques pour l’alimentation et l’agriculture et des informations et technologies appropriées;
+l’évaluation, la documentation, l’amélioration génétique, la sélection végétale, la multiplication des semences ainsi que, conformément à la Partie IV,
+le partage, l’accès à et l’échange de ressources phytogénétiques pour l’alimentation et l’agriculture et des informations et technologies appropriées;
 
 c)
 
@@ -378,13 +376,13 @@ Art. 11
 
 Couverture du Système multilatéral
 
-11.1 Pour atteindre les objectifs de conservation et d’utilisation durable des ressources phytogénétiques pour l’alimentation et l’agriculture, et de partage juste et équitable des avantages découlant de leur utilisation, comme indiqué à l’art. 1, le Système multilatéral s’applique aux ressources phytogénétiques pour l’alimentation et
-l’agriculture énumérées à l’Annexe I sur la base des critères de sécurité alimentaire
-et d’interdépendance.
-11.2 Le Système multilatéral, tel qu’indiqué à l’art. 11.1, englobe toutes les ressources phytogénétiques pour l’alimentation et l’agriculture énumérées à l’Annexe I qui
-sont gérées et administrées par les Parties contractantes et relèvent du domaine
-public. Afin de parvenir à la couverture la plus complète possible, les Parties
-contractantes invitent tous les autres détenteurs de ressources phytogénétiques pour
+11.1 Pour atteindre les objectifs de conservation et d’utilisation durable des ressources phytogénétiques pour l’alimentation et l’agriculture, et de partage juste et
+équitable des avantages découlant de leur utilisation, comme indiqué à l’art. 1, le
+Système multilatéral s’applique aux ressources phytogénétiques pour l’alimentation
+et l’agriculture énumérées à l’Annexe I sur la base des critères de sécurité alimentaire et d’interdépendance.
+11.2 Le Système multilatéral, tel qu’indiqué à l’art. 11.1, englobe toutes les ressources phytogénétiques pour l’alimentation et l’agriculture énumérées à l’Annexe I
+qui sont gérées et administrées par les Parties contractantes et relèvent du domaine
+public. Afin de parvenir à la couverture la plus complète possible, les Parties contractantes invitent tous les autres détenteurs de ressources phytogénétiques pour
 l’alimentation et l’agriculture énumérées à l’Annexe I à incorporer ces ressources
 phytogénétiques pour l’alimentation et l’agriculture au Système multilatéral.
 11.3 Les Parties contractantes conviennent en outre de prendre les mesures appropriées pour encourager les personnes physiques et morales relevant de leur juridiction qui détiennent des ressources phytogénétiques pour l’alimentation et l’agriculture énumérées à l’Annexe I à incorporer de telles ressources phytogénétiques pour
@@ -397,9 +395,9 @@ l’alimentation et l’agriculture dans le Système multilatéral.
 Promotion de l’agriculture en général
 
 11.4 Dans les deux ans qui suivent l’entrée en vigueur du Traité, l’Organe directeur
-évalue les progrès réalisés dans l’inclusion dans le Système multilatéral des ressources phytogénétiques pour l’alimentation et l’agriculture visées à l’art. 11.3. Suite à
-cette évaluation, l’Organe directeur décide si l’accès continue d’être facilité pour les
-personnes physiques et morales visées à l’art. 11.3 qui n’ont pas inclus lesdites
+évalue les progrès réalisés dans l’inclusion dans le Système multilatéral des ressources phytogénétiques pour l’alimentation et l’agriculture visées à l’art. 11.3. Suite
+à cette évaluation, l’Organe directeur décide si l’accès continue d’être facilité pour
+les personnes physiques et morales visées à l’art. 11.3 qui n’ont pas inclus lesdites
 ressources phytogénétiques pour l’alimentation et l’agriculture dans le Système multilatéral, ou s’il prend toute autre mesure qu’il juge appropriée.
 11.5 Le Système multilatéral englobe également les ressources phytogénétiques
 pour l’alimentation et l’agriculture énumérées à l’Annexe I et maintenues dans les
@@ -408,8 +406,8 @@ consultatif pour la recherche agricole internationale (GCRAI), comme prévu à
 l’art. 15.1 a), et dans d’autres institutions internationales, conformément à l’art. 15.5.
 Art. 12
 
-Accès facilité aux ressources phytogénétiques pour l’alimentation
-et l’agriculture au sein du Système multilatéral
+Accès facilité aux ressources phytogénétiques pour l’alimentation et
+l’agriculture au sein du Système multilatéral
 
 12.1 Les Parties contractantes conviennent que l’accès facilité aux ressources phytogénétiques pour l’alimentation et l’agriculture dans le cadre du Système multilatéral, tel que défini à l’art. 11, se fait conformément aux dispositions du présent Traité.
 12.2 Les Parties contractantes conviennent de prendre les mesures juridiques ou
@@ -423,7 +421,7 @@ contractante, sous réserve des dispositions de l’art. 12.4.
 
 a)
 
-L’accès est accordé lorsqu’il a pour seule fin la conservation et l’utilisation
+l’accès est accordé lorsqu’il a pour seule fin la conservation et l’utilisation
 pour la recherche, la sélection et la formation pour l’alimentation et l’agriculture, à condition qu’il ne soit pas destiné à des utilisations chimiques ou
 pharmaceutiques, ni à d’autres utilisations industrielles non alimentaires et
 non fourragères. Dans le cas des plantes cultivées à usages multiples (alimentaires et non alimentaires), leur inclusion dans le Système multilatéral et
@@ -432,19 +430,19 @@ sécurité alimentaire;
 
 b)
 
-L’accès est accordé rapidement, sans qu’il soit nécessaire de suivre individuellement les entrées, et gratuitement ou, lorsqu’un paiement pour frais est
+l’accès est accordé rapidement, sans qu’il soit nécessaire de suivre individuellement les entrées, et gratuitement ou, lorsqu’un paiement pour frais est
 requis, il ne doit pas dépasser les coûts minimaux engagés;
 
 c)
 
-Toutes les données de passeport disponibles et, sous réserve de la législation
+toutes les données de passeport disponibles et, sous réserve de la législation
 en vigueur, toute autre information descriptive associée disponible et non
 confidentielle sont mises à disposition avec les ressources phytogénétiques
 pour l’alimentation et l’agriculture fournies;
 
 d)
 
-Les bénéficiaires ne peuvent revendiquer aucun droit de propriété intellectuelle ou autre droit limitant l’accès facilité aux ressources phytogénétiques
+les bénéficiaires ne peuvent revendiquer aucun droit de propriété intellectuelle ou autre droit limitant l’accès facilité aux ressources phytogénétiques
 pour l’alimentation et l’agriculture ou à leurs parties ou composantes génétiques, sous la forme reçue du Système multilatéral;
 
 Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
@@ -453,27 +451,27 @@ Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. inter
 
 e)
 
-L’accès aux ressources phytogénétiques pour l’alimentation et l’agriculture
+l’accès aux ressources phytogénétiques pour l’alimentation et l’agriculture
 en cours de mise au point, y compris au matériel en cours de mise au point
 par les agriculteurs, reste à la discrétion des obtenteurs, pendant la période
 de leur mise au point;
 
 f)
 
-L’accès aux ressources phytogénétiques pour l’alimentation et l’agriculture
+l’accès aux ressources phytogénétiques pour l’alimentation et l’agriculture
 protégées par des droits de propriété intellectuelle et autres droits de propriété est donné en conformité aux accords internationaux et aux lois nationales
 pertinents;
 
 g)
 
-Les bénéficiaires des ressources phytogénétiques pour l’alimentation et
+les bénéficiaires des ressources phytogénétiques pour l’alimentation et
 l’agriculture pour lesquelles l’accès est consenti dans le cadre du Système
 multilatéral et qui sont conservées les tiennent à la disposition du Système
 multilatéral, en conformité aux dispositions du présent Traité;
 
 h)
 
-Sans préjudice des autres dispositions du présent article, les Parties contractantes conviennent que l’accès aux ressources phytogénétiques pour l’alimentation et l’agriculture in situ est octroyé en conformité à la législation
+sans préjudice des autres dispositions du présent article, les Parties contractantes conviennent que l’accès aux ressources phytogénétiques pour l’alimentation et l’agriculture in situ est octroyé en conformité à la législation
 nationale ou, en l’absence d’une telle législation, en conformité aux normes
 que peut établir l’Organe directeur.
 
@@ -520,8 +518,9 @@ Les Parties contractantes conviennent de rendre disponibles les informations
 qui comprennent, notamment, les catalogues et inventaires, l’information sur
 les technologies et les résultats de la recherche technique, scientifique et socio-économique, y compris la caractérisation, l’évaluation et l’utilisation,
 concernant les ressources phytogénétiques pour l’alimentation et l’agriculture incluses dans le Système multilatéral. Ces informations sont rendues
-disponibles, si elles ne sont pas confidentielles, sous réserve du droit applicable et conformément aux capacités nationales. Ces informations sont mises à la disposition de toutes les Parties contractantes au présent Traité par le
-biais du système d’information, comme prévu à l’art. 17.
+disponibles, si elles ne sont pas confidentielles, sous réserve du droit applicable et conformément aux capacités nationales. Ces informations sont
+mises à la disposition de toutes les Parties contractantes au présent Traité par
+le biais du système d’information, comme prévu à l’art. 17.
 
 b)
 
@@ -544,17 +543,18 @@ conformément aux capacités nationales.
 ii) L’accès aux technologies et leur transfert aux pays, en particulier aux
 pays en développement et aux pays en transition, sont assurés grâce à
 un ensemble de mesures telles que la création et le fonctionnement de
-groupes thématiques par plantes cultivées sur l’utilisation des ressources phytogénétiques pour l’alimentation et l’agriculture et la participation à ces groupes, tous les types de partenariats visant la recherchedéveloppement et les entreprises commerciales conjointes relatives au
-matériel reçu, la mise en valeur des ressources humaines et l’accès effectif aux installations de recherche.
+groupes thématiques par plantes cultivées sur l’utilisation des ressources phytogénétiques pour l’alimentation et l’agriculture et la participation à ces groupes, tous les types de partenariats visant la recherche-développement et les entreprises commerciales conjointes
+relatives au matériel reçu, la mise en valeur des ressources humaines et
+l’accès effectif aux installations de recherche.
+iii) L’accès aux technologies, y compris les technologies protégées par des
+droits de propriété intellectuelle, et leur transfert, comme indiqué aux
+al. i) et ii) ci-dessus, aux pays en développement qui sont Parties con-
 
 Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 0.910.6
 
-iii) L’accès aux technologies, y compris les technologies protégées par des
-droits de propriété intellectuelle, et leur transfert, comme indiqué aux
-al. i) et ii) ci-dessus, aux pays en développement qui sont Parties
-contractantes, en particulier aux pays les moins avancés et aux pays en
+tractantes, en particulier aux pays les moins avancés et aux pays en
 transition, sont assurés et/ou facilités à des conditions justes et les plus
 favorables, en particulier dans le cas des technologies utilisées à des
 fins de conservation, ainsi que des technologies destinées aux agriculteurs des pays en développement et plus particulièrement les pays les
@@ -570,36 +570,32 @@ Tenant compte des besoins des pays en développement et des pays en transition, 
 l’agriculture dans leurs plans et programmes, lorsqu’ils existent, visant les
 ressources phytogénétiques pour l’alimentation et l’agriculture couvertes par
 le Système multilatéral, les Parties contractantes conviennent d’accorder la
-priorité
+priorité:
 i) à l’établissement et/ou au renforcement des programmes d’enseignement et de formation scientifiques et techniques en matière de conservation et d’utilisation durable des ressources phytogénétiques pour
-l’alimentation et l’agriculture,
-ii) au développement et au renforcement d’installations destinées à la
-conservation et à l’utilisation durables des ressources phytogénétiques
-pour l’alimentation et l’agriculture, en particulier dans les pays en développement et les pays en transition, et
+l’alimentation et l’agriculture;
+ii) au développement et au renforcement d’installations destinées à la conservation et à l’utilisation durables des ressources phytogénétiques pour
+l’alimentation et l’agriculture, en particulier dans les pays en développement et les pays en transition, et
 iii) à la recherche scientifique menée de préférence et, si possible, dans les
 pays en développement et les pays en transition, en coopération avec les
 institutions de ces pays, ainsi qu’au développement de la capacité à mener de telles recherches dans les domaines où elles sont nécessaires.
 
 d)
 
-Partage des avantages monétaires et autres découlant
-de la commercialisation
+Partage des avantages monétaires et autres découlant de la
+commercialisation
 i) Les Parties contractantes conviennent, dans le cadre du Système multilatéral, de prendre des mesures pour assurer le partage des avantages
 commerciaux, grâce à l’association des secteurs privé et public aux activités identifiées dans le présent article, par le biais de partenariats et
 de collaborations, notamment avec le secteur privé des pays en développement et des pays en transition pour la recherche et la mise au point
-de technologies;
-
+de technologies.
+ii) Les Parties contractantes conviennent que l’accord type de transfert de
+matériel (ATM) visé à l’art. 12.4 doit contenir une disposition au titre
+de laquelle un bénéficiaire commercialisant un produit qui est une ressource phytogénétique pour l’alimentation et l’agriculture et qui incorpore du matériel auquel ledit bénéficiaire a eu accès grâce au Système
 11
 
 0.910.6
 
 Promotion de l’agriculture en général
 
-ii)
-
-Les Parties contractantes conviennent que l’accord type de transfert de
-matériel (ATM) visé à l’art. 12.4 doit contenir une disposition au titre
-de laquelle un bénéficiaire commercialisant un produit qui est une ressource phytogénétique pour l’alimentation et l’agriculture et qui incorpore du matériel auquel ledit bénéficiaire a eu accès grâce au Système
 multilatéral est requis de verser au mécanisme visé à l’art. 19.3 f) une
 part équitable des avantages découlant de la commercialisation de ce
 produit, sauf lorsque ce produit est disponible sans restriction pour
@@ -616,7 +612,6 @@ une période de cinq ans à compter de l’entrée en vigueur du présent
 Traité, si la disposition de l’ATM prévoyant un paiement obligatoire
 s’applique aussi aux cas dans lesquels ces produits commercialisés sont,
 sans restriction, à la disposition d’autres bénéficiaires à des fins de recherche et sélection.
-
 13.3 Les Parties contractantes conviennent que les avantages découlant de l’utilisation des ressources phytogénétiques pour l’alimentation et l’agriculture partagés
 dans le cadre du Système multilatéral doivent converger en premier lieu, directement
 et indirectement, vers les agriculteurs de tous les pays, particulièrement des pays en
@@ -631,6 +626,7 @@ importante et/ou qui ont des besoins particuliers.
 d’action mondial dépend en grande partie de l’application effective du présent article
 et de la stratégie de financement prévue à l’art. 18.
 13.6 Les Parties contractantes analysent les modalités d’une stratégie de contribution volontaire au partage des avantages, en vertu de laquelle les industries alimentaires qui tirent parti des ressources phytogénétiques pour l’alimentation et l’agriculture contribuent au Système multilatéral.
+
 12
 
 Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
@@ -654,9 +650,9 @@ de l’art. 13.
 Art. 15
 
 Collections ex situ de ressources phytogénétiques
-pour l’alimentation et l’agriculture détenues par
-les Centres internationaux de recherche agronomique
-du Groupe consultatif pour la recherche agricole internationale
+pour l’alimentation et l’agriculture détenues par les
+Centres internationaux de recherche agronomique du
+Groupe consultatif pour la recherche agricole internationale
 et par d’autres institutions internationales
 
 15.1 Les Parties contractantes reconnaissent l’importance pour ce traité des collections ex situ de ressources phytogénétiques pour l’alimentation et l’agriculture détenues en fiducie par les Centres internationaux de recherche agronomique (CIRA) du
@@ -666,33 +662,31 @@ qui concerne les collections ex situ, conformément aux conditions suivantes:
 a)
 
 Les ressources phytogénétiques pour l’alimentation et l’agriculture énumérées à l’Annexe I du présent Traité et détenues par les CIRA sont disponibles
-conformément aux dispositions énoncées dans la Partie IV du présent Traité;
+conformément aux dispositions énoncées dans la Partie IV du présent Traité.
 
 b)
 
 Les ressources phytogénétiques pour l’alimentation et l’agriculture autres
 que celles énumérées à l’Annexe I du présent Traité et collectées avant
-l’entrée en vigueur de celui ci, qui sont détenues par les CIRA, sont disponibles conformément aux dispositions de l’ATM actuellement en vigueur conformément aux accords conclus entre les CIRA et la FAO. Cet ATM est
+l’entrée en vigueur de celui ci, qui sont détenues par les CIRA, sont disponibles conformément aux dispositions de l’ATM actuellement en vigueur
+conformément aux accords conclus entre les CIRA et la FAO. Cet ATM est
 amendé par décision de l’Organe directeur au plus tard à sa deuxième session ordinaire, en consultation avec les CIRA, conformément aux dispositions pertinentes du présent Traité, en particulier les art. 12 et 13, et aux
 conditions suivantes:
-i) Les CIRA informent périodiquement l’Organe directeur des ATM
-conclus, conformément à un calendrier devant être établi par l’Organe
-directeur;
-ii) Les Parties contractantes sur le territoire desquelles les ressources génétiques pour l’alimentation et l’agriculture ont été collectées in situ, reçoivent des échantillons de ces ressources phytogénétiques pour l’alimentation et l’agriculture sur demande, sans ATM;
-
+i) les CIRA informent périodiquement l’Organe directeur des ATM conclus, conformément à un calendrier devant être établi par l’Organe directeur;
+ii) les Parties contractantes sur le territoire desquelles les ressources génétiques pour l’alimentation et l’agriculture ont été collectées in situ, reçoivent des échantillons de ces ressources phytogénétiques pour l’alimentation et l’agriculture sur demande, sans ATM;
+iii) les avantages stipulés dans l’ATM précité qui vont au mécanisme mentionné à l’art. 19.3 f) sont appliqués en particulier à la conservation et à
 13
 
 0.910.6
 
 Promotion de l’agriculture en général
 
-iii) Les avantages stipulés dans l’ATM précité qui vont au mécanisme mentionné à l’art. 19.3 f) sont appliqués en particulier à la conservation et à
 l’utilisation durable des ressources phytogénétiques pour l’alimentation
 et l’agriculture en question, notamment dans les programmes nationaux
 et régionaux des pays en développement et des pays en transition, et
 tout spécialement dans les centres de diversité et les pays les moins
 avancés;
-iv) Les CIRA prennent toute mesure appropriée en leur pouvoir pour assurer le respect constant des conditions fixées dans les accords de transfert de matériel et informent avec diligence l’Organe directeur des cas
+iv) les CIRA prennent toute mesure appropriée en leur pouvoir pour assurer le respect constant des conditions fixées dans les accords de transfert de matériel et informent avec diligence l’Organe directeur des cas
 de non-application.
 c)
 
@@ -734,8 +728,8 @@ compatibles avec celles mutuellement convenues entre les CIRA qui reçoivent le
 matériel et le pays d’origine de ces ressources ou le pays qui a acquis ces ressources
 conformément à la Convention sur la diversité biologique4 ou une autre législation
 applicable.
-
-4
+15.4 Les Parties contractantes sont encouragées à accorder aux CIRA qui ont signé
+des accords avec l’Organe directeur, un accès, à des conditions mutuellement convenues, aux ressources phytogénétiques pour l’alimentation et l’agriculture de plan4
 
 14
 
@@ -745,10 +739,8 @@ Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. inter
 
 0.910.6
 
-15.4 Les Parties contractantes sont encouragées à accorder aux CIRA qui ont signé
-des accords avec l’Organe directeur, un accès, à des conditions mutuellement
-convenues, aux ressources phytogénétiques pour l’alimentation et l’agriculture de
-plantes cultivées non énumérées à l’Annexe I qui sont importantes pour les programmes et activités des CIRA.
+tes cultivées non énumérées à l’Annexe I qui sont importantes pour les programmes
+et activités des CIRA.
 15.5 L’Organe directeur s’efforce également d’instaurer des accords aux fins indiquées dans le présent article avec d’autres institutions internationales compétentes.
 Art. 16
 
@@ -768,16 +760,18 @@ Le Système mondial d’information sur les ressources
 phytogénétiques pour l’alimentation et l’agriculture
 
 17.1 Les Parties contractantes coopèrent dans le but de développer et de renforcer
-un système mondial d’information de manière à faciliter les échanges d’informations, sur la base des systèmes d’information existants, sur les questions scientifiques, techniques et environnementales relatives aux ressources phytogénétiques pour
-l’alimentation et l’agriculture, en comptant que ces échanges d’informations contribuent au partage des avantages en mettant les informations sur les ressources phytogénétiques pour l’alimentation et l’agriculture à la disposition de toutes les Parties
-contractantes. En développant le Système mondial d’information, est recherchée la
-coopération avec le Centre d’échanges de la Convention sur la diversité biologique5.
+un système mondial d’information de manière à faciliter les échanges d’informations, sur la base des systèmes d’information existants, sur les questions scientifiques, techniques et environnementales relatives aux ressources phytogénétiques
+pour l’alimentation et l’agriculture, en comptant que ces échanges d’informations
+contribuent au partage des avantages en mettant les informations sur les ressources
+phytogénétiques pour l’alimentation et l’agriculture à la disposition de toutes les
+Parties contractantes. En développant le Système mondial d’information, est recherchée la coopération avec le Centre d’échanges de la Convention sur la diversité
+biologique5.
 17.2 Sur la base de la notification par les Parties contractantes, et en cas de danger
 menaçant le maintien efficace des ressources phytogénétiques pour l’alimentation et
 l’agriculture, une alerte rapide doit être lancée dans le but de sauvegarder le matériel
 génétique.
-17.3 Les Parties contractantes coopèrent avec la Commission des ressources génétiques pour l’alimentation et l’agriculture de la FAO dans sa réévaluation régulière de
-l’état des ressources phytogénétiques pour l’alimentation et l’agriculture dans le
+17.3 Les Parties contractantes coopèrent avec la Commission des ressources génétiques pour l’alimentation et l’agriculture de la FAO dans sa réévaluation régulière
+de l’état des ressources phytogénétiques pour l’alimentation et l’agriculture dans le
 monde de façon à faciliter la mise à jour du Plan d’action mondial à évolution continue visé à l’art. 14.
 
 5
@@ -802,8 +796,8 @@ Ressources financières
 18.2 Les objectifs de la stratégie de financement sont de renforcer la disponibilité,
 la transparence, l’efficience et l’efficacité de la fourniture de ressources financières
 pour la mise en œuvre des activités relevant du présent Traité.
-18.3 Afin de mobiliser des fonds pour des activités, plans et programmes prioritaires, concernant en particulier les pays en développement et les pays en transition, et
-en tenant compte du Plan d’action mondial, l’Organe directeur établit périodiquement un objectif en matière de financement.
+18.3 Afin de mobiliser des fonds pour des activités, plans et programmes prioritaires, concernant en particulier les pays en développement et les pays en transition,
+et en tenant compte du Plan d’action mondial, l’Organe directeur établit périodiquement un objectif en matière de financement.
 18.4 Conformément à cette stratégie de financement:
 
 16
@@ -825,14 +819,15 @@ c)
 
 Les Parties contractantes qui sont des pays développés fournissent aussi, et
 les Parties contractantes qui sont des pays en développement et les Parties
-contractantes en transition bénéficient des ressources financières pour la mise en œuvre du présent Traité par des voies bilatérales, régionales et multilatérales. Ces voies comprennent le mécanisme visé à l’art. 19.3 f).
+contractantes en transition bénéficient des ressources financières pour la
+mise en œuvre du présent Traité par des voies bilatérales, régionales et multilatérales. Ces voies comprennent le mécanisme visé à l’art. 19.3 f).
 
 d)
 
 Chaque Partie contractante s’engage à entreprendre des activités nationales
 pour la conservation et l’utilisation durable des ressources phytogénétiques
 pour l’alimentation et l’agriculture et à allouer à ces activités des ressources
-financières selon ses capacités et ses moyens financiers. Les ressources financières allouées ne seront pas utilisées à des fins non conformes aux dispositions du présent Traité, en particulier dans des domaines liés au commerce international des produits;
+financières selon ses capacités et ses moyens financiers. Les ressources financières allouées ne seront pas utilisées à des fins non conformes aux dispositions du présent Traité, en particulier dans des domaines liés au commerce international des produits.
 
 e)
 
@@ -845,9 +840,8 @@ f)
 
 0.910.6
 
-Des contributions volontaires peuvent aussi être fournies par les Parties
-contractantes, le secteur privé, sous réserve des dispositions de l’art. 13, des
-organisations non gouvernementales et d’autres sources. Les Parties contractantes conviennent que l’Organe directeur étudie les modalités d’une stratégie visant à encourager de telles contributions.
+Des contributions volontaires peuvent aussi être fournies par les Parties contractantes, le secteur privé, sous réserve des dispositions de l’art. 13, des organisations non gouvernementales et d’autres sources. Les Parties contractantes conviennent que l’Organe directeur étudie les modalités d’une
+stratégie visant à encourager de telles contributions.
 
 18.5 Les Parties contractantes conviennent que priorité est accordée à la mise en
 œuvre des plans et programmes convenus pour les agriculteurs des pays en développement et plus particulièrement des pays les moins avancés ainsi que des pays en
@@ -869,6 +863,9 @@ certaines mesures hormis les questions visées aux art. 23 et 24, pour lesquelle
 consensus reste toujours nécessaire.
 19.3 L’Organe directeur a pour fonction de promouvoir la pleine réalisation du
 présent Traité, compte tenu de ses objectifs, et notamment:
+
+6
+
 a)
 
 de donner des indications et orientations générales pour suivre et adopter les
@@ -900,19 +897,21 @@ de créer, en tant que de besoin, un mécanisme approprié tel qu’un compte
 fiduciaire, pour recueillir et utiliser les ressources financières qu’il reçoit aux
 fins de la mise en œuvre du présent Traité;
 
+g)
+
+d’établir et de maintenir une coopération avec les autres organisations internationales compétentes et avec les organes créés par des traités, notamment
+la Conférence des Parties à la Convention sur la diversité biologique6 dans
+
+RS 0.451.43
+
 17
 
 0.910.6
 
 Promotion de l’agriculture en général
 
-g)
-
-d’établir et de maintenir une coopération avec les autres organisations internationales compétentes et avec les organes créés par des traités, notamment
-la Conférence des Parties à la Convention sur la diversité biologique6 dans
 les domaines visés par le présent Traité, y compris leur participation à la
 stratégie de financement;
-
 h)
 
 d’examiner et d’adopter, selon qu’il convient, des amendements au présent
@@ -956,21 +955,17 @@ la conservation et à l’utilisation durable des ressources phytogénétiques p
 cette qualité, sauf objection d’au moins un tiers des Parties contractantes présentes.
 L’admission et la participation d’observateurs est régie par le Règlement intérieur
 adopté par l’Organe directeur.
-
-6
+19.6 Une Organisation Membre de la FAO qui est Partie contractante et les Etats
+Membres de cette Organisation Membre qui sont Parties contractantes exercent les
+droits et s’acquittent des obligations liées à leur qualité de membre, conformément,
+mutatis mutandis, à l’Acte constitutif et au Règlement général de la FAO.
 
 18
-
-RS 0.451.43
 
 Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 0.910.6
 
-19.6 Une Organisation Membre de la FAO qui est Partie contractante et les Etats
-Membres de cette Organisation Membre qui sont Parties contractantes exercent les
-droits et s’acquittent des obligations liées à leur qualité de membre, conformément,
-mutatis mutandis, à l’Acte constitutif et au Règlement général de la FAO.
 19.7 L’Organe directeur peut, au besoin, adopter et modifier son propre Règlement
 intérieur et son Règlement financier, qui ne doivent pas être incompatibles avec les
 dispositions du présent Traité.
@@ -998,7 +993,8 @@ pourraient être créés et leur fournir un soutien administratif;
 
 b)
 
-aider l’Organe directeur à s’acquitter de ses fonctions, et s’acquitter de toutes tâches spécifiques que l’Organe directeur décide de lui confier;
+aider l’Organe directeur à s’acquitter de ses fonctions, et s’acquitter de
+toutes tâches spécifiques que l’Organe directeur décide de lui confier;
 
 c)
 
@@ -1017,15 +1013,18 @@ les informations reçues des Parties contractantes conformément aux disposition
 
 20.4 Le Secrétaire fournit la documentation pour les sessions de l’Organe directeur
 dans les six langues de l’Organisation des Nations Unies.
+20.5 Le Secrétaire coopère avec les autres organisations et organes de traités, notamment le Secrétariat de la Convention sur la diversité biologique7, pour la réalisation des objectifs du présent Traité.
+
+7
+
+RS 0.451.43
 
 19
 
 0.910.6
+Art. 21
 
 Promotion de l’agriculture en général
-
-20.5 Le Secrétaire coopère avec les autres organisations et organes de traités, notamment le Secrétariat de la Convention sur la diversité biologique7, pour la réalisation des objectifs du présent Traité.
-Art. 21
 
 Application
 
@@ -1049,12 +1048,12 @@ conformément à l’art. 22.1 ou 22.2 ci-dessus, elle accepte de considérer co
 obligatoire l’un ou l’autre des modes de règlement ci-après, ou les deux:
 a)
 
-L’arbitrage conformément à la procédure énoncée à la Partie 1 de l’Annexe
-II du présent Traité;
+l’arbitrage conformément à la procédure énoncée à la Partie 1 de l’Annexe II
+du présent Traité;
 
 b)
 
-La soumission du différend à la Cour internationale de justice.
+la soumission du différend à la Cour internationale de justice.
 
 22.4 Si les parties n’ont pas accepté la même procédure ou une procédure quelconque, conformément à l’art. 22.3 ci-dessus, le différend est soumis à la conciliation conformément à la Partie 2 de l’Annexe II du présent Traité, sauf si les parties
 en conviennent autrement.
@@ -1064,30 +1063,26 @@ Amendements au Traité
 
 23.1 Toute Partie contractante peut proposer des amendements au présent Traité.
 23.2 Les amendements au présent Traité sont adoptés à une session de l’Organe
-directeur. Le texte de tout projet d’amendement est communiqué aux Parties
-contractantes par le Secrétariat au moins six mois avant la session à laquelle il est
-proposé pour adoption.
+directeur. Le texte de tout projet d’amendement est communiqué aux Parties contractantes par le Secrétariat au moins six mois avant la session à laquelle il est proposé pour adoption.
 23.3 Tout amendement au présent Traité ne peut être fait que par consensus des
 Parties contractantes présentes à la session de l’Organe directeur.
-7
-
-20
-
-RS 0.451.43
-
-Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
-
-0.910.6
-
 23.4 Tout amendement adopté par l’Organe directeur entre en vigueur entre les
 Parties contractantes l’ayant ratifié, accepté ou approuvé le quatre-vingt-dixième
 jour après le dépôt des instruments de ratification, d’acceptation ou d’approbation
 par les deux tiers au moins des Parties contractantes. Par la suite, l’amendement
 entre en vigueur à l’égard de toute autre Partie le quatre-vingt-dixième jour après le
+
+20
+
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
+
+0.910.6
+
 dépôt par cette Partie contractante de son instrument de ratification, d’acceptation ou
 d’approbation de l’amendement.
-23.5 Aux fins du présent article, un instrument déposé par une Organisation Membre de la FAO n’est pas considéré comme venant s’ajouter aux instruments déposés
-par les Etats Membres de cette organisation.
+23.5 Aux fins du présent article, un instrument déposé par une Organisation
+Membre de la FAO n’est pas considéré comme venant s’ajouter aux instruments
+déposés par les Etats Membres de cette organisation.
 Art. 24
 
 Annexes
@@ -1128,15 +1123,15 @@ compter du quatre-vingt-dixième jour suivant le dépôt du quarantième instrum
 ratification, d’acceptation, d’approbation ou d’adhésion à condition qu’au moins
 vingt instruments de ratification, d’acceptation, d’approbation ou d’adhésion aient
 été déposés par des Membres de la FAO.
+28.2 Pour chaque Membre de la FAO et tout Etat qui, bien que n’étant pas Membre
+de la FAO, est membre de l’Organisation des Nations Unies, de l’une de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique qui ratifie,
+accepte et approuve le présent Traité, ou qui y adhère, après le dépôt, conformément
 21
 
 0.910.6
 
 Promotion de l’agriculture en général
 
-28.2 Pour chaque Membre de la FAO et tout Etat qui, bien que n’étant pas Membre
-de la FAO, est membre de l’Organisation des Nations Unies, de l’une de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique qui ratifie,
-accepte et approuve le présent Traité, ou qui y adhère, après le dépôt, conformément
 à l’art. 28.1, du quarantième instrument de ratification, d’acceptation, d’approbation
 ou d’adhésion, le Traité entre en vigueur à compter du quatre-vingt-dixième jour
 suivant le dépôt de son instrument de ratification, d’acceptation, d’approbation ou
@@ -1174,14 +1169,7 @@ compter de la date à laquelle le présent Traité est entré en vigueur pour el
 au Dépositaire par écrit son retrait du présent Traité. Le Dépositaire en informe
 immédiatement toutes les Parties contractantes.
 32.2 La dénonciation prend effet un an après la date de réception de la notification.
-
-22
-
-Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
-
 Art. 33
-
-0.910.6
 
 Extinction
 
@@ -1190,6 +1178,12 @@ dénonciations, le nombre de Parties contractantes tombe au-dessous de quarante,
 sauf décision contraire des Parties contractantes restantes, prise à l’unanimité.
 33.2 Le Dépositaire informe toutes les Parties contractantes restantes lorsque le
 nombre des Parties contractantes est tombé à quarante.
+22
+
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
+
+0.910.6
+
 33.3 En cas d’extinction du Traité, l’affectation des avoirs est régie par les dispositions du Règlement financier adopté par l’Organe directeur.
 Art. 34
 
@@ -1224,8 +1218,7 @@ Arbre à pain
 Asperge
 Avoine
 Betterave
-Complexe des
-Brassica
+Complexe des Brassica
 
 Artocarpus
 Asparagus
@@ -1244,8 +1237,24 @@ Cicer
 Citrus
 
 Noix de coco
-Principales
-aracées
+Principales aracées
+
+Cocos
+Colocasia,
+Xanthosoma
+Daucus
+Dioscorea
+Eleusine
+Fragaria
+Helianthus
+Hordeum
+Ipomoea
+Lathyrus
+Lens
+Malus
+Manihot
+Musa
+
 Carotte
 Igname
 Millet éleusine
@@ -1273,22 +1282,6 @@ Fève/Vesce
 Niébé et al.
 Maïs
 
-Cocos
-Colocasia,
-Xanthosoma
-Daucus
-Dioscorea
-Eleusine
-Fragaria
-Helianthus
-Hordeum
-Ipomoea
-Lathyrus
-Lens
-Malus
-Manihot
-Musa
-
 24
 
 Oryza
@@ -1305,15 +1298,13 @@ Vicia
 Vigna
 Zea
 
-Sont compris les genres: Brassica, Armoracia,
-Barbarea, Camelina, Crambe, Diplotaxis, Eruca, Isatis,
+Sont compris les genres: Brassica, Armoracia, Barbarea, Camelina, Crambe, Diplotaxis, Eruca, Isatis,
 Lepidium, Raphanobrassica, Raphanus, Rorippa et
 Sinapis. Il s’agit d’oléagineux et de légumes tels que le
 chou, le colza, la mostarde, le cresson, la roquette, les
 radis, les navets. L’espèce Lepidium meyenii (maca)
 n’est pas incluse.
-Y compris, comme porte-greffes, Poncirus et
-Fortunella.
+Y compris, comme porte-greffes, Poncirus et Fortunella.
 Principales aracées: taro, colacase, chou caraïbe,
 malanga
 
@@ -1382,8 +1373,7 @@ sativus
 affinis, alba, chilensis, nigra, pallida
 phaseoloides
 alexandrinum, alpestre, ambiguum, angustifolium, arvense, agrocicerum,
-hybridum, incarnatum, pratense, repens, resupinatum, rueppellianum,
-semipilosum, subterraneum, vesiculosum
+hybridum, incarnatum, pratense, repens, resupinatum, rueppellianum, semipilosum, subterraneum, vesiculosum
 gayanus
 cristatum, desertorum
 stolonifera, tenuis
@@ -1522,6 +1512,10 @@ Art. 1
 Une Commission de conciliation est créée à la demande de l’une des parties au
 différend. À moins que les parties au différend n’en conviennent autrement, la Commission se compose de cinq membres, chaque partie concernée en désignant deux et
 le Président étant choisi d’un commun accord par les membres ainsi désignés.
+Art. 2
+En cas de différend entre plus de deux Parties contractantes, les parties au différend
+ayant le même intérêt désignent leurs membres de la commission d’un commun
+accord. Lorsque deux parties au différend au moins ont des intérêts indépendants ou
 
 28
 
@@ -1529,10 +1523,6 @@ Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. inter
 
 0.910.6
 
-Art. 2
-En cas de différend entre plus de deux Parties contractantes, les parties au différend
-ayant le même intérêt désignent leurs membres de la commission d’un commun
-accord. Lorsque deux parties au différend au moins ont des intérêts indépendants ou
 lorsqu’elles sont en désaccord sur la question de savoir si elles ont le même intérêt,
 elles nomment leurs membres séparément.
 Art. 3
@@ -1561,7 +1551,7 @@ celle-ci décide si elle est ou non compétente.
 
 Promotion de l’agriculture en général
 
-Champ d’application le 17 juin 20148
+Champ d’application le 26 juillet 20168
 Etats parties
 
 Ratification
@@ -1573,6 +1563,7 @@ Algérie
 Allemagne*
 Angola
 Arabie Saoudite
+Argentine*
 Arménie
 Australie
 Autriche*
@@ -1587,6 +1578,7 @@ Burundi
 Cambodge
 Cameroun
 Canada
+Chili
 Chypre
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -1604,8 +1596,6 @@ Emirats arabes unis
 Equateur
 Erythrée
 Espagne*
-Estonie
-Ethiopie
 
 9 novembre
 12 mai
@@ -1613,6 +1603,7 @@ Ethiopie
 31 mars
 14 mars
 17 octobre
+17 mai
 20 mars
 12 décembre
 4 novembre
@@ -1627,6 +1618,7 @@ Ethiopie
 11 juin
 19 décembre
 10 juin
+14 janvier
 15 septembre
 14 septembre
 5 juin
@@ -1644,8 +1636,6 @@ Ethiopie
 7 mai
 10 juin
 31 mars
-31 mars
-18 juin
 
 8
 
@@ -1659,6 +1649,7 @@ Entrée en vigueur
 2004
 2006
 2005 A
+2016
 2007 A
 2005
 2005
@@ -1673,6 +1664,7 @@ Entrée en vigueur
 2002
 2005
 2002
+2016
 2003
 2004 A
 2003 A
@@ -1690,8 +1682,6 @@ Entrée en vigueur
 2004 A
 2002
 2004
-2004 A
-2003
 
 7 février
 10 août
@@ -1699,6 +1689,7 @@ Entrée en vigueur
 29 juin
 12 juin
 15 janvier
+15 août
 18 juin
 14 mars
 2 février
@@ -1713,6 +1704,7 @@ Entrée en vigueur
 29 juin
 19 mars
 29 juin
+13 avril
 29 juin
 13 décembre
 29 juin
@@ -1730,8 +1722,6 @@ Entrée en vigueur
 29 juin
 29 juin
 29 juin
-29 juin
-29 juin
 
 2007
 2010
@@ -1739,6 +1729,7 @@ Entrée en vigueur
 2004
 2006
 2006
+2016
 2007
 2006
 2006
@@ -1753,6 +1744,7 @@ Entrée en vigueur
 2004
 2006
 2004
+2016
 2004
 2004
 2004
@@ -1770,10 +1762,8 @@ Entrée en vigueur
 2004
 2004
 2004
-2004
-2004
 
-RO 2005 1789, 2008 37, 2010 507, 2013 2199, 2014 2289.
+RO 2005 1789, 2008 37, 2010 507, 2013 2199, 2014 2289, 2016 2861.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1784,6 +1774,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Estonie
+Ethiopie
 Fidji
 Finlande*
 France
@@ -1793,12 +1785,15 @@ Grèce*
 Guatemala
 Guinée
 Guinée-Bissau
+Guyana
 Honduras
 Hongrie
 Iles Cook
+Iles Marshall
 Inde
 Indonésie
 Iran
+Iraq
 Irlande*
 Islande
 Italie*
@@ -1824,12 +1819,9 @@ Maldives
 Mali
 Maroc
 Maurice
-Mauritanie
-Myanmar*
-Namibie
-Népal
-Nicaragua
 
+31 mars
+18 juin
 9 juillet
 31 mars
 11 juillet
@@ -1839,12 +1831,15 @@ Nicaragua
 1er février
 11 juin
 1er février
+31 décembre
 14 janvier
 4 mars
 2 décembre
+15 juillet
 10 juin
 10 mars
 28 avril
+29 août
 31 mars
 7 août
 18 mai
@@ -1870,16 +1865,13 @@ Nicaragua
 5 mai
 14 juillet
 27 mars
-11 février
-4 décembre
-7 octobre
-10 janvier
-22 novembre
 
 0.910.6
 
 Entrée en vigueur
 
+2004 A
+2003
 2008 A
 2004
 2005
@@ -1889,12 +1881,15 @@ Entrée en vigueur
 2006
 2002
 2006 A
+2015 A
 2004 A
 2004 A
 2004 A
+2014
 2002
 2006 A
 2006
+2014 A
 2004
 2007 A
 2004
@@ -1920,12 +1915,9 @@ Entrée en vigueur
 2005
 2006
 2003 A
-2003 A
-2002 A
-2004
-2010 A
-2002 A
 
+29 juin
+29 juin
 6 octobre
 29 juin
 9 octobre
@@ -1935,12 +1927,15 @@ Entrée en vigueur
 1er mai
 29 juin
 1er mai
+30 juin
 29 juin
 29 juin
 2 mars
+13 octobre
 29 juin
 8 juin
 27 juillet
+27 novembre
 29 juin
 5 novembre
 29 juin
@@ -1966,12 +1961,9 @@ Entrée en vigueur
 3 août
 12 octobre
 29 juin
-29 juin
-29 juin
-29 juin
-9 avril
-29 juin
 
+2004
+2004
 2008
 2004
 2005
@@ -1981,12 +1973,15 @@ Entrée en vigueur
 2006
 2004
 2006
+2016
 2004
 2004
 2005
+2014
 2004
 2006
 2006
+2014
 2004
 2007
 2004
@@ -2012,11 +2007,6 @@ Entrée en vigueur
 2006
 2006
 2004
-2004
-2004
-2004
-2010
-2004
 31
 
 0.910.6
@@ -2028,6 +2018,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mauritanie
+Moldova
+Myanmar*
+Namibie
+Népal
+Nicaragua
 Niger
 Norvège
 Oman
@@ -2035,6 +2031,7 @@ Ouganda
 Pakistan
 Palaos
 Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Pérou
@@ -2063,17 +2060,16 @@ Swaziland
 Syrie
 Tanzanie
 Tchad
+Tonga
 Togo
 Trinité-et-Tobago
-Tunisie
-Turquie
-Union européenne*
-Uruguay
-Venezuela
-Yémen
-Zambie
-Zimbabwe
 
+11 février
+3 août
+4 décembre
+7 octobre
+10 janvier
+22 novembre
 27 octobre
 3 août
 14 juillet
@@ -2081,6 +2077,7 @@ Zimbabwe
 2 septembre
 5 août
 13 mars
+5 février
 3 janvier
 18 novembre
 5 juin
@@ -2109,21 +2106,20 @@ Zimbabwe
 26 août
 30 avril
 14 mars
+16 décembre
 23 octobre
 27 octobre
-8 juin
-7 juin
-31 mars
-1er mars
-17 mai
-1er mars
-13 mars
-5 juillet
 
 32
 
 Entrée en vigueur
 
+2003 A
+2015 A
+2002 A
+2004
+2010 A
+2002 A
 2004
 2004
 2004 A
@@ -2131,6 +2127,7 @@ Entrée en vigueur
 2003 A
 2008 A
 2006 A
+2015 A
 2003
 2005
 2003
@@ -2159,17 +2156,16 @@ Entrée en vigueur
 2003
 2004 A
 2006
+2014 A
 2007
 2004 A
-2004
-2007
-2004
-2006
-2005
-2006 A
-2006
-2005
 
+29 juin
+1er novembre
+29 juin
+29 juin
+9 avril
+29 juin
 29 juin
 1er novembre
 12 octobre
@@ -2177,6 +2173,7 @@ Entrée en vigueur
 29 juin
 2 novembre
 11 juin
+6 mai
 29 juin
 16 février
 29 juin
@@ -2205,17 +2202,16 @@ Entrée en vigueur
 29 juin
 29 juin
 12 juin
+16 mars
 21 janvier
 25 janvier
-29 juin
-5 septembre
-29 juin
-30 mai
-15 août
-30 mai
-11 juin
-3 octobre
 
+2004
+2015
+2004
+2004
+2010
+2004
 2004
 2004
 2004
@@ -2223,6 +2219,7 @@ Entrée en vigueur
 2004
 2008
 2006
+2016
 2004
 2006
 2004
@@ -2251,35 +2248,76 @@ Entrée en vigueur
 2004
 2004
 2006
+2015
 2008
-2005
-2004
-2007
-2004
-2006
-2005
-2006
-2006
 2005
 
 Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 Etats parties
 
-*
-
 Ratification
 Adhésion (A)
+
+Tunisie
+Turquie
+Tuvalu
+Union européenne*
+Uruguay
+Venezuela
+Yémen
+Zambie
+Zimbabwe
+
+8 juin
+7 juin
+7 mars
+31 mars
+1er mars
+17 mai
+1er mars
+13 mars
+5 juillet
 
 0.910.6
 
 Entrée en vigueur
 
-Déclarations.
+2004
+2007
+2016 A
+2004
+2006
+2005
+2006 A
+2006
+2005
+
+29 juin
+5 septembre
+6 juin
+29 juin
+30 mai
+15 août
+30 mai
+11 juin
+3 octobre
+
+2004
+2007
+2016
+2004
+2006
+2005
+2006
+2006
+2005
+
+* Déclarations.
 Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent
 être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
-l’Alimentation et l’Agriculture: www.fao.org/legal/treaties/en, ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+l’Alimentation et l’Agriculture: www.fao.org/legal/traites/traites-en-vertu-de-larticlexiv/fr/, ou obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
 
 33
 
