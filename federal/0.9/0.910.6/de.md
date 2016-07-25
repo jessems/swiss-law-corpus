@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Internationaler Vertrag vom 3. November 2001 über pflanzengenetische Ressourcen für Ernährung und Landwirtschaft (mit Anlagen)"
 lang: "de"
-version: "2014-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20140617/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20140617-de-pdf-a.pdf"
+version: "2016-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20160726/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20160726-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 22. November 2004
 In Kraft getreten für die Schweiz am 20. Februar 2005
 
-(Stand am 17. Juni 2014)
+(Stand am 26. Juli 2016)
 
 Präambel
 Die Vertragsparteien,
@@ -44,7 +44,7 @@ und Landwirtschaft unentbehrliche Rohstoffe für eine genetische Verbesserung de
 Nutzpflanzen darstellen – ob durch Auswahl der Bauern, klassische Pflanzenzüchtung oder moderne Biotechnologien – und für die Anpassung an unvorhersehbare
 Umweltveränderungen und künftige menschliche Bedürfnisse wesentlich sind;
 in Bekräftigung dessen, dass die früheren, heutigen und künftigen Beiträge der
-Bauern aller Regionen der Welt, insbesondere in den Ursprungs- und DiversitätsAS 2005 1789; BBl 2003 7295
+Bauern aller Regionen der Welt, insbesondere in den Ursprungs- und DiversitätszenAS 2005 1789; BBl 2003 7295
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
@@ -57,8 +57,7 @@ AS 2005 1787
 
 Förderung der Landwirtschaft im Allgemeinen
 
-zentren, zur Erhaltung, Verbesserung und Bereitstellung dieser Ressourcen die
-Grundlage für die Rechte der Bauern darstellen;
+tren, zur Erhaltung, Verbesserung und Bereitstellung dieser Ressourcen die Grundlage für die Rechte der Bauern darstellen;
 sowie in Bekräftigung dessen, dass die in diesem Vertrag anerkannten Rechte zur
 Zurückbehaltung und Nutzung sowie zum Austausch und Verkauf von auf dem
 Betrieb gewonnenem Saatgut und anderem Vermehrungsmaterial, zur Beteiligung
@@ -540,10 +539,11 @@ für Ernährung und Landwirtschaft im Rahmen des multilateralen Systems entwicke
 erleichtert unter Beachtung geltender Eigentumsrechte und Vorschriften
 über den Zugang und im Rahmen der innerstaatlichen Möglichkeiten.
 ii) Der Zugang zu und die Weitergabe von Technologien an Länder, insbesondere an Entwicklungsländer und Länder mit im Übergang befindlichen Wirtschaftssystemen, erfolgt durch eine Reihe von Massnahmen,
-wie zum Beispiel die Einrichtung und Erhaltung von nutzpflanzenspezifischen Themengruppen über die Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft sowie die Teilnahme an ihnen, alle Arten der Partnerschaft in Forschung und Entwicklung und in
-wirtschaftlich ausgerichteten Gemeinschaftsunternehmen in Bezug auf
-das erhaltene Material, die Entwicklung des Arbeitskräftepotentials und
-den wirksamen Zugang zu Forschungseinrichtungen.
+wie zum Beispiel die Einrichtung und Erhaltung von nutzpflanzenspezifischen Themengruppen über die Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft sowie die Teilnahme an
+ihnen, alle Arten der Partnerschaft in Forschung und Entwicklung und
+in wirtschaftlich ausgerichteten Gemeinschaftsunternehmen in Bezug
+auf das erhaltene Material, die Entwicklung des Arbeitskräftepotentials
+und den wirksamen Zugang zu Forschungseinrichtungen.
 iii) Der Zugang zu und die Weitergabe von Technologie nach den Ziffern i)
 und ii) – wozu auch die durch Rechte des geistigen Eigentums geschützte Technologie zählt – werden in Bezug auf Entwicklungsländer,
 die Vertragsparteien sind, insbesondere am wenigsten entwickelte Länder, und in Bezug auf Länder mit im Übergang befindlichen Wirtschaftssystemen unter ausgewogenen und möglichst günstigen Bedingungen, darunter im beiderseitigen Einvernehmen auch zu Konzessions- oder Vorzugsbedingungen, gewährt und/oder erleichtert und
@@ -651,8 +651,10 @@ schaffen.
 Art. 15
 
 Ex-situ-Sammlungen pflanzengenetischer Ressourcen für Ernährung
-und Landwirtschaft, die von den Internationalen Agrarforschungszentren der Beratungsgruppe für Internationale Agrarforschung und
-anderen internationalen Institutionen aufbewahrt werden
+und Landwirtschaft, die von den Internationalen
+Agrarforschungszentren der Beratungsgruppe für Internationale
+Agrarforschung und anderen internationalen Institutionen
+aufbewahrt werden
 
 15.1 Die Vertragsparteien erkennen die Bedeutung der von den Internationalen
 Agrarforschungszentren (IARCs) der Beratungsgruppe für Internationale Agrarforschung (CGIAR) treuhänderisch aufbewahrten Ex-situ-Sammlungen pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft für diesen Vertrag an. Die Vertragsparteien fordern die IARCs auf, hinsichtlich dieser Ex-situ-Sammlungen mit
@@ -683,13 +685,13 @@ iii) die sich aus der genannten MTA ergebenden Vorteile, die dem in Artikel 19 A
 insbesondere der Erhaltung und nachhaltigen Nutzung der betreffenden
 pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft,
 insbesondere für nationale und regionale Programme in Entwicklungsländern und Ländern mit im Übergang befindlichen Wirtschaftssystemen, vor allem in Diversitätszentren und in den am wenigsten entwickelten Ländern;
-iv) die IARCs ergreifen im Rahmen ihrer Möglichkeiten geeignete Massnahmen, um eine wirksame Einhaltung der MTAs sicherzustellen, und
 
 Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft.
 Internationaler Vertrag
 
 0.910.6
 
+iv) die IARCs ergreifen im Rahmen ihrer Möglichkeiten geeignete Massnahmen, um eine wirksame Einhaltung der MTAs sicherzustellen, und
 informieren das Lenkungsorgan unverzüglich über Fälle der Nichteinhaltung.
 c)
 
@@ -732,7 +734,6 @@ Ursprungsland dieser Ressourcen oder dem Land, das diese Ressourcen im Einklang
 mit dem Übereinkommen über die biologische Vielfalt5 oder nach anderem geltenden Recht erworben hat, einvernehmlich festgelegt werden.
 15.4 Die Vertragsparteien werden ermutigt, den IARCs, die Vereinbarungen mit
 dem Lenkungsorgan unterzeichnet haben, zu einvernehmlich festgelegten Bedingungen Zugang zu nicht in Anlage I aufgeführten pflanzengenetischen Ressourcen
-für Ernährung und Landwirtschaft zu gewähren, die für die Programme und Tätigkeiten der IARCs von Bedeutung sind.
 
 5
 
@@ -744,6 +745,7 @@ SR 0.451.43
 
 Förderung der Landwirtschaft im Allgemeinen
 
+für Ernährung und Landwirtschaft zu gewähren, die für die Programme und Tätigkeiten der IARCs von Bedeutung sind.
 15.5 Das Lenkungsorgan wird ferner bestrebt sein, für die in diesem Artikel genannten Zwecke Vereinbarungen mit anderen einschlägigen internationalen Institutionen zu schliessen.
 Art. 16
 
@@ -771,13 +773,6 @@ effiziente Erhaltung der pflanzengenetischen Ressourcen für Ernährung und Land
 für Ernährung und Landwirtschaft der FAO bei ihrer regelmässigen Neubewertung
 des weltweiten Zustands pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft zusammen, um eine Aktualisierung des in Artikel 14 genannten fortzuschreibenden Globalen Aktionsplans zu erleichtern.
 
-Teil VI: Finanzierung
-Art. 18
-
-Finanzielle Mittel
-
-18.1 Die Vertragsparteien verpflichten sich, eine Finanzierungsstrategie für die
-Durchführung dieses Vertrags nach diesem Artikel anzuwenden.
 6
 
 16
@@ -789,6 +784,13 @@ Internationaler Vertrag
 
 0.910.6
 
+Teil VI: Finanzierung
+Art. 18
+
+Finanzielle Mittel
+
+18.1 Die Vertragsparteien verpflichten sich, eine Finanzierungsstrategie für die
+Durchführung dieses Vertrags nach diesem Artikel anzuwenden.
 18.2 Ziele der Finanzierungsstrategie sind die Verbesserung der Verfügbarkeit,
 Transparenz, Effizienz und Wirksamkeit der Bereitstellung finanzieller Mittel zur
 Durchführung von Massnahmen im Rahmen dieses Vertrags.
@@ -827,16 +829,17 @@ erklärt sich jede Vertragspartei bereit, im Rahmen ihrer innerstaatlichen
 Möglichkeiten und finanziellen Mittel innerstaatliche Tätigkeiten zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft durchzuführen und für diese finanzielle Mittel bereitzustellen. Die bereitgestellten finanziellen Mittel werden nicht für
 Zwecke verwendet, die mit diesem Vertrag nicht zu vereinbaren sind, insbesondere für Bereiche, die den internationalen Warenhandel betreffen;
 
+17
+
+0.910.6
+
+Förderung der Landwirtschaft im Allgemeinen
+
 e)
 
 sind sich die Vertragsparteien darüber einig, dass die sich aus Artikel 13 Absatz 2 Buchstabe d ergebenden finanziellen Vorteile ein Bestandteil der Finanzierungsstrategie sind;
 
-17
-
-0.910.6
 f)
-
-Förderung der Landwirtschaft im Allgemeinen
 
 können freiwillige Beiträge auch von Vertragsparteien, dem privaten Sektor
 nach Massgabe des Artikels 13, nichtstaatlichen Organisationen und anderen
@@ -858,8 +861,6 @@ sofern nicht durch Konsens ein anderes Verfahren der Entscheidungsfindung über
 bestimmte Massnahmen vereinbart wird; hiervon ausgenommen sind die Artikel 23
 und 24, bei denen stets eine Entscheidung durch Konsens erforderlich ist.
 19.3 Die Aufgaben des Lenkungsorgans bestehen darin, die vollständige Durchführung dieses Vertrags unter Berücksichtigung seiner Ziele zu fördern und insbesondere
-
-7
 
 18
 
@@ -895,16 +896,13 @@ finanzieller Mittel zur Durchführung dieses Vertrags einzurichten;
 g)
 
 mit anderen einschlägigen internationalen Organisationen und Vertragsorganen, insbesondere der Konferenz der Vertragsparteien des Übereinkommens
-über die biologische Vielfalt7, in Angelegenheiten im Rahmen dieses Ver-
-
-SR 0.451.43
 
 Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft.
 Internationaler Vertrag
 
 0.910.6
 
-trags zusammenzuarbeiten; dies schliesst auch deren Mitwirkung an der Finanzierungsstrategie ein;
+über die biologische Vielfalt7, in Angelegenheiten im Rahmen dieses Vertrags zusammenzuarbeiten; dies schliesst auch deren Mitwirkung an der Finanzierungsstrategie ein;
 h)
 
 nach Artikel 23 Änderungen dieses Vertrags zu prüfen und gegebenenfalls
@@ -949,8 +947,9 @@ anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von
 Beobachtern unterliegen der vom Lenkungsorgan beschlossenen Geschäftsordnung.
 19.6 Die Ausübung der an die Mitgliedschaft geknüpften Rechte und die Erfüllung
 der an die Mitgliedschaft geknüpften Pflichten durch eine Mitgliedsorganisation der
-FAO, die eine Vertragspartei ist, sowie durch die Mitgliedstaaten dieser Mitgliedsorganisation, die Vertragsparteien sind, erfolgen entsprechend der Satzung und
-Geschäftsordnung der FAO.
+FAO, die eine Vertragspartei ist, sowie durch die Mitgliedstaaten dieser Mitglieds7
+
+SR 0.451.43
 
 19
 
@@ -958,6 +957,8 @@ Geschäftsordnung der FAO.
 
 Förderung der Landwirtschaft im Allgemeinen
 
+organisation, die Vertragsparteien sind, erfolgen entsprechend der Satzung und
+Geschäftsordnung der FAO.
 19.7 Das Lenkungsorgan beschliesst und ändert gegebenenfalls seine eigene Geschäftsordnung und seine Finanzordnung, die nicht im Widerspruch zu diesem
 Vertrag stehen dürfen.
 19.8 Für die Feststellung der Beschlussfähigkeit auf einer Tagung des Lenkungsorgans ist es erforderlich, dass Delegierte anwesend sind, die eine Mehrheit der Vertragsparteien vertreten.
@@ -1005,21 +1006,18 @@ diesem Vertrag.
 
 20.4 Der Sekretär stellt Unterlagen für Tagungen des Lenkungsorgans in den sechs
 Sprachen der Vereinten Nationen zur Verfügung.
-20.5 Der Sekretär arbeitet mit anderen Organisationen und Vertragsorganen, wozu
-insbesondere das Sekretariat des Übereinkommens über die biologische Vielfalt8
-gehört, bei der Erreichung der Ziele dieses Vertrags zusammen.
-8
 
 20
-
-SR 0.451.43
 
 Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft.
 Internationaler Vertrag
 
-Art. 21
-
 0.910.6
+
+20.5 Der Sekretär arbeitet mit anderen Organisationen und Vertragsorganen, wozu
+insbesondere das Sekretariat des Übereinkommens über die biologische Vielfalt8
+gehört, bei der Erreichung der Ziele dieses Vertrags zusammen.
+Art. 21
 
 Einhaltung
 
@@ -1061,18 +1059,23 @@ Art. 23
 werden.
 23.2 Änderungen dieses Vertrags werden auf einer Tagung des Lenkungsorgans
 beschlossen. Der Wortlaut einer vorgeschlagenen Änderung wird den Vertragsparteien mindestens sechs Monate vor der Tagung, auf der die Änderung zur Beschlussfassung vorgeschlagen wird, vom Sekretär übermittelt.
-23.3 Alle Änderungen dieses Vertrags werden nur durch Konsens unter den auf der
-Tagung des Lenkungsorgans anwesenden Vertragsparteien vorgenommen.
-23.4 Jede vom Lenkungsorgan beschlossene Änderung tritt zwischen den Vertragsparteien, die sie ratifiziert, angenommen oder genehmigt haben, am neunzigsten Tag
-nach Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde durch
-zwei Drittel der Vertragsparteien in Kraft. Danach tritt die Änderung für jede andere
-Vertragspartei am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem diese
+
+8
+
+SR 0.451.43
+
 21
 
 0.910.6
 
 Förderung der Landwirtschaft im Allgemeinen
 
+23.3 Alle Änderungen dieses Vertrags werden nur durch Konsens unter den auf der
+Tagung des Lenkungsorgans anwesenden Vertragsparteien vorgenommen.
+23.4 Jede vom Lenkungsorgan beschlossene Änderung tritt zwischen den Vertragsparteien, die sie ratifiziert, angenommen oder genehmigt haben, am neunzigsten Tag
+nach Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde durch
+zwei Drittel der Vertragsparteien in Kraft. Danach tritt die Änderung für jede andere
+Vertragspartei am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem diese
 Vertragspartei ihre Urkunde über die Ratifikation, Annahme oder Genehmigung der
 Änderung hinterlegt hat.
 23.5 Für die Zwecke dieses Artikels zählt eine von einer Mitgliedsorganisation der
@@ -1112,12 +1115,7 @@ Inkrafttreten
 
 28.1 Vorbehaltlich des Artikels 29 Absatz 2 tritt dieser Vertrag am neunzigsten Tag
 nach dem Zeitpunkt der Hinterlegung der vierzigsten Ratifikations-, Annahme-,
-Genehmigungs- oder Beitrittsurkunde in Kraft, sofern mindestens zwanzig Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden von Mitgliedern der FAO
-hinterlegt wurden.
-28.2 Für jedes Mitglied der FAO und für jeden Staat, der nicht Mitglied der FAO,
-aber Mitglied der Vereinten Nationen oder einer ihrer Sonderorganisationen oder der
-Internationalen Atomenergie-Organisation ist, das/der nach der nach Absatz 1 erfolgten Hinterlegung der vierzigsten Ratifikations-, Annahme-, Genehmigungs- oder
-Beitrittsurkunde diesen Vertrag ratifiziert, annimmt oder genehmigt oder ihm bei-
+Genehmigungs- oder Beitrittsurkunde in Kraft, sofern mindestens zwanzig Ratifika-
 
 22
 
@@ -1126,7 +1124,12 @@ Internationaler Vertrag
 
 0.910.6
 
-tritt, tritt der Vertrag am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der
+tions-, Annahme-, Genehmigungs- oder Beitrittsurkunden von Mitgliedern der FAO
+hinterlegt wurden.
+28.2 Für jedes Mitglied der FAO und für jeden Staat, der nicht Mitglied der FAO,
+aber Mitglied der Vereinten Nationen oder einer ihrer Sonderorganisationen oder der
+Internationalen Atomenergie-Organisation ist, das/der nach der nach Absatz 1 erfolgten Hinterlegung der vierzigsten Ratifikations-, Annahme-, Genehmigungs- oder
+Beitrittsurkunde diesen Vertrag ratifiziert, annimmt oder genehmigt oder ihm beitritt, tritt der Vertrag am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 Art. 29
 
@@ -1162,7 +1165,13 @@ Rücktritt von dem Vertrag schriftlich notifizieren. Der Verwahrer unterrichtet 
 Vertragsparteien unverzüglich über diesen Rücktritt.
 32.2 Der Rücktritt wird nach Ablauf eines Jahres nach Eingang der Notifikation
 wirksam.
+
+23
+
+0.910.6
 Art. 33
+
+Förderung der Landwirtschaft im Allgemeinen
 
 Erlöschen
 
@@ -1170,13 +1179,6 @@ Erlöschen
 aufgrund von Rücktritten unter vierzig fällt, sofern die verbliebenen Vertragsparteien nicht einstimmig etwas anderes beschliessen.
 33.2 Der Verwahrer unterrichtet alle verbliebenen Vertragsparteien, wenn die Zahl
 der Vertragsparteien auf vierzig gefallen ist.
-
-23
-
-0.910.6
-
-Förderung der Landwirtschaft im Allgemeinen
-
 33.3 Im Falle des Erlöschens richtet sich die Verwendung des Vermögens nach der
 vom Lenkungsorgan zu beschliessenden Finanzordnung.
 Art. 34
@@ -1537,7 +1539,7 @@ Kommission.
 Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft.
 Internationaler Vertrag
 
-Geltungsbereich am 17. Juni 20149
+Geltungsbereich am 26. Juli 20169
 Vertragsstaaten
 
 Ratifikation
@@ -1550,6 +1552,7 @@ Afghanistan
 Albanien
 Algerien
 Angola
+Argentinien*
 Armenien
 Äthiopien
 Australien
@@ -1561,6 +1564,7 @@ Brasilien
 Bulgarien
 Burkina Faso
 Burundi
+Chile
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
@@ -1581,8 +1585,6 @@ Griechenland*
 Guatemala
 Guinea
 Guinea-Bissau
-Honduras
-Indien
 
 9. November 2006 B
 31. März
@@ -1592,6 +1594,8 @@ Indien
 13. Dezember 2002 B
 14. März
 2006
+17. Mai
+2016
 20. März
 2007 B
 18. Juni
@@ -1609,6 +1613,8 @@ Indien
 5. Dezember 2006
 28. April
 2006
+14. Januar
+2016
 2. Dezember 2004 B
 14. November 2006
 25. Juni
@@ -1646,10 +1652,6 @@ Indien
 2002
 1. Februar
 2006 B
-14. Januar
-2004 B
-10. Juni
-2002
 
 7. Februar
 2007
@@ -1661,6 +1663,8 @@ Indien
 2004
 12. Juni
 2006
+15. August
+2016
 18. Juni
 2007
 29. Juni
@@ -1682,6 +1686,8 @@ Indien
 2006
 26. Juli
 2006
+13. April
+2016
 2. März
 2005
 12. Februar
@@ -1722,14 +1728,10 @@ Indien
 2004
 1. Mai
 2006
-29. Juni
-2004
-29. Juni
-2004
 
 9
 
-AS 2005 1789, 2008 37, 2010 507, 2013 2199 und 2014 2289.
+AS 2005 1789, 2008 37, 2010 507, 2013 2199, 2014 2289 und 2016 2861.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1746,7 +1748,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Guyana
+Honduras
+Indien
 Indonesien
+Irak
 Iran
 Irland*
 Island
@@ -1783,17 +1789,20 @@ Malaysia
 Malediven
 Mali
 Marokko
+Marshallinseln
 Mauretanien
 Mauritius
-Myanmar*
-Namibia
-Nepal
-Nicaragua
-Niederlande
-Niger
+Moldau
 
+31. Dezember 2015 B
+14. Januar
+2004 B
+10. Juni
+2002
 10. März
 2006 B
+29. August
+2014 B
 28. April
 2006
 31. März
@@ -1859,22 +1868,24 @@ Niger
 2005
 14. Juli
 2006
+15. Juli
+2014
 11. Februar
 2003 B
 27. März
 2003 B
-4. Dezember 2002 B
-7. Oktober
-2004
-10. Januar
-2010 B
-22. November 2002 B
-18. November 2005
-27. Oktober
-2004
+3. August
+2015 B
 
+30. Juni
+2016
+29. Juni
+2004
+29. Juni
+2004
 8. Juni
 2006
+27. November 2014
 27. Juli
 2006
 29. Juni
@@ -1940,22 +1951,13 @@ Niger
 2006
 12. Oktober
 2006
+13. Oktober
+2014
 29. Juni
 2004
 29. Juni
 2004
-29. Juni
-2004
-29. Juni
-2004
-9. April
-2010
-29. Juni
-2004
-16. Februar
-2006
-29. Juni
-2004
+1. November 2015
 
 32
 
@@ -1971,12 +1973,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Myanmar*
+Namibia
+Nepal
+Nicaragua
+Niederlande
+Niger
 Norwegen
 Oman
 Österreich*
 Pakistan
 Palau
 Panama
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
@@ -2004,18 +2013,20 @@ Swasiland
 Syrien
 Tansania
 Togo
+Tonga
 Trinidad und Tobago
 Tschad
 Tschechische Republik
-Tunesien
-Türkei
-Uganda
-Ungarn
-Uruguay
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigtes Königreich*
 
+4. Dezember 2002 B
+7. Oktober
+2004
+10. Januar
+2010 B
+22. November 2002 B
+18. November 2005
+27. Oktober
+2004
 3. August
 2004
 14. Juli
@@ -2026,6 +2037,8 @@ Vereinigtes Königreich*
 2008 B
 13. März
 2006 B
+5. Februar
+2015 B
 3. Januar
 2003
 5. Juni
@@ -2075,29 +2088,26 @@ Vereinigtes Königreich*
 2004 B
 23. Oktober
 2007
+16. Dezember 2014 B
 27. Oktober
 2004 B
 14. März
 2006
 31. März
 2004 B
-8. Juni
-2004
-7. Juni
-2007
-25. März
-2003 B
-4. März
-2004 B
-1. März
-2006
-17. Mai
-2005
-16. Februar
-2004 B
-31. März
-2004
 
+29. Juni
+2004
+29. Juni
+2004
+9. April
+2010
+29. Juni
+2004
+16. Februar
+2006
+29. Juni
+2004
 1. November 2004
 12. Oktober
 2004
@@ -2108,6 +2118,8 @@ Vereinigtes Königreich*
 2. November 2008
 11. Juni
 2006
+6. Mai
+2016
 29. Juni
 2004
 29. Juni
@@ -2159,25 +2171,12 @@ Vereinigtes Königreich*
 2004
 21. Januar
 2008
+16. März
+2015
 25. Januar
 2005
 12. Juni
 2006
-29. Juni
-2004
-29. Juni
-2004
-5. September 2007
-29. Juni
-2004
-29. Juni
-2004
-30. Mai
-2006
-15. August
-2005
-29. Juni
-2004
 29. Juni
 2004
 33
@@ -2193,24 +2192,65 @@ Beitritt (B)
 
 Inkrafttreten
 
+Tunesien
+Türkei
+Tuvalu
+Uganda
+Ungarn
+Uruguay
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigtes Königreich*
 Zentralafrikanische Republik
 Zypern
 
+8. Juni
+2004
+7. Juni
+2007
+7. März
+2016 B
+25. März
+2003 B
+4. März
+2004 B
+1. März
+2006
+17. Mai
+2005
+16. Februar
+2004 B
+31. März
+2004
 4. August
 2003
 15. September 2003
 
 29. Juni
+2004
+5. September 2007
+6. Juni
+2016
 29. Juni
+2004
+29. Juni
+2004
+30. Mai
+2006
+15. August
+2005
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
 
-*
+* Erklärungen.
+Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
+Texte können auf der Internetseite der UNO Organisation für Ernährung und Landwirtschaft www.fao.org/legal/traites/traites-en-vertu-de-larticle-xiv/fr/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge 3003 Bern, bezogen werden.
 
 34
-
-2004
-2004
-
-Erklärungen.
-Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internetseite der UNO Organisation für Ernährung und Landwirtschaft www.fao.org/legal/treaties/en/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge 3003 Bern bezogen werden.
