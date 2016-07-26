@@ -4,8 +4,8 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Internationales Übereinkommen von 1992 vom 27. November 1992 über die Errichtung eines Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden (Fondsübereinkommen von 1992)"
 lang: "de"
-version: "2012-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20120927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20120927-de-pdf-a.pdf"
+version: "2016-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20160727/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20160727-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 19952
 Ratifikationsurkunde von der Schweiz hinterlegt am 10. Oktober 2005
 In Kraft getreten für die Schweiz am 10. Oktober 2006
 
-(Stand am 27. September 2012)
+(Stand am 27. Juli 2016)
 
 Allgemeine Bestimmungen
 Art. 1
@@ -106,7 +106,7 @@ ii) in der nach Völkerrecht festgelegten ausschliesslichen Wirtschaftszone
 eines Vertragsstaats oder, wenn ein Vertragsstaat eine solche Zone nicht
 festgelegt hat, in einem jenseits des Küstenmeers dieses Staates gelegenen, an diesen angrenzenden Gebiet, das von diesem Staat nach Völker-
 
-Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
+Fondsübereinkommen von 1992
 
 0.814.292
 
@@ -205,7 +205,7 @@ Anspruch und dem Entschädigungsbetrag, den der Geschädigte nach diesem Überei
 Entschädigung nach diesem Übereinkommen auch dann gezahlt werden kann, wenn
 4
 
-Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
+Fondsübereinkommen von 1992
 
 0.814.292
 
@@ -285,7 +285,7 @@ Rechte ein.
 2. Dieses Übereinkommen beeinträchtigt nicht etwaige Rückgriffs- oder Eintrittsrechte des Fonds gegenüber anderen als den in Absatz 1 genannten Personen. In
 6
 
-Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
+Fondsübereinkommen von 1992
 
 0.814.292
 
@@ -378,7 +378,7 @@ Fonds festzulegen sind, beschliessen, zwischen den nach Artikel 12 Absatz 2 Buch
 Übertragungen vorzunehmen.
 8
 
-Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
+Fondsübereinkommen von 1992
 
 0.814.292
 
@@ -442,6 +442,8 @@ Entschädigung von dem betreffenden Vertragsstaat zu zahlen ist.
 Organisation und Verwaltung
 Art. 16
 Der Fonds hat eine Versammlung und ein von einem Direktor geleitetes Sekretariat.
+
+Versammlung
 Art. 17
 Die Versammlung setzt sich aus allen Vertragsstaaten dieses Übereinkommens
 zusammen.
@@ -454,14 +456,14 @@ Geschäftsordnung;
 4. sie ernennt den Direktor und erlässt Vorschriften für die Ernennung sonstigen
 erforderlichen Personals; sie bestimmt die Anstellungsbedingungen des Direktors und
 des sonstigen Personals;
-5. sie genehmigt den Jahreshaushalt und setzt die Jahresbeiträge fest;
-6. sie ernennt Rechnungsprüfer und genehmigt die Rechnungslegung des Fonds;
 10
 
-Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
+Fondsübereinkommen von 1992
 
 0.814.292
 
+5. sie genehmigt den Jahreshaushalt und setzt die Jahresbeiträge fest;
+6. sie ernennt Rechnungsprüfer und genehmigt die Rechnungslegung des Fonds;
 7. sie genehmigt die Regelung von Ansprüchen gegen den Fonds, beschliesst über
 die Verteilung des zur Verfügung stehenden Entschädigungsbetrags unter die Geschädigten entsprechend Artikel 4 Absatz 5 und bestimmt die Bedingungen, nach
 denen vorläufige Zahlungen und Ansprüche geleistet werden, um sicherzustellen,
@@ -496,13 +498,15 @@ mindestens 30 Tage im Voraus von einer solchen Tagung.
 Art. 20
 Die Versammlung ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder bei einer
 Sitzung anwesend ist.
-Art. 21–27
-(gestrichen)
+
 11
 
 0.814.292
 
 Schutz des ökologischen Gleichgewichts
+
+Art. 21–27
+(gestrichen)
 
 Das Sekretariat
 Art. 28
@@ -514,6 +518,9 @@ Art. 29
 ihm von der Versammlung erteilten Weisungen nimmt er die ihm durch dieses
 Übereinkommen, die Geschäftsordnung des Fonds und die Versammlung übertragenen Aufgaben wahr.
 2. Der Direktor hat insbesondere folgende Aufgaben:
+
+12
+
 a)
 
 Er ernennt das für die Verwaltung des Fonds erforderliche Personal;
@@ -551,16 +558,14 @@ h)
 er erstellt, sammelt und verteilt die Schriftstücke, Unterlagen, Tagesordnungen, Protokolle und Informationen, die für die Arbeit der Versammlung und
 der Unterorgane benötigt werden.
 
+Fondsübereinkommen von 1992
+
+0.814.292
+
 Art. 30
 Bei der Erfüllung ihrer Pflichten dürfen der Direktor, das von ihm ernannte Personal
 und die von ihm bestimmten Sachverständigen von einer Regierung oder einer
 anderen Stelle ausserhalb des Fonds Weisungen weder erbitten noch entgegennehmen. Sie haben sich jeder Tätigkeit zu enthalten, die mit ihrer Stellung als internationale Bedienstete unvereinbar ist. Jeder Vertragsstaat verpflichtet sich seinerseits,
-12
-
-Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
-
-0.814.292
-
 den ausschliesslich internationalen Charakter der Aufgaben des Direktors, des von
 ihm ernannten Personals und der von ihm bestimmten Sachverständigen zu achten
 und nicht zu versuchen, sie bei der Erfüllung ihrer Pflichten zu beeinflussen.
@@ -602,6 +607,11 @@ a)
 
 ein Beschluss nach Artikel 13 Absatz 3, keine Massnahmen gegen einen
 Beitragspflichtigen zu treffen oder fortzusetzen;
+13
+
+0.814.292
+
+Schutz des ökologischen Gleichgewichts
 
 b)
 
@@ -611,12 +621,6 @@ c)
 
 die Einsetzung von Unterorganen nach Artikel 18 Nummer 9 und die mit
 dieser Einsetzung zusammenhängenden Angelegenheiten.
-
-13
-
-0.814.292
-
-Schutz des ökologischen Gleichgewichts
 
 Art. 34
 1. Der Fonds, seine Guthaben, seine Einnahmen einschliesslich der Beiträge und
@@ -645,19 +649,24 @@ Art. 35
 Entschädigungsansprüche nach Artikel 4, die sich aus Ereignissen ergeben, die nach
 Inkrafttreten dieses Übereinkommens eingetreten sind, können gegen den Fonds nicht
 vor Ablauf von 120 Tagen nach diesem Zeitpunkt geltend gemacht werden.
-Art. 36
-Der Generalsekretär der Organisation beruft die Versammlung zu ihrer ersten Tagung
-ein. Diese Tagung findet so bald wie möglich nach Inkrafttreten dieses Übereinkommens statt, jedoch keinesfalls später als 30 Tage nach seinem Inkrafttreten.
+
 14
 
-Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
+Fondsübereinkommen von 1992
 
 0.814.292
 
+Art. 36
+Der Generalsekretär der Organisation beruft die Versammlung zu ihrer ersten Tagung
+ein. Diese Tagung findet so bald wie möglich nach Inkrafttreten dieses Übereinkommens statt, jedoch keinesfalls später als 30 Tage nach seinem Inkrafttreten.
 Art. 36bis
 Folgende Übergangsbestimmungen gelten in der Zeit, im folgenden als «Übergangszeit» bezeichnet, die mit dem Tag des Inkrafttretens dieses Übereinkommens beginnt
 und mit dem Tag endet, an dem die in Artikel 31 des Protokolls von 1992 zum
 Fondsübereinkommen von 1971 vorgesehenen Kündigungen wirksam werden:
+
+5
+6
+
 a)
 
 Bei der Anwendung des Artikels 2 Absatz 1 Buchstabe a umfasst die Bezugnahme auf das Haftungsübereinkommen von 1992 die Bezugnahme auf das
@@ -689,15 +698,6 @@ d)
 Artikel 9 Absatz 1 findet auch auf die nach dem Haftungsübereinkommen von
 1969 zustehenden Rechte Anwendung.
 
-Art. 36ter
-1. Vorbehaltlich des Absatzes 4 darf der Gesamtbetrag der Jahresbeiträge, die für
-beitragspflichtiges Öl, das in einem einzelnen Vertragsstaat während eines Kalenderjahrs in Empfang genommen wurde, zu zahlen sind, 27,5 v.H. des Gesamtbetrags
-der Jahresbeiträge gemäss dem Protokoll von 1992 zum Fondsübereinkommen von
-1971 für dieses Kalenderjahr nicht überschreiten.
-
-5
-6
-
 SR 0.814.291
 SR 0.814.291.1
 
@@ -707,6 +707,11 @@ SR 0.814.291.1
 
 Schutz des ökologischen Gleichgewichts
 
+Art. 36ter
+1. Vorbehaltlich des Absatzes 4 darf der Gesamtbetrag der Jahresbeiträge, die für
+beitragspflichtiges Öl, das in einem einzelnen Vertragsstaat während eines Kalenderjahrs in Empfang genommen wurde, zu zahlen sind, 27,5 v.H. des Gesamtbetrags
+der Jahresbeiträge gemäss dem Protokoll von 1992 zum Fondsübereinkommen von
+1971 für dieses Kalenderjahr nicht überschreiten.
 2. Würde die Anwendung des Artikels 12 Absätze 2 und 3 dazu führen, dass der
 Gesamtbetrag der von Beitragspflichtigen in einem einzelnen Vertragsstaat für ein
 bestimmtes Kalenderjahr zu zahlenden Beiträge 27,5 v.H. der gesamten Jahresbeiträge überschreitet, so werden die von allen Beitragspflichtigen in diesem Staat zu
@@ -750,20 +755,21 @@ d)
 
 Die Versammlung des Fonds bemüht sich, keine Beschlüsse zu fassen, die mit
 Beschlüssen der Versammlung des Fonds von 1971 unvereinbar sind. Kommt
-es zu Meinungsverschiedenheiten bezüglich gemeinsamer Verwaltungsfragen, so versucht die Versammlung des Fonds, im Geist der Zusammenarbeit
-und unter Beachtung der gemeinsamen Ziele beider Organisationen Einvernehmen mit der Versammlung des Fonds von 1971 herzustellen.
+es zu Meinungsverschiedenheiten bezüglich gemeinsamer Verwaltungsfra-
 
+Fondsübereinkommen von 1992
+
+0.814.292
+
+gen, so versucht die Versammlung des Fonds, im Geist der Zusammenarbeit
+und unter Beachtung der gemeinsamen Ziele beider Organisationen Einvernehmen mit der Versammlung des Fonds von 1971 herzustellen.
 e)
 
 Der Fonds kann in die Rechte, die Pflichten und das Vermögen des Fonds von
 1971 eintreten, wenn die Versammlung des Fonds von 1971 dies nach Artikel
 44 Absatz 2 des Fondsübereinkommens von 1971 beschliesst.
 
-Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
-
 f)
-
-0.814.292
 
 Der Fonds erstattet dem Fonds von 1971 alle Kosten und Auslagen für Verwaltungsdienstleistungen, die der Fonds von 1971 im Namen des Fonds erbracht hat.
 
@@ -781,7 +787,7 @@ des Protokolls.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 27. September 20127
+Geltungsbereich am 27. Juli 20167
 Vertragsstaaten
 
 Ratifikation
@@ -792,7 +798,6 @@ Algerien
 Angola
 Antigua und Barbuda
 Argentinien*
-Aserbeidschan
 Australien
 Bahamas
 Bahrain
@@ -805,6 +810,7 @@ Bulgarien
 China*
 Hongkong
 Cook-Inseln
+Côte d’Ivoire
 Dänemark
 Deutschland*
 Dominica
@@ -826,14 +832,12 @@ Iran
 Irland*
 Island
 Israel
-Italien
 
 30. Juni
 11. Juni
 4. Oktober
 14. Juni
 13. Oktober
-16. Juli
 9. Oktober
 1. April
 3. Mai
@@ -849,7 +853,6 @@ Italien
 2001 B
 2000 B
 2000 B
-2004
 1995 B
 1997 B
 1996 B
@@ -865,7 +868,6 @@ Italien
 4. Oktober
 14. Juni
 13. Oktober
-16. Juli
 9. Oktober
 1. April
 3. Mai
@@ -881,7 +883,6 @@ Italien
 2002
 2001
 2001
-2005
 1996
 1998
 1997
@@ -894,6 +895,7 @@ Italien
 
 5. Januar
 12. März
+8. Juli
 30. Mai
 29. September
 31. August
@@ -915,10 +917,10 @@ Italien
 15. Mai
 13. November
 21. Oktober
-16. September
 
 1999
 2007 B
+2013
 1995
 1994
 2001 B
@@ -940,10 +942,10 @@ Italien
 1997 B
 1998 B
 2004 B
-1999 B
 
 5. Januar
 12. März
+8. Juli
 30. Mai
 30. Mai
 31. August
@@ -965,10 +967,10 @@ Italien
 16. Mai
 13. November
 21. Oktober
-16. September
 
 2000
 2008
+2014
 1996
 1996
 2002
@@ -990,7 +992,6 @@ Italien
 1998
 1999
 2005
-2000
 
 7
 
@@ -998,15 +999,21 @@ Italien
 
 Inkrafttreten
 
-AS 2007 1913, 2009 3729 und 2012 5795. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2007 1913, 2009 3729, 2012 5795 und 2016 2907.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
-Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
+0.814.292
+
+Fondsübereinkommen von 1992
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Italien
+16. September
 Jamaika
 24. Juni
 Japan
@@ -1071,6 +1078,8 @@ Namibia
 18. Dezember
 Neuseeland*
 25. Juni
+Nicaragua
+4. April
 Niederlande
 15. November
 Aruba
@@ -1092,15 +1101,10 @@ Oman
 8. Juli
 Palau
 29. September
-Panama
-18. März
-Papua-Neuguinea
-23. Januar
-
-0.814.292
 
 Inkrafttreten
 
+1999 B
 1997 B
 1994 B
 2001 B
@@ -1133,10 +1137,12 @@ Inkrafttreten
 2002 B
 2002 B
 1998 B
+2014 B
 1996 B
 2006
 2005
 
+16. September
 24. Juni
 30. Mai
 8. Juni
@@ -1169,10 +1175,12 @@ Inkrafttreten
 26. April
 18. Dezember
 25. Juni
+4. April
 15. November
 12. April
 21. Dezember
 
+2000
 1997
 1996
 2002
@@ -1205,6 +1213,7 @@ Inkrafttreten
 2003
 2003
 1999
+2015
 1997
 2006
 2005
@@ -1216,8 +1225,6 @@ Inkrafttreten
 1995
 1994 B
 2011 B
-1999 B
-2001 B
 
 21. Dezember
 21. Dezember
@@ -1226,8 +1233,6 @@ Inkrafttreten
 30. Mai
 30. Mai
 29. September
-18. März
-23. Januar
 
 2005
 2005
@@ -1236,8 +1241,6 @@ Inkrafttreten
 1996
 1996
 2012
-2000
-2002
 19
 
 0.814.292
@@ -1249,6 +1252,10 @@ Schutz des ökologischen Gleichgewichts
 Ratifikation
 Beitritt (B)
 
+Panama
+18. März
+Papua-Neuguinea
+23. Januar
 Philippinen
 7. Juli
 Polen
@@ -1265,12 +1272,16 @@ Schweiz
 10. Oktober
 Senegal
 2. August
+Serbien
+25. Mai
 Seychellen
 23. Juli
 Sierra Leone
 4. Juni
 Singapur
 31. Dezember
+Slowakei
+8. Juli
 Slowenien
 19. Juli
 Spanien*
@@ -1323,17 +1334,13 @@ Britisches Territorium im
 Indischen Ozean
 20. Februar
 Falkland-Inseln und
-abhängige Gebiete (Südgeorgien und Südliche
-Sandwich-Inseln)
-29. September
-Gibraltar
-15. Mai
-Guernsey
-20. Februar
+abhängige Gebiete (Süd29. September
 20
 
 Inkrafttreten
 
+1999 B
+2001 B
 1997 B
 1999
 2001 B
@@ -1342,9 +1349,11 @@ Inkrafttreten
 1995
 2005 B
 2011
+2011 B
 1999 B
 2001 B
 1997 B
+2013 B
 2000 B
 1995 B
 1999 B
@@ -1370,6 +1379,8 @@ Inkrafttreten
 1998
 1998
 
+18. März
+23. Januar
 7. Juli
 21. Dezember
 13. November
@@ -1378,9 +1389,11 @@ Inkrafttreten
 30. Mai
 10. Oktober
 2. August
+25. Mai
 23. Juli
 4. Juni
 31. Dezember
+8. Juli
 19. Juli
 16. Mai
 22. Januar
@@ -1406,6 +1419,8 @@ Inkrafttreten
 20. Februar
 20. Februar
 
+2000
+2002
 1998
 2000
 2002
@@ -1414,9 +1429,11 @@ Inkrafttreten
 1996
 2006
 2012
+2012
 2000
 2002
 1998
+2014
 2001
 1998
 2000
@@ -1455,24 +1472,26 @@ Inkrafttreten
 1998
 
 1994
-1998
-1998
 
 30. Mai
-15. Mai
-20. Februar
 
 1996
-1998
-1998
 
-Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
+0.814.292
+
+Fondsübereinkommen von 1992
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+georgien und Südliche
+Sandwich-Inseln)
+Gibraltar
+15. Mai
+Guernsey
+20. Februar
 Insel Man
 29. September
 Jersey
@@ -1491,22 +1510,25 @@ Turks- und Caicosinseln
 20. Februar
 Zypern
 12. Mai
-*
-
-0.814.292
 
 Inkrafttreten
 
+1998
+1998
 1994
 1994
 1998
 1994
 
+15. Mai
+20. Februar
 30. Mai
 30. Mai
 15. Mai
 30. Mai
 
+1998
+1998
 1996
 1996
 1998
@@ -1530,10 +1552,11 @@ Inkrafttreten
 1998
 1998
 
-Vorbehalte und Erklärungen
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI):
-http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern, bezogen werden.
 
 21
 
