@@ -4,8 +4,8 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Convention Internationale de 1992 du 27 novembre 1992 portant création d'un Fonds international d'indemnisation pour les dommages dus à la pollution par les hydrocarbures (Convention de 1992 portant création du Fonds)"
 lang: "fr"
-version: "2012-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20120927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20120927-fr-pdf-a.pdf"
+version: "2016-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20160727/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20160727-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 11 décembre 19951
 Instrument de ratification déposé par la Suisse le 10 octobre 2005
 Entrée en vigueur pour la Suisse le 10 octobre 2006
 
-(Etat le 27 septembre 2012)
+(Etat le 27 juillet 2016)
 
 Dispositions générales
 Art. 1
@@ -44,9 +44,15 @@ a)
 sol, soit à l’état naturel, soit traité pour permettre son transport. Cette définition englobe les pétroles bruts débarrassés de certains distillats (parfois qualifiés de «bruts étêtés») et ceux auxquels ont été ajoutés certains distillats
 (quelque fois connus sous le nom de bruts «fluxés» ou «reconstitués»).
 
+b)
+
+«Fuel oil» désigne les distillats lourds ou résidus de pétrole brut ou mélanges
+de ces produits destinés à être utilisés comme carburants pour la production
+de chaleur ou d’énergie, d’une qualité équivalente à la spécification appli-
+
 RO 2007 1913; FF 1995 IV 233
 1
-Art. 1 al. 1 let. b de l'AF du 11 déc. 1995 (RO 1998 1015)
+Art. 1 al. 1 let. b de l’AF du 11 déc. 1995 (RO 1998 1015)
 2
 RS 0.814.291.2
 3
@@ -55,15 +61,11 @@ RS 0.814.291.2
 1
 
 0.814.292
-b)
 
 Protection de l’équilibre écologique
 
-«Fuel oil» désigne les distillats lourds ou résidus de pétrole brut ou mélanges
-de ces produits destinés à être utilisés comme carburants pour la production
-de chaleur ou d’énergie, d’une qualité équivalente à la spécification applicable au fuel numéro quatre (désignation D 396-69) de l’«American Society
+cable au fuel numéro quatre (désignation D 396-69) de l’«American Society
 for Testing and Materials» ou plus lourds que ce fuel.
-
 4. Par «unité de compte» on entend l’unité visée à l’art. V, par. 9, de la Convention
 de 1992 sur la responsabilité.
 5. «Jauge du navire» s’interprète conformément à l’art. V, par. 10, de la Convention
@@ -102,19 +104,16 @@ a)
 
 aux dommages par pollution survenus:
 i) sur le territoire, y compris la mer territoriale, d’un Etat contractant, et
-ii) dans la zone économique exclusive d’un Etat contractant établie
-conformément au droit international ou, si un Etat contractant n’a pas
-établi cette zone, dans une zone située au-delà de la mer territoriale de
+ii) dans la zone économique exclusive d’un Etat contractant établie conformément au droit international ou, si un Etat contractant n’a pas établi
+cette zone, dans une zone située au-delà de la mer territoriale de cet Etat
+et adjacente à celle-ci, déterminée par cet Etat conformément au droit
+international et ne s’étendant pas au-delà de 200 milles marins des
 
-Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures. Conv.
+Conv. de 1992 portant création du Fonds.
 
 0.814.292
 
-cet Etat et adjacente à celle-ci, déterminée par cet Etat conformément
-au droit international et ne s’étendant pas au-delà de 200 milles marins
-des lignes de base à partir desquelles est mesurée la largeur de la mer
-territoriale;
+lignes de base à partir desquelles est mesurée la largeur de la mer territoriale;
 b)
 
 aux mesures de sauvegarde, où qu’elles soient prises, destinées à éviter ou a
@@ -155,18 +154,19 @@ a)
 
 s’il prouve que le dommage par pollution résulte d’un acte de guerre,
 d’hostilités, d’une guerre civile ou d’une insurrection ou qu’il est dû à des
-fuites ou rejets d’hydrocarbures provenant d’un navire de guerre ou d’un autre navire appartenant à un Etat ou exploité par lui et affecté exclusivement,
-au moment de l’événement, à un service non commercial d’Etat; ou
+fuites ou rejets d’hydrocarbures provenant d’un navire de guerre ou d’un
+autre navire appartenant à un Etat ou exploité par lui et affecté exclusivement, au moment de l’événement, à un service non commercial d’Etat; ou
+
+b)
+
+si le demandeur ne peut pas prouver que le dommage est dû à un événement
+mettant en cause un ou plusieurs navires.
 
 3
 
 0.814.292
-b)
 
 Protection de l’équilibre écologique
-
-si le demandeur ne peut pas prouver que le dommage est dû à un événement
-mettant en cause un ou plusieurs navires.
 
 3. Si le Fonds prouve que le dommage par pollution résulte, en totalité ou en partie,
 soit du fait que la personne qui l’a subi a agi ou omis d’agir dans l’intention de
@@ -194,8 +194,7 @@ c)
 
 Le montant maximal d’indemnisation visé aux al. a) et b) est fixé à
 300 740 000 unités de compte pour un événement déterminé survenant au
-cours de toute période pendant laquelle il y a trois Parties à la présente
-Convention pour lesquelles le total des quantités pertinentes d’hydrocarbures
+cours de toute période pendant laquelle il y a trois Parties à la présente Convention pour lesquelles le total des quantités pertinentes d’hydrocarbures
 donnant lieu à contribution qui ont été reçues au cours de l’année civile précédente par des personnes sur le territoire de ces Parties est égal ou supérieur
 à 600 millions de tonnes.
 
@@ -218,15 +217,14 @@ base des créances établies.
 6. L’Assemblée du Fonds peut décider que, dans des cas exceptionnels, une indemnisation peut être versée en application de la présente Convention même si le propriétaire du navire n’a pas constitué de fonds conformément aux dispositions de
 l’art. V, par. 3, de la Convention de 1992 sur la responsabilité. Dans ce cas, les
 dispositions de l’al. e) du par. 4 du présent article s’appliquent.
+7. A la demande d’un Etat contractant, le Fonds met ses services à la disposition de cet
+Etat dans la mesure où ils sont nécessaires pour l’aider à disposer rapidement du
 4
 
-Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures. Conv.
+Conv. de 1992 portant création du Fonds.
 
 0.814.292
 
-7. A la demande d’un Etat contractant, le Fonds met ses services à la disposition de cet
-Etat dans la mesure où ils sont nécessaires pour l’aider à disposer rapidement du
 personnel, du matériel et des services dont il a besoin pour prendre des mesures visant
 à prévenir ou à limiter un dommage par pollution résultant d’un événement pour lequel
 le Fonds peut être appelé à verser des indemnités en vertu de la présente Convention.
@@ -238,11 +236,9 @@ Art. 5
 (supprimé)
 Art. 6
 Les droits à indemnisation prévus par l’art. 4 s’éteignent à défaut d’action en justice
-intentée en application des dispositions de cet article, ou de notification faite
-conformément à l’art. 7, par. 6, dans les trois ans qui suivent la date à laquelle le
-dommage est survenu. Néanmoins, aucune action en justice ne peut être intentée
-après un délai de six ans à compter de la date à laquelle s’est produit l’événement
-ayant causé le dommage.
+intentée en application des dispositions de cet article, ou de notification faite conformément à l’art. 7, par. 6, dans les trois ans qui suivent la date à laquelle le dommage est survenu. Néanmoins, aucune action en justice ne peut être intentée après un
+délai de six ans à compter de la date à laquelle s’est produit l’événement ayant causé
+le dommage.
 Art. 7
 1. Sous réserve des dispositions ci-après, il ne peut être intenté d’action en réparation contre le Fonds en vertu de l’art. 4 que devant les juridictions compétentes aux
 termes de l’art. IX de la Convention de 1992 sur la responsabilité, pour les actions
@@ -263,14 +259,14 @@ l’art. 4 de la présente Convention peut, au choix du demandeur, être intent�
 devant le tribunal compétent de l’Etat où se trouve le siège principal du Fonds, soit
 devant tout tribunal d’un Etat Partie à cette Convention et qui a compétence en vertu
 de l’art. IX de la Convention de 1992 sur la responsabilité.
+4. Chaque Etat contractant est tenu de prendre toutes dispositions nécessaires pour
+que le Fonds puisse se porter partie intervenante dans toute procédure judiciaire
 5
 
 0.814.292
 
 Protection de l’équilibre écologique
 
-4. Chaque Etat contractant est tenu de prendre toutes dispositions nécessaires pour
-que le Fonds puisse se porter partie intervenante dans toute procédure judiciaire
 introduite, conformément à l’art. IX de la Convention de 1992 sur la responsabilité,
 devant un tribunal compétent de cet Etat, contre le propriétaire d’un navire ou son
 garant.
@@ -292,8 +288,9 @@ et 3, et qui, dans l’Etat d’origine, est devenu exécutoire et ne peut plus 
 d’un recours ordinaire est reconnu exécutoire dans tout Etat contractant aux conditions prévues à l’art. X de la Convention de 1992 sur la responsabilité.
 Art. 9
 1. Le Fonds acquiert par subrogation, à l’égard de toute somme versée par lui,
-conformément à l’art. 4, par. 1, de la présente Convention, en réparation de dommages par pollution, tous les droits qui, en vertu de la Convention de 1992 sur la responsabilité, seraient dévolus à la personne ainsi indemnisée et qu’elle aurait pu faire
-valoir contre le propriétaire ou son garant.
+conformément à l’art. 4, par. 1, de la présente Convention, en réparation de dommages par pollution, tous les droits qui, en vertu de la Convention de 1992 sur la
+responsabilité, seraient dévolus à la personne ainsi indemnisée et qu’elle aurait pu
+faire valoir contre le propriétaire ou son garant.
 2. Aucune disposition de la présente Convention ne porte atteinte aux droits de
 recours ou de subrogation du Fonds contre des personnes autres que celles qui sont
 visées au paragraphe précédent. En toute hypothèse le Fonds bénéficie d’un droit de
@@ -306,8 +303,7 @@ aux droits que la personne indemnisée aurait eus en vertu de la présente Conve
 
 6
 
-Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures. Conv.
+Conv. de 1992 portant création du Fonds.
 
 0.814.292
 
@@ -325,8 +321,7 @@ b)
 d’hydrocarbures donnant lieu à contribution transportés par mer et déchargés
 dans un port ou dans une installation terminale d’un Etat non contractant,
 dans toute installation située sur le territoire d’un Etat contractant, étant entendu que les hydrocarbures donnant lieu à contribution ne sont pris en
-compte, en vertu du présent sous-paragraphe, que lors de leur première réception dans l’Etat contractant après leur déchargement dans l’Etat non
-contractant.
+compte, en vertu du présent sous-paragraphe, que lors de leur première réception dans l’Etat contractant après leur déchargement dans l’Etat non contractant.
 
 2. a)
 
@@ -421,8 +416,7 @@ dispositions de l’art. 12, par. 2, al. a) et des fonds reçus conformément au
 
 8
 
-Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures. Conv.
+Conv. de 1992 portant création du Fonds.
 
 0.814.292
 
@@ -459,6 +453,9 @@ la retirer sous réserve d’adresser une notification écrite à l’Administra
 dans toute procédure judiciaire devant un tribunal compétent et relative au respect de
 l’obligation définie dans cette déclaration, de renoncer à l’immunité de juridiction
 qu’il aurait pu invoquer.
+Art. 15
+1. Chaque Etat contractant s’assure que toute personne qui reçoit, sur son territoire,
+des hydrocarbures donnant lieu à contribution en quantités telles qu’elle est tenue de
 
 9
 
@@ -466,9 +463,6 @@ qu’il aurait pu invoquer.
 
 Protection de l’équilibre écologique
 
-Art. 15
-1. Chaque Etat contractant s’assure que toute personne qui reçoit, sur son territoire,
-des hydrocarbures donnant lieu à contribution en quantités telles qu’elle est tenue de
 contribuer au Fonds, figure sur une liste établie et tenue à jour par l’Administrateur
 conformément aux dispositions suivantes.
 2. Aux fins prévues au par. 1, tout Etat contractant communique par écrit à
@@ -500,18 +494,16 @@ restent en fonctions jusqu’à la session ordinaire suivante;
 2. d’établir son propre règlement intérieure, pour ce qui n’aura pas été expressément
 prévu par la présente Convention;
 3. adopter le règlement intérieur du Fonds nécessaire à son bon fonctionnement;
-
-10
-
-Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures. Conv.
-
-0.814.292
-
 4. de nommer l’Administrateur, d’édicter des règles en vue de la nomination des
 autres membres du personnel nécessaires et de fixer les conditions d’emploi de
 l’Administrateur et des autres membres du personnel;
 5. d’adopter le budget annuel et de fixer les contributions annuelles;
+10
+
+Conv. de 1992 portant création du Fonds.
+
+0.814.292
+
 6. de nommer les commissaires aux comptes et d’approuver les comptes du Fonds;
 7. d’approuver le règlement des demandes d’indemnisation adressées au Fonds, de
 se prononcer sur la répartition entre les demandeurs du montant disponible au titre
@@ -539,6 +531,8 @@ Art. 19
 de l’Administrateur.
 2. L’Assemblée se réunit en session extraordinaire sur convocation de l’Administrateur à la demande d’un tiers au moins des membres de l’Assemblée. Elle peut également être convoquée à l’initiative de l’Administrateur, après consultation du
 Président de l’Assemblée. Les membres sont informés de ces sessions par l’Administrateur au moins 30 jours à l’avance.
+Art. 20
+La majorité des membres de l’Assemblée constitue le quorum requis pour ses réunions.
 
 11
 
@@ -546,8 +540,6 @@ Président de l’Assemblée. Les membres sont informés de ces sessions par l�
 
 Protection de l’équilibre écologique
 
-Art. 20
-La majorité des membres de l’Assemblée constitue le quorum requis pour ses réunions.
 Art. 21 à 27
 (supprimés)
 
@@ -561,9 +553,6 @@ Art. 29
 sont dévolues aux termes de la présente Convention et du règlement intérieur du
 Fonds et de celles qui lui sont attribuées par l’Assemblée.
 2. Il lui incombe notamment:
-
-12
-
 a)
 
 de nommer le personnel nécessaire à l’administration;
@@ -602,14 +591,15 @@ d’élaborer, rassembler et diffuser les notes, documents, ordres du jour,
 comptes rendus et renseignements requis pour les travaux de l’Assemblée et
 des organes subsidiaires.
 
-Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures. Conv.
-
-0.814.292
-
 Art. 30
 Dans l’exercice de leurs devoirs, l’Administrateur ainsi que le personnel nommé et
 les experts désignés par lui ne sollicitent ou n’acceptent d’instructions d’aucun
+12
+
+Conv. de 1992 portant création du Fonds.
+
+0.814.292
+
 gouvernement ni d’aucune autorité étrangère au Fonds. Ils s’abstiennent de tout acte
 incompatible avec leur situation de fonctionnaires internationaux. Chaque Etat
 contractant s’engage à respecter le caractère exclusivement international des fonctions de l’Administrateur ainsi que du personnel nommé et des experts désignés par
@@ -640,14 +630,10 @@ lorsqu’une majorité des trois quarts ou des deux tiers est requise, à la maj
 
 d)
 
-aux fins du présent article, l’expression «membres présents» signifie «membres présents à la séance au moment du vote». Le membre de phrase «membres présents et votants» désigne les «membres présents et exprimant un vote affirmatif ou négatif». Les membres qui s’abstiennent sont considérés
-comme ne votant pas.
-
-13
-
-0.814.292
-
-Protection de l’équilibre écologique
+aux fins du présent article, l’expression «membres présents» signifie
+«membres présents à la séance au moment du vote». Le membre de phrase
+«membres présents et votants» désigne les «membres présents et exprimant
+un vote affirmatif ou négatif». Les membres qui s’abstiennent sont considérés comme ne votant pas.
 
 Art. 33
 Les décisions suivantes de l’Assemblée exigent une majorité des deux tiers:
@@ -665,6 +651,12 @@ c)
 
 la création d’organes subsidiaires conformément à l’art. 18, par. 9, et les décisions qui s’y rapportent.
 
+13
+
+0.814.292
+
+Protection de l’équilibre écologique
+
 Art. 34
 1. Le Fonds, ses avoirs, revenus y compris les contributions et autres biens sont
 exonérés de tout impôt direct dans tous les Etats contractants.
@@ -679,8 +671,7 @@ qui ne constituent que la simple rémunération de services d’utilité publiqu
 l’égard des objets importés ou exportés par lui ou en son nom pour son usage officiel. Les objets ainsi importés ne seront pas cédés à titre onéreux ou gratuit sur le
 territoire du pays dans lequel ils auront été introduits, à moins que ce ne soit à des
 conditions agréées par le gouvernement de ce pays.
-5. Les personnes qui contribuent au Fonds aussi bien que les victimes et propriétaires de navires qui reçoivent des versements du Fonds restent soumis à la législation
-fiscale de l’Etat où ils sont imposables, sans que la présente Convention ne leur
+5. Les personnes qui contribuent au Fonds aussi bien que les victimes et propriétaires de navires qui reçoivent des versements du Fonds restent soumis à la législation fiscale de l’Etat où ils sont imposables, sans que la présente Convention ne leur
 confère d’exemption ni d’autre avantage fiscal.
 6. Les renseignements concernant chaque contributaire fournis aux fins de la présente Convention ne sont pas divulgués en dehors du Fonds, sauf si cela est absolument nécessaire pour permettre au Fonds de s’acquitter de ses fonctions, notamment
 en tant que demandeur ou défendeur dans une action en justice.
@@ -689,37 +680,32 @@ changes ou de transferts de capitaux, les Etats contractants autorisent, sans au
 restriction, les transferts et versements des contributions au Fonds ainsi que des
 indemnités payées par le Fonds.
 
-14
-
-Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures. Conv.
-
-0.814.292
-
 Dispositions transitoires
 Art. 35
 Les demandes d’indemnisation visées à l’art. 4 qui découlent d’événement survenus
 après la date d’entrée en vigueur de la présente Convention ne peuvent être présentées au Fonds avant l’expiration d’un délai de 120 jours à compter de cette date.
 Art. 36
 Le Secrétaire général de l’Organisation convoque l’Assemblée pour sa première
-session. Cette session se tient dès que possible après l’entrée en vigueur de la
-Convention et, en tout cas, dans un délai de 30 jours, à compter de la date de cette
-entrée en vigueur.
+session. Cette session se tient dès que possible après l’entrée en vigueur de la Convention et, en tout cas, dans un délai de 30 jours, à compter de la date de cette entrée
+en vigueur.
+
+14
+
+Conv. de 1992 portant création du Fonds.
+
+0.814.292
+
 Art. 36bis
 Les dispositions transitoires suivantes s’appliquent pendant la période, ci-après
 dénommée «période transitoire», qui va de la date d’entrée en vigueur de la présente
 Convention à la date à laquelle prennent effet les dénonciations prévues à l’art. 31
 du Protocole de 1992 modifiant la Convention de 1971 portant création du Fonds:
-
-4
-5
-
 a)
 
-Aux fins de l’application de l’art. 2, par. 1a), de la présente Convention, toute mention de la Convention de 1992 sur la responsabilité vise la Convention
-internationale de 1969 sur la responsabilité civile pour les dommages dus à
-la pollution par les hydrocarbures4, dans la version initiale ou telle que modifiée par le Protocole de 19765 y relatif (dénommée ci-après dans le présent
-article la «Convention de 1969 sur la responsabilité»), et également la
+Aux fins de l’application de l’art. 2, par. 1a), de la présente Convention,
+toute mention de la Convention de 1992 sur la responsabilité vise la Convention internationale de 1969 sur la responsabilité civile pour les dommages
+dus à la pollution par les hydrocarbures4, dans la version initiale ou telle que
+modifiée par le Protocole de 19765 y relatif (dénommée ci-après dans le présent article la «Convention de 1969 sur la responsabilité»), et également la
 Convention de 1971 portant création du Fonds.
 
 b)
@@ -730,21 +716,10 @@ cas et dans la mesure où une telle personne n’a pas pu obtenir une indemnisat
 de la Convention de 1969 sur la responsabilité, de la Convention de 1971
 portant création du Fonds et de la Convention de 1992 sur la responsabilité;
 toutefois, en ce qui concerne des dommages par pollution relevant du champ
-d’application de la présente Convention pour une Partie à la présente
-Convention qui n’est pas Partie à la Convention de 1971 portant création du
+d’application de la présente Convention pour une Partie à la présente Convention qui n’est pas Partie à la Convention de 1971 portant création du
 Fonds, le Fonds verse une indemnisation à toute personne ayant subi un
 dommage par pollution seulement au cas et dans la mesure où une telle personne n’aurait pas pu obtenir une indemnisation intégrale et appropriée en
-réparation du dommage subi, si cet Etat avait été Partie à chacune des
-conventions susmentionnées.
-
-RS 0.814.291
-RS 0.814.291.1
-
-15
-
-0.814.292
-
-Protection de l’équilibre écologique
+réparation du dommage subi, si cet Etat avait été Partie à chacune des conventions susmentionnées.
 
 c)
 
@@ -764,14 +739,25 @@ Art. 36ter
 contributions annuelles dues au titre des hydrocarbures donnant lieu à contribution
 reçus dans un seul Etat contractant au cours d’une année civile donnée ne doit pas
 dépasser 27,5 % du montant total des contributions annuelles pour l’année civile en
+4
+5
+
+RS 0.814.291
+RS 0.814.291.1
+
+15
+
+0.814.292
+
+Protection de l’équilibre écologique
+
 question conformément au Protocole de 1992 modifiant la Convention de 1971
 portant création du Fonds.
 2. Si, du fait de l’application des dispositions des par. 2 et 3 de l’art. 12, le montant
 total des contributions dues par les contributaires dans un seul Etat contractant pour
-une année civile donnée dépasse 27,5 % du montant total des contributions annuelles, les contributions dues par tous les contributaires dans cet Etat doivent alors être
-réduites proportionnellement, afin que le total des contributions de ces contributaires
-soit égal à 27,5 % du montant total des contributions annuelles au Fonds pour cette
-même année.
+une année civile donnée dépasse 27,5 % du montant total des contributions annuelles, les contributions dues par tous les contributaires dans cet Etat doivent alors
+être réduites proportionnellement, afin que le total des contributions de ces contributaires soit égal à 27,5 % du montant total des contributions annuelles au Fonds pour
+cette même année.
 3. Si les contributions dues par les personnes dans un Etat contractant déterminé
 sont réduites, en vertu du par. 2 du présent article, les contributions dues par les
 personnes dans tous les autres Etats contractants doivent être augmentées proportionnellement afin de garantir que le montant total des contributions dues par toutes
@@ -783,16 +769,10 @@ des Etats contractants au cours d’une année civile atteigne 750 millions de t
 jusqu’à l’expiration d’une période de cinq ans après l’entrée en vigueur dudit Protocole de 1992, si cette dernière date est plus rapprochée.
 Art. 36quater
 Nonobstant les dispositions de la présente Convention, les dispositions qui suivent
-s’appliquent à l’administration du Fonds pendant la période durant laquelle la
-Convention de 1971 portant création du Fonds et la présente Convention sont toutes
+s’appliquent à l’administration du Fonds pendant la période durant laquelle la Convention de 1971 portant création du Fonds et la présente Convention sont toutes
 deux en vigueur;
 
 16
-
-Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures. Conv.
-
-0.814.292
 
 a)
 
@@ -818,8 +798,13 @@ d)
 
 L’Assemblée du Fonds s’efforce de ne pas prendre de décisions qui soient
 incompatibles avec des décisions prises par l’Assemblée du Fonds de 1971.
-Si des questions administratives d’intérêt commun donnent lieu à des divergences d’opinions, l’Assemblée du Fonds s’efforce de parvenir à un consensus avec l’Assemblée du Fonds de 1971, dans un esprit de coopération mutuelle et en tenant compte des objectifs communs des deux organisations.
+Si des questions administratives d’intérêt commun donnent lieu à des divergences d’opinions, l’Assemblée du Fonds s’efforce de parvenir à un consen-
 
+Conv. de 1992 portant création du Fonds.
+
+0.814.292
+
+sus avec l’Assemblée du Fonds de 1971, dans un esprit de coopération mutuelle et en tenant compte des objectifs communs des deux organisations.
 e)
 
 Le Fonds peut succéder aux droits et obligations ainsi qu’à l’actif du Fonds
@@ -845,7 +830,7 @@ références aux Etats contractants à ce protocole.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 27 septembre 20126
+Champ d’application le 27 juillet 20166
 Etats parties
 
 Ratification
@@ -859,7 +844,6 @@ Angola
 Antigua-et-Barbuda
 Argentine*
 Australie
-Azerbaïdjan
 Bahamas
 Bahreïn
 Barbade
@@ -879,6 +863,7 @@ Colombie
 Comores
 Congo (Brazzaville)
 Corée (Sud)*
+Côte d’Ivoire
 Croatie
 Danemark
 Djibouti
@@ -890,6 +875,7 @@ Estonie
 Fidji
 Finlande
 France
+Gabon
 
 1er octobre
 30 juin
@@ -899,7 +885,6 @@ France
 14 juin
 13 octobre
 9 octobre
-16 octobre
 1er avril
 3 mai
 7 février
@@ -921,7 +906,6 @@ France
 2000 A
 2000 A
 1995 A
-2004
 1997 A
 1996 A
 1998 A
@@ -943,7 +927,6 @@ France
 14 juin
 13 octobre
 9 octobre
-16 juillet
 1er avril
 3 mai
 7 février
@@ -965,7 +948,6 @@ France
 2001
 2001
 1996
-2005
 1998
 1997
 1999
@@ -985,6 +967,7 @@ France
 5 janvier
 7 août
 7 mars
+8 juillet
 12 janvier
 30 mai
 8 janvier
@@ -996,6 +979,7 @@ France
 30 novembre
 24 novembre
 29 septembre
+31 mai
 
 1999
 1997 A
@@ -1003,6 +987,7 @@ France
 2000 A
 2002 A
 1997 A
+2013
 1998 A
 1995
 2001 A
@@ -1014,6 +999,7 @@ France
 1999 A
 1995
 1994
+2002 A
 
 5 janvier
 12 mai
@@ -1021,6 +1007,7 @@ France
 5 janvier
 7 août
 16 mai
+8 juillet
 12 janvier
 30 mai
 8 janvier
@@ -1032,6 +1019,7 @@ France
 30 novembre
 24 novembre
 30 mai
+31 mai
 
 2000
 1998
@@ -1039,6 +1027,7 @@ France
 2001
 2003
 1998
+2014
 1999
 1996
 2002
@@ -1050,6 +1039,7 @@ France
 2000
 1996
 1996
+2003
 
 6
 
@@ -1057,21 +1047,18 @@ France
 
 Entrée en vigueur
 
-RO 2007 1913, 2009 3729 et 2012 5795.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
+RO 2007 1913, 2009 3729, 2012 5795, 2016 2907. Une version du champ d’application
+mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.814.292
 
-Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures. Conv.
+Conv. de 1992 portant création du Fonds.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Gabon
 Géorgie
 Ghana
 Grèce
@@ -1106,6 +1093,7 @@ Monaco
 Monténégro
 Mozambique
 Namibie
+Nicaragua
 Nigéria
 Nioué
 Norvège
@@ -1114,8 +1102,9 @@ Oman
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée
+Pays-Bas
+Aruba
 
-31 mai
 18 avril
 3 février
 9 octobre
@@ -1150,6 +1139,7 @@ Papouasie-Nouvelle-Guinée
 29 novembre
 26 avril
 18 décembre
+4 avril
 24 mai
 27 juin
 3 avril
@@ -1158,10 +1148,11 @@ Papouasie-Nouvelle-Guinée
 29 septembre
 18 mars
 23 janvier
+15 novembre
+12 avril
 
 Entrée en vigueur
 
-2002 A
 2000 A
 2003 A
 1995
@@ -1196,6 +1187,7 @@ Entrée en vigueur
 2011 A
 2002 A
 2002 A
+2014 A
 2002 A
 2012 A
 1995
@@ -1204,8 +1196,9 @@ Entrée en vigueur
 2011 A
 1999 A
 2001 A
+1996 A
+2006
 
-31 mai
 18 avril
 3 février
 9 octobre
@@ -1240,6 +1233,7 @@ Entrée en vigueur
 29 novembre
 26 avril
 18 décembre
+4 avril
 24 mai
 27 juin
 30 mai
@@ -1248,8 +1242,9 @@ Entrée en vigueur
 29 septembre
 18 mars
 23 janvier
+15 novembre
+12 avril
 
-2003
 2001
 2004
 1996
@@ -1284,6 +1279,7 @@ Entrée en vigueur
 2012
 2003
 2003
+2015
 2003
 2013
 1996
@@ -1292,7 +1288,8 @@ Entrée en vigueur
 2012
 2000
 2002
-
+1997
+2006
 19
 
 0.814.292
@@ -1304,10 +1301,6 @@ Protection de l’équilibre écologique
 Ratification
 Adhésion (A)
 
-Pays-Bas
-15 novembre
-Aruba
-12 avril
 Curaçao
 21 décembre
 Partie caraïbe (Bonaire,
@@ -1356,8 +1349,9 @@ Jersey
 29 septembre
 Montserrat
 29 septembre
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)
+Sainte-Hélène et
+dépendances (Ascension et
+Tristan da Cunha)
 15 mai
 Territoire antarctique
 britannique
@@ -1376,28 +1370,26 @@ Samoa
 1er février
 Sénégal
 2 août
+Serbie
+25 mai
 Seychelles
 23 juillet
 Sierra Leone
 4 juin
 Singapour
 31 décembre
+Slovaquie
+8 juillet
 Slovénie
 19 juillet
 20
 
 Entrée en vigueur
 
-1996 A
-2006
 2005
 
-15 novembre
-12 avril
 21 décembre
 
-1997
-2006
 2005
 
 2005
@@ -1491,9 +1483,11 @@ Entrée en vigueur
 2001 A
 2002 A
 2011
+2011 A
 1999 A
 2001 A
 1997 A
+2013 A
 2000 A
 
 20 février
@@ -1503,9 +1497,11 @@ Entrée en vigueur
 9 octobre
 1er février
 2 août
+25 mai
 23 juillet
 4 juin
 31 décembre
+8 juillet
 19 juillet
 
 1998
@@ -1515,15 +1511,16 @@ Entrée en vigueur
 2002
 2003
 2012
+2012
 2000
 2002
 1998
+2014
 2001
 
 0.814.292
 
-Création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures. Conv.
+Conv. de 1992 portant création du Fonds.
 
 Etats parties
 
@@ -1557,8 +1554,6 @@ Venezuela
 9 juillet
 18 février
 22 juillet
-
-*
 
 Entrée en vigueur
 
@@ -1604,11 +1599,11 @@ Entrée en vigueur
 2000
 1999
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
 consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
-www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+www.imo.org ou obtenus à la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
 
 21
 

@@ -4,8 +4,8 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Convenzione internazionale del 1992 del 27 novembre 1992 sull'istituzione di un Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento da idrocarburi (Convenzione del 1992 sull'istituzione del Fondo)"
 lang: "it"
-version: "2012-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20120927/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20120927-it-pdf-a.pdf"
+version: "2016-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20160727/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20160727-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvata dall’Assemblea federale l’11 dicembre 19952
 Ratificata dalla Svizzera con strumento depositato il 10 ottobre 2005
 Entrata in vigore per la Svizzera il 10 ottobre 2006
 
-(Stato 27 settembre 2012)
+(Stato 27 luglio 2016)
 
 Disposizioni generali
 Art. 1
@@ -42,16 +42,14 @@ a)
 
 «petrolio greggio» indica ogni miscela liquida di idrocarburi proveniente dal
 sottosuolo sia allo stato naturale sia sottoposta a trattamenti per permetterne
-il trasporto. Nella definizione rientrano anche i petroli greggi liberati da
-alcuni distillati (detti anche «greggi predistillati») e quelli ai quali sono stati
+il trasporto. Nella definizione rientrano anche i petroli greggi liberati da alcuni distillati (detti anche «greggi predistillati») e quelli ai quali sono stati
 aggiunti alcuni distillati (detti anche greggi «flussati» o «ricostituiti»);
 
 RU 2007 1913; FF 1995 IV 229
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell'ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
-Art. 1 cpv. 1 lett. b del DF dell'11 dic. 1995 ( RU 1998 1015).
+Art. 1 cpv. 1 lett. b del DF dell’11 dic. 1995 ( RU 1998 1015).
 3
 RS 0.814.291.2
 4
@@ -62,7 +60,7 @@ RS 0.814.291.2
 0.814.292
 b)
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 «nafta» indica i distillati pesanti o i residui del petrolio greggio o le miscele
 di tali prodotti destinati a essere utilizzati come carburanti per la produzione
@@ -108,8 +106,7 @@ i) nel territorio di uno Stato contraente, comprese le acque territoriali, e
 ii) nella zona economica esclusiva di uno Stato contraente, definita conformemente al diritto internazionale o, se uno Stato contraente non ha
 istituito tale zona, in una fascia di mare, determinata da quello Stato in
 
-Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi. Conv.
+Conv. del 1992 sull’istituzione del Fondo
 
 0.814.292
 
@@ -133,13 +130,10 @@ la Convenzione del 1992 sulla responsabilità non prevede alcuna responsabilità
 
 b)
 
-il proprietario responsabile ai sensi della Convenzione del 1992 sulla
-responsabilità è incapace, per motivi finanziari, di adempiere completamente
+il proprietario responsabile ai sensi della Convenzione del 1992 sulla responsabilità è incapace, per motivi finanziari, di adempiere completamente
 ai suoi obblighi e ogni garanzia finanziaria che abbia potuto essere sottoscritta in applicazione dell’articolo VII di detta Convenzione non copre i
 danni in questione e non è sufficiente a soddisfare le richieste di risarcimento di tali danni. Il proprietario è considerato incapace, per motivi finanziari, di adempiere ai suoi obblighi e la garanzia è ritenuta insufficiente se la
-vittima del danno da inquinamento, dopo aver preso tutte le ragionevoli
-misure al fine di esercitare i ricorsi consentiti, non ha potuto ottenere integralmente l’ammontare delle indennità che le sono dovute in virtù della
-Convenzione del 1992 sulla responsabilità;
+vittima del danno da inquinamento, dopo aver preso tutte le ragionevoli misure al fine di esercitare i ricorsi consentiti, non ha potuto ottenere integralmente l’ammontare delle indennità che le sono dovute in virtù della Convenzione del 1992 sulla responsabilità;
 
 c)
 
@@ -156,8 +150,7 @@ a)
 
 se esso prova che il danno da inquinamento risulta da un atto di guerra, da
 ostilità, da una guerra civile o da un’insurrezione o è imputabile a fughe o
-scarichi di idrocarburi provenienti da una nave da guerra o da altra nave
-appartenente a uno Stato o gestita da tale Stato e adibita esclusivamente, al
+scarichi di idrocarburi provenienti da una nave da guerra o da altra nave appartenente a uno Stato o gestita da tale Stato e adibita esclusivamente, al
 momento dell’evento, a un servizio di Stato non commerciale, o
 
 3
@@ -165,7 +158,7 @@ momento dell’evento, a un servizio di Stato non commerciale, o
 0.814.292
 b)
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 se il richiedente non può provare che il danno è imputabile a un evento che
 coinvolge una o più navi.
@@ -199,8 +192,7 @@ c)
 L’importo massimo del risarcimento di cui alle lettere a) e b) è pari a
 300 740 000 unità di conto per ogni incidente verificatosi in un periodo in
 cui ci siano tre Parti alla presente Convenzione per le quali la quantità combinata di idrocarburi soggetti a contributo ricevuti dalle persone nei territori
-di tali Parti durante l’anno solare precedente, è pari a o superiore ai 600
-milioni di tonnellate.
+di tali Parti durante l’anno solare precedente, è pari a o superiore ai 600 milioni di tonnellate.
 
 d)
 
@@ -211,9 +203,9 @@ il Fondo è autorizzato a corrispondere ai sensi del presente articolo.
 
 e)
 
-Gli importi di cui al presente articolo sono convertiti in valuta nazionale
-sulla base del valore di tale valuta con riferimento al diritto speciale di prelievo relativo alla data della decisione dell’assemblea del Fondo concernente
-la prima data di versamento del risarcimento.
+Gli importi di cui al presente articolo sono convertiti in valuta nazionale sulla base del valore di tale valuta con riferimento al diritto speciale di prelievo
+relativo alla data della decisione dell’assemblea del Fondo concernente la
+prima data di versamento del risarcimento.
 
 5. Nei casi in cui l’importo delle istanze nei confronti del Fondo supera l’importo
 totale del risarcimento che il Fondo è tenuto a pagare ai sensi del paragrafo 4,
@@ -224,8 +216,7 @@ ottenuto dal richiedente sia uguale per tutti i richiedenti.
 alla presente Convenzione può essere corrisposto anche se il proprietario della nave
 4
 
-Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi. Conv.
+Conv. del 1992 sull’istituzione del Fondo
 
 0.814.292
 
@@ -267,7 +258,7 @@ responsabilità senza essere nello stesso tempo Parte della presente Convenzione
 
 0.814.292
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 ogni azione contro il Fondo ai sensi dell’articolo 4 della presente Convenzione può
 essere intentata, a scelta del richiedente, sia davanti al tribunale competente dello
@@ -309,8 +300,7 @@ di tali persone che non può essere minore di quello di cui dispone l’assicura
 della persona indennizzata.
 6
 
-Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi. Conv.
+Conv. del 1992 sull’istituzione del Fondo
 
 0.814.292
 
@@ -322,8 +312,8 @@ che la persona indennizzata avrebbe avuto in base alla presente Convenzione.
 Contributi
 Art. 10
 I contributi annuali al Fondo sono corrisposti per ogni Stato contraente da ogni
-persona che, nel corso dell’anno solare di cui all’articolo 12 paragrafo 2 lettere a) o
-b), ha ricevuto in totale quantitativi superiori alle 150 000 tonnellate:
+persona che, nel corso dell’anno solare di cui all’articolo 12 paragrafo 2 lettere a)
+o b), ha ricevuto in totale quantitativi superiori alle 150 000 tonnellate:
 a)
 
 di idrocarburi soggetti a contributo trasportati per mare sino a destinazione
@@ -331,8 +321,9 @@ in porti o in stazioni terminali situate sul territorio di tale Stato; e
 
 b)
 
-di idrocarburi soggetti a contributo trasportati per mare e scaricati in un porto o in una stazione terminale di uno Stato non contraente, in una stazione
-situata nel territorio di uno Stato contraente, restando inteso che gli idrocarburi soggetti a contributo siano tenuti in conto, in base al presente sottoparagrafo, soltanto dal momento del loro primo ricevimento nello Stato contraente dopo il loro scarico nello Stato non contraente.
+di idrocarburi soggetti a contributo trasportati per mare e scaricati in un porto o in una stazione terminale di uno Stato non contraente, in una stazione situata nel territorio di uno Stato contraente, restando inteso che gli idrocarburi soggetti a contributo siano tenuti in conto, in base al presente
+sottoparagrafo, soltanto dal momento del loro primo ricevimento nello Stato
+contraente dopo il loro scarico nello Stato non contraente.
 
 2. a)
 
@@ -355,26 +346,33 @@ Art. 12
 l’assemblea fissa per ogni anno solare, tenendo conto della necessità di disporre di
 sufficiente liquidità, un preventivo presentato sotto forma di bilancio, nel modo
 descritto qui appresso:
+i) Spese:
 
 7
 
 0.814.292
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-i) Spese:
-a) costi e spese previsti per l’amministrazione del Fondo nel corso
+a)
+
+costi e spese previsti per l’amministrazione del Fondo nel corso
 dell’anno considerato e a copertura di ogni deficit risultante dalle operazioni degli anni precedenti,
-b) versamenti che il Fondo dovrà verosimilmente effettuare nel corso
+versamenti che il Fondo dovrà verosimilmente effettuare nel corso
 dell’anno considerato per liquidare i risarcimenti dovuti in applicazione
 dell’articolo 4, quando l’ammontare totale delle somme versate, incluso
 il rimborso dei prestiti contratti anteriormente dal Fondo per assolvere i
 suoi obblighi, non superi i 4 milioni di unità di conto per evento;
-c) versamenti che il Fondo dovrà verosimilmente effettuare nel corso
+versamenti che il Fondo dovrà verosimilmente effettuare nel corso
 dell’anno considerato per liquidare le somme dovute in applicazione
 dell’articolo 4, incluso il rimborso dei prestiti contratti anteriormente
 dal Fondo per assolvere i suoi obblighi, quando l’ammontare totale dei
 risarcimenti supera i 4 milioni di unità di conto per evento.
+
+b)
+
+c)
+
 ii) Proventi:
 a) eccedenze risultanti dalle operazioni degli anni precedenti, inclusi gli
 interessi che potrebbero essere riscossi,
@@ -385,14 +383,12 @@ decisione l’amministratore calcola, per ciascuno Stato contraente, l’importo
 contributo annuo per ogni persona di cui all’articolo 10:
 a)
 
-nella misura in cui il contributo è destinato a liquidare le somme di cui al
-paragrafo 1 sottoparagrafo i) lettere a) e b), in base a una somma fissa per
-tonnellata di idrocarburi soggetti a contributo e ricevuti in uno Stato contraente da tale persona nel corso del precedente anno solare; e
+nella misura in cui il contributo è destinato a liquidare le somme di cui al paragrafo 1 sottoparagrafo i) lettere a) e b), in base a una somma fissa per tonnellata di idrocarburi soggetti a contributo e ricevuti in uno Stato contraente
+da tale persona nel corso del precedente anno solare; e
 
 b)
 
-nella misura in cui il contributo è destinato a liquidare le somme di cui al
-paragrafo 1 sottoparagrafo i) lettera c) del presente articolo, in base a una
+nella misura in cui il contributo è destinato a liquidare le somme di cui al paragrafo 1 sottoparagrafo i) lettera c) del presente articolo, in base a una
 somma fissa per tonnellata di idrocarburi soggetti a contributo e ricevuti da
 tale persona nel corso dell’anno solare precedente a quello in cui si è verificato l’evento considerato, se tale Stato è Parte della Convenzione alla data in
 cui si è verificato l’evento.
@@ -409,8 +405,7 @@ paragrafo 2 lettera a) e quelli ricevuti in base all’articolo 12 paragrafo 2 l
 
 8
 
-Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi. Conv.
+Conv. del 1992 sull’istituzione del Fondo
 
 0.814.292
 
@@ -444,16 +439,15 @@ della presente Convenzione, va indirizzata all’amministratore.
 ha efficacia tre mesi dopo la data del suo ricevimento.
 5. Ogni Stato vincolato da una dichiarazione fatta in conformità del presente articolo è tenuto, in ogni procedimento giudiziario intentato di fronte a un tribunale
 competente e relativo al rispetto dell’obbligo definito in tale dichiarazione, a rinunciare all’immunità giurisdizionale che avrebbe potuto invocare.
-
+Art. 15
+1. Ogni Stato contraente si accerta che ogni persona che riceve, sul suo territorio,
+idrocarburi soggetti a contributo in quantità tali da essere tenuta a contribuire al
 9
 
 0.814.292
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-Art. 15
-1. Ogni Stato contraente si accerta che ogni persona che riceve, sul suo territorio,
-idrocarburi soggetti a contributo in quantità tali da essere tenuta a contribuire al
 Fondo, sia iscritta in un elenco redatto e tenuto aggiornato dall’amministratore in
 conformità delle disposizioni seguenti.
 2. Ai fini previsti dal paragrafo 1, ogni Stato contraente comunica per scritto
@@ -461,9 +455,8 @@ all’amministratore, alla data fissata nel regolamento interno, il nome e l’i
 ogni persona che è tenuta, per quanto riguarda tale Stato, a contribuire al Fondo
 conformemente all’articolo 10, unitamente alle indicazioni sui quantitativi di idrocarburi soggetti a contributo che sono stati ricevuti da questa persona nel corso del
 precedente anno solare.
-3. L’elenco fa fede sino a prova contraria per stabilire quali siano, in un dato
-momento, le persone tenute secondo l’articolo 10 paragrafo 1 a contribuire al Fondo
-e per determinare, se necessario, i quantitativi di idrocarburi in base ai quali viene
+3. L’elenco fa fede sino a prova contraria per stabilire quali siano, in un dato momento, le persone tenute secondo l’articolo 10 paragrafo 1 a contribuire al Fondo e
+per determinare, se necessario, i quantitativi di idrocarburi in base ai quali viene
 fissato l’ammontare dei contributi di ciascuna di tali persone.
 4. Se uno Stato contraente non esegue il suo dovere di presentare all’amministratore
 la comunicazione di cui al paragrafo 2 e questo comporta una perdita finanziaria per
@@ -484,18 +477,16 @@ Le funzioni dell’assemblea sono le seguenti:
 che restano in carica sino alla seguente sessione ordinaria;
 2. fissare il proprio regolamento interno, nella misura in cui non è stabilito espressamente dalla presente Convenzione;
 3. adottare il regolamento interno del Fondo, necessario al suo buon funzionamento;
-
-10
-
-Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi. Conv.
-
-0.814.292
-
 4. nominare l’amministratore, emanare le norme per le nomine degli altri membri
 del personale necessari e fissare le condizioni di impiego dell’amministratore e degli
 altri membri del personale;
 5. approvare il bilancio annuale e fissare i contributi annui;
+10
+
+Conv. del 1992 sull’istituzione del Fondo
+
+0.814.292
+
 6. nominare i revisori dei conti e approvare i conti del Fondo;
 7. approvare la liquidazione delle richieste di risarcimento indirizzate al Fondo,
 pronunciarsi sulla ripartizione, fra i richiedenti, dell’ammontare disponibile a titolo
@@ -520,18 +511,16 @@ convocazione dell’amministratore.
 2. L’assemblea si riunisce in sessione straordinaria su convocazione dell’amministratore a richiesta di almeno un terzo dei membri dell’assemblea. Essa può anche
 essere convocata per iniziativa dell’amministratore, previa consultazione del presidente dell’assemblea. I membri sono informati di tali sessioni dall’amministratore
 con un preavviso di almeno 30 giorni.
-
-11
-
-0.814.292
-
-Protezione dell'equilibrio ecologico
-
 Art. 20
 La maggioranza dei membri dell’assemblea costituisce il quorum richiesto per le sue
 riunioni.
 Art. 21–27
 (soppressi)
+11
+
+0.814.292
+
+Protezione dell’equilibrio ecologico
 
 Segreteria
 Art. 28
@@ -542,9 +531,6 @@ Art. 29
 impartitegli dall’assemblea, svolge le funzioni che gli vengono assegnate dalla
 presente Convenzione, dai regolamenti interni del Fondo e dall’assemblea.
 2. In particolare ha i seguenti compiti:
-
-12
-
 a)
 
 nominare il personale necessario all’amministrazione;
@@ -571,13 +557,11 @@ previa approvazione dell’assemblea ove il regolamento interno lo preveda;
 
 f)
 
-redigere e presentare all’assemblea i rapporti finanziari e le previsioni di
-bilancio per ogni anno solare;
+redigere e presentare all’assemblea i rapporti finanziari e le previsioni di bilancio per ogni anno solare;
 
 g)
 
-preparare, di concerto con il presidente dell’assemblea, e pubblicare una
-relazione delle attività del Fondo relative all’anno solare precedente;
+preparare, di concerto con il presidente dell’assemblea, e pubblicare una relazione delle attività del Fondo relative all’anno solare precedente;
 
 h)
 
@@ -585,17 +569,18 @@ elaborare, riunire e diffondere i documenti, le comunicazioni, gli ordini del
 giorno, i rendiconti e le informazioni richiesti per i lavori dell’assemblea e
 dei suoi organi sussidiari.
 
-Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi. Conv.
-
-0.814.292
-
 Art. 30
 Nello svolgimento dei loro compiti, l’amministratore nonché il personale nominato e
 gli esperti da lui designati non sollecitano né accettano istruzioni da alcun governo
 né da alcuna autorità estranea al Fondo. Essi si astengono da ogni atto incompatibile
 con la loro posizione di funzionari internazionali. Ogni Stato contraente si impegna a
 rispettare il carattere esclusivamente internazionale delle funzioni dell’amministratore nonché del personale nominato e degli esperti da lui designati e a non cercare di influenzarli nello svolgimento dei loro compiti.
+
+12
+
+Conv. del 1992 sull’istituzione del Fondo
+
+0.814.292
 
 Finanze
 Art. 31
@@ -632,18 +617,13 @@ Art. 33
 Le seguenti decisioni dell’assemblea richiedono una maggioranza dei due terzi:
 a)
 
-ogni decisione, adottata conformemente alle disposizioni dell’articolo 13
-paragrafo 3, di rinunciare a un’azione in giudizio contro un contribuente;
+ogni decisione, adottata conformemente alle disposizioni dell’articolo 13 paragrafo 3, di rinunciare a un’azione in giudizio contro un contribuente;
 
 b)
 
 la nomina dell’amministratore conformemente alle disposizioni dell’articolo 18 numero 4;
-13
 
-0.814.292
 c)
-
-Protezione dell'equilibrio ecologico
 
 l’istituzione di organi sussidiari conformemente all’articolo 18 numero 9 e le
 decisioni relative a tale istituzione.
@@ -654,6 +634,12 @@ ogni imposta diretta in tutti gli Stati contraenti.
 2. Quando il Fondo effettua importanti acquisti di beni mobili o immobili o fa
 eseguire prestazioni di servizi importanti, necessari all’esercizio delle sue attività
 ufficiali e il cui prezzo comprende diritti indiretti o tasse sulla vendita, i governi
+13
+
+0.814.292
+
+Protezione dell’equilibrio ecologico
+
 degli Stati membri adottano, tutte le volte che è loro possibile, disposizioni opportune per l’esonero o il rimborso dell’ammontare di tali diritti e tasse.
 3. Non si accorda alcun esonero per quanto riguarda le imposte, le tasse e i diritti
 che costituiscono soltanto la semplice remunerazione di servizi di pubblica utilità.
@@ -676,14 +662,6 @@ Art. 35
 Le istanze di risarcimento di cui all’articolo 4 per eventi verificatisi dopo la data di
 entrata in vigore della presente Convenzione possono essere sottoposte al Fondo al
 più presto il centoventesimo giorno successivo a tale data.
-
-14
-
-Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi. Conv.
-
-0.814.292
-
 Art. 36
 Il segretario generale dell’organizzazione convoca l’assemblea per la sua prima
 sessione. Tale sessione si tiene appena possibile dopo l’entrata in vigore della Convenzione e in ogni caso entro un termine di 30 giorni a decorrere dalla data di detta
@@ -694,22 +672,23 @@ data in cui hanno effetto le denunce previste all’articolo 31 del Protocollo d
 di emendamento alla Convenzione del 1971 sull’istituzione del Fondo, qui di seguito
 denominato «periodo transitorio», si applicano le seguenti disposizioni transitorie:
 
-5
-6
+14
+
+Conv. del 1992 sull’istituzione del Fondo
+
+0.814.292
 
 a)
 
-Nell’applicazione dell’articolo 2 paragrafo 1 lettera a) della presente Convenzione, il riferimento alla Convenzione del 1992 sulla responsabilità comprende il riferimento alla Convenzione internazionale del 1969 sulla
-responsabilità civile per danni dovuti ad inquinamento da idrocarburi5, nella
-sua versione originale ovvero con gli emendamenti di cui al relativo Protocollo del 19766 (denominata nel presente articolo «Convenzione del 1969
-sulla responsabilità»), come pure il riferimento alla Convenzione del 1971
+Nell’applicazione dell’articolo 2 paragrafo 1 lettera a) della presente Convenzione, il riferimento alla Convenzione del 1992 sulla responsabilità comprende il riferimento alla Convenzione internazionale del 1969 sulla responsabilità civile per danni dovuti ad inquinamento da idrocarburi5, nella sua
+versione originale ovvero con gli emendamenti di cui al relativo Protocollo
+del 19766 (denominata nel presente articolo «Convenzione del 1969 sulla responsabilità»), come pure il riferimento alla Convenzione del 1971
 sull’istituzione del Fondo.
 
 b)
 
 Nel caso in cui un evento abbia provocato danni da inquinamento che rientrano nel campo di applicazione della presente Convenzione, il Fondo risarcisce ogni persona colpita da danni dovuti ad inquinamento solo se, e nella
-misura in cui, detta persona non ha potuto ricevere pieno e adeguato risarcimento per il danno secondo quanto previsto dalla Convenzione del 1969
-sulla responsabilità, dalla Convenzione del 1971 sull’istituzione del Fondo e
+misura in cui, detta persona non ha potuto ricevere pieno e adeguato risarcimento per il danno secondo quanto previsto dalla Convenzione del 1969 sulla responsabilità, dalla Convenzione del 1971 sull’istituzione del Fondo e
 dalla Convenzione del 1992 sulla responsabilità; tuttavia, per quanto riguarda i danni da inquinamento che rientrano nell’ambito della presente Convenzione e concernono una Parte alla presente Convenzione ma non alla Convenzione del 1971 sull’istituzione del Fondo, il Fondo risarcisce ogni
 persona colpita da danni dovuti ad inquinamento solo se, e nella misura in
 cui, detta persona non avrebbe potuto ricevere pieno e adeguato risarcimento
@@ -719,19 +698,10 @@ c)
 
 Nell’applicazione dell’articolo 4 della presente Convenzione, l’importo da
 prendere in considerazione per stabilire l’importo totale del risarcimento che
-il Fondo deve corrispondere comprende anche l’eventuale importo del risarcimento effettivamente versato in base alla Convenzione del 1969 sulla
-responsabilità, e quello del risarcimento effettivamente versato o considerato
+il Fondo deve corrispondere comprende anche l’eventuale importo del risarcimento effettivamente versato in base alla Convenzione del 1969 sulla responsabilità, e quello del risarcimento effettivamente versato o considerato
 come versato in base della Convenzione del 1971 sull’istituzione del Fondo.
 
-RS 0.814.291
-RS 0.814.291.1
-
-15
-
-0.814.292
 d)
-
-Protezione dell'equilibrio ecologico
 
 L’articolo 9 paragrafo 1 della presente Convenzione si applica altresì ai diritti di cui alla Convenzione del 1969 sulla responsabilità.
 
@@ -745,6 +715,18 @@ con il Protocollo del 1992 di emendamento alla Convenzione del 1971 sull’istit
 l’importo totale dei contributi erogabili da parte dei contribuenti in un singolo Stato
 contraente relativamente a un certo anno solare è superiore al 27,5 per cento del
 totale dei contributi annui, i contributi erogabili da parte di tutti i contribuenti in
+5
+6
+
+RS 0.814.291
+RS 0.814.291.1
+
+15
+
+0.814.292
+
+Protezione dell’equilibrio ecologico
+
 quello Stato saranno ridotti pro rata, in modo tale che i contributi totali corrispondano al 27,5 per cento del totale dei contributi annui versati al Fondo relativamente a
 quell’anno.
 3. Se i contributi erogabili da parte delle persone in un determinato Stato contraente
@@ -773,22 +755,15 @@ possono anche fungere da segreteria e amministratore del Fondo.
 b)
 
 Se, in conformità con la lettera a), la segreteria e l’amministratore del Fondo
-del 1971 svolgono anche le funzioni di segreteria e amministratore del
-Fondo, in caso di conflitto di interessi fra il Fondo del 1971 e il Fondo, il
-Fondo sarà rappresentato dal presidente dell’assemblea del Fondo.
+del 1971 svolgono anche le funzioni di segreteria e amministratore del Fondo, in caso di conflitto di interessi fra il Fondo del 1971 e il Fondo, il Fondo
+sarà rappresentato dal presidente dell’assemblea del Fondo.
 
 c)
 
-L’amministratore nonché il personale e gli esperti da lui nominati che espletano le proprie mansioni ai sensi della presente Convenzione e della Con-
-
-Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi. Conv.
-
-0.814.292
-
-venzione del 1971 sull’istituzione del Fondo, non violano le disposizioni
+L’amministratore nonché il personale e gli esperti da lui nominati che espletano le proprie mansioni ai sensi della presente Convenzione e della Convenzione del 1971 sull’istituzione del Fondo, non violano le disposizioni
 dell’articolo 30 della presente Convenzione nella misura in cui assolvono i
 loro doveri in conformità con il presente articolo.
+
 d)
 
 L’assemblea del Fondo cerca di non adottare decisioni incompatibili con
@@ -805,10 +780,13 @@ l’assemblea del Fondo del 1971 decide in tal senso, in conformità con
 l’articolo 44 paragrafo 2 della Convenzione del 1971 sull’istituzione del
 Fondo.
 
+Conv. del 1992 sull’istituzione del Fondo
+
 f)
 
-Il Fondo rimborserà al Fondo del 1971 tutti i costi e le spese per servizi
-amministrativi svolti dal Fondo del 1971 per conto del Fondo.
+0.814.292
+
+Il Fondo rimborserà al Fondo del 1971 tutti i costi e le spese per servizi amministrativi svolti dal Fondo del 1971 per conto del Fondo.
 
 Clausole finali
 Art. 36quinquies
@@ -822,9 +800,9 @@ riferimenti agli Stati contraenti di quel Protocollo.
 
 0.814.292
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 27 settembre 20127
+Campo d’applicazione il 27 luglio 20167
 Stati partecipanti
 
 Ratifica
@@ -836,7 +814,6 @@ Angola
 Antigua e Barbuda
 Argentina*
 Australia
-Azerbaigian
 Bahamas
 Bahrein
 Barbados
@@ -856,6 +833,7 @@ Colombia
 Comore
 Congo (Brazzaville)
 Corea (Sud)*
+Costa d’Avorio
 Croazia
 Danimarca
 Dominica
@@ -867,8 +845,6 @@ Figi
 Filippine
 Finlandia
 Francia
-Gabon
-Georgia
 
 30 giugno
 11 giugno
@@ -876,7 +852,6 @@ Georgia
 14 giugno
 13 ottobre
 9 ottobre
-16 luglio
 1° aprile
 3 maggio
 7 febbraio
@@ -896,7 +871,6 @@ Georgia
 2000 A
 2000 A
 1995 A
-2004
 1997 A
 1996 A
 1998 A
@@ -916,7 +890,6 @@ Georgia
 14 giugno
 13 ottobre
 9 ottobre
-16 luglio
 1° aprile
 3 maggio
 7 febbraio
@@ -936,7 +909,6 @@ Georgia
 2001
 2001
 1996
-2005
 1998
 1997
 1999
@@ -956,6 +928,7 @@ Georgia
 5 gennaio
 7 agosto
 7 marzo
+8 luglio
 12 gennaio
 30 maggio
 31 agosto
@@ -967,8 +940,6 @@ Georgia
 7 luglio
 24 novembre
 29 settembre
-31 maggio
-18 aprile
 
 1999
 1997 A
@@ -976,6 +947,7 @@ Georgia
 2000 A
 2002 A
 1997 A
+2013
 1998 A
 1995
 2001 A
@@ -987,8 +959,6 @@ Georgia
 1997 A
 1995
 1994
-2002 A
-2000 A
 
 5 gennaio
 12 maggio
@@ -996,6 +966,7 @@ Georgia
 5 gennaio
 7 agosto
 16 maggio
+8 luglio
 12 gennaio
 30 maggio
 31 agosto
@@ -1007,8 +978,6 @@ Georgia
 7 luglio
 24 novembre
 30 maggio
-31 maggio
-18 aprile
 
 2000
 1998
@@ -1016,6 +985,7 @@ Georgia
 2001
 2003
 1998
+2014
 1999
 1996
 2002
@@ -1027,8 +997,6 @@ Georgia
 1998
 1996
 1996
-2003
-2001
 
 7
 
@@ -1036,22 +1004,21 @@ Georgia
 
 Entrata in vigore
 
-RU 2007 1913, 2009 3729 e 2012 5795.
+RU 2007 1913, 2009 3729, 2012 5795 e 2016 2907.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi. Conv.
-
 0.814.292
+
+Conv. del 1992 sull’istituzione del Fondo
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
+Gabon
+Georgia
 Germania*
 Ghana
 Giamaica
@@ -1086,17 +1053,15 @@ Monaco
 Montenegro
 Mozambico
 Namibia
+Nicaragua
 Nigeria
 Niue
 Norvegia
 Nuova Zelanda*
 Oman
-Paesi Bassi
-Aruba
-Curaçao
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
 
+31 maggio
+18 aprile
 29 settembre
 3 febbraio
 24 giugno
@@ -1131,15 +1096,17 @@ Sant’Eustachio e Saba)
 29 novembre
 26 aprile
 18 dicembre
+4 aprile
 24 maggio
 27 giugno
 3 aprile
 25 giugno
 8 luglio
-15 novembre
-12 aprile
-21 dicembre
 
+Entrata in vigore
+
+2002 A
+2000 A
 1994
 2003 A
 1997 A
@@ -1174,15 +1141,15 @@ Sant’Eustachio e Saba)
 2011 A
 2002 A
 2002 A
+2014 A
 2002 A
 2012 A
 1995
 1998 A
 1994 A
-1996 A
-2006
-2005
 
+31 maggio
+18 aprile
 30 maggio
 3 febbraio
 24 giugno
@@ -1217,15 +1184,15 @@ Sant’Eustachio e Saba)
 29 novembre
 26 aprile
 18 dicembre
+4 aprile
 24 maggio
 27 giugno
 30 maggio
 25 giugno
 30 maggio
-15 novembre
-12 aprile
-21 dicembre
 
+2003
+2001
 1996
 2004
 1997
@@ -1260,33 +1227,33 @@ Sant’Eustachio e Saba)
 2012
 2003
 2003
+2015
 2003
 2013
 1996
 1999
 1996
-1997
-2006
-2005
 
-21 dicembre
-
-2005
-
-21 dicembre
-
-2005
 19
 
 0.814.292
 
 Stati partecipanti
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Ratifica
 Adesione (A)
 
+Paesi Bassi
+15 novembre
+Aruba
+12 aprile
+Curaçao
+21 dicembre
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+21 dicembre
 Sint Maarten
 21 dicembre
 Palau
@@ -1321,8 +1288,7 @@ Isola di Man
 Isole Caimane
 15 maggio
 Isole Falkland e dipendenze
-(Georgia del Sud e Isole
-Sandwich del Sud)
+(Georgia del Sud e Isole Sandwich del Sud)
 29 settembre
 Isole Turche e Caicos
 20 febbraio
@@ -1332,8 +1298,8 @@ Jersey
 29 settembre
 Montserrat
 29 settembre
-Sant'Elena e dipendenze
-(Ascension e Tristan da Cunha) 15 maggio
+Sant’Elena e dipendenze (Ascension e Tristan da Cunha)
+15 maggio
 Terra antartica britannica
 20 febbraio
 Territorio britannico dell'Oceano
@@ -1353,28 +1319,28 @@ Seicelle
 23 luglio
 Senegal
 2 agosto
+Serbia
+25 maggio
 Sierra Leone
 4 giugno
-Singapore
-31 dicembre
-Siria
-24 aprile
-Slovenia
-19 luglio
-Spagna*
-6 luglio
-Sri Lanka
-22 gennaio
-Sudafrica
-1° ottobre
-Svezia
-25 maggio
-Svizzera
-10 ottobre
+
 20
 
 Entrata in vigore
 
+1996 A
+2006
+2005
+
+15 novembre
+12 aprile
+21 dicembre
+
+1997
+2006
+2005
+
+2005
 2005
 2011 A
 1999 A
@@ -1389,6 +1355,7 @@ Entrata in vigore
 1998
 
 21 dicembre
+21 dicembre
 29 settembre
 18 marzo
 23 gennaio
@@ -1401,6 +1368,7 @@ Entrata in vigore
 20 febbraio
 15 maggio
 
+2005
 2005
 2012
 2000
@@ -1464,15 +1432,8 @@ Entrata in vigore
 2002 A
 1999 A
 2011
+2011 A
 2001 A
-1997 A
-2009 A
-2000 A
-1995 A
-1999 A
-2004 A
-1995
-2005 A
 
 20 febbraio
 20 marzo
@@ -1482,15 +1443,8 @@ Entrata in vigore
 1° febbraio
 23 luglio
 2 agosto
+25 maggio
 4 giugno
-31 dicembre
-24 aprile
-19 luglio
-16 maggio
-22 gennaio
-1° ottobre
-30 maggio
-10 ottobre
 
 1998
 2001
@@ -1500,24 +1454,27 @@ Entrata in vigore
 2003
 2000
 2012
+2012
 2002
-1998
-2010
-2001
-1998
-2000
-2005
-1996
-2006
 
-Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi. Conv.
+0.814.292
+
+Conv. del 1992 sull’istituzione del Fondo
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Singapore
+Siria
+Slovacchia
+Slovenia
+Spagna*
+Sri Lanka
+Sudafrica
+Svezia
+Svizzera
 Tanzania
 Tonga
 Trinidad e Tobago
@@ -1529,6 +1486,15 @@ Uruguay
 Vanuatu
 Venezuela
 
+31 dicembre
+24 aprile
+8 luglio
+19 luglio
+6 luglio
+22 gennaio
+1° ottobre
+25 maggio
+10 ottobre
 19 novembre
 10 dicembre
 6 marzo
@@ -1540,12 +1506,17 @@ Venezuela
 18 febbraio
 22 luglio
 
-*
-
-0.814.292
-
 Entrata in vigore
 
+1997 A
+2009 A
+2013 A
+2000 A
+1995 A
+1999 A
+2004 A
+1995
+2005 A
 2002 A
 1999 A
 2000 A
@@ -1557,6 +1528,15 @@ Entrata in vigore
 1999 A
 1998 A
 
+31 dicembre
+24 aprile
+8 luglio
+19 luglio
+16 maggio
+22 gennaio
+1° ottobre
+30 maggio
+10 ottobre
 19 novembre
 10 dicembre
 6 marzo
@@ -1568,6 +1548,15 @@ Entrata in vigore
 18 febbraio
 22 luglio
 
+1998
+2010
+2014
+2001
+1998
+2000
+2005
+1996
+2006
 2003
 2000
 2001
@@ -1579,10 +1568,10 @@ Entrata in vigore
 2000
 1999
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere
-consultati sul sito Internet dell’Organizzazione marittima internazionale (IMO):
-www.imo.org/Conventions/mainframe.asp?topic_id=248 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Organizzazione marittima internazionale (IMO):
+www.imo.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
 
 21
 
@@ -1590,4 +1579,4 @@ www.imo.org/Conventions/mainframe.asp?topic_id=248 oppure ottenuti presso la Dir
 
 22
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
