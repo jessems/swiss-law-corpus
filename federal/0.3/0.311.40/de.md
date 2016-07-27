@@ -4,8 +4,8 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Übereinkommen des Europarats vom 25. Oktober 2007 zum Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch"
 lang: "de"
-version: "2015-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20150826/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20150826-de-pdf-a.pdf"
+version: "2016-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20160728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20160728-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 27. September 20132
 Schweizerische Ratifikationsurkunde hinterlegt am 18. März 2014
 In Kraft getreten für die Schweiz am 1. Juli 2014
 
-(Stand am 26. August 2015)
+(Stand am 28. Juli 2016)
 
 Die Mitgliedstaaten des Europarats und die anderen Unterzeichner dieses
 Übereinkommens;
@@ -1297,7 +1297,7 @@ beglaubigte Abschriften.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 26. August 20159
+Geltungsbereich am 28. Juli 20169
 Vertragsstaaten
 
 Ratifikation
@@ -1310,6 +1310,7 @@ Belgien*
 Bosnien und Herzegowina*
 Bulgarien*
 Dänemark*
+Deutschland*
 Finnland
 Frankreich*
 Georgien*
@@ -1318,6 +1319,7 @@ Island
 Italien
 Kroatien
 Lettland*
+Liechtenstein*
 Litauen
 Luxemburg
 Malta
@@ -1335,12 +1337,12 @@ San Marino
 Schweden*
 Schweiz*
 Serbien
+Slowakei*
 Slowenien*
 Spanien*
+Tschechische Republik*
 Türkei
 Ukraine*
-Ungarn*
-Zypern
 
 14. April
 2009
@@ -1351,6 +1353,7 @@ Zypern
 14. November 2012
 15. Dezember 2011
 18. November 2009
+18. November 2015
 9. Juni
 2011
 27. September 2010
@@ -1363,6 +1366,7 @@ Zypern
 21. September 2011
 18. August
 2014
+11. September 2015
 9. April
 2013
 9. September 2011
@@ -1394,16 +1398,16 @@ Zypern
 2014
 29. Juli
 2010
+1. März
+2016
 26. September 2013
 5. August
 2010
+2. Mai
+2016
 7. Dezember 2011
-27. Juni
+27. August
 2012
-3. August
-2015
-12. Februar
-2015
 
 1. Juli
 2010
@@ -1417,6 +1421,8 @@ Zypern
 2012
 1. Juli
 2010
+1. März
+2016
 1. Oktober
 2011
 1. Januar
@@ -1432,6 +1438,8 @@ Zypern
 1. Januar
 2012
 1. Dezember 2014
+1. Januar
+2016
 1. August
 2013
 1. Januar
@@ -1462,28 +1470,21 @@ Zypern
 1. Juli
 2014
 1. November 2010
+1. Juli
+2016
 1. Januar
 2014
 1. Dezember 2010
+1. September 2016
 1. April
 2012
 1. Dezember 2012
-1. Dezember 2015
-1. Juni
-2015
-
-*
-
-Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zuständigen
-Behörden für die Entgegennahme und Aufbewahrung von Daten nach Artikel 37 Absatz 1, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 
 9
 
-AS 2014 1165 und 2015 3123. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
-
 26
+
+AS 2014 1165, 2015 3123 und 2016 2893. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
 Übereink. des Europarats
@@ -1492,10 +1493,27 @@ Vertragsstaaten
 
 Ratifikation
 
+Ungarn*
+Zypern
+
+3. August
+12. Februar
+
+*
+
 0.311.40
 
 Inkrafttreten
 
+2015
+2015
+
+1. Dezember 2015
+1. Juni
+2015
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 

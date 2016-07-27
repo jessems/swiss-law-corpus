@@ -4,8 +4,8 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Convention du Conseil de l'Europe du 25 octobre 2007 sur la protection des enfants contre l'exploitation et les abus sexuels"
 lang: "fr"
-version: "2015-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20150826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20150826-fr-pdf-a.pdf"
+version: "2016-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20160728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20160728-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,11 @@ Approuvée par l’Assemblée fédérale le 27 septembre 20131
 Instrument de ratification déposé par la Suisse le 18 mars 2014
 Entrée en vigueur pour la Suisse le 1er juillet 2014
 
-(Etat le 26 août 2015)
+(Etat le 28 juillet 2016)
 
-Les Etats membres du Conseil de l’Europe et les autres signataires de la présente
-Convention;
+Les Etats membres du Conseil de l’Europe
+et
+les autres signataires de la présente Convention;
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres;
 considérant que tout enfant a droit, de la part de sa famille, de la société et de l’Etat,
@@ -47,7 +48,8 @@ trafic d’enfants et de jeunes adultes et Rec(2001)16 sur la protection des enf
 contre l’exploitation sexuelle, et la Convention sur la cybercriminalité (STE no 185),
 et en particulier son art. 9, ainsi que la Convention du Conseil de l’Europe sur la
 lutte contre la traite des êtres humains (STCE no 197);
-
+ayant à l’esprit la Convention de sauvegarde des Droits de l’Homme et des Libertés
+fondamentales2 (1950, STE no 5), la Charte sociale européenne révisée (1996, STE
 RO 2014 1165; FF 2012 7051
 1
 Art. 1, al. 1, de l’AF du 27 sept. 2013 (RO 2014 1159)
@@ -58,8 +60,6 @@ Art. 1, al. 1, de l’AF du 27 sept. 2013 (RO 2014 1159)
 
 Répression de certains délits
 
-ayant à l’esprit la Convention de sauvegarde des Droits de l’Homme et des Libertés
-fondamentales2 (1950, STE no 5), la Charte sociale européenne révisée (1996, STE
 no 163), la Convention européenne sur l’exercice des droits des enfants (1996, STE
 no 160);
 ayant également à l’esprit la Convention des Nations Unies relative aux droits de
@@ -174,18 +174,18 @@ Principes
 Chaque Partie prend les mesures législatives ou autres nécessaires pour prévenir
 toute forme d’exploitation et d’abus sexuels concernant des enfants et pour protéger
 ces derniers.
-
-3
-
-0.311.40
 Art. 5
-
-Répression de certains délits
 
 Recrutement, formation et sensibilisation des personnes travaillant
 au contact des enfants
 
 1) Chaque Partie prend les mesures législatives ou autres nécessaires pour promouvoir la sensibilisation à la protection et aux droits de l’enfant des personnes amenées
+3
+
+0.311.40
+
+Répression de certains délits
+
 à avoir des contacts réguliers avec des enfants dans les secteurs de l’éducation, de la
 santé, de la protection sociale, de la justice, des forces de l’ordre ainsi que dans les
 secteurs relatifs aux activités sportives, culturelles et de loisirs.
@@ -224,21 +224,20 @@ enfants et les mesures préventives qui peuvent être prises.
 2) Chaque Partie prend les mesures législatives ou autres nécessaires pour prévenir
 ou interdire la diffusion de matériels qui font la publicité des infractions établies
 conformément à la présente Convention.
-
-4
-
-Protection des enfants contre l’exploitation et les abus sexuels.
-Conv. du Conseil de l’Europe
-
 Art. 9
-
-0.311.40
 
 Participation des enfants, du secteur privé, des médias et de la
 société civile
 
 1) Chaque Partie encourage la participation des enfants, selon leur stade de développement, à l’élaboration et à la mise en œuvre des politiques, des programmes
 publics ou autres portant sur la lutte contre l’exploitation et les abus sexuels concernant des enfants.
+4
+
+Protection des enfants contre l’exploitation et les abus sexuels.
+Conv. du Conseil de l’Europe
+
+0.311.40
+
 2) Chaque Partie encourage le secteur privé, notamment les secteurs des technologies de communication et de l’information, l’industrie du tourisme et du voyage et
 les secteurs bancaires et financiers, ainsi que la société civile, à participer à
 l’élaboration et à la mise en œuvre des politiques de prévention de l’exploitation et
@@ -1312,12 +1311,13 @@ non membres ayant participé à l’élaboration de la présente Convention, à 
 
 Répression de certains délits
 
-Champ d’application le 26 août 20158
+Champ d’application le 28 juillet 20168
 Etats parties
 
 Ratification
 
 Albanie
+Allemagne*
 Andorre*
 Autriche*
 Belgique*
@@ -1335,6 +1335,7 @@ Hongrie*
 Islande
 Italie
 Lettonie*
+Liechtenstein*
 Lituanie
 Luxembourg
 Macédoine
@@ -1345,17 +1346,18 @@ Monténégro*
 Pays-Bas*
 Pologne*
 Portugal
+République tchèque*
 Roumanie
 Russie*
 Saint-Marin
 Serbie
+Slovaquie*
 Slovénie*
 Suisse*
 Suède*
-Turquie
-Ukraine*
 
 14 avril
+18 novembre
 30 avril
 25 février
 8 mars
@@ -1373,6 +1375,7 @@ Ukraine*
 20 septembre
 3 janvier
 18 août
+11 septembre
 9 avril
 9 septembre
 11 juin
@@ -1383,15 +1386,15 @@ Ukraine*
 1er mars
 20 février
 23 août
+2 mai
 17 mai
 9 août
 22 mars
 29 juillet
+1er mars
 26 septembre
 18 mars
 28 juin
-7 décembre
-27 juin
 
 8
 
@@ -1400,6 +1403,7 @@ Ukraine*
 Entrée en vigueur
 
 2009
+2015
 2014
 2011
 2013
@@ -1417,6 +1421,7 @@ Entrée en vigueur
 2012
 2013
 2014
+2015
 2013
 2011
 2012
@@ -1427,17 +1432,18 @@ Entrée en vigueur
 2010
 2015
 2012
+2016
 2011
 2013
 2010
 2010
+2016
 2013
 2014
 2013
-2011
-2012
 
 1er juillet
+1er mars
 1er août
 1er juin
 1er juillet
@@ -1455,6 +1461,7 @@ Entrée en vigueur
 1er janvier
 1er mai
 1er décembre
+1er janvier
 1er août
 1er janvier
 1er octobre
@@ -1466,16 +1473,17 @@ Entrée en vigueur
 1er juin
 1er décembre
 1er septembre
+1er septembre
 1er décembre
 1er juillet
 1er novembre
+1er juillet
 1er janvier
 1er juillet
 1er octobre
-1er avril
-1er décembre
 
 2010
+2016
 2014
 2011
 2013
@@ -1493,6 +1501,7 @@ Entrée en vigueur
 2013
 2013
 2014
+2016
 2013
 2012
 2012
@@ -1503,17 +1512,17 @@ Entrée en vigueur
 2010
 2015
 2012
+2016
 2011
 2013
 2010
 2010
+2016
 2014
 2014
 2013
-2012
-2012
 
-RO 2014 1165.
+RO 2014 1165, 2015 3123, 2016 2893.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1524,14 +1533,26 @@ Etats parties
 
 Ratification
 
+Turquie
+Ukraine*
+
+7 décembre
+27 août
+
 0.311.40
 
 Entrée en vigueur
 
-* Réserves et déclarations
-(les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les
-Etats parties concernant les autorités compétentes pour la réception et la conservation des
-données au sens de l’art. 37, par. 1).
+2011
+2012
+
+1er avril
+1er décembre
+
+2012
+2012
+
+* Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
