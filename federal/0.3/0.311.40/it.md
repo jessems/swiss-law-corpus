@@ -4,8 +4,8 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Convenzione del Consiglio d'Europa del 25 ottobre 2007 sulla protezione dei minori contro lo sfruttamento e l'abuso sessuali"
 lang: "it"
-version: "2015-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20150826/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20150826-it-pdf-a.pdf"
+version: "2016-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20160728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20160728-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 27 settembre 20132
 Strumento di ratifica depositato dalla Svizzera il 18 marzo 2014
 Entrata in vigore per la Svizzera il 1° luglio 2014
 
-(Stato 26 agosto 2015)
+(Stato 28 luglio 2016)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati firmatari della presente
 Convenzione,
@@ -877,8 +877,7 @@ servizi incaricati delle indagini siano specializzati nella lotta allo sfruttame
 all’abuso sessuali commessi su minori, o che delle persone siano formate a tale
 scopo. Tali servizi o unità devono disporre di adeguate risorse finanziarie.
 2. Le Parti adottano le necessarie misure legislative o di altro genere affinché
-l’incertezza sull’età reale della vittima non pregiudichi l’avvio di un’inchiesta
-penale.
+l’incertezza sull’età reale della vittima non pregiudichi l’avvio di un’inchiesta penale.
 Art. 35
 
 Interrogatorio del minore
@@ -948,8 +947,8 @@ attraverso appropriate tecnologie di comunicazione.
 Capitolo VIII: Registrazione e conservazione di dati
 Art. 37
 
-Registrazione e conservazione dei dati nazionali sui condannati
-per reati sessuali
+Registrazione e conservazione dei dati nazionali sui condannati per
+reati sessuali
 
 1. Ai fini della prevenzione e della repressione dei reati configurati in conformità
 con la presente Convenzione, le Parti adottano le necessarie misure legislative o di
@@ -983,8 +982,7 @@ accordi fondati su legislazioni uniformi o reciproche e del loro diritto naziona
 cooperano nella misura più estesa possibile al fine di:
 a.
 
-prevenire e combattere lo sfruttamento e l’abuso sessuali commessi su
-minori;
+prevenire e combattere lo sfruttamento e l’abuso sessuali commessi su minori;
 
 b.
 
@@ -1079,8 +1077,8 @@ Capitolo XI: Rapporto con altri strumenti internazionali
 Art. 42
 
 Rapporto con la Convenzione sui diritti del fanciullo e il suo
-Protocollo facoltativo concernente la vendita di fanciulli,
-la prostituzione infantile e la pedopornografia
+Protocollo facoltativo concernente la vendita di fanciulli, la
+prostituzione infantile e la pedopornografia
 
 La presente Convenzione lascia impregiudicati i diritti e gli obblighi derivanti dalla
 Convenzione sui diritti del fanciullo e il suo Protocollo facoltativo concernente la
@@ -1266,7 +1264,7 @@ Comunità europea e a ogni altro Stato invitato ad aderire alla presente Convenz
 Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
 Conv. del Consiglio d’Europa
 
-Campo d’applicazione il 26 agosto 20159
+Campo d’applicazione il 28 luglio 20169
 Stati partecipanti
 
 Ratifica
@@ -1277,16 +1275,19 @@ Austria*
 Belgio*
 Bosnia ed Erzegovina*
 Bulgaria*
+Ceca, Repubblica*
 Cipro
 Croazia
 Danimarca*
 Finlandia
 Francia*
 Georgia*
+Germania*
 Grecia
 Islanda
 Italia
 Lettonia*
+Liechtenstein*
 Lituania
 Lussemburgo
 Macedonia
@@ -1301,6 +1302,7 @@ Romania
 Russia*
 San Marino
 Serbia
+Slovacchia*
 Slovenia*
 Spagna*
 Svezia*
@@ -1312,16 +1314,19 @@ Svizzera*
 8 marzo
 14 novembre
 15 dicembre
+2 maggio
 12 febbraio
 21 settembre
 18 novembre
 9 giugno
 27 settembre
 23 settembre
+18 novembre
 10 marzo
 20 settembre
 3 gennaio
 18 agosto
+11 settembre
 9 aprile
 9 settembre
 11 giugno
@@ -1336,6 +1341,7 @@ Svizzera*
 9 agosto
 22 marzo
 29 luglio
+1° marzo
 26 settembre
 5 agosto
 28 giugno
@@ -1351,16 +1357,19 @@ Entrata in vigore
 2013
 2012
 2011
+2016
 2015
 2011
 2009
 2011
 2010
 2014
+2015
 2009
 2012
 2013
 2014
+2015
 2013
 2011
 2012
@@ -1375,6 +1384,7 @@ Entrata in vigore
 2013
 2010
 2010
+2016
 2013
 2010
 2013
@@ -1392,6 +1402,7 @@ Entrata in vigore
 2012
 1° aprile
 2012
+1° settembre 2016
 1° giugno
 2015
 1° gennaio 2012
@@ -1401,12 +1412,15 @@ Entrata in vigore
 2011
 1° gennaio 2011
 1° gennaio 2015
+1° marzo
+2016
 1° luglio
 2010
 1° gennaio 2013
 1° maggio
 2013
 1° dicembre 2014
+1° gennaio 2016
 1° agosto
 2013
 1° gennaio 2012
@@ -1428,6 +1442,8 @@ Entrata in vigore
 1° luglio
 2010
 1° novembre 2010
+1° luglio
+2016
 1° gennaio 2014
 1° dicembre 2010
 1° ottobre
@@ -1435,7 +1451,7 @@ Entrata in vigore
 1° luglio
 2014
 
-RU 2014 1165 e 2015 3123
+RU 2014 1165, 2015 3123 e 2016 2893.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1454,7 +1470,7 @@ Ucraina*
 Ungheria
 
 7 dicembre
-27 giugno
+27 agosto
 3 agosto
 
 Entrata in vigore
