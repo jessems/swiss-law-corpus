@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.202"
 title: "Verordnung über den Vollzug freiheitsentziehender Zwangsmassnahmen des Ausländerrechts"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/133834/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/133836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23889"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur l'exécution des mesures de contrainte relevant du droit des étrangers
 et requérant la privation de liberté (Ordonnance sur les mesures de
 contrainte, OMCo)
-du 21.01.2015 (état au 01.04.2015)
+du 21.01.2015 (état au 01.08.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 1 et 12g de la loi du 20 janvier 2009 portant introduction
@@ -38,8 +38,8 @@ préparatoire (art. 75 LEtr), la détention en vue du renvoi ou de l'expulsion (
 Art. 2
 Compétence
 1
-L'Office de la privation de liberté et des mesures d'encadrement est
-compétent pour l'exécution de la détention administrative.
+L'Office de l'exécution judiciaire est compétent pour l'exécution de la
+détention administrative. *
 Art. 3
 Communication de données
 1
@@ -69,23 +69,23 @@ Etablissements d'exécution
 La détention administrative a lieu dans des sections spéciales
 d'établissements pénitentiaires concordataires ou de prisons, conformément
 aux articles 9 et 10, lettre d de la loi du 25 juin 2003 sur l'exécution des peines
-et mesures (LEPM)1) en corrélation avec les articles 16 et 19, alinéa 1 de
-l'ordonnance du 5 mai 2004 sur l'exécution des peines et mesures (OEPM) 2).
+et mesures (LEPM)2) en corrélation avec les articles 16 et 19, alinéa 1 de
+l'ordonnance du 5 mai 2004 sur l'exécution des peines et mesures (OEPM) 3).
 Art. 5
 Détermination du lieu d'exécution
 1
-L'Office de la privation de liberté et des mesures d'encadrement détermine le
-lieu d'exécution de la détention administrative, sous réserve de l'alinéa 3.
+L'Office de l'exécution judiciaire détermine le lieu d'exécution de la détention
+administrative, sous réserve de l'alinéa 3. *
 2
 
 S'il y a lieu d'exécuter la détention administrative dans un établissement
-extérieur au canton, l'Office de la privation de liberté et des mesures
-d'encadrement statue d'entente avec l'autorité de migration qui l'a ordonnée.
+extérieur au canton, l'Office de l'exécution judiciaire statue d'entente avec
+l'autorité de migration qui l'a ordonnée. *
 3
 
 La direction de l'établissement d'exécution peut transférer provisoirement une
 personne détenue à ce titre dans un autre établissement approprié. L'Office de
-la privation de liberté et des mesures d'encadrement doit en être informé.
+l'exécution judiciaire doit en être informé. *
 4
 
 Pour déterminer le lieu de l'exécution, il convient de tenir compte d'aspects
@@ -109,8 +109,8 @@ Placement
 1
 Les personnes en détention administrative sont séparées de celles qui sont
 détenues pour d'autres motifs.
-1)
 2)
+3)
 
 RSB 341.1
 RSB 341.11
@@ -149,8 +149,8 @@ Santé et hygiène
 Le service médical et le service sanitaire de l'établissement d'exécution sont
 compétents pour les soins médicaux aux personnes détenues, touchant à leur
 santé physique et psychique, dans le respect des normes édictées par l'Office
-de la privation de liberté et des mesures d'encadrement. Ces personnes ne
-disposent pas du libre choix du médecin.
+de l'exécution judiciaire. Ces personnes ne disposent pas du libre choix du
+médecin. *
 2
 
 Les médicaments ne sont remis que sur ordonnance médicale.
@@ -163,9 +163,8 @@ directives du personnel médical et du personnel d'encadrement.
 Art. 10
 Capacité de subir la détention
 1
-L'Office de la privation de liberté et des mesures d'encadrement statue, après
-consultation d'un médecin, sur la capacité de la personne concernée à subir sa
-détention.
+L'Office de l'exécution judiciaire statue, après consultation d'un médecin, sur
+la capacité de la personne concernée à subir sa détention. *
 Art. 11
 Alimentation
 1
@@ -478,8 +477,8 @@ la notification ultérieure par écrit.
 6 Protection juridique
 Art. 27
 1
-L'Office de la privation de liberté et des mesures d'encadrement mène la
-procédure de conciliation prévue par l'article 12f, alinéa 3 LiLFAE.
+L'Office de l'exécution judiciaire mène la procédure de conciliation prévue par
+l'article 12f, alinéa 3 LiLFAE. *
 2
 
 Au surplus, la protection juridique est régie par les articles 12 et 12f LiLFAE.
@@ -502,10 +501,24 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 21.01.2015
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 Entrée en
 vigueur
 01.04.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Elément
 
@@ -514,10 +527,31 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 2 al. 1
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 9 al. 1
+Art. 10 al. 1
+Art. 27 al. 1
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 15-18
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
 
 11
 
@@ -529,17 +563,52 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 1
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 9 al. 1
+Art. 10 al. 1
+Art. 27 al. 1
 
 21.01.2015
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 Entrée en
 vigueur
 01.04.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 15-18
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
