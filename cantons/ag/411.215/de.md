@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.215"
 title: "Verordnung über die Weiterbildung der Lehrpersonen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/4351/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/4352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1238"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Weiterbildung der Lehrpersonen
 (Weiterbildungsverordnung Lehrpersonen)
-Vom 15. November 2006 (Stand 1. August 2013)
+Vom 15. November 2006 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 21 Abs. 1 des Gesetzes über die Anstellung von Lehrpersonen (GAL)
@@ -30,6 +30,7 @@ welche dem Erhalt oder der Entwicklung der bereits vorhandenen beruflichen Quali
 die Persönlichkeitsbildung.
 § 2
 Weiterbildungsarten
+1
 Als Weiterbildungen gelten insbesondere
 a)
 berufsbegleitende Lehrgänge, Seminare, Kurse, Tagungen, Praxisberatung,
@@ -38,13 +39,10 @@ b)
 Personalaustausch,
 c)
 Intensivweiterbildungen, Nachdiplomkurse und -studien.
-
-1
-
 § 3
 Leistungsvereinbarungen
-Das Departement Bildung, Kultur und Sport schliesst mit Anbieterinnen und Anbietern von Weiterbildungen für Lehrpersonen Leistungsvereinbarungen ab.
 1
+Das Departement Bildung, Kultur und Sport schliesst mit Anbieterinnen und Anbietern von Weiterbildungen für Lehrpersonen Leistungsvereinbarungen ab.
 
 1)
 
@@ -62,6 +60,7 @@ Das Departement Bildung, Kultur und Sport berücksichtigt die Anliegen hinsichtl
 Berufsverbände im Sinne von § 40 Abs. 1 GAL beim Abschluss der Leistungsvereinbarungen angemessen.
 § 4
 Weiterbildungskosten
+1
 Die Weiterbildungskosten umfassen
 a)
 Kurs- oder Seminargelder,
@@ -70,11 +69,9 @@ Lohnkosten während eines bezahlten Urlaubs, inklusive Sozialleistungen der
 Arbeitgeberseite,
 c)
 Stellvertretungskosten.
-
-1
-
 § 5
 Verpflichtungszeit
+1
 Übersteigen die übernommenen Weiterbildungskosten Fr. 7'000.–, hat die Anstellungsbehörde mit der Lehrperson schriftlich eine Verpflichtungszeit für den Mehrbetrag und eine Rückerstattungspflicht zu Gunsten des Kantons zu vereinbaren. Die
 Verpflichtungszeit beginnt mit Abschluss der Weiterbildung und bemisst sich wie
 folgt
@@ -94,8 +91,6 @@ massgebend.
 Bei Weiterbildungen mit einer Dauer von mehr als 12 Monaten beginnt die Verpflichtungszeit, sobald die Hälfte der Weiterbildung absolviert ist.
 4
 Kurse, die aus mehreren Modulen bestehen, gelten als eine Weiterbildung.
-1
-
 § 6
 Rückerstattungspflicht
 1
@@ -123,42 +118,40 @@ SAR 401.100
 411.215
 § 7
 Verzicht auf Rückerstattung
-1
 Bei Nichteinhaltung der Verpflichtungszeit kann das Departement Bildung, Kultur
 und Sport aus wichtigen Gründen auf die Rückerstattung ganz oder teilweise verzichten.
 2
 Wichtige Gründe sind insbesondere Beendigung von Anstellungsverhältnissen in
 gegenseitigem Einvernehmen, infolge Invalidität oder Mutterschaft sowie Kündigungen im Sinne von § 11 Abs. 1 lit. a und b GAL.
+1
+
 § 8
 Nichtbeenden einer Weiterbildung
-Bei Abbruch der Weiterbildung oder bei Nichtbestehen der Abschluss- oder Diplomprüfung entscheidet das Departement Bildung, Kultur und Sport über die Rückerstattung.
-
 1
-
+Bei Abbruch der Weiterbildung oder bei Nichtbestehen der Abschluss- oder Diplomprüfung entscheidet das Departement Bildung, Kultur und Sport über die Rückerstattung.
 § 9
 Kündigung vor Abschluss der Weiterbildung
-Bei Kündigungen durch Lehrpersonen oder bei fristlosen Kündigungen der Anstellungsbehörde vor Abschluss einer Weiterbildung entscheidet das Departement Bildung, Kultur und Sport über die Rückerstattung.
-
 1
-
+Bei Kündigungen durch Lehrpersonen oder bei fristlosen Kündigungen der Anstellungsbehörde vor Abschluss einer Weiterbildung entscheidet das Departement Bildung, Kultur und Sport über die Rückerstattung.
 § 10
 Übernahme von Rückzahlungsverpflichtungen
+1
 Der Kanton kann bei Neuanstellungen die nachgewiesenen Rückerstattungskosten
 einer Lehrperson vollständig oder teilweise übernehmen.
 2
 Bei Übernahme von Rückzahlungsverpflichtungen ist § 5 Abs. 1 sinngemäss anwendbar.
-1
 
 2. Weiterbildung von Lehrpersonen an der Volksschule *
 2.1. Allgemeines
 § 11
 Anordnung
-1
 Die Anstellungsbehörde kann gegenüber einer Lehrperson in begründeten Fällen
 die Absolvierung einer Weiterbildung anordnen.
 2
 Das Departement Bildung, Kultur und Sport kann gegenüber den Anstellungsbehörden anordnen, ihre Lehrpersonen an vom Departement obligatorisch erklärten
 Weiterbildungen teilnehmen zu lassen.
+1
+
 § 12
 Koordination
 1
@@ -175,10 +168,9 @@ Weiterbildungen werden in der Regel zwischen den Lehrpersonen und der Schulleitu
 …*
 § 13
 Spesen
+1
 Spesen, die im Zusammenhang mit Weiterbildungen anfallen, werden vom Kanton
 nicht vergütet.
-
-1
 
 2.2. Individuelle Weiterbildung
 § 14
@@ -192,12 +184,11 @@ Schulleitung vom Departement Bildung, Kultur und Sport zu bewilligen.
 § 15
 
 Intensivweiterbildung
-a) Gewährung von bezahltem Urlaub
+a) Voraussetzungen *
 1
-Das Departement Bildung, Kultur und Sport gewährt Lehrpersonen zwecks Intensivweiterbildung bezahlten Urlaub, wenn sie
-a)
-mindestens 8 Jahre lang Unterricht im Kanton Aargau erteilt haben, wobei die
-Zeit als Mitglied einer Schulleitung angerechnet wird,
+Eine Intensivweiterbildung kann Lehrpersonen gewährt werden, wenn sie *
+a) * mindestens 12 Jahre lang Unterricht im Kanton Aargau erteilt haben, wobei
+die Zeit als Mitglied einer Schulleitung angerechnet wird,
 b) * sich schriftlich bereit erklären, nach Abschluss der Intensivweiterbildung
 während einer gemäss § 5 berechneten Zeitdauer an der Volksschule im Kanton Aargau zu unterrichten,
 c)
@@ -211,20 +202,25 @@ frühestens nach weiteren 12 Jahren im aargauischen Schuldienst und nach zurück
 3
 Lehrpersonen, die das 62. Altersjahr zurückgelegt haben, wird in der Regel kein
 bezahlter Urlaub zwecks Intensivweiterbildung gewährt.
-§ 16
-b) Bestätigung
-Die Anstellungsbehörden müssen von ihren Lehrpersonen verlangen, dass sich
-diese über die absolvierte Intensivweiterbildung mittels einer Bestätigung der
-Leistungsanbieterin oder des Leistungsanbieters ausweisen können.
-
-1
 
 4
 
 411.215
+§ 16
+b) Verfahren *
+Das Departement Bildung, Kultur und Sport entscheidet über die Gewährung des
+Weiterbildungsurlaubs zwecks Intensivweiterbildung im Rahmen der budgetierten
+Ausbildungsplätze und unter Berücksichtigung der Rückmeldungen der Anstellungsbehörden und der Leistungsanbieterin beziehungsweise des -anbieters. Bei der
+Zusammensetzung der Kurse ist auf eine gute Durchmischung der verschiedenen
+Lehrfunktionen zu achten. *
 2
+Kann eine Lehrperson keine Bestätigung der Leistungsanbieterin beziehungsweise
+des -anbieters über den erfolgreichen Abschluss der Intensivweiterbildung vorweisen, gilt bis zum Beweis des Gegenteils, dass sie die Intensivweiterbildung gemäss
+§ 8 nicht beendet hat. *
+3
+Die Kontrolle obliegt den Anstellungsbehörden. Sie meldet dem Departement Bildung, Kultur und Sport festgestellte Unregelmässigkeiten. *
+1
 
-Kann eine Lehrperson keine Bestätigung vorweisen, gilt bis zum Beweis des Gegenteils, dass sie die Intensivweiterbildung im Sinne von § 8 nicht beendet hat.
 § 17
 
 Kostenübernahme bei Weiterbildungen
@@ -235,7 +231,6 @@ sofern es sich um Weiterbildungen handelt, die das Departement Bildung, Kultur
 und Sport mit einer Leistungsanbieterin oder einem Leistungsanbieter vereinbart hat.
 2
 Die Höhe der Kostenbeteiligung des Kantons wird jährlich vom Departement Bildung, Kultur und Sport festgelegt und ergibt sich aus der Ausschreibung des jeweiligen Weiterbildungsangebots.
-
 § 18
 b) ohne Leistungsvereinbarungen
 Lehrpersonen können über die Schulleitung beim Departement Bildung, Kultur
@@ -260,6 +255,9 @@ b)
 sie für die vorgesehenen Einsatzmöglichkeiten der Lehrpersonen (Zusatzqualifizierungen für die Übernahme neuer Aufgaben) notwendig sind.
 1
 
+5
+
+411.215
 2.3. Gemeinsame Weiterbildung
 § 19
 Rahmenbedingungen
@@ -268,10 +266,6 @@ Rahmenbedingungen
 2
 Die Anstellungsbehörde darf für gemeinsame Weiterbildungen höchstens gleich
 viel Unterrichtszeit ausfallen lassen, wie sie in der unterrichtsfreien Zeit im Berufsfeld «Schule» ansetzt. Pro Woche dürfen höchstens vier Halbtage in die Unterrichtszeit fallen. *
-
-5
-
-411.215
 § 20
 Hospitationstage
 1
@@ -297,24 +291,22 @@ Hinsichtlich der Kostenübernahme bei Weiterbildungen sind die §§ 17 und 18
 analog anwendbar.
 § 23
 Spesen
+1
 Spesen, die im Zusammenhang mit Weiterbildungen anfallen, werden vom Kanton
 nicht vergütet.
 
-1
+6
 
+411.215
 4. Weiterbildung von Lehrpersonen an den kantonalen Schulen
 4.1. Allgemeines
 § 24
 Weiterbildungsvorhaben
 1
-Die Schulleitung spricht mit den Lehrpersonen deren konkrete Weiterbildungsvorhaben nach Massgabe der institutionellen und individuellen Bedürfnisse
-ab und schliesst die entsprechenden Vereinbarungen ab.
+Die Schulleitung spricht mit den Lehrpersonen deren konkrete Weiterbildungsvorhaben nach Massgabe der institutionellen und individuellen Bedürfnisse ab und
+schliesst die entsprechenden Vereinbarungen ab.
 2
 …*
-
-6
-
-411.215
 § 25
 Globalbudget; Kompetenzen der Schulleitung
 1
@@ -345,9 +337,11 @@ Vereinbarung über eine Intensivweiterbildung
 Eine Vereinbarung über eine Intensivweiterbildung, die eine Verpflichtungszeit
 gemäss § 5 nach sich zieht, wird zwischen der Lehrperson und der Schulleitung
 abgeschlossen und hat insbesondere das Ziel der Weiterbildung, die Verpflichtungszeit, die Rückerstattungspflicht, den Auszahlungsmodus und die Pflicht zur Berichterstattung zu enthalten.
-
 1
 
+7
+
+411.215
 § 29
 Berichterstattung
 Lehrpersonen, die eine Intensivweiterbildung absolvieren, haben die Pflicht, der
@@ -362,9 +356,6 @@ Controlling
 Die Schulleitungen haben im Rahmen ihrer jährlichen Berichterstattung an das
 Departement Bildung, Kultur und Sport auch über die Weiterbildungen ihrer Lehrpersonen Bericht zu erstatten.
 
-7
-
-411.215
 4.3. Gemeinsame Weiterbildung
 § 31
 Rahmenbedingungen
@@ -374,6 +365,22 @@ dürfen die Schulleitungen höchstens fünf Halbtage pro Schuljahr einsetzen.
 2
 Die Schulleitungen dürfen jedoch für gemeinsame Weiterbildungen höchstens
 gleich viel Unterrichtszeit ausfallen lassen, wie sie für gemeinsame Arbeitszeit ansetzen. Pro Woche dürfen höchstens vier Halbtage in die Unterrichtszeit fallen.
+
+5. Rechtsschutz *
+§ 31a * Anwendbares Recht
+1
+Bei Streitigkeiten im Zusammenhang mit Weiterbildungen gemäss dieser Verordnung gelten die einschlägigen Regelungen des Gesetzes über die Anstellung von
+Lehrpersonen (GAL) vom 17. Dezember 2002 1) zum Rechtsschutz.
+
+1)
+
+8
+
+SAR 411.200
+
+411.215
+
+6. Schlussbestimmung *
 § 32
 Publikation und Inkrafttreten
 1
@@ -387,7 +394,7 @@ WERNLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
-8
+9
 
 411.215
 
@@ -401,6 +408,18 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+16.12.2015
+16.12.2015
+16.12.2015
+16.12.2015
+16.12.2015
+16.12.2015
+16.12.2015
+16.12.2015
+16.12.2015
+16.12.2015
+
+10
 
 Inkrafttreten
 01.08.2011
@@ -411,6 +430,16 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 § 12 Abs. 3
@@ -421,6 +450,16 @@ Titel 2.
 § 19 Abs. 1
 § 19 Abs. 2
 § 24 Abs. 2
+§ 15
+§ 15 Abs. 1
+§ 15 Abs. 1, lit. a)
+§ 16
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 16 Abs. 3
+Titel 5.
+§ 31a
+Titel 6.
 
 Änderung
 aufgehoben
@@ -431,6 +470,16 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2011/3-30
@@ -441,8 +490,16 @@ AGS 2012/7-12
 AGS 2012/7-12
 AGS 2012/7-12
 AGS 2012/7-12
-
-9
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
 
 411.215
 
@@ -452,49 +509,99 @@ Element
 § 6 Abs. 2, lit. b)
 Titel 2.
 § 12 Abs. 3
+§ 15
+§ 15 Abs. 1
+§ 15 Abs. 1, lit. a)
 § 15 Abs. 1, lit. b)
+§ 16
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 16 Abs. 3
 § 19 Abs. 1
 § 19 Abs. 2
 § 24 Abs. 2
-
-10
+Titel 5.
+§ 31a
+Titel 6.
 
 Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
 11.05.2011
+16.12.2015
+16.12.2015
+16.12.2015
+27.06.2012
+16.12.2015
+16.12.2015
+16.12.2015
+16.12.2015
 27.06.2012
 27.06.2012
 27.06.2012
-27.06.2012
+16.12.2015
+16.12.2015
+16.12.2015
 
 Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
 01.08.2011
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 01.08.2013
 01.08.2013
 01.08.2013
-01.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
 
 Änderung
 geändert
 geändert
 geändert
 aufgehoben
+Titel geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2012/7-12
 AGS 2012/7-12
 AGS 2012/7-12
 AGS 2011/3-30
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2012/7-12
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
 AGS 2012/7-12
 AGS 2012/7-12
 AGS 2012/7-12
-AGS 2012/7-12
+AGS 2016/3-16
+AGS 2016/3-16
+AGS 2016/3-16
+
+11
