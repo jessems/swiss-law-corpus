@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "501"
 title: "Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53419/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/53421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10045"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 501
 Gesetz
 über die Gymnasialbildung
 (GymBG)
-vom 12. Februar 2001 (Stand 1. August 2013)
+vom 12. Februar 2001 (Stand 1. August 2016)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 1,
@@ -370,6 +370,19 @@ Nr. 501
 
 7
 
+§ 20a *
+
+Verbot der Unterrichtstätigkeit
+Lehrpersonen und Fachpersonen der schulischen Dienste, denen die persönlichen
+Eigenschaften zur Erfüllung des Bildungs- und Erziehungsauftrags des Gymnasiums
+fehlen, wird die Tätigkeit an Schulen im Kanton Luzern verboten.
+1
+
+2
+
+Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulbehörden oder
+von Amtes wegen.
+
 7 Organisation
 § 21
 
@@ -411,6 +424,15 @@ Das Bildungs- und Kulturdepartement legt die Leistungsaufträge im Bereich des k
 Der Regierungsrat regelt die Leistungsaufträge der Schulen der Gymnasialbildung mit
 privater oder gemischter Trägerschaft in Vereinbarungen mit der Trägerschaft, soweit
 diese staatlich anerkannte Maturitätsdiplome abgeben oder durch den Staat finanziell unterstützt werden.
+3
+
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
+Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
+8
+
+Nr. 501
+
 4
 
 Die Leistungsaufträge berücksichtigen die regionalen und überregionalen Bedürfnisse
@@ -423,15 +445,6 @@ Eine Kantonsschule als pädagogische Organisation ist eine geleitete, pädagogis
 betriebliche Handlungseinheit, die im Wesentlichen die Schulleitung, die Lehrpersonen,
 die Lernenden und das Betriebspersonal umfasst.
 1
-
-3
-
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
-Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-
-8
-
-Nr. 501
 
 2
 
@@ -475,7 +488,11 @@ e.
 berät den Regierungsrat in allen Fragen der Gymnasialbildung.
 1
 
+Nr. 501
+
 § 26a *
+
+9
 
 Zuständige Dienststelle
 Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle
@@ -492,12 +509,6 @@ e.
 sorgt für die Erbringung des kantonalen Weiterbildungsangebots für die Lehrpersonen,
 f.
 berät das Bildungs- und Kulturdepartement in allen Fragen der Gymnasialbildung,
-1
-
-Nr. 501
-
-9
-
 g.
 informiert die Öffentlichkeit über das kantonale Gymnasialangebot,
 h.
@@ -506,6 +517,7 @@ i.
 wählt auf Antrag der Schulkommission eine Schulleitung.
 2
 Sie arbeitet mit den Schulleitungen und den Schulkommissionen zusammen.
+1
 
 § 27
 1
@@ -546,6 +558,15 @@ Jede Kantonsschule hat eine Schulleitung, die für die pädagogische und betrieb
 Leitung, Führung und Entwicklung der Schule im Rahmen der Gesetzgebung, des Leitbilds und des Leistungsauftrags verantwortlich ist.
 1
 
+4
+
+Departementsbezeichnung in den §§ 27, 29 und 39 gemäss Änderung des Organisationsgesetzes
+vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+
+10
+
+Nr. 501
+
 2
 
 Die Schulleitung
@@ -564,15 +585,6 @@ sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstäti
 f.
 ist verantwortlich für die Beurteilung der Lehrpersonen,
 g. * berät die Schulkommission in sämtlichen Belangen der Schule,
-4
-
-Departementsbezeichnung in den §§ 27, 29 und 39 gemäss Änderung des Organisationsgesetzes
-vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-
-10
-
-Nr. 501
-
 h.
 vertritt die Schule gegen aussen,
 i.
@@ -618,6 +630,10 @@ eine angemessene Vertretung in den Trägerschaftsorganen beanspruchen,
 b.
 die Trägerschaft zur Beteiligung an der staatlichen Planung und Weiterentwicklung der Gymnasialbildung verpflichten.
 
+Nr. 501
+
+11
+
 10 Finanzen
 § 33
 
@@ -628,10 +644,6 @@ Die Betriebskosten der Kantonsschulen trägt der Kanton, soweit nicht andere Kos
 2
 
 Die Betriebskosten werden unter Einbezug der Investitionskosten nach einer einheitlichen Betriebsrechnung ermittelt.
-
-Nr. 501
-
-11
 
 § 34
 
@@ -688,19 +700,20 @@ Er kann Beiträge an private Anbieterinnen ausrichten.
 
 Der Regierungsrat regelt das Nähere in einer Verordnung.
 
+12
+
+Nr. 501
+
 11 Disziplinar- und Rechtsmittelbestimmungen
 § 38
 1
-2
 
 Disziplinarbestimmungen
 Der Regierungsrat erlässt eine Disziplinarordnung für die Kantonsschulen.
 
+2
+
 Er kann darin Disziplinarmassnahmen bis zum Ausschluss aus der Kantonsschule vorsehen.
-
-12
-
-Nr. 501
 
 § 39
 
@@ -741,8 +754,19 @@ gelten die bisherigen Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz
 widersprechen.
 1
 
+5
+6
+7
+
+SRL Nr. 40
+SRL Nr. 40
+G XIV 361 (SRL Nr. 400)
+
+Nr. 501
+
 § 42
 
+13
 Inkrafttreten
 
 1
@@ -753,22 +777,16 @@ Das Gesetz unterliegt dem fakultativen Referendum. 8
 
 Der Regierungsrat bestimmt das Inkrafttreten. 9
 
-5
-6
-7
 8
 9
 
-SRL Nr. 40
-SRL Nr. 40
-G XIV 361 (SRL Nr. 400)
 Die Referendumsfrist lief am 18. April 2001 unbenützt ab (K 2001 1031).
 Der Regierungsrat setzte das Gesetz am 19. Juni 2001 auf den 1. August 2001 in Kraft
 (K 2001 1649).
 
-Nr. 501
+14
 
-13
+Nr. 501
 
 Änderungstabelle - nach Paragraf
 Element
@@ -778,6 +796,7 @@ Erlass
 § 7 Abs. 1, a.
 § 7 Abs. 1, b.
 § 7 Abs. 2
+§ 20a
 § 21 Abs. 1
 § 23 Abs. 2
 § 25 Abs. 1, d.
@@ -795,6 +814,7 @@ Beschlussdatum
 06.11.2007
 13.09.2005
 13.09.2005
+14.03.2016
 06.11.2007
 06.11.2007
 06.11.2007
@@ -812,6 +832,7 @@ Inkrafttreten
 20.01.2008
 01.01.2008
 01.01.2008
+01.08.2016
 20.01.2008
 20.01.2008
 20.01.2008
@@ -829,6 +850,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -846,6 +868,7 @@ G 2013 133
 G 2008 3
 G 2005 445
 G 2005 445
+G 2016 73
 G 2008 3
 G 2008 3
 G 2008 3
@@ -856,9 +879,9 @@ G 2008 3
 G 2008 3
 G 2010 188
 
-14
-
 Nr. 501
+
+15
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -877,6 +900,7 @@ Beschlussdatum
 06.11.2007
 10.05.2010
 10.12.2012
+14.03.2016
 
 Inkrafttreten
 01.08.2001
@@ -894,6 +918,7 @@ Inkrafttreten
 20.01.2008
 01.01.2011
 01.08.2013
+01.08.2016
 
 Element
 Erlass
@@ -911,6 +936,7 @@ Erlass
 § 28 Abs. 2, g.
 § 29
 § 3 Abs. 3
+§ 20a
 
 Änderung
 Erstfassung
@@ -928,6 +954,7 @@ eingefügt
 geändert
 aufgehoben
 geändert
+eingefügt
 
 Fundstelle G
 K 2001 367 | G 2001 153
@@ -945,6 +972,7 @@ G 2008 3
 G 2008 3
 G 2010 188
 G 2013 133
+G 2016 73
 
 Nr. 501-A1
 
