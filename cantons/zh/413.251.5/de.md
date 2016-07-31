@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.5"
 title: "Promotionsreglement für die kantonalen Handelsmittelschulen"
 lang: "de"
-version: "2011-08-22"
-source: "https://www.lexfind.ch/tolv/133591/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/133593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23820"
 format: "pdf"
 ---
@@ -38,9 +38,7 @@ wenn sie oder er
 a. in der unmittelbar vorangehenden Zeugnisperiode bereits im Provisorium war
 oder
 b. während ihrer oder seiner ganzen Ausbildung an der Handelsmittelschule einmal im Provisorium war.
-§ 5.3 Die provisorische Promotion wird letztmals am Ende des Letzte
-3. Semesters (2. Klasse) ausgesprochen, die Nichtpromotion letztmals Promotionstermine
-am Ende des 4. Semesters (2. Klasse).
+§ 5.4
 § 6.3 1 Während der ganzen Dauer der Ausbildung an der Han- Repetition
 delsmittelschule kann eine Schülerin oder ein Schüler nur einmal repetieren.
 2 Eine Wiederholung bei Nichtbestehen der Abschlussprüfung zählt
@@ -48,7 +46,7 @@ nicht als Repetition im Sinne von Abs. 1.
 § 7.3 In besonderen Fällen kann der Klassenkonvent zugunsten Besondere Fälle
 der Schülerin oder des Schülers von §§ 3–6 dieser Promotionsbestimmungen abweichen.
 
-1. 10. 11 - 74
+1. 7. 16 - 93
 
 1
 
@@ -78,6 +76,8 @@ Eingefügt durch Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 503;
 ABl 2011, 1929). In Kraft seit 22. August 2011.
 3 Fassung gemäss Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 503;
 ABl 2011, 1929). In Kraft seit 22. August 2011.
+4 Aufgehoben durch Beschluss des Bildungsrates vom 28. September 2015 (OS
+71, 5; ABl 2015-10-09). In Kraft seit 1. August 2016.
 2
 
 2
@@ -117,6 +117,6 @@ an der Handelsmittelschule.
 mittelschule kann ein Schüler nur einmal repetieren. Bei Nichtbestehen der Diplomprüfung ist eine zweite Repetition gestattet; die Aufsichtskommission kann dieses Recht in besonderen Fällen entziehen.
 2 Ein Repetent wird definitiv in die neue Klasse aufgenommen.
 
-1. 10. 11 - 74
+1. 7. 16 - 93
 
 3
