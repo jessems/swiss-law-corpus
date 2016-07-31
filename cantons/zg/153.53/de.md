@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.53"
 title: "Informatikverordnung"
 lang: "de"
-version: "2011-02-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.53/versions/742/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.53/versions/1549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21060"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Informatikverordnung
 
 (ITV)
 
-Vom 29. Juni 2004 (Stand 5. Februar 2011)
+Vom 29. Juni 2004 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -93,15 +93,15 @@ beschliesst:
 
 ###### § 10 Informatik-Basisdienste
 
-<sup>1</sup> Das AIO sorgt für die Planung, die Realisierung, den Betrieb, den Support und die Sicherheit des kantonalen Netzwerks, der Server und Arbeitsplatzeinrichtungen sowie amtsübergreifender Fachanwendungen.
+<sup>1</sup> Das AIO sorgt für die Planung, die Realisierung, den Betrieb, den Support und die Sicherheit des kantonalen Netzwerks, der Server und Arbeitsplatzeinrichtungen, der Anlagen der Telefonie inklusive Endgeräte sowie amtsübergreifender Fachanwendungen. \*
 
-<sup>2</sup> Die Schulen stellen die Basisdienste für die von den Schülerinnen und Schülern benutzten Server und Arbeitsplatzeinrichtungen selber sicher. Das Hochbauamt betreibt die Anlagen der Telefonie. \*
+<sup>2</sup> Die Schulen stellen die Basisdienste für die von den Schülerinnen und Schülern benutzten Server und Arbeitsplatzeinrichtungen selber sicher. \*
 
-<sup>3</sup> Die Zuger Polizei \*
+<sup>3</sup> Die Zuger Polizei stellt den Betrieb ihrer Fachanwendungen und spezifischen Systeme selber sicher. Die Planung und Beschaffung spezifischer Fachanwendungen und Systeme erfolgt in Koordination mit dem AIO gemäss den kantonalen IT-Architekturen und IT-Standards. \*
 
-- a) kann die Basisdienste für ihre Server und Arbeitsplatzeinrichtungen bis zur erfolgten Umsetzung ihrer eigenen Strategischen Informatikplanung 2010–2013 selber sicherstellen;
-- b) regelt gemeinsam mit dem AIO die Übergabe ihrer Server und Arbeitsplatzeinrichtungen an das AIO;
-- c) vereinbart mit dem AIO die Sicherheitsstandards für den Betrieb der Basisdienste.
+- a) \* …
+- b) \* …
+- c) \* …
 
 ###### § 11 Informatik-Zusatzdienste
 
@@ -237,6 +237,12 @@ GS 28, 137
 | 28.09.2010 | 01.01.2011 | § 10 Abs. 3 | eingefügt | GS 30, 597 |
 | 28.09.2010 | 01.01.2011 | § 16a | eingefügt | GS 30, 597 |
 | 01.02.2011 | 05.02.2011 | § 6 Abs. 3 | geändert | GS 31, 47 |
+| 07.06.2016 | 01.08.2016 | § 10 Abs. 1 | geändert | GS 2016/020 |
+| 07.06.2016 | 01.08.2016 | § 10 Abs. 2 | geändert | GS 2016/020 |
+| 07.06.2016 | 01.08.2016 | § 10 Abs. 3 | geändert | GS 2016/020 |
+| 07.06.2016 | 01.08.2016 | § 10 Abs. 3, a) | aufgehoben | GS 2016/020 |
+| 07.06.2016 | 01.08.2016 | § 10 Abs. 3, b) | aufgehoben | GS 2016/020 |
+| 07.06.2016 | 01.08.2016 | § 10 Abs. 3, c) | aufgehoben | GS 2016/020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -247,8 +253,14 @@ GS 28, 137
 | § 5 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | GS 30, 597 |
 | § 5 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | GS 30, 597 |
 | § 6 Abs. 3 | 01.02.2011 | 05.02.2011 | geändert | GS 31, 47 |
+| § 10 Abs. 1 | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
 | § 10 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | GS 30, 597 |
+| § 10 Abs. 2 | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
 | § 10 Abs. 3 | 28.09.2010 | 01.01.2011 | eingefügt | GS 30, 597 |
+| § 10 Abs. 3 | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
+| § 10 Abs. 3, a) | 07.06.2016 | 01.08.2016 | aufgehoben | GS 2016/020 |
+| § 10 Abs. 3, b) | 07.06.2016 | 01.08.2016 | aufgehoben | GS 2016/020 |
+| § 10 Abs. 3, c) | 07.06.2016 | 01.08.2016 | aufgehoben | GS 2016/020 |
 | § 16a | 28.09.2010 | 01.01.2011 | eingefügt | GS 30, 597 |
 
 [^1]: BGS 111.1
