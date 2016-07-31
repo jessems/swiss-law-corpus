@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.411"
 title: "Verordnung zum Gesetz über die Pädagogische Hochschule Zug"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.411/versions/1178/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.411/versions/1537/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21534"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Pädagogische Hochschule Zug
 
 (PHV)
 
-Vom 9. Juli 2013 (Stand 1. August 2013)
+Vom 9. Juli 2013 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Der Leistungsbereich Ausbildung vermittelt die für den Lehrberuf notwendigen pädagogischen, fachlichen, didaktischen und fachdidaktischen Kompetenzen.
 
-<sup>2</sup> Die Pädagogische Hochschule Zug bietet einen Studiengang für Kindergarten / 1. und 2. Primarklasse sowie für die 1. bis 6. Primarklasse an.
+<sup>2</sup> Die Pädagogische Hochschule Zug bietet einen Studiengang für Kindergarten / 1. bis 3. Primarklasse sowie für die 1. bis 6. Primarklasse an. \*
 
 <sup>3</sup> Die Studiengänge weisen stufenspezifische Schwerpunkte auf und umfassen die Bildungsinhalte, welche für die Lehrtätigkeit am Kindergarten und in den Primarklassen erforderlich sind.
 
@@ -223,6 +223,10 @@ beschliesst:
 
 <sup>1</sup> Dienstjahre im Rahmen der Anstellung an der Pädagogischen Hochschule Zentralschweiz Teilschule Zug werden für die Gewährung des Studienurlaubs vollumfänglich angerechnet.
 
+###### § 26a \* Studienabschluss Studiengang für Kindergarten / 1. und 2. Primarklasse
+
+<sup>1</sup> Studierende, die den Studiengang für Kindergarten / 1. und 2. Primarklasse absolvieren, können diesen bis drei Jahre nach dem regulären Abschlusszeitpunkt gemäss bisherigem Recht abschliessen. Über Ausnahmen entscheidet die Hochschulleitung.
+
 ###### § 27 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt am 1. August 2013 in Kraft.
@@ -234,12 +238,16 @@ GS 2013/039
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 09.07.2013 | 01.08.2013 | Erlass | Erstfassung | GS 2013/039 |
+| 01.03.2016 | 01.08.2016 | § 2 Abs. 2 | geändert | GS 2016/009 |
+| 01.03.2016 | 01.08.2016 | § 26a | eingefügt | GS 2016/009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.07.2013 | 01.08.2013 | Erstfassung | GS 2013/039 |
+| § 2 Abs. 2 | 01.03.2016 | 01.08.2016 | geändert | GS 2016/009 |
+| § 26a | 01.03.2016 | 01.08.2016 | eingefügt | GS 2016/009 |
 
 [^1]: BGS 111.1
 [^2]: BGS 154.215
