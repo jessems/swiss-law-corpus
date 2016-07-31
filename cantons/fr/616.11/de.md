@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/23022/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/23026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -414,15 +414,11 @@ Art. 10: Subventionen an die Ehe- und
 Familienberatungsstellen
 Art. 12 Abs. 2: Subventionen für die Aufsicht über
 die Aufnahmeplätze von Pflegekindern
-Gesetz vom 23. Mai 1985 über den Kindergarten, die
-Primarschule
-und
-die
-Orientierungsschule
-(Schulgesetz)
-Art. 108 Abs. 2: Subventionen an die Gemeinden für
-die Kosten des schulpsychologischen, des
-logopädischen und psychomotorischen Dienstes
+Gesetz vom 9. September 2014 über die
+obligatorische Schule (Schulgesetz, SchG)
+Art. 65 Abs. 2: Subventionen an die Gemeinden für
+die Kosten der logopädischen, psychologischen und
+psychomotorischen Dienste
 Gesetz vom 11. April 1991 über den
 Mittelschulunterricht
 Art. 71 Abs. 1: Subventionen an Privatschulen
@@ -441,6 +437,8 @@ Art. 66 Abs. 1: Beiträge des Staates für die
 Verwaltung, den Unterhalt und den Betrieb der
 Infrastrukturen für die betrieblich organisierte
 Weiterbildung
+Art. 67 Abs. 1: Beitrag des Staates für den Erwerb
+und den Bau neuer Infrastrukturen
 
 616.11
 
@@ -457,7 +455,7 @@ A
 FH
 
 A
-
+A
 8
 
 Subventionsreglement
@@ -475,8 +473,6 @@ Subventionsreglement
 
 482.1
 
-Art. 67 Abs. 1: Beitrag des Staates für den Erwerb
-und den Bau neuer Infrastrukturen
 Art. 71 Abs. 1: Beiträge für die überbetrieblichen
 Kurse, die berufliche Weiter- und Fortbildung
 Gesetz vom 14. Februar 2008 über die Stipendien
@@ -512,25 +508,28 @@ Finanzierung der durch Drittpersonen gegründeten
 kulturellen Institutionen
 Gesetz vom 7. November 1991 über den Schutz der
 Kulturgüter
+Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
+Kosten der Erhaltung geschützter Kulturgüter
 
 616.11
+FH
+
+IB
+
+FH
+
+FH
+
+IB
+FH
+
+FH
+
+FH
+
+FH
+
 A
-FH
-
-IB
-
-FH
-
-FH
-
-IB
-FH
-
-FH
-
-FH
-
-FH
 
 9
 
@@ -545,8 +544,6 @@ Subventionsreglement
 
 721.0.1
 
-Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
-Kosten der Erhaltung geschützter Kulturgüter
 Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Restauration geschützter Kulturgüter
 Art. 33 Bst. d: Beteiligung des Staates an der
@@ -587,9 +584,13 @@ und
 Begleitung
 von
 Vernetzungskonzepten
+Art. 42 Abs. 1 Bst. f: Subventionen für von
+Gemeinden
+getroffene
+ökologische
+Ausgleichsmassnahmen
 
 616.11
-A
 FH
 
 A
@@ -604,6 +605,8 @@ FH
 A
 
 A
+
+FH
 
 FH
 
@@ -622,12 +625,6 @@ Subventionsreglement
 
 616.11
 
-Art. 42 Abs. 1 Bst. f: Subventionen für von
-Gemeinden
-getroffene
-ökologische
-Ausgleichsmassnahmen
-FH
 Art. 42 Abs. 1 Bst. g: Subventionen für Naturpärke
 und Parkprojekte
 FH
@@ -686,6 +683,9 @@ an
 Transportunternehmen mit einem Leistungsauftrag
 eines Regionalverbunds
 FH
+Art. 42 Abs. 1: Beiträge an interkantonale
+Tarifverbunde
+FH
 
 11
 
@@ -699,9 +699,8 @@ Subventionsreglement
 821.0.1
 
 822.0.1
+823.1
 
-Art. 42 Abs. 1: Beiträge an interkantonale
-Tarifverbunde
 Art. 43 Abs. 1: Beiträge zur Anschaffung von
 Spezialfahrzeugen für den Behindertentransport
 Gesetz vom 7. September 2011 über belastete
@@ -749,9 +748,10 @@ Weiterbildungsprogramme
 im
 Gesundheitssektor
 …
+Gesetz vom 8. September 2005 über die Hilfe und
+Pflege zu Hause (HPflG)
 
 616.11
-FH
 FH
 
 A
@@ -774,8 +774,6 @@ FH
 
 Subventionsreglement
 
-823.1
-
 831.0.1
 
 834.1.2
@@ -785,8 +783,6 @@ Subventionsreglement
 834.2.2
 835.1
 
-Gesetz vom 8. September 2005 über die Hilfe und
-Pflege zu Hause (HPflG)
 Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
 Hause
 Art. 17: Subventionen für weitere Massnahmen für
@@ -833,7 +829,6 @@ Art. 13 Abs. 1 und 2: Finanzieller Beitrag für
 besondere Betreuung
 
 616.11
-
 A
 FH
 
