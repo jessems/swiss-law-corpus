@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.211"
 title: "Verordnung zum Kulturgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/5389/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/5390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1441"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Kulturgesetz (VKG)
-Vom 4. November 2009 (Stand 1. August 2013)
+Vom 4. November 2009 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10 Abs. 2, 16 Abs. 2, 27 Abs. 3, 43 Abs. 3, 47 Abs. 4 und 55 des
@@ -56,6 +56,7 @@ durch Werk, Tätigkeit oder in anderer Weise mit dem Kulturleben im Kanton
 in besonderer Beziehung stehen.
 § 3
 Förderkriterien
+1
 Die Kulturförderung durch den Kanton erfolgt nach folgenden qualitativen und
 kulturpolitischen Kriterien:
 a)
@@ -77,8 +78,6 @@ angemessene Kulturvermittlung.
 Über Anwendung und Gewichtung der einzelnen Kriterien in den Förderbereichen
 beziehungsweise bei einzelnen Fördermassnahmen entscheiden die zuständigen
 Gremien. Sie können weitere Kriterien ergänzend anwenden.
-1
-
 § 4
 Kriterien zur Feststellung der kantonalen Bedeutung
 1
@@ -132,6 +131,7 @@ Das Aargauer Kuratorium berät und beschliesst gültig mit sechs Mitgliedern. Je
 Mitglied hat eine Stimme. Die Mehrheit der Stimmen entscheidet. Bei Stimmengleichheit gibt die Präsidentin oder der Präsident den Stichentscheid.
 § 6
 b) Entschädigung
+1
 Die Entschädigung der Mitglieder des Aargauer Kuratoriums richtet sich nach den
 Bestimmungen des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen.
 2
@@ -146,8 +146,6 @@ Fr. 5'000.–,
 c)
 Vorsitzende der Fachgruppen
 Fr. 3'000.–.
-1
-
 § 7
 c) Geschäftsstelle
 Zur administrativen Geschäftsführung steht dem Aargauer Kuratorium eine Geschäftsstelle zur Verfügung. Die Geschäftsstelle ist fachlich dem Kuratorium unterstellt und organisatorisch dem Departement BKS angegliedert. Sie wird von einer
@@ -159,17 +157,14 @@ der Geschäftsführerin oder des Geschäftsführers und des übrigen Personals d
 
 § 8
 d) Geschäftsreglement
+1
 Das Aargauer Kuratorium regelt die Einzelheiten zu seiner Organisation, zur Geschäftsstelle und zum Geschäftsablauf in einem Geschäftsreglement. Dieses ist vom
 Regierungsrat zu genehmigen und wird öffentlich zugänglich gemacht.
-
-1
-
 3
 
 495.211
 § 9
 Regierungsrat; Kompetenzdelegation
-1
 Der Regierungsrat delegiert folgende Entscheidkompetenzen an das Departement
 BKS:
 a)
@@ -177,6 +172,7 @@ Fördermassnahmen gemäss § 8 Abs. 2 KG in den Förderbereichen von § 7
 lit. e–g KG,
 b)
 Fördermassnahmen gemäss den §§ 8 Abs. 4 und 11 KG.
+1
 
 3. Kantonale Kultureinrichtungen und Sammlungen
 3.1. Gemeinsame Bestimmung
@@ -207,19 +203,18 @@ Kanton und dem Kunstverein im Aargauer Kunsthaus auf unbestimmte Zeit hinterlegt
 Rechte und Pflichten von Kanton und Kunstverein sind vertraglich geregelt.
 § 12
 Jahresausstellung
+1
 Das Aargauer Kunsthaus führt eine Jahresausstellung durch.
 2
 Eine Jury, bestehend aus Mitgliedern des Aargauer Kuratoriums, Vertreterinnen
 und Vertretern des Kunsthauses sowie Expertinnen und Experten, trifft die Auswahl
 der ausstellenden Künstlerinnen und Künstler.
-1
 
 4
 
 495.211
 § 13
 Findungskommission
-1
 Vor der Anstellung einer neuen Kunsthausdirektorin oder eines neuen Kunsthausdirektors beruft das Departement BKS eine Findungskommission unter dem Vorsitz
 der Leiterin oder des Leiters der Abteilung Kultur ein.
 2
@@ -238,6 +233,7 @@ eine Vertreterin oder ein Vertreter der Stadt Aarau.
 3
 Die Kommission prüft die Bewerbungen und gibt eine Anstellungsempfehlung ab.
 Sie kann dazu unabhängige Fachleute beiziehen.
+1
 
 3.3. Museum Aargau
 § 14
@@ -252,8 +248,8 @@ c)
 Schloss Habsburg,
 d)
 Klosterkirche Königsfelden,
-e)
-Sammlungsdepot in Egliswil.
+e) * Sammlungsdepot in Egliswil,
+f) * Vindonissa-Museum.
 § 15
 
 Kommission Museum Aargau
@@ -269,26 +265,23 @@ Für das Schloss Hallwyl wird eine fünfköpfige Subkommission gebildet, bestehe
 aus den beiden von der Hallwil-Stiftung gestellten und drei vom Regierungsrat bestimmten Mitgliedern der Kommission.
 4
 Kommission und Subkommission konstituieren und organisieren sich selbst.
+
+5
+
+495.211
 § 16
 b) Aufgaben
 Die Kommission Museum Aargau berät als Fachgremium die Museumsleitung bei
 der konzeptionellen Weiterentwicklung und Ergänzung der Sammlung sowie in
 wichtigen Belangen der Ausstellungs- und Vermittlungstätigkeit. Die Kommission
 ist vor Ankäufen, die den Betrag von Fr. 10'000.– übersteigen, anzuhören.
-
-1
-
-5
-
-495.211
 2
-
 Der Subkommission Schloss Hallwyl obliegen die Aufgaben gemäss Schenkungsvertrag über die Abtretung des Schlosses Hallwyl vom 9. März 1994.
+1
 
 3.4. Aargauer Kantonsbibliothek
 § 17
 Koordination der kantonalen Bibliotheken
-1
 Die Kantonsbibliothek koordiniert die Bibliotheken der kantonalen Verwaltung,
 Justiz und Schulen und übt die Fachaufsicht aus.
 2
@@ -296,13 +289,13 @@ Sie betreibt ein Bibliotheksverbundsystem, erstellt Richtlinien für die Zusamme
 3
 Dem Verbund können sich mittels Leistungsvereinbarungen auch nichtkantonale
 Bibliotheken anschliessen.
-§ 18
-Zusammenarbeit bei Archivierung
-Die langfristige Archivierung von gedruckten und elektronischen Publikationen
-kann in Zusammenarbeit mit anderen Institutionen erfolgen.
-
 1
 
+§ 18
+Zusammenarbeit bei Archivierung
+1
+Die langfristige Archivierung von gedruckten und elektronischen Publikationen
+kann in Zusammenarbeit mit anderen Institutionen erfolgen.
 § 19
 
 Bibliothekskommission
@@ -316,6 +309,7 @@ Der Kommission gehören je eine Vertreterin oder ein Vertreter der Abteilung Kul
 Die Kommission konstituiert und organisiert sich selbst.
 § 20
 b) Aufgaben
+1
 Die Bibliothekskommission
 a)
 berät und unterstützt das Departement BKS bei der Förderung und Koordination des allgemeinen öffentlichen Bibliothekswesens im Kanton,
@@ -323,31 +317,28 @@ b)
 steht den allgemeinen öffentlichen Bibliotheken und den kommunalen Schulbibliotheken insbesondere in Fragen der Einrichtung, der Betriebsführung und
 der Aus- und Weiterbildung beratend zur Verfügung.
 
-1
+6
 
+495.211
 § 21
 Bibliothekstag
 Für die Angestellten der allgemeinen öffentlichen Bibliotheken und der kommunalen Schulbibliotheken organisiert das Departement BKS zusammen mit der Bibliothekskommission in der Regel einmal pro Kalenderjahr einen Bibliothekstag.
 
 1
 
-6
-
-495.211
 3.5. Archäologische Sammlung
 § 22
 Zuständigkeit und Ausstellungen
-1
 Für die archäologische Sammlung ist die Kantonsarchäologie zuständig.
 2
 Teile der archäologischen Sammlung sind im Vindonissa-Museum in Brugg, im
 Römermuseum in Augst und in Regionalmuseen ausgestellt.
+1
 
 4. Erhaltung und Pflege der Kulturgüter
 4.1. Einleitung
 § 23
 Begriffe
-1
 Baudenkmäler sind unbewegliche Werke, die aus historischen, künstlerischen oder
 wissenschaftlichen Gründen für die Kultur, das Bewusstsein und das Verständnis
 der Geschichte Bedeutung haben.
@@ -370,9 +361,11 @@ Bestandteil beziehungsweise Zugehör von Baudenkmälern können insbesondere
 sein Altäre, Kanzeln, Orgeln und Glocken, Wandmalereien, Stukkaturen, Täfer, fest
 eingebautes Mobiliar, Fenster, Kunstverglasungen, Türen, Tore, Böden, Treppenanlagen, Öfen, Einfriedungen, Wappen, Schilder.
 4
-Bewegliche Kulturgüter sind insbesondere einzelne Kunst- oder Gebrauchsgegenstände sowie Sammlungen profanen und sakralen Inhalts, die aus historischen, künstlerischen oder wissenschaftlichen Gründen für die Kultur, das Bewusstsein und das
-Verständnis der Geschichte Bedeutung haben. Dazu zählen Mobiliar, Einrichtungen,
-Objekte der bildenden Kunst und des Kunsthandwerks, Geräte, Urkunden, Handschriften und Drucke, Münzen und Siegel.
+Bewegliche Kulturgüter sind insbesondere einzelne Kunst- oder Gebrauchsgegenstände sowie Sammlungen profanen und sakralen Inhalts, die aus historischen,
+künstlerischen oder wissenschaftlichen Gründen für die Kultur, das Bewusstsein und
+das Verständnis der Geschichte Bedeutung haben. Dazu zählen Mobiliar, Einrichtungen, Objekte der bildenden Kunst und des Kunsthandwerks, Geräte, Urkunden,
+Handschriften und Drucke, Münzen und Siegel.
+1
 
 7
 
@@ -400,17 +393,16 @@ aufgehende Bauten und Bauteile aus Mittelalter und Neuzeit,
 h)
 Fundgegenstände insbesondere aus Stein, Metall, Ton, Glas, Knochen, Leder
 oder Holz.
-
 § 24
 Aufgaben von Denkmalpflege und Archäologie
+1
 Denkmalpflege bezweckt die Erforschung, Dokumentation, Erhaltung, Restaurierung und Pflege von Baudenkmälern und beweglichen Kulturgütern sowie den Umgebungsschutz bei Baudenkmälern.
 2
 Archäologie bezweckt die Erforschung, Dokumentation, Erhaltung, Restaurierung,
 Pflege, Ausstellung und in besonderen Fällen die Rekonstruktion von archäologischen Hinterlassenschaften sowie den Umgebungsschutz bei archäologischen Stätten.
-1
-
 § 25
 Kommission für Denkmalpflege und Archäologie
+1
 Der Regierungsrat wählt auf Amtsdauer eine Kommission für Denkmalpflege und
 Archäologie von sieben bis neun Mitgliedern einschliesslich Präsidentin oder Präsident.
 2
@@ -423,9 +415,8 @@ b)
 Aufnahme von beweglichen Kulturgütern in das Verzeichnis des beweglichen
 Kulturerbes und Löschung aus diesem.
 3
-Die kantonale Denkmalpflegerin oder der kantonale Denkmalpfleger, die Kantonsarchäologin oder der Kantonsarchäologe und die Staatsarchivarin oder der Staatsarchivar nehmen an den Sitzungen mit beratender Stimme teil, wenn Geschäfte deren
-Zuständigkeitsbereiche berühren.
-1
+Die kantonale Denkmalpflegerin oder der kantonale Denkmalpfleger, die Kantonsarchäologin oder der Kantonsarchäologe und die Staatsarchivarin oder der
+Staatsarchivar nehmen an den Sitzungen mit beratender Stimme teil, wenn Geschäfte deren Zuständigkeitsbereiche berühren.
 
 8
 
@@ -434,7 +425,6 @@ Zuständigkeitsbereiche berühren.
 4.2.1. Baudenkmäler
 § 26
 Inventar
-1
 Das Inventar der Baudenkmäler umfasst die vom Kanton unter Schutz gestellten
 Baudenkmäler unter Einschluss derer Bestandteile und des Zugehörs. Das Inventar
 kann zusätzlich Angaben zur Begründung der Schutzwürdigkeit, zum Schutzumfang, zu den getroffenen Schutzvorkehrungen und Nutzungsbeschränkungen sowie
@@ -445,8 +435,11 @@ kommunal schutzwürdigen Objekte in fachlicher Hinsicht. Sie stellt die einheitl
 Wertung der Bausubstanz unter Berücksichtigung regionaler und überregionaler
 Gesichtspunkte und die Koordination mit dem Inventar der kantonal geschützten
 Baudenkmäler sicher. Sie kann dazu ein Kurzinventar der Baudenkmäler von kommunaler Bedeutung erstellen.
+1
+
 § 27
 Unterschutzstellung; Verfahren
+1
 Verfahren auf Unterschutzstellung von Baudenkmälern durch den Kanton werden
 vom Departement BKS von Amtes wegen oder auf Gesuch hin eingeleitet. Gesuchsberechtigt sind die Eigentümerschaft des Baudenkmals, der Gemeinderat am Standort des Baudenkmals und Organisationen, die sich auf kantonaler Ebene statutengemäss der Denkmalpflege widmen.
 2
@@ -459,14 +452,12 @@ Die Stellungnahme der Kommission geht zur Vernehmlassung an die Parteien.
 4
 Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege
 (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1).
-1
-
 § 28
 Änderung und Aufhebung des Schutzes
+1
 Änderungen des Schutzes und Aufhebungen der Unterschutzstellung sind im gleichen Verfahren anzuordnen wie Unterschutzstellungen.
 2
 Die Gesuchsberechtigten können jederzeit ein entsprechendes Gesuch stellen.
-1
 
 1)
 
@@ -488,7 +479,6 @@ dessen Lage und der vorgesehenen Baute oder Anlage.
 4.2.2. Archäologische Hinterlassenschaften
 § 30
 Inventar
-1
 Das Inventar der archäologischen Hinterlassenschaften umfasst die
 a)
 geschützten archäologischen Stätten,
@@ -499,6 +489,8 @@ c)
 beweglichen archäologischen Objekte im Eigentum des Kantons.
 2
 Bei den geschützten archäologischen Stätten enthält das Inventar eine Beschreibung der Stätten. Zusätzlich können Angaben zum Schutzumfang, zu den getroffenen Schutzvorkehrungen und Nutzungsbeschränkungen sowie zum Umgebungsschutz gemacht werden.
+1
+
 § 31
 Archäologische Untersuchungen
 1
@@ -514,9 +506,8 @@ besteht.
 Bei archäologischen Untersuchungen durch Dritte sind Eigentum und Urheberrechte an den Untersuchungsergebnissen und Dokumentationen vertraglich zu regeln.
 § 32
 Weitere Bestimmungen
-Die Bestimmungen der §§ 27–29 finden bei den archäologischen Hinterlassenschaften analog Anwendung.
-
 1
+Die Bestimmungen der §§ 27–29 finden bei den archäologischen Hinterlassenschaften analog Anwendung.
 
 10
 
@@ -533,7 +524,8 @@ Kantonsarchäologie oder mit deren Zustimmung aus der Schweiz ausgeführt werden
 Beiträge des Kantons
 a) Voraussetzungen
 1
-Voraussetzungen für die Ausrichtung von Beiträgen des Kantons gemäss § 47 Kulturgesetz sind:
+Voraussetzungen für die Ausrichtung von Beiträgen des Kantons gemäss § 47
+Kulturgesetz sind:
 a)
 Unterschutzstellung durch den Kanton beziehungsweise Eintrag in das Verzeichnis des beweglichen Kulturerbes,
 b)
@@ -542,6 +534,7 @@ c)
 Dokumentation der Arbeiten gemäss Vereinbarung mit der Fachstelle.
 § 35
 b) Bemessung bei Baudenkmälern
+1
 Der Beitrag des Kantons an die Restaurierung und Pflege von kantonal geschützten
 Baudenkmälern berechnet sich nach der Formel: Punktzahl der Bedeutung des Objekts × 5 = Beitrag in Prozent der denkmalpflegerischen Mehrkosten. Vorbehalten
 sind die Absätze 5–7.
@@ -562,19 +555,19 @@ Bei Planungen, Erforschung und Dokumentation sowie beim Erwerb von Baudenkmäler
 7
 Bei Unterhaltsarbeiten einfacher Art können Beiträge bis zu einem Betrag von
 Fr. 3'000.– pauschalisiert werden.
-1
 
 11
 
 495.211
 § 36
 c) Bemessung bei archäologischen Hinterlassenschaften
-1
 Der Beitrag des Kantons an die fachgerecht dokumentierte Restaurierung von archäologischen Hinterlassenschaften, die am Fundort belassen werden, beträgt 50 %
 der ausgewiesenen Kosten.
 2
 Bei Neuausgrabungen können die Kosten für Erstrestaurierungen bis zu 100 %
 vom Kanton übernommen werden.
+1
+
 § 37
 d) Bemessung bei beweglichem Kulturerbe
 1
@@ -583,10 +576,8 @@ Kosten, wobei die finanziellen Verhältnisse der Eigentümerschaft berücksichti
 werden.
 § 38
 e) Ausnahmen
-In Härtefällen und Notsituationen kann über die in den §§ 35–37 festgelegten Beitragsansätze hinausgegangen werden.
-
 1
-
+In Härtefällen und Notsituationen kann über die in den §§ 35–37 festgelegten Beitragsansätze hinausgegangen werden.
 § 39
 Zusprechung und Auszahlung
 Das Departement BKS ist im Rahmen der beschlossenen Verpflichtungskredite
@@ -605,9 +596,9 @@ Bei grösseren Vorhaben können die Beiträge auf mehrere Jahre verteilt zugespr
 4.4. Weitere Bestimmung
 § 40
 Anmerkung im Nutzungsplan
-1
 Die Gemeinden nehmen die archäologischen Stätten und die vom Kanton unter
 Schutz gestellten Baudenkmäler als Informationsinhalt in den kommunalen Nutzungsplan auf.
+1
 
 12
 
@@ -634,37 +625,57 @@ DR. GRÜNENFELDER
 Änderungstabelle - Nach Beschluss
 Beschluss
 05.12.2012
+09.12.2015
+09.12.2015
 
 14
 
 Inkrafttreten
 01.08.2013
+01.08.2016
+01.08.2016
 
 Element
 § 39 Abs. 1
+§ 14 Abs. 1, lit. e)
+§ 14 Abs. 1, lit. f)
 
 Änderung
 geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2013/1-17
+AGS 2016/3-13
+AGS 2016/3-13
 
 495.211
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 14 Abs. 1, lit. e)
+§ 14 Abs. 1, lit. f)
 § 39 Abs. 1
 
 Beschluss
+09.12.2015
+09.12.2015
 05.12.2012
 
 Inkrafttreten
+01.08.2016
+01.08.2016
 01.08.2013
 
 Änderung
 geändert
+eingefügt
+geändert
 
 AGS Fundstelle
+AGS 2016/3-13
+AGS 2016/3-13
 AGS 2013/1-17
 
 15
