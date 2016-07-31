@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.41"
 title: "Verordnung für die Musikschule"
 lang: "de"
-version: "2014-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.41/versions/1588/show_as_json"
+version: "2016-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.41/versions/3733/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2070"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>für die Musikschule
 
-Vom 13.05.2003 (Stand 01.08.2014)
+Vom 13.05.2003 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
 beschliesst:
 
@@ -70,7 +70,7 @@ beschliesst:
 
 <sup>2</sup> Musikschülerinnen und Musikschüler können im Rahmen des interkommunalen Austauschs einer anderen als der für den Wohnort zuständigen Musikschule zugewiesen werden..
 
-<sup>3</sup> Die entsprechende Kostenabgeltung zwischen den beteiligten Musikschulen errechnet sich aus dem Durchschnitt der Vollkostenrechnung aller Musikschulen und wird jährlich überprüft. Sie wird mindestens alle 4 Jahre nach Rücksprache mit den Gemeinden von der Fachstelle Musikschulen des Amtes für Volksschulen überprüft und gegebenenfalls angepasst. \*
+<sup>3</sup> Die entsprechende Kostenabgeltung zwischen den beteiligten Musikschulen errechnet sich aus dem Durchschnitt der Vollkostenrechnung aller Musikschulen und wird jährlich überprüft. Sie wird mindestens alle 4 Jahre nach Rücksprache mit den Gemeinden von der Fachstelle Musikschulen des Amts für Volksschulen überprüft und gegebenenfalls angepasst. \*
 
 ###### § 7 Unterrichtszeiten
 
@@ -93,7 +93,7 @@ beschliesst:
 - c. die Beiträge der Erziehungsberechtigten bzw. der volljährigen Musikschülerinnen und Musikschüler an den Musikunterricht;
 - d. die von den Erziehungsberechtigten bzw. den volljährigen Musikschülerinnen und Musikschülern einzuhaltenden An-, Ab- und Ummeldetermine.
 
-<sup>2</sup> Die Schulleitung informiert die Schulen in ihrem Einzugsgebiets über ihr Angebot.
+<sup>2</sup> Die Schulleitung informiert die Schulen in ihrem Einzugsgebiet über ihr Angebot.
 
 ###### § 9 Zuteilung der Musikschülerinnen und Musikschüler
 
@@ -120,7 +120,7 @@ beschliesst:
 - g. den Sologesang;
 - h. Ensemble-, Chor- und Orchesterunterricht.
 
-<sup>2</sup> Die Gemeinden haben an ihren Musikschulen aus dem Unterrichtsangebot gemäss Absatz 1 mindestens 15 Instrumente, Sologesang sowie Chor- und Ensembleunterricht anzubieten. \*
+<sup>2</sup> Die Gemeinden haben an ihren Musikschulen aus dem Unterrichtsangebot gemäss Abs. 1 mindestens 15 Instrumente, Sologesang sowie Chor- und Ensembleunterricht anzubieten. \*
 
 <sup>3</sup> Der von der Musikschule des Wohnorts nicht angebotene Unterricht kann an einer anderen Musikschule im Kanton oder an der Musikakademie Basel besucht werden.
 
@@ -147,7 +147,7 @@ beschliesst:
 - i. das Vorgehen in Konfliktfällen;
 - j. die Aufnahmebestimmungen;
 - k. den Einsatz der finanziellen Mittel;
-- l. die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und der Gleichstellung der Geschlechter.
+- l. die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und der Gleichstellung der Geschlechter;
 - m. \* das Konzept zur Förderung von besonders begabten Musikschülerinnen und Musikschülern.
 
 ## 5.2 Interne Evaluation
@@ -169,11 +169,11 @@ beschliesst:
 
 <sup>1</sup> Die Musikschülerinnen und Musikschüler, Erziehungsberechtigten, das nichtunterrichtende Schulpersonal, die Behörden und die abnehmenden Schulen und Institutionen werden in angemessener Form in die interne Evaluation einbezogen.
 
-<sup>2</sup> Die Schulleitung führt die interne Evaluation im Auftrag des Schulrates durch.
+<sup>2</sup> Die Schulleitung führt die interne Evaluation im Auftrag des Schulrats durch.
 
 <sup>3</sup> Das System der internen Evaluation wird im Rahmen des Schulprogramms durch die Schulleitung in Zusammenarbeit mit dem Musiklehrerinnen- und Musiklehrerkonvent festgelegt.
 
-<sup>4</sup> Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
+<sup>4</sup> Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
 
 ## 5.3 Externe Evaluation
 
@@ -208,7 +208,7 @@ beschliesst:
 
 <sup>3</sup> Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der externen Evaluation fest.
 
-<sup>4</sup> Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und des Amtes für Volksschulen einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein Weisungsrecht gegenüber der Musikschule.
+<sup>4</sup> Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und des Amts für Volksschulen einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein Weisungsrecht gegenüber der Musikschule.
 
 # 6 Schulbeteiligte
 
@@ -254,10 +254,10 @@ beschliesst:
 
 <sup>1</sup> Der Musiklehrerinnen- und Musiklehrerkonvent hat insbesondere folgende Aufgaben:
 
-- a. er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
-- b. er arbeitet unter der Federführung der Schulleitung das Schulprogramm und schulinterne Erlasse aus;
-- c. er wählt die Vertretung der Musiklehrerinnen und Musiklehrer im Schulrat;
-- d. er nimmt zu wichtigen Fragen der Musikschule Stellung.
+- a. Er nimmt zuhanden des Schulrats Stellung zur Organisation der Schulleitung.
+- b. Er arbeitet unter der Federführung der Schulleitung das Schulprogramm und schulinterne Erlasse aus.
+- c. Er wählt die Vertretung der Musiklehrerinnen und Musiklehrer im Schulrat.
+- d. Er nimmt zu wichtigen Fragen der Musikschule Stellung.
 
 ###### § 26 Geschäftsordnung des Musiklehrerinnen- und Musiklehrerkonvents
 
@@ -279,13 +279,13 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitungen haben folgenden Auftrag:
 
-- a. \* sie sind für die pädagogischen, künstlerischen, personellen, organisatorischen und administrativen Belange ihrer Musikschulen zuständig;
-- b. sie beteiligen die Musiklehrerinnen und Musiklehrer an wichtigen Entscheidungsprozessen ihrer Musikschulen;
-- c. sie sorgen für eine altersgemässe Mitwirkung der Musikschülerinnen und Musikschüler an wichtigen Entscheidungsprozessen ihrer Musikschulen;
-- d. sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Musikschulen;
-- e. sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden zusammen.
+- a. \* Sie sind für die pädagogischen, künstlerischen, personellen, organisatorischen und administrativen Belange ihrer Musikschulen zuständig.
+- b. Sie beteiligen die Musiklehrerinnen und Musiklehrer an wichtigen Entscheidungsprozessen ihrer Musikschulen.
+- c. Sie sorgen für eine altersgemässe Mitwirkung der Musikschülerinnen und Musikschüler an wichtigen Entscheidungsprozessen ihrer Musikschulen.
+- d. Sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Musikschulen.
+- e. Sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden zusammen.
 
-<sup>2</sup> Die Schulleitungen sind gegenüber den Musiklehrerinnen und Musiklehrern und dem nichtunterrichtenden Schulpersonal in personellen, organisatorischen und administrativen Fragen weisungsbefugt.
+<sup>2</sup> Die Schulleitungen sind gegenüber den Musiklehrerinnen und Musiklehrern und dem nicht unterrichtenden Schulpersonal in personellen, organisatorischen und administrativen Fragen weisungsbefugt.
 
 <sup>3</sup> Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Musikschulen auskunftspflichtig.
 
@@ -295,7 +295,7 @@ beschliesst:
 
 <sup>2</sup> Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz (Rektor/Rektorin). Co-Vorsitzende sind möglich.
 
-<sup>3</sup> Der Musiklehrerinnen- und Musiklehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
+<sup>3</sup> … \*
 
 <sup>4</sup> Im Übrigen konstituiert sich die Schulleitung selbst.
 
@@ -303,24 +303,24 @@ beschliesst:
 
 <sup>1</sup> Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
 
-- a. \* sie teilt den Musiklehrerinnen und Musiklehrern die Schülerinnen und Schüler, Pensen und Räume zu;
-- b. sie genehmigt die Stundenpläne;
-- c. sie besucht die Musiklehrerinnen und Musiklehrer im Unterricht;
-- d. sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die Personalakten;
-- e. sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
-- f. sie arbeitet zusammen mit dem Musiklehrerinnen- und Musiklehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
-- g. sie führt im Auftrag des Schulrates die interne Evaluation der Musikschule durch;
-- h. sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um;
-- i. sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei;
-- j. sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht;
-- k. sie berät die Musikschülerinnen und Musikschüler sowie die Erziehungsberechtigten in Schulfragen;
-- l. sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von Musikschülerinnen und Musikschülern mit Beeinträchtigungen und Behinderungen;
-- m. sie kann Musikschülerinnen und Musikschüler bei ausserordentlichen Ereignissen und Anlässen beurlauben;
-- n. sie sorgt in Absprache mit dem Musiklehrerinnen- und Musiklehrerkonvent für eine einheitliche Beurlaubungspraxis für Musikschülerinnen und Musikschüler innerhalb der Musikschule und spricht diese mit anderen Schulen im Einzugsgebiet ab;
-- o. sie sorgt in Absprache mit dem Musiklehrerinnen- und Musiklehrerkonvent für eine einheitliche Disziplinarpraxis gegenüber Musikschülerinnen und Musikschülern;
-- p. sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Musikschule und führt die Budgetkontrolle;
-- q. sie leitet das Sekretariat der Musikschule;
-- r. sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer Busse gegenüber den Erziehungsberechtigten.
+- a. \* Sie teilt den Musiklehrerinnen und Musiklehrern die Schülerinnen und Schüler, Pensen und Räume zu.
+- b. Sie genehmigt die Stundenpläne.
+- c. Sie besucht die Musiklehrerinnen und Musiklehrer im Unterricht.
+- d. Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die Personalakten.
+- e. Sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf.
+- f. Sie arbeitet zusammen mit dem Musiklehrerinnen- und Musiklehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung.
+- g. Sie führt im Auftrag des Schulrats die interne Evaluation der Musikschule durch.
+- h. Sie setzt im Auftrag des Schulrats die Ergebnisse der internen und externen Evaluation um.
+- i. Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei.
+- j. Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
+- k. Sie berät die Musikschülerinnen und Musikschüler sowie die Erziehungsberechtigten in Schulfragen.
+- l. Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von Musikschülerinnen und Musikschülern mit Beeinträchtigungen und Behinderungen.
+- m. Sie kann Musikschülerinnen und Musikschüler bei ausserordentlichen Ereignissen und Anlässen beurlauben.
+- n. Sie sorgt in Absprache mit dem Musiklehrerinnen- und Musiklehrerkonvent für eine einheitliche Beurlaubungspraxis für Musikschülerinnen und Musikschüler innerhalb der Musikschule und spricht diese mit anderen Schulen im Einzugsgebiet ab.
+- o. Sie sorgt in Absprache mit dem Musiklehrerinnen- und Musiklehrerkonvent für eine einheitliche Disziplinarpraxis gegenüber Musikschülerinnen und Musikschülern.
+- p. Sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Musikschule und führt die Budgetkontrolle.
+- q. Sie leitet das Sekretariat der Musikschule.
+- r. Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer Busse gegenüber den Erziehungsberechtigten.
 
 <sup>2</sup> Der Aufgabenkatalog kann nach den Bedürfnissen der Musikschulen ergänzt werden.
 
@@ -330,17 +330,17 @@ beschliesst:
 
 <sup>2</sup> Sie dient der Zusammenarbeit und der Orientierung der Schulleitungen zu geplanten und laufenden Aktivitäten und hat folgende Aufgaben: \*
 
-- a. sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die Musikschule betreffenden Erlassen Stellung;
-- b. sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung;
-- c. sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss der Schulleitungskonferenzen im Amt für Volksschulen genehmigt wird, wobei mindestens 4 Konferenzen im Jahr vorgesehen sind.
+- a. Sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die Musikschule betreffenden Erlassen Stellung.
+- b. Sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung.
+- c. Sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss der Schulleitungskonferenzen im Amt für Volksschulen genehmigt wird, wobei mindestens 4 Konferenzen im Jahr vorgesehen sind.
 
-<sup>3</sup> Eine Vertretung des Amtes für Volksschulen nimmt an den Konferenzen teil. \*
+<sup>3</sup> Eine Vertretung des Amts für Volksschulen nimmt an den Konferenzen teil. \*
 
 <sup>4</sup> Der Konferenzvorstand hat folgende Aufgaben: \*
 
-- a. er orientiert die Schulleitungen über geplante und laufende Aktivitäten und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei der operativen Unsetzung des Bildungsauftrags;
-- b. er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder;
-- c. er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
+- a. Er orientiert die Schulleitungen über geplante und laufende Aktivitäten und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei der operativen Umsetzung des Bildungsauftrags.
+- b. Er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder.
+- c. Er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zulasten des Kantons zu.
 
 ## 7.2 Schulrat
 
@@ -348,18 +348,18 @@ beschliesst:
 
 <sup>1</sup> Der Schulrat hat insbesondere folgende Aufgaben:
 
-- a. \* er verabschiedet das Budget und die Abrechnung der Musikschule zuhanden des Gemeinderates, bzw. der Delegiertenversammlung des Zweckverbandes.
-- b. er legt auf Antrag der Schulleitung deren Organisation fest;
-- c. er schlägt den zuständigen Behörden der Trägergemeinden die Höhe der Beiträge von Erziehungsberechtigten bzw. von volljährigen Musikschülerinnen und Musikschülern an den Musikunterricht vor;
-- d. \* er unterstützt die Lehrpersonen in ihrem Auftrag.
+- a. \* Er verabschiedet das Budget und die Abrechnung der Musikschule zuhanden des Gemeinderats bzw. der Delegiertenversammlung des Zweckverbands.
+- b. Er legt auf Antrag der Schulleitung deren Organisation fest.
+- c. Er schlägt den zuständigen Behörden der Trägergemeinden die Höhe der Beiträge von Erziehungsberechtigten bzw. von volljährigen Musikschülerinnen und Musikschülern an den Musikunterricht vor.
+- d. \* Er unterstützt die Lehrpersonen in ihrem Auftrag.
 
 ###### § 32 Vertretung der Musiklehrerinnen und Musiklehrer
 
-<sup>1</sup> Die Vertretung des Musiklehrerinnen- und Musiklehrerkonvents im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist möglich.
+<sup>1</sup> Die Vertretung des Musiklehrerinnen- und Musiklehrerkonvents im Schulrat besteht aus 1–2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist möglich.
 
 ###### § 33 Unterrichtsbesuche
 
-<sup>1</sup> Die Mitglieder des Schulrates können bei Musiklehrerinnen und Musiklehrern ihrer Musikschule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
+<sup>1</sup> Die Mitglieder des Schulrats können bei Musiklehrerinnen und Musiklehrern ihrer Musikschule nach vorheriger Absprache Unterrichtsbesuche durchführen.
 
 <sup>2</sup> Sie verschaffen sich dabei einen Einblick in die Arbeit der Musikschule und ihrer Musiklehrerinnen und Musiklehrer.
 
@@ -374,9 +374,9 @@ beschliesst:
 - a. die Koordination und Beratung zu musikschulübergreifenden Themen;
 - b. die Beteiligung an musikschulübergreifenden Projekten;
 - c. die Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen;
-- d. die Beurteilungen der Musikschulleitungen im Unterricht zuhanden des Schulrates;
+- d. die Beurteilungen der Musikschulleitungen im Unterricht zuhanden des Schulrats;
 - e. das Führen von jährlichen Betriebsgesprächen mit den Musikschulleitungen;
-- f. die Koordination des Faches Musik an den Volksschulen sowie die Förderung der Zusammenarbeit der Musikschulen mit den Volksschulen;
+- f. die Koordination des Fachs Musik an den Volksschulen sowie die Förderung der Zusammenarbeit der Musikschulen mit den Volksschulen;
 - g. die Sicherstellung und Begleitung von Prozess-, Themen- und Betriebsevaluationen.
 
 # 8 Disziplinarwesen
@@ -398,7 +398,7 @@ beschliesst:
 - b. Androhung des Ausschlusses aus der Musikschule;
 - c. Ausschluss aus der Musikschule.
 
-<sup>2</sup> Vor Disziplinarmassnahmen gemäss Absatz 1 Buchstaben b und c werden die Erziehungsberechtigten bzw. die volljährigen Musikschülerinnen und Musikschüler angehört. Der Entscheid wird ihnen schriftlich mit einer Rechtsmittelbelehrung eröffnet.
+<sup>2</sup> Vor Disziplinarmassnahmen gemäss Abs. 1 Bst. b und c werden die Erziehungsberechtigten bzw. die volljährigen Musikschülerinnen und Musikschüler angehört. Der Entscheid wird ihnen schriftlich mit einer Rechtsmittelbelehrung eröffnet.
 
 # 9 Schlussbestimmungen
 
@@ -406,11 +406,11 @@ beschliesst:
 
 <sup>1</sup> Mit dieser Verordnung werden aufgehoben:
 
-- a. Verordnung vom 2. Mai 1990[^2] über die Kommission für Musikerziehung;
-- b. Richtlinien vom 26. Mai 1964[^3] für die Beitragsleistung an Jugendmusikschulen;
-- c. Verordnung vom 10. April 1973[^4] über Staatsbeiträge an Jugendmusikschulen;
-- d. Verordnung vom 10. April 1973[^5] über die Dienstverhältnisse in den Jugendmusikschulen;
-- e. Richtlinien vom 25. September 1973[^6] über die Anstellungsverhältnisse der Jugendmusik-Schulleiter.
+- a. Verordnung über die Kommission für Musikerziehung vom 2. Mai 1990[^2];
+- b. Richtlinien für die Beitragsleistung an Jugendmusikschulen vom 26. Mai 1964[^3];
+- c. Verordnung über Staatsbeiträge an Jugendmusikschulen vom 10. April 1973[^4];
+- d. Verordnung über die Dienstverhältnisse in den Jugendmusikschulen vom 10. April 1973[^5];
+- e. Richtlinien über die Anstellungsverhältnisse der Jugendmusik-Schulleiter vom 25. September 1973[^6].
 
 ###### § 38 Inkrafttreten
 
@@ -439,6 +439,7 @@ GS 34.1037
 | 08.07.2014 | 01.08.2014 | § 30 Abs. 4 | geändert | wg. GS 2014.073 |
 | 08.07.2014 | 01.08.2014 | Titel 7.3 | geändert | wg. GS 2014.073 |
 | 08.07.2014 | 01.08.2014 | § 34 | totalrevidiert | wg. GS 2014.073 |
+| 23.08.2016 | 01.08.2016 | § 28 Abs. 3 | aufgehoben | GS 2016.036 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -453,6 +454,7 @@ GS 34.1037
 | § 21 Abs. 2 | 10.01.2006 | 01.08.2006 | geändert | GS 35.866 |
 | § 24 Abs. 2 | 10.01.2006 | 01.08.2006 | geändert | GS 35.866 |
 | § 27 Abs. 1, Bst. a. | 10.01.2006 | 01.08.2006 | geändert | GS 35.866 |
+| § 28 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
 | § 29 Abs. 1, Bst. a. | 10.01.2006 | 01.08.2006 | geändert | GS 35.866 |
 | § 30 Abs. 2 | 08.07.2014 | 01.08.2014 | geändert | wg. GS 2014.073 |
 | § 30 Abs. 3 | 08.07.2014 | 01.08.2014 | geändert | wg. GS 2014.073 |
@@ -462,7 +464,7 @@ GS 34.1037
 | Titel 7.3 | 08.07.2014 | 01.08.2014 | geändert | wg. GS 2014.073 |
 | § 34 | 08.07.2014 | 01.08.2014 | totalrevidiert | wg. GS 2014.073 |
 
-[^1]: GS 29.276, SGS 100
+[^1]: SGS 100
 [^2]: GS 30.290, SGS 146.93
 [^3]: GS 22.658, SGS 366.11
 [^4]: GS 25.84, SGS 366.12
