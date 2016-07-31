@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.11"
 title: "Gesetz über die kantonalen Schulen"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.11/versions/1294/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.11/versions/1511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20879"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die kantonalen Schulen
 
-Vom 27. September 1990 (Stand 1. Oktober 2013)
+Vom 27. September 1990 (Stand 1. August 2016)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -77,7 +77,12 @@ beschliesst:
 
 ###### § 6 Unterrichtszeit
 
-<sup>1</sup> Der Samstag und für die Schüler der ersten zwei Jahreskurse des Gymnasiums der Mittwochnachmittag sind schulfrei; die Direktion für Bildung und Kultur kann in besonderen Fällen Ausnahmen bewilligen. \*
+<sup>1</sup> Schulfrei sind: \*
+
+- a) \* der Samstag;
+- b) \* für die Schüler der ersten zwei Jahreskurse des 6-jährigen Gymnasiums zusätzlich der Mittwochnachmittag.
+
+Die Direktion für Bildung und Kultur kann in besonderen Fällen Ausnahmen bewilligen.
 
 <sup>2</sup> Die Direktion für Bildung und Kultur ist berechtigt, für besondere Veranstaltungen, Feiertage und schulinterne Weiterbildungsveranstaltungen maximal acht schul- oder unterrichtsfreie Halbtage anzuordnen. \*
 
@@ -187,7 +192,7 @@ beschliesst:
 
 <sup>1</sup> Das 6-jährige Gymnasium schliesst an die 6. Primarklasse an. \*
 
-<sup>2</sup> Der Übertritt von der Sekundarschule ans 6-jährige Gymnasium wird durch einen Übergangskurs ermöglicht. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Das 4-jährige Gymnasium schliesst an die 2. Klasse der Sekundarschule an. Der Eintritt aus der 3. Sekundarklasse ist möglich. \*
 
@@ -201,13 +206,13 @@ beschliesst:
 
 <sup>2</sup> Sie befähigt die Schüler, in Unternehmungen oder in der Verwaltung eine qualifizierte kaufmännische Tätigkeit auszuüben.
 
-<sup>3</sup> Sie schafft zudem die schulischen Grundlagen für den prüfungsfreien Eintritt in eine höhere Wirtschafts- und Verwaltungsschule bzw. Fachhochschule.
+<sup>3</sup> Sie schafft zudem die schulischen Grundlagen für den prüfungsfreien Eintritt in eine an die Wirtschaftsmittelschule anschliessende Schule. \*
 
 ###### § 21 Organisation
 
 <sup>1</sup> Die Wirtschaftsmittelschule schliesst an die dritte Sekundarklasse an und dauert drei oder vier Jahre. \*
 
-<sup>2</sup> Sie schliesst nach der dreijährigen Ausbildung mit dem eidgenössischen Fähigkeitsausweis gemäss Bundesamt für Berufsbildung und Technologie (BBT) oder nach der vierjährigen Ausbildung mit der kaufmännischen Berufsmaturität ab. \*
+<sup>2</sup> Sie schliesst mit eidgenössisch anerkannten Diplomen ab. \*
 
 <sup>3</sup> … \*
 
@@ -321,6 +326,12 @@ GS 23, 727
 | 23.05.2013 | 01.08.2013 | § 28 | aufgehoben | GS 2013/046 |
 | 23.05.2013 | 01.08.2013 | § 29 | aufgehoben | GS 2013/046 |
 | 23.05.2013 | 01.10.2013 | § 31 Abs. 1 | geändert | GS 2013/052 |
+| 02.04.2015 | 01.08.2016 | § 6 Abs. 1 | geändert | GS 2015/065 |
+| 02.04.2015 | 01.08.2016 | § 6 Abs. 1, a) | eingefügt | GS 2015/065 |
+| 02.04.2015 | 01.08.2016 | § 6 Abs. 1, b) | eingefügt | GS 2015/065 |
+| 02.04.2015 | 01.08.2016 | § 18 Abs. 2 | aufgehoben | GS 2015/065 |
+| 02.04.2015 | 01.08.2016 | § 20 Abs. 3 | geändert | GS 2015/065 |
+| 02.04.2015 | 01.08.2016 | § 21 Abs. 2 | geändert | GS 2015/065 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -338,6 +349,9 @@ GS 23, 727
 | § 4 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 269 |
 | § 5 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 269 |
 | § 6 Abs. 1 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
+| § 6 Abs. 1 | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
+| § 6 Abs. 1, a) | 02.04.2015 | 01.08.2016 | eingefügt | GS 2015/065 |
+| § 6 Abs. 1, b) | 02.04.2015 | 01.08.2016 | eingefügt | GS 2015/065 |
 | § 6 Abs. 2 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 7 Abs. 2 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 7 Abs. 3 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
@@ -354,11 +368,14 @@ GS 23, 727
 | § 17 Abs. 1 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 18 Abs. 1 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 18 Abs. 2 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
+| § 18 Abs. 2 | 02.04.2015 | 01.08.2016 | aufgehoben | GS 2015/065 |
 | § 18 Abs. 3 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 19 | 03.05.2007 | 01.08.2007 | aufgehoben | GS 29, 269 |
 | § 20 | 31.10.1996 | 01.08.1997 | totalrevidiert | GS 25, 481 |
+| § 20 Abs. 3 | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
 | § 21 Abs. 1 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 21 Abs. 2 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
+| § 21 Abs. 2 | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
 | § 21 Abs. 3 | 03.05.2007 | 01.08.2007 | aufgehoben | GS 29, 269 |
 | § 22 | 03.05.2007 | 01.08.2007 | aufgehoben | GS 29, 269 |
 | § 23 | 03.05.2007 | 01.08.2007 | aufgehoben | GS 29, 269 |
