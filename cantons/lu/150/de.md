@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "150"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/56836/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/56838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10760"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 150
 Gemeindegesetz
 (GG)
-vom 4. Mai 2004 (Stand 1. Juli 2014)
+vom 4. Mai 2004 (Stand 1. August 2016)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 1, *
@@ -188,8 +188,7 @@ a.
 Wahl
 1.
 des Gemeinderates,
-2.
-der Schulpflege, soweit die Wahl nicht gemäss § 22 Absatz 3 dem Gemeinderat übertragen ist,
+2. * der Bildungskommission, soweit die Wahl nicht gemäss § 21 dem Gemeinderat übertragen ist,
 3.
 des Rechnungsprüfungsorgans und der allfälligen Controlling-Kommission,
 4.
@@ -399,17 +398,15 @@ Der Jahresbericht gibt Auskunft über die Geschäftstätigkeit des Gemeinderates
 Berichtsperiode. Der Gemeinderat informiert, ob und wie weit die gesetzten Ziele erreicht wurden. Er begründet Abweichungen gegenüber der Planung, weist auf veränderte
 Verhältnisse hin und schlägt die erforderlichen Massnahmen vor.
 
-2.4 Schulpflege
+2.4 Bildungskommission *
 § 21
 
-Aufgaben, Mitgliederzahl
-Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach den
-Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999 3.
+Wahl, Aufgaben, Mitgliederzahl *
+Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Wahl, die Mitgliederzahl
+und die Befugnisse der Bildungskommission gemäss den Bestimmungen des Gesetzes
+über die Volksschulbildung vom 22. März 19993. *
 1
 
-2
-
-Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Mitgliederzahl der Schulpflege.
 3
 
 SRL Nr. 400a
@@ -418,21 +415,19 @@ SRL Nr. 400a
 
 Nr. 150
 
-§ 22
-
-Wahl
-Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre und im gleichen Jahr wie den Gemeinderat. Die neu
-gewählte Schulpflege tritt ihr Amt am 1. August nach der Wahl an.
-1
-
 2
 
-Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege
-von Amtes wegen an.
+Wählen die Stimmberechtigten die Bildungskommission, erfolgt diese Wahl nach den
+Bestimmungen des Stimmrechtsgesetzes 4 alle vier Jahre im gleichen Jahr wie die Wahl
+des Gemeinderates. Die neu gewählte Bildungskommission tritt ihr Amt am 1. August
+nach der Wahl an. *
 3
 
-Die Stimmberechtigten können die Wahl der Schulpflege in der Gemeindeordnung
-dem Gemeinderat übertragen.
+Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Bildungskommission von Amtes wegen an. *
+
+§ 22 *
+
+…
 
 2.5 Kontroll- und Steuerungsinstanzen
 2.5.1 Rechnungsprüfungsorgan
@@ -449,7 +444,7 @@ Die Rechnungskommission amtet als Kollegialbehörde. Sie kann einzelne Prüfungs
 des Gemeinderates, Dritten übertragen.
 3
 
-Beauftragen die Stimmberechtigten eine externe Revisionsstelle mit der Rechnungsprüfung, gelten für diese sinngemäss die Bestimmungen des schweizerischen Obligationenrechts4 über die Aktiengesellschaft.
+Beauftragen die Stimmberechtigten eine externe Revisionsstelle mit der Rechnungsprüfung, gelten für diese sinngemäss die Bestimmungen des schweizerischen Obligationenrechts5 über die Aktiengesellschaft.
 
 § 24
 
@@ -468,7 +463,9 @@ das Vorhandensein der Vermögenswerte und die Einhaltung der Bewertungsgrundsät
 1
 
 4
+5
 
+SRL Nr. 10
 SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 150
@@ -507,8 +504,7 @@ Die Controlling-Kommission erstattet zuhanden des Gemeinderates und der Stimmber
 diesen eine Empfehlung über die Genehmigung des Voranschlags ab.
 3
 
-Gemeinden, welche die Grundsätze der WOV ganz oder teilweise anwenden, sind verpflichtet, eine Controlling-Kommission zu wählen. Die Controlling-Kommission erstattet zuhanden des Gemeinderates und der Stimmberechtigten für die WOV-Bereiche
-zusätzlich einen Rechenschaftsbericht über die Erfüllung der Leistungsaufträge gemäss
+Gemeinden, welche die Grundsätze der WOV ganz oder teilweise anwenden, sind verpflichtet, eine Controlling-Kommission zu wählen. Die Controlling-Kommission erstattet zuhanden des Gemeinderates und der Stimmberechtigten für die WOV-Bereiche zusätzlich einen Rechenschaftsbericht über die Erfüllung der Leistungsaufträge gemäss
 Voranschlag.
 
 § 27
@@ -604,15 +600,15 @@ staatlichen Handelns sowie zur Bereitstellung von Grundlagen für die Forschung.
 
 Sicherung und Benutzung des Archivguts
 Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden
-Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 20035.
+Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 20036.
 1
 
 2.7 Gemeinsame Bestimmungen
 § 33a *
 
 Wählbarkeit
-In das Gemeindeparlament, den Gemeinderat, die Schulpflege, die Rechnungskommission und die Controlling-Kommission ist wählbar, wer in kommunalen Angelegenheiten
-stimmberechtigt ist.
+In das Gemeindeparlament, den Gemeinderat, die Bildungskommission, die Rechnungskommission und die Controlling-Kommission ist wählbar, wer in kommunalen
+Angelegenheiten stimmberechtigt ist. *
 1
 
 § 34
@@ -624,20 +620,20 @@ im Rechnungsprüfungsorgan oder in der Controlling-Kommission mit einem Amt
 im Gemeinderat oder einer Anstellung bei der Gemeinde,
 b.
 als Gemeindeschreiber oder -schreiberin mit einem Amt im Gemeinderat,
-c.
-in der Schulpflege mit einem Amt im Gemeinderat unter Vorbehalt von § 22 Absatz 2,
+c. * in der Bildungskommission mit einem Amt im Gemeinderat unter Vorbehalt von §
+21 Absatz 3,
 d.
 im Gemeindeparlament mit einem Amt im Gemeinderat.
 2
-Die Unvereinbarkeiten gemäss Staatsverfassung 6 wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der ControllingKommission gegenüber dem Gemeinderat.
+Die Unvereinbarkeiten gemäss Staatsverfassung 7 wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der ControllingKommission gegenüber dem Gemeinderat.
 1
 
 3
 
 Die Gemeinde kann in einem rechtsetzenden Erlass weitere Unvereinbarkeitsgründe
 vorsehen.
-5
 6
+7
 
 SRL Nr. 585
 § 17 der Staatsverfassung von 1875 (G VI 79 und Z I 41, SRL Nr. 1 alt) gilt übergangsrechtlich weiter
@@ -659,12 +655,12 @@ Gelübde ab.
 Die Mitglieder des Gemeinderates leisten den Eid oder das Gelübde vor einem Vertreter oder einer Vertreterin der kantonalen Aufsichtsbehörde. Bei Gemeinden mit Gemeindeparlament leisten sie den Eid oder das Gelübde vor dem Gemeindeparlament.
 3
 
-Die Gemeinden können das Nähere zur Vereidigung ihrer Behörden- und Kommissionsmitglieder regeln. Sie können insbesondere die Vereidigung der Mitglieder der Controlling-Kommission und der Schulpflege vorsehen.
+Die Gemeinden können das Nähere zur Vereidigung ihrer Behörden- und Kommissionsmitglieder regeln. Sie können insbesondere die Vereidigung der Mitglieder der Controlling-Kommission und der Bildungskommission vorsehen. *
 4
 
 Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. Im Übrigen gelten
 die Bestimmungen von § 11 Absätze 1, 2 und 4 des Kantonsratsgesetzes vom 28. Juni
-19767 sinngemäss.
+19768 sinngemäss.
 
 § 36
 1
@@ -681,7 +677,7 @@ sowie vom Gemeindeschreiber oder von der Gemeindeschreiberin beziehungsweise des
 
 Ausstand
 Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege
-vom 3. Juli 19728 auch für
+vom 3. Juli 19729 auch für
 a.
 das Gemeindeparlament,
 b.
@@ -699,8 +695,8 @@ Ist ein Gemeindeorgan wegen Ausstands oder aus andern Gründen beschlussunfähig
 bestimmt die kantonale Aufsichtsbehörde das weitere Vorgehen. Sie kann anstelle des
 Organs handeln oder als Entscheidungsinstanz das Organ einer anderen Gemeinde einsetzen. *
 
-7
 8
+9
 
 SRL Nr. 30
 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -805,7 +801,7 @@ Vorgehen in Gemeinden mit Gemeindeparlament
 In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der
 Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den
 Vorschriften gemäss § 41 dieses Gesetzes und des Kantonsratsgesetzes vom 28. Juni
-19769.
+197610.
 1
 
 4 Übertragung von Aufgaben, Zusammenarbeit
@@ -820,9 +816,8 @@ oder sich daran beteiligen.
 
 2
 
-Die Gemeinde kann die Befugnisse der Stimmberechtigten und die politischen
-Führungsaufgaben des Gemeinderates nicht übertragen.
-9
+Die Gemeinde kann die Befugnisse der Stimmberechtigten und die politischen Führungsaufgaben des Gemeinderates nicht übertragen.
+10
 
 SRL Nr. 30. Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256),
 wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt.
@@ -954,8 +949,7 @@ i.
 die Auflösung.
 Die Statuten enthalten gegebenenfalls Bestimmungen über
 a.
-die Ermächtigung der Delegiertenversammlung oder der Verbandsleitung,
-Rechtssätze zu erlassen,
+die Ermächtigung der Delegiertenversammlung oder der Verbandsleitung, Rechtssätze zu erlassen,
 b.
 die Befugnis des Gemeindeverbands, Entscheide im Sinn des Gesetzes über die
 Verwaltungsrechtspflege zu erlassen.
@@ -965,7 +959,7 @@ Sofern die Stimmberechtigten Organ sind, ist in den Statuten das Initiativ- und 
 
 4
 
-Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches10 über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
+Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches11 über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
 
 § 52
 
@@ -1005,7 +999,7 @@ Kommt der Beitritt innert der angesetzten Frist nicht zustande, wird die Beitrit
 Behörde nach den Regeln über die Ersatzvornahme verfügt.
 1
 
-10
+11
 
 SR 210
 
@@ -1228,7 +1222,7 @@ oder Teilung angezeigt ist.
 Begriff
 Bei Veränderungen im Gemeindegebiet werden Gemeindegrenzen neu verlegt, ohne
 dass Gemeinden neu gegründet oder aufgelöst werden. Vorbehalten bleiben die Bestimmungen zur Grenzbereinigung gemäss Geoinformationsgesetz vom 8. September
-200311.
+200312.
 1
 
 § 68
@@ -1244,7 +1238,7 @@ Stimmberechtigten.
 Der Beschluss über die Veränderung im Gemeindegebiet unterliegt der Genehmigung
 des Regierungsrates. Der Regierungsrat genehmigt den Beschluss, sofern keine überwiegenden öffentlichen Interessen des Kantons oder der Nachbargemeinden entgegenstehen.
 
-11
+12
 
 SRL Nr. 29
 
@@ -1526,8 +1520,7 @@ Die Gemeinde kann den in Absatz 1a vorgesehenen Ansatz in einem rechtsetzenden E
 
 3
 
-Der Gemeinderat hat über die Beanspruchung der Sonderkredite eine Kontrolle zu
-führen, aus welcher der Stand der eingegangenen und der zur Vollendung des Vorhabens
+Der Gemeinderat hat über die Beanspruchung der Sonderkredite eine Kontrolle zu führen, aus welcher der Stand der eingegangenen und der zur Vollendung des Vorhabens
 voraussichtlich erforderlichen Verpflichtungen sowie die geleisteten Zahlungen jederzeit
 ersichtlich sind.
 
@@ -1590,8 +1583,7 @@ der Rechnungsablage zusätzlich die Angaben aus der Kostenrechnung anzufügen.
 
 Rechnungsablage in Gemeinden mit WOV
 In Gemeinden, welche ihre ganze Verwaltung oder Teile davon nach den Grundsätzen
-der WOV führen, enthält die Rechnung für die betreffenden Verwaltungseinheiten
-zusätzlich folgende Angaben:
+der WOV führen, enthält die Rechnung für die betreffenden Verwaltungseinheiten zusätzlich folgende Angaben:
 a.
 die Globalrechnung je Leistungsgruppe beziehungsweise Leistung, die Gemeindebeiträge und die Investitionen,
 b.
@@ -1667,7 +1659,7 @@ sicherzustellen ist.
 
 Gemeindefinanzstatistik
 
-Die Lustat Statistik Luzern12 berechnet die Finanzkennzahlen und veröffentlicht sie in
+Die Lustat Statistik Luzern13 berechnet die Finanzkennzahlen und veröffentlicht sie in
 der Gemeindefinanzstatistik.
 1
 
@@ -1675,7 +1667,7 @@ der Gemeindefinanzstatistik.
 
 Die Gemeinden sind verpflichtet, der Lustat Statistik Luzern die dafür notwendigen
 Daten zu übermitteln.
-12
+13
 
 Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle
 vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt.
@@ -1689,8 +1681,7 @@ Nr. 150
 § 93
 
 Beschluss des Voranschlags und Festsetzung des Steuerfusses
-Über den Voranschlag und den Steuerfuss für das kommende Jahr ist jährlich bis
-spätestens Ende Dezember zu beschliessen.
+Über den Voranschlag und den Steuerfuss für das kommende Jahr ist jährlich bis spätestens Ende Dezember zu beschliessen.
 1
 
 § 94
@@ -1769,8 +1760,7 @@ Jede Gemeinde stellt sicher, dass sie über ein Controlling-System verfügt, das
 
 2
 
-Die kantonale Aufsicht unterstützt die Gemeinde bei der eigenverantwortlichen Qualitätssicherung. Die Kontrollberichte der kantonalen Aufsichtsbehörde richten sich in
-erster Linie an die Gemeinde. Diese soll die erforderlichen Korrekturmassnahmen rechtzeitig und in eigener Verantwortung vornehmen. *
+Die kantonale Aufsicht unterstützt die Gemeinde bei der eigenverantwortlichen Qualitätssicherung. Die Kontrollberichte der kantonalen Aufsichtsbehörde richten sich in erster Linie an die Gemeinde. Diese soll die erforderlichen Korrekturmassnahmen rechtzeitig und in eigener Verantwortung vornehmen. *
 3
 
 Die kantonale Aufsicht ist ein Instrument zur Durchsetzung der Mindestanforderungen
@@ -1926,7 +1916,7 @@ Für Personen, die im Verhältniswahlverfahren gewählt wurden, bestimmt er die 
 § 109
 
 Gemeindebeschwerde
-Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Kantonsgericht13 mit Gemeindebeschwerde angefochten werden.
+Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Kantonsgericht14 mit Gemeindebeschwerde angefochten werden.
 1
 
 2
@@ -1949,8 +1939,7 @@ b.
 die unrichtige Rechtsanwendung, einschliesslich der Überschreitung und des
 Missbrauchs des Ermessens.
 6
-Im Übrigen ist das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972
-sinngemäss anwendbar. Die Verwaltungsgerichtsbeschwerde ist unzulässig.
+Im Übrigen ist das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 sinngemäss anwendbar. Die Verwaltungsgerichtsbeschwerde ist unzulässig.
 
 8 Schlussbestimmungen
 § 110
@@ -1965,7 +1954,7 @@ auf den 1. Januar 2008 eine Gemeindeordnung im Sinn dieses Gesetzes.
 Kommt eine Gemeinde dieser Verpflichtung nicht nach, trifft der Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen und Regelungen. Der
 Gemeinderat ist vor entsprechenden Anordnungen anzuhören. Die Verwaltungsgerichtsbeschwerde gegen die Anordnungen des Regierungsrates ist unzulässig.
 
-13
+14
 
 Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
@@ -1977,7 +1966,7 @@ Nr. 150
 3
 
 Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des
-Gemeindegesetzes vom 9. Oktober 196214. Die Bestimmungen über die Veränderungen
+Gemeindegesetzes vom 9. Oktober 196215. Die Bestimmungen über die Veränderungen
 im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
 
 § 111
@@ -2010,18 +1999,17 @@ die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962. Die Bestimmungen
 § 114
 
 Einführung der Anlagebuchhaltung und des Kostenausweises
-Für die Einführung der Anlagebuchhaltung gemäss § 88 und des Kostenausweises
-gemäss § 77 gilt eine Übergangsfrist bis spätestens 1. Januar 2009.
+Für die Einführung der Anlagebuchhaltung gemäss § 88 und des Kostenausweises gemäss § 77 gilt eine Übergangsfrist bis spätestens 1. Januar 2009.
 1
 
 § 115
 
 Aufhebung eines Erlasses
-Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 200315 wird aufgehoben.
+Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 200316 wird aufgehoben.
 1
 
-14
 15
+16
 
 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 G 2003 265 (SRL Nr. 156)
@@ -2033,33 +2021,33 @@ Nr. 150
 35
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang 116 geändert:
+Folgende Erlasse werden gemäss Anhang 117 geändert:
 a.
-Bürgerrechtsgesetz vom 21. November 199417,
+Bürgerrechtsgesetz vom 21. November 199418,
 b.
-Stimmrechtsgesetz vom 25. Oktober 198818,
+Stimmrechtsgesetz vom 25. Oktober 198819,
 c.
-Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197219,
+Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197220,
 d.
-Gemeindegesetz vom 9. Oktober 196220,
+Gemeindegesetz vom 9. Oktober 196221,
 e.
 Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher
-Synoden) vom 21. Dezember 196421,
+Synoden) vom 21. Dezember 196422,
 f.
-Beurkundungsgesetz vom 18. September 197322,
+Beurkundungsgesetz vom 18. September 197323,
 g.
-Gesetz über die Gerichtsorganisation vom 28. Januar 191323,
+Gesetz über die Gerichtsorganisation vom 28. Januar 191324,
 h.
-Gesetz über die Volksschulbildung vom 22. März 199924,
+Gesetz über die Volksschulbildung vom 22. März 199925,
 i.
-Gesetz über die Schulzahnpflege vom 15. Mai 194625,
+Gesetz über die Schulzahnpflege vom 15. Mai 194626,
 j.
-Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 200326,
+Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 200327,
 k.
 Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr
-vom 21. Mai 199627,
+vom 21. Mai 199628,
 l.
-Sozialhilfegesetz vom 24. Oktober 198928.
+Sozialhilfegesetz vom 24. Oktober 198929.
 1
 
 § 117
@@ -2068,15 +2056,14 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 29
+Der Regierungsrat bestimmt das Inkrafttreten. 30
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 30
-
-16
+Das Gesetz unterliegt dem fakultativen Referendum. 31
 
 17
+
 18
 19
 20
@@ -2089,8 +2076,9 @@ Das Gesetz unterliegt dem fakultativen Referendum. 30
 27
 28
 29
-
 30
+
+31
 
 Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang
 (Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den
@@ -2121,9 +2109,19 @@ Erlass
 Ingress
 § 2 Abs. 1
 § 3 Abs. 4
+§ 10 Abs. 1, a., 2.
 § 17 Abs. 2
+Titel 2.4
+§ 21
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 21 Abs. 3
+§ 22
 § 33a
+§ 33a Abs. 1
+§ 34 Abs. 1, c.
 § 35
+§ 35 Abs. 3
 § 37 Abs. 3
 § 41
 § 61 Abs. 2
@@ -2148,9 +2146,19 @@ Beschlussdatum
 28.04.2008
 28.04.2008
 28.04.2008
+14.03.2016
 19.03.2007
+14.03.2016
+14.03.2016
+14.03.2016
+14.03.2016
+14.03.2016
+14.03.2016
 28.04.2008
+14.03.2016
+14.03.2016
 17.06.2013
+14.03.2016
 17.06.2013
 17.06.2013
 28.04.2008
@@ -2175,9 +2183,19 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 08.02.2009
+01.08.2016
 01.01.2008
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 08.02.2009
+01.08.2016
+01.08.2016
 01.07.2014
+01.08.2016
 01.07.2014
 01.07.2014
 08.02.2009
@@ -2203,7 +2221,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2229,9 +2257,19 @@ K 2004 1205 | G 2004 381
 G 2008 256
 G 2008 294
 G 2009 16
+G 2016 73
 G 2007 108
+G 2016 73
+G 2016 73
+G 2016 73
+G 2016 73
+G 2016 73
+G 2016 73
 G 2009 16
+G 2016 73
+G 2016 73
 G 2014 41
+G 2016 73
 G 2014 41
 G 2014 41
 G 2009 16
@@ -2282,6 +2320,16 @@ Beschlussdatum
 17.06.2013
 17.06.2013
 17.06.2013
+14.03.2016
+14.03.2016
+14.03.2016
+14.03.2016
+14.03.2016
+14.03.2016
+14.03.2016
+14.03.2016
+14.03.2016
+14.03.2016
 
 Inkrafttreten
 01.01.2005
@@ -2309,6 +2357,16 @@ Inkrafttreten
 01.07.2014
 01.07.2014
 01.07.2014
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 Erlass
@@ -2336,6 +2394,16 @@ Ingress
 § 104
 § 106
 § 107 Abs. 1
+§ 10 Abs. 1, a., 2.
+Titel 2.4
+§ 21
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 21 Abs. 3
+§ 22
+§ 33a Abs. 1
+§ 34 Abs. 1, c.
+§ 35 Abs. 3
 
 Änderung
 Erstfassung
@@ -2360,6 +2428,16 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -2390,3 +2468,13 @@ G 2014 41
 G 2014 41
 G 2014 41
 G 2014 41
+G 2016 73
+G 2016 73
+G 2016 73
+G 2016 73
+G 2016 73
+G 2016 73
+G 2016 73
+G 2016 73
+G 2016 73
+G 2016 73
