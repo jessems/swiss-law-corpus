@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20160101-de-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20160801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ technischen Vorschriften hergestellten Produkten und
 über deren Überwachung auf dem Markt
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. Januar 2016)
+vom 19. Mai 2010 (Stand am 1. August 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -102,6 +102,7 @@ b.
 6
 7
 8
+9
 
 2
 
@@ -113,6 +114,9 @@ Artikel 46 der Alkoholverordnung vom 12. Mai 19996 enthalten,
 mit dem Kleinhandelspreis in Schweizerfranken und der Firmenbezeichnung oder Reversnummer des inländischen Herstellers oder des
 Importeurs nach Artikel 16 Absatz 1 Buchstaben a und b des Tabaksteuergesetzes vom 21. März 19697 in Verbindung mit Artikel 31 der
 Tabaksteuerverordnung vom 14. Oktober 20098 versehen sind,
+4. Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen, deren
+Verpackungen nicht mit die Warnhinweise ergänzenden Abbildungen
+nach Artikel 12 Absatz 5 der Tabakverordnung vom 27. Oktober 20049
 
 SR 814.81
 Fassung gemäss Anhang 6 Ziff. 9 der Chemikalienverordnung vom 5. Juni 2015, in Kraft
@@ -122,16 +126,12 @@ SR 817.022.110
 SR 680.11
 SR 641.31
 SR 641.311
+SR 817.06
 
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
-4.
-
-Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen, deren
-Verpackungen nicht mit die Warnhinweise ergänzenden Abbildungen
-nach Artikel 12 Absatz 5 der Tabakverordnung vom 27. Oktober 20049
 in Verbindung mit der Verordnung des EDI vom 10. Dezember 200710
 über kombinierte Warnhinweise auf Tabakprodukten versehen sind,
 5.11 …
@@ -152,10 +152,8 @@ nach Artikel 22 der Verordnung des EDI vom 23. November 200515
 nicht erfüllen,
 11. Fleisch, Fleischzubereitungen und Fleischerzeugnisse von Hauskaninchen aus in der Schweiz nicht zugelassener Haltungsform und ohne
 Deklaration nach den Artikeln 2, 3 und 5 LDV;
-
 c.
 
-9
 10
 11
 12
@@ -163,13 +161,16 @@ c.
 14
 15
 16
+17
 
 die folgenden übrigen Produkte:
 1. Textilien, welche die Anforderungen bezüglich Entflammbarkeit und
 Brennbarkeit textiler Materialien nach den Artikeln 16–20 der Verordnung des EDI vom 23. November 200516 über Gegenstände für den
 Humankontakt nicht erfüllen,
+2. Eisenbahninfrastruktur und Eisenbahnfahrzeuge, die nicht den schweizerischen sicherheitsrelevanten Produktevorschriften gemäss folgenden
+Erlassen entsprechen:
+– Eisenbahngesetz vom 20. Dezember 195717
 
-SR 817.06
 SR 817.064
 Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012
 (AS 2011 5821).
@@ -178,6 +179,7 @@ SR 817.022.51
 SR 817.02
 SR 817.022.104
 SR 817.023.41
+SR 742.101
 
 3
 
@@ -185,13 +187,11 @@ SR 817.023.41
 
 Aussenhandel
 
-2.
+–
+–
 
-Eisenbahninfrastruktur und Eisenbahnfahrzeuge, die nicht den schweizerischen sicherheitsrelevanten Produktevorschriften gemäss folgenden
-Erlassen entsprechen:
-– Eisenbahngesetz vom 20. Dezember 195717
-– Eisenbahnverordnung vom 23. November 198318
-– Ausführungsbestimmungen vom 22. Mai 200619 zur Eisenbahnverordnung, 6. Revision
+Eisenbahnverordnung vom 23. November 198318
+Ausführungsbestimmungen vom 22. Mai 200619 zur Eisenbahnverordnung, 6. Revision
 – Elektrizitätsgesetz vom 24. Juni 190220
 – Verordnung vom 5. Dezember 199421 über elektrische Anlagen
 von Bahnen
@@ -209,8 +209,10 @@ die beiden letztgenannten Voraussetzungen des Einleitungssatzes
 nicht, sofern Mitgliedstaaten des Europäischen Wirtschaftsraumes
 von der Verordnung (EU) Nr. 2015/118525 abweichende länderspezifische Emissions- und Wirkungsgradvorschriften erlassen
 dürfen,
+4. dem Edelmetallkontrollgesetz vom 20. Juni 193326 unterstellte Waren,
+welche die Vorschriften betreffend Feingehalte und betreffend die Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach den
+Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht erfüllen,
 
-17
 18
 19
 20
@@ -221,9 +223,10 @@ dürfen,
 24
 25
 
+26
+
 4
 
-SR 742.101
 SR 742.141.1
 SR 742.141.11
 SR 734.0
@@ -237,26 +240,22 @@ SR 933.0
 Verordnung (EU) Nr. 2015/1185 der Kommission vom 24. April 2015 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von FestbrennstoffEinzelraumheizgeräten, Fassung gemäss ABl. L 193 vom 21.7.2015, S. 1.
+SR 941.31
 
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
-4.
-
-dem Edelmetallkontrollgesetz vom 20. Juni 193326 unterstellte Waren,
-welche die Vorschriften betreffend Feingehalte und betreffend die Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach den
-Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht erfüllen,
 5.27 die folgenden Geräte, welche die technischen Vorschriften gemäss den
-Artikeln 7, 10 und 11 sowie den Anhängen 2.1, 2.2, 2.5–2.7, 2.9 und
+Artikeln 7, 10 und 11 sowie den Anhängen 2.1, 2.2, 2.5, 2.7, 2.9 und
 3.9 der Energieverordnung vom 7. Dezember 199828 nicht einhalten:
-– Wassererwärmer, Warmwasser- und Wärmespeicher
+– Warmwasser- und Wärmespeicher mit einem Speichervolumen
+von ≤ 500 Litern
 – netzbetriebene elektrische Kühl-, Tiefkühl- und Gefriergeräte sowie deren Kombinationen
 – netzbetriebene elektrische Haushaltswäschetrockner
-– netzbetriebene kombinierte Haushalts-Wasch-Trocken-Automaten
 – netzbetriebene Elektrobacköfen
 – netzbetriebene komplexe Set-Top-Boxen
-– netzbetriebene elektrische Haushaltskaffeemaschinen
+– netzbetriebene elektrische Haushaltskaffeemaschinen,
 6.29 der Verordnung vom 4. Juni 201030 über die Deklaration von Holz und
 Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen,
 7.31 Baumaschinen nach Artikel 19a der LRV, sofern sie die Anforderungen
@@ -268,8 +267,12 @@ den Artikeln 3–7 der genannten Verordnung nicht erfüllen,
 insbesondere Elektrizitätszähler für die Blindenergiemessung, die Leistungsmessung oder die Lastgangbildung,
 10.36naturbelassene Holzpellets und -briketts, sofern sie die Anforderungen
 nach Anhang 5 Ziffer 32 LRV nicht erfüllen.
+Art. 3
 
-26
+Überprüfung der Ausnahmen gemäss Artikel 2
+
+Die Ausnahmen in Artikel 2 werden überprüft:
+
 27
 28
 29
@@ -281,9 +284,8 @@ nach Anhang 5 Ziffer 32 LRV nicht erfüllen.
 35
 36
 
-SR 941.31
-Fassung gemäss Ziff. III der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2193).
+Fassung gemäss Ziff. III 2 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2479).
 SR 730.01
 Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und
 Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
@@ -302,13 +304,9 @@ Eingefügt durch Ziff. III der V vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015
 5
 
 946.513.8
-Art. 3
 
 Aussenhandel
 
-Überprüfung der Ausnahmen gemäss Artikel 2
-
-Die Ausnahmen in Artikel 2 werden überprüft:
 a.
 
 von demjenigen Departement, in dessen Zuständigkeit die entsprechende
@@ -376,20 +374,20 @@ den Nachweis, dass das Lebensmittel den technischen Vorschriften der EU
 und, bei unvollständiger oder fehlender Harmonisierung in der EU, den
 technischen Vorschriften eines Mitgliedstaats der EU oder des EWR entspricht;
 
+f.
+
+Dokumente oder Darlegungen, die glaubhaft machen, dass das Lebensmittel
+in dem Land, auf dessen Vorschriften Bezug genommen wird, rechtmässig
+in Verkehr ist; Gesuchsteller nach Absatz 1 Buchstabe d müssen glaubhaft
+
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
-f.
-
 946.513.8
 
-Dokumente oder Darlegungen, die glaubhaft machen, dass das Lebensmittel
-in dem Land, auf dessen Vorschriften Bezug genommen wird, rechtmässig
-in Verkehr ist; Gesuchsteller nach Absatz 1 Buchstabe d müssen glaubhaft
 machen, dass ein entsprechendes Lebensmittel in dem Land, auf dessen Vorschriften Bezug genommen wird, rechtmässig in Verkehr ist.
-
 3 Als Nachweis nach Absatz 2 Buchstabe e gilt eine Erklärung der Gesuchstellerin
 
 oder des Gesuchstellers, dass das Lebensmittel den massgebenden technischen
