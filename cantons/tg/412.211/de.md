@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.211"
 title: "Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/91196/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/91200/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18349"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Organisation des
 Berufsbildungswesens (BbO)
-vom 25. November 2014 (Stand 1. Januar 2015)
+vom 25. November 2014 (Stand 1. August 2016)
 
 1. Kantonale Organisation
 § 1
@@ -71,26 +71,39 @@ Berufsberatung. Es ist verantwortlich für die Umsetzung der eidgenössischen Vo
 3 Es nimmt insbesondere folgende Aufgaben wahr:
 1.
 Berufs-, Studien- und Laufbahnberatung:
-1.1 Beratung Jugendlicher und Erwachsener in Fragen der Berufs- und Studienwahl;
-1.2 Dokumentation über die Berufs- und Studienwelt in Informationszentren;
+1.1
+Beratung Jugendlicher und Erwachsener in Fragen der Berufs- und
+Studienwahl;
+1.2
+Dokumentation über die Berufs- und Studienwelt in Informationszentren;
 2.
 Lehraufsicht:
-2.1 Überwachung der Ausbildungsverhältnisse, insbesondere der Einhaltung der Jugendschutzvorschriften;
-2.2 Beratung und Unterstützung der an der beruflichen Bildung Beteiligten;
-2.3 Sicherstellung der Qualifikationsverfahren in Zusammenarbeit mit den
+2.1
+Überwachung der Ausbildungsverhältnisse, insbesondere der Einhaltung der Jugendschutzvorschriften;
+2.2
+Beratung und Unterstützung der an der beruflichen Bildung Beteiligten;
+2.3
+Sicherstellung der Qualifikationsverfahren in Zusammenarbeit mit den
 Prüfungskommissionen und den Berufsverbänden;
-2.4 Überwachung der Qualitätssicherungsmassnahmen in den Betrieben
+2.4
+Überwachung der Qualitätssicherungsmassnahmen in den Betrieben
 und überbetrieblichen Kursen;
 3.
 Gesamtführung der Bildungszentren:
-3.1 finanzielle, personelle und administrative Gesamtführung der Bildungszentren;
-3.2 Leitung der Rektorenkonferenz;
-3.3 Koordination der Planungen und strategischen Arbeiten im Berufsbildungsbereich;
-3.4 Koordination der Qualitätsentwicklung und -sicherung in den Bildungszentren;
-3.5 Zusammenarbeit mit dem Amt für Mittel- und Hochschulen und dem
+3.1
+finanzielle, personelle und administrative Gesamtführung der Bildungszentren;
+3.2
+Leitung der Rektorenkonferenz;
+3.3
+Koordination der Planungen und strategischen Arbeiten im Berufsbildungsbereich;
+3.4
+Koordination der Qualitätsentwicklung und -sicherung in den Bildungszentren;
+3.5
+Zusammenarbeit mit dem Amt für Mittel- und Hochschulen und dem
 Bildungs- und Beratungszentrum Arenenberg in Bildungsgängen, die
 dem Berufsbildungsgesetz unterstellt sind;
-3.6 Zusammenarbeit mit ausserkantonalen und privaten Anbietern.
+3.6
+Zusammenarbeit mit ausserkantonalen und privaten Anbietern.
 § 4
 Amt für Mittel- und Hochschulen
 1 Das Amt für Mittel- und Hochschulen ist für die schulisch organisierte Grundbildung an der Handels- und Informatikmittelschule Frauenfeld zuständig.
@@ -108,8 +121,7 @@ Aufgaben
 litera b des Bundesgesetzes über die Berufsbildung 1) und stellen Angebote für die
 berufliche Weiterbildung bereit.
 2 Das Bildungszentrum für Wirtschaft Weinfelden und das Bildungszentrum für Gesundheit und Soziales Weinfelden führen höhere Fachschulen.
-3 Das Gewerbliche Bildungszentrum Weinfelden, das Bildungszentrum für Technik
-Frauenfeld und das Bildungszentrum Bau und Mode Kreuzlingen führen Brückenangebote.
+3 Das Gewerbliche Bildungszentrum Weinfelden und das Bildungszentrum für Technik Frauenfeld führen Brückenangebote. *
 § 6
 Berufsschulkommissionen
 1 Die Berufsschulkommissionen beraten und beaufsichtigen die Bildungszentren.
@@ -142,7 +154,8 @@ wenn Belange von Lehrpersonen behandelt werden.
 § 7
 Schulleitung
 1 Der Schulleitung gehören neben dem Rektor oder der Rektorin in der Regel Prorektoren oder Prorektorinnen an.
-
+2 Der Anstellungsumfang für die Leitungsfunktion muss in der Regel mindestens
+50 % einer vollen Beschäftigung betragen.
 1)
 
 SR 412.10
@@ -152,10 +165,6 @@ SR 412.10
 412.211
 
 RRV Berufsbildung (BbO)
-
-Der Anstellungsumfang für die Leitungsfunktion muss in der Regel mindestens
-50 % einer vollen Beschäftigung betragen.
-2
 
 § 8
 Rektor oder Rektorin
@@ -194,7 +203,8 @@ Austausch über Schulfragen von grundsätzlicher Bedeutung;
 2.
 Wahl der Lehrervertretung in Kommissionen und Konferenzen;
 3.
-Vernehmlassung zu Fragen von grundsätzlicher Bedeutung zu Handen der Berufsschulkommission, soweit sie die gesamte Schule betreffen;
+Vernehmlassung zu Fragen von grundsätzlicher Bedeutung zu Handen der
+Berufsschulkommission, soweit sie die gesamte Schule betreffen;
 4.
 Vorschläge für Schulanlässe.
 § 10
@@ -202,6 +212,8 @@ Lernende
 1 Die Lernenden haben das Recht, der Schulleitung in Schulangelegenheiten Anfragen, Anregungen und Beanstandungen einzureichen.
 2 Sie können eine Schülerorganisation bilden, deren Satzungen von der Schulleitung
 zu genehmigen sind.
+3 Lernende und ihre Schülerorganisationen werden bei Angelegenheiten, die sie
+betreffen, durch die Schulleitung zur Stellungnahme eingeladen.
 
 4
 
@@ -209,14 +221,10 @@ RRV Berufsbildung (BbO)
 
 412.211
 
-Lernende und ihre Schülerorganisationen werden bei Angelegenheiten, die sie
-betreffen, durch die Schulleitung zur Stellungnahme eingeladen.
-3
-
 3. Koordination
 § 11
 Präsidialkonferenz
-1 Die Konferenz der Präsidenten und Präsidentinnen der Berufschulkommissionen
+1 Die Konferenz der Präsidenten und Präsidentinnen der Berufsschulkommissionen
 behandelt unter Zuzug des Chefs oder der Chefin des Amtes schulübergreifende
 Themen aus ihrem Zuständigkeitsbereich und tauscht gegenseitig Informationen aus.
 2 Sie organisiert sich selbst.
@@ -243,6 +251,9 @@ Bereitstellung von Informationsmitteln und Medien;
 Dienstleistungen im Rahmen des Case Management Berufsbildung;
 4.
 Führen des kantonalen Lehrstellennachweises.
+§ 15
+Freiwilligkeit
+1 Der Besuch der Berufs-, Studien- und Laufbahnberatung ist freiwillig. Die Beratung ist dem Wohl der nachsuchenden Person verpflichtet und vertraulich. Sie fördert die Eigenverantwortung.
 
 5
 
@@ -250,16 +261,11 @@ Führen des kantonalen Lehrstellennachweises.
 
 RRV Berufsbildung (BbO)
 
-§ 15
-Freiwilligkeit
-1 Der Besuch der Berufs-, Studien- und Laufbahnberatung ist freiwillig. Die Beratung ist dem Wohl der nachsuchenden Person verpflichtet und vertraulich. Sie fördert die Eigenverantwortung.
 § 16
 Kosten
 1 Dienstleistungen, welche über das Grundangebot hinausgehen, wie vertiefte Laufbahnberatung, Realisierung des Beratungsergebnisses, Potentialabklärungen, Kurse
 und Seminare für Erwachsene sind kostenpflichtig.
 2 Das Departement legt den Umfang des Grundangebots sowie den Tarif fest.
-
-Diese Verordnung tritt auf den 1. Januar 2015 in Kraft.
 
 6
 
@@ -270,17 +276,22 @@ RRV Berufsbildung (BbO)
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 5 Abs. 3
 
 Beschluss
 25.11.2014
+08.08.2016
 
 Inkrafttreten
 01.01.2015
+01.08.2016
 
 Änderung
 Erstfassung
+geändert
 
 Amtsblatt
 48/2014
+32/2016
 
 7
