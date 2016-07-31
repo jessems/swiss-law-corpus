@@ -1,129 +1,152 @@
 ---
 jurisdiction: "FR"
 number: "413.5.11"
-title: "Ausführungsreglement zum Gesetz vom 27. September 1990 über die Schulzahnpflege und -prophylaxe"
+title: "Reglement über die Schulzahnmedizin"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18204/fr"
+version: "2016-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.5.11/versions/5181/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4253"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.5.11
-Règlement
-du 26 novembre 1991
 
-d’exécution de la loi du 27 septembre 1990 sur la
-prophylaxie et les soins dentaires scolaires
+Règlement sur la médecine dentaire scolaire
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 27 septembre 1990 sur la prophylaxie et les soins dentaires
-scolaires ;
-Sur la proposition de la Direction de la santé publique et des affaires
-sociales,
+(RMDS)
 
-Arrête :
-Art. 1
+du 21.06.2016 (version entrée en vigueur le 01.08.2016)
 
-Objet (loi, art. 2)
+Le Conseil d'Etat du canton de Fribourg
 
-1 La prophylaxie comprend un enseignement théorique et pratique des soins
+Vu la loi du 19 décembre 2014 sur la médecine dentaire scolaire (LMDS);
 
-de la bouche et des dents, soit :
-a) des principes d’une alimentation saine ;
-b) du brossage et du nettoyage des dents ;
-c) de l’utilisation de substances protectrices de la denture et des gencives
-telles que des solutions à base de fluor.
-2 L’enseignement est donné annuellement et par classe par les aides en
-prophylaxie du Service dentaire scolaire (ci-après : le Service).
-Art. 2
-Convention (loi, art. 3 al. 2)
-La convention conclue entre une commune et un médecin dentiste privé
-doit déterminer au moins le contenu et la durée du mandat, la rémunération
-du mandataire, les moyens à disposition pour exécuter ses tâches et
-l’organisation des contrôles annuels et des soins.
-Art. 3
+Sur la proposition de la Direction de la santé et des affaires sociales,
 
-Médecin dentiste-conseil (loi, art. 5 let. d)
+Arrête:
 
-Le médecin dentiste-conseil a notamment les attributions suivantes :
-a) il exerce la surveillance médicale des médecins dentistes scolaires ;
-b) il fixe le contenu de l’enseignement théorique et pratique de la
-prophylaxie ;
-1
+###### Art. 1 Champ d'application (art. 2 LMDS)
 
-Prophylaxie et soins dentaires scolaires – R
+<sup>1</sup> La loi sur la médecine dentaire scolaire (ci-après: la loi) s'applique notamment aux enfants et aux jeunes domiciliés dans le canton de Fribourg (ci-après: les élèves) suivants:
 
-413.5.11
+- a) les élèves fréquentant les établissements publics et privés (y compris les établissements spécialisés) de la scolarité obligatoire dans le canton et hors du canton;
+- b) les élèves au bénéfice d'un enseignement à domicile dans le cadre de la scolarité obligatoire.
 
-c) il instruit les aides en prophylaxie dentaire et surveille leur activité ;
-d) il propose au Conseil d’Etat les mesures à prendre en matière
-d’éducation à la santé ;
-e) il donne son préavis pour le remboursement des frais nécessaires
-d’équipement mentionnés à l’article 9 al. 1 de la loi.
-Art. 4
+###### Art. 2 Collaboration en matière de prévention et de santé
 
-Contrôle et traitements (loi, art. 6 et 7)
+<sup>1</sup> Le Service dentaire scolaire (ci-après: le Service) collabore avec l'ensemble des services compétents pour la prévention et la promotion de la santé ainsi qu'avec tous les autres partenaires de la santé à l'école.
 
-1 Le contrôle est organisé par classe et il a lieu durant les heures de classe.
-2 Les traitements donnés par le médecin dentiste scolaire sont effectués,
+###### Art. 3 Enseignement de la prophylaxie (art. 6 LMDS)
 
-dans la mesure du possible, durant les heures de classe.
-3 Le résultat des contrôles, les soins nécessaires et les traitements effectués
+<sup>1</sup> La prophylaxie comprend un enseignement théorique et pratique des mesures de prévention des maladies bucco-dentaires, soit:
 
-sont inscrits par le médecin dentiste scolaire dans un carnet de contrôle
-établi pour chaque élève. Ce carnet est visé par le représentant légal et
-conservé dans le Service.
-Art. 5
+- a) théorie sur le développement de la carie;
+- b) brossage et nettoyage des dents;
+- c) principes d'une alimentation saine;
+- d) utilisation de substances protectrices de la denture et des gencives telles que solutions à base de fluor.
 
-Frais nécessaires d’équipement (loi, art. 9 al. 1)
+<sup>2</sup> L'enseignement est donné en principe annuellement, de la 1H à la 8H et par classe, par les éducateurs et éducatrices en hygiène dentaire du Service.
 
-1
+###### Art. 4 Collaboration des autorités scolaires (art. 7 et 11 al. 3 LMDS)
 
-Le remboursement couvre le prix d’acquisition de l’installation
-proprement dite, des instruments et des dispositifs indispensables aux
-traitements définis à l’article 2 al. 3 de la loi tels que le stérilisateur,
-l’appareil de développement des radiographies, le compresseur et
-l’orthopantographe, à l’exclusion des frais de construction, de location,
-d’entretien, de rénovation et d’exploitation qui sont à la charge des
-communes.
-2 Toute acquisition d’équipement défini à l’alinéa 1 doit être préalablement
-autorisée par le Service, sur préavis du médecin dentiste-conseil. La
-demande d’acquisition doit être présentée au Service dans les délais et
-selon les formes requises pour l’établissement du budget de l’Etat.
-L’inobservation de cette disposition entraîne la perte du droit au
-remboursement.
-3 Le remboursement est effectué sur présentation des factures payées par les
-communes. Il est crédité trimestriellement sur leur compte courant auprès
-de l’Administration des finances.
-Art. 6
+<sup>1</sup> Les responsables d'établissement ainsi que les directions des écoles du cycle d'orientation et des établissements spécialisés collaborent avec le Service en vue de l'exécution de la loi. Ils confirment au Service les périodes durant lesquelles l'enseignement de la prophylaxie ainsi que les contrôles peuvent être dispensés.
 
-Frais de contrôle et de soins (loi, art. 9 al. 2 et 3)
+<sup>2</sup> Ils assument notamment les tâches suivantes:
 
-Le montant forfaitaire pour les contrôles effectués par le médecin dentiste
-scolaire et les frais de soins dispensés aux enfants par le Service sont
-respectivement crédités et débités trimestriellement sur le compte courant
-des communes auprès de l’Administration des finances.
+- a) ils assurent les conditions optimales (notamment la mise à disposition d'une salle) pour permettre l'enseignement de la prophylaxie sur quatre unités le matin et deux unités l'après-midi;
+- b) ils veillent à la transmission entre le Service et les représentants légaux des documents relatifs à l'organisation des contrôles et des soins;
+- c) ils contribuent à l'organisation et au déroulement des contrôles, afin d'assurer l'application de l'article 7 du présent règlement.
 
-2
+###### Art. 5 Collaboration en cas de scolarisation dans un établissement privé ou à domicile
 
-Prophylaxie et soins dentaires scolaires – R
+<sup>1</sup> Le Service collabore avec les établissements privés et les parents dont les enfants sont scolarisés à domicile afin de garantir l'exécution de la loi.
 
-Art. 7
+<sup>2</sup> Les informations nécessaires à ce sujet sont transmises au Service par la Direction de l'instruction publique, de la culture et du sport.
 
-413.5.11
+###### Art. 6 Organisation par le Service des contrôles et des soins pour les établissements scolaires (art. 11 al. 2 LMDS) – En général
 
-Abrogation
+<sup>1</sup> Le contrôle est organisé en principe par classe. Il a lieu durant les heures de classe.
 
-Le règlement du 14 juin 1976 d’exécution de la loi du 16 novembre 1971
-sur le Service dentaire scolaire est abrogé.
-Art. 8
+<sup>2</sup> Les soins sont prodigués durant et en dehors des heures de classe, selon l'organisation du Service.
 
-Entrée en vigueur
+<sup>3</sup> Le résultat du contrôle, les soins nécessaires et leurs coûts prévisibles ainsi que les traitements effectués sont inscrits dans le dossier médico-dentaire de l'élève.
 
-1 Ce règlement entre en vigueur le 1er janvier 1992.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+###### Art. 7 Organisation par le Service des contrôles et des soins pour les établissements scolaires (art. 11 al. 2 LMDS) – Stationnement pour les contrôles
 
-imprimé en livrets.
+<sup>1</sup> Le Service stationne au sein de l'établissement scolaire, à la condition que 50 élèves environ par jour (ou 30 élèves environ pour une matinée ou 20 élèves environ pour un après-midi) puissent être contrôlés.
 
-3
+<sup>2</sup> Si cette condition n'est pas remplie, le choix suivant appartient à la commune:
+
+- a) soit elle indique le lieu du regroupement en prenant la responsabilité et en assurant les coûts du transport des élèves, afin de respecter l'article 6 al. 1 du présent règlement; le coût du déplacement de la clinique mobile est alors facturé à la commune du lieu de stationnement, à charge pour elle d'en demander le remboursement aux autres communes concernées;
+- b) soit elle renonce aux contrôles en clinique mobile; dès lors, le Service convoque les élèves individuellement avec les parents pour le contrôle et le nettoyage dentaire en clinique fixe.
+
+<sup>3</sup> Les communes mettent gratuitement à la disposition de la clinique mobile les infrastructures externes nécessaires (place de stationnement, électricité, évacuation des déchets).
+
+###### Art. 8 Frais de contrôle et de soins (art. 11 al. 4 et 5 LMDS)
+
+<sup>1</sup> Les coûts des contrôles et des soins dispensés par le Service sont débités ou crédités sur le compte courant des communes auprès de l'Administration des finances.
+
+<sup>2</sup> Le coût lié au déplacement de la clinique mobile est fondé sur un coût forfaitaire moyen, indépendamment du degré d'éloignement de la commune. Le montant est arrêté par voie d'ordonnance de la Direction de la santé et des affaires sociales.
+
+<sup>3</sup> Les communes peuvent tenir compte de l'éventuelle participation de tiers (assurances sociales ou autres) aux coûts des contrôles et des soins.
+
+###### Art. 9 Etablissements spécialisés
+
+<sup>1</sup> Les contrôles des élèves fréquentant les établissements spécialisés sont en principe effectués dans une clinique fixe, sous réserve d'une convention entre le Service et l'établissement prévoyant le contrôle dans une clinique mobile.
+
+<sup>2</sup> Le Service facture aux communes de domicile, ou, si l'élève est sous tutelle, à sa commune de résidence, les coûts des contrôles et des soins. Le coût lié au déplacement de la clinique mobile est facturé aux établissements spécialisés.
+
+###### Art. 10 Exécution des soins (art. 11 al. 2 LMDS)
+
+<sup>1</sup> Avant tout traitement, les représentants légaux signent un devis. Celui-ci peut leur être transmis, si nécessaire, par l'intermédiaire des responsables d'établissement et des directions des écoles du cycle d'orientation et des écoles spécialisées, dans le respect de la législation sur la protection des données.
+
+###### Art. 11 Médecin dentiste-conseil (art. 19 al. 2 LMDS)
+
+<sup>1</sup> Le ou la médecin dentiste-conseil a notamment les attributions suivantes:
+
+- a) définir le contenu obligatoire de l'enseignement théorique et pratique de la prophylaxie;
+- b) assurer la formation continue des éducateurs et éducatrices en hygiène dentaire du Service et assumer la responsabilité de la qualité des prestations fournies en matière de prophylaxie dentaire;
+- c) exercer la surveillance médicale des médecins dentistes scolaires au sens de l'article 19 al. 2 et 3 de la loi;
+- d) prendre les mesures appropriées au sens de l'article 13 al. 2 de la loi;
+- e) traiter des réclamations au sens de l'article 21 de la loi.
+
+###### Art. 12 Procédure de réclamation (art. 21 LMDS)
+
+<sup>1</sup> Avec l'accord des patients et patientes, le ou la médecin dentiste-conseil peut préalablement transmettre la réclamation à la Commission d'expertise médico-dentaire (ci-après: la Commission) de la Société suisse des médecins dentistes, section fribourgeoise (ci-après: SSO-Fribourg), pour conciliation. Si aucun accord n'est trouvé entre les parties, le dossier lui est retourné pour décision.
+
+<sup>2</sup> Si le ou la médecin dentiste scolaire n'est pas membre de la SSO-Fribourg, la transmission du dossier à la Commission nécessite l'accord des deux parties.
+
+<sup>3</sup> La Commission peut percevoir un dédommagement auprès des parties.
+
+###### Art. 13 Emoluments du Service pour les tâches de surveillance (art. 19 al. 4 et 21 al. 1 LMDS)
+
+<sup>1</sup> Les émoluments perçus par le Service se composent:
+
+- a) d'un émolument de base;
+- b) des frais de personnel selon un coût horaire moyen.
+
+<sup>2</sup> L'émolument de base comprend les frais relatifs à l'ouverture du dossier, l'administration générale de l'activité ainsi que le traitement du dossier ne nécessitant pas d'action au-delà d'une heure de travail. Il est fixé à 300 francs par dossier.
+
+<sup>3</sup> Les frais de personnel sont calculés selon le temps effectivement employé, arrondi à la demi-heure supérieure. Ils concernent toutes les prestations non couvertes par l'émolument de base. Le coût horaire est fixé à 180 francs.
+
+###### Art. 14 Abrogation
+
+<sup>1</sup> Le règlement du 26 novembre 1991 d'exécution de la loi du 27 septembre 1990 sur la prophylaxie et les soins dentaires scolaires (RSF 413.5.11) est abrogé.
+
+###### Art. 15 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> août 2016.
+
+2016_089
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 21.06.2016 | Acte | acte de base | 01.08.2016 | 2016_089 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 21.06.2016 | 01.08.2016 | 2016_089 |
