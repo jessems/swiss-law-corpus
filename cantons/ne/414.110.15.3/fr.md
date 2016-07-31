@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.3"
 title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/64675/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/64676/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12438"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ type Economie, modèle i (intégré) en école à plein temps
 
 Etat au
 er
-1 avril 2016
+1 août 2016
 
-La Cheffe du Département de l'éducation et de la famille,
+La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
 20021);
 vu l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée
@@ -543,13 +543,13 @@ interdisciplinaire
 
 note d'école (TIB) et note du TIP
 
-Art. 33 1Le travail interdisciplinaire constitue une branche de la maturité
+Art. 332) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
 2
 
 Il comprend à parts égales, la note du travail interdisciplinaire centré sur un
-projet (TIP) et la note d'école (TIB), la moyenne est arrondie à la première
-décimale.
+projet (TIP) et la note d'école (TIB), la moyenne est arrondie au demi-point ou
+à l'entier.
 3
 
 La note du TIP se compose à parts égales de l'évaluation de la démarche, du
@@ -603,20 +603,28 @@ cas de force majeure peuvent être pris en considération.
 
 Les élèves qui se présentent pour la 3e fois au CFC sont admis en tant que
 candidats libres. Ils sont soumis à une taxe d'examen.
+
+2)
+
+er
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+
+7
+
+414.110.15.3
 Manquements
 
 Art. 37 En cas d'absence injustifiée, d'indiscipline, de manquement grave
 durant l'examen (tels que fraude ou tentative de fraude), les candidats sont
-7
-
-414.110.15.3
 exclus de la procédure de qualification. Le renvoi est considéré comme un
 échec. Les candidats ne peuvent se prévaloir d'aucun acquis pour la session
 d'examen en cours et ne peuvent pas consulter leurs épreuves.
+
 Note de CFC et
 MP
 
-Art. 382)
+Art. 383)
 suit:
 
 1
@@ -740,8 +748,7 @@ arrondie au demi ou à l'entier
 Deux moyennes générales sont calculées pour le CFC:
 
 a) pour les branches de la partie entreprise: la branche 3 compte double;
-b) pour les branches de la partie scolaire: la branche 5 compte double.
-2)
+3)
 
 8
 
@@ -750,6 +757,7 @@ er
 Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
 
 414.110.15.3
+b) pour les branches de la partie scolaire: la branche 5 compte double.
 Conditions de
 réussite du CFC
 
@@ -788,12 +796,8 @@ Art. 43 La mention "Très bien" est décernée aux candidats obtenant le
 certificat de maturité avec une moyenne générale de 5.5 au moins et la
 mention "Bien" à ceux dont la moyenne générale est de 5.0 au moins.
 
-Articulation CFC et Art. 44
+Articulation CFC et Art. 44 1La personne qui échoue à l'examen de MP reçoit le CFC pour autant
 MP
-
-1
-
-La personne qui échoue à l'examen de MP reçoit le CFC pour autant
 qu'elle remplisse les conditions requises pour l'obtenir.
 2
 
@@ -885,7 +889,7 @@ Recours
 Art. 48 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
 selon la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19793).
+19794).
 
 Entrée en vigueur
 
@@ -900,7 +904,7 @@ présent règlement.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-3)
+4)
 
 10
 
