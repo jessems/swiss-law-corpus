@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.112"
 title: "Reglement zum Schulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/108872/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/108881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20475"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Reglement
 zum Schulgesetz *
-Vom 10. Juni 1992 (Stand 1. August 2013)
+Vom 10. Juni 1992 (Stand 1. August 2016)
 
 Der Bildungsrat des Kantons Zug,
 gestützt auf § 65 Abs. 3a des Schulgesetzes vom 27. September 19901), *
@@ -101,22 +101,28 @@ Lernzielanpassungen
 1
 Lernzielanpassungen sind Massnahmen der besonderen Förderung.
 2
-Vorübergehende Lernzielanpassungen in einem oder mehreren Fächern
-können in der Regel für maximal zwei Jahre angeordnet werden, dies
-a) als Folge eines besonderen Ereignisses;
-b) bei Schülern mit ungenügenden Deutschkenntnissen;
-c) bei Schülern mit fehlendem Fremdsprachenunterricht vor der Wohnsitznahme im Kanton Zug.
+Vorübergehende Lernzielanpassungen können in der Regel für maximal
+zwei Jahre angeordnet werden, dies *
+a) * in einem oder mehreren Fächern:
+1. * als Folge besonderer Ereignisse;
+2. * bei Schülern mit ungenügenden Deutschkenntnissen;
+3. * bei Schülern mit fehlendem Fremdsprachenunterricht vor der
+Wohnsitznahme im Kanton Zug.
+b) * in mehreren Fächern:
+1. * bei Schülern mit Beeinträchtigungen im Lernen, die Lernzielanpassungen notwendig machen, und gestützt auf die Stellungnahme des Schulpsychologischen Dienstes.
+c) * …
 3
 Überdauernde Lernzielanpassungen in einem oder mehreren Fächern können angeordnet werden, wenn die Lernziele deutlich nicht erreicht werden
 und die mutmassliche Leistungsentwicklung zeigt, dass dies auch künftig
 der Fall sein wird.
+3a
+Sofern keine Lernbehinderung vorliegt, dürfen überdauernde Lernzielanpassungen, mit Ausnahme bei Vorliegen einer schweren Lese-RechtschreibStörung, in maximal zwei Fächern vorgenommen werden. *
 4
 In Ausnahmefällen ist im Zusammenhang mit überdauernden Lernzielanpassungen eine Dispensation von einem oder mehreren Fächern möglich.
 § 6b *
 Laufbahnbestimmende Massnahmen
 1
-Laufbahnbestimmende Massnahmen sind die überdauernden Lernzielanpassungen in mehreren Fächern oder die Zuweisung in eine Kleinklasse für
-besondere Förderung.
+Als laufbahnbestimmende Massnahmen werden die überdauernden Lernzielanpassungen aufgrund einer Lernbehinderung bezeichnet, die dazu führen, dass der Schüler in Bezug auf seine schulischen und beruflichen Laufbahnmöglichkeiten eingeschränkt wird. *
 § 6c *
 Schulisches Standortgespräch
 1
@@ -125,6 +131,9 @@ Standortgespräche mit allen Beteiligten statt.
 2
 Förderziele, Massnahmen, Zuständigkeiten sowie die Dauer bis zur Überprüfung werden protokolliert.
 
+3
+
+412.112
 4. Hausaufgaben
 § 7
 Grundsatz
@@ -134,9 +143,6 @@ a) die in der Schule erworbenen Kenntnisse zu festigen;
 b) die Schüler durch persönliches Beobachten und angemessene Materialbeschaffung für den Unterricht zu interessieren;
 c) * den Erziehungsberechtigten einen Einblick in die schulische Arbeit
 der Kinder zu ermöglichen.
-3
-
-412.112
 § 8
 Umfang
 1
@@ -166,13 +172,12 @@ Die Verkehrsinstruktion wird von Fachleuten der Polizei während der ordentliche
 2
 Pro Schuljahr hat die Verkehrsinstruktion im Kindergarten und in der Primarstufe zweimal, in der Real- und Sekundarschule einmal zu erfolgen.
 § 10 *
+4
 
 …
 
+412.112
 6. … *
-
-4
-
 § 11 *
 
 …
@@ -181,7 +186,6 @@ Pro Schuljahr hat die Verkehrsinstruktion im Kindergarten und in der Primarstufe
 
 …
 
-412.112
 7. Planungs- und Kontrollaufgaben des Lehrers
 § 13
 1
@@ -200,33 +204,27 @@ Lehrer hat Notentabellen oder Beobachtungsunterlagen und eine Absenzenkontrolle,
 
 …
 
-9. Konferenzen
-§ 16
-Stufenkonferenzen
-1
-Die Stufenkonferenzen befassen sich mit stufenspezifischen Erziehungs-,
-Bildungs- und Schulfragen. Sie werden von einem Vorstand geleitet, der
-sich aus 5 bis 7 Mitgliedern zusammensetzt und von der Stufe gewählt wird.
-Nach jeder Sitzung und Konferenz ist dem Bildungsrat ein Kurzprotokoll
-zuzustellen. *
-2
-Es bestehen folgende Konferenzen: Kindergartenstufe; Unterstufe; Mittelstufe I; Mittelstufe II; Realschulstufe; Sekundarschulstufe; Sonderschulund Kleinklassenstufe (inkl. Logopädie, Legasthenie-, Dyskalkulie- und
-psychomotorische Therapie); Textiles Werken und Hauswirtschaft.
-Jede Lehrperson gehört obligatorisch der Stufenkonferenz jener Schulstufe
-oder Fachgruppe an, in welcher sie unterrichtet.
-§ 17 *
-Stufenpräsidentenkonferenz
-1
-Die Präsidentenkonferenz aller Stufenkonferenzen befasst sich mit stufenübergreifenden Schulfragen und koordiniert die vom Bildungsrat angeordnete Jahresversammlung aller Stufenkonferenzen.
+9. … *
+9a. Obligatorische Anlässe der Lehrpersonen *
+§ 16 *
 
+…
+
+§ 16a *
+Lehrerinnen- und Lehrertag
+1
+Die Direktion für Bildung und Kultur organisiert in Zusammenarbeit mit
+den Leitungen der Fachgruppen den Lehrerinnen- und Lehrertag.
+§ 17 *
+
+…
+
+§ 18 *
+
+…
 5
 
 412.112
-§ 18
-Entschädigungen
-1
-Die Entschädigung für die Konferenzen richtet sich nach separaten Beschlüssen der Direktion für Bildung und Kultur und der Finanzdirektion.
-
 10. *
 § 19 *
 
@@ -263,18 +261,19 @@ c) Anstellung von Lehrpersonen mit einem von der Schweizerischen
 Konferenz der kantonalen Erziehungsdirektoren anerkannten Lehrdiplom oder einer Lehrbewilligung der Direktion für Bildung und Kultur;
 d) Gewähr, dass die Schüler weder psychologisch noch religiös abhängig
 gemacht werden.
-
-6
-
-412.112
 § 25
 Abgabe zugerische Zeugnisse *
 1
 Der Bildungsrat kann Privatschulen die Abgabe der zugerischen Zeugnisse
 bewilligen, wenn sie die zugerischen Lehrpläne verwenden, die gleiche Stufenbezeichnung benützen und nur Schüler aufnehmen, die auch an den öffentlich-rechtlichen Schulen den entsprechenden Schularten zugewiesen
 würden. *
+6
+
+412.112
 2
+
 …*
+
 § 25a *
 Privatschulung
 1
@@ -294,9 +293,6 @@ gemacht werden;
 f)
 Nachweis über die Gewährleistung der sozialen Integration der Kinder.
 
-7
-
-412.112
 13. Schlussbestimmungen
 § 26
 Aufgehobene Erlasse
@@ -309,22 +305,26 @@ c) Verordnung VI zum Schulgesetz, Lehrerkonferenz vom 20. März
 19783);
 d) Richtlinien über die Blockzeiten an den gemeindlichen Kindergärten
 und Primarschulen im Kanton Zug vom 27. Februar 19914).
-§ 27
-Inkrafttreten
-1
-Dieses Reglement tritt am 1. August 1992 in Kraft. *
 
 1)
 2)
 3)
 4)
 
-8
-
 GS 19, 721
 GS 20, 233
 GS 21, 119
 nicht in GS
+
+7
+
+412.112
+§ 27
+Inkrafttreten
+1
+Dieses Reglement tritt am 1. August 1992 in Kraft. *
+
+8
 
 412.112
 
@@ -540,6 +540,22 @@ Beschluss
 08.07.2013
 08.07.2013
 08.07.2013
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+06.04.2016
+06.04.2016
+06.04.2016
+06.04.2016
+06.04.2016
+06.04.2016
 
 10
 
@@ -561,6 +577,22 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 § 1 Abs. 1
@@ -580,6 +612,22 @@ Titel 12.
 § 25
 § 25 Abs. 1
 § 25a
+§ 6a Abs. 2
+§ 6a Abs. 2, a)
+§ 6a Abs. 2, a), 1.
+§ 6a Abs. 2, a), 2.
+§ 6a Abs. 2, a), 3.
+§ 6a Abs. 2, b)
+§ 6a Abs. 2, b), 1.
+§ 6a Abs. 2, c)
+§ 6a Abs. 3a
+§ 6b Abs. 1
+Titel 9.
+Titel 9a.
+§ 16
+§ 16a
+§ 17
+§ 18
 
 Änderung
 geändert
@@ -599,6 +647,22 @@ Titel geändert
 Titel geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 2013/041
@@ -618,6 +682,22 @@ GS 2013/041
 GS 2013/041
 GS 2013/041
 GS 2013/041
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/015
+GS 2016/015
+GS 2016/015
+GS 2016/015
+GS 2016/015
+GS 2016/015
 
 412.112
 
@@ -644,21 +724,21 @@ Titel 3.
 §6
 Titel 3a
 § 6a
+§ 6a Abs. 2
+§ 6a Abs. 2, a)
+§ 6a Abs. 2, a), 1.
+§ 6a Abs. 2, a), 2.
+§ 6a Abs. 2, a), 3.
+§ 6a Abs. 2, b)
+§ 6a Abs. 2, b), 1.
+§ 6a Abs. 2, c)
+§ 6a Abs. 3a
 § 6b
+§ 6b Abs. 1
 § 6c
 § 7 Abs. 1, c)
 § 8 Abs. 3, c)
 § 10
-Titel 6.
-§ 11
-§ 12
-Titel 8.
-Titel 8.
-§ 14
-§ 14 Abs. 1
-§ 15
-§ 15 Abs. 1
-§ 16 Abs. 1
 
 Beschluss
 10.06.1992
@@ -682,20 +762,20 @@ Beschluss
 09.07.2007
 08.07.2013
 08.07.2013
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
 08.07.2013
+02.12.2015
 08.07.2013
 08.07.2013
 27.03.1995
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-08.07.2013
-08.07.2013
-09.07.2007
-08.07.2013
-09.07.2007
 09.07.2007
 
 Inkrafttreten
@@ -720,20 +800,20 @@ Inkrafttreten
 01.08.2007
 01.08.2013
 01.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 01.08.2013
+01.08.2016
 01.08.2013
 01.08.2013
 01.08.1995
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2013
-01.08.2013
-01.08.2007
-01.08.2013
-01.08.2007
 01.08.2007
 
 Änderung
@@ -758,21 +838,21 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
+eingefügt
 geändert
 geändert
+aufgehoben
 
 GS Fundstelle
 GS 24, 71
@@ -796,27 +876,43 @@ GS 29, 283
 GS 29, 283
 GS 2013/041
 GS 2013/041
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
+GS 2016/031
 GS 2013/041
+GS 2016/031
 GS 2013/041
 GS 2013/041
 GS 25, 157
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 2013/041
-GS 2013/041
-GS 29, 283
-GS 2013/041
-GS 29, 283
 GS 29, 283
 
 11
 
 412.112
 Element
+Titel 6.
+§ 11
+§ 12
+Titel 8.
+Titel 8.
+§ 14
+§ 14 Abs. 1
+§ 15
+§ 15 Abs. 1
+Titel 9.
+Titel 9a.
+§ 16
+§ 16 Abs. 1
+§ 16a
 § 17
+§ 17
+§ 18
 Titel 10.
 § 19
 § 20
@@ -838,6 +934,22 @@ Titel 12.
 
 Beschluss
 09.07.2007
+09.07.2007
+09.07.2007
+09.07.2007
+08.07.2013
+08.07.2013
+09.07.2007
+08.07.2013
+09.07.2007
+06.04.2016
+06.04.2016
+06.04.2016
+09.07.2007
+06.04.2016
+09.07.2007
+06.04.2016
+06.04.2016
 19.06.2008
 19.06.2008
 19.06.2008
@@ -857,6 +969,22 @@ Beschluss
 
 Inkrafttreten
 01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2013
+01.08.2013
+01.08.2007
+01.08.2013
+01.08.2007
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2007
+01.08.2016
+01.08.2007
+01.08.2016
+01.08.2016
 01.08.2008
 01.08.2008
 01.08.2008
@@ -875,7 +1003,23 @@ Inkrafttreten
 01.08.2007
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
 totalrevidiert
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -895,6 +1039,22 @@ geändert
 
 GS Fundstelle
 GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 2013/041
+GS 2013/041
+GS 29, 283
+GS 2013/041
+GS 29, 283
+GS 2016/015
+GS 2016/015
+GS 2016/015
+GS 29, 283
+GS 2016/015
+GS 29, 283
+GS 2016/015
+GS 2016/015
 GS 29, 821
 GS 29, 821
 GS 29, 821
