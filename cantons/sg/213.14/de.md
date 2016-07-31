@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.14"
 title: "Verordnung zum Personalrecht der Volksschul-Lehrpersonen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/72347/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/185347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14315"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Personalrecht der Volksschul-Lehrpersonen
-vom 23. Dezember 2014 (Stand 1. August 2015)
+vom 23. Dezember 2014 (Stand 1. August 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -46,7 +46,8 @@ a) Grundsatz
 
 Für die Klasse wird einer Lehrperson die Klassenverantwortung übertragen.
 
-Der Beschäftigungsgrad der Klassen-Lehrperson beträgt im Kindergarten wenigstens 45 Prozent, in Primarschule und Kleinklassen sowie auf der Oberstufe wenigstens 50 Prozent.
+Der Beschäftigungsgrad der Klassen-Lehrperson beträgt im Kindergarten wenigstens 45 Prozent, in Primarschule und Kleinklassen sowie auf der Oberstufe
+wenigstens 50 Prozent.
 2
 
 1
@@ -71,13 +72,11 @@ Art. 4
 
 Lehrdiplom für eine Auswahl von Fächern
 
-Wer ein anerkanntes Lehrdiplom einer pädagogischen Hochschule für wenigstens
-sechs Fächer der Primarschule besitzt, ist für alle Fächer der Primarschule gleichwertig qualifiziert.
+Wer ein anerkanntes Lehrdiplom einer pädagogischen Hochschule für wenigstens sechs Fächer der Primarschule besitzt, ist für alle Fächer der Primarschule
+gleichwertig qualifiziert.
 1
 
-Wer ein anerkanntes Lehrdiplom einer pädagogischen Hochschule für wenigstens
-drei Fächer der Oberstufe besitzt, ist für alle Fächer der Oberstufe gleichwertig
-qualifiziert.
+Wer ein anerkanntes Lehrdiplom einer pädagogischen Hochschule für wenigstens drei Fächer der Oberstufe besitzt, ist für alle Fächer der Oberstufe gleichwertig qualifiziert.
 2
 
 Wer ein anerkanntes Lehrdiplom einer pädagogischen Hochschule für weniger
@@ -109,9 +108,7 @@ Vor Abschluss des Arbeitsvertrags werden am letzten Arbeitsort Referenzen eingeh
 Können keine Referenzen eingeholt werden, wird im Kanton, in dem das Lehrdiplom ausgestellt wurde, eine Bestätigung der Berufszulassung eingeholt.
 2
 
-Vorbehalten bleibt die Erkundigung beim Generalsekretariat der Schweizerischen
-Konferenz der kantonalen Erziehungsdirektoren (EDK), ob die Berufszulassung als
-entzogen gemeldet wurde.
+Vorbehalten bleibt die Erkundigung beim Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), ob die Berufszulassung als entzogen gemeldet wurde.
 3
 
 4
@@ -137,8 +134,8 @@ Der Arbeitsvertrag erwähnt:
 a) die Art der Tätigkeit;
 b) ob das Arbeitsverhältnis unbefristet oder befristet ist und die Dauer einer Befristung;6
 c) den Beschäftigungsgrad;7
-d) ob und in welchem Umfang Klassenverantwortung getragen wird;8
-e) die Gewichtung der Arbeitsfelder9 im Rahmen der Bandbreiten nach dem Reglement des Erziehungsrates10;
+d) ob und in welchem Umfang Klassenverantwortung getragen wird; 8
+e) die Gewichtung der Arbeitsfelder 9 im Rahmen der Bandbreiten nach dem Reglement des Erziehungsrates10;
 f) ob ausnahmsweise trotz Klassenverantwortung auf die schwächere Gewichtung des Arbeitsfelds Unterricht und die stärkere Gewichtung des Arbeitsfelds
 Schülerinnen und Schüler verzichtet wird, und die Begründung des Verzichts;
 g) eine Stellenteilung und die andere Lehrperson.11
@@ -163,6 +160,14 @@ b) dass das Arbeitsverhältnis befristet ist, und die Dauer;
 c) den Beschäftigungsgrad.
 3
 
+Art. 10
+
+d) Verfahren
+
+Der Arbeitsvertrag wird vom Schulrat oder von der zuständigen Stelle der
+Gemeinde einerseits und von der Lehrperson anderseits unterzeichnet.
+1
+
 5
 6
 7
@@ -182,14 +187,6 @@ Vgl. Art. 68bis VSG, sGS 213.1.
 3
 
 213.14
-Art. 10
-
-d) Verfahren
-
-Der Arbeitsvertrag wird vom Schulrat oder von der zuständigen Stelle der
-Gemeinde einerseits und von der Lehrperson anderseits unterzeichnet.
-1
-
 Art. 11
 1
 
@@ -239,7 +236,12 @@ a) Bezug von Ferien im Umfang, wie er im vergleichbaren Erwerbsleben üblich
 ist;
 b) Ausgleich der Arbeitszeit, die in der Unterrichtszeit das im vergleichbaren Erwerbsleben Übliche überschreitet;
 c) Vor- und Nachbereitung der Arbeit im Arbeitsfeld Unterricht in der Unterrichtszeit;
+d) Arbeit in den Arbeitsfeldern Schülerinnen und Schüler, Schule sowie Lehrperson.
 1
+
+2
+
+Sie berücksichtigt die Koordination im Kollegium.
 
 12
 13
@@ -250,11 +252,6 @@ Art. 8 Bst. e dieses Erlasses.
 Art. 78bis Abs. 2 Bst. a VSG, sGS 213.1.
 
 213.14
-d) Arbeit in den Arbeitsfeldern Schülerinnen und Schüler, Schule sowie Lehrperson.
-2
-
-Sie berücksichtigt die Koordination im Kollegium.
-
 Art. 15
 1
 
@@ -303,6 +300,13 @@ wird der zusätzlich erteilte Unterricht entschädigt. Die Entschädigung beträ
 3,143 Prozent des Jahreslohns je Jahreswochenlektion.
 2
 
+Art. 18
+
+c) Verhältnis zum Arbeitsvertrag
+
+Übertragung und Ausgleich von zusätzlichem Unterricht verändern die Gewichtung der Arbeitsfelder nach Arbeitsvertrag nicht.
+1
+
 14
 15
 16
@@ -314,13 +318,6 @@ Art. 15 dieses Erlasses.
 5
 
 213.14
-Art. 18
-
-c) Verhältnis zum Arbeitsvertrag
-
-Übertragung und Ausgleich von zusätzlichem Unterricht verändern die Gewichtung der Arbeitsfelder nach Arbeitsvertrag nicht.
-1
-
 Art. 19
 
 Zusätzliche Arbeit in den Arbeitsfeldern Schülerinnen und Schüler,
@@ -369,6 +366,8 @@ Qualifikation
 Wer höher entlöhnten Unterricht erteilt, als es dem Lehrdiplom oder der diesem
 gleichwertigen Qualifikation entspricht, erhält:
 a) den Lohn der Klasse 1 für den erteilten Unterricht;
+b) den Lohn für Unterricht nach dem jeweils anerkannten Lehrdiplom oder
+gleichwertiger Qualifikation, sobald er höher ist.
 1
 
 17
@@ -380,8 +379,6 @@ Art. 78quinquies Abs. 2 Bst. b VSG, sGS 213.1.
 Art. 1 Abs. 2 LLG, sGS 213.51.
 
 213.14
-b) den Lohn für Unterricht nach dem jeweils anerkannten Lehrdiplom oder
-gleichwertiger Qualifikation, sobald er höher ist.
 Wer tiefer entlöhnten Unterricht erteilt, als es dem jeweils anerkannten Lehrdiplom oder der diesem gleichwertigen Qualifikation entspricht, oder wer für eine
 Gruppe von Fächern diplomiert oder gleichwertig qualifiziert ist und vorübergehend im Rahmen des Arbeitsverhältnisses für die Fächer, für die ein Lehrdiplom
 besteht, weitere Fächer unterrichtet,19 erhält den Lohn für den erteilten Unterricht.
@@ -421,23 +418,25 @@ a) Grundsätze
 
 Wer neu oder nach einem Unterbruch in ein Arbeitsverhältnis tritt, wird aufgrund anrechenbarer Arbeitsjahre einer Lohnklasse zugeteilt. Vorbehalten sind:
 a) ein Aussetzen der Stufenanstiege innerhalb der Lohnklassen des Staatspersonals durch die Regierung, wenn die Finanzlage des Kantons oder die
-Wirtschaftslage es erfordert haben. 21 Das Bildungsdepartement informiert, für
+Wirtschaftslage es erfordert haben.21 Das Bildungsdepartement informiert, für
 welche Kalenderjahre keine Arbeitsjahre anrechenbar sind;
+b) ein Verzicht auf Beförderung in die nächste Lohnklasse wegen nicht guter
+Leistungen.22
 1
 
 19
 20
 21
+22
 
 Vgl. Art. 4 Abs. 3 dieses Erlasses.
 Art. 2 Abs. 1 Bst. b Satz 2 LLG, sGS 213.51.
 Art. 71 Abs. 2 PersV, sGS 143.11.
+Vgl. Art. 3 Abs. 1 LLG, sGS 213.51.
 
 7
 
 213.14
-b) ein Verzicht auf Beförderung in die nächste Lohnklasse wegen nicht guter
-Leistungen.22
 Lehrperson und Gemeinde, in der sie unterrichtet hat, sind bezüglich anrechenbarer Arbeitsjahre auskunftspflichtig.
 2
 
@@ -458,17 +457,25 @@ b) als halbes Arbeitsjahr:
 
 Andere hauptberufliche Tätigkeit oder Kindererziehung in der Familie ist für
 Kindergarten-, Primar- und Fachunterricht ab dem vollendeten 22. sowie für
-Real-, Sekundar- und Kleinklassenunterricht ab dem vollendeten 24. Altersjahr anrechenbar.
+Real-, Sekundar- und Kleinklassenunterricht ab dem vollendeten 24. Altersjahr
+anrechenbar.
 2
 
 Sind für ein Kalenderjahr weder genügend Arbeitszeit noch andere hauptberufliche Tätigkeit oder Kindererziehung in der Familie anrechenbar, wird die Arbeitszeit dieses Kalenderjahrs zur Arbeitszeit des folgenden Kalenderjahrs hinzugerechnet.
 3
 
+Art. 26a*
+
+c) Einstiegslohn von Kindergarten- und Primarlehrpersonen 23
+
+Der Lohn der Lohnklassen 1 und 2 wird für Kindergarten- und Primarlehrpersonen auf den Betrag der Lohnklasse 3 erhöht.
+1
+
 Art. 27
 
 Beförderung
 
-Die Lehrperson wird auf Beginn des nächsten Kalenderjahrs in die nächste Lohnklasse befördert, wenn sie gute Leistungen erbringt 23 und wenn ihr für das laufende Jahr ein Arbeitsjahr nach Art. 26 dieses Erlasses angerechnet werden kann.
+Die Lehrperson wird auf Beginn des nächsten Kalenderjahrs in die nächste Lohnklasse befördert, wenn sie gute Leistungen erbringt 24 und wenn ihr für das laufende Jahr ein Arbeitsjahr nach Art. 26 dieses Erlasses angerechnet werden kann.
 1
 
 Art. 28
@@ -476,17 +483,17 @@ Art. 28
 Treueprämie und Intensivweiterbildung
 
 Massgeblich für die Auszahlung einer Treueprämie sowie für die Absolvierung
-der Intensivweiterbildung nach Art. 6 des Gesetzes über den Lohn der VolksschulLehrpersonen 24 sind die an der öffentlichen Volksschule oder einer anerkannten
+der Intensivweiterbildung nach Art. 6 des Gesetzes über den Lohn der VolksschulLehrpersonen25 sind die an der öffentlichen Volksschule oder einer anerkannten
 privaten Sonderschule im Kanton St.Gallen geleisteten Arbeitsjahre.
 1
 
-22
 23
 24
+25
 
 8
 
-Vgl. Art. 3 Abs. 1 LLG, sGS 213.51.
+Art. 2 Abs. 2 LLG, sGS 213.51.
 Art. 3 LLG, sGS 213.51.
 sGS 213.51.
 
@@ -506,14 +513,14 @@ die Konvente gewähren.
 VII. Schlussbestimmungen
 Art. 30
 
-25
+26
 
 Art. 31
 
-26
+27
 
-25
 26
+27
 
 (7.)
 
@@ -527,29 +534,37 @@ Der Vollzugsbeginn wird nicht aufgeführt.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 26a
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 nGS-Fundstelle
 2015-058
+2016-057
 
 Erlassdatum Vollzugsbeginn
 23.12.2014
 01.08.2015
+02.02.2016
+01.08.2016
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 23.12.2014
 01.08.2015
+Erlass
+02.02.2016
+01.08.2016
+Art. 26a
 
 10
 
-Bestimmung
-Erlass
-
 Änderungstyp
 Grunderlass
+eingefügt
 
 nGS-Fundstelle
 2015-058
+2016-057
