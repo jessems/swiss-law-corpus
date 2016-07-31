@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/125970/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/125978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le personnel (OPers)
-du 18.05.2005 (état au 01.03.2016)
+du 18.05.2005 (état au 01.08.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 109, alinéa 1 de la loi du 16 septembre 2004 sur le personnel
@@ -2533,11 +2533,10 @@ c*
 d*
 e*
 
-personnel soignant des services psychiatriques et de l’Office de la
-privation de liberté et des mesures d’encadrement,
+personnel soignant des services psychiatriques et de l'Office de
+l'exécution judiciaire,
 personnel d’encadrement ainsi que collaborateurs et collaboratrices du
-service de sécurité à l’Office de la privation de liberté et des mesures
-d’encadrement,
+service de sécurité à l'Office de l'exécution judiciaire,
 collaborateurs et collaboratrices de l’entretien des routes à l’Office des
 ponts et chaussées,
 concierges,
@@ -7138,6 +7137,9 @@ Décision
 28.10.2015
 28.10.2015
 20.01.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 92
 Entrée en
@@ -7177,6 +7179,9 @@ vigueur
 01.01.2016
 01.01.2016
 01.03.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Elément
 
@@ -7219,6 +7224,9 @@ Titre T4
 Art. T4-1
 Annexe 1
 Annexe 1
+Art. 119 al. 1, a
+Art. 119 al. 1, b
+Annexe 1
 
 modifié
 modifié
@@ -7254,6 +7262,9 @@ modifié
 introduit
 introduit
 Contenu modifié
+Contenu modifié
+modifié
+modifié
 Contenu modifié
 
 14-96
@@ -7291,6 +7302,9 @@ Contenu modifié
 15-85
 15-85
 16-007
+16-042
+16-042
+16-042
 
 93
 
@@ -8509,6 +8523,8 @@ Titre 5.5
 Art. 119 al. 1
 Art. 119 al. 1
 Art. 119 al. 1, a
+Art. 119 al. 1, a
+Art. 119 al. 1, b
 Art. 119 al. 1, b
 Art. 119 al. 1, c
 Art. 119 al. 1, d
@@ -8523,8 +8539,6 @@ Art. 123 al. 4
 Art. 123 al. 4
 Art. 123 al. 4
 Art. 123 al. 5
-Art. 123 al. 5
-Art. 123 al. 6
 
 28.10.2015
 18.08.2010
@@ -8554,7 +8568,9 @@ Art. 123 al. 6
 22.10.2014
 28.10.2015
 22.10.2014
+08.06.2016
 22.10.2014
+08.06.2016
 22.10.2014
 22.10.2014
 22.10.2014
@@ -8566,8 +8582,6 @@ Art. 123 al. 6
 17.10.2012
 13.09.2006
 26.02.2014
-22.10.2014
-13.09.2006
 22.10.2014
 13.09.2006
 
@@ -8601,7 +8615,9 @@ vigueur
 01.01.2015
 01.01.2016
 01.01.2015
+01.08.2016
 01.01.2015
+01.08.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -8613,8 +8629,6 @@ vigueur
 01.01.2013
 01.01.2007
 01.08.2014
-01.01.2015
-01.01.2007
 01.01.2015
 01.01.2007
 
@@ -8650,7 +8664,9 @@ modifié
 modifié
 modifié
 introduit
+modifié
 introduit
+modifié
 introduit
 introduit
 introduit
@@ -8662,8 +8678,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-introduit
 modifié
 introduit
 
@@ -8695,7 +8709,9 @@ introduit
 14-96
 15-85
 14-96
+16-042
 14-96
+16-042
 14-96
 14-96
 14-96
@@ -8709,8 +8725,6 @@ introduit
 14-31
 14-96
 06-100
-14-96
-06-100
 
 99
 
@@ -8720,6 +8734,8 @@ Elément
 
 Décision
 
+Art. 123 al. 5
+Art. 123 al. 6
 Art. 123 al. 6
 Art. 125 al. 2
 Art. 125 al. 3
@@ -8762,9 +8778,9 @@ Art. 144 al. 1, b
 Art. 144 al. 1, c
 Art. 144 al. 2
 Art. 144 al. 2, a
-Art. 144 al. 2, b
-Art. 144 al. 2, c
 
+22.10.2014
+13.09.2006
 22.10.2014
 13.09.2006
 13.09.2006
@@ -8807,11 +8823,11 @@ Art. 144 al. 2, c
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
-17.10.2012
 
 Entrée en
 vigueur
+01.01.2015
+01.01.2007
 01.01.2015
 01.01.2007
 01.01.2007
@@ -8854,13 +8870,13 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -8903,9 +8919,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
+14-96
+06-100
 14-96
 06-100
 06-100
@@ -8948,8 +8964,6 @@ modifié
 12-93
 12-93
 12-93
-12-93
-12-93
 
 153.011.1
 
@@ -8959,6 +8973,8 @@ Elément
 
 Décision
 
+Art. 144 al. 2, b
+Art. 144 al. 2, c
 Art. 146 al. 3
 Art. 148 al. 1
 Art. 149
@@ -9001,9 +9017,9 @@ Art. 156 al. 4
 Art. 156 al. 4, b
 Art. 156 al. 4, c
 Art. 156 al. 4, d
-Art. 156 al. 4, e
-Art. 157 al. 2
 
+17.10.2012
+17.10.2012
 17.10.2012
 28.10.2015
 13.09.2006
@@ -9046,11 +9062,11 @@ Art. 157 al. 2
 15.10.2008
 15.10.2008
 13.09.2006
-13.09.2006
-22.10.2014
 
 Entrée en
 vigueur
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2016
 01.01.2007
@@ -9093,8 +9109,6 @@ vigueur
 01.01.2009
 01.01.2009
 01.01.2007
-01.01.2007
-01.01.2015
 
 Modification
 
@@ -9102,6 +9116,8 @@ Référence ROB
 
 modifié
 modifié
+modifié
+modifié
 titre modifié
 modifié
 introduit
@@ -9142,9 +9158,9 @@ modifié
 modifié
 introduit
 modifié
-introduit
-abrogé
 
+12-93
+12-93
 12-93
 15-85
 06-100
@@ -9187,8 +9203,6 @@ abrogé
 08-114
 08-114
 06-100
-06-100
-14-96
 
 101
 
@@ -9198,6 +9212,8 @@ Elément
 
 Décision
 
+Art. 156 al. 4, e
+Art. 157 al. 2
 Art. 158 al. 1
 Art. 159
 Art. 160 al. 1
@@ -9240,9 +9256,9 @@ Art. 178 al. 2
 Art. 178a
 Art. 179
 Art. 179 al. 1, a
-Art. 179 al. 1, a
-Art. 179 al. 1, b
 
+13.09.2006
+22.10.2014
 22.10.2014
 22.10.2014
 22.10.2014
@@ -9285,11 +9301,11 @@ Art. 179 al. 1, b
 17.10.2012
 13.09.2006
 13.09.2006
-15.10.2008
-13.09.2006
 
 Entrée en
 vigueur
+01.01.2007
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -9332,13 +9348,13 @@ vigueur
 01.01.2013
 01.01.2007
 01.01.2007
-01.01.2009
-01.01.2007
 
 Modification
 
 Référence ROB
 
+introduit
+abrogé
 modifié
 abrogé
 modifié
@@ -9381,9 +9397,9 @@ modifié
 introduit
 titre modifié
 modifié
-modifié
-modifié
 
+06-100
+14-96
 14-96
 14-96
 14-96
@@ -9426,8 +9442,6 @@ modifié
 12-93
 06-100
 06-100
-08-114
-06-100
 
 153.011.1
 
@@ -9437,6 +9451,8 @@ Elément
 
 Décision
 
+Art. 179 al. 1, a
+Art. 179 al. 1, b
 Art. 179 al. 1, b
 Art. 180 al. 1
 Art. 180 al. 1, c
@@ -9479,9 +9495,9 @@ Art. 196 al. 1, c
 Art. 196 al. 1, c
 Art. 196 al. 1, d
 Art. 196 al. 1, d
-Art. 196 al. 1, d
-Art. 196 al. 1, e
 
+15.10.2008
+13.09.2006
 17.10.2012
 15.10.2008
 13.09.2006
@@ -9524,11 +9540,11 @@ Art. 196 al. 1, e
 22.10.2014
 15.10.2008
 18.08.2010
-22.10.2014
-22.10.2014
 
 Entrée en
 vigueur
+01.01.2009
+01.01.2007
 01.01.2013
 01.01.2009
 01.01.2007
@@ -9571,8 +9587,6 @@ vigueur
 01.01.2015
 01.01.2009
 01.01.2011
-01.01.2015
-01.01.2015
 
 Modification
 
@@ -9583,6 +9597,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 titre modifié
 modifié
 introduit
@@ -9620,9 +9636,9 @@ introduit
 modifié
 introduit
 introduit
-abrogé
-modifié
 
+08-114
+06-100
 12-93
 08-114
 06-100
@@ -9665,8 +9681,6 @@ modifié
 14-96
 08-114
 10-65
-14-96
-14-96
 
 103
 
@@ -9676,6 +9690,8 @@ Elément
 
 Décision
 
+Art. 196 al. 1, d
+Art. 196 al. 1, e
 Art. 197 al. 1
 Art. 197 al. 1
 Art. 197 al. 2
@@ -9718,9 +9734,9 @@ Art. 211 al. 2, c
 Art. 211 al. 2, d
 Art. 211 al. 2, e
 Art. 211 al. 3
-Art. 211 al. 4
-Art. 211 al. 5
 
+22.10.2014
+22.10.2014
 18.08.2010
 22.10.2014
 15.10.2008
@@ -9763,11 +9779,11 @@ Art. 211 al. 5
 19.02.2014
 19.02.2014
 15.10.2008
-15.10.2008
-15.10.2008
 
 Entrée en
 vigueur
+01.01.2015
+01.01.2015
 01.01.2011
 01.01.2015
 01.01.2009
@@ -9810,13 +9826,13 @@ vigueur
 01.06.2014
 01.06.2014
 01.01.2009
-01.01.2009
-01.01.2009
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -9858,10 +9874,10 @@ abrogé
 modifié
 modifié
 introduit
-modifié
-modifié
 modifié
 
+14-96
+14-96
 10-65
 14-96
 08-114
@@ -9904,8 +9920,6 @@ modifié
 14-28
 14-28
 08-114
-08-114
-08-114
 
 153.011.1
 
@@ -9915,6 +9929,8 @@ Elément
 
 Décision
 
+Art. 211 al. 4
+Art. 211 al. 5
 Art. 211 al. 6
 Art. 211 al. 6
 Art. 211 al. 7
@@ -9946,11 +9962,14 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 Annexe 2
 Annexe 2
 Annexe 4
 Annexe 4
 
+15.10.2008
+15.10.2008
 15.10.2008
 23.03.2011
 18.08.2010
@@ -9982,6 +10001,7 @@ Annexe 4
 29.10.2014
 28.10.2015
 20.01.2016
+08.06.2016
 13.09.2006
 18.08.2010
 28.11.2007
@@ -9989,6 +10009,8 @@ Annexe 4
 
 Entrée en
 vigueur
+01.01.2009
+01.01.2009
 01.01.2009
 01.06.2011
 01.01.2011
@@ -10013,13 +10035,14 @@ vigueur
 01.08.2010
 01.01.2011
 01.01.2012
-01.01.2013
 01.01.2012
+01.01.2013
 01.06.2014
 01.01.2014
 01.01.2015
 01.01.2016
 01.03.2016
+01.08.2016
 01.01.2007
 01.01.2011
 01.03.2008
@@ -10033,6 +10056,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -10042,6 +10067,7 @@ introduit
 introduit
 introduit
 introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -10065,6 +10091,8 @@ Contenu modifié
 introduit
 Contenu modifié
 
+08-114
+08-114
 08-114
 11-33
 10-65
@@ -10096,6 +10124,7 @@ Contenu modifié
 14-100
 15-85
 16-007
+16-042
 06-100
 10-65
 08-10
@@ -10106,8 +10135,7 @@ Contenu modifié
 153.011.1-A1
 
 Annexe 1: Classement des fonctions dans les classes de traitement
-(état au 01.03.2016)
-
+(état au 01.08.2016)
 Les fonctions repérées par un astérisque «*» sont suivies par la commission
 d’évaluation conformément à l’article 34a.
 CT
@@ -10169,7 +10197,7 @@ Directeur(trice) des Services psychiatriques du Jura bernois-Bienne-Seelandl
 Recteur/trice de la Haute Ecole Pédagogique (HEP)
 Vice-directeur de clinique I
 Chef(fe) de l’Office de l’économie bernoise
-Chef(fe) de l’Office de la privation de liberté et des mesures d’encadrement
+Chef(fe) de l’Office de l'exécution judiciaire
 Chef(fe) de l’Office des immeubles et des constructions
 Chef(fe) de l’Office du médecin cantonal
 Chef(fe) de l’Office du personnel

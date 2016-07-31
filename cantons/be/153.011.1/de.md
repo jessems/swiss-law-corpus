@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/125970/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/125978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 153.011.1
 
 Personalverordnung (PV)
-vom 18.05.2005 (Stand 01.03.2016)
+vom 18.05.2005 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 109 Absatz 1 des Personalgesetzes vom 16. September
@@ -2140,8 +2140,8 @@ zwischen 20.00 und 06.00 Uhr im Umfang von 20 Prozent gewährt. Sie gilt für
 folgende Personalkategorien in den Gehaltsklassen 1 bis 18: *
 a*
 
-Pflegepersonal in den psychiatrischen Diensten und im Amt für Freiheitsentzug und Betreuung,
-b * Betreuungspersonal und Mitarbeiterinnen und Mitarbeiter im Sicherheitsdienst im Amt für Freiheitsentzug und Betreuung,
+Pflegepersonal in den psychiatrischen Diensten und im Amt für Justizvollzug,
+b * Betreuungspersonal und Mitarbeiterinnen und Mitarbeiter im Sicherheitsdienst im Amt für Justizvollzug,
 c * Mitarbeiterinnen und Mitarbeiter im Strassenunterhalt im Tiefbauamt,
 d * Hauswartinnen und Hauswarte,
 e * Mitarbeiterinnen und Mitarbeiter der Wildhut,
@@ -6393,6 +6393,9 @@ Beschluss
 28.10.2015
 28.10.2015
 20.01.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 153.011.1
 Inkrafttreten
@@ -6420,6 +6423,9 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.03.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 Art. 44 Abs. 5
@@ -6445,6 +6451,9 @@ Art. 197 Abs. 3
 Titel T4
 Art. T4-1
 Anhang 1
+Anhang 1
+Art. 119 Abs. 1, a
+Art. 119 Abs. 1, b
 Anhang 1
 
 Änderung
@@ -6472,6 +6481,9 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+Inhalt geändert
 
 BAG-Fundstelle
 15-85
@@ -6498,6 +6510,9 @@ BAG-Fundstelle
 15-85
 15-85
 16-007
+16-042
+16-042
+16-042
 
 153.011.1
 
@@ -7697,6 +7712,8 @@ Titel 5.5
 Art. 119 Abs. 1
 Art. 119 Abs. 1
 Art. 119 Abs. 1, a
+Art. 119 Abs. 1, a
+Art. 119 Abs. 1, b
 Art. 119 Abs. 1, b
 Art. 119 Abs. 1, c
 Art. 119 Abs. 1, d
@@ -7717,8 +7734,6 @@ Art. 123 Abs. 6
 Art. 125 Abs. 2
 Art. 125 Abs. 3
 Art. 126 Abs. 1
-Art. 126 Abs. 3
-Art. 129
 
 153.011.1
 Beschluss
@@ -7745,7 +7760,9 @@ Beschluss
 22.10.2014
 28.10.2015
 22.10.2014
+08.06.2016
 22.10.2014
+08.06.2016
 22.10.2014
 22.10.2014
 22.10.2014
@@ -7762,8 +7779,6 @@ Beschluss
 22.10.2014
 13.09.2006
 22.10.2014
-13.09.2006
-13.09.2006
 13.09.2006
 13.09.2006
 13.09.2006
@@ -7792,7 +7807,9 @@ Inkrafttreten
 01.01.2015
 01.01.2016
 01.01.2015
+01.08.2016
 01.01.2015
+01.08.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -7809,8 +7826,6 @@ Inkrafttreten
 01.01.2015
 01.01.2007
 01.01.2015
-01.01.2007
-01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
@@ -7839,7 +7854,9 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -7859,8 +7876,6 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
 
 BAG-Fundstelle
 12-93
@@ -7886,7 +7901,9 @@ BAG-Fundstelle
 14-96
 15-85
 14-96
+16-042
 14-96
+16-042
 14-96
 14-96
 14-96
@@ -7906,11 +7923,11 @@ BAG-Fundstelle
 06-100
 06-100
 06-100
-06-100
-06-100
 
 153.011.1
 Element
+Art. 126 Abs. 3
+Art. 129
 Art. 129
 Art. 129
 Art. 129 Abs. 2
@@ -7954,11 +7971,11 @@ Art. 148 Abs. 1
 Art. 149
 Art. 149 Abs. 1
 Art. 149 Abs. 1, a
-Art. 149 Abs. 1, a
-Art. 149 Abs. 1, b
 
 96
 Beschluss
+13.09.2006
+13.09.2006
 18.08.2010
 17.10.2012
 28.10.2015
@@ -8002,10 +8019,10 @@ Beschluss
 13.09.2006
 13.09.2006
 13.09.2006
-17.10.2012
-13.09.2006
 
 Inkrafttreten
+01.01.2007
+01.01.2007
 01.01.2011
 01.01.2013
 01.01.2016
@@ -8049,10 +8066,10 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2013
-01.01.2007
 
 Änderung
+eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -8094,12 +8111,12 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
-eingefügt
 geändert
 eingefügt
 
 BAG-Fundstelle
+06-100
+06-100
 10-65
 12-93
 15-85
@@ -8143,11 +8160,11 @@ BAG-Fundstelle
 06-100
 06-100
 06-100
-12-93
-06-100
 
 97
 Element
+Art. 149 Abs. 1, a
+Art. 149 Abs. 1, b
 Art. 149 Abs. 1, b
 Art. 149 Abs. 1, c
 Art. 149 Abs. 2
@@ -8191,11 +8208,11 @@ Art. 160 Abs. 1
 Titel 6.5
 Art. 160a
 Art. 160b
-Art. 160b Abs. 1
-Art. 160b Abs. 1
 
 153.011.1
 Beschluss
+17.10.2012
+13.09.2006
 17.10.2012
 17.10.2012
 13.09.2006
@@ -8239,10 +8256,10 @@ Beschluss
 13.09.2006
 13.09.2006
 13.09.2006
-17.10.2012
-28.10.2015
 
 Inkrafttreten
+01.01.2013
+01.01.2007
 01.01.2013
 01.01.2013
 01.01.2007
@@ -8286,12 +8303,12 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2013
-01.01.2016
 
 Änderung
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -8333,10 +8350,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
 
 BAG-Fundstelle
+12-93
+06-100
 12-93
 12-93
 06-100
@@ -8380,11 +8397,11 @@ BAG-Fundstelle
 06-100
 06-100
 06-100
-12-93
-15-85
 
 153.011.1
 Element
+Art. 160b Abs. 1
+Art. 160b Abs. 1
 Art. 160b Abs. 2
 Art. 160b Abs. 3
 Art. 160c
@@ -8428,11 +8445,11 @@ Art. 180 Abs. 1, c
 Art. 181 Abs. 1
 Art. 185
 Art. 185 Abs. 1
-Art. 185 Abs. 2
-Art. 187
 
 98
 Beschluss
+17.10.2012
+28.10.2015
 17.10.2012
 28.10.2015
 13.09.2006
@@ -8476,10 +8493,10 @@ Beschluss
 15.10.2008
 15.10.2008
 15.10.2008
-15.10.2008
-15.10.2008
 
 Inkrafttreten
+01.01.2013
+01.01.2016
 01.01.2013
 01.01.2016
 01.01.2007
@@ -8523,11 +8540,11 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
-01.01.2009
 
 Änderung
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -8570,10 +8587,10 @@ geändert
 geändert
 Titel geändert
 geändert
-eingefügt
-aufgehoben
 
 BAG-Fundstelle
+12-93
+15-85
 12-93
 15-85
 06-100
@@ -8617,11 +8634,11 @@ BAG-Fundstelle
 08-114
 08-114
 08-114
-08-114
-08-114
 
 99
 Element
+Art. 185 Abs. 2
+Art. 187
 Titel 8.1.3
 Art. 191a
 Art. 192 Abs. 1
@@ -8665,11 +8682,11 @@ Art. 197 Abs. 3
 Art. 197 Abs. 3
 Art. 197 Abs. 4
 Art. 197 Abs. 5
-Art. 197 Abs. 6
-Art. 197 Abs. 7
 
 153.011.1
 Beschluss
+15.10.2008
+15.10.2008
 13.09.2006
 13.09.2006
 15.10.2008
@@ -8713,10 +8730,10 @@ Beschluss
 28.10.2015
 15.10.2008
 15.10.2008
-15.10.2008
-15.10.2008
 
 Inkrafttreten
+01.01.2009
+01.01.2009
 01.01.2007
 01.01.2007
 01.01.2009
@@ -8760,11 +8777,11 @@ Inkrafttreten
 01.01.2016
 01.01.2009
 01.01.2009
-01.01.2009
-01.01.2009
 
 Änderung
 eingefügt
+aufgehoben
+eingefügt
 eingefügt
 geändert
 geändert
@@ -8806,11 +8823,11 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+08-114
+08-114
 06-100
 06-100
 08-114
@@ -8854,11 +8871,11 @@ BAG-Fundstelle
 15-85
 08-114
 08-114
-08-114
-08-114
 
 153.011.1
 Element
+Art. 197 Abs. 6
+Art. 197 Abs. 7
 Art. 201
 Art. 201 Abs. 1
 Art. 201 Abs. 2
@@ -8902,11 +8919,11 @@ Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
-Titel T3
-Art. T3-1
 
 100
 Beschluss
+15.10.2008
+15.10.2008
 18.08.2010
 18.08.2010
 18.08.2010
@@ -8950,10 +8967,10 @@ Beschluss
 13.09.2006
 15.10.2008
 15.10.2008
-17.10.2012
-17.10.2012
 
 Inkrafttreten
+01.01.2009
+01.01.2009
 01.01.2011
 01.01.2011
 01.01.2011
@@ -8997,10 +9014,10 @@ Inkrafttreten
 01.01.2007
 01.01.2009
 01.01.2009
-01.01.2013
-01.01.2013
 
 Änderung
+aufgehoben
+aufgehoben
 Titel geändert
 geändert
 geändert
@@ -9039,8 +9056,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -9048,6 +9063,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+08-114
+08-114
 10-65
 10-65
 10-65
@@ -9091,13 +9108,14 @@ BAG-Fundstelle
 06-100
 08-114
 08-114
-12-93
-12-93
 
 101
 Element
+Titel T3
+Art. T3-1
 Titel T4
 Art. T4-1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -9123,6 +9141,8 @@ Anhang 4
 
 153.011.1
 Beschluss
+17.10.2012
+17.10.2012
 28.10.2015
 28.10.2015
 26.10.2005
@@ -9143,12 +9163,15 @@ Beschluss
 29.10.2014
 28.10.2015
 20.01.2016
+08.06.2016
 13.09.2006
 18.08.2010
 28.11.2007
 18.08.2010
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.01.2016
 01.01.2016
 01.01.2006
@@ -9162,13 +9185,14 @@ Inkrafttreten
 01.08.2010
 01.01.2011
 01.01.2012
-01.01.2013
 01.01.2012
+01.01.2013
 01.06.2014
 01.01.2014
 01.01.2015
 01.01.2016
 01.03.2016
+01.08.2016
 01.01.2007
 01.01.2011
 01.03.2008
@@ -9177,6 +9201,9 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -9201,6 +9228,8 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+12-93
+12-93
 15-85
 15-85
 05-129
@@ -9221,6 +9250,7 @@ BAG-Fundstelle
 14-100
 15-85
 16-007
+16-042
 06-100
 10-65
 08-10
@@ -9231,7 +9261,7 @@ BAG-Fundstelle
 153.011.1-A1
 
 Anhang 1: Einreihung der Stellen in die Gehaltsklassen
-(Stand 01.03.2016)
+(Stand 01.08.2016)
 Mit * ergänzte Funktionen werden nach Artikel 34a durch die Bewertungskommission
 begleitet.
 GK Funktionsbezeichnung
@@ -9317,7 +9347,7 @@ Vorsteher(in) Amt für Berner Wirtschaft
 
 29
 
-Vorsteher(in) Amt für Freiheitsentzug und Betreuung
+Vorsteher(in) Amt für Justizvollzug
 
 29
 
