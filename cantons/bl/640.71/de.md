@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.71"
 title: "Verordnung für die Sonderschulung"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.71/versions/1531/show_as_json"
+version: "2016-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.71/versions/1537/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2061"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Sonderschulung
 
-Vom 13.05.2003 (Stand 01.01.2013)
+Vom 13.05.2003 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -237,9 +237,41 @@ beschliesst:
 
 <sup>2</sup> Die Bildungs-, Kultur- und Sportdirektion kann die Aufgabe einer privaten, gemeinnützigen Institution übertragen.
 
-# 3 Anerkennung von Einrichtungen
+# 3 Sonderschulen \*
 
-## 3.1 Innerkantonal
+## 3.1 Kantonale Sonderschulen \*
+
+###### § 17a \* Unterstellung, Voraussetzungen, Zuständigkeit
+
+<sup>1</sup> Das zuständige Amt unterstellt kantonale Sonderschulen der Interkantonalen Vereinbarung vom 13. Dezember 2002[^2] für soziale Einrichtungen (IVSE), sofern diese:
+
+- a. Leistungen anbietet, die auf die Schulung und Förderung von Kindern, Schülerinnen und Schülern mit Behinderungen gemäss § 2 dieser Verordnung ausgerichtet sind;
+- b. über ein Angebot und ein Schul- oder Therapieprogramm verfügen, die dem qualitativen und quantitativen Bedarf des Kantons Basel-Landschaft entsprechen;
+- c. die Aufnahme von ausserkantonalen Kindern sowie Schülerinnen und Schülern vorsehen;
+- d. die Bedingungen der IVSE erfüllen.
+
+<sup>2</sup> Es erteilt den Leistungsauftrag.
+
+<sup>3</sup> Über die Unterstellung und den Leistungsauftrag entscheidet:
+
+- a. für Sonderschulen das Amt für Volksschulen;
+- b. für stationäre Einrichtungen der Sonderschulung das Amt für Kind, Jugend und Behindertenangebote.
+
+<sup>4</sup> Das zuständige Amt überprüft die Einhaltung der Voraussetzungen und die Erfüllung des Leistungsauftrags regelmässig.
+
+###### § 17b \* Aufgaben, Schulbeteiligte, Leitung und Aufsicht sowie Disziplinarwesen
+
+<sup>1</sup> Soweit diese Verordnung keine speziellen Regelungen vorsieht, gelten für die kantonalen Sonderschulen sinngemäss die Bestimmungen der Kapitel 4 bis 7 der Verordnung vom 13. Mai 2003[^3] für die Sekundarschulen.
+
+<sup>2</sup> Das Schulprogramm enthält über die in § 28 der Verordnung für die Sekundarschule genannten Inhalte zusätzlich die Grundsätze der Förderplanung für jedes Kind, jede Schülerin und jeden Schüler bezüglich der individuellen Entwicklungs-, Lern- und Therapieziele sowie deren Erreichung und Überprüfung unter Einbezug der Erziehungsberechtigten.
+
+<sup>3</sup> Der Lehrerinnen- und Lehrerkonvent setzt sich in Abweichung von § 40 der Verordnung für die Sekundarschule aus allen an der Sonderschulung beteiligten Lehr- und Fachpersonen zusammen.
+
+<sup>4</sup> Die Kostenrechnung erfolgt gemäss den Vorgaben der IVSE.
+
+<sup>5</sup> Der Schulrat mit sieben Mitgliedern wird durch den Regierungsrat gewählt.
+
+## 3.1a Innerkantonale Sonderschulen in anderer Trägerschaft \*
 
 ###### § 18 \* Anerkennung, Voraussetzung, Zuständigkeit
 
@@ -249,7 +281,7 @@ beschliesst:
 - b. sie Leistungen anbieten, die auf die Schulung und Förderung von Kindern, Schülerinnen und Schülern mit Behinderungen gemäss § 2 dieser Verordnung ausgerichtet sind;
 - c. sie über ein Angebot und ein Schul- oder Therapieprogramm verfügen, die dem qualitativen und quantitativen Bedarf des Kantons Basel-Landschaft entsprechen;
 - d. deren Lehrpersonen und Personen, die spezielle pädagogische Massnahmen durchführen, die Qualifikationsvoraussetzungen gemäss den Zulassungs- und Diplomanerkennungsbestimmungen der Schweiz. Konferenz der kantonalen Erziehungsdirektoren EDK und gemäss kantonalen Bestimmungen für das Ausüben einer Tätigkeit an öffentlichen Schulen erfüllen;
-- e. sie für jedes Kind, jede Schülerin und jeden Schüler in einer Förderplanung unter Einbezug der Erziehungsberechtigten individuelle Entwicklungs-, Lern- und Therapieziele festhalten und deren Erreichung überprüfen;
+- e. \* sie die Förderplanung für jedes Kind, jede Schülerin und jeden Schüler bezüglich der individuellen Entwicklungs-, Lern- und Therapieziele festhalten sowie deren Erreichung und Überprüfung unter Einbezug der Erziehungsberechtigten überprüfen;
 - f. sie die Betriebsrechnung offen legen, eine Kostenrechnung führen und einen wirtschaftlichen Betrieb gewährleisten.
 
 <sup>2</sup> Für die heilpädagogische Früherziehung, die Psychomotoriktherapie und für die Durchführung von Massnahmen zur integrativen Schulung kann eine Sonderschuleinrichtung als Fachzentrum anerkannt werden, wenn sie \*
@@ -264,7 +296,7 @@ beschliesst:
 
 <sup>3 <sup>bis</sup></sup> Das zuständige Amt überprüft die Einhaltung der Anerkennungsvoraussetzungen regelmässig. \*
 
-<sup>4</sup> Das zuständige Amt unterstellt anerkannte Sonderschuleinrichtungen der Interkantonalen Vereinbarung vom 13. Dezember 2002[^2] für soziale Einrichtungen, sofern diese deren Bedingungen erfüllen und die Aufnahme von ausserkantonalen Kindern sowie Schülerinnen und Schülern vorsehen. \*
+<sup>4</sup> Das zuständige Amt unterstellt anerkannte Sonderschuleinrichtungen der Interkantonalen Vereinbarung vom 13. Dezember 2002[^4] für soziale Einrichtungen, sofern diese deren Bedingungen erfüllen und die Aufnahme von ausserkantonalen Kindern sowie Schülerinnen und Schülern vorsehen. \*
 
 ###### § 19 \* Leistungsvereinbarungen
 
@@ -275,7 +307,7 @@ beschliesst:
 - a. für Sonderschulen und Fachzentren für die Durchführung von Massnahmen zur integrativen Schulung und der Psychomotoriktherapie das Amt für Volksschulen;
 - b. für stationäre Einrichtungen der Sonderschulung und für Fachzentren für die heilpädagogische Früherziehung das Amt für Kind, Jugend und Behindertenangebote.
 
-## 3.2 Ausserkantonal
+## 3.2 Ausserkantonale Sonderschulen \*
 
 ###### § 20 Anerkennung aufgrund interkantonaler Vereinbarungen
 
@@ -291,7 +323,7 @@ beschliesst:
 - b. sie Leistungen anbieten, die auf die Schulung und Förderung von Kindern, Schülerinnen und Schülern mit Behinderungen gemäss § 2 dieser Verordnung ausgerichtet sind;
 - c. sie über ein Angebot und ein Konzept oder Schulprogramm verfügen, die dem qualitativen und quantitativen Bedarf des Kantons Basel-Landschaft entsprechen;
 - d. deren Lehrpersonen und Personen, die spezielle pädagogische Massnahmen durchführen, die Qualifikationsvoraussetzungen gemäss den Zulassungs- und Diplomanerkennungsbestimmungen der Schweiz. Konferenz der kantonalen Erziehungsdirektoren EDK und gemäss kantonaler Bestimmungen für das Ausüben einer Tätigkeit an öffentlichen Schulen erfüllen;
-- e. sie für jedes Kind, jede Schülerin und jeden Schüler in einer Förderplanung unter Einbezug der Erziehungsberechtigten individuelle Entwicklungs-, Lern- und Therapieziele festhalten und deren Erreichung auswerten;
+- e. \* sie die Förderplanung für jedes Kind, jede Schülerin und jeden Schüler bezüglich der individuellen Entwicklungs-, Lern- und Therapieziele festhalten sowie deren Erreichung und Überprüfung unter Einbezug der Erziehungsberechtigten überprüfen;
 - f. sie die Betriebsrechnung offen legen, eine Kostenrechnung führen und einen wirtschaftlichen Betrieb gewährleisten.
 
 <sup>2</sup> Über die Anerkennung entscheidet: \*
@@ -322,7 +354,7 @@ beschliesst:
 - d. es erteilt die Bewilligungen für den Unterricht in stationären Einrichtungen und für die heilpädagogische Früherziehung;
 - e. es bewilligt beim Unterricht in stationären Einrichtungen und in der heilpädagogischen Früherziehung die Inanspruchnahme von Transporten, wenn damit Leistungen des Kantons verbunden sind;
 - f. es beaufsichtigt die stationären Einrichtungen der Sonderschulung und die Fachzentren für die heilpädagogische Früherziehung;
-- g. es überprüft die Einhaltung der Erlasse, die interne Qualitätssicherung sowie das Rechnungswesen der stationären Sonderschuleinrichtungen und der Fachzentren für heilpädagogische Früherziehung.
+- g. \* es überprüft die Erfüllung der Leistungsaufträge sowie der Leistungsvereinbarungen regelmässig, insbesondere die Einhaltung der Erlasse, die interne Qualitätssicherung sowie das Rechnungswesen der stationären Sonderschuleinrichtungen und der Fachzentren für heilpädagogische Früherziehung.
 
 ###### § 23a \* Amt für Volksschulen
 
@@ -333,7 +365,7 @@ beschliesst:
 - c. es bewilligt die Inanspruchnahme von Massnahmen zur integrativen Schulung und Psychomotoriktherapien sowie den Unterricht in Sonderschulen;
 - d. es bewilligt die Inanspruchnahme von Transporten zu Angeboten der integrativen Schulung, zu Psychomotoriktherapien sowie zum Unterricht in Sonderschulen, wenn damit Leistungen des Kantons verbunden sind;
 - e. es beaufsichtigt die Sonderschulen;
-- f. es überprüft die Einhaltung der Erlasse, die interne Qualitätssicherung sowie das Rechnungswesen der Sonderschulen und der Fachzentren für Psychomotoriktherapie.
+- f. \* es überprüft die Erfüllung der Leistungsaufträge sowie der Leistungsvereinbarungen regelmässig, insbesondere die Einhaltung der Erlasse, die interne Qualitätssicherung sowie das Rechnungswesen der Sonderschulen und der Fachzentren für Psychomotoriktherapie.
 
 ###### § 24 Sonderschulleitungskonferenz
 
@@ -357,7 +389,7 @@ beschliesst:
 
 ###### § 25 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Beiträge an Sonderschulen vom 27. Dezember 1977[^3] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Beiträge an Sonderschulen vom 27. Dezember 1977[^5] wird aufgehoben.
 
 ###### § 26 Inkrafttreten
 
@@ -441,6 +473,16 @@ GS 34.1018
 | 04.12.2012 | 01.01.2013 | § 8 Abs. 1<sup>bis</sup> | geändert | wg. GS 37.1145 |
 | 04.12.2012 | 01.01.2013 | § 8 Abs. 3 | geändert | wg. GS 37.1145 |
 | 04.12.2012 | 01.01.2013 | § 16 Abs. 2 | geändert | wg. GS 37.1145 |
+| 14.06.2016 | 01.08.2016 | Titel 3 | geändert | GS 2016.018 |
+| 14.06.2016 | 01.08.2016 | Titel 3.1 | geändert | GS 2016.018 |
+| 14.06.2016 | 01.08.2016 | § 17a | eingefügt | GS 2016.018 |
+| 14.06.2016 | 01.08.2016 | § 17b | eingefügt | GS 2016.018 |
+| 14.06.2016 | 01.08.2016 | Titel 3.1a | eingefügt | GS 2016.018 |
+| 14.06.2016 | 01.08.2016 | § 18 Abs. 1, Bst. e. | geändert | GS 2016.018 |
+| 14.06.2016 | 01.08.2016 | Titel 3.2 | geändert | GS 2016.018 |
+| 14.06.2016 | 01.08.2016 | § 21 Abs. 1, Bst. e. | geändert | GS 2016.018 |
+| 14.06.2016 | 01.08.2016 | § 23 Abs. 1, Bst. g. | geändert | GS 2016.018 |
+| 14.06.2016 | 01.08.2016 | § 23a Abs. 1, Bst. f. | geändert | GS 2016.018 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -498,25 +540,37 @@ GS 34.1018
 | § 16 Abs. 3 | 18.10.2011 | 01.01.2012 | geändert | GS 37.649 |
 | § 17 | 23.10.2007 | 01.01.2008 | Titel geändert | GS 36.335 |
 | § 17 Abs. 1 | 23.10.2007 | 01.01.2008 | geändert | GS 36.335 |
+| Titel 3 | 14.06.2016 | 01.08.2016 | geändert | GS 2016.018 |
+| Titel 3.1 | 14.06.2016 | 01.08.2016 | geändert | GS 2016.018 |
+| § 17a | 14.06.2016 | 01.08.2016 | eingefügt | GS 2016.018 |
+| § 17b | 14.06.2016 | 01.08.2016 | eingefügt | GS 2016.018 |
+| Titel 3.1a | 14.06.2016 | 01.08.2016 | eingefügt | GS 2016.018 |
 | § 18 | 23.10.2007 | 01.01.2008 | totalrevidiert | GS 36.335 |
 | § 18 Abs. 1 | 18.10.2011 | 01.01.2012 | geändert | GS 37.649 |
+| § 18 Abs. 1, Bst. e. | 14.06.2016 | 01.08.2016 | geändert | GS 2016.018 |
 | § 18 Abs. 2 | 07.12.2010 | 01.01.2011 | geändert | GS 37.280 |
 | § 18 Abs. 3 | 18.10.2011 | 01.01.2012 | geändert | GS 37.649 |
 | § 18 Abs. 3 <sup>bis</sup> | 18.10.2011 | 01.01.2012 | eingefügt | GS 37.649 |
 | § 18 Abs. 4 | 18.10.2011 | 01.01.2012 | geändert | GS 37.649 |
 | § 19 | 18.10.2011 | 01.01.2012 | totalrevidiert | GS 37.649 |
+| Titel 3.2 | 14.06.2016 | 01.08.2016 | geändert | GS 2016.018 |
 | § 21 | 23.10.2007 | 01.01.2008 | totalrevidiert | GS 36.335 |
 | § 21 Abs. 1 | 18.10.2011 | 01.01.2012 | geändert | GS 37.649 |
+| § 21 Abs. 1, Bst. e. | 14.06.2016 | 01.08.2016 | geändert | GS 2016.018 |
 | § 21 Abs. 2 | 18.10.2011 | 01.01.2012 | geändert | GS 37.649 |
 | § 21 Abs. 3 | 18.10.2011 | 01.01.2012 | eingefügt | GS 37.649 |
 | § 22 | 18.10.2011 | 01.01.2012 | totalrevidiert | GS 37.649 |
 | § 23 | 18.10.2011 | 01.01.2012 | totalrevidiert | GS 37.649 |
+| § 23 Abs. 1, Bst. g. | 14.06.2016 | 01.08.2016 | geändert | GS 2016.018 |
 | § 23a | 18.10.2011 | 01.01.2012 | eingefügt | GS 37.649 |
+| § 23a Abs. 1, Bst. f. | 14.06.2016 | 01.08.2016 | geändert | GS 2016.018 |
 | § 24 Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | GS 37.280 |
 | Titel 5 | 07.12.2010 | 01.01.2011 | geändert | GS 37.280 |
 | § 24a | 07.12.2010 | 01.01.2011 | totalrevidiert | GS 37.280 |
 | Titel VI. | 23.10.2007 | 01.01.2008 | eingefügt | GS 36.335 |
 
 [^1]: GS 29.276, SGS 100
-[^2]: GS 35.726, SGS 855.2
-[^3]: GS 26.648, SGS 368.42
+[^2]: GS 35.0726, SGS 855.2
+[^3]: GS 34.0968, SGS 642.11
+[^4]: GS 35.726, SGS 855.2
+[^5]: GS 26.648, SGS 368.42
