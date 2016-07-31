@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.15"
 title: "Statut der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/1762/show_as_json"
+version: "2016-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/2150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15231"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statut<br>der Pädagogischen Hochschule St.Gallen\*
 
-vom 16.08.2007 (Stand 01.09.2014)
+vom 16.08.2007 (Stand 01.08.2016)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -92,9 +92,7 @@ als Statut:[^2]
 
 <sup>3</sup> Der Beirat berät und unterstützt den Bereich «Forschung, Entwicklung und Beratung» in der Erfüllung seiner Aufgaben.
 
-###### Art. 8 Semesterbeginn
-
-<sup>1</sup> Das Herbstsemester beginnt in Kalenderwoche 38 (September), das Frühjahrssemester in Kalenderwoche 8 (Februar).
+###### Art. 8\* …
 
 # (2.) II. Aufgaben der Hochschule
 
@@ -206,6 +204,16 @@ als Statut:[^2]
 
 <sup>2</sup> Die Schweigepflicht besteht auch nach dem Ausscheiden aus dem Amt beziehungsweise nach Auflösung des Anstellungs- oder Auftragsverhältnisses.
 
+###### Art. 23a\* Verzicht auf Rechte an Erfindungen und urheberrechtlich geschützten Werken
+
+<sup>1</sup> Soweit dieser Artikel nichts anderes bestimmt, richtet sich der Verzicht auf die Rechte an Erfindungen und an urheberrechtlich geschützten Werken nach Art. 70 des Personalgesetzes vom 25. Januar 2011[^7].
+
+<sup>2</sup> Die Mitarbeiterin oder der Mitarbeiter behält den Anspruch, als Erfinderin oder Erfinder oder Urheberin oder Urheber genannt zu werden.
+
+<sup>3</sup> Beabsichtigt die Hochschule keine eigene Verwertung, kann die Mitarbeiterin oder der Mitarbeiter die Übertragung der Rechte an Erfindungen und urheberrechtlich geschützten Werken beantragen. Über den Antrag entscheidet die Rektorin oder der Rektor.
+
+<sup>4</sup> Überträgt die Hochschule Rechte an Erfindungen und urheberrechtlich geschützten Werken auf die Mitarbeiterin oder den Mitarbeiter, behält die Hochschule das Recht auf unentgeltliche und unbeschränkte Nutzung innerhalb der Hochschule, insbesondere für Lehre und zu wissenschaftlichen Zwecken. Diese Bestimmung gilt auch nach Beendigung des Arbeitsverhältnisses weiter.
+
 ###### Art. 24 Verantwortlichkeit
 
 <sup>1</sup> Verstösse von Teilnehmenden an Lehrveranstaltungen gegen Disziplinarvorschriften werden in einem Verfahren vor der Disziplinarkommission geahndet.
@@ -296,7 +304,7 @@ als Statut:[^2]
 
 ###### Art. 35 Grundsatz
 
-<sup>1</sup> Zusammensetzung und Aufgaben ergeben sich aus dem Gesetz.[^7]
+<sup>1</sup> Zusammensetzung und Aufgaben ergeben sich aus dem Gesetz.[^8]
 
 ## (4.2.) B. Akademische Organe
 
@@ -509,7 +517,7 @@ als Statut:[^2]
 - b) drei hauptamtliche Dozierende;
 - c) eine Angehörige oder ein Angehöriger der Studentenschaft.
 
-<sup>2</sup> Die Rekurskommission wird durch den Hochschulrat gewählt. Für jedes Mitglied wird wenigstens je ein Ersatzmitglied bestimmt. Sie entscheidet stets in ordentlicher Besetzung. Sie entscheidet in erster Instanz Rekurse gegen Verfügungen, die sich auf Studien- und Prüfungsvorschriften stützen[^8]. Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^9].
+<sup>2</sup> Die Rekurskommission wird durch den Hochschulrat gewählt. Für jedes Mitglied wird wenigstens je ein Ersatzmitglied bestimmt. Sie entscheidet stets in ordentlicher Besetzung. Sie entscheidet in erster Instanz Rekurse gegen Verfügungen, die sich auf Studien- und Prüfungsvorschriften stützen[^9]. Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^10].
 
 ## (4.3.) C. Verwaltungsdirektion
 
@@ -562,7 +570,7 @@ als Statut:[^2]
 <sup>1</sup> Dem Mittelbau gehören an:
 
 - a)\* wissenschaftliche Mitarbeitende und Assistierende der Hochschule, die nicht immatrikuliert sind;
-- b) weitere Mitarbeitende in Leistungsbereichen der Hochschule.[^10]
+- b) weitere Mitarbeitende in Leistungsbereichen der Hochschule.[^11]
 
 ###### Art. 59 Mitwirkung
 
@@ -659,17 +667,17 @@ als Statut:[^2]
 
 ###### Art. 71 Ergänzende Vorschriften
 
-<sup>1</sup> Verwirkung und Verjährung richten sich nach Art. 8 bis 10 des Disziplinargesetzes[^11].
+<sup>1</sup> Verwirkung und Verjährung richten sich nach Art. 8 bis 10 des Disziplinargesetzes[^12].
 
 # (6.) VI. Schlussbestimmungen
 
 ###### Art. 72 Rekursverfahren
 
-<sup>1</sup> Das Rekursverfahren richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 2006[^12].\*
+<sup>1</sup> Das Rekursverfahren richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 2006[^13].\*
 
 ###### Art. 73 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Statut der Pädagogischen Hochschule Rorschach vom 17. Dezember 2003[^13] wird aufgehoben.
+<sup>1</sup> Das Statut der Pädagogischen Hochschule Rorschach vom 17. Dezember 2003[^14] wird aufgehoben.
 
 ###### Art. 74 Vollzug
 
@@ -692,6 +700,7 @@ nGS 42–112
 | Art. 4, Abs. 1, d) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 4, Abs. 1, e) | eingefügt | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 6, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 8 | aufgehoben | 2016-088 | 01.07.2016 | 01.08.2016 |
 | Art. 10, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 10, Abs. 1, a) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 10, Abs. 1, b) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
@@ -702,6 +711,7 @@ nGS 42–112
 | Art. 19 | Artikeltitel geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 19, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 19, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 23a | eingefügt | 2016-089 | 01.07.2016 | 01.08.2016 |
 | Art. 28, Abs. 1, a) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 30, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 30, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
@@ -764,6 +774,8 @@ nGS 42–112
 | 19.06.2013 | 01.09.2013 | Art. 58, Abs. 1, a) | geändert | 2013-012 |
 | 19.06.2013 | 01.09.2013 | Art. 72, Abs. 1 | geändert | 2013-012 |
 | 18.06.2014 | 01.09.2014 | Art. 30, Abs. 2 | geändert | 2014-065 |
+| 01.07.2016 | 01.08.2016 | Art. 8 | aufgehoben | 2016-088 |
+| 01.07.2016 | 01.08.2016 | Art. 23a | eingefügt | 2016-089 |
 
 [^1]: sGS 216.0.
 [^2]: Von der Regierung genehmigt am 18. September 2007; im Amtsblatt veröffentlicht am 1. Oktober 2007, ABl 2007, 2805 ff.; in Vollzug ab 1. September 2007.
@@ -771,10 +783,11 @@ nGS 42–112
 [^4]: sGS 951.1.
 [^5]: Art. 1 ff. und 7 f. GPHSG, sGS 216.0. Der allgemeine Leistungsauftrag, soweit er sich nicht aus dem Gesetz ergibt, wird vom Kantonsrat erteilt. Der besondere Leistungsauftrag wird von der Regierung erteilt und vom Kantonsrat zur Kenntnis genommen.
 [^6]: GPHSG, sGS 216.0.
-[^7]: GPHSG, sGS 216.0.
-[^8]: Art. 27 GPHSG, sGS 216.0.
-[^9]: sGS 951.1
-[^10]: Leistungsbereiche der Hochschule sind «Ausbildung», «Weiterbildung», «Forschung und Entwicklung» und «Dienstleistungen».
-[^11]: sGS 161.3.
-[^12]: sGS 216.0.
-[^13]: nGS 39–56 (sGS 216.15).
+[^7]: sGS 143.1.
+[^8]: GPHSG, sGS 216.0.
+[^9]: Art. 27 GPHSG, sGS 216.0.
+[^10]: sGS 951.1
+[^11]: Leistungsbereiche der Hochschule sind «Ausbildung», «Weiterbildung», «Forschung und Entwicklung» und «Dienstleistungen».
+[^12]: sGS 161.3.
+[^13]: sGS 216.0.
+[^14]: nGS 39–56 (sGS 216.15).
