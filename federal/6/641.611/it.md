@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393"
 title: "Ordinanza del 20 novembre 1996 sull'imposizione degli oli minerali (OIOm)"
 short: "OIOm"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20150101-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sull’imposizione degli oli minerali
 641.611
 
 (OIOm)
-del 20 novembre 1996 (Stato 1° gennaio 2015)
+del 20 novembre 1996 (Stato 1° agosto 2016)
 
 Il Consiglio federale svizzero,
-vista la legge federale del 21 giugno 19961
-sull’imposizione degli oli minerali (legge),
+vista la legge federale del 21 giugno 19961 sull’imposizione degli oli minerali
+(LIOm2),
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -34,14 +34,14 @@ Definizioni
 a.
 
 «olio da riscaldamento medio e olio da riscaldamento pesante» (voce
-2710.19922 della tariffa doganale3): l’olio da riscaldamento medio e pesante
+2710.19923 della tariffa doganale4): l’olio da riscaldamento medio e pesante
 del commercio internazionale usuale e quello corrispondente alle definizioni
-della norma svizzera4 secondo lo stato all’atto dell’entrata in vigore della
+della norma svizzera5 secondo lo stato all’atto dell’entrata in vigore della
 presente ordinanza;
 
 b.
 
-«condotte»: quelle giusta la legge del 4 ottobre 19635 sugli impianti di trasporto in condotta;
+«condotte»: quelle giusta la legge del 4 ottobre 19636 sugli impianti di trasporto in condotta;
 
 c.
 
@@ -51,28 +51,31 @@ utilizzate.
 
 2 Il Dipartimento federale delle finanze (DFF) statuisce in merito all’adozione di
 
-ulteriori modifiche della norma svizzera.6
+ulteriori modifiche della norma svizzera.7
 
 RU 1996 3393
 1
 RS 641.61
 2
+Nuova espressione giusta il n. I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2667). Di detta mod. è tenuto conto in tutto il testo.
+3
 Nuova voce giusta il n. 13 dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2091).
-3
-RS 632.10, All.
 4
-Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (SNV); Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+RS 632.10, All.
 5
-RS 746.1
+Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (SNV); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 6
+RS 746.1
+7
 Nuovo testo giusta il n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008
 (RU 2008 583).
 
 1
 
 641.611
-Art. 27
+Art. 28
 
 Imposte
 
@@ -124,12 +127,12 @@ Art. 7
 Responsabilità
 
 1 I deprezzamenti e le spese inerenti ai controlli non sono indennizzati.
-2 È fatta salva un’eventuale responsabilità secondo la legge del 14 marzo 19588 sulla
+2 È fatta salva un’eventuale responsabilità secondo la legge del 14 marzo 19589 sulla
 
 responsabilità.
 
-7
 8
+9
 
 2
 
@@ -166,7 +169,7 @@ i crediti fiscali insoluti.
 
 3 Per le scorte obbligatorie non imponibili, la Carbura deve prestare una garanzia
 
-adeguata.9
+adeguata.10
 Art. 9
 
 Importo e genere della prestazione di garanzia
@@ -199,7 +202,7 @@ definitivo di qualsiasi opposizione.
 della persona assoggettata all’imposta. Gli atti esecutivi promossi contro
 quest’ultima hanno effetto anche contro il fideiussore.
 
-9
+10
 
 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4565).
@@ -228,14 +231,14 @@ Art. 13
 
 Diritto applicabile
 
-Per il resto fanno stato le disposizioni del Codice delle obbligazioni10.
+Per il resto fanno stato le disposizioni del Codice delle obbligazioni11.
 
 Sezione 4: Statistica
 Art. 14
 
 Scopo
 
-La statistica sul movimento delle merci a tenore della legge deve segnatamente
+La statistica sul movimento delle merci a tenore della LIOm deve segnatamente
 informare in merito:
 a.
 
@@ -273,7 +276,7 @@ volumetrici oppure in chilogrammi per le merci misurate secondo la massa.
 
 2 La Direzione generale delle dogane stabilisce i numeri statistici.
 
-10
+11
 
 4
 
@@ -297,7 +300,7 @@ reggiata dovesse pregiudicare considerevolmente gli interessi dell’economia pr
 3 Essa può elaborare e pubblicare statistiche speciali e rilevamenti speciali.
 4 Per le statistiche speciali e i rilevamenti speciali sono riscossi emolumenti secondo
 
-l’appendice all’ordinanza del 4 aprile 200711 sugli emolumenti dell’Amministrazione federale delle dogane.12
+l’appendice all’ordinanza del 4 aprile 200712 sugli emolumenti dell’Amministrazione federale delle dogane.13
 
 Capitolo 2: Tariffe
 Sezione 1: Tariffa d’imposta
@@ -311,7 +314,7 @@ della tariffa doganale applicabile a tale merce.
 2 L’aliquota
 
 d’imposta di franchi 11,90 per 1000 kg per il gasolio della voce
-2710.199913 della tariffa doganale corrisponde a franchi 9,90 per 1000 l a 15°C.
+2710.199914 della tariffa doganale corrisponde a franchi 9,90 per 1000 l a 15°C.
 
 Art. 19
 
@@ -321,27 +324,27 @@ Il supplemento fiscale sugli oli minerali di franchi 300 per 1000 l a 15°C per 
 petrolio e gli idrocarburi gassosi delle voci 2711.2110 e 2910 della tariffa doganale
 corrisponde a franchi 399,30 per 1000 kg.
 
-Sezione 1a:14 Carburanti provenienti da materie prime rinnovabili
+Sezione 1a:15 Biocarburanti
 Art. 19a
 
-Agevolazione fiscale per carburanti provenienti da materie
-prime rinnovabili
+Biocarburanti
 
-1 L’agevolazione fiscale per carburanti provenienti da materie prime rinnovabili è
-
-concessa secondo la tariffa nell’allegato 2.
-
-11
+Per biocarburanti s’intendono:
+a.
 12
 13
 14
+15
 
+il bioetanolo: etanolo proveniente da biomassa o da altri agenti energetici
+rinnovabili;
 RS 631.035
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4479).
 Nuova voce giusta il n. 13 dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2091).
-Introdotta dal n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 583).
+Introdotta dal n. I dell’O del 30 gen. 2008 (RU 2008 583). Nuovo testo giusta il n. I
+dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016 (RU 2016 2667).
 
 5
 
@@ -349,85 +352,252 @@ Introdotta dal n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2
 
 Imposte
 
-2 Per carburanti provenienti da materie prime rinnovabili s’intendono:
-
-a.
-
-il bioetanolo: etanolo proveniente da materie prime rinnovabili;
-
 b.
 
-il biodiesel: estere metilico di oli vegetali o animali;
+il biodiesel: esteri monoalchilici di acidi grassi di oli vegetali o animali;
 
 c.
 
-il biogas: gas ricco di metano proveniente dalla fermentazione o dalla gassificazione della biomassa (incl. il gas di depurazione);
+il biogas: gas ricco di metano proveniente dalla fermentazione o dalla gassificazione della biomassa, inclusi il gas di depurazione e il gas di discarica;
 
 d.
 
-il biometanolo: metanolo proveniente da materie prime rinnovabili;
+il biometanolo: metanolo proveniente da biomassa o da altri agenti energetici
+rinnovabili;
 
 e.
 
-il biometiletere: etere dimetilico proveniente da materie prime rinnovabili;
+il biodimetiletere: etere dimetilico proveniente da biomassa o da altri agenti
+energetici rinnovabili;
 
 f.
 
-i biocarburanti sintetici: idrocarburi sintetici o miscele di idrocarburi sintetici provenienti da materie prime rinnovabili;
+il bioidrogeno: idrogeno proveniente da biomassa o da altri agenti energetici
+rinnovabili;
 
 g.
 
-il bioidrogeno: idrogeno proveniente da vettori energetici rinnovabili;
+i biocarburanti sintetici: idrocarburi sintetici o miscele di idrocarburi sintetici provenienti da biomassa o da altri agenti energetici rinnovabili;
 
 h.
 
-gli oli di origine vegetale e animale o gli oli usati di origine vegetale e animale.
-
-3 ...15
+gli oli vegetali e animali o gli oli usati vegetali e animali.
 
 Art. 19b
 
-Esigenze minime relative al bilancio ecologico globale positivo
+Agevolazione fiscale per biocarburanti
 
-1 Le esigenze minime relative al bilancio ecologico globale positivo sono soddisfatte
+L’agevolazione fiscale per biocarburanti è concessa, su domanda, secondo la tariffa
+nell’allegato 2.
+Art. 19c
 
-se:
+Esigenze ecologiche
+
+1 Le esigenze di cui all’articolo 12b capoverso 1 lettere a–c LIOm (esigenze ecolo-
+
+giche) sono adempiute se:
 a.
 
-i carburanti provenienti da materie prime rinnovabili producono, dalla coltivazione al consumo rispetto alla quota di biocarburante, almeno il 40 per
-cento in meno di emissioni di gas serra rispetto alla benzina fossile;
+dalla coltivazione delle materie prime fino al loro consumo, i biocarburanti
+emettono almeno il 40 per cento in meno di gas serra rispetto alla benzina
+fossile;
 
 b.
 
-i carburanti provenienti da materie prime rinnovabili non hanno, dalla coltivazione al consumo, un impatto sull’ambiente considerevolmente maggiore
-rispetto alla benzina fossile; e
+dalla coltivazione delle materie prime fino al loro consumo, i biocarburanti
+inquinano l’ambiente al massimo il 25 per cento in più rispetto alla benzina
+fossile; e
 
 c.
 
-la coltivazione di materie prime rinnovabili dalle quali si ottengono i carburanti non pregiudica la conservazione delle foreste pluviali e della biodiversità.
+le materie prime non sono coltivate su superfici che hanno subito un
+cambiamento di destinazione dopo il 1° gennaio 2008 e che prima di tale
+cambiamento presentavano un elevato stock di carbonio o una grande biodiversità.
 
-2 Tali esigenze sono considerate in ogni caso soddisfatte per i carburanti prodotti
+2 È considerata un cambiamento di destinazione anche l’utilizzazione di superfici in
+precedenza non utilizzate.
+3 Le superfici con un elevato stock di carbonio sono in particolare le foreste nonché
 
-secondo lo stato della tecnica e prodotti da rifiuti biogeni o da residui della produzione o della lavorazione di prodotti agricoli e forestali.
-3 Per i carburanti prodotti dall’olio di palma, dalla soia o dai cereali occorre partire
+le torbiere e altre zone umide.
+4 Le superfici con una grande biodiversità sono in particolare le superfici in zone
 
-dal presupposto che essi non soddisfano le esigenze minime di cui al capoverso 1.
-Art. 19c
-
-Prova del bilancio ecologico globale positivo
-
-1 Ai fini dell’agevolazione fiscale per i carburanti provenienti da materie prime
-
-rinnovabili, occorre provare che tali carburanti soddisfano le esigenze minime relative al bilancio ecologico globale positivo. La prova deve essere fornita:
-a.
-
-15
+protette che:
 
 6
 
-dall’importatore, per i carburanti importati;
+a.
 
-Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 4479).
+sono riconosciute come tali dalla legislazione o dall’autorità competente per
+la protezione della natura nel Paese in questione;
+
+b.
+
+sono riconosciute come tali da accordi internazionali; o
+
+Imposizione degli oli minerali. O
+
+c.
+
+641.611
+
+sono inserite negli elenchi di organizzazioni intergovernative o dell’Unione
+Internazionale per la Conservazione della Natura (IUCN).
+
+Art. 19d
+
+Esigenze sociali
+
+1 Le esigenze di cui all’articolo 12b capoverso 1 lettere d ed e LIOm (esigenze
+
+sociali) sono adempiute se:
+a.
+
+le superfici sulle quali sono coltivate le materie prime necessarie per i biocarburanti sono state acquistate legalmente, e tale acquisto a norma di legge
+si basa sul diritto nazionale e sugli obblighi internazionali dello Stato nel
+quale si trovano le superfici coltivate nonché sugli standard internazionali
+riconosciuti da detto Stato; e
+
+b.
+
+all’atto della coltivazione delle materie prime e della produzione dei biocarburanti sono osservate la legislazione sociale applicabile nel luogo di produzione o, almeno, le convenzioni principali dell’Organizzazione internazionale del lavoro (OIL).
+
+2 Si considerano convenzioni principali dell’OIL:
+
+16
+17
+18
+19
+20
+21
+22
+23
+
+a.
+
+Convenzione n. 29 del 28 giugno 193016 concernente il lavoro forzato od
+obbligatorio;
+
+b.
+
+Convenzione n. 87 del 9 luglio 194817 concernente la libertà sindacale e la
+protezione del diritto sindacale;
+
+c.
+
+Convenzione n. 98 del 1° luglio 194918 concernente l’applicazione dei principi del diritto sindacale e di negoziazione collettiva;
+
+d.
+
+Convenzione n. 100 del 29 giugno 195119 sulla parità di rimunerazione, per
+lavoro uguale, tra manodopera maschile e femminile;
+
+e.
+
+Convenzione n. 105 del 25 giugno 195720 concernente la soppressione del
+lavoro forzato;
+
+f.
+
+Convenzione n. 111 del 25 giugno 195821 concernente la discriminazione
+nell’impiego e nella professione;
+
+g.
+
+Convenzione n. 138 del 26 giugno 197322 concernente l’età minima di ammissione all’impiego;
+
+h.
+
+Convenzione n. 182 del 17 giugno 199923 concernente il divieto delle forme
+più manifeste di sfruttamento del fanciullo sul lavoro e l’azione immediata
+volta alla loro abolizione.
+
+RS 0.822.713.9
+RS 0.822.719.7
+RS 0.822.719.9
+RS 0.822.720.0
+RS 0.822.720.5
+RS 0.822.721.1
+RS 0.822.723.8
+RS 0.822.728.2
+
+7
+
+641.611
+Art. 19e
+
+Imposte
+
+Esigenze relative alla produzione di agenti energetici rinnovabili
+diversi dalla biomassa
+
+Se i biocarburanti sono prodotti a partire da agenti energetici rinnovabili diversi
+dalla biomassa e a tal fine non sono coltivate materie prime, nel valutare se questi
+carburanti adempiono alle esigenze di cui agli articoli 19c e 19d, per coltivazione
+delle materie prime si intende la produzione degli agenti energetici.
+Art. 19f
+
+Prova dell’adempimento delle esigenze ecologiche e prova della
+plausibilità dell’adempimento delle esigenze sociali
+
+1 La prova dell’adempimento delle esigenze ecologiche e la prova della plausibilità
+
+dell’adempimento delle esigenze sociali devono essere fornite:
+a.
+
+dall’importatore, per i biocarburanti importati;
+
+b.
+
+dallo stabilimento di fabbricazione, per i biocarburanti prodotti in Svizzera.
+
+2 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
+
+cazioni disciplina i dettagli concernenti la prova dell’adempimento delle esigenze
+ecologiche.
+3 Il Dipartimento federale dell’economia, della formazione e della ricerca disciplina i
+
+dettagli concernenti la prova della plausibilità dell’adempimento delle esigenze
+sociali.
+Art. 19g
+
+Domanda di agevolazione fiscale per biocarburanti
+
+1 La domanda di agevolazione fiscale per biocarburanti deve essere presentata alla
+
+Direzione generale delle dogane.
+2 Alla domanda deve essere allegata la seguente documentazione:
+
+a.
+
+documenti che provano l’adempimento delle esigenze ecologiche; e
+
+b.
+
+documenti che rendono plausibile l’adempimento delle esigenze sociali.
+
+3 La domanda deve essere presentata per scritto. La Direzione generale delle dogane
+
+può esigere che sia utilizzato un modulo ufficiale.
+4 Se la domanda è accolta, la Direzione generale delle dogane comunica per scritto al
+
+richiedente il numero della prova attribuito.
+Art. 19h
+
+Durata di validità dell’agevolazione fiscale
+
+1 L’agevolazione fiscale è valida per quattro anni dalla data della decisione. Essa
+
+viene revocata se le condizioni non sono più adempiute.
+2 L’importatore o lo stabilimento di fabbricazione deve comunicare immediatamente
+
+alla Direzione generale delle dogane i seguenti cambiamenti:
+a.
+
+8
+
+i cambiamenti relativi alla biomassa utilizzata o agli altri agenti energetici
+rinnovabili e al processo di produzione che possono comportare il mancato
+adempimento delle esigenze ecologiche o sociali;
 
 Imposizione degli oli minerali. O
 
@@ -435,119 +605,7 @@ b.
 
 641.611
 
-dal produttore, per i carburanti prodotti in Svizzera.
-
-2 Per i carburanti di cui all’articolo 19b capoverso 2, la prova del bilancio ecologico
-
-globale positivo non deve essere presentata.
-3 La prova del bilancio ecologico globale positivo può essere presentata anche per i
-
-carburanti provenienti da materie prime di cui all’articolo 19b capoverso 3.
-4 La prova deve essere presentata per scritto alla Direzione generale delle dogane
-
-antecedentemente alla consegna della prima dichiarazione fiscale per i carburanti
-fruenti dell’agevolazione fiscale.
-5 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
-
-cazioni disciplina i dettagli concernenti la prova del bilancio ecologico globale
-positivo.
-Art. 19d
-
-Esigenze minime relative alle condizioni di produzione socialmente
-accettabili
-
-1 Le esigenze minime relative alle condizioni di produzione socialmente accettabili
-
-sono soddisfatte quando, all’atto della coltivazione delle materie prime e della produzione di carburanti, è stata osservata la legislazione sociale applicabile al luogo di
-produzione o sono state osservate almeno le convenzioni principali dell’Organizzazione internazionale del lavoro (OIL)16.
-2 Il Dipartimento federale dell’economia disciplina i dettagli.
-
-Art. 19e
-
-Esame della domanda e decisione
-
-1 Per l’esame della domanda occorre presentare la seguente documentazione:
-
-a.
-
-la richiesta di un numero della prova, tramite un modulo ufficiale o in un
-altro modo autorizzato dalla Direzione generale delle dogane;
-
-b.
-
-il bilancio ecologico globale positivo; e
-
-c.
-
-i documenti che attestano che le esigenze minime relative alle condizioni di
-produzione socialmente accettabili sono soddisfatte.
-
-2 La
-
-Direzione generale delle dogane decide in merito all’agevolazione fiscale
-d’intesa con l’Ufficio federale dell’ambiente e con la Segreteria di Stato dell’economia e comunica il numero della prova attribuito.
-Art. 19f
-
-Procedura per i carburanti che sono esonerati dalla prova del bilancio
-ecologico globale positivo
-
-1 Ai fini dell’agevolazione fiscale per i carburanti di cui all’articolo 19b capoverso 2,
-l’importatore o il produttore deve, anteriormente alla consegna della prima dichiarazione fiscale:
-
-16
-
-Conv. OIL n. 29 (RS 0.822.713.9), n. 87 (RS 0.822.719.7), n. 98 (RS 0.822.719.9),
-n. 100 (RS 0.822.720.0), n. 105 (RS 0.822.720.5), n. 111 (RS 0.822.721.1), n. 138
-(RS 0.822.723.8) e n. 182 (RS 0.822.728.2)
-
-7
-
-641.611
-
-Imposte
-
-a.
-
-rendere plausibile che le esigenze minime relative alle condizioni di produzione socialmente accettabili sono soddisfatte; e
-
-b.
-
-inoltrare una richiesta di un numero della prova tramite modulo ufficiale o in
-un altro modo autorizzato dalla Direzione generale delle dogane.
-
-2 La
-
-Direzione generale delle dogane decide in merito all’agevolazione fiscale
-d’intesa con la Segreteria di Stato dell’economia e comunica per scritto il numero
-della prova al richiedente.
-Art. 19g
-
-Durata di validità dell’agevolazione fiscale
-
-1 L’agevolazione fiscale è valida per quattro anni dalla data della decisione. Essa
-
-viene revocata se le condizioni non sono più soddisfatte.
-2 L’importatore o il produttore deve comunicare immediatamente alla Direzione
-
-generale delle dogane i cambiamenti alle materie prime o al processo di produzione
-che influiscono sul bilancio ecologico globale o sulle condizioni di produzione
-socialmente accettabili.
-Art. 19h
-
-Quantità fruenti dell’agevolazione fiscale
-
-1 Il DFF stabilisce per anno civile le quantità di carburante proveniente da materie
-
-prime rinnovabili cui è concessa un’agevolazione fiscale. Esso tiene conto delle
-quantità di carburante fossile che vengono sostituite da carburante proveniente da
-materie prime rinnovabili. Non stabilisce alcuna limitazione quantitativa per i carburanti provenienti da materie prime rinnovabili destinati a utilizzazioni stazionarie.17
-2 In caso di un’ulteriore domanda il DFF può aumentare le quantità di carburante
-
-proveniente da materie prime rinnovabili secondo il capoverso 1.
-3 I carburanti provenienti da materie prime rinnovabili sono computati nelle quantità
-
-fruenti dell’agevolazione fiscale secondo l’ordine di accettazione delle dichiarazioni
-fiscali.
+i cambiamenti relativi al flusso di merci o alle persone coinvolte nel commercio.
 
 Sezione 2: Imposta differenziata secondo l’impiego della merce
 Art. 20
@@ -557,23 +615,11 @@ Impegno circa l’uso
 1 Le persone che utilizzano merci tassate all’aliquota inferiore devono depositare
 
 l’impegno circa l’uso, steso in doppio esemplare su modulo ufficiale presso la Direzione generale delle dogane.
-
-17
-
-8
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-
-Imposizione degli oli minerali. O
-
-641.611
-
 2 Le
 
 persone che esercitano il commercio di merci tassate all’aliquota inferiore
 devono impegnarsi nei confronti della Direzione generale delle dogane a cederle
-correttamente e in conformità della legge (impegno particolare); l’impegno, steso in
+correttamente e in conformità della LIOm (impegno particolare); l’impegno, steso in
 doppio esemplare su modulo ufficiale, dev’essere depositato presso la Direzione
 generale delle dogane.
 
@@ -592,34 +638,25 @@ intestata al destinatario della merce.
 sate all’aliquota inferiore solo se sono in possesso di una copia dell’attestazione giusta l’articolo 20 capoverso 3 intestata al destinatario della merce.
 Art. 22
 
-Procedura18
+Procedura24
 
 1 Sempre che la sicurezza fiscale sia garantita, la Direzione generale delle dogane
 
 può prevedere che per determinate merci e impieghi l’agevolazione fiscale sia concessa a prescindere dalla procedura di cui agli articoli 20 e 21.
-2 Il DFF19 può esigere l’imposizione all’aliquota più elevata e concedere la restitu-
+2 Il DFF25 può esigere l’imposizione all’aliquota più elevata e concedere la restitu-
 
-zione dell’imposta se è comprovato l’impiego fruente dell’agevolazione fiscale.20
+zione dell’imposta se è comprovato l’impiego fruente dell’agevolazione fiscale.26
 Art. 23
 
-Obbligo di rilevamento e onere della prova21
+Obbligo di rilevamento e onere della prova27
 
 1 Chiunque fornisce olio da riscaldamento extra leggero o altre merci tassate all’ali-
 
 quota inferiore deve registrare le entrate, le uscite, l’uso proprio e le scorte. Per ogni
-operazione, tali rilevamenti devono contenere la data, la quantità e il genere di merce
-nonché, per le uscite, il nome del destinatario.
-1bis Se l’uso o la fornitura non sono comprovati con una fattura, un bollettino di
-consegna, una contabilità-merci o un rilevamento concernente il consumo (controlli
-del consumo) si applicherà l’aliquota più elevata.22
-2 Una volta all’anno devono essere determinate le scorte e la contabilità merci deve
-essere aperta con i dati relativi alle scorte accertate.
-
-18
-19
-20
-21
-22
+24
+25
+26
+27
 
 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002
 (RU 2002 2084).
@@ -628,14 +665,22 @@ Nuovo termine giusta il n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2
 Introdotto dal n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002
 (RU 2002 2084).
-Introdotto dal n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
 
 9
 
 641.611
-Art. 24
 
 Imposte
+
+operazione, tali rilevamenti devono contenere la data, la quantità e il genere di merce
+nonché, per le uscite, il nome del destinatario.
+1bis Se l’uso o la fornitura non sono comprovati con una fattura, un bollettino di
+consegna, una contabilità-merci o un rilevamento concernente il consumo (controlli
+del consumo) si applicherà l’aliquota più elevata.28
+2 Una volta all’anno devono essere determinate le scorte e la contabilità merci deve
+essere aperta con i dati relativi alle scorte accertate.
+
+Art. 24
 
 Riserva d’uso
 
@@ -661,7 +706,7 @@ d’uso notificata sulla fattura».
 3 Per le altre merci di cui al capoverso 2 lettera b la Direzione generale delle dogane
 
 può accettare una formulazione diversa della riserva d’uso, a condizione che il
-contenuto corrisponda a quello del capoverso 2 lettera b.23
+contenuto corrisponda a quello del capoverso 2 lettera b.29
 Art. 25
 
 Olio da riscaldamento extra leggero
@@ -676,22 +721,31 @@ come utilizzato illegalmente.
 Capitolo 3: Esenzioni
 Sezione 1:
 Forniture nell’ambito delle relazioni diplomatiche e consolari
-Art. 2624
+Art. 2630
 
 Beneficiari
 
 1 Hanno diritto al carburante esente da imposta:
 
-23
-24
-25
+28
+29
+30
 
 10
+
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4479).
+
+Imposizione degli oli minerali. O
+
+641.611
 
 a.
 
 i beneficiari istituzionali ai sensi dell’articolo 2 capoverso 1 della legge del
-22 giugno 200725 sullo Stato ospite che godono di privilegi doganali in virtù
+22 giugno 200731 sullo Stato ospite che godono di privilegi doganali in virtù
 del diritto internazionale, di accordi conclusi o di decisioni prese conformemente alla legge sullo Stato ospite;
 
 b.
@@ -700,16 +754,7 @@ le persone beneficiarie ai sensi dell’articolo 2 capoverso 2 della legge sullo
 Stato ospite che godono di privilegi doganali in virtù del diritto internazionale, di accordi conclusi o di decisioni prese conformemente alla legge sullo
 Stato ospite;
 
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-RS 192.12
-
-Imposizione degli oli minerali. O
-
 c.
-
-641.611
 
 i capi di Stato e di Governo nonché altri membri del Governo durante lo
 svolgimento effettivo di una funzione ufficiale in Svizzera.
@@ -723,11 +768,11 @@ i cittadini svizzeri;
 b.
 
 le persone di nazionalità estera con un permesso di dimora secondo la legge
-del 16 dicembre 200526 sugli stranieri che lavorano presso una missione
+del 16 dicembre 200532 sugli stranieri che lavorano presso una missione
 diplomatica, una missione permanente o un’altra rappresentanza presso
 organizzazioni intergovernative oppure un posto consolare.
 
-Art. 2727
+Art. 2733
 
 Utilizzazione di carburante esente da imposta in veicoli stradali
 
@@ -753,32 +798,20 @@ effettuate da una persona beneficiaria ai sensi dell’articolo 26 capoverso 1
 lettera b o da una persona ai sensi dell’articolo 26 capoverso 1 lettera c per
 uso personale.
 
-Art. 2828
+Art. 2834
 
 Carta carburante
 
 1 Le carte carburante vanno chieste ai competenti uffici di emissione designati dalla
 
 Direzione generale delle dogane.
-2 Il beneficiario si impegna, con modulo ufficiale, a utilizzare il carburante secondo
 
-l’articolo 27 capoversi 3 e 4.
-3 La carta carburante deve essere restituita immediatamente all’ufficio di emissione
+31
+32
+33
+34
 
-se:
-
-26
-27
-28
-
-a.
-
-il veicolo menzionatovi è alienato;
-
-b.
-
-il beneficiario perde il diritto al carburante esente da imposta.
-
+RS 192.12
 RS 142.20
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4479).
@@ -788,9 +821,24 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 11
 
 641.611
-Art. 28a29
 
 Imposte
+
+2 Il beneficiario si impegna, con modulo ufficiale, a utilizzare il carburante secondo
+
+l’articolo 27 capoversi 3 e 4.
+3 La carta carburante deve essere restituita immediatamente all’ufficio di emissione
+
+se:
+a.
+
+il veicolo menzionatovi è alienato;
+
+b.
+
+il beneficiario perde il diritto al carburante esente da imposta.
+
+Art. 28a35
 
 Utilizzazione di carburante esente da imposta in altri veicoli e
 macchine
@@ -811,13 +859,13 @@ da una persona ai sensi dell’articolo 26 capoverso 1 lettera c: per uso person
 2 Per gli aeromobili di beneficiari ai sensi dell’articolo 26 il carburante è esente da
 
 imposta se è utilizzato secondo il capoverso 1 e se il rifornimento avviene su un
-aerodromo doganale ai sensi dell’articolo 22 della legge del 18 marzo 200530 sulle
+aerodromo doganale ai sensi dell’articolo 22 della legge del 18 marzo 200536 sulle
 dogane. In casi eccezionali e d’intesa con il Dipartimento federale degli affari esteri,
 la Direzione generale delle dogane può autorizzare il rifornimento su altri aerodromi.
 3 La Direzione generale delle dogane definisce la procedura per la consegna di
 
 carburante esente da imposta.
-Art. 28b31
+Art. 28b37
 
 Combustibili esenti da imposta
 
@@ -836,17 +884,9 @@ le persone beneficiarie ai sensi dell’articolo 26 capoverso 1 lettera b e le p
 
 combustibile esente da imposta.
 
-Sezione 2: Altre esenzioni
-Art. 29
-
-Campioni
-
-Sono considerati esenti da imposta i campioni per l’esecuzione di analisi, privi di
-valore intrinseco a causa della loro irrilevanza, destinati all’analisi di qualità, composizione e proprietà della merce.
-
-29
-30
-31
+35
+36
+37
 
 12
 
@@ -856,15 +896,22 @@ Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2
 
 Imposizione degli oli minerali. O
 
-Art. 30
-
 641.611
+
+Sezione 2: Altre esenzioni
+Art. 29
+
+Campioni
+
+Sono considerati esenti da imposta i campioni per l’esecuzione di analisi, privi di
+valore intrinseco a causa della loro irrilevanza, destinati all’analisi di qualità, composizione e proprietà della merce.
+Art. 30
 
 Merci andate perse
 
 1 La persona soggetta all’imposta chiede per scritto alla Direzione generale delle
 
-dogane l’esenzione giusta l’articolo 17 capoverso 1 lettera c della legge.
+dogane l’esenzione giusta l’articolo 17 capoverso 1 lettera c LIOm.
 2 La domanda deve contenere le conclusioni, la loro motivazione con l’indicazione
 
 dei mezzi di prova e dei giustificativi nonché la firma del richiedente. I mezzi di
@@ -876,7 +923,7 @@ Art. 31
 
 Energia industriale
 
-L’energia industriale esente da imposta comprende l’energia utilizzata per la produzione delle merci assoggettate alla legge e quella per l’esercizio della raffineria, a
+L’energia industriale esente da imposta comprende l’energia utilizzata per la produzione delle merci assoggettate alla LIOm e quella per l’esercizio della raffineria, a
 eccezione dei carburanti utilizzati per i veicoli.
 Art. 32
 
@@ -890,20 +937,32 @@ Rifornimento di aeromobili
 
 1 I carburanti acquistati negli aerodromi doganali a tenore dell’articolo 22 della
 
-legge del 18 marzo 200532 sulle dogane destinati al rifornimento di aeromobili
-impiegati nel traffico di linea sono esenti da imposta, sempre che siano utilizzati:33
+legge del 18 marzo 200538 sulle dogane destinati al rifornimento di aeromobili
+impiegati nel traffico di linea sono esenti da imposta, sempre che siano utilizzati:39
 a.
 
 per voli secondo orario a destinazione dell’estero;
 
-b.34
-
-per voli tra aerodromi svizzeri che permettono la corrispondenza con un volo
+b.40 per voli tra aerodromi svizzeri che permettono la corrispondenza con un volo
 secondo orario in provenienza dall’estero o a destinazione dell’estero;
-
 c.
 
+38
+39
+40
+
 per voli tra aerodromi svizzeri, necessari al fine della revisione o della manutenzione dell’aeromobile o ai fini del suo impiego per un volo secondo orario a destinazione dell’estero (voli di collaudo);
+RS 631.0
+Nuovo testo giusta il n. 29 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2003, in vigore dal 1° lug. 2003
+(RU 2003 3521).
+
+13
+
+641.611
+
+Imposte
 
 d.
 
@@ -918,31 +977,15 @@ per la prova al suolo di motori.
 esenti da imposta, se
 a.
 
-32
-33
-34
-
 sono acquistati prima del loro decollo per un volo diretto a destinazione
 dell’estero;
 
-RS 631.0
-Nuovo testo giusta il n. 29 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-Nuovo testo giusta il n. I dell’O del 27 ago. 2003, in vigore dal 1° lug. 2003
-(RU 2003 3521).
-
-13
-
-641.611
-
-Imposte
-
-b.35 il volo serve, dietro controprestazione, a trasportare persone o merci oppure
+b.41 il volo serve, dietro controprestazione, a trasportare persone o merci oppure
 a fornire prestazioni di servizio; e
 c.
 
 per il volo si dispone di un’autorizzazione d’esercizio o di un’autorizzazione
-per scuole di pilotaggio.36
+per scuole di pilotaggio.42
 
 3 Trattandosi di aeromobili esteri, i capoversi 1 e 2 sono applicabili unicamente se lo
 
@@ -951,13 +994,13 @@ Stato estero accorda la reciprocità.
 
 lazione con lavori di manutenzione, di riparazione e di trasformazione in officine
 svizzere indi involo a destinazione dell’estero è esente da imposta. Il petrolio per
-aeromobili utilizzato nei test di reattori sul banco di prova beneficia di un’agevolazione fiscale; il DFF fissa l’aliquota d’imposta.37
+aeromobili utilizzato nei test di reattori sul banco di prova beneficia di un’agevolazione fiscale; il DFF fissa l’aliquota d’imposta.43
 4 Sono considerati voli a destinazione dell’estero solo quelli in cui l’aeromobile
 
 sosta sull’area di stazionamento dell’aerodromo estero.
 5 L’esenzione dall’imposta è concessa sulla base di una dichiarazione fiscale ai sensi
 
-dell’articolo 42 capoverso 2 o nella procedura di restituzione.38
+dell’articolo 42 capoverso 2 o nella procedura di restituzione.44
 Art. 34
 
 Carburanti
@@ -972,28 +1015,17 @@ b.
 
 trattandosi di altri veicoli, sempre che si trovino nei serbatoi incorporati e
 allacciati al motore e che vengano consumati direttamente con il medesimo
-veicolo, ma sino a 400 litri al massimo per autoveicolo pesante immatricolato in Svizzera e purché quest’ultimo sia stato rifornito all’estero in correlazione con un trasporto transfrontaliero.39
+veicolo, ma sino a 400 litri al massimo per autoveicolo pesante immatricolato in Svizzera e purché quest’ultimo sia stato rifornito all’estero in correlazione con un trasporto transfrontaliero.45
 
 2 I carburanti importati nei bidoni di scorta di un veicolo sono esenti da imposta sino
 
 25 litri al massimo.
-Art. 35
 
-Impianti pilota e impianti di dimostrazione
-
-1 I carburanti estratti da materie prime rinnovabili in impianti pilota e impianti di
-
-dimostrazione sono esenti da imposta.
-2 Sono considerati carburanti estratti da materie prime rinnovabili solo quelli ottenuti
-
-da vettori energetici di origine vegetale o biomassa; sempreché ciò è indispensabile
-per la loro fabbricazione, essi possono contenere una quota molto esigua di vettori
-energetici estratti da fonti non rinnovabili.
-35
-36
-37
-38
-39
+41
+42
+43
+44
+45
 
 14
 
@@ -1009,12 +1041,23 @@ Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 200
 
 Imposizione degli oli minerali. O
 
+Art. 35
+
 641.611
 
+Impianti pilota e impianti di dimostrazione
+
+1 I carburanti prodotti a partire da biomassa o da altri agenti energetici rinnovabili in
+
+impianti pilota e in impianti di dimostrazione, ma che non rientrano tra quelli di cui
+all’articolo 19a, sono esenti da imposta; essi possono contenere una quota molto
+esigua di agenti energetici non rinnovabili, sempre che ciò sia indispensabile per la
+loro produzione.46
+2 ...47
 3 Sono considerati impianti pilota e impianti di dimostrazione quelli il cui esercizio
 
 corrisponde alla politica energetica e ambientale della Confederazione, nei quali
-sono ottenuti annualmente al massimo 5 milioni di litri di equivalente diesel, e che:40
+sono ottenuti annualmente al massimo 5 milioni di litri di equivalente diesel, e che:48
 a.
 
 servono a sperimentare sistemi e permettono di raccogliere nuovi dati scientifici o tecnici; oppure
@@ -1030,7 +1073,7 @@ le relative condizioni non sono più adempite.
 5 Se più impianti perseguono lo stesso obiettivo secondo il capoverso 3 lettere a o b
 
 e la produzione totale eccede 20 milioni di litri di equivalente diesel, il DFF esonera
-proporzionatamente dall’imposta i vari richiedenti.41
+proporzionatamente dall’imposta i vari richiedenti.49
 
 Capitolo 4: Riscossione dell’imposta
 Sezione 1: Dichiarazione fiscale
@@ -1051,7 +1094,26 @@ mediante elaborazione elettronica dei dati, nella forma prescritta dalla Direzio
 2 La Direzione generale delle dogane può prescrivere la dichiarazione fiscale com-
 
 puterizzata, in particolare per la dichiarazione fiscale periodica.
+
+46
+47
+48
+49
+
+Nuovo testo giusta il n. I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2667).
+Abrogato dal n. I dell’O del 4 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4565).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4565).
+
+15
+
+641.611
 Art. 37
+
+Imposte
 
 Contenuto
 
@@ -1070,21 +1132,6 @@ Dichiarazione fiscale all’atto dell’importazione
 1 All’atto dell’importazione, la dichiarazione doganale stesa secondo le istruzioni
 
 della Direzione generale delle dogane funge da dichiarazione fiscale.
-
-40
-41
-
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4565).
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4565).
-
-15
-
-641.611
-
-Imposte
-
 2 Occorre in particolare menzionare se la merce è dichiarata provvisoriamente oppu-
 
 re definitivamente.
@@ -1092,7 +1139,7 @@ Art. 39
 
 Autorizzazione per la dichiarazione fiscale periodica
 
-1 Chi importa professionalmente merci assoggettate alla legge può presentare alla
+1 Chi importa professionalmente merci assoggettate alla LIOm può presentare alla
 
 Direzione generale delle dogane una domanda scritta per l’ottenimento di un’autorizzazione per la dichiarazione fiscale periodica.
 2 La Direzione generale delle dogane rilascia l’autorizzazione se il richiedente ha
@@ -1125,7 +1172,19 @@ Procedura in caso di dichiarazione fiscale periodica
 
 1 La persona assoggettata all’imposta deve presentare la dichiarazione fiscale perio-
 
-dica entro il 10° giorno del mese che segue il giorno in cui sorge il credito fiscale.42
+dica entro il 10° giorno del mese che segue il giorno in cui sorge il credito fiscale.50
+
+50
+
+16
+
+Nuovo testo giusta il n. I dell’O del 12 set. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3133).
+
+Imposizione degli oli minerali. O
+
+641.611
+
 2 La dichiarazione fiscale dev’essere presentata nella forma prescritta e menzionare i
 
 dati relativi alle quantità totali, per genere di merce (voce della tariffa doganale,
@@ -1138,33 +1197,18 @@ b.
 
 ogni deposito autorizzato; e
 
-c.43 i depositi di scorte obbligatorie fuori dei depositi autorizzati.
+c.51 i depositi di scorte obbligatorie fuori dei depositi autorizzati.
 3 Se le aliquote d’imposta cambiano, devono essere presentate delle dichiarazioni
 
 fiscali separate per i periodi che precedono e seguono il cambiamento.
-
-42
-43
-
-16
-
-Nuovo testo giusta il n. I dell’O del 12 set. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3133).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-
-Imposizione degli oli minerali. O
-
 Art. 42
-
-641.611
 
 Altre dichiarazioni fiscali
 
-1 Per i crediti fiscali giusta l’articolo 4 capoverso 2 della legge, la persona assogget-
+1 Per i crediti fiscali giusta l’articolo 4 capoverso 2 LIOm, la persona assoggettata
 
-tata all’imposta deve presentare la dichiarazione fiscale entro il giorno feriale che
-segue quello in cui sorge il credito fiscale.
+all’imposta deve presentare la dichiarazione fiscale entro il giorno feriale che segue
+quello in cui sorge il credito fiscale.
 2 Per le forniture nell’ambito delle relazioni diplomatiche e consolari nonché per i
 
 carburanti destinati al rifornimento di aeromobili, la persona soggetta all’imposta
@@ -1181,7 +1225,7 @@ Calcolo dell’imposta
 momento in cui sorge il credito fiscale.
 2 Per le merci in un deposito autorizzato tale momento è quello in cui la merce
 
-defluisce dal dispositivo di misurazione.44
+defluisce dal dispositivo di misurazione.52
 Art. 44
 
 Imposizione
@@ -1192,14 +1236,27 @@ zione, l’imposizione e il pagamento si fondano sulla legislazione doganale.
 2 Trattandosi di una dichiarazione fiscale periodica, la persona assoggettata determi-
 
 na spontaneamente l’imposta e la paga conformemente all’articolo 22 capoverso 2
-della legge.
+LIOm.
 3 Trattandosi di una dichiarazione fiscale secondo l’articolo 42 capoverso 1, l’impo-
 
 sta è determinata dall’autorità fiscale; il termine di pagamento è di 30 giorni.
 4 Per ogni altra imposizione, il termine di pagamento decorre sino al 15° giorno del
 
 mese che segue il giorno in cui l’imposta diventa esigibile.
+51
+52
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4479).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4479).
+
+17
+
+641.611
 Art. 45
+
+Imposte
 
 Condono dell’imposta
 
@@ -1215,26 +1272,15 @@ prova e i giustificativi devono essere allegati.
 specie. Il richiedente è tenuto a collaborare all’accertamento dei fatti.
 4 La Direzione generale delle dogane statuisce in merito al condono dell’imposta.
 
-44
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-
-17
-
-641.611
-
-Imposte
-
-Sezione 3:45 Miscele di carburanti
+Sezione 3:53 Miscele di carburanti
 Art. 45a
 
 Anticipazione per le miscele di carburanti
 
-1 L’agevolazione fiscale per la quota di biocarburanti presente nelle miscele prove-
+1 L’agevolazione fiscale per la quota di biocarburanti presente nelle miscele costi-
 
-nienti da carburanti fruenti dell’agevolazione fiscale e da altri carburanti è concessa
-proporzionalmente se sono soddisfatte le esigenze minime di cui all’articolo 19b.
+tuite da carburanti fruenti dell’agevolazione fiscale e da altri carburanti è concessa
+proporzionalmente se sono adempiute le esigenze ecologiche e sociali.54
 2 Essa è concessa sotto forma di anticipazione per le merci:
 
 a.
@@ -1257,10 +1303,7 @@ a.
 
 unitamente alla dichiarazione fiscale periodica;
 
-b.
-
-mediante modulo doganale; o
-
+b.55 ...
 c.
 
 in un altro modo autorizzato dalla Direzione generale delle dogane.
@@ -1276,97 +1319,79 @@ Restituzione dell’anticipazione
 
 cessa sulle merci:
 a.
+53
+54
+55
+
+18
 
 non tassate, esportate da un deposito autorizzato;
 
+Introdotta dal n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 583).
+Nuovo testo giusta il n. I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2667).
+Abrogata dal n. I dell’O del 4 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
+
+Imposizione degli oli minerali. O
+
 b.
 
-esenti dall’imposta ai sensi dell’articolo 17 capoversi 1 lettere a, g e h, nonché 2 lettere a e b della legge, e:
+641.611
+
+esenti dall’imposta ai sensi dell’articolo 17 capoversi 1 lettere a, g e h, nonché 2 lettere a e b LIOm, e:
 1. immesse in consumo da un deposito autorizzato o da un deposito di
 scorte obbligatorie fuori del deposito autorizzato, o
 2. per le quali è stata accordata l’esenzione dall’imposta sotto forma di
 rimborso.
 
-2 L’anticipazione è restituita in base al tenore effettivo di carburanti provenienti da
+2 L’anticipazione è restituita in base al tenore effettivo di biocarburanti. Se il contribuente non può provare il tenore effettivo di biocarburanti, l’anticipazione è restituita in base alla quantità di biocarburante che può essere aggiunta al massimo per
+merce.56
 
-materie prime rinnovabili. Se il contribuente non può provare il tenore effettivo, la
-restituzione è calcolata secondo un’aliquota forfettaria. Il DFF stabilisce periodicamente le aliquote forfettarie sulla base della quota media di carburanti provenienti da
-materie prime rinnovabili contenuta nelle quantità tassate.
+Art. 45d57
 
-45
+Valore di tolleranza
 
-18
+Le quote di carburanti di cui all’articolo 20a capoverso 2 LIOm non devono essere
+dichiarate separatamente se all’atto della manipolazione sono inevitabili e la loro
+percentuale non supera lo 0,5 per cento vol. della miscela.
 
-Introdotta dal n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 583).
+Sezione 4:58
+Disposizioni speciali concernenti il biogas, il bioidrogeno e il gas
+sintetico impiegati come carburante in caso di immissione nella rete di
+gas naturale o di consegna diretta a una stazione di rifornimento
+Art. 45e
+1 Il biogas, il bioidrogeno e il gas sintetico devono essere dichiarati al servizio di
 
-Imposizione degli oli minerali. O
-
-641.611
-
-Sezione 4:46
-Disposizioni speciali concernenti il biogas impiegato come carburante
-in caso di immissione nella rete di gas naturale o di consegna diretta a
-un distributore di biogas47
-Art. 45d
-1 Il biogas deve essere dichiarato al servizio di clearing designato dall’industria del
-
-gas se:
+clearing designato dall’industria del gas se:
 a.
 
-è conforme alle disposizioni della direttiva G13 di gennaio 201448 della
-Società svizzera dell’industria del gas e delle acque e viene immesso e misurato nella rete di gas naturale tramite una conduttura fissa; o
+sono conformi alle disposizioni della direttiva di marzo 201659 della Società
+svizzera dell’industria del gas e delle acque per l’immissione di gas rinnovabili (direttiva G13) e sono immessi e misurati nella rete di gas naturale
+tramite una conduttura fissa; o
 
 b.
 
-è raffinato per ottenere un carburante di qualità ed è direttamente consegnato
-a un distributore di biogas.49
+sono raffinati per ottenere un carburante di qualità e sono consegnati direttamente a una stazione di rifornimento.
 
-1bis Le dichiarazioni dei produttori di biogas (art. 20 e 31 della legge) come pure la
-dichiarazione delle imposte esigibili presso i fornitori e i venditori di gas naturale
-(art. 4 cpv. 2 della legge) devono essere presentate alla Direzione generale delle
-dogane tramite il servizio di clearing.50
-2 I produttori di biogas, nonché i fornitori e i venditori di gas naturale, devono inoltre
+2 Gli stabilimenti di fabbricazione che producono biogas, bioidrogeno o gas sintetico
 
-registrare:
-a.
+devono presentare alla Direzione generale delle dogane, tramite il servizio di clearing:
+56
+57
+58
 
-gli acquisti di biogas, ripartiti secondo i fornitori;
+59
 
-b.
-
-le consegne di biogas ai venditori, ripartite secondo i destinatari.
-
-3 Gli importatori, gli esportatori e gli intermediari devono notificare al servizio di
-
-clearing tutte le quantità di biogas importate, esportate e commercializzate.
-
-Capitolo 5: Restituzione dell’imposta
-Sezione 1: Disposizioni generali
-Art. 46
-
-Obbligo di custodia e onere della prova51
-
-1 Il beneficiario custodisce durante cinque anni tutti i documenti importanti al fine
-
-dell’agevolazione fiscale e, a richiesta, li presenta all’autorità fiscale.
-
-46
-47
-48
-49
-50
-51
-
-Introdotta dal n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 583).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-La direttiva G13 può essere acquistata presso la Società svizzera dell’industria del gas e
-delle acque al sito Internet: www.svgw.ch > Shop > Regolamentazione > Gas
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002
-(RU 2002 2084).
+Nuovo testo giusta il n. I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2667).
+Nuovo testo giusta il n. I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2667).
+Originaria avanti l’art. 45d. Introdotta dal n. I dell’O del 30 gen. 2008 (RU 2008 583).
+Nuovo testo giusta il n. I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2667).
+La direttiva G13 può essere acquistata sul sito Internet della Società svizzera
+dell’industria del gas e delle acque all’indirizzo www.svgw.ch > Regolamentazione/Shop
+> Regolamentazione > Gas.
 
 19
 
@@ -1374,10 +1399,47 @@ Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002
 
 Imposte
 
+a.
+
+la dichiarazione fiscale periodica di cui all’articolo 20 LIOm;
+
+b.
+
+il rapporto periodico di cui all’articolo 31 LIOm.
+
+3 I fornitori e i venditori di gas naturale devono presentare alla Direzione generale
+
+delle dogane, tramite il servizio di clearing, le dichiarazioni relative a una differenza
+d’imposta di cui all’articolo 4 capoverso 2 lettera a LIOm.
+4 Gli stabilimenti di fabbricazione che producono biogas, bioidrogeno o gas sintetico
+
+nonché i fornitori e i venditori di gas naturale devono inoltre registrare:
+a.
+
+i ritiri di biogas, bioidrogeno e gas sintetico, ripartiti secondo i fornitori;
+
+b.
+
+le consegne di biogas, bioidrogeno e gas sintetico, ripartite secondo i destinatari.
+
+5 Gli importatori, gli esportatori e gli intermediari devono dichiarare al servizio di
+
+clearing tutte le quantità di biogas, bioidrogeno e gas sintetico importate, esportate e
+commercializzate.
+
+Capitolo 5: Restituzione dell’imposta
+Sezione 1: Disposizioni generali
+Art. 46
+
+Obbligo di custodia e onere della prova60
+
+1 Il beneficiario custodisce durante cinque anni tutti i documenti importanti al fine
+
+dell’agevolazione fiscale e, a richiesta, li presenta all’autorità fiscale.
 2 La restituzione non è concessa se il beneficiario dell’agevolazione non può com-
 
 provare nel modo prescritto quali quantità di carburante ha utilizzato per scopi
-fruenti dell’agevolazione.52
+fruenti dell’agevolazione.61
 Art. 47
 
 Importi esigui
@@ -1387,7 +1449,7 @@ Art. 48
 
 Perenzione del diritto alla restituzione
 
-1 Eccettuati i casi di cui all’articolo 18 capoverso 1 della legge, le domande di resti-
+1 Eccettuati i casi di cui all’articolo 18 capoverso 1 LIOm, le domande di resti-
 
 tuzione devono essere presentate entro tre mesi dalla fine dell’anno d’esercizio.
 2 Per le merci consumate più di due anni prima dell’inoltro della domanda non esiste
@@ -1398,12 +1460,20 @@ più nessun diritto alla restituzione dell’imposta.
 dell’imposta anche per merci consumate anteriormente se il richiedente non ha
 osservato, senza sua colpa, il termine o se il pagamento dell’imposta costituisce un
 rigore inaccettabile.
-Art. 48a53
+60
+61
 
-Carburanti provenienti da materie prime rinnovabili
+20
 
-Per i carburanti provenienti da materie prime rinnovabili con agevolazione fiscale
-non si ha diritto alla restituzione dell’imposta.
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002
+(RU 2002 2084).
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
+
+Imposizione degli oli minerali. O
+
+641.611
+
+Art. 48a62
 
 Sezione 2:
 Restituzione dell’imposta alle imprese di trasporto concessionarie
@@ -1418,7 +1488,7 @@ nonché sulle quantità consumate.
 2 Il DFF determina per quali corse è concessa la restituzione e fissa le aliquote
 
 d’imposta ridotte. Determina parimenti quali sono i veicoli ai quali, per motivi
-ecologici, viene concessa soltanto una restituzione ridotta.54
+ecologici, viene concessa soltanto una restituzione ridotta.63
 Art. 50
 
 Condizioni materiali
@@ -1426,21 +1496,6 @@ Condizioni materiali
 1 L’impresa di trasporto deve comprovare quali quantità di carburante ha utilizzato
 
 per scopi fruenti dell’agevolazione fiscale; essa deve effettuare a tal riguardo i rilevamenti del consumo (controlli del consumo).
-52
-53
-54
-
-20
-
-Introdotto dal n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-Nuovo testo giusta il n. I dell’O del 13 set. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3925).
-
-Imposizione degli oli minerali. O
-
-641.611
-
 2 I controlli del consumo devono:
 
 a.
@@ -1472,6 +1527,20 @@ Condizioni formali
 zione generale delle dogane.
 2 Esse vertono sul consumo durante un periodo di un mese sino a 12 mesi.
 
+62
+63
+
+Introdotto dal n. I dell’O del 23 ott. 2013 (RU 2013 4479). Abrogato dal n. I dell’O del 4
+mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
+Nuovo testo giusta il n. I dell’O del 13 set. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3925).
+
+21
+
+641.611
+
+Imposte
+
 Sezione 3: Restituzione dell’imposta per gli idrocarburi gassosi
 Art. 52
 
@@ -1479,15 +1548,12 @@ Impianti
 
 Le disposizioni della presente sezione sono applicabili unicamente se gli impianti di
 travaso del carburante e quelli per il recupero di idrocarburi liquidi gassosi provenienti dal travaso di carburante sono conformi alle disposizioni dell’ordinanza del
-16 dicembre 198555 contro l’inquinamento atmosferico.
+16 dicembre 198564 contro l’inquinamento atmosferico.
 Art. 53
 
 Condizioni per la restituzione
 
 Per beneficiare della restituzione devono essere adempite le seguenti condizioni:
-
-55
-
 a.
 
 la benzina deve essere stata caricata in autocisterne o carri cisterna;
@@ -1505,14 +1571,7 @@ d.
 
 il recupero dev’essere garantito.
 
-RS 814.318.142.1
-
-21
-
-641.611
 Art. 54
-
-Imposte
 
 Calcolo dell’importo della restituzione
 
@@ -1540,14 +1599,22 @@ Obbligo di tenere un controllo
 Il depositario autorizzato tiene un controllo delle ore di funzionamento dell’impianto
 di recupero all’intenzione dell’autorità fiscale.
 
+64
+
+22
+
+RS 814.318.142.1
+
+Imposizione degli oli minerali. O
+
+641.611
+
 Sezione 4:
-Restituzione dell’imposta per le merci nuovamente immesse
-in un deposito autorizzato
+Restituzione dell’imposta per le merci nuovamente immesse in un
+deposito autorizzato
 Art. 57
 Il depositario autorizzato chiede per scritto alla Direzione generale delle dogane la
-restituzione giusta l’articolo 18 capoverso 1 lettera b della legge. Egli allega alla
-domanda i mezzi di prova, in particolare quelli concernenti l’uscita dal deposito,
-l’imposizione e la reimmissione della merce nel deposito autorizzato.
+restituzione giusta l’articolo 18 capoverso 1 lettera b LIOm. Egli allega alla domanda i mezzi di prova, in particolare quelli concernenti l’uscita dal deposito, l’imposizione e la reimmissione della merce nel deposito autorizzato.
 
 Sezione 5: Restituzione dell’imposta all’agricoltura
 Art. 58
@@ -1556,25 +1623,11 @@ Genere e portata
 
 1 È restituita l’imposta sulla quantità di carburante che è utilizzata in media in condi-
 
-zioni normali per unità di superficie e genere di coltura (consumo secondo norma).56
+zioni normali per unità di superficie e genere di coltura (consumo secondo norma).65
 2 L’imposta è restituita ai gestori di aziende agricole, ad eccezione delle corporazioni
 
 alpestri e delle aziende d’estivazione; l’importo della restituzione è calcolato in base
-alla differenza tra l’aliquota normale e l’aliquota ridotta nonché sul consumo secondo norma.57
-56
-57
-
-22
-
-Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3927).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-
-Imposizione degli oli minerali. O
-
-641.611
-
+alla differenza tra l’aliquota normale e l’aliquota ridotta nonché sul consumo secondo norma.66
 3 Il DFF fissa le norme; esso tiene conto a tal fine dei seguenti tipi d’attività e generi
 
 di trasporto:
@@ -1599,7 +1652,7 @@ e.
 trasporti di legname dalla foresta a una strada accessibile agli autocarri che
 provvedono al trasporto.
 
-4 Il DFF fissa le aliquote d’imposta ridotte.58
+4 Il DFF fissa le aliquote d’imposta ridotte.67
 
 Art. 59
 
@@ -1607,10 +1660,29 @@ Procedura di restituzione
 
 1 Le domande di restituzione devono essere inoltrate su modulo ufficiale alla Dire-
 
-zione generale delle dogane.59
+zione generale delle dogane.68
 2 Esse vertono sull’anno civile trascorso.
+65
+66
+67
+68
 
-Art. 6060
+Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3927).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4479).
+Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3927).
+Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3927).
+
+23
+
+641.611
+
+Imposte
+
+Art. 6069
 
 Sezione 6: Restituzione dell’imposta alla silvicoltura
 Art. 61
@@ -1629,11 +1701,6 @@ secondo norma.
 3 Il DFF fissa le norme; esso tiene conto a tal fine dei seguenti tipi d’attività e generi
 
 di trasporto:
-
-58
-59
-60
-
 a.
 
 lavori di piantagione e di cura delle piante;
@@ -1646,18 +1713,7 @@ c.
 
 trasporti di legname sino a una strada accessibile agli autocarri che provvedono al trasporto;
 
-Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3927).
-Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3927).
-Abrogato dal n. I dell’O del 5 lug. 2006, con effetto dal 1° gen. 2007 (RU 2006 3927).
-
-23
-
-641.611
 d.
-
-Imposte
 
 trasporti nelle foreste, sino al posto di lavoro, di operai, materiale e macchine con veicoli per terreno vario e trattori.
 
@@ -1675,7 +1731,7 @@ zione generale delle dogane.
 
 aziendale dell’ultimo giorno del sesto mese.
 
-Sezione 6a:61
+Sezione 6a:70
 Restituzione dell’imposta per l’estrazione della pietra da taglio naturale
 Art. 62a
 
@@ -1685,6 +1741,18 @@ Genere e portata
 
 taglio naturale; l’importo della restituzione è calcolato in base alla differenza tra
 l’aliquota normale e l’aliquota ridotta nonché alla quantità consumata.
+69
+70
+
+24
+
+Abrogato dal n. I dell’O del 5 lug. 2006, con effetto dal 1° gen. 2007 (RU 2006 3927).
+Introdotta dal n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007 (RU 2007 2695).
+
+Imposizione degli oli minerali. O
+
+641.611
+
 2 Il DFF stabilisce per quali lavori, veicoli e macchine è accordata la restituzione e
 
 fissa le aliquote d’imposta ridotte.
@@ -1718,17 +1786,7 @@ contenere almeno i seguenti dati:
 3 Per ogni genere di merce, l’impresa beneficiaria deve registrare le entrate e le
 
 uscite nonché le scorte; queste ultime devono essere misurate alla fine di ogni periodo di restituzione.
-61
-
-24
-
-Introdotta dal n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007 (RU 2007 2695).
-
-Imposizione degli oli minerali. O
-
 Art. 62c
-
-641.611
 
 Condizioni formali
 
@@ -1758,6 +1816,12 @@ nale.
 2 Egli deve aver utilizzato il carburante per la propulsione di pescherecci utilizzati
 
 per la pesca.
+25
+
+641.611
+
+Imposte
+
 3 Egli deve comprovare quali quantità di carburante ha utilizzato per scopi fruenti
 
 dell’agevolazione fiscale; deve effettuare a tal riguardo i rilevamenti del consumo
@@ -1775,7 +1839,7 @@ menzionare separatamente le quantità utilizzate per scopi fruenti dell’agevol
 
 c.
 
-contenere il numero di litri e la data del rifornimento.62
+contenere il numero di litri e la data del rifornimento.71
 
 Art. 65
 
@@ -1786,25 +1850,13 @@ Condizioni formali
 dogane.
 2 Esse vertono sul consumo durante l’anno di pesca trascorso.
 
-62
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-
-25
-
-641.611
-
-Imposte
-
 Sezione 8: Altre restituzioni dell’imposta
 Art. 66
 1 Chiunque utilizza merci, per le quali il DFF prevede la restituzione dell’imposta a
 
-tenore dell’articolo 18 capoverso 3 della legge o dell’articolo 22 capoverso 2 della
-presente ordinanza, deve comprovare le quantità che sono state utilizzate per scopi
+tenore dell’articolo 18 capoverso 3 LIOm o dell’articolo 22 capoverso 2 della presente ordinanza, deve comprovare le quantità che sono state utilizzate per scopi
 fruenti di agevolazioni fiscali; a tal fine egli deve effettuare dei rilevamenti (controlli
-del consumo) su le entrate, le uscite, il consumo e le scorte in deposito.63
+del consumo) su le entrate, le uscite, il consumo e le scorte in deposito.72
 2 Le domande di restituzione devono essere inoltrate alla Direzione generale delle
 
 dogane. Esse vertono sul consumo o l’impiego di merci durante un periodo di un
@@ -1812,6 +1864,20 @@ mese sino a 12 mesi.
 3 La Direzione generale prescrive la forma dei controlli del consumo e delle doman-
 
 de di restituzione.
+
+71
+72
+
+26
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4479).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002
+(RU 2002 2084).
+
+Imposizione degli oli minerali. O
+
+641.611
 
 Capitolo 6: Depositi autorizzati
 Sezione 1: Definizioni
@@ -1821,19 +1887,15 @@ Raffinerie di olio di petrolio
 
 Le raffinerie di olio di petrolio sono stabilimenti nei quali sono trasformate le merci
 della voce 2709 della tariffa doganale e in cui possono essere depositate merci non
-imponibili assoggettate alla legge.
+imponibili assoggettate alla LIOm.
 Art. 68
 
 Stabilimenti di fabbricazione
 
 1 Gli stabilimenti di fabbricazione sono stabilimenti nei quali sono estratte o prodotte
 
-merci subordinate alla legge, ma che non sono raffinerie di olio di petrolio.
+merci subordinate alla LIOm, ma che non sono raffinerie di olio di petrolio.
 2 Non sono considerate fabbricazione né estrazione:
-
-63
-
-26
 
 a.
 
@@ -1860,25 +1922,18 @@ e.
 il ricupero di carburanti liquidi da idrocarburi gassosi provenienti dal travaso
 di carburanti.
 
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002
-(RU 2002 2084).
-
-Imposizione degli oli minerali. O
-
 Art. 69
-
-641.611
 
 Punti franchi
 
-I punti franchi sono depositi cisterna e depositi di gas naturale nei quali i commercianti depositano, a tempo indeterminato e in esenzione da imposta, merci subordinate alla legge.
+I punti franchi sono depositi cisterna e depositi di gas naturale nei quali i commercianti depositano, a tempo indeterminato e in esenzione da imposta, merci subordinate alla LIOm.
 
 Sezione 2:
 Esigenze tecniche cui devono soddisfare i depositi autorizzati
 Art. 70
 
-Esigenze cui devono soddisfare le raffinerie di olio di petrolio
-e i punti franchi
+Esigenze cui devono soddisfare le raffinerie di olio di petrolio e i
+punti franchi
 
 1 Le raffinerie di olio di petrolio e i punti franchi devono essere architettonicamente
 
@@ -1898,6 +1953,11 @@ i serbatoi di stoccaggio;
 d.
 
 i depositi per merci non imponibili;
+27
+
+641.611
+
+Imposte
 
 e.
 
@@ -1948,13 +2008,6 @@ il prelievo di merci eludendo i dispositivi di misurazione non dev’essere poss
 
 5 I dispositivi di misurazione delle stazioni di carico devono essere costituiti da
 contatori volumetrici con compensatori della temperatura; i contatori devono essere
-
-27
-
-641.611
-
-Imposte
-
 allacciati al sistema informatico. In caso di guasto a tale sistema, i dati devono poter
 essere elaborati manualmente.
 6 La Direzione generale delle dogane può:
@@ -1976,13 +2029,18 @@ Esigenze cui devono soddisfare gli stabilimenti di fabbricazione
 
 1 Fanno parte dello stabilimento di fabbricazione gli impianti per la fabbricazione o
 
-l’estrazione di merci contemplate dalla legge nonché le aree di deposito per i materiali di partenza e i prodotti finiti, ma non le altre parti dello stabilimento.
+l’estrazione di merci contemplate dalla LIOm nonché le aree di deposito per i materiali di partenza e i prodotti finiti, ma non le altre parti dello stabilimento.
 2 Lo stabilimento dev’essere disposto in modo da permettere la sorveglianza della
 
 fabbricazione o dell’estrazione sino al momento della spedizione delle merci.
 3 La Direzione generale delle dogane determina nei singoli casi le esigenze neces-
 
 sarie a garantire la sicurezza fiscale.
+28
+
+Imposizione degli oli minerali. O
+
+641.611
 
 Sezione 3:
 Autorizzazione che conferisce lo statuto del deposito autorizzato
@@ -1996,9 +2054,6 @@ alla Direzione generale delle dogane.
 2 Alla domanda devono essere allegati tutti i documenti importanti ai fini della
 
 valutazione, in particolare:
-
-28
-
 a.
 
 l’estratto del registro di commercio;
@@ -2020,14 +2075,10 @@ per gli stabilimenti di fabbricazione:
 1. la presentazione schematica degli impianti,
 2. la descrizione del procedimento di fabbricazione,
 3. la designazione delle materie prime e dei prodotti da fabbricare a tenore
-dell’articolo 2 della legge,
+dell’articolo 2 LIOm,
 4. la designazione dei sottoprodotti e dei residui.
 
-Imposizione degli oli minerali. O
-
 Art. 73
-
-641.611
 
 Concessione dell’autorizzazione
 
@@ -2059,7 +2110,13 @@ menti che intendono apportare alle costruzioni e agli impianti autorizzati.
 2 Sempre che la sicurezza fiscale sia pregiudicata, la Direzione generale delle dogane
 
 può esigere la modificazione del progetto.
+
+29
+
+641.611
 Art. 75
+
+Imposte
 
 Rinuncia all’autorizzazione
 
@@ -2076,9 +2133,9 @@ Art. 76
 
 Estinzione dell’autorizzazione
 
-1 La revoca dell’autorizzazione giusta l’articolo 28 capoverso 4 della legge è oggetto
+1 La revoca dell’autorizzazione giusta l’articolo 28 capoverso 4 LIOm è oggetto di
 
-di una decisione della Direzione generale delle dogane.
+una decisione della Direzione generale delle dogane.
 2 L’autorizzazione si estingue inoltre:
 
 a.
@@ -2100,12 +2157,6 @@ Insorgere del credito fiscale in caso di estinzione dell’autorizzazione
 
 Il credito fiscale sorge nel momento in cui si estingue l’autorizzazione che conferisce lo statuto di deposito autorizzato.
 
-29
-
-641.611
-
-Imposte
-
 Sezione 4: Sorveglianza dei depositi autorizzati
 Art. 78
 
@@ -2118,6 +2169,9 @@ Obblighi del depositario autorizzato
 
 Il titolare di un deposito autorizzato soggetto a sorveglianza mette gratuitamente a
 disposizione:
+
+30
+
 a.
 
 i locali e gli impianti necessari all’esecuzione della sorveglianza unitamente
@@ -2126,6 +2180,10 @@ alle infrastrutture per il riscaldamento, l’illuminazione e l’acqua;
 b.
 
 il personale necessario, idoneo per cooperare alla sorveglianza.
+
+Imposizione degli oli minerali. O
+
+641.611
 
 Sezione 5: Contabilità merci e obbligo di notifica
 Art. 80
@@ -2158,18 +2216,17 @@ a.
 
 la data, la quantità e il genere della merce per ogni procedimento;
 
-b.64 per il trasporto di merci non tassate: il numero del bollettino di scorta, la
+b.73
+
+per il trasporto di merci non tassate: il numero del bollettino di scorta, la
 provenienza e la destinazione, il numero dell’imposizione doganale in caso
 di importazioni dirette sotto vigilanza doganale (art. 104);
+
 c.
 
 la registrazione contabile conclusiva.
 
 3 La contabilità merci deve:
-
-64
-
-30
 
 a.
 
@@ -2183,12 +2240,6 @@ c.
 
 essere tenuta in chilogrammi per le merci con base di calcolo fondata sulla
 massa;
-Nuovo testo giusta il n. 29 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-
-Imposizione degli oli minerali. O
-
-641.611
 
 d.
 
@@ -2217,6 +2268,17 @@ inventariare in modo adeguato le altre scorte in deposito.
 3 La contabilità merci è aperta periodicamente, tuttavia almeno il 1° gennaio, con le
 
 scorte inventariate a tenore del capoverso 1.
+73
+
+Nuovo testo giusta il n. 29 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+
+31
+
+641.611
+
+Imposte
+
 4 La Direzione generale delle dogane decide circa la riscossione dell’imposta sulle
 
 quantità mancanti.
@@ -2227,7 +2289,7 @@ Rapporti
 1 I depositari autorizzati notificano entro il 10° giorno del mese successivo i risultati
 
 mensili della contabilità merci secondo le istruzioni della Direzione generale delle
-dogane.65
+dogane.74
 2 I rapporti devono:
 
 a.
@@ -2239,7 +2301,7 @@ b.
 contenere tutti i dati necessari alla verifica della tassazione e al controllo
 fiscale, in particolare alla sorveglianza del traffico delle merci non tassate e
 all’esecuzione di provvedimenti relativi all’approvvigionamento economico
-del Paese (art. 7 dell’O del 6 lug. 198366 concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi) nonché alla stesura delle
+del Paese (art. 7 dell’O del 6 lug. 198375 concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi) nonché alla stesura delle
 statistiche;
 
 c.
@@ -2257,28 +2319,36 @@ Ditte depositarie
 
 si assumono i compiti contemplati dalla presente sezione, redigono la contabilità
 merci e i rapporti separatamente per ogni depositario.
-65
-66
 
-Nuovo testo giusta il n. I dell’O del 12 set. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3133).
-RS 531.215.41
-
-31
-
-641.611
-
-Imposte
-
-Sezione 6: Depositi di scorte obbligatorie fuori dei depositi autorizzati67
-Art. 8468
+Sezione 6: Depositi di scorte obbligatorie fuori dei depositi autorizzati76
+Art. 8477
 
 Principio
 
 Le scorte obbligatorie non imponibili di carburanti, olio da riscaldamento extra
 leggero colorato e marcato nonché altri combustibili possono essere depositate, sotto
 sorveglianza della Carbura, fuori dei depositi autorizzati.
+
+74
+75
+76
+77
+
+32
+
+Nuovo testo giusta il n. I dell’O del 12 set. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3133).
+RS 531.215.41
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4479).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4479).
+
+Imposizione degli oli minerali. O
+
 Art. 85
+
+641.611
 
 Credito fiscale e obbligo fiscale
 
@@ -2297,8 +2367,8 @@ Previa consultazione con la Carbura, la Direzione generale delle dogane emana
 istruzioni concernenti l’esecuzione della legislazione sull’imposizione degli oli
 minerali. Essa disciplina in particolare le procedure amministrative e le esigenze
 tecniche cui devono soddisfare le infrastrutture dei depositi.
-Art. 8769
-Art. 8870
+Art. 8778
+Art. 8879
 
 Divieto d’esportazione
 
@@ -2314,26 +2384,6 @@ Obblighi del depositario autorizzato e dell’importatore
 1 Prima che sorga il credito fiscale, i depositari autorizzati colorano e marcano l’olio
 
 da riscaldamento extra leggero conformemente alle disposizioni dell’articolo 90.
-
-67
-68
-69
-70
-
-32
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-Abrogato dal n. I dell’O del 27 ott. 2004, con effetto dal 1° gen. 2005 (RU 2004 4565).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-
-Imposizione degli oli minerali. O
-
-641.611
-
 2 Prima che sorga il credito fiscale, gli importatori colorano e marcano, secondo le
 
 disposizioni dell’articolo 90, l’olio da riscaldamento extra leggero importato, sempre
@@ -2347,15 +2397,29 @@ Sostanze e rapporti di miscelatura
 amalgamato, almeno:
 a.
 
+78
+79
+
 4,2 9 N-etil-1-4(4-fenilazofenilazo)naftil-2-ammina, o
 5,5 g N-(2-etilesil)-1-[[2-metil-4-[(2-metilfenil)fenil]azo]fenil]azo]naftil-2ammina, o
-6,3 g N-(tridecil)-1-[[2-metil-4-[(2-metilfenil)fenil]azo]fenil]azo]naftil-2ammina, o
-una miscela dal potere colorante equivalente composta di tali coloranti; e
+6,3 g N-(tridecil)-1-[[2-metil-4-[(2-metilfenil)fenil]azo]fenil]azo]naftil-2-
 
-b.71 6,0 g N-etil-N-[2-(1-isobutossietossi)etil]-4-(fenilazo)anilina.
+Abrogato dal n. I dell’O del 27 ott. 2004, con effetto dal 1° gen. 2005 (RU 2004 4565).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4479).
+
+33
+
+641.611
+
+Imposte
+
+ammina, o
+una miscela dal potere colorante equivalente composta di tali coloranti; e
+b.80 6,0 g N-etil-N-[2-(1-isobutossietossi)etil]-4-(fenilazo)anilina.
 2 Le quantità di cui al capoverso 1 possono essere superate al massimo del 50 per
 
-cento.72
+cento.81
 Art. 91
 
 Miscelature all’atto del travaso dai mezzi di trasporto
@@ -2369,13 +2433,13 @@ dotte, nelle armature e nel tubo di travaso, o in una di queste parti, sempre ch
 ne derivi un vantaggio fiscale.
 3 Se nelle condotte, nelle armature e nel tubo di travaso o in una di tali parti si trova
 
-dell’olio da riscaldamento extra leggero, bisognerà risciacquare le relative parti.73
+dell’olio da riscaldamento extra leggero, bisognerà risciacquare le relative parti.82
 4 Se per la risciacquatura viene utilizzato carburante già assoggettato all’imposta,
 
 quest’ultima può essere restituita; l’importo della restituzione è calcolato in base alla
 differenza tra l’aliquota d’imposta per i carburanti e quella per i prodotti utilizzati ad
 altri scopi nonché secondo la quantità comprovatamente utilizzata. La procedura si
-fonda sull’articolo 66 capoversi 2 e 3.74
+fonda sull’articolo 66 capoversi 2 e 3.83
 Art. 92
 
 Miscelature nei depositi autorizzati
@@ -2384,24 +2448,6 @@ Miscelature nei depositi autorizzati
 
 altri oli minerali.
 2 All’atto della manipolazione le miscelature inevitabili sono tollerate, sempre che:
-
-71
-72
-73
-74
-
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002 (RU 2002 2084). Vedi anche le disp.
-trans. alla fine di questo testo.
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-Introdotto dal n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
-Introdotto dal n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
-
-33
-
-641.611
-
-Imposte
 
 a.
 
@@ -2416,6 +2462,24 @@ non ne derivi un vantaggio fiscale.
 
 di condotte, serbatoi, altri impianti e mezzi di trasporto nei depositi autorizzati, l’olio
 da riscaldamento extra leggero sia mescolato alla quantità di altri oli minerali necessaria al risciacquo. Il depositario autorizzato registra gli oli minerali mescolati.
+
+80
+81
+82
+83
+
+34
+
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002 (RU 2002 2084). Vedi anche le disp.
+trans. alla fine di questo testo.
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4479).
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
+
+Imposizione degli oli minerali. O
+
+641.611
 
 Sezione 2: Dispositivi per la colorazione e la marcatura
 Art. 93
@@ -2453,8 +2517,6 @@ Omologazione dei dosatori
 
 1 La Direzione generale delle dogane omologa i dosatori se:
 
-34
-
 a.
 
 sono funzionali e possono essere fissati in un posto facilmente accessibile;
@@ -2472,15 +2534,10 @@ d.
 
 sono muniti di dispositivi di controllo del deflusso o di dispositivi tecnici
 aventi la stessa funzione, che disinseriscono o bloccano le pompe e gli altri
-impianti per lo scarico, il carico o particolari misurazioni di olio da riscalda-
-
-Imposizione degli oli minerali. O
-
-641.611
-
-mento extra leggero, quando è interrotto il procedimento di colorazione e di
+impianti per lo scarico, il carico o particolari misurazioni di olio da riscaldamento extra leggero, quando è interrotto il procedimento di colorazione e di
 marcatura; possono comprendere dispositivi che consentono la commutazione su un contatore utilizzato per un altro olio minerale (ad es. olio diesel)
 quando il processo di colorazione e di marcatura viene interrotto;
+
 e.
 
 sono muniti di dispositivi d’allarme acustici e ottici che indicano le anomalie
@@ -2490,6 +2547,12 @@ f.
 
 sono protetti contro interventi non autorizzati; per la sicurezza devono poter
 essere installate delle chiusure;
+
+35
+
+641.611
+
+Imposte
 
 g.
 
@@ -2539,11 +2602,7 @@ dev’essere presentata al più tardi otto settimane prima dell’inizio della c
 della marcatura.
 2 Alla domanda bisogna allegare:
 
-35
-
-641.611
-
-Imposte
+36
 
 a.
 
@@ -2561,6 +2620,10 @@ c.
 
 la presentazione dei dispositivi previsti per misurare le quantità di olio da
 riscaldamento extra leggero;
+
+Imposizione degli oli minerali. O
+
+641.611
 
 d.
 
@@ -2619,8 +2682,6 @@ non sussistono dubbi circa l’affidabilità fiscale del depositario autorizzato
 
 2 La Direzione generale delle dogane può:
 
-36
-
 a.
 
 ammettere l’uso di chiusure della ditta invece di quelle ufficiali;
@@ -2629,11 +2690,7 @@ b.
 
 rinunciare alle chiusure se è altrimenti garantito che il processo di colorazione e marcatura non può essere influenzato da persone non autorizzate;
 
-Imposizione degli oli minerali. O
-
 c.
-
-641.611
 
 autorizzare, invece delle spie, altri dispositivi che consentono di verificare la
 natura del prodotto contenuto nelle condotte.
@@ -2641,7 +2698,12 @@ natura del prodotto contenuto nelle condotte.
 3 Il depositario autorizzato o la ditta depositaria incaricata comunica per scritto alla
 Direzione generale delle dogane, per approvazione, le modifiche che intende apportare agli impianti o al procedimento tecnico.
 
+37
+
+641.611
 Art. 99
+
+Imposte
 
 Revoca dell’autorizzazione
 
@@ -2704,13 +2766,6 @@ Bollettino di scorta
 1 Per il trasporto di merci non tassate, i depositari autorizzati e gli importatori devo-
 
 no compilare un bollettino di scorta.
-
-37
-
-641.611
-
-Imposte
-
 2 Le persone che compilano i bollettini di scorta conducono la merce intatta al depo-
 
 sito autorizzato o all’ufficio doganale menzionato nel bollettino di scorta, entro il
@@ -2718,6 +2773,13 @@ termine previsto dall’articolo 103.
 3 Il bollettino di scorta è compilato su modulo ufficiale della Direzione generale
 
 delle dogane. Vi si menzionano i dati seguenti:
+
+38
+
+Imposizione degli oli minerali. O
+
+641.611
+
 a.
 
 mittente, destinatario, deposito o ufficio doganale di destinazione, data della
@@ -2731,7 +2793,10 @@ c.
 
 luogo, data e firma;
 
-d.75 in caso di carburanti provenienti da materie prime rinnovabili, il numero della prova del bilancio ecologico globale positivo.
+d.84
+
+...
+
 4 La Direzione generale delle dogane può autorizzare l’uso di documenti commer-
 
 ciali invece del modulo ufficiale, sempre che essi contengano i dati necessari, e prescrivere documenti doganali.
@@ -2765,7 +2830,7 @@ scritta nella contabilità merci.
 3 L’immagazzinamento di carburanti, olio da riscaldamento extra leggero e altri
 
 combustibili in un deposito di scorte obbligatorie fuori dei depositi autorizzati è
-attestato dalla Carbura nel bollettino di scorta.76
+attestato dalla Carbura nel bollettino di scorta.85
 Art. 103
 
 Termini
@@ -2773,26 +2838,29 @@ Termini
 1 La procedura dev’essere ultimata al più tardi dopo 30 giorni.
 2 La Direzione generale delle dogane può fissare altri termini per casi speciali.
 
-75
-76
-
-38
-
-Introdotta dal n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 583).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4479).
-
-Imposizione degli oli minerali. O
-
-Art. 10477
-
-641.611
+Art. 10486
 
 Importazione diretta in depositi autorizzati
 
 Le merci importate, condotte in un deposito autorizzato sotto vigilanza doganale,
 sono scritte nella contabilità merci al momento dell’immagazzinamento conformemente alle indicazioni nella dichiarazione doganale.
+84
+85
+86
+
+Introdotta dal n. I dell’O del 30 gen. 2008 (RU 2008 583). Abrogata dal n. I dell’O del 4
+mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4479).
+Nuovo testo giusta il n. 29 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+
+39
+
+641.611
 Art. 105
+
+Imposte
 
 Irregolarità
 
@@ -2828,7 +2896,7 @@ termina nel momento in cui l’autorità fiscale accetta la dichiarazione fiscal
 
 3 La procedura di trasporto dev’essere ultimata al più tardi dopo tre mesi.
 
-Capitolo 8a:78 Interesse rimunerativo
+Capitolo 8a:87 Interesse rimunerativo
 Art. 106a
 1 A contare dal momento del pagamento, l’Amministrazione delle dogane corrispon-
 
@@ -2837,28 +2905,27 @@ de gli interessi sugli importi indebitamente riscossi o indebitamente non restit
 
 alcun interesse rimunerativo.
 
-77
-78
-
-Nuovo testo giusta il n. 29 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-
-39
-
-641.611
-
-Imposte
-
 Capitolo 9: Disposizioni finali
 Sezione 1: ...
-Art. 107 a 11179
+Art. 107 a 11188
+
+87
+88
+
+40
+
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+Abrogati dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 4479).
+
+Imposizione degli oli minerali. O
+
+641.611
 
 Sezione 2: Entrata in vigore
 Art. 112
 La presente ordinanza entra in vigore il 1° gennaio 1997.
 
-Disposizione transitoria della modifica del 3 luglio 200280
+Disposizione transitoria della modifica del 3 luglio 200289
 1 La modifica dell’articolo 90 capoverso 1 lettera b non è applicabile all’olio da
 
 riscaldamento extra leggero già immagazzinato in un deposito autorizzato il
@@ -2866,39 +2933,16 @@ riscaldamento extra leggero già immagazzinato in un deposito autorizzato il
 2 Le sostanze per la colorazione e la marcatura già immagazzinate in un deposito
 autorizzato il 1° agosto 2002 possono essere utilizzate ulteriormente per la colorazione e la marcatura.
 
-79
-80
+Disposizione transitoria della modifica del 4 maggio 201690
+Le agevolazioni fiscali per carburanti provenienti da materie prime rinnovabili
+concesse prima dell’entrata in vigore della modifica del 4 maggio 2016 rimangono
+valide fino alla loro scadenza.
 
-40
+89
+90
 
-Abrogati dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 4479).
 RU 2002 2084
-
-Imposizione degli oli minerali. O
-
-641.611
-Allegato 1
-
-Abrogazione e modifica del diritto vigente
-1. Sono abrogate:
-a.
-
-l’ordinanza del 20 dicembre 197281 concernente il trattamento doganale
-dell’olio minerale lavorato (ordinanza doganale sulle raffinerie);
-
-b.
-
-l’ordinanza del 9 agosto 197282 concernente le aliquote ponderali e la restituzione del sopraddazio sui carburanti.
-
-2. a 6. ...83
-
-81
-82
-83
-
-[RU 1972 2817, 1987 2346]
-[RU 1972 1888, 1975 1711, 1985 826, 1986 350, 1987 2366]
-Le mod. possono essere consultate alla RU 1996 3393.
+RU 2016 2667
 
 41
 
@@ -2906,49 +2950,70 @@ Le mod. possono essere consultate alla RU 1996 3393.
 
 Imposte
 
-Allegato 284
-(art. 19a cpv. 1)
+Allegato 1
 
-Tariffa d’imposta per i carburanti provenienti da materie prime
-rinnovabili
-Voce di
-tariffa
+Abrogazione e modifica del diritto vigente
+1. Sono abrogate:
+a.
 
-2711. 2910
+l’ordinanza del 20 dicembre 197291 concernente il trattamento doganale
+dell’olio minerale lavorato (ordinanza doganale sulle raffinerie);
 
-cap. 15
-2207. 1000
-2000
-2710. 1912
-1919
-3824. 9030
-2711. 1910
-2905. 1110
-3826. 0010
+b.
 
-84
+l’ordinanza del 9 agosto 197292 concernente le aliquote ponderali e la restituzione del sopraddazio sui carburanti.
+
+2. a 6. ...93
+
+91
+92
+93
 
 42
 
+[RU 1972 2817, 1987 2346]
+[RU 1972 1888, 1975 1711, 1985 826, 1986 350, 1987 2366]
+Le mod. possono essere consultate alla RU 1996 3393.
+
+641.611
+
+Imposizione degli oli minerali. O
+
+Allegato 294
+(art. 19b)
+
+Tariffa d’imposta per biocarburanti
+Voce di tariffa
+
+2207.1000
+2000
+3826.0010
+2711.1910
+
+2711.2910
+
+2905.1110
+2909.1910
+
+2804.1000
+
+2710.1912
+1919
+2711.1910
+3824.9030
+
+2711.2910
+
+Cap. 15
+
+94
+
 Designazione della merce
 
-Biogas, allo stato gassoso
-
-Aliquota
-d’imposta
+Aliquota d’imposta
 
 Supplemento fiscale
 
-per 1000 kg
-fr.
-
-per 1000 kg
-fr.
-
-0.00
-
-0.00
-
 per 1000 l
 a 15 °C
 fr.
@@ -2957,33 +3022,127 @@ per 1000 l
 a 15 °C
 fr.
 
-Oli di origine vegetale e animale o oli usati 0.00
-di origine vegetale e animale
 Bioetanolo
+
+0.00
+
+0.00
+
+Biodiesel
+Biogas, liquefatto
+
+0.00
 0.00
 
 0.00
 0.00
+
+per 1000 kg
+fr.
+
+per 1000 kg
+fr.
+
+Biogas, allo stato gassoso
+
+Biometanolo
+Biodimetiletere
+
+Bioidrogeno:
+– allo stato gassoso
+
+– liquefatto
+Biocarburanti sintetici:
+– oli e grassi vegetali e animali
+idrogenati
+– gas sintetico, liquefatto
+– residui di distillazione di biodiesel
 
 Biocarburanti sintetici:
-– oli o grassi vegetali e animali idrogenati0.00
+– gas sintetico, allo stato gassoso
+
+Oli vegetali e animali o
+oli usati vegetali e animali
 
 0.00
 
-– distillati di biodiesel
-Biogas, liquefatto
-Biometanolo
-Biodiesel
+0.00
+
+per 1000 l
+a 15 °C
+fr.
+
+per 1000 l
+a 15 °C
+fr.
 
 0.00
 0.00
+
+0.00
+0.00
+
+per 1000 kg
+fr.
+
+per 1000 kg
+fr.
+
+0.00
+
+0.00
+
+per 1000 l
+a 15 °C
+fr.
+
+per 1000 l
+a 15 °C
+fr.
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
 0.00
 0.00
 
 0.00
 0.00
+
+per 1000 kg
+fr.
+
+per 1000 kg
+fr.
+
 0.00
+
+0.00
+
+per 1000 l
+a 15 °C
+fr.
+
+per 1000 l
+a 15 °C
+fr.
+
+0.00
+
 0.00
 
 Introdotto dal n. II dell’O del 30 gen. 2008 (RU 2008 583). Nuovo testo giusta il n. II
-dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016 (RU 2016 2667).
+
+43
+
+641.611
+
+44
+
+Imposte
