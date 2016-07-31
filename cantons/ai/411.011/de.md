@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2015-06-17"
-source: "https://www.lexfind.ch/tolv/2388/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/2394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Februar 2016
 1
 
 411.011
@@ -22,108 +22,112 @@ Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art. 11 und
 Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV),2
 beschliesst:
+A. Besoldung der Lehrpersonen3
 
-A. Besoldung der Lehrkräfte
-
-Art.13
+Art.14
 1
 
-Dieser Beschluss gilt für die Besoldung der Lehrkräfte des Kindergartens, der Vorschulklassen, der Einführungsklassen, des textilen Werkens und der Hauswirtschaft, des Deutschunterrichts als Zweitsprache, der Primarschule, der Sekundarstufe l, der Kleinklassen, der schulischen Heilpädagogik und des Sports.
+Dieser Beschluss gilt für die Besoldung der Lehrpersonen des Kindergartens, der
+Vorschulklassen, der Einführungsklassen, des textilen Werkens und der Hauswirtschaft, des Deutschunterrichts als Zweitsprache, der Primarschule, der Sekundarstufe l, der Kleinklassen, der schulischen Heilpädagogik und des Sports.
 
 Geltungsbereich
 
 2
 
-Für die Lehrkräfte des Gymnasiums gelten die Bestimmungen der Gymnasialverordnung sowie der ergänzenden Standeskommissionsbeschlüsse.
+Für die Lehrpersonen des Gymnasiums gelten die Bestimmungen der Gymnasialverordnung sowie der ergänzenden Standeskommissionsbeschlüsse.
 3
 
 Hinsichtlich gemeinsam geführter Bildungseinrichtungen im Sinne von Art. 5 Abs. 1
 SchG können die Schulgemeinden die personalrechtlichen Bestimmungen frei festlegen.
-Art. 2
+Art. 25
 1
 
-Für die Lehrkräfte gelten nach Kategorie und Stufen unterteilte Besoldungsskalen.
-Bei der Festlegung der Besoldungsskalen werden das Ausbildungsniveau, die Ausbildungsdauer, das Verhältnis von Unterrichtszeit und unterrichtsfreier Arbeitszeit
-sowie die Verhältnisse in den übrigen, namentlich in den benachbarten Kantonen,
-berücksichtigt.
-2
-
-Für die Turn- und Sportlehrkräfte mit Fachdiplom ETH, Universität oder Fachhochschule gilt die Besoldung der Sekundarstufe l.
+Für die Lehrpersonen gelten nach Kategorie und Stufen unterteilte Besoldungsskalen. Bei der Festlegung der Besoldungsskalen werden das Ausbildungsniveau, die
+Ausbildungsdauer, das Verhältnis von Unterrichtszeit und unterrichtsfreier Arbeitszeit sowie die Verhältnisse in den übrigen, namentlich in den benachbarten Kantonen, berücksichtigt.
 
 1 Mit Revisionen vom 16. Mai 2006, 14. August 2006, 21. November 2006, 26. Mai 2008, 17. März
-2009, 20. September 2011 und 26. Juni 2012.
+2009, 20. September 2011, 26. Juni 2012 und 16. Februar 2016.
 2 Ingress abgeändert durch StKB vom 14. August 2006 und 26. Juni 2012 (Inkrafttreten: 1. Januar
 2013).
-3 Abgeändert (Abs. 1) durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
+3 Abgeändert durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+4 Abgeändert (Abs. 1) durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert
+(Abs. 1 und 2) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+5 Abgeändert (Abs. 1 - 5) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
 
 Besoldung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Februar 2016
 
 411.011
 
 2
 
+2
+
+Für die Turn- und Sportlehrpersonen mit Fachdiplom ETH, Universität oder Fachhochschule gilt die Besoldung der Sekundarstufe l.
 3
 
-Fachlehrkräfte, welche die nötige Qualifikation zum Unterrichten der entsprechenden Stufe vorweisen, erhalten das Gehalt der Stufe, in welcher sie unterrichten. Das
-Schulamt stellt die Qualifikation in der Regel anhand der Ausbildungsabschlüsse
-bzw. der Diplome fest.
+Fachlehrpersonen, welche die nötige Qualifikation zum Unterrichten der entsprechenden Stufe vorweisen, erhalten das Gehalt der Stufe, in welcher sie unterrichten. Das Schulamt stellt die Qualifikation in der Regel anhand der Ausbildungsabschlüsse bzw. der Diplome fest.
 4
 
-Die Hausaufgabenhilfen sowie die Lehrkräfte für den Deutschunterricht für Fremdsprachige werden nach den Ansätzen gemäss Tabelle entschädigt. Die Schulgemeinden können weitere Punkte mittels Arbeitsvertrag regeln. Die Ansätze für Förderlehrkräfte und die Legasthenietherapeuten* werden im Arbeitsvertrag geregelt.
+Die Hausaufgabenhilfen sowie die Lehrpersonen für den Deutschunterricht für
+Fremdsprachige werden nach den Ansätzen gemäss Tabelle entschädigt. Die
+Schulgemeinden können weitere Punkte mittels Arbeitsvertrag regeln. Die Ansätze
+für Förderlehrpersonen und die Legasthenietherapeuten* werden im Arbeitsvertrag
+geregelt.
 Art. 31
 Besoldungstabelle
 
-Die Besoldungstabelle der Lehrkräfte gemäss Beschluss der Schulrätekonferenz
-wird diesem Beschluss als Anhang beigefügt.
+Die Besoldungstabelle der Lehrpersonen gemäss Beschluss der Schulrätekonferenz wird diesem Beschluss als Anhang beigefügt.
 Art. 42
 
 Zulagen
 
 Es gilt das Gesetz über die Familienzulagen vom 27. April 2008 (FZG).
-Art. 5
+Art. 53
 
 Entschädigung
 bei drei Klassen
 
-Lehrkräfte, die drei nicht parallele Klassen mit mindestens 16 Schülern unterrichten,
-erhalten eine Zulage in der Höhe einer zusätzlichen Lektion, sofern die Unterrichtszeit nach Art. 23 dieses Beschlusses eingehalten wird.
-Art. 6
+Lehrpersonen, die drei nicht parallele Klassen mit mindestens 16 Schülern unterrichten, erhalten eine Zulage in der Höhe einer zusätzlichen Lektion, sofern die Unterrichtszeit nach Art. 23 dieses Beschlusses eingehalten wird.
+Art. 64
 
 Zulagen bei
 grossen Schülerzahlen
 
-Lehrkräfte, die vorübergehend Klassen mit Beständen über den Normen von Art. 12
-SchV führen, erhalten für diese Zeit eine Zulage in der Höhe von Fr. 1'920.--.
-Art. 73
+Lehrpersonen, die vorübergehend Klassen mit Beständen über den Normen von
+Art. 12 SchV führen, erhalten für diese Zeit eine Zulage in der Höhe von Fr. 1'920.--.
 
-Anrechnung der
-Dienstjahre
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+1 Neue Fassung durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert durch
+StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+2 Abgeändert (Abs. 2) durch StKB vom 17. März 2009 (Inkrafttreten: 1. Januar 2009). Neue Fassung
+durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
+3 Abgeändert durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+4 Abgeändert durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2016
+3
+
+411.011
+
+Art. 71
 1
 
 Für die Einstufung in die Gehaltsskalen zählen die Jahre der Lehrtätigkeit. Bei
 Dienstantritt im ersten Schulsemester wird das betreffende Schuljahr voll als Dienstjahr angerechnet. Bei Dienstantritt während des 2. Schulsemesters wird der Rest
 dieses Schuljahres nicht mehr als Dienstjahr angerechnet. Erst das nachfolgende
 Schuljahr gilt als 1. Dienstjahr.
+
+Anrechnung der
+Dienstjahre
+
 2
 
 Die Stufenerhöhung wird gewährt:
 a) bei einem Pflichtpensum von 31 Lektionen ab 15 Lektionen
 b) bei einem Pflichtpensum von 29 Lektionen ab 14 Lektionen
 Bei tieferen Pensen wird die Stufenerhöhung jedes zweite Jahr gewährt.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-1 Neue Fassung durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
-2 Abgeändert (Abs. 2) durch StKB vom 17. März 2009 (Inkrafttreten: 1. Januar 2009). Neue Fassung
-durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
-3 Abgeändert (Abs. 2) durch StKB vom 26. Mai 2008 (Inkrafttreten: 1. August 2008).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-3
-
-411.011
-
 3
 
 Bei Neuanstellungen werden in der Regel nur Tätigkeiten im Schulbereich voll als
@@ -132,16 +136,13 @@ Schulamtes Tätigkeiten im erzieherischen Bereich oder in Bereichen, die in beso
 an den Dienstjahren anrechnen.
 4
 
-Sind die Leistungen einer Lehrkraft ungenügend, kann der Schulrat nach Rücksprache mit dem Schulamt bzw. auf dessen Antrag eine Stufenerhöhung verweigern.
-Art. 81
+Sind die Leistungen einer Lehrperson ungenügend, kann der Schulrat nach Rücksprache mit dem Schulamt bzw. auf dessen Antrag eine Stufenerhöhung verweigern.
+Art. 82
 1
 
-Die Lehrkräfte erhalten nach 10, 20, 30 und 40 Dienstjahren als Treueprämie ein
-zusätzliches Monatsgehalt, nach 15, 25, 35 Dienstjahren ein halbes zusätzliches
+Die Lehrpersonen erhalten nach 10, 20, 30 und 40 Dienstjahren als Treueprämie
+ein zusätzliches Monatsgehalt, nach 15, 25, 35 Dienstjahren ein halbes zusätzliches
 Monatsgehalt.
-
-Treueprämie
-
 2
 
 Für die Bemessung der Treueprämie wird auf den durchschnittlichen Beschäftigungsgrad während den letzten fünf anrechenbaren Dienstjahren vor Ausrichtung
@@ -165,7 +166,22 @@ Dienstzeiten in verschiedenen Schulgemeinden im Kanton werden zusammengezählt.
 Die früher in einer Schulgemeinde im Kanton geleistete Dienstzeit wird an die
 laufende Dienstzeit angerechnet, sofern sie insgesamt mindestens ein halbes
 Jahr ausmacht.
-Art. 92
+
+1 Abgeändert (Abs. 2) durch StKB vom 26. Mai 2008 (Inkrafttreten: 1. August 2008). Abgeändert
+(Abs. 4) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+2 Neue Fassung durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert (Abs. 1)
+durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+
+Treueprämie
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2016
+
+411.011
+
+4
+
+Art. 91
+Bezug der Treueprämie
 
 1
 
@@ -181,37 +197,26 @@ Die Auszahlung erfolgt in der Regel mit dem Juli-Gehalt.
 4
 
 Die Treueprämie ist nicht pensionskassenversichert.
+Art. 102
 
-1 Neue Fassung durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
-2 Eingefügt durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
-
-Bezug der Treueprämie
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-411.011
-
-4
-
-Art. 10
 Vergütungen bei
 Stellvertretungen
 
 1
 
-Lehrkräfte mit stufenentsprechender Ausbildung erhalten für Stellvertretungen den
-ihren Dienstjahren entsprechenden Lohn der unterrichteten Stufe inkl. 13. Monatsgehalt.
+Lehrpersonen mit stufenentsprechender Ausbildung erhalten für Stellvertretungen
+den ihren Dienstjahren entsprechenden Lohn der unterrichteten Stufe inkl. 13. Monatsgehalt.
 2
 
-Lehrkräfte ohne entsprechende Ausbildung erhalten für Stellvertretungen das Gehalt der 1. Stufe der entsprechenden Klasse ohne 13. Monatsgehalt; der Schulrat
-kann Ausnahmen vorsehen.
-Art. 111
+Lehrpersonen ohne entsprechende Ausbildung erhalten für Stellvertretungen das
+Gehalt der 1. Stufe der entsprechenden Klasse ohne 13. Monatsgehalt; der Schulrat kann Ausnahmen vorsehen.
+Art. 113
 Lohn bei Teilpensen
 
 1
 
-Der Wochenlohn beträgt für alle Lehrkräfte nach Art. 10 dieses Beschlusses 1/46
-des genannten Jahresgehaltes.
+Der Wochenlohn beträgt für alle Lehrpersonen nach Art. 10 dieses Beschlusses
+1/46 des genannten Jahresgehaltes.
 2
 
 Für Teilpensen wird der anteilsmässige Lohn gemäss Pflichtstundenzahl der entsprechenden Stufe ausgerichtet.
@@ -231,14 +236,21 @@ Art. 12
 Unterricht auf einer anderen Stufe
 
 Lehrpersonen, die auf einer höheren Stufe Unterricht erteilen, als dies ihrer Ausbildung entspricht, erhalten den um 10 % gekürzten Lohn der betreffenden Stufe.
-Art. 132
 
-Lohnfortzahlung
-bei Unfall/Krankheit
+1 Eingefügt durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
+2 Abgeändert (Abs. 1 und 2) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+3 Abgeändert (Abs. 5) durch StKB vom 14. August 2006. Abgeändert (Abs. 1) durch StKB vom 16.
+Februar 2016 (Inkrafttreten: 1. August 2016).
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2016
+5
+
+411.011
+
+Art. 131
 1
 
-Bei Unfall und Krankheit hat die arbeitsunfähige Lehrkraft Anspruch auf das volle
+Bei Unfall und Krankheit hat die arbeitsunfähige Lehrperson Anspruch auf das volle
 Gehalt während
 4 Wochen
 im 1. und 2. Dienstjahr
@@ -252,20 +264,18 @@ ab 11. Dienstjahr
 ab 15. Dienstjahr
 24 Wochen
 ab 20. Dienstjahr.
+
+Lohnfortzahlung
+bei Unfall/
+Krankheit
+
 2
 
 Allfällige Taggelder oder Renten sind vom Gehalt abzuziehen.
+Art. 142
 
-1 Abgeändert (Abs. 5) durch StKB vom 14. August 2006.
-2 Abgeändert und in zwei Absätze aufgeteilt durch StKB vom 14. August 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-5
-
-411.011
-
-Art. 14
-Für die Entschädigung der Lehrerin bei Mutterschaft gelten Art. 16b ff. des Bundesgesetzes über Erwerbsersatz für Dienstleistende und bei Mutterschaft vom 3. Oktober 2003 (Erwerbsersatzgesetz, EOG).
+Für die Entschädigung der Lehrperson bei Mutterschaft gelten Art. 16b ff. des Bundesgesetzes über Erwerbsersatz für Dienstleistende und bei Mutterschaft vom 3.
+Oktober 2003 (Erwerbsersatzgesetz, EOG).
 
 Mutterschaftsentschädigung
 
@@ -276,7 +286,7 @@ dem durchschnittlichen Pensum der letzten fünf Jahre entspricht, maximal das Ge
 Lohnfortzahlung
 bei Intensivweiterbildung
 
-Art. 16
+Art. 163
 1
 
 Dem Militärdienst der Schweizerischen Armee wird die Abwesenheit infolge Rotkreuzdienst und Zivilschutz gleichgestellt. Es gelten betreffend Lohnfortzahlung folgende Regelungen:
@@ -288,66 +298,69 @@ Bei Dienstleistungen in den Formationen und im Zivilschutz besteht ein Anspruch 
 
 Bei den übrigen Dienstleistungen sowie dem Zivildienst wird der Lohnanteil in
 folgender Höhe ausbezahlt:
-Verheiratete Lehrkräfte
+Verheiratete Lehrpersonen
 90 %
-Ledige Lehrkräfte mit nachgewiesenen Unterstützungspflichten
-90 %
-Ledige Lehrkräfte
+Ledige Lehrpersonen mit nachgewiesenen Unterstützungspflichten 90 %
+Ledige Lehrpersonen
 70 %
-
-Lohnfortzahlung
-bei Militär-, Rotkreuz-, und Zivilschutzdienst
 
 2
 
 Bei freiwilligen Dienstleistungen besteht kein Anspruch auf die Ausrichtung des
 Lohnes.
+
+1 Abgeändert und in zwei Absätze aufgeteilt durch StKB vom 14. August 2006. Abgeändert (Abs. 1)
+durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+2 Abgeändert durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+3 Abgeändert (Abs. 1 Ziff. 2.) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+
+Lohnfortzahlung
+bei Militär-, Rotkreuz-, und Zivilschutzdienst
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2016
+
+411.011
+
+6
+
 3
 
 Die Entschädigungen der Erwerbsersatzordnung fallen dem Arbeitgeber zu, soweit
 sie die Lohnfortzahlungen während der Dienstzeit nicht übersteigen. Dies gilt auch
 für die freie Zeit, Ruhetage, Ferien und bezahlten Urlaub.
 Art. 171
+Bezahlter Urlaub
+
 1
 
 Bezahlter Urlaub wird in folgenden Fällen gewährt:
  Eigene Heirat
+2 Tage
  Teilnahme an der Hochzeit von Kindern, Geschwistern, Eltern
 und Patenkindern, sofern die Hochzeit auf einen Arbeitstag fällt
+1 Tag
  Niederkunft der Ehefrau
+2 Tage
  Todesfälle von Ehepartnern, Lebenspartnern, Kindern und Eltern
+3 Tage
  Todesfälle von näheren Verwandten und Bekannten, für die Teilnahme an der Beerdigung, sofern diese auf einen Arbeitstag fällt
+bis 1 Tag
  bei Wohnungswechsel, sofern das Anstellungsverhältnis nicht
 gekündigt ist
+1 Tag
 – Entlassung aus der Militärdienstpflicht
-1 Bisheriger Artikel in zwei Absätze aufgeteilt durch StKB vom 14. August 2006.
-
-Bezahlter Urlaub
-2 Tage
-1 Tag
-2 Tage
-3 Tage
-bis 1 Tag
-1 Tag
 ½ Tag
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-411.011
-
-6
-
 2
-
 Es besteht kein Anspruch auf bezahlten Urlaub, wenn einer der angeführten Gründe während der Schulferien oder während der unterrichtsfreien Zeit anfällt.
-Art. 18
+Art. 182
+
 Lohnfortzahlung
 im Todesfall
 
 1
 
-Im Todesfall von Lehrkräften besteht während dem Sterbemonat Anspruch auf die
-volle Besoldung.
+Im Todesfall von Lehrpersonen besteht während dem Sterbemonat Anspruch auf
+die volle Besoldung.
 2
 
 Sind minderjährige Kinder oder andere unterstützungsbedürftige Personen vorhanden, wird für weitere zwei Monate die Rente der Pensionskasse auf die Höhe
@@ -355,49 +368,54 @@ des bisherigen Lohnes ergänzt.
 3
 
 Von den Sozialversicherungen ausgerichtete Renten und Leistungen im Todesfall
-werden an die Lohnfortzahlung angerechnet, so dass den Angehörigen der Lehrkräfte höchstens 100 % des letzten Lohnes ausgerichtet wird.
-Art. 19
+werden an die Lohnfortzahlung angerechnet, so dass den Angehörigen der Lehrpersonen höchstens 100 % des letzten Lohnes ausgerichtet wird.
+Art. 193
 Versicherungen/Prämienanteile
 
 1
 
-Die Schulgemeinden versichern die Lehrkräfte gegen die Folgen von Unfällen gemäss Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) und
+Die Schulgemeinden versichern die Lehrpersonen gegen die Folgen von Unfällen
+gemäss Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) und
 schliessen eine Krankentaggeldversicherung ab.
 2
 
-Die Lehrkräfte zahlen die Hälfte an die Prämien der Nichtbetriebsunfallversicherung des AHV-pflichtigen Gehaltes.
-3
+Die Lehrpersonen zahlen die Hälfte an die Prämien der Nichtbetriebsunfallversicherung des AHV-pflichtigen Gehaltes.
 
-Sofern die Schulgemeinde für die Lehrkräfte eine Krankentaggeldversicherung mit
-Leistungen in der Höhe von 80 % abgeschlossen hat, zahlen die Lehrkräfte die
-Hälfte an die Prämien des AHV-pflichtigen Gehaltes.
-Art. 20
-Berufliche Vorsorge
+1 Bisheriger Artikel in zwei Absätze aufgeteilt durch StKB vom 14. August 2006.
+2 Abgeändert (Abs. 1 und 3) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+3 Abgeändert (Abs. 1 bis 3) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
 
-Die berufliche Vorsorge richtet sich nach den Bestimmungen über die Kantonale
-Versicherungskasse. Überpensen können nicht versichert werden.
-B. Arbeitszeit der Lehrkräfte
-
-Art. 211
-Gesamtarbeitszeit
-
-Die jährliche Gesamtarbeitszeit für Lehrkräfte aller Schulstufen umfasst die vergleichbare Arbeitszeit der öffentlichen Verwaltung, nämlich:
-a)
-b)
-c)
-
-42 Stunden pro Woche;
-vier Wochen Ferien;
-der Anspruch auf eine zusätzliche Ferienwoche, wie sie das Staatspersonal erhält, richtet sich nach Art. 10 der Schulverordnung.
-
-1 Abgeändert (lit. c) durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Februar 2016
 7
 
 411.011
 
+3
+
+Sofern die Schulgemeinde für die Lehrpersonen eine Krankentaggeldversicherung
+mit Leistungen in der Höhe von 80 % abgeschlossen hat, zahlen die Lehrpersonen
+die Hälfte an die Prämien des AHV-pflichtigen Gehaltes.
+Art. 20
+Die berufliche Vorsorge richtet sich nach den Bestimmungen über die Kantonale
+Versicherungskasse. Überpensen können nicht versichert werden.
+
+Berufliche Vorsorge
+
+B. Arbeitszeit der Lehrpersonen1
+
+Art. 212
+Die jährliche Gesamtarbeitszeit für Lehrpersonen aller Schulstufen umfasst die vergleichbare Arbeitszeit der öffentlichen Verwaltung, nämlich:
+a)
+b)
+c)
+
+Gesamtarbeitszeit
+
+42 Stunden pro Woche;
+vier Wochen Ferien;
+der Anspruch auf eine zusätzliche Ferienwoche, wie sie das Staatspersonal erhält, richtet sich nach Art. 10 der Schulverordnung.
 Art. 22
+
 Die Arbeitszeit gliedert sich in zwei Hauptelemente:
 a)
 b)
@@ -406,39 +424,58 @@ Definition
 
 die Unterrichtszeit;
 die unterrichtsfreie Arbeitszeit.
-Art. 231
+Art. 233
 
 1
 
 Zur Unterrichtszeit gehören die Lektionen gemäss Lehrplan, die nach Stufen differenziert sind:
-a) Kindergartenlehrkräfte:
-20 Lektionen à 60 Minuten
-b) Handarbeits- u. Hauswirtschaftslehrkräfte Primar:
+a) Kindergartenlehrpersonen:
+28 Lektionen à 45 Minuten
+resp. 26 Lektionen + 1 Lektion Pausenbetreuung und
+1 Lektion für Funktion als
+Klassenlehrperson
+b) Handarbeits- u. Hauswirtschaftslehrpersonen Primar: 31 Lektionen à 45 Minuten
+c) Handarbeits- u. Hauswirtschaftslehrpersonen Sek I: 29 Lektionen à 45 Minuten
+d) Lehrpersonen für Deutschunterricht für
+Fremdsprachige:
 31 Lektionen à 45 Minuten
-c) Handarbeits- u. Hauswirtschaftslehrkräfte Sek I:
-29 Lektionen à 45 Minuten
-d) Lehrkräfte für Deutschunterricht für Fremdsprachige: 31 Lektionen à 45 Minuten
-e) Primarlehrkräfte:
-31 Lektionen à 45 Minuten
-resp. 30 Lekt. + 1 Lektion
-für Klassenlehrer
-f) Lehrkräfte der Sekundarstufe I:
-29 Lektionen à 45 Minuten
-resp. 28 Lekt. + 1 Lektion
-für Klassenlehrer
-g) Lehrkräfte für Kleinklassen:
-gemäss der entsprechenden Stufe
-h) Schulische Heilpädagogen:
-29 Lektionen à 45 Minuten
-i) Lehrkräfte des Sports:
-29 Lektionen à 45 Minuten
+1 Abgeändert durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+2 Abgeändert (lit. c) durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert durch
+StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+3 Abgeändert (Abs. 1) durch StKB vom 26. Mai 2008 (Inkrafttreten: 1. August 2008). Abgeändert
+(Abs. 1 lit. a, b, c, d, e, f, g und i) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
 
 Unterrichtszeit
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2016
+
+411.011
+
+8
+
+e) Primarlehrpersonen:
+
+31 Lektionen à 45 Minuten
+resp. 30 Lektionen + 1 Lektion für Funktion als Klassenlehrperson
+29 Lektionen à 45 Minuten
+resp. 28 Lekt. + 1 Lektion
+für Funktion als Klassenlehrperson
+gemäss der entsprechenden Stufe
+29 Lektionen à 45 Minuten
+29 Lektionen à 45 Minuten
+
+f) Lehrpersonen der Sekundarstufe I:
+
+g) Lehrpersonen für Kleinklassen:
+h) Schulische Heilpädagogen:
+i) Lehrpersonen des Sports:
 2
 
 Die Überwachung der Einhaltung der Unterrichtszeit obliegt dem Schulrat. Er befindet über die Kompensation ausgefallener Lektionen.
 Art. 24
+Unterrichtsfreie
+Zeit
+
 1
 
 Die unterrichtsfreie Arbeitszeit enthält folgende Elemente:
@@ -451,6 +488,8 @@ c)
 d)
 e)
 f)
+g)
+h)
 
 Unterrichtsplanung: Jahresplanung, Semester- und/oder Quartalsplanung sowie Lektionsplanung;
 Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von Materialien, Vorbereitung und Organisation von Projekten, Schulreisen, Sporttagen usw.;
@@ -459,21 +498,6 @@ Schulbehörden und den schulischen Diensten;
 Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung;
 Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.;
 Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in Arbeitsgruppen;
-
-1 Abgeändert (Abs. 1) durch StKB vom 26. Mai 2008 (Inkrafttreten: 1. August 2008).
-
-Unterrichtsfreie
-Zeit
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-411.011
-
-g)
-h)
-
-8
-
 Die für die jeweilige Stufe notwendige Präsenz in den Pausen, vor und nach
 der Unterrichtszeit;
 Die durch das Schulamt organisierte, obligatorische Weiterbildung.
@@ -485,9 +509,13 @@ individuell frei gestaltet werden.
 3
 
 Die Erfüllung der Gemeinschaftsaufgaben setzt teilweise zwangsläufig gemeinsame Regelungen und gemeinsame Termine mit entsprechender gemeinsamer Präsenzzeit voraus.
-Art. 25
-Sonderaufgaben
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2016
+9
+
+411.011
+
+Art. 25
 1
 
 Aufgaben, die über den Berufsauftrag hinausgehen, werden vom Schulrat in Absprache mit den Schulhausteams geregelt. Als Sonderaufgaben gelten:
@@ -495,6 +523,8 @@ Aufgaben, die über den Berufsauftrag hinausgehen, werden vom Schulrat in Abspra
 –
 –
 –
+
+Sonderaufgaben
 
 Schulhausvorsteher
 Betreuung der Schulbibliothek
@@ -504,45 +534,52 @@ Betreuung von gemeinschaftlichen Arbeitsräumen.
 2
 
 Der Schulrat erlässt für die Sonderaufgaben Pflichtenhefte. Er kann diese Aufgaben mit einer Zulage oder einer entsprechenden Pensenreduktion entschädigen.
-Art. 26
-Weiterbildungsveranstaltungen
-
+Art. 261
 1
 
 Eine Weiterbildungsveranstaltung während der Unterrichtszeit ist nur mit Bewilligung der Landesschulkommission durchführbar.
+
+Weiterbildungsveranstaltungen
+
 2
 
 Der Schulrat kann eine schulhausinterne Weiterbildung oder eine Weiterbildung für
-alle Lehrkräfte der Schulgemeinde während der Unterrichtszeit ansetzen. Der
+alle Lehrpersonen der Schulgemeinde während der Unterrichtszeit ansetzen. Der
 Schulausfall darf maximal 50 % der normalen Unterrichtszeit betragen. Er hat dies
 vorgängig der Landesschulkommission zu melden.
-Art. 26a1
-Praktikumsleitung
-
+Art. 26a2
 Wer Studenten in der Lehrerausbildung für ein Praktikum betreut, bedarf hiezu der
 vorgängigen Erlaubnis des Schulamtes. Der Kanton übernimmt keine Entschädigungen.
 
-1 Eingefügt durch StKB vom 16. Mai 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-9
-
-411.011
+Praktikumsleitung
 
 C. Pensionierung
 
-Art. 271
-Der ordentliche Übertritt in den Ruhestand erfolgt auf das Ende des Schulsemesters, in dem die Lehrkraft das AHV-Alter erreicht.
+Art. 273
+Der ordentliche Übertritt in den Ruhestand erfolgt auf das Ende des Schulsemesters, in dem die Lehrperson das AHV-Alter erreicht.
 
 Ordentlicher
 Übertritt
 
-Art. 282
+Art. 284
 1
 
-Auf Wunsch des Schulrates oder der Lehrkraft kann der Altersrücktritt ab Vollendung des 60. Altersjahres auf Ende eines Schulsemesters erfolgen.
+Auf Wunsch des Schulrates oder der Lehrperson kann der Altersrücktritt ab Vollendung des 60. Altersjahres auf Ende eines Schulsemesters erfolgen.
+
+1 Abgeändert (Abs. 2) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+2 Eingefügt durch StKB vom 16. Mai 2006.
+3 Abgeändert durch StKB vom 21. November 2006. Abgeändert durch StKB vom 16. Februar 2016
+(Inkrafttreten: 1. August 2016).
+4 Abgeändert (Abs. 2) durch StKB vom 14. August 2006. Abgeändert (Abs. 1) durch StKB vom
+16. Februar 2016 (Inkrafttreten: 1. August 2016).
 
 Vorzeitiger Übertritt
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2016
+
+411.011
+
+10
 
 2
 
@@ -554,8 +591,11 @@ Für die Ausrichtung von Rentenleistungen gilt der Standeskommissionsbeschluss
 über die Versicherungskasse.
 D. Schlussbestimmungen
 
-Art. 293
-Art. 304
+Art. 291
+Übergangsbestimmungen
+Inkrafttreten
+
+Art. 302
 1
 
 Dieser Beschluss tritt unter Vorbehalt von Abs. 2 dieses Artikels nach Annahme
@@ -564,31 +604,27 @@ durch die Standeskommission rückwirkend auf den 1. August 2005 in Kraft.
 
 Art 19 Abs. 2 und 3 dieses Beschlusses treten am 1. Januar 2006 in Kraft.
 
-1 Abgeändert durch StKB vom 21. November 2006.
-2 Abgeändert (Abs. 2) durch StKB vom 14. August 2006.
-3 Abgeändert (Abs. 2) durch StKB vom 14. August 2006. Aufgehoben durch StKB vom 20. September
+1 Abgeändert (Abs. 2) durch StKB vom 14. August 2006. Aufgehoben durch StKB vom 20. September
 2011.
-4 Abs. 2 abgeändert und bisheriger Abs. 3 aufgehoben durch StKB vom 14. August 2006.
+2 Abs. 2 abgeändert und bisheriger Abs. 3 aufgehoben durch StKB vom 14. August 2006.
 
-Übergangsbestimmungen
-Inkrafttreten
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Februar 2016
 
 411.011
 
-10
+11
 
-Besoldung der Lehrkräfte für das Schuljahr 2015/2016
-(Entscheid der Schulrätekonferenz vom 17. Juni 2015)
+Besoldung der Lehrpersonen für das Schuljahr 2016/2017
+(Entscheid der Schulrätekonferenz vom 15. Juni 2016)
 Stufe
 
-Kindergarten
+Kindergarten /
+Primarstufe
+Grundgehalt bei 31 Lektionen
 
-Primar
-
-Sek I
-Schulische Heilpädagogen
+Sekundarstufe I und
+Schulische Heilpädagogik
+Grundgehalt bei 29 Lektionen
 
 1
 2
@@ -621,98 +657,67 @@ Schulische Heilpädagogen
 29
 30
 
-62‘800
-62‘800
-65‘027
-67‘255
-69‘454
-71‘896
-74‘117
-76‘226
-78‘337
-80‘458
-82‘569
-85‘418
-86‘015
-87‘338
-88‘676
-90‘014
-91‘338
-92‘676
-93‘997
-95‘336
-95‘527
-95‘527
-95‘527
-95‘527
-95‘527
-95‘527
-95‘527
-96‘757
-97‘986
-99‘511
+75'459
+75'459
+78'135
+80'812
+83'455
+86'389
+89'057
+91'591
+94'128
+96'676
+99'213
+102'637
+103'354
+104'944
+106'552
+108'159
+109'749
+111'358
+112'945
+114'554
+114'783
+114'783
+114'783
+114'783
+114'783
+114'783
+114'783
+116'261
+117'738
+119'570
 
-75‘459
-75‘459
-78‘135
-80‘812
-83‘455
-86‘389
-89‘057
-91‘591
-94‘128
-96‘676
-99‘213
-102‘637
-103‘354
-104‘944
-106‘552
-108‘159
-109‘749
-111‘358
-112‘945
-114‘554
-114‘783
-114‘783
-114‘783
-114‘783
-114‘783
-114‘783
-114‘783
-116‘261
-117‘738
-119‘570
-
-93‘387
-93‘387
-97‘362
-101‘321
-105‘317
-109‘607
-113‘597
-116‘665
-119‘730
-122‘765
-125‘829
-128‘878
-129‘887
-130‘907
-131‘928
-132‘935
-133‘940
-134‘946
-136‘957
-136‘957
-137‘230
-137‘230
-137‘230
-137‘230
-137‘230
-137‘230
-137‘230
-138‘025
-138‘849
-140‘060
+93'387
+93'387
+97'362
+101'321
+105'317
+109'607
+113'597
+116'665
+119'730
+122'765
+125'829
+128'878
+129'887
+130'907
+131'928
+132'935
+133'940
+134'946
+136'957
+136'957
+137'230
+137'230
+137'230
+137'230
+137'230
+137'230
+137'230
+138'025
+138'849
+140'060
 
 Stundenansatz für Hausaufgabenhilfe pro Stunde Fr. 34.-- (inkl. Ferienentschädigung)
 HW/TW
@@ -720,12 +725,11 @@ HW/TW
 Primarstufe
 Sekundarstufe I
 
-Deutschlehrkräfte
-Englischlehrkräfte für Neuzuzüger
-BBSS-Ausweis
+Gehalt wie Primarlehrpersonen
+Gehalt wie Sekundarlehrpersonen
 
-Gehalt wie Primarlehrkräfte
-Gehalt wie Sekundarlehrkräfte
-Gehalt wie Primarlehrkräfte
-Gehalt entsprechend der zu unterrichtenden Stufe
+Deutschlehrpersonen
+Gehalt wie Primarlehrpersonen
+Englischlehrpersonen für Neuzuzüger Gehalt entsprechend der zu unterrichtenden Stufe
+BBSS-Ausweis
 berechtigt zu einem Lohnzuschlag von 2%
