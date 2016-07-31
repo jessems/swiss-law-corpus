@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.253"
 title: "Verordnung des Regierungsrates über die Ausbildung an den Fachmittelschulen der Thurgauischen Kantonsschulen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/91125/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/91128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18344"
 format: "pdf"
 ---
@@ -13,25 +13,20 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Ausbildung an
 den Fachmittelschulen der Thurgauischen Kantonsschulen
-vom 25. Januar 2005 (Stand 1. Januar 2011)
+vom 25. Januar 2005 (Stand 1. August 2016)
 
 1. Unterricht
 § 1
 Ausbildungsgänge; Ausbildungsdauer
 1 In den Fachmittelschulen können Studiengänge mit folgenden Berufsfeldern
 gewählt werden: *
-1.
-Gesundheit
-2.
-Pädagogik
-3.
-Soziale Arbeit
-4.
-Kommunikation und Information
+1. * Gesundheit/Pädagogik
+2. * Soziale Arbeit
+3. * Kommunikation und Information
+4. * …
 2 Die Ausbildung dauert drei Jahre. Sie schliesst mit einem Fachmittelschulausweis
 ab.
-3 Ein viertes Ausbildungsjahr führt in den Berufsfeldern Gesundheit, Soziale Arbeit
-sowie Kommunikation und Information zur Fachmatura. *
+3 Ein viertes Ausbildungsjahr führt in den Berufsfeldern Gesundheit, Pädagogik, Soziale Arbeit sowie Kommunikation und Information zur Fachmatura. *
 § 2
 Fachmittelschulausweisfächer
 1 Grundlagenfächer und berufsfeldspezifische Fächer bilden die Fachmittelschulausweisfächer. *
@@ -52,7 +47,7 @@ Geschichte
 Fächergruppe Wirtschaft/Recht, Geographie
 8.
 Sport
-3 Berufsfeldspezifische Fächer in den Berufsfeldern Gesundheit/Pädagogik sind: *
+3 Berufsfeldspezifische Fächer im Berufsfeld Gesundheit/Pädagogik sind: *
 1.
 Biologie (im Rahmen von Naturwissenschaften)
 2.
@@ -209,7 +204,7 @@ mündlich
 
 § 15 *
 Berufsfeldspezifische Prüfungsfächer
-1 In den Berufsfeldern Gesundheit/Pädagogik werden folgende Fächer zusätzlich geprüft:
+1 Im Berufsfeld Gesundheit/Pädagogik werden folgende Fächer zusätzlich geprüft: *
 1.
 Pädagogik/Psychologie
 mündlich
@@ -252,9 +247,8 @@ Erfahrungsnote
 der Fächergruppe Wirtschaft/Recht, Geographie, werden für die Ermittlung der Erfahrungsnoten die einzelnen Fächer gleichgewichtig berücksichtigt. *
 3 In der berufsfeldspezifischen Fächergruppe Bildnerisches Gestalten/Werken, Musik
 wird je die letzte Zeugnisnote gleichgewichtig berücksichtigt. *
-4 In den Berufsfeldern Gesundheit/Pädagogik werden in der Fächergruppe Physik,
-Chemie (im Rahmen von Naturwissenschaften) die beiden Fächer gleichgewichtig
-berücksichtigt. *
+4 Im Berufsfeld Gesundheit/Pädagogik werden in der Fächergruppe Physik, Chemie
+(im Rahmen von Naturwissenschaften) die beiden Fächer gleichgewichtig berücksichtigt. *
 5 Fehlen bei einzelnen Schülerinnen oder Schülern in einem Fach oder einer Fächergruppe die Grundlagen für die Erfahrungsnote, so sind diese durch eine Prüfung zu
 ermitteln. *
 § 20
@@ -266,8 +260,7 @@ und Fächergruppen ist die auf halbe Noten gerundete Erfahrungsnote auch die Fac
 Bestehen der Prüfung
 1 Die Abschlussprüfung FMS ist bestanden, wenn
 1.
-der Notendurchschnitt aller Fachmittelschulausweisnoten mindestens 4
-beträgt,
+der Notendurchschnitt aller Fachmittelschulausweisnoten mindestens 4 beträgt,
 2.
 höchstens zwei Noten der Fachmittelschulausweisnoten ungenügend sind, und
 3.
@@ -301,20 +294,20 @@ Rektorin oder dem Rektor unterzeichnet wird. Er enthält die Fachmittelschulaus 
 4. Erwerb der Fachmatura Gesundheit *
 § 25 *
 Vorausgesetzte Leistungen
-1 Nach Erwerb des Fachmittelschulausweises Gesundheit sind folgende Leistungen
-zu erbringen: *
-1.
-Einführungskurs am Bildungszentrum für Gesundheit von sechs Wochen, davon eine Vertiefungswoche. Der Einführungskurs umfasst mindestens 20
+1 Nach Erwerb des Fachmittelschulausweises Gesundheit/Pädagogik sind folgende
+Leistungen zu erbringen: *
+1. * Einführungskurs am Bildungszentrum für Gesundheit und Soziales von fünf
+Wochen sowie Vertiefungstage. Der Einführungskurs umfasst mindestens 20
 Kurstage zu acht Stunden;
-2.
-Praktikum in einer Institution des Gesundheitswesens von mindestens 24 und
-höchstens 40 Wochen;
-3.
-abfassen und präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum.
+2. * Praktikum in einer Institution des Gesundheitswesens von mindestens 24 Wochen;
+3. * Abfassen und Präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum.
 § 26 *
 Einführungskurs
-1 Der Einführungskurs am Bildungszentrum für Gesundheit wird mit einer schriftlichen Prüfung abgeschlossen und mit einer Note bewertet.
+1 Der Einführungskurs am Bildungszentrum für Gesundheit und Soziales wird mit
+einer schriftlichen Prüfung abgeschlossen und mit einer Note bewertet. *
 2 Bei einer ungenügenden Note ist die Prüfung zu wiederholen. *
+3 Wer die Wiederholungsprüfung nicht bestanden hat, kann Einführungskurs und
+Prüfung einmal im Folgejahr wiederholen. *
 § 26a *
 
 …
@@ -327,13 +320,13 @@ Einführungskurs
 
 …
 
-§ 26d *
-
-…
-
 6
 
 RRV Ausbildung an den Fachmittelschulen
+
+§ 26d *
+
+…
 
 § 26e *
 
@@ -358,21 +351,20 @@ Bestehen des Praktikums
 Praktikums. Das Nichtbestehen muss schriftlich begründet werden.
 § 29 *
 Bestehen der Fachmatura
-1 Das Fachmaturazeugnis Gesundheit wird abgegeben, wenn das Praktikum bestanden und die Bewertung der Fachmaturaarbeit genügend ist.
+1 Das Fachmaturazeugnis Gesundheit wird abgegeben, wenn der Einführungskurs
+mit einer genügenden Note abgeschlossen worden ist, das Praktikum bestanden und
+die Fachmaturaarbeit mit einer genügenden Note bewertet wurde. *
 § 30 *
 Wiederholung der Fachmatura
 1 Wenn die Fachmaturaarbeit oder das Praktikum ungenügend bewertet wurden, sind
 sowohl die Fachmaturaarbeit als auch das Praktikum zu wiederholen.
-2 Eine Wiederholung ist einmal möglich. Der Einführungs- und Vertiefungskurs am
-Bildungszentrum für Gesundheit kann freiwillig wiederholt werden, sofern die Prüfungsnote genügend war. Bei ungenügender Note ist der erneute Besuch des gesamten Einführungs- und Vertiefungskurses obligatorisch.
+2 Eine Wiederholung ist einmal möglich. Der Einführungskurs und die Vertiefungstage am Bildungszentrum für Gesundheit und Soziales können freiwillig wiederholt
+werden, sofern die Prüfungsnote genügend war. Bei ungenügender Note ist der erneute Besuch des gesamten Einführungskurses und der Vertiefungstage obligatorisch. *
 § 31 *
 Fachmaturazeugnis
 1 Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, die Bestätigung über
 das erfolgreiche Absolvieren des Praktikums sowie das Thema und die Beurteilung
 der Fachmaturaarbeit.
-2 Zusätzlich wird die Note der Prüfung über den Einführungskurs am Bildungszentrum für Gesundheit ausgewiesen, im Falle einer Wiederholung der Prüfung die
-Note der zweiten Prüfung.
-3 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departementes sowie von der Rektorin oder vom Rektor unterzeichnet.
 
 7
 
@@ -380,15 +372,152 @@ Note der zweiten Prüfung.
 
 RRV Ausbildung an den Fachmittelschulen
 
+Zusätzlich wird die Note der Prüfung über den Einführungskurs am Bildungszentrum für Gesundheit ausgewiesen, im Falle einer Wiederholung der Prüfung die
+Note der zweiten Prüfung.
+3 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departementes sowie von der Rektorin oder vom Rektor unterzeichnet.
+2
+
+4a. Erwerb der Fachmatura Pädagogik *
+§ 31a * Vorausgesetzte Leistungen
+1 Nach Erwerb des Fachmittelschulausweises Gesundheit/Pädagogik sind folgende
+Leistungen zu erbringen:
+1.
+Besuch des Unterrichts gemäss § 31b;
+2.
+Abfassen und Präsentieren einer Fachmaturaarbeit;
+3.
+Prüfung.
+§ 31b * Unterricht
+1 Der Präsenzunterricht dauert ein Semester. Unterrichtsfächer sind mit folgender
+Anzahl Lektionen pro Woche:
+1.
+Deutsch
+3
+2.
+Mathematik
+3
+3.
+Englisch
+3
+4.
+Naturwissenschaften
+4.1 Biologie
+2
+4.2 Chemie
+2
+4.3 Physik
+2
+5.
+Geistes- und Sozialwissenschaften
+5.1 Geschichte
+3
+5.2 Geografie
+3
+2 Zusätzlich zum Präsenzunterricht gemäss Absatz 1 sind im gleichen Umfang Leistungen für die Vor- und Nachbereitung des Unterrichtes sowie für die Arbeit an
+Selbstlernaufträgen zu erbringen.
+§ 31c *
+Fachmaturaarbeit
+1 Die Fachmaturaarbeit wird von der betreuenden Lehrperson bewertet.
+2 Bei einer ungenügenden Bewertung der schriftlichen Arbeit ist eine einmalige
+Nachbesserung möglich.
+3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
+Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
+zu 1/3 gewichtet.
+
+8
+
+RRV Ausbildung an den Fachmittelschulen
+
+413.253
+
+§ 31d * Zulassung zur Prüfung
+1 Für eine Zulassung zur Prüfung muss die Note für die Fachmaturaarbeit mindestens 4 betragen.
+2 Wer aufgrund einer ungenügenden Note für die Fachmaturaarbeit nicht zur Prüfung
+zugelassen wird, kann das Fachmaturajahr einmal wiederholen.
+§ 31e *
+Prüfungsfächer
+1 Prüfungsfächer sind
+1.
+Deutsch
+2.
+Mathematik
+3.
+Englisch
+4.
+Naturwissenschaften
+4.1 Biologie
+4.2 Chemie
+4.3 Physik
+5.
+Geistes- und Sozialwissenschaften
+5.1 Geschichte
+5.2 Geografie
+
+schriftlich und mündlich
+schriftlich und mündlich
+schriftlich und mündlich
+mündlich
+mündlich
+mündlich
+mündlich
+mündlich
+
+§ 31f *
+Prüfungsdauer
+1 Die Dauer der schriftlichen Prüfungen beträgt
+1.
+Deutsch
+180 Minuten
+2.
+Mathematik
+120 Minuten
+3.
+Englisch
+120 Minuten
+2 Die mündlichen Prüfungen dauern in jedem Fach pro Schülerin oder Schüler eine
+Viertelstunde.
+§ 31g * Bewertung der Prüfungsfächer
+1 Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen, die gleichgewichtig berücksichtigt werden, zusammen. Sie werden auf ganze oder halbe Noten gerundet.
+2 Ein anerkanntes extern erworbenes Sprachzertifikat Englisch dispensiert nicht von
+der Prüfung. Für die Note im Zeugnis wird es berücksichtigt. Für die Ermittlung der
+Note gelten die Empfehlungen der Eidgenössischen Berufsmaturitätskommission. Es
+zählt die bessere Note.
+
+9
+
+413.253
+
+RRV Ausbildung an den Fachmittelschulen
+
+§ 31h * Bestehen der Prüfung
+1 Die Prüfung ist bestanden, wenn
+1.
+der Notendurchschnitt aller fünf Noten der Prüfungsfächer mindestens 4 beträgt;
+2.
+höchstens zwei Noten der Prüfungsfächer ungenügend sind;
+3.
+die Summe der Notenabweichungen der fünf Prüfungsfächer von 4 nach unten
+nicht mehr als 1 beträgt.
+§ 31i *
+Wiederholung der Prüfung
+1 Wer die Prüfung nicht bestanden hat, kann die Prüfung einmal wiederholen. Es
+müssen alle Fächer erneut abgelegt werden, in denen keine genügende Note erreicht
+wurde.
+2 Die Termine für die Wiederholung der Prüfung legt die Schulleitung fest.
+§ 31j *
+Fachmaturazeugnis
+1 Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, das Thema und die
+Beurteilung der Fachmaturaarbeit sowie die Noten der Prüfungsfächer.
+2 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
+
 5. Erwerb der Fachmatura Soziale Arbeit *
 § 32 *
-Vorausgesetzte Leistungen Soziale Arbeit
+Vorausgesetzte Leistungen *
 1 Nach Erwerb des Fachmittelschulausweises Soziale Arbeit sind folgende Leistungen zu erbringen:
 1.
 Nachweis von mindestens 40 Wochen Arbeitspraxis, davon mindestens 24
 Wochen in einem Betrieb des Sozialwesens;
-2.
-abfassen und präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum.
+2. * Abfassen und Präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum.
 § 33 *
 Bewertung der Fachmaturaarbeit
 1 Die Fachmaturaarbeit mit Bezug zum Praktikum wird von der betreuenden Lehrperson unter Beizug einer Expertin oder eines Experten bewertet.
@@ -396,6 +525,13 @@ Bewertung der Fachmaturaarbeit
 3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
 Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
 zu 1/3 gewichtet.
+
+10
+
+RRV Ausbildung an den Fachmittelschulen
+
+413.253
+
 § 34 *
 Bestehen des Praktikums
 1 Der Praktikumsbetrieb entscheidet über das Bestehen oder das Nichtbestehen des
@@ -413,15 +549,7 @@ Fachmaturazeugnis
 1 Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, die Bestätigung über
 das erfolgreiche Absolvieren des Praktikums sowie das Thema und die Beurteilung
 der Fachmaturaarbeit.
-
-8
-
-RRV Ausbildung an den Fachmittelschulen
-
-413.253
-
-Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
-2
+2 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
 
 6. Erwerb der Fachmatura Kommunikation und Information *
 § 38 *
@@ -437,8 +565,16 @@ Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, S
 3.
 Nachweis von je einem mindestens dreiwöchigen Fremdsprachenaufenthalt in
 den zwei für die Sprachzertifikate gewählten Sprachgebieten;
+
+11
+
+413.253
 4.
+
+RRV Ausbildung an den Fachmittelschulen
+
 abfassen und präsentieren einer Fachmaturaarbeit. Das Thema ist aus dem angestrebten Studienbereich zu wählen. Die Arbeit ist in deutsch zu verfassen.
+
 § 39 *
 Studienrichtung Übersetzen
 1 Nach Erwerb des Fachmittelschulausweises Kommunikation und Information sind
@@ -457,22 +593,14 @@ Studienrichtung Tourismus
 für die Studienrichtung Tourismus folgende Leistungen zu erbringen:
 1.
 Nachweis von mindestens 24 Wochen Praktikum. Für den Studienstart fehlende Praktikumswochen sind nach Erlangung der Fachmatura zu absolvieren;
-
-9
-
-413.253
 2.
-3.
-4.
-
-RRV Ausbildung an den Fachmittelschulen
-
 Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, Spanisch oder Italienisch), mindestens auf Niveau B1 gemäss gemeinsamem europäischen Referenzrahmen;
+3.
 Nachweis von je einem mindestens dreiwöchigen Fremdsprachenaufenthalt in
 den zwei für die Sprachzertifikate gewählten Sprachgebieten;
+4.
 abfassen und präsentieren einer Fachmaturaarbeit. Das Thema ist aus dem angestrebten Studienbereich zu wählen. Die Arbeit kann in deutsch, französisch,
 englisch, spanisch oder italienisch verfasst werden.
-
 § 41 *
 Bewertung der Fachmaturaarbeit
 1 Die Fachmaturaarbeit wird von der betreuenden Lehrperson bewertet.
@@ -483,6 +611,13 @@ zu 1/3 gewichtet.
 Bestehen des Praktikums
 1 Der Praktikumsbetrieb entscheidet über das Bestehen oder das Nichtbestehen des
 Praktikums. Das Nichtbestehen muss schriftlich begründet werden.
+
+12
+
+RRV Ausbildung an den Fachmittelschulen
+
+413.253
+
 § 43 *
 Bestehen der Fachmatura
 1 Das Fachmaturazeugnis Kommunikation und Information wird abgegeben, wenn
@@ -494,13 +629,6 @@ Wiederholung der Fachmatura
 3 Wenn der Nachweis für die Sprachaufenthalte oder Sprachzertifikate nicht erbracht
 wurde, kann dieser im darauffolgenden Fachmaturajahr erbracht werden. Eine genügende Fachmaturaarbeit und ein bestandenes Praktikum müssen nicht wiederholt
 werden.
-
-10
-
-RRV Ausbildung an den Fachmittelschulen
-
-413.253
-
 § 45 *
 Fachmaturazeugnis
 1 Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, die Bestätigung über
@@ -521,7 +649,7 @@ Kantonsschulen vom 25. Januar 2005 in der Fassung vom 27. Mai 2008 durchgeführt
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-11
+13
 
 413.253
 
@@ -532,9 +660,15 @@ Element
 Erlass
 § 1 Abs. 1
 § 1 Abs. 1
+§ 1 Abs. 1, 1.
+§ 1 Abs. 1, 2.
+§ 1 Abs. 1, 3.
+§ 1 Abs. 1, 4.
+§ 1 Abs. 3
 § 1 Abs. 3
 § 1 Abs. 3
 § 2 Abs. 1
+§ 2 Abs. 3
 § 2 Abs. 3
 § 2 Abs. 3
 § 2 Abs. 4
@@ -549,11 +683,13 @@ Erlass
 § 14
 § 15
 § 15
+§ 15 Abs. 1
 § 16 Abs. 1
 § 16 Abs. 3
 § 17 Abs. 1
 § 19 Abs. 2
 § 19 Abs. 3
+§ 19 Abs. 4
 § 19 Abs. 4
 § 19 Abs. 4
 § 19 Abs. 5
@@ -562,28 +698,26 @@ Titel 4.
 § 25
 § 25
 § 25 Abs. 1
-§ 26
-§ 26
-§ 26 Abs. 2
-§ 26a
-§ 26a
-§ 26b
-§ 26b
-§ 26c
-§ 26c
-§ 26d
+§ 25 Abs. 1
+§ 25 Abs. 1, 1.
 
-12
+14
 
 Beschluss
 25.01.2005
 15.12.2009
 14.12.2010
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
 15.12.2009
 14.12.2010
+03.05.2016
 15.12.2009
 15.12.2009
 14.12.2010
+03.05.2016
 15.12.2009
 14.12.2010
 15.12.2009
@@ -596,6 +730,7 @@ Beschluss
 14.12.2010
 15.12.2009
 14.12.2010
+03.05.2016
 27.05.2008
 15.12.2009
 27.05.2008
@@ -603,36 +738,35 @@ Beschluss
 15.12.2009
 15.12.2009
 15.12.2010
+03.05.2016
 15.12.2009
 27.05.2008
 14.12.2010
 27.05.2008
 14.12.2010
 15.12.2009
-27.05.2008
-14.12.2010
-15.12.2009
-27.05.2008
-14.12.2010
-27.05.2008
-14.12.2010
-27.05.2008
-14.12.2010
-27.05.2008
+03.05.2016
+03.05.2016
 
 Inkrafttreten
 01.08.2005
 01.01.2010
 01.01.2011
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.01.2010
+01.01.2011
+01.08.2016
+01.01.2010
+01.01.2010
+01.01.2011
+01.08.2016
 01.01.2010
 01.01.2011
 01.01.2010
 01.01.2010
-01.01.2011
-01.01.2010
-01.01.2011
-01.01.2010
-01.01.2010
 31.05.2008
 31.05.2008
 31.05.2008
@@ -641,6 +775,7 @@ Inkrafttreten
 01.01.2011
 01.01.2010
 01.01.2011
+01.08.2016
 31.05.2008
 01.01.2010
 31.05.2008
@@ -648,28 +783,27 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2011
+01.08.2016
 01.01.2010
 31.05.2008
 01.01.2011
 31.05.2008
 01.01.2011
 01.01.2010
-31.05.2008
-01.01.2011
-01.01.2010
-31.05.2008
-01.01.2011
-31.05.2008
-01.01.2011
-31.05.2008
-01.01.2011
-31.05.2008
+01.08.2016
+01.08.2016
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -687,6 +821,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -702,27 +837,26 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
 
 Amtsblatt
 ABl. 4/2005
 51/2009
 50/2010
+19/2016
+19/2016
+19/2016
+19/2016
+51/2009
+50/2010
+19/2016
+51/2009
+51/2009
+50/2010
+19/2016
 51/2009
 50/2010
 51/2009
 51/2009
-50/2010
-51/2009
-50/2010
-51/2009
-51/2009
 22/2008
 22/2008
 22/2008
@@ -731,6 +865,7 @@ ABl. 4/2005
 50/2010
 51/2009
 50/2010
+19/2016
 22/2008
 51/2009
 22/2008
@@ -738,28 +873,35 @@ ABl. 4/2005
 51/2009
 51/2009
 50/2010
+19/2016
 51/2009
 22/2008
 50/2010
 22/2008
 50/2010
 51/2009
-22/2008
-50/2010
-51/2009
-22/2008
-50/2010
-22/2008
-50/2010
-22/2008
-50/2010
-22/2008
+19/2016
+19/2016
 
 413.253
 
 RRV Ausbildung an den Fachmittelschulen
 
 Element
+§ 25 Abs. 1, 2.
+§ 25 Abs. 1, 3.
+§ 26
+§ 26
+§ 26 Abs. 1
+§ 26 Abs. 2
+§ 26 Abs. 3
+§ 26a
+§ 26a
+§ 26b
+§ 26b
+§ 26c
+§ 26c
+§ 26d
 § 26d
 § 26d Abs. 2
 § 26e
@@ -769,13 +911,221 @@ Element
 § 27
 § 28
 § 29
+§ 29 Abs. 1
 § 30
+§ 30 Abs. 2
 § 31
+Titel 4a.
+§ 31a
+§ 31b
+§ 31c
+§ 31d
+§ 31e
+§ 31f
+§ 31g
+§ 31h
+§ 31i
+§ 31j
 Titel 5.
 § 32
+§ 32
+§ 32 Abs. 1, 2.
 § 33
 § 34
 § 35
+
+Beschluss
+03.05.2016
+03.05.2016
+27.05.2008
+14.12.2010
+03.05.2016
+15.12.2009
+03.05.2016
+27.05.2008
+14.12.2010
+27.05.2008
+14.12.2010
+27.05.2008
+14.12.2010
+27.05.2008
+14.12.2010
+15.12.2009
+27.05.2008
+14.12.2010
+15.12.2009
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+03.05.2016
+14.12.2010
+03.05.2016
+14.12.2010
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+14.12.2010
+14.12.2010
+03.05.2016
+03.05.2016
+14.12.2010
+14.12.2010
+14.12.2010
+
+Inkrafttreten
+01.08.2016
+01.08.2016
+31.05.2008
+01.01.2011
+01.08.2016
+01.01.2010
+01.08.2016
+31.05.2008
+01.01.2011
+31.05.2008
+01.01.2011
+31.05.2008
+01.01.2011
+31.05.2008
+01.01.2011
+01.01.2010
+31.05.2008
+01.01.2011
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.08.2016
+01.01.2011
+01.08.2016
+01.01.2011
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.01.2011
+01.01.2011
+01.08.2016
+01.08.2016
+01.01.2011
+01.01.2011
+01.01.2011
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+Amtsblatt
+19/2016
+19/2016
+22/2008
+50/2010
+19/2016
+51/2009
+19/2016
+22/2008
+50/2010
+22/2008
+50/2010
+22/2008
+50/2010
+22/2008
+50/2010
+51/2009
+22/2008
+50/2010
+51/2009
+50/2010
+50/2010
+50/2010
+50/2010
+19/2016
+50/2010
+19/2016
+50/2010
+19/2016
+19/2016
+19/2016
+19/2016
+19/2016
+19/2016
+19/2016
+19/2016
+19/2016
+19/2016
+19/2016
+50/2010
+50/2010
+19/2016
+19/2016
+50/2010
+50/2010
+50/2010
+
+15
+
+413.253
+Element
 § 36
 § 37
 Titel 6.
@@ -790,13 +1140,14 @@ Titel 6.
 Titel 7.
 § 46
 § 47
+Anhang 1
+
+16
+
+RRV Ausbildung an den Fachmittelschulen
 
 Beschluss
 14.12.2010
-15.12.2009
-27.05.2008
-14.12.2010
-15.12.2009
 14.12.2010
 14.12.2010
 14.12.2010
@@ -810,25 +1161,10 @@ Beschluss
 14.12.2010
 14.12.2010
 14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
+03.05.2016
 
 Inkrafttreten
 01.01.2011
-01.01.2010
-31.05.2008
-01.01.2011
-01.01.2010
 01.01.2011
 01.01.2011
 01.01.2011
@@ -842,36 +1178,9 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
+01.08.2016
 
 Änderung
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -886,13 +1195,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
 
 Amtsblatt
 50/2010
-51/2009
-22/2008
-50/2010
-51/2009
 50/2010
 50/2010
 50/2010
@@ -906,27 +1212,14 @@ Amtsblatt
 50/2010
 50/2010
 50/2010
-50/2010
-50/2010
-50/2010
-50/2010
-50/2010
-50/2010
-50/2010
-50/2010
-50/2010
-50/2010
-50/2010
-50/2010
-
-13
+19/2016
 
 413.253
 
 RRV Ausbildung an den Fachmittelschulen
 
 Anhang
-Stundentafel Berufsfelder Gesundheit/Pädagogik1)
+Stundentafel Berufsfeld Gesundheit/Pädagogik1)
 
 Promotionsfächer
 Deutsch
@@ -953,7 +1246,6 @@ Selbständige Arbeit FMS5)
 Sozialpraktikum5)
 Total
 Anzahl Promotionsfächer
-HS=Herbstsemester
 
 1. Klasse
 HS FS
@@ -1008,6 +1300,9 @@ HS FS
 2
 
 2
+
+2
+
 2
 3
 
@@ -1025,6 +1320,11 @@ HS FS
 3
 
 3
+
+2
+2
+3
+
 2
 2
 3
@@ -1039,13 +1339,6 @@ HS FS
 23)
 24)
 
-2
-
-2
-2
-3
-1
-
 1
 
 1
@@ -1065,14 +1358,6 @@ HS FS
 2
 1
 3
-
-1
-3
-1
-
-1
-3
-1
 
 35
 11
@@ -1083,20 +1368,31 @@ HS FS
 
 35
 10
+
+35
+11
+
+HS=Herbstsemester
+
+3
+3
+
+3
+
+1
+1
+3
+1
+
+1
+3
+1
 
 35
 9
 
 36
 9
-
-35
-11
-
-3
-3
-
-3
 
 Semesterstunden
 20
@@ -1123,9 +1419,11 @@ Semesterstunden
 
 FS=Frühlingssemester
 
-1)
-Fassung gemäss RRV vom 14. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011.
-2) Zwei zählende Noten Physik/Chemie und Biologie.
+1) Fassung gemäss RRB vom 3. Mai 2016, in Kraft gesetzt auf den 1. August 2016.
+2) Die Note in den Naturwissenschaften ergibt sich aus den beiden Teilnoten Physik/Chemie
+
+und Biologie, welche je zu 50 % zählen.
+
 3) Ergeben eine gemeinsame Zeugnisnote (BG/Werken: 2/3, MU: 1/3).
 4) Die dritte Lektion findet in einem Projekt statt.
 5) Ungefähre Arbeitsbelastung, keine eigentlichen Unterrichtslektionen.
@@ -1266,8 +1564,6 @@ HS FS
 1
 
 1
-
-1
 3
 
 1
@@ -1281,14 +1577,6 @@ HS FS
 1
 3
 
-1
-3
-1
-
-1
-3
-1
-
 35
 11
 
@@ -1300,12 +1588,6 @@ HS FS
 11
 
 36
-11
-
-35
-11
-
-34
 11
 
 HS=Herbstsemester
@@ -1315,16 +1597,30 @@ HS=Herbstsemester
 
 3
 
+1
+1
+3
+1
+
+1
+3
+1
+
+35
+11
+
+34
+11
+
 FS=Frühlingssemester
 
 1) Ergeben eine gemeinsame Zeugnisnote (BG/Werken: 2/3, MU: 1/3).
-2)
-
-Die dritte Lektion findet in einem Projekt statt.
-
-3) Ungefähre Arbeitsbelastung, keine eigentlichen Unterrichtslektionen.
+2) Die dritte Lektion findet in einem Projekt statt.
+3)
 
 2
+
+Ungefähre Arbeitsbelastung, keine eigentlichen Unterrichtslektionen.
 
 Semesterstunden
 20
@@ -1485,8 +1781,6 @@ HS FS
 1
 
 1
-
-1
 3
 
 1
@@ -1500,14 +1794,6 @@ HS FS
 1
 3
 
-1
-3
-1
-
-1
-3
-1
-
 35
 11
 
@@ -1520,17 +1806,26 @@ HS FS
 
 36
 11
+
+3
+3
+
+3
+
+1
+1
+3
+1
+
+1
+3
+1
 
 35
 11
 
 34
 11
-
-3
-3
-
-3
 
 Semesterstunden
 20
