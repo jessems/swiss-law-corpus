@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.51"
 title: "Promotionsreglement für die kantonalen Informatikmittelschulen an Handelsmittelschulen"
 lang: "de"
-version: "2013-08-19"
-source: "https://www.lexfind.ch/tolv/134009/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/134010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23940"
 format: "pdf"
 ---
@@ -37,9 +37,7 @@ Nichtpromotion
 rium versetzt oder nicht promoviert. Sie oder er wird nicht promoviert,
 wenn sie oder er während ihrer oder seiner ganzen Ausbildung an der
 Informatikmittelschule einmal im Provisorium war.
-§ 5. Die provisorische Promotion wird letztmals am Ende des Letzte
-3. Semesters (2. Klasse) ausgesprochen, die Nichtpromotion letztmals Promotionstermine
-am Ende des 4. Semesters (2. Klasse).
+§ 5.4
 § 6. 1 Während der ganzen Dauer der Ausbildung an der Infor- Repetition
 matikmittelschule kann nur einmal repetiert werden.
 2 Eine Wiederholung bei Nichtbestehen der Abschlussprüfung zählt
@@ -47,7 +45,7 @@ nicht als Repetition im Sinne von Abs. 1.
 § 7. In besonderen Fällen kann der Klassenkonvent zugunsten Besondere Fälle
 der Schülerin oder des Schülers von §§ 3–6 dieser Promotionsbestimmungen abweichen.
 
-1. 10. 13 - 82
+1. 7. 16 - 93
 
 1
 
@@ -65,6 +63,8 @@ für die kantonalen Handelsmittelschulen vom 10. Januar 19953.
 OS 68, 254; Begründung siehe ABl 2013-05-03.
 Inkrafttreten: 19. August 2013.
 3 LS 413.251.5.
+4 Aufgehoben durch Beschluss des Bildungsrates vom 28. September 2015 (OS
+71, 6; ABl 2015-10-09). In Kraft seit 1. August 2016.
 2
 
 2
