@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/53261/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/53264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 51
 Gesetz
 über das öffentlich-rechtliche Arbeitsverhältnis
 (Personalgesetz, PG)
-vom 26. Juni 2001 (Stand 1. Juli 2015)
+vom 26. Juni 2001 (Stand 1. August 2016)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000 1,
@@ -463,7 +463,8 @@ Monaten einzuhalten. Sie berücksichtigt beim Entscheid wichtige betriebliche Gr
 die Situation des Arbeitsmarktes und berechtigte Interessen der oder des Angestellten.
 3
 
-Die zuständige Behörde kann im Einzelfall Angestellte bis zur Erfüllung des 68. Altersjahres beschäftigen. *
+Die zuständige Behörde kann Angestellte beschäftigen, die das 65. Altersjahr bereits
+erfüllt haben. Der Regierungsrat regelt das Nähere. *
 4
 
 Der Regierungsrat kann unter besonderen Umständen für bestimmte Gruppen von Angestellten die Beendigung des Arbeitsverhältnisses aus Altersgründen vor der Erfüllung
@@ -1065,17 +1066,21 @@ Die Luzerner Pensionskasse ist
 a.
 eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und mit Sitz in
 Luzern,
+b.
+eine selbständige, registrierte Vorsorgeeinrichtung im Sinn des Bundesgesetzes
+über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) 7.
 1
+
+7
+
+SR 831.40
 
 Nr. 51
 
 19
 
-b.
-
-eine selbständige, registrierte Vorsorgeeinrichtung im Sinn des Bundesgesetzes
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) 7.
 2
+
 Die Luzerner Pensionskasse versichert die Angestellten des Kantons und seiner rechtsfähigen Anstalten und Körperschaften sowie die Lehrpersonen und Fachpersonen der
 schulischen Dienste der luzernischen Gemeinden im Sinn der beruflichen Vorsorge gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.
 Es gelten folgende Abweichungen:
@@ -1125,9 +1130,6 @@ um den Koordinationsabzug.
 
 Der Koordinationsabzug erfolgt unter Berücksichtigung des Beschäftigungsgrades der
 versicherten Angestellten.
-7
-
-SR 831.40
 
 20
 
@@ -1186,9 +1188,9 @@ Nr. 51
 d. *
 
 21
-die Schulpflege oder ein anderes von der Gemeinde bestimmtes Organ für die
-Lehrpersonen und die Fachpersonen der schulischen Dienste an den öffentlichen
-Schulen der Gemeinden, die Schulkommissionen beziehungsweise andere vom
+die Schulleitung für die Lehrpersonen, die Fachpersonen der schulischen Dienste
+und der Tagesstrukturen an den öffentlichen Schulen der Gemeinden; die Bildungskommission oder der Gemeinderat für die Schulleitung der öffentlichen
+Schulen der Gemeinden; die Schulkommissionen beziehungsweise andere vom
 Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen
 des Kantons.
 
@@ -1509,6 +1511,7 @@ Erlass
 § 1 Abs. 5
 § 1 Abs. 6
 § 22 Abs. 3
+§ 22 Abs. 3
 § 23 Abs. 2
 § 30a
 § 31
@@ -1523,6 +1526,7 @@ Erlass
 § 63b
 § 66 Abs. 1, b.
 § 66 Abs. 1, d.
+§ 66 Abs. 1, d.
 § 67 Abs. 3
 § 68
 § 70
@@ -1536,6 +1540,7 @@ Beschlussdatum
 12.09.2011
 11.09.2006
 06.04.2009
+02.05.2016
 16.03.2015
 12.09.2011
 12.09.2011
@@ -1550,6 +1555,7 @@ Beschlussdatum
 09.09.2013
 14.05.2012
 19.03.2007
+14.03.2016
 10.05.2010
 16.06.2008
 14.05.2012
@@ -1563,6 +1569,7 @@ Inkrafttreten
 01.01.2012
 01.01.2008
 01.07.2009
+01.08.2016
 01.06.2015
 01.01.2012
 01.01.2012
@@ -1577,6 +1584,7 @@ Inkrafttreten
 01.01.2014
 01.06.2013
 01.01.2008
+01.08.2016
 01.01.2011
 01.01.2009
 01.06.2013
@@ -1591,6 +1599,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1602,6 +1611,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1617,6 +1627,7 @@ G 2010 65
 G 2011 281
 G 2007 95
 G 2009 167
+G 2016 117
 G 2015 161
 G 2011 281
 G 2011 281
@@ -1631,6 +1642,7 @@ G 2013 582
 G 2013 582
 G 2012 189
 G 2007 108
+G 2016 73
 G 2010 129
 G 2008 333
 G 2012 189
@@ -1669,6 +1681,8 @@ Beschlussdatum
 01.12.2014
 01.12.2014
 16.03.2015
+14.03.2016
+02.05.2016
 
 Inkrafttreten
 01.01.2003
@@ -1696,6 +1710,8 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.06.2015
+01.08.2016
+01.08.2016
 
 Element
 Erlass
@@ -1723,6 +1739,8 @@ Erlass
 § 35
 § 81b
 § 23 Abs. 2
+§ 66 Abs. 1, d.
+§ 22 Abs. 3
 
 Änderung
 Erstfassung
@@ -1749,6 +1767,8 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -1777,3 +1797,5 @@ G 2013 582
 G 2015 52
 G 2015 52
 G 2015 161
+G 2016 73
+G 2016 117
