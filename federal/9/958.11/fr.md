@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordonnance du 25 novembre 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance sur l'infrastructure des marchés financiers, OIMF)"
 short: "OIMF"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160701-fr-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les infrastructures des marchés financiers et
 le comportement sur le marché en matière de négociation
 de valeurs mobilières et de dérivés
 (Ordonnance sur l’infrastructure des marchés financiers, OIMF)
-du 25 novembre 2015 (Etat le 1er juillet 2016)
+du 25 novembre 2015 (Etat le 1er août 2016)
 
 Le Conseil fédéral suisse,
 vu la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)1,
@@ -3696,7 +3696,7 @@ Titre 4
 
 Dispositions transitoires et finales
 
-Art. 129
+Art. 12917
 
 Infrastructures des marchés financiers
 
@@ -3704,12 +3704,11 @@ Infrastructures des marchés financiers
 
 1 Les obligations énoncées aux art. 27, 28, al. 2 à 4, 30, al. 2 et 3, 31, 36, al. 2, 37,
 
-al. 1, let. d, et al. 2, 40, deuxième phrase, et 41 à 43 doivent être remplies au plus
-tard douze mois après l’entrée en vigueur de la présente ordonnance.
-2 Jusqu’au
+al. 1, let. d, et 2, 40, 2e phrase, et 41 à 43 doivent être remplies au plus tard à compter du 1er janvier 2018.
 
-1er janvier 2017, la dérogation à l’obligation de déclarer prévue à
-l’art. 37, al. 4, peut être obtenue sans convention selon l’art. 37, al. 4, LIMF ni
+2 Jusqu’au 31 décembre 2017, la dérogation à l’obligation de déclarer prévue à
+
+l’art. 37, al. 4, peut être obtenue sans convention selon l’art. 32, al. 3, LIMF ni
 échange d’informations entre la FINMA et l’autorité de surveillance étrangère
 compétente.
 Art. 130
@@ -3751,6 +3750,9 @@ Obligations de réduire les risques
 
 confirmation à temps, de rapprochement de portefeuilles, de règlement des différends et de compression de portefeuille visées à l’art. 108, let. a à d, LIMF, sont
 applicables:
+
+17
+
 a.
 
 après douze mois pour les opérations sur dérivés en cours à ce moment-là
@@ -3762,16 +3764,19 @@ b.
 après dix-huit mois pour toutes les autres opérations sur dérivés en cours à
 ce moment-là.
 
-2 A compter de l’entrée en vigueur de la présente ordonnance, l’obligation d’évaluer
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2703).
 
-les opérations sur dérivés en cours énoncée à l’art. 109 LIMF est applicable après
-douze mois pour les opérations sur dérivés en cours à ce moment-là.
 51
 
 958.11
 
 Infrastructures des marchés financiers
 
+2 A compter de l’entrée en vigueur de la présente ordonnance, l’obligation d’évaluer
+
+les opérations sur dérivés en cours énoncée à l’art. 109 LIMF est applicable après
+douze mois pour les opérations sur dérivés en cours à ce moment-là.
 3 L’obligation d’échanger des garanties énoncée à l’art. 110 LIMF s’applique uni-
 
 quement aux opérations sur dérivés qui sont conclues après l’introduction des obligations au sens des al. 4 et 5.
@@ -3830,16 +3835,11 @@ Institutions de prévoyance et fondations de placement
 
 En ce qui concerne les institutions de prévoyance et les fondations de placement au
 sens des art. 48 et suivants de la loi fédérale du 25 juin 1982 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité17, l’obligation de compenser
+professionnelle vieillesse, survivants et invalidité18, l’obligation de compenser
 énoncée à l’art. 97 LIMF n’est pas applicable, jusqu’au 16 août 2017, aux opérations
 sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.
-Art. 134
 
-Modification d’autres actes
-
-La modification d’autres actes est réglée dans l’annexe 1.
-
-17
+18
 
 52
 
@@ -3847,9 +3847,14 @@ RS 831.40
 
 O sur l’infrastructure des marchés financiers
 
-Art. 135
+Art. 134
 
 958.11
+
+Modification d’autres actes
+
+La modification d’autres actes est réglée dans l’annexe 1.
+Art. 135
 
 Entrée en vigueur
 
@@ -3866,9 +3871,9 @@ Annexe 1
 
 Modification d’autres actes
 Les actes mentionnés ci-après sont modifiés comme suit:
-…18
+…19
 
-18
+19
 
 54
 
@@ -3883,8 +3888,8 @@ Annexe 2
 
 Indications à déclarer aux référentiels centraux
 Légende de la colonne «validation pour T / P / E»:
-T: déclaration d’une transaction unique19
-P: déclaration d’une position20
+T: déclaration d’une transaction unique20
+P: déclaration d’une position21
 E: déclaration d’une évaluation
 Champ
 
@@ -3954,8 +3959,8 @@ Si le LEI et le BIC ne sont pas disponibles:
 identifiant interne composé au maximum
 de 50 caractères
 
-19
 20
+21
 
 Le champ «niveau de la déclaration» présente la valeur «T»
 Le champ «niveau de la déclaration» présente la valeur «P»
@@ -4029,14 +4034,14 @@ N
 Pour les contreparties financières:
 – A = banques au sens de l’art. 1, al. 1,
 de la loi du 8 novembre 1934 sur les
-banques21
+banques22
 – B = négociants en valeurs mobilières
 au sens de l’art. 2, let. d, de la loi du
-24 mars 1995 sur les bourses22
+24 mars 1995 sur les bourses23
 – C = entreprises d’assurance et de
 réassurance au sens de l’art. 2, al. 1,
 let. a, de la loi du 17 décembre 2004
-sur la surveillance des assurances23
+sur la surveillance des assurances24
 – D = sociétés-mères à la tête d’un
 groupe financier ou d’assurance ou
 d’un conglomérat financier ou
@@ -4045,9 +4050,9 @@ d’assurances
 de placements collectifs de capitaux au
 sens de l’art. 13, al. 2, let. a et f, de la
 
-21
 22
 23
+24
 
 RS 952.0
 RS 954.1
@@ -4073,14 +4078,14 @@ pour T / P / E
 Valeurs autorisées
 
 loi du 23 juin 2006 sur les placements
-collectifs24
+collectifs25
 – F = placements collectifs de capitaux
 au sens de la loi sur les placements collectifs
 – G = institutions de prévoyance et
 fondations de placement au sens des
 art. 48 ss de la loi fédérale du 25 juin
 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité25
+vieillesse, survivants et invalidité26
 Pour les contreparties non financières:
 – H = pétrole & gaz naturel
 – I = substances de base (chimie, matières premières)
@@ -4097,8 +4102,8 @@ etc.)
 Pour les contreparties centrales:
 – Q = contrepartie centrale
 
-24
 25
+26
 
 57
 
@@ -5931,6 +5936,8 @@ O sur l’infrastructure des marchés financiers
 
 Champ
 
+77
+
 Indications à déclarer
 
 Validation
@@ -5975,13 +5982,10 @@ biais du type de déclaration «V».
 Pour les opérations compensées de
 manière centralisée, il convient
 d’utiliser l’évaluation de la contrepartie centrale.
-
 Aucune évaluation ne doit être
 déclarée pour les opérations qui,
 selon la loi, ne doivent pas faire
 l’objet d’une évaluation.
-
-77
 
 958.11
 
@@ -6188,9 +6192,9 @@ n.i.
 
 n.i.
 
-Par principe, les titres qui relèveraient des classes de notation 6 ou 7 selon l’annexe 2 OFR26 ne sont pas reconnus comme des garanties.
+Par principe, les titres qui relèveraient des classes de notation 6 ou 7 selon l’annexe 2 OFR27 ne sont pas reconnus comme des garanties.
 
-26
+27
 
 80
 
@@ -6334,9 +6338,3 @@ sources de données utilisées pour les modèles internes, y compris l’indépe
 la précision et l’adéquation des hypothèses en matière de volatilité.
 
 82
-
-O sur l’infrastructure des marchés financiers
-
-958.11
-
-83

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Verordnung vom 25. November 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung, FinfraV)"
 short: "FinfraV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160701-de-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Finanzmarktinfrastrukturen und
 das Marktverhalten im Effekten- und Derivatehandel
 (Finanzmarktinfrastrukturverordnung, FinfraV)
-vom 25. November 2015 (Stand am 1. Juli 2016)
+vom 25. November 2015 (Stand am 1. August 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Finanzmarktinfrastrukturgesetz vom 19. Juni 20151 (FinfraG),
@@ -3581,19 +3581,18 @@ hinweist, dass die Insiderinformation nicht ausgenützt werden darf, und
 dokumentiert.
 
 4. Titel: Übergangs- und Schlussbestimmungen
-Art. 129
+Art. 12917
 
 Finanzmarktinfrastrukturen
 
 1 Die Pflichten nach den Artikeln 27, 28 Absätze 2–4, 30 Absätze 2 und 3, 31, 36
 
-Absatz 2, 37 Absatz 1 Buchstabe d und Absatz 2, 40 zweiter Satz und 41–43 sind
-spätestens zwölf Monate ab dem Inkrafttreten dieser Verordnung zu erfüllen.
+Absatz 2, 37 Absätze 1 Buchstabe d und 2, 40 zweiter Satz und 41–43 sind spätestens ab dem 1. Januar 2018 zu erfüllen.
 2 Die
 
 Ausnahme von der Meldepflicht nach Artikel 37 Absatz 4 kann bis zum
-1. Januar 2017 ohne Vereinbarung nach Artikel 37 Absatz 4 FinfraG oder ohne
-einen Informationsaustausch zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde in Anspruch genommen werden.
+31. Dezember 2017 ohne eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder
+ohne einen Informationsaustausch zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde in Anspruch genommen werden.
 Art. 130
 
 Meldung an ein Transaktionsregister
@@ -3624,13 +3623,10 @@ eines organisierten Handelssystems gehandelt wurden, verlängern sich die Friste
 nach Absatz 1 um jeweils 6 Monate.
 3 In besonderen Fällen kann die FINMA die Fristen nach diesem Artikel erstrecken.
 
-Art. 131
+17
 
-Risikominderungspflichten
-
-1 Die Pflichten zur rechtzeitigen Bestätigung, Portfolioabstimmung, Streitbeilegung
-
-und Portfoliokompression nach Artikel 108 Buchstaben a–d FinfraG gelten gerechnet ab dem Inkrafttreten dieser Verordnung:
+Fassung gemäss Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2703).
 
 51
 
@@ -3638,6 +3634,13 @@ und Portfoliokompression nach Artikel 108 Buchstaben a–d FinfraG gelten gerech
 
 Finanzmarktinfrastrukturen
 
+Art. 131
+
+Risikominderungspflichten
+
+1 Die Pflichten zur rechtzeitigen Bestätigung, Portfolioabstimmung, Streitbeilegung
+
+und Portfoliokompression nach Artikel 108 Buchstaben a–d FinfraG gelten gerechnet ab dem Inkrafttreten dieser Verordnung:
 a.
 
 nach 12 Monaten: für zu diesem Zeitpunkt offene Derivatgeschäfte unter
@@ -3705,7 +3708,7 @@ Art. 133
 
 Vorsorgeeinrichtungen und Anlagestiftungen
 
-Für Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des Bundesgesetzes vom 25. Juni 198217 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum
+Für Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des Bundesgesetzes vom 25. Juni 198218 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum
 16. August 2017 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur
 Reduzierung von Risiken eingehen.
 Art. 134
@@ -3719,7 +3722,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-17
+18
 
 SR 831.40
 
@@ -3734,9 +3737,9 @@ Anhang 1
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…18
+…19
 
-18
+19
 
 54
 
@@ -3751,8 +3754,8 @@ Anhang 2
 
 Transaktionsregistern zu meldende Angaben
 Legende für Kolonne «Validierung für T / P / B»:
-T: Meldung einer einzelnen Transaktion19
-P: Meldung einer Position20
+T: Meldung einer einzelnen Transaktion20
+P: Meldung einer Position21
 B: Meldung einer Bewertung
 Feld
 
@@ -3821,8 +3824,8 @@ Wenn weder LEI noch BIC verfügbar:
 Interne Kennziffer bestehend aus maximal
 50 Zeichen
 
-19
 20
+21
 
 Feld «Ebene der Meldung» weist den Wert «T» auf
 Feld «Ebene der Meldung» weist den Wert «P» auf
@@ -3894,21 +3897,21 @@ N
 Für Finanzielle Gegenparteien:
 – A = Banken nach Artikel 1 Absatz 1
 des Bankengesetzes vom 8. November
-193421
+193422
 – B = Effektenhändler nach Artikel 2
 Buchstabe d des Börsengesetzes vom
-24. März 199522
+24. März 199523
 – C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember
-200423
+200424
 – D = Konzernobergesellschaften einer
 Finanz- oder Versicherungsgruppe oder
 eines Finanz- oder Versicherungskonglomerats
 – E = Fondsleitungen und Vermögensverwalter kollektiver Kapitalanlagen
 nach Artikel 13 Absatz 2 Buchstaben a
 
-21
 22
 23
+24
 
 SR 952.0
 SR 954.1
@@ -3932,11 +3935,11 @@ für T / P / B
 Erlaubte Werte
 
 und f des Kollektivanlagengesetzes
-vom 23. Juni 200624
+vom 23. Juni 200625
 – F = kollektive Kapitalanlagen nach
 dem Kollektivanlagengesetz
 – G = Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des
-Bundesgesetzes vom 25. Juni 198225
+Bundesgesetzes vom 25. Juni 198226
 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Für Nichtfinanzielle Gegenparteien:
 – H = Erdöl & Erdgas
@@ -3955,8 +3958,8 @@ etc.)
 Für zentrale Gegenparteien:
 – Q = Zentrale Gegenpartei
 
-24
 25
+26
 
 57
 
@@ -5933,9 +5936,9 @@ n.a.
 
 n.a.
 
-Wertschriften, die in die Ratingklassen 6 oder 7 nach Anhang 2 ERV26 fallen würden, sind generell nicht als Sicherheiten anerkannt.
+Wertschriften, die in die Ratingklassen 6 oder 7 nach Anhang 2 ERV27 fallen würden, sind generell nicht als Sicherheiten anerkannt.
 
-26
+27
 
 SR 952.03
 
