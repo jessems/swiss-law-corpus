@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/412.103-083.html"
+version: "2016-08-01"
+source: "https://zh.odat.ch/cc/412.103-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -101,44 +101,58 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>2</sup> Eine Therapieeinheit dauert 45 Minuten.
 
-## C. Aufnahmeunterricht und Aufnahmeklassen
+## C. Unterricht in Deutsch als Zweitsprache[^8]
 
-###### § 12 Aufnahmeunterricht – a. Allgemeines
+###### § 12[^8] Allgemeines – a. Gegenstand
 
-<sup>1</sup> Der Aufnahmeunterricht ergänzt den Unterricht in der Regelklasse. Er findet in der Regel in Gruppen statt.
+<sup>1</sup> Deutsch als Zweitsprache (DaZ) wird fremdsprachigen Schülerinnen und Schülern vermittelt, die nicht über die notwendigen Deutschkompetenzen für den Unterricht in der Regelklasse verfügen.
 
-<sup>2</sup> Auf der Kindergartenstufe wird er in den Kindergartenbetrieb integriert.
+<sup>2</sup> Die Bildungsdirektion legt fest, bis zu welchem Stand der Deutschkompetenzen Schülerinnen und Schüler Anspruch auf DaZ-Unterricht haben. Sie bestimmt das Verfahren, mit dem die Deutschkompetenzen ermittelt werden.
 
-###### § 13 b. Dauer
+###### § 13[^8] b. Form
 
-Der Aufnahmeunterricht dauert drei Jahre und wird aufgeteilt in einen einjährigen Anfangs- und einen zweijährigen Aufbauunterricht in Deutsch als Zweitsprache. Im Einzelfall sind Abweichungen aufgrund von Sprachstandserhebungen zulässig.
+<sup>1</sup> Der DaZ-Unterricht erfolgt als Aufnahmeunterricht gemäss § 15 oder in Aufnahmeklassen gemäss § 16.
 
-###### § 14 c. Angebot
+<sup>2</sup> Auf der Primar- und der Sekundarstufe wird nach Anfangsunterricht und Aufbauunterricht unterschieden. Der Anfangsunterricht richtet sich an Schülerinnen und Schüler, die über keine oder sehr geringe Deutschkompetenzen verfügen.
 
-<sup>1</sup> Die Gemeinden bieten Aufnahmeunterricht in insgesamt folgendem Umfang an:
+###### § 14[^8] c. Umfang
 
-- a. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Kindergartenstufe,
-- b. zwei Wochenlektionen pro Schülerin oder Schüler auf der Primar- und der Sekundarstufe im ersten Jahr (Anfangsunterricht),
-- c. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Primar- und der Sekundarstufe im zweiten und im dritten Jahr (Aufbauunterricht).
+<sup>1</sup> Für eine Schülerin oder einen Schüler mit Anspruch auf DaZ-Unterricht beträgt die Unterrichtszeit in DaZ mindestens
 
-<sup>2</sup> Die Berechnung der von einer Gemeinde anzubietenden Lektionen erfolgt aufgrund der Anzahl Schülerinnen und Schüler der jeweiligen Stufe, welche die Vorraussetzungen zum Besuch des Aufnahmeunterrichts erfüllen. Die Schulpflege teilt die Wochenlektionen den Schulen, die Schulleitung den Klassen und Gruppen zu.
+- a. zwei Lektionen pro Woche auf der Kindergartenstufe,
+- b. eine Lektion pro Tag im Anfangsunterricht,
+- c. zwei Lektionen pro Woche im Aufbauunterricht.
 
-<sup>3</sup> Die Gemeinden können das Angebot erhöhen, um zu gewährleisten, dass einzelne Schülerinnen und Schüler im Anfangsunterricht mindestens eine Lektion pro Tag sowie im Kindergarten und im Aufbauunterricht mindestens zwei Lektionen pro Woche besuchen.
+<sup>2</sup> Die Schulpflege berechnet gestützt auf Abs. 1 und die Anzahl der berechtigten Schülerinnen und Schüler die Gesamtzahl der Wochenlektionen, die eine Schule einzusetzen hat. Sie setzt in der Regel pro Schülerin oder Schüler Wochenlektionen in insgesamt folgendem Umfang ein:
 
-###### § 15 Aufnahmeklassen
+- a. 0,5–0,75 Wochenlektion auf der Kindergartenstufe,
+- b. zwei Wochenlektionen für den Anfangsunterricht,
+- c. 0,5–0,75 Wochenlektion für den Aufbauunterricht.
 
-<sup>1</sup> Gemeinden können in der 2.–6. Klasse der Primar- und auf der Sekundarstufe Aufnahmeklassen führen. Die Schülerinnen und Schüler werden einer Aufnahmeklasse für längstens ein Jahr zugeteilt. Besucht die Schülerin oder der Schüler gleichzeitig eine Regelklasse, erfolgt die Zuteilung für längstens zwei Jahre.
+<sup>3</sup> Die Schulleitung teilt, ausgehend von der durch die Schulpflege festgelegten Gesamtzahl, die Lektionen den Klassen und Gruppen zu. Sie bestimmt die Grösse der Gruppen und die Anzahl Wochenlektionen, die eine Schülerin oder ein Schüler erhält, wobei die in Abs. 1 festgelegte Unterrichtszeit nicht unterschritten werden darf.
 
-<sup>2</sup> Aufnahmeklassen weisen eine Klassengrösse von 8 bis 14 Schülerinnen und Schülern auf. Diese Zahl darf vorübergehend überschritten werden, wenn:
+###### § 15[^8] Aufnahmeunterricht
+
+<sup>1</sup> Der DaZ-Unterricht wird auf der Kindergartenstufe in der Regel in den Kindergartenbetrieb integriert.
+
+<sup>2</sup> Der DaZ-Unterricht auf der Primar- und der Sekundarstufe ergänzt den Unterricht in der Regelklasse. Er findet in der Regel in Gruppen statt.
+
+<sup>3</sup> Der Anfangsunterricht dauert längstens ein Jahr.
+
+###### § 16[^8] Aufnahmeklassen
+
+<sup>1</sup> Die Gemeinden können in der 2.–6. Klasse der Primarstufe und auf der Sekundarstufe Aufnahmeklassen gemäss § 34 Abs. 1 und 5 VSG führen.
+
+<sup>2</sup> In den Aufnahmeklassen erhalten die Schülerinnen und Schüler DaZ-Unterricht und werden zusätzlich in den anderen Unterrichtsfächern auf den Eintritt in die Regelklasse vorbereitet.
+
+<sup>3</sup> Die Schülerinnen und Schüler besuchen nach Möglichkeit teilweise diejenige Regelklasse, in die sie voraussichtlich übertreten werden.
+
+<sup>4</sup> Die Schülerinnen und Schüler werden einer Aufnahmeklasse für längstens ein Jahr zugeteilt. Besucht die Schülerin oder der Schüler gleichzeitig eine Regelklasse, erfolgt die Zuteilung für längstens zwei Jahre.
+
+<sup>5</sup> Aufnahmeklassen weisen eine Klassengrösse von 8–14 Schülerinnen und Schülern auf. Diese Zahl darf vorübergehend überschritten werden, wenn
 
 - a. die Schaffung einer zusätzlichen Klasse unverhältnismässig wäre und
 - b. eine angemessene Schulung gleichwohl gewährleistet ist.
-
-<sup>3</sup> Die Schülerinnen und Schüler besuchen nach Möglichkeit teilweise die Aufnahmeklasse und teilweise diejenige Regelklasse, in die sie voraussichtlich übertreten werden.
-
-###### § 16 Anspruch
-
-Die Bildungsdirektion regelt, unter welchen Voraussetzungen Schülerinnen und Schüler Aufnahmeunterricht erhalten oder einer Aufnahmeklasse zuzuteilen sind. Sie berücksichtigt dabei insbesondere ein Sprachstandserhebungsverfahren.
 
 ## D. Einschulungs- und Kleinklassen
 
@@ -182,9 +196,15 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 - c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
 - d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 
-<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^8] Anwendung.
+<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^9] Anwendung.
 
-###### § 22[^9] Integrierte Sonderschulung
+###### § 21a[^10] Versorgungsplanung
+
+<sup>1</sup> Das Volksschulamt schätzt periodisch für jede Behinderungsart in einem Versorgungsplan den künftigen Bedarf an Sonderschulplätzen. Es berücksichtigt hierfür insbesondere den bisherigen Bedarf und die Entwicklung der Gesamtschülerzahl.
+
+<sup>2</sup> Es teilt die gemäss Versorgungsplan notwendigen Plätze den bewilligten Sonderschulen zu.
+
+###### § 22[^11] Integrierte Sonderschulung
 
 <sup>1</sup> Die integrierte Sonderschulung findet mindestens teilweise in einer Regelklasse statt.
 
@@ -246,7 +266,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 ###### § 28 Überprüfung
 
-<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^9]
+<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^11]
 
 <sup>2</sup> Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder andere Fachleute können beigezogen werden.
 
@@ -261,7 +281,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 <sup>2</sup> Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen unterrichten, benötigen
 
 - a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
-- b. einen Abschluss eines zertifizierten Lehrganges in Deutsch als Zweitsprache für die Volksschule.
+- b. [^8] einen Abschluss eines zertifizierten Lehrganges in DaZ für die Volksschule.
 
 <sup>3</sup> Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
 
@@ -284,7 +304,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
 
-<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^10] gelten die Bestimmungen dieser Verordnung
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^12] gelten die Bestimmungen dieser Verordnung
 
 - a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
 - b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
@@ -298,6 +318,8 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 [^5]: Fassung gemäss RRB vom 7. Juli 2010 (OS 65, 598; ABl 2010, 1515). In Kraft seit 23. August 2010.
 [^6]: LS 412.31. Heute: Lehrpersonalgesetz.
 [^7]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 211; ABl 2012, 1053). In Kraft seit 1. August 2012.
-[^8]: LS 412.101.
-[^9]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
-[^10]: LS 412.100.2.
+[^8]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^9]: LS 412.101.
+[^10]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^11]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
+[^12]: LS 412.100.2.
