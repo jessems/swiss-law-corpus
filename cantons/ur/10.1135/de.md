@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1135"
 title: "REGLEMENT über die Beurteilung und die Promotion an der Volksschule"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/88143/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/88145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17855"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Beurteilung und die Promotion an der Volksschule
 (Beurteilungsreglement)
-(vom 7. Dezember 2011 1 ; Stand am 1. März 2015)
+(vom 7. Dezember 2011 1 ; Stand am 1. August 2016)
 
 Der Erziehungsrat des Kantons Uri,
 gestützt auf Artikel 27 der Schulverordnung 2 ,
@@ -33,7 +33,6 @@ b) die Niveauwechsel;
 c) die Promotion und den Wechsel der Stammklasse.
 2 Die besonderen Bestimmungen der Schulgesetzgebung bleiben vorbehalten.
 Artikel 1a 3
-Es regelt für den Kindergarten die Durchführung der Beurteilungsgespräche.
 Artikel 2
 
 Begriffe
@@ -44,14 +43,15 @@ b) Selbstkompetenz die Fähigkeit, Probleme und Aufgabenstellungen
 selbstständig, zielorientiert und sachgerecht zu lösen;
 c) Sozialkompetenz die Fähigkeit, auf andere einzugehen, Gemeinschaft
 im Kleinen wie im Grossen mitzutragen und mitzugestalten.
+
 ___________
 1
 
 AB vom 6. Januar 2012
 RB 10.1115
 3
-Eingefügt durch ERB vom 25. Februar 2015, in Kraft gesetzt auf den 1. März 2015
-(AB vom 13. März 2015)
+Aufgehoben durch ERB vom 29. Juni 2016, in Kraft gesetzt auf den 1. August 2016
+(AB vom 8. Juli 2016).
 2
 
 1
@@ -100,16 +100,17 @@ Artikel 6
 
 Durchführung
 
-1 Im Kindergarten und vom 1. bis 9. Schuljahr führt die Klassenlehrperson
+1 In der 1. bis 6. Klasse der Primarstufe und der 1. bis 3. Klasse der Ober-
 
-jährlich ein Beurteilungsgespräch mit den Eltern durch. Sie verwendet dazu
-die von der Bildungs- und Kulturdirektion zur Verfügung gestellten Unterlagen. 4
+stufe führt die Klassenlehrperson jährlich ein Beurteilungsgespräch mit den
+Eltern durch. Sie verwendet dazu die von der Bildungs- und Kulturdirektion
+zur Verfügung gestellten Unterlagen. 4
 
 ___________
 4
 
-Fassung gemäss ERB vom 25. Februar 2015; in Kraft gesetzt auf den 1. März 2015
-(AB vom 13. März 2015).
+Fassung gemäss ERB vom 29. Juni 2016, in Kraft gesetzt auf den 1. August 2016
+(AB vom 8. Juli 2016).
 
 2
 
