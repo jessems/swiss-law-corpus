@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.11"
 title: "Gesetz über die kantonalen Schulen"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/112752/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/112758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20879"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Gesetz
 über die kantonalen Schulen
-Vom 27. September 1990 (Stand 1. Oktober 2013)
+Vom 27. September 1990 (Stand 1. August 2016)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf die §§ 4 und 41 Bst. b der Kantonsverfassung1),
@@ -89,14 +89,17 @@ Der Bildungsrat legt die Eintrittsbedingungen fest.
 § 6
 Unterrichtszeit
 1
-Der Samstag und für die Schüler der ersten zwei Jahreskurse des Gymnasiums der Mittwochnachmittag sind schulfrei; die Direktion für Bildung und
-Kultur kann in besonderen Fällen Ausnahmen bewilligen. *
-2
-Die Direktion für Bildung und Kultur ist berechtigt, für besondere Veranstaltungen, Feiertage und schulinterne Weiterbildungsveranstaltungen maximal acht schul- oder unterrichtsfreie Halbtage anzuordnen. *
+Schulfrei sind: *
+a) * der Samstag;
+b) * für die Schüler der ersten zwei Jahreskurse des 6-jährigen Gymnasiums zusätzlich der Mittwochnachmittag.
+Die Direktion für Bildung und Kultur kann in besonderen Fällen Ausnahmen bewilligen.
 
 2
 
 414.11
+2
+
+Die Direktion für Bildung und Kultur ist berechtigt, für besondere Veranstaltungen, Feiertage und schulinterne Weiterbildungsveranstaltungen maximal acht schul- oder unterrichtsfreie Halbtage anzuordnen. *
 § 7
 Klassengrössen
 1
@@ -135,16 +138,16 @@ Elternbeiträge erhoben werden können.
 Rechte der Schüler
 1
 Jeder Schüler hat Anspruch auf eine gerechte und wohlwollende Behandlung.
-2
-Die Schüler können eigene Organisationen schaffen, denen im Rahmen der
-Schulordnung und der Hausordnung Räume und Einrichtungen der Schulen
-zur Verfügung gestellt werden können.
 
 3
 
 414.11
-3
+2
 
+Die Schüler können eigene Organisationen schaffen, denen im Rahmen der
+Schulordnung und der Hausordnung Räume und Einrichtungen der Schulen
+zur Verfügung gestellt werden können.
+3
 Sie sind insbesondere berechtigt, im Schulalltag eine angemessene Mitsprache auszuüben und Mitverantwortung zu tragen sowie die Schuldienste
 zu benützen. *
 4
@@ -182,10 +185,6 @@ c) über Schulversuche und Reformen rechtzeitig und angemessen informiert zu wer
 2
 Bis zum zurückgelegten 16. Altersjahr ihres Kindes entscheiden sie über
 den Besuch des Religionsunterrichtes.
-3
-Die Eltern sind verpflichtet,
-a) mit der Schule und den Schuldiensten zusammenzuarbeiten;
-b) Einsicht in die Zeugnisse zu nehmen und diese zu unterschreiben;
 1)
 
 4
@@ -193,11 +192,13 @@ b) Einsicht in die Zeugnisse zu nehmen und diese zu unterschreiben;
 Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
 
 414.11
-c)
+3
 
-für voraussehbare Absenzen um Bewilligung nachzusuchen und für
+Die Eltern sind verpflichtet,
+a) mit der Schule und den Schuldiensten zusammenzuarbeiten;
+b) Einsicht in die Zeugnisse zu nehmen und diese zu unterschreiben;
+c) für voraussehbare Absenzen um Bewilligung nachzusuchen und für
 eine sonstige Abwesenheit den Grund mitzuteilen.
-
 § 14 *
 
 …
@@ -230,6 +231,9 @@ Studien- und Berufsberatung.
 Er kann auf Antrag der zuständigen Schulkommission eine Lehrerberatung
 einrichten.
 
+5
+
+414.11
 2. Schulen *
 2.1. Gymnasien
 § 17 *
@@ -237,23 +241,14 @@ Aufgabe1)
 1
 Die Gymnasien vermitteln eine grundlegende Allgemeinbildung. Ihr Ziel
 ist die Hochschulreife. *
-1)
-
-Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
-
-5
-
-414.11
 2
-
-Der Unterricht schliesst mit der schweizerisch anerkannten Maturität gemäss Reglement über die Anerkennung von gymnasialen Maturitätsausweisen (MAR)1) ab.
+Der Unterricht schliesst mit der schweizerisch anerkannten Maturität gemäss Reglement über die Anerkennung von gymnasialen Maturitätsausweisen (MAR)2) ab.
 § 18
 Organisation
 1
 Das 6-jährige Gymnasium schliesst an die 6. Primarklasse an. *
 2
-Der Übertritt von der Sekundarschule ans 6-jährige Gymnasium wird
-durch einen Übergangskurs ermöglicht. *
+…*
 3
 Das 4-jährige Gymnasium schliesst an die 2. Klasse der Sekundarschule
 an. Der Eintritt aus der 3. Sekundarklasse ist möglich. *
@@ -263,37 +258,40 @@ an. Der Eintritt aus der 3. Sekundarklasse ist möglich. *
 
 2.2. Wirtschaftsmittelschule
 § 20 *
-Aufgabe2)
+Aufgabe3)
 1
 Die Wirtschaftsmittelschule vermittelt Kenntnisse des kaufmännischen Berufs und eine breite Allgemeinbildung.
 2
 Sie befähigt die Schüler, in Unternehmungen oder in der Verwaltung eine
 qualifizierte kaufmännische Tätigkeit auszuüben.
 3
-Sie schafft zudem die schulischen Grundlagen für den prüfungsfreien Eintritt in eine höhere Wirtschafts- und Verwaltungsschule bzw. Fachhochschule.
+Sie schafft zudem die schulischen Grundlagen für den prüfungsfreien Eintritt in eine an die Wirtschaftsmittelschule anschliessende Schule. *
 § 21
 Organisation
 1
 Die Wirtschaftsmittelschule schliesst an die dritte Sekundarklasse an und
 dauert drei oder vier Jahre. *
 2
-Sie schliesst nach der dreijährigen Ausbildung mit dem eidgenössischen
-Fähigkeitsausweis gemäss Bundesamt für Berufsbildung und Technologie
-(BBT) oder nach der vierjährigen Ausbildung mit der kaufmännischen Berufsmaturität ab. *
-3
-…*
-§ 22 *
+Sie schliesst mit eidgenössisch anerkannten Diplomen ab. *
 1)
 2)
+3)
 
 6
 
-…
-
+Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
 BGS 411.3
 Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
 
 414.11
+3
+
+…*
+
+§ 22 *
+
+…
+
 § 23 *
 
 …
@@ -592,6 +590,12 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
 
 10
 
@@ -612,6 +616,12 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.10.2013
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 § 23
@@ -630,6 +640,12 @@ Titel 2.4.
 § 28
 § 29
 § 31 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1, a)
+§ 6 Abs. 1, b)
+§ 18 Abs. 2
+§ 20 Abs. 3
+§ 21 Abs. 2
 
 Änderung
 aufgehoben
@@ -647,6 +663,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
 geändert
 
 GS Fundstelle
@@ -666,6 +688,12 @@ GS 2013/046
 GS 2013/046
 GS 2013/046
 GS 2013/052
+GS 2015/065
+GS 2015/065
+GS 2015/065
+GS 2015/065
+GS 2015/065
+GS 2015/065
 
 414.11
 
@@ -683,6 +711,9 @@ Erlass
 §4
 §5
 § 6 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1, a)
+§ 6 Abs. 1, b)
 § 6 Abs. 2
 § 7 Abs. 2
 § 7 Abs. 3
@@ -699,14 +730,11 @@ Titel 2.
 § 17 Abs. 1
 § 18 Abs. 1
 § 18 Abs. 2
+§ 18 Abs. 2
 § 18 Abs. 3
 § 19
 § 20
-§ 21 Abs. 1
-§ 21 Abs. 2
-§ 21 Abs. 3
-§ 22
-§ 23
+§ 20 Abs. 3
 
 Beschluss
 27.09.1990
@@ -721,6 +749,9 @@ Beschluss
 03.05.2007
 03.05.2007
 03.05.2007
+02.04.2015
+02.04.2015
+02.04.2015
 03.05.2007
 03.05.2007
 03.05.2007
@@ -737,14 +768,11 @@ Beschluss
 03.05.2007
 03.05.2007
 03.05.2007
+02.04.2015
 03.05.2007
 03.05.2007
 31.10.1996
-03.05.2007
-03.05.2007
-03.05.2007
-03.05.2007
-03.05.2007
+02.04.2015
 
 Inkrafttreten
 01.08.1991
@@ -759,6 +787,9 @@ Inkrafttreten
 01.08.2007
 01.08.2007
 01.08.2007
+01.08.2016
+01.08.2016
+01.08.2016
 01.08.2007
 01.08.2007
 01.08.2007
@@ -775,14 +806,11 @@ Inkrafttreten
 01.08.2007
 01.08.2007
 01.08.2007
+01.08.2016
 01.08.2007
 01.08.2007
 01.08.1997
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
+01.08.2016
 
 Änderung
 Erstfassung
@@ -797,6 +825,9 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -813,14 +844,11 @@ totalrevidiert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 aufgehoben
 totalrevidiert
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 
 GS Fundstelle
 GS 23, 727
@@ -835,6 +863,9 @@ GS 29, 269
 GS 29, 269
 GS 29, 269
 GS 29, 269
+GS 2015/065
+GS 2015/065
+GS 2015/065
 GS 29, 269
 GS 29, 269
 GS 29, 269
@@ -851,19 +882,22 @@ GS 25, 481
 GS 29, 269
 GS 29, 269
 GS 29, 269
+GS 2015/065
 GS 29, 269
 GS 29, 269
 GS 25, 481
-GS 29, 269
-GS 29, 269
-GS 29, 269
-GS 29, 269
-GS 29, 269
+GS 2015/065
 
 11
 
 414.11
 Element
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 21 Abs. 2
+§ 21 Abs. 3
+§ 22
+§ 23
 § 24
 Titel 2.3.
 § 25
@@ -886,6 +920,12 @@ Titel 2.4.
 Beschluss
 03.05.2007
 03.05.2007
+02.04.2015
+03.05.2007
+03.05.2007
+03.05.2007
+03.05.2007
+03.05.2007
 16.12.2004
 16.12.2004
 16.12.2004
@@ -904,6 +944,12 @@ Beschluss
 Inkrafttreten
 01.08.2007
 01.08.2007
+01.08.2016
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
 26.02.2005
 26.02.2005
 26.02.2005
@@ -920,6 +966,12 @@ Inkrafttreten
 01.10.2013
 
 Änderung
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 eingefügt
 totalrevidiert
@@ -938,6 +990,12 @@ aufgehoben
 geändert
 
 GS Fundstelle
+GS 29, 269
+GS 29, 269
+GS 2015/065
+GS 29, 269
+GS 29, 269
+GS 29, 269
 GS 29, 269
 GS 29, 269
 GS 28, 279
