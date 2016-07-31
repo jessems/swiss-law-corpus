@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/15450/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/15451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Polizeigesetz
-Vom 9. Februar 1999 (Stand 1. Oktober 2015)
+Vom 9. Februar 1999 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft, *
@@ -167,10 +167,9 @@ GS 32.778, SGS 700
 
 GS 33.0605
 
-4
-
 700.11
 
+4
 3
 
 Die Gebühr für die Ordnungsbussenkurse richtet sich nach der Verordnung
@@ -178,113 +177,395 @@ Die Gebühr für die Ordnungsbussenkurse richtet sich nach der Verordnung
 § 6c *
 Gemeinden mit übertragener Kompetenz
 1
-Folgende Gemeinden verfügen über die Kompetenz zur Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Buchstabe a Polizeigesetz2)):
-1.
-Aesch,
-2.
-Allschwil,
-2a. * Arisdorf,
-3.
-Arlesheim,
-4.
-Augst,
-5.
-Binningen,
-6.
-Birsfelden,
-7.
-Bottmingen,
-8.
-Ettingen,
-9.
-Frenkendorf,
-10. Füllinsdorf,
-11. Giebenach,
-12. Grellingen,
-13. Hölstein,
-14. Itingen,
-15. Laufen,
-16. Lausen,
-17. Liestal,
-18. Münchenstein,
-19. Muttenz,
-20. Oberdorf,
-21. Oberwil,
-22. Pratteln,
-23. Reinach,
-24. Schönenbuch,
-25. Sissach,
-26. Therwil,
-27. Waldenburg,
-28. Zunzgen,
-29. Zwingen.
-1) GS 34.0137, SGS 145.35
-2) GS 32.778, SGS 700
+*
+…
+2
+…*
+3
+…*
+4
+Der Regierungsrat hat folgende Kompetenzen übertragen: *
+Gemeinde
+
+Kontrolle des ruhenden Verkehrs im
+Ordnungsbussenverfahren (§ 7 Buch2)
+stabe a Polizeigesetz )
+
+Aesch
+JA
+Allschwil
+JA
+Anwil
+NEIN
+Arboldswil
+NEIN
+Arisdorf
+JA
+Arlesheim
+JA
+Augst
+JA
+Bennwil
+NEIN
+Biel-Benken
+NEIN
+Binningen
+JA
+Birsfelden
+JA
+Blauen
+NEIN
+Böckten
+NEIN
+Bottmingen
+JA
+Bretzwil
+NEIN
+Brislach
+NEIN
+Bubendorf
+NEIN
+Buckten
+NEIN
+Burg im Leimental NEIN
+Buus
+NEIN
+Diegten
+NEIN
+Diepflingen
+NEIN
+Dittingen
+NEIN
+Duggingen
+NEIN
+Eptingen
+NEIN
+Ettingen
+JA
+Frenkendorf
+JA
+Füllinsdorf
+JA
+Gelterkinden
+NEIN
+Giebenach
+JA
+Grellingen
+JA
+Häfelfingen
+NEIN
+Hemmiken
+NEIN
+Hersberg
+NEIN
+1)
+2)
+3)
+4)
+
+Kontrolle des fahrenden
+Führung einer GemeindepoVerkehrs mit technischen
+lizei inklusive Kontrolle des
+Geräten ohne Anhaltung der ruhenden und fahrenden
+Fahrzeuge im Ordnungsbus- Verkehrs (Gemeindepolizeisenverfahren (§ 7 Buchsta- en können Fahrzeuge auch
+3)
+be b Polizeigesetz )
+anhalten, §§ 7f ff. Polizeige4)
+setz )
+JA
+JA
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+JA
+JA
+JA
+JA
+NEIN
+NEIN
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+
+GS 34.0137, SGS 145.35
+GS 32.778, SGS 700
+GS 32.778, SGS 700
+GS 32.778, SGS 700
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
 
-5
-
 700.11
 
-2
+5
+Gemeinde
 
-Folgende Gemeinden verfügen über die Kompetenz zur Kontrolle des fahrenden Verkehrs mit technischen Geräten ohne Anhaltung der Fahrzeuge im Ordnungsbussenverfahren (§ 7 Buchstabe b Polizeigesetz1)):
-1.
-Aesch,
-2.
-Allschwil,
-3.
-Arlesheim,
-4.
-Binningen,
-5.
-Birsfelden,
-6.
-Bottmingen,
-7.
-Frenkendorf,
-8.
-Füllinsdorf,
-9.
-Liestal,
-10. Münchenstein,
-11. Muttenz,
-12. Oberwil,
-13. Pratteln,
-14. Reinach,
-15. Schönenbuch,
-16. Therwil.
-3
-Folgende Gemeinden führen eine Gemeindepolizei, die auch das Ordnungsbussenwesen inklusive Anhaltung der Fahrzeuge mitumfasst (§§ 7f ff. Polizeigesetz2)):
-1.
-Aesch,
-2.
-Allschwil,
-3.
-Arlesheim,
-4.
-Augst,
-5.
-Binningen,
-6.
-Birsfelden,
-7.
-Ettingen,
-8.
-Frenkendorf,
-9.
-Füllinsdorf,
-10. Giebenach,
-11. Laufen,
-12. Liestal,
-13. Münchenstein,
-14. Muttenz,
-15. Oberwil,
-1) GS 32.778, SGS 700
-2) GS 32.778, SGS 700
+Kontrolle des ruhenden Verkehrs im
+Ordnungsbussenverfahren (§ 7 Buch)
+stabe a Polizeigesetz )
+
+Hölstein
+Itingen
+Känerkinden
+Kilchberg
+Lampenberg
+Langenbruck
+Läufelfingen
+Laufen
+Lausen
+Lauwil
+Liedertswil
+Liesberg
+Liestal
+Lupsingen
+Maisprach
+Münchenstein
+Muttenz
+Nenzlingen
+Niederdorf
+Nusshof
+Oberdorf
+Oberwil
+Oltingen
+Ormalingen
+Pfeffingen
+Pratteln
+Ramlinsburg
+Reigoldswil
+Reinach
+Rickenbach
+Roggenburg
+Röschenz
+Rothenfluh
+Rümlingen
+Rünenberg
+Schönenbuch
+Seltisberg
+Sissach
+Tecknau
+Tenniken
+Therwil
+Thürnen
+Titterten
+Wahlen
+Waldenburg
+Wenslingen
+Wintersingen
+Wittinsburg
+Zeglingen
+
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+JA
+JA
+NEIN
+NEIN
+NEIN
+JA
+JA
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+JA
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+
+Kontrolle des fahrenden
+Führung einer GemeindepoVerkehrs mit technischen
+lizei inklusive Kontrolle des
+Geräten ohne Anhaltung der ruhenden und fahrenden
+Fahrzeuge im Ordnungsbus- Verkehrs (Gemeindepolizeisenverfahren (§ 7 Buchsta- en können Fahrzeuge auch
+)
+be b Polizeigesetz )
+anhalten, §§ 7f ff. Polizeige)
+setz )
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -293,13 +574,35 @@ GS 33.0605
 700.11
 
 6
-16.
-17.
-18.
+Gemeinde
 
-Pratteln,
-Reinach,
-Therwil.
+Kontrolle des ruhenden Verkehrs im
+Ordnungsbussenverfahren (§ 7 Buch)
+stabe a Polizeigesetz )
+
+Ziefen
+Zunzgen
+Zwingen
+
+NEIN
+JA
+JA
+
+Kontrolle des fahrenden
+Führung einer GemeindepoVerkehrs mit technischen
+lizei inklusive Kontrolle des
+Geräten ohne Anhaltung der ruhenden und fahrenden
+Fahrzeuge im Ordnungsbus- Verkehrs (Gemeindepolizeisenverfahren (§ 7 Buchsta- en können Fahrzeuge auch
+)
+be b Polizeigesetz )
+anhalten, §§ 7f ff. Polizeige)
+setz )
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
 
 § 6d *
 Uniformierung bei der Bussenerhebung auf der Strasse
@@ -471,9 +774,8 @@ GS 33.0605
 
 2
 
-Die Grundausbildungskosten setzen sich zusammen aus einem Teil der
-während der Grundausbildung ausgerichteten Besoldung sowie den Aufwendungen für Lehrkräfte und Ausbildungsmaterial. Die Leitung der Dienststelle
-setzt den massgeblichen Betrag jährlich fest. *
+Die Grundausbildungskosten setzen sich zusammen aus einem Teil der während der Grundausbildung ausgerichteten Besoldung sowie den Aufwendungen für Lehrkräfte und Ausbildungsmaterial. Die Leitung der Dienststelle setzt
+den massgeblichen Betrag jährlich fest. *
 3
 In Härtefällen kann die Anstellungsbehörde auf eine Rückforderung ganz oder
 teilweise verzichten. *
@@ -2069,6 +2371,46 @@ eingefügt
 
 GS 2015.048
 
+05.07.2016
+
+01.08.2016
+
+§ 6c Abs. 1
+
+aufgehoben
+
+GS 2016.029
+
+05.07.2016
+
+01.08.2016
+
+§ 6c Abs. 2
+
+aufgehoben
+
+GS 2016.029
+
+05.07.2016
+
+01.08.2016
+
+§ 6c Abs. 3
+
+aufgehoben
+
+GS 2016.029
+
+05.07.2016
+
+01.08.2016
+
+§ 6c Abs. 4
+
+eingefügt
+
+GS 2016.029
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
@@ -2675,6 +3017,16 @@ eingefügt
 
 GS 2014.107
 
+§ 6c Abs. 1
+
+05.07.2016
+
+01.08.2016
+
+aufgehoben
+
+GS 2016.029
+
 § 6c Abs. 1, lit. 2a.
 
 18.08.2015
@@ -2684,6 +3036,36 @@ GS 2014.107
 eingefügt
 
 GS 2015.048
+
+§ 6c Abs. 2
+
+05.07.2016
+
+01.08.2016
+
+aufgehoben
+
+GS 2016.029
+
+§ 6c Abs. 3
+
+05.07.2016
+
+01.08.2016
+
+aufgehoben
+
+GS 2016.029
+
+§ 6c Abs. 4
+
+05.07.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.029
 
 § 6d
 
@@ -2855,6 +3237,23 @@ aufgehoben
 
 GS 2014.107
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 17a
 
 28.10.2014
@@ -2894,23 +3293,6 @@ GS 2014.107
 aufgehoben
 
 GS 2014.107
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-20
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 21
 
@@ -3282,6 +3664,23 @@ aufgehoben
 
 GS 2014.107
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+21
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Titel 8
 
 28.10.2014
@@ -3321,23 +3720,6 @@ GS 2014.107
 eingefügt
 
 GS 2014.107
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-21
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 36 Abs. 3
 
