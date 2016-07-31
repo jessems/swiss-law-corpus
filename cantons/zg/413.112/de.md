@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.112"
 title: "Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)"
 lang: "de"
-version: "2008-06-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.112/versions/936/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.112/versions/1438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20847"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)
 
-Vom 30. Mai 2008 (Stand 1. Juni 2008)
+Vom 30. Mai 2008 (Stand 1. August 2016)
 
 Das Amt für Berufsbildung des Kantons Zug,
 
@@ -125,9 +125,13 @@ verfügt:
 
 ###### § 21 Materialkosten
 
-<sup>1</sup> Das der Kandidatin oder dem Kandidaten von der Prüfungsorganisation zur Verfügung gestellte Prüfungsmaterial wird den Lehrbetrieben in Rechnung gestellt, sofern ein Betrag von Fr. 200.– überschritten wird.
+<sup>1</sup> Das der Kandidatin oder dem Kandidaten von der Prüfungsorganisation zur Verfügung gestellte Prüfungsmaterial wird den Lehrbetrieben in Rechnung gestellt, sofern ein Betrag von Fr. 20.– überschritten wird. \*
 
 <sup>2</sup> Personen ohne Lehrvertrag werden die Materialkosten gemäss Abs. 1 direkt in Rechnung gestellt.
+
+###### § 21a \* Mietkosten
+
+<sup>1</sup> Die der Prüfungsorganisation für die Benutzung von Räumlichkeiten in Rechnung gestellten Mietkosten werden den Lehrbetrieben weiterverrechnet, sofern ein Betrag von Fr. 20.– pro Kandidatin/Kandidat überschritten wird.
 
 ###### § 22 Wiederholung des Qualifikationsverfahrens
 
@@ -158,12 +162,16 @@ GS 29, 763
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 30.05.2008 | 01.06.2008 | Erlass | Erstfassung | GS 29, 763 |
+| 28.05.2015 | 01.08.2016 | § 21 Abs. 1 | geändert | GS 2015/023 |
+| 28.05.2015 | 01.08.2016 | § 21a | eingefügt | GS 2015/023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.05.2008 | 01.06.2008 | Erstfassung | GS 29, 763 |
+| § 21 Abs. 1 | 28.05.2015 | 01.08.2016 | geändert | GS 2015/023 |
+| § 21a | 28.05.2015 | 01.08.2016 | eingefügt | GS 2015/023 |
 
 [^1]: BGS 413.11
 [^2]: SR 412.101
