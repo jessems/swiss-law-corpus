@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/113553/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/113558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la Haute école pédagogique germanophone (OHEP)
-du 13.04.2005 (état au 01.08.2015)
+du 13.04.2005 (état au 01.08.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 5, alinéa 4, 19, alinéa 2, 20, alinéa 6, 21, alinéa 2, 22, alinéa 4,
@@ -2411,7 +2411,7 @@ Décision
 06.05.2015
 06.05.2015
 06.05.2015
-06.05.2015
+24.02.2016
 
 34
 Entrée en
@@ -2429,7 +2429,7 @@ vigueur
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2015
+01.08.2016
 
 Elément
 
@@ -3031,7 +3031,7 @@ Art. 58b
 30.10.2013
 25.05.2011
 09.11.2011
-06.05.2015
+24.02.2016
 12.03.2008
 09.11.2011
 25.05.2011
@@ -3078,7 +3078,7 @@ vigueur
 01.01.2014
 01.08.2011
 01.01.2012
-01.08.2015
+01.08.2016
 01.06.2008
 01.01.2012
 01.08.2011
