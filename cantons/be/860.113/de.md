@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/102631/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/102638/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.01.2016)
+vom 02.11.2011 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -461,10 +461,10 @@ Art. 25
 1
 Vom anrechenbaren Einkommen werden die geleisteten Unterhaltsbeiträge
 abgezogen sowie pro Familienmitglied ein Pauschalbetrag von *
-a * 3720 Franken bei einer Familiengrösse von drei Personen,
-b * 5840 Franken bei einer Familiengrösse von vier Personen,
-c * 6900 Franken bei einer Familiengrösse von fünf Personen,
-d * 7430 Franken bei einer Familiengrösse von sechs oder mehr Personen.
+a * 3760 Franken bei einer Familiengrösse von drei Personen,
+b * 5900 Franken bei einer Familiengrösse von vier Personen,
+c * 6970 Franken bei einer Familiengrösse von fünf Personen,
+d * 7500 Franken bei einer Familiengrösse von sechs oder mehr Personen.
 2
 Massgebend für die abzugsberechtigten Pauschalbeträge sind die Verhältnisse am 31. Dezember des Vorjahres.
 Art. 26
@@ -513,13 +513,13 @@ Die Gebühren sind auch geschuldet, wenn das Kind aus Gründen, die in seiner Pe
 Art. 29
 Minimal- und Maximaltarif
 1
-Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 42'120
-Franken erhoben und beträgt 0.74 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien. *
+Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 42'540
+Franken erhoben und beträgt 0.75 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien. *
 2
 
-Die Maximalgebühr wird ab einem massgebenden Einkommen von 157'120
-Franken erhoben und beträgt je Betreuungsstunde für Kindertagesstätten 11.79
-Franken und für die Betreuung durch Tagesfamilien 9.07 Franken. *
+Die Maximalgebühr wird ab einem massgebenden Einkommen von 158'690
+Franken erhoben und beträgt je Betreuungsstunde für Kindertagesstätten 11.91
+Franken und für die Betreuung durch Tagesfamilien 9.16 Franken. *
 Art. 30
 Gebührenberechnung
 1
@@ -999,6 +999,12 @@ Beschluss
 25.01.2016
 25.01.2016
 25.01.2016
+25.01.2016
+25.01.2016
+25.01.2016
+25.01.2016
+25.01.2016
+25.01.2016
 
 Inkrafttreten
 01.01.2012
@@ -1021,6 +1027,12 @@ Inkrafttreten
 01.08.2015
 01.01.2015
 01.01.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1046,12 +1058,24 @@ Art. 29 Abs. 1
 Art. 29 Abs. 2
 Art. 37 Abs. 2
 Art. 59 Abs. 1, a
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
+Art. 25 Abs. 1, c
+Art. 25 Abs. 1, d
+Art. 29 Abs. 1
+Art. 29 Abs. 2
 Art. 37 Abs. 2, a
 Art. 37 Abs. 2, b
 Art. 59 Abs. 1, a
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1099,6 +1123,12 @@ BAG-Fundstelle
 16-010
 16-010
 16-010
+16-010
+16-010
+16-010
+16-010
+16-010
+16-010
 
 21
 
@@ -1112,12 +1142,18 @@ Art. 25 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 1, a
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
 Art. 25 Abs. 1, b
 Art. 25 Abs. 1, c
+Art. 25 Abs. 1, c
+Art. 25 Abs. 1, d
 Art. 25 Abs. 1, d
 Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
@@ -1137,15 +1173,21 @@ Beschluss
 03.03.2014
 27.04.2015
 27.04.2015
+25.01.2016
 27.04.2015
+25.01.2016
 27.04.2015
+25.01.2016
 27.04.2015
+25.01.2016
 27.03.2012
 03.03.2014
 27.04.2015
+25.01.2016
 27.03.2012
 03.03.2014
 27.04.2015
+25.01.2016
 17.03.2012
 03.03.2014
 27.04.2015
@@ -1162,15 +1204,21 @@ Inkrafttreten
 01.08.2014
 01.08.2015
 01.08.2015
+01.08.2016
 01.08.2015
+01.08.2016
 01.08.2015
+01.08.2016
 01.08.2015
+01.08.2016
 01.08.2012
 01.08.2014
 01.08.2015
+01.08.2016
 01.08.2012
 01.08.2014
 01.08.2015
+01.08.2016
 01.01.2012
 01.01.2014
 01.01.2015
@@ -1204,6 +1252,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 11-133
@@ -1212,15 +1266,21 @@ BAG-Fundstelle
 14-33
 15-38
 15-38
+16-010
 15-38
+16-010
 15-38
+16-010
 15-38
+16-010
 12-32
 14-33
 15-38
+16-010
 12-32
 14-33
 15-38
+16-010
 12-32
 14-33
 15-38

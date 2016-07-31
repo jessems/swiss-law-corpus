@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/102631/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/102638/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les prestations d’insertion sociale (OPIS)
-du 02.11.2011 (état au 01.01.2016)
+du 02.11.2011 (état au 01.08.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 71a, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LA-Soc) 1),
@@ -522,10 +522,10 @@ Art. 25
 1
 Les contributions d’entretien versées ainsi qu’une somme forfaitaire par
 membre de la famille sont déduites du revenu imputable à hauteur de *
-a * 3720 francs pour une famille de trois personnes,
-b * 5840 francs pour une famille de quatre personnes,
-c * 6900 francs pour une famille de cinq personnes,
-d * 7430 francs pour une famille de six personnes ou plus.
+a * 3760 francs pour une famille de trois personnes,
+b * 5900 francs pour une famille de quatre personnes,
+c * 6970 francs pour une famille de cinq personnes,
+d * 7500 francs pour une famille de six personnes ou plus.
 2
 Le montant des forfaits déductibles est déterminé par la situation familiale au
 31 décembre de l’année précédente.
@@ -585,14 +585,14 @@ parents, inférieur au nombre convenu.
 Art. 29
 Tarifs minimal et maximal
 1
-Le tarif minimal est facturé jusqu’à un revenu déterminant de 42'120 francs. Il
-se monte à 0,74 franc par heure de prise en charge en garderie et en famille
-d’accueil. *
+Le tarif minimal est facturé jusqu'à un revenu déterminant de 42'540 francs. Il
+se monte à 0,75 franc par heure de prise en charge en garderie et en famille
+d'accueil. *
 2
 
-Le tarif maximal est facturé à partir d’un revenu déterminant de 157'120
-francs. Il se monte à 11,79 francs par heure en garderie et à 9,07 francs par
-heure en famille d’accueil. *
+Le tarif maximal est facturé à partir d'un revenu déterminant de 158'690
+francs. Il se monte à 11,91 francs par heure en garderie et à 9,16 francs par
+heure en famille d'accueil. *
 Art. 30
 Calcul du tarif
 1
@@ -1145,6 +1145,12 @@ Décision
 25.01.2016
 25.01.2016
 25.01.2016
+25.01.2016
+25.01.2016
+25.01.2016
+25.01.2016
+25.01.2016
+25.01.2016
 
 Entrée en
 vigueur
@@ -1168,6 +1174,12 @@ vigueur
 01.08.2015
 01.01.2015
 01.01.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1198,11 +1210,23 @@ Art. 29 al. 1
 Art. 29 al. 2
 Art. 37 al. 2
 Art. 59 al. 1, a
+Art. 25 al. 1, a
+Art. 25 al. 1, b
+Art. 25 al. 1, c
+Art. 25 al. 1, d
+Art. 29 al. 1
+Art. 29 al. 2
 Art. 37 al. 2, a
 Art. 37 al. 2, b
 Art. 59 al. 1, a
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1246,6 +1270,12 @@ modifié
 15-38
 15-38
 15-38
+16-010
+16-010
+16-010
+16-010
+16-010
+16-010
 16-010
 16-010
 16-010
@@ -1265,12 +1295,18 @@ Art. 25 al. 1
 Art. 25 al. 1
 Art. 25 al. 1
 Art. 25 al. 1, a
+Art. 25 al. 1, a
+Art. 25 al. 1, b
 Art. 25 al. 1, b
 Art. 25 al. 1, c
+Art. 25 al. 1, c
+Art. 25 al. 1, d
 Art. 25 al. 1, d
 Art. 29 al. 1
 Art. 29 al. 1
 Art. 29 al. 1
+Art. 29 al. 1
+Art. 29 al. 2
 Art. 29 al. 2
 Art. 29 al. 2
 Art. 29 al. 2
@@ -1289,15 +1325,21 @@ Art. 59 al. 1, a
 03.03.2014
 27.04.2015
 27.04.2015
+25.01.2016
 27.04.2015
+25.01.2016
 27.04.2015
+25.01.2016
 27.04.2015
+25.01.2016
 27.03.2012
 03.03.2014
 27.04.2015
+25.01.2016
 27.03.2012
 03.03.2014
 27.04.2015
+25.01.2016
 17.03.2012
 03.03.2014
 27.04.2015
@@ -1315,15 +1357,21 @@ vigueur
 01.08.2014
 01.08.2015
 01.08.2015
+01.08.2016
 01.08.2015
+01.08.2016
 01.08.2015
+01.08.2016
 01.08.2015
+01.08.2016
 01.08.2012
 01.08.2014
 01.08.2015
+01.08.2016
 01.08.2012
 01.08.2014
 01.08.2015
+01.08.2016
 01.01.2012
 01.01.2014
 01.01.2015
@@ -1360,6 +1408,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 11-133
 12-32
@@ -1367,15 +1421,21 @@ modifié
 14-33
 15-38
 15-38
+16-010
 15-38
+16-010
 15-38
+16-010
 15-38
+16-010
 12-32
 14-33
 15-38
+16-010
 12-32
 14-33
 15-38
+16-010
 12-32
 14-33
 15-38
