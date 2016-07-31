@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.412"
 title: "Verordnung über die Lehrpersonen der Hauswirtschaftskurse an Mittelschulen"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/127040/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/127042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22699"
 format: "pdf"
 ---
@@ -34,14 +34,14 @@ c. erfüllen weitere von der Schulleitung näher bezeichnete Aufgaben,
 die zur Aufrechterhaltung des Internatsbetriebs erforderlich sind,
 d. nehmen nach Anweisung der Schulleitung ausserhalb der Unterrichtszeit an Weiterbildungsveranstaltungen im Umfang von höchstens drei Tagen pro Jahr teil,
 e. arbeiten an der Schulentwicklung mit.
-§ 4. 1 Die vollbeschäftigten Lehrpersonen sind verpflichtet, neun Unterrichtsverpflichtung
-Kurse zu je drei Wochen pro Jahr zur erteilen.
+§ 4. 1 Die vollbeschäftigten Lehrpersonen sind verpflichtet, zehn Unterrichtsverpflichtung
+Kurse zu je drei Wochen pro Jahr zu erteilen.7
 2 Die Lektionenverpflichtung beträgt 26 Lektionen (Normallektionen) pro Woche.
 3 Die für den Internatsbetrieb erforderlichen Tätigkeiten, wie die
 fachliche Begleitung der Haushaltführung und die Betreuungsaufgaben, werden nach den Vorgaben der Schulleitung angemessen an die
 Lektionenverpflichtung angerechnet.
 
-1. 4. 11 - 72
+1. 7. 16 - 93
 
 1
 
@@ -61,6 +61,8 @@ Inkrafttreten: 1. März 2011.
 4 LS 177.10.
 5 LS 413.112.
 6 LS 413.21.
+7 Fassung gemäss RRB vom 17. Februar 2016 (OS 71, 174; ABl 2016-02-26). In
+Kraft seit 1. August 2016.
 2
 
 2
