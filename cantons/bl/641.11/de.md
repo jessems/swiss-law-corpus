@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7463/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/7464/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für den Kindergarten und die Primarschule
-Vom 13. Mai 2003 (Stand 1. Januar 2016)
+Vom 13. Mai 2003 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -46,7 +46,7 @@ Stundenplan unterrichtet.
 3
 Die Bildungs-, Kultur- und Sportdirektion kann vor oder nach öffentlichen Ruhetagen einzelne Tage für die Schulen des Kantons und der Einwohnergemeinden für schulfrei erklären.
 
-1) SGS 100, GS 29.276
+1) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -739,7 +739,7 @@ Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
 Die Kurse können im Kindergarten während 2 und anschliessend an der Primarschule während 3 weiterer Schuljahre besucht werden.
 4
 Pro Kurs stehen pro Schulwoche 2 Lektionen zur Verfügung.
-1) SGS 640.51, GS 35.233
+1) GS 35.233, SGS 640.51
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1067,7 +1067,7 @@ Stellungnahme vorzulegen.
 Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
 (Rektor/Rektorin). Co-Vorsitzende sind möglich.
 3
-Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
+…*
 4
 Im Übrigen konstituiert sich die Schulleitung selbst.
 
@@ -2666,6 +2666,16 @@ eingefügt
 
 GS 2016.023
 
+23.08.2016
+
+01.08.2016
+
+§ 64 Abs. 3
+
+aufgehoben
+
+GS 2016.036
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -3748,6 +3758,16 @@ GS 2015.096
 eingefügt
 
 GS 2015.096
+
+§ 64 Abs. 3
+
+23.08.2016
+
+01.08.2016
+
+aufgehoben
+
+GS 2016.036
 
 § 66
 
