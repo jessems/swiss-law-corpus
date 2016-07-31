@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.133"
 title: "Ausführungsbestimmungen zur Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.133/versions/668/show_as_json"
+version: "2016-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.133/versions/1091/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13845"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zur Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung
 
-vom 30.11.2010 (Stand 01.01.2011)
+vom 30.11.2010 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -84,8 +84,8 @@ beschliesst:
 
 <sup>1</sup> Die Höhe des monatlichen Selbstbehalts gemäss Art. 7 der Verordnung wird für Kinder und Jugendliche in Sonderschulinstitutionen wie folgt festgelegt:
 
-- a. Fr. 250.– für intern Platzierte;
-- b. Fr. 110.– für extern Platzierte.
+- a. \* Fr. 300.– für intern Platzierte;
+- b. \* Fr. 132.– für extern Platzierte.
 
 <sup>2</sup> Bei gemischter interner und externer Platzierung wird der monatliche Selbstbehalt gemäss Absatz 1 auf der Basis von fünf Wochentagen im Verhältnis der internen und externen Wochentage festgelegt.
 
@@ -111,6 +111,16 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2010, 82
+
+Ursprüngliches Inkrattreten: 1. Januar 2011
+
+geändert durch:
+
+- Nachtrag vom 31. Mai 2016, in Kraft seit 1. August 2016 (OGS 2016, 39)
+
 OGS 2010, 82
 
 # Änderungstabelle - Nach Beschluss
@@ -118,12 +128,16 @@ OGS 2010, 82
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 30.11.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 82 |
+| 31.05.2016 | 01.08.2016 | Art. 6 Abs. 1, a. | geändert | OGS 2016, 39 |
+| 31.05.2016 | 01.08.2016 | Art. 6 Abs. 1, b. | geändert | OGS 2016, 39 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.11.2010 | 01.01.2011 | Erstfassung | OGS 2010, 82 |
+| Art. 6 Abs. 1, a. | 31.05.2016 | 01.08.2016 | geändert | OGS 2016, 39 |
+| Art. 6 Abs. 1, b. | 31.05.2016 | 01.08.2016 | geändert | OGS 2016, 39 |
 
 [^1]: GDB 410.13
 [^2]: SR 831.26
