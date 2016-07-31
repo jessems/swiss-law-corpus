@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/11/5"
 title: "Weisung zur Schulgesundheitspflege"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/5/versions/1765/show_as_json"
+version: "2016-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/5/versions/1919/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7612"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/11/5
 
 Weisung zur Schulgesundheitspflege
 
-Vom 26.06.2012 (Stand 01.08.2015)
+Vom 26.06.2012 (Stand 01.08.2016)
 
 (Erlassen vom Departement Finanzen und Gesundheit am 26. Juni 2012)
 
@@ -21,9 +21,10 @@ Vom 26.06.2012 (Stand 01.08.2015)
 
 <sup>1</sup> Bei allen Lernenden erfolgt: \*
 
-- a. \* die Untersuchung mit Schwergewicht auf Prüfung von Augen und Sehfähigkeit bei Eintritt des Kindes in die obligatorische Schulzeit (Kindergarten);
-- b. \* die Sechsjahres-Untersuchung sowie die Kontrolle des Impfstatus in der Unterstufe der Primarschule.
-- c. \* die Kontrolle des Impfstatus vor Austritt aus der obligatorischen Schulzeit.
+- a. \* die Untersuchung schwergewichtig auf der Prüfung von Augen und Gehör bei Eintritt des Kinds in die obligatorische Schulzeit (Kindergarten);
+- b. \* die Sechsjahres-Untersuchung sowie die Kontrolle des Impfstatus in der ersten Klasse der Primarschule;
+- c. \* die Kontrolle des Impfstatus insbesondere betreffend Humane Pappillomavirus und Hepatitis B in der sechsten Klasse der Primarschule;
+- d. \* die Kontrolle des Impfstatus und ein Beratungsgespräch vor Austritt aus der obligatorischen Schulzeit.
 
 ###### Art. 2 Impfungen
 
@@ -49,7 +50,13 @@ Vom 26.06.2012 (Stand 01.08.2015)
 
 ###### Art. 4 Tarifliste
 
-<sup>1</sup> Die schulärztliche Untersuchung wird mit 45 Franken, die Kontrolle des Impfstatus mit 10 Franken pro Lernende oder Lernenden entschädigt. \*
+<sup>1</sup> Die Vergütung der schulärztlichen Untersuchung gemäss Artikel 1 beträgt pro Lernende oder Lernenden: \*
+
+- a.–e. \* …
+- f. \* für die Untersuchung gemäss Buchstabe a:
+- g. \* für die Untersuchung gemäss Buchstabe b:
+- h. \* für die Untersuchung gemäss Buchstabe c:
+- i. \* für die Untersuchung gemäss Buchstabe d:
 
 <sup>2</sup> … \*
 
@@ -83,6 +90,15 @@ SBE XII/4 318
 | 05.05.2015 | 01.08.2015 | Art. 4 Abs. 2 | aufgehoben | SBE 2015 12 |
 | 05.05.2015 | 01.08.2015 | Art. 5 | aufgehoben | SBE 2015 12 |
 | 05.05.2015 | 01.08.2015 | Art. 6 | aufgehoben | SBE 2015 12 |
+| 20.12.2016 | 01.08.2016 | Art. 1 Abs. 1, a. | geändert | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 1 Abs. 1, b. | geändert | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 1 Abs. 1, c. | geändert | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 1 Abs. 1, d. | eingefügt | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 1 | geändert | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 1, f. | eingefügt | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 1, g. | eingefügt | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 1, h. | eingefügt | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 1, i. | eingefügt | SBE 2016 33 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -91,18 +107,27 @@ SBE XII/4 318
 | Erlass | 26.06.2012 | 01.08.2012 | Erstfassung | SBE XII/4 318 |
 | Art. 1 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 1 Abs. 1, a. | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 1 Abs. 1, a. | 20.12.2016 | 01.08.2016 | geändert | SBE 2016 33 |
 | Art. 1 Abs. 1, b. | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 1 Abs. 1, b. | 20.12.2016 | 01.08.2016 | geändert | SBE 2016 33 |
 | Art. 1 Abs. 1, c. | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 1 Abs. 1, c. | 20.12.2016 | 01.08.2016 | geändert | SBE 2016 33 |
+| Art. 1 Abs. 1, d. | 20.12.2016 | 01.08.2016 | eingefügt | SBE 2016 33 |
 | Art. 2 Abs. 1 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 2 Abs. 2 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 3 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 3 Abs. 5 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 4 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 4 Abs. 1 | 20.12.2016 | 01.08.2016 | geändert | SBE 2016 33 |
 | Art. 4 Abs. 1, a. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 4 Abs. 1, b. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 4 Abs. 1, c. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 4 Abs. 1, d. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 4 Abs. 1, e. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 4 Abs. 1, f. | 20.12.2016 | 01.08.2016 | eingefügt | SBE 2016 33 |
+| Art. 4 Abs. 1, g. | 20.12.2016 | 01.08.2016 | eingefügt | SBE 2016 33 |
+| Art. 4 Abs. 1, h. | 20.12.2016 | 01.08.2016 | eingefügt | SBE 2016 33 |
+| Art. 4 Abs. 1, i. | 20.12.2016 | 01.08.2016 | eingefügt | SBE 2016 33 |
 | Art. 4 Abs. 2 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 5 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 6 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
