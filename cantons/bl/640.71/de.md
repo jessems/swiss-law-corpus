@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.71"
 title: "Verordnung für die Sonderschulung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/7498/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/7499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2061"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Sonderschulung
-Vom 13. Mai 2003 (Stand 1. Januar 2013)
+Vom 13. Mai 2003 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -407,8 +407,66 @@ GS 34.1018
 
 640.71
 
-3 Anerkennung von Einrichtungen
-3.1 Innerkantonal
+3 Sonderschulen *
+3.1 Kantonale Sonderschulen *
+§ 17a * Unterstellung, Voraussetzungen, Zuständigkeit
+1
+Das zuständige Amt unterstellt kantonale Sonderschulen der Interkantonalen
+Vereinbarung vom 13. Dezember 2002 1) für soziale Einrichtungen (IVSE), sofern diese:
+a.
+Leistungen anbietet, die auf die Schulung und Förderung von Kindern,
+Schülerinnen und Schülern mit Behinderungen gemäss § 2 dieser Verordnung ausgerichtet sind;
+b.
+über ein Angebot und ein Schul- oder Therapieprogramm verfügen, die
+dem qualitativen und quantitativen Bedarf des Kantons Basel-Landschaft
+entsprechen;
+c.
+die Aufnahme von ausserkantonalen Kindern sowie Schülerinnen und
+Schülern vorsehen;
+d.
+die Bedingungen der IVSE erfüllen.
+2
+Es erteilt den Leistungsauftrag.
+3
+Über die Unterstellung und den Leistungsauftrag entscheidet:
+a.
+für Sonderschulen das Amt für Volksschulen;
+b.
+für stationäre Einrichtungen der Sonderschulung das Amt für Kind, Jugend und Behindertenangebote.
+4
+Das zuständige Amt überprüft die Einhaltung der Voraussetzungen und die
+Erfüllung des Leistungsauftrags regelmässig.
+§ 17b *
+
+Aufgaben, Schulbeteiligte, Leitung und Aufsicht sowie Disziplinarwesen
+1
+Soweit diese Verordnung keine speziellen Regelungen vorsieht, gelten für die
+kantonalen Sonderschulen sinngemäss die Bestimmungen der Kapitel 4 bis 7
+der Verordnung vom 13. Mai 20032) für die Sekundarschulen.
+2
+Das Schulprogramm enthält über die in § 28 der Verordnung für die Sekundarschule genannten Inhalte zusätzlich die Grundsätze der Förderplanung für
+jedes Kind, jede Schülerin und jeden Schüler bezüglich der individuellen Entwicklungs-, Lern- und Therapieziele sowie deren Erreichung und Überprüfung
+unter Einbezug der Erziehungsberechtigten.
+3
+Der Lehrerinnen- und Lehrerkonvent setzt sich in Abweichung von § 40 der
+Verordnung für die Sekundarschule aus allen an der Sonderschulung beteiligten Lehr- und Fachpersonen zusammen.
+4
+Die Kostenrechnung erfolgt gemäss den Vorgaben der IVSE.
+1) GS 35.0726, SGS 855.2
+2) GS 34.0968, SGS 642.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1018
+
+10
+5
+
+640.71
+
+Der Schulrat mit sieben Mitgliedern wird durch den Regierungsrat gewählt.
+
+3.1a Innerkantonale Sonderschulen in anderer Trägerschaft *
 § 18 *
 Anerkennung, Voraussetzung, Zuständigkeit
 1
@@ -425,8 +483,8 @@ die dem qualitativen und quantitativen Bedarf des Kantons Basel-Landschaft entsp
 d.
 deren Lehrpersonen und Personen, die spezielle pädagogische Massnahmen durchführen, die Qualifikationsvoraussetzungen gemäss den Zulassungs- und Diplomanerkennungsbestimmungen der Schweiz. Konferenz
 der kantonalen Erziehungsdirektoren EDK und gemäss kantonalen Bestimmungen für das Ausüben einer Tätigkeit an öffentlichen Schulen erfüllen;
-e.
-sie für jedes Kind, jede Schülerin und jeden Schüler in einer Förderplanung unter Einbezug der Erziehungsberechtigten individuelle Entwicklungs-, Lern- und Therapieziele festhalten und deren Erreichung überprüfen;
+e. * sie die Förderplanung für jedes Kind, jede Schülerin und jeden Schüler
+bezüglich der individuellen Entwicklungs-, Lern- und Therapieziele festhalten sowie deren Erreichung und Überprüfung unter Einbezug der Erziehungsberechtigten überprüfen;
 f.
 sie die Betriebsrechnung offen legen, eine Kostenrechnung führen und
 einen wirtschaftlichen Betrieb gewährleisten.
@@ -454,7 +512,7 @@ Das zuständige Amt überprüft die Einhaltung der Anerkennungsvoraussetzungen r
 
 GS 34.1018
 
-10
+11
 
 640.71
 
@@ -473,7 +531,7 @@ für Volksschulen;
 b.
 für stationäre Einrichtungen der Sonderschulung und für Fachzentren für
 die heilpädagogische Früherziehung das Amt für Kind, Jugend und Behindertenangebote.
-3.2 Ausserkantonal
+3.2 Ausserkantonale Sonderschulen *
 § 20
 Anerkennung aufgrund interkantonaler Vereinbarungen
 1
@@ -505,7 +563,7 @@ entsprechen;
 
 GS 34.1018
 
-11
+12
 
 640.71
 
@@ -513,8 +571,8 @@ d.
 
 deren Lehrpersonen und Personen, die spezielle pädagogische Massnahmen durchführen, die Qualifikationsvoraussetzungen gemäss den Zulassungs- und Diplomanerkennungsbestimmungen der Schweiz. Konferenz
 der kantonalen Erziehungsdirektoren EDK und gemäss kantonaler Bestimmungen für das Ausüben einer Tätigkeit an öffentlichen Schulen erfüllen;
-e.
-sie für jedes Kind, jede Schülerin und jeden Schüler in einer Förderplanung unter Einbezug der Erziehungsberechtigten individuelle Entwicklungs-, Lern- und Therapieziele festhalten und deren Erreichung auswerten;
+e. * sie die Förderplanung für jedes Kind, jede Schülerin und jeden Schüler
+bezüglich der individuellen Entwicklungs-, Lern- und Therapieziele festhalten sowie deren Erreichung und Überprüfung unter Einbezug der Erziehungsberechtigten überprüfen;
 f.
 sie die Betriebsrechnung offen legen, eine Kostenrechnung führen und
 einen wirtschaftlichen Betrieb gewährleisten.
@@ -552,7 +610,7 @@ Kanton;
 
 GS 34.1018
 
-12
+13
 
 640.71
 
@@ -568,15 +626,16 @@ es bewilligt beim Unterricht in stationären Einrichtungen und in der
 heilpädagogischen Früherziehung die Inanspruchnahme von Transporten, wenn damit Leistungen des Kantons verbunden sind;
 es beaufsichtigt die stationären Einrichtungen der Sonderschulung und
 die Fachzentren für die heilpädagogische Früherziehung;
-es überprüft die Einhaltung der Erlasse, die interne Qualitätssicherung sowie das Rechnungswesen der stationären Sonderschuleinrichtungen und
-der Fachzentren für heilpädagogische Früherziehung.
+es überprüft die Erfüllung der Leistungsaufträge sowie der Leistungsvereinbarungen regelmässig, insbesondere die Einhaltung der Erlasse, die
+interne Qualitätssicherung sowie das Rechnungswesen der stationären
+Sonderschuleinrichtungen und der Fachzentren für heilpädagogische Früherziehung.
 
 c.
 d.
 e.
 
 f.
-g.
+g. *
 
 § 23a * Amt für Volksschulen
 1
@@ -595,9 +654,17 @@ es bewilligt die Inanspruchnahme von Transporten zu Angeboten der integrativen S
 Sonderschulen, wenn damit Leistungen des Kantons verbunden sind;
 e.
 es beaufsichtigt die Sonderschulen;
-f.
-es überprüft die Einhaltung der Erlasse, die interne Qualitätssicherung sowie das Rechnungswesen der Sonderschulen und der Fachzentren für
-Psychomotoriktherapie.
+f. * es überprüft die Erfüllung der Leistungsaufträge sowie der Leistungsvereinbarungen regelmässig, insbesondere die Einhaltung der Erlasse, die
+interne Qualitätssicherung sowie das Rechnungswesen der Sonderschulen und der Fachzentren für Psychomotoriktherapie.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1018
+
+14
+
+640.71
+
 § 24
 Sonderschulleitungskonferenz
 1
@@ -605,16 +672,7 @@ Die Leitungen der Sonderschulen und Einrichtungen der Sonderschulung im
 Kanton sowie von regionalen Sonderschuleinrichtungen, mit welchen der
 Kanton eine Leistungsvereinbarung abgeschlossen hat, bilden die kantonale
 Sonderschulleitungskonferenz. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1018
-
-13
-
-640.71
-
 2
-
 Die Konferenz koordiniert Massnahmen zur Qualitätssicherung und nimmt
 Stellung zu aktuellen Fragen der Sonderschulung.
 3
@@ -651,7 +709,7 @@ GS 34.1018
 
 640.71
 
-14
+15
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1050,7 +1108,7 @@ GS 34.1018
 
 640.71
 
-15
+16
 Beschluss
 
 Inkraft seit
@@ -1381,13 +1439,130 @@ geändert
 
 wg. GS 37.1145
 
+14.06.2016
+
+01.08.2016
+
+Titel 3
+
+geändert
+
+GS 2016.018
+
+14.06.2016
+
+01.08.2016
+
+Titel 3.1
+
+geändert
+
+GS 2016.018
+
+14.06.2016
+
+01.08.2016
+
+§ 17a
+
+eingefügt
+
+GS 2016.018
+
+14.06.2016
+
+01.08.2016
+
+§ 17b
+
+eingefügt
+
+GS 2016.018
+
+14.06.2016
+
+01.08.2016
+
+Titel 3.1a
+
+eingefügt
+
+GS 2016.018
+
+14.06.2016
+
+01.08.2016
+
+§ 18 Abs. 1, lit. e.
+
+geändert
+
+GS 2016.018
+
+14.06.2016
+
+01.08.2016
+
+Titel 3.2
+
+geändert
+
+GS 2016.018
+
+14.06.2016
+
+01.08.2016
+
+§ 21 Abs. 1, lit. e.
+
+geändert
+
+GS 2016.018
+
+14.06.2016
+
+01.08.2016
+
+§ 23 Abs. 1, lit. g.
+
+geändert
+
+GS 2016.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1018
 
 640.71
 
-16
+17
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+14.06.2016
+
+01.08.2016
+
+§ 23a Abs. 1, lit. f.
+
+geändert
+
+GS 2016.018
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1018
+
+640.71
+
+18
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1786,7 +1961,7 @@ GS 34.1018
 
 640.71
 
-17
+19
 Element
 
 Beschluss
@@ -1937,6 +2112,56 @@ geändert
 
 GS 36.335
 
+Titel 3
+
+14.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.018
+
+Titel 3.1
+
+14.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.018
+
+§ 17a
+
+14.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.018
+
+§ 17b
+
+14.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.018
+
+Titel 3.1a
+
+14.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.018
+
 § 18
 
 23.10.2007
@@ -1956,6 +2181,16 @@ GS 36.335
 geändert
 
 GS 37.649
+
+§ 18 Abs. 1, lit. e.
+
+14.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.018
 
 § 18 Abs. 2
 
@@ -2007,6 +2242,16 @@ totalrevidiert
 
 GS 37.649
 
+Titel 3.2
+
+14.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.018
+
 § 21
 
 23.10.2007
@@ -2026,6 +2271,16 @@ GS 36.335
 geändert
 
 GS 37.649
+
+§ 21 Abs. 1, lit. e.
+
+14.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.018
 
 § 21 Abs. 2
 
@@ -2067,6 +2322,16 @@ totalrevidiert
 
 GS 37.649
 
+§ 23 Abs. 1, lit. g.
+
+14.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.018
+
 § 23a
 
 18.10.2011
@@ -2076,6 +2341,16 @@ GS 37.649
 eingefügt
 
 GS 37.649
+
+§ 23a Abs. 1, lit. f.
+
+14.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.018
 
 § 24 Abs. 1
 
@@ -2106,6 +2381,23 @@ GS 37.280
 totalrevidiert
 
 GS 37.280
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1018
+
+640.71
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 Titel VI.
 
