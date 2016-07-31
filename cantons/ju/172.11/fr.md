@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.11"
 title: "Loi d’organisation du Gouvernement et de l’administration cantonale"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47045/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/47046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8843"
 format: "pdf"
 ---
@@ -20,32 +20,32 @@ L'Assemblée constituante de la République et Canton du Jura,
 vu les articles 89 à 100 de la Constitution cantonale (CJU)1),
 arrête :
 
-TITRE PREMIER : Principes régissant l'activité gouvernementale et
-administrative
+TITRE PREMIER : Principes régissant l'activité gouvernementale
+et administrative
 Principes
 généraux
 
 Article premier Le Gouvernement et les services de l'administration
 cantonale exercent leurs activités conformément aux exigences de
-l'intérêt public, de la légalité, de l'opportunité, de la proportionnalité, de la
-subsidiarité, de l'égalité de traitement, de la bonne foi et des autres
+l'intérêt public, de la légalité, de l'opportunité, de la proportionnalité, de
+la subsidiarité, de l'égalité de traitement, de la bonne foi et des autres
 principes énoncés par le Code de procédure administrative2).
 
 Efficacité et
 économie
 
-Art. 2 1 Dans les limites de la Constitution et de la loi, le Gouvernement
-et les services de l'administration cantonale agissent de façon diligente
-et rationnelle.
-2 A cet effet, ils planifient leurs tâches, en fonction des objectifs et buts à
+1 Dans les limites de la Constitution et de la loi, le
+Art. 2
+Gouvernement et les services de l'administration cantonale agissent de
+façon diligente et rationnelle.
+2 A cet effet, ils planifient leurs tâches, en fonction des objectifs et buts
 
-atteindre. Ils sont tenus de coordonner leurs travaux et de collaborer
+à atteindre. Ils sont tenus de coordonner leurs travaux et de collaborer
 dans toute la mesure commandée par l'intérêt général. Ils évaluent
 régulièrement les résultats obtenus et procèdent aux améliorations
 nécessaires.
-3
+3 Ils respectent le cadre financier qui leur est assigné et restreignent
 
-Ils respectent le cadre financier qui leur est assigné et restreignent
 autant que possible leurs frais de fonctionnement.
 TITRE DEUXIEME : Le Gouvernement
 CHAPITRE PREMIER : Le Gouvernement : autorité collégiale
@@ -67,14 +67,14 @@ Gouvernement :
 a) planifier et coordonner les activités de l'Etat;
 b) prendre toutes les initiatives propres à assurer le développement du
 Canton;
-c) informer régulièrement la population sur ses projets et ses décisions,
-ainsi que sur les travaux importants de l'administration cantonale; ces
-renseignements sont donnés s'ils répondent à un intérêt général et si
-leur communication ne porte pas atteinte à des intérêts publics ou
-privés prépondérants;
-d) présenter au Parlement un programme de politique générale au début
-de chaque législature et, à la fin, un rapport sur la réalisation de ce
-programme;
+c) informer régulièrement la population sur ses projets et ses
+décisions, ainsi que sur les travaux importants de l'administration
+cantonale; ces renseignements sont donnés s'ils répondent à un
+intérêt général et si leur communication ne porte pas atteinte à des
+intérêts publics ou privés prépondérants;
+d) présenter au Parlement un programme de politique générale au
+début de chaque législature et, à la fin, un rapport sur la réalisation
+de ce programme;
 e) établir des plans financiers pluriannuels et les soumettre à
 l'approbation du Parlement;
 f) préparer et soumettre chaque année au Parlement le budget et les
@@ -91,25 +91,30 @@ l'administration
 cantonale
 
 Art. 5 1 Le Gouvernement veille à ce que l'activité de l'administration
-cantonale soit conforme aux principes énoncés aux articles 1 er et 2 de la
-présente loi.
-2 Il coordonne et surveille de façon constante et systématique l'activité de
+cantonale soit conforme aux principes énoncés aux articles 1 er et 2 de
+la présente loi.
+2 Il coordonne et surveille de façon constante et systématique l'activité
 
-l'administration cantonale et celle d'autres institutions ou personnes
+de l'administration cantonale et celle d'autres institutions ou personnes
 chargées de tâches administratives.
-3 Sous réserve des dispositions spéciales, en particulier de la législation
+3
 
-relative au personnel, il engage les employés de l’Etat ainsi que toute
-personne chargée d'une fonction publique cantonale.14)
+Sous réserve des dispositions spéciales, en particulier de la
+législation relative au personnel, il engage les employés de l’Etat ainsi
+que toute personne chargée d'une fonction publique cantonale.14)
 Participation à
 la procédure
 législative
 
 Art. 6 1 Le Gouvernement dirige la phase préliminaire de la procédure
 législative.
-2 Il peut présenter au Parlement tout projet de revision constitutionnelle,
+2
 
-de loi ou de décret (art. 90, al. 1, CJU).
+Il peut présenter au Parlement tout projet de
+constitutionnelle, de loi ou de décret (art. 90, al. 1, CJU).
+
+revision
+
 3
 
 Il répond, sous réserve des compétences du Parlement, aux
@@ -122,10 +127,11 @@ consultations des autorités fédérales (art. 92, al. 2, lettre n, CJU).
 Pouvoir
 réglementaire
 
-Art. 7 1 Sous réserve des compétences du Parlement, le Gouvernement
-édicte les ordonnances d'exécution du droit fédéral, des lois et des
-décrets cantonaux et le droit d'urgence, conformément aux articles 90 et
-91 de la Constitution.
+1 Sous réserve des compétences du Parlement, le
+Art. 7
+Gouvernement édicte les ordonnances d'exécution du droit fédéral, des
+lois et des décrets cantonaux et le droit d'urgence, conformément aux
+articles 90 et 91 de la Constitution.
 2
 
 Il édicte les ordonnances conformément aux délégations que lui
@@ -133,21 +139,22 @@ confère le législateur (art. 59 CJU).
 3
 
 Le Gouvernement peut, par voie d'ordonnance, déléguer en une
-matière déterminée son pouvoir réglementaire à un chef de département
-et au chancelier, lorsque la délégation porte sur des points secondaires
-ou de nature principalement technique et n'affecte pas un principe
-juridique fondamental.
+matière déterminée son pouvoir réglementaire à un chef de
+département et au chancelier, lorsque la délégation porte sur des
+points secondaires ou de nature principalement technique et n'affecte
+pas un principe juridique fondamental.
 4 Il est interdit aux chefs de département et au chancelier de déléguer à
 
 leur tour leur pouvoir réglementaire.
 Circulaires
 
 Art. 8 1 Le Gouvernement et, avec son approbation, les chefs de
-département peuvent édicter, sous forme de circulaires, des instructions
-relatives à l'interprétation et à l'application de la législation.
-2 Les circulaires sont édictées à l'usage interne de l'administration. Elles
+département peuvent édicter, sous forme de circulaires, des
+instructions relatives à l'interprétation et à l'application de la législation.
+2
 
-ne doivent créer aucune obligation ni droits nouveaux pour les
+Les circulaires sont édictées à l'usage interne de l'administration.
+Elles ne doivent créer aucune obligation ni droits nouveaux pour les
 particuliers. L'article 10, alinéa 1, lettre f, de la loi concernant les
 publications officielles3) est réservé.
 Juridiction
@@ -159,34 +166,24 @@ lui sont attribués par le Code de procédure administrative et par la loi.
 Actes
 d'administration
 
-1
+1 Le Gouvernement accomplit lui-même les actes
 Art. 10
-Le Gouvernement
 d'administration importants.
+2 L'importance des affaires doit être appréciée notamment en fonction
 
-accomplit
-
-lui-même
-
-les
-
-actes
-
-2 L'importance des affaires doit être appréciée notamment en fonction de
-
-leur portée économique, sociale, politique et de leurs conséquences pour
-les particuliers.
+de leur portée économique, sociale, politique et de leurs conséquences
+pour les particuliers.
 Délégation de
 compétences
 administratives
 
 Art. 1114)
 Sous réserve de l'article 10 de la présente loi, le
-Gouvernement peut, par voie d'ordonnance, déléguer aux départements,
-à la Chancellerie, à des services ou offices subordonnés et à certains
-employés de l’administration cantonale, la compétence de prendre des
-décisions et autres mesures administratives et celle de conclure des
-contrats.
+Gouvernement peut, par voie d'ordonnance, déléguer aux
+départements, à la Chancellerie d'Etat20), à des services ou offices
+subordonnés et à certains employés de l’administration cantonale, la
+compétence de prendre des décisions et autres mesures
+administratives et celle de conclure des contrats.
 
 3
 
@@ -195,8 +192,8 @@ contrats.
 Conflits de
 compétence
 
-Art. 12 Le Gouvernement statue en dernier ressort et à titre définitif sur
-les conflits de compétence entre autorités administratives (art. 30 et
+Art. 12 Le Gouvernement statue en dernier ressort et à titre définitif
+sur les conflits de compétence entre autorités administratives (art. 30 et
 suivants du Code de procédure administrative).
 
 Désignation de
@@ -204,9 +201,9 @@ commissions et
 d'experts
 
 Art. 13 Pour l'étude de problèmes importants ou complexes, et pour
-l'élaboration de projets, le Gouvernement peut instituer des commissions
-permanentes ou temporaires ou engager des experts. Il fixe l'objet et la
-durée de leur mandat.
+l'élaboration de projets, le Gouvernement peut instituer des
+commissions permanentes ou temporaires ou engager des experts. Il
+fixe l'objet et la durée de leur mandat.
 
 Délégations du
 Gouvernement
@@ -216,9 +213,9 @@ pour traiter certaines affaires.
 2 Les délégations sont formées de trois membres; leur mandat ne peut
 
 excéder la durée d'une législature; il peut être reconduit.
-3 Les délégations sont chargées de préparer des dossiers à l'intention du
+3 Les délégations sont chargées de préparer des dossiers à l'intention
 
-Gouvernement et de lui soumettre des propositions.
+du Gouvernement et de lui soumettre des propositions.
 4
 
 Elles peuvent être habilitées, exceptionnellement, à prendre des
@@ -235,8 +232,8 @@ Gouvernement
 Art. 16 Un décret du Parlement règle la procédure applicable aux
 délibérations du Gouvernement, notamment en ce qui concerne la
 convocation et la participation aux séances, le quorum, la majorité pour
-prendre une décision et la signature des actes. Les dispositions du Code
-de procédure administrative sont réservées.
+prendre une décision et la signature des actes. Les dispositions du
+Code de procédure administrative sont réservées.
 CHAPITRE II : Le président du Gouvernement
 
 Présidence
@@ -257,16 +254,11 @@ département et le chancelier;
 172.11
 c)
 
-il
-informe
-régulièrement
-ses
-collègues
-des
-affaires
+il informe régulièrement ses collègues des affaires
 gouvernementales en cours;
-d) il veille, en collaboration avec le chancelier, à ce que la population
-soit informée des travaux du Gouvernement et de l'administration;
+d) il veille, en collaboration avec le chancelier, à ce que la
+population soit informée des travaux du Gouvernement et de
+l'administration;
 e) il veille à ce que le Gouvernement exerce efficacement la
 surveillance de l'administration cantonale; il peut proposer à ce
 sujet les mesures qu'il estime opportunes;
@@ -275,36 +267,34 @@ il coordonne l'activité du Gouvernement avec les travaux du
 Parlement;
 g)14) il représente le Gouvernement dans le Canton et à l'extérieur de
 celui-ci; il peut être secondé dans cette tâche par les autres
-membres du Gouvernement, par le chancelier et des employés de
-l’administration cantonale.
+membres du Gouvernement, par le chancelier et des employés
+de l’administration cantonale.
 Décisions
 présidentielles
 
 Art. 19 1 Dans les cas d'urgence ou de nécessité, le président du
 Gouvernement peut ordonner des mesures provisionnelles.
-2
+2 S'il n'est pas possible de tenir une séance extraordinaire, il décide,
 
-S'il n'est pas possible de tenir une séance extraordinaire, il décide,
 sous réserve de ratification du Gouvernement.
 Suppléance du
 président
 
 Art. 20 En cas d'empêchement, le président est remplacé dans ses
-fonctions par le vice-président et, si celui-ci est également empêché, par
-le doyen d'âge du Gouvernement.
+fonctions par le vice-président et, si celui-ci est également empêché,
+par le doyen d'âge du Gouvernement.
 
 Election
 
-Art. 21 Le président et le vice-président du Gouvernement sont élus par
-le Parlement (art. 94 CJU) pour la durée d'un an. Ils ne sont pas
+Art. 21 Le président et le vice-président du Gouvernement sont élus
+par le Parlement (art. 94 CJU) pour la durée d'un an. Ils ne sont pas
 immédiatement rééligibles.11)
 TITRE TROISIEME : Les unités administratives
 CHAPITRE PREMIER : La Chancellerie d'Etat
 
 Statut
 
-Art. 22
-La Chancellerie d'Etat est directement subordonnée au
+Art. 22 La Chancellerie d'Etat est directement subordonnée au
 Gouvernement.
 
 Nomination du
@@ -315,9 +305,9 @@ Art. 23 Le chancelier est nommé par le Gouvernement.
 Direction
 
 Art. 24 1 Le chancelier dirige la Chancellerie d'Etat.
-2 Dans cette fonction, il accomplit les tâches énumérées à l'article 34 de
+2 Dans cette fonction, il accomplit les tâches énumérées à l'article 34
 
-la présente loi.
+de la présente loi.
 
 5
 
@@ -333,8 +323,8 @@ gouvernementale 2
 Le chancelier accomplit notamment les tâches suivantes
 
 a) il assiste le président du Gouvernement et les chefs de département
-dans la planification et la coordination des activités gouvernementales
-et départementales;
+dans la planification et la coordination des activités
+gouvernementales et départementales;
 b) il assiste le Gouvernement dans l'élaboration du programme de
 politique générale et du rapport sur la réalisation de ce programme,
 ainsi que dans l'établissement des rapports annuels de gestion;
@@ -351,62 +341,60 @@ instructions nécessaires à l'accomplissement de ses tâches. Il peut en
 outre être appelé par le Gouvernement à effectuer des contrôles dans
 l'administration et à le conseiller dans l'organisation de celle-ci.
 Art. 265)
-Art. 26a6) Le chancelier assure la coordination entre le Gouvernement et
-le Parlement.
+Art. 26a6) Le chancelier assure la coordination entre le Gouvernement
+et le Parlement.
 Suppléance
 
-Art. 26b15) En accord avec le Bureau du Parlement et le Gouvernement,
-le Chancelier d'Etat et le Secrétaire du Parlement organisent leur
-suppléance respective.
+Art. 26b15)
+En accord avec le Bureau du Parlement et le
+Gouvernement, le chancelier20) et le Secrétaire du Parlement
+organisent leur suppléance respective.
 
 Renvoi
 
-Art. 277) Pour le reste, les attributions de la Chancellerie sont réglées
-par voie de décret.
+Art. 277) Pour le reste, les attributions de la Chancellerie d'Etat20) sont
+réglées par voie de décret.
 Art. 285)
 
 6
 
 172.11
 
-CHAPITRE II : Les départements
+CHAPITRE II : Les départements et les services et offices
 subordonnés
 Organisation
-
-et
-
-les
-
-services
-
-et
-
-offices
 
 Art. 29 1 L'administration cantonale est divisée en cinq départements.
 2
 
-Les départements comprennent des services ou des offices fixes
-regroupés en bloc de base ainsi que des services ou des offices mobiles.
-Ils peuvent comprendre des délégués.16)
-3 Ces entités sont définies par voie de décret.16)
-4
+Les départements comprennent des services et des offices. Ils
+peuvent également comprendre des délégués.16)17)
+3 …18)
+4 Les
 
-Les services peuvent être subdivisés en sections et les offices en
+services peuvent être subdivisés en sections et les offices en
 bureaux.
 Répartition des
 départements
 
 Art. 30 1 Chaque membre du Gouvernement, y compris le président,
 dirige un département.
-2 Le
+2 Au début de chaque législature, le Gouvernement répartit, par voie
 
-Gouvernement répartit les départements et attribue les services
-mobiles au début de chaque législature,
-en tenant compte en
-priorité des impératifs d'une gestion efficace. Lors d'un renouvellement
-partiel, il peut être procédé, pour la même raison, à des mutations dans
-la répartition des départements telle que faite au début de la législature. 9)
+d'arrêté, les départements et attribue les services, les offices et les
+délégués entre les départements et la Chancellerie d'Etat en tenant
+compte en priorité des impératifs d'une gestion efficace. Pour le même
+motif, il peut être procédé à des mutations dans la répartition des
+départements, lors d'un renouvellement partiel du Gouvernement.9)17)
+2bis Le Gouvernement désigne, dans le même arrêté, le département
+
+chargé des relations avec les autorités judiciaires.19)
+2ter
+
+Lors de la répartition des départements, le Gouvernement peut
+déroger provisoirement dans une ordonnance à l'organisation arrêtée
+par voie de décret. Le cas échéant, il soumet à brève échéance un
+projet de modification du décret au Parlement.19)
 3
 
 A défaut d'entente, les membres du Gouvernement sont tenus
@@ -424,9 +412,14 @@ subordonnés
 Art. 31 1 Les départements et les services et offices subordonnés
 préparent les objets à liquider par l'instance supérieure et lui adressent
 des propositions.
-2 Ils exercent les pouvoirs de décision, de contrôle et de surveillance qui
 
-leur sont attribués par la législation ou qui leur sont délégués par le
+7
+
+172.11
+
+2 Ils exercent les pouvoirs de décision, de contrôle et de surveillance
+
+qui leur sont attribués par la législation ou qui leur sont délégués par le
 Gouvernement.
 Tâches
 attribuées par
@@ -434,16 +427,13 @@ décision du
 Gouvernement
 
 Art. 32 1 Sur décision du Gouvernement, les départements et la
-Chancellerie accomplissent les tâches de l'administration cantonale dont
-l'exécution n'est pas attribuée à une instance administrative déterminée.
+Chancellerie d'Etat20) accomplissent les tâches de l'administration
+cantonale dont l'exécution n'est pas attribuée à une instance
+administrative déterminée.
+2 Sont réservées les tâches administratives attribuées par la législation
 
-7
-
-172.11
-
-2 Sont réservées les tâches administratives attribuées par la législation à
-
-des particuliers ou à des institutions spéciales de droit public ou privé.
+à des particuliers ou à des institutions spéciales de droit public ou
+privé.
 Conflits de
 compétence au
 sein des
@@ -469,15 +459,16 @@ et d'office
 Art. 35 1 Les chefs de service et d'office sont les collaborateurs directs
 du chef de département.
 
-a) ils définissent périodiquement les objectifs à atteindre et les tâches à
-accomplir;
+a) ils définissent périodiquement les objectifs à atteindre et les tâches
+à accomplir;
 b) ils planifient les activités dont ils sont responsables et préparent leur
 budget;
-c) ils rendent les décisions et, le cas échéant, édictent les directives qui
-sont de leur compétence;
+c) ils rendent les décisions et, le cas échéant, édictent les directives
+qui sont de leur compétence;
 d) ils contrôlent et coordonnent les activités des services et offices qui
 leur sont subordonnés;
-e) ils informent l'administration des activités de leurs services et offices;
+e) ils informent l'administration des activités de leurs services et
+offices;
 f) ils exercent les compétences qui leur sont attribuées par la
 législation.
 
@@ -490,42 +481,44 @@ délibérations gouvernementales et dans ses relations avec d'autres
 organes administratifs et avec les particuliers;
 c) ils sont en principe responsables des affaires financières, juridiques,
 de secrétariat et de personnel du service ou de l'office.
-Conférence des
-chefs de service
-et d'office
-
-Art. 36 1 Au besoin, les chefs de service et d'office se réunissent sous la
-présidence du chancelier pour s'informer mutuellement et examiner les
-problèmes relatifs à leur collaboration et à leur coordination.
-2 La conférence peut faire des propositions aux chefs de département et
-
-au Gouvernement.
 
 8
 
 172.11
 
+Conférence des
+chefs de service
+et d'office
+
+Art. 36 1 Au besoin, les chefs de service et d'office se réunissent sous
+la présidence du chancelier pour s'informer mutuellement et examiner
+les problèmes relatifs à leur collaboration et à leur coordination.
+2 La conférence peut faire des propositions aux chefs de département
+
+et au Gouvernement.
 CHAPITRE III : Le pouvoir d'organisation administrative
 Le pouvoir
 d'organisation du
 Parlement
 
-Art. 379) 1 Dans les limites de la présente loi, le Parlement institue par
-décret les services, offices, sections et bureaux.
-2 Il arrête les blocs départementaux fixes et les services mobiles.
-3 Il définit les principales tâches des départements, de la Chancellerie et
+Art. 379)17) 1 Dans les limites de la présente loi, le Parlement institue,
+par voie de décret, les départements, services, offices, sections et
+bureaux. Il peut également créer des postes de délégués.
+2
 
-des services et offices qui leur sont subordonnés.
-4 Il peut aussi supprimer des unités administratives citées à l'alinéa 1.
+Il définit les principales tâches des services, offices, sections et
+bureaux.
+3 Il peut aussi supprimer des entités citées à l'alinéa 2.
 
 Le pouvoir
 d'organisation du
 Gouvernement et
 de l'administration
 
-Art. 38 1 Dans les limites de la présente loi et des décrets du Parlement,
-le Gouvernement précise au besoin l'organisation et les compétences
-des départements et des organes qui leur sont subordonnés.
+Art. 38 1 Dans les limites de la présente loi et des décrets du
+Parlement, le Gouvernement précise au besoin l'organisation et les
+compétences des départements et des organes qui leur sont
+subordonnés.
 2 Le Gouvernement, les chefs de département, le chancelier, les chefs
 
 de service et d'office peuvent édicter sous la forme de circulaires, des
@@ -544,14 +537,18 @@ Art. 38a12) 1 Lorsque, selon l'ancienne législation, la durée de fonction
 des membres de commissions ou groupes de travail cantonaux est de
 quatre ans, cette durée est portée à cinq ans, coïncidant avec la
 législature.
-2
+2 Lorsqu'une personne est nommée en cours de législature pour une
 
-Lorsqu'une personne est nommée en cours de législature pour une
 durée de quatre ans à une fonction au sens de l'alinéa 1, celle-ci se
 termine à la fin de la législature en cours.
 3 Le Gouvernement peut, par voie d'arrêté, déroger dans une situation
 
 particulière aux alinéas 1 et 2.
+
+9
+
+172.11
+
 Clause
 abrogatoire
 
@@ -562,10 +559,6 @@ Référendum
 
 Art. 40 La présente loi est soumise au peuple.
 
-9
-
-172.11
-
 Entrée en
 vigueur
 
@@ -573,8 +566,9 @@ Art. 41 Le Gouvernement fixe la date de l'entrée en vigueur10) de la
 présente loi.
 Delémont, le 26 octobre 1978
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
+AU NOM DE L'ASSEMBLEE
+CONSTITUANTE DE LA REPUBLIQUE ET
+CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
@@ -588,32 +582,40 @@ RSJU 170.51
 Abrogée par la section 1 de la loi du 11 septembre 1980, en vigueur depuis le 1 er
 janvier 1981
 5)
-Abrogé par le ch. ll, alinéa 1, de la loi du 13 décembre 2006, en vigueur depuis le 1er
-mars 2007
+Abrogé par le ch. II, alinéa 1, de la loi du 13 décembre 2006, en vigueur depuis le
+1er mars 2007
 6)
 Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1 er juillet
 1991
 7)
-Abrogé par la section 1 de la loi du 25 octobre 1990, en vigueur depuis le 15 janvier
-1991. Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1er
-juillet 1991
+Abrogé par la section 1 de la loi du 25 octobre 1990, en vigueur depuis le 15
+janvier 1991. Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur
+depuis le 1er juillet 1991
 8)
 Abrogé par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1 er juillet
 1991
 9)
-Nouvelle teneur selon la section 1 de la loi du 25 octobre 1990, en vigueur depuis le
-15 janvier 1991
+Nouvelle teneur selon la section 1 de la loi du 25 octobre 1990, en vigueur depuis
+le 15 janvier 1991
 10) 5 décembre 1978
 11) Nouvelle teneur selon le ch. IV de la loi du 1 er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre
 2010
 12) Introduit par le ch. IV de la loi du 1er septembre 2010 modifiant les actes législatifs
 liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
-13) Nouvelle teneur du titre selon le ch. IV de la loi du 1 er septembre 2010 modifiant les
-actes législatifs liés à la prolongation de la législature, en vigueur depuis le
+2)
+
+10
+
+172.11
+
+13)
+
+Nouvelle teneur du titre selon le ch. IV de la loi du 1 er septembre 2010 modifiant
+les actes législatifs liés à la prolongation de la législature, en vigueur depuis le
 1er décembre 2010
-14) Nouvelle teneur selon le ch. III de la loi du 1 er octobre 2014 portant modification des
-actes législatifs liés au changement de statut des magistrats, fonctionnaires,
+14) Nouvelle teneur selon le ch. III de la loi du 1er octobre 2014 portant modification
+des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
 employés de l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 15) Introduit par le ch. IV de la loi du 17 décembre 2014 modifiant les actes législatifs
 liés au rattachement du Secrétariat du Parlement à la Chancellerie d'Etat, en
@@ -621,6 +623,15 @@ vigueur depuis le 1er août 2015
 16) Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014 modifiant les actes
 législatifs liés à la création de postes de déléguée dans l'administration cantonale,
 en vigueur depuis le 1er janvier 2016
-2)
+17) Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er
+août 2016
+18) Abrogé le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er août 2016
+19) Introduit par le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1er août 2016
+20) Nouvelle dénomination selon le ch. II de la loi du 27 avril 2016, en vigueur depuis
+le 1er août 2016
 
-10
+11
+
+172.11
+
+12
