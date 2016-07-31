@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2015-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/2812/show_as_json"
+version: "2016-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/2857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schul- und Studiengelder sowie die Gebühren an kantonal
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2015)
+vom 03.03.2015 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -73,6 +73,7 @@ beschliesst:
   -  obligatorischer Instrumental- oder Gesangsunterricht
   -  freiwilliger Instrumental- oder Gesangsunterricht im Einzelunterricht (in begründeten Ausnahmefällen)
   -  freiwilliger Instrumental- oder Gesangsunterricht im Gruppenunterricht
+- c.<sup>bis</sup> \* Freiwilliger Sprachkurs Niveau B2
 - d. Gebühren für Diplomerweiterungsstudien:
   -  Studierende der Primar- oder der Sekundarstufe mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
   -  Den übrigen Studierenden der Primar- oder der Sekundarstufe wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
@@ -123,7 +124,7 @@ beschliesst:
 - a. Gebühr für die Aufnahmeprüfung
 - b. Gebühr für das gestalterische Aufnahmeverfahren in die Fachklasse Grafik, sofern im gleichen Zeitraum keine Gebühr gemäss § 6 Absatz 4b geleistet wurde
 
-<sup>2</sup> Es werden pro Schuljahr folgende Schulgelder erhoben:
+<sup>2</sup> Es werden pro Schuljahr sowie für einsemestrige Bildungsgänge folgende Schulgelder erhoben: \*
 
 - a. Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
 - b. Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
@@ -145,7 +146,7 @@ beschliesst:
 
 ###### § 5 Berufsbildungszentrum Natur und Ernährung
 
-<sup>1</sup> Schulgeld für den Lehrgang Allgemeinbildung für Erwachsene für ausserkantonale Lernende ohne kantonale Kostengutsprache: Fr. 2400.–.
+<sup>1</sup> … \*
 
 <sup>2</sup> Es werden pro Woche folgende Gebühren für Unterkunft und Verpflegung erhoben:
 
@@ -155,44 +156,48 @@ beschliesst:
 
 ###### § 6 Berufsfachschulen
 
-<sup>1</sup> Durch die Berufsfachschulen sind vom Lehrortskanton wie folgt Schulgelder zu erheben: Ansätze und Fälligkeit des Schulgeldes für den beruflichen Unterricht von Auszubildenden mit ausserkantonalem Lehrort richten sich nach der Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung); von Lehrortskantonen, die die Berufsfachschulvereinbarung nicht unterzeichnet haben, wird ein Beitrag erhoben, wie er von diesen selbst bzw. ihren Schulen in Rechnung gestellt wird, mindestens aber in der Höhe des Beitrags der Berufsfachschulvereinbarung.
+<sup>1</sup> Durch die Berufsfachschulen werden für die Berufsbildung folgende Schulgelder und Gebühren erhoben: \*
 
-<sup>2</sup> Durch die Berufsfachschulen sind von Lernenden ohne Lehrvertrag zu erheben:
+- a. \* Anmeldung und Repetition
+  -  Lernende mit einem Lehrvertrag
+  -  Lernende ohne Lehrvertrag
+- b. \* Schulbesuch
+  -  Lernende mit einem Lehrvertrag
+  -  Lernende ohne Lehrvertrag mit einer Zulassung zum Qualifikationsverfahren des Kantons Luzern
+  -  Lernende des Lehrgangs Allgemeinbildung für Erwachsene mit Wohnsitz im Kanton Luzern und einer Bewilligung der Dienststelle Berufs- und Weiterbildung
+  -  übrige Lernende: Betrag pro Semester- oder Jahreswochenlektion der anwendbaren Schulgeldvereinbarung, sofern der zuständige Kanton diese Kosten nicht übernimmt.
 
-- a. von Hospitantinnen und Hospitanten mit Ziel Abschluss Qualifikationsverfahren (Besuch einzelner Fächer, max. 5 Jahreswochenlektionen):
-  -  Anmeldegebühr
-  -  für Schulbesuch:
+<sup>2</sup> Durch die Berufsfachschulen werden für die Berufsmaturität folgende Schulgelder und Gebühren erhoben: \*
+
+- a. \* Vorbereitungskurse für die Aufnahmeprüfung: Die Gebühren werden je nach Dauer und Umfang von der Schulleitung im Rahmen von 100 bis 800 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
+  -  …
+  -  …
+  -  …
+  -  …
+- b. \* Aufnahmeprüfung
+  -  …
+  -  …
+  -  …
+  -  …
+- c. \* Anmeldung und Repetition
+  -  Lernende der lehrbegleitenden Bildungsangebote
+  -  Lernende der berufsbegleitenden und Vollzeitbildungsangebote
+- d. \* Schulbesuch
+  -  Lernende der lehrbegleitenden Bildungsangebote
+  -  Lernende der berufsbegleitenden und Vollzeitbildungsangebote
   -  Lernende mit Wohnsitz im Kanton Luzern
-  -  übrige Lernende: Beitrag pro Semester- oder Jahreswochenlektion gemäss anwendbaren Schulgeldvereinbarungen
-- b. von Repetentinnen und Repetenten (Besuch einzelner Fächer zwecks Repetition der Lehrabschlussprüfung oder der Berufsmatura-Abschlussprüfung):
-  -  Anmeldegebühr
-  -  für Schulbesuch:
-  -  Lernende mit ehemaligem Lehrort im Kanton Luzern (Repetition Qualifikationsverfahren im Kanton Luzern)
-  -  übrige Lernende: Beitrag pro Semester- oder Jahreswochenlektion gemäss anwendbaren Schulgeldvereinbarungen
+  -  übrige Lernende: Betrag pro Semester- oder Jahreswochenlektion der anwendbaren Schulgeldvereinbarung, sofern der zuständige Kanton diese Kosten nicht übernimmt.
 
-<sup>3</sup> Durch die Berufsfachschulen sind von Studierenden in Berufsmaturitätsangeboten für Berufsleute wie folgt Beiträge zu erheben: Die Beiträge für Studierende mit Wohnsitz ausserhalb des Kantons Luzern richten sich nach den anwendbaren Schulgeldvereinbarungen.
+<sup>3</sup> Für den beruflichen Unterricht für Lernende aus anderen Lehrorts- beziehungsweise Wohnsitzkantonen werden wie folgt Kantonsbeiträge erhoben: \*
 
-<sup>4</sup> Durch die Berufsfachschulen sind von Lernenden und Studierenden zu erheben:
+- a. \* Vereinbarungskantone: anwendbarer Betrag gemäss Berufsfachschulvereinbarung,
+- b. \* Kantone, welche der Berufsfachschulvereinbarung nicht beigetreten sind: Beitrag, wie er von diesen beziehungsweise ihren Schulen in Rechnung gestellt wird, mindestens aber in der Höhe des anwendbaren Betrags der Berufsfachschulvereinbarung.
 
-- a. Vorbereitungskurse für die Aufnahmeprüfung in Berufsmaturitätsangebote: Die Gebühren werden je nach Dauer und Umfang von der Schulleitung im Rahmen von 100 bis 800 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
-- b. Gebühr für die Aufnahmeprüfung in Berufsmaturitätsangebote
+<sup>4</sup> … \*
 
-<sup>5</sup> Es werden folgende Gebühren für die Nachholbildung erhoben:
+<sup>5</sup> … \*
 
-- a. Gebühr für Aufnahmeverfahren (gesamter Lehrgang mit Abschluss Fähigkeitszeugnis)
-- b. Besuch einzelner Fächer mit Ziel Abschluss Qualifikationsverfahren:
-  -  Lernende mit Wohnsitz im Kanton Luzern
-  -  übrige Lernende: Beitrag pro Semester- oder Jahreswochenlektion gemäss anwendbaren Schulgeldvereinbarungen
-
-<sup>6</sup> Es werden folgende Gebühren für Validierungsverfahren erhoben:
-
-- a. Phase 1 Information/Beratung
-- b. Phase 2 Bilanzierung
-- c. Phase 3 Beurteilung
-- d. Phase 4 Validierung
-  -  Ergänzende Bildung von Lernenden mit Wohnsitz im Kanton Luzern: unentgeltlich
-  -  Ergänzende Bildung der übrigen Lernenden: Beitrag pro Semester- oder Jahreswochenlektion gemäss anwendbaren Schulgeldvereinbarungen oder Empfehlungen Schweizerischer Berufsbildungsämterkonferenz
-- e. Phase 5 Zertifizierung
+<sup>6</sup> … \*
 
 ###### § 7 Sonderschulen
 
@@ -272,7 +277,7 @@ beschliesst:
 
 ###### § 16 Rechnungstellung
 
-<sup>1</sup> Die Schul- und Studiengelder sowie die Gebühren werden ab Beginn des Schul- oder Studienjahres beziehungsweise des Semesters fällig. Sie sind durch die Schulleitungen bis spätestens Ende Oktober beziehungsweise Ende Februar in Rechnung zu stellen; die Prüfungs- und Diplomgebühren sind dem Bildungs- und Kulturdepartement zu überweisen. Die Gebühr für ein Aufnahmeverfahren ist separat in Rechnung zu stellen und zu begleichen. Die Universität Luzern und die Pädagogische Hochschule Luzern erheben die Schul- und Studiengelder sowie die Gebühren auf eigene Rechnung.
+<sup>1</sup> Die Schul- und Studiengelder sowie die Gebühren werden ab Beginn des Schul- oder Studienjahres beziehungsweise des Semesters fällig. Sie sind durch die Schulleitungen bis spätestens Ende Oktober beziehungsweise Ende Februar in Rechnung zu stellen. Die Gebühr für ein Aufnahmeverfahren ist separat in Rechnung zu stellen. Die Universität Luzern und die Pädagogische Hochschule Luzern erheben die Schul- und Studiengelder sowie die Gebühren auf eigene Rechnung. \*
 
 ###### § 17 Abweisung bei nicht termingerechter Bezahlung
 
@@ -316,6 +321,32 @@ G 2015 94
 |---|---|---|---|---|
 | Erlass | 03.03.2015 | 01.07.2015 | Erstfassung | G 2015 94 |
 | § 2 Abs. 3, a.<sup>bis</sup> | 12.05.2015 | 01.08.2015 | eingefügt | G 2015 204 |
+| § 2 Abs. 3, c.<sup>bis</sup> | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
+| § 4 Abs. 2 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
+| § 5 Abs. 1 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 6 Abs. 1 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
+| § 6 Abs. 1, a. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
+| § 6 Abs. 1, b. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
+| § 6 Abs. 2 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
+| § 6 Abs. 2, a. | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
+| § 6 Abs. 2, a., 1. | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 6 Abs. 2, a., 2. | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 6 Abs. 2, a., 2.1. | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 6 Abs. 2, a., 2.2. | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 6 Abs. 2, b. | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
+| § 6 Abs. 2, b., 1. | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 6 Abs. 2, b., 2. | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 6 Abs. 2, b., 2.1. | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 6 Abs. 2, b., 2.2. | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 6 Abs. 2, c. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
+| § 6 Abs. 2, d. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
+| § 6 Abs. 3 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
+| § 6 Abs. 3, a. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
+| § 6 Abs. 3, b. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
+| § 6 Abs. 4 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 6 Abs. 5 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 6 Abs. 6 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 16 Abs. 1 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -323,6 +354,32 @@ G 2015 94
 |---|---|---|---|---|
 | 03.03.2015 | 01.07.2015 | Erlass | Erstfassung | G 2015 94 |
 | 12.05.2015 | 01.08.2015 | § 2 Abs. 3, a.<sup>bis</sup> | eingefügt | G 2015 204 |
+| 31.05.2016 | 01.08.2016 | § 2 Abs. 3, c.<sup>bis</sup> | eingefügt | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 4 Abs. 2 | geändert | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 5 Abs. 1 | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 1 | geändert | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 1, a. | eingefügt | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 1, b. | eingefügt | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2 | geändert | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, a. | geändert | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, a., 1. | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, a., 2. | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, a., 2.1. | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, a., 2.2. | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, b. | geändert | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, b., 1. | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, b., 2. | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, b., 2.1. | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, b., 2.2. | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, c. | eingefügt | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 2, d. | eingefügt | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 3 | geändert | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 3, a. | eingefügt | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 3, b. | eingefügt | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 4 | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 5 | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 6 Abs. 6 | aufgehoben | G 2016 90 |
+| 31.05.2016 | 01.08.2016 | § 16 Abs. 1 | geändert | G 2016 90 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 400a
