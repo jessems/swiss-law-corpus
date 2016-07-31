@@ -3,91 +3,58 @@ jurisdiction: "JU"
 number: "173.21"
 title: "Ordonnance concernant l'occupation de logements de fonction"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/49433/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/49434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9328"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-173.21
+Ordonnance concernant l'occupation de logements de fonction
 
-Ordonnance
-concernant l'occupation de logements de fonction
 du 26 octobre 2004
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 11 de la loi du 26 octobre 1978 sur le statut des magistrats,
-fonctionnaires et employés de la République et Canton du Jura1),
-vu l'article 13 du décret du 6 décembre 1978 concernant le traitement des
-magistrats, fonctionnaires et employés de la République et Canton du Jura 2),
+
+vu l'article 11 de la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires et employés de la République et Canton du Jura[^1],
+
+vu l'article 13 du décret du 6 décembre 1978 concernant le traitement des magistrats, fonctionnaires et employés de la République et Canton du Jura[^2],
+
 arrête :
 
-Champ
-d'application
+###### Article premier Champ d'application
 
-Article premier 1 La présente ordonnance s'applique aux personnes qui
-occupent un logement de fonction.
-2 Est considéré comme logement de fonction le logement qui entraîne pour
+<sup>1</sup> La présente ordonnance s'applique aux personnes qui occupent un logement de fonction.
 
-son occupant l'obligation d'accomplir certaines activités et de subir certains
-inconvénients liés à la nature même du logement ou à l'activité déployée dans
-le bâtiment.
-3 Le Gouvernement arrête la liste des logements de fonction.
+<sup>2</sup> Est considéré comme logement de fonction le logement qui entraîne pour son occupant l'obligation d'accomplir certaines activités et de subir certains inconvénients liés à la nature même du logement ou à l'activité déployée dans le bâtiment.
 
-Terminologie
+<sup>3</sup> Le Gouvernement arrête la liste des logements de fonction.
 
-Art. 2 Les termes désignant des personnes s'appliquent indifféremment aux
-femmes et aux hommes.
+###### Art. 2 Terminologie
 
-Principe général
+Les termes désignant des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 Dans la mesure du possible, la personne qui occupe un logement de
-fonction doit avoir un lien avec le bâtiment considéré, soit qu'elle y est
-employée à titre régulier, soit qu'elle y effectue des travaux de manière
-régulière.
+###### Art. 3 Principe général
 
-Loyer
+Dans la mesure du possible, la personne qui occupe un logement de fonction doit avoir un lien avec le bâtiment considéré, soit qu'elle y est employée à titre régulier, soit qu'elle y effectue des travaux de manière régulière.
 
-Art. 4 Le loyer est fixé par le Service des constructions et des domaines. Il
-doit correspondre aux loyers usuels de la localité, compte tenu cependant de
-ses spécificités.
+###### Art. 4 Loyer
 
-1
+Le loyer est fixé par le Service des constructions et des domaines. Il doit correspondre aux loyers usuels de la localité, compte tenu cependant de ses spécificités.
 
-173.21
+###### Art. 5[^3]
 
-Indemnité pour
-inconvénients
+###### Art. 6 Adaptation des contrats
 
-Art. 5 1 La personne qui occupe un logement de fonction touche une
-indemnité de 300 francs par mois, en contrepartie des activités qui lui
-incombent (ouverture et fermeture des portes, extinction des lumières, etc.) et
-des inconvénients subis.
-2
+Le Service des constructions et des domaines adapte les contrats en vigueur aux dispositions de la présente ordonnance.
 
-L'indemnité pour inconvénients est soumise aux cotisations sociales, à
-l’exclusion cependant de la prévoyance professionnelle.
-Adaptation des
-contrats
+###### Art. 7 Entrée en vigueur
 
-Art. 6 Le Service des constructions et des domaines adapte les contrats en
-vigueur aux dispositions de la présente ordonnance.
+La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-Entrée en
-vigueur
-
-Art. 7 La présente ordonnance entre en vigueur le 1 er janvier 2005.
 Delémont, le 26 octobre 2004
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Jean-François Roth
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Jean-François Roth Le chancelier : Sigismond Jacquod
 
-1)
-2)
-
-RSJU 173.11
-RSJU 173.411
-
-2
+[^1]: RSJU 173.11
+[^2]: RSJU 173.411
+[^3]: Abrogé par l'article 20 de l'ordonnance du 1er décembre 2015 relative aux indemnités versées aux employés de l'Etat pour inconvénients particuliers, en vigueur depuis le 1er août 2016 (RSJU 173.462)
