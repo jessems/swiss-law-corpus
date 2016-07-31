@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.412"
 title: "Verordnung über die Lehrpersonen der Hauswirtschaftskurse an Mittelschulen"
 lang: "de"
-version: "2011-03-01"
-source: "https://zh.odat.ch/cc/413.412-072.html"
+version: "2016-08-01"
+source: "https://zh.odat.ch/cc/413.412-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22699"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,7 +38,7 @@ Die Lehrpersonen
 
 ###### § 4 Unterrichtsverpflichtung
 
-<sup>1</sup> Die vollbeschäftigten Lehrpersonen sind verpflichtet, neun Kurse zu je drei Wochen pro Jahr zur erteilen.
+<sup>1</sup> Die vollbeschäftigten Lehrpersonen sind verpflichtet, zehn Kurse zu je drei Wochen pro Jahr zu erteilen.[^7]
 
 <sup>2</sup> Die Lektionenverpflichtung beträgt 26 Lektionen (Normallektionen) pro Woche.
 
@@ -54,3 +54,4 @@ Lehrpersonen werden unbefristet angestellt, wenn sie pro Schuljahr mindestens dr
 [^4]: LS 413.21.
 [^5]: LS 413.112.
 [^6]: Inkrafttreten: 22. August 2011.
+[^7]: Fassung gemäss RRB vom 17. Februar 2016 (OS 71, 174; ABl 2016-02-26). In Kraft seit 1. August 2016.
