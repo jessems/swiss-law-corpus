@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Ordinanza del 1° novembre 2006 sulle dogane (OD)"
 short: "OD"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20160101-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle dogane
 631.01
 
 (OD)
-del 1° novembre 2006 (Stato 1° gennaio 2016)
+del 1° novembre 2006 (Stato 1° agosto 2016)
 
 Il Consiglio federale svizzero,
 vista la legge del 18 marzo 20051 sulle dogane (LD);
@@ -146,7 +146,7 @@ da Stati che non concedono la reciprocità.
 2
 
 Nuova espr. giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4917). Di detta mod. è tenuto conto in tutto il presente testo.).
+(RU 2015 4917). Di detta mod. è tenuto conto in tutto il presente testo.
 
 631.01
 
@@ -1305,7 +1305,7 @@ merci, che erano previste per la distruzione.
 
 RS 910.1
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
 dal 1° gen. 2013.
 
 17
@@ -1696,7 +1696,6 @@ a.
 
 carne e preparazioni di carne, ad eccezione della
 selvaggina:
-
 1 kg
 
 b.
@@ -1725,13 +1724,11 @@ e.
 36
 
 tabacchi manufatti:
+250 pezzi, o
 1. sigarette/sigari
 2. altri tabacchi manufatti
-3. una scelta di questi prodotti in quantità proporzionale
-
-250 pezzi, o
 250 grammi, o
-
+3. una scelta di questi prodotti in quantità proporzionale
 Nuovo testo giusta il n. I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014
 (RU 2014 979).
 
@@ -1743,9 +1740,9 @@ f.
 
 Ordinamento generale delle dogane
 
-carburanti importati nei bidoni di scorta di un veicolo
-conformemente all’articolo 34 capoverso 2 dell’ordinanza
-del 20 novembre 199637 sull’imposizione degli oli minerali 25 l
+carburanti importati nei bidoni di scorta di un veicolo conformemente all’articolo 34 capoverso 2 dell’ordinanza del
+20 novembre 199637 sull’imposizione degli oli minerali
+25 l
 
 Art. 6638
 
@@ -5220,7 +5217,7 @@ Sorveglianza della fideiussione
 70
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
 
 631.01
 
@@ -5684,11 +5681,8 @@ b.
 senza il consenso del proprietario se il pegno doganale non viene venduto in
 occasione dell’incanto;
 
-c.
-
-per merci e cose il cui valore non supera 1000 franchi e il cui proprietario
+c.140 per merci e cose il cui valore non supera 5000 franchi e il cui proprietario
 non è conosciuto.
-
 2 Il consenso del proprietario è irrevocabile. Esso deve essere dato per scritto e non
 
 può essere vincolato a condizioni od oneri.
@@ -5700,7 +5694,7 @@ esse non pervengono per scritto, le relative informazioni vengono messe agli att
 dell’intero prezzo d’acquisto.
 5 L’AFD redige un verbale della vendita a trattativa privata.
 
-Art. 221b140
+Art. 221b141
 
 Impiego del ricavato
 (art. 82 cpv. 2 e 87 LD)
@@ -5731,7 +5725,9 @@ conosciuta.
 140
 
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2443).
+141 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
 
 77
 
@@ -5739,7 +5735,7 @@ Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2
 
 Ordinamento generale delle dogane
 
-Art. 221c141
+Art. 221c142
 
 Rinuncia alla realizzazione del pegno doganale
 (art. 87 LD)
@@ -5755,7 +5751,7 @@ b.
 
 il suo proprietario non è conosciuto.
 
-Art. 221d142
+Art. 221d143
 
 Incanto e vendita di titoli
 (art. 87 cpv. 3 e 5 LD)
@@ -5764,7 +5760,7 @@ Il DEFR disciplina la procedura dell’incanto di pegni doganali e della vendita
 titoli.
 
 Titolo 4: AFD
-Art. 221e143
+Art. 221e144
 
 Circondari doganali, regioni guardie di confine, nonché funzioni e
 gradi del Corpo delle guardie di confine
@@ -5789,20 +5785,15 @@ Messa al sicuro
 
 L’Amministrazione delle dogane mette al sicuro gli oggetti che scopre nell’ambito
 dei suoi controlli, se questi:
+a.
 
-141
 142
 143
+144
 
 78
 
-a.
-
 rappresentano un pericolo per la sicurezza delle persone o per l’ordine pubblico;
-
-b.
-
-hanno presumibilmente origine illegale; o
 
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
@@ -5814,27 +5805,15 @@ sull’organizzazione del Dipartimento federale delle finanze, in vigore dal 1°
 
 Dogane. O
 
+b.
+
+hanno presumibilmente origine illegale; o
+
 c.
 
 sono stati utilizzati per reati o si presume lo saranno.
 
-Art. 223a144
-
-Presa in consegna di mezzi di prova da parte dell’autorità
-competente
-(art. 104 cpv. 3 LD)
-
-Se l’autorità competente rifiuta di prendere in consegna oggetti, valori patrimoniali o
-altri mezzi di prova:
-a.
-
-nel caso previsto all’articolo 104 capoverso 1 LD si applica il diritto di
-pegno doganale (art. 82–84 LD);
-
-b.
-
-nel caso previsto all’articolo 104 capoverso 2 LD essi vengono distrutti.
-
+Art. 223a145
 Art. 224
 
 Intercettazione
@@ -5883,17 +5862,6 @@ luoghi pubblici. Sono ammesse eccezioni se incombe un pericolo.
 4 La perquisizione personale e la visita personale devono essere eseguite in maniera
 
 quanto possibile discreta.
-
-144
-
-Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-
-79
-
-631.01
-
-Ordinamento generale delle dogane
-
 Art. 226
 
 Controllo e accertamento dell’identità
@@ -5906,7 +5874,19 @@ o altri documenti riconosciuti.
 2 Essa può constatare i dati personali e l’identità della persona sulla base dell’im-
 
 magine del viso, del colore, degli occhi, della statura, del colore dei capelli, delle
-impronte delle due dita e di altre caratteristiche personali, se:145
+impronte delle due dita e di altre caratteristiche personali, se:146
+
+145
+
+Introdotto dal n. I dell’O del 27 giu. 2012 (RU 2012 3837). Abrogato dal n. I dell’O del
+3 giu. 2016, con effetto dal 1° ago. 2016 (RU 2016 2443).
+
+79
+
+631.01
+
+Ordinamento generale delle dogane
+
 a.
 
 una persona non può legittimare la propria identità conformemente al capoverso 1; o
@@ -5919,30 +5899,37 @@ i compiti attribuiti all’Amministrazione delle dogane lo richiedono.
 
 sistema automatico d’identificazione delle impronte digitali (AFIS) dell’Ufficio
 federale di polizia. Sono cancellate non appena l’identità è accertata, ma al più tardi
-due anni dopo il rilevamento segnaletico.146
+due anni dopo il rilevamento segnaletico.147
 3 Essa può accertare o completare i dati sull’identità di una persona mediante il
 
 rilievo di dati biometrici:
-a.147 nei casi previsti dall’articolo 103 capoverso 1 lettere a e b LD, mediante dati
-dattiloscopici; il trattamento dei dati è disciplinato dall’ordinanza del 6 dicembre 2013148 sul trattamento dei dati segnaletici di natura biometrica;
+a.148 nei casi previsti dall’articolo 103 capoverso 1 lettere a e b LD, mediante dati
+dattiloscopici; il trattamento dei dati è disciplinato dall’ordinanza del 6 dicembre 2013149 sul trattamento dei dati segnaletici di natura biometrica;
 b.
 
 nei casi previsti dall’articolo 103 capoverso 1 lettera a LD mediante:
 1. un profilo del DNA: il trattamento dei dati è disciplinato dalla legge del
-20 giugno 2003149 sui profili del DNA,
-150
-2. le immagini del viso: il trattamento è disciplinato dall’ordinanza del
-4 aprile 2007151 sul trattamento dei dati AFD.
+20 giugno 2003150 sui profili del DNA,
+2.151 le immagini del viso: il trattamento è disciplinato dall’ordinanza del
+4 aprile 2007152 sul trattamento dei dati AFD.
 
 4 Essa deve cancellare i dati rilevati non appena sono stati memorizzati nella corri-
 
-spondente banca dati conformemente al capoverso 3.152
+spondente banca dati conformemente al capoverso 3.153
 5 Se l’Amministrazione delle dogane rileva dati biometrici conformemente al capo-
 
 verso 3, senza essere un’autorità preposta all’accertamento, è tenuta a presentare le
 domande di cancellazione di questi dati, non appena ciò si renda necessario secondo
 i pertinenti disposti di natura non doganale.
-145
+Art. 227
+
+Armi e altri mezzi di autodifesa e coattivi
+(art. 106 cpv. 2 lett. a LD)
+
+1 Nell’uso dell’arma secondo l’articolo 106 LD o nell’impiego della coercizione di
+
+polizia, possono essere impiegate quali armi:
+
 146
 147
 148
@@ -5950,9 +5937,21 @@ i pertinenti disposti di natura non doganale.
 150
 151
 152
+153
 
 80
 
+a.
+
+manganelli e bastoni di difesa;
+
+b.
+
+sostanze irritanti;
+
+c.
+
+armi da fuoco;
 Nuovo testo giusta il n. 3 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici
 di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 Introdotto dal n. 3 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici
@@ -5971,27 +5970,7 @@ di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 
 Dogane. O
 
-Art. 227
-
-Armi e altri mezzi di autodifesa e coattivi
-(art. 106 cpv. 2 lett. a LD)
-
-1 Nell’uso dell’arma secondo l’articolo 106 LD o nell’impiego della coercizione di
-
-polizia, possono essere impiegate quali armi:
-a.
-
-manganelli e bastoni di difesa;
-
-b.
-
-sostanze irritanti;
-
-c.
-
-armi da fuoco;
-
-d.153 dispositivi inabilitanti non letali.
+d.154 dispositivi inabilitanti non letali.
 2 Quali mezzi di autodifesa e coattivi possono essere impiegati segnatamente:
 
 a.
@@ -6018,7 +5997,7 @@ cani di servizio.
 2bis Le guardie di sicurezza adottano i provvedimenti necessari quando è minacciata
 la sicurezza dei passeggeri, dell’equipaggio o dell’aeromobile. Possono ricorrere alla
 coercizione e a misure di polizia conformemente alla legge federale del 20 marzo
-2008154 sulla coercizione e alle sue disposizioni esecutive.155
+2008155 sulla coercizione e alle sue disposizioni esecutive.156
 
 Art. 228
 
@@ -6028,7 +6007,7 @@ delle guardie di confine
 
 Il seguente personale dell’AFD al di fuori del Corpo delle guardie di confine può
 impiegare armi e altri mezzi di autodifesa e coattivi:
-a.156 il personale della Sezione antifrode doganale delle direzioni di circondario;
+a.157 il personale della Sezione antifrode doganale delle direzioni di circondario;
 b.
 
 il personale impiegato nel traffico turistico;
@@ -6037,22 +6016,6 @@ c.
 
 il personale delle squadre mobili per controlli nel territorio doganale o a
 domicilio.
-
-153
-
-Introdotta dal n. 2 dell’all. all’O del 12 nov. 2008 concernente i poteri di polizia
-dell’esercito, in vigore dal 1° gen. 2009 (RU 2008 5475).
-154 RS 364
-155 Introdotto dal n. 2 dell’all. all’O del 12 nov. 2008 concernente i poteri di polizia
-dell’esercito, in vigore dal 1° gen. 2009 (RU 2008 5475).
-156 Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012
-(RU 2012 3837).
-
-81
-
-631.01
-
-Ordinamento generale delle dogane
 
 Art. 229
 
@@ -6073,6 +6036,22 @@ l’impiego deve rendersi necessario per lo scopo previsto e non dev’essere
 sproporzionato.
 
 2 Trattamenti crudeli, umilianti od offensivi sono vietati.
+
+154
+
+Introdotta dal n. 2 dell’all. all’O del 12 nov. 2008 concernente i poteri di polizia
+dell’esercito, in vigore dal 1° gen. 2009 (RU 2008 5475).
+155 RS 364
+156 Introdotto dal n. 2 dell’all. all’O del 12 nov. 2008 concernente i poteri di polizia
+dell’esercito, in vigore dal 1° gen. 2009 (RU 2008 5475).
+157 Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012
+(RU 2012 3837).
+
+81
+
+631.01
+
+Ordinamento generale delle dogane
 
 Art. 230
 
@@ -6137,15 +6116,9 @@ Condizioni per l’uso di armi da fuoco
 sensi dell’articolo 106 capoverso 1 lettera c LD, segnatamente:
 a.
 
-82
-
 quando persone che hanno commesso una grave infrazione o che sono
 sospettati di averla commessa, tentano di sottrarsi con la fuga al fermo o a un
 arresto già eseguito;
-
-631.01
-
-Dogane. O
 
 b.
 
@@ -6164,6 +6137,12 @@ essere esploso un colpo d’avvertimento senza preavvertimento solo se le
 circostanze rendono impossibile l’effetto di un avvertimento (art. 229 cpv. 1 lett. a).
 
 3 Per ogni impiego di armi da fuoco occorre fare rapporto all’autorità competente.
+
+82
+
+631.01
+
+Dogane. O
 
 Art. 233
 
@@ -6209,22 +6188,12 @@ Formazione professionale superiore
 1 La Direzione generale delle dogane è considerata per la formazione professionale
 
 superiore del personale dell’AFD quale organizzazione del mondo del lavoro ai
-sensi dell’articolo 28 capoverso 2 della legge del 13 dicembre 2002157 sulla formazione professionale.
+sensi dell’articolo 28 capoverso 2 della legge del 13 dicembre 2002158 sulla formazione professionale.
 2 Essa è competente per l’emanazione di corrispondenti disposizioni e disciplina,
 
 segnatamente per quanto riguarda gli esami federali di professione e gli esami professionali federali superiori per il personale dell’AFD, le condizioni d’ammissione, i
 contenuti, le procedure di qualifica, gli attestati e i titoli.
-
-157
-
-RS 412.10
-
-83
-
-631.01
 Art. 236
-
-Ordinamento generale delle dogane
 
 Divieto di fotografare e di filmare
 art. 127 cpv. 2 e 130 LD)
@@ -6232,6 +6201,16 @@ art. 127 cpv. 2 e 130 LD)
 Fotografare o filmare il personale dell’AFD durante l’esercizio della sua attività è
 vietato senza autorizzazione. Il mancato rispetto di questo divieto rappresenta
 un’inosservanza di prescrizioni d’ordine di cui all’articolo 127 capoverso 2 LD.
+
+158
+
+RS 412.10
+
+83
+
+631.01
+
+Ordinamento generale delle dogane
 
 Titolo 5: Disposizioni penali
 Art. 237
@@ -6250,7 +6229,7 @@ Decisione circa l’obbligo di pagamento
 
 (art. 90 LD) e oggetto di un’infrazione non sono già stati determinati in occasione di
 un’imposizione doganale, è deciso l’obbligo di pagamento secondo gli articoli 12
-capoversi 1 e 2 e 63 della legge federale del 22 marzo 1974158 sul diritto penale
+capoversi 1 e 2 e 63 della legge federale del 22 marzo 1974159 sul diritto penale
 amministrativo (DPA).
 2 La decisione circa l’obbligo di pagamento è intimata di regola all’imputato con-
 
@@ -6262,7 +6241,7 @@ Decisione di constatazione
 
 1 Se l’imputato non è stato dichiarato soggetto all’obbligo di pagamento conforme-
 
-mente all’articolo 12 capoversi 1 e 2 DPA159 o, in caso di semplice infrazione dei
+mente all’articolo 12 capoversi 1 e 2 DPA160 o, in caso di semplice infrazione dei
 divieti o di semplice inosservanza di prescrizioni d’ordine, non riconosce la classificazione tariffale, la quantità o il valore indicati nel processo verbale finale, egli può
 chiedere entro il termine determinante ai sensi dell’articolo 61 capoverso 3 DPA una
 decisione di constatazione.
@@ -6277,25 +6256,28 @@ Scoperta dell’infrazione dei divieti dopo l’imposizione doganale
 
 Se l’infrazione dei divieti è scoperta dopo l’imposizione doganale della merce e
 quest’ultima è ritirata o distrutta in seguito a un ordine delle autorità, i tributi doganali già pagati sono restituiti.
-158
-159
-
-84
-
-RS 313.0
-RS 313.0
-
-631.01
-
-Dogane. O
-
-Art. 240a160
+Art. 240a161
 
 Inosservanza di prescrizioni d’ordine
 (art. 127 cpv. 1 lett. a LD)
 
 Sempre che non sia adempiuta la fattispecie legale di un’infrazione doganale, è
 punito ai sensi dell’articolo 127 capoverso 1 lettera a LD chiunque:
+
+159
+160
+161
+
+84
+
+RS 313.0
+RS 313.0
+Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+
+631.01
+
+Dogane. O
+
 a.
 
 omette di dichiarare o dichiara in modo errato merci in franchigia di dazio
@@ -6322,7 +6304,7 @@ doganale autorizzata per tale corsa dall’AFD;
 e.
 
 non osserva le prescrizioni di cui agli articoli 5–12 dell’ordinanza del
-12 ottobre 2011161 sulla statistica del commercio esterno;
+12 ottobre 2011162 sulla statistica del commercio esterno;
 
 f.
 
@@ -6350,24 +6332,33 @@ Titolo 6: Disposizioni finali
 Art. 241
 
 Modifica di allegati e appendici di trattati internazionali
-(art. 48a cpv. 1 LOGA162)
+(art. 48a cpv. 1 LOGA163)
 
 Il DEFR è autorizzato ad approvare le modifiche di allegati e appendici dei seguenti
 trattati internazionali:
 1.
 
-Convenzione internazionale del 21 ottobre 1982163 sull’armonizzazione dei
+Convenzione internazionale del 21 ottobre 1982164 sull’armonizzazione dei
 controlli delle merci alle frontiere;
 
-160
-161
-162
+2.
 
-Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+Convenzione internazionale del 18 maggio 1973165 per la semplificazione e
+l’armonizzazione dei sistemi doganali;
+
+3.
+
+Convenzione del 26 giugno 1990166 relativa all’ammissione temporanea;
+
+162
+163
+
 RS 632.14
 L del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione
 (RS 172.010).
-163 RS 0.631.122
+164 RS 0.631.122
+165 RS 0.631.20
+166 RS 0.631.24
 
 85
 
@@ -6375,56 +6366,44 @@ L del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione
 
 Ordinamento generale delle dogane
 
-2.
-
-Convenzione internazionale del 18 maggio 1973164 per la semplificazione e
-l’armonizzazione dei sistemi doganali;
-
-3.
-
-Convenzione del 26 giugno 1990165 relativa all’ammissione temporanea;
-
 4.
 
-Convenzione doganale del 6 dicembre 1961166 concernente libretti A.T.A.
+Convenzione doganale del 6 dicembre 1961167 concernente libretti A.T.A.
 per l’ammissione temporanea delle merci;
 
 5.
 
-Convenzione doganale del 2 dicembre 1972167 concernente i contenitori;
+Convenzione doganale del 2 dicembre 1972168 concernente i contenitori;
 
 6.
 
-Convenzione doganale del 4 giugno 1954168 concernente l’importazione
+Convenzione doganale del 4 giugno 1954169 concernente l’importazione
 temporanea dei veicoli stradali privati;
 
 7.
 
-Convenzione doganale del 18 maggio 1956169 concernente l’importazione
+Convenzione doganale del 18 maggio 1956170 concernente l’importazione
 temporanea, per uso privato, di imbarcazioni da diporto e di aeromobili;
 
 8.
 
-Convenzione doganale del 14 novembre 1975170 concernente il trasporto
+Convenzione doganale del 14 novembre 1975171 concernente il trasporto
 internazionale di merci con libretti TIR;
 
 9.
 
-Convenzione doganale del 18 maggio 1956171 concernente l’importazione
+Convenzione doganale del 18 maggio 1956172 concernente l’importazione
 temporanea di veicoli stradali commerciali;
 
-10. Protocollo d’emendamento del 26 giugno 1999172 della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l’armonizzazione dei
+10. Protocollo d’emendamento del 26 giugno 1999173 della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l’armonizzazione dei
 sistemi doganali.
 Art. 242
 
 Approvazione di convenzioni su uffici a controlli nazionali abbinati
-(art. 48a cpv. 1 LOGA173)
+(art. 48a cpv. 1 LOGA174)
 
 Il DEFR è autorizzato ad approvare convenzioni riguardanti uffici a controlli nazionali abbinati conformemente ai seguenti accordi internazionali:
 
-164
-165
-166
 167
 168
 169
@@ -6435,29 +6414,34 @@ Il DEFR è autorizzato ad approvare convenzioni riguardanti uffici a controlli n
 174
 175
 176
+177
+178
 
 86
 
 1.
 
-Convenzione del 1° giugno 1961174 tra la Confederazione Svizzera e la
+Convenzione del 1° giugno 1961175 tra la Confederazione Svizzera e la
 Repubblica federale di Germania relativa agli uffici a controlli nazionali
 abbinati e al controllo in corso di viaggio;
 
 2.
 
-Convenzione del 2 settembre 1963175 tra la Confederazione Svizzera e la
+Convenzione del 2 settembre 1963176 tra la Confederazione Svizzera e la
 Repubblica d’Austria relativa agli uffici a controlli nazionali abbinati e al
 controllo in corso di viaggio;
 
 3.
 
-Convenzione del 28 settembre 1960176 tra la Confederazione Svizzera e la
+Convenzione del 28 settembre 1960177 tra la Confederazione Svizzera e la
 Francia concernente gli uffici a controlli nazionali abbinati e i controlli in
 corso di viaggio;
 
-RS 0.631.20
-RS 0.631.24
+4.
+
+Convenzione dell’11 marzo 1961178 tra la Confederazione Svizzera e la
+Repubblica Italiana relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio.
+
 RS 0.631.244.57
 RS 0.631.250.112
 RS 0.631.251.4
@@ -6469,17 +6453,13 @@ RS 172.010
 RS 0.631.252.913.690
 RS 0.631.252.916.320
 RS 0.631.252.934.95
+RS 0.631.252.945.460
 
 631.01
 
 Dogane. O
 
-4.
-
-Convenzione dell’11 marzo 1961177 tra la Confederazione Svizzera e la
-Repubblica Italiana relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio.
-
-Art. 242a178
+Art. 242a179
 
 Disposizioni d’esecuzione
 (art. 130 LD)
@@ -6510,30 +6490,31 @@ prodotti agricoli e prodotti di base
 
 s’intendono prodotti valorizzabili della produzione vegetale e della detenzione di
 animali da reddito nel territorio doganale ai sensi dell’articolo 3 capoverso 1 lettera a
-della legge del 29 aprile 1998179 sull’agricoltura.
+della legge del 29 aprile 1998180 sull’agricoltura.
 2 La Direzione generale delle dogane presenta, per parere, una domanda per il rila-
 
 scio di un’autorizzazione alle organizzazioni e agli uffici federali interessati, se ciò è
 necessario per valutare le condizioni conformemente all’articolo 132 capoverso 7
 LD o all’articolo 46 capoverso 2 della presente ordinanza.
-Art. 246180
+Art. 246181
 
 Disposizione transitoria per la Posta Svizzera e i concessionari
 concernente la modifica del 27 giugno 2012
 
 Gli invii della postalettere e i pacchi che sono trasportati dalla Posta Svizzera nel
-quadro del servizio universale (art. 3 e 4 della legge del 30 apr. 1997181 sulle poste)
-177
-178
+quadro del servizio universale (art. 3 e 4 della legge del 30 apr. 1997182 sulle poste)
+o da operatori privati nell’ambito della loro concessione possono essere dichiarati in
+base al diritto previgente fino al 30 giugno 2013.
+
 179
 180
+181
 
-RS 0.631.252.945.460
 Introdotto dal n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
 RS 910.1
 Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012
 (RU 2012 3837).
-181 [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645.
+182 [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645.
 RU 2012 4993 all. n. I]. Vedi ora la LF del 17 dic. 2010 (RS 783.0).
 
 87
@@ -6542,9 +6523,7 @@ RU 2012 4993 all. n. I]. Vedi ora la LF del 17 dic. 2010 (RS 783.0).
 
 Ordinamento generale delle dogane
 
-o da operatori privati nell’ambito della loro concessione possono essere dichiarati in
-base al diritto previgente fino al 30 giugno 2013.
-Art. 246a182
+Art. 246a183
 
 Disposizioni transitorie della modifica del 18 novembre 2015
 
@@ -6584,10 +6563,10 @@ Art. 247
 Entrata in vigore
 
 La presente ordinanza entra in vigore simultaneamente alla legge del 18 marzo
-2005183 sulle dogane.
+2005184 sulle dogane.
 
-182
 183
+184
 
 88
 
@@ -6675,18 +6654,18 @@ rispettive munizioni
 Dogane. O
 
 631.01
-Allegato 2184
+Allegato 2185
 (art. 182 cpv. 2)
 
 Merci sensibili
 Per merci sensibili s’intendono:
 
-184
-
 185
+
 186
 187
 188
+189
 
 1.
 
@@ -6695,22 +6674,22 @@ Per merci sensibili s’intendono:
 2.
 
 animali e piante, parti di tali animali o piante, nonché loro derivati ai sensi
-dell’articolo 1 dell’ordinanza del 4 settembre 2013185 sulla circolazione delle
+dell’articolo 1 dell’ordinanza del 4 settembre 2013186 sulla circolazione delle
 specie di fauna e di flora protette;
 
 3.
 
 materiale bellico conformemente all’articolo 5 della legge federale del
-13 dicembre 1996186 sul materiale bellico;
+13 dicembre 1996187 sul materiale bellico;
 
 4.
 
 armi, accessori di armi e munizione conformemente all’articolo 4 della legge
-del 20 giugno 1997187 sulle armi;
+del 20 giugno 1997188 sulle armi;
 
 5.
 
-le seguenti merci conformemente alla legge del 9 ottobre 1986188 sulla tariffa delle dogane:
+le seguenti merci conformemente alla legge del 9 ottobre 1986189 sulla tariffa delle dogane:
 – bevande alcoliche delle voci di tariffa 2204–2208,
 – tabacchi manufatti delle voci di tariffa 2402 e 2403,
 – biglietti di banca e titoli della voce di tariffa 4907,
@@ -6749,29 +6728,28 @@ Ordinamento generale delle dogane
 7.
 
 materiali nucleari e scorie radioattive conformemente all’articolo 3 lettere h
-e i della legge federale del 21 marzo 2003189 sull’energia nucleare;
+e i della legge federale del 21 marzo 2003190 sull’energia nucleare;
 
 8.
 
-stupefacenti conformemente all’articolo 1 della legge del 3 ottobre 1951190
+stupefacenti conformemente all’articolo 1 della legge del 3 ottobre 1951191
 sugli stupefacenti;
 
 9.
 
-precursori e altre sostanze chimiche conformemente agli articoli 1 e 2 dell’ordinanza Swissmedic dell’8 novembre 1996191 sui precursori;
+precursori e altre sostanze chimiche conformemente agli articoli 1 e 2 dell’ordinanza Swissmedic dell’8 novembre 1996192 sui precursori;
 
 10. medicamenti conformemente all’articolo 4 capoverso 1 lettera a della legge
-del 15 dicembre 2000192 sugli agenti terapeutici;
+del 15 dicembre 2000193 sugli agenti terapeutici;
 11. materie esplosive, mezzi d’innesco, pezzi pirotecnici e polvere da fuoco conformemente agli articoli 5, 6, 7 e 7a della legge federale del 25 marzo
-1977193 sugli esplosivi;
-12. beni conformemente all’articolo 3 dell’ordinanza del 25 giugno 1997194 sul
+1977194 sugli esplosivi;
+12. beni conformemente all’articolo 3 dell’ordinanza del 25 giugno 1997195 sul
 controllo dei beni a duplice impiego;
-13. merci per le quali il Consiglio federale ha emanato misure coercitive conformemente all’articolo 184 capoverso 3 della Costituzione federale195 e
-all’articolo 2 della legge del 22 marzo 2002196 sugli embarghi;
+13. merci per le quali il Consiglio federale ha emanato misure coercitive conformemente all’articolo 184 capoverso 3 della Costituzione federale196 e
+all’articolo 2 della legge del 22 marzo 2002197 sugli embarghi;
 14. beni culturali conformemente all’articolo 2 capoverso 1 della legge del
-20 giugno 2003197 sul trasferimento dei beni culturali.
+20 giugno 2003198 sul trasferimento dei beni culturali.
 
-189
 190
 191
 192
@@ -6780,6 +6758,7 @@ all’articolo 2 della legge del 22 marzo 2002196 sugli embarghi;
 195
 196
 197
+198
 
 92
 
@@ -6805,51 +6784,50 @@ Diritto previgente: abrogazione
 I seguenti atti sono abrogati:
 1.
 
-Ordinanza del 10 luglio 1926198 della legge sulle dogane
+Ordinanza del 10 luglio 1926199 della legge sulle dogane
 
 2.
 
-Ordinanza del 3 febbraio 1999199 concernente lo sdoganamento con trasmissione elettronica di dati
+Ordinanza del 3 febbraio 1999200 concernente lo sdoganamento con trasmissione elettronica di dati
 
 3.
 
-Decreti del Consiglio federale del 29 aprile 1892200, del 15 giugno 1892201 e
-del 3 marzo 1911202 concernenti l’esclusione di Samnaun e di Sampuoir dalla linea doganale
+Decreti del Consiglio federale del 29 aprile 1892201, del 15 giugno 1892202 e
+del 3 marzo 1911203 concernenti l’esclusione di Samnaun e di Sampuoir dalla linea doganale
 
 4.
 
-Decreto del Consiglio federale del 21 luglio 1942203 che delega al Dipartimento federale delle finanze e delle dogane il diritto di istituire per certe
+Decreto del Consiglio federale del 21 luglio 1942204 che delega al Dipartimento federale delle finanze e delle dogane il diritto di istituire per certe
 merci dei dazi differenziali
 
 5.
 
-Ordinanza del 13 gennaio 1993204 concernente la procedura doganale applicabile agli speditori e ai destinatari autorizzati
+Ordinanza del 13 gennaio 1993205 concernente la procedura doganale applicabile agli speditori e ai destinatari autorizzati
 
 6.
 
-Ordinanza del 17 maggio 1995205 concernente la procedura doganale applicabile ai depositi doganali aperti
+Ordinanza del 17 maggio 1995206 concernente la procedura doganale applicabile ai depositi doganali aperti
 
 7.
 
-Ordinanza del 30 gennaio 2002206 concernente le agevolazioni tributarie nel
+Ordinanza del 30 gennaio 2002207 concernente le agevolazioni tributarie nel
 traffico viaggiatori
 
 8.
 
-Ordinanza del 19 luglio 1960207 concernente lo sdoganamento intermedio di
+Ordinanza del 19 luglio 1960208 concernente lo sdoganamento intermedio di
 veicoli stradali
 
 9.
 
-Ordinanza del 6 dicembre 1926208 sullo sdoganamento degli invii per ferrovia
+Ordinanza del 6 dicembre 1926209 sullo sdoganamento degli invii per ferrovia
 
-10. Ordinanza del 1° novembre 1940209 sul trattamento doganale degli invii per
+10. Ordinanza del 1° novembre 1940210 sul trattamento doganale degli invii per
 via d’acqua
-11. Ordinanza doganale del 7 luglio 1950210 sulla navigazione aerea
-
-198
+11. Ordinanza doganale del 7 luglio 1950211 sulla navigazione aerea
 
 199
+
 200
 201
 202
@@ -6861,6 +6839,7 @@ via d’acqua
 208
 209
 210
+211
 
 [CS 6 523; RU 1957 1040, 1960 267, 1961 1226, 1965 917, 1972 160, 1973 651, 1974
 1949, 1975 1209, 1993 1054, 1995 1818, 1997 1630 2779 n. II 35, 1999 704 n. II 15,
@@ -6884,25 +6863,25 @@ Non pubblicato nella RU.
 
 Ordinamento generale delle dogane
 
-12. Ordinanza del 2 febbraio 1972211 concernente lo sdoganamento degli invii
+12. Ordinanza del 2 febbraio 1972212 concernente lo sdoganamento degli invii
 postali
-13. Decreto del Consiglio federale del 28 settembre 1962212 che istituisce delle
+13. Decreto del Consiglio federale del 28 settembre 1962213 che istituisce delle
 agevolezze doganali a favore del latte fresco proveniente dalla zona economica estera
-14. Decreto del Consiglio federale del 26 agosto 1958213 concernente l’importazione di gas illuminante nella zona economica svizzera
-15. Decreto del Consiglio federale del 21 febbraio 1968214 concernente il deposito in transito di merci, esente da interesse, nei porti renani
-16. Ordinanza del 9 maggio 1990215 sulle semplificazioni nelle operazioni
+14. Decreto del Consiglio federale del 26 agosto 1958214 concernente l’importazione di gas illuminante nella zona economica svizzera
+15. Decreto del Consiglio federale del 21 febbraio 1968215 concernente il deposito in transito di merci, esente da interesse, nei porti renani
+16. Ordinanza del 9 maggio 1990216 sulle semplificazioni nelle operazioni
 doganali
-17. Ordinanza del 18 maggio 2005216 concernente la competenza della Direzione generale delle dogane nel campo della formazione professionale superiore per il personale dell’AFD
-18. Decreto del Consiglio federale del 31 maggio 1966217 concernente
+17. Ordinanza del 18 maggio 2005217 concernente la competenza della Direzione generale delle dogane nel campo della formazione professionale superiore per il personale dell’AFD
+18. Decreto del Consiglio federale del 31 maggio 1966218 concernente
 l’esenzione dal dazio sui carburanti impiegati per compiere voli non professionali a destinazione dell’estero.
 
-211
 212
 213
 214
 215
 216
 217
+218
 
 94
 
@@ -6922,9 +6901,9 @@ Allegato 4
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…218
+…219
 
-218
+219
 
 Le mod. possono essere consultate alla RU 2007 1469.
 
@@ -6934,7 +6913,7 @@ Le mod. possono essere consultate alla RU 2007 1469.
 
 Ordinamento generale delle dogane
 
-Allegato 5219
+Allegato 5220
 (art. 112h cpv. 2)
 
 Equivalenze tra le disposizioni del diritto svizzero e quello del
@@ -6944,25 +6923,24 @@ Diritto svizzero
 Diritto del Principato del Liechtenstein
 
 Art. 662–670 Codice delle
-obbligazioni220
+obbligazioni221
 Art. 957–963 Codice delle
 obbligazioni
-Ordinanza del 24 aprile 2002222 sui
+Ordinanza del 24 aprile 2002223 sui
 libri di commercio
-Art. 166 e 190–193 LEF224
+Art. 166 e 190–193 LEF225
 Art. 293 LEF
 Art. 96–98 OD
 
-Art. 1048–1121 Personen- und Gesellschaftsrecht221
+Art. 1048–1121 Personen- und Gesellschaftsrecht222
 Art. 1045–1062a Personen- und Gesellschaftsrecht
 Art. 5–15 Verordnung zum Personen- und
-Gesellschaftsrecht223
-Art. 6–9 Konkursordnung225
-Art. 1–3 Nachlassvertragsgesetz226
-Art. 2a Kundmachungsgesetz227 i. V. m.
+Gesellschaftsrecht224
+Art. 6–9 Konkursordnung226
+Art. 1–3 Nachlassvertragsgesetz227
+Art. 2a Kundmachungsgesetz228 i. V. m.
 Art. 96–98 ZV
 
-219
 220
 221
 222
@@ -6971,6 +6949,7 @@ Art. 96–98 ZV
 225
 226
 227
+228
 
 96
 
