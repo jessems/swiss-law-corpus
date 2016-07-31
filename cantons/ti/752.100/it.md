@@ -3,21 +3,21 @@ jurisdiction: "TI"
 number: "752.100"
 title: "Legge sui trasporti pubblici"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/104032/it"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/104036/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19994"
 format: "pdf"
 ---
 
 7.4.1.1
 Legge
-sui trasporti pubblici
+sui trasporti pubblici (LTPub)1
 (del 6 dicembre 1994)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamate:
 la Legge federale sulle ferrovie del 20 dicembre 1957;
-1
+2
 la Legge sul servizio delle poste del 2 ottobre 1924;
 la Legge federale sul trasporto pubblico del 4 ottobre 1985;
 visti il messaggio 28 settembre 1993 n. 4162 del Consiglio di Stato e il rapporto 10 novembre 1994
@@ -31,14 +31,14 @@ Scopo della legge è di permettere la realizzazione di una rete integrata di tra
 pubblico al servizio dei passeggeri, al fine di:
 a) permettere alla popolazione un’adeguata mobilità su tutto il territorio cantonale;
 b) migliorare il rapporto tra l’uso del trasporto pubblico e quello individuale motorizzato.
-Definizioni
+Definizioni:
 a) trasporto pubblico
 Art. 2
 Il trasporto pubblico di persone comprende ogni servizio su strada, rotaia, funivia,
 funicolare e sui laghi esercitato in proprio dalla Confederazione o da altre imprese titolari di una
 concessione federale o di un’autorizzazione cantonale.
 b) Linee d’importanza cantonale e locale
-2
+3
 1Sono d’importanza cantonale le linee regionali secondo le normative federali o quelle
 Art. 3
 che servono località periferiche o servizi centrali, le linee transfrontaliere, le linee urbane
@@ -53,32 +53,33 @@ Art. 4
 un’importanza cantonale e non sono destinati prevalentemente al traffico turistico.
 2Gli interventi dei Comuni concernono le linee ed i servizi d’importanza locale.
 Commissioni regionali dei trasporti
-3
+4
 Art. 5
 Le Commissioni regionali dei trasporti (in seguito Commissioni regionali), istituite dalla
 legge sul coordinamento pianificatorio e finanziario in materia di infrastrutture e di servizi di
 trasporto, operano anche nel settore dei trasporti pubblici.
-4
+5
 
 TITOLO IA
 Trasporto di viaggiatori su strada
 Competenza per autorizzazioni, tasse e sorveglianza
-5
+6
 1In applicazione della legislazione federale sul trasporto di viaggiatori e l’accesso alle
 Art. 5a
 professioni di trasportatore su strada, il Consiglio di Stato rilascia le autorizzazioni che
 conferiscono il diritto di trasportare regolarmente ed a titolo professionale viaggiatori su strada, che
 non sono sottoposte a concessione o autorizzazione federale.
-
 1
 
+Titolo modificato dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
 Ora L sulle poste del 30 aprile 1997; RS 783.0
-Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 3
-Art. modificato dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
+Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 4
-Titolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
+Art. modificato dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
 5
+Titolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
+6
 Art. introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
 2
 
@@ -89,10 +90,10 @@ all’evoluzione dell’indice nazionale dei prezzi al consumo.
 per il trasporto di viaggiatori su strada.
 TITOLO II
 Pianificazione cantonale dei trasporti pubblici
-6
+7
 
 Scopo
-7
+8
 Art. 6
 La pianificazione cantonale dei trasporti (in seguito Pianificazione cantonale), prevista
 dalla legge sul coordinamento pianificatorio e finanziario in materia di infrastrutture e di servizi di
@@ -100,7 +101,7 @@ trasporto, è lo strumento per promuovere ed organizzare anche la politica canto
 trasporto pubblico.
 Art. 7-8
 
-8
+9
 
 ...
 
@@ -126,10 +127,10 @@ regionale, la coordina per l’intero Cantone e ne verifica periodicamente l’e
 2Il Consiglio di Stato procede autonomamente all’allestimento dell’offerta se le Commissioni
 regionali non provvedono a formulare le loro proposte nei termini stabiliti.
 c) adozione, intimazione e opposizioni
-1L’offerta di trasporto è poi adottata dal Consiglio di Stato ed intimata ai Comuni
+10
+1L’offerta di trasporto è poi adottata dal Consiglio di Stato e intimata ai Comuni
 Art. 11
-interessati ed alle persone private, a carico delle quali è previsto il prelievo di una tassa di
-collegamento (art. 35).
+interessati.
 2I Comuni possono presentare opposizione al Gran Consiglio nel termine di 30 giorni
 dall’intimazione.
 d) approvazione e decisione sulle opposizioni
@@ -146,17 +147,19 @@ approvazione.
 2Modifiche non sostanziali sono decise dal Consiglio di Stato.
 CAPITOLO II
 Offerta di trasporto per le linee d’importanza locale
-Offerta:
-a) contenuti
 
-6
+7
 
 Nota marginale modificata dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
 Art. modificato dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
-8
+9
 Art. abrogati dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
-7
+10
+Art. modificato dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+8
 
+Offerta:
+a) contenuti
 Art. 14
 L’offerta di trasporto per le linee ed i servizi d’importanza locale, i cui contenuti sono
 analoghi a quelli indicati dall’art. 9, è coordinata con la rete dei servizi d’importanza cantonale.
@@ -185,7 +188,7 @@ Consiglio di Stato con le imprese interessate.
 Facilitazioni tariffali
 Art. 18
 Il Cantone può adottare facilitazioni tariffali finalizzate all’acquisizione di utenti regolari.
-9
+11
 
 Art. 18a Il Consiglio di Stato può decidere e finanziare facilitazioni tariffali, che possono andare
 sino alla gratuità dei trasporti pubblici, in caso d’inquinamento molto forte in una regione,
@@ -208,7 +211,7 @@ pubblici e, nei limiti riservati dalla legislazione federale sulla circolazione 
 disciplinamento della circolazione.
 3Per interventi infrastrutturali che modificano il sedime stradale, il finanziamento è disciplinato dalle
 rispettive norme della Legge sulle strade; per interventi a favore di linee d’importanza cantonale su
-10
+12
 strade comunali, il finanziamento avviene in base all’articolo 30.
 Studi, ricerche, promozione
 1Il Cantone collabora con le imprese di trasporto nello svolgimento di rilievi dell’utenza
@@ -219,25 +222,25 @@ tecniche o servizi che perseguono un miglioramento delle prestazioni, una razion
 dell’esercizio o la riduzione dell’impatto ambientale.
 3Può partecipare con le Commissioni regionali, i Comuni e le imprese di trasporto ad interventi di
 carattere promozionale ed informativo.
-TITOLO IV
-9
-10
+11
+12
 
 Art. introdotto dalla L 11.5.2004; in vigore dal 2.7.2004 - BU 2004, 271.
 Cpv. introdotto dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 
+TITOLO IV
 Finanziamento
 CAPITOLO I
 Generalità
 Campo d’applicazione:
 a) in generale
-11
+13
 Art. 22
 Il Cantone e i Comuni, per attuare l’offerta di trasporto approvata, accordano alle
 imprese di trasporto o ad altri enti pubblici o privati, contributi finanziari per gli investimenti e la
 gestione attraverso la sottoscrizione di un mandato di prestazioni.
 b) investimenti e spese di gestione
-12
+14
 1Sono considerati investimenti:
 Art. 23
 a) la realizzazione di infrastrutture per aumentare la capacità e razionalizzare l’esercizio della
@@ -267,13 +270,13 @@ conferisce il diritto ad una proporzionale rappresentanza nei loro Consigli di a
 2Il Consiglio di Stato nomina i rappresentanti dello Stato nei Consigli di amministrazione delle
 imprese di trasporto.
 Competenza
-1...13
+1...15
 Art. 26
 2Il contributo comunale è accordato secondo le competenze stabilite dalla Legge organica
 comunale.
 Imprese di trasporto:
 a) obblighi
-14
+16
 1Le imprese di trasporto beneficiarie dei contributi devono adottare tutte le disposizioni
 Art. 27
 necessarie per assicurare un servizio attrattivo per l’utenza ed una sua gestione economica.
@@ -288,18 +291,18 @@ mandato di prestazione, l’impresa risponde del disavanzo. Essa lo riporta a co
 prodotti e le prestazioni finanziarie del Cantone e dei Comuni superino i costi globali, l’impresa
 dispone di un eccedente di prodotti. Nella misura in cui essi provengono da linee d’importanza
 cantonale, li mette in riserva per la copertura di futuri disavanzi.
-b) condizioni
 
-11
-
-Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 13
-Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
-14
-Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-12
 
+Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+15
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
+16
+Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+14
+
+b) condizioni
 1Le imprese beneficiarie del contributo, in sintonia con l’offerta stabilita, possono
 Art. 28
 essere obbligate in particolare a collaborare tra di loro e ad associarsi per taluni obiettivi, come
@@ -308,11 +311,10 @@ comunità tariffali ed altri scopi analoghi.
 2I contributi possono essere subordinati ad una cooperazione o fusione con altre imprese o ad un
 cambiamento del modo di trasporto o ad altre misure di razionalizzazione in funzione dell’offerta
 stabilita.
-
 CAPITOLO II
 Linee d’importanza cantonale
 Modalità di finanziamento
-15
+17
 1Il Cantone contribuisce al finanziamento dell’offerta di trasporto pubblico per le linee
 Art. 29
 d’importanza cantonale e richiede la partecipazione dei Comuni.
@@ -328,16 +330,16 @@ del Cantone, i Comuni possono essere esonerati dal versamento di contributi.
 all’inizio della legislatura.
 6Il Consiglio di Stato determina annualmente, tenuto conto del credito quadriennale concesso ai
 sensi del cpv. 5, il contributo versato per il finanziamento dell’offerta di trasporto pubblico.
-Tassi di partecipazione dei Comuni
+Tassi di partecipazione dei Comuni:
 a) regola generale
-16
+18
 1Per le prestazioni richieste di cui all’art. 23, cpv. 2, lett. a:
 Art. 30
-a) Tutti i Comuni del Cantone partecipano fino ad un massimo del 27.5% alla quota netta a
-carico del Cantone, dopo deduzione della partecipazione federale. Il riparto tra i Comuni è
-17
-calcolato sulla base della chiave di riparto fissata per la Comunità tariffale.
-b) I Comuni serviti dalle linee di cui all’art. 29 cpv. 3 partecipano nella misura del 50% al
+a) tutti i Comuni del Cantone partecipano fino ad un massimo del 27.5% alla quota netta a carico
+del Cantone, dopo deduzione della partecipazione federale. Il riparto tra i Comuni è calcolato
+19
+sulla base della chiave di riparto fissata per la Comunità tariffale;
+b) i Comuni serviti dalle linee di cui all’art. 29 cpv. 3 partecipano nella misura del 50% al
 finanziamento del costo non coperto lordo.
 2Dedotti i contributi federali e/o di terzi, la partecipazione finanziaria dei Comuni sull’onere residuo
 ai sensi dell’art. 23 è la seguente:
@@ -346,13 +348,17 @@ b) del 50% per le spese di gestione di cui all’articolo 23 cpv. 2 lett. b) e c
 c) fino al 50% per le spese di gestione di cui all’art. 23 cpv. 2 lett. d) e e);
 d) fino al 50% per interventi infrastrutturali a favore di linee d’importanza cantonale su strade
 comunali, di cui all’art. 20 cpv. 3.
-3Il contributo dei Comuni per gli investimenti è stabilito in funzione dei vantaggi loro derivanti,
-come, ad esempio, il miglioramento dell’accessibilità e della sicurezza locali, la riduzione delle
-immissioni, la migliore sistemazione urbanistica. Nello stabilire il contributo si tiene pure conto
-della capacità economica dei Comuni stessi.
+3Il contributo dei Comuni per gli investimenti è stabilito dal Consiglio di Stato in funzione dei
+vantaggi loro derivanti, come, ad esempio, il miglioramento dell’accessibilità e della sicurezza
+locali, la riduzione delle immissioni, la migliore sistemazione urbanistica. Nello stabilire il contributo
+20
+si tiene pure conto della capacità economica dei Comuni stessi.
+4Contro la decisione del Consiglio di Stato, i Comuni hanno la facoltà di ricorso al Gran Consiglio;
+21
+è applicabile la legge sulla procedura amministrativa (LPAmm) del 24 settembre 2013.
 Art. 31
 
-18
+22
 
 …
 
@@ -362,26 +368,29 @@ Art. 32
 2In caso di mancato accordo o di inerzia, la ripartizione è stabilita dal Consiglio di Stato,
 nell’ambito dell’offerta di trasporto, in base ai vantaggi, alle prestazioni offerte, alla popolazione
 residente ed alla forza finanziaria.
+17
+
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80; precedenti modifiche: BU
+2003, 154; BU 2005, 53.
+18
+Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; precedente modifica: BU
+2003, 154.
+19
+Lett. modificata dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 71; precedente modifica: BU
+2009, 80.
+20
+Cpv. modificato dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+21
+Cpv. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+22
+Art. abrogato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+
 Convenzioni con Cantoni o regioni confinanti
 1I rapporti con i Cantoni o le regioni confinanti che hanno per oggetto servizi di
 Art. 33
 reciproco interesse, vengono regolati con apposite Convenzioni, che devono in particolare
 specificare le rispettive partecipazioni finanziarie.
-15
-
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80; precedenti modifiche: BU
-2003, 154; BU 2005, 53.
-16
-Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; precedente modifica: BU
-2003, 154.
-17
-Lett. modificata dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 71; precedente modifica: BU
-2009, 80.
-18
-Art. abrogato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-
 2Le Convenzioni sono stipulate dalle Autorità competenti a decidere sul finanziamento secondo
-
 l’articolo 26.
 CAPITOLO III
 Linee d’importanza locale
@@ -390,28 +399,223 @@ Art. 34
 
 Le spese per le linee d’importanza locale competono ai Comuni.
 CAPITOLO IV
-Partecipazione finanziaria dei privati
+23
+Tassa di collegamento
 
-19
+24
 
 Principio
-20
+25
 Art. 35
 Chi genera importanti correnti di traffico è tenuto a contribuire al finanziamento
 dell’offerta di trasporto pubblico tramite il versamento di una tassa di collegamento.
-21
-
 CAPITOLO V
-Traffico regionale
-Art. 35a
 
-22
+26
 
-…
+Destinazione della tassa
+27
+Art. 35a Il provento della tassa di collegamento è vincolato al finanziamento delle spese di
+gestione dell’offerta di trasporto pubblico ai sensi dell’art. 23 cpv. 2 e concorre a coprire l’onere a
+carico del Cantone, dedotti i contributi della Confederazione, dei Comuni e di terzi.
+Assoggettamento
+28
+Art. 35b 1La tassa di collegamento è prelevata nei Comuni in cui si applica il regolamento
+cantonale posteggi privati, giusta gli art. 42 segg. legge sullo sviluppo territoriale del 21 giugno
+2011 (Lst).
+2Sono assoggettati alla tassa i proprietari di fondi o di un insieme di fondi in connessione spaziale
+o funzionale, sui quali vi sono posteggi per almeno 50 autoveicoli; non si computano i posti auto
+destinati al servizio di abitazioni.
+3La Confederazione, il Cantone e i Comuni, come pure gli altri enti di diritto pubblico, sono
+assoggettati alla tassa analogamente ai privati, ma limitatamente ai posteggi per il personale e per
+altri utenti che si spostano in modo sistematico (art. 35e cpv. 1 lett. a).
+Debitore della tassa
+29
+Art. 35c Debitore della tassa di collegamento è il singolo proprietario fondiario, limitatamente ai
+posti auto presenti sul suo fondo o sui suoi fondi, anche quando l’assoggettamento alla tassa è
+determinato dalla connessione spaziale o funzionale di un insieme di fondi appartenente a
+proprietari diversi.
+Esenzioni
+30
+Art. 35d Sono esentati dalla tassa i posteggi precisati dal Consiglio di Stato per attività
+turistiche, di svago e culturali, nonché per luoghi di culto. Sono inoltre esentati dalla tassa i
+posteggi pubblici definiti dal Consiglio di Stato.
+
+23
+
+Titolo modificato dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 34.
+25
+Art. modificato dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 34; precedente modifica: BU
+2006, 233.
+26
+Capitolo abrogato dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322; precedente modifica: BU
+1998, 155.
+27
+Art. reintrodotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322; precedenti modifiche: BU
+1998, 155; BU 2005, 53.
+28
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+29
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+30
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+24
+
+Ammontare della Tassa
+31
+Art. 35e 1La tassa è stabilita dal Consiglio di Stato in funzione del numero di posti auto,
+distinguendo tra la categoria di posteggi destinati al personale e ad altri utenti che si spostano in
+modo sistematico, e la categoria di posteggi destinati a clienti e visitatori, in modo da coprire di
+principio un terzo delle spese di gestione (art. 23 cpv. 2), ritenuti in ogni caso i seguenti importi
+minimi e massimi:
+a) per i posteggi destinati al personale e ad altri utenti che si spostano in modo sistematico
+importo minimo fr. 1.–, massimo fr. 3.50 al giorno per singolo posto auto;
+b) per i posteggi destinati a clienti e visitatori importo minimo fr. 1.–, massimo fr. 3.– al giorno
+per singolo posto auto.
+2Gli importi minimi e massimi sono indicizzati all’evoluzione dei prezzi (riferimento: gennaio 2016).
+3Ai posteggi con meno di 100 posti auto si applica una riduzione progressiva della tassa, laddove
+la riduzione massima ammonta al 15% ed è conseguita in presenza di 50 posti auto.
+4Per i posteggi ad uso misto si procede ad una valutazione approssimativa delle destinazioni e si
+applica proporzionalmente la relativa tassa.
+5La tassa è dovuta per i giorni di effettivo esercizio dei posteggi, ritenuti di regola 360 giorni
+all’anno per quelli connessi ad attività in esercizio ogni giorno, 300 giorni per quelle in esercizio sei
+giorni alla settimana e 250 giorni per quelle in esercizio fino a cinque giorni alla settimana.
+6Nel caso in cui il numero o la destinazione dei posteggi differisse da quella autorizzata, si applica
+l’art. 35g.
+Riduzione della tassa
+32
+Art. 35f 1Gli assoggettati che riducono volontariamente il numero dei posti auto in esercizio
+beneficiano di una riduzione della tassa.
+2Un posto auto si considera dismesso quando è reso durevolmente inaccessibile agli autoveicoli e
+la dismissione è notificata al Municipio giusta l’art. 11 della legge edilizia cantonale del 13 marzo
+1991.
+3La riduzione è concessa una tantum ed ammonta all’importo della tassa teoricamente dovuta
+durante un intero anno per i posti auto dismessi.
+4La riduzione di posteggi in applicazione dell’art. 60 cpv. 4 del regolamento della legge sullo
+sviluppo territoriale (RLst) del 20 dicembre 2011 permette di ottenere una riduzione ulteriore della
+tassa, equivalente al 25% dell’importo della tassa teoricamente dovuta durante un anno intero per
+i posti auto così dismessi.
+5La riduzione di cui al cpv. 4 è accordata per analogia anche in caso di formazione di nuovi
+posteggi in misura inferiore al numero dei posteggi necessari giusta l’art. 60 cpv. 1, 2 e 3 RLst.
+Posteggi abusivi
+33
+Art. 35g 1In base alla situazione di fatto e sino alla cessazione dell’uso indebito o al
+conseguimento di un’autorizzazione a posteriori, i proprietari dei fondi interamente o parzialmente
+adibiti a posteggio in assenza di valida autorizzazione edilizia sono soggetti al pagamento di un
+importo sostitutivo della tassa di collegamento.
+2L’importo sostitutivo della tassa di collegamento corrisponde all’ammontare della medesima,
+ritenuto l’ammontare in vigore più elevato tra quelli di cui all’art. 35e cpv. 1, computato per 360
+giorni.
+3L’importo sostitutivo è prelevato dall’autorità competente. Fanno stato gli art. 35h-35n.
+Procedura:
+a) obbligo di dichiarazione e collaborazione
+34
+Art. 35h 1I proprietari assoggettati alla tassa sono tenuti a dichiarare all’autorità competente i
+dati necessari per il calcolo della tassa e a notificare i relativi cambiamenti.
+2I proprietari assoggettati sono tenuti a fare tutto il necessario per consentire una tassazione
+completa ed esatta.
+b) accertamento
+35
+Art. 35i
+L’autorità competente ha la facoltà di compiere tutti gli atti necessari all’imposizione
+della tassa, segnatamente di eseguire o far eseguire il conteggio dei posteggi potenzialmente
+oggetto della tassa, se necessario anche senza preavviso e accedendo alla proprietà privata.
+
+31
+
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+33
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+34
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+35
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+32
+
+c) decisione
+36 1
+Art. 35l
+L’autorità competente determina annualmente l’ammontare della tassa mediante
+decisione di tassazione.
+2Se i proprietari assoggettati, nonostante diffida, non soddisfano i loro obblighi procedurali oppure
+se la tassa non può essere accertata esattamente per mancanza di dati, l’autorità competente
+esegue la tassazione d’ufficio in base a una valutazione ponderata.
+d) reclamo
+37
+Art. 35m 1Contro la decisione di tassazione è data facoltà di reclamo all’autorità competente,
+entro il termine di 30 giorni dalla notificazione.
+2L’autorità competente prende la sua decisione fondandosi sui risultati dell’istruttoria, con le
+medesime facoltà che le spettano in sede di tassazione, sentiti gli assoggettati, può modificare la
+tassazione anche a loro svantaggio.
+3Non è permesso ritirare il reclamo quando emerge dalle circostanze che la decisione di
+tassazione era insufficiente.
+e) ricorso
+38
+Art. 35n 1I proprietari assoggettati possono impugnare con ricorso scritto la decisione su
+reclamo dell’autorità competente, entro 30 giorni dalla notifica, davanti alla Camera di diritto
+tributario.
+2Nell’esame del ricorso, la Camera di diritto tributario ha le medesime attribuzioni dell’autorità
+competente nella procedura di accertamento.
+3Si applicano per il resto gli art. da 227 a 231 della legge tributaria del 21 giugno 1994.
+f) modifica della decisione di tassazione
+39
+Art. 35o 1In caso di modifica di circostanze rilevanti è data in ogni tempo la facoltà di chiedere
+all’autorità competente la modifica della decisione di assoggettamento.
+2La modifica ha effetto solo a far tempo dalla data della richiesta.
+Esigibilità
+40
+Art. 35p La tassa di collegamento è dovuta dal momento in cui sono date le condizioni di
+assoggettamento.
+Prescrizione
+41
+Art. 35q 1Il diritto di tassare si prescrive in cinque anni da quando sono date le condizioni di
+assoggettamento.
+2La prescrizione non inizia a decorrere, o è sospesa, durante la procedura di reclamo e di ricorso.
+Disposizioni penali
+42
+Art. 35r 1Chiunque viola intenzionalmente o per negligenza un obbligo che gli incombe giusta la
+presente legge oppure una disposizione presa in applicazione di quest’ultima, in particolare non
+adempie gli obblighi di dichiarazione e collaborazione, oppure ostacola l’accertamento dei dati
+necessari all’imposizione della tassa, è punito con la multa fino a fr. 10’000.–.
+2Le multe sono pronunciate dall’autorità competente per la decisione di tassazione.
+3Alla procedura si applica la legge di procedura per le contravvenzioni.
+Disposizioni esecutive
+43
+Art. 35s Il Consiglio di Stato emana il regolamento di applicazione in cui definisce l’autorità
+competente e stabilisce le prescrizioni di dettaglio.
+Norma transitoria
+44
+Art. 35t 1La tassa di collegamento è soggetta a un periodo di prova della durata di 3 anni dalla
+sua entrata in vigore. Entro questo termine il Consiglio di Stato allestisce all’attenzione del Gran
+Consiglio un rapporto riguardo gli effetti della stessa, sia dal profilo finanziario, sia dal profilo della
+mobilità e dell’evoluzione del numero e della collocazione dei posteggi assoggettati alla tassa.
+2Il Gran Consiglio si pronuncia in merito al suo mantenimento.
+
+36
+
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+38
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+39
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+40
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+41
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+42
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+43
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+44
+Art. introdotto dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322.
+37
 
 Norma transitoria
 
-23
+45
 
 Il Consiglio di Stato presenta al Gran Consiglio, durante il 2015, previa un’apposita consultazione
 dei diretti interessati, un messaggio e il relativo disegno di modifica della legge sui trasporti
@@ -447,20 +651,6 @@ agli articoli 30 e 31; quella tra i Comuni secondo l’articolo 32.
 Servizi d’importanza locale
 Art. 39
 I Comuni possono sostenere servizi integrativi a livello locale.
-
-19
-
-Nota marginale modificata dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 34.
-Art. modificato dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 34; precedente modifica: BU
-2006, 233.
-21
-Capitolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
-22
-Art. abrogato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; introdotto dalla L 10.3.1998 BU 1998, 155.
-23
-Norma transitoria introdotta dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 34.
-20
-
 Convenzione
 1I rapporti con i beneficiari dei contributi sono regolati da convenzioni che indicano in
 Art. 40
@@ -480,13 +670,18 @@ Art. 42
 Contro le decisioni del Consiglio di Stato che impongono la revoca o la restituzione
 totale o parziale dei contributi da parte del beneficiario, è dato ricorso al Tribunale cantonale
 amministrativo.
-Disposizioni speciali
+Disposizioni speciali:
 a) Commissioni regionali
 1Se le Commissioni regionali non sono ancora costituite, la pianificazione cantonale,
 Art. 43
 l’offerta di trasporto e la costituzione di comunità tariffali, sono elaborate dal Consiglio di Stato in
 collaborazione con i Comuni e le imprese interessate.
 2Le altre disposizioni in materia rimangono invariate.
+
+45
+
+Norma transitoria introdotta dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 34.
+
 b) Comunità tariffali
 1Per motivi d’opportunità o d’urgenza, il Cantone può decidere la costituzione di
 Art. 44
@@ -501,10 +696,10 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata
 Art. 46
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.24
+2Il Consiglio di Stato ne fissa la data di entrata in vigore. 46
 
 Pubblicata nel BU 1995, 39.
 
-24
+46
 
 Entrata in vigore: 1° marzo 1995 - BU 1995, 39.
