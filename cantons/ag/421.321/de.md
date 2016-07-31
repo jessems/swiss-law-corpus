@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.321"
 title: "Verordnung über die Ressourcierung der Volksschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/6233/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/6234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1644"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ressourcierung der Volksschule
 (Ressourcenverordnung)
-Vom 27. Juni 2012 (Stand 1. August 2015)
+Vom 27. Juni 2012 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 14 Abs. 1 und 2, 14a Abs. 3, 15 Abs. 6 sowie 91 Abs. 1 des
@@ -97,15 +97,22 @@ Als Mindestschülerzahlen gelten für Abteilungen
 a)
 an der Bezirksschule
 18 Schülerinnen und Schüler,
-b)
-an der Sekundarschule
+b) * an der Sekundarschule
+15 Schülerinnen und Schüler,
+c) * an der Realschule
 13 Schülerinnen und Schüler,
-c)
-an der Realschule
-11 Schülerinnen und Schüler,
 d)
 im Berufswahljahr
 12 Schülerinnen und Schüler.
+3
+Abteilungen der Sekundarschule und der Realschule werden nicht aufgehoben,
+wenn die Zusammenlegung von Abteilungen wegen Unterschreitung der Mindestschülerzahlen *
+a)
+weniger als 1/3 des Normalpensums der Lehrpersonen einsparen würde,
+b)
+zu Abteilungen mit mehr als 23 Sekundarschülerinnen und -schülern beziehungsweise mit mehr als 20 Realschülerinnen und -schülern führen würde,
+c)
+Abschlussklassen betrifft.
 § 5
 Fachunterricht, Grundsatz
 1
@@ -114,7 +121,11 @@ a) * in den Fächern Textiles Werken ab 3. Klasse Primarschule, Werken ab 6. Kla
 Recherchen, Musikgrundschule
 14 Schülerinnen und
 Schüler,
+2
+
+421.321
 b)
+
 im Fach Deutsch für Fremdsprachige6 Schülerinnen und
 Schüler,
 c)
@@ -123,12 +134,7 @@ im Instrumentalunterricht 3 Schülerinnen und Schüler.
 Als Mindestschülerzahlen gelten für eine Lerngruppe
 a) * in den Wahlpflichtfächern und Wahlfächern unter Vorbehalt von Litera b–d
 8 Schülerinnen und Schüler,
-
-2
-
-421.321
 b)
-
 in den Wahlpflichtfächern und Wahlfächern, die für die
 Schullaufbahn unabdingbar sind
 6 Schülerinnen und
@@ -146,9 +152,7 @@ Bei mehrklassigen Lerngruppen im Fremdsprachenunterricht wird die Lektionenzahl 
 die Bemessung der Lektionenzahl gilt folgende Basis:
 a)
 die unterste Jahrgangsklasse für Fremdsprachen an der Primarschule,
-b)
-diejenige Jahrgangsklasse mit den meisten Schülerinnen und Schülern im
-Fach Latein.
+b) * …
 2
 Bei Lerngruppen im Fremdsprachenunterricht mit weniger als sechs Schülerinnen
 und Schülern wird die Lektionenzahl um eine Lektion reduziert.
@@ -176,13 +180,13 @@ Schüler.
 § 7a * Spezialklasse
 1
 Als Höchstschülerzahl für eine Abteilung der Spezialklasse gelten acht Schülerinnen und Schüler.
-2
-Je eine Person mit heilpädagogischer und eine Person mit sozialpädagogischer
-Ausbildung führen gemeinsam eine Abteilung. Zur Erfüllung des Berufsauftrags stehen maximal 200 Stellenprozente zur Verfügung.
-
 3
 
 421.321
+2
+
+Je eine Person mit heilpädagogischer und eine Person mit sozialpädagogischer
+Ausbildung führen gemeinsam eine Abteilung. Zur Erfüllung des Berufsauftrags stehen maximal 200 Stellenprozente zur Verfügung.
 § 8
 Überschreiten der Höchstschülerzahlen
 1
@@ -330,6 +334,12 @@ Beschluss
 21.01.2015
 21.01.2015
 21.01.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
 
 Inkrafttreten
 01.08.2014
@@ -349,6 +359,12 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 § 7a
@@ -368,6 +384,12 @@ Anhang 2
 § 5 Abs. 3
 § 7 Abs. 2, lit. a)
 Anhang 4
+§ 4 Abs. 2, lit. b)
+§ 4 Abs. 2, lit. c)
+§ 4 Abs. 3
+§ 6 Abs. 1, lit. b)
+Anhang 1
+Anhang 3
 
 Änderung
 eingefügt
@@ -386,6 +408,12 @@ geändert
 eingefügt
 eingefügt
 geändert
+Inhalt geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
@@ -406,6 +434,12 @@ AGS 2015/2-3
 AGS 2015/2-3
 AGS 2015/2-3
 AGS 2015/2-3
+AGS 2016/3-4
+AGS 2016/3-4
+AGS 2016/3-4
+AGS 2016/3-5
+AGS 2016/3-6
+AGS 2016/3-4
 
 7
 
@@ -416,19 +450,25 @@ Element
 § 1 Abs. 2
 § 3 Abs. 2
 § 3 Abs. 3
+§ 4 Abs. 2, lit. b)
+§ 4 Abs. 2, lit. c)
+§ 4 Abs. 3
 § 5 Abs. 1, lit. a)
 § 5 Abs. 1, lit. a)
 § 5 Abs. 2, lit. a)
 § 5 Abs. 2, lit. c)
 § 5 Abs. 2, lit. d)
 § 5 Abs. 3
+§ 6 Abs. 1, lit. b)
 § 7 Abs. 2, lit. a)
 § 7a
 § 10 Abs. 1bis
 § 11 Abs. 1, lit. c)
 § 11 Abs. 3
 Anhang 1
+Anhang 1
 Anhang 2
+Anhang 3
 Anhang 4
 
 8
@@ -437,38 +477,50 @@ Beschluss
 21.01.2015
 21.01.2015
 21.01.2015
+25.11.2015
+25.11.2015
+25.11.2015
 26.03.2014
 21.01.2015
 21.01.2015
 21.01.2015
 21.01.2015
 21.01.2015
+25.11.2015
 21.01.2015
 20.11.2013
 20.11.2013
 26.03.2014
 26.03.2014
 26.03.2014
+25.11.2015
 26.03.2014
+25.11.2015
 21.01.2015
 
 Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2016
+01.08.2016
+01.08.2016
 01.08.2014
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2016
 01.08.2015
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2016
 01.08.2014
+01.08.2016
 01.08.2015
 
 Änderung
@@ -477,15 +529,21 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
-eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
 eingefügt
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -494,41 +552,64 @@ AGS Fundstelle
 AGS 2015/2-3
 AGS 2015/2-3
 AGS 2015/2-3
+AGS 2016/3-4
+AGS 2016/3-4
+AGS 2016/3-4
 AGS 2014/3-14
 AGS 2015/2-3
 AGS 2015/2-3
 AGS 2015/2-3
 AGS 2015/2-3
 AGS 2015/2-3
+AGS 2016/3-5
 AGS 2015/2-3
 AGS 2014/3-7
 AGS 2014/3-7
 AGS 2014/3-14
 AGS 2014/3-14
 AGS 2014/3-14
+AGS 2016/3-6
 AGS 2014/3-14
+AGS 2016/3-4
 AGS 2015/2-3
 
 421.321
-Anhang 1 1 (Stand 1. August 2014) 2
+Anhang 1 1 (Stand 1. August 2016)
 
 Schülerzahlen und Zuteilung von Lektionen an den Kindergärten
 Einzelkindergarten
+Eine Abteilung an einem Standort
+Schülerzahl
 
 Mehrfachkindergarten
-
-Eine Abteilung an einem Standort
-
 Zwei oder mehr Abteilungen am
 gleichen Standort
 
-Schülerzahl
-
 Anzahl Lektionen (45 Minuten)
+
+176 – 200
+
+240
+
+151 – 175
+
+210
+
+126 – 150
+
+180
+
+101 – 125
+
+150
+
+86 – 100
+
+120
 
 81 – 85
 
-136
+120
 
 76 – 80
 
@@ -536,7 +617,7 @@ Anzahl Lektionen (45 Minuten)
 
 61 – 75
 
-102
+96
 
 51 – 60
 
@@ -544,7 +625,7 @@ Anzahl Lektionen (45 Minuten)
 
 41 – 50
 
-68
+64
 
 31 – 40
 
@@ -556,11 +637,11 @@ Anzahl Lektionen (45 Minuten)
 
 26 – 28
 
-37
+35
 
 21 – 25
 
-34
+30
 
 16 – 20
 
@@ -582,10 +663,8 @@ Teil der Entlastung von 60 Stunden pro Schuljahr enthalten (vgl. § 38b Abs. 1
 VALL).
 
 1
-2
 
 Anhang 1 zur Verordnung über die Ressourcierung der Volksschule (Ressourcenverordnung) vom 27. Juni 2012 (SAR 421.321)
-AGS 2014/3-14
 
 1
 
@@ -800,7 +879,7 @@ AGS 2014/3-14
 1
 
 421.321
-Anhang 3 1 (Stand 1. August 2014) 2
+Anhang 3 1 (Stand 1. August 2016)
 
 Schülerzahlen und Zuteilung von Lektionen an der Oberstufe
 Bezirksschule
@@ -822,10 +901,10 @@ Anzahl Lektionen
 zusätzliche
 Teilungslektionen
 
-331)
+33 1)
 
 25
-332)
+33 2)
 
 24
 23
@@ -838,38 +917,34 @@ gemäss Lehrplan
 
 33
 
-311)
-312)
+31 1)
+31 2)
 
 20
 19
 18
 17
-
-30
-
 16
+
+30 1)
+
 15
-
-301)
-292)
-
 14
 13
 12
 11
 10
-
-291)
-28
-27
-
-2)
-
-9
 1)
 
 2)
+
+29 2)
+
+30
+
+29 1)
+27 2)
+28
 
 Inkl. eine Fremdsprache, exkl. Hauswirtschaft, Werken, Textiles Werken und die
 Wahlfächer.
@@ -877,12 +952,10 @@ Exkl. Fremdsprachen, Hauswirtschaft, Werken, Textiles Werken und die Wahlfächer
 
 In den Zuteilungen der Tabelle ist eine Lektion für die Klassenlehrperson als Teil der
 Entlastung von 60 Stunden pro Schuljahr enthalten (siehe § 38b Abs. 1 VALL).
+
 1
 
-2
-
 Anhang 3 zur Verordnung über die Ressourcierung der Volksschule (Ressourcenverordnung) vom 27. Juni 2012 (SAR 421.321)
-AGS 2013/1-14
 
 1
 
