@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Organisationsverordnung vom 29. Oktober 2008 für die Bundeskanzlei (OV-BK)"
 short: "OV-BK"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20140101-de-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20160801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für die Bundeskanzlei
 172.210.10
 
 (OV-BK)
-vom 29. Oktober 2008 (Stand am 1. Januar 2014)
+vom 29. Oktober 2008 (Stand am 1. August 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 Absatz 2 des Regierungs- und
@@ -57,12 +57,18 @@ Information über die Beschlüsse des Bundesrates.
 4 Sie erfüllt zudem die Vollzugsaufgaben, die ihr von der Gesetzgebung übertragen
 
 werden; namentlich:
+a.
+
+sorgt sie dafür, dass die Volksrechte im Rahmen von Bundesverfassung3 und
+Gesetzgebung über die politischen Rechte wahrgenommen werden können
 
 AS 2008 5153
 1
 SR 172.010
 2
 SR 172.010.1
+3
+SR 101
 
 1
 
@@ -70,12 +76,7 @@ SR 172.010.1
 
 Bundesrat und Bundesverwaltung
 
-a.
-
-sorgt sie dafür, dass die Volksrechte im Rahmen von Bundesverfassung3 und
-Gesetzgebung über die politischen Rechte wahrgenommen werden können
 und dass alle eidgenössischen Abstimmungen und Wahlen korrekt durchgeführt werden;
-
 b.
 
 veröffentlicht sie die Rechtstexte und die übrigen nach der Publikationsgesetzgebung zu veröffentlichenden Texte so schnell wie möglich und in der
@@ -123,31 +124,29 @@ Rechtsetzungsbegleitung und betreute Rechtsbereiche
 1 Die Bundeskanzlei achtet auf die Qualität der Rechtsetzung des Bundes. Insbeson-
 
 dere:
-a.
 
-3
 4
 5
 
 2
 
-stellt sie Grundsätze der formalen Gestaltung der Erlasse auf und sorgt
-dafür, dass diese eingehalten werden;
+a.
 
-SR 101
-Fassung gemäss Art. 17 der Sprachdiensteverordnung vom 14. Nov. 2012, in Kraf seit
+stellt sie Grundsätze der formalen Gestaltung der Erlasse auf und sorgt dafür, dass diese eingehalten werden;
+
+b.
+
+sorgt sie in Zusammenarbeit mit dem Bundesamt für Justiz dafür, dass die
+Erlasse des Bundes in allen Amtssprachen inhaltlich und formal übereinstimmen, sach- und adressatengerecht, kohärent und für die Bürgerinnen und
+Bürger verständlich sind.
+
+Fassung gemäss Art. 17 der Sprachdiensteverordnung vom 14. Nov. 2012, in Kraft seit
 1. Jan. 2013 (AS 2012 6457).
 SR 172.081
 
 Organisationsverordnung für die Bundeskanzlei
 
-b.
-
 172.210.10
-
-sorgt sie in Zusammenarbeit mit dem Bundesamt für Justiz dafür, dass die
-Erlasse des Bundes in allen Amtssprachen inhaltlich und formal übereinstimmen, sach- und adressatengerecht, kohärent und für die Bürgerinnen und
-Bürger verständlich sind.
 
 2 Sie bereitet in den folgenden Rechtsbereichen die Erlasse auf Gesetzes- und Ver-
 
@@ -210,6 +209,11 @@ fentlichung andern Verwaltungseinheiten übertragen.
 
 jenigen Angestellten der Bundesverwaltung, die als Ansprechpersonen gegenüber
 Dritten gelten, in dem Umfang, in dem diese Funktion es erfordert.
+6 Sie kann auf Anregung der betroffenen Person weitere mit deren Funktion unmit-
+
+telbar zusammenhängende Personendaten online zugänglich machen. Die betroffene
+Person ist auf die Risiken dieser Zugänglichkeit aufmerksam zu machen. Sie kann
+ihr Einverständnis zur erweiterten Veröffentlichung ihrer Daten jederzeit widerrufen.
 
 6
 
@@ -218,18 +222,37 @@ Aufgehoben durch Art. 13 der V vom 6. Dez. 2013 über die vom BIT betriebenen Ve
 3
 
 172.210.10
+Art. 5a7
 
 Bundesrat und Bundesverwaltung
 
-6 Sie kann auf Anregung der betroffenen Person weitere mit deren Funktion unmit-
+Geschäftsdatenbank EXE-BRC
 
-telbar zusammenhängende Personendaten online zugänglich machen. Die betroffene
-Person ist auf die Risiken dieser Zugänglichkeit aufmerksam zu machen. Sie kann
-ihr Einverständnis zur erweiterten Veröffentlichung ihrer Daten jederzeit widerrufen.
+1 Die Bundeskanzlei betreibt für die Verwaltung, die Kontrolle und die Koordination
+
+der Bundesratsgeschäfte die Geschäftsdatenbank EXE-BRC.
+2 EXE-BRC enthält zu den einzelnen Bundesratsgeschäften Angaben und Doku-
+
+mente sowie folgende Personendaten:
+a.
+
+die Namen und Telefonnummern der für die Bearbeitung eines Bundesratsgeschäftes zuständigen Mitarbeiterinnen und Mitarbeiter der Bundesverwaltung;
+
+b.
+
+Angaben über die in einem Bundesratsgeschäft erwähnten Personen, soweit
+die Spezialgesetzgebung es erlaubt, diese Daten zu bearbeiten.
+
+3 Die Generalsekretärenkonferenz entscheidet auf Antrag der Bundeskanzlei dar-
+
+über, wie viele Personen pro Departement und Bundeskanzlei über ein Abrufverfahren Zugriff auf EXE-BRC haben.
+4 Die Bundeskanzlei erteilt den mit der Koordination und der Qualitätssicherung von
+
+Bundesratsgeschäften betrauten Personen der Bundesverwaltung die Zugriffsberechtigungen auf EXE-BRC, soweit dies zweckmässig und notwendig ist.
 Art. 6
 
 Veröffentlichung der Verwaltungspraxis der Bundesbehörden und
-von externen Studien, Evaluationen und Berichten7
+von externen Studien, Evaluationen und Berichten8
 
 1 Die Bundeskanzlei veröffentlicht in Zusammenarbeit mit den betroffenen Stellen
 
@@ -242,13 +265,33 @@ VPB). Sie veröffentlicht die VPB periodisch in elektronischer Form.
 
 erstellte Studien, Evaluationen und Berichte veröffentlicht werden können. Die
 Veröffentlichung erfolgt zusammen mit Angaben insbesondere über die auftraggebende Stelle, die Auftragnehmerin oder den Auftragnehmer, die Kosten und das
-belastete Budget. Sie erfolgt dezentral durch die Departemente und Bundesämter.8
-Art. 6a9
+belastete Budget. Sie erfolgt dezentral durch die Departemente und Bundesämter.9
+Art. 6a10
 
 Elektronisches Behördenportal
 
 Die Bundeskanzlei kann der Öffentlichkeit auf elektronischem Weg das Informationsangebot und die Dienstleistungen von Behörden des Bundes, der Kantone und
-der Gemeinden sowie von weiteren Organisationen, die staatliche Aufgaben wahrnehmen, erschliessen. Die Zusammenarbeit zwischen Bund und Kantonen und die
+der Gemeinden sowie von weiteren Organisationen, die staatliche Aufgaben wahr7
+8
+9
+10
+
+4
+
+Eingefügt durch Ziff. I der V vom 17. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2311).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6177).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6177).
+Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6177).
+
+Organisationsverordnung für die Bundeskanzlei
+
+172.210.10
+
+nehmen, erschliessen. Die Zusammenarbeit zwischen Bund und Kantonen und die
 finanzielle Beteiligung der Kantone werden mit öffentlich-rechtlichen Vereinbarungen geregelt.
 Art. 7
 
@@ -264,24 +307,8 @@ zuständig.
 3 Sie betreibt das Medienzentrum Bundeshaus.
 4 Sie betreibt zusammen mit den Parlamentsdiensten das Politforum Käfigturm.
 5 Sie vertritt die Interessen der Departemente bei der Parlamentsbibliothek.
-7
-8
-9
-
-4
-
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6177).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6177).
-Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6177).
-
-Organisationsverordnung für die Bundeskanzlei
 
 Art. 8
-
-172.210.10
 
 Legalisationen
 
@@ -296,9 +323,9 @@ Staatskanzleien und der Organisationen, die öffentliche Aufgaben im Interesse d
 b.
 
 die Ausstellung der Apostille nach Artikel 2 des Haager Übereinkommens
-vom 5. Oktober 196110 zur Befreiung ausländischer öffentlicher Urkunden
+vom 5. Oktober 196111 zur Befreiung ausländischer öffentlicher Urkunden
 von der Beglaubigung und nach dem Bundesbeschlusses vom 27. April
-197211 betreffend die Genehmigung des genannten Übereinkommens.
+197212 betreffend die Genehmigung des genannten Übereinkommens.
 
 Art. 9
 
@@ -309,7 +336,7 @@ Besondere und ausserordentliche Lagen
 tung.
 1bis In überdepartementalen besonderen oder ausserordentlichen Lagen berät und
 
-unterstützt sie die Departemente in logistischer und methodischer Hinsicht.12
+unterstützt sie die Departemente in logistischer und methodischer Hinsicht.13
 2 Sie organisiert die Alarmierung der Mitglieder des Bundesrates sowie der Bundes-
 
 kanzlerin oder des Bundeskanzlers im Ereignisfall.
@@ -318,20 +345,9 @@ kanzlerin oder des Bundeskanzlers im Ereignisfall.
 sorgt zusammen mit dem Eidgenössischen Departement für Verteidigung,
 Bevölkerungsschutz und Sport für die Aufrechterhaltung der Betriebsbereitschaft
 der geschützten Anlagen des Bundes.
-
-3. Abschnitt:
-Verwaltungseinheit der dezentralen Bundesverwaltung
-Art. 10
-1 Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB) ist der
-
-Bundeskanzlei administrativ zugeordnet.
-2 Organisation und Aufgaben des EDÖB richten sich nach der Datenschutzgesetz-
-
-gebung.
-
-10
 11
 12
+13
 
 SR 0.172.030.4
 AS 1973 347
@@ -344,12 +360,22 @@ Bundesrat, in Kraft seit 1. Jan. 2014 (AS 2013 4561).
 
 Bundesrat und Bundesverwaltung
 
+3. Abschnitt:
+Verwaltungseinheit der dezentralen Bundesverwaltung
+Art. 10
+1 Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB) ist der
+
+Bundeskanzlei administrativ zugeordnet.
+2 Organisation und Aufgaben des EDÖB richten sich nach der Datenschutzgesetz-
+
+gebung.
+
 4. Abschnitt: Schlussbestimmungen
 Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 5. Mai 199913 für die Bundeskanzlei wird aufgehoben.
+Die Organisationsverordnung vom 5. Mai 199914 für die Bundeskanzlei wird aufgehoben.
 Art. 12
 
 Änderung bisherigen Rechts
@@ -361,7 +387,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-13
+14
 
 6
 
@@ -374,9 +400,9 @@ Anhang
 (Art. 12)
 
 Änderung bisherigen Rechts
-…14
+…15
 
-14
+15
 
 Die Änderungen können unter AS 2008 5153 konsultiert werden.
 

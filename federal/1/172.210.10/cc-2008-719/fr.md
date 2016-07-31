@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordonnance du 29 octobre 2008 sur l'organisation de la Chancellerie fédérale (Org ChF)"
 short: "Org ChF"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20140101-fr-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20160801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de la Chancellerie fédérale
 172.210.10
 
 (Org ChF)
-du 29 octobre 2008 (Etat le 1er janvier 2014)
+du 29 octobre 2008 (Etat le 1er août 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -103,7 +103,8 @@ elle veille à ce que ses prestations répondent aux besoins de leurs destinatai
 
 b.
 
-elle s’attache à élaborer des procédures et des solutions administratives simples et transparentes;
+elle s’attache à élaborer des procédures et des solutions administratives
+simples et transparentes;
 
 c.
 
@@ -200,8 +201,7 @@ les noms des membres des tribunaux fédéraux;
 
 c.
 
-les noms des membres du Conseil fédéral et le nom du chancelier de la
-Confédération;
+les noms des membres du Conseil fédéral et le nom du chancelier de la Confédération;
 
 d.
 
@@ -214,16 +214,14 @@ organisations de droit public chargées de tâches administratives de la Conféd
 
 fédérale accorde un accès en ligne aux données relatives à d’autres personnes, pour
 autant que cela soit approprié et nécessaire en raison de leur fonction.
-3
+3 Elle
 
-Elle peut publier des organigrammes et d’autres répertoires ou en déléguer la
+peut publier des organigrammes et d’autres répertoires ou en déléguer la
 publication à d’autres unités administratives.
 
-4
+4 …6
 
 6
-
-…6
 
 Abrogé par l’art. 13 de l’O du 6 déc. 2013 sur les services d’annuaires de la
 Confédération exploités par l’OFIT, avec effet au 1er janv. 2014 (RO 2013 4553).
@@ -242,10 +240,39 @@ La personne concernée doit être avisée des risques inhérents à cette access
 Elle peut révoquer à tout moment son consentement à la publication élargie des
 données la concernant.
 
+Art. 5a7
+
+Banque de données EXE-BRC
+
+1 La Chancellerie fédérale exploite la banque de données EXE-BRC dans le but
+
+d’assurer la gestion, le contrôle et la coordination des affaires du Conseil fédéral.
+2 La banque de données EXE-BRC contient des informations et des documents
+
+relatifs aux affaires du Conseil fédéral ainsi que les données personnelles suivantes:
+a.
+
+les noms et les numéros de téléphone des collaborateurs de l’administration
+fédérale qui sont responsables du traitement des affaires du Conseil fédéral;
+
+b.
+
+des informations relatives aux personnes mentionnées dans les affaires du
+Conseil fédéral, dans la mesure où la législation spéciale autorise le traitement de ces données.
+
+3 La Conférence des secrétaires généraux décide, sur proposition de la Chancellerie
+
+fédérale, combien de personnes par département et à la Chancellerie fédérale ont
+accès en ligne à la banque de données EXE-BRC.
+4 La Chancellerie fédérale octroie les autorisations d’accès à la banque de données
+
+EXE-BRC aux collaborateurs de l’administration fédérale chargés de la coordination
+et de l’assurance de la qualité des affaires du Conseil fédéral, pour autant que cela
+soit opportun et nécessaire.
 Art. 6
 
 Publication de la Jurisprudence des autorités administratives de
-la Confédération et d’études, d’évaluations et de rapports externes7
+la Confédération et d’études, d’évaluations et de rapports externes8
 
 1 La Chancellerie fédérale publie, en collaboration avec les services concernés, les
 
@@ -257,9 +284,23 @@ des autorités fédérales, JAAC). Elle publie périodiquement la JAAC sous form
 
 des études, des évaluations et des rapports élaborés à l’extérieur de l’administration
 fédérale. La publication s’accompagne d’indications, notamment sur le donneur
+7
+8
+
+4
+
+Introduit par le ch. I de l’O du 17 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2311).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6177).
+
+Organisation de la Chancellerie fédérale. O
+
+172.210.10
+
 d’ouvrage, le mandataire, les coûts et le budget auquel ces derniers sont imputés.
-Elle a lieu de façon décentralisée et relève des départements et des offices.8
-Art. 6a9
+Elle a lieu de façon décentralisée et relève des départements et des offices.9
+Art. 6a10
 
 Portail des autorités
 
@@ -278,24 +319,6 @@ de la communication
 départements et des offices qui en font la demande.
 2 Elle veille à l’uniformité de l’identité visuelle de l’administration fédérale.
 3 Elle gère le Centre de presse du Palais fédéral.
-
-7
-8
-9
-
-4
-
-Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6177).
-Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6177).
-Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6177).
-
-Organisation de la Chancellerie fédérale. O
-
-172.210.10
-
 4 Elle gère le forum politique de la Confédération (Käfigturm), conjointement avec
 
 les Services du Parlement.
@@ -316,7 +339,7 @@ tâches publiques dans l’intérêt du pays tout entier;
 
 b.
 
-l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers10 et de l’arrêté fédéral du 27 avril 197211
+l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers11 et de l’arrêté fédéral du 27 avril 197212
 approuvant ladite convention.
 
 Art. 9
@@ -326,10 +349,26 @@ Situations particulières ou extraordinaires
 1 La Chancellerie fédérale assure la formation à la gestion des crises par l’adminis-
 
 tration fédérale.
-1bis Elle conseille et soutient les départements d’un point de vue logistique et métho-
+9
+10
+11
+12
 
-dologique dans les situations particulières ou extraordinaires qui concernent plus
-d’un département.12
+Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6177).
+Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6177).
+RS 0.172.030.4
+RO 1973 346
+
+5
+
+172.210.10
+
+Conseil fédéral et administration fédérale
+
+1bis Elle conseille et soutient les départements d’un point de vue logistique et méthodologique dans les situations particulières ou extraordinaires qui concernent plus
+d’un département.13
 2 Elle organise l’alerte des membres du Conseil fédéral et du chancelier de la Confé-
 
 dération en cas d’événement grave.
@@ -348,20 +387,6 @@ administrativement à la Chancellerie fédérale.
 2 L’organisation et les tâches du PFPDT sont régies par la législation sur la protec-
 
 tion des données.
-10
-11
-12
-
-RS 0.172.030.4
-RO 1973 346
-Introduit par le ch. 2 de l’annexe à l’O du 29 nov. 2013 sur l’organisation du CF, en
-vigueur depuis le 1er janv. 2014 (RO 2013 4561).
-
-5
-
-172.210.10
-
-Conseil fédéral et administration fédérale
 
 Section 4
 
@@ -371,7 +396,7 @@ Art. 11
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale13 est
+L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale14 est
 abrogée.
 Art. 12
 
@@ -385,9 +410,12 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
 13
+14
 
 6
 
+Introduit par le ch. 2 de l’annexe à l’O du 29 nov. 2013 sur l’organisation du CF, en
+vigueur depuis le 1er janv. 2014 (RO 2013 4561).
 [RO 1999 1757, 2002 2827 ch. III, 2004 4521, 2007 349 4477 ch. IV 7]
 
 Organisation de la Chancellerie fédérale. O
@@ -397,9 +425,9 @@ Annexe
 (art. 12)
 
 Modification du droit en vigueur
-…14
+…15
 
-14
+15
 
 Les mod. peuvent être consultées au RO 2008 5153.
 
