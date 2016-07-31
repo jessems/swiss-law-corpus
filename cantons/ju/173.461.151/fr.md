@@ -1,83 +1,58 @@
 ---
 jurisdiction: "JU"
 number: "173.461.151"
-title: "Ordonnance concernant les heures supplémentaires et les indemnités des huissiers"
+title: "Ordonnance concernant l'habillement des huissiers"
 lang: "fr"
-version: "2010-03-02"
-source: "https://www.lexfind.ch/tolv/48503/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/48505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9149"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-173.461.151
+Ordonnance concernant l'habillement des huissiers[^1]
 
-Ordonnance
-concernant les heures supplémentaires et les indemnités des
-huissiers
 du 2 mars 2010
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 13, alinéa 3, et 19 de la loi du 26 octobre 1978 sur le statut des
-magistrats, fonctionnaires et employés de la République et Canton du Jura1),
-vu les articles 12 et 13 du décret du 6 décembre 1978 concernant le
-traitement des magistrats, fonctionnaires et employés de la République et
-Canton du Jura2),
+
+vu les articles 13, alinéa 3, et 19 de la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires et employés de la République et Canton du Jura[^2],
+
+vu les articles 12 et 13 du décret du 6 décembre 1978 concernant le traitement des magistrats, fonctionnaires et employés de la République et Canton du Jura[^3],
+
 arrête :
 
-Champ
-d'application
+###### Article premier[^4] Champ d'application
 
-Article premier La présente ordonnance règle le régime des heures
-supplémentaires et des indemnités applicable aux huissiers de l'Etat.
+La présente ordonnance règle l'habillement des huissiers.
 
-Terminologie
+###### Art. 2 Terminologie
 
-Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
-personnes s'appliquent indifféremment aux femmes et aux hommes.
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Heures
-supplémentaires
+###### Art. 3[^5]
 
-Art. 3 Les heures supplémentaires des huissiers accomplies le samedi sont
-compensées à raison d'une heure de congé pour une heure de travail
-supplémentaire.
+###### Art. 4 Habillement
 
-Habillement
+<sup>1</sup> Dans le cadre de leur fonction, les huissiers portent un complet et une cravate.
 
-Art. 4 1 Dans le cadre de leur fonction, les huissiers portent un complet et
-une cravate.
-2 Ils reçoivent une indemnité annuelle d'habillement de 450 francs.
+<sup>2</sup> Ils reçoivent une indemnité annuelle d'habillement de 450 francs.
 
-Renvoi
+###### Art. 5[^5]
 
-Art. 5 Au surplus, s'appliquent aux huissiers les dispositions relatives aux
-heures supplémentaires et aux indemnités des autres agents publics.
+###### Art. 6 Abrogation
 
-Abrogation
+L'ordonnance du 2 septembre 1980 concernant les indemnités pour dépenses spéciales accordées aux huissiers de la République et Canton du Jura est abrogée.
 
-Art. 6 L'ordonnance du 2 septembre 1980 concernant les indemnités pour
-dépenses spéciales accordées aux huissiers de la République et Canton du
-Jura est abrogée.
+###### Art. 7 Entrée en vigueur
 
-1
+La présente ordonnance entre en vigueur immédiatement.
 
-173.461.151
-
-Entrée en
-vigueur
-
-Art. 7 La présente ordonnance entre en vigueur immédiatement.
 Delémont, le 2 mars 2010
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Charles Juillard
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Charles Juillard Le chancelier : Sigismond Jacquod
 
-1)
-2)
-
-RSJU 173.11
-RSJU 173.411
-
-2
+[^1]: Nouvelle teneur du titre selon l'article 21 de l'ordonnance du 1er décembre 2015 relative aux indemnités versées aux employés de l'Etat pour inconvénients particuliers, en vigueur depuis le 1er août 2016 (RSJU 173.462)
+[^2]: RSJU 173.11
+[^3]: RSJU 173.411
+[^4]: Nouvelle teneur selon l'article 21 de l'ordonnance du 1er décembre 2015 relative aux indemnités versées aux employés de l'Etat pour inconvénients particuliers, en vigueur depuis le 1er août 2016 (RSJU 173.462)
+[^5]: Abrogé par l'article 21 de l'ordonnance du 1er décembre 2015 relative aux indemnités versées aux employés de l'Etat pour inconvénients particuliers, en vigueur depuis le 1er août 2016 (RSJU 173.462)
