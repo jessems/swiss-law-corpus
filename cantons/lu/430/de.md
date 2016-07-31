@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "430"
 title: "Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53741/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/184717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10104"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 430
 Gesetz
 über die Berufsbildung und die Weiterbildung
 (BWG)
-vom 12. September 2005 (Stand 1. August 2013)
+vom 12. September 2005 (Stand 1. August 2016)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 26. Oktober 2004 1,
@@ -418,14 +418,18 @@ schulischen Diensten zusammen.
 Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und
 Pflichten der Zusammenarbeit wie die Lehrpersonen.
 
-6 Berufsbildnerinnen und Berufsbildner
-§ 25
+§ 24a *
 
-Begriff und beruflicher Auftrag
-Berufsbildnerinnen und Berufsbildner vermitteln in der beruflichen Grundbildung in
-Lehrbetrieben oder in überbetrieblichen Kursen die berufliche Praxis.
+Verbot der Unterrichtstätigkeit
+Lehrpersonen und Fachpersonen der schulischen Dienste, denen die persönlichen
+Eigenschaften zur Erfüllung des Bildungs- und Erziehungsauftrags der Berufs- und der
+Weiterbildung fehlen, wird die Tätigkeit an Schulen im Kanton Luzern verboten.
 1
 
+2
+
+Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulbehörden oder
+von Amtes wegen.
 4
 
 Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente
@@ -436,6 +440,14 @@ Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde in den §§ 24, 28, 3
 8
 
 Nr. 430
+
+6 Berufsbildnerinnen und Berufsbildner
+§ 25
+
+Begriff und beruflicher Auftrag
+Berufsbildnerinnen und Berufsbildner vermitteln in der beruflichen Grundbildung in
+Lehrbetrieben oder in überbetrieblichen Kursen die berufliche Praxis.
+1
 
 2
 
@@ -485,15 +497,16 @@ eidgenössischen Vorgaben verantwortlich.
 3
 
 Er kann öffentlich-rechtliche und private Trägerschaften mit der Führung von Bildungsinstitutionen der Berufsbildung beauftragen.
+
+Nr. 430
+
+9
+
 4
 
 Der Kanton arbeitet beim Vollzug dieses Gesetzes und des Bundesgesetzes über die
 Berufsbildung mit dem Bund, den anderen Kantonen und den Organisationen der
 Arbeitswelt zusammen.
-
-Nr. 430
-
-9
 
 § 30
 
@@ -550,16 +563,16 @@ Trägerschaft; er kann es auch durch öffentlich-rechtliche oder privatrechtlich
 Bildungsinstitutionen, die Vorbereitungskurse für Berufs- und höhere Fachprüfungen
 anbieten, und höhere Fachschulen werden von privatrechtlichen Dritten und vom
 Kanton getragen.
-4
-
-Das Angebot der berufsorientierten und der allgemeinen Weiterbildung wird in erster
-Linie durch privatrechtliche Trägerschaften erbracht. Der Kanton ergänzt das Angebot
-durch seine Bildungsinstitutionen subsidiär und sorgt für gute Rahmenbedingungen.
 
 10
 
 Nr. 430
 
+4
+
+Das Angebot der berufsorientierten und der allgemeinen Weiterbildung wird in erster
+Linie durch privatrechtliche Trägerschaften erbracht. Der Kanton ergänzt das Angebot
+durch seine Bildungsinstitutionen subsidiär und sorgt für gute Rahmenbedingungen.
 Der Kantonsrat5 beschliesst über die Errichtung und Aufhebung kantonaler Berufsfachschulen, Fachmittelschulen und höherer Fachschulen.
 5
 
@@ -611,21 +624,21 @@ Das Bildungs- und Kulturdepartement ist für die Durchführung der Qualifikation
 3
 
 Der Regierungsrat setzt eine kantonale Prüfungskommission ein, welche die Qualifikationsverfahren überwacht und über das Bestehen der Abschlussprüfungen entscheidet.
-4
-
-Das Nähere wird in einer Verordnung geregelt.
-
-5
-
-Für die übrigen Bereiche der Berufsbildung regeln die Trägerschaften die Qualifikationsverfahren im Rahmen der Rechtsordnung.
 5
 
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in
 den §§ 32 und 47 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 
 Nr. 430
+4
 
 11
+
+Das Nähere wird in einer Verordnung geregelt.
+
+5
+
+Für die übrigen Bereiche der Berufsbildung regeln die Trägerschaften die Qualifikationsverfahren im Rahmen der Rechtsordnung.
 
 8 Organe
 § 36
@@ -676,26 +689,29 @@ trifft geeignete Massnahmen für die Qualitätssicherung und -entwicklung,
 d.
 beaufsichtigt die Lehrverhältnisse und die Bildungsinstitutionen der beruflichen
 Grundbildung und der höheren Berufsbildung,
-e.
-betreibt ein aktives Lehrstellenmarketing und fördert Lehrbetriebsverbunde sowie
-andere überbetriebliche Zusammenarbeitsformen,
-f.
-berät die Lernenden, die Lehrbetriebe, die Bildungsinstitutionen und das Bildungs- und Kulturdepartement in allen Fragen der Berufs- und der Weiterbildung,
-g.
-arbeitet mit den Bildungsinstitutionen, den Organisationen der Arbeitswelt und
-den Lehrbetrieben zusammen,
 1
 
 12
-h.
-i.
-j.
 
 Nr. 430
+
+e.
+
+betreibt ein aktives Lehrstellenmarketing und fördert Lehrbetriebsverbunde sowie
+andere überbetriebliche Zusammenarbeitsformen,
+berät die Lernenden, die Lehrbetriebe, die Bildungsinstitutionen und das Bildungs- und Kulturdepartement in allen Fragen der Berufs- und der Weiterbildung,
+arbeitet mit den Bildungsinstitutionen, den Organisationen der Arbeitswelt und
+den Lehrbetrieben zusammen,
 fördert und koordiniert die Weiterbildung in enger Zusammenarbeit mit den Anbieterinnen,
 trifft geeignete Massnahmen für die Nachholbildung von Erwachsenen,
 sorgt für die ausreichende Information und Beratung der Bevölkerung über das
 Berufs- und Weiterbildungsangebot im Kanton.
+
+f.
+g.
+h.
+i.
+j.
 
 § 39 *
 
@@ -744,6 +760,10 @@ und berücksichtigt deren Anliegen bei der Ausgestaltung der Bildungsangebote.
 
 …
 
+Nr. 430
+
+13
+
 9 Private Anbieterinnen
 § 42
 
@@ -751,10 +771,6 @@ Begriff
 Private Anbieterinnen sind Bildungsinstitutionen im Bereich der Berufsbildung und der
 Weiterbildung mit einer privaten Trägerschaft.
 1
-
-Nr. 430
-
-13
 
 § 43
 
@@ -807,6 +823,10 @@ Kostenträger Beiträge entrichten.
 Die Kosten der übrigen Bildungsinstitutionen tragen die jeweiligen Träger, soweit nicht
 andere Kostenträger Beiträge entrichten.
 
+14
+
+Nr. 430
+
 § 47
 
 Kantonsbeiträge
@@ -814,10 +834,6 @@ Bei in kantonalem Auftrag tätigen Bildungsinstitutionen im Bereich der beruflic
 Grundbildung und der höheren Berufsbildung decken die Kantonsbeiträge die nach
 Abzug der Bundesbeiträge, der zumutbaren Eigenleistungen und weiterer Erträge verbleibenden Kosten. Die Beitragsberechnung richtet sich nach den Vorschriften des Bundes.
 1
-
-14
-
-Nr. 430
 
 2
 
@@ -975,7 +991,7 @@ Der Regierungsrat bestimmt das Inkrafttreten. 11
 
 2
 
-Das Gesetz unterliegt der Volksabstimmung. 12
+Das Gesetz unterliegt der Volksabstimmung.12
 
 11
 
@@ -996,6 +1012,7 @@ Erlass
 § 3 Abs. 3
 §6
 § 11 Abs. 1, a.
+§ 24a
 § 32 Abs. 1
 § 36 Abs. 1, c .
 § 36 Abs. 1, d .
@@ -1018,6 +1035,7 @@ Beschlussdatum
 10.12.2012
 06.11.2007
 06.11.2007
+14.03.2016
 06.11.2007
 06.11.2007
 06.11.2007
@@ -1040,6 +1058,7 @@ Inkrafttreten
 01.08.2013
 20.01.2008
 20.01.2008
+01.08.2016
 20.01.2008
 20.01.2008
 20.01.2008
@@ -1062,6 +1081,7 @@ geändert
 geändert
 Titel geändert
 geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1084,6 +1104,7 @@ G 2008 3
 G 2013 133
 G 2008 3
 G 2008 3
+G 2016 73
 G 2008 3
 G 2008 3
 G 2008 3
@@ -1126,6 +1147,7 @@ Beschlussdatum
 11.03.2013
 11.03.2013
 11.03.2013
+14.03.2016
 
 Inkrafttreten
 01.08.2006
@@ -1148,6 +1170,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2016
 
 Element
 Erlass
@@ -1170,6 +1193,7 @@ Erlass
 § 48 Abs. 1
 § 48 Abs. 2
 § 48 Abs. 4
+§ 24a
 
 Änderung
 Erstfassung
@@ -1192,6 +1216,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 K 2005 2243 | G 2006 97
@@ -1214,6 +1239,7 @@ G 2013 133
 G 2013 225
 G 2013 225
 G 2013 225
+G 2016 73
 
 Nr. 430-A1
 
