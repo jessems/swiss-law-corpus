@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/22583/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/22587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -691,25 +691,22 @@ b) Urlaub von 21 bis zu 364 Tagen: die Gehaltszahlung wird für eine Zeit
 unterbrochen, die der Anzahl nicht erteilter Unterrichtstage entspricht,
 zuzüglich einer Anzahl Tage, die dem Anspruch auf Ferien, Feiertage
 und unterrichtsfreie Zeiten entspricht; die Anzahl der Tage, während
-der die Gehaltszahlung unterbrochen wird, wird wie folgt berechnet: 1)
+der die Gehaltszahlung unterbrochen wird, wird wie folgt berechnet:
 Anzahl nicht erteilter Unterrichtstage  7  52
 Anzahl Schultage des laufenden Schuljahres
 
 c) Urlaub von einem Jahr und mehr: die Gehaltszahlung wird während der
 ganzen Urlaubsdauer unterbrochen.
-1) Datum des Inkrafttretens des Artikels 41 Bst. b: 1.8.2016 (siehe Art. 59).
-
 Art. 42
+
 Urlaub bei Heirat oder Eintragung einer Partnerschaft
+
 Der Heiratsurlaub oder der Urlaub bei Eintragung einer Partnerschaft kann
 nur zum Zeitpunkt des betreffenden Ereignisses und an den vorhergehenden
 oder darauffolgenden Tagen bezogen werden.
 Art. 43
-
 Urlaub nach vollendetem 15. Dienstjahr
-
 1 Den Lehrpersonen der obligatorischen Schule wird nach dem vollendeten
-
 15. Dienstjahr ein bezahlter Urlaub gewährt.
 2 Der Urlaub beträgt, je nach dem Beschäftigungsgrad im 15. Dienstjahr,
 zwei Wochen (zehn Schultage).
@@ -727,6 +724,7 @@ Dienstfahrten
 Lehrperson zu einem anderen Arbeitsort als dem Unterrichtsort.
 Ausgenommen davon sind die Fahrten innerhalb desselben
 Primarschulkreises.
+
 13
 
 415.0.11
@@ -860,10 +858,9 @@ b) für Lehrpersonen, die nicht unter Vertrag stehen, gelten die Artikel 48,
 Dauer bezahlt, die der Anzahl erteilter Unterrichtstage entspricht, zuzüglich
 einer Anzahl Tage, die den Ferienanspruch, die Feiertage und die
 unterrichtsfreie Zeit berücksichtigt. Die Anzahl Tage, für die der Lohn
-bezahlt wird, wird wie folgt berechnet: 1)
+bezahlt wird, wird wie folgt berechnet:
 Anzahl erteilter Unterrichtstage  7  52
 Anzahl Schultage des laufenden Schuljahres
-1) Datum des Inkrafttretens des Artikels 53 Abs. 2: 1.8.2016 (siehe Art. 59).
 
 Art. 54
 
