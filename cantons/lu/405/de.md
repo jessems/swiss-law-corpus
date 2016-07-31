@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/53935/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/53937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 405
 Verordnung
 zum Gesetz über die Volksschulbildung
 (Volksschulbildungsverordnung, VBV)
-vom 16. Dezember 2008 (Stand 1. Januar 2015)
+vom 16. Dezember 2008 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom
@@ -31,8 +31,8 @@ folgenden Kalenderjahres.
 
 2
 
-Die Schulpflege entscheidet über den Zeitpunkt des Unterrichtsbeginns im Rahmen der
-kantonalen Vorgaben. *
+Die Bildungskommission entscheidet über den Zeitpunkt des Unterrichtsbeginns im
+Rahmen der kantonalen Vorgaben. *
 
 § 2*
 1
@@ -62,21 +62,20 @@ Nr. 405
 3
 
 Das Bildungs- und Kulturdepartement legt den Ferienplan mit den für alle Gemeinden
-verbindlichen Weihnachts- und Frühjahrsferien fest und bestimmt für die variablen Ferien im Herbst, in der Fasnachtszeit und im Sommer die Eckdaten. Die Schulpflege legt
-auf Antrag der Schulleitung die variablen Ferien fest.
+verbindlichen Weihnachts- und Frühjahrsferien fest und bestimmt für die variablen Ferien im Herbst, in der Fasnachtszeit und im Sommer die Eckdaten. Die Bildungskommission legt auf Antrag der Schulleitung die variablen Ferien fest. *
 4
 
 Die Tage nach Auffahrt und Fronleichnam sind unterrichtsfrei.
 
 5
 
-Die Schulpflege kann Lernenden erlauben, dem Unterricht während höchstens vier
-Halbtagen pro Schuljahr ohne Vorliegen von Dispensationsgründen fernzubleiben (Jokertage).
+Die Bildungskommission kann Lernenden erlauben, dem Unterricht während höchstens vier Halbtagen pro Schuljahr ohne Vorliegen von Dispensationsgründen fernzubleiben (Jokertage). *
 
 § 3
 
 Unterrichtszeiten
-Die Schulpflege legt im Rahmen der kantonalen Vorgaben die wöchentlichen Schulhalbtage, die schulfreien Halbtage und allfällige Blockzeiten fest.
+Die Bildungskommission legt im Rahmen der kantonalen Vorgaben die wöchentlichen
+Schulhalbtage, die schulfreien Halbtage und allfällige Blockzeiten fest. *
 1
 
 2
@@ -123,15 +122,15 @@ Der Unterricht in der Basisstufe findet mindestens an fünf Vormittagen statt.
 
 Der Eintritt in die Basisstufe ist halbjährlich möglich.
 
-Nr. 405
-
-3
-
 § 3c *
 
 Gliederung und Modelle der Sekundarschule
-Die Sekundarschule gliedert sich in die Niveaus A (höhere Anforderungen), B (erweiterte Anforderungen), C (grundlegende Anforderungen) und D (grundlegende Anforderungen mit individuellen Lernzielen).
+Die Sekundarschule gliedert sich in die Niveaus A (höhere Anforderungen), B (erweiterte Anforderungen) und C (grundlegende Anforderungen). *
 1
+
+Nr. 405
+
+3
 
 2
 
@@ -149,8 +148,7 @@ Beim integrierten Modell werden die Stammklassen niveauübergreifend geführt.
 
 6
 
-Die Lernenden des Niveaus D werden gemäss den Bestimmungen der Verordnung über
-die Förderangebote vom 12. April 20112 integrativ im Niveau C unterrichtet.
+…*
 
 § 3d *
 1
@@ -185,31 +183,31 @@ Lernende pro Jahrgang benötigt.
 § 4
 
 Schulkreise
-Der Gemeinderat legt auf Antrag der Schulpflege die Schulkreise für die Kindergartenstufe und die Primarstufe fest.
+Der Gemeinderat legt auf Antrag der Bildungskommission die Schulkreise für die Kindergartenstufe und die Primarstufe fest. *
 1
-
-2
-
-SRL Nr. 406 (G 2011 135)
-
-4
-
-Nr. 405
 
 § 5
 
 Wohnort
 
-Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. März 1999 3
+Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. März 1999 2
 gilt der Aufenthaltsort der Lernenden.
 1
 
 § 6
 
 Eröffnung und Schliessung von Klassen und Zuteilung der Lernenden
-Die Schulpflege eröffnet und schliesst Klassen im Rahmen der kantonalen Vorgaben
-und des vom Gemeinderat genehmigten Leistungsauftrages.
+Die Bildungskommission eröffnet und schliesst Klassen im Rahmen der kantonalen
+Vorgaben und des vom Gemeinderat genehmigten Leistungsauftrages. *
 1
+
+2
+
+SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4
+
+Nr. 405
 
 2
 
@@ -242,12 +240,10 @@ eine Regelklasse aufgenommen.
 
 Klassengrössen
 Die Klassengrössen betragen *
-a.
-für Kindergartenklassen mindestens 12 und höchstens 22 Lernende,
+a. * für Kindergartenklassen mindestens 16 und höchstens 22 Lernende,
 b.
 für Basisstufenklassen mindestens 16 und höchstens 24 Lernende,
-c.
-für Klassen der Primarschule mindestens 15 und höchstens 22 Lernende,
+c. * für Klassen der Primarschule mindestens 16 und höchstens 22 Lernende,
 d.
 für Klassen der Niveaus A und B der Sekundarschule mindestens 15 und höchstens 24 Lernende,
 e.
@@ -258,19 +254,10 @@ für Stammklassen im integrierten Modell mindestens 15 und höchstens 22 Lernend
 g. * in den Fächern Technisches Gestalten und Hauswirtschaft mindestens 8 und
 höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6 und höchstens 12
 Lernende.
+2
+Bei integrativer Sonderschulung von behinderten Kindern gilt der Maximalbestand gemäss Verordnung über die Sonderschulung vom 11. Dezember 20073.
 1
 
-3
-
-SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 405
-
-5
-
-2
-
-Bei integrativer Sonderschulung von behinderten Kindern gilt der Maximalbestand gemäss Verordnung über die Sonderschulung vom 11. Dezember 20074.
 3
 
 3. bis 6. Klassen der Primarschule mit 20 und mehr Lernenden erhalten eine zusätzliche Lektion für den Fremdsprachenunterricht.
@@ -281,6 +268,13 @@ der deutschen Sprache ist bei der Klassenbildung angemessen zu berücksichtigen.
 5
 
 Die Dienststelle Volksschulbildung kann Ausnahmen von den Höchst- und Mindestbeständen bewilligen.
+3
+
+SRL Nr. 409
+
+Nr. 405
+
+5
 
 2 Betriebliche Bestimmungen
 § 8
@@ -323,14 +317,6 @@ Beurteilung von neuen Lehrmitteln,
 b.
 Planung der Einführung neuer Lehrmittel.
 
-4
-
-SRL Nr. 409
-
-6
-
-Nr. 405
-
 § 9
 1
 
@@ -351,7 +337,11 @@ Lernende können auf begründetes Gesuch der Erziehungsberechtigten hin vom Unte
 2
 
 Für Dispensationen vom Unterricht ist bis zu drei Tagen die Klassenlehrperson, für längere Dispensationen sowie für generelle Dispensationen von einzelnen Fächern die
-Schulleitung zuständig. Die Schulpflege erlässt Richtlinien.
+Schulleitung zuständig. Die Bildungskommission erlässt Richtlinien. *
+
+6
+
+Nr. 405
 
 § 11
 
@@ -380,8 +370,7 @@ Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunte
 letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre zurückliegt. *
 3
 
-Die Schulpflege ordnet auf Antrag der Schulleitung ausserordentliche organisatorische
-Sicherheitsmassnahmen an.
+Die Bildungskommission ordnet auf Antrag der Schulleitung ausserordentliche organisatorische Sicherheitsmassnahmen an. *
 
 § 13
 
@@ -389,10 +378,6 @@ Schulweg und Schultransporte
 Für die Lernenden auf dem Schulweg sind die Erziehungsberechtigten verantwortlich.
 Vorbehalten bleibt der von der Gemeinde organisierte Schultransport.
 1
-
-Nr. 405
-
-7
 
 2
 
@@ -418,7 +403,13 @@ b.
 Betreuungselement II: Mittagsverpflegung, Ruhezeit/Bewegungszeit,
 c.
 Betreuungselement III: 13.30–15.30 Uhr (inkl. Unterstützung bei den Hausaufgaben),
+
+Nr. 405
+
+7
+
 d.
+
 Betreuungselement IV: 15.30–18.00 Uhr (inkl. Unterstützung bei den Hausaufgaben).
 Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenpläne ihrer Schulen angepasst werden.
 3
@@ -428,6 +419,23 @@ Die Gemeinden erheben den Bedarf an schul- und familienergänzenden Tagesstruktu
 
 Die Gemeinden können die Angebote selbst oder mit anderen Gemeinden erbringen
 oder durch Private erbringen lassen.
+
+§ 14a *
+
+Frühe Sprachförderung
+In Gemeinden mit Angeboten der frühen Sprachförderung kann die Schulleitung für
+Kinder mit unzureichenden Deutschkenntnissen im Hinblick auf den obligatorischen
+Kindergarteneintritt den Besuch eines Angebots der frühen Sprachförderung verfügen.
+1
+
+2
+
+Die Dienststelle Volksschulbildung stellt ein Instrument zur Sprachstandserhebung zur
+Verfügung.
+3
+
+Die Gemeinden können von den Erziehungsberechtigten einen einkommensabhängigen
+Beitrag verlangen, der höchstens die Hälfte der Kosten deckt.
 
 3 Private Anbieterinnen
 § 15
@@ -450,17 +458,16 @@ Lehrpersonen eine gleichwertige pädagogische Ausbildung vorweisen können wie
 die der öffentlichen Schulen und
 c.
 der Lehrplan den kantonalen Vorschriften entspricht.
-
-8
 3
-
-Nr. 405
 Eine Privatunterricht erteilende Person darf nicht mehr als vier Lernende unterrichten.
-
 4
 
 Die Dienststelle Volksschulbildung prüft, ob das für die öffentlichen Schulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen und Anbieter erreicht wird. Bei ungenügendem Unterricht wird die Bewilligung entzogen und die
 Einweisung der Lernenden in eine öffentliche Schule verfügt.
+
+8
+
+Nr. 405
 
 § 16
 
@@ -513,14 +520,13 @@ Kindes- und Erwachsenenschutzbehörde informiert. *
 Der oder dem betroffenen Lernenden ist vor Anordnung einer Disziplinarmassnahme
 das rechtliche Gehör zu gewähren. Bei Disziplinarmassnahmen gemäss Absatz 1 d–h
 sind die Erziehungsberechtigten ebenfalls anzuhören.
+5
+
+Ist ein sofortiger Schulausschluss angezeigt, kann von einer vorgängigen Anhörung abgesehen werden. Die Anhörung ist so bald als möglich nachzuholen.
 
 Nr. 405
 
 9
-
-5
-
-Ist ein sofortiger Schulausschluss angezeigt, kann von einer vorgängigen Anhörung abgesehen werden. Die Anhörung ist so bald als möglich nachzuholen.
 
 § 19
 
@@ -551,8 +557,7 @@ Eingezogene Gegenstände sind zur Rückgabe an die Erziehungsberechtigten bereit
 Straftatbestände
 Erziehungsberechtigte, die für unentschuldigte Schulversäumnisse von Lernenden verantwortlich sind oder die nicht an angeordneten Gesprächen teilnehmen, können von der
 Schulleitung mit einer Ordnungsbusse bis zu 1500 Franken gebüsst werden. Im Wiederholungsfall können die verantwortlichen Erziehungsberechtigten, sofern sie von der
-Schulleitung bereits mit einer Ordnungsbusse bestraft worden sind, von der Schulpflege
-mit einer Busse bis zu 3000 Franken bestraft werden. *
+Schulleitung bereits mit einer Ordnungsbusse bestraft worden sind, von der Bildungskommission mit einer Busse bis zu 3000 Franken bestraft werden. *
 1
 
 2
@@ -565,34 +570,26 @@ Kulturdepartement mit einer Busse bis zu 3000 Franken bestraft werden.
 5 Lehrpersonen
 § 22
 1
-2
 
 Ausbildung
 Lehrpersonen verfügen in der Regel über eine stufen- und fachgemässe Ausbildung.
 
+2
+
 Stellen können ausnahmsweise mit Lehrpersonen besetzt werden, welche nicht oder
 noch nicht über eine stufen- und fachgemässe Ausbildung verfügen, falls keine qualifizierten und geeigneten Bewerberinnen oder Bewerber vorhanden sind.
-
-10
-
-Nr. 405
-
 3
 
 Die Dienststelle Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen
 ohne stufen- oder fachgemässe Ausbildung im Einzelfall befristen oder verbieten.
 
-§ 23
+§ 23 *
 
-Verbot der Unterrichtstätigkeit
-Lehrpersonen, welchen die menschlichen Eigenschaften zur Erfüllung des Bildungsund Erziehungsauftrags der Volksschule fehlen, wird die Unterrichtstätigkeit an Schulen
-im Kanton Luzern verboten.
-1
+…
 
-2
+10
 
-Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulpflege oder von
-Amtes wegen.
+Nr. 405
 
 6 Qualitätsmanagement
 § 23a *
@@ -609,8 +606,7 @@ festlegen.
 § 24
 
 Interne Evaluation
-Die zuständige Schulleitung führt die interne Evaluation im Rahmen der von der
-Schulpflege genehmigten mehrjährigen Planung durch.
+Die zuständige Schulleitung führt die interne Evaluation im Rahmen der von der Bildungskommission genehmigten mehrjährigen Planung durch. *
 1
 
 2
@@ -619,7 +615,7 @@ Sie berücksichtigt dabei die verschiedenen Bereiche der Schule und bezieht sowo
 an der Schule beteiligten als auch aussenstehende Personen mit ein.
 3
 
-Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleiteten Massnahmenplan in einem Bericht an die Schulpflege festgehalten.
+Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleiteten Massnahmenplan in einem Bericht an die Bildungskommission festgehalten. *
 
 § 25
 
@@ -633,17 +629,11 @@ einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch. *
 Die Schulleitung stellt der Dienststelle Volksschulbildung die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen für die Durchführung der externen Evaluation.
 3
 
-Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Schulpflege einen Bericht über die Evaluationsergebnisse. Der Bericht ist zu veröffentlichen.
-Die Dienststelle entscheidet über den Inhalt und die Form der Veröffentlichung. *
-
-Nr. 405
-
-11
-
+Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Bildungskommission einen Bericht über die Evaluationsergebnisse. Der Bericht ist zu veröffentlichen. Die Dienststelle entscheidet über den Inhalt und die Form der Veröffentlichung. *
 4
 
 Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der
-Schulpflege einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist.
+Bildungskommission einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist. *
 
 7 Finanzielles
 § 26 *
@@ -652,6 +642,10 @@ Berechnungsgrundlagen der Kantonsbeiträge
 Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten der drei letzten
 verfügbaren Jahre von der Dienststelle Volksschulbildung jährlich neu berechnet.
 1
+
+Nr. 405
+
+11
 
 2
 
@@ -701,26 +695,35 @@ d.
 Betreuungselement IV:
 6 Anteile
 3
-Sofern Gemeinden schul- und familienergänzende Tagesstrukturen zusammen mit anderen Gemeinden anbieten, haben die Wohnortsgemeinden die Schulgeldkosten zu übernehmen.
+Sofern Gemeinden schul- und familienergänzende Tagesstrukturen zusammen mit
+anderen Gemeinden anbieten, haben die Wohnortsgemeinden die Schulgeldkosten zu
+übernehmen.
 
-12
+§ 28a *
 
-Nr. 405
-
-§ 29 *
-
-Regionale Angebote
-Die Dienststelle Volksschulbildung kann für die Führung von regionalen Angeboten
-Leistungsvereinbarungen abschliessen.
+Beiträge an die frühe Sprachförderung
+Der Kanton leistet den Gemeinden Beiträge an die frühe Sprachförderung von Kindern,
+die gemäss Sprachstandserhebung im Hinblick auf den Kindergarten über unzureichende
+Deutschkenntnisse verfügen und im Jahr vor dem obligatorischen Kindergarteneintritt
+ein Angebot der frühen Sprachförderung besuchen.
 1
 
 2
 
-Die Höhe der Kantonsbeiträge richtet sich nach § 62 des Gesetzes über die Volksschulbildung.
+Die Beiträge werden in Form von Pauschalen pro Halbtag geleistet, an welchem ein
+Kind ein Angebot der frühen Sprachförderung gemäss Absatz 1 besucht.
 3
 
-Die Wohnortsgemeinden übernehmen für ihre Lernenden die Schulgeldkosten, die nach
-Abzug des Kantonsbeitrags verbleiben.
+Die Pauschalen orientieren sich an den Durchschnittskosten entsprechender Angebote
+und sollen durchschnittlich einen Viertel der Kosten decken.
+
+§ 29 *
+
+…
+
+12
+
+Nr. 405
 
 § 30
 1
@@ -756,18 +759,10 @@ Besuchen Lernende während eines Spitalaufenthalts den Unterricht in einer Spita
 § 32
 
 Rechtsmittel
-Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung und des Gesetzes über die Verwaltungsrechtspflege5 schriftlich und begründet Beschwerde geführt werden.
+Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung und des Gesetzes über die Verwaltungsrechtspflege4 schriftlich und begründet Beschwerde geführt werden.
 1
 
-5
-
-SRL Nr. 40
-
-Nr. 405
-
 § 33
-
-13
 
 Übergangsbestimmungen *
 § 28 findet Anwendung, sobald die Gemeinden die schul- und familienergänzenden Tagesstrukturen gemäss den §§ 36 und 67 Absatz 4 des Volksschulbildungsgesetzes eingeführt haben.
@@ -782,21 +777,29 @@ Die Vorgaben gemäss den §§ 3c, 3d und 3e gelten ab Sekundarschuljahrgang
 Der halbjährliche Eintritt nach § 3a Absatz 3 ist möglich, sobald die Gemeinde den
 zweijährigen Kindergarten eingeführt hat. *
 
+4
+
+SRL Nr. 40
+
+Nr. 405
+
 § 34
 
 Aufhebung eines Erlasses
-Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) vom 21. Dezember 19996 wird aufgehoben.
+Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) vom 21. Dezember 19995 wird aufgehoben.
 1
 
 § 35
 1
 
-6
+5
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
 
 G 1999 369 (SRL Nr. 405)
+
+13
 
 14
 
@@ -806,27 +809,48 @@ Nr. 405
 Element
 Erlass
 § 1 Abs. 2
+§ 1 Abs. 2
 §2
+§ 2 Abs. 3
+§ 2 Abs. 5
+§ 3 Abs. 1
 § 3 Abs. 4
 § 3a
 § 3b
 § 3c
+§ 3c Abs. 1
+§ 3c Abs. 6
 § 3d
 § 3d Abs. 2
 § 3e
+§ 4 Abs. 1
+§ 6 Abs. 1
 § 6a
 §7
 § 7 Abs. 1
+§ 7 Abs. 1, a.
+§ 7 Abs. 1, c.
 § 7 Abs. 1, g.
 § 8a
+§ 10 Abs. 2
 § 12 Abs. 2
+§ 12 Abs. 3
+§ 14a
 § 18 Abs. 3
 § 21 Abs. 1
+§ 21 Abs. 1
+§ 23
 § 23a
+§ 24 Abs. 1
+§ 24 Abs. 3
 § 25 Abs. 1
 § 25 Abs. 3
+§ 25 Abs. 3
+§ 25 Abs. 4
 § 26
 § 27 Abs. 2
+§ 28a
+§ 29
 § 29
 § 30 Abs. 2
 § 31
@@ -837,28 +861,49 @@ Erlass
 Beschlussdatum
 16.12.2008
 29.09.2009
+24.05.2016
 29.09.2009
+24.05.2016
+24.05.2016
+24.05.2016
 24.05.2011
 24.05.2011
 24.05.2011
 24.05.2011
+24.05.2016
+24.05.2016
 24.05.2011
 05.03.2013
 24.05.2011
+24.05.2016
+24.05.2016
 12.04.2011
 12.04.2011
 24.05.2011
+06.01.2015
+06.01.2015
 05.03.2013
 29.11.2011
+24.05.2016
 24.05.2011
+24.05.2016
+24.05.2016
 04.12.2012
 24.05.2011
+24.05.2016
+24.05.2016
 29.09.2009
+24.05.2016
+24.05.2016
 05.03.2013
 05.03.2013
+24.05.2016
+24.05.2016
 05.03.2013
 24.05.2011
+24.05.2016
 12.04.2011
+24.05.2016
 05.03.2013
 06.01.2015
 24.05.2011
@@ -868,28 +913,49 @@ Beschlussdatum
 Inkrafttreten
 01.01.2009
 01.01.2010
+01.08.2016
 01.01.2010
+01.08.2016
+01.08.2016
+01.08.2016
 01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
+01.08.2016
+01.08.2016
 01.08.2011
 01.04.2013
 01.08.2011
+01.08.2016
+01.08.2016
 01.08.2011
 01.08.2011
 01.08.2011
+01.08.2016
+01.08.2016
 01.04.2013
 01.08.2012
+01.08.2016
 01.08.2011
+01.08.2016
+01.08.2016
 01.01.2013
 01.08.2011
+01.08.2016
+01.08.2016
 01.01.2010
+01.08.2016
+01.08.2016
 01.04.2013
 01.04.2013
+01.08.2016
+01.08.2016
 01.04.2013
 01.08.2011
+01.08.2016
 01.08.2011
+01.08.2016
 01.04.2013
 01.01.2015
 01.08.2011
@@ -900,18 +966,24 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -921,6 +993,21 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
 geändert
 geändert
 Titel geändert
@@ -930,28 +1017,49 @@ eingefügt
 Fundstelle G
 G 2008 478
 G 2009 283
+G 2016 83
 G 2009 283
+G 2016 83
+G 2016 83
+G 2016 83
 G 2011 162
 G 2011 162
 G 2011 162
 G 2011 162
+G 2016 83
+G 2016 83
 G 2011 162
 G 2013 59
 G 2011 162
+G 2016 83
+G 2016 83
 G 2011 135
 G 2011 135
 G 2011 162
+G 2015 20
+G 2015 20
 G 2013 59
 G 2011 369
+G 2016 83
 G 2011 162
+G 2016 83
+G 2016 83
 G 2012 353
 G 2011 162
+G 2016 83
+G 2016 83
 G 2009 283
+G 2016 83
+G 2016 83
 G 2013 59
 G 2013 59
+G 2016 83
+G 2016 83
 G 2013 59
 G 2011 162
+G 2016 83
 G 2011 135
+G 2016 83
 G 2013 59
 G 2015 20
 G 2011 162
@@ -993,6 +1101,27 @@ Beschlussdatum
 05.03.2013
 05.03.2013
 06.01.2015
+06.01.2015
+06.01.2015
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
 
 Inkrafttreten
 01.01.2009
@@ -1023,7 +1152,28 @@ Inkrafttreten
 01.04.2013
 01.04.2013
 01.04.2013
+01.08.2016
+01.08.2016
 01.01.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 Erlass
@@ -1054,7 +1204,28 @@ Erlass
 § 25 Abs. 3
 § 26
 § 30 Abs. 2
+§ 7 Abs. 1, a.
+§ 7 Abs. 1, c.
 § 31
+§ 1 Abs. 2
+§ 2 Abs. 3
+§ 2 Abs. 5
+§ 3 Abs. 1
+§ 3c Abs. 1
+§ 3c Abs. 6
+§ 4 Abs. 1
+§ 6 Abs. 1
+§ 10 Abs. 2
+§ 12 Abs. 3
+§ 14a
+§ 21 Abs. 1
+§ 23
+§ 24 Abs. 1
+§ 24 Abs. 3
+§ 25 Abs. 3
+§ 25 Abs. 4
+§ 28a
+§ 29
 
 Änderung
 Erstfassung
@@ -1086,6 +1257,27 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 
 Fundstelle G
 G 2008 478
@@ -1117,3 +1309,24 @@ G 2013 59
 G 2013 59
 G 2013 59
 G 2015 20
+G 2015 20
+G 2015 20
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
