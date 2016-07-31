@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.110"
 title: "Aufnahmereglement der Mittelschule"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.110/versions/1590/show_as_json"
+version: "2016-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.110/versions/2173/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17024"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Aufnahmereglement der Mittelschule
 
-vom 25.06.2011 (Stand 01.04.2014)
+vom 25.06.2011 (Stand 01.08.2016)
 
 Der Erziehungsrat des Kantons St.Gallen
 
@@ -29,8 +29,8 @@ als Reglement:[^2]
 
 <sup>1</sup> Dieser Erlass regelt:
 
-- a) die Aufnahme in die erste Klasse des Gymnasiums, der Wirtschaftsmittelschule oder der Fachmittelschule;
-- b) den Übertritt in eine höhere Klasse des Gymnasiums, der Wirtschaftsmittelschule oder der Fachmittelschule.
+- a)\* die Aufnahme in die erste Klasse des Gymnasiums, der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule;
+- b)\* den Übertritt in eine höhere Klasse des Gymnasiums, der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule.
 
 ###### Art. 2 Zeitpunkt
 
@@ -48,17 +48,17 @@ als Reglement:[^2]
 
 <sup>2</sup> In das Gymnasium wird prüfungsfrei zugelassen, wer das Untergymnasium an der Kantonsschule am Burggraben St.Gallen besucht und am Ende des vierten Semesters die Voraussetzungen des Promotionsreglementes des Untergymnasiums für die definitive Promotion erfüllt.
 
-<sup>3</sup> In die Wirtschaftsmittelschule oder in die Fachmittelschule wird zugelassen, wer:
+<sup>3</sup> In die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule wird zugelassen, wer:\*
 
 - a) die Aufnahmeprüfung an einer st.gallischen Berufsmaturitätsschule im ersten Quartal des der Aufnahme vorangehenden Schuljahres bestanden hat;
-- b) nach nicht bestandener Probezeit an der Wirtschaftsmittelschule, der Fachmittelschule oder dem Gymnasium die Aufnahmeprüfung an einer st.gallischen Berufsmaturitätsschule im dritten Quartal des der Aufnahme vorangehenden Schuljahres bestanden hat.
+- b)\* nach nicht bestandener Probezeit an der Wirtschaftsmittelschule, der Fachmittelschule, der Informatikmittelschule oder dem Gymnasium die Aufnahmeprüfung an einer st.gallischen Berufsmaturitätsschule im dritten Quartal des der Aufnahme vorangehenden Schuljahres bestanden hat.
 
 ###### Art. 4 Prüfungstermine
 
 <sup>1</sup> Die Aufnahmeprüfungen finden statt für:
 
 - a) das Gymnasium im dritten Quartal des Schuljahres;
-- b) die Wirtschaftsmittelschule und die Fachmittelschule im ersten Quartal des Schuljahres.
+- b)\* die Wirtschaftsmittelschule, die Informatikmittelschule und die Fachmittelschule im ersten Quartal des Schuljahres.
 
 ## (2.2.) 2. Zulassung zur Prüfung
 
@@ -67,7 +67,7 @@ als Reglement:[^2]
 <sup>1</sup> Zur Prüfung zugelassen wird, wer im Zeitpunkt der Aufnahme:
 
 - a) in das Gymnasium die zweite Klasse der Oberstufe der Volksschule absolviert und höchstens das 17. Altersjahr erfüllt hat. Für die Aufnahme in das Schwerpunktfach Musik wird der Besuch von drei Semestern Instrumentalunterricht während der Oberstufe vorausgesetzt. Für die Aufnahme in das Schwerpunktfach Latein wird der Besuch von wenigstens drei Semestern Lateinunterricht während der Oberstufe vorausgesetzt;
-- b) in die Wirtschaftsmittelschule oder Fachmittelschule die dritte Klasse der Oberstufe der Volksschule absolviert und höchstens das 18. Altersjahr erfüllt hat. Für die Aufnahme in das Schwerpunktfach Musik wird der Besuch von fünf Semestern Instrumentalunterricht während der Oberstufe vorausgesetzt.
+- b)\* in die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule die dritte Klasse der Oberstufe der Volksschule absolviert und höchstens das 18. Altersjahr erfüllt hat. Für die Aufnahme in das Schwerpunktfach Musik wird der Besuch von fünf Semestern Instrumentalunterricht während der Oberstufe vorausgesetzt.
 
 <sup>2</sup> Für die Aufnahme oder den Übertritt in ein höheres Schuljahr gilt das entsprechend höhere Altersjahr.
 
@@ -95,6 +95,19 @@ als Reglement:[^2]
 
 <sup>2</sup> Bewerberinnen und Bewerber für das Gymnasium, deren Notensumme aus den schriftlichen Prüfungen unter 16 liegt, werden in Deutsch und Französisch zusätzlich mündlich geprüft.
 
+###### Art. 9a\* Eignungstest Informatikmittelschule
+
+<sup>1</sup> Für die Aufnahme in die Informatikmittelschule ist als zusätzlicher Prüfungsteil ein Eignungstest zu bestehen.
+
+<sup>2</sup> Der Eignungstest dauert 90 Minuten. Er wird informatikgestützt durchgeführt und besteht aus folgenden Teilen:
+
+- a) Informatik-Grundwissen;
+- b) Konzentrationsfähigkeit;
+- c) Logik;
+- d) räumliches Vorstellungsvermögen.
+
+<sup>3</sup> Art. 8, 9, 11, 15, 17, 18 und 20 dieses Erlasses werden auf den Eignungstest nicht angewendet.
+
 ###### Art. 10 Aufnahmeprüfungskommissionen a) Bestand
 
 <sup>1</sup> Den Aufnahmeprüfungskommissionen gehören an:
@@ -117,9 +130,12 @@ als Reglement:[^2]
 
 - a) die Prüfungsdaten;
 - b) die Prüfungsorte;
-- c) im Rahmen dieses Erlasses[^4] den Prüfungsstoff im Einzelnen in Rücksprache mit der Pädagogischen Kommission V der Volksschule;
+- c)\* im Rahmen dieses Erlasses[^4] den Prüfungsstoff im Einzelnen in Rücksprache mit der Pädagogischen Kommission 3 der Volksschule;
 - d) die Prüfungsaufgaben und die erlaubten Hilfsmittel auf Vorschlag der Aufnahmeprüfungskommissionen;
-- e) im Rahmen dieses Erlasses[^5] die Dauer der schriftlichen Prüfungen.
+- e)\* im Rahmen dieses Erlasses[^5] die Dauer der schriftlichen Prüfungen;
+- f)\* die für das Bestehen des Eignungstests nach Art. 9a dieses Erlasses notwendige Punktzahl.
+
+<sup>3</sup> Sie kann in Absprache mit dem Amt für Berufsbildung die Erstellung und die Auswertung des Eignungstests nach Art. 9a dieses Erlasses zuhanden der kantonalen Rektorenkonferenz einem privaten Anbieter übertragen.\*
 
 ###### Art. 13 Abnahme
 
@@ -185,9 +201,9 @@ als Reglement:[^2]
 
 ###### Art. 21 Aufnahme und Abweisung
 
-<sup>1</sup> Aufgenommen wird, wer eine Prüfungspunktzahl von wenigstens 16 erreicht.
+<sup>1</sup> Aufgenommen wird, wer eine Prüfungspunktzahl von wenigstens 16 erreicht. Für die Aufnahme in die Informatikmittelschule bleibt das zusätzliche Bestehen des Eignungstests nach Art. 9a dieses Erlasses vorbehalten.\*
 
-<sup>2</sup> Wer eine tiefere Prüfungspunktzahl erreicht, wird abgewiesen. Vorbehalten bleiben Art. 22 und 23 dieses Erlasses.
+<sup>2</sup> Wer eine tiefere Prüfungspunktzahl als 16 erreicht, wird abgewiesen. Vorbehalten bleiben Art. 22 und 23 dieses Erlasses.\*
 
 ###### Art. 22 Bandbreite a) Gymnasium
 
@@ -198,14 +214,14 @@ als Reglement:[^2]
 
 <sup>2</sup> Für die übrigen Bewerberinnen und Bewerber ist Abs. 1 dieser Bestimmung nicht anwendbar.
 
-###### Art. 23 b) Wirtschaftsmittelschule und Fachmittelschule
+###### Art. 23 b) Wirtschaftsmittelschule, Informatikmittelschule und Fachmittelschule\*
 
-<sup>1</sup> In die Wirtschaftsmittelschule oder Fachmittelschule aufgenommen werden können:
+<sup>1</sup> In die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule aufgenommen werden können Bewerberinnen und Bewerber, die eine Prüfungspunktzahl von wenigstens 15 erreicht haben. Für die Aufnahme in die Informatikmittelschule bleibt das zusätzliche Bestehen des Eignungstests nach Art. 9a dieses Erlasses vorbehalten.\*
 
-- a) Bewerberinnen und Bewerber aus der dritten Klasse der Oberstufe, die eine Prüfungspunktzahl von wenigstens 15 erreicht haben;
-- b) Bewerberinnen und Bewerber aus dem Berufsvorbereitungsjahr, die eine Prüfungspunktzahl von wenigstens 15,5 erreicht haben.
+- a)\* …
+- b)\* …
 
-<sup>2</sup> Für die übrigen Bewerberinnen und Bewerber ist Abs. 1 dieser Bestimmung nicht anwendbar.
+<sup>2</sup> …\*
 
 ###### Art. 24 c) Allgemein
 
@@ -229,7 +245,7 @@ als Reglement:[^2]
 
 ###### Art. 28 Prüfungswiederholung
 
-<sup>1</sup> Wer aufgrund der Prüfung oder am Ende der Probezeit abgewiesen wird, kann die Aufnahmeprüfung für denselben Ausbildungsgang (Gymnasium oder Wirtschaftsmittelschule bzw. Fachmittelschule) frühestens beim nächsten ordentlichen Termin wiederholen.
+<sup>1</sup> Wer aufgrund der Prüfung oder am Ende der Probezeit abgewiesen wird, kann die Aufnahmeprüfung für denselben Ausbildungsgang (Gymnasium oder Wirtschaftsmittelschule, Informatikmittelschule bzw. Fachmittelschule) frühestens beim nächsten ordentlichen Termin wiederholen.\*
 
 <sup>2</sup> Eine zweite Wiederholung ist ausgeschlossen.
 
@@ -270,7 +286,7 @@ als Reglement:[^2]
 
 <sup>1</sup> Wer eine staatliche st.gallische Mittelschule besucht, kann prüfungsfrei in den gleichen Ausbildungsgang einer anderen staatlichen st.gallischen Mittelschule übertreten, wenn sachliche Gründe für einen Übertritt vorliegen und die Bildung ausgeglichener Klassen nicht beeinträchtigt wird.
 
-<sup>2</sup> Wer ein staatliches st.gallisches Gymnasium besucht, wird auf Gesuch hin von der Rektorin oder dem Rektor in die geeignete Klasse der Wirtschaftsmittelschule oder der Fachmittelschule eingeteilt. Die Aufnahme erfolgt auf eine Probezeit von einem Semester.
+<sup>2</sup> Wer ein staatliches st.gallisches Gymnasium besucht, wird auf Gesuch hin von der Rektorin oder dem Rektor in die geeignete Klasse der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule eingeteilt. Die Aufnahme erfolgt auf eine Probezeit von einem Semester.\*
 
 <sup>3</sup> Verfügungen über Promotion und Disziplinarmassnahmen bleiben gültig.
 
@@ -318,14 +334,34 @@ nGS 46–104
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–104 | 25.06.2011 | 01.08.2011 |
+| Art. 1, Abs. 1, a) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 1, Abs. 1, b) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 3 | geändert | 47–71 | 15.02.2012 | *keine Angabe* |
+| Art. 3, Abs. 3 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 3, Abs. 3, b) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 4, Abs. 1, b) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 5, Abs. 1, b) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 9a | eingefügt | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 12, Abs. 2, c) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 12, Abs. 2, e) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 12, Abs. 2, f) | eingefügt | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 12, Abs. 3 | eingefügt | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 19 | geändert | 47–71 | 15.02.2012 | *keine Angabe* |
+| Art. 21, Abs. 1 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 21, Abs. 2 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 23 | Artikeltitel geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 23, Abs. 1 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 23, Abs. 1, a) | aufgehoben | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 23, Abs. 1, b) | aufgehoben | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 23, Abs. 2 | aufgehoben | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 28, Abs. 1 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Gliederungstitel 2.6. | geändert | 2014-048 | 14.03.2014 | 01.04.2014 |
 | Art. 28a | eingefügt | 2014-048 | 14.03.2014 | 01.04.2014 |
 | Art. 29, Abs. 1, a) | geändert | 2014-048 | 14.03.2014 | 01.04.2014 |
 | Art. 29, Abs. 1, b) | geändert | 2014-048 | 14.03.2014 | 01.04.2014 |
 | Art. 29, Abs. 2 | eingefügt | 2014-048 | 14.03.2014 | 01.04.2014 |
 | Art. 29, Abs. 3 | eingefügt | 2014-048 | 14.03.2014 | 01.04.2014 |
+| Art. 31, Abs. 2 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -340,6 +376,26 @@ nGS 46–104
 | 14.03.2014 | 01.04.2014 | Art. 29, Abs. 1, b) | geändert | 2014-048 |
 | 14.03.2014 | 01.04.2014 | Art. 29, Abs. 2 | eingefügt | 2014-048 |
 | 14.03.2014 | 01.04.2014 | Art. 29, Abs. 3 | eingefügt | 2014-048 |
+| 17.10.2016 | 01.08.2016 | Art. 1, Abs. 1, a) | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 1, Abs. 1, b) | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 3, Abs. 3 | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 3, Abs. 3, b) | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 4, Abs. 1, b) | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 5, Abs. 1, b) | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 9a | eingefügt | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 12, Abs. 2, c) | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 12, Abs. 2, e) | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 12, Abs. 2, f) | eingefügt | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 12, Abs. 3 | eingefügt | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 21, Abs. 1 | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 21, Abs. 2 | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 23 | Artikeltitel geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 23, Abs. 1 | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 23, Abs. 1, a) | aufgehoben | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 23, Abs. 1, b) | aufgehoben | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 23, Abs. 2 | aufgehoben | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 28, Abs. 1 | geändert | 2017-003 |
+| 17.10.2016 | 01.08.2016 | Art. 31, Abs. 2 | geändert | 2017-003 |
 
 [^1]: sGS 215.1.
 [^2]: Veröffentlicht im Amtlichen Schulblatt am 15. Oktober 2011, Nr. 10, und im Amtsblatt am 3. Oktober 2011, ABl 2011, 2513; in Vollzug ab 1. August 2011.
