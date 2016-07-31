@@ -1,457 +1,731 @@
 ---
 jurisdiction: "ZH"
 number: "415.423.11"
-title: "Rahmenverordnung für den Bachelor of Arts (BA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
+title: "Rahmenverordnung für das Studium in den Bachelor- und Masterstudiengängen an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/123855/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/123858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22275"
 format: "pdf"
 ---
 
-Bachelor of Arts (BA) in Wirtschaftswissenschaften
+Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
 
 415.423.11
 
 Rahmenverordnung
-für den Bachelor of Arts (BA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen
-Fakultät der Universität Zürich
-(vom 25. August 2014)1, 2
+für das Studium in den Bachelor- und Masterstudiengängen an der Wirtschaftswissenschaftlichen Fakultät
+der Universität Zürich
+(vom 29. Juni 2015)1, 2
 Der Universitätsrat beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. 1 Das Bachelorstudium ist auf die Vermittlung einer grund- Zweck und
-legenden wissenschaftlichen Bildung und eines methodischen, wissen- Schwerpunkte
-schaftlichen Denkens ausgerichtet. Es befähigt zum wissenschaftlichen
-Weiterstudium auf der Masterstufe oder zum Übertritt in wissenschaftlich orientierte Berufsfelder.
-2 Der Studienabschluss erfolgt in einem der in der Studienordnung
-aufgeführten Schwerpunkte. Die Studienordnung regelt die Einzelheiten.
-§ 2. 1 Die Wirtschaftswissenschaftliche Fakultät verleiht für einen Titel
-erfolgreich absolvierten Bachelorstudiengang folgenden Titel: «Bachelor of Arts UZH in Wirtschaftswissenschaften». Die Verleihung des
-Titels erfolgt durch die Aushändigung der unterzeichneten Diplomurkunde.
-2 Der Titel «Bachelor of Arts UZH» wird mit «BA UZH» abgekürzt.
-3 Die Fakultät kann wissenschaftliche Ausrichtungen präzisieren.
-Die Präzisierung erfolgt mit dem Zusatz «in» im Titel. Die wissenschaftliche Ausrichtung soll in der Regel in deutscher Sprache benannt
-werden. Bei Programmen, die weitestgehend auf Englisch unterrichtet
-und absolviert werden, kann die wissenschaftliche Präzisierung in englischer Sprache erfolgen. Soweit eine Präzisierung vorgenommen wird,
-ist diese in der Studienordnung aufzunehmen.
-§ 3. Die Fakultät erlässt eine Studienordnung, in der insbeson- Studienordnung
-dere die Anforderungen für die einzelnen Schwerpunkte gemäss § 1
-Abs. 2 sowie die Modalitäten der Prüfungen und Leistungsnachweise
-geregelt werden.
+1. Abschnitt: Allgemeines
+A. Einleitung
+§ 1. 1 Diese Rahmenverordnung regelt die allgemeinen Bedin- Geltungsbereich
+gungen für die Bachelor- bzw. Masterstudiengänge an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich (Fakultät).
+2 Für besondere Studiengänge wie Joint-Degree- und Double-Degree-Studiengänge können separate Rahmenverordnungen erlassen
+werden, welche diese Verordnung ergänzen.
+3 Diese Rahmenverordnung gilt sinngemäss für Mobilitätsstudierende aus dem In- und Ausland unter Vorbehalt separater Regelungen.
+4 Besondere Regelungen aus bilateralen Vereinbarungen mit anderen Fakultäten oder universitären Hochschulen bleiben vorbehalten.
+§ 2. 1 Die Fakultät erlässt eine oder mehrere Studienordnungen Ausführende
+zur Regelung der Einzelheiten, insbesondere der curricularen Etappen Bestimmungen
+und der Modalitäten rund um die Studienleistungen.
+2 Fragen, die von dieser Rahmenverordnung oder der jeweiligen Studienordnung nicht oder nicht ausreichend erfasst sind, werden durch
+Fakultätsbeschluss geregelt. Die oder der Prüfungsdelegierte entscheidet über Einzelfälle.
+§ 3. 1 Die Fakultät verleiht für einen erfolgreich absolvierten Titel
+Bachelor- bzw. Masterstudiengang einen der folgenden Titel:
+a. Bachelor of Arts UZH (BA UZH),
+b. Bachelor of Science UZH (BSc UZH),
+c. Master of Arts UZH (MA UZH),
+d. Master of Science UZH (MSc UZH).
 
-1. 1. 15 - 87
+1. 7. 16 - 93
 
 1
 
-415.423.11
-Prüfungsdelegierte oder
-Prüfungsdelegierter
+415.423.11 Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+2 Die Fakultät kann die wissenschaftliche Ausrichtung präzisieren.
+Die Präzisierung erfolgt mit dem Zusatz «in» im Titel. Die wissenschaftliche Ausrichtung soll in der Regel in deutscher Sprache benannt
+werden. Bei Programmen, die weitgehend auf Englisch absolviert und
+unterrichtet werden, kann die wissenschaftliche Präzisierung in englischer Sprache erfolgen. Soweit eine Präzisierung vorgenommen wird,
+ist diese in die Studienordnung aufzunehmen.
 
-Bachelor of Arts (BA) in Wirtschaftswissenschaften
+B. Allgemeines zum Studium
+Studienangebot
+für fakultätseigene
+Studierende
 
-§ 4. 1 Zur Behandlung von Anträgen im Zusammenhang mit der
-Erbringung oder Anerkennung von Prüfungsleistungen bestimmt die
-Fakultät eine Prüfungsdelegierte oder einen Prüfungsdelegierten.
-2 Die Fakultät überträgt der oder dem Prüfungsdelegierten die notwendigen Entscheidungsbefugnisse.
+§ 4. 1 Die Fakultät gliedert ihr Studienangebot auf der Bachelorund Masterstufe in Studienprogramme. Ein Studienprogramm ist eine
+inhaltlich und strukturell definierte Einheit, deren Qualifikationsziele,
+Umfang in ECTS Credits und Curriculum durch die Studienordnung
+festgelegt sind.
+2 Ein Bachelorstudiengang umfasst 180 ECTS Credits und enthält
+ein Hauptfach- und ein Nebenfachstudienprogramm. Ein Masterstudiengang umfasst 120 ECTS Credits und enthält ein Hauptfach- und
+ein Nebenfachstudienprogramm.
+3 Fakultätsfremde Nebenfachstudienprogramme müssen im Umfang
+und Stufenniveau mit den fakultätseigenen Nebenfachstudienprogrammen übereinstimmen. Fakultätsfremde Nebenfachstudienprogramme
+richten sich ausschliesslich nach den Vorschriften der anbietenden Fakultät.
 
-B. ECTS
-ECTS und
-Module
+Studienangebot
+für fakultätsfremde
+Studierende
 
-§ 5. 1 Zur Messung aller Studienleistungen dient das European
-Credit Transfer System (ECTS).
-2 Der Stoff wird in inhaltlich und zeitlich kohärente Einheiten, die
-sogenannten Module, gegliedert. Für jedes bestandene Modul wird
-eine Anzahl von ECTS Credits vergeben, die dem für das Bestehen des
-Moduls erforderlichen mittleren Aufwand entspricht.
-3 Zwischen- und Abschlussqualifikationen werden erworben, indem – durch Bestehen von Modulen und unter Einhaltung der in der
-Studienordnung genannten Bedingungen – die für die betreffende
-Stufe erforderliche Anzahl von ECTS Credits erworben wird.
-4 Das ECTS dient sowohl zur Erfassung und Akkumulierung des
-an der Universität Zürich erbrachten Studienaufwands als auch zum
-Transfer von Studienleistungen im Rahmen der nationalen wie der
-europäischen Mobilität der Studierenden.
-5 Für das Bestehen eines Moduls muss ein expliziter Leistungsnachweis erbracht werden, dessen Form variieren kann (z. B. schriftliche
-oder mündliche Prüfungen, Referate, schriftliche Arbeiten usw.). Die
-Vergabe von ECTS Credits auf der Basis blosser Anwesenheit ist ausgeschlossen.
-6 Die ECTS Credits für ein Modul werden entweder vollständig
-oder gar nicht vergeben.
-7 Der Umfang der Module wird so bemessen, dass Vollzeitstudierende 60 ECTS Credits pro Jahr erwerben können. Ein ECTS Credit
-entspricht einem Arbeitspensum von 30 Stunden.
+§ 5. 1 Für Studierende anderer Fakultäten der Universität Zürich
+bietet die Wirtschaftswissenschaftliche Fakultät folgende, von denjenigen gemäss § 4 zu unterscheidende Nebenfachstudienprogramme an:
+a. Nebenfachstudienprogramm auf Bachelorstufe im Umfang von
+60 ECTS Credits («grosses Nebenfach») bzw. 30 ECTS Credits
+(«kleines Nebenfach»),
+b. Nebenfachstudienprogramm auf Masterstufe im Umfang von
+30 ECTS Credits.
+2 §§ 46 ff. enthalten weiterführende Bestimmungen.
 
-Modulinhalt,
-Modulvoraussetzungen
+Curriculum
 
-§ 6. 1 Für jedes Modul wird in geeigneter Weise bekannt gegeben,
-welche Inhalte es vermittelt, unter welchen Voraussetzungen es absolviert werden kann, wie viele ECTS Credits erworben werden können
-und welche Leistungen für das Bestehen erforderlich sind.
-2 Die Studierenden können nur dann für ein Modul ECTS Credits
-erwerben, wenn sie die Voraussetzungen erfüllen, die für das betreffende Modul genannt sind.
+§ 6. Die Studienordnung legt für jedes Studienprogramm das
+Curriculum fest.
+
+Sprache der
+Lehrveranstaltungen
+
+§ 7. Die Studienordnung legt die Sprache der Lehrveranstaltungen pro Studienprogramm fest. Einzelne Veranstaltungen können in
+anderen Sprachen abgehalten werden.
 
 2
 
-Bachelor of Arts (BA) in Wirtschaftswissenschaften
+Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
 
 415.423.11
 
-§ 7. 1 Im Rahmen der Bestimmungen dieser Rahmenverordnung Pflicht-, Wahlregelt die Studienordnung im Einzelnen, welche Module für den Ab- pflicht- und
-schluss in einem Schwerpunkt erfolgreich absolviert werden können Wahlmodule
-oder müssen. Sie kann zu diesem Zweck die Module in Bereiche gliedern sowie Pflicht-, Wahlpflicht- und Wahlmodule bezeichnen.
-2 Für die Bedingungen gemäss Abs. 1 ist diejenige Version der Studienordnung massgeblich, die zu dem Zeitpunkt in Kraft ist, an dem
-eine Studentin oder ein Student mit dem Studium der Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät beginnt.
-Die Übergangsbestimmungen beim Erlass einer neuen Rahmenverordnung bleiben vorbehalten.
-§ 8. 1 Leistungsnachweise werden benotet oder mit «bestanden»/ Leistungs«nicht bestanden» bewertet. Welche Leistungsnachweise benotet wer- bewertung
-den, regelt die Studienordnung.
-2 Für benotete Leistungsnachweise werden Noten von 6 bis 1 vergeben, wobei 6 die höchste und 1 die geringste Note bezeichnet. Note
-4 oder höher ist genügend. Halb- und Viertelnoten sind zulässig, Halbnotenschritte werden bevorzugt.
-3 Werden Teilnoten gebildet, so sind auch diese in Halb- bzw. Viertelnoten anzugeben. Bei der Verrechnung von Teilnoten sind Halbbzw. Viertelnotenschritte einzuhalten.
-§ 9. 1 Ein nicht bestandenes Modul kann beliebig oft wiederholt Wiederholung
-werden, sofern das Modul weiter im Lehrangebot ist und allfällige zeit- von Modulen
-liche Restriktionen gemäss § 26 sowie Höchstgrenzen für die Gesamtzahl der Fehlversuche gemäss §§ 26 und 36 eingehalten werden. Jeder
-nicht bestandene Leistungsnachweis zählt als Fehlversuch. Es besteht
-kein Anrecht auf eine unmittelbare Wiederholung nach einem nicht
-bestandenen Modul.
-2 Eine nicht genügende Bachelorarbeit kann abweichend von Abs. 1
-nur einmal wiederholt werden, wobei ein neues Thema gestellt wird.
-§ 10. Wurde ein Modul bestanden, so können für das gleiche oder Modulein inhaltlich ähnliches Modul keine weiteren ECTS Credits erworben ähnlichkeit
-werden. Ausserdem ist es nicht möglich, durch erneutes Absolvieren
-solcher Module eine bessere Benotung zu erreichen. In Zweifelsfällen
-entscheidet die oder der Prüfungsdelegierte über die Ähnlichkeit von
-Modulen, insbesondere im Zusammenhang mit § 13.
+§ 8. 1 Für die Zulassung zum Studium ist die Verordnung über die Zulassung und
+Zulassung zum Studium an der Universität Zürich (VZS)3 massgeblich. Zulassungshindernisse
+2 Die Zulassung wird für einen bestimmten Studiengang und die im
+entsprechenden Studiengang bestimmten Studienprogramme erteilt.
+3 Ein Studium kann nur in Studienprogrammen aufgenommen werden, die nicht bereits in einem vorangehenden universitären Hochschulstudium absolviert wurden und zu einem fachwissenschaftlich
+äquivalenten Abschluss auf gleicher Studienstufe geführt haben.
+4 Wer an der Fakultät endgültig abgewiesen worden ist, wird zu keinem Studienprogramm der Fakultät der gleichen oder unteren Studienstufe (Assessment-, Bachelor- und Masterstufe) mehr zugelassen.
+Wer an einer anderen Universität oder an einer anderen Hochschule
+in einem Studiengang wegen Nichtbestehens von Prüfungen oder wegen
+Nichteinhaltung von Studienreglementen endgültig abgewiesen worden ist, wird an der Fakultät zu keinem Studienprogramm derselben
+wissenschaftlichen Ausrichtung zugelassen.
+5 Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn
+jemand die Zulassung gestützt auf unrichtige oder unvollständige Angaben erwirkt hat, wird die Zulassung für ungültig erklärt. Bereits absolvierte Module gelten als nicht erbracht. Die Einleitung eines Disziplinarverfahrens durch Fakultätsbeschluss bleibt vorbehalten. Wurde
+bereits ein Studienabschluss verliehen, so wird dieser durch die Fakultät aberkannt. Allfällig bereits ausgestellte Abschlussdokumente werden eingezogen.
+6 Einzelheiten zur Zulassung sowie Modalitäten beim Wechsel zwischen Studiengängen oder Studienprogrammen regelt die Studienordnung.
+7 Für die Zulassung zu den Masterstudiengängen gelten im Weiteren §§ 40 und 41.
+§ 9. 1 Bei Vorliegen einer ärztlich bescheinigten Behinderung oder Studium mit
+chronischen Krankheit mit Auswirkung auf studienrelevante Aktivitä- Behinderung
+ten kann bei der Fachstelle «Studium und Behinderung» ein Gesuch
+um Anerkennung der Behinderung oder der chronischen Krankheit
+eingereicht werden.
+2 Bei Anerkennung einer Behinderung oder einer chronischen
+Krankheit sind semesterweise ausgleichende Massnahmen zu gewähren. Die oder der Prüfungsdelegierte legt in Absprache mit der Fachstelle fest, welche Massnahmen gewährt werden.
 
-1. 1. 15 - 87
+1. 7. 16 - 93
 
 3
 
-415.423.11
+415.423.11 Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+Immatrikulationspflicht
 
-Bachelor of Arts (BA) in Wirtschaftswissenschaften
+§ 10. ECTS Credits von Modulen der Fakultät können nur dann
+an einen Abschluss an der Fakultät angerechnet werden, wenn zum
+Zeitpunkt des Erwerbs der ECTS Credits eine Einschreibung in einem
+Studienprogramm der Fakultät vorlag.
 
-Mitteilung der
-Studienresultate
+Informationspflichten
 
-§ 11. 1 Nach Abschluss eines Semesters erhalten die Studierenden
-einen Leistungsausweis (Transcript of Records) über die bisher erbrachten Studienleistungen. Dieser enthält eine Aufstellung über alle bisher
-absolvierten Module mit den dafür vergebenen ECTS Credits und,
-soweit vorhanden, Noten. Er weist die bestandenen und nicht bestandenen Module aus. Bei Leistungen, die nicht an der UZH erbracht
-worden sind, wird zusätzlich angegeben, an welcher Universität die
-Leistungsüberprüfung stattgefunden hat.
-2 Der Leistungsausweis unterliegt bezüglich der neu ausgewiesenen Leistungen der Einsprache an die Prüfungsdelegierte oder den
-Prüfungsdelegierten. Die Einsprache ist innert 30 Tagen seit Erhalt
-beim Dekanat einzureichen.
-3 Der Einspracheentscheid unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+§ 11. 1 Alle studienrelevanten Informationen werden in geeigneter Form publiziert oder den Studierenden an ihr persönliches UZHE-Mail-Konto gesandt. Publizierte Informationen gelten als bekanntgegeben. Die Informationen gelten zudem als zugestellt, sobald sie auf
+dem UZH-E-Mail-Konto eingegangen sind.
+2 Die Studierenden sind verpflichtet, sich über die für sie geltenden
+Erlasse, die studienrelevanten Informationen und Fristen selbstständig
+zu informieren.
 
-Prüfungseinsicht
+2. Abschnitt: ECTS Credits und Module
+Grundsatz
 
-§ 12. Zur Sicherstellung der Geheimhaltung von Prüfungsfragen
-können die Herausgabe der Prüfungsunterlagen und die Herstellung
-von Kopien oder Abschriften eingeschränkt oder verweigert sowie die
-Dauer der Einsichtnahme beschränkt werden.
+§ 12. 1 In allen Studiengängen werden Studienleistungen nach
+dem Prinzip des European Credit Transfer and Accumulation System
+(ECTS) bewertet. Im Rahmen eines Vollzeitstudiums sind pro Semester durchschnittlich 30 ECTS Credits zu erwerben.
+2 Ein ECTS Credit entspricht einem durchschnittlichen studentischen Arbeitsaufwand von rund 30 Stunden.
 
-Anerkennung
-von externen
-Studienleistungen
+Module
 
-§ 13. 1 Auf Antrag kann die oder der Prüfungsdelegierte Studienleistungen, die in einem anderen Lehrbereich, an einer anderen Fakultät oder einer anderen anerkannten Hochschule erbracht worden sind,
-anerkennen.
-2 Bei der Anerkennung ausserhalb des Lehrbereichs erbrachter Leistungen prüft die oder der Prüfungsdelegierte, ob die zur Anrechnung
-vorgesehenen Module den Bestimmungen dieser Rahmenverordnung
-und der zugehörigen Studienordnung entsprechen. Es obliegt den Studierenden, die dafür notwendigen Unterlagen beizubringen.
-
-C. Studienstruktur und -dauer
-Voraussetzungen für Studienabschluss
-
-§ 14. Für den Bachelorabschluss müssen insgesamt 180 ECTS
-Credits erworben werden. Bei einem Vollzeitstudium entspricht dies
-einer Studiendauer von drei Jahren.
-
-Gliederung
-
-§ 15. 1 Das Bachelorstudium ist gegliedert in eine Assessmentstufe und eine Bachelorstufe.
-2 In der Assessmentstufe müssen 60 ECTS Credits erworben werden; diese umfassen den Stoff des ersten Studienjahrs. Das endgültige
-Nichtbestehen der Assessmentstufe führt zum Ausschluss vom Bachelorstudium der Wirtschaftswissenschaften.
+§ 13. 1 Lerninhalte werden in inhaltlich und zeitlich kohärente
+Lerneinheiten, sogenannte Module, gegliedert.
+2 Für jedes bestandene Modul wird eine Anzahl von ECTS Credits
+in ganzen Zahlen vergeben, die dem für das Bestehen des Moduls
+erforderlichen mittleren Aufwand entspricht.
+3 Für das Bestehen eines Moduls muss ein Leistungsnachweis erbracht werden. Die Vergabe von ECTS Credits auf der Basis blosser
+Anwesenheit ist ausgeschlossen.
+4 Die ECTS Credits für ein Modul werden ausschliesslich vollständig vergeben, eine teilweise Vergabe ist nicht möglich.
+5 Der Besuch eines Moduls kann von der Erfüllung von Voraussetzungen abhängig gemacht werden.
+6 Für jedes Modul werden die wesentlichen Informationen in geeigneter Form bekanntgegeben, insbesondere die Modulkategorie, welche
+Qualifikationen es vermittelt, in welcher Sprache es gelehrt wird, unter
+welchen Voraussetzungen es absolviert werden kann, wie viele ECTS
+Credits erworben werden können und welcher Leistungsnachweis für
+das Bestehen erforderlich ist.
 
 4
 
-Bachelor of Arts (BA) in Wirtschaftswissenschaften
+Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
 
 415.423.11
 
-3 In der Bachelorstufe müssen 120 ECTS Credits erworben werden. Die Möglichkeiten des Erwerbs von ECTS Credits in der Bachelorstufe sind eingeschränkt, solange die Assessmentstufe nicht bestanden ist. Die Einzelheiten sind in den §§ 25 und 26 geregelt.
-
-D. Allgemeine Prüfungsregelungen
-§ 16. Als Prüfung im Sinne dieser Rahmenverordnung gilt jeder Prüfung
-vorgeschriebene Bestandteil eines Leistungsnachweises, der dem Erwerb von ECTS Credits dient, z. B. eine Klausur, eine mündliche Prüfung, ein Seminarvortrag usw.
-§ 17. 1 Für das Absolvieren jedes Moduls ist eine Anmeldung Anmeldung
-erforderlich. Modalitäten und Anmeldetermine werden in der Studienordnung geregelt und in geeigneter Weise bekannt gegeben.
-2 Die Abmeldung von einem Modul ohne Angabe von Gründen ist
-nur bis zu dem für das betreffende Modul genannten Termin möglich.
-3 Verspätete An- und Abmeldungen werden nicht entgegengenommen. Über Ausnahmen in Härtefällen entscheidet die oder der Prüfungsdelegierte.
-§ 18. 1 Ist eine Kandidatin oder ein Kandidat durch einen zwin- Nichtgenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand erscheinen und
-und nicht voraussehbar war, daran gehindert, an einer Prüfung teil- Abbruch
-zunehmen, so teilt sie oder er dies dem Dekanat umgehend mit und
-reicht ein schriftliches Abmeldegesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die
-Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Dekanat bzw. bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei
-Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldegesuch bzw. die schriftliche Mitteilung ist zusammen mit den entsprechenden Bestätigungen umgehend dem Dekanat einzureichen. Die
-Einzelheiten regelt die Studienordnung.
-2 Ausgeschlossen ist die Geltendmachung von Gründen, die sich
-auf eine bereits abgelegte Prüfung beziehen, sofern diese Gründe für
-die Kandidatin oder den Kandidaten vor oder während der Prüfung
-erkennbar waren.
-3 Werden medizinische Gründe geltend gemacht, ist ein ärztliches
-Zeugnis vorzulegen. Im Zweifelsfall kann die Fakultät eine Ärztin
-oder einen Arzt ihres Vertrauens heranziehen.
-
-1. 1. 15 - 87
+§ 14. 1 Nach Art der Inhaltsvermittlung können Modulkategorien Modulunterschieden werden, beispielsweise Vorlesung, Übung, Vorlesung mit kategorien,
+und
+integrierter Übung, Seminar, Tutorat, Praktikum, Kolloquium, Selbst- Bereiche
+Modultypen
+studium oder Ähnliches.
+2 Die Studienordnung kann die Module in Bereiche gliedern, die
+inhaltliche Einheiten bilden.
+3 Die Einordnung in Modultypen gibt an, inwiefern ein Modul obligatorisch ist oder durch die Studierenden aus einem Bereich auszuwählen sind. Es werden folgende Modultypen unterschieden:
+a. Pflichtmodule: Module, die obligatorisch sind,
+b. Wahlpflichtmodule: Module, die in einem vorgegebenen Umfang
+an ECTS Credits aus einem vorgegebenen Bereich auszuwählen
+sind,
+c. Wahlmodule: Module, die aus dem Angebot der Fakultät oder der
+Universität Zürich im Rahmen der Vorgaben der Studienordnung
+frei wählbar sind.
+§ 15. Für jedes Modul wird eine Modulverantwortliche oder ein ModulModulverantwortlicher bestimmt, in der Regel ist es ein Mitglied der verantwortliche
+Fakultät. Die oder der Modulverantwortliche ist für den Inhalt und
+den Leistungsnachweis des Moduls verantwortlich.
+§ 16. 1 Für jedes Modul ist eine Anmeldung (Buchung) erforder- An- und
+lich. Diese schliesst automatisch die Anmeldung für den Leistungs- Abmeldung
+von Modulen
+nachweis ein.
+2 Die Frist, während der Modulbuchungen und -stornierungen vorgenommen werden können, wird für jedes Semester in geeigneter
+Weise bekanntgegeben. Nicht fristgerechte An- und Abmeldungen
+werden nicht berücksichtigt.
+§ 17. 1 ECTS Credits sind bis fünf Jahre nach Erwerb für den Stu- Gültigkeitsdienabschluss anrechenbar. Die Stichtage werden in der Studienord- dauer von
+nung geregelt. Nicht mehr anrechenbare Pflichtmodule können auf ECTS Credits
+bewilligten Antrag wiederholt werden. Wahlpflichtmodule sind zu
+substituieren. Fehlversuche verfallen nicht.
+2 Ausgenommen davon sind ECTS Credits einer abgeschlossenen
+Assessmentstufe. Eine abgeschlossene Assessmentstufe ist unbefristet
+für den Studienabschluss anrechenbar.
+§ 18. 1 Es wird zwischen Anerkennung und Anrechnung von Stu- Anerkennung
+dienleistungen unterschieden. Anerkannte Leistungen sind nicht Be- und Anrechvon Stustandteil des Studienabschlusses, werden aber im Academic Record nung
+dienleistungen
+aufgeführt. Angerechnete Leistungen sind Bestandteil des Studienabschlusses.
+1. 7. 16 - 93
 
 5
 
-415.423.11
+415.423.11 Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+2 Gebuchte fakultätsfremde Module der Universität Zürich werden
+automatisch im Leistungsausweis ausgewiesen bzw. anerkannt. Eine
+allfällige Anrechnung für den Studienabschluss erfolgt nur im Rahmen
+der Vorgaben der Studienordnung.
+3 Es obliegt der oder dem Studierenden, die für die Anrechnung
+notwendigen Unterlagen beizubringen.
 
-Bachelor of Arts (BA) in Wirtschaftswissenschaften
+Anerkennung
+und Anrechnung von extern
+erbrachten Studienleistungen
 
-Zuständigkeit
-und Folgen
+§ 19. 1 Studienleistungen einer anderen Universität, einer anderen Fakultät oder eines anderen Studienprogramms können als vollständige Assessmentstufe angerechnet werden, sofern die Leistungen
+äquivalent zur Assessmentstufe der Fakultät sind. Über die Äquivalenz entscheidet die oder der Prüfungsdelegierte.
+2 Studienleistungen der Aufbaustufe einer anderen Universität, einer
+anderen Fakultät, eines anderen Studienprogramms oder im Mobilitätsstudium können im Rahmen der Vorgaben der Studienordnung angerechnet werden, soweit sie im Einzelnen inhaltlich äquivalent zum
+Angebot der Fakultät sind.
+3 Weiterhin gelten die folgenden Rahmenbedingungen:
+a. Es ist eine Mindestanzahl ECTS Credits an der Universität Zürich
+zu absolvieren. Diese legt die Studienordnung pro Studienprogramm fest.
+b. Die Bachelor- bzw. Masterarbeit muss an der Fakultät angefertigt
+werden.
 
-§ 19. 1 Über die Genehmigung einer Abmeldung oder eines Prüfungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein
-Nichtbestehen der Prüfung aufgrund der vor Abbruch erzielten Prüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
-2 Bleibt eine Kandidatin oder ein Kandidat ohne genehmigte Abmeldung oder ohne zwingenden Verhinderungs- oder Abbruchsgrund
-einer Prüfung fern oder wird eine begonnene Prüfung nicht fortgesetzt,
-so gilt die Prüfung als nicht bestanden.
+Anerkennung
+und Anrechnung von früher
+erworbenen
+Studienleistungen
 
-Endgültige
-Abweisung
+§ 20. 1 Studierende sind verpflichtet, alle bisher erbrachten bestandenen und nicht bestandenen Studienleistungen zu deklarieren.
+2 Über die Anerkennung und Anrechnung bereits erworbener ECTS
+Credits bei einem Universitäts-, Fakultäts- oder Studienprogrammwechsel entscheidet die oder der Prüfungsdelegierte auf Gesuch hin.
+Fristen und inhaltliche Anforderungen für die Anrechnung bestimmt
+die Studienordnung.
+3 Nicht bestandene Studienleistungen werden als Fehlversuche
+berücksichtigt.
 
-§ 20. Wer an der Wirtschaftswissenschaftlichen Fakultät oder an
-einer anderen universitären Hochschule in einem gleichartigen Studienfach wegen Nichtbestehens von Prüfungen oder wegen Nichteinhaltens von Prüfungsreglementen endgültig abgewiesen worden ist,
-wird zu keiner Prüfung mehr zugelassen.
+ECTS Credits
+für gleiche
+oder ähnliche
+Module
 
-Sprache
-
-§ 21. 1 Prüfungsleistungen sind grundsätzlich in derjenigen Sprache zu erbringen, in der das betreffende Modul gelehrt wird. Die Verwendung von Deutsch, Englisch, Französisch oder Italienisch anstelle
-der vorgesehenen Sprache ist mit Zustimmung der Dozentin oder des
-Dozenten des betreffenden Moduls erlaubt.
-2 Die Bachelorarbeit ist in deutscher oder englischer Sprache abzufassen. Der Lehrbereich kann die Abfassung in einer anderen Sprache
-bewilligen.
-§ 22. Die Leistungsbewertung richtet sich nach § 8.
-
-Leistungsbewertung
-Betrugshandlungen
-
-§ 23. 1 Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte
-Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit
-Dritten kommuniziert, ein Plagiat einreicht, die Bachelorarbeit nicht
-selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige
-oder unvollständige Angaben erschlichen hat, ist durch Beschluss des
-Fakultätsausschusses die Prüfung für nicht bestanden und sind allenfalls ausgestellte Leistungsausweise und Zeugnisse für ungültig zu
-erklären. Wurde aufgrund der für ungültig erklärten Prüfung ein Titel
-gemäss § 2 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
-2 Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
+§ 21. 1 Wurde ein Modul bestanden, so können für das gleiche
+oder ein inhaltlich ähnliches Modul keine weiteren ECTS Credits
+erworben werden. Ausgenommen sind Module, die gemäss § 17 nicht
+mehr an den Studienabschluss anrechenbar sind.
+2 In Zweifelsfällen entscheidet die oder der Prüfungsdelegierte
+über die Ähnlichkeit von Modulen, insbesondere im Zusammenhang
+mit der Anrechnung von extern oder früher erworbenen Studienleistungen (§§ 19 und 20).
 
 6
 
-Bachelor of Arts (BA) in Wirtschaftswissenschaften
+Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
 
 415.423.11
 
-E. Die Assessmentstufe
-§ 24. Das erste Studienjahr des Bachelorstudiums ist eine soge- Zweck
-nannte Assessmentstufe. In der Assessmentstufe erwerben die Studierenden Grundkenntnisse in Wirtschaftswissenschaften sowie in Mathematik, Statistik und Informatik und erbringen den Nachweis, dass sie
-sich für das Studium der Wirtschaftswissenschaften eignen.
-§ 25. 1 Die Assessmentstufe beginnt im Herbstsemester und er- Beginn und
-streckt sich über zwei Semester. Insgesamt sind 60 ECTS Credits zu Dauer
-erwerben.
-2 Bis zum vollständigen oder bedingten Bestehen der Assessmentstufe (vgl. § 26) dürfen die Studierenden nur ECTS Credits in Modulen
-der Assessmentstufe sowie in geeigneten Modulen anderer Studiengänge erwerben.
-3 Die Studienordnung regelt die Einzelheiten.
-§ 26. 1 Wer in den Veranstaltungen der Assessmentstufe 60 ECTS Zulassung
-Credits erworben hat, hat die Assessmentstufe bestanden und ist ohne
-Einschränkungen zur Bachelorstufe zugelassen.
-2 Wer im ersten Studienjahr mindestens die in der Studienordnung
-geforderte Anzahl ECTS Credits erreicht, hat die Assessmentstufe
-bedingt bestanden und darf ECTS Credits aus den Veranstaltungen
-der Bachelorstufe erwerben. Sie oder er muss jedoch die fehlenden
-ECTS Credits der Assessmentstufe innerhalb des zweiten Studienjahrs
-erwerben.
-3 Wer die Leistungen der Assessmentstufe zwei Jahre nach Studienbeginn noch nicht erbracht hat oder in Modulen der Assessmentstufe
-insgesamt mehr als sechs Fehlversuche gemäss § 9 unternommen hat,
-hat die Assessmentstufe endgültig nicht bestanden und wird vom
-Bachelorstudium der Wirtschaftswissenschaften ausgeschlossen.
-§ 27. Das Bestehen der Assessmentstufe wird schriftlich bestätigt. Bestätigung und
-Die ECTS Credits der bestandenen Assessmentstufe sind unbefristet Geltungsdauer
-für den Bachelorabschluss anrechenbar (vgl. § 32).
-§ 28. In begründeten Ausnahmefällen kann die oder der Prüfungs- Fristdelegierte eine Fristverlängerung für das Bestehen der Assessment- verlängerung
-stufe über zwei Jahre hinaus bewilligen.
+3. Abschnitt: Leistungsnachweise und endgültige Abweisung
+A. Leistungsnachweise
+§ 22. Der Leistungsnachweis ist die Grundlage für die Bewertung Gestaltung des
+der Studienleistungen in einem Modul. Der Leistungsnachweis zu einem LeistungsModul findet semesterbegleitend statt und kann insbesondere erbracht nachweises
+werden durch eine mündliche oder eine schriftliche Prüfung, ein Referat, eine schriftliche Übung, eine schriftliche Arbeit wie Seminararbeit,
+Aufsatz oder Ähnliches, dokumentierte praktische Arbeit oder dokumentierte aktive Teilnahme in der Lehrveranstaltung. Ein Leistungsnachweis für ein Modul kann aus mehreren solchen Bestandteilen
+zusammengesetzt sein.
+§ 23. 1 Der Leistungsnachweis ist in der Regel in der Sprache zu Sprache der
+Leistungserbringen, in der das betreffende Modul durchgeführt wird.
+nachweise
+2 Ausnahmen bedürfen der Zustimmung der oder des Modulverantwortlichen.
+§ 24. 1 Tritt vor Beginn der Durchführung eines Leistungsnach- Verhinderung,
+weises ein zwingender, unvorhersehbarer und unabwendbarer Verhin- Abbruch,
+derungsgrund ein, ist die oder der Prüfungsdelegierte unverzüglich zu unentschuldigtes
+Fernbleiben
+informieren.
+2 Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während der Durchführung eines Leistungsnachweises ein, so ist dies der
+Prüfungsaufsicht unverzüglich mitzuteilen.
+3 In jedem Fall ist ein schriftlich begründetes Abmeldungsgesuch
+spätestens fünf Arbeitstage nach dem Termin des Leistungsnachweises
+zusammen mit den entsprechenden Bestätigungen (z. B. Arztzeugnis
+im Original) der oder dem Prüfungsdelegierten einzureichen. Werden
+medizinische Gründe geltend gemacht, ist ein Arztzeugnis vorzulegen.
+In Zweifelsfällen kann die oder der Prüfungsdelegierte eine Ärztin
+oder einen Arzt ihres oder seines Vertrauens beiziehen.
+4 Über die Genehmigung eines Abmeldungsgesuchs entscheidet die
+oder der Prüfungsdelegierte. Wird das Gesuch um Abmeldung nicht
+bewilligt, gilt der Leistungsnachweis als nicht bestanden.
+5 Die Geltendmachung von Abmeldungsgründen, die sich auf einen
+bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
+6 Bleibt eine Kandidatin oder ein Kandidat einem Leistungsnachweis unabgemeldet fern, gilt dieser als nicht bestanden.
+§ 25. 1 Alle Leistungsnachweise werden benotet oder mit «bestan- Leistungsbewertung
+den» oder «nicht bestanden» bewertet.
 
-1. 1. 15 - 87
+1. 7. 16 - 93
 
 7
 
-415.423.11
+415.423.11 Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+2 Für benotete Leistungsnachweise werden Noten von 1 bis 6 vergeben, wobei 6 die höchste und 1 die geringste Leistung bezeichnet.
+Note 4 oder höher ist genügend. Halb- und Viertelnoten sind zulässig.
+Halbnotenschritte werden bevorzugt. Jede ungenügende Leistung gilt
+als Fehlversuch.
+3 ECTS Credits werden erteilt, wenn der Leistungsnachweis für das
+betreffende Modul mit «bestanden» bzw. mit einer Note 4 oder besser
+bewertet wurde.
 
-Bachelor of Arts (BA) in Wirtschaftswissenschaften
+Wiederholung
+von Leistungsnachweisen
 
-F. Die Bachelorstufe
-Zulassung und
-Anrechnung
+§ 26. 1 Ein nicht bestandenes Modul kann beliebig oft wiederholt
+werden, sofern das Modul weiter im Lehrangebot ist und allfällige zeitliche Restriktionen gemäss § 32 sowie Höchstgrenzen für die Gesamtzahl der Fehlversuche gemäss 4. Abschnitt eingehalten werden. Es besteht kein Anrecht auf eine unmittelbare Wiederholung nach einem
+nicht bestandenen oder nicht angetretenen Leistungsnachweis.
+2 Eine nicht bestandene Bachelor- bzw. Masterarbeit kann abweichend von Abs. 1 nur einmal wiederholt werden. Sie zählt nicht zur
+Summe der erlaubten Fehlversuche gemäss § 34 bzw. § 42.
 
-§ 29. 1 Zur Bachelorstufe zugelassen werden Studierende, welche die Assessmentstufe vollständig oder bedingt bestanden haben
-(vgl. § 26).
-2 Studierende von anderen Hochschulen oder anderen Fakultäten
-oder Lehrbereichen der Universität Zürich werden zugelassen, wenn
-sie äquivalente Leistungen erbracht haben. Über die Äquivalenz entscheidet die oder der Prüfungsdelegierte.
-3 Mit der Zulassung sind die Studierenden berechtigt, ECTS Credits in Modulen der Bachelorstufe sowie allenfalls in ausgewählten,
-entsprechend gekennzeichneten Vertiefungsmodulen der Masterstufe
-zu erwerben.
-4 Bereits während der Assessmentstufe erworbene ECTS Credits
-in Modulen anderer Studiengänge gemäss § 25 Abs. 2 werden angerechnet. Allfällige nicht bestandene Leistungsnachweise zu solchen
-Modulen werden auf die Summe der Fehlversuche in der Bachelorstufe übertragen.
+Unlauteres Verhalten bei der
+Erbringung von
+Leistungsnachweisen
 
-Anzahl ECTS
-Credits auf der
-Bachelorstufe
+§ 27. 1 Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn jemand unerlaubte Hilfsmittel mitbringt oder verwendet,
+während der Durchführung eines Leistungsnachweises unerlaubterweise mit Dritten kommuniziert, ein Plagiat einreicht, eine schriftliche
+Arbeit (insbesondere Seminararbeiten sowie die Bachelor- bzw. Masterarbeit) nicht selbstständig verfasst hat oder die Anmeldung zu einem
+Modul gestützt auf unrichtige oder unvollständige Angaben erwirkt hat,
+wird durch Fakultätsbeschluss das Modul für nicht bestanden erklärt, und
+allenfalls ausgestellte Leistungsausweise sind für ungültig zu erklären
+und einzuziehen.
+2 Durch Fakultätsbeschluss kann überdies beim Rektor die Einleitung eines Disziplinarverfahrens beantragt werden.
+3 Wurde aufgrund des für ungültig erklärten Moduls ein Titel verliehen, so wird dieser durch Beschluss der Fakultät aberkannt. Allfällig
+bereits ausgestellte Abschlussdokumente werden eingezogen.
 
-§ 30. 1 Die Bachelorstufe umfasst überwiegend Module aus Gebieten der Wirtschaftswissenschaften.
-2 Unabhängig vom Schwerpunkt müssen insgesamt 120 ECTS Credits erworben werden.
-3 Zur Bachelorstufe gehört ein für alle Schwerpunkte gemeinsames
-Pflichtprogramm aus Fächern der Betriebswirtschaftslehre, Volkswirtschaftslehre, Informatik und Statistik im Umfang von 30 ECTS Credits.
-4 Zum Pflichtprogramm gehört ferner die Anfertigung einer Bachelorarbeit im Umfang von 18 ECTS Credits.
-5 Von den verbleibenden 72 ECTS Credits sind mindestens 54 im
-Bereich der Wirtschaftswissenschaften zu erwerben.
-6 Die Studienordnung regelt die Einzelheiten, insbesondere legt sie
-inhaltliche Bedingungen für den Erwerb von ECTS Credits in bestimmten Gebieten und Veranstaltungsformen fest.
+Leistungsausweis
+(Transcript of
+Records)
 
-Bachelorarbeit
-
-§ 31. 1 Als Bestandteil der Bachelorstufe ist eine Bachelorarbeit
-anzufertigen. Dies ist eine durch die Kandidatin oder den Kandidaten
-selbstständig abzufassende schriftliche Arbeit, die eine Thematik der
-Wirtschaftswissenschaften behandelt. Die Studienordnung regelt die
-Einzelheiten.
-2 Die Frist für die Bearbeitung der Bachelorarbeit beträgt vier Monate. Verspätet eingereichte Bachelorarbeiten gelten als nicht bestanden.
+§ 28. 1 Nach Abschluss eines Semesters erhalten die Studierenden einen Leistungsausweis (Transcript of Records) über die bisher
+erbrachten Studienleistungen. Dieser enthält eine Aufstellung über
+alle bisher absolvierten Module mit den dafür vergebenen ECTS Credits und soweit vorhandenen Noten. Er weist die bestandenen und
+nicht bestandenen Module aus. Bei Leistungen, die nicht an der Universität Zürich erbracht worden sind, wird zusätzlich angegeben, an
+welcher Universität das Modul absolviert wurde.
 
 8
 
-Bachelor of Arts (BA) in Wirtschaftswissenschaften
+Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
 
 415.423.11
 
-3 Wird die Kandidatin oder der Kandidat nach Antritt der Bachelorarbeit ganz oder teilweise arbeitsunfähig oder verhindern andere,
-nicht in der Gewalt der Kandidatin oder des Kandidaten stehende
-Gründe eine fristgerechte Abgabe der Arbeit, so entscheidet die oder
-der Prüfungsdelegierte über eine Verlängerung der Frist oder über
-einen Abbruch der Bachelorarbeit. Mit Bewilligung abgebrochene
-Bachelorarbeiten gelten als nicht angetreten.
+2 Der Leistungsausweis unterliegt bezüglich der neu ausgewiesenen Leistungen der Einsprache an die Prüfungsdelegierte oder den
+Prüfungsdelegierten. Die Einsprache ist innert 30 Tagen nach Empfang des Leistungsausweises schriftlich dem Dekanat zuhanden der
+oder des Prüfungsdelegierten einzureichen.
+3 Der Einspracheentscheid unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
 
-§ 32. 1 Wenn die Kandidatin oder der Kandidat die für den Bache- Anmeldung
-lorabschluss erforderlichen Studienleistungen erbracht hat, meldet sie und Studienabschluss
-oder er sich im Dekanat für den Studienabschluss an.
-2 Für den Bachelorabschluss können nur ECTS Credits angerechnet
-werden, deren Erwerb nicht mehr als fünf Jahre zurückliegt. Ausgenommen davon sind die für das Bestehen der Assessmentstufe angerechneten ECTS Credits; diese ECTS Credits sind unbefristet anrechenbar.
-Stichtage sind der Tag der Anmeldung zum Studienabschluss einerseits und der letzte Tag des Semesters, in dem der betreffende ECTS
-Credit erworben wurde, anderseits.
-3 In begründeten Fällen kann die oder der Prüfungsdelegierte die
-Anrechnung von ECTS Credits, die zu einem früheren Zeitpunkt erworben worden sind, bewilligen.
-§ 33. Das Bachelorstudium ist abgeschlossen, wenn unter Einhal- Abschluss
-tung der in der Studienordnung genannten Bedingungen insgesamt
-mindestens 180 ECTS Credits erworben worden sind (davon 60 in der
-Assessmentstufe) und zudem die zeitlichen Restriktionen gemäss § 32
-Abs. 2 eingehalten worden sind.
-§ 34. 1 Darüber hinaus können Studienleistungen im Umfang von Anrechnung
-maximal 10 ECTS Credits über die geforderte Studienleistung hinaus von Modulen
-den Studienan den Abschluss angerechnet werden. Für die Anrechnung werden an
-abschluss
-die absolvierten Module grundsätzlich in chronologisch aufsteigender
-Reihenfolge berücksichtigt. Wenn nicht alle Module berücksichtigt
-werden können, werden bei Modulen, die im gleichen Semester absolviert wurden, die von den Studierenden bezeichneten Module an den
-Abschluss angerechnet. Einzelheiten regelt die Studienordnung.
-2 Darüber hinaus erbrachte Studienleistungen werden im Academic
-Record als «nicht an den Abschluss angerechnete Leistungen» ausgewiesen.
+B. Endgültige Abweisung
+§ 29. 1 Wer wegen Nichteinhaltung von Bestimmungen dieser Rah- Endgültige
+menverordnung oder der Studienordnung endgültig abgewiesen wird, Abweisung
+ist von allen Haupt- und Nebenfachstudienprogrammen mit derselben
+wissenschaftlichen Ausrichtung (Wirtschaftswissenschaften oder Informatik) an der Fakultät ausgeschlossen.
+2 Ein Ausschluss gemäss Abs. 1 stellt zudem ein Zulassungshindernis dar für alle Studienprogramme der Fakultät mit der anderen wissenschaftlichen Ausrichtung (Informatik oder Wirtschaftswissenschaften) derselben sowie der niedrigeren Stufen (Assessment-, Aufbauund Masterstufe).
 
-1. 1. 15 - 87
+4. Abschnitt: Studiengänge
+A. Bachelorstudiengänge
+§ 30. 1 Die Bachelorstudiengänge sind auf die Vermittlung einer Studienziele
+grundlegenden wissenschaftlichen Bildung und eines methodischen,
+wissenschaftlichen Denkens ausgerichtet. Sie befähigen zum wissenschaftlichen Weiterstudium auf der Masterstufe oder zum Übertritt in
+wissenschaftlich orientierte Berufsfelder.
+2 In der Assessmentstufe erwerben die Studierenden Grundkenntnisse und erbringen den Nachweis, dass sie sich für das Studium im
+gewählten Studiengang eignen.
+§ 31. 1 Das erste Studienjahr ist die Assessmentstufe. Diese um- Strukturierung
+der Bachelorfasst 60 ECTS Credits.
+studiengänge
+2 In der Aufbaustufe sind im Hauptfachstudienprogramm 60 bzw.
+90 ECTS Credits zu erwerben. Als Bestandteil der Aufbaustufe des
+Hauptfachstudienprogramms ist eine Bachelorarbeit im Umfang von
+18 ECTS Credits zu verfassen. Daneben sind im Nebenfachstudienprogramm 60 bzw. 30 ECTS Credits zu erwerben.
+1. 7. 16 - 93
 
 9
 
+415.423.11 Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+3 Die Studienordnung legt fest, welche Hauptfachstudienprogramme
+mit welchen fakultätseigenen oder fakultätsfremden Nebenfachstudienprogrammen kombiniert werden können.
+
+Bestimmungen
+zur Assessmentstufe
+
+§ 32. 1 Die Assessmentstufe ist grundsätzlich vollständig an der
+Fakultät zu absolvieren. Ausgenommen hiervon sind Anrechnungen
+gemäss § 19 Abs. 1.
+2 Die Assessmentstufe beginnt im Herbstsemester und erstreckt
+sich über zwei Semester. Einzelheiten regelt die Studienordnung.
+3 Die Assessmentstufe ist innerhalb von zwei Jahren nach Studienbeginn abzuschliessen. Maximal sind sechs Fehlversuche erlaubt. Wer
+die Leistungen der Assessmentstufe zwei Jahre nach Studienbeginn
+noch nicht erbracht hat oder in Modulen der Assessmentstufe insgesamt mehr als sechs Fehlversuche unternommen hat, hat die Assessmentstufe nicht bestanden und wird endgültig abgewiesen.
+
+Übertritt in die
+Aufbaustufe
+
+§ 33. 1 Wer in Veranstaltungen der Assessmentstufe 60 ECTS
+Credits erworben hat, ist ohne Einschränkungen zur Aufbaustufe zugelassen.
+2 Mit Modulen der Aufbaustufe kann begonnen werden, sobald die
+in der Studienordnung genannte Mindestanzahl ECTS Credits der Assessmentstufe erworben wurde. Fehlversuche in Modulen der Aufbaustufe zählen zur Summe der Fehlversuche der Aufbaustufe.
+
+Bestimmungen
+zur Aufbaustufe
+
+§ 34. 1 Studierende, welche sowohl das Hauptfach- als auch das
+Nebenfachstudienprogramm aus dem Angebot der Fakultät absolvieren, dürfen in Modulen der Aufbaustufe sowie des fakultätseigenen
+Nebenfachstudienprogramms insgesamt maximal zehn Fehlversuche
+unternehmen.
+2 Studierende, welche nur das Hauptfachstudienprogramm im Umfang von 150 ECTS Credits aus dem Angebot der Fakultät absolvieren,
+dürfen in Modulen der Aufbaustufe maximal sieben Fehlversuche unternehmen. Studierende, welche das Hauptfachstudienprogramm im
+Umfang von 120 ECTS Credits aus dem Angebot der Fakultät absolvieren, dürfen in Modulen der Aufbaustufe maximal vier Fehlversuche
+unternehmen.
+3 Wer mehr als die erlaubte Anzahl an Fehlversuchen unternommen hat, hat das entsprechende Hauptfachstudienprogramm nicht bestanden und wird endgültig abgewiesen.
+
+10
+
+Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+
 415.423.11
 
-Bachelor of Arts (BA) in Wirtschaftswissenschaften
+§ 35. 1 Die Bachelorarbeit ist eine durch die Studierende oder Bachelorarbeit
+den Studierenden selbstständig abzufassende schriftliche Arbeit, welche eine Thematik des gewählten Studiengangs behandelt. Die Arbeit
+wird von einem Mitglied der Fakultät bewertet. Sie umfasst 18 ECTS
+Credits.
+2 Die Arbeit ist in deutscher oder englischer Sprache abzufassen.
+Das zuständige Fakultätsmitglied kann die Abfassung in einer anderen
+Sprache bewilligen.
+3 Die Frist für die Erstellung der Bachelorarbeit legt die Studienordnung fest. Verspätet eingereichte Bachelorarbeiten gelten als nicht
+bestanden. Wird die oder der Studierende nach Antritt der Bachelorarbeit ganz oder teilweise arbeitsunfähig oder verhindern andere nicht
+in der Gewalt der oder des Studierenden stehende Gründe eine fristgerechte Abgabe der Arbeit, so kann die oder der Prüfungsdelegierte
+die Frist für die Bearbeitung verlängern oder einen Abbruch der Bachelorarbeit bewilligen. Mit Bewilligung abgebrochene Bachelorarbeiten gelten als nicht angetreten.
+4 Wird eine Bachelorarbeit als ungenügend bewertet, unbewilligt
+abgebrochen oder die Frist zur Einreichung nicht eingehalten, gilt die
+Arbeit als nicht bestanden. Eine nicht bestandene Bachelorarbeit darf
+einmal wiederholt werden, wobei ein neues Thema gestellt wird. Sie
+zählt nicht zur Summe der erlaubten Fehlversuche.
+5 Wer die Bachelorarbeit auch im Wiederholungsfall nicht besteht,
+hat das Studienprogramm nicht bestanden und wird endgültig abgewiesen.
+6 Die Studienordnung regelt Einzelheiten. Sie kann vorsehen, dass
+die Bachelorarbeit zu verteidigen ist.
+§ 36. 1 Die Fakultät bietet ihren Hauptfachstudierenden eigene Bestimmungen
+Nebenfachstudienprogramme auf Bachelorstufe mit unterschiedlichen zum NebenfachstudienZielsetzungen an.
+programm
+2 Der Aufbau und die geforderten Studienleistungen für den Stu- (Bachelor)
+dienabschluss werden durch die Studienordnung bestimmt. Im Übrigen gelten die Bestimmungen zu den Hauptfachstudienprogrammen
+analog.
+3 Daneben besteht im Rahmen von § 4 sowie § 31 die Möglichkeit,
+fakultätsfremde Nebenfachstudienprogramme zu absolvieren.
+§ 37. 1 Der Bachelortitel wird auf Antrag der oder des Studieren- Verleihung des
+den durch die Fakultät verliehen, wenn 180 ECTS Credits erworben Bachelortitels
+und die Bedingungen der Rahmenverordnung sowie der Studienordnung erfüllt sind.
 
-Gewichtete
-Gesamtnote
+1. 7. 16 - 93
 
-§ 35. 1 Der Abschluss wird mit einer gewichteten Gesamtnote
-bewertet. Die benoteten Module fliessen mit dem Gewicht ihrer ECTS
-Credits in die gewichtete Gesamtnote ein, wobei die Noten der Assessmentstufe nicht an die gewichtete Gesamtnote angerechnet werden.
-2 Die Berechnung des Notendurchschnitts erfolgt exakt, das Ergebnis wird auf eine Nachkommastelle gerundet.
-3 Die Notenskala reicht von 6 bis 1, wobei 6 die höchste und 1 die
-geringste Note bezeichnet. Note 4 oder höher ist genügend.
+11
+
+415.423.11 Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+2 Die Ernennung zum Bachelor of Arts UZH bzw. Bachelor of
+Science UZH erfolgt durch die Aushändigung der Abschlussdokumente.
+
+B. Masterstudiengänge
+Studienziele
+
+§ 38. Die Masterstudiengänge vermitteln eine fortgeschrittene
+wissenschaftliche Bildung und die Fähigkeit zum selbstständigen wissenschaftlichen Arbeiten. Sie befähigen zum Übertritt in wissenschaftlich orientierte Berufsfelder und zum Weiterstudium auf Doktoratsstufe.
+
+Übertritt in die
+Masterstufe
+
+§ 39. Während des Bachelorstudiums können ECTS Credits der
+Masterstufe im von der Studienordnung festgelegten Umfang vorgeholt werden.
+
+Zulassung zum
+Masterstudiengang
+
+§ 40. 1 Für die Zulassung zum Masterstudium gelten die Grundsätze der VZS3. Darüber hinaus gelten nachfolgende Bestimmungen
+der Fakultät.
+2 Die Zulassung zum Masterstudium setzt grundsätzlich einen Bachelorabschluss einer universitären Hochschule oder einen gleichwertigen Abschluss voraus.
+3 Die Zulassung erfolgt anhand einer fachwissenschaftlichen Überprüfung des Bewerbungsdossiers.
+4 Inhaberinnen und Inhaber eines Bachelorabschlusses der gleichen Studienrichtung einer schweizerischen universitären Hochschule
+sind zu den Masterstudiengängen ohne Bedingungen zugelassen.
+5 Entsprechende ausländische universitäre Abschlüsse, fachfremde
+universitäre Abschlüsse oder Abschlüsse von Fachhochschulen können
+von der Fakultät generell oder im Einzelfall anerkannt werden und erlauben allenfalls eine Zulassung mit Auflagen oder Bedingungen.
+
+Zulassung mit
+Auflagen und
+Bedingungen
+
+§ 41. 1 Die Fakultät kann den Abschluss eines Masterstudiums
+vom Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen. Diese können als Auflagen oder Bedingungen verfügt werden.
+2 Bedingungen sind während der Mastervorbereitungsphase innert
+vier Semestern zu erfüllen. Zur Erfüllung der Bedingungen wird eine
+Maximalzahl an Fehlversuchen festgelegt. Es gilt ein Fehlversuch pro
+10 ECTS Credits.
+3 Auflagen können während des Masterstudiums erfüllt werden.
+Zur Erfüllung der Auflagen werden eine Frist und eine Maximalzahl
+an Fehlversuchen festgelegt. Es gelten ein Fehlversuch pro 10 ECTS
+Credits und eine Frist von vier Semestern.
+
+12
+
+Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+
+415.423.11
+
+4 Wer die vorgegebene Frist nicht einhält oder die zulässige Anzahl
+Fehlversuche überschreitet, hat die Auflagen bzw. Bedingungen nicht
+erfüllt und wird endgültig abgewiesen.
+5 Übersteigen die zusätzlich zu erwerbenden Kenntnisse den Umfang von 60 ECTS Credits, erfolgt eine Einstufung in den Bachelorstudiengang.
+6 Einzelheiten regelt die Studienordnung.
+
+§ 42. 1 Ein Masterstudiengang umfasst 120 ECTS Credits und Strukturierung
+enthält ein Hauptfachstudienprogramm im Umfang von 90 ECTS Cre- der Masterdits und ein Nebenfachstudienprogramm im Umfang von 30 ECTS studiengänge
+Credits. Als Bestandteil des Hauptfachstudienprogramms ist eine Masterarbeit im Umfang von 30 ECTS Credits zu verfassen.
+2 Die Studienordnung legt fest, welche Hauptfachstudienprogramme
+mit welchen fakultätseigenen oder fakultätsfremden Nebenfachstudienprogrammen kombiniert werden können.
+3 Studierende, welche sowohl das Hauptfach- als auch das Nebenfachstudienprogramm aus dem Angebot der Fakultät absolvieren,
+dürfen in Modulen der Masterstufe sowie des fakultätseigenen Nebenfachstudienprogramms insgesamt maximal neun Fehlversuche unternehmen.
+4 Studierende, welche nur das Hauptfachstudienprogramm aus dem
+Angebot der Fakultät absolvieren, dürfen in Modulen der Masterstufe
+maximal sechs Fehlversuche unternehmen.
+5 Wer mehr als die erlaubte Anzahl an Fehlversuchen unternommen
+hat, hat das Hauptfachstudienprogramm nicht bestanden und wird
+endgültig abgewiesen.
+§ 43. 1 Die Masterarbeit umfasst 30 ECTS Credits. Im Übrigen Masterarbeit
+gelten die Bestimmungen zur Bachelorarbeit (vgl. § 35). Die Studienordnung regelt weitere Einzelheiten.
+2 Wer die Masterarbeit auch im Wiederholungsfall nicht besteht,
+hat das Studienprogramm nicht bestanden und wird endgültig abgewiesen.
+§ 44. 1 Die Fakultät bietet ihren Hauptfachstudierenden eigene Bestimmungen
+Nebenfachstudienprogramme auf Masterstufe mit unterschiedlichen zum NebenfachstudienproZielsetzungen an.
+gramm (Master)
+2 Der Aufbau und die geforderten Studienleistungen für den Studienabschluss werden durch die Studienordnung bestimmt. Im Übrigen
+gelten die Bestimmungen zu den Hauptfachstudienprogrammen analog.
+
+1. 7. 16 - 93
+
+13
+
+415.423.11 Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+3 Daneben besteht im Rahmen von § 4 sowie § 42 die Möglichkeit,
+fakultätsfremde Nebenfachstudienprogramme zu absolvieren.
+
+Verleihung des
+Mastertitels
+
+§ 45. 1 Der Mastertitel wird auf Antrag der oder des Studierenden durch die Fakultät verliehen, wenn 120 ECTS Credits erworben
+und die Bedingungen der Rahmenverordnung sowie der Studienordnung erfüllt sind.
+2 Die Ernennung zum Master of Arts UZH bzw. Master of Science
+UZH erfolgt durch die Aushändigung der Abschlussdokumente.
+
+C. Nebenfachstudienprogramme für Studierende anderer Fakultäten
+Angebot
+
+§ 46. Die Fakultät bietet Studierenden anderer Fakultäten separate Nebenfachstudienprogramme an.
+
+Bestimmungen
+zu den Nebenfachstudienprogrammen für
+Studierende anderer Fakultäten
+
+§ 47. 1 Nebenfachstudienprogramme der Bachelorstufe sind in
+eine Assessment- und eine Aufbaustufe gegliedert. Die Studienordnung regelt den Umfang der Assessmentstufe.
+2 Im Nebenfachstudienprogramm auf Bachelorstufe im Umfang
+von 60 ECTS Credits («grosses Nebenfach») sind auf Assessmentstufe
+maximal drei Fehlversuche und in der Aufbaustufe maximal vier Fehlversuche erlaubt. Im Nebenfachstudienprogramm auf Bachelorstufe
+im Umfang von 30 ECTS Credits («kleines Nebenfach») sind auf Assessmentstufe sowie in der Aufbaustufe je maximal zwei Fehlversuche
+erlaubt.
+3 Im Nebenfachstudienprogramm auf Masterstufe im Umfang von
+30 ECTS Credits sind maximal vier Fehlversuche erlaubt.
+4 Wer mehr als die erlaubte Anzahl Fehlversuche unternommen
+hat, hat das Nebenfachstudienprogramm nicht bestanden und wird
+endgültig abgewiesen.
+
+Zulassung
+
+§ 48. 1 Für die Zulassung zu Nebenfachstudienprogrammen der
+Bachelorstufe gilt § 8.
+2 Für die Zulassung zu Nebenfachstudienprogrammen der Masterstufe wird von fakultätsfremden Studierenden ein abgeschlossenes Nebenfachstudienprogramm auf Bachelorstufe im Umfang von 60 ECTS
+Credits («grosses Nebenfach») der Fakultät in der gleichen Studienrichtung vorausgesetzt.
+3 Für Studierende ohne abgeschlossenes Nebenfachstudienprogramm
+gemäss Abs. 2 erfolgt die Zulassung anhand einer individuellen fachwissenschaftlichen Überprüfung der Bewerbung analog § 40.
+4 Einzelheiten regelt die Studienordnung.
+
+14
+
+Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+
+415.423.11
+
+§ 49. Nebenfachstudienprogramme für Studierende anderer Fakul- Anwendbares
+täten werden durch die vorliegende Rahmenverordnung und die Stu- Recht
+dienordnung geregelt. Sofern darin keine abweichenden Bestimmungen
+festgehalten sind, gelten die Bestimmungen zu den Hauptfachstudienprogrammen analog.
+
+D. Studienabschluss
+§ 50. 1 Für den Studienabschluss ist eine Anmeldung erforderlich. Anmeldung
+2 Die für den Abschlussprozess relevanten Termine und Fristen zum Studienabschluss
+werden in geeigneter Weise publiziert. Einzelheiten regelt die Studienordnung.
+§ 51. 1 Für die Anrechnung werden die absolvierten Module Anrechnung
+grundsätzlich in chronologisch aufsteigender Reihenfolge berücksich- von Modulen
+den Studientigt. Wenn nicht alle Module berücksichtigt werden können, werden an
+abschluss
+bei Modulen, die im gleichen Semester absolviert wurden, die von den
+Studierenden bezeichneten Module an den Abschluss angerechnet.
+2 Überzählige Module werden nicht für den Studienabschluss berücksichtigt. Sie werden jedoch im Academic Record als «nicht an den
+Abschluss angerechnete Leistungen» ausgewiesen. Überzählige Module
+sind Module, die gemäss der Studienordnung für die Erreichung der
+für den Studienabschluss im jeweiligen Studienprogramm notwendigen ECTS Credits nicht erforderlich sind.
+3 Einzelheiten regelt die Studienordnung.
+§ 52. 1 Der Abschluss wird mit einer gewichteten Gesamtnote be- Gewichtete
+wertet. Die benoteten Module fliessen mit dem Gewicht ihrer ECTS Gesamtnote und
+Credits in die jeweilige Fachnote (Hauptfach bzw. Nebenfach) ein. Die Prädikat
+Fachnoten fliessen mit dem Gewicht der fixen Fachgrössen in die gewichtete Gesamtnote ein. Sowohl die Fachnoten als auch die gewichtete
+Gesamtnote werden mit ungerundeten Ausgangswerten berechnet.
+2 Sowohl die Berechnung allfälliger Fachnoten als auch die der
+gewichteten Gesamtnote erfolgt exakt, das Ergebnis wird auf eine
+Nachkommastelle gerundet.
+3 Die Notenskala reicht von 1 bis 6, wobei 6 die höchste und 1 die
+tiefste Note bezeichnet. Note 4 oder höher ist genügend.
 4 Für besonders gute Abschlüsse werden aufgrund der gewichteten
 Gesamtnote folgende Prädikate verliehen:
 a. ab 5,5 summa cum laude,
 b. ab 5,0 magna cum laude.
 
-Ausschluss
+1. 7. 16 - 93
 
-§ 36. Wird die Bachelorarbeit auch im Wiederholungsfall als ungenügend bewertet oder sind in anderen Modulen, die für den Bachelorabschluss anrechenbar sind (und die nicht zur Assessmentstufe gehören), insgesamt mehr als acht Fehlversuche gemäss § 9 unternommen
-worden, so hat die betreffende Kandidatin oder der betreffende Kandidat die geforderten Studienleistungen endgültig nicht erbracht und
-wird vom Bachelorstudium der Wirtschaftswissenschaften ausgeschlossen.
+15
 
-Anrechnung
-externer Studienleistungen
-
-§ 37. Auf der Bachelorstufe gelten für die Anerkennung von
-ECTS Credits, die an einer anderen anerkannten Hochschule, einem
-anderen Lehrbereich oder einer anderen Fakultät erworben worden
-sind, zusätzlich zu den allgemeinen Bestimmungen von § 13 die folgenden Bedingungen:
-a. Mindestens 48 ECTS Credits müssen an der Universität Zürich
-erworben werden, davon mindestens 36 in Wirtschaftswissenschaften.
-b. Die Bachelorarbeit muss gemäss den Bestimmungen dieser Rahmenvordnung sowie der Studienordnung angefertigt werden. Die
-ECTS Credits für die Bachelorarbeit können nicht auf die gemäss
-lit. a erforderlichen ECTS Credits angerechnet werden. Die Studienordnung regelt weitere Einzelheiten.
-
-G. Zeugnis, Diplomurkunde und Diplomzusatz
+415.423.11 Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+E. Abschlussdokumente
 Abschlussdokumente
 
-§ 38. Die Absolventinnen und Absolventen erhalten folgende
+§ 53. Die Absolventinnen und Absolventen erhalten folgende
 Abschlussdokumente: die Diplomurkunde, das Diploma Supplement
 und den Academic Record (Abschlusszeugnis).
 
-10
+Diplomurkunde
 
-Bachelor of Arts (BA) in Wirtschaftswissenschaften
-
-415.423.11
-
-§ 39. 1 Die Diplomurkunde trägt das Siegel der Universität und Diplomurkunde
-der Fakultät sowie die Unterschrift der Rektorin bzw. des Rektors der
-Universität Zürich sowie der Dekanin oder des Dekans der Fakultät.
+§ 54. 1 Die Diplomurkunde trägt das Siegel der Universität Zürich
+und der Fakultät sowie die Unterschrift der Rektorin oder des Rektors
+der Universität Zürich sowie der Dekanin oder des Dekans der Fakultät.
 2 Die Diplomurkunde weist die gewichtete Gesamtnote und das
 erzielte Prädikat aus.
 3 Sie wird in deutscher Sprache ausgefertigt. Mit der Urkunde wird
 eine englische Übersetzung abgegeben.
-§ 40. Das Diploma Supplement ist eine standardisierte Erläute- Diploma
-rung des Studienabschlusses. Es wird in deutscher und englischer Spra- Supplement
-che ausgestellt.
-§ 41. 1 Im Academic Record (Abschlusszeugnis) werden alle an Academic
-den Abschluss angerechneten sowie die anerkannten, aber nicht an Record
-den Abschluss angerechneten Leistungen mit der jeweiligen Bewertung ausgewiesen; ferner werden die Note und der Titel der Bachelorarbeit aufgeführt. Anerkannte Studienleistungen werden im Academic
-Record als «nicht an den Abschluss angerechnete Leistungen» ausgewiesen. Bei Leistungen, die nicht an der UZH erbracht worden sind,
-wird zusätzlich angegeben, an welcher Universität die Leistungsüberprüfung stattgefunden hat.
+
+Diploma
+Supplement
+
+§ 55. Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlusses. Es wird in deutscher und englischer Sprache ausgestellt.
+
+Academic
+Record
+
+§ 56. 1 Im Academic Record (Abschlusszeugnis) werden alle an
+den Abschluss angerechneten sowie die anerkannten, aber nicht an
+den Abschluss angerechneten Leistungen mit der jeweiligen Bewertung ausgewiesen; ferner werden die Note und der Titel der Bachelorbzw. Masterarbeit aufgeführt. Anerkannte Studienleistungen werden
+im Academic Record als «nicht an den Abschluss angerechnete Leistungen» ausgewiesen. Bei Leistungen, die nicht an der Universität Zürich erbracht wurden, wird zusätzlich angegeben, an welcher Universität das Modul absolviert wurde.
 2 Der Academic Record wird in deutscher Sprache ausgestellt.
 
-H. Schluss- und Übergangsbestimmungen
-§ 42. Fälle, die von dieser Rahmenverordnung nicht oder nicht Subsidiäre
-ausreichend geregelt werden oder wo die Anwendung von Bestim- Entscheidmungen der Rahmenverordnung zu unbilligen und nicht im Voraus zuständigkeit
-erkennbaren und vermeidbaren Härten für betroffene Studierende
-führen würde, werden durch Beschluss der Fakultät geordnet.
+5. Abschnitt: Rechtsschutz und Akteneinsichtsrecht
+Rechtsschutz
+
+§ 57. 1 Entscheide im Zusammenhang mit der vorliegenden Rahmenverordnung unterliegen der Einsprache an die Prüfungsdelegierte
+oder den Prüfungsdelegierten. Die Einsprache ist innert 30 Tagen nach
+Erhalt des zu beanstandenden Entscheids schriftlich dem Dekanat
+zuhanden der oder des Prüfungsdelegierten einzureichen.
+2 Der Einspracheentscheid unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+
+16
+
+Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+
+415.423.11
+
+§ 58. 1 Zur Sicherstellung der Geheimhaltung von Prüfungsfragen Akteneinsicht
+können die Herausgabe der Prüfungsunterlagen und die Herstellung
+von Kopien oder Abschriften eingeschränkt oder verweigert sowie die
+Dauer der Einsichtnahme beschränkt werden.
+2 Für die Einsicht in Prüfungsunterlagen kann die Studienordnung
+den Ablauf und Fristen festlegen.
+
+6. Abschnitt: Übergangsbestimmungen
+§ 59. 1 Bachelorstudierende, welche ihr Studium an der Wirt- Übergangsschaftswissenschaftlichen Fakultät vor dem HS16 aufgenommen ha- bestimmungen
+ben, können noch bis und mit HS17 in einem Studiengang nach der
+Rahmenverordnung für den Bachelor of Arts (BA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 25. August 2014 («Bachelor of Arts UZH in Wirtschaftswissenschaften [RO04]») bzw. der Rahmenverordnung für den
+Bachelor of Science (BSc) in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 25. August 2014
+(«Bachelor of Science UZH in Informatik [RO08]») eingeschrieben
+sein und einen Studienabschluss nach alter Ordnung erreichen. Alternativ können sie unter Anrechnung ihrer bisherigen Studienleistungen
+einen Wechsel in die Studiengänge nach der vorliegenden Rahmenverordnung beantragen.
+2 Masterstudierende, welche ihr Studium an der Wirtschaftswissenschaftlichen Fakultät vor dem HS16 aufgenommen haben, können
+noch bis und mit HS17 in einem Studiengang nach der Rahmenverordnung für den Master of Arts (MA) in Wirtschaftswissenschaften an der
+Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom
+25. August 2014 («Master of Arts UZH in Wirtschaftswissenschaften
+[RO06]») bzw. der Rahmenverordnung für den Master of Science
+(MSc) in Informatik an der Wirtschaftswissenschaftlichen Fakultät der
+Universität Zürich vom 25. August 2014 («Master of Science UZH in
+Informatik [RO06]») eingeschrieben sein und einen Studienabschluss
+nach alter Ordnung erreichen. Alternativ können sie unter Anrechnung ihrer bisherigen Studienleistungen einen Wechsel in die Studiengänge nach der vorliegenden Rahmenverordnung beantragen.
+3 Spätestens auf das FS18 müssen alle Studierenden, die noch in
+einem Studiengang nach alter Ordnung eingeschrieben sind, einen
+Wechsel in einen Studiengang nach der neuen Rahmenverordnung
+beantragt haben.
+
+1. 7. 16 - 93
+
+17
+
+415.423.11 Rahmenverordnung der Wirtschaftswissenschaftlichen Fakultät
+4 Die Einzelheiten zum Wechsel von den Studiengängen nach alter
+Ordnung in diejenigen nach der vorliegenden Rahmenverordnung
+werden in einem separaten Überführungsmerkblatt ausgeführt und
+den Studierenden in geeigneter Weise vorgängig bekanntgegeben.
 
 1
+
+OS 70, 322; Begründung siehe ABl 2015-07-17.
+Inkrafttreten: 1. August 2016.
+3 LS 415.31.
 2
 
-OS 69, 517; Begründung siehe ABl 2014-10-31.
-Inkrafttreten: 1. Januar 2015.
-
-1. 1. 15 - 87
-
-11
+18
