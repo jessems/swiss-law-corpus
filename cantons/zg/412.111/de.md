@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/112134/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/112141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Schulgesetz *
-Vom 7. Juli 1992 (Stand 1. August 2014)
+Vom 7. Juli 1992 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 19901),
@@ -52,6 +52,10 @@ GS 24, 55
 1
 
 412.111
+3a
+
+Die Grundstufe umfasst die Kindergarten- und das erste Jahr der Primarstufe. Die Basisstufe umfasst die Kindergarten- und die ersten beiden Jahre
+der Primarstufe. *
 § 3
 Einschreibung / Anmeldung
 1
@@ -86,6 +90,10 @@ Die Kindergartenlehrperson führt im obligatorischen Kindergarten mit den
 Erziehungsberechtigten ein Übertrittsgespräch.
 2
 Als Grundlage für dieses Gespräch dienen die Beobachtungs- und Beurteilungsunterlagen.
+
+2
+
+412.111
 § 5
 Schulaustritt
 1
@@ -95,11 +103,7 @@ Sekundarstufe I besuchen, nicht aber zehn Schulklassen absolviert haben,
 sind verpflichtet, dem Rektor einen allfälligen Schulaustritt mitzuteilen. *
 2
 Ein Austritt vor Erfüllung der Schulpflicht bedarf eines schriftlich begründeten Gesuchs der Erziehungsberechtigten. Der Rektor bewilligt die vorzeitige Entlassung aus der Schulpflicht, wenn besondere Gründe vorliegen. *
-2
-
-412.111
 3
-
 Der Schulaustritt nach Erfüllung der Schulpflicht hat in der Regel auf
 Ende eines Schuljahres zu erfolgen; eine vorzeitige Entlassung aus der
 Schulpflicht kann nur auf Ende eines Schuljahres bewilligt werden.
@@ -142,24 +146,27 @@ Förderung nicht berücksichtigt. *
 …*
 5
 …*
+3
+
+412.111
 6
+
 …*
+
 § 7*
 Kooperative Oberstufe
 1
 Niveaukurse mit zwei unterschiedlichen Leistungsanforderungen werden
-in Mathematik und in Französisch geführt. Die Gemeinden können zusätzlich Niveaukurse in Deutsch anbieten. *
-
-3
-
-412.111
+in Mathematik und in Englisch geführt. Die Gemeinden können zusätzlich
+Niveaukurse in Französisch und in Deutsch anbieten. *
 2
-
 Sofern die Werkschule in die kooperative Oberstufe einbezogen wird, kann
 die Gemeinde pro Niveaufach Kurse mit drei unterschiedlichen Leistungsanforderungen anbieten.
 3
 Für die Bildung der Niveaukurse gelten die Klassengrössen gemäss § 12
 des Schulgesetzes.
+4
+Entweder in Französisch oder in Deutsch kann eine Gemeinde aus organisatorischen Gründen die Niveaukurse innerhalb der Klasse führen. *
 § 8
 Schulversuche
 1
@@ -186,7 +193,13 @@ a) prüft insbesondere die Gleichwertigkeit der Angebote der einzelnen
 Schulen;
 b) * instruiert Gesuche für die Anerkennung von Privatschulen und die Bewilligung von Privatschulung;
 c) überprüft die Lehrberechtigung der Lehrpersonen;
-d) ist kantonale Informationsstelle bei Schuleintritten ausserkantonaler
+
+4
+
+412.111
+d)
+
+ist kantonale Informationsstelle bei Schuleintritten ausserkantonaler
 oder ausländischer Kinder;
 e) leitet das Übertrittsverfahren von der 6. Primarklasse in die 1. Klasse
 der Sekundarstufe I und den Wechsel von der 1. Klasse der Sekundarschule ins Gymnasium;
@@ -195,19 +208,14 @@ berät Schulleitungen in Belangen der Schulorganisation sowie der
 Schulgesetzgebung.
 2
 Die Schulaufsicht ist berechtigt, die für ihren Tätigkeitsbereich notwendigen Unterlagen von den gemeindlichen und privaten Schulen sowie den Erziehungsberechtigten privat geschulter Kinder einzuverlangen. *
-4
-
-412.111
 3
-
 Sie ist ausserdem berechtigt, bei der bewilligten Privatschulung angemeldete Besuche durchzuführen und die jährliche Prüfung, ob die gemäss den
 Lehrplänen vorgeschriebenen Lernziele erreicht werden, anzuordnen. *
 § 8ter *
 Externe Schulevaluation
 1
-Die externe Schulevaluation prüft an den gemeindlichen Schulen sowie an
-den Privatschulen alle drei bis fünf Jahre systematisch die Qualität der
-Schulen. Sie beurteilt
+Die externe Schulevaluation prüft an den gemeindlichen Schulen, an den
+Sonderschulen sowie an den Privatschulen alle drei bis fünf Jahre systematisch die Qualität der Schulen. Sie beurteilt *
 a) die Erfüllung des Bildungs- und Erziehungsauftrages;
 b) das interne Qualitätsmanagement;
 c) die Organisation der Schule;
@@ -223,11 +231,17 @@ Absprache mit der Schulleitung durch. Die Evaluationsthemen und Qualitätskriter
 erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen
 Vorbereitungen.
 3
-Die externe Schulevaluation verfasst für die Schule, die Schulleitung und
-die Schulkommission einen Bericht mit den Ergebnissen und entsprechenden Entwicklungshinweisen. Sie erstellt jährlich zuhanden des Bildungsrates einen zusammenfassenden Bericht.
+Die externe Schulevaluation verfasst für die Schule, die Schulleitung
+und die Schulkommission bzw. bei den Sonderschulen und Privatschulen für die Trägerschaft der Schule einen Bericht mit den Ergebnissen und
+entsprechenden Entwicklungshinweisen. Sie erstellt jährlich zuhanden des
+Bildungsrates einen zusammenfassenden Bericht. *
 4
 Die Schule erstellt aufgrund des Evaluationsberichtes innert drei Monaten
 zuhanden des Amtes für gemeindliche Schulen einen Massnahmenplan.
+
+5
+
+412.111
 § 9
 Lehrmittel
 1
@@ -239,10 +253,6 @@ Kirchen sowie den Privatschulen 50 % des Kaufpreises der von ihnen bezogenen Leh
 Die Gemeinden haben eine Lehrmittelverwaltung einzurichten, welche die
 Lehrmittel bei der kantonalen Lehrmittelzentrale für die gemeindlichen
 Schulen bestellt, abholt und verteilt. *
-
-5
-
-412.111
 § 10
 Elternbeiträge
 1
@@ -266,6 +276,9 @@ Administrative Daten
 1
 Administrative Daten von Schülern sind deren Name und Vorname, Geburtsdatum, Adresse, Telefonnummer, bisherige Klasse, bisherige Lehrperson, Staatszugehörigkeit, Muttersprache, Konfession, Inhaberin oder Inhaber der elterlichen Sorge sowie allenfalls Vorname, Name, Adresse und Telefonnummer einer allfälligen Tagesbetreuung.
 
+6
+
+412.111
 2bis. Sonderschulung *
 § 11 *
 Verfahren
@@ -279,10 +292,6 @@ an das Schulgeld.
 3
 Für Massnahmen der Frühförderung melden die Erziehungsberechtigten
 ihr Kind direkt beim Heilpädagogischen Dienst Zug an.
-
-6
-
-412.111
 § 11bis * Beiträge
 1
 Die Kantons- und Gemeindebeiträge werden in Form von Pauschalen
@@ -304,14 +313,6 @@ die aufgrund von Art. 31 ff. der Interkantonalen Vereinbarung für Soziale
 Einrichtungen IVSE1) Kostenübernahmegarantien beantragt und Vergütungen beansprucht werden können. Die Aufnahme einer Schule in eine entsprechende Liste setzt voraus, dass die Schulen einen pädagogisch, therapeutisch und wirtschaftlich einwandfreien Betrieb gewährleisten.
 2
 …*
-3
-Die Finanzkontrolle hat folgende Aufgaben. Sie
-a) prüft, ob die zugerischen Schulen im Sinne von Art. 33 der IVSE über
-eine wirtschaftliche Betriebsführung verfügen und im Sinne von
-Art. 34 der IVSE eine Kostenrechnung führen;
-b) prüft in Zusammenarbeit mit der Direktion für Bildung und Kultur die
-Betriebsrechnungen dieser Schulen. Sie kann weitere Unterlagen anfordern.
-
 1)
 
 BGS 861.52
@@ -319,6 +320,15 @@ BGS 861.52
 7
 
 412.111
+3
+
+Die Finanzkontrolle hat folgende Aufgaben. Sie
+a) prüft, ob die zugerischen Schulen im Sinne von Art. 33 der IVSE über
+eine wirtschaftliche Betriebsführung verfügen und im Sinne von
+Art. 34 der IVSE eine Kostenrechnung führen;
+b) prüft in Zusammenarbeit mit der Direktion für Bildung und Kultur die
+Betriebsrechnungen dieser Schulen. Sie kann weitere Unterlagen anfordern.
+
 3. Gemeindliche Schuldienste
 3.1. Schularzt-Dienst
 § 12
@@ -348,6 +358,10 @@ die Karte auf Verlangen den Erziehungsberechtigten zuzustellen oder
 zu vernichten;
 c) * er orientiert die Erziehungsberechtigten über festgestellte Mängel oder
 Krankheiten, die eine ärztliche Behandlung, Überwachung oder weitere Abklärung als notwendig erscheinen lassen;
+
+8
+
+412.111
 d) * in besonderen Fällen untersucht er auf Antrag des Schulpsychologischen Dienstes, eines Psychiaters, der Kindes- und Erwachsenenschutzbehörde (KESB), einer Fürsorgeinstitution oder einer Lehrperson einzelne Schüler auch ausserhalb der ordentlichen generellen
 Kontrolle;
 e) er führt Impfungen und ausserordentliche Untersuchungen nach Weisungen der Gesundheitsdirektion durch.
@@ -355,9 +369,6 @@ e) er führt Impfungen und ausserordentliche Untersuchungen nach Weisungen der G
 Der Schularzt erstattet nach Ende eines Schuljahres der gemeindlichen
 Schulbehörde und dem Kantonsarzt zuhanden der Direktion für Bildung
 und Kultur einen Tätigkeitsbericht. *
-8
-
-412.111
 § 14
 Privatschulen
 1
@@ -388,7 +399,12 @@ Dieser umfasst: *
 a) einen jährlichen Untersuch
 b) die konservierende Behandlung
 c) die Behandlung beitragsberechtigter kieferorthopädischer Fälle.
+
+9
+
+412.111
 3
+
 Die Direktion für Bildung und Kultur sowie die Gesundheitsdirektion erlassen Bestimmungen über die Beitragsberechtigung von kieferorthopädischen Fällen. Sie beauftragen auf Vorschlag der Zahnärztegesellschaft einen
 Kieferorthopäden SSO als Begutachter, der über die Beitragsberechtigung
 jener Fälle entscheidet, die von einem Allgemeinpraktiker zur Behandlung
@@ -400,10 +416,6 @@ Die Gemeinden leisten Beiträge, unter Berücksichtigung der finanziellen
 Verhältnisse der Erziehungsberechtigten, für konservierende Behandlungen
 bis zum Abschluss des 9. Schuljahres und für kieferorthopädische Fälle bis
 längstens zwei Jahre nach Abschluss der obligatorischen Schulzeit.
-
-9
-
-412.111
 § 17 *
 
 …
@@ -425,7 +437,12 @@ d) * Information von Erziehungsberechtigten, Lehr- und Fachpersonen,
 Fachstellen und Schulbehörden.
 e) * …
 f) * …
+
+10
+
+412.111
 2
+
 Die Anmeldung beim Schulpsychologischen Dienst erfolgt: *
 a) * bei schulischen Fragestellungen während der obligatorischen Schulzeit durch den zuständigen Rektor auf Antrag der Lehrperson nach
 Rücksprache mit den Erziehungsberechtigten;
@@ -437,10 +454,6 @@ Erziehungsberechtigten bzw. dem mündigen Schüler oder Lernenden.
 c) * bei erzieherischen Fragestellungen im Zusammenhang mit der schulischen Situation durch die Erziehungsberechtigten.
 3
 …*
-
-10
-
-412.111
 § 19
 Amt für Berufsberatung
 1
@@ -469,7 +482,11 @@ Der Bildungsrat regelt die Durchführung in Zusammenarbeit mit der Polizei. *
 Didaktisches Zentrum
 1
 Das Didaktische Zentrum ist die kantonale Dokumentations- und Verleihstelle für schulische Medien.
+11
+
+412.111
 2
+
 Es steht allen Lehrpersonen der Schulen im Kanton Zug, den gemeindlichen und kantonalen Schulbehörden, den zugerischen und den an der
 Pädagogischen Hochschule Zug Studierenden sowie im Rahmen des bestehenden Angebotes auch den Kursleitern der Erwachsenenbildungsinstitutionen im Kanton Zug zur Verfügung. *
 
@@ -478,9 +495,6 @@ Pädagogischen Hochschule Zug Studierenden sowie im Rahmen des bestehenden Angeb
 
 …
 
-11
-
-412.111
 § 23 *
 Lehrberechtigung
 1
@@ -512,19 +526,24 @@ a) fachlich geeignete Lehrpersonen mit einem Lehrdiplom derselben
 Schulstufe für den Unterricht zusätzlicher Fächer;
 b) fachlich geeignete Lehrpersonen mit einem Lehrdiplom einer tieferen
 oder höheren Schulstufe für den Unterricht an einer anderen Schulstufe;
-c) fachlich geeignete Lehrpersonen mit einem Lehrdiplom und einer
+
+12
+
+412.111
+c)
+
+d)
+
+fachlich geeignete Lehrpersonen mit einem Lehrdiplom und einer
 Lehrbewilligung eines anderen Kantons für eine bestimmte Schulstufe
 für den Unterricht auf dieser Schulstufe;
-d) an fachlich geeignete Lehrpersonen mit einem ausländischen Lehrdiplom für den Unterricht an einer fremd- oder zweisprachigen Privatschule.
+an fachlich geeignete Lehrpersonen mit einem ausländischen Lehrdiplom für den Unterricht an einer fremd- oder zweisprachigen Privatschule.
+
 § 23b *
 Befristete Lehrbewilligungen
 1
 Stehen nicht genügende Bewerbende mit einem Lehrdiplom zur Verfügung, kann die Direktion für Bildung und Kultur im Einzelfall eine befristete Lehrbewilligung erteilen.
-12
-
-412.111
 2
-
 Die befristete Lehrbewilligung kann verlängert werden, wenn die Gemeinde nachweist, dass in der Zwischenzeit
 a) keine geeignete Lehrperson mit dem erforderlichen Lehrdiplom oder
 einer unbefristeten Lehrbewilligung der Direktion für Bildung und
@@ -544,6 +563,13 @@ c) Daten des Entzugsentscheides
 d) Entzugsbehörde
 e) Dauer des Entzugs.
 
+1)
+
+BGS 411.2
+
+13
+
+412.111
 5. … *
 § 24 *
 Lehrerberatung
@@ -555,15 +581,9 @@ Kollegen in pädagogischer, didaktischer und administrativer Hinsicht beraten un
 Die weitergehende Lehrerberatung berät die Lehrpersonen bei persönlichen Problemen in fachlichen, didaktischen, pädagogischen und schulorganisatorischen Belangen. Der Kantonsbeitrag beläuft sich auf maximal 50 %
 der Betriebskosten.
 § 25 *
-1)
 
 …
 
-BGS 411.2
-
-13
-
-412.111
 § 26 *
 Intensivweiterbildung
 1
@@ -583,6 +603,13 @@ werden.
 3
 Die Einzelheiten sind in einem separaten Reglement1) festgelegt.
 
+1)
+
+14
+
+BGS 412.35
+
+412.111
 6. Kommissionen und Beauftragte
 § 27
 Schulkommission
@@ -602,13 +629,6 @@ abschliessend bestimmt sind.
 Fachkommissionen
 1
 Die Direktion für Bildung und Kultur kann im Rahmen des Voranschlagskredites und nach Rücksprache mit den gemeindlichen Schulbehörden einzelne Mitglieder von Fachkommissionen teilweise vom Unterricht entlasten.
-1)
-
-14
-
-BGS 412.35
-
-412.111
 § 29
 Projektleiter und Fachbeauftragte
 1
@@ -630,6 +650,9 @@ regeln.
 
 …
 
+15
+
+412.111
 8. Weiterführende Schulen
 § 33
 Beitragsberechtigung
@@ -648,9 +671,6 @@ Beiträge
 Der Beitrag für eine gleichwertige Ausbildung gemäss § 72 Abs. 4 des
 Schulgesetzes ist so anzusetzen, dass er höchstens dem Schulgeld der Absolventen von vergleichbaren Konkordatsschulen entspricht.
 
-15
-
-412.111
 9. Privatschulen
 § 35
 Kantonsbeiträge
@@ -663,6 +683,9 @@ nachzuweisen.
 Die Direktion für Bildung und Kultur richtet die Kantonsbeiträge im Rahmen des Voranschlagskredites nach Massgabe der verfügbaren Mittel aus,
 wobei Teilzahlungen möglich sind.
 
+16
+
+412.111
 10. Allgemeine Weiterbildung *
 § 36
 Beiträge
@@ -687,14 +710,8 @@ h) * EduQua zertifiziert ist oder über ein geprüftes Qualitätssicherungsprogr
 Nicht unterstützt werden Organisationen,
 a) deren Angebote vorwiegend der Erholung, der körperlichen Ertüchtigung, der Unterhaltung oder der Therapie dienen;
 b) die von dritter Seite finanziell massgeblich unterstützt werden;
-16
-
-412.111
-c)
-
-die Veranstaltungen durchführen, die zu ideellen und/oder finanziellen
+c) die Veranstaltungen durchführen, die zu ideellen und/oder finanziellen
 Abhängigkeiten führen können.
-
 § 37
 Kommission
 1
@@ -707,6 +724,10 @@ b) * sie fördert im Sinne ihres Leitbildes Qualität und Stellenwert der Allgem
 c) sie fördert Koordination und Zusammenarbeit in der Weiterbildung;
 d) sie fördert die Information über die Weiterbildung;
 e) sie erarbeitet Kriterien für die Gewährung von Beiträgen;
+
+17
+
+412.111
 e1) * sie prüft das Qualitätssicherungsprogramm von Antrag stellenden Organisationen;
 f)
 sie beantragt der Direktion für Bildung und Kultur die Gewährung von
@@ -729,43 +750,40 @@ b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August
 19792);
 c) das Reglement über den schulärztlichen Dienst an den Schulen im
 Kanton Zug vom 29. März 19663);
-
-1)
-2)
-3)
-
-GS 19, 739
-GS 21, 315
-GS 19, 145
-
-17
-
-412.111
-d)
-e)
-
-die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst vom 8. Juli 19864);
-die Vollziehungsverordnung betreffend Beiträge an ausserkantonale
+d) die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst vom 8. Juli 19864);
+e) die Vollziehungsverordnung betreffend Beiträge an ausserkantonale
 höhere Schulen vom 29. August 19785).
-
 § 40
 Übergangsbestimmungen
 1
 Die Gemeinden haben bis spätestens zu Beginn des Schuljahres 1994/95
 Schul- und Disziplinarordnungen zu erlassen bzw. bereits bestehende den
 obigen Anforderungen anzupassen.
-§ 41
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. August 1992 in Kraft.
+2
+Die Einführung des Niveaufachs Englisch auf der Sekundarstufe I im
+Schuljahr 2016/17 erfolgt gestaffelt ab dem 7. Schuljahr. *
 
+1)
+2)
+3)
 4)
 5)
 
 18
 
+GS 19, 739
+GS 21, 315
+GS 19, 145
 GS 22, 773
 GS 21, 151
+
+412.111
+§ 41
+Inkrafttreten
+1
+Diese Verordnung tritt auf den 1. August 1992 in Kraft.
+
+19
 
 412.111
 
@@ -808,6 +826,8 @@ Beschluss
 21.08.2007
 21.08.2007
 
+20
+
 Inkrafttreten
 01.08.1992
 01.08.1995
@@ -960,8 +980,6 @@ GS 29, 309
 GS 29, 309
 GS 29, 309
 
-19
-
 412.111
 Beschluss
 21.08.2007
@@ -1003,8 +1021,6 @@ Beschluss
 12.07.2011
 12.07.2011
 12.07.2011
-
-20
 
 Inkrafttreten
 01.08.2007
@@ -1170,6 +1186,8 @@ GS 31, 197
 GS 31, 197
 GS 31, 197
 
+21
+
 412.111
 Beschluss
 12.07.2011
@@ -1211,6 +1229,8 @@ Beschluss
 09.07.2013
 09.07.2013
 09.07.2013
+
+22
 
 Inkrafttreten
 01.08.2011
@@ -1375,8 +1395,6 @@ GS 2013/038
 GS 2013/038
 GS 2013/038
 GS 2013/038
-
-21
 
 412.111
 Beschluss
@@ -1410,8 +1428,13 @@ Beschluss
 09.07.2013
 28.01.2014
 24.06.2014
-
-22
+24.06.2014
+24.06.2014
+12.07.2016
+12.07.2016
+12.07.2016
+12.07.2016
+12.07.2016
 
 Inkrafttreten
 01.08.2013
@@ -1443,7 +1466,14 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 08.02.2014
+01.08.2016
+01.08.2016
 01.08.2014
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 § 18 Abs. 2, b)
@@ -1475,7 +1505,14 @@ Titel 7.
 § 36 Abs. 2, h)
 § 37 Abs. 2, e1)
 § 27 Abs. 3
+§ 7 Abs. 1
+§ 7 Abs. 4
 § 19 Abs. 3
+§ 2 Abs. 3a
+§ 7 Abs. 4
+§ 8ter Abs. 1
+§ 8ter Abs. 3
+§ 40 Abs. 2
 
 Änderung
 geändert
@@ -1508,6 +1545,13 @@ geändert
 eingefügt
 aufgehoben
 geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2013/038
@@ -1539,7 +1583,16 @@ GS 2013/038
 GS 2013/038
 GS 2013/038
 GS 2014/005
+GS 2014/035
+GS 2014/035
 GS 2014/031
+GS 2016/026
+GS 2016/027
+GS 2016/026
+GS 2016/026
+GS 2016/027
+
+23
 
 412.111
 
@@ -1552,6 +1605,7 @@ Erlasstitel
 § 2 Abs. 2
 § 2 Abs. 2
 § 2 Abs. 3
+§ 2 Abs. 3a
 § 3 Abs. 1
 § 3 Abs. 3
 § 3 Abs. 3
@@ -1580,7 +1634,8 @@ Erlasstitel
 § 6 Abs. 4
 § 6 Abs. 5
 § 6 Abs. 6
-§7
+
+24
 
 Beschluss
 07.07.1992
@@ -1590,6 +1645,7 @@ Beschluss
 27.11.2012
 09.07.2013
 09.07.2013
+12.07.2016
 09.07.2013
 21.08.2007
 09.07.2013
@@ -1618,7 +1674,6 @@ Beschluss
 11.07.1995
 11.07.1995
 11.07.1995
-31.08.1999
 
 Inkrafttreten
 01.08.1992
@@ -1628,6 +1683,7 @@ Inkrafttreten
 01.01.2013
 01.08.2013
 01.08.2013
+01.08.2016
 01.08.2013
 01.08.2007
 01.08.2013
@@ -1656,7 +1712,6 @@ Inkrafttreten
 01.08.1995
 01.08.1995
 01.08.1995
-01.08.2000
 
 Änderung
 Erstfassung
@@ -1666,6 +1721,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1694,7 +1750,6 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
-totalrevidiert
 
 GS Fundstelle
 GS 24, 55
@@ -1704,6 +1759,7 @@ GS 2013/038
 GS 31, 687
 GS 2013/038
 GS 2013/038
+GS 2016/026
 GS 2013/038
 GS 29, 309
 GS 2013/038
@@ -1732,13 +1788,14 @@ GS 2013/038
 GS 25, 147
 GS 25, 147
 GS 25, 147
-GS 26, 391
-
-23
 
 412.111
 Element
+§7
 § 7 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 4
+§ 7 Abs. 4
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 3, d)
@@ -1748,6 +1805,8 @@ Element
 § 8bis Abs. 2
 § 8bis Abs. 3
 § 8ter
+§ 8ter Abs. 1
+§ 8ter Abs. 3
 § 9 Abs. 1
 § 9 Abs. 2
 § 9 Abs. 3
@@ -1771,17 +1830,13 @@ Titel 2bis.
 § 14a
 § 15
 § 15 Abs. 2
-§ 16
-§ 17
-§ 18 Abs. 1, a)
-§ 18 Abs. 1, a)
-§ 18 Abs. 1, b)
-§ 18 Abs. 1, c)
-
-24
 
 Beschluss
+31.08.1999
 09.07.2013
+24.06.2014
+24.06.2014
+12.07.2016
 09.07.2013
 09.07.2013
 09.07.2013
@@ -1791,6 +1846,8 @@ Beschluss
 09.07.2013
 09.07.2013
 08.07.2008
+12.07.2016
+12.07.2016
 15.01.2008
 15.01.2008
 15.01.2008
@@ -1814,15 +1871,13 @@ Beschluss
 09.07.2013
 18.09.2001
 19.12.2006
-19.12.2006
-19.12.2006
-12.07.2011
-09.07.2013
-12.07.2011
-12.07.2011
 
 Inkrafttreten
+01.08.2000
 01.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
 01.08.2013
 01.08.2013
 01.08.2013
@@ -1832,6 +1887,8 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2008
+01.08.2016
+01.08.2016
 01.01.2008
 01.01.2008
 01.01.2008
@@ -1855,14 +1912,12 @@ Inkrafttreten
 01.08.2013
 22.09.2001
 23.12.2006
-23.12.2006
-23.12.2006
-01.08.2011
-01.08.2013
-01.08.2011
-01.08.2011
 
 Änderung
+totalrevidiert
+geändert
+geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1873,6 +1928,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -1895,16 +1952,14 @@ geändert
 geändert
 eingefügt
 totalrevidiert
-geändert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 
 GS Fundstelle
+GS 26, 391
 GS 2013/038
+GS 2014/035
+GS 2014/035
+GS 2016/027
 GS 2013/038
 GS 2013/038
 GS 2013/038
@@ -1914,6 +1969,8 @@ GS 2013/038
 GS 2013/038
 GS 2013/038
 GS 29, 849
+GS 2016/026
+GS 2016/026
 GS 29, 623
 GS 29, 623
 GS 29, 623
@@ -1937,15 +1994,17 @@ GS 29, 309
 GS 2013/038
 GS 27, 201
 GS 28, 949
-GS 28, 949
-GS 28, 949
-GS 31, 197
-GS 2013/038
-GS 31, 197
-GS 31, 197
+
+25
 
 412.111
 Element
+§ 16
+§ 17
+§ 18 Abs. 1, a)
+§ 18 Abs. 1, a)
+§ 18 Abs. 1, b)
+§ 18 Abs. 1, c)
 § 18 Abs. 1, d)
 § 18 Abs. 1, e)
 § 18 Abs. 1, f)
@@ -1979,14 +2038,16 @@ Titel 4a
 § 23 Abs. 6
 § 23a
 § 23b
-§ 23bis
-§ 23bis Abs. 1
-§ 23bis Abs. 2
-Titel 5.
-§ 24
-§ 24 Abs. 1
+
+26
 
 Beschluss
+19.12.2006
+19.12.2006
+12.07.2011
+09.07.2013
+12.07.2011
+12.07.2011
 12.07.2011
 12.07.2011
 12.07.2011
@@ -2020,14 +2081,14 @@ Beschluss
 09.07.2013
 09.07.2013
 09.07.2013
-15.01.2008
-09.07.2013
-09.07.2013
-09.07.2013
-15.01.2008
-09.07.2013
 
 Inkrafttreten
+23.12.2006
+23.12.2006
+01.08.2011
+01.08.2013
+01.08.2011
+01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -2061,14 +2122,14 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
-01.01.2008
-01.08.2013
-01.08.2013
-01.08.2013
-01.01.2008
-01.08.2013
 
 Änderung
+totalrevidiert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -2102,14 +2163,14 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-geändert
 
 GS Fundstelle
+GS 28, 949
+GS 28, 949
+GS 31, 197
+GS 2013/038
+GS 31, 197
+GS 31, 197
 GS 31, 197
 GS 31, 197
 GS 31, 197
@@ -2143,17 +2204,15 @@ GS 2013/038
 GS 2013/038
 GS 2013/038
 GS 2013/038
-GS 29, 623
-GS 2013/038
-GS 2013/038
-GS 2013/038
-GS 29, 623
-GS 2013/038
-
-25
 
 412.111
 Element
+§ 23bis
+§ 23bis Abs. 1
+§ 23bis Abs. 2
+Titel 5.
+§ 24
+§ 24 Abs. 1
 § 25
 § 25
 § 25
@@ -2184,10 +2243,15 @@ Titel 10.
 § 37 Abs. 2, b)
 § 37 Abs. 2, e1)
 § 38
-
-26
+§ 40 Abs. 2
 
 Beschluss
+15.01.2008
+09.07.2013
+09.07.2013
+09.07.2013
+15.01.2008
+09.07.2013
 21.08.2007
 15.01.2008
 09.07.2013
@@ -2218,8 +2282,15 @@ Beschluss
 15.01.2008
 09.07.2013
 08.04.1997
+12.07.2016
 
 Inkrafttreten
+01.01.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.2008
+01.08.2013
 01.08.2007
 01.01.2008
 01.08.2013
@@ -2250,8 +2321,15 @@ Inkrafttreten
 01.01.2008
 01.08.2013
 01.01.1998
+01.08.2016
 
 Änderung
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+geändert
 aufgehoben
 wieder in Kraft
 aufgehoben
@@ -2282,8 +2360,15 @@ geändert
 geändert
 eingefügt
 totalrevidiert
+eingefügt
 
 GS Fundstelle
+GS 29, 623
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 29, 623
+GS 2013/038
 GS 29, 309
 GS 29, 623
 GS 2013/038
@@ -2314,3 +2399,6 @@ GS 29, 623
 GS 29, 623
 GS 2013/038
 GS 25, 563
+GS 2016/027
+
+27
