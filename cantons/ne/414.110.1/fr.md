@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.1"
 title: "Règlement général des filières de maturité professionnelle"
 lang: "fr"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/57531/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/57532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10888"
 format: "pdf"
 ---
@@ -19,9 +19,9 @@ général des filières de maturité professionnelle
 
 Etat au
 er
-1 avril 2016
+1 août 2016
 
-La Cheffe du Département de l'éducation et de la famille,
+La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
 20021);
 vu l'ordonnance sur la maturité professionnelle fédérale (OMPr), du 24 juin
@@ -52,13 +52,11 @@ Art. 2 L'enseignement menant à la maturité professionnelle est dispensé par:
 Organisation
 et durée
 
-Art. 3 Les études permettant l'obtention de la maturité professionnelle
+Art. 35) Les études permettant l'obtention de la maturité professionnelle
 s'organisent selon les modèles suivants:
-– Intégré (MP1): les cours de maturité sont suivis parallèlement aux cours
+- intégré (MP1): les cours de maturité sont suivis parallèlement aux cours
 professionnels durant trois ou quatre ans en fonction de la formation initiale
 choisie;
-– Post-CFC (MP2): les cours théoriques relatifs à la maturité professionnelle
-sont suivis durant une année après l'obtention du CFC.
 
 o
 
@@ -71,10 +69,16 @@ RS 412.103.1
 RSN 414.10
 4)
 RSN 414.110
+5)
+er
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
 
 1
 
 414.110.1
+- post-CFC (MP2): les cours théoriques relatifs à la maturité professionnelle
+sont suivis à temps complet durant une année ou à temps partiel durant
+deux ans après l'obtention du CFC.
 Autorité de
 surveillance
 
@@ -132,13 +136,13 @@ allemand, anglais et mathématiques;
 – d'une classe de raccordement reconnue et qui remplissent les conditions de
 promotion au terme du premier et du second semestre avec un total de 18
 points au moins en français, allemand, anglais et mathématiques ;
-– d'une classe de raccordement qui ont réussi l'examen d'admission et sont
-promus en fin d'année avec un total de 18 points au moins en français,
-allemand, anglais et mathématiques.
 
 2
 
 414.110.1
+– d'une classe de raccordement qui ont réussi l'examen d'admission et sont
+promus en fin d'année avec un total de 18 points au moins en français,
+allemand, anglais et mathématiques.
 2
 
 En principe, les titulaires d'une maturité gymnasiale, d'une maturité
@@ -206,6 +210,7 @@ dans la filière travail social ou économie et services, type économie.
 3
 
 414.110.1
+
 Cas particuliers
 
 Art. 10 1Les élèves issus d'autres cantons sont admis s'ils remplissent les
@@ -280,6 +285,9 @@ international de langue.
 
 Le service décide des dispenses en matière d'examen.
 
+4
+
+414.110.1
 CHAPITRE 3
 Personnes en formation
 Statut
@@ -290,9 +298,6 @@ interne de l'école ou de l'établissement fréquenté.
 
 Elles ont l'obligation de suivre tous les cours prévus à l'horaire.
 
-4
-
-414.110.1
 CHAPITRE 4
 Promotion
 Système de
@@ -357,11 +362,20 @@ compte pas, mais doit figurer dans le bulletin.
 Conditions de
 promotion
 
-Art. 23 1Sauf dispositions particulières, pour être promues dans le semestre
+Art. 236) 1Sauf dispositions particulières, pour être promues dans le semestre
 subséquent, les personnes en formation doivent avoir effectué toutes les
 évaluations fixées par branche et par filière et satisfaire aux conditions
 cumulatives suivantes:
 a) remplir les conditions de promotion de la formation CFC;
+6)
+
+er
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+
+5
+
+414.110.1
 b) obtenir dans les branches de maturité professionnelle:
 – une moyenne générale égale ou supérieure à 4.0;
 – pas plus de deux moyennes de branche inférieures à 4.0;
@@ -369,11 +383,12 @@ b) obtenir dans les branches de maturité professionnelle:
 inférieure ou égale à 2.0.
 2
 
-En filière de maturité post-CFC, ces conditions doivent être réunies au terme
-du premier semestre.
-5
+En filière de maturité post-CFC à temps complet (1 an), les conditions de la
+lettre b doivent être réunies au terme du premier semestre.
+3
 
-414.110.1
+En filière de maturité post-CFC à temps partiel (2 ans), les conditions doivent
+être réunies au terme du premier, deuxième et troisième semestre.
 Décision
 
 Art. 24 Sur la base du bulletin semestriel, la direction décide:
@@ -427,11 +442,20 @@ un changement de filière.
 
 Exceptions
 
-Art. 30 La direction peut accorder une promotion conditionnelle en maturité
-post-CFC ou une promotion conditionnelle supplémentaire en maturité intégrée
-lorsque, pour cause de maladie, ou de circonstances particulières, les résultats
-ne répondraient pas aux conditions de promotion.
+Art. 307) La direction peut accorder une promotion conditionnelle en maturité
+post-CFC à temps complet ou une promotion conditionnelle supplémentaire en
+maturité intégrée et en maturité post-CFC à temps partiel lorsque, pour cause
+de maladie, ou de circonstances particulières, les résultats ne répondraient
+pas aux conditions de promotion.
+7)
 
+6
+
+er
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+
+414.110.1
 CHAPITRE 5
 Procédures de qualification
 Organisation
@@ -449,10 +473,6 @@ branche.
 
 En principe, la direction engage des experts externes qui évaluent et notent
 les examens finaux.
-
-6
-
-414.110.1
 Moment des
 examens
 
@@ -513,13 +533,22 @@ d'examen selon l'article 17 et selon la directive du service.
 Travail
 interdisciplinaire
 
-Art. 38 1Le travail interdisciplinaire constitue une branche de la maturité
+Art. 388) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
+8)
+
+er
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+
+7
+
+414.110.1
 2
 
 Il comprend à parts égales, la note du travail interdisciplinaire centré sur un
-projet (TIP) et la note d'école (TIB); la moyenne est arrondie à la première
-décimale.
+projet (TIP) et la note d'école (TIB); la moyenne est arrondie au demi-point ou
+à l'entier.
 3
 
 La note du TIP se compose à parts égales de l'évaluation de la démarche, du
@@ -534,13 +563,9 @@ sur l'année en filière maturité post-CFC.
 Le dossier relatif au TIP remis après le délai imparti est sanctionné par la note
 1.0. S'il n'est pas du tout rendu, l'accès à l'examen oral est refusé et le TIP est
 sanctionné par la note 1.0.
-
-7
-
-414.110.1
 Calcul des notes
 
-Art. 395) 1La note d'école correspond à la moyenne des notes de tous les
+Art. 399) 1La note d'école correspond à la moyenne des notes de tous les
 bulletins semestriels. Elle est arrondie au demi-point ou à l'entier.
 2
 
@@ -557,7 +582,7 @@ première décimale.
 Conditions de
 réussite
 
-Art. 40 1Pour obtenir la maturité professionnelle, les candidats doivent
+Art. 4010) 1Pour obtenir la maturité professionnelle, les candidats doivent
 satisfaire aux conditions cumulatives suivantes:
 a) remplir les conditions d'obtention du CFC;
 b) obtenir dans les branches de maturité professionnelle:
@@ -573,6 +598,10 @@ d'examen ont été octroyées.
 
 La mention "acquis" est inscrite en regard de la branche dispensée.
 
+4
+
+Une décision d'échec est notifiée si les conditions de la lettre b ne sont pas
+réunies, même en cours de formation en cas d'examens anticipés.
 Mention
 
 Art. 41 La mention "Très bien" est décernée aux candidats obtenant le
@@ -586,6 +615,19 @@ professionnelle
 Art. 42 1La personne qui échoue à l'examen de maturité professionnelle
 reçoit le CFC pour autant qu'elle remplisse les conditions requises pour
 l'obtenir.
+
+9)
+10)
+
+8
+
+er
+
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
+er
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+
+414.110.1
 2
 
 En cas d'échec au CFC et de réussite des examens de maturité, le titre de
@@ -614,16 +656,6 @@ parties évaluées à remanier;
 b) le travail interdisciplinaire dans les branches (TIB) doit faire l'objet d'un
 examen oral s'il est insuffisant;
 c) la note d'école (TIB) est prise en compte si elle est suffisante.
-
-5)
-
-8
-
-er
-
-Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
-
-414.110.1
 4
 
 Si une personne suit l'enseignement pendant au moins deux semestres en
@@ -670,6 +702,9 @@ Promotion
 Art. 48 1En dérogation à l'article 23, les résultats sont suffisants lorsque
 l'élève satisfait aux conditions cumulatives suivantes:
 a) obtenir une moyenne semestrielle de toutes les branches de 4.0 au moins;
+9
+
+414.110.1
 b) obtenir une moyenne semestrielle dans la branche "Atelier" de 4.0 au
 moins;
 c) ne pas avoir plus de deux moyennes semestrielles de branche inférieures à
@@ -686,9 +721,6 @@ professionnelle.
 
 En dérogation à la lettre c), une insuffisance supplémentaire, mais supérieure
 ou égale à 3.0 est admise dans les branches de la formation CFC.
-9
-
-414.110.1
 Examen de
 maturité
 professionnelle
@@ -703,6 +735,9 @@ Arts appliqués, arts, culture
 Information et communication
 Mathématiques
 
+Diplôme de l'Ecole Art. 50
+d'arts appliqués
+
 Forme
 oral
 écrit et oral
@@ -711,10 +746,10 @@ pratique et oral
 pratique et écrit
 écrit
 
-Diplôme de l'Ecole Art. 50 1Pour obtenir le diplôme de l'Ecole d'arts appliqués (appelé diplôme
-d'arts appliqués
-N'mod dans la formation de créateur ou créatrice de vêtements N'mod) au
+1
 
+Pour obtenir le diplôme de l'Ecole d'arts appliqués (appelé diplôme
+N'mod dans la formation de créateur ou créatrice de vêtements N'mod) au
 terme de sa formation, l'élève doit satisfaire aux conditions cumulatives
 suivantes:
 a) obtenir une moyenne générale annuelle de toutes les branches de 4.0 au
@@ -736,19 +771,22 @@ Admission des
 élèves en
 formation alternée
 
+10
+
 Art. 51 En dérogation aux articles 6 à 8, les élèves titulaires d'un contrat
 d'apprentissage et promus du degré 11 de la section moderne ou d'une classe
 de raccordement sont admis en maturité intégrée économie et services, type
 économie.
 
+414.110.1
 Formation en
 école à plein
 temps
 
 Art. 52 Les filières maturité économie et services, type "économie" en école à
 plein temps font l'objet de deux règlements cantonaux séparés:
-a) filière selon le modèle 3i (intégré)6);
-b) filière selon le modèle 3+1 (concentré)7).
+a) filière selon le modèle 3i (intégré)11);
+b) filière selon le modèle 3+1 (concentré)12).
 
 Promotion dans la
 filière CFC/MP
@@ -761,16 +799,6 @@ Art. 53 1L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de
 non-promotion pour les branches CFC et qui n'a bénéficié d'aucune promotion
 conditionnelle dans le profil M, est soit promu conditionnellement dans le profil
 M ou soit recommandé pour un passage en profil E.
-
-6)
-7)
-
-10
-
-RSN 414.110.15.1
-RSN 414.110.15.2
-
-414.110.1
 2
 
 L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de nonpromotion pour les branches CFC et qui a déjà bénéficié d'une promotion
@@ -809,11 +837,11 @@ Economie et droit
 écrit
 
 Prise en compte
-Art. 54a8) En précision à l'article 44, alinéa 2 de l'Ordonnance du SEFRI sur
+Art. 54a13) En précision à l'article 44, alinéa 2 de l'Ordonnance du SEFRI sur
 des notes de
 la formation professionnelle initiale d'Employée de commerce/employé de
 branche de
-commerce avec certificat fédéral de capacité (CFC), du 26 septembre 20119),
+commerce avec certificat fédéral de capacité (CFC), du 26 septembre 201114),
 maturité dans le
 CFC d'employé de les prestations CFC pour les branches communes (français, allemand, italien)
 commerce profil E, sont arrondies au demi-point ou à l'entier.
@@ -829,7 +857,25 @@ détail
 Art. 55 1Les candidats à la maturité professionnelle doivent réussir le CFC de
 gestionnaire du commerce de détail et leur certificat fédéral de maturité
 professionnelle orientation économie et services, type "économie".
+2
 
+Les candidats qui échouent à la maturité professionnelle reçoivent un CFC de
+gestionnaire du commerce de détail pour autant qu'ils remplissent les
+conditions.
+11)
+
+RSN 414.110.15.1
+RSN 414.110.15.2
+13)
+er
+Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
+14)
+RS 412.101.221.73
+12)
+
+11
+
+414.110.1
 Relevé des notes
 pour le CFC de
 gestionnaire du
@@ -839,13 +885,6 @@ détail
 Art. 56 Pour les candidats à la maturité professionnelle, l'obtention du CFC
 de gestionnaire du commerce de détail est basée, dans les branches et
 positions suivantes, sur les notes de branches de la maturité professionnelle
-
-2
-
-Les candidats qui échouent à la maturité professionnelle reçoivent un CFC de
-gestionnaire du commerce de détail pour autant qu'ils remplissent les
-conditions.
-
 Branches de maturité
 
 Branches de CFC
@@ -859,21 +898,9 @@ environnement
 
 Français
 Allemand/Anglais/Italien
-
-8)
-9)
-
 Economie
 Société
 
-er
-
-Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
-RS 412.101.221.73
-
-11
-
-414.110.1
 CHAPITRE 3
 Maturité santé et maturité travail social
 Admission
@@ -925,6 +952,8 @@ Un stage insuffisant peut être répété une seule fois.
 Examen de
 maturité
 
+12
+
 Art. 60 L'examen de maturité porte sur les branches suivantes:
 Branches
 
@@ -946,6 +975,7 @@ Economie et droit (travail social)
 écrit
 écrit
 
+414.110.1
 CHAPITRE 4
 Maturité nature, paysage et alimentation
 Examen de
@@ -958,20 +988,15 @@ Allemand
 Anglais
 Mathématiques
 Sciences naturelles branche 1
-
-12
+(chimie, biologie)
+Sciences naturelles branche 2
+(Physique)
 
 Forme
 écrit et oral
 écrit et oral
 écrit et oral
 écrit
-
-414.110.1
-(chimie, biologie)
-Sciences naturelles branche 2
-(Physique)
-
 écrit
 écrit
 
@@ -1027,7 +1052,9 @@ Forme
 écrit
 écrit
 écrit
+13
 
+414.110.1
 TITRE III
 Dispositions finales
 Entrée en vigueur
@@ -1042,14 +1069,11 @@ droit qui redoublent ou qui répètent une année.
 
 Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
-13
-
-414.110.1
 Abrogation
 
 Art. 66 Le présent règlement abroge:
 – le règlement organique des lycées d'enseignement professionnel, du 12 mai
-199910).
+199915).
 
 Recours
 
@@ -1059,10 +1083,10 @@ Château, 2001 Neuchâtel.
 2
 
 Le recours doit être adressé par écrit conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197911).
+et la juridiction administratives (LPJA), du 27 juin 197916).
 
-10)
-11)
+15)
+16)
 
 14
 
