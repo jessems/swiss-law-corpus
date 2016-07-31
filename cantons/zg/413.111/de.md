@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.111"
 title: "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.111/versions/1221/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.111/versions/1437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20190"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung
 
-Vom 5. Juni 2012 (Stand 1. August 2013)
+Vom 5. Juni 2012 (Stand 1. August 2016)
 
 Das Amt für Berufsbildung des Kantons Zug,
 
@@ -37,10 +37,7 @@ verfügt:
 
 <sup>2</sup> Der Kanton subventioniert die überbetrieblichen Kurse gemäss dem Reglement zur Subventionierung von überbetrieblichen Kursen der Schweizerischen Berufsbildungsämter-Konferenz. Dabei wird in der Regel die offizielle Pauschale pro ÜK-Tag und lernender Person ausbezahlt (Bundesanteil plus Kantonsteil 1).
 
-<sup>3</sup> Der Kanton subventioniert alle ÜK-Kommissionen, welche Kurse im Kanton Zug durchführen, mit einem Kantonsanteil 2, welcher in Abhängigkeit des Kantonsanteils 1 festgelegt wird
-
-- a) in Form einer reduzierten Miete bei ÜK-Kursen an Kantonalen Schulen;
-- b) in der Höhe von 30–50 % des jeweiligen Kantonsanteils 1 bei allen anderen ÜK-Kursen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Kanton kann in folgenden Fällen der ÜK-Kommission oder dem kantonalen oder regionalen Berufsverband einen zusätzlichen Kantonsteil 2 ausrichten oder diese/n mittels eines Globalbetrags unterstützen:
 
@@ -129,12 +126,14 @@ GS 31, 531
 | 06.09.2013 | 01.08.2013 | § 7 Abs. 1 | geändert | GS 2013/055 |
 | 06.09.2013 | 01.08.2013 | § 7 Abs. 7 | geändert | GS 2013/055 |
 | 06.09.2013 | 01.08.2013 | § 7 Abs. 9 | geändert | GS 2013/055 |
+| 28.05.2015 | 01.08.2016 | § 2 Abs. 3 | aufgehoben | GS 2015/022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.06.2012 | 01.07.2012 | Erstfassung | GS 31, 531 |
+| § 2 Abs. 3 | 28.05.2015 | 01.08.2016 | aufgehoben | GS 2015/022 |
 | § 7 Abs. 1 | 06.09.2013 | 01.08.2013 | geändert | GS 2013/055 |
 | § 7 Abs. 7 | 06.09.2013 | 01.08.2013 | geändert | GS 2013/055 |
 | § 7 Abs. 9 | 06.09.2013 | 01.08.2013 | geändert | GS 2013/055 |
