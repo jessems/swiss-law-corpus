@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.03"
 title: "LOI sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/136120/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/136123/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24295"
 format: "pdf"
 ---
 
-Adopté le 09.11.2010, entrée en vigueur le 01.01.2013 - Etat au 01.03.2016 (en vigueur)
+Adopté le 09.11.2010, entrée en vigueur le 01.01.2013 - Etat au 01.08.2016 (en vigueur)
 
 LOI
 850.03
@@ -98,7 +98,7 @@ Revenu déterminant unifié1
 1
 Le revenu déterminant unifié sert de base pour le calcul du droit à une prestation au sens de la présente loi.
 2
-Il est constitué comme suit :
+¿Il est constitué comme suit :
 a. du revenu net au sens de la loi sur les impôts directs cantonaux (ci-après : LIA) A, majoré des montants affectés aux
 formes reconnues de prévoyance individuelle liée (3e pilier A), du montant net dépassant les déductions forfaitaires
 pour frais d'entretien d'immeubles et investissements destinés à économiser l'énergie et à ménager l'environnement,
@@ -122,6 +122,12 @@ Fortune immobilière1
 Lorsqu'un membre de l'unité économique de référence est propriétaire d'un immeuble qui lui sert de demeure permanente,
 seule la valeur fiscale de l'immeuble supérieure à une franchise par unité économique fixée par le Conseil d'Etat entre en
 considération au titre de fortune au sens de l'article 6, alinéa 2, lettre b).
+Art. 7a
+Fortune commerciale1
+1
+Lorsqu'un membre de l'unité économique de référence exerce une activité commerciale, la valeur de sa fortune
+commerciale, au sens de l'article 6, alinéa 2, lettre b, est réduite du montant d'une franchise par unité économique fixée par
+le Conseil d'Etat.
 Art. 8
 Période fiscale de référence
 1
@@ -158,7 +164,13 @@ Art. 11
 Contenu de la base de données
 1
 Les données nécessaires à l'application de la présente loi sont gérées par une base centralisée de données.
+
+Politique et organisation sociale
+
+850.03
+
 2
+
 Elle répertorie, pour les prestations requises et octroyées au sens de la présente loi, la composition des unités économiques
 de référence, le revenu déterminant unifié ainsi que les autres éléments financiers nécessaires pour le calcul du revenu
 déterminant de la prestation demandée et renseigne sur les prestations exigibles, requises et obtenues.
@@ -166,13 +178,7 @@ déterminant de la prestation demandée et renseigne sur les prestations exigibl
 Elle répertorie les coordonnées personnelles des personnes faisant partie d'une unité économique de référence, les
 prestations financières relevant du revenu d'insertion, ainsi que sur les prestations complémentaires AVS/AI, sous réserve
 de l'article 12, alinéa 4.
-
-Politique et organisation sociale
-
-850.03
-
 4
-
 Dans le cadre de l'échange des données, les autorités mentionnées à l'article 12 sont habilitées à utiliser systématiquement
 le numéro d'assuré au sens de l'article 50e de la loi fédérale sur l'assurance-vieillesse et survivants A.
 Art. 12
@@ -237,7 +243,10 @@ Loi sur la protection des données
 1
 Pour le surplus, la loi vaudoise sur la protection des données personnelles Aest applicable.
 
+850.03
 Chapitre V
+
+L. sur l'harmonisation des prestations sociales
 
 Dispositions transitoires et finales
 
@@ -245,7 +254,6 @@ Art. 17
 Mise en application de la loi
 1
 Dès son entrée en vigueur, la présente loi est applicable aux demandes pendantes de prestations au sens de l'article 2.
-(Entrée en vigueur au 01.08.2016)A
 Art. 18
 Evaluation
 1
@@ -253,11 +261,6 @@ Les effets de la présente loi sont évalués deux ans après son entrée en vig
 extérieure désignée par le Conseil d'Etat.
 2
 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
-
-850.03
-
-L. sur l'harmonisation des prestations sociales
-
 Art. 19
 Entrée en vigueur
 1
@@ -267,7 +270,7 @@ compensation des charges (accord-cadre, ACI)A.
 Entrée en vigueur : 01.01.2013
 
 en vigueur
-Etat au 01.03.2016
+Etat au 01.08.2016
 
 Tableau des modifications ( LHPS )
 
@@ -452,9 +455,7 @@ Art. 16 lien vers article
 Comm. A : Loi du 25.05.1981 sur les ﬁchiers informatiques et la protection des données personnelles ( RSV
 172.65)
 
-Art. 17 lien vers article
-Comm. A : Voir arrêté de mise en vigueur du 30.05.2012 (RL 170.50)
-
 Art. 19 lien vers article
+
 Comm. A : Accord-cadre du 24.06.2005 pour la collaboration intercantonale assortie d'une compensation des
 charges (RSV 610.95)
