@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.456.1"
 title: "Rahmenverordnung über das «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/133226/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/133229/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23733"
 format: "pdf"
 ---
@@ -39,11 +39,10 @@ Maturitätsschulen mit anderen Hochschulen Kooperationen eingehen.
 2 Das IfE arbeitet in den Bereichen berufspraktische Ausbildung
 und fachdidaktische Ausbildung sowie für die entsprechenden Prüfungen mit der Schulleiterkonferenz der Zürcher kantonalen Mittelschulen (SLK) und der Konferenz der Rektorinnen und Rektoren der
 Berufsfachschulen im Kanton Zürich (KRB) zusammen. Die Zusammenarbeit wird in je einer Kooperationsvereinbarung geregelt.
-§ 6. 1 Die Universitätsleitung setzt den Beirat für Fragen der Aus- Beirat für
-Fragen der Ausund Weiterbildung von Lehrpersonen für Maturitätsschulen ein.
-und Weiterbildung
+§ 6.7 Der Universitätsrat regelt die Organisation der Zusammen- Organisationsarbeit in der Lehrerinnen- und Lehrerbildung von Lehrpersonen für verordnung
+Maturitätsschulen in einer separaten Organisationsverordnung6.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 1
 
@@ -51,24 +50,7 @@ und Weiterbildung
 
 Lehrdiplom für Maturitätsschulen – Rahmenverordnung
 
-2 Der Beirat berät die Universitätsleitung, die Philosophische Fakultät und das IfE in wichtigen Fragen der Lehrerinnen- und Lehrerbildung Maturitätsschulen.
-3 In den Beirat können insbesondere Vertretungen von mit Aufgaben in der Lehrerinnen- und Lehrerbildung Maturitätsschulen befassten Stellen der UZH sowie kantonalen Ämtern und Konferenzen
-eingeladen werden.
-4 Die Universitätsleitung regelt die Einzelheiten in einer Geschäftsordnung.
-
-Koordinationskonferenz
-
-§ 7. 1 Zur inneruniversitären Koordination der an der Ausbildung
-von Lehrpersonen für Maturitätsschulen beteiligten Fakultäten setzt
-die Universitätsleitung unter dem Vorsitz des für die Lehrerinnen- und
-Lehrerbildung Maturitätsschulen zuständigen Universitätsleitungsmitglieds eine Koordinationskonferenz ein.
-2 Die Universitätsleitung regelt die Einzelheiten in einer Geschäftsordnung.
-
-Konferenz der
-Gymnasialfächer
-
-§ 8. 1 Die Philosophische Fakultät führt die Konferenz der Gymnasialfächer zur Koordination der Anliegen der für die fachwissenschaftliche Ausbildung der Studierenden in Bezug auf die Unterrichtsfächer zuständigen Institute bzw. Seminare.
-2 Die Philosophische Fakultät regelt die Einzelheiten in einer Geschäftsordnung.
+§§ 7 und 8.8
 
 2. Abschnitt: Studium
 A. Allgemeines
@@ -87,23 +69,30 @@ c. ein zusätzliches Unterrichtsfach.
 2 Der Lehrdiplom-Studiengang kann sowohl gleichzeitig mit dem
 fachwissenschaftlichen Studium auf Masterstufe als auch nach dessen
 Abschluss absolviert werden.
-2
 
-Lehrdiplom für Maturitätsschulen – Rahmenverordnung
+Immatrikulationsobligatorium
 
-415.456.1
-
-§ 11. 1 Solange das fachwissenschaftliche Studium auf Masterstufe Immatrikunoch nicht abgeschlossen ist, ist parallel zum Lehrdiplom-Studiengang lationseine Immatrikulation in das dem jeweiligen Unterrichtsfach entspre- obligatorium
-chende fachwissenschaftliche Studium auf Masterstufe an der UZH
+§ 11. 1 Solange das fachwissenschaftliche Studium auf Masterstufe
+noch nicht abgeschlossen ist, ist parallel zum Lehrdiplom-Studiengang
+eine Immatrikulation in das dem jeweiligen Unterrichtsfach entsprechende fachwissenschaftliche Studium auf Masterstufe an der UZH
 oder der ETH Zürich erforderlich.
 2 Erfolgt im fachwissenschaftlichen Studium auf Masterstufe vor
 dessen erfolgreichen Abschluss eine Exmatrikulation, so muss auch eine
 Exmatrikulation aus dem Lehrdiplom-Studiengang im entsprechenden Unterrichtsfach vorgenommen werden.
 3 Wer im fachwissenschaftlichen Studium auf Masterstufe endgültig
 abgewiesen wird, wird vom Lehrdiplom-Studiengang im entsprechenden Unterrichtsfach ausgeschlossen (Unterrichtsfachsperre).
-§ 12. 1 Das Lehrdiplom für Maturitätsschulen bzw. die Bescheini- Unterrichtsgung gemäss § 13 Abs. 2 kann nur für Unterrichtsfächer erworben wer- fächer
-den, die im Maturitätsanerkennungsreglement4 aufgeführt sind.
+
+Unterrichtsfächer
+
+§ 12. 1 Das Lehrdiplom für Maturitätsschulen bzw. die Bescheinigung gemäss § 13 Abs. 2 kann nur für Unterrichtsfächer erworben werden, die im Maturitätsanerkennungsreglement4 aufgeführt sind.
 2 Die Fächer, für die an der UZH ein Lehrdiplom bzw. die Bescheinigung gemäss § 13 Abs. 2 erworben werden kann, sind in der Studienordnung aufgeführt.
+
+2
+
+Lehrdiplom für Maturitätsschulen – Rahmenverordnung
+
+415.456.1
+
 § 13. 1 Absolventinnen und Absolventen des Studiengangs für ein Lehrdiplom
 Unterrichtsfach oder zwei Unterrichtsfächer wird das Lehrdiplom für
 Maturitätsschulen erteilt.
@@ -121,8 +110,23 @@ regelt die Studienordnung.
 § 15. 1 Die Sprache der Lehrveranstaltungen ist grundsätzlich Sprache der
 Deutsch. Die eine Fremdsprache betreffenden fachdidaktischen und Lehrveranstalberufspraktischen Ausbildungsteile finden teilweise oder vollumfäng- tungen
 lich in der jeweiligen Sprache statt.
+2 Die Diplomprüfungen finden grundsätzlich auf Deutsch statt, die
+Prüfungslektionen in den Klassen in der jeweiligen Unterrichtssprache.
+§ 16. 1 Alle studienrelevanten Informationen (insbesondere die zu Informationserwerbende Anzahl ECTS Credits sowie Zeitpunkt, Form und Umfang pflichten
+der Leistungsnachweise für die Module, Vorbedingungen, Abschlussqualifikationen) werden in geeigneter Weise publiziert.
+2 Die Studierenden sind verpflichtet, sich über die für sie geltenden
+Erlasse, die studienrelevanten Informationen und Fristen selbstständig
+zu informieren. Publizierte Informationen gelten als bekannt gegeben.
 
-1. 1. 16 - 91
+B. Zulassung zum Studium
+§ 17. 1 Die Zulassung kann erfolgen für:
+a. ein Unterrichtsfach,
+b. zwei Unterrichtsfächer (erstes und zweites Unterrichtsfach) oder
+c. ein zusätzliches Unterrichtsfach.
+
+1. 1. 17 - 95
+
+Zulassung
 
 3
 
@@ -130,25 +134,6 @@ lich in der jeweiligen Sprache statt.
 
 Lehrdiplom für Maturitätsschulen – Rahmenverordnung
 
-2 Die Diplomprüfungen finden grundsätzlich auf Deutsch statt, die
-Prüfungslektionen in den Klassen in der jeweiligen Unterrichtssprache.
-
-Informationspflichten
-
-§ 16. 1 Alle studienrelevanten Informationen (insbesondere die zu
-erwerbende Anzahl ECTS Credits sowie Zeitpunkt, Form und Umfang
-der Leistungsnachweise für die Module, Vorbedingungen, Abschlussqualifikationen) werden in geeigneter Weise publiziert.
-2 Die Studierenden sind verpflichtet, sich über die für sie geltenden
-Erlasse, die studienrelevanten Informationen und Fristen selbstständig
-zu informieren. Publizierte Informationen gelten als bekannt gegeben.
-
-B. Zulassung zum Studium
-Zulassung
-
-§ 17. 1 Die Zulassung kann erfolgen für:
-a. ein Unterrichtsfach,
-b. zwei Unterrichtsfächer (erstes und zweites Unterrichtsfach) oder
-c. ein zusätzliches Unterrichtsfach.
 2 Mit der Zulassung wird das Unterrichtsfach oder werden die
 Unterrichtsfächer festgelegt.
 3 Das Unterrichtsfach «Wirtschaft und Recht» kann nur als ein
@@ -169,25 +154,32 @@ begründetes Gesuch hin kann die Zulassung für das zusätzliche Unterrichtsfach
 der UZH erteilt werden. Dies entspricht einem Mehrfachstudium
 gemäss § 30 der Verordnung über die Zulassung zum Studium an der
 Universität Zürich (VZS) vom 18. April 20115.
+5 Zusätzlich müssen die fachwissenschaftlichen Voraussetzungen
+gemäss § 19 erfüllt sein.
+
+Fachwissenschaftliche
+Voraussetzungen
+
+§ 19. 1 Das dem jeweiligen Unterrichtsfach bzw. den jeweiligen
+Unterrichtsfächern entsprechende fachwissenschaftliche Studium muss
+in genügendem Umfang abgeschlossen sein.
+2 Die den einzelnen Unterrichtsfächern entsprechenden fachwissenschaftlichen Voraussetzungen zur Zulassung zum Studiengang werden im Anhang zu dieser Rahmenverordnung geregelt.
+
+Zulassung mit
+Bedingungen
+und Auflagen
+
+§ 20. 1 Die Zulassung kann je nach fachwissenschaftlicher Vorbildung an den Erwerb zusätzlicher fachwissenschaftlicher Kenntnisse,
+die vor Beginn des Lehrdiplom-Studiengangs erbracht werden müssen, geknüpft werden (Zulassung mit Bedingungen).
+2 In allen Fällen kann der Abschluss des Studiengangs vom Nachweis weiterer Kenntnisse und Fähigkeiten, insbesondere fachwissenschaftlicher Art, abhängig gemacht werden (Zulassung mit Auflagen).
+3 Bedingungen und Auflagen werden mit der Zulassung verfügt.
+
 4
 
 Lehrdiplom für Maturitätsschulen – Rahmenverordnung
 
 415.456.1
 
-5 Zusätzlich müssen die fachwissenschaftlichen Voraussetzungen
-gemäss § 19 erfüllt sein.
-
-§ 19. 1 Das dem jeweiligen Unterrichtsfach bzw. den jeweiligen FachwissenUnterrichtsfächern entsprechende fachwissenschaftliche Studium muss schaftliche
-Voraussetzungen
-in genügendem Umfang abgeschlossen sein.
-2 Die den einzelnen Unterrichtsfächern entsprechenden fachwissenschaftlichen Voraussetzungen zur Zulassung zum Studiengang werden im Anhang zu dieser Rahmenverordnung geregelt.
-§ 20. 1 Die Zulassung kann je nach fachwissenschaftlicher Vorbil- Zulassung mit
-dung an den Erwerb zusätzlicher fachwissenschaftlicher Kenntnisse, Bedingungen
-die vor Beginn des Lehrdiplom-Studiengangs erbracht werden müs- und Auflagen
-sen, geknüpft werden (Zulassung mit Bedingungen).
-2 In allen Fällen kann der Abschluss des Studiengangs vom Nachweis weiterer Kenntnisse und Fähigkeiten, insbesondere fachwissenschaftlicher Art, abhängig gemacht werden (Zulassung mit Auflagen).
-3 Bedingungen und Auflagen werden mit der Zulassung verfügt.
 § 21. 1 Studierende, denen für die Zulassung zum Lehrdiplom- LehrdiplomStudiengang Bedingungen gemäss § 20 auferlegt wurden, werden in vorbereitungsphase
 eine Lehrdiplomvorbereitungsphase immatrikuliert.
 2 Sie sind nicht berechtigt, akademische Abschlüsse zu erwerben.
@@ -206,7 +198,21 @@ Studiendekan der Philosophischen Fakultät beantragt werden.
 wird dieses durch die Philosophische Fakultät aberkannt. Allfällig
 bereits ausgestellte Abschlussdokumente werden eingezogen.
 
-1. 1. 16 - 91
+C. Inhalt und Struktur des Studiengangs
+§ 24. 1 Die Ausbildung besteht aus den Bereichen Erziehungs- Inhalt
+wissenschaft, Fachdidaktik und Berufspraxis.
+2 Die Fachdidaktik erstreckt sich auf alle gewählten Unterrichtsfächer.
+3 Im Rahmen der berufspraktischen Ausbildung ist für jedes Unterrichtsfach ein zeitlich zusammenhängendes Unterrichtspraktikum zu
+absolvieren, beim Lehrdiplom für ein Unterrichtsfach zusätzlich ein
+vertiefendes Unterrichtspraktikum.
+4 Im Rahmen der Ausbildung kann eine Zusatzqualifikation für
+den Unterricht an Berufsmaturitätsschulen erlangt werden.
+§ 25. 1 Die Ausbildung zum Erwerb des Lehrdiploms für Matu- Umfang und
+ritätsschulen für ein Unterrichtsfach oder zwei Unterrichtsfächer um- Struktur
+fasst 60 ECTS Credits. Davon sind vier ECTS Credits im Rahmen
+einer Diplomprüfung am Ende des Studiengangs zu erbringen.
+
+1. 1. 17 - 95
 
 5
 
@@ -214,22 +220,6 @@ bereits ausgestellte Abschlussdokumente werden eingezogen.
 
 Lehrdiplom für Maturitätsschulen – Rahmenverordnung
 
-C. Inhalt und Struktur des Studiengangs
-Inhalt
-
-§ 24. 1 Die Ausbildung besteht aus den Bereichen Erziehungswissenschaft, Fachdidaktik und Berufspraxis.
-2 Die Fachdidaktik erstreckt sich auf alle gewählten Unterrichtsfächer.
-3 Im Rahmen der berufspraktischen Ausbildung ist für jedes Unterrichtsfach ein zeitlich zusammenhängendes Unterrichtspraktikum zu
-absolvieren, beim Lehrdiplom für ein Unterrichtsfach zusätzlich ein
-vertiefendes Unterrichtspraktikum.
-4 Im Rahmen der Ausbildung kann eine Zusatzqualifikation für
-den Unterricht an Berufsmaturitätsschulen erlangt werden.
-
-Umfang und
-Struktur
-
-§ 25. 1 Die Ausbildung zum Erwerb des Lehrdiploms für Maturitätsschulen für ein Unterrichtsfach oder zwei Unterrichtsfächer umfasst 60 ECTS Credits. Davon sind vier ECTS Credits im Rahmen
-einer Diplomprüfung am Ende des Studiengangs zu erbringen.
 2 Die Ausbildung in einem zusätzlichen Unterrichtsfach umfasst
 17 ECTS Credits. Davon ist ein ECTS Credit im Rahmen eines Prüfungsmoduls am Ende des Studiengangs zu erbringen.
 3 Für «Wirtschaft und Recht» als zusätzliches Unterrichtsfach sind
@@ -252,13 +242,6 @@ unter Berücksichtigung interdisziplinärer Gesichtspunkte zu gestalten,
 denken und verantwortungsbewusst handeln können,
 4. die Fähigkeiten und Leistungen der Schülerinnen und Schüler zu
 beurteilen,
-
-6
-
-Lehrdiplom für Maturitätsschulen – Rahmenverordnung
-
-415.456.1
-
 5. mit den anderen Lehrpersonen, der Schulleitung und den Eltern
 zusammenzuarbeiten,
 6. ihre eigene Arbeit zu evaluieren,
@@ -268,12 +251,21 @@ zusammenzuarbeiten,
 Forschung.
 
 D. ECTS Credits und Module
-§ 27. 1 Der Umfang der Studienleistungen wird mit dem Euro- ECTS Credits
-pean Credit Transfer and Accumulation System (ECTS) bemessen.
+ECTS Credits
+
+§ 27. 1 Der Umfang der Studienleistungen wird mit dem European Credit Transfer and Accumulation System (ECTS) bemessen.
 2 Ein ECTS Credit entspricht einem durchschnittlichen studentischen Arbeitsaufwand von 30 Stunden.
+
+6
+
+Lehrdiplom für Maturitätsschulen – Rahmenverordnung
+
+415.456.1
+
 3 Für Module der gemäss § 5 Abs. 1 kooperierenden Hochschulen
 erfolgt die Vergabe der ECTS Credits nach den Bestimmungen der
 betreffenden Hochschule.
+
 § 28. 1 Die Lerninhalte werden in inhaltlich und zeitlich kohä- Module
 rente Lerneinheiten, die sogenannten Module, gegliedert.
 2 Für jedes bestandene Modul wird eine Anzahl von ECTS Credits
@@ -290,8 +282,18 @@ Modultypen
 sind,
 2. Wahlpflichtmodule, die aus einem vorgegebenen Bereich in einem
 vorgegebenen Umfang auszuwählen sind.
-
-1. 1. 16 - 91
+§ 30. 1 Die Direktorin oder der Direktor der Abteilung LLBM Modulverantdes IfE bestimmt für sämtliche Module Modulverantwortliche, die für wortliche und
+den Inhalt und den Leistungsnachweis der Module verantwortlich Prüfungsdelegierte
+sind.
+2 Die Leiterin oder der Leiter der Abteilung LLBM des IfE ist Prüfungsdelegierte bzw. Prüfungsdelegierter. Die bzw. der Prüfungsdelegierte ist zuständig für die Fragen der Erbringung von Leistungsnachweisen.
+§ 31. 1 Für jedes Modul ist eine Buchung erforderlich. Diese Modulbuchung
+schliesst auch die Anmeldung für den Leistungsnachweis ein.
+2 Innert der in der Studienordnung festgelegten Frist können Modulbuchungen und -stornierungen vorgenommen werden.
+3 Nicht fristgerechte An- und Abmeldungen werden nicht berücksichtigt. Eine Abmeldung gemäss § 38 bleibt vorbehalten.
+§ 32. 1 Nicht bestandene Module können einmal wiederholt wer- Wiederholung
+den. Ist ein Wahlpflichtmodul nach der Wiederholung nicht bestanden, von Modulen
+kann es einmal durch ein anderes Modul substituiert werden.
+1. 1. 17 - 95
 
 7
 
@@ -299,27 +301,6 @@ vorgegebenen Umfang auszuwählen sind.
 
 Lehrdiplom für Maturitätsschulen – Rahmenverordnung
 
-Modulverantwortliche und
-Prüfungsdelegierte
-
-§ 30. 1 Die Direktorin oder der Direktor der Abteilung LLBM
-des IfE bestimmt für sämtliche Module Modulverantwortliche, die für
-den Inhalt und den Leistungsnachweis der Module verantwortlich
-sind.
-2 Die Leiterin oder der Leiter der Abteilung LLBM des IfE ist Prüfungsdelegierte bzw. Prüfungsdelegierter. Die bzw. der Prüfungsdelegierte ist zuständig für die Fragen der Erbringung von Leistungsnachweisen.
-
-Modulbuchung
-
-§ 31. 1 Für jedes Modul ist eine Buchung erforderlich. Diese
-schliesst auch die Anmeldung für den Leistungsnachweis ein.
-2 Innert der in der Studienordnung festgelegten Frist können Modulbuchungen und -stornierungen vorgenommen werden.
-3 Nicht fristgerechte An- und Abmeldungen werden nicht berücksichtigt. Eine Abmeldung gemäss § 38 bleibt vorbehalten.
-
-Wiederholung
-von Modulen
-
-§ 32. 1 Nicht bestandene Module können einmal wiederholt werden. Ist ein Wahlpflichtmodul nach der Wiederholung nicht bestanden,
-kann es einmal durch ein anderes Modul substituiert werden.
 2 Wurde ein Modul erfolgreich absolviert, so werden für das gleiche
 oder ein inhaltlich ähnliches Modul keine weiteren ECTS Credits angerechnet. In Zweifelsfällen entscheidet die Studiendekanin oder der
 Studiendekan der Philosophischen Fakultät über die Ähnlichkeit von
@@ -345,12 +326,6 @@ Unterrichtsfachsperre und endgültige Abweisung
 § 34. 1 Ist ein unterrichtsfachspezifisches Modul definitiv nicht
 bestanden, so hat die bzw. der betreffende Studierende die geforderte
 Studienleistung endgültig nicht erbracht und wird vom Unterrichtsfach ausgeschlossen (Unterrichtsfachsperre).
-8
-
-Lehrdiplom für Maturitätsschulen – Rahmenverordnung
-
-415.456.1
-
 2 Ist ein unterrichtsfachübergreifendes Modul definitiv nicht bestanden bzw. konnte es im Wahlpflichtbereich nicht erfolgreich substituiert
 werden, so hat die bzw. der betreffende Studierende die geforderte
 Studienleistung endgültig nicht erbracht und wird vom Studiengang
@@ -359,11 +334,21 @@ ausgeschlossen (endgültige Abweisung).
 durch Verfügung der Studiendekanin oder des Studiendekans der Philosophischen Fakultät.
 
 E. Leistungsnachweise
-§ 35. Leistungsnachweise bestehen insbesondere aus schriftlichen, Leistungsmündlichen oder praktischen Prüfungen, Referaten, Übungen, aktiver nachweise über
-einzelnen
-Teilnahme oder schriftlichen, mündlichen oder praktischen Arbeiten. die
+Leistungsnachweise über
+die einzelnen
 Module
+
+§ 35. Leistungsnachweise bestehen insbesondere aus schriftlichen,
+mündlichen oder praktischen Prüfungen, Referaten, Übungen, aktiver
+Teilnahme oder schriftlichen, mündlichen oder praktischen Arbeiten.
 Die Art der einzelnen Leistungsnachweise wird im Vorlesungsverzeichnis festgelegt.
+
+8
+
+Lehrdiplom für Maturitätsschulen – Rahmenverordnung
+
+415.456.1
+
 § 36. 1 Alle Leistungsnachweise werden mit «bestanden» oder Leistungs«nicht bestanden» bewertet. Darüber hinaus werden die einzelnen bewertung
 Prüfungsmodule der Diplomprüfung benotet.
 2 Die Benotung der Prüfungsmodule erfolgt auf einer Skala von 6
@@ -381,15 +366,6 @@ Fernbleiben
 zu informieren.
 2 Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während der Durchführung eines Leistungsnachweises ein, so ist dies der
 bzw. dem Prüfenden oder der Prüfungsaufsicht mitzuteilen.
-
-1. 1. 16 - 91
-
-9
-
-415.456.1
-
-Lehrdiplom für Maturitätsschulen – Rahmenverordnung
-
 3 In jedem Fall ist ein schriftlich begründetes Abmeldungsgesuch
 spätestens fünf Arbeitstage nach dem Termin des Leistungsnachweises
 zusammen mit den entsprechenden Bestätigungen (z. B. Arztzeugnis)
@@ -402,8 +378,15 @@ als nicht bestanden.
 sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
 6 Bleibt eine Kandidatin oder ein Kandidat einem Leistungsnachweis unabgemeldet fern, gilt dieser als nicht bestanden.
 
+1. 1. 17 - 95
+
+9
+
+415.456.1
 Unredliches
 Verhalten
+
+Lehrdiplom für Maturitätsschulen – Rahmenverordnung
 
 § 39. 1 Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn jemand unerlaubte Hilfsmittel mitbringt oder verwendet,
 während der Durchführung eines Leistungsnachweises unerlaubterweise mit Dritten kommuniziert, ein Plagiat einreicht oder die schriftlichen Arbeiten nicht selbstständig verfasst hat, erklärt die Direktorin
@@ -423,6 +406,23 @@ LLBM, einzureichen. Diese entscheidet über die Zulassung zur Diplomprüfung.
 2 Die Anmeldung zur Diplomprüfung ist entweder für ein Unterrichtsfach oder für zwei Unterrichtsfächer vorzunehmen. Ein Wechsel
 nach der Anmeldung zur Prüfung ist ausgeschlossen. Für das gewählte
 Unterrichtsfach bzw. die gewählten Unterrichtsfächer muss die entsprechende Immatrikulation vorliegen.
+3 Bezüglich Ergänzung eines bestehenden Lehrdiploms für Maturitätsschulen um ein zusätzliches Unterrichtsfach gelten Abs. 1 und 2
+analog.
+
+Diplomprüfung
+
+§ 41. 1 Die Diplomprüfung besteht aus vier Prüfungsmodulen.
+Die Prüfungsmodule sind Pflichtmodule.
+2 Um ein bestehendes Lehrdiplom für Maturitätsschulen um ein
+zusätzliches Unterrichtsfach zu ergänzen, ist das entsprechende berufspraktische Prüfungsmodul zu absolvieren. «Wirtschaft und Recht» als
+zusätzliches Unterrichtsfach erfordert zwei berufspraktische Prüfungsmodule.
+3 Die Buchung der Prüfungsmodule erfolgt nach der Zulassung zur
+Diplomprüfung durch die Administration der Abteilung LLBM.
+
+Allgemeine
+Zulassungsvoraussetzungen
+
+§ 42. 1 Die Zulassung zur Diplomprüfung setzt einen universitären Masterabschluss voraus.
 
 10
 
@@ -430,19 +430,6 @@ Lehrdiplom für Maturitätsschulen – Rahmenverordnung
 
 415.456.1
 
-3 Bezüglich Ergänzung eines bestehenden Lehrdiploms für Maturitätsschulen um ein zusätzliches Unterrichtsfach gelten Abs. 1 und 2
-analog.
-
-§ 41. 1 Die Diplomprüfung besteht aus vier Prüfungsmodulen. Diplomprüfung
-Die Prüfungsmodule sind Pflichtmodule.
-2 Um ein bestehendes Lehrdiplom für Maturitätsschulen um ein
-zusätzliches Unterrichtsfach zu ergänzen, ist das entsprechende berufspraktische Prüfungsmodul zu absolvieren. «Wirtschaft und Recht» als
-zusätzliches Unterrichtsfach erfordert zwei berufspraktische Prüfungsmodule.
-3 Die Buchung der Prüfungsmodule erfolgt nach der Zulassung zur
-Diplomprüfung durch die Administration der Abteilung LLBM.
-§ 42. 1 Die Zulassung zur Diplomprüfung setzt einen universitä- Allgemeine
-Zulassungsren Masterabschluss voraus.
-voraussetzungen
 2 Die Zulassung zum Prüfungsmodul bzw. zu den Prüfungsmodulen
 in einem zusätzlichen Unterrichtsfach setzt zudem ein Lehrdiplom für
 Maturitätsschulen oder einen dem Lehrdiplom für Maturitätsschulen
@@ -452,6 +439,7 @@ absolviert sein.
 4 Zusätzlich müssen die fachwissenschaftlichen Voraussetzungen
 und die weiteren Voraussetzungen erfüllt sowie die mit der Zulassung
 erteilten Auflagen erbracht worden sein.
+
 § 43. 1 Das dem jeweiligen Unterrichtsfach bzw. den jeweiligen FachwissenUnterrichtsfächern entsprechende fachwissenschaftliche Studium muss schaftliche
 Voraussetzungen
 in genügendem Umfang abgeschlossen sein.
@@ -465,17 +453,8 @@ nachzuweisen.
 § 45. Bei Betrugshandlungen oder Unredlichkeiten im Zusam- Unredliches
 Verhalten
 menhang mit der Zulassung zur Diplomprüfung gilt § 23 analog.
-
-1. 1. 16 - 91
-
-11
-
-415.456.1
-Wiederholung
-
-Lehrdiplom für Maturitätsschulen – Rahmenverordnung
-
-§ 46. 1 Nicht bestandene Prüfungsmodule können je einmal wiederholt werden.
+§ 46. 1 Nicht bestandene Prüfungsmodule können je einmal wie- Wiederholung
+derholt werden.
 2 Ist ein Prüfungsmodul oder sind mehrere Prüfungsmodule nicht
 bestanden, hat die Anmeldung zur Wiederholung der betreffenden
 Prüfungsmodule innerhalb der folgenden drei Semester zu erfolgen.
@@ -483,10 +462,18 @@ Prüfungsmodule innerhalb der folgenden drei Semester zu erfolgen.
 Abweisung vom Studiengang.
 
 3. Abschnitt: Studienabschluss
-Abschluss
-
-§ 47. 1 Der Studiengang für ein Unterrichtsfach oder zwei Unterrichtsfächer ist erfolgreich abgeschlossen, wenn 60 ECTS Credits einschliesslich der Diplomprüfung erlangt worden sind.
+§ 47. 1 Der Studiengang für ein Unterrichtsfach oder zwei Unter- Abschluss
+richtsfächer ist erfolgreich abgeschlossen, wenn 60 ECTS Credits einschliesslich der Diplomprüfung erlangt worden sind.
 2 Für das Lehrdiplom müssen mindestens 40 ECTS Credits einschliesslich der gesamten Diplomprüfung an der UZH erworben worden sein.
+
+1. 1. 17 - 95
+
+11
+
+415.456.1
+
+Lehrdiplom für Maturitätsschulen – Rahmenverordnung
+
 3 Die Ausbildung in einem zusätzlichen Unterrichtsfach ist erfolgreich absolviert, wenn 17 ECTS Credits einschliesslich des Prüfungsmoduls erlangt worden sind. Für «Wirtschaft und Recht» als zusätzliches Unterrichtsfach sind 37 ECTS Credits einschliesslich der
 Prüfungsmodule zu erlangen.
 4 Für das zusätzliche Unterrichtsfach müssen mindestens 11 ECTS
@@ -506,14 +493,10 @@ Studierenden bezeichneten Module an den Abschluss angerechnet.
 4 Überzählige Module werden im Academic Record als «nicht an
 den Abschluss angerechnete Leistungen» ausgewiesen.
 
-12
-
-Lehrdiplom für Maturitätsschulen – Rahmenverordnung
-
-415.456.1
-
 4. Abschnitt: Abschlussdokumente
-§ 49. 1 Die Absolventinnen und Absolventen des Studiengangs Dokumente
+Dokumente
+
+§ 49. 1 Die Absolventinnen und Absolventen des Studiengangs
 für ein Unterrichtsfach oder zwei Unterrichtsfächer erhalten folgende
 Abschlussdokumente: die Diplomurkunde, das Diploma Supplement
 und den Academic Record (Abschlusszeugnis).
@@ -522,9 +505,20 @@ zusätzlichen Unterrichtsfach erhalten eine Bescheinigung und den
 Academic Record (Abschlusszeugnis). Die Bescheinigung bezieht sich
 auf das bereits erworbene Lehrdiplom für Maturitätsschulen und kann
 nur zusammen mit diesem verwendet werden.
-§ 50. 1 Das Lehrdiplom für Maturitätsschulen wird durch die Phi- Lehrdiplom
-losophische Fakultät verliehen und bescheinigt den erfolgreichen Abschluss einer pädagogisch-didaktischen Grundausbildung für die Lehrtätigkeit an Maturitätsschulen.
-2 Es enthält:
+
+Lehrdiplom
+
+§ 50. 1 Das Lehrdiplom für Maturitätsschulen wird durch die Philosophische Fakultät verliehen und bescheinigt den erfolgreichen Abschluss einer pädagogisch-didaktischen Grundausbildung für die Lehrtätigkeit an Maturitätsschulen.
+
+12
+
+Lehrdiplom für Maturitätsschulen – Rahmenverordnung
+
+415.456.1
+
+2
+
+Es enthält:
 1. die Unterrichtsfächer, für die es ausgestellt ist,
 2. die Unterschriften der Rektorin oder des Rektors und der Dekanin
 oder des Dekans der Philosophischen Fakultät und
@@ -541,25 +535,12 @@ den Abschluss angerechneten Leistungen mit der jeweiligen Bewertung ausgewiesen.
 ausgewiesen. Bei Leistungen, die nicht an der UZH erbracht worden
 sind, wird zusätzlich angegeben, an welcher Institution die Leistungsüberprüfung stattgefunden hat.
 2 Der Academic Record wird in deutscher Sprache ausgestellt.
-
-1. 1. 16 - 91
-
-13
-
-415.456.1
-Berufspädagogische
-Zusatzqualifikation
-
-Lehrdiplom für Maturitätsschulen – Rahmenverordnung
-
-§ 53. Für die im Rahmen des Studiengangs erworbene berufspädagogische Zusatzqualifikation wird eine Bescheinigung ausgestellt.
-Diese bezieht sich auf das entsprechende Lehrdiplom und kann nur
+§ 53. Für die im Rahmen des Studiengangs erworbene berufs- Berufspädagogische Zusatzqualifikation wird eine Bescheinigung ausgestellt. pädagogische
+Diese bezieht sich auf das entsprechende Lehrdiplom und kann nur Zusatzqualifikation
 zusammen mit diesem verwendet werden.
 
 5. Abschnitt: Rechtsschutz und Akteneinsicht
-Rechtsschutz
-
-§ 54. 1 Leistungsausweise gemäss § 37 unterliegen bezüglich der
+§ 54. 1 Leistungsausweise gemäss § 37 unterliegen bezüglich der Rechtsschutz
 neu ausgewiesenen Leistungen der Einsprache an die Studiendekanin
 oder den Studiendekan der Philosophischen Fakultät. Die Einsprache
 ist der Studiendekanin oder dem Studiendekan innerhalb von 30 Tagen
@@ -569,7 +550,14 @@ Einspracheentscheid unterliegt dem Rekurs.
 3 Für den Rekurs zuständig ist die Rekurskommission der Zürcher
 Hochschulen.
 
+1. 1. 17 - 95
+
+13
+
+415.456.1
 Akteneinsicht
+
+Lehrdiplom für Maturitätsschulen – Rahmenverordnung
 
 § 55. Zur Sicherstellung der Geheimhaltung der Prüfungsfragen
 kann die Herausgabe der Prüfungsunterlagen eingeschränkt oder verweigert, die Herstellung von Kopien oder Abschriften verboten und
@@ -589,12 +577,6 @@ Leistungen werden für die Studierenden in allgemeiner Form bekannt gegeben oder
 vereinbart.
 c. Es besteht kein Anspruch auf Module, die mit den Modulen des
 alten Curriculums identisch sind.
-14
-
-Lehrdiplom für Maturitätsschulen – Rahmenverordnung
-
-415.456.1
-
 d. Für Unterrichtsfächer der Fremdsprachen ist die erfolgreiche Absolvierung der Sprachkompetenzprüfung spätestens mit der Anmeldung zur Diplomprüfung nachzuweisen.
 e. Betreffend die zweiten oder zusätzlichen Unterrichtsfächer der
 Mathematisch-naturwissenschaftlichen Fakultät gelten bis und mit
@@ -605,6 +587,13 @@ der Fachwissenschaftlichen Vertiefung mit pädagogischem Fokus
 vor Inkrafttreten dieser Rahmenverordnung erfolgreich absolviert
 haben, können Module des Bereichs «Fachwissenschaftliche Vertiefung mit pädagogischem Fokus» im Umfang von 12 ECTS Credits als Pflichtmodule absolvieren und bis und mit Frühjahrssemester 2017 (Semester der Anmeldung zur Diplomprüfung) ohne
 vertiefendes Unterrichtspraktikum gemäss § 24 Abs. 3 zur Diplomprüfung zugelassen werden.
+
+14
+
+Lehrdiplom für Maturitätsschulen – Rahmenverordnung
+
+415.456.1
+
 g. Studierende, die im Zeitpunkt des Inkrafttretens dieser Rahmenverordnung bereits zur modulübergreifenden Prüfung zugelassen
 sind, absolvieren diese als Diplomprüfung. Vor Inkrafttreten dieser
 Rahmenverordnung bestandene Teilprüfungen der modulübergreifenden Prüfung gelten als bestandene Prüfungsmodule.
@@ -621,9 +610,14 @@ Inkrafttreten: 1. Februar 2016.
 3 LS 410.411.
 4 LS 410.5.
 5 LS 415.31.
+6 LS 415.456.2.
+7 Fassung gemäss URB vom 4. Juli 2016 (OS 71, 418; ABl 2016-07-22). In Kraft
+seit 1. August 2016.
+8 Aufgehoben durch URB vom 4. Juli 2016 (OS 71, 418; ABl 2016-07-22). In
+Kraft seit 1. August 2016.
 2
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 15
 
@@ -686,7 +680,7 @@ A. Erstes Unterrichtsfach
 A.1 Grundsatz
 6. 1 Die fachwissenschaftlichen Voraussetzungen für die Zulassung zum Studiengang in zwei Unterrichtsfächern richten sich bezüglich des ersten Unterrichtsfachs nach Ziff. 2 ff. dieses Anhangs.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 17
 
@@ -742,6 +736,6 @@ Studiengang bezüglich des zweiten Unterrichtsfachs gemäss Ziff. 8 ff.
 zusätzliches Unterrichtsfach gelten die fachwissenschaftlichen Voraussetzungen für die Zulassung zum Studiengang bezüglich «Wirtschaft
 und Recht» gemäss Ziff. 3.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 19
