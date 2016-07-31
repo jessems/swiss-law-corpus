@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 lang: "de"
-version: "2016-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/275/versions/2776/show_as_json"
+version: "2016-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/275/versions/2862/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Staatsanwaltschaft
 
-vom 14.12.2010 (Stand 01.04.2016)
+vom 14.12.2010 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -152,7 +152,7 @@ beschliesst:
 
 <sup>1</sup> Die Staatsanwaltschaft informiert über die Eröffnung und die Erledigung von Strafverfahren bei Verbrechen und Vergehen gemäss § 87 Absatz 2 JusG insbesondere \*
 
-- a. das Bildungs- und Kulturdepartement, wenn eine Lehrperson eines strafbaren Verhaltens beschuldigt wird, welche ihre Lehrtätigkeit beeinträchtigen könnte,
+- a. \* das Bildungs- und Kulturdepartement, wenn eine Lehrperson, eine Fachperson der schulischen Dienste oder eine Lehrperson an einer Musikschule eines strafbaren Verhaltens beschuldigt wird, welches ihre Tätigkeit im Rahmen des beruflichen Auftrages beeinträchtigen könnte,
 - b. \* die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem Gesundheitsgesetz vom 13. September 2005[^11] gegen die Betäubungsmittelgesetzgebung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
 - c. die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet,
 - d. \* das Gesundheits- und Sozialdepartement, wenn eine Person, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 1989[^12] betreut wird, eines strafbaren Verhaltens beschuldigt wird, welches den Betreuungsauftrag beeinträchtigen könnte.
@@ -242,6 +242,7 @@ G 2010 350
 | § 11 Abs. 4 | 03.02.2015 | 01.03.2015 | eingefügt | G 2015 82 |
 | § 12a | 22.09.2015 | 01.11.2015 | eingefügt | G 2015 238 |
 | § 14 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | G 2013 624 |
+| § 14 Abs. 1, a. | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 14 Abs. 1, b. | 03.12.2013 | 01.01.2014 | geändert | G 2013 624 |
 | § 14 Abs. 1, d. | 27.11.2012 | 01.01.2013 | eingefügt | G 2012 319 |
 | § 14 Abs. 3 | 21.01.2011 | 01.02.2011 | eingefügt | G 2011 47 |
@@ -269,6 +270,7 @@ G 2010 350
 | 13.10.2015 | 01.04.2016 | § 5 Abs. 3 | geändert | G 2015 248 |
 | 13.10.2015 | 01.04.2016 | § 5 Abs. 4 | geändert | G 2015 248 |
 | 13.10.2015 | 01.04.2016 | § 5 Abs. 5 | eingefügt | G 2015 248 |
+| 24.05.2016 | 01.08.2016 | § 14 Abs. 1, a. | geändert | G 2016 83 |
 
 [^1]: SRL Nr. 260
 [^2]: SR 311.0
