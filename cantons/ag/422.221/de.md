@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.221"
 title: "Verordnung über die Kantonale Schule für Berufsbildung"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/4931/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/4932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1348"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Kantonale Schule für Berufsbildung
-Vom 7. November 2007 (Stand 1. März 2015)
+Vom 7. November 2007 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 7 Abs. 2 und 46 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1),
@@ -32,12 +32,11 @@ beruflicher Praxis Lehrateliers für Bekleidungsgestalterinnen und Bekleidungsge
 Die Schulleitung entscheidet über die Durchführung berufsorientierter Weiterbildung.
 § 2
 Aufsicht
-Die Kantonale Schule für Berufsbildung untersteht der Aufsicht der Abteilung
-Berufsbildung und Mittelschule.
+1
+Die Kantonale Schule für Berufsbildung untersteht der Aufsicht der Abteilung Berufsbildung und Mittelschule.
 2
 Die Abteilung Berufsbildung und Mittelschule kann insbesondere eine externe
 Evaluation anordnen.
-1
 
 1)
 
@@ -51,26 +50,26 @@ AGS 2007 S. 424
 422.221
 § 3
 Ausserkantonale Lernende
+1
 Lernende in Brückenangeboten, die ihren Wohnsitz im Sinne des Regionalen
 Schulabkommens (RSA 2000) vom 17. Mai 2000 1) ausserhalb des Kantons Aargau
 haben und für welche kein Kanton auf Grund einer Vereinbarung zahlungspflichtig
 ist, entrichten ein Schulgeld gemäss dem jeweils geltenden Tarif des Regionalen
 Schulabkommens.
-1
-
 § 4
 Ferienregelung
 1
 Die Schulleitung legt den Ferienplan unter Berücksichtigung der regionalen Besonderheiten fest.
 § 5
 Subsidiäres Recht
-Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 2) anwendbar.
 1
+Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 2) anwendbar.
 
 2. Brückenangebote
 2.1. Allgemeines
 § 6
 Zielvorgaben
+1
 Zielvorgaben für Brückenangebote sind
 a)
 individuelle Förderung der Sach-, Sozial-, Selbst- und Methodenkompetenz
@@ -78,17 +77,13 @@ im Hinblick auf die angestrebte berufliche Laufbahn und die soziokulturelle
 Integration,
 b)
 Unterstützung der Lernenden bei der Suche nach einem angemessenen Praktikums- und Ausbildungsplatz.
-
-1
-
 § 7
 Angebote
+1
 Die Brückenangebote gliedern sich in schulische und mit beruflichen Praktika
 kombinierte Angebote. Sie dauern ein oder zwei Semester.
 2
 Die Ausbildung in den Brückenangeboten erfolgt in Abteilungen und in abteilungsübergreifenden Lerngruppen.
-1
-
 § 8
 Arbeitszeit
 1
@@ -135,10 +130,10 @@ Die Kantonale Schule für Berufsbildung kann auf standardisierte Zertifikationsp
 § 11
 Ressourcensteuerung
 1
-Für die Mitarbeit im Rahmen des Triageprozesses, für den Unterricht,
-die Akquisition von Praktikumsplätzen, die Begleitung der Lernenden an den Praktikumsplätzen sowie für das Coaching der Lernenden und sonstige im Zusammenhang mit den Brückenangeboten stehende Leistungen, die von der Kantonalen Schule für Berufsbildung erbracht werden, stehen dieser pro Lernender oder Lernendem
-Ressourcen im Umfang von insgesamt 2,5 Lehrpersonenlektionen pro Woche zur
-Verfügung. *
+Für die Mitarbeit im Rahmen des Triageprozesses, für den Unterricht, die Akquisition von Praktikumsplätzen, die Begleitung der Lernenden an den Praktikumsplätzen
+sowie für das Coaching der Lernenden und sonstige im Zusammenhang mit den
+Brückenangeboten stehende Leistungen, die von der Kantonalen Schule für Berufsbildung erbracht werden, stehen dieser pro Lernender oder Lernendem Ressourcen
+im Umfang von insgesamt 2,4 Lehrpersonenlektionen pro Woche zur Verfügung. *
 § 12
 Informationsaustausch
 1
@@ -147,10 +142,11 @@ zur gegenseitigen Information über die schulischen Leistungen und das Verhalten
 der Lernenden berechtigt und verpflichtet.
 § 13
 Austritt
+1
 Der Austritt von Lernenden aus einem Lehrgang im Laufe des Semesters ist der
 Schulleitung schriftlich mitzuteilen.
-1
-
+2
+Die Lernenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs.
 1)
 
 SR 412.10
@@ -158,9 +154,6 @@ SR 412.10
 3
 
 422.221
-2
-
-Die Lernenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs.
 § 14
 Schriftliche Beurteilung
 1
@@ -187,8 +180,7 @@ gegen die Folgen von Unfällen im Zusammenhang mit dem Schulbebtrieb versichert.
 § 16
 Aufnahmevoraussetzungen
 1
-Zugelassen werden Personen, die eine Abschlussklasse der Oberstufe absolviert
-haben sowie lern- und leistungsbereit sind. *
+Zugelassen werden Personen, die eine Abschlussklasse der Oberstufe absolviert haben sowie lern- und leistungsbereit sind. *
 2
 Ausnahmsweise können auch Personen zugelassen werden, die keine Abschlussklasse der Oberstufe besucht haben. *
 3
@@ -204,7 +196,9 @@ Aufnahmeentscheid; Abklärungen im Rahmen des Triageprozesses *
 Die Abteilung Berufsbildung und Mittelschule entscheidet über die Aufnahme in
 schulische oder kombinierte kantonale Brückenangebote auf Antrag eines Teams
 von Fachpersonen aus verschiedenen Bereichen (Triageprozess) unter Berücksichtigung des individuellen Förderbedarfs und der Aufnahmekapazität. *
-
+2
+Sie kann angemeldete Personen im Rahmen des Triageprozesses auffordern, Referenzen insbesondere der letzten Klassenlehrperson der Volksschule oder einer Beratungsstelle beizubringen, und die angemeldete Person aufbieten zu *
+a) * …
 1)
 
 4
@@ -212,11 +206,8 @@ von Fachpersonen aus verschiedenen Bereichen (Triageprozess) unter Berücksichti
 SR 832.10
 
 422.221
-2
-
-Sie kann angemeldete Personen im Rahmen des Triageprozesses auffordern, Referenzen insbesondere der letzten Klassenlehrperson der Volksschule oder einer Beratungsstelle beizubringen, und die angemeldete Person aufbieten zu *
-a) * …
 b)
+
 Einzelgesprächen und Gruppengesprächen, die einer beruflichen und schulischen Standortbestimmung dienen.
 3
 Die Lernenden haben keinen Anspruch auf Zuteilung in ein bestimmtes Angebot
@@ -232,8 +223,7 @@ oder auf einen bestimmten Schulort. *
 § 21
 Nichtaufnahme; Wiederholung
 1
-Abgewiesene Personen sind auf deren Wunsch an geeignete Institutionen oder
-Beratungsstellen weiterzuvermitteln. *
+Abgewiesene Personen sind auf deren Wunsch an geeignete Institutionen oder Beratungsstellen weiterzuvermitteln. *
 2
 Das Aufnahmeverfahren kann einmal, frühestens bei der nächsten Ausschreibung
 der Brückenangebote, wiederholt werden.
@@ -251,25 +241,21 @@ der Brückenangebote, wiederholt werden.
 3.1. Schulleitung
 § 24
 Zusammensetzung und Organisation
+1
 Die Schulleitung besteht aus einer Rektorin beziehungsweise einem Rektor, einer
 Stellvertreterin beziehungsweise einem Stellvertreter und mindestens einem weiteren Mitglied. Die Rektorin beziehungsweise der Rektor steht der Schulleitung vor.
-
-1
-
 § 25
 Aufgaben und Kompetenzen
+1
 Aufgaben und Kompetenzen der Schulleitung ergeben sich im Wesentlichen aus
 deren Berufsauftrag und den bei der Anstellung auszuhandelnden Pflichtenheften.
-1
+2
+Die Schulleitung erlässt ein Organisationsstatut. Dieses regelt insbesondere die
+Zuständigkeiten der Schulleitung und der Konferenzen.
 
 5
 
 422.221
-2
-
-Die Schulleitung erlässt ein Organisationsstatut. Dieses regelt insbesondere die
-Zuständigkeiten der Schulleitung und der Konferenzen.
-
 3.2. Schulkommission
 § 26
 Zusammensetzung
@@ -280,8 +266,7 @@ einen Präsidenten.
 2
 Der Schulkommission gehören insbesondere Persönlichkeiten aus den Bereichen
 Wirtschaft, Berufsbildung, Berufs- und Laufbahnberatung sowie eine Vertreterin
-oder ein Vertreter des Amts für Wirtschaft und Arbeit an. Die Rektorin oder der
-Rektor nimmt von Amts wegen an den Sitzungen der Schulkommission teil.
+oder ein Vertreter des Amts für Wirtschaft und Arbeit an. Die Rektorin oder der Rek tor nimmt von Amts wegen an den Sitzungen der Schulkommission teil.
 § 27
 Organisation
 1
@@ -296,24 +281,21 @@ den Stichentscheid.
 Beschlüsse können auch auf dem Zirkulationsweg gefasst werden.
 § 28
 Aufgaben und Kompetenzen
+1
 Die Schulkommission kann als Ombudsstelle Beanstandungen von Lehrpersonen,
 Lernenden sowie deren Eltern behandeln. Als Fachkommission kann sie die Schulleitung bei grundsätzlichen Geschäften beraten und in Fragen betreffend Schulführung, Schulentwicklung und Qualitätsmanagement unterstützen.
 2
-Sie kann der Abteilung Berufsbildung und Mittelschule in allen mit der Schule
-zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
-1
-
-6
-
-422.221
+Sie kann der Abteilung Berufsbildung und Mittelschule in allen mit der Schule zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
 
 4. Schlussbestimmung
 § 29
 Inkraftsetzung
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. Januar 2008 in Kraft.
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2008 in Kraft.
 
+6
+
+422.221
 Aarau, 7. November 2007
 
 Regierungsrat Aargau
@@ -345,6 +327,7 @@ Beschluss
 14.01.2015
 14.01.2015
 14.01.2015
+25.11.2015
 
 8
 
@@ -366,6 +349,7 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.03.2015
+01.08.2016
 
 Element
 § 11 Abs. 1
@@ -385,6 +369,7 @@ Element
 Titel 2.3.
 § 22
 § 23
+§ 11 Abs. 1
 
 Änderung
 geändert
@@ -404,6 +389,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2012/3-15
@@ -423,11 +409,13 @@ AGS 2015/1-6
 AGS 2015/1-6
 AGS 2015/1-6
 AGS 2015/1-6
+AGS 2016/3-7
 
 422.221
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 11 Abs. 1
 § 11 Abs. 1
 § 11 Abs. 1
 § 16 Abs. 1
@@ -449,6 +437,7 @@ Titel 2.3.
 Beschluss
 09.05.2012
 14.01.2015
+25.11.2015
 14.01.2015
 14.01.2015
 14.01.2015
@@ -468,6 +457,7 @@ Beschluss
 Inkrafttreten
 01.08.2012
 01.03.2015
+01.08.2016
 01.03.2015
 01.03.2015
 01.03.2015
@@ -489,6 +479,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 Titel geändert
@@ -506,6 +497,7 @@ aufgehoben
 AGS Fundstelle
 AGS 2012/3-15
 AGS 2015/1-6
+AGS 2016/3-7
 AGS 2015/1-6
 AGS 2015/1-6
 AGS 2015/1-6
