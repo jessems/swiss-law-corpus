@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/132377/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/132378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ ausgeprägter Begabung auf eigene Kosten über die im 2. Abschnitt ausgeprägter
 dieser Verordnung genannten Massnahmen hinausgehende Angebote Begabung
 zur Verfügung stellen.
 
-1. 1. 14 - 83
+1. 7. 16 - 93
 
 1
 
@@ -111,19 +111,19 @@ b. 0,4 auf der Primarstufe,
 c. 0,1 auf der Sekundarstufe.
 2 Eine Therapieeinheit dauert 45 Minuten.
 
-C. Aufnahmeunterricht und Aufnahmeklassen
-§ 12. 1 Der Aufnahmeunterricht ergänzt den Unterricht in der Aufnahmeunterricht
-Regelklasse. Er findet in der Regel in Gruppen statt.
-2 Auf der Kindergartenstufe wird er in den Kindergartenbetrieb a. Allgemeines
-integriert.
-§ 13. Der Aufnahmeunterricht dauert drei Jahre und wird auf- b. Dauer
-geteilt in einen einjährigen Anfangs- und einen zweijährigen Aufbauunterricht in Deutsch als Zweitsprache. Im Einzelfall sind Abweichungen aufgrund von Sprachstandserhebungen zulässig.
-§ 14. 1 Die Gemeinden bieten Aufnahmeunterricht in insgesamt c. Angebot
-folgendem Umfang an:
-a. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Kindergartenstufe,
-b. zwei Wochenlektionen pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im ersten Jahr (Anfangsunterricht),
-c. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im zweiten und im dritten Jahr (Aufbauunterricht).
-1. 1. 14 - 83
+C. Unterricht in Deutsch als Zweitsprache12
+§ 12.12 1 Deutsch als Zweitsprache (DaZ) wird fremdsprachigen Allgemeines
+Schülerinnen und Schülern vermittelt, die nicht über die notwendigen a. Gegenstand
+Deutschkompetenzen für den Unterricht in der Regelklasse verfügen.
+2 Die Bildungsdirektion legt fest, bis zu welchem Stand der Deutschkompetenzen Schülerinnen und Schüler Anspruch auf DaZ-Unterricht
+haben. Sie bestimmt das Verfahren, mit dem die Deutschkompetenzen
+ermittelt werden.
+§ 13.12 1 Der DaZ-Unterricht erfolgt als Aufnahmeunterricht ge- b. Form
+mäss § 15 oder in Aufnahmeklassen gemäss § 16.
+2 Auf der Primar- und der Sekundarstufe wird nach Anfangsunterricht und Aufbauunterricht unterschieden. Der Anfangsunterricht richtet sich an Schülerinnen und Schüler, die über keine oder sehr geringe
+Deutschkompetenzen verfügen.
+
+1. 7. 16 - 93
 
 3
 
@@ -131,44 +131,45 @@ c. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Primarund der S
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
-2 Die Berechnung der von einer Gemeinde anzubietenden Lektionen erfolgt aufgrund der Anzahl Schülerinnen und Schüler der jeweiligen Stufe, welche die Vorraussetzungen zum Besuch des Aufnahmeunterrichts erfüllen. Die Schulpflege teilt die Wochenlektionen den
-Schulen, die Schulleitung den Klassen und Gruppen zu.
-3 Die Gemeinden können das Angebot erhöhen, um zu gewährleisten, dass einzelne Schülerinnen und Schüler im Anfangsunterricht
-mindestens eine Lektion pro Tag sowie im Kindergarten und im Aufbauunterricht mindestens zwei Lektionen pro Woche besuchen.
+c. Umfang
+
+§ 14.12 1 Für eine Schülerin oder einen Schüler mit Anspruch auf
+DaZ-Unterricht beträgt die Unterrichtszeit in DaZ mindestens
+a. zwei Lektionen pro Woche auf der Kindergartenstufe,
+b. eine Lektion pro Tag im Anfangsunterricht,
+c. zwei Lektionen pro Woche im Aufbauunterricht.
+2 Die Schulpflege berechnet gestützt auf Abs. 1 und die Anzahl der
+berechtigten Schülerinnen und Schüler die Gesamtzahl der Wochenlektionen, die eine Schule einzusetzen hat. Sie setzt in der Regel pro
+Schülerin oder Schüler Wochenlektionen in insgesamt folgendem Umfang ein:
+a. 0,5–0,75 Wochenlektion auf der Kindergartenstufe,
+b. zwei Wochenlektionen für den Anfangsunterricht,
+c. 0,5–0,75 Wochenlektion für den Aufbauunterricht.
+3 Die Schulleitung teilt, ausgehend von der durch die Schulpflege
+festgelegten Gesamtzahl, die Lektionen den Klassen und Gruppen zu.
+Sie bestimmt die Grösse der Gruppen und die Anzahl Wochenlektionen, die eine Schülerin oder ein Schüler erhält, wobei die in Abs. 1
+festgelegte Unterrichtszeit nicht unterschritten werden darf.
+
+Aufnahmeunterricht
+
+§ 15.12 1 Der DaZ-Unterricht wird auf der Kindergartenstufe in
+der Regel in den Kindergartenbetrieb integriert.
+2 Der DaZ-Unterricht auf der Primar- und der Sekundarstufe ergänzt
+den Unterricht in der Regelklasse. Er findet in der Regel in Gruppen
+statt.
+3 Der Anfangsunterricht dauert längstens ein Jahr.
 
 Aufnahmeklassen
 
-§ 15. 1 Gemeinden können in der 2.–6. Klasse der Primar- und auf
-der Sekundarstufe Aufnahmeklassen führen. Die Schülerinnen und
-Schüler werden einer Aufnahmeklasse für längstens ein Jahr zugeteilt.
-Besucht die Schülerin oder der Schüler gleichzeitig eine Regelklasse,
-erfolgt die Zuteilung für längstens zwei Jahre.
-2 Aufnahmeklassen weisen eine Klassengrösse von 8 bis 14 Schülerinnen und Schülern auf. Diese Zahl darf vorübergehend überschritten
-werden, wenn:
-a. die Schaffung einer zusätzlichen Klasse unverhältnismässig wäre und
-b. eine angemessene Schulung gleichwohl gewährleistet ist.
-3 Die Schülerinnen und Schüler besuchen nach Möglichkeit teilweise die Aufnahmeklasse und teilweise diejenige Regelklasse, in die
-sie voraussichtlich übertreten werden.
-
-Anspruch
-
-§ 16. Die Bildungsdirektion regelt, unter welchen Voraussetzungen Schülerinnen und Schüler Aufnahmeunterricht erhalten oder einer
-Aufnahmeklasse zuzuteilen sind. Sie berücksichtigt dabei insbesondere
-ein Sprachstandserhebungsverfahren.
-
-D. Einschulungs- und Kleinklassen
-Einschulungsklassen
-
-§ 17. 1 In Einschulungsklassen werden noch nicht schulbereite
-Kinder nach dem Kindergarten auf den Besuch der ersten Klasse der
-Primarstufe vorbereitet. Sie dauern ein Jahr.
-2 Einschulungsklassen weisen eine Klassengrösse von höchstens
-14 Schülerinnen und Schülern auf.
-
-Kleinklassen
-
-§ 18. 1 Die Gemeinden können auf der Primar- und der Sekundarstufe Kleinklassen für Schülerinnen und Schüler mit besonders hohem
-Förderbedarf führen.
+§ 16.12 1 Die Gemeinden können in der 2.–6. Klasse der Primarstufe und auf der Sekundarstufe Aufnahmeklassen gemäss § 34 Abs. 1
+und 5 VSG führen.
+2 In den Aufnahmeklassen erhalten die Schülerinnen und Schüler
+DaZ-Unterricht und werden zusätzlich in den anderen Unterrichtsfächern auf den Eintritt in die Regelklasse vorbereitet.
+3 Die Schülerinnen und Schüler besuchen nach Möglichkeit teilweise
+diejenige Regelklasse, in die sie voraussichtlich übertreten werden.
+4 Die Schülerinnen und Schüler werden einer Aufnahmeklasse für
+längstens ein Jahr zugeteilt. Besucht die Schülerin oder der Schüler
+gleichzeitig eine Regelklasse, erfolgt die Zuteilung für längstens zwei
+Jahre.
 
 4
 
@@ -176,11 +177,23 @@ Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
+5 Aufnahmeklassen weisen eine Klassengrösse von 8–14 Schülerinnen und Schülern auf. Diese Zahl darf vorübergehend überschritten
+werden, wenn
+a. die Schaffung einer zusätzlichen Klasse unverhältnismässig wäre und
+b. eine angemessene Schulung gleichwohl gewährleistet ist.
+
+D. Einschulungs- und Kleinklassen
+§ 17. 1 In Einschulungsklassen werden noch nicht schulbereite EinschulungsKinder nach dem Kindergarten auf den Besuch der ersten Klasse der klassen
+Primarstufe vorbereitet. Sie dauern ein Jahr.
+2 Einschulungsklassen weisen eine Klassengrösse von höchstens
+14 Schülerinnen und Schülern auf.
+§ 18. 1 Die Gemeinden können auf der Primar- und der Sekundar- Kleinklassen
+stufe Kleinklassen für Schülerinnen und Schüler mit besonders hohem
+Förderbedarf führen.
 2 Kleinklassen weisen eine Klassengrösse von 8 bis 12 Schülerinnen
 und Schülern auf. Diese Zahl darf vorübergehend überschritten werden, wenn
 a. die Schaffung einer zusätzlichen Klasse unverhältnismässig wäre und
 b. eine angemessene Schulung gleichwohl gewährleistet ist.
-
 § 19. 1 Der Unterricht in den Kleinklassen hat den Übertritt in die Übertritt in die
 Regelklasse zum Ziel. Dieser erfolgt, sobald abzusehen ist, dass die Regelklasse
 Schülerin oder der Schüler im Rahmen des Regelklassenunterrichts
@@ -196,18 +209,8 @@ E. Sonderschulung
 derschulung oder als Einzelunterricht statt.
 § 21. 1 Öffentliche und private Sonderschulen benötigen eine Be- Bewilligung
 willigung des Volksschulamts.9
-2 Diese wird erteilt, wenn
-a.9 die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
-b. das an der Sonderschule tätige Personal über die zur Erfüllung
-ihrer Aufgaben notwendige Ausbildung verfügt,
-c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
-d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
-3 Im Übrigen finden die §§ 69–71 der Volksschulverordnung4 Anwendung.
-§ 22.8 1 Die integrierte Sonderschulung findet mindestens teilweise Integrierte
-Sonderschulung
-in einer Regelklasse statt.
 
-1. 1. 14 - 83
+1. 7. 16 - 93
 
 5
 
@@ -215,6 +218,30 @@ in einer Regelklasse statt.
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
+2
+
+Diese wird erteilt, wenn
+die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
+b. das an der Sonderschule tätige Personal über die zur Erfüllung
+ihrer Aufgaben notwendige Ausbildung verfügt,
+c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
+d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
+3 Im Übrigen finden die §§ 69–71 der Volksschulverordnung4 Anwendung.
+9
+
+a.
+
+Versorgungsplanung
+
+§ 21 a.11 1 Das Volksschulamt schätzt periodisch für jede Behinderungsart in einem Versorgungsplan den künftigen Bedarf an Sonderschulplätzen. Es berücksichtigt hierfür insbesondere den bisherigen
+Bedarf und die Entwicklung der Gesamtschülerzahl.
+2 Es teilt die gemäss Versorgungsplan notwendigen Plätze den bewilligten Sonderschulen zu.
+
+Integrierte
+Sonderschulung
+
+§ 22.8 1 Die integrierte Sonderschulung findet mindestens teilweise
+in einer Regelklasse statt.
 2 Die Schülerinnen und Schüler werden administrativ einer Sonder- oder Regelschule zugeteilt. Im zweiten Fall erfolgt die Zuteilung
 an jene Schule, welche die betroffene Schülerin oder der betroffene
 Schüler bisher besuchte oder ohne Sonderschulbedürftigkeit besuchen
@@ -234,16 +261,17 @@ nicht in einer Gruppe unterrichtet werden können, Einzelunterricht.
 bis zur Festlegung einer geeigneten Schulung während längstens sechs
 Monaten einzeln unterrichtet werden.
 
+6
+
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
+
+412.103
+
 3. Abschnitt: Verfahren und Überprüfung
-Standortbestimmung
-
-§ 24. 1 Die Prüfung einer sonderpädagogischen Massnahme setzt
-eine Standortbestimmung voraus. Diese erfolgt auf Antrag der Lehrpersonen oder der Eltern.
+§ 24. 1 Die Prüfung einer sonderpädagogischen Massnahme setzt Standorteine Standortbestimmung voraus. Diese erfolgt auf Antrag der Lehr- bestimmung
+personen oder der Eltern.
 2 In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Das Volksschulamt regelt das Verfahren.9
-
-Abklärung
-
-§ 25. 1 Eine schulpsychologische Abklärung wird durchgeführt,
+§ 25. 1 Eine schulpsychologische Abklärung wird durchgeführt, Abklärung
 wenn:
 a. die Schülerin oder der Schüler einer Sonderschulung zugewiesen
 werden soll,
@@ -251,13 +279,6 @@ b. von den Beteiligten keine Einigung über die sonderpädagogische
 Massnahme erzielt werden kann,
 c. Unklarheiten bestehen.
 2 Die Abklärung wird in der Regel beim zuständigen schulpsychologischen Dienst durchgeführt. Dieser kann weitere Unterlagen beiziehen.
-
-6
-
-Verordnung über die sonderpädagogischen Massnahmen (VSM)
-
-412.103
-
 3 Er veranlasst eine Abklärung durch Fachleute, wenn besondere,
 vor allem medizinische, logopädische oder psychomotorische Kenntnisse notwendig sind.
 4 Der schulpsychologische Dienst verfasst einen Bericht mit einer
@@ -266,7 +287,6 @@ Empfehlung über Art und Umfang einer allfälligen Massnahme.6
 die Organe der Jugendfürsorge einzubeziehen.
 6 Das Volksschulamt bezeichnet Fachleute für die Abklärungen
 gemäss Abs. 3.9
-
 § 26. 1 Nach Durchführung der Standortbestimmung und einer Entscheidung
 allfälligen Abklärung unterbreiten die Lehrpersonen und die Eltern
 der Schulleitung einen Vorschlag für die anzuordnende Massnahme.
@@ -278,21 +298,8 @@ Schulpflege. Sie kann ergänzende Abklärungen anordnen.
 3 Die Entscheidung hält fest, welche Massnahme angeordnet und
 wann sie überprüft wird.
 4 Eine Sonderschulung bedarf stets der Zustimmung der Schulpflege.
-§ 27. 1 Die Zuweisung von einer Regel- in eine Kleinklasse wird Besondere Fälle
-erst vorgenommen, nachdem die Schülerin oder der Schüler während
-mindestens vier Monaten in einer parallel geführten Regelklasse oder,
-wo eine solche fehlt, in der Regelklasse einer anderen Gemeinde
-unterrichtet wurde.
-2 Von der Beobachtungszeit kann abgesehen werden, wenn aufgrund der konkreten Umstände die notwendige schulische Förderung
-offensichtlich nur in einer Kleinklasse erfolgen kann oder die Versetzung für die Schülerin oder den Schüler aus besonderen Gründen nicht
-zumutbar ist.
-§ 28. 1 Soweit in der Entscheidung gemäss § 26 keine kürzere Frist Überprüfung
-vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf
-eines Jahres überprüft.8
-2 Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder
-andere Fachleute können beigezogen werden.
 
-1. 1. 14 - 83
+1. 7. 16 - 93
 
 7
 
@@ -300,6 +307,24 @@ andere Fachleute können beigezogen werden.
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
+Besondere Fälle
+
+§ 27. 1 Die Zuweisung von einer Regel- in eine Kleinklasse wird
+erst vorgenommen, nachdem die Schülerin oder der Schüler während
+mindestens vier Monaten in einer parallel geführten Regelklasse oder,
+wo eine solche fehlt, in der Regelklasse einer anderen Gemeinde
+unterrichtet wurde.
+2 Von der Beobachtungszeit kann abgesehen werden, wenn aufgrund der konkreten Umstände die notwendige schulische Förderung
+offensichtlich nur in einer Kleinklasse erfolgen kann oder die Versetzung für die Schülerin oder den Schüler aus besonderen Gründen nicht
+zumutbar ist.
+
+Überprüfung
+
+§ 28. 1 Soweit in der Entscheidung gemäss § 26 keine kürzere Frist
+vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf
+eines Jahres überprüft.8
+2 Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder
+andere Fachleute können beigezogen werden.
 3 Nach der Überprüfung wird über Aufhebung, Änderung oder Weiterführung der Massnahme entschieden. Das Verfahren richtet sich
 nach den §§ 24–26.
 
@@ -311,9 +336,16 @@ von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) aner
 Vertiefungsrichtung Schulische Heilpädagogik.
 2 Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen unterrichten, benötigen
 a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
-b. einen Abschluss eines zertifizierten Lehrganges in Deutsch als
-Zweitsprache für die Volksschule.
+b.12 einen Abschluss eines zertifizierten Lehrganges in DaZ für die
+Volksschule.
 3 Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
+
+8
+
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
+
+412.103
+
 4 Das Volksschulamt prüft vor der Anstellung des leitenden Personals einer Sonderschule und eines Schulheims, ob die Ausbildungsanforderungen erfüllt sind. Zum leitenden Personal gehören insbesondere die Gesamtleitung, die Schulleitung, die Internatsleitung und die
 Therapieleitung. Die Bildungsdirektion legt die Ausbildungsanforderungen fest.
 5 Das Volksschulamt kann im Einzelfall gleichwertige Ausbildungen oder berufsspezifische Aus- und Weiterbildungen in Kombination
@@ -325,13 +357,6 @@ die für diese Tätigkeit notwendigen Voraussetzungen erfüllt. Die Zulassung ka
 zu einer Unterrichtstätigkeit erteilen, sofern folgende Voraussetzungen erfüllt sind:
 a. abgeschlossene Grundausbildung und
 b. Anmeldung zur notwendigen Zusatzausbildung oder deren Absolvierung.
-
-8
-
-Verordnung über die sonderpädagogischen Massnahmen (VSM)
-
-412.103
-
 8 Die befristete Zulassung gemäss Abs. 7 darf die Dauer bis zum
 ordentlichen Abschluss der Zusatzausbildung nicht überschreiten. In
 begründeten Fällen kann die Frist verlängert werden.
@@ -351,8 +376,19 @@ dem Schuljahr 2009/10.
 1
 
 OS 62, 305; Begründung siehe ABl 2007, 1407.
+
+1. 7. 16 - 93
+
+9
+
+412.103
+
+2
+
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
+
 LS 412.100.
-3 LS 412.100.2.
+LS 412.100.2.
 4 LS 412.101.
 5 LS 412.31. Heute: Lehrpersonalgesetz.
 6 Fassung gemäss RRB vom 16. Dezember 2009 (OS 65, 17; ABl 2009, 2651). In
@@ -365,8 +401,10 @@ Kraft seit 1. Juli 2011.
 seit 1. August 2012.
 10 Fassung gemäss RRB vom 28. August 2013 (OS 68, 515; ABl 2013-09-06). In
 Kraft seit 1. Januar 2014.
-2
+11 Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In
+Kraft seit 1. August 2016.
+12 Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In
+Kraft seit 1. August 2016.
+3
 
-1. 1. 14 - 83
-
-9
+10
