@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Harmonisierung amtlicher Register"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/131336/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/131341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Harmonisierung amtlicher Register (RegV)
-vom 12.03.2008 (Stand 01.02.2016)
+vom 12.03.2008 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 bis 4, 6, 14 und 15 des Gesetzes vom 28. November 2006
@@ -369,8 +369,7 @@ h*
 im Aufgabenbereich der Polizei- und Militärdirektion:
 1. * die Kantonspolizei für die Erfüllung ihrer gesetzlichen Aufgaben nach
 Artikel 1 Absatz 1 des Polizeigesetzes vom 8. Juni 1997 (PolG) 1),
-2. * das Amt für Freiheitsentzug und Betreuung zwecks Erfüllung seiner
-Strafvollzugsaufgaben,
+2. * das Amt für Justizvollzug zwecks Erfüllung seiner Strafvollzugsaufgaben,
 3. * das Amt für Migration und Personenstand für die Ausstellung von
 Ausweisen und für die Wahrnehmung seiner Aufgaben im Bereich
 des Zivilstandswesens und des Migrationsdienstes,
@@ -2124,6 +2123,35 @@ BAG-Fundstelle
 
 152.051
 
+Beschluss
+08.06.2016
+
+Inkrafttreten
+01.08.2016
+
+08.06.2016
+
+01.08.2016
+
+Element
+Art. 14 Abs. 1, e,
+2.
+Anhang 1
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-042
+
+Inhalt geändert
+
+16-042
+
+152.051
+
+26
+
 Änderungstabelle - nach Artikel
 Element
 Erlass
@@ -2341,7 +2369,7 @@ eingefügt
 
 16-001
 
-152.051
+27
 Element
 Art. 14 Abs. 1, c,
 6.
@@ -2368,6 +2396,8 @@ Art. 14 Abs. 1, e,
 Art. 14 Abs. 1, e,
 2.
 Art. 14 Abs. 1, e,
+2.
+Art. 14 Abs. 1, e,
 3.
 Art. 14 Abs. 1, e,
 4.
@@ -2387,10 +2417,8 @@ Art. 14 Abs. 1, h,
 1.
 Art. 14 Abs. 1, h,
 2.
-Art. 14 Abs. 1, i
-Art. 14 Abs. 1, k
 
-26
+152.051
 Beschluss
 09.12.2015
 
@@ -2491,6 +2519,14 @@ eingefügt
 
 16-001
 
+08.06.2016
+
+01.08.2016
+
+geändert
+
+16-042
+
 09.12.2015
 
 01.02.2016
@@ -2571,20 +2607,10 @@ eingefügt
 
 16-001
 
-09.12.2015
-26.10.2011
-
-01.02.2016
-01.01.2012
-
-aufgehoben
-eingefügt
-
-16-001
-11-120
-
-27
+152.051
 Element
+Art. 14 Abs. 1, i
+Art. 14 Abs. 1, k
 Art. 14 Abs. 1, k
 Art. 14 Abs. 1, k
 Art. 14 Abs. 1, l
@@ -2628,11 +2654,11 @@ Art. 17 Abs. 2
 Art. 17 Abs. 2, a
 Art. 17 Abs. 2, b
 Art. 18
-Art. 18 Abs. 1
-Art. 18 Abs. 1
 
-152.051
+28
 Beschluss
+09.12.2015
+26.10.2011
 26.10.2011
 09.12.2015
 26.10.2011
@@ -2675,11 +2701,11 @@ Beschluss
 09.12.2015
 09.12.2015
 09.12.2015
-09.12.2015
-26.10.2011
 09.12.2015
 
 Inkrafttreten
+01.02.2016
+01.01.2012
 01.01.2012
 01.02.2016
 01.01.2012
@@ -2722,11 +2748,11 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.02.2016
-01.02.2016
-01.01.2012
 01.02.2016
 
 Änderung
+aufgehoben
+eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -2770,10 +2796,10 @@ geändert
 aufgehoben
 aufgehoben
 Titel geändert
-geändert
-geändert
 
 BAG-Fundstelle
+16-001
+11-120
 11-129
 16-001
 11-120
@@ -2817,11 +2843,11 @@ BAG-Fundstelle
 16-001
 16-001
 16-001
-11-120
-16-001
 
-152.051
+29
 Element
+Art. 18 Abs. 1
+Art. 18 Abs. 1
 Art. 18 Abs. 1, a
 Art. 18 Abs. 1, b
 Art. 18 Abs. 1, c
@@ -2865,11 +2891,11 @@ Art. 20 Abs. 1, a
 Art. 20 Abs. 1, b
 Art. 20 Abs. 2
 Art. 20 Abs. 2, a
-Art. 20 Abs. 2, b
-Art. 20 Abs. 2, c
 
-28
+152.051
 Beschluss
+26.10.2011
+09.12.2015
 01.07.2009
 09.12.2015
 09.12.2015
@@ -2913,10 +2939,10 @@ Beschluss
 09.12.2015
 09.12.2015
 09.12.2015
-09.12.2015
-09.12.2015
 
 Inkrafttreten
+01.01.2012
+01.02.2016
 01.10.2009
 01.02.2016
 01.02.2016
@@ -2960,10 +2986,10 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.02.2016
-01.02.2016
-01.02.2016
 
 Änderung
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3006,11 +3032,11 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 BAG-Fundstelle
+11-120
+16-001
 09-81
 16-001
 16-001
@@ -3054,14 +3080,14 @@ BAG-Fundstelle
 16-001
 16-001
 16-001
-16-001
-16-001
-
-29
 
 152.051
 
+30
+
 Element
+Art. 20 Abs. 2, b
+Art. 20 Abs. 2, c
 Art. 20 Abs. 3
 Art. 20 Abs. 4
 Art. 20 Abs. 5
@@ -3117,6 +3143,8 @@ Beschluss
 09.12.2015
 09.12.2015
 09.12.2015
+09.12.2015
+09.12.2015
 24.10.2012
 09.12.2015
 09.12.2015
@@ -3157,6 +3185,8 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.02.2016
+01.02.2016
+01.02.2016
 01.01.2013
 01.02.2016
 01.02.2016
@@ -3181,22 +3211,24 @@ Inkrafttreten
 01.01.2015
 01.02.2016
 
+Anhang 1
 Anhang 2
 Anhang 2
-Anhang 3
 Anhang 3
 
+08.06.2016
 01.07.2009
 24.10.2012
 29.10.2014
-09.12.2015
 
+01.08.2016
 01.10.2009
 01.01.2013
 01.01.2015
-01.02.2016
 
 Änderung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3239,8 +3271,7 @@ geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Name und Inhalt
-geändert
+Inhalt geändert
 
 BAG-Fundstelle
 16-001
@@ -3258,6 +3289,8 @@ BAG-Fundstelle
 16-001
 16-001
 16-001
+16-001
+16-001
 12-96
 16-001
 16-001
@@ -3281,9 +3314,27 @@ BAG-Fundstelle
 10-60
 14-99
 16-001
+16-042
 09-81
 12-96
 14-99
+
+31
+Element
+Anhang 3
+
+152.051
+Beschluss
+09.12.2015
+
+Inkrafttreten
+01.02.2016
+
+Änderung
+Name und Inhalt
+geändert
+
+BAG-Fundstelle
 16-001
 
 Amt für Informatik und Organisation sowie Steuerverwaltung, Gemeindesupport
@@ -3929,7 +3980,7 @@ Bernische Krebsliga, Brustscreening
 Amt für Landwirtschaft und Natur
 
 Person
-Amt für Freiheitsentzug und Betreuung
+Amt für Justizvollzug
 
 1.
 Zivil- und Strafgerichte
@@ -3945,7 +3996,7 @@ Generalsekretariat der ERZ
 
 Anhang 1 zu Artikel 2 Absatz 1 bis 3, Artikel 4 Absatz 5, Artikel 6 Absatz 1, Artikel 7 Absatz 2 und Artikel 14 Absatz 1
 
-(Stand 01.02.2016)
+(Stand 01.08.2016)
 
 GERES-Berechtigungen
 
@@ -5075,7 +5126,7 @@ L
 
 20
 
-Amt für Freiheitsentzug und Betreuung
+Amt für Justizvollzug
 
 L
 
@@ -5608,7 +5659,7 @@ Amt für Zentrale Dienste der ERZ
 Generalsekretariat der ERZ
 Regierungsstatthalterämter
 Zivil- und Strafgerichte
-Amt für Freiheitsentzug und Betreuung
+Amt für Justizvollzug
 Amt für Landwirtschaft und Natur
 Bernische Krebsliga, Brustscreening
 
@@ -5831,7 +5882,7 @@ Regierungsstatthalterämter
 
 Zivil- und Strafgerichte
 
-Amt für Freiheitsentzug und Betreuung
+Amt für Justizvollzug
 
 Amt für Landwirtschaft und Natur
 
@@ -5963,7 +6014,7 @@ Behörden:
 26. Generalsekretariat der ERZ
 27. Regierungsstatthalterämter
 28. Zivil- und Strafgerichte
-29. Amt für Freiheitsentzug und Betreuung
+29. Amt für Justizvollzug
 30. Amt für Landwirtschaft und Natur
 31. Bernische Krebsliga, Brustscreening
 
