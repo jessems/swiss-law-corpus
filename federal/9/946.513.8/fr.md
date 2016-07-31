@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20160101-fr-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20160801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères et la
 surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er janvier 2016)
+du 19 mai 2010 (Etat le 1er août 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995
@@ -267,17 +267,16 @@ les ouvrages soumis à la loi du 20 juin 1933 sur le contrôle des métaux
 précieux26 qui ne sont pas conformes aux prescriptions concernant les
 titres et à celles concernant la désignation, le marquage et la composition matérielle énumérées aux art. 1 à 3 et 5 à 21 de ladite loi,
 5.27 les appareils suivants qui ne respectent pas les prescriptions techniques
-prévues aux art. 7, 10 et 11 et aux appendices 2.1, 2.2, 2.5 à 2.7, 2.9 et
+prévues aux art. 7, 10 et 11 et aux appendices 2.1, 2.2, 2.5, 2.7, 2.9 et
 3.9 de l’ordonnance du 7 décembre 1998 sur l’énergie28:
-– les chauffe-eau, les réservoirs d’eau chaude et les accumulateurs
-de chaleur
+– les réservoirs d’eau chaude et les accumulateurs de chaleur ayant
+une contenance ≤ 500 litres
 – les réfrigérateurs et les congélateurs alimentés par le secteur et les
 combinaisons de tels appareils
 – les sèche-linge à tambour alimentés par le secteur
-– les machines lavantes-séchantes domestiques combinées alimentées par le secteur
 – les fours alimentés par le secteur
 – les décodeurs complexes alimentés par le secteur (set-top-box)
-– les machines à café domestiques alimentées par le secteur.
+– les machines à café domestiques alimentées par le secteur,
 6.29 les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur
 la déclaration concernant le bois et les produits en bois30 qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2
 à 4 de ladite ordonnance,
@@ -291,6 +290,8 @@ ordonnance,
 pour lesquels le Département fédéral de justice et police a édicté des
 prescriptions selon l’art. 33 de l’ordonnance du 15 février 2006 sur les
 instruments de mesure36, notamment les compteurs pour la mesure de
+l’énergie réactive, la mesure de la puissance ou l’établissement de la
+courbe de charge,
 26
 27
 28
@@ -304,8 +305,8 @@ instruments de mesure36, notamment les compteurs pour la mesure de
 36
 
 RS 941.31
-Nouvelle teneur selon le ch. III de l’O du 25 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2193).
+Nouvelle teneur selon le ch. III 2 de l’O du 22 juin 2016, en vigueur depuis le
+1er août 2016 (RO 2016 2479).
 RS 730.01
 Introduit par l’art. 10 de l’O du 4 juin 2010 sur la déclaration concernant le bois et les
 produits en bois, en vigueur depuis le 1er oct. 2010 (RO 2010 2873).
@@ -326,8 +327,6 @@ RS 941.210
 
 Commerce extérieur
 
-l’énergie réactive, la mesure de la puissance ou l’établissement de la
-courbe de charge,
 10.37les granulés et les briquettes de bois à l’état naturel dans la mesure où
 ils ne remplissent pas les exigences au sens de l’annexe 5, ch. 32 OPair.
 Art. 3
@@ -399,6 +398,9 @@ d.
 les indications concernant les dispositions du droit suisse qui ne sont pas
 respectées;
 
+e.
+
+la preuve que la denrée alimentaire est conforme aux prescriptions techniques de l’UE et, lorsque le droit de l’UE n’est pas harmonisé ou ne fait
 Introduit par le ch. III de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015
 (RO 2015 4171).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
@@ -410,12 +412,8 @@ des prescriptions étrangères
 
 946.513.8
 
-e.
-
-la preuve que la denrée alimentaire est conforme aux prescriptions techniques de l’UE et, lorsque le droit de l’UE n’est pas harmonisé ou ne fait
 l’objet que d’une harmonisation incomplète, la preuve qu’elle est conforme
 aux prescriptions techniques d’un Etat membre de l’UE ou de l’EEE;
-
 f.
 
 les documents ou les explications établissant de manière crédible que la denrée alimentaire est légalement sur le marché du pays aux prescriptions duquel il est fait référence; le requérant selon l’al. 1, let. d, doit établir de manière crédible que la denrée alimentaire correspondante est légalement sur le
@@ -459,24 +457,26 @@ spécifique incluse, que si, à défaut, la denrée alimentaire mettrait en dang
 
 3 Sont réservées:
 
+a.
+
 39
 
-La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-7
-
-946.513.8
-
-Commerce extérieur
-
-a.
+40
 
 les dispositions concernant la mise en avant de la provenance suisse selon la
 loi du 28 août 1992 sur la protection des marques40;
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+RS 232.11
+
+7
+
+946.513.8
 b.
+
+Commerce extérieur
 
 les dispositions concernant la protection des appellations d’origine et des indications géographiques des produits agricoles et des produits agricoles
 transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP41.
@@ -534,7 +534,6 @@ Effets de la décision de portée générale
 La décision de portée générale s’applique aux denrées alimentaires similaires:
 a.
 
-40
 41
 42
 
@@ -543,21 +542,20 @@ a.
 provenant d’un Etat membre de l’UE ou de l’EEE, si ces denrées:
 1. correspondent à la description de la denrée alimentaire figurant dans la
 décision de portée générale,
-RS 232.11
+2. satisfont aux prescriptions techniques qui font l’objet de la décision de
+portée générale, et
+
 RS 910.12
 RS 172.021
 
 O sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
-2.
 3.
 b.
 
 946.513.8
 
-satisfont aux prescriptions techniques qui font l’objet de la décision de
-portée générale, et
 sont légalement sur le marché de l’Etat membre de l’UE ou de l’EEE
 auquel les prescriptions se réfèrent;
 
