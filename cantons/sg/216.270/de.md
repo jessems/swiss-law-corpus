@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.270"
 title: "Reglement über den Diplom-Studiengang für Lehrpersonen für berufskundlichen Unterricht an Berufsfachschulen und für Lehrpersonen für Unterricht an höheren Fachschulen"
 lang: "de"
-version: "2013-08-12"
-source: "https://www.lexfind.ch/tolv/84781/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/84783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17188"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Reglement
 über den Diplom-Studiengang für Lehrpersonen für
 berufskundlichen Unterricht an Berufsfachschulen und für
 Lehrpersonen für Unterricht an höheren Fachschulen
-vom 19. September 2013 (Stand 12. August 2013)
+vom 19. September 2013 (Stand 1. August 2016)
 
 Der Rat der Pädagogischen Hochschule St.Gallen
 erlässt
@@ -134,16 +134,18 @@ Art. 7
 Zulassung
 
 Die Zulassung zum Diplom-Studiengang setzt voraus:
-a) einen Tertiärabschluss im zu unterrichtenden Fachbereich;
-b) den Nachweis einer Vorbildung in Didaktik und Methodik von mindestens
-600 Lernstunden;
-c) eine Empfehlung der Schulleitung der Berufsfachschule oder höheren Fachschule bezüglich Eignung als Lehrperson für berufskundlichen Unterricht an
-Berufsfachschulen und als Lehrperson für Unterricht an höheren Fachschulen;
-d) eine Unterrichtstätigkeit in einer Berufsfachschule oder höheren Fachschule
-während min-destens zwei Schuljahren mit durchschnittlich 4 Lektionen pro
-Woche;
-e) eine von der Schulleitung bestätigte Unterrichtstätigkeit von mindestens vier
-Wochenlektionen auf der Zielstufe während der ganzen Dauer des Diplom-Studiengangs.
+a)* einen Tertiärabschluss5 im zu unterrichtenden Fachbereich;
+b)* …
+c)* eine Empfehlung der Schulleitung der Berufsfachschule oder höheren Fachschule bezüglich Eignung als Lehrperson für berufskundlichen Unterricht an
+Berufsfachschulen oder als Lehrperson für Unterricht an höheren Fachschulen;
+d)* eine Unterrichtstätigkeit in einer Berufsfachschule oder höheren Fachschule
+während mindestens einem Schuljahr mit durchschnittlich 4 Lektionen pro
+Woche oder mindestens 120 Lektionen pro Schuljahr;
+e)* eine von der Schulleitung bestätigte Unterrichtstätigkeit von mindestens vier
+Wochenlektionen bzw. mindestens 120 Jahreslektionen auf der Zielstufe während der ganzen Dauer des Diplom-Studiengangs;
+f)* für Lehrpersonen für die schulische Grundbildung: betriebliche Erfahrung in
+einem Beruf des Unterrichtsbereiches bzw. im Lehrgebiet von mindestens 6
+Monaten.
 1
 
 Auf Gesuch kann die Prorektorin oder der Prorektor eine Aufnahme in den Diplom-Studiengang sur dossier bewilligen, wenn die Bewerberin oder der Bewerber
@@ -158,17 +160,23 @@ Die Anmeldung für den Diplom-Studiengang ist an die Pädagogische Hochschule
 St.Gallen (PHSG) zu richten.
 1
 
-Die Anmeldung erfolgt mit dem ordentlichen Anmeldeformular und folgenden
-Unterlagen:
+Mit der Anmeldung sind folgende Unterlagen einzureichen:*
 a) tabellarischer Lebenslauf;
 b) Kopien aller Abschlüsse (Zeugnisse, Diplome, Zertifikate);
-c) durch die Schulleitung der Berufsfachschule oder der höheren Fachschule ausgefülltes Mentoratsformular;
-d) Nachweis der Erfüllung der in Art. 7 Abs. 1 Bst. a bis e definierten Zulassungsbedingungen.
+c)* …
 2
+
+5
+
+Tertiärabschluss für Lehrpersonen an einer Berufsfachschule: Eidgenössische Berufsprüfung;
+eidgenössische höhere Fachprüfung, höhere Fachschule, Fachhochschule oder Universität.
+Tertiärabschluss für Lehrpersonen einer höheren Fachschule: Eidgenössische höhere Fachschule, Fachhochschule oder Universität.
 
 3
 
 216.270
+d)* Nachweis der Erfüllung der in Art. 7 Abs. 1 Bst. a bis e (Berufsfachschule) bzw.
+Art. 7 Abs. 1 Bst. a bis d (höhere Fachschule) definierten Zulassungsbedingungen.
 Art. 9
 1
 
@@ -213,6 +221,10 @@ a) das Studium mit Auflagen verbinden;
 b) die Studentin oder den Studenten von der Ausbildung ausschliessen.
 1
 
+4
+
+216.270
+
 IV. Aufbau des Diplom-Studiengangs
 Art. 12
 
@@ -226,18 +238,15 @@ ECTS) verrechnet.
 
 Es werden 60 ECTS-Punkte wie folgt vergeben:
 a) 45 ECTS-Punkte für die Module;
+b) 15 ECTS-Punkte für die Diplomarbeit, die Diplomprüfung und die Diplomlektion.
 2
 
-4
-
-216.270
-b) 15 ECTS-Punkte für die Diplomarbeit, die Diplomprüfung und die Diplomlektion.
 Art. 13
 
 Inhalt
 
 Der Diplom-Studiengang setzt die Rahmenlehrpläne des Staatssekretariats für
-Bildung, Forschung und Innovation (SBFI)5auf Hochschulstufe um.
+Bildung, Forschung und Innovation (SBFI)6 auf Hochschulstufe um.*
 1
 
 Er setzt sich zusammen aus:
@@ -274,17 +283,16 @@ b) der angenommenen Diplomarbeit;
 c) der bestandenen Diplomprüfung.
 1
 
-Wer den Studienabschluss bestanden hat, erhält ein eidgenössisch anerkanntes
-Lehrdiplom.
-2
+6
 
-5
-
-Rahmenlehrpläne für Berufsbildungsverantwortliche des SBFI vom 1. Februar 2011 (RLP).
+Rahmenlehrpläne für Berufsbildungsverantwortliche des SBFI vom 1. Januar 2015 (RLP).
 
 5
 
 216.270
+Wer den Studienabschluss bestanden hat, erhält ein eidgenössisch anerkanntes
+Lehrdiplom.
+2
 
 V. Prüfungsbestimmungen
 
@@ -298,7 +306,7 @@ Art. 16
 
 Leistungsbeurteilung
 
-Die Leistungsbeurteilung erfolgt mit den Prädikaten «bestanden» oder «nicht bestanden» beziehungsweise «angenommen» oder «nicht angenommen».
+Die Leistungsbeurteilung erfolgt mit den Prädikaten «bestanden» oder «nicht bestanden».*
 1
 
 Art. 17
@@ -306,8 +314,7 @@ Art. 17
 Unredlichkeit
 
 Wird unerlaubte Hilfe in Anspruch genommen oder macht sich eine Person einer
-anderen Unredlichkeit schuldig, wird der Kompetenznachweis, die Diplomprüfung
-oder die Diplomlektion als «nicht bestanden» und die Diplomarbeit mit «nicht angenommen» bewertet.
+anderen Unredlichkeit schuldig, wird der Kompetenznachweis, die Diplomprüfung, die Diplomlektion oder die Diplomarbeit als «nicht bestanden» bewertet.*
 1
 
 Bei Unredlichkeit können Personen von Kompetenznachweisen, der Diplomarbeit, der Diplomprüfung oder der Diplomlektion ausgeschlossen werden.
@@ -317,8 +324,21 @@ Art. 18
 
 Plagiierte Arbeiten
 
-Plagiierte Arbeiten werden ohne Möglichkeit zur Nachbesserung als «nicht angenommen» bewertet.
+Plagiierte Arbeiten werden ohne Möglichkeit zur Nachbesserung als «nicht bestanden» bewertet.*
 1
+
+Art. 18a*
+
+Verdacht auf Ghostwriting
+
+Besteht der Verdacht, dass die oder der Studierende sich beim Verfassen eines
+Kompetenznachweises oder der Diplomarbeit eines Ghostwriters bedient hat,
+kann die Studiengangsleitung die Studierende oder den Studierenden ohne Möglichkeit zur Vorbereitung zur mündlichen Verteidigung des Kompetenznachweises
+oder der Diplomarbeit auffordern.
+1
+
+Bestätigt sich der Verdacht, kann die Prorektorin oder der Prorektor die Studierende oder den Studierenden von der Ausbildung ausschliessen.
+2
 
 Art. 19
 
@@ -329,6 +349,9 @@ Diplomprüfung oder der Diplomlektion hat, wer nachweist, dass sie oder er einen
 Kompetenznachweis, die Diplomarbeit, die Diplomprüfung oder die Diplomlektion unverschuldet nicht oder verspätet angetreten oder nicht abgeschlossen hat.
 1
 
+6
+
+216.270
 Der Verhinderungsgrund ist der Studiengangsleitung unverzüglich nach Bekanntwerden mitzuteilen und entsprechend zu belegen. Bei der Geltendmachung
 von gesundheitlichen Gründen ist ein Arztzeugnis einzureichen.
 2
@@ -337,8 +360,8 @@ Art. 20
 
 Unentschuldigtes Fernbleiben und Nichteinhalten von Terminen
 
-Unentschuldigtes Fernbleiben sowie nicht fristgerechtes Einreichen haben die
-Prädikate «nicht bestanden» beziehungsweise «nicht angenommen» zur Folge.
+Unentschuldigtes Fernbleiben sowie nicht fristgerechtes Einreichen haben das
+Prädikat «nicht bestanden» zur Folge.*
 1
 
 Art. 21
@@ -348,10 +371,6 @@ Erwahrung der Prüfungsergebnisse
 Die Prorektorin oder der Prorektor und die Studiengangsleitung erwahren die
 Prüfungsergebnisse.
 1
-
-6
-
-216.270
 
 2. Modulabschluss
 Art. 22
@@ -389,11 +408,15 @@ Art. 25
 
 Bestehen und Überarbeitung
 
-Die Diplomarbeit wird mit «angenommen» oder «nicht angenommen» bewertet.
+Die Diplomarbeit wird mit «bestanden» oder «nicht bestanden» bewertet.*
 
-Eine nicht angenommene Diplomarbeit wird einmal zur Nachbesserung zurückgewiesen. Sie kann innerhalb eines Jahres überarbeitet oder zu einem neuen
-Thema nochmals verfasst werden.
+Eine nicht bestandene Diplomarbeit wird einmal zur Nachbesserung zurückgewiesen. Sie kann nach Vorgabe der Expertin oder des Experten innerhalb eines
+Jahres überarbeitet oder zu einem neuen Thema nochmals verfasst werden.*
 2
+
+7
+
+216.270
 
 4. Diplomprüfung
 Art. 26
@@ -402,7 +425,7 @@ Art. 26
 
 Zulassung
 
-Zur Diplomprüfung wird zugelassen, wer eine angenommene Diplomarbeit vorweisen kann.
+Zur Diplomprüfung wird zugelassen, wer eine bestandene Diplomarbeit vorweisen kann.*
 1
 
 Art. 27
@@ -421,10 +444,6 @@ Bestehen und Wiederholung
 Die Diplomprüfung wird mit «bestanden» oder «nicht bestanden» bewertet. Die
 Diplomprüfung kann innerhalb eines Jahres einmal wiederholt werden.
 1
-
-7
-
-216.270
 
 5. Diplomlektion
 Art. 29
@@ -471,29 +490,226 @@ besuchen, der im Studienjahr 2013/2014 oder später begonnen hat.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 7, Abs. 1, a)
+Art. 7, Abs. 1, b)
+Art. 7, Abs. 1, c)
+Art. 7, Abs. 1, d)
+Art. 7, Abs. 1, e)
+Art. 7, Abs. 1, f)
+Art. 8, Abs. 2
+Art. 8, Abs. 2, c)
+Art. 8, Abs. 2, d)
+Art. 13, Abs. 1
+Art. 16, Abs. 1
+Art. 17, Abs. 1
+Art. 18, Abs. 1
+Art. 18a
+Art. 20, Abs. 1
+Art. 25, Abs. 1
+Art. 25, Abs. 2
+Art. 26, Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2013-014
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 19.09.2013
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+
+Vollzugsbeginn
 12.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2013-014
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 19.09.2013
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+
+Vollzugsbeginn
 12.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2013-014
+Art. 7, Abs. 1, a)
+Art. 7, Abs. 1, b)
+Art. 7, Abs. 1, c)
+Art. 7, Abs. 1, d)
+Art. 7, Abs. 1, e)
+Art. 7, Abs. 1, f)
+Art. 8, Abs. 2
+Art. 8, Abs. 2, c)
+Art. 8, Abs. 2, d)
+Art. 13, Abs. 1
+Art. 16, Abs. 1
+Art. 17, Abs. 1
+Art. 18, Abs. 1
+Art. 18a
 
 9
+
+216.270
+Erlassdatum
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+
+10
+
+Vollzugsbeginn
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+
+Bestimmung
+Art. 20, Abs. 1
+Art. 25, Abs. 1
+Art. 25, Abs. 2
+Art. 26, Abs. 1
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2017-015
+2017-015
+2017-015
+2017-015
