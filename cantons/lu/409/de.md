@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2015-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/2755/show_as_json"
+version: "2016-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/2866/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Sonderschulung
 
-vom 11.12.2007 (Stand 01.08.2015)
+vom 11.12.2007 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -128,7 +128,7 @@ beschliesst:
 
 ###### § 16 Sonderschulen für Lernende mit geistiger Behinderung
 
-<sup>1</sup> Zur Schulung von Lernenden mit einer geistigen Behinderung bestehen die heilpädagogischen Tagesschulen Luzern-Emmen, Sursee und Willisau sowie die heilpädagogischen Zentren Hohenrain und Schüpfheim. \*
+<sup>1</sup> Zur Schulung von Lernenden mit einer geistigen Behinderung bestehen die heilpädagogischen Tagesschulen Luzern, Sursee und Willisau sowie die heilpädagogischen Zentren Hohenrain und Schüpfheim. \*
 
 <sup>2</sup> Die Lernenden werden den Sonderschulen gemäss den vom Regierungsrat festgelegten Schulkreisen zugeteilt.
 
@@ -265,9 +265,9 @@ beschliesst:
 
 <sup>1</sup> Die Kosten der Sonderschulung und der präventiven Massnahmen werden je zur Hälfte vom Kanton und von der Gesamtheit der Gemeinden gemäss ihren Einwohnerzahlen getragen. Berechnungsgrundlage ist die mittlere Wohnbevölkerung nach der kantonalen Bevölkerungsstatistik.
 
-###### § 30 Pauschale pro Schultag bei separativer Sonderschulung \*
+###### § 30 Pauschale pro Kalendertag bei separativer Sonderschulung \*
 
-<sup>1</sup> Kanton und Gemeinden entrichten bei separativer Sonderschulung je Schultag eine Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten. \*
+<sup>1</sup> Kanton und Gemeinden entrichten bei separativer Sonderschulung je Kalendertag eine Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten. \*
 
 <sup>2</sup> Die Dienststelle Volksschulbildung passt diese Pauschale in den Leistungsvereinbarungen mit den Sonderschulinstitutionen im Rahmen der Vorgaben des Leistungsauftrags und unter Berücksichtigung der Betriebskostenrechnung jährlich an.
 
@@ -330,6 +330,7 @@ G 2007 506
 | § 15 Abs. 1 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 15 Abs. 2 | 07.09.2012 | 01.01.2013 | geändert | G 2012 231 |
 | § 16 Abs. 1 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
+| § 16 Abs. 1 | 04.12.2012 | 01.08.2016 | geändert | G 2012 384 |
 | § 18 Abs. 1 | 07.09.2012 | 01.11.2012 | aufgehoben | G 2012 231 |
 | § 18 Abs. 2 | 02.09.2014 | 01.08.2015 | geändert | G 2014 345 |
 | § 18 Abs. 3 | 02.09.2014 | 01.08.2015 | aufgehoben | G 2014 345 |
@@ -348,7 +349,9 @@ G 2007 506
 | § 25 Abs. 1 | 20.01.2015 | 01.08.2015 | geändert | G 2015 46 |
 | § 29 | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
 | § 30 | 24.05.2011 | 01.08.2011 | Titel geändert | G 2011 166 |
+| § 30 | 24.05.2016 | 01.08.2016 | Titel geändert | G 2016 83 |
 | § 30 Abs. 1 | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
+| § 30 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 30a | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 30a Abs. 3 | 07.09.2012 | 01.08.2013 | geändert | G 2012 231 |
 | § 31 | 27.04.2010 | 01.08.2010 | geändert | G 2010 81 |
@@ -388,6 +391,7 @@ G 2007 506
 | 07.09.2012 | 01.11.2012 | § 30a | geändert | G 2012 231 |
 | 07.09.2012 | 01.08.2013 | § 30a Abs. 3 | geändert | G 2012 231 |
 | 07.09.2012 | 01.11.2012 | § 32 | geändert | G 2012 231 |
+| 04.12.2012 | 01.08.2016 | § 16 Abs. 1 | geändert | G 2012 384 |
 | 02.09.2014 | 01.08.2015 | § 6 | aufgehoben | G 2014 345 |
 | 02.09.2014 | 01.08.2015 | § 14 Abs. 2 | aufgehoben | G 2014 345 |
 | 02.09.2014 | 01.08.2015 | § 18 Abs. 2 | geändert | G 2014 345 |
@@ -395,6 +399,8 @@ G 2007 506
 | 02.09.2014 | 01.08.2015 | § 22 Abs. 1, e. | aufgehoben | G 2014 345 |
 | 02.09.2014 | 01.08.2015 | § 23 Abs. 1 | geändert | G 2014 345 |
 | 20.01.2015 | 01.08.2015 | § 25 Abs. 1 | geändert | G 2015 46 |
+| 24.05.2016 | 01.08.2016 | § 30 | Titel geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 30 Abs. 1 | geändert | G 2016 83 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 896
