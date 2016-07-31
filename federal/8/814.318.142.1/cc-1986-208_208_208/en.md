@@ -4,8 +4,8 @@ sr: "814.318.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20160101-en-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20160801/en/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20160801-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,6 +19,7 @@ of 16 December 1985 (Status as of 15 July 2010)
 
 Please note: this translation does not yet include the amendments of 16.11.2015
 Please note: this translation does not yet include the amendments of 01.01.2016
+Please note: this translation does not yet include the amendments of 01.08.2016
 
 The Swiss Federal Council,
 on the basis of Articles 12, 13, 16 and 39 of the Federal Act of 7 October 19831 on
@@ -66,10 +67,6 @@ a.
 
 buildings and other fixed structures;
 
-b.
-
-terrain modifications;
-
 AS 1986 208
 1
 SR 814.01
@@ -85,6 +82,10 @@ http://whqlibdoc.who.int/hq/2006/WHO_SDE_PHE_OEH_06.02_eng.pdf)
 814.318.142.1
 
 Protection of the Ecological Balance
+
+b.
+
+terrain modifications;
 
 c.
 
@@ -112,9 +113,9 @@ b.
 the costs incurred amount to more than half those of a new installation.
 
 5 Ambient air pollution levels are excessive if one or more of the ambient limit
-
 values specified in Annex 7 is exceeded. If no such limit values are specified for a
 pollutant, ambient air pollution levels shall be considered excessive if:
+
 a.
 
 they endanger human beings, animals, plants or their biological communities
@@ -133,6 +134,7 @@ d.
 they harm soil fertility, vegetation or waters.
 
 6 Placing on the market means the transfer or disposal for the first time, whether or
+
 not for consideration, of equipment or machines for distribution or use in Switzerland. Equivalent to placing on the market is the commissioning, for the first time, of
 equipment or machines at one's own enterprise in cases where placing on the market
 has not previously occurred.4
@@ -153,25 +155,22 @@ comply with the limitation of emissions specified in Annex 1.
 2 Additional or different requirements apply in the case of the following installa-
 
 tions:
-
+a.
 4
 
 2
 
-a.
-
 installations listed in Annex 2: the requirements specified therein;
-
-b.
-
-combustion installations: the requirements specified in Annex 3;
-
 Amended in accordance with No I of the Ordinance of 18 June 2010, in force since
 15 July 2010 (AS 2010 2965).
 
 Air Pollution Control Ordinance
 
+b.
+
 814.318.142.1
+
+combustion installations: the requirements specified in Annex 3;
 
 c.5 construction machines and particle filter systems as specified in Article 19a,
 combustion installations as specified in Article 20 and machinery as specified in Article 20b: the requirements specified in Annex 4.
@@ -261,9 +260,8 @@ the requirements of this Ordinance undergo retrofitting.
 
 accordance with Article 10. If necessary, they shall order operating restrictions or
 the shutdown of the installation for the duration of the retrofitting work.8
-3 Retrofitting need not be carried out if the owner undertakes to shut down the instal-
+3 Retrofitting need not be carried out if the owner undertakes to shut down the installation within the time limit set for retrofitting.
 
-lation within the time limit set for retrofitting.
 Art. 9
 
 Stricter limitation of emissions
@@ -1323,8 +1321,6 @@ The requirements specified in Annex 4 Number 4 apply to machinery from
 
 Transitional provisions relating to the Amendment of
 14 October 201558
-The requirements specified in Annex 4 Number 4 apply to machinery from
-1 January 2011.
 
 55
 56
@@ -3800,14 +3796,13 @@ Nitrogen oxides
 
 Emissions of nitrogen oxides, expressed as nitrogen dioxide, must not exceed the
 limit values specified in the following diagram.
+Diagram:
 
 45
 
 814.318.142.1
 
 Protection of the Ecological Balance
-
-Diagram:
 
 Mass concentration of NOx (expressed as NO2)
 Air preheating [°C]
@@ -3827,19 +3822,6 @@ The provisions of Number 81 apply.
 
 4872 …
 48173 …
-
-72
-73
-
-46
-
-Not yet translated.
-Not yet translated.
-
-Air Pollution Control Ordinance
-
-814.318.142.1
-
 48274 …
 48375 …
 5
@@ -3861,6 +3843,24 @@ When installations are constructed, the minimum distances from residential areas
 required in accordance with the recognised rules of stock rearing shall be observed.
 These include, in particular, the recommendations of the Swiss Federal Research
 Station for Farm Management and Agricultural Engineering.76
+
+72
+73
+74
+75
+76
+
+46
+
+Not yet translated.
+Not yet translated.
+Not yet translated.
+Not yet translated.
+Obtainable from: Forschungsanstalt Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
+
+814.318.142.1
+
+Air Pollution Control Ordinance
 
 513
 
@@ -3884,24 +3884,7 @@ Smoke production
 
 Number 81 does not apply.
 
-74
-75
-76
-77
-
-Not yet translated.
-Not yet translated.
-Obtainable from: Forschungsanstalt Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
-Obtainable from: Institute of Plant, Animal and Agroecosystem Sciences
-Universitätstr.2, , CH-8092 Zürich, Switzerland.
-
-47
-
-814.318.142.1
-
 523
-
-Protection of the Ecological Balance
 
 Organic substances
 
@@ -3934,6 +3917,9 @@ Installations for rendering and for dung drying
 Definition and scope
 
 The provisions of this Number apply to:
+
+77
+
 a.
 
 rendering installations.
@@ -3955,14 +3941,25 @@ e.
 
 installations for dung drying.
 
+Obtainable from: Institute of Plant, Animal and Agroecosystem Sciences
+Universitätstr.2, , CH-8092 Zürich, Switzerland.
+
+47
+
+814.318.142.1
+
 532
+
+Protection of the Ecological Balance
 
 Structural and operational requirements
 
 1 Processing installations and storage facilities where odours may develop shall be
 
 housed in closed rooms.
-2 Strong-smelling exhaust gases shall be captured and fed into an exhaust gas purification system.
+2 Strong-smelling exhaust gases shall be captured and fed into an exhaust gas purifi-
+
+cation system.
 3 Raw and intermediate products shall be stored in sealed containers.
 
 533
@@ -3981,13 +3978,7 @@ Scope
 The provisions of this Number apply to installations in which grass, maize plants
 and similar green fodder, marc, potatoes and sugar beet chips are dried.
 
-48
-
-Air Pollution Control Ordinance
-
 542
-
-814.318.142.1
 
 Dust
 
@@ -4016,17 +4007,24 @@ Organic substances
 
 carbon. In the case of installations with a roasting capacity of more than 100 kg of
 raw product per hour, they must not exceed the following limit values:
+
+48
+
 a.
 
 For installations with a roasting capacity of up to 750 kg/h:
+
+150 mg/m3
 
 b.
 
 For installations with a roasting capacity of more than 750 kg/h: 50 mg/m3
 
-562
+814.318.142.1
 
-150 mg/m3
+Air Pollution Control Ordinance
+
+562
 
 Relation to Number 81
 
@@ -4056,13 +4054,7 @@ installations for impregnation.
 
 and stoving installations.
 
-49
-
-814.318.142.1
-
 612
-
-Protection of the Ecological Balance
 
 Dust
 
@@ -4105,6 +4097,12 @@ to drying and stoving installations in which drying or stoving is carried out at
 
 carbon and at a mass flow of more than 250 g/h they must not exceed the following
 limit values:
+49
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
 a.
 
 For web offset printing installations:
@@ -4136,13 +4134,6 @@ Scope and definitions
 
 waste is incinerated or thermally decomposed. They are not applicable to installations for incinerating waste wood, paper and similar waste (Number 72) or sulphite
 waste liquor from pulp manufacture (Number 73), or to cement kilns (Number 11).
-
-50
-
-Air Pollution Control Ordinance
-
-814.318.142.1
-
 2 Municipal waste means waste from households and other waste of similar compo-
 
 sition. It includes in particular:
@@ -4196,7 +4187,17 @@ Relation to Annex 1
 
 apply irrespective of the mass flows specified therein.
 
+78
+
+50
+
+SR 814.610
+
+Air Pollution Control Ordinance
+
 713
+
+814.318.142.1
 
 Reference value and assessment of emissions
 
@@ -4226,17 +4227,7 @@ liquid waste or waste gases:
 
 operating period of several hours.
 
-78
-
-SR 814.610
-
-51
-
-814.318.142.1
-
 714
-
-Protection of the Ecological Balance
 
 Emission limit values
 
@@ -4314,6 +4305,17 @@ c.
 g.
 h.
 
+79
+
+This norm can be obtained from: Schweiz. Normen-Vereinigung (SNV), Bürglistrasse 29,
+8400 Winterthur; phone +41 (0)52 224 54 54; www.snv.ch
+
+51
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
 2 For installations with a nitrogen oxide content (nitrogen monoxide and nitrogen
 
 dioxide), expressed as nitrogen dioxide, of 1000 mg/m3 or more in the raw gas, the
@@ -4329,10 +4331,6 @@ Monitoring
 
 1 The following shall be continuously measured and recorded:
 
-79
-
-52
-
 a.
 
 the temperature of the flue gases around the burnout zone and in the stack;
@@ -4344,13 +4342,6 @@ the oxygen content of the flue gases after they leave the burnout zone;
 c.
 
 the carbon monoxide content of the flue gases.
-
-This norm can be obtained from: Schweiz. Normen-Vereinigung (SNV), Bürglistrasse 29,
-8400 Winterthur; phone +41 (0)52 224 54 54; www.snv.ch
-
-Air Pollution Control Ordinance
-
-814.318.142.1
 
 2 Operation of the flue gas purification system shall be continuously monitored by
 
@@ -4388,8 +4379,14 @@ before the waste is incinerated.
 
 both highly toxic and persistent, such as polyhalogenated aromatic hydrocarbons.
 
+52
+
+Air Pollution Control Ordinance
+
 72
 721
+
+814.318.142.1
 
 Installations for incineration of waste wood, paper and similar
 waste
@@ -4417,13 +4414,7 @@ produced by the waste listed under letters a and b.
 provisions of Number 71 apply.
 3 The provisions of this Number do not apply to cement kilns (Number 11).
 
-53
-
-814.318.142.1
-
 722
-
-Protection of the Ecological Balance
 
 Reference value
 
@@ -4469,7 +4460,13 @@ Carbon monoxide and nitrogen oxides
 
 sions of nitrogen oxides, expressed as nitrogen dioxide, must not exceed 150 mg/m3.
 
+53
+
+814.318.142.1
+
 727
+
+Protection of the Ecological Balance
 
 Combustion control
 
@@ -4484,20 +4481,15 @@ rated thermal input of less than 350 kW.
 
 73
 731
-1 The
 
 Installations for incineration of sulphite waste liquor from pulp
 manufacture
 Sulphur oxides
 
+1 The
+
 emission limitation requirement specified for sulphur oxides in Annex 1
 Number 6 does not apply.
-
-54
-
-814.318.142.1
-
-Air Pollution Control Ordinance
 
 2 Emissions of sulphur oxides, expressed as sulphur dioxide, must not exceed 4.0 kg
 
@@ -4534,6 +4526,13 @@ Annex 5, the composite limit value specified in Annex 3 Number 82 applies.
 Emission limit values
 
 Emissions must not exceed the following limit values:
+
+54
+
+814.318.142.1
+
+Air Pollution Control Ordinance
+
 Rated thermal input
 over 1 MW
 up to 1 MW up to 10 MW
@@ -4547,8 +4546,8 @@ mg/m3
 – Carbon monoxide (CO)
 mg/m3
 – Nitrogen oxides (NOx), expressed as nitrogen
-dioxide (NO2)1
 mg/m3
+dioxide (NO2)1
 1 At a mass flow of 2500 g/h or more
 
 743
@@ -4579,14 +4578,8 @@ Prohibition on incineration in small installations
 Solid biogenic waste and products of agriculture as specified in Number 741 must
 not be incinerated in installations with a rated thermal input of less than 70 kW.
 
-55
-
-814.318.142.1
-
 8
 81
-
-Protection of the Ecological Balance
 
 Other installations
 Installations in which products are treated by direct contact with
@@ -4622,8 +4615,13 @@ fuels as specified in Annex 5.
 Solids
 
 Particulate emissions must not exceed 50 mg/m3.
+55
+
+814.318.142.1
 
 824
+
+Protection of the Ecological Balance
 
 Nitrogen oxides and carbon monoxide
 
@@ -4653,11 +4651,6 @@ least 80 per cent of the yearly operation time:
 no more than 50 hours per year, the authorities shall specify preventive emission
 limitation requirements in accordance with Article 4; paragraph 1 and Annex 1 do
 not apply.
-56
-
-814.318.142.1
-
-Air Pollution Control Ordinance
 
 825
 
@@ -4682,6 +4675,18 @@ gas oxygen content of 15% (v/v).
 Fuels
 
 Gas turbines shall only operate on fuels as specified in Annex 5.
+
+80
+81
+
+56
+
+Not yet translated.
+Not yet translated.
+
+814.318.142.1
+
+Air Pollution Control Ordinance
 
 833
 
@@ -4719,19 +4724,8 @@ Sulphur oxides
 
 Emissions of sulphur oxides, expressed as sulphur dioxide, must not exceed
 120 mg/m3 at a mass flow of 2.5 kg/h or more.
-80
-81
-
-Not yet translated.
-Not yet translated.
-
-57
-
-814.318.142.1
 
 836
-
-Protection of the Ecological Balance
 
 Nitrogen oxides
 
@@ -4769,8 +4763,14 @@ limitation requirements in accordance with Article 4; Annex 1 and Annex 2 Number
 50 hours per year, the authorities shall specify preventive emission limitation requirements in accordance with Article 4; Annex 1 and Annex 2 Numbers 833, 834
 and 836 do not apply.
 
+57
+
+814.318.142.1
+
 84
 841
+
+Protection of the Ecological Balance
 
 Installations for the production of particle board
 Scope
@@ -4803,12 +4803,6 @@ Organic substances
 2 Emissions of gaseous and vaporous organic substances, measured at a temperature
 
 of 150°C, shall be expressed as total carbon.
-58
-
-Air Pollution Control Ordinance
-
-814.318.142.1
-
 3 These emissions shall be limited as far as is technically and operationally feasible
 
 and economically acceptable, but at least to 350 g per tonne of wood used (absolutely dry).
@@ -4842,9 +4836,14 @@ activated carbon filter or by equivalent measures.
 6 Indoor air must be exhausted so that the operating areas are always kept under
 
 negative pressure.
+58
+
+Air Pollution Control Ordinance
 
 86
 861
+
+814.318.142.1
 
 Crematoria
 Organic substances
@@ -4869,11 +4868,6 @@ Surface treatment installations
 provisions of this Number apply to installations in which the surfaces of
 articles and products made of metal, glass, ceramics, plastics, rubber or other materials are treated with halogenated organic substances which at a pressure of 1013
 mbar have a boiling point below 150°C.
-59
-
-814.318.142.1
-
-Protection of the Ecological Balance
 
 2 Surface treatment installations shall be equipped and operated as follows:
 
@@ -4915,6 +4909,12 @@ Construction sites
 
 from construction sites shall be limited as far as is technically and
 operationally feasible and economically acceptable, particularly by means of limitation of emissions from the machines and equipment used and appropriate operating
+59
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
 procedures. Account shall be taken of the type, size and location of the construction
 site and the duration of construction work. The FOEN shall issue guidelines.
 2 The emission limit values specified in Annex 1 do not apply to construction ma-
@@ -5761,20 +5761,24 @@ a.
 For forced draught burners with single-stage operation and for
 gas burners
 
-7 per cent
-
 b.
 
 For forced draught burners with two-stage operation:
-1. during first-stage operation
-2. during second-stage operation
 
-6 per cent
-8 per cent
+7 per cent
 
 Air Pollution Control Ordinance
 
+1.
+2.
+
 814.318.142.1
+
+during first-stage operation
+during second-stage operation
+
+6 per cent
+8 per cent
 
 2 The authorities may specify less stringent limit values for boilers where the shut-
 
@@ -5816,21 +5820,21 @@ Gm
 =
 
 G1, G2 ... Gn =
-E1, E2 ... En =
-Etot
-
-=
-
-B1, B2 ... Bn =
-
-83
 
 composite limit value based on the oxygen content B1
 emission limit value for the various fuels83
+
+E1, E2 ... En =
+
 energy supplied per hour by the individual fuels
+
+Etot
+
 E1 + E2 + .... En
-reference value (oxygen content on which the emission limit value
-for the first, second and subsequent fuels is based)
+
+83
+
+=
 
 Note: The following shall be taken as the emission limit values for sulphur dioxides:
 a. for “extra light” heating oil:
@@ -5843,6 +5847,11 @@ G = 38 mg/m3, based on a flue gas oxygen content of 3% (v/v).
 814.318.142.1
 
 Protection of the Ecological Balance
+
+B1, B2 ... Bn =
+
+reference value (oxygen content on which the emission limit value
+for the first, second and subsequent fuels is based)
 
 3 To calculate the relevant sulphur emission ratio, the method described in para-
 
