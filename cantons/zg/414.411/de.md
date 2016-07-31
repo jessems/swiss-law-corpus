@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.411"
 title: "Verordnung zum Gesetz über die Pädagogische Hochschule Zug"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/118737/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/118739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21534"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 zum Gesetz über die Pädagogische Hochschule Zug
 (PHV)
-Vom 9. Juli 2013 (Stand 1. August 2013)
+Vom 9. Juli 2013 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung1),
@@ -37,7 +37,7 @@ Leistungsbereich Ausbildung
 1
 Der Leistungsbereich Ausbildung vermittelt die für den Lehrberuf notwendigen pädagogischen, fachlichen, didaktischen und fachdidaktischen Kompetenzen.
 2
-Die Pädagogische Hochschule Zug bietet einen Studiengang für Kindergarten / 1. und 2. Primarklasse sowie für die 1. bis 6. Primarklasse an.
+Die Pädagogische Hochschule Zug bietet einen Studiengang für Kindergarten / 1. bis 3. Primarklasse sowie für die 1. bis 6. Primarklasse an. *
 3
 Die Studiengänge weisen stufenspezifische Schwerpunkte auf und umfassen die Bildungsinhalte, welche für die Lehrtätigkeit am Kindergarten und
 in den Primarklassen erforderlich sind.
@@ -302,6 +302,13 @@ Studienurlaub
 1
 Dienstjahre im Rahmen der Anstellung an der Pädagogischen Hochschule
 Zentralschweiz Teilschule Zug werden für die Gewährung des Studienurlaubs vollumfänglich angerechnet.
+§ 26a *
+
+Studienabschluss Studiengang für Kindergarten / 1. und 2.
+Primarklasse
+1
+Studierende, die den Studiengang für Kindergarten / 1. und 2. Primarklasse
+absolvieren, können diesen bis drei Jahre nach dem regulären Abschlusszeitpunkt gemäss bisherigem Recht abschliessen. Über Ausnahmen entscheidet die Hochschulleitung.
 § 27
 Inkrafttreten
 1
@@ -314,37 +321,57 @@ Diese Verordnung tritt am 1. August 2013 in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 09.07.2013
+01.03.2016
+01.03.2016
 
 8
 
 Inkrafttreten
 01.08.2013
+01.08.2016
+01.08.2016
 
 Element
 Erlass
+§ 2 Abs. 2
+§ 26a
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2013/039
+GS 2016/009
+GS 2016/009
 
 414.411
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 2 Abs. 2
+§ 26a
 
 Beschluss
 09.07.2013
+01.03.2016
+01.03.2016
 
 Inkrafttreten
 01.08.2013
+01.08.2016
+01.08.2016
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2013/039
+GS 2016/009
+GS 2016/009
 
 9
