@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "425.130"
 title: "Verordnung über die Handelsmittelschule"
 lang: "rm"
-version: "2011-11-08"
-source: "https://www.lexfind.ch/tolv/47188/rm"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/47192/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8865"
 format: "pdf"
 ---
 
 425.130
 
-Ordinaziun davart la scola media commerziala (OSMC)
-dals 08-11-2011 (versiun dals 08-11-2011)
+Ordinaziun davart la scola media commerziala * (OSMC)
+dals 08-11-2011 (versiun dals 01-08-2016)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 19 da la lescha
 davart las scolas medias en il chantun Grischun2),
@@ -24,8 +24,9 @@ Champ d'applicaziun
 1
 Questa ordinaziun regla la promoziun da semester, las cundiziuns per far cun
 success l'attestat federal da qualificaziun da commerzianta/commerziant, furmaziun
-extendida, sco er la maturitad professiunala per las scolas medias commerzialas cun
-maturitad professiunala che vegnan manadas tenor las disposiziuns dal dretg federal.
+extendida, sco er la maturitad professiunala per las scolas medias commerzialas che
+porschan la maturitad professiunala da la direcziun economia e servetschs, tip
+economia, e che vegnan manadas tenor las disposiziuns dal dretg federal. *
 2
 Reglaments da scolas medias privatas che divergeschan da disposiziuns da questa
 ordinaziun basegnan l'approvaziun da la regenza.
@@ -59,39 +60,38 @@ DG 425.050
 Art. 3
 Plan d'instrucziun
 1
-Instruì vegni tenor il plan d'instrucziun ch'è concepì tenor las directivas dal dretg
-federal ed approvà da la regenza.
+Instruì vegni tenor ils plans d'instrucziun ch'èn concepids tenor las directivas dal
+dretg federal ed approvads da la regenza. *
 
 2. Promoziun
 Art. 4
 Roms da promoziun
 1
 Ils roms da promoziun èn:
-1.
-ils roms fundamentals emprima
-lingua
-chantunala (Deutsch,
-rumantsch/Deutsch, italiano), segunda lingua chantunala (tedesco, franzos,
-talian), terza lingua (englais), istorgia ed instrucziun civica, economia
-publica/economia da manaschi/dretg e matematica;
-2.
-il rom d'accent finanzas e contabilitad;
-3.
-ils roms cumplementars geografia e scienzas natiralas sco er ils roms
-d'instrucziun supplementars infurmaziun/communicaziun/administraziun,
-parts praticas integradas, projects interdisciplinars.
+1. * ils roms dal sectur da basa: emprima lingua naziunala (Deutsch, rumantsch /
+Deutsch, italiano); segunda lingua naziunala (tedesco, franzos, talian); terza
+lingua / englais; matematica;
+2. * ils roms dal sectur central: finanzas e contabilitad; economia e dretg;
+3. * ils roms dal sectur cumplementar: istorgia e politica; tecnica ed ambient I
+(geografia); tecnica ed ambient II (scienzas natiralas);
+4. * ils roms d'instrucziun supplementars infurmaziun / communicaziun /
+administraziun; parts praticas integradas (PPI); projects interdisciplinars / rom
+d'integraziun; gimnastica e sport.
 Art. 5
 Promoziun da semester
 1
-La promoziun al proxim semester ha lieu, sche la media betg arrundada da las
-notas dals roms da promoziun cuntanscha almain ina nota da 4,0, sche maximalmain
-3 notas èn insuffizientas e sche la summa da tut las divergenzas da notas da la nota
-4,0 vers engiu na surpassa betg la valur da 2,5.
+La promoziun en il proxim semester ha lieu, sche las notas dals roms da promoziun
+cuntanschan – arrundà sin ina cifra suenter il comma – ina media d'almain 4,0, sche
+la differenza da las notas insuffizientas tar la nota 4,0 na surpassa tut en tut betg la
+valur 2,0 e sch'i n'èn betg vegnidas dadas dapli che trais notas sut 4,0. *
 2
 Tgi che n'ademplescha betg questas premissas, vegn promovì provisoricamain.
 Suenter ina promoziun provisorica ston las cundiziuns da promoziun vegnir
 ademplidas en il proxim attestat. Uschiglio ston vegnir repetids ils ultims dus
 semesters.
+3
+Fin a la terminaziun da la scolaziun èsi pussaivel da repeter maximalmain ina giada
+in onn d'instrucziun. *
 
 3. Certificat da furmaziun scolastica
 Art. 6
@@ -100,17 +100,19 @@ Termin dals examens
 Ils examens en scrit ed a bucca han lieu avant las vacanzas da stad a la fin dal
 3. onn da scolaziun. La matematica vegn terminada 1 onn pli baud.
 2
-Il departament fixescha il termin dals examens.
-Art. 7
-Admissiun
-1
-L'admissiun pretenda per regla la frequentaziun d'ina scola media commerziala en
-il chantun Grischun durant almain ils 2 ultims onns avant la terminaziun da la part
-scolastica da la furmaziun.
+Il departament fixescha il termin dals examens resguardond las prescripziuns da la
+confederaziun. *
 
 2
 
 425.130
+Art. 7
+Admissiun
+1
+L'admissiun pretenda la frequentaziun d'ina scola media commerziala en il chantun
+Grischun per regla durant almain ils 2 ultims onns avant la terminaziun da la part
+scolastica da la furmaziun ed almain ina promoziun provisorica en l'ultim semester
+avant ils examens finals da scola. *
 Art. 8
 Integraziun da las scolas autas spezialisadas
 1
@@ -119,45 +121,40 @@ examens finals.
 Art. 9
 Roms d'examen
 1
-Examinadas en scrit vegnan l'emprima lingua chantunala, la segunda lingua
-chantunala,
-matematica,
-finanzas
-e
-contabilitad,
-infurmaziun/communicaziun/administraziun.
+Examinadas en scrit vegnan l'emprima lingua naziunala, la segunda lingua
+naziunala, la terza lingua / englais, matematica, finanzas e contabilitad, economia e
+dretg sco er infurmaziun / communicaziun / administraziun. La durada dals examens
+sa drizza tenor las disposiziuns dal dretg federal. *
 2
-Examinadas a bucca vegnan l'emprima lingua chantunala, la segunda lingua
-chantunala, la terza lingua, economia publica/economia da manaschi/dretg, istorgia
-ed instrucziun civica.
+Ils examens a bucca duran 15 minutas. Examinadas vegnan l'emprima lingua
+naziunala, la segunda lingua naziunala sco er la terza lingua / englais. *
 3
-Per il rom infurmaziun/communicaziun/administraziun vegnan dadas dieschavel
-notas, per ils ulteriurs roms mesas notas e notas entiras.
+…*
 Art. 10
-Notas dal rom
+Notas dals roms per la maturitad professiunala *
 1
-Las notas dal rom vegnan fixadas en ils roms fundamentals cun effect sin la
-promoziun, en il rom d'accent, en in rom cumplementar ed en il rom
-infurmaziun/communicaziun/administraziun, e quai tenor las suandantas
-disposiziuns:
-1.
-en ils roms, en ils quals ha lieu in examen, mintgamai per la mesadad sin basa
-da las prestaziuns da l'ultim onn da scolaziun e da l'examen;
-2.
-en il rom cumplementar sin basa da las prestaziuns da l'ultim onn da
-scolaziun, durant il qual quel rom è vegnì instruì.
+Las notas dals roms vegnan dadas tenor las suandantas disposiziuns dal dretg
+federal. *
+1. * …
+2. * …
 2
 Diploms da lingua ch'èn renconuschids da l'uffizi federal cumpetent pon furmar ina
-part da la nota dal rom en ils roms correspundents. En quest cas vegn la nota dal rom
-calculada mintgamai per la mesadad da la nota da l'examen per il diplom extern da
-lingua e da la media da las notas dals attestats dals ultims dus semesters.
+part da la nota dal rom en ils roms correspundents. *
+3
+La nota totala per la maturitad professiunala è la media da tut las notas dals roms
+che quintan, arrundada sin ina cifra suenter il comma. *
 Art. 11
-Attestat da notas
+Certificat da notas provisoric *
 1
-L'attestat da notas cuntegna las notas da l'examen final dal rom, las notas d'ulteriurs
-roms sco er la nota per gimnastica e per sport. Ils diploms externs da lingua
-acquistads vegnan menziunads.
+Il certificat da notas provisoric vegn emess da la scola media commerziala suenter
+avair absolvì ils examens finals da scola e cuntegna las notas dals roms per la
+maturitad professiunala sco er las notas da la part scolastica per l'attestat federal da
+qualificaziun, las notas d'ulteriurs roms sco er la nota per gimnastica e per sport. Ils
+diploms externs da lingua acquistads vegnan menziunads. *
 
+3
+
+425.130
 4. Certificat da scolaziun manaschial
 Art. 12
 Praticum
@@ -166,12 +163,7 @@ L'uffizi per la furmaziun media-superiura relascha – suenter avair consultà l
 organisaziuns cumpetentas dal mund da lavur, l'uffizi per la furmaziun professiunala
 sco er las direcziuns da scola – directivas concernent la concepziun dal praticum
 manaschial dad 1 onn.
-
-3
-
-425.130
 2
-
 Las emprendistas ed ils emprendists tschertgan sezs lur plazza da praticum. La
 scola sustegna las emprendistas ed ils emprendists a tschertgar ina plazza da
 praticum.
@@ -181,19 +173,12 @@ persuna d'instrucziun da la scola.
 Art. 13
 Giudicament da las prestaziuns
 1
-Il giudicament da las prestaziuns per il certificat da scolaziun manaschial cumpiglia
-ils suandants quatter secturs:
-1.
-duas situaziuns da lavurar e d'emprender durant il praticum;
-2.
-mintgamai in'unitad da process en il rom da las parts da pratica integradas e
-durant il praticum;
-3.
-parts da l'examen en scrit ch'èn prescrittas centralmain e ch'èn specificas per la
-branscha, che sa basan sin las finamiras da prestaziun davart la furmaziun
-pratica professiunala;
-4.
-in examen a bucca specific per la branscha.
+Las prestaziuns per il certificat da scolaziun manaschial vegnan giuditgadas tenor
+las disposiziuns dal dretg federal. *
+1. * …
+2. * …
+3. * …
+4. * …
 2
 Las prestaziuns en quests quatter secturs vegnan valitadas tenor las disposiziuns da
 la confederaziun.
@@ -204,32 +189,48 @@ Attestat federal da qualificaziun
 1
 Tgi che terminescha cun success la part scolastica e la part manaschiala che vegnan
 valitadas tenor las disposiziuns da la confederaziun e ch'èn necessarias per l'attestat
-federal da qualificaziun survegn l'attestat federal da qualificaziun da
-commerzianta/commerziant, furmaziun extendida.
+federal da qualificaziun ed ademplescha il praticum manaschial d'in onn, survegn
+l'attestat federal da qualificaziun da commerzianta/commerziant, furmaziun
+extendida. *
+2
+En il certificat da notas per l'attestat federal da qualificaziun vegnan marcadas
+correspundentamain las notas che sa basan sin l'instrucziun per la maturitad
+professiunala u sin ils examens finals da la maturitad professiunala. *
+3
+Ils roms supplementars da la scola media commerziala vegnan menziunads en in
+certificat da notas supplementar a l'attestat federal da qualificaziun. *
 Art. 15
-Maturitad professiunala
+Normas da reussida per la maturitad professiunala *
 1
-La maturitad professiunala è reussida, sche la media betg arrundada da las notas
-dals roms senza infurmaziun/communicaziun/administraziun cuntanscha almain ina
-nota da 4,0, sche maximalmain 2 notas dals roms èn insuffizientas e sche la summa
-da tut las divergenzas da notas da la nota 4,0 vers engiu na surpassa betg la valur da
-2,0.
-Art. 16
-Repetiziun d'examens
-1
-Tgi che n'ademplescha betg las cundiziuns per acquistar la maturitad professiunala
-a la fin da la furmaziun scolastica, po far anc ina giada ils examens suenter avair
-repetì la classa finala.
-
+La reussida da l'examen da maturitad professiunala sa drizza tenor las disposiziuns
+dal dretg federal. *
 4
 
 425.130
+Art. 15a *
+Cumissiuns d'examen
+1
+Suenter la terminaziun dals examens finals da scola sa raduna la cumissiun
+scolastica d'examen tenor l'artitgel 26 da l'ordinaziun davart il gimnasi sin invitaziun
+da la direcziun dals examens. Ella examinescha las notas e decida definitivamain
+davart la reussida u la nunreussida dals examens finals da scola per l'attestat federal
+da qualificaziun sco er davart la reussida da la maturitad professiunala.
 2
-
-Tgi che ademplescha las premissas per reussir tar la maturitad professiunala, betg
-però quellas per acquistar l'attestat federal da qualificaziun, po absolver il proxim
-termin ordinari d'examen ina giada in examen cumpensatoric en ils roms
-insuffizients da l'attestat federal da qualificaziun.
+Suenter la terminaziun dals examens finals manaschials sa raduna la cumissiun
+cirquitala d'examen per las professiuns da commerzi. Ella examinescha las notas e
+decida – en il rom da sia regulaziun da cas da dubi – definitivamain davart la
+reussida u la nunreussida dals examens finals manaschials per l'attestat federal da
+qualificaziun sco er davart la surdada da l'attestat federal da qualificaziun.
+3
+Decisiuns da la cumissiun scolastica d'examen sco er da la cumissiun cirquitala
+d'examen per las professiuns da commerzi pon vegnir contestadas entaifer 10 dis tar
+il departament d'educaziun, cultura e protecziun da l'ambient.
+Art. 16
+Repetiziun dals examens *
+1
+Per repeter ils examens valan las disposiziuns dal dretg federal. *
+2
+…*
 Art. 17
 Attestat federal da qualificaziun senza maturitad professiunala
 1
@@ -249,9 +250,13 @@ L'execuziun è chaussa da l'uffizi.
 Art. 19
 Disposiziun transitorica
 1
-Per scolaras e scolars che frequentan l'onn da scola 2011/12 la segunda u la terza
-classa da la scola media commerziala valan las disposiziuns vertentas da l'ordinaziun
-davart la scola media commerziala en il chantun Grischun.
+Per scolaras e scolars che frequentan l'onn da scola 2016/17 la terza classa da la
+scola media commerziala valan las disposiziuns vertentas da l'ordinaziun davart la
+scola media commerziala en il chantun Grischun. *
+
+5
+
+425.130
 Art. 20
 Entrada en vigur, aboliziun dal dretg vertent
 1
@@ -261,46 +266,414 @@ l'ordinaziun davart la scola media commerziala en il chantun Grischun (OSMC) dal
 
 1)
 
-CUL 2003, FUC 3090 e CUL 2004, FUC 2773
+6
 
-5
+CUL 2003, FUC 3090 e CUL 2004, FUC 2773
 
 425.130
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 08-11-2011
-
-6
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
 
 Entrada en vigur
 01-08-2011
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
 
 Element
 relasch
+titel dal relasch
+Art. 1 al. 1
+Art. 3 al. 1
+Art. 4 al. 1, 1.
+Art. 4 al. 1, 2.
+Art. 4 al. 1, 3.
+Art. 4 al. 1, 4.
+Art. 5 al. 1
+Art. 5 al. 3
+Art. 6 al. 2
+Art. 7 al. 1
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 1, 1.
+Art. 10 al. 1, 2.
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 11 al. 1
+Art. 13 al. 1
+Art. 13 al. 1, 1.
+Art. 13 al. 1, 2.
+Art. 13 al. 1, 3.
+Art. 13 al. 1, 4.
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 3
+Art. 15
+Art. 15 al. 1
+Art. 15a
+Art. 16
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 19 al. 1
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada
+integraziun
+midada
+midada
+midada
+midada
+aboliziun
+midada dal titel
+midada
+aboliziun
+aboliziun
+midada
+integraziun
+midada dal titel
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+integraziun
+integraziun
+midada dal titel
+midada
+integraziun
+midada dal titel
+midada
+aboliziun
+midada
 
 Publicaziun en la CUL
--
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+
+7
 
 425.130
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+titel dal relasch
+Art. 1 al. 1
+Art. 3 al. 1
+Art. 4 al. 1, 1.
+Art. 4 al. 1, 2.
+Art. 4 al. 1, 3.
+Art. 4 al. 1, 4.
+Art. 5 al. 1
+Art. 5 al. 3
+Art. 6 al. 2
+Art. 7 al. 1
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 1, 1.
+Art. 10 al. 1, 2.
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 11 al. 1
+Art. 13 al. 1
+Art. 13 al. 1, 1.
+Art. 13 al. 1, 2.
+Art. 13 al. 1, 3.
+Art. 13 al. 1, 4.
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 3
+Art. 15
+Art. 15 al. 1
+Art. 15a
+Art. 16
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 19 al. 1
+
+8
 
 Conclus
 08-11-2011
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
 
 Entrada en vigur
 01-08-2011
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada
+integraziun
+midada
+midada
+midada
+midada
+aboliziun
+midada dal titel
+midada
+aboliziun
+aboliziun
+midada
+integraziun
+midada dal titel
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+integraziun
+integraziun
+midada dal titel
+midada
+integraziun
+midada dal titel
+midada
+aboliziun
+midada
 
 Publicaziun en la CUL
--
-
-7
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
+2016-016
