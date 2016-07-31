@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "1.1101"
 title: "VERFASSUNG des Kantons Uri"
 lang: "de"
-version: "2015-03-11"
-source: "https://www.lexfind.ch/tolv/88531/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/88533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17919"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 1.1101
 VERFASSUNG
 des Kantons Uri
-(vom 28. Oktober 1984 1 ; Stand am 11. März 2015)
+(vom 28. Oktober 1984 1 ; Stand am 1. August 2016)
 
 Im Namen Gottes!
 Das Volk von Uri, das sich in seiner grossen Mehrheit zum christlichen
@@ -470,7 +470,8 @@ Artikel 34 12
 Volksschulen
 a) Schulbesuch
 
-Der Besuch der Volksschule ist unentgeltlich und mit Ausnahme der Kindergartenstufe obligatorisch.
+Der Besuch der Volksschule ist unentgeltlich und, soweit die Gesetzgebung
+nichts anderes bestimmt, obligatorisch.
 Artikel 35
 
 b) Trägerschaft und Aufsicht
@@ -504,8 +505,8 @@ solchen beteiligen.
 ___________
 12
 
-Fassung gemäss VA vom 2. März 1997, in Kraft gesetzt auf den 1. August 1998
-(AB vom 24. Januar 1997).
+Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. August 2016
+(AB vom 13. April 2012).
 13
 Fassung gemäss VA vom 2. März 1997, in Kraft gesetzt auf den 1. August 1998
 (AB vom 24. Januar 1997).
