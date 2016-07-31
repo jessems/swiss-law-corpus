@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.211"
 title: "Verordnung über die Anstellung und Löhne der Lehrpersonen"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/4607/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/4608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1283"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung und Löhne der Lehrpersonen (VALL)
-Vom 13. Oktober 2004 (Stand 1. Februar 2016)
+Vom 13. Oktober 2004 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 4 Abs. 1, 6, 17 Abs. 2, 24 Abs. 2, 26 Abs. 3, 28 Abs. 2,
@@ -125,7 +125,8 @@ Entscheid über die Nichtgewährung von Dienstaltersgeschenken;
 e)
 Übernahme der Gerichts- und Anwaltskosten gemäss § 21 dieser Verordnung;
 f)
-Anordnung einer vertrauensärztlichen Untersuchung.
+Anordnung einer vertrauensärztlichen Untersuchung,
+g) * Entscheid über die Nichtgewährung des Weiterbildungsurlaubs zwecks Intensivweiterbildung.
 1
 
 2. Anstellungsbehörden und Schulleitungen
@@ -392,7 +393,6 @@ den Schulbetrieb wesentlich beeinträchtigen würde.
 
 § 28
 Nebenbeschäftigungen
-1
 Die Bewilligung ist zu erteilen, wenn Vorkehrungen zur Verhinderung möglicher
 Interessenkollisionen getroffen werden und die beanspruchte Arbeitszeit den Schulbetrieb nicht erheblich tangiert, oder die Nebenbeschäftigung der Hauptbeschäftigung dient und im überwiegenden Interesse der Schule liegt.
 2
@@ -407,6 +407,8 @@ Gemeindeebene angestellt sind, hat die Anstellungsbehörde dies mit dem Departem
 Die Einnahmen aus Nebenbeschäftigungen verbleiben den Lehrpersonen. Werden
 dabei die Infrastrukturen der Schule beansprucht, hat die Anstellungsbehörde eine
 allfällige Entschädigung vertraglich zu regeln.
+1
+
 § 29
 Arbeitszeugnis
 1
@@ -935,16 +937,6 @@ Publikation von Änderungen
 1
 Änderungen dieser Verordnung, welche eine Verschlechterung der Stellung der
 Lehrpersonen mit sich bringen, sind vier Monate vor ihrem Inkrafttreten zu publizieren.
-
-1)
-
-18
-
-AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78
-(SAR 453.111)
-
-411.211
-
 § 63
 Publikation und Inkrafttreten
 1
@@ -959,7 +951,12 @@ BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
-19
+1)
+
+18
+
+AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78
+(SAR 453.111)
 
 411.211
 
@@ -1028,8 +1025,6 @@ Beschluss
 11.05.2011
 11.05.2011
 
-20
-
 Inkrafttreten
 01.01.2006
 01.09.2006
@@ -1286,6 +1281,8 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 
+19
+
 411.211
 Beschluss
 11.05.2011
@@ -1348,6 +1345,8 @@ Anhang I
 06.05.2015
 06.05.2015
 02.12.2015
+16.12.2015
+16.12.2015
 
 01.08.2013
 01.08.2013
@@ -1371,6 +1370,8 @@ Anhang I
 01.08.2015
 01.08.2015
 01.02.2016
+01.08.2016
+01.08.2016
 
 § 1 Abs. 2
 § 23 Abs. 1
@@ -1394,6 +1395,10 @@ Anhang I
 § 33a Abs. 3
 § 33b
 § 1a
+§ 3 Abs. 1, lit. g)
+Anhang I
+
+20
 
 Änderung
 eingefügt
@@ -1430,6 +1435,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2011/3-30
@@ -1465,8 +1472,8 @@ AGS 2015/3-13
 AGS 2015/3-13
 AGS 2015/3-13
 AGS 2015/6-30
-
-21
+AGS 2016/3-16
+AGS 2016/3-15
 
 411.211
 
@@ -1477,6 +1484,7 @@ Element
 § 1 Abs. 3
 § 1a
 §2
+§ 3 Abs. 1, lit. g)
 §7
 § 9 Abs. 3
 § 12 Abs. 2
@@ -1533,9 +1541,6 @@ Element
 § 37 Abs. 1, lit. c)
 § 37 Abs. 2
 § 38
-§ 38 Abs. 1
-
-22
 
 Beschluss
 11.05.2011
@@ -1543,6 +1548,7 @@ Beschluss
 16.11.2005
 02.12.2015
 11.05.2011
+16.12.2015
 11.05.2011
 05.07.2006
 26.03.2008
@@ -1599,7 +1605,6 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
-11.05.2011
 
 Inkrafttreten
 01.08.2011
@@ -1607,6 +1612,7 @@ Inkrafttreten
 01.01.2006
 01.02.2016
 01.08.2011
+01.08.2016
 01.08.2011
 01.09.2006
 01.08.2008
@@ -1663,7 +1669,6 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
-01.08.2011
 
 Änderung
 geändert
@@ -1671,6 +1676,7 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1686,39 +1692,32 @@ aufgehoben
 geändert
 aufgehoben
 Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
-aufgehoben
-eingefügt
-aufgehoben
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 aufgehoben
+eingefügt
 aufgehoben
 Titel geändert
 geändert
@@ -1726,8 +1725,14 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+aufgehoben
 Titel geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
 
 AGS Fundstelle
 AGS 2011/3-30
@@ -1735,6 +1740,7 @@ AGS 2012/7-11
 AGS 2005 S. 699
 AGS 2015/6-30
 AGS 2011/3-30
+AGS 2016/3-16
 AGS 2011/3-30
 AGS 2006 S. 50
 AGS 2008 S. 112
@@ -1791,10 +1797,12 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
-AGS 2011/3-30
+
+21
 
 411.211
 Element
+§ 38 Abs. 1
 § 38 Abs. 1, lit. a)
 § 38 Abs. 1, lit. b)
 § 38 Abs. 1, lit. c)
@@ -1840,6 +1848,7 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
+11.05.2011
 16.08.2006
 16.08.2006
 16.08.2006
@@ -1861,6 +1870,7 @@ Beschluss
 11.05.2011
 
 Inkrafttreten
+01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1895,14 +1905,20 @@ Inkrafttreten
 
 Anhang I
 Anhang I
+Anhang I
 
 27.06.2012
 17.12.2014
+16.12.2015
 
 01.08.2013
 01.08.2015
+01.08.2016
+
+22
 
 Änderung
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1937,8 +1953,10 @@ Name und Inhalt
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
@@ -1972,12 +1990,11 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2012/7-11
 AGS 2014/6-22
-
-23
+AGS 2016/3-15
 
 411.211
 
-Anhang 1 *) (Stand 1. August 2015)
+Anhang 1 *) (Stand 1. August 2016)
 Pensenplan
 Die Anzahl der zu erteilenden Unterrichtslektionen pro Schulwoche (erteiltes
 Pensum) bei einem Beschäftigungsgrad von 100 % (Normalpensum) richtet sich
@@ -2077,7 +2094,13 @@ Kantonale Schule für Berufsbildung
 
 24
 
-Instrumentalunterricht Sekundarstufe II 3)
+28
+
+27
+
+26
+
+Instrumentalunterricht übrige Sekundarstufe II
 
 27
 
@@ -2085,14 +2108,32 @@ Instrumentalunterricht Sekundarstufe II 3)
 
 25
 
+Sportunterricht Mittelschulen 3)
+
+27
+
+26
+
+25
+
+Sportunterricht übrige Sekundarstufe II
+
 26
 
 25
 
 24
 
+Bildnerisches Gestalten Mittelschulen 3)
+
+25
+
+24
+
+23
+
 Bildnerisches Gestalten
-Sekundarstufe II 3)
+übrige Sekundarstufe II
 
 24
 
@@ -2100,7 +2141,15 @@ Sekundarstufe II 3)
 
 22
 
-Musikunterricht Sekundarstufe II 3)
+Musikunterricht Mittelschulen 3)
+
+24
+
+23
+
+22
+
+Musikunterricht übrige Sekundarstufe II
 
 23
 
@@ -2116,31 +2165,7 @@ Berufsfachschule
 
 22
 
-Höhere Fachschule
-
-22
-
-21
-
-20
-
-Mittelschule
-
-22
-
-21
-
-20
-
-Berufsmittelschule
-
-24
-
-23
-
-22
-
-Sportunterricht Sekundarstufe II
+Instrumentalunterricht Mittelschulen
 
 *)
 
@@ -2152,6 +2177,29 @@ Anhang 1 zur Verordnung über die Anstellung der Lehrpersonen (VALL) vom 13. Okt
 1
 
 411.211
+Höhere Fachschule
+
+22
+
+21
+
+20
+
+Mittelschule
+
+23
+
+22
+
+21
+
+Berufsmittelschule
+
+24
+
+23
+
+22
 
 1)
 2)
