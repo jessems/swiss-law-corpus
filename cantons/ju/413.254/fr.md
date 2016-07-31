@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "413.254"
 title: "Ordonnance concernant le programme horaire des enseignants du Centre jurassien d'enseignement et de formation"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48987/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/48989/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9245"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Le Gouvernement de la République et Canton du Jura
 vu l'article 48, alinéas 3 à 5, de la loi du 22 septembre 2010 sur le personnel
 de l'Etat1),
 vu les articles 92 à 108 de la loi du 1er octobre 2008 sur l'enseignement et la
-formation des niveaux secondaire II et tertiaire et sur la formation continue 2),
+formation des niveaux secondaire II et tertiaire et sur la formation continue2),
 arrête :
 
 Objet et champ
@@ -48,7 +48,9 @@ d'une journée, les visites d'entreprises, les manifestations culturelles de
 l'école et les journées de sport, mais à l'exception des semaines de sport, des
 séjours linguistiques, des camps de ski et des voyages d'étude ou de diplôme
 qui se tiennent sur plusieurs jours, est fixée :
-a) à quarante-trois semaines à l'école de métiers;
+a)5) à quarante-trois semaines à l'école de métiers techniques rattachée à la
+division technique et au sein des ateliers de formation pratique rattachés
+à la division artisanale;
 b) à trente-neuf semaines au lycée, à l'école de commerce et à l'école de
 culture générale;
 c) à trente-huit semaines pour les autres écoles du Centre jurassien
@@ -60,7 +62,6 @@ enseignées
 
 Art. 5 1 Une période d'enseignement dure 45 minutes, une demi-période 25
 minutes. Les pauses et les récréations ne sont pas incluses.
-
 1
 
 413.254
@@ -75,11 +76,12 @@ groupes de deux à cinq élèves.
 
 Dans les autres écoles, sous réserve de l'alinéa suivant, l'horaire
 hebdomadaire complet est de vingt-six périodes.
-A l'école de métiers, la durée annuelle globale d’enseignement est
-approximativement de mille sept cents heures. L'horaire annuel est validé par
-le directeur du Centre jurassien d'enseignement et de formation.
-4
+4 A l'école de métiers techniques rattachée à la division technique et au sein
 
+des ateliers de formation pratique rattachés à la division artisanale, la durée
+annuelle globale d’enseignement est approximativement de mille sept cents
+heures. L'horaire annuel est validé par le directeur du Centre jurassien
+d'enseignement et de formation.5)
 Leçons
 supplémentaires
 
@@ -93,18 +95,47 @@ dépassant cette limite.
 3 Les leçons supplémentaires ne sont pas rétribuées mais compensées sur
 
 une période maximale de trois ans.
-Allégement
-partiel pour
+Allégement pour
 raison d'âge
+a) dès 50 ans
 
-Art. 7 1 Dès le début de l'année scolaire qui suit celle au cours de laquelle il
-atteint l'âge de 50 ans, l'enseignant au bénéfice d'un programme complet
-bénéficie d'un allégement de deux leçons hebdomadaires.
-2 Dans les mêmes circonstances, l'enseignant au bénéfice d'un programme à
+Art. 75) 1 Dès le début de l'année scolaire qui suit celle au cours de laquelle
+l'enseignant atteint l'âge de 50 ans, l'horaire hebdomadaire complet, au sens
+de l'article 5, alinéas 2 et 3, est réduit d'une période.
+2 A l'école des métiers techniques rattachée à la division technique et au sein
 
-temps partiel correspondant au moins au 25 pour cent d'un temps plein a droit
-à un allégement proportionnel équivalent. Il bénéficie à cet effet d'un crédit
-annuel exprimé en leçons, les fractions de leçons étant arrondies vers le bas.
+des ateliers de formation pratique rattachés à la division artisanale, la durée
+annuelle globale d'enseignement, au sens de l'article 5, alinéa 4, est réduite
+de 43 heures.
+b) dès 60 ans
+
+Art. 7a6) 1 En lieu et place de l'allégement prévu à l'article 7 et dès le début
+de l'année scolaire qui suit celle au cours de laquelle l'enseignant atteint l'âge
+de 60 ans, l'horaire hebdomadaire complet, au sens de l'article 5, alinéas 2 et
+3, est réduit :
+a) de 1.25 période, si l'enseignant est au bénéfice d'un taux d'activité compris
+entre 1 et 89 %;
+
+2
+
+413.254
+b) de 2 périodes, si l'enseignant est au bénéfice d'un taux d'activité compris
+entre 90 et 100 %.
+2 A l'école des métiers techniques rattachée à la division technique et au sein
+
+des ateliers de formation pratique rattachés à la division artisanale, la durée
+annuelle globale d'enseignement, au sens de l'article 5, alinéa 4, est réduite :
+a) de 54 heures, si l'enseignant est au bénéfice d'un taux d'activité compris
+entre 1 et 89 %;
+b) de 86 heures, si l'enseignant est au bénéfice d'un taux d'activité compris
+entre 90 et 100 %.
+c) Disposition
+transitoire
+
+Art. 7b6) Le solde du crédit annuel exprimé en leçons existant au moment de
+l'entrée en vigueur des articles 7 et 7a est reporté dans le décompte des
+leçons supplémentaires au sens de l'article 6.
+
 Modification de
 l'ordonnance
 concernant le
@@ -117,17 +148,13 @@ corps enseignant3) est modifiée comme il suit :
 TITRE
 Ordonnance concernant le programme horaire des enseignants de
 la scolarité obligatoire
-
-2
-
-413.254
-
 Article premier
 …4)
 Article 5, lettre c
 Abrogée
 Article 8, alinéa 2
 Abrogé.
+
 Clause
 abrogatoire
 
@@ -140,6 +167,10 @@ l'Ecole des métiers de la santé et du social de la République et Canton du
 Jura;
 3. l'arrêté du 17 mars 1992 définissant le statut du maître de pratique en
 école de métiers et d’arts appliqués.
+
+3
+
+413.254
 
 Entrée en
 vigueur
@@ -156,14 +187,16 @@ Le chancelier : Jean-Christophe Kübler
 2)
 3)
 4)
+5)
+
+6)
 
 RSJU 173.11
 RSJU 412.11
 RSJU 410.252.1
 Texte inséré dans ladite ordonnance
-
-3
-
-413.254
+Nouvelle teneur selon le ch. I de l'ordonnance du 30 juin 2015, en vigueur depuis le
+1er août 2016
+Introduit par le ch. I de l'ordonnance du 30 juin 2015, en vigueur depuis le 1er août 2016
 
 4
