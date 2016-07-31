@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.211"
 title: "Verordnung über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/4825/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/4831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1326"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Berufs- und Weiterbildung (VBW)
-Vom 7. November 2007 (Stand 1. August 2015)
+Vom 7. November 2007 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 3, 5 Abs. 3, 9 Abs. 3, 10 Abs. 1, 11 Abs. 3, 16 Abs. 2 und
@@ -620,15 +620,14 @@ Abteilungen in der beruflichen Grundbildung mit Berufsattest dürfen nicht wenig
 als 6 Lernende und nicht mehr als 18 Lernende aufweisen. Die Abteilung wird erst
 ab einer Anzahl von 19 Lernenden geteilt. Ausnahmen bewilligt die Abteilung Berufsbildung und Mittelschule.
 2
-Die Pflichtlektionenpauschale wird bei Abteilungen mit 6–12 Lernenden um
-100 %, bei Abteilungen mit 13–15 Lernenden um 75 % und bei Abteilungen mit
-16–18 Lernenden um 50 % erhöht.
+…*
 3
 Der massgebende Zeitpunkt für die Abteilungsbildung bestimmt sich nach § 12.
 § 53
 Auszahlung
 Die Auszahlung des Pauschalbeitrags für das Kalenderjahr erfolgt in der Regel in
 drei Teilbeträgen.
+
 1
 
 4.2.2. Kantonsbeitrag an aargauische Schulen für ausserkantonale
@@ -713,23 +712,30 @@ Bestehen keine Leistungsvereinbarungen mit ausserkantonalen Lehrwerkstätten,
 kann der Kanton auf Gesuch hin Beiträge gewähren, wenn ein ausgewiesenes Bedürfnis besteht.
 1
 
+§ 62
+Überbetriebliche Kurse und vergleichbare Angebote
+1
+Der Kanton leistet den Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten Beiträge gemäss den in der interkantonalen Berufsfachschulvereinbarung 2) festgelegten Tarifen. *
+
 1)
+
+2)
 
 Die entsprechende interkantonale Vereinbarung kann bei der Abteilung Berufsbildung und
 Mittelschule des Departements Bildung, Kultur und Sport bezogen werden. Zur Zeit kommen folgende Vereinbarungen in Frage: Das Regionale Schulabkommen (RSA 2000) zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich über die gegenseitige Aufnahme von Auszubildenden vom 17. Mai 2000
 (SAR 400.300), die Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) vom
 22. Juni 2006 und die Interkantonale Fachschulvereinbarung (FVS) vom 27. August 1998
 (SAR 400.530).
+Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen
+Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006 (SAR 400.562)
 
 15
 
 422.211
+1bis
 
-§ 62
-Überbetriebliche Kurse und vergleichbare Angebote
-Der Kanton leistet den Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten Beiträge gemäss den Tarifen, die gestützt auf die entsprechende
-interkantonale Vereinbarung 1) festgelegt worden sind. Aus wichtigen Gründen kann
-die Abteilung Berufsbildung und Mittelschule Ausnahmen bewilligen. *
+Die Kantonsbeiträge werden auf 120 % der in Absatz 1 genannten Tarife erhöht,
+wenn eine Leistungsvereinbarung gemäss § 58 GBW vorliegt und die Kantonsbeiträge zusammen mit den Beiträgen der Lehrbetriebe die Vollkosten der überbetrieblichen Kurse und vergleichbarer Angebote nicht übersteigen. *
 2
 Die Anbietenden der beruflichen Praxis übernehmen die Kosten pro Lernende
 beziehungsweise Lernenden, welche nach Abzug der Kantonsbeiträge und weiterer
@@ -739,8 +745,6 @@ Lernende ohne Lehrverhältnis übernehmen die Kosten, welche nach Abzug der
 Kantonsbeiträge und weiterer Einnahmen verbleiben, selbst. Bei obligatorischen
 überbetrieblichen Kursen und vergleichbaren Angeboten leistet der Kanton Beiträge
 gemäss Absatz 1. *
-1
-
 § 63
 Bildung von Berufsbildnerinnen und Berufsbildnern in Lehrbetrieben
 1
@@ -763,19 +767,7 @@ Mittelschule.
 2
 …*
 3
-Spesen werden nach Massgabe des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 2) entschädigt. *
-
-1)
-
-2)
-
-16
-
-Die interkantonale Vereinbarung kann bei der Abteilung Berufsbildung und Mittelschule
-des Departements Bildung, Kultur und Sport bezogen werden. Zur Zeit ist dies die interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006.
-SAR 165.170
-
-422.211
+Spesen werden nach Massgabe des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 1) entschädigt. *
 § 65
 b) Ausnahmen *
 1
@@ -784,11 +776,20 @@ b) Ausnahmen *
 Aus wichtigen Gründen kann die Abteilung Berufsbildung und Mittelschule für
 das jeweilige Jahr Ausnahmen von der gemäss § 64 Abs. 1 errechneten Pauschale
 bewilligen. *
+
+1)
+
+16
+
+SAR 165.170
+
+422.211
 § 66
 Innerkantonale schulische Qualifikationsverfahren
-1
 Externe Expertinnen und Experten werden für ihre Mitwirkung bei schulischen
 Qualifikationsverfahren nach § 64 entschädigt, soweit sie nicht im Rahmen des Berufsauftrags und Pensums zur Mitwirkung verpflichtet sind.
+1
+
 § 67
 Ausserkantonale Qualifikationsverfahren
 1
@@ -869,10 +870,10 @@ und Sport in Zusammenarbeit mit dem Departement Finanzen und Ressourcen fest,
 welche Kosten definitiv angerechnet werden.
 § 72
 Anrechenbare Baukosten
-1
 Grundlage für die anrechenbaren Baukosten ist das Raumprogramm gemäss § 70
 Abs. 1 dieser Verordnung. Art und Umfang der als beitragsberechtigt anerkannten
 Gebäudeteile sind im Anhang geregelt.
+1
 
 18
 
@@ -1068,6 +1069,9 @@ Beschluss
 14.01.2015
 11.03.2015
 06.05.2015
+16.09.2015
+16.09.2015
+09.12.2015
 
 22
 
@@ -1119,6 +1123,9 @@ Inkrafttreten
 01.03.2015
 01.05.2015
 01.08.2015
+01.08.2015
+01.08.2015
+01.08.2016
 
 Element
 § 23
@@ -1168,6 +1175,9 @@ Titel 4.2.6.
 § 47
 § 42 Abs. 2
 § 79 Abs. 1
+§ 62 Abs. 1
+§ 62 Abs. 1bis
+§ 52 Abs. 2
 
 Änderung
 totalrevidiert
@@ -1217,6 +1227,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+eingefügt
+aufgehoben
 
 AGS Fundstelle
 AGS 2010 S. 89
@@ -1266,6 +1279,9 @@ AGS 2015/1-6
 AGS 2015/1-6
 AGS 2015/2-5
 AGS 2015/3-14
+AGS 2015/5-5
+AGS 2015/5-5
+AGS 2016/3-11
 
 422.211
 
@@ -1290,10 +1306,13 @@ Element
 § 46 Abs. 1, lit. i)
 § 47
 § 50
+§ 52 Abs. 2
 § 55 Abs. 1
 § 55 Abs. 1bis
 § 62 Abs. 1
 § 62 Abs. 1
+§ 62 Abs. 1
+§ 62 Abs. 1bis
 § 62 Abs. 3
 § 64 Abs. 1
 § 64 Abs. 1, lit. a)
@@ -1339,10 +1358,13 @@ Beschluss
 07.11.2012
 14.01.2015
 19.05.2010
+09.12.2015
 19.05.2010
 14.05.2014
 14.03.2012
 14.03.2012
+16.09.2015
+16.09.2015
 19.05.2010
 14.05.2014
 14.05.2014
@@ -1388,9 +1410,12 @@ Inkrafttreten
 01.01.2013
 01.03.2015
 01.08.2010
+01.08.2016
 01.08.2010
 01.08.2014
+01.08.2015
 01.08.2012
+01.08.2015
 01.08.2015
 01.08.2010
 01.08.2014
@@ -1437,10 +1462,13 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -1486,10 +1514,13 @@ AGS 2012/7-29
 AGS 2012/7-29
 AGS 2015/1-6
 AGS 2010 S. 89
+AGS 2016/3-11
 AGS 2010 S. 89
 AGS 2014/3-18
 AGS 2012/3-9
 AGS 2012/3-9
+AGS 2015/5-5
+AGS 2015/5-5
 AGS 2010 S. 89
 AGS 2014/3-18
 AGS 2014/3-18
