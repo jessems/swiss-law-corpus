@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières"
 lang: "fr"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20160301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20160301-fr-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20160801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des douanes
 
 631.035
 
-du 4 avril 2007 (Etat le 1er mars 2016)
+du 4 avril 2007 (Etat le 1er août 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 89, al. 2 et 3, de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -166,8 +166,8 @@ b. en dehors des heures d’ouverture
 Mise à jour selon le ch. III 1 de l’O du 30 janv. 2008 (RO 2008 583), le ch. I de l’O du
 21 mai 2008 (RO 2008 2627), le ch. III de l’O du 8 avr. 2009 (RO 2009 1569), le ch. 2 de
 l’annexe à l’O du 23 mai 2012 sur la délivrance des preuves d’origine (RO 2012 3477), le
-ch. 3 de l’annexe à l’O du 23 oct. 2013 (RO 2013 4479) et le ch. 2 de l’annexe à l’O du
-27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 513).
+ch. 2 de l’annexe à l’O du 27 janv. 2016 (RO 2016 513) et le ch. 1 de l’annexe à l’O du
+4 mai 2016, en vigueur depuis le 1er août 2016 (RO 2016 2667).
 
 3
 
@@ -585,20 +585,14 @@ pour l’approbation d’une déclaration de garantie ou d’une
 déclaration particulière en vertu de la législation sur l’imposition
 des huiles minérales
 pour le traitement de demandes concernant l’octroi d’allégements
-fiscaux fondés sur la législation sur l’imposition des huiles
-minérales aux carburants issus de matières premières
-renouvelables:
-a. demandes pour carburants fondées sur l’art. 19b, al. 2, de
-l’ordonnance sur l’imposition des huiles minérales:
-– demandes pour carburants qui sont issus exclusivement 100 fr.
-de matières premières biogènes:
-1. qui figurent dans la liste positive8 de la Direction
-générale des douanes;
-2. qui sont acquises gratuitement par le fabricant de
-carburant ou qui sont prises en charge contre
-paiement du donneur (dans le sens d’une taxe
-d’élimination), ou
-3. qui correspondent à une combinaison des ch. 1 et 2.
+fiscaux fondés sur la législation sur l’imposition des huiles minérales aux biocarburants:
+a. demandes pour carburants fondées sur l’art. 12b, al. 2, de la
+loi sur l’imposition des huiles minérales:
+100 fr.
+– demandes pour carburants qui sont fabriqués
+exclusivement à partir de de matières premières qui
+figurent dans la liste positive8 de la Direction générale
+des douanes
 – autres demandes
 300 fr.
 b. demandes pour autres carburants
@@ -610,6 +604,8 @@ b. demandes pour autres carburants
 7.21
 7.22
 7.23
+
+7.24
 
 8
 
@@ -631,10 +627,15 @@ pour l’approbation d’une déclaration de garantie pour l’huile de
 chauffage extra-légère destinée à la propulsion de groupes
 électrogènes stationnaires ou de moteurs dans les systèmes de
 couplage chaleur-force;
+pour l’approbation d’une déclaration de garantie ou d’une
+déclaration particulière pour le gaz naturel destiné à la propulsion
+de turbines à gaz ou de moteurs à gaz de groupes électrogènes
+stationnaires ou de moteurs à gaz dans les systèmes de couplage
+chaleur-force.
 La liste positive de la Direction générale des douanes peut être téléchargée gratuitement
 sur Internet à l’adresse suivante: www.ezv.admin.ch > Infos pour entreprises > Impôts et
-redevances > Importation en Suisse > Impôt sur les huiles minérales > Carburants issus de
-matières premières renouvelables > Preuves écologiques et sociales.
+redevances > Importation en Suisse > Impôt sur les huiles minérales > Biocarburants >
+Preuves écologiques et sociales.
 
 631.035
 
@@ -643,14 +644,6 @@ Emoluments de l’Administration fédérale des douanes. O
 Chiffre
 
 Emolument
-
-7.24
-
-pour l’approbation d’une déclaration de garantie ou d’une
-déclaration particulière pour le gaz naturel destiné à la propulsion
-de turbines à gaz ou de moteurs à gaz de groupes électrogènes
-stationnaires ou de moteurs à gaz dans les systèmes de couplage
-chaleur-force.
 
 8
 
@@ -713,6 +706,7 @@ succession
 
 8.33
 8.331
+8.332
 
 3 % du montant
 remboursable
@@ -740,6 +734,10 @@ invalides;
 lors de mises en compte:
 de redevances garanties dans le régime du transit national ou dans
 le régime de l’admission temporaire;
+dans le régime du transit national, lorsque la taxation définitive n’a
+pas lieu par mise en compte des redevances garanties mais par
+application du numéro ou groupe tarifaire entrant réellement en
+ligne de compte;
 
 9
 
@@ -748,8 +746,6 @@ le régime de l’admission temporaire;
 Régime général douanier
 
 Chiffre
-
-8.332
 
 8.333
 
@@ -772,10 +768,6 @@ Chiffre
 
 Emolument
 
-dans le régime du transit national, lorsque la taxation définitive n’a
-pas lieu par mise en compte des redevances garanties mais par
-application du numéro ou groupe tarifaire entrant réellement en
-ligne de compte;
 de redevances garanties pour des marchandises taxées
 provisoirement dans les cas où la taxation provisoire est
 expressément prescrite ou qu’elle a été effectuée en raison de la
