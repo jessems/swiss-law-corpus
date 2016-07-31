@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.151"
 title: "Verordnung über die Promotion, die Maturitätsprüfung und die Erlangung der Maturität an der Aargauischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/821/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/227"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Promotion, die Maturitätsprüfung und die
 Erlangung der Maturität an der Aargauischen
 Maturitätsschule für Erwachsene (VPAME)
-Vom 7. Januar 1998 (Stand 1. August 2011)
+Vom 7. Januar 1998 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 38 und 39 Abs. 2 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 1), *
@@ -38,9 +38,7 @@ Am Ende jedes ungeraden Semesters des Aufbaukurses erfolgt eine Zwischenbeurteil
 Notenskala
 1
 Im Zeugnis werden die Leistungen in den einzelnen Fächern in ganzen und halben
-Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für
-ungenügende Leistungen.
-
+Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 1)
 
 SAR 423.120
@@ -58,43 +56,39 @@ Für die Beförderung vom Grundkurs in den Aufbaukurs sind die Leistungen in den
 Grundlagenfächern, für die Beförderung vom ersten ins zweite Jahr des Aufbaukurses sind die Leistungen in den Grundlagenfächern, im obligatorischen Fach Einführung in Wirtschaft und Recht und im fächerübergreifenden Kurs (zweites Aufbausemester) massgebend. *
 2
 Für die Beförderung vom zweiten ins dritte Jahr des Aufbaukurses sind die Leistungen in den Grundlagenfächern, im Schwerpunktfach, im Ergänzungsfach, im
-Fach Philosophie/Pädagogik/Psychologie, im fächerübergreifenden Kurs (drittes
-Semester) und im Bildnerischen Gestalten (drittes Semester) massgebend. *
+Fach Philosophie/Pädagogik/Psychologie, im fächerübergreifenden Kurs (drittes Semester) und im Bildnerischen Gestalten (drittes Semester) massgebend. *
 3
 …*
 § 4
 Promotion
+1
 Studierende werden befördert, wenn
 a)
 die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
 ist als die Summe aller Notenabweichungen von 4 nach oben und
 b)
-im Zeugnis am Ende des Grundkurses nicht mehr als zwei ungenügende Noten, bzw. im Zeugnis am Ende des ersten und zweiten Ausbildungsjahres des
-Aufbaukurses nicht mehr als drei Noten unter 4 oder bei einem Notendurchschnitt von mindestens 4.3 nicht mehr als vier Noten unter 4 erteilt wurden.
+im Zeugnis am Ende des Grundkurses nicht mehr als zwei ungenügende
+Noten, bzw. im Zeugnis am Ende des ersten und zweiten Ausbildungsjahres
+des Aufbaukurses nicht mehr als drei Noten unter 4 oder bei einem Notendurchschnitt von mindestens 4.3 nicht mehr als vier Noten unter 4 erteilt wur den.
 2
 Über die Beförderung entscheidet die Klassenkonferenz auf Grund der von den
 Fachlehrkräften eingereichten Fachnoten.
-1
-
 § 5
 Repetition
+1
 Der Grundkurs kann repetiert werden.
 2
-Im Aufbaukurs ist grundsätzlich eine Repetition möglich. Beim Vorliegen besonderer Umstände kann auf Gesuch hin durch die Rektorin bzw. den Rektor eine zweite Repetition bewilligt werden.
+Im Aufbaukurs ist grundsätzlich eine Repetition möglich. Beim Vorliegen besonderer Umstände kann auf Gesuch hin durch die Rektorin bzw. den Rektor eine zweite
+Repetition bewilligt werden.
 3
 Aus- und Wiedereintritt in das gleiche oder in ein unteres Semester gilt grundsätzlich als Repetition. Über Ausnahmen beim Vorliegen besonderer Umstände entscheidet die Rektorin bzw. der Rektor.
 4
 Bei Nichtbestehen der Maturität im ersten Versuch kann das dritte Jahr des Aufbaukurses in jedem Fall repetiert werden.
-1
-
 § 6*
 Beschwerderecht
-Gegen Promotionsentscheide der Klassenkonferenz kann beim Departement Bildung, Kultur und Sport innert 30 Tagen seit Zustellung schriftlich Beschwerde erhoben werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar.
-
 1
-
+Gegen Promotionsentscheide der Klassenkonferenz kann beim Departement Bildung, Kultur und Sport innert 30 Tagen seit Zustellung schriftlich Beschwerde erhoben werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar.
 § 7*
-
 2
 
 …
@@ -107,10 +101,8 @@ Organisation
 Die Organisation der Maturitätsprüfungen richtet sich nach den einschlägigen Bestimmungen der Verordnung über die Promotion und die Maturität an den Mittelschulen (Maturitätsverordnung) vom 23. Juni 1999 1).
 § 9
 Zeitpunkt
-Die Maturitätsprüfung findet am Ende des dritten Jahres des Aufbaukurses statt.
-
 1
-
+Die Maturitätsprüfung findet am Ende des dritten Jahres des Aufbaukurses statt.
 § 10
 Prüfungsfächer
 1
@@ -124,28 +116,24 @@ Die schriftlichen Prüfungen dauern 4 Stunden, die mündlichen 15 Minuten. *
 Die schriftlichen Prüfungen sind kantonal einheitlich. *
 § 11
 Prüfungsnoten
+1
 Die Ergebnisse der einzelnen schriftlichen und mündlichen Prüfungen sind in ganzen und halben Zahlen anzugeben. 6 ist die höchste, 1 die tiefste Note. Noten unter 4
 stehen für ungenügende Leistungen.
 2
-In Fächern, in denen schriftlich und mündlich geprüft wird, entspricht die Prüfungsnote dem Mittel der beiden Noten.
-1
-
+In Fächern, in denen schriftlich und mündlich geprüft wird, entspricht die Prü fungsnote dem Mittel der beiden Noten.
 § 12
 Verstösse gegen die Prüfungsordnung und die Weisungen
+1
 Bei nachgewiesener unselbständiger Arbeitsweise oder Benützung unerlaubter
 Hilfsmittel wird die Maturitätsprüfung durch das Departement Bildung, Kultur und
 Sport für ungültig erklärt. *
 2
 Die Kandidatinnen und Kandidaten sind vor Beginn der Prüfung vom Rektorat auf
 die Folgen von Unredlichkeit und unselbstständiger Arbeitsweise hinzuweisen.
-1
-
 § 13
 Wiederholung bei Ungültigerklärung
-Kandidatinnen beziehungsweise Kandidaten, deren Maturitätsprüfung vom Departement Bildung, Kultur und Sport für ungültig erklärt worden ist, können diese einmal am nächsten ordentlichen Prüfungstermin wiederholen. *
-
 1
-
+Kandidatinnen beziehungsweise Kandidaten, deren Maturitätsprüfung vom Departement Bildung, Kultur und Sport für ungültig erklärt worden ist, können diese einmal am nächsten ordentlichen Prüfungstermin wiederholen. *
 1)
 
 SAR 423.152
@@ -155,8 +143,8 @@ SAR 423.152
 453.151
 2
 
-Die Betroffenen können das dritte Jahr des Aufbaukurses repetieren. In diesen
-Fällen sind die Zeugnisnoten am Ende des Wiederholungsjahres die Vorschlagsnoten für die Wiederholungsprüfung.
+Die Betroffenen können das dritte Jahr des Aufbaukurses repetieren. In diesen Fällen sind die Zeugnisnoten am Ende des Wiederholungsjahres die Vorschlagsnoten
+für die Wiederholungsprüfung.
 
 3. Maturität
 § 14 * Maturitätsfächer
@@ -164,18 +152,17 @@ Fällen sind die Zeugnisnoten am Ende des Wiederholungsjahres die Vorschlagsnote
 Maturitätsfächer sind die zehn Grundlagenfächer, das Schwerpunktfach, das Ergänzungsfach und die Maturaarbeit.
 § 15
 Maturaarbeit
+1
 Die Studierenden müssen im dritten Ausbildungsjahr des Aufbaukurses wahlweise
 alleine oder in einer Gruppe eine grössere eigenständige schriftliche oder schriftlich
 kommentierte Arbeit erstellen und mündlich präsentieren.
 2
-Die erbrachten schriftlichen und mündlichen Leistungen werden mit einer Note
-bewertet. *
+Die erbrachten schriftlichen und mündlichen Leistungen werden mit einer Note bewertet. *
 3
 …*
-1
-
 § 16
 Maturitätsnoten
+1
 In den Prüfungsfächern sind die Maturitätsnoten das Mittel aus Vorschlags- und
 Prüfungsnote. Die Vorschlagsnoten sind die Zeugnisnoten am Ende des dritten Ausbildungsjahres des Aufbaukurses.
 2
@@ -188,53 +175,39 @@ Aufbaukurses gesetzt. *
 Die Bewertung der Maturaarbeit erfolgt aufgrund des Arbeitsprozesses, der schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation. *
 5
 Die Maturitätsnoten werden auf halbe oder ganze Zahlen gerundet. Bei einem exakten Viertelswert wird nach der nächsten höheren halben oder ganzen Zahl gerundet. *
-1
-
 § 17
 Bestehensnormen
+1
 Die Maturität ist bestanden, wenn in den Maturitätsfächern gemäss § 14
 a)
 die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
 ist als die Summe aller Notenabweichungen von 4 nach oben und
 b) * nicht mehr als vier Noten unter 4 erteilt wurden.
-
-1
-
+§ 18 *
 4
 
+…
+
 453.151
-§ 18 * Notengebung und Antrag
-1
-Die Maturitätskonferenz setzt die Maturitätsnoten fest und stellt dem Departement
-Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise Nichtbestehen der
-Maturität.
-2
-Die fünfköpfige Maturitätskonferenz setzt sich jeweils aus drei oder vier Mitgliedern der Maturitätsprüfungskommission und einem oder zwei Mitgliedern der
-Schulleitung zusammen.
-3
-An den Sitzungen der Maturitätskonferenz nehmen die Expertinnen und Experten
-sowie alle Lehrkräfte, die Prüfungen abgenommen oder den abschliessenden Unterricht in den nicht geprüften Fächern erteilt haben, nach Bedarf mit beratender Stimme teil.
-§ 19 * Mitteilung bei Antrag auf Nichtbestehen
-1
-Der Antrag der Maturitätskonferenz an das Departement Bildung, Kultur und Sport
-auf Nichtbestehen der Maturität wird der betroffenen Kandidatin beziehungsweise
-dem betroffenen Kandidaten mit dem Hinweis der Möglichkeit zur Stellungnahme
-schriftlich eröffnet.
+§ 19 *
+
+…
+
 § 20 * Maturitätsentscheid
 1
-Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen der
-Maturität.
+Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen der Maturität.
 § 21 * Wiederholung bei Nichtbestehen
+1
 Kandidierende, welche die Maturität im ersten Versuch nicht bestehen, müssen bei
 einem zweiten Versuch das dritte Ausbildungsjahr des Aufbaukurses und die Maturitätsprüfung wiederholen.
 2
-Sie müssen keine neue Maturaarbeit erstellen, wenn die Arbeit beim ersten Versuch mit der Note 5 bewertet worden ist. *
+Sie müssen keine neue Maturaarbeit erstellen, wenn die Arbeit beim ersten Versuch
+mit der Note 5 bewertet worden ist. *
 3
 Ein dritter Versuch zur Erlangung der Maturität ist nicht gestattet.
-1
-
 § 22
 Maturitätsausweis
+1
 Der Maturitätsausweis wird vom Departement Bildung, Kultur und Sport ausgestellt, wenn die Maturität bestanden ist. *
 2
 Der Maturitätsausweis enthält:
@@ -246,16 +219,9 @@ den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des Bundesrates 
 vom 16. Januar/15. Februar 1995»;
 c)
 den Namen «Aargauische Maturitätsschule für Erwachsene»;
-1
-
-5
-
-453.151
 d)
-
-den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer:
-Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder
-des Inhabers;
+den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des
+Inhabers;
 e)
 die Angabe der Zeit, während der die Inhaberin bzw. der Inhaber die Aargauische Maturitätsschule für Erwachsene besucht hat;
 f) * die Maturitätsnoten der 13 Maturitätsfächer nach § 14;
@@ -268,19 +234,13 @@ i) * die Unterschrift der Vorsteherin beziehungsweise des Vorstehers des Departe
 § 23
 Inkraftsetzung, Aufhebung bisherigen Rechts
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt mit der
-Publikation in Kraft.
-2
-Die Verordnung über die Promotion und die Maturitätsprüfung an der Aargauischen Maturitätsschule für Erwachsene vom 9. September 1991 1) ist aufgehoben.
-
-1)
-
-6
-
-AGS Bd. 13 S. 610; 1995 S. 5
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt mit der Publikation in Kraft.
+5
 
 453.151
+2
 
+Die Verordnung über die Promotion und die Maturitätsprüfung an der Aargauischen Maturitätsschule für Erwachsene vom 9. September 1991 1) ist aufgehoben.
 § 24
 Übergangsbestimmungen
 1
@@ -294,7 +254,8 @@ die Bestimmungen des bisherigen Rechts. Für Studierende des Maturitätsjahrgang
 2009 und 2010, die die Maturität nicht bestehen, gelten neben dem bisherigen Recht
 die Bestimmungen für das Bestehen der Maturaarbeit. *
 4
-Für Studierende, die den Lehrgang vor Februar 2009 begonnen haben, gilt hinsichtlich der Wiederholung der Maturaarbeit im Falle des Nichtbestehens der Maturität das bisherige Recht. *
+Für Studierende, die den Lehrgang vor Februar 2009 begonnen haben, gilt hinsichtlich der Wiederholung der Maturaarbeit im Falle des Nichtbestehens der Maturität
+das bisherige Recht. *
 
 Aarau, 7. Januar 1998
 
@@ -306,7 +267,11 @@ PFIRTER
 
 Veröffentlichung: 16. Februar 1998
 
-7
+1)
+
+6
+
+AGS Bd. 13 S. 610; 1995 S. 5
 
 453.151
 
@@ -350,8 +315,8 @@ Beschluss
 20.10.2010
 20.10.2010
 20.10.2010
-
-8
+28.10.2015
+28.10.2015
 
 Inkrafttreten
 01.08.2007
@@ -392,6 +357,8 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.08.2016
+01.08.2016
 
 Element
 §8
@@ -432,6 +399,8 @@ Titel 1.
 § 10 Abs. 1
 § 10 Abs. 2
 § 10 Abs. 3
+§ 18
+§ 19
 
 Änderung
 totalrevidiert
@@ -472,6 +441,8 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS 2007 S. 73
@@ -512,6 +483,10 @@ AGS 2010 S. 194
 AGS 2011/3-15
 AGS 2011/3-15
 AGS 2011/3-15
+AGS 2016/3-3
+AGS 2016/3-3
+
+7
 
 453.151
 
@@ -543,6 +518,8 @@ Titel 1.
 § 16 Abs. 5
 § 17 Abs. 1, lit. b)
 § 18
+§ 18
+§ 19
 § 19
 § 20
 § 21
@@ -555,6 +532,8 @@ Titel 1.
 § 24 Abs. 2
 § 24 Abs. 3
 § 24 Abs. 4
+
+8
 
 Beschluss
 19.05.2010
@@ -583,7 +562,9 @@ Beschluss
 14.05.2008
 14.05.2008
 02.05.2007
+28.10.2015
 02.05.2007
+28.10.2015
 02.05.2007
 14.05.2008
 19.05.2010
@@ -623,7 +604,9 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2007
+01.08.2016
 01.08.2007
+01.08.2016
 01.08.2007
 01.08.2008
 01.08.2010
@@ -663,7 +646,9 @@ geändert
 eingefügt
 geändert
 totalrevidiert
+aufgehoben
 totalrevidiert
+aufgehoben
 totalrevidiert
 totalrevidiert
 geändert
@@ -703,7 +688,9 @@ AGS 2008 S. 167
 AGS 2008 S. 167
 AGS 2008 S. 167
 AGS 2007 S. 73
+AGS 2016/3-3
 AGS 2007 S. 74
+AGS 2016/3-3
 AGS 2007 S. 74
 AGS 2008 S. 167
 AGS 2010 S. 194
@@ -715,5 +702,3 @@ AGS 2008 S. 167
 AGS 2008 S. 167
 AGS 2008 S. 167
 AGS 2010 S. 194
-
-9
