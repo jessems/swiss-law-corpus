@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.202"
 title: "Verordnung über den Vollzug freiheitsentziehender Zwangsmassnahmen des Ausländerrechts"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/133834/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/133836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23889"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über den Vollzug freiheitsentziehender Zwangsmassnahmen des
 Ausländerrechts (VZAV)
-vom 21.01.2015 (Stand 01.04.2015)
+vom 21.01.2015 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 1 und Artikel 12g des Einführungsgesetzes vom
@@ -35,8 +35,7 @@ Festhaltung (Art. 73 AuG), der Vorbereitungs- (Art. 75 AuG), Ausschaffungs(Art. 
 Art. 2
 Zuständigkeit
 1
-Das Amt für Freiheitsentzug und Betreuung ist zuständig für den Vollzug des
-ausländerrechtlichen Freiheitsentzugs.
+Das Amt für Justizvollzug ist zuständig für den Vollzug des ausländerrechtlichen Freiheitsentzugs. *
 Art. 3
 Datenbekanntgabe
 1
@@ -69,17 +68,17 @@ Mai 2004 über den Straf- und Massnahmenvollzug (SMVV)2) vollzogen.
 Art. 5
 Bestimmung des Vollzugsorts
 1
-Das Amt für Freiheitsentzug und Betreuung bestimmt den Vollzugsort des
-ausländerrechtlichen Freiheitsentzugs unter Vorbehalt von Absatz 3.
+Das Amt für Justizvollzug bestimmt den Vollzugsort des ausländerrechtlichen
+Freiheitsentzugs unter Vorbehalt von Absatz 3. *
 2
 
 Soll der Vollzug in einer ausserkantonalen Vollzugseinrichtung erfolgen,
-spricht sich das Amt für Freiheitsentzug und Betreuung mit der anordnenden
-Migrationsbehörde ab.
+spricht sich das Amt für Justizvollzug mit der anordnenden Migrationsbehörde
+ab. *
 3
 
 Eine inhaftierte Person kann von der Leitung der Vollzugseinrichtung vorübergehend in eine andere geeignete Vollzugseinrichtung verlegt werden. Das Amt
-für Freiheitsentzug und Betreuung ist zu informieren.
+für Justizvollzug ist zu informieren. *
 4
 
 Bei der Bestimmung des Vollzugsorts sind vollzugsorganisatorische Aspekte,
@@ -133,8 +132,8 @@ Art. 9
 Gesundheitsfürsorge und Hygiene
 1
 Der ärztliche Dienst und der Gesundheitsdienst der Vollzugseinrichtung sind
-zuständig für die körperliche und psychische Behandlung der inhaftierten Personen gemäss den Standards des Amts für Freiheitsentzug und Betreuung. Es
-besteht keine freie Arztwahl.
+zuständig für die körperliche und psychische Behandlung der inhaftierten Personen gemäss den Standards des Amts für Justizvollzug. Es besteht keine
+freie Arztwahl. *
 2
 
 Arzneimittel werden nur gestützt auf eine ärztliche Verordnung verabreicht.
@@ -145,8 +144,8 @@ Die inhaftierten Personen haben die notwendigen Massnahmen zum Gesundheitsschutz
 Art. 10
 Hafterstehungsfähigkeit
 1
-Über die Hafterstehungsfähigkeit entscheidet das Amt für Freiheitsentzug und
-Betreuung nach Konsultation der Ärztin oder des Arztes.
+Über die Hafterstehungsfähigkeit entscheidet das Amt für Justizvollzug nach
+Konsultation der Ärztin oder des Arztes. *
 Art. 11
 Verpflegung
 1
@@ -417,8 +416,7 @@ schriftliche Verfügung der Leitung der Vollzugseinrichtung verlangen.
 6 Rechtsschutz
 Art. 27
 1
-Das Amt für Freiheitsentzug und Betreuung führt das Einigungsverfahren
-nach Artikel 12f Absatz 3 EG AuG und AsylG.
+Das Amt für Justizvollzug führt das Einigungsverfahren nach Artikel 12f Absatz 3 EG AuG und AsylG. *
 2
 
 Im Übrigen richtet sich der Rechtsschutz nach Artikel 12 und 12f EG AuG und
@@ -442,18 +440,53 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 21.01.2015
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 Inkrafttreten
 01.04.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 Erlass
+Art. 2 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 27 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 15-18
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
 
 11
 
@@ -462,15 +495,50 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 27 Abs. 1
 
 Beschluss
 21.01.2015
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 Inkrafttreten
 01.04.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 15-18
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
