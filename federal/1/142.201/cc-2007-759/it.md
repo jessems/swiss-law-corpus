@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2016-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20160516/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20160516-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione, il soggiorno e l’attività lucrativa
 142.201
 
 (OASA)
-del 24 ottobre 2007 (Stato 16 maggio 2016)
+del 24 ottobre 2007 (Stato 1° agosto 2016)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -2046,7 +2046,7 @@ Carta di soggiorno biometrica
 Conformemente alle esigenze del Regolamento (CE) n. 1030/200271, la carta di
 soggiorno biometrica è dotata di un microchip in cui sono registrati l’immagine del
 volto, due impronte digitali e i dati del titolare iscritti nella zona a lettura ottica.
-Art. 71d 72
+Art. 71d72
 
 Destinatari della carta di soggiorno biometrica
 
@@ -2078,10 +2078,11 @@ UE/AELS». In caso di decesso del cittadino di uno Stato membro dell’UE o
 dell’AELS, riceve una carta di soggiorno biometrica recante la sola menzione
 «diritto personale di rimanere».
 
-6 Il cittadino di cui ai capoversi 1 e 4 titolare di una carta non biometrica rilasciata
-dopo il 12 dicembre 2008 secondo le disposizioni del Regolamento (CE)
-n. 1030/200275 o di un documento cartaceo può conservarlo fino alla scadenza della
-sua durata di validità.
+6 Il cittadino di cui ai capoversi 1 e 4 titolare di una carta non biometrica, rilasciata
+
+dopo il 12 dicembre 2008 secondo le disposizioni del regolamento (CE)
+n. 1030/200275, o di un altro documento cartaceo può conservarli fino alla scadenza
+della loro durata di validità.76
 
 71
 
@@ -2089,6 +2090,7 @@ sua durata di validità.
 73
 74
 75
+76
 
 R (CE) n. 1030/2002 del Consiglio del 13 giu. 2002 che istituisce un modello uniforme
 per i permessi di soggiorno rilasciati a cittadini di paesi terzi, GU L 157 del 15.6.2002,
@@ -2097,9 +2099,9 @@ Nuovo testo giusta il n. I dell’O del 13 nov. 2013, in vigore dal 1° dic. 201
 (RU 2013 3683).
 RS 0.142.112.681
 RS 0.632.31
-R (CE) n. 1030/2002 del Consiglio del 13 giu. 2002 che istituisce un modello uniforme
-per i permessi di soggiorno rilasciati a cittadini di paesi terzi, nella versione conforme alla
-GU L 157 del 15.6.2002, pag. 1.
+Cfr. nota a piè di pagina relativa all’art. 71c.
+Nuovo testo giusta il n. II dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2637).
 
 29
 
@@ -2178,7 +2180,7 @@ soggiorno alle autorità. Se ciò non è possibile, è fissato a tal fine un ter
 2 L’autorità competente in materia di stranieri può ritirare la carta di soggiorno se
 
 non sono più adempite le condizioni del soggiorno.
-Art. 72a
+Art. 72a77
 
 Lettura delle impronte digitali
 
@@ -2207,13 +2209,20 @@ la constatazione di comportamenti fraudolenti o di nuove modalità che
 richiedono una lettura delle impronte digitali.
 
 2 Il DFGP determina i luoghi e la durata di tali controlli.
-3 La SEM è autorizzata a comunicare i diritti di lettura per i dati del microchip
+3 Può
 
-oggetto di particolare protezione (impronte digitali):
+concludere con gli Stati che si conformano al regolamento (CE)
+n. 1030/200278 e alle disposizioni d’esecuzione emanate in virtù dello stesso trattati
+concernenti la lettura delle impronte digitali registrate nel microchip.
+
+4 La SEM è autorizzata a comunicare i diritti di lettura per le impronte digitali registrati nel microchip:
+
+77
+78
+
 a.
 
-agli Stati con cui il Consiglio federale ha concluso un accordo ai sensi
-dell’articolo 41a capoverso 2 LStr;
+agli Stati con cui il DFGP ha concluso un accordo ai sensi del capoverso 3;
 
 b.
 
@@ -2223,13 +2232,17 @@ c.
 
 alle imprese e agli esercenti di cui al capoverso 1.
 
+Nuovo testo giusta il n. II dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2637).
+Cfr. nota a piè di pagina relativa all’art. 71c.
+
 31
 
 142.201
 
 Migrazione
 
-Capitolo 5a:76
+Capitolo 5a:79
 Centro incaricato di confezionare la carta di soggiorno biometrica
 Art. 72b
 
@@ -2287,7 +2300,7 @@ Obbligo di produzione e di controllo
 
 membri del gruppo d’imprese, di fornirgli segnatamente i documenti seguenti:
 
-76
+79
 
 32
 
@@ -2328,7 +2341,7 @@ conoscenze specifiche e le capacità nel settore delle carte di soggiorno.
 2 I conti annuali devono essere controllati ogni anno nell’ambito di una revisione
 
 ordinaria da un organo di revisione economicamente e giuridicamente indipendente.
-Le imprese abilitate come periti revisori ai sensi dell’ordinanza del 22 agosto 200777
+Le imprese abilitate come periti revisori ai sensi dell’ordinanza del 22 agosto 200780
 sull’abilitazione e la sorveglianza dei revisori possono esercitare la funzione di
 organo di revisione. Alle imprese con sede all’estero sono applicabili le esigenze
 estere corrispondenti.
@@ -2370,7 +2383,7 @@ competente autorità cantonale degli stranieri (art. 88 cpv. 1).
 
 SEM. Nel parere è indicato se le condizioni legali per il ricongiungimento familiare
 sono date.
-77
+80
 
 RS 221.302.3
 
@@ -2390,7 +2403,7 @@ decorre da detto momento.
 fatti valere gravi motivi familiari. Se necessario, i figli con più di 14 anni sono
 sentiti in merito al ricongiungimento. Di regola, l’audizione avviene presso la rappresentanza svizzera nel luogo di residenza.
 5 Nel decidere se accordare il ricongiungimento familiare occorre considerare la
-situazione particolare dei rifugiati ammessi provvisoriamente. Ai familiari di rifugiati ammessi provvisoriamente è applicabile per analogia l’articolo 37 dell’ordinanza 1 sull’asilo dell’11 agosto 199978 relativa a questioni procedurali.
+situazione particolare dei rifugiati ammessi provvisoriamente. Ai familiari di rifugiati ammessi provvisoriamente è applicabile per analogia l’articolo 37 dell’ordinanza 1 sull’asilo dell’11 agosto 199981 relativa a questioni procedurali.
 6 Le disposizioni dei capoversi 1–5 sono applicabili per analogia all’unione dome-
 
 stica registrata di coppie omosessuali.
@@ -2430,7 +2443,7 @@ gravi motivi personali rendono necessario un ulteriore soggiorno in Svizzera.
 
 il coniuge è stato vittima di violenza nel matrimonio, se il matrimonio contratto non
 
-78
+81
 
 34
 
@@ -2441,7 +2454,7 @@ Ammissione, soggiorno ed attività lucrativa. O
 142.201
 
 è espressione della libera volontà di uno degli sposi o se il reinserimento sociale nel
-Paese d’origine appare fortemente compromesso.79
+Paese d’origine appare fortemente compromesso.82
 3 Il termine per il rilascio del permesso di domicilio è retto dall’articolo 34 LStr.
 4 L’integrazione è avvenuta con successo ai sensi del capoverso 1 lettera a nonché
 
@@ -2474,7 +2487,7 @@ le denunce penali;
 
 d.
 
-i provvedimenti ai sensi dell’articolo 28b del Codice civile80; o
+i provvedimenti ai sensi dell’articolo 28b del Codice civile83; o
 
 e.
 
@@ -2483,10 +2496,10 @@ le corrispondenti condanne penali.
 6bis Nell’esame dei gravi motivi personali secondo il capoverso 1 lettera b e secondo
 
 l’articolo 50 capoverso 1 lettera b LStr è tenuto conto delle indicazioni e delle
-informazioni di servizi specializzati.81
+informazioni di servizi specializzati.84
 7 Le disposizioni dei capoversi 1–6bis sono applicabili per analogia all’unione dome-
 
-stica registrata di coppie omosessuali.82
+stica registrata di coppie omosessuali.85
 
 Capitolo 7: Fine del soggiorno
 Art. 78
@@ -2498,14 +2511,14 @@ Aiuto al ritorno e alla reintegrazione
 
 volontarie e obbligatorie verso il Paese d’origine o di provenienza o verso uno Stato
 terzo.
-2 Gli articoli 62–78 dell’ordinanza 2 sull’asilo dell’11 agosto 199983 sono applicabili
+2 Gli articoli 62–78 dell’ordinanza 2 sull’asilo dell’11 agosto 199986 sono applicabili
 per analogia.
 
-79
-80
-81
 82
 83
+84
+85
+86
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1041).
@@ -2600,7 +2613,7 @@ stica registrata di coppie omosessuali.
 
 cano spontaneamente alle autorità cantonali competenti in materia di migrazione il
 ritiro di tali prestazioni da parte di stranieri. Una tale comunicazione non ha luogo se
-lo straniero in questione è titolare del permesso di domicilio e se soggiorna in Svizzera da oltre 15 anni (art. 63 cpv. 2 LStr).84
+lo straniero in questione è titolare del permesso di domicilio e se soggiorna in Svizzera da oltre 15 anni (art. 63 cpv. 2 LStr).87
 6 Allo scopo di accertare il diritto al soggiorno, gli organi d’esecuzione dell’assi-
 
 curazione contro la disoccupazione comunicano spontaneamente alle autorità cantonali degli stranieri il cognome, i nomi, la data di nascita, la nazionalità e l’indirizzo
@@ -2620,32 +2633,32 @@ per i quali non è riconosciuta l’idoneità al collocamento;
 
 d.
 
-il cui versamento delle indennità di disoccupazione termina.85
+il cui versamento delle indennità di disoccupazione termina.88
 
 7 Il capoverso 6 non si applica se gli interessati possiedono un permesso di domici-
 
-lio.86
-Art. 82a87
+lio.89
+Art. 82a90
 
 Comunicazione di dati a uno Stato Dublino
 
 1 Nel
 
 quadro dell’applicazione degli Accordi di associazione alla normativa di
-Dublino88, prima del trasferimento di uno straniero nel competente Stato vincolato
+Dublino91, prima del trasferimento di uno straniero nel competente Stato vincolato
 da uno di tali accordi (Stato Dublino), la SEM trasmette a detto Stato i seguenti dati:
 
-84
-85
-86
 87
-
 88
 89
+90
+
+91
+92
 
 a.
 
-i dati personali di cui all’allegato VI del regolamento (CE) 1560/200389; e
+i dati personali di cui all’allegato VI del regolamento (CE) 1560/200392; e
 
 b.
 
@@ -2680,7 +2693,7 @@ tra professionisti sanitari o persone soggette a un corrispondente segreto profe
 dare il proprio consenso, le informazioni possono essere trasmesse eccezionalmente
 senza consenso esplicito, qualora la tutela di interessi vitali della persona interessata
 o di una terza persona lo richieda.
-3 La procedura è retta dagli articoli 31 e 32 del regolamento (UE) 604/201390 e dagli
+3 La procedura è retta dagli articoli 31 e 32 del regolamento (UE) 604/201393 e dagli
 
 articoli 8 paragrafo 3 e 15a del regolamento (CE) 1560/2003.
 
@@ -2720,7 +2733,7 @@ impiego.
 può essere vincolata a condizioni e oneri, in particolare per quanto concerne il tipo e
 la durata di un’attività lucrativa temporanea in Svizzera.
 
-90
+93
 
 38
 
@@ -2737,15 +2750,15 @@ Ammissione, soggiorno ed attività lucrativa. O
 4 D’intesa con la SEM, invece di decisioni nel singolo caso secondo il capoverso 1
 
 lettera c e il capoverso 2 può essere concessa un’approvazione generale per determinate categorie di stranieri e di domande.
-Art. 83a91
+Art. 83a94
 
 Riconoscimento delle decisioni di allontanamento estere
 
 1 Le autorità cantonali degli stranieri impongono senza formalità, in base alla diret-
 
-tiva 2001/40/CE92, la partenza dalla Svizzera, e se necessario il rinvio coatto, agli
-stranieri che sono già stati allontanati da uno Stato vincolato dagli Accordi di associazione alla normativa di Schengen93 perché non adempievano le condizioni
-d’entrata secondo l’articolo 6 paragrafo 1 del codice frontiere Schengen94.95
+tiva 2001/40/CE95, la partenza dalla Svizzera, e se necessario il rinvio coatto, agli
+stranieri che sono già stati allontanati da uno Stato vincolato dagli Accordi di associazione alla normativa di Schengen96 perché non adempievano le condizioni
+d’entrata secondo l’articolo 6 paragrafo 1 del codice frontiere Schengen97.98
 2 I Cantoni verificano se l’esecuzione dell’allontanamento nello Stato d’origine o di
 
 provenienza è ancora ammissibile, ragionevolmente esigibile e possibile ed emanano
@@ -2753,7 +2766,7 @@ una decisione.
 3 Le
 
 spese di esecuzione dell’allontanamento sono rimborsate conformemente
-all’articolo 7 della direttiva 2001/40/CE e alla decisione 2004/191/CE96. La SEM è
+all’articolo 7 della direttiva 2001/40/CE e alla decisione 2004/191/CE99. La SEM è
 l’organo di contatto ai sensi di detta decisione.
 Art. 84
 
@@ -2761,7 +2774,7 @@ Validità della decisione preliminare
 
 La validità della decisione preliminare delle autorità cantonali preposte al mercato
 del lavoro è di sei mesi. Può essere prorogata per motivi importanti.
-Art. 8597
+Art. 85100
 
 Permessi e decisioni preliminari soggetti ad approvazione
 (art. 30 cpv. 2 e 99 LStr)
@@ -2770,38 +2783,33 @@ Permessi e decisioni preliminari soggetti ad approvazione
 
 soggiorno di breve durata e di dimora, del rilascio dei permessi di domicilio nonché
 
-91
-
-92
-
-93
 94
-
-95
-96
-
-97
 
 Introdotto dal n. I 3 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo
 testo giusta il n. I 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze in seguito a
 innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU
 2015 1849).
+95
 Direttiva 2001/40/CE del Consiglio, del 28 maggio 2001, relativa al riconoscimento
 reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU
 L 149 del 2.6.2001, pag. 34.
+96
 Gli Acc. di associazione alla normativa di Schengen sono menzionati nell’all. 3.
+97
 Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016,
 che istituisce un codice comunitario relativo al regime di attraversamento delle frontiere
 da parte delle persone (codice frontiere Schengen) (versione codificata), versione della
 GU L 77 del 23.3.2016, pag. 1.
+98
 Nuovo testo giusta il n. II dell’O del 4 mag. 2016, in vigore dal 16 mag. 2016
 (RU 2016 1283).
+99
 Decisione 2004/191/CE del Consiglio, del 23 feb. 2004, che definisce i criteri e le
 modalità pratiche per la compensazione degli squilibri finanziari risultanti
 dall’applicazione della direttiva 2001/40/CE del Consiglio relativa al riconoscimento
 reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione
 della GU L 60 del 27.2.2004, pag. 55.
-Nuovo testo giusta il n. I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015
+100 Nuovo testo giusta il n. I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015
 (RU 2015 2739).
 
 39
@@ -2812,11 +2820,9 @@ Migrazione
 
 delle decisioni preliminari delle autorità cantonali preposte al mercato del lavoro
 (art. 83).
-2 Il Dipartimento federale di giustizia e polizia determina in un’ordinanza i casi in
+2 Il DFGP determina in un’ordinanza i casi in cui i permessi di soggiorno di breve
 
-cui i permessi di soggiorno di breve durata, di dimora o di domicilio nonché le
-decisioni preliminari delle autorità preposte al mercato del lavoro devono essere
-sottoposti alla procedura d’approvazione.
+durata, di dimora o di domicilio nonché le decisioni preliminari delle autorità preposte al mercato del lavoro devono essere sottoposti alla procedura d’approvazione.101
 3 L’autorità cantonale degli stranieri (art. 88 cpv. 1) può sottoporre alla SEM per
 
 approvazione una decisione cantonale affinché verifichi se le condizioni previste dal
@@ -2866,14 +2872,19 @@ Rilevamento di dati per stabilire l’identità
 1 Allo scopo di accertare e assicurare l’identità di uno straniero, le autorità compe-
 
 tenti possono, nel contesto dell’esame delle condizioni d’entrata in Svizzera o di una
-procedura nell’ambito del diritto in materia di stranieri, rilevare i seguenti dati
-biometrici:
+101
+
 40
+
+Nuovo testo giusta il n. II dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2637).
 
 Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
+procedura nell’ambito del diritto in materia di stranieri, rilevare i seguenti dati
+biometrici:
 a.
 
 impronte digitali;
@@ -2885,7 +2896,7 @@ fotografie;
 c.
 
 profili del DNA secondo l’articolo 33 della legge federale dell’8 ottobre
-200498 sugli esami genetici sull’essere umano.
+2004102 sugli esami genetici sull’essere umano.
 
 1bis Le impronte digitali e le fotografie di cui al capoverso 1 lettere a e b possono
 essere rilevate o scattate al fine della loro registrazione nel sistema automatico
@@ -2911,37 +2922,30 @@ presenta documenti falsi o falsificati;
 e.
 
 entra in Svizzera o lascia la Svizzera illegalmente o soggiorna illegalmente
-in Svizzera.99
+in Svizzera.103
 
 1ter Allo scopo di accertare e assicurare l’identità dello straniero in questione, le
 autorità di cui all’articolo 4 capoverso 1 lettera e dell’ordinanza del 6 dicembre
-2013100 sul trattamento dei dati segnaletici di natura biometrica possono far registrare i dati segnaletici di natura biometrica in AFIS.101
+2013104 sul trattamento dei dati segnaletici di natura biometrica possono far registrare i dati segnaletici di natura biometrica in AFIS.105
 1quater La SEM può autorizzare un’autorità di cui all’articolo 4 capoverso 1 lettera h
 dell’ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura
 biometrica (autorità committente) a eseguire confronti di dati in AFIS. L’autorità
 committente presenta prima una richiesta scritta alla SEM in cui spiega la necessità
-di eseguire i confronti dei dati per adempiere le sue mansioni.102
+di eseguire i confronti dei dati per adempiere le sue mansioni.106
 1quinquies Esso prepara il risultato di un confronto ai sensi del capoverso 1quater, trasmessogli dal servizio competente per la gestione di AFIS, e lo inoltra all’autorità
-committente.103
-1sexies I dati segnaletici di natura biometrica rilevati dalle autorità di cui all’articolo 4
+committente.107
 
-capoverso 1 lettera h dell’ordinanza del 6 dicembre 2013 sul trattamento dei dati
-segnaletici di natura biometrica non sono registrati in AFIS.104
-
-98
-99
-100
-101
 102
 103
 104
+105
+106
+107
 
 RS 810.12
 Introdotto dal n. 1 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici
 di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 RS 361.3
-Introdotto dal n. 1 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici
-di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 Introdotto dal n. 1 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici
 di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 Introdotto dal n. 1 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici
@@ -2955,18 +2959,22 @@ di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 
 Migrazione
 
+1sexies I dati segnaletici di natura biometrica rilevati dalle autorità di cui all’articolo 4
+
+capoverso 1 lettera h dell’ordinanza del 6 dicembre 2013 sul trattamento dei dati
+segnaletici di natura biometrica non sono registrati in AFIS.108
 2 La trasmissione e la registrazione delle impronte digitali, nonché il trattamento dei
 
 dati personali corrispondenti sono effettuati conformemente all’ordinanza del
-6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica. Le impronte digitali sono cancellate due anni dopo il rilevamento segnaletico.105
+6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica. Le impronte digitali sono cancellate due anni dopo il rilevamento segnaletico.109
 3 Il trattamento, la comunicazione e la registrazione dei dati nonché la loro sicurezza
 
-sono retti dalle pertinenti disposizioni dell’ordinanza del 12 aprile 2006106 concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC), in
+sono retti dalle pertinenti disposizioni dell’ordinanza del 12 aprile 2006110 concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC), in
 particolare dagli articoli 2, 4, 9, 11, nonché 16–19 dell’ordinanza SIMIC.
 4 L’immagine del volto e le due impronte digitali di cui all’articolo 71c sono utilizzate per il rilascio di una carta di soggiorno conformemente al regolamento (CE)
-1030/2002107. L’accesso a tali dati è disciplinato dall’ordinanza SIMIC (allegato 1).108
+1030/2002111. L’accesso a tali dati è disciplinato dall’ordinanza SIMIC (allegato 1).112
 
-Capitolo 10a:109 Eurodac
+Capitolo 10a:113 Eurodac
 Art. 87a
 
 Esperto in dattiloscopia
@@ -2975,30 +2983,24 @@ Esperto in dattiloscopia
 1 Nel quadro delle consultazioni Eurodac secondo l’articolo 111i capoverso 6 LStr,
 
 la verifica delle impronte digitali è affidata a un esperto dei Servizi AFIS DNA dell’Ufficio federale di polizia conformemente all’articolo 102ater LAsi.
-2 La procedura è retta dall’articolo 11 dell’ordinanza 3 dell’11 agosto 1999110 sull’asilo (OAsi 3). L’esperto trasmette il risultato della propria verifica alla SEM,
+2 La procedura è retta dall’articolo 11 dell’ordinanza 3 dell’11 agosto 1999114 sull’asilo (OAsi 3). L’esperto trasmette il risultato della propria verifica alla SEM,
 nonché ai servizi (Corpo guardie di confine, polizie cantonali e comunali) che hanno
 proceduto al confronto Eurodac.
 
-Art. 87b
-
-Diritto d’accesso e diritto di rettifica o di cancellazione dei dati
-Eurodac
-
-La procedura relativa all’esercizio del diritto d’accesso e del diritto di rettifica o di
-cancellazione dei dati Eurodac è retta dall’articolo 11a OAsi 3111.
-
-105
-106
-107
 108
-
 109
-
 110
 111
+112
+
+113
+
+114
 
 42
 
+Introdotto dal n. 1 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici
+di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 Nuovo testo giusta il n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4441).
 RS 142.513
@@ -3009,23 +3011,29 @@ Introdotta dal n. I 1 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze 
 innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
 (RU 2015 1849).
 RS 142.314
-RS 142.314
 
 Ammissione, soggiorno ed attività lucrativa. O
 
-Art. 87c
+Art. 87b
 
 142.201
+
+Diritto d’accesso e diritto di rettifica o di cancellazione dei dati
+Eurodac
+
+La procedura relativa all’esercizio del diritto d’accesso e del diritto di rettifica o di
+cancellazione dei dati Eurodac è retta dall’articolo 11a OAsi 3115.
+Art. 87c
 
 Responsabilità in relazione con la gestione di Eurodac
 
 La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta
-dalla legge del 14 marzo 1958112 sulla responsabilità, in particolare dagli articoli 19a–19c, che si applicano per analogia.
+dalla legge del 14 marzo 1958116 sulla responsabilità, in particolare dagli articoli 19a–19c, che si applicano per analogia.
 Art. 87d
 
 Vigilanza sul trattamento dei dati Eurodac e sicurezza dei dati
 
-Gli articoli 11c e 12 OAsi 3113 si applicano per analogia alla vigilanza sul trattamento dei dati Eurodac e alla sicurezza dei dati.
+Gli articoli 11c e 12 OAsi 3117 si applicano per analogia alla vigilanza sul trattamento dei dati Eurodac e alla sicurezza dei dati.
 
 Capitolo 11: Competenze, comunicazioni e termini
 Art. 88
@@ -3039,7 +3047,7 @@ relative ordinanze d’esecuzione nell’ambito di competenza cantonale.
 
 ordinanze d’esecuzione che non sono stati assegnati né a un’autorità cantonale né a
 un’altra autorità federale.
-Art. 88a114
+Art. 88a118
 
 Situazione particolare dei minorenni non accompagnati
 (art. 64 cpv. 4 e 5 e 64a cpv. 3bis LStr)
@@ -3055,19 +3063,13 @@ di fiducia conformemente all’articolo 64 capoverso 4 o all’articolo 64a capo
 3bis LStr per la durata della procedura d’allontanamento, ma al massimo fino alla
 nomina di un curatore o di un tutore oppure fino al raggiungimento della maggiore
 età.
-3 La persona di fiducia deve disporre di conoscenze del diritto in materia di stranieri
-e del diritto concernente la procedura Dublino. Accompagna e sostiene il minorenne
-non accompagnato nella procedura di allontanamento, comprese le procedure concernenti misure coercitive ordinate secondo gli articoli 73–81 LStr.
-4 Essa adempie segnatamente i compiti seguenti:
 
-a.
+115
+116
+117
+118
 
-112
-113
-114
-
-consulenza nel quadro della procedura di allontanamento e della procedura
-concernente l’adozione di misure coercitive;
+RS 142.314
 RS 170.32
 RS 142.314
 Introdotto dal n. I 1 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
@@ -3079,6 +3081,16 @@ innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 201
 142.201
 
 Migrazione
+
+3 La persona di fiducia deve disporre di conoscenze del diritto in materia di stranieri
+e del diritto concernente la procedura Dublino. Accompagna e sostiene il minorenne
+non accompagnato nella procedura di allontanamento, comprese le procedure concernenti misure coercitive ordinate secondo gli articoli 73–81 LStr.
+4 Essa adempie segnatamente i compiti seguenti:
+
+a.
+
+consulenza nel quadro della procedura di allontanamento e della procedura
+concernente l’adozione di misure coercitive;
 
 b.
 
@@ -3099,12 +3111,17 @@ Art. 89
 Istruzioni della SEM
 
 La SEM emana le istruzioni necessarie per l’esecuzione della presente ordinanza.
-Art. 89a115
+Art. 89a119
 
 Comunicazione di dati personali a uno Stato non vincolato da
 nessuno degli Accordi di associazione alla normativa di Schengen
 
 È data una protezione adeguata dello straniero in questione ai sensi dell’articolo 102c capoverso 3 LAsi se sono fornite garanzie sufficienti, risultanti segnatamente dalle clausole contrattuali, sui punti seguenti:
+
+119
+
+44
+
 a.
 
 i principi della legittimità e della buona fede nel trattamento dei dati nonché
@@ -3143,6 +3160,11 @@ i.
 
 lo straniero in questione ha il diritto di essere informato sui dati che lo
 riguardano;
+Introdotto dal n. I 3 dell’O del 22 ott. 2008, in vigore dal 12 dic. 2008 (RU 2008 5421).
+
+Ammissione, soggiorno ed attività lucrativa. O
+
+142.201
 
 j.
 
@@ -3157,17 +3179,8 @@ Art. 90
 Calcolo dei termini
 
 Nel calcolo dei termini di notificazione è computato il giorno dell’arrivo in Svizzera.
-115
 
-44
-
-Introdotto dal n. I 3 dell’O del 22 ott. 2008, in vigore dal 12 dic. 2008 (RU 2008 5421).
-
-Ammissione, soggiorno ed attività lucrativa. O
-
-142.201
-
-Capitolo 11a:116 Disposizioni penali
+Capitolo 11a:120 Disposizioni penali
 (art. 120 cpv. 2 LStr)
 
 Art. 90a
@@ -3180,46 +3193,34 @@ Art. 91
 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
+
+120
+121
+122
+123
+124
+125
+
 1.
 
-l’ordinanza d’esecuzione del 1° marzo 1949117 della legge federale concernente la dimora e il domicilio degli stranieri;
+l’ordinanza d’esecuzione del 1° marzo 1949121 della legge federale concernente la dimora e il domicilio degli stranieri;
 
 2.
 
-l’ordinanza del 20 aprile 1983118 concernente la procedura di approvazione
+l’ordinanza del 20 aprile 1983122 concernente la procedura di approvazione
 nel diritto in materia di stranieri;
 
 3.
 
-l’ordinanza del 20 gennaio 1971119 concernente la notificazione degli stranieri partenti;
+l’ordinanza del 20 gennaio 1971123 concernente la notificazione degli stranieri partenti;
 
 4.
 
-l’ordinanza del 19 gennaio 1965120 concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
+l’ordinanza del 19 gennaio 1965124 concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
 
 5.
 
-l’ordinanza del 6 ottobre 1986121 che limita l’effettivo degli stranieri.
-
-Art. 91a122
-
-Disposizione transitoria concernente i contingenti autonomi per i
-cittadini della Croazia
-
-1 Fino all’entrata in vigore del protocollo relativo all’estensione dell’accordo sulla
-
-libera circolazione delle persone alla Croazia, la Confederazione dispone di contingenti annuali supplementari per il rilascio di permessi di soggiorno di breve durata ai
-sensi dell’articolo 19 e di permessi di dimora ai sensi dell’articolo 20 ai cittadini
-della Croazia.
-
-116
-117
-118
-119
-120
-121
-
-122
+l’ordinanza del 6 ottobre 1986125 che limita l’effettivo degli stranieri.
 
 Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
 [RU 1949 233, 1980 1730 art. 16, 1983 534, 1986 1791 art. 57 cpv. 2, 1987 1669 art. 13
@@ -3232,15 +3233,22 @@ all. 3 n.1]
 1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
 2002 1769 3571 4167 n. II, 2004 4389 5397, 2005 4841, 2006 1945 all. 3
 n. 12 4705 n. II 87 4739 n. I 4 4869 n. I 6, 2007 4967]
-Introdotto dal n. I dell’O del 18 giu. 2008 (RU 2008 2737). Nuovo testo giusta n. I dell’O
-del 29 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 4371, 2014 997).
 
 45
 
 142.201
+Art. 91a126
 
 Migrazione
 
+Disposizione transitoria concernente i contingenti autonomi per i
+cittadini della Croazia
+
+1 Fino all’entrata in vigore del protocollo relativo all’estensione dell’accordo sulla
+
+libera circolazione delle persone alla Croazia, la Confederazione dispone di contingenti annuali supplementari per il rilascio di permessi di soggiorno di breve durata ai
+sensi dell’articolo 19 e di permessi di dimora ai sensi dell’articolo 20 ai cittadini
+della Croazia.
 2 Per le persone di cui al capoverso 1, la Confederazione dispone pro rata temporis
 
 dei contingenti annuali seguenti:
@@ -3258,13 +3266,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
+126
+
 46
+
+Introdotto dal n. I dell’O del 18 giu. 2008 (RU 2008 2737). Nuovo testo giusta n. I dell’O
+del 29 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 4371, 2014 997).
 
 142.201
 
 Ammissione, soggiorno ed attività lucrativa. O
 
-Allegato 1123
+Allegato 1127
 (art. 19 e 19a)
 
 Contingenti dei permessi di soggiorno di breve durata
@@ -3332,7 +3345,7 @@ Giura
 Contingente a disposizione della Confederazione: 2000
 
 2. I contingenti sono validi dal 1°gennaio 2016 al 31 dicembre 2016.
-3. I contingenti liberati in virtù della modifica del 28 novembre 2014124 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
+3. I contingenti liberati in virtù della modifica del 28 novembre 2014128 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
 computati sul contingente della Confederazione (n. 1 lett. b).
 4. I contingenti dei permessi di soggiorno di breve durata per le persone di cui
 all’articolo 19a sono stabiliti complessivamente a 2000:
@@ -3358,11 +3371,11 @@ trimestralmente.
 ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
 sul primo trimestre dell’anno successivo.
 
-123
+127
 
 Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4737).
-124 RU 2014 4441
+128 RU 2014 4441
 
 47
 
@@ -3370,7 +3383,7 @@ Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 
 
 Migrazione
 
-Allegato 2125
+Allegato 2129
 (art. 20 e 20a)
 
 Contingenti dei permessi di dimora
@@ -3438,7 +3451,7 @@ Giura
 Contingente a disposizione della Confederazione: 1250
 
 2. I contingenti sono validi dal 1°gennaio 2016 al 31 dicembre 2016.
-3. I contingenti liberati in virtù della modifica del 28 novembre 2014126 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
+3. I contingenti liberati in virtù della modifica del 28 novembre 2014130 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
 computati sul contingente della Confederazione (n. 1 lett. b).
 4. I contingenti dei permessi di dimora per le persone di cui all’articolo 20a sono
 stabiliti complessivamente a 250:
@@ -3464,11 +3477,11 @@ trimestralmente.
 ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
 sul primo trimestre dell’anno successivo.
 
-125
+129
 
 Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4737).
-126 RU 2014 4441
+130 RU 2014 4441
 
 48
 
@@ -3476,35 +3489,35 @@ Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 
 
 Ammissione, soggiorno ed attività lucrativa. O
 
-Allegato 3127
+Allegato 3131
 (art. 1 cpv. 2)
 
 Accordi d’associazione a Schengen
 Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
-127
-128
-129
-130
 131
 132
 133
+134
+135
+136
+137
 
 a.
 
-Accordo del 26 ottobre 2004128 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 2004132 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 b.
 
-Accordo del 26 ottobre 2004129 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
+Accordo del 26 ottobre 2004133 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
 comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
 esecutivi;
 
 c.
 
-Convenzione del 22 settembre 2011130 tra l’Unione europea e la Repubblica
+Convenzione del 22 settembre 2011134 tra l’Unione europea e la Repubblica
 d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che
 assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per
 quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di
@@ -3512,18 +3525,18 @@ Schengen;
 
 d.
 
-Accordo del 17 dicembre 2004131 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004135 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-Accordo del 28 aprile 2005132 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 2005136 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
 
 f.
 
-Protocollo del 28 febbraio 2008133 tra la Confederazione Svizzera, l’Unione
+Protocollo del 28 febbraio 2008137 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea, riguardante l’associazione della
@@ -3546,44 +3559,44 @@ RS 0.362.311
 
 Migrazione
 
-Allegato 4134
+Allegato 4138
 (art. 1 cpv. 3)
 
 Accordi di associazione alla normativa di Dublino
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi
 seguenti:
 
-134
-
-135
-136
-137
 138
+
+139
+140
+141
+142
 
 50
 
 a.
 
-Accordo del 26 ottobre 2004135 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
+Accordo del 26 ottobre 2004139 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
 lo Stato competente per l’esame di una domanda di asilo introdotta in uno
 degli Stati membri o in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 2004136 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004140 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 2008137 tra la Confederazione Svizzera, Comunità
+Protocollo del 28 febbraio 2008141 tra la Confederazione Svizzera, Comunità
 europea e il Principato del Liechtenstein dell’accordo tra la Confederazione
 Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di
 asilo introdotta in uno degli Stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 2008138 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 2008142 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
