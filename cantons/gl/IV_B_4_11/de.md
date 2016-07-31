@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/11"
 title: "Reglement für die Abschlussprüfung an der Fachmittelschule Glarus"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/36905/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/36907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7332"
 format: "pdf"
 ---
@@ -12,51 +12,49 @@ format: "pdf"
 IV B/4/11
 Reglement für die Abschlussprüfung an der
 Fachmittelschule Glarus *
-Vom 29. April 2003 (Stand 1. August 2014)
+Vom 29. April 2003 (Stand 1. August 2016)
 
 Der Kantonsschulrat,
-gestützt auf Artikel 10 Absatz 4 der Schulordnung der Kantonsschule 1), *
+gestützt auf Artikel 10 Absatz 4 der Schulordnung der Kantonsschule1), *
 erlässt folgendes Reglement:
 Art. 1 *
 
 Grundsatz
 
+Am Ende der Fachmittelschule (FMS) wird eine Abschlussprüfung durchgeführt.
 1
 
-Am Ende der Fachmittelschule (FMS) wird eine Abschlussprüfung durchgeführt.
 Art. 2 *
 
 Zulassung zur Prüfung
 
+Zur Abschlussprüfung werden Lernende der Fachmittelschule zugelassen,
+die den Unterricht mindestens seit Beginn des letzten Jahres besucht ha ben.
 1
 
-Zur Abschlussprüfung werden Lernende der Fachmittelschule zugelassen,
-die den Unterricht mindestens seit Beginn des letzten Jahres besucht haben.
 Art. 3
 
 Aufsicht
-
-1
 
 Die Prüfungen stehen unter Aufsicht der kantonalen Maturitätsprüfungskommission.
 2
 Der Leiter oder die Leiterin der Fachmittelschule nimmt an den Sitzungen,
 welche die Abschlussprüfungen betreffen, mit beratender Stimme teil. *
+1
+
 Art. 4
 
 Zeitpunkt der Prüfungen
-
-1
 
 Die Abschlussprüfungen finden am Ende des letzten Semesters statt; die
 schriftlichen Prüfungen in den Sprachfächern können vorgezogen werden. *
 2
 Die Prüfungen sind nicht öffentlich.
+1
+
 Art. 5
 
 Prüfungsfächer; Prüfungsarten
-
-1
 
 In jedem der folgenden Grundlagenfächer findet eine Prüfung statt: *
 a.
@@ -65,11 +63,10 @@ b.
 Italienisch oder Englisch oder Französisch: schriftlich und mündlich;
 c.
 Mathematik: schriftlich;
-d.
-Naturwissenschaften: schriftlich oder mündlich;
-e.
-Gesellschaftswissenschaften: schriftlich oder mündlich;
+d. * Biologie: schriftlich oder mündlich;
+e. * Geografie oder Geschichte: schriftlich oder mündlich;
 f. * Berufsfeld Pädagogik: Musik praktisch/mündlich;
+1
 
 1)
 
@@ -94,17 +91,15 @@ Art. 6
 
 Umfang und Abnahme der Prüfungen
 
-1
-
-Die Prüfungen umfassen im Allgemeinen den Stoff der ganzen Unterrichts zeit. Es soll mehr Gewicht auf das Verständnis der Zusammenhänge als auf
+Die Prüfungen umfassen im Allgemeinen den Stoff der ganzen Unterrichtszeit. Es soll mehr Gewicht auf das Verständnis der Zusammenhänge als auf
 den Umfang der erworbenen Kenntnisse gelegt werden.
 2
 Die Prüfungen werden durch die Fachlehrpersonen der betreffenden Klassen ausgearbeitet und unter Beizug von Experten und Expertinnen abgenommen. Als Experten und Expertinnen wirken in erster Linie Maturitätsprüfungsexpertinnen und -experten. *
+1
+
 Art. 7
 
 Rahmenbedingungen der Prüfungen *
-
-1
 
 Eine schriftliche Prüfung dauert höchstens vier Stunden. Am gleichen Tag
 darf nur eine schriftliche Prüfung durchgeführt werden.
@@ -117,6 +112,8 @@ Im Sport und der Musik dauert die praktische bzw. praktisch/mündliche
 Prüfung pro Kandidatin bzw. Kandidat 15–20 Minuten. *
 5
 In den berufsfeldbezogenen Fächern dauern die Prüfungen je 3–4 Stunden. *
+1
+
 Art. 8 *
 
 ……
@@ -140,8 +137,6 @@ Art. 12
 
 Selbstständige Arbeit
 
-1
-
 Das Thema der selbstständigen Arbeit wird zusammen mit einer Fachlehrperson der FMS vor den Frühlingsferien des zweiten Jahres festgelegt. *
 2
 Die selbstständige Arbeit kann einzeln oder im Team erarbeitet werden; sie
@@ -155,26 +150,28 @@ und einem Referenten oder einer Referentin gemeinsam beurteilt und bewertet.
 5
 Wird die selbstständige Arbeit durch ein Team ausgeführt, kann sie für die
 Lernenden einzeln oder für das Team als Ganzes bewertet werden. *
+1
+
 Art. 13 *
 
 Fächer des Fachmittelschulausweises
 
-1
-
 Als Fächer des Fachmittelschulausweises gelten die Grundlagenfächer des
 dritten Jahres, die Fächer des gewählten berufsfeldbezogenen Bereichs und
 die selbstständige Arbeit.
+1
+
 Art. 14
 
 Noten
-
-1
 
 Die Noten des Fachmittelschulausweises werden in ganzen oder halben
 Noten ausgedrückt. *
 2
 6 ist die beste, 1 die geringste Note. 6, 5–6, 5, 4–5 und 4 sind die Noten für
-genügende Leistungen; 3–4, 3, 2–3, 2, 1–2 und 1 sind die Noten für ungenü gende Leistungen.
+genügende Leistungen; 3–4, 3, 2–3, 2, 1–2 und 1 sind die Noten für ungenügende Leistungen.
+1
+
 Art. 15
 
 Ermittlung der Noten
@@ -203,8 +200,6 @@ Art. 16 *
 
 Erteilung des Fachmittelschulausweises
 
-1
-
 Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig: *
 a.
 der Durchschnitt aus allen Noten des Fachmittelschulausweises mindestens 4,0 beträgt,
@@ -214,9 +209,9 @@ und
 c.
 die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als
 2,0 Punkte beträgt.
-Art. 16a * Fachmaturität
 1
 
+Art. 16a * Fachmaturität
 In den Berufsfeldern Gesundheit sowie Kommunikation und Information
 kann nach bestandenem Abschluss der FMS die Fachmaturität erlangt werden.
 2
@@ -228,26 +223,27 @@ eine mindestens genügende Fachmaturitätsarbeit.
 3
 Die Fachmaturitätsarbeit wird von einer Fachlehrperson der FMS Glarus
 betreut und zusammen mit einer Fachperson aus der Praxis bewertet.
+1
+
 Art. 17 *
 
 Entscheid
 
+Der Entscheid über die Erteilung des Fachmittelschul- oder des Fachmaturitätsausweises wird durch die Konferenz der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren gefällt. Die Leitung der Konferenz übernimmt der Präsident oder die Präsidentin der Maturitätsprüfungskommission. *
 1
 
-Der Entscheid über die Erteilung des Fachmittelschul- oder des Fachmaturitätsausweises wird durch die Konferenz der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren gefällt. Die Leitung der Konferenz übernimmt der Präsident oder die Präsidentin der Maturitätsprüfungskommission. *
 Art. 18
 
 Wiederholung der Prüfung
-
-1
 
 Eine Kandidatin bzw. ein Kandidat, welche(r) die Prüfung nicht bestanden
 hat, kann zu einer zweiten Prüfung erst zugelassen werden, wenn sie bzw.
 er den Unterricht des letzten Jahres wiederholt hat.
 2
 Der Unterricht des letzten Jahres kann nur einmal wiederholt werden.
-Art. 19
 1
+
+Art. 19
 
 Unregelmässigkeiten
 
@@ -257,6 +253,7 @@ durch die Maturitätsprüfungskommission. *
 2
 In schweren Fällen kann der Kantonsschulrat der Kandidatin bzw. dem
 Kandidaten auf Antrag der Maturitätsprüfungskommission eine Wiederholung der Prüfung verweigern.
+1
 
 4
 
@@ -264,8 +261,6 @@ IV B/4/11
 Art. 20 *
 
 Fachmittelschulausweis
-
-1
 
 Der Fachmittelschulausweis enthält:
 a.
@@ -283,9 +278,9 @@ den Ort und das Datum;
 h.
 die Unterschrift des Bildungsdirektors oder der Bildungsdirektorin und
 des Leiters oder der Leiterin der FMS.
-Art. 20a * Fachmaturitätsausweis
 1
 
+Art. 20a * Fachmaturitätsausweis
 Der Fachmaturitätsausweis enthält:
 a.
 die Aufschrift «Kanton Glarus» und «Fachmittelschule Glarus»;
@@ -304,22 +299,23 @@ den Ort und das Datum;
 h.
 die Unterschrift des Bildungsdirektors oder der Bildungsdirektorin und
 des Leiters oder der Leiterin der FMS.
+1
+
 Art. 21
 
 Rechtsmittel
 
-1
-
 Gegen Entscheide, die gestützt auf dieses Reglement gefällt wurden, kann
 Beschwerde gemäss der Schulordnung der Kantonsschule geführt werden.
+1
+
 Art. 22
 
 Inkrafttreten
 
-1
-
 Dieses Reglement tritt am 1. August 2003 in Kraft und ersetzt das Reglement vom 30. April 1991 über die Diplomprüfung an der Diplommittelschule
 der Kantonsschule.
+1
 
 5
 
@@ -518,6 +514,26 @@ SBE 2014 61
 
 14.08.2014
 
+01.08.2016
+
+Art. 5 Abs. 1, d.
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2016
+
+Art. 5 Abs. 1, e.
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
 01.08.2014
 
 Art. 5 Abs. 1, f.
@@ -686,6 +702,19 @@ geändert
 
 SBE 2014 61
 
+6
+
+IV B/4/11
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
 14.08.2014
 
 01.08.2014
@@ -705,19 +734,6 @@ Art. 16 Abs. 1
 geändert
 
 SBE 2014 61
-
-6
-
-IV B/4/11
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
 
 14.08.2014
 
@@ -849,6 +865,26 @@ Art. 5 Abs. 1
 14.08.2014
 
 01.08.2014
+
+geändert
+
+SBE 2014 61
+
+Art. 5 Abs. 1, d.
+
+14.08.2014
+
+01.08.2016
+
+geändert
+
+SBE 2014 61
+
+Art. 5 Abs. 1, e.
+
+14.08.2014
+
+01.08.2016
 
 geändert
 
@@ -1134,6 +1170,19 @@ eingefügt
 
 SBE 2014 61
 
+8
+
+IV B/4/11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 17
 
 08.06.2004
@@ -1153,19 +1202,6 @@ Art. 17 Abs. 1
 geändert
 
 SBE 2014 61
-
-8
-
-IV B/4/11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 19 Abs. 1
 
