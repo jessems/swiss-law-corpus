@@ -1,181 +1,125 @@
 ---
 jurisdiction: "TG"
 number: "187.144"
-title: "Empfehlungen des Evangelischen Kirchenrates des Kantons Thurgau betreffend die Abgeltung von Leistungen zwischen Kirchgemeinden"
+title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Abgeltung von kirchlichen Diensten zwischen Kirchgemeinden"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/88650/de"
+version: "2016-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.144/versions/2039/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17937"
-format: "pdf"
+format: "lexwork"
 ---
 
 187.144
 
-Empfehlungen des Evangelischen Kirchenrates des
-Kantons Thurgau betreffend die Abgeltung von Leistungen
-zwischen Kirchgemeinden
-vom 6. Februar 2002 (Stand 1. April 2002)
+Verordnung der Evangelischen Synode des Kantons Thurgau über die Abgeltung von kirchlichen Diensten zwischen Kirchgemeinden
 
-Gestützt auf § 6 und § 7 der Verordnung der Synode über Entschädigungen in der
-Evangelischen Landeskirche des Kantons Thurgau vom 25. Juni 20011) erlässt der
-Evangelische Kirchenrat des Kantons Thurgau folgende Empfehlungen:
+vom 30.11.2015 (Stand 01.08.2016)
 
-1. Religionsunterricht
-§ 1
-Grundsatz
-1 Die Kirchenpflege der Standortgemeinde einer Schule stellt den Kirchgemeinden,
-aus denen Kinder den Religionsunterricht besuchen, Rechnung zur Abgeltung von
-Leistungen im Bereich des Religionsunterrichtes.
-2 Die Abgeltung erfolgt durch eine Pauschale pro Kind und Jahreslektion gemäss den
-jeweils am 15. Januar von der Standortgemeinde erhobenen Statistiken.
-§ 2
-Pauschale
-1 Die Gesamtkosten einer Jahreslektion pro Religionsklasse ergeben sich aus den
-Bruttolohnkosten und dem Aufwand für Schulmaterial und Medien. Kosten für die
-Raumbenützung, auch solche ausserhalb von Schulräumen, werden nicht verrechnet.
-2 Für die Verrechnungspauschale werden pro Kind und Jahreslektion folgende Ansätze empfohlen:
-1.
-Mittelstufe
-Fr. 250.–
-2.
-Oberstufe
-Fr. 300.–
-3.
-Sonderklasse
-Fr. 400.–
-3 Sind höhere Ansätze ausgewiesen, dürfen diese bei der pauschalen Verrechnung
-125 % der Beträge gemäss Absatz 2 nicht überschreiten.
-4 Für Konfirmandinnen und Konfirmanden im Konfirmationsunterricht können die
-Ansätze der Oberstufe übernommen und für besondere zusätzliche Anlässe wie Lager oder Reisen pauschale Abgeltungen vereinbart werden.
+# 1. Grundsatz
 
-1)
+###### § 1 Gesetzliche Grundlage
 
-187.143
+<sup>1</sup> Die Kirchenordnung vom 17. Februar 2014[^1] hält in § 13 fest, dass für kirchliche Dienste auf dem Gebiet der Landeskirche des Kantons Thurgau, jedoch ausserhalb der Kirchgemeinde des Wohnsitzes, die anfallenden Kosten bei Angehörigen der Evangelischen Landeskirche des Kantons Thurgau grundsätzlich unter den Kirchgemeinden verrechnet werden.
 
-* Änderungstabelle am Schluss des Erlasses
+###### § 2 Verrechenbare Dienste
 
-1
+<sup>1</sup> Unter den Kirchgemeinden gegenseitig verrechnet werden insbesondere die Kosten für Religionsunterricht, Trauungen und Abdankungen.
 
-187.144
+# 2. Religions- und Konfirmationsunterricht
 
-Empfehlungen des Evang. Kirchenrates - Abgeltung von Leistungen
+###### § 3 Rechnungstellung Religionsunterrricht
 
-§ 3
-Verzicht auf Verrechnung
-1 Wird der Unterricht ökumenisch erteilt, trägt grundsätzlich jene Kirchgemeinde die
-Kosten, welche den Katecheten oder die Katechetin einsetzt.
-2 Bei ungefähr gleich grossem Einsatz von Katecheten oder Katechetinnen beider
-Konfessionen soll auf eine gegenseitige Verrechnung verzichtet werden.
-§ 4
-Ausserkantonale Schüler und Schülerinnen
-1 Für Schüler und Schülerinnen, deren Eltern den steuerrechtlichen Wohnsitz ausserhalb der Kirchgemeinden des Kantons haben, trägt die Landeskirche die Kosten.
-2 Die Rechnung ist an das Quästorat der Evangelischen Landeskirche des Kantons
-Thurgau, Bankplatz 5, 8500 Frauenfeld, zu richten.
+<sup>1</sup> Die Kirchenpflege der Standortgemeinde einer Schule stellt den Kirchgemeinden, aus denen Kinder den Religionsunterricht besuchen, Rechnung zur Abgeltung von Leistungen im Bereich des Religionsunterrichts.
 
-2. Trauungen
-§ 5
-Grundsatz
-1 Bei Brautpaaren, die ihren steuerrechtlichen Wohnsitz nicht in der Kirchgemeinde
-haben, in der sie heiraten, kann die Kirchenpflege des Trauungsortes Kosten verrechnen.
-2 Grundsätzlich trägt jene Kirchgemeinde die Kosten, in der das Brautpaar den steuerrechtlichen Wohnsitz hat. Schliesst diese Gemeinde die Kostenübernahme aus,
-trägt das Brautpaar die Kosten.
-3 Abklärungen über die Kostentragung sind vor der Trauung zu treffen.
-§ 6
-Verzicht auf Verrechnung
-1 Ist die Braut oder der Bräutigam in der Kirchgemeinde aufgewachsen oder sind
-ihre oder seine Eltern Steuerzahler in der Gemeinde, soll auf die Verrechnung verzichtet werden.
-§ 7
-Verrechnung
-1 Zu den verrechenbaren Kosten gehören insbesondere:
-1.
-Mesmerdienst
-Fr. 100.–
-2.
-Orgeldienst
-Fr. 150.–
-Die Mitwirkung von weiteren Musizierenden geht zu Lasten des Brautpaares. Die
-Kirchgemeinde kann allenfalls auch einen Betrag von Fr. 100.– für die Kirchenbenützung verrechnen.
-2 Sind höhere Kosten ausgewiesen, dürfen diese bei der pauschalen Verrechnung
-125 % der Beträge gemäss Absatz 1 und den Gesamtbetrag von Fr. 400.– nicht überschreiten.
+###### § 4 Pauschale
 
-2
+<sup>1</sup> Die Abgeltung erfolgt durch eine Pauschale pro Schüler oder Schülerin und Jahreslektion gemäss den jeweils am 15. Januar von der Gemeinde des Durchführungsortes erhobenen Statistiken.
 
-Empfehlungen des Evang. Kirchenrates - Abgeltung von Leistungen
+<sup>2</sup> Für die Verrechnungspauschale kommen pro Kind und Jahreslektion im Religionsunterricht folgende Ansätze zur Anwendung:
 
-187.144
+- 1. Primarschule:
+- 2. Sekundarschule:
 
-Auf eine Verrechnung von Kosten für den Pfarrer oder die Pfarrerin soll verzichtet
-werden, soweit der Kirchgemeinde des Trauungsortes nicht zusätzliche Stellvertretungskosten anfallen. In den übrigen Fällen sind allfällige Forderungen des Pfarrers
-oder der Pfarrerin direkt mit dem Brautpaar zu vereinbaren.
-3
+<sup>3</sup> Sind höhere Kosten in Privat- und Sonderschulen ausgewiesen, ist ein Ansatz bis max. 250 % der obigen Beträge zulässig.
 
-§ 8
-Ökumenische Trauung
-1 Findet eine ökumenische Trauung in einer evangelischen Kirche statt, wird das Ge such um Kostenübernahme jener Kirchgemeinde gestellt, in der der evangelische
-Konfessionsteil des Brautpaares den steuerrechtlichen Wohnsitz hat.
-2 In paritätischen Kirchen kann die evangelische Kirchgemeinde jene Kosten ver rechnen, die durch die von ihr geleisteten Mesmer- oder Orgeldienste anfallen.
+###### § 5 Zusatzaufwendungen
 
-3. Abdankungen
-§ 9
-Grundsatz
-1 Bei Abdankungsfeiern für Verstorbene, die ihren steuerrechtlichen Wohnsitz nicht
-in der Kirchgemeinde hatten, kann die Kirchenpflege des Abdankungsortes Kosten
-verrechnen.
-2 Grundsätzlich trägt jene Kirchgemeinde die Kosten, in welcher der oder die Verstorbene den steuerrechtlichen Wohnsitz hatte. Schliesst diese Gemeinde die Kostenübernahme aus, tragen die Angehörigen die Kosten.
-§ 10
-Verzicht auf Verrechnung
-1 War der oder die Verstorbene in der Kirchgemeinde steuerpflichtig und nicht länger
-als zehn Jahre aus der Gemeinde weggezogen, soll auf die Verrechnung verzichtet
-werden.
-§ 11
-Verrechnung
-1 Zu den verrechenbaren Kosten gehören insbesondere:
-1.
-Mesmerdienst
-Fr. 100.–
-2.
-Orgeldienst
-Fr. 150.–
-Die Mitwirkung von weiteren Musizierenden geht zu Lasten der Hinterbliebenen.
-Die Kirchgemeinde kann allenfalls auch einen Betrag von Fr. 100.– für die Kirchenbenutzung verrechnen.
-2 Sind höhere Kosten ausgewiesen, dürfen diese bei der pauschalen Verrechnung
-125 % der Beträge gemäss Absatz 1 und den Gesamtbetrag von Fr. 400.– nicht überschreiten.
+<sup>1</sup> Zusätzliche Aufwendungen für Aktivitäten und Dienstleistungen, die zum Religionsunterricht gehören, werden nach Aufwand in Rechnung gestellt, namentlich im Zusammenhang mit Exkursionen, Lagern und Überreichen von Bibeln.
 
-3
+###### § 6 Ausserkantonale Schüler und Schülerinnen
 
-187.144
+<sup>1</sup> Für Schüler und Schülerinnen, deren Eltern den Wohnsitz ausserhalb der Kirchgemeinden der Evangelischen Landeskirche des Kantons Thurgau haben, trägt die Landeskirche die Kosten.
 
-Empfehlungen des Evang. Kirchenrates - Abgeltung von Leistungen
+###### § 7 Rechnungstellung Konfirmationsunterricht
 
-Auf eine Verrechnung von Kosten für den Pfarrer oder die Pfarrerin soll verzichtet
-werden, soweit der Kirchgemeinde des Abdankungsortes nicht zusätzliche Stellvertretungskosten anfallen. In den übrigen Fällen sind allfällige Forderungen des Pfarrers oder der Pfarrerin direkt mit den Hinterbliebenen zu vereinbaren.
-3
+<sup>1</sup> Im Fall eines auswärtigen Besuchs des Konfirmationsunterrichts können der Kirchgemeinde des Wohnsitzes nur die Zusatzaufwendungen in Rechnung gestellt werden, nicht jedoch reine Unterrichtskosten. Zu den Zusatzaufwendungen gehören namentlich Lager, Exkursionen und das Ausstellen von Konfirmationsurkunden.
 
-4. Schlussbestimmung
-§ 12
-Inkraftsetzung
-1 Diese Empfehlungen treten auf den 1. April 2002 in Kraft.
+<sup>2</sup> Die Kirchgemeinde des Wohnsitzes kann die Kostenbeteiligung begrenzen auf den durchschnittlichen Pro-Kopf-Betrag, der für die analogen Aufwendungen bei einem Durchlaufen des Konfirmationskurses in der eigenen Gemeinde angefallen wäre.
 
-4
+# 3. Trauungen
 
-Empfehlungen des Evang. Kirchenrates - Abgeltung von Leistungen
+###### § 8 Rechnungstellung
 
-187.144
+<sup>1</sup> Bei Brautpaaren, die eine kirchliche Trauung in einer Kirchgemeinde der Evangelischen Landeskirche des Kantons Thurgau in Anspruch nehmen, ihren Wohnsitz jedoch in einer andern Kirchgemeinde des Kantons haben, stellt die Kirchenpflege des Trauungsortes Rechnung an die Kirchgemeinde des Wohnsitzes, den das Brautpaar zum Zeitpunkt der kirchlichen Trauung hat
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+###### § 9 Verrechenbare Leistungen
 
-Beschluss
-06.02.2002
+<sup>1</sup> In Rechnung gestellt werden können die Aufwendungen für die üblichen Infrastrukturkosten, namentlich Kirchenbenutzung, Mesmerdienst, Reinigung, Heizung, Traubibel und Orgeldienst, nicht jedoch für den die Trauung durchführenden Pfarrer oder die Pfarrerin.
 
-Inkrafttreten
-01.04.2002
+<sup>2</sup> Übernehmen Pfarrer oder Pfarrerinnen die Durchführung einer Trauung, zu der sie nicht verpflichtet wären, haben sie sich direkt mit dem Brautpaar über eine allfällige Entschädigung zu verständigen. Als Richtlinie können die Ansätze gemäss Entschädigungsverordnung[^2] gelten.
 
-Änderung
-Erstfassung
+###### § 10 Ansätze
 
-Amtsblatt
-keine Angabe
+<sup>1</sup> Es kommen folgende Ansätze zur Anwendung:
 
-5
+- 1. Kirchenbenutzung:
+- 2. Mesmerdienst:
+- 3. Orgeldienst:
+
+###### § 11 Recht zur Rechnungstellung
+
+<sup>1</sup> Das Recht zur Rechnungstellung hat die Kirchenvorsteherschaft jener Kirchgemeinde, bei der der Aufwand und die Kosten auch tatsächlich anfallen.
+
+<sup>2</sup> Bei Kirchen, die in Privatbesitz, im Besitz politischer Gemeinden oder paritätisch im Besitz zweier Kirchgemeinden sind, ist die Regelung betreffend allfällige Kosten für die Kirchenbenutzung und deren Weiterverrechnung zwischen Standortkirchgemeinde und Eigentümerin beziehungsweise Miteigentümerin zu treffen.
+
+# 4. Abdankungen
+
+###### § 12 Rechnungstellung
+
+<sup>1</sup> Bei Abdankungsfeiern für Verstorbene, die Mitglieder der Evangelischen Landeskirche Thurgau gewesen waren, ihren letzten Wohnsitz aber nicht am Ort der Abdankung hatten, stellt die Kirchenpflege des Abdankungsortes Rechnung an die Kirchgemeinde des Wohnsitzes der Verstorbenen.
+
+###### § 13 Verrechenbare Leistungen
+
+<sup>1</sup> In Rechnung gestellt werden können die Aufwendungen für die üblichen Infrastrukturkosten, namentlich Kirchenbenutzung, Mesmerdienst, Heizung und Orgeldienst, nicht jedoch für den die Abdankung durchführenden Pfarrer oder die Pfarrerin.
+
+<sup>2</sup> Übernehmen Pfarrer oder Pfarrerinnen die Durchführung einer Abdankung, zu der sie nicht verpflichtet wären, haben sie sich direkt mit den Angehörigen der Verstorbenen über eine allfällige Entschädigung zu verständigen. Als Richtlinie können die Ansätze gemäss Entschädigungsverordnung gelten.
+
+###### § 14 Ansätze
+
+<sup>1</sup> Es kommen folgende Ansätze zur Anwendung:
+
+- 1. Kirchenbenutzung:
+- 2. Mesmerdienst:
+- 3. Orgeldienst:
+
+# 5. Übergangs- und Schlussbestimmungen
+
+###### § 15 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Diese Verordnung ersetzt die Empfehlungen des Evangelischen Kirchenrates des Kantons Thurgau betreffend Abgeltung von Leistungen zwischen Kirchgemeinden vom 6. Februar 2002.
+
+###### § 16 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf einen vom Kirchenrat festzusetzenden Zeitpunkt in Kraft[^3].
+
+10/2016
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 30.11.2015 | 01.08.2016 | Erstfassung | 10/2016 |
+
+[^1]: RB 187.12
+[^2]: RB 187.143
+[^3]: In Kraft gesetzt auf den 1. August 2016.
