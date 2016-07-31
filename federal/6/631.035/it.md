@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Ordinanza del 4 aprile 2007 sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini"
 lang: "it"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20160301-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ delle dogane
 
 631.035
 
-del 4 aprile 2007 (Stato 1° marzo 2016)
+del 4 aprile 2007 (Stato 1° agosto 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 89 capoversi 2 e 3 della legge del 18 marzo 20051 sulle dogane (LD),
@@ -160,9 +160,9 @@ fr. 13.50
 
 Aggiornato dal n. III 1 dell’O del 30 gen. 2008 (RU 2008 583), dal n. I dell’O del
 21 mag. 2008 (RU 2008 2627), dal n. III dell’O dell’8 apr. 2009 (RU 2009 1569), dal n. 2
-dell’all. all’O del 23 mag. 2012 sul rilascio di prove dell’origine (RU 2012 3477), dal n. 3
-dell’all. dell’O del 23 ott. 2013 (RU 2013 4479) e dal n. 2 dell’all. all’O del 27 gen. 2016,
-in vigore dal 1° mar. 2016 (RU 2016 513).
+dell’all. all’O del 23 mag. 2012 sul rilascio di prove dell’origine (RU 2012 3477), dal n. 2
+dell’all. all’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513) e dal n. 1
+dell’all. all’O del 4 mag. 2016, in vigore dal 1° ago. 2016 (RU 2016 2667).
 
 3
 
@@ -325,11 +325,6 @@ tarature su bilance a ponte e bilance pesaruote;
 pesature/tarature su bilance a ponte e bilance pesaruote, per
 verificazioni del peso ordinate dalla dogana o dalla polizia,
 sempre che il peso accertato non sia contestato;
-pesature su bilance site in magazzini o su rampe:
-– effettuate dal contribuente, a suo rischio e pericolo
-(senza accertamento da parte della dogana),
-
-3.23
 
 fr. 30.–
 per pesatura
@@ -353,6 +348,8 @@ Ordinamento generale delle dogane
 
 Cifra
 
+3.23
+
 3.24
 
 4
@@ -371,8 +368,17 @@ Cifra
 4.26
 4.27
 
+5
+5.1
+5.11
+
+6
+
 Tassa
 
+pesature su bilance site in magazzini o su rampe:
+– effettuate dal contribuente, a suo rischio e pericolo
+(senza accertamento da parte della dogana),
 – nel traffico con imprese pubbliche di trasporto,
 – per pesature di controllo, allorquando la differenza di
 peso non supera il 3 per cento del peso annunciato,
@@ -393,12 +399,9 @@ b. di più di 3,5 t
 il trasbordo di merci da un veicolo all’altro, per 100 kg o
 frazione di essi
 
-5.12
-5.2
-
-Un emolumento ridotto è riscosso per:
-
-6
+fr. 2.–,
+al minimo,
+fr. 7.–
 
 fr. 25.–
 fr. 50.–
@@ -428,20 +431,9 @@ Rilascio di autorizzazioni e proroghe di termini
 Un emolumento è riscosso per:
 il rilascio di autorizzazioni: secondo le circostanze,
 l’importanza e il tempo investito
-la proroga di termini
-
-5
-5.1
-5.11
-
-fr. 2.–,
-al minimo,
-fr. 7.–
 
 da fr. 20.–
 a fr. 1000.–
-fr. 30.–
-per proroga
 
 631.035
 
@@ -451,32 +443,13 @@ Cifra
 
 Tassa
 
-5.21
-5.22
-5.23
-5.3
-5.31
-5.32
-5.33
+5.12
 
-5.34
-5.341
-5.342
-5.343
-5.35
+la proroga di termini
 
-6
-6.1
-6.2
+5.2
 
-6.3
-6.31
-6.32
-6.33
-
-6
-7
-
+Un emolumento ridotto è riscosso per:
 autorizzazioni rilasciate per l’impiego, su territorio doganale
 svizzero, di un veicolo a motore o di un natante che non è in
 libera pratica
@@ -504,6 +477,33 @@ e 53 della legge federale del 20 dicembre 19686 sulla
 procedura amministrativa nonché gli articoli 61 e 68 della
 legge federale del 22 marzo 19747 sul diritto penale
 amministrativo.
+
+5.21
+5.22
+5.23
+5.3
+5.31
+5.32
+5.33
+
+5.34
+5.341
+5.342
+5.343
+5.35
+
+6
+6.1
+6.2
+
+6.3
+6.31
+6.32
+6.33
+
+6
+7
+
 Fideiussioni
 Un emolumento è riscosso per: l’accettazione di
 fideiussioni
@@ -516,6 +516,9 @@ l’accettazione di atti costitutivi della fideiussione nella
 procedura del transito comune;
 l’accettazione di fideiussioni concernenti l’imposta sugli oli
 minerali.
+
+fr. 30.–
+per proroga
 
 fr. 25.–
 fr. 10.–
@@ -569,21 +572,15 @@ l’accettazione di una dichiarazione di garanzia o di una
 dichiarazione particolare in virtù della legislazione
 sull’imposizione degli oli minerali
 Il trattamento di domande relative alle agevolazioni fiscali
-per carburanti provenienti da materie prime rinnovabili
-secondo la legislazione sull’imposizione degli oli minerali:
-a. domande concernenti carburanti secondo l’articolo 19b
+per biocarburanti secondo la legislazione sull’imposizione
+degli oli minerali:
+a. domande concernenti carburanti secondo l’articolo 12b
 capoverso 2 dell’ordinanza sull’imposizione degli oli
 minerali:
 – domande per carburanti prodotti esclusivamente a
-partire da materie prime biogene che:
-1. figurano nella lista positiva della Direzione generale delle dogane8;
-2. sono ritirati gratuitamente o dietro pagamento del
-fornitore ai sensi di una tassa di smaltimento;
-oppure
-3. corrispondono a una combinazione dei punti 1 e
-2.
+partire da materie prime che figurano nella lista positiva della Direzione generale delle dogane8
 – altre domande
-b. domande concernenti altri carburanti.
+b. domande concernenti altri carburanti
 Nessun emolumento è riscosso per:
 merci fruenti di un’agevolazione doganale che sono imposte
 in base alla designazione dell’impiego nella dichiarazione
@@ -605,13 +602,13 @@ invio
 fr. 100.–
 
 fr. 100.–
-
 fr. 300.–
 fr. 1000.–
 
 La lista positiva della Direzione generale delle dogane può essere scaricata gratuitamente
-dal sito dell’AFD: www.ezv.admin.ch > Informazioni per ditte / Imposte e tributi / Importazione in Svizzera oppure Territorio svizzero > Imposta sugli oli minerali > Carburanti provenienti da materie prime rinnovabili > Prova delle esigenze ecologiche e
-sociali minime.
+dal sito dell’AFD: www.ezv.admin.ch > Informazioni per ditte / Imposte e tributi / Importazione in Svizzera oppure Territorio svizzero > Imposta sugli oli minerali > Carburanti
+provenienti da materie prime rinnovabili > Prova delle esigenze ecologiche e sociali
+minime.
 
 631.035
 
@@ -680,8 +677,8 @@ da restituire o
 dell’importo da cui
 è sgravata la
 fideiussione al
-minimo fr. 30.–
-al massimo
+minimo fr. 30.– al
+massimo
 fr. 500.–
 3 % dell’importo
 da restituire al
@@ -758,12 +755,14 @@ restituzioni in caso di riduzione posticipata della controprestazione) e di rest
 della reimportazione (merci indigene di ritorno);
 in caso di restituzioni e condoni dell’IVA:
 – vincolati a una modifica della controprestazione secondo
-l’articolo 54 capoverso 2 della legge federale del 12 giugno 200910 concernente l’imposta sul valore aggiunto
+l’articolo 54 capoverso 2 della legge federale del 12
+giugno 200910 concernente l’imposta sul valore aggiunto
 (LIVA),
 – vincolati all’adeguamento dell’imposta riscossa sulle
 forniture di restituzione,
 – in seguito alla stima troppo alta della base di calcolo
-dell’imposta effettuata dall’Amministrazione delle dogane,
+dell’imposta effettuata dall’Amministrazione delle
+dogane,
 – vincolati a beni di ritorno di origine svizzera secondo
 l’articolo 53 capoverso 1 lettera f LIVA11,
 – vincolati a condono dell’imposta secondo l’articolo 64
