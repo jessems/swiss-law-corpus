@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/1594/show_as_json"
+version: "2016-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/1595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gymnasium \*
 
 (Maturitätsschule und Fachmittelschule)
 
-Vom 13.05.2003 (Stand 01.01.2016)
+Vom 13.05.2003 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -391,7 +391,7 @@ beschliesst:
 
 <sup>2</sup> Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz (Rektor/Rektorin). Co-Vorsitzende sind möglich.
 
-<sup>3</sup> Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
+<sup>3</sup> … \*
 
 <sup>4</sup> Im Übrigen konstituiert sich die Schulleitung selbst.
 
@@ -599,6 +599,7 @@ GS 34.0985
 | 22.12.2015 | 01.01.2016 | § 8a Abs. 3 | aufgehoben | GS 2015.098 |
 | 22.12.2015 | 01.01.2016 | § 8a Abs. 4 | aufgehoben | GS 2015.098 |
 | 22.12.2015 | 01.01.2016 | § 9 Abs. 1 | geändert | GS 2015.098 |
+| 23.08.2016 | 01.08.2016 | § 33 Abs. 3 | aufgehoben | GS 2016.036 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -660,6 +661,7 @@ GS 34.0985
 | § 14 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.095 |
 | § 14 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.095 |
 | § 21 | 11.05.2004 | 01.08.2004 | totalrevidiert | GS 35.145 |
+| § 33 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
 | § 34 Abs. 1, Bst. q. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
 | § 35 | 27.04.2010 | 01.08.2010 | aufgehoben | GS 37.69 |
 | § 37 Abs. 1, Bst. a. | 27.04.2010 | 01.08.2010 | geändert | GS 37.69 |
