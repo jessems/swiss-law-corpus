@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/113553/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/113558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die deutschsprachige Pädagogische Hochschule (PHV)
-vom 13.04.2005 (Stand 01.08.2015)
+vom 13.04.2005 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 5 Absatz 4, 19 Absatz 2, 20 Absatz 6, 21 Absatz 2, 22 Ab satz 4, 23 Absatz 4, 24 Absatz 2, 25 Absatz 2, 26 Absatz 2, 27 Absatz 2, 30 Ab satz 4, 31 Absatz 4, 41 Absatz 3, 42 Absatz 4, 53 Absatz 4, 54 Absatz 3, 56 Ab satz 3, 57 Absatz 4, 61 Absatz 1 Buchstabe b und Absätze 2 und 4 des Geset zes vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG1)),
@@ -2163,7 +2163,7 @@ Beschluss
 06.05.2015
 06.05.2015
 06.05.2015
-06.05.2015
+24.02.2016
 
 436.911
 Inkrafttreten
@@ -2177,7 +2177,7 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2015
+01.08.2016
 
 Element
 Art. 37 Abs. 1
@@ -2760,7 +2760,7 @@ Beschluss
 30.10.2013
 25.05.2011
 09.11.2011
-06.05.2015
+24.02.2016
 12.03.2008
 09.11.2011
 25.05.2011
@@ -2807,7 +2807,7 @@ Inkrafttreten
 01.01.2014
 01.08.2011
 01.01.2012
-01.08.2015
+01.08.2016
 01.06.2008
 01.01.2012
 01.08.2011
