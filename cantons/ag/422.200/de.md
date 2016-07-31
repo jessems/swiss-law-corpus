@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.200"
 title: "Gesetz über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/1749/show_as_json"
+version: "2016-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/2237/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1323"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Berufs- und Weiterbildung
 
 (GBW)
 
-Vom 06.03.2007 (Stand 01.08.2013)
+Vom 06.03.2007 (Stand 01.08.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -70,6 +70,18 @@ beschliesst:
 <sup>3</sup> Der Regierungsrat legt Leistungsvereinbarungsperioden, Kontrollverfahren und Finanzierungsgrundsätze fest.
 
 <sup>4</sup> Das Departement Bildung, Kultur und Sport schliesst für den Kanton die Leistungsvereinbarungen ab.
+
+###### § 5a \* Jahresrechnung, Kosten- und Leistungsrechnung, Rechnungsführung
+
+<sup>1</sup> Die gemäss § 15 bezeichneten Berufsfachschulen führen eine einheitliche Jahresrechnung und eine einheitliche Kosten- und Leistungsrechnung.
+
+<sup>2</sup> Der Regierungsrat kann durch Verordnung Vorgaben zur Rechnungsführung, zur Jahresrechnung sowie zur Kosten- und Leistungsrechnung erlassen.
+
+###### § 5b \* Revision
+
+<sup>1</sup> Die gemäss § 15 bezeichneten Berufsfachschulen lassen die Rechnungsführung, die Jahresrechnung sowie die Kosten- und Leistungsrechnung jeweils durch eine externe Revisionsstelle prüfen.
+
+<sup>2</sup> Der Regierungsrat kann durch Verordnung Vorgaben zu den fachlichen Voraussetzungen und zur Unabhängigkeit der Revisionsstelle erlassen.
 
 ###### § 6 Interkantonale Vereinbarungen
 
@@ -180,7 +192,9 @@ beschliesst:
 
 ###### § 20 Schulanlagen und -einrichtungen
 
-<sup>1</sup> Die Trägerschaften der öffentlichen Berufsfachschulen, für die öffentlichen Kaufmännischen Berufsfachschulen die Standortgemeinden, beschaffen und unterhalten die erforderlichen Schulanlagen und die Schuleinrichtungen.
+<sup>1</sup> Die Trägerschaften der öffentlichen Berufsfachschulen, für die öffentlichen Kaufmännischen Berufsfachschulen die Standortgemeinden, beschaffen und unterhalten die erforderlichen Schulanlagen. \*
+
+<sup>1<sup>bis</sup></sup> Die Trägerschaften beschaffen und unterhalten die erforderlichen Schuleinrichtungen. \*
 
 <sup>2</sup> Beschaffung und Bewirtschaftung der Mittel zur Finanzierung der Berufsfachschulbauten können zentral durch den Kanton erfolgen.
 
@@ -366,7 +380,7 @@ beschliesst:
 
 ###### § 44 Rückforderung und Anpassung des Pauschalbeitrags
 
-<sup>1</sup> Der Kanton kann die Beiträge ganz oder teilweise zurückfordern oder künftige Beiträge kürzen, wenn die in den Leistungsvereinbarungen festgelegten Leistungen nicht oder ungenügend erbracht worden sind.
+<sup>1</sup> Der Kanton kann die Beiträge ganz oder teilweise zurückfordern oder künftige Beiträge kürzen, wenn die in den Leistungsvereinbarungen festgelegten Leistungen nicht oder ungenügend erbracht worden sind. Eine Kompensation über eine entsprechende Erhöhung der Gemeindebeiträge ist nicht zulässig. \*
 
 ###### § 45 Gebühren
 
@@ -396,7 +410,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat regelt Auszahlungsmodalitäten und Berechnung der durchschnittlichen Jahrespflichtlektionenzahl in den verschiedenen Bildungsgängen der beruflichen Grundbildung und Vorbereitung auf die berufliche Grundbildung.
 
-<sup>3</sup> Der Regierungsrat kann für bestimmte kantonale Angebote Ausnahmen von der Berechnung des Pauschalbeitrags vorsehen, namentlich für die Berufsfachschulen an Erziehungsheimen und Anstalten, für die Handelsmittelschulen und für die Vorbereitung auf die berufliche Grundbildung.
+<sup>3</sup> Der Regierungsrat kann für bestimmte kantonale Angebote Ausnahmen von der Berechnung des Pauschalbeitrags vorsehen, namentlich für die Berufsfachschulen an stationären Einrichtungen und Anstalten, für die Handelsmittelschulen und für die Vorbereitung auf die berufliche Grundbildung. \*
 
 ###### § 48 Pflichtlektionenpauschale
 
@@ -404,11 +418,17 @@ beschliesst:
 
 <sup>2</sup> Bei zweijähriger Grundbildung mit eidgenössischem Berufsattest können aufgrund besonderer Bedingungen um maximal 100 % höhere Pflichtlektionenpauschalen vorgesehen werden.
 
-<sup>3</sup> Der Regierungsrat kann die Pflichtlektionenpauschale höchstens im gleichen Verhältnis anpassen, wie sich die Beitragsleistung des Bundes oder der Lohn für Lehrpersonen an kantonalen Berufsfachschulen ändert.
+<sup>3</sup> Der Regierungsrat kann die Pflichtlektionenpauschale jährlich anpassen. Beim Entscheid sind namentlich folgende Gesichtspunkte zu berücksichtigen: \*
+
+- a) \* die allgemeinen wirtschaftlichen Rahmenbedingungen,
+- b) \* die Lohnentwicklung im Lehrbereich und in der Wirtschaft,
+- c) \* die Entwicklung des Indexes der Konsumentenpreise.
 
 ###### § 49 Gemeindebeiträge bei innerkantonalem Schulbesuch
 
-<sup>1</sup> Die Betriebskosten des innerkantonalen Schulbesuchs für Lernende in aargauischen Lehrverhältnissen, die nach Abzug des Kantonsbeitrags und weiterer Einnahmen verbleiben, übernehmen die Wohnsitzgemeinden der Lernenden.
+<sup>1</sup> Die Wohnsitzgemeinden der Lernenden in aargauischen Lehrverhältnissen bezahlen für deren innerkantonalen Schulbesuch einen Gemeindebeitrag. Dieser deckt die aufgrund der Kosten- und Leistungsrechnung ermittelten Betriebskosten des dem Rechnungsjahr vorausgehenden Jahres, abzüglich des Kantonsbeitrags, weiterer Einnahmen und zuviel erwirtschafteten Betriebsüberschüssen gemäss § 50a. \*
+
+<sup>1<sup>bis</sup></sup> Für die Verzinsung der Amortisationskosten für grosszyklische Sanierungen sowie für Neu- und Umbauten ist der am 30. Juni des Rechnungsjahres geltende Zinsfuss der AKB für Darlehen an öffentlich-rechtliche Körperschaften abzüglich 0,25 Prozentpunkte massgebend. \*
 
 <sup>2</sup> Bei ausserkantonalem Wohnsitz der Lernenden in aargauischen Lehrverhältnissen treten die Lehrortsgemeinden an die Stelle der Wohnsitzgemeinden.
 
@@ -416,7 +436,7 @@ beschliesst:
 
 <sup>4</sup> Der Anteil der Gemeinden richtet sich nach der Anzahl Lernenden mit Wohnsitz beziehungsweise Lehrort auf ihrem Gebiet.
 
-<sup>5</sup> Der Regierungsrat kann für bestimmte kantonale Angebote Ausnahmen von Gemeindebeiträgen vorsehen, namentlich für Berufsfachschulen, die Erziehungsheimen und Anstalten angegliedert sind, und für Lernende aus Erziehungsheimen und Anstalten, die andere Berufsfachschulen besuchen.
+<sup>5</sup> Der Regierungsrat kann durch Verordnung für bestimmte kantonale Angebote Ausnahmen von den Gemeindebeiträgen vorsehen, namentlich für Berufsfachschulen, die stationären Einrichtungen und Anstalten angegliedert sind, und für Lernende aus stationären Einrichtungen und Anstalten, die andere Berufsfachschulen besuchen. \*
 
 <sup>6</sup> Für kantonale Angebote in der beruflichen Grundbildung kann der Regierungsrat Gemeindebeiträge bestimmen, die sich aus dem Durchschnitt der Gemeindebeiträge der nichtkantonalen Berufsfachschulen per 30. Juni 2007 ergeben. \*
 
@@ -428,7 +448,15 @@ beschliesst:
 
 <sup>2</sup> Bei Lernenden in der Vorbereitung auf die berufliche Grundbildung oder in der beruflichen Grundbildung ohne Lehrvertrag sind deren Wohnsitzgemeinden gemäss § 49 Abs. 6 und 7 zahlungspflichtig. \*
 
-<sup>3</sup> Der Regierungsrat kann für Lernende aus Erziehungsheimen und Anstalten, die ausserkantonale Berufsfachschulen besuchen, andere Regelungen vorsehen.
+<sup>3</sup> Der Regierungsrat kann für Lernende aus stationären Einrichtungen und Anstalten, die ausserkantonale Berufsfachschulen besuchen, durch Verordnung andere Regelungen vorsehen. \*
+
+###### § 50a \* Überschüsse und Fehlbeträge
+
+<sup>1</sup> Die Trägerschaften der gemäss § 15 bezeichneten Berufsfachschulen sind verpflichtet, einen dem Ausgleich von Schwankungen des Schulbetriebs der beruflichen Grundbildung dienenden Rücklagenfonds zu bilden. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen.
+
+<sup>2</sup> Der Rücklagenfonds wird mit Betriebsüberschüssen geäufnet. Er darf höchstens 10 % der sich aus der Kosten- und Leistungsrechnung ergebenden Schulbetriebskosten der beruflichen Grundbildung betragen. Darüber hinausgehende Überschüsse sind im Folgejahr vom Gemeindebeitrag abzuziehen.
+
+<sup>3</sup> Fehlbeträge sind mit den Mitteln des Rücklagenfonds zu decken. Bei wiederholten Betriebsdefiziten sind in der Leistungsvereinbarung geeignete Massnahmen festzuhalten.
 
 ###### § 51 Qualifikationsverfahren
 
@@ -454,25 +482,31 @@ beschliesst:
 
 ###### § 54 Kantonsbeitrag
 
-<sup>1</sup> Der Kanton gewährt Beiträge an Neu- und Umbauten sowie an Mieten von öffentlichen Berufsfachschulen.
+<sup>1</sup> Der Kanton gewährt Beiträge an grosszyklische Sanierungen, an Neu- und Umbauten sowie an Mieten von öffentlichen Berufsfachschulen. \*
 
-<sup>2</sup> Diese betragen 60 % der als beitragsberechtigt anerkannten Ausgaben.
+<sup>2</sup> Diese betragen 60 % der anrechenbaren Ausgaben. \*
 
-<sup>3</sup> Die Beitragszahlung für Neu- und Umbauten erfolgt in der Regel mit einer einmaligen Überweisung unter Vorbehalt des Budgetbeschlusses des Grossen Rats und nach Prüfung der Schlussabrechnung. Während der Bauphase können Akontozahlungen geleistet werden.
+<sup>3</sup> Die Beitragszahlung für grosszyklische Sanierungen sowie für Neu- und Umbauten erfolgt in der Regel mit einer einmaligen Überweisung unter Vorbehalt des Budgetbeschlusses des Grossen Rats und nach Prüfung der Schlussabrechnung. Während der Bauphase können Akontozahlungen geleistet werden. \*
 
-<sup>4</sup> Als beitragsberechtigt anerkannt werden Ausgaben, die für eine einwandfreie Erfüllung der Berufsbildung sachlich erforderlich sind und sich auf Investitionen stützen, die einen wirtschaftlichen Schulbetrieb gewährleisten.
+<sup>4</sup> Anrechenbar sind Ausgaben, die für eine einwandfreie Erfüllung der schulischen Grundbildung sachlich erforderlich sind und sich auf Investitionen stützen, die einen wirtschaftlichen Schulbetrieb gewährleisten. \*
 
-<sup>5</sup> Der Regierungsrat legt den Umfang und die als beitragsberechtigt anerkannten Ausgaben, das Bewilligungsverfahren und die Auszahlungsmodalitäten fest.
+<sup>5</sup> Der Regierungsrat legt den Umfang und die anrechenbaren Ausgaben, das Bewilligungsverfahren und die Auszahlungsmodalitäten durch Verordnung fest. \*
 
-<sup>6</sup> Der Regierungsrat bewilligt Verpflichtungskredite für Neu- und Umbauten beziehungsweise für Mieten bis zu einer Kreditkompetenzsumme von Fr. 5 Mio. \*
+<sup>6</sup> Der Regierungsrat bewilligt Verpflichtungskredite für grosszyklische Sanierungen sowie für Neu- und Umbauten beziehungsweise für Mieten bis zu einer Kreditkompetenzsumme von Fr. 5 Mio. \*
 
 ###### § 55 Gemeindebeitrag
 
-<sup>1</sup> Die Wohn- beziehungsweise Lehrortsgemeinden übernehmen die Kosten für Verzinsung und Amortisation der Restschuld, die nach Abzug der Kantonsbeiträge und weiterer Einnahmen verbleiben. Die Amortisationsdauer beträgt in der Regel 25 Jahre.
+<sup>1</sup> Die Wohn- beziehungsweise Lehrortsgemeinden übernehmen 40 % der anrechenbaren Infrastrukturkosten. Die Amortisationsdauer beträgt 25 Jahre. \*
 
-<sup>2</sup> Für die Verzinsung ist der am 30. Juni des Rechnungsjahres geltende Zinsfuss der AKB für Darlehen an öffentlichrechtliche Körperschaften abzüglich 0,25 Prozentpunkte massgebend.
+<sup>2</sup> … \*
 
 <sup>3</sup> Der Gemeindebeitrag richtet sich nach der Anzahl Lernenden mit Wohnsitz beziehungsweise Lehrort auf ihrem Gebiet.
+
+###### § 55a \* Nicht anrechenbare Infrastrukturkosten
+
+<sup>1</sup> Die nicht anrechenbaren Kosten für grosszyklische Sanierungen sowie für Neu- und Umbauten von öffentlichen Berufsfachschulen werden von der Eigentümerschaft übernommen.
+
+<sup>2</sup> Die nicht anrechenbaren Mieten von öffentlichen Berufsfachschulen werden von der Standortgemeinde übernommen.
 
 ###### § 56 Zweckbestimmung
 
@@ -482,11 +516,11 @@ beschliesst:
 
 ###### § 57 Erlös bei Zweckentfremdung
 
-<sup>1</sup> Der Nettoerlös aus dauerhaft oder befristet zweckentfremdeten Bauten und Einrichtungen wird für die Finanzierung der Infrastruktur durch Kanton und Gemeinden verwendet. Nicht als Zweckentfremdung gilt die Benützung für Bildungszwecke generell sowie für kulturelle Anlässe ausserhalb der Unterrichtszeit.
+<sup>1</sup> Der Nettoerlös aus dauerhaft oder befristet zweckentfremdeten Bauten und Einrichtungen wird für die Finanzierung der Infrastruktur durch Kanton und Gemeinden verwendet. Nicht als Zweckentfremdung gilt die Benützung für Bildungszwecke generell sowie für kulturelle Anlässe ausserhalb der Unterrichtszeit, solange der schulische Unterricht der beruflichen Grundbildung nicht beeinträchtigt ist. \*
 
 <sup>2</sup> Der nach Abzug der Restschuld und einer allfälligen Rückforderung des Bundesbeitrags verbleibende Nettoerlös aus dauerhafter Zweckentfremdung wird im Verhältnis der ursprünglichen Investitionen zwischen denjenigen verteilt, welche die Baute oder Einrichtung finanziert haben.
 
-<sup>3</sup> Der Regierungsrat regelt die Festlegung der Höhe der Rückerstattung der Kantonsbeiträge sowie das Verfahren bei dauerhafter oder befristeter Zweckentfremdung.
+<sup>3</sup> Der Regierungsrat regelt die Festlegung der Höhe der Rückerstattung der Kantonsbeiträge sowie das Verfahren bei dauerhafter oder befristeter Zweckentfremdung durch Verordnung. \*
 
 <sup>4</sup> Der Regierungsrat entscheidet nach Anhörung des Schulvorstands über die Verwendung des Erlöses.
 
@@ -554,13 +588,13 @@ beschliesst:
 
 ###### § 65 Beschwerde
 
-<sup>1</sup> Gegen Verfügungen der Anbieter der Berufsbildung kann innert 30 Tagen Beschwerde beim Regierungsrat geführt werden.
+<sup>1</sup> Gegen Entscheide der Anbieter der Berufsbildung kann innert 30 Tagen Beschwerde beim Regierungsrat geführt werden. \*
 
-<sup>2</sup> Gegen Verfügungen des Departements Bildung, Kultur und Sport kann innert 30 Tagen Beschwerde beim Regierungsrat geführt werden; vorbehalten bleibt § 66.
+<sup>2</sup> Gegen Entscheide des Departements Bildung, Kultur und Sport kann innert 30 Tagen Beschwerde beim Regierungsrat geführt werden; vorbehalten bleibt § 66. \*
 
 ###### § 66 Einsprache
 
-<sup>1</sup> Gegen Verfügungen des Departements Bildung, Kultur und Sport über Kantonsbeiträge, auf deren Gewährung ein Rechtsanspruch besteht, kann innert 10 Tagen Einsprache beim Departement erhoben werden.
+<sup>1</sup> Gegen Entscheide des Departements Bildung, Kultur und Sport über Kantonsbeiträge, auf deren Gewährung ein Rechtsanspruch besteht, kann innert 10 Tagen Einsprache beim Departement erhoben werden. \*
 
 ###### § 67 Rechtsschutz bei Leistungsverträgen
 
@@ -578,9 +612,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat legt die Pflichtlektionenpauschale gemäss § 48 beim Inkrafttreten so fest, dass der jährliche Kantonsbeitrag an den Schulbetrieb der nichtkantonalen Berufsfachschulen Fr. 40 Mio. höher ist als derjenige, den er einschliesslich der Bundesbeiträge in den Jahren 1999–2006 durchschnittlich an diese Berufsschulen geleistet hat. \*
 
-###### § 70 Übergangsrecht: a) Finanzierung von laufenden Bildungsgängen
-
-<sup>1</sup> Die Gebühren sowie die Kursgelder der Lernenden in Bildungsgängen, die nach bisherigem Recht begonnen wurden, richten sich nach bisherigem Recht.
+###### § 70 \* …
 
 ###### § 71 b) Finanzierung der Infrastruktur der beruflichen Grundbildung
 
@@ -594,13 +626,11 @@ beschliesst:
 
 <sup>4</sup> Beitragsgesuche, die beim Kanton zwischen dem 1. Januar 2004 und dem Inkrafttreten dieses Gesetzes eingereicht worden sind, erfahren zur Bestimmung der anrechenbaren, zu amortisierenden Restschuld einen Abzug um den kalkulatorischen Bundesbeitrag, der in der Übergangsfrist nicht gewährt wird.
 
+<sup>4<sup>bis</sup></sup> Der Amortisationsbeitrag für Bauten, für die ein Beitragsgesuch vor dem 1. Januar 2017 eingereicht worden ist, wird kalkulatorisch über eine Laufzeit von 25 Jahren ermittelt. \*
+
 <sup>5</sup> Die §§ 56 und 57 gelten sinngemäss.
 
-###### § 72 c) Landverzinsung
-
-<sup>1</sup> Gemeinden, denen nach bisherigem Recht für das Zurverfügungstellen von Land für Berufsfachschulbauten zusätzlich zur Finanzierung der Infrastruktur gemäss § 71 eine Entschädigung ausgerichtet wurde, erhalten bis 31. Dezember 2009 noch 2/3 und vom 1. Januar bis 31. Dezember 2010 noch 1/3 der Abgeltung.
-
-<sup>2</sup> Als Basis der Verzinsung nach Absatz 1 gilt § 55 Abs. 2 sinngemäss.
+###### § 72 \* …
 
 ###### § 73 Publikation und Inkrafttreten
 
@@ -641,22 +671,86 @@ i.V. Ommerli
 | 05.06.2012 | 01.08.2013 | § 71 Abs. 1<sup>bis</sup> | eingefügt | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 71 Abs. 2 | aufgehoben | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 71 Abs. 3 | aufgehoben | 2013/1-09 |
+| 20.10.2015 | 01.08.2016 | § 5a | eingefügt | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 5b | eingefügt | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 20 Abs. 1 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 20 Abs. 1<sup>bis</sup> | eingefügt | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 44 Abs. 1 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 47 Abs. 3 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 48 Abs. 3 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 48 Abs. 3, lit. a) | eingefügt | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 48 Abs. 3, lit. b) | eingefügt | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 48 Abs. 3, lit. c) | eingefügt | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 49 Abs. 1 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 49 Abs. 1<sup>bis</sup> | eingefügt | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 49 Abs. 5 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 50 Abs. 3 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 50a | eingefügt | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 54 Abs. 1 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 54 Abs. 2 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 54 Abs. 3 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 54 Abs. 4 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 54 Abs. 5 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 54 Abs. 6 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 55 Abs. 1 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 55 Abs. 2 | aufgehoben | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 55a | eingefügt | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 57 Abs. 1 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 57 Abs. 3 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 65 Abs. 1 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 65 Abs. 2 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 66 Abs. 1 | geändert | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 70 | aufgehoben | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 71 Abs. 4<sup>bis</sup> | eingefügt | 2016/3-02 |
+| 20.10.2015 | 01.08.2016 | § 72 | aufgehoben | 2016/3-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.03.2007 | 01.01.2008 | Erstfassung | 2007 S. 289 |
+| § 5a | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 5b | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 20 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 20 Abs. 1<sup>bis</sup> | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 44 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
 | § 47 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 332 |
+| § 47 Abs. 3 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 48 Abs. 3 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 48 Abs. 3, lit. a) | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 48 Abs. 3, lit. b) | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 48 Abs. 3, lit. c) | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 49 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 49 Abs. 1<sup>bis</sup> | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 49 Abs. 5 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
 | § 49 Abs. 6 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 332 |
 | § 49 Abs. 7 | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 332 |
 | § 50 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
+| § 50 Abs. 3 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 50a | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 54 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 54 Abs. 2 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 54 Abs. 3 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 54 Abs. 4 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 54 Abs. 5 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
 | § 54 Abs. 6 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 54 Abs. 6 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 55 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 55 Abs. 2 | 20.10.2015 | 01.08.2016 | aufgehoben | 2016/3-02 |
+| § 55a | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 57 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 57 Abs. 3 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 65 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 65 Abs. 2 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 66 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
 | § 68 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 69 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
+| § 70 | 20.10.2015 | 01.08.2016 | aufgehoben | 2016/3-02 |
 | § 71 Abs. 1<sup>bis</sup> | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
 | § 71 Abs. 2 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 | § 71 Abs. 3 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
+| § 71 Abs. 4<sup>bis</sup> | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 72 | 20.10.2015 | 01.08.2016 | aufgehoben | 2016/3-02 |
 
 [^1]: SR 412.10
 [^2]: SR 412.101
