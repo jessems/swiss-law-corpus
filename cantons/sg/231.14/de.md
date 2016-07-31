@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.14"
 title: "Berufsmaturitätsverordnung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/85062/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/85065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17247"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 231.14
 
 Berufsmaturitätsverordnung
-vom 30. Juni 2015 (Stand 1. August 2015)
+vom 30. Juni 2015 (Stand 1. August 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -42,14 +42,16 @@ b) private Institutionen.
 1
 
 Art. 3
+
+Wirtschaftsmittelschulen und Informatikmittelschulen an kantonalen
+Mittelschulen*
+
+Dieser Erlass gilt nicht für Bildungsgänge der Wirtschaftsmittelschulen und der
+Informatikmittelschulen an kantonalen Mittelschulen.*
 1
 
 1
 2
-
-Wirtschaftsmittelschulen
-
-Dieser Erlass gilt nicht für Bildungsgänge der Wirtschaftsmittelschulen.
 
 SR 412.103.1; abgekürzt eidg BMV.
 Abgekürzt BMV. Im Amtsblatt veröffentlicht am 27. Juli 2015, ABl 2015, 1909 ff.; in Vollzug
@@ -149,7 +151,8 @@ Der kantonalen Fachkommission Berufsmaturität gehören an:
 a) eine Vertreterin oder ein Vertreter des Amtes für Berufsbildung als Präsidentin oder Präsident;
 b) die Leiterinnen und Leiter der Berufsmaturitätsabteilungen der kantonalen
 Berufsfachschulen;
-c) eine Vertreterin oder ein Vertreter der kantonalen Rektorenkonferenz der Berufsfachschulen;
+c) eine Vertreterin oder ein Vertreter der kantonalen Rektorenkonferenz der
+Berufsfachschulen;
 d) eine Vertreterin oder ein Vertreter der Fachhochschule Ostschweiz;
 e) eine Vertreterin oder ein Vertreter privater Anbieter von eidgenössisch anerkannten Bildungsgängen zum Erwerb der Berufsmaturität im Kanton
 St.Gallen.
@@ -230,29 +233,57 @@ SR 412.103.1.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 3
 
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
+geändert
+
+Art. 3, Abs. 1
 
 nGS-Fundstelle
 2015-067
+2016-072
 
 Erlassdatum Vollzugsbeginn
 30.06.2015
 01.08.2015
+16.08.2016
+01.08.2016
+
+2016-072
+
+16.08.2016
+
+01.08.2016
+
+Änderungstyp
+Grunderlass
+Artikeltitel geändert
+geändert
+
+nGS-Fundstelle
+2015-067
+2016-072
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
 30.06.2015
 01.08.2015
+16.08.2016
+01.08.2016
 
 Bestimmung
 Erlass
+Art. 3
 
-Änderungstyp
-Grunderlass
+16.08.2016
 
-nGS-Fundstelle
-2015-067
+Art. 3, Abs. 1
+
+01.08.2016
+
+2016-072
 
 5
