@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/179266/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/179267/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31791"
 format: "pdf"
 ---
@@ -127,106 +127,19 @@ dénonciation de l'accord.
 Art. 14 Principauté du Liechtenstein
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations que les cantons signataires.
 
-Annexe pour les années scolaires 2009/2010 et 2010/2011(1)
+Annexe pour l’année scolaire 2015/2016(2)
 1. Offres et tarifs
 Offres
-
 Passerelles
 
-Ecole professionnelle
-
-Maturité professionnelle post CFC
-
-Cours interentreprises
+Ecole
+professionnelle
 
 Volume
 
 Remarques
 
-Tarif annuel
-
-1 à 2,5 jours d'école par semaine
-
-7 100 F
-
-3 à 5 jours d'école par semaine
-
-13 500 F
-
-Leçons hebdomadaires par an, à
-l'unité
-
-1 à 7 leçon(s)
-
-900 F la
-leçon
-
-Temps partiel
-
-Apprentissage dual (1 à 2 jours) avec ou sans maturité professionnelle
-intégrée
-
-7 100 F
-
-Plein temps
-
-Ecoles de métiers, ESC, année d'apprentissage de base (cours
-interentreprises inclus)
-
-13 500 F
-
-Plein temps sur 1 an
-
-13 500 F
-
-En emploi, sur 2 ans
-
-7 100 F
-
-Forfait par leçon
-
-Clarification par la CSFP (art. 6)
-
-Cours professionnels intercantonaux
-
-Clarification par la CSFP (art. 6)
-
-Procédures de qualification
-
-Clarification par la CSFP (art. 6)
-
-Formations de rattrapage
-
-Clarification par la CSFP (art. 6)
-
-Encadrement individuel pour les formations initiales
-de 2 ans
-
-Clarification par la CSFP (art. 6)
-
-Ces contributions incluent pour les frais d'infrastructure un forfait correspondant à 10% du montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
-
-2. Date de référence
-La date de référence pour l'établissement du nombre d'élèves est fixée au 15 novembre.
-
-Annexe pour l’année scolaire 2011/2012(1)
-1. Offres et tarifs
-Offres
-
-Passerelles
-
-Ecole professionnelle
-
-Maturité professionnelle post CFC
-
-Cours interentreprises
-Cours professionnels intercantonaux
-
-Volume
-
-Remarques
-
-Tarif annuel
+Tarif 1 annuel
 
 1 à 2,5 jours d'école par semaine
 
@@ -234,60 +147,200 @@ Tarif annuel
 
 3 à 5 jours d'école par semaine
 
-14 400 F
+12 400 F
 
 Leçons hebdomadaires par an, à
-l'unité
+l'unité2
 
 1 à 7 leçon(s)
 
-920 F la
-leçon
+910 F la leçon
 
-Temps partiel
+Temps partiel 3
 
-Apprentissage dual (1 à 2 jours) avec ou sans maturité professionnelle
-intégrée
+Apprentissage dual (1 à 2 jours) avec ou sans maturité professionnelle intégrée,
+formation de rattrapage (y compris encadrement individuel AFP)3
 
 7 300 F
 
 Plein temps
 
-Ecoles de métiers, ESC, année d'apprentissage de base (cours
-interentreprises inclus)
+Ecoles de métiers, ESC, année d'apprentissage de base (cours interentreprises et
+encadrement individuel AFP inclus)
 
-14 400 F
+12 400 F
 
-Plein temps sur 1 an
+Maturité
+Plein temps sur 1 an 4
+professionnelle post
+CFC
 
-14 400 F
+12 400 F
 
-En emploi, sur 2 ans
+En emploi, sur 2 ans 4
 
 7 300 F
 
-Forfait par leçon
+Cours
+interentreprises
 
-Clarification par la CSFP (art. 6)
-Clarification par la CSFP (art. 6)
+Forfait par jour et par participant
+au CIE 5
 
-Procédures de qualification
+Règlement du 16 septembre 2010 sur le subventionnement des cours interentreprises
 
-Clarification par la CSFP (art. 6)
+http://www.
+sbbk.ch/dyn/
+21128.php
 
-Formations de rattrapage
+Cours spécialisés
+intercantonaux
 
-Clarification par la CSFP (art. 6)
+Tarif fixé sur la base des comptes Contrats de prestation entre les prestataires et la CSFP
+de l'année précédente
 
-Encadrement individuel pour les formations initiales
-de 2 ans
+Procédures de
+qualification 6
 
-Clarification par la CSFP (art. 6)
+Forfait pour dépenses
+administratives
+
+Procédure de qualification ordinaire relevant de l'art. 30 OFPr
+
+150 F par procédure de
+qualification
+
+Forfaits partiels par phase7
+
+Procédure de validation des acquis relevant de l'art. 31 OFPr
+
+7 300 F au max. par procédure de
+validation des acquis
+
+http://www.
+sbbk.ch/dyn/
+20866.php
 
 Ces contributions incluent pour les frais d'infrastructure un forfait correspondant à 10% du montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
 
 2. Date de référence
-La date de référence pour l'établissement du nombre d'élèves est fixée au 15 novembre.
+La date de référence pour la détermination du nombre d'élèves est fixée au 15 novembre.
+
+Annexe pour l’année scolaire 2016/2017(3)
+1. Offres et tarifs
+Offres
+Passerelles
+
+Ecole professionnelle9
+
+Volume
+
+Remarques
+
+Tarif 8 annuel
+
+1 à 2,5 jours d'école par semaine
+
+7 500 F
+
+3 à 5 jours d'école par semaine
+
+15 100 F
+
+Leçons hebdomadaires par an, à l'unité 10
+
+1 à 7 leçon(s)
+
+930 F la leçon
+
+Temps partiel 11
+
+Apprentissage dual (1 à 2 jours) ou formation de rattrapage relevant de
+l’art. 32 OFPr
+
+7 500 F
+
+Plein temps
+
+Ecoles de métiers, ESC, année d'apprentissage de base
+
+15 100 F
+
+Maturité professionnelle post Plein temps sur 1 an 12
+CFC
+
+15 100 F
+
+En emploi, sur 2 ans 12
+
+7 500 F
+
+Cours interentreprises (CIE) Forfait par jour et par participant au CIE 13
+
+Règlement du 16 septembre 2010 sur le subventionnement des cours
+interentreprises
+
+http://www.
+sbbk.ch/dyn/
+21128.php
+
+Cours spécialisés
+intercantonaux
+
+Tarif fixé sur la base des comptes de l'année
+précédente
+
+Contrats de prestation entre les prestataires et la CSFP
+
+http://www.
+sbbk.ch/dyn/
+20866.php
+
+Procédures de
+qualification 14
+
+Forfait pour dépenses administratives
+
+Procédure de qualification ordinaire relevant de l'art. 30 OFPr
+
+150 F par procédure
+
+Forfaits partiels par phase15
+
+Procédure de validation des acquis relevant de l'art. 31 OFPr
+
+7 300 F au max. par
+procédure
+
+2. Date de référence
+La date de référence pour la détermination du nombre d'élèves est fixée au 15 novembre.
+__________________
+1 Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour les années 2010 à 2012.
+2 Si le nombre de périodes hebdomadaires est inférieur à 8, c'est le tarif à l'unité qui s'applique.
+3 Dans les cas où l'enseignement professionnel et l'enseignement de la culture générale ont lieu dans deux endroits différents, en dehors des frontières cantonales, est exigible tout au plus le tarif ordinaire.
+Les cantons concernés règlent la répartition des contributions.
+
+4 Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 12 400 F).
+5 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2007.
+6 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2012, entrée en vigueur au 1 er août 2013.
+7 Conformément à la recommandation du Comité de la CSFP du 15 mars 2012 concernant l'indemnisation intercantonale des procédures de validation des acquis.
+8 Les contributions se fondent sur les résultats du relevé du SEFRI et de l​OFS pour les années 2011 à 2013. Ces contributions incluent pour les frais d'infrastructure un forfait correspondant à 10% du
+montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
+
+9 Les tarifs couvrent l’intégralité de l’offre scolaire de base de la formation professionnelle initiale. Les prestations suivantes sont inclues et doivent donc être fournies gracieusement aux personnes en
+formation :
+– maturité professionnelle intégrée;
+– encadrement individuel (pour les formations AFP);
+– CIE (pour les formations à plein temps).
+
+10 Si le nombre de périodes hebdomadaires est inférieur à 8, c'est le tarif à l'unité qui s'applique.
+11 Dans les cas où l'enseignement professionnel et l'enseignement de la culture générale ont lieu dans deux endroits différents, en dehors des frontières cantonales, est exigible tout au plus le tarif
+ordinaire. Les cantons concernés règlent la répartition des contributions.
+
+12 Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 15 100 F).
+13 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2007.
+14 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2012, entrée en vigueur au 1 er août 2013.
+15 Conformément à la recommandation du Comité de la CSFP concernant l'indemnisation intercantonale des procédures de validation des acquis du 15 mars 2012.
 
 RSG
 
@@ -305,20 +358,26 @@ Accord intercantonal sur les contributions dans le domaine de la formation profe
 voir art. 10
 
 1. n.t. : annexes
+2. n.t. : annexe pour l’année scolaire 2015/2016
+3. n.t. : annexe pour l’année scolaire 2016/2017
 
 13.03.2008
+25.10.2013
+30.10.2014
 
 01.08.2009
+01.08.2015
+01.08.2016
 
-1. Zoug
-2. Neuchâtel
-3. Appenzell Rhodes-Intérieures
-4. Bâle-Campagne
-5. Tessin
-6. Schwyz
-7. Lucerne
-8. Bâle-Ville
-9. Obwald
+91. Zoug
+92. Neuchâtel
+93. Appenzell Rhodes-Intérieures
+94. Bâle-Campagne
+95. Tessin
+96. Schwyz
+97. Lucerne
+98. Bâle-Ville
+99. Obwald
 10. Nidwald
 11. Valais
 12. Uri
