@@ -1,129 +1,243 @@
 ---
 jurisdiction: "FR"
 number: "413.5.11"
-title: "Ausführungsreglement zum Gesetz vom 27. September 1990 über die Schulzahnpflege und -prophylaxe"
+title: "Reglement über die Schulzahnmedizin"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18204/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/18209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4253"
 format: "pdf"
 ---
 
 413.5.11
-Ausführungsreglement
-vom 26. November 1991
-
-zum Gesetz vom 27. September 1990 über die
-Schulzahnpflege und -prophylaxe
+Reglement über die Schulzahnmedizin (SZMR)
+vom 21.06.2016 (Fassung in Kraft getreten am 01.08.2016)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 27. September 1990 über die Schulzahnpflege
-und -prophylaxe;
-auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
+gestützt auf das Gesetz vom 19. Dezember 2014 über die Schulzahnmedizin
+(SZMG);
+auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
-Gegenstand (Gesetz Art. 2)
-1 Die Prophylaxe umfasst den theoretischen und praktischen Unterricht in
-Mund- und Zahnpflege, das heisst über:
-a) die Grundsätze der gesunden Ernährung;
-b) das Putzen und Reinigen der Zähne;
-c) Massnahmen zum Schutz der Zähne und des Zahnfleischs, zum Beispiel
-die Behandlung mit fluoridhaltigen Lösungen.
-2 Der Unterricht wird von den Prophylaxe-Helfern und -Helferinnen des
-Schulzahnpflegedienstes (der Dienst) jährlich in den Schulklassen erteilt.
+Geltungsbereich (Art. 2 SZMG)
+1
+Das Gesetz über die Schulzahnmedizin (das Gesetz) gilt namentlich für
+folgende im Kanton Freiburg wohnhafte Kinder und Jugendliche (die Schülerinnen und Schüler):
+a) Schülerinnen und Schüler öffentlicher und privater Schulen (einschliesslich Sondereinrichtungen), die den obligatorischen Unterricht
+inner- oder ausserhalb des Kantons besuchen;
+b) Schülerinnen und Schüler, die im Rahmen des obligatorischen Unterrichts zu Hause unterrichtet werden.
 Art. 2
-
-Vereinbarung (Gesetz Art. 3 Abs. 2)
-
-Die Vereinbarung zwischen einer Gemeinde und einem privaten Zahnarzt
-muss mindestens den Inhalt und die Dauer des Auftrags, das Honorar des
-Zahnarztes und die ihm für die Ausführung seiner Aufgaben zur Verfügung
-gestellten Mittel sowie die Organisation der jährlichen Kontrollen und der
-Zahnpflege festlegen.
+Zusammenarbeit in Sachen Prävention und Gesundheit
+1
+Der Schulzahnpflegedienst (der Dienst) arbeitet mit allen Diensten, die für
+die Gesundheitsförderung und Prävention zuständig sind, sowie mit allen
+anderen Partnerinnen und Partnern der Gesundheit in der Schule zusammen.
 Art. 3
+Prophylaxe (Art. 6 SZMG)
+1
+Der Prophylaxe-Unterricht vermittelt theoretische und praktische Massnahmen zur Vorbeugung gegen Mund- und Zahnerkrankungen:
+a) Theorie über die Entstehung von Karies;
+b) Bürsten und Reinigen der Zähne;
+c) Grundsätze einer gesunden Ernährung;
+d) Verwendung von Substanzen, die Zahn und Zahnfleisch schützen, wie
+Fluorlösungen.
 
-Vertrauenszahnarzt (Gesetz Art. 5 Bst. d)
-
-Der Vertrauenszahnarzt hat namentlich folgende Aufgaben:
-a) Er übt die medizinische Aufsicht über die Schulzahnärzte aus.
-b) Er bestimmt den Inhalt des theoretischen und praktischen Unterrichts
-für die Prophylaxe.
 1
 
-Schulzahnpflege und -prophylaxe – R
-
 413.5.11
 
-c) Er unterweist die Prophylaxe-Helfer und -Helferinnen und beaufsichtigt
-ihre Tätigkeit.
-d) Er schlägt dem Staatsrat Massnahmen für die Gesundheitserziehung
-vor.
-e) Er nimmt Stellung zur Vergütung der in Artikel 9 Abs. 1 des Gesetzes
-genannten Kosten für die Ausrüstung der Schulzahnkliniken.
+Schulzahnmedizin – R
+2
+
+Der Unterricht wird grundsätzlich einmal pro Jahr und Klasse in den Stufen 1H bis 8H von den Schulzahnpflege-Assistentinnen und -Assistenten des
+Dienstes erteilt.
 Art. 4
-Zahnkontrolle und Behandlung (Gesetz Art. 6 und 7)
-1 Die Zahnkontrolle wird nach Schulklassen durchgeführt und findet
-während der Unterrichtszeit statt.
-2 Die Behandlungen, die vom Schulzahnarzt vorgenommen werden, werden
-nach Möglichkeit während der Unterrichtszeit durchgeführt.
-3 Der Schulzahnarzt trägt die Resultate der Kontrollen, die notwendige
-Pflege und die vorgenommenen Behandlungen in das persönliche
-Kontrollbüchlein jedes Schülers und jeder Schülerin ein. Dieses Büchlein
-muss vom gesetzlichen Vertreter unterschrieben werden; es wird beim
-Dienst aufbewahrt.
+
+Zusammenarbeit mit den Schulbehörden (Art. 7 und 11 Abs. 3
+SZMG)
+1
+Die Schulleiterinnen und Schulleiter sowie die Direktionen der Orientierungsschulen und der Sondereinrichtungen arbeiten für den Vollzug des Gesetzes mit dem Dienst zusammen. Sie bestätigen dem Dienst die Termine,
+an denen der Prophylaxe-Unterricht und die Kontrollen stattfinden können.
+2
+Sie übernehmen namentlich folgende Aufgaben:
+a) Sie sorgen für optimale Voraussetzungen (namentlich Bereitstellung
+eines Raumes), damit der Prophylaxe-Unterricht in vier Lektionen am
+Morgen und zwei Lektionen am Nachmittag stattfinden kann.
+b) Sie achten darauf, dass die Unterlagen für die Organisation der
+Kontrollen und Behandlungen zwischen dem Dienst und den gesetzlichen Vertretern zirkulieren.
+c) Sie helfen bei der Organisation und bei der Durchführung der Kontrol len mit, damit die Anwendung von Artikel 7 dieses Reglements sichergestellt wird.
 Art. 5
 
-Kosten für die Ausrüstung der Schulzahnkliniken (Gesetz Art. 9
-Abs. 1)
-1 Die Vergütung deckt die Kosten für die Anschaffung der Einrichtung
-sowie der Instrumente und Apparate, die für die in Artikel 2 Abs. 3 des
-Gesetzes genannten Behandlungen erforderlich sind: zum Beispiel
-Sterilisator,
-Röntgenbildentwicklungsgerät,
-Kompressor
-oder
-Orthopantograph. Ausgenommen sind die Baukosten, die Miete, die
-Unterhalts-, die Renovierungs- und die Betriebskosten; sie werden von den
-Gemeinden übernommen.
-2 Jede in Absatz 1 definierte Anschaffung muss vorgängig vom Dienst
-bewilligt werden; der Dienst entscheidet nach Einsicht in die
-Stellungnahme des Vertrauenszahnarztes. Das Anschaffungsgesuch muss in
-der Frist und in der Form, die für die Ausarbeitung des Staatsvoranschlages
-verlangt werden, beim Dienst eingereicht werden. Wird diese Bestimmung
-nicht eingehalten, so geht der Anspruch auf Vergütung verloren.
-3 Die Vergütung erfolgt auf Vorweisen der Rechnungen, die die Gemeinden
-bezahlt haben. Der Betrag wird dem Kontokorrenten der Gemeinden bei der
-Finanzverwaltung vierteljährlich gutgeschrieben.
+Zusammenarbeit bei Unterricht in einer Privatschule oder Hausunterricht
+1
+Der Dienst arbeitet mit den Privatschulen und den Eltern, deren Kinder zu
+Hause unterrichtet werden, zusammen, damit die Umsetzung des Gesetzes
+gewährleistet wird.
+2
+Die diesbezüglichen Informationen werden dem Dienst von der Direktion
+für Erziehung, Kultur und Sport übermittelt.
+Art. 6
+
+Organisation der Kontrollen und Behandlungen für die Schulen
+durch den Dienst (Art. 11 Abs. 2 SZMG) – Allgemein
+1
+Die Kontrollen werden grundsätzlich klassenweise organisiert. Sie finden
+während der Unterrichtszeit statt.
+2
+Die Behandlungen können sowohl während als auch ausserhalb der Unterrichtszeiten stattfinden, je nach Organisation des Dienstes.
+3
+Die Ergebnisse der Kontrolle, die erforderlichen Behandlungen und die
+voraussichtlichen Kosten sowie die durchgeführten Behandlungen werden
+im zahnärztlichen Dossier der Schülerin oder des Schülers eingetragen.
 
 2
-
-Schulzahnpflege und -prophylaxe – R
 
 413.5.11
 
-Art. 6
+Schulzahnmedizin – R
 
-Kosten der Kontrollen und Behandlungen (Gesetz Art. 9 Abs. 2
-und 3)
-Der Pauschalbetrag für die vom Schulzahnarzt ausgeführten Zahnkontrollen
-wird dem Kontokorrent der Gemeinden bei der Finanzverwaltung
-vierteljährlich gutgeschrieben, die Kosten für die vom Dienst ausgeführten
-Behandlungen werden dem Kontokorrent vierteljährlich belastet.
 Art. 7
 
-Aufhebung bisherigen Rechts
-
-Das Ausführungsreglement vom 14. Juni 1976 zum Gesetz vom 16.
-November 1971 über den schulzahnärztlichen Dienst wird aufgehoben.
-Art. 8
-
-Inkrafttreten
-
-1 Dieses Reglement tritt am 1. Januar 1992 in Kraft.
+Organisation der Kontrollen und Behandlungen für die Schulen
+durch den Dienst (Art. 11 Abs. 2 SZMG) – Stationierung für die
+Kontrollen
+1
+Voraussetzung für eine Stationierung bei der Schule ist, dass rund 50 Schülerinnen und Schüler pro Tag (oder rund 30 Schüler/innen am Morgen oder
+rund 20 Schüler/innen am Nachmittag) kontrolliert werden können.
 2
-
-Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+Wird diese Voraussetzung nicht erfüllt, hat die Gemeinde zwei Möglich keiten:
+a) Sie informiert über den für die Zusammenlegung vorgesehenen Stationierungsort, übernimmt die Verantwortung und trägt die Transportkosten der Schülerinnen und Schüler, damit Artikel 6 Abs. 1 dieses Reglements eingehalten werden kann. Die mobilitätsbedingten Kosten der
+mobilen Klinik übernimmt in diesem Fall die Gemeinde, in der die
+mobile Klinik stationiert ist; sie ersucht die anderen betroffenen
+Gemeinden selbst um Rückerstattung der Kosten.
+b) Sie verzichtet auf eine Kontrolle in der mobilen Klinik. In diesem Fall
+bietet der Dienst die Schülerinnen und Schüler einzeln zur Zahnkontrolle und -reinigung im Beisein der Eltern in einer ortsfesten Klinik
+auf.
+3
+Die Gemeinden stellen der mobilen Klinik kostenlos die notwendigen externen Infrastrukturen zur Verfügung (Standplatz, Elektrizität, Abfallentsorgung).
+Art. 8
+Kontroll- und Behandlungskosten (Art. 11 Abs. 4 und 5 SZMG)
+1
+Die Kosten für die Kontrollen und Behandlungen, die der Dienst durchge führt hat, werden bei der Finanzverwaltung auf dem Kontokorrent der
+Gemeinden belastet oder gutgeschrieben.
+2
+Die mobilitätsbedingten Kosten der mobilen Klinik werden pauschal anhand der Durchschnittskosten, unabhängig von der Entfernung der Gemein de, berechnet. Der Betrag wird von der Direktion für Gesundheit und Soziales auf dem Verordnungsweg festgesetzt.
+3
+Die Gemeinden können mit einer allfälligen Beteiligung Dritter (Sozialversicherungen o. ä.) an den Kontroll- und Behandlungskosten rechnen.
+Art. 9
+Sondereinrichtungen
+1
+Die Kontrollen für Schülerinnen und Schüler von Sondereinrichtungen finden grundsätzlich in einer ortsfesten Klinik statt; Vereinbarungen zwischen
+dem Dienst und Einrichtungen, die eine Kontrolle in einer mobilen Klinik
+wünschen, bleiben vorbehalten.
 
 3
+
+413.5.11
+
+Schulzahnmedizin – R
+2
+
+Der Dienst stellt die Kontroll- und Behandlungskosten der Wohnsitzgemeinde oder, wenn die Schülerin oder der Schüler unter Vormundschaft
+steht, ihrer oder seiner Aufenthaltsgemeinde in Rechnung. Die mobilitätsbedingten Kosten werden den Sondereinrichtungen in Rechnung gestellt.
+Art. 10
+Durchführung der Behandlungen (Art. 11 Abs. 2 SZMG)
+1
+Bevor eine Behandlung durchgeführt wird, unterzeichnen die gesetzlichen
+Vertreter einen Kostenvoranschlag. Dieser kann ihnen ‒ wenn nötig via
+Schulleiterin oder Schulleiter oder Direktionen der Orientierungsschulen
+oder Sondereinrichtungen ‒ übermittelt werden, wobei die Gesetzgebung
+über den Datenschutz zu beachten ist.
+Art. 11
+Vertrauenszahnärztin/-zahnarzt (Art. 19 Abs. 2 SZMG)
+1
+Die Vertrauenszahnärztin oder der Vertrauenszahnarzt hat namentlich die
+folgenden Befugnisse:
+a) Sie oder er definiert den obligatorischen Inhalt des theoretischen und
+des praktischen Prophylaxe-Unterrichts.
+b) Sie oder er kümmert sich um die Weiterbildung der SchulzahnpflegeAssistentinnen und -Assistenten des Dienstes und trägt die Verantwortung für die Qualität der im Rahmen des Prophylaxe-Unterrichts erbrachten Leistungen.
+c) Sie oder er übt die medizinische Aufsicht über die Schulzahnärztinnen
+und Schulzahnärzte im Sinne von Artikel 19 Abs. 2 und 3 des Gesetzes
+aus.
+d) Sie oder er trifft die geeigneten Massnahmen im Sinne von Artikel 13
+Abs. 2 des Gesetzes.
+e) Sie oder er behandelt die Einsprachen im Sinne von Artikel 21 des Gesetzes.
+Art. 12
+Einspracheverfahren (Art. 21 SZMG)
+1
+Die Vertrauenszahnärztin oder der Vertrauenszahnarzt kann die Einsprache
+im Einvernehmen mit den Patientinnen und Patienten vorgängig der zahnärztlichen Begutachtungskommission (die Kommission) der Schweizeri schen Zahnärzte-Gesellschaft, Sektion Freiburg (SSO-Freiburg), zur
+Schlichtung unterbreiten. Können sich die Parteien nicht einigen, so geht
+das Dossier zwecks Entscheids an sie oder ihn zurück.
+2
+Ist die Schulzahnärztin oder der Schulzahnarzt nicht Mitglied der SSOFreiburg, so müssen beide Parteien damit einverstanden sein, dass das Dossier der Kommission unterbreitet wird.
+3
+Die Kommission kann von den Parteien eine Entschädigung einfordern.
+4
+
+413.5.11
+
+Schulzahnmedizin – R
+
+Art. 13
+
+Gebühren des Dienstes für Aufsichtsaufgaben (Art. 19 Abs. 4
+und 21 Abs. 1 SZMG)
+1
+Die vom Dienst erhobenen Gebühren setzen sich zusammen aus:
+a) einer Grundgebühr;
+b) Personalkosten zu einem Durchschnittstundenansatz.
+2
+In der Grundgebühr sind die Kosten für die Dossiereröffnung, die allgemeine Verwaltung der Tätigkeit sowie die Dossierbearbeitung für die Dauer
+von weniger als einer Arbeitsstunde enthalten. Sie beträgt 300 Franken pro
+Dossier.
+3
+Die Personalkosten werden nach der tatsächlich aufgewendeten Zeit berechnet und auf die halbe Stunde aufgerundet. Sie betreffen alle Leistungen,
+die nicht durch die Grundgebühr gedeckt werden. Der Stundenansatz beträgt 180 Franken.
+Art. 14
+Aufhebung bisherigen Rechts
+1
+Das Ausführungsreglement vom 26. November 1991 zum Gesetz vom
+27. September 1990 über die Schulzahnpflege und -prophylaxe (SGF
+413.5.11) wird aufgehoben.
+Art. 15
+Inkrafttreten
+1
+Dieses Reglement tritt am 1. August 2016 in Kraft.
+
+5
+
+413.5.11
+
+Schulzahnmedizin – R
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+21.06.2016
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.08.2016
+2016_089
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+21.06.2016
+
+6
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.08.2016
+2016_089
