@@ -1,155 +1,124 @@
 ---
 jurisdiction: "UR"
 number: "10.1212"
-title: "REGLEMENT über den beruflichen Auftrag der Lehrpersonen an der Volksschule (Amtsauftrag)"
+title: "Reglement über den beruflichen Auftrag der Lehrpersonen an der Volksschule (Amtsauftrag)"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/90254/de"
+version: "2016-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.1212/versions/1119/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18185"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.1212
-REGLEMENT
-über den beruflichen Auftrag der Lehrpersonen an der Volksschule
-(Amtsauftrag)
-(vom 11. Januar 20061; Stand am 1. Januar 2007)
 
-Der Erziehungsrat des Kantons Uri,
-gestützt auf Artikel 40 Absatz 2 der Verordnung zum Schulgesetz vom
-22. April 1998 (Schulverordnung)2,
+Reglement<br>über den beruflichen Auftrag der Lehrpersonen an der Volksschule (Amtsauftrag)
+
+Vom 17.06.2015 (Stand 01.08.2016)
+
+Der Erziehungsrat,
+
+gestützt auf Artikel 40 Absatz 2 der Verordnung zum Schulgesetz vom 22. April 1998 (Schulverordnung, RB 10.1115),
+
 beschliesst:
-Artikel 1
 
-Gegenstand
+###### Artikel 1 Gegenstand
 
-Dieses Reglement regelt den beruflichen Auftrag der Lehrpersonen (Amtsauftrag), die an der Volksschule unterrichten.
-Artikel 2
+<sup>1</sup> Dieses Reglement regelt den beruflichen Auftrag der Lehrpersonen (Amtsauftrag), die an der Volksschule unterrichten.
 
-Arbeitsfelder
+###### Artikel 2 Arbeitsfelder
 
-Der berufliche Auftrag der Lehrperson umfasst folgende vier Arbeitsfelder:
-a) Klasse;
-b) Lernende;
-c) Schule;
-d) Lehrperson.
-Artikel 3
+<sup>1</sup> Der berufliche Auftrag der Lehrperson umfasst folgende vier Arbeitsfelder:
 
-Arbeitsfeld Klasse
+- a) Unterricht und Klasse
+- b) Lernende
+- c) Schule
+- d) Lehrperson
 
-Das Arbeitsfeld Klasse umfasst:
-a) das Unterrichten, Fördern und Erziehen;
-b) das Planen, Vorbereiten, Organisieren, Auswerten und Dokumentieren
-des Unterrichts, dazu gehören auch organisatorische und administrative
-Arbeiten.
-Artikel 4
+###### Artikel 3 Arbeitsfeld Unterricht und Klasse
 
-Arbeitsfeld Lernende
+<sup>1</sup> Das Arbeitsfeld Unterricht und Klasse umfasst:
 
-Das Arbeitsfeld Lernende umfasst:
-a) das Beraten, Begleiten und Beurteilen der Schülerinnen und Schüler;
-b) die Zusammenarbeit mit den Eltern, dem Schulrat oder der Schulleitung,
-den Schuldiensten, Amtsstellen und Abnehmerschulen.
-___________
-1
-2
+- a) das Unterrichten, Fördern und Erziehen
+- b) das Planen, Vorbereiten, Auswerten, Dokumentieren und Weiterentwickeln des Unterrichts
+- c) das Zusammenarbeiten im Unterrichtsteam
+- d) das Erledigen von organisatorischen und administrativen Aufgaben bezüglich der Klasse
 
-AB vom 10. März 2006
-RB 10.1115
+###### Artikel 4 Arbeitsfeld Lernende
 
-1
+<sup>1</sup> Das Arbeitsfeld Lernende umfasst:
 
-10.1212
-Artikel 5
+- a) das Beraten, Begleiten und Beurteilen der Schülerinnen und Schüler
+- b) die Zusammenarbeit mit den Eltern, Schuldiensten und Behörden
 
-Arbeitsfeld Schule
+###### Artikel 5 Arbeitsfeld Schule
 
-Zum Arbeitsfeld Schule gehören folgende Aufgaben:
-a) das Mitgestalten und Mitorganisieren der eigenen Schule wie Teilnahme
-an Informations- und Planungssitzungen, Koordinationsarbeiten mit
-anderen Lehrpersonen, Vorbereiten und Durchführen von Schulanlässen, Erledigung von administrativen Arbeiten;
-b) die Entwicklung und Evaluation der eigenen Schule: Mitarbeit bei der
-Vorbereitung und Durchführung von Reformprojekten, Mitarbeit bei der
-internen Evaluation;
-c) die schulinterne Weiterbildung.
-Artikel 6
+<sup>1</sup> Zum Arbeitsfeld Schule gehören folgende Aufgaben:
 
-Arbeitsfeld Lehrperson
+- a) das Gestalten und Organisieren der eigenen Schule
+- b) das Entwickeln und Evaluieren der eigenen Schule
 
-Das Arbeitsfeld Lehrperson umfasst folgende Aufgaben:
-a) die Evaluation der eigenen Tätigkeiten;
-b) die individuelle Weiterbildung.
-Artikel 7
+###### Artikel 6 Arbeitsfeld Lehrperson
 
-Jahresarbeitszeit und Aufteilung auf die Arbeitsfelder
+<sup>1</sup> Das Arbeitsfeld Lehrperson umfasst folgende Aufgaben:
 
-1 Die jährliche Arbeitszeit der Lehrpersonen entspricht derjenigen der Ange-
+- a) die Evaluation der eigenen Tätigkeiten
+- b) die individuelle Weiterbildung
 
-stellten der kantonalen Verwaltung.
+###### Artikel 7 Jahresarbeitszeit und Aufteilung auf die Arbeitsfelder
 
-2 Sie verteilt sich wie folgt auf die Arbeitsfelder:
+<sup>1</sup> Die jährliche Arbeitszeit der Lehrpersonen entspricht derjenigen der Angestellten der kantonalen Verwaltung.
 
-a) Arbeitsfeld Klasse
-82,5 Prozent
-b) Arbeitsfeld Lernende
-5,0 Prozent
-c) Arbeitsfeld Schule
-7,5 Prozent
-d) Arbeitsfeld Lehrperson
-5,0 Prozent
-3 Die Prozentangaben nach Absatz 2 sind Richtwerte, die jährlichen
-Schwankungen unterliegen können.
-Artikel 8
+<sup>2</sup> Sie verteilt sich wie folgt auf die Arbeitsfelder:
 
-Teilzeitanstellung
+- a) Arbeitsfeld Unterricht und Klasse:
+- b) Arbeitsfeld Lernende:
+- c) Arbeitsfeld Schule:
+- d) Arbeitsfeld Lehrperson:
 
-1 Die in Teilzeit angestellten Lehrpersonen nehmen den Amtsauftrag zeitlich
+<sup>3</sup> Die Prozentangaben nach Absatz 2 sind Richtwerte, die jährlichen Schwankungen unterliegen können.
 
-entsprechend der Anstellung wahr.
+###### Artikel 8 Arbeitszeit und Unterrichtsverpflichtung
 
-2 Die Schulleitung oder in Gemeinden ohne Schulleitung der Schulrat, regelt
+<sup>1</sup> Die Arbeitszeit der Lehrpersonen besteht aus der Unterrichtszeit, der vorgegebenen Arbeitszeit ausserhalb des Unterrichts und der frei gestaltbaren Arbeitszeit ausserhalb des Unterrichts.
 
-mit der einzelnen in Teilzeit angestellten Lehrperson das Arbeitsfeld Schule
-und die Teilnahme an der schulinternen Weiterbildung.
-Artikel 9
+<sup>2</sup> Die Schulleitung kann im Rahmen der vorgegebenen Arbeitszeit festlegen, wann die Lehrpersonen ausserhalb des Unterrichts im Schulhaus anwesend sein müssen.
 
-1 Die
+<sup>3</sup> In den Volksschulen darf diese angeordnete Anwesenheit 120 Stunden nicht überschreiten, und davon dürfen maximal fünf Arbeitstage in den Schulferien angesetzt werden.
 
-Individuelle Vereinbarung
+<sup>4</sup> Die Schulleitung gibt die vorgegebenen Arbeitszeiten mit Anwesenheitspflicht frühzeitig bekannt. Ein bedeutender Teil der Arbeitszeit ist durch die Lehrperson individuell frei gestaltbar.
 
-Schulleitung oder der Schulrat kann mit einzelnen Lehrpersonen
-Vereinbarungen treffen und darin von den Richtwerten nach Artikel 7
-abweichen. Dies gilt namentlich bei Übernahme einer Spezialfunktion.
+###### Artikel 9 Teilzeitanstellung
 
-2
+<sup>1</sup> Die in Teilzeit angestellten Lehrpersonen nehmen den beruflichen Auftrag zeitlich entsprechend der Anstellung wahr.
 
-10.1212
-2 Wird
+<sup>2</sup> Die Schulleitung regelt mit der einzelnen in Teilzeit angestellten Lehrperson das Arbeitsfeld Schule und die Teilnahme an der schulinternen Weiterbildung.
 
-eine Lehrperson für eine Spezialfunktion vom Unterricht teilweise
-entlastet, so entspricht eine Lektion einer ungefähren Jahresarbeitszeit von
-54 Stunden. Die Beitragsleistung des Kantons richtet sich nach der Schulischen Beitragsverordnung1.
-3 Die Schulleitung oder der Schulrat kann einzelne Lehrpersonen verpflichten, ihre effektive Arbeitszeit, die sie für einzelne Arbeitsfelder oder das
-Ausüben von Spezialfunktionen aufwenden, schriftlich festzuhalten und so
-zu dokumentieren.
-Artikel 10
+###### Artikel 10 Individuelle Vereinbarung
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Die Schulleitung kann mit einzelnen Lehrpersonen Vereinbarungen treffen und darin von den Richtwerten nach Artikel 7 abweichen. Dies gilt namentlich bei Übernahme einer Spezialfunktion.
 
-Die Richtlinien vom 20. Oktober 1999 zum beruflichen Auftrag und zur
-Arbeitszeit der Lehrpersonen der Volksschule werden aufgehoben.
-Artikel 11
+<sup>2</sup> Wird eine Lehrperson für eine Spezialfunktion vom Unterricht teilweise entlastet, so entspricht eine Lektion einer ungefähren Jahresarbeitszeit von 60 Stunden.
 
-Inkrafttreten
+<sup>3</sup> Die Schulleitung kann einzelne Lehrpersonen verpflichten, ihre effektive Arbeitszeit, die sie für einzelne Arbeitsfelder oder das Ausüben von Spezialfunktionen aufwenden, schriftlich festzuhalten und so zu dokumentieren.
 
-Dieses Reglement tritt am 1. August 2006 in Kraft.
-Im Namen des Erziehungsrats
-Der Präsident: Josef Arnold
-Der Sekretär: Dr. Peter Horat
+###### Artikel 11 Aufhebung bisherigen Rechts
 
-___________
-1
+<sup>1</sup> Das Reglement vom 11. Januar 2006 über den beruflichen Auftrag der Lehrpersonen an der Volksschule (Amtsauftrag) wird aufgehoben.
 
-RB 10.1222
+###### Artikel 12 Inkrafttreten
 
-3
+<sup>1</sup> Dieses Reglement tritt am 1. August 2016 in Kraft.
+
+AB 26.06.2015
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 17.06.2015 | 01.08.2016 | Erlass | Erstfassung | AB 26.06.2015 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.06.2015 | 01.08.2016 | Erstfassung | AB 26.06.2015 |
