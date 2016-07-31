@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "416.100"
 title: "Legge sull’orientamento scolastico e professionale e sulla formazione professionale e continua"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/119102/it"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/119109/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21581"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 -
 
-visto il messaggio 21 marzo 1997 no. 4625/3 del Consiglio di Stato,
+visto il messaggio 21 marzo 1997 no. 4625/3 del Consiglio di Stato;
 visto il rapporto 19 gennaio 1998 no. 4625/3 R della Commissione speciale scolastica;
 decreta:
 Capitolo I
@@ -64,21 +64,19 @@ f) la stipulazione di accordi transfrontalieri.
 2Di regola il Cantone opera in collaborazione con le organizzazioni del mondo del lavoro
 d’importanza cantonale (in seguito OML).
 3Ove queste non esistono, il Cantone ne promuove la costituzione.
-Documentazione e sussidi didattici
-1
 
-4
+1
 
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 3
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-4
-Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 2
 
-5
+4
 
+Documentazione e sussidi didattici
+5
 1Il Cantone promuove la traduzione della documentazione sulla formazione
 Art. 4
 professionale prodotta nelle altre lingue.
@@ -135,18 +133,12 @@ maturato una scelta definitiva;
 b) d’integrazione, per giovani di lingua madre diversa dall’italiano;
 c) di motivazione, per giovani che non sono riusciti a completare una prima formazione di base.
 2Il Cantone può riconoscere e sostenere offerte di pretirocinio di terzi.
-17
 
-Contratto di tirocinio
-18
-1Riservate le disposizioni di legge o contrattuali più favorevoli, alla persona in
-Art. 10
-formazione, l’operatore della formazione professionale deve assicurare:
-a) la retribuzione secondo le norme emanate dalle OML o secondo le condizioni dell’uso locale;
+4
 
-5
-
+Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+6
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 7
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
@@ -168,15 +160,17 @@ Titolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 16
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+5
+
 17
-Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+
+Contratto di tirocinio
 18
-Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-6
-
-b)
-
-prestazioni per la perdita di guadagno in caso di malattia analoghe a quelle degli altri
+1Riservate le disposizioni di legge o contrattuali più favorevoli, alla persona in
+Art. 10
+formazione, l’operatore della formazione professionale deve assicurare:
+a) la retribuzione secondo le norme emanate dalle OML o secondo le condizioni dell’uso locale;
+b) prestazioni per la perdita di guadagno in caso di malattia analoghe a quelle degli altri
 lavoratori dell’azienda occupati nella stessa professione;
 c) il pagamento del premio assicurativo contro gli infortuni non professionali;
 d) le vacanze, di regola, nei periodi d’interruzione dell’insegnamento scolastico;
@@ -194,15 +188,14 @@ Ordinanze in materia di formazione
 21
 professionale di base
 22
-1
+1Il Cantone consegna gratuitamente la relativa ordinanza a ogni apprendista all’inizio
 Art. 12
-Il Cantone consegna gratuitamente la relativa ordinanza a ogni apprendista all’inizio
 della formazione e ne predispone la presentazione e la regolare consultazione.
 2Consegna pure gratuitamente a ogni azienda di tirocinio un esemplare dell’ordinanza per ogni
 professione per cui è autorizzata a formare apprendisti.
-Operatori della formazione
 23
-professionale pratica
+
+Operatori della formazione professionale pratica
 24
 Art. 13
 L’operatore della formazione professionale pratica, che intende per la prima volta
@@ -219,9 +212,9 @@ datori di lavoro.
 2Il Cantone esenta dalla frequenza dei corsi interaziendali le persone in formazione in una scuola
 d’arti e mestieri o in un centro di formazione aziendale o interaziendale, purché i contenuti di tale
 formazione rispondano alle esigenze poste dalle ordinanze in materia di formazione.
-Vigilanza sulla formazione
 27
-professionale di base
+
+Vigilanza sulla formazione professionale di base
 28
 Art. 15
 L’attività di stimolo, di consulenza e di verifica della formazione professionale nelle
@@ -230,18 +223,14 @@ almeno una volta all’anno.
 Capitolo III
 29
 Formazione continua
-30
 
-Formazione continua
-31
-1La formazione continua ha lo scopo di suscitare e dinamicamente soddisfare interessi
-Art. 16
-culturali, civici e politici, sia che tali interessi pertengano a una professione specifica, e in questo
-caso con il debito riconoscimento, sia che rispondano ad altre esigenze.
-
-19
+17
 
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+19
+Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+20
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 21
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
@@ -261,14 +250,17 @@ Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 29
 Titolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+18
+
 30
-Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+
+Formazione continua
 31
-Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-20
-
+1La formazione continua ha lo scopo di suscitare e dinamicamente soddisfare interessi
+Art. 16
+culturali, civici e politici, sia che tali interessi pertengano a una professione specifica, e in questo
+caso con il debito riconoscimento, sia che rispondano ad altre esigenze.
 2ll Cantone organizza, tramite un servizio di formazione per adulti, attività di formazione continua,
-
 rispettando le esigenze di coordinamento e di collaborazione con le attività di formazione
 professionale.
 3L’organizzazione tiene conto dell’effettiva domanda del pubblico e dei bisogni regionali.
@@ -301,19 +293,18 @@ c) favorire i contatti interdisciplinari;
 d) incoraggiare le nuove progettazioni, l’innovazione, la sperimentazione.
 2Il Cantone collabora all’organizzazione nel Ticino di corsi e seminari promossi dalle università e
 dai politecnici svizzeri o da istituti stranieri di livello universitario.
-Vigilanza sull’offerta di
 36
-formazione continua
+
+Vigilanza sull’offerta di formazione continua
 37
-1
+1Il Cantone vigila sugli aspetti organizzativi, finanziari e metodologici delle attività di
 Art. 19
-Il Cantone vigila sugli aspetti organizzativi, finanziari e metodologici delle attività di
 formazione continua, segnatamente di quella professionale.
 2Le strutture pubbliche, associative o private che operano nella formazione continua devono
 disporre di formatori specificamente preparati per adulti.
-Coordinamento dell’offerta
 38
-privata e pubblica
+
+Coordinamento dell’offerta privata e pubblica
 39
 1Il Cantone coordina l’offerta privata di formazione professionale continua tramite
 Art. 20
@@ -324,16 +315,14 @@ coordinamento, la qualità e la trasparenza dell’offerta di formazione continu
 provvedimenti inerenti al mercato del lavoro.
 Capitolo IV
 Certificazioni
-40
 
-Abilitazioni e titoli di studio
-41
-1L’abilitazione è la facoltà di esercitare una professione o funzione qualsiasi, conferita o
-Art. 21
-riconosciuta conformemente alle leggi speciali.
-32
+30
 
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+32
+Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+33
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 34
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
@@ -347,14 +336,16 @@ Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 39
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+31
+
 40
-Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+
+Abilitazioni e titoli di studio
 41
-Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-33
-
+1L’abilitazione è la facoltà di esercitare una professione o funzione qualsiasi, conferita o
+Art. 21
+riconosciuta conformemente alle leggi speciali.
 2Il titolo di studio è l’attestazione pubblica o privata di frequenza di una scuola, corso o altro
-
 curricolo formativo, o di superamento di un esame, necessaria per conseguire un’abilitazione o
 altrimenti rilevante sul mercato del lavoro.
 3Il Cantone può rilasciare titoli di studio e abilitazioni professionali, conseguibili attraverso un
@@ -383,9 +374,9 @@ in materia di concorrenza sleale e di protezione dei consumatori.
 essere impugnate davanti al Tribunale amministrativo cantonale, in quanto negano o limitano
 un’abilitazione.
 5Restano riservati il diritto federale e gli accordi intercantonali.
-Esecuzione delle procedure
 44
-di qualificazione
+
+Esecuzione delle procedure di qualificazione
 45
 Art. 23
 Il Cantone può incaricare OML che ne fanno domanda di eseguire le procedure di
@@ -404,18 +395,14 @@ Il Cantone tiene un registro pubblico con i nomi dei titolari di diplomi cantona
 Capitolo V
 48
 Formazione dei responsabili della formazione professionale
-Formazione dei formatori nella
-formazione professionale di base pratica
-49
-1Il Cantone organizza in proprio la formazione dei formatori nella formazione
-Art. 26
-professionale pratica.
-2Su richiesta può delegare la formazione a OML o ad aziende che soddisfano i requisiti del
-regolamento.
-Altri responsabili della formazione professionale
-42
+
+40
 
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+42
+Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+43
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 44
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
@@ -427,12 +414,18 @@ Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 48
 Titolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+41
+
+Formazione dei formatori nella
+formazione professionale di base pratica
 49
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-43
-
+1Il Cantone organizza in proprio la formazione dei formatori nella formazione
+Art. 26
+professionale pratica.
+2Su richiesta può delegare la formazione a OML o ad aziende che soddisfano i requisiti del
+regolamento.
+Altri responsabili della formazione professionale
 50
-
 Art. 27
 Il Cantone può far dipendere dalla frequenza obbligatoria dei corsi organizzati dalla
 Confederazione o in collaborazione con essa la nomina o l’incarico quale responsabile della
@@ -480,6 +473,21 @@ Art. 30
 servizi del Cantone interessati all’attività orientativa.
 2L’orientamento per gli adulti si svolge in collaborazione con gli enti pubblici e privati preposti alla
 formazione, al perfezionamento, alla riqualificazione e al reinserimento professionale.
+
+49
+
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+51
+Titolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+52
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+53
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+54
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+50
+
 Capitolo VII
 55
 Partecipazione alle spese per la formazione professionale
@@ -490,26 +498,7 @@ spese per la formazione professionale
 Art. 31
 a) mediante sussidi alle OML e agli altri enti pubblici o privati d’interesse pubblico, che non
 perseguono uno scopo di lucro o di prevalente promozione di iniziative commerciali;
-
-50
-
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-Titolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-52
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-53
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-54
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-55
-Titolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-56
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-51
-
-b)
-
-assumendo le spese per le iniziative proprie e per quelle ove mancano OML o altri enti
+b) assumendo le spese per le iniziative proprie e per quelle ove mancano OML o altri enti
 responsabili ai sensi della legge federale.
 2Se il Cantone opera in sostituzione di OML o altri enti responsabili, esso provvede al ricupero dei
 costi non di sua spettanza.
@@ -558,6 +547,19 @@ disposizione di personale amministrativo o docente.
 2I laboratori scolastici e altre infrastrutture del Cantone sono messi a disposizione gratuitamente.
 3I comuni mettono gratuitamente le loro infrastrutture a disposizione dei corsi organizzati dal
 Cantone.
+
+55
+
+Titolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+57
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+58
+Lett. abrogata dalla L 23.2.2015; in vigore dal 1.6.2015 - BU 2015, 194.
+59
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+56
+
 Riversamento dei contributi federali forfetari
 60
 1Il Cantone riversa un’adeguata quota del montante dei contributi forfetari federali alle
@@ -568,19 +570,7 @@ base e continua ai sensi della legge federale, per le quali tali contributi sono
 a) i criteri di cui all’art. 32 cpv. 3;
 b) le disposizioni degli accordi intercantonali;
 c) contratti di prestazione stipulati con gli enti beneficiari.
-
-57
-
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-Lett. abrogata dalla L 23.2.2015; in vigore dal 1.6.2015 - BU 2015, 194.
-59
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-60
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-58
-
 3Nel caso di attività prevalentemente finanziate dal Cantone, quest’ultimo può decidere di non
-
 procedere ad alcun riversamento.
 4Il 10% del montante annuo dei contributi forfetari della Confederazione è versato in un fondo per
 il finanziamento degli investimenti effettuati dal Cantone o da terzi.
@@ -589,9 +579,9 @@ Riduzione, rifiuto e restituzione di sussidi
 Art. 35
 Nel quadro dei compiti di vigilanza il Cantone può rifiutare, ridurre o farsi restituire
 sussidi.
-Fondo cantonale per la
 62
-formazione professionale
+
+Fondo cantonale per la formazione professionale
 63
 1Per promuovere, organizzare e gestire la formazione professionale di base, superiore
 Art. 36
@@ -621,9 +611,23 @@ aziende a esse affiliate, a esclusivo carico dei datori di lavoro, e riversato a
 sull’assicurazione per la vecchiaia e per i superstiti.
 4Per i compiti svolti a norma della presente legge le casse sono pagate con un’adeguata
 indennità.
+
+60
+
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+62
+Nota marginale modificata dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
+63
+Art. modificato dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246; precedente modifica: BU
+2006, 554.
+64
+Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
+61
+
 Esenzione
 65
-Art. 36b 1Richiamato l’art. 60 cpv. 6 della Legge federale sulla formazione professionale del 13
+Art. 36b 1Richiamato l’art. 60 cpv. 6 della legge federale sulla formazione professionale del 13
 dicembre 2002, le aziende che partecipano già alla formazione professionale per il tramite di
 contributi versati a un’associazione, che alimentano un fondo a favore della formazione
 professionale, che finanziano un fondo paritetico cantonale o che possono fornire la prova della
@@ -637,21 +641,6 @@ Partecipazione del Cantone
 66
 Art. 36c Il Cantone partecipa con il suo contributo, secondo i criteri dell’art. 32, alle misure al
 beneficio del finanziamento del fondo.
-61
-
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-Nota marginale modificata dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-63
-Art. modificato dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246; precedente modifica: BU
-2006, 554.
-64
-Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-65
-Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-66
-Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-62
-
 Gestione del fondo
 67
 Art. 36d 1Gli averi del fondo sono gestiti in un conto di bilancio del Cantone.
@@ -691,6 +680,24 @@ Cantone nel relativo conto di bilancio.
 
 Capitolo VIII
 Commissione cantonale per la formazione professionale
+65
+
+Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
+Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
+67
+Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
+68
+Cpv. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 67.
+69
+Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
+70
+Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
+71
+Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
+72
+Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+66
+
 Commissione cantonale per
 la formazione professionale
 73
@@ -708,67 +715,51 @@ scolastico e professionale.
 
 Capitolo IX
 Rimedi giuridici
-67
-
-Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-Cpv. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 67.
-69
-Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-70
-Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-71
-Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-72
-Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-73
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-74
-Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-68
-
 Autorità di ricorso
 75
-1Per i rimedi di diritto si applicano per analogia le disposizioni della legge del 1°
+1Per i rimedi di diritto si applicano per analogia le disposizioni della legge della scuola
 Art. 38
-febbraio 1990 sulla scuola.
-2Contro le valutazioni degli esami finali di tirocinio o per il conseguimento di titoli o di abilitazioni
-cantonali è dato reclamo all’istituzione che ha emesso la decisione; la decisione su reclamo è
-impugnabile dapprima al Consiglio di Stato, e poi al Tribunale cantonale amministrativo.
-3Nelle procedure di reclamo e di ricorso in materia di valutazioni scolastiche e esami di cui al
+del 1° febbraio 1990.
+2Contro le valutazioni degli esami finali di tirocinio o in materia di conseguimento di titoli o di
+abilitazioni cantonali è dato reclamo all’autorità che ha emesso la decisione; la decisione su
+reclamo è impugnabile con ricorso al Consiglio di Stato, la decisione del Consiglio di Stato è
+impugnabile con ricorso al Tribunale cantonale amministrativo.
+3Nelle procedure di reclamo e di ricorso in materia di valutazioni scolastiche e esami non vi sono
+ferie. Il ricorso non ha effetto sospensivo.
 76
-capoverso 2 non vi sono ferie.
-77
 
 Capitolo X
 Disposizioni finali
 Norme finali
-78
+77
 1Trascorso il termine per l’esercizio del diritto di referendum, la presente legge,
 Art. 39
 unitamente al suo allegato di modifica e di abrogazione di altre leggi, è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 79
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 78
 
 Pubblicata nel BU 1998, 327.
 
 La denominazione dei titoli è stata modificata in capitoli dalla L 17.10.2006; in vigore dal 1.1.2007 BU 2006, 554.
-80
+79
 
 Norma transitoria
 Il fondo cantonale per la formazione professionale versa per l’anno 2015 un contributo
 straordinario al Cantone Ticino pari a 1’600’000.– franchi.
 
-75
+73
 
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 27; precedente modifica: BU
-2006, 554.
-76
-Cpv. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
-77
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-78
+75
+Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 245; precedenti modifiche: BU
+2006, 554; BU 2009, 27; BU 2013, 474.
+76
+Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+77
 Numero dell’articolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-79
+78
 Entrata in vigore: 1° settembre 1998 - BU 1998, 333.
-80
+79
 Norma transitoria introdotta dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 35.
+74
