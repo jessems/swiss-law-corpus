@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7370/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/7371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Gymnasium * (Maturitätsschule und
 Fachmittelschule)
-Vom 13. Mai 2003 (Stand 1. Januar 2016)
+Vom 13. Mai 2003 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -52,7 +52,7 @@ der Samstag des Semesterwechsels.
 2
 An den Nachmittagen vor öffentlichen Ruhetagen wird in der Regel gemäss
 Stundenplan unterrichtet.
-1) SGS 100, GS 29.276
+1) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -132,18 +132,18 @@ Angebot Maturitätsprofile und Berufsfelder *
 Der Kanton Basel-Landschaft bietet an den Maturitätsabteilungen nach den
 eidgenössischen und interkantonalen Bestimmungen folgende Maturitätsprofile
 an: *
-a. * Anwendungen der Mathematik und Physik,
-b. * Biologie und Chemie,
-c. * Latein,
-d. * Italienisch,
-e. * Spanisch,
-f. * Wirtschaft und Recht,
-g. * Bildnerisches Gestalten,
+a. * Anwendungen der Mathematik und Physik;
+b. * Biologie und Chemie;
+c. * Latein;
+d. * Italienisch;
+e. * Spanisch;
+f. * Wirtschaft und Recht;
+g. * Bildnerisches Gestalten;
 h. * Musik (an den Gymnasien in Liestal, Münchenstein, Muttenz und
-Oberwil),
+Oberwil);
 *
 i.
-Griechisch (am Gymnasium Liestal),
+Griechisch (am Gymnasium Liestal);
 j. * Russisch (am Gymnasium Münchenstein).
 2
 Das Angebot eines Maturitätsprofils wird an einem kantonalen Gymnasium
@@ -152,11 +152,11 @@ Kurses der 1. Klasse zusammengefasst werden können. *
 3
 Der Kanton Basel-Landschaft bietet an Fachmittelschulen folgende Berufsfelder an: *
 a.
-Pädagogik,
+Pädagogik;
 b.
-Gesundheit,
+Gesundheit;
 c.
-Soziales,
+Soziales;
 d.
 Kunst.
 § 8a *
@@ -216,11 +216,11 @@ Bei der Bildung von Kursen der Maturitätsschule sind zu Beginn eines Kurses
 folgende Kursgrössen einzuhalten (( )* gilt für das Regionale Gymnasium Laufen-Thierstein): *
 a.
 Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)*,
-max. 12
+max. 12;
 
-1) SGS 649.2, GS 37.189
-2) SGS 643.12, GS 34.543
-3) SGS 649.212, GS 34.548
+1) GS 37.189, SGS 649.2
+2) GS 34.543, SGS 643.12
+3) GS 34.548, SGS 649.212
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -232,11 +232,11 @@ GS 34.0985
 b.
 
 Freifächer, die in ein Ergänzungsfach bzw. einen Wahlkurs münden :
-min. 8 (6)*, max. 24
+min. 8 (6)*, max. 24;
 c.
-Übrige Freifächer: min. 10 (8)*
+übrige Freifächer: min. 10 (8)*;
 d.
-Ergänzungsfach- und Wahlkurse: Durchschnitt 12 (8)*
+Ergänzungsfach- und Wahlkurse: Durchschnitt 12 (8)*.
 2
 Der Instrumentalunterricht im Maturitätsprofil «Musik» wird in der Regel im
 Einzelunterricht erteilt.
@@ -253,11 +253,11 @@ Im Rahmen der Ergänzungsfach- und Wahlkurse stehen den beteiligten Klassenstufe
 Die folgenden Stammfächer werden im Halbklassen-Unterricht von maximal
 12 Schülerinnen und Schülern unterrichtet:
 a.
-Computeranwendungen,
+Computeranwendungen;
 b.
-Biologie-Praktikum,
+Biologie-Praktikum;
 c.
-Chemie-Praktikum,
+Chemie-Praktikum;
 d.
 Physik-Praktikum.
 2
@@ -265,14 +265,14 @@ Physik-Praktikum.
 3
 Bei den Berufsfeldfächern und den Berufsfeld-Ergänzungskursen sind folgende Zahlen einzuhalten:
 a.
-Ein Berufsfeld wird geführt, wenn sich pro Schule mindestens 6 Schülerinnen und Schüler anmelden.
+Ein Berufsfeld wird geführt, wenn sich pro Schule mindestens 6 Schülerinnen und Schüler anmelden;
 b.
-Die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Ergänzungskursen, die nicht im Halbklassen-Unterricht geführt werden, beträgt maximal
-24 Schülerinnen und Schüler.
-c. * Gleiche Berufsfeldfächer verschiedener Berufsfelder können zusammengelegt werden. Die Berufsfeld-Ergänzungskurse Werken, Pädagogik /
-Psychologie werden nach Möglichkeit mit den Berufsfeld-Fächern zusammengelegt.
+die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Ergänzungskursen, die nicht im Halbklassen-Unterricht geführt werden, beträgt maximal
+24 Schülerinnen und Schüler;
+c. * gleiche Berufsfeldfächer verschiedener Berufsfelder können zusammengelegt werden; die Berufsfeld-Ergänzungskurse Werken, Pädagogik /
+Psychologie werden nach Möglichkeit mit den Berufsfeld-Fächern zusammengelegt;
 d.
-Folgende Berufsfeld-Fächer und Berufsfeld-Ergänzungskurse werden im
+folgende Berufsfeld-Fächer und Berufsfeld-Ergänzungskurse werden im
 Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
 1. * Werken (Berufsfeld Pädagogik, Soziales, Kunst),
 2.
@@ -293,15 +293,15 @@ GS 34.0985
 Hauswirtschaft (Berufsfeld-Ergänzungskurs),
 6.
 Textiles Gestalten (Berufsfeld-Ergänzungskurs),
-7. * Laborarbeit (Berufsfeld-Ergänzungskurs).
+7. * Laborarbeit (Berufsfeld-Ergänzungskurs);
 e.
-Für die Berufsfeld-Ergänzungskurse beträgt die mittlere Teilnehmerzahl
-über alle Kurse mindestens 10 Schülerinnen und Schüler. Kurse, die mit
+für die Berufsfeld-Ergänzungskurse beträgt die mittlere Teilnehmerzahl
+über alle Kurse mindestens 10 Schülerinnen und Schüler; Kurse, die mit
 andern Berufsfeld-Fächern oder Freifächern zusammengelegt werden,
-werden geführt, falls die entsprechenden Fächer zu Stande gekommen
-sind.
-f. * Der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung von Buchstabe e im Einzelunterricht erteilt und zählt nicht mit zur
-mittleren Teilnehmerzahl.
+werden geführt, falls die entsprechenden Fächer zustande gekommen
+sind;
+f. * der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung
+von Buchstabe e im Einzelunterricht erteilt und zählt nicht mit zur mittleren Teilnehmerzahl.
 4
 Für den Methodenzentrierten Unterricht stehen zusätzlich 0,5 Jahreslektionen
 als Pool für die Arbeit am Portfolio, selbst organisierten Lernen und Lernberatung zur Verfügung. *
@@ -312,17 +312,17 @@ neben den Lehrerinnen und Lehrern externe Fachleute zugezogen werden.
 6
 Für die Freifächer sind zu Beginn des Kurses folgende Schülerzahlen einzuhalten:
 a.
-Italienisch: mindestens 6,
+Italienisch: mindestens 6;
 b.
-Ethik: mindestens 6,
+Ethik: mindestens 6;
 c.
-Erziehungs- und Gemeinschaftskunde: mindestens 6,
+Erziehungs- und Gemeinschaftskunde: mindestens 6;
 d.
-Hauswirtschaft: mindestens 6,
+Hauswirtschaft: mindestens 6;
 e.
-Instrumentalunterricht: Einzelunterricht,
+Instrumentalunterricht: Einzelunterricht;
 f.
-Übrige Freifächer: mindestens 10.
+übrige Freifächer: mindestens 10.
 7
 Über Ausnahmen entscheidet die Schulleitung.
 § 13
@@ -539,7 +539,7 @@ Aufgaben des Lehrerinnen- und Lehrerkonvents
 1
 Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 a.
-er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
+Er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
 b.
 er arbeitet unter der Federführung der Schulleitung das Schulprogramm
 und schulinterne Erlasse aus und überarbeitet diese regelmässig;
@@ -588,7 +588,7 @@ Amtsauftrag
 1
 Die Schulleitungen haben folgenden Auftrag:
 a.
-sie sind für die pädagogischen, personellen, organisatorischen und
+Sie sind für die pädagogischen, personellen, organisatorischen und
 administrativen Belange ihrer Schulen zuständig;
 b.
 sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
@@ -615,9 +615,10 @@ Stellungnahme vorzulegen.
 Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
 (Rektor/Rektorin). Co-Vorsitzende sind möglich.
 3
-Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
+…*
 4
 Im Übrigen konstituiert sich die Schulleitung selbst.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -631,7 +632,7 @@ Pflichtenheft
 1
 Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
 a.
-sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume
+Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume
 zu;
 b.
 sie genehmigt die Stundenpläne;
@@ -705,7 +706,7 @@ Der Schulrat setzt sich aus 7 Mitgliedern zusammen.
 Aufgaben
 1
 Der Schulrat hat insbesondere folgende Aufgaben:
-a. * er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet
+a. * Er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet
 die Budgetanträge zuhanden der Dienststelle Gymnasien;
 b.
 er legt auf Antrag der Schulleitung deren Organisation fest;
@@ -745,8 +746,8 @@ GS 34.0985
 § 41
 Schülerinnen- und Schülervertretung
 1
-Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von einem Jahr gewählt werden. Eine Wiederwahl
-ist möglich.
+Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von 1 Jahr gewählt werden. Eine Wiederwahl ist
+möglich.
 
 6 Disziplinarwesen
 § 42 *
@@ -754,21 +755,21 @@ Massnahmen der Lehrerinnen und Lehrer
 1
 Die Lehrerin oder der Lehrer kann insbesondere folgende Massnahmen ergreifen:
 a.
-mündliche Ermahnung,
+mündliche Ermahnung;
 b.
-zusätzliche Hausaufgaben,
+zusätzliche Hausaufgaben;
 c.
-kurze Wegweisung vom Unterricht,
-d. * Zusatzarbeit innerhalb der Unterrichtszeit,
+kurze Wegweisung vom Unterricht;
+d. * Zusatzarbeit innerhalb der Unterrichtszeit;
 e.
 Aussprache mit den Erziehungsberechtigten bzw. mit den volljährigen
-Schülerinnen und Schülern,
+Schülerinnen und Schülern;
 f.
-schriftlicher Verweis zuhanden der Erziehungsberechtigten bzw. der volljährigen Schülerinnen und Schüler,
+schriftlicher Verweis zuhanden der Erziehungsberechtigten bzw. der volljährigen Schülerinnen und Schüler;
 g. * ...
 h.
 vorübergehendes Einziehen von Gegenständen, welche die körperliche,
-seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden,
+seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 i.
 Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines
 Schülers.
@@ -1622,6 +1623,16 @@ geändert
 
 GS 2015.098
 
+23.08.2016
+
+01.08.2016
+
+§ 33 Abs. 3
+
+aufgehoben
+
+GS 2016.036
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -2217,6 +2228,16 @@ GS 2015.095
 totalrevidiert
 
 GS 35.145
+
+§ 33 Abs. 3
+
+23.08.2016
+
+01.08.2016
+
+aufgehoben
+
+GS 2016.036
 
 § 34 Abs. 1, lit. q.
 
