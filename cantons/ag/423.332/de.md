@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/5684/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/5686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Fachmittelschule (V FMS)
-Vom 19. Mai 2010 (Stand 1. Januar 2014)
+Vom 19. Mai 2010 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -23,9 +23,11 @@ beschliesst:
 1. Allgemeines
 § 1
 Geltungsbereich
-1
 Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, die Abschlussprüfung, die Erlangung des Fachmittelschulausweises und die Fachmaturität
 an den Fachmittelschulen sowie den Übertritt ans Gymnasium.
+
+1
+
 § 2
 Beurteilung
 Die Beurteilung der Schülerinnen und Schüler erfolgt lehrplanbezogen und umfasst
@@ -125,12 +127,11 @@ die Voraussetzungen von § 5 nicht beziehungsweise wiederum nicht erfüllt, wird
 der Schule entlassen.
 § 8
 Zeugnis
+1
 Zeugnisse werden an den Promotionsterminen und am Ende des 3. Schuljahrs ausgestellt.
 2
 Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den
 Promotionsentscheid und in den Fällen von § 5 Abs. 2 eine zusätzliche Begründung.
-1
-
 § 9
 Zwischenbeurteilung
 1
@@ -173,6 +174,7 @@ Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den
 Lehrplanzielen.
 § 13
 Prüfungsfächer
+1
 Prüfungsfächer sind
 a)
 die Grundlagenfächer Deutsch, Mathematik, Französisch oder Italienisch oder
@@ -198,7 +200,6 @@ aus.
 3
 Die Schülerinnen und Schüler teilen der Schulleitung bis spätestens sechs Monate
 vor Prüfungsbeginn die Prüfungsfächer ihrer Wahl gemäss Absatz 1 mit.
-1
 
 4
 
@@ -218,14 +219,14 @@ Prüfungsdauer, soweit erforderlich, von der Prüfungskommission Fachmittelschul
 
 § 15
 Prüfungsnoten
+1
 Die Ergebnisse in den einzelnen Prüfungen sind in ganzen und halben Noten auszudrücken. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 2
 In denjenigen Fächern, die schriftlich und mündlich geprüft werden, entspricht die
 Prüfungsnote dem ungerundeten Mittel der schriftlichen und mündlichen Note.
-1
-
 § 16
 Verstösse gegen die Prüfungsordnung
+1
 Bei nachgewiesenen unredlichen Handlungen wird die ganze Abschlussprüfung
 auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur
 und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn
@@ -236,7 +237,6 @@ bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
 3
 Auf Gesuch kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen die
 Zeugnisnoten des Wiederholungsjahrs für den Abschluss.
-1
 
 3.2. Organisation
 § 17
@@ -268,9 +268,10 @@ die Genehmigung der Themen und Aufgaben der Fachprüfungen,
 e)
 das Festlegen der zulässigen Hilfsmittel für die schriftlichen und praktischen
 Prüfungen,
-f)
-die Berichterstattung über die Prüfungen zuhanden der Schulkommissionen
-und des Departements Bildung, Kultur und Sport.
+f) * die Erarbeitung der Grundlagen für die Prüfungsentscheide des Departements
+Bildung, Kultur und Sport,
+g) * die Berichterstattung über die Prüfungen im Allgemeinen zuhanden der
+Schulkommission und des Departements Bildung, Kultur und Sport.
 
 4. Abschluss mit Fachmittelschulausweis
 § 18
@@ -288,7 +289,6 @@ Abschlussfächer sind die Grundlagenfächer, die berufsfeldbezogenen Fächer der
 3. Klasse und die selbstständige Arbeit.
 § 20
 Abschlussnoten
-1
 In den geprüften Fächern wird die Abschlussnote aus dem Mittel von Vorschlagsund Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote des letzten Ausbildungsjahrs.
 2
 In den prüfungsfreien Fächern wird die Abschlussnote aus der Zeugnisnote des
@@ -298,15 +298,13 @@ Die Bewertung der selbstständigen Arbeit erfolgt aufgrund des Arbeitsprozesses,
 der schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation.
 4
 Die Abschlussnoten werden auf halbe oder ganze Noten gerundet. Bei einem Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
-§ 21
-Notengebung und Antrag
 1
-Die Prüfungskommission FMS setzt die Abschlussnoten fest und stellt dem Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise Nichtbestehen des Abschlusses.
-2
-Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem
-Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
+
+§ 21 *
 
 6
+
+…
 
 423.332
 § 22
@@ -327,8 +325,7 @@ Abschlusses und stellt den Fachmittelschulausweis aus.
 § 24
 Übertritt ans Gymnasium
 1
-Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 5 erreichen, können in die 3. Klasse des Gymnasiums
-übertreten. *
+Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 5 erreichen, können in die 3. Klasse des Gymnasiums übertreten. *
 § 25
 Wiederholung bei Nichtbestehen, Dispensation
 1
@@ -469,9 +466,9 @@ Gemeinsamer Europäischer Referenzrahmen
 § 33
 Verstösse gegen die Prüfungsordnung
 1
-Bei nachgewiesenen unredlichen Handlungen wird die ganze Fachmaturitätsprüfung auf Antrag der Prüfungskommission FMS durch das Departement
-Bildung, Kultur und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten
-sind vor Beginn der Prüfung von der Schulleitung darauf aufmerksam zu machen.
+Bei nachgewiesenen unredlichen Handlungen wird die ganze Fachmaturitätsprüfung auf Antrag der Prüfungskommission FMS durch das Departement Bildung,
+Kultur und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor
+Beginn der Prüfung von der Schulleitung darauf aufmerksam zu machen.
 2
 Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich
 bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
@@ -493,15 +490,10 @@ Die Fachmaturitätsnoten werden auf halbe oder ganze Noten gerundet. Bei einem
 exakten Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
 1
 
-§ 35
-Antrag
-1
-Die Prüfungskommission FMS setzt die Fachmaturitätsnoten fest und stellt dem
-Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise
-Nichtbestehen der Fachmaturität.
-2
-Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem
-Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
+§ 35 *
+
+…
+
 § 36
 Bestehensnorm
 1
@@ -516,21 +508,18 @@ Punkt beträgt.
 § 37
 Wiederholung bei Nichtbestehen, Dispensation
 Schülerinnen und Schüler, welche die Fachmaturität im ersten Versuch nicht bestehen, können die Prüfungen einmal am nächsten Prüfungstermin wiederholen. *
-
-1
-
-10
-
-423.332
 2
-
 Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen Fächern
 dispensieren lassen, in welchen sie beim ersten Versuch mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten Versuch.
 3
 Die Note der Fachmaturitätsarbeit des ersten Versuchs wird übernommen.
 4
 Eine dritte Fachmaturitätsprüfung ist nicht gestattet.
+1
 
+10
+
+423.332
 5.2. Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung *
 5.2.1. Praktikum
 § 38
@@ -561,20 +550,18 @@ Die Fachmaturitätsarbeit umfasst ein Thema, das in konkretem Bezug zum absolvie
 steht und zwischen der Fachmittelschule, dem Praktikumsbetrieb oder der Höheren
 Fachschule Gesundheit und Soziales Aarau respektive der Schule für Gestaltung
 Aargau und der Schülerin beziehungsweise dem Schüler vereinbart wurde. *
+2
+Die Fachmaturitätsarbeit ist persönlich zu verfassen. Ist dies nachgewiesenermassen nicht der Fall, wird die Fachmaturitätsarbeit auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur und Sport als ungültig und die
+Fachmaturität als nicht bestanden erklärt.
+3
+Die Fachmaturitätsarbeit kann im darauffolgenden Schuljahr einmal wiederholt
+werden.
 
 11
 
 423.332
-2
-
-Die Fachmaturitätsarbeit ist persönlich zu verfassen. Ist dies nachgewiesenermassen nicht der Fall, wird die Fachmaturitätsarbeit auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur und Sport als ungültig
-und die Fachmaturität als nicht bestanden erklärt.
-3
-Die Fachmaturitätsarbeit kann im darauffolgenden Schuljahr einmal wiederholt
-werden.
 § 41
 Notengebung, Nachbesserung und Wiederholung
-1
 Die Fachmaturitätsarbeit wird mit einer Note entsprechend § 15 bewertet.
 2
 Die Fachmaturitätsarbeit wird durch eine Lehrperson der Fachmittelschule und
@@ -586,24 +573,15 @@ nachgebessert werden und wird höchstens mit der Note 4 bewertet.
 4
 Wird die Fachmaturitätsarbeit nach der Nachbesserung erneut mit einer ungenügenden Note bewertet, kann im darauffolgenden Schuljahr eine neue Fachmaturitätsarbeit verfasst werden. Das Verfassen einer dritten Fachmaturitätsarbeit ist nicht
 gestattet.
+1
 
 5.2.3. Bestehen
-§ 42
-Antrag
-1
-Die Prüfungskommission FMS stellt dem Departement Bildung, Kultur und Sport
-Antrag auf Bestehen beziehungsweise Nichtbestehen der Fachmaturität.
-2
-Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem
-Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
+§ 42 *
 
-12
-
-423.332
+…
 
 § 43
 Bestehensnorm
-1
 Die Fachmaturität ist bestanden, wenn
 a)
 die Note der Fachmaturitätsarbeit mindestens 4 beträgt,
@@ -615,6 +593,7 @@ vorliegt und
 c)
 die berufsspezifischen Zusatzleistungen (Sprachaufenthalt, Einführungs- und
 Vertiefungsmodul), sofern sie absolviert werden müssen, erbracht wurden.
+1
 
 5.3. Gemeinsame Bestimmungen
 § 44
@@ -622,9 +601,12 @@ Fachmaturitätsentscheid
 1
 Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen der
 Fachmaturität und stellt das Fachmaturitätszeugnis aus.
+
+12
+
+423.332
 § 45
 Fachmaturitätszeugnis
-1
 Das Fachmaturitätszeugnis wird vom Departement Bildung, Kultur und Sport ausgestellt, wenn die Fachmaturität bestanden ist.
 2
 Das Fachmaturitätszeugnis enthält
@@ -649,18 +631,14 @@ h)
 den Ort, das Datum und die Unterschrift der Vorsteherin beziehungsweise des
 Vorstehers des Departements und der Rektorin beziehungsweise des Rektors
 der Schule.
-
-13
-
-423.332
 3
-
 Das Fachmaturitätszeugnis einer Absolventin beziehungsweise eines Absolventen
 des Fachmaturitätslehrgangs Pädagogik enthält zusätzlich zu den vorerwähnten Angaben die
 a)
 Fachmaturitätsnoten der Prüfungsfächer gemäss § 31,
 b)
 Auflistung der besuchten Fächer, die nicht geprüft wurden.
+1
 
 6. Übergangs- und Schlussbestimmungen *
 § 45a * Übergangsbestimmungen *
@@ -673,6 +651,10 @@ am Ende des Schuljahrs 2013/14 in den vorerwähnten Fächern jedoch einen Notend
 2
 Schülerinnen und Schüler, welche die Fachmaturität Pädagogik im Schuljahr
 2012/13 nicht bestehen, wiederholen den Fachmaturitätslehrgang und die Fachmaturitätsprüfung nach bisherigem Recht. *
+
+13
+
+423.332
 § 46
 Publikation und Inkrafttreten
 1
@@ -721,6 +703,11 @@ Beschluss
 27.03.2013
 27.03.2013
 25.09.2013
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
 
 Inkrafttreten
 01.05.2011
@@ -752,6 +739,11 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.01.2014
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 Titel 5.2.
@@ -783,6 +775,11 @@ Titel 6.
 § 45a
 § 45a Abs. 2
 § 2a
+§ 17 Abs. 2, lit. f)
+§ 17 Abs. 2, lit. g)
+§ 21
+§ 35
+§ 42
 
 Änderung
 geändert
@@ -814,6 +811,11 @@ geändert
 Titel geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS 2011/2-3
@@ -845,6 +847,11 @@ AGS 2013/3-15
 AGS 2013/3-15
 AGS 2013/3-15
 AGS 2013/7-16
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
 
 15
 
@@ -854,6 +861,9 @@ AGS 2013/7-16
 Element
 § 2a
 § 17 Abs. 1, lit. c)
+§ 17 Abs. 2, lit. f)
+§ 17 Abs. 2, lit. g)
+§ 21
 § 24 Abs. 1
 § 28 Abs. 1
 § 28 Abs. 2
@@ -868,6 +878,7 @@ Element
 § 31a
 § 34 Abs. 1
 § 34 Abs. 2
+§ 35
 § 37 Abs. 1
 Titel 5.2.
 § 39 Abs. 1
@@ -875,6 +886,7 @@ Titel 5.2.
 § 39 Abs. 3
 § 40 Abs. 1
 § 41 Abs. 2
+§ 42
 § 43 Abs. 1, lit. b)
 § 45 Abs. 2, lit. d)
 Titel 6.
@@ -887,6 +899,9 @@ Titel 6.
 Beschluss
 25.09.2013
 27.03.2013
+28.10.2015
+28.10.2015
+28.10.2015
 11.05.2011
 27.03.2013
 27.03.2013
@@ -901,6 +916,7 @@ Beschluss
 27.03.2013
 27.03.2013
 27.03.2013
+28.10.2015
 27.03.2013
 02.03.2011
 02.03.2011
@@ -908,6 +924,7 @@ Beschluss
 02.03.2011
 02.03.2011
 02.03.2011
+28.10.2015
 02.03.2011
 02.03.2011
 02.11.2011
@@ -918,6 +935,9 @@ Beschluss
 Inkrafttreten
 01.01.2014
 01.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
 01.08.2011
 01.08.2013
 01.08.2013
@@ -932,6 +952,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2016
 01.08.2013
 01.05.2011
 01.05.2011
@@ -939,6 +960,7 @@ Inkrafttreten
 01.05.2011
 01.05.2011
 01.05.2011
+01.08.2016
 01.05.2011
 01.05.2011
 01.01.2012
@@ -950,6 +972,9 @@ Inkrafttreten
 eingefügt
 geändert
 geändert
+eingefügt
+aufgehoben
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -963,6 +988,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -970,6 +996,7 @@ geändert
 eingefügt
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -980,6 +1007,9 @@ eingefügt
 AGS Fundstelle
 AGS 2013/7-16
 AGS 2013/3-15
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
 AGS 2011/3-33
 AGS 2013/3-15
 AGS 2013/3-15
@@ -994,6 +1024,7 @@ AGS 2013/3-15
 AGS 2013/3-15
 AGS 2013/3-15
 AGS 2013/3-15
+AGS 2016/3-3
 AGS 2013/3-15
 AGS 2011/2-3
 AGS 2011/2-3
@@ -1001,6 +1032,7 @@ AGS 2011/2-3
 AGS 2011/2-3
 AGS 2011/2-3
 AGS 2011/2-3
+AGS 2016/3-3
 AGS 2011/2-3
 AGS 2011/2-3
 AGS 2011/6-19
