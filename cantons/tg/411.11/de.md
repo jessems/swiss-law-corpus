@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.11"
 title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.11/versions/869/show_as_json"
+version: "2016-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.11/versions/1285/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17505"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Volksschule
 
-vom 29.08.2007 (Stand 01.01.2014)
+vom 29.08.2007 (Stand 01.08.2016)
 
 # 1. Allgemeine Bestimmungen
 
@@ -135,19 +135,21 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 ###### § 21 Zusammenwirken mit Erziehungsberechtigten
 
-<sup>1</sup> Die Volksschule arbeitet mit den Erziehungsberechtigten zusammen. Sie sorgt für eine angemessene Information und einen regelmässigen Kontakt. Die Schulbehörde regelt Besprechungen und Schulbesuche und kann diese obligatorisch erklären.
+<sup>1</sup> Die Volksschule arbeitet mit den Erziehungsberechtigten zusammen. Sie sorgt für eine angemessene Information und einen regelmässigen Kontakt. Die Schulbehörde kann Besprechungen, Schulbesuche und Informationsveranstaltungen obligatorisch erklären. \*
 
 <sup>2</sup> Der Kanton und die Schulgemeinden fördern die Mitwirkung der Erziehungsberechtigten und die Elternbildung.
 
 <sup>3</sup> Erziehungsberechtigte haben das Recht zu Unterrichtsbesuchen. Diese müssen mit der Lehrperson abgesprochen werden.
 
-<sup>4</sup> Die Erziehungsberechtigten stehen für Kontakte bereit und unterstützen die Volksschule, namentlich bei der Umsetzung schulischer Massnahmen. Sie nehmen obligatorisch erklärte Schulbesuche wahr und informieren über Kind und Familie, soweit dies der schulische Erziehungs- und Bildungsauftrag erfordert.
+<sup>4</sup> Die Erziehungsberechtigten stehen für Kontakte bereit und unterstützen die Volksschule, namentlich bei der Umsetzung schulischer Massnahmen. Sie nehmen obligatorisch erklärte Besprechungen, Schulbesuche und Informationsveranstaltungen wahr und informieren über Kind und Familie, soweit dies der schulische Erziehungs- und Bildungsauftrag erfordert. \*
 
 <sup>5</sup> Die Erziehungsberechtigten halten die Kinder zum Schulbesuch, zu respektvollem Verhalten und zur Befolgung angeordneter Massnahmen an. Sie sorgen dafür, dass die Kinder ausgeruht, verpflegt und pünktlich in der Schule erscheinen.
 
 ###### § 22 \* Erziehungsprobleme
 
-<sup>1</sup> Werden in der Schule Anzeichen dafür festgestellt, dass Erziehungsberechtigte ihre Aufgabe vernachlässigen oder damit überfordert sind, informiert die Schulbehörde die Kindes- und Erwachsenenschutzbehörde.
+<sup>1</sup> Werden in der Schule Anzeichen dafür festgestellt, dass Erziehungsberechtigte ihre Aufgabe vernachlässigen oder damit überfordert sind, ist die Kindes- und Erwachsenenschutzbehörde zu informieren. \*
+
+<sup>2</sup> Bestehen Anzeichen für eine Fürsorgeproblematik, kann mit der Fürsorgebehörde der Politischen Gemeinde Rücksprache genommen werden. \*
 
 ###### § 23 Pflichtverletzungen
 
@@ -197,9 +199,9 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 <sup>2</sup> Er ist nach Anlage und Neigung der Kinder teils gemeinschaftlich und teils individuell zu gestalten.
 
-<sup>3</sup> Er ist auf Montag bis Freitag zu verteilen. An einem dieser Tage, in Kindergarten und Primarschule am Mittwoch, muss der Nachmittag unterrichtsfrei sein.
+<sup>3</sup> Er findet in der Primar- und Sekundarschule verteilt von Montagmorgen bis Freitagnachmittag statt, im Kindergarten von Montag bis Freitag. Mindestens der Mittwochnachmittag ist im Kindergarten und in der Primarschule frei. Schulbesuchstage und weitere schulische Anlässe können auch an einem Samstag durchgeführt werden. \*
 
-<sup>4</sup> Für Kinder in der Primarschule findet der Unterricht am Vormittag in Blöcken zu dreieinhalb Stunden, für Kinder im Kindergarten zu drei Stunden statt. Die Schulgemeinden können die Blockzeit im Kindergarten um eine halbe Stunde verlängern. \*
+<sup>4</sup> Für Kinder in der Primarschule findet am Vormittag ein gemeinsamer Unterrichtsblock zu dreieinhalb Stunden, für Kinder im Kindergarten zu drei Stunden statt. Der Unterricht kann in der Primarschule 45 Minuten und im Kindergarten 30 Minuten vor der Blockzeit beginnen, zum Beispiel für die Erteilung des landeskirchlichen Religionsunterrichts. \*
 
 ###### § 31 Lehrpläne und Stundentafeln
 
@@ -227,11 +229,11 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 ###### § 35 Schuljahr und Ferien
 
-<sup>1</sup> Das Schuljahr umfasst 40, ausnahmsweise 41 Unterrichtswochen.
+<sup>1</sup> Der Regierungsrat legt den Beginn des Schuljahres für alle Schulen einheitlich fest. \*
 
-<sup>2</sup> Der Regierungsrat legt den Beginn des Schuljahres für alle Schulen einheitlich fest.
+<sup>2</sup> Er regelt die Ferientermine der Schüler und Schülerinnen. Er legt dabei zwei Wochen Herbstferien, zwei Wochen Weihnachtsferien, eine Woche Sportferien, zwei Wochen Frühlingsferien, eine Woche Pfingstferien und fünf Wochen Sommerferien fest. \*
 
-<sup>3</sup> Er regelt die Ferientermine.
+<sup>3</sup> Für traditionelle lokale Anlässe kann der Unterricht pro Schuljahr an zwei Kalendertagen ausfallen. \*
 
 ###### § 36 Schulort
 
@@ -255,7 +257,9 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 ###### § 39 Finanzielle Beiträge
 
-<sup>1</sup> Für obligatorische Klassenverlegungen, Exkursionen und Lager sowie andere Pflichtveranstaltungen können im Umfang der zu Hause anfallenden durchschnittlichen Einsparungen Beiträge erhoben werden.
+<sup>1</sup> Für obligatorische Klassenverlegungen, Exkursionen und Lager sowie andere Pflichtveranstaltungen können Beiträge erhoben werden. \*
+
+<sup>2</sup> In besonderen Fällen können Schüler und Schülerinnen zum Besuch von Sprachkursen verpflichtet werden. Den Erziehungsberechtigten kann dafür und für allenfalls beizuziehende Dolmetscherdienste eine Kostenbeteiligung auferlegt werden. \*
 
 # 4. Schüler und Schülerinnen
 
@@ -277,7 +281,7 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 <sup>1</sup> Der Kanton ist zuständig für eine angemessene heilpädagogische Früherziehung, spezielle Unterstützungsangebote, die Spitalschulung und die Sonderschulung.
 
-<sup>2</sup> Die Schulgemeinden sind für die übrigen sonderpädagogischen Massnahmen zuständig. Sie gewährleisten insbesondere Logopädie und Psychomotorik.
+<sup>2</sup> Die Schulgemeinden sind für die übrigen sonderpädagogischen Massnahmen von der frühen Kindheit bis Ende der Schulpflicht zuständig. Sie gewährleisten insbesondere Logopädie und Psychomotorik. \*
 
 <sup>3</sup> Das Departement kann ein behindertes Kind von der Schulpflicht befreien.
 
@@ -291,7 +295,7 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 ###### § 42a \* Lernzielanpassung
 
-<sup>1</sup> Für Kinder mit besonderem Förder- oder Unterstützungsbedarf, welche integrativ beschult werden, kann die Schulbehörde eine Lernzielanpassung bewilligen.
+<sup>1</sup> Für Kinder mit besonderem Förderbedarf kann die Schulbehörde oder die Schulleitung eine Lernzielanpassung bewilligen. \*
 
 ###### § 42b \* Entlastung
 
@@ -313,15 +317,17 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 ###### § 45 Vorübergehende Herausnahme aus der Klasse
 
-<sup>1</sup> Die Schulbehörde kann Schüler und Schülerinnen, deren Verhalten den ordentlichen Schulbetrieb erheblich beeinträchtigt, vorübergehend einer speziellen Klasse zuweisen.
+<sup>1</sup> Die Schulbehörde oder die Schulleitung kann Schüler und Schülerinnen, deren Verhalten den ordentlichen Schulbetrieb erheblich beeinträchtigt, vorübergehend einer anderen Klasse auch ausserhalb der Schulgemeinde zuweisen. \*
 
-<sup>2</sup> Bei fehlender schulischer Leistungsbereitschaft kann sie für längstens einen Monat einen Arbeitseinsatz anordnen. Dieser ist von der Schule zu begleiten.
+<sup>2</sup> Bei fehlender schulischer Leistungsbereitschaft kann für längstens einen Monat ein Arbeitseinsatz angeordnet werden. Dieser ist von der Schule zu begleiten. \*
 
 <sup>3</sup> Die Schule bereitet die Wiedereingliederung in die angestammte Klasse vor.
 
 ###### § 46 Schulabsenzen
 
 <sup>1</sup> Schulabsenzen gelten nur als entschuldigt, wenn sie aus wichtigen Gründen erfolgen. Wichtig sind insbesondere persönliche Gründe wie Krankheiten, Unfälle oder die Teilnahme an familiären Fest- oder Traueranlässen.
+
+<sup>1<sup>bis</sup></sup> Zusätzlich können die Schüler und Schülerinnen an höchstens zwei Kalendertagen pro Schuljahr ohne Begründung dem Unterricht fernbleiben (Jokertage). \*
 
 <sup>2</sup> Entschuldigte und unentschuldigte Absenzen werden im Zeugnis aufgeführt.
 
@@ -353,6 +359,8 @@ vom 29.08.2007 (Stand 01.01.2014)
 <sup>2</sup> Der Regierungsrat bezeichnet die Organisationen der Lehrerschaft. Er kann mit ihnen Leistungsverträge abschliessen und einzelne Leistungen abgelten.
 
 <sup>3</sup> Die Lehrpersonen können zur Teilnahme an Veranstaltungen verpflichtet werden. Weiteres schulisches Personal kann zur Teilnahme berechtigt erklärt werden.
+
+<sup>4</sup> Während der Schulferien, an den unterrichtsfreien Nachmittagen und an Samstagen kann die Schulbehörde oder die Schulleitung gemeinsame halbe oder ganze Arbeitstage festlegen. Sie betragen bei einem Beschäftigungsgrad bis 50 Prozent jährlich höchstens vier Tage, bei höherem Beschäftigungsgrad höchstens acht Tage. Lehrpersonen sind mindestens sechs Monate zuvor über die Termine zu informieren, die während der Schulferien stattfinden. \*
 
 ###### § 50 Bildungssemester
 
@@ -426,6 +434,8 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 <sup>1</sup> Das Gesetz über die Gemeinden[^1] und das Gesetz über das Stimm- und Wahlrecht[^2] finden für Schulgemeinden Anwendung, soweit dieses Gesetz nichts anderes bestimmt.
 
+<sup>2</sup> Neue und geänderte Schulgemeindeordnungen bedürfen der Bewilligung durch das Departement. \*
+
 ###### § 61 Änderung der Gebietseinteilung und Zusammenschlüsse
 
 <sup>1</sup> Schulgemeinden können ihre Gebietseinteilung ändern, wenn es die Schulzwecke erfordern, insbesondere wenn schulisch bessere oder auf lange Sicht wirtschaftlichere Lösungen ermöglicht werden. Die Änderung bedarf der Bewilligung des Regierungsrates. Dieser kann Auflagen oder Bedingungen festlegen.
@@ -450,7 +460,7 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 <sup>2</sup> Sie kann einzelne Befugnisse ihrem Präsidenten oder ihrer Präsidentin, der mit Rechnungsführung und Schulverwaltung betrauten Person, einem Ausschuss oder einer Kommission übertragen.
 
-<sup>3</sup> Sie wird in pädagogischen Belangen durch die Schulaufsicht unterstützt.
+<sup>3</sup> Sie wird in pädagogischen Belangen durch das Amt unterstützt. \*
 
 <sup>4</sup> Sie beschliesst über die Errichtung oder Aufhebung von Lehrstellen.
 
@@ -460,7 +470,7 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 <sup>2</sup> Die Schulbehörde der Sekundarschulgemeinde setzt sich aus mindestens drei frei gewählten Mitgliedern und je einem Mitglied der Schulbehörden der beteiligten Primarschulgemeinden zusammen.
 
-<sup>3</sup> Personen mit einem Anstellungsgrad bei der Schulgemeinde von über 15 Prozent sind in die betreffende Schulbehörde nicht wählbar.
+<sup>3</sup> Personen mit einem Anstellungsgrad bei der Schulgemeinde von über 15 Prozent dürfen der Schulbehörde nicht angehören. \*
 
 # 8. Schlussbestimmungen
 
@@ -468,7 +478,7 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 <sup>1</sup> Entscheide der Schulleitung können mit Rekurs bei der Schulbehörde angefochten werden. Das Verfahren ist unentgeltlich.
 
-<sup>2</sup> Unter Vorbehalt der Zuständigkeit der Personalrekurskommission und der endgültigen Zuständigkeit der Schulbehörde in Disziplinarsachen kann gegen Entscheide der Schulaufsicht, der Schulbehörde und deren Präsidenten oder Präsidentin beim Departement Rekurs erhoben werden.
+<sup>2</sup> Unter Vorbehalt der Zuständigkeit der Personalrekurskommission und der endgültigen Zuständigkeit der Schulbehörde in Disziplinarsachen kann gegen Entscheide der Schulaufsicht oder der Schulbehörde beim Departement Rekurs erhoben werden. \*
 
 <sup>3</sup> Rekursentscheide des Departementes über Aufnahmen, Beförderungen, Repetitionen, Wechsel an die Sekundarschule und innerhalb dieser sind endgültig.
 
@@ -484,29 +494,11 @@ vom 29.08.2007 (Stand 01.01.2014)
 
 <sup>1</sup> Die kantonalen Gerichtsorgane teilen dem Departement Entscheide über personalrechtliche Angelegenheiten von Volksschullehrpersonen mit.
 
-###### § 66 Übergangsbestimmung
+###### § 66–68a \* …
 
-<sup>1</sup> Der Stichtag für den Eintritt in den Kindergarten oder in die Schule im Jahr 2008 ist der 31. Mai, im Jahr 2009 der 30. Juni. Die Schulbehörde kann den Stichtag 31. Juli festlegen.
+###### § 68b \* Übergangsbestimmung Ferien
 
-<sup>2</sup> Der Regierungsrat kann weitere Regelungen zum Übergang erlassen.
-
-###### § 67 Übergangsbestimmung durchlässige Sekundarschule
-
-<sup>1</sup> Die Umstellung zur durchlässigen Sekundarschule erfolgt auf den Beginn eines Schuljahres, spätestens bis zum 1. August 2009. In Ausnahmefällen kann der Regierungsrat diese Frist verlängern. Mit Bezug auf die Neuerungen gemäss § 14 erfolgt die Umstellung entweder für alle Schulen einer Sekundarschulgemeinde vollständig oder gleichzeitig gestaffelt, beginnend mit den eintretenden ersten Klassen.
-
-<sup>2</sup> Bis zum Wechsel gilt altes Recht, ab dem Wechsel oder dem Beginn der gestaffelten Umstellung neues Recht. Für Klassen ohne Umstellung bleibt die bisherige Schulstruktur, namentlich unter Einschluss der Typengliederung, der Möglichkeit der Repetition und der Schulanschlüsse, bestehen.
-
-<sup>3</sup> Das Departement kann zur Detailregelung Richtlinien erlassen und darin insbesondere Meldefristen für die Umstellung festlegen.
-
-###### § 68 Übergangsbestimmung geleitete Schule
-
-<sup>1</sup> Die Schulgemeinden richten bis zum Beginn des Schuljahres 2009/2010 die zur Erfüllung der Anforderungen nach § 3 erforderlichen Leitungsstrukturen ein.
-
-<sup>2</sup> Der Regierungsrat kann weitere Regelungen zum Übergang erlassen.
-
-###### § 68a \* Übergangsbestimmung Einführung Blockzeiten
-
-<sup>1</sup> Die Einführung der Blockzeiten gemäss § 30 Absatz 4 erfolgt innert drei Jahren.
+<sup>1</sup> Die Einführung der neuen Ferienregelung gemäss § 35 Absatz 2 erfolgt innert zwei Jahren.
 
 ###### § 69 Aufhebung bisherigen Rechtes
 
@@ -527,23 +519,49 @@ ABl. 36/2007
 | § 11a | 12.09.2012 | 01.01.2014 | eingefügt | ABl. 38/2012 |
 | § 11a | 12.09.2012 | 01.01.2014 | eingefügt | ABl. 38/2012 |
 | § 16 Abs. 2 | 03.03.2010 | 01.01.2011 | eingefügt | ABl. 10/2010 |
+| § 21 Abs. 1 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
+| § 21 Abs. 4 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
 | § 22 | 29.02.2012 | 01.01.2013 | geändert | ABl. 10/2012 |
+| § 22 Abs. 1 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
+| § 22 Abs. 2 | 18.11.2015 | 01.08.2016 | eingefügt | ABl. 48/2015 |
 | § 29 | 03.03.2010 | 01.01.2011 | geändert | ABl. 10/2010 |
+| § 30 Abs. 3 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
 | § 30 Abs. 4 | 19.11.2008 | 01.01.2010 | eingefügt | ABl. 48/2008 |
+| § 30 Abs. 4 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
+| § 35 Abs. 1 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
+| § 35 Abs. 2 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
+| § 35 Abs. 3 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
 | § 37 Abs. 1 | 10.11.2010 | 01.01.2012 | geändert | ABl. 51/2010 |
+| § 39 Abs. 1 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
+| § 39 Abs. 2 | 18.11.2015 | 01.08.2016 | eingefügt | ABl. 48/2015 |
 | § 41 | 03.03.2010 | 01.01.2011 | geändert | ABl. 10/2010 |
 | § 41a | 03.03.2010 | 01.01.2011 | eingefügt | ABl. 10/2010 |
+| § 41a Abs. 2 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
 | § 42 Abs. 1 | 03.03.2010 | 01.01.2011 | geändert | ABl. 10/2010 |
 | § 42a | 03.03.2010 | 01.01.2011 | eingefügt | ABl. 10/2010 |
+| § 42a Abs. 1 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
 | § 42b | 03.03.2010 | 01.01.2011 | eingefügt | ABl. 10/2010 |
 | § 42c | 03.03.2010 | 01.01.2011 | eingefügt | ABl. 10/2010 |
 | § 43 | 03.03.2010 | 01.01.2011 | geändert | ABl. 10/2010 |
+| § 45 Abs. 1 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
+| § 45 Abs. 2 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
+| § 46 Abs. 1<sup>bis</sup> | 18.11.2015 | 01.08.2016 | eingefügt | ABl. 48/2015 |
 | § 48 Abs. 3 | 10.09.2008 | 01.01.2009 | eingefügt | ABl. 38/2008 |
 | § 48 Abs. 4 | 10.09.2008 | 01.01.2009 | eingefügt | ABl. 38/2008 |
+| § 49 Abs. 4 | 18.11.2015 | 01.08.2016 | eingefügt | ABl. 48/2015 |
+| § 60 Abs. 2 | 18.11.2015 | 01.08.2016 | eingefügt | ABl. 48/2015 |
+| § 63 Abs. 3 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
+| § 64 Abs. 3 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
 | § 65 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
+| § 65 Abs. 2 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
 | § 65a | 10.09.2008 | 01.01.2009 | eingefügt | ABl. 38/2008 |
 | § 65b | 10.09.2008 | 01.01.2009 | eingefügt | ABl. 38/2008 |
+| § 66 | 18.11.2015 | 01.08.2016 | aufgehoben | ABl. 48/2015 |
+| § 67 | 18.11.2015 | 01.08.2016 | aufgehoben | ABl. 48/2015 |
+| § 68 | 18.11.2015 | 01.08.2016 | aufgehoben | ABl. 48/2015 |
 | § 68a | 19.11.2008 | 01.01.2010 | eingefügt | ABl. 48/2008 |
+| § 68a | 18.11.2015 | 01.08.2016 | aufgehoben | ABl. 48/2015 |
+| § 68b | 18.11.2015 | 01.08.2016 | eingefügt | ABl. 48/2015 |
 
 [^1]: 131.1
 [^2]: 161.1
