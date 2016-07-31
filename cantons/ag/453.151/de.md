@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.151"
 title: "Verordnung über die Promotion, die Maturitätsprüfung und die Erlangung der Maturität an der Aargauischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/1331/show_as_json"
+version: "2016-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/2241/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/227"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion, die Maturitätsprüfung und die Erlangung der
 
 (VPAME)
 
-Vom 07.01.1998 (Stand 01.08.2011)
+Vom 07.01.1998 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -143,17 +143,9 @@ beschliesst:
 - a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben und
 - b) \* nicht mehr als vier Noten unter 4 erteilt wurden.
 
-###### § 18 \* Notengebung und Antrag
+###### § 18 \* …
 
-<sup>1</sup> Die Maturitätskonferenz setzt die Maturitätsnoten fest und stellt dem Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise Nichtbestehen der Maturität.
-
-<sup>2</sup> Die fünfköpfige Maturitätskonferenz setzt sich jeweils aus drei oder vier Mitgliedern der Maturitätsprüfungskommission und einem oder zwei Mitgliedern der Schulleitung zusammen.
-
-<sup>3</sup> An den Sitzungen der Maturitätskonferenz nehmen die Expertinnen und Experten sowie alle Lehrkräfte, die Prüfungen abgenommen oder den abschliessenden Unterricht in den nicht geprüften Fächern erteilt haben, nach Bedarf mit beratender Stimme teil.
-
-###### § 19 \* Mitteilung bei Antrag auf Nichtbestehen
-
-<sup>1</sup> Der Antrag der Maturitätskonferenz an das Departement Bildung, Kultur und Sport auf Nichtbestehen der Maturität wird der betroffenen Kandidatin beziehungsweise dem betroffenen Kandidaten mit dem Hinweis der Möglichkeit zur Stellungnahme schriftlich eröffnet.
+###### § 19 \* …
 
 ###### § 20 \* Maturitätsentscheid
 
@@ -260,6 +252,8 @@ Pfirter
 | 20.10.2010 | 01.08.2011 | § 10 Abs. 1 | geändert | 2011/3-15 |
 | 20.10.2010 | 01.08.2011 | § 10 Abs. 2 | geändert | 2011/3-15 |
 | 20.10.2010 | 01.08.2011 | § 10 Abs. 3 | geändert | 2011/3-15 |
+| 28.10.2015 | 01.08.2016 | § 18 | aufgehoben | 2016/3-03 |
+| 28.10.2015 | 01.08.2016 | § 19 | aufgehoben | 2016/3-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -292,7 +286,9 @@ Pfirter
 | § 16 Abs. 5 | 14.05.2008 | 01.08.2008 | eingefügt | 2008 S. 167 |
 | § 17 Abs. 1, lit. b) | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 167 |
 | § 18 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 73 |
+| § 18 | 28.10.2015 | 01.08.2016 | aufgehoben | 2016/3-03 |
 | § 19 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 74 |
+| § 19 | 28.10.2015 | 01.08.2016 | aufgehoben | 2016/3-03 |
 | § 20 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 74 |
 | § 21 | 14.05.2008 | 01.08.2008 | totalrevidiert | 2008 S. 167 |
 | § 21 Abs. 2 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 194 |
