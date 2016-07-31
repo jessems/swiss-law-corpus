@@ -3,82 +3,57 @@ jurisdiction: "JU"
 number: "173.461.751"
 title: "Ordonnance concernant les indemnités pour dépenses spéciales accordées aux gardes de l'Office de l'environnement"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/49263/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/49264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9296"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-173.461.751
+Ordonnance concernant les indemnités pour dépenses spéciales accordées aux gardes de l'Office de l'environnement
 
-Ordonnance
-concernant les indemnités pour dépenses spéciales
-accordées aux gardes de l'Office de l'environnement
 du 29 juin 2010
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 13 du décret du 6 décembre 1978 concernant le traitement des
-magistrats, fonctionnaires et employés de la République et Canton du Jura 1),
-vu l'article 26, alinéa 3, de l’ordonnance du 6 février 2007 sur la chasse et la
-protection de la faune sauvage2),
+
+vu l'article 13 du décret du 6 décembre 1978 concernant le traitement des magistrats, fonctionnaires et employés de la République et Canton du Jura[^1],
+
+vu l'article 26, alinéa 3, de l’ordonnance du 6 février 2007 sur la chasse et la protection de la faune sauvage[^2],
+
 arrête :
 
-Inconvénients de
-service
+###### Article premier[^3] Inconvénients de service
 
-Article premier Les indemnités suivantes sont versées aux gardes de
-l'Office de l'environnement à titre d'inconvénients de service :
-a) une indemnité de base pour les travaux administratifs à domicile, la
-manipulation d'animaux morts ainsi que la participation aux frais de
-nourriture et de téléphonie fixe : 2 000 francs / an;
-b) des indemnités pour :
- l'utilisation du matériel informatique personnel : 300 francs / an;
- la participation au service de piquet : 14 francs / jour.
+A titre de remboursement forfaitaire des frais, les montants suivants sont versés annuellement aux gardes de l'Office de l'environnement :
 
-Chien de service
+- a) 1 600 francs pour la participation aux frais de nourriture et de téléphonie fixe;
+- b) 300 francs pour l'utilisation du matériel informatique personnel.
 
-Art. 2 1 Une indemnité annuelle de 1 000 francs est versée au détenteur pour
-l'entretien d'un chien de service, aux conditions suivantes :
-a) le chien possède des papiers délivrés par un club cynégétique;
-b) il est dressé pour le rapport à l'eau et pour la recherche du gibier blessé.
+###### Art. 2[^3] Chien de service
 
-Autres dépenses
+Une indemnité annuelle de 3 000 francs est versée au détenteur pour l'entretien d'un chien de service, aux conditions suivantes :
 
-Art. 3 1 Les frais de logement et de déplacement sont remboursés
-conformément à l'ordonnance concernant le remboursement des dépenses
-des magistrats, fonctionnaires et employés de la République et Canton du
-Jura3).
-2 Les frais de téléphonie mobile sont remboursés conformément aux directives
+- a) le chien possède des papiers délivrés par un club cynégétique;
+- b) il est dressé pour le rapport à l'eau et pour la recherche du gibier blessé.
 
-du Gouvernement.
+###### Art. 3 Autres dépenses
 
-1
+<sup>1</sup> Les frais de logement et de déplacement sont remboursés conformément à l'ordonnance concernant le remboursement des dépenses des magistrats, fonctionnaires et employés de la République et Canton du Jura[^4].
 
-173.461.751
+<sup>2</sup> Les frais de téléphonie mobile sont remboursés conformément aux directives du Gouvernement.
 
-Abrogation
+###### Art. 4 Abrogation
 
-Art. 4 L'ordonnance du 10 juillet 2007 concernant les indemnités pour
-dépenses spéciales accordées aux gardes de l’Office des eaux et de la
-protection de la nature est abrogée.
+L'ordonnance du 10 juillet 2007 concernant les indemnités pour dépenses spéciales accordées aux gardes de l’Office des eaux et de la protection de la nature est abrogée.
 
-Entrée en
-vigueur
+###### Art. 5 Entrée en vigueur
 
-Art. 5 La présente ordonnance entre en vigueur le 1 er juillet 2010.
+La présente ordonnance entre en vigueur le 1er juillet 2010.
+
 Delémont, le 29 juin 2010
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Charles Juillard
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Charles Juillard Le chancelier : Sigismond Jacquod
 
-1)
-2)
-3)
-
-RSJU 173.411
-RSJU 922.111
-RSJU 173.461
-
-2
+[^1]: RSJU 173.411
+[^2]: RSJU 922.111
+[^3]: Nouvelle teneur selon l'article 23 de l'ordonnance du 1er décembre 2015 relative aux indemnités versées aux employés de l'Etat pour inconvénients particuliers, en vigueur depuis le 1er août 2016 (RSJU 173.462)
+[^4]: RSJU 173.461
