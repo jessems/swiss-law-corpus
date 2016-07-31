@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/1590/show_as_json"
+version: "2016-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/2104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für den Kindergarten und die Primarschule
 
-Vom 13.05.2003 (Stand 01.01.2016)
+Vom 13.05.2003 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -424,7 +424,7 @@ beschliesst:
 
 <sup>1</sup> Werden Schülerinnen und Schüler anstatt in einer Kleinklasse im Rahmen der Integrativen Schulungsform heilpädagogisch gefördert, so stehen dafür folgende Zusatzlektionen zur Verfügung:
 
-- a. bei 1 oder 2 geförderten Schülerinnen und Schülern in einer Klasse 4 - 6 Lektionen;
+- a. bei 1 oder 2 geförderten Schülerinnen und Schülern in einer Klasse 4 bis 6 Lektionen;
 - b. für jede weitere geförderte Schülerin und jeden weiteren geförderten Schüler in einer Klasse 2 Lektionen.
 
 ## 6.3 Förderunterricht
@@ -479,9 +479,9 @@ beschliesst:
 
 <sup>2</sup> Der Intensivkurs umfasst pro Schulwoche:
 
-- a. im Kindergarten: 4 Lektionen;
-- b. in der 1. und 2. Klasse der Primarschule: 4 bis 6 Lektionen;
-- c. in der 3. bis 5. Klasse der Primarschule: 4 bis 8 Lektionen.
+- a. im Kindergarten
+- b. in der 1. und 2. Klasse der Primarschule
+- c. in der 3. bis 5. Klasse der Primarschule
 
 <sup>3</sup> Er dauert längstens 1 Jahr.
 
@@ -602,9 +602,9 @@ beschliesst:
 
 <sup>2</sup> Für die Bewilligung von Beurlaubungen sind zuständig:
 
-- a. die Klassenlehrerin oder der Klassenlehrer bis zu 1 Tag;
-- b. die Schulleitung ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung von Wochenenden oder Ferien;
-- c. der Schulrat auf Antrag der Schulleitung bei mehr als 2 Wochen.
+- a. bis zu 1 Tag
+- b. ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung von Wochenenden oder Ferien
+- c. bei mehr als 2 Wochen
 
 <sup>3</sup> Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Praxis innerhalb der Schule.
 
@@ -640,10 +640,10 @@ beschliesst:
 
 <sup>1</sup> Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 
-- a. er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
-- b. er arbeitet unter der Federführung der Schulleitung das Schulprogramm und schulinterne Erlasse aus;
-- c. er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
-- d. er nimmt zu wichtigen Fragen der Schule Stellung.
+- a. Er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung.
+- b. Er arbeitet unter der Federführung der Schulleitung das Schulprogramm und schulinterne Erlasse aus.
+- c. Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat.
+- d. Er nimmt zu wichtigen Fragen der Schule Stellung.
 
 ###### § 62 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
 
@@ -665,13 +665,13 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitungen haben folgenden Auftrag:
 
-- a. sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig;
-- b. sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
-- c. sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
-- d. sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
-- e. sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden zusammen.
+- a. Sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig.
+- b. Sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen.
+- c. Sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler an wichtigen Entscheidungsprozessen ihrer Schulen.
+- d. Sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen.
+- e. Sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden zusammen.
 
-<sup>2</sup> Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem nichtunterrichtenden Schulpersonal in personellen, organisatorischen und administrativen Fragen weisungsbefugt.
+<sup>2</sup> Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem nicht unterrichtenden Schulpersonal in personellen, organisatorischen und administrativen Fragen weisungsbefugt.
 
 <sup>3</sup> Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
 
@@ -681,7 +681,7 @@ beschliesst:
 
 <sup>2</sup> Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz (Rektor/Rektorin). Co-Vorsitzende sind möglich.
 
-<sup>3</sup> Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
+<sup>3</sup> … \*
 
 <sup>4</sup> Im Übrigen konstituiert sich die Schulleitung selbst.
 
@@ -689,24 +689,24 @@ beschliesst:
 
 <sup>1</sup> Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
 
-- a. sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu;
-- b. sie genehmigt die Stundenpläne;
-- c. sie besucht die Lehrerinnen und Lehrer im Unterricht;
-- d. sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die Personalakten;
-- e. sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
-- f. sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
-- g. sie führt im Auftrag des Schulrates die interne Evaluation der Schule durch;
-- h. sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um;
-- i. sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei;
-- j. sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht;
-- k. sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in Schulfragen;
-- l. sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen;
-- m. sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen und Anlässen beurlauben;
-- n. sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab;
-- o. sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
-- p. sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
-- q. sie leitet das Sekretariat der Schule;
-- r. sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer Busse gegenüber den Erziehungsberechtigten.
+- a. Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu.
+- b. Sie genehmigt die Stundenpläne,
+- c. Sie besucht die Lehrerinnen und Lehrer im Unterricht.
+- d. Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die Personalakten.
+- e. Sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf.
+- f. Sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung.
+- g. Sie führt im Auftrag des Schulrates die interne Evaluation der Schule durch.
+- h. Sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um.
+- i. Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei.
+- j. Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
+- k. Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in Schulfragen.
+- l. Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen.
+- m. Sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen und Anlässen beurlauben.
+- n. Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab.
+- o. Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern.
+- p. Sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle.
+- q. Sie leitet das Sekretariat der Schule.
+- r. Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer Busse gegenüber den Erziehungsberechtigten.
 
 <sup>2</sup> Der Aufgabenkatalog kann nach den Bedürfnissen der Schulen ergänzt werden.
 
@@ -718,17 +718,17 @@ beschliesst:
 
 <sup>3</sup> Sie dient der Zusammenarbeit und der Orientierung der Schulleitungen zu geplanten und laufenden Aktivitäten und hat folgende Aufgaben:
 
-- a. sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die Primarstufe betreffenden Erlassen Stellung;
-- b. sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung in Anlehnung an die Sekundarschulkreise;
-- c. sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss der Schulleitungskonferenzen im Amt für Volksschulen genehmigt wird, wobei mindestens 4 Konferenzen im Jahr vorgesehen sind.
+- a. Sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die Primarstufe betreffenden Erlassen Stellung.
+- b. Sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung in Anlehnung an die Sekundarschulkreise.
+- c. Sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss der Schulleitungskonferenzen im Amt für Volksschulen genehmigt wird, wobei mindestens 4 Konferenzen im Jahr vorgesehen sind.
 
 <sup>4</sup> Eine Vertretung des Amtes für Volksschulen nimmt an den Konferenzen teil.
 
 <sup>5</sup> Der Konferenzvorstand hat folgende Aufgaben:
 
-- a. er orientiert die Schulleitungen über geplante und laufende Aktivitäten und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei der operativen Unsetzung des Bildungsauftrags;
-- b. er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder;
-- c. er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
+- a. Er orientiert die Schulleitungen über geplante und laufende Aktivitäten und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei der operativen Unsetzung des Bildungsauftrags.
+- b. Er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder.
+- c. Er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
 
 ## 9.2 Schulrat
 
@@ -736,9 +736,9 @@ beschliesst:
 
 <sup>1</sup> Der Schulrat hat insbesondere folgende Aufgaben:
 
-- a. er verabschiedet das Budget und die Abrechnung der Schule zuhanden des Gemeinderates;
-- b. er legt auf Antrag der Schulleitung deren Organisation fest;
-- c. er unterstützt die Lehrkräfte in ihrem Auftrag.
+- a. Er verabschiedet das Budget und die Abrechnung der Schule zuhanden des Gemeinderates.
+- b. Er legt auf Antrag der Schulleitung deren Organisation fest.
+- c. Er unterstützt die Lehrkräfte in ihrem Auftrag.
 
 ###### § 68 Vertretung der Lehrerinnen und Lehrer
 
@@ -811,8 +811,8 @@ beschliesst:
 <sup>1</sup> Der Schulrat kann auf Antrag der Schulleitung für Schülerinnen und Schüler der Primarschule einen befristeten Schulausschluss von bis zu 8 Wochen anordnen. Dabei gilt:
 
 - a. Der befristete Schulausschluss mittels Besuch von TimeOut bedarf der vorgängigen Kostengutsprache durch den Gemeinderat der Wohngemeinde der Schülerin oder des Schülers.
-- b. Die Tagespauschale von TimeOut zu Lasten der Gemeinde beträgt 160 Fr. Sie wird gemäss Rechenlegung zweier Jahre periodisch überprüft.
-- c. Die Transportkosten zum TimeOut gehen zu Lasten der Erziehungsberechtigten. Sie können von der Gemeinde mitgetragen werden.
+- b. Die Tagespauschale von TimeOut zulasten der Gemeinde beträgt CHF 160. Sie wird gemäss Rechenlegung zweier Jahre periodisch überprüft.
+- c. Die Transportkosten zum TimeOut gehen zulasten der Erziehungsberechtigten. Sie können von der Gemeinde mitgetragen werden.
 - d. \* Zur Sicherstellung der angemessenen Betreuung und Beschäftigung der Schülerin oder des Schülers mit dem Ziel der Wiedereingliederung hört der Schulrat vorgängig die Kindes- und Erwachsenenschutzbehörde an.
 
 <sup>2</sup> Der Schulrat kann auf Antrag der Schulleitung und in Absprache mit der Kindes- und Erwachsenenschutzbehörde fehlbare Schülerinnen und Schüler aus der Schule ausschliessen. \*
@@ -850,22 +850,22 @@ beschliesst:
 
 <sup>1</sup> An Primarschulen (inkl. Kleinklassen) mit umfassenden Blockzeiten beträgt die
 
-wöchentliche Unterrichtszeit
+wöchentliche Unterrichtszeit:
 
-- a. im Schuljahr 2012/13 in der 4. und 5. Klasse: 26 bis 27 Lektionen;
-- b. im Schuljahr 2013/14 in der 5. Klasse: 26 bis 27 Lektionen.
+- a. im Schuljahr 2012/13 in der 4. und 5. Klasse
+- b. im Schuljahr 2013/14 in der 5. Klasse
 
 <sup>2</sup> An Primarschulen (inkl. Kleinklassen) ohne umfassende Blockzeiten beträgt die
 
-wöchentliche Unterrichtszeit ohne Religionsunterricht
+wöchentliche Unterrichtszeit ohne Religionsunterricht:
 
 - a. im Schuljahr 2012/13 in der 4. Klasse mindestens 25 Lektionen und in der 5. Klasse mindestens 26 Lektionen;
 - b. im Schuljahr 2013/14 in der 5. Klasse mindestens 26 Lektionen.
 
-<sup>3</sup> An Schulen mit oder ohne umfassende Blockzeiten beträgt die wöchentliche Lektionenzahl, einschliesslich Abteilungsunterricht,
+<sup>3</sup> An Schulen mit oder ohne umfassende Blockzeiten beträgt die wöchentliche Lektionenzahl, einschliesslich Abteilungsunterricht:
 
-- a. im Schuljahr 2012/13 für die 4. und 5. Klasse: 31 Lektionen;
-- b. im Schuljahr 2013/14 für die 5. Klasse: 31 Lektionen.
+- a. im Schuljahr 2012/13 für die 4. und 5. Klasse
+- b. im Schuljahr 2013/14 für die 5. Klasse
 
 ###### § 74 Inkrafttreten
 
@@ -995,6 +995,7 @@ GS 34.0947
 | 22.12.2015 | 01.01.2016 | § 48 Abs. 2, Bst. l. | eingefügt | GS 2015.096 |
 | 21.06.2016 | 01.01.2015 | § 10a | eingefügt | GS 2016.023 |
 | 21.06.2016 | 01.01.2015 | § 16a | eingefügt | GS 2016.023 |
+| 23.08.2016 | 01.08.2016 | § 64 Abs. 3 | aufgehoben | GS 2016.036 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1103,6 +1104,7 @@ GS 34.0947
 | § 47 Abs. 4 | 09.11.2004 | 01.08.2005 | aufgehoben | GS 35.290 |
 | § 48 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.096 |
 | § 48 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.096 |
+| § 64 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
 | § 66 | 08.07.2014 | 01.08.2014 | totalrevidiert | GS 2014.073 |
 | § 70 Abs. 1 | 08.07.2014 | 01.08.2014 | geändert | GS 2014.073 |
 | § 70 Abs. 2 | 08.07.2014 | 01.08.2014 | geändert | GS 2014.073 |
