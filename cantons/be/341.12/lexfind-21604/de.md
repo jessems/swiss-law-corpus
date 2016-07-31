@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.12"
 title: "Verordnung über den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119238/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/119242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21604"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über den Vollzug von Freiheitsstrafen in der Form des Electronic
 Monitoring (EM-Verordnung)
-vom 26.05.1999 (Stand 01.01.2011)
+vom 26.05.1999 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 387 Absatz 4 Buchstabe a des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB 1)) und Artikel 91 des Gesetzes über
@@ -90,9 +90,8 @@ g
 
 die verurteilte Person ihr Einverständnis zu dieser Form des Vollzugs erklärt hat;
 die verurteilte Person über eine dauerhafte Unterkunft verfügt und bereit
-ist, den zuständigen Mitarbeiterinnen und Mitarbeitern des Amtes für
-Freiheitsentzug und Betreuung im Rahmen der besonderen Vollzugsform
-auch ohne Anmeldung Zugang dazu zu gewähren;
+ist, den zuständigen Mitarbeiterinnen und Mitarbeitern des Amts für Justizvollzug im Rahmen der besonderen Vollzugsform auch ohne Anmeldung
+Zugang dazu zu gewähren;
 die dauerhafte Unterkunft der verurteilten Person die elektronische Datenübertragung des Überwachungsgeräts mittels Festnetzanschluss oder
 mittels Mobilfunkempfang zulässt;
 das Einverständnis der mit der verurteilten Person in derselben Wohnung
@@ -145,8 +144,8 @@ Art. 6
 Vollzugsprogramm
 1
 Die Abteilung Bewährungshilfe und alternativer Strafvollzug (ABaS) des Amts
-für Freiheitsentzug und Betreuung legt in Zusammenarbeit mit der verurteilten
-Person das Vollzugsprogramm fest. *
+für Justizvollzug legt in Zusammenarbeit mit der verurteilten Person das
+Vollzugsprogramm fest. *
 2
 
 Ausbildungs- und Freizeit, Sport und andere Aktivitäten, die allfällige obligatorische Teilnahme an Einzel- oder Gruppentherapien und an besonderen Erziehungs- oder Schulungsprogrammen sowie die psychosoziale Beratung und
@@ -619,6 +618,8 @@ Beschluss
 22.12.2010
 22.12.2010
 22.12.2010
+08.06.2016
+08.06.2016
 
 10
 Inkrafttreten
@@ -635,6 +636,8 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.08.2016
+01.08.2016
 
 Element
 Art. 9 Abs. 3
@@ -650,6 +653,8 @@ Art. T4-1
 Art. 2 Abs. 1, a
 Titel T5
 Art. T5-1
+Art. 4 Abs. 1, b
+Art. 6 Abs. 1
 
 Änderung
 geändert
@@ -665,6 +670,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 10-12
@@ -680,6 +687,8 @@ BAG-Fundstelle
 11-8
 11-8
 11-8
+16-042
+16-042
 
 11
 
@@ -703,6 +712,7 @@ Art. 2 Abs. 4
 Art. 3
 Art. 4 Abs. 1
 Art. 4 Abs. 1, b
+Art. 4 Abs. 1, b
 Art. 4 Abs. 1, c
 Art. 5
 Art. 5 Abs. 1
@@ -711,6 +721,7 @@ Art. 5 Abs. 3
 Art. 5a
 Art. 5a Abs. 1
 Art. 5a Abs. 2
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 7
@@ -727,8 +738,6 @@ Art. 11 Abs. 2
 Art. 11 Abs. 4
 Art. 12
 Art. 13 Abs. 1
-Art. 13 Abs. 1
-Art. 14
 
 Beschluss
 26.05.1999
@@ -747,6 +756,7 @@ Beschluss
 16.04.2008
 16.04.2008
 16.04.2008
+08.06.2016
 23.12.2009
 18.12.2002
 23.12.2009
@@ -756,6 +766,7 @@ Beschluss
 23.12.2009
 23.12.2009
 23.12.2009
+08.06.2016
 23.12.2009
 23.12.2009
 23.12.2009
@@ -769,8 +780,6 @@ Beschluss
 23.12.2009
 23.12.2009
 23.12.2009
-23.12.2009
-18.12.2002
 23.12.2009
 18.12.2002
 
@@ -791,6 +800,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.08.2016
 01.01.2010
 01.09.2002
 01.01.2010
@@ -800,6 +810,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.08.2016
 01.01.2010
 01.01.2010
 01.01.2010
@@ -813,8 +824,6 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
-01.01.2010
-01.09.2002
 01.01.2010
 01.09.2002
 
@@ -839,6 +848,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -857,9 +867,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
@@ -879,6 +888,7 @@ BAG-Fundstelle
 08-53
 08-53
 08-53
+16-042
 10-12
 03-13
 10-12
@@ -888,6 +898,7 @@ BAG-Fundstelle
 10-12
 10-12
 10-12
+16-042
 10-12
 10-12
 10-12
@@ -903,11 +914,11 @@ BAG-Fundstelle
 10-12
 10-12
 03-13
-10-12
-03-13
 
 341.12
 Element
+Art. 13 Abs. 1
+Art. 14
 Art. 15
 Art. 16
 Art. 17 Abs. 1
@@ -925,6 +936,8 @@ Art. T5-1
 12
 Beschluss
 23.12.2009
+18.12.2002
+23.12.2009
 29.10.2008
 16.04.2008
 18.12.2002
@@ -939,6 +952,8 @@ Beschluss
 22.12.2010
 
 Inkrafttreten
+01.01.2010
+01.09.2002
 01.01.2010
 01.01.2009
 01.01.2008
@@ -957,6 +972,8 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -969,6 +986,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+10-12
+03-13
 10-12
 08-122
 08-53
