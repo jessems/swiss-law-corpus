@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.251"
 title: "Verordnung über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.251/versions/2089/show_as_json"
+version: "2016-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.251/versions/2248/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/609"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Beteiligung der Gemeinden am Personalaufwand der Volkssc
 
 (Gemeindebeteiligungsverordnung, GbV)
 
-Vom 16.11.2005 (Stand 01.08.2015)
+Vom 16.11.2005 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,12 +33,12 @@ beschliesst:
 
 <sup>1</sup> Der Kanton übernimmt im Rahmen des lehrplanmässigen Unterrichts für folgende Funktionen den vollen Personalaufwand ohne Beteiligung der Gemeinden:
 
-- a) Musikalische Grundschulung,
+- a) \* …
 - b) Deutsch als Zweitsprache,
 - c) Instrumentalunterricht Volksschule,
 - d) \* …
 - e) \* …
-- f) Berufswahljahr,
+- f) \* …
 - g) \* …
 - h) \* Assistenzperson Volksschule und Lehrperson im Bereich der Krisenassistenz sowie im Bereich der vom Kanton zugeteilten Zusatzlektionen für Gemeinden mit erheblicher sozialer Belastung,
 - i) \* Externe Fachperson I und II.
@@ -86,6 +86,8 @@ Dr. Grünenfelder
 | 27.06.2012 | 01.08.2013 | § 2 Abs. 1, lit. i) | eingefügt | 2012/7-13 |
 | 26.03.2014 | 01.08.2014 | § 2 Abs. 2 | eingefügt | 2014/3-14 |
 | 21.01.2015 | 01.08.2015 | § 2 Abs. 1, lit. e) | aufgehoben | 2015/2-03 |
+| 09.12.2015 | 01.08.2016 | § 2 Abs. 1, lit. a) | aufgehoben | 2016/3-08 |
+| 09.12.2015 | 01.08.2016 | § 2 Abs. 1, lit. f) | aufgehoben | 2016/3-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -94,8 +96,10 @@ Dr. Grünenfelder
 | Erlass | 16.11.2005 | 01.01.2006 | Erstfassung | 2005 S. 700 |
 | Erlasstitel | 16.12.2009 | 01.01.2010 | geändert | 2010 S.28 |
 | § 1 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-30 |
+| § 2 Abs. 1, lit. a) | 09.12.2015 | 01.08.2016 | aufgehoben | 2016/3-08 |
 | § 2 Abs. 1, lit. d) | 16.12.2009 | 01.01.2010 | aufgehoben | 2010 S. 28 |
 | § 2 Abs. 1, lit. e) | 21.01.2015 | 01.08.2015 | aufgehoben | 2015/2-03 |
+| § 2 Abs. 1, lit. f) | 09.12.2015 | 01.08.2016 | aufgehoben | 2016/3-09 |
 | § 2 Abs. 1, lit. g) | 16.12.2009 | 01.01.2010 | aufgehoben | 2010 S. 28 |
 | § 2 Abs. 1, lit. h) | 27.06.2012 | 01.08.2013 | eingefügt | 2012/7-13 |
 | § 2 Abs. 1, lit. i) | 27.06.2012 | 01.08.2013 | eingefügt | 2012/7-13 |
