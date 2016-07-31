@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/12085/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/12086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. Januar 2016)
+Vom 8. Juni 2000 (Stand 1. August 2016)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Absatz 1 Buchstabe d der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841) sowie auf § 30, § 32 Absatz 1, § 39 Absatz 1, § 57 Absatz 4, § 59 Absatz 4, § 65 des Gesetzes vom 25. September
@@ -86,21 +86,20 @@ a. * Kindergarten
 28 Lektionen,
 b. * Primarschule
 28 Lektionen,
-c.
-Sekundarstufe
-26 Lektionen,
+c. * Sekundarstufe I
+27 Lektionen,
+*
 d.
 Gymnasium
-21/25 Lektionen,
-e. * Berufsmittelschule Vollzeit und Wirtschaftsmittelschule 21/25 Lektionen,
+22/26 Lektionen,
+e. * Berufsmittelschule Vollzeit und Wirtschaftsmittelschule 22/26 Lektionen,
 f. * Kaufmännische Vorbereitungsschule, Schulisches Brückenangebot plus
 modular und Berufsvorbereitende Schule 2
-21/22/25 Lektionen,
+22/23/26 Lektionen,
 g. * Berufsfachschule
-21/22/23/25 Lektionen,
-h.
-Vorlehre
-23/25 Lektionen,
+22/23/24/26 Lektionen,
+h. * Vorlehre
+24/26 Lektionen,
 i.
 Musikschule
 27 Lektionen,
@@ -120,34 +119,19 @@ GS 33.1248
 
 1bis
 
-In Abweichung zu den Bestimmungen in Absatz 1 gelten für die Schuljahre
-2013/2014, 2014/2015 und 2015/2016 für die Fachlehrpersonen der Sekundarstufe I und II folgende Unterrichtsverpflichtungen:
-a.
-Sekundarstufe I
-27 Lektionen,
-b.
-Gymnasium
-22/26 Lektionen,
-c. * Berufsmittelschule Vollzeit und Wirtschaftsmittelschule 22/26 Lektionen,
-d. * Kaufmännische Vorbereitungsschule, Schulisches Brückenangebot plus
-modular und Berufsvorbereitende Schule 2
-22/23/26 Lektionen,
-e. * Berufsfachschule
-22/23/24/26 Lektionen,
-f.
-Vorlehre
-24/26 Lektionen.
-Die Bildungs-, Kultur- und Sportdirektion evaluiert die Auswirkungen der Erhöhung der Unterrichtsverpflichtung der Fachlehrpersonen im Hinblick auf eine
-definitive Erhöhung der Pflichtlektionen.
+…*
+Die Übernahme der Spezialfunktion als Klassenlehrperson an den Vollzeitschulen bzw. den dualen Berufsfachschulen gemäss Absatz 1 Buchstaben c
+bis h wird mit einer bzw. mit einer halben Lektion pro Klasse angerechnet. *
 2
-Die Übernahme einer Spezialfunktion innerhalb des Schulbetriebes durch
-eine Lehrperson kann mit Lektionen angerechnet werden. Der Regierungsrat
-regelt die Einzelheiten.
+Die Übernahme weiterer Spezialfunktionen innerhalb des Schulbetriebes
+durch eine Lehrperson kann mit Lektionen angerechnet werden. Der Regierungsrat regelt die Einzelheiten. *
 3
 …*
 4
 Der Regierungsrat legt Einzelheiten über den Berufsauftrag in der Verordnung
 fest.
+1ter
+
 § 5a *
 Unterrichtsentlastung für Lehrpersonen
 1
@@ -169,15 +153,6 @@ Die Unterrichtsentlastung ist mit der Übernahme von zusätzlichen Unterrichtsst
 5
 Der Regierungsrat legt Einzelheiten betreffend Übernahme anderer Aufgaben
 im Umfang der Unterrichtsreduktion (inkl. Vor- und Nachbereitung) in der Verordnung fest.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-4
-
-150.1
-
 § 5b *
 Gesamtpensum
 1
@@ -189,6 +164,14 @@ Ein Gesamtpensum, das ein Vollpensum bis zu maximal 10% übersteigt, ist
 zulässig, wenn es arbeitsorganisatorisch bedingt ist und in der nächsten Planperiode, jedoch spätestens im folgenden Jahr ausgeglichen werden kann.
 4
 Der Regierungsrat kann Ausnahmen bewilligen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+4
+
+150.1
+
 1.3 Ferien
 § 6
 Anspruch
@@ -225,14 +208,6 @@ Die Schulleitungen der Gymnasien und der Berufsfachschulen können in den
 Schulferien mit Aufgaben betraut werden. *
 4
 Fallen allgemeine Feiertage in die Zeit der Schulferien, besteht für Lehrpersonen kein Anspruch auf Nachbezug.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-5
-
-150.1
-
 § 8
 Anteilsmässiger und gekürzter Ferienanspruch
 1
@@ -244,7 +219,16 @@ je 1/10 gekürzt.
 3
 Mit einer Freistellung von der Arbeit während der Kündigungsfrist ist in der
 Regel ein noch bestehender Ferienanspruch abgegolten.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+5
+
+150.1
+
 4
+
 Die im ungekündigten Arbeitsverhältnis stehenden Lehrpersonen sind von der
 Regelung gemäss Absatz 2 ausgenommen.
 5
@@ -274,15 +258,6 @@ Der Regierungsrat legt mittels Arbeitsbewertung die zutreffende Lohnklasse
 einer Modellumschreibung fest. *
 4
 Die Einreihung der Stellen erfolgt durch ihre Zuordnung auf die Richtpositionen anhand der Modellumschreibungen. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-6
-
-150.1
-
 § 11
 Lohnklassen
 1
@@ -295,6 +270,14 @@ Für die Lohnansätze ist Anhang II massgebend, der integrierender Bestandteil d
 Für Mitarbeiterinnen und Mitarbeiter in Ausbildung, für Praktikantinnen und
 Praktikanten, für Volontärinnen und Volontäre sowie für Jugendliche bis zum
 zurückgelegten 18. Altersjahr legt der Regierungsrat die Löhne fest.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+6
+
+150.1
+
 § 12
 Einreihungskompetenz
 1
@@ -329,17 +312,7 @@ Zuweisung einer Anlauf- oder Erfahrungsstufe
 Bei der Zuweisung einer Anlauf- und Erfahrungsstufe ist der beruflich wie
 auch der ausserberuflich, insbesondere der bei Familienarbeit und in sozialen
 Institutionen, erworbenen Erfahrung angemessen Rechnung zu tragen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-7
-
-150.1
-
 2
-
 Hat die Mitarbeiterin oder der Mitarbeiter das erforderliche Fähigkeits- und
 Wissensniveau ohne formellen Ausbildungsabschluss erreicht, vermindern sich
 die Erfahrungsjahre der Mitarbeiterin oder des Mitarbeiters.
@@ -353,7 +326,17 @@ Das Nähere regelt die Verordnung.
 Stufenanstieg
 1
 Der Anstieg in den Anlauf- oder Erfahrungsstufen erfolgt jährlich per 1. Januar, wenn die Mitarbeiterin oder der Mitarbeiter den Stellenauftrag und die Stellenanforderungen erfüllt hat.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+7
+
+150.1
+
 2
+
 Beginnt ein Arbeitsverhältnis vor dem 2. Juli eines Jahres erfolgt per 1. Januar des folgenden Kalenderjahres ein Anstieg in den Anlauf- oder Erfahrungsstufen nach Massgabe des Absatzes 1.
 3
 Unbezahlter Urlaub ist für die Berechnung der Erfahrungsstufen angemessen
@@ -377,15 +360,6 @@ der Erfahrungsstufenzuweisung.
 1
 Der Regierungsrat schafft die notwendigen Instrumente zur Überprüfung der
 ordnungsgemässen Anwendung des Lohnsystems und nimmt periodisch Überprüfungen vor.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-8
-
-150.1
-
 2.2 Lohnfindung
 § 18
 Einreihungsfehler
@@ -402,6 +376,15 @@ b.
 Wirkt sich der Einreihungsfehler zu Ungunsten der Mitarbeiterin oder des
 Mitarbeiters aus, ist die Korrektur sofort vorzunehmen und die Lohndifferenz seit Beginn des Arbeitsverhältnisses, jedoch längstens für 5 Jahre
 nachzuzahlen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+8
+
+150.1
+
 § 19
 Lohnanspruch
 1
@@ -428,17 +411,7 @@ Stellvertretungen sind befristete Anstellungen von Lehrpersonen bis zu 3 Monaten
 2
 Bei Stellvertretungen umfasst der Arbeitsauftrag grundsätzlich den Unterricht
 und dessen Vor- und Nachbereitung und wird entsprechend vergütet.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-9
-
-150.1
-
 3
-
 Übernehmen Lehrpersonen mit einer bereits bestehenden Anstellung zusätzlich zu ihrem Pensum eine Stellvertretung, gelten die Bestimmungen gemäss
 den Absätzen 1 und 2.
 4
@@ -448,8 +421,17 @@ ausbezahlt. Die Schulleitung kann eine zeitliche Kompensation vereinbaren.
 Umwandlung des Lohnes in Urlaub
 1
 Der 13. Monatslohn kann auf Begehren der Mitarbeiterin oder des Mitarbeiters durch die Anstellungsbehörde, bei Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion in Urlaub umgewandelt werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+9
 2.4 Zulagen
 2.4.1 Funktionsbezogene Zulagen
+
 § 23
 Anspruchsvollere Aufgaben *
 1
@@ -474,14 +456,6 @@ zusprechen.
 2
 Bei Lehrpersonen entscheidet die Bildungs-, Kultur- und Sportdirektion auf
 Antrag der Anstellungsbehörde. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-10
 2.4.3 Sozialzulagen
 § 26 *
 
@@ -494,6 +468,14 @@ GS 33.1248
 § 28 *
 
 …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+10
+
+150.1
 
 § 29 *
 Erziehungszulage
@@ -523,6 +505,12 @@ für ein 100%-Pensum. Details der Aufteilung regelt die Verordnung.
 § 29a * Meldepflicht1)
 1
 Tatsachen, die einen Anspruch auf Familien- oder Erziehungszulagen begründen, verändern oder erlöschen lassen, sind der Anstellungsbehörde unverzüglich zu melden.
+2.4.4 Weitere Zulagen
+§ 30
+Zulagen für unregelmässige Arbeitszeit
+1
+Der Regierungsrat legt für angeordnete Arbeit in der Nacht, an Samstagen,
+Sonntagen und Feiertagen sowie für Pikettdienste für Mitarbeiterinnen und Mitarbeiter in den Lohnklassen 28 bis 11 Zulagen fest.
 
 1) Ergänzung vom 22. März 2007 (GS 36.68), in Kraft seit 1. April 2007.
 
@@ -534,12 +522,6 @@ GS 33.1248
 
 150.1
 
-2.4.4 Weitere Zulagen
-§ 30
-Zulagen für unregelmässige Arbeitszeit
-1
-Der Regierungsrat legt für angeordnete Arbeit in der Nacht, an Samstagen,
-Sonntagen und Feiertagen sowie für Pikettdienste für Mitarbeiterinnen und Mitarbeiter in den Lohnklassen 28 bis 11 Zulagen fest.
 2.5 Ausnahmen
 § 31
 Mitglieder des Regierungsrates
@@ -584,17 +566,7 @@ c.
 Institutsleiterinnen/Institutsleiter
 Ansätze B 3.
 Der Maximallohn wird in 5 einjährigen Stufen und einer vierjährigen Stufe erreicht.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-12
-
-150.1
-
 2bis
-
 Den Leitenden Ärztinnen und Leitenden Ärzten der Kantonsspitäler und
 Kantonalen Psychiatrischen Dienste werden 13 Monatslöhne gemäss Anhang II Ziffer 2 ausgerichtet: *
 a.
@@ -605,7 +577,17 @@ nichtoperierende Leitende Ärztinnen/Leitende Ärzte 80% der Ansätze B 2,
 c.
 Institutsleiterinnen/Institutsleiter
 80% der Ansätze B 3,
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+12
+
+150.1
+
 d.
+
 Leitende Ärztinnen/Leitende Ärzte ohne vergütungsberechtigte Nebentätigkeit
 80% der Ansätze B 2.
 Der Maximallohn wird in 5 einjährigen Stufen und einer vierjährigen Stufe erreicht.
@@ -656,6 +638,14 @@ Den in Absatz 1 genannten Funktionsträgerinnen und -trägern werden
 12 Monatslöhne ohne Anspruch auf das 13. Monatsgehalt ausgerichtet. *
 2
 Die erstmalige Lohnfestsetzung erfolgt jeweils nach Konsultation des Personalamtes durch die Behörde, welche den Wahlantrag stellt.
+3
+In der ersten Amtsperiode wird der Lohn mindestens gemäss dem Minimum
+festgelegt. Zusätzlich können Erfahrungsjahre angerechnet werden, die in
+gleichwertigen Funktionen geleistet wurden.
+4
+Der Maximallohn wird in 3 degressiven Stufen von 50, 30 und 20% der Differenz zwischen Minimal- und Maximallohn erreicht.
+5
+Der Stufenanstieg wird ausschliesslich auf Beginn einer weiteren Amtsperiode gewährt.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -664,16 +654,8 @@ GS 33.1248
 
 150.1
 
-3
-
-In der ersten Amtsperiode wird der Lohn mindestens gemäss dem Minimum
-festgelegt. Zusätzlich können Erfahrungsjahre angerechnet werden, die in
-gleichwertigen Funktionen geleistet wurden.
-4
-Der Maximallohn wird in 3 degressiven Stufen von 50, 30 und 20% der Differenz zwischen Minimal- und Maximallohn erreicht.
-5
-Der Stufenanstieg wird ausschliesslich auf Beginn einer weiteren Amtsperiode gewährt.
 6
+
 Der Regierungsrat kann die Umwandlung des 13. Teils des Jahresgehaltes in
 Urlaub entsprechend § 22 bewilligen. *
 2.6 Inhaberinnen und Inhaber kantonaler Nebenämter
@@ -707,6 +689,14 @@ Aufwandentschädigung nicht angerechnet.
 3
 Die zusätzliche Pauschalentschädigung wird jeweils im Januar für das Vorjahr
 ausgerichtet.
+§ 34 *
+Sitzungsgelder
+1
+Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme
+der Präsidentinnen und Präsidenten, erhalten für Sitzungen, Augenscheine und
+amtliche Verrichtungen ein Sitzungsgeld gemäss Anhang II Ziffer 2 Ansatz C 6
+pro halben Tag (entsprechend 4 Stunden) und gemäss Ansatz C 3 für jede
+weitere Stunde.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -716,15 +706,8 @@ GS 33.1248
 
 150.1
 
-§ 34 *
-Sitzungsgelder
-1
-Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme
-der Präsidentinnen und Präsidenten, erhalten für Sitzungen, Augenscheine und
-amtliche Verrichtungen ein Sitzungsgeld gemäss Anhang II Ziffer 2 Ansatz C 6
-pro halben Tag (entsprechend 4 Stunden) und gemäss Ansatz C 3 für jede
-weitere Stunde.
 1bis
+
 Die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes vom 20. Mai 19961) über die Zwangsmassnahmen im Ausländerrecht erhalten pro Fall eine pauschale Vergütung gemäss Anhang II Ziffer 2
 Ansatz C 3. *
 2
@@ -758,6 +741,11 @@ Zuschlag für Referat
 Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme
 der Präsidentinnen und Präsidenten, haben pro Referat Anspruch auf einen
 Zuschlag gemäss Ansatz C 9. *
+2
+Die Mitglieder und die Ersatzmitglieder der Zivilkreisgerichte, des Strafgerichts, des Jugendgerichts sowie des Steuer- und Enteignungsgerichts, mit
+Ausnahme der Präsidentinnen und Präsidenten, haben pro Referat Anspruch
+auf einen Zuschlag von CHF 50 - 200. *
+
 1) SGS 112, GS 32.581
 
 * Änderungstabellen am Schluss des Erlasses
@@ -767,12 +755,8 @@ GS 33.1248
 150.1
 
 15
-2
-
-Die Mitglieder und die Ersatzmitglieder der Zivilkreisgerichte, des Strafgerichts, des Jugendgerichts sowie des Steuer- und Enteignungsgerichts, mit
-Ausnahme der Präsidentinnen und Präsidenten, haben pro Referat Anspruch
-auf einen Zuschlag von CHF 50 - 200. *
 3
+
 Die Geschäftsleitung des Kantonsgerichts erlässt die Kriterien, nach denen
 die Präsidentin oder der Präsident des betreffenden Gerichts die Höhe des einzelnen Referatszuschlags festzulegen hat.
 § 38
@@ -809,16 +793,16 @@ Vergütungen, Zuständigkeit
 1
 Die Vergütungen für die Inhaberinnen bzw. Inhaber kantonaler Nebenämter
 werden vom Regierungsrat festgesetzt, soweit sie in diesem Dekret nicht geregelt sind.
+2
+Grundlage bildet das in § 9ff. festgelegte Lohnsystem.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
 
 16
-2
 
 150.1
-
-Grundlage bildet das in § 9ff. festgelegte Lohnsystem.
 
 2.7 Verbindung mehrerer Ämter
 § 42
@@ -855,6 +839,7 @@ Die Vergütung kann in Form einer Barentschädigung oder Reduktion der Unterrich
 Grundsatz
 1
 Den Mitarbeiterinnen und Mitarbeitern wird erstmals nach 10 Jahren und jeweils nach 5 weiteren Dienstjahren eine Treueprämie ausgerichtet. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -2412,6 +2397,106 @@ Inhalt geändert
 
 GS 2015.059
 
+02.06.2016
+
+01.08.2016
+
+§ 5 Abs. 1, lit. c.
+
+geändert
+
+GS 2016.017
+
+02.06.2016
+
+01.08.2016
+
+§ 5 Abs. 1, lit. d.
+
+geändert
+
+GS 2016.017
+
+02.06.2016
+
+01.08.2016
+
+§ 5 Abs. 1, lit. e.
+
+geändert
+
+GS 2016.017
+
+02.06.2016
+
+01.08.2016
+
+§ 5 Abs. 1, lit. f.
+
+geändert
+
+GS 2016.017
+
+02.06.2016
+
+01.08.2016
+
+§ 5 Abs. 1, lit. g.
+
+geändert
+
+GS 2016.017
+
+02.06.2016
+
+01.08.2016
+
+§ 5 Abs. 1, lit. h.
+
+geändert
+
+GS 2016.017
+
+02.06.2016
+
+01.08.2016
+
+§ 5 Abs. 1bis
+
+aufgehoben
+
+GS 2016.017
+
+02.06.2016
+
+01.08.2016
+
+§ 5 Abs. 1ter
+
+eingefügt
+
+GS 2016.017
+
+02.06.2016
+
+01.08.2016
+
+§ 5 Abs. 2
+
+geändert
+
+GS 2016.017
+
+02.06.2016
+
+01.08.2016
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2016.017
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -2541,6 +2626,26 @@ geändert
 
 GS 38.0060
 
+§ 5 Abs. 1, lit. c.
+
+02.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.017
+
+§ 5 Abs. 1, lit. d.
+
+02.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.017
+
 § 5 Abs. 1, lit. e.
 
 28.11.2013
@@ -2550,6 +2655,16 @@ GS 38.0060
 geändert
 
 GS 38.315
+
+§ 5 Abs. 1, lit. e.
+
+02.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.017
 
 § 5 Abs. 1, lit. f.
 
@@ -2561,6 +2676,16 @@ geändert
 
 GS 38.315
 
+§ 5 Abs. 1, lit. f.
+
+02.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.017
+
 § 5 Abs. 1, lit. g.
 
 28.11.2013
@@ -2570,6 +2695,36 @@ GS 38.315
 geändert
 
 GS 38.315
+
+§ 5 Abs. 1, lit. g.
+
+02.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.017
+
+§ 5 Abs. 1, lit. h.
+
+02.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.017
+
+§ 5 Abs. 1bis
+
+02.06.2016
+
+01.08.2016
+
+aufgehoben
+
+GS 2016.017
 
 § 5 Abs. 1bis, lit. c.
 
@@ -2600,6 +2755,26 @@ GS 38.315
 geändert
 
 GS 38.315
+
+§ 5 Abs. 1ter
+
+02.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.017
+
+§ 5 Abs. 2
+
+02.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.017
 
 § 5 Abs. 3
 
@@ -2721,6 +2896,23 @@ eingefügt
 
 GS 37.710
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+30
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 12 Abs. 2
 
 11.11.2004
@@ -2810,23 +3002,6 @@ GS 37.884
 totalrevidiert
 
 GS 35.310
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-30
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 23
 
@@ -3148,6 +3323,23 @@ totalrevidiert
 
 GS 38.315
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 40
 
 20.02.2003
@@ -3237,23 +3429,6 @@ GS 36.672
 eingefügt
 
 GS 34.871
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-31
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 50
 
@@ -3534,6 +3709,16 @@ Anhang 3
 Inhalt geändert
 
 GS 2015.059
+
+Anhang 3
+
+02.06.2016
+
+01.08.2016
+
+Inhalt geändert
+
+GS 2016.017
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -10413,6 +10598,14 @@ In Kraft seit
 
 Bemerkungen
 
+02.06.2016
+
+2016.017
+
+01.08.2016
+
+LRV 2015-430
+
 22.10.2015
 
 2015.059
@@ -10555,6 +10748,7 @@ wg. Jugendanwaltschaft
 
 Sonderregelung Staatsanwaltschaft
 
+2
 12.03.2009
 
 37.85
@@ -10563,7 +10757,6 @@ Sonderregelung Staatsanwaltschaft
 
 mit EG StPO
 
-2
 15.04.2010
 
 37.57
