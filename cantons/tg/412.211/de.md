@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.211"
 title: "Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.211/versions/1117/show_as_json"
+version: "2016-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.211/versions/1311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18349"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens
 
 (BbO)
 
-vom 25.11.2014 (Stand 01.01.2015)
+vom 25.11.2014 (Stand 01.08.2016)
 
 # 1. Kantonale Organisation
 
@@ -82,7 +82,7 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 <sup>2</sup> Das Bildungszentrum für Wirtschaft Weinfelden und das Bildungszentrum für Gesundheit und Soziales Weinfelden führen höhere Fachschulen.
 
-<sup>3</sup> Das Gewerbliche Bildungszentrum Weinfelden, das Bildungszentrum für Technik Frauenfeld und das Bildungszentrum Bau und Mode Kreuzlingen führen Brückenangebote.
+<sup>3</sup> Das Gewerbliche Bildungszentrum Weinfelden und das Bildungszentrum für Technik Frauenfeld führen Brückenangebote. \*
 
 ###### § 6 Berufsschulkommissionen
 
@@ -153,7 +153,7 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 ###### § 11 Präsidialkonferenz
 
-<sup>1</sup> Die Konferenz der Präsidenten und Präsidentinnen der Berufschulkommissionen behandelt unter Zuzug des Chefs oder der Chefin des Amtes schulübergreifende Themen aus ihrem Zuständigkeitsbereich und tauscht gegenseitig Informationen aus.
+<sup>1</sup> Die Konferenz der Präsidenten und Präsidentinnen der Berufsschulkommissionen behandelt unter Zuzug des Chefs oder der Chefin des Amtes schulübergreifende Themen aus ihrem Zuständigkeitsbereich und tauscht gegenseitig Informationen aus.
 
 <sup>2</sup> Sie organisiert sich selbst.
 
@@ -188,8 +188,6 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 <sup>2</sup> Das Departement legt den Umfang des Grundangebots sowie den Tarif fest.
 
-*Diese Verordnung tritt auf den 1. Januar 2015 in Kraft.*
-
 48/2014
 
 # Änderungstabelle - Nach Paragraph
@@ -197,5 +195,6 @@ vom 25.11.2014 (Stand 01.01.2015)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
+| § 5 Abs. 3 | 08.08.2016 | 01.08.2016 | geändert | 32/2016 |
 
 [^1]: SR 412.10
