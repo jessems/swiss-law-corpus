@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.252.1"
 title: "Ordonnance concernant le programme horaire des enseignants de la scolarité obligatoire"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49444/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/49445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9331"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ scolarité obligatoire5)
 du 13 juin 2006
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 3, alinéa 1, de la loi du 9 novembre 1978 sur les traitements des
-membres du corps enseignant1),
+vu les articles 48, alinéas 3 à 5, et 51 de la loi du 22 septembre 2010 sur le
+personnel de l'Etat1),8)
 arrête :
 
 Champ
@@ -45,8 +45,9 @@ moins.
 2 Lorsqu'une demi-journée comporte plus de trois leçons, l'une des pauses
 
 doit avoir une durée d'au moins quinze minutes (récréation).
-3 Le Département de l'Education peut arrêter des prescriptions particulières.
+3 Le Département de la formation, de la culture et des sports 10) peut arrêter
 
+des prescriptions particulières.
 Nombre de
 leçons
 obligatoires
@@ -77,13 +78,11 @@ leçons au maximum peut être autorisée pour les enseignants nommés à
 plein temps. Dans ce cas, le nombre de leçons obligatoires doit être observé
 en moyenne, pour l'enseignant concerné, sur une période de six ans.
 3 Les directeurs d'école veillent au respect de ces dispositions.
+4 Le Département de de la formation, de la culture et des sports 10) arrête, par
 
-Département de l’Education arrête, par voie de directives, les règles
-applicables lorsqu'un enseignant cesse son activité avec un excédent ou un
-manque d'heures par rapport au nombre de leçons obligatoires auquel il était
-astreint.
-4 Le
-
+voie de directives, les règles applicables lorsqu'un enseignant cesse son
+activité avec un excédent ou un manque d'heures par rapport au nombre de
+leçons obligatoires auquel il était astreint.
 Leçons
 supplémentaires
 
@@ -130,18 +129,30 @@ primaires et secondaires2).
 
 Allégement pour
 raison d'âge
+a) dès 50 ans
 
-Art. 10 1 Dès le début de l'année scolaire qui suit celle au cours de laquelle
-ils atteignent l'âge de 50 ans, les enseignants à programme complet
-bénéficient d'un allégement de leur programme de deux leçons
-hebdomadaires.
-2
+Art. 108) Dès le début de l'année scolaire qui suit celle au cours de laquelle
+l'enseignant atteint l'âge de 50 ans, le programme hebdomadaire
+d'enseignement à plein temps, au sens de l'article 5, est réduit d'une leçon.
 
-Dans les mêmes circonstances, les enseignants au bénéfice d'un
-programme à temps partiel correspondant au moins au 25 pour cent d'un
-temps plein ont droit à un allégement proportionnel équivalent. Ils bénéficient
-à cet effet d'un crédit annuel exprimé en leçons, les fractions de leçons étant
-arrondies vers le bas.3)
+b) dès 60 ans
+
+Art. 10a9) En lieu et place de l'allégement prévu à l'article 10 et dès le début
+de l'année scolaire qui suit celle au cours de laquelle l'enseignant atteint l'âge
+de 60 ans, le programme hebdomadaire d'enseignement à plein temps, au
+sens de l'article 5, est réduit :
+a) de 1.25 leçon, si l'enseignant est au bénéfice d'un taux d'activité compris
+entre 1 et 89 %;
+b) de 2 leçons, si l'enseignant est au bénéfice d'un taux d'activité compris
+entre 90 et 100 %.
+
+c) disposition
+transitoire
+
+Art. 10b9) Le solde du crédit annuel exprimé en leçons existant au moment
+de l'entrée en vigueur des articles 10 et 10a est reporté dans le décompte
+des fluctuations au sens de l'article 6.
+
 Clause
 abrogatoire
 
@@ -164,31 +175,27 @@ Le chancelier : Sigismond Jacquod
 410.252.1
 
 1)
-2)
-3)
 
-4)
-
-5)
-
-6)
-
-7)
-
-RSJU 410.251
+RSJU 173.11
 RSJU 410.252.24
-Nouvelle teneur selon le ch. I de l'ordonnance du 31 mars 2009, en vigueur depuis le
+3) Nouvelle teneur selon le ch. I de l'ordonnance du 31 mars 2009, en vigueur depuis le
 1er août 2009
-Nouvelle teneur selon le ch. I de l'ordonnance du 7 février 2012, en vigueur depuis le
+4) Nouvelle teneur selon le ch. I de l'ordonnance du 7 février 2012, en vigueur depuis le
 1er août 2012
-Nouvelle teneur du titre selon l'article 8 de l'ordonnance du 11 novembre 2014 concernant
+5) Nouvelle teneur du titre selon l'article 8 de l'ordonnance du 11 novembre 2014 concernant
 le programme horaire des enseignants du Centre jurassien d'enseignement et de
 formation, en vigueur depuis le 1er janvier 2015 (RSJU 413.254)
-Nouvelle teneur selon l'article 8 de l'ordonnance du 11 novembre 2014 concernant le
+6) Nouvelle teneur selon l'article 8 de l'ordonnance du 11 novembre 2014 concernant le
 programme horaire des enseignants du Centre jurassien d'enseignement et de formation,
 en vigueur depuis le 1er janvier 2015 (RSJU 413.254)
-Abrogé(e) par l'article 8 de l'ordonnance du 11 novembre 2014 concernant le programme
+7) Abrogé(e) par l'article 8 de l'ordonnance du 11 novembre 2014 concernant le programme
 horaire des enseignants du Centre jurassien d'enseignement et de formation, en vigueur
 depuis le 1er janvier 2015 (RSJU 413.254)
+8) Nouvelle teneur selon le ch. I de l'ordonnance du 30 juin 2015, en vigueur depuis le
+1er août 2016
+9) Introduit par le ch. I de l'ordonnance du 30 juin 2015, en vigueur depuis le 1 er août 2016
+10) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
+l'administration cantonale du 27 avril 2016, en vigueur depuis le 1er août 2016
+2)
 
 4
