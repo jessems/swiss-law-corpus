@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Verordnung vom 14. November 2012 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV)"
 short: "RDV"
 lang: "de"
-version: "2015-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20151120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20151120-de-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20160801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für ausländische Personen
 143.5
 
 (RDV)
-vom 14. November 2012 (Stand am 20. November 2015)
+vom 14. November 2012 (Stand am 1. August 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 59 Absatz 6 und 111 Absatz 6 des Bundesgesetzes
@@ -75,7 +75,7 @@ SR 0.142.30
 SR 0.142.40
 5
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 
 1
@@ -107,6 +107,13 @@ die Nummer und Art des Reisedokuments.
 3 Der Inhalt des Datenchips wird durch eine elektronische Signatur zertifiziert.
 4 Die Verordnung (EG) Nr. 2252/20046 findet Anwendung.
 
+Art. 2a7
+
+Auslesen des Datenchips
+
+Das Eidgenössische Justiz- und Polizeidepartement kann mit Staaten, welche die
+Verordnung (EG) Nr. 2252/20048 und die gestützt darauf erlassenen Ausführungsbestimmungen einhalten, völkerrechtliche Verträge über das Lesen der im Chip
+gespeicherten Fingerabdrücke abschliessen.
 Art. 3
 
 Reiseausweis für Flüchtlinge
@@ -123,7 +130,7 @@ eine ausländische Person, welche von einem andern Staat nach dem
 Abkommen vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge als
 Flüchtling anerkannt wurde, sofern der Übergang der Verantwortung für
 Flüchtlinge nach Artikel 2 der Europäischen Vereinbarung vom 16. Oktober
-19807 über den Übergang der Verantwortung für Flüchtlinge stattgefunden
+19809 über den Übergang der Verantwortung für Flüchtlinge stattgefunden
 hat.
 
 Art. 4
@@ -133,9 +140,32 @@ Pass für eine ausländische Person
 1 Eine ausländische Person im Sinne von Artikel 59 Absatz 2 Buchstabe b und c
 
 AuG hat Anspruch auf einen Pass für eine ausländische Person.
+
+6
+
+7
+8
+
+9
+
+2
+
+Verordnung (EG) Nr. 2252/2004 des Rates vom 13. Dez. 2004 über Normen für Sicherheitsmerkmale und biometrische Daten in von den Mitgliedstaaten ausgestellten Pässen
+und Reisedokumenten, ABl. L 385 vom 29.12.2004, S. 1; zuletzt geändert durch die Verordnung (EG) Nr. 444/2009, ABl. L 142 vom 6.6.2009, S. 1.
+Eingefügt durch Ziff. I der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2637).
+Verordnung (EG) Nr. 2252/2004 des Rates vom 13. Dezember 2004 über Normen für
+Sicherheitsmerkmale und biometrische Daten in den von den Mitgliedstaaten ausgestellten Pässen und Reisedokumenten, ABl. L 385 vom 29.12.2004, S. 1; zuletzt geändert
+durch Verordnung (EG) Nr. 444/2009, ABl. L 142 vom 6.6.2009, S. 1.
+SR 0.142.305
+
+Ausstellung von Reisedokumenten für ausländische Personen. V
+
+143.5
+
 2 Einer schriftenlosen ausländischen Person mit Aufenthaltsbewilligung oder mit
 
-einer nach Artikel 17 Absatz 1 der Gaststaatverordnung vom 7. Dezember 20078
+einer nach Artikel 17 Absatz 1 der Gaststaatverordnung vom 7. Dezember 200710
 erteilten Legitimationskarte kann ein Pass für eine ausländische Person abgegeben
 werden.
 3 Die Staatenlosigkeit wird im Pass vermerkt.
@@ -143,23 +173,6 @@ werden.
 
 menen Person kann ein Pass für eine ausländische Person abgegeben werden, wenn
 das SEM eine Rückreise in die Schweiz nach Artikel 9 bewilligt.
-
-6
-
-7
-8
-
-2
-
-Verordnung (EG) Nr. 2252/2004 des Rates vom 13. Dez. 2004 über Normen für Sicherheitsmerkmale und biometrische Daten in von den Mitgliedstaaten ausgestellten Pässen
-und Reisedokumenten, ABl. L 385 vom 29.12.2004, S. 1; zuletzt geändert durch die Verordnung (EG) Nr. 444/2009, ABl. L 142 vom 6.6.2009, S. 1.
-SR 0.142.305
-SR 192.121
-
-Ausstellung von Reisedokumenten für ausländische Personen. V
-
-143.5
-
 5 Die Dauer der Reise und der aufenthaltsrechtliche Status der Person werden in
 
 einem nach Absatz 4 abgegebenen Pass vermerkt. Auch der Reisegrund und das
@@ -192,7 +205,7 @@ Rückreisevisum
 
 von der Schweiz anerkanntes Reisedokument ihres Heimat- oder Herkunftsstaates
 besitzen, muss für Auslandreisen ein Rückreisevisum ausgestellt werden. Artikel 15
-der Verordnung vom 22. Oktober 20089 über die Einreise- und Visumerteilung
+der Verordnung vom 22. Oktober 200811 über die Einreise- und Visumerteilung
 findet keine Anwendung.
 2 Das SEM stellt ein Rückreisevisum unter den Voraussetzungen nach Artikel 9
 
@@ -204,28 +217,25 @@ verlangt wird.
 4 Eine Person, der ein Pass für eine ausländische Person nach Artikel 4 Absatz 4
 
 abgegeben wurde, muss kein Rückreisevisum beantragen.
+10
+11
+
+SR 192.121
+SR 142.204
+
+3
+
+143.5
 Art. 8
+
+Ausweisschriften
 
 Reiseerleichterungen für Schülerinnen und Schüler
 
 Schülerinnen und Schüler, die an einer Klassenfahrt im Schengenraum teilnehmen,
 benötigen weder ein Reisedokument noch ein Rückreisevisum, wenn sie sich in die
-Liste gemäss Anhang zum Beschluss 94/795/JI,10 die als Reisedokument gilt, eintragen.
-9
-10
-
-SR 142.204
-Beschluss 94/795/JI des Rates vom 30. Nov. 1994 über die vom Rat aufgrund von Artikel
-K.3 Abs. 2 Bst. b) des Vertrages über die Europäische Union beschlossene gemeinsame
-Massnahme über Reiseerleichterungen für Schüler von Drittstaaten mit Wohnsitz in
-einem Mitgliedstaat, ABI. L 327 vom 19.12.1994, S. 1.
-
-3
-
-143.5
+Liste gemäss Anhang zum Beschluss 94/795/JI,12 die als Reisedokument gilt, eintragen.
 Art. 9
-
-Ausweisschriften
 
 Reisegründe
 
@@ -277,6 +287,19 @@ angehört und führen für das SEM die notwendigen Abklärungen durch.
 
 nur in begründeten Fällen ausnahmsweise erlaubt werden. Ansonsten ist eine Reise
 nach Absatz 4 Buchstabe b in den Heimat- oder Herkunftsstaat ausgeschlossen.
+12
+
+4
+
+Beschluss 94/795/JI des Rates vom 30. Nov. 1994 über die vom Rat aufgrund von Artikel
+K.3 Abs. 2 Bst. b) des Vertrages über die Europäische Union beschlossene gemeinsame
+Massnahme über Reiseerleichterungen für Schüler von Drittstaaten mit Wohnsitz in
+einem Mitgliedstaat, ABI. L 327 vom 19.12.1994, S. 1.
+
+Ausstellung von Reisedokumenten für ausländische Personen. V
+
+143.5
+
 7 Für schutzbedürftige Personen gelten die Absätze 1–6 sinngemäss.
 
 Art. 10
@@ -286,9 +309,6 @@ Schriftenlosigkeit
 1 Als schriftenlos im Sinne dieser Verordnung gilt eine ausländische Person, die
 
 keine gültigen Reisedokumente ihres Heimat- oder Herkunftsstaates besitzt, und:
-
-4
-
 a.
 
 von der nicht verlangt werden kann, dass sie sich bei den zuständigen
@@ -297,10 +317,6 @@ Behörden ihres Heimat- oder Herkunftsstaates um die Ausstellung oder Verlänger
 b.
 
 für welche die Beschaffung von Reisedokumenten unmöglich ist.
-
-Ausstellung von Reisedokumenten für ausländische Personen. V
-
-143.5
 
 2 Verzögerungen, die bei der Ausstellung eines Reisedokuments bei den zuständigen
 
@@ -346,6 +362,12 @@ Gültigkeitsdauer
 
 1 Die Reisedokumente sind gültig:
 
+5
+
+143.5
+
+Ausweisschriften
+
 a.
 
 Reiseausweis für Flüchtlinge: fünf Jahre;
@@ -355,11 +377,8 @@ b.
 Pass für eine ausländische Person für Personen nach Artikel 4 Absätze 1 und
 2: fünf Jahre;
 
-c.
-
-Pass für eine ausländische Person für Personen nach Artikel 4 Absatz 4:
-zehn Monate;
-
+c.13 Pass für eine ausländische Person für Personen nach Artikel 4 Absatz 4:
+zehn Monate; dieser Pass verliert seine Gültigkeit nach Abschluss der erlaubten Reise nach Artikel 9;
 d.
 
 Identitätsausweis: sieben Monate;
@@ -367,12 +386,6 @@ Identitätsausweis: sieben Monate;
 e.
 
 Reiseersatzdokument: für eine einmalige Aus-, Rück- oder Einreise.
-
-5
-
-143.5
-
-Ausweisschriften
 
 2 Das Rückreisevisum wird für die Gültigkeitsdauer von höchstens zehn Monaten
 
@@ -413,6 +426,18 @@ der Angaben zu bestätigen.
 
 Vertretungen im Ausland ermächtigen, ein Reiseersatzdokument für die Rück- oder
 Einreise in die Schweiz auszustellen.
+
+13
+
+6
+
+Fassung gemäss Ziff. I der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2637).
+
+Ausstellung von Reisedokumenten für ausländische Personen. V
+
+143.5
+
 6 Nach Entrichtung der Gebühren für die Erfassung der Fotografie und der Finger-
 
 abdrücke sowie für die Material- und Produktionskosten fordert das SEM die gesuchstellende Person auf, für Reisedokumente nach Artikel 2 bei der für ihren Wohnort zuständigen Behörde ihre Fotografie und ihre Fingerabdrücke erfassen zu
@@ -425,14 +450,7 @@ Ausstellungsdatum auf und vernichtet sie anschliessend.
 8 Der Kanton wird für den Aufwand, der ihm bei der biometrischen Erfassung ent-
 
 standen ist, entschädigt.
-
-6
-
-Ausstellung von Reisedokumenten für ausländische Personen. V
-
 Art. 15
-
-143.5
 
 Verfahren für die Ausstellung eines Rückreisevisums
 
@@ -445,42 +463,25 @@ reichen.
 3 Artikel 14 Absätze 3 und 4 ist sinngemäss anwendbar.
 4 Das SEM entscheidet über die Erteilung eines Rückreisevisums und informiert die
 
-gesuchstellende Person darüber.11
+gesuchstellende Person darüber.14
 5 Nach Entrichtung der Gebühr muss die gesuchstellende Person bei der für ihren
 
 Wohnort zuständigen Behörde vorsprechen, um ihre Fotografie und Fingerabdrücke
 gemäss Artikel 6 der Visa-Informationssystem-Verordnung vom 18. Dezember
-201312 erfassen zu lassen.13
+201315 erfassen zu lassen.16
 6 Das SEM wird über die Erfassung der Daten unterrichtet und stellt das Rückreise-
 
 visum aus. Es stellt das mit dem Rückreisevisum versehene Reisedokument der
-gesuchstellenden Person zu.14
+gesuchstellenden Person zu.17
 7 Der Kanton wird für den Aufwand, der ihm bei der biometrischen Erfassung ent-
 
-standen ist, entschädigt.15
-Art. 16
+standen ist, entschädigt.18
 
-Erfassung von Fotografie und Fingerabdrücken
-für die Reisedokumente16
-
-1 Die zuständige kantonale Behörde erstellt von der gesuchstellenden Person eine
-
-digitale Fotografie. Artikel 9 Absatz 2 der Ausweisverordnung vom 20. September
-200217 ist bezüglich der Anforderungen an die Fotografie sinngemäss anwendbar.
-Verfügt die gesuchstellende Person selbst über eine digitale Fotografie, so prüft die
-zuständige kantonale Behörde deren Qualität und entscheidet, ob diese den Anforderungen genügt.
-2 Sie erfasst zwei Fingerabdrücke der gesuchstellenden Person in Form des flachen
-Abdrucks des linken und des rechten Zeigefingers. Bei Fehlen eines Zeigefingers,
-ungenügender Qualität des Fingerabdrucks oder Verletzungen der Fingerkuppe wird
-ersatzweise der flache Abdruck des Mittelfingers, des Ringfingers oder des Daumens erfasst.
-
-11
-12
-13
 14
 15
 16
 17
+18
 
 Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
 (AS 2015 4237).
@@ -491,9 +492,6 @@ Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
 (AS 2015 4237).
 Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
 (AS 2015 4237).
-Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
-(AS 2015 4237).
-SR 143.11
 
 7
 
@@ -501,6 +499,21 @@ SR 143.11
 
 Ausweisschriften
 
+Art. 16
+
+Erfassung von Fotografie und Fingerabdrücken
+für die Reisedokumente19
+
+1 Die zuständige kantonale Behörde erstellt von der gesuchstellenden Person eine
+
+digitale Fotografie. Artikel 9 Absatz 2 der Ausweisverordnung vom 20. September
+200220 ist bezüglich der Anforderungen an die Fotografie sinngemäss anwendbar.
+Verfügt die gesuchstellende Person selbst über eine digitale Fotografie, so prüft die
+zuständige kantonale Behörde deren Qualität und entscheidet, ob diese den Anforderungen genügt.
+2 Sie erfasst zwei Fingerabdrücke der gesuchstellenden Person in Form des flachen
+Abdrucks des linken und des rechten Zeigefingers. Bei Fehlen eines Zeigefingers,
+ungenügender Qualität des Fingerabdrucks oder Verletzungen der Fingerkuppe wird
+ersatzweise der flache Abdruck des Mittelfingers, des Ringfingers oder des Daumens erfasst.
 3 Fingerabdrücke
 
 sind nicht zu erfassen, wenn die gesuchstellende Person das
@@ -531,15 +544,25 @@ Verweigerung
 1 Das SEM verweigert die Ausstellung eines Reisedokuments oder eines Rückreise-
 
 visums, wenn:
+a.
+
+19
+20
 
 8
-
-a.
 
 die gesetzliche Vertretung einer minderjährigen oder einer entmündigten
 ausländischen Person ihre Einwilligung nicht erteilt; sind beide Eltern Inhaber der elterlichen Sorge, so genügt die Einwilligung eines sorgeberechtigten
 Elternteils; kann die Zustimmung des andern Elternteils aus den Umständen
 nicht ohne weiteres vermutet werden, so ist sie ebenfalls einzuholen;
+
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
+(AS 2015 4237).
+SR 143.11
+
+Ausstellung von Reisedokumenten für ausländische Personen. V
+
+143.5
 
 b.
 
@@ -566,10 +589,6 @@ f.
 
 die dem bisherigen Aufenthaltsstatus der ausländischen Person zugrunde
 liegende vorläufige Aufnahme, Aufenthalts- oder Niederlassungsbewilligung nicht mehr gültig ist.
-
-Ausstellung von Reisedokumenten für ausländische Personen. V
-
-143.5
 
 2 Geht aus einem Gutachten oder aus einem Gerichtsurteil hervor, dass die auslän-
 
@@ -608,6 +627,12 @@ b.
 wenn der Verlust im Ausland erfolgt ist: durch das Bundesamt für Polizei
 aufgrund der Verlustmeldung des SEM.
 
+9
+
+143.5
+
+Ausweisschriften
+
 Art. 21
 
 Ersatz
@@ -636,12 +661,6 @@ die gesetzliche Vertretung einer minderjährigen oder einer entmündigten
 ausländischen Person ihre Einwilligung widerruft; sind beide Eltern Inhaber
 der elterlichen Sorge, so ist entsprechend der Regelung in Artikel 19
 Absatz 1 Buchstabe a vorzugehen;
-
-9
-
-143.5
-
-Ausweisschriften
 
 c.
 
@@ -679,6 +698,13 @@ werden könnte.
 
 fahrlässig beschädigt, kann das SEM eine Gebühr nach Anhang 2 erheben.
 3 Die Gebührensätze sind im Anhang 2 geregelt.
+
+10
+
+Ausstellung von Reisedokumenten für ausländische Personen. V
+
+143.5
+
 4 Die zuständige kantonale Behörde erhebt die Gebühr für die Entgegennahme des
 
 Gesuchs im Sinne von Artikel 14 Absatz 3 und Artikel 15 Absatz 3 direkt bei der
@@ -691,18 +717,11 @@ Art. 24
 Besondere Gebühr
 
 Findet Artikel 19 Absatz 2 Anwendung, so kann das SEM für die erfolgten notwendigen Abklärungen eine Gebühr bis zu 300 Franken erheben.
-
-10
-
-Ausstellung von Reisedokumenten für ausländische Personen. V
-
 Art. 25
-
-143.5
 
 Abklärungen im Ausland
 
-Umfangreiche Abklärungen im Ausland werden vom SEM nach Aufwand in Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 29. November 200618 über
+Umfangreiche Abklärungen im Ausland werden vom SEM nach Aufwand in Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 29. November 200621 über
 die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz.
 Art. 26
 
@@ -715,7 +734,7 @@ Art. 27
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200419.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200422.
 Art. 28
 
 Informationssystem für Reisepapiere
@@ -732,7 +751,20 @@ zur Archivierung angeboten. Die vom Bundesarchiv als nicht archivwürdig bewerte
 
 ersten Speicherung vernichtet, soweit sie nicht im Bundesarchiv aufzubewahren
 sind. Über die Archivwürdigkeit der Personendaten entscheidet das Bundesarchiv.
+
+21
+22
+
+[AS 2006 5321. AS 2015 3849 Art. 17]. Siehe heute: die Gebührenverordnung vom
+7. Okt. 2015 (SR 191.11).
+SR 172.041.1
+
+11
+
+143.5
 Art. 30
+
+Ausweisschriften
 
 Datenschutz
 
@@ -746,30 +778,16 @@ Daten über sie im ISR bearbeitet werden.
 gespeicherten Daten über die Auskunft verlangende Person.
 3 Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt
 
-Artikel 9 des Bundesgesetzes vom 19. Juni 199220 über den Datenschutz.
+Artikel 9 des Bundesgesetzes vom 19. Juni 199223 über den Datenschutz.
 4 Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 5 Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Bundesgeset-
 
 zes vom 19. Juni 1992 über den Datenschutz.
-18
-19
-20
-
-[AS 2006 5321. AS 2015 3849 Art. 17]. Siehe heute: die Gebührenverordnung vom
-7. Okt. 2015 (SR 191.11).
-SR 172.041.1
-SR 235.1
-
-11
-
-143.5
 Art. 31
-
-Ausweisschriften
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 20. Januar 201021 über die Ausstellung von Reisedokumen-
+1 Die Verordnung vom 20. Januar 201024 über die Ausstellung von Reisedokumen-
 
 ten für ausländische Personen wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird in Anhang 4 geregelt.
@@ -786,17 +804,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 2012 in Kraft.
 
-21
+23
+24
 
 12
 
+SR 235.1
 [AS 2010 621]
 
 143.5
 
 Ausstellung von Reisedokumenten für ausländische Personen. V
 
-Anhang 122
+Anhang 125
 (Art. 28)
 
 Berechtigung zur Abfrage und Bearbeitung
@@ -1100,7 +1120,7 @@ A
 
 A
 
-22
+25
 
 Fassung gemäss Ziff. II der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
 (AS 2015 4237).
@@ -1468,13 +1488,13 @@ Grenzwachtkorps sowie Grenzposten der Polizeibehörden der
 Kantone (Art. 111 Abs. 5 Bst. b AuG)
 
 Kantonale und kommunale Stellen
-Ausländerbehörden Zuständige kantonale und kommunale Behörden (Art. 14–16
-und Passämter
+Ausländerbehörden und Passämter
+Zuständige kantonale und kommunale Behörden (Art. 14–16
 RDV)
 Polizeistellen
 
-Von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung und zur Aufnahme von Meldungen verlorener Reisepapiere (Art. 20 Abs. 5 Bst. a RDV und Art. 111 Abs. 5 Bst. c
-AuG)
+Von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung und zur Aufnahme von Meldungen verlorener Reisepapiere (Art. 20 Abs. 5 Bst. a RDV und
+Art. 111 Abs. 5 Bst. c AuG)
 
 15
 
@@ -1624,7 +1644,7 @@ Erwachsene
 
 Identitätsausweis
 
-Rückreisevisa ohne biometrische Daten23
+Rückreisevisa ohne biometrische Daten26
 Kinder
 
 –
@@ -1652,14 +1672,14 @@ Kinder
 
 Erwachsene
 
-Restbetrag24
+Restbetrag27
 
 25.–
 
 20.–
 
-23
-24
+26
+27
 
 In einer ersten Phase werden Rückreisevisa ohne Erfassung der Biometriedaten ausgestellt.
 60 Euro für das Visum abzüglich der 20 Franken für den Kanton.
@@ -1675,9 +1695,9 @@ Anhang 4
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…25
+…28
 
-25
+28
 
 18
 
