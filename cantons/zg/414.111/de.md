@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.111"
 title: "Verordnung über die Kantonsschule"
 lang: "de"
-version: "2015-10-24"
-source: "https://www.lexfind.ch/tolv/102584/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/102589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19860"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Kantonsschule
-Vom 4. Dezember 2007 (Stand 24. Oktober 2015)
+Vom 4. Dezember 2007 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 1990 1) und des Gesetzes über die kantonalen Schulen vom 27. September 19902),
@@ -38,7 +38,7 @@ Die Schülerorganisation hat das Recht, in allen Belangen der Schule zuhanden de
 Unterrichtszeit
 1
 Im Gymnasium darf das wöchentliche Pflichtpensum der Schülerinnen
-und Schüler ohne Klassenstunde 35 Lektionen, im Übergangskurs 37 Lektionen und in der Wirtschaftsmittelschule 36 Lektionen nicht überschreiten.
+und Schüler ohne Klassenstunde 35 Lektionen, in der Wirtschaftsmittelschule 36 Lektionen nicht überschreiten. *
 
 1)
 2)
@@ -173,7 +173,8 @@ Arbeitszeit
 Die Gesamtarbeitszeit gemäss § 12 Abs. 1 Bst. a–c teilt sich auf in die Unterrichtszeit, in die von der Schulleitung festgelegte und in die von den
 Lehrpersonen frei gestaltbare Arbeitszeit.
 2
-Die Schulleitung stellt sicher, dass die Lehrpersonen alle drei Teile des Berufsauftrags angemessen erfüllen.
+Die Schulleitung stellt sicher, dass die Lehrpersonen alle drei Teile des
+Berufsauftrags angemessen erfüllen.
 3
 Unterrichtszeit und Freistellungen vom Unterricht sowie besondere Entschädigungen sind in separaten Beschlüssen des Regierungsrats geregelt.
 
@@ -538,6 +539,10 @@ Inkrafttreten
 
 24.10.2015
 
+12.07.2016
+
+01.08.2016
+
 Element
 Erlass
 § 16 Abs. 3
@@ -548,6 +553,7 @@ Erlass
 a)
 § 19 Abs. 2,
 c)
+§ 3 Abs. 1
 
 Änderung
 Erstfassung
@@ -569,6 +575,10 @@ aufgehoben
 
 GS 2015/054
 
+geändert
+
+GS 2016/026
+
 13
 
 414.111
@@ -576,6 +586,7 @@ GS 2015/054
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 3 Abs. 1
 § 16 Abs. 2
 § 16 Abs. 3
 § 16 Abs. 3
@@ -587,6 +598,7 @@ Erlass
 
 Beschluss
 04.12.2007
+12.07.2016
 26.10.2010
 18.08.2009
 26.10.2010
@@ -596,6 +608,7 @@ Beschluss
 
 Inkrafttreten
 01.12.2007
+01.08.2016
 30.10.2010
 22.08.2009
 30.10.2010
@@ -606,6 +619,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 aufgehoben
 wieder in Kraft
 geändert
@@ -614,6 +628,7 @@ aufgehoben
 
 GS Fundstelle
 GS 29, 481
+GS 2016/026
 GS 30, 615
 GS 30, 249
 GS 30, 615
