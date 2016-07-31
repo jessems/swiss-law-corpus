@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.413"
 title: "Reglement über die Studiengänge der Pädagogischen Hochschule Zug"
 lang: "de"
-version: "2015-10-17"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.413/versions/1480/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.413/versions/1565/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21537"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Studiengänge der Pädagogischen Hochschule Zug
 
 (Studienreglement, StuR)
 
-Vom 14. Juni 2013 (Stand 17. Oktober 2015)
+Vom 14. Juni 2013 (Stand 1. August 2016)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -33,19 +33,19 @@ verfügt:
 
 ###### § 2 Ausbildungsziele
 
-<sup>1</sup> Der Studiengang Kindergarten/Unterstufe führt zur Lehrbefähigung für den Kindergarten und die 1. und 2. Klasse der Primarstufe.
+<sup>1</sup> Der Studiengang Kindergarten/Unterstufe führt zur Lehrbefähigung für den Kindergarten und die 1. bis 3. Klasse der Primarstufe. \*
 
 <sup>2</sup> Der Studiengang Primarstufe führt zur Lehrbefähigung für die 1. bis 6. Klasse der Primarstufe.
 
 <sup>3</sup> Das Studienprogramm zur Stufenerweiterung führt zur Lehrbefähigung in einer zusätzlichen Stufe.
 
-<sup>4</sup> Das Studienprogramm zur Facherweiterung führt zur Erweiterung der Lehrbefähigung auf der Primarstufe.
+<sup>4</sup> Das Studienprogramm zur Facherweiterung führt zur Erweiterung der Lehrbefähigung in einem zusätzlichen Fach. \*
 
 ###### § 3 Stufenprofil
 
-<sup>1</sup> Der Studiengang Kindergarten/Unterstufe bildet Studierende für den Unterricht in allen unterrichtsrelevanten Fächern und Fachbereichen aus.
+<sup>1</sup> Der Studiengang Kindergarten/Unterstufe bildet Studierende für den Unterricht in allen unterrichtsrelevanten Fächern und Fachbereichen aus. Das Fach Englisch kann fakultativ im Rahmen des Wahlstudiums studiert werden. \*
 
-<sup>2</sup> Der Studiengang Primarstufe bildet Studierende für den Unterricht in acht unterrichtsrelevanten Fächern aus. Für die Studierenden gelten Deutsch, Mathematik, Mensch und Umwelt sowie wahlweise Englisch oder Französisch als obligatorisch.
+<sup>2</sup> Der Studiengang Primarstufe bildet Studierende für den Unterricht in allen unterrichtsrelevanten Fächern aus. Eine Fremdsprache kann abgewählt werden. Auf Antrag bei der zuständigen Studienleitung ist die Dispens von einem weiteren Fach möglich. Keine Dispens kann in den folgenden Fächern erteilt werden: Deutsch, Mathematik, Natur-Mensch-Gesellschaft, eine Fremdsprache. \*
 
 ###### § 4 Informationspflicht
 
@@ -104,7 +104,7 @@ verfügt:
 
 ###### § 10 Einsetzung und Aufgabe
 
-<sup>1</sup> Die Prüfungskommission setzt die Expertinnen und Experten für die Bachelorprüfungen ein. \*
+<sup>1</sup> Die Leiterin oder der Leiter Ausbildung setzt die Expertinnen und Experten für die Bachelorprüfungen ein. \*
 
 <sup>2</sup> Als Expertin oder Experte kann eingesetzt werden:
 
@@ -135,10 +135,11 @@ verfügt:
 <sup>1</sup> Die Prüfungskommission entscheidet über
 
 - a) die Befreiung von einzelnen Fächern der Aufnahmeprüfung bei Uneinigkeit zwischen der Leiterin oder dem Leiter des Vorbereitungskurses und der Bewerberin oder dem Bewerber;
-- b) ergänzende Auflagen bei Wiederholung der Eignungsabklärung im Grundstudium;
+- b) \* ergänzende Auflagen bei einer negativen Eignungsabklärung;
+- b1) \* das Bestehen der Eignungsabklärung;
 - c) die Wiederholung eines Moduls;
-- d) die Zulassung zum Hauptstudium am Ende des Grundstudiums;
-- e) allfällige Auflagen nach einer negativ ausgefallenen Eignungsabklärung im Hauptstudium;
+- d) \* …
+- e) \* …
 - ea) \* allfällige Auflagen bei mangelnder Deutschkompetenz;
 - f) \* …
 - g) \* das Bestehen der Bachelorprüfungen und das Erteilen des entsprechenden Lehrdiploms.
@@ -157,13 +158,13 @@ verfügt:
 - d) eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen[^2];
 - e) eine anerkannte Fachmaturität für das Berufsfeld Pädagogik.
 
-<sup>2</sup> Die Zulassung zum Studienprogramm zur Facherweiterung für die Primarstufe setzt ein von der EDK anerkanntes Lehrdiplom für die Primarstufe (Bachelor-Abschluss) oder ein von der EDK anerkanntes Fachlehrdiplom für die Primarstufe voraus. Zu den Facherweiterungen Französisch, Englisch, Technisches Gestalten, Ethik und Religion sind zusätzlich Lehrpersonen mit einem von der EDK anerkannten seminaristischen Lehrdiplom der Primarstufe zugelassen. \*
+<sup>2</sup> Die Zulassung zu den Studienprogrammen zur Fach- oder Stufenerweiterung setzt ein von der EDK anerkanntes Lehrdiplom voraus[^3]. \*
 
-<sup>3</sup> Die Zulassung zum Studienprogramm zur Stufenerweiterung Kindergarten/Unterstufe oder Primarstufe setzt ein von der EDK anerkanntes Lehrdiplom oder ein von der EDK anerkanntes Fachlehrdiplom voraus.
+<sup>3</sup> … \*
 
 ###### § 14 Sprachnachweis
 
-<sup>1</sup> Bewerberinnen und Bewerber, deren Muttersprache nicht Deutsch ist und welche die für die Zulassung anerkannten Vorbildungsausweise nicht an einer Schule mit der Unterrichtssprache Deutsch erworben haben, müssen den Nachweis der Sprachkompetenz in Deutsch mündlich und schriftlich, auf dem Niveau C2 des Europäischen Sprachenportfolios, erbringen.
+<sup>1</sup> Bewerberinnen und Bewerber, deren Muttersprache nicht Deutsch ist und welche die für die Zulassung anerkannten Vorbildungsausweise nicht an einer Schule mit der Unterrichtssprache Deutsch erworben haben, müssen vor Studienbeginn den Nachweis der Sprachkompetenz in Deutsch mündlich und schriftlich, auf dem Niveau C2 des Europäischen Sprachenportfolios, erbringen. \*
 
 ###### § 15 Ausländische Vorbildung
 
@@ -179,6 +180,8 @@ verfügt:
 
 <sup>1</sup> Wer an einer Pädagogischen Hochschule oder anerkannten Lehrerinnen- bzw. Lehrerbildungsinstitution vom Weiterstudium ausgeschlossen wurde, kann frühestens nach einer 24 Monate dauernden Wartefrist zum Studium an der Pädagogischen Hochschule Zug zugelassen werden.
 
+<sup>2</sup> Erfolgte bei der betroffenen Person die Zulassung zum Studium durch eine Aufnahme sur Dossier, muss vor der Wiederaufnahme des Studiums erneut ein Zulassungsverfahren absolviert werden. \*
+
 ###### § 18 Entscheid und Immatrikulation
 
 <sup>1</sup> Der Rektor oder die Rektorin entscheidet über die Zulassung der Studierenden.
@@ -191,7 +194,7 @@ verfügt:
 
 ###### § 19 Grundsatz
 
-<sup>1</sup> Bewerberinnen und Bewerber, welche nicht über die erforderlichen Ausbildungsabschlüsse gemäss § 13 verfügen, werden zum Studium zugelassen, wenn sie das Aufnahmeverfahren mit Aufnahmeprüfung oder das Aufnahmeverfahren sur Dossier[^3] bestehen. \*
+<sup>1</sup> Bewerberinnen und Bewerber, welche nicht über die erforderlichen Ausbildungsabschlüsse gemäss § 13 verfügen, werden zum Studium zugelassen, wenn sie das Aufnahmeverfahren mit Aufnahmeprüfung oder das Aufnahmeverfahren sur Dossier[^4] bestehen. \*
 
 <sup>2</sup> Die Rektorin oder der Rektor kann bestandene, äquivalente Aufnahmeverfahren anderer Pädagogischen Hochschulen anerkennen.
 
@@ -232,29 +235,38 @@ verfügt:
 
 <sup>1</sup> Die Aufnahmeprüfung orientiert sich an den Richtlinien der EDK für die Umsetzung der Fachmaturität im Berufsfeld Pädagogik.
 
-<sup>2</sup> Sie besteht aus Prüfungen in
+<sup>2</sup> Sie besteht aus Prüfungen in folgenden Prüfungsbereichen: \*
 
-- a) den Fachbereichen Deutsch und Mathematik;
-- b) einer Fremdsprache: Französisch oder Englisch;
-- c) zwei Fächern aus dem Fachbereich Naturwissenschaften;
-- d) zwei Fächern aus dem Fachbereich Gesellschaftswissenschaften;
-- e) zwei Fächern aus den Fachbereichen Gestaltung, Musik, Bewegung und Sport.
+- a) \* Erstsprache (Deutsch);
+- b) \* Zweitsprache (Englisch oder Französisch);
+- c) \* Mathematik;
+- d) \* Naturwissenschaften (Biologie, Chemie und Physik);
+- e) \* Geistes- und Sozialwissenschaften (Geographie und Geschichte);
+- f) \* zwei Fächer aus den Bereichen Gestalten, Bewegung und Sport, Musik.
+
+<sup>2a</sup> Pro Prüfungsbereich wird eine Note gesetzt, aufgerundet auf Zehntelsnoten. \*
 
 <sup>3</sup> Die Leiterin oder der Leiter des Vorbereitungskurses kann eine Befreiung für die Prüfungen in den Fächern gemäss Abs. 2 Bst. b bis e festlegen. Bei Uneinigkeit zwischen der Leiterin oder dem Leiter des Vorbereitungskurses und der Bewerberin oder dem Bewerber entscheidet die Prüfungskommission.
 
 ###### § 24 Bestehen und Wiederholen
 
-<sup>1</sup> Die Aufnahmeprüfung ist bestanden, wenn
+<sup>1</sup> Die Aufnahmeprüfung ist bestanden, wenn die folgenden Bedingungen erfüllt sind: \*
 
-- a) \* das Mittel der Noten aller zu absolvierenden Prüfungen mindestens 4.0 beträgt;
-- b) höchstens zwei Noten der Prüfungsfächer ungenügend sind;
-- c) die Summe der Notenabweichung der Prüfungsfächer von 4.0 nach unten nicht mehr als 1 Punkt beträgt.
+- a) \* Notendurchschnitt über alle Prüfungsbereiche hinweg mindestens 4;
+- b) \* nicht mehr als zwei Prüfungsbereiche mit Noten unter 4;
+- c) \* nicht mehr als gesamthaft ein Notenpunkt unter 4;
+- d) \* Erst- und Zweitsprache je mindestens Note 4.
 
-<sup>2</sup> Bewerberinnen und Bewerber, die maximal drei Fächer nicht bestanden haben, können diese Prüfungen im selben Jahr noch vor Studienbeginn einmal wiederholen.
+<sup>2</sup> Ist die Aufnahmeprüfung nicht bestanden, kann sie in der Nachprüfungswoche oder im folgenden Jahr wiederholt werden. Dabei gelten folgende Regelungen: \*
 
-<sup>3</sup> Bewerberinnen und Bewerber, die mehr als drei Fächer nicht bestanden haben, können die Aufnahmeprüfung im folgenden Jahr einmal wiederholen.
+- a) \* Es müssen innerhalb des nicht bestandenen Prüfungsbereichs oder der nicht bestandenen Prüfungsbereiche alle Fächer wiederholt werden, die mit einer Note unter 4 abgeschlossen worden sind.
+- b) \* Dabei müssen nur diejenigen Prüfungsteile (schriftlich/mündlich) wiederholt werden, die mit einer Note unter 4 abgeschlossen worden sind.
 
-<sup>4</sup> Die Wiederholung der Aufnahmeprüfung umfasst diejenigen Fächer, welche mit einer Note unter 4 bewertet worden sind.
+<sup>2a</sup> Wird die Wiederholung der Aufnahmeprüfung an der Pädagogischen Hochschule Zug oder an einer anderen Pädagogischen Hochschule nicht bestanden, kann frühestens nach einer zweijährigen Wartefrist erneut zur Prüfung angetreten werden. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
 
 <sup>5</sup> Die Abmeldung von der Aufnahmeprüfung muss begründet werden und bis spätestens vier Wochen vor der Prüfung erfolgen. Bleibt eine Bewerberin oder ein Bewerber ohne rechtzeitige Angabe wichtiger Gründe einem Prüfungstermin fern, gilt die gesamte Aufnahmeprüfung als nicht bestanden. Wird die Abmeldung mit einer Krankheit begründet, ist ein Arztzeugnis vorzulegen.
 
@@ -272,7 +284,7 @@ verfügt:
 
 ### 4.2.2a Aufnahme sur Dossier \*
 
-###### § 25a \* Voraussetzungen
+###### § 25a \* Teilnahme und Anmeldung \*
 
 <sup>1</sup> Bewerberinnen und Bewerber, die über die folgenden Voraussetzungen verfügen, können am Aufnahmeverfahren sur Dossier teilnehmen:
 
@@ -280,9 +292,11 @@ verfügt:
 - b) Abschluss einer mindestens dreijährigen Ausbildung auf der Sekundarstufe II;
 - c) nachgewiesene Berufstätigkeit nach Abschluss der Ausbildung im Umfang von mindestens 300 Stellenprozenten; dieser Umfang kann auf Berufstätigkeiten im Zeitraum von maximal 7 Jahren verteilt sein.
 
-###### § 25b \* Anmeldung und Verfahren
+<sup>2</sup> Der Anmeldung sind sämtliche erforderlichen Unterlagen gemäss Anmeldeformular beizulegen. Es können zusätzliche Unterlagen einverlangt werden. \*
 
-<sup>1</sup> Der Anmeldung sind sämtliche erforderlichen Unterlagen gemäss Anmeldeformular beizulegen. Es können zusätzliche Unterlagen einverlangt werden.
+###### § 25b \* Verfahren \*
+
+<sup>1</sup> … \*
 
 <sup>2</sup> Das Verfahren umfasst:
 
@@ -301,6 +315,8 @@ verfügt:
 
 <sup>4</sup> Bewerberinnen und Bewerber, welche das Verfahren zum zweiten Mal nicht bestanden bzw. die Wiederholung nicht angetreten haben, können nicht mehr sur Dossier aufgenommen werden.
 
+<sup>5</sup> Während einer Wartefrist nach nicht bestandener Aufnahmeprüfung gemäss § 24 Abs. 2a kann nicht zum Aufnahmeverfahren sur Dossier angetreten werden. \*
+
 ###### § 25d \* Ausschluss vom Verfahren
 
 <sup>1</sup> Personen, die das Aufnahmeverfahren sur Dossier an einer anderen Pädagogischen Hochschule nicht bestanden haben, werden an der Pädagogischen Hochschule Zug nicht mehr zum Verfahren zugelassen.
@@ -313,36 +329,35 @@ verfügt:
 
 <sup>1</sup> Die Studiengänge der Pädagogischen Hochschule Zug gliedern sich: \*
 
-- a) in ein Grundstudium;
-- b) \* in ein Hauptstudium.
+- a) \* in ein Basisstudium;
+- b) \* in ein Vertiefungsstudium.
 
-<sup>2</sup> Das Grundstudium dient: \*
+<sup>2</sup> Das Basisstudium dient dem Erwerb grundlegender Kompetenzen für das Unterrichten in den einzelnen Fächern. \*
 
-- a) der Eignungsabklärung für das Studium und für den Beruf;
-- b) der Sicherstellung der Stufenwahl sowie der Fächerwahl im Studiengang Primarstufe.
+- a) \* …
+- b) \* …
 
-<sup>3</sup> Die Eignungsabklärung beinhaltet die folgenden Module:
+<sup>2a</sup> Das Vertiefungsstudium dient der Kompetenzerweiterung mit individueller Schwerpunktsetzung. \*
 
-- a) Stufenpraxis;
-- b) Orientierungspraktikum;
-- c) Lernbegleitung;
-- d) Mentorate des Grundstudiums.
+<sup>3</sup> … \*
 
-<sup>4</sup> Der Studiengang wird mit dem Bachelorabschluss beendet.
+<sup>4</sup> Die Studiengänge werden mit dem Bachelorabschluss beendet. \*
+
+<sup>5</sup> Das Studium umfasst 180 ECTS-Punkte. \*
 
 ###### § 27 Aufbau und Anforderungen
 
 <sup>1</sup> Die Studiengänge sind in Module gegliedert.
 
-<sup>2</sup> Die Studienpläne
+<sup>2</sup> Die Modulpläne \*
 
 - a) regeln den Inhalt und die Dauer der einzelnen Module;
-- b) legen fest, welche Module obligatorisch oder als Wahlpflichtfächer zu belegen sind;
+- b) \* legen fest, welche Module obligatorisch und welche Wahlpflichtmodule sind;
 - c) legen die Anzahl der Punkte des Europäischen Systems zur Anrechnung von Studienleistungen (ECTS) pro Modul fest.
 
 <sup>3</sup> Die Studierenden führen eine Lern- und Leistungsdokumentation.
 
-# 6. Leistungsnachweise und Abschlüsse
+# 6. Eignungsabklärung, Nachweis der Sprachkompetenzen, Leistungsnachweise und Abschluss \*
 
 ## 6.1. Allgemeines
 
@@ -350,13 +365,42 @@ verfügt:
 
 <sup>1</sup> Studierende, die unerlaubte Hilfsmittel verwenden oder sich anderweitig unrechtmässige Vorteile bei Leistungsnachweisen, bei Bachelorprüfungen oder bei der Bachelorarbeit verschaffen, haben diese in der Regel nicht erfüllt bzw. nicht bestanden. Wird der Leistungsnachweis, die Prüfung oder die Arbeit mit einer Note bewertet, wird in der Regel die Note 1 gesetzt. \*
 
+## 6.1a. Eignungsabklärung \*
+
+###### § 28a \* Bestehen der Eignungsabklärung
+
+<sup>1</sup> Die Eignungsabklärung im ersten Studienjahr ist bestanden, wenn folgende Bedingungen erfüllt sind:
+
+- a) Die Praxismodule und die damit verknüpften Begleitveranstaltungen im ersten Studienjahr sind bestanden;
+- b) Es werden höchstens insgesamt vier Module nicht auf Anhieb bestanden.
+
+###### § 28b \* Wiederholen der Eignungsabklärung
+
+<sup>1</sup> Wird mindestens eine der Bedingungen gemäss § 28a Abs. 1 nicht erfüllt, muss das erste Studienjahr wiederholt werden. Die Prüfungskommission kann die Wiederholung erfolgreich absolvierter Studienelemente erlassen.
+
+## 6.1b. Nachweis der Sprachkompetenzen \*
+
+###### § 28c \* Fremdsprachen
+
+<sup>1</sup> Bis spätestens Ende des zweiten Semesters muss in der gewählten Fremdsprache bzw. in den gewählten Fremdsprachen das Sprachkompetenzniveau B2 nachgewiesen werden.
+
+<sup>2</sup> Der Nachweis kann im Rahmen einer internen Sprachstanderhebung oder durch ein externes Zertifikat erfolgen.
+
+<sup>3</sup> Wird der Nachweis nicht bis zum vorgegebenen Zeitpunkt erbracht, kann das Studium erst fortgesetzt werden, wenn ein externes Zertifikat vorliegt.
+
+###### § 28d \* Sprachkompetenz Deutsch
+
+<sup>1</sup> Zu Beginn des Studiums erfolgt eine Überprüfung der Sprachkompetenz Deutsch. Werden die Anforderungen nicht erfüllt, wird die Überprüfung Ende des zweiten Semesters wiederholt.
+
+<sup>2</sup> Wenn die Anforderungen erneut nicht erfüllt werden, kann das Studium erst fortgesetzt werden, wenn die geforderte Sprachkompetenz nachgewiesen wird.
+
 ## 6.2. Leistungsnachweise
 
 ###### § 29 Anerkennung von Vorleistungen
 
-<sup>1</sup> Die Leiterin oder der Leiter Ausbildung entscheidet über die Anerkennung von Studienleistungen, die an anderen Hochschulen erbracht wurden.
+<sup>1</sup> Die Leiterin oder der Leiter Ausbildung entscheidet über die Anerkennung von Studienleistungen, die an anderen Hochschulen erbracht wurden. Massgebend sind dazu die Richtlinien der EDK. [^5] \*
 
-<sup>2</sup> Zur Erlangung eines Diploms der Pädagogischen Hochschule Zug sind Leistungen im Umfang von mindestens 60 ECTS-Punkten in einem Studiengang der Pädagogischen Hochschule Zug zu erbringen.
+<sup>2</sup> Zur Erlangung eines Diploms der Pädagogischen Hochschule Zug sind Leistungen im Umfang von mindestens 60 ECTS-Punkten in einem Studiengang der Pädagogischen Hochschule Zug zu erbringen. Ausgenommen sind Diplomerweiterungsstudien. \*
 
 ###### § 30 Leistungsnachweise
 
@@ -404,53 +448,41 @@ verfügt:
 
 <sup>2</sup> Wird der Leistungsnachweis erneut nicht bestanden, muss das betreffende Modul wiederholt werden.
 
+<sup>3</sup> Wird ein Modul aufgrund der nicht eingehaltenen vorgeschriebenen Präsenzpflicht oder aufgrund von Unregelmässigkeiten nicht bestanden, muss das Modul wiederholt werden. \*
+
 ###### § 34 Wiederholung des Moduls
 
 <sup>1</sup> Die Studentin oder der Student kann bei einer Modulwiederholung den Leistungsnachweis nur noch einmal erbringen.
 
-<sup>2</sup> Die Studentin oder der Student wird vom Studium ausgeschlossen, wenn sie oder er die Modulwiederholung in einem Pflichtfach nicht besteht. \*
+<sup>2</sup> Die Studentin oder der Student wird vom Studium ausgeschlossen, wenn sie oder er die Modulwiederholung in einem Pflichtmodul nicht besteht. \*
 
-<sup>2a</sup> Wird die Modulwiederholung in einem Wahlpflichtfach nicht bestanden, kann die Prüfungskommission auf Antrag der Studentin bzw. des Studenten das Weiterstudium mit einem anderen Wahlpflichtfach gewähren. \*
+<sup>2a</sup> … \*
 
-<sup>3</sup> Bei berufspraktischen Modulen ist eine einmalige Wiederholung möglich.
+<sup>3</sup> Bei berufspraktischen Modulen ist eine einmalige Wiederholung möglich. Die Wiederholung erfolgt zum nächstmöglichen ordentlichen Termin. Die nachfolgenden berufspraktischen Module können erst nach erfolgreicher Wiederholdung absolviert werden. \*
 
 ###### § 35 Voraussetzungen für das weitere Studium \*
 
-<sup>1</sup> Die Leiterin oder der Leiter Ausbildung kann bestimmen, welche Leistungsnachweise bestanden sein müssen, damit eine weiterführende Lehrveranstaltung besucht oder die Bachelorprüfungen absolviert werden können. \*
+<sup>1</sup> Die Leiterin oder der Leiter Ausbildung kann bestimmen, welche Module erfolgreich absolviert sein müssen, damit eine weiterführende Lehrveranstaltung besucht oder die Bachelorprüfungen absolviert werden können. \*
 
 <sup>2</sup> Die Leiterin oder der Leiter Ausbildung kann die Überprüfung der Sprachkompetenz Deutsch veranlassen. Bei ungenügender Sprachkompetenz kann die Prüfungskommission das Weiterstudium der Studentin oder des Studenten mit Auflagen verbinden. \*
 
-## 6.3. Zwischen- und Hauptabschluss
+## 6.3. Abschluss \*
 
-###### § 36 Abschluss des Grundstudiums
+###### § 36 \* …
 
-<sup>1</sup> Das Grundstudium gilt als erfolgreich abgeschlossen, wenn die Module des Grundstudiums sowie die Eignungsabklärung bestanden wurden.
+###### § 37 \* …
 
-<sup>2</sup> Wird die Eignungsabklärung nicht bestanden, müssen die Module der Eignungsabklärung wiederholt werden. Die Prüfungskommission kann ergänzende Auflagen anordnen. \*
-
-###### § 37 Aufnahme Hauptstudium
-
-<sup>1</sup> Das Hauptstudium kann aufgenommen werden, wenn
-
-- a) \* die Eignungsabklärung bestanden wurde;
-- b) nicht mehr als ein Grundlagenmodul des Grundstudiums nicht bestanden wurde.
-
-<sup>2</sup> Die Prüfungskommission kann bei individuellen Studienverläufen, insbesondere bei Studierenden, welche das Studium zeitlich erstrecken, Abweichungen von Abs. 1 zulassen. \*
-
-###### § 38 Eignungsabklärung im Hauptstudium
-
-<sup>1</sup> Ergeben sich im Hauptstudium Zweifel an der Berufseignung einer Studentin oder eines Studenten, kann die Leiterin oder der Leiter Ausbildung eine erneute Eignungsabklärung anordnen. Über die Form dieser Eignungsabklärung befindet die Prüfungskommission. \*
-
-<sup>2</sup> Fällt die Eignungsabklärung negativ aus, kann die Prüfungskommission ergänzende Auflagen anordnen oder bei der Hochschulleitung einen Ausschluss aufgrund von Nicht-Eignung beantragen. \*
+###### § 38 \* …
 
 ###### § 39 Abschluss des Bachelorstudiums
 
 <sup>1</sup> Das Bachelorstudium gilt als erfolgreich bestanden, wenn
 
-- a) die Module des Studienganges erfüllt sind;
+- a) \* die Pflichtmodule des Studiengangs erfüllt sowie die Wahlmodule im vorgegebenen Umfang erfolgreich absolviert worden sind;
 - b) die Bachelorarbeit angenommen wurde;
-- c) \* die Bachelorprüfungen bestanden wurden.
+- c) \* die Bachelorprüfungen bestanden wurden;
 - d) \* …
+- e) \* die Vorgaben betreffend des Sprachkompetenzniveaus und des Fremdsprachenaufenthalts erfüllt worden sind.
 
 <sup>2</sup> Der Abschluss des Bachelorstudiums befähigt zur Aufnahme der Lehrtätigkeit im Bereich des absolvierten Studienganges.
 
@@ -490,7 +522,7 @@ verfügt:
 
 <sup>1</sup> Zu den Bachelorprüfungen wird zugelassen, wer \*
 
-- a) die bis zum Zeitpunkt der Anmeldung vorgeschriebenen Module im Rahmen der Ausbildung erfolgreich absolviert hat;
+- a) \* die bis zum Zeitpunkt der Anmeldung vorgeschriebenen Module erfolgreich absolviert hat;
 - b) zur Prüfung angemeldet ist;
 - c) die Prüfungsgebühr entrichtet hat.
 
@@ -522,23 +554,28 @@ verfügt:
 
 ###### § 48 Wiederholung
 
-<sup>1</sup> Eine nicht bestandene Bachelorprüfung kann innerhalb eines Jahres am nächsten ordentlichen Prüfungstermin einmal wiederholt werden. Die Prüfungskommission kann die Wiederholung auf einzelne Elemente beschränken.
+<sup>1</sup> Eine nicht bestandene Bachelorprüfung kann innerhalb eines Jahres einmal wiederholt werden. Die Prüfungskommission kann die Wiederholung auf einzelne Elemente beschränken. \*
 
-<sup>1a</sup> Wird eine Bachelorprüfung mit der Note 3.5 nicht bestanden, kann die Wiederholung auf Antrag der Studentin oder des Studenten zu einem früheren Zeitpunkt erfolgen. Der Zeitpunkt wird durch die Leiterin oder den Leiter Ausbildung festgelegt. \*
+<sup>1a</sup> Die Leiterin oder der Leiter Ausbildung legt den Zeitpunkt für die Prüfungswiederholung fest. \*
 
 <sup>2</sup> Die Studentin oder der Student wird vom Studium ausgeschlossen, wenn sie oder er die Wiederholungsprüfung nicht besteht.
 
-###### § 49 Diplom und Titel
+## 6.6. Abschlussdokumente \*
 
-<sup>1</sup> Das Diplom bestätigt das Bestehen des Bachelorstudiums in einem Studiengang der Pädagogischen Hochschule Zug und die damit verbundene Erteilung der Lehrbefähigung. Die Urkunde wird von der Pädagogischen Hochschule Zug ausgestellt und von der Präsidentin oder dem Präsidenten des Hochschulrates, der Rektorin oder dem Rektor sowie der Leiterin oder dem Leiter Ausbildung unterzeichnet.
+###### § 49 Diplome und Titel \*
 
-<sup>2</sup> Der mit dem Diplom verliehene Titel richtet sich nach Art. 10 Abs. 1 Bst. c des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe[^4]. \*
+<sup>1</sup> Das Lehrdiplom bestätigt die Lehrberechtigung für die entsprechende Zielstufe. Es wird von der Pädagogischen Hochschule Zug ausgestellt und von der Präsidentin oder dem Präsidenten des Hochschulrates, der Rektorin oder dem Rektor sowie der Leiterin oder dem Leiter Ausbildung unterzeichnet. \*
+
+<sup>1a</sup> Das Bachelordiplom bestätigt den Abschluss mit einem Bachelor of Arts. Es wird von der Rektorin oder dem Rektor und von der Leiterin oder dem Leiter Ausbildung unterzeichnet. \*
+
+<sup>2</sup> Die verliehenen Titel richten sich nach Art. 10 Abs. 1 Bst. c des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe[^6]. \*
 
 <sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
 
 - a) \* ein Diplomzeugnis, welches die Prüfungsbewertung der Bachelorprüfungen, das Thema und die Bewertung der Bachelorarbeit enthält;
-- b) ein Diplomzusatz, welcher den absolvierten Studiengang näher beschreibt und mit Bezug auf die Lern- und Leistungsdokumentation eine Fremd- und Selbstevaluation im Hinblick auf die Ausbildungsziele enthält;
-- c) eine Bescheinigung über das absolvierte Profilstudium.
+- b) \* ein Diplomzusatz, welcher den absolvierten Studiengang näher beschreibt (Diploma Supplement);
+- c) \* eine Bescheinigung über die absolvierten Vertiefungs- und Wahlmodule;
+- d) \* eine Lern- und Leistungsdokumentation (Transcript of Records).
 
 # 7. Disziplinarordnung
 
@@ -584,6 +621,8 @@ verfügt:
 <sup>1</sup> Studierende, die ihr Studium vor Inkrafttreten dieses Reglements an der Pädagogischen Hochschule Zentralschweiz Teilschule Zug aufgenommen haben, können das Studium an der Pädagogischen Hochschule Zug nach bisherigem Recht weiterführen und beenden.
 
 <sup>2</sup> … \*
+
+<sup>3</sup> Diplome, die sich auf Studienleistungen aus aufgehobenen Studiengängen beziehen, können bis maximal fünf Jahre nach Ersatz des entsprechenden Reglements ausgestellt werden. Über allfällige Ausnahmen entscheidet die Rektorin oder der Rektor. \*
 
 ###### § 54 Inkrafttreten
 
@@ -669,12 +708,97 @@ GS 2013/026
 | 23.02.2015 | 17.10.2015 | § 48 Abs. 1a | eingefügt | GS 2015/053 |
 | 23.02.2015 | 17.10.2015 | § 49 Abs. 3, a) | geändert | GS 2015/053 |
 | 23.02.2015 | 17.10.2015 | § 53 Abs. 2 | aufgehoben | GS 2015/053 |
+| 18.08.2016 | 01.08.2016 | § 2 Abs. 1 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 2 Abs. 4 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 3 Abs. 1 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 3 Abs. 2 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 10 Abs. 1 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 12 Abs. 1, b) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 12 Abs. 1, b1) | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 12 Abs. 1, d) | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 12 Abs. 1, e) | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 13 Abs. 2 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 13 Abs. 3 | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 14 Abs. 1 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 17 Abs. 2 | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 23 Abs. 2 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 23 Abs. 2, a) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 23 Abs. 2, b) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 23 Abs. 2, c) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 23 Abs. 2, d) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 23 Abs. 2, e) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 23 Abs. 2, f) | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 23 Abs. 2a | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 24 Abs. 1 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 24 Abs. 1, a) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 24 Abs. 1, b) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 24 Abs. 1, c) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 24 Abs. 1, d) | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 24 Abs. 2 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 24 Abs. 2, a) | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 24 Abs. 2, b) | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 24 Abs. 2a | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 24 Abs. 3 | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 24 Abs. 4 | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 25a | Titel geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 25a Abs. 2 | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 25b | Titel geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 25b Abs. 1 | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 25c Abs. 5 | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 26 Abs. 1, a) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 26 Abs. 1, b) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 26 Abs. 2 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 26 Abs. 2, a) | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 26 Abs. 2, b) | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 26 Abs. 2a | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 26 Abs. 3 | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 26 Abs. 4 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 26 Abs. 5 | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 27 Abs. 2 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 27 Abs. 2, b) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | Titel 6. | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | Titel 6.1a. | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 28a | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 28b | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | Titel 6.1b. | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 28c | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 28d | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 29 Abs. 1 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 29 Abs. 2 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 33 Abs. 3 | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 34 Abs. 2 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 34 Abs. 2a | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 34 Abs. 3 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 35 Abs. 1 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | Titel 6.3. | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 36 | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 37 | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 38 | aufgehoben | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 39 Abs. 1, a) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 39 Abs. 1, c) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 39 Abs. 1, e) | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 43 Abs. 1, a) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 48 Abs. 1 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 48 Abs. 1a | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | Titel 6.6. | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 49 | Titel geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 49 Abs. 1 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 49 Abs. 1a | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 49 Abs. 2 | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 49 Abs. 3, b) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 49 Abs. 3, c) | geändert | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 49 Abs. 3, d) | eingefügt | GS 2016/032 |
+| 18.08.2016 | 01.08.2016 | § 53 Abs. 3 | eingefügt | GS 2016/032 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.06.2013 | 01.08.2013 | Erstfassung | GS 2013/026 |
+| § 2 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 2 Abs. 4 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 3 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 3 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 5 Abs. 1, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 5 Abs. 1, b) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 9 | 23.02.2015 | 17.10.2015 | Titel geändert | GS 2015/053 |
@@ -682,6 +806,7 @@ GS 2013/026
 | § 9 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 9 Abs. 3 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 10 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 10 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 10 Abs. 3 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 11 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 11 Abs. 1, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
@@ -691,11 +816,19 @@ GS 2013/026
 | § 11 Abs. 1, e) | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
 | § 11 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 11 Abs. 3 | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 12 Abs. 1, b) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 12 Abs. 1, b1) | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 12 Abs. 1, d) | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
+| § 12 Abs. 1, e) | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
 | § 12 Abs. 1, ea) | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
 | § 12 Abs. 1, f) | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | § 12 Abs. 1, g) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 13 Abs. 1, c) | 25.06.2014 | 15.11.2014 | geändert | GS 2014/060 |
 | § 13 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 13 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 13 Abs. 3 | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
+| § 14 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 17 Abs. 2 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | Titel 4.2.1. | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | § 19 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | Titel 4.2.1a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
@@ -704,37 +837,94 @@ GS 2013/026
 | § 21 Abs. 4 | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | Titel 4.2.2. | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | Titel 4.2.3. | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
+| § 23 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 23 Abs. 2, a) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 23 Abs. 2, b) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 23 Abs. 2, c) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 23 Abs. 2, d) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 23 Abs. 2, e) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 23 Abs. 2, f) | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 23 Abs. 2a | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 24 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 24 Abs. 1, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 24 Abs. 1, a) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 24 Abs. 1, b) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 24 Abs. 1, c) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 24 Abs. 1, d) | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 24 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 24 Abs. 2, a) | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 24 Abs. 2, b) | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 24 Abs. 2a | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 24 Abs. 3 | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
+| § 24 Abs. 4 | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
 | Titel 4.2.4. | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | § 25 | 23.02.2015 | 17.10.2015 | Titel geändert | GS 2015/053 |
 | Titel 4.2.2a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
 | § 25a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 25a | 18.08.2016 | 01.08.2016 | Titel geändert | GS 2016/032 |
+| § 25a Abs. 2 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 25b | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 25b | 18.08.2016 | 01.08.2016 | Titel geändert | GS 2016/032 |
+| § 25b Abs. 1 | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
 | § 25c | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 25c Abs. 5 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 25d | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
 | § 26 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 26 Abs. 1, a) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 26 Abs. 1, b) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 26 Abs. 1, b) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 26 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 26 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 26 Abs. 2, a) | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
+| § 26 Abs. 2, b) | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
+| § 26 Abs. 2a | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 26 Abs. 3 | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
+| § 26 Abs. 4 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 26 Abs. 5 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 27 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 27 Abs. 2, b) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| Titel 6. | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 28 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| Titel 6.1a. | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 28a | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 28b | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| Titel 6.1b. | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 28c | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 28d | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 29 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 29 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 30 Abs. 4 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 32 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 33 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 33 Abs. 3 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 34 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 34 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 34 Abs. 2a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 34 Abs. 2a | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
+| § 34 Abs. 3 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 35 | 23.02.2015 | 17.10.2015 | Titel geändert | GS 2015/053 |
 | § 35 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 35 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 35 Abs. 2 | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| Titel 6.3. | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 36 | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
 | § 36 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 37 | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
 | § 37 Abs. 1, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 37 Abs. 2 | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 38 | 18.08.2016 | 01.08.2016 | aufgehoben | GS 2016/032 |
 | § 38 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 38 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 39 Abs. 1, a) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 39 Abs. 1, c) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 39 Abs. 1, c) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 39 Abs. 1, d) | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
+| § 39 Abs. 1, e) | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 42 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 42 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | Titel 6.5. | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 43 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 43 Abs. 1, a) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 44 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 44 Abs. 2 | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 | § 44 Abs. 3 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
@@ -744,12 +934,25 @@ GS 2013/026
 | § 46 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 46 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 47 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 48 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 48 Abs. 1a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 48 Abs. 1a | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| Titel 6.6. | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
+| § 49 | 18.08.2016 | 01.08.2016 | Titel geändert | GS 2016/032 |
+| § 49 Abs. 1 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 49 Abs. 1a | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 49 Abs. 2 | 25.06.2014 | 15.11.2014 | geändert | GS 2014/060 |
+| § 49 Abs. 2 | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
 | § 49 Abs. 3, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 49 Abs. 3, b) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 49 Abs. 3, c) | 18.08.2016 | 01.08.2016 | geändert | GS 2016/032 |
+| § 49 Abs. 3, d) | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 | § 53 Abs. 2 | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
+| § 53 Abs. 3 | 18.08.2016 | 01.08.2016 | eingefügt | GS 2016/032 |
 
 [^1]: BGS 414.41
 [^2]: Rechtssammlung EDK 4.2.1.3.
-[^3]: Rechtssammlung EDK 4.2.2.3. Art. 5 Abs. 2 Bst. c
-[^4]: BGS 411.214
+[^3]: Rechtssammlung EDK 4.2.2.3.1., Ziff. 2
+[^4]: Rechtssammlung EDK 4.2.2.3. Art. 5 Abs. 2 Bst. c
+[^5]: Richtlinien für die Anrechnung bereits erbrachter formaler Bildungsleistungen im Rahmen der Anerkennung von Hochschuldiplomen für die Vorschul- und Primarstufe, für die Sekundarstufe I sowie für Logopädie und Psychomotoriktherapie vom 18.3.14
+[^6]: BGS 411.214
