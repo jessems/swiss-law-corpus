@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20160701-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulla tariffa delle dogane
 632.10
 
 (LTD)
-del 9 ottobre 1986 (Stato 1° luglio 2016)
+del 9 ottobre 1986 (Stato 1° agosto 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 101 e 133 della Costituzione federale1,2
@@ -27,24 +27,23 @@ Art. 1
 
 Obbligo doganale generale
 
-1 Tutte le merci importate o esportate attraverso la linea doganale svizzera devono
+1 Tutte le merci introdotte nel territorio doganale o asportate da esso devono essere
 
-essere sdoganate conformemente alla tariffa generale degli allegati 1 e 2.4
+imposte conformemente alla tariffa generale degli allegati 1 e 2.4
 2 Sono salve le deroghe previste in trattati, in disposizioni speciali di leggi o in ordi-
 
 nanze emanate dal Consiglio federale in virtù della presente legge.
-Art. 2
+Art. 25
 
 Computo dei dazi
 
-1 Le merci sono sdoganate secondo il peso lordo, se non è prescritta un’altra moda-
+1 Se non è prescritta un’altra modalità di misura per la loro imposizione, le merci
 
-lità di misura per il loro sdoganamento.
-2 Il
+sono imposte secondo il peso lordo.
+2 Il Consiglio federale emana prescrizioni intese ad assicurare l’imposizione secondo
 
-Consiglio federale emana prescrizioni intese ad assicurare lo sdoganamento
-secondo il peso lordo e a impedire gli abusi e le parzialità che possano risultare da
-questa modalità di computo dei dazi.
+il peso lordo e a impedire gli abusi e le parzialità che possano risultare da questa
+modalità di computo dei dazi.
 3 Il peso determinante i dazi è arrotondato ai 100 grammi seguenti, quando l’aliquota
 
 è stabilita per 100 chilogrammi.
@@ -56,18 +55,20 @@ Tariffa generale
 
 Il Consiglio federale può, di sua iniziativa, aumentare singole aliquote della tariffa
 generale quando sia indispensabile ai fini perseguiti con l’aumento.
-
 RU 1987 1871
 1
 RS 101
 2
-Nuovo testo giusta il n. I della LF del 18 dic. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1401; FF 2015 4687 5061).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2429; FF 2015 2395).
 3
 FF 1985 III 327
 4
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 1826; FF 1994 IV 923).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2429; FF 2015 2395).
+5
+Nuovo testo giusta il n. 1 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2429; FF 2015 2395).
 
 1
 
@@ -82,7 +83,7 @@ Tariffa d’uso
 
 care provvisoriamente accordi relativi a dazi e mettere temporaneamente in vigore le
 aliquote di dazio che ne conseguono. Parimenti esso può mettere provvisoriamente
-in vigore le aliquote di dazio conseguenti da accordi ch’esso può applicare provvisoriamente in virtù dell’articolo 2 della legge federale del 25 giugno 19825 sulle misure economiche esterne.
+in vigore le aliquote di dazio conseguenti da accordi ch’esso può applicare provvisoriamente in virtù dell’articolo 2 della legge federale del 25 giugno 19826 sulle misure economiche esterne.
 2 Il Consiglio federale può ridurre le aliquote di dazio che risultino troppo elevate
 
 rispetto a quelle diminuite da trattati internazionali.
@@ -98,7 +99,7 @@ b.
 ordinare di non riscuotere temporaneamente, totalmente o in parte, i dazi che
 gravano determinate merci;
 
-c.6 determinare i contingenti doganali.7
+c.7 determinare i contingenti doganali.8
 Art. 5
 
 Tariffa d’esportazione
@@ -125,9 +126,9 @@ Stato di necessità
 In circostanze straordinarie, segnatamente nel caso di cataclismi, di carestia o di rincaro delle derrate alimentari e delle merci indispensabili, il Consiglio federale può
 accordare agevolazioni doganali temporanee o, eccezionalmente, anche la franchigia
 doganale.
-5
 6
 7
+8
 
 2
 
@@ -152,33 +153,33 @@ condizioni lo esigano, mutare le relative aliquote, gravare di diritti doganali 
 esenti e prendere qualunque altra misura opportuna.
 
 Sezione 4:
-Statistica del commercio esterno8
-Art. 89
+Statistica del commercio esterno9
+Art. 810
 Sull’importazione, l’esportazione e il transito delle merci attraverso la linea doganale svizzera è allestita una statistica (statistica del commercio esterno).
 
 Sezione 5:
 Modifiche della tariffa generale delle dogane decise dal Consiglio
-federale sulla base di convenzioni internazionali10
-Art. 911
+federale sulla base di convenzioni internazionali11
+Art. 912
 
-Modifiche nell’ambito del Sistema armonizzato12
+Modifiche nell’ambito del Sistema armonizzato13
 
 1 Il Consiglio federale è autorizzato a accettare gli emendamenti raccomandati dal
 
 Consiglio di cooperazione doganale in virtù dell’articolo 16 della Convenzione
-internazionale del 14 giugno 198313 sul sistema armonizzato di designazione e di
+internazionale del 14 giugno 198314 sul sistema armonizzato di designazione e di
 codificazione delle merci e ad adattare la tariffa generale.
 2 Esso può, giusta l’articolo 3 capoverso 1 lettera c di questa Convenzione, designare
 
 delle linee tariffarie della tariffa generale quali linee statistiche nella tariffa d’uso,
 sempre che ciò non implichi una modificazione dell’aggravio daziario.
 
-8
 9
 10
 11
 12
 13
+14
 
 Originaria Sez. 5. Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal
 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
@@ -197,14 +198,14 @@ RS 0.632.11
 
 Tariffe doganali
 
-Art. 9a14
+Art. 9a15
 
 Modifiche convenute nell’ambito dell’OMC
 
 Il Consiglio federale è abilitato a modificare temporaneamente la tariffa generale
-delle dogane quando una modifica della lista LIX-Svizzera-Liechtenstein15 si applica provvisoriamente.
+delle dogane quando una modifica della lista LIX-Svizzera-Liechtenstein16 si applica provvisoriamente.
 
-Sezione 6:16
+Sezione 6:17
 Applicazione di accordi internazionali nel settore agricolo
 Art. 10
 
@@ -221,19 +222,19 @@ fissare le aliquote di dazio.
 
 può delegare la competenza di cui al capoverso 1 al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) o all’Ufficio federale dell’agricoltura. Può delegare tale competenza all’Ufficio federale dell’agricoltura soltanto se
 a quest’ultimo accorda un margine di manovra limitato per determinare le aliquote di
-dazio.17
+dazio.18
 4 Fatto salvo l’articolo 13 capoverso 1 lettere c e d della presente legge, negli artico-
 
-li 20–22 della legge del 20 aprile 199818 sull’agricoltura sono disciplinati i seguenti
+li 20–22 della legge del 20 aprile 199819 sull’agricoltura sono disciplinati i seguenti
 principi e competenze:
 
-14
 15
-
 16
+
 17
 18
 19
+20
 
 4
 
@@ -249,7 +250,7 @@ elencati nell’allegato 2;
 c.
 
 la determinazione, la modifica e la ripartizione di contingenti doganali per
-prodotti agricoli conformemente all’articolo 4 capoverso 3 lettera c.19
+prodotti agricoli conformemente all’articolo 4 capoverso 3 lettera c.20
 
 Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236;
 FF 1997 II 1).
@@ -278,46 +279,46 @@ al settore agricolo, il Consiglio federale può aumentare temporaneamente le ali
 della tariffa generale concernenti i prodotti agricoli.
 2 In casi urgenti, la decisione è presa dal Dipartimento federale dell’economia, della
 
-formazione e della ricerca (DEFR)20.
+formazione e della ricerca (DEFR)21.
 3 Il DEFR può istituire una commissione consultiva incaricata di applicare le clauso-
 
 le di salvaguardia in materia di prezzi e quantitativi.
 
-Sezione 7:21
+Sezione 7:22
 Rapporto, approvazione e modificazione della tariffa delle dogane
-Art. 1222
+Art. 1223
 
 Modificazione della tariffa generale
 
 1 Se il Consiglio federale aumenta singole aliquote della tariffa generale conforme-
 
 mente all’articolo 3, esso propone contemporaneamente la relativa modificazione
-della legge.23
+della legge.24
 2 Le relative ordinanze sono valevoli non oltre l’entrata in vigore della modifica-
 
 zione di legge che le sostituisce oppure sino al momento in cui la modificazione
 proposta fosse respinta dall’Assemblea federale o dal popolo.
-Art. 1324
+Art. 1325
 
 Applicazione temporanea di accordi e altri provvedimenti
 
-1 Il Consiglio federale riferisce annualmente all’Assemblea federale, se:25
+1 Il Consiglio federale riferisce annualmente all’Assemblea federale, se:26
 
 a.
 
 applica accordi a titolo provvisorio (art. 4 cpv. 1);
 
-b.26 sono adottati provvedimenti in base agli articoli 4–7 e 9a o in base alla sezione 6;
-
-20
+b.27 sono adottati provvedimenti in base agli articoli 4–7 e 9a o in base alla sezione 6;
 
 21
+
 22
 23
 24
 25
-
 26
+
+27
 
 c.
 
@@ -353,7 +354,7 @@ Tariffe doganali
 completamento o alla modificazione dei provvedimenti, sempre che non siano già
 stati abrogati.
 
-Sezione 8:27 Disposizioni finali
+Sezione 8:28 Disposizioni finali
 Art. 14
 Il Consiglio federale istituisce una commissione peritale doganale quale organo
 consultivo.
@@ -373,7 +374,7 @@ Modificazione e abrogazione del diritto federale vigente
 1 Il Consiglio federale adatta alla tariffa generale della presente legge le disposizioni
 
 della legislazione federale che recano voci tariffali e le mette in vigore simultaneamente alla presente legge.
-2 La legge federale del 19 giugno 195928 su la tariffa delle dogane svizzere è abro-
+2 La legge federale del 19 giugno 195929 su la tariffa delle dogane svizzere è abro-
 
 gata.
 Art. 17
@@ -383,16 +384,16 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198829
+Data dell’entrata in vigore: 1° gennaio 198830
 
-Disposizione finale30
+Disposizione finale31
 Il Consiglio federale è autorizzato ad adeguare la tariffa generale in seguito alla soppressione della denaturazione dei cereali panificabili nell’ambito dell’abrogazione
 della legge sui cereali.
 
-27
 28
 29
 30
+31
 
 6
 
@@ -407,9 +408,9 @@ Tariffa delle dogane. L
 632.10
 Allegati 1 e 2
 
-Tariffa Doganale31
+Tariffa Doganale32
 
-31
+32
 
 Conformemente all’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali
 (RS 170.512), la tariffa generale non è pubblicata nella RU. I testi delle mod. possono
