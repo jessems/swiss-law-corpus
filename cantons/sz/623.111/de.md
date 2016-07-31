@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "623.111"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/82798/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/82800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16775"
 format: "pdf"
 ---
@@ -20,6 +20,7 @@ Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 25 Abs. 2 des Mittelschulgesetzes vom 20. Mai 2009 (MSG), 2
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -70,7 +71,7 @@ erlässt nähere Weisungen und übt die Aufsicht aus.
 
 1
 
-SRSZ 1.2.2016
+SRSZ 1.2.2017
 
 1
 
@@ -95,15 +96,14 @@ Erziehungsrats durch eine anerkannte Fachstelle durchgeführt.
 Die Kosten für externe Evaluationen trägt der Kanton.
 
 III. Schulgelder, Gebühren
-§8
+§83
 
 Schulgeld und Kursgebühren
 
-1
 Das Schulgeld für den Regelunterricht an den kantonalen Mittelschulen beträgt
 für
-a) Schülerinnen und Schüler mit Wohnsitz im Kanton Schwyz Fr. 500.-- pro
-Schuljahr
+a) Schülerinnen und Schüler mit Wohnsitz im Kanton Schwyz Fr. 700.-- pro
+Schuljahr,
 b) Schülerinnen und Schüler mit ausserkantonalem Wohnsitz Fr. 3 500.-- pro
 Schuljahr.
 2
@@ -119,8 +119,9 @@ b) Freifächer (eine bis drei Lektionen)
 Fr. 50.-- bis Fr. 200.--,
 c) Spezialunterrichtsangebote
 je nach Aufwand.
+1
 
-§93
+§94
 
 Prüfungsgebühren
 
@@ -157,28 +158,32 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Beschlusses wird der Regierungsratsbeschluss über
 den Vollzug der Gesetzgebung über die Mittelschulen (Mittelschulstatut) vom
-1. Oktober 1973 4 aufgehoben.
+1. Oktober 1973 5 aufgehoben.
 § 12
 
 Veröffentlichung, Inkrafttreten
 
-Dieser Beschluss tritt rückwirkend auf den 1. August 2009 in Kraft. 5
+Dieser Beschluss tritt rückwirkend auf den 1. August 2009 in Kraft. 6
 Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
 
 1
 
-GS 22-73 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 9. Dezember 2015 (FHV, GS 24-60h).
+GS 22-73 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 9. Dezember 2015 (FHV, GS 24-60h) und vom 18. Mai 2016 (GS 24-68).
 2
 SRSZ 623.110.
 3
-Abs. 2 in der Fassung vom 9. Dezember 2015.
+Abs. 1 Bst. a in der Fassung vom 18. Mai 2016.
 4
-GS 16-339.
+Abs. 2 in der Fassung vom 9. Dezember 2015.
 5
-Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
+GS 16-339.
+6
+Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 9. Dezember
+2015 am 1. Januar 2016 (Abl 2015 2849) und vom 18. Mai 2016 am 1. August 2016 (Abl
+2016 1202) in Kraft getreten.
 
-SRSZ 1.2.2016
+SRSZ 1.2.2017
 
 3
