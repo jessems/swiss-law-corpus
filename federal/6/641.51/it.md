@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045"
 title: "Legge federale del 21 giugno 1996 sull'imposizione degli autoveicoli (LIAut)"
 short: "LIAut"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20070101-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sull’imposizione degli autoveicoli
 641.51
 
 (LIAut)
-del 21 giugno 1996 (Stato 13 giugno 2006)
+del 21 giugno 1996 (Stato 1° agosto 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 41ter capoversi 1 e 4 lettera c della Costituzione federale1;
-visto il messaggio del Consiglio federale del 25 ottobre 19952,
+visto l’articolo 131 capoverso 1 lettera d della Costituzione federale1;2
+visto il messaggio del Consiglio federale del 25 ottobre 19953,
 decreta:
 
 Sezione 1: Disposizioni generali
@@ -40,7 +40,7 @@ legge s’intendono:
 a.
 
 gli autoveicoli per il trasporto di 10 persone o più, conducente compreso, di
-peso unitario non eccedente 1600 kg (voci di tariffa3 8702.1010 e
+peso unitario non eccedente 1600 kg (voci di tariffa4 8702.1010 e
 8702.9010);
 
 b.
@@ -56,20 +56,16 @@ gli autoveicoli per il trasporto di merci, di peso unitario non eccedente
 2 Non sono reputati autoveicoli a tenore della presente legge i telai cabinati destinati
 
 agli autoveicoli citati nel capoverso 1.
-Art. 3
-
-Autorità fiscale
-
-L’autorità fiscale è l’Amministrazione federale delle dogane. Essa esegue tutti i
-provvedimenti previsti dalla presente legge e impartisce tutte le istruzioni necessarie
-a tal riguardo la cui emanazione non è espressamente riservata a un’altra autorità.
 
 RU 1996 3045
 1
-[CS 1 3; RU 1982 138, 1994 262 267]
+RS 101
 2
-FF 1995 IV 1543
+Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago.
+2016 (RU 2016 2429; FF 2015 2395).
 3
+FF 1995 IV 1543
+4
 RS 632.10, All.
 
 1
@@ -78,6 +74,13 @@ RS 632.10, All.
 
 Imposte
 
+Art. 3
+
+Autorità fiscale
+
+L’autorità fiscale è l’Amministrazione federale delle dogane. Essa esegue tutti i
+provvedimenti previsti dalla presente legge e impartisce tutte le istruzioni necessarie
+a tal riguardo la cui emanazione non è espressamente riservata a un’altra autorità.
 Art. 4
 
 Controlli da parte dell’autorità fiscale
@@ -139,7 +142,7 @@ tasse. Le rispettive aliquote sono fissate dal Consiglio federale.
 
 2
 
-Imposizione degli autoveicolo – LF
+Imposizione degli autoveicolo. LF
 
 641.51
 
@@ -150,11 +153,7 @@ Persone soggette all’imposta
 
 1 Sono soggetti all’imposta:
 
-a.
-
-per gli autoveicoli importati: le persone soggette all’obbligo di pagare il
-dazio;
-
+a.5 per gli autoveicoli importati: i debitori doganali;
 b.
 
 per gli autoveicoli fabbricati in Svizzera: i fabbricanti.
@@ -187,14 +186,17 @@ la persona giuridica che assume, con attivi e passivi, il patrimonio o l’azien
 
 loro quota ereditaria e i soci con responsabilità personale nei limiti della loro responsabilità.
 4 Trattandosi di più successori fiscali, ciascuno di essi può esercitare autonomamente
-
 i diritti risultanti dalla presente legge.
+
 Art. 11
 
 Responsabilità solidale
 
 Rispondono solidalmente con la persona soggetta all’imposta o con il successore
 fiscale:
+
+5
+
 a.
 
 in caso di scioglimento di una persona giuridica o di una società senza personalità giuridica: le persone incaricate della liquidazione, anche nella procedura di fallimento o di concordato, sino a concorrenza del prodotto della
@@ -205,6 +207,9 @@ b.
 in caso di scioglimento di una persona giuridica che ha trasferito la sua sede
 all’estero senza procedere a una liquidazione: gli organi, personalmente, sino
 a concorrenza dell’importo patrimoniale netto della persona giuridica.
+
+Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago.
+2016 (RU 2016 2429; FF 2015 2395).
 
 3
 
@@ -222,27 +227,21 @@ a.
 
 l’importazione di autoveicoli ammessi in franchigia di dazio in base a circostanze particolari;
 
-b.
-
-l’importazione di autoveicoli per i quali l’obbligo di pagare il dazio è stato
-soppresso a determinate condizioni;
-
+b.6 l’importazione di autoveicoli per i quali l’obbligo di pagare i tributi doganali
+è stato soppresso a determinate condizioni;
 c.
 
-la fornitura diretta a destinazione dell’estero di autoveicoli fabbricati in Svizzera o di autoveicoli che sarebbero ammessi all’importazione in franchigia di
-dazio a tenore della lettera a;
+la fornitura diretta a destinazione dell’estero di autoveicoli fabbricati in
+Svizzera o di autoveicoli che sarebbero ammessi all’importazione in franchigia di dazio a tenore della lettera a;
 
 d.
 
 l’importazione e la fornitura di autoveicoli in franchigia di dazio in base ad
 accordi internazionali;
 
-e.
-
-l’importazione e la fornitura di autoveicoli che soggiacciono alla tassa sul
-traffico pesante in conformità dell’articolo 21 delle disposizioni transitorie
-della Costituzione federale.
-
+e.7 l’importazione e la fornitura di autoveicoli che soggiacciono alla tassa sul
+traffico pesante in conformità della legge del 19 dicembre 19978 sul traffico
+pesante.
 2 Il Consiglio federale può decidere un’esenzione totale o parziale degli autoveicoli
 
 elettrici.
@@ -268,10 +267,19 @@ l’importo dell’imposta. È fatto salvo l’esito di un controllo ufficiale.
 può concludere con singoli contribuenti accordi circa la determinazione dell’imposta
 da riscuotere e la procedura d’imposizione. Tali accordi sono ammessi soltanto se
 non provocano una diminuzione dei tributi.
+6
+7
+8
 
 4
 
-Imposizione degli autoveicolo – LF
+Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago.
+2016 (RU 2016 2429; FF 2015 2395).
+Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago.
+2016 (RU 2016 2429; FF 2015 2395).
+RS 641.81
+
+Imposizione degli autoveicolo. LF
 
 Art. 15
 
@@ -319,7 +327,7 @@ se il credito fiscale appare compromesso per altri motivi.
 2 La decisione concernente la prestazione di garanzie è immediatamente esecutoria.
 
 Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge
-federale dell’11 aprile 18894 sull’esecuzione e sul fallimento; l’opposizione al
+federale dell’11 aprile 18899 sull’esecuzione e sul fallimento; l’opposizione al
 decreto di sequestro è esclusa.
 Art. 19
 
@@ -334,7 +342,7 @@ dalla notificazione della decisione.
 un’imposta è stata riscossa a torto, l’importo pagato in eccedenza viene restituito
 d’ufficio.
 
-4
+9
 
 RS 281.1
 
@@ -394,17 +402,29 @@ Oggetto dell’imposta
 
 1 L’importazione di autoveicoli sul territorio svizzero è assoggettata all’imposta.
 2 Il territorio svizzero comprende il territorio della Confederazione e le enclavi
-doganali estere.
 
+doganali estere.
 Art. 23
 
 Sorgere e esigibilità del credito fiscale
 
-1 Il credito fiscale sorge contemporaneamente all’obbligo di pagare il dazio.
+1 Il credito fiscale sorge contemporaneamente all’obbligazione doganale.10
 2 Il Consiglio federale regola la procedura applicabile all’importazione di autoveicoli
 
 nelle enclavi doganali svizzere.
+
+10
+
+6
+
+Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago.
+2016 (RU 2016 2429; FF 2015 2395).
+
+Imposizione degli autoveicolo. LF
+
 Art. 24
+
+641.51
 
 Base di calcolo
 
@@ -412,21 +432,14 @@ Base di calcolo
 
 a.
 
-6
-
 sulla controprestazione che, secondo l’articolo 30, l’importatore ha pagato o
 deve pagare allorquando l’autoveicolo è importato in esecuzione di un contratto di alienazione o di commissione;
 
-Imposizione degli autoveicolo – LF
-
 b.
 
-641.51
-
 sul valore normale in tutti gli altri casi; per valore normale s’intende tutto ciò
-che un importatore, allo stadio in cui avviene l’importazione, dovrebbe pagare ad un fornitore indipendente del Paese di provenienza degli autoveicoli al
-momento in cui sorge il credito fiscale e in condizioni di libera concorrenza,
-per ottenere lo stesso autoveicolo.
+che un importatore, allo stadio in cui avviene l’importazione, dovrebbe pagare ad un fornitore indipendente del Paese di provenienza degli autoveicoli
+al momento in cui sorge il credito fiscale e in condizioni di libera concorrenza, per ottenere lo stesso autoveicolo.
 
 2 Nella base di calcolo vanno inclusi, sempre che non lo siano già:
 
@@ -465,22 +478,21 @@ territorio svizzero.
 2 Per fabbricazione s’intende la costruzione di autoveicoli e il montaggio di parti
 
 importanti. Il Consiglio federale disciplina i dettagli.
-3 Il
+3 Il territorio svizzero comprende il territorio della Confederazione e le enclavi
 
-territorio svizzero comprende il territorio della Confederazione e le enclavi
 doganali estere.
-Art. 26
-
-Fornitura
-
-È reputata fornitura la prima cessione a terzi di un autoveicolo da parte del fabbricante.
 
 7
 
 641.51
-Art. 27
+Art. 26
 
 Imposte
+
+Fornitura
+
+È reputata fornitura la prima cessione a terzi di un autoveicolo da parte del fabbricante.
+Art. 27
 
 Uso proprio
 
@@ -546,16 +558,18 @@ zo che sarebbe fatturato a un terzo indipendente nel luogo e nel momento in cui
 sorge il credito fiscale.
 4 In caso di scambio di autoveicoli, il valore di ogni veicolo è considerato come
 
-controprestazione per l’altro veicolo; se una prestazione è fornita a titolo di pagamento di un debito, l’importo del debito così estinto è considerato come controprestazione.
-5 La controprestazione comprende inoltre i tributi di diritto pubblico, ad eccezione
-dell’imposta stessa dovuta sulla fornitura e dell’imposta sul valore aggiunto.
+controprestazione per l’altro veicolo; se una prestazione è fornita a titolo di paga-
 
 8
 
-Imposizione degli autoveicolo – LF
+Imposizione degli autoveicolo. LF
 
 641.51
 
+mento di un debito, l’importo del debito così estinto è considerato come controprestazione.
+5 La controprestazione comprende inoltre i tributi di diritto pubblico, ad eccezione
+
+dell’imposta stessa dovuta sulla fornitura e dell’imposta sul valore aggiunto.
 6 Non fanno parte della controprestazione gli importi che la persona soggetta all’im-
 
 posta riceve dai suoi acquirenti a titolo di rimborso delle spese sostenute in nome e
@@ -581,40 +595,29 @@ essere fatta opposizione entro 30 giorni. Ne sono escluse le decisioni concernen
 prestazione di garanzie.
 2 Le disposizioni relative alla procedura di ricorso amministrativo (art. 51 segg. della
 
-L del 20 dic. 19685 sulla procedura amministrativa) si applicano per analogia alla
+L del 20 dic. 196811 sulla procedura amministrativa) si applicano per analogia alla
 procedura d’opposizione.
 Art. 33
 
 Ricorso alle direzioni di circondario e alla Direzione generale
 delle dogane
 
-1 Le decisioni degli uffici doganali possono essere impugnate con ricorso, entro
+1 Le decisioni degli uffici doganali possono essere impugnate con ricorso alla dire-
 
-60 giorni, alla direzione di circondario.
+zione di circondario entro 60 giorni dall’allestimento della decisione d’imposizione.12
 2 Le decisioni di prima istanza delle direzioni di circondario possono essere impu-
 
-gnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.6
-Art. 347
-Art. 35
+gnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.13
 
-Ricorso contro le decisioni concernenti la prestazione di garanzie
-
-1...8
-2 Il ricorso contro le decisioni concernenti la prestazione di garanzie non ha effetto
-
-sospensivo.
-5
-6
-7
-8
+11
+12
+13
 
 RS 172.021
+Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago.
+2016 (RU 2016 2429; FF 2015 2395).
 Nuovo testo giusta il n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 9
 
@@ -622,10 +625,20 @@ con effetto dal 1° gen. 2007 (RS 173.32).
 
 Imposte
 
+Art. 3414
+Art. 35
+
+Ricorso contro le decisioni concernenti la prestazione di garanzie
+
+1...15
+2 Il ricorso contro le decisioni concernenti la prestazione di garanzie non ha effetto
+
+sospensivo.
+
 Sezione 8: Disposizioni penali
 Art. 36
 
-Messa in pericolo o sottrazione dell’imposta9
+Messa in pericolo o sottrazione dell’imposta16
 
 1 Chiunque, intenzionalmente o per negligenza, all’atto della fabbricazione in Sviz-
 
@@ -633,7 +646,7 @@ zera o dell’importazione, omettendo di denunciare i veicoli, dissimulandoli, f
 tutta o parte dell’imposta, ovvero procura o cerca di procurare altrimenti un profitto
 fiscale indebito a sé o a un terzo, è punito con la multa sino al quintuplo dell’imposta
 sottratta o compromessa o dell’indebito profitto. È fatta salva l’applicazione degli
-articoli 14–16 della legge federale del 22 marzo 197410 sul diritto penale amministrativo.
+articoli 14–16 della legge federale del 22 marzo 197417 sul diritto penale amministrativo.
 2 In caso di circostanze aggravanti, il massimo della multa comminata è aumentato
 
 della metà. Può inoltre essere inflitta la detenzione. Sono reputate circostanze aggravanti:
@@ -658,6 +671,26 @@ Art. 37
 Ricettazione fiscale
 
 Chiunque acquista, accetta in dono, in pegno o altrimenti in custodia, occulta, spaccia o aiuta a spacciare autoveicoli di cui sa o deve supporre che sono stati sottratti
+14
+15
+16
+
+17
+
+10
+
+Abrogato dal n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Abrogato dal n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
+RS 313.0
+
+Imposizione degli autoveicolo. LF
+
+641.51
+
 all’imposta alla quale sono assoggettati, è punito secondo la pena applicabile all’autore dell’infrazione.
 Art. 38
 
@@ -670,23 +703,7 @@ sino a 10 000 franchi.
 2 Nei casi poco gravi, segnatamente di fabbricazione in proprio di un solo autovei-
 
 colo, si può rinunciare a infliggere una multa.
-
-9
-
-10
-
-10
-
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-RS 313.0
-
-Imposizione degli autoveicolo – LF
-
 Art. 39
-
-641.51
 
 Inosservanza di prescrizioni d’ordine
 
@@ -701,7 +718,7 @@ Relazione con la legge federale sul diritto penale amministrativo
 
 1 Le infrazioni sono perseguite e giudicate conformemente alla legge federale del
 
-22 marzo 197411 sul diritto penale amministrativo.
+22 marzo 197418 sul diritto penale amministrativo.
 2 L’autorità competente per perseguire e giudicare è l’Amministrazione federale
 
 delle dogane.
@@ -714,45 +731,47 @@ Disposizione transitoria
 È pure assoggettato all’imposta il trasferimento successivo sul territorio della Confederazione o delle enclavi doganali estere di autoveicoli importati in franchigia di
 dazio nelle enclavi doganali svizzere prima dell’entrata in vigore della presente
 legge. Il Consiglio federale regola i dettagli.
+
+18
+
+RS 313.0
+
+11
+
+641.51
 Art. 42
+
+Imposte
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199712
+Data dell’entrata in vigore: 1° gennaio 199719
 
-11
+19
+
 12
 
-RS 313.0
-DCF del 20 nov. 1996 (RU 1996 3055).
+DCF del 20 nov. 1996.
 
-11
+Imposizione degli autoveicolo. LF
 
 641.51
-
-Imposte
-
 Allegato
 
 Modifica del diritto vigente
-1. L’allegato alla legge del 9 ottobre 198613 sulla tariffa delle dogane
-è modificato come segue:
-...
+...20
 
-2. La legge federale del 19 dicembre 195814 sulla circolazione stradale
-è modificata come segue:
-Art. 11 cpv. 2
-...
-Art. 104 cpv. 2
-...
+20
+
+Le mod. possono essere consultate alla RU 1996 3045.
 
 13
+
+641.51
+
 14
 
-12
-
-RS 632.10, All., non pubblicato nella RU.
-RS 741.01. Le modifiche qui appresso sono state inserite nella L menzionata.
+Imposte

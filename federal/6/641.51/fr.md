@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045"
 title: "Loi fédérale du 21 juin 1996 sur l'imposition des véhicules automobiles (Limpauto)"
 short: "Limpauto"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20070101-fr-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20160801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur l’imposition des véhicules automobiles
 641.51
 
 (Limpauto)
-du 21 juin 1996 (Etat le 13 juin 2006)
+du 21 juin 1996 (Etat le 1er août 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 41ter, al. 1 et 4, let. c, de la constitution1,
-vu le message du Conseil fédéral du 25 octobre 19952,
+vu l’art. 131, al. 1, let. d, de la Constitution1,2
+vu le message du Conseil fédéral du 25 octobre 19953,
 arrête:
 
 Section 1
@@ -42,7 +42,7 @@ on entend:
 a.
 
 les véhicules automobiles pouvant transporter 10 personnes ou plus, chauffeur compris, d’un poids unitaire n’excédant pas 1600 kg (numéros
-8702.1010 et 8702.9010 du tarif des douanes3);
+8702.1010 et 8702.9010 du tarif des douanes4);
 
 b.
 
@@ -61,10 +61,13 @@ tinés aux véhicules automobiles visés à l’al. 1.
 
 RO 1996 3045
 1
-[RS 1 3; RO 1982 138, 1994 262 267]
+RS 101
 2
-FF 1995 IV 1629
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er août 2016 (RO 2016 2429; FF 2015 2657).
 3
+FF 1995 IV 1629
+4
 RS 632.10 annexe
 
 1
@@ -137,7 +140,7 @@ Conseil fédéral en fixe le taux.
 
 2
 
-Imposition des véhicules automobiles - LF
+Imposition des véhicules automobiles. LF
 
 Section 2
 
@@ -151,11 +154,7 @@ Personnes assujetties à l’impôt
 
 1 Sont assujettis à l’impôt:
 
-a.
-
-pour les véhicules automobiles importés: les personnes assujetties aux droits
-de douane;
-
+a.5 pour les véhicules automobiles importés: les débiteurs de la dette douanière;
 b.
 
 pour les véhicules automobiles fabriqués en Suisse: les constructeurs.
@@ -198,6 +197,9 @@ Responsabilité solidaire
 
 Répondent solidairement avec la personne assujettie à l’impôt ou avec le successeur
 fiscal:
+
+5
+
 a.
 
 pour l’impôt dû par une personne morale ou par une société sans personnalité juridique dissoutes: les personnes chargées de la liquidation, même en
@@ -209,6 +211,9 @@ b.
 pour l’impôt dû par une personne morale qui a transféré son siège à
 l’étranger sans procéder à la liquidation: les organes, par les personnes qui
 les composent, jusqu’à concurrence du montant de la fortune nette de la personne morale.
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er août 2016 (RO 2016 2429; FF 2015 2657).
 
 3
 
@@ -242,12 +247,9 @@ d.
 l’importation et la livraison de véhicules automobiles exonérés de l’impôt en
 vertu d’accords internationaux;
 
-e.
-
-l’importation et la livraison de véhicules automobiles soumis à la redevance
-sur le trafic des poids lourds en vertu de l’art. 21 des dispositions transitoires
-de la constitution fédérale.
-
+e.6 l’importation et la livraison de véhicules automobiles soumis à la redevance
+sur le trafic des poids lourds en vertu de la loi du 19 décembre 1997 relative
+à une redevance sur le trafic des poids lourds7.
 2 Le Conseil fédéral peut faire bénéficier les véhicules automobiles électriques d’une
 
 exonération totale ou partielle de l’impôt.
@@ -280,9 +282,16 @@ passer avec des personnes assujetties à l’impôt des accords sur la détermin
 l’impôt à prélever et sur la procédure de taxation. De tels accords ne sont admis que
 s’ils n’entraînent pas une diminution du produit des redevances.
 
+6
+7
+
 4
 
-Imposition des véhicules automobiles - LF
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er août 2016 (RO 2016 2429; FF 2015 2657).
+RS 641.81
+
+Imposition des véhicules automobiles. LF
 
 Art. 15
 
@@ -329,7 +338,7 @@ si la créance fiscale paraît compromise pour d’autres motifs.
 2 La décision de réquisition de sûretés est immédiatement exécutoire. Elle est répu-
 
 tée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889
-sur la poursuite pour dettes et la faillite4; l’opposition à l’ordonnance de séquestre
+sur la poursuite pour dettes et la faillite8; l’opposition à l’ordonnance de séquestre
 est exclue.
 Art. 19
 
@@ -343,7 +352,7 @@ notification de la décision.
 2 Si un contrôle officiel de la taxation révèle, dans un délai d’un an, qu’un impôt a
 été perçu à tort, l’autorité fiscale rembourse d’office le montant payé en trop.
 
-4
+8
 
 RS 281.1
 
@@ -411,14 +420,19 @@ Art. 23
 
 Naissance et exigibilité de la créance fiscale
 
-1 La créance fiscale naît en même temps que l’assujettissement aux droits de douane.
+1 La créance fiscale naît en même temps que la dette douanière.9
 2 Le Conseil fédéral règle la procédure applicable à l’importation de véhicules auto-
 
 mobiles dans les enclaves douanières suisses.
 
+9
+
 6
 
-Imposition des véhicules automobiles - LF
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er août 2016 (RO 2016 2429; FF 2015 2657).
+
+Imposition des véhicules automobiles. LF
 
 Art. 24
 
@@ -545,7 +559,8 @@ fiscale;
 
 c.
 
-de conserver durant dix ans les livres comptables afférents, ainsi que les pièces justificatives.
+de conserver durant dix ans les livres comptables afférents, ainsi que les
+pièces justificatives.
 
 Art. 30
 
@@ -565,7 +580,7 @@ indépendant à l’endroit et au moment où naît la créance fiscale.
 
 8
 
-Imposition des véhicules automobiles - LF
+Imposition des véhicules automobiles. LF
 
 641.51
 
@@ -604,27 +619,31 @@ peuvent faire l’objet d’une réclamation dans un délai de 30 jours. Font ex
 décisions de réquisition de sûretés.
 2 Les dispositions de la procédure de recours (art. 51 et s. de la LF du 20 déc. 1968
 
-sur la procédure administrative5) sont applicables par analogie à la procédure de
+sur la procédure administrative10) sont applicables par analogie à la procédure de
 réclamation.
 Art. 33
 
 Recours auprès des directions d’arrondissement et de la Direction
 générale des douanes
 
-1 Les décisions rendues par les bureaux de douane peuvent faire l’objet d’un recours,
+1 Les décisions rendues par les bureaux de douane peuvent faire l’objet d’un recours
 
-dans un délai de 60 jours, auprès de la direction d’arrondissement.
+auprès de la direction d’arrondissement dans un délai de 60 jours à compter de
+l’établissement de la décision de taxation.11
 2 Les décisions rendues en première instance par les directions d’arrondissement
 
 peuvent faire l’objet d’un recours, dans un délai de 30 jours, devant la Direction
-générale des douanes.6
+générale des douanes.12
 
-5
-6
+10
+11
+12
 
 RS 172.021
-Nouvelle teneur selon le ch. 54 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er août 2016 (RO 2016 2429; FF 2015 2657).
+Nouvelle teneur selon le ch. 54 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 9
 
@@ -632,19 +651,19 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Impôts
 
-Art. 347
+Art. 3413
 Art. 35
 
 Recours contre les décisions de réquisition de sûretés
 
-1 ...8
+1 …14
 2 Les recours contre des décisions de réquisition de sûretés n’ont pas d’effet suspen-
 
 sif.
 
 Section 8
 
-Dispositions pénales9
+Dispositions pénales15
 
 Art. 36
 
@@ -656,7 +675,7 @@ intentionnellement ou par négligence tout ou partie de l’impôt, l’aura mis
 sera procuré ou aura procuré à un tiers un avantage fiscal illicite ou aura mis en péril
 la taxation en omettant d’annoncer des automobiles, en les dissimulant, en les déclarant inexactement ou de toute autre manière, sera puni d’une amende pouvant aller
 jusqu’au quintuple de l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit
-pénal administratif10 est réservée.
+pénal administratif16 est réservée.
 2 En cas de circonstances aggravantes, le maximum de l’amende sera augmenté de
 
 moitié. En outre, une peine d’emprisonnement pourra être prononcée. Sont réputés
@@ -679,24 +698,24 @@ redevances que l’Administration des douanes est chargée de poursuivre, soit u
 infraction douanière, la peine applicable sera celle de l’infraction la plus grave; cette
 peine pourra être augmentée de manière appropriée.
 
-7
-8
-9
+13
+14
+15
+
+16
 
 10
 
-10
-
-Abrogé par le ch. 54 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Abrogé par le ch. 54 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. 54 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Abrogé par le ch. 54 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
+selon la clé de conversion de l’art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la
+LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 RS 313.0
 
-Imposition des véhicules automobiles - LF
+Imposition des véhicules automobiles. LF
 
 Art. 37
 
@@ -732,7 +751,7 @@ mise en péril de l’impôt ni celui d’une violation de l’obligation de ten
 et de faire rapport, sera puni de l’amende jusqu’à 5000 francs.
 Art. 40
 
-Relation avec la loi fédérale sur le droit pénal administratif11
+Relation avec la loi fédérale sur le droit pénal administratif17
 
 1 Les
 
@@ -753,7 +772,7 @@ Est également assujetti à l’impôt le transfert subséquent sur le territoir
 importés en franchise de droits de douane dans les enclaves douanières suisses avant
 l’entrée en vigueur de la présente loi. Le Conseil fédéral fixe les modalités d’application.
 
-11
+17
 
 RS 313.0
 
@@ -769,37 +788,25 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199712
+Date de l’entrée en vigueur: 1er janvier 199718
+
+18
 
 12
 
-12
+ACF du 20 nov. 1996.
 
-ACF du 20 nov. 1996 (RO 1996 3055)
+Imposition des véhicules automobiles. LF
 
 641.51
-
-Imposition des véhicules automobiles - LF
-
 Annexe
 
 Modification du droit en vigueur
-1. L’annexe à la loi du 9 octobre 1986 sur le tarif des douanes13
-est modifiée comme suit:
-...
+…19
 
-2. La loi fédérale du 19 décembre 1958 sur la circulation routière14
-est modifiée comme suit:
-Art. 11, al. 2
-...
-Art. 104, al. 2
-...
+19
 
-13
-14
-
-RS 632.10 annexe. Le tarif des douanes n’est pas publié au RO.
-RS 741.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi
+Les mod. peuvent être consultées au RO 1996 3045.
 
 13
 

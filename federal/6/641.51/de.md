@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045"
 title: "Automobilsteuergesetz vom 21. Juni 1996 (AStG)"
 short: "AStG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20070101-de-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20160801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Automobilsteuergesetz
 641.51
 
 (AStG)
-vom 21. Juni 1996 (Stand am 13. Juni 2006)
+vom 21. Juni 1996 (Stand am 1. August 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 41ter Absätze 1 und 4 Buchstabe c der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 25. Oktober 19952,
+gestützt auf Artikel 131 Absatz 1 Buchstabe d der Bundesverfassung1,2
+nach Einsicht in die Botschaft des Bundesrates vom 25. Oktober 19953,
 beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -40,7 +40,7 @@ a.
 
 Automobile zum Befördern von zehn Personen oder mehr, einschliesslich
 Fahrer, im Stückgewicht von nicht mehr als 1600 kg (Zolltarifnummern
-8702.1010 und 8702.90103);
+8702.1010 und 8702.90104);
 
 b.
 
@@ -63,13 +63,15 @@ Steuerbehörde
 
 Steuerbehörde ist die Eidgenössische Zollverwaltung. Sie vollzieht alle Massnahmen, die dieses Gesetz vorsieht, und erlässt alle dafür erforderlichen Weisungen,
 deren Erlass nicht ausdrücklich einer anderen Behörde vorbehalten ist.
-
 AS 1996 3045
 1
-[BS 1 3; AS 1982 138, 1994 262 267]
+SR 101
 2
-BBl 1995 IV 1689
+Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2429; BBl 2015 2883).
 3
+BBl 1995 IV 1689
+4
 SR 632.10 Anhang
 
 1
@@ -126,8 +128,7 @@ Art. 7
 
 Anwendbares Recht
 
-Für die Steuer gilt die Zollgesetzgebung, soweit dieses Gesetz nichts anderes
-bestimmt.
+Für die Steuer gilt die Zollgesetzgebung, soweit dieses Gesetz nichts anderes bestimmt.
 Art. 8
 
 Gebühren
@@ -148,10 +149,7 @@ Steuerpflichtige Personen
 
 1 Steuerpflichtig sind:
 
-a.
-
-für die eingeführten Automobile: die Zollzahlungspflichtigen;
-
+a.5 für die eingeführten Automobile: die Zollschuldnerinnen und Zollschuldner;
 b.
 
 für die im Inland hergestellten Automobile: die Hersteller und Herstellerinnen.
@@ -196,6 +194,9 @@ Mithaftung für die Steuer
 
 Mit der steuerpflichtigen Person beziehungsweise mit dem Steuernachfolger oder
 der Steuernachfolgerin haften solidarisch:
+
+5
+
 a.
 
 für die Steuer einer aufgelösten juristischen Person oder Gesellschaft ohne
@@ -206,6 +207,9 @@ b.
 
 für die Steuer einer juristischen Person, die ihren Sitz ohne Liquidation ins
 Ausland verlegt: die Organe persönlich bis zum Betrag des reinen Vermögens der juristischen Person.
+
+Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2429; BBl 2015 2883).
 
 3
 
@@ -223,11 +227,8 @@ a.
 die Einfuhr von Automobilen, die aufgrund besonderer Umstände zollfrei
 sind;
 
-b.
-
-die Einfuhr von Automobilen, für die unter bestimmten Bedingungen die
-Pflicht zur Bezahlung des Zollbetrages aufgehoben wird;
-
+b.6 die Einfuhr von Automobilen, für die unter bestimmten Voraussetzungen die
+Pflicht zur Bezahlung der Zollabgaben aufgehoben wird;
 c.
 
 die Lieferung von im Inland hergestellten Automobilen direkt ins Ausland
@@ -238,12 +239,7 @@ d.
 die Einfuhr und die Lieferung von Automobilen, die aufgrund internationaler
 Abkommen steuerfrei sind;
 
-e.
-
-die Einfuhr und die Lieferung von Automobilen, die nach Artikel 21 der
-Übergangsbestimmungen der Bundesverfassung der Schwerverkehrsabgabe
-unterliegen.
-
+e.7 die Einfuhr und die Lieferung von Automobilen, die nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 19978 der Schwerverkehrsabgabe unterliegen.
 2 Der Bundesrat kann Elektro-Automobile ganz oder teilweise von der Steuer befrei-
 
 en.
@@ -267,16 +263,26 @@ die Festsetzung des Steuerbetrages verbindlich. Das Ergebnis einer amtlichen Pr�
 3 Zur Vereinfachung der Steuererhebung kann die Oberzolldirektion mit einzelnen
 
 Steuerpflichtigen Vereinbarungen über die Veranlagung der zu erhebenden Steuer
-und das Veranlagungsverfahren treffen. Solche Vereinbarungen sind nur zulässig,
-wenn sie den Abgabenertrag nicht schmälern.
+
+6
+7
+8
 
 4
 
+Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2429; BBl 2015 2883).
+Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2429; BBl 2015 2883).
+SR 641.81
+
 Automobilsteuergesetz
 
-Art. 15
-
 641.51
+
+und das Veranlagungsverfahren treffen. Solche Vereinbarungen sind nur zulässig,
+wenn sie den Abgabenertrag nicht schmälern.
+Art. 15
 
 Frist für die Steueranmeldung bei der Herstellung im Inland
 
@@ -320,7 +326,7 @@ wenn die Steuerforderung aus anderen Gründen als gefährdet erscheint.
 
 2 Die Sicherstellungsverfügung ist sofort vollstreckbar. Sie gilt als Arrestbefehl im
 
-Sinne von Artikel 274 des Bundesgesetzes vom 11. April 18894 über Schuldbetreibung und Konkurs; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
+Sinne von Artikel 274 des Bundesgesetzes vom 11. April 18899 über Schuldbetreibung und Konkurs; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
 Art. 19
 
 Nachforderung und Rückzahlung der Steuer
@@ -340,8 +346,7 @@ Verjährung der Steuerforderung
 1 Die Steuerforderung verjährt zehn Jahre nach Ablauf des Kalenderjahres, in dem
 
 sie entstanden ist.
-
-4
+9
 
 SR 281.1
 
@@ -395,7 +400,7 @@ Art. 23
 
 Entstehung und Fälligkeit der Steuerforderung
 
-1 Die Steuerforderung entsteht zur gleichen Zeit wie die Zollzahlungspflicht.
+1 Die Steuerforderung entsteht zur gleichen Zeit wie die Zollschuld.10
 2 Der Bundesrat regelt das Verfahren für die Einfuhr in die Zollausschlussgebiete.
 
 Art. 24
@@ -403,6 +408,8 @@ Art. 24
 Steuerbemessungsgrundlage
 
 1 Die Steuer wird erhoben:
+
+10
 
 6
 
@@ -412,9 +419,13 @@ auf dem vom Importeur entrichteten oder zu entrichtenden Entgelt nach Artikel 30
 
 b.
 
-auf dem Normalwert in den übrigen Fällen; als Normalwert gilt, was ein
-Importeur auf der Stufe, auf der die Einfuhr bewirkt wird, einem selbständigen Lieferanten im Herkunftsland des Automobils im Zeitpunkt der Entstehung der Steuerforderung unter den Bedingungen des freien Wettbewerbs
-zahlen müsste, um das gleiche Automobil zu erhalten.
+auf dem Normalwert in den übrigen Fällen; als Normalwert gilt, was ein Importeur auf der Stufe, auf der die Einfuhr bewirkt wird, einem selbständigen
+Lieferanten im Herkunftsland des Automobils im Zeitpunkt der Entstehung
+der Steuerforderung unter den Bedingungen des freien Wettbewerbs zahlen
+müsste, um das gleiche Automobil zu erhalten.
+
+Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2429; BBl 2015 2883).
 
 Automobilsteuergesetz
 
@@ -509,8 +520,7 @@ Melde- und Aufzeichnungspflicht
 Wer Automobile herstellt, muss:
 a.
 
-sich bei der Steuerbehörde unaufgefordert schriftlich zur Registrierung
-anmelden;
+sich bei der Steuerbehörde unaufgefordert schriftlich zur Registrierung anmelden;
 
 b.
 
@@ -570,48 +580,50 @@ Art. 32
 
 Einsprache
 
-1 Gegen
+1 Gegen erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von
 
-erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von
 30 Tagen Einsprache erhoben werden. Ausgenommen sind Verfügungen über die
-Sicherstellung.
-
+Sicherstellung
 2 Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Ver-
 
 waltungsbeschwerdeverfahren (Art. 51 ff. des Verwaltungsverfahrensgesetzes vom
-20. Dez. 19685).
+20. Dez. 196811).
 Art. 33
 
 Beschwerde an die Zollkreisdirektionen und an die Oberzolldirektion
 
-1 Gegen Verfügungen der Zollämter kann innerhalb von 60 Tagen Beschwerde bei
+1 Gegen Verfügungen der Zollstellen kann innerhalb von 60 Tagen seit Ausstellen
 
-der Zollkreisdirektion erhoben werden.
+der Veranlagungsverfügung Beschwerde bei der Zollkreisdirektion erhoben werden.
+12
 2 Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von
 
-30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.6
-Art. 347
+30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.13
+Art. 3414
 Art. 35
 
 Beschwerde gegen Sicherstellungsverfügungen
 
-1 ...8
+1 ...15
 2 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wir-
 
 kung.
 
-5
-6
-7
-8
+11
+12
+13
+14
+15
 
 SR 172.021
+Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2429; BBl 2015 2883).
 Fassung gemäss Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 9
 
@@ -619,7 +631,7 @@ mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Steuern
 
-8. Abschnitt: Strafbestimmungen9
+8. Abschnitt: Strafbestimmungen16
 Art. 36
 
 Gefährdung oder Hinterziehung der Steuer
@@ -629,7 +641,7 @@ Gefährdung oder Hinterziehung der Steuer
 der Einfuhr durch Nichtanmeldung, Verheimlichung, unrichtige Deklaration der
 Automobile oder in irgendeiner andern Weise ganz oder teilweise hinterzieht oder
 gefährdet oder sich oder einer andern Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wird mit Busse
-bis zum Fünffachen der hinterzogenen oder gefährdeten Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 197410.
+bis zum Fünffachen der hinterzogenen oder gefährdeten Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 197417.
 2 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um
 
 die Hälfte erhöht. Zudem kann auf Gefängnis erkannt werden. Als erschwerende
@@ -669,16 +681,15 @@ bestraft.
 2 In leichten Fällen, namentlich wenn jemand im Eigenbau ein einzelnes Automobil
 
 herstellt, kann auf die Erhebung einer Busse verzichtet werden.
+16
 
-9
-
-10
+17
 
 10
 
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
 von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 SR 313.0
 
 Automobilsteuergesetz
@@ -694,7 +705,7 @@ einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn oder sie geric
 oder Hinterziehung der Steuer oder einer Verletzung der Melde- oder Aufzeichnungspflicht vorliegt, wird mit Busse bis zu 5000 Franken bestraft.
 Art. 40
 
-Verhältnis zum Verwaltungsstrafrechtsgesetz11
+Verhältnis zum Verwaltungsstrafrechtsgesetz18
 
 1 Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März
 
@@ -717,13 +728,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199712
+Datum des Inkrafttretens: 1. Januar 199719
 
-11
-12
+18
+19
 
 SR 313.0
-BRB vom 20. Nov. 1996 (AS 1996 3054)
+BRB vom 20. Nov. 1996
 
 11
 
@@ -734,21 +745,10 @@ Steuern
 Anhang
 
 Änderung bisherigen Rechts
-1. Der Anhang zum Zolltarifgesetz vom 9. Oktober 198613
-wird wie folgt geändert:
-...
+...20
 
-2. Das Strassenverkehrsgesetz vom 19. Dezember 195814
-wird wie folgt geändert:
-Art. 11 Abs. 2
-...
-Art. 104 Abs. 2
-...
-
-13
-14
+20
 
 12
 
-SR 632.10 Anhang. Der Zolltarif ist in der AS nicht publiziert.
-SR 741.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 1996 3045 konsultiert werden.
