@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "408"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2012-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/408/versions/2313/show_as_json"
+version: "2016-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/408/versions/2865/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10130"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Schuldienste
 
-vom 21.12.1999 (Stand 01.08.2011)
+vom 21.12.1999 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -27,26 +27,26 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-<sup>1</sup> Schuldienste im Sinn dieser Verordnung sind die schul- und kinderpsychologischen (im Folgenden: schulpsychologischen Dienste) und die pädagogisch-therapeutischen Dienste.
+<sup>1</sup> Schuldienste im Sinn dieser Verordnung sind die schul- und kinderpsychologischen Dienste (im Folgenden: schulpsychologischen Dienste), die pädagogisch-therapeutischen Dienste und die Schulsozialarbeit. \*
 
-<sup>2</sup> Die pädagogisch-therapeutischen Dienste umfassen die logopädischen Dienste, die Therapiestellen für psychomotorische Störungen und die Schulsozialarbeit. \*
+<sup>2</sup> Die pädagogisch-therapeutischen Dienste umfassen die logopädischen Dienste und die Therapiestellen für psychomotorische Störungen. \*
 
 <sup>3</sup> … \*
 
 ###### § 2 \* Schuldienstkreise und Schuldienststandorte
 
-<sup>1</sup> Der Regierungsrat legt für die einzelnen schulpsychologischen und logopädischen Dienste sowie für die Therapiestellen für psychomotorische Störungen die Schuldienstkreise und die Schuldienststandorte fest.
+<sup>1</sup> Der Regierungsrat legt für die schulpsychologischen Dienste und die pädagogisch-therapeutischen Dienste die Schuldienstkreise und die Schuldienststandorte fest. \*
 
-<sup>2</sup> Die Standortgemeinden der Schulen der Sekundarstufe I bilden die Schuldienstkreise für die Schulsozialarbeit.
+<sup>2</sup> … \*
 
 ###### § 3 \* Richtwerte für Stellenerrichtung
 
 <sup>1</sup> Für die Errichtung einer vollamtlichen Schuldienststelle gelten folgende Richtzahlen:
 
-- a. Schulpsychologischer Dienst: 1500 Lernende des Kindergartens und der Primarstufe,
+- a. \* Schulpsychologischer Dienst: 1600 Lernende des Kindergartens, der Primarstufe und der Sekundarschule,
 - b. Logopädischer Dienst: 750 Lernende des Kindergartens und der Primarstufe,
 - c. Psychomotorische Therapiestelle: 1500 Lernende des Kindergartens und der Primarstufe,
-- d. Schulsozialarbeit: 750 Lernende der Primarstufe und der Sekundarstufe I.
+- d. \* Schulsozialarbeit: 750 Lernende des Kindergartens, der Primarstufe und der Sekundarschule.
 
 ###### § 4 \* Massnahmen
 
@@ -80,7 +80,7 @@ beschliesst:
 
 ###### § 8 \* Aufsicht
 
-<sup>1</sup> Die fachliche und administrative Aufsicht über die Schuldienste der Gemeinden ist Sache der zuständigen Schulpflegen. Die Dienststelle Volksschulbildung kann zur Klärung von Fachfragen beigezogen werden.
+<sup>1</sup> Die fachliche und administrative Aufsicht über die Schuldienste der Gemeinden ist Sache der zuständigen Bildungskommissionen. Die Dienststelle Volksschulbildung kann zur Klärung von Fachfragen beigezogen werden. \*
 
 # 2 Schuldienste
 
@@ -165,7 +165,7 @@ beschliesst:
 
 ###### § 16a \* Organisation
 
-<sup>1</sup> Die Standortgemeinden der Schulen der Sekundarstufe I gewähren den Lernenden den Zugang zur Schulsozialarbeit oder zu einem gleichwertigen Angebot. Die Gemeinden können bei dem Schulkreis der Sekundarstufe I, dem sie angeschlossen sind, bei Bedarf gegen entsprechende Entschädigung Leistungen für ihre Lernenden der Primarstufe beziehen.
+<sup>1</sup> Die Gemeinden sind für die Organisation der Schulsozialarbeit zuständig. \*
 
 <sup>2</sup> Zuständig für die mit der Schulsozialarbeit zusammenhängenden kantonalen Aufgaben ist die Dienststelle Volksschulbildung.
 
@@ -180,7 +180,7 @@ beschliesst:
 - c. arbeitet mit und in schwierigen Klassen,
 - d. berät bei Konflikten in der Schule.
 
-<sup>2</sup> Sie arbeitet mit den übrigen Schuldiensten der Gemeinden, den Schulleitungen und weiteren Fachpersonen zusammen.
+<sup>2</sup> Sie arbeitet mit den übrigen Schuldiensten der Gemeinden, den Schulleitungen und weiteren Fachpersonen zusammen. Die Schulleitungen sind in schulischen Belangen weisungsberechtigt. \*
 
 ###### § 16c \* Aufgaben der Dienststelle Volksschulbildung
 
@@ -203,7 +203,7 @@ beschliesst:
 
 ###### § 18 \* Kantonsbeiträge
 
-<sup>1</sup> In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung[^3] gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste mit Ausnahme der Schulsozialarbeit enthalten.
+<sup>1</sup> In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung[^3] gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste enthalten. \*
 
 <sup>2</sup> Für die Schulsozialarbeit werden den Standortgemeinden so lange separate Betriebsbeiträge im Rahmen der vom Kantonsrat bewilligten Mittel ausgerichtet, bis diese Kosten in die Normkosten eingerechnet werden können.
 
@@ -225,6 +225,10 @@ beschliesst:
 - b. Die §§ 33 und 36 der Verordnung über die Schuldienste[^7] werden auf den 1. August 2000 aufgehoben.
 - c. Die §§ 34 und 35 der Verordnung über die Schuldienste[^8] werden auf den 1. Januar 2001 aufgehoben.
 
+###### § 21a \* Übergangsbestimmung der Änderung vom 24. Mai 2016
+
+<sup>1</sup> Die Bestimmung gemäss § 18 Absatz 2 über die Entrichtung von Betriebsbeiträgen für die Schulsozialarbeit gilt für die Sekundarschule bis Ende 2017 und für den Kindergarten und die Primarschule bis Ende 2022.
+
 ###### § 22 Inkrafttreten
 
 <sup>1</sup> Die Verordnung tritt wie folgt in Kraft:
@@ -242,10 +246,16 @@ G 1999 392
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 21.12.1999 | 01.01.2000 | Erstfassung | G 1999 392 |
+| § 1 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 1 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
+| § 1 Abs. 2 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 1 Abs. 3 | 11.12.2007 | 01.01.2008 | aufgehoben | G 2007 501 |
 | § 2 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
+| § 2 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
+| § 2 Abs. 2 | 24.05.2016 | 01.08.2016 | aufgehoben | G 2016 83 |
 | § 3 | 12.04.2011 | 01.08.2011 | geändert | G 2011 135 |
+| § 3 Abs. 1, a. | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
+| § 3 Abs. 1, d. | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 4 | 19.11.2002 | 01.01.2003 | geändert | G 2002 527 |
 | § 4 Abs. 3 | 12.04.2011 | 01.08.2011 | geändert | G 2011 135 |
 | § 5 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
@@ -254,6 +264,7 @@ G 1999 392
 | § 7 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
 | § 7 Abs. 2 | 01.02.2011 | 01.03.2011 | geändert | G 2011 70 |
 | § 8 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
+| § 8 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 9 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
 | § 9 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
 | § 10 Abs. 1, b. | 12.04.2011 | 01.08.2011 | geändert | G 2011 135 |
@@ -262,14 +273,18 @@ G 1999 392
 | § 12 Abs. 2 | 01.02.2011 | 01.03.2011 | geändert | G 2011 70 |
 | Titel 2.4 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
 | § 16a | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
+| § 16a Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 16b | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
+| § 16b Abs. 2 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 16c | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
 | § 16d | 11.12.2007 | 01.01.2008 | aufgehoben | G 2007 501 |
 | Titel 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
 | § 17 Abs. 2 | 19.11.2002 | 01.01.2003 | geändert | G 2002 527 |
 | § 17 Abs. 3 | 11.12.2007 | 01.01.2008 | aufgehoben | G 2007 501 |
 | § 18 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
+| § 18 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 19 | 01.02.2011 | 01.03.2011 | aufgehoben | G 2011 70 |
+| § 21a | 24.05.2016 | 01.08.2016 | eingefügt | G 2016 83 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -304,6 +319,17 @@ G 1999 392
 | 12.04.2011 | 01.08.2011 | § 3 | geändert | G 2011 135 |
 | 12.04.2011 | 01.08.2011 | § 4 Abs. 3 | geändert | G 2011 135 |
 | 12.04.2011 | 01.08.2011 | § 10 Abs. 1, b. | geändert | G 2011 135 |
+| 24.05.2016 | 01.08.2016 | § 1 Abs. 1 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 1 Abs. 2 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 2 Abs. 1 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 2 Abs. 2 | aufgehoben | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 3 Abs. 1, a. | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 3 Abs. 1, d. | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 8 Abs. 1 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 16a Abs. 1 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 16b Abs. 2 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 18 Abs. 1 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 21a | eingefügt | G 2016 83 |
 
 [^1]: SRL Nr. 400a
 [^2]: Gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501), wurde in den §§ 11, 13, 14, 16 und 19 die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt.
