@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/11/6"
 title: "Weisung zur Schulzahnpflege"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/6/versions/1799/show_as_json"
+version: "2016-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/6/versions/1920/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7610"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/11/6
 
 Weisung zur Schulzahnpflege
 
-Vom 26.06.2012 (Stand 01.08.2015)
+Vom 26.06.2012 (Stand 01.08.2016)
 
 (Erlassen vom Departement Finanzen und Gesundheit am 26. Juni 2012)
 
@@ -43,7 +43,7 @@ Vom 26.06.2012 (Stand 01.08.2015)
 
 <sup>1</sup> Die Ergebnisse der zahnärztlichen Untersuchung sind von der Schulzahnärztin oder vom Schulzahnarzt zu dokumentieren und den Erziehungsberechtigten mitzuteilen. \*
 
-<sup>2</sup> Eine elektronische Dokumentationsvorlage steht auf der Internetseite der Hauptabteilung Gesundheit zur Verfügung. \*
+<sup>2</sup> Zahnhefte können von Schulzahnärztinnen oder Schulzahnärzten bei der Genossenschaft Schulzahnklinik kostenlos bezogen werden. Eine elektronische Dokumentationsvorlage steht auf der Internetseite der Hauptabteilung Gesundheit zur Verfügung. \*
 
 <sup>3</sup> Die Erziehungsberechtigten haben die Dokumentation aufzubewahren und für die Folgeuntersuchungen den Lernenden mitzugeben. \*
 
@@ -53,13 +53,9 @@ Vom 26.06.2012 (Stand 01.08.2015)
 
 ###### Art. 4 Tarifliste
 
-<sup>1</sup> Zur Berechnung der Vergütung werden pro Lernende oder Lernenden 9.5 Taxpunkte mit einem Taxpunktwert von 3.20 Franken multipliziert. Der Taxpunktwert für die Schlussuntersuchung mit allfälliger Bissflügelaufnahme beträgt 3.30 Franken. \*
+<sup>1</sup> Zur Berechnung der Vergütung werden pro Lernende oder Lernenden 9,5 Taxpunkte mit einem Taxpunktwert von 3,20 Franken multipliziert. \*
 
-<sup>2</sup> Die Vergütung der Prophylaxeleistungen beträgt pro Lernende und Lernenden und Schuljahr: \*
-
-- a. \* im Kindergarten 7 Franken;
-- b. \* in der Unter- und Mittelstufe 4.60 Franken;
-- c. \* in der Oberstufe 2.30 Franken.
+<sup>2</sup> Die Prophylaxeleistungen sowie die Herstellung und Verteilung der Zahnhefte durch die Genossenschaft Schulzahnklinik werden pauschal mit 25 000 Franken pro Schuljahr vergütet. \*
 
 <sup>3–4</sup> … \*
 
@@ -97,6 +93,12 @@ SBE XII/4 320
 | 05.05.2015 | 01.08.2015 | Art. 5 | aufgehoben | SBE 2015 12 |
 | 05.05.2015 | 01.08.2015 | Art. 6 | aufgehoben | SBE 2015 12 |
 | 22.06.2015 | 01.08.2015 | Art. 4 Abs. 1 | geändert | SBE 2015 33 |
+| 20.12.2016 | 01.08.2016 | Art. 3 Abs. 2 | geändert | SBE 2016 34 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 1 | geändert | SBE 2016 34 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 2 | geändert | SBE 2016 34 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 2, a. | aufgehoben | SBE 2016 34 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 2, b. | aufgehoben | SBE 2016 34 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 2, c. | aufgehoben | SBE 2016 34 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -112,14 +114,20 @@ SBE XII/4 320
 | Art. 2 Abs. 4 | 05.05.2015 | 01.08.2015 | eingefügt | SBE 2015 12 |
 | Art. 3 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 3 Abs. 2 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 3 Abs. 2 | 20.12.2016 | 01.08.2016 | geändert | SBE 2016 34 |
 | Art. 3 Abs. 3 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 3 Abs. 5 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 4 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 4 Abs. 1 | 22.06.2015 | 01.08.2015 | geändert | SBE 2015 33 |
+| Art. 4 Abs. 1 | 20.12.2016 | 01.08.2016 | geändert | SBE 2016 34 |
 | Art. 4 Abs. 2 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 4 Abs. 2 | 20.12.2016 | 01.08.2016 | geändert | SBE 2016 34 |
 | Art. 4 Abs. 2, a. | 05.05.2015 | 01.08.2015 | eingefügt | SBE 2015 12 |
+| Art. 4 Abs. 2, a. | 20.12.2016 | 01.08.2016 | aufgehoben | SBE 2016 34 |
 | Art. 4 Abs. 2, b. | 05.05.2015 | 01.08.2015 | eingefügt | SBE 2015 12 |
+| Art. 4 Abs. 2, b. | 20.12.2016 | 01.08.2016 | aufgehoben | SBE 2016 34 |
 | Art. 4 Abs. 2, c. | 05.05.2015 | 01.08.2015 | eingefügt | SBE 2015 12 |
+| Art. 4 Abs. 2, c. | 20.12.2016 | 01.08.2016 | aufgehoben | SBE 2016 34 |
 | Art. 4 Abs. 3 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 4 Abs. 4 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 5 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
