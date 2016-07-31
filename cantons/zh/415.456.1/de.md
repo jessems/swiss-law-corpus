@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.456.1"
 title: "Rahmenverordnung über das «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2016-02-01"
-source: "https://zh.odat.ch/cc/415.456.1-091.html"
+version: "2016-08-01"
+source: "https://zh.odat.ch/cc/415.456.1-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23733"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -44,27 +44,11 @@ Am Institut für Erziehungswissenschaft (IfE) der UZH wird der Studiengang durch
 
 <sup>2</sup> Das IfE arbeitet in den Bereichen berufspraktische Ausbildung und fachdidaktische Ausbildung sowie für die entsprechenden Prüfungen mit der Schulleiterkonferenz der Zürcher kantonalen Mittelschulen (SLK) und der Konferenz der Rektorinnen und Rektoren der Berufsfachschulen im Kanton Zürich (KRB) zusammen. Die Zusammenarbeit wird in je einer Kooperationsvereinbarung geregelt.
 
-###### § 6 Beirat für Fragen der Aus- und Weiterbildung
+###### § 6[^3] Organisationsverordnung
 
-<sup>1</sup> Die Universitätsleitung setzt den Beirat für Fragen der Aus- und Weiterbildung von Lehrpersonen für Maturitätsschulen ein.
+Der Universitätsrat regelt die Organisation der Zusammenarbeit in der Lehrerinnen- und Lehrerbildung von Lehrpersonen für Maturitätsschulen in einer separaten Organisationsverordnung[^4].
 
-<sup>2</sup> Der Beirat berät die Universitätsleitung, die Philosophische Fakultät und das IfE in wichtigen Fragen der Lehrerinnen- und Lehrerbildung Maturitätsschulen.
-
-<sup>3</sup> In den Beirat können insbesondere Vertretungen von mit Aufgaben in der Lehrerinnen- und Lehrerbildung Maturitätsschulen befassten Stellen der UZH sowie kantonalen Ämtern und Konferenzen eingeladen werden.
-
-<sup>4</sup> Die Universitätsleitung regelt die Einzelheiten in einer Geschäftsordnung.
-
-###### § 7 Koordinationskonferenz
-
-<sup>1</sup> Zur inneruniversitären Koordination der an der Ausbildung von Lehrpersonen für Maturitätsschulen beteiligten Fakultäten setzt die Universitätsleitung unter dem Vorsitz des für die Lehrerinnen- und Lehrerbildung Maturitätsschulen zuständigen Universitätsleitungsmitglieds eine Koordinationskonferenz ein.
-
-<sup>2</sup> Die Universitätsleitung regelt die Einzelheiten in einer Geschäftsordnung.
-
-###### § 8 Konferenz der Gymnasialfächer
-
-<sup>1</sup> Die Philosophische Fakultät führt die Konferenz der Gymnasialfächer zur Koordination der Anliegen der für die fachwissenschaftliche Ausbildung der Studierenden in Bezug auf die Unterrichtsfächer zuständigen Institute bzw. Seminare.
-
-<sup>2</sup> Die Philosophische Fakultät regelt die Einzelheiten in einer Geschäftsordnung.
+§§ 7 und 8.[^5]
 
 # 2. Abschnitt: Studium
 
@@ -94,7 +78,7 @@ Der Studiengang vermittelt eine pädagogisch-didaktische Ausbildung für eine Le
 
 ###### § 12 Unterrichtsfächer
 
-<sup>1</sup> Das Lehrdiplom für Maturitätsschulen bzw. die Bescheinigung gemäss § 13 Abs. 2 kann nur für Unterrichtsfächer erworben werden, die im Maturitätsanerkennungsreglement[^3] aufgeführt sind.
+<sup>1</sup> Das Lehrdiplom für Maturitätsschulen bzw. die Bescheinigung gemäss § 13 Abs. 2 kann nur für Unterrichtsfächer erworben werden, die im Maturitätsanerkennungsreglement[^6] aufgeführt sind.
 
 <sup>2</sup> Die Fächer, für die an der UZH ein Lehrdiplom bzw. die Bescheinigung gemäss § 13 Abs. 2 erworben werden kann, sind in der Studienordnung aufgeführt.
 
@@ -144,7 +128,7 @@ Der Studiengang vermittelt eine pädagogisch-didaktische Ausbildung für eine Le
 
 <sup>3</sup> Studierende, die an ihrer Heimuniversität nicht nach dem Bachelor-Master-Modell studiert und dort noch keinen akademischen Abschluss erworben haben, können mangels Bachelorabschluss nicht zum Studiengang zugelassen werden.
 
-<sup>4</sup> Die Zulassung zu einem zusätzlichen Unterrichtsfach setzt grundsätzlich ein Lehrdiplom für Maturitätsschulen oder einen dem Lehrdiplom für Maturitätsschulen äquivalenten Abschluss voraus. Auf begründetes Gesuch hin kann die Zulassung für das zusätzliche Unterrichtsfach bereits vor dem Abschluss des Lehrdiplom-Studiengangs an der UZH erteilt werden. Dies entspricht einem Mehrfachstudium gemäss § 30 der Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS) vom 18. April 2011[^4].
+<sup>4</sup> Die Zulassung zu einem zusätzlichen Unterrichtsfach setzt grundsätzlich ein Lehrdiplom für Maturitätsschulen oder einen dem Lehrdiplom für Maturitätsschulen äquivalenten Abschluss voraus. Auf begründetes Gesuch hin kann die Zulassung für das zusätzliche Unterrichtsfach bereits vor dem Abschluss des Lehrdiplom-Studiengangs an der UZH erteilt werden. Dies entspricht einem Mehrfachstudium gemäss § 30 der Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS) vom 18. April 2011[^7].
 
 <sup>5</sup> Zusätzlich müssen die fachwissenschaftlichen Voraussetzungen gemäss § 19 erfüllt sein.
 
@@ -312,7 +296,7 @@ Nach Abschluss eines Semesters erhalten die Studierenden einen Leistungsausweis 
 
 <sup>2</sup> Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während der Durchführung eines Leistungsnachweises ein, so ist dies der bzw. dem Prüfenden oder der Prüfungsaufsicht mitzuteilen.
 
-<sup>3</sup> In jedem Fall ist ein schriftlich begründetes Abmeldungsgesuch spätestens fünf Arbeitstage nach dem Termin des Leistungsnachweises zusammen mit den entsprechenden Bestätigungen (z. B. Arztzeugnis) der bzw. dem Prüfungsdelegierten der Abteilung LLBM des IfE einzureichen. In Zweifelsfällen kann die Studiendekanin oder der Studiendekan eine Ärztin oder einen Arzt ihres bzw. seines Vertrauens beiziehen.
+<sup>3</sup> In jedem Fall ist ein schriftlich begründetes Abmeldungsgesuch spätestens fünf Arbeitstage nach dem Termin des Leistungsnachweises zusammen mit den entsprechenden Bestätigungen (z.B. Arztzeugnis) der bzw. dem Prüfungsdelegierten der Abteilung LLBM des IfE einzureichen. In Zweifelsfällen kann die Studiendekanin oder der Studiendekan eine Ärztin oder einen Arzt ihres bzw. seines Vertrauens beiziehen.
 
 <sup>4</sup> Über die Genehmigung eines Abmeldungsgesuchs entscheidet die bzw. der Prüfungsdelegierte der Abteilung LLBM des IfE. Wird das Gesuch um Abmeldung nicht bewilligt, gilt der Leistungsnachweis als nicht bestanden.
 
@@ -418,7 +402,7 @@ Bei Betrugshandlungen oder Unredlichkeiten im Zusammenhang mit der Zulassung zur
 
 - 1. die Unterrichtsfächer, für die es ausgestellt ist,
 - 2. die Unterschriften der Rektorin oder des Rektors und der Dekanin oder des Dekans der Philosophischen Fakultät und
-- 3. den Vermerk: «Das Diplom ist schweizerisch anerkannt (Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 11. April 2011[^5])».
+- 3. den Vermerk: «Das Diplom ist schweizerisch anerkannt (Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 11. April 2011[^8])».
 
 <sup>3</sup> Die Diplomurkunde wird in deutscher Sprache ausgefertigt. Mit der Urkunde wird eine englische Übersetzung ausgehändigt.
 
@@ -549,6 +533,9 @@ Unterrichtsfächer der Mathematisch-naturwissenschaftlichen Fakultät
 
 [^1]: OS 70, 197; Begründung siehe ABl 2015-04-24.
 [^2]: Inkrafttreten: 1. Februar 2016.
-[^3]: LS 410.5.
-[^4]: LS 415.31.
-[^5]: LS 410.411.
+[^3]: Fassung gemäss URB vom 4. Juli 2016 (OS 71, 418; ABl 2016-07-22). In Kraft seit 1. August 2016.
+[^4]: LS 415.456.2.
+[^5]: Aufgehoben durch URB vom 4. Juli 2016 (OS 71, 418; ABl 2016-07-22). In Kraft seit 1. August 2016.
+[^6]: LS 410.5.
+[^7]: LS 415.31.
+[^8]: LS 410.411.
