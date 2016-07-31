@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.413"
 title: "Reglement über die Abschlussprüfungen an den Fachmittelschulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/85178/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/85182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17276"
 format: "pdf"
 ---
@@ -16,9 +16,11 @@ Reglement über die Abschlussprüfungen an den Fachmittelschulen
 
 (Vom 11. September 2008)
 
-Der Erziehungsrat des Kantons Schwyz, 2
-gestützt auf §§ 7 und 13 der Verordnung über die Mittelschulen vom 20. Mai
-2009 3 und in Ausführung des Reglements der Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003,
+Der Erziehungsrat des Kantons Schwyz,
+gestützt auf §§ 7 und 13 des Mittelschulgesetzes vom 20. Mai 2009 2 und in
+Ausführung des Reglements der Konferenz der kantonalen Erziehungsdirektoren
+(EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen vom
+12. Juni 2003,
 
 beschliesst:
 
@@ -29,7 +31,7 @@ Anerkennung
 
 Die an den Fachmittelschulen im Kanton Schwyz ausgestellten Abschlusszeugnisse werden von der EDK anerkannt, wenn sie die im Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 festgelegten
 Mindestanforderungen erfüllen.
-§24
+§23
 
 Zweck, Lehrstoff, Prüfungsstoff
 
@@ -60,12 +62,12 @@ abhängig von den geforderten praktischen oder allgemeinbildnerischen Zusatzleis
 Fall ein Jahr.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 1
 
 624.413
-§45
+§44
 
 Berufsfelder / Lernbereiche
 
@@ -89,7 +91,7 @@ gemäss Rahmenlehrplan der EDK in folgende Lernbereiche unterteilt:
 −
 
 II. Fachmittelschulausweis
-§56
+§55
 
 Massgebliche Fächer
 
@@ -117,6 +119,7 @@ Gesundheit
 11. Humanbiologie
 12. Psychologie / Pädagogik
 13. Wirtschaft / Recht
+
 2
 
 624.413
@@ -159,44 +162,46 @@ Zur Abschlussprüfung für den Fachmittelschulausweis wird zugelassen:
 a) wer drei Jahreskurse einer anerkannten Fachmittelschule besucht hat.
 Dabei ist wenigstens das letzte Schuljahr an der betreffenden Fachmittelschule zu absolvieren;
 b) wer sich fristgerecht zur Abschlussprüfung angemeldet und die vom Regierungsrat festgesetzte Prüfungstaxe entrichtet hat.
-§97
+§96
 
 Prüfungsfächer
 
-1
 Geprüft werden folgende Fächer:
 1. Deutsch: schriftlich und mündlich
 2. Englisch: schriftlich und mündlich
 3. Mathematik: schriftlich
 4. Französisch oder Italienisch: schriftlich oder mündlich
-5. Eines der folgenden Fächer: Biologie, Chemie, Physik; schriftlich oder
-mündlich
-6. Ein berufsfeldbezogenes Fach, welches nicht identisch mit den unter Punkt
-1 – 5 aufgeführten Fächern ist: schriftlich oder mündlich.
+5. Eines der folgenden Fächer: Biologie, Chemie, Physik;
+schriftlich oder mündlich
+6. Ein berufsfeldbezogenes Fach, welches nicht identisch mit den unter Punkt 1
+– 5 aufgeführten Fächern ist:
+schriftlich oder mündlich.
+1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 3
 
 624.413
+Die berufsfeldbezogenen Fächer Gestalten oder Musik werden praktisch geprüft.
+3
 Die Schulleitung legt die Prüfungsfächer unter Punkt 5 und 6 zu Beginn des
 dritten Schuljahres fest.
-3
+4
 Die Prüfungsform in den Fächern 4 - 6 gemäss Abs. 1 wird jährlich durch die
 Schule, in Absprache mit dem Bildungsdepartement, festgelegt.
 2
 
-§ 10
+§ 10 7
 
 Prüfungsdauer
 
-Die Dauer der schriftlichen Prüfungen beträgt 180 Minuten.
-Die Dauer der mündlichen Prüfungen beträgt, unter Vorbehalt von Abs. 3, 15
-Minuten.
+Die Dauer der schriftlichen bzw. der praktischen Prüfungen beträgt 180 Minuten.
+2
+Die Dauer der mündlichen Prüfung beträgt 15 Minuten.
 3
 Die Dauer der mündlichen Prüfung im berufsfeldbezogenen Fach ‚Bildnerisches Gestalten’ gemäss § 9 Abs. 1 Ziff. 6 beträgt 30 Minuten.
 1
-2
 
 § 11
 
@@ -205,18 +210,20 @@ Notenskala
 Die Noten des Abschlusszeugnisses sind in ganzen oder halben Zahlen auszudrücken. 6 ist die beste, 1 die geringste Note. 6; 5.5; 5; 4.5; und 4 sind die
 Noten für genügende Leistungen; 3.5; 3; 2.5; 2; 1.5 und 1 sind die Noten für
 ungenügende Leistungen.
-§ 12
+§ 12 8
 
 Ermittlung der Noten für das Abschlusszeugnis
 
 Die Noten für den Fachmittelschulausweis (künftig Schlussnoten genannt)
 werden ermittelt:
-a) in Fächern mit schriftlicher und mündlicher Prüfung aus der Prüfungsnote
-und dem Durchschnitt der beiden letzten Semesternoten (Erfahrungsnote);
-b) in Fächern mit nur schriftlicher oder nur mündlicher Prüfung aus der Prüfungsnote und dem Durchschnitt der beiden letzten Semesternoten (Erfahrungsnote);
+a) in Fächern mit schriftlicher bzw. praktischer und mündlicher Prüfung aus
+der Prüfungsnote und dem Durchschnitt der beiden letzten Semesternoten
+(Erfahrungsnote);
+b) in Fächern mit nur schriftlicher bzw. praktischer oder nur mündlicher Prüfung aus der Prüfungsnote und dem Durchschnitt der beiden letzten Semesternoten (Erfahrungsnote);
 c) in Fächern ohne Prüfung aus dem Durchschnitt der beiden letzten Semesternoten (Erfahrungsnote);
 d) in Fächern mit ausschliesslich Prüfungsnoten aus der Prüfungsnote bzw.
-aus dem Durchschnitt der schriftlichen und mündlichen Prüfungsnote.
+aus dem Durchschnitt der schriftlichen bzw. praktischen und mündlichen
+Prüfungsnote.
 2
 Ergibt sich bei der Berechnung der Schlussnoten ein Bruch, der zwischen zwei
 halben Zahlen liegt, so wird die Schlussnote nach der Seite der nächsten halben
@@ -232,13 +239,14 @@ Ist auch die Prüfungsnote eine Viertelnote, so wird die Schlussnote auf die nä
 Bestehensnormen
 
 Der Fachmittelschulausweis wird erteilt, wenn unter den Noten der Promotionsfächer gemäss § 5 gleichzeitig
-a) der Durchschnitt aus allen Fachnoten mindestens 4.0 erreicht;
 4
 
 624.413
+a)
 b)
 c)
 
+der Durchschnitt aus allen Fachnoten mindestens 4.0 erreicht;
 höchstens drei Fachnoten ungenügend sind;
 die Summe aller Notenabweichungen von 4.0 nach unten nicht mehr als
 2.0 Punkte beträgt.
@@ -248,18 +256,21 @@ die Summe aller Notenabweichungen von 4.0 nach unten nicht mehr als
 Fachmittelschulausweis
 
 Der Fachmittelschulausweis enthält:
-a) die Bezeichnung der Schule und des Sitzkantons der Schule;
-b) die persönlichen Angaben der Absolventin oder des Absolventen;
-c) den Vermerk gesamtschweizerisch anerkannter Fachmittelschulausweis;
-d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
-e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
-f) das Thema und die Bewertung der selbstständigen Arbeit;
-g) die Bestätigung und Bewertung der Zusatzfächer gemäss § 6;
-h) die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde
+e) die Bezeichnung der Schule und des Sitzkantons der Schule;
+f) die persönlichen Angaben der Absolventin oder des Absolventen;
+g) den Vermerk gesamtschweizerisch anerkannter Fachmittelschulausweis;
+h) die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
+i)
+die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
+j)
+das Thema und die Bewertung der selbstständigen Arbeit;
+k) die Bestätigung und Bewertung der Zusatzfächer gemäss § 6;
+l)
+die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde
 sowie der Ort und das Datum.
 
 III. Fachmaturität
-§ 15 8
+§ 15 9
 
 Zusätzliche Leistungen für den Abschluss der Fachmaturität
 
@@ -273,7 +284,7 @@ Pädagogischen Hochschule, und
 2
 Für die detaillierte Ausgestaltung dieser Zusatzleistungen gilt Art. 17 des EDKReglements über die Anerkennung der Abschlüsse von Fachmittelschulen.
 
-§ 16 9
+§ 16 10
 
 Fachmaturitätsarbeit
 
@@ -293,12 +304,12 @@ Die Dauer der mündlichen Präsentation beträgt 30 Minuten.
 6
 Die Schule erlässt für die Abfassung der Fachmaturitätsarbeit eine Wegleitung.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 5
 
 624.413
-§ 17 10
+§ 17 11
 
 Fachmaturitätszeugnis
 
@@ -320,7 +331,6 @@ IV. Fachmaturität Pädagogik
 
 Grundsatz
 
-1
 Die Fachmaturität Pädagogik schafft die Voraussetzungen für ein Studium an
 einer Pädagogischen Fachhochschule, namentlich für den Studiengang Vorschul- und Primarstufe.
 2
@@ -330,6 +340,7 @@ Die Fachmaturität Pädagogik wird entsprechend den Rahmenvorgaben der
 Fachmittelschulrektorenkonferenz der Zentralschweiz vom 8. März 2008 ausgestaltet. Diese entsprechen dem Reglement über die Anerkennung der Abschlüsse
 von Fachmittelschulen vom 12. Juni 2003 der EDK und den Richtlinien für die
 Umsetzung der Fachmaturität im Berufsfeld Pädagogik vom 30. April 2007.
+1
 
 § 19
 
@@ -353,12 +364,12 @@ b) Fachmaturitätsarbeit
 6
 
 624.413
-§ 21 11
+§ 21 12
 
 Fachmaturitätsarbeit
 
 Die Fachmaturitätsarbeit wird im Berufsfeld Pädagogik verfasst.
-Die mündliche Präsentation dauert 30 Minuten und zählt zu ¼ der Gesamtnote.
+Die mündliche Präsentation dauert 30 Minuten und zählt zu 1/3 der Gesamtnote.
 
 1
 2
@@ -369,7 +380,7 @@ Zulassung zur Fachmaturitätsprüfung
 
 Zur Fachmaturitätsprüfung wird zugelassen, wer den einsemestrigen Fachmaturitätslehrgang absolviert und die Fachmaturitätsarbeit mindestens mit der Note 4
 abgeschlossen hat.
-§ 23 12
+§ 23 13
 
 Prüfungsfächer
 
@@ -407,18 +418,16 @@ Wiederholung der Fachmaturitätsprüfung
 
 Wer die Abschlussprüfung nicht bestanden hat oder ausgeschlossen worden ist,
 kann sie einmal an der nächsten Prüfungssession wiederholen. In Ausnahmefällen kann die Wiederholung an einer anderen Fachmittelschule der Zentralschweiz absolviert werden.
-
+2
+In diesem Fall legt die Kandidatin oder der Kandidat die Prüfung in den Fächern mit ungenügenden Noten ab. Die Note der Fachmaturitätsarbeit wird
+übernommen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 7
 
 624.413
-In diesem Fall legt die Kandidatin oder der Kandidat die Prüfung in den Fächern mit ungenügenden Noten ab. Die Note der Fachmaturitätsarbeit wird
-übernommen.
-2
-
 § 26
 
 Expertenwesen
@@ -431,21 +440,26 @@ der Maturitätskommission beigezogen.
 3
 Für die mündlichen Abschlussprüfungen werden Dozierende von Pädagogischen Hochschulen beigezogen.
 
-V. Fachmaturitäten Gesundheit / Soziale Arbeit 13
-§ 27 14
+V. Fachmaturitäten Gesundheit / Soziale Arbeit 14
+§ 27 15
 
 Grundsatz
 
 Die Fachmaturitäten Gesundheit und Soziale Arbeit schaffen die Voraussetzungen für Studien an Fachhochschulen, namentlich für Studiengänge in den Bereichen Gesundheitswesen und Soziale Arbeit.
 2
 Zum Lehrgang wird zugelassen, wer einen Fachmittelschulausweis im entsprechenden Berufsfeld vorweist.
+3
+In Ausnahmefällen und mit Bewilligung des Amts für Mittel- und Hochschulen
+können auch Kandidaten mit einem Fachmittelschulausweis aus einem andern
+Berufsfeld (z.B. Berufsfeld Pädagogik) zugelassen werden. In diesen Fällen
+muss der Nachweis von spezifischen Zusatzleistungen für das Berufsfeld der
+anzustrebenden Fachmaturität erbracht werden.
 1
 
-§ 28 15
+§ 28 16
 
 Inhalt
 
-1
 Die Ausbildung zum Erwerb der Fachmaturität Gesundheit oder Soziale Arbeit
 umfasst einen begleiteten, strukturierten und ausgewerteten Einsatz in einer
 Institution des gewählten Berufsfelds.
@@ -454,8 +468,9 @@ Hinsichtlich Dauer des Einsatzes gelten die Richtlinien der EDK für den Vollzug
 3
 Der Einsatz wird von der Fachmittelschule unter Beizug des Praktikumsbetriebs
 bewertet.
+1
 
-§ 29 16
+§ 29 17
 
 Fachmaturitätsarbeit
 
@@ -466,31 +481,32 @@ Die Note der Fachmaturitätsarbeit und die mündliche Präsentation zählen zu j
 50%.
 1
 
-§ 30 17
+§ 30 18
 
 Bestehensnormen
 
+1
 Die Fachmaturität wird erteilt, wenn die beiden Bedingungen erfüllt sind:
 a) Das Praktikum an einer berufsfeldspezifischen Institution ist mit dem Prädikat "erfüllt" abgeschlossen, und
 b) die Fachmaturitätsarbeit ist mindestens mit der Gesamtnote 4.0 bewertet.
-1
 
 8
 
 624.413
-§ 31 18
+§ 31 19
 
 Wiederholung der Fachmaturität
 
 Wer den Fachmaturitätsabschluss nicht bestanden hat, kann ihn einmal wiederholen. Es werden diejenigen Teile wiederholt, in denen nach § 30 eine ungenügende Leistung erzielt worden ist.
-§ 32 19
+§ 32 20
 
 Expertenwesen
 
 Als Experten werden vom Erziehungsrat gewählte Mitglieder der Maturitätskommission beigezogen. Sie wohnen der Präsentation der Fachmaturitätsarbeiten bei
 und sorgen für deren ordnungsgemässen Ablauf.
-VI. Schlussbestimmungen 20
-§ 33 21
+
+VI. Schlussbestimmungen 21
+§ 33 22
 
 Ergänzendes Recht
 
@@ -501,40 +517,39 @@ Für die Fachmaturität Pädagogik gelten ergänzend die Richtlinien für die Um
 2007.
 1
 
-§ 34 22
+§ 34 23
 
 Rechtsmittel
 
 Streitigkeiten, die sich aus der Anwendung dieses Reglements ergeben, werden
-vom Regierungsrat nach den Vorschriften des Verwaltungsrechtspflegegesetzes23
+vom Regierungsrat nach den Vorschriften des Verwaltungsrechtspflegegesetzes 24
 beurteilt.
-§ 35 24
+§ 35 25
 
 Inkrafttreten
 
-Das Reglement tritt auf den 1. Oktober 2008 25 in Kraft und findet erstmals
+Das Reglement tritt auf den 1. Oktober 2008 26 in Kraft und findet erstmals
 Anwendung auf die Abschlussprüfungen für die Fachmaturität im Januar 2009.
 2
 Mit dem Inkrafttreten wird das Reglement über die Abschlussprüfungen an den
-Fachmittelschulen vom 16. September 2004 26 aufgehoben.
+Fachmittelschulen vom 16. September 2004 27 aufgehoben.
 3
 Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 1
 
-Übergangsbestimmung zur Änderung vom 23. Februar 2012 27
+Übergangsbestimmung zur Änderung vom 23. Februar 2012 28
 Die Änderung vom 23. Februar 2012 findet auf Schülerinnen und Schüler, die
 vor dem Schuljahr 2012/2013 in die Fachmittelschule eingetreten sind, keine
 Anwendung. Für diese Schülerinnen und Schüler gelten bezüglich der Fachmaturitäten Gesundheit und Soziale Arbeit die vom Erziehungsrat genehmigten
 Rahmenvorgaben der Schule.
-
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 9
 
 624.413
 
-Übergangsbestimmung zur Änderung vom 28. März 2013 28
+Übergangsbestimmung zur Änderung vom 28. März 2013 29
 Die Änderung vom 28. März 2013 findet auf Schülerinnen und Schüler, die vor
 Beginn des Schuljahres 2013/2014 die Fachmaturitätsprüfung im Berufsfeld
 Pädagogik absolvieren, keine Anwendung. Bei einem allfälligen Nichtbestehen
@@ -542,62 +557,68 @@ der Fachmaturitätsprüfung gilt für diese Schülerinnen und Schüler bei der W
 1
 
 GS 22-32 mit Änderungen vom 11. September 2009 (Änderung erziehungsrätliche Weisungen,
-GS 22-75e), vom 23. Februar 2012 (GS 23- 27) und vom 28. März 2013 (GS 23-87).
+GS 22-75e), vom 23. Februar 2012 (GS 23- 27), vom 28. März 2013 (GS 23-87) und vom 15.
+Juni 2016 (GS 24-74).
 2
-Ingress in der Fassung vom 11. September 2009.
-3
 SRSZ 623.110.
-4
+3
 Abs. 3 in der Fassung vom 23. Februar 2012.
-5
+4
 Abs. 2 in der Fassung vom 23. Februar 2012.
+5
+Fassung vom 23. Februar 2012.
 6
-Fassung vom 23. Februar 2012.
+Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 15. Juni 2016; bisheriger Abs. 2 wird
+zu Abs. 3 und bisheriger Abs. 3 wird zu Abs. 4, beide in der Fassung vom 23. Februar 2012.
 7
-Fassung vom 23. Februar 2012.
+Abs. 1 und 2 in der Fassung vom 15. Juni 2016.
 8
-Fassung vom 23. Februar 2012.
+Abs. 1 in der Fassung vom 15. Juni 2016.
 9
 Fassung vom 23. Februar 2012.
 10
-Überschrift, Bst. c und h in der Fassung vom 23. Februar 2012.
+Fassung vom 23. Februar 2012.
 11
-Abs. 2 und 3 aufgehoben am 23. Februar 2012; bisheriger Abs. 4. wird zu Abs. 2.
+Überschrift, Bst. c und h in der Fassung vom 23. Februar 2012.
 12
-Abs. 1 und 2 in der Fassung vom 28. März 2013.
+Abs. 2 und 3 aufgehoben am 23. Februar 2012; bisheriger Abs. 4 wird zu Abs. 2; Abs. 2 in
+der Fassung vom 15. Juni 2016.
 13
-Neu eingefügt am 23. Februar 2012.
+Abs. 1 und 2 in der Fassung vom 28. März 2013.
 14
-Fassung vom 23. Februar 2012.
+Neu eingefügt am 23. Februar 2012.
 15
-Fassung vom 23. Februar 2012.
+Abs. 1 und 2 in der Fassung vom 23. Februar 2012; Abs. 3 neu eingefügt am 15. Juni 2016.
 16
 Fassung vom 23. Februar 2012.
 17
-Neu eingefügt am 23. Februar 2012.
+Fassung vom 23. Februar 2012.
 18
 Neu eingefügt am 23. Februar 2012.
 19
 Neu eingefügt am 23. Februar 2012.
 20
-Fassung vom 23. Februar 2012.
-21
-Bisheriger § 27 wird in der Fassung vom 23. Februar 2012 zu § 33.
-22
-Bisheriger § 28 wird in der Fassung vom 23. Februar 2012 zu § 34.
-23
-SRSZ 234.110.
-24
-Bisheriger § 29 wird in der Fassung vom 23. Februar 2012 zu § 35.
-25
-Abl 2008 2140. Änderungen: vom 11. September 2009 am 1. Oktober 2009 (Abl 2009
-2200), vom 23. Februar 2012 am 1. August 2012 (Abl 2012 779) und vom 28. März 2013 am
-1. August 2013 (Abl 2013 1187).
-26
-GS 20-586.
-27
 Neu eingefügt am 23. Februar 2012.
+21
+Fassung vom 23. Februar 2012.
+22
+Bisheriger § 27 wird in der Fassung vom 23. Februar 2012 zu § 33.
+23
+Bisheriger § 28 wird in der Fassung vom 23. Februar 2012 zu § 34.
+24
+SRSZ 234.110.
+25
+Bisheriger § 29 wird in der Fassung vom 23. Februar 2012 zu § 35.
+26
+Abl 2008 2140. Änderungen vom 11. September 2009 am 1. Oktober 2009 (Abl 2009
+2200), vom 23. Februar 2012 am 1. August 2012 (Abl 2012 779), vom 28. März 2013 am 1.
+August 2013 (Abl 2013 1187) und vom 15. Juni 2016 am 1. August 2016 (Abl 2016 1642) in
+Kraft getreten.
+27
+GS 20-586.
 28
+Neu eingefügt am 23. Februar 2012.
+29
 Neu eingefügt am 28. März 2013.
 
 10
