@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.14"
 title: "Verordnung zum Personalrecht der Volksschul-Lehrpersonen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.14/versions/2035/show_as_json"
+version: "2016-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.14/versions/2108/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14315"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Personalrecht der Volksschul-Lehrpersonen
 
 (VPVL)
 
-vom 23.12.2014 (Stand 01.08.2015)
+vom 23.12.2014 (Stand 01.08.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -241,13 +241,17 @@ als Verordnung:[^3]
 
 <sup>3</sup> Sind für ein Kalenderjahr weder genügend Arbeitszeit noch andere hauptberufliche Tätigkeit oder Kindererziehung in der Familie anrechenbar, wird die Arbeitszeit dieses Kalenderjahrs zur Arbeitszeit des folgenden Kalenderjahrs hinzugerechnet.
 
+###### Art. 26a\* c) Einstiegslohn von Kindergarten- und Primarlehrpersonen[^23]
+
+<sup>1</sup> Der Lohn der Lohnklassen 1 und 2 wird für Kindergarten- und Primarlehrpersonen auf den Betrag der Lohnklasse 3 erhöht.
+
 ###### Art. 27 Beförderung
 
-<sup>1</sup> Die Lehrperson wird auf Beginn des nächsten Kalenderjahrs in die nächste Lohnklasse befördert, wenn sie gute Leistungen erbringt[^23] und wenn ihr für das laufende Jahr ein Arbeitsjahr nach Art. 26 dieses Erlasses angerechnet werden kann.
+<sup>1</sup> Die Lehrperson wird auf Beginn des nächsten Kalenderjahrs in die nächste Lohnklasse befördert, wenn sie gute Leistungen erbringt[^24] und wenn ihr für das laufende Jahr ein Arbeitsjahr nach Art. 26 dieses Erlasses angerechnet werden kann.
 
 ###### Art. 28 Treueprämie und Intensivweiterbildung
 
-<sup>1</sup> Massgeblich für die Auszahlung einer Treueprämie sowie für die Absolvierung der Intensivweiterbildung nach Art. 6 des Gesetzes über den Lohn der Volksschul-Lehrpersonen[^24] sind die an der öffentlichen Volksschule oder einer anerkannten privaten Sonderschule im Kanton St.Gallen geleisteten Arbeitsjahre.
+<sup>1</sup> Massgeblich für die Auszahlung einer Treueprämie sowie für die Absolvierung der Intensivweiterbildung nach Art. 6 des Gesetzes über den Lohn der Volksschul-Lehrpersonen[^25] sind die an der öffentlichen Volksschule oder einer anerkannten privaten Sonderschule im Kanton St.Gallen geleisteten Arbeitsjahre.
 
 # (6.) VI. Konvente
 
@@ -257,9 +261,9 @@ als Verordnung:[^3]
 
 # (7.) VII. Schlussbestimmungen
 
-###### Art. 30 [^25]
+###### Art. 30 [^26]
 
-###### Art. 31 [^26]
+###### Art. 31 [^27]
 
 nGS 2015-058
 
@@ -268,12 +272,14 @@ nGS 2015-058
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2015-058 | 23.12.2014 | 01.08.2015 |
+| Art. 26a | eingefügt | 2016-057 | 02.02.2016 | 01.08.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 23.12.2014 | 01.08.2015 | Erlass | Grunderlass | 2015-058 |
+| 02.02.2016 | 01.08.2016 | Art. 26a | eingefügt | 2016-057 |
 
 [^1]: sGS 213.1.
 [^2]: sGS 213.51; abgekürzt LLG.
@@ -297,7 +303,8 @@ nGS 2015-058
 [^20]: Art. 2 Abs. 1 Bst. b Satz 2 LLG, sGS 213.51.
 [^21]: Art. 71 Abs. 2 PersV, sGS 143.11.
 [^22]: Vgl. Art. 3 Abs. 1 LLG, sGS 213.51.
-[^23]: Art. 3 LLG, sGS 213.51.
-[^24]: sGS 213.51.
-[^25]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
-[^26]: Der Vollzugsbeginn wird nicht aufgeführt.
+[^23]: Art. 2 Abs. 2 LLG, sGS 213.51.
+[^24]: Art. 3 LLG, sGS 213.51.
+[^25]: sGS 213.51.
+[^26]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+[^27]: Der Vollzugsbeginn wird nicht aufgeführt.
