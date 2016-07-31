@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordinanza del 2 dicembre 1996 sulle borse e il commercio di valori mobiliari (Ordinanza sulle borse, OBVM)"
 short: "OBVM"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20160101-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle borse e il commercio di valori mobiliari
 954.11
 
 (Ordinanza sulle borse, OBVM)
-del 2 dicembre 1996 (Stato 1° gennaio 2016)
+del 2 dicembre 1996 (Stato 1° agosto 2016)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 24 marzo 19951 sulle borse e il commercio di valori
@@ -660,13 +660,11 @@ b.
 
 altri costi d’esercizio;
 
-c.
-
-rettifiche di valore su partecipazioni nonché ammortamenti su immobilizzazioni materiali e valori immateriali;
 Nuovo testo giusta il n. 2 dell’all. 7 all’O del 29 set. 2006 sui fondi propri e la ripartizione
 dei rischi delle banche e dei commercianti di valori mobiliari, in vigore dal 1° gen. 2007
 (RU 2006 4307).
-RS 952.03
+[RU 2006 4307, 2007 1073, 2008 5363 all. n. 8, 2009 6101, 2010 5429. RU 2012 5441
+art. 149]. Vedi ora l’O del 1° giu. 2012 (RS 952.03).
 RS 952.02
 Nuovo testo giusta il n. 6 dell’all. 2 all’O del 30 apr. 2014 sulle banche, in vigore dal
 1° gen. 2015 (RU 2014 1269).
@@ -678,9 +676,14 @@ Nuovo testo giusta il n. 3 all’all. 6 dell’O del 1° giu. 2012 sui fondi pro
 9
 
 954.11
-d.
 
 Borse e commercio di valori mobiliari
+
+c.
+
+rettifiche di valore su partecipazioni nonché ammortamenti su immobilizzazioni materiali e valori immateriali;
+
+d.
 
 variazioni di accantonamenti e altre rettifiche di valore, nonché perdite nella
 misura in cui è documentata una spesa netta.36
@@ -718,7 +721,6 @@ conto sia a quelle effettuate per conto di clienti.
 4 La FINMA determina quali informazioni sono necessarie e in quale forma debbano
 
 essere registrate.
-
 36
 37
 38
@@ -1207,19 +1209,16 @@ Nuovo testo giusta il n. I dell’O del 10 apr. 2013, in vigore dal 1° mag. 201
 17
 
 954.11
-Art. 58a57
 
 Borse e commercio di valori mobiliari
 
-Disposizione transitoria della modifica del 25 novembre 2015
+Art. 58a57
+1 Gli obblighi di cui agli articoli 30 capoverso 2 e 31 capoversi 1 lettera d e 2 devono
 
-1 Gli obblighi di cui agli articoli 30 capoverso 2 e 31 capoverso 4 lettera d e capo-
+essere adempiuti al più tardi dal 1° gennaio 2018.
+2 Fino al 31 dicembre 2017 la deroga all’obbligo di comunicazione di cui all’arti-
 
-verso 2 devono essere adempiuti al più tardi 12 mesi dopo l’entrata in vigore della
-presente ordinanza.
-2 Fino al 1° gennaio 2017 la deroga all’obbligo di comunicazione di cui all’artico-
-
-lo 31 capoverso 4 può essere fatta valere senza un accordo di cui all’articolo 32
+colo 31 capoverso 4 può essere fatta valere senza un accordo secondo l’articolo 32
 capoverso 3 LInFi o uno scambio di informazioni tra la FINMA e la competente
 autorità estera di vigilanza.
 Art. 59
@@ -1234,11 +1233,13 @@ so 2.
 sarà stabilita ulteriormente.58
 
 57
+
 58
 
 18
 
-Introdotto dal n. 12 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, in
-vigore dal 1° gen. 2016 (RU 2015 5413).
+Introdotto dal n. 12 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria
+(RU 2015 5413). Nuovo testo giusta il n. II dell’O del 29 giu. 2016, in vigore dal 1° ago.
+2016 (RU 2016 2703).
 L’entrata in vigore è stata fissata al 1° gen. 1998 dall’art. 2 dell’O del 13 ago. 1997
 (RU 1997 2044).
