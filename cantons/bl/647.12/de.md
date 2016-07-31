@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2013-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/647.12/versions/1596/show_as_json"
+version: "2016-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/647.12/versions/1751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Schulleitung und die Schulsekretariate \*
 
-Vom 13.05.2003 (Stand 01.08.2013)
+Vom 13.05.2003 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>2</sup> Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz (Rektor/Rektorin). Co-Vorsitzende sind möglich.
 
-<sup>3</sup> Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
+<sup>3</sup> … \*
 
 <sup>4</sup> Im Übrigen konstituiert sich die Schulleitung selbst.
 
@@ -59,9 +59,11 @@ beschliesst:
 
 <sup>1</sup> Offene Schulleitungsstellen sind öffentlich auszuschreiben.
 
-<sup>2</sup> Der Schulrat legt nach Rücksprache mit einer Vertretung des Lehrerinnen- und Lehrerkonvents den Ablauf des Auswahlverfahrens fest.
+<sup>2</sup> Der Schulrat legt unter Mitwirkung der Schulleitung sowie der Vertretung des Lehrerinnen- und Lehrerkonvents und der Vertretung der Schülerinnen und Schüler der Sekundarstufe II im Schulrat den Ablauf des Auswahlverfahrens fest. \*
 
-<sup>3</sup> Der Lehrerinnen- und Lehrerkonvent hat das Recht, seine Empfehlungen vor dem Schulrat zu vertreten.
+<sup>3</sup> Die Schulleitung sowie die Vertretung des Lehrerinnen- und Lehrerkonvents und die Vertretung der Schülerinnen und Schüler der Sekundarstufe II im Schulrat können Empfehlungen zu den Anforderungskriterien und zu den Bewerberinnen und Bewerbern abgeben. \*
+
+<sup>4</sup> Alle Beteiligten am Auswahlverfahren und der abschliessenden Wahl des Schulleitungsmitglieds unterstehen der Schweigepflicht. \*
 
 ###### § 5 Ausbildungsvoraussetzungen
 
@@ -140,11 +142,11 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitungsmitglieder mit pädagogischer Ausbildung werden für ihre Schulleitungstätigkeit in folgende Lohnklassen eingereiht:
 
-- a. Kindergarten ohne Vorschul Heilpädagogik (VSH): Lohnklasse 12;
-- b. Kindergarten mit Vorschul Heilpädagogik (VSH): Lohnklasse 11;
-- c. Primarschule ohne Integrative Schulungsform (ISF) und Kleinklassen (KK): Lohnklasse 11;
-- d. Primarschule mit Integrativer Schulungsform (ISF) und Kleinklassen (KK): Lohnklasse 10;
-- e. Sekundarschule (inkl. Werkjahr): Lohnklasse 9.
+- a. Kindergarten ohne Vorschul Heilpädagogik (VSH)
+- b. Kindergarten mit Vorschul Heilpädagogik (VSH)
+- c. Primarschule ohne Integrative Schulungsform (ISF) und Kleinklassen (KK)
+- d. Primarschule mit Integrativer Schulungsform (ISF) und Kleinklassen (KK)
+- e. Sekundarschule (inkl. Werkjahr)
 
 <sup>2</sup> Die Einreihung in die höhere Lohnklasse gemäss Buchstaben b und d setzt voraus, dass an der Schule mindestens 10 Kinder im Umfang von mindestens 14 Lektionen VSH, ISF oder KK-Unterricht in Anspruch nehmen.
 
@@ -172,12 +174,12 @@ beschliesst:
 
 <sup>1</sup> Den Schulen der Sekundarstufe II stehen für Schulleitungsaufgaben folgende Stellenprozente zur Verfügung:
 
-- a. Berufsfachschulen Liestal, Münchenstein und Muttenz: je 240%;
-- b. Berufsfachschule Muttenz für die Führung der Kantonalen Techniker / innenschule für Informatik (KTSI): 30%;
-- c. Gymnasien Muttenz, Münchenstein, Oberwil: je 295%;
-- d. Gymnasium Liestal: 365%;
-- e. Gymnasium Laufental-Thierstein: 225%;
-- f. Amt für Berufsbildung und Berufsberatung für die besonderen Schulleitungsaufgaben: 100%.
+- a. Berufsfachschulen Liestal, Münchenstein und Muttenz
+- b. Berufsfachschule Muttenz für die Führung der Kantonalen Techniker / innenschule für Informatik (KTSI)
+- c. Gymnasien Muttenz, Münchenstein, Oberwil
+- d. Gymnasium Liestal
+- e. Gymnasium Laufental-Thierstein
+- f. Amt für Berufsbildung und Berufsberatung für die besonderen Schulleitungsaufgaben
 
 <sup>2</sup> Dem Gymnasium, dessen Rektorin oder Rektor die Dienstelle Gymnasien leitet, stehen zusätzliche Personalressourcen im Umfang von maximal 70% zur Verfügung. Diese können in der Schulleitung oder im administrativen Bereich eingesetzt werden.
 
@@ -442,6 +444,10 @@ GS 34.1027
 | 25.06.2013 | 01.08.2013 | § 28 Abs. 4 | geändert | GS 38.200 |
 | 25.06.2013 | 01.08.2013 | § 29 | aufgehoben | GS 38.200 |
 | 25.06.2013 | 01.08.2013 | § 30 | aufgehoben | GS 38.200 |
+| 23.08.2016 | 01.08.2016 | § 3 Abs. 3 | aufgehoben | GS 2016.036 |
+| 23.08.2016 | 01.08.2016 | § 4 Abs. 2 | geändert | GS 2016.036 |
+| 23.08.2016 | 01.08.2016 | § 4 Abs. 3 | geändert | GS 2016.036 |
+| 23.08.2016 | 01.08.2016 | § 4 Abs. 4 | eingefügt | GS 2016.036 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -453,6 +459,10 @@ GS 34.1027
 | § 2 | 09.02.2010 | 01.02.2010 | Titel geändert | GS 37.21 |
 | § 2 Abs. 2 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
 | § 3 Abs. 1<sup>bis</sup> | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
+| § 3 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
+| § 4 Abs. 2 | 23.08.2016 | 01.08.2016 | geändert | GS 2016.036 |
+| § 4 Abs. 3 | 23.08.2016 | 01.08.2016 | geändert | GS 2016.036 |
+| § 4 Abs. 4 | 23.08.2016 | 01.08.2016 | eingefügt | GS 2016.036 |
 | § 7 Abs. 1 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
 | § 8 Abs. 1 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
 | Titel 3 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
