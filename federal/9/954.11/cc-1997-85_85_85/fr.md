@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordonnance du 2 décembre 1996 sur les bourses et le commerce des valeurs mobilières (Ordonnance sur les bourses, OBVM)"
 short: "OBVM"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20160101-fr-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20160801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les bourses et le commerce des valeurs mobilières
 954.11
 
 (Ordonnance sur les bourses, OBVM)
-du 2 décembre 1996 (Etat le 1er janvier 2016)
+du 2 décembre 1996 (Etat le 1er août 2016)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs
@@ -130,6 +130,10 @@ compte ou pour le compte de tiers.
 
 commerce de valeurs mobilières à court terme pour leur compte et proposent au
 public, en permanence ou sur demande, un cours pour certaines valeurs mobilières.
+5 Sont réputés agir pour le compte de clients les négociants qui, à titre professionnel,
+
+font le commerce de valeurs mobilières en leur nom propre mais pour le compte de
+clients et qui:
 
 8
 
@@ -144,18 +148,13 @@ ch. 135. RO 2006 5379 annexe ch. I]. Voir actuellement la loi du 23 juin 2006 su
 [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3, 2363 annexe
 ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679 2000 2355 annexe ch. 28,
 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3].
-Voir actuellement la loi du 17 déc. 2004 sur la surveillance des assurances
-(RS 961.01)
+Voir actuellement la loi du 17 déc. 2004 sur la surveillance des assurances (RS 961.01).
 RS 831.40
 
 954.11
 
 O sur les bourses
 
-5 Sont réputés agir pour le compte de clients les négociants qui, à titre professionnel,
-
-font le commerce de valeurs mobilières en leur nom propre mais pour le compte de
-clients et qui:
 a.
 
 tiennent eux-mêmes ou par l’intermédiaire de tiers, pour ces clients, des
@@ -193,12 +192,15 @@ Art. 6 à 912
 Art. 1013
 Art. 11 à 1314
 Art. 13a15
+Art. 14 à 1616
 
 11
 12
 13
 14
 15
+
+16
 
 Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
 financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
@@ -210,14 +212,14 @@ Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastr
 financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
 Introduit par le ch. 4 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés financiers (RO 2014 4295). Abrogé par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur
 l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
+Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
+financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
 
 3
 
 954.11
 
 Bourses et commerce des valeurs mobilières
-
-Art. 14 à 1616
 
 Chapitre 3
 Section 1
@@ -275,13 +277,6 @@ Définition du champ d’activité
 activités dans ses statuts, ses contrats de société ou ses règlements.
 2 Il indique notamment:
 
-16
-17
-18
-19
-
-4
-
 a.
 
 les genres de valeurs mobilières dont il fait le commerce et les autres affaires
@@ -295,12 +290,21 @@ c.
 
 le genre de clientèle pour laquelle il traite.
 
-Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+3 Le champ et le rayon géographique des activités doivent correspondre aux ressour-
+
+ces financières et à l’organisation administrative du négociant.
+4 Le négociant indique à la FINMA les bourses suisses et étrangères auxquelles il
+
+entend s’affilier.
+
+17
+18
+19
+
+4
+
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 Nouvelle expression selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
@@ -308,12 +312,6 @@ marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
 O sur les bourses
 
-3 Le champ et le rayon géographique des activités doivent correspondre aux ressour-
-
-ces financières et à l’organisation administrative du négociant.
-4 Le négociant indique à la FINMA les bourses suisses et étrangères auxquelles il
-
-entend s’affilier.
 5 Le négociant qui envisage d’exploiter à l’étranger une filiale, une succursale ou
 
 une représentation communique à la FINMA toutes les informations nécessaires à
@@ -383,8 +381,7 @@ l’obligation d’instituer un organe interne de révision.
 21
 
 Cet art. a actuellement une nouvelle teneur.
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
 5
 
@@ -591,23 +588,21 @@ Acquisition et aliénation de participations prépondérantes
 
 ment ou indirectement, une participation prépondérante dans le capital d’un négociant organisé selon le droit suisse est tenue d’en informer préalablement la FINMA.
 Ce devoir d’information vaut également lorsqu’elle envisage d’augmenter ou de
+diminuer une telle participation et que ladite participation atteint ou dépasse les
 26
 27
 28
 
 8
 
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-Cet art. est abrogé. Voir actuellement: la LF du 3 oct. 2008 sur les titres intermédiés
-(RS 957.1).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Art. abrogé. Voir actuellement: la LF du 3 oct. 2008 sur les titres intermédiés (RS 957.1).
 RS 952.02
 
 954.11
 
 O sur les bourses
 
-diminuer une telle participation et que ladite participation atteint ou dépasse les
 seuils de 20, 33 ou 50 % du capital ou des droits de vote, ou descend en dessous de
 ces seuils.
 2 Les
@@ -661,7 +656,8 @@ plus courts.
 
 Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
 en vigueur depuis le 1er janv. 2007 (RO 2006 4307).
-RS 952.03
+[RO 2006 4307, 2008 5363 annexe ch. 8, 2009 6101, 2010 5429. RO 2012 5441 art. 149].
+Voir actuellement l’O du 6 juin 2012 sur les fonds propres (RS 952.03).
 RS 952.02
 Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 30 avril 2014 sur les banques, en
 vigueur depuis le 1er janv. 2015 (RO 2014 1269).
@@ -746,8 +742,7 @@ RS 952.0
 RS 952.06
 Nouvelle teneur selon le ch. 2 de l’annexe 4 à l’O du 25 juin 2014, en vigueur depuis le
 1er janv. 2015 (RO 2014 2321).
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
 954.11
 
@@ -1278,12 +1273,11 @@ Art. 58a57
 
 Disposition transitoire de la modification du 25 novembre 2015
 
-1 Les obligations énoncées aux art. 30, al. 2, et 31, al. 1, let. d, et al. 2, doivent être
+1 Les obligations énoncées aux art. 30, al. 2, et 31, al. 1, let. d, et 2, doivent être
 
-remplies au plus tard douze mois après l’entrée en vigueur de la présente ordonnance.
-2 Jusqu’au
+remplies au plus tard à compter du 1er janvier 2018.
+2 Jusqu’au 31 décembre 2017, la dérogation à l’obligation de déclarer prévue à
 
-1er janvier 2017, la dérogation à l’obligation de déclarer prévue à
 l’art. 31, al. 4, peut être obtenue sans convention selon l’art. 32, al. 3, LIMF ni
 échange d’informations entre la FINMA et l’autorité de surveillance étrangère
 compétente.
@@ -1299,6 +1293,7 @@ ment.58
 55
 56
 57
+
 58
 
 18
@@ -1306,6 +1301,7 @@ ment.58
 Les mod. peuvent être consultées au RO 1997 85.
 Nouvelle teneur selon le ch. I à l’O du 10 avril 2013, en vigueur depuis le 1er mai 2013
 (RO 2013 1111).
-Introduit par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+Introduit par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers (RO 2015 5413). Nouvelle teneur selon le ch. II de l’O du 29 juin 2016,
+en vigueur depuis le 1er août 2016 (RO 2016 2703).
 L’entrée en vigueur a été fixée au 1er janv. 1998 par l’art. 2 à l’O du 13 août 1997
 (RO 1997 2044).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Verordnung vom 2. Dezember 1996 über die Börsen und den Effektenhandel (Börsenverordnung, BEHV)"
 short: "BEHV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20160101-de-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20160801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 954.11
 
 (Börsenverordnung, BEHV)
-vom 2. Dezember 1996 (Stand am 1. Januar 2016)
+vom 2. Dezember 1996 (Stand am 1. August 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 19951 über die Börsen
@@ -182,7 +182,7 @@ Art. 4 und 511
 Art. 6–912
 Art. 1013
 Art. 11–1314
-Art. 13a15<
+Art. 13a15
 Art. 14–1616
 
 11
@@ -632,7 +632,8 @@ Vollkosten betragen, wenn:
 
 Fassung gemäss Anhang 7 Ziff. 2 der Eigenmittelverordnung vom 29. Sept. 2006,
 in Kraft seit 1. Jan. 2007 (AS 2006 4307).
-SR 952.03
+[AS 2006 4307, 2008 5363 Anhang Ziff. 8, 2009 6101, 2010 5429 und 2012 3539. AS
+2012 5441 Art. 149]. Siehe heute die V vom 1. Juni 2012 (SR 952.03).
 SR 952.02
 Fassung gemäss Anhang 2 Ziff. 6 der Bankenverordnung vom 30. April 2014, in Kraft
 seit 1. Jan. 2015 (AS 2014 1269).
@@ -1221,16 +1222,14 @@ Art. 58a56
 
 Übergangsbestimmung zur Änderung vom 25. November 2015
 
-1 Die Pflichten nach den Artikeln 30 Absatz 2 und 31 Absatz 1 Buchstabe d und
+1 Die Pflichten nach den Artikeln 30 Absatz 2 sowie 31 Absätze 1 Buchstabe d und
 
-Absatz 2 sind spätestens zwölf Monate ab dem Inkrafttreten dieser Verordnung zu
-erfüllen.
+2 sind spätestens ab dem 1. Januar 2018 zu erfüllen.
 2 Die
 
 Ausnahme von der Meldepflicht nach Artikel 31 Absatz 4 kann bis zum
-1. Januar 2017 ohne Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder einem
-Informationsaustausch zwischen der FINMA und der zuständigen ausländischen
-Aufsichtsbehörde in Anspruch genommen werden.
+31. Dezember 2017 ohne eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder
+ohne einen Informationsaustausch zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde in Anspruch genommen werden.
 
 54
 55
@@ -1242,7 +1241,8 @@ Die Änderungen können unter AS 1997 85 konsultiert werden.
 Fassung gemäss Ziff. I der V vom 10. April 2013, in Kraft seit 1. Mai 2013
 (AS 2013 1111).
 Eingefügt durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+25. Nov. 2015 (AS 2015 5413). Fassung gemäss Ziff. II der V vom 29. Juni, 2016 in
+Kraft seit 1. Aug. 2016 (AS 2016 2703).
 
 Börsenverordnung
 
