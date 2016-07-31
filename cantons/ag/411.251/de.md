@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.251"
 title: "Verordnung über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/1578/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/1579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/609"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Beteiligung der Gemeinden am Personalaufwand
 der Volksschulen und Kindergärten *
 (Gemeindebeteiligungsverordnung, GbV)
-Vom 16. November 2005 (Stand 1. August 2015)
+Vom 16. November 2005 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 2 des Dekrets über die Beteiligung am Personalaufwand der
@@ -36,8 +36,7 @@ a) Funktionen
 1
 Der Kanton übernimmt im Rahmen des lehrplanmässigen Unterrichts für folgende
 Funktionen den vollen Personalaufwand ohne Beteiligung der Gemeinden:
-a)
-Musikalische Grundschulung,
+a) * …
 b)
 Deutsch als Zweitsprache,
 c)
@@ -56,12 +55,12 @@ AGS 2005 S. 700
 
 411.251
 e) *
-f)
+f) *
 g) *
 h) *
 
 …
-Berufswahljahr,
+…
 …
 Assistenzperson Volksschule und Lehrperson im Bereich der Krisenassistenz
 sowie im Bereich der vom Kanton zugeteilten Zusatzlektionen für Gemeinden
@@ -115,6 +114,8 @@ Beschluss
 27.06.2012
 26.03.2014
 21.01.2015
+09.12.2015
+09.12.2015
 
 Inkrafttreten
 01.01.2010
@@ -126,6 +127,8 @@ Inkrafttreten
 01.08.2013
 01.08.2014
 01.08.2015
+01.08.2016
+01.08.2016
 
 Element
 Erlasstitel
@@ -137,6 +140,8 @@ Erlasstitel
 § 2 Abs. 1, lit. i)
 § 2 Abs. 2
 § 2 Abs. 1, lit. e)
+§ 2 Abs. 1, lit. a)
+§ 2 Abs. 1, lit. f)
 
 Änderung
 geändert
@@ -147,6 +152,8 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
 aufgehoben
 
 AGS Fundstelle
@@ -159,6 +166,8 @@ AGS 2012/7-13
 AGS 2012/7-13
 AGS 2014/3-14
 AGS 2015/2-3
+AGS 2016/3-8
+AGS 2016/3-9
 
 3
 
@@ -168,8 +177,10 @@ AGS 2015/2-3
 Element
 Erlasstitel
 § 1 Abs. 2
+§ 2 Abs. 1, lit. a)
 § 2 Abs. 1, lit. d)
 § 2 Abs. 1, lit. e)
+§ 2 Abs. 1, lit. f)
 § 2 Abs. 1, lit. g)
 § 2 Abs. 1, lit. h)
 § 2 Abs. 1, lit. i)
@@ -181,8 +192,10 @@ Erlasstitel
 Beschluss
 16.12.2009
 11.05.2011
+09.12.2015
 16.12.2009
 21.01.2015
+09.12.2015
 16.12.2009
 27.06.2012
 27.06.2012
@@ -192,8 +205,10 @@ Beschluss
 Inkrafttreten
 01.01.2010
 01.08.2011
+01.08.2016
 01.01.2010
 01.08.2015
+01.08.2016
 01.01.2010
 01.08.2013
 01.08.2013
@@ -206,6 +221,8 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -214,8 +231,10 @@ aufgehoben
 AGS Fundstelle
 AGS2010 S.28
 AGS 2011/3-30
+AGS 2016/3-8
 AGS2010 S. 28
 AGS 2015/2-3
+AGS 2016/3-9
 AGS2010 S. 28
 AGS 2012/7-13
 AGS 2012/7-13
