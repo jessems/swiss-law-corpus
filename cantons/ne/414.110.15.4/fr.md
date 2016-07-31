@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.4"
 title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle 3+1 (concentré) en école à plein temps"
 lang: "fr"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/64655/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/64658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12432"
 format: "pdf"
 ---
@@ -22,9 +22,9 @@ temps
 
 Etat au
 er
-1 avril 2016
+1 août 2016
 
-La Cheffe du Département de l'éducation et de la famille,
+La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
 20021);
 vu l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée
@@ -635,13 +635,13 @@ interdisciplinaire
 
 note d'école (TIB) et note du TIP
 
-Art. 37 1Le travail interdisciplinaire constitue une branche de la maturité
+Art. 372) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
 2
 
 Il comprend à parts égales, la note du travail interdisciplinaire centré sur un
-projet (TIP) et la note d'école (TIB), la moyenne est arrondie à la première
-décimale.
+projet (TIP) et la note d'école (TIB), la moyenne est arrondie au demi-point ou
+à l'entier.
 3
 
 La note du TIP se compose à parts égales de l'évaluation de la démarche, du
@@ -666,10 +666,15 @@ Elles sont arrondies au demi-point ou à l'entier.
 
 Note d'examen
 
-8
-
 Art. 39 1La note d'examen dans les branches CFC est arrondie au demi-point
 ou à l'entier.
+2)
+
+8
+
+er
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
 
 414.110.15.4
 2
@@ -710,7 +715,7 @@ d'examen en cours et ne peuvent pas consulter leurs épreuves.
 Notes de CFC et
 MP
 
-Art. 422)
+Art. 423)
 suit:
 
 1
@@ -789,7 +794,7 @@ moyenne arrondie au dixième
 
 Pour la MP, les branches suivantes sont prises en compte:
 
-2)
+3)
 
 er
 
@@ -972,7 +977,7 @@ Recours
 Art. 52 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
 selon la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19793).
+19794).
 
 Entrée en vigueur
 
@@ -987,7 +992,7 @@ présent règlement. Ils seront considérés comme répétants.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-3)
+4)
 
 12
 
