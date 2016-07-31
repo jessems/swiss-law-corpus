@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/642.11/versions/1452/show_as_json"
+version: "2016-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/642.11/versions/1791/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Sekundarschule
 
-Vom 13.05.2003 (Stand 01.01.2016)
+Vom 13.05.2003 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -48,7 +48,7 @@ beschliesst:
 - a. die Schulleitung bei ungewöhnlichen Witterungsverhältnissen im Einzugsgebiet der Schule;
 - b. der Schulrat bei Anlässen im Einzugsgebiet der Schule;
 - c. die Bildungs-, Kultur- und Sportdirektion bei Anlässen von kantonaler und überkantonaler Bedeutung;
-- d. der kantonale Krisenstab in Katastrophensituationen.
+- d. der Kantonale Krisenstab in Katastrophensituationen.
 
 ###### § 4a \* Schuleinstellungen für die Umsetzung der Bildungsharmonisierung
 
@@ -66,13 +66,13 @@ beschliesst:
 
 <sup>3</sup> Die tägliche Unterrichtsdauer einschliesslich Freifächer darf für die einzelnen Schülerinnen und Schüler nicht mehr als 9 Lektionen betragen. Die Schulleitung entscheidet über Ausnahmen.
 
-###### § 5a \* Höchststundenzahl
+###### § 5a \* Maximale Lektionenzahl \*
 
-<sup>1</sup> Die wöchentliche Höchststundenzahl der Schülerinnen und Schüler beträgt in der 1. und 2. Klasse 34 Lektionen und in der 3. und 4. Klasse 35 Lektionen.
+<sup>1</sup> Die wöchentliche, maximale Lektionenzahl der Schülerinnen und Schüler beträgt 36 Lektionen. \*
 
-<sup>2</sup> Für die Höchststundenzahl nicht angerechnet wird der Religionsunterricht und der Unterricht an der Musikschule.
+<sup>2</sup> Für die maximale Lektionenzahl nicht angerechnet wird der Religionsunterricht und der Unterricht an der Musikschule. \*
 
-<sup>3</sup> Eine Überschreitung der Höchststundenzahl für den den Besuch des Hauswirtschaftsunterrichts ist möglich.
+<sup>3</sup> … \*
 
 ###### § 6 Haus- und Absenzenordnung
 
@@ -111,39 +111,30 @@ beschliesst:
 
 ###### § 11 Kurs- und Abteilungsgrössen
 
-<sup>1</sup> Bei der Bildung der Kurse und Abteilungen sind folgende Kurs- und Abteilungsgrössen einzuhalten: \*
+<sup>1</sup> Bei der Bildung der Kurse und Abteilungen sind in allen Leistungszügen folgende Kurs- und Abteilungsgrössen einzuhalten: \*
 
-- 1. Anforderungsniveau A
-  -  Sport: mind. 10, max. 20
-  -  Textiles Gestalten/Werken/Hauswirtschaft: mind. 7, max. 13
-  -  Textiles Gestalten/Werken Hauswirtschaft in Kleinklasse: mind. 6, max. 9
-  -  Wahlfächer: mind. 10, max. 20
-  -  Praktika: mind. 8, max. 13
-  -  ergänzendes Angebot: mind. 10, max. 20
-- 2. Anforderungsniveau E und P
-  -  Sport: mind. 13, max. 26
-  -  Textiles Gestalten/Werken/Hauswirtschaft: mind. 7, max. 13
-  -  Textiles Gestalten/Werken Hauswirtschaft in Kleinklasse: -
-  -  Wahlfächer: mind. 12, max. 26
-  -  Praktika: mind. 10, max. 15
-  -  ergänzendes Angebot: mind. 12, max. 26
+- 1. \* …
+- 2. \* …
+- a. \* im Fach Sport mindestens 10 und höchstens 24 Schülerinnen und Schüler;
+- b. \* in der Hauswirtschaft sowie in den Fächern Textiles und Technisches Gestalten mindestens 8 und höchstens 13 Schülerinnen und Schüler;
+- c. \* in den Wahlpflichtfächern (ausser Textiles und Technisches Gestalten) mindestens 10 und höchstens 24 Schülerinnen und Schüler.
 
-<sup>2</sup> Bei Kursen, welche sich aus Schülerinnen und Schülern aus allen 3 Anforderungsniveaus zusammensetzen, entscheidet die Schulleitung, ob die Kursbildung gemäss den Kurs- und Abteilungsgrössen für das Anforderungsniveau A oder nach denjenigen für die Anforderungsniveaus E und P erfolgt.
+<sup>2</sup> … \*
 
 <sup>3</sup> Aus besonderen Gründen kann die Schulleitung in Absprache mit dem Amt für Volksschulen Ausnahmen bewilligen.
 
-###### § 11a \* Lektionen für Praktika und das ergänzende Angebot
+###### § 11a \* Lektionen für das Ergänzende Angebot und die Projektarbeit \*
 
-<sup>1</sup> In jeder Klasse können während eines Ausbildungszyklus (1. bis 4. Klasse) im Pflichtbereich insgesamt 3 Jahreslektionen als Praktikum gestaltet werden. Die Praktika werden im Schulprogramm ausgewiesen.
+<sup>1</sup> Jeder Klasse stehen von der 1. bis 3. Sekundarschule insgesamt 6 Jahreslektionen für das Ergänzende Angebot zur Verfügung. Die Verwendung wird im Schulprogramm ausgewiesen. \*
 
-<sup>2</sup> Für die Bereitstellung des ergänzenden Angebots entsprechend den Bestimmungen des Stufenlehrplans Sekundarschule steht der Schulleitung maximal folgende Anzahl Jahreslektionen zur Verfügung: \*
+<sup>2</sup> In der Regel wird für die Projektarbeit pro 3. Klasse 1 Jahreslektion aus dem Ergänzenden Angebot eingesetzt. \*
 
-- a. 1. Klasse: 3 Lektionen pro Klasse,
-- b. 2. Klasse: 2 Lektionen pro Klasse,
-- c. 3. Klasse Niveau A und E: 3 Lektionen pro Klasse
-- d. 3. Klasse Niveau P: 2 Lektionen pro Klasse
-- e. 4. Klasse Niveau A und P: 2 Lektionen pro Klasse
-- f. 4. Klasse Niveau E: 3 Lektionen pro Klasse
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
+- f. \* …
 
 ###### § 12 Kleinklassen im Anforderungsniveau A, Integrationsklassen
 
@@ -219,8 +210,8 @@ beschliesst:
 
 <sup>3</sup> Die Schulleitung des Werkjahres hat in Bezug auf ihre Schülerinnen und Schüler insbesondere folgende Aufgaben:
 
-- a. sie teilt sie einem Schulort ihrer Schule zu;
-- b. sie veranlasst bei Bedarf ihre Anmeldung bei der Invalidenversicherung durch die Erziehungsberechtigten ;
+- a. Sie teilt sie einem Schulort ihrer Schule zu;
+- b. sie veranlasst bei Bedarf ihre Anmeldung bei der Invalidenversicherung durch die Erziehungsberechtigten;
 - c. sie sorgt für ihre Betreuung über die Mittagszeit.
 
 <sup>4</sup> Für verschiedene Betreuungsaufgaben wie Gemeinschaftskochen, Mittagszeit, Berufswahlvorbereitung und Nachbetreuung steht pro Klasse ein Pool von 6,8 Lektionen zur Verfügung.
@@ -277,7 +268,7 @@ beschliesst:
 
 <sup>2</sup> Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
 
-<sup>3</sup> Der Intensivkurs umfasst pro Schulwoche 6 - 8 Lektionen.
+<sup>3</sup> Der Intensivkurs umfasst pro Schulwoche 6 bis 8 Lektionen.
 
 <sup>4</sup> Er dauert längstens 1 Jahr.
 
@@ -424,14 +415,14 @@ beschliesst:
 
 ###### § 39a \* Kostenbeiträge der Erziehungsberechtigten
 
-<sup>1</sup> Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms einen Beitrag an die Kosten von Schulveranstaltungen ausserhalb des Unterrichts von mindestens 15 Franken pro Tag bzw. die effektiven Kosten, sofern diese unter 15 Franken liegen.
+<sup>1</sup> Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms einen Beitrag an die Kosten von Schulveranstaltungen ausserhalb des Unterrichts von mindestens CHF 15 pro Tag bzw. die effektiven Kosten, sofern diese unter CHF 15 liegen.
 
 <sup>2</sup> Der Kostenbeitrag für Lager beträgt:
 
-- a. für ein Sommerlager höchstens 30 Franken pro Tag,
-- b. für ein Winterlager höchstens 40 Franken pro Tag.
+- a. für ein Sommerlager höchstens CHF 30 pro Tag;
+- b. für ein Winterlager höchstens CHF 40 pro Tag.
 
-<sup>3</sup> Für obligatorische eintägige Exkursionen werden keine Kostenbeiträge erhoben.
+<sup>3</sup> Für obligatorische 1-tägige Exkursionen werden keine Kostenbeiträge erhoben.
 
 ## 5.3 Lehrerinnen und Lehrer
 
@@ -445,7 +436,7 @@ beschliesst:
 
 <sup>1</sup> Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 
-- a. er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
+- a. Er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
 - b. er arbeitet unter der Federführung der Schulleitung das Schulprogramm und schulinterne Erlasse aus;
 - c. er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
 - d. er nimmt zu wichtigen Fragen der Schule Stellung.
@@ -470,7 +461,7 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitungen haben folgenden Auftrag:
 
-- a. sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig;
+- a. Sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig;
 - b. sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
 - c. sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
 - d. sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
@@ -486,7 +477,7 @@ beschliesst:
 
 <sup>2</sup> Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz (Rektor/Rektorin). Co-Vorsitzende sind möglich.
 
-<sup>3</sup> Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
+<sup>3</sup> … \*
 
 <sup>4</sup> Im Übrigen konstituiert sich die Schulleitung selbst.
 
@@ -494,7 +485,7 @@ beschliesst:
 
 <sup>1</sup> Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
 
-- a. sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu;
+- a. Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu;
 - b. sie genehmigt die Stundenpläne;
 - c. sie besucht die Lehrerinnen und Lehrer im Unterricht;
 - d. sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die Personalakten;
@@ -517,7 +508,7 @@ beschliesst:
 
 ###### § 45a \* Jährliche Finanzkompetenz
 
-<sup>1</sup> Die Schulleitung hat eine jährliche Finanzkompetenz von höchstens 1000 Fr. pro Schule zu Lasten des Kantons.
+<sup>1</sup> Die Schulleitung hat eine jährliche Finanzkompetenz von höchstens CHF 1000 pro Schule zulasten des Kantons.
 
 ###### § 46 \* Schulleitungskonferenz
 
@@ -527,7 +518,7 @@ beschliesst:
 
 <sup>3</sup> Sie dient der Zusammenarbeit und der Orientierung der Schulleitungen zu geplanten und laufenden Aktivitäten und hat folgende Aufgaben:
 
-- a. sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die Sekundarschule betreffenden Erlassen Stellung;
+- a. Sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die Sekundarschule betreffenden Erlassen Stellung;
 - b. sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung der Sekundarschulkreise;
 - c. sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss der Schulleitungskonferenzen im Amt für Volksschulen genehmigt wird, wobei mindestens 4 Konferenzen im Jahr vorgesehen sind.
 
@@ -535,7 +526,7 @@ beschliesst:
 
 <sup>5</sup> Der Konferenzvorstand hat folgende Aufgaben:
 
-- a. er orientiert die Schulleitungen über geplante und laufende Aktivitäten und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei der operativen Unsetzung des Bildungsauftrags;
+- a. Er orientiert die Schulleitungen über geplante und laufende Aktivitäten und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei der operativen Unsetzung des Bildungsauftrags;
 - b. er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder;
 - c. er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
 
@@ -545,7 +536,7 @@ beschliesst:
 
 <sup>1</sup> Der Schulrat hat insbesondere folgende Aufgaben:
 
-- a. er verabschiedet das Budget und die Abrechnung der Schule zuhanden des Amtes für Volksschulen;
+- a. Er verabschiedet das Budget und die Abrechnung der Schule zuhanden des Amtes für Volksschulen;
 - b. er legt auf Antrag der Schulleitung deren Organisation fest;
 - c. er unterstützt die Lehrkräfte in ihrem Auftrag.
 
@@ -561,7 +552,7 @@ beschliesst:
 
 ###### § 50 Jährliche Finanzkompetenz
 
-<sup>1</sup> Der Schulrat hat eine jährliche Finanzkompetenz von höchstens 1000 Franken zulasten des Kantons.
+<sup>1</sup> Der Schulrat hat eine jährliche Finanzkompetenz von höchstens CHF 1000 zulasten des Kantons.
 
 ## 6.3 Amt für Volksschulen
 
@@ -599,14 +590,14 @@ beschliesst:
 
 <sup>1</sup> Die Lehrerin oder der Lehrer kann insbesondere folgende Massnahmen ergreifen:
 
-- a. mündliche Ermahnung,
-- b. zusätzliche Hausaufgaben,
-- c. kurze Wegweisung vom Unterricht,
-- d. Nachsitzen in der schulfreien Zeit bis zu 2 Stunden,
-- e. Aussprache mit den Erziehungsberechtigten,
-- f. schriftlicher Verweis zuhanden der Erziehungsberechtigten,
+- a. mündliche Ermahnung;
+- b. zusätzliche Hausaufgaben;
+- c. kurze Wegweisung vom Unterricht;
+- d. Nachsitzen in der schulfreien Zeit bis zu 2 Stunden;
+- e. Aussprache mit den Erziehungsberechtigten;
+- f. schriftlicher Verweis zuhanden der Erziehungsberechtigten;
 - g. \* ...
-- h. vorübergehendes Einziehen von Gegenständen, welche die körperliche, seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden,
+- h. vorübergehendes Einziehen von Gegenständen, welche die körperliche, seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 - i. Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines Schülers.
 
 <sup>2</sup> Eingezogene Gegenstände sind nach dem Ende des Vormittagsunterrichtes, spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit der Schulleitung.
@@ -617,10 +608,10 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitung kann folgende Massnahmen ergreifen:
 
-- a. Zusätzliche Arbeit in der schulfreien Zeit,
-- b. befristeter Ausschluss von einzelnen Schulfächern,
-- c. Schulausschluss bis zu 10 Schultagen, wobei die Schulleitung für die Dauer des Ausschlusses angemessene Beschäftigungs- und Betreuungsmassnahmen verfügt,
-- d. Versetzung in eine andere Klasse,
+- a. zusätzliche Arbeit in der schulfreien Zeit;
+- b. befristeter Ausschluss von einzelnen Schulfächern;
+- c. Schulausschluss bis zu 10 Schultagen, wobei die Schulleitung für die Dauer des Ausschlusses angemessene Beschäftigungs- und Betreuungsmassnahmen verfügt;
+- d. Versetzung in eine andere Klasse;
 - e. \* Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8 Wochen mit gleichzeitiger Information der Kindes- und Erwachsenenschutzbehörde.
 
 ###### § 53a \* Massnahmen des Schulrates
@@ -637,7 +628,7 @@ beschliesst:
 
 ###### § 53c \* Rechtliches Gehör
 
-<sup>1</sup> Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 52 Absatz 1 Buchstaben d-h, § 53 und § 53a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
+<sup>1</sup> Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 52 Absatz 1 Buchstaben d bis h, § 53 und § 53a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
 
 <sup>2</sup> Vor der Verfügung von Disziplinarmassnahmen der Schulleitung und des Schulrats gemäss § 53 und § 53a sind auch die Erziehungsberechtigten anzuhören.
 
@@ -649,15 +640,25 @@ beschliesst:
 
 <sup>2</sup> Bis zur Einführung des 2-jährigen Werkjahres werden die Schülerinnen und Schüler im Niveau A vom 6. bis zum 8. Schuljahr in Kleinklassen oder an ihrer Stelle mit Integrativer Schulung in Regelklassen gefördert.[^3]
 
+###### § 54a \* Übergangsbestimmung zur Änderung vom 18. Februar 2014
+
+<sup>1</sup> Für Schülerinnen und Schüler, die nach bisheriger Zählweise im Schuljahr 2016/17 die 3. und 4. Klasse, und im Schuljahr 2017/18 die 4. Klasse der Sekundarschule besuchen, gelten die §§ 5a und 11a Absatz 1 in der Fassung vom 9. November 2004[^4] sowie § 11 der Fassung vom 29. März 2011[^5].
+
+<sup>2</sup> Für die Bereitstellung des Ergänzenden Angebotes stehen in den Schuljahren 2016/17 und 2017/18 der Schulleitung maximal 2 Jahreslektionen pro Klasse zur Verfügung.
+
+<sup>3</sup> Für die Förderung von Schülerinnen und Schülern in den Fremdsprachen stehen jeder Sekundarschule in den Schuljahren 2016/17 und 2017/18 maximal je 2 Jahreslektionen zur Verfügung.
+
+<sup>4</sup> Für den ICT Grundkurs steht in den Schuljahren 2016/17, 2017/18 und 2018/19 pro 1. Sekundarschulklasse zusätzlich maximal 1 Jahreslektion zur Verfügung.
+
 # 9 Schlussbestimmungen
 
 ###### § 55 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Mit dieser Verordnung werden aufgehoben:
 
-- a. Regierungsratsverordnung vom 16. April 1963[^4] über die Aufsicht und das Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
-- b. Regierungsratsverordnung vom 4. Dezember 1984[^5] über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
-- c. Verordnung vom 28. August 2001[^6] über das Werkjahr.
+- a. Regierungsratsverordnung vom 16. April 1963[^6] über die Aufsicht und das Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
+- b. Regierungsratsverordnung vom 4. Dezember 1984[^7] über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
+- c. Verordnung vom 28. August 2001[^8] über das Werkjahr.
 
 ###### § 56 Inkrafttreten
 
@@ -697,11 +698,33 @@ GS 34.0968
 | 04.12.2012 | 01.01.2013 | § 53a Abs. 2 | geändert | wg. GS 37.1145 |
 | 11.06.2013 | 01.08.2014 | § 52 Abs. 1, Bst. g. | aufgehoben | wg. GS 38.147 |
 | 10.09.2013 | 01.08.2013 | § 39a | totalrevidiert | GS 38.255 |
+| 18.02.2014 | 01.08.2016 | § 5a | Titel geändert | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 5a Abs. 1 | geändert | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 5a Abs. 2 | geändert | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 5a Abs. 3 | aufgehoben | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11 Abs. 1 | geändert | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11 Abs. 1, Bst. 1. | aufgehoben | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11 Abs. 1, Bst. 2. | aufgehoben | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11 Abs. 1, Bst. a. | eingefügt | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11 Abs. 1, Bst. b. | eingefügt | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11 Abs. 1, Bst. c. | eingefügt | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11 Abs. 2 | aufgehoben | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11a | Titel geändert | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11a Abs. 1 | geändert | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11a Abs. 2 | geändert | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11a Abs. 2, Bst. a. | aufgehoben | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11a Abs. 2, Bst. b. | aufgehoben | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11a Abs. 2, Bst. c. | aufgehoben | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11a Abs. 2, Bst. d. | aufgehoben | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11a Abs. 2, Bst. e. | aufgehoben | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 11a Abs. 2, Bst. f. | aufgehoben | GS 2014.017 |
+| 18.02.2014 | 01.08.2016 | § 54a | eingefügt | GS 2014.017 |
 | 08.07.2014 | 01.08.2014 | § 46 | totalrevidiert | wg. GS 2014.073 |
 | 08.07.2014 | 01.08.2014 | § 51 Abs. 1 | geändert | wg. GS 2014.073 |
 | 08.07.2014 | 01.08.2014 | § 51 Abs. 2 | geändert | wg. GS 2014.073 |
 | 22.12.2015 | 01.01.2016 | § 28 Abs. 2, Bst. k. | geändert | GS 2015.097 |
 | 22.12.2015 | 01.01.2016 | § 28 Abs. 2, Bst. l. | eingefügt | GS 2015.097 |
+| 23.08.2016 | 01.08.2016 | § 44 Abs. 3 | aufgehoben | GS 2016.036 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -710,10 +733,30 @@ GS 34.0968
 | Erlass | 13.05.2003 | 01.08.2003 | Erstfassung | GS 34.0968 |
 | § 4a | 13.03.2012 | 01.08.2012 | eingefügt | GS 37.861 |
 | § 5a | 09.11.2004 | 01.08.2005 | eingefügt | GS 35.292 |
+| § 5a | 18.02.2014 | 01.08.2016 | Titel geändert | GS 2014.017 |
+| § 5a Abs. 1 | 18.02.2014 | 01.08.2016 | geändert | GS 2014.017 |
+| § 5a Abs. 2 | 18.02.2014 | 01.08.2016 | geändert | GS 2014.017 |
+| § 5a Abs. 3 | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
 | § 7 Abs. 1 | 22.08.2006 | 01.08.2007 | geändert | GS 35.966 |
 | § 11 Abs. 1 | 29.03.2011 | 01.01.2011 | geändert | GS 37.476 |
+| § 11 Abs. 1 | 18.02.2014 | 01.08.2016 | geändert | GS 2014.017 |
+| § 11 Abs. 1, Bst. 1. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
+| § 11 Abs. 1, Bst. 2. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
+| § 11 Abs. 1, Bst. a. | 18.02.2014 | 01.08.2016 | eingefügt | GS 2014.017 |
+| § 11 Abs. 1, Bst. b. | 18.02.2014 | 01.08.2016 | eingefügt | GS 2014.017 |
+| § 11 Abs. 1, Bst. c. | 18.02.2014 | 01.08.2016 | eingefügt | GS 2014.017 |
+| § 11 Abs. 2 | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
 | § 11a | 09.11.2004 | 01.08.2005 | eingefügt | GS 35.292 |
+| § 11a | 18.02.2014 | 01.08.2016 | Titel geändert | GS 2014.017 |
+| § 11a Abs. 1 | 18.02.2014 | 01.08.2016 | geändert | GS 2014.017 |
 | § 11a Abs. 2 | 29.03.2011 | 01.01.2011 | geändert | GS 37.476 |
+| § 11a Abs. 2 | 18.02.2014 | 01.08.2016 | geändert | GS 2014.017 |
+| § 11a Abs. 2, Bst. a. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
+| § 11a Abs. 2, Bst. b. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
+| § 11a Abs. 2, Bst. c. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
+| § 11a Abs. 2, Bst. d. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
+| § 11a Abs. 2, Bst. e. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
+| § 11a Abs. 2, Bst. f. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
 | § 12a | 01.03.2011 | 01.01.2011 | eingefügt | GS 37.414 |
 | § 13 | 01.03.2011 | 01.01.2011 | Titel geändert | GS 37.414 |
 | § 14 Abs. 1, Bst. d. | 10.01.2006 | 01.08.2006 | aufgehoben | GS 35.863 |
@@ -726,6 +769,7 @@ GS 34.0968
 | § 28 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.097 |
 | § 28 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.097 |
 | § 39a | 10.09.2013 | 01.08.2013 | totalrevidiert | GS 38.255 |
+| § 44 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
 | § 45a | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.863 |
 | § 46 | 08.07.2014 | 01.08.2014 | totalrevidiert | wg. GS 2014.073 |
 | § 51 Abs. 1 | 08.07.2014 | 01.08.2014 | geändert | wg. GS 2014.073 |
@@ -740,10 +784,13 @@ GS 34.0968
 | § 53a Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
 | § 53b | 16.09.2008 | 01.11.2008 | eingefügt | GS 36.763 |
 | § 53c | 16.09.2008 | 01.11.2008 | eingefügt | GS 36.763 |
+| § 54a | 18.02.2014 | 01.08.2016 | eingefügt | GS 2014.017 |
 
-[^1]: SGS 100, GS 29.276
-[^2]: SGS 640.51, GS 35.233
-[^3]: Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-[^4]: GS 22.426, SGS 647.22
-[^5]: GS 28.773, SGS 642.13
-[^6]: GS 34.250, SGS 642.53
+[^1]: GS 29.276, SGS 100
+[^2]: GS 35.0233, SGS 640.51
+[^3]: Fassung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+[^4]: GS 35.292
+[^5]: GS 37.476
+[^6]: GS 22.426, SGS 647.22
+[^7]: GS 28.773, SGS 642.13
+[^8]: GS 34.250, SGS 642.53
