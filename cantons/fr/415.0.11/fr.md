@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/22583/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/22587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -668,18 +668,14 @@ b) congé de 21 à 364 jours : le traitement est suspendu durant une période
 égale au nombre de jours d’enseignement non accomplis, majoré d’un
 nombre de jours correspondant au droit aux vacances, aux jours chômés
 et aux périodes de non-classe ; le nombre de jours où le traitement est
-suspendu est calculé comme il suit : 1)
+suspendu est calculé comme il suit :
 Nombre de jours d’enseignement non accomplis  7  52
 Nombre de jours de classe de l’année scolaire en cours
 
 c) congé d’une année et plus : le traitement est suspendu durant toute la
 période du congé.
-1) Entrée en vigueur de l’art. 41 let. b : 1.8.2016 (cf. art. 59).
-
 Art. 42
-
 Congé de mariage ou d’enregistrement d’un partenariat
-
 Le congé de mariage ou d’enregistrement d’un partenariat ne peut être pris
 que lors de l’événement qui le justifie et les jours qui le précèdent ou le
 suivent.
@@ -837,10 +833,9 @@ b) pour les enseignants et enseignantes sans contrat, les articles 48, 49 et
 versé pendant une période égale au nombre de jours d’enseignement
 accomplis, majoré d’un nombre de jours correspondant au droit aux
 vacances et jours chômés et aux périodes de non-classe. Le nombre de jours
-où le traitement est versé est calculé comme il suit : 1)
+où le traitement est versé est calculé comme il suit :
 Nombre de jours d’enseignement accomplis  7  52
 Nombre de jours de classe de l’année scolaire en cours
-1) Entrée en vigueur de l’art. 53 al. 2 : 1.8.2016 (cf. art. 59).
 
 Art. 54
 
