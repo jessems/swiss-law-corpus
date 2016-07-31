@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/1908/show_as_json"
+version: "2016-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/2240/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fachmittelschule
 
 (V FMS)
 
-Vom 19.05.2010 (Stand 01.01.2014)
+Vom 19.05.2010 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -175,7 +175,8 @@ beschliesst:
 - c) das Festlegen der Anlage der Prüfungen,
 - d) die Genehmigung der Themen und Aufgaben der Fachprüfungen,
 - e) das Festlegen der zulässigen Hilfsmittel für die schriftlichen und praktischen Prüfungen,
-- f) die Berichterstattung über die Prüfungen zuhanden der Schulkommissionen und des Departements Bildung, Kultur und Sport.
+- f) \* die Erarbeitung der Grundlagen für die Prüfungsentscheide des Departements Bildung, Kultur und Sport,
+- g) \* die Berichterstattung über die Prüfungen im Allgemeinen zuhanden der Schulkommission und des Departements Bildung, Kultur und Sport.
 
 # 4. Abschluss mit Fachmittelschulausweis
 
@@ -199,11 +200,7 @@ beschliesst:
 
 <sup>4</sup> Die Abschlussnoten werden auf halbe oder ganze Noten gerundet. Bei einem Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
 
-###### § 21 Notengebung und Antrag
-
-<sup>1</sup> Die Prüfungskommission FMS setzt die Abschlussnoten fest und stellt dem Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise Nichtbestehen des Abschlusses.
-
-<sup>2</sup> Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
+###### § 21 \* …
 
 ###### § 22 Bestehensnormen
 
@@ -328,11 +325,7 @@ beschliesst:
 
 <sup>4</sup> Die Fachmaturitätsnoten werden auf halbe oder ganze Noten gerundet. Bei einem exakten Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
 
-###### § 35 Antrag
-
-<sup>1</sup> Die Prüfungskommission FMS setzt die Fachmaturitätsnoten fest und stellt dem Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise Nichtbestehen der Fachmaturität.
-
-<sup>2</sup> Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
+###### § 35 \* …
 
 ###### § 36 Bestehensnorm
 
@@ -392,11 +385,7 @@ beschliesst:
 
 ### 5.2.3. Bestehen
 
-###### § 42 Antrag
-
-<sup>1</sup> Die Prüfungskommission FMS stellt dem Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise Nichtbestehen der Fachmaturität.
-
-<sup>2</sup> Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
+###### § 42 \* …
 
 ###### § 43 Bestehensnorm
 
@@ -492,6 +481,11 @@ Dr. Grünenfelder
 | 27.03.2013 | 01.08.2013 | § 45a | Titel geändert | 2013/3-15 |
 | 27.03.2013 | 01.08.2013 | § 45a Abs. 2 | eingefügt | 2013/3-15 |
 | 25.09.2013 | 01.01.2014 | § 2a | eingefügt | 2013/7-16 |
+| 28.10.2015 | 01.08.2016 | § 17 Abs. 2, lit. f) | geändert | 2016/3-03 |
+| 28.10.2015 | 01.08.2016 | § 17 Abs. 2, lit. g) | eingefügt | 2016/3-03 |
+| 28.10.2015 | 01.08.2016 | § 21 | aufgehoben | 2016/3-03 |
+| 28.10.2015 | 01.08.2016 | § 35 | aufgehoben | 2016/3-03 |
+| 28.10.2015 | 01.08.2016 | § 42 | aufgehoben | 2016/3-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -500,6 +494,9 @@ Dr. Grünenfelder
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 166 |
 | § 2a | 25.09.2013 | 01.01.2014 | eingefügt | 2013/7-16 |
 | § 17 Abs. 1, lit. c) | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
+| § 17 Abs. 2, lit. f) | 28.10.2015 | 01.08.2016 | geändert | 2016/3-03 |
+| § 17 Abs. 2, lit. g) | 28.10.2015 | 01.08.2016 | eingefügt | 2016/3-03 |
+| § 21 | 28.10.2015 | 01.08.2016 | aufgehoben | 2016/3-03 |
 | § 24 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-33 |
 | § 28 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | § 28 Abs. 2 | 27.03.2013 | 01.08.2013 | eingefügt | 2013/3-15 |
@@ -514,6 +511,7 @@ Dr. Grünenfelder
 | § 31a | 27.03.2013 | 01.08.2013 | eingefügt | 2013/3-15 |
 | § 34 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | § 34 Abs. 2 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
+| § 35 | 28.10.2015 | 01.08.2016 | aufgehoben | 2016/3-03 |
 | § 37 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | Titel 5.2. | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 39 Abs. 1 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
@@ -521,6 +519,7 @@ Dr. Grünenfelder
 | § 39 Abs. 3 | 02.03.2011 | 01.05.2011 | eingefügt | 2011/2-03 |
 | § 40 Abs. 1 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 41 Abs. 2 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| § 42 | 28.10.2015 | 01.08.2016 | aufgehoben | 2016/3-03 |
 | § 43 Abs. 1, lit. b) | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 45 Abs. 2, lit. d) | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | Titel 6. | 02.11.2011 | 01.01.2012 | geändert | 2011/6-19 |
