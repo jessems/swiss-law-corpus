@@ -1,146 +1,207 @@
 ---
 jurisdiction: "FR"
 number: "413.5.1"
-title: "Gesetz über die Schulzahnpflege und -prophylaxe"
+title: "Gesetz über die Schulzahnmedizin"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18395/fr"
+version: "2016-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.5.1/versions/8517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4302"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.5.1
-Loi
-du 27 septembre 1990
 
-sur la prophylaxie et les soins dentaires scolaires
+Loi sur la médecine dentaire scolaire
+
+(LMDS)
+
+du 19.12.2014 (version entrée en vigueur le 01.08.2016)
 
 Le Grand Conseil du canton de Fribourg
-Vu le message du Conseil d’Etat du 19 février 1990 ;
+
+Vu le message 2013-DSAS-70 du Conseil d'Etat du 30 septembre 2014;
+
 Sur la proposition de cette autorité,
 
-Décrète :
-Art. 1
-La présente loi a pour but de promouvoir l’hygiène bucco-dentaire et de
-lutter contre la carie, les affections parodontales et les malformations
-bucco-dentaires.
-Art. 2
-1 La présente loi a pour objet la prophylaxie, les contrôles annuels et les
-soins dentaires en faveur des enfants soumis à la scolarité obligatoire et de
-ceux des écoles enfantines.
-2 La prophylaxie comprend toutes les mesures de prévention des caries et
-parodontites et l’éducation à l’hygiène bucco-dentaire.
-3 Les soins dentaires comprennent les traitements des dents et des gencives
-et les traitements orthodontiques.
-Art. 3
-Les communes organisent les contrôles annuels et les soins dentaires
-selon l’organisation locale de l’école régie par la loi scolaire.
-2 Pour remplir leurs obligations, elles créent leur propre service ou en
-confient la tâche au Service dentaire scolaire ou, par convention, à des
-médecins dentistes privés.
-1
+Décrète:
 
-Art. 4
-1 Le Service dentaire scolaire (ci-après : le Service) est subordonné à la
+# 1 Dispositions générales
 
-Direction dont il relève 1) (ci-après : la Direction).
+###### Art. 1 But
 
-1
+<sup>1</sup> La présente loi a pour but de promouvoir l'hygiène dentaire et de lutter contre la carie, les affections parodontales et les malformations dans le domaine bucco-dentaire.
 
-Prophylaxie et soins dentaires scolaires – L
+###### Art. 2 Champ d'application
 
-413.5.1
+<sup>1</sup> La présente loi s'applique aux enfants et aux jeunes domiciliés dans le canton de Fribourg (ci-après: les élèves) en âge de scolarité obligatoire ou qui fréquentent les établissements de la scolarité obligatoire.
 
-2
+###### Art. 3 Définitions
 
-Il exécute les tâches prévues par la présente loi dans les écoles des
-communes qui lui en donnent le mandat.
-1) Actuellement : Direction de la santé et des affaires sociales.
+<sup>1</sup> Par prophylaxie, on entend l'enseignement des mesures de prévention des maladies bucco-dentaires.
 
-Art. 5
-Le Conseil d’Etat a les attributions suivantes :
-a) il décide des mesures générales de prophylaxie ;
-b) il fixe le tarif des prestations du Service ;
-c) il approuve les conventions conclues en vertu de l’article 3 al. 2 ;
-d) il désigne un médecin dentiste-conseil chargé en particulier de la
-surveillance médicale des médecins dentistes scolaires.
-Art. 6
-1 Le médecin dentiste scolaire examine au moins une fois l’an la denture et
+<sup>2</sup> Par pédodontie, on entend les mesures liées aux contrôles et aux soins dentaires prodigués aux élèves dans un cabinet dentaire.
 
-les gencives des enfants.
-2 Il avise les enfants et leurs parents des soins nécessaires.
-3 Le contrôle est obligatoire.
-4 Les enfants qui présentent un certificat datant de trois mois au plus et
+<sup>3</sup> Par orthodontie, on entend l'ensemble des mesures liées à la correction des malpositions des maxillaires et des dents.
 
-confirmant que les soins dentaires leur ont été donnés sont dispensés de
-l’examen par le dentiste scolaire.
-Art. 7
-1 Les parents ont l’obligation de faire exécuter les traitements conservateurs
+<sup>4</sup> Par contrôles, on entend la recherche de maladies dentaires au moyen d'un équipement médical complet, y compris, selon les besoins, la radiologie.
 
-indiqués par le médecin dentiste scolaire en recourant soit à celui-ci, soit à
-un médecin dentiste de leur choix. Les traitements orthodontiques sont
-facultatifs.
-2 Le médecin dentiste scolaire signale au Service les traitements qui n’ont
-pas été effectués. Le Service décide des mesures à prendre.
-Art. 8
-Les autorités scolaires collaborent avec le Service et les médecins dentistes
-scolaires à l’accomplissement des tâches prévues par la présente loi.
-Art. 9
-1…
-2…
-3
+<sup>5</sup> Par soins, on entend les soins thérapeutiques ainsi que les soins prophylactiques. Ces derniers peuvent consister en un détartrage ou en un scellement de fissures.
 
-Le Service facture aux communes les frais de contrôle et de soins
-concernant les enfants qui fréquentent les écoles dont elles ont la charge.
+<sup>6</sup> Par médecin dentiste scolaire, on entend le ou la médecin dentiste chargé-e d'effectuer les contrôles et les soins en faveur des élèves qui n'ont pas recours au ou à la médecin dentiste privé-e de leur choix.
 
-2
+###### Art. 4 Accès aux données
 
-Prophylaxie et soins dentaires scolaires – L
+<sup>1</sup> Le service chargé de la médecine dentaire scolaire[^1] (ci-après: le Service) a accès aux données qui concernent la filiation et le domicile des élèves, contenues dans la plate-forme informatique gérée par l'Etat en application de la législation sur le contrôle des habitants et des habitantes.
 
-413.5.1
+<sup>2</sup> Dans la mesure où elles sont nécessaires à l'exécution de la présente loi, les données personnelles suivantes peuvent être transférées du système informatique scolaire vers le système informatique géré par le Service et les communes: nom et prénom, année de naissance, filiation et représentation légale, domicile et établissement scolaire fréquenté.
 
-Les communes peuvent faire supporter ces frais aux parents, sous déduction
-de l’aide financière prévue à l’article 10.
-Art. 10
-1
+###### Art. 5 Protection des données
 
-Les communes octroient aux parents domiciliés sur leur territoire et
-considérés comme des personnes dans une situation économique modeste
-une aide financière pour les frais de contrôle et de soins.
-2 Elles déterminent dans un règlement les conditions auxquelles ces parents
-ont droit à l’aide financière ainsi que le montant et les modalités de
-versement de celle-ci.
-Art. 11
-Celui qui, intentionnellement ou par négligence, n’aura pas satisfait aux
-obligations prescrites par les articles 6 et 7 sera frappé d’une amende allant
-de 50 à 1000 francs, prononcée par le préfet. La procédure pénale est
-applicable.
-Art. 12
+<sup>1</sup> Le traitement des données sur la médecine dentaire scolaire est régi par la législation sur la protection des données ainsi que par les dispositions de la présente loi.
 
-1 Les décisions prises en application des articles 6 et 7 peuvent, dans les
+<sup>2</sup> Le dossier de l'élève peut être informatisé, ce dans le respect de la protection des données et à la condition que toute modification reste décelable et son auteur-e identifiable, les versions antérieures étant conservées.
 
-trente jours, faire l’objet d’une réclamation écrite des parents au médecin
-dentiste-conseil.
-2 Le médecin dentiste-conseil statue à bref délai sur la réclamation, sous
-réserve de recours à la Direction.
-Art. 13
-La loi du 16 novembre 1971 sur le Service dentaire scolaire est abrogée.
-Art. 14
-1 L’Etat s’engage à prendre à son service, au jour de l’entrée en vigueur de
+# 2 Prophylaxie
 
-la loi et selon la législation sur le statut et les traitements du personnel de
-l’Etat, le personnel médical, médical auxiliaire et administratif lié à
-l’Association fribourgeoise en faveur des soins dentaires scolaires (ciaprès : l’Association) par un contrat individuel de travail.
-2 Il reprendra, à la même date, les actifs et les passifs de l’Association.
-Art. 15
-Le Conseil d’Etat est chargé de l’exécution de cette loi, dont il fixe la date
-d’entrée en vigueur. 1)
-1) Date d'entrée en vigueur : 1er janvier 1992 (ACE 8.10.1991).
+###### Art. 6 Organisation
 
-3
+<sup>1</sup> L'Etat organise et prend en charge les mesures de prophylaxie.
 
-Prophylaxie et soins dentaires scolaires – L
+<sup>2</sup> Les communes sont libres de dispenser, à leurs frais et aux conditions minimales posées par le Service, un enseignement de la prophylaxie au sein de leurs établissements scolaires. Les articles 10 et 12 s'appliquent par analogie.
 
-413.5.1
+<sup>3</sup> L'Etat peut mettre sur pied des campagnes de prévention en faveur des enfants en âge préscolaire et des jeunes au-delà de l'âge de scolarité obligatoire.
 
-4
+###### Art. 7 Collaboration des autorités scolaires
+
+<sup>1</sup> Les autorités scolaires collaborent à la mise en œuvre de ces mesures. Elles permettent l'enseignement de la prophylaxie dans des conditions optimales.
+
+# 3 Pédodontie
+
+## 3.1 Obligation des contrôles et des soins
+
+###### Art. 8
+
+<sup>1</sup> Les représentants légaux ont l'obligation de faire contrôler les dents des élèves au moins une fois par année et de faire exécuter les soins indiqués.
+
+<sup>2</sup> Ils peuvent recourir au ou à la médecin dentiste de leur choix ou au ou à la médecin dentiste scolaire.
+
+## 3.2 Organisation des contrôles et des soins
+
+###### Art. 9 En général
+
+<sup>1</sup> Afin de garantir l'application de l'article 8, les communes assurent les contrôles et les soins obligatoires en créant leur propre service dentaire scolaire ou en concluant une convention avec un ou une médecin dentiste.
+
+<sup>2</sup> Sur demande de la commune, le Service assure l'exécution des contrôles et des soins.
+
+<sup>3</sup> Les personnes chargées de l'exécution de la loi sont soumises au secret de fonction ou au secret professionnel. Au surplus, les dispositions de la législation sur la santé relatives au secret professionnel sont applicables.
+
+###### Art. 10 Convention avec un ou une médecin dentiste
+
+<sup>1</sup> La convention conclue par la commune avec un ou une médecin dentiste doit comprendre la durée du mandat, la description précise des prestations, le tarif auquel le contrôle et les soins seront prodigués, la responsabilité civile, les dispositions d'organisation ainsi que les mesures par lesquelles la commune s'assure du respect de la convention.
+
+###### Art. 11 Exécution par le Service
+
+<sup>1</sup> Dans les cas où il doit assurer l'exécution des contrôles et des soins au sens de l'article 9 al. 2, le Service en arrête, en collaboration avec la commune, les modalités par voie de décision. Il fixe également la durée de validité de la décision.
+
+<sup>2</sup> Le Service procède aux contrôles, en principe au sein des établissements scolaires. Il prodigue les soins dans une clinique fixe qu'il peut exploiter lui-même ou avec laquelle il a conclu un mandat de prestations.
+
+<sup>3</sup> Les autorités scolaires collaborent avec le Service à l'accomplissement de ces tâches.
+
+<sup>4</sup> Le Service facture les coûts complets de ces contrôles et de ces soins à la commune de domicile ou, si l'élève est sous tutelle, à sa commune de résidence.
+
+<sup>5</sup> Le coût lié au déplacement de la clinique mobile dans les établissements scolaires fait partie intégrante des coûts facturés aux communes.
+
+<sup>6</sup> Le Service couvre l'ensemble des coûts liés à l'exécution des contrôles et des soins.
+
+###### Art. 12 Approbation des conventions et des mandats de prestations
+
+<sup>1</sup> Afin de garantir le cadre fixé aux articles 10 et 11 al. 2, les conventions et les mandats de prestations sont soumis à l'approbation de la Direction chargée de la santé[^2] (ci-après: la Direction).
+
+###### Art. 13 Attestation et exécution des soins
+
+<sup>1</sup> Les représentants légaux qui ont recours au ou à la médecin dentiste de leur choix pour le contrôle sont tenus de présenter dans le délai fixé une attestation datant d'une année au maximum. A défaut, les élèves devront se soumettre à l'examen du ou de la médecin dentiste scolaire.
+
+<sup>2</sup> L'alinéa 1 s'applique par analogie aux soins obligatoires. Le cas échéant, le ou la médecin dentiste effectue les démarches nécessaires. Si besoin est, il ou elle signale le cas au Service, qui prend alors les mesures appropriées.
+
+###### Art. 14 Prise en charge des coûts des contrôles et des soins
+
+<sup>1</sup> Les communes mettent à la charge des représentants légaux tout ou partie des coûts des contrôles et des soins prodigués par le ou la médecin dentiste scolaire, à l'exception du coût lié au déplacement de la clinique mobile au sens de l'article 11 al. 5. Une participation financière au sens de l'article 15 est réservée.
+
+###### Art. 15 Participation aux coûts des contrôles et des soins
+
+<sup>1</sup> Les communes participent aux coûts des contrôles et des soins en faveur des élèves domiciliés ou, s'ils sont sous tutelle, résidant sur leur territoire et qui se trouvent dans une situation économique modeste.
+
+<sup>2</sup> Les conditions, le montant et les modalités de versement de cette participation sont fixés dans un règlement communal de portée générale soumis à l'approbation de la Direction.
+
+# 4 Orthodontie
+
+###### Art. 16 Traitements orthodontiques
+
+<sup>1</sup> Les communes peuvent participer aux coûts des traitements orthodontiques. L'article 15 est applicable au surplus.
+
+###### Art. 17 Rôle de l'Etat
+
+<sup>1</sup> Le Service peut prodiguer des traitements orthodontiques.
+
+<sup>2</sup> Le Service facture ses prestations aux représentants légaux des élèves qui en ont bénéficié.
+
+# 5 Surveillance
+
+###### Art. 18 Suivi de l'évolution de la santé dentaire
+
+<sup>1</sup> L'Etat assure un suivi périodique de l'évolution de la santé dentaire des élèves. A cette fin, il peut mettre en œuvre des enquêtes et des études scientifiques, ce dans le respect de la protection des données.
+
+###### Art. 19 Surveillance
+
+<sup>1</sup> Le Service s'assure que les communes exécutent les tâches prévues par la présente loi.
+
+<sup>2</sup> Il dispose d'un ou d'une médecin dentiste-conseil. En cas de signalement ou de justes motifs, celui-ci ou celle-ci est autorisé-e à se rendre dans les cabinets dentaires avec lesquels les communes ont conclu une convention au sens de l'article 10, afin d'y surveiller la nature et le contenu des contrôles et des soins prodigués.
+
+<sup>3</sup> Le ou la médecin dentiste-conseil signale au Service les manquements qu'il ou elle a constatés. Le Service prend les mesures appropriées. Il peut notamment, en cas de manquement grave ou répété, exiger de la commune concernée qu'elle recoure à un ou une autre médecin dentiste.
+
+<sup>4</sup> Le Service perçoit des émoluments pour ses prestations de surveillance.
+
+# 6 Dispositions finales
+
+###### Art. 20 Sanctions pénales
+
+<sup>1</sup> La personne qui, intentionnellement ou par négligence, n'aura pas satisfait aux obligations prescrites par l'article 8 sera frappée d'une amende de 100 à 1000 francs, prononcée par le préfet.
+
+<sup>2</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice.
+
+###### Art. 21 Réclamation et recours
+
+<sup>1</sup> L'exécution des contrôles et des soins par le ou la médecin dentiste scolaire peut faire l'objet d'une réclamation écrite au ou à la médecin dentiste-conseil, dans les trente jours dès la connaissance des faits donnant lieu à réclamation. Celle-ci est en principe gratuite. En cas de réclamation manifestement abusive, le ou la médecin dentiste-conseil peut exiger le versement d'un émolument.
+
+<sup>2</sup> Le ou la médecin dentiste-conseil statue à bref délai sur la réclamation. Sa décision est sujette à recours à la Direction.
+
+<sup>3</sup> Pour le surplus, le code de procédure et de juridiction administrative[^3] est applicable.
+
+###### Art. 22 Abrogation
+
+<sup>1</sup> La loi du 27 septembre 1990 sur la prophylaxie et les soins dentaires scolaires (RSF 413.5.1) est abrogée.
+
+###### Art. 23 Referendum et entrée en vigueur
+
+<sup>1</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
+
+<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^4]
+
+2014_104
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 19.12.2014 | Acte | acte de base | 01.08.2016 | 2014_104 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 19.12.2014 | 01.08.2016 | 2014_104 |
+
+[^1]: Actuellement: Service dentaire scolaire.
+[^2]: Actuellement: Direction de la santé et des affaires sociales.
+[^3]: RSF 150.1
+[^4]: Date d'entrée en vigueur: 1<sup>er</sup> août 2016 (ACE 09.02.2015).

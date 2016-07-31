@@ -1,154 +1,207 @@
 ---
 jurisdiction: "FR"
 number: "413.5.1"
-title: "Gesetz über die Schulzahnpflege und -prophylaxe"
+title: "Gesetz über die Schulzahnmedizin"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18395/de"
+version: "2016-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.5.1/versions/8517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4302"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.5.1
-Gesetz
-vom 27. September 1990
 
-über die Schulzahnpflege und -prophylaxe
+Gesetz über die Schulzahnmedizin
+
+(SZMG)
+
+vom 19.12.2014 (Fassung in Kraft getreten am 01.08.2016)
 
 Der Grosse Rat des Kantons Freiburg
-nach Einsicht in die Botschaft des Staatsrates vom 19. Februar 1990;
+
+nach Einsicht in die Botschaft 2013-DSAS-70 des Staatsrats vom 30. September 2014;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-Art. 1
-Dieses Gesetz will die Mund- und Zahnhygiene fördern und die Karies und
-die parodontalen Schäden und die Missbildungen der Zähne bekämpfen.
-Art. 2
-1
 
-Gegenstand dieses Gesetzes sind die Prophylaxe, die jährlichen
-Kontrollen und die Zahnpflege zugunsten der schulpflichtigen Kinder und
-der Kinder der Kindergärten.
-2 Die Prophylaxe umfasst alle Massnahmen zur Verhütung von Zahnkaries
-und Parodontitis sowie die Erziehung zur Mund- und Zahnhygiene.
-3 Die zahnärztliche Pflege umfasst die Behandlung der Zähne und des
-Zahnfleisches sowie orthodontische Behandlungen.
-Art. 3
-1
+# 1 Allgemeine Bestimmungen
 
-Die Gemeinden organisieren die jährlichen Kontrollen und die
-zahnärztlichen Behandlungen; sie stützen sich dabei auf die örtliche
-Organisation der dem Schulgesetz unterstellten Schulen.
-2 Zur Erfüllung ihrer Pflichten schaffen sie einen eigenen Dienst oder
-übertragen diese Aufgabe dem Schulzahnpflegedienst oder – aufgrund einer
-Vereinbarung – privaten Zahnärzten.
-Art. 4
-1
+###### Art. 1 Zweck
 
-Der Schulzahnpflegedienst (der Dienst) ist der Direktion, der er
-angehört 1) (die Direktion), unterstellt.
+<sup>1</sup> Dieses Gesetz bezweckt die Förderung der Zahnhygiene sowie die Bekämpfung von Karies, parodontalen Schäden und Missbildungen im Mund- und Zahnbereich.
 
-1
+###### Art. 2 Geltungsbereich
 
-Schulzahnpflege und -prophylaxe – G
+<sup>1</sup> Das Gesetz gilt für die im Kanton Freiburg wohnenden Kinder und Jugendlichen (die Schülerinnen und Schüler), die im schulpflichtigen Alter sind oder die obligatorischen Schulen besuchen.
 
-413.5.1
+###### Art. 3 Begriffsbestimmungen
 
-2
+<sup>1</sup> Unter Prophylaxe versteht man den Unterricht zur Verhütung von Mund- und Zahnerkrankungen.
 
-Er erfüllt in den Schulen der Gemeinden die in diesem Gesetz
-vorgesehenen Aufgaben, die ihm von der Gemeinde übertragen wurden.
-1) Heute: Direktion für Gesundheit und Soziales.
+<sup>2</sup> Unter Pädodontie versteht man die zahnmedizinischen Kontrollen und Behandlungen der Schülerinnen und Schüler in einer zahnärztlichen Praxis.
 
-Art. 5
-Der Staatsrat hat folgende Aufgaben:
-a) Er bestimmt die allgemeinen vorbeugenden Massnahmen.
-b) Er setzt den Tarif für die Leistungen des Dienstes fest.
-c) Er genehmigt die Vereinbarungen nach Artikel 3 Abs. 2.
-d) Er bezeichnet einen Vertrauenszahnarzt, der insbesondere die
-Schulzahnärzte medizinisch beaufsichtigt.
-Art. 6
-1
+<sup>3</sup> Unter Kieferorthopädie versteht man die Korrektur von Kiefer- und Zahnfehlstellungen.
 
-Der Schulzahnarzt untersucht Gebiss und Zahnfleisch der Kinder
-mindestens einmal im Jahr.
-2 Er informiert die Kinder und ihre Eltern über die notwendigen
-Zahnbehandlungen.
-3 Die Zahnkontrolle ist obligatorisch.
-4 Legt ein Kind ein Zeugnis vor, das höchstens drei Monate alt ist und
-bestätigt, dass das Kind die erforderliche Zahnpflege erhielt, so ist es von
-der Zahnkontrolle durch den Schulzahnarzt befreit.
-Art. 7
-1
+<sup>4</sup> Unter Kontrollen versteht man die Untersuchung auf Zahnerkrankungen mit einer vollständigen medizinischen Einrichtung, nach Bedarf mit Radiologie.
 
-Die Eltern müssen die zahnerhaltenden Behandlungen, die der
-Schulzahnarzt für nötig erachtet, ausführen lassen; sie wenden sich dafür
-entweder an den Schulzahnarzt oder an einen Zahnarzt ihrer eigenen Wahl.
-Die orthodontischen Behandlungen sind freiwillig.
-2 Der Schulzahnarzt meldet dem Dienst die nicht ausgeführten
-Behandlungen. Der Dienst beschliesst die notwendigen Massnahmen.
-Art. 8
-Die Schulbehörden unterstützen den Dienst und die Schulzahnärzte bei der
-Erfüllung der in diesem Gesetz vorgesehenen Aufgaben.
-Art. 9
-1 ...
-2 ...
-3 Der Dienst stellt den Gemeinden Rechnung für die Kontrolle und die
+<sup>5</sup> Unter Behandlung versteht man therapeutische sowie prophylaktische Behandlungen. Letztere können in einer Zahnsteinentfernung oder einer Fissurenversiegelung bestehen.
 
-Behandlung von Kindern, die eine von ihnen geführte Schule besuchen. Die
-2
+<sup>6</sup> Unter Schulzahnärztinnen und Schulzahnärzten versteht man Zahnärztinnen und Zahnärzte mit dem Auftrag, Kontrollen und Behandlungen für Schülerinnen und Schüler durchzuführen, die sich nicht an eine private Zahnärztin oder einen privaten Zahnarzt ihrer Wahl wenden.
 
-Schulzahnpflege und -prophylaxe – G
+###### Art. 4 Datenzugriff
 
-413.5.1
+<sup>1</sup> Das für die Schulzahnmedizin zuständige Amt[^1] (das Amt) kann auf der Informatikplattform, die gemäss Gesetzgebung über die Einwohnerkontrolle vom Staat verwaltet wird, auf die Daten zu Kindsverhältnis und Wohnort der Schülerinnen und Schüler zugreifen.
 
-Gemeinden können bestimmen, dass die Eltern diese Kosten tragen müssen,
-wobei der finanzielle Beitrag nach Artikel 10 vorgängig abgezogen wird.
-Art. 10
-1 Die Gemeinden gewähren Eltern, die auf ihrem Gebiet wohnhaft sind und
+<sup>2</sup> Soweit dies für den Vollzug dieses Gesetzes notwendig ist, können die folgenden Personendaten vom Informatiksystem der Schule in dasjenige des Amtes und der Gemeinden übertragen werden: Name und Vorname, Geburtsjahr, Kindsverhältnis und gesetzlicher Vertreter, Wohnort und besuchte Schule.
 
-in wirtschaftlich bescheidenen Verhältnissen leben, einen finanziellen
-Beitrag an die Kosten der Zahnkontrolle und an die Behandlungskosten.
-2 Sie legen in einem Reglement die Bedingungen für die Gewährung, die
-Höhe und die Auszahlungsweise des Beitrages fest.
-Art. 11
-Wer seine Pflichten nach Artikel 6 und 7 vorsätzlich oder fahrlässig nicht
-erfüllt, wird vom Oberamtmann mit einer Busse von 50 bis 1000 Franken
-bestraft. Das Strafverfahrensrecht ist anwendbar.
-Art. 12
-1 Gegen die gestützt auf die Artikel 6 und 7 getroffenen Entscheide können
+###### Art. 5 Datenschutz
 
-die Eltern innert 30 Tagen beim Vertrauenszahnarzt schriftlich Einsprache
-erheben.
-2 Der Vertrauenszahnarzt entscheidet innert kurzer Frist über die
-Einsprache; die Beschwerde an die Direktion bleibt vorbehalten.
-Art. 13
-Das Gesetz vom 16. November 1971 über den schulzahnärztlichen Dienst
-wird aufgehoben.
-Art. 14
-Beim Inkrafttreten dieses Gesetzes nimmt der Staatsrat das
-Medizinalpersonal,
-das
-medizinische
-Hilfspersonal
-und
-das
-Verwaltungspersonal, das mit einem individuellen Arbeitsvertrag der
-Freiburgischen Vereinigung für Schulzahnpflege unterstellt ist, gemäss der
-Gesetzgebung über das Dienstverhältnis und über die Besoldungen des
-Staatspersonals in seinen Dienst auf.
-2 Er übernimmt die Aktiven und Passiven dieser Vereinigung.
-1
+<sup>1</sup> Die Bearbeitung der schulzahnmedizinischen Daten ist in der Gesetzgebung über den Datenschutz und in den Bestimmungen dieses Gesetzes geregelt.
 
-Art. 15
-Der Staatsrat wird mit der Ausführung dieses Gesetzes beauftragt. Er
-bestimmt das Datum des Inkrafttretens. 1)
-1) Datum des Inkrafttretens: 1. Januar 1992 (StRB 8.10.1991).
+<sup>2</sup> Das Dossier der Schülerin oder des Schülers kann auf einem elektronischen Datenträger erstellt werden; sofern der Datenschutz gewahrt bleibt und jede Änderung sowie ihre Urheberin oder ihr Urheber identifizierbar bleiben; ältere Versionen müssen erhalten bleiben.
 
-3
+# 2 Prophylaxe
 
-Schulzahnpflege und -prophylaxe – G
+###### Art. 6 Organisation
 
-413.5.1
+<sup>1</sup> Der Staat organisiert und übernimmt die Prophylaxe.
 
-4
+<sup>2</sup> Den Gemeinden steht es frei, auf eigene Kosten in ihren Schulen Prophylaxe-Unterricht zu erteilen, sofern sie die Bedingungen des Amtes einhalten. Die Artikel 10 und 12 gelten sinngemäss.
+
+<sup>3</sup> Der Staat kann Präventionskampagnen für Kinder im Vorschulalter und Jugendliche, die das schulpflichtige Alter überschritten haben, organisieren.
+
+###### Art. 7 Zusammenarbeit der Schulbehörden
+
+<sup>1</sup> Die Schulbehörden beteiligen sich an der Umsetzung dieser Massnahmen. Sie ermöglichen einen Prophylaxe-Unterricht unter optimalen Voraussetzungen.
+
+# 3 Pädodontie
+
+## 3.1 Obligatorische Kontrollen und Behandlungen
+
+###### Art. 8
+
+<sup>1</sup> Die gesetzlichen Vertreter sind verpflichtet, die Zähne der Schülerinnen und Schüler mindestens einmal jährlich kontrollieren und die erforderlichen Behandlungen ausführen zu lassen.
+
+<sup>2</sup> Hierfür können sie sich an die Zahnärztin oder den Zahnarzt ihrer Wahl oder an die Schulzahnärztin oder den Schulzahnarzt wenden.
+
+## 3.2 Organisation der Kontrollen und Behandlungen
+
+###### Art. 9 Allgemein
+
+<sup>1</sup> Um die Anwendung von Artikel 8 zu gewährleisten, stellen die Gemeinden die obligatorischen Kontrollen und Behandlungen sicher, indem sie ihren eigenen Schulzahnpflegedienst einrichten oder eine Vereinbarung mit einer Zahnärztin oder einem Zahnarzt abschliessen.
+
+<sup>2</sup> Auf Verlangen der Gemeinde stellt das Amt die Durchführung der Kontrollen und Behandlungen sicher.
+
+<sup>3</sup> Die mit dem Vollzug dieses Gesetzes betrauten Personen unterstehen dem Amtsgeheimnis und dem Berufsgeheimnis. Zudem gelten die Bestimmungen über das Berufsgeheimnis in der Gesundheitsgesetzgebung.
+
+###### Art. 10 Vereinbarung mit einer Zahnärztin oder einem Zahnarzt
+
+<sup>1</sup> Die Vereinbarung der Gemeinde mit einer Zahnärztin oder einem Zahnarzt muss folgende Punkte beinhalten: die Dauer des Auftrags, die genaue Beschreibung der Leistungen, den Tarif für die Kontrolle und die Behandlungen, die Haftpflicht, die organisatorischen Bestimmungen und die Massnahmen, mit denen sich die Gemeinde vergewissert, dass die Vereinbarung eingehalten wird.
+
+###### Art. 11 Ausführung durch das Amt
+
+<sup>1</sup> In Fällen, in denen das Amt nach Artikel 9 Abs. 2 die Ausführung der Kontrollen und Behandlungen sicherstellen muss, legt es in Zusammenarbeit mit der Gemeinde die Modalitäten auf dem Verfügungsweg fest. Es bestimmt auch die Gültigkeitsdauer der Verfügung.
+
+<sup>2</sup> Das Amt führt die Kontrollen grundsätzlich in den Schulen durch. Die Behandlungen macht es in einer ortsfesten Klinik, die es selber betreiben kann oder der es einen Leistungsauftrag erteilt hat.
+
+<sup>3</sup> Für diese Aufgaben arbeiten die Schulbehörden mit dem Amt zusammen.
+
+<sup>4</sup> Das Amt stellt die gesamten Kosten der Kontrollen und Behandlungen der Wohnsitzgemeinde oder, wenn die Schülerin oder der Schüler unter Vormundschaft steht, der Aufenthaltsgemeinde in Rechnung.
+
+<sup>5</sup> Die Kosten für die Fahrt der mobilen Klinik in die Schulen werden den Gemeinden in Rechnung gestellt.
+
+<sup>6</sup> Das Amt deckt sämtliche Kosten für die Durchführung der Kontrollen und Behandlungen.
+
+###### Art. 12 Genehmigung der Vereinbarungen und Leistungsaufträge
+
+<sup>1</sup> Damit die Vereinbarungen und Leistungsaufträge den Rahmen nach den Artikeln 10 und 11 Abs. 2 einhalten, müssen sie von der Direktion, die für die Gesundheit zuständig ist[^2] (die Direktion), genehmigt werden.
+
+###### Art. 13 Zahnärztliches Attest und Ausführung der Behandlungen
+
+<sup>1</sup> Die gesetzlichen Vertreter, die sich für die Kontrolle an die Zahnärztin oder den Zahnarzt ihrer Wahl wenden, sind gehalten, innert einer gesetzten Frist ein zahnärztliches Attest vorzulegen, das vor höchstens einem Jahr ausgestellt worden ist. Andernfalls müssen sich die Schülerinnen und Schüler von der Schulzahnärztin oder vom Schulzahnarzt untersuchen lassen.
+
+<sup>2</sup> Absatz 1 gilt sinngemäss für die obligatorischen Behandlungen. Gegebenenfalls unternimmt die Zahnärztin oder der Zahnarzt die notwendigen Schritte. Wenn nötig meldet sie oder er den Fall dem Amt, worauf dieses die geeigneten Massnahmen ergreift.
+
+###### Art. 14 Übernahme der Kosten für Kontrollen und Behandlungen
+
+<sup>1</sup> Die Gemeinden belasten den gesetzlichen Vertretern die Kosten der von der Schulzahnärztin oder vom Schulzahnarzt ausgeführten Kontrollen und Behandlungen mit Ausnahme der Kosten für die Fahrt der mobilen Klinik im Sinne von Artikel 11 Abs. 5 ganz oder teilweise. Eine finanzielle Beteiligung nach Artikel 15 bleibt vorbehalten.
+
+###### Art. 15 Beteiligung an den Kosten der Kontrollen und Behandlungen
+
+<sup>1</sup> Die Gemeinden beteiligen sich an den Kosten der Kontrollen und Behandlungen der in wirtschaftlich bescheidenen Verhältnissen lebenden Schülerinnen und Schüler, die auf ihrem Gebiet ihren zivilrechtlichen Wohnsitz haben oder, wenn sie unter Vormundschaft stehen, sich dort aufhalten.
+
+<sup>2</sup> Die Voraussetzungen, die Höhe und die Zahlungsmodalitäten dieser Beteiligung werden in einem allgemein verbindlichen Gemeindereglement festgelegt, das von der Direktion genehmigt wird.
+
+# 4 Kieferorthopädie
+
+###### Art. 16 Kieferorthopädische Behandlungen
+
+<sup>1</sup> Die Gemeinden können sich an den Kosten kieferorthopädischer Behandlungen beteiligen. Zudem gilt Artikel 15.
+
+###### Art. 17 Rolle des Staates
+
+<sup>1</sup> Das Amt kann kieferorthopädische Behandlungen durchführen.
+
+<sup>2</sup> Das Amt stellt seine Leistungen den gesetzlichen Vertretern der von ihm behandelten Schülerinnen und Schüler in Rechnung.
+
+# 5 Aufsicht
+
+###### Art. 18 Beobachtung der Entwicklung der Zahngesundheit
+
+<sup>1</sup> Der Staat stellt eine regelmässige Beobachtung der Entwicklung der Zahngesundheit bei den Schülerinnen und Schülern sicher. Zu diesem Zweck kann er Befragungen und wissenschaftliche Studien durchführen; der Datenschutz muss gewährleistet sein.
+
+###### Art. 19 Aufsicht
+
+<sup>1</sup> Das Amt vergewissert sich, dass die Gemeinden die Aufgaben gemäss diesem Gesetz ausführen.
+
+<sup>2</sup> Es verfügt über eine Vertrauenszahnärztin oder einen Vertrauenszahnarzt. Liegen eine Meldung oder triftige Gründe vor, so ist sie oder er ermächtigt, die zahnärztlichen Praxen aufzusuchen, mit denen die Gemeinden eine Vereinbarung nach Artikel 10 abgeschlossen haben, um dort die Art und den Inhalt der durchgeführten Kontrollen und Behandlungen zu beaufsichtigen.
+
+<sup>3</sup> Die Vertrauenszahnärztin oder der Vertrauenszahnarzt meldet dem Amt die festgestellten Verfehlungen. Das Amt ergreift die geeigneten Massnahmen. Es kann namentlich bei schweren oder wiederholten Verfehlungen von der Gemeinde verlangen, dass sie eine andere Zahnärztin oder einen anderen Zahnarzt beauftragt.
+
+<sup>4</sup> Für seine Aufsichtsleistungen erhebt das Amt Gebühren.
+
+# 6 Schlussbestimmungen
+
+###### Art. 20 Strafbestimmungen
+
+<sup>1</sup> Wer den Pflichten nach Artikel 8 absichtlich oder aus Fahrlässigkeit nicht nachkommt, wird vom Oberamt mit einer Busse von 100 bis 1000 Franken bestraft.
+
+<sup>2</sup> Verfolgung und Beurteilung der strafbaren Handlungen richten sich nach dem Justizgesetz.
+
+###### Art. 21 Einsprache und Beschwerde
+
+<sup>1</sup> Die Ausführung der Kontrollen und Behandlungen durch die Schulzahnärztin oder den Schulzahnarzt kann mit schriftlicher Einsprache angefochten werden. Diese ist innert dreissig Tagen nach Kenntnisnahme der Tatsachen, die zur Einsprache Anlass geben, an die Vertrauenszahnärztin oder den Vertrauenszahnarzt zu richten. Sie ist grundsätzlich kostenlos. Bei einer offensichtlich missbräuchlichen Einsprache kann die Vertrauenszahnärztin oder der Vertrauenszahnarzt eine Gebühr erheben.
+
+<sup>2</sup> Die Vertrauenszahnärztin oder der Vertrauenszahnarzt entscheidet in kurzer Frist über die Einsprache. Ihr oder sein Entscheid kann mit Beschwerde bei der Direktion angefochten werden.
+
+<sup>3</sup> Zudem gilt das Gesetz über die Verwaltungsrechtspflege[^3].
+
+###### Art. 22 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz vom 27. September 1990 über die Schulzahnpflege und -prophylaxe (SGF 413.5.1) wird aufgehoben.
+
+###### Art. 23 Referendum und Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
+
+<sup>2</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^4]
+
+2014_104
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 19.12.2014 | Erlass | Grunderlass | 01.08.2016 | 2014_104 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 19.12.2014 | 01.08.2016 | 2014_104 |
+
+[^1]: Heute: Schulzahnpflegedienst.
+[^2]: Heute: Direktion für Gesundheit und Soziales.
+[^3]: RSF 150.1
+[^4]: Datum des Inkrafttretens: 1. August 2016 (StRB 09.02.2015).
