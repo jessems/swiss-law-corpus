@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Polizei- und Militärdirektion"
 lang: "fr"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/132967/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/132970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23690"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur la délégation de compétences de la Direction de la police et des
 affaires militaires du canton de Berne (ODDél POM)
-du 28.02.2011 (état au 01.02.2014)
+du 28.02.2011 (état au 01.08.2016)
 
 La Direction de la police et des affaires militaires du canton de Berne,
 vu l’article 19, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
@@ -28,7 +28,7 @@ prestations (OFP)4), les articles 21, alinéa 2, 25, alinéa 4 et 43, alinéa 1 
 du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (loi
 d’organisation, LOCA)5) ainsi que l’article 5, alinéa 2 de l’ordonnance du 18
 octobre 1995 sur l’organisation et les tâches de la Direction de la police et des
-affaires militaires (ordonnance d’organisation POM, OO POM)6),
+affaires militaires (ordonnance d’organisation POM, OO POM)6), *
 arrête:
 
 1 Objet
@@ -50,7 +50,7 @@ Art. 2 *
 
 RSB 153.01
 RSB 153.011.1
-SB 620.0
+RSB 620.0
 4)
 RSB 621.1
 5)
@@ -82,13 +82,13 @@ revient aux personnes qui les suppléent.
 Art. 4
 
 2. Cas particuliers
-2.1 OPLE *
+2.1 OEJ *
 1
-Le chef ou la cheffe de l’Office de la privation de liberté et des mesures
-d’encadrement (OPLE) engage son suppléant ou sa suppléante ainsi que les
-chefs et cheffes de l’état-major, des sections, des établissements, des foyers
-d’éducation, des régions carcérales et de la division cellulaire. Les chefs et
-cheffes de ces unités engagent leur personnel.
+Le chef ou la cheffe de l’Office de l'exécution judiciaire (OEJ) engage son
+suppléant ou sa suppléante ainsi que les chefs et cheffes de l’état-major, des
+sections, des établissements, des foyers d’éducation, des régions carcérales et
+de la division cellulaire. Les chefs et cheffes de ces unités engagent leur
+personnel. *
 2
 
 En cas d’empêchement de ces personnes, leur compétence selon l’alinéa 1
@@ -220,12 +220,12 @@ personnes qui les suppléent.
 Art. 10
 
 Unités subordonnées
-1. Domaine OPLE
+1. Domaine OEJ *
 1
 Toutes les compétences en matière d’autorisation de dépenses du chef ou de
-la cheffe de l’OPLE sont déléguées aux chefs et cheffes de l’état-major, des
+la cheffe de l’OEJ sont déléguées aux chefs et cheffes de l’état-major, des
 sections, des établissements, des foyers d’éducation, des régions carcérales et
-de la division cellulaire, dans la mesure où leurs unités sont concernées.
+de la division cellulaire, dans la mesure où leurs unités sont concernées. *
 2
 
 En cas d’empêchement de ces personnes, leurs compétences reviennent aux
@@ -564,6 +564,11 @@ Décision
 06.12.2013
 06.12.2013
 06.12.2013
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 Entrée en
 vigueur
@@ -590,6 +595,11 @@ vigueur
 01.02.2014
 01.02.2014
 01.02.2014
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Elément
 
@@ -620,6 +630,11 @@ Art. 19 al. 1, e
 Art. 19 al. 1, f
 Art. 20a
 Annexe 1
+Préambule
+Art. 4
+Art. 4 al. 1
+Art. 10
+Art. 10 al. 1
 
 première version
 abrogé
@@ -644,6 +659,11 @@ modifié
 modifié
 introduit
 Contenu modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
 
 11-25
 14-12
@@ -668,6 +688,11 @@ Contenu modifié
 14-12
 14-12
 14-12
+16-043
+16-043
+16-043
+16-043
+16-043
 
 152.221.141.1
 
@@ -679,15 +704,20 @@ Elément
 Décision
 
 Texte législatif
+Préambule
 Art. 2
 Art. 3
 Art. 3 al. 1
 Art. 4
+Art. 4
+Art. 4 al. 1
 Art. 5
 Art. 6
 Art. 6 al. 1
 Art. 7 al. 2
 Art. 7 al. 4
+Art. 10
+Art. 10 al. 1
 Art. 11
 Art. 11 al. 3
 Art. 13 al. 1
@@ -703,15 +733,20 @@ Art. 20a
 Annexe 1
 
 28.02.2011
+08.06.2016
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+08.06.2016
+08.06.2016
 06.12.2013
 06.12.2013
 06.12.2013
 06.12.2013
 06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
+08.06.2016
+08.06.2016
 06.12.2013
 06.12.2013
 06.12.2013
@@ -729,15 +764,20 @@ Annexe 1
 Entrée en
 vigueur
 01.05.2011
+01.08.2016
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.08.2016
+01.08.2016
 01.02.2014
 01.02.2014
 01.02.2014
 01.02.2014
 01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
+01.08.2016
+01.08.2016
 01.02.2014
 01.02.2014
 01.02.2014
@@ -757,14 +797,19 @@ Modification
 Référence ROB
 
 première version
+modifié
 abrogé
 titre modifié
 modifié
 titre modifié
 titre modifié
+modifié
+titre modifié
 titre modifié
 modifié
 modifié
+modifié
+titre modifié
 modifié
 titre modifié
 modifié
@@ -781,15 +826,20 @@ introduit
 Contenu modifié
 
 11-25
+16-043
+14-12
+14-12
+14-12
+14-12
+16-043
+16-043
 14-12
 14-12
 14-12
 14-12
 14-12
-14-12
-14-12
-14-12
-14-12
+16-043
+16-043
 14-12
 14-12
 14-12
