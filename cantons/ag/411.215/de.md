@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.215"
 title: "Verordnung über die Weiterbildung der Lehrpersonen"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.215/versions/1807/show_as_json"
+version: "2016-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.215/versions/2259/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Weiterbildung der Lehrpersonen
 
 (Weiterbildungsverordnung Lehrpersonen)
 
-Vom 15.11.2006 (Stand 01.08.2013)
+Vom 15.11.2006 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -127,11 +127,11 @@ beschliesst:
 
 <sup>2</sup> Individuelle Weiterbildungen, die in die Unterrichtszeit fallen, müssen von der Schulleitung bewilligt werden, sofern die Weiterbildung nicht mehr als fünf Schultage dauert. Mehr als fünf Tage dauernde Weiterbildungen sind auf Antrag der Schulleitung vom Departement Bildung, Kultur und Sport zu bewilligen.
 
-###### § 15 Intensivweiterbildung a) Gewährung von bezahltem Urlaub
+###### § 15 Intensivweiterbildung a) Voraussetzungen \*
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport gewährt Lehrpersonen zwecks Intensivweiterbildung bezahlten Urlaub, wenn sie
+<sup>1</sup> Eine Intensivweiterbildung kann Lehrpersonen gewährt werden, wenn sie \*
 
-- a) mindestens 8 Jahre lang Unterricht im Kanton Aargau erteilt haben, wobei die Zeit als Mitglied einer Schulleitung angerechnet wird,
+- a) \* mindestens 12 Jahre lang Unterricht im Kanton Aargau erteilt haben, wobei die Zeit als Mitglied einer Schulleitung angerechnet wird,
 - b) \* sich schriftlich bereit erklären, nach Abschluss der Intensivweiterbildung während einer gemäss § 5 berechneten Zeitdauer an der Volksschule im Kanton Aargau zu unterrichten,
 - c) das schriftliche Einverständnis ihrer Anstellungsbehörde zur Stellung des Urlaubsgesuchs vorlegen können,
 - d) die von der Anbieterin oder dem Anbieter der Intensivweiterbildung festgelegten Teilnahmevoraussetzungen erfüllen.
@@ -140,11 +140,13 @@ beschliesst:
 
 <sup>3</sup> Lehrpersonen, die das 62. Altersjahr zurückgelegt haben, wird in der Regel kein bezahlter Urlaub zwecks Intensivweiterbildung gewährt.
 
-###### § 16 b) Bestätigung
+###### § 16 b) Verfahren \*
 
-<sup>1</sup> Die Anstellungsbehörden müssen von ihren Lehrpersonen verlangen, dass sich diese über die absolvierte Intensivweiterbildung mittels einer Bestätigung der Leistungsanbieterin oder des Leistungsanbieters ausweisen können.
+<sup>1</sup> Das Departement Bildung, Kultur und Sport entscheidet über die Gewährung des Weiterbildungsurlaubs zwecks Intensivweiterbildung im Rahmen der budgetierten Ausbildungsplätze und unter Berücksichtigung der Rückmeldungen der Anstellungsbehörden und der Leistungsanbieterin beziehungsweise des -anbieters. Bei der Zusammensetzung der Kurse ist auf eine gute Durchmischung der verschiedenen Lehrfunktionen zu achten. \*
 
-<sup>2</sup> Kann eine Lehrperson keine Bestätigung vorweisen, gilt bis zum Beweis des Gegenteils, dass sie die Intensivweiterbildung im Sinne von § 8 nicht beendet hat.
+<sup>2</sup> Kann eine Lehrperson keine Bestätigung der Leistungsanbieterin beziehungsweise des -anbieters über den erfolgreichen Abschluss der Intensivweiterbildung vorweisen, gilt bis zum Beweis des Gegenteils, dass sie die Intensivweiterbildung gemäss § 8 nicht beendet hat. \*
+
+<sup>3</sup> Die Kontrolle obliegt den Anstellungsbehörden. Sie meldet dem Departement Bildung, Kultur und Sport festgestellte Unregelmässigkeiten. \*
 
 ###### § 17 Kostenübernahme bei Weiterbildungen a) gemäss Leistungsvereinbarungen
 
@@ -250,6 +252,14 @@ beschliesst:
 
 <sup>2</sup> Die Schulleitungen dürfen jedoch für gemeinsame Weiterbildungen höchstens gleich viel Unterrichtszeit ausfallen lassen, wie sie für gemeinsame Arbeitszeit ansetzen. Pro Woche dürfen höchstens vier Halbtage in die Unterrichtszeit fallen.
 
+# 5. Rechtsschutz \*
+
+###### § 31a \* Anwendbares Recht
+
+<sup>1</sup> Bei Streitigkeiten im Zusammenhang mit Weiterbildungen gemäss dieser Verordnung gelten die einschlägigen Regelungen des Gesetzes über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^3] zum Rechtsschutz.
+
+# 6. Schlussbestimmung \*
+
 ###### § 32 Publikation und Inkrafttreten
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2007 in Kraft.
@@ -281,6 +291,16 @@ Dr. Grünenfelder
 | 27.06.2012 | 01.08.2013 | § 19 Abs. 1 | aufgehoben | 2012/7-12 |
 | 27.06.2012 | 01.08.2013 | § 19 Abs. 2 | geändert | 2012/7-12 |
 | 27.06.2012 | 01.08.2013 | § 24 Abs. 2 | aufgehoben | 2012/7-12 |
+| 16.12.2015 | 01.08.2016 | § 15 | Titel geändert | 2016/3-16 |
+| 16.12.2015 | 01.08.2016 | § 15 Abs. 1 | geändert | 2016/3-16 |
+| 16.12.2015 | 01.08.2016 | § 15 Abs. 1, lit. a) | geändert | 2016/3-16 |
+| 16.12.2015 | 01.08.2016 | § 16 | Titel geändert | 2016/3-16 |
+| 16.12.2015 | 01.08.2016 | § 16 Abs. 1 | geändert | 2016/3-16 |
+| 16.12.2015 | 01.08.2016 | § 16 Abs. 2 | geändert | 2016/3-16 |
+| 16.12.2015 | 01.08.2016 | § 16 Abs. 3 | eingefügt | 2016/3-16 |
+| 16.12.2015 | 01.08.2016 | Titel 5. | eingefügt | 2016/3-16 |
+| 16.12.2015 | 01.08.2016 | § 31a | eingefügt | 2016/3-16 |
+| 16.12.2015 | 01.08.2016 | Titel 6. | eingefügt | 2016/3-16 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -291,10 +311,21 @@ Dr. Grünenfelder
 | § 6 Abs. 2, lit. b) | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
 | Titel 2. | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
 | § 12 Abs. 3 | 11.05.2011 | 01.08.2011 | aufgehoben | 2011/3-30 |
+| § 15 | 16.12.2015 | 01.08.2016 | Titel geändert | 2016/3-16 |
+| § 15 Abs. 1 | 16.12.2015 | 01.08.2016 | geändert | 2016/3-16 |
+| § 15 Abs. 1, lit. a) | 16.12.2015 | 01.08.2016 | geändert | 2016/3-16 |
 | § 15 Abs. 1, lit. b) | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
+| § 16 | 16.12.2015 | 01.08.2016 | Titel geändert | 2016/3-16 |
+| § 16 Abs. 1 | 16.12.2015 | 01.08.2016 | geändert | 2016/3-16 |
+| § 16 Abs. 2 | 16.12.2015 | 01.08.2016 | geändert | 2016/3-16 |
+| § 16 Abs. 3 | 16.12.2015 | 01.08.2016 | eingefügt | 2016/3-16 |
 | § 19 Abs. 1 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-12 |
 | § 19 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
 | § 24 Abs. 2 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-12 |
+| Titel 5. | 16.12.2015 | 01.08.2016 | eingefügt | 2016/3-16 |
+| § 31a | 16.12.2015 | 01.08.2016 | eingefügt | 2016/3-16 |
+| Titel 6. | 16.12.2015 | 01.08.2016 | eingefügt | 2016/3-16 |
 
 [^1]: SAR 411.200
 [^2]: SAR 401.100
+[^3]: SAR 411.200
