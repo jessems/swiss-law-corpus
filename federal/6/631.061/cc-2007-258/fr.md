@@ -4,8 +4,8 @@ sr: "631.061"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/258"
 title: "Ordonnance du 4 avril 2007 sur le traitement des données personnelles dans l'Administration fédérale des douanes (Ordonnance sur le traitement des données dans l'AFD)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20160101-fr-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20160801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dans l’Administration fédérale des douanes
 631.061
 
 (Ordonnance sur le traitement des données dans l’AFD)1
-du 4 avril 2007 (Etat le 1er janvier 2016)
+du 4 avril 2007 (Etat le 1er août 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 110, al. 3 et 112, al. 5, de la loi du 18 mars 2005 sur les douanes (LD)2,
@@ -71,6 +71,10 @@ c.
 
 les compétences et l’organisation;
 
+d.
+
+l’accès et le traitement;
+
 RO 2007 1715
 1
 Nouvelle teneur selon le ch. III 2 de l’O du 30 janv. 2008, en vigueur depuis le
@@ -81,14 +85,9 @@ RS 631.0
 1
 
 631.061
+e.
 
 Régime général douanier
-
-d.
-
-l’accès et le traitement;
-
-e.
 
 les éventuelles dérogations aux dispositions de l’ordonnance.
 
@@ -734,8 +733,7 @@ Le commandement du Cgfr gère le système d’information.
 
 14
 
-Nouvelle teneur selon l’art. 10 de l’O du 11 fév. 2009 sur le contrôle du trafic
-transfrontière de l’argent liquide, en vigueur depuis le 1er mars 2009 (RS 631.052).
+Nouvelle teneur selon l’art. 10 de l’O du 11 fév. 2009 sur le contrôle du trafic transfrontière de l’argent liquide, en vigueur depuis le 1er mars 2009 (RO 2009 709).
 RS 631.01
 RS 631.052
 
@@ -800,7 +798,7 @@ lutte contre le blanchiment d’argent et le financement du terrorisme ont
 accès aux données par la procédure d’appel.
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
 15
 
@@ -1782,8 +1780,8 @@ bière de la DGD ont accès aux données et sont autorisés à les traiter.
 
 Les collaborateurs de l’AFD ont accès aux données par Intranet.
 
-Introduite par l’art. 44 ch. 1 let. b de l’O du 14 oct. 2009 sur l’imposition du tabac,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5577).
+Introduite par l’art. 44 ch. 1 let. b de l’O du 14 oct. 2009 sur l’imposition du tabac, en
+vigueur depuis le 1er janv. 2010 (RO 2009 5577).
 RS 641.31
 
 35
@@ -1840,8 +1838,8 @@ bière de la DGD ont accès aux données et sont autorisés à les traiter.
 
 Les collaborateurs de l’AFD ont accès aux données par Intranet.
 
-Introduite par l’art. 44 ch. 1 let. b de l’O du 14 oct. 2009 sur l’imposition du tabac,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5577).
+Introduite par l’art. 44 ch. 1 let. b de l’O du 14 oct. 2009 sur l’imposition du tabac, en
+vigueur depuis le 1er janv. 2010 (RO 2009 5577).
 RS 641.31
 
 O sur le traitement des données AFD
@@ -2110,8 +2108,8 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411
-annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110].
-Voir actuellement l’art. 62 de la LF du 12 juin 2009 (RS 641.20).
+annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir
+actuellement l’art. 62 de la LF du 12 juin 2009 (RS 641.20).
 
 41
 
@@ -2168,8 +2166,8 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411
-annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110].
-Voir actuellement les art. 23 et 62 de la LF du 12 juin 2009 (RS 641.20).
+annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir
+actuellement les art. 23 et 62 de la LF du 12 juin 2009 (RS 641.20).
 
 O sur le traitement des données AFD
 
@@ -2230,8 +2228,8 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411
-annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110].
-Voir actuellement les art. 24 et 62 de la LF du 12 juin 2009 (RS 641.20).
+annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir
+actuellement les art. 24 et 62 de la LF du 12 juin 2009 (RS 641.20).
 
 43
 
@@ -2290,8 +2288,8 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411
-annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110].
-Voir actuellement les art. 24 et 62 de la LF du 12 juin 2009 (RS 641.20).
+annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir
+actuellement les art. 24 et 62 de la LF du 12 juin 2009 (RS 641.20).
 
 631.061
 
@@ -2347,8 +2345,8 @@ ont accès aux données et sont autorisés à les traiter.
 
 [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411
-annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110].
-Voir actuellement les art. 24 et 62 de la LF du 12 juin 2009 (RS 641.20).
+annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir
+actuellement les art. 24 et 62 de la LF du 12 juin 2009 (RS 641.20).
 
 45
 
@@ -2404,8 +2402,8 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411
-annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110].
-Voir actuellement l’art. 75 de la LF du 12 juin 2009 (RS 641.20).
+annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir
+actuellement l’art. 75 de la LF du 12 juin 2009 (RS 641.20).
 
 O sur le traitement des données AFD
 
@@ -3218,16 +3216,15 @@ Régime général douanier
 Annexe A 45a89
 (ch. III/2)
 
-Preuve du bilan écologique global positif et des conditions de
-production socialement acceptables pour les carburants issus de
-matières premières renouvelables
-(art. 12b, al. 3, let. b, de la loi du 21 juin 1996 sur l’imposition des huiles minérales90; art. 19c
-et 19d de l’ordonnance du 20 nov. 1996 sur l’imposition des huiles minérales91)
+Preuve de la conformité des exigences écologiques posées aux
+biocarburants et preuve par la vraisemblance de la conformité
+aux exigences sociales posées aux biocarburants
+(art. 12b, al. 1, de la loi du 21 juin 1996 sur l’imposition des huiles minérales90; art. 19f de
+l’ordonnance du 20 nov. 1996 sur l’imposition des huiles minérales91)
 
 1. But
-Le système d’information sert à la gestion des preuves du bilan écologique global
-positif et des conditions de production socialement acceptables de carburants issus
-de matières premières renouvelables.
+Le système d’information sert à la gestion des preuves de la conformité des exigences écologiques posées aux biocarburants et des preuves par la vraisemblance de
+la conformité aux exigences sociales posées aux biocarburants.
 
 2. Contenu
 Le système d’information peut contenir les données suivantes:
@@ -3251,16 +3248,16 @@ marchandises;
 
 5.
 
-la date de l’acceptation de la preuve du bilan écologique global positif;
+la date de la communication du numéro de preuve au sens de l’art. 19g, al. 4
+de l’ordonnance sur l’imposition des huiles minérales;
 
 6.
 
-la date de l’acceptation des documents rendant vraisemblable que les exigences minimales relatives à des conditions de production socialement
-acceptables sont remplies;
+…
 
 7.
 
-la date d’expiration des preuves;
+durée de l’allégement fiscal octroyé;
 
 8.
 
@@ -3270,13 +3267,15 @@ le numéro et la date du dernier contrôle, le résultat et la mention d’un co
 La section Impôt sur les huiles minérales de la DGD gère le système d’information.
 
 89
+
 90
 91
 
 64
 
-Introduite par le ch. III 2 de l’O du 30 janv. 2008 (RO 2008 583). Mise à jour par le
-ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3835).
+Introduite par le ch. III 2 de l’O du 30 janv. 2008 (RO 2008 583). Mise à jour par le ch. I
+de l’O du 23 oct. 2013 (RO 2013 3835) et le ch. 2 de l’annexe à l’O du 4 mai 2016, en
+vigueur depuis le 1er août 2016 (RO 2016 2667).
 RS 641.61
 RS 641.611
 
@@ -3314,18 +3313,17 @@ Régime général douanier
 
 Annexe A 45b92
 
-Carburants issus de matières premières renouvelables destinés à
-la production d’électricité
-(art. 12b, al. 3, let. b, 27 et 29 de la loi du 21 juin 1996 sur l’imposition des huiles minérales93;
-art. 19c, 19d, 68 et 71 de l’ordonnance du 20 nov. 1996 sur l’imposition des huiles minérales94;
+Biocarburants destinés à la production d’électricité
+(art. 12b, al. 1, 27 et 29 de la loi du 21 juin 1996 sur l’imposition des huiles minérales93;
+art. 19f, 68 et 71 de l’ordonnance du 20 nov. 1996 sur l’imposition des huiles minérales94;
 art. 7a de la loi du 26 juin 1998 sur l’énergie95; appendice 1.5, ch. 6.4, de l’ordonnance du
-7 déc. 1998 sur l’énergie96; ch. 6.4 de la directive du 1er janv. 2014 relative à la rétribution du
-courant injecté à prix coûtant [RPC], art. 7a LEne, biomasse [appendice 1.5 OEne]97)
+7 déc. 1998 sur l’énergie96 ainsi que ch. 6.4 de la directive du 1er janv. 2016 relative à la
+rétribution du courant injecté à prix coûtant [RPC]97, art. 7a LEne, biomasse [appendice 1.5
+OEne])
 
 1. But
 Le système d’information sert à la surveillance des entreprises suisses qui fabriquent
-des carburants à partir de matières premières renouvelables en vue de produire de
-l’électricité.
+des biocarburants en vue de produire de l’électricité.
 
 2. Contenu
 Le système d’information peut contenir les données suivantes:
@@ -3341,8 +3339,7 @@ Le système d’information peut contenir les données suivantes:
 66
 
 l’identité et l’adresse des personnes physiques ou morales et des associations
-de personnes qui fabriquent des carburants à partir de matières premières
-renouvelables en vue de produire de l’électricité;
+de personnes qui fabriquent des biocarburants en vue de produire de l’électricité;
 
 2.
 
@@ -3359,31 +3356,29 @@ des informations sur le procédé de fabrication et l’entreprise;
 
 5.
 
-si un allégement fiscal visé à l’art. 19a, al. 1, de l’ordonnance sur l’imposition des huiles minérales est accordé:
+si un allégement fiscal visé à l’art. 19b de l’ordonnance sur l’imposition des
+huiles minérales est accordé:
 a. le numéro de preuve,
-b. la date de l’acceptation de la preuve du bilan écologique global positif,
+b. la date de la communication du numéro de preuve au sens de l’art. 19g,
+al. 4, Oimpmin,
+c. la durée de l’allégement fiscal octroyé;
 
-Introduite par le ch. II de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3835).
+Introduite par le ch. II de l’O du 23 oct. 2013 (RO 2013 3835). Mise à jour par le ch. 2 de
+l’annexe à l’O du 4 mai 2016, en vigueur depuis le 1er août 2016 (RO 2016 2667).
 RS 641.61
 RS 641.611
 RS 730.0
 RS 730.01
 La directive relative à la rétribution du courant injecté à prix coûtant (RPC), art. 7a LEne,
-biomasse (appendice 1.5 OEne) peut être téléchargée gratuitement sur le site Internet de
-l’Office fédéral de l’énergie à l’adresse suivante: www.bfe.admin.ch > Thèmes > Approvisionnement en électricité > Electricité issue de sources d’énergie renouvelables > Rétribution à prix coûtant du courant injecté > Documents utiles > Directives.
+Biomasse, peut être consultée gratuitement sur le site de l’Office fédéral de l’énergie à
+l’adresse suivante: www.ofen.admin.ch > Thèmes > Approvisionnement en électricité >
+Electricité issue de sources d’énergie renouvelables > Rétribution à prix coûtant du courant injecté > Documents utiles > Directives.
 
 O sur le traitement des données AFD
 
-c.
-d.
 6.
 
 631.061
-
-la date de l’acceptation des documents rendant vraisemblable que les
-exigences minimales relatives à des conditions de production socialement acceptables sont remplies,
-la date d’expiration des preuves;
 
 le numéro et la date du dernier contrôle, le résultat et la mention d’un
 contrôle subséquent.
@@ -4731,7 +4726,7 @@ Mise à jour selon le ch. II 2 de l’annexe à l’O du 4 sept. 2013 sur la cir
 espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
 134 RS 453.0
 135 La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 96
@@ -4835,5 +4830,5 @@ données et sont autorisés à les traiter.
 
 [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411
-annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110].
-Voir actuellement les art. 24 et 62 de la LF du 12 juin 2009 (RS 641.20).
+annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir
+actuellement les art. 24 et 62 de la LF du 12 juin 2009 (RS 641.20).
