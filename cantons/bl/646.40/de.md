@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "646.40"
 title: "Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen"
 lang: "de"
-version: "2013-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/646.40/versions/1576/show_as_json"
+version: "2016-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/646.40/versions/1578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1972"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Berufsauftrag und die Arbeitszeit von Lehrpersonen
 
-Vom 15.03.2005 (Stand 01.08.2013)
+Vom 15.03.2005 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -130,7 +130,11 @@ festgesetzten, bezahlten arbeitsfreien Tagen oder Halbtagen sind nicht zulässig
 
 ###### § 12a \* Übergangsbestimmung
 
-<sup>1</sup> In Abweichung zu der in § 2 Absatz 3 und 4 vorgesehenen prozentualen Aufteilung der Arbeitszeit auf die Bereiche des Berufsauftrages wird für die Schuljahre 2013/2014, 2014/2015 und 2015/2016 auf der Sekundarstufe I und II die zusätzliche Pflichtlektion der Fachlehrpersonen gemäss § 5 Absatz 1<sup>bis</sup> Personaldekret an die Bereiche C und D angerechnet.
+<sup>1</sup> Auf der Basis der in § 2 Absatz 3 und 4 vorgesehenen prozentualen Aufteilung der Arbeitszeit auf die Bereiche des Berufsauftrages wird ab Schuljahr 2016/17 auf den Sekundarstufen I und II der C/D-Bereich um den A/B-Anteil einer Pflichtlektion verkleinert und der A/B-Bereich um denselben Anteil vergrössert. \*
+
+<sup>2</sup> Für die Ausübung der Kernfunktion als Klassenlehrperson gilt auf den Sekundarstufen I und II an Vollzeitschulen eine Arbeitszeitpauschale von 65 Stunden, an dualen Berufsfachschulen eine Arbeitszeitpauschale von 32,5 Stunden. Die Differenz zwischen dieser und dem für die Übernahme der Aufgabe als Klassenlehrperson angerechneten Lektionenanteil wird für Aufgaben in den Bereichen C, D und E verwendet. \*
+
+<sup>3</sup> Die Regelungen gemäss den Absätzen 1 und 2 gelten bis zur Inkraftsetzung der rechtlichen Grundlagen für den erneuerten Berufsauftrag der Lehrpersonen. \*
 
 ###### § 13 Inkrafttreten
 
@@ -152,6 +156,9 @@ GS 35.0491
 | 16.06.2009 | 01.08.2009 | § 11 | totalrevidiert | GS 36.1137 |
 | 18.06.2013 | 01.08.2013 | § 6 | totalrevidiert | GS 38.196 |
 | 18.06.2013 | 01.08.2013 | § 12a | eingefügt | GS 38.196 |
+| 16.08.2016 | 01.08.2016 | § 12a Abs. 1 | geändert | GS 2016.033 |
+| 16.08.2016 | 01.08.2016 | § 12a Abs. 2 | eingefügt | GS 2016.033 |
+| 16.08.2016 | 01.08.2016 | § 12a Abs. 3 | eingefügt | GS 2016.033 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -167,6 +174,9 @@ GS 35.0491
 | § 9 Abs. 4 | 16.06.2009 | 01.08.2009 | geändert | GS 36.1137 |
 | § 11 | 16.06.2009 | 01.08.2009 | totalrevidiert | GS 36.1137 |
 | § 12a | 18.06.2013 | 01.08.2013 | eingefügt | GS 38.196 |
+| § 12a Abs. 1 | 16.08.2016 | 01.08.2016 | geändert | GS 2016.033 |
+| § 12a Abs. 2 | 16.08.2016 | 01.08.2016 | eingefügt | GS 2016.033 |
+| § 12a Abs. 3 | 16.08.2016 | 01.08.2016 | eingefügt | GS 2016.033 |
 
 [^1]: GS 33.1248, SGS 150.1
 [^2]: GS 33.1033, SGS 153.11
