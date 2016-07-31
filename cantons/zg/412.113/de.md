@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/101517/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/101520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Reglement
 über die Promotion an den öffentlichen Schulen *
-Vom 5. Juni 1982 (Stand 1. Januar 2016)
+Vom 5. Juni 1982 (Stand 1. August 2016)
 
 Der Bildungsrat des Kantons Zug,
 gestützt auf § 17 Abs. 2 des Schulgesetzes vom 27. September 1990 1) und
@@ -267,11 +267,11 @@ In den nachstehenden Pflichtfächern sind Zeugnisnoten zu erteilen:
 a) * Mathematik
 1. * Arithmetik/Algebra
 2. * Geometrie
-b) * Französisch
+b) * Englisch
 c) * …
 d) * Deutsch
 e) * …
-f) * Englisch
+f) * Französisch
 g) * …
 h) * Welt- und Umweltkunde: Geografie, Geschichte und Politik
 i)
@@ -388,10 +388,11 @@ lässt. *
 § 26
 Zuweisung in die Niveaukurse *
 1
-Schüler, die am Ende der 6. Primarklasse in Mathematik und Französisch
-eine Zeugnisnote von mindestens 4,5 erreichen, werden dem jeweilig höheren Niveaukurs zugewiesen. Werden drei Niveaus geführt, erfolgt bei einer
-Zeugnisnote von mindestens 4,0 die Zuweisung in den mittleren Niveaukurs. Schüler mit überdauernden Lernzielanpassungen in mehreren Fächern
-werden in der Regel dem tiefsten Niveau zugewiesen. *
+Schüler, die am Ende der 6. Primarklasse in Mathematik und Englisch eine
+Zeugnisnote von mindestens 4,5 erreichen, werden dem jeweilig höheren
+Niveaukurs zugewiesen. Werden pro Fach drei Niveaus geführt, erfolgt bei
+einer Zeugnisnote von mindestens 4,0 die Zuweisung in den mittleren Niveaukurs. Schüler mit einer Lernbehinderung werden in der Regel dem
+tiefsten Niveau zugewiesen. *
 2
 …*
 § 27
@@ -425,7 +426,8 @@ Geltungsbereich
 Die §§ 27b ff. regeln die Zuweisung der Schüler von der 2. und 3. Klasse
 der Sekundarschule der gemeindlichen und privaten Schulen in die kantonalen Mittelschulen.
 2
-Mit kantonalen Mittelschulen werden das Kurzzeitgymnasium, die Wirtschaftsmittelschule und die Fachmittelschule bezeichnet.
+Mit kantonalen Mittelschulen werden das Kurzzeitgymnasium, die
+Wirtschaftsmittelschule und die Fachmittelschule bezeichnet.
 3
 Das Aufnahmeverfahren an die Berufsmaturitätsschule ist in den Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung1) geregelt.
 § 27c *
@@ -483,7 +485,8 @@ Für den Zuweisungsentscheid sind folgende Kriterien massgebend:
 a) Besuch des Niveaus A in den Niveaufächern;
 b) * die Leistungen in den Fächern, welche die Erfahrungsnote bilden. Für
 den Eintritt ins Kurzzeitgymnasium gilt bei der Erfahrungsnote ein
-Orientierungswert von 5.2, für den Eintritt in die Fach- und die Wirtschaftsmittelschule gilt ein Orientierungswert von 5.0;
+Orientierungswert von 5.2, für den Eintritt in die Fach- und die
+Wirtschaftsmittelschule gilt ein Orientierungswert von 5.0;
 b1) * der Verlauf der Entwicklung des Schülers im ersten Semester des
 Schuljahres, an dessen Ende ein Übertritt in eine kantonale Mittelschule beabsichtigt ist;
 c) die Lern-, Sozial- und Selbstkompetenzen des Schülers;
@@ -497,7 +500,7 @@ Voraussetzung für die Berechnung der Erfahrungsnote ist der Besuch des
 Niveaus A in den Niveaufächern. *
 2
 Die Erfahrungsnote wird mit den Zeugnisnoten wie folgt berechnet: Die
-Summe aus Deutsch plus Französisch plus Englisch plus Arithmetik/Algebra plus Geometrie plus Durchschnitt aus Welt- und Umweltkunde und Naturlehre wird durch sechs geteilt. *
+Summe aus Deutsch plus Englisch plus Französisch plus Arithmetik/Algebra plus Geometrie plus Durchschnitt aus Welt- und Umweltkunde und Naturlehre wird durch sechs geteilt. *
 3
 Die Erfahrungsnote ist auszuweisen. *
 § 28a *
@@ -625,6 +628,9 @@ Die Ausführungen zum Orientierungswert im Zusammenhang mit dem
 ans Kurzzeitgymnasium, an die Fachmittelschule und an die Wirtschaftsmittelschule. Für die Schülerinnen und Schüler der 1. Klassen im Schuljahr
 2015/16 gelten sie erstmals für den Übertritt am Ende der 2. Klasse ans
 Kurzzeitgymnasium. *
+7
+Die Einführung des Niveaufachs Englisch auf der Sekundarstufe I im
+Schuljahr 2016/17 erfolgt gestaffelt ab dem 7. Schuljahr. *
 
 1)
 2)
@@ -969,8 +975,8 @@ geändert
 totalrevidiert
 totalrevidiert
 aufgehoben
-Titel geändert
 totalrevidiert
+Titel geändert
 aufgehoben
 Titel geändert
 geändert
@@ -1387,8 +1393,8 @@ eingefügt
 geändert
 geändert
 aufgehoben
-eingefügt
 Titel geändert
+eingefügt
 aufgehoben
 aufgehoben
 Titel geändert
@@ -1466,6 +1472,11 @@ Beschluss
 02.09.2015
 02.09.2015
 02.09.2015
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 
 Inkrafttreten
 01.08.2015
@@ -1479,6 +1490,11 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 § 22a
@@ -1492,6 +1508,11 @@ Element
 § 28 Abs. 3
 § 30b bis
 § 32 Abs. 6
+§ 22 Abs. 1, b)
+§ 22 Abs. 1, f)
+§ 26 Abs. 1
+§ 28 Abs. 2
+§ 32 Abs. 7
 
 Änderung
 eingefügt
@@ -1504,6 +1525,11 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 GS Fundstelle
@@ -1518,6 +1544,11 @@ GS 2015/048
 GS 2015/048
 GS 2015/048
 GS 2015/048
+GS 2016/021
+GS 2016/021
+GS 2016/021
+GS 2016/021
+GS 2016/021
 
 19
 
@@ -1754,9 +1785,9 @@ Titel 4.
 § 22 Abs. 1, a), 1.
 § 22 Abs. 1, a), 2.
 § 22 Abs. 1, b)
+§ 22 Abs. 1, b)
 § 22 Abs. 1, c)
 § 22 Abs. 1, d)
-§ 22 Abs. 1, e)
 
 Beschluss
 20.03.2013
@@ -1795,7 +1826,7 @@ Beschluss
 20.03.2013
 20.03.2013
 20.03.2013
-20.03.2013
+01.06.2016
 20.03.2013
 20.03.2013
 
@@ -1836,7 +1867,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
-01.08.2013
+01.08.2016
 01.08.2013
 01.08.2013
 
@@ -1877,9 +1908,9 @@ geändert
 eingefügt
 eingefügt
 geändert
-aufgehoben
 geändert
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 2013/044
@@ -1918,7 +1949,7 @@ GS 2013/044
 GS 2013/044
 GS 2013/044
 GS 2013/044
-GS 2013/044
+GS 2016/021
 GS 2013/044
 GS 2013/044
 
@@ -1926,6 +1957,8 @@ GS 2013/044
 
 412.113
 Element
+§ 22 Abs. 1, e)
+§ 22 Abs. 1, f)
 § 22 Abs. 1, f)
 § 22 Abs. 1, g)
 § 22 Abs. 1, h)
@@ -1959,18 +1992,18 @@ Element
 § 26 Abs. 1
 § 26 Abs. 1
 § 26 Abs. 1
+§ 26 Abs. 1
 § 26 Abs. 2
 § 26 Abs. 2
 § 27
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 27 Abs. 2
 
 22
 
 Beschluss
 20.03.2013
 20.03.2013
+01.06.2016
+20.03.2013
 20.03.2013
 20.03.2013
 20.03.2013
@@ -2002,16 +2035,16 @@ Beschluss
 09.07.2007
 28.02.2011
 20.03.2013
+01.06.2016
 09.07.2007
 20.03.2013
 18.08.1999
-20.03.2013
-09.07.2007
-20.03.2013
 
 Inkrafttreten
 01.08.2013
 01.08.2013
+01.08.2016
+01.08.2013
 01.08.2013
 01.08.2013
 01.08.2013
@@ -2043,14 +2076,14 @@ Inkrafttreten
 01.08.2007
 01.08.2011
 01.08.2013
+01.08.2016
 01.08.2007
 01.08.2013
 01.08.2000
-01.08.2013
-01.08.2007
-01.08.2013
 
 Änderung
+aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
@@ -2085,15 +2118,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 Titel geändert
-geändert
-geändert
-aufgehoben
 
 GS Fundstelle
 GS 2013/044
 GS 2013/044
+GS 2016/021
+GS 2013/044
 GS 2013/044
 GS 2013/044
 GS 2013/044
@@ -2125,15 +2158,16 @@ GS 26, 405
 GS 29, 287
 GS 31, 83
 GS 2013/044
+GS 2016/021
 GS 29, 287
 GS 2013/044
 GS 26, 405
-GS 2013/044
-GS 29, 287
-GS 2013/044
 
 412.113
 Element
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 27 Abs. 2
 § 27 Abs. 3
 § 27a
 § 27a Abs. 1
@@ -2148,6 +2182,7 @@ Titel 5.
 § 27f Abs. 2, b1)
 § 28
 § 28 Abs. 1
+§ 28 Abs. 2
 § 28 Abs. 2
 § 28 Abs. 3
 § 28a
@@ -2169,13 +2204,12 @@ Titel 5.
 § 30 Abs. 2, a)
 § 30 Abs. 2, b)
 § 30 Abs. 3
-§ 30 Abs. 3
-§ 30 Abs. 4
-§ 30 Abs. 5
-§ 30a
 
 Beschluss
 20.03.2013
+09.07.2007
+20.03.2013
+20.03.2013
 28.02.2011
 20.03.2013
 20.03.2013
@@ -2190,6 +2224,7 @@ Beschluss
 28.02.2011
 20.03.2013
 20.03.2013
+01.06.2016
 02.09.2015
 28.02.2011
 20.03.2013
@@ -2210,13 +2245,12 @@ Beschluss
 20.03.2013
 20.03.2013
 17.03.2010
-20.03.2013
-20.03.2013
-20.03.2013
-20.03.2013
 
 Inkrafttreten
 01.08.2013
+01.08.2007
+01.08.2013
+01.08.2013
 01.08.2011
 01.08.2013
 01.08.2013
@@ -2231,6 +2265,7 @@ Inkrafttreten
 01.08.2011
 01.08.2013
 01.08.2013
+01.08.2016
 01.01.2016
 01.08.2011
 01.08.2013
@@ -2251,12 +2286,11 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 08.05.2010
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
 
 Änderung
+geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -2270,6 +2304,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -2292,13 +2327,12 @@ geändert
 eingefügt
 eingefügt
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 GS Fundstelle
 GS 2013/044
+GS 29, 287
+GS 2013/044
+GS 2013/044
 GS 31, 83
 GS 2013/044
 GS 2013/044
@@ -2313,6 +2347,7 @@ GS 2015/048
 GS 31, 83
 GS 2013/044
 GS 2013/044
+GS 2016/021
 GS 2015/048
 GS 31, 83
 GS 2013/044
@@ -2333,15 +2368,15 @@ GS 2013/044
 GS 2013/044
 GS 2013/044
 GS 30, 477
-GS 2013/044
-GS 2013/044
-GS 2013/044
-GS 2013/044
 
 23
 
 412.113
 Element
+§ 30 Abs. 3
+§ 30 Abs. 4
+§ 30 Abs. 5
+§ 30a
 § 30b
 § 30b bis
 § 30c
@@ -2353,10 +2388,15 @@ Element
 § 32 Abs. 4
 § 32 Abs. 5
 § 32 Abs. 6
+§ 32 Abs. 7
 
 24
 
 Beschluss
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
 20.03.2013
 02.09.2015
 20.03.2013
@@ -2368,8 +2408,13 @@ Beschluss
 01.08.2015
 01.08.2015
 02.09.2015
+01.06.2016
 
 Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 01.08.2013
 01.01.2016
 01.08.2013
@@ -2381,8 +2426,13 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.01.2016
+01.08.2016
 
 Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2394,8 +2444,13 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
 
 GS Fundstelle
+GS 2013/044
+GS 2013/044
+GS 2013/044
+GS 2013/044
 GS 2013/044
 GS 2015/048
 GS 2013/044
@@ -2407,3 +2462,4 @@ GS 30, 265
 GS 2015/036
 GS 2015/036
 GS 2015/048
+GS 2016/021
