@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.15"
 title: "Statut der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/76190/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/76192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15231"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Statut
 der Pädagogischen Hochschule St.Gallen*
-vom 16. August 2007 (Stand 1. September 2014)
+vom 16. August 2007 (Stand 1. August 2016)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
@@ -150,12 +150,9 @@ Die Rektorin oder der Rektor präsidiert den Beirat.
 Der Beirat berät und unterstützt den Bereich «Forschung, Entwicklung und Beratung» in der Erfüllung seiner Aufgaben.
 3
 
-Art. 8
+Art. 8*
 
-Semesterbeginn
-
-Das Herbstsemester beginnt in Kalenderwoche 38 (September), das Frühjahrssemester in Kalenderwoche 8 (Februar).
-1
+…
 
 II. Aufgaben der Hochschule
 Art. 9
@@ -178,7 +175,11 @@ c)* …
 d)* …
 1
 
+2
+
 5
+
+…*
 
 Art. 1 ff. und 7 f. GPHSG, sGS 216.0. Der allgemeine Leistungsauftrag, soweit er sich nicht
 aus dem Gesetz ergibt, wird vom Kantonsrat erteilt. Der besondere Leistungsauftrag wird
@@ -187,10 +188,6 @@ von der Regierung erteilt und vom Kantonsrat zur Kenntnis genommen.
 3
 
 216.15
-2
-
-…*
-
 Art. 11
 
 Weiterbildungsangebot
@@ -242,16 +239,17 @@ Das Qualitätsmanagement umfasst die Qualitätsentwicklung und -sicherung mittel
 Innerhalb der Verwaltungsdirektion wird das Qualitätsmanagement grundsätzlich mit den zur Verfügung stehenden Prozessen und Instrumenten der Staatsverwaltung umgesetzt.
 2
 
-4
-
-216.15
 Bei Meinungsverschiedenheiten entscheidet die Rektorin oder der Rektor nach
 Rücksprache mit den Betroffenen und der vorgesetzten Person.
 3
 
 4
 
+4
+
 Der Hochschulrat kann periodisch die Leistungen überprüfen.
+
+216.15
 
 III. Angehörige der Hochschule
 A. Allgemeines
@@ -305,6 +303,11 @@ Die Hochschule anerkennt und wertschätzt die Diversität ihrer Angehörigen und
 fördert deren Chancengleichheit.*
 1
 
+Sie setzt sich insbesondere für die Gleichstellung von Mann und Frau ein und
+strebt eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und
+Gremien an.*
+2
+
 6
 
 GPHSG, sGS 216.0.
@@ -312,11 +315,6 @@ GPHSG, sGS 216.0.
 5
 
 216.15
-Sie setzt sich insbesondere für die Gleichstellung von Mann und Frau ein und
-strebt eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und
-Gremien an.*
-2
-
 Art. 20
 
 Mitwirkungsrecht
@@ -359,6 +357,37 @@ den Umständen geheim zu halten sind, ist zur Verschwiegenheit verpflichtet.
 Die Schweigepflicht besteht auch nach dem Ausscheiden aus dem Amt beziehungsweise nach Auflösung des Anstellungs- oder Auftragsverhältnisses.
 2
 
+Art. 23a*
+
+Verzicht auf Rechte an Erfindungen und urheberrechtlich geschützten
+Werken
+
+Soweit dieser Artikel nichts anderes bestimmt, richtet sich der Verzicht auf die
+Rechte an Erfindungen und an urheberrechtlich geschützten Werken nach Art. 70
+des Personalgesetzes vom 25. Januar 20117.
+1
+
+Die Mitarbeiterin oder der Mitarbeiter behält den Anspruch, als Erfinderin oder
+Erfinder oder Urheberin oder Urheber genannt zu werden.
+2
+
+Beabsichtigt die Hochschule keine eigene Verwertung, kann die Mitarbeiterin
+oder der Mitarbeiter die Übertragung der Rechte an Erfindungen und urheberrechtlich geschützten Werken beantragen. Über den Antrag entscheidet die Rektorin oder der Rektor.
+3
+
+7
+
+6
+
+sGS 143.1.
+
+216.15
+Überträgt die Hochschule Rechte an Erfindungen und urheberrechtlich geschützten Werken auf die Mitarbeiterin oder den Mitarbeiter, behält die Hochschule das
+Recht auf unentgeltliche und unbeschränkte Nutzung innerhalb der Hochschule,
+insbesondere für Lehre und zu wissenschaftlichen Zwecken. Diese Bestimmung
+gilt auch nach Beendigung des Arbeitsverhältnisses weiter.
+4
+
 Art. 24
 
 Verantwortlichkeit
@@ -378,9 +407,6 @@ Titel können durch den Hochschulrat aberkannt werden, wenn die Inhaberin
 oder der Inhaber des Titels Interessen oder Ansehen der Hochschule in schwerwiegender Weise gefährdet.
 2
 
-6
-
-216.15
 Titel werden für die Dauer der Anstellung geführt. Der Hochschulrat regelt Ausnahmen.
 3
 
@@ -418,6 +444,9 @@ Als Studierende oder Studierender der Hochschule gilt, wer immatrikuliert ist.
 
 Das Aufnahmereglement regelt die Immatrikulationsbedingungen.
 
+7
+
+216.15
 Art. 28
 
 Exmatrikulation
@@ -444,9 +473,6 @@ Das zuständige Prorektorat kann die Zulassung zu Übungen, Seminaren und
 Praktika weitergehend regeln.
 2
 
-7
-
-216.15
 Art. 30
 1
 
@@ -483,8 +509,11 @@ nicht-öffentlichen Lehrveranstaltungen als Gasthörerinnen und Gasthörer zulas
 
 2
 
+8
+
 Gasthörerinnen und Gasthörer können keine Prüfungen ablegen.
 
+216.15
 4. Teilnehmende an Weiterbildungsveranstaltungen
 Art. 33
 
@@ -507,10 +536,6 @@ Grundsatz
 nicht aus organisatorischen Gründen beschränkt ist.
 1
 
-8
-
-216.15
-
 IV. Organe
 
 (4.)
@@ -523,7 +548,7 @@ Art. 35
 
 Grundsatz
 
-Zusammensetzung und Aufgaben ergeben sich aus dem Gesetz. 7
+Zusammensetzung und Aufgaben ergeben sich aus dem Gesetz. 8
 
 B. Akademische Organe
 Art. 36
@@ -553,6 +578,13 @@ genehmigende Instanz verweigert oder widerrufen werden, wenn gegen die
 betroffene Person eine Disziplinarmassnahme verfügt wurde.
 1
 
+8
+
+GPHSG, sGS 216.0.
+
+9
+
+216.15
 Die Rektorin oder der Rektor kann ein Mitglied eines Akademischen Organs, gegen das ein Disziplinarverfahren läuft, für die Dauer dieses Verfahrens von der
 Amtsausübung suspendieren.
 2
@@ -575,13 +607,6 @@ Das Rektorat wird von der Rektorin oder vom Rektor geleitet. Die Rektorin oder
 der Rektor bestimmt die eigene Stellvertretung aus dem Kreis des Rektorats.
 2
 
-7
-
-GPHSG, sGS 216.0.
-
-9
-
-216.15
 Das Rektorat wird von der Rektorin oder vom Rektor oder auf Verlangen von wenigstens drei Mitgliedern des Rektorats einberufen. Die Rektorin oder der Rektor
 kann weitere Angehörige der Hochschule zu den Rektoratssitzungen beiziehen.*
 3
@@ -611,12 +636,15 @@ i) Wahl von Angehörigen der Hochschule in Kommissionen ausserhalb der
 Hochschule;
 j) Genehmigung von Gesuchen von Dozierenden für unbezahlten Urlaub bis zu
 einem Semester;
+1
+
+10
+
+216.15
 k) Erarbeitung und periodische Überprüfung der Umsetzung des Leitbilds der
 Hochschule;
 l) Sicherstellung des Qualitätsmanagements;
 m) Stellungnahme zum besonderen Leistungsauftrag und zu Budgetanträgen.
-1
-
 2
 
 Die Rektorin oder der Rektor kann dem Rektorat weitere Aufgaben übertragen.
@@ -638,9 +666,6 @@ Aufgaben
 
 Die Rektorin oder der Rektor leitet die Hochschule.
 
-10
-
-216.15
 Ihr oder ihm obliegen insbesondere:
 a) Führung der Hochschule;
 b) Vorsitz in Konvent und Rektorat;
@@ -668,6 +693,9 @@ Die Rektorin oder der Rektor kann einzelne ihr oder ihm zugewiesene Aufgaben
 und Befugnisse an Mitglieder des Rektorats delegieren und Dozierende zur Erfüllung von Aufgaben beiziehen.
 4
 
+11
+
+216.15
 Art. 43
 
 Aufsicht
@@ -686,9 +714,6 @@ Die Wahl der Prorektorinnen oder Prorektoren erfolgt durch den Hochschulrat.
 Der Konvent kann Vorschläge einreichen. Die Wiederwahl ist möglich.
 1
 
-11
-
-216.15
 Art. 45
 
 Aufgaben Prorektorate Ausbildung
@@ -721,6 +746,9 @@ Art. 47*
 
 …
 
+12
+
+216.15
 Art. 47a*
 
 Aufgaben Prorektorat Forschung und Weiterbildung
@@ -736,16 +764,13 @@ f) projektbezogene Zusammenarbeit mit den anderen Prorektoraten und mit
 den Studienbereichsleitungen;
 g) Erstellung des Jahresbudgets, der Jahresrechnung und des Jahresberichts im
 Verantwortungsbereich;
-1
-
-12
-
-216.15
 h) Verantwortung für die jährliche persönliche Zielvereinbarung der unterstellten Mitarbeitenden;
 i) Rekrutierung, Förderung und Weiterqualifikation der wissenschaftlichen Mitarbeitenden und Assistierenden;
 j) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
 k) Vertretung des Prorektorats Forschung und Weiterbildung gegen aussen;
 l) Mitarbeit in Forschungsorganisationen und in interkantonalen und internationalen Organisationen der Weiterbildung und des Wissenstransfers.
+1
+
 Die Prorektorin oder der Prorektor kann einzelne ihr oder ihm zugewiesene Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
 2
 
@@ -771,21 +796,21 @@ a) Organisation und Leitung der Studienbereichskonferenz;
 b) wissenschaftliche und didaktische Weiterentwicklung der Fachbereiche;
 c) Entwicklung von Angeboten und Projekten in den Leistungsbereichen «Ausbildung», «Weiterbildung», «Forschung und Entwicklung» und «Beratung» in
 Kooperation mit den Prorektorinnen oder Prorektoren;
+2
+
+13
+
+216.15
 d) Sicherstellung des Qualitätsmanagements im Studienbereich;
 e) Mitwirkung bei der Personalauswahl und -entwicklung;
 f) Kooperation mit den Prorektoraten;
 g) Kooperation mit den Verantwortlichen der Berufspraktischen Ausbildung;
 h)* Angebot von Dienstleistungen für das Prorektorat Forschung und Weiterbildung;
 i) Organisation von Foren, Tagungen und Kongressen.
-2
-
 3
 
 Die Studienbereiche organisieren sich selbst.
 
-13
-
-216.15
 5. Konvent
 Art. 50
 
@@ -828,19 +853,19 @@ b) Bestellung von Kommissionen;
 c) Möglichkeit zur Unterbreitung von Vorschlägen zur Wahl der Rektorin oder
 des Rektors, der Prorektorinnen oder Prorektoren sowie der Vertretung der
 Dozierenden in der Rekurs- und der Disziplinarkommission;
-d) Mitsprache bei der Erarbeitung des Leitbilds und der Umsetzungsmassnahmen;
-e) Stellungnahme zu Studienordnung und Studienplänen;
-f) Wahl einer Vertretung des Konvents im Rektorat auf die Amtsdauer von zwei
-Jahren mit der Möglichkeit der Wiederwahl.
 1
-
-Der Konvent hat die Möglichkeit, in allen schulischen Belangen Anträge an das
-Rektorat und/oder den Hochschulrat zu stellen.
-2
 
 14
 
 216.15
+d) Mitsprache bei der Erarbeitung des Leitbilds und der Umsetzungsmassnahmen;
+e) Stellungnahme zu Studienordnung und Studienplänen;
+f) Wahl einer Vertretung des Konvents im Rektorat auf die Amtsdauer von zwei
+Jahren mit der Möglichkeit der Wiederwahl.
+Der Konvent hat die Möglichkeit, in allen schulischen Belangen Anträge an das
+Rektorat und/oder den Hochschulrat zu stellen.
+2
+
 Art. 52
 
 Konventsreglement
@@ -863,8 +888,8 @@ c) eine Angehörige oder ein Angehöriger der Studentenschaft.
 
 Die Rekurskommission wird durch den Hochschulrat gewählt. Für jedes Mitglied
 wird wenigstens je ein Ersatzmitglied bestimmt. Sie entscheidet stets in ordentlicher Besetzung. Sie entscheidet in erster Instanz Rekurse gegen Verfügungen, die
-sich auf Studien- und Prüfungsvorschriften stützen 8. Das Verfahren richtet sich
-nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 19659.
+sich auf Studien- und Prüfungsvorschriften stützen 9. Das Verfahren richtet sich
+nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 196510.
 2
 
 C. Verwaltungsdirektion
@@ -884,17 +909,8 @@ Aufgaben
 Die Verwaltungsdirektorin oder der Verwaltungsdirektor leitet die Hochschulverwaltung. Sie oder er unterstützt die Rektorin oder den Rektor sowie die Prorektorinnen oder Prorektoren in der operativen Führung der Hochschule.
 1
 
-Ihr oder ihm obliegt insbesondere:
-a) Führung der Bereiche Finanzen und Controlling, Personalwesen, Marketing
-und Kommunikation, Corporate Services, Informatik sowie Logistik und Infrastruktur;
-b) Erarbeitung der Finanzpläne zuhanden des Hochschulrates;
-c) Vorbereitung des besonderen Leistungsauftrages zuhanden des Hochschulrates;
-d) Vorbereitung von Voranschlag, Rechnung und Geschäftsbericht zuhanden des
-Hochschulrates;
-2
-
-8
 9
+10
 
 Art. 27 GPHSG, sGS 216.0.
 sGS 951.1
@@ -902,14 +918,21 @@ sGS 951.1
 15
 
 216.15
-e)
-
-Verantwortung für die jährliche persönliche Zielvereinbarung der unterstellten Mitarbeitenden;
+Ihr oder ihm obliegt insbesondere:
+a) Führung der Bereiche Finanzen und Controlling, Personalwesen, Marketing
+und Kommunikation, Corporate Services, Informatik sowie Logistik und Infrastruktur;
+b) Erarbeitung der Finanzpläne zuhanden des Hochschulrates;
+c) Vorbereitung des besonderen Leistungsauftrages zuhanden des Hochschulrates;
+d) Vorbereitung von Voranschlag, Rechnung und Geschäftsbericht zuhanden des
+Hochschulrates;
+e) Verantwortung für die jährliche persönliche Zielvereinbarung der unterstellten Mitarbeitenden;
 f) Sicherstellung des Controllings der Hochschule;
 g) Koordination des Auftretens der Hochschule in der Öffentlichkeit;
 h) Erarbeitung von konzeptionellen Fragen zuhanden der Rektorin oder des Rektors sowie der übergeordneten Hochschulbehörden;
 i) Gewährleistung eines reibungslosen Lehr-, Forschungs- und Weiterbildungsbetriebs;
 j) Wahl des übrigen Personals im Einvernehmen mit den zuständigen Mitgliedern des Rektorats.
+2
+
 D. Dozentenschaf
 Art. 56
 
@@ -945,6 +968,9 @@ Lehrauftrag gehören dem Konvent an.
 Nebenamtliche Dozierende mit befristetem Lehrauftrag sind mit zwei Mitgliedern im Konvent vertreten. Sie unterbreiten dem Rektorat einen Wahlvorschlag.
 2
 
+16
+
+216.15
 E. Mittelbau
 Art. 58
 
@@ -955,12 +981,9 @@ Angehörige
 Dem Mittelbau gehören an:
 a)* wissenschaftliche Mitarbeitende und Assistierende der Hochschule, die nicht
 immatrikuliert sind;
+b) weitere Mitarbeitende in Leistungsbereichen der Hochschule. 11
 1
 
-16
-
-216.15
-b) weitere Mitarbeitende in Leistungsbereichen der Hochschule. 10
 Art. 59
 
 Mitwirkung
@@ -1008,6 +1031,14 @@ Oberstes Organ der Studentenschaft ist die Gesamtheit der Mitglieder. Im Übrige
 Der Hochschulrat genehmigt die Statuten auf Antrag der Rektorin oder des Rektors nach Prüfung ihrer Rechtmässigkeit.
 2
 
+11
+
+Leistungsbereiche der Hochschule sind «Ausbildung», «Weiterbildung», «Forschung und
+Entwicklung» und «Dienstleistungen».
+
+17
+
+216.15
 Art. 63
 
 Finanzen
@@ -1018,14 +1049,6 @@ Die Studentenschaft kann Mitgliederbeiträge erheben. Für die Mitglieder besteh
 Über Herkunft und Verwendung ihrer Mittel legt die Studentenschaft der Rektorin oder dem Rektor jährlich Rechenschaft ab.
 2
 
-10
-
-Leistungsbereiche der Hochschule sind «Ausbildung», «Weiterbildung», «Forschung und
-Entwicklung» und «Dienstleistungen».
-
-17
-
-216.15
 G. Finanzkontrolle
 Art. 64
 
@@ -1068,6 +1091,9 @@ Die Disziplinarkommission wird durch den Hochschulrat gewählt. Für jedes Mitgl
 Die Disziplinarkommission entscheidet über Disziplinarmassnahmen bei schuldhaften Verstössen gegen die Ordnung der Hochschule.
 4
 
+18
+
+216.15
 Art. 67
 
 Disziplinarfehler
@@ -1078,9 +1104,6 @@ b) Stören von Veranstaltungen an der Hochschule;
 c) Unehrlichkeit an Prüfungen.
 1
 
-18
-
-216.15
 Art. 68
 
 Disziplinarmassnahmen
@@ -1126,20 +1149,15 @@ wenn wichtige öffentliche oder private Interessen dies erfordern.
 Das Verfahren kann wieder aufgenommen werden, wenn die Betroffenen innerhalb von zwei Jahren mit der Hochschule wieder in Beziehung treten.
 3
 
+19
+
+216.15
 Art. 71
 
 Ergänzende Vorschriften
 
-Verwirkung und Verjährung richten sich nach Art. 8 bis 10 des Disziplinargesetzes11.
+Verwirkung und Verjährung richten sich nach Art. 8 bis 10 des Disziplinargesetzes12.
 1
-
-11
-
-sGS 161.3.
-
-19
-
-216.15
 
 VI. Schlussbestimmungen
 Art. 72
@@ -1149,14 +1167,14 @@ Art. 72
 Rekursverfahren
 
 Das Rekursverfahren richtet sich nach Art. 26 bis 29 des Gesetzes über die
-Pädagogische Hochschule St.Gallen vom 1. April 200612.*
+Pädagogische Hochschule St.Gallen vom 1. April 200613.*
 1
 
 Art. 73
 
 Aufhebung bisherigen Rechts
 
-Das Statut der Pädagogischen Hochschule Rorschach vom 17. Dezember 200313
+Das Statut der Pädagogischen Hochschule Rorschach vom 17. Dezember 200314
 wird aufgehoben.
 1
 
@@ -1169,9 +1187,11 @@ Dieses Statut wird nach Genehmigung der Regierung ab 1. September 2007 angewende
 
 12
 13
+14
 
 20
 
+sGS 161.3.
 sGS 216.0.
 nGS 39–56 (sGS 216.15).
 
@@ -1190,6 +1210,7 @@ Art. 4, Abs. 1, c)
 Art. 4, Abs. 1, d)
 Art. 4, Abs. 1, e)
 Art. 6, Abs. 2
+Art. 8
 Art. 10, Abs. 1
 Art. 10, Abs. 1, a)
 Art. 10, Abs. 1, b)
@@ -1200,6 +1221,7 @@ Art. 16, Abs. 1, d)
 Art. 19
 Art. 19, Abs. 1
 Art. 19, Abs. 2
+Art. 23a
 Art. 28, Abs. 1, a)
 Art. 30, Abs. 1
 Art. 30, Abs. 2
@@ -1214,8 +1236,6 @@ Art. 46
 Art. 47
 Art. 47a
 Art. 49, Abs. 2, h)
-Art. 56a
-Art. 56a
 
 Änderungstyp
 Grunderlass
@@ -1229,6 +1249,7 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -1239,6 +1260,7 @@ geändert
 Artikeltitel geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1253,8 +1275,6 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
 42–112
@@ -1268,6 +1288,7 @@ nGS-Fundstelle
 2013-012
 2013-012
 2013-012
+2016-088
 2013-012
 2013-012
 2013-012
@@ -1289,6 +1310,7 @@ Erlassdatum
 19.06.2013
 19.06.2013
 19.06.2013
+01.07.2016
 19.06.2013
 19.06.2013
 19.06.2013
@@ -1310,6 +1332,7 @@ Vollzugsbeginn
 01.09.2013
 01.09.2013
 01.09.2013
+01.08.2016
 01.09.2013
 01.09.2013
 01.09.2013
@@ -1321,6 +1344,7 @@ Vollzugsbeginn
 
 2013-012
 2013-012
+2016-089
 2013-012
 2013-012
 2013-012
@@ -1331,6 +1355,7 @@ Vollzugsbeginn
 
 19.06.2013
 19.06.2013
+01.07.2016
 19.06.2013
 19.06.2013
 19.06.2013
@@ -1341,6 +1366,7 @@ Vollzugsbeginn
 
 01.09.2013
 01.09.2013
+01.08.2016
 01.09.2013
 01.09.2013
 01.09.2013
@@ -1356,8 +1382,6 @@ Vollzugsbeginn
 2013-012
 2013-012
 2013-012
-47–40
-2013-012
 
 19.06.2013
 19.06.2013
@@ -1366,8 +1390,6 @@ Vollzugsbeginn
 19.06.2013
 19.06.2013
 19.06.2013
-08.12.2011
-19.06.2013
 
 01.09.2013
 01.09.2013
@@ -1375,30 +1397,96 @@ Vollzugsbeginn
 01.09.2013
 01.09.2013
 01.09.2013
-01.09.2013
-keine Angabe
 01.09.2013
 
 21
 
 216.15
 Bestimmung
+Art. 56a
+Art. 56a
 Art. 58, Abs. 1, a)
 Art. 72, Abs. 1
 
 Änderungstyp
+eingefügt
+aufgehoben
 geändert
 geändert
 
 nGS-Fundstelle
+47–40
+2013-012
 2013-012
 2013-012
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
+08.12.2011
 19.06.2013
-01.09.2013
 19.06.2013
+19.06.2013
+
+Vollzugsbeginn
+keine Angabe
 01.09.2013
+01.09.2013
+01.09.2013
+
+Änderungstyp
+Grunderlass
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+42–112
+47–40
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1498,11 +1586,7 @@ Art. 39
 19.06.2013
 19.06.2013
 19.06.2013
-19.06.2013
-19.06.2013
 
-01.09.2013
-01.09.2013
 01.09.2013
 01.09.2013
 01.09.2013
@@ -1512,70 +1596,9 @@ Art. 39, Abs. 1, d)
 Art. 39, Abs. 3
 Art. 39, Abs. 4
 Art. 46
-Art. 47
-Art. 47a
 
 22
 
-Änderungstyp
-Grunderlass
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Artikeltitel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-
-nGS-Fundstelle
-42–112
-47–40
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
 2013-012
 2013-012
 2013-012
@@ -1595,34 +1618,54 @@ Erlassdatum
 19.06.2013
 19.06.2013
 19.06.2013
+19.06.2013
+19.06.2013
 18.06.2014
+01.07.2016
+01.07.2016
 
 Vollzugsbeginn
 01.09.2013
 01.09.2013
 01.09.2013
 01.09.2013
+01.09.2013
+01.09.2013
 01.09.2014
+01.08.2016
+01.08.2016
 
 Bestimmung
+Art. 47
+Art. 47a
 Art. 49, Abs. 2, h)
 Art. 56a
 Art. 58, Abs. 1, a)
 Art. 72, Abs. 1
 Art. 30, Abs. 2
+Art. 8
+Art. 23a
 
 Änderungstyp
+aufgehoben
+eingefügt
 geändert
 aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
 
 nGS-Fundstelle
 2013-012
 2013-012
 2013-012
 2013-012
+2013-012
+2013-012
 2014-065
+2016-088
+2016-089
 
 23
