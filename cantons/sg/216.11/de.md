@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.11"
 title: "Personalverordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.11/versions/1131/show_as_json"
+version: "2016-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.11/versions/2156/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14818"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalverordnung der Pädagogischen Hochschule St.Gallen\*
 
-vom 28.06.2005 (Stand 01.01.2013)
+vom 28.06.2005 (Stand 01.08.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -153,13 +153,7 @@ als Verordnung:[^1]
 
 <sup>2</sup> Die Freistellung wird längstens bis zum Erreichen des 58. Altersjahres gewährt.
 
-###### Art. 14c\* Urheberrechtlich geschützte Werke
-
-<sup>1</sup> Die Rechte an urheberrechtlich geschützten Werken stehen der Urheberin oder dem Urheber zu, soweit keine anderslautende Vereinbarung getroffen ist oder soweit sie nicht im Arbeitsvertrag an die Hochschule übertragen worden sind. Die Hochschule kann eine angemessene Beteiligung an einem erheblichen Gewinn verlangen.
-
-<sup>2</sup> Die Rechte an Computerprogrammen, die in Erfüllung des Arbeitsvertrags geschaffen wurden, stehen der Hochschule zu. Die Urheberin oder der Urheber kann angemessen am Gewinn beteiligt werden.
-
-<sup>3</sup> Die Rektorin oder der Rektor legt die angemessene Abgeltung der Inanspruchnahme von Personal und Infrastruktur fest.
+###### Art. 14c\* …
 
 ## (2.4.) 4. Wissenschaftliche Mitarbeitende
 
@@ -173,9 +167,7 @@ als Verordnung:[^1]
 
 <sup>1</sup> Die Einstufung der wissenschaftlichen Mitarbeitenden erfolgt durch die Rektorin oder den Rektor. Wissenschaftliche Mitarbeitende können in die Lohnklassen 17 bis 28 eingestuft werden. Im Übrigen wird Art. 13 dieses Erlasses sinngemäss angewendet.
 
-###### Art. 16a\* Urheberrechtlich geschützte Werke
-
-<sup>1</sup> Für wissenschaftliche Mitarbeitende wird Art. 14c dieses Erlasses sachgemäss angewendet.
+###### Art. 16a\* …
 
 ## (2.5.) 5. Praktikumslehrpersonen
 
@@ -244,7 +236,9 @@ nGS 41–40
 | Art. 14a | eingefügt | 47–119 | 28.08.2012 | 01.09.2012 |
 | Art. 14b | eingefügt | 47–119 | 28.08.2012 | 01.09.2012 |
 | Art. 14c | eingefügt | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 14c | aufgehoben | 2016-086 | 23.08.2016 | 01.08.2016 |
 | Art. 16a | eingefügt | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 16a | aufgehoben | 2016-086 | 23.08.2016 | 01.08.2016 |
 | Art. 18 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
 | Art. 19 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
 
@@ -274,6 +268,8 @@ nGS 41–40
 | 28.08.2012 | 01.09.2012 | Art. 16a | eingefügt | 47–119 |
 | 28.08.2012 | 01.09.2012 | Art. 18 | geändert | 47–119 |
 | 28.08.2012 | 01.09.2012 | Art. 19 | geändert | 47–119 |
+| 23.08.2016 | 01.08.2016 | Art. 14c | aufgehoben | 2016-086 |
+| 23.08.2016 | 01.08.2016 | Art. 16a | aufgehoben | 2016-086 |
 
 [^1]: Vom Kantonsrat genehmigt am 22. Februar 2006; in Vollzug ab 1. September 2007.
 [^2]: Art. 6 des Reglementes über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, sGS 230.323.
