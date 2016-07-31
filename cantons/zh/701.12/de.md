@@ -1,396 +1,1255 @@
 ---
 jurisdiction: "ZH"
 number: "701.12"
-title: "Verordnung über die einheitliche Darstellung der Nutzungsplanungen"
+title: "Verordnung über die Darstellung von Nutzungsplänen"
 lang: "de"
-version: "1978-07-01"
-source: "https://www.lexfind.ch/tolv/125645/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/125647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22503"
 format: "pdf"
 ---
 
-Verordnung über die Nutzungsplanungen
+V über die Darstellung von Nutzungsplänen (VDNP)
 
 701.12
 
 Verordnung
-über die einheitliche Darstellung
-der Nutzungsplanungen
-(vom 31. Mai 1978)1
-Der Regierungsrat beschliesst:
+über die Darstellung von Nutzungsplänen (VDNP)
+(vom 11. Mai 2016)1, 2
+Der Regierungsrat,
+gestützt auf § 359 Abs. 1 lit. a des Planungs- und Baugesetzes vom 7. September 1975 (PBG)3,
+beschliesst:
 
-I. Allgemeine Vorschriften
-§ 1. 1 Diese Verordnung regelt die einheitliche Darstellung der Geltungsbereich
-und Rechtskantonalen, regionalen und kommunalen Nutzungsplanungen.
-wirksamkeit
-2 Die Beachtung ihrer Bestimmungen und der im Anhang wiedergegebenen Symbole, Signaturen und Farben ist, soweit nicht Abweichungen ausdrücklich als zulässig erklärt werden, Genehmigungsvoraussetzung im Sinne von § 5 PBG2.
-§ 2. Nutzungsplanungen im Sinne dieser Verordnung sind die Nutzungskantonalen und regionalen Nutzungszonen, die Bau- und Zonenord- planungen,
-nung, der Erschliessungsplan, die Bau- und Niveaulinien sowie die Ski- Begriff
-und Schlittellinien und der Werkplan.
-§ 3. 1 Die Nutzungsplanungen aller Stufen haben die gesamte Umfang und
-Landfläche des Kantons durch Zonen zu erfassen (§ 46 Abs. 2 PBG2). gegenseitige
-Abstimmung
-2 Für die gegenseitige vertikale und horizontale Abstimmung der
-Nutzungsplanungen haben die Planungsträger einander die erforderlichen Angaben zur Verfügung zu stellen.
-§ 4. Die Nutzungsplanungen sind mit solcher Genauigkeit darzu- Genauigkeit
-stellen, dass ihre Anordnungen räumlich eindeutig auf die einzelnen
-Grundstücke und Grundstückteile übertragen werden können.
-§ 5. Werden durch diese Verordnung keine Richtmassstäbe fest- Massstab
-gelegt oder soll von diesen abgewichen werden, bedarf die Wahl des
-Massstabes der vorgängigen Zustimmung durch die Baudirektion.
-§ 6. Reichen aufgrund örtlicher oder sachlicher Besonderheiten Weitere
-die zur Verfügung gestellten Symbole, Signaturen und Farben für eine Symbole
-zweckmässige Darstellung der Nutzungsplanung nicht aus, können mit
-vorgängiger Zustimmung der Baudirektion zusätzliche Darstellungsmittel verwendet werden.
+A. Allgemeine Bestimmungen
+§ 1. 1 Diese Verordnung regelt die einheitliche Darstellung von Gegenstand
+verbindlichen kommunalen Nutzungsplänen.
+2 Für die Darstellung von verbindlichen überkommunalen Nutzungsplänen gilt die Verordnung sinngemäss.
+§ 2. 1 Die Genehmigung gemäss § 5 PBG setzt voraus, dass die Verbindliche
+Darstellung den Vorgaben der Verordnung und den Signaturen gemäss Nutzungspläne
+Anhang entspricht.
+2 Die Baudirektion kann Abweichungen von den Vorgaben gestatten, wenn
+a. die zur Verfügung gestellten Signaturen oder Ergänzungspläne für
+eine zweckmässige Darstellung aufgrund örtlicher oder sachlicher
+Besonderheiten nicht ausreichen oder
+b. die Lesbarkeit nicht gegeben ist.
+3 Sie führt eine Liste der Abweichungen und macht diese zugänglich.
+§ 3. Nutzungspläne, die inhaltlich oder in der Darstellung vom Unverbindliche
+genehmigten Nutzungsplan abweichen, sind unverbindlich. Dies ist auf Nutzungspläne
+den Nutzungsplänen zu vermerken.
+§ 4. 1 Das Ergebnis der Nutzungsplanungen wird im Grund- Darstellungszonenplan dargestellt, sofern diese Verordnung nicht die Darstellung umfang
+in Ergänzungsplänen vorschreibt.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 1
 
 701.12
 
-Verordnung über die Nutzungsplanungen
+V über die Darstellung von Nutzungsplänen (VDNP)
 
-II. Die Pläne im einzelnen
-1. Die kantonalen und regionalen Nutzungszonen
-Darstellung
+2 Zur Orientierung wird im Grundzonenplan der Übersichtsplan
+hinterlegt. Für Ergänzungspläne kann je nach gewähltem Massstab der
+Übersichtsplan oder der Plan für das Grundbuch hinterlegt werden.
+3 Für Sonderbauvorschriften und Gestaltungspläne gelten die Darstellungsvorgaben der Ergänzungspläne.
 
-§ 7. Kantonale Landwirtschafts- und Forstwirtschaftszonen sowie
-kantonale und regionale Freihaltezonen sind so darzustellen, dass sich
-im Grenzbereich zu den kommunalen Zonen keine widersprüchlichen
-Anordnungen ergeben.
+Planbeschriftung
+und Legende
 
-2. Die Bau- und Zonenordnung
-a. Allgemeiner Zonenplan
+§ 5. 1 Nutzungspläne enthalten ein Titel- und ein Legendenblatt.
+Sie weisen den Massstab und die Nordrichtung aus.
+2 Das Titelblatt enthält mindestens folgende Elemente:
+a. Bezeichnung des Plans (Plantitel),
+b. Kantons- und Gemeindenamen,
+c. Erlass- und Genehmigungsvermerk,
+d. Erstellungs- und Druckdatum.
+3 Das Legendenblatt weist die Plandarstellungen als Festlegungen
+oder Informationsinhalte aus.
+
 Massstab
 
-§ 8. 1 Der Richtmassstab beträgt 1 : 5000.
-2 Übersichtspläne in kleinerem Massstab sind zulässig; ihre mangelnde Verbindlichkeit ist deutlich zu vermerken.
-b. Ergänzungspläne
+§ 6. 1 Der Massstab für den Grundzonenplan beträgt 1: 5000.
+2 Die Massstäbe für Ergänzungspläne sind so zu wählen, dass die
+grundeigentümerverbindlichen Vorgaben eindeutig hervorgehen.
 
-Anwendungsbereich
+B. Grundzonenpläne
+Darstellung
+der Zonen
 
-§ 9. 1 Besondere Institute der Bau- und Zonenordnung im Sinne
-der §§ 66 ff. PBG2 können in ergänzenden Plänen dargestellt werden.
-2 Wald- und Gewässerabstandslinien sowie horizontale und vertikale Sektoren von Aussichtsschutzbereichen sind mindestens im Massstab 1 : 2500 darzustellen; im übrigen gilt § 4.
-c. Einzelne Darstellungen im besonderen
+§ 7. 1 Die Zonen werden mit der entsprechenden Signatur dargestellt und beschriftet.
+2 Die Beschriftung enthält:
+a. die Bezeichnung der Zone gemäss den Bauvorschriften,
+b. die Nutzungsziffer gemäss §§ 255, 256 oder 258 PBG.
+3 Die Nutzungspläne enthalten die Zuweisung der Empfindlichkeitsstufen.
 
-1. Gebietsweise
-Bezeichnungen
+Überlagernde
+Festlegungen
 
-§ 10. Werden besondere Nutzungsanordnungen und Institute nicht
-für einen ganzen Zonentyp einheitlich in der Bauordnung festgelegt,
-sind sie mit den vorgesehenen Bandierungen und wenn nötig mit zusätzlichen Zahlen oder Buchstaben zu bezeichnen.
+§ 8. Die Signaturen für überlagernde Festlegungen können mit
+einer Beschriftung verdeutlicht werden.
 
-2. Übergeordnete
-Zonen
+Informationsinhalte
 
-§ 11. Übergeordnete Zonen sind in den kommunalen Zonenplänen darzustellen; ist dies nicht möglich, ist auf sie in einem Anhang
-hinzuweisen (§ 46 Abs. 3 PBG2).
+§ 9. 1 Folgende Festlegungen werden im Grundzonenplan als Informationsinhalte dargestellt:
+a. kommunale Informationsinhalte:
+1. öffentliche und private Gestaltungspläne,
+2. beantragte Festlegungen gemäss § 234 PBG,
 
 2
 
-Verordnung über die Nutzungsplanungen
+V über die Darstellung von Nutzungsplänen (VDNP)
 
 701.12
 
-§ 12. Sieht die Bau- und Zonenordnung Kern- oder Zentrums- 3. Bauzonen
-zonen mit unterschiedlichen Bauvorschriften vor, sind sie im Plan, bei- a. Kern- und
-spielsweise durch Angabe der höchstzulässigen Geschosszahl, zu kenn- Zentrumszonen
-zeichnen.
-§ 13. Die einzelnen Wohnzonenarten sind mit zunehmender Dichte b. Wohnzonen
-der Ausnützung in hellgelber bis dunkelroter Farbe darzustellen.
-§ 14. Die einzelnen Gewerbe- und Industriezonen sind mit zuneh- c. Gewerbe- und
-mender Dichte der Ausnützung oder Stärke der zulässigen Einwirkun- Industriezonen
-gen in hell- bis dunkelvioletter oder blauer Farbe darzustellen.
-§ 15. Sonderbauvorschriften und Gestaltungspläne sind nach Mass- 4. Sonderbaugabe der Bedürfnisse im Einzelfall so darzustellen, dass die einzelnen vorschriften und
-Festlegungen klar lokalisiert werden können; auf eine Bezeichnung Gestaltungspläne
-ihres Geltungsbereiches im Zonenplan der allgemeinen Bau- und
-Zonenordnung ist zu verzichten.
+b. überkommunale Informationsinhalte:
+1. überkommunale Zonen und Festlegungen,
+2. kantonale Gestaltungspläne,
+3. Waldflächen,
+4. nicht eingezonte Gewässerflächen,
+5. Hochleistungsstrassen ausserhalb der Bauzone sowie nicht eingezonte Hochleistungsstrassen und Eisenbahnareale.
+2 Die Legende verweist auf rechtskräftige Ergänzungspläne.
+3 Der Gemeindevorstand führt die Informationsinhalte nach.
 
-3. Der Erschliessungsplan
-§ 16. 1 Der Richtmassstab beträgt 1 : 5000.
-Massstab und
-2 Dimensionierungen und Kosten für die jeweils massgebende Ausführlichkeit
-Etappe gemäss § 92 PBG2 sind in separaten Beilagen festzuhalten.
+C. Ergänzungspläne
+§ 10. 1 Der Grundzonenplan kann mit folgenden Plänen ergänzt
+werden:
+a. Kernzonen und Weiler (EP 1),
+b. Quartiererhaltungszonen (EP 2),
+c. Zentrumszonen (EP 3),
+d. Wald- oder Gewässerabstandslinien (EP 4),
+e. Baulinienpläne (EP 5),
+f. Hochhäuser (EP 6),
+g. Aussichtsschutz (EP 7),
+h. Baumschutz und Begrünung (EP 8),
+i. Aussenantennen (EP 9),
+j. Vorgaben zu Wohnnutzungen (EP 10),
+k. Vorgaben zu erneuerbaren Energien (EP 11),
+l. Sonderbauvorschriften (EP 12),
+m. öffentliche Gestaltungspläne (EP 13),
+n. private Gestaltungspläne (EP 14).
+2 Die Gemeinden können Inhalte der Ergänzungspläne, soweit dies
+zweckmässig ist, zusammengefasst darstellen.
+3 Ergänzungspläne können weitere öffentlich-rechtliche Eigentumsbeschränkungen als Informationsinhalte enthalten. Es werden die für
+den Kataster definierten Signaturen verwendet.
 
-4. Bau- und Niveaulinien
-a. Baulinien
-§ 17. 1 Die Baulinien sind auf nachgeführten, datierten Kopien 1. Plangrundlagen:
-des Grundbuchplans darzustellen.
-2 Wo diese Grundlage fehlt, kann die Darstellung auf fachgerecht Allgemeines
-erstellten Situationsplänen im Massstab 1 : 1000 oder grösser, womöglich mit beschriftetem Koordinatennetz, erfolgen.
-3 Die Baulinien sind ohne Verwendung von Deckpausen direkt auf
-der Grundpause aufzutragen.
-
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 3
 
 701.12
 
-Verordnung über die Nutzungsplanungen
+V über die Darstellung von Nutzungsplänen (VDNP)
 
-Ausführlichkeit
+D. Übergangsbestimmung
+§ 11. Die Bestimmungen dieser Verordnung sind auf alle Nutzungsplanungen anwendbar, die der Baudirektion im Zeitpunkt des Inkrafttretens noch nicht zur Vorprüfung gemäss § 87 a Abs. 1 PBG eingereicht worden sind.
 
-§ 18. Der Baulinienplan soll die Kataster- bzw. in unvermessenen
-Gemeinden die Parzellennummern oder die Namen der Eigentümer
-der betroffenen Grundstücke, die Orts-, Lokal- und Strassennamen
-sowie die Strassenklassen und -nummern enthalten.
+1
 
-2. Arten:
-Grundsatz
-
-§ 19. 1 Jede Baulinie ist mit einer der im Anhang wiedergegebenen Grundsignaturen zu kennzeichnen.
-2 Auf jedem Baulinienplan sind die eingetragenen Baulinienarten
-in einer Legende darzustellen.
-
-Legende
-für Sonderfunktionen
-
-§ 20. Bei Verkehrsbaulinien für besondere Zwecke (97 PBG2)
-sind die entsprechenden Abschnitte auf dem Plan mit Buchstaben, bei
-Baulinien mit Wirkung auf bestimmte Vertikalbereiche (§ 99 Abs. 2
-PBG2) mit Zahlen zu bezeichnen; die genauen Festlegungen sind in der
-Legende aufzuführen.
-
-3. Einzelheiten
-der Darstellung:
-Grundsatz
-
-§ 21. 1 Je nach der Rechtsnatur der Baulinie sind der Genehmigungs- oder Festsetzungsbeschluss, bei Nationalstrassen das Datum
-der Veröffentlichung, anzumerken.
-2 Farbband und Beschriftung sind auf der Aussenseite der Baulinie
-anzubringen.
-3 Altrechtliche Baulinien sind wie bisher darzustellen.
-
-Farbgebung
-
-§ 22. In den Baulinienvorlagen sind lediglich die Baulinien zu
-kolorieren. Zugrundeliegende Strassenprojekte werden im Graudruck
-eingezeichnet, wenn das Verständnis des Baulinienplanes es erfordert.
-
-Anschlusspunkte
-
-§ 23. Der Anschlusspunkt von Baulinien unterschiedlicher Bedeutung oder von Baulinien, deren Inkrafttreten auf verschiedenen
-Beschlüssen oder Verfügungen beruht, ist durch einen Querstrich
-darzustellen.
-
-4. Vermassung:
-Grundsatz
-
-§ 24. 1 Baulinien müssen vermessungstechnisch so definiert sein,
-dass sie jederzeit eindeutig abgesteckt werden können.
-2 Sie sind durch Geraden und Kreisbogen darzustellen.
-3 Die Bestimmungselemente bzw. die Bezugslinien sind zu vermassen.
-
-Genauigkeitsanforderungen
-
-§ 25. 1 Die Genauigkeitsanforderungen entsprechen denjenigen
-der Grundbuchvermessung für Grenzpunkte.
-2 Die Kartierungsabstände zwischen den Bestimmungspunkten
-dürfen maximal 10 cm betragen.
-3 Für Kreisbogen ist in jedem Fall die Bogenmitte zu rechnen.
+OS 71, 246; Begründung siehe ABl 2016-05-27.
+Inkrafttreten: 1. August 2016.
+3 LS 700.1.
+2
 
 4
 
-Verordnung über die Nutzungsplanungen
+V über die Darstellung von Nutzungsplänen (VDNP)
 
 701.12
 
-§ 26. 1 Gebäudeecken auf oder in der Nähe von Baulinien sind Sonderfälle
-auf die Baulinien einzumessen.
-2 Strassenseitige Gebäudefronten, deren Kartierung aus photogrammetrischen Aufnahmen hervorgeht, sind zu kontrollieren.
-§ 27. 1 Es sind folgende Arten des Vorgehens zulässig:
-5. Berechnungsa. Methoden der auf Polygonzüge bezogenen, rechtwinkligen und methoden
-polaren Koordinaten bzw. Aufnahmen,
-b. Methoden der direkt auf das Koordinatennetz bezogenen Koordinaten,
-c. elektronische Koordinatenberechnung, wobei die Bestimmungselemente im Baulinienplan als Einzelpunktnumerierung oder, bei
-gerechneter Baulinienachse, als Kilometrierung in Tabellenform
-aufzuführen sind.
-2 Ausnahmsweise kann die graphische Koordinatenbestimmung
-angewendet werden, wenn die Baulinien nicht parallel verlaufen. Die
-instruktionsgemäss abgegriffenen Koordinaten auf dem Grundbuchplan sind auf eine Dezimalstelle nach dem Komma anzuschreiben.
-b. Niveaulinien
-§ 28. 1 Die Niveaulinie bzw. das Längenprofil der Strassenachse Bestimmungsist wenn möglich auf Nivellements-Fixpunkte oder auf Polygonhöhen grundsätze
-zu beziehen.
-2 Die Höhen der Polygonpunkte sind im Zeitpunkt der Planaufstellung zu kontrollieren.
-§ 29. Niveaulinien werden sinngemäss wie Baulinien beschriftet Bezeichnung
-und Farbgebung
-und koloriert.
+Anhang
+zur Verordnung über die Darstellung
+von Nutzungsplänen
 
-5. Werkplan
-§ 30. 1 Werkpläne haben den genauen Landbedarf und den unge- Werkplan
-fähren Standort von Bauten in einer Kopie des Grundbuchplans oder,
-wo ein solcher fehlt, in einem von einem ausgewiesenen Geometeroder Ingenieurbüro erstellten Plan anzugeben.
-2 Das öffentliche Interesse am Werk und an der Landsicherung ist
-in einem Bericht nachzuweisen.
-
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 5
 
 701.12
 
-Verordnung über die Nutzungsplanungen
+V über die Darstellung von Nutzungsplänen (VDNP)
 
-III. Inkrafttreten
-Inkrafttreten
+Lesehilfe
+Beispiel: kommunale Zone
 
-§ 31. Diese Verordnung tritt nach der Veröffentlichung im Amtsblatt auf den 1. Juli 1978 in Kraft.
+Farbcode
+C/M/Y/K
+Fläche
 
-1
-2
+historische Kernzonen
+
+23/40/56/14
+
+Beispiel: überlagernde Festlegung
+
+Farbcode
+C/M/Y/K
+Definition Schraffur
+Definition Umrandung
+
+Liniendicke
+in mm
+
+Nutzungsmass einschränkend
+
+100/30/0/20
+
+0.50
+
+Rotation = 135°
+Versatz = 3 mm
+
+100/30/0/20
+
+0.18
+
+ausgezogen
+
+Die Angaben beziehen sich, soweit nicht anders ausgewiesen,
+auf die im gedruckten Plan dargestellten Grössen (1:5000)
+Rotation
+Nullrichtung = 0° = horizontal
+Versatz
+Bei Schraffuren Abstand von Linie zu Linie
+Abstand
+Bei Punktschraffuren von Zentrum zu Zentrum
+Beispiel:
+
+Abstand = 3 mm
+
+1.00
+in mm
+
+Analog bei Liniendarstellungen
+Beispiel:
 
 6
 
-OS 46, 827 und GS V, 142.
-LS 700.1.
-
-Verordnung über die Nutzungsplanungen
-
-1. 1. 16 - 91
+gleichseitiges Dreieck
+Seite = 2 mm
+Abstand = 4 mm
 
 701.12
+
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+A. Grundsätze
+Prioritäten Ebenen
+Grundzonenplan
+Beschriftungen
+Beantragte Festlegungen
+Grenzen der Grundzonierungen
+Überlagernde Festlegungen
+Übersichtsplan
+Grundzonierungen
+Verkehrsflächen
+Gewässer
+Wald
+Landwirtschaft
+
+Beschriftungen
+
+Farbcode
+C/M/Y/K
+Text
+
+Textsignaturen
+
+0/0/0/100
+
+Textbeispiel
+
+öB
+
+B. Grundlagen
+Übersichtsplan
+
+70/65/60/15
+
+Plan für das Grundbuch
+
+geregelte Darstellung
+gemäss Weisung
+©Amtliche Vermessung ±
+Darstellung des Planes
+für das Grundbuchª
+
+1. 10. 16 - 94
 
 7
 
 701.12
 
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+C. Kommunale Zonen
+Grenzen
+
+Farbcode
+C/M/Y/K
+
+Liniendicke
+in mm
+
+Zonengrenzen
+
+0/0/0/100
+
+0.5
+
+Kernzonen
+
+Farbcode
+C/M/Y/K
+Fläche
+
+historische Kernzonen
+
+23/40/56/14
+
+erweiterte Kernzonen
+
+12/20/28/7
+
+Quartiererhaltungszonen
+Quartiererhaltungszonen
+
 8
 
-Verordnung über die Nutzungsplanungen
-
-Verordnung über die Nutzungsplanungen
-
-1. 1. 16 - 91
+0/40/0/0
 
 701.12
+
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+Zentrumszonen
+
+Farbcode
+C/M/Y/K
+Fläche
+
+Zentrumszonen bis 3 Vollgeschosse
+
+12/24/0/0
+
+Zentrumszonen 4 bis 5 Vollgeschosse
+
+20/40/0/0
+
+Zentrumszonen 6 Vollgeschosse
+
+30/60/0/0
+
+Zentrumszonen 7 Vollgeschosse
+
+40/80/0/0
+
+1. 10. 16 - 94
 
 9
 
 701.12
 
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+Farbcode
+C/M/Y/K
+Fläche
+
+Wohnzonen
+1 Vollgeschoss
+Ausnützungsziffer
+in m2/m2
+
+Baumassenziffer
+in m3/m2
+
+Überbauungsziffer
+in %
+
+< 20
+
+< 1.2
+
+< 21
+
+0/0/20/0
+
+≥ 20
+
+≥ 1.2
+
+≥ 21
+
+0/0/40/0
+
+2 Vollgeschosse
+Ausnützungsziffer
+in m2/m2
+
+Baumassenziffer
+in m3/m2
+
+Überbauungsziffer
+in %
+
+< 30
+
+< 1.3
+
+< 20
+
+≥ 30 / < 40
+
+≥ 1.3 / < 1.7 ≥ 20 / < 22
+
+0/20/55/0
+
+≥ 40 / < 50
+
+≥ 1.7 / < 2.0 ≥ 22 / < 25
+
+0/28/70/0
+
+≥ 50
+
+≥ 2.0
+
+0/35/90/0
+
+≥ 25
+
+0/13/40/0
+
+3 Vollgeschosse
+Ausnützungsziffer
+in m2/m2
+
+Baumassenziffer
+in m3/m2
+
+Überbauungsziffer
+in %
+
+< 55
+
+< 2.4
+
+≥ 55 / < 70
+
+≥ 2.4 / < 3.2 ≥ 21 / < 26
+
+0/64/80/0
+
+≥ 70
+
+≥ 3.2
+
+0/80/100/0
+
 10
 
-Verordnung über die Nutzungsplanungen
+< 21
 
-Verordnung über die Nutzungsplanungen
+≥ 26
 
-1. 1. 16 - 91
+0/48/60/0
 
 701.12
+
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+Farbcode
+C/M/Y/K
+Fläche
+
+4 Vollgeschosse
+Ausnützungsziffer
+in m2/m2
+
+Baumassenziffer
+in m3/m2
+
+< 100
+
+< 3.1
+
+0/80/50/0
+
+≥ 100
+
+≥ 3.1
+
+0/100/63/0
+
+5 und mehr Vollgeschosse
+
+0/100/10/0
+
+Wohnzonen mit Gewerbeerleichterung
+Musterdarstellung
+
+Wohnzonen mit Gewerbeerleichterung
+Signatur der entsprechenden Wohnzone mit
+überlagernder Schraffur
+
+Farbcode Wohnzonen sowie
+
+15/0/0/0
+Rotation = 90°
+Balkenbreite = 3 mm
+
+Industrie- und Gewerbezonen
+Industrie- und Gewerbezonen mit
+Handels- und Dienstleistungsgewerbe
+
+15/0/0/0
+
+Industrie- und Gewerbezonen mit
+eingeschränktem Handels- und
+Dienstleistungsgewerbe
+
+35/0/0/0
+
+Industriezonen ohne Handels- und
+Dienstleistungsgewerbe
+
+60/0/0/0
+
+1. 10. 16 - 94
 
 11
 
 701.12
 
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+Zonen für öffentliche Bauten
+
+Farbcode
+C/M/Y/K
+Fläche
+
+Zonen für öffentliche Bauten
+
+0/0/0/15
+
+Erholungszonen
+Erholungszonen
+
+15/0/70/0
+
+Freihaltezonen
+kommunale Freihaltezonen
+
+30/0/60/0
+
+Landwirtschaftszonen
+kommunale Landwirtschaftszonen
+
+20/0/20/0
+
+Weiler
+Weiler
+
+35/60/84/21
+
+Reservezonen
+Reservezonen
+
+0/0/0/0
+Innenliegende Bandierung
+Breite = 0.6 mm
+
 12
 
-Verordnung über die Nutzungsplanungen
-
-Verordnung über die Nutzungsplanungen
-
-1. 1. 16 - 91
-
 701.12
+
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+D. Überlagernde Festlegungen
+Ausnützung
+
+Nutzungsmass einschränkend
+
+Farbcode
+C/M/Y/K
+Definition Schraffur
+Definition Umrandung
+
+Liniendicke
+in mm
+
+100/30/0/20
+
+0.50
+
+Rotation = 135°
+Versatz = 3 mm
+
+100/30/0/20
+
+0.40
+
+ausgezogen
+
+Nutzungsmass erleichternd
+
+70/100/0/0
+
+0.50
+
+Rotation = 135°
+Versatz = 3 mm
+
+70/100/0/0
+
+0.40
+
+ausgezogen
+
+Bauweise
+Dachgestaltung einschränkend
+
+100/30/0/20
+
+0.50
+
+Rotation = 90°
+Versatz = 3 mm
+
+100/30/0/20
+
+0.40
+
+ausgezogen
+
+Dachgestaltung erleichternd
+
+70/100/0/0
+
+0.50
+
+Rotation = 90°
+Versatz = 3 mm
+
+70/100/0/0
+
+0.40
+
+ausgezogen
+
+1. 10. 16 - 94
 
 13
 
 701.12
 
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+Bauweise
+
+Gebäudeabmessung einschränkend
+
+Farbcode
+C/M/Y/K
+Definition Schraffur
+Definition Umrandung
+
+Liniendicke
+in mm
+
+100/30/0/20
+
+0.50
+
+Rotation = 45°
+Versatz = 3 mm
+
+100/30/0/20
+
+0.40
+
+ausgezogen
+
+Gebäudeabmessung erleichternd
+
+70/100/0/0
+
+0.50
+
+Rotation = 45°
+Versatz = 3 mm
+
+70/100/0/0
+
+0.40
+
+ausgezogen
+
+Gebäudeabmessung
+(Hochhäuser)
+
+0/0/0/80
+
+0.50
+
+Rotation = 45°
+Versatz = 3 mm
+
+0/0/0/80
+
+0.40
+
+ausgezogen
+
+Gebäudeabmessung
+(Terrassenhäuser)
+
+70/0/90/0
+
+70/0/90/0
+ausgezogen
+
 14
 
-Verordnung über die Nutzungsplanungen
+0.50
 
-Verordnung über die Nutzungsplanungen
+Rotation = 45°
+Versatz = 3 mm
 
-1. 1. 16 - 91
+0.40
 
 701.12
+
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+Nutzweise
+
+Farbcode
+C/M/Y/K
+Definition Schraffur
+Definition Umrandung
+
+Liniendicke
+in mm
+
+Wohnen
+
+0/0/0/50
+
+1.00
+
+Abstand = 3 mm
+
+0/0/0/50
+
+0.40
+
+ausgezogen
+
+Betriebsart einschränkend
+
+100/30/0/20
+
+1.00
+
+Abstand = 3 mm
+
+100/30/0/20
+
+0.40
+
+ausgezogen
+
+Betriebsart erleichternd
+
+70/100/0/0
+
+1.00
+
+Abstand = 3 mm
+
+70/100/0/0
+
+0.40
+
+ausgezogen
+
+Immissionen
+
+0/0/0/80
+
+0.50
+
+Rotation = 0°
+Versatz = 3 mm
+
+0/0/0/80
+
+0.40
+
+ausgezogen
+
+1. 10. 16 - 94
 
 15
 
 701.12
 
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+Weitere Festlegungen
+der Bau- und Zonenordnung
+
+Farbcode
+C/M/Y/K
+Fläche
+Umrandung
+Definition Bandierung
+
+Sonderbauvorschriften
+
+0/100/100/0
+0/0/0/100
+
+Liniendicke
+in mm
+
+0.10
+
+Bandierung
+innenliegend
+Abstand = 3 mm
+D = 1.5 mm
+
+Gestaltungsplanpflicht
+
+0/0/0/0
+0/0/0/100
+
+0.10
+
+Bandierung
+innenliegend
+Abstand = 3 mm
+D = 1.5 mm
+
+Arealüberbauungen zulässig
+
+Bandierung
+innenliegend
+
+70/0/90/0
+Breite = 0.4 mm
+
+0/0/0/0
+Breite = 0.8 mm
+
+70/0/90/0
+Breite = 0.4 mm
+
+Aussichtsschutz
+
+0/0/0/100
+
+Flächen,
+Punkt- und
+Lineardarstellung
+
+gleichseitiges Dreieck
+Seite = 1.5 mm
+Abstand = 3 mm
+
+0/0/0/100
+ausgezogen
+gleichseitiges Dreieck
+Seite = 4 mm
+gleichseitiges Dreieck
+Seite = 2 mm
+Abstand = 4 mm
+
 16
 
-Verordnung über die Nutzungsplanungen
-
-Verordnung über die Nutzungsplanungen
-
-1. 1. 16 - 91
+0.40
 
 701.12
+
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+Übrige Inhalte
+
+Farbcode
+C/M/Y/K
+Fläche
+Definition Schraffur
+Umrandung
+
+Liniendicke
+in mm
+
+Höhereinstufung wegen
+Lärmvorbelastung
+
+100/30/0/20
+
+0.50
+
+Rotation = 0°
+Versatz = 3 mm
+
+100/30/0/20
+
+0.40
+
+ausgezogen
+
+E. Überkommunale Zonen
+
+kantonale und regionale Freihaltezonen
+
+30/0/60/0
+0/0/0/100
+
+kantonale Landwirtschaftszonen
+
+1. 10. 16 - 94
+
+0.50
+
+20/0/20/0
 
 17
 
 701.12
 
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+F. Informationsinhalte
+
+Farbcode
+C/M/Y/K
+Fläche
+Umrandung
+Definition Bandierung
+
+Gestaltungspläne bestehend
+
+0/0/0/100
+xxx
+
+0/0/0/100
+Bandierung
+innenliegend
+Abstand = 3 mm
+D = 1.5 mm
+
+Wald
+
+40/0/40/10
+
+Gewässer
+
+17/4/2/0
+
+Verkehrsflächen ausserhalb Bauzonen
+
+0/0/5/0
+
+Flughäfen und Flugplätze
+Hochleistungsstrassen
+Bahnareale
+
 18
 
-Verordnung über die Nutzungsplanungen
+Liniendicke
+in mm
 
-Verordnung über die Nutzungsplanungen
-
-1. 1. 16 - 91
+0.10
 
 701.12
+
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+G. Temporäre Festlegungen
+
+beantragte Festlegungen
+
+Farbcode
+C/M/Y/K
+Fläche
+Umrandung
+Definition Bandierung
+
+0/0/0/0
+Bandierung
+innenliegend
+Breite = 0.4 mm
+
+56/13/0/0
+Breite = 0.8 mm
+
+0/0/0/0
+Breite = 0.4 mm
+
+1. 10. 16 - 94
 
 19
 
 701.12
 
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+H. Liniendarstellungen
+Allgemeine Liniendarstellungen sowie
+Liniendarstellungen als Informationsinhalte in Ergänzungsplänen
+Massstab 1:1000/1:500
+
+Farbcode
+C/M/Y/K
+Linie
+Definition Linie
+
+Liniendicke
+in mm
+
+Waldabstandslinien
+
+0/0/0/100
+
+0.18
+
+gemäss § 66 Abs. 2 PBG
+
+gestrichelt
+4.0 mm/1.5 mm
+
+Gewässerabstandslinien
+
+0/0/0/100
+
+gemäss § 67 PBG
+
+gestrichelt
+7.0 mm/2.0 mm
+
+Verkehrsbaulinien für 
+Strassen, Wege und Plätze
+
+0/0/0/100
+
+gemäss § 96 Abs. 2 lit.a PBG
+
+Baulinien für
+Betriebsanlagen zu Verkehrsbauten 
+sowie für Fluss- und Bachkorrekturen
+gemäss § 96 Abs. 2 lit.b PBG
+
+Baulinien für 
+Versorgungsleitung und für
+Anschlussgleise
+gemäss § 96 Abs. 2 lit.c PBG
+
+0.18
+
+strich-punktiert
+7.0 mm/3.5 mm/
+0.5 mm/3.5 mm
+
+0/0/0/100
+
+0.18
+
+strich-punkt-punktiert
+7.0 mm/2.0 mm/
+0.5 mm/1.5 mm/
+0.5 mm/2.0 mm
+
+0/0/0/100
+
+0.18
+
+strich-strich-punktiert
+7.0 mm/1.5 mm/
+7.0 mm/3.0 mm/
+0.5 mm/3.0 mm
+
+Ski- und Schlittellinien
+
+0/0/0/100
+
+gemäss § 111 PBG
+
+Bandierung
+Striche = 2 mm
+Rotation = 0°/90°/
+45°/135°
+Abstand = 4 mm
+
 20
 
-Verordnung über die Nutzungsplanungen
+0.18
 
-Verordnung über die Nutzungsplanungen
-
-1. 1. 16 - 91
+0.18
 
 701.12
+
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+Liniendarstellungen als Festlegungen in
+Ergänzungsplänen
+Massstab 1:1000/1:500
+
+Farbcode
+C/M/Y/K
+Bandierung
+
+Grundsätze
+
+projektierte Liniendarstellungen
+
+0/35/40/0
+
+Entsprechende Linienart mit Bandierung
+
+Bandierung
+aussenliegend
+Breite = 2.5 mm
+
+aufzuhebende Liniendarstellungen
+
+0/85/100/5
+
+Entsprechende Linienart gegebenenfalls mit Bandierung
+(Beispiel Waldabstandslinie: Bandierung waldseitig,
+34/2/40/0, Breite = 1.0mm)
+
+Linien
+durchgestrichen
+Länge = 5.0 mm
+Rotation = 45°
+Abstand = 1.5 mm
+
+rechtskräftige Liniendarstellungen
+Entsprechende Linienart gegebenenfalls mit Bandierung
+(Beispiel Waldabstandslinie: Bandierung waldseitig,
+34/2/40/0, Breite = 2.5mm)
+
+RRB Nr. 2345/1998
+
+Baulinien die Gegenstand einer anderen, 0/5/80/0
+Bandierung
+noch nicht rechtskräftigen Baulinien-
+aussenliegend
+Breite = 1.0 mm
+vorlage sind
+
+1. 10. 16 - 94
 
 21
 
 701.12
 
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+Liniendarstellungen als Festlegungen in
+Ergänzungsplänen
+Massstab 1:1000/1:500
+
+Farbcode
+C/M/Y/K
+Fläche
+Umrandung
+
+Anschlusspunkte
+
+0/0/0/0
+
+Entsprechende Linienart gegebenenfalls mit Bandierung
+(Beispiel Verkehrsbaulinie: Bandierung aussenliegend,
+45/15/0/0, Breite = 2.5 mm)
+
+0/0/0/100
+
+Liniendicke
+in mm
+
+0.18
+
+R
+
+R
+
+B
+
+N
+
+r.
+
+RRB Nr. 2351/1998
+
+RRB Nr. 2351/1998
+
 22
 
-Verordnung über die Nutzungsplanungen
-
-Verordnung über die Nutzungsplanungen
-
-1. 1. 16 - 91
-
 701.12
+
+V über die Darstellung von Nutzungsplänen (VDNP)
+
+Darstellungen der Waldabstandslinien
+im Ergänzungsplan (EP4)
+Massstab 1:1000/1:500
+
+Farbcode
+C/M/Y/K
+Linie
+Definition Linie
+Bandierung
+
+Liniendicke
+in mm
+
+rechtskräftige Waldabstandslinien
+
+0/0/0/100
+
+0.18
+
+gestrichelt
+4.0 mm/1.5 mm
+
+34/2/40/0
+Bandierung/Beschriftung
+Waldseitig liegend
+Breite = 2.5 mm
+
+RRB Nr. 2345/1998
+
+Darstellungen der Baulinien
+im Ergänzungsplan (EP 10)
+Massstab 1:1000/1:500
+rechtskräftige Baulinien
+
+0/0/0/100
+
+gemäss § 96 Abs. 2 PBG
+
+strich-punktiert
+7.0 mm/3.5 mm/
+0.5 mm/3.5 mm
+
+Besondere Zwecke bei Verkehrsbaulinien (§ 97 PBG) sowie
+Rechtswirkungen des Baulinienplanes (§ 99 Abs. 2 PBG)
+können farblich differenziert oder mit Beschriftung dargestellt
+werden
+
+0.18
+
+45/15/0/0
+Bandierung/Beschriftung
+aussenliegend
+Breite = 2.5 mm
+
+RRB Nr. 2351/1998
+
+1. 10. 16 - 94
 
 23
-
-701.12
-
-24
-
-Verordnung über die Nutzungsplanungen
-
-Verordnung über die Nutzungsplanungen
-
-1. 1. 16 - 91
-
-701.12
-
-25
-
-701.12
-
-26
-
-Verordnung über die Nutzungsplanungen
-
-Verordnung über die Nutzungsplanungen
-
-1. 1. 16 - 91
-
-701.12
-
-27
