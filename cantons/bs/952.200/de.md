@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/16530/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/16531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Strassenverkehr: Verordnung
 
 Verordnung über den Strassenverkehr
 (Strassenverkehrsverordnung, StVO)
-Vom 17. Mai 2011 (Stand 1. August 2012)
+Vom 17. Mai 2011 (Stand 1. August 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 in Vollziehung des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958 1) und gestützt auf § 2 des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 2) sowie das Gesetz über die Verwaltungsgebühren vom 9. März 1972 3),
 beschliesst:
@@ -724,12 +724,15 @@ Strassenverkehr
 
 Einzelbewilligung
 CHF
-a) für Gehbehinderte, gebührenfrei
-Behindertentransporte, Pflegedienste
-b) Jahresbewilligung
-«Arzt im Dienst»
 
-70
+Dauerbewilligung gemäss Art. 78 Abs. 2
+VRV CHF
+
+a) für Gehbehinderte, gebührenfrei
+Behindertentransporte 4)
+b) 5)
+
+6)
 
 c) Fussgängerzonen:
 ca) Anwohnerinnen
@@ -771,24 +774,28 @@ fa) Monatsbewilligung
 20
 
 fb) Jahresbewilligung 240
-g) Befreiung von der
-Gurtentragepflicht
+
+Totalrevidiert am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
+Totalrevidiert am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
+6)
+Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
+4)
+5)
 
 12
-
-30
-
-Dauerbewilligung gemäss Art. 78 Abs. 2
-VRV CHF
 
 Strassenverkehr: Verordnung
 
 Einzelbewilligung
 CHF
+g) Befreiung von der
+Gurtentragepflicht
 
 952.200
 Dauerbewilligung gemäss Art. 78 Abs. 2
 VRV CHF
+
+30
 
 h) übrige Bewilligun- 30 bis 600
 gen nach Aufwand
@@ -1188,7 +1195,7 @@ Auswertung
 nach Aufwand
 
 4. Fotos:
-a) 4) unbearbeitete Bilder
+a) 7) unbearbeitete Bilder
 
 20
 
@@ -1241,7 +1248,7 @@ jedem zusätzlichen Jahr
 
 zusätzlich 150
 
-4)
+7)
 
 § 23 Bst. C Ziff. 4 lit. a: Redaktionell berichtigt.
 
@@ -1272,10 +1279,10 @@ Parkierungsgebühren
 
 1
 
-1. 5)
-2. 6)
-3. 7)
-4. 8)
+1. 8)
+2. 9)
+3. 10)
+4. 11)
 5.
 
 …
@@ -1313,13 +1320,13 @@ die Polizeilichen Vorschriften betreffend Hausierwagen vom
 
 § 24 Ziff. 1 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
 § 24 Ziff. 2 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
-7)
+10)
 § 24 Ziff. 3 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
-8)
+11)
 § 24 Ziff. 4 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
-5)
+8)
 
-6)
+9)
 
 21
 
@@ -1327,9 +1334,9 @@ die Polizeilichen Vorschriften betreffend Hausierwagen vom
 
 Strassenverkehr
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 9)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 12)
 
-9)
+12)
 
 Wirksam seit 26. 5. 2011.
 
