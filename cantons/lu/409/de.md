@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/180894/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/180896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 409
 Verordnung
 über die Sonderschulung
-vom 11. Dezember 2007 (Stand 1. August 2015)
+vom 11. Dezember 2007 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999 1,
@@ -212,8 +212,8 @@ arbeiten mit den Schuldiensten der Gemeinden, mit den Kinderärztinnen und
 § 16
 
 Sonderschulen für Lernende mit geistiger Behinderung
-Zur Schulung von Lernenden mit einer geistigen Behinderung bestehen die heilpädagogischen Tagesschulen Luzern-Emmen, Sursee und Willisau sowie die heilpädagogischen
-Zentren Hohenrain und Schüpfheim. *
+Zur Schulung von Lernenden mit einer geistigen Behinderung bestehen die heilpädagogischen Tagesschulen Luzern, Sursee und Willisau sowie die heilpädagogischen Zentren
+Hohenrain und Schüpfheim. *
 1
 
 2
@@ -523,8 +523,8 @@ Bevölkerungsstatistik.
 
 § 30
 
-Pauschale pro Schultag bei separativer Sonderschulung *
-Kanton und Gemeinden entrichten bei separativer Sonderschulung je Schultag eine
+Pauschale pro Kalendertag bei separativer Sonderschulung *
+Kanton und Gemeinden entrichten bei separativer Sonderschulung je Kalendertag eine
 Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel
 für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten. *
 1
@@ -634,6 +634,7 @@ Ingress
 § 15 Abs. 1
 § 15 Abs. 2
 § 16 Abs. 1
+§ 16 Abs. 1
 § 18 Abs. 1
 § 18 Abs. 2
 § 18 Abs. 3
@@ -652,6 +653,8 @@ Titel 6
 § 25 Abs. 1
 § 29
 § 30
+§ 30
+§ 30 Abs. 1
 § 30 Abs. 1
 § 30a
 § 30a Abs. 3
@@ -673,6 +676,7 @@ Beschlussdatum
 07.09.2012
 07.09.2012
 07.09.2012
+04.12.2012
 07.09.2012
 02.09.2014
 02.09.2014
@@ -691,7 +695,9 @@ Beschlussdatum
 20.01.2015
 24.05.2011
 24.05.2011
+24.05.2016
 24.05.2011
+24.05.2016
 07.09.2012
 07.09.2012
 27.04.2010
@@ -712,6 +718,7 @@ Inkrafttreten
 01.11.2012
 01.01.2013
 01.11.2012
+01.08.2016
 01.11.2012
 01.08.2015
 01.08.2015
@@ -730,7 +737,9 @@ Inkrafttreten
 01.08.2015
 01.08.2011
 01.08.2011
+01.08.2016
 01.08.2011
+01.08.2016
 01.11.2012
 01.08.2013
 01.08.2010
@@ -751,6 +760,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -769,6 +779,8 @@ geändert
 geändert
 geändert
 Titel geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -790,6 +802,7 @@ G 2011 72
 G 2012 231
 G 2012 231
 G 2012 231
+G 2012 384
 G 2012 231
 G 2014 345
 G 2014 345
@@ -808,7 +821,9 @@ G 2012 231
 G 2015 46
 G 2011 166
 G 2011 166
+G 2016 83
 G 2011 166
+G 2016 83
 G 2012 231
 G 2012 231
 G 2010 81
@@ -850,6 +865,7 @@ Beschlussdatum
 07.09.2012
 07.09.2012
 07.09.2012
+04.12.2012
 02.09.2014
 02.09.2014
 02.09.2014
@@ -857,6 +873,8 @@ Beschlussdatum
 02.09.2014
 02.09.2014
 20.01.2015
+24.05.2016
+24.05.2016
 
 Inkrafttreten
 01.01.2008
@@ -889,6 +907,7 @@ Inkrafttreten
 01.11.2012
 01.08.2013
 01.11.2012
+01.08.2016
 01.08.2015
 01.08.2015
 01.08.2015
@@ -896,6 +915,8 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2016
+01.08.2016
 
 Element
 Erlass
@@ -928,6 +949,7 @@ Titel 6
 § 30a
 § 30a Abs. 3
 § 32
+§ 16 Abs. 1
 §6
 § 14 Abs. 2
 § 18 Abs. 2
@@ -935,6 +957,8 @@ Titel 6
 § 22 Abs. 1, e.
 § 23 Abs. 1
 § 25 Abs. 1
+§ 30
+§ 30 Abs. 1
 
 Änderung
 Erstfassung
@@ -967,12 +991,15 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
 geändert
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
 geändert
 
 Fundstelle G
@@ -1006,6 +1033,7 @@ G 2012 231
 G 2012 231
 G 2012 231
 G 2012 231
+G 2012 384
 G 2014 345
 G 2014 345
 G 2014 345
@@ -1013,3 +1041,5 @@ G 2014 345
 G 2014 345
 G 2014 345
 G 2015 46
+G 2016 83
+G 2016 83
