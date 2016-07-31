@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.21"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/121673/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/121676/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21983"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Rahmenbestimmungen, insbesondere für Promotion und Abschlussprüfungen,
 3. Zuteilung der Schultypen und Maturitätsprofile an die Schulen,
 4.–6.6
 
-1. 10. 14 - 86
+1. 7. 16 - 93
 
 1
 
@@ -125,7 +125,7 @@ Schulleitung.
 die Schulkommission.
 5 Der Klassenkonvent entscheidet über Fragen, welche die Schülerinnen und Schüler der Klasse betreffen.
 
-1. 10. 14 - 86
+1. 7. 16 - 93
 
 3
 
@@ -211,7 +211,7 @@ organisation bedürfen der Genehmigung durch die Schulleitung.
 2 Die Schülerorganisation wählt die Vertretung der Schülerschaft
 für den Gesamtkonvent.
 
-1. 10. 14 - 86
+1. 7. 16 - 93
 
 5
 
@@ -275,8 +275,9 @@ Mittelschulgesetz
 
 § 27. 1 Der Bildungsrat erlässt auf Antrag der Schulkommission Lehrplan
 den Lehrplan, welcher die Ziele und die Stundentafel der obligatorischen Fächer festlegt.
-2 Im Lehrplan für das 10. oder 11. Schuljahr ist eine Grundausbildung in Ernährungs- und Gesundheitslehre, Kochen, Haushaltführung,
-Werken und Nähen in Form eines dreiwöchigen Internatskurses vorzusehen.11
+2 Für Schülerinnen und Schüler, die im Anschluss an die Primarschule in eine kantonale Mittelschule aufgenommen wurden, findet in
+der 1. oder 2. Klasse eine Grundausbildung in Ernährungs- und Gesundheitslehre, Kochen, Haushaltsführung, Werken und Nähen in der Form
+eines dreiwöchigen Internatskurses statt.14
 3 Das Freifachangebot wird von der Schulleitung bestimmt.
 § 28.6
 § 29. Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn Zusammendadurch die Qualität der Ausbildung oder des Schulbetriebs gefördert arbeit von
@@ -301,7 +302,7 @@ F. Finanzen
 bezogen finanziert. Die Aufwendungen für Neu-, Um- und Erweiterungsbauten sowie für den Erneuerungsunterhalt werden gesondert
 finanziert.
 
-1. 10. 14 - 86
+1. 7. 16 - 93
 
 7
 
@@ -385,7 +386,7 @@ werden.
 terliegen nach Massgabe des Verwaltungsrechtspflegegesetzes dem
 Rekurs an die für das Bildungswesen zuständige Direktion.
 
-1. 10. 14 - 86
+1. 7. 16 - 93
 
 9
 
@@ -460,6 +461,8 @@ der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011
 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
 13 Eingefügt durch G vom 3. Februar 2014 (OS 69, 309; ABl 2013-07-05). In Kraft
 seit 1. August 2014.
-1. 10. 14 - 86
+14 Fassung gemäss G vom 27. August 2012 (OS 71, 170; ABl 2011, 1302). In Kraft
+seit 1. August 2016.
+1. 7. 16 - 93
 
 11
