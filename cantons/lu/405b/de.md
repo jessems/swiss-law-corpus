@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405b"
 title: "Verordnung über die Übertrittsverfahren in der Volksschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/405b/versions/2312/show_as_json"
+version: "2016-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/405b/versions/2864/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11633"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Übertrittsverfahren in der Volksschule
 
-vom 15.05.2007 (Stand 01.08.2012)
+vom 15.05.2007 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -142,7 +142,7 @@ beschliesst:
 - b. Niveau A: 5
 - c. Niveau B: 4,5
 - d. Niveau C: weniger als 4,5
-- e. Niveau D: individuelle Lernziele in mindestens zwei der drei Fächer
+- e. \* …
 
 <sup>2</sup> Für die Niveauzuteilung in den Niveaufächern sind im kooperativen und im integrierten Modell die Zeugnisnoten in den entsprechenden Fächern im 1. Semester der 6. Klasse massgebend:
 
@@ -326,6 +326,7 @@ G 2007 69
 | § 15 Abs. 1 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 15 Abs. 3 | 12.04.2011 | 01.08.2011 | eingefügt | G 2011 135 |
 | § 15a | 07.06.2011 | 01.08.2012 | eingefügt | G 2011 174 |
+| § 15a Abs. 1, e. | 24.05.2016 | 01.08.2016 | aufgehoben | G 2016 83 |
 | § 18 Abs. 2 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 19 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 20 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
@@ -383,6 +384,7 @@ G 2007 69
 | 07.06.2011 | 01.08.2012 | § 33 | geändert | G 2011 174 |
 | 06.03.2012 | 01.08.2012 | § 23 Abs. 2, a. | geändert | G 2012 78 |
 | 06.03.2012 | 01.08.2012 | § 23a | geändert | G 2012 78 |
+| 24.05.2016 | 01.08.2016 | § 15a Abs. 1, e. | aufgehoben | G 2016 83 |
 
 [^1]: SRL Nr. 400a
 [^2]: Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 383), wurde die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt.
