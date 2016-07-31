@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "623.110"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/84921/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/84925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17209"
 format: "pdf"
 ---
@@ -18,12 +18,12 @@ Mittelschulgesetz
 
 Der Kantonsrat des Kantons Schwyz,
 gestützt auf § 2 des Gesetzes über die Mittelschulen im Kanton Schwyz vom
-23. März 1972, 2 nach Einsicht in Bericht und Vorlage des Regierungsrates,
+23. März 1972,2 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§13
+§1 3
 
 Geltungsbereich
 
@@ -40,7 +40,6 @@ sind.
 
 Grundsatz
 
-1
 Die Mittelschulen vermitteln den Schülerinnen und Schülern eine umfassende
 Allgemein- und Persönlichkeitsbildung als Vorbereitung auf das Studium an
 einer Hochschule oder einer anderen Bildungsinstitution auf der Tertiärstufe
@@ -50,6 +49,7 @@ Sie fördern die Fähigkeit des vernetzten Denkens, die Willenskraft zur Leistun
 sowie die physischen Fähigkeiten ihrer Schülerinnen und Schüler.
 3
 Sie orientieren sich an christlichen, humanistischen und demokratischen Wertvorstellungen.
+1
 
 §3
 
@@ -67,7 +67,7 @@ Qualitätssicherung und -entwicklung
 Die Qualität der Mittelschulen ist zu sichern, zu entwickeln und regelmässig zu
 überprüfen. Der Regierungsrat legt die Rahmenbedingungen fest.
 
-SRSZ 1.2.2016
+SRSZ 1.2.2017
 
 1
 
@@ -83,6 +83,7 @@ b) Fachmittelschule.
 
 Gymnasiale Maturitätsschule (Gymnasium)
 
+1
 Die Maturitätsschule hat die Anforderungen der Verordnung des Bundesrats
 und des Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsausweisen
 (MAR) 4 zu erfüllen. Sie strebt somit eine breit gefächerte, ausgewogene und
@@ -91,7 +92,6 @@ führt zur eidgenössisch anerkannten gymnasialen Maturität.
 2
 Der Regierungsrat legt die Dauer der Maturitätsschule in Übereinstimmung mit
 dem MAR fest.
-1
 
 §7
 
@@ -156,24 +156,24 @@ festgelegt.
 
 Schulkonzept
 
+1
 Jede Schule erlässt ein Schulkonzept. Dieses umfasst die pädagogische Organisation der Ausbildungsgänge.
 2
 Der Erziehungsrat definiert die Inhalte und genehmigt die Schulkonzepte für
 die einzelnen Schultypen unter Berücksichtigung der gesamtschweizerischen
 Anerkennung.
-1
 
 § 13
 
 Aufnahme, Promotion und Prüfungen
 
-1
 Der Erziehungsrat regelt die Aufnahme- und Promotionsbedingungen sowie die
 Beurteilung des Arbeits- und Sozialverhaltens der Schülerinnen und Schüler.
 2
 Er erlässt die Prüfungsreglemente für die einzelnen Schultypen im Rahmen des
 Bundesrechts und der Interkantonalen Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen. 6
+1
 
 § 14
 
@@ -181,20 +181,21 @@ Schulversuche
 
 Die Mittelschulen können Schulversuche durchführen. Diese bedürfen der
 Bewilligung des Erziehungsrates.
-2
-Schulversuche an kantonalen Mittelschulen, die Strukturänderungen beinhalten oder Mehrkosten verursachen, bedürfen der Bewilligung des Regierungsrates; der Erziehungsrat stellt ihm hiezu Antrag.
+
 1
 
-SRSZ 1.2.2016
+SRSZ 1.2.2017
 
 3
 
 623.110
+Schulversuche an kantonalen Mittelschulen, die Strukturänderungen beinhalten oder Mehrkosten verursachen, bedürfen der Bewilligung des Regierungsrates; der Erziehungsrat stellt ihm hiezu Antrag.
+3
 Die Bewilligungsbehörde kann für die Durchführung von Schulversuchen von
 diesem Gesetz und von ihren Ausführungsvorschriften abweichende Sonderbestimmungen erlassen.
 4
 Schulversuche werden befristet, fachlich begleitet und ausgewertet.
-3
+2
 
 IV. Schülerinnen und Schüler
 § 15
@@ -299,7 +300,7 @@ Auftrag
 Lehrpersonen erfüllen ihren beruflichen Auftrag, indem sie Aufgaben in den
 Bereichen Unterricht und Erziehung, Gestaltung und qualitative Weiterentwicklung der Schule sowie regelmässige Weiterbildung wahrnehmen.
 
-SRSZ 1.2.2016
+SRSZ 1.2.2017
 
 5
 
@@ -369,6 +370,7 @@ Es trifft alle notwendigen Massnahmen und Verfügungen, die nicht ausdrücklich 
 6
 
 623.110
+3
 Zu seinen Aufgaben gehören insbesondere:
 a) Führung der Rektorinnen und Rektoren der kantonalen Mittelschulen durch
 den Amtsvorsteher oder die Amtsvorsteherin;
@@ -376,8 +378,6 @@ b) Aufsicht über die Aufnahme- und Abschlussprüfungen;
 c) Leitung des Prüfungsverfahrens;
 d) Schulzuweisungen (§ 16);
 e) Vertretung des Kantons in Fachgremien.
-
-3
 
 § 29
 
@@ -418,7 +418,7 @@ VIII. Finanzen
 Kostentragung
 
 Die Betriebskosten der kantonalen Mittelschulen trägt der Kanton gemäss § 3
-des Gesetzes über die Mittelschulen im Kanton Schwyz vom 23. März 1972 10,
+des Gesetzes über die Mittelschulen im Kanton Schwyz vom 23. März 197210,
 so weit nicht andere Kostenträger Beiträge entrichten.
 § 32
 
@@ -431,7 +431,7 @@ zusätzliche Schulgelder erhoben werden.
 Der Regierungsrat legt die Schulgelder in der Vollzugsverordnung fest.
 1
 
-SRSZ 1.2.2016
+SRSZ 1.2.2017
 
 7
 
@@ -505,17 +505,18 @@ die Konferenz der Rektorinnen und Rektoren.
 
 Beiträge
 
-Der Kanton richtet den anerkannten privaten Mittelschulen für Schwyzer Schülerinnen und Schüler, die ein Mittelschulangebot auf der Sekundarstufe II besuchen, Beiträge aus, sofern sie im Auftrag des Kantons ein Angebot der Mittelschulbildung erbringen und die Vorgaben im Leistungsauftrag erfüllen.
+Der Kanton richtet den anerkannten privaten Mittelschulen jährliche Beiträge
+aus, sofern sie im Auftrag des Kantons ein Angebot der Mittelschulbildung erbringen und die Vorgaben im Leistungsauftrag erfüllen.
 2
-Die Kantonsbeiträge bestehen aus einem Sockelbetrag sowie einem Investitionszuschlag.
+Der Kantonsbeitrag beträgt pro Schülerin und Schüler mit zivilrechtlichem
+Wohnsitz im Kanton Schwyz, die an einer anerkannten privaten Mittelschule ein
+Mittelschulangebot auf der Sekundarstufe II besuchen, Fr. 19 500.-- pro Schuljahr.
 3
-Der Sockelbetrag umfasst einen Anteil von 75% der durchschnittlichen Nettobetriebskosten pro Schülerin oder Schüler an den kantonalen Mittelschulen.
-Massgebend sind die Nettokosten gemäss Staatsrechnung des Vorjahres, abzüglich der Abschreibungen und der Kapitalzinsen.
-4
-Der Investitionszuschlag beträgt 15% des Sockelbetrags gemäss Abs. 3.
-5
-Der Regierungsrat legt, gestützt auf die entsprechenden Zahlen der Staatsrechnung des Vorjahres, den Beitrag für das folgende Schuljahr bis spätestens Ende
-Juni fest.
+Dieser Beitrag entspricht dem Landesindex der Konsumentenpreise von
+98.2 Punkten im März 2015 (Basisindex Dezember 2010 = 100 Punkte) und
+wird jeweils im Juni vom Regierungsrat für das folgende Schuljahr der Teuerung
+angepasst. Dabei wird Bezug genommen auf den Stand des Landesindexes der
+Konsumentenpreise von Ende März.
 1
 
 X. Verfahrens-, Übergangs- und Schlussbestimmungen
@@ -551,17 +552,19 @@ noch nicht abgeschlossen haben, können das Schulangebot an der bisherigen
 Mittelschule beenden. Es gelten die bisherigen Bestimmungen.
 1
 
-SRSZ 1.2.2016
-
-9
-
-623.110
 § 42 17
 
 Aufhebung und Änderung des bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Erlasses werden folgende Erlasse aufgehoben:
-a) Verordnung über die Mittelschulen vom 9. Mai 1973; 18
+a) Verordnung über die Mittelschulen vom 9. Mai 1973;18
+1
+
+SRSZ 1.2.2017
+
+9
+
+623.110
 b) Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum
 Abschluss von Verträgen betreffend das kantonale Lehrerseminar in Rickenbach-Schwyz vom 30. November 1967; 19
 c) Vertrag betreffend das Lehrerseminar Rickenbach vom 26. August 1976; 20
@@ -570,7 +573,6 @@ dem zweiten Bildungsweg. 21
 2
 Die Verordnung über die Organisation des Regierungsrates und der kantonalen
 Verwaltung 22 wird wie folgt geändert:
-1
 
 § 24 Abs. 2
 Durch die Gesetzgebung können Verwaltungsaufgaben an kantonale Anstalten
@@ -581,20 +583,20 @@ zugeordnet.
 
 Referendum, Publikation, Inkrafttreten
 
+1
 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
 des Inkrafttretens. 24
-1
 
 1
-
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 22-66 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung,
-GS 23-80ao), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97)
-und vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10e).
+GS 23-80ao), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97),
+vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10e) und vom 16. Dezember
+2015 (GS 24-63).
 2
 SRSZ 623.100.
 3
@@ -616,26 +618,26 @@ SRSZ 623.100.
 11
 Abs. 2 in der Fassung vom 25. September 2013.
 12
-Abs. 3 und 4 in der Fassung vom 21. Mai 2014.
+Fassung vom 16. Dezember 2015.
 13
 SRSZ 234.110.
 14
 Fassung vom 25. September 2013.
 15
 SR 412.10.
+16
+SR 412.101.
+17
+Abs. 1 Einleitungssatz in der Fassung vom 25. September 2013.
+18
+GS 16-275.
 
 10
 
 623.110
-16
-
-SR 412.101.
-Abs. 1 Einleitungssatz in der Fassung vom 25. September 2013.
-18
-GS 16-275.
 19
+
 SRSZ 625.110; GS 15-467.
-20
 SRSZ 625.111; GS 15-469.
 21
 SRSZ 625.210; GS 18-233.
@@ -645,10 +647,10 @@ SRSZ 143.110; GS 17-620.
 Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift in der Fassung vom 17.
 Dezember 2013.
 24
-Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. August 2015 (Abl
-2014 2178) in Kraft getreten.
-17
+Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. August 2015 (Abl
+2014 2178) und vom 16. Dezember 2015 am 1. August 2016 (Abl 2016 1202) in Kraft getreten.
+20
 
-SRSZ 1.2.2016
+SRSZ 1.2.2017
 
 11
