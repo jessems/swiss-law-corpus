@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/134233/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/134235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Accord intercantonal sur les contributions dans le domaine de la
 formation professionnelle initiale (accord sur les écoles professionnelles,
 AEPr)
-du 22.06.2006 (état au 01.08.2015)
+du 22.06.2006 (état au 01.08.2016)
 
 1 Dispositions générales
 Art. 1
@@ -350,8 +350,6 @@ Sulgeneckstrasse 70
 Elle est également disponible
 http://www.edk.ch/dyn/14409.php
 
-Berne, le 22 juin 2006
-
 sur
 
 internet
@@ -359,6 +357,30 @@ internet
 à
 
 l'adresse
+
+suivante:
+
+Art. A1-2 *
+1
+La modification du 30 octobre 2014 de l’annexe à l’AEPr est publiée
+uniquement sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique du canton de Berne
+Secrétariat général
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible
+http://www.edk.ch/dyn/14401.php
+
+Berne, le 22 juin 2006
+
+sur
+
+Internet
+
+à
+
+l’adresse
 
 suivante:
 
@@ -377,12 +399,14 @@ Décision
 22.06.2006
 25.10.2013
 25.10.2013
+30.10.2014
 
 Entrée en
 vigueur
 01.08.2007
 01.08.2015
 01.08.2015
+01.08.2016
 
 Elément
 
@@ -393,14 +417,17 @@ Référence ROB
 Texte législatif
 Titre A1
 Art. A1-1
+Art. A1-2
 
 première version
 modifié
 modifié
+introduit
 
 07-78
 15-34
 15-34
+15-53
 
 9
 
@@ -414,16 +441,19 @@ Décision
 Texte législatif
 Titre A1
 Art. A1-1
+Art. A1-2
 
 22.06.2006
 25.10.2013
 25.10.2013
+30.10.2014
 
 Entrée en
 vigueur
 01.08.2007
 01.08.2015
 01.08.2015
+01.08.2016
 
 Modification
 
@@ -432,7 +462,9 @@ Référence ROB
 première version
 modifié
 modifié
+introduit
 
 07-78
 15-34
 15-34
+15-53
