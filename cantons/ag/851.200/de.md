@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/2149/show_as_json"
+version: "2016-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/2278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die öffentliche Sozialhilfe und die soziale Prävention
 
 (Sozialhilfe- und Präventionsgesetz, SPG)
 
-Vom 06.03.2001 (Stand 01.01.2016)
+Vom 06.03.2001 (Stand 01.08.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -400,9 +400,7 @@ beschliesst:
 
 ## 3.6. Weitere Massnahmen
 
-###### § 39 Familienergänzende Kinderbetreuung
-
-<sup>1</sup> Die Gemeinde kann, soweit möglich in Zusammenarbeit mit Privaten und anderen Gemeinden, für eine bedarfsgerechte Bereitstellung von Einrichtungen der familienergänzenden Kinderbetreuung, wie zum Beispiel Tagespflegeplätze, Kinderkrippen und Tagesschulen, sorgen. Sie regelt die Kostenbeteiligung der Benützenden unter Berücksichtigung sozialer Aspekte.
+###### § 39 \* …
 
 ###### § 40 Notunterkünfte für Obdachlose
 
@@ -552,7 +550,7 @@ beschliesst:
 - e) Projekte gemäss § 25,
 - f) seine Aufsicht über stationäre Einrichtungen mit sozialer Zweckbestimmung.
 
-<sup>2</sup> Er beteiligt sich auf der Grundlage von Leistungsvereinbarungen an privaten Institutionen der Tagesbetreuung von Kindern gemäss § 39 im Umfang von maximal 20 % der anrechenbaren Betriebskosten, sofern sich die Gemeinde angemessen beteiligt.
+<sup>2</sup> … \*
 
 <sup>3</sup> … \*
 
@@ -745,6 +743,8 @@ i.V. Meier
 | 05.05.2015 | 01.01.2016 | § 19a | eingefügt | 2015/6-02 |
 | 05.05.2015 | 01.01.2016 | § 19b | eingefügt | 2015/6-02 |
 | 05.05.2015 | 01.01.2016 | § 51 Abs. 4 | eingefügt | 2015/6-02 |
+| 12.01.2016 | 01.08.2016 | § 39 | aufgehoben | 2016/4-01 |
+| 12.01.2016 | 01.08.2016 | § 51 Abs. 2 | aufgehoben | 2016/4-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -780,6 +780,7 @@ i.V. Meier
 | § 33 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 33 Abs. 1, lit. d) | 09.05.2006 | 01.01.2007 | geändert | 2006 S. 148 |
 | § 38 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 39 | 12.01.2016 | 01.08.2016 | aufgehoben | 2016/4-01 |
 | § 41a | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 99 |
 | § 41b | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
 | § 42 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
@@ -793,6 +794,7 @@ i.V. Meier
 | § 47a | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 99 |
 | § 49 Abs. 1 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 290 |
 | § 49 Abs. 2 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 290 |
+| § 51 Abs. 2 | 12.01.2016 | 01.08.2016 | aufgehoben | 2016/4-01 |
 | § 51 Abs. 3 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 392 |
 | § 51 Abs. 4 | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
 | § 52 Abs. 1, lit. d) | 18.01.2011 | 01.07.2011 | geändert | 2011/3-17 |
