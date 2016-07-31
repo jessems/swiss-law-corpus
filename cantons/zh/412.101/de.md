@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2015-06-01"
-source: "https://zh.odat.ch/cc/412.101-089.html"
+version: "2016-08-01"
+source: "https://zh.odat.ch/cc/412.101-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -319,15 +319,17 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>3</sup> Besteht für gewisse Zeiten bei weniger als zehn Schülerinnen oder Schülern pro Schule Bedarf an weiter gehenden Tagesstrukturen, sind Lösungen im Einzelfall zulässig.[^3]
 
-<sup>4</sup> Elternbeiträge gemäss § 11 Abs. 4 VSG dürfen höchstens kostendeckend sein.
+<sup>4</sup> Können Schülerinnen und Schüler den Weg zwischen Schule und weiter gehenden Tagesstrukturen aufgrund der Länge oder Gefährlichkeit nicht selbstständig zurücklegen, ordnet die Schulpflege geeignete Massnahmen an.[^12]
+
+<sup>5</sup> Die Elternbeiträge für alle Leistungen im Zusammenhang mit Tagesstrukturen dürfen höchstens kostendeckend sein.[^12]
 
 ###### § 28 Absenzen (§ 28 VSG)
 
 <sup>1</sup> Bleibt eine Schülerin oder ein Schüler wegen Krankheit oder aus anderen unvorhersehbaren Gründen dem Unterricht ganz oder teilweise fern, benachrichtigen die Eltern unverzüglich die Schule.
 
-<sup>2</sup> Bei vorhersehbaren Absenzen ersuchen die Eltern rechtzeitig um Dispensation. Dauert eine Absenz vom gesamten Unterricht länger als zwölf Kalenderwochen, ist die Schülerin oder der Schüler von der Schule abzumelden.
+<sup>2</sup> Bei vorhersehbaren Absenzen ersuchen die Eltern rechtzeitig um Dispensation. Dauert die Absenz mehr als zwölf Schulwochen, ist die Schülerin oder der Schüler von der Schule abzumelden.[^12]
 
-###### § 29 Dispensation (§ 28 VSG)
+###### § 29 Dispensation (§ 28 VSG) – a. für einen bestimmten Zeitraum
 
 <sup>1</sup> Die Gemeinden dispensieren Schülerinnen und Schüler aus zureichenden Gründen vom Unterrichtsbesuch. Sie berücksichtigen dabei die persönlichen, familiären und schulischen Verhältnisse.
 
@@ -340,7 +342,15 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 - e. aussergewöhnlicher Förderbedarf von besonderen künstlerischen und sportlichen Begabungen,
 - f. Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung.
 
-<sup>3</sup> Die Dispensation von einzelnen Fächern ist nur ausnahmsweise und bei Vorliegen besonderer Umstände möglich.[^12]
+<sup>3</sup> ...[^13]
+
+###### § 29a[^14] b. für bestimmte Fächer
+
+<sup>1</sup> Die Gemeinden können Schülerinnen und Schüler ausnahmsweise vorübergehend oder dauernd von bestimmten Fächern oder Teilen davon dispensieren.
+
+<sup>2</sup> Die Dispensation erfolgt zugunsten eines Unterrichts in anderen Fächern oder Lerninhalten.
+
+<sup>3</sup> Eine Dispensation setzt eine Gesamtbeurteilung im Sinne von § 33 Abs. 2 und 3 voraus.
 
 ###### § 30[^6] Jokertage
 
@@ -455,7 +465,7 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 ###### § 44 Schulpflege (§ 42 VSG)
 
-<sup>1</sup> Jede Lehrperson mit einem Mindestpensum gemäss § 8 der Lehrpersonalverordnung[^13] wird mindestens einmal jährlich von einem Mitglied der Schulpflege während wenigstens einer Lektion besucht. Vorbehalten bleiben die Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.[^3]
+<sup>1</sup> Lehrpersonen mit einem Pensum von zehn oder mehr Wochenlektionen werden jährlich während mindestens einer Lektion von einem Mitglied der Schulpflege besucht. Vorbehalten bleiben die Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.[^12]
 
 <sup>2</sup> Die Schulpflege kann die in § 42 Abs. 3 VSG aufgeführten Kompetenzen nicht an ein anderes Organ delegieren. Sie kann die Vorbereitung ihrer Geschäfte einer Schulleitung oder mehreren Schulleitungen gemeinsam, dem Schulsekretariat oder einer anderen von ihr angestellten Person übertragen.
 
@@ -477,10 +487,10 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 Die Qualitätssicherung erfolgt über
 
-- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^14] vom 1. Juli 2002,
+- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^15] vom 1. Juli 2002,
 - b. die schulinterne Qualitätssicherung,
 - c. die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
-- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^15][^13].
+- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^16][^17].
 
 ###### § 48[^6] Schulinterne Qualitätssicherung
 
@@ -513,13 +523,13 @@ Die Qualitätssicherung erfolgt über
 
 <sup>2</sup> Die Beurteilungsteams werden so zusammengesetzt, dass die für die Beurteilung notwendigen Qualifikationen wie Erfahrung im Schulbereich, theoretisch-wissenschaftliche Kenntnisse und Evaluationserfahrung angemessen vertreten sind.
 
-###### § 51[^16] c. Berichterstattung
+###### § 51[^18] c. Berichterstattung
 
 <sup>1</sup> Die Fachstelle erstellt einen Bericht über die Ergebnisse der Schulbeurteilung. Dieser wird der Schule und der Schulpflege zugestellt.
 
 <sup>2</sup> Die Schule und die Schulpflege können zum Beurteilungsbericht zuhanden der Fachstelle schriftlich Stellung nehmen. Die Stellungnahmen sind Bestandteil des Beurteilungsberichts.
 
-###### § 52[^6] d. Wesentliche Qualitätsmängel
+###### § 52[^6] d. wesentliche Qualitätsmängel
 
 Stellt die Fachstelle wesentliche Qualitätsmängel fest, informiert die Schulpflege die Fachstelle innert vier Monaten nach Erhalt des Beurteilungsberichts über die ergriffenen Massnahmen.
 
@@ -527,7 +537,7 @@ Stellt die Fachstelle wesentliche Qualitätsmängel fest, informiert die Schulpf
 
 <sup>1</sup> Lehrpersonen, Schulleitung und Schulpflege arbeiten mit der Fachstelle für Schulbeurteilung zusammen. Sie halten sich insbesondere für Gespräche zur Verfügung und gewähren dem Beurteilungsteam die für die Beurteilung erforderliche Akteneinsicht.
 
-<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^16]
+<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^18]
 
 ## 5. Abschnitt: Stellung der Schülerinnen und Schüler sowie der Eltern
 
@@ -578,7 +588,7 @@ Die Haltung der Lehrpersonen gegenüber den Schülerinnen und Schülern ist durc
 
 ### B. Eltern
 
-###### § 59 Information – a. Im Allgemeinen
+###### § 59 Information – a. im Allgemeinen
 
 <sup>1</sup> Die Gemeinde orientiert die Eltern rechtzeitig über die Schulorganisation, insbesondere über die Zuteilung zu einer Schule oder Klasse sowie über den Unterrichtsort und die Unterrichtszeiten.
 
@@ -592,7 +602,7 @@ Die Haltung der Lehrpersonen gegenüber den Schülerinnen und Schülern ist durc
 
 <sup>3</sup> Die erste Kontaktnahme erfolgt unmittelbar vor oder nach Übernahme einer neuen Klasse, wenn möglich in Form einer Elternzusammenkunft.
 
-###### § 61 c. Im Einzelfall
+###### § 61 c. im Einzelfall
 
 Die Lehrpersonen und die Eltern einer Schülerin oder eines Schülers informieren sich gegenseitig bei auftretenden Schwierigkeiten, aussergewöhnlichen Ereignissen oder aussergewöhnlicher Entwicklung von Leistung und Verhalten, insbesondere wenn eine wesentlich schlechtere Qualifikation im Zeugnis zu erwarten ist.
 
@@ -606,7 +616,7 @@ Die Lehrpersonen und die Eltern einer Schülerin oder eines Schülers informiere
 
 Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder können Schwierigkeiten mit einer Schülerin oder einem Schüler nicht in der Klasse gelöst werden, sind die Eltern berechtigt und verpflichtet, an Gesprächen teilzunehmen.
 
-###### § 64 c. Obligatorische Elternveranstaltungen
+###### § 64 c. obligatorische Elternveranstaltungen
 
 <sup>1</sup> Bedürfen grundlegende Schwierigkeiten von allgemeiner Tragweite in einer Schule oder Klasse der Erörterung und Problemlösung mit den Eltern, kann die Schulleitung entsprechende Veranstaltungen für alle Eltern einer Klasse oder einer Schule obligatorisch erklären. Bei mehreren Erziehungsberechtigten erstreckt sich das Obligatorium nur auf einen Elternteil.
 
@@ -682,7 +692,7 @@ Nimmt eine Privatschule Schülerinnen und Schüler auf oder entlässt sie solche
 
 <sup>3</sup> Die Fachstelle für Schulbeurteilung beurteilt im Rahmen ihrer Kapazität Privatschulen auf deren Begehren und gegen Übernahme der Kosten.
 
-###### § 73 Privatunterricht (§ 69 VSG) – a. Im Allgemeinen
+###### § 73 Privatunterricht (§ 69 VSG) – a. im Allgemeinen
 
 <sup>1</sup> Die Eltern reichen dem Volksschulamt und der Schulpflege des Schulortes gemäss § 8 vor der Aufnahme des Unterrichts ein Unterrichtsprogramm ein. Dieses enthält insbesondere Angaben über die Schulungsräume, den Unterrichtsinhalt und dessen Verteilung auf den Stundenplan. Das Volksschulamt kann Auflagen machen oder Weisungen erteilen.[^7]
 
@@ -706,7 +716,7 @@ Anordnungen der Schulleitung gemäss § 74 VSG, nicht aber deren Begründung, m�
 
 ###### § 76[^5] Aufhebung bisherigen Rechts
 
-Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^17] wird auf den 17. August 2008 aufgehoben.
+Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^19] wird auf den 17. August 2008 aufgehoben.
 
 ###### § 77 Inkrafttreten
 
@@ -737,10 +747,13 @@ Diese Verordnung tritt wie folgt in Kraft:
 [^9]: Eingefügt durch RRB vom 4. März 2015 (OS 70, 117; ABl 2015-03-13). In Kraft seit 1. Juni 2015.
 [^10]: SR 832.112.31.
 [^11]: LS 818.11.
-[^12]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
-[^13]: LS 412.311. Heute: Lehrpersonalverordnung.
-[^14]: LS 410.1.
-[^15]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^16]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
-[^17]: LS 412.111.
-[^18]: SR 210.
+[^12]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^13]: Aufgehoben durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^14]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^15]: LS 410.1.
+[^16]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^17]: LS 412.311. Heute: Lehrpersonalverordnung.
+[^18]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
+[^19]: LS 412.111.
+[^20]: SR 210.
+[^21]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
