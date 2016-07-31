@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "646.40"
 title: "Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/7122/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/7124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1972"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über den Berufsauftrag und die Arbeitszeit von
 Lehrpersonen
-Vom 15. März 2005 (Stand 1. August 2013)
+Vom 15. März 2005 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 § 1
@@ -42,10 +42,13 @@ Weiterbildung (Bereich E).
 Das Vollpensum (Pflichtstunden) der einzelnen Schulstufen und -arten wird
 im Personaldekret vom 8. Juni 20001) geregelt.
 3
-Die Bereiche A und B umfassen 85 Prozent der Jahresarbeitszeit. Abweichungen sind in begründeten Fällen aufgrund einer Vereinbarung zwischen
-Schulleitung und Lehrperson möglich. *
+Die Bereiche A und B umfassen 85% der Jahresarbeitszeit. Abweichungen
+sind in begründeten Fällen aufgrund einer Vereinbarung zwischen Schulleitung
+und Lehrperson möglich. *
 4
-Die Bereiche C, D und E umfassen 15 Prozent der Jahresarbeitszeit. Die Aufteilung wird individuell zwischen Schulleitung und Lehrperson vereinbart, jedoch sind mindestens 2 Prozent für die Weiterbildung zu reservieren.
+Die Bereiche C, D und E umfassen 15% der Jahresarbeitszeit. Die Aufteilung
+wird individuell zwischen Schulleitung und Lehrperson vereinbart, jedoch sind
+mindestens 2% für die Weiterbildung zu reservieren.
 5
 Der Bereich C umfasst unter anderem die Teilnahme an Konferenzen, Konventen, Fachschaftssitzungen, Behördensitzungen, Absprachen mit anderen
 Lehrpersonen, Gemeinschaftsanlässen, Schulentwicklung und Evaluation.
@@ -53,8 +56,8 @@ Lehrpersonen, Gemeinschaftsanlässen, Schulentwicklung und Evaluation.
 Lehrpersonen, welche die Altersentlastung beziehen, leisten den Anteil der
 Jahresarbeitszeit, den sie nicht in den Bereichen A und B erbringen, insbesondere in den Bereichen C und D.
 7
-Bei einem Unterrichtsausfall infolge Urlaub, Krankheit etc. von mehr als einer
-Woche wird neben den Bereichen A und B, die Jahresarbeitszeit auch in den
+Bei einem Unterrichtsausfall infolge Urlaub, Krankheit etc. von mehr als
+1 Woche wird neben den Bereichen A und B, die Jahresarbeitszeit auch in den
 Bereichen C, D und E gekürzt. *
 1) GS 33.1248, SGS 150.1
 
@@ -74,19 +77,19 @@ Spezialfunktionen sind von Lehrpersonen ausserhalb des Berufsauftrags
 2
 An den Schulen können folgende Spezialfunktionen eingerichtet werden:
 a.
-Stundenplanordnerin / Stundenplanordner
+Stundenplanordnerin / Stundenplanordner;
 b.
-Informatikbeauftragte / Informatikbeauftragter
+Informatikbeauftragte / Informatikbeauftragter;
 c.
-Bibliotheks- / Mediotheksbetreuerin / Bibliotheks- / Mediotheksbetreuer
+Bibliotheks- / Mediotheksbetreuerin / Bibliotheks- / Mediotheksbetreuer;
 d.
-Materialverantwortliche / Materialverantwortlicher
+Materialverantwortliche / Materialverantwortlicher;
 e.
-Konventsleitung
+Konventsleitung.
 3
 Die Bildungs-, Kultur- und Sportdirektion kann weitere Spezialfunktionen definieren, sofern die Aufgaben folgende Kriterien erfüllen:
 a.
-sie sind in erheblichem Mass für den Schulbetrieb notwendig;
+Sie sind in erheblichem Mass für den Schulbetrieb notwendig;
 b.
 sie setzen eine Spezialkompetenz voraus;
 c.
@@ -97,7 +100,7 @@ sie sind von einer Einzelperson effizienter zu bewältigen als von vielen
 Einzelnen.
 4
 Für Spezialfunktionen können die Schulleitungen Funktionsbeschreibungen
-auf Grund der kantonalen Vorgaben erlassen.
+aufgrund der kantonalen Vorgaben erlassen.
 5
 Die Schulleitungen setzen die Inhaberinnen / Inhaber von Spezialfunktionen
 gemäss den in § 2 Absatz 1 definierten Bereichen ein. *
@@ -106,8 +109,8 @@ Jahresarbeitszeit (JAZ)
 1
 Die Jahresarbeitszeit einer Lehrperson entspricht der jährlichen Sollarbeitszeit gemäss § 2 der Verordnung vom 4. Januar 20001) zur Arbeitszeit.
 2
-Für das erste Semester gilt die Sollarbeitszeit der Monate August bis Januar,
-für das zweite Semester diejenige der Monate Februar bis Juli.
+Für das 1. Semester gilt die Sollarbeitszeit der Monate August bis Januar, für
+das 2. Semester diejenige der Monate Februar bis Juli.
 3
 Die Jahresarbeitszeit ist für Teilzeitarbeitende anteilmässig zu kürzen. Sollte
 die Beanspruchung den pro-rata-Anteil der Bereiche C, D und E übersteigen,
@@ -163,7 +166,7 @@ Die Schulleitung kann in der unterrichtsfreien Zeit (Schulferien) in angemessene
 In begründeten Fällen kann die Schulleitung zusätzlich mit einzelnen Lehrpersonen individuelle Präsenzzeiten vereinbaren.
 4
 Präsenzzeiten an Sonn- und Feiertagen sowie den weiteren vom Regierungsrat
-festgesetzten, bezahlten arbeitsfreien Tagen oder Halbtagen sind nicht zulässig. Präsenzzeiten an Samstagen (bei der Fünftagewoche) und abends nach
+festgesetzten, bezahlten arbeitsfreien Tagen oder Halbtagen sind nicht zulässig. Präsenzzeiten an Samstagen (bei der 5-Tage-Woche) und abends nach
 20 Uhr dürfen nur ausnahmsweise angeordnet werden. *
 § 10
 Unterrichtsausfall
@@ -185,7 +188,8 @@ GS 35.0491
 
 Bei kurzfristigem Ausfall von Lehrpersonen können parallel unterrichtende
 Lehrpersonen zur Betreuung von Klassen eingesetzt werden. Es besteht kein
-Anspruch auf Abgeltung. Spätestens nach drei Schultagen ist eine Stellvertretung einzusetzen.
+Anspruch auf Abgeltung. Spätestens nach 3 Schultagen ist eine Stellvertretung
+einzusetzen.
 § 11 *
 Arbeitszeiterfassung
 1
@@ -202,8 +206,15 @@ Absenzen
 Bei geplanter Abwesenheit einer Lehrperson (wie z.B. Militär-, Zivildienst, Zivilschutz, Hochzeiten) ist die Schulleitung rechtzeitig zu informieren. Die Schulleitung entscheidet über zu treffende Regelungen.
 § 12a * Übergangsbestimmung
 1
-In Abweichung zu der in § 2 Absatz 3 und 4 vorgesehenen prozentualen Aufteilung der Arbeitszeit auf die Bereiche des Berufsauftrages wird für die Schuljahre 2013/2014, 2014/2015 und 2015/2016 auf der Sekundarstufe I und II die
-zusätzliche Pflichtlektion der Fachlehrpersonen gemäss § 5 Absatz 1bis Personaldekret an die Bereiche C und D angerechnet.
+Auf der Basis der in § 2 Absatz 3 und 4 vorgesehenen prozentualen Aufteilung der Arbeitszeit auf die Bereiche des Berufsauftrages wird ab Schuljahr 2016/17 auf den Sekundarstufen I und II der C/D-Bereich um den A/BAnteil einer Pflichtlektion verkleinert und der A/B-Bereich um denselben Anteil
+vergrössert. *
+2
+Für die Ausübung der Kernfunktion als Klassenlehrperson gilt auf den Sekundarstufen I und II an Vollzeitschulen eine Arbeitszeitpauschale von 65 Stunden,
+an dualen Berufsfachschulen eine Arbeitszeitpauschale von 32,5 Stunden. Die
+Differenz zwischen dieser und dem für die Übernahme der Aufgabe als Klassenlehrperson angerechneten Lektionenanteil wird für Aufgaben in den Bereichen C, D und E verwendet. *
+3
+Die Regelungen gemäss den Absätzen 1 und 2 gelten bis zur Inkraftsetzung
+der rechtlichen Grundlagen für den erneuerten Berufsauftrag der Lehrpersonen. *
 § 13
 Inkrafttreten
 1
@@ -328,6 +339,36 @@ eingefügt
 
 GS 38.196
 
+16.08.2016
+
+01.08.2016
+
+§ 12a Abs. 1
+
+geändert
+
+GS 2016.033
+
+16.08.2016
+
+01.08.2016
+
+§ 12a Abs. 2
+
+eingefügt
+
+GS 2016.033
+
+16.08.2016
+
+01.08.2016
+
+§ 12a Abs. 3
+
+eingefügt
+
+GS 2016.033
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0491
@@ -446,6 +487,36 @@ GS 36.1137
 eingefügt
 
 GS 38.196
+
+§ 12a Abs. 1
+
+16.08.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.033
+
+§ 12a Abs. 2
+
+16.08.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.033
+
+§ 12a Abs. 3
+
+16.08.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.033
 
 * Änderungstabellen am Schluss des Erlasses
 
