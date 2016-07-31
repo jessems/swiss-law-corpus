@@ -1,384 +1,567 @@
 ---
 jurisdiction: "VS"
 number: "172.216"
-title: "Reglement betreffend die Lernenden der Kantonsverwaltung"
+title: "Reglement betreffend die Personen in der beruflichen Grundbildung der Kantonsverwaltung"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/181984/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/181986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32188"
 format: "pdf"
 ---
 
 172.216
--1-
 
 Règlement
-sur les apprentis de l'Administration cantonale
-du 20 juin 2007
+sur les personnes en formation
+professionnelle initiale de l'Administration
+cantonale
+du 22.06.2016 (état 01.08.2016)
+
 Le Conseil d'Etat du canton du Valais
-vu les articles 344 à 346a du Code des obligations (CO);
-vu les articles 29 à 32 de la loi fédérale du 13 mars 1964 sur le travail dans
-l'industrie, l'artisanat et le commerce (LTr);
-vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle
+vu les articles 29 à 32 de la loi fédérale sur le travail dans l'industrie, l'arti sanat et le commerce du 13 mars 1964 (LTr);
+vu la loi fédérale sur la formation professionnelle du 13 décembre 2002
 (LFPr);
-vu l'ordonnance fédérale du 19 novembre 2003 sur la formation
-professionnelle (OFPr);
-vu la loi du14 novembre 1984 concernant l'exécution de la loi fédérale sur la
-formation professionnelle (LFP);
-vu le règlement d'exécution du 20 février 1985 de la loi concernant l'exécution
-de la loi fédérale sur la formation professionnelle (RFP);
-sur la proposition du Département des finances, des institutions et de la
-sécurité,
+vu l'ordonnance fédérale sur la formation professionnelle du 19 novembre
+2003 (OFPr);
+vu la loi d'application de la loi fédérale sur la formation professionnelle du
+13 juin 2008 (LALFPr);
+vu l'ordonnance concernant la loi d'application de la loi fédérale sur la formation professionnelle du 9 février 2011 (OLALFPr);
+vu la loi sur le personnel de l'Etat du Valais du 19 novembre 2010;
+vu l'ordonnance sur le personnel de l'Etat du Valais du 22 juin 2011;
+sur la proposition du Département des finances et des institutions,
 arrête:
 
-Section 1:
-
-Dispositions générales
-
+1 Dispositions générales
 Art. 1
+
 Principe et buts
-1
+
 La formation des jeunes est une mission essentielle à toute société et il
-importe que l'Administration cantonale valaisanne puisse se montrer
-exemplaire dans ce domaine.
-2
+importe que l'Administration cantonale valaisanne puisse se montrer exemplaire dans ce domaine.
+1
+
+* Tableaux des modifications à la fin du document
+
+1
+
+172.216
 La formation professionnelle initiale constituant un investissement en vue
 d'assurer une relève optimale tant pour l'économie cantonale que pour la
-société en général, l'Etat veut dispenser une formation de qualité et offrir des
-places d'apprentissage diversifiées et actualisées en concordance avec le
-marché de l'emploi.
-3
+société en général, l'Etat veut dispenser une formation de qualité et offrir
+des places d'apprentissage et de formation diversifiées et actualisées en
+concordance avec le marché de l'emploi.
+2
+
 La dimension formatrice de l'Etat du Valais, en tant qu'institution publique,
 doit s'intégrer pleinement dans sa mission politique et économique afin de
-répondre aux attentes du citoyen et du marché.
+répondre aux attentes et aux besoins de la population et du marché de
+l'emploi.
+3
+
 Art. 2
+
 Champ d'application
+
+Le présent règlement est applicable aux personnes en formation professionnelle initiale de l'Administration cantonale, des établissements de l'Etat,
+des tribunaux et du ministère public (ci-après: personnes en FPI).
 1
-Le présent règlement est applicable aux apprentis de l'Administration
-cantonale ainsi qu'aux apprentis des tribunaux, des établissements de l'Etat et
-des écoles cantonales.
-2
+
 Sont exclues du présent règlement toutes les formations professionnelles
-initiales requérant des dispositions spécifiques. La gestion administrative de
-ces formations est réglée par des dispositions du Conseil d'Etat en la matière.
+initiales règlementées spécifiquement. La gestion administrative de ces formations est réglée par des dispositions du Conseil d'Etat en la matière.
+2
 
-172.216
--2Art. 3
+Art. 3
+
 Egalité entre hommes et femmes
-Toute désignation de personne, de statut, de fonction ou de profession utilisée
-dans le présent règlement s'applique indifféremment aux femmes et aux
-hommes.
+
+Toute désignation de personne, de statut, de fonction ou de profession
+utilisée dans le présent règlement s'applique indifféremment aux femmes et
+aux hommes.
+1
+
 Art. 4
+1
+
+Les personnes en FPI sont composées:
+
+a)
+b)
+
+c)
+
+2
+
 Définitions
-1
-Est considéré comme apprenti toute personne engagée en cette qualité, en
-vue d'accomplir une formation professionnelle initiale.
-2
-La formation professionnelle initiale transmet les connaissances et les
-compétences nécessaires à l'exercice d'une profession. Les diplômes obtenus
-lors de ce cursus sont, soit une attestation fédérale de formation
-professionnelle, soit un certificat fédéral de capacité.
 
-Section 2:
-
-Modalités d'engagement et de résiliation
-
-Art. 5
-Compétences
-1
-La décision d'engagement et de résiliation relève de la compétence du
-Conseil d'Etat.
-2
-La compétence du Conseil d'Etat peut être déléguée subsidiairement aux
-départements ou aux services.
-Art. 6
-Mise au concours - exigences d'engagement
-1
-L'engagement des apprentis doit faire l'objet d'une mise au concours publique
-par insertion notamment dans l'organe officiel cantonal.
-2
-Si le résultat de cette mise au concours s'avère insuffisant, un poste d'apprenti
-peut être repourvu par des offres tardives ou spontanées, pour autant que
-l'appelé remplisse les exigences du poste mis au concours.
-3
-Les apprentis ne pourront être engagés à un poste où il existe des rapports de
-subordination immédiate avec des parents ou alliés des premier et deuxième
-degrés.
-4
-L'apprenti est tenu de fournir un certificat de santé délivré par un médecin
-agréé.
-Art. 7
-Contrat d'apprentissage
-1
-Le contrat d'apprentissage n'est valable que s'il est passé par écrit.
-2
-Le contrat règle notamment la nature, la durée de la formation
-professionnelle, le salaire convenu pour toute la période de formation, la durée
-du temps d'essai, la durée du travail et le droit aux vacances.
-3
-Dans le contrat d'apprentissage, l'Etat du Valais est désigné comme
-l'employeur et non pas le service.
-4
-Restent applicables subsidiairement les dispositions relatives aux
-fonctionnaires.
-Art. 8
-Temps d'essai
-1
-Le temps d'essai est de trois mois.
+des apprentis, qui suivent une FPI en entreprise;
+des stagiaires MPC, qui effectuent un stage de longue durée dans le
+cadre d'une FPI en école conformément à l'ordonnance du Secrétariat d'Etat à la formation, à la recherche et à l'innovation (SEFRI) sur
+la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC) du 26
+septembre 2011;
+des stagiaires EMVs, qui effectuent un stage de longue durée dans le
+cadre d'une FPI en école dispensée par l'Ecole des Métiers du Valais.
 
 172.216
--3Avant l'expiration du temps d'essai, ce dernier peut exceptionnellement être
-prolongé de trois mois supplémentaires jusqu'à six mois, d'entente entre les
-parties et sur approbation du Service de la formation professionnelle.
-3
-Pendant le temps d'essai, chacune des parties peut résilier le contrat
-d'apprentissage en tout temps moyennant un délai de congé de sept jours.
+La formation professionnelle initiale vise à transmettre et à faire acquérir
+les compétences, les connaissances et le savoir-faire indispensables à
+l'exercice d'une activité dans une profession, un champ professionnel ou un
+domaine d'activité. Les diplômes obtenus lors de ce cursus sont soit une
+attestation fédérale de formation professionnelle, soit un certificat fédéral
+de capacité. Un certificat fédéral de maturité professionnelle peut être obtenu en sus du certificat fédéral de capacité, conformément aux dispositions
+légales fédérales et cantonales en la matière.
 2
+
+2 Modalités d'engagement et de résiliation
+Art. 5
+
+Compétences
+
+La compétence du Conseil d'Etat en matière d'engagement et de résiliation est déléguée au Service des ressources humaines (SRH) avec préavis
+des services concernés.
+1
+
+Art. 6
+
+Mise au concours - Exigences d'engagement
+
+Tous les postes d'apprentis et de stagiaires MPC sont mis au concours
+par le SRH de manière publique dans le Bulletin officiel, si nécessaire dans
+les journaux, les revues spécialisées, les sites Internet et/ou d'autres
+moyens de communication. Les postes de stagiaires EMVs sont en principe mis au concours dans les écoles concernées.
+1
+
+Si le résultat de cette mise au concours s'avère insuffisant, un poste peut
+être repourvu par des offres tardives ou spontanées, pour autant que l'appelé remplisse les exigences du poste mis au concours.
+2
+
+Les personnes en FPI ne pourront être engagées à un poste où il existe
+des rapports de subordination immédiate avec des parents ou alliés des
+premier et deuxième degrés.
+3
+
+Avant la conclusion du contrat, l'Etat du Valais peut exiger que le candidat
+lui présente un certificat médical ou tout autre document pertinent attestant
+de son aptitude à la formation envisagée. L'autorité d'engagement peut en
+tout temps demander de renouveler ces documents.
+4
+
+Art. 7
+
+Processus de sélection
+
+Le SRH définit des processus de sélection méthodiques et standardisés à
+appliquer pour tout engagement de personnes en FPI.
+1
+
+3
+
+172.216
+Art. 8
+
+Déroulement de la formation
+
+Le Conseil d'Etat peut prévoir, sur proposition du SRH, des mesures organisationnelles spécifiques en vue de faciliter l'atteinte des objectifs fixés
+dans les ordonnances fédérales sur la formation professionnelle initiale.
+1
 
 Art. 9
-Durée de l'engagement
+
+Contrats de droit public d'apprentissage et de stage
+
+Les contrats d'apprentissage et de stage ne sont valables que s'ils sont
+passés par écrit.
 1
-La durée d'engagement est définie par les modalités du contrat
-d'apprentissage conclu entre la personne en formation ou son représentant
-légal et l'Etat du Valais.
+
+Le contrat indique notamment la nature, la durée de la formation profes sionnelle, le salaire convenu pour toute la période de formation, la durée du
+temps d'essai, la durée du travail et le droit aux vacances conformément à
+la législation applicable.
 2
-L'engagement de l'apprenti prend fin au terme de la durée fixée par le contrat
-d'apprentissage.
+
+Restent applicables les dispositions relatives aux employés de l'Etat du
+Valais.
 3
-Sur proposition des parties au contrat d'apprentissage ou de l'Ecole
-professionnelle, le Service de la formation professionnelle peut réduire la
-durée de l'apprentissage dans des cas particuliers, notamment lorsque
-l'apprenti a des connaissances préliminaires ou a accompli avec succès un
-apprentissage dans une autre profession.
-4
-En cas de redoublement de l'année scolaire voire d'échec au certificat fédéral
-de capacité, l'autorité d'engagement peut prolonger l'engagement sur préavis
-du Service de la formation professionnelle.
-5
-Demeure réservée la résiliation en tout temps pour justes motifs par l'autorité
-d'engagement.
-
-Section 3:
-
-Obligations et droits de l'apprenti
 
 Art. 10
-Obligations
 1
-L'apprenti doit atteindre le but de l'apprentissage.
+
+Temps d'essai
+
+Le temps d'essai est de trois mois.
+
+Avant l'expiration du temps d'essai, ce dernier peut exceptionnellement
+être prolongé de trois mois supplémentaires jusqu'à six mois, d'entente
+entre les parties et sur approbation du Service de la formation professionnelle.
 2
-Il doit non seulement fournir une prestation de travail, mais également
-s'engager en personne dans la formation professionnelle.
+
+Pendant le temps d'essai, chacune des parties peut résilier le contrat
+d'apprentissage ou de stage en tout temps moyennant un délai de congé
+de sept jours.
 3
-Il doit suivre assidûment les cours professionnels et interentreprises et doit
-acquérir les connaissances pratiques.
+
 Art. 11
-Droit au traitement
-L'apprenti a droit à un traitement. Celui-ci, à l'exception du treizième salaire,
-est versé à la fin de chaque mois.
-Art. 12
-Traitements
+
+Durée de l'engagement
+
+La durée d'engagement est définie par les modalités du contrat d'appren tissage ou de stage conclu entre la personne en FPI, son représentant légal et l'Etat du Valais.
 1
-Tous les traitements des apprentis sont versés sur la base du barème fixé par
-le Conseil d'Etat.
+
+L'engagement de la personne en FPI prend fin sans résiliation au terme
+de la durée fixée par le contrat d'apprentissage ou de stage, sous réserve
+d'une éventuelle prolongation.
 2
-Ces montants sont adaptés au renchérissement dans la même mesure que
-pour l'ensemble de l'Administration cantonale.
-Art. 13
-Traitement versé en cas de répétition d'une année d'apprentissage
-En cas de répétition d‘une année d'apprentissage, la rémunération versée
-correspond au traitement de l'année qui doit être répétée.
+
+La durée de la formation professionnelle initiale peut être écourtée de manière appropriée pour les personnes qui ont beaucoup de facilité ou qui ont
+une formation préalable et prolongée pour les personnes qui ont notamment des difficultés d'apprentissage ou qui présentent un handicap.
+3
+
+4
 
 172.216
--4Art. 14
-Absences en cas de maladie
+En cas de redoublement de l'année scolaire, d'échec à la procédure de
+qualification ou d'autres justes motifs, l'autorité d'engagement peut prolonger l'engagement sur proposition du service concerné et sur préavis du
+Service de la formation professionnelle.
+4
+
+Demeure réservée la résiliation en tout temps pour justes motifs par l'autorité d'engagement.
+5
+
+Art. 12
+
+Résiliation après le temps d'essai
+
+Après le temps d'essai, le contrat d'apprentissage ou de stage peut être
+résilié d'un commun accord entre les parties.
 1
-En principe, les absences pour cause de maladie ou d'accident doivent être
-justifiées par un certificat médical après trois jours successifs.
+
+Le contrat d'apprentissage ou de stage peut être résilié immédiatement
+par l'employeur ou la personne en FPI pour de justes motifs, notamment:
 2
+
+a)
+
+b)
+
+c)
+
+si la personne en FPI n'a pas les aptitudes physiques ou intellectuelles indispensables à sa formation ou si sa santé ou sa moralité
+est compromise; la personne en FPI et, le cas échéant, ses représentants légaux, doivent être entendus au préalable;
+si la formation ne peut être achevée ou ne peut l'être que dans des
+conditions essentiellement différentes de celles qui avaient été prévues;
+après un avertissement, si la personne en FPI ne suit pas les cours
+auxquels elle est astreinte.
+
+Si le contrat d'apprentissage ou de stage est résilié, le SRH doit en aviser
+immédiatement le SFOP.
+3
+
+Une procédure du SRH précise les modalités en cas de résiliation du
+contrat.
+4
+
+3 Obligations et droits de la personne en FPI
+Art. 13
+
+Obligations
+
+La personne en FPI doit tout mettre en oeuvre afin d'atteindre le but de sa
+formation.
+1
+
+Elle doit fournir une prestation de travail, avoir un comportement irréprochable, acquérir les connaissances pratiques et suivre les cours interentreprises ainsi que, le cas échéant, les cours professionnels.
+2
+
+5
+
+172.216
+Art. 14
+
+Droit au traitement
+
+La personne en FPI a droit à un traitement. Celui-ci, à l'exception du trei zième salaire, est versé à la fin de chaque mois. Le traitement se compose
+des postes suivants:
+1
+
+a)
+b)
+
+traitement de base;
+treizième salaire.
+
+Art. 15
+
+Traitements
+
+Tous les traitements des personnes en FPI sont versés sur la base du barème fixé par le Conseil d'Etat.
+1
+
+Ces montants sont adaptés au renchérissement dans la même mesure
+que pour l'ensemble de l'Administration cantonale.
+2
+
+Art. 16
+
+Traitement versé en cas de répétition d'une année d'apprentissage
+
+En cas de répétition d'une année d'apprentissage, la rémunération versée
+correspond au traitement de l'année qui doit être répétée.
+1
+
+Art. 17
+
+Certificat médical
+
+En principe, les absences pour cause de maladie ou d'accident doivent
+être justifiées par un certificat médical après trois jours successifs.
+1
+
 Exceptionnellement, le chef de service peut réclamer un certificat médical
 dès le premier jour d'absence pour autant qu'il en ait préalablement informé
-l'apprenti.
+par écrit la personne en FPI.
+2
+
+En cas de maladie ou d'accident survenant durant les vacances, le certificat médical doit être établi dès le premier jour de maladie ou d'accident
+pour permettre la récupération des jours de vacances.
 3
-En cas de maladie ou d'accident survenant durant les vacances, le certificat
-médical doit être établi dès le premier jour de maladie ou d'accident pour
-permettre la récupération des jours de vacances.
+
+En cas d'absence prolongée, la personne en FPI doit présenter chaque
+mois un nouveau certificat médical.
 4
-En cas d'absence prolongée, l'apprenti doit présenter chaque mois un
-nouveau certificat médical.
+
 5
+
+6
+
 L'avis du médecin-conseil peut en tout temps être requis.
-Art. 15 1
 
-Traitement versé en cas de maladie
-
-1
-
-En cas d'absence pour cause de maladie ou d'accident, l'apprenti reçoit un
-salaire mensuel à 100 pour cent et dès le deuxième mois d'absence le 80 pour
-cent.
-2
-Ce droit au salaire reste inchangé (80%) pendant toute l’année de formation
-en cours (du 1er août au 31 juillet de l’année suivante). En début d’année
-scolaire suivante, le solde des absences est remis à zéro.
-3
-La durée du traitement maximale en cas de maladie ou accident est de 720
-jours.
-Art. 16
-Assurance maladie
-1
-L'apprenti doit s'assurer contre les risques de maladie; la prime est
-entièrement à sa charge.
-2
-Le contrôle du contrat d'assurance maladie est assumé par le responsable de
-la formation de l'apprenti.
-Art. 17
-Accidents
-1
-L'apprenti doit être assuré obligatoirement selon les dispositions de la loi sur
-l'assurance accidents (LAA).
-2
-L'employeur assure les apprentis contre les risques d'accidents professionnels
-et non professionnels.
-3
-Les primes d'assurance accidents professionnels et non professionnels sont à
-la charge de l'Etat.
+172.216
 Art. 18
-Traitement versé en cas de maternité
-1
-Sont applicables les dispositions arrêtées en la matière dans la loi fixant le
-traitement des fonctionnaires et employés de l'Etat du Valais, ceci pour autant
-que l'apprenti suive les cours professionnels.
-2
-Si les rapports de service cessent dans les six mois qui suivent
-l'accouchement, le droit au traitement prend fin à l'échéance du contrat
-d'apprentissage.
 
-172.216
--5Art. 19
-Service militaire et protection civile
+Traitement versé en cas de maladie et d'accident et réduction
+des vacances
+
+En cas d'absence pour cause de maladie ou d'accident, les dispositions
+applicables aux employés d'Etat font foi. Le droit au traitement prend fin à
+l'échéance du contrat d'apprentissage ou de stage.
 1
-En cas de service militaire obligatoire ou non obligatoire, l'apprenti n'a pas
-droit au salaire. Il perçoit, par contre, les allocations pour perte de gain
-allouées par la Caisse cantonale de compensation.
+
+Art. 19
+
+Accidents
+
+La personne en FPI est assurée obligatoirement selon les dispositions de
+la loi fédérale sur l'assurance accidents du 20 mars 1981 (LAA).
+1
+
+L'employeur assure les personnes en FPI contre les risques d'accidents
+professionnels et non professionnels.
 2
-L'apprenti est tenu de remettre à l'administration des finances la carte
-d'allocation pour perte de gain dans les cinq jours suivant l'accomplissement
-de chaque service obligatoire ou non.
+
+Les primes d'assurance accidents non professionnels sont à la charge de
+la personne en FPI.
+3
+
 Art. 20
-Jeunesse et sport
-Sont applicables les dispositions arrêtées en la matière dans l'ordonnance
-concernant le traitement des fonctionnaires et employés de l'Etat du Valais.
+
+Traitement versé en cas de maternité et d'adoption
+
+Sont applicables les dispositions arrêtées en la matière dans la loi et l'ordonnance fixant le traitement des employés de l'Etat du Valais, ceci pour
+autant que la personne en FPI suive les cours interentreprises et, respectivement, que l'apprenti suive les cours professionnels.
+1
+
+Si les rapports de service cessent dans les six mois qui suivent l'accouchement, le droit au traitement prend fin à l'échéance du contrat d'apprentissage ou de stage.
+2
+
 Art. 21
-Activités de jeunesse extrascolaires
+
+Service militaire et protection civile
+
+En cas de service militaire obligatoire ou non obligatoire, la personne en
+FPI n'a pas droit au salaire. Elle perçoit, par contre, les allocations pour
+perte de gain allouées par la Caisse cantonale de compensation.
 1
-Le service formateur, sur décision de l'autorité d'engagement, peut accorder à
-l'apprenti jusqu'à l'âge de 30 ans révolus un congé jeunesse représentant au
-plus et en tout cinq jours de travail, lorsque ce dernier se livre bénévolement à
-des activités de jeunesse extrascolaires pour le compte d'une organisation du
-domaine culturel ou social, en y exerçant des fonctions de direction,
-d'encadrement ou de conseil, ou qu'il suit la formation et les cours de
-perfectionnement nécessaires à l'exercice de ces activités.
+
+La personne en FPI est tenue de remettre à l'administration des finances
+la carte d'allocation pour perte de gain dans les cinq jours suivant l'accom plissement de chaque service obligatoire ou non.
 2
-L'apprenti n'a pas droit a un salaire pendant le congé jeunesse et est astreint à
-suivre les cours interentreprises de l'administration ainsi que les cours
-professionnels.
-3
-A la demande du service, l'apprenti apportera la preuve des tâches et des
-fonctions qui lui ont été attribuées dans le cadre des activités de jeunesse
-extrascolaires.
+
 Art. 22
-Déplacements
+
+Jeunesse et sport
+
+Sont applicables les dispositions arrêtées en la matière dans l'ordonnance
+concernant le traitement des employés de l'Etat du Valais.
 1
-L'apprenti n'a droit à aucune indemnité pour le voyage journalier de son
-domicile à son lieu de travail.
-2
-Lors de la fréquentation des cours internes à l'Administration cantonale et
-des cours interentreprises (exceptés les cours professionnels), les indemnités
-sont versées aux apprentis si le lieu de cours diffère du lieu de travail.
-3
-Le règlement sur les indemnités de déplacements du 9 septembre 1987 est
-également applicable aux apprentis pour le service extérieur.
-Art. 23
-Droit aux vacances
-Indépendamment de son âge, l'apprenti a droit à cinq semaines de vacances
-payées par année d'apprentissage.
-Art. 24
-Formation
-1
-La formation professionnelle se décline sur trois niveaux: la formation sur la
-place de travail, les cours dispensés par l'école professionnelle et les cours
-interentreprises relatifs à chaque branche professionnelle.
-2
-L'apprenti s'engage tout au long de sa formation à s'investir afin d'acquérir
-toutes les compétences nécessaires à l'accomplissement de son certificat
-fédéral de capacité.
+
+7
 
 172.216
--6En contre partie, les différentes instances s'engagent à fournir les conditions
-nécessaires au bon déroulement de la formation professionnelle initiale.
+Art. 23
+
+Congés non payés
+
+Sont applicables les dispositions en la matière fixées dans l'ordonnance
+concernant le traitement des employés de l'Etat du Valais.
+1
+
+Pendant le congé non payé, la personne en FPI reste astreinte à suivre
+les cours interentreprises ainsi que le cas échéant les cours professionnels.
+2
+
+Art. 24
+
+Indemnités de déplacements et de repas
+
+Le déplacement entre le domicile civil et le lieu habituel de travail n'est
+pas remboursé, y compris les samedis, les dimanches, les jours fériés et
+chômés.
+1
+
+Pour les déplacements entre les lieux de domicile et de cours professionnels, le règlement concernant les modalités de prise en charge des frais de
+déplacement en transport public pour les apprentis et étudiants du secondaire du deuxième degré général du 6 juin 2012 fait foi.
+2
+
+La personne en FPI peut se faire rembourser le trajet supplémentaire occasionné par la fréquentation des cours interentreprises sur la base des
+frais de transports publics (billet 2 e classe) depuis le lieu habituel de travail,
+le lieu de cours professionnels ou le domicile civil (lieu le plus proche du
+lieu de destination). Dans tous les cas, les trajets selon l'alinéa 1 et l'alinéa
+2 ne sont pas remboursés.
 3
+
+Pour les cours interentreprises, les indemnités de repas sont remboursées aux personnes en FPI pour autant que le lieu de cours diffère du lieu
+habituel de travail et/ou de cours professionnels et/ou de domicile.
+4
+
+Le règlement sur les indemnités de déplacements du 24 juin 2010 est
+également applicable aux personnes en FPI pour le service extérieur et la
+fréquentation des cours de formation internes à l'Administration cantonale.
+5
 
 Art. 25
-Assurance qualité
-Afin d'assurer une formation de qualité répondant aux besoins des différentes
-parties impliquées et aux exigences de la formation professionnelle,
-différentes procédures sont précisées dans les directives en la matière.
 
-Section 4:
+Droit aux vacances
 
-Conséquences des violations des devoirs de service
+Indépendamment de son âge, la personne en FPI a droit à cinq semaines
+de vacances payées par année d'apprentissage ou de stage.
+1
 
 Art. 26
-Cas disciplinaires
-En cas de violation intentionnelle ou par négligence des devoirs de service,
-l'apprenti engage sa responsabilité.
-Art. 27
-Mesures disciplinaires
+
+Formation
+
+La formation professionnelle initiale se décline sur plusieurs niveaux: la
+formation sur la place de travail, les cours interentreprises relatifs à chaque
+branche professionnelle et, le cas échéant, les cours dispensés par l'école
+professionnelle.
 1
-Sont notamment applicables les mesures disciplinaires suivantes :
-a) réprimande écrite
-b) diminution du traitement
-c) transfert
-d) résiliation du contrat d'apprentissage
-2
-L'autorité de nomination est compétente pour prononcer les mesures
-disciplinaires, sur proposition du service formateur concerné et sur préavis du
-Service du personnel et de l'organisation.
-3
-Demeurent réservées les procédures pénales et civiles
 
-Section 6:
-
-Dispositions finales
-
-Art. 28
-Entrée en vigueur et abrogation du droit antérieur
-1
-Le présent règlement est publié dans le Bulletin officiel du canton du Valais
-et entre en vigueur le 1er août 2007.
-2
-Avec l'entrée en vigueur du présent règlement sont abrogées toutes les
-dispositions antérieures qui lui sont contraires, notamment le règlement du 19
-mai 1982 concernant les apprentis de l'administration centrale et des
-établissements cantonaux.
-Ainsi arrêté en Conseil d'Etat à Sion, le 20 juin 2007.
-Le président du Conseil d'Etat: Jean-Jacques Rey-Bellet
-Le chancelier d'Etat: Henri v. Roten
+8
 
 172.216
--7Intitulé et modifications
+La personne en FPI s'engage tout au long de son cursus à s'investir afin
+d'acquérir toutes les compétences nécessaires à l'accomplissement de sa
+formation.
+2
+
+En contrepartie, les différentes instances s'engagent à fournir les conditions nécessaires au bon déroulement de la formation professionnelle initiale.
+3
+
+Art. 27
+
+Développement de la qualité
+
+Dans le but d'améliorer de manière continue la qualité de la formation en
+entreprise, les services sont tenus d'utiliser les outils prescrits par les ordonnances fédérales sur la formation professionnelle initiale ou proposés
+par les organismes intercantonaux (plans de formations et guides méthodiques, rapports semestriels, dossiers de formation, etc.) et/ou par l'employeur.
 1
 
-Powered by TCPDF (www.tcpdf.org)
+Les services doivent fournir à la fin de chaque semestre les notes d'expérience prévues par les ordonnances fédérales sur la formation professionnelle initiale et tout autre élément comptant pour les procédures de qualification, conformément aux directives du Service de la formation professionnelle et/ou des branches professionnelles.
+2
 
-Modification du 10.10.2012
+4 Conséquences des violations des devoirs de service
+Art. 28
 
-Publication
-BO No 30/2007
-BO No 42/2012
+Cas disciplinaires
+
+En cas de violation intentionnelle ou par négligence des devoirs de service, la personne en FPI engage sa responsabilité.
+1
+
+Art. 29
+
+Mesures disciplinaires
+
+Pour les mesures disciplinaires, les dispositions en la matière fixées dans
+la loi et l'ordonnance sur le personnel de l'Etat du Valais sont applicables.
+1
+
+2
+
+Les procédures pénales et civiles demeurent réservées.
+
+9
+
+172.216
+5 Dispositions finales
+Art. 30
+
+Entrée en vigueur et abrogation du droit antérieur
+
+Le présent règlement est publié dans le Bulletin officiel du canton du Valais et entre en vigueur le 1er août 2016.
+1
+
+Avec l'entrée en vigueur du présent règlement sont abrogées toutes les
+dispositions antérieures qui lui sont contraires, notamment le règlement sur
+les apprentis de l'Administration cantonale du 20 juin 2007.
+2
+
+10
+
+172.216
+
+Tableau des modifications par date de décision
+Décision
+22.06.2016
 
 Entrée en
 vigueur
-1.08.2007
-1.08.2012
+01.08.2016
+
+Elément
+
+Modification
+
+Source publication
+
+Acte législatif
+
+première
+version
+
+BO/Abl. 27/2016
+
+11
+
+172.216
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Acte législatif
+
+22.06.2016
+
+12
+
+Entrée en
+vigueur
+01.08.2016
+
+Modification
+
+Source publication
+
+première
+version
+
+BO/Abl. 27/2016

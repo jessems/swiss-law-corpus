@@ -1,407 +1,529 @@
 ---
 jurisdiction: "VS"
 number: "172.216"
-title: "Reglement betreffend die Lernenden der Kantonsverwaltung"
+title: "Reglement betreffend die Personen in der beruflichen Grundbildung der Kantonsverwaltung"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/181984/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/181986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32188"
 format: "pdf"
 ---
 
 172.216
--1-
 
 Reglement
-betreffend die Lernenden der Kantonsverwaltung
-vom 20. Juni 2007
+betreffend die Personen in der beruflichen
+Grundbildung der Kantonsverwaltung
+vom 22.06.2016 (Stand 01.08.2016)
+
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 344 bis 346a des Obligationenrechts (OR);
-eingesehen die Artikel 29 bis 32 des Bundesgesetzes vom 13. März 1964 über
-die Arbeit in Industrie, Gewerbe und Handel (ArG);
-eingesehen das Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung
-(BBG);
-eingesehen die Bundesverordnung vom 19. November 2003 über die
-Berufsbildung (BBV);
-eingesehen das Gesetz vom 14. November 1984, welches das Bundesgesetz
-über die Berufsbildung vollzieht BBG);
-eingesehen das Vollziehungsreglement vom 20. Februar 1985 zum Gesetz,
-welches das Bundesgesetz über die Berufsbildung vollzieht;
-auf Antrag des Departements für Finanzen, Institutionen und Sicherheit,
+eingesehen die Artikel 29 bis 32 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel vom 13. März 1964 (ArG);
+eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember
+2002 (BBG);
+eingesehen die Bundesverordnung über die Berufsbildung vom 19. November 2003 (BBV);
+eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
+eingesehen die Verordnung zum Einführungsgesetz des Bundesgesetzes
+über die Berufsbildung vom 9. Februar 2011 (VOEGBBG);
+eingesehen das Gesetz über das Personal des Staates Wallis vom 19. November 2010;
+eingesehen die Verordnung über das Personal des Staates Wallis vom 22.
+Juni 2011;
+auf Antrag des Departements für Finanzen und Institutionen,
 beschliesst:
 
-1. Abschnitt:
-
-Allgemeine Bestimmungen
-
+1 Allgemeine Bestimmungen
 Art. 1
+
 Grundsatz und Ziele
+
+Die Ausbildung der Jugend ist ein grundlegender Auftrag jeder Gesellschaft. Es ist deshalb wichtig, dass die Walliser Kantonsverwaltung in diesem Bereich beispielhaft vorgeht.
 1
-Die Ausbildung der Jugend ist ein grundlegender Auftrag jeder Gesellschaft.
-Es ist deshalb wichtig, dass die Walliser Kantonsverwaltung in diesem
-Bereich beispielhaft vorgeht.
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+172.216
+Da die berufliche Grundbildung eine Investition zur Sicherung einer optimalen Nachfolge in der kantonalen Wirtschaft wie in der Gesellschaft im Allgemeinen ist, will der Staat eine qualitativ hochstehende Ausbildung mit
+Lehrstellen in einem breiten und aktuellen Ausbildungsangebot im Einklang
+mit dem Arbeitsmarkt anbieten.
 2
-Da die Grundausbildung eine Investition zur Sicherung einer optimalen
-Nachfolge in der kantonalen Wirtschaft wie in der Gesellschaft im
-Allgemeinen ist, will der Staat eine qualitativ hoch stehende Ausbildung
-vermitteln und verschiedene aktualisierte Lehrstellen im Einklang mit dem
-Arbeitsmarkt anbieten.
+
+Die bildungspolitische Dimension des Staates Wallis als öffentliche Institution muss sich ganzheitlich in ihren politischen und wirtschaftlichen Auftrag
+integrieren, um den Erwartungen des Bürgers und des Marktes zu entsprechen.
 3
-Die bildende Dimension des Staates Wallis als öffentliche Institution muss
-sich ganzheitlich in ihren politischen und wirtschaftlichen Auftrag integrieren,
-um den Erwartungen des Bürgers und des Marktes zu entsprechen.
+
 Art. 2
+
 Anwendungsbereich
+
+Das vorliegende Reglement ist anwendbar für Personen in der beruflichen
+Grundbildung der Kantonsverwaltung, der staatlichen Anstalten, der Gerichte und der Staatsanwaltschaft (nachstehend: Personen in BGB).
 1
-Das vorliegende Reglement ist anwendbar für Lernende der
-Kantonsverwaltung sowie Lernende in den Gerichten, den staatlichen
-Anstalten und den kantonalen Schulen.
-2
+
 Vom vorliegenden Reglement ausgeschlossen sind alle beruflichen
-Grundausbildungen, welche spezifische Bestimmungen erfordern. Die
+Grundbildungen, welche spezifischen Bestimmungen unterstellt sind. Die
 administrative Verwaltung dieser Ausbildungen wird durch diesbezügliche
 Bestimmungen des Staatsrates geregelt.
+2
 
-172.216
--2Art. 3
+Art. 3
+
 Gleichstellung von Mann und Frau
-Die Bezeichnungen für Personen, Status, Funktion oder Beruf im
-vorliegenden Reglement beziehen sich gleichermassen auf beide
-Geschlechter.
+
+Die Bezeichnungen für Personen, Status, Funktion oder Beruf im vorliegenden Reglement beziehen sich gleichermassen auf beide Geschlechter.
+1
+
 Art. 4
+1
+
+Zu den Personen in BGB gehören:
+
+a)
+b)
+
+c)
+
+2
+
 Definitionen
-1
-Als Lernende werden jene Personen bezeichnet, welche eingestellt wurden,
-um eine berufliche Grundausbildung zu erlangen.
-2
-Die berufliche Grundausbildung vermittelt die notwendigen Kenntnisse und
-Kompetenzen zur Ausübung eines Berufes. Die diesbezüglich erteilten
-Diplome sind entweder ein eidgenössisches Berufsattest oder ein
-eidgenössischer Fähigkeitsausweis.
 
-2. Abschnitt:
-
-Anstellungs- und Kündigungsmodalitäten
-
-Art. 5
-Kompetenzen
-1
-Der Entscheid zur Einstellung und zur Kündigung liegt im
-Kompetenzbereich des Staatsrates.
-2
-Die Kompetenz des Staatsrates kann subsidiär an die Departemente oder
-Dienststellen delegiert werden.
-Art. 6
-Ausschreibung - Anstellungsbedingungen
-1
-Die Einstellung von Lernenden unterliegt einer öffentlichen Ausschreibung,
-insbesondere durch Publikation im kantonalen Amtsblatt.
-2
-Sollte das Ergebnis dieser Ausschreibung ungenügend sein, so kann eine
-Lehrstelle auch aufgrund einer verspäteten oder spontanen Bewerbung besetzt
-werden, vorausgesetzt der Bewerber erfüllt die Bedingungen der
-ausgeschriebenen Stelle.
-3
-Der Lernende, der mit anderen Staatsbediensteten bis und mit dem zweiten
-Grad verwandt oder verschwägert ist, kann mit diesem zusammen nicht in
-unmittelbarer Unterordnung beschäftigt werden.
-4
-Der Lernende muss ein Gesundheitszeugnis eines anerkannten Arztes
-vorlegen.
-Art. 7
-Lehrvertrag
-1
-Der Lehrvertrag ist nur in schriftlicher Form gültig.
-2
-Der Vertrag regelt insbesondere die Art, die Dauer der Berufsbildung, der
-vereinbarte Lohn für die gesamte Ausbildungszeit, die Dauer der Probezeit,
-die Arbeitsdauer und den Ferienanspruch.
-3
-Im Lehrvertrag wird der Staat Wallis und nicht die Dienststelle als
-Arbeitgeber bestimmt.
-4
-Subsidiär bleiben die Bestimmungen über das Statut der Beamten
-anwendbar.
-Art. 8
-Probezeit
-1
-Die Probezeit dauert drei Monate.
+Lernende, welche eine betrieblich organisierte Grundbildung absolvieren;
+KBM Praktikanten, die ein Langzeitpraktikum im Rahmen einer schulisch organisierten Grundbildung absolvieren, entsprechend der Verordnung des Staatssekretariates für Bildung, Forschung und Innovation (SBFI) über die berufliche Grundbildung zur Kauffrau/zum Kaufmann mit Eidgenössischem Fähigkeitszeugnis (EFZ) vom 26. September 2011;
+EMVs Praktikanten, die ein Langzeitpraktikum im Rahmen der BGB
+durch die Berufsfachschule Wallis absolvieren.
 
 172.216
--3Nach Einigung beider Parteien und mit der Zustimmung der Dienststelle für
-Berufsbildung kann die Probezeit vor ihrem Ablauf ausnahmsweise maximal
-um drei weitere Monate bis auf sechs Monate verlängert werden.
-3
-Während der Probezeit kann jede der beiden Parteien den Lehrvertrag
-jederzeit unter Einhaltung einer Kündigungsfrist von sieben Tagen auflösen.
+Die berufliche Grundbildung dient der Vermittlung und dem Erwerb der
+Fähigkeiten, Kenntnisse und Fertigkeiten, die zur Ausübung einer Tätigkeit
+in einem Beruf oder in einem Berufs- oder Tätigkeitsfeld erforderlich sind.
+Die erworbenen Diplome während dieser Ausbildung sind entweder ein Eidgenössisches Berufsattest oder ein Eidgenössisches Fähigkeitszeugnis.
+Zusätzlich zum Eidgenössischen Fähigkeitszeugnis kann die Berufsmaturität erworben werden, gemäss den entsprechenden bundes- und kantonsrechtlichen Bestimmungen.
 2
+
+2 Anstellungs- und Auflösungsbedingungen
+Art. 5
+
+Kompetenzen
+
+Der Staatsrat delegiert die Kompetenz zur Anstellung und Auflösung an
+die Dienststelle für Personalmanagement (DPM), mit Vormeinung der
+betroffenen Dienststellen.
+1
+
+Art. 6
+
+Ausschreibung - Anstellungsanforderungen
+
+Alle Lehrstellen und KBM Praktikumsplätze werden durch die DPM öffentlich im Amtsblatt, falls notwendig in Zeitungen, Fachzeitschriften, Internet
+und/oder anderen Kommunikationsplattformen ausgeschrieben. Die EMVs
+Praktikumsplätze werden in den entsprechenden Schulen ausgeschrieben.
+1
+
+Sollte das Ergebnis dieser Ausschreibung ungenügend sein, so kann eine
+Stelle auch aufgrund einer verspäteten oder spontanen Bewerbung besetzt
+werden, vorausgesetzt der Bewerber erfüllt die Bedingungen der ausgeschriebenen Stelle.
+2
+
+Personen in BGB dürfen nicht für eine Stelle angestellt werden, wenn der
+direkte Vorgesetzte ein Elternteil oder ersten oder zweiten Grades verwandt oder verschwägert ist.
+3
+
+Vor Vertragsabschluss kann der Staat Wallis vom Kandidaten ein Arztzeugnis oder ein anderes Dokument verlangen, welches seine Eignung für
+die beabsichtigte Ausbildung bezeugt. Die Anstellungsbehörde kann zu jeder Zeit eine Aktualisierung dieser Dokumente verlangen.
+4
+
+Art. 7
+
+Auswahlverfahren
+
+Die DPM legt den systematischen und standardisierten Selektionsprozess
+fest. Dieser ist für alle anzustellenden Personen in BGB anzuwenden.
+1
+
+3
+
+172.216
+Art. 8
+
+Ablauf der Ausbildung
+
+Der Staatsrat kann, auf Vorschlag der DPM, spezifisch organisatorische
+Massnahmen vorsehen, um die Erreichung der festgelegten Ziele in der
+Bundesverordnung zur beruflichen Grundbildung zu erleichtern.
+1
 
 Art. 9
-Dauer der Anstellung
 1
-Die Dauer der Anstellung wird in den Modalitäten des Lehrvertrags definiert,
-der zwischen dem Lernenden oder seinem gesetzlichen Vertreter und dem
-Staat Wallis abgeschlossen wird.
+
+Öffentlich-rechtliche Lehr- und Praktikumsverträge
+
+Die Lehr- und Praktikumsversträge sind nur in schriftlicher Form gültig.
+
+Der Vertrag legt insbesondere die Art, die Dauer der Berufsbildung, den
+vereinbarten Lohn für die gesamte Ausbildungszeit, die Dauer der Probezeit, die Arbeitsdauer und den Ferienanspruch gemäss den Rechtsvorschriften fest.
 2
-Die Anstellung des Lernenden endet mit der im Lehrvertrag festgesetzten
-Dauer.
+
+Die geltenden Bestimmungen für die Mitarbeitenden des Staates Wallis
+bleiben anwendbar.
 3
-Auf Vorschlag der Parteien des Lehrvertrages oder der Berufsschule kann die
-Dienststelle für Berufsbildung die Dauer der Lehre in bestimmten Fällen
-kürzen, insbesondere wenn der Lernende vorgängige Kenntnisse besitzt oder
-eine Lehre in einem anderen Beruf mit Erfolg absolviert hat.
-4
-Im Falle einer Repetition des Schuljahres oder eines Misserfolgs beim
-Erwerb
-des
-eidgenössischen
-Fähigkeitsausweises,
-kann
-die
-Anstellungsbehörde mit der Vormeinung der Dienststelle der Berufsbildung
-die Anstellung verlängern.
-5
-Vorbehalten bleibt die Kündigung aus wichtigen Gründen durch die
-Anstellungsbehörde.
-
-3. Abschnitt:
-
-Verpflichtungen und Rechte des Lernenden
 
 Art. 10
-Verpflichtungen
 1
-Der Lernende soll das Ziel seiner Lehre erreichen.
+
+Probezeit
+
+Die Probezeit dauert drei Monate.
+
+Nach Übereinkunft beider Parteien und mit der Zustimmung der Dienststelle für Berufsbildung kann die Probezeit vor ihrem Ablauf ausnahmsweise maximal um drei weitere Monate, bis auf sechs Monate verlängert werden.
 2
-Er soll nicht nur eine Arbeitsleistung erbringen, sondern sich auch persönlich
-für seine Berufsausbildung engagieren.
+
+Während der Probezeit kann jede der beiden Parteien den Lehr- beziehungsweise Praktikumsvertrag jederzeit unter Einhaltung einer Kündigungsfrist von sieben Tagen auflösen.
 3
-Er soll den beruflichen Unterricht und die überbetrieblichen Kurse
-gewissenhaft besuchen und praktische Kenntnisse erwerben.
+
 Art. 11
-Lohnanspruch
-Der Lernende hat Anspruch auf einen Lohn. Dieser wird ihm, mit Ausnahme
-des 13. Monatslohnes, an jedem Monatsende ausbezahlt.
-Art. 12
-Löhne
+
+Dauer der Anstellung
+
+Die Dauer der Anstellung wird in den Bedingungen des Lehr- beziehungsweise Praktikumsvertrages definiert, der zwischen der Person in BGB, deren gesetzlichen Vertreter und dem Staat Wallis abgeschlossen wird.
 1
-Alle Löhne der Lernenden werden auf der Basis des vom Staatsrat
-festgelegten Ansatzes ausbezahlt.
+
+Die Anstellung der Person in BGB endet ohne Auflösung mit der im Lehrbeziehungsweise Praktikumsvertrag festgelegten Dauer, vorbehalten einer
+allfälligen Verlängerung.
 2
+
+Die Dauer der beruflichen Grundbildung kann für besonders befähigte
+oder vorgebildete Personen sowie Personen mit Lernschwierigkeiten oder
+Behinderungen angemessen verlängert oder verkürzt werden.
+3
+
+4
+
+172.216
+Im Falle einer Wiederholung des Schuljahres, Nichtbestehen des Qualifikationsverfahrens oder anderen wichtigen Gründen, kann die Anstellungsbehörde mit der Vormeinung der Dienststelle für Berufsbildung die Anstellung verlängern.
+4
+
+Vorbehalten bleibt die Auflösung, welche jederzeit aus wichtigen Gründen
+durch die Anstellungsbehörde vorgenommen werden kann.
+5
+
+Art. 12
+
+Beendigung nach der Probezeit
+
+Nach der Probezeit kann der Lehr- beziehungsweise Praktikumsvertrag in
+gegenseitigem Einverständnis aufgelöst werden.
+1
+
+Der Lehr- beziehungsweise Praktikumsvertrag kann vom Arbeitgeber oder
+von der Person in BGB aus wichtigen Gründen vorzeitig und fristlos gekündigt werden, insbesondere:
+2
+
+a)
+
+b)
+c)
+
+wenn die Person in BGB nicht über die für die Bildung unentbehrlichen körperlichen oder geistigen Fähigkeiten verfügt oder gesundheitlich oder sittlich gefährdet ist; die lernende Person und gegebenenfalls deren gesetzliche Vertretung sind vorgängig anzuhören;
+wenn die Ausbildung nicht oder nur unter wesentlich veränderten Verhältnissen als zu Beginn vorgesehen, zu Ende geführt werden kann;
+nach einer Verwarnung, wenn die Person in BGB nicht die Kurse absolviert, zu denen sie verpflichtet ist.
+
+Im Fall einer Auflösung des Lehr- beziehungsweise Praktikumsvertrages
+muss die DPM unverzüglich die DB informieren.
+3
+
+Ein Prozess der DPM legt die Bedingungen im Falle einer Vertragsauflösung fest.
+4
+
+3 Verpflichtungen und Rechte der Person in BGB
+Art. 13
+
+Verpflichtungen
+
+Die Person in BGB muss alles unternehmen, um das Ziel ihrer Ausbildung
+zu erreichen.
+1
+
+Sie muss Arbeitsleistung erbringen, praktische Kenntnisse erwerben,
+überbetriebliche Kurse sowie gegebenenfalls den Unterricht der Berufsfachschule besuchen.
+2
+
+5
+
+172.216
+Art. 14
+
+Besoldungsanspruch
+
+Die Person in BGB hat Anspruch auf eine Besoldung. Diese wird, ausgenommen der dreizehnte Monatslohn, am Monatsende ausbezahlt und setzt
+sich zusammen aus:
+1
+
+a)
+b)
+
+Grundbesoldung;
+Dreizehnter Monatslohn.
+
+Art. 15
+
+Besoldung
+
+Alle Löhne der Personen in BGB werden auf der Basis der vom Staatsrat
+festgelegten Lohntabelle ausbezahlt.
+1
+
 Diese Beträge werden im gleichen Masse wie die Löhne der restlichen
 Angestellten der Kantonsverwaltung der Teuerung angepasst.
-Art. 13
-Lohnauszahlung im Falle einer Repetition eines Lehrjahres
-Im Falle einer Wiederholung des Lehrjahres wird der Lohn ausbezahlt, der
-dem zu repetierenden Jahr entspricht.
-
-172.216
--4Art. 14
-Abwesenheit aufgrund von Krankheit
-1
-Grundsätzlich müssen Absenzen infolge von Krankheit oder Unfall nach drei
-aufeinander folgenden Tagen durch ein ärztliches Zeugnis gerechtfertigt
-werden.
 2
-Ausnahmsweise kann der Dienstchef schon ab dem ersten Tag einer Absenz
-ein ärztliches Zeugnis verlangen, er muss aber den Lernenden vorgehend
-informiert haben.
-3
-Im Falle einer Krankheit oder eines Unfalls während den Ferien muss schon
-ab dem ersten Tag ein ärztliches Zeugnis eingereicht werden, damit die
-Ferientage rückvergütet werden können.
-4
-Im Falle einer langfristigen Abwesenheit muss der Lernende allmonatlich ein
-neues ärztliches Zeugnis vorweisen.
-5
-Die Meinung des beratenden Arztes kann jederzeit beigezogen werden.
-Art. 15 1
 
-Lohnauszahlung im Krankheitsfall
-
-1
-
-Im Falle einer Abwesenheit infolge von Krankheit oder Unfall wird dem
-Lernenden der Monatslohn zu 100 Prozent ausbezahlt. Ab dem zweiten Monat
-erhält er 80 Prozent des letzten Monatslohnes.
-2
-Dieser Lohnanspruch bleibt unverändert (80%) während dem gesamten
-Schuljahr (vom 1. August bis 31. Juli des nächsten Jahres). Bei Beginn des
-neuen Schuljahres wird der Absenzensaldo wieder auf Null gebracht.
-3
-Die maximale Dauer der Besoldung infolge von Krankheit oder Unfall
-beträgt 720 Tage.
 Art. 16
-Krankenkasse
+
+Besoldung bei Wiederholung eines Lehrjahres
+
+Im Falle einer Wiederholung des Lehrjahres wird der Lohn ausbezahlt, der
+dem zu wiederholenden Jahr entspricht.
 1
-Der Lernende muss sich gegen Krankheitsrisiken versichern. Die Prämie
-geht ganzheitlich zu seinen Lasten.
-2
-Für
-die
-Kontrolle
-des
-Krankenkassenvertrages
-ist
-der
-Ausbildungsverantwortliche des Lernenden zuständig.
+
 Art. 17
-Unfälle
+
+Ärztliches Zeugnis
+
+Grundsätzlich müssen Abwesenheiten infolge von Krankheit oder Unfall
+nach drei aufeinander folgenden Tagen durch ein ärztliches Zeugnis bestätigt werden.
 1
-Der Lernende muss obligatorisch gemäss den Bestimmungen des
-Unfallversicherungsgesetzes (UVG) versichert sein.
+
+Der Dienstchef kann ausnahmsweise ab dem ersten Tag der Abwesenheit
+ein ärztliches Zeugnis verlangen, sofern die Person in BGB darüber im Vorfeld schriftlich informiert wurde.
 2
-Der Arbeitgeber versichert die Lernenden gegen die Risiken von beruflichen
-und nicht beruflichen Unfällen.
+
+Bei Krankheit oder Unfall während den Ferien muss ein ärztliches Zeugnis
+ab dem ersten Krankheits- oder Unfalltag beigebracht werden, um die Ferientage wieder gutzuschreiben.
 3
-Die Prämienzahlungen der beruflichen und nicht beruflichen
-Unfallversicherung gehen zu Lasten des Staates.
+
+Bei längerer Abwesenheit muss die Person in BGB monatlich ein neues
+ärztliches Zeugnis vorlegen.
+4
+
+5
+
+Ein Gutachten beim Vertrauensarzt kann jederzeit verlangt werden.
+
 Art. 18
-Lohnauszahlung im Falle von Mutterschaft
+
+Besoldung bei Krankheit und Unfall und Ferienreduktion
+
+Bei Abwesenheit infolge Krankheit und Unfall gelten die anwendbaren Bestimmungen für die Mitarbeitenden des Staates. Der Besoldungsanspruch
+endet mit dem Ablauf des Lehr- beziehungsweise Praktikumsvertrages.
 1
-Anwendbar sind die Bestimmungen des Gesetzes betreffend die Besoldung
-der Beamten und Angestellten des Staates Wallis, vorausgesetzt dass der
-Lernende den Unterricht der Berufsfachschule besucht.
-2
-Wenn das Arbeitsverhältnis innerhalb von sechs Monaten nach der
-Niederkunft aufhört, endet der Besoldungsanspruch auf Ende des
-Lehrvertrages.
+
+6
 
 172.216
--5Art. 19
-Militär- und Zivildienst
+Art. 19
+
+Unfälle
+
+Die Person in BGB ist im Rahmen der Bestimmungen des Bundesgesetzes über die Unfallversicherung vom 20. März 1981 (UVG) obligatorisch
+versichert.
 1
-Während des obligatorischen oder nicht obligatorischen Militär- und
-Zivildienstes hat der Lernende kein Anrecht auf ein Gehalt. Hingegen bezieht
-er
-die
-von
-der
-kantonalen
-Ausgleichskasse
-ausgerichtete
-Lohnausfallentschädigung.
+
+Der Arbeitgeber versichert die Personen in BGB gegen das Risiko des
+Berufs- und Nichtberufsunfalls.
 2
-Der Lernende ist innert fünf Tagen nach Erfüllung jedes Militär- oder
-Zivildienstes verpflichtet, seine Soldmeldekarte der kantonalen
-Finanzverwaltung zuzustellen.
+
+Die Versicherungsprämien der Nichtberufsunfälle gehen zu Lasten der
+Person in BGB.
+3
+
 Art. 20
-Jugend und Sport
-Anwendbar sind die Bestimmungen der Verordnung über die Besoldung der
-Beamten und Angestellten des Staates Wallis.
+
+Besoldung bei Mutterschaft und Adoption
+
+Anwendbar sind die Bestimmungen des Gesetzes und der Verordnung
+betreffend die Besoldung der Angestellten des Staates Wallis, vorausgesetzt die Person in BGB besucht die überbetrieblichen Kurse beziehungsweise der Lernende den Unterricht der Berufsfachschule.
+1
+
+Endet das Arbeitsverhältnis vor sechs Monaten nach der Niederkunft, erlöscht der Besoldungsanspruch mit dem Ablauf des Lehr- beziehungsweise
+Praktikumsvertrages.
+2
+
 Art. 21
-Ausserschulische Jugendarbeit
+
+Militär- und Zivilschutzdienst
+
+Während des obligatorischen oder nicht obligatorischen Militär- und Zivilschutzdienstes hat die Person in BGB keinen Besoldungsanspruch. Hingegen wird ihr von der kantonalen Ausgleichskasse die Erwerbsausfallentschädigung ausbezahlt.
 1
-Die ausbildende Dienststelle kann dem Lernenden aufgrund eines
-Entscheides der Anstellungsbehörde bis zu seinem abgeschlossenen 30.
-Lebensjahr einen Jugendurlaub von maximal fünf Arbeitstagen gewähren,
-wenn der Lernende in einer leitenden, begleitenden oder beratenden Funktion
-für eine kulturelle oder soziale Organisation freiwillige Jugendarbeit im
-ausserschulischen Bereich leistet oder wenn er die erforderliche Ausbildung
-und die Weiterbildungskurse zur Ausübung dieser Aktivitäten absolviert.
+
+Die Person in BGB ist innert fünf Tagen nach Erfüllung jedes obligatorischen oder nicht obligatorischen Dienstes verpflichtet, seine Soldmeldekarte der kantonalen Finanzverwaltung zuzustellen.
 2
-Der Lernende hat während diesem Urlaub keinen Lohnanspruch und ist
-verpflichtet, die überbetrieblichen Kurse der Verwaltung sowie den Unterricht
-der Berufsfachschule zu absolvieren.
-3
-Auf Verlangen der Dienststelle legt der Lernende den Beweis für die ihm im
-Rahmen der Jugendarbeit anvertrauten Tätigkeiten und Funktionen vor.
+
 Art. 22
-Reisekosten
+
+Jugend und Sport
+
+Anwendbar sind die Bestimmungen der Verordnung über die Besoldung
+der Angestellten des Staates Wallis.
 1
-Die Reisekosten des Lernenden zwischen dem Wohnort und dem üblichen
-Arbeitsort werden nicht vergütet.
-2
-Beim Besuch der verwaltungsinternen Kurse und der überbetrieblichen
-Kurse (ausgenommen dem beruflichen Unterricht) erhalten die Lernenden
-eine Reiseentschädigung, sofern der Kursort nicht am Arbeitsort liegt.
-3
-Das Spesenreglement vom 9. September 1987 ist ebenfalls auf die Lernenden
-im Aussendienst anwendbar.
+
 Art. 23
-Ferienanspruch
-Unabhängig von dessen Alter hat der Lernende Anspruch auf fünf Wochen
-bezahlte Ferien pro Lehrjahr.
-Art. 24
-Ausbildung
+
+Unbezahlter Urlaub
+
+Anwendbar sind die entsprechenden Bestimmungen der Verordnung über
+die Besoldung der Angestellten des Staates Wallis.
 1
-Die berufliche Ausbildung verteilt sich auf drei Ebenen: die Ausbildung am
-Arbeitsplatz, der Unterricht in der Berufsschule und die überbetrieblichen
-Kurse der einzelnen Berufszweige.
-2
-Der Lernende verpflichtet sich, sich während seiner gesamten Ausbildung
-einzusetzen, um die notwendigen Kompetenzen zum Erhalt des
-Fähigkeitszeugnisses zu erwerben.
+
+7
 
 172.216
--6Die verschiedenen Instanzen verpflichten sich ihrerseits, die notwendigen
-Bedingungen für einen optimalen Ablauf der beruflichen Grundausbildung zu
-schaffen.
+Während eines unbezahlten Urlaubs bleibt die Person in BGB verpflichtet,
+die überbetrieblichen Kurse sowie gegebenenfalls den Unterricht der
+Berufsfachschule zu besuchen.
+2
+
+Art. 24
+
+Reise- und Mahlzeitenspesen
+
+Der Weg vom Wohnort zum üblichen Arbeitsort wird nicht entschädigt,
+auch nicht an Samstagen, Sonntagen, Feiertagen und arbeitsfreien Tagen.
+1
+
+Für den Weg zwischen dem Wohnort und der Berufsfachschule gelten die
+Bestimmungen des Reglements über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II vom 6.
+Juni 2012.
+2
+
+Die Person in BGB kann sich die zusätzlichen Fahrkosten, welche durch
+die überbetrieblichen Kurse entstehen, zum Tarif der öffentlichen Verkehrsmittel (Fahrkarte 2. Klasse) ab dem üblichem Arbeitsort, ab dem Ort der
+Berufsfachschule oder ab dem Wohnort (es gilt der Ort, welcher dem
+Zielort am nächsten liegt) entschädigen lassen. Die Strecke nach Absatz 1
+und Absatz 2 wird keinesfalls entschädigt.
 3
+
+Bei überbetrieblichen Kursen werden den Personen in BGB die Mahlzeitenspesen entschädigt, wenn der Kursort vom üblichen Arbeitsort und/oder
+dem Ort der Berufsfachschule und/oder dem Wohnort abweicht.
+4
+
+Das Spesenreglement vom 24. Juni 2010 kann für Personen in BGB bei
+Tätigkeiten im Aussendienst und Teilnahmen von internen Ausbildungskursen der Kantonsverwaltung angewendet werden.
+5
 
 Art. 25
-Qualitätssicherung
-Um eine qualitativ hoch stehende Ausbildung zu garantieren, welche den
-Bedürfnissen der verschiedenen eingebundenen Parteien und den
-Anforderungen der beruflichen Ausbildung entsprechen, werden verschiedene
-Verfahren in diesbezüglichen Weisungen erläutert.
 
-4. Abschnitt:
+Ferienanspruch
 
-Konsequenzen infolge Verletzung der
-Dienstpflicht
+Unabhängig vom Alter hat die Person in BGB Anspruch auf fünf Wochen
+bezahlte Ferien pro Lehr- beziehungsweise Praktikumsjahr.
+1
 
 Art. 26
-Disziplinarfälle
-Im Falle vorsätzlicher oder fahrlässiger Verletzung der Dienstpflicht ist der
-Lernende haftbar.
-Art. 27
-Disziplinarmassnahmen
+
+Ausbildung
+
+Die berufliche Grundbildung verteilt sich auf mehreren Ebenen: die Ausbildung am Arbeitsplatz, die branchenspezifischen überbetrieblichen Kurse
+und gegebenenfalls der Unterricht an der Berufsfachschule.
 1
-Folgende Disziplinarmassnahmen sind insbesondere anwendbar:
-a) schriftlicher Verweis
-b) Gehaltskürzung
-c) Versetzung
-d) Auflösung des Lehrvertrages
+
+Die Person in BGB verpflichtet sich während der gesamten Ausbildungszeit einzusetzen, um sich die notwendigen Kompetenzen zum Abschluss
+der Ausbildung anzueignen.
 2
-Für die Verfügung disziplinarischer Massnahmen ist die Ernennungsbehörde
-zuständig, auf Vorschlag der ausbildenden Dienststelle des Lernenden und
-aufgrund der Vormeinung der Dienststelle für Personal und Organisation.
-3
-Straf- und zivilrechtliche Verfahren bleiben vorbehalten.
 
-5. Abschnitt:
-
-Schlussbestimmungen
-
-Art. 28
-Inkrafttretung und Aufhebung des bisherigen Rechts
-1
-Das vorliegende Reglement wird im Amtsblatt des Kantons Wallis
-veröffentlicht und tritt am 1. August 2007 in Kraft.
-2
-Mit dem Inkrafttreten des vorliegenden Reglements werden alle diesem
-widersprechenden Bestimmungen aufgehoben, insbesondere das Reglement
-vom 19. Mai 1982 betreffend die Lehrlinge in der Zentralverwaltung und den
-kantonalen Anstalten.
-So beschlossen im Staatsrat zu Sitten, den 20. Juni 2007.
-Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
-Der Staatskanzler: Henri v. Roten
+8
 
 172.216
--7Titel und Änderungen
+Im Gegenzug verpflichten sich die verschiedenen Instanzen, die notwendigen Bedingungen für einen optimalen Ablauf der beruflichen Grundbildung
+zu schaffen.
+3
+
+Art. 27
+
+Qualitätsentwicklung
+
+Mit dem Ziel, die Qualität der Ausbildung im Betrieb kontinuierlich zu ver bessern, sind die Dienststellen ihrerseits verpflichtet, die in der eidgenössischen Verordnung für die Berufsbildung oder von den interkantonalen Organismen vorgesehenen Arbeitsinstrumente einzusetzen (Bildungspläne
+und Modellehrgänge, halbjährlicher Bildungsbericht, Ausbildungshandbücher u.a.).
 1
 
-Powered by TCPDF (www.tcpdf.org)
+Die Dienststellen müssen die in den eidgenössischen Verordnungen vorgesehenen betrieblichen Erfahrungsnoten am Ende jedes Semesters den
+Behörden zur Verfügung stellen, sowie alle weiteren Elemente, welche für
+das Qualifikationsverfahren gemäss den Richtlinien der Dienststelle für
+Berufsbildung und/oder den Berufsbranchen vorgesehen sind.
+2
 
-Änderung vom 10.10.2012
+4 Folgen der Dienstpflichtverletzung
+Art. 28
 
-Veröffentlichung
+Disziplinarfälle
 
-Inkrafftreten
+Im Falle vorsätzlicher oder fahrlässiger Verletzung der Dienstpflicht ist die
+Person in BGB haftbar.
+1
 
-Abl. Nr. 30/2007
-Abl. Nr. 42/2012
+Art. 29
 
-1.08.2007
-1.08.2012
+Disziplinarmassnahmen
+
+Für die Disziplinarmassnahmen sind die entsprechenden Bestimmungen
+im Gesetz und in der Verordnung über das Personal des Staates Wallis anwendbar.
+1
+
+2
+
+Straf- und Zivilverfahren bleiben vorbehalten.
+
+5 Schlussbestimmungen
+Art. 30
+
+Inkrafttreten und Aufhebung des bisherigen Rechts
+
+Das vorliegende Reglement wird im Amtsblatt des Kantons Wallis veröffentlicht und tritt am 1. August 2016 in Kraft.
+1
+
+9
+
+172.216
+Mit dem Inkrafttreten des vorliegenden Reglements werden alle diesem
+widersprechenden Bestimmungen aufgehoben, insbesondere das Reglement betreffend die Lernenden der Kantonsverwaltung vom 20. Juni 2007.
+2
+
+10
+
+172.216
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+22.06.2016
+
+Inkrafttreten
+01.08.2016
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 27/2016
+
+11
+
+172.216
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+12
+
+Beschluss
+22.06.2016
+
+Inkrafttreten
+01.08.2016
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 27/2016
