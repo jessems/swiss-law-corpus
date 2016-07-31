@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordinanza del 29 ottobre 2008 sull'organizzazione della Cancelleria federale (OrgCaF)"
 short: "OrgCaF"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20140101-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione della Cancelleria federale
 172.210.10
 
 (OrgCaF)
-del 29 ottobre 2008 (Stato 1° gennaio 2014)
+del 29 ottobre 2008 (Stato 1° agosto 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 capoverso 2 della legge del 21 marzo 19971 sull’organizzazione
@@ -213,7 +213,7 @@ da interlocutori per i terzi, nella misura in cui la loro funzione lo esiga.
 6
 
 Abrogato dall’art.13 dell’O del 6 dic. 2013 sui servizi di elenchi della Confederazione
-gestiti dall’UFIT, in vigore dal 1° gen. 2014 (RU 2013 4553).
+gestiti dall’UFIT, con effetto dal 1° gen. 2014 (RU 2013 4553).
 
 3
 
@@ -226,10 +226,41 @@ Consiglio federale e Amministrazione federale
 altri dati personali legati direttamente alla funzione. L’interessato deve essere reso
 attento ai rischi della procedura in linea. L’interessato può revocare in ogni
 momento il proprio consenso alla pubblicazione estesa dei propri dati.
+Art. 5a7
+
+Banca dati EXE-BRC
+
+1 A fini di gestione, controllo e coordinamento degli affari del Consiglio federale, la
+
+Cancelleria federale gestisce la banca dati EXE-BRC.
+2 La
+
+banca dati EXE-BRC contiene, per ciascun affare del Consiglio federale,
+informazioni e documenti nonché i seguenti dati personali:
+a.
+
+il nome e il numero di telefono dei collaboratori dell’Amministrazione
+federale cui compete la trattazione di un affare del Consiglio federale;
+
+b.
+
+informazioni relative alle persone menzionate in un affare del Consiglio
+federale, per quanto la legislazione speciale consenta il trattamento di tali
+dati.
+
+3 Su proposta della Cancelleria federale, la Conferenza dei segretari generali stabili-
+
+sce quante persone di ciascun dipartimento e della Cancelleria federale abbiano
+accesso a EXE-BRC mediante procedura di richiamo.
+4 La
+
+Cancelleria federale accorda, per quanto opportuno e necessario, i diritti
+d’accesso alla banca dati EXE-BRC alle persone dell’Amministrazione federale
+incaricate di coordinare e garantire la qualità degli affari del Consiglio federale.
 Art. 6
 
 Pubblicazione della giurisprudenza delle autorità amministrative
-della Confederazione nonché di studi, valutazioni e rapporti esterni7
+della Confederazione nonché di studi, valutazioni e rapporti esterni8
 
 1 In collaborazione con i servizi interessati, la Cancelleria federale pubblica i testi
 concernenti il diritto federale di importanza fondamentale per la giurisprudenza delle
@@ -239,8 +270,25 @@ amministrative della Confederazione, GAAC). Pubblica regolarmente la GAAC in
 forma elettronica.
 2 La Cancelleria federale offre una piattaforma centralizzata per la pubblicazione di
 
-studi, valutazioni e rapporti realizzati fuori dell’Amministrazione. Con la pubblicazione sono in particolare fornite indicazioni relative al servizio mandante, al mandatario, alle spese e al bilancio gravato. La pubblicazione avviene in modo decentralizzato e compete ai dipartimenti e agli uffici federali.8
-Art. 6a9
+studi, valutazioni e rapporti realizzati fuori dell’Amministrazione. Con la pubblicazione sono in particolare fornite indicazioni relative al servizio mandante, al mandatario, alle spese e al bilancio gravato. La pubblicazione avviene in modo decentralizzato e compete ai dipartimenti e agli uffici federali.9
+
+7
+8
+9
+
+4
+
+Introdotto dal n. I dell’O del 17 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2311).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6177).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6177).
+
+Organizzazione della Cancelleria federale. O
+
+Art. 6a10
+
+172.210.10
 
 Portale elettronico delle autorità
 
@@ -267,24 +315,7 @@ Forum politico Käfigturm.
 
 Cancelleria federale rappresenta gli interessi dei dipartimenti in seno alla
 Biblioteca del Parlamento.
-
-7
-8
-9
-
-4
-
-Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6177).
-Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6177).
-Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
-
-Organizzazione della Cancelleria federale. O
-
 Art. 8
-
-172.210.10
 
 Legalizzazioni
 
@@ -299,8 +330,8 @@ diritto pubblico nell’interesse dell’intero Paese;
 b.
 
 apposizione della postilla conformemente all’articolo 2 della Convenzione
-internazionale dell’Aia del 5 ottobre 196110 che sopprime la legalizzazione
-degli atti pubblici esteri e al decreto federale del 27 aprile 197211 che approva detta Convenzione.
+internazionale dell’Aia del 5 ottobre 196111 che sopprime la legalizzazione
+degli atti pubblici esteri e al decreto federale del 27 aprile 197212 che approva detta Convenzione.
 
 Art. 9
 
@@ -312,7 +343,24 @@ materia di gestione delle crisi.
 1bis In situazioni particolari o straordinarie che concernono più di un dipartimento la
 
 Cancelleria federale consiglia e assiste i dipartimenti sotto il profilo logistico e
-metodologico.12
+metodologico.13
+10
+11
+12
+13
+
+Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
+RS 0.172.030.4
+RU 1973 348
+Introdotto dal n. 2 dell’all. all’O del 29 nov. 2013 sull’organizzazione del Consiglio
+federale, in vigore dal 1° gen. 2014 (RU 2013 4561).
+
+5
+
+172.210.10
+
+Consiglio federale e Amministrazione federale
+
 2 Alla Cancelleria federale compete l’organizzazione dell’allarme dei membri del
 
 Consiglio federale e del cancelliere della Confederazione in caso di evento grave.
@@ -331,27 +379,12 @@ gato amministrativamente alla Cancelleria federale.
 
 dei dati.
 
-10
-11
-12
-
-RS 0.172.030.4
-RU 1973 348
-Introdotto dal n. 2 dell’all. all’O del 29 nov. 2013 sull’organizzazione del Consiglio
-federale, in vigore dal 1° gen. 2014 (RU 2013 4561).
-
-5
-
-172.210.10
-
-Consiglio federale e Amministrazione federale
-
 Sezione 4: Disposizioni finali
 Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 5 maggio 199913 sull’organizzazione della Cancelleria federale è
+L’ordinanza del 5 maggio 199914 sull’organizzazione della Cancelleria federale è
 abrogata.
 Art. 12
 
@@ -364,7 +397,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1 gennaio 2009.
 
-13
+14
 
 6
 
@@ -377,9 +410,9 @@ Allegato
 (art. 12)
 
 Modifica del diritto vigente
-…14
+…15
 
-14
+15
 
 Le mod. possono essere consultate alla RU 2008 5153.
 
