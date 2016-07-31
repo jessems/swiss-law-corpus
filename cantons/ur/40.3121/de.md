@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.3121"
 title: "REGLEMENT über die Ausübung der Jagd"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/89803/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/89805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18111"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Ausübung der Jagd
 (Jagdbetriebsvorschriften)
-(vom 19. Juni 2001 1 ; Stand am 1. Juli 2014)
+(vom 19. Juni 2001 1 ; Stand am 1. August 2016)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 25 und 36 Absatz 3 der Verordnung vom 14. Dezember
@@ -45,18 +45,15 @@ auf 2 Tiere
 b) das Niederwildjagdpatent bezüglich der Jagd auf:
 1.
 Rehe:
+auf 2 Tiere
 pro Patent dürfen höchstens 1 Bock und 1 Geiss
 erlegt werden
 2.
 Schneehühner
+auf 3 Tiere
 3.
 Schneehasen
-
 auf 2 Tiere
-
-auf 3 Tiere
-auf 2 Tiere
-
 ___________
 1
 
@@ -240,24 +237,17 @@ Geschützte Tiere
 
 1 Geschützt sind: 15
 
-a) melke Hirschkühe;
+a) melke Hirschkühe, ausgenommen während eines ausdrücklich bezeichneten Zeitraums in den jährlichen Jagdverfügungen der Sicherheitsdirektion und ausgenommen während der Nachjagd; 16
 b) mit Halsband markiertes Hirschwild;
-c) Hirschkälber, ausgenommen während der Nachjagd;
+c) Hirschkälber, ausgenommen während eines ausdrücklich bezeichneten
+Zeitraums in den jährlichen Jagdverfügungen der Sicherheitsdirektion
+und ausgenommen während der Nachjagd; 17
 d) melke Gämsgeissen und Gämskitze;
-e) Gämsgeissen mit Krickeln von 13,1 bis 17,9 cm 16 ;
+e) Gämsgeissen mit Krickeln von 13,1 bis 17,9 cm 18 ;
 f) Gämsböcke mit Krickeln von 14,1 bis 19,9 cm;
 g) melke Rehgeissen;
 h) Murmeltiere unter 1 ½ Jahren;
 i) Albinos.
-2 Geschützt sind überdies alle Tiere, die nicht zu einer jagdbaren Art gehören.
-Artikel 7
-
-Schongebiete
-a) allgemein
-
-1 Die Jagd ist verboten:
-
-a) in den eidgenössischen Jagdbanngebieten gemäss Anhang 1;
 ___________
 13
 
@@ -270,12 +260,29 @@ Eingefügt durch RRB vom 19. Juni 2012, in Kraft gesetzt auf den 1. August 2012
 Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
 16
+Fassung gemäss RRB vom 7. Juni 2016, in Kraft gesetzt auf den 1. August 2016
+(AB vom 17. Juni 2016).
+17
+Fassung gemäss RRB vom 7. Juni 2016, in Kraft gesetzt auf den 1. August 2016
+(AB vom 17. Juni 2016).
+18
 Fassung gemäss RRB vom 3. Juni 2014, in Kraft gesetzt auf den 1. Juli 2014
 (AB vom 13. Juni 2014).
 
 4
 
 40.3121
+2 Geschützt sind überdies alle Tiere, die nicht zu einer jagdbaren Art gehö-
+
+ren.
+Artikel 7
+
+Schongebiete
+a) allgemein
+
+1 Die Jagd ist verboten:
+
+a) in den eidgenössischen Jagdbanngebieten gemäss Anhang 1;
 b) in den kantonalen Banngebieten gemäss Anhang 2;
 c) in den engeren Festungsgebieten;
 d) in der Nähe von Truppenunterkünften;
@@ -320,6 +327,10 @@ Artikel 11
 Jagdzeiten
 
 Die Jagdzeiten richten sich nach dem besonderen, im Amtsblatt veröffentlichten Beschluss der Sicherheitsdirektion.
+
+5
+
+40.3121
 Artikel 12
 
 Abschusszeiten
@@ -327,7 +338,7 @@ Abschusszeiten
 Der Abschuss darf nur zu folgenden Tageszeiten erfolgen:
 a)
 auf der Hochwildjagd
-von 06.00 bis 20.00 Uhr 17
+von 06.00 bis 20.00 Uhr 19
 b)
 auf der Niederwildjagd
 von 07.00 bis 19.00 Uhr
@@ -337,15 +348,6 @@ von 17.30 bis 06.30 Uhr
 d)
 auf der Wasserwildjagd
 von 08.00 bis 17.00 Uhr
-___________
-17
-
-Fassung gemäss RRB vom 7. Mai 2013, in Kraft gesetzt auf den 1. Juli 2013
-(AB vom 17. Mai 2013).
-
-5
-
-40.3121
 Artikel 13
 
 Kennzeichnung des Motorfahrzeuges
@@ -381,6 +383,16 @@ Jagdgebiet fahren zu können oder vom Jagdgebiet heimzukehren. Von
 dieser Regelung sind ausgenommen Ferienhäuser, Jagdhütten und als
 Ferienhäuser benützte Alphütten;
 b) für den Abtransport erlegter Hirsche, Gämsen und Rehe.
+
+___________
+19
+
+Fassung gemäss RRB vom 7. Mai 2013, in Kraft gesetzt auf den 1. Juli 2013
+(AB vom 17. Mai 2013).
+
+6
+
+40.3121
 Artikel 16
 
 Benützung von Seilbahnen
@@ -393,10 +405,6 @@ Schiessverbot
 Verboten sind:
 a) Schüsse auf Tiere, die nicht genau ansprechbar sind, und
 b) Treibschüsse.
-
-6
-
-40.3121
 Artikel 18
 
 Jagdwaffen-Kaliber
@@ -439,16 +447,16 @@ b)
 Schrotschuss:
 alles Wild
 40 m
+
+7
+
+40.3121
 Artikel 21
 
 Einschiessen der Jagdwaffen
 
 Ausserhalb der Jagdzeiten und ausserhalb öffentlicher Schiessanlagen dürfen Jagdwaffen nur auf Schiessplätzen eingeschossen werden, welche vom
 Amt für Forst und Jagd bezeichnet werden.
-
-7
-
-40.3121
 Artikel 22
 
 Betreten des Jagdgebietes mit der Jagdwaffe
@@ -486,6 +494,10 @@ der Bewilligung eines Wildhutorgans.
 3 Vorweisungspflichtiges, nicht geschütztes Wild kann von einer Drittperson
 aus dem Jagdgebiet gebracht werden, wenn sie die Abschusskarte für das
 erlegte Tier auf sich führt.
+
+8
+
+40.3121
 Artikel 26
 
 Passjagd
@@ -495,10 +507,6 @@ Passjagd
 Passjagd höchstens von sechs anerkannten Bauten aus betreiben. Die Bauten dürfen nur in genügendem Abstand voneinander genehmigt werden.
 2 Für die Passjagd von fremden Bauten aus ist dem Amt für Forst und Jagd
 die Zustimmung des Eigentümers oder der Eigentümerin vorzuweisen.
-
-8
-
-40.3121
 Artikel 27
 
 Verletztes und krankes Wild
@@ -526,9 +534,9 @@ Ort der Erlegung sofort mit einer Abschussmarke zu kennzeichnen.
 2 Bei der Gämsjagd ist es untersagt, die Abschussmarken andern Jägern zu
 
 übertragen. Zuwiderhandlungen werden zur Anzeige gebracht und bei einem entsprechenden gerichtlichen Urteil werden der Markengeber und der
-Markenempfänger während eines Jahrsvon der Jagd ausgeschlossen. 18
+Markenempfänger während eines Jahrsvon der Jagd ausgeschlossen. 20
 3 Ausserhalb der Gämsjagd sind die Abschussmarken innerhalb der Jagdgruppe übertragbar. Wer die Abschussmarke abgibt, muss sich an der Jagd
-persönlich beteiligen und ist für das erlegte Tier verantwortlich. 19
+persönlich beteiligen und ist für das erlegte Tier verantwortlich. 21
 Artikel 30
 
 Vorweisungspflicht
@@ -538,29 +546,23 @@ Vorweisungspflicht
 Jagd bezeichneten Wildhutorgan oder einer vom Amt für Forst und Jagd
 bezeichneten Wildkontrollstelle vorzuweisen. Irrtümlich erlegte Tiere sind
 unverzüglich vorzuweisen. Im begründeten Verhinderungsfalle muss das
-zuständige Wildhutorgan benachrichtigt und das Tier nach dessen Anweisung vorgewiesen werden. 20
-2 Vor der Kontrolle ist es verboten, das Geweih, das Gehörn oder die Milchdrüsen des Tieres zu entfernen.
-3 Das Tier ist bei der Kontrolle in der Decke, sauber aufgebrochen, vorzuweisen.
 ___________
-18
+20
 
 Fassung gemäss RRB vom 3. Juni 2014, in Kraft gesetzt auf den 1. Juli 2014
 (AB vom 13. Juni 2014).
-19
+21
 Eingefügt durch RRB vom 3. Juni 2014, in Kraft gesetzt auf den 1. Juli 2014 (AB vom
 13. Juni 2014).
-20
-Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
-(AB vom 4. Juli 2003).
 
 9
 
 40.3121
-4 Zur
-
-Beurteilung von Grenzfällen wird ein eidgenössisches Wildhutorgan
+zuständige Wildhutorgan benachrichtigt und das Tier nach dessen Anweisung vorgewiesen werden. 22
+2 Vor der Kontrolle ist es verboten, das Geweih, das Gehörn oder die Milchdrüsen des Tieres zu entfernen.
+3 Das Tier ist bei der Kontrolle in der Decke, sauber aufgebrochen, vorzuweisen.
+4 Zur Beurteilung von Grenzfällen wird ein eidgenössisches Wildhutorgan
 beigezogen.
-
 Artikel 31
 
 Kontrollmarke
@@ -578,14 +580,30 @@ unmittelbar nach dem Aufbrechen oder dem Abschuss;
 b) das übrige erlegte Wild spätestens vor Ende des Abschusstages.
 2 In der Abschusskarte sind Tierart, Geschlecht, trocken oder nass, Geweih,
 Alter, Ort der Erlegung mit Lokalname und Gemeinde, Tag und Zeit, einzutragen. Das Gewicht kann später nachgeführt werden.
-3 Falsche Eintragungen beim Hirsch-, Gäms- und Rehwild sind zu korrigieren. Das entsprechende Tier ist den Aufsichtsorganen unverzüglich zu zeigen. Diese entscheiden über das weitere Vorgehen. 21
-3a Als falsche Eintragungen gelten namentlich: 22
+3 Falsche Eintragungen beim Hirsch-, Gäms- und Rehwild sind zu korrigieren. Das entsprechende Tier ist den Aufsichtsorganen unverzüglich zu zeigen. Diese entscheiden über das weitere Vorgehen. 23
+3a Als falsche Eintragungen gelten namentlich: 24
 a) nachträgliche Korrekturen beim Geschlecht, in der Rubrik «trocken oder
 nass» und beim Geweih bzw. Krickelmass von Hirsch-, Gäms- und
 Rehwild, sofern diese Korrekturen ohne Unterschrift des für das betreffende Gebiet zuständigen Aufsichtsorganes vorgenommen worden sind;
 b) doppelte Kreuze in der Rubrik «männlich oder weiblich», «trocken oder
 nass» beim Hirsch-, Gäms- und Rehwild.
 4 Wer unzeitgerechte, falsche und unvollständige Angaben macht, ist strafbar nach Artikel 44 der Jagdverordnung.
+
+___________
+22
+
+Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
+(AB vom 4. Juli 2003).
+23
+Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
+(AB vom 21. Juni 2002).
+24
+Eingefügt durch RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
+(AB vom 21. Juni 2002).
+
+10
+
+40.3121
 Artikel 33
 
 Einreichung der Abschusskarte
@@ -595,19 +613,6 @@ Einreichung der Abschusskarte
 der auf der Abschusskarte festgesetzt ist, eingeschrieben einzusenden oder
 persönlich abzugeben.
 2 Wer die Abschusskarte fristgerecht einreicht, erhält das Depot für die Abschusskarte zurück. Andernfalls verfällt dieses dem Kanton.
-
-___________
-21
-
-Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
-(AB vom 21. Juni 2002).
-22
-Eingefügt durch RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
-(AB vom 21. Juni 2002).
-
-10
-
-40.3121
 5. Abschnitt:
 
 Abschussprämien
@@ -616,7 +621,7 @@ Artikel 34
 
 Höhe
 
-1 Der Kanton richtet folgende Abschussprämien aus: 23
+1 Der Kanton richtet folgende Abschussprämien aus: 25
 
 a)
 für einen Fuchs
@@ -637,12 +642,12 @@ er oder sie beim Amt für Forst und Jagd in der gleichen Jagdsaison bis spätest
 
 Ordnungsbussen
 
-Artikel 35 - 43 24
+Artikel 35 - 43 26
 7. Abschnitt:
 
 Schlussbestimmungen
 
-Artikel 44 25
+Artikel 44 27
 
 Anhänge
 
@@ -653,6 +658,22 @@ Strafbarkeit
 
 Die Strafbarkeit von Widerhandlungen gegen dieses Reglement richtet sich
 nach Artikel 44 Absatz 2 Buchstabe h der Jagdverordnung.
+
+___________
+25
+
+Fassung gemäss RRB vom 31. Mai 2011, in Kraft gesetzt auf den 1. Juli 2011
+(AB vom 10. Juni 2011).
+26
+Aufgehoben durch RRB vom 9. Juni 2009, in Kraft gesetzt auf den 1. Juli 2009
+(AB vom 26. Juni 2009).
+27
+Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
+(AB vom 4. Juli 2003).
+
+11
+
+40.3121
 Artikel 46
 
 Vorbehaltenes Recht
@@ -663,29 +684,12 @@ Artikel 47
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 10. Juli 1989 über die Ausübung der Jagd (Jagdbetriebsvorschriften) 26 wird aufgehoben.
-___________
-23
-
-Fassung gemäss RRB vom 31. Mai 2011, in Kraft gesetzt auf den 1. Juli 2011
-(AB vom 10. Juni 2011).
-24
-Aufgehoben durch RRB vom 9. Juni 2009, in Kraft gesetzt auf den 1. Juli 2009
-(AB vom 26. Juni 2009).
-25
-Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
-(AB vom 4. Juli 2003).
-26
-RB 40.3121
-
-11
-
-40.3121
+Das Reglement vom 10. Juli 1989 über die Ausübung der Jagd (Jagdbetriebsvorschriften) 28 wird aufgehoben.
 Artikel 48
 
 Inkrafttreten
 
-Dieses Reglement tritt am 1. August 2001 in Kraft. Es bedarf der Genehmigung des Bundes 27 .
+Dieses Reglement tritt am 1. August 2001 in Kraft. Es bedarf der Genehmigung des Bundes 29 .
 
 Im Namen des Regierungsrates
 Der Landammann: Martin Furrer
@@ -695,20 +699,22 @@ Anhänge
 – eidgenössische Banngebiete (Anhang 1)
 – kantonale Banngebiete (Anhang 2)
 – Liste der verbotenen Seilbahnen (Anhang 3)
-– Wildkontrollstellen (Anhang 4) 28
-– Bussenliste (Anhang 5) 29
+– Wildkontrollstellen (Anhang 4) 30
+– Bussenliste (Anhang 5) 31
 – Liste des Wertersatzes (Anhang 6)
 
 ___________
-27
+28
 
+RB 40.3121
 Vom Bund genehmigt am 19. Dezember 2002.
 Aufgehoben durch RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
-29
+31
 Aufgehoben durch RRB vom 9. Juni 2009, in Kraft gesetzt auf den 1. Juli 2009
 (AB vom 26. Juni 2009).
-28
+29
+30
 
 12
 
@@ -737,7 +743,7 @@ zum Hinterschwändelenbach, dem Bach entlang abwärts zum Chlitalbach,
 diesem entlang abwärts zur Mündung des Roseggbaches, diesem entlang
 aufwärts bis zur Höhenkote 1140 m ü.M., von dort der markierten Linie dem
 Waldrand entlang um die Waldlichtung der «Heulegi» hinunter zur Chlitalstrasse, dem bergseitigem Strassenrand abwärts bis zur Brücke über den
-Chlitalbach, dem Bach entlang abwärts zum Ursprung. 30
+Chlitalbach, dem Bach entlang abwärts zum Ursprung. 32
 1.2 Partielles Banngebiet Urirotstock
 Grenze: Von der Einmündung des Chlitalbaches in den Isenthalerbach, dem
 Isenthalerbach entlang aufwärts bis zur Brücke der Grosstalstrasse, P. 969,
@@ -746,7 +752,7 @@ oberen Abbruchrand entlang bis zum Gebiet Rick, von dort am Fusse der
 Felswand unter der Chulm entlang bis unter die Felswand unter Rappenegg, unter der Felswand weiter bis zum Gebiet Sattel, weiter unter der
 Felswand unterhalb Platten, von dort in direkter östlicher Fortsetzung unter
 die Felswand unterhalb der Wandflue, dieser entlang weiter bis ins Rosegg___________
-30
+32
 
 Fassung gemäss RRB vom 7. Januar 2003, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 17. Januar 2003).
@@ -755,7 +761,7 @@ Fassung gemäss RRB vom 7. Januar 2003, in Kraft gesetzt auf den 1. Januar 2003
 
 40.3121
 tobel, dem Roseggtobel entlang in den Chlitalbach, dem Chlitalbach entlang
-abwärts bis zur Einmündung in den Isenthalerbach. 31
+abwärts bis zur Einmündung in den Isenthalerbach. 33
 1.3 Banngebiet Fellital
 Grenze: Von der Einmündung des Teiftalbaches in die Reuss, dem Teiftalbach entlang aufwärts, über das Grosstal, P. 2406, zum Bristen, P. 3072.5,
 von hier über P. 3026, P. 2808, Chlüserlücke, P. 2824, P. 2812, Ruchen,
@@ -785,7 +791,7 @@ Standeltal entlang hinunter zur Reuss, der Reuss entlang abwärts bis zur
 Mündung des Teiftalbaches.
 
 ___________
-31
+33
 
 Fassung gemäss RRB vom 7. Januar 2003, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 17. Januar 2003).
@@ -809,7 +815,7 @@ auf den Diepen, weiter zum Rophaien, von dort über den Grat auf das
 Blutstöckli, P. 1884, vom Blutstöckli in nördlicher Richtung über die Krete
 auf den Butzenstock, P. 1757, von dort durch das nord-nordwestlich abfallende Tal bis auf den Fussweg vom Buggi in den Butzen, dem Weg entlang
 in das Gebiet Butzen, von dort über den Fussweg Butzen-Alplen bis zum
-Ursprung. 32
+Ursprung. 34
 2.2 Banngebiet Urnersee
 Grenze: Von der Mündung des Isenthalerbaches der Bauerstrasse entlang
 südwärts bis zur Unterführung unter der N2 in Seedorf, von dort dem Nordrand der N2 bis zur Unterführung der Giessenstrasse, dieser entlang um
@@ -817,7 +823,7 @@ den Werkhof Flüelen in die Strasse zum Bahnhof Flüelen, von dort in die
 Kantonsstrasse, von dort der Kantonsstrasse Richtung Nord bis zum Gruonbach, dem Gruonbach entlang abwärts zum See, von dort in direkter Linie
 zur Mündung des Isenthalerbaches.
 2.3
-… 33
+… 35
 
 Banngebiet Seldbach-Sulzbach
 
@@ -829,11 +835,11 @@ aufwärts bis zum Sattel zwischen Pfaffentürm und Hoch Pfaffen. Von hier
 der markierten Grenze hinunter bis zur Chäle, in dieser hinunter bis zum
 Auslauf. Anschliessend westlich bis zu den zwei grossen Steinen. In gerader markierter Linie abwärts bis zu den Schafsätzen, von hier nordwestlich
 ___________
-32
+34
 
 Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
-33
+35
 Aufgehoben durch RRB vom 1. Juni 2010, in Kraft gesetzt auf den 1. Juni 2010
 (AB vom 11. Juni 2010).
 
@@ -841,7 +847,7 @@ Aufgehoben durch RRB vom 1. Juni 2010, in Kraft gesetzt auf den 1. Juni 2010
 
 40.3121
 immer am Auslauf der Steingand unter und nördlich dem Sirtenstock entlang bis hinauf zum P. 2186, östlich des Wanderweges übers Grätli. Von
-hier wieder südöstlich entlang der Lawinenverbauung zum Ursprung. 34
+hier wieder südöstlich entlang der Lawinenverbauung zum Ursprung. 36
 2.4 Banngebiet Oberalp-Brunnital-Schächental
 Grenze: Von der Mündung des Rütitales in den Hinter Schächen, dem Rütital entlang aufwärts bis zum Wanderweg Trogen–Wannelen. Dem Wanderweg entlang Richtung Wannelen bis zu den ersten Alphütten, dort in südöstlicher Richtung um die Alphütten herum und wieder in den Wanderweg.
 Diesem entlang durch den Ofenwald bis zur Niederalp, von hier ebenfalls
@@ -857,7 +863,7 @@ Griessstock immer dem Grat entlang aufwärts bis zum Chli Schärhorn. Von
 hier hinunter in das Schärhorngriggeli weiter dem Grat aufwärts auf den Chli
 Ruchen. Von dort in die Ruch Chälen P. 2614, über P. 2825, P. 2842, auf
 den Gross Ruchen P. 3138.1. Von hier in gerader Linie hinunter zum Steinboden dem Hinterschächen entlang bis Rütisteg, hier der Waldstrasse entlang Richtung Lissleren-Ueligschwand bis zur Brücke nördlich der Seilbahn
-Sittlisalp. Von hier talauswärts dem Hinter Schächen entlang bis auf die Höhe des Rütitales. 35
+Sittlisalp. Von hier talauswärts dem Hinter Schächen entlang bis auf die Höhe des Rütitales. 37
 2.5 Banngebiet Bälmeten-Schwarz Grat
 Grenze: Vom Bälmeten, P. 2414.0, über den nordwestlich abfallenden Grat
 in den Schneebodenkeller, bis zum Fussweg vom Öfeli auf den Schwarz
@@ -869,11 +875,11 @@ Bruusttal, unter dem Ofenlochhorn, dem Bruusttal entlang aufwärts, über P.
 2089, von dort über den Südwestgrat des Bälmeten zum Ursprung.
 
 ___________
-34
+36
 
 Eingefügt durch RRB vom 1. Juni 2010, in Kraft gesetzt auf den 1. Juli 2010
 (AB vom 11. Juni 2010).
-35
+37
 Fassung gemäss RRB vom 1. Juni 2010, in Kraft gesetzt auf den 1. Juli 2010
 (AB vom 11. Juni 2010).
 
@@ -898,7 +904,7 @@ Felskrete unter dem Alpgnofer Stock, von dort über P. 2343, über Eggen, P.
 westlicher Richtung, auf die Grosse Windgällen, P. 3187.7, von dort in südlicher Richtung auf das Schwarzstöckli, P. 2613.8, von dort der südöstlich
 abfallenden Chäle über die markante Moräne in den Stäfelbach, dem Stäfelbach entlang abwärts bis zur Windgällenhütte (AACZ), von der Windgällenhütte abwärts entlang dem Hüttenweg bis zum Schisseneggen, von dort
 dem Fussweg entlang Richtung Golzern bis zu den Nossplatten, von dort
-durch die Chiächäle in direkter Richtung auf den Golzersteg. 36
+durch die Chiächäle in direkter Richtung auf den Golzersteg. 38
 2.8 Banngebiet Schöllenen
 Grenze: Von der Kantonsstrasse beim Furka-Oberalp-Bahn-Depot hinter
 Göschenen westwärts den Hang hinauf bis an die Felswand, dem Fusse der
@@ -909,16 +915,16 @@ Uss. Tüfeltal entlang aufwärts bis zum oberen Ende auf 2000 m.ü.M., von
 dort in direkter, nordwestlicher Linie auf P. 1821.2 unter der Gotthardleitung
 der ATEL AG, von dort der ATEL-Leitung in nördlicher Richtung entlang bis
 zum südlichen Ast des Steglauibaches, diesem Bach entlang abwärts zur
-Reuss und der Reuss entlang abwärts 37 bis zum FO-Depot.
+Reuss und der Reuss entlang abwärts 39 bis zum FO-Depot.
 2.9 Banngebiet Göscheneralp
 Grenze: Von der Jäntelbrücke dem Weg ins Börtli entlang aufwärts bis zum
 Jänteltal, von dort dem Bach entlang aufwärts auf den Hinteren Lockstock,
 ___________
-36
+38
 
 Fassung gemäss RRB vom 1. Juni 2010, in Kraft gesetzt auf den 1. Juli 2010
 (AB vom 11. Juni 2010).
-37
+39
 Richtig: aufwärts
 
 17
@@ -937,27 +943,27 @@ Grenze: Von Torli über den Höhenweg Zuglegni aufwärts bis Twären,
 P 1878, von dort am westlichen Waldrand abwärts durch den Chängel (gelbe Markierung) bis Stall Staldi, weiter über den Fussweg Richtung Oberchäseren, von dort dem Fussweg entlang aufwärts bis zur Wichelhütte, von
 dort über den Südgrad aufwärts zum Mittelstock, P. 2584, von dort auf den
 Furtstock, P. 2413, von dort über den Südostgrat auf P. 2208, von dort abwärts durch die vordere Rosschelen zum Leitschach Fussweg, dem Fussweg entlang zum Heitersbüelstall, von dort dem Fussweg entlang abwärts
-bis zum Ursprung. 38
+bis zum Ursprung. 40
 2.11 Banngebiet Urnerboden
 Grenze: Von der Einmündung des Gemsfairenbaches in die Fätsch, dieser
 entlang aufwärts bis ins Siwloch. Von da in südöstlicher Richtung dem Felsband entlang, danach in südlicher Richtung der gelbrot markierten Grenze
 aufwärts bis in die Alpstrasse Richtung Gemsfairen, P. 1802. Der Strasse
-entlang bis zu den Gemsfairenhüttli, um diese herum in südöstlicher Richtung zum Gemsfairenbach. Diesem entlang abwärts bis zur Fätsch. 39
-2.12 Banngebiet Hinter Schattig – Erstfeldertal 40
+entlang bis zu den Gemsfairenhüttli, um diese herum in südöstlicher Richtung zum Gemsfairenbach. Diesem entlang abwärts bis zur Fätsch. 41
+2.12 Banngebiet Hinter Schattig – Erstfeldertal 42
 Grenze: westlich der Reckenlaui dem alten Viehtriebweg Bärlibutz-Ellbogen
 entlang über die Langlaui bis zur tiefen Runse im Schindenlauigebiet, der
 gelb-roten Markierung aufwärts zum Rund-Horn, P. 1779, weiter zum Gross
 Bruch auf die Spitze, von hier entlang in östlicher Richtung bis zum Signalstein, weiter in rechtwinklig markierter Linie abwärts am westlichen Waldrand durch die Reckenlaui bis zum Ursprung.
 
 ___________
-38
+40
 
 Eingefügt durch RRB vom 8. Juni 2004, in Kraft gesetzt auf den 1. Juli 2004
 (AB vom 18. Juni 2004).
-39
+41
 Eingefügt durch RRB vom 1. Juni 2010, in Kraft gesetzt auf den 1. Juli 2010
 (AB vom 11. Juni 2010).
-40
+42
 Eingefügt durch RRB vom 3. Juni 2014, in Kraft gesetzt auf den 1. Juli 2014
 (AB vom 13. Juni 2014)
 
@@ -969,7 +975,7 @@ Eingefügt durch RRB vom 3. Juni 2014, in Kraft gesetzt auf den 1. Juli 2014
 Banngebiet für Niederwild
 
 3.1
-... 41
+... 43
 
 Banngebiet Leitschach-Rostwald-Intschialp
 
@@ -999,7 +1005,7 @@ bis zu den Alpgebäuden beim Gurschenbach, von dort dem Weg entlang
 aufwärts auf das Vorder Älpetli auf Höhenkote 2180, von dort in nordwestlicher Richtung über P. 2037, von dort in südwestlicher Richtung ins Steibental, diesem entlang zum Ursprung.
 
 ___________
-41
+43
 
 Aufgehoben durch RRB vom 8. Juni 2004, in Kraft gesetzt auf den 1. Juli 2004
 (AB vom 18. Juni 2004).
@@ -1009,7 +1015,7 @@ Aufgehoben durch RRB vom 8. Juni 2004, in Kraft gesetzt auf den 1. Juli 2004
 40.3121
 Anhang 3
 (zu Art. 16)
-Liste der verbotenen Seilbahnen 42
+Liste der verbotenen Seilbahnen 44
 Folgende Seilbahnen dürfen für die Zufahrt ins Jagdgebiet nicht benützt
 werden:
 1. Andermatt
@@ -1023,7 +1029,7 @@ Holzboden-Sulbach (EWA)
 5. Alle Seilbahnen der Armee
 
 ___________
-42
+44
 
 Fassung gemäss RRB vom 3. Juni 2014, in Kraft gesetzt auf den 1. Juli 2014
 (AB vom 13. Juni 2014).
