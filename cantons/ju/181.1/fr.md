@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "181.1"
 title: "Loi d'organisation judiciaire"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/46505/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/46506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8719"
 format: "pdf"
 ---
@@ -45,11 +45,11 @@ judiciaires
 
 Art. 4 La justice en matière constitutionnelle, administrative, civile et pénale
 est rendue par :
-a) le Tribunal cantonal;
-b) le Tribunal de première instance;
-c) …9)
-d) le Ministère public;
-e) le Tribunal des mineurs.
+le Tribunal cantonal;
+le Tribunal de première instance;
+…9)
+le Ministère public;
+le Tribunal des mineurs.
 
 Fonctions
 judiciaires
@@ -71,14 +71,14 @@ Eligibilité et
 a) Eligibilité
 
 Art. 77)20) 1 Est éligible en qualité de juge et de procureur toute personne :
-a) qui a l'exercice des droits civils; la personne étrangère doit en outre avoir
+qui a l'exercice des droits civils; la personne étrangère doit en outre avoir
 l'exercice des droits politiques en matière cantonale;
-b) qui est titulaire d'un brevet d'avocat délivré par un canton suisse ou du
+qui est titulaire d'un brevet d'avocat délivré par un canton suisse ou du
 brevet de notaire de la République et Canton du Jura;
-c) qui ne fait pas l'objet d'une condamnation pénale pour des faits
+qui ne fait pas l'objet d'une condamnation pénale pour des faits
 incompatibles avec cette fonction, à moins que cette condamnation ne
 figure plus sur l'extrait privé du casier judiciaire;
-d) et qui ne fait pas l'objet d'un acte de défaut de biens.
+et qui ne fait pas l'objet d'un acte de défaut de biens.
 2
 
 Les juges permanents et les procureurs sont en principe tenus d'élire
@@ -276,8 +276,10 @@ titulaires ne peuvent pas l’assumer en raison d’un surcroît d’occupation.
 5
 
 181.1
-3 Le Département de la Justice doit donner son accord.
+3 Le
 
+département chargé des relations avec les autorités judiciaires doit
+donner son accord.23)
 Plenum
 a) Composition
 
@@ -527,12 +529,12 @@ Principes
 Art. 46 1 Les autorités judiciaires disposent chacune d’un greffe qui assume
 les tâches ordinaires de secrétariat et de gestion en se conformant aux
 instructions des juges, des procureurs et des greffiers.8)
+2 Sous
+
 réserve des dispositions qui suivent, l’administration judiciaire est
 soumise à la législation applicable à l’administration cantonale, en
 particulier au statut général du personnel ainsi qu’aux règles régissant la
 gestion des bâtiments, du matériel et des finances.
-2 Sous
-
 Taux
 d'occupation du
 personnel
@@ -543,9 +545,9 @@ du personnel engagé à temps partiel.
 Personnel
 supplémentaire
 
-Art. 48 Si un surcroît de travail le justifie, le Département de la Justice peut
-autoriser le greffier compétent à engager du personnel supplémentaire pour
-une période déterminée.
+Art. 4823) Si un surcroît de travail le justifie, le département chargé des
+relations avec les autorités judiciaires peut autoriser le greffier compétent à
+engager du personnel supplémentaire pour une période déterminée.
 
 Activités
 accessoires
@@ -570,11 +572,11 @@ cantonal.
 2 En cas de nécessité, le président du Tribunal cantonal peut désigner un
 
 greffier extraordinaire ayant la formation professionnelle voulue.
-3
+3 Le
 
-Le Département de la Justice doit donner son accord lorsque
-l’engagement d’un greffier extraordinaire est prévu à plein temps pour une
-période supérieure à trois mois.
+département chargé des relations avec les autorités judiciaires doit
+donner son accord lorsque l’engagement d’un greffier extraordinaire est
+prévu à plein temps pour une période supérieure à trois mois.23)
 Greffiers du
 Tribunal de
 première
@@ -661,16 +663,17 @@ selon les barèmes arrêtés par le Parlement.
 
 leur sont pas imputables à faute ont droit à une indemnité équivalant à trois
 mois de traitement au minimum et à six mois de traitement au maximum.
+
+12
+
+181.1
+
 SECTION 3 : Financement des tribunaux
 Prise en charge
 des frais
 
 Art. 60 Les frais d’investissement et de fonctionnement des tribunaux sont
 à la charge de l’Etat.
-
-12
-
-181.1
 
 Recettes
 
@@ -713,6 +716,10 @@ Principe
 Art. 65 1 Les juges et les procureurs sont passibles de sanctions
 disciplinaires lorsqu’ils se rendent coupables de violation grave des devoirs
 de leur charge.8)
+
+13
+
+181.1
 2 Est notamment réputé violation grave des devoirs de la charge :
 
 a) l’omission répétée, intentionnellement ou par négligence grave,
@@ -720,9 +727,6 @@ d’accomplir un acte que la loi ordonne;
 b) l’abus manifeste ou répété du pouvoir de la charge, commis
 intentionnellement ou par négligence grave;
 c) la partialité manifeste et dûment avérée dans la conduite de procédures;
-13
-
-181.1
 d) l’atteinte grave à la dignité de la charge.
 
 Autorité
@@ -732,20 +736,13 @@ Art. 66 1 Le pouvoir disciplinaire est exercé par un Conseil de surveillance
 de la magistrature composé de six membres et de suppléants.20)
 2 Sont membres du Conseil de surveillance :
 
-
-
-
-
-
-
-
-le président du Parlement;
-le chef du Département de la Justice;
-le président du Tribunal cantonal;
-le président du Tribunal de première instance;
-le bâtonnier de l'Ordre des avocats jurassiens;
-le procureur général.8)
-
+ le président du Parlement;
+ le chef du département chargé des relations avec les autorités
+judiciaires23);
+ le président du Tribunal cantonal;
+ le président du Tribunal de première instance;
+ le bâtonnier de l'Ordre des avocats jurassiens;
+ le procureur général.8)
 3
 
 Les membres suppléants du Conseil de surveillance sont issus des
@@ -765,6 +762,14 @@ Sanctions
 disciplinaires
 
 Art. 67 Les sanctions disciplinaires sont les suivantes :
+a) la menace de destitution, infligée sous forme d’avertissement;
+b) l'amende jusqu'à 5'000 francs;
+c) le transfert dans une classe inférieure de traitement;
+d) la destitution.
+
+14
+
+181.1
 
 Enquête
 
@@ -775,16 +780,6 @@ Ouverture de la
 procédure
 
 Art. 69 1 Le Conseil de surveillance agit d'office ou sur requête.
-
-a) la menace de destitution, infligée sous forme d’avertissement;
-b) l'amende jusqu'à 5'000 francs;
-c) le transfert dans une classe inférieure de traitement;
-d) la destitution.
-
-14
-
-181.1
-
 2
 
 Après un examen préliminaire, il peut refuser d'ouvrir une enquête ou
@@ -828,18 +823,20 @@ l'angle du respect des devoirs de la charge.
 4 Il invite le juge ou le procureur concerné à se déterminer. Le cas échéant,
 
 il complète son rapport au vu des déterminations reçues.
-5 L'enquêteur transmet son rapport final au Conseil de surveillance de la
-
-magistrature.
-6
-
-Pour le surplus, les règles du Code de procédure administrative 3) sont
-applicables.
 
 15
 
 181.1
 
+5 L'enquêteur transmet son rapport final au Conseil de
+
+surveillance de la
+
+magistrature.
+6
+
+Pour le surplus, les règles du Code de procédure administrative3) sont
+applicables.
 Décision
 
 Art. 69c10) 1 Le Conseil de surveillance examine le rapport d'enquête. Il
@@ -876,6 +873,11 @@ décision ont lieu à huis clos.8)
 Les membres du Conseil de surveillance sont soumis au secret de
 fonction.
 Art. 7119)
+
+16
+
+181.1
+
 CHAPITRE IX : Dispositions transitoires et finales
 Compétences du
 Gouvernement
@@ -886,11 +888,6 @@ installé à son siège lors de l'entrée en vigueur de la présente loi.
 2 Le Gouvernement arrête en particulier la répartition des affaires entre les
 
 magistrats de première instance, sur proposition de ces derniers.
-
-16
-
-181.1
-
 Dispositions
 d'exécution
 
@@ -923,6 +920,10 @@ Article 19b
 …12)
 Article 20
 …12)
+
+17
+
+181.1
 Loi du 30 juin 1983 instituant le Tribunal des baux à loyer et à ferme 14)
 Article 10, alinéa 1
 …12)
@@ -930,10 +931,6 @@ Article 13d
 …12)
 Article 13e
 …12)
-
-17
-
-181.1
 Code de procédure administrative3) du 30 novembre 1978
 Article 41, alinéa 2, lettre d
 …15)
@@ -965,6 +962,11 @@ terminologie. En particulier, sont remplacés le ou les termes de :
  "Autorité cantonale de surveillance en matière de poursuites et faillites" par
 ceux de "Cour des poursuites et faillites";
  "Chambre de révocation" par ceux de "Chambre administrative".
+
+18
+
+181.1
+
 2 Sont également remplacés les termes de :
 
  Chambre administrative par Cour administrative;
@@ -977,10 +979,6 @@ Art. 76 La loi d’organisation judiciaire du 26 octobre 1978 est abrogée.
 Référendum
 
 Art. 77 La présente loi est soumise au référendum facultatif.
-
-18
-
-181.1
 
 Entrée en
 vigueur
@@ -1002,13 +1000,22 @@ République et Canton du Jura (RSJU 173.11)
 Les modifications ont été insérées dans les actes législatifs concernés.
 
 1)
+2)
+3)
+4)
 
 RSJU 101
 RSJU 170.31
-3) RSJU 175.1
-4) RSJU 173.11
-5) RSJU 171.21
-6) Entrée en vigueur le 15 juin 2000 : articles 7, 10, 12, 13, 15, alinéa 3, 30, 33, 36, alinéa
+RSJU 175.1
+RSJU 173.11
+
+19
+
+181.1
+5)
+
+RSJU 171.21
+Entrée en vigueur le 15 juin 2000 : articles 7, 10, 12, 13, 15, alinéa 3, 30, 33, 36, alinéa
 1, 38, 40, 46, 47, 51, alinéas 1 et 2, 55, 56, 58 et 59, alinéa 1.
 Entrée en vigueur le 1er janvier 2001 : les autres dispositions
 7) Nouvelle teneur selon le ch. I de la loi du 16 juin 2010, en vigueur depuis le
@@ -1016,26 +1023,18 @@ Entrée en vigueur le 1er janvier 2001 : les autres dispositions
 8) Nouvelle teneur selon le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier
 2011
 9) Abrogé(e) par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier 2011
-10) Introduit par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier 2011
-2)
-
-19
-
-181.1
-
+10) Introduit par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
 11) Introduite par le ch. I de la loi du 16 juin 2010. Abrogée par le ch. I de la loi du 29 janvier
-
 2014, en vigueur depuis le 1er mai 2014
 12) Texte inséré dans ladite loi
 13) RSJU 182.34
 14) RSJU 182.35
 15) Texte inséré dans ledit code
 16) RSJU 190.11
-17) Nouvelle teneur selon le ch. X de la loi du 1er octobre 2014 portant modification des
-
+17) Nouvelle teneur selon le ch. X de la loi du 1 er octobre 2014 portant modification des
 actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés
 de l’Etat et des enseignants, en vigueur depuis le 1 er janvier 2015
-18) Introduite par le ch. X de la loi du 1er octobre 2014 portant modification des actes
+18) Introduite par le ch. X de la loi du 1 er octobre 2014 portant modification des actes
 législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
 l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 19) Abrogé par le ch. X de la loi du 1 er octobre 2014 portant modification des actes législatifs
@@ -1045,5 +1044,8 @@ enseignants, en vigueur depuis le 1er janvier 2015
 1er mars 2016
 21) Introduit par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
 22) Abrogée par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
+23) Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er août
+2016
+6)
 
 20
