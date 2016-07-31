@@ -1,1540 +1,2603 @@
 ---
 jurisdiction: "FR"
 number: "411.0.11"
-title: "Ausführungsreglement zum Schulgesetz"
+title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/19844/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/19853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "pdf"
 ---
 
 411.0.11
-Ausführungsreglement
-vom 16. Dezember 1986
+Reglement
+vom 19. April 2016
 
-zum Schulgesetz (RSchG)
+zum Gesetz über die obligatorische Schule (SchR)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 23. Mai 1985 über den Kindergarten, die
-Primarschule und die Orientierungsschule (Schulgesetz) (abgekürzt: SchG);
-auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten,
+gestützt auf die interkantonale Vereinbarung vom 14. Juni 2007 über die
+Harmonisierung der obligatorischen Schule (HarmoS-Konkordat);
+gestützt auf die Westschweizer Schulvereinbarung vom 21. Juni 2007;
+gestützt auf das Gesetz vom 9. September 2014 über die obligatorische
+Schule (Schulgesetz, SchG);
+auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-ERSTES KAPITEL
+1. KAPITEL
 Allgemeine Bestimmungen
-I. Beginn der Schulpflicht (Art. 5 SchG)
+1. ABSCHNITT
+Beginn der Schulpflicht, Schulort und Unentgeltlichkeit
 Art. 1
-…
 
-Eintrittsalter (Art. 5 Abs. 1 SchG)
+Beginn der Schulpflicht (Art. 6 Abs. 1 SchG)
+
+1 Die Gemeinden erstellen jährlich die Liste der auf ihrem Gebiet
+wohnhaften Kinder, welche die obligatorische Schule beginnen sollen, und
+benachrichtigen die betroffenen Eltern bis zum 31. Januar.
+2 Die Primarschulleitung stellt zu Schuljahresbeginn sicher, dass die
+Schulpflicht auf der Grundlage der von den Gemeinden gelieferten
+Informationen erfüllt wird.
 
 Art. 2
 
-Ausnahmen vom Eintrittsalter (Art. 5 Abs. 2 SchG)
-
-1 Die Eltern können bis zum 30. April eine schriftliche Erklärung an den
-
-Schulinspektor richten, um den Eintritt ihres Kindes in die obligatorische
-Schule aufzuschieben, wenn besondere Umstände dies rechtfertigen.
-2 Besondere Umstände können ein Unfall oder eine schwere Krankheit des
-Kindes sein oder die Tatsache, dass dieses noch nicht genügend schulfähig
-ist.
-3 Der Schulinspektor führt eine Unterredung mit den Eltern, bevor er die
-Ausnahme schriftlich bewilligt.
-Art. 3
-…
-
-b) Weitere Ausnahmen
+Ausnahme vom Schuleintrittsalter (Art. 6 Abs. 2 SchG)
 
 1
 
-Reglement zum Schulgesetz
+Die Eltern können bis zum 30. März ein schriftliches Gesuch an das
+Schulinspektorat richten, um das Schuleintrittsalter ihres Kindes
+aufzuschieben.
+2 Das Schulinspektorat bespricht sich mit den Eltern, bevor es die
+Ausnahme schriftlich bewilligt; eine Kopie der Bewilligung geht an die
+1
+
+Obligatorische Schule – R
 
 411.0.11
 
-II. Unentgeltlichkeit der Schülertransporte (Art. 6 Abs. 2 SchG)
+Schulleitung und an die Gemeinde, in der das Kind seinen Wohnsitz oder
+ständigen Aufenthalt hat.
+Art. 3
+
+Änderung des Wohnorts oder der Unterrichtsform (Art. 5 Abs.
+1 und Art. 13 SchG)
+1 Wechselt eine Schülerin oder ein Schüler den Wohnsitz oder ständigen
+Aufenthaltsort, so benachrichtigen die Eltern unverzüglich die Gemeinde
+des neuen Wohnsitzes oder des neuen ständigen Aufenthaltsortes.
+2 Wollen die Eltern ihr Kind in eine Privatschule einschulen oder es
+zuhause unterrichten oder aber einen privaten Unterricht beenden, so setzen
+sie unverzüglich die Gemeinde des Wohnsitzes oder des ständigen
+Aufenthaltsortes ihres Kindes davon in Kenntnis. Sie legen der Gemeinde
+jedes Jahr eine Bestätigung der Privatschule oder die Bewilligung der
+Direktion für Erziehung, Kultur und Sport (die Direktion) für den
+Unterricht zuhause vor.
+3 Die Gemeinden informieren die betreffenden Schulen über den Zu- oder
+Wegzug von Schülerinnen und Schülern.
+4 Schülerinnen und Schüler, die während der obligatorischen Schulzeit in
+die Schweiz ziehen oder die nach einem privaten Unterricht in die
+öffentliche Schule übertreten, werden in der Regel in das Schuljahr und in
+den Klassentypus aufgenommen, die ihrem Alter und Bildungsstand
+entsprechen. Bei Bedarf können Evaluationen durchgeführt werden.
+5 Die Schulleitung entscheidet über die Klassenzuteilung.
 Art. 4
-Grundsatz
-Während der obligatorischen Schulzeit haben die Schüler Anrecht auf
-unentgeltlichen Transport, soweit dieser anerkannt ist.
-Art. 5
 
-Anerkennung
-a) Länge des Weges
-aa) Kindergarten und Primarschule
-Der Schülertransport im Kindergarten oder in der Primarschule wird
-anerkannt:
-a) wenn er innerhalb eines Schulkreises oder innerhalb einer von einer
-Sporthalle versorgten Region durchgeführt wird;
-b) wenn und soweit dieser Transport von Schule zu Schule oder von der
-Schule zur Sporthalle durchgeführt wird;
-c) und wenn und soweit die Schüler eine Strecke von mindestens drei
-Kilometern zurückzulegen haben, um zur Schule oder zur Sporthalle zu
-gelangen.
-Art. 6
+Ständiger Aufenthaltsort (Art. 13 Abs. 1 SchG)
 
-bb) Kleinklassen der Primarschule
+1
 
-Der Transport von Schülern der Kleinklassen der Primarschule, die die
-Schule eines andern Schulkreises besuchen, wird anerkannt:
-a) wenn und soweit die Schüler eine Strecke von mindestens drei
-Kilometern zurückzulegen haben, um zur Schule zu gelangen,
-b) und wenn und soweit die Schüler von der ihrem Wohnort
-nächstgelegenen Haltestelle des Verkehrsmittels zur Haltestelle des
-Verkehrsmittels befördert werden, welche die nächstgelegene der
-Schule ist.
-Art. 7
-cc) Orientierungsschule
-Der Transport von Schülern der Orientierungsschule wird anerkannt:
-a) wenn und soweit die Schüler eine Strecke von mindestens vier
-Kilometern zurückzulegen haben, um zur Schule zu gelangen,
-b) und wenn und soweit die Schüler von der ihrem Wohnort
-nächstgelegenen Haltestelle des Verkehrsmittels zur Haltestelle des
-Verkehrsmittels befördert werden, welche die nächstgelegene der
-Schule ist.
+Der ständige Aufenthaltsort eines Kindes, das nicht bei seinen Eltern
+wohnt, befindet sich in der Gemeinde, wo sich das Kind mindestens
+zwischen Montag und Freitag, tagsüber und in der Nacht, üblicherweise
+und dauerhaft aufhält.
+2 Die Eltern ersuchen die Direktion schriftlich um die Anerkennung des
+ständigen Aufenthaltsortes ihres Kindes. Die Verordnung über die
+Pflegekinderaufsicht bleibt vorbehalten.
+3 Als ständiger Aufenthaltsort, ohne dass zuvor ein Gesuch eingereicht
+werden muss, gilt die Gemeinde, in der sich das Kind auf Anordnung einer
+Gerichtsbehörde aufhält.
+4 Im Falle der gemeinsamen elterlichen Sorge nach einer Trennung
+bestimmen die Eltern eine ihrer Wohnsitzgemeinden als Schulort des
+Kindes.
 
 2
 
-Reglement zum Schulgesetz
-
-Art. 8
+Obligatorische Schule – R
 
 411.0.11
 
-dd) Schulkreiswechsel
+Art. 5
 
-Der Transport eines Schülers, der in dem von Artikel 9 Abs. 2 SchG
-vorgesehenen Fall die Schule eines anderen Schulkreises besucht, wird
-anerkannt:
-a) wenn der Schulkreiswechsel im Interesse des Schülers erforderlich ist;
-b) wenn und soweit der Schüler eine Strecke von mindestens drei
-Kilometern zurückzulegen hat, um zur Schule zu gelangen,
-c) und wenn und soweit der Schüler von der seinem Wohnort
-nächstgelegenen Haltestelle des Verkehrsmittels zur Haltestelle des
-Verkehrsmittels befördert wird, welche die nächstgelegene der Schule
-ist.
-Art. 9
-b) Gefährlichkeit des Weges
-Der Schülertransport in der obligatorischen Schulzeit wird ohne Rücksicht
-auf die zurückzulegende Strecke anerkannt, wenn und soweit der Weg zur
-Schule oder zur Sporthalle für den Fussgängerverkehr besonders gefährlich
-ist.
-Art. 10
+Schulkreiswechsel (Art. 14 SchG)
+a) Verfahren
+1 Das für den Wohnsitz oder ständigen Aufenthaltsort der Schülerin oder
+des Schülers zuständige Schulinspektorat entscheidet auf begründetes
+schriftliches Gesuch der Eltern, der Schulleitung oder der
+Kinderschutzbehörde hin über einen Schulkreiswechsel. Geht das Gesuch
+nicht von den Eltern aus, so werden diese angehört.
+2
+Vor dem Entscheid über einen Schulkreiswechsel holt das
+Schulinspektorat die Stellungnahme der betroffenen Gemeinden und
+Schulleitungen ein. Zieht der Schulkreiswechsel auch einen Wechsel des
+Inspektoratskreises nach sich, so holt es die Stellungnahme des betroffenen
+Schulinspektorats ein.
+3 Wird der Schulkreiswechsel für eine Schülerin oder einen Schüler
+verlangt, die oder der ins Förderprogramm «Sport-Kunst-Ausbildung»
+aufgenommen worden ist, so muss vorab ebenfalls die Stellungnahme des
+Amts für Sport oder des Konservatoriums eingeholt werden.
+4 Ein Schulkreiswechsel kann nur dann angeordnet werden, wenn die Mittel
+und Massnahmen, die der Schule zur Verfügung stehen, ausgeschöpft oder
+von vornherein unzureichend sind. Er kann für einen Teil oder für das
+ganze Schuljahr angeordnet werden. Über die Verlängerung für die
+nachfolgenden Schuljahre kann das Schulinspektorat entscheiden.
+5 Bei jedem Entscheid über einen angeordneten Schulkreiswechsel
+berücksichtigt das Schulinspektorat die Durchführbarkeit und die Kosten
+des
+Schülertransports
+unter
+Berücksichtigung
+des
+Verhältnismässigkeitsprinzips.
+Art. 6
 
-c) Weitere Voraussetzungen
+b) Kosten der Gemeinden (Art. 15 SchG)
 
-Die Anerkennung kann nur erteilt werden, wenn die in den Artikeln 5 bis 9
-aufgestellten Voraussetzungen gegeben sind und wenn darüber hinaus:
-a) der Transport am Anfang oder am Ende jedes halben oder ganzen
-Schultages und zu keinem andern Zeitpunkt stattfindet, ausgenommen
-wenn der Transport zwischen der Schule und der Sporthalle
-durchgeführt wird;
-b) der Transport rationell und wirtschaftlich durchgeführt wird;
-c) der Transportunternehmer zudem im Besitz einer Konzession im Sinne
-der Bundesgesetzgebung über den Postverkehr ist.
-Art. 11
-d) Zuständigkeit
-Für die Anerkennung der Schülertransporte sind zuständig:
-a) die Direktion für Erziehung, Kultur und Sport (die Direktion) für die
-Transporte von Schülern des Kindergartens und der Primarschule, wenn
-sie wegen der Länge des Weges durchgeführt werden;
-b) die örtlichen Schulbehörden für die Transporte von Schülern des
-Kindergartens und der Primarschule, wenn sie wegen der Gefährlichkeit
-des Schulweges durchgeführt werden;
-c) die örtlichen Schulbehörden für den Transport der Schüler der
-Orientierungsschule.
+Die Höchstbeträge, die unter Gemeinden verrechnet werden können,
+werden per Verordnung festgelegt.
+Art. 7
+
+Wechsel des Schulhauses innerhalb eines Schulkreises
+
+1 Das Schulinspektorat kann eine Schülerin oder einen Schüler ermächtigen
+
+oder verpflichten, ein anderes Schulhaus des gleichen Schulkreises im
+Sinne von Artikel 50 Abs. 3 des Schulgesetzes zu besuchen, wenn dies in
+ihrem oder seinem Interesse oder im Interesse der Schule liegt.
+2 Artikel 5 gilt sinngemäss.
+3 Im Entscheid wird vermerkt, welches Schulhaus die Schülerin oder den
+Schüler aufnehmen muss. Die Kosten und die Organisation eines allfälligen
+Schülertransports übernehmen die Eltern, ausser wenn der Wechsel des
+Schulhauses angeordnet wird. In diesem Fall übernimmt die Gemeinde oder
 3
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-III. Unentgeltlichkeit der Lehrmittel (Art. 6 Abs. 3 SchG)
-Art. 12
-1 Lehrmittel sind die Lehrbücher und die sie ersetzenden oder ergänzenden
-Mittel, die jedem Schüler zur Verfügung gestellt werden und die es dank
-ihrem Inhalt erlauben, dem in den Lehrplänen vorgesehenen Unterricht zu
-folgen.
-2 Die Lehrmittel können den Eltern in Rechnung gestellt werden, soweit ihr
-Kind sie nicht mit der üblichen Sorgfalt behandelt.
-3 Die Kantonale Lehrmittelverwaltung liefert den Schulen auf Bestellung
-die Lehrmittel und das übrige nötige Schulmaterial.
-IV. Ständiger Aufenthaltsort des Schülers (Art. 8 SchG)
-Art. 13
-1 Der ständige Aufenthaltsort eines Schülers ist der Ort, an dem er sich
+übernehmen die Gemeinden des Schulkreises die Kosten und die
+Organisation des Schülertransports.
+Art. 8
 
-gewöhnlich wenigstens werktags befindet und der von seinem Wohnsitz
-verschieden ist.
-2 Als ständiger Aufenthaltsort wird der Ort, wo sich das Kind befindet,
-namentlich angesehen:
-a) wenn es Pflegeeltern anvertraut ist;
-b) wenn es in einer Anstalt untergebracht ist;
-c) wenn es im Hinblick auf eine Adoption untergebracht ist.
-V. Schulkreiswechsel (Art. 9 SchG)
-Art. 14
-1 Zuständig für die Gewährung der Erlaubnis, dass ein Schüler die Schule
+Interkantonaler Schulbesuch (Art. 13 Abs. 2 SchG)
 
-eines andern Schulkreises besuchen kann, ist der Schulinspektor des
-Wohnsitzes oder des ständigen Aufenthaltsortes des Schülers.
-2 Der Schulinspektor entscheidet nach Rücksprache mit den Schulbehörden
-der betroffenen Kreise über den Schulkreiswechsel. Würde der Wechsel
-einen Wechsel des Schulinspektoratskreises bewirken, so nimmt er auch
-mit dem andern betroffenen Schulinspektor Rücksprache.
+1 In Übereinstimmung mit den interkantonalen Vereinbarungen kann die
+
+Direktion, wenn stichhaltige Gründe vorliegen, den Besuch einer
+ausserkantonalen Schule bewilligen und eine Kostengutsprache für die
+verlangten Schulgeldbeiträge leisten.
+2 Sie kann Schülerinnen und Schülern mit zivilrechtlichem Wohnsitz
+ausserhalb des Kantons im Rahmen der verfügbaren Plätze den Besuch
+einer Freiburger Schule bewilligen, wenn sichergestellt ist, dass der
+Wohnsitzkanton die Schulgeldbeiträge übernimmt.
+3 Die Schulgeldbeiträge für Schülerinnen und Schüler mit zivilrechtlichem
+Wohnsitz ausserhalb des Kantons richten sich nach den Tarifen der
+interkantonalen Vereinbarungen. Sie können auf denjenigen Betrag
+reduziert werden, den der Wohnsitzkanton für die Aufnahme von
+Freiburger Schülerinnen und Schülern verlangt.
+4 Die Direktion verteilt innerhalb des Kantons die bezahlten und
+eingenommenen Schulgeldbeiträge gemäss den Artikeln 67 und 72 des
+Schulgesetzes.
+5 Die Gemeinden dürfen bei den Eltern der ausserkantonalen Schülerinnen
+und Schüler neben den Kosten, die üblicherweise den Eltern des
+Schulkreises in Rechnung gestellt werden, keine weiteren Kosten erheben.
+Art. 9
+
+Elternbeiträge (Art. 10 Abs. 3 SchG)
+
+1
+
+Zum Schulmaterial, das ganz oder teilweise den Eltern in Rechnung
+gestellt werden darf, gehören das Kleinmaterial, die Kosten der im
+Hauswirtschaftsunterricht eingenommenen Mahlzeiten sowie die
+Materialkosten für gestalterische oder fakultative Aktivitäten.
+2 Folgende schulische Aktivitäten dürfen ganz oder teilweise den Eltern in
+Rechnung gestellt werden:
+a) Ausflüge,
+Schulreisen,
+Landschulwochen,
+Projektwochen,
+Studienreisen, Lager oder ähnliche Schulaktivitäten;
+b) sportliche Aktivitäten wie Sporthalbtage, Sporttage oder Sportlager;
+c) kulturelle Aktivitäten wie Ausstellungsbesuche, Vorstellungen,
+Vorträge, Filme, Theateraufführungen oder Konzerte.
+3 Die Höchstbeiträge, die den Eltern in Rechnung gestellt werden dürfen,
+werden per Verordnung festgelegt.
 
 4
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-ZWEITES KAPITEL
-Gliederung der Schule
-I. Unterricht durch zwei Lehrer in einer Primar- oder Kindergartenklasse
-(Art. 14 und 15 SchG)
-Art. 15
+2. ABSCHNITT
+Schülertransporte (Art. 17 SchG) 1)
+1) Inkrafttreten der Art. 10 bis 16 : 1.8.2018 (siehe Art. 160).
 
-Grundsatz und Ausnahme
+Art. 10
 
-1 Grundsätzlich wird jede Primar- oder Kindergartenklasse einem einzigen
+Grundsatz
 
-Lehrer anvertraut.
-2 Die Führung einer Primar- oder Kindergartenklasse durch zwei Lehrer
+Die Schülerinnen und Schüler haben Anrecht auf unentgeltlichen
+Transport, soweit dieser anerkannt wird.
+Art. 11
 
-kann jedoch bewilligt werden, wenn ein einheitliches pädagogisches
-Vorgehen gewährleistet ist.
-3 Die Direktion ist zuständig, um den Unterricht durch zwei Lehrer in einer
-Klasse zu bewilligen. Sie entscheidet nach Rücksprache mit den örtlichen
-Schulbehörden und dem Schulinspektor.
-Art. 16
+Anerkennung
+a) Länge des Schulweges
+1 Ein Schülertransport wird anerkannt, wenn Schülerinnen und Schüler von
+ihrem Wohnort oder ständigen Aufenthaltsort zur Schule mindestens
+folgende Distanz zurücklegen müssen:
+a) 2,5 Kilometer in der Primarschule;
+b) 4 Kilometer in der Orientierungsschule.
+2 Die Länge des Schulweges berechnet sich vom Wohnort oder ständigen
+Aufenthaltsort der Schülerinnen und Schüler zu ihrem Hauptschulort auf
+dem kürzesten Weg zu Fuss.
+Art. 12
 
-Gemeinsame Verpflichtung beider Lehrer
+aa) Besuch der Schule eines anderen Schulkreises oder eines
+anderen Schulhauses im gleichen Schulkreis
+Der Schülertransport von Schülerinnen und Schülern, die ein anderes
+Schulhaus oder die Schule eines anderen Schulkreises besuchen, wird unter
+den Voraussetzungen nach Artikel 11 anerkannt, soweit sie zu einem
+Schulhaus- oder Schulkreiswechsel verpflichtet wurden.
+Art. 13
 
-1
+ab) Schülerinnen und Schüler mit eingeschränkter Mobilität
 
-Die beiden Lehrer, die zur Zusammenarbeit bereit sind, müssen sich
-schriftlich verpflichten, sich an übereinstimmende pädagogische und
-methodische Vorstellungen zu halten.
-2 Diese Verpflichtung bezieht sich auf die Unterrichtsziele, die
-Arbeitsorganisation, die Disziplin, die Beurteilung der schulischen
-Leistungen sowie die Beziehungen zu den Eltern und zu den
-Schulbehörden.
-Art. 17
-Schwierigkeiten
-Ergeben sich in der Führung einer Klasse durch zwei Lehrer
-Schwierigkeiten in Bezug auf das einheitliche pädagogische Vorgehen,
-versucht sie der Schulinspektor zu beheben.
-2 Bestehen die Schwierigkeiten weiter, kann die Direktion nach
-Rücksprache mit den örtlichen Schulbehörden und dem Schulinspektor
-entscheiden, den Unterricht durch zwei Lehrer in dieser Klasse
-abzubrechen.
-3 Beide Lehrer werden nach der Gesetzgebung über das Dienstverhältnis
-des Staatspersonals entlassen.
-1
+Der Transport einer Schülerin oder eines Schülers mit eingeschränkter
+Mobilität wird anerkannt, soweit sie oder er aus bescheinigten
+medizinischen Gründen den Schulweg dauerhaft nicht eigenständig
+bewältigen kann.
+Art. 14
 
-Art. 18
+b) Gefährlichkeit des Schulweges
 
-Beendigung des Dienstverhältnisses einer der beiden
-Lehrpersonen
-Beendet eine der beiden Lehrpersonen das Dienstverhältnis, so wird nur die
-freigewordene Stelle ausgeschrieben. Wird die ganze Stelle erneut auf zwei
+Ein Schülertransport in der Primarschule wird ohne Rücksicht auf die
+zurückzulegende Strecke anerkannt, wenn der Weg vom Wohnort oder
+ständigen Aufenthaltsort zur Schule für den Fussgängerverkehr besonders
+gefährlich ist.
+
 5
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
+
+Art. 15
 
 411.0.11
 
-teilzeitliche Stellen aufgeteilt, so müssen die beiden Lehrpersonen zur
-Zusammenarbeit bereit sein.
-II. Pädagogische Unterstützung auf Stufe Kindergarten und Primarschule
-(Art. 14 und 15 SchG)
-Art. 19
-1 Die Direktion kann auf Ersuchen hin dem Lehrer, der eine dreistufige
-Kindergarten- oder Primarklasse führt, sowie jenem, der den ordentlichen
-Zielsetzungen des Lehrplans wegen hoher Schülerbestände und der grossen
-Anzahl Schüler mit Schwierigkeiten nicht genügen kann, den nötigen
-pädagogischen Stützunterricht gewähren.
-2...
-3 Der mit der pädagogischen Unterstützung beauftragte Lehrer wird auf
-Antrag der örtlichen Schulbehörden und des Schulinspektors von der
-Direktion angestellt. Der Inhaber der Lehrstelle wird vorgängig angehört.
-III. Orientierungsschule (Art. 18 SchG)
-Art. 20
+c) Zuständigkeit
 
-Anzahl und Arten der Abteilungen (Art. 18 Abs. 4 Bst. a SchG)
-a) Im Allgemeinen
-1 Die Abteilungen der Orientierungsschule sind:
-a) die Sekundarabteilung A (die progymnasiale Abteilung);
-b) die Sekundarabteilung (die allgemeine Abteilung);
-c) die Realabteilung.
-2 Die Sekundarabteilung A bereitet insbesondere auf höhere Studien vor.
-3 Die Sekundarabteilung bereitet auf die Berufsausbildung und auch auf die
-höheren Studien vor.
-4 Die Realabteilung bereitet auf die Berufsausbildung und auf eine
-Berufstätigkeit unmittelbar nach der obligatorischen Schulzeit vor.
-Art. 21
+Für die Anerkennung eines unentgeltlichen Schülertransports im Sinne von
+Artikel 17 des Schulgesetzes sind die Gemeinden zuständig.
+Art. 16
 
-b) Organisation der Schulen
+Modalitäten der Unentgeltlichkeit
 
-Jede Schule umfasst die drei Abteilungen oder gemäss Entscheid der
-Direktion zwei Abteilungen und Unterrichtsgruppen, die aber so organisiert
-sind, dass sie dieselben Ausbildungsmöglichkeiten bieten, wie wenn es die
-drei Abteilungen gäbe.
+1 Ist ein Schülertransport anerkannt, so hat die Schülerin oder der Schüler
+
+Anspruch auf die Rückerstattung des Fahrpreises der öffentlichen
+Verkehrsmittel.
+2 Stehen auf der betreffenden Strecke keine ausreichenden öffentlichen
+Verkehrsmittel zur Verfügung, so erstreckt sich der Anspruch in der Regel
+auf einen Gruppentransport vom Zentrum der Ortschaft des Wohnsitzes
+oder des ständigen Aufenthaltsortes zur Schule oder alternativ auf eine
+Entschädigung für die Benützung eines privaten Fahrzeuges durch die
+Eltern.
+3 Bieten die Gemeinden während der Mittagspause keinen Schülertransport
+an, so tragen sie die Kosten der Betreuung der Schülerinnen und Schüler,
+deren Schülertransport anerkannt wird. Sie können von den Eltern einen
+Beitrag an die Verpflegungskosten erheben.
+Art. 17
+
+Andere Transporte
+
+1 Ebenfalls unentgeltlich sind für Schülerinnen und Schüler die Transporte
+
+von einem Unterrichtsort zum anderen während der Unterrichtszeit,
+namentlich zum Unterricht in Turnen und Sport, gestalterischen Aktivitäten
+und Religion.
+2 Die Unentgeltlichkeit erstreckt sich nicht auf schulische Aktivitäten nach
+Artikel 9, auf fakultative Aktivitäten sowie auf die ausserschulische
+Betreuung.
+3 Die Bestimmungen zur Förderung der Partnersprache sowie über die
+Unterstützungsmassnahmen bleiben vorbehalten.
+Art. 18
+Verantwortung
+1 Die Schülerinnen und Schüler stehen auf dem Schulweg zwischen dem
+Wohnort oder ständigen Aufenthaltsort und der Schule oder, bei einem
+organisierten Schülertransport, auf der Strecke zwischen dem Wohnort oder
+ständigen Aufenthaltsort und der Haltestelle des Schülertransports unter der
+Verantwortung der Eltern.
+2 Während eines organisierten Schülertransports stehen die Schülerinnen
+und Schüler unter der Verantwortung der Transportunternehmen und
+Gemeinden.
 
 6
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-Art. 22
+3 Ausserhalb der zehnminütigen Aufsichtszeit vor und nach dem Unterricht,
 
-Zulassung zu den verschiedenen Abteilungen (Art. 18 Abs. 4
-Bst. b SchG)
-1 Die Schüler, die von der Primarschule in die Orientierungsschule
-befördert werden, werden je nach ihren Fähigkeiten und Kenntnissen den
-Abteilungen zugeteilt.
-2 Die Bestimmung der Fähigkeiten und Kenntnisse stützt sich auf die Noten
-des letzten Primarschuljahres, auf die Ergebnisse einer Evaluationsprüfung,
-die am Ende der Primarschulzeit stattfindet, und auf die Beurteilung des
-Lehrers der letzten Primarklasse; die Meinung der Eltern wird auch
-berücksichtigt.
-3 Über die Zuteilung der Schüler zu den Abteilungen entscheidet der
-Schuldirektor.
-4 Die Direktion erlässt die nötigen Ausführungsbestimmungen.
-Art. 23
+die von den Lehrpersonen übernommen wird, sorgen die Gemeinden für die
+Aufsicht über die Primarschülerinnen und Primarschüler an der Schule
+während der Wartezeiten für einen organisierten Schülertransport.
+3. ABSCHNITT
+Schulische Strukturen, Angebote und Unterrichtsformen
+Art. 19
+Schulmediation und Schulsozialarbeit (Art. 4 Abs. 2 SchG)
+1 Schulmediation und Schulsozialarbeit gehören zu den Angeboten, welche
+die Schulen zur Verbesserung und Erhaltung eines guten Schulklimas
+nutzen können.
+2
+Die Fachpersonen der Schulmediation fördern eine gute
+Kommunikationskultur, beraten und begleiten die Schülerinnen und
+Schüler und/oder die Erwachsenen in Konfliktsituationen. Die
+Fachpersonen der Schulsozialarbeit fördern die schulische Integration der
+Schülerinnen und Schüler und leisten damit einen Beitrag zum Bildungsund Erziehungsauftrag der Schule.
+3 Die mit der Mediation oder Schulsozialarbeit betrauten Personen
+unterstehen der Gesetzgebung über das Staatspersonal.
+4 Sie werden auf Antrag des Schulinspektorats von der Direktion angestellt.
+5 Sie sind dem Schulinspektorat unterstellt.
+6 Ihre Zuständigkeiten werden in einem von der Direktion genehmigten
+Pflichtenheft festgelegt.
+7 Sie können in einer oder mehreren Schulen tätig sein.
+Art. 20
 
-Stetige Wahl des weiteren Bildungsweges (Art. 18 Abs. 4 Bst. d
-SchG)
-1 Die stetige Wahl des weiteren Bildungsweges der Schüler wird
-begünstigt:
-a) durch eine regelmässige Absprache zwischen den Lehrern und dem
-Schuldirektor über die Lage und die Zukunft der Schüler, wobei die
-Wünsche der Schüler und ihrer Eltern berücksichtigt werden; dabei
-kann der Berufsberater zur Mitarbeit beigezogen werden;
-b) durch eine systematische Aufklärung der Schüler und Eltern durch die
-Lehrer, den Schuldirektor und den Berufsberater über die von der
-Schule angebotenen Bildungsmöglichkeiten, die Voraussetzungen und
-Modalitäten eines Wechsels von Abteilung oder Unterrichtsgruppe und
-die jeder Abteilung entsprechenden Berufsaussichten;
-c) durch die allgemeine Aufklärung und die Einzel- sowie
-Gruppenberatungen der Schul- und Berufsberatung.
-Art. 24
+Fachstelle für Gesundheit in der Schule (Art. 41 Abs. 1 SchG)
 
-Wechsel von Abteilung oder Unterrichtsgruppe (Art. 18 Abs. 4
-Bst. d und Art. 39 Abs. 3 SchG)
-1 Die Wechsel von Abteilung oder Unterrichtsgruppe können während der
-ganzen Orientierungsschulzeit erfolgen, soweit die Fähigkeiten und
-Kenntnisse des Schülers dies rechtfertigen.
-2 Die Wechsel von Abteilung oder Unterrichtsgruppe werden durch eine
-pädagogische Massnahme erleichtert, insbesondere durch Förder- und
-Stützkurse, die der Schuldirektor organisiert.
-
+Eine direktionsübergreifende Fachstelle «Gesundheit in der Schule»
+koordiniert die Gesundheitsförderung und -prävention in den Schulen. Die
+Fachstelle arbeitet mit Institutionen des Gesundheitswesens zusammen, die
+über eine entsprechende Genehmigung verfügen. Diese stehen den Schulen
+zur Verfügung für:
+a) die Organisation und Koordination der Umsetzung des Konzepts
+«Gesundheit in der Schule»;
+b) die Verbreitung von Strategien zur Planung und Organisation des
+Gesundheitswesens in den Schulen;
+c) das Anbieten von genehmigten Ressourcen für Schulen (Vorträge,
+Aktivitäten der Gesundheitsförderung und -prävention, Begleitung bei
+der Umsetzung);
 7
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-3
+d) das Einreichen und Prüfen von Genehmigungsgesuchen für
+schulexterne Personen;
+e) die Koordination der Aktivitäten des Netzwerks Gesundheitsfördernder
+Schulen Freiburg.
+Art. 21
 
-Die Wechsel werden ganz besonders im ersten Trimester der
-Orientierungsschule begünstigt. In dieser Zeit:
-a) sind die Unterrichtsprogramme der verschiedenen Abteilungen oder
-Unterrichtsgruppen so wenig unterschiedlich wie möglich;
-b) wird jeder Schüler von den Lehrern und vom Schuldirektor stetig
-beobachtet.
-4 Bevor der Schuldirektor über einen Wechsel von Abteilung oder
-Unterrichtsgruppe entscheidet, hört er den Schüler und die Eltern an und
-nimmt mit den betroffenen Lehrern und dem Berufsberater Rücksprache.
-5 Die Direktion erlässt Bestimmungen über die Wechsel von Abteilung und
-Unterrichtsgruppe.
-IV. Klein- und Werkklassen (Art. 19 SchG)
-Art. 25
-Gliederung und Lehrpläne
-Die Kleinklassen gehören der Primarschule und die Werkklassen der
-Orientierungsschule an.
-2 Die Gliederung der Klein- und Werkklassen berücksichtigt das Alter, die
-Fähigkeiten und die Kenntnisse der Schüler.
-3 Die Lehrpläne der Klein- und Werkklassen beruhen auf den Lehrplänen
-der ordentlichen Klassen; sie sind jedoch den Fähigkeiten und Kenntnissen
-der Schüler angepasst, und sie sollen ihnen die Rückkehr in die
-ordentlichen Klassen ermöglichen; sie bereiten zudem auf eine Anlehre
-oder auf eine Berufstätigkeit unmittelbar nach der obligatorischen Schulzeit
+Erster Zyklus (Art. 8 Abs. 2 SchG)
+
+1 Die Gemeinde oder Gemeinden eines Schulkreises können auf Antrag der
+
+Primarschulleitung beschliessen, die Schülerinnen und Schüler des ersten
+Zyklus (1–4H) in einer einzigen Klasse gemeinsam zu unterrichten, sofern
+folgende Voraussetzungen erfüllt sind:
+a) Eine genügende Anzahl Schülerinnen und Schüler besuchen über einen
+längeren Zeitraum den gemeinsamen Unterricht.
+b) Es sind geeignete Räumlichkeiten vorhanden.
+c) Es werden besondere Unterrichtsformen geschaffen.
+d) Die pädagogische Qualität ist gewährleistet.
+e) Es sind genügend personelle Ressourcen vorhanden.
+2 Die Einführung einer Basisstufenklasse muss von der Direktion
+genehmigt werden.
+3 Die Klasse wird von zwei Lehrkräften gemeinsam geführt. Eine Klasse
+umfasst 18 bis 24 Schülerinnen und Schüler. Der Beschäftigungsgrad der
+Lehrpersonen wird angepasst, wenn die Klassengrösse nicht mehr dieser
+Bandbreite entspricht.
+4 Die Gemeinde oder die Gemeinden des betreffenden Schulkreises tragen
+die Mehrkosten des Beschäftigungsgrades für eine solche Klasse im
+Vergleich zu den mittleren kantonalen Kosten einer regulären Klasse.
+Art. 22
+
+Klassentypen an der Orientierungsschule (Art. 9 SchG)
+
+1 Die Orientierungsschule umfasst folgende Klassentypen:
+
+a) die Progymnasialklasse;
+b) die Sekundarklasse;
+c) die Realklasse.
+2 Artikel 86 Abs. 3 über die Förderklassen bleibt vorbehalten.
+3 Die Schuldirektion kann für allgemeine Fächer sowie Kunst- und
+Sportfächer einen gemeinsamen Unterricht organisieren, der unabhängig ist
+vom Klassentypus. Die Schuldirektion bestimmt die Modalitäten der
+Unterrichtsgruppen und legt sie dem Schulinspektorat zur Genehmigung
 vor.
-1
-
-Art. 26
-
-Pädagogische Unterstützung in einer ordentlichen Klasse (Art.
-19 Abs. 4 SchG)
-Die Direktion ist für die Gewährung der Unterstützung durch einen Kleinund Werkklassenlehrer in einer ordentlichen Klasse zuständig.
-V. Schulung in der Regelklasse (Art. 20a SchG)
-Art. 26a
-
-Schulung in der Regelklasse
-a) Definitionen (Art. 20a SOSCHG)
-Die Schulung in der Regelklasse kann teilweise oder vollständig erfolgen.
-Erfolgt sie teilweise, so besucht der Schüler nur einen Teil der in der
-Regelklasse erteilten Lektionen. Bei einer vollständigen Schulung in der
-Regelklasse besucht er all dort erteilten Lektionen.
 
 8
 
-Reglement zum Schulgesetz
-
-Art. 26b
+Obligatorische Schule – R
 
 411.0.11
 
-b) Bedingungen (Art. 20a Abs. 2 SchG)
+Art. 23
 
-Die teilweise oder vollständige Schulung in der Regelklasse kann
-beschlossen werden, wenn die beiden folgenden Bedingungen erfüllt sind:
-a) Die Schulung in der Regelklasse muss für den betreffenden Schüler
-gewinnbringend sein und auf die Schulung der anderen Schüler
-Rücksicht nehmen.
-b) Die Art und die Schwere der Behinderung erscheinen nicht als ein
-ernstlich grösseres Hindernis.
-Art. 26c
+Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG)
+a) Sprachaustausche
+1 Um die Kenntnisse und Fertigkeiten der Schülerinnen und Schüler in der
+Partnersprache zu verbessern und zu festigen, können die Lehrpersonen
+Sprachaustausche in unterschiedlicher Form je nach Alter der Schülerinnen
+und Schüler organisieren. Der Austausch kann mit einer Schule des
+anderssprachigen Teils des Kantons oder der Schweiz oder aber im Ausland
+erfolgen.
+2 Erfolgt der Sprachaustausch in Form eines Aufenthalts, mit oder ohne
+Übernachtungen, darf die Aufenthaltsdauer nicht länger als zehn Schultage
+pro Schuljahr betragen. Die damit verbundenen Kosten, insbesondere die
+Verpflegungs- und Transportkosten, tragen die Eltern.
+3 Die Schulleitung genehmigt die Sprachaufenthalte.
+4 Finden die Sprachaufenthalte in der Schweiz statt, so sind sie für die
+Schülerinnen und Schüler obligatorisch.
+Art. 24
 
-c) Art der Unterstützung (Art. 20a Abs. 2 SchG)
+b) 12. partnersprachliches Schuljahr
 
-1 Die geeigneten Unterstützungsmassnahmen umfassen insbesondere:
+1 Nach Abschluss der obligatorischen Schulzeit kann einer Schülerin oder
 
-a)
-b)
-c)
-d)
-
-auf die Behinderung des Kindes bezogene Stützkurse;
-Unterstützung und Beratung der Lehrer;
-Unterstützung der Klasse, insbesondere durch Senkung der Bestände;
-Beizug der Schuldienste.
-2
-Der
-Schulinspektor
-entscheidet
-nach
-Bedarf,
-ob
-Unterstützungsmassnahmen im Sinne der von der Direktion erlassenen
-Weisungen gewährt werden.
-DRITTES KAPITEL
-Allgemeiner Schulbetrieb
-I. Schuljahr (Art. 21 SchG)
-Art. 27
-
-Anzahl der Lektionen
-a) Kindergarten
-1 Der wöchentliche Stundenplan des ersten Kindergartenjahres zählt 12 bis
-14 Lektionen.
-2 Der wöchentliche Stundenplan des zweiten Kindergartenjahres zählt 22
-bis 24 Lektionen.
-3
-Während 8 bis 10 Lektionen besuchen die Kinder beider
-Kindergartenjahre den Unterricht gemeinsam.
-4 Die örtlichen Schulbehörden legen den wöchentlichen Stundenplan der
-Klassen fest und unterbreiten ihn dem Schulinspektor. Die Lektionen sind
-in Blockzeiten (volle Halbtage) zu organisieren, die jenen der Primarschule
-entsprechen.
-
+einem Schüler ein 12. partnersprachliches Schuljahr, ausnahmsweise ein
+13., in einer Schule des anderssprachigen Kantonsteils bewilligt werden.
+2 Die Schülerin oder der Schüler wird in eine Klasse des gleichen
+Klassentypus im letzten OS-Schuljahr aufgenommen. Ende des Jahres
+erhalten die betreffenden Schülerinnen und Schüler eine Bestätigung.
+3 Die Schülerin oder der Schüler kann zu den von der Direktion
+festgelegten Bedingungen auch in einen anspruchsvolleren Klassentypus
+aufgenommen werden. Für sie oder ihn gelten die gleichen Lernziele und
+Promotionsbedingungen wie für die übrigen Schülerinnen und Schüler.
+Ende des Schuljahres erhält sie oder er das offizielle Schulzeugnis.
+4 Die Schuldirektion entscheidet jeweils bis zum 30. April über die
+Gewährung eines 12. partnersprachlichen Schuljahres. Sie berücksichtigt
+dabei die Stellungnahme der Lehrpersonen sowie die Schulergebnisse der
+einzelnen Schülerinnen und Schüler, ihr Verhalten, ihr Engagement und
+ihre schulische Eigenverantwortung. Das Schulinspektorat bestimmt nach
+Rücksprache mit der betreffenden Schuldirektion die aufnehmende Schule.
+5 Die Verpflegungskosten sowie die Kosten und die Organisation des
+Schülertransports übernehmen die Eltern.
+6 Vorbehalten sind die interkantonalen Vereinbarungen über den
+Schulbesuch ausserhalb des Wohnsitzkantons (Art. 13 Abs. 2 SchG und
+Art. 8 SchR).
 9
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
-Art. 28
+Art. 25
 
 411.0.11
 
-b) Primarschule
+c) Unterrichtsaktivitäten oder -sequenzen in der Partnersprache
 
-1 Der wöchentliche Stundenplan der Primarschule zählt:
+1 Aktivitäten oder Unterrichtssequenzen können nicht nur im spezifischen
 
-a) 25 Lektionen für die Schüler der ersten und der zweiten Stufe;
-b) 28 Lektionen für die Schüler der übrigen Stufen.
-2 Die Anzahl Lektionen für die Schüler der beiden ersten Stufen kann aber
-einem Schuljahresdurchschnitt, bei 24 bis 26 wöchentlichen Lektionen,
-entsprechen.
-3 Die örtlichen Schulbehörden legen den wöchentlichen Stundenplan der
-Klassen fest und unterbreiten ihn dem Schulinspektor.
-Art. 29
-c) Orientierungsschule
-1 Der wöchentliche Grundstundenplan der Orientierungsschule zählt 33
-Pflichtlektionen, die Wahllektionen inbegriffen; ausnahmsweise kann
-dieser Stundenplan 34 oder 35 Lektionen umfassen. Die genaue Anzahl der
-Lektionen wird durch die Lehrpläne festgelegt.
-2 Umfasst jedoch die Orientierungsschule vier Stufen, so zählt der
-wöchentliche Stundenplan auf der ersten Stufe 30 bis 32 Lektionen.
-Art. 30
+Fremdsprachenunterricht, sondern auch in anderen Fächern in der
+Partnersprache unterrichtet werden.
+2 Die Schulleitung legt die Modalitäten im Rahmen des allgemeinen
+Konzepts für den Sprachenunterricht fest und unterbreitet ihren Vorschlag
+dem Schulinspektorat zur Genehmigung.
+3 An Schulen, an denen Aktivitäten und Unterrichtssequenzen in der
+Partnersprache eingeführt wurden, sind diese für die Schülerinnen und
+Schüler obligatorisch.
+4 Die Evaluation der Kenntnisse und Fertigkeiten der Schülerinnen und
+Schüler erfolgt in der Regel in der Hauptunterrichtssprache (L1), kann aber
+auch in der Partnersprache (L2) durchgeführt werden.
+Art. 26
 
-Dauer der Lektionen
+d) Zweisprachige Klassen
 
-1 Die Dauer einer Lektion beträgt 50 Minuten.
-2 Diese Dauer kann jedoch um die für den Wechsel nötige Zeit, höchstens
+1
 
-aber um fünf Minuten, verkürzt werden, wenn eine Klasse den Lehrer oder
-das Schulzimmer wechselt.
-Art. 31
-
-Andere Unterrichtsformen
-
-Der Unterricht kann im Schuljahr höchstens während zwei Wochen in
-Form von Studientagen, einer Landschulwoche, von Sporttagen oder
-Sportlagern, Wanderungen oder Schulausflügen oder in einer andern
-ähnlichen Unterrichtsform durchgeführt werden.
-II. Sonderurlaube (Art. 24 SchG) und unvorhergesehene Abwesenheiten
-Art. 32
-
-Urlaub für eine Klasse
-
-1 Die Schulkommission und der Schulvorstand können einer Klasse oder
-
-einer Schule einen Urlaub von höchstens einem Tag gewähren, wenn
-ausserordentliche Umstände dies rechtfertigen.
-2 Die Gewährung eines Urlaubs aus jedem anderen Grund oder für mehr als
-einen Tag steht in der Zuständigkeit der Direktion, ebenfalls die
+Es können zweisprachige Klassen gebildet werden, wobei die
+Sprachkenntnisse der Schülerinnen und Schüler und die lokalen
+Gegebenheiten, insbesondere die Verfügbarkeit von Lehrpersonen,
+berücksichtigt werden.
+2 Die Schulleitung legt die Modalitäten im Rahmen des allgemeinen
+Konzepts für den Sprachenunterricht fest und unterbreitet ihren Vorschlag
+dem Schulinspektorat zur Genehmigung. Die Gemeinden müssen ebenfalls
+ihre Zustimmung erteilen.
+3 Der Besuch einer zweisprachigen Klasse ist für die Schülerinnen und
+Schüler freiwillig. Wer sich jedoch für eine solche Klasse angemeldet hat,
+ist verpflichtet, während des ganzen Schuljahrs zu bleiben. Nur aus
+zwingenden Gründen ist es einer Schülerin oder einem Schüler gestattet,
+die Teilnahme abzubrechen.
+4 Die Schulleitung entscheidet darüber, ob eine Schülerin oder ein Schüler
+in eine zweisprachige Klasse aufgenommen werden kann. Sie
+berücksichtigt dabei die Stellungnahme der Lehrpersonen sowie die
+Schulergebnisse der einzelnen Schülerinnen und Schüler, ihr Verhalten, ihr
+Engagement und ihre schulische Eigenverantwortung.
+5 Übersteigt die Zahl der in Frage kommenden Schülerinnen und Schüler
+die Aufnahmekapazität, so entscheidet das Los.
+6 Die Kenntnisse und Fertigkeiten der Schülerinnen und Schüler werden in
+den beiden Unterrichtssprachen geprüft, entsprechend der in der L1 oder L2
+besuchten Lektionen.
 
 10
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-Gewährung eines Urlaubes an mehr als eine oder an alle Schulen des
-Kantons.
-Art. 33
+2. KAPITEL
+Allgemeiner Schulbetrieb
+Art. 27
+Schulordnung
+1 Die Schulleitung erlässt in Zusammenarbeit mit den Lehrpersonen eine
+Schulordnung, in der der Schulbetrieb und die Schulhausregeln festgelegt
+werden.
+2 Diese Schulordnung wird zur Information dem Elternrat, den Gemeinden
+und dem Schulinspektorat zugestellt.
+3 Die Kohärenz der Schulordnungen innerhalb desselben Schulkreises oder
+von Schulen mit deutschsprachigen und französischsprachigen Klassen
+muss gewährleistet sein.
+4 Die Schülerinnen und Schüler, das gesamte Personal der Schule sowie die
+übrigen Personen, die an der Schule tätig sind, sind dieser Schulordnung
+unterstellt.
+5 Die Lehrpersonen sorgen dafür, dass die Schulordnung in ihrer Klasse
+und in der Schule eingehalten wird. Ihre Zuständigkeit erstreckt sich auf
+sämtliche Schülerinnen und Schüler der Schule.
+Art. 28
 
-Urlaub für einen Schüler
+Mitwirkung von Dritten in der Schule
 
 1
 
-Ein Urlaub kann einem Schüler aus stichhaltigen Gründen gewährt
-werden.
-2 Das Urlaubsgesuch ist im voraus schriftlich und vom Vater oder von der
-Mutter des Schülers unterschrieben einzureichen; es muss begründet sein.
-3 Zuständig für die Gewährung eines Urlaubs für einen Schüler sind:
-a) im Kindergarten und in der Primarschule bis zu drei Urlaubstagen im
-Schuljahr der Lehrer und darüber hinaus der Schulinspektor;
-b) in der Orientierungsschule bis zu fünf Urlaubstagen der Schuldirektor
-und darüber hinaus der Schulinspektor.
-Art. 34
-
-Unvorhergesehene Abwesenheiten
-a) Im Allgemeinen
-1 Ist ein Schüler unvorhergesehen abwesend, insbesondere bei Krankheit
-oder Unfall, benachrichtigen die Eltern unverzüglich den Lehrer oder den
-Schuldirektor und geben ihm den Grund der Abwesenheit bekannt.
-2 Erhält der Lehrer oder der Schuldirektor keine Nachricht von den Eltern,
-nimmt er unverzüglich Verbindung mit ihnen auf, um die Sache
-abzuklären.
-Art. 35
-
-b) Schriftliche Rechtfertigung
-
-1 Der Lehrer oder der Schuldirektor kann eine schriftliche Rechtfertigung
-
-verlangen.
-Die Abwesenheit wegen Krankheit oder Unfall muss von den Eltern
-mittels ärztlicher Bescheinigung gerechtfertigt werden, sobald sie länger als
-fünf Schultage dauert.
-
-2
-
-Art. 36
-
-Abwesenheiten auf Veranlassung der Eltern
-
-Bleibt ein Schüler auf Veranlassung seiner Eltern der Schule fern, hört der
-Lehrer oder, in der Orientierungsschule, der Schuldirektor die Eltern an und
-benachrichtigt den Oberamtmann.
+Mit Ausnahme des Schulpersonals und der Studierenden, die ein
+Praktikum absolvieren, müssen Personen, die für die Schülerinnen und
+Schülern punktuelle Leistungen erbringen sollen, vorab die Zustimmung
+der Schulleitung einholen; diese prüft, ob deren Mitwirkung zweckmässig
+ist.
+2 Die Mitwirkung muss den Aufgaben und Zielen der Schule entsprechen.
+3 Bestehen Zweifel hinsichtlich der Zweckmässigkeit oder Qualität einer
+Mitwirkung oder bei regelmässiger Mitwirkung, leitet die Schulleitung das
+Gesuch an das Amt für obligatorischen Unterricht (das Amt) weiter.
+4 Die gesetzlich berechtigten oder von der Direktion anerkannten Partner
+sind von Amtes wegen befugt, in den Schulen mitzuwirken. Vorbehalten
+bleibt das Genehmigungsverfahren nach Artikel 8 des Reglements vom
+14. Juni 2004 über Gesundheitsförderung und Prävention.
+Art. 29
+Zusammenarbeit mit dem privaten Sektor
+1 Besondere Aktivitäten oder Projekte können von Dritten unter der
+Bedingung unterstützt werden, dass diese Unterstützung dem Ansehen der
+Schule sowie ihren Aufgaben und Zielen nicht schadet.
 
 11
 
+Obligatorische Schule – R
+
 411.0.11
 
-Reglement zum Schulgesetz
+2
 
-III. Religionsunterricht und Bibelunterricht (Art. 27 SchG)
-Art. 37
+Die Direktion erlässt Richtlinien für die Mittelbeschaffung, das
+Sponsoring und andere Formen der Zusammenarbeit mit dem privaten
+Sektor.
+Art. 30
 
-Zeitraum zur Verfügung der anerkannten Kirchen (Art. 27 Abs.
-1 SchG)
-Die Direktion setzt den Anteil des Religionsunterrichts am wöchentlichen
-Stundenplan nach Rücksprache mit den anerkannten Kirchen fest.
-Art. 38
+Wöchentliche Unterrichtslektionen (Art. 18 Abs. 4 SchG)
 
-Verzicht auf den Religionsunterricht und den Bibelunterricht
-(Art. 27 Abs. 3 SchG)
-Die Erklärung der Eltern, wonach ihr Kind dem Religionsunterricht oder
-dem Bibelunterricht fernbleibt oder wonach es beide Fächer nicht besucht,
-ist an den Primarschulinspektor oder an den Schuldirektor der
-Orientierungsschule zu richten.
-IV. Klassenbestände (Art. 28 und 29 SchG)
-Art. 39
+1
 
-Kindergarten
-a) Schülerbestände
-1 Eine Kindergartenklasse zählt unter Vorbehalt von Artikel 41 wenigstens
-14 und höchstens 23 Kinder. Eine Kindergartenklasse besteht aus Kindern
-des ersten und des zweiten Kindergartenjahres.
-2 Bestehen in einem Schulkreis oder in der Schule eines Wohnviertels
-mehrere Kindergartenklassen, so wird deren Anzahl wie folgt bestimmt:
-von
-von
-von
-von
-von
-von
-von
-von
-von
-von
-von
-…
+Der
+wöchentliche
+Stundenplan
+umfasst
+folgende
+Anzahl
+Unterrichtslektionen von jeweils 50 Minuten Dauer:
+a) 1H: 12 bis 14 Lektionen;
+b) 2H: 22 bis 24 Lektionen;
+c) 3H: 24 Lektionen;
+d) 4H: 26 Lektionen;
+e) 5H–8H: 28 Lektionen;
+f) 9H–11H: 32 bis 34 Lektionen, einschliesslich Wahlfächer.
+2 In der 1H und 2H haben die Schülerinnen und Schüler 8 bis 10
+gemeinsame Lektionen.
+3 Halbe Lektionen sind möglich.
+4 Eine Lektion kann um die für den Wechsel nötige Zeit verkürzt werden,
+wenn eine Klasse die Lehrperson oder den Unterrichtsort wechselt.
+Art. 31
 
-14
-24
-47
-68
-89
-110
-131
-152
-173
-194
-215
+Unterrichtszeiten der Klassen
 
-bis
-bis
-bis
-bis
-bis
-bis
-bis
-bis
-bis
-bis
-bis
+1 Die Schulleitung erstellt in Zusammenarbeit mit den Lehrpersonen die
 
-23 Schülern:
-46 Schülern:
-67 Schülern:
-88 Schülern:
-109 Schülern:
-130 Schülern:
-151 Schülern:
-172 Schülern:
-193 Schülern:
-214 Schülern:
-235 Schülern:
-
-1 Klasse
-2 Klassen
-3 Klassen
-4 Klassen
-5 Klassen
-6 Klassen
-7 Klassen
-8 Klassen
-9 Klassen
-10 Klassen
-11 Klassen
-
+Planung der Unterrichtszeiten und legt sie den Gemeinden und dem
+Schulinspektorat zur Genehmigung sowie dem Elternrat zur Information
+vor.
+2 An der Primarschule müssen die Lektionen in Blockzeiten (volle
+Halbtage) organisiert werden, die für alle Klassen des Schulkreises
+identisch sind. Das Schulinspektorat kann ausnahmsweise Abweichungen
+genehmigen, vor allem wenn dies für die Organisation der
+Schülertransporte erforderlich ist.
+3 An der Orientierungsschule sind die Lektionen nach Möglichkeit so
+zusammenzulegen, dass Blockzeiten entstehen (volle Halbtage).
+4 Jede punktuelle Änderung der Unterrichtszeiten muss von der
+Schulleitung genehmigt werden.
+Art. 32
+Schulzeit
+1 Als Schulzeit gilt für alle Schülerinnen und Schüler die Zeit, die ihrem
+wöchentlichen Stundenplan, einschliesslich der Pausen und der Zeit für den
+Wechsel und die Transporte zwischen den Lektionen, entspricht. Dazu
 12
 
-Reglement zum Schulgesetz
-
-Art. 40
+Obligatorische Schule – R
 
 411.0.11
 
-b) Aufhebung einer Klasse
+gehört auch die benötigte Zeit für die Freifächer, für die schulischen
+Aktivitäten nach Artikel 33 und für die Unterstützungsmassnahmen.
+2 Während der Schulzeit sowie 10 Minuten vor und nach dem Unterricht
+stehen die Schülerinnen und Schüler unter der Verantwortung und Aufsicht
+der Schule.
+3 Es ist nicht gestattet, eine Schülerin oder einen Schüler während der
+Schulzeit nach Hause zu schicken. In Fällen von höherer Gewalt,
+insbesondere infolge Krankheit oder Unfall, werden die Eltern
+benachrichtigt. Diese treffen die nötigen Vorkehrungen, um ihr Kind
+abzuholen.
+4 Gibt es Vakanzen im Stundenplan, so bleiben die Schülerinnen und Schüler
+unter der Verantwortung und Aufsicht der Schule.
+Art. 33
 
-Die Aufhebung einer Kindergartenklasse wird beschlossen, wenn der
-Minimalbestand am 15. Juni nicht erreicht wird.
-Art. 41
+Schulische Aktivitäten
 
-c) Teilung einer Klasse
+1 Der Unterricht kann namentlich in Form von Schulausflügen, Schulreisen,
 
-1 Die Teilung einer Kindergartenklasse wird beschlossen, wenn am 15. Juni
+Landschulwochen, Projektwochen, Studienreisen, Schullagern, Sport- oder
+Kulturtagen durchgeführt werden, jedoch pro Schuljahr höchstens während
+10 Tagen. Diese Aktivitäten müssen Ziele verfolgen, die einen Bezug zu
+den Lehrplänen aufweisen.
+2 Für die schulischen Aktivitäten stellen die Schulleitungen den Gemeinden
+vorab ein Finanzierungsgesuch.
+3 Die Lehrperson informiert die Schulleitung über die Organisation einer
+Aktivität. Besondere Aufmerksamkeit wird dabei dem Betreuungsverhältnis
+und der Sicherheit der Schülerinnen und Schüler geschenkt.
+4 Der Elternrat und/oder die Eltern werden über die schulischen Aktivitäten
+informiert. Für Aktivitäten, die im Ausland stattfinden, ist die Zustimmung
+der Eltern erforderlich.
+5 Alle Schülerinnen und Schüler nehmen an den schulischen Aktivitäten
+teil, ausser eine Schülerin oder ein Schüler verfügt über eine individuelle
+Dispens der Schulleitung aus stichhaltigen Gründen. Die dispensierte
+Schülerin oder der dispensierte Schüler bleibt, ausser im Fall einer
+Krankheit oder eines Unfalls, unter der Verantwortung und Aufsicht der
+Schule. Die Kosten und die Organisation eines allfälligen Schülertransports
+für einen Wechsel der Schule werden von den Eltern übernommen.
+Art. 34
 
-der Höchstbestand überschritten wird.
-einer Klasse wird beschlossen, wenn die
-Grösse des Schulzimmers der Zahl der Schüler nicht angepasst ist, dies
-unabhängig von der Schülerzahl.
+Freifächer an der Orientierungsschule
 
-2 Die vorübergehende Teilung
+1
 
-Art. 42
-…
-
-d) Beibehaltung einer Klasse
-
-Art. 43
-
-Primarschule
-a) Anzahl Schüler und Klassen
-1 Die Anzahl Klassen jedes Schulkreises oder jeder Schule eines
-Wohnviertels wird auf der Grundlage der gesamten Schülerzahl festgelegt,
-die sie umfassen.
-2 Die Schulkommission schlägt eine Verteilung der Unterrichtsstufen auf
-die dem Schulkreis oder der Schule eines Wohnviertels zugeteilten Klassen
-vor und unterbreitet sie dem Schulinspektor zur Genehmigung.
-3 Die Anzahl Klassen wird wie folgt bestimmt:
-14 –
-25 Schüler :
-1 Klasse
-26 –
-45 Schüler :
-2 Klassen
-46 –
-65 Schüler :
-3 Klassen
-66 –
-86 Schüler :
-4 Klassen
-87 – 107 Schüler :
-5 Klassen
-108 – 128 Schüler :
-6 Klassen
-129 – 149 Schüler :
-7 Klassen
-150 – 170 Schüler :
-8 Klassen
-171 – 191 Schüler :
-9 Klassen
-192 – 212 Schüler :
-10 Klassen
-213 – 233 Schüler :
-11 Klassen
-234 – 254 Schüler :
-12 Klassen
-255 – 275 Schüler :
-13 Klassen
+An der Orientierungsschule können zusätzlich zu den wöchentlichen
+Unterrichtslektionen Freifächer angeboten werden. Wer sich für ein
+Freifach anmeldet, ist verpflichtet, dieses während der gesamten
 
 13
 
+Obligatorische Schule – R
+
 411.0.11
 
-Reglement zum Schulgesetz
+vorgesehenen Dauer zu besuchen. Nur aus zwingenden Gründen ist es einer
+Schülerin oder einem Schüler gestattet, die Teilnahme abzubrechen.
+2 Die Schuldirektion legt die Liste der Freifächer dem Schulinspektorat zur
+Genehmigung vor.
+Art. 35
 
-276
-297
-318
-339
-360
-381
-402
-423
-444
-465
-486
-507
-528
-549
-570
-591
-612
-633
-654
-675
-696
-717
-738
-759
-780
-801
-822
-...
-4…
+Schulfreie Wochenhalbtage in der Primarschule (Art. 20 Abs. 1
+SchG)
+1 Zusätzlich zum Mittwochnachmittag beträgt die Zahl der schulfreien
+Wochenhalbtage:
+a) 1H: 4 bis 5 freie Wochenhalbtage;
+b) 2H: 2 bis 3 freie Wochenhalbtage;
+c) 3H: 1 bis 2 freie Halbtage, wobei jeweils ein Teil der Klasse einen
+Halbtag pro Woche alternierend schulfrei hat;
+d) 4H: 1 freier Halbtag pro Woche, wobei jeweils ein Teil der Klasse
+alternierend schulfrei hat.
+2 Bei einer Woche mit einem Feiertag oder einem schulfreien Tag wird der
+wöchentliche Plan für den alternierenden Unterricht unverändert
+beibehalten.
+3 In Klassen mit einem niedrigen Bestand kann der alternierende Unterricht
+auf Entscheid des Schulinspektorats aufgehoben werden.
+Art. 36
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-296 Schüler
-317 Schüler
-338 Schüler
-359 Schüler
-380 Schüler
-401 Schüler
-422 Schüler
-443 Schüler
-464 Schüler
-485 Schüler
-506 Schüler
-527 Schüler
-548 Schüler
-569 Schüler
-590 Schüler
-611 Schüler
-632 Schüler
-653 Schüler
-674 Schüler
-695 Schüler
-716 Schüler
-737 Schüler
-758 Schüler
-779 Schüler
-800 Schüler
-821 Schüler
-842 Schüler
-
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-
-14 Klassen
-15 Klassen
-16 Klassen
-17 Klassen
-18 Klassen
-19 Klassen
-20 Klassen
-21 Klassen
-22 Klassen
-23 Klassen
-24 Klassen
-25 Klassen
-26 Klassen
-27 Klassen
-28 Klassen
-29 Klassen
-30 Klassen
-31 Klassen
-32 Klassen
-33 Klassen
-34 Klassen
-35 Klassen
-36 Klassen
-37 Klassen
-38 Klassen
-39 Klassen
-40 Klassen
+Urlaub für eine Klasse, eine Schule oder einen Schulkreis (Art.
+21 SchG)
+1 Das Schulinspektorat kann in begründeten Ausnahmefällen einer Klasse,
+einer Schule oder einem Schulkreis höchstens einen Tag Urlaub pro
+Schuljahr gewähren.
+2 Für die Gewährung von mehr als einem Urlaubstag ist die Direktion
+zuständig, ebenso für die Gewährung eines Urlaubs für mehrere
+Schulkreise oder für alle Schulen des Kantons.
+3 Die Schulleitung kann während der Schulzeit für sämtliche Lehrpersonen
+eine pädagogische Weiterbildung von einem Tag oder zwei Halbtagen pro
+Schuljahr organisieren. Die Schülerinnen und Schüler haben in dieser Zeit
+schulfrei. Die Schulleitung legt dem Schulinspektorat die Daten und den
+Inhalt der Weiterbildung zur Genehmigung vor. Zusätzliche
+Weiterbildungstage finden ausserhalb der Schulzeit statt.
+4 Den Eltern und Gemeinden wird so früh wie möglich mitgeteilt, wann die
+Schülerinnen und Schüler schulfrei haben.
 
 14
 
-Reglement zum Schulgesetz
-
-Art. 44
+Obligatorische Schule – R
 
 411.0.11
 
-b) Aufhebung einer Klasse
+Art. 37
 
-Die Aufhebung einer Klasse wird beschlossen, wenn am 15. Juni der
-Minimalbestand im Verhältnis zu den bestehenden Klassen nicht erreicht
-wird.
-Art. 45
+Urlaub für eine Schülerin oder einen Schüler (Art. 21 SchG)
+a) Grundsätze
+1 Einer Schülerin oder einem Schüler kann ein Urlaub gewährt werden,
+wenn stichhaltige Gründe vorliegen. Berücksichtigt werden dabei nur
+hinreichend nachgewiesene Gründe, die in Ausnahmefällen Vorrang vor
+der Schulpflicht haben können, namentlich:
+a) ein wichtiges familiäres Ereignis;
+b) eine wichtige religiöse Feier oder das Ausüben einer wichtigen religiösen
+Handlung;
+c) eine wichtige Sportveranstaltung oder künstlerische Veranstaltung, an der
+die Schülerin oder der Schüler aktiv teilnimmt;
+d) an der Orientierungsschule ein Praktikum, eine Prüfung oder eine
+andere Veranstaltung im Zusammenhang mit der Berufswahl, sofern
+dies nicht ausserhalb der Schulzeit stattfinden kann.
+2 Unmittelbar vor oder nach den Schulferien oder einem Feiertag wird
+grundsätzlich kein Urlaub gewährt, ausser aus einem der Gründe nach
+Absatz 1.
+Art. 38
 
-c) Eröffnung einer Klasse
+b) Verfahren
 
-1 Die Eröffnung einer Primarklasse wird beschlossen, wenn am 15. Juni der
+1
 
-Höchstbestand im Verhältnis zu den bestehenden Klassen überschritten
-würde.
-2 Die vorübergehende Eröffnung wird beschlossen, wenn die Grösse des
-Schulzimmers der Zahl der Schüler nicht angepasst ist, dies unabhängig
-von der Schülerzahl.
-3 Wenn keine genügenden Räumlichkeiten zur Verfügung stehen, wird die
-Eröffnung einer Klasse trotz eines zu hohen Bestandes vorübergehend
-verweigert. In diesem Fall kann die Direktion eine pädagogische
-Unterstützung gewähren, deren Umfang sie bestimmt.
-Art. 46
-
-d) Beibehaltung einer Klasse
-
-1 Eine Primarklasse kann beibehalten werden, obwohl ihr Bestand den in
-
-Artikel 43 vorgesehenen unterschreitet:
-a) ...
-b) wenn sie eine ausserordentlich hohe Zahl von Schülern mit besonderen
-Schwierigkeiten aufweist oder von Schülern, die eine Kleinklasse
-besuchen müssten, dazu aber keine Möglichkeit haben;
-c) wenn ihre Aufhebung zu lange und zu kostspielige Schülertransporte
-zur Folge haben würde;
-d) oder wenn durch ihre Aufhebung Klassen mit mehr als drei Stufen
-geschaffen werden müssten.
-2 Diese Bestimmung ist sinngemäss auf die Errichtung von Klassen
-anwendbar.
-3 Artikel 29 Abs. 3 des Schulgesetzes bleibt überdies vorbehalten.
-Art. 46bis Sonderfälle
-1 Wenn besondere Umstände dies rechtfertigen, kann die Direktion, anstatt
-
-eine Kindergarten- oder Primarklasse zu eröffnen, pädagogische
-Unterstützung gewähren.
-2 Ausnahmsweise kann die Direktion auch nach dem 15. Juni die Eröffnung
-einer Klasse beschliessen.
+Das Urlaubsgesuch muss rechtzeitig im Voraus, spätestens, wenn der
+Grund bekannt ist, in schriftlicher Form bei der Schulleitung eingereicht
+werden. Das begründete Gesuch wird gegebenenfalls mit Unterlagen belegt
+und von den Eltern unterzeichnet.
+2 Im Gesuch wird angegeben, wie viele Kinder betroffen sind und in
+welchem Schuljahr sie sich befinden. Sind von einem Gesuch sowohl
+Schülerinnen und Schüler der Primarschule als auch der
+Orientierungsschule betroffen, so ist ein gemeinsamer Entscheid der
+Schulleitungen erforderlich.
+3 Der Entscheid wird den Eltern schriftlich mitgeteilt.
+4 Die Eltern tragen die Verantwortung für die Urlaube, die sie für ihre
+Kinder beantragen, und sorgen dafür, dass die Lernprogramme
+weitergeführt werden. Auf Verlangen der Schule holen die Schülerinnen
+und Schüler den Stoff und die verpassten Prüfungen nach. Überlagert sich
+der Urlaub mit einer ordentlichen Prüfungsperiode, so müssen besondere
+Massnahmen getroffen werden.
+5 Über Urlaube von vier Wochen oder länger entscheidet die Direktion.
 
 15
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
+
+Art. 39
 
 411.0.11
 
-Art. 47
+Unvorhergesehene Abwesenheit
 
-Orientierungsschule
-a) Schülerbestände
-aa) Abteilungen
-1 Eine Klasse der Realabteilung zählt, unter Vorbehalt der Artikel 50 Abs. 2
-und 3 sowie 51, wenigstens 12 und höchstens 23 Schüler.
-2 Eine Klasse der Sekundarabteilung zählt, unter Vorbehalt der Artikel 50
-Abs. 2 und 3 sowie 51, wenigstens 14 und höchstens 27 Schüler.
-3 Eine Klasse der Sekundarabteilung A zählt, unter Vorbehalt der Artikel
-50 Abs. 2 und 3 sowie 51, wenigstens 15 und höchstens 29 Schüler.
-Art. 48
+1
 
-bb) Unterrichtsgruppen, Wahlfächer und Freifächer
+Ist eine Schülerin oder ein Schüler unvorhergesehen abwesend,
+insbesondere bei Krankheit oder Unfall, so benachrichtigen die Eltern
+unverzüglich die Schule und geben den Grund der Abwesenheit bekannt.
+2 Erhält die Schule keine Nachricht von den Eltern, so nimmt sie
+unverzüglich Verbindung mit ihnen oder mit den von ihnen bezeichneten
+Personen auf, um den Grund der Abwesenheit abzuklären. Ergeben ihre
+Nachforschungen kein Ergebnis, so leitet die Schule eine Suche ein,
+gegebenenfalls mit Hilfe der Gemeinden. Sie ist dabei befugt, alle
+zweckdienlichen Massnahmen zu ergreifen, um die Schülerin oder den
+Schüler aufzufinden. Allfällige Kosten, die dabei entstehen, gehen zulasten
+der Eltern.
+3 Eine Absenz wegen Krankheit oder Unfall muss mit einem ärztlichen
+Zeugnis an die Schulleitung belegt werden, wenn sie länger als vier
+aufeinanderfolgende Schultage dauert, Wochenenden und Feiertage nicht
+eingeschlossen, oder wenn sie wiederholt erfolgt.
+4 Wird aus gesundheitlichen Gründen um eine Dispens für ein bestimmtes
+Fach oder eine schulische Aktivität ersucht, so muss ein ärztliches Zeugnis
+vorgelegt werden.
+5 Bei Absenzen aus anderen Gründen können andere schriftliche
+Bescheinigungen verlangt werden.
+6 Auf Verlangen der Schule holen die Schülerinnen und Schüler den Stoff
+und die verpassten Prüfungen nach. Überlagert sich die Abwesenheit mit
+einer ordentlichen Prüfungsperiode, müssen besondere Massnahmen
+getroffen werden.
+Art. 40
+Absenzen auf Veranlassung der Eltern (Art. 32 SchG)
+1 Bleibt eine Schülerin oder ein Schüler auf Veranlassung der Eltern
+ungerechtfertigt der Schule fern oder trifft sie oder er wiederholt verspätet
+zum Unterricht ein oder wurde ein Urlaub gestützt auf unwahren Angaben
+gewährt, so verzeigt die Schulleitung die Eltern beim Oberamt.
+2 Die Direktion setzt die Schulleitung über den Ausgang einer Anzeige
+wegen Verletzung der Schulpflicht in Kenntnis.
+3 Vorbehalten bleibt eine Meldung an die Kinderschutzbehörde gemäss
+Artikel 102.
+Art. 41
 
-1 Eine Unterrichtsgruppe umfasst wenigstens 15 Schüler.
-2 Ein Wahl- oder Freifachkurs umfasst wenigstens 8 Schüler.
-3 Wenn besondere Umstände dies rechtfertigen, kann die Direktion von
+Absenzenkontrolle
 
-diesen Grenzen abweichen.
-Art. 49
-
-b) Aufhebung einer Klasse
-
-Die Aufhebung einer Klasse der Orientierungsschule wird beschlossen,
-wenn bei Beginn des Schuljahres der Minimalbestand nicht erreicht würde.
-Art. 50
-
-c) Teilung einer Klasse
-
-1 Die Teilung einer Klasse der Orientierungsschule wird beschlossen, wenn
-
-bei Beginn des Schuljahres der Höchstbestand überschritten würde.
-Die vorübergehende Teilung wird beschlossen, wenn die Grösse des
-Schulzimmers der Zahl der Schüler nicht angepasst ist, dies unabhängig
-von der Schülerzahl.
-3 Wenn keine genügenden Räumlichkeiten zur Verfügung stehen, wird die
-Teilung einer Klasse trotz eines zu hohen Schülerbestandes vorübergehend
-verweigert. In diesem Fall kann die Direktion eine pädagogische
-Unterstützung gewähren, deren Umfang sie bestimmt.
-2
-
-Art. 51
-
-d) Beibehaltung einer Klasse
-
-1 Eine Klasse kann beibehalten werden, obwohl ihr Bestand den in Artikel
-
-47 vorgesehenen unterschreitet:
-a) wenn sie die einzige ihrer Stufe in der Schule ist oder wenn es sich um
-eine Klasse der letzten Stufe der obligatorischen Schulzeit handelt und
-wenn sie als Klasse der Realabteilung wenigstens 10 und als Klasse der
-Sekundarabteilung und der Sekundarabteilung A wenigstens 12 Schüler
-zählt;
+Die Lehrerinnen und Lehrer kontrollieren die Absenzen der Schülerinnen
+und Schüler und tragen diese entsprechend den Vorgaben der Direktion ein.
 
 16
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
+
+Art. 42
 
 411.0.11
 
-b) wenn in der betreffenden Schule keine Werkklasse vorhanden ist und
-die Klasse der Realabteilung wenigstens 10 Schüler zählt;
-c) wenn sie eine ausserordentlich hohe Zahl von Schülern mit besonderen
-Schwierigkeiten aufweist.
-2 Diese Bestimmung ist sinngemäss auf die Errichtung von Klassen
-anwendbar.
-3 Artikel 29 Abs. 3 des Schulgesetzes bleibt überdies vorbehalten.
-Art. 52
-Klein- und Werkklassen
-Eine Klein- oder eine Werkklasse zählt unter Vorbehalt des
-nachfolgenden Absatzes 4 wenigstens 6 und höchstens 11 Schüler.
-2 Die Aufhebung einer Klein- oder einer Werkklasse wird beschlossen,
-wenn bei Beginn des Schuljahres der Minimalbestand nicht erreicht würde.
-3 Die Teilung einer Klein- oder einer Werkklasse wird beschlossen, wenn
-bei Beginn des Schuljahres der Höchstbestand überschritten würde.
-4 Ein Klein- oder eine Werkklasse kann trotz eines ungenügenden
-Bestandes beibehalten werden, wenn ihre Aufhebung zu lange oder zu
-kostspielige Schülertransporte zur Folge haben würde. Artikel 29 Abs. 3
-des Schulgesetzes bleibt überdies vorbehalten.
+Konfessioneller Religionsunterricht (Art. 23 SchG)
+
 1
 
-Art. 53
+Die Direktion setzt die Anzahl Unterrichtslektionen für den
+Religionsunterricht fest und holt dazu vorab die Stellungnahme der
+anerkannten Kirchen und Religionsgemeinschaften ein.
+2 Auf Gesuch der zuständigen kirchlichen Behörden gibt die Schulleitung
+den Schülerinnen und Schülern, die sich auf wichtige Kultushandlungen
+vorbereiten möchten, im gegenseitigen Einvernehmen bis zu zwei Tage pro
+Ereignis frei.
+3 Die Eltern übergeben ihre schriftliche Erklärung, dass ihr Kind den
+konfessionellen Religionsunterricht nicht besuchen wird, vor Beginn des
+Schuljahres der Schulleitung. Schülerinnen und Schüler, die das
+16. Altersjahr vollendet haben, können diese Erklärung selber abgeben.
+4 Die dispensierten Schülerinnen und Schüler stehen unter der
+Verantwortung und Aufsicht der Schule.
+Art. 43
+Projekte zur Schulentwicklung (Art. 24 SchG)
+1 Als Projekt zur Schulentwicklung gilt ein Projekt, dessen Zielsetzung im
+Einklang steht mit den Zielen der Lehrpläne und das zu deren Erreichung
+beiträgt oder in organisatorischer, pädagogisch-didaktischer oder
+erzieherischer Hinsicht einen Beitrag zur Schulentwicklung leistet. Das
+Projekt kann eine Gruppe von Schülerinnen und Schülern, eine Schule, eine
+Region oder den gesamten Kanton betreffen.
+2 Das Projekt wird der vorgesetzten Person der Projektplanerin oder des
+Projektplaners unterbreitet, und zwar mit Angabe der Ziele, der
+mitwirkenden Personen, der benötigten Mittel, der Dauer, der erwarteten
+Auswirkungen sowie der Modalitäten für die Evaluation und die
+Bekanntgabe des Projekts. Die Umsetzung des Projekts darf erst beginnen,
+wenn die vorgesetzte Person die Genehmigung erteilt hat.
+3 Die Elternräte und/oder die Eltern werden über die durchgeführten
+Projekte informiert.
+4 Berührt das Projekt die Organisation oder den Betrieb des Schulkreises,
+so werden die betreffenden Gemeinden vorab konsultiert.
+Art. 44
 
-Zuständigkeiten
-
-1 Die Direktion entscheidet auf Antrag der örtlichen Schulbehörden über
-
-die Errichtung, die Zusammenlegung, die Teilung, die Aufhebung oder die
-Beibehaltung von Klassen.
-2 Betrifft der zu treffende Entscheid den Kindergarten oder die
-Primarschule, Kleinklassen inbegriffen, nimmt die Direktion mit der
-kantonalen Kommission für Schülerbestände Rücksprache.
-3 Betrifft der zu treffende Entscheid die Orientierungsschule, richten die
-örtlichen Schulbehörden ihren Antrag bis spätestens zum 15. Juni an die
-Direktion.
-4 Die Absätze 2 und 3 von Artikel 29 des Schulgesetzes bleiben
-vorbehalten.
-Art. 54
-
-Kantonale Kommission für Schülerbestände
-a) Befugnisse
-1 Die kantonale Kommission für Schülerbestände ist ein beratendes Organ,
-das der Direktion angeschlossen ist.
-2 Sie begutachtet die Entscheide zur Errichtung, Zusammenlegung, Teilung,
-Aufhebung oder Beibehaltung der Kindergarten- und Primarklassen und
+Klassenbestände (Art. 26 und 27 SchG)
+a) Primarschule
+aa) Klassenbestände der 1H und 2H
+1 Die Schülerinnen und Schüler der 1H und 2H werden in einer einzigen
+Klasse gemeinsam unterrichtet.
+2 Die Anzahl Klassen jedes Schulkreises oder jeder Schule im Sinne von
+Artikel 50 Abs. 3 des Schulgesetzes wird wie folgt bestimmt:
 17
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-arbeitet geeignete Vorschläge aus, um das Wohl der Schüler zu
-gewährleisten, den Lehrern zu helfen und die berechtigten Interessen der
-örtlichen Gemeinwesen zu wahren.
-Art. 55
+12 bis
+23 Schüler/innen :
+1 Klasse
+24 bis
+46 Schüler/innen :
+2 Klassen
+47 bis
+67 Schüler/innen :
+3 Klassen
+68 bis
+88 Schüler/innen :
+4 Klassen
+89 bis 109 Schüler/innen :
+5 Klassen
+110 bis 130 Schüler/innen :
+6 Klassen
+131 bis 151 Schüler/innen :
+7 Klassen
+152 bis 172 Schüler/innen :
+8 Klassen
+173 bis 193 Schüler/innen :
+9 Klassen
+194 bis 214 Schüler/innen :
+10 Klassen
+…
+3 Jede Schülerin und jeder Schüler, die oder der in eine Regelklasse
+integriert ist und verstärkte sonderpädagogische Massnahmen erhält, wird
+im Schulkreis oder in der Schule dreifach gezählt.
+Art. 45
 
-b) Zusammensetzung
+ab) Klassenbestände der 3H bis 8H
 
-1 Die Kommission setzt sich aus einem Präsidenten, einem Vizepräsidenten
+1 Die Anzahl Klassen jedes Schulkreises oder jeder Schule im Sinne von
 
-und vier weiteren Mitgliedern zusammen, die vom Staatsrat ernannt
-werden.
-2 Der Kommission müssen ein Vertreter der Eltern der Schüler, ein
-Vertreter der Lehrer und zwei Vertreter der Gemeinden angehören.
-3 Die Vorsteher der Ämter für den französischsprachigen und den
-deutschsprachigen obligatorischen Unterricht und der Vorsteher des Amtes
-für Personal und Organisation nehmen an den Kommissionssitzungen mit
-beratender Stimme teil.
-4 Der Vorsteher der Direktion kann an diesen Sitzungen mit beratender
-Stimme teilnehmen.
-5 Die Direktion besorgt das Sekretariat der Kommission.
-VIERTES KAPITEL
-Schüler
-I. Rechtsgleichheit zwischen Mädchen und Knaben (Art. 33 Abs. 3 SchG)
-Art. 56
-Mädchen und Knaben erhalten gleichen Unterricht und besuchen
-dieselben obligatorischen Fachkurse, die nach einem einheitlichen
-Programm durchgeführt werden.
-2
-Auf bestimmten Unterrichtsstufen des Handarbeits- und des
-Hauswirtschaftsunterrichts können jedoch unterschiedliche Kurse für die
-Mädchen und für die Knaben durchgeführt werden, wobei die Schüler aber
-die Möglichkeit haben, anstelle des grundsätzlich für sie bestimmten
-Kurses den anderen Kurs zu besuchen.
-3 Überdies wird spätestens von der Orientierungsschule an der Turn- und
-Sportunterricht den Mädchen und den Knaben grundsätzlich getrennt
-erteilt.
-1
+Artikel 50 Abs. 3 des Schulgesetzes wird auf der Grundlage der jeweiligen
+Gesamtzahl der Schülerinnen und Schüler (3H–8H) festgelegt.
+2 Die Anzahl Klassen wird wie folgt bestimmt:
+14 bis
+26 Schüler/innen :
+1 Klasse
+27 bis
+45 Schüler/innen :
+2 Klassen
+46 bis
+65 Schüler/innen :
+3 Klassen
+66 bis
+86 Schüler/innen :
+4 Klassen
+87 bis 107 Schüler/innen :
+5 Klassen
+108 bis 128 Schüler/innen :
+6 Klassen
+129 bis 149 Schüler/innen :
+7 Klassen
+150 bis 170 Schüler/innen :
+8 Klassen
+171 bis 191 Schüler/innen :
+9 Klassen
+192 bis 212 Schüler/innen :
+10 Klassen
+213 bis 233 Schüler/innen :
+11 Klassen
+234 bis 254 Schüler/innen :
+12 Klassen
+255 bis 275 Schüler/innen :
+13 Klassen
 
 18
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-II. Hilfe für Schüler in Schwierigkeiten (Art. 33 Abs. 4 SchG)
-Art. 57
-1 Der Lehrer widmet dem Schüler in Schwierigkeiten besondere
-Aufmerksamkeit. Nötigenfalls ersucht er um die geeigneten
-Hilfsmassnahmen.
-2 Nebst den im Schulgesetz und im vorliegenden Reglement enthaltenen
-Hilfsmassnahmen, wie sie von den schulpsychologischen, logopädischen
-und psychomotorischen Diensten und der Schul- und Berufsberatung
-ausgehen, und den Ausnahmen vom Eintrittsalter in die obligatorische
-Schule umfassen die Hilfsmassnahmen für Schüler in Schwierigkeiten
-insbesondere:
-a) Sprachkurse und Sprachklassen;
-b) Stützkurse;
-c) Förderkurse.
-3 Die Direktion entscheidet nach den Bedürfnissen über die Einrichtung
-und die Gewährung von Hilfsmassnahmen.
-4 Die Direktion kann den Schulinspektoren und den Schuldirektoren die
-Zuständigkeit übertragen, bestimmte Hilfsmassnahmen zu gewähren.
-III. Zulassung der Schüler (Art. 33 Abs. 5 SchG)
-Art. 58
-
-Kindergarten
-
+276 bis 296 Schüler/innen :
+14 Klassen
+297 bis 317 Schüler/innen :
+15 Klassen
+318 bis 338 Schüler/innen :
+16 Klassen
+339 bis 359 Schüler/innen :
+17 Klassen
+360 bis 380 Schüler/innen :
+18 Klassen
+381 bis 401 Schüler/innen :
+19 Klassen
+402 bis 422 Schüler/innen :
+20 Klassen
+423 bis 443 Schüler/innen :
+21 Klassen
+444 bis 464 Schüler/innen :
+22 Klassen
+465 bis 485 Schüler/innen :
+23 Klassen
+486 bis 506 Schüler/innen :
+24 Klassen
+507 bis 527 Schüler/innen :
+25 Klassen
+528 bis 548 Schüler/innen :
+26 Klassen
+549 bis 569 Schüler/innen :
+27 Klassen
+570 bis 590 Schüler/innen :
+28 Klassen
+591 bis 611 Schüler/innen :
+29 Klassen
+612 bis 632 Schüler/innen :
+30 Klassen
+633 bis 653 Schüler/innen :
+31 Klassen
+654 bis 674 Schüler/innen :
+32 Klassen
+675 bis 695 Schüler/innen :
+33 Klassen
+696 bis 716 Schüler/innen :
+34 Klassen
+717 bis 737 Schüler/innen :
+35 Klassen
+738 bis 758 Schüler/innen :
+36 Klassen
+759 bis 779 Schüler/innen :
+37 Klassen
+780 bis 800 Schüler/innen :
+38 Klassen
+801 bis 821 Schüler/innen :
+39 Klassen
+822 bis 842 Schüler/innen :
+40 Klassen
 …
-Art. 59
-Obligatorische Schule
-Die Schulkommission erstellt jährlich die Liste der Kinder, die die
-obligatorische Schule zu beginnen haben, und benachrichtigt die
-betroffenen Eltern.
-2 Die Artikel 2 und 14 dieses Reglements sowie die Artikel 19 Abs. 5 und
-20 Abs. 2 des Schulgesetzes bleiben vorbehalten.
-1
+3 Jede Schülerin und jeder Schüler, die oder der in eine Regelklasse
+integriert ist und verstärkte sonderpädagogische Massnahmen erhält, wird
+im Schulkreis oder in der Schule dreifach gezählt.
 
-Art. 60
-
-Orientierungsschule
-
-1 Die betroffenen Lehrer erstellen jährlich die Liste ihrer Schüler, die ihr
-
-letztes Primarschuljahr durchlaufen, unter Erwähnung ihrer schulischen
-Leistungen; sie stellen diese Liste für das kommende Schuljahr bis zum 1.
-April dem Primarschulinspektor zu.
-2 Der Schulinspektor übermittelt diese Liste umgehend dem Schuldirektor
-der betroffenen Orientierungsschule.
 19
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-3 Der Primarschulinspektor entscheidet über die Beförderung der Schüler
+4 Übertrifft eine Klasse die Grenze von 26 Schülerinnen und Schülern, so
 
-von der Primar- in die Orientierungsschule. Der Schuldirektor entscheidet
-über die Zuteilung der beförderten Schüler zu den Abteilungen der
-Orientierungsschule (Art. 22 Abs. 3 dieses Reglements).
-Art. 61
-Sonderfälle
-Wechselt ein Schüler seinen Wohnsitz oder seinen ständigen
-Aufenthaltsort während der obligatorischen Schulzeit, sind die Eltern
-gehalten, die Gemeinde des neuen Wohnsitzes oder des neuen ständigen
-Aufenthaltes unverzüglich zu benachrichtigen.
-2 Wenn Eltern ihr Kind im schulpflichtigen Alter in eine Privatschule
-schicken oder ihm zu Hause Unterricht erteilen wollen oder wenn Eltern
-aufhören, ihr Kind im schulpflichtigen Alter in eine Privatschule zu
-schicken oder ihm zu Hause Unterricht zu erteilen, sind sie gehalten, die
-Gemeinde des Wohnsitzes oder des ständigen Aufenthaltes ihres Kindes
-unverzüglich zu benachrichtigen.
-3 Die Zulassung während der obligatorischen Schulzeit ist wie folgt
-geregelt:
-a) Über die Zulassung zum Kindergarten und zur Primarschule entscheidet
-der Schulinspektor auf Vorschlag der Schulkommission.
-b) Über die Zulassung zum ersten Orientierungsschuljahr entscheidet der
-Primarschulinspektor und über die Zulassung zu den folgenden
-Orientierungsschuljahren der Schuldirektor.
+müssen sämtliche Möglichkeiten zur Klassenorganisation innerhalb einer
+Schule vom Schulinspektorat geprüft werden. Namentlich kann das
+Schulinspektorat einer Klasse pädagogischen Stützunterricht gewähren.
+5 Eine Förderklasse im Sinne von Artikel 86 Abs. 3 zählt mindestens 6 und
+höchstens 11 Schülerinnen und Schüler.
+Art. 46
+
+ac) Kommission für Schülerbestände in der Primarschule
+
+1 In Anwendung von Artikel 53 Abs. 1 und 2 sowie von Artikel 54 kann
+
+von den Klassenbeständen nach den Artikeln 44 und 45 auf Grundlage von
+Zielsetzungen, die der Staatsrat festlegt, abgewichen werden. In diesem
+Fall holt die Direktion die Stellungnahme der Kommission für
+Schülerbestände ein.
+2 Die Kommission für Schülerbestände ist ein beratendes Organ, dem eine
+Vertreterin oder ein Vertreter der Berufsverbände der Primarlehrpersonen
+jeder Sprachgemeinschaft, eine Vertreterin oder ein Vertreter der
+Gemeinden jeder Sprachregion sowie die Amtsvorsteherinnen und
+Amtsvorstehern der Ämter für obligatorischen Unterricht angehören. Das
+Sekretariat wird von der Direktion sichergestellt.
+3 Die Kommission muss ihre Stellungnahme der Direktion spätestens am
+10. Juni zustellen.
+4 Können die vom Staatsrat festgelegten Ziele nicht vernünftigerweise
+erreicht werden, informiert die Direktion den Staatsrat darüber.
+Art. 47
+
+ad) Verteilung der Primarklassen
+
 1
 
-IV. Beurteilung der Schularbeit (Art. 38 Abs. 2 SchG)
-Art. 62
-Im Kindergarten wird die Schularbeit der Schüler durch qualitative
-Beurteilungen bewertet. In der Primarschule und in der Orientierungsschule
-wird die Schularbeit der Schüler durch qualitative Beurteilungen oder durch
-Noten nach folgendem Massstab bewertet:
-6 = sehr gut
-5 = gut
-4 = genügend
-3 = ungenügend
-2 = schlecht
-1 = sehr schlecht
-2 Die Noten können geteilt werden.
-1
+Die Primarschulleitung organisiert die Klassen gemäss der dem
+Schulkreis oder der Schule zugewiesenen Anzahl Klassen. Sie verteilt
+ebenfalls die Schülerinnen und Schüler auf die Klassen und die Klassen auf
+die Schulräume. Diese Verteilung wird den Gemeinden und dem
+Schulinspektorat zur Genehmigung vorgelegt.
+2 Die Primarschulleitung teilt die Klassen den Lehrerinnen und Lehrern zu.
+Art. 48
 
+b) Orientierungsschule
+ba) Bestände nach Klassentypus
+1
+Eine Progymnasialklasse zählt mindestens 15 und höchstens
+29 Schülerinnen und Schüler.
+2 Eine Sekundarklasse zählt mindestens 14 und höchstens 27 Schülerinnen
+und Schüler.
+3 Eine Realklasse zählt mindestens 11 und höchstens 21 Schülerinnen und
+Schüler.
 20
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-3
+4 Eine Förderklasse im Sinne von Artikel 86 Abs. 3 zählt mindestens 6 und
 
-Im Übrigen erlässt die Direktion Bestimmungen über die
-Beurteilungsmethoden und die Form und Häufigkeit der Mitteilung der
-Bewertung.
-V. Beförderungen und Prüfungen (Art. 39 SchG)
-Art. 62a
+höchstens 11 Schülerinnen und Schüler.
+5 Jede Schülerin und jeder Schüler, die oder der in eine Regelklasse
+integriert ist und verstärkte sonderpädagogische Massnahmen erhält, wird
+im Schulkreis oder in der Schule dreifach gezählt.
+Art. 49
+bb) Wahlfächer und Freifächer an der Orientierungsschule
+1 Ein Wahl- oder Freifachkurs umfasst mindestens 8 Schülerinnen und
+Schüler.
+2 Die Direktion kann von dieser Mindestzahl abweichen, wenn dies durch
+besondere Umstände gerechtfertigt ist.
+Art. 50
 
-Übertritt vom Kindergarten in die Primarschule
+bc) Verteilung der Klassen an der Orientierungsschule
 
-1 Nach zwei Jahren Kindergarten tritt das Kind in die Primarschule ein.
-2 Die Kindergartenlehrperson kann jedoch nach Anhörung mit den Eltern
+1
 
-den Übertritt des Kindes in die Primarschule aufschieben, sollte dieses
-erhebliche Lernschwierigkeiten aufweisen.
-3 Die Kindergartenlehrperson kann mit dem Einverständnis der Eltern
-ebenfalls den Übertritt eines besonders begabten oder befähigten Kindes in
-die Primarschule vorverschieben.
-Art. 63
+Die Schuldirektion organisiert die Klassen gemäss der ihrer Schule
+zugewiesenen Anzahl Klassen. Sie verteilt ebenfalls die Schülerinnen und
+Schüler auf die Klassen und die Klassen auf die Schulräume. Diese
+Verteilung wird den Gemeinden und dem Schulinspektorat zur
+Genehmigung vorgelegt.
+2 Die Schuldirektion teilt die Klassen den Lehrerinnen und Lehrern zu.
+Art. 51
 
-Beförderungen an der Primar- und Orientierungsschule
+Halbklassenunterricht
 
-1 Um von einer Unterrichtsstufe in eine höhere oder von der Primar- in die
+1 Die Direktion kann bei Klassen ab 16 Schülerinnen und Schüler für den
 
-Orientierungsschule befördert zu werden, muss ein Schüler am Ende des
-Schuljahres mindestens die Note 4 im Mittel der Promotionsfächer oder
-Promotionsfächergruppen erreichen. Die Direktion bestimmt die
-Promotionsfächer und die Promotionsfächergruppen. Sie kann überdies
-vorschreiben, dass die Mindestnote 4 im Mittel aller Fächer eine
-Voraussetzung der Beförderung ist.
-2 Ein Schüler kann die gleiche Unterrichtsstufe nur einmal wiederholen.
-3 Die Direktion bestimmt, wie dem Alter des Schülers bei der Beförderung
-Rechnung getragen wird.
-Art. 64
+Unterricht in gestalterischen Fächern und in der Hauswirtschaft
+Stützunterricht gewähren oder die Klasse aufteilen.
+2 Informatik kann ab 24 Schülerinnen und Schülern oder in Realklassen ab
+20 Schülerinnen und Schülern in Halbklassen unterrichtet werden.
+Art. 52
+Aufgaben der Gemeinden
+Die Gemeinden führen die Schülerstatistik, verfolgen die Entwicklung der
+Schülerzahlen und planen in Zusammenarbeit mit der Schulleitung
+entsprechende Klasseneröffnungen und Klassenschliessungen.
+Art. 53
 
-Prüfungen
+Eröffnung und Schliessung von Klassen (Art. 27 SchG)
 
-1 Die Direktion kann vorsehen, dass Prüfungen im Laufe und am Ende der
+1 Die Eröffnung oder Schliessung einer Klasse wird gemäss den Artikeln
 
-obligatorischen Schulzeit stattfinden.
-2 Sie erlässt die nötigen Ausführungsbestimmungen.
-
-VI. Zustand der Schulräumlichkeiten (Art. 40 Abs. 4 SchG)
-Art. 65
-1 Die Kindergarten- und Primarschulinspektoren und
-
-die Direktoren der
-Orientierungsschule prüfen regelmässig, ob der Zustand der
-Schulräumlichkeiten und des Mobiliars den Anforderungen des Artikels 40
-Abs. 4 SchG entspricht.
+44–51 gestützt auf die am 15. Mai festgelegten Schülerzahlen beschlossen.
+2 Wenn besondere Umstände es rechtfertigen, kann die Direktion anstelle
+einer Klasseneröffnung Stützunterricht gewähren oder an der
+Orientierungsschule die Bildung von Unterrichtsgruppen (alle Klassentypen
+zusammengenommen) beschliessen.
 
 21
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-2 Sie zeigen jeden Mangel den örtlichen Schulbehörden an und verlangen
+3 Ausnahmsweise kann die Direktion auch nach dem 15. Mai die Eröffnung
 
-nötigenfalls das Einschreiten der Direktion.
-VII. Disziplinarmassnahmen (Art. 42 SchG)
-Art. 66
+einer Klasse bewilligen, vor allem bei einer starken Zuwanderung.
+Art. 54
 
-Vorgängige erzieherische Massnahmen
+Beibehaltung einer Klasse (Art. 27 SchG)
 
 1
 
-Im Falle eines Disziplinarverstosses trifft der Lehrer gegenüber dem
-Schüler geeignete erzieherische Massnahmen. Insbesondere kann er den
-Schüler zur Ordnung rufen, ihn ermutigen, ihm eine zusätzliche Arbeit
-auferlegen oder ihn ausserhalb der Schulzeit zurückbehalten.
-2 Ausser im Fall, da einzig die Note 1 erteilt wird, kann eine
-Disziplinarmassnahme nur getroffen werden, wenn diese erzieherischen
-Massnahmen keine genügende Wirkung gezeitigt haben oder zeitigen
-würden.
-Art. 67
+Eine Klasse kann beibehalten werden, obwohl ihr Bestand den
+vorgesehenen Klassenbestand unterschreitet:
+a) wenn sie eine besonders hohe Zahl von Schülerinnen und Schülern mit
+besonderem Bildungsbedarf aufweist;
+b) wenn ihre Aufhebung zu lange und zu kostspielige Schülertransporte
+bewirkt;
+c) an der Primarschule: wenn ihre Aufhebung die Bildung von Klassen mit
+mehr als zwei aufeinanderfolgenden Schuljahren zur Folge hätte;
+d) an der Orientierungsschule: wenn sie die einzige ihres Klassentypus ist.
+2 Überdies bleibt Artikel 27 Absatz 3 des Schulgesetzes vorbehalten.
+3. KAPITEL
+Eltern
+Art. 55
 
-Disziplinarmassnahmen
+Information der Eltern (Art. 30 SchG)
 
-1 Die Disziplinarmassnahmen sind die folgenden:
+1
 
-a)
-b)
-c)
-d)
+Die Eltern werden in persönlichen Gesprächen und mit Hilfe des
+Schulzeugnisses regelmässig über die Schullaufbahn ihres Kindes
+informiert. Für den Kontakt zwischen Schule und Eltern können weitere
+Informationsmittel eingesetzt werden.
+2 Die Eltern werden ebenfalls über den allgemeinen Verlauf der schulischen
+Ausbildung
+informiert;
+dies
+erfolgt
+vor
+allem
+an
+Informationsveranstaltungen oder mit schriftlichen Mitteilungen.
+3 Die Eltern sind in den Elternräten vertreten.
+Art. 56
 
-der Verweis;
-die Androhung des vorübergehenden Ausschlusses vom Unterricht;
-der vorübergehende Ausschluss vom Unterricht bis zu zehn Schultagen;
-und überdies während der verlängerten Schulzeit (Art. 34 SchG):
-1. die Androhung des Ausschlusses;
-2. der Ausschluss.
-2 Der Betrug kann auch die Note 1 zur Folge haben.
-3 Der vorübergehende Ausschluss vom Unterricht und der Ausschluss
-können ausser in einem schweren Fall nur verhängt werden, wenn vorher
-eine Androhung des vorübergehenden Ausschlusses vom Unterricht oder
-eine Androhung des Ausschlusses ergangen ist.
-4
-Die Disziplinarmassnahmen können ausnahmsweise miteinander
-verbunden werden.
-Art. 68
-Bestimmung der Massnahme
-Die Art und die Zumessung der Massnahme werden unter Berücksichtigung
-des Verschuldens des Schülers, der Umstände des Falles und der
-Beeinträchtigung des guten Ganges der Schule bestimmt.
+Dolmetschen (Art. 30 SchG)
+
+1 Erweist sich die Verständigung mit fremdsprachigen Eltern, die in der
+
+Regel seit weniger als zwei Jahren im Kanton niedergelassen sind, oder mit
+gehörlosen Eltern als erheblich eingeschränkt, so können die Schulen
+Fachpersonen
+für
+interkulturelles
+Dolmetschen
+oder
+Gebärdensprachdolmetschen beiziehen.
+2 Die Direktion bezeichnet in Zusammenarbeit mit den Gemeinden die
+Partner, die zum Dolmetscherdienst zugelassen werden, und legt mit den
+Gemeinden die Modalitäten des Leistungsvertrags fest.
 
 22
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
-Art. 69
+Art. 57
 
 411.0.11
 
-Disziplinarbehörden
+Zusammenarbeit von Eltern und Schule (Art. 30 SchG)
 
-1 Der Lehrer ist zuständig, um die Note 1 zu erteilen und den Verweis
+1 Die Eltern ermuntern und unterstützen ihr Kind beim Lernen, indem sie
 
-auszusprechen.
-2 Der Schulinspektor und der Schuldirektor sind zuständig, um die andern
+ein günstiges Lernumfeld schaffen und darauf achten, dass die
+ausserschulischen Aktivitäten des Kindes die Schularbeit nicht
+beeinträchtigen.
+2 Sie sorgen dafür, dass ihr Kind zweckmässig und angemessen ausgerüstet
+ist.
+3 Sie vergewissern sich, dass ihr Kind die Schule zu den festgelegten
+Unterrichtszeiten besucht.
+4 Sie erinnern ihr Kind daran, wie wichtig die Einhaltung der Schulregeln
+ist.
+5 Sie sind verantwortlich für die Schäden, die ihr Kind an der Schule
+vorsätzlich oder fahrlässig verursacht.
+6 Sie nehmen an den Informationsveranstaltungen und an den persönlichen
+Gesprächen teil, die an der Schule organisiert werden. Sie halten sich an die
+von der Schule vorgesehenen Zeiten für Besuche oder Kontakte.
+7 Die Schulen können den Eltern und ihren Kindern vorschlagen, eine
+Charta zu unterzeichnen, die alle beteiligten Parteien verpflichtet, sich an
+die vereinbarten Regeln zu halten.
+8 Bei Schwierigkeiten in der Zusammenarbeit können die Schulleitung oder
+die Eltern ein Gespräch verlangen.
+Art. 58
 
-Disziplinarmassnahmen auszusprechen.
-Art. 70
-
-Verfahren
-
-1 Die Disziplinarbehörde ermittelt die Tatsachen und bringt die erheblichen
-
-Beweise bei; sie gibt dem Schüler Gelegenheit zur Stellungnahme und hört
-seine Eltern an.
-2 Der Disziplinarentscheid wird den Eltern mit Angabe der Gründe
-schriftlich mitgeteilt.
-3 Die vorliegende Bestimmung ist nicht anwendbar im Fall, da einzig die
-Note 1 erteilt wird.
-VIII. Beschäftigungen der Schüler ausserhalb der Schule
-Art. 71
-Wenn die Beschäftigungen eines Schülers ausserhalb der Schule seiner
-Arbeit in der Schule schaden, schreitet der Lehrer oder der Schulinspektor
-bei den Eltern ein.
-FÜNFTES KAPITEL
-Lehrer
-I. Aufgabe (Art. 43 SchG)
-Art. 72
-
-Ordentliche Aufgaben
-
-1 Der Lehrer ist beauftragt, die ihm anvertrauten Schüler auszubilden und
-
-zu erziehen, entsprechend Artikel 43 des Schulgesetzes.
-2 Bei der Ausübung seiner Tätigkeit hat er alles zu unternehmen, was zum
-
-guten Gang der Schule erforderlich ist, und er hat aktiv am Leben der
-Schule teilzunehmen.
-3 Die Direktion erstellt das Pflichtenheft der Lehrer.
-Art. 73
-
-Ausserordentliche Aufgaben
-
-1
-
-Der Schulinspektor oder der Schuldirektor kann einem Lehrer eine
-besondere Aufgabe übertragen, die im Zusammenhang mit seinen
+Elternrat (Art. 31 SchG)
+a) Rolle
+1 Der Elternrat ermöglicht den Austausch von Informationen und die
+Diskussion über Vorschläge zwischen Eltern, Schule und Gemeinden. Er
+vertritt die Anliegen der Eltern sowie die Interessen der Schülerinnen und
+Schüler im Allgemeinen. Der Elternrat wird weder über Einzelfälle
+informiert noch befasst er sich mit solchen.
+2 Der Elternrat kann Aufgaben übernehmen, die das Schulleben betreffen.
+Er kann in Absprache mit der Schulleitung verschiedene Aktionen oder
+Aktivitäten organisieren, an denen er teilnimmt.
+Art. 59
+b) Bildung des Elternrats
+1 Die Gemeinden bilden in Zusammenarbeit mit der Schulleitung den
+Elternrat. Das Schulreglement der Gemeinde regelt namentlich die Anzahl
+Mitglieder und die Ernennung der Mitglieder sowie allgemein die
+Organisation und die Arbeitsweise.
 
 23
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-Fähigkeiten und Kenntnissen steht, soweit die Ziele oder der Betrieb der
-Schule dies rechtfertigen.
-2 Die Direktion bestimmt, in welchen Fällen eine besondere Aufgabe
-Anlass für eine Entlastung oder eine Entschädigung gibt.
-3 Die Schulkommission oder der Schulvorstand kann einem Lehrer
-ebenfalls eine besondere Aufgabe übertragen. In diesem Fall entscheidet
-die Kommission oder der Vorstand über die Entlastung oder die
-Entschädigung, welche folglich zu Lasten der Gemeinden geht.
-II. Ausbildung (Art. 45 Abs. 3 SchG)
-Art. 74
-1 Wer sich um eine Lehrstelle bewirbt, muss Inhaber eines Lehrdiploms
+2 Die Mitglieder werden für mindestens drei Jahre ernannt. Die Gemeinden
 
-sein, das eine der Stufe und Art der Schule entsprechende wissenschaftliche
-und pädagogische Ausbildung ausweist und das von einer offiziellen
-Schule des Kantons ausgestellt worden ist.
-2 Verfügt ein Bewerber über eine Ausbildung, die diesen Voraussetzungen
-nicht entspricht, kann er nur angestellt werden, wenn seine Ausbildung
-diesen Voraussetzungen gleichwertig ist. Die Direktion entscheidet über die
-Gleichwertigkeit.
-III. Fortbildungskurse (Art. 50 SchG)
-Art. 75
+können eine Höchstdauer festlegen.
+3 Die Gemeinden können eine Person, die der Arbeitsweise oder dem
+Ansehen des Elternrates oder der Schule schadet, ihres Amtes entheben.
+Dieser Verfügung muss, ausser in schweren Fällen, eine Verwarnung
+vorausgehen.
+Art. 60
 
-Obligatorische Kurse
-a) Zeitpunkt der Kurse
-1 Die Direktion legt von Fall zu Fall fest, ob die obligatorischen Kurse
-während oder ausserhalb der Schulzeit stattfinden.
-2 Sie berücksichtigt dabei den allgemeinen Schulbetrieb, die Anforderungen
-der Organisation von Fortbildungskursen und die Möglichkeiten der
-Lehrer, diese Kurse zu besuchen.
-Art. 76
+c) Versammlungen
 
-b) Kosten
+Der Elternrat versammelt sich mindestens zweimal im Schuljahr. Die
+Versammlungen des Elternrates sind nicht öffentlich.
+Art. 61
 
-1 Die obligatorischen Kurse ziehen für die Lehrer keine Kosten nach sich.
-2 Das Reglement für das Staatspersonal regelt die Kostenübernahme für den
+d) Information der Öffentlichkeit
 
-Besuch von obligatorischen Kursen.
-Art. 77
+1 Die oder der Vorsitzende ist Sprecherin oder Sprecher des Rates. Sie oder
 
-Freiwillige Kurse
-a) Zeitpunkt der Kurse
-1 Die freiwilligen Kurse finden ausserhalb der Schulzeit statt.
+er ist dafür zuständig, die Zugangsgesuche zu den Dokumenten des
+Elternrates gemäss der entsprechenden kantonalen Gesetzgebung zu
+behandeln.
+2 Auf Verlangen der oder des Vorsitzenden können die Mitglieder sowie
+die Person, die das Sekretariat führt, zur Verschwiegenheit über die an den
+Sitzungen behandelten Geschäfte verpflichtet werden.
+4. KAPITEL
+Schülerinnen und Schüler
+1. ABSCHNITT
+Rechte und Pflichten der Schülerinnen und Schüler
+Art. 62
+
+Rechtsgleichheit zwischen Mädchen und Knaben (Art. 33 Abs.
+2 SchG)
+1 Mädchen und Knaben erhalten den gleichen Unterricht und besuchen
+dieselben obligatorischen Lektionen in gemischten Klassen.
+2 Der Turn- und Sportunterricht kann Mädchen und Knaben separat erteilt
+werden.
+Art. 63
+
+Rechte (Art. 33 SchG)
+
+1 Die Schülerinnen und Schüler werden über das allgemeine Klassen- und
+
+Schulleben informiert und darin einbezogen; sie haben die Möglichkeit,
+ihre Meinung zu äussern und Vorschläge zu machen. Die Modalitäten der
+Mitwirkung am Schulleben werden in der Schulordnung festgelegt.
 
 24
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
 2
 
-Wenn besondere Umstände dies rechtfertigen, kann die Direktion
-ausnahmsweise einem Lehrer gestatten, einen freiwilligen Kurs während
-der Schulzeit zu besuchen.
-Art. 78
+Der Elternrat kann eine Delegation von Schülerinnen und Schülern
+empfangen und anhören.
+3 Damit die Schülerin oder der Schüler in den Lernprozess einbezogen
+wird, nimmt sie oder er in der Regel an den Elterngesprächen teil.
+Art. 64
 
-b) Kosten für die Teilnehmer
+Pflichten (Art. 34 SchG)
 
-1 Die Direktion entscheidet über die Beteiligung des Staates an den Kosten
+1 Die Schülerinnen und Schüler besuchen die Schule zu den festgelegten
 
-der freiwilligen Kurse und an den Kosten ihres Besuches.
-2 Die allfällige Kostenbeteiligung des Staates richtet sich nach dem Nutzen
+Zeiten.
+2 Sie arbeiten sorgfältig, aufmerksam und regelmässig und nehmen aktiv
+am Schulleben teil.
+3 Sie tragen zu einem guten Klassenklima bei.
+4 Sie tragen Sorge zum bereitgestellten Material und Mobiliar sowie zu den
+Räumlichkeiten, die ihnen zur Verfügung gestellt werden. Bei Diebstahl,
+Schaden oder Verlust sind sie für ihre persönlichen Effekten
+verantwortlich.
+Art. 65
+Hausaufgaben
+1 Ab der 3H können die Lehrpersonen den Schülerinnen und Schülern
+gemäss den Empfehlungen des Amtes Hausaufgaben erteilen.
+2 Die Schulleitungen achten auf eine einheitliche Praxis innerhalb ihrer
+Schule.
+Art. 66
 
-des Kurses für die Ausführung der gegenwärtigen oder zukünftigen
-Aufgaben des Lehrers im Dienste der Freiburger Schule.
-Art. 79
+Verbote
 
-c) Kursbeiträge
+1 Während der Schulzeit ist namentlich Folgendes verboten:
+
+a) der Besitz, Konsum, Verkauf oder Vertrieb von Alkohol, Zigaretten
+und E-Zigaretten oder anderen Tabakprodukten, Suchtmitteln und
+illegalen Substanzen;
+b) der Besitz, Gebrauch, Verkauf oder Vertrieb von Gegenständen oder
+Substanzen, die an der Schule ungeeignet sind oder die eine Gefahr
+darstellen könnten.
+2 Der Gebrauch von elektronischen Geräten ist während der Schulzeit
+verboten, ausser er wird von der Lehrperson oder der Schule erlaubt. Unter
+elektronischen Geräten versteht man alle Geräte, mit denen man
+telefonieren, Ton oder Bilder empfangen oder wiedergeben oder per
+Internet kommunizieren kann.
+3 Bei einem Verstoss gegen dieses Verbot kann die Schule diese
+Gegenstände und Produkte umgehend einziehen. Der Zugriff auf den Inhalt
+eines Mobiltelefons ist nur mit dem Einverständnis der Eigentümerin oder
+des Eigentümers möglich.
+25
+
+Obligatorische Schule – R
+
+411.0.11
+
+4
+
+Sie werden der Schülerin oder dem Schüler oder den Eltern wieder
+ausgehändigt, und zwar zu einem von der Schulleitung bestimmten
+Zeitpunkt innerhalb einer Frist von spätestens zwei Wochen nach dem
+Einziehen des Gegenstands.
+5
+Vorbehalten bleiben strafrechtliche und kinderschutzrechtliche
+Bestimmungen.
+Art. 67
+
+Erzieherische Massnahmen
+
+1 Bei einem regelwidrigen Verhalten trifft die Lehrperson gegenüber der
+
+Schülerin oder dem Schüler geeignete erzieherische Massnahmen.
+2 Insbesondere kann die Lehrerin oder der Lehrer:
+a) von ihr oder ihm verlangen, den Schaden zu beheben;
+b) ihr oder ihm eine zusätzliche Arbeit zuhause oder in der Schule
+auferlegen;
+c) sie oder ihn vorübergehend aus dem Schulzimmer weisen;
+d) ihr oder ihm eine erzieherische Aufgabe geben, die während oder
+ausserhalb der Schulzeit zu erledigen ist und höchstens zwei Stunden
+dauert.
+3 Die erzieherischen Massnahmen können kumuliert werden.
+4 Bussen oder finanzielle Entschädigungen sind nicht erlaubt.
+5 Die Schülerin oder der Schüler bleibt unter der Verantwortung und
+Aufsicht der Schule.
+6 Muss die Schülerin oder der Schüler ausserhalb der Schulzeit nachsitzen,
+so wird dies ihren oder seinen Eltern im Voraus mitgeteilt.
+Art. 68
+Disziplinarmassnahmen (Art. 39 SchG)
+1 Die Schulleitung ist für folgende Disziplinarmassnahmen zuständig:
+a) Verweis;
+b) erzieherische Aufgabe im Umfang von höchstens 18 Stunden pro
+Verstoss, die während oder ausserhalb der Schulzeit ausgeführt werden
+muss;
+c) Wegweisung oder Ausschluss von einer schulischen Aktivität im Sinne
+von Artikel 33;
+d) teilweiser oder vollständiger Ausschluss vom Unterricht für höchstens
+zwei Wochen pro Schuljahr.
+2 Das Schulinspektorat ist für folgende Disziplinarmassnahmen zuständig:
+
+26
+
+Obligatorische Schule – R
+
+411.0.11
+
+a) teilweiser oder vollständiger Ausschluss vom Unterricht für höchstens
+vier zusätzliche Wochen pro Schuljahr;
+b) endgültiger Ausschluss während der verlängerten Schulzeit.
+3 Die Disziplinarmassnahmen können ausnahmsweise kumuliert werden.
+4 Der Ausschluss vom Unterricht für mehr als zwei Tage und der endgültige
+Schulausschluss können, ausser in einem schweren Fall, nur verhängt
+werden, wenn vorher eine schriftliche Verwarnung an die Eltern ergangen
+ist. Die Verwarnung erfolgt durch die Behörde, die für die Anordnung der
+Disziplinarmassnahme zuständig ist.
+5 Die Schülerin oder der Schüler bleibt unter der Verantwortung und
+Aufsicht der Schule, ausser während der Dauer des Ausschlusses vom
+Unterricht oder von einer schulischen Aktivität, wo sie oder er unter der
+Verantwortung der Eltern steht.
+6 Die Schulbehörde, die eine Disziplinarmassnahme anordnen will, klärt
+den Sachverhalt ab und hört die Schülerin oder den Schüler sowie die
+Eltern an.
+7 Der Entscheid wird den Eltern schriftlich mitgeteilt.
+8 Strafrechtliche und kinderschutzrechtliche Bestimmungen bleiben
+vorbehalten.
+Art. 69
+
+Bestimmung der erzieherischen Massnahme oder der
+Disziplinarmassnahme
+1 Die erzieherische Massnahme oder die Disziplinarmassnahme wird unter
+Berücksichtigung der Umstände des Falles, des Alters und Verhaltens der
+Schülerin oder des Schülers, des Verschuldens und der Beeinträchtigung
+des Schulbetriebs bestimmt.
+2 Eine erzieherische Massnahme oder eine Disziplinarmassnahme kann von
+der Schulbehörde nur dann angeordnet oder an der Schule ausgeführt
+werden, wenn der Verstoss zu einem Zeitpunkt, als die Schülerin oder der
+Schüler unter der Verantwortung der Schule im Sinne von Artikel 32 stand,
+sowie während in der Schulzeit organisierter Schülertransporte und der
+Mittagsmahlzeiten an einer Orientierungsschule begangen wurde.
+3 Die Organisation und die Kosten allfälliger Schülertransporte, die durch
+eine erzieherische Massnahme oder eine Disziplinarmassnahme nötig
+werden, übernehmen die Eltern.
+Art. 70
+Nicht ausgeführte Schularbeit
+Wurde eine schulische Arbeit oder eine Prüfung nicht ordnungsgemäss
+ausgeführt, etwa wegen unbegründeten Fernbleibens oder im Falle eines
+27
+
+Obligatorische Schule – R
+
+411.0.11
+
+Betrugs oder Plagiats, so kann dies die Annullierung der Arbeit oder der
+Prüfung, die tiefste Bewertung oder Benotung oder die Anordnung einer
+erzieherischen Massnahme oder einer Disziplinarmassnahme zur Folge
+haben.
+Art. 71
+Dringende Schutzmassnahme
+1 Unabhängig von einem allfälligen Disziplinarverstoss kann die
+Schulleitung mit sofortiger Wirkung entscheiden, dass eine Schülerin oder
+ein Schüler die Schule nicht mehr besucht, wenn ihr oder sein Wohl, das
+Wohl der anderen Schülerinnen und Schüler und der Schule dies erfordert.
+Das Schulinspektorat wird darüber in Kenntnis gesetzt.
+2 Die Wegweisung, für höchstens zwei Wochen, wird in der Regel mit
+folgenden Massnahmen verbunden:
+a) eine Schularbeit, die zuhause unter der Verantwortung der Eltern oder
+allenfalls in einer anderen Schule ausgeführt werden muss;
+b) und/oder wenn nötig eine erzieherische Begleitung oder psychologische
+Unterstützung mit dem Einverständnis der Eltern.
+3 Die Eltern und die Schülerin oder der Schüler werden möglichst rasch
+angehört.
+4 Die Schulleitung kann die Kindesschutzbehörde zur Zusammenarbeit
+beiziehen.
+2. ABSCHNITT
+Beurteilung der Schularbeit (Art. 37 und 38 SchG)
+Art. 72
+Ziele der Beurteilung
+Die Beurteilung bezweckt:
+a) den Unterricht so zu gestalten, dass alle Schülerinnen und Schüler ihre
+Kenntnisse und Fertigkeiten entwickeln können, damit sie die in den
+Lehrplänen festgelegten Ziele erreichen;
+b) die Schülerin oder den Schüler über den Stand ihres oder seines
+Lernprozesses zu orientieren;
+c) die Eltern und die Schülerin oder den Schüler über die Lernfortschritte
+zu informieren und ihre oder seine Stärken und Schwierigkeiten
+aufzuzeigen;
+d) eine Standortbestimmung im Hinblick auf Promotions- und
+Laufbahnentscheide durchzuführen.
+
+28
+
+Obligatorische Schule – R
+
+Art. 73
+
+411.0.11
+
+Inhalt der Beurteilung
 
 1
 
-Die Direktion entscheidet über die Ausrichtung von Beiträgen für
-freiwillige Kurse.
-2 Eine allfällige Beitragsleistung richtet sich nach dem Nutzen des Kurses
-für die Lehrer der Freiburger Schule.
-IV. Lehrerkonferenzen
+Die Beurteilung beschreibt die Lernfortschritte der Schülerinnen und
+Schüler und erfasst den erreichten Stand ihrer Kenntnisse und Fertigkeiten.
+Sie stützt sich auf die in den Lehrplänen festgelegten Ziele und beruht auf
+klaren Kriterien.
+2 Die Beurteilung beschreibt auch den Entwicklungsstand der in den
+Lehrplänen festgelegten überfachlichen Kompetenzen.
+3 Grundsätzlich werden alle Fachbereiche, die durch Mindestansprüche
+definiert sind, summativ beurteilt.
+Art. 74
+
+Beurteilungsmodalitäten
+
+1 Die Beurteilung der Schülerinnen und Schüler erfolgt in unterschiedlicher
+
+Form, sowohl mündlich wie auch schriftlich.
+2 Je nach Zielsetzung und Zeitpunkt einer Beurteilung erfüllt diese einen
+unterschiedlichen Zweck:
+a) Die in den Unterricht und Lernprozess integrierte formative Beurteilung
+erfasst allfällige Lernschwierigkeiten.
+b) Die summative, kriteriengeleitete Beurteilung erlaubt eine
+Standortbestimmung der Kenntnisse und Fertigkeiten, welche die
+Schülerin oder der Schüler zu einem bestimmten Zeitpunkt erworben
+hat.
+3 Die Beurteilungsmodalitäten können je nach Entwicklungsstand und Alter
+der Schülerin oder des Schülers variieren.
+4 Die Arbeiten der Schülerinnen und Schüler werden bis zum Ende des
+Schuljahres aufbewahrt. Anschliessend werden sie den Schülerinnen und
+Schülern zurückgegeben oder vernichtet.
+Art. 75
+
+Beurteilungskriterien
+
+1
+
+An der Primarschule werden die Kenntnisse und Fertigkeiten der
+Schülerinnen und Schüler durch Beurteilungen, anhand einer mehrstelligen
+Einschätzungsskala oder mit Noten von 6 bis 3 beurteilt. Im Schulzeugnis
+sind halbe Noten zulässig.
+2 An der Orientierungsschule werden die Kenntnisse und Fertigkeiten der
+Schülerinnen und Schüler mit Noten von 6 bis 1 beurteilt. Im Schulzeugnis
+sind halbe Noten zulässig.
+3 Die Note 4 steht für genügende Leistungen.
+4 Die überfachlichen Kompetenzen werden durch Beurteilungen bewertet.
+
+29
+
+Obligatorische Schule – R
+
+411.0.11
+
+5 Die Bedeutung der Beurteilungen und der Noten wird in den Richtlinien
+
+der Direktion zum Schulzeugnis erläutert.
+Art. 76
+
+Referenztests (Art. 37 Abs. 2 SchG)
+
+1
+
+Während der obligatorischen Schulzeit werden Referenztests
+durchgeführt, die von allen oder einem Teil der Schülerinnen und Schüler
+gleichzeitig abgelegt werden. Es können kantonale, interkantonale oder
+internationale Referenztests durchgeführt werden.
+2 Die Direktion legt die Ziele der Referenztests sowie die Einzelheiten für
+die Durchführung, die Korrektur, die Bekanntgabe und die Anrechnung der
+Resultate des Referenztests in der Beurteilung der Schülerin oder des
+Schülers fest.
+3 Bei einer Schülerin oder einem Schüler mit besonderem Bildungsbedarf
+entscheidet das Schulinspektorat, ob sie oder er die Referenztests ablegen
+muss. Vor dem Entscheid werden die beteiligten Fachpersonen angehört.
+Art. 77
+
+Besondere Fälle
+
+1
+
+Die Kenntnisse und Fertigkeiten der Schülerin oder des Schülers mit
+besonderem Bildungsbedarf können nach Modalitäten beurteilt werden, die
+ihrer oder seiner Situation angepasst sind.
+2 Im Schulzeugnis werden die Fächer, die in angepasster Form beurteilt
+worden sind, sowie die Fächer, von denen die Schülerin oder der Schüler
+dispensiert war, angegeben.
+3 Bei individuellen Lernzielen wird dem Schulzeugnis ein Lernbericht
+beigelegt. Dieser Lernbericht beinhaltet eine allgemeine Beurteilung der
+Lernfortschritte der Schülerin oder des Schülers und des
+Entwicklungsstands der überfachlichen Kompetenzen.
+Art. 78
+
+Bekanntgabe der Beurteilung
+a) Gespräch mit den Eltern
+1 Das Gespräch ist die bevorzugte Mitteilungsform, um die Eltern über die
+Lernfortschritte ihres Kindes zu informieren. Es findet mindestens einmal
+jährlich statt. Die Lehrpersonen und die Eltern können jederzeit um weitere
+Gespräche ersuchen.
+2 Die Lehrpersonen und die Eltern tragen dazu bei, dass die Gespräche
+konstruktiv ablaufen, wobei die Lehrpersonen Beispiele für das Gelernte
+und ihre Beobachtungen und die Eltern ihrerseits alle nützlichen
+Informationen einbringen.
+
+30
+
+Obligatorische Schule – R
+
+Art. 79
+
+411.0.11
+
+b) Schulzeugnis
+
+1 Das Schulzeugnis bescheinigt jeder Schülerin und jedem Schüler, dass sie
+
+oder er die obligatorische Schule besucht hat.
+2 Es ist das offizielle Dokument zur Mitteilung der schulischen Ergebnisse
+der Schülerin oder des Schülers.
+3 Die Direktion bestimmt den Inhalt des Schulzeugnisses und erlässt
+Richtlinien zur Beurteilung.
+4 Das Schulzeugnis wird den Eltern zweimal im Jahr zugestellt, jeweils am
+Ende des Semesters. Die Eltern bezeugen mit ihrer Unterschrift, dass sie
+die darin eingetragenen Ergebnisse zur Kenntnis genommen haben.
+5 Nur die Lehrpersonen und die Schulleitungen dürfen im Schulzeugnis
+Anmerkungen anbringen oder Änderungen vornehmen. Die Schülerin oder
+der Schüler oder jede andere Person, die das Schulzeugnis beschädigt,
+verliert oder persönliche Einträge oder Änderungen vornimmt, muss dieses
+auf eigene Kosten ersetzen.
+6 Das Schulzeugnis wird an der Schule aufbewahrt und am Ende der
+obligatorischen Schulzeit der Schülerin oder dem Schüler ausgehändigt.
 Art. 80
-1 Der Schulinspektor und der Schuldirektor versammeln die Lehrer ihres
 
-Kreises oder ihrer Schule, alle gemeinsam oder in bestimmten Gruppen.
-Ein Drittel der Lehrer des Kreises oder der Orientierungsschule kann
-ebenfalls die Einberufung einer Lehrerkonferenz verlangen.
-3 Bei diesen Konferenzen werden die Lehrer über die wichtigen
-Schulangelegenheiten, welche ihren Kreis oder ihre Schule betreffen,
-informiert und befragt. Sie können Vorschläge unterbreiten.
-4 Die Lehrerkonferenzen finden ausserhalb der Schulzeit statt, es sei denn,
-es liege eine besondere Bewilligung der Direktion vor.
-2
+Übertritt von der Primar- zur Orientierungsschule (Art. 9 Abs. 2
+SchG)
+1
+In einem Übertrittsverfahren von der Primarschule in die
+Orientierungsschule wird der Klassentypus bestimmt, in dem die
+pädagogische Betreuung den Kenntnissen und Fähigkeiten der Schülerin
+oder des Schülers am besten entspricht.
+2 Die Indikatoren, auf deren Grundlage ein Erstzuweisungsentscheid
+getroffen wird, sind die Empfehlungen der Primarlehrperson der 8H, die
+Noten des ersten Semesters der 8H, die Empfehlungen der Eltern und der
+Schülerin oder des Schülers sowie die Ergebnisse der Zuweisungsprüfung.
+3 Stimmen die drei ersten Indikatoren überein, bestätigt die Schuldirektion
+die Aufnahme der Schülerin oder des Schülers in den entsprechenden
+Klassentypus. Stimmen sie nicht überein, entscheidet die Schuldirektion
+unter Berücksichtigung der vier Indikatoren über die Zuweisung der
+Schülerin oder des Schülers.
+4 Ziel des Verfahrens ist eine Erstzuweisung. Die Durchlässigkeit zwischen
+den Klassentypen erlaubt es, die Zuweisung laufend anzupassen.
+5 Die Direktion legt das Übertrittsverfahren fest.
+6 Über die Erstzuweisung von Schülerinnen und Schülern aus anderen
+Kantonen, aus dem Ausland oder aus dem privaten Unterricht entscheidet
+die Schuldirektion.
+31
 
-SECHSTES KAPITEL
-Örtliche Organisation der Orientierungsschule
-I. Schuldirektor (Art. 78 und 79 SchG)
+Obligatorische Schule – R
+
 Art. 81
 
-Lehrtätigkeit (Art. 78 Abs. 3 SchG)
+411.0.11
 
-1 Die Direktion setzt je nach der Grösse der Schule die Zeit fest, welche die
+Wechsel des Klassentypus (Art. 9 Abs. 3 SchG)
 
-Schuldirektoren der Lehrtätigkeit zu widmen haben.
-2 Diese Zeit beträgt wenigstens fünf Lektionen in der Woche.
+1 Ein Wechsel des Klassentypus ist möglich, sofern die schulische Arbeit
 
-25
-
-Reglement zum Schulgesetz
-
+sowie die Kenntnisse und Fertigkeiten der Schülerin oder des Schülers
+einen solchen rechtfertigen.
+2 Ein Wechsel erfolgt in der Regel jeweils am Ende eines Semesters. In der
+9H ist ein solcher Wechsel während des ganzen Schuljahres jederzeit
+möglich, falls sich der Erstzuweisungsentscheid als nicht zutreffend
+erweist.
+3 Der Wechsel in einen anspruchsvolleren Klassentypus wird durch
+pädagogische Stützmassnahmen gefördert, die von der Schule zusätzlich zu
+den wöchentlichen Unterrichtslektionen für eine befristete Zeit organisiert
+werden.
+4 Vor dem Entscheid über einen Wechsel des Klassentypus hört die
+Schuldirektion die Schülerin oder den Schüler und die Eltern an; sie holt
+auch die Stellungnahme der betroffenen Lehrpersonen ein.
+5 Die Direktion legt die Bedingungen für einen Wechsel des Klassentypus
+fest.
 Art. 82
 
-411.0.11
+Wahl des weiteren Bildungswegs (Art. 9 Abs. 3 SchG)
 
-Mitarbeiter (Art. 79 SchG)
-
-Die Direktion setzt je nach der Grösse der Schule die Arbeitszeit der
-Mitarbeiter fest, die die Schuldirektoren beiziehen können.
-II. Schuldirektorenkonferenzen (Art. 80 SchG)
+Die Wahl des weiteren Bildungswegs der Schülerinnen und Schüler wird
+unterstützt:
+a) durch eine regelmässige Absprache unter der Schuldirektion, den
+Lehrpersonen, den Eltern und der Schülerin oder dem Schüler; andere
+beteiligte Fachpersonen können beigezogen werden;
+b) durch die Information der Schülerinnen und Schüler und ihrer Eltern
+über die Bedingungen für einen Wechsel des Klassentypus sowie über
+die Ausbildungsmöglichkeiten, die Zulassungsbedingungen und die
+Berufsaussichten, die sich dadurch eröffnen.
+3. ABSCHNITT
+Unterstützungsmassnahmen(Art. 35 SchG)
 Art. 83
 
-Kantonalkonferenz
+Verfahren zur Gewährung von niederschwelligen Massnahmen
 
-1 Die kantonale Schuldirektorenkonferenz versammelt sich jedesmal, wenn
+1 Die Lehrpersonen schenken Schülerinnen und Schülern mit besonderem
 
-es ihr Präsident für nötig erachtet. Sie ist überdies auf Ersuchen von fünf
-Mitgliedern einzuberufen. Die Direktion kann sie auch einberufen.
-2 Der Inspektor der Orientierungsschulen und der Vertreter der Direktion
-können an den Sitzungen mit beratender Stimme teilnehmen.
-Art. 84
+Bildungsbedarf spezielle Aufmerksamkeit. Sie passen ihre pädagogischen
+Methoden so an, dass der Unterricht allen Schülerinnen und Schülern
+zugänglich ist.
+2 Bei Bedarf beantragt die Lehrperson in Zusammenarbeit mit den Eltern
+geeignete Unterstützungsmassnahmen.
+32
 
-Regionalkonferenzen
-
-1 Die Schuldirektoren jeder Sprachregion bilden eine Regionalkonferenz.
-2
-
-Jede Regionalkonferenz dient der gegenseitigen Information der
-Schuldirektoren der Region und der Koordination ihrer Tätigkeiten.
-3 Jede Regionalkonferenz wird in den wichtigen Angelegenheiten, die die
-Region betreffen, von der Direktion befragt, die ihr ausserdem besondere
-Arbeiten übertragen kann.
-4 Die Regionalkonferenzen organisieren sich selber; die Direktion kann sie
-einberufen.
-5 Der Inspektor der Orientierungsschulen und der Vertreter der Direktion
-können an den Sitzungen mit beratender Stimme teilnehmen.
-SIEBTES KAPITEL
-Finanzierung der Schule
-I. Kindergarten und Primarschule (Art. 87 bis 91 und Art. 100 SchG)
-Art. 85
-
-Kosten der Lehrerbesoldung (Art. 88 Abs. 1 Bst. a SchG)
-
-1 Die Kosten der Lehrerbesoldungen bestehen aus:
-
-a)
-b)
-c)
-d)
-e)
-
-den Grundgehältern;
-den Gehaltserhöhungen;
-den Dienstaltersgeschenken;
-den Treueprämien;
-den Sozialzulagen.
-26
-
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-2 Von den Besoldungskosten werden abgezogen:
+3 Wird keine andere Behörde als zuständig bezeichnet, so entscheidet die
 
-a) die
-Erwerbsausfallentschädigungen
-für
-Wehroder
-Zivilschutzpflichtige;
-b) die Beträge, die der nach Artikel 32a des Gesetzes über das
-Dienstverhältnis des Staatspersonals vorgenommenen Gehaltskürzung
-entsprechen.
+Schulleitung über die Gewährung und den Umfang der niederschwelligen
+Unterstützungsmassnahmen. Dabei stützt sie sich auf die Stellungnahme
+der für die Schülerin oder den Schüler zuständigen Fachpersonen. Die
+Eltern werden in das Verfahren miteinbezogen.
+4
+Die Direktion bestimmt die Verteilung des Angebots an
+niederschwelligen Unterstützungsmassnahmen. Das Schulinspektorat sorgt
+für die Einhaltung dieser Vorschriften.
+Art. 84
+Umsetzung, Kontrolle und Evaluation der Massnahmen
+1 In Zusammenarbeit mit den beteiligten Fachpersonen sorgt die
+Schulleitung für die Umsetzung, die Kontrolle und die regelmässige
+Evaluation der gewährten Massnahmen, wobei sie deren Zweckmässigkeit
+und deren Übereinstimmung mit den Bedürfnissen der Schülerinnen und
+Schüler überprüft.
+2 Dies erfordert eine enge Zusammenarbeit zwischen den Lehrpersonen und
+den Fachpersonen, welche die Unterstützungsmassnahmen erbringen.
+Namentlich bestimmen Letztere in Absprache mit den Lehrpersonen die
+pädagogischen und erzieherischen Ziele der gewährten Massnahme.
+Art. 85
+
+Schülerinnen und Schüler mit Lern- und
+Entwicklungsschwierigkeiten
+a) Pädagogischer Stützunterricht
+1 Pädagogischer Stützunterricht kann für eine befristete Dauer einzeln oder
+einer kleinen Gruppe von Schülerinnen und Schülern erteilt werden, wenn
+eine Schülerin, ein Schüler oder mehrere Schülerinnen oder Schüler
+aufgrund eines Lernrückstands Mühe bekunden, die Grundansprüche des
+Lehrplans zu erreichen.
+2 An der Orientierungsschule kann der pädagogische Stützunterricht
+zusätzlich zu den wöchentlichen Unterrichtslektionen erteilt werden.
 Art. 86
+b) Niederschwellige sonderpädagogische Massnahme
+1
+Der Schülerin oder dem Schüler können niederschwellige
+sonderpädagogische Massnahmen gewährt werden, wenn ihre oder seine
+Schwierigkeiten auf besondere, von einer Fachperson, die von der
+Direktion
+anerkannt
+ist,
+bescheinigte
+Lernoder
+Entwicklungsauffälligkeiten zurückzuführen sind und/oder sie oder er die
+Grundansprüche der Lehrpläne nicht oder nur teilweise erreicht.
+2 Der Schülerin oder dem Schüler können individuelle Lernziele
+vorgegeben werden. Diese werden von den in den Lehrplänen festgelegten
+Zielen abgeleitet. Sie berücksichtigen die Bedürfnisse und Fähigkeiten der
+33
 
-Lasten bezüglich der Lehrerbesoldung (Art. 88 Abs. 1 Bst. a
+Obligatorische Schule – R
+
+411.0.11
+
+Schülerin oder des Schülers. Die Beurteilung der Schulleistungen bezieht
+sich auf die im individuellen Programm festgelegten Lernziele.
+3 Die niederschwelligen sonderpädagogischen Massnahmen können
+individuell, in kleinen Gruppen oder in einer Förderklasse gewährt werden.
+Im letztgenannten Fall ist die Zustimmung des Schulinspektorats
+erforderlich. Die Schülerinnen und Schüler sind so oft als möglich in den
+Unterricht und die Aktivitäten der Regelklassen einzubeziehen.
+4 Die Kosten und die Organisation der Schülertransporte, die durch das
+Zusammenziehen von Schülerinnen und Schülern entstehen, übernehmen
+die Gemeinden des Schulkreises, in dem die Schülerinnen und Schüler
+ihren Wohnsitz oder ständigen Aufenthalt haben.
+Art. 87
+
+c) Verstärkte sonderpädagogische Massnahme
+
+1 Ist die Schülerin oder der Schüler aufgrund einer Behinderung in ihren
+
+oder seinen Entwicklungsmöglichkeiten derart eingeschränkt, dass eine
+Teilnahme am Unterricht der Regelschule nicht möglich ist, so kann ihr
+oder ihm eine verstärkte sonderpädagogische Massnahme gewährt werden.
+2 Das Verfahren zur Gewährung der Massnahme wird in der Gesetzgebung
+über die Sonderpädagogik geregelt.
+Art. 88
+
+d) Verlängerung des Zyklus
+
+1 An der Primarschule kann der Zyklus verlängert werden, wenn dadurch
+
+mit grosser Wahrscheinlichkeit zum Wohle der Schülerin oder des Schülers
+die Lern- und Entwicklungsschwierigkeiten überwunden werden können.
+2 An der Orientierungsschule wechselt die Schülerin oder der Schüler mit
+Schwierigkeiten gemäss Artikel 81 den Klassentypus. Ausnahmsweise
+kann ihr oder ihm gestattet werden, den Zyklus im gleichen Klassentypus
+zu verlängern.
+3 Die Verlängerung des Zyklus kann während der obligatorischen Schulzeit
+in der Regel nur einmal verfügt werden.
+Art. 89
+
+Schülerinnen und Schüler mit einer Behinderung oder
+Funktionsstörung
+Nachteilsausgleich
+1 Einer Schülerin oder einem Schüler mit einer Behinderung oder einer von
+einer Fachperson, die von der Direktion anerkannt ist, diagnostizierten
+Funktionsstörung können Massnahmen zum Nachteilsausgleich gewährt
+werden. Es können besondere Anpassungen im Unterricht und/oder
+besondere Prüfungsmodalitäten vorgesehen werden, sofern die Schülerin
+oder der Schüler die Lernziele des Lehrplans erfüllt.
+
+34
+
+Obligatorische Schule – R
+
+411.0.11
+
+2
+
+Die Direktion erlässt Richtlinien über die Massnahmen zum
+Nachteilsausgleich.
+3 Diese Massnahmen zum Nachteilsausgleich müssen dem Grundsatz der
+Verhältnismässigkeit entsprechen.
+Art. 90
+
+Hochbegabte Schülerinnen und Schüler
+a) Individuelles Lernprogramm
+1 Einer Schülerin oder einem Schüler, die oder der von einer von der
+Direktion anerkannten Fachperson als hochbegabt eingestuft wird, kann ein
+individuelles Lernprogramm mit differenzierten Lernzielen angeboten
+werden.
+2 Die individuellen Lernziele nach Vorgabe der im Lehrplan festgelegten
+Ziele tragen den Bedürfnissen und Fähigkeiten der Schülerin oder des
+Schülers Rechnung. Die Beurteilung der Schulleistungen bezieht sich auf
+die im individuellen Programm festgelegten Lernziele.
+3 Mit Zustimmung des Schulinspektorats können die Schulleitungen
+hochbegabte Schülerinnen und Schüler an einem gemeinsamen
+Unterrichtsort zusammenziehen, jedoch höchstens an einem Halbtag pro
+Woche. Wer sich für dieses Angebot anmeldet, ist verpflichtet, dieses
+während des ganzen Schuljahrs zu besuchen. Nur aus zwingenden Gründen
+ist es einer Schülerin oder einem Schüler gestattet, die Teilnahme
+abzubrechen.
+4 Die Kosten und die Organisation der Schülertransporte, die durch das
+Zusammenziehen von Schülerinnen und Schüler entstehen, übernehmen die
+Eltern.
+Art. 91
+
+b) Besondere Unterrichtsprogramme
+
+1 Auf Gesuch der Eltern kann einer Schülerin oder einem Schüler, die oder
+
+der von einer von der Direktion anerkannten Fachperson als hochbegabt
+eingestuft wird, erlaubt werden, an einem von der Direktion anerkannten
+besonderen Unterrichtsprogramm teilzunehmen, jedoch höchstens an einem
+Halbtag pro Woche.
+2 Diese Massnahme darf die schulische Ausbildung der Schülerin oder des
+Schülers, die weiterhin vorrangig bleibt, nicht gefährden und das gute
+Funktionieren der Schule nicht beeinträchtigen.
+3 Die Eltern sind für die Teilnahme am besonderen Unterrichtsprogramm
+verantwortlich und tragen die dadurch entstehenden Kosten.
+4 Die Eltern verpflichten sich, dass ihr Kind die von der Schulleitung
+festgelegten Regeln einhält, und melden ihr jegliche Umstände, die zu
+Schwierigkeiten führen könnten.
+35
+
+Obligatorische Schule – R
+
+411.0.11
+
+5
+
+Falls die Schülerin oder der Schüler ungenügende Schulleistungen
+erbringt oder ein unbefriedigendes Verhalten zeigt, informiert die
+Schulleitung die Eltern. Hat diese Ermahnung keine Wirkung, so kann die
+Schulleitung die Massnahme, nach Anhörung der betroffenen Personen,
+vorübergehend oder endgültig aufheben.
+6 Die Schülerin oder der Schüler nimmt soweit als möglich an den
+schulischen Aktivitäten nach Artikel 33 teil.
+Art. 92
+
+c) Verkürzung eines Zyklus
+
+1 Der Schülerin oder dem Schüler, die oder der die Ziele des Lehrplans
+
+deutlich übertrifft und über die nötige Reife verfügt, kann erlaubt werden,
+während oder am Ende des Schuljahres den Zyklus zu verkürzen, wenn
+anzunehmen ist, dass sie oder er in der höheren Klasse keine grösseren
+Schwierigkeiten haben wird.
+2 Diese Massnahme kann in der Regel während der obligatorischen
+Schulzeit nur einmal bewilligt werden.
+Art. 93
+
+Zum Förderprogramm «Sport-Kunst-Ausbildung» zugelassene
+Schülerinnen und Schüler
+Stundenplananpassungen und -erleichterungen
+1 Der Schülerin oder dem Schüler, die oder der gemäss der
+Sportgesetzgebung ins Förderprogramm «Sport-Kunst-Ausbildung»
+aufgenommenen wird, kann eine Anpassung des wöchentlichen
+Stundenplans oder eine Dispensation gewährt werden.
+2 Nach den Vorgaben des Förderprogramms «Sport-Kunst-Ausbildung»
+kann die Schülerin oder der Schüler vollständig oder teilweise von
+bestimmten Fächern, für eine befristete Dauer oder ein Schuljahr,
+dispensiert werden. Ebenso können ihr oder ihm Sonderurlaube für die
+Vorbereitung von wichtigen sportlichen oder kulturellen Anlässen und die
+Teilnahme daran bewilligt werden.
+3 Diese Massnahmen dürfen die schulische Ausbildung der Schülerin oder
+des Schülers, die weiterhin vorrangig bleibt, nicht gefährden und das gute
+Funktionieren der Schule nicht beeinträchtigen.
+4 Die Eltern verpflichten sich, dass ihr Kind die von der Schulleitung
+festgelegten Regeln einhält, und melden ihr alle Umstände, die zu
+Schwierigkeiten führen könnten.
+5 Falls die Schülerin oder der Schüler ungenügende Schulleistungen
+erbringt oder ein unbefriedigendes Verhalten zeigt, informiert die
+Schulleitung die Eltern. Hat diese Ermahnung keinerlei Wirkung, so kann
+die Schulleitung, nach Anhörung der betroffenen Personen, die
+Massnahmen vorübergehend oder endgültig aufheben.
+36
+
+Obligatorische Schule – R
+
+411.0.11
+
+6
+
+Die Schülerin oder der Schüler nimmt soweit als möglich an den
+schulischen Aktivitäten nach Artikel 33 teil.
+Art. 94
+
+Neu zugezogene fremdsprachige Schülerinnen und Schüler
+a) Sprachkurse
+1 Einer fremdsprachigen Schülerin oder einem fremdsprachigen Schüler,
+die oder der neu zugezogen ist, kann der Besuch eines Sprachkurses, der
+eine möglichst rasche Aneignung der notwendigen sprachlichen und
+kulturellen Grundlagen für eine schulische und soziale Integration
+ermöglichen soll, bewilligt werden.
+2 Die Sprachkurse, die in der Regel auf zwei Schuljahre beschränkt sind,
+werden einzeln oder in kleinen Gruppen erteilt.
+3 Die Kosten und die Organisation der Schülertransporte, die durch das
+Zusammenziehen von Schülerinnen und Schülern entstehen, übernehmen
+die Gemeinden des Schulkreises, in dem die Schülerinnen und Schüler
+ihren Wohnsitz oder ständigen Aufenthalt haben.
+Art. 95
+b) Kurse in heimatlicher Sprache und Kultur
+1 Die Kurse in heimatlicher Sprache und Kultur ermöglichen es den
+fremdsprachigen Schülerinnen und Schülern, ihre Kenntnisse und
+Fertigkeiten in ihrer Muttersprache und ihrer Herkunftskultur zu bewahren
+und zu vertiefen.
+2
+Diese Kurse werden von den Landesvertretungen oder den
+Migrationsgemeinschaften, die dafür die Verantwortung tragen, organisiert,
+finanziert und erteilt.
+3 Die Kurse sind freiwillig und finden ausserhalb der ordentlichen Schulzeit
+statt. Die Lehrpersonen, welche die Kurse in heimatlicher Sprache und
+Kultur erteilen, informieren die Schulleitung über die teilnehmenden
+Schülerinnen und Schüler.
+4 Die Gemeinden stellen die notwendigen Räume unentgeltlich zur
+Verfügung. Die Kosten und die Organisation allfälliger Transporte
+übernehmen die Eltern.
+Art. 96
+
+Schülerinnen und Schüler mit Verhaltensauffälligkeiten
+a) Mobile Einheit
+1 Die Mobile Einheit unterstützt die Schulen bei der Prävention und der
+Bewältigung von Krisensituationen, die durch das schwierige Verhalten
+einzelner Schülerinnen und Schüler entstehen. Sie wird auf Begehren der
+Schulleitung tätig und koordiniert ihre Einsätze mit ihr sowie falls
+notwendig mit anderen sozialpädagogischen und -medizinischen
+Fachstellen.
+37
+
+Obligatorische Schule – R
+
+411.0.11
+
+2 Der Mobilen Einheit gehören auf Verhaltensauffälligkeiten spezialisierte
+
+Fachpersonen an, die von der Direktion angestellt werden und der
+Gesetzgebung über das Staatspersonal unterstehen. Die Mobile Einheit ist
+den Ämtern für obligatorischen Unterricht unterstellt, die ihre Organisation
+und Aufgaben festlegen.
+Art. 97
+
+b) Relaisklasse
+
+1 Eine Schülerin oder ein Schüler mit schweren Verhaltensauffälligkeiten,
+
+die oder der trotz Einsatz der der Schule zur Verfügung stehenden
+Ressourcen den Unterricht und das Klassen- oder Schulklima erheblich
+beeinträchtigt oder eine Gefahr für sich selber oder für Dritte darstellt, kann
+in einer Relaisklasse unterrichtet werden. Die teilweise oder vollzeitliche
+Beschulung in einer Relaisklasse wird vom Schulinspektorat auf Antrag der
+Schulleitung beschlossen.
+2 Die Relaisklasse ist eine Tagesstruktur, deren Zweck darin besteht, die
+Schülerin oder den Schüler dazu zu bringen, ihre oder seine Einstellungen
+und ihr oder sein Verhalten zu reflektieren und zu ändern, damit eine
+Reintegration in die Regelklasse gelingt oder sie oder er im letzten
+obligatorischen Schuljahr eine berufsvorbereitende Ausbildung anstreben
+kann. Die Beschulung in einer Relaisklasse ist auf vier Monate beschränkt
+und kann pro Schuljahr einmal verlängert werden.
+3 Das individuelle Programm stützt sich auf einen pädagogischen und
+erzieherischen Ansatz, der es der Schülerin oder dem Schüler erlaubt, die
+grundlegenden Lernziele der Lehrpläne weiterzuverfolgen und gleichzeitig
+eine Selbstreflexion vorzunehmen. Berufsvorbereitende, dem Alter der
+Schülerin oder des Schülers angepasste praktische Unterrichtsinhalte
+ergänzen das Programm der Relaisklasse.
+4 Die Beurteilung der Schulleistungen bezieht sich auf die im individuellen
+Lernprogramm festgelegten Lernziele.
+5 Die Kosten und die Organisation der Schülertransporte übernehmen die
+Gemeinden des Schulkreises, in dem die Schülerin oder der Schüler ihren
+oder seinen Wohnsitz oder ständigen Aufenthaltsort hat. Die
+Verpflegungskosten tragen die Eltern.
+6 Die Relaisklassen werden von sozialpädagogischen Fachpersonen geführt,
+die von der Direktion angestellt werden und der Gesetzgebung über das
+Staatspersonal unterstehen. Die Relaisklassen sind Bestandteil der
+obligatorischen Schule und unterstehen den Ämtern für obligatorischen
+Unterricht, die ihre Organisation und Aufgaben festlegen.
+
+38
+
+Obligatorische Schule – R
+
+411.0.11
+
+Art. 98
+
+Schülerinnen und Schüler mit ungenügenden Schulleistungen
+und ohne Anschlusslösung
+a) Berufsvorbereitendes Programm
+1 Der Schülerin oder dem Schüler mit ungenügenden Schulleistungen und
+ohne Anschlusslösung im letzten obligatorischen Schuljahr kann ein
+individuelles Programm angeboten werden, das ihr oder ihm ermöglicht,
+nützliche Ziele für eine berufliche Grundausbildung zu erreichen.
+2 Die individuellen Lernziele nach Vorgabe der im Lehrplan festgelegten
+Ziele tragen den Bedürfnissen und Fähigkeiten der Schülerin oder des
+Schülers Rechnung. Die Beurteilung der Schulleistungen bezieht sich auf
+die im individuellen Programm festgelegten Lernziele.
+3 Mit Zustimmung des Schulinspektorats können die Schulleitungen
+Schülerinnen und Schüler mit ungenügenden Schulleistungen und ohne
+Anschlusslösung, während höchstens eines Halbtags pro Woche
+zusammenziehen.
+4 Die Kosten und die Organisation der Schülertransporte, die durch das
+Zusammenziehen von Schülerinnen und Schülern entstehen, übernehmen
+die Gemeinden des Schulkreises, in dem die Schülerinnen und Schüler
+ihren Wohnsitz oder ständigen Aufenthalt haben. Die Fahrkosten für
+Betriebsbesuche tragen die Eltern.
+Art. 99
+b) Betriebspraktika
+1 Die Schuldirektion kann einer Schülerin oder einem Schüler mit
+ungenügenden Schulleistungen und ohne Anschlusslösung, die oder der das
+15. Altersjahr vollendet hat, erlauben, während der Schulzeit ihres oder
+seines letzten obligatorischen Schuljahres Betriebspraktika zu absolvieren.
+Das Schulinspektorat wird darüber in Kenntnis gesetzt.
+2 In der Regel dürfen die Betriebspraktika zwölf Wochen pro Schuljahr
+nicht übersteigen.
+3 Die Schule und die Eltern sorgen für die Begleitung der Schülerin oder
+des Schülers.
+4 Die Kosten und die Organisation der Transporte zu den Praktikumsorten
+übernehmen die Eltern.
+Art. 100 Hospitalisierte oder rekonvaleszente Schülerinnen und Schüler
+1 Eine Schülerin oder ein Schüler, die oder der über eine längere Dauer
+hospitalisiert oder rekonvaleszent ist, erhält einen den Umständen
+angepassten Unterricht, der von der Schulleitung in Zusammenarbeit mit
+den Eltern und den medizinischen Fachstellen organisiert wird.
+
+39
+
+Obligatorische Schule – R
+
+411.0.11
+
+2 Die Schule und die Eltern sorgen für die Begleitung der Schülerin oder
+
+des Schülers.
+Art. 101
+
+Medizinischer Notfall
+
+In einem medizinischen Notfall trifft die Schule alle notwendigen
+Massnahmen, damit kranke oder verletzte Schülerinnen und Schüler
+angemessen versorgt werden. Zu diesem Zweck kann die Schule
+Schülerinnen und Schüler in eine Arztpraxis oder ins Spital bringen oder
+einen Krankenwagen oder einen Rettungsdienst herbeirufen. Die daraus
+entstehenden Kosten werden von den Eltern oder deren Versicherung
+übernommen. Die Eltern werden bei medizinischen Notfällen umgehend
+informiert.
+Art. 102
+
+Meldung von Schülerinnen und Schülern an die
+Kinderschutzbehörde
+In Anwendung der Gesetzgebung über den Kindesschutz sowie Artikel 364
+des Schweizerischen Strafgesetzbuchs informieren die Lehrpersonen und
+die sozialpädagogischen Fachpersonen die Schulleitung, wenn es scheint,
+dass eine Schülerin oder ein Schüler Hilfe benötigt. Die Schulleitung
+meldet den Fall der Kinderschutzbehörde und informiert das
+Schulinspektorat.
+4. ABSCHNITT
+Bearbeiten von Personendaten der Schülerinnen und Schüler
+(Art. 43 SchG)
+Art. 103 Inhalt der Datenbanken oder Schülerdateien
+1 Für eine erleichterte Steuerung und Verwaltung des Schulsystems sowie
+für die Erfassung des schulischen Werdegangs der Schülerinnen und
+Schüler dürfen namentlich folgende Personendaten bearbeitet werden:
+a) die vollständigen Personalien der Schülerin oder des Schülers sowie der
+Eltern, einschliesslich ihrer AHV-Nummer;
+b) der Wohnsitz und gegebenenfalls der ständige Aufenthaltsort der
+Schülerin oder des Schülers sowie der Eltern;
+c) die Kontaktmöglichkeiten, um die Eltern zu erreichen;
+d) die Namen der Geschwister der Schülerin oder des Schülers;
+e) die Muttersprache der Schülerin oder des Schülers sowie der Eltern;
+f) der schulische Ausbildungsweg der Schülerin oder des Schülers,
+einschliesslich der Schulzeugnisse und Diplome;
+40
+
+Obligatorische Schule – R
+
+411.0.11
+
+g) die Beurteilung der Schülerarbeit;
+h) die Konfession der Schülerin oder des Schülers und der Besuch des
+Religionsunterrichts;
+i) die Absenzen und Verspätungen der Schülerin oder des Schülers;
+j) die der Schülerin und dem Schüler bewilligten und verweigerten
+Sonderurlaube oder Dispensen;
+k) die erzieherischen Massnahmen in Zusammenhang mit dem Verhalten
+der Schülerin oder des Schülers;
+l) die
+gegen
+die
+Schülerin
+und
+den
+Schüler
+verfügten
+Disziplinarmassnahmen;
+m) die strafrechtlichen Sanktionen oder Informationen zu hängigen
+Strafverfahren, sofern sie eine Schülerin oder einen Schüler betreffen,
+deren oder dessen Verhalten eine Gefahr für die Mitschüler oder das
+Schulpersonal darstellen oder den Schulbetrieb schwerwiegend
+beeinträchtigen könnte;
+n) die besonderen schulischen Bedürfnisse der Schülerin oder des
+Schülers, namentlich die Unterstützungsmassnahmen;
+o) die von der Spezialgesetzgebung vorgesehenen schulärztlichen- und
+schulzahnärztlichen
+Kontrollen
+sowie
+Informationen
+zur
+Berücksichtigung besonderer Betreuungssituationen.
+2 Weitere personenbezogene Schülerdaten dürfen, mit Zustimmung der
+Direktion, für statistische Zwecke oder wissenschaftliche Studien bearbeitet
+werden. Diese Daten werden anonymisiert.
+3
+Der Datenkatalog wird der kantonalen Öffentlichkeits- und
+Datenschutzkommission zur Genehmigung vorgelegt.
+Art. 104
+
+Verantwortliche der Datensammlung
+
+1 Die Schulleitungen sind für die Datenbearbeitung verantwortlich.
+2 Die Lehrpersonen sowie das Verwaltungspersonal der Schulleitungen und
+
+der kantonalen Schulbehörden dürfen nur diejenigen Daten bearbeiten, die
+sie zur Ausübung ihrer jeweiligen Aufgaben benötigen.
+
+Art. 105 Zugriffsberechtigungen
+1 Der Zugang zu den Datenbanken ist strikte auf das Lehr- und
+Verwaltungspersonal im Sinne von Artikel 104 Abs. 2, in den Schranken
+ihrer jeweiligen gesetzlichen Aufgaben und Zuständigkeiten, beschränkt.
+2 Die Direktion legt die Zugangsrechte und -modalitäten fest.
+
+41
+
+Obligatorische Schule – R
+
+Art. 106
+
+411.0.11
+
+Systematische Datenbekanntgabe
+
+1 Um die Qualität der Übertrittsentscheide sicherzustellen (Art. 80), können
+
+die Schulzeugnisse der Schülerinnen und Schüler am Ende des ersten oder
+zweiten Semesters an der Orientierungsschule den betroffenen
+Primarschulleitungen bekanntgegeben werden.
+2 Die Schulleitungen übermitteln den anerkannten Kirchen und
+Religionsgemeinschaften die Namen der Schülerinnen und Schüler, die am
+konfessionellen Religionsunterricht teilnehmen. Sie geben dabei auch die
+Klasse und die Klassenlehrperson an.
+3 Wechseln die Schülerinnen und Schüler von der obligatorischen Schule in
+die Sekundarstufe 2, so werden die für den Übertritt notwendigen
+Personendaten von einer Schuldirektion zur anderen übermittelt.
+Art. 107
+
+Datenbekanntgabe im Einzelfall
+
+1 Die Schulleitungen dürfen im Einzelfall Personendaten von Schülerinnen
+
+und Schülern ohne die Zustimmung der betroffenen Personen
+bekanntgeben, wenn der Datenempfänger eine öffentliche, dem
+Kindesinteresse dienende Funktion ausübt. Es werden ausschliesslich
+diejenigen Daten bekanntgegeben, die nötig sind, damit der
+Datenempfänger seine Funktion ausüben kann.
+2 Die besonderen Schweigepflichten (Art. 42 SchG) sowie die Grundsätze
+der Datenschutzgesetzgebung bleiben vorbehalten.
+Art. 108
+
+Aufbewahrung, Archivierung und Vernichtung der Daten
+
+1 Mit Ausnahme der Personen- und Schullaufbahndaten der Schülerin oder
+
+des Schülers (Art. 103 Abs. 1 Bst. a–f), die für eine Dauer von 50 Jahren
+aufbewahrt werden, vernichtet die Schulleitung nach Schulaustritt alle
+Personendaten.
+2 Nach Ablauf der oben genannten Frist werden die aufbewahrten Daten
+gemäss den ordentlichen Regeln dem Staatsarchiv zur Archivierung
+angeboten.
+3 Nicht archivierungswürdige Daten werden so vernichtet, dass ihre
+Wiederherstellung nicht mehr möglich ist.
+Art. 109 Website der Schulen
+1 Schulen, die eine Website betreiben, müssen dies der zuständigen
+Fachstelle für Informations- und Kommunikationstechnologien im
+pädagogischen Bereich mitteilen. Die Fachstelle kann Richtlinien erlassen,
+namentlich über den obligatorischen Inhalt und die Veröffentlichung von
+Personendaten.
+42
+
+Obligatorische Schule – R
+
+411.0.11
+
+2 Ein öffentlicher Internetauftritt liegt in der Verantwortung der Schule. Die
+
+Schulleitungen
+müssen
+die
+Datenschutzgesetzgebung
+einhalten.
+Insbesondere ist es verboten, Bildmaterial ohne Zustimmung der
+betroffenen Personen zu publizieren oder Kontextdaten zu veröffentlichen,
+die eine Personenidentifikation erlauben.
+3 Die auf dem Internet veröffentlichten Informationen und Diskussionen
+unterstehen den gesetzlichen Regeln des Persönlichkeits- und
+Urheberrechtsschutzes. Die Herausgeberinnen und Herausgeber eines Blogs
+sind für den gesamten veröffentlichten Inhalt verantwortlich, einschliesslich
+der Kommentare, die Besucherinnen und Besucher hinterlassen.
+4 Um die Schülerinnen und Schüler sowie deren Eltern über den
+Internetgebrauch zu informieren und sie für die damit verbundenen
+Gefahren zu sensibilisieren, können sie von den Schulen zur
+Unterzeichnung einer Internet-Charta angehalten werden.
+5 Im Widerhandlungsfall kann die Schulleitung der Schülerin oder dem
+Schüler den Zugang zum Schulnetzwerk vorübergehend oder dauerhaft
+sperren. Disziplinarische und/oder strafrechtliche Sanktionen bleiben
+vorbehalten.
+5. KAPITEL
+Schulbehörden
+1. ABSCHNITT
+Leitung der Schule (Art. 50, 51, 54 und 55 SchG)
+Art. 110
+
+Schulleiterinnen und Schulleiter der Primarschule
+sowie Schuldirektorinnen und Schuldirektoren
+a) Dienstverhältnis
+1 Die Schulleiterin oder der Schulleiter der Primarschule und die
+Schuldirektorin oder der Schuldirektor werden von der Direktion auf
+Antrag des Schulinspektorats und des Amtes angestellt.
+2 Vor der Anstellung informiert die Direktion die betreffenden Gemeinden
+über ihre Wahl.
+3 Die Schulleiterin oder der Schulleiter der Primarschule und die
+Schuldirektorin oder der Schuldirektor sind dem Schulinspektorat
+unterstellt.
+
+43
+
+Obligatorische Schule – R
+
+Art. 111
+
+411.0.11
+
+b) Beschäftigungsgrad
+
+Die Direktion legt den Beschäftigungsgrad der Primarschulleiterinnen und
+Primarschulleiter sowie der Schuldirektorinnen und Schuldirektoren im
+Verhältnis zur Grösse der Schule fest.
+Art. 112
+
+c) Öffentliches Amt
+
+Die Schulleiterinnen und Schulleiter oder die Schuldirektorinnen und
+Schuldirektoren dürfen im Schulkreis, in dem sie ihre Funktion ausüben,
+als Gemeinderätin oder Gemeinderat nicht das Ressort Schulen
+übernehmen.
+Art. 113
+
+d) Konferenzen der Schulleitungen
+
+1 Die Konferenzen der Schulleitungen werden von den Schulinspektorinnen
+
+und Schulinspektoren geleitet.
+2 Sie versammeln sich regelmässig und so oft es die oder der Vorsitzende
+für nötig erachtet. Die Mitglieder können ebenfalls eine Sitzung verlangen.
+3 Vertreterinnen und Vertreter der Direktion und der Ämter für
+obligatorischen Unterricht können an den Konferenzen teilnehmen.
+Art. 114
+
+Stellvertretende Schulleiterin oder stellvertretender Schulleiter/
+Stellvertretende Schuldirektorin oder stellvertretender
+Schuldirektor
+a) Funktion
+1 Die Schulleiterinnen und Schulleiter der Primarschule und die
+Schuldirektorinnen und Schuldirektoren können auf Entscheid der
+Direktion in der Leitung der Schule von einer bzw. einem oder mehreren
+Stellvertreterinnen und Stellvertretern unterstützt werden.
+2 Die Zuständigkeiten der Stellvertreterin oder des Stellvertreters werden in
+einem Pflichtenheft festgelegt, das von der Direktion genehmigt wird. Die
+Schulleitung kann Entscheidungskompetenzen delegieren.
+Art. 115
+
+b) Dienstverhältnis
+
+1 Die Stellvertreterinnen und Stellvertreter unterstehen der Gesetzgebung
+
+über das Staatspersonal, soweit in den Ausführungsbestimmungen keine
+besonderen oder ergänzenden Vorschriften festgelegt werden.
+2 Sie werden von der Direktion auf Antrag der Schulleitung und des Amtes
+angestellt.
+3 Sie sind der Schulleitung unterstellt.
+4 Sie müssen über ein von der Schweizerischen Konferenz der kantonalen
+Erziehungsdirektorinnen und Erziehungsdirektoren (EDK) anerkanntes
+44
+
+Obligatorische Schule – R
+
+411.0.11
+
+Lehrdiplom, über mehrere Jahre Unterrichtserfahrung und über eine
+angemessene Zusatzausbildung verfügen.
+Art. 116
+
+c) Beschäftigungsgrad
+
+Die Direktion legt den Beschäftigungsgrad der Stellvertreterinnen und
+Stellvertreter im Verhältnis zur Grösse der Schule fest.
+Art. 117
+
+c) Öffentliches Amt
+
+Die Stellvertreterinnen und Stellvertreter dürfen im Schulkreis, in dem sie
+ihre Funktion ausüben, als Gemeinderätin oder als Gemeinderat nicht das
+Ressort Schulen übernehmen.
+2. ABSCHNITT
+Schulinspektorinnen und Schulinspektoren (Art. 52–55 SchG)
+Art. 118 Dienstverhältnis
+1 Die Schulinspektorinnen und Schulinspektoren werden von der Direktion
+auf Antrag des Amtes angestellt.
+2 Sie sind dem Amt unterstellt.
+Art. 119
+
+Öffentliches Amt
+
+Die Schulinspektorinnen und Schulinspektoren dürfen in ihrem
+Inspektoratskreis als Gemeinderätin oder als Gemeinderat nicht das Ressort
+Schulen übernehmen.
+Art. 120 Konferenzen der Schulinspektorinnen und Schulinspektoren
+1 Die Konferenz der Schulinspektorinnen und Schulinspektoren jeder
+Sprachregion wird von der Amtsvorsteherin oder vom Amtsvorsteher oder
+von der stellvertretenden Amtsvorsteherin oder vom stellvertretenden
+Amtsvorsteher präsidiert.
+2 Die Konferenzen versammeln sich regelmässig und so oft es die oder der
+Vorsitzende für nötig erachtet. Die Mitglieder können ebenfalls eine
+Sitzung verlangen.
+3 Vertreterinnen und Vertreter der Direktion und der Ämter für
+obligatorischen Unterricht können an den Konferenzen teilnehmen.
+
+45
+
+Obligatorische Schule – R
+
+411.0.11
+
+6. KAPITEL
+Zuständigkeitsbereich der Gemeinden und Organisation der
+Schulkreise
+Art. 121
+
+Zusammenlegen von Schulräumen und Schulanlagen (Art. 57
+Abs. 2 Bst. b SchG)
+Die Gemeinden legen nach Möglichkeit die Schulräume und Schulanlagen
+zusammen, um den Schülerinnen und Schülern Verschiebungen während
+der Unterrichtszeit zu ersparen.
+Art. 122
+
+Schulgelände
+
+Die Gemeinden legen in Zusammenarbeit mit der Schulleitung im
+Gemeindeschulreglement das Gelände jeder Schule fest. Das Schulgelände
+begrenzt den Bereich, in dem die Schülerinnen und Schüler während der
+Schulzeit unter der Verantwortung der Schule stehen.
+Art. 123
+
+Zustand der Schulräume und Schulanlagen (Art. 41 Abs. 3
 SchG)
-Die Lasten bezüglich der Kosten der Lehrerbesoldung bestehen aus:
+1 Die Gemeinden kontrollieren regelmässig, ob der Zustand der Schulräume
+und Schulanlagen den Anforderungen von Artikel 41 Absatz 3 des
+Schulgesetzes entspricht, und informieren die Schulleitungen darüber.
+2 Die Schulleitungen melden alle Mängel den Gemeinden und wenden sich
+nach Bedarf an die Direktion, damit diese einschreitet.
+Art. 124 Zugang zu den Schulräumen und Schulanlagen (Art. 94 SchG)
+1 Während der Schulzeit ist der Zugang zu den Schulräumen und
+Schulanlagen den Schülerinnen und Schülern, dem Personal der Schule und
+anderen berechtigten Personen vorbehalten.
+2 Die Gemeinden und/oder die Schulleitung können, unter Androhung einer
+Strafanzeige, allen Personen, die den Unterricht oder den Schulbetrieb
+stören, den Zugang zum Schulgelände untersagen.
+Art. 125 Bereitstellen von Schulräumen und Schulanlagen
+1 Die Schulräume und Schulanlagen dienen in erster Linie dem Unterricht,
+den schulischen Aktivitäten und den direkt damit verbundenen
+Dienstleistungen.
+2 Für die Nutzung der Schulräume und Schulanlagen ausserhalb der
+Schulzeit sind die Gemeinden zuständig.
+
+46
+
+Obligatorische Schule – R
+
+Art. 126
+
+411.0.11
+
+Sicherheitsmassnahmen
+
+Im Ernstfall müssen die Schülerinnen und die Schüler und das Personal der
+Schule in der Lage sein, die Schule unverzüglich und reibungslos zu
+evakuieren. Zu diesem Zweck erarbeiten die Gemeinden in
+Zusammenarbeit mit der Schulleitung ein Verfahren, das die Sicherheit der
+Schülerinnen und Schüler sowie des Schulpersonals gewährleistet.
+Art. 127
+
+Hausaufgabenbetreuung
+
+1
+
+Bei nachgewiesenem Bedarf können die Gemeinden eine
+Hausaufgabenbetreuung an der Schule anbieten.
+2 Für dieses Angebot kann von den Eltern eine finanzielle Beteiligung
+verlangt werden.
+Die Gemeinden legen gegebenenfalls im
+Gemeindeschulreglement den Höchstbetrag fest, der den Eltern in
+Rechnung gestellt werden darf.
+Art. 128
+
+Administratives und technisches Personal (Art. 57 Abs. 2 Bst. c
+SchG)
+Das administrative und technische Personal wird von den Gemeinden
+angestellt. Diese legen nach Anhörung der Schulleitung sein Pflichtenheft
+fest. Die Schulleitung sowie das administrative und technische Personal
+arbeiten eng zusammen.
+7. KAPITEL
+Logopädische, psychologische und psychomotorische Dienste
+Art. 129
+
+Anerkennung von logopädischen, psychologischen und
+psychomotorischen Diensten (Art. 63 und 65 SchG)
+1 Die Gewährung eines Beitrags des Staates setzt einen Entscheid der
+Direktion voraus, der den logopädischen, psychologischen und
+psychomotorischen Dienst anerkennt.
+2 Das Gesuch um Anerkennung oder um Änderung der Anerkennung wird
+der Direktion bis zum 31. Mai für das folgende Kalenderjahr unterbreitet.
+3 Die Anerkennung wird gewährt:
+a) wenn der betreffende Dienst über qualifiziertes Personal, sachliche
+Mittel und Räume verfügt, welche die ordentliche Ausführung der
+Aufgaben gemäss den gesetzlichen Bestimmungen erfordert;
+b) und wenn die Einrichtung des betreffenden Dienstes den
+Anforderungen einer rationellen Aufteilung der logopädischen,
+psychologischen und psychomotorischen Dienste im Kanton entspricht.
+
+47
+
+Obligatorische Schule – R
+
+411.0.11
+
+4
+
+Die Anerkennung wird entzogen, wenn die Voraussetzungen ihrer
+Gewährung nicht mehr erfüllt sind.
+Art. 130
+
+Aufsicht und Koordination
+
+Die Direktion übt die folgenden Befugnisse aus:
+a) Sie beaufsichtigt und koordiniert die Tätigkeiten der logopädischen,
+psychologischen und psychomotorischen Dienste.
+b) Sie stellt die Qualitätskontrolle der Dienste sicher.
+c) Sie erlässt Weisungen und Empfehlungen über die Organisation der
+Logopädie, der Psychologie und der Psychomotorik sowie
+gegebenenfalls über den Beizug einer Ärztin oder eines Arztes.
+d) Sie erstellt Statistiken in den Bereichen der Logopädie, der Psychologie
+und der Psychomotorik.
+e) Sie fördert die Zusammenarbeit zwischen den logopädischen,
+psychologischen und psychomotorischen Diensten der Gemeinden und
+den logopädischen, psychologischen und psychomotorischen Diensten
+der Sonderschulen.
+Art. 131
+
+Inanspruchnahme der Dienste (Art. 64 SchG)
+
+1
+
+Die Inanspruchnahme der logopädischen, psychologischen und
+psychomotorischen Dienste wird von den Eltern, nach Möglichkeit in
+Zusammenarbeit mit der Lehrperson, bei der Leitung der besagten Dienste
+beantragt. Sie können sich gegebenenfalls von den beteiligten Fachpersonen
+beraten lassen, um ihren Antrag zu stellen.
+2 Die Leitung der logopädischen, psychologischen und psychomotorischen
+Dienste teilt der Schulleitung ihren Entscheid mit.
+Art. 132
+
+Beitrag des Staates (Art. 65 SchG)
+
+1 Die anerkannten Dienste erstellen auf den 31. Dezember eine Abrechnung
+
+der Logopädie-, Psychologie- und Psychomotorikkosten sowie der
+diesbezüglichen Leistungen Dritter für das abgelaufene Kalenderjahr.
+2 Die Direktion setzt den Beitrag des Staates für das abgelaufene
+Kalenderjahr aufgrund der jährlichen Abrechnung fest.
+3 Die Beiträge des Staates werden gemäss der Subventionsgesetzgebung
+ausbezahlt.
+
+48
+
+Obligatorische Schule – R
+
+411.0.11
+
+8. KAPITEL
+Finanzierung der Schule
+Art. 133
+
+Kosten der Lehrmittel (Art. 22 Abs. 2, 66 Abs. 2 und 71 Abs. 2
+SchG)
+1 Die Direktion erstellt jährlich die Liste der anerkannten Lehrmittel.
+2 Die Schulen bestellen die anerkannten Lehrmittel bei der kantonalen
+Lehrmittelverwaltung und kontrollieren die Lieferungen.
+3 Die Direktion vergütet der kantonalen Lehrmittelverwaltung den pro
+Schülerin oder Schüler festgelegten Pauschalbetrag.
+4 Auf ein vorab begründetes Gesuch der Schulleitungen hin können die
+Gemeinden den Teil, der diesen Pauschalbetrag übersteigt, oder die Kosten
+der nicht anerkannten Lehrmittel übernehmen.
+5 Die Lehrmittel können den Eltern in Rechnung gestellt werden, wenn ihr
+Kind sie verliert oder nicht mit der üblichen Sorgfalt behandelt.
+Art. 134
+
+Lohnkosten der Lehrpersonen und des sozialpädagogischen
+Personals (Art. 67 Abs. 1 Bst. a, b und c und 72 Abs. 1 Bst. a, b
+und c SchG)
+1 Die Lohnkosten bestehen aus:
+a) den Grundgehältern;
+b) den Gehaltserhöhungen;
+c) den Dienstaltersgeschenken;
+d) allfälligen Treueprämien;
+e) den Sozialzulagen;
+f) AHV-Vorschüssen;
+g) Entschädigungen für eine Stellenaufhebung.
+2 Von den Besoldungskosten werden abgezogen:
+a) der Erwerbsersatz für diensttuendes Personal;
+b) die Taggelder der Unfallversicherung;
+c) der Anteil Dritter an den Gehältern;
+d) der Erwerbsersatz bei Mutterschaft;
+e) der Anteil am Ertrag der CO2-Abgabe.
+
+49
+
+Obligatorische Schule – R
+
+411.0.11
+
+Art. 135
+
+Lohnnebenkosten (Art. 67 Abs. 1 Bst. a, b und c und Art. 72
+Abs. 1 Bst. a, b und c SchG)
+Die Lohnnebenkosten bestehen aus:
 a) dem Anteil des Staates an den Beiträgen, die an die Pensionskasse des
 Staatspersonals zu entrichten sind;
 b) den Beiträgen an die Kantonale Ausgleichskasse für Familienzulagen;
-c) dem Anteil des Staates an den Beiträgen an die Alters- und
-Hinterlassenenversicherung und der Invalidenversicherung sowie an die
-Beiträge betreffend die Erwerbsausfallentschädigungen für Wehr- und
-Zivilschutzpflichtige;
+c) dem Anteil des Staates an den Beiträgen für die Alters- und
+Hinterlassenenversicherung und die Invalidenversicherung sowie an
+den Beiträgen zum Erwerbsersatz für dienstleistendes Personal;
 d) dem Arbeitgeberbeitrag an die Finanzierung der Berufsschulen;
-e) den Prämien an die obligatorische Versicherung gegen Berufsunfälle
-und gegen Berufskrankheiten sowie dem Anteil des Staates an den
-Prämien an die obligatorische Versicherung gegen Nichtberufsunfälle;
+e) den Prämien der obligatorischen Versicherung gegen Berufsunfälle und
+gegen Berufskrankheiten sowie dem Anteil des Staates an den Prämien
+der obligatorischen Versicherung gegen Nichtberufsunfälle;
 f) dem
 Anteil
 des
@@ -1542,574 +2605,381 @@ Staates
 an
 den
 Beiträgen
-an
+für
 die
 Arbeitslosenversicherung;
-g) den Verwaltungskosten für die Alters- und Hinterlassenenversicherung
+g) den Zusatzrentenfondsbeiträgen des Staates;
+h) dem Beitrag des Staates an familienergänzende Betreuungsangebote;
+i) den Verwaltungskosten für die Alters- und Hinterlassenenversicherung
 und
 die
 Invalidenversicherung
 sowie
 die
 Erwerbsausfallentschädigungen;
-h) den Verwaltungskosten für die Bezahlung und Rückforderung der
-gemeinsamen Schulkosten.
-Art. 87
+j) den Verwaltungskosten für die Bezahlung und Rückforderung der
+Lohnkosten.
+Art. 136
 
-Wanderlehrer (Art. 88 Abs. 1 Bst. b SchG)
-a) Begriff
-1 Wanderlehrer ist jener Lehrer, dessen Funktion von der Direktion als
-einzige Stelle geschaffen wird, die aber zum Unterricht an mehreren
-Schulen verpflichtet.
-2 Als Wanderlehrer können die Handarbeits- und die Unterstützungslehrer
-von Klein- und Werkklassen betrachtet werden.
-
-27
-
-Reglement zum Schulgesetz
-
-Art. 88
-
-411.0.11
-
-b) Entschädigung für Dienstreisen
+Fahrkostenentschädigungen (Art. 67 Abs. 1 Bst. d SchG)
 
 1
 
-Die Entschädigung für Dienstreisen der Wanderlehrer wird durch das
-Reglement für das Staatspersonal geregelt.
-2 Die Entschädigung für Dienstreisen wird jedes Trimester gegen
-Vorweisung einer Abrechnung ausbezahlt.
-Art. 89
+Zu den mobilen Lehrpersonen oder zum mobilen sozialpädagogischen
+Personal gehört das Personal, das von der Direktion in eigenständiger
+Funktion angestellt wird und an mehreren Schulen tätig ist.
+2 Die Fahrkostenentschädigung wird gegen Vorweisung einer Abrechnung
+ausbezahlt.
+Art. 137 Mittlere kantonale Kosten einer Klasse
+Die mittleren kantonalen Kosten einer Klasse entsprechen dem Total der
+Lohnkosten
+und
+Nebenkosten
+der
+Lehrpersonen
+und
+des
+sozialpädagogischen Personals geteilt durch die Anzahl Klassen.
 
-Mittlere kantonale Kosten einer Klasse
+50
 
-Die mittleren kantonalen Kosten einer Klasse sind gleich dem Total der
-gemeinsamen Schulkosten der Primarschulen oder der Kindergärten, geteilt
-durch die Anzahl der entsprechenden Klassen im Kanton.
-Art. 90
-Gesetzliche Einwohnerzahl (Art. 89 Abs. 3 SchG)
-Die gesetzliche Einwohnerzahl der Gemeinden ist jene, die jährlich vom
-Staatsrat veröffentlicht wird.
-Art. 91
+Obligatorische Schule – R
 
-Verfahren (Art. 90 Abs. 2 und 91 SchG)
-
-1 Die Kostenabrechnung für jede Gemeinde wird aufgrund der gesetzlichen
-
-Einwohnerzahl erstellt, die in dem dem Rechnungsjahr vorausgehenden
-Jahr veröffentlicht worden ist.
-2 Die Gemeinden haben die Rechnungen innert dreissig Tagen zu
-begleichen.
-Art. 92
-
-Kindergarten (Art. 100 SchG)
-
-…
-II. Orientierungsschule (Art. 93 bis 97 SchG)
-Art. 93
-
-Vom Staat geschuldete Beträge (Art. 94 bis 96 SchG)
-a) Abrechnung des Schulkreises
-1 Der Orientierungsschulkreis erstellt auf den 31. Dezember die
-Abrechnung der Kosten für die Besoldung der Lehrer, des Schuldirektors
-und seiner Mitarbeiter sowie der diesbezüglichen Lasten ihrer Schule für
-das abgelaufene Kalenderjahr.
-2 Der Schulkreis erstellt auf den 30. Juni eine Zwischenabrechnung dieser
-Kosten für die sechs ersten Monate des Jahres.
-Art. 94
-
-b) Anzahlungen des Staates
-
-1
-
-Die Direktion überweist am Ende jeden Monats dem Schulkreis eine
-Anzahlung auf die vom Staat geschuldeten Beträge.
-
-28
-
-Reglement zum Schulgesetz
+Art. 138
 
 411.0.11
 
-2
+Verfahren (Art. 68 und 69 Abs. 2 SchG)
 
-Die Anzahlungen der Monate Januar bis Juni werden aufgrund der
-Abrechnung des vorausgehenden Kalenderjahres festgesetzt.
-3 Die Anzahlungen der Monate Juli bis Dezember werden aufgrund der
-Zwischenabrechnung der sechs vorausgehenden Monate festgesetzt.
-Art. 95
+1 Auf Primarschulstufe wird die Kostenabrechnung für jede Gemeinde auf
 
-c) Festsetzung der vom Staat geschuldeten Beträge
+der Grundlage der gesetzlichen Einwohnerzahl erstellt, die in dem Jahr
+veröffentlicht worden ist, das dem Abrechnungsjahr vorausgegangen ist.
+2 Die Gemeinden bezahlen die Rechnungen innert dreissig Tagen.
+9. KAPITEL
+Privater Unterricht
+1. ABSCHNITT
+Privatschulen (Art. 76–80 SchG)
+Art. 139 Bewilligung (Art. 76 SchG)
+Für die Erteilung der Bewilligung zur Eröffnung einer Privatschule ist ein
+Gesuch mit namentlich folgenden Unterlagen einzureichen:
+a) die Liste der Mitglieder der Schulleitung und der Lehrpersonen mit
+Lebenslauf und erworbenen Ausbildungsabschlüssen sowie ein Auszug
+aus dem Strafregister für jede einzelne Person;
+b) die Rechtsform und die Bezeichnung der Schule;
+c) die betreffenden Schuljahre;
+d) die Beschreibung der Schulräume und Schulanlagen;
+e) die Zulassungsbedingungen und das Einschreibeformular für die
+Schülerinnen und Schüler;
+f) das Unterrichtsprogramm, der wöchentliche Stundenplan und die
+Unterrichtssprache;
+g) ein Exemplar des Schulzeugnisses oder des Dokuments, in dem die
+Schulergebnisse ausgewiesen werden, sowie des von der Schule
+ausgestellten Zertifikats, Diploms oder Ausweises.
+Art. 140
 
-1 Die Direktion setzt aufgrund der jährlichen Abrechnung die vom Staat
+Geltungsbereich der Bewilligung
 
-dem Schulkreis für das abgelaufene Kalenderjahr geschuldeten Beträge
-fest.
-2 Sie berücksichtigt bei der Anzahlung, die dieser Festsetzung folgt, die
-Differenz zwischen dem vom Staat für das abgelaufene Jahr tatsächlich
-geschuldeten Betrag und den während jenes Jahres als Anzahlung
-geleisteten Beträgen.
-Art. 96
+1 Die Privatschule trägt die Verantwortung für den erteilten Unterricht. Eine
 
-Beteiligung des Staates an der Finanzierung der Transporte
-(Art. 97 Abs. 2 SchG)
-a) Im Allgemeinen
-Bei den Transporten, an deren Finanzierung sich der Staat gemäss Artikel
-97 Abs. 2 SchG beteiligen kann, muss es sich um unentgeltliche Transporte
-im Sinne des Artikels 6 SchG und der Artikel 4 und folgende dieses
-Reglements handeln.
-Art. 97
+Bewilligung ist nicht als eine Zertifizierung der Unterrichtsqualität durch
+die Direktion zu verstehen.
+2 Die Bewilligung erlischt, wenn ihre Inhaberin oder ihr Inhaber darauf
+verzichtet oder während zwölf aufeinanderfolgenden Monaten nicht davon
+Gebrauch gemacht hat.
 
-b) Vermuteter Preis gemäss Konzession I
+51
 
-1
+Obligatorische Schule – R
 
-Der vermutete Preis eines gleichen Transportes aufgrund einer
-Konzession I richtet sich entsprechend den mittleren Kosten pro Kilometer
-der öffentlichen Transporte mit Autobus der Freiburgischen
-Verkehrsbetriebe (TPF) nach der zurückzulegenden Distanz.
-2 Die Kosten werden jährlich von der Direktion festgesetzt.
-Art. 98
-c) Verfahren
-Das Gesuch um Beteiligung des Staates an der Finanzierung eines
-Schülertransportes der Orientierungsschule wird von den örtlichen
-Schulbehörden jährlich bis zum 15. Mai für das folgende Kalenderjahr
-unterbreitet.
-2 Das Gesuch wird zusammen mit einem Voranschlag und mit dem
-Entscheid betreffend Anerkennung des Transportes durch die örtlichen
-Schulbehörden eingereicht.
-1
-
-Art. 99
-
-d) Zahlungen
-
-1 Die Rechnungen sind trimesterweise auf den 1. April, den 1. August und
-
-den 15. Dezember an die Direktion zu richten.
-29
-
-Reglement zum Schulgesetz
+Art. 141
 
 411.0.11
 
-2 Die Zahlungen erfolgen unmittelbar nach der Prüfung der Rechnungen.
+Meldepflicht an die Gemeinden
 
-ACHTES KAPITEL
-Schulpsychologische, logopädische und psychomotorische Dienste
-I. Anerkennung der Dienste (Art. 106 Abs. 4 und 108 Abs. 2 SchG)
-Art. 100
-1 Die Gewährung von Subventionen des Staates setzt einen Entscheid der
-Direktion voraus, in dem sie den von einer oder mehreren Gemeinden
-organisierten schulpsychologischen, logopädischen und psychomotorischen
-Dienst anerkennt.
-2 Das Gesuch um Anerkennung oder um Abänderung der Anerkennung
-wird der Direktion bis zum 31. Mai für das folgende Kalenderjahr
-unterbreitet.
-3 Die Anerkennung wird gewährt:
-a) wenn der betreffende Dienst über qualifiziertes Personal, sachliche
-Mittel und Räumlichkeiten verfügt, welche die ordentliche Ausführung
-der Aufgaben rechtfertigt, wie sie das Gesetz bestimmt,
-b) und wenn die Einrichtung des betreffenden Dienstes den
-Anforderungen einer rationellen Aufteilung der schulpsychologischen,
-logopädischen und psychomotorischen Dienste im Kanton entspricht.
-4 Die Anerkennung wird entzogen, wenn die Voraussetzungen ihrer
-Gewährung nicht mehr erfüllt sind.
-II. Subvention des Staates (Art. 108 Abs. 2 SchG)
-Art. 101
-1 Die anerkannten Dienste erstellen auf den 31. Dezember eine Abrechnung
+Die Privatschule, die schulpflichtige Schülerinnen und Schüler aufnimmt
+oder entlässt, muss dies der Gemeinde mitteilen, in der die Schülerin oder
+der Schüler den Wohnsitz oder ständigen Aufenthaltsort hat.
+Art. 142
 
-der Schulpsychologie-, Logopädie- und Psychomotorikkosten sowie der
-diesbezüglichen Leistungen von Dritten für das abgelaufene Kalenderjahr.
-2 Die Direktion setzt die Subvention des Staates für das abgelaufene
-Kalenderjahr aufgrund der jährlichen Abrechnung fest.
-3 Die Subvention des Staates wird durch einmalige Zahlung geleistet.
+Erreichen der Lernziele (Art. 76 Abs. 2 Bst. c SchG)
 
-30
+1 Die Direktion überprüft mindestens einmal jährlich, ob mit der erteilten
 
-Reglement zum Schulgesetz
+Ausbildung die in den Lehrplänen der öffentlichen Schule festgelegten
+Ziele erreicht werden.
+2 Erscheint die Ausbildung als ungenügend, so kann die Direktion
+verlangen, dass die Schülerinnen und Schüler Prüfungen ablegen.
+3 Ist die Ausbildung nachweislich ungenügend, so fordert die Direktion die
+Leitung der Privatschule auf, die Mängel innert einer bestimmten Frist zu
+beheben. Bleiben die Mängel bestehen, so kann sie die Einweisung der
+Schülerinnen und Schüler in die öffentliche Schule anordnen.
+Art. 143
 
-411.0.11
+Sicherheitsmassnahmen
 
-III. Aufsicht und Koordination (Art. 109 SchG)
-Art. 102
+Für die Privatschulen gilt Artikel 126 über die Sicherheitsmassnahmen. Die
+darin erwähnten Verpflichtungen fallen in die Verantwortung der
+Privatschule.
+2. ABSCHNITT
+Unterricht zu Hause (Art. 81–85 SchG)
+Art. 144 Bewilligung (Art. 81 SchG)
+1 Für die Erteilung der Bewilligung für den Unterricht zu Hause ist ein
+Gesuch mit namentlich folgenden Unterlagen einzureichen:
+a) der Name und das Geburtsdatum des betreffenden Kindes oder der
+betreffenden Kinder;
+b) der Name der Person oder der Personen, die den Unterricht erteilen,
+jeweils mit Lebenslauf und erworbenen Ausbildungsabschlüssen;
+c) das Unterrichtsprogramm, der wöchentliche Stundenplan und die
+Unterrichtssprache;
+d) die Massnahmen, die zur Sozialisierung des Kindes oder der Kinder
+getroffen werden.
+2 Das Gesuch muss jährlich erneuert werden.
+3 Der Unterricht zu Hause bleibt Geschwistern sowie Kindern von
+Patchwork-Familien vorbehalten.
+52
 
-Kantonale Stelle für Schulpsychologie, Logopädie und
-Psychomotorik
-1 Es wird eine kantonale Stelle für Schulpsychologie, Logopädie und
-Psychomotorik eingerichtet.
-2 Die kantonale Stelle gehört der Direktion an.
-3 Sie setzt sich aus acht Mitgliedern zusammen, die von der Direktion
-ernannt werden.
-Art. 103
-
-Befugnisse der kantonalen Stelle
-
-Die kantonale Stelle für Schulpsychologie, Logopädie und Psychomotorik
-hat folgende Befugnisse, in deren Ausübung sie der Direktion untersteht:
-a) sie beaufsichtigt und koordiniert die Tätigkeiten der Gemeinden im
-Bereiche der Schulpsychologie, der Logopädie und der Psychomotorik;
-b) sie erarbeitet die Entscheide der Direktion betreffend die Anerkennung
-der von den Gemeinden organisierten Dienste und die Subventionen des
-Staates an die Gemeinden;
-c) sie erlässt Weisungen über die Organisation der Logopädie, der
-Schulpsychologie, der Psychomotorik und die Beanspruchung eines
-Arztes im Bedarfsfall;
-d) sie nimmt von den schulpsychologischen, logopädischen und
-psychomotorischen Diensten die Anmeldung aller logopädischen und
-psychomotorischen Fälle entgegen und übermittelt allfällige Gesuche
-um Leistungen der Invalidenversicherung an deren kantonale Organe;
-e) sie gewährleistet im Bereiche der Logopädie und der Psychomotorik die
-Verbindung mit den Bundesbehörden, der Invalidenversicherung und
-mit den anderen Kantonen;
-f) sie erstellt statistische Unterlagen in den Bereichen der
-Schulpsychologie, der Logopädie und der Psychomotorik;
-g) sie überwacht und koordiniert in Zusammenarbeit mit dem
-Sonderschulinspektor die Tätigkeit der schulpsychologischen,
-logopädischen und psychomotorischen Dienste der Sonderschulen;
-h) sie nimmt zuhanden der Direktion Stellung zur Anstellung des für die
-Schuldienste der Sonderschulen erforderlichen qualifizierten Personals;
-i) sie fördert die Zusammenarbeit zwischen den Schuldiensten der
-Sonderschulen sowie zwischen ihnen und den Schuldiensten der
-Gemeinden.
-31
-
-Reglement zum Schulgesetz
+Obligatorische Schule – R
 
 411.0.11
 
-NEUNTES KAPITEL
+4 Die Eltern tragen die Verantwortung für die Ausbildung ihres Kindes oder
+
+ihrer Kinder.
+Art. 145
+
+Erreichen der Lernziele (Art. 81 Abs. 4 SchG)
+
+Artikel 142 gilt sinngemäss.
+10. KAPITEL
 Rechtsmittel
-I. Einspracheverfahren gegen die Entscheide der Lehrer
-(Art. 112 Abs. 4 SchG)
-Art. 104
+Art. 146 Entscheide ohne Einsprache- und Beschwerdemöglichkeit
+Namentlich folgende Entscheide betreffen die Stellung einer Schülerin oder
+eines Schülers grundsätzlich nicht, weshalb gegen diese keine Einspracheund Beschwerdemöglichkeit besteht:
+a) die Verweigerung einer Vorverlegung des Schuleintrittsalters (Art. 2);
+b) die Verweigerung eines Urlaubs (Art. 37);
+c) die erzieherischen Massnahmen (Art. 67);
+d) das Ergebnis einer Beurteilung, darunter auch die Benotung mit der
+tiefsten Note, sofern dieses nicht als direkte Grundlage für eine
+Promotion oder einen Schullaufbahnentscheid dient (Art. 70 und 75);
+e) die Zuweisung in eine Klasse oder der Wechsel einer Klasse innerhalb
+einer Schule.
+Art. 147
+
+Einspracheverfahren (Art. 86 SchG)
+
 1
 
-Die Einsprache enthält eine kurze Darlegung der Tatsachen und der
-Gründe sowie die Anträge.
-2 Der Schulinspektor oder der Schuldirektor verlangt vom Lehrer eine
-sofortige Stellungnahme zur Einsprache.
-3 Der Schulinspektor oder der Schuldirektor führt das Verfahren
-beförderlich durch und führt ein Protokoll über seine Verrichtungen. Er
-ermittelt die Tatsache ohne Bindung an den Inhalt der Einsprache; er hört
-die Eltern und, wenn die Umstände es rechtfertigen, den betroffenen
-Schüler an.
-4 Der Einspracheentscheid wird schriftlich gefällt; er ist kurz zu begründen.
-Gibt der Entscheid in vollem Umfang den Eltern recht, können jedoch die
-Gründe mündlich mitgeteilt werden.
-II. Rechtsmittelbelehrung (Art. 114 SchG)
-Art. 105
-Einen Hinweis auf offenstehende Rechtsmittel und auf die Einsprache- oder
-Beschwerdefrist haben die folgenden Entscheide zu enthalten:
-a) die Verweigerung einer Ausnahme vom Schuleintrittsalter (Art. 5 Abs.
-2 SchG und Art. 2 und 3 dieses Reglementes);
-b) die Abweisung des Gesuches, den Schulkreis zu wechseln, und der
-Entscheid, der einen Schüler zum Schulkreiswechsel verpflichtet (Art. 9
-SchG und Art. 14 dieses Reglementes);
-c) der Entscheid, der zu einem Wechsel der Abteilung oder der
-Unterrichtsgruppe in der Orientierungsschule verpflichtet (Art. 18 Abs.
-4 und 39 SchG und Art. 24 dieses Reglementes);
-d) der Entscheid des Schulinspektors betreffend die Art der zu
-besuchenden Schule (Art. 19 Abs. 5, 20 Abs. 2 und 39 SchG);
-e) die Abweisung eines Gesuches betreffend Lehrpraktikum (Art. 37
-SchG);
+Die Einsprache enthält eine kurze Darstellung des Sachverhalts, eine
+Begründung sowie ein Rechtsbegehren.
+2 Die Schulleitung lädt die Lehrperson dazu ein, innert kurzer Frist zur
+Einsprache schriftlich Stellung zu nehmen.
+3 Die Schulleitung behandelt das Verfahren zügig. Sie stellt den
+Sachverhalt fest, wobei sie nicht an den Inhalt der Einsprache gebunden ist.
+Sie kann die Eltern und, wenn die Umstände es rechtfertigen, die betroffene
+Schülerin oder den betroffenen Schüler anhören.
+4 Der Einspracheentscheid erfolgt schriftlich und wird kurz begründet.
+Art. 148
 
-32
+In Vertretung getroffene Entscheide (Art. 87 SchG)
 
-Reglement zum Schulgesetz
+Die Entscheide von Stellvertreterinnen und Stellvertretern der Schulleitung,
+welche die Stellung einer Schülerin oder eines Schülers beeinträchtigen
+oder zu beeinträchtigen vermögen, können nach Artikel 87 des
+Schulgesetzes bei der Direktion angefochten werden.
+
+53
+
+Obligatorische Schule – R
 
 411.0.11
 
-f) der Entscheid betreffend die Verweigerung der Beförderung am Ende
-des Schuljahres (Art. 39 SchG);
-g) die Anordnung einer Disziplinarmassnahme, ausser wenn einzig die
-Note 1 erteilt wird (Art. 42 SchG und Art. 67 bis 70 dieses
-Reglementes);
-h) die Verweigerung oder der Entzug der Bewilligung des Unterrichts zu
-Hause (Art. 104 SchG);
-i) die Verweigerung der Zustimmung zur Beanspruchung des
-schulpsychologischen, des logopädischen und des psychomotorischen
-Dienstes (Art. 107 Abs. 2 SchG);
-j) der Entscheid über eine Beschwerde gegen einen der obenerwähnten
-Entscheide, ausser wenn der Beschwerdeführer in vollem Umfang recht
-bekommt.
-III. Einsprache in finanziellen Angelegenheiten (Art. 117 SchG)
-Art. 106
-1 Die Einsprache gegen einen Entscheid in finanziellen Angelegenheiten
-enthält eine Darlegung der Tatsachen, der Gründe und der Beweismittel
-sowie die Anträge.
-2 Die Direktion ermittelt die Tatsachen ohne Bindung an den Inhalt der
-Einsprache.
-3 Der Einspracheentscheid wird schriftlich gefällt, und er ist kurz zu
-begründen.
-IIIa. Entscheide über die Organisation und den Betrieb der Schulen und
-des Unterrichts (Art. 118 Abs. 3 SchG)
-Art. 106a
-Entscheide über die Organisation und den Betrieb der Schulen und des
-Unterrichts sind:
-a) die Anerkennung eines Schülertransports (Art. 6 Abs. 2 SchG und Art.
-5-11 RSchG);
-b) die Bewilligung des Unterrichts durch zwei Lehrer in einer Klasse (Art.
-15 Abs. 3 und 17 Abs. 2 RSchG);
-c) die Gewährung einer pädagogischen Unterstützung des Kindergartenoder Primarlehrers (Art. 19 RSchG);
-d) die Schaffung von zwei Abteilungen und von Unterrichtsgruppen in
-einer Orientierungsschule (Art. 21 RSchG);
-33
+Art. 149
 
-Reglement zum Schulgesetz
-
-411.0.11
-
-e) die Gewährung der Unterstützung durch einen Klein- und
-Werkklassenlehrer in einer ordentlichen Klasse (Art. 19 Abs. 4 SchG
-und 26 RSchG);
-f) die Organisation des Schuljahres (Art. 27-31 RSchG);
-g) die Festlegung des Schulkalenders (Art. 22 und 23 SchG);
-h) die Gewährung eines Urlaubes an eine Klasse oder an eine Schule (Art.
-32 RSchG);
-i) die Errichtung, die Zusammenlegung, die Teilung und die Aufhebung
-von Klassen (Art. 29 Abs. 1 und 3 SchG);
-j) die Ermächtigung, für die Schaffung und die Führung einer
-Orientierungsschule eine Gemeindeübereinkunft abzuschliessen und die
-Genehmigung dieser Vereinbarung (Art. 72 Abs. 3 SchG);
-k) die Anerkennung der schulpsychologischen, logopädischen und
-psychomotorischen Dienste (Art. 100 RSchG).
-IV. Aufsichtsbeschwerde der Eltern (Art. 119 SchG)
-Art. 107
-
-Zuständige Behörden
-
-1 Beschwerdebehörden sind:
-
-a) im Kindergarten und in der Primarschule der Schulinspektor und in der
-Orientierungsschule
-der
-Schuldirektor,
-wenn
-sich
-die
-Aufsichtsbeschwerde gegen Handlungen oder Unterlassungen eines
-Lehrers richtet;
-b) der
-Inspektor
-der
-Orientierungsschule,
-wenn
-sich
-die
-Aufsichtsbeschwerde gegen Handlungen oder Unterlassungen eines
-Schuldirektors richtet.
+Aufsichtsbeschwerde der Eltern (Art. 88 SchG)
+a) zuständige Beschwerdeinstanzen
+1 Aufsichtsbeschwerdebehörden sind:
+a) die Schulleiterin oder der Schulleiter der Primarschule oder an der
+Orientierungsschule die Schuldirektorin oder der Schuldirektor bei
+Beschwerden gegen Handlungen oder Unterlassungen einer Lehrperson
+oder einer stellvertretenden Schulleiterin oder eines stellvertretenden
+Schulleiters oder einer stellvertretenden Schuldirektorin oder eines
+stellvertretenden Schuldirektors;
+b) die Schulinspektorin oder der Schulinspektor bei Beschwerden gegen
+Handlungen oder Unterlassungen einer Schulleiterin oder eines
+Schulleiters der Primarschule oder einer Schuldirektorin oder eines
+Schuldirektors;
+c) das Amt bei Beschwerden gegen Handlungen oder Unterlassungen
+einer Schulinspektorin oder eines Schulinspektors.
 2 Die Direktion ist zuständig für die Beurteilung einer Beschwerde gegen
-den Entscheid, der die Aufsichtsbeschwerde als unzulässig erklärt oder
-abweist oder dem Beschwerdeführer Verfahrenskosten auferlegt.
-Art. 108
+den Entscheid der Schulbehörde, mit dem die Aufsichtsbeschwerde für
+unzulässig oder unbegründet erklärt wird oder der Beschwerdeführerin oder
+dem Beschwerdeführer Verfahrenskosten auferlegt werden.
+Art. 150
 
-Verfahren der Aufsichtsbeschwerde
+b) Verfahren
+
+1 Die Aufsichtsbeschwerde wird in schriftlicher Form, mit Datum versehen
+
+und eigenhändig unterschrieben bei der zuständigen Behörde eingereicht.
+Sie enthält eine kurze Darlegung des Sachverhalts und der Gründe.
+2 Die Beschwerdebehörde stellt den Sachverhalt fest; sie verlangt von der
+Person, gegen die sich die Beschwerde richtet, innert kurzer Frist schriftlich
+Stellung zu nehmen. Sie kann die Eltern und, wenn die Umstände es
+rechtfertigen, die betroffene Schülerin oder den betroffenen Schüler
+anhören.
+3 Der Entscheid über die Aufsichtsbeschwerde erfolgt schriftlich und wird
+kurz begründet.
+Art. 151
+
+c) Verfahrenskosten
+
+Verfahrenskosten sind die aus der Instruktion hervorgegangenen Auslagen,
+insbesondere
+die
+Kosten
+für
+die
+Beweiserhebung,
+die
+Reiseentschädigungen und die Honorare Dritter.
+
+54
+
+Obligatorische Schule – R
+
+Art. 152
+
+411.0.11
+
+Einsprache gegen Finanzierungsentscheide (Art. 91 SchG)
+
+1 Die Einsprache gegen einen Entscheid in finanziellen Angelegenheiten
+
+enthält eine Darlegung der Tatsachen, der Gründe und der Beweismittel
+sowie ein Rechtsbegehren.
+2 Die Direktion behandelt das Verfahren zügig und stellt den Sachverhalt
+fest, wobei sie nicht an den Inhalt der Einsprache gebunden ist.
+3 Der Einspracheentscheid erfolgt schriftlich und wird kurz begründet.
+Art. 153
+
+Entscheide zur Organisation und zum Betrieb der Schulkreise
+(Art. 92 Abs. 2 SchG)
+Entscheide zur Organisation und zum Betrieb der Schulkreise sind:
+a) die Eröffnung, Schliessung oder Beibehaltung von Klassen (Art. 52–
+54);
+b) die Abweichung von den Bedingungen eines Schulkreises (Art. 59 Abs.
+2 SchG);
+c) die Genehmigung zur Zusammenarbeit mit Gemeinden anderer Kantone
+für die Bildung eines Schulkreises (Art. 59 Abs. 3 SchG);
+d) die Verfügung zur Bildung eines Schulkreises (Art. 60 Abs. 2 SchG);
+e) die Genehmigung der geografischen Grenzen der Schulen eines
+Schulkreises (Art. 60 Abs. 3 SchG);
+f) die Bewilligung einer Gemeindeübereinkunft für die Schaffung und den
+Betrieb einer Orientierungsschule und die Genehmigung der
+entsprechenden Vereinbarung (Art. 61 Abs. 2 SchG);
+g) die
+Anerkennung
+logopädischer,
+psychologischer
+und
+psychomotorischen Dienste (Art. 129).
+11. KAPITEL
+Kantonale Behörden
+Art. 154
+
+Monitoring des Schulsystems (Art. 96 Abs. 1 SchG)
 
 1
 
-Die Aufsichtsbeschwerde ist bei der zuständigen Behörde schriftlich
-einzureichen. Sie enthält eine kurze Darlegung der Tatsachen und der
-Gründe.
-2 Die Beschwerdebehörde ermittelt die Tatsachen; sie hört die Person an,
-gegen die sich die Aufsichtsbeschwerde richtet, die Eltern sowie, wenn die
-Umstände es rechtfertigen, den betroffenen Schüler.
+Das Schulsystem wird regelmässig evaluiert, um damit zur
+Qualitätssicherung beizutragen.
+2 Die Direktion richtet ein Evaluationskonzept mit quantitativen und
+qualitativen Indikatoren ein, mit denen das Schulsystem beobachtet,
+analysiert und reguliert werden kann.
 
-34
-
-Reglement zum Schulgesetz
+55
 
 411.0.11
 
-3
+Obligatorische Schule – R
 
-Der Beschwerdeentscheid wird schriftlich gefällt; er ist kurz zu
-begründen.
-Art. 109
+12. KAPITEL
+Schlussbestimmungen
+Art. 155 Schulordnung (Art. 27)
+Die Schulen müssen bis 1. August 2018 eine Schulordnung erlassen.
+Art. 156
 
-Verfahrenskosten
+Wöchentliche Unterrichtszeit (Art. 30 und 35)
 
-Verfahrenskosten sind die besonders durch die Untersuchung der
-Aufsichtsbeschwerde verursachten Auslagen, namentlich die Kosten, die
-durch die Beweisführung entstanden sind, die Reiseentschädigungen und
-die Honorare Dritter.
-ZEHNTES KAPITEL
-Schulinspektoren
-Art. 110 Inspektoratskreise (Art. 123 SchG)
-Die Inspektoratskreise werden durch einen Sonderbeschluss des Staatsrates
-festgesetzt.
-Art. 111
+Die Schulkreise müssen bis 1. August
+Unterrichtslektionen der 3H und 4H anpassen.
+Art. 157
 
-Schulinspektorenkonferenz (Art. 126 SchG)
-a) Kantonalkonferenz
-1 Die kantonale Schulinspektorenkonferenz versammelt sich jedesmal,
-wenn es ihr Präsident als nötig erachtet. Sie ist überdies auf Ersuchen von
-drei Mitgliedern einzuberufen. Die Direktion kann sie auch einberufen.
-2 Der Vertreter der Direktion kann an den Sitzungen mit beratender Stimme
-teilnehmen.
-Art. 112
+2018
 
-b) Regionalkonferenzen
+die
 
-1 Die Schulinspektoren jeder Sprachregion bilden eine Regionalkonferenz.
-2
+Anzahl
 
-Jede Regionalkonferenz dient der gegenseitigen Information der
-Schulinspektoren der Region und der Koordination ihrer Tätigkeiten.
-3 Jede Regionalkonferenz wird in den wichtigen Angelegenheiten, die die
-Region betreffen, von der Direktion befragt, die ihr ausserdem besondere
-Arbeiten übertragen kann.
-4 Die Regionalkonferenzen organisieren sich selber; die Direktion kann sie
-einberufen.
-5
-Der Vertreter der Direktion kann an den Sitzungen der
-Regionalkonferenzen mit beratender Stimme teilnehmen.
-Art. 113
+Halbklassenunterricht (Art. 51)
 
-c) Sonderkonferenzen
+Die Schulleitungen müssen bis 1. August 2018 den Unterricht gemäss
+Artikel 51 organisieren.
+Art. 158
 
-Jede Schulinspektorenkonferenz kann für gewisse Unterrichtsstufen oder
-für ein bestimmtes Unterrichtsfach eine Sonderkonferenz bilden.
+Aufhebung bisherigen Rechts
 
-35
+Aufgehoben werden:
+a) das Ausführungsreglement vom 16. Dezember 1986 zum Schulgesetz
+(RSchG, SGF 411.0.11);
+b) der Beschluss vom 9. Januar 1973 über die Einführung des
+Westschweizer Lehrplanes in den ersten vier Primarklassen (SGF
+411.21.52);
+c) der Beschluss vom 1. Oktober 1979 betreffend die Genehmigung des
+Lehrplans für die 5. und 6. Klasse der Primarschule französischer
+Sprache (SGF 411.21.53);
+d) der Beschluss vom 17. Februar 1986 über die Annahme der
+Rahmenprogramme für die französischsprachigen Orientierungsschulen
+(SGF 411.31.52);
+e) die Verordnung vom 20. Dezember 2005 über die Entschädigung der
+Schulleiterinnen und Schulleiter des Kindergartens und der
+Primarschule (SGF 415.4.21);
+f) die Verordnung vom 27. Juni 2006 über die Entschädigung der
+Stellvertreterinnen
+und
+Stellvertreter
+der
+Direktion
+der
+Orientierungsschulen (SGF 415.4.22);
+g) der Beschluss vom 30. September 1974 betreffend die Auszahlung der
+Besoldungen an die Lehrerschaft der IV-Hilfsklassen (SGF 415.4.62);
+h) der Beschluss vom 7. Juni 1982 über die Einrichtung eines
+Koordinationsausschusses für den Schüleraustausch (SGF 417.12);
+i) das Reglement vom 7. Januar 1986 des Fonds der Schüleraustausche
+(SGF 417.16).
+56
 
-Reglement zum Schulgesetz
+Obligatorische Schule – R
+
+Art. 159
 
 411.0.11
 
-ELFTES KAPITEL
-Erziehungsrat
-Art. 114 Arbeitsweise des Erziehungsrates (Art. 128 SchG)
-1 Der Erziehungsrat versammelt sich jedesmal, wenn es sein Präsident als
-nötig erachtet. Er ist überdies auf Ersuchen von fünf Mitgliedern
-einzuberufen. Die Direktion kann ihn auch einberufen.
-2 Der Erziehungsrat kann nur bei Anwesenheit der Mehrheit seiner
-Mitglieder beraten.
-3 Er entscheidet mit der Mehrheit der stimmenden Mitglieder. Der Präsident
-kann stimmen; bei Stimmengleichheit fällt er den Stichentscheid. Wenn
-drei Mitglieder es verlangen, ist die Abstimmung geheim.
-4 Die Unterkommissionen konstituieren sich selber. Eine Unterkommission
-versammelt sich jedesmal, wenn ihr Präsident es als nötig erachtet; sie ist
-überdies auf Ersuchen von drei Mitgliedern einzuberufen. Die Direktion
-kann die Unterkommission auch einberufen.
-5 Die Beratungen des Erziehungsrates und seiner Unterkommissionen
-werden protokolliert.
-6 Die Direktion besorgt das Sekretariat des Erziehungsrates und seiner
-Unterkommissionen.
-ZWÖLFTES KAPITEL
-Übergangs- und Schlussbestimmungen
-I. Schulkreise von Kerzers und Fräschels (Art. 130 SchG)
-Art. 115
+Änderung bisherigen Rechts
+
+Das Subventionsreglement vom 22. August 2000 (SGF 616.11) wird wie
+folgt geändert:
 …
-II. Aufhebung bisherigen Rechts
-Art. 116
-1 Es werden aufgehoben:
+Art. 160
 
-a) das allgemeine Reglement vom 27. Oktober 1942 für die Primarschulen
-des Kantons Freiburg;
-b) das allgemeine Reglement vom 21. Februar 1961 für die
-Sekundarschulen des Kantons Freiburg.
+Inkrafttreten
 
-36
+Dieses Reglement tritt am 1. August 2016 in Kraft, mit Ausnahme der
+Bestimmungen über die Anerkennung eines Schülertransports sowie die
+Modalitäten seiner Unentgeltlichkeit (Art. 10–16), für die noch zwei Jahre
+nach Inkrafttreten dieses Reglements das bisherige Recht gilt.
 
-Reglement zum Schulgesetz
-
-411.0.11
-
-2 Es werden ausserdem aufgehoben:
-
-a) der Beschluss vom 8. März 1907 betreffend die Gründung eines
-gemeinschaftlichen Schulkreises für die Gemeinden Bussy und Sévaz;
-b) der Beschluss vom 23. September 1922 betreffend die Abgrenzung der
-Inspektoratskreise für den weiblichen Unterricht;
-c) der Beschluss vom 26. Januar 1954 betreffend die Organisation der
-Studienkommission des Kantons Freiburg;
-d) der Beschluss vom 30. Juli 1965 betreffend den Anschluss der
-Regionalschulen an die Sekundarschulen als landwirtschaftliche oder
-technische Abteilungen;
-e) das Reglement vom 23. April 1968 zur Erlangung des Pädagogischen
-Fähigkeitsausweises (PFA);
-f) das Reglement vom 12. Juli 1968 betreffend Diplom für
-Abschlussklassenlehrer;
-g) die Ausführungsverordnung vom 29. Februar 1972 zum Gesetz vom 2.
-Juli 1971 betreffend die Anwendung des Konkordates über die
-Schulkoordination vom 29. Oktober 1970;
-h) das Reglement vom 11. Dezember 1972 zur Erlangung des
-Zeichenlehrerdiploms;
-i) der Ausführungsbeschluss vom 18. Juni 1973 zum Gesetz vom 13. Mai
-1971 betreffend die Auszahlung der Besoldungen der Lehrerschaft der
-Primarschulen und die diesbezügliche Lastenverteilung;
-j) der Beschluss vom 10. Dezember 1973 betreffend Bau und
-Umänderung von Wohnungen, die für das Lehrpersonal bestimmt sind;
-k) der Beschluss vom 17. September 1973 über die Eingliederung der
-Abschlussklassen und des Hauswirtschaftsunterrichtes in die
-Sekundarschulen (Orientierungsstufe);
-l) der Beschluss vom 29. September 1975 betreffend die
-Schulversäumnisse von Schülern, die der Schulpflicht unterstellt sind;
-m) der Beschluss vom 10. November 1975 betreffend die Bestimmung der
-Begriffe «Bezirkssekundarschule» und «Gemeindesekundarschule» der
-Orientierungsstufe;
-n) der Beschluss vom 8. Mai 1978 betreffend die Gestaltung der
-deutschsprachigen Schulen der Orientierungsstufe;
-o) die Richtlinien vom 8. Mai 1978 zur Gestaltung der deutschsprachigen
-Schulen der Orientierungsstufe;
-
-37
-
-Reglement zum Schulgesetz
-
-411.0.11
-
-p) der Beschluss vom 24. September 1979 betreffend die Organisation und
-die Aufsicht der Logopädie;
-q) der Beschluss vom 9. Oktober 1979 betreffend die Übernahme der
-Untersuchungs- und Behandlungskosten von Sprachgebrechen, die
-nicht in den Bereich der Invalidenversicherung gehören;
-r) die Ausführungsverordnung vom 22. Januar 1980 zum Gesetz vom 27.
-November 1979 betreffend Ergänzung des Gesetzes vom 2. Juli 1971
-betreffend die Anwendung des Konkordates über die Schulkoordination
-vom 29. Oktober 1970;
-s) der Beschluss vom 26. Mai 1981 betreffend die Anwendung des
-Gesetzes vom 24. September 1980 über die Beteiligung des Staates an
-der Finanzierung gewisser Schülertransporte der Schulen der
-Orientierungsstufe;
-t) der Beschluss vom 23. Juni 1981 betreffend eine monatliche Zulage an
-die Lehrer, die vor dem 65., aber nach dem 62. Altersjahr in den
-Ruhestand treten;
-u) der Beschluss vom 28. Dezember 1981 über die Ausführung des
-Gesetzes vom 25. September 1981 betreffend die Lasten und die
-Bezahlung von Kosten bezüglich der Primarschulen und der
-Kindergärten;
-v) der Beschluss vom 1. Juni 1982 über die pädagogische Unterstützung
-der Primarlehrer, die mehrstufige Klassen führen;
-w) der Beschluss vom 11. Januar 1983 über die Eröffnung von
-progymnasialen
-Abteilungen
-(Sekundarklassen
-A
-oder
-Unterrichtsgruppen A) an den Schulen der Orientierungsstufe und die
-Eingliederung der Progymnasien in diese Schulen;
-x) der Beschluss vom 2. Mai 1983 über den halbzeitlichen Unterricht in
-den Primarklassen;
-y) der Beschluss vom 22. Mai 1984 betreffend die progymnasiale
-Abteilung der französischsprachigen Orientierungsschule;
-z) der Beschluss vom 17. September 1984 über die Einsetzung einer
-kantonalen Kommission für Schülerbestände und Schülertransporte.
-III. Inkrafttreten (Art. 134 SchG)
-Art. 117
-1 Dieses Reglement tritt am 1. August 1987 in Kraft.
-
-38
-
-Reglement zum Schulgesetz
-
-411.0.11
-
-2
-
-Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
-
-39
+57
