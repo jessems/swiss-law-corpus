@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405b"
 title: "Verordnung über die Übertrittsverfahren in der Volksschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/61575/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/61576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11633"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 405b
 Verordnung
 über die Übertrittsverfahren in der Volksschule
-vom 15. Mai 2007 (Stand 1. August 2012)
+vom 15. Mai 2007 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 16 Absatz 3 des Gesetzes über die Volksschulbildung vom 22. März
@@ -171,8 +171,7 @@ Nr. 405b
 4
 
 Kommen Klassenlehrperson, Erziehungsberechtigte und Lernende im Fall einer Zuweisung in das Kurzzeitgymnasium zum Schluss, dass die Voraussetzungen für einen
-Übertritt nicht gegeben sind, leitet die Klassenlehrperson die Übertrittsakten gemäss Absatz 1 an die Schulleitung der Sekundarschule zur Bestätigung weiter. Gegen diese
-Bestätigung kann nicht Beschwerde geführt werden. *
+Übertritt nicht gegeben sind, leitet die Klassenlehrperson die Übertrittsakten gemäss Absatz 1 an die Schulleitung der Sekundarschule zur Bestätigung weiter. Gegen diese Bestätigung kann nicht Beschwerde geführt werden. *
 
 § 9
 
@@ -271,23 +270,19 @@ b.
 die Einschätzung der oder des Lernenden, welche durch Klassenlehrperson und
 Erziehungsberechtigte im Beurteilungsbogen festgehalten wird,
 c.
-die aus dem Beurteilungsbogen ersichtliche Entwicklung der fachlichen und
-fächerübergreifenden Leistungen, Verhaltensweisen und Einstellungen der oder
-des Lernenden sowie die künftige Entwicklung der oder des Lernenden, wie sie
-durch Erziehungsberechtigte und Klassenlehrperson begründet eingeschätzt wird,
-und
+die aus dem Beurteilungsbogen ersichtliche Entwicklung der fachlichen und fächerübergreifenden Leistungen, Verhaltensweisen und Einstellungen der oder des
+Lernenden sowie die künftige Entwicklung der oder des Lernenden, wie sie durch
+Erziehungsberechtigte und Klassenlehrperson begründet eingeschätzt wird, und
 d.
 die Zeugnisnoten der übrigen Fächer des 1. und 2. Semesters der 5. Klasse sowie
 des 1. Semesters der 6. Klasse.
+3
+Bei Lernenden mit individuell reduzierten Lernzielen wird anstelle der Zeugnisnote der
+Lernbericht berücksichtigt. *
 
 6
 
 Nr. 405b
-
-3
-
-Bei Lernenden mit individuell reduzierten Lernzielen wird anstelle der Zeugnisnote der
-Lernbericht berücksichtigt. *
 
 § 15a *
 
@@ -302,8 +297,7 @@ c.
 Niveau B: 4,5
 d.
 Niveau C: weniger als 4,5
-e.
-Niveau D: individuelle Lernziele in mindestens zwei der drei Fächer
+e. * …
 2
 Für die Niveauzuteilung in den Niveaufächern sind im kooperativen und im integrierten Modell die Zeugnisnoten in den entsprechenden Fächern im 1. Semester der 6. Klasse massgebend:
 a.
@@ -403,8 +397,7 @@ für das Kurzzeitgymnasium festzustellen.
 2
 
 Grundlagen für den Übertrittsentscheid sind: *
-a. * die Leistungen der Lernenden in den Niveaufächern (Deutsch, Mathematik,
-Französisch, Englisch) sowie im Fach Naturlehre,
+a. * die Leistungen der Lernenden in den Niveaufächern (Deutsch, Mathematik, Französisch, Englisch) sowie im Fach Naturlehre,
 b.
 die Erreichung der Lernziele der 2. Klasse der Sekundarschule gemäss der Selbstbeurteilung durch die Lernenden und der Fremdbeurteilung durch die Lehrpersonen mit Hilfe des Beurteilungsbogens,
 
@@ -645,6 +638,7 @@ Titel 2
 § 15 Abs. 1
 § 15 Abs. 3
 § 15a
+§ 15a Abs. 1, e.
 § 18 Abs. 2
 § 19
 § 20
@@ -683,6 +677,7 @@ Beschlussdatum
 07.06.2011
 12.04.2011
 07.06.2011
+24.05.2016
 07.06.2011
 07.06.2011
 07.06.2011
@@ -721,6 +716,7 @@ Inkrafttreten
 01.08.2012
 01.08.2011
 01.08.2012
+01.08.2016
 01.08.2012
 01.08.2012
 01.08.2012
@@ -759,6 +755,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -797,6 +794,7 @@ G 2011 174
 G 2011 174
 G 2011 135
 G 2011 174
+G 2016 83
 G 2011 174
 G 2011 174
 G 2011 174
@@ -856,6 +854,7 @@ Beschlussdatum
 07.06.2011
 06.03.2012
 06.03.2012
+24.05.2016
 
 Inkrafttreten
 01.08.2007
@@ -894,6 +893,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.08.2016
 
 Element
 Erlass
@@ -932,6 +932,7 @@ Titel 2
 § 33
 § 23 Abs. 2, a.
 § 23a
+§ 15a Abs. 1, e.
 
 Änderung
 Erstfassung
@@ -970,6 +971,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 Fundstelle G
 G 2007 69
@@ -1008,3 +1010,4 @@ G 2011 174
 G 2011 174
 G 2012 78
 G 2012 78
+G 2016 83
