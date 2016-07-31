@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.53"
 title: "Informatikverordnung"
 lang: "de"
-version: "2011-02-05"
-source: "https://www.lexfind.ch/tolv/114519/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/114529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21060"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Informatikverordnung
 (ITV)
-Vom 29. Juni 2004 (Stand 5. Februar 2011)
+Vom 29. Juni 2004 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 47 Abs. 1 Bst. c und d der Kantonsverfassung 1) und § 2 Abs. 1
@@ -137,19 +137,17 @@ Kleinanwendungen. Standardprodukte werden Individuallösungen vorgezogen.
 Informatik-Basisdienste
 1
 Das AIO sorgt für die Planung, die Realisierung, den Betrieb, den Support
-und die Sicherheit des kantonalen Netzwerks, der Server und Arbeitsplatzeinrichtungen sowie amtsübergreifender Fachanwendungen.
+und die Sicherheit des kantonalen Netzwerks, der Server und Arbeitsplatzeinrichtungen, der Anlagen der Telefonie inklusive Endgeräte sowie
+amtsübergreifender Fachanwendungen. *
 2
 Die Schulen stellen die Basisdienste für die von den Schülerinnen und
-Schülern benutzten Server und Arbeitsplatzeinrichtungen selber sicher. Das
-Hochbauamt betreibt die Anlagen der Telefonie. *
+Schülern benutzten Server und Arbeitsplatzeinrichtungen selber sicher. *
 3
-Die Zuger Polizei *
-a) kann die Basisdienste für ihre Server und Arbeitsplatzeinrichtungen
-bis zur erfolgten Umsetzung ihrer eigenen Strategischen Informatikplanung 2010–2013 selber sicherstellen;
-b) regelt gemeinsam mit dem AIO die Übergabe ihrer Server und
-Arbeitsplatzeinrichtungen an das AIO;
-c) vereinbart mit dem AIO die Sicherheitsstandards für den Betrieb der
-Basisdienste.
+Die Zuger Polizei stellt den Betrieb ihrer Fachanwendungen und spezifischen Systeme selber sicher. Die Planung und Beschaffung spezifischer
+Fachanwendungen und Systeme erfolgt in Koordination mit dem AIO gemäss den kantonalen IT-Architekturen und IT-Standards. *
+a) * …
+b) * …
+c) * …
 § 11
 Informatik-Zusatzdienste
 1
@@ -331,6 +329,10 @@ Beschluss
 28.09.2010
 28.09.2010
 01.02.2011
+07.06.2016
+07.06.2016
+07.06.2016
+07.06.2016
 
 Inkrafttreten
 01.07.2004
@@ -341,6 +343,18 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 05.02.2011
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+
+07.06.2016
+
+01.08.2016
+
+07.06.2016
+
+01.08.2016
 
 Element
 Erlass
@@ -351,6 +365,15 @@ Erlass
 § 10 Abs. 3
 § 16a
 § 6 Abs. 3
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 10 Abs. 3,
+a)
+§ 10 Abs. 3,
+b)
+§ 10 Abs. 3,
+c)
 
 Änderung
 Erstfassung
@@ -361,6 +384,10 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 28, 137
@@ -371,6 +398,18 @@ GS 30, 597
 GS 30, 597
 GS 30, 597
 GS 31, 47
+GS 2016/020
+GS 2016/020
+GS 2016/020
+GS 2016/020
+
+aufgehoben
+
+GS 2016/020
+
+aufgehoben
+
+GS 2016/020
 
 9
 
@@ -383,8 +422,14 @@ Erlass
 § 5 Abs. 1
 § 5 Abs. 2
 § 6 Abs. 3
+§ 10 Abs. 1
+§ 10 Abs. 2
 § 10 Abs. 2
 § 10 Abs. 3
+§ 10 Abs. 3
+§ 10 Abs. 3, a)
+§ 10 Abs. 3, b)
+§ 10 Abs. 3, c)
 § 16a
 
 10
@@ -395,8 +440,14 @@ Beschluss
 28.09.2010
 28.09.2010
 01.02.2011
+07.06.2016
 28.09.2010
+07.06.2016
 28.09.2010
+07.06.2016
+07.06.2016
+07.06.2016
+07.06.2016
 28.09.2010
 
 Inkrafttreten
@@ -405,8 +456,14 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 05.02.2011
+01.08.2016
 01.01.2011
+01.08.2016
 01.01.2011
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 01.01.2011
 
 Änderung
@@ -416,7 +473,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 
 GS Fundstelle
@@ -425,6 +488,12 @@ GS 30, 597
 GS 30, 597
 GS 30, 597
 GS 31, 47
+GS 2016/020
 GS 30, 597
+GS 2016/020
 GS 30, 597
+GS 2016/020
+GS 2016/020
+GS 2016/020
+GS 2016/020
 GS 30, 597
