@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/1781/show_as_json"
+version: "2016-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/2128/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Mittelschulgesetz
 
 (MSG)
 
-vom 12.06.1980 (Stand 07.08.2012)
+vom 12.06.1980 (Stand 01.08.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -43,6 +43,7 @@ als Gesetz:[^3]
 
 - a) Gymnasien;
 - b) Wirtschaftsmittelschulen;
+- b<sup>bis</sup>)\* Informatikmittelschulen;
 - c) Fachmittelschulen;
 - d) …
 
@@ -103,6 +104,7 @@ als Gesetz:[^3]
 
 - a) das Gymnasium;
 - b) die Wirtschaftsmittelschule;
+- b<sup>bis</sup>)\* die Informatikmittelschule;
 - c) die Fachmittelschule.
 
 <sup>2</sup> An der Kantonsschule am Burggraben St.Gallen kann zusätzlich ein Untergymnasium geführt werden.
@@ -128,6 +130,12 @@ als Gesetz:[^3]
 <sup>1</sup> Die Wirtschaftsmittelschule bereitet auf Berufe und höhere Ausbildungen, insbesondere in den Bereichen Wirtschaft und Dienstleistung, vor.
 
 <sup>2</sup> Sie schliesst an die dritte Sekundarklasse an, umfasst vier Jahreskurse samt Praktikum und Sprachaufenthalten und führt zur Diplomprüfung nach den Vorschriften des Bundes über die Berufsmaturität.
+
+###### Art. 10<sup>bis</sup>\* c<sup>bis</sup>) Informatikmittelschule
+
+<sup>1</sup> Die Informatikmittelschule bereitet auf Berufe und höhere Ausbildungen, insbesondere im Bereich Wirtschaftsinformatik, vor.
+
+<sup>2</sup> Sie schliesst an die dritte Sekundarklasse an, umfasst vier Jahreskurse einschliesslich Praktikum und führt zur Diplomprüfung nach den Vorschriften des Bundes über die Berufsmaturität.
 
 ###### Art. 11\* d) Fachmittelschule
 
@@ -612,6 +620,7 @@ nGS 16-17
 | Erlass | Grunderlass | 16-17 | 12.06.1980 | 01.08.1981 |
 | Art. 1, Abs. 3 | eingefügt | 24–20 | 26.05.1988 | *keine Angabe* |
 | Art. 2 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 2, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-069 | 09.08.2016 | 01.08.2016 |
 | Art. 3 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 4 | geändert | 29–31 | 12.08.1993 | *keine Angabe* |
 | Art. 4 | geändert | 37–55 | 26.05.2000 | *keine Angabe* |
@@ -621,8 +630,10 @@ nGS 16-17
 | Art. 6 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Gliederungstitel 2.1. | aufgehoben | 34–61 | 17.06.1999 | *keine Angabe* |
 | Art. 7 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 7, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-069 | 09.08.2016 | 01.08.2016 |
 | Art. 9 | geändert | 39–73 | 29.06.2004 | *keine Angabe* |
 | Art. 10 | geändert | 34–60 | 17.06.1999 | *keine Angabe* |
+| Art. 10<sup>bis</sup> | eingefügt | 2016-069 | 09.08.2016 | 01.08.2016 |
 | Art. 11 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 12 | aufgehoben | 34–61 | 17.06.1999 | *keine Angabe* |
 | Gliederungstitel 2.1.2. | aufgehoben | 34-61 | 17.06.1999 | *keine Angabe* |
@@ -830,6 +841,9 @@ nGS 16-17
 | 29.11.2011 | *keine Angabe* | Art. 88 | geändert | 47–38 |
 | 07.08.2012 | *keine Angabe* | Art. 28 | geändert | 47–86 |
 | 07.08.2012 | *keine Angabe* | Art. 29 | geändert | 47–86 |
+| 09.08.2016 | 01.08.2016 | Art. 2, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-069 |
+| 09.08.2016 | 01.08.2016 | Art. 7, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-069 |
+| 09.08.2016 | 01.08.2016 | Art. 10<sup>bis</sup> | eingefügt | 2016-069 |
 
 [^1]: ABl 1979, 1537.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
