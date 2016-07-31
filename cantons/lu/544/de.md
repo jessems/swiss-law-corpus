@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/52381/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/52384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gebühren an kantonalen Schulen, privaten
 Berufsfachschulen und den Hochschulen des
 Kantons Luzern
 (Schulgeldverordnung)
-vom 3. März 2015 (Stand 1. August 2015)
+vom 3. März 2015 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf die
@@ -157,6 +157,8 @@ Fr. 900.–
 3.
 freiwilliger Instrumental- oder Gesangsunterricht im Gruppenunterricht
 Fr. 450.–
+c.bis * Freiwilliger Sprachkurs Niveau B2
+Fr. 250.–
 d.
 Gebühren für Diplomerweiterungsstudien:
 1.
@@ -265,7 +267,8 @@ Gebühr für das gestalterische Aufnahmeverfahren in die Fachklasse Grafik, sofe
 im gleichen Zeitraum keine Gebühr gemäss § 6 Absatz 4b geleistet wurde
 Fr. 125.–
 2
-Es werden pro Schuljahr folgende Schulgelder erhoben:
+Es werden pro Schuljahr sowie für einsemestrige Bildungsgänge folgende Schulgelder
+erhoben: *
 a.
 Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
 Fr. 465.–
@@ -318,11 +321,11 @@ b.
 Fr. 620.–
 
 § 5
+1
 
 Berufsbildungszentrum Natur und Ernährung
-Schulgeld für den Lehrgang Allgemeinbildung für Erwachsene für ausserkantonale
-Lernende ohne kantonale Kostengutsprache: Fr. 2400.–.
-1
+
+…*
 
 2
 
@@ -340,97 +343,85 @@ Fr. 75.–
 § 6
 
 Berufsfachschulen
-Durch die Berufsfachschulen sind vom Lehrortskanton wie folgt Schulgelder zu erheben: Ansätze und Fälligkeit des Schulgeldes für den beruflichen Unterricht von Auszubildenden mit ausserkantonalem Lehrort richten sich nach der Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung
-(Berufsfachschulvereinbarung); von Lehrortskantonen, die die Berufsfachschulvereinbarung nicht unterzeichnet haben, wird ein Beitrag erhoben, wie er von diesen selbst bzw.
-ihren Schulen in Rechnung gestellt wird, mindestens aber in der Höhe des Beitrags der
-Berufsfachschulvereinbarung.
+Durch die Berufsfachschulen werden für die Berufsbildung folgende Schulgelder und
+Gebühren erhoben: *
+a. * Anmeldung und Repetition
+1.
+Lernende mit einem Lehrvertrag
+unentgeltlich
+2.
+Lernende ohne Lehrvertrag
+Fr. 200.–
+b. * Schulbesuch
+1.
+Lernende mit einem Lehrvertrag
+unentgeltlich
+2.
+Lernende ohne Lehrvertrag mit einer Zulassung zum Qualifikationsverfahren des Kantons Luzern
+unentgeltlich
 1
 
 6
 
 Nr. 544
+3.
 
+Lernende des Lehrgangs Allgemeinbildung für Erwachsene mit Wohnsitz
+im Kanton Luzern und einer Bewilligung der Dienststelle Berufs- und Weiterbildung
+unentgeltlich
+4.
+übrige Lernende: Betrag pro Semester- oder Jahreswochenlektion der anwendbaren Schulgeldvereinbarung, sofern der zuständige Kanton diese
+Kosten nicht übernimmt.
 2
-
-Durch die Berufsfachschulen sind von Lernenden ohne Lehrvertrag zu erheben:
-a.
-von Hospitantinnen und Hospitanten mit Ziel Abschluss Qualifikationsverfahren
-(Besuch einzelner Fächer, max. 5 Jahreswochenlektionen):
+Durch die Berufsfachschulen werden für die Berufsmaturität folgende Schulgelder und
+Gebühren erhoben: *
+a. * Vorbereitungskurse für die Aufnahmeprüfung: Die Gebühren werden je nach Dauer und Umfang von der Schulleitung im Rahmen von 100 bis 800 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
+1. * …
+2. * …
+2.1. * …
+2.2. * …
+b. * Aufnahmeprüfung
+Fr. 70.–
+1. * …
+2. * …
+2.1. * …
+2.2. * …
+c. * Anmeldung und Repetition
 1.
-Anmeldegebühr
-Fr. 200.–
+Lernende der lehrbegleitenden Bildungsangebote
+unentgeltlich
 2.
-für Schulbesuch:
+Lernende der berufsbegleitenden und Vollzeitbildungsangebote
+Fr. 200.–
+d. * Schulbesuch
+1.
+Lernende der lehrbegleitenden Bildungsangebote
+unentgeltlich
+2.
+Lernende der berufsbegleitenden und Vollzeitbildungsangebote
 2.1. Lernende mit Wohnsitz im Kanton Luzern
 unentgeltlich
-2.2. übrige Lernende: Beitrag pro Semester- oder Jahreswochenlektion gemäss
-anwendbaren Schulgeldvereinbarungen
-b.
-von Repetentinnen und Repetenten (Besuch einzelner Fächer zwecks Repetition
-der Lehrabschlussprüfung oder der Berufsmatura-Abschlussprüfung):
-1.
-Anmeldegebühr
-Fr. 200.–
-2.
-für Schulbesuch:
-2.1. Lernende mit ehemaligem Lehrort im Kanton Luzern (Repetition Qualifikationsverfahren im Kanton Luzern)
-unentgeltlich
-2.2. übrige Lernende: Beitrag pro Semester- oder Jahreswochenlektion gemäss
-anwendbaren Schulgeldvereinbarungen
+2.2. übrige Lernende: Betrag pro Semester- oder Jahreswochenlektion der anwendbaren Schulgeldvereinbarung, sofern der zuständige Kanton diese
+Kosten nicht übernimmt.
 3
-Durch die Berufsfachschulen sind von Studierenden in Berufsmaturitätsangeboten für
-Berufsleute wie folgt Beiträge zu erheben: Die Beiträge für Studierende mit Wohnsitz
-ausserhalb des Kantons Luzern richten sich nach den anwendbaren Schulgeldvereinbarungen.
+Für den beruflichen Unterricht für Lernende aus anderen Lehrorts- beziehungsweise
+Wohnsitzkantonen werden wie folgt Kantonsbeiträge erhoben: *
+a. * Vereinbarungskantone: anwendbarer Betrag gemäss Berufsfachschulvereinbarung,
+b. * Kantone, welche der Berufsfachschulvereinbarung nicht beigetreten sind: Beitrag,
+wie er von diesen beziehungsweise ihren Schulen in Rechnung gestellt wird, mindestens aber in der Höhe des anwendbaren Betrags der Berufsfachschulvereinbarung.
 4
-
-Durch die Berufsfachschulen sind von Lernenden und Studierenden zu erheben:
-a.
-Vorbereitungskurse für die Aufnahmeprüfung in Berufsmaturitätsangebote: Die
-Gebühren werden je nach Dauer und Umfang von der Schulleitung im Rahmen
-von 100 bis 800 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
-b.
-Gebühr für die Aufnahmeprüfung in Berufsmaturitätsangebote
-Fr. 200.–
+…*
 5
-Es werden folgende Gebühren für die Nachholbildung erhoben:
-a.
-Gebühr für Aufnahmeverfahren (gesamter Lehrgang mit Abschluss Fähigkeitszeugnis)
-Fr. 200.–
-b.
-Besuch einzelner Fächer mit Ziel Abschluss Qualifikationsverfahren:
-1.
-Lernende mit Wohnsitz im Kanton Luzern
-unentgeltlich
-2.
-übrige Lernende: Beitrag pro Semester- oder Jahreswochenlektion gemäss
-anwendbaren Schulgeldvereinbarungen
+
+…*
+
 6
-Es werden folgende Gebühren für Validierungsverfahren erhoben:
-a.
-Phase 1 Information/Beratung
-unentgeltlich
-b.
-Phase 2 Bilanzierung
-Fr. 250.–
-c.
-Phase 3 Beurteilung
-Fr. 250.–
-d.
-Phase 4 Validierung
-1.
-Ergänzende Bildung von Lernenden mit Wohnsitz im Kanton Luzern: unentgeltlich
-2.
-Ergänzende Bildung der übrigen Lernenden: Beitrag pro Semester- oder
-Jahreswochenlektion gemäss anwendbaren Schulgeldvereinbarungen oder
-Empfehlungen Schweizerischer Berufsbildungsämterkonferenz
+
+…*
 
 Nr. 544
-e.
-
-Phase 5 Zertifizierung
 
 7
-unentgeltlich
 
 § 7
 
@@ -506,17 +497,18 @@ Fr. 250.– (im Wiederholungsfall: Fr. 125.–)
 2.
 Bachelor-Abschlussprüfung
 Fr. 400.– (im Wiederholungsfall: Fr. 200.–)
+3.
+Master-Abschlussprüfung, Prüfung Erweiterungsdiplom oder Lehrdiplom
+Sekundarstufe II
+Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
 1
 
 8
 
 Nr. 544
-3.
 
-Master-Abschlussprüfung, Prüfung Erweiterungsdiplom oder Lehrdiplom
-Sekundarstufe II
-Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
 c.
+
 Gymnasien und Maturitätsschule für Erwachsene:
 1.
 Maturitätsprüfung
@@ -574,10 +566,6 @@ auch ein unter der Schulgeldverordnung für das Schuljahr 2007/2008 begründeter
 Wohnsitz.
 1
 
-Nr. 544
-
-9
-
 § 13
 
 Weitere Kosten
@@ -586,6 +574,16 @@ den Schulleitungen in Rechnung gestellt. Vorbehalten bleiben § 39 der Verordnun
 Gesetz über die Gymnasialbildung vom 19. Juni 20018 sowie § 33 der Verordnung zum
 Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni 20069.
 1
+
+8
+9
+
+SRL Nr. 502
+SRL Nr. 432
+
+Nr. 544
+
+9
 
 § 14
 
@@ -606,10 +604,10 @@ Turn- und Sportbetrieb, aus Verlusten der Schulbibliothek sowie für allfällige
 Rechnungstellung
 Die Schul- und Studiengelder sowie die Gebühren werden ab Beginn des Schul- oder
 Studienjahres beziehungsweise des Semesters fällig. Sie sind durch die Schulleitungen
-bis spätestens Ende Oktober beziehungsweise Ende Februar in Rechnung zu stellen; die
-Prüfungs- und Diplomgebühren sind dem Bildungs- und Kulturdepartement zu überweisen. Die Gebühr für ein Aufnahmeverfahren ist separat in Rechnung zu stellen und zu
-begleichen. Die Universität Luzern und die Pädagogische Hochschule Luzern erheben
-die Schul- und Studiengelder sowie die Gebühren auf eigene Rechnung.
+bis spätestens Ende Oktober beziehungsweise Ende Februar in Rechnung zu stellen. Die
+Gebühr für ein Aufnahmeverfahren ist separat in Rechnung zu stellen. Die Universität
+Luzern und die Pädagogische Hochschule Luzern erheben die Schul- und Studiengelder
+sowie die Gebühren auf eigene Rechnung. *
 1
 
 § 17
@@ -619,16 +617,6 @@ Lernende und Studierende, welche den Nachweis über die termingerechte Bezahlung
 der Gebühren für Aufnahmeverfahren und Prüfungen nicht erbringen, können von den
 Schulleitungen abgewiesen werden.
 1
-
-8
-9
-
-SRL Nr. 502
-SRL Nr. 432
-
-10
-
-Nr. 544
 
 § 18
 
@@ -644,6 +632,10 @@ Austritt vor Beginn des zweiten Semesters wird die Hälfte des Schul- oder Studi
 Aufnahmebestätigung und Abmeldung
 Die Schul- und Studiengelder, einschliesslich jener für den Instrumentalunterricht, werden auch geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der schriftlichen Aufnahmebestätigung der Schule erfolgt.
 1
+
+10
+
+Nr. 544
 
 § 20
 
@@ -673,10 +665,6 @@ und anderen Leistungsnachfragenden für schuldhaft verursachten Mehraufwand eine
 Gebühr von höchstens 50 Franken erheben, sofern dies im Voraus schriftlich angekündigt wurde.
 1
 
-Nr. 544
-
-11
-
 4 Schlussbestimmungen
 § 23
 
@@ -694,52 +682,312 @@ Die Verordnung tritt am 1. Juli 2015 in Kraft. Sie ist zu veröffentlichen.
 
 G 2007 517 (SRL Nr. 544)
 
-12
-
 Nr. 544
+
+11
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 § 2 Abs. 3, a.bis
+§ 2 Abs. 3, c.bis
+§ 4 Abs. 2
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1, a.
+§ 6 Abs. 1, b.
+§ 6 Abs. 2
+§ 6 Abs. 2, a.
+§ 6 Abs. 2, a., 1.
+§ 6 Abs. 2, a., 2.
+§ 6 Abs. 2, a., 2.1.
+§ 6 Abs. 2, a., 2.2.
+§ 6 Abs. 2, b.
+§ 6 Abs. 2, b., 1.
+§ 6 Abs. 2, b., 2.
+§ 6 Abs. 2, b., 2.1.
+§ 6 Abs. 2, b., 2.2.
+§ 6 Abs. 2, c.
+§ 6 Abs. 2, d.
+§ 6 Abs. 3
+§ 6 Abs. 3, a.
+§ 6 Abs. 3, b.
+§ 6 Abs. 4
+§ 6 Abs. 5
+§ 6 Abs. 6
+§ 16 Abs. 1
 
 Beschlussdatum
 03.03.2015
 12.05.2015
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
 
 Inkrafttreten
 01.07.2015
 01.08.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Änderung
 Erstfassung
 eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 
 Fundstelle G
 G 2015 94
 G 2015 204
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+
+12
 
 Nr. 544
-
-13
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 03.03.2015
 12.05.2015
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
 
 Inkrafttreten
 01.07.2015
 01.08.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 Erlass
 § 2 Abs. 3, a.bis
+§ 2 Abs. 3, c.bis
+§ 4 Abs. 2
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1, a.
+§ 6 Abs. 1, b.
+§ 6 Abs. 2
+§ 6 Abs. 2, a.
+§ 6 Abs. 2, a., 1.
+§ 6 Abs. 2, a., 2.
+§ 6 Abs. 2, a., 2.1.
+§ 6 Abs. 2, a., 2.2.
+§ 6 Abs. 2, b.
+§ 6 Abs. 2, b., 1.
+§ 6 Abs. 2, b., 2.
+§ 6 Abs. 2, b., 2.1.
+§ 6 Abs. 2, b., 2.2.
+§ 6 Abs. 2, c.
+§ 6 Abs. 2, d.
+§ 6 Abs. 3
+§ 6 Abs. 3, a.
+§ 6 Abs. 3, b.
+§ 6 Abs. 4
+§ 6 Abs. 5
+§ 6 Abs. 6
+§ 16 Abs. 1
 
 Änderung
 Erstfassung
 eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 
 Fundstelle G
 G 2015 94
 G 2015 204
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
