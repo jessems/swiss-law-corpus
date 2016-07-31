@@ -3,17 +3,19 @@ jurisdiction: "TG"
 number: "412.213"
 title: "Verordnung des Regierungsrates über die höhere Berufsbildung und die berufsorientierte Weiterbildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.213/versions/1119/show_as_json"
+version: "2016-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.213/versions/2430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18567"
 format: "lexwork"
 ---
 
 412.213
 
-Verordnung des Regierungsrates über die höhere Berufsbildung und die berufsorientierte Weiterbildung (BbW)
+Verordnung des Regierungsrates über die höhere Berufsbildung und die berufsorientierte Weiterbildung
 
-vom 25.11.2014 (Stand 01.01.2015)
+(BbW)
+
+vom 25.11.2014 (Stand 01.08.2016)
 
 # 1. Höhere Fachschulen
 
@@ -43,7 +45,7 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 ###### § 6 Ergänzendes Recht
 
-<sup>1</sup> Die §§ 4, 5, 8, 9, 10 und 31 der Verordnung des Regierungsrates über die berufliche Grundbildung[^1] gelten sinngemäss.
+<sup>1</sup> § 4, § 5, § 8 bis § 10 und § 31 der Verordnung des Regierungsrates über die berufliche Grundbildung (BbG)[^1] gelten sinngemäss.
 
 # 2. Besondere Bestimmungen für die Höhere Fachschule für Pflege
 
@@ -59,6 +61,10 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 <sup>2</sup> Die Konferenz unterstützt das Zusammenwirken der Bildungspartner und behandelt Fach- und Organisationsfragen der Schule.
 
+###### § 8a \* Aufnahmekommission
+
+<sup>1</sup> In Abweichung zu § 3 setzt das Departement eine Aufnahmekommission ein, welche das Aufnahmeverfahren durchführt und über die Aufnahme von Studierenden befindet.
+
 # 3. Weiterbildung
 
 ###### § 9 Weiterbildung an Bildungszentren
@@ -73,9 +79,9 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 <sup>1</sup> Das Amt unterstützt die Weiterbildung insbesondere durch:
 
-- 1. Information über die Angebote;
-- 2. Beratung in Fragen der Weiterbildung;
-- 3. Empfehlungen der Anbieter in Qualitätsfragen.
+- 1. Information über die Angebote
+- 2. Beratung in Fragen der Weiterbildung
+- 3. Empfehlungen der Anbieter in Qualitätsfragen
 
 ###### § 12 Vorbereitungskurse
 
@@ -95,8 +101,6 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 <sup>3</sup> Nicht von einem kantonalen Bildungszentrum angebotene Vorbereitungskurse gemäss § 12 werden nach den Finanzierungsgrundsätzen der Interkantonalen Fachschulvereinbarung (FSV)[^3] durch den Kanton mitfinanziert.
 
-*Diese Verordnung tritt auf den 1. Januar 2015 in Kraft.*
-
 48/2014
 
 # Änderungstabelle - Nach Paragraph
@@ -104,7 +108,8 @@ vom 25.11.2014 (Stand 01.01.2015)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
+| § 8a | 08.08.2016 | 01.08.2016 | eingefügt | 32/2016 |
 
-[^1]: 412.212
-[^2]: 412.620
-[^3]: 412.619
+[^1]: RB 412.212
+[^2]: RB 412.620
+[^3]: Heute: Regelung im Bundesrecht, vgl. Art. 52 Abs. 3 lit. d und Art. 56a des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz, BBG; SR 412.10)
