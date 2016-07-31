@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.14-1"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/134064/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/134065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Regionales Schulabkommen über die gegenseitige Aufnahme von
 Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
-vom 23.11.2007 (Stand 01.08.2015)
+vom 23.11.2007 (Stand 01.08.2016)
 
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
@@ -528,6 +528,17 @@ Sulgeneckstrasse 70
 3005 Bern
 Er ist auch auf Internet verfügbar unter:
 https://gesetzessammlungen.ag.ch/frontend/versions/2122
+Art. A2-2 *
+1
+Die Änderung vom 25. Februar 2016 des Anhangs II des RSA 2009 wird nur
+in Form eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
+Sie ist auch auf Internet verfügbar unter:
+www.nwedk.d-edk.ch/regionales-schulabkommen-rsa-2009-4
 
 Aarau , 23. November 2007
 
@@ -551,6 +562,7 @@ Beschluss
 04.03.2013
 26.02.2014
 25.02.2015
+25.02.2016
 
 Inkrafttreten
 01.06.2010
@@ -560,6 +572,7 @@ Inkrafttreten
 01.08.2013
 01.08.2014
 01.08.2015
+01.08.2016
 
 Element
 Erlass
@@ -569,6 +582,7 @@ Art. A2-1
 Art. A2-1
 Art. A2-1
 Art. A2-1
+Art. A2-2
 
 Änderung
 Erstfassung
@@ -578,6 +592,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 09-67
@@ -587,6 +602,7 @@ BAG-Fundstelle
 13-36
 14-39
 15-29
+16-034
 
 439.14-1
 
@@ -601,6 +617,7 @@ Art. A2-1
 Art. A2-1
 Art. A2-1
 Art. A2-1
+Art. A2-2
 
 Beschluss
 23.11.2007
@@ -610,6 +627,7 @@ Beschluss
 04.03.2013
 26.02.2014
 25.02.2015
+25.02.2016
 
 Inkrafttreten
 01.06.2010
@@ -619,6 +637,7 @@ Inkrafttreten
 01.08.2013
 01.08.2014
 01.08.2015
+01.08.2016
 
 Änderung
 Erstfassung
@@ -628,6 +647,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 09-67
@@ -637,3 +657,4 @@ BAG-Fundstelle
 13-36
 14-39
 15-29
+16-034
