@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.14-1"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/134064/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/134065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Convention scolaire régionale concernant l'accueil réciproque d'élèves et
 le versement de contributions (CSR 2009)
-du 23.11.2007 (état au 01.08.2015)
+du 23.11.2007 (état au 01.08.2016)
 
 Les cantons d'Argovie, de Bâle-Campagne, de Bâle-Ville, de Berne, de
 Fribourg, de Lucerne, de Soleure, du Valais et de Zurich, ci-après nommés
@@ -643,6 +643,17 @@ Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet à l'adresse suivante:
 https://gesetzessammlungen.ag.ch/frontend/versions/2122
+Art. A2-2 *
+1
+La modification du 25 février 2016 de l’annexe II à la CSR 2009 est publiée
+uniquement sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique du canton de Berne
+Secrétariat général
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet à l’adresse suivante:
+http://nwedk.d-edk.ch/regionales-schulabkommen-rsa-2009-4
 
 Aarau, le 23 novembre 2007
 
@@ -667,6 +678,7 @@ Décision
 04.03.2013
 26.02.2014
 25.02.2015
+25.02.2016
 
 Entrée en
 vigueur
@@ -677,6 +689,7 @@ vigueur
 01.08.2013
 01.08.2014
 01.08.2015
+01.08.2016
 
 Elément
 
@@ -691,6 +704,7 @@ Art. A2-1
 Art. A2-1
 Art. A2-1
 Art. A2-1
+Art. A2-2
 
 première version
 modifié
@@ -699,6 +713,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 
 09-67
 10-36
@@ -707,6 +722,7 @@ modifié
 13-36
 14-39
 15-29
+16-034
 
 13
 
@@ -724,6 +740,7 @@ Art. A2-1
 Art. A2-1
 Art. A2-1
 Art. A2-1
+Art. A2-2
 
 23.11.2007
 28.04.2010
@@ -732,6 +749,7 @@ Art. A2-1
 04.03.2013
 26.02.2014
 25.02.2015
+25.02.2016
 
 Entrée en
 vigueur
@@ -742,6 +760,7 @@ vigueur
 01.08.2013
 01.08.2014
 01.08.2015
+01.08.2016
 
 Modification
 
@@ -754,6 +773,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 
 09-67
 10-36
@@ -762,3 +782,4 @@ modifié
 13-36
 14-39
 15-29
+16-034
