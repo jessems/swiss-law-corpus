@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2014-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/1342/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/1559/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Schulgesetz \*
 
-Vom 7. Juli 1992 (Stand 1. August 2014)
+Vom 7. Juli 1992 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -38,6 +38,8 @@ beschliesst:
 <sup>2</sup> Unter dem Begriff Erziehungsberechtigte sind die oder der Inhaber der elterlichen Sorge oder auch Pflegeeltern zu verstehen, soweit die Vertretung der Erziehungsberechtigten zur Erfüllung ihrer Aufgabe angezeigt ist und keine abweichenden Anordnungen vorliegen (Art. 300 ZGB). \*
 
 <sup>3</sup> Unter dem Begriff Schule sind die Kindergarten-, Primar- und Sekundarstufe I zu verstehen, sofern nicht ausdrücklich eine Stufe oder eine Schulart ausgenommen ist. \*
+
+<sup>3a</sup> Die Grundstufe umfasst die Kindergarten- und das erste Jahr der Primarstufe. Die Basisstufe umfasst die Kindergarten- und die ersten beiden Jahre der Primarstufe. \*
 
 ###### § 3 Einschreibung / Anmeldung
 
@@ -106,11 +108,13 @@ beschliesst:
 
 ###### § 7 \* Kooperative Oberstufe
 
-<sup>1</sup> Niveaukurse mit zwei unterschiedlichen Leistungsanforderungen werden in Mathematik und in Französisch geführt. Die Gemeinden können zusätzlich Niveaukurse in Deutsch anbieten. \*
+<sup>1</sup> Niveaukurse mit zwei unterschiedlichen Leistungsanforderungen werden in Mathematik und in Englisch geführt. Die Gemeinden können zusätzlich Niveaukurse in Französisch und in Deutsch anbieten. \*
 
 <sup>2</sup> Sofern die Werkschule in die kooperative Oberstufe einbezogen wird, kann die Gemeinde pro Niveaufach Kurse mit drei unterschiedlichen Leistungsanforderungen anbieten.
 
 <sup>3</sup> Für die Bildung der Niveaukurse gelten die Klassengrössen gemäss § 12 des Schulgesetzes.
+
+<sup>4</sup> Entweder in Französisch oder in Deutsch kann eine Gemeinde aus organisatorischen Gründen die Niveaukurse innerhalb der Klasse führen. \*
 
 ###### § 8 Schulversuche
 
@@ -144,7 +148,7 @@ beschliesst:
 
 ###### § 8<sup>ter</sup> \* Externe Schulevaluation
 
-<sup>1</sup> Die externe Schulevaluation prüft an den gemeindlichen Schulen sowie an den Privatschulen alle drei bis fünf Jahre systematisch die Qualität der Schulen. Sie beurteilt
+<sup>1</sup> Die externe Schulevaluation prüft an den gemeindlichen Schulen, an den Sonderschulen sowie an den Privatschulen alle drei bis fünf Jahre systematisch die Qualität der Schulen. Sie beurteilt \*
 
 - a) die Erfüllung des Bildungs- und Erziehungsauftrages;
 - b) das interne Qualitätsmanagement;
@@ -156,7 +160,7 @@ beschliesst:
 
 <sup>2</sup> Die externe Schulevaluation führt die Evaluation zeitlich und inhaltlich in Absprache mit der Schulleitung durch. Die Evaluationsthemen und Qualitätskriterien werden mit ihr schriftlich vereinbart. Die Schulleitung stellt die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen.
 
-<sup>3</sup> Die externe Schulevaluation verfasst für die Schule, die Schulleitung und die Schulkommission einen Bericht mit den Ergebnissen und entsprechenden Entwicklungshinweisen. Sie erstellt jährlich zuhanden des Bildungsrates einen zusammenfassenden Bericht.
+<sup>3</sup> Die externe Schulevaluation verfasst für die Schule, die Schulleitung und die Schulkommission bzw. bei den Sonderschulen und Privatschulen für die Trägerschaft der Schule einen Bericht mit den Ergebnissen und entsprechenden Entwicklungshinweisen. Sie erstellt jährlich zuhanden des Bildungsrates einen zusammenfassenden Bericht. \*
 
 <sup>4</sup> Die Schule erstellt aufgrund des Evaluationsberichtes innert drei Monaten zuhanden des Amtes für gemeindliche Schulen einen Massnahmenplan.
 
@@ -510,6 +514,8 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden haben bis spätestens zu Beginn des Schuljahres 1994/95 Schul- und Disziplinarordnungen zu erlassen bzw. bereits bestehende den obigen Anforderungen anzupassen.
 
+<sup>2</sup> Die Einführung des Niveaufachs Englisch auf der Sekundarstufe I im Schuljahr 2016/17 erfolgt gestaffelt ab dem 7. Schuljahr. \*
+
 ###### § 41 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt auf den 1. August 1992 in Kraft.
@@ -663,7 +669,14 @@ GS 24, 55
 | 09.07.2013 | 01.08.2013 | § 36 Abs. 2, h) | geändert | GS 2013/038 |
 | 09.07.2013 | 01.08.2013 | § 37 Abs. 2, e1) | eingefügt | GS 2013/038 |
 | 28.01.2014 | 08.02.2014 | § 27 Abs. 3 | aufgehoben | GS 2014/005 |
+| 24.06.2014 | 01.08.2016 | § 7 Abs. 1 | geändert | GS 2014/035 |
+| 24.06.2014 | 01.08.2016 | § 7 Abs. 4 | eingefügt | GS 2014/035 |
 | 24.06.2014 | 01.08.2014 | § 19 Abs. 3 | geändert | GS 2014/031 |
+| 12.07.2016 | 01.08.2016 | § 2 Abs. 3a | eingefügt | GS 2016/026 |
+| 12.07.2016 | 01.08.2016 | § 7 Abs. 4 | geändert | GS 2016/027 |
+| 12.07.2016 | 01.08.2016 | § 8<sup>ter</sup> Abs. 1 | geändert | GS 2016/026 |
+| 12.07.2016 | 01.08.2016 | § 8<sup>ter</sup> Abs. 3 | geändert | GS 2016/026 |
+| 12.07.2016 | 01.08.2016 | § 40 Abs. 2 | eingefügt | GS 2016/027 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -676,6 +689,7 @@ GS 24, 55
 | § 2 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 2 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 2 Abs. 3 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 2 Abs. 3a | 12.07.2016 | 01.08.2016 | eingefügt | GS 2016/026 |
 | § 3 Abs. 1 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 3 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 3 Abs. 3 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
@@ -706,6 +720,9 @@ GS 24, 55
 | § 6 Abs. 6 | 11.07.1995 | 01.08.1995 | aufgehoben | GS 25, 147 |
 | § 7 | 31.08.1999 | 01.08.2000 | totalrevidiert | GS 26, 391 |
 | § 7 Abs. 1 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 7 Abs. 1 | 24.06.2014 | 01.08.2016 | geändert | GS 2014/035 |
+| § 7 Abs. 4 | 24.06.2014 | 01.08.2016 | eingefügt | GS 2014/035 |
+| § 7 Abs. 4 | 12.07.2016 | 01.08.2016 | geändert | GS 2016/027 |
 | § 8 Abs. 1 | 09.07.2013 | 01.08.2013 | aufgehoben | GS 2013/038 |
 | § 8 Abs. 2 | 09.07.2013 | 01.08.2013 | aufgehoben | GS 2013/038 |
 | § 8 Abs. 3, d) | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
@@ -715,6 +732,8 @@ GS 24, 55
 | § 8<sup>bis</sup> Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 8<sup>bis</sup> Abs. 3 | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
 | § 8<sup>ter</sup> | 08.07.2008 | 01.08.2008 | eingefügt | GS 29, 849 |
+| § 8<sup>ter</sup> Abs. 1 | 12.07.2016 | 01.08.2016 | geändert | GS 2016/026 |
+| § 8<sup>ter</sup> Abs. 3 | 12.07.2016 | 01.08.2016 | geändert | GS 2016/026 |
 | § 9 Abs. 1 | 15.01.2008 | 01.01.2008 | geändert | GS 29, 623 |
 | § 9 Abs. 2 | 15.01.2008 | 01.01.2008 | geändert | GS 29, 623 |
 | § 9 Abs. 3 | 15.01.2008 | 01.01.2008 | eingefügt | GS 29, 623 |
@@ -813,6 +832,7 @@ GS 24, 55
 | § 37 Abs. 2, b) | 15.01.2008 | 01.01.2008 | geändert | GS 29, 623 |
 | § 37 Abs. 2, e1) | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
 | § 38 | 08.04.1997 | 01.01.1998 | totalrevidiert | GS 25, 563 |
+| § 40 Abs. 2 | 12.07.2016 | 01.08.2016 | eingefügt | GS 2016/027 |
 
 [^1]: GS 412.11
 [^2]: BGS 861.52
