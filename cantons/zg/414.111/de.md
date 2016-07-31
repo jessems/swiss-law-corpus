@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.111"
 title: "Verordnung über die Kantonsschule"
 lang: "de"
-version: "2015-10-24"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.111/versions/1482/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.111/versions/1558/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19860"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kantonsschule
 
-Vom 4. Dezember 2007 (Stand 24. Oktober 2015)
+Vom 4. Dezember 2007 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 3 Unterrichtszeit
 
-<sup>1</sup> Im Gymnasium darf das wöchentliche Pflichtpensum der Schülerinnen und Schüler ohne Klassenstunde 35 Lektionen, im Übergangskurs 37 Lektionen und in der Wirtschaftsmittelschule 36 Lektionen nicht überschreiten.
+<sup>1</sup> Im Gymnasium darf das wöchentliche Pflichtpensum der Schülerinnen und Schüler ohne Klassenstunde 35 Lektionen, in der Wirtschaftsmittelschule 36 Lektionen nicht überschreiten. \*
 
 ###### § 4 Schülerinnen- und Schülerberatung
 
@@ -352,12 +352,14 @@ GS 29, 481
 | 20.10.2015 | 24.10.2015 | § 19 Abs. 1 | geändert | GS 2015/054 |
 | 20.10.2015 | 24.10.2015 | § 19 Abs. 2, a) | geändert | GS 2015/054 |
 | 20.10.2015 | 24.10.2015 | § 19 Abs. 2, c) | aufgehoben | GS 2015/054 |
+| 12.07.2016 | 01.08.2016 | § 3 Abs. 1 | geändert | GS 2016/026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2007 | 01.12.2007 | Erstfassung | GS 29, 481 |
+| § 3 Abs. 1 | 12.07.2016 | 01.08.2016 | geändert | GS 2016/026 |
 | § 16 Abs. 2 | 26.10.2010 | 30.10.2010 | geändert | GS 30, 615 |
 | § 16 Abs. 3 | 18.08.2009 | 22.08.2009 | aufgehoben | GS 30, 249 |
 | § 16 Abs. 3 | 26.10.2010 | 30.10.2010 | wieder in Kraft | GS 30, 615 |
