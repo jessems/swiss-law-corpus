@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)"
 short: "BMV"
 lang: "de"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20131001-de-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20160801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 412.103.1
 
 (Berufsmaturitätsverordnung, BMV)
-vom 24. Juni 2009 (Stand am 1. Oktober 2013)
+vom 24. Juni 2009 (Stand am 1. August 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 5 des Berufsbildungsgesetzes vom
@@ -176,7 +176,7 @@ die Lernkontrollen und die Qualifikationsverfahren.
 2
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Berufsmaturitätsverordnung
 
@@ -573,14 +573,32 @@ Projektarbeit wird gegen Ende des Praktikums verfasst.
 7
 
 412.103.1
-Art. 23
+Art. 234
 
 Berufsbildung
 
-Anerkannte Sprachdiplome
+Anerkannte Fremdsprachendiplome
 
-Das SBFI kann Fremdsprachendiplome anerkennen. In diesem Fall ersetzt das Diplom einen Teil der Abschlussprüfung im entsprechenden Fach oder die ganze
-Abschlussprüfung.
+1 Das SBFI kann Fremdsprachendiplome anerkennen.
+2 Für Kandidatinnen und Kandidaten, die eine Diplomprüfung für ein anerkanntes
+
+Fremdsprachendiplom absolvieren, ersetzt die Diplomprüfung die Abschlussprüfung
+im entsprechenden Fach. Dies gilt auch für den Fall, dass das entsprechende Fremdsprachendiplom zu Beginn des Berufsmaturitätsunterrichts anerkannt war, im Laufe
+des Unterrichts seine Anerkennung jedoch verliert.
+3 Die Berufsfachschulen rechnen das Ergebnis der Diplomprüfung in die Prüfungs-
+
+note gemäss Artikel 24 Absatz 1 um.
+4 Wurde die Diplomprüfung vor Beginn des Berufsmaturitätsunterrichts absolviert,
+
+so ersetzt sie die Abschlussprüfung nur dann, wenn:
+a.
+
+sie zur Erteilung des Fremdsprachendiploms geführt hat; und
+
+b.
+
+das Fremdsprachendiplom im Zeitpunkt der Absolvierung der Diplomprüfung vom SBFI anerkannt war.
+
 Art. 24
 
 Notenberechnung
@@ -613,6 +631,10 @@ Bestehen
 
 1 Für das Bestehen der Berufsmaturitätsprüfung zählen:
 
+4
+
+8
+
 a.
 
 die Noten in den Fächern des Grundlagenbereichs;
@@ -628,6 +650,13 @@ die Noten in den Fächern des Ergänzungsbereichs;
 d.
 
 die Note für das interdisziplinäre Arbeiten.
+
+Fassung gemäss Ziff. I der V vom 6. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2645).
+
+Berufsmaturitätsverordnung
+
+412.103.1
 
 2 Es gelten sinngemäss die Promotionsvoraussetzungen nach Artikel 17 Absatz 4.
 
@@ -647,13 +676,6 @@ derholung die Prüfungsnote ohne Berücksichtigung der bisherigen Erfahrungsnote
 4 Für die Fächer des Ergänzungsbereichs ist bei der Wiederholung eine Prüfung zu
 
 absolvieren. Es zählt nur die Prüfungsnote.
-
-8
-
-Berufsmaturitätsverordnung
-
-412.103.1
-
 5 Bei ungenügender Note im interdisziplinären Arbeiten gelten für die Wiederholung
 
 die folgenden Regeln:
@@ -717,6 +739,12 @@ f.
 
 die Note und das Thema der interdisziplinären Projektarbeit;
 
+9
+
+412.103.1
+
+Berufsbildung
+
 g.
 
 die Ausrichtung der Berufsmaturität gemäss dem Rahmenlehrplan;
@@ -731,12 +759,6 @@ serhalb der Sprachfächer in anderen Sprachen als der ersten Landessprache absol
 3 Das SBFI stellt sicher, dass die eidgenössischen Berufsmaturitätszeugnisse in der
 
 ganzen Schweiz einheitlich gestaltet sind.
-
-9
-
-412.103.1
-
-Berufsbildung
 
 6. Abschnitt: Anerkennung von Bildungsgängen
 Art. 29
@@ -795,7 +817,16 @@ Qualifikation der Lehrkräfte
 
 Für die Qualifikation der Lehrkräfte in Bildungsgängen der eidgenössischen
 Berufsmaturität gelten die Mindestanforderungen nach den Artikeln 40, 42, 43, 46,
-48 und 49 der Berufsbildungsverordnung vom 19. November 20034.
+48 und 49 der Berufsbildungsverordnung vom 19. November 20035.
+5
+
+10
+
+SR 412.101
+
+Berufsmaturitätsverordnung
+
+412.103.1
 
 7. Abschnitt: Vollzug
 Art. 32
@@ -803,11 +834,6 @@ Art. 32
 Bund
 
 Das SBFI hat folgende Aufgaben und Befugnisse:
-
-4
-
-10
-
 a.
 
 Es übt die Oberaufsicht über die eidgenössische Berufsmaturität aus.
@@ -816,13 +842,7 @@ b.
 
 Es sorgt für die Koordination auf schweizerischer Ebene.
 
-SR 412.101
-
-Berufsmaturitätsverordnung
-
 c.
-
-412.103.1
 
 Es entscheidet über Pilotversuche und über Anträge der kantonalen Behörden, die Abweichungen von Bestimmungen dieser Verordnung oder vom
 Rahmenlehrplan beinhalten.
@@ -834,7 +854,7 @@ Eidgenössische Berufsmaturitätskommission
 1 Die Eidgenössische Berufsmaturitätskommission besteht aus höchstens fünfzehn
 
 Vertreterinnen und Vertretern von Kantonen, Organisationen der Arbeitswelt,
-Berufsfachschulen und Fachhochschulen.5
+Berufsfachschulen und Fachhochschulen.6
 2 Sie konstituiert sich selbst.
 3 Sie hat die Aufgaben und Funktionen gemäss Artikel 71 BBG.
 4 Sie
@@ -857,10 +877,24 @@ Art. 35
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Berufsmaturitätsverordnung vom 30. November 19986 wird aufgehoben.
-2 …7
+1 Die Berufsmaturitätsverordnung vom 30. November 19987 wird aufgehoben.
+2 …8
 
-Art. 368
+6
+7
+8
+
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 3093).
+[AS 1999 1367, 2004 5041]
+Die Änderung kann unter AS 2009 3447 konsultiert werden.
+
+11
+
+412.103.1
+Art. 369
+
+Berufsbildung
 
 Übergangsbestimmungen
 
@@ -872,25 +906,6 @@ Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung v
 
 rigem Recht statt.
 3 Der Rahmenlehrplan wird bis zum 31. Dezember 2012 erlassen.
-
-5
-6
-7
-8
-
-Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft seit 1. Okt. 2013
-(AS 2013 3093).
-[AS 1999 1367, 2004 5041]
-Die Änderung kann unter AS 2009 3447 konsultiert werden.
-Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2315).
-
-11
-
-412.103.1
-
-Berufsbildung
-
 4 Die kantonalen Vorschriften werden dieser Verordnung bis zum 31. Dezember
 
 2014 angepasst.
@@ -903,4 +918,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2009 in Kraft.
 
+9
+
 12
+
+Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2315).
