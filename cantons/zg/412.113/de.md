@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.113/versions/1473/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.113/versions/1551/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Promotion an den öffentlichen Schulen \*
 
-Vom 5. Juni 1982 (Stand 1. Januar 2016)
+Vom 5. Juni 1982 (Stand 1. August 2016)
 
 Der Bildungsrat des Kantons Zug,
 
@@ -194,11 +194,11 @@ als Normbereich definiert.
 - a) \* Mathematik
   -  Arithmetik/Algebra
   -  Geometrie
-- b) \* Französisch
+- b) \* Englisch
 - c) \* …
 - d) \* Deutsch
 - e) \* …
-- f) \* Englisch
+- f) \* Französisch
 - g) \* …
 - h) \* Welt- und Umweltkunde: Geografie, Geschichte und Politik
 - i) Naturlehre
@@ -284,7 +284,7 @@ als Normbereich definiert.
 
 ###### § 26 Zuweisung in die Niveaukurse \*
 
-<sup>1</sup> Schüler, die am Ende der 6. Primarklasse in Mathematik und Französisch eine Zeugnisnote von mindestens 4,5 erreichen, werden dem jeweilig höheren Niveaukurs zugewiesen. Werden drei Niveaus geführt, erfolgt bei einer Zeugnisnote von mindestens 4,0 die Zuweisung in den mittleren Niveaukurs. Schüler mit überdauernden Lernzielanpassungen in mehreren Fächern werden in der Regel dem tiefsten Niveau zugewiesen. \*
+<sup>1</sup> Schüler, die am Ende der 6. Primarklasse in Mathematik und Englisch eine Zeugnisnote von mindestens 4,5 erreichen, werden dem jeweilig höheren Niveaukurs zugewiesen. Werden pro Fach drei Niveaus geführt, erfolgt bei einer Zeugnisnote von mindestens 4,0 die Zuweisung in den mittleren Niveaukurs. Schüler mit einer Lernbehinderung werden in der Regel dem tiefsten Niveau zugewiesen. \*
 
 <sup>2</sup> … \*
 
@@ -354,7 +354,7 @@ als Normbereich definiert.
 
 <sup>1</sup> Voraussetzung für die Berechnung der Erfahrungsnote ist der Besuch des Niveaus A in den Niveaufächern. \*
 
-<sup>2</sup> Die Erfahrungsnote wird mit den Zeugnisnoten wie folgt berechnet: Die Summe aus Deutsch plus Französisch plus Englisch plus Arithmetik/Algebra plus Geometrie plus Durchschnitt aus Welt- und Umweltkunde und Naturlehre wird durch sechs geteilt. \*
+<sup>2</sup> Die Erfahrungsnote wird mit den Zeugnisnoten wie folgt berechnet: Die Summe aus Deutsch plus Englisch plus Französisch plus Arithmetik/Algebra plus Geometrie plus Durchschnitt aus Welt- und Umweltkunde und Naturlehre wird durch sechs geteilt. \*
 
 <sup>3</sup> Die Erfahrungsnote ist auszuweisen. \*
 
@@ -435,6 +435,8 @@ als Normbereich definiert.
 <sup>5</sup> Die im Zusammenhang mit dem Projekt «Sek I plus: Neugestaltung 9. Schuljahr» eingefügten Bestimmungen in den §§ 7 Abs. 4, 22 Abs. 1c, 22 Abs. 3 Bst. f, 22 Abs. 4 und 22a sind bis zum Schuljahr 2021/22 umzusetzen. Ab dem Schuljahr 2015/16 können diese Bestimmungen angewendet werden. Sie gelten spätestens für die Schüler der 3. Klassen der Sekundarstufe I im Schuljahr 2021/22. \*
 
 <sup>6</sup> Die Ausführungen zum Orientierungswert im Zusammenhang mit dem Übertrittsverfahren gelten erstmals für die Schülerinnen und Schüler der 2. Klassen im Schuljahr 2015/16 für die Übertritte am Ende der 3. Klasse ans Kurzzeitgymnasium, an die Fachmittelschule und an die Wirtschaftsmittelschule. Für die Schülerinnen und Schüler der 1. Klassen im Schuljahr 2015/16 gelten sie erstmals für den Übertritt am Ende der 2. Klasse ans Kurzzeitgymnasium. \*
+
+<sup>7</sup> Die Einführung des Niveaufachs Englisch auf der Sekundarstufe I im Schuljahr 2016/17 erfolgt gestaffelt ab dem 7. Schuljahr. \*
 
 GS 22, 291
 
@@ -606,6 +608,11 @@ GS 22, 291
 | 02.09.2015 | 01.01.2016 | § 28 Abs. 3 | eingefügt | GS 2015/048 |
 | 02.09.2015 | 01.01.2016 | § 30b <sup>bis</sup> | eingefügt | GS 2015/048 |
 | 02.09.2015 | 01.01.2016 | § 32 Abs. 6 | eingefügt | GS 2015/048 |
+| 01.06.2016 | 01.08.2016 | § 22 Abs. 1, b) | geändert | GS 2016/021 |
+| 01.06.2016 | 01.08.2016 | § 22 Abs. 1, f) | geändert | GS 2016/021 |
+| 01.06.2016 | 01.08.2016 | § 26 Abs. 1 | geändert | GS 2016/021 |
+| 01.06.2016 | 01.08.2016 | § 28 Abs. 2 | geändert | GS 2016/021 |
+| 01.06.2016 | 01.08.2016 | § 32 Abs. 7 | eingefügt | GS 2016/021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -683,10 +690,12 @@ GS 22, 291
 | § 22 Abs. 1, a), 1. | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 22 Abs. 1, a), 2. | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 22 Abs. 1, b) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 22 Abs. 1, b) | 01.06.2016 | 01.08.2016 | geändert | GS 2016/021 |
 | § 22 Abs. 1, c) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
 | § 22 Abs. 1, d) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
 | § 22 Abs. 1, e) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
 | § 22 Abs. 1, f) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 22 Abs. 1, f) | 01.06.2016 | 01.08.2016 | geändert | GS 2016/021 |
 | § 22 Abs. 1, g) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
 | § 22 Abs. 1, h) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
 | § 22 Abs. 1, ii) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
@@ -719,6 +728,7 @@ GS 22, 291
 | § 26 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 287 |
 | § 26 Abs. 1 | 28.02.2011 | 01.08.2011 | geändert | GS 31, 83 |
 | § 26 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 26 Abs. 1 | 01.06.2016 | 01.08.2016 | geändert | GS 2016/021 |
 | § 26 Abs. 2 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 287 |
 | § 26 Abs. 2 | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
 | § 27 | 18.08.1999 | 01.08.2000 | Titel geändert | GS 26, 405 |
@@ -740,6 +750,7 @@ GS 22, 291
 | § 28 | 28.02.2011 | 01.08.2011 | eingefügt | GS 31, 83 |
 | § 28 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
 | § 28 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 28 Abs. 2 | 01.06.2016 | 01.08.2016 | geändert | GS 2016/021 |
 | § 28 Abs. 3 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/048 |
 | § 28a | 28.02.2011 | 01.08.2011 | eingefügt | GS 31, 83 |
 | § 28a | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
@@ -775,6 +786,7 @@ GS 22, 291
 | § 32 Abs. 4 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
 | § 32 Abs. 5 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
 | § 32 Abs. 6 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/048 |
+| § 32 Abs. 7 | 01.06.2016 | 01.08.2016 | eingefügt | GS 2016/021 |
 
 [^1]: BGS 412.11
 [^2]: BGS 414.11
