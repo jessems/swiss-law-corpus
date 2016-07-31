@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Legge del 18 marzo 2005 sulle dogane (LD)"
 short: "LD"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20130201-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulle dogane
 631.0
 
 (LD)
-del 18 marzo 2005 (Stato 1° febbraio 2013)
+del 18 marzo 2005 (Stato 1° agosto 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 57 capoverso 2, 101, 121 capoverso 1 e 133 della Costituzione
@@ -38,19 +38,15 @@ b.
 
 la riscossione dei tributi doganali;
 
-c.
-
-la riscossione dei tributi esigibili in virtù di leggi federali di natura non
+c.3 la riscossione dei tributi esigibili in virtù di leggi federali di natura non
 doganale, sempre che spetti all’Amministrazione federale delle dogane
-(Amministrazione delle dogane);
-
+(AFD);
 d.
-
-l’esecuzione di disposti federali di natura non doganale e l’adempimento di
-altri compiti, sempre che spettino all’Amministrazione delle dogane.
 
 Art. 2
 
+l’esecuzione di disposti federali di natura non doganale e l’adempimento di
+altri compiti, sempre che spettino all’AFD4.
 Diritto internazionale
 
 1 Rimangono salvi i trattati internazionali.
@@ -59,38 +55,42 @@ decisioni e raccomandazioni internazionali che concernono campi normativi della
 presente legge, sempre che non si tratti di disposizioni importanti che contengono
 norme di diritto secondo l’articolo 164 capoverso 1 della Costituzione federale.
 
+RU 2007 1411
+1
+RS 101
+2
+FF 2004 485
+3
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+4
+Nuova espressione giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2429; FF 2015 2395). Di detta mod. è tenuto conto in tutto il presente testo.
+
+1
+
+631.0
 Art. 3
+
+Ordinamento generale delle dogane
 
 Territorio doganale, confine doganale e area di confine
 
 1 Sono reputati territorio doganale il territorio nazionale svizzero e le enclavi doga-
 
 nali estere, ma non le enclavi doganali svizzere.
-
-RU 2007 1411
-1
-RS 101
-2
-FF 2004 485
-
-1
-
-631.0
-
-Ordinamento generale
-
 2 Le enclavi doganali estere sono i territori esteri inclusi nel territorio doganale per
+
 effetto di accordi internazionali o del diritto consuetudinario internazionale.
 3 Le enclavi doganali svizzere sono territori doganali svizzeri che il Consiglio fede-
 
-rale o, nel caso di singoli immobili in particolare situazione geografica, l’Amministrazione delle dogane esclude dal territorio doganale. L’Amministrazione delle
-dogane può controllare le enclavi doganali e applicare al loro interno i disposti
-federali di natura non doganale.
+rale o, nel caso di singoli immobili in particolare situazione geografica, l’AFD
+esclude dal territorio doganale. L’AFD può controllare le enclavi doganali e applicare al loro interno i disposti federali di natura non doganale.
 4 Il confine doganale è il confine del territorio doganale.
 5 L’area di confine è una striscia di terreno lungo il confine doganale. Il Dipartimen-
 
-to federale delle finanze (Dipartimento) fissa la larghezza di tale striscia d’intesa con
-il Cantone di confine interessato.
+to federale delle finanze (DFF5) fissa la larghezza di tale striscia d’intesa con il
+Cantone di confine interessato.
 Art. 4
 
 Fondi, costruzioni e impianti al confine doganale
@@ -102,22 +102,22 @@ del confine.
 2 Chiunque edifica o modifica costruzioni e impianti nelle immediate vicinanze del
 
 confine doganale o della riva di acque confinarie necessita di un’autorizzazione
-dell’Amministrazione delle dogane.
+dell’AFD.
 Art. 5
 
 Uffici doganali e impianti
 
-1 Per adempiere i suoi compiti, l’Amministrazione delle dogane allestisce uffici e
+1 Per adempiere i suoi compiti, l’AFD allestisce uffici e impianti doganali; i costi
 
-impianti doganali; i costi sono a carico della Confederazione.
-2 Se l’Amministrazione delle dogane adempie i suoi compiti in impianti e locali di
+sono a carico della Confederazione.
+2 Se l’AFD adempie i suoi compiti in impianti e locali di terzi su loro richiesta,
 
-terzi su loro richiesta, questi devono mettere a disposizione gratuitamente tali
-impianti e locali e assumere i costi d’esercizio a carico dell’Amministrazione delle
-dogane.
+questi devono mettere a disposizione gratuitamente tali impianti e locali e assumere i
+costi d’esercizio a carico dell’AFD.
 3 Se gli impianti e i locali di terzi sono utilizzati anche per adempiere compiti doga-
 
-nali a favore di altre persone, l’Amministrazione delle dogane partecipa adeguatamente ai costi degli impianti e d’esercizio.
+nali a favore di altre persone, l’AFD partecipa adeguatamente ai costi degli impianti
+e d’esercizio.
 Art. 6
 
 Definizioni
@@ -125,20 +125,28 @@ Definizioni
 Ai fini della presente legge s’intende per:
 a.
 
+5
+
 2
 
 persona:
 1. una persona fisica,
 2. una persona giuridica,
-3. un’associazione di persone ammessa dalla legge, senza personalità giuridica ma abilitata a compiere atti giuridici;
+
+Nuova espressione giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2429; FF 2015 2395). Di detta mod. è tenuto conto in tutto il presente testo.
+
+Dogane. L
 
 631.0
 
-L sulle dogane
+3.
+
+un’associazione di persone ammessa dalla legge, senza personalità giuridica ma abilitata a compiere atti giuridici;
 
 b.
 
-merci: le merci figuranti nell’allegato alla legge del 9 ottobre 19863 sulla
+merci: le merci figuranti nell’allegato alla legge del 9 ottobre 19866 sulla
 tariffa delle dogane (legge sulla tariffa delle dogane);
 
 c.
@@ -180,7 +188,7 @@ Principio
 
 Le merci introdotte nel territorio doganale o asportate da esso sono soggette
 all’obbligo doganale e devono essere tassate secondo la presente legge e la legge
-sulla tariffa delle dogane4.
+sulla tariffa delle dogane7.
 Art. 8
 
 Merci in franchigia di dazio
@@ -189,19 +197,19 @@ Merci in franchigia di dazio
 
 a.
 
-le merci che nella legge sulla tariffa delle dogane5 o nei trattati internazionali
+le merci che nella legge sulla tariffa delle dogane8 o nei trattati internazionali
 sono dichiarate esenti da dazio;
 
 b.
 
 le merci in piccole quantità, di valore insignificante o gravate da un esiguo
-importo di dazio, in base alle disposizioni emanate dal Dipartimento.
+importo di dazio, in base alle disposizioni emanate dal DFF.
 
 2 Il Consiglio federale può dichiarare esenti da dazio:
 
-3
-4
-5
+6
+7
+8
 
 a.
 
@@ -211,8 +219,7 @@ esenti da dazio;
 b.
 
 i mezzi legali di pagamento, le carte valori, i manoscritti e i documenti privi
-di valore collezionistico, i valori postali per l’affrancatura in territorio svizzero e altri valori di bollo ufficiali al massimo al valore facciale, nonché i
-biglietti di imprese estere di trasporti pubblici;
+di valore collezionistico, i valori postali per l’affrancatura in territorio sviz-
 
 RS 632.10
 RS 632.10
@@ -222,8 +229,10 @@ RS 632.10
 
 631.0
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
+zero e altri valori di bollo ufficiali al massimo al valore facciale, nonché i
+biglietti di imprese estere di trasporti pubblici;
 c.
 
 le masserizie di trasloco, i corredi nuziali e gli oggetti ereditati;
@@ -267,7 +276,7 @@ l.
 
 gli imballaggi indigeni;
 
-m.6
+m.9
 
 il materiale bellico della Confederazione e il materiale della protezione
 civile della Confederazione e dei Cantoni.
@@ -300,8 +309,7 @@ doganale estero.
 3 Le merci di ritorno che non ritornano allo speditore originario possono essere
 
 reimportate in franchigia di dazio soltanto entro cinque anni dall’esportazione.
-
-6
+9
 
 4
 
@@ -310,7 +318,7 @@ Nuovo testo giusta il n. II 3 della LF del 17 giu. 2011, in vigore dal 1° gen. 
 
 631.0
 
-L sulle dogane
+Dogane. L
 
 4 All’atto
 
@@ -325,7 +333,7 @@ Merci estere di ritorno
 
 tazione non sono riscossi sulle merci estere che, entro tre anni, ritornano intatte allo
 speditore in territorio doganale estero a causa di rifiuto d’accettazione del destinatario o di rescissione del contratto in base al quale sono state importate nel territorio
-doganale, oppure perché rimaste invendute.
+doganale, oppure perché invendibili.10
 2 La restituzione dei tributi doganali e la franchigia doganale sono accordate anche
 per le merci modificate, indi riesportate perché presentavano lacune accertate all’atto
 della loro trasformazione nel territorio doganale.
@@ -341,22 +349,19 @@ Art. 12
 
 Traffico di perfezionamento attivo
 
-1 L’Amministrazione delle dogane accorda la riduzione dei tributi doganali o la
+1 L’AFD accorda la riduzione dei tributi doganali o la franchigia doganale per le
 
-franchigia doganale per le merci portate temporaneamente nel territorio doganale per
-essere lavorate, trasformate o riparate, sempre che nessun interesse preponderante vi
-si opponga.
-2 Alle stesse condizioni l’Amministrazione delle dogane accorda la riduzione dei
+merci portate temporaneamente nel territorio doganale per essere lavorate, trasformate o riparate, sempre che nessun interesse preponderante vi si opponga.
+2 Alle stesse condizioni l’AFD accorda la riduzione dei tributi doganali o la franchi-
 
-tributi doganali o la franchigia doganale per merci importate nel territorio doganale
-se merci svizzere, nella stessa quantità e della medesima qualità e natura, vengono
-esportate come prodotti lavorati o trasformati.
-3 Per i prodotti agricoli, compresi quelli di base, l’Amministrazione delle dogane
+gia doganale per merci importate nel territorio doganale se merci svizzere, nella
+stessa quantità e della medesima qualità e natura, vengono esportate come prodotti
+lavorati o trasformati.
+3 Per i prodotti agricoli, compresi quelli di base, l’AFD accorda la riduzione o la
 
-accorda la riduzione o la franchigia se non sono disponibili prodotti svizzeri dello
-stesso genere in quantità sufficiente o se gli inconvenienti dovuti al prezzo delle
-materie prime necessarie per tali prodotti non possono essere compensati con altri
-provvedimenti.
+franchigia se non sono disponibili prodotti svizzeri dello stesso genere in quantità
+sufficiente o se gli inconvenienti dovuti al prezzo delle materie prime necessarie per
+tali prodotti non possono essere compensati con altri provvedimenti.
 4 Il Consiglio federale disciplina in quale misura la restituzione, la riduzione o la
 
 franchigia doganale sono accordate per le merci che non vengono riesportate bensì, a
@@ -365,19 +370,27 @@ Art. 13
 
 Traffico di perfezionamento passivo
 
-1 L’Amministrazione delle dogane concede la riduzione dei tributi doganali o la
+1 L’AFD concede la riduzione dei tributi doganali o la franchigia doganale per le
 
-franchigia doganale per le merci reimportate che sono state esportate temporaneamente per essere lavorate, trasformate o riparate, sempre che nessun interesse pubblico preponderante vi si opponga.
+merci reimportate che sono state esportate temporaneamente per essere lavorate,
+
+10
+
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+
 5
 
 631.0
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-2 Alle stesse condizioni l’Amministrazione delle dogane accorda la riduzione dei
+trasformate o riparate, sempre che nessun interesse pubblico preponderante vi si
+opponga.
+2 Alle stesse condizioni l’AFD accorda la riduzione dei tributi doganali o la franchi-
 
-tributi doganali o la franchigia doganale se le merci esportate sono state sostituite
-all’estero con merci della stessa quantità, natura e qualità.
+gia doganale se le merci esportate sono state sostituite all’estero con merci della
+stessa quantità, natura e qualità.
 3 Il Consiglio federale può prevedere un’altra base di calcolo per i tributi doganali se
 
 il calcolo del dazio secondo l’eccedenza di peso non riesce a misurare il valore
@@ -394,27 +407,24 @@ Agevolazioni doganali per le merci in base allo scopo d’impiego
 
 a.
 
-la legge sulla tariffa delle dogane7 lo prevede; o
+la legge sulla tariffa delle dogane11 lo prevede; o
 
 b.
 
-il Dipartimento ha abbassato le aliquote di dazio stabilite nella legge sulla
-tariffa delle dogane.
+il DFF ha abbassato le aliquote di dazio stabilite nella legge sulla tariffa delle dogane.
 
-2 Il Dipartimento può abbassare le aliquote di dazio per determinati impieghi soltan-
+2 Il DFF può abbassare le aliquote di dazio per determinati impieghi soltanto se ne è
 
-to se ne è comprovata una necessità economica e non vi si oppongono interessi
-pubblici preponderanti.
+comprovata una necessità economica e non vi si oppongono interessi pubblici preponderanti.
 3 La Direzione generale delle dogane può adeguare le aliquote di dazio stabilite dal
-Dipartimento se aliquote di dazio modificate per prodotti agricoli con prezzo soglia
-o valore indicativo d’importazione lo richiedono.
+DFF se aliquote di dazio modificate per prodotti agricoli con prezzo soglia o valore
+indicativo d’importazione lo richiedono.
 4 Chiunque intende utilizzare o cedere successivamente merci tassate per usi soggetti
 
 a tributi doganali più elevati deve prima presentare una nuova dichiarazione doganale e pagare la differenza.
 5 Chiunque intende successivamente utilizzare o cedere merci tassate per usi soggetti
 
-a dazi meno elevati può, nei casi e nei termini previsti dal Dipartimento, chiedere la
-restituzione della differenza.
+a dazi meno elevati può, nei casi e nei termini previsti dal DFF, chiedere la restituzione della differenza.
 Art. 15
 
 Prodotti agricoli
@@ -428,7 +438,7 @@ doganale.
 
 vengano computate su parti liberate dei contingenti doganali.
 
-7
+11
 
 6
 
@@ -436,7 +446,7 @@ RS 632.10
 
 631.0
 
-L sulle dogane
+Dogane. L
 
 Art. 16
 
@@ -449,25 +459,24 @@ o diverse merci.
 2 Sono merci del traffico turistico quelle che il viaggiatore porta seco attraversando
 
 il confine doganale o che acquista all’arrivo dall’estero in un negozio in Svizzera in
-zona franca di tasse, senza che esse siano destinate al commercio.8
+zona franca di tasse, senza che esse siano destinate al commercio.12
 Art. 17
 
 Negozi in zona franca di tasse nel traffico aereo; deposito di scorte
-di merci destinate ai ristoranti di bordo9
+di merci destinate ai ristoranti di bordo13
 
-1 Il Dipartimento può autorizzare gli esercenti di aerodromi con uffici doganali
+1 Il DFF può autorizzare gli esercenti di aerodromi con uffici doganali occupati in
 
-occupati in permanenza a gestire negozi in zona franca di tasse.
+permanenza a gestire negozi in zona franca di tasse.
 1bis Nei negozi in zona franca di tasse i viaggiatori in partenza per l’estero o in
 
 provenienza dall’estero possono acquistare merci in franchigia di dazio. Il Consiglio
-federale designa le merci.10
-2 L’Amministrazione delle dogane può autorizzare le compagnie di navigazione
+federale designa le merci.14
+2 L’AFD può autorizzare le compagnie di navigazione aerea e altre imprese a costi-
 
-aerea e altre imprese a costituire negli aerodromi doganali o nelle loro vicinanze
-scorte di merci non sdoganate per l’approvvigionamento dei loro ristoranti di bordo
-nonché per la preparazione di cibi e bevande da imbarcare sugli aerei in partenza per
-l’estero.11
+tuire negli aerodromi doganali o nelle loro vicinanze scorte di merci non sdoganate
+per l’approvvigionamento dei loro ristoranti di bordo nonché per la preparazione di
+cibi e bevande da imbarcare sugli aerei in partenza per l’estero.15
 3 L’autorizzazione è rilasciata soltanto se sono garantite le necessarie misure di
 
 controllo e di sicurezza.
@@ -481,12 +490,12 @@ Base dell’imposizione doganale
 2 La dichiarazione doganale può essere rettificata dall’ufficio doganale.
 3 Le merci non dichiarate sono tassate d’ufficio.
 
-8
+12
 
-9
+13
 
-10
-11
+14
+15
 
 Nuovo testo giusta il n. I 1 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in
 zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010
@@ -505,7 +514,7 @@ zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743;
 631.0
 Art. 19
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Calcolo del dazio
 
@@ -538,9 +547,9 @@ Art. 20
 
 Informazioni in materia di tariffa e di origine
 
-1 Su richiesta scritta, l’Amministrazione delle dogane rilascia informazioni scritte
+1 Su richiesta scritta, l’AFD rilascia informazioni scritte sulla classificazione tariffa-
 
-sulla classificazione tariffale e l’origine preferenziale delle merci.
+le e l’origine preferenziale delle merci.
 2 Essa limita la validità delle sue informazioni a sei anni per quanto concerne la
 
 classificazione tariffale e a tre anni per quanto riguarda l’origine. L’avente diritto
@@ -550,11 +559,7 @@ esattamente a quella descritta nell’informazione.
 
 incomplete del richiedente.
 4 Essa perde il suo carattere vincolante se sono modificate le relative disposizioni.
-5 L’Amministrazione
-
-delle dogane può revocare l’informazione per un motivo
-
-grave.
+5 L’AFD può revocare l’informazione per un motivo grave.
 
 Titolo secondo: Procedura d’imposizione doganale
 Capitolo 1: Sorveglianza del traffico merci
@@ -566,15 +571,20 @@ Obbligo di presentazione
 
 cessivamente in consegna deve presentarle o farle presentare senza indugio e intatte
 all’ufficio doganale più vicino. Questo obbligo vale anche per i viaggiatori che
+all’arrivo dall’estero acquistano merci in un negozio in Svizzera in zona franca di
+tasse.16
+16
 
 8
 
+Per. introdotto dal n. I 1 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in
+zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010
+1921).
+
 631.0
 
-L sulle dogane
+Dogane. L
 
-all’arrivo dall’estero acquistano merci in un negozio in Svizzera in zona franca di
-tasse.12
 2 Chiunque asporta o fa asportare merci dal territorio doganale deve presentarle
 
 previamente al competente ufficio doganale, indi esportarle intatte dopo l’espletamento dell’imposizione.
@@ -588,7 +598,7 @@ Strade doganali, punti d’approdo doganali e aerodromi doganali
 1 Il traffico delle merci attraverso il confine doganale per terra, acqua e aria deve
 
 svolgersi su determinate strade (strade doganali), porti e punti d’approdo (punti
-d’approdo doganali) e aerodromi (aerodromi doganali) designati dall’Amministrazione delle dogane.
+d’approdo doganali) e aerodromi (aerodromi doganali) designati dall’AFD.
 2 Sono inoltre reputate strade doganali, sempre che attraversino il confine doganale:
 
 a.
@@ -606,12 +616,11 @@ gli impianti in condotta; o
 d.
 
 altre vie di trasporto o comunicazione designate come strade doganali
-dall’Amministrazione delle dogane.
+dall’AFD.
 
-3 L’Amministrazione
+3 L’AFD, tenendo conto di situazioni particolari, può autorizzare il traffico delle
 
-delle dogane, tenendo conto di situazioni particolari, può
-autorizzare il traffico delle merci anche in altri luoghi. Essa ne stabilisce le condizioni e gli oneri.
+merci anche in altri luoghi. Essa ne stabilisce le condizioni e gli oneri.
 Art. 23
 
 Vigilanza e controllo doganali
@@ -620,25 +629,12 @@ Vigilanza e controllo doganali
 
 lo doganali dal momento dell’introduzione sino all’atto della riesportazione o
 immissione in libera pratica.
-2 La
+2 La vigilanza doganale comprende ogni provvedimento generale adottato dall’AFD
 
-vigilanza doganale comprende ogni provvedimento generale adottato
-dall’Amministrazione delle dogane per garantire l’osservanza della normativa doganale e dei disposti federali di natura non doganale.
-
+per garantire l’osservanza della normativa doganale e dei disposti federali di natura
+non doganale.
 3 Il controllo doganale comprende l’espletamento degli atti specifici previsti dalla
 presente legge al fine di garantire l’osservanza della normativa doganale e dei disposti federali di natura non doganale.
-
-12
-
-Per. introdotto dal n. I 1 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in
-zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010
-1921).
-
-9
-
-631.0
-
-Ordinamento generale
 
 Art. 24
 
@@ -647,36 +643,36 @@ Presentazione in dogana e dichiarazione sommaria
 1 La persona soggetta all’obbligo di presentazione, o il suo mandatario, deve presen-
 
 tare la merce in dogana e dichiararla sommariamente.
-2 La presentazione consiste nel comunicare all’Amministrazione delle dogane che
+2 La presentazione consiste nel comunicare all’AFD che le merci si trovano presso
 
-le merci si trovano presso l’ufficio doganale o in un altro luogo autorizzato
-dall’Amministrazione delle dogane.
-3 Le
+l’ufficio doganale o in un altro luogo autorizzato dall’AFD.
+3 Le merci presentate sono poste sotto la custodia dell’AFD.
+4 L’AFD può prescrivere la forma della presentazione e della dichiarazione somma-
 
-merci presentate sono poste sotto la custodia dell’Amministrazione delle
-dogane.
+ria.
 
-4 L’Amministrazione delle dogane può prescrivere la forma della presentazione e
+9
 
-della dichiarazione sommaria.
+631.0
+
+Ordinamento generale delle dogane
+
 Art. 25
 
 Dichiarazione
 
-1 Entro il termine fissato dall’Amministrazione delle dogane, la persona soggetta
+1 Entro il termine fissato dall’AFD, la persona soggetta all’obbligo di dichiarazione
 
-all’obbligo di dichiarazione deve dichiarare per l’imposizione le merci presentate in
-dogana e dichiarate sommariamente e presentare i documenti di scorta.
+deve dichiarare per l’imposizione le merci presentate in dogana e dichiarate sommariamente e presentare i documenti di scorta.
 2 Nella
 
 dichiarazione doganale occorre precisare la destinazione doganale delle
 
 merci.
-3 Nell’interesse
+3 Nell’interesse della vigilanza doganale, l’AFD può prevedere che le merci siano
 
-della vigilanza doganale, l’Amministrazione delle dogane può
-prevedere che le merci siano dichiarate all’ufficio doganale prima di essere introdotte nel territorio doganale o asportate da esso.
-
+dichiarate all’ufficio doganale prima di essere introdotte nel territorio doganale o
+asportate da esso.
 4 Prima di consegnare la dichiarazione doganale la persona soggetta all’obbligo di
 
 dichiarazione può esaminare o far esaminare a proprie spese e a proprio rischio le
@@ -694,22 +690,14 @@ b.
 
 le persone incaricate di allestire la dichiarazione doganale;
 
-c.
-
-anche il mittente, trattandosi di traffico postale;
-
+c.17 …
 d.
-
-le persone che modificano l’impiego previsto di una merce.
-
 Art. 27
 
+le persone che modificano l’impiego previsto di una merce.
 Destinazione doganale
 
 Con la destinazione doganale la persona soggetta all’obbligo di dichiarazione stabilisce se le merci:
-
-10
-
 a.
 
 sono vincolate a un regime doganale (art. 47–61);
@@ -730,15 +718,15 @@ e.
 
 sono abbandonate a favore della Cassa federale.
 
-631.0
-
-L sulle dogane
-
 Art. 28
 
 Forma della dichiarazione doganale
 
 1 La dichiarazione doganale è presentata:
+
+17
+
+10
 
 a.
 
@@ -754,17 +742,23 @@ verbalmente; oppure
 
 d.
 
-in un’altra forma di manifestazione della volontà ammessa dall’Amministrazione delle dogane.
+in un’altra forma di manifestazione della volontà ammessa dall’AFD.
 
-2 L’Amministrazione delle dogane può prescrivere la forma della dichiarazione; può
+Abrogata dal n. I della LF del 18 mar. 2016, con effetto dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
 
-segnatamente ordinare che si ricorra all’elaborazione elettronica dei dati, previo
-esame del sistema informatico utilizzato.
+631.0
+
+Dogane. L
+
+2 L’AFD può prescrivere la forma della dichiarazione; può segnatamente ordinare
+
+che si ricorra all’elaborazione elettronica dei dati, previo esame del sistema informatico utilizzato.
 Art. 29
 
 Competenze degli uffici doganali, orario e luogo dell’imposizione
 
-1 L’Amministrazione delle dogane stabilisce per i singoli uffici doganali:
+1 L’AFD stabilisce per i singoli uffici doganali:
 
 a.
 
@@ -788,11 +782,9 @@ Art. 30
 
 Controlli sul territorio doganale
 
-1 L’Amministrazione
+1 L’AFD può svolgere sul territorio doganale controlli concernenti l’adempimento
 
-delle dogane può svolgere sul territorio doganale controlli
-concernenti l’adempimento dell’obbligo doganale.
-
+dell’obbligo doganale.
 2 Le persone che erano soggette all’obbligo di dichiarazione all’atto dell’importa-
 
 zione delle merci devono, a richiesta, fornire la prova che le merci importate sono
@@ -804,25 +796,28 @@ Art. 31
 
 Controlli domiciliari
 
-1 L’Amministrazione delle dogane può eseguire senza preavviso controlli domicilia-
+1 L’AFD può eseguire senza preavviso controlli domiciliari presso persone che sono
 
-ri presso persone che sono o erano soggette all’obbligo di dichiarazione o debitrici in
-una procedura d’imposizione oppure che hanno l’obbligo di tenere una contabilità in
-virtù della presente legge.
+o erano soggette all’obbligo di dichiarazione o debitrici in una procedura
+d’imposizione oppure che hanno l’obbligo di tenere una contabilità in virtù della
+presente legge.
 2 Essa può procedere al controllo fisico del genere, della quantità e della natura delle
 
 merci, chiedere tutte le informazioni necessarie e esaminare dati, documenti e
 informazioni che possono essere importanti per l’esecuzione della presente legge.
+3 Il diritto18 di controllo si estingue cinque anni dopo l’importazione della merce. È
+
+fatta salva l’apertura di un’inchiesta penale.
+
+18
+
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 11
 
 631.0
 
-Ordinamento generale
-
-3 Il diritto13 di controllo si estingue cinque anni dopo l’importazione della merce. È
-
-fatta salva l’apertura di un’inchiesta penale.
+Ordinamento generale delle dogane
 
 Capitolo 2: Imposizione
 Art. 32
@@ -851,9 +846,8 @@ Accettazione della dichiarazione doganale
 1 La dichiarazione doganale accettata dall’ufficio doganale è vincolante per la per-
 
 sona soggetta all’obbligo di dichiarazione.
-2 L’Amministrazione delle dogane stabilisce la forma e il momento dell’accetta-
+2 L’AFD stabilisce la forma e il momento dell’accettazione.
 
-zione.
 Art. 34
 
 Rettifica o ritiro della dichiarazione doganale
@@ -870,28 +864,21 @@ b.
 
 non ha ordinato la visita della merce.
 
-2 Per la merce che non è più sotto la custodia dell’Amministrazione delle dogane, il
+2 Per la merce che non è più sotto la custodia dell’AFD, il Consiglio federale può
 
-Consiglio federale può prevedere un breve termine per rettificare la dichiarazione
-doganale accettata.
-3 Entro 30 giorni dal momento in cui la merce non è più sotto la custodia
-dell’Amministrazione delle dogane, la persona soggetta all’obbligo di dichiarazione
-può presentare all’ufficio doganale una domanda di modifica dell’imposizione; essa
-deve presentare in pari tempo una dichiarazione doganale rettificata.
-13
+prevedere un breve termine per rettificare la dichiarazione doganale accettata.
+3 Entro 30 giorni dal momento in cui la merce non è più sotto la custodia dell’AFD,
 
-12
-
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-
-631.0
-
-L sulle dogane
-
+la persona soggetta all’obbligo di dichiarazione può presentare all’ufficio doganale
+una domanda di modifica dell’imposizione; essa deve presentare in pari tempo una
+dichiarazione doganale rettificata.
 4 L’ufficio
 
 doganale accoglie la domanda se la persona soggetta all’obbligo di
 dichiarazione prova che:
+
+12
+
 a.
 
 la merce è stata erroneamente dichiarata per il regime doganale indicato
@@ -900,6 +887,10 @@ nella dichiarazione doganale; oppure
 b.
 
 le condizioni necessarie per la nuova imposizione richiesta erano già adempite al momento dell’accettazione della dichiarazione doganale e nel frattempo la merce non è stata modificata.
+
+631.0
+
+Dogane. L
 
 Art. 35
 
@@ -948,13 +939,6 @@ Decisione d’imposizione
 
 L’ufficio doganale stabilisce i tributi doganali, allestisce la decisione d’imposizione
 e la notifica alla persona soggetta all’obbligo di dichiarazione.
-
-13
-
-631.0
-
-Ordinamento generale
-
 Art. 39
 
 Imposizione provvisoria
@@ -969,6 +953,13 @@ d’esportazione oppure la cui importazione o esportazione è vietata.
 
 3 Le merci possono essere liberate mediante garanzia dei tributi doganali all’aliquota
 di dazio più elevata applicabile secondo il loro genere.
+
+13
+
+631.0
+
+Ordinamento generale delle dogane
+
 4 Se la persona soggetta all’obbligo di dichiarazione non presenta i documenti di
 
 scorta necessari entro il termine impartito dall’ufficio doganale e non chiede nessuna
@@ -979,11 +970,11 @@ Liberazione e sgombero di merci
 
 1 L’ufficio doganale libera le merci tassate in base alla decisione d’imposizione o a
 
-un altro documento stabilito dall’Amministrazione delle dogane.
+un altro documento stabilito dall’AFD.
 2 Le merci possono essere sgomberate soltanto se sono stata liberate dall’ufficio
 
 doganale.
-3 L’Amministrazione delle dogane fissa il termine per lo sgombero.
+3 L’AFD fissa il termine per lo sgombero.
 
 Art. 41
 
@@ -1018,31 +1009,32 @@ prevedere dichiarazioni collettive periodiche;
 
 d.
 
-delegare compiti dell’Amministrazione delle dogane a persone che partecipano alla procedura d’imposizione doganale.
+delegare compiti dell’AFD a persone che partecipano alla procedura
+d’imposizione doganale.
 
 2 Al fine di semplificare ulteriormente la procedura d’imposizione doganale o di
 
-eseguire prove pilota, l’Amministrazione delle dogane può concludere accordi con le
-persone che partecipano alla procedura d’imposizione doganale, sempre che in tal
-modo non si pregiudichino le condizioni di concorrenza.
-14
-
-631.0
-
-L sulle dogane
-
+eseguire prove pilota, l’AFD può concludere accordi con le persone che partecipano
+alla procedura d’imposizione doganale, sempre che in tal modo non si pregiudichino
+le condizioni di concorrenza.
 3 Le semplificazioni della procedura d’imposizione doganale sono ammesse unica-
 
 mente se non compromettono la sicurezza doganale e segnatamente se non riducono
 l’importo dei tributi doganali.
-Art. 42a14
+
+14
+
+631.0
+
+Dogane. L
+
+Art. 42a19
 
 Operatori economici autorizzati
 
-1 Su richiesta, l’Amministrazione delle dogane concede alle persone stabilite nel ter-
+1 Su richiesta, l’AFD concede alle persone stabilite nel territorio doganale o nelle
 
-ritorio doganale o nelle enclavi doganali svizzere la qualifica di operatore economico autorizzato (Authorised Economic Operator, AEO) se tali persone adempiono
-le seguenti condizioni:
+enclavi doganali svizzere la qualifica di operatore economico autorizzato (Authorised Economic Operator, AEO) se tali persone adempiono le seguenti condizioni:
 a.
 
 una comprovata osservanza degli obblighi doganali;
@@ -1063,9 +1055,13 @@ norme di sicurezza adeguate.
 2 Il Consiglio federale disciplina nei dettagli le condizioni e la procedura di autoriz-
 
 zazione.
-3 L’Amministrazione delle dogane può effettuare controlli dell’azienda del richie-
+2bis È legittimato a concludere autonomamente trattati internazionali che concernono
 
-dente e dell’operatore economico autorizzato.
+esclusivamente il reciproco riconoscimento della qualifica di operatore economico
+autorizzato.20
+3 L’AFD può effettuare controlli dell’azienda del richiedente e dell’operatore eco-
+
+nomico autorizzato.
 Art. 43
 
 Traffico nella zona di confine
@@ -1085,36 +1081,42 @@ merci del traffico di mercato.
 
 doganale, si estende lungo il medesimo per una striscia di 10 km di profondità (zona
 parallela).
-3 L’Amministrazione delle dogane può estendere la zona di confine tenendo conto di
+3 L’AFD può estendere la zona di confine tenendo conto di condizioni locali partico-
 
-condizioni locali particolari.
+lari.
 4 Il Consiglio federale disciplina la procedura d’imposizione doganale per il traffico
 
 nella zona di confine.
-Art. 44
+Art. 4421
 
-Traffico ferroviario, per via d’acqua, aereo e postale
+Traffico ferroviario, per via d’acqua e aereo
 
 1 Il Consiglio federale disciplina la procedura d’imposizione doganale applicabile al
 
-traffico ferroviario, per via d’acqua, aereo e postale.
+traffico ferroviario, per via d’acqua e aereo.
 
-14
+19
+
+20
+21
 
 Introdotto dall’art. 3 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero
 l’Acc. tra la Svizzera e la CE sulle agevolazioni doganali e sulla sicurezza doganale, in
 vigore dal 1° apr. 2011 (RU 2011 981; FF 2009 7783).
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
 
 15
 
 631.0
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-2 Le imprese di trasporto devono permettere all’Amministrazione delle dogane di
+2 Le imprese di trasporto devono trasmettere all’AFD tutti i documenti e tutte le
 
-consultare tutti i documenti e tutte le registrazioni che possono essere importanti ai
-fini del controllo doganale.
+registrazioni che possono essere importanti ai fini del controllo doganale. Su richiesta dell’AFD, la trasmissione deve avvenire in forma elettronica.
 Art. 45
 
 Trasporto in condotte
@@ -1123,10 +1125,9 @@ Trasporto in condotte
 
 transito sino alla loro riesportazione o assegnazione ad un altro regime doganale.
 2 L’obbligo di dichiarazione doganale incombe titolare dell’impianto in condotta.
-3 Il titolare deve permettere all’Amministrazione delle dogane di consultare tutti i
+3 Il titolare deve permettere all’AFD di consultare tutti i documenti e tutte le regi-
 
-documenti e tutte le registrazioni che possono essere importanti ai fini del controllo
-doganale.
+strazioni che possono essere importanti ai fini del controllo doganale.
 Art. 46
 
 Energia elettrica
@@ -1174,17 +1175,17 @@ l’esportazione.
 
 regime.
 
-16
-
-L sulle dogane
-
-631.0
-
 Sezione 2: Immissione in libera pratica
 Art. 48
 1 Le merci estere cui si intende assegnare lo statuto doganale di merci svizzere
 
 devono essere dichiarate per l’immissione in libera pratica.
+16
+
+631.0
+
+Dogane. L
+
 2 Nella procedura d’immissione in libera pratica:
 
 a.
@@ -1229,36 +1230,37 @@ d.
 sono applicati i disposti federali di natura non doganale.
 
 3 Se il regime di transito non è concluso regolarmente, le merci rimaste in territorio
-doganale sono trattate come merci ammesse15 in libera pratica. Se le merci sono
+
+doganale sono trattate come merci ammesse22 in libera pratica. Se le merci sono
 state tassate precedentemente all’esportazione, il regime d’esportazione viene annullato.
 4 Il capoverso 3 non è applicabile se le merci sono state riesportate entro il termine
 
 stabilito e la loro identità è comprovata. La domanda dev’essere presentata entro
 60 giorni dalla scadenza del termine fissato per questo regime doganale.
 
-15
+Sezione 4: Regime di deposito doganale
+Art. 50
+
+Definizione
+
+1 Il deposito doganale è un luogo del territorio doganale autorizzato dall’AFD e
+
+posto sotto vigilanza doganale, nel quale le merci possono essere immagazzinate alle
+condizioni stabilite dall’AFD.
+2 Il deposito doganale può essere un deposito aperto o un deposito di merci di gran
+
+consumo.
+
+22
 
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 17
 
 631.0
-
-Ordinamento generale
-
-Sezione 4: Regime di deposito doganale
-Art. 50
-
-Definizione
-
-1 Il deposito doganale è un luogo del territorio doganale autorizzato dall’Ammini-
-
-strazione delle dogane e posto sotto vigilanza doganale, nel quale le merci possono
-essere immagazzinate alle condizioni stabilite dall’Amministrazione delle dogane.
-2 Il deposito doganale può essere un deposito aperto o un deposito di merci di gran
-
-consumo.
 Art. 51
+
+Ordinamento generale delle dogane
 
 Procedura
 
@@ -1307,8 +1309,6 @@ Depositario e depositante
 1 Il depositario è la persona che gestisce il deposito doganale.
 2 Il depositante è:
 
-18
-
 a.
 
 la persona che deposita merci in un deposito doganale ed è vincolata alla
@@ -1319,10 +1319,6 @@ b.
 
 la persona cui sono stati trasferiti i diritti e obblighi della persona di cui alla
 lettera a.
-
-631.0
-
-L sulle dogane
 
 3 Il depositante deve provvedere all’adempimento degli obblighi risultanti dall’asse-
 
@@ -1338,6 +1334,12 @@ immagazzinare merci proprie o merci di terzi non immesse in libera pratica.
 
 doganale aperto se, dopo esserne uscite, sono esportate. Il Consiglio federale può
 prevedere l’immagazzinamento di merci che non vengono esportate.
+18
+
+631.0
+
+Dogane. L
+
 3 Nei depositi doganali aperti le merci possono essere immagazzinate senza limita-
 
 zione di tempo. Il Consiglio federale stabilisce il termine entro il quale le merci
@@ -1360,17 +1362,15 @@ c.
 
 far adempire gli oneri connessi all’autorizzazione.
 
-6 L’Amministrazione delle dogane può esigere che il depositario presti una garanzia
+6 L’AFD può esigere che il depositario presti una garanzia per l’osservanza degli
 
-per l’osservanza degli obblighi di cui al capoverso 5.
+obblighi di cui al capoverso 5.
 Art. 54
 
 Autorizzazione per i depositi doganali aperti
 
-1 Per gestire un deposito doganale aperto è necessaria un’autorizzazione dell’Ammi-
-
-nistrazione delle dogane.
-2 L’Amministrazione delle dogane rilascia l’autorizzazione se:
+1 Per gestire un deposito doganale aperto è necessaria un’autorizzazione dell’AFD.
+2 L’AFD rilascia l’autorizzazione se:
 
 a.
 
@@ -1379,7 +1379,7 @@ del deposito doganale aperto; e
 
 b.
 
-la vigilanza e il controllo doganali non comportano un dispendio amministrativo sproporzionato per l’Amministrazione delle dogane.
+la vigilanza e il controllo doganali non comportano un dispendio amministrativo sproporzionato per l’AFD.
 
 3 L’autorizzazione può:
 
@@ -1392,18 +1392,13 @@ b.
 
 prescrivere che determinate merci a rischio siano depositate in locali particolari.
 
-19
-
-631.0
 Art. 55
-
-Ordinamento generale
 
 Depositi per merci di gran consumo
 
 1 In depositi per merci di gran consumo possono essere immagazzinate solo le merci
 
-ammesse dall’Amministrazione delle dogane.
+ammesse dall’AFD.
 2 Le merci possono essere immagazzinate per due anni al massimo. Su richiesta, in
 
 casi giustificati questo termine può essere prorogato a cinque anni al massimo.
@@ -1416,7 +1411,14 @@ Merci depositate; inventari e lavorazione
 
 1 Il depositario o il depositante deve tenere un inventario di tutte le merci depositate.
 
-L’Amministrazione delle dogane disciplina la forma dell’inventario.
+L’AFD disciplina la forma dell’inventario.
+
+19
+
+631.0
+
+Ordinamento generale delle dogane
+
 2 Il Consiglio federale disciplina le condizioni alle quali le merci depositate in un
 
 deposito doganale aperto possono essere sottoposte a lavorazione.
@@ -1462,12 +1464,6 @@ sono applicati i disposti federali di natura non doganale.
 
 doganali all’importazione o all’esportazione diventano esigibili; questo non si applica se le merci sono state ricondotte nel territorio doganale o asportate dal territorio
 doganale entro il termine stabilito e la loro identità è comprovata. La domanda
-20
-
-L sulle dogane
-
-631.0
-
 dev’essere presentata entro 60 giorni dalla scadenza del termine fissato per questo
 regime doganale.
 
@@ -1478,8 +1474,13 @@ Art. 59
 attivo devono essere dichiarate come sottoposte a tale regime.
 2 Per introdurre merci nel territorio doganale al fine di sottoporle al perfezionamento
 
-attivo è necessaria un’autorizzazione dell’Amministrazione delle dogane. L’autorizzazione può essere vincolata a oneri, in particolare limitata quantitativamente e
-nel tempo.
+attivo è necessaria un’autorizzazione dell’AFD. L’autorizzazione può essere vincolata a oneri, in particolare limitata quantitativamente e nel tempo.
+20
+
+Dogane. L
+
+631.0
+
 3 Nel regime del perfezionamento attivo:
 
 a.
@@ -1511,8 +1512,8 @@ Art. 60
 namento passivo devono essere dichiarate come sottoposte a tale regime.
 2 Per introdurre merci nel territorio doganale estero al fine di sottoporle al perfezio-
 
-namento passivo è necessaria un’autorizzazione dell’Amministrazione delle dogane.
-L’autorizzazione può essere vincolata a oneri, in particolare limitata quantitativamente e nel tempo.
+namento passivo è necessaria un’autorizzazione dell’AFD. L’autorizzazione può
+essere vincolata a oneri, in particolare limitata quantitativamente e nel tempo.
 3 Nel regime del perfezionamento passivo:
 
 a.
@@ -1520,11 +1521,6 @@ a.
 sono determinati i tributi doganali all’esportazione nel regime di restituzione
 con diritto alla restituzione o nel regime di non riscossione con obbligo di
 pagamento condizionato;
-21
-
-631.0
-
-Ordinamento generale
 
 b.
 
@@ -1551,12 +1547,18 @@ merci in esenzione parziale o totale dei tributi doganali decade; ciò non si ap
 entro il termine fissato. La domanda dev’essere presentata entro 60 giorni dalla
 scadenza del termine fissato per questo regime doganale.
 
+21
+
+631.0
+
+Ordinamento generale delle dogane
+
 Sezione 8: Regime d’esportazione
 Art. 61
 1 Le merci in libera pratica introdotte nel territorio doganale estero o in un negozio
 
 in Svizzera in zona franca di tasse devono essere dichiarate come sottoposte al
-regime d’esportazione.16
+regime d’esportazione.23
 2 Nel regime d’esportazione:
 
 a.
@@ -1579,25 +1581,8 @@ sono applicati i disposti federali di natura non doganale.
 3 Il regime d’esportazione è reputato concluso allorché le merci sono state introdotte
 
 regolarmente nel territorio doganale estero o in un deposito franco doganale o in un
-negozio in Svizzera in zona franca di tasse oppure sottoposte al regime di transito.17
+negozio in Svizzera in zona franca di tasse oppure sottoposte al regime di transito.24
 4 Il regime d’esportazione non concluso regolarmente può essere annullato.
-
-16
-
-17
-
-22
-
-Nuovo testo giusta il n. I 1 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in
-zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010
-1921).
-Nuovo testo giusta il n. I 1 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in
-zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010
-1921).
-
-631.0
-
-L sulle dogane
 
 Capitolo 5: Depositi franchi doganali
 Art. 62
@@ -1632,6 +1617,24 @@ Art. 63
 Depositario e depositante
 
 1 Il depositario è la persona che gestisce il deposito franco doganale.
+
+23
+
+24
+
+22
+
+Nuovo testo giusta il n. I 1 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in
+zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010
+1921).
+Nuovo testo giusta il n. I 1 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in
+zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010
+1921).
+
+631.0
+
+Dogane. L
+
 2 Il depositante è:
 
 a.
@@ -1651,10 +1654,8 @@ Art. 64
 
 Autorizzazione
 
-1 Per gestire un deposito franco doganale è necessaria un’autorizzazione dell’Am-
-
-ministrazione delle dogane.
-2 L’Amministrazione delle dogane rilascia l’autorizzazione se:
+1 Per gestire un deposito franco doganale è necessaria un’autorizzazione dell’AFD.
+2 L’AFD rilascia l’autorizzazione se:
 
 a.
 
@@ -1663,7 +1664,7 @@ del deposito franco doganale;
 
 b.
 
-la vigilanza e il controllo doganali non comportano un dispendio amministrativo sproporzionato per l’Amministrazione delle dogane; e
+la vigilanza e il controllo doganali non comportano un dispendio amministrativo sproporzionato per l’AFD; e
 
 c.
 
@@ -1680,12 +1681,8 @@ merci a rischio; o
 b.
 
 prescrivere che determinate merci a rischio siano depositate in locali particolari.
-23
 
-631.0
 Art. 65
-
-Ordinamento generale
 
 Immissione in deposito, durata di giacenza e lavorazione delle merci
 
@@ -1707,12 +1704,18 @@ Vigilanza e inventario
 1 Il
 
 depositario deve tenere un inventario di tutte le merci sensibili depositate.
-L’Amministrazione delle dogane stabilisce la forma dell’inventario.
+L’AFD stabilisce la forma dell’inventario.
 
 2 L’autorizzazione
 
 di gestire un deposito franco doganale può prevedere che
 l’obbligo di tenere un inventario spetti al depositante.
+
+23
+
+631.0
+
+Ordinamento generale delle dogane
 
 3 Il depositario è responsabile di:
 
@@ -1729,9 +1732,9 @@ c.
 
 far adempire gli oneri connessi all’autorizzazione.
 
-4 L’Amministrazione delle dogane può esigere che il depositario presti una garanzia
+4 L’AFD può esigere che il depositario presti una garanzia per l’osservanza degli
 
-per l’osservanza degli obblighi di cui al capoverso 3.
+obblighi di cui al capoverso 3.
 Art. 67
 
 Uscita dal deposito
@@ -1746,8 +1749,7 @@ Art. 68
 
 Definizione
 
-L’obbligazione doganale è l’impegno di pagare i tributi doganali stabiliti
-dall’Amministrazione delle dogane.
+L’obbligazione doganale è l’impegno di pagare i tributi doganali stabiliti dall’AFD.
 Art. 69
 
 Inizio dell’obbligazione doganale
@@ -1755,13 +1757,7 @@ Inizio dell’obbligazione doganale
 L’obbligazione doganale sorge:
 a.
 
-24
-
 nel momento in cui l’ufficio doganale accetta la dichiarazione doganale;
-
-631.0
-
-L sulle dogane
 
 b.
 
@@ -1787,12 +1783,17 @@ Debitore doganale
 
 1 Il debitore doganale deve corrispondere l’importo dell’obbligazione doganale o, se
 
-l’Amministrazione delle dogane lo esige, garantirlo.
+l’AFD lo esige, garantirlo.
 2 È debitore doganale:
 
 a.
+24
 
 chiunque trasporta o fa trasportare merci attraverso il confine doganale;
+
+Dogane. L
+
+631.0
 
 b.
 
@@ -1803,59 +1804,77 @@ c.
 
 la persona per conto della quale la merce è importata o esportata;
 
-d.
-
-nel traffico postale, anche il destinatario, sempre che il mittente non abbia
-assunto espressamente l’obbligazione doganale.
-
+d.25 …
 3 I debitori doganali rispondono solidalmente dell’obbligazione doganale. Il regresso
 
-fra di loro è disciplinato dal Codice delle obbligazioni18.
+fra di loro è disciplinato dal Codice delle obbligazioni26.
 4 Non rispondono solidalmente le persone che allestiscono professionalmente dichia-
 
 razioni doganali se l’obbligazione doganale:
 a.
 
 è pagata mediante il conto dell’importatore nell’ambito della procedura
-accentrata di conteggio dell’Amministrazione delle dogane (PCD); o
+accentrata di conteggio dell’AFD (PCD); o
 
 b.
 
 risulta da una decisione di riscossione posticipata secondo la legge federale
-del 22 marzo 197419 sul diritto penale amministrativo (DPA) e la persona
+del 22 marzo 197427 sul diritto penale amministrativo (DPA) e la persona
 che ha allestito professionalmente la dichiarazione doganale non è colpevole
 dell’infrazione alla legislazione amministrativa della Confederazione; in
 caso di infrazione non grave l’importo della responsabilità solidale può essere diminuito.
+
+4bis Neanche le imprese di trasporto e i loro dipendenti rispondono solidalmente, se
+l’impresa di trasporto interessata non è stata incaricata della dichiarazione doganale
+o se il dipendente competente non è in grado di riconoscere se la merce è stata
+dichiarata correttamente perché:
+
+a.
+
+non ha potuto prendere conoscenza né dei documenti di scorta né del carico;
+o
+
+b.
+
+la merce è stata imposta a torto all’aliquota di dazio del contingente o per la
+merce è stata concessa a torto un’aliquota preferenziale o un’agevolazione
+doganale.28
 
 5 L’obbligazione doganale passa agli eredi del debitore doganale anche se non era
 
 ancora stata stabilita al momento del decesso. Gli eredi rispondono solidalmente
 dell’obbligazione doganale del defunto fino a concorrenza della loro quota ereditaria, compresi gli anticipi.
-
-18
-19
-
-RS 220
-RS 313.0
-
-25
-
-631.0
-
-Ordinamento generale
-
 6 Chi assume un’impresa con attivo e passivo subentra nei diritti e negli obblighi
 
 della stessa in materia di obbligazioni doganali. Per un periodo di due anni dalla
 comunicazione o dalla notifica dell’assunzione, il precedente debitore dell’imposta è
 solidalmente responsabile con quello nuovo per le obbligazioni doganali sorte prima
 dell’assunzione.
+
+25
+26
+27
+28
+
+Abrogata dal n. I della LF del 18 mar. 2016, con effetto dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+RS 220
+RS 313.0
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+
+25
+
+631.0
+
+Ordinamento generale delle dogane
+
 Art. 71
 
 Rinuncia alla riscossione dei tributi doganali
 
-L’Amministrazione delle dogane può rinunciare a riscuotere i tributi doganali se il
-dispendio amministrativo supera chiaramente il ricavo previsto.
+L’AFD può rinunciare a riscuotere i tributi doganali se il dispendio amministrativo
+supera chiaramente il ricavo previsto.
 Art. 72
 
 Esigibilità ed esecutività
@@ -1871,13 +1890,12 @@ Modalità di pagamento
 1 L’obbligazione doganale deve essere pagata in una valuta ufficiale e, salvo dispo-
 
 sizione contraria, in contanti.
-2 Il Dipartimento disciplina le modalità di pagamento e le condizioni per le agevola-
+2 Il DFF disciplina le modalità di pagamento e le condizioni per le agevolazioni di
 
-zioni di pagamento. Esso può prevedere termini di pagamento.
-3 L’Amministrazione delle dogane può obbligare i debitori doganali che si avvalgo-
+pagamento. Esso può prevedere termini di pagamento.
+3 L’AFD può obbligare i debitori doganali che si avvalgono regolarmente del traffi-
 
-no regolarmente del traffico dei pagamenti a corrispondere l’obbligazione doganale
-altrimenti che in contanti.
+co dei pagamenti a corrispondere l’obbligazione doganale altrimenti che in contanti.
 Art. 74
 
 Interessi
@@ -1895,16 +1913,12 @@ b.
 
 fintanto che l’obbligazione doganale è garantita mediante deposito in contanti.
 
-3 A contare dal momento del pagamento, l’Amministrazione delle dogane corri-
+3A
 
-sponde gli interessi sugli importi indebitamente riscossi o indebitamente non restituiti.
-4 Il Dipartimento stabilisce i saggi d’interesse.
+contare dal momento del pagamento, l’AFD corrisponde gli interessi sugli
+importi indebitamente riscossi o indebitamente non restituiti.
 
-26
-
-631.0
-
-L sulle dogane
+4 Il DFF stabilisce i saggi d’interesse.
 
 Art. 75
 
@@ -1920,22 +1934,29 @@ escusso in Svizzera oppure finché l’obbligazione doganale è oggetto di una p
 3 L’interruzione e la sospensione hanno effetto nei confronti di tutti i debitori doga-
 
 nali.
+
+26
+
+631.0
+
+Dogane. L
+
 4 L’obbligazione doganale decade in ogni caso 15 anni dopo la fine dell’anno civile
 
-in cui è sorta. Restano salvi i termini di prescrizione più lunghi secondo gli articoli 11 e 12 DPA20.
+in cui è sorta. Restano salvi i termini di prescrizione più lunghi secondo gli articoli 11 e 12 DPA29.
 
 Capitolo 2: Garanzia dei crediti doganali
 Sezione 1: Principio
 Art. 76
-1 Se un credito doganale sorge solo condizionatamente oppure se l’Amministrazione
+1 Se un credito doganale sorge solo condizionatamente oppure se l’AFD accorda
 
-delle dogane accorda agevolazioni di pagamento, il debitore doganale deve garantire
-il credito doganale mediante deposito in contanti, deposito di titoli sicuri e negoziabili o mediante fideiussione doganale.
+agevolazioni di pagamento, il debitore doganale deve garantire il credito doganale
+mediante deposito in contanti, deposito di titoli sicuri e negoziabili o mediante
+fideiussione doganale.
 2 Se non è prestata una garanzia oppure se il pagamento appare compromesso,
 
-l’Amministrazione delle dogane può ordinare, anche se il credito doganale non
-è ancora esigibile, che sia prestata una garanzia o far valere il diritto di pegno
-doganale.
+l’AFD può ordinare, anche se il credito doganale non è ancora esigibile, che sia
+prestata una garanzia o far valere il diritto di pegno doganale.
 3 Il pagamento può risultare compromesso in particolare se il debitore doganale:
 
 a.
@@ -1950,16 +1971,6 @@ sede o allo stabilimento d’impresa in Svizzera o per farsi cancellare dal regi
 4 Il Consiglio federale stabilisce i casi in cui non è richiesta una garanzia o ne è
 
 richiesta soltanto una parziale.
-
-20
-
-RS 313.0
-
-27
-
-631.0
-
-Ordinamento generale
 
 Sezione 2: Fideiussione doganale
 Art. 77
@@ -1983,18 +1994,29 @@ Art. 78
 
 Diritti e doveri del fideiussore
 
-1 Se il fideiussore paga il credito doganale, l’Amministrazione delle dogane gli
+1 Se
 
-rilascia a richiesta un’attestazione che gli permette di esercitare il diritto di regresso
-contro il debitore doganale e di chiedere il rigetto definitivo dell’opposizione.
+il fideiussore paga il credito doganale, l’AFD gli rilascia a richiesta
+un’attestazione che gli permette di esercitare il diritto di regresso contro il debitore
+doganale e di chiedere il rigetto definitivo dell’opposizione.
+
+29
+
+RS 313.0
+
+27
+
+631.0
+
+Ordinamento generale delle dogane
+
 2 Le merci che sono all’origine del credito doganale garantito e che sono sottoposte
 
-alla custodia dell’Amministrazione delle dogane sono consegnate al fideiussore
-contro pagamento del credito.
+alla custodia dell’AFD sono consegnate al fideiussore contro pagamento del credito.
 3 Riguardo al credito doganale, il fideiussore non può far valere eccezioni che non
+
 siano quelle del debitore doganale. I titoli esecutivi nei confronti di quest’ultimo
 hanno effetto anche contro il fideiussore.
-
 Art. 79
 
 Estinzione della fideiussione
@@ -2006,10 +2028,9 @@ doganale.
 
 zione. In tal caso la fideiussione non si estende più ai crediti doganali nei confronti
 del debitore doganale sorti oltre 30 giorni dopo il ricevimento della disdetta da parte
-dell’Amministrazione delle dogane.
-3 L’Amministrazione delle dogane può annullare in qualsiasi momento la fideius-
+dell’AFD.
+3 L’AFD può annullare in qualsiasi momento la fideiussione.
 
-sione.
 Art. 80
 
 Diritto applicabile
@@ -2017,17 +2038,7 @@ Diritto applicabile
 1 Lo statuto giuridico del debitore doganale e del fideiussore nei confronti della
 
 Confederazione è disciplinato dalla presente legge.
-2 Per il rimanente si applica il Codice delle obbligazioni21.
-
-21
-
-28
-
-RS 220
-
-631.0
-
-L sulle dogane
+2 Per il rimanente si applica il Codice delle obbligazioni30.
 
 Sezione 3: Ordine di prestare garanzia e diritto di pegno doganale
 Art. 81
@@ -2042,7 +2053,7 @@ le garanzie.
 3 L’ordine
 
 di prestare garanzia è parificato a una sentenza giudiziaria a tenore
-dell’articolo 80 della legge federale dell’11 aprile 188922 sull’esecuzione e sul
+dell’articolo 80 della legge federale dell’11 aprile 188931 sull’esecuzione e sul
 fallimento (LEF). Esso è reputato decreto di sequestro ai sensi dell’articolo 274
 LEF. L’opposizione al decreto di sequestro non è ammessa.
 Art. 82
@@ -2051,6 +2062,11 @@ Contenuto del diritto di pegno doganale
 
 1 La Confederazione ha un diritto di pegno legale (diritto di pegno doganale):
 
+30
+31
+
+28
+
 a.
 
 sulle merci per le quali devono essere versati tributi doganali; e
@@ -2058,7 +2074,14 @@ sulle merci per le quali devono essere versati tributi doganali; e
 b.
 
 sulle merci o sulle cose che sono servite a commettere una violazione di
-disposti federali doganali o non doganali alla cui esecuzione l’Amministrazione delle dogane coopera.
+disposti federali doganali o non doganali alla cui esecuzione l’AFD coopera.
+
+RS 220
+RS 281.1
+
+631.0
+
+Dogane. L
 
 2 Se il pegno doganale non copre tutti i crediti garantiti, il debitore doganale può
 
@@ -2072,17 +2095,14 @@ Art. 83
 
 Sequestro
 
-1 L’Amministrazione delle dogane fa valere il diritto di pegno doganale mediante
-
-sequestro.
+1 L’AFD fa valere il diritto di pegno doganale mediante sequestro.
 2 Si procede al sequestro prendendo possesso delle merci o delle cose oppure diffi-
 
 dando il detentore a non disporne.
 3 Se accerta la presenza di merci che si presume siano state introdotte illecitamente
 
-nel territorio doganale, l’Amministrazione delle dogane le sequestra a titolo di pegno
-doganale. Se il valore della merce lo giustifica, l’Amministrazione delle dogane
-cerca di rintracciare l’avente diritto.
+nel territorio doganale, l’AFD le sequestra a titolo di pegno doganale. Se il valore
+della merce lo giustifica, l’AFD cerca di rintracciare l’avente diritto.
 Art. 84
 
 Liberazione
@@ -2091,15 +2111,6 @@ Liberazione
 
 prestazione di garanzie.
 2 Senza garanzia, le merci o le cose sequestrate sono liberate se il proprietario:
-22
-
-RS 281.1
-
-29
-
-631.0
-
-Ordinamento generale
 
 a.
 
@@ -2116,22 +2127,31 @@ Art. 85
 
 Riscossione posticipata di tributi doganali
 
-Se per errore l’Amministrazione delle dogane non ha stabilito un tributo doganale o
-ha stabilito un tributo doganale insufficiente, oppure ha restituito un importo troppo
-elevato di un tributo doganale, essa può riscuotere posticipatamente l’importo dovuto, purché ne comunichi l’intenzione entro un anno dalla decisione d’imposizione23.
+Se per errore l’AFD non ha stabilito un tributo doganale o ha stabilito un tributo
+doganale insufficiente, oppure ha restituito un importo troppo elevato di un tributo
+doganale, essa può riscuotere posticipatamente l’importo dovuto, purché ne comunichi l’intenzione entro un anno dalla decisione d’imposizione32.
 Art. 86
 
 Condono di tributi doganali
 
-1 A richiesta, l’Amministrazione delle dogane rinuncia alla riscossione di tributi
+1 A richiesta, l’AFD rinuncia alla riscossione di tributi doganali o li restituisce
 
-doganali o li restituisce completamente o in parte se:
+completamente o in parte se:
 a.
 
-merci poste sotto la sua custodia oppure ammesse in regime di transito, di
-deposito doganale, di perfezionamento attivo o passivo oppure d’ammissione temporanea sono distrutte totalmente o parzialmente per caso fortuito
-o per forza maggiore oppure con il consenso dell’autorità;
+32
 
+merci poste sotto la sua custodia oppure ammesse in regime di transito, di
+deposito doganale, di perfezionamento attivo o passivo oppure d’ammisRettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+
+29
+
+631.0
+
+Ordinamento generale delle dogane
+
+sione temporanea sono distrutte totalmente o parzialmente per caso fortuito
+o per forza maggiore oppure con il consenso dell’autorità;
 b.
 
 merci ammesse in libera pratica sono distrutte totalmente o parzialmente
@@ -2147,11 +2167,32 @@ d.
 in altri casi, se per motivi straordinari non concernenti la determinazione dei
 tributi doganali, il pagamento dovesse costituire un rigore eccessivo.
 
-2 La
+2 A richiesta, essa rinuncia interamente o parzialmente a far valere l’obbligo di pagamento secondo l’articolo 12 DPA33 oppure restituisce interamente o parzialmente
+la somma già versata se:
 
-domanda di condono dev’essere presentata all’ufficio che ha proceduto
-all’imposizione entro un anno dalla decisione d’imposizione24. Per le imposizioni
-con obbligo di pagamento condizionato il termine è di un anno a contare dalla conclusione del regime doganale scelto.
+a.
+
+il richiedente non è colpevole; e
+
+b.
+
+l’obbligo di pagamento o la non restituzione:
+1. dovesse gravare in modo sproporzionato sul richiedente date le circostanze particolari, o
+2. fosse considerato chiaramente inaccettabile.34
+
+3 Le domande devono essere presentate come segue:
+
+a.
+
+domande ai sensi del capoverso 1: all’ufficio che ha effettuato l’imposizione,
+entro un anno dal passaggio in giudicato della decisione d’imposizione; per
+le imposizioni con obbligo di pagamento condizionato il termine è di un
+anno a contare dalla conclusione del regime doganale scelto;
+
+b.
+
+domande ai sensi del capoverso 2: alla Direzione generale delle dogane,
+entro un anno dal passaggio in giudicato della decisione.35
 
 Capitolo 4: Esecuzione di crediti doganali
 Art. 87
@@ -2161,39 +2202,69 @@ Realizzazione del pegno doganale e vendita di titoli
 1 Un pegno doganale può essere realizzato se:
 
 a.
-23
-24
-
-30
 
 il credito doganale così garantito è diventato esigibile; e
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-
-631.0
-
-L sulle dogane
 
 b.
 
 il termine di pagamento impartito al debitore doganale o al fideiussore è
 scaduto infruttuosamente.
 
-2 L’Amministrazione delle dogane può realizzare immediatamente e senza il consenso del proprietario del pegno le merci o cose che sono esposte a rapido deprezzamento o che richiedono una manutenzione costosa.
+2 L’AFD può realizzare immediatamente e senza il consenso del proprietario del
+
+pegno le merci o cose che sono esposte a rapido deprezzamento o che richiedono
+una manutenzione costosa.
+
+33
+34
+35
+
+30
+
+RS 313.0
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+
+631.0
+
+Dogane. L
+
 3 Il pegno è di norma realizzato mediante incanto pubblico. Il Consiglio federale può
 
 stabilire i principi relativi alla procedura; per il rimanente fanno stato le disposizioni
 del diritto cantonale vigente nel luogo dell’incanto.
-4 L’Amministrazione delle dogane può realizzare il pegno a trattative private, alle
+4 L’AFD può realizzare il pegno a trattative private soltanto previo consenso del
 
-condizioni stabilite dal Consiglio federale e previo consenso del proprietario.
-5 Essa può vendere in borsa i titoli depositati.
+proprietario, a meno che:
+a.
+
+il pegno non abbia potuto essere realizzato mediante incanto pubblico; o
+
+b.
+
+il valore del pegno ammonti al massimo a 5000 franchi e il proprietario sia
+sconosciuto.36
+
+5 Il Consiglio federale stabilisce:
+
+a.
+
+le ulteriori condizioni alle quali l’AFD può realizzare il pegno a trattative
+private;
+
+b.
+
+i casi nei quali l’AFD può rinunciare alla realizzazione del pegno.37
+
+6 L’AFD può vendere in borsa i titoli depositati.38
 
 Art. 88
 
 Esecuzione per debiti
 
-1 Si procede per esecuzione in via di pignoramento secondo l’articolo 42 LEF25 se:
+1 Si procede per esecuzione in via di pignoramento secondo l’articolo 42 LEF39 se:
 
 a.
 
@@ -2205,23 +2276,38 @@ b.
 il termine di pagamento impartito al debitore doganale o al fideiussore è
 scaduto infruttuosamente.
 
-2 Se
+2 Se nei confronti del debitore doganale è stato dichiarato il fallimento, l’AFD può
 
-nei confronti del debitore doganale è stato dichiarato il fallimento,
-l’Amministrazione delle dogane può far valere il suo credito senza pregiudizio delle
-sue pretese derivanti dal diritto di pegno doganale. Non è applicabile l’articolo 198
-LEF.
-
-3 Le decisioni passate in giudicato dell’Amministrazione delle dogane sono parifi-
-
-cate alle sentenze giudiziarie a tenore dell’articolo 80 LEF.
+far valere il suo credito senza pregiudizio delle sue pretese derivanti dal diritto di
+pegno doganale. Non è applicabile l’articolo 198 LEF.
+3 Le decisioni passate in giudicato dell’AFD sono parificate alle sentenze giudiziarie
+a tenore dell’articolo 80 LEF.
 4 La graduazione definitiva di un credito contestato non ha luogo finché manca una
 
-decisione dell’Amministrazione delle dogane passata in giudicato.
+decisione dell’AFD passata in giudicato.
+
+36
+37
+38
+39
+
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+RS 281.1
+
+31
+
+631.0
+
+Ordinamento generale delle dogane
 
 Capitolo 5: Tasse
 Art. 89
-1 L’Amministrazione delle dogane può riscuotere tasse per:
+1 L’AFD può riscuotere tasse per:
 
 a.
 
@@ -2233,18 +2319,7 @@ servizi che fornisce, segnatamente mettendo a disposizione la propria infrastrut
 
 2 Il Consiglio federale può prevedere la riscossione di tasse per altre attività ufficiali
 
-che l’Amministrazione delle dogane intraprende ai sensi della legislazione doganale.
-
-25
-
-RS 281.1
-
-31
-
-631.0
-
-Ordinamento generale
-
+che l’AFD intraprende ai sensi della legislazione doganale.
 3 Esso disciplina nei dettagli l’ammontare delle tasse.
 4 Per la riscossione, la garanzia, la riscossione posticipata e l’esecuzione delle tasse
 
@@ -2257,7 +2332,7 @@ Art. 90
 
 domanda di restituzione di importi risultanti da leggi federali di natura non doganale
 sono disciplinate dalla presente legge, sempre che l’esecuzione di tali leggi spetti
-all’Amministrazione delle dogane ed esse non escludano l’applicazione della presente legge.
+all’AFD ed esse non escludano l’applicazione della presente legge.
 2 La disposizione sul condono di tributi doganali (art. 86) è applicabile ai tributi ai
 
 sensi di una legge federale di natura non doganale solo se tale legge lo prevede.
@@ -2268,55 +2343,57 @@ Art. 91
 
 Amministrazione delle dogane
 
-1 L’Amministrazione delle dogane è costituita dalla Direzione generale delle doga-
+1 L’AFD è costituita dalla Direzione generale delle dogane, dalle direzioni di cir-
 
-ne, dalle direzioni di circondario e dagli uffici doganali.
+condario e dagli uffici doganali.
 2 Il Corpo delle guardie di confine è una formazione armata e in uniforme.
 
-Art. 92
+Art. 91a40
 
-Provvedimenti internazionali26
+Giuramento
 
-1 L’Amministrazione delle dogane può partecipare a missioni all’estero nell’ambito
+1 L’AFD designa le persone che possono applicare la coercizione di polizia e misure
 
-di provvedimenti internazionali.
-2 Per il personale dell’Amministrazione delle dogane la partecipazione a tali missio-
+di polizia e a cui sono conferite le facoltà di cui agli articoli 101–105.
 
-ni è volontaria.
-3 Nell’ambito di provvedimenti internazionali, l’Amministrazione delle dogane può
-
-parimenti mettere a disposizione di Stati esteri il materiale di sorveglianza delle
-frontiere.27
-
-26
-
-27
+40
 
 32
 
-Nuovo testo giusta l’art. 3 del DF del 3 ott. 2008 che approva e traspone gli scambi di
-note tra la Svizzera e la Comunità europea relativi al recepimento del regolamento
-FRONTEX e del regolamento RABIT, in vigore dal 1° ott. 2009 (RU 2009 4583; FF 2008
-1225).
-Introdotto dall’art. 3 del DF del 3 ott. 2008 che approva e traspone gli scambi di note tra
-la Svizzera e la Comunità europea relativi al recepimento del regolamento FRONTEX e
-del regolamento RABIT, in vigore dal 1° ott. 2009 (RU 2009 4583; FF 2008 1225).
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
 
 631.0
 
-L sulle dogane
+Dogane. L
 
+2 Le persone designate secondo il capoverso 1 giurano di adempiere coscienziosa-
+
+mente il loro dovere. Il giuramento può essere sostituito dalla promessa solenne.
+3 Il rifiuto di prestare giuramento o promessa solenne può condurre alla disdetta
+
+ordinaria ai sensi dell’articolo 10 capoverso 3 lettera a della legge del 24 marzo
+200041 sul personale federale.
+Art. 92
+
+Provvedimenti internazionali42
+
+1 L’AFD può partecipare a missioni all’estero nell’ambito di provvedimenti interna-
+
+zionali.
+2 Per il personale dell’AFD la partecipazione a tali missioni è volontaria.
+3 Nell’ambito di provvedimenti internazionali, l’AFD può parimenti mettere a dispo-
+
+sizione di Stati esteri il materiale di sorveglianza delle frontiere.43
 4 Il Consiglio federale può concludere trattati internazionali di cooperazione concer-
 
-nenti l’impiego di personale dell’Amministrazione delle dogane in seno all’Agenzia
-europea per la gestione della cooperazione operativa alle frontiere esterne. 28
+nenti l’impiego di personale dell’AFD in seno all’Agenzia europea per la gestione
+della cooperazione operativa alle frontiere esterne. 44
 Art. 93
 
 Cassa di previdenza del personale doganale
 
-1 L’Amministrazione delle dogane gestisce una cassa di previdenza per il suo perso-
-
-nale.
+1 L’AFD gestisce una cassa di previdenza per il suo personale.
 2 Il Consiglio federale disciplina lo scopo, l’organizzazione, il finanziamento e la
 
 gestione della cassa di previdenza.
@@ -2326,71 +2403,102 @@ Art. 94
 
 Compiti di natura doganale
 
-L’Amministrazione delle dogane esegue la legislazione doganale e i trattati internazionali la cui esecuzione rientra nelle sue competenze.
+L’AFD esegue la legislazione doganale e i trattati internazionali la cui esecuzione
+rientra nelle sue competenze.
 Art. 95
 
 Compiti di natura non doganale
 
-1 L’Amministrazione delle dogane collabora all’esecuzione di disposti federali di
+1 L’AFD collabora all’esecuzione di disposti federali di natura non doganale, per
 
-natura non doganale, per quanto questi disposti lo prevedano.
-1bis Nell’ambito dei propri compiti, essa sostiene la lotta contro il riciclaggio di
+quanto questi disposti lo prevedano.
 
-denaro e contro il finanziamento del terrorismo.29
-2 Se i tributi sono a destinazione vincolata, l’Amministrazione delle dogane deduce
+41
+42
 
-dal provento lordo le proprie spese di riscossione.
-Art. 96
+43
 
-Compiti di polizia di sicurezza
+44
 
-1 L’Amministrazione delle dogane svolge compiti di sicurezza nell’area di confine
-
-coordinando le sue attività con quelle della polizia federale e cantonale per contribuire alla sicurezza interna del Paese e alla protezione della popolazione.
-2 Sono salvaguardate le competenze delle autorità penali nonché della polizia fede-
-
-rale e cantonale. Rimane salvo l’articolo 97.
-Art. 97
-
-Assunzione di compiti di polizia cantonale nell’area di confine
-
-1 A richiesta di un Cantone di confine, il Dipartimento può delegare compiti di
-
-polizia nell’area di confine all’Amministrazione delle dogane.
-28
-
-29
-
+RS 172.220.1
+Nuovo testo giusta l’art. 3 del DF del 3 ott. 2008 che approva e traspone gli scambi di
+note tra la Svizzera e la Comunità europea relativi al recepimento del regolamento
+FRONTEX e del regolamento RABIT, in vigore dal 1° ott. 2009 (RU 2009 4583; FF 2008
+1225).
 Introdotto dall’art. 3 del DF del 3 ott. 2008 che approva e traspone gli scambi di note tra
 la Svizzera e la Comunità europea relativi al recepimento del regolamento FRONTEX e
 del regolamento RABIT, in vigore dal 1° ott. 2009 (RU 2009 4583; FF 2008 1225).
-Introdotto dal n. I 5 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361;
-FF 2007 5687).
+Introdotto dall’art. 3 del DF del 3 ott. 2008 che approva e traspone gli scambi di note tra
+la Svizzera e la Comunità europea relativi al recepimento del regolamento FRONTEX e
+del regolamento RABIT, in vigore dal 1° ott. 2009 (RU 2009 4583; FF 2008 1225).
 
 33
 
 631.0
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-2 Esso conclude con l’autorità cantonale un accordo sull’assunzione dei compiti e
+1bis Nell’ambito dei propri compiti, essa sostiene la lotta contro il riciclaggio di
+denaro e contro il finanziamento del terrorismo.45
+2 Se i tributi sono a destinazione vincolata, l’AFD deduce dal provento lordo le
 
-dei relativi costi.
-3 Esso può delegare all’Amministrazione delle dogane la conclusione di accordi
+proprie spese di riscossione.
+Art. 96
 
-secondo il capoverso 2.
+Compiti di sicurezza46
+
+1 Nel quadro dei propri compiti di natura doganale e non doganale, nell’area di
+
+confine l’AFD svolge anche compiti di sicurezza per contribuire alla sicurezza
+interna del Paese e alla protezione della popolazione. Queste attività sono coordinate
+con quelle della polizia federale e cantonale.47
+2 Sono salvaguardate le competenze delle autorità penali nonché della polizia fede-
+
+rale e cantonale. Rimane salvo l’articolo 97.
+Art. 9748
+
+Assunzione di compiti di polizia cantonale
+
+1 Il DFF può concludere con un Cantone, su richiesta di quest’ultimo, un accordo
+
+sulla base del quale l’AFD è autorizzata ad adempiere compiti di polizia che sono in
+relazione con l’esecuzione di disposti federali di natura non doganale e che la legislazione della Confederazione ha delegato ai Cantoni.
+2 Gli accordi disciplinano in particolare l’area d’impiego, la portata dei compiti e
+
+l’assunzione dei costi.
 Art. 98
 
 Delega di compiti da parte del Consiglio federale
 
-Il Consiglio federale può delegare all’Amministrazione delle dogane l’esecuzione di
-compiti urgenti della Confederazione nell’ambito del traffico transfrontaliero.
+Il Consiglio federale può delegare all’AFD l’esecuzione di compiti urgenti della
+Confederazione nell’ambito del traffico transfrontaliero.
 Art. 99
 
 Assegnazione di obiettivi
 
-Il Dipartimento può assegnare periodicamente all’Amministrazione delle dogane
-obiettivi per l’adempimento dei suoi compiti.
+Il DFF può assegnare periodicamente all’AFD obiettivi per l’adempimento dei suoi
+compiti.
+
+45
+
+46
+47
+48
+
+34
+
+Introdotto dal n. I 5 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361;
+FF 2007 5687).
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+
+631.0
+
+Dogane. L
 
 Capitolo 3: Competenze
 Art. 100
@@ -2400,7 +2508,8 @@ Competenze generali
 1 Per l’adempimento dei compiti che le sono assegnati, in particolare per garantire il
 
 traffico regolare di merci e persone attraverso il confine doganale e per contribuire
-alla sicurezza interna del Paese e alla protezione della popolazione, l’Amministrazione delle dogane è abilitata segnatamente a:
+alla sicurezza interna del Paese e alla protezione della popolazione, l’AFD è abilitata
+segnatamente a:
 a.
 
 controllare il traffico delle persone, in particolare:
@@ -2426,35 +2535,17 @@ controllare l’area di confine.
 
 1bis Sempreché la presente legge non contenga norme speciali, è applicabile la legge
 
-del 20 marzo 200830 sulla coercizione.31
-2 L’Amministrazione delle dogane designa le persone che possono applicare la coer-
-
-cizione di polizia e misure di polizia e a cui sono conferite le facoltà di cui agli
-articoli 101–105.32
-
-30
-31
-32
-
-34
-
-RS 364
-Introdotto dal n. 5 dell’all. alla L del 20 mar. 2008 sulla coercizone, in vigore dal
-1° gen. 2009 (RU 2008 5463; FF 2006 2327).
-Nuovo testo giusta il n. 5 dell’all. alla L del 20 mar. 2008 sulla coercizone, in vigore
-dal 1° gen. 2009 (RU 2008 5463; FF 2006 2327).
-
-631.0
-
-L sulle dogane
+del 20 marzo 200849 sulla coercizione.50
+2 …51
 
 Art. 101
 
 Intercettazione e tastamento
 
-1 L’Amministrazione delle dogane può intercettare e interrogare una persona se le
+1 L’AFD può intercettare e interrogare una persona se le circostanze lasciano presu-
 
-circostanze lasciano presumere che essa possa fornire indicazioni utili all’adempimento di un compito che incombe all’Amministrazione stessa.
+mere che essa possa fornire indicazioni utili all’adempimento di un compito che
+incombe all’Amministrazione stessa.
 2 Una persona può essere tastata se:
 
 a.
@@ -2470,9 +2561,12 @@ Art. 102
 
 Perquisizione e visita personale
 
-1 L’Amministrazione delle dogane può far perquisire o sottoporre alla visita perso-
+1 L’AFD può far perquisire o sottoporre alla visita personale una persona se:
 
-nale una persona se:
+49
+50
+51
+
 a.
 
 sospetta che tale persona costituisca un rischio o porti su di sé oggetti che
@@ -2481,6 +2575,18 @@ devono essere messi al sicuro; oppure
 b.
 
 sono adempite le condizioni per il fermo.
+
+RS 364
+Introdotto dal n. 5 dell’all. alla L del 20 mar. 2008 sulla coercizone, in vigore dal
+1° gen. 2009 (RU 2008 5463; FF 2006 2327).
+Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+
+35
+
+631.0
+
+Ordinamento generale delle dogane
 
 2 La perquisizione personale dev’essere effettuata da una persona dello stesso sesso;
 
@@ -2491,9 +2597,9 @@ Art. 103
 
 Accertamento dell’identità di una persona
 
-1 L’Amministrazione delle dogane può accertare l’identità di una persona fotogra-
+1 L’AFD può accertare l’identità di una persona fotografandola o rilevandone dati
 
-fandola o rilevandone dati biometrici se:
+biometrici se:
 a.
 
 tale persona è sospettata di aver commesso o di essere potenzialmente in
@@ -2505,36 +2611,60 @@ un altro disposto prevede l’accertamento dell’identità di persone.
 
 2 Il Consiglio federale determina i dati biometrici che possono essere rilevati.
 
-Art. 104
+Art. 10452
 
-Salvaguardia dei mezzi di prova e sequestro provvisorio
+Messa al sicuro provvisoria, restituzione e confisca
 
-1 L’Amministrazione delle dogane può prendere tutti i provvedimenti necessari per
+1 L’AFD può mettere provvisoriamente al sicuro oggetti e valori patrimoniali, se
 
-la salvaguardia dei mezzi di prova che possono essere utilizzati in un procedimento
-penale.
-2 Essa sequestra oggetti e valori patrimoniali che sono presumibilmente confiscabili.
-3 Consegna immediatamente alle autorità competenti gli oggetti, i valori patrimoniali
-e i mezzi di prova di cui ai capoversi 1 e 2.
+questi presumibilmente:
+a.
 
+saranno utilizzati come mezzi di prova; o
+
+b.
+
+devono essere confiscati.
+
+2 Essa consegna immediatamente all’autorità competente gli oggetti e i valori patri-
+
+moniali. Detta autorità decide se ordinare un sequestro.
+3 Se l’autorità competente non ordina il sequestro, l’AFD restituisce all’avente dirit-
+
+to gli oggetti e i valori patrimoniali posti sotto la sua custodia. Qualora l’avente
+diritto o il suo luogo di soggiorno sia sconosciuto, si applica per analogia l’articolo 92 DPA53.
+4 L’AFD può ordinare la confisca indipendente di oggetti e valori patrimoniali di cui
+
+agli articoli 69 e 70 del Codice penale54. La procedura è retta dall’articolo 66 DPA.
 Art. 105
 
 Scorta al posto e fermo
 
-1 L’Amministrazione delle dogane può scortare al posto a fini di controllo una
+1 L’AFD può scortare al posto a fini di controllo una persona sospettata di aver
 
-persona sospettata di aver commesso o di essere potenzialmente in procinto di
-commettere gravi infrazioni. Essa può sporgere denuncia all’autorità competente.
-35
+commesso o di essere potenzialmente in procinto di commettere gravi infrazioni.
+Essa può sporgere denuncia all’autorità competente.
+2 In caso di pericolo nel ritardo o di resistenza, l’AFD può mettere in stato di fermo
+
+la persona scortata al posto secondo l’articolo 19 DPA55.
+3 Essa consegna immediatamente la persona fermata all’autorità competente.
+
+52
+53
+54
+55
+
+36
+
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+RS 313.0
+RS 311.0
+RS 313.0
 
 631.0
 
-Ordinamento generale
-
-2 In caso di pericolo nel ritardo o di resistenza, l’Amministrazione delle dogane può
-
-mettere in stato di fermo la persona scortata al posto secondo l’articolo 19 DPA33.
-3 Essa consegna immediatamente la persona fermata all’autorità competente.
+Dogane. L
 
 Art. 106
 
@@ -2542,7 +2672,7 @@ Porto e uso dell’arma
 
 1 Il personale del Corpo delle guardie di confine può far uso delle armi di cui
 
-all’articolo 4 capoverso 1 della legge del 20 giugno 199734 sulle armi o di altri mezzi
+all’articolo 4 capoverso 1 della legge del 20 giugno 199756 sulle armi o di altri mezzi
 di autodifesa e coattivi che necessita per l’adempimento del suo mandato:
 a.
 
@@ -2561,8 +2691,8 @@ giuridici da proteggere lo giustifichino.
 
 a.
 
-in quale misura il rimanente personale dell’Amministrazione delle dogane è
-autorizzato a portare e utilizzare armi o altri mezzi di autodifesa e coattivi;
+in quale misura il rimanente personale dell’AFD è autorizzato a portare e
+utilizzare armi o altri mezzi di autodifesa e coattivi;
 
 b.
 
@@ -2572,24 +2702,23 @@ Art. 107
 
 Perquisizione di fondi, recinti e costruzioni
 
-1 A fini di controllo, il personale dell’Amministrazione delle dogane è autorizzato a
+1 A fini di controllo, il personale dell’AFD è autorizzato a perquisire fondi nell’area
 
-perquisire fondi nell’area di confine.
+di confine.
 2 A fini di controllo è pure autorizzato a perquisire recinti e costruzioni situati sulla
 
 riva di acque confinarie, eccettuate le abitazioni.
 3 Alla perquisizione di abitazioni e altri locali come pure di immobili cintati e attigui
 
-a una casa o di costruzioni si applicano le condizioni di cui all’articolo 48 DPA35.
+a una casa o di costruzioni si applicano le condizioni di cui all’articolo 48 DPA57.
 Art. 108
 
 Impiego di telecamere, videoregistratori e altri apparecchi
 di sorveglianza
 
-1 L’Amministrazione
+1 L’AFD può impiegare telecamere e videoregistratori automatici nonché altri appa-
 
-delle dogane può impiegare telecamere e videoregistratori
-automatici nonché altri apparecchi di sorveglianza:
+recchi di sorveglianza:
 a.
 
 al fine di accertare tempestivamente i passaggi illegali del confine o i pericoli per la sicurezza nel traffico transfrontaliero;
@@ -2601,20 +2730,6 @@ doganali e di locali in cui si trovano valori o persone scortate al posto o ferm
 
 2 Il Consiglio federale disciplina i particolari.
 
-33
-34
-35
-
-36
-
-RS 313.0
-RS 514.54
-RS 313.0
-
-631.0
-
-L sulle dogane
-
 Art. 109
 
 Allestimento professionale di dichiarazioni doganali
@@ -2622,25 +2737,36 @@ Allestimento professionale di dichiarazioni doganali
 1 Chiunque allestisce professionalmente dichiarazioni doganali deve essere idoneo a
 
 tale attività.
-2 L’Amministrazione delle dogane può vietare a tempo determinato o indeterminato
+2 L’AFD può vietare a tempo determinato o indeterminato a persone che non sono
 
-a persone che non sono idonee o hanno violato la legislazione doganale di allestire
-dichiarazioni doganali a titolo professionale e di esercitare altre attività nell’ambito
-della procedura d’imposizione doganale.
+idonee o hanno violato la legislazione doganale di allestire dichiarazioni doganali a
+56
+57
+
+RS 514.54
+RS 313.0
+
+37
+
+631.0
+
+Ordinamento generale delle dogane
+
+titolo professionale e di esercitare altre attività nell’ambito della procedura
+d’imposizione doganale.
 
 Titolo sesto: Protezione dei dati e assistenza amministrativa
 Capitolo 1: Protezione dei dati
 Art. 110
 
-Sistemi d’informazione dell’Amministrazione delle dogane
+Sistemi d’informazione dell’AFD
 
-1 L’Amministrazione delle dogane può elaborare dati personali, inclusi quelli degni
+1 L’AFD può elaborare dati personali, inclusi quelli degni di particolare protezione e
 
-di particolare protezione e i profili della personalità, sempre che sia necessario per
-l’esecuzione dei disposti che essa deve applicare.
-2 L’Amministrazione delle dogane può gestire sistemi d’informazione, segnatamente
+i profili della personalità, sempre che sia necessario per l’esecuzione dei disposti che
+essa deve applicare.
+2 L’AFD può gestire sistemi d’informazione, segnatamente per:
 
-per:
 a.
 
 determinare e riscuotere tributi;
@@ -2673,7 +2799,10 @@ h.
 
 svolgere e analizzare attività nell’ambito della lotta alla criminalità.
 
-3 Il Consiglio federale emana disposizioni d’esecuzione concernenti:
+2bis I sistemi d’informazione con dati personali, compresi dati degni di particolare
+
+protezione, sono disciplinati negli articoli 110a–110f.58
+3 Il Consiglio federale disciplina:59
 
 a.
 
@@ -2683,14 +2812,32 @@ b.
 
 i cataloghi dei dati da registrare;
 
-c.
-
-l’accesso ai dati;
-
+c.60 la ripresa in un sistema d’informazione dell’AFD di dati provenienti da altri
+sistemi d’informazione della Confederazione nel quadro dell’articolo 111
+capoverso 1;
 d.
+
+58
+59
+60
+
+38
 
 il diritto di elaborazione dei dati;
 
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+
+631.0
+
+Dogane. L
+
+dbis.61 l’acquisizione e la comunicazione dei dati nel quadro degli articoli 112
+e 113;
 e.
 
 la durata di conservazione dei dati;
@@ -2699,39 +2846,404 @@ f.
 
 l’archiviazione e la distruzione dei dati.
 
-37
+Art. 110a62
+
+Sistema d’informazione in materia penale
+
+1 L’AFD gestisce un sistema d’informazione per il perseguimento e il giudizio di
+
+casi penali nonché per il trattamento di domande di assistenza amministrativa e
+giudiziaria.
+2 Il sistema d’informazione serve all’esecuzione della presente legge, del DPA63 e
+
+della legge federale del 20 marzo 198164 sull’assistenza internazionale in materia
+penale, in particolare per:
+a.
+
+l’accertamento e il perseguimento di reati;
+
+b.
+
+la concessione dell’assistenza giudiziaria e amministrativa nazionale e internazionale;
+
+c.
+
+l’esecuzione delle pene e delle misure nonché per le prestazioni e la restituzione dei tributi;
+
+d.
+
+l’organizzazione mirata della vigilanza e dei controlli doganali;
+
+e.
+
+la ricapitolazione, la visualizzazione e l’analisi statistica delle informazioni
+in relazione con la vigilanza, il controllo doganale, i procedimenti penali e le
+procedure di assistenza giudiziaria e amministrativa.
+
+3 Nel sistema d’informazione possono essere elaborati i seguenti dati personali degni
+
+di particolare protezione:
+
+61
+62
+63
+64
+65
+
+a.
+
+indicazioni necessarie per identificare, localizzare e contattare una persona;
+
+b.
+
+indicazioni concernenti l’appartenenza religiosa, nonché profili della personalità ai sensi dell’articolo 3 lettera d della legge federale del 19 giugno
+199265 sulla protezione dei dati, sempre che ciò sia eccezionalmente necessario per il perseguimento penale;
+
+c.
+
+indicazioni su sospetti di infrazione;
+
+d.
+
+indicazioni su elementi oggettivi di reato, nonché su oggetti e mezzi di prova
+sequestrati;
+
+e.
+
+indicazioni sullo svolgimento di procedimenti penali e di procedure di assistenza giudiziaria e amministrativa;
+
+f.
+
+indicazioni sulla riscossione e sull’assicurazione di tributi, multe e pene.
+Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+RS 313.0
+RS 351.1
+RS 235.1
+
+39
 
 631.0
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
+Art. 110b66
+
+Sistema d’informazione per la gestione dei risultati dei controlli
+doganali
+
+1 L’AFD gestisce un sistema d’informazione per la gestione dei risultati dei controlli
+
+doganali.
+2 Il sistema d’informazione serve all’esecuzione della presente legge, in particolare
+
+per:
+a.
+
+la gestione centralizzata dei risultati dei controlli doganali;
+
+b.
+
+l’acquisizione dei dati necessari all’analisi dei rischi;
+
+c.
+
+l’acquisizione dei dati necessari per i rapporti sull’adempimento dei compiti
+dell’AFD.
+
+3 Nel sistema d’informazione possono essere elaborati i seguenti dati personali degni
+
+di particolare protezione:
+a.
+
+indicazioni necessarie per identificare e contattare una persona;
+
+b.
+
+indicazioni sui risultati dei controlli doganali;
+
+c.
+
+indicazioni sulle misure di diritto amministrativo ordinate o che devono
+eventualmente essere adottate;
+
+d.
+
+informazioni circa un eventuale procedimento penale avviato sulla scorta del
+controllo doganale.
+
+Art. 110c67
+
+Sistema d’informazione per l’elaborazione di analisi dei rischi
+
+1 Il Centro di situazione e analisi dell’AFD gestisce un sistema d’informazione per
+
+l’elaborazione di analisi dei rischi.
+2 Il sistema d’informazione serve all’esecuzione della presente legge, in particolare
+
+per:
+a.
+
+la sorveglianza del traffico delle persone e delle merci;
+
+b.
+
+l’organizzazione mirata dei controlli doganali;
+
+c.
+
+l’analisi delle informazioni risultanti dalla vigilanza doganale, dal controllo
+doganale e dai regimi doganali.
+
+3 Nel sistema d’informazione possono essere elaborati i seguenti dati personali degni
+
+di particolare protezione:
+
+66
+67
+
+40
+
+a.
+
+indicazioni necessarie per identificare, localizzare e contattare una persona;
+
+b.
+
+indicazioni sull’importazione, sull’esportazione e sul transito di merci, sulle
+imprese coinvolte e sui mezzi di trasporto impiegati;
+
+c.
+
+indicazioni sui risultati della vigilanza doganale e dei controlli doganali;
+
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+
+631.0
+
+Dogane. L
+
+d.
+
+indicazioni sulle misure di diritto amministrativo ordinate o che devono
+eventualmente essere adottate;
+
+e.
+
+indicazioni sui procedimenti penali pendenti o conclusi.
+
+4 I risultati delle analisi dei rischi possono essere resi accessibili alle persone auto-
+
+rizzate sul sito Intranet dell’AFD.
+Art. 110d68
+
+Sistema d’informazione per il sostegno alla conduzione
+
+1 L’AFD gestisce un sistema d’informazione per il sostegno alla conduzione.
+2 Il sistema d’informazione serve all’acquisizione e all’elaborazione di tutte le infor-
+
+mazioni necessarie alla gestione operativa e strategica degli impieghi e alla loro
+direzione.
+3 Nel
+
+sistema d’informazione possono essere elaborati i seguenti dati personali,
+compresi quelli degni di particolare protezione:
+a.
+
+indicazioni necessarie per identificare, localizzare e contattare una persona,
+nonché indicazioni sui mezzi di trasporto da essa impiegati e su merci,
+oggetti e valori patrimoniali da essa trasportati;
+
+b.
+
+indicazioni sugli eventi trattati dalle centrali d’intervento;
+
+c.
+
+indicazioni sulle risorse dell’AFD e delle autorità coinvolte.
+
+Art. 110e69
+
+Sistema d’informazione per la documentazione delle attività
+del Corpo delle guardie di confine
+
+1 L’AFD gestisce un sistema d’informazione per la documentazione delle attività del
+
+Corpo delle guardie di confine e per l’elaborazione di statistiche e analisi dei rischi.
+2 Nel sistema d’informazione possono essere elaborati i seguenti dati personali degni
+
+di particolare protezione:
+a.
+
+indicazioni necessarie per identificare, localizzare e contattare una persona,
+nonché indicazioni sui mezzi di trasporto da essa impiegati e su merci,
+oggetti e valori patrimoniali da essa trasportati;
+
+b.
+
+indicazioni relative a constatazioni ed eventi in relazione con un controllo;
+
+c.
+
+indicazioni su elementi oggettivi di reato, nonché su oggetti e mezzi di prova
+messi provvisoriamente al sicuro o confiscati;
+
+d.
+
+indicazioni sulle misure di diritto amministrativo ordinate o che devono
+eventualmente essere adottate;
+
+e.
+
+indicazioni sui procedimenti penali pendenti o conclusi.
+
+3 Le seguenti persone hanno accesso, mediante procedura di richiamo, ai dati di cui
+
+al capoverso 2 lettere a–c:
+68
+69
+
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+
+41
+
+631.0
+
+Ordinamento generale delle dogane
+
+a.
+
+i collaboratori dell’Ufficio federale di polizia competenti per:
+1. la lotta contro la criminalità, in particolare contro i reati il cui perseguimento è di competenza della Confederazione,
+2. la lotta contro il riciclaggio di denaro e il finanziamento del terrorismo;
+
+b.
+
+i collaboratori della Segreteria di Stato della migrazione competenti per
+l’esecuzione della legge federale del 16 dicembre 200570 sugli stranieri e
+della legge del 26 giugno 199871 sull’asilo.
+
+4 Nel quadro degli accordi di cui all’articolo 97 è possibile concedere l’accesso, me-
+
+diante procedura di richiamo, ai dati di cui al capoverso 2 lettere a–c ai collaboratori
+delle autorità cantonali di polizia competenti per la lotta contro la criminalità.
+Art. 110f72
+
+Sistema d’informazione per telecamere, videoregistratori
+e altri apparecchi di sorveglianza
+
+1 L’AFD gestisce un sistema d’informazione per la gestione di registrazioni effettuate in virtù degli articoli 108 o 128a.
+2 Nel sistema d’informazione possono essere elaborati in particolare i dati relativi a:
+
+a.
+
+persone e veicoli che si trovano nell’area di confine;
+
+b.
+
+persone, veicoli e oggetti ricercati;
+
+c.
+
+persone scortate al posto o fermate;
+
+d.
+
+persone, merci e oggetti che si trovano in depositi franchi doganali o in locali in cui vi sono valori;
+
+e.
+
+persone e veicoli osservati in segreto secondo l’articolo 128a.
+
+Art. 110g73
+
+Interfacce
+
+1 I sistemi d’informazione di cui agli articoli 110a–110f possono essere collegati tra
+
+loro e con altri sistemi d’informazione dell’AFD in maniera tale da consentire agli
+utenti che dispongono dei diritti d’accesso di verificare con un’unica interrogazione
+se una determinata persona od organizzazione è registrata in un sistema d’informazione.
+2 Il collegamento dei sistemi d’informazione di cui agli articoli 110a–110f con altri
+
+sistemi d’informazione dell’Amministrazione federale ai quali l’AFD ha accesso è
+possibile soltanto se la legislazione relativa a tali altri sistemi lo prevede.
+
+70
+71
+72
+73
+
+42
+
+RS 142.20
+RS 142.31
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+
+631.0
+
+Dogane. L
+
+Art. 110h74
+
+Piattaforme di analisi
+
+1 Per i sistemi d’informazione dell’AFD è possibile realizzare piattaforme di analisi.
+
+Una piattaforma di analisi si compone di una piattaforma di analisi sommaria e di
+una piattaforma di analisi dettagliata.
+2 La piattaforma di analisi sommaria serve al trattamento, all’interpretazione e alla
+
+conservazione dei dati.
+3 La piattaforma di analisi dettagliata contiene strumenti tecnici speciali, come aiuti
+
+per l’analisi e la visualizzazione, nonché filtri. Essa serve per l’interpretazione
+dettagliata dei dati.
 Art. 111
 
 Altri sistemi d’informazione
 
-1 Nell’adempimento dei suoi compiti, l’Amministrazione delle dogane può elaborare
+1 Nell’adempimento
 
-dati provenienti da sistemi d’informazione di altre autorità della Confederazione e
-dei Cantoni, sempre che ciò sia previsto da altri disposti federali o cantonali. Essa
-deve utilizzare i dati esclusivamente in modo conforme allo scopo previsto.
-2 Nell’adempimento dei suoi compiti l’Amministrazione delle dogane può altresì
+dei suoi compiti, l’AFD può elaborare dati provenienti da
+sistemi d’informazione di altre autorità della Confederazione e dei Cantoni, sempre
+che ciò sia previsto da altri disposti federali o cantonali. Essa deve utilizzare i dati
+esclusivamente in modo conforme allo scopo previsto.
 
-procurarsi dati provenienti dai sistemi d’informazione degli aerodromi doganali, dei
-depositi doganali aperti, dei depositi per merci di gran consumo nonché dei depositi
-franchi doganali.
+2 Nell’adempimento dei suoi compiti l’AFD può altresì procurarsi dati provenienti
+
+dai sistemi d’informazione degli aerodromi doganali, dei depositi doganali aperti,
+dei depositi per merci di gran consumo nonché dei depositi franchi doganali.
 Art. 112
 
 Comunicazione di dati ad autorità svizzere
 
-1 L’Amministrazione delle dogane può comunicare alle autorità della Confederazio-
+1 L’AFD
 
-ne, dei Cantoni e dei Comuni, nonché alle organizzazioni o persone di diritto pubblico o privato cui la Confederazione ha assegnato compiti di diritto pubblico (autorità
-svizzere), dati e accertamenti effettuati dal personale delle dogane nell’esercizio
-delle sue funzioni, sempre che ciò sia necessario per l’esecuzione dei disposti che
-tali autorità devono applicare.
+può comunicare alle autorità della Confederazione, dei Cantoni e dei
+Comuni, nonché alle organizzazioni o persone di diritto pubblico o privato cui la
+Confederazione ha assegnato compiti di diritto pubblico (autorità svizzere), dati e
+accertamenti effettuati dal personale delle dogane nell’esercizio delle sue funzioni,
+sempre che ciò sia necessario per l’esecuzione dei disposti che tali autorità devono
+applicare.
+
 2 Possono in particolare essere comunicati i seguenti dati e connessioni di dati,
 
 inclusi i dati personali degni di particolare protezione e i profili della personalità:
+
+74
+
 a.
 
 indicazioni concernenti l’identità di persone;
@@ -2743,7 +3255,7 @@ indicazioni concernenti gli assoggettamenti a tributi;
 c.
 
 indicazioni concernenti procedimenti amministrativi e penali pendenti o
-conclusi, nonché sanzioni amministrative e penali rientranti nelle competenze dell’Amministrazione delle dogane;
+conclusi, nonché sanzioni amministrative e penali rientranti nelle competenze dell’AFD;
 
 d
 
@@ -2758,34 +3270,34 @@ doganale;
 f.
 
 indicazioni concernenti passaggi del confine;
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
 
+43
+
+631.0
 g.
+
+Ordinamento generale delle dogane
 
 indicazioni concernenti la situazione finanziaria ed economica di persone.
 
 3 I dati giusta il capoverso 2 lettera g possono pure essere comunicati a terzi incari-
 
-cati dall’Amministrazione delle dogane di controllare la solvibilità dei debitori. I
-terzi devono garantire all’Amministrazione delle dogane di utilizzare i dati esclusivamente ai fini dell’espletamento dell’incarico.
-4 L’Amministrazione delle dogane può rendere accessibili alle autorità menzionate
+cati dall’AFD di controllare la solvibilità dei debitori. I terzi devono garantire
+all’AFD di utilizzare i dati esclusivamente ai fini dell’espletamento dell’incarico.
+4 L’AFD può rendere accessibili alle autorità menzionate qui appresso i seguenti dati
 
-qui appresso i seguenti dati mediante procedura di richiamo, sempre che essi siano
-necessari per l’esecuzione dei disposti che queste autorità devono applicare:
-
-38
-
+mediante procedura di richiamo, sempre che essi siano necessari per l’esecuzione
+dei disposti che queste autorità devono applicare:
 a.
 
 dati di dichiarazioni doganali: alle autorità svizzere;
 
 b.
 
-dati provenienti da sistemi d’informazione dell’Amministrazione delle
-dogane: agli organi di quest’ultima;
-
-631.0
-
-L sulle dogane
+dati provenienti da sistemi d’informazione dell’AFD: agli organi di
+quest’ultima;
 
 c.
 
@@ -2798,83 +3310,73 @@ della comunicazione di dati.
 6 I dati comunicati devono essere utilizzati esclusivamente in modo conforme allo
 
 scopo previsto. Essi non possono essere trasmessi a terzi senza il consenso
-dell’Amministrazione delle dogane. È fatto salvo l’articolo 6 capoverso 1 della legge
-federale del 19 giugno 199236 sulla protezione dei dati.
+dell’AFD. È fatto salvo l’articolo 6 capoverso 1 della legge federale del 19 giugno
+199275 sulla protezione dei dati.
 Art. 113
 
 Comunicazione di dati ad autorità estere
 
-L’Amministrazione delle dogane può comunicare dati, inclusi i dati personali degni
-di particolare protezione e i profili della personalità, ad autorità di altri Stati nonché
-ad organizzazioni sopranazionali o internazionali (autorità estere) in singoli casi o
-mediante procedura di richiamo, sempre che un trattato internazionale lo preveda.
+L’AFD può comunicare dati, inclusi i dati personali degni di particolare protezione e
+i profili della personalità, ad autorità di altri Stati nonché ad organizzazioni sopranazionali o internazionali (autorità estere) in singoli casi o mediante procedura di
+richiamo, sempre che un trattato internazionale lo preveda.
 
-Capitolo 2: Assistenza amministrativa tra autorità svizzere37
+Capitolo 2: Assistenza amministrativa tra autorità svizzere76
 Art. 114
 
-...38
+...77
 
-1 L’Amministrazione delle dogane e altre autorità svizzere si prestano vicendevol-
+1 L’AFD e altre autorità svizzere si prestano vicendevolmente assistenza ammini-
 
-mente assistenza amministrativa nell’adempimento dei loro compiti e collaborano
-mutualmente.
-2 Le autorità svizzere comunicano all’Amministrazione delle dogane dati, inclusi i
+strativa nell’adempimento dei loro compiti e collaborano mutualmente.
+2 Le autorità svizzere comunicano all’AFD dati, inclusi i dati personali degni di
 
-dati personali degni di particolare protezione e i profili della personalità, sempre che
-ciò sia necessario per l’esecuzione dei disposti ch’essa deve applicare.
+particolare protezione e i profili della personalità, sempre che ciò sia necessario per
+l’esecuzione dei disposti ch’essa deve applicare.
 
-Capitolo 3: Assistenza amministrativa internazionale39
-Art. 11540
+75
+76
+77
 
-Oggetto e campo d’applicazione
-
-1 Nell’ambito
-
-delle proprie competenze, l’Amministrazione delle dogane può
-prestare a richiesta assistenza amministrativa alle autorità estere nell’esecuzione dei
-loro compiti, segnatamente per garantire la corretta applicazione del diritto doganale, nonché per prevenire, scoprire e perseguire infrazioni contro il diritto doganale,
-sempre che ciò sia previsto da un trattato internazionale.
-
-36
-37
-38
-39
-40
+44
 
 RS 235.1
 Nuovo testo giusta il n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa
 fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 Abrogata dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale,
 con effetto dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
-vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-Nuovo testo giusta il n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa, in
-vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-
-39
 
 631.0
 
-Ordinamento generale
+Dogane. L
 
+Capitolo 3: Assistenza amministrativa internazionale78
+Art. 11579
+
+Oggetto e campo d’applicazione
+
+1 Nell’ambito delle proprie competenze, l’AFD può prestare a richiesta assistenza
+
+amministrativa alle autorità estere nell’esecuzione dei loro compiti, segnatamente
+per garantire la corretta applicazione del diritto doganale, nonché per prevenire,
+scoprire e perseguire infrazioni contro il diritto doganale, sempre che ciò sia previsto
+da un trattato internazionale.
 2 Ove un trattato internazionale lo preveda, essa può concedere l’assistenza ammi-
 
 nistrativa anche d’ufficio.
-Art. 115a41
+Art. 115a80
 
 Competenza
 
-1 L’Amministrazione delle dogane esegue l’assistenza amministrativa in base alle
+1 L’AFD esegue l’assistenza amministrativa in base alle domande estere e presenta
 
-domande estere e presenta le domande svizzere.
+le domande svizzere.
 2 Se la domanda estera concerne un settore disciplinato da un disposto di natura non
 
-doganale, l’Amministrazione delle dogane inoltra la domanda all’autorità competente.
+doganale, l’AFD inoltra la domanda all’autorità competente.
 3 Se l’autorità competente non è in grado di eseguire i provvedimenti richiesti,
 
-l’Amministrazione delle dogane esegue l’assistenza amministrativa con l’ausilio
-dell’autorità competente.
-Art. 115b42
+l’AFD esegue l’assistenza amministrativa con l’ausilio dell’autorità competente.
+Art. 115b81
 
 Domanda
 
@@ -2885,64 +3387,65 @@ ufficiale svizzera o in inglese e contenere le indicazioni previste nel trattato
 
 scritto all’autorità richiedente, dandole la possibilità di completare per scritto la
 domanda.
-Art. 115c43
+Art. 115c82
 
 Provvedimenti ammessi
 
 Ai fini della produzione di informazioni, documentazione, oggetti o valori patrimoniali sono ammessi unicamente i provvedimenti previsti dal diritto svizzero e che
 possono essere applicati nell’ambito del diritto doganale o dei disposti federali di
 natura non doganale.
-Art. 115d44
+
+78
+79
+80
+81
+82
+
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Nuovo testo giusta il n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+
+45
+
+631.0
+Art. 115d83
+
+Ordinamento generale delle dogane
 
 Obbligo di collaborazione
 
-1 Nell’ambito dell’articolo 115c l’Amministrazione delle dogane può obbligare la
+1 Nell’ambito dell’articolo 115c l’AFD può obbligare la persona interessata dalla
 
-persona interessata dalla domanda a collaborare ed esigere in particolare da essa
-informazioni, dati e documenti.
+domanda a collaborare ed esigere in particolare da essa informazioni, dati e documenti.
 2 La persona interessata può rifiutarsi di collaborare o di deporre se è soggetta a un
 
 segreto professionale tutelato dalla legge o se ha la facoltà di non deporre.
+3 Se la persona interessata rifiuta di collaborare o di deporre, l’AFD emana una
 
-41
-42
-43
-44
-
-40
-
-Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
-vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
-vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
-vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
-vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-
-631.0
-
-L sulle dogane
-
-3 Se la persona interessata rifiuta di collaborare o di deporre, l’Amministrazione
-
-delle dogane emana una decisione sull’obbligo di collaborare e di produrre informazioni, dati e documenti.
-Art. 115e45
+decisione sull’obbligo di collaborare e di produrre informazioni, dati e documenti.
+Art. 115e84
 
 Provvedimenti coercitivi
 
 1 Provvedimenti coercitivi possono essere ordinati se il diritto svizzero o il diritto
 
 internazionale ne prevede l’esecuzione.
-2 Gli articoli 45–60 DPA46 sono applicabili.
+2 Gli articoli 45–60 DPA85 sono applicabili.
 
-Art. 115f47
+Art. 115f86
 
 Diritto di partecipazione
 
 Se è stata obbligata a collaborare conformemente all’articolo 115d o se sono stati
 ordinati provvedimenti coercitivi conformemente all’articolo 115e, la persona interessata dalla domanda può partecipare alla procedura e consultare gli atti.
-Art. 115g48
+Art. 115g87
 
 Procedura semplificata
 
@@ -2956,25 +3459,17 @@ informazioni, la documentazione, gli oggetti o i valori patrimoniali, con l’in
 3 Se il consenso riguarda soltanto una parte delle informazioni, della documenta-
 
 zione, degli oggetti o dei valori patrimoniali, alla parte rimanente si applica la procedura ordinaria.
-Art. 115h49
 
-Procedura ordinaria
+83
+84
+85
+86
+87
 
-1 L’autorità competente notifica alla persona interessata dalla domanda una deci-
-
-sione finale in cui motiva l’assistenza amministrativa e determina l’entità delle
-informazioni, della documentazione, degli oggetti o dei valori patrimoniali da trasmettere.
-2 Le informazioni, la documentazione, gli oggetti o i valori patrimoniali presumibil-
-
-mente irrilevanti non possono essere trasmessi. L’autorità competente li rimuove o li
-rende irriconoscibili.
-
-45
 46
-47
-48
-49
 
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
 vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 RS 313.0
@@ -2982,16 +3477,24 @@ Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza ammini
 vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
 vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
-vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-
-41
 
 631.0
 
-Ordinamento generale
+Dogane. L
 
-Art. 115i50
+Art. 115h88
+
+Procedura ordinaria
+
+1 L’autorità competente notifica alla persona interessata dalla domanda una deci-
+
+sione finale in cui motiva l’assistenza amministrativa e determina l’entità delle
+informazioni, della documentazione, degli oggetti o dei valori patrimoniali da trasmettere.
+2 Le informazioni, la documentazione, gli oggetti o i valori patrimoniali presumibi-
+
+lmente irrilevanti non possono essere trasmessi. L’autorità competente li rimuove o
+li rende irriconoscibili.
+Art. 115i89
 
 Rimedi giuridici
 
@@ -3005,24 +3508,43 @@ possono essere impugnate separatamente.
 3 Contro le decisioni incidentali di cui al capoverso 2 e la decisione finale può essere
 interposto ricorso al Tribunale amministrativo federale; quest’ultimo decide in via
 definitiva. La legittimazione a ricorrere è retta dall’articolo 48 della legge federale
-del 20 dicembre 196851 sulla procedura amministrativa.
+del 20 dicembre 196890 sulla procedura amministrativa.
 
 Titolo settimo: Protezione giuridica
-Art. 11652
+Art. 11691
 1 Contro le decisioni degli uffici doganali è ammissibile il ricorso presso le direzioni
 
 di circondario.
 1bis Contro le decisioni di prima istanza delle direzioni di circondario è ammissibile
 
 il ricorso presso la Direzione generale delle dogane.
-2 Nelle procedure davanti al Tribunale amministrativo federale e dinanzi al Tribunale federale, l’Amministrazione delle dogane è rappresentata dalla Direzione generale
-delle dogane.
+2 Nelle procedure davanti al Tribunale amministrativo federale e dinanzi al Tribunale federale, l’AFD è rappresentata dalla Direzione generale delle dogane.
 3 Il termine di ricorso di prima istanza contro l’imposizione è di 60 giorni a contare
 
-dalla notifica della decisione d’imposizione.
+dall’allestimento della decisione d’imposizione.92
 4 Per il rimanente, la procedura di ricorso è retta dalle disposizioni generali della
 
 procedura federale.
+88
+89
+90
+91
+92
+
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
+vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+RS 172.021
+Nuovo testo giusta l’art. 50 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016
+2429; FF 2015 2395).
+
+47
+
+631.0
+
+Ordinamento generale delle dogane
 
 Titolo ottavo: Disposizioni penali
 Art. 117
@@ -3030,13 +3552,6 @@ Art. 117
 Infrazioni doganali
 
 Sono infrazioni doganali:
-
-50
-51
-52
-
-42
-
 a.
 
 la frode doganale;
@@ -3052,15 +3567,6 @@ l’infrazione dei divieti;
 d.
 
 la ricettazione doganale;
-
-Introdotto dal n. 2 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa fiscale, in
-vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-RS 172.021
-Nuovo testo giusta l’art. 50 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-
-631.0
-
-L sulle dogane
 
 e.
 
@@ -3082,7 +3588,7 @@ b.
 
 procaccia altrimenti a sé o a un terzo un profitto doganale indebito.
 
-2 È fatto salvo l’articolo 14 DPA53.
+2 È fatto salvo l’articolo 14 DPA93.
 3 In caso di circostanze aggravanti, l’importo massimo della multa comminata è
 
 aumentato della metà. Può inoltre essere pronunciata una pena detentiva fino a un
@@ -3113,6 +3619,16 @@ Infrazione dei divieti
 1 È punito con la multa fino al quintuplo del valore della merce chiunque, intenzio-
 
 nalmente o per negligenza:
+93
+
+48
+
+RS 313.0
+
+631.0
+
+Dogane. L
+
 a.
 
 omettendo di dichiarare la merce, occultandola, dichiarandola inesattamente
@@ -3128,16 +3644,6 @@ ottiene indebitamente un permesso per sé o per un terzo.
 
 aumentato della metà. Può inoltre essere pronunciata una pena detentiva fino a un
 anno.
-53
-
-RS 313.0
-
-43
-
-631.0
-
-Ordinamento generale
-
 4 Il valore della merce corrisponde al prezzo commerciale applicato sul mercato
 
 interno al momento in cui è scoperta l’infrazione. Se tale prezzo non è noto, il valore
@@ -3163,12 +3669,12 @@ Distrazione del pegno doganale
 
 a.
 
-lasciato in possesso di una merce o una cosa che l’Amministrazione delle
-dogane ha sequestrato come pegno doganale, la distrugge; oppure
+lasciato in possesso di una merce o una cosa che l’AFD ha sequestrato come
+pegno doganale, la distrugge; oppure
 
 b.
 
-ne dispone senza il consenso dell’Amministrazione delle dogane.
+ne dispone senza il consenso dell’AFD.
 
 2 Il valore della merce corrisponde al prezzo commerciale applicato sul mercato
 
@@ -3192,39 +3698,33 @@ doganale;
 b.
 
 la perpetrazione per mestiere o abituale di infrazioni doganali.
+49
+
+631.0
+
+Ordinamento generale delle dogane
 
 Art. 125
 
 Infrazioni commesse nell’azienda
 
 Se la multa applicabile non supera i 100 000 franchi e l’individuazione delle persone
-punibili in virtù dell’articolo 6 DPA54 implica provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro
+punibili in virtù dell’articolo 6 DPA94 implica provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro
 dette persone e, in loro vece, condannare l’azienda (art. 7 DPA) al pagamento della
 multa.
-
-54
-
-44
-
-RS 313.0
-
-631.0
-
-L sulle dogane
-
 Art. 126
 
-Concorso di infrazioni55
+Concorso di infrazioni95
 
 1 Se una fattispecie costituisce in pari tempo una frode o una messa in pericolo del
 
-dazio e una ricettazione doganale56, si applica la pena prevista per l’infrazione più
+dazio e una ricettazione doganale96, si applica la pena prevista per l’infrazione più
 grave; tale pena può essere adeguatamente aumentata.
 2 Se
 
 una fattispecie costituisce in pari tempo un’infrazione doganale e un’altra
-infrazione il cui perseguimento incombe all’Amministrazione delle dogane, si applica la pena prevista per l’infrazione più grave; tale pena può essere adeguatamente
-aumentata.
+infrazione il cui perseguimento incombe all’AFD, si applica la pena prevista per
+l’infrazione più grave; tale pena può essere adeguatamente aumentata.
 Art. 127
 
 Inosservanza di prescrizioni d’ordine
@@ -3242,48 +3742,77 @@ b.
 una decisione notificatagli sotto comminatoria della pena contemplata dal
 presente articolo.
 
-2 L’inosservanza
+2 L’inosservanza di un ordine verbale del personale dell’AFD o di un ordine imparti-
 
-di un ordine verbale del personale dell’Amministrazione delle
-dogane o di un ordine impartito mediante segnali o tavole è punita con la multa sino
-a 2000 franchi. L’ordine impartito non deve necessariamente comminare la pena
-prevista nel presente articolo.
-
-3 È fatto salvo il rinvio a giudizio giusta gli articoli 285 o 286 del Codice penale57.
+to mediante segnali o tavole è punita con la multa sino a 2000 franchi. L’ordine
+impartito non deve necessariamente comminare la pena prevista nel presente articolo.
+3 È fatto salvo il rinvio a giudizio giusta gli articoli 285 o 286 del Codice penale97.
 
 Art. 128
 
 Azione penale
 
-1 Le infrazioni sono perseguite e giudicate secondo la presente legge e il DPA58.
-2 L’Amministrazione delle dogane è l’autorità competente per il perseguimento e il
+1 Le infrazioni sono perseguite e giudicate secondo la presente legge e il DPA98.
+2 L’AFD è l’autorità competente per il perseguimento e il giudizio.
 
-giudizio.
-Art. 129
+94
+95
+96
+97
+98
 
-Prescrizione dell’azione penale
+50
 
-La prescrizione dell’azione penale a tenore dell’articolo 11 capoverso 2 DPA59 si
-applica a tutte le infrazioni doganali.
-
-55
-56
-57
-58
-59
-
+RS 313.0
 Nuovo testo giusta l’art. 44 della L del 6 ott. 2006 sull’imposizione della birra, in vigore
 dal 1° lug. 2007 (RU 2007 2895; FF 2005 5045).
 Corretto: Infrazione dei divieti.
 RS 311.0
 RS 313.0
-RS 313.0
-
-45
 
 631.0
 
-Ordinamento generale
+Dogane. L
+
+Art. 128a99
+
+Osservazione
+
+1 Nel quadro della propria competenza in materia di perseguimento penale, l’AFD
+
+può ordinare di far osservare in segreto persone e cose nei luoghi accessibili al
+pubblico e di effettuarvi registrazioni su supporto visivo o sonoro, se:
+a.
+
+in base a indizi concreti si può ritenere che sia stato commesso un crimine o
+un delitto; e
+
+b.
+
+altrimenti l’inchiesta risulterebbe vana o eccessivamente difficile.
+
+2 Un provvedimento ordinato secondo il capoverso 1 non può protrarsi per più di
+
+30 giorni, salva l’approvazione della Direzione generale delle dogane.
+3 Al più tardi alla chiusura dell’inchiesta l’AFD comunica alle persone direttamente
+
+interessate dall’osservazione il motivo, il genere e la durata dell’osservazione.
+4 La comunicazione è differita o tralasciata se:
+
+a.
+
+le informazioni ottenute con l’osservazione non sono utilizzate a scopo probatorio; e
+
+b.
+
+ciò è necessario per salvaguardare interessi pubblici o privati preponderanti.
+
+Art. 129
+
+Prescrizione dell’azione penale
+
+La prescrizione dell’azione penale a tenore dell’articolo 11 capoverso 2 DPA100 si
+applica a tutte le infrazioni doganali.
 
 Titolo nono: Disposizioni finali
 Art. 130
@@ -3295,7 +3824,7 @@ Art. 131
 
 Abrogazione e modifica del diritto vigente
 
-1 La legge del 1° ottobre 192560 sulle dogane è abrogata.
+1 La legge del 1° ottobre 1925101 sulle dogane è abrogata.
 2 La modifica del diritto vigente è disciplinata in allegato.
 
 Art. 132
@@ -3306,13 +3835,29 @@ Disposizioni transitorie
 
 presente legge vengono concluse secondo il diritto previgente ed entro il termine
 assegnato dallo stesso.
+99
+
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+100 RS 313.0
+101 [CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
+1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
+1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41,
+2004 4763 all. n. II 1, 2006 2197 all. n. 50]
+
+51
+
+631.0
+
+Ordinamento generale delle dogane
+
 2 Le autorizzazioni e gli accordi esistenti al momento dell’entrata in vigore della
 
 presente legge rimangono validi per un periodo massimo di due anni.
 3 A contare dall’entrata in vigore della presente legge i depositi doganali a tenore
 
-degli articoli 42 e 46a della legge federale del 1° ottobre 192561 sulle dogane possono essere ancora gestiti secondo il diritto previgente per un periodo massimo di due
-anni.
+degli articoli 42 e 46a della legge federale del 1° ottobre 1925102 sulle dogane possono essere ancora gestiti secondo il diritto previgente per un periodo massimo di
+due anni.
 4 Le fideiussioni doganali esistenti al momento dell’entrata in vigore della presente
 legge rimangono valide; si applica il nuovo diritto.
 5I
@@ -3326,29 +3871,15 @@ all’articolo 116.
 
 pendenti presso la Direzione generale delle dogane al momento dell’entrata in vigore
 della presente legge, sono decisi dalla Direzione medesima.
-7 Per
+7 …103
 
-i prodotti agricoli, compresi quelli di base, esportati temporaneamente,
-l’Amministrazione delle dogane accorda sino alla fine del 2011 riduzioni di dazio o
-relative esenzioni, sempre che non ne risultino pregiudicati interessi essenziali
-dell’economia indigena.
+Art. 132a104
 
-60
+Disposizione transitoria della modifica del 18 marzo 2016
 
-61
-
-46
-
-[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
-1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
-1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41,
-2004 4763 all. n. II 1, 2006 2197 all. n. 50]
-[CS 6 475; RU 1973 644, 1995 1816, 1996 3371 all. 2 n. 2]
-
-631.0
-
-L sulle dogane
-
+Le persone di cui all’articolo 91a che al momento dell’entrata in vigore della modifica del 18 marzo 2016 sono già assunte devono prestare giuramento entro un anno
+dall’entrata in vigore di tale modifica. Il giuramento può essere sostituito dalla
+promessa solenne.
 Art. 133
 
 Referendum ed entrata in vigore
@@ -3356,26 +3887,37 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 200762
+Data dell’entrata in vigore: 1° maggio 2007105
 
-62
+102
+103
 
-DCF del 4 apr. 2007
+[CS 6 475; RU 1973 644, 1995 1816, 1996 3371 all. 2 n. 2]
+Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+104 Introdotto dal n. I della L del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429;
+FF 2015 2395).
+105 DCF del 4 apr. 2007
 
-47
+52
+
+Dogane. L
 
 631.0
-
-Ordinamento generale
-
 Allegato
 (art. 131 cpv. 2)
 
 Modifica del diritto vigente
-...63
+...106
 
-63
-
-48
+106
 
 Le mod. possono essere consultate alla RU 2007 1411.
+
+53
+
+631.0
+
+54
+
+Ordinamento generale delle dogane
