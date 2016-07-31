@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "958a"
 title: "Verordnung über das Sammeln von Gaben und den Verkauf von Abzeichen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/57220/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/184800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10828"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über das Sammeln von Gaben und den Verkauf
 von Abzeichen
 (Sammelverordnung)
-vom 23. März 1981 (Stand 1. Januar 2010)
+vom 23. März 1981 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 26 des Übertretungsstrafgesetzes vom 14. September 1976 1,
@@ -67,7 +67,7 @@ Nr. 958a
 2
 
 Vorbehalten bleiben die Bestimmungen des Gesetzes betreffend die Handelspolizei
-über das Wandergewerbewesen 2.
+über das Wandergewerbewesen2.
 
 § 4
 
@@ -151,7 +151,7 @@ die Bewilligung für eine Sammlung verweigern, wenn sich diese mit andern Sammlu
 
 2
 
-Öffentliche Sammlungen dürfen in der Regel nur von Personen über 16 Jahren durchgeführt werden. Sofern Personen unter 16 Jahren zur Sammlung eingesetzt werden sollen, ist vorher die Zustimmung der Schulpflege einzuholen.
+Öffentliche Sammlungen dürfen in der Regel nur von Personen über 16 Jahren durchgeführt werden. Sofern Personen unter 16 Jahren zur Sammlung eingesetzt werden sollen, ist vorher die Zustimmung der Bildungskommission einzuholen. *
 
 § 8
 
@@ -204,18 +204,23 @@ Nr. 958a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 7 Abs. 2
 
 Beschlussdatum
 23.03.1981
+24.05.2016
 
 Inkrafttreten
 01.07.1981
+01.08.2016
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 1981 37
+G 2016 83
 
 Nr. 958a
 
@@ -224,15 +229,20 @@ Nr. 958a
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 23.03.1981
+24.05.2016
 
 Inkrafttreten
 01.07.1981
+01.08.2016
 
 Element
 Erlass
+§ 7 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 1981 37
+G 2016 83
