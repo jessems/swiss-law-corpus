@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.211"
 title: "Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut)"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/69519/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/69520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13606"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.211
 Ausführungsbestimmungen
 über die Kantonsschule (Organisationsstatut)
-vom 20. Juni 2011 (Stand 1. Februar 2012)
+vom 20. Juni 2011 (Stand 1. August 2016)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 91 des Bildungsgesetzes vom 16. März 20061),
 gestützt auf Artikel 121 Absatz 7 Buchstabe c und Artikel 132 Absatz 3
@@ -25,10 +25,8 @@ Geltungsbereich
 
 1
 
-Diese Ausführungsbestimmungen regeln die Zuständigkeiten, die
-Belange der Schülerinnen und Schüler sowie der Studierenden, den
-Schulbetrieb, die Abwesenheiten sowie die Beurteilung und Promotion an
-der Kantonsschule.
+Diese Ausführungsbestimmungen regeln die Zuständigkeiten, die Belange der Schülerinnen und Schüler sowie der Studierenden, den Schulbetrieb, die Abwesenheiten sowie die Beurteilung und Promotion an der
+Kantonsschule.
 Art. 2
 
 Amt für Volks- und Mittelschulen
@@ -37,8 +35,7 @@ Amt für Volks- und Mittelschulen
 
 Das Amt für Volks- und Mittelschulen:
 a.
-bezeichnet die obligatorischen Lehrmittel auf Vorschlag des
-Rektorats;
+bezeichnet die obligatorischen Lehrmittel auf Vorschlag des Rektorats;
 b.
 legt Form und Inhalte der Schulzeugnisse fest.
 Art. 3
@@ -47,15 +44,14 @@ Rektorat
 
 1
 
-Die Rektorin oder der Rektor ist die den Lehrpersonen vorgesetzte
-Instanz und hat die Massnahmen zur Qualitätssicherung und -entwicklung
+Die Rektorin oder der Rektor ist die den Lehrpersonen vorgesetzte Instanz und hat die Massnahmen zur Qualitätssicherung und -entwicklung
 sicherzustellen.
 2
 
 Sie oder er trifft alle Massnahmen und Entscheide, für die kein anderes
 Organ ausdrücklich zuständig ist.
-1
-2
+1)
+2)
 
 GDB 410.1
 GDB 410.1
@@ -65,15 +61,8 @@ OGS 2011, 35
 414.211
 3
 
-Sie oder er legt im Einverständnis mit der vorgesetzten Stelle die
-Organisation und die Zuständigkeiten der Kantonsschule in einem
-Organigramm und in Pflichtenheften für die einzelnen Organe
-(beispielsweise
-Fachschaften,
-Konferenz
-der
-Lehrpersonen,
-Klassenvertretung, Elternforum) fest.
+Sie oder er legt im Einverständnis mit der vorgesetzten Stelle die Organisation und die Zuständigkeiten der Kantonsschule in einem Organigramm und in Pflichtenheften für die einzelnen Organe (beispielsweise
+Fachschaften, Konferenz der Lehrpersonen, Klassenvertretung, Elternforum) fest.
 4
 
 Sie oder er ist zur Zusammenarbeit mit dem Rektorat des Berufs- und
@@ -100,8 +89,7 @@ Art. 5
 
 1
 
-Der Übertritt erfolgt in der Regel auf den Beginn des Schuljahres,
-gestützt auf das geltende Übertrittsverfahren3).
+Der Übertritt erfolgt in der Regel auf den Beginn des Schuljahres, gestützt auf das geltende Übertrittsverfahren3).
 Art. 6
 
 Aufnahme aus andern Kantonen
@@ -109,9 +97,7 @@ Aufnahme aus andern Kantonen
 1
 
 Bei der Aufnahme ausserkantonaler Schülerinnen und Schüler sowie
-Studierender wird der Übertritts- bzw. Promotionsentscheid der
-abgebenden Schule in der Regel von der zuständigen Aufnahmeinstanz 4)
-anerkannt.
+Studierender wird der Übertritts- bzw. Promotionsentscheid der abgebenden Schule in der Regel von der zuständigen Aufnahmeinstanz 4) anerkannt.
 Art. 7
 
 Schulgelder und Kostenbeiträge
@@ -119,12 +105,9 @@ Schulgelder und Kostenbeiträge
 1
 
 Das Schulgeld ist nach folgender Regelung zu entrichten:
-a.
-es beträgt nach Abschluss der Schulpflicht Fr. 500.– je Jahr für
-Studierende, deren unterstützungspflichtige Erziehungsberechtigte
-zivilrechtlichen Wohnsitz im Kanton haben;
-3
-4
+a. * es beträgt nach Abschluss der Schulpflicht Fr. 800.– je Jahr für Studierende, deren unterstützungspflichtige Erziehungsberechtigte zivilrechtlichen Wohnsitz im Kanton haben;
+3)
+4)
 
 2
 
@@ -137,25 +120,12 @@ b.
 c.
 
 es entspricht für ausserkantonale Schülerinnen und Schüler sowie
-Studierende aus Kantonen, die im Rahmen des Regionalen
-Schulabkommens Innerschweiz Beiträge für den ausserkantonalen
-Schulbesuch ihrer Studierenden entrichten, dem Schulgeld für
-Obwaldner Schülerinnen und Schüler sowie Studierende;
+Studierende aus Kantonen, die im Rahmen des Regionalen Schulabkommens Innerschweiz Beiträge für den ausserkantonalen Schulbesuch ihrer Studierenden entrichten, dem Schulgeld für Obwaldner
+Schülerinnen und Schüler sowie Studierende;
 es entspricht für ausserkantonale Schülerinnen und Schüler sowie
-Studierende aus Kantonen, die keine Beiträge für den
-ausserkantonalen Schulbesuch ihrer Schülerinnen und Schüler
-sowie Studierenden entrichten, dem Beitrag, welcher der Kanton im
-Rahmen des Regionalen Schulabkommens Innerschweiz für
-Obwaldner Schülerinnen und Schüler sowie Studierende bezahlt,
-die eine ausserkantonale Maturitätsschule besuchen. Vom
-festgelegten
-Betrag
-gelten
-Fr.
-500.–
-als
-eigentlicher
-Schulgeldbeitrag, der Rest als Betriebskostenbeitrag.
+Studierende aus Kantonen, die keine Beiträge für den ausserkantonalen Schulbesuch ihrer Schülerinnen und Schüler sowie Studierenden entrichten, dem Beitrag, welcher der Kanton im Rahmen des
+Regionalen Schulabkommens Innerschweiz für Obwaldner Schülerinnen und Schüler sowie Studierende bezahlt, die eine ausserkantonale Maturitätsschule besuchen. Vom festgelegten Betrag gelten
+Fr. 500.– als eigentlicher Schulgeldbeitrag, der Rest als Betriebskostenbeitrag.
 
 2
 
@@ -172,20 +142,13 @@ Erlass und Ermässigung des Schulgeldes
 
 1
 
-Das Bildungs- und Kulturdepartement kann in Ausnahmefällen
-Schülerinnen
-und
-Schülern
-sowie
-Studierenden,
-deren
-unterstützungspflichtige Erziehungsberechtigte zivilrechtlichen Wohnsitz
-im Kanton haben, das Schulgeld ganz oder teilweise erlassen, wenn
-besondere Verhältnisse dies rechtfertigen.
+Das Bildungs- und Kulturdepartement kann in Ausnahmefällen Schülerinnen und Schülern sowie Studierenden, deren unterstützungspflichtige
+Erziehungsberechtigte zivilrechtlichen Wohnsitz im Kanton haben, das
+Schulgeld ganz oder teilweise erlassen, wenn besondere Verhältnisse
+dies rechtfertigen.
 2
 
-Das Bildungs- und Kulturdepartement kann in begründeten Fällen
-ausserkantonalen Schülerinnen und Schülern sowie Studierenden den
+Das Bildungs- und Kulturdepartement kann in begründeten Fällen ausserkantonalen Schülerinnen und Schülern sowie Studierenden den
 eigentlichen Schulgeldbeitrag und in besonderen Härtefällen auch den
 Betriebskostenbeitrag ganz oder teilweise erlassen.
 Art. 9
@@ -196,33 +159,28 @@ Weitere Kosten
 
 Die Kosten für Studienwochen und ähnliche Veranstaltungen der Schule
 sowie für besondere Verbrauchsmaterialien werden der Schülerin oder
-dem Schüler bzw. der oder dem Studierenden gesondert in Rechnung
-gestellt.
+dem Schüler bzw. der oder dem Studierenden gesondert in Rechnung gestellt.
 
 3
 
 414.211
 2
 
-Der Instrumentalunterricht ist für Studierende, die Musik als
-Ergänzungsfach gewählt haben, kostenlos. Dies gilt auch für Studierende
-mit Wohnsitz im Kanton, die den gymnasialen Unterricht an einem im
-Kanton ansässigen oder an einem ausserkantonalen Gymnasium
-besuchen. In diesem Fall gilt höchstens der Ansatz für den
-Instrumentalunterricht an der Musikschule Sarnen.
+Der Instrumentalunterricht ist für Studierende, die Musik als Ergänzungsfach gewählt haben, kostenlos. Dies gilt auch für Studierende mit
+Wohnsitz im Kanton, die den gymnasialen Unterricht an einem im Kanton
+ansässigen oder an einem ausserkantonalen Gymnasium besuchen. In
+diesem Fall gilt höchstens der Ansatz für den Instrumentalunterricht an
+der Musikschule Sarnen.
 3
 
-Für den freiwilligen Instrumentalunterricht sowie die Anschaffung des
-Instruments haben die Schülerinnen und Schüler sowie Studierenden in
-jedem Fall selbst aufzukommen.
+Für den freiwilligen Instrumentalunterricht sowie die Anschaffung des Instruments haben die Schülerinnen und Schüler sowie Studierenden in jedem Fall selbst aufzukommen.
 Art. 10
 
 Vorzeitiger Austritt
 
 1
 
-Der vorzeitige Austritt aus der Kantonsschule bedarf der schriftlichen
-Erklärung der Erziehungsberechtigten oder der volljährigen Studierenden.
+Der vorzeitige Austritt aus der Kantonsschule bedarf der schriftlichen Erklärung der Erziehungsberechtigten oder der volljährigen Studierenden.
 Bei vorzeitigem Austritt besteht Anspruch auf eine Bestätigung über den
 Schulbesuch.
 Art. 11
@@ -231,8 +189,7 @@ Mitverantwortung und Mitspracherecht
 
 1
 
-Die Schülerinnen und Schüler sowie Studierenden tragen eine ihrem
-Alter entsprechende Mitverantwortung im Schulbetrieb und es wird ihnen
+Die Schülerinnen und Schüler sowie Studierenden tragen eine ihrem Alter entsprechende Mitverantwortung im Schulbetrieb und es wird ihnen
 ein angemessenes Mitspracherecht eingeräumt.
 2
 
@@ -246,26 +203,15 @@ Schülervereine
 
 Die Schülerinnen und Schüler sowie Studierenden haben das Recht,
 Schülervereine und Schülerverbindungen zu bilden, denen im Rahmen
-des betrieblich Möglichen Einrichtungen und Mittel der Schule zur
-Verfügung gestellt werden können.
+des betrieblich Möglichen Einrichtungen und Mittel der Schule zur Verfügung gestellt werden können.
 Art. 13
 
 Mitwirkung der Erziehungsberechtigten
 
 1
 
-Für
-den
-Austausch
-zwischen
-der
-Schule
-und
-den
-Erziehungsberechtigten, insbesondere jenen von Schülerinnen und
-Schülern der 1. bis 3. Klassen, wird als Ergänzung zu den üblichen
-Elternkontakten ein Gremium (beispielsweise ein Elternforum)
-eingerichtet.
+Für den Austausch zwischen der Schule und den Erziehungsberechtigten, insbesondere jenen von Schülerinnen und Schülern der 1. bis
+3. Klassen, wird als Ergänzung zu den üblichen Elternkontakten ein Gremium (beispielsweise ein Elternforum) eingerichtet.
 2
 
 4
@@ -284,9 +230,7 @@ Die Schülerzahl einer Klasse beträgt in der Regel auf Dauer höchstens
 24.
 2
 
-Über die Anzahl der zu führenden Klassen je Ausbildungsjahr
-entscheidet das Bildungs- und Kulturdepartement unter Berücksichtigung
-der erzieherischen, schulischen und finanziellen Bedingungen.
+Über die Anzahl der zu führenden Klassen je Ausbildungsjahr entscheidet das Bildungs- und Kulturdepartement unter Berücksichtigung der erzieherischen, schulischen und finanziellen Bedingungen.
 Art. 15
 1
 
@@ -302,8 +246,7 @@ Volksschule in die Kantonsschule gewährleistet ist.
 3
 
 Die Stundentafel bestimmt die Aufteilung der Unterrichtszeit auf die
-Fächer und Fächergruppen. Sie legt fest, welches Mindestangebot an
-fakultativem Unterricht die Schule bereitzustellen hat.
+Fächer und Fächergruppen. Sie legt fest, welches Mindestangebot an fakultativem Unterricht die Schule bereitzustellen hat.
 4
 
 Der Lehrplan und die Stundentafel werden vom Regierungsrat erlassen.
@@ -321,8 +264,7 @@ Gebrauchsmittel
 
 1
 
-Die Gebrauchsmittel werden vom Rektorat in Absprache mit der
-Fachlehrperson bezeichnet.
+Die Gebrauchsmittel werden vom Rektorat in Absprache mit der Fachlehrperson bezeichnet.
 Art. 18
 
 Schulgesundheitsdienst
@@ -332,7 +274,7 @@ Schulgesundheitsdienst
 Für den Schulgesundheitsdienst gilt die Schulgesundheitsverordnung 5)
 sinngemäss.
 
-5
+5)
 
 GDB 410.51
 5
@@ -344,25 +286,14 @@ Benutzungs- und Hausordnung
 
 1
 
-Die
-Benutzerinnen
-und
-Benutzer
-sind
-verpflichtet,
-Schuleinrichtungen und Anlagen mit Sorgfalt zu behandeln.
-
-alle
-
+Die Benutzerinnen und Benutzer sind verpflichtet, alle Schuleinrichtungen und Anlagen mit Sorgfalt zu behandeln.
 2
 
 Beschädigungen sind umgehend der Schuladministration zu melden,
 auch wenn die Ursache unklar ist.
 3
 
-Bei absichtlicher Beschädigung werden, bei fahrlässiger können die
-Verursacherinnen und Verursacher zur Bezahlung von Schadenersatz
-verpflichtet werden.
+Bei absichtlicher Beschädigung werden, bei fahrlässiger können die Verursacherinnen und Verursacher zur Bezahlung von Schadenersatz verpflichtet werden.
 4
 
 Für die Benutzung der Räumlichkeiten im Einzelnen erlässt das Rektorat
@@ -379,38 +310,24 @@ Grundsatz
 1
 
 Die Kantonsschule ist eine Präsenzschule. Alle Unterrichtslektionen und
-Veranstaltungen (Sporttage, Exkursionen, Theaterbesuche usw.) sind
-verpflichtend.
+Veranstaltungen (Sporttage, Exkursionen, Theaterbesuche usw.) sind verpflichtend.
 2
 
 Abwesenheiten vom Unterricht und von den Veranstaltungen sind immer
-zu begründen. Sie sind von den Erziehungsberechtigten zu
-unterschreiben, sofern die Studierenden noch nicht volljährig sind. Die
-Abwesenheiten sind von den Schülerinnen und Schülern sowie den
-Studierenden zu dokumentieren.
+zu begründen. Sie sind von den Erziehungsberechtigten zu unterschreiben, sofern die Studierenden noch nicht volljährig sind. Die Abwesenheiten sind von den Schülerinnen und Schülern sowie den Studierenden zu
+dokumentieren.
 3
 
-Die Fachlehrperson führt die Anwesenheitskontrolle
-Unterrichtsstunde zuhanden der Klassenlehrperson.
-
-in
-
-der
-
+Die Fachlehrperson führt die Anwesenheitskontrolle in der Unterrichtsstunde zuhanden der Klassenlehrperson.
 4
 
-Die Klassenlehrperson kontrolliert und registriert mindestens einmal
-monatlich die An- und Abwesenheiten. Sie meldet unentschuldigte
-Abwesenheiten gemäss Art. 23 dieser Ausführungsbestimmungen der
-Administration.
+Die Klassenlehrperson kontrolliert und registriert mindestens einmal monatlich die An- und Abwesenheiten. Sie meldet unentschuldigte Abwesenheiten gemäss Art. 23 dieser Ausführungsbestimmungen der Administration.
 5
 
-Die entschuldigten und unentschuldigten Abwesenheiten (Anzahl
-Lektionen) werden im Zeugnis vermerkt.
+Die entschuldigten und unentschuldigten Abwesenheiten (Anzahl Lektionen) werden im Zeugnis vermerkt.
 6
 
-Das Rektorat kann zu den Abwesenheiten Einzelheiten in Weisungen
-regeln.
+Das Rektorat kann zu den Abwesenheiten Einzelheiten in Weisungen regeln.
 
 6
 
@@ -426,11 +343,9 @@ Als vorhersehbare Abwesenheiten gelten insbesondere Arztbesuche
 musisch und sportlich Begabten, Fahrprüfung, Jugendarbeit usw.
 2
 
-Für vorhersehbare Abwesenheiten bis zu einem Tag ist bei der
-Klassenlehrperson, bei vorhersehbaren Abwesenheiten bis zu zwei
-Wochen ist beim Rektorat mindestens zwei Schulwochen im Voraus
-schriftlich eine Bewilligung einzuholen6). Die notwendigen Unterlagen
-(Aufgebote, Einladungen usw.) sind unaufgefordert beizubringen.
+Für vorhersehbare Abwesenheiten bis zu einem Tag ist bei der Klassenlehrperson, bei vorhersehbaren Abwesenheiten bis zu zwei Wochen ist
+beim Rektorat mindestens zwei Schulwochen im Voraus schriftlich eine
+Bewilligung einzuholen6). Die notwendigen Unterlagen (Aufgebote, Einladungen usw.) sind unaufgefordert beizubringen.
 Art. 22
 
 Unvorhersehbare Abwesenheiten
@@ -441,30 +356,17 @@ Als unvorhersehbare Abwesenheiten gelten insbesondere Krankheit,
 Unfall, Notfälle, Todesfall in der Familie usw.
 2
 
-Unvorhersehbare
-Abwesenheiten
-Schuladministration zu melden.
-
-sind
-
-umgehend
-
-der
-
+Unvorhersehbare Abwesenheiten sind umgehend der Schuladministration zu melden.
 3
 
 Bei krankheits- oder unfallbedingten Abwesenheiten, die länger als drei
 Tage dauern, kann das Rektorat ein ärztliches Zeugnis einfordern.
 4
 
-Falls Schülerinnen oder Schüler sowie Studierende während dem
-Unterricht erkranken, ist eine Abmeldung bei der Schuladministration
-erforderlich.
+Falls Schülerinnen oder Schüler sowie Studierende während dem Unterricht erkranken, ist eine Abmeldung bei der Schuladministration erforderlich.
 5
 
-Unvorhersehbare Abwesenheiten sind nach Wiederaufnahme des
-Unterrichts, spätestens aber innerhalb von fünf Schultagen bei der
-Klassenlehrperson schriftlich zu entschuldigen.
+Unvorhersehbare Abwesenheiten sind nach Wiederaufnahme des Unterrichts, spätestens aber innerhalb von fünf Schultagen bei der Klassenlehrperson schriftlich zu entschuldigen.
 Art. 23
 
 Unentschuldigte Abwesenheiten
@@ -480,15 +382,14 @@ Sanktionen
 
 1
 
-Unentschuldigte Abwesenheiten haben gemäss Art. 20 und 21 der
-Bildungsverordnung7) disziplinarische Folgen.
+Unentschuldigte Abwesenheiten haben gemäss Art. 20 und 21 der Bildungsverordnung7) disziplinarische Folgen.
 2
 
 Es gelten folgende Richtlinien:
 a.
 bis drei unentschuldigte Lektionen: mündlicher Verweis;
-6
-7
+6)
+7)
 
 Art. 12 Abs. 2 BiV (GDB 410.11)
 GDB 410.11
@@ -506,19 +407,15 @@ Die Massnahmen gemäss Buchstaben a und b sind in der Regel mit
 Nacharbeiten und/oder Arbeitsleistungen zu kombinieren.
 3
 
-Die Anzahl Lektionen gemäss Absatz 2 kann sich aus einer einzigen
-unentschuldigten Abwesenheit oder aus mehreren einzelnen
-unentschuldigten Abwesenheiten ergeben.
+Die Anzahl Lektionen gemäss Absatz 2 kann sich aus einer einzigen unentschuldigten Abwesenheit oder aus mehreren einzelnen unentschuldigten Abwesenheiten ergeben.
 4
 
 Im Wiederholungsfall, insbesondere bei Vorliegen des Tatbestandes
 gemäss Absatz 2 Buchstaben b und c können die Schülerin oder der
-Schüler beziehungsweise die Studierenden ganz aus der Schule
-ausgeschlossen werden.
+Schüler beziehungsweise die Studierenden ganz aus der Schule ausgeschlossen werden.
 5
 
-Das Rektorat kann einen mündlichen oder schriftlichen Verweis
-befristen.
+Das Rektorat kann einen mündlichen oder schriftlichen Verweis befristen.
 5. Beurteilen und Promotion
 Art. 25
 
@@ -555,22 +452,17 @@ c.
 Semesterarbeiten.
 2
 
-Die Leistungsbeurteilungen haben kriterienorientiert zu erfolgen und
-verschiedene Kompetenzbereiche abzudecken.
+Die Leistungsbeurteilungen haben kriterienorientiert zu erfolgen und verschiedene Kompetenzbereiche abzudecken.
+3
 
+Die Anzahl Leistungsbeurteilungen gemäss Absatz 1 haben pro Semester in der Regel der Anzahl Jahreslektionen eines Faches zu entsprechen.
 8
 
 414.211
-3
-
-Die Anzahl Leistungsbeurteilungen gemäss Absatz 1 haben pro
-Semester in der Regel der Anzahl Jahreslektionen eines Faches zu
-entsprechen.
 4
 
-Pro Semester müssen mindestens zwei Leistungsbeurteilungen
-erfolgen. Es darf höchstens eine Leistungsbeurteilung ins zweite
-Semester verschoben werden.
+Pro Semester müssen mindestens zwei Leistungsbeurteilungen erfolgen. Es darf höchstens eine Leistungsbeurteilung ins zweite Semester
+verschoben werden.
 Art. 27
 
 Zeugnis
@@ -580,31 +472,26 @@ Zeugnis
 Die Schülerinnen und Schüler sowie die Studierenden erhalten pro
 Schuljahr zwei Zeugnisse:
 a.
-das der Information über den Stand der erbrachten Leistungen
-dienende Zeugnis am Ende des ersten Semesters;
+das der Information über den Stand der erbrachten Leistungen dienende Zeugnis am Ende des ersten Semesters;
 b.
 das promotionswirksame Zeugnis am Ende des zweiten Semesters.
 3
 
-Im Informationszeugnis nach dem ersten Semester ist für jede
-Zeugnisnote die Anzahl Leistungsbeurteilungen aufzuzeigen.
+Im Informationszeugnis nach dem ersten Semester ist für jede Zeugnisnote die Anzahl Leistungsbeurteilungen aufzuzeigen.
 4
 
 Die promotionswirksame Zeugnisnote pro Fach ergibt sich aus dem
 Durchschnitt aller Einzelnoten des Schuljahres.
 5
 
-Die Zeugnisnoten werden von der Gesamtheit der zuständigen
-Lehrpersonen auf ihre Richtigkeit geprüft. Die Klassenlehrperson
-unterschreibt das Zeugnis.
+Die Zeugnisnoten werden von der Gesamtheit der zuständigen Lehrpersonen auf ihre Richtigkeit geprüft. Die Klassenlehrperson unterschreibt
+das Zeugnis.
 6
 
 Sind Schülerinnen oder Schüler beziehungsweise Studierende mit einer
-Zeugnisnote nicht einverstanden, so haben sie oder deren
-Erziehungsberechtigte sich innert sieben Tagen an das Rektorat zu
-wenden. Gegen Notenentscheide des Rektorats kann gemäss Art. 128
-Abs. 1 Bst. b des Bildungsgesetzes8) Beschwerde ans Bildungs- und
-Kulturdepartement erhoben werden.
+Zeugnisnote nicht einverstanden, so haben sie oder deren Erziehungsberechtigte sich innert sieben Tagen an das Rektorat zu wenden. Gegen
+Notenentscheide des Rektorats kann gemäss Art. 128 Abs. 1 Bst. b des
+Bildungsgesetzes8) Beschwerde ans Bildungs- und Kulturdepartement erhoben werden.
 Art. 28
 
 Promotionsfächer
@@ -624,15 +511,18 @@ Mathematik
 Biologie
 6.
 Chemie
-8
+7.
+Physik
+8.
+Naturlehre
+9.
+Geschichte
+8)
 
 GDB 410.1
 9
 
 414.211
-7.
-8.
-9.
 10.
 11.
 12.
@@ -645,9 +535,6 @@ GDB 410.1
 19.
 20.
 
-Physik
-Naturlehre
-Geschichte
 Geografie
 Wirtschaft und Recht
 Bildnerisches Gestalten
@@ -669,35 +556,19 @@ Promotionsbedingungen
 Schülerinnen und Schüler sowie Studierende werden promoviert, wenn
 ihr Zeugnis am Ende des Schuljahres:
 a.
-in allen Promotionsfächern nicht mehr als drei Noten unter 4
-aufweist;
+in allen Promotionsfächern nicht mehr als drei Noten unter 4 aufweist;
 b.
-in den Promotionsfächern 1 bis 15 die doppelte Summe aller
-Notenabweichungen von 4 nach unten nicht grösser ist als die
-Summe aller Notenabweichungen von 4 nach oben.
+in den Promotionsfächern 1 bis 15 die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben.
 Art. 30
 
 Promotionsverfahren und Klassenwiederholung
 
 1
 
-Schülerinnen und Schüler sowie Studierende, die nicht promoviert
-werden, müssen die betreffende Klasse wiederholen.
+Schülerinnen und Schüler sowie Studierende, die nicht promoviert werden, müssen die betreffende Klasse wiederholen.
 2
 
-Während
-der
-sechsjährigen
-Klassenwiederholung zulässig.
-
-Gymnasialzeit
-
-ist
-
-nur
-
-eine
-
+Während der sechsjährigen Gymnasialzeit ist nur eine Klassenwiederholung zulässig.
 3
 
 Klassenwiederholungen sind zudem nicht erlaubt:
@@ -709,30 +580,22 @@ dritten Klasse der Orientierungsschule erfolgt ist.
 4
 
 Wer die Maturitätsprüfungen nicht bestanden hat, kann das sechste
-Gymnasialjahr
-auch
-dann
-wiederholen,
-wenn
-bereits
-eine
-Klassenwiederholung stattgefunden hat.
+Gymnasialjahr auch dann wiederholen, wenn bereits eine Klassenwiederholung stattgefunden hat.
+5
+
+Freiwillige Klassenwiederholungen sind unter dem Vorbehalt von Absatz 2 jederzeit möglich.
+
 10
 
 414.211
-5
-
-Freiwillige Klassenwiederholungen sind unter dem Vorbehalt von
-Absatz 2 jederzeit möglich.
 Art. 31
 
 Regelung der Einzelheiten
 
 1
 
-Das Rektorat kann zum Beurteilen und zur Promotion in Weisungen
-Einzelheiten regeln, insbesondere die Anzahl, die Art, die Ankündigung
-und der Zeitpunkt der Leistungsbeurteilungen.
+Das Rektorat kann zum Beurteilen und zur Promotion in Weisungen Einzelheiten regeln, insbesondere die Anzahl, die Art, die Ankündigung und
+der Zeitpunkt der Leistungsbeurteilungen.
 6. Schlussbestimmungen
 Art. 32
 1
@@ -749,8 +612,7 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a.
-die Ausführungsbestimmungen über die Kantonsschule vom 25.
-November 200810);
+die Ausführungsbestimmungen über die Kantonsschule vom 25. November 200810);
 b.
 die Schulordnung vom 21. September 200011);
 c.
@@ -761,19 +623,23 @@ Art. 34
 
 1
 
-Schülerinnen und Schüler sowie Studierende, die am Ende des
-Schuljahres 2010/11 provisorisch promoviert sind und:
+Schülerinnen und Schüler sowie Studierende, die am Ende des Schuljahres 2010/11 provisorisch promoviert sind und:
 a.
 bereits einmal eine Klasse wiederholt haben, werden aus der Schule
 ausgeschlossen, wenn sie am Ende des ersten Semesters des
-Schuljahres 2011/12 die Promotionsbedingungen wieder nicht
-erfüllen;
+Schuljahres 2011/12 die Promotionsbedingungen wieder nicht erfüllen;
+b.
+bisher noch keine Klasse wiederholt haben, werden in die nächst
+tiefere Klasse zurückversetzt, wenn sie am Ende des ersten Semesters des Schuljahres 2011/12 die Promotionsbedingungen wieder
+nicht erfüllen. Sie erhalten dann ein Informationszeugnis und am Endes des Schuljahres 2011/12 ein promotionswirksames Zeugnis.
+Wer am Ende des Schuljahres 2011/12 die Promotionsbedingungen
+wieder nicht erfüllt, wird aus der Schule ausgeschlossen;
 
-9
+9)
 
-10
-11
-12
+10)
+11)
+12)
 
 Die Änderung bisherigen Rechts ist im entsprechenden Erlass aufgenommen und
 kann unter OGS 2011, 35 konsultiert werden
@@ -783,22 +649,9 @@ Nicht veröffentlicht, von der Kantonsschulkommission erlassen
 11
 
 414.211
-b.
-
 c.
 
-bisher noch keine Klasse wiederholt haben, werden in die nächst
-tiefere Klasse zurückversetzt, wenn sie am Ende des ersten
-Semesters des Schuljahres 2011/12 die Promotionsbedingungen
-wieder nicht erfüllen. Sie erhalten dann ein Informationszeugnis und
-am Endes des Schuljahres 2011/12 ein promotionswirksames
-Zeugnis. Wer am Ende des Schuljahres 2011/12 die
-Promotionsbedingungen wieder nicht erfüllt, wird aus der Schule
-ausgeschlossen;
-am Ende des ersten Semesters des Schuljahres 2011/12 die
-Promotionsbedingungen erfüllen, erhalten zu diesem Zeitpunkt ein
-Informationszeugnis und am Ende des Schuljahres ein
-promotionswirksames Zeugnis.
+am Ende des ersten Semesters des Schuljahres 2011/12 die Promotionsbedingungen erfüllen, erhalten zu diesem Zeitpunkt ein Informationszeugnis und am Ende des Schuljahres ein promotionswirksames Zeugnis.
 
 Art. 35
 1
@@ -811,7 +664,9 @@ Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2011, 35
 geändert durch
 - AB über die Benützung der kantonalen Gebäude und Anlagen vom 20.
-Dezember 2011, in Kraft seit 1. Februar 2012 (OGS 2012, 2)
+Dezember 2011, in Kraft seit 1. Februar 2012 (OGS 2012, 2),
+- Nachtrag vom 26. Januar 2016, in Kraft seit 1. August 2016 (OGS 2016,
+10)
 
 12
 
@@ -824,24 +679,26 @@ Inkrafttreten
 
 Element
 
-Änderung
-
-Fundstelle
-
 20.06.2011
 20.12.2011
+26.01.2016
 
 01.08.2011
 01.02.2012
+01.08.2016
 
 Erlass
-Art. 19
-
 Erstfassung
+Art. 19
 totalrevidiert
+Art. 7 Abs. 1, a. geändert
 
+Änderung
+
+Fundstelle
 OGS 2011, 35
 OGS 2012, 2
+OGS 2016, 10
 
 13
 
@@ -852,25 +709,28 @@ Element
 
 Beschluss
 
+Erlass
+20.06.2011
+Art. 7 Abs. 1, a. 26.01.2016
+Art. 19
+20.12.2011
+
+14
+
 Inkrafttreten
 
 Änderung
 
 Fundstelle
 
-Erlass
-Art. 19
-
-20.06.2011
-20.12.2011
-
 01.08.2011
+01.08.2016
 01.02.2012
 
 Erstfassung
+geändert
 totalrevidiert
 
 OGS 2011, 35
+OGS 2016, 10
 OGS 2012, 2
-
-14
