@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "501"
 title: "Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/501/versions/2836/show_as_json"
+version: "2016-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/501/versions/2873/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10045"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gymnasialbildung
 
 (GymBG)
 
-vom 12.02.2001 (Stand 01.08.2013)
+vom 12.02.2001 (Stand 01.08.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -205,6 +205,12 @@ Grafik gemäss Anhang 2
 <sup>1</sup> Die Lehrpersonen arbeiten mit den Lernenden, den Erziehungsberechtigten, den andern Lehrpersonen, der Schulleitung, den schulischen Diensten sowie den Behörden und Amtsstellen zusammen.
 
 <sup>2</sup> Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und Pflichten der Zusammenarbeit wie die Lehrpersonen.
+
+###### § 20a \* Verbot der Unterrichtstätigkeit
+
+<sup>1</sup> Lehrpersonen und Fachpersonen der schulischen Dienste, denen die persönlichen Eigenschaften zur Erfüllung des Bildungs- und Erziehungsauftrags des Gymnasiums fehlen, wird die Tätigkeit an Schulen im Kanton Luzern verboten.
+
+<sup>2</sup> Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulbehörden oder von Amtes wegen.
 
 # 7 Organisation
 
@@ -417,8 +423,8 @@ K 2001 367 | G 2001 153
 
 # Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/243)
-- [Anhang 2: Grafik § 5](https://srl.lu.ch/api/annex_document_dictionaries/244)
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/314)
+- [Anhang 2: Grafik § 5](https://srl.lu.ch/api/annex_document_dictionaries/315)
 
 # Änderungstabelle - nach Paragraf
 
@@ -430,6 +436,7 @@ K 2001 367 | G 2001 153
 | § 7 Abs. 1, a. | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 7 Abs. 1, b. | 13.09.2005 | 01.01.2008 | geändert | G 2005 445 |
 | § 7 Abs. 2 | 13.09.2005 | 01.01.2008 | geändert | G 2005 445 |
+| § 20a | 14.03.2016 | 01.08.2016 | eingefügt | G 2016 73 |
 | § 21 Abs. 1 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 23 Abs. 2 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 25 Abs. 1, d. | 06.11.2007 | 20.01.2008 | aufgehoben | G 2008 3 |
@@ -459,6 +466,7 @@ K 2001 367 | G 2001 153
 | 06.11.2007 | 20.01.2008 | § 28 Abs. 2, g. | geändert | G 2008 3 |
 | 10.05.2010 | 01.01.2011 | § 29 | aufgehoben | G 2010 188 |
 | 10.12.2012 | 01.08.2013 | § 3 Abs. 3 | geändert | G 2013 133 |
+| 14.03.2016 | 01.08.2016 | § 20a | eingefügt | G 2016 73 |
 
 [^1]: GR 1997 1383
 [^2]: SRL Nr. 800
