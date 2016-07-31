@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.311"
 title: "Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2015-08-01"
-source: "https://zh.odat.ch/cc/414.253.311-089.html"
+version: "2016-08-01"
+source: "https://zh.odat.ch/cc/414.253.311-094.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -48,10 +48,10 @@ Einzelheiten zu den Studiengängen, insbesondere zu den zu belegenden Modulen, d
   - Lebensmitteltechnologie,
   - Getränketechnologie,
   - Ernährung,
-- e. [^4] Umweltingenieurwesen
-  - Landschaft – Bildung – Tourismus,
+- e. [^5] Umweltingenieurwesen
+  - Umweltsysteme und Nachhaltige Entwicklung,
   - Biologische Landwirtschaft und Hortikultur,
-  - Nachwachsende Rohstoffe und Erneuerbare Energien,
+  - Erneuerbare Energien und Ökotechnologien,
   - Naturmanagement,
   - Urbane Ökosysteme.
 
@@ -166,13 +166,19 @@ Die Abschlussnote setzt sich aus den Modulnoten aller im Studium bewerteten Pfli
 
 <sup>2</sup> Studierende im Vollzeitstudium, die bis Ende Frühjahrssemester 2013 und Studierende im Teilzeitstudium, die bis Ende Frühjahrssemester 2016 ihr Studium nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt. Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
-# H. Übergangsbestimmung zur Änderung vom 26. März 2015[^5]
+# H. Übergangsbestimmung zur Änderung vom 26. März 2015[^6]
 
-###### § 21[^5] Studiengang Umweltingenieurwesen
+###### § 21[^6] Studiengang Umweltingenieurwesen
 
 Studierende, die ihr Studium vor dem Herbstsemester 2015/ 2016 aufgenommen und dieses bis Ende Frühlingssemester 2017 beendet haben, schliessen mit den Vertiefungstiteln gemäss der vor der Änderung vom 26. März 2015 geltenden Regelung ab.
 
-# Anhänge[^6] zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften
+# I. Übergangsbestimmung zur Änderung vom 10. Mai 2016[^7]
+
+###### § 22[^7] Studiengang Umweltingenieurwesen
+
+Für Studierende, die ihr Studium vor dem Herbstsemester 2016/2017 aufgenommen haben, richten sich die Vertiefungstitel nach den Übergangsbestimmungen gemäss Anhang zur Studienordnung.
+
+# Anhänge[^8] zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Die Anhänge zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften werden weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie können bei der
 
@@ -192,5 +198,7 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^2]: LS 414.252.3.
 [^3]: Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
 [^4]: Fassung gemäss B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft seit 1. August 2015.
-[^5]: Eingefügt durch B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft seit 1. August 2015.
-[^6]: Eingefügt durch B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
+[^5]: Fassung gemäss B vom 10. Mai 2016 (OS 71, 235; ABl 2016-06-10). In Kraft seit 1. August 2016.
+[^6]: Eingefügt durch B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft seit 1. August 2015.
+[^7]: Eingefügt durch B vom 10. Mai 2016 (OS 71, 235; ABl 2016-06-10). In Kraft seit 1. August 2016.
+[^8]: Eingefügt durch B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
