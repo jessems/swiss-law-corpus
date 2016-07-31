@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/72305/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/72309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 215.1
 
 Mittelschulgesetz
-vom 12. Juni 1980 (Stand 7. August 2012)
+vom 12. Juni 1980 (Stand 1. August 2016)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 11. September 19791 Kenntnis genommen und
@@ -47,6 +47,7 @@ Begrif
 Mittelschulen nach diesem Gesetz sind:
 a) Gymnasien;
 b) Wirtschaftsmittelschulen;
+bbis)* Informatikmittelschulen;
 c) Fachmittelschulen;
 d) …
 1
@@ -100,7 +101,8 @@ d) …
 e) …
 1
 
-Er kann eine Maturitätsschule für Erwachsene führen. Führt er die Schule mit anderen Kantonen oder Staaten, so schliesst die Regierung eine Vereinbarung ab.
+Er kann eine Maturitätsschule für Erwachsene führen. Führt er die Schule mit
+anderen Kantonen oder Staaten, so schliesst die Regierung eine Vereinbarung ab.
 2
 
 Art. 4bis*
@@ -163,6 +165,7 @@ Lehrgänge
 Die Mittelschule umfasst:
 a) das Gymnasium;
 b) die Wirtschaftsmittelschule;
+bbis)* die Informatikmittelschule;
 c) die Fachmittelschule.
 1
 
@@ -213,6 +216,17 @@ Die Wirtschaftsmittelschule bereitet auf Berufe und höhere Ausbildungen, insbes
 Sie schliesst an die dritte Sekundarklasse an, umfasst vier Jahreskurse samt Praktikum und Sprachaufenthalten und führt zur Diplomprüfung nach den Vorschriften des Bundes über die Berufsmaturität.
 2
 
+Art. 10bis*
+
+cbis) Informatikmittelschule
+
+Die Informatikmittelschule bereitet auf Berufe und höhere Ausbildungen, insbesondere im Bereich Wirtschaftsinformatik, vor.
+1
+
+Sie schliesst an die dritte Sekundarklasse an, umfasst vier Jahreskurse einschliesslich Praktikum und führt zur Diplomprüfung nach den Vorschriften des Bundes
+über die Berufsmaturität.
+2
+
 Art. 11*
 
 d) Fachmittelschule
@@ -246,6 +260,9 @@ Art. 15*
 
 …
 
+4
+
+215.1
 Art. 16*
 
 …
@@ -262,9 +279,6 @@ Art. 19*
 
 …
 
-4
-
-215.1
 …*
 
 (2.1.3.)
@@ -320,6 +334,9 @@ Die Rektorin oder der Rektor legt die Führungsstruktur fest. Diese regelt insbe
 und Prorektoren, Rektoratskommission und anderen Kommissionen.
 1
 
+5
+
+215.1
 2
 
 Die Führungsstruktur bedarf der Genehmigung des Erziehungsrates.
@@ -332,9 +349,6 @@ Die Rektorin oder der Rektor sowie die Prorektorinnen und Prorektoren bilden
 die Rektoratskommission. Die Rektorin oder der Rektor führt den Vorsitz.
 1
 
-5
-
-215.1
 Die Rektoratskommission erfüllt die ihr durch Gesetz und Verordnung übertragenen Aufgaben. Sie berät die Rektorin oder den Rektor in allen wichtigen Fragen.
 2
 
@@ -382,6 +396,9 @@ Der Erziehungsrat erlässt durch Reglement Vorschriften über Organisation und
 Aufgaben.
 3
 
+6
+
+215.1
 3. Schulbetrieb
 Art. 28*
 
@@ -396,11 +413,8 @@ am 1. Februar.
 
 2
 
-6
-
 Der Erziehungsrat setzt den Unterrichtsbeginn im Semesters fest.
 
-215.1
 Art. 29*
 
 Schulferien
@@ -450,6 +464,9 @@ Der Erziehungsrat ordnet die Versuche an. Sie werden befristet, überwacht und
 ausgewertet.
 2
 
+7
+
+215.1
 Art. 34*
 
 Zeugnis
@@ -469,9 +486,6 @@ Für die Aufnahme ist die Beurteilung der Schülerin oder des Schülers durch di
 bisherigen Lehrpersonen zu berücksichtigen.
 2
 
-7
-
-215.1
 3
 
 Die Vorschriften über die Aufnahme bedürfen der Genehmigung der Regierung.
@@ -519,6 +533,10 @@ Art. 40*
 
 …
 
+8
+
+215.1
+
 III. Schülerinnen und Schüler*
 1. Schulbesuch
 Art. 41*
@@ -541,11 +559,8 @@ Reglemente der Rektoratskommission ordnen Absenzen, Dispensation und Urlaub. Der
 
 2
 
-8
-
 Die Reglemente bedürfen der Genehmigung des zuständigen Departementes.
 
-215.1
 Art. 43*
 
 Vorzeitiger Austritt
@@ -582,6 +597,9 @@ a) der Schülerin oder des Schülers
 Die Schülerin oder der Schüler hat das Recht, allein oder mit anderen Schülerinnen und Schülern Beschwerden, Anfragen und Anregungen zu Schulfragen einzureichen. Beschwerden sind schriftlich abzufassen.
 1
 
+9
+
+215.1
 Art. 46*
 
 b) der Schülerorganisation
@@ -599,9 +617,6 @@ wird beim Erlass der Schulordnung angehört.
 
 Sie kann in den Schulorganen mitwirken, wenn die Führungsstruktur es vorsieht.
 
-9
-
-215.1
 Art. 47*
 
 Disziplinarordnung
@@ -641,6 +656,9 @@ Lehrpersonen mit einem unbefristeten Arbeitsverhältnis können zur Hauptlehrper
 durch Verordnung.
 3
 
+10
+
+215.1
 Art. 49*
 
 Lehrvoraussetzungen
@@ -656,9 +674,6 @@ Ausschreibung
 
 Neuzubesetzende Stellen für Lehrpersonen werden öffentlich ausgeschrieben.
 
-10
-
-215.1
 Art. 51*
 
 Arbeitsverhältnis*
@@ -691,6 +706,13 @@ Für das Arbeitsverhältnis der Lehrpersonen sowie der Inhaberinnen und der Inha
 Gesetz nichts anderes bestimmt.
 1
 
+4
+
+sGS 143.1.
+
+11
+
+215.1
 2. Rechte und Pflichten
 Art. 56*
 
@@ -716,13 +738,6 @@ für Hauptlehrpersonen und Inhaberinnen und Inhaber von Schulämtern sowie
 Funktionszulagen durch Verordnung fest.
 1
 
-4
-
-sGS 143.1.
-
-11
-
-215.1
 Art. 57bis*
 1
 
@@ -766,6 +781,9 @@ a) Konvent
 Lehrpersonen mit unbefristetem Arbeitsverhältnis bilden den Konvent der Mittelschule.
 1
 
+12
+
+215.1
 Der Konvent wird von der Rektorin oder vom Rektor einberufen und geleitet. Ein
 Drittel der Mitglieder kann die Einberufung verlangen.
 2
@@ -792,9 +810,6 @@ bilden die Lehrpersonen Abteilungs- oder Klassenkonferenzen.
 Sie organisieren sich selbst. Vorbehalten bleiben Vorschriften des Erziehungsrates.
 2
 
-12
-
-215.1
 Art. 63*
 
 c) Fachgruppen
@@ -832,6 +847,9 @@ und Schüler und geben ihnen Gelegenheit zur Aussprache, wenn Leistung oder
 Verhalten des Kindes zu Bemerkungen Anlass gibt.
 1
 
+13
+
+215.1
 Die Eltern unmündiger Schülerinnen und Schüler können Auskunft über Leistung und Verhalten des Kindes verlangen und in dessen Arbeiten Einsicht nehmen.
 2
 
@@ -853,9 +871,6 @@ informieren über die Schülerin oder den Schüler und die Familie, soweit es de
 Bildungsauftrag erfordert.
 1
 
-13
-
-215.1
 Eltern unmündiger Schülerinnen und Schüler, welche die Schülerin oder den
 Schüler nicht zum Unterrichtsbesuch anhalten, können auf Antrag der Rektorin
 oder des Rektors vom zuständigen Departement verwarnt oder gebüsst werden.
@@ -893,12 +908,15 @@ Art. 69*
 Art. 70*
 1
 
-(6.2.)
-
 Stellung und Aufgaben
 
 Der Erziehungsrat leitet und beaufsichtigt die Mittelschulen.
 
+14
+
+(6.2.)
+
+215.1
 Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt ihm
 insbesondere:
 a) …
@@ -919,9 +937,6 @@ Fachkommissionen
 
 Für besondere Aufgaben kann der Erziehungsrat Fachkommissionen bestellen.
 
-14
-
-215.1
 3. Aufsichtskommission
 Art. 73*
 
@@ -964,6 +979,15 @@ die Rektorin oder den Rektor, Beschwerden gegen die Rektorin oder den Rektor
 und die Rektoratskommission an den Erziehungsrat zu richten.
 1
 
+5
+6
+
+Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
+sGS 951.1.
+
+15
+
+215.1
 Art. 78*
 
 Rekurs
@@ -983,21 +1007,11 @@ c) Erziehungsrat
 
 Mit Rekurs beim Erziehungsrat können angefochten werden:
 a) …
-1
-
-5
-6
-
-Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
-sGS 951.1.
-
-15
-
-215.1
 abis) Verfügungen und Entscheide der Rektorin oder des Rektors;
 b) Verfügungen der Rektoratskommission;
 c) Verfügungen über Aufnahme, Zeugnisnoten, Beförderung, Übertritt und Abschluss;
 d) …
+1
 
 VIII. Nichtstaatliche Mittelschulen
 Art. 81
@@ -1029,6 +1043,9 @@ im Kanton St.Gallen geführt werden;
 b) Ausbildungsstätten für Berufe der Sonderpädagogik.
 1
 
+16
+
+215.1
 Die Regierung schliesst mit dem Träger eine Vereinbarung über die Beitragsleistung ab. Sie kann die Beitragsleistung mit Auflagen, insbesondere über Schulbe trieb, Aufnahmebedingungen und Aufsicht, verbinden, um die Gleichwertigkeit
 der Ausbildung mit staatlichen Schulen sicherzustellen.*
 2
@@ -1047,11 +1064,7 @@ Art. 82 Abs. 2 dieses Gesetzes wird sachgemäss angewendet.
 
 Art. 84*
 
-16
-
 …
-
-215.1
 
 VIIIbis. Mittelschulen im Grenzgebiet zum Kanton St.Gallen*
 Art. 84bis*
@@ -1084,6 +1097,10 @@ Die Vereinbarung regelt insbesondere die Höhe des Schulgeldes und die Aufnahmeb
 
 Art. 84quater* …
 
+17
+
+215.1
+
 IX. Schlussbestimmungen
 Art. 85*
 
@@ -1099,9 +1116,6 @@ d) die Fortbildung und die Beurlaubung der Lehrpersonen;
 e) die Disziplinarordnung für Schülerinnen und Schüler.
 1
 
-17
-
-215.1
 Art. 86
 
 7
@@ -1142,6 +1156,7 @@ Bestimmung
 Erlass
 Art. 1, Abs. 3
 Art. 2
+Art. 2, Abs. 1, bbis)
 Art. 3
 Art. 4
 Art. 4
@@ -1151,8 +1166,10 @@ Art. 5
 Art. 6
 Gliederungstitel 2.1.
 Art. 7
+Art. 7, Abs. 1, bbis)
 Art. 9
 Art. 10
+Art. 10bis
 Art. 11
 Art. 12
 Gliederungstitel 2.1.2.
@@ -1174,14 +1191,12 @@ Art. 21quater
 Art. 22
 Art. 23
 Art. 24
-Art. 25
-Art. 26
-Art. 27
 
 Änderungstyp
 Grunderlass
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1191,8 +1206,10 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 geändert
 geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1214,14 +1231,12 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 16-17
 24–20
 47–38
+2016-069
 47–38
 29–31
 37–55
@@ -1231,8 +1246,10 @@ nGS-Fundstelle
 47–38
 34–61
 47–38
+2016-069
 39–73
 34–60
+2016-069
 47–38
 34–61
 34-61
@@ -1247,6 +1264,7 @@ Erlassdatum
 12.06.1980
 26.05.1988
 29.11.2011
+09.08.2016
 29.11.2011
 12.08.1993
 26.05.2000
@@ -1256,8 +1274,10 @@ Erlassdatum
 29.11.2011
 17.06.1999
 29.11.2011
+09.08.2016
 29.06.2004
 17.06.1999
+09.08.2016
 29.11.2011
 17.06.1999
 17.06.1999
@@ -1272,6 +1292,7 @@ Vollzugsbeginn
 01.08.1981
 keine Angabe
 keine Angabe
+01.08.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1281,8 +1302,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2016
 keine Angabe
 keine Angabe
+01.08.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1305,9 +1328,6 @@ keine Angabe
 47–38
 47–38
 47–38
-47–38
-47–38
-47–38
 
 17.06.1999
 17.06.1999
@@ -1321,13 +1341,7 @@ keine Angabe
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
 
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1345,6 +1359,9 @@ keine Angabe
 
 215.1
 Bestimmung
+Art. 25
+Art. 26
+Art. 27
 Art. 28
 Art. 29
 Art. 30, Abs. 2
@@ -1383,9 +1400,6 @@ Art. 57bis
 Art. 58
 Art. 59
 Art. 60
-Art. 61
-Art. 62
-Art. 63
 
 20
 
@@ -1397,6 +1411,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -1425,14 +1442,14 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 
 nGS-Fundstelle
+47–38
+47–38
+47–38
 47–86
 47–86
 30–89
@@ -1461,6 +1478,9 @@ nGS-Fundstelle
 47–31
 
 Erlassdatum
+29.11.2011
+29.11.2011
+29.11.2011
 07.08.2012
 07.08.2012
 06.04.1995
@@ -1515,6 +1535,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 47–38
 47–38
@@ -1537,9 +1560,6 @@ keine Angabe
 47–38
 47–38
 47–38
-47–38
-47–38
-47–38
 
 29.11.2011
 25.01.2011
@@ -1550,13 +1570,7 @@ keine Angabe
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
 
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1569,6 +1583,9 @@ keine Angabe
 
 215.1
 Bestimmung
+Art. 61
+Art. 62
+Art. 63
 Gliederungstitel 5.
 Art. 64
 Art. 65
@@ -1604,6 +1621,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1631,6 +1651,9 @@ geändert
 geändert
 
 nGS-Fundstelle
+47–38
+47–38
+47–38
 47-38
 47–38
 47–38
@@ -1667,6 +1690,9 @@ Erlassdatum
 29.11.2011
 29.11.2011
 29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
 06.04.1995
 06.04.1995
 06.04.1995
@@ -1693,6 +1719,9 @@ Erlassdatum
 06.04.1995
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1730,9 +1759,6 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 16-17
@@ -1741,9 +1767,6 @@ nGS-Fundstelle
 24–20
 29–31
 29–31
-30–89
-30-89
-30–89
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1753,15 +1776,9 @@ Erlassdatum
 26.05.1988
 12.08.1993
 12.08.1993
-06.04.1995
-06.04.1995
-06.04.1995
 
 Vollzugsbeginn
 01.08.1981
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1775,14 +1792,14 @@ Gliederungstitel 8bis.
 Art. 84ter
 Art. 4
 Art. 71
-Art. 30, Abs. 2
-Gliederungstitel 6.1.
-Art. 67, Abs. 1
 
 21
 
 215.1
 Erlassdatum
+06.04.1995
+06.04.1995
+06.04.1995
 06.04.1995
 06.04.1995
 06.04.1995
@@ -1815,8 +1832,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 30, Abs. 2
+Gliederungstitel 6.1.
+Art. 67, Abs. 1
 Art. 68, Abs. 1
 Art. 75, Abs. 1
 Art. 82, Abs. 2
@@ -1889,13 +1912,7 @@ Art. 51
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
 
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1913,9 +1930,6 @@ Art. 4bis
 Art. 4ter
 Art. 5
 Art. 6
-Art. 7
-Art. 11
-Art. 22
 
 22
 
@@ -1925,6 +1939,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1956,13 +1973,13 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
 geändert
 geändert
 
 nGS-Fundstelle
+30–89
+30-89
+30–89
 30–89
 30–89
 30–89
@@ -2001,12 +2018,12 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
-47–38
-47–38
-47–38
 
 215.1
 Erlassdatum
+29.11.2011
+29.11.2011
+29.11.2011
 29.11.2011
 29.11.2011
 29.11.2011
@@ -2063,8 +2080,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 7
+Art. 11
+Art. 22
 Art. 23
 Art. 24
 Art. 25
@@ -2105,13 +2128,7 @@ Art. 53
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
 
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2137,11 +2154,11 @@ Art. 61
 Art. 62
 Art. 63
 Gliederungstitel 5.
-Art. 64
-Art. 65
-Art. 66
 
 Änderungstyp
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2181,9 +2198,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 47–38
@@ -2194,32 +2208,10 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
-47-38
-47–38
 47–38
 47–38
 47–38
 47-38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
 47–38
 47–38
 47–38
@@ -2228,6 +2220,28 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47-38
 
 23
 
@@ -2247,8 +2261,14 @@ Erlassdatum
 29.11.2011
 29.11.2011
 29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
 07.08.2012
 07.08.2012
+09.08.2016
+09.08.2016
+09.08.2016
 
 24
 
@@ -2269,8 +2289,17 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.08.2016
+01.08.2016
+01.08.2016
 
 Bestimmung
+Art. 64
+Art. 65
+Art. 66
 Art. 66bis
 Art. 69
 Art. 70
@@ -2287,8 +2316,14 @@ Art. 85
 Art. 88
 Art. 28
 Art. 29
+Art. 2, Abs. 1, bbis)
+Art. 7, Abs. 1, bbis)
+Art. 10bis
 
 Änderungstyp
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -2305,6 +2340,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 47–38
@@ -2321,5 +2359,11 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
+47–38
+47–38
+47–38
 47–86
 47–86
+2016-069
+2016-069
+2016-069
