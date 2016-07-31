@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/119159/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/119163/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'exécution des peines et mesures (OEPM)
-du 05.05.2004 (état au 01.01.2016)
+du 05.05.2004 (état au 01.08.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 91 de la loi du 25 juin 2003 sur l'exécution des peines et mesures
@@ -29,8 +29,8 @@ Personnes dont le lieu de séjour est connu
 1
 Les personnes condamnées sans sursis ou avec sursis partiel à un travail
 d’intérêt général sont convoquées sur l’ordre de l’autorité de placement et
-d’exécution de l’Office de la privation de liberté et des mesures d’encadrement
-(OPLE) après l’entrée en force du jugement. *
+d’exécution de l'Office de l'exécution judiciaire (OEJ) après l’entrée en force du
+jugement. *
 2
 
 Les personnes condamnées sans sursis ou avec sursis partiel à une peine
@@ -69,7 +69,7 @@ Exécution anticipée de la peine ou de la mesure *
 Si le tribunal décide dans son jugement de maintenir la personne condamnée
 en exécution anticipée de la peine ou de la mesure ou l’autorise à exécuter
 immédiatement la peine ou la mesure prononcée, elle est placée dans un
-établissement d’exécution de l’OPLE.
+établissement d’exécution de l’OEJ. *
 Art. 5 *
 
 …
@@ -123,14 +123,14 @@ demandes
 2a Autorité de placement et d'exécution *
 Art. 11a *
 1
-La Section de l’application des peines et mesures (SAPEM) de l’OPLE et ses
+La Section de l’application des peines et mesures (SAPEM) de l’OEJ et ses
 services assument toutes les tâches et compétences incombant à l’autorité de
-placement et d’exécution, sous réserve de l’alinéa 2.
+placement et d’exécution, sous réserve de l’alinéa 2. *
 2
 
 La Section de la probation et des formes particulières d’exécution de peines
-(SPFP) et ses services assument toutes les tâches et compétences incombant
-à l’autorité d’exécution pour l’exécution du travail d’intérêt général.
+(SPFP) de l'OEJ et ses services assument toutes les tâches et compétences
+incombant à l’autorité d’exécution pour l’exécution du travail d’intérêt général. *
 
 3 Etablissements d'exécution
 3.1 Généralités
@@ -305,7 +305,7 @@ un ordre d'exécution ou une décision de placement.
 Art. 22
 Statut
 1
-La division cellulaire de l'Hôpital de l'Ile est une section carcérale de l'OPLE.
+La division cellulaire de l'Hôpital de l'Ile est une section carcérale de l'OEJ. *
 Art. 23
 Prise en charge
 1
@@ -348,8 +348,8 @@ Art. 25
 Compétence
 1
 La responsabilité et la coordination des soins médicaux et psychiatriques
-incombent à la direction de l'Hôpital de l'Ile. L'OPLE est compétent pour la
-sécurité et l'encadrement en division cellulaire.
+incombent à la direction de l'Hôpital de l'Ile. L'OEJ est compétent pour la
+sécurité et l'encadrement en division cellulaire. *
 
 3.5 … *
 Art. 26 *
@@ -376,9 +376,9 @@ Art. 30 *
 Art. 31
 Principe
 1
-L'OPLE tient un registre informatisé de l'exécution des peines et mesures
+L'OEJ tient un registre informatisé de l'exécution des peines et mesures
 (REPM), en collaboration avec d'autres autorités participant à
-l'accomplissement de tâches légales.
+l'accomplissement de tâches légales. *
 Art. 32
 But
 1
@@ -446,16 +446,16 @@ autres données concernant l'exécution.
 Art. 35 *
 Saisie
 1
-L’OPLE est seul habilité à saisir des données dans le REPM.
+L’OEJ est seul habilité à saisir des données dans le REPM. *
 Art. 36
 Consultation
 1
-Les collaborateurs et collaboratrices de l'OPLE sont autorisées à consulter le
+Les collaborateurs et collaboratrices de l'OEJ sont autorisés à consulter le
 REPM, si et dans la mesure où cela s'avère nécessaire pour remplir leurs
 tâches. *
 2
 
-L’OPLE peut donner des droits d’accès au registre aux autorités bernoises de
+L’OEJ peut donner des droits d’accès au registre aux autorités bernoises de
 poursuite pénale et de justice dans la mesure où elles en ont besoin pour
 retrouver un lieu de séjour ou traiter une condamnation à un travail d’intérêt
 général. *
@@ -463,7 +463,7 @@ général. *
 
 Il donne des informations sur les données saisies aux autorités de poursuite
 pénale et de justice, tant à l'intérieur qu'à l'extérieur du canton, dans la mesure
-où ces autorités peuvent faire valoir un intérêt fondé.1)
+où ces autorités peuvent faire valoir un intérêt fondé.1) *
 
 1)
 
@@ -480,7 +480,7 @@ Chaque autorité habilitée à consulter veille au respect de la protection des
 données.
 2
 
-L'OPLE veille à la protection des données au sens de l'article 8, alinéa 2 de la
+L'OEJ veille à la protection des données au sens de l'article 8, alinéa 2 de la
 loi du 19 février 1986 sur la protection des données (LCPD) 1). *
 Art. 38 *
 
@@ -497,11 +497,11 @@ Art. 40
 Information
 1. Principe
 1
-Toute personne peut demander à l'OPLE si le REPM contient sur elle des
+Toute personne peut demander à l'OEJ si le REPM contient sur elle des
 données au sens de l'article 34. *
 2
 
-L'OPLE communique à la personne qui en fait la demande toutes les données
+L'OEJ communique à la personne qui en fait la demande toutes les données
 saisies. *
 Art. 41
 2. Procédure
@@ -608,10 +608,10 @@ Le service d'aumônerie dans les établissements d'exécution est assuré par
 des spécialistes.
 2
 
-L'OPLE engage les spécialistes d'entente avec les établissements
-d'exécution. Il administre ces postes en accord avec la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques, et avec les Eglises
-nationales du canton de Berne.
+L'OEJ engage les spécialistes d'entente avec les établissements d'exécution.
+Il administre ces postes en accord avec la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques, et avec les Eglises nationales du
+canton de Berne. *
 3
 
 Les frais d'aumônerie sont pris en charge par les Eglises nationales selon leur
@@ -959,7 +959,7 @@ Soutien après la libération définitive
 1
 La personne définitivement libérée de la peine ou de la mesure peut
 s'adresser à la Section de la probation et des formes particulières d’exécution
-de peines (SPFP), unité de l’OPLE, dans la perspective d'un soutien après la
+de peines (SPFP), unité de l’OEJ, dans la perspective d'un soutien après la
 libération. *
 
 9 Formes d’exécution des peines *
@@ -1074,11 +1074,11 @@ Art. 89
 2. Exécution par journées séparées, semi-détention
 1
 L’exécution par journées séparées et la semi-détention se déroulent dans les
-prisons du canton de Berne ou dans un établissement reconnu par l’OPLE. *
+prisons du canton de Berne ou dans un établissement reconnu par l’OEJ. *
 2
 
-L'OPLE assure ou organise l'encadrement nécessaire pour la semi-détention
-de longue durée.
+L'OEJ assure ou organise l'encadrement nécessaire pour la semi-détention
+de longue durée. *
 Art. 90 *
 
 …
@@ -1273,17 +1273,17 @@ Art. 107
 Obligation d'annoncer
 1
 Si la personne concernée se soustrait obstinément à l'assistance de
-probation, l'OPLE est tenue d'en informer l'autorité de décision.
+probation, l'OEJ est tenu d'en informer l'autorité de décision. *
 Art. 108
 Changement de domicile ou d'emploi
 1
 Tout changement de domicile ou de travail doit être annoncé spontanément et
-immédiatement à l'OPLE.
+immédiatement à l'OEJ. *
 Art. 109
 Prêt, soutien
 1
-L'OPLE règle les détails concernant les prêts sans intérêts et d'autres formes
-de soutien moins importantes.
+L'OEJ règle les détails concernant les prêts sans intérêts et d'autres formes
+de soutien moins importantes. *
 
 23
 
@@ -1294,8 +1294,13 @@ Art. 110
 Collaboration bénévole
 1. Principe
 1
-L'OPLE veille à maintenir un effectif suffisant de collaborateurs et
-collaboratrices bénévoles.
+L'OEJ veille à maintenir un effectif
+collaboratrices bénévoles. *
+
+suffisant
+
+de collaborateurs et
+
 Art. 111
 2. Mandat
 1
@@ -1316,8 +1321,8 @@ services sociaux privés et publics et les autorités de protection de l’enfan
 l’adulte. *
 2
 
-L'OPLE peut conclure des accords de collaboration avec les institutions
-sociales dans le but de se procurer des logements et des emplois.
+L'OEJ peut conclure des accords de collaboration avec les institutions
+sociales dans le but de se procurer des logements et des emplois. *
 Art. 114
 Indemnisation de tiers
 1
@@ -1368,9 +1373,9 @@ Art. 121 *
 Art. 122
 *
 1
-L'OPLE édicte des dispositions, dans le cadre des directives concordataires,
+L'OEJ édicte des dispositions, dans le cadre des directives concordataires,
 sur l'exécution des peines et mesures pour personnes considérées comme
-dangereuses.
+dangereuses. *
 
 13 Discipline, mesures de protection et de sécurité
 13.1 Discipline
@@ -1390,9 +1395,9 @@ La direction de l'établissement d'exécution est compétente pour prononcer
 des sanctions disciplinaires.
 2
 
-Le chef ou la cheffe de l'OPLE est compétent pour prononcer des sanctions
+Le chef ou la cheffe de l'OEJ est compétente pour prononcer des sanctions
 disciplinaires lorsque les infractions sont dirigées contre la personne dirigeant
-l'établissement.
+l'établissement. *
 Art. 125
 2. Institutions privées
 1
@@ -1560,12 +1565,8 @@ cas d'urgence médicale.
 Art. 135
 Moyens extraordinaires
 1
-L'OPLE édicte des dispositions particulières pour
-substances irritantes, d'armes ou de chiens de service.
-
-l'engagement
-
-de
+L'OEJ édicte des dispositions particulières pour l'engagement de substances
+irritantes, d'armes ou de chiens de service. *
 
 14 Personnel
 Art. 136
@@ -1597,17 +1598,17 @@ organisations d'entraide et d'assistance privées.
 Art. 138
 Principe
 1
-L'OPLE supporte les frais d'exécution des peines privatives de liberté ainsi
-que des mesures institutionnelles relevant du droit pénal. Elle supporte les frais
-de telles mesures pendant la durée de la peine initialement prononcée, et se
+L'OEJ supporte les frais d'exécution des peines privatives de liberté ainsi que
+des mesures institutionnelles relevant du droit pénal. Elle supporte les frais de
+telles mesures pendant la durée de la peine initialement prononcée, et se
 fonde sur un barème fixé annuellement par la Direction de la police et des
 affaires militaires. *
 2
 
 Les autres frais sont portés à la compensation des charges de l'aide sociale.
-L'OPLE en assure le financement préalable. La collectivité publique chargée de
+L'OEJ en assure le financement préalable. La collectivité publique chargée de
 l'aide sociale examine d'éventuelles prétentions à des remboursements de tiers
-et procède au recouvrement.
+et procède au recouvrement. *
 Art. 139
 Autres frais
 1
@@ -1653,15 +1654,15 @@ RSB 860.1
 Art. 142
 Personnes sans domicile bernois
 1
-L'OPLE supporte les frais d'exécution ordinaires occasionnés par les mesures
+L'OEJ supporte les frais d'exécution ordinaires occasionnés par les mesures
 institutionnelles ou les mesures ambulatoires relevant du droit pénal dans les
 cas prévus à l'article 84, alinéa 3 LEPM1). *
 2
 
 Pour les personnes condamnées par un tribunal bernois qui ne sont pas
-domiciliées dans le canton, l'OPLE transmet les factures liées aux frais
+domiciliées dans le canton, l'OEJ transmet les factures liées aux frais
 d'exécution extraordinaires à l'Office des affaires sociales de la Direction de la
-santé publique et de la prévoyance sociale.
+santé publique et de la prévoyance sociale. *
 3
 
 L'Office des affaires sociales fait valoir auprès du canton compétent les
@@ -1674,14 +1675,14 @@ préalable de prise en charge.
 Art. 143
 Personnes sans domicile suisse
 1
-L'OPLE supporte les frais d'exécution ordinaires occasionnés par les mesures
+L'OEJ supporte les frais d'exécution ordinaires occasionnés par les mesures
 institutionnelles ou ambulatoires relevant du droit pénal dans les cas prévus à
 l'article 84, alinéa 3 LEPM3). *
 2
 
-Pour les personnes étrangères qui n’ont pas de domicile en Suisse, l'OPLE
+Pour les personnes étrangères qui n’ont pas de domicile en Suisse, l'OEJ
 supporte les frais d'exécution extraordinaires, dans la mesure où elles ne
-peuvent pas les prendre en charge elles-mêmes.
+peuvent pas les prendre en charge elles-mêmes. *
 Art. 144
 Placements d'autres cantons
 1
@@ -1747,7 +1748,7 @@ Si la personne détenue perçoit une indemnité pendant l'exécution de la peine
 en semi-détention ou en phase de logement externe et de travail externe en
 raison de son travail, de sa formation ou de son occupation, elle doit verser
 une participation aux frais selon le barème fixé annuellement par la Direction
-de la police et des affaires militaires. L'OPLE se charge du recouvrement. *
+de la police et des affaires militaires. L'OEJ se charge du recouvrement. *
 2
 
 Sur demande motivée de la personne condamnée, l'autorité de décision peut,
@@ -1774,8 +1775,8 @@ détenue.
 Art. 149
 Evolution et collaboration
 1
-L'OPLE suit l'évolution de l'exécution des peines et mesures ainsi que du
-fonctionnement des établissements et prisons en Suisse et à l'étranger.
+L'OEJ suit l'évolution de l'exécution des peines et mesures ainsi que du
+fonctionnement des établissements et prisons en Suisse et à l'étranger. *
 2
 
 Il encourage et soutient la collaboration entre praticiens et théoriciens ainsi
@@ -1806,7 +1807,7 @@ déplacement des membres des commissions cantonales2).
 5
 
 Les directions des établissements d’exécution informent périodiquement la
-direction de l’OPLE des activités des comités consultatifs.
+direction de l’OEJ des activités des comités consultatifs. *
 
 17 Dispositions finales
 Art. 150
@@ -2008,8 +2009,8 @@ titre modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 titre modifié
@@ -2028,7 +2029,6 @@ modifié
 modifié
 introduit
 modifié
-modifié
 titre modifié
 modifié
 modifié
@@ -2038,6 +2038,7 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
 
 04-31
 09-124
@@ -2227,7 +2228,7 @@ Art. 116 al. 1
 Art. 138 al. 1
 Art. 139 al. 1, a
 
-titre modifié
+modifié
 modifié
 modifié
 titre modifié
@@ -2805,6 +2806,36 @@ Décision
 04.11.2015
 04.11.2015
 04.11.2015
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 341.11
 Entrée en
@@ -2823,6 +2854,36 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Elément
 
@@ -2844,6 +2905,36 @@ Art. 28
 Art. 29
 Art. 30
 Art. 149a
+Art. 1 al. 1
+Art. 4 al. 1
+Art. 11a al. 1
+Art. 11a al. 2
+Art. 22 al. 1
+Art. 25 al. 1
+Art. 31 al. 1
+Art. 35 al. 1
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 37 al. 2
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 46 al. 2
+Art. 77 al. 1
+Art. 89 al. 1
+Art. 89 al. 2
+Art. 107 al. 1
+Art. 108 al. 1
+Art. 109 al. 1
+Art. 110 al. 1
+Art. 113 al. 2
+Art. 122 al. 1
+Art. 124 al. 2
+Art. 135 al. 1
+Art. 138 al. 1
+Art. 138 al. 2
+Art. 142 al. 1
+Art. 142 al. 2
 
 modifié
 titre modifié
@@ -2859,6 +2950,36 @@ abrogé
 abrogé
 abrogé
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 09-124
 09-124
@@ -2874,10 +2995,81 @@ introduit
 15-92
 15-92
 15-92
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
 
 341.11
+Décision
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 38
+Entrée en
+vigueur
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 143 al. 1
+Art. 143 al. 2
+Art. 147 al. 1
+Art. 149 al. 1
+Art. 149a al. 5
+
+modifié
+modifié
+modifié
+modifié
+modifié
+
+16-042
+16-042
+16-042
+16-042
+16-042
+
+39
+
+341.11
 
 Tableau des modifications par disposition
 Elément
@@ -2887,6 +3079,7 @@ Décision
 Texte législatif
 Art. 1
 Art. 1 al. 1
+Art. 1 al. 1
 Art. 1 al. 2
 Art. 1 al. 3
 Art. 2
@@ -2895,6 +3088,7 @@ Art. 3
 Art. 3 al. 1
 Art. 4
 Art. 4
+Art. 4 al. 1
 Art. 5
 Art. 5
 Art. 6 al. 1
@@ -2912,6 +3106,8 @@ Art. 11
 Art. 11 al. 1
 Titre 2a
 Art. 11a
+Art. 11a al. 1
+Art. 11a al. 2
 Art. 12
 Art. 12 al. 1
 Art. 12 al. 2
@@ -2921,14 +3117,11 @@ Art. 14 al. 1
 Art. 14 al. 2
 Art. 15 al. 1
 Art. 16 al. 1, 2.
-Art. 16 al. 1, 2., a
-Art. 16 al. 1, 2., b
-Art. 16 al. 1, 2., c
-Art. 16 al. 1, 3., b
 
 05.05.2004
 14.10.2009
 13.12.2006
+08.06.2016
 13.12.2006
 13.12.2006
 13.12.2006
@@ -2937,6 +3130,7 @@ Art. 16 al. 1, 3., b
 14.10.2009
 13.12.2006
 13.12.2006
+08.06.2016
 13.12.2006
 14.10.2009
 14.10.2009
@@ -2954,6 +3148,8 @@ Art. 16 al. 1, 3., b
 14.10.2009
 14.10.2009
 14.10.2009
+08.06.2016
+08.06.2016
 13.12.2006
 13.12.2006
 13.12.2006
@@ -2963,16 +3159,13 @@ Art. 16 al. 1, 3., b
 14.10.2009
 13.12.2006
 14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
 
 Entrée en
 vigueur
 01.07.2004
 01.01.2010
 01.01.2007
+01.08.2016
 01.01.2007
 01.01.2007
 01.01.2007
@@ -2981,6 +3174,7 @@ vigueur
 01.01.2010
 01.01.2007
 01.01.2007
+01.08.2016
 01.01.2007
 01.01.2011
 01.01.2010
@@ -2998,6 +3192,8 @@ vigueur
 01.01.2011
 01.01.2010
 01.01.2010
+01.08.2016
+01.08.2016
 01.01.2007
 01.01.2007
 01.01.2007
@@ -3007,10 +3203,6 @@ vigueur
 01.01.2010
 01.01.2007
 01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
 
 Modification
 
@@ -3020,11 +3212,13 @@ première version
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 abrogé
 titre modifié
 modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -3044,23 +3238,22 @@ modifié
 abrogé
 introduit
 introduit
-titre modifié
 modifié
 modifié
 titre modifié
 modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
 modifié
 modifié
-modifié
-introduit
 
 04-31
 09-124
 07-19
+16-042
 07-19
 07-19
 07-19
@@ -3069,6 +3262,7 @@ introduit
 09-124
 07-19
 07-19
+16-042
 07-19
 09-124
 09-124
@@ -3086,6 +3280,8 @@ introduit
 09-124
 09-124
 09-124
+16-042
+16-042
 07-19
 07-19
 07-19
@@ -3095,19 +3291,19 @@ introduit
 09-124
 07-19
 09-124
-07-19
-07-19
-07-19
-07-19
-
-39
 
 341.11
+
+40
 
 Elément
 
 Décision
 
+Art. 16 al. 1, 2., a
+Art. 16 al. 1, 2., b
+Art. 16 al. 1, 2., c
+Art. 16 al. 1, 3., b
 Art. 16 al. 1, 4.
 Art. 16 al. 1, 4., a
 Art. 16 al. 1, 4., b
@@ -3125,34 +3321,34 @@ Art. 19
 Art. 19 al. 1
 Art. 19 al. 2
 Art. 19 al. 2
+Art. 22 al. 1
 Art. 23 al. 2, a
 Art. 23 al. 2, b
 Art. 23 al. 2, d
 Art. 23 al. 2, e
+Art. 25 al. 1
 Titre 3.5
 Art. 26
 Art. 27
 Art. 28
 Art. 29
 Art. 30
+Art. 31 al. 1
 Art. 32 al. 1
 Art. 33
 Art. 34 al. 1, m
 Art. 34 al. 1, n
 Art. 34 al. 1, o
 Art. 35
+Art. 35 al. 1
+Art. 36 al. 1
 Art. 36 al. 1
 Art. 36 al. 2
-Art. 37 al. 2
-Art. 38
-Art. 40 al. 1
-Art. 40 al. 2
-Art. 43 al. 1
-Art. 46
-Art. 46
-Art. 47 al. 2
-Art. 52 al. 1
 
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
 14.10.2009
 13.12.2006
 13.12.2006
@@ -3170,80 +3366,76 @@ Art. 52 al. 1
 14.10.2009
 14.10.2009
 24.10.2012
+08.06.2016
 13.12.2006
 14.10.2009
 14.10.2009
 24.10.2012
+08.06.2016
 04.11.2015
 04.11.2015
 04.11.2015
 04.11.2015
 04.11.2015
 04.11.2015
+08.06.2016
 13.12.2006
 13.12.2006
 24.10.2012
 13.12.2006
 13.12.2006
 14.10.2009
+08.06.2016
 14.10.2009
+08.06.2016
 14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-13.12.2006
 
 Entrée en
 vigueur
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2010
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2010
+01.01.2007
+01.01.2007
 01.01.2010
 01.01.2007
 01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2013
+01.01.2010
 01.01.2010
 01.01.2013
-01.01.2010
-01.01.2010
-01.01.2013
+01.08.2016
 01.01.2007
 01.01.2010
 01.01.2010
 01.01.2013
+01.08.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.08.2016
 01.01.2007
 01.01.2007
 01.01.2013
 01.01.2007
 01.01.2007
 01.01.2010
+01.08.2016
 01.01.2010
+01.08.2016
 01.01.2011
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2007
 
 Modification
 
@@ -3251,6 +3443,10 @@ Référence ROB
 
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -3259,10 +3455,12 @@ introduit
 modifié
 modifié
 modifié
+titre modifié
 modifié
 titre modifié
 titre modifié
-titre modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3276,6 +3474,9 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3284,16 +3485,11 @@ modifié
 modifié
 modifié
 introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
 
+07-19
+07-19
+07-19
+07-19
 09-124
 07-19
 07-19
@@ -3311,42 +3507,53 @@ modifié
 09-124
 09-124
 12-97
+16-042
 07-19
 09-124
 09-124
 12-97
+16-042
 15-92
 15-92
 15-92
 15-92
 15-92
 15-92
+16-042
 07-19
 07-19
 12-97
 07-19
 07-19
 09-124
+16-042
 09-124
+16-042
 09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-07-19
+
+41
 
 341.11
-
-40
 
 Elément
 
 Décision
 
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 37 al. 2
+Art. 37 al. 2
+Art. 38
+Art. 40 al. 1
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 40 al. 2
+Art. 43 al. 1
+Art. 46
+Art. 46
+Art. 46 al. 2
+Art. 47 al. 2
+Art. 52 al. 1
 Art. 55 al. 3
 Art. 67 al. 2
 Art. 68
@@ -3354,6 +3561,7 @@ Art. 72
 Art. 76
 Art. 76
 Art. 76
+Art. 77 al. 1
 Art. 77 al. 1
 Titre 9
 Titre 9.1
@@ -3375,49 +3583,20 @@ Art. 85
 Art. 85
 Art. 85
 Art. 85a
-Art. 85a al. 1
-Art. 85a al. 2
-Art. 85a al. 3
-Art. 86
-Art. 86 al. 1
-Art. 87
-Art. 88 al. 1
-Art. 89 al. 1
-Art. 90
-Art. 91 al. 3
-Titre 9.3
-Art. 91a
-Art. 91a al. 1
-Art. 91b
-Art. 91b al. 1
-Art. 92 al. 1
 
+08.06.2016
+08.06.2016
+14.10.2009
+08.06.2016
+14.10.2009
+14.10.2009
+08.06.2016
+14.10.2009
+08.06.2016
 14.10.2009
 14.10.2009
 14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-13.12.2006
-13.12.2006
-14.10.2009
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-13.12.2006
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
+08.06.2016
 14.10.2009
 13.12.2006
 14.10.2009
@@ -3426,45 +3605,45 @@ Art. 92 al. 1
 13.12.2006
 13.12.2006
 13.12.2006
-13.12.2006
-13.12.2006
+14.10.2009
+14.10.2009
+08.06.2016
 13.12.2006
 13.12.2006
 13.12.2006
 13.12.2006
 14.10.2009
+13.12.2006
+13.12.2006
+14.10.2009
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+13.12.2006
+14.10.2009
+13.12.2006
+13.12.2006
 13.12.2006
 14.10.2009
 13.12.2006
 
 Entrée en
 vigueur
+01.08.2016
+01.08.2016
+01.01.2010
+01.08.2016
+01.01.2010
+01.01.2010
+01.08.2016
+01.01.2010
+01.08.2016
 01.01.2010
 01.01.2010
 01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
+01.08.2016
 01.01.2010
 01.01.2007
 01.01.2010
@@ -3473,13 +3652,26 @@ vigueur
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
-01.01.2007
+01.01.2010
+01.01.2010
+01.08.2016
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2010
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2007
 01.01.2007
 01.01.2010
 01.01.2007
@@ -3492,8 +3684,24 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
 modifié
 titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -3512,53 +3720,24 @@ modifié
 modifié
 modifié
 abrogé
-titre modifié
 modifié
+titre modifié
 modifié
 introduit
-modifié
-modifié
-abrogé
-titre modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
 
+16-042
+16-042
+09-124
+16-042
+09-124
+09-124
+16-042
+09-124
+16-042
 09-124
 09-124
 09-124
-07-19
-07-19
-07-19
-09-124
-09-124
-07-19
-07-19
-07-19
-07-19
-09-124
-07-19
-07-19
-09-124
-09-124
-07-19
-07-19
-07-19
-09-124
-07-19
-09-124
-07-19
-07-19
-07-19
+16-042
 09-124
 07-19
 09-124
@@ -3567,9 +3746,18 @@ modifié
 07-19
 07-19
 07-19
+09-124
+09-124
+16-042
 07-19
 07-19
 07-19
+07-19
+09-124
+07-19
+07-19
+09-124
+09-124
 07-19
 07-19
 07-19
@@ -3577,15 +3765,37 @@ modifié
 07-19
 09-124
 07-19
-
-41
+07-19
+07-19
+09-124
+07-19
 
 341.11
+
+42
 
 Elément
 
 Décision
 
+Art. 85a al. 1
+Art. 85a al. 2
+Art. 85a al. 3
+Art. 86
+Art. 86 al. 1
+Art. 87
+Art. 88 al. 1
+Art. 89 al. 1
+Art. 89 al. 1
+Art. 89 al. 2
+Art. 90
+Art. 91 al. 3
+Titre 9.3
+Art. 91a
+Art. 91a al. 1
+Art. 91b
+Art. 91b al. 1
+Art. 92 al. 1
 Art. 92 al. 1
 Art. 92 al. 3
 Art. 92 al. 3
@@ -3606,7 +3816,207 @@ Art. 101
 Art. 102
 Art. 103
 Art. 104 al. 1
+Art. 107 al. 1
+Art. 108 al. 1
+Art. 109 al. 1
+Art. 110 al. 1
 Art. 113 al. 1
+Art. 113 al. 2
+
+14.10.2009
+14.10.2009
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+08.06.2016
+08.06.2016
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+13.12.2006
+14.10.2009
+13.12.2006
+14.10.2009
+13.12.2006
+14.10.2009
+13.12.2006
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+24.10.2012
+08.06.2016
+
+Entrée en
+vigueur
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.08.2016
+01.08.2016
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2011
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.01.2013
+01.08.2016
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+09-124
+09-124
+09-124
+07-19
+07-19
+07-19
+07-19
+07-19
+16-042
+16-042
+07-19
+07-19
+07-19
+07-19
+09-124
+07-19
+09-124
+07-19
+09-124
+07-19
+09-124
+07-19
+09-124
+07-19
+07-19
+07-19
+09-124
+07-19
+07-19
+07-19
+07-19
+07-19
+07-19
+07-19
+07-19
+07-19
+07-19
+09-124
+16-042
+16-042
+16-042
+16-042
+12-97
+16-042
+
+43
+
+341.11
+
+Elément
+
+Décision
+
 Art. 114 al. 1
 Titre 12
 Art. 115
@@ -3619,212 +4029,26 @@ Art. 120
 Art. 121
 Titre 12a
 Art. 122
+Art. 122 al. 1
+Art. 124 al. 2
 Art. 128 al. 2
 Art. 128 al. 3
 Art. 130
 Titre 13.2a
 Art. 131
+Art. 135 al. 1
 Art. 138 al. 1
+Art. 138 al. 1
+Art. 138 al. 2
 Art. 139 al. 1, a
 Art. 139 al. 1, b
 Art. 139 al. 1, c
 Art. 142 al. 1
+Art. 142 al. 1
+Art. 142 al. 2
 Art. 143 al. 1
-
-14.10.2009
-13.12.2006
-14.10.2009
-13.12.2006
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-24.10.2012
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-13.12.2006
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-13.12.2006
-
-Entrée en
-vigueur
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2011
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2013
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2007
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-titre modifié
-modifié
-modifié
-titre modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-09-124
-07-19
-09-124
-07-19
-09-124
-07-19
-07-19
-07-19
-09-124
-07-19
-07-19
-07-19
-07-19
-07-19
-07-19
-07-19
-07-19
-07-19
-07-19
-09-124
-12-97
-09-124
-09-124
-09-124
-09-124
-07-19
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-07-19
-07-19
-07-19
-07-19
-09-124
-07-19
-
-341.11
-
-42
-
-Elément
-
-Décision
-
+Art. 143 al. 1
+Art. 143 al. 2
 Art. 145
 Art. 145 al. 1
 Art. 145 al. 2
@@ -3833,30 +4057,90 @@ Art. 146
 Art. 147
 Art. 147 al. 1
 Art. 147 al. 1
+Art. 147 al. 1
 Art. 148
 Art. 148 al. 1
-Art. 149a
-Titre T1
-Titre T1
-Titre T1
+Art. 149 al. 1
 
 14.10.2009
 14.10.2009
 14.10.2009
 14.10.2009
 13.12.2006
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+08.06.2016
+08.06.2016
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+08.06.2016
+13.12.2006
+08.06.2016
+08.06.2016
+13.12.2006
 13.12.2006
 13.12.2006
 14.10.2009
+08.06.2016
+08.06.2016
 13.12.2006
+08.06.2016
+08.06.2016
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
 13.12.2006
-04.11.2015
 13.12.2006
 13.12.2006
 14.10.2009
+08.06.2016
+13.12.2006
+13.12.2006
+08.06.2016
 
 Entrée en
 vigueur
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.08.2016
+01.08.2016
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.08.2016
+01.01.2007
+01.08.2016
+01.08.2016
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.08.2016
+01.08.2016
+01.01.2007
+01.08.2016
+01.08.2016
 01.01.2010
 01.01.2010
 01.01.2010
@@ -3865,9 +4149,129 @@ vigueur
 01.01.2007
 01.01.2007
 01.01.2010
+01.08.2016
 01.01.2007
 01.01.2007
+01.08.2016
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+
+09-124
+09-124
+09-124
+09-124
+07-19
+09-124
+09-124
+09-124
+09-124
+09-124
+09-124
+09-124
+16-042
+16-042
+09-124
+09-124
+09-124
+09-124
+09-124
+16-042
+07-19
+16-042
+16-042
+07-19
+07-19
+07-19
+09-124
+16-042
+16-042
+07-19
+16-042
+16-042
+09-124
+09-124
+09-124
+09-124
+07-19
+07-19
+07-19
+09-124
+16-042
+07-19
+07-19
+16-042
+
+341.11
+
+44
+
+Elément
+
+Décision
+
+Art. 149a
+Art. 149a al. 5
+Titre T1
+Titre T1
+Titre T1
+
+04.11.2015
+08.06.2016
+13.12.2006
+13.12.2006
+14.10.2009
+
+Entrée en
+vigueur
 01.01.2016
+01.08.2016
 01.01.2007
 31.12.2011
 01.01.2010
@@ -3876,32 +4280,14 @@ Modification
 
 Référence ROB
 
-titre modifié
-modifié
-modifié
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
 introduit
+modifié
 introduit
 abrogé
 modifié
 
-09-124
-09-124
-09-124
-09-124
-07-19
-07-19
-07-19
-09-124
-07-19
-07-19
 15-92
+16-042
 07-19
 07-19
 09-124

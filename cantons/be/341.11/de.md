@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/119159/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/119163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Straf- und Massnahmenvollzug (SMVV)
-vom 05.05.2004 (Stand 01.01.2016)
+vom 05.05.2004 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 91 des Gesetzes vom 25. Juni 2003 über den Straf- und
@@ -27,9 +27,8 @@ beschliesst:
 Art. 1 *
 Personen mit bekanntem Aufenthalt
 1
-Die Einweisungs- und Vollzugsbehörde des Amts für Freiheitsentzug und
-Betreuung (FB) bietet die zu unbedingter oder teilbedingter gemeinnütziger
-Arbeit Verurteilten nach Rechtskraft des Urteils zum Vollzug der gemeinnützigen Arbeit auf. *
+Die Einweisungs- und Vollzugsbehörde des Amts für Justizvollzug (AJV) bietet die zu unbedingter oder teilbedingter gemeinnütziger Arbeit Verurteilten
+nach Rechtskraft des Urteils zum Vollzug der gemeinnützigen Arbeit auf. *
 2
 
 Sie bietet die zu einer unbedingten oder teilbedingten Freiheitsstrafe oder einer stationären Massnahme Verurteilten nach Rechtskraft des Urteils zum
@@ -66,7 +65,7 @@ Personen, denen der vorzeitige Straf- und Massnahmenvollzug
 gewährt wird *
 1
 Falls das Gericht bei der Urteilsfällung den Verurteilten den sofortigen Antritt
-der Strafe oder Massnahme gewährt oder sie im vorzeitigen Straf- bzw. Massnahmenvollzug belässt, werden sie in eine Vollzugseinrichtung des FB überführt.
+der Strafe oder Massnahme gewährt oder sie im vorzeitigen Straf- bzw. Massnahmenvollzug belässt, werden sie in eine Vollzugseinrichtung des AJV überführt. *
 Art. 5 *
 
 …
@@ -111,14 +110,14 @@ Art. 11 *
 2a Einweisungs- und Vollzugsbehörde *
 Art. 11a *
 1
-Die Abteilung Straf- und Massnahmenvollzug (ASMV) des FB mit ihren
+Die Abteilung Straf- und Massnahmenvollzug (ASMV) des AJV mit ihren
 Dienststellen übt unter Vorbehalt von Absatz 2 alle Aufgaben und Befugnisse
-als Einweisungs- und Vollzugsbehörde aus.
+als Einweisungs- und Vollzugsbehörde aus. *
 2
 
-Die Abteilung Bewährungshilfe und alternativer Strafvollzug (ABaS) des FB
+Die Abteilung Bewährungshilfe und alternativer Strafvollzug (ABaS) des AJV
 mit ihren Dienststellen übt alle Aufgaben und Befugnisse als Vollzugsbehörde
-beim Vollzug von gemeinnütziger Arbeit aus.
+beim Vollzug von gemeinnütziger Arbeit aus. *
 
 3 Vollzugseinrichtungen
 3.1 Allgemein
@@ -281,7 +280,7 @@ Zur Aufnahme in ein Gefängnis ist grundsätzlich ein schriftliches Festnahmeode
 Art. 22
 Vollzugseinrichtung
 1
-Die Bewachungsstation am Inselspital ist eine Gefängnisabteilung des FB.
+Die Bewachungsstation am Inselspital ist eine Gefängnisabteilung des AJV. *
 Art. 23
 Aufnahme
 1
@@ -324,7 +323,7 @@ Zuständigkeit
 1
 Die Verantwortung und die Koordination im medizinisch-pflegerischen Bereich
 liegen bei der Direktion des Inselspitals. Für die Sicherheit und Betreuung der
-Bewachungsstation ist das FB zuständig.
+Bewachungsstation ist das AJV zuständig. *
 
 3.5 … *
 Art. 26 *
@@ -351,9 +350,7 @@ Art. 30 *
 Art. 31
 Grundsatz
 1
-Das FB führt unter Mitwirkung weiterer an der gesetzlichen Aufgabenerfüllung
-beteiligter Behörden ein elektronisches Straf- und Massnahmenvollzugsregister
-(SMVReg).
+Das AJV führt unter Mitwirkung weiterer an der gesetzlichen Aufgabenerfüllung beteiligter Behörden ein elektronisches Straf- und Massnahmenvollzugsregister (SMVReg). *
 Art. 32
 Zweck
 1
@@ -415,20 +412,20 @@ weitere Vollzugsdaten.
 Art. 35 *
 Eintragsberechtigung
 1
-Eintragsberechtigt ist das FB.
+Eintragsberechtigt ist das AJV. *
 Art. 36
 Leseberechtigung
 1
-Leseberechtigungen haben die Mitarbeiterinnen und Mitarbeiter des FB, wenn
-und soweit sie diese für die Erfüllung ihrer Aufgaben benötigen. *
+Leseberechtigungen haben die Mitarbeiterinnen und Mitarbeiter des AJV,
+wenn und soweit sie diese für die Erfüllung ihrer Aufgaben benötigen. *
 2
 
-Das FB kann innerkantonalen Strafverfolgungs- und Justizbehörden Leseberechtigungen einräumen, wenn und soweit sie diese zur Aufenthaltsnachforschung oder im Zusammenhang mit einer Verurteilung zu gemeinnütziger
+Das AJV kann innerkantonalen Strafverfolgungs- und Justizbehörden Leseberechtigungen einräumen, wenn und soweit sie diese zur Aufenthaltsnachforschung oder im Zusammenhang mit einer Verurteilung zu gemeinnütziger
 Arbeit benötigen. *
 3
 
-Das FB erteilt den inner- und ausserkantonalen Strafverfolgungs- und Justizbehörden Auskunft über die Registerdaten, soweit die anfragende Stelle ein
-begründetes Interesse nachweisen kann.
+Das AJV erteilt den inner- und ausserkantonalen Strafverfolgungs- und Justizbehörden Auskunft über die Registerdaten, soweit die anfragende Stelle ein
+begründetes Interesse nachweisen kann. *
 Art. 37
 Verantwortung
 1
@@ -440,8 +437,8 @@ Jede zugriffsberechtigte Behörde sorgt für die Einhaltung des Datenschutzes.
 
 2
 
-Das FB sorgt im Sinne von Artikel 8 Absatz 2 des Datenschutzgesetzes vom
-19. Februar 1986 (KDSG1)) für den Datenschutz. *
+Das AJV sorgt im Sinne von Artikel 8 Absatz 2 des Datenschutzgesetzes vom
+19. Februar 1986 (KDSG)1) für den Datenschutz. *
 Art. 38 *
 
 …
@@ -456,12 +453,11 @@ Art. 40
 Auskunftsrecht
 1. Grundsatz
 1
-Jede Person kann beim FB Auskunft verlangen, ob über sie Daten gemäss
+Jede Person kann beim AJV Auskunft verlangen, ob über sie Daten gemäss
 Artikel 34 vorhanden sind. *
 2
 
-Das FB teilt der gesuchstellenden Person alle über sie in der Datensammlung
-vorhandenen Daten mit. *
+Das AJV teilt der gesuchstellenden Person alle über sie in der Datensammlung vorhandenen Daten mit. *
 Art. 41
 2. Verfahren
 1
@@ -552,10 +548,10 @@ Gefängnisseelsorgerinnen und -seelsorger *
 Die Seelsorge in den Vollzugseinrichtungen wird von Gefängnisseelsorgerinnen und -seelsorgern sichergestellt.
 2
 
-Das FB stellt die Gefängnisseelsorgerinnen und -seelsorger in Absprache mit
-den Vollzugseinrichtungen an und verwaltet diese Stellen im Einvernehmen mit
-der Justiz-, Gemeinde- und Kirchendirektion und den Landeskirchen des
-Kantons Bern.
+Das AJV stellt die Gefängnisseelsorgerinnen und -seelsorger in Absprache
+mit den Vollzugseinrichtungen an und verwaltet diese Stellen im Einvernehmen
+mit der Justiz-, Gemeinde- und Kirchendirektion und den Landeskirchen des
+Kantons Bern. *
 3
 
 Die Spesen der Gefängnisseelsorgerinnen und -seelsorger werden von den
@@ -855,7 +851,7 @@ Art. 77
 Unterstützung nach definitiver Entlassung
 1
 Personen, die definitiv aus der Strafe oder Massnahme entlassen werden,
-können sich zwecks Unterstützung an die Bewährungshilfe des FB wenden. *
+können sich zwecks Unterstützung an die Bewährungshilfe des AJV wenden. *
 
 341.11
 
@@ -962,10 +958,10 @@ den konkordatlichen Richtlinien. *
 Art. 89
 2. Tageweiser Vollzug und Halbgefangenschaft
 1
-Der Vollzug in der Form des tageweisen Vollzugs und der Halbgefangenschaft wird in Gefängnissen des Kantons Bern oder in einer vom FB anerkannten Einrichtung durchgeführt. *
+Der Vollzug in der Form des tageweisen Vollzugs und der Halbgefangenschaft wird in Gefängnissen des Kantons Bern oder in einer vom AJV anerkannten Einrichtung durchgeführt. *
 2
 
-Das FB leistet oder organisiert bei längerer Halbgefangenschaft von Verurteilten die erforderliche Betreuung.
+Das AJV leistet oder organisiert bei längerer Halbgefangenschaft von Verurteilten die erforderliche Betreuung. *
 Art. 90 *
 
 …
@@ -1145,24 +1141,24 @@ Verfügung auferlegten Weisungen sowie den Absprachen mit den Bewährungshelferi
 Art. 107
 Mitteilungspflicht
 1
-Entziehen sich die betroffenen Personen beharrlich der angeordneten Bewährungshilfe, hat das FB der anordnenden Stelle Mitteilung zu machen.
+Entziehen sich die betroffenen Personen beharrlich der angeordneten Bewährungshilfe, hat das AJV der anordnenden Stelle Mitteilung zu machen. *
 Art. 108
 Wechsel von Wohnsitz und Arbeitsplatz
 1
-Der Wechsel von Wohnsitz und Arbeitsplatz ist dem FB unaufgefordert und
-ohne Verzug zu melden.
+Der Wechsel von Wohnsitz und Arbeitsplatz ist dem AJV unaufgefordert und
+ohne Verzug zu melden. *
 Art. 109
 Darlehen, Unterstützung
 1
-Das FB regelt die Einzelheiten über die Gewährung zinsloser Darlehen und
-kleinerer Unterstützungen.
+Das AJV regelt die Einzelheiten über die Gewährung zinsloser Darlehen und
+kleinerer Unterstützungen. *
 Art. 110
 
 Freie Mitarbeiterinnen und Mitarbeiter
 1. Grundsatz
 1
-Das FB stellt eine genügende Anzahl geeigneter freier Mitarbeiterinnen und
-Mitarbeiter bereit.
+Das AJV stellt eine genügende Anzahl geeigneter freier Mitarbeiterinnen und
+Mitarbeiter bereit. *
 Art. 111
 2. Auftrag
 1
@@ -1181,7 +1177,7 @@ Betreuungs- und Sozialdiensten der Vollzugseinrichtungen sowie mit privaten
 und öffentlichen Sozialdiensten und den Kindes- und Erwachsenenschutzbehörden zusammen. *
 2
 
-Das FB kann zur Beschaffung von Unterkünften und Arbeitsplätzen mit sozia len Institutionen Zusammenarbeitsvereinbarungen abschliessen.
+Das AJV kann zur Beschaffung von Unterkünften und Arbeitsplätzen mit sozialen Institutionen Zusammenarbeitsvereinbarungen abschliessen. *
 Art. 114
 Entschädigung an Dritte
 1
@@ -1232,8 +1228,8 @@ Art. 121 *
 Art. 122
 *
 1
-Gestützt auf die konkordatlichen Richtlinien erlässt das FB Bestimmungen
-über den Vollzug an als gemeingefährlich beurteilten Personen.
+Gestützt auf die konkordatlichen Richtlinien erlässt das AJV Bestimmungen
+über den Vollzug an als gemeingefährlich beurteilten Personen. *
 
 13 Disziplinarwesen, Schutz- und Sicherheitsmassnahmen
 13.1 Disziplinarwesen
@@ -1260,8 +1256,8 @@ Zuständigkeit
 Die Leitung der Vollzugseinrichtung ist für den Erlass disziplinarischer Sanktionen zuständig.
 2
 
-Die Amtsvorsteherin oder der Amtsvorsteher des FB verfügt disziplinarische
-Sanktionen bei Widerhandlungen, die sich gegen die Direktorin oder den Direktor einer Vollzugseinrichtung richten.
+Die Amtsvorsteherin oder der Amtsvorsteher des AJV verfügt disziplinarische
+Sanktionen bei Widerhandlungen, die sich gegen die Direktorin oder den Direktor einer Vollzugseinrichtung richten. *
 Art. 125
 2. Private Institutionen
 1
@@ -1400,8 +1396,8 @@ medizinische Notfälle.
 Art. 135
 Einsatz von chemischen Reizstoffen, Waffen oder Diensthunden
 1
-Das FB erlässt besondere Bestimmungen über den Einsatz von chemischen
-Reizstoffen, Waffen und Diensthunden.
+Das AJV erlässt besondere Bestimmungen über den Einsatz von chemischen
+Reizstoffen, Waffen und Diensthunden. *
 
 14 Personal im Straf- und Massnahmenvollzug
 Art. 136
@@ -1429,12 +1425,13 @@ Arbeitsvermittlung sowie mit privaten Betreuungs- und Hilfsorganisationen.
 Art. 138
 Grundsatz
 1
-Das FB trägt die Kosten des Vollzugs von Freiheitsstrafen und von stationären strafrechtlichen Massnahmen während der Dauer der ausgesprochenen
+Das AJV trägt die Kosten des Vollzugs von Freiheitsstrafen und von stationären strafrechtlichen Massnahmen während der Dauer der ausgesprochenen
 Grundstrafe gemäss der von der Polizei- und Militärdirektion jährlich festgelegten Kostgeldliste. *
 2
 
-Die übrigen Vollzugskosten werden dem Lastenausgleich Sozialhilfe zugeführt. Sie werden vom FB vorfinanziert. Das zur Gewährung von Sozialhilfe zu ständige Gemeinwesen prüft allfällige Rückerstattungsansprüche gegenüber
-Dritten und übernimmt das Inkasso.
+Die übrigen Vollzugskosten werden dem Lastenausgleich Sozialhilfe zugeführt. Sie werden vom AJV vorfinanziert. Das zur Gewährung von Sozialhilfe
+zuständige Gemeinwesen prüft allfällige Rückerstattungsansprüche gegenüber
+Dritten und übernimmt das Inkasso. *
 Art. 139
 Übrige Vollzugskosten
 1
@@ -1475,13 +1472,13 @@ Sozialhilfe (Sozialhilfegesetz, SHG1)).
 Art. 142
 Eingewiesene ohne Wohnsitz im Kanton Bern
 1
-Das FB trägt unter den Voraussetzungen von Artikel 84 Absatz 3 SMVG die
+Das AJV trägt unter den Voraussetzungen von Artikel 84 Absatz 3 SMVG die
 ordentlichen Vollzugskosten ambulanter und stationärer strafrechtlichen Massnahmen. *
 2
 
 Bei von bernischen Gerichten verurteilten Personen ohne Wohnsitz im Kanton
-Bern leitet das FB die Rechnungen für die ausserordentlichen Vollzugskosten
-dem Sozialamt der Gesundheits- und Fürsorgedirektion des Kantons Bern weiter.
+Bern leitet das AJV die Rechnungen für die ausserordentlichen Vollzugskosten
+dem Sozialamt der Gesundheits- und Fürsorgedirektion des Kantons Bern weiter. *
 3
 
 Das Sozialamt macht die Ansprüche gegenüber dem nach dem Bundesgesetz vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung von Be dürftigen2) zuständigen Kanton geltend.
@@ -1491,12 +1488,12 @@ In der Regel holt die Vollzugseinrichtung vorgängig bei den zuständigen Behör
 Art. 143
 Eingewiesene ohne Wohnsitz in der Schweiz
 1
-Das FB trägt unter den Voraussetzungen von Artikel 84 Absatz 3 SMVG die
+Das AJV trägt unter den Voraussetzungen von Artikel 84 Absatz 3 SMVG die
 ordentlichen Vollzugskosten ambulanter und stationärer strafrechtlichen Massnahmen. *
 2
 
 Es trägt die ausserordentlichen Vollzugskosten Ausländerinnen und Ausländern, die keinen Wohnsitz in der Schweiz haben, sofern sie nicht von diesen
-selbst bezahlt werden können.
+selbst bezahlt werden können. *
 Art. 144
 Einweisungen aus anderen Kantonen
 1
@@ -1551,7 +1548,7 @@ Erzielen die Verurteilten während des Vollzugs der Strafe in der Form von
 Halbgefangenschaft oder der Progressionsstufe des Arbeitsexternats und des
 Wohnexternats mit ihrer Arbeit, Ausbildung oder Beschäftigung ein Entgelt, so
 leisten sie einen Kostenbeitrag gemäss der von der Polizei- und Militärdirektion
-jährlich festgelegten Kostgeldliste. Das FB regelt das Inkasso. *
+jährlich festgelegten Kostgeldliste. Das AJV regelt das Inkasso. *
 2
 
 Auf begründetes Gesuch der Verurteilten kann die Bewilligungsbehörde ausnahmsweise von der Leistung eines Kostenbeitrags absehen oder diesen reduzieren.
@@ -1574,8 +1571,8 @@ Die Fachleute der Vollzugseinrichtung erstellen das Budget nach SKOSRichtlinien1
 Art. 149
 Entwicklung und Zusammenarbeit
 1
-Das FB verfolgt die Entwicklung des Straf- und Massnahmenvollzugs sowie
-des Gefängnis- und Anstaltswesens in der Schweiz und im Ausland.
+Das AJV verfolgt die Entwicklung des Straf- und Massnahmenvollzugs sowie
+des Gefängnis- und Anstaltswesens in der Schweiz und im Ausland. *
 2
 
 Es fördert und unterstützt die Zusammenarbeit von Praxis und Wissenschaft
@@ -1600,7 +1597,7 @@ vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder
 staatlicher Kommissionen2) entschädigt.
 5
 
-Die Leitungen der Vollzugseinrichtungen informieren die Amtsleitung FB periodisch über die Tätigkeiten der beratenden Gremien.
+Die Leitungen der Vollzugseinrichtungen informieren die Amtsleitung AJV periodisch über die Tätigkeiten der beratenden Gremien. *
 
 1)
 
@@ -1797,8 +1794,8 @@ Titel geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 Titel geändert
@@ -1866,8 +1863,8 @@ eingefügt
 07-19
 
 geändert
-geändert
 Titel geändert
+geändert
 
 07-19
 07-19
@@ -2024,8 +2021,8 @@ geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 Titel geändert
@@ -2608,6 +2605,31 @@ Beschluss
 04.11.2015
 04.11.2015
 04.11.2015
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 341.11
 Inkrafttreten
@@ -2631,6 +2653,31 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 Art. 142 Abs. 1
@@ -2653,6 +2700,31 @@ Art. 28
 Art. 29
 Art. 30
 Art. 149a
+Art. 1 Abs. 1
+Art. 4 Abs. 1
+Art. 11a Abs. 1
+Art. 11a Abs. 2
+Art. 22 Abs. 1
+Art. 25 Abs. 1
+Art. 31 Abs. 1
+Art. 35 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. 37 Abs. 2
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 46 Abs. 2
+Art. 77 Abs. 1
+Art. 89 Abs. 1
+Art. 89 Abs. 2
+Art. 107 Abs. 1
+Art. 108 Abs. 1
+Art. 109 Abs. 1
+Art. 110 Abs. 1
+Art. 113 Abs. 2
+Art. 122 Abs. 1
+Art. 124 Abs. 2
 
 Änderung
 geändert
@@ -2675,6 +2747,31 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 09-124
@@ -2697,15 +2794,103 @@ BAG-Fundstelle
 15-92
 15-92
 15-92
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
 
 341.11
+Beschluss
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 38
+Inkrafttreten
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+
+Element
+Art. 135 Abs. 1
+Art. 138 Abs. 1
+Art. 138 Abs. 2
+Art. 142 Abs. 1
+Art. 142 Abs. 2
+Art. 143 Abs. 1
+Art. 143 Abs. 2
+Art. 147 Abs. 1
+Art. 149 Abs. 1
+Art. 149a Abs. 5
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+16-042
+
+39
+
+341.11
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 1
+Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 1 Abs. 3
@@ -2715,6 +2900,7 @@ Art. 3
 Art. 3 Abs. 1
 Art. 4
 Art. 4
+Art. 4 Abs. 1
 Art. 5
 Art. 5
 Art. 6 Abs. 1
@@ -2732,6 +2918,8 @@ Art. 11
 Art. 11 Abs. 1
 Titel 2a
 Art. 11a
+Art. 11a Abs. 1
+Art. 11a Abs. 2
 Art. 12
 Art. 12 Abs. 1
 Art. 12 Abs. 2
@@ -2741,15 +2929,12 @@ Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 15 Abs. 1
 Art. 16 Abs. 1, 2.
-Art. 16 Abs. 1, 2.,
-a
-Art. 16 Abs. 1, 2.,
-b
 
 Beschluss
 05.05.2004
 14.10.2009
 13.12.2006
+08.06.2016
 13.12.2006
 13.12.2006
 13.12.2006
@@ -2758,6 +2943,7 @@ Beschluss
 14.10.2009
 13.12.2006
 13.12.2006
+08.06.2016
 13.12.2006
 14.10.2009
 14.10.2009
@@ -2775,6 +2961,8 @@ Beschluss
 14.10.2009
 14.10.2009
 14.10.2009
+08.06.2016
+08.06.2016
 13.12.2006
 13.12.2006
 13.12.2006
@@ -2784,12 +2972,12 @@ Beschluss
 14.10.2009
 13.12.2006
 14.10.2009
-13.12.2006
 
 Inkrafttreten
 01.07.2004
 01.01.2010
 01.01.2007
+01.08.2016
 01.01.2007
 01.01.2007
 01.01.2007
@@ -2798,6 +2986,7 @@ Inkrafttreten
 01.01.2010
 01.01.2007
 01.01.2007
+01.08.2016
 01.01.2007
 01.01.2011
 01.01.2010
@@ -2815,6 +3004,8 @@ Inkrafttreten
 01.01.2011
 01.01.2010
 01.01.2010
+01.08.2016
+01.08.2016
 01.01.2007
 01.01.2007
 01.01.2007
@@ -2824,18 +3015,19 @@ Inkrafttreten
 01.01.2010
 01.01.2007
 01.01.2010
-01.01.2007
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
 Titel geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -2855,11 +3047,12 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-Titel geändert
 geändert
 geändert
 Titel geändert
 geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -2870,6 +3063,7 @@ BAG-Fundstelle
 04-31
 09-124
 07-19
+16-042
 07-19
 07-19
 07-19
@@ -2878,6 +3072,7 @@ BAG-Fundstelle
 09-124
 07-19
 07-19
+16-042
 07-19
 09-124
 09-124
@@ -2895,6 +3090,8 @@ BAG-Fundstelle
 09-124
 09-124
 09-124
+16-042
+16-042
 07-19
 07-19
 07-19
@@ -2904,18 +3101,13 @@ BAG-Fundstelle
 09-124
 07-19
 09-124
-07-19
 
-13.12.2006
-
-01.01.2007
-
-geändert
-
-07-19
-
-39
+341.11
 Element
+Art. 16 Abs. 1, 2.,
+a
+Art. 16 Abs. 1, 2.,
+b
 Art. 16 Abs. 1, 2.,
 c
 Art. 16 Abs. 1, 3.,
@@ -2943,27 +3135,23 @@ Art. 19
 Art. 19 Abs. 1
 Art. 19 Abs. 2
 Art. 19 Abs. 2
+Art. 22 Abs. 1
 Art. 23 Abs. 2, a
 Art. 23 Abs. 2, b
 Art. 23 Abs. 2, d
 Art. 23 Abs. 2, e
+Art. 25 Abs. 1
 Titel 3.5
 Art. 26
 Art. 27
 Art. 28
 Art. 29
 Art. 30
+Art. 31 Abs. 1
 Art. 32 Abs. 1
 Art. 33
-Art. 34 Abs. 1, m
-Art. 34 Abs. 1, n
-Art. 34 Abs. 1, o
-Art. 35
-Art. 36 Abs. 1
-Art. 36 Abs. 2
-Art. 37 Abs. 2
 
-341.11
+40
 Beschluss
 13.12.2006
 
@@ -2974,6 +3162,22 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
+07-19
+
+13.12.2006
+
+01.01.2007
+
+geändert
+
+07-19
+
+13.12.2006
+
+01.01.2007
+
+geändert
+
 07-19
 
 13.12.2006
@@ -3055,25 +3259,21 @@ geändert
 14.10.2009
 14.10.2009
 24.10.2012
+08.06.2016
 13.12.2006
 14.10.2009
 14.10.2009
 24.10.2012
+08.06.2016
 04.11.2015
 04.11.2015
 04.11.2015
 04.11.2015
 04.11.2015
 04.11.2015
+08.06.2016
 13.12.2006
 13.12.2006
-24.10.2012
-13.12.2006
-13.12.2006
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
 
 01.01.2007
 01.01.2007
@@ -3082,28 +3282,24 @@ geändert
 01.01.2010
 01.01.2010
 01.01.2013
+01.08.2016
 01.01.2007
 01.01.2010
 01.01.2010
 01.01.2013
+01.08.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.08.2016
 01.01.2007
 01.01.2007
-01.01.2013
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2011
-01.01.2010
 
-geändert
 Titel geändert
+geändert
 Titel geändert
 Titel geändert
 geändert
@@ -3113,6 +3309,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3121,12 +3319,6 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 
 07-19
@@ -3136,34 +3328,45 @@ geändert
 09-124
 09-124
 12-97
+16-042
 07-19
 09-124
 09-124
 12-97
+16-042
 15-92
 15-92
 15-92
 15-92
 15-92
 15-92
+16-042
 07-19
 07-19
-12-97
-07-19
-07-19
-09-124
-09-124
-09-124
-09-124
 
-341.11
+41
 Element
+Art. 34 Abs. 1, m
+Art. 34 Abs. 1, n
+Art. 34 Abs. 1, o
+Art. 35
+Art. 35 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. 37 Abs. 2
+Art. 37 Abs. 2
 Art. 38
 Art. 40 Abs. 1
+Art. 40 Abs. 1
+Art. 40 Abs. 2
 Art. 40 Abs. 2
 Art. 43 Abs. 1
 Art. 46
 Art. 46
+Art. 46 Abs. 2
 Art. 47 Abs. 2
 Art. 52 Abs. 1
 Art. 55 Abs. 3
@@ -3173,6 +3376,7 @@ Art. 72
 Art. 76
 Art. 76
 Art. 76
+Art. 77 Abs. 1
 Art. 77 Abs. 1
 Titel 9
 Titel 9.1
@@ -3187,6 +3391,198 @@ Art. 81
 Art. 82
 Art. 83
 Art. 83 Abs. 1
+
+341.11
+Beschluss
+24.10.2012
+13.12.2006
+13.12.2006
+14.10.2009
+08.06.2016
+14.10.2009
+08.06.2016
+14.10.2009
+08.06.2016
+08.06.2016
+14.10.2009
+08.06.2016
+14.10.2009
+14.10.2009
+08.06.2016
+14.10.2009
+08.06.2016
+14.10.2009
+14.10.2009
+14.10.2009
+08.06.2016
+14.10.2009
+13.12.2006
+14.10.2009
+14.10.2009
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+14.10.2009
+08.06.2016
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+13.12.2006
+13.12.2006
+14.10.2009
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+
+Inkrafttreten
+01.01.2013
+01.01.2007
+01.01.2007
+01.01.2010
+01.08.2016
+01.01.2010
+01.08.2016
+01.01.2011
+01.08.2016
+01.08.2016
+01.01.2010
+01.08.2016
+01.01.2010
+01.01.2010
+01.08.2016
+01.01.2010
+01.08.2016
+01.01.2010
+01.01.2010
+01.01.2010
+01.08.2016
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2010
+01.08.2016
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+
+BAG-Fundstelle
+12-97
+07-19
+07-19
+09-124
+16-042
+09-124
+16-042
+09-124
+16-042
+16-042
+09-124
+16-042
+09-124
+09-124
+16-042
+09-124
+16-042
+09-124
+09-124
+09-124
+16-042
+09-124
+07-19
+09-124
+09-124
+09-124
+07-19
+07-19
+07-19
+09-124
+09-124
+16-042
+07-19
+07-19
+07-19
+07-19
+09-124
+07-19
+07-19
+09-124
+09-124
+07-19
+07-19
+07-19
+09-124
+
+341.11
+Element
 Art. 83 Abs. 1, c
 Art. 83 Abs. 1, c
 Art. 84
@@ -3202,199 +3598,9 @@ Art. 86 Abs. 1
 Art. 87
 Art. 88 Abs. 1
 Art. 89 Abs. 1
+Art. 89 Abs. 1
+Art. 89 Abs. 2
 Art. 90
-
-40
-Beschluss
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-13.12.2006
-14.10.2009
-14.10.2009
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-13.12.2006
-13.12.2006
-14.10.2009
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-13.12.2006
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-13.12.2006
-14.10.2009
-14.10.2009
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-
-Inkrafttreten
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-
-Änderung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-
-BAG-Fundstelle
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-07-19
-09-124
-09-124
-09-124
-07-19
-07-19
-07-19
-09-124
-09-124
-07-19
-07-19
-07-19
-07-19
-09-124
-07-19
-07-19
-09-124
-09-124
-07-19
-07-19
-07-19
-09-124
-07-19
-09-124
-07-19
-07-19
-07-19
-09-124
-07-19
-09-124
-09-124
-09-124
-07-19
-07-19
-07-19
-07-19
-07-19
-07-19
-
-41
-Element
 Art. 91 Abs. 3
 Titel 9.3
 Art. 91a
@@ -3422,7 +3628,204 @@ Art. 101
 Art. 102
 Art. 103
 Art. 104 Abs. 1
+
+42
+Beschluss
+13.12.2006
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+13.12.2006
+14.10.2009
+14.10.2009
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+08.06.2016
+08.06.2016
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+13.12.2006
+14.10.2009
+13.12.2006
+14.10.2009
+13.12.2006
+14.10.2009
+13.12.2006
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+
+Inkrafttreten
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.08.2016
+01.08.2016
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2011
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+
+Änderung
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+BAG-Fundstelle
+07-19
+09-124
+07-19
+07-19
+07-19
+09-124
+07-19
+09-124
+09-124
+09-124
+07-19
+07-19
+07-19
+07-19
+07-19
+16-042
+16-042
+07-19
+07-19
+07-19
+07-19
+09-124
+07-19
+09-124
+07-19
+09-124
+07-19
+09-124
+07-19
+09-124
+07-19
+07-19
+07-19
+09-124
+07-19
+07-19
+07-19
+07-19
+07-19
+07-19
+07-19
+07-19
+07-19
+07-19
+09-124
+
+43
+Element
+Art. 107 Abs. 1
+Art. 108 Abs. 1
+Art. 109 Abs. 1
+Art. 110 Abs. 1
 Art. 113 Abs. 1
+Art. 113 Abs. 2
 Art. 114 Abs. 1
 Titel 12
 Art. 115
@@ -3435,209 +3838,26 @@ Art. 120
 Art. 121
 Titel 12a
 Art. 122
+Art. 122 Abs. 1
+Art. 124 Abs. 2
 Art. 128 Abs. 2
 Art. 128 Abs. 3
 Art. 130
 Titel 13.2a
 Art. 131
-
-341.11
-Beschluss
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-13.12.2006
-14.10.2009
-13.12.2006
-14.10.2009
-13.12.2006
-14.10.2009
-13.12.2006
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
-24.10.2012
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-13.12.2006
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-
-Inkrafttreten
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2011
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2013
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-
-Änderung
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-eingefügt
-Titel geändert
-
-BAG-Fundstelle
-07-19
-07-19
-07-19
-09-124
-07-19
-09-124
-07-19
-09-124
-07-19
-09-124
-07-19
-09-124
-07-19
-07-19
-07-19
-09-124
-07-19
-07-19
-07-19
-07-19
-07-19
-07-19
-07-19
-07-19
-07-19
-07-19
-09-124
-12-97
-09-124
-09-124
-09-124
-09-124
-07-19
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-09-124
-
-341.11
-Element
+Art. 135 Abs. 1
 Art. 138 Abs. 1
+Art. 138 Abs. 1
+Art. 138 Abs. 2
 Art. 139 Abs. 1, a
 Art. 139 Abs. 1, b
 Art. 139 Abs. 1, c
 Art. 142 Abs. 1
+Art. 142 Abs. 1
+Art. 142 Abs. 2
 Art. 143 Abs. 1
+Art. 143 Abs. 1
+Art. 143 Abs. 2
 Art. 145
 Art. 145 Abs. 1
 Art. 145 Abs. 2
@@ -3645,44 +3865,94 @@ Art. 145 Abs. 3
 Art. 146
 Art. 147
 Art. 147 Abs. 1
-Art. 147 Abs. 1
-Art. 148
-Art. 148 Abs. 1
-Art. 149a
-Titel T1
-Titel T1
-Titel T1
 
-42
+341.11
 Beschluss
-13.12.2006
-13.12.2006
-13.12.2006
-13.12.2006
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+24.10.2012
+08.06.2016
+14.10.2009
+14.10.2009
+14.10.2009
 14.10.2009
 13.12.2006
 14.10.2009
 14.10.2009
 14.10.2009
 14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+08.06.2016
+08.06.2016
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+08.06.2016
+13.12.2006
+08.06.2016
+08.06.2016
 13.12.2006
 13.12.2006
 13.12.2006
 14.10.2009
+08.06.2016
+08.06.2016
 13.12.2006
-13.12.2006
-04.11.2015
-13.12.2006
-13.12.2006
+08.06.2016
+08.06.2016
 14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
 
 Inkrafttreten
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.01.2013
+01.08.2016
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
 01.01.2007
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.08.2016
+01.08.2016
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.08.2016
+01.01.2007
+01.08.2016
+01.08.2016
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2010
+01.08.2016
+01.08.2016
 01.01.2007
+01.08.2016
+01.08.2016
 01.01.2010
 01.01.2010
 01.01.2010
@@ -3690,13 +3960,6 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2016
-01.01.2007
-31.12.2011
-01.01.2010
 
 Änderung
 geändert
@@ -3705,39 +3968,151 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+
+BAG-Fundstelle
+16-042
+16-042
+16-042
+16-042
+12-97
+16-042
+09-124
+09-124
+09-124
+09-124
+07-19
+09-124
+09-124
+09-124
+09-124
+09-124
+09-124
+09-124
+16-042
+16-042
+09-124
+09-124
+09-124
+09-124
+09-124
+16-042
+07-19
+16-042
+16-042
+07-19
+07-19
+07-19
+09-124
+16-042
+16-042
+07-19
+16-042
+16-042
+09-124
+09-124
+09-124
+09-124
+07-19
+07-19
+07-19
+
+341.11
+Element
+Art. 147 Abs. 1
+Art. 147 Abs. 1
+Art. 148
+Art. 148 Abs. 1
+Art. 149 Abs. 1
+Art. 149a
+Art. 149a Abs. 5
+Titel T1
+Titel T1
+Titel T1
+
+44
+Beschluss
+14.10.2009
+08.06.2016
+13.12.2006
+13.12.2006
+08.06.2016
+04.11.2015
+08.06.2016
+13.12.2006
+13.12.2006
+14.10.2009
+
+Inkrafttreten
+01.01.2010
+01.08.2016
+01.01.2007
+01.01.2007
+01.08.2016
+01.01.2016
+01.08.2016
+01.01.2007
+31.12.2011
+01.01.2010
+
+Änderung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 aufgehoben
 geändert
 
 BAG-Fundstelle
-07-19
-07-19
-07-19
-07-19
 09-124
-07-19
-09-124
-09-124
-09-124
-09-124
+16-042
 07-19
 07-19
-07-19
-09-124
-07-19
-07-19
+16-042
 15-92
+16-042
 07-19
 07-19
 09-124
