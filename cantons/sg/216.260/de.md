@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.260"
 title: "Reglement über den Diplom-Studiengang für Lehrpersonen für allgemeinbildenden Unterricht an Berufsfachschulen"
 lang: "de"
-version: "2013-08-12"
-source: "https://www.lexfind.ch/tolv/84768/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/84770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17185"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Reglement
 über den Diplom-Studiengang für Lehrpersonen für
 allgemeinbildenden Unterricht an Berufsfachschulen
-vom 19. September 2013 (Stand 12. August 2013)
+vom 19. September 2013 (Stand 1. August 2016)
 
 Der Rat der Pädagogischen Hochschule St.Gallen
 erlässt:
@@ -157,28 +157,26 @@ Die Anmeldung für den Diplom-Studiengang ist an die Pädagogische Hochschule
 St.Gallen (PHSG) zu richten.
 1
 
-Die Anmeldung erfolgt mit dem ordentlichen Anmeldeformular und folgenden
-Unterlagen:
+Mit der Anmeldung sind folgende Unterlagen einzureichen:*
 a) tabellarischer Lebenslauf;
 b) Kopien aller Abschlüsse (Zeugnisse, Diplome, Zertifkate);
-c) durch die Schulleitung der Berufsfachschule ausgefülltes Mentoratsformular;
+c)* …
 d) Nachweis der Erfüllung der in Art. 7 Abs. 1 Bst. a bis d defnierten Zulassungsbedingungen.
 2
 
+Art. 9
+1
+
 5
 
+Aufnahmeverfahren
+
+Die Prorektorin oder der Prorektor legt das Aufnahmeverfahren fest.
 SR 412.101.
 
 3
 
 216.260
-Art. 9
-1
-
-Aufnahmeverfahren
-
-Die Prorektorin oder der Prorektor legt das Aufnahmeverfahren fest.
-
 Die Prorektorin oder der Prorektor entscheidet über die endgültige Zulassung der
 Bewerberinnen und Bewerber zum Diplom-Studiengang. Sie oder er kann die Teilnahme am Diplom-Studiengang von der Erfüllung zusätzlicher Auflagen abhängig
 machen.
@@ -240,7 +238,7 @@ Art. 13
 Inhalt
 
 Der Diplom-Studiengang setzt die Rahmenlehrpläne des Staatssekretariats für
-Bildung, Forschung und Innovation (SBFI)6 auf Hochschulstufe um.
+Bildung, Forschung und Innovation (SBFI)6 auf Hochschulstufe um.*
 1
 
 Er setzt sich zusammen aus:
@@ -283,7 +281,7 @@ Lehrdiplom.
 
 6
 
-Rahmenlehrpläne für Berufsbildungsverantwortliche des SBFI vom 1. Februar 2011 (RLP).
+Rahmenlehrpläne für Berufsbildungsverantwortliche des SBFI vom 1. Januar 2015 (RLP).
 
 5
 
@@ -329,7 +327,7 @@ Art. 19
 
 Leistungsbeurteilung
 
-Die Leistungsbeurteilung erfolgt mit den Prädikaten «bestanden» oder «nicht bestanden» beziehungsweise «angenommen» oder «nicht angenommen».
+Die Leistungsbeurteilung erfolgt mit den Prädikaten «bestanden» oder «nicht bestanden».*
 1
 
 Art. 20
@@ -337,9 +335,8 @@ Art. 20
 Unredlichkeit
 
 Wird unerlaubte Hilfe in Anspruch genommen oder macht sich eine Person einer
-anderen Unredlichkeit schuldig, wird der Kompetenznachweis, die Diplomprüfung
-oder die Diplomlektion als «nicht bestanden» oder die Diplomarbeit mit «nicht
-angenommen» bewertet.
+anderen Unredlichkeit schuldig, wird der Kompetenznachweis, die Diplomarbeit,
+die Diplomprüfung oder die Diplomlektion als «nicht bestanden» bewertet.*
 1
 
 Bei Unredlichkeit können Personen von Kompetenznachweisen, der Diplomarbeit, der Diplomprüfung oder der Diplomlektion ausgeschlossen werden.
@@ -349,12 +346,25 @@ Art. 21
 
 Plagiierte Arbeiten
 
-Plagiierte Arbeiten werden ohne Möglichkeit zur Nachbesserung als «nicht angenommen» bewertet.
+Plagiierte Arbeiten werden ohne Möglichkeit zur Nachbesserung als «nicht bestanden» bewertet.*
 1
 
 6
 
 216.260
+Art. 21a*
+
+Verdacht auf Ghostwriting
+
+Besteht der Verdacht, dass die oder der Studierende sich beim Verfassen eines
+Kompetenznachweises oder der Diplomarbeit eines Ghostwriters bedient hat,
+kann die Studiengangsleitung die Studierende oder den Studierenden ohne Möglichkeit zur Vorbereitung zur mündlichen Verteidigung des Kompetenznachweises
+oder der Diplomarbeit auffordern.
+1
+
+Bestätigt sich der Verdacht, kann die Prorektorin oder der Prorektor die Studierende oder den Studierenden von der Ausbildung ausschliessen.
+2
+
 Art. 22
 
 Nachprüfung
@@ -372,8 +382,8 @@ Art. 23
 
 Unentschuldigtes Fernbleiben und Nichteinhalten von Terminen
 
-Unentschuldigtes Fernbleiben sowie nicht fristgerechtes Einreichen haben die
-Prädikate «nicht bestanden» beziehungsweise «nicht angenommen» zur Folge.
+Unentschuldigtes Fernbleiben sowie nicht fristgerechtes Einreichen haben das
+Prädikat «nicht bestanden» zur Folge.*
 1
 
 Art. 24
@@ -401,6 +411,10 @@ Wiederholung
 
 Ein Kompetenznachweis kann einmal wiederholt werden.
 
+7
+
+216.260
+
 3. Diplomarbeit
 Art. 27
 
@@ -420,13 +434,10 @@ Art. 28
 
 Bestehen und Überarbeitung
 
-Die Diplomarbeit wird mit «angenommen» oder «nicht angenommen» bewertet.
+Die Diplomarbeit wird mit «bestanden» oder «nicht bestanden» bewertet.*
 
-7
-
-216.260
-Eine nicht angenommene Diplomarbeit wird einmal zur Nachbesserung zurückgewiesen. Sie kann innerhalb eines Jahres überarbeitet oder zu einem neuen
-Thema nochmals verfasst werden.
+Eine nicht bestandene Diplomarbeit wird einmal zur Nachbesserung zurückgewiesen. Sie kann nach Vorgabe der Expertin oder des Experten innerhalb eines
+Jahres überarbeitet oder zu einem neuen Thema nochmals verfasst werden.*
 2
 
 4. Diplomprüfung
@@ -436,7 +447,7 @@ Art. 29
 
 Zulassung
 
-Zur Diplomprüfung wird zugelassen, wer eine angenommene Diplomarbeit vorweisen kann.
+Zur Diplomprüfung wird zugelassen, wer eine bestandene Diplomarbeit vorweisen kann.*
 1
 
 Art. 30
@@ -473,6 +484,9 @@ ein anschliessendes Prüfungsgespräch von 30 Minuten über die Vorbereitung und
 die Durchführung der Lektion.
 1
 
+8
+
+216.260
 Die Diplomlektion wird von zwei von der Studiengangsleitung bestimmten Expertinnen oder Experten beurteilt.
 2
 
@@ -487,10 +501,6 @@ Die Diplomlektion wird mit «bestanden» oder «nicht bestanden» bewertet.
 2
 
 Die Diplomlektion kann innerhalb eines Jahres einmal wiederholt werden.
-
-8
-
-216.260
 
 VI. Schlussbestimmungen
 Art. 34
@@ -510,29 +520,143 @@ besuchen, der im Studienjahr 2013/2014 oder später begonnen hat.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 8, Abs. 2
+Art. 8, Abs. 2, c)
+Art. 13, Abs. 1
+Art. 19, Abs. 1
+Art. 20, Abs. 1
+Art. 21, Abs. 1
+Art. 21a
+Art. 23, Abs. 1
+Art. 28, Abs. 1
+Art. 28, Abs. 2
+Art. 29, Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2013-013
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 19.09.2013
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+
+Vollzugsbeginn
 12.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2013-013
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
+2017-014
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 19.09.2013
-12.08.2013
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 10
 
+Vollzugsbeginn
+12.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2013-013
+Art. 8, Abs. 2
+Art. 8, Abs. 2, c)
+Art. 13, Abs. 1
+Art. 19, Abs. 1
+Art. 20, Abs. 1
+Art. 21, Abs. 1
+Art. 21a
+Art. 23, Abs. 1
+Art. 28, Abs. 1
+Art. 28, Abs. 2
+Art. 29, Abs. 1
