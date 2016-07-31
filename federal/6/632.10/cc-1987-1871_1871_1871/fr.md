@@ -5,17 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Loi du 9 octobre 1986 sur le tarif des douanes (LTaD)"
 short: "LTaD"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20160701-fr-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20160801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Loi sur le tarif des douanes
+Loi
+sur le tarif des douanes
 
 632.10
 
 (LTaD)
-du 9 octobre 1986 (Etat le 1er juillet 2016)
+du 9 octobre 1986 (Etat le 1er août 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 101 et 133 de la Constitution1,2
@@ -30,27 +31,48 @@ Art. 1
 
 Etendue de l’assujettissement aux droits
 
-1 Toutes les marchandises importées ou exportées à travers la ligne suisse des doua-
+1 Toutes les marchandises introduites dans le territoire douanier ou sorties de celui-ci
 
-nes doivent être dédouanées conformément au tarif général figurant dans les annexes 1 et 2.4
+doivent être taxées conformément au tarif général figurant dans les annexes 1 et 2.4
 2 Sont réservées les exceptions prévues par des traités, par des dispositions spéciales
 
 de lois ou par des ordonnances du Conseil fédéral édictées en vertu de la présente
 loi.
-Art. 2
+Art. 25
 
 Calcul des droits
 
-1 Les marchandises pour le dédouanement desquelles il n’est pas prévu d’autre unité
+1 Les marchandises pour la taxation desquelles il n’est pas prévu d’autre unité de
 
-de perception sont frappées de droits selon le poids brut.
-2 Le Conseil fédéral édicte des prescriptions en vue d’assurer le dédouanement selon
+perception sont taxées selon le poids brut.
+2 Le Conseil fédéral édicte des prescriptions en vue d’assurer la taxation selon le
 
-le poids brut et d’empêcher les abus et les effets inéquitables que ce mode de
-dédouanement pourrait entraîner.
-3 Lorsque le taux est fixé par 100 kg, le poids déterminant pour le dédouanement est
+poids brut et d’empêcher les abus et les effets inéquitables que ce mode de taxation
+pourrait entraîner.
+3 Lorsque le taux est fixé par 100 kg, le poids déterminant pour la taxation est arron-
 
-arrondi dans chaque cas aux 100 g supérieurs.
+di dans chaque cas aux 100 g supérieurs.
+
+RO 1987 1871
+1
+RS 101
+2
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er août 2016 (RO 2016 2429; FF 2015 2657).
+3
+FF 1985 III 341
+4
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er août 2016 (RO 2016 2429; FF 2015 2657).
+5
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er août 2016 (RO 2016 2429; FF 2015 2657).
+
+1
+
+632.10
+
+Tarifs douaniers
 
 Section 2
 
@@ -61,24 +83,6 @@ Art. 3
 Tarif général
 
 Le Conseil fédéral peut augmenter de lui-même des taux isolés du tarif général lorsque cela est indispensable pour atteindre les buts visés par cette augmentation.
-RO 1987 1871
-1
-RS 101
-2
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2016 1401; FF 2015 5195 5673).
-3
-FF 1985 III 341
-4
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995
-(RO 1995 1826; FF 1994 IV 995).
-
-1
-
-632.10
-
-Tarifs douaniers
-
 Art. 4
 
 Tarif d’usage
@@ -87,7 +91,7 @@ Tarif d’usage
 
 quer provisoirement les accords portant sur des droits de douane et mettre provisoirement en vigueur les taux du tarif qui en résultent. Il peut également mettre provisoirement en vigueur les taux du tarif qui résultent d’accords que le Conseil fédéral
 peut appliquer provisoirement selon l’art. 2 de la loi fédérale du 25 juin 1982 sur les
-mesures économiques extérieures5.
+mesures économiques extérieures6.
 2 Le Conseil fédéral est autorisé à abaisser dans la mesure correspondante les taux
 
 qui se révèlent excessifs par rapport aux taux réduits prévus par des traités tarifaires.
@@ -103,7 +107,7 @@ b.
 
 ordonner de renoncer temporairement à la perception, totalement ou partiellement, des droits grevant des marchandises déterminées;
 
-c.6 fixer des contingents tarifaires.7
+c.7 fixer des contingents tarifaires.8
 Art. 5
 
 Tarif d’exportation
@@ -123,10 +127,9 @@ plus.
 4 Le Conseil fédéral peut subordonner à certaines conditions ou charges l’expor-
 
 tation en franchise des marchandises qui figurent dans le tarif d’exportation
-
-5
 6
 7
+8
 
 2
 
@@ -160,24 +163,22 @@ majeurs de l’économie suisse sont compromis, le Conseil fédéral peut, aussi
 frapper de droits les marchandises qui en sont exemptes ou prendre toute autre
 mesure qui lui paraît opportune.
 
-Section 48 9 Statistique du commerce extérieur
-Art. 810
+Section 49 10 Statistique du commerce extérieur
+Art. 811
 L’importation, l’exportation et le transit des marchandises à travers la ligne suisse
 des douanes font l’objet d’une statistique (statistique du commerce extérieur).
 
-Section 511
+Section 512
 Modifications du tarif général des douanes décidées
-par le Conseil fédéral sur la base de conventions internationales12
-Art. 913
+par le Conseil fédéral sur la base de conventions internationales13
+Art. 914
 
-Modifications dans le contexte du Système harmonisé14
+Modifications dans le contexte du Système harmonisé15
 
 1 Le Conseil fédéral est autorisé à accepter les amendements recommandés par le
 
 Conseil de coopération douanière en vertu de l’art. 16 de la Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification
-des marchandises15 et à adapter le tarif général en conséquence.
-
-8
+des marchandises16 et à adapter le tarif général en conséquence.
 9
 10
 11
@@ -185,6 +186,7 @@ des marchandises15 et à adapter le tarif général en conséquence.
 13
 14
 15
+16
 
 Anciennement section 5.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995
@@ -208,13 +210,13 @@ Tarifs douaniers
 
 désigner des lignes tarifaires du tarif général comme lignes statistiques dans le tarif
 d’usage, dans la mesure où cela n’entraîne aucune modification de la charge douanière.
-Art. 9a16
+Art. 9a17
 
 Modifications convenues dans le cadre de l’OMC
 
-Le Conseil fédéral est habilité à modifier temporairement le tarif général des douanes lorsqu’une modification de la liste LIX-Suisse-Liechtenstein17 s’applique provisoirement.
+Le Conseil fédéral est habilité à modifier temporairement le tarif général des douanes lorsqu’une modification de la liste LIX-Suisse-Liechtenstein18 s’applique provisoirement.
 
-Section 618
+Section 619
 Application d’accords internationaux dans le secteur agricole
 Art. 10
 
@@ -233,17 +235,17 @@ peut déléguer la compétence visée à l’al. 1 au Département fédéral de 
 la formation et de la recherche (DEFR) ou à l’Office fédéral de l’agriculture. Il ne
 peut déléguer cette compétence à l’Office fédéral de l’agriculture qu’à la condition
 de lui accorder une marge de manœuvre limitée pour l’établissement des droits de
-douane.19
+douane.20
 4 Sous réserve de l’art. 13, al. 1, let. c et d, de la présente loi, les art. 20 à 22 de la loi
 
-du 29 avril 1998 sur l’agriculture20 règlent les principes et compétences suivants:
+du 29 avril 1998 sur l’agriculture21 règlent les principes et compétences suivants:
 
-16
 17
-
 18
+
 19
 20
+21
 
 4
 
@@ -259,7 +261,7 @@ l’annexe 2;
 c.
 
 fixation, modification et répartition des contingents tarifaires de produits
-agricoles prévus à l’art. 4, al. 3, let. c.21
+agricoles prévus à l’art. 4, al. 3, let. c.22
 Introduit par le ch. I de la LF du 30 avr. 1997, en vigueur depuis le 1er oct. 1997
 (RO 1997 2236; FF 1997 II 1).
 La liste LIX-Suisse-Liechtenstein n’est publiée ni au RO ni au RS. Commande:
@@ -283,47 +285,47 @@ Clauses de sauvegarde
 
 naux relatifs au secteur agricole, le Conseil fédéral peut majorer temporairement les
 taux du tarif général pour des produits agricoles.
-2 Dans les cas urgents, le DEF22R décide.
+2 Dans les cas urgents, le DEF23R décide.
 3 Le DEFR peut instituer une commission consultative pour l’application des clauses
 
 de sauvegarde en matière de prix et de quantités.
 
-Section 723
+Section 724
 Rapport, approbation et modification du tarif des douanes
-Art. 1224
+Art. 1225
 
 Modification du tarif général
 
 1 Lorsque, en vertu de l’art. 3, le Conseil fédéral augmente des taux isolés du tarif
 
-général, il propose simultanément une modification de la loi.25
+général, il propose simultanément une modification de la loi.26
 2 Les ordonnances portant augmentation du taux du tarif général sont valables jus-
 
 qu’à l’entrée en vigueur de la modification de la loi qui les remplace ou jusqu’à la
 date du rejet de cette modification par l’Assemblée fédérale ou par le peuple.
-Art. 1326 27
+Art. 1327 28
 
 Application temporaire d’accords et d’autres mesures
 
-1 Le Conseil fédéral présente à l’Assemblée fédérale un rapport annuel lorsque:28
+1 Le Conseil fédéral présente à l’Assemblée fédérale un rapport annuel lorsque:29
 
 a.
 
 il applique temporairement des accords (art. 4, al. 1);
 
-b.29 des mesures sont prises en vertu des art. 4 à 7 et 9a ou en vertu de la section 6;
+b.30 des mesures sont prises en vertu des art. 4 à 7 et 9a ou en vertu de la section 6;
 
-21
 22
-
 23
+
 24
 25
 26
 27
 28
-
 29
+
+30
 
 c.
 
@@ -363,7 +365,7 @@ Tarifs douaniers
 qu’elles ne sont pas déjà abrogées, doivent rester en vigueur, être complétées ou
 modifiées.
 
-Section 830
+Section 831
 
 Dispositions finales
 
@@ -388,7 +390,7 @@ Modification et abrogation du droit en vigueur
 1 Le Conseil fédéral adapte au tarif général annexé à la présente loi les dispositions
 
 de la législation fédérale citant des positions tarifaires et met en vigueur ces modifications en même temps que la présente loi.
-2 La loi du 19 juin 195931 sur le tarif est abrogée.
+2 La loi du 19 juin 195932 sur le tarif est abrogée.
 
 Art. 17
 
@@ -397,17 +399,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 198832
+Date de l’entrée en vigueur: 1er janvier 198833
 
-Disposition finale33
+Disposition finale34
 Le Conseil fédéral est autorisé à procéder aux adaptations du Tarif général liées à la
 suppression de la dénaturation de blé panifiable consécutive à l’abrogation de la loi
 sur le blé.
 
-30
 31
 32
 33
+34
 
 6
 
@@ -423,19 +425,20 @@ Tarif des douanes. L
 
 Annexes 1 et 2
 
-Tarif des douanes suisses34
+Tarif des douanes suisses35
 
-34
+35
 
 Conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles
-(RS 170.512), le texte du tarif général n’est pas publié au RO. Les mod. peuvent être consultés auprès de la Direction générale des douanes, 3003 Berne et elles sont reprises dans
-le tarif général qui est publié sur Internet à l’adresse www.ezv.admin.ch. Elles sont également insérées dans le tarif des douanes, publié en vertu de l’art. 15, al. 2, de la loi du
-9 oct. 1986 sur le tarif des douanes et qui peut être consulté sur Internet à l’adresse
-www.tares.ch. (RO 1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1,
-1991 1599 art. 1, 1992 1232 art. 1, 1993 955 annexe 2004 art. 1, 1994 1430 art. 1 1634
-ch. I 9 2785 art. 1, 1995 1829 art. 1 4932 art. 1 et 2 5366 art. 1, 1996 3045 annexe ch. 1
-3310 art. 1 3371 annexe 2 ch. 3, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592
-art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 al. 2,
+(RS 170.512), le tarif général n’est pas publié au RO. Les mod. peuvent être consultées
+auprès de la Direction générale des douanes, 3003 Berne et elles sont reprises dans le tarif
+général qui est publié sur Internet à l’adresse www.ezv.admin.ch. Elles sont également insérées dans le tarif des douanes, publié en vertu de l’art. 15, al. 2, de la L du 9 oct. 1986
+sur le tarif des douanes et qui peut être consulté sur Internet à l’adresse www.tares.ch.
+(RO 1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599
+art. 1, 1992 1232 art. 1, 1993 955 annexe 2004 art. 1, 1994 1430 art. 1 1634 ch. I 9 2785
+art. 1, 1995 1829 art. 1 4932 art. 1 et 2 5366 art. 1, 1996 3045 annexe ch. 1 3310 art. 1
+3371 annexe 2 ch. 3, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1,
+1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 al. 2,
 2002 3643, 2003 529 art. 1, 2005 503 art. 1 et 2 5447 art. 1, 2006 867 2995 art. 1 à 3,
 2007 2271 art. 1 2885 art. 1 2887 art. 1, 2010 5057 ch. I al. 1, 2011 3331 art. 1 et 2, 5249
 ch. I al. 1 et 5923 art. 1, 2016 1401 ch. II).
