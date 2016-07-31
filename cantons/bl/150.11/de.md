@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/11990/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/11997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Personalgesetz * (Personalverordnung)
-Vom 19. Dezember 2000 (Stand 1. Januar 2015)
-
+Vom 19. Dezember 2000 (Stand 1. August 2016)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 5, § 6 Buchstaben b, c und e, § 13 Absatz 2, § 16 Absatz 2,
 § 19 Absatz 4, § 41 Absatz 4 und § 42 Absatz 3 des Gesetzes vom 25. September 19971) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter
@@ -28,7 +27,7 @@ beschliesst:
 § 1
 Geltungsbereich
 1
-Wo nichts Abweichendes erwähnt ist, gelten die nachfolgenden Bestimmungen für
+Wo nichts Abweichendes erwähnt ist, gelten die nachfolgenden Bestimmungen für:
 a.
 alle Mitarbeiterinnen und Mitarbeiter des Kantons;
 b. * alle Lehrpersonen der öffentlichen Schulen des Kantons und der Gemeinden.
@@ -38,16 +37,16 @@ Lohnzahlung bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls die Bestimmun
 § 2*
 Anstellungsbehörden
 1
-Der Regierungsrat ist die Anstellungsbehörde
+Der Regierungsrat ist die Anstellungsbehörde:
 a.
 der Bereichsleitungen, der Dienststellenleitungen und der Leitungen der
-Anstalten und Vereinigungen des Kantons Basel-Landschaft gemäss Dekret vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz,
+Anstalten und Vereinigungen des Kantons Basel-Landschaft gemäss Dekret vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz;
 b.
-der 2. Landschreiberin oder des 2. Landschreibers,
+der 2. Landschreiberin oder des 2. Landschreibers;
 c.
 der Staatsarchivarin oder des Staatsarchivars.
-1) SGS 150, GS 32.1008
-2) SGS 140.1, GS 28.448
+1) GS 32.1008, SGS 150
+2) GS 28.448, SGS 140.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -57,8 +56,6 @@ GS 33.1471
 
 150.11
 
-2
-
 Die Anstellungsbehörde juristischer Volontärinnen und Volontäre ist bei den
 Gerichten die Geschäftsleitung, bei der Staatsanwaltschaft die Staatsanwaltschaft, bei den besonderen Behörden deren Vorsteherin bzw. Vorsteher, bei
 den übrigen kantonalen Stellen die Sicherheitsdirektion.
@@ -67,10 +64,12 @@ Die Anstellungsbehörde der Mitarbeitenden an integrativen Arbeitsplätzen ist
 das Personalamt.
 4
 Die Anstellungsbehörde aller übrigen Mitarbeitenden sind die Direktionen und
-die besonderen Behörden gemäss ihren Weisungen soweit nicht in anderen
+die besonderen Behörden gemäss ihren Weisungen, soweit nicht in anderen
 Erlassen eine andere Stelle hierzu bestimmt ist.
 5
 Für die nebenamtlichen Richterinnen und Richter sowie die Präsidien übernimmt die Geschäftsleitung des Kantonsgerichts die administrativen Funktionen, welche das Personalrecht den Anstellungsbehörden überträgt.
+2
+
 § 3*
 Ausschreibung
 1
@@ -99,7 +98,7 @@ Befristeter Vertrag
 Befristete Arbeitsverträge sind abzuschliessen insbesondere für folgende
 Arbeitsverhältnisse:
 a.
-für Anstellungen, die auf Grund ihrer Aufgabenstellung befristet sind;
+für Anstellungen, die aufgrund ihrer Aufgabenstellung befristet sind;
 b.
 für den befristeten Einsatz in einer Stellvertretungsfunktion;
 c.
@@ -112,7 +111,6 @@ GS 33.1471
 150.11
 
 3
-2
 
 Die Gesamtdauer aller befristeten Verträge beträgt in der Regel nicht mehr
 als 48 Monate. *
@@ -124,8 +122,10 @@ Soll das befristete Arbeitsverhältnis nach dessen Ablauf weitergeführt werden,
 5
 Befristete Arbeitsverträge können von der Anstellungsbehörde für die gleiche
 Funktion und mit der- oder demselben Mitarbeitenden in der Regel nicht mehr
-als dreimal hintereinander abgeschlossen werden.
-§ 6 bis *
+als 3-mal hintereinander abgeschlossen werden.
+2
+
+§ 6bis *
 
 …
 
@@ -166,9 +166,9 @@ GS 33.1471
 
 150.11
 
+Wird zur Beurteilung einer Bedrohungs- oder Gefahrensituation eine Fachperson beigezogen, welche nicht der kantonalen Personalgesetzgebung untersteht, so ist die Schweigepflicht gegenüber Dritten sicherzustellen.
 2
 
-Wird zur Beurteilung einer Bedrohungs- oder Gefahrensituation eine Fachperson beigezogen, welche nicht der kantonalen Personalgesetzgebung untersteht, so ist die Schweigepflicht gegenüber Dritten sicherzustellen.
 1.2 Mitarbeitendengespräch *
 § 9*
 Allgemeines
@@ -180,11 +180,11 @@ Die Anstellungsbehörde führt eine Kontrolle über die Durchführung der Mitarb
 3
 Mit den Lehrpersonen werden Mitarbeitendengespräche gemäss den Richtlinien der Bildungs-, Kultur- und Sportdirektion durchgeführt.
 4
-Die Gesprächsunterlagen sind den Personalakten beizufügen und das Bewertungsergebnis ist zu Auswertungszwecken zu erfassen.
+Die Gesprächsunterlagen sind den Personalakten beizufügen, und das Bewertungsergebnis ist zu Auswertungszwecken zu erfassen.
 § 10 *
 Durchführung
 1
-Die Vorgesetzten führen mit den Mitarbeitenden Gespräche und zwar
+Die Vorgesetzten führen mit den Mitarbeitenden Gespräche und zwar:
 a.
 bei unbefristeten und auf mehr als 12 Monate befristeten Arbeitsverträgen
 spätestens 10 Tage vor Ablauf der Probezeit;
@@ -264,9 +264,9 @@ Das Personalamt ist vor der fristlosen Kündigung anzuhören.
 
 GS 33.1471
 
-6
-
 150.11
+
+6
 
 § 18 *
 Beendigung im gegenseitigen Einvernehmen
@@ -285,12 +285,12 @@ Das Personalamt ist von der Einleitung der Invalidisierung zu unterrichten.
 § 20
 Befristeter Arbeitsvertrag
 1
-Das Arbeitsverhältnis endet
+Das Arbeitsverhältnis endet:
 a.
 mit dem Ablauf der Frist;
 b.
-durch Kündigung; die Bestimmungen für den unbefristeten Vertrag gelten
-sinngemäss.
+durch Kündigung;
+die Bestimmungen für den unbefristeten Vertrag gelten sinngemäss.
 1.5 Lohnwesen
 § 21 *
 Lohnkosten
@@ -300,7 +300,7 @@ verantwortlich.
 § 22 *
 Einreihungskompetenz
 1
-Die Anstellungsbehörde, bei Lehrpersonen die Bildungs-, Kultur- und Sportdirektion reiht die Mitarbeitenden in eine Lohnklasse ein und berechnet die Erfahrungsstufe.
+Die Anstellungsbehörde, bei Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, reiht die Mitarbeitenden in eine Lohnklasse ein und berechnet die Erfahrungsstufe.
 2
 Grundlagen hierfür sind der Einreihungsplan, die Modellumschreibungen und
 der Stelleninhalt. Die Richtlinien des Personalamtes für die Berechnung des
@@ -317,8 +317,7 @@ aller
 tiefer
 eingereihten Modellumschreibungen niveaumässig überschreiten und mit den Anforderungen der entsprechenden Modellumschreibungen übereinstimmen. *
 5
-Für die Ermittlung der Anforderungen aus dem Stelleninhalt wird auf die
-tatsächlich wahrgenommenen Aufgaben abgestellt, die zum langfristigen Stellenauftrag zählen und einen massgeblichen Anteil an der Gesamtaufgabe ausmachen. *
+Für die Ermittlung der Anforderungen aus dem Stelleninhalt wird auf die tatsächlich wahrgenommenen Aufgaben abgestellt, die zum langfristigen Stellenauftrag zählen und einen massgeblichen Anteil an der Gesamtaufgabe ausmachen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -346,7 +345,7 @@ Das Personalamt ist im Auftrag der Anstellungsbehörde, für Lehrpersonen im
 Auftrag der Bildungs-, Kultur- und Sportdirektion, zur Feststellung der Anspruchsberechtigung für Erziehungszulagen zuständig.
 § 25a * Aufteilung der Erziehungszulagen
 1
-Haben nach § 29 Absatz 7 des Dekrets vom 8. Juni 2000 1) zum Personalgesetz beide Elternteile Anspruch auf eine Erziehungszulage, wird ihnen diese
+Haben nach § 29 Absatz 7 des Dekrets vom 8. Juni 20001) zum Personalgesetz beide Elternteile Anspruch auf eine Erziehungszulage, wird ihnen diese
 anhand ihres Pensums und Lohnansatzes ausbezahlt. *
 2
 Ergeben die Arbeitspensen der beiden Elternteile mehr als 100%, besteht ein
@@ -354,12 +353,13 @@ Anspruch auf eine Erziehungszulage wie folgt:
 a.
 Dem Elternteil mit dem höheren, vertraglichen Arbeitspensum wird die Erziehungszulage anhand seines Pensums und Lohnansatzes ausbezahlt;
 b.
-die allfällige Differenz zu einem 100%-Pensum wird dem zweiten Elternteil anhand dessen Pensums und Lohnansatzes ausbezahlt.
+die allfällige Differenz zu einem 100%-Pensum wird dem 2. Elternteil anhand dessen Pensums und Lohnansatzes ausbezahlt.
 § 26
 Einreihung in eine andere Lohnklasse
 1
-Für eine Änderung der Lohnklasse in Folge einer Änderung der Funktion ist
-die Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion zuständig. *
+Für eine Änderung der Lohnklasse infolge einer Änderung der Funktion ist die
+Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion
+zuständig. *
 2
 Eine Änderung der Lohnklasse innerhalb der Probezeit ist nicht zulässig.
 § 27 *
@@ -369,7 +369,7 @@ Hat die Mitarbeiterin oder der Mitarbeiter den Stellenauftrag oder die Stellenan
 2
 Für Mitarbeitende, welche eine nachhaltig ausserordentlich gute Leistung erbringen, kann in einem Kalenderjahr maximal 1 zusätzliche lohnwirksame Stufe gewährt werden.
 
-1) SGS 150.1, GS 33.1248
+1) GS 33.1248, SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -378,11 +378,12 @@ GS 33.1471
 150.11
 
 8
-3
 
 Die Anstellungsbehörde, für Lehrpersonen auf Antrag der Anstellungsbehörde
 die Bildungs-, Kultur- und Sportdirektion, teilt den betroffenen Mitarbeitenden
 ihrem Entscheid über die Beschleunigung oder Nichtgewährung des Erfahrungsstufenanstiegs in Form einer Verfügung schriftlich mit.
+3
+
 § 28 *
 Einreihungsüberprüfung
 1
@@ -436,12 +437,11 @@ GS 33.1471
 
 150.11
 
-2
-
 Das Personalamt kann gegenüber den dezentralen Personalstellen Richtlinien zur Handhabung des Personalrechts erlassen.
 3
-Für die Besetzung von offenen Stellen durch Mitarbeitende, denen auf Grund
+Für die Besetzung von offenen Stellen durch Mitarbeitende, denen aufgrund
 von § 19 Absatz 3 Buchstabe b des Gesetzes gekündigt worden ist oder werden müsste, steht dem Personalamt ein Mitspracherecht zu.
+2
 
 2 Ausbildung; Personalentwicklung
 2.1 Ausbildung
@@ -467,9 +467,7 @@ Generelle Fortbildung umfasst die Vermittlung von Fähigkeiten, die sich nicht
 nur am persönlichen Arbeitsplatz orientieren, sondern allgemein anerkanntes,
 notwendiges Wissen darstellen.
 3
-Weiterbildung bedeutet die Aneignung von Fertigkeiten, Kenntnissen und
-Fähigkeiten, die für die Ausübung einer neuen, qualifizierteren Funktion oder
-Tätigkeit notwendig sind.
+Weiterbildung bedeutet die Aneignung von Fertigkeiten, Kenntnissen und Fähigkeiten, die für die Ausübung einer neuen, qualifizierteren Funktion oder Tätigkeit notwendig sind.
 § 36
 Funktionsbezogene Fortbildung
 1
@@ -481,14 +479,14 @@ Sie sind für die funktionsbezogene Fortbildung verantwortlich.
 
 GS 33.1471
 
-10
-
 150.11
 
-3
+10
 
 Die Kosten sind durch die Anstellungsbehörde, für Lehrpersonen durch die
 Bildungs-, Kultur- und Sportdirektion, zu budgetieren. *
+3
+
 § 37
 Generelle Fortbildung
 1
@@ -546,8 +544,8 @@ Pflichten
 1
 Mit der Teilnahme an Fort- und Weiterbildungsveranstaltungen kann die Verpflichtung zu mündlicher oder schriftlicher Berichterstattung verbunden werden. *
 2
-Mitarbeiterinnen und Mitarbeiter, die dem Besuch angeordneter Fortbildungsveranstaltungen ganz oder teilweise ohne sachlichen Grund, wie ärztlich
-bestätigte Krankheit oder Unfall fern bleiben, haben einen angemessenen Anteil der entstandenen Kosten zurückzuerstatten.
+Mitarbeiterinnen und Mitarbeiter, die dem Besuch angeordneter Fortbildungsveranstaltungen ganz oder teilweise ohne sachlichen Grund, wie ärztlich bestätigte Krankheit oder Unfall fern bleiben, haben einen angemessenen Anteil der
+entstandenen Kosten zurückzuerstatten.
 § 43 *
 Erfolgskontrolle
 1
@@ -557,35 +555,40 @@ Erfolgskontrollen durchführen.
 
 Arbeits- und Rückzahlungsverpflichtung bei Fort- und Weiterbildung
 1
-Unterstützt der Arbeitgeber eine nicht angeordnete Fortbildung oder eine Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters mit mehr als 3'000 Fr. für
-Kurskosten und Spesen, ist eine Arbeits- und Rückzahlungsverpflichtung abzuschliessen.
+Unterstützt der Arbeitgeber eine nicht angeordnete Fortbildung oder eine Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters mit mehr als CHF 3'000
+für Kurskosten und Spesen, ist eine Arbeits- und Rückzahlungsverpflichtung
+abzuschliessen.
 2
 Mit der Arbeits- und Rückzahlungsverpflichtung bindet sich die Mitarbeiterin
-oder der Mitarbeiter während maximal 3 Jahre nach Beendigung der nicht angeordneten Fortbildung oder der Weiterbildung im Arbeitsverhältnis mit dem
+oder der Mitarbeiter während maximal 3 Jahre nach Beendigung der nicht
+angeordneten Fortbildung oder der Weiterbildung im Arbeitsverhältnis mit dem
 Kanton zu verbleiben.
 3
 Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
 Auflösung des Arbeitsverhältnisses durch die Anstellungsbehörde gemäss
-§ 19 Absatz 3 Buchstaben c, d und e oder § 20 des Personalgesetzes1) bewirken eine Rückerstattungspflicht.
+§ 19 Absatz 3 Buchstaben c, d und e oder § 20 des Personalgesetzes 1) bewirken eine Rückerstattungspflicht.
 4
 Der rückzahlbare Betrag ermittelt sich aus der Summe der effektiven Kurskosten, Prüfungsgebühren, Spesen, bezahlter Arbeitszeit, welche für die nicht
 angeordnete Fortbildung oder die Weiterbildung zur Verfügung gestellt worden
-ist und allfällig weiterer gewährter Kostenbeteiligung abzüglich 3'000 Fr.
+ist und allfällig weiterer gewährter Kostenbeteiligung abzüglich CHF 3'000.
 5
 Der Fristenlauf beginnt mit dem letzten, offiziellen Tag der nicht angeordneten
 Fortbildung oder Weiterbildung.
 6
-Die Rückzahlung des 3'000 Fr. übersteigenden Teils der gesamten vom
+Die Rückzahlung des CHF 3'000 übersteigenden Teils der gesamten vom
 Kanton übernommenen Kosten beträgt bei Auflösung des Arbeitsverhältnisses
 je nach Nutzen, den der Arbeitgeber aus der nicht angeordneten Fortbildung
-oder der Weiterbildung ziehen kann
+oder der Weiterbildung ziehen kann:
 a.
-im 1. Jahr: zwischen 80 und 100%;
+im 1. Jahr
+zwischen 80 und 100%;
 b.
-nach 1 und bis zu 2 Jahren: zwischen 60 und 80%;
+nach 1 und bis zu 2 Jahren
+zwischen 60 und 80%;
 c.
-nach 2 Jahren und bis zu 3 Jahren: zwischen 20 und 40%.
-1) SGS 150, GS 32.1008
+nach 2 Jahren und bis zu 3 Jahren
+zwischen 20 und 40%.
+1) GS 32.1008, SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -595,13 +598,13 @@ GS 33.1471
 
 150.11
 
-7
-
 Der konkrete Umfang der Arbeits- und Rückzahlungsverpflichtung ist zwischen der Anstellungsbehörde, bei Lehrpersonen der Bildungs-, Kultur- und
 Sportdirektion, und der Mitarbeiterin oder dem Mitarbeiter vertraglich zu regeln..
 8
 In Härtefällen kann die Anstellungsbehörde, bei Lehrpersonen die Bildungs-,
 Kultur- und Sportdirektion, auf eine Rückforderung ganz oder teilweise verzichten.
+7
+
 § 45 *
 Statistische Aufbereitung
 1
@@ -611,7 +614,7 @@ Das Personalamt führt die Statistik über die Art und Anzahl der Fort- und Weit
 § 46
 Bezug der Ferien
 1
-Mindestens 10 Arbeitstage der jährlich zustehenden Ferien sind zusammenhängend zu beziehen.
+Mindestens 10 Arbeitstage der jährlich zustehenden Ferien sind zusammen hängend zu beziehen.
 2
 Ferien sind im laufenden Kalenderjahr zu beziehen. Ein allfälliger Restferienanspruch ist in der Regel innerhalb des 1. Quartals des Folgejahres zu beziehen. Über Ausnahmen entscheidet die Anstellungsbehörde.
 3
@@ -650,21 +653,21 @@ bewilligt für: *
 a.
 Hochzeit:
 1.
-Eigene Hochzeit (inkl. Wohnungsbezug): 3 Arbeitstage;
+eigene Hochzeit (inkl. Wohnungsbezug): 3 Arbeitstage;
 2.
 Hochzeiten in eigener Familie: 1 Arbeitstag;
 bis *
 a.
-Eintragung der Partnerschaft
+Eintragung der Partnerschaft:
 1.
 Eintragung der eigenen Partnerschaft (inkl. Wohnungsbezug): 3
 Arbeitstage;
 2.
 Eintragungen der Partnerschaft in eigener Familie: 1 Arbeitstag;
 b. * ...
-c. * Private Absenzen
+c. * private Absenzen:
 1.
-für die notwendige Betreuung von eigenen Kindern und von im gleichen Haushalt lebenden Personen: Maximal 3 Arbeitstage pro Fall,
+für die notwendige Betreuung von eigenen Kindern und von im gleichen Haushalt lebenden Personen: maximal 3 Arbeitstage pro Fall,
 maximal aber 5 Arbeitstage pro Kalenderjahr;
 2.
 effektiv benötigte Zeit, maximal aber 1/2 Arbeitstag pro Besuch bei
@@ -677,23 +680,23 @@ d.
 Todesfall / Beerdigung: Todesfall in der eigenen Familie oder Tod einer
 im gleichen Haushalt lebenden Person: maximal 3 Arbeitstage;
 e.
-Beerdigung: Bei einer gebotenen Teilnahme die effektiv benötigte Zeit,
+Beerdigung: bei einer gebotenen Teilnahme die effektiv benötigte Zeit,
 maximal aber 1 Arbeitstag;
 f.
-Eigener Wohnungswechsel: effektiv benötigte Zeit, maximal aber 1
+eigener Wohnungswechsel: effektiv benötigte Zeit, maximal aber 1
 Arbeitstag;
 *
 g.
 Aufgebote im Rahmen des Schweizerischen Militär- oder Zivilschutzdienstes (Öffentlichkeitsdienst), für welche keine Entschädigung der Erwerbsersatzordnung ausgerichtet wird, wie Orientierungstag, sanitarische
 Untersuchung, Inspektion, Entlassung aus der Dienstpflicht: 1 Arbeitstag;
 h.
-Kulturelle und sportliche Anlässe: Teilnahme an Anlässen von gesamtschweizerischer Bedeutung als Aktive oder Chargierte: Insgesamt 2
+kulturelle und sportliche Anlässe: Teilnahme an Anlässen von gesamtschweizerischer Bedeutung als Aktive oder Chargierte: insgesamt 2
 Arbeitstage jährlich;
 i. * ...
 k.
 Dienstjubiläum: ab dem 25-jährigen Dienstjubiläum im Sinne von § 46 des
 Personaldekrets vom 8. Juni 20001): 1 Arbeitstag.
-1) SGS 150.1, GS 33.1248
+1) GS 33.1248, SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -703,13 +706,13 @@ GS 33.1471
 
 150.11
 
-2
-
-Soweit das Ereignis gemäss Absatz 1 Buchstaben a - i in die Ferien, auf Freioder Feiertage fällt, besteht kein Anspruch auf Nachholung des Urlaubs. Der
+Soweit das Ereignis gemäss Absatz 1 Buchstaben a-i in die Ferien, auf Freioder Feiertage fällt, besteht kein Anspruch auf Nachholung des Urlaubs. Der
 Kurzurlaub gemäss Buchstabe k ist innerhalb eines Jahres nachholbar.
 3
 Für Bewilligungen dieser Kurzurlaube sind die direkten Vorgesetzten und bei
 Lehrpersonen die Schulleitungen zuständig. *
+2
+
 § 49
 Weiterer bezahlter Kurzurlaub
 1
@@ -756,28 +759,30 @@ GS 33.1471
 Arbeits- und Rückzahlungsverpflichtung bei unbezahltem Urlaub
 1
 Mitarbeiterinnen und Mitarbeitern, denen bezahlter Urlaub im Wert von mehr
-als 3'000 Fr. gewährt wird, haben eine Arbeitsverpflichtung abzuschliessen.
+als CHF 3'000 gewährt wird, haben eine Arbeitsverpflichtung abzuschliessen.
 2
 Mit der Arbeits- und Rückzahlungsverpflichtung bindet sich die Mitarbeiterin
-oder der Mitarbeiter während maximal 3 Jahre nach Beendigung des bezahlten
-Urlaubs im Arbeitsverhältnis mit dem Kanton zu verbleiben.
+oder der Mitarbeiter während maximal 3 Jahren nach Beendigung des bezahlten Urlaubs im Arbeitsverhältnis mit dem Kanton zu verbleiben.
 3
 Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
 Auflösung des Arbeitsverhältnisses gemäss § 19 Absatz 3 Buchstaben c, d
-und e oder § 20 des Personalgesetzes1) durch die Anstellungsbehörde bewirken eine Rückerstattungspflicht.
+und e oder § 20 des Personalgesetzes 1) durch die Anstellungsbehörde bewirken eine Rückerstattungspflicht.
 4
 Der rückzahlbare Betrag ermittelt sich aus dem Nettolohn für die bezahlte
-Arbeitszeit abzüglich 3'000 Fr.
+Arbeitszeit abzüglich CHF 3'000.
 5
-Die Rückzahlung des 3'000 Fr. übersteigenden Teils der gesamten vom
+Die Rückzahlung des CHF 3'000 übersteigenden Teils der gesamten vom
 Kanton übernommenen Kosten beträgt bei Auflösung des Arbeitsverhältnisses
-je nach Nutzen, den der Arbeitgeber aus dem bezahlten Urlaub ziehen kann
+je nach Nutzen, den der Arbeitgeber aus dem bezahlten Urlaub ziehen kann:
 a.
-im 1. Jahr: zwischen 80 und 100%;
+im 1. Jahr
+zwischen 80 und 100%;
 b.
-nach 1 und bis zu 2 Jahren: zwischen 60 und 80%;
+nach 1 und bis zu 2 Jahren
+zwischen 60 und 80%;
 c.
-nach 2 Jahren und bis zu 3 Jahren: zwischen 20 und 40%.
+nach 2 Jahren und bis zu 3 Jahren
+zwischen 20 und 40%.
 6
 Der konkrete Umfang der Arbeitsverpflichtung ist zwischen der Anstellungsbehörde, bei Lehrpersonen der Bildungs-, Kultur- und Sportdirektion, und der
 Mitarbeiterin oder dem Mitarbeiter vertraglich zu regeln.
@@ -799,7 +804,7 @@ Die Leistung von Prämien für die Versicherungen im Zusammenhang mit der
 Anstellung ist Sache der Mitarbeiterin oder des Mitarbeiters. Vorbehalten bleibt
 Absatz 4. *
 
-1) SGS 150, GS 32.1008
+1) GS 32.1008, SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -809,10 +814,9 @@ GS 33.1471
 
 150.11
 
-4
-
 Bei unbezahltem Urlaub bis zu 1 Monat beteiligt sich der Arbeitgeber im bisherigen Umfang an den Beiträgen an die Basellandschaftliche Pensionskasse.
-Bei längerem, unbezahltem Urlaub gilt für die ganze Urlaubsdauer Absatz 3 Satz 1. *
+Bei längerem unbezahltem Urlaub gilt für die ganze Urlaubsdauer Absatz 3 Satz 1. *
+4
 
 5 Nebenbeschäftigungen
 § 53
@@ -852,14 +856,14 @@ GS 33.1471
 
 150.11
 
-2
-
 Führt die Ausübung eines öffentlichen Amtes dazu, dass die Mitarbeitenden
 den betrieblichen Erfordernissen nicht mehr im geforderten Mass nachkommen, ist die Bewilligung, nachdem sich die Leistung oder das Verhalten nach
 Ansetzung einer schriftlichen Verwarnung nicht verbessert hat, zu widerrufen
 oder zu beschränken.
 3
 Werden zur Ausübung des öffentlichen Amtes Einrichtungen der Anstellungsbehörde in Anspruch genommen, kann diese hierfür eine kostendeckende Entschädigung verlangen.
+2
+
 § 55a * Unvereinbarkeit mit Gemeindeämtern
 1
 Mitarbeiterinnen und Mitarbeiter des Kantons können nicht in Gemeindebehörden oder Kontrollorganen Einsitz nehmen, wenn deren Aufgaben mit den
@@ -867,38 +871,42 @@ Funktionen beim Kanton unvereinbar sind. Als unvereinbar gelten insbesondere: *
 a.
 Gemeinderat:
 1.
-die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
+die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
 2.
-die Leiterin oder der Leiter der Stabsstelle Gemeinden
+die Leiterin oder der Leiter der Stabsstelle Gemeinden,
 3.
-die Vorsteherin oder der Vorsteher des Statistischen Amtes
+die Vorsteherin oder der Vorsteher des Statistischen Amtes,
 4.
-die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen
-b. * Schulräte der Volksschulen:
+die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen;
+*
+b.
+Schulräte der Volksschulen:
 1.
-die Generalsekretärin oder der Generalsekretär der Bildungs-, Kultur- und Sportdirektion.
+die Generalsekretärin oder der Generalsekretär der Bildungs-, Kultur- und Sportdirektion,
 2.
 die Mitglieder der Dienststellenleitung und der Bereichsleitungen
-des Amtes für Volksschulen
+des Amtes für Volksschulen;
 c.
-Sozialhilfebehörde
+Sozialhilfebehörde:
 1.
-die Vorsteherin oder der Vorsteher des Kantonalen Sozialamtes
+die Vorsteherin oder der Vorsteher des Kantonalen Sozialamtes,
 2.
-die Leiterin oder der Leiter der Abteilung Unterstützungen
-d. * Kindes- und Erwachsenenschutzbehörde:
+die Leiterin oder der Leiter der Abteilung Unterstützungen;
+*
+d.
+Kindes- und Erwachsenenschutzbehörde:
 1.
-die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion
+die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion,
 2.
-die Leiterin oder der Leiter des Bereichs Zivilrecht der Sicherheitsdirektion
+die Leiterin oder der Leiter des Bereichs Zivilrecht der Sicherheitsdirektion;
 e.
 Baubewilligungsbehörde:
 1.
-die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirektion
+die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirektion,
 2.
-die Vorsteherin oder der Vorsteher des Bauinspektorats
+die Vorsteherin oder der Vorsteher des Bauinspektorats,
 3.
-die Leiterinnen und Leiter der Bauabteilungen
+die Leiterinnen und Leiter der Bauabteilungen;
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -912,14 +920,14 @@ f.
 
 Rechnungsprüfungskommission:
 1.
-die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
+die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
 2.
-die Vorsteherin oder der Vorsteher des Statistischen Amtes
+die Vorsteherin oder der Vorsteher des Statistischen Amtes,
 3.
-die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen
+die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen;
 Geschäftsprüfungskommission:
 1.
-die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
+die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
 2.
 die Leiterin oder der Leiter der Stabsstelle Gemeinden.
 
@@ -937,17 +945,10 @@ Die Anstellung erfolgt befristet auf maximal 2 Jahre. Im Anschluss daran entsche
 § 57 *
 Folgen der Teilinvalidisierung bei Mitarbeitenden
 1
-Wird eine Mitarbeiterin oder ein Mitarbeiter teilinvalid und ist sie oder er deswegen in der Leistungsfähigkeit eingeschränkt, kann auf Antrag der Anstellungsbehörde ein Übertritt in einen integrativen Arbeitsplatz erfolgen.
+Wird eine Mitarbeiterin oder ein Mitarbeiter teilinvalid und ist sie oder er des wegen in der Leistungsfähigkeit eingeschränkt, kann auf Antrag der Anstellungsbehörde ein Übertritt in einen integrativen Arbeitsplatz erfolgen.
 2
 Der Übertritt in einen integrativen Arbeitsplatz erfordert eine Funktionsänderung.
 
-8 Übergangs- und Schlussbestimmungen
-8.1 Paritätische Kommission
-§ 58
-Zusammensetzung
-1
-Die Kommission setzt sich aus 4 vom Regierungsrat und 4 von der Arbeitsgemeinschaft Basellandschaftlicher Personalverbände bestimmten Mitgliedern
-zusammen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -956,10 +957,16 @@ GS 33.1471
 
 150.11
 
+8 Übergangs- und Schlussbestimmungen
+8.1 Paritätische Kommission
+§ 58
+Zusammensetzung
+1
+Die Kommission setzt sich aus 4 vom Regierungsrat und 4 von der Arbeitsgemeinschaft Basellandschaftlicher Personalverbände bestimmten Mitgliedern
+zusammen.
 2
-
 Das Präsidium der Kommission wird vom Regierungsrat aus der Mitte der
-Kommissionsmitglieder bestimmt. Im übrigen konstituiert sich die Kommission
+Kommissionsmitglieder bestimmt. Im Übrigen konstituiert sich die Kommission
 selbst.
 § 59
 Aufgabe der Kommission
@@ -992,44 +999,45 @@ Kantons erhalten die notwendige Arbeitszeit zur Verfügung gestellt.
 Mitglieder der Kommission, die nicht Mitarbeiterinnen oder Mitarbeiter des
 Kantons sind, erhalten eine Vergütung für die aufgewendete Zeit gemäss den
 Ansätzen, die für Kommissionssitzungen des Landrates gelten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+20
 8.2 Aufhebung und Inkrafttreten
+
 § 63
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
 Die Verordnung vom 17. März 1998 1) zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung);
-
-1) GS 33.56, SGS 150.11
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-20
-
-150.11
-
 b.
-
-Reglement vom 22. Januar 1974 2) über die Vergütung für die gleichzeitige
+Reglement vom 22. Januar 19742) über die Vergütung für die gleichzeitige
 Verwendung in verschiedenen Stellen und für die Stellvertretung;
+c.
 Regierungsratsverordnung vom 7. Februar 1978 3) über die Lohnzahlung
 bei Teilinvalidität;
+d.
 Regierungsratsbeschluss vom 17. November 1964 4) betreffend die Abgabe einer Wappenscheibe an Beamte und Lehrer für langjährig geleistete
 Dienste.
-
-c.
-d.
-
 § 64
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-2) GS 25.357, SGS 157.93
-3) GS 26.693, SGS 157.72
-4) GS 22.727, SGS 157.51
+1)
+2)
+3)
+4)
+
+GS 33.56, SGS 150.11
+GS 25.357, SGS 157.93
+GS 26.693, SGS 157.72
+GS 22.727, SGS 157.51
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1817,6 +1825,26 @@ eingefügt
 
 GS 2015.010
 
+12.05.2015
+
+01.08.2016
+
+Anhang I
+
+Inhalt geändert
+
+GS 2015.030
+
+21.06.2016
+
+01.08.2016
+
+Anhang I
+
+Inhalt geändert
+
+GS 2016.058
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -2602,6 +2630,26 @@ GS 37.1213
 totalrevidiert
 
 GS 37.1213
+
+Anhang I
+
+12.05.2015
+
+01.08.2016
+
+Inhalt geändert
+
+GS 2015.030
+
+Anhang I
+
+21.06.2016
+
+01.08.2016
+
+Inhalt geändert
+
+GS 2016.058
 
 * Änderungstabellen am Schluss des Erlasses
 
