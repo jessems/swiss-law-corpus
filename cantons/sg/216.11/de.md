@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.11"
 title: "Personalverordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/74747/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/185249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14818"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 216.11
 
 Personalverordnung der Pädagogischen Hochschule St.Gallen*
-vom 28. Juni 2005 (Stand 1. Januar 2013)
+vom 28. Juni 2005 (Stand 1. August 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -69,7 +69,8 @@ Art. 5*
 
 Beendigung
 
-Das Arbeitsverhältnis kann mit einer Frist von drei Monaten auf das Ende des Semesters gekündigt werden.
+Das Arbeitsverhältnis kann mit einer Frist von drei Monaten auf das Ende des
+Semesters gekündigt werden.
 1
 
 2
@@ -277,20 +278,7 @@ Die Freistellung wird längstens bis zum Erreichen des 58. Altersjahres gewährt
 
 Art. 14c*
 
-Urheberrechtlich geschützte Werke
-
-Die Rechte an urheberrechtlich geschützten Werken stehen der Urheberin oder
-dem Urheber zu, soweit keine anderslautende Vereinbarung getroffen ist oder soweit sie nicht im Arbeitsvertrag an die Hochschule übertragen worden sind. Die
-Hochschule kann eine angemessene Beteiligung an einem erheblichen Gewinn
-verlangen.
-1
-
-Die Rechte an Computerprogrammen, die in Erfüllung des Arbeitsvertrags geschaffen wurden, stehen der Hochschule zu. Die Urheberin oder der Urheber kann
-angemessen am Gewinn beteiligt werden.
-2
-
-Die Rektorin oder der Rektor legt die angemessene Abgeltung der Inanspruchnahme von Personal und Infrastruktur fest.
-3
+…
 
 4. Wissenschaftliche Mitarbeitende
 Art. 15
@@ -306,25 +294,23 @@ Mit tutoriellen Aufgaben können Studierende und Lehrpersonen der Zielstufe
 beauftragt werden.
 2
 
-5
-
-216.11
 Art. 16
 
 Einstufung
 
 Die Einstufung der wissenschaftlichen Mitarbeitenden erfolgt durch die Rektorin
 oder den Rektor. Wissenschaftliche Mitarbeitende können in die Lohnklassen 17
-bis 28 eingestuft werden. Im Übrigen wird Art. 13 dieses Erlasses sinngemäss angewendet.
+bis 28 eingestuft werden. Im Übrigen wird Art. 13 dieses Erlasses sinngemäss
+angewendet.
 1
 
 Art. 16a*
 
-Urheberrechtlich geschützte Werke
+…
 
-Für wissenschaftliche Mitarbeitende wird Art. 14c dieses Erlasses sachgemäss angewendet.
-1
+5
 
+216.11
 5. Praktikumslehrpersonen
 Art. 17
 
@@ -363,21 +349,12 @@ III. Schlussbestimmungen
 Art. 20
 1
 
-4
-5
-
-6
+(3.)
 
 Reglement
 
 Der Hochschulrat erlässt ein Reglement zur Umsetzung dieses Erlasses.
 
-sGS 213.51
-sGS 143.11.
-
-(3.)
-
-216.11
 Art. 21
 
 Aufhebung bisherigen Rechts
@@ -385,10 +362,28 @@ Aufhebung bisherigen Rechts
 Aufgehoben werden:
 a) Vollzugsverordnung zum Gesetz über die Pädagogische Hochschule vom
 17. März 1981;6
-b) Ergänzende Dienst- und Besoldungsverordnung für die Inhaber von Schulämtern und die Dozenten der Pädagogischen Hochschule vom 29. März 1983; 7
-c) Personalverordnung der Pädagogischen Hochschule Rorschach vom 18. März
-2003.8
+b) Ergänzende Dienst- und Besoldungsverordnung für die Inhaber von
+Schulämtern und die Dozenten der Pädagogischen Hochschule vom 29. März
+1983;7
 1
+
+4
+5
+6
+7
+
+6
+
+sGS 213.51
+sGS 143.11.
+nGS 16–24 (sGS 215.21).
+nGS 18–28 (sGS 143.5).
+
+216.11
+c)
+
+Personalverordnung der Pädagogischen Hochschule Rorschach vom 18. März
+2003.8
 
 Art. 22
 
@@ -415,13 +410,9 @@ Dieser Erlass wird nach Genehmigung durch den Kantonsrat 9 ab 1. September
 2007 angewendet.
 1
 
-6
-7
 8
 9
 
-nGS 16–24 (sGS 215.21).
-nGS 18–28 (sGS 143.5).
 nGS 38–95 (sGS 216.11).
 Art. 7 Abs. 2 Bst. d Ziff. 2 GPHSG.
 
@@ -450,6 +441,8 @@ Art. 13
 Art. 14a
 Art. 14b
 Art. 14c
+Art. 14c
+Art. 16a
 Art. 16a
 Art. 18
 Art. 19
@@ -474,7 +467,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 
@@ -498,7 +493,9 @@ nGS-Fundstelle
 47–119
 47–119
 47–119
+2016-086
 47–119
+2016-086
 47–119
 47–119
 
@@ -522,7 +519,9 @@ Erlassdatum
 28.08.2012
 28.08.2012
 28.08.2012
+23.08.2016
 28.08.2012
+23.08.2016
 28.08.2012
 28.08.2012
 
@@ -546,7 +545,9 @@ Vollzugsbeginn
 01.09.2012
 01.09.2012
 01.09.2012
+01.08.2016
 01.09.2012
+01.08.2016
 01.09.2012
 01.09.2012
 
@@ -562,11 +563,9 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
 
 nGS-Fundstelle
 41–40
-47–119
 47–119
 47–119
 47–119
@@ -581,7 +580,6 @@ nGS-Fundstelle
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 28.06.2005
-28.08.2012
 28.08.2012
 28.08.2012
 28.08.2012
@@ -607,7 +605,6 @@ Vollzugsbeginn
 01.09.2012
 01.09.2012
 01.09.2012
-01.09.2012
 
 Bestimmung
 Erlass
@@ -621,7 +618,6 @@ Art. 5
 Art. 6
 Art. 7a
 Art. 8
-Art. 9
 
 216.11
 Erlassdatum
@@ -635,8 +631,12 @@ Erlassdatum
 28.08.2012
 28.08.2012
 28.08.2012
+28.08.2012
+23.08.2016
+23.08.2016
 
 Vollzugsbeginn
+01.09.2012
 01.01.2013
 01.09.2012
 01.09.2012
@@ -647,8 +647,11 @@ Vollzugsbeginn
 01.09.2012
 01.09.2012
 01.09.2012
+01.08.2016
+01.08.2016
 
 Bestimmung
+Art. 9
 Art. 10
 Art. 11
 Art. 12
@@ -659,18 +662,23 @@ Art. 14c
 Art. 16a
 Art. 18
 Art. 19
+Art. 14c
+Art. 16a
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 geändert
 geändert
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 47–119
@@ -683,5 +691,8 @@ nGS-Fundstelle
 47–119
 47–119
 47–119
+47–119
+2016-086
+2016-086
 
 9
