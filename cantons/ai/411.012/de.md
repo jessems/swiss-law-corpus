@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/3284/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/3285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ deshalb innerhalb der obligatorischen Schulpflicht als ein Jahr gezählt.
 2009, 18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 23. Juni 2010, 30. März
 2011, 25. Mai 2011, 22. Juni 2011, 6. Dezember 2011, 29. Februar 2012, 20. Juni 2012, 12. März
 2013, 23. Oktober 2013, 2. Juli 2014, 17. Dezember 2014, 21. Januar 2015, 29. April 2015,
-2. September 2015 und 20. Januar 2016.
+2. September 2015, 16. Dezember 2015 und 20. Januar 2016.
 2 Abschnitt eingefügt durch LdsKB vom 6. Dezember 2011.
 3 Eingefügt durch LdsKB vom 6. Dezember 2011.
 4 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
@@ -1832,12 +1832,12 @@ Bewilligung
 G. Organisatorisches5
 
 I. Allgemeines
-Art. 71
+Art. 716
 1
 
 Die Unterrichtspräsenz im Kindergarten beträgt:
-a) für die 6-jährigen Kinder 16 - 20 Lektionen pro Woche und
-b) für die 5-jährigen Kinder 10 - 16 Lektionen pro Woche.
+a) Im ersten Jahr des Kindergartens 15 bis 18 Lektionen pro Woche;
+b) Im zweiten Jahr des Kindergartens 22 bis 24 Lektionen pro Woche.
 
 Unterrichtszeiten
 für Vollzeitkindergärten
@@ -1853,15 +1853,12 @@ Die Schulgemeinden sind verpflichtet an drei Vormittagen oder an zwei Vormittage
 2
 
 Der Unterricht in den Kindergärten, der Klein- und Vorschulklassen sowie der Primarschule hat zum gleichen Zeitpunkt zu beginnen und zu enden.
-3
-
-Die Blockzeiten gelten nicht für das 1. Kindergartenjahr.
-
 1 Titel eingefügt durch LdsKB vom 30. März 2011.
 2 Eingefügt durch LdsKB vom 30. März 2011 (Inkrafttreten: 1. August 2011).
 3 Die bisherigen Art. 70 - 75 aufgehoben und im Anhang I neu geregelt durch LdsKB vom 7. Dezember 2005.
 4 Eingefügt durch LdsKB vom 7. Dezember 2005.
 5 Die bisherigen Art. 76 - 92 werden Art. 71 -87 durch LdsKB vom 7. Dezember 2005.
+6 Abgeändert durch LdsKB vom 16. Dezember 2015 (Inkrafttreten: 1. August 2016).
 
 Blockzeiten
 
@@ -1871,7 +1868,11 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2016
 
 32
 
+3
+
+Die Blockzeiten gelten nicht für das 1. Kindergartenjahr.
 Art. 73
+
 Stundenplanabgabe
 
 1
@@ -1929,16 +1930,15 @@ verbleiben in deren Eigentum.
 Art. 78
 Bestellwesen
 
-1
-
-Die Lehrkräfte bestellen ihren jährlichen Bedarf in der Regel auf Schuljahresbeginn
-bei der Lehrmittelverwaltung. Sie holen die bestellten Lehrmittel dort ab.
-
 Gesetzessammlung Appenzell I. Rh. – Januar 2016
 33
 
 411.012
 
+1
+
+Die Lehrkräfte bestellen ihren jährlichen Bedarf in der Regel auf Schuljahresbeginn
+bei der Lehrmittelverwaltung. Sie holen die bestellten Lehrmittel dort ab.
 2
 
 Die Bestellung und die Auslieferung der Verwaltungsdrucksachen erfolgt durch die
@@ -2095,13 +2095,12 @@ Der Schulrat erhält das Recht, einen Tag resp. zwei Halbtage pro Schuljahr für
 schulfrei zu erklären.
 2
 
-Der Schüler hat das Recht auf einen frei wählbaren Urlaubstag pro Schuljahr. Dieser Urlaubstag darf nicht in den letzten zwei Wochen der Schulzeit bezogen werden. Der Bezug ist der Klassenlehrkraft einen Schultag im Voraus schriftlich be-
-
-1 Aufgehoben durch LdsKB vom 21. Januar 2015.
+Der Schüler hat das Recht auf einen frei wählbaren Urlaubstag pro Schuljahr. Dieser Urlaubstag darf nicht in den letzten zwei Wochen der Schulzeit bezogen werden. Der Bezug ist der Klassenlehrkraft einen Schultag im Voraus schriftlich be1 Aufgehoben durch LdsKB vom 21. Januar 2015.
 2 Abgeändert durch LdsKB vom 21. Januar 2015.
 3 Die bisherigen Art. 93 - 98 werden Art. 88 - 93 durch LdsKB vom 7. Dezember 2005.
 4 Abgeändert durch LdsKB vom 27. September 2006 und 29. Februar 2012 (Inkrafttreten: 1. August
-2012). Abgeändert (ABS. 3) durch LdsKB vom 2. Juli 2014.
+2012). Abgeändert (ABS. 3) durch LdsKB vom 2. Juli 2014. Abgeändert (Abs. 3) durch LdsKB vom
+2. Juli 2014 (Inkrafttreten: 1. August 2016).
 
 Urlaubstage
 
@@ -2123,7 +2122,6 @@ kirchliche Feiertage im Kanton, in einem Landesteil oder in einer Schulgemeinde
 örtlicher Kilbimontag (für Brülisau, Schwende, Steinegg, Eggerstanden, Meistersrüte, Haslen und Schlatt) gilt der Kilbimontag von Appenzell
 Nachmittag des Schmutzigen Donnerstags
 Freitag nach Auffahrt
-Frühjahrskonferenz der Kantonalen Lehrerkonferenz
 
 4
 
