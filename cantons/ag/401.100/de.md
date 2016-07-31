@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2148/show_as_json"
+version: "2016-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2276/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.01.2016)
+Vom 17.03.1981 (Stand 01.08.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -94,7 +94,7 @@ beschliesst:
 
 <sup>3</sup> In der Volksschule dauert der Unterricht von Montag bis Freitag. An den kantonalen Schulen werden die Unterrichtstage vom Regierungsrat festgelegt. \*
 
-<sup>4</sup> Über die Einführung von Unterricht mit Blockzeiten und von Tagesschulen entscheiden die Schulträger. Der Besuch der Tagesschulen ist freiwillig. \*
+<sup>4</sup> … \*
 
 <sup>5</sup> Der Regierungsrat legt nach Anhören des Erziehungsrates den Rahmen für die Unterrichtszeiten fest. Dabei berücksichtigt er die Bedürfnisse der Kinder und der Familien. \*
 
@@ -127,6 +127,14 @@ beschliesst:
 <sup>1</sup> Aufbau und Gestaltung des Unterrichts sowie die Zahl der vorgeschriebenen und der freiwilligen Wochenstunden nehmen Rücksicht auf den Entwicklungsstand des Schülers; die Anforderungen richten sich nach der Vorbildung und dem Aufnahmevermögen der Altersstufe.
 
 <sup>2</sup> … \*
+
+###### § 12a \* Unterrichtssprache
+
+<sup>1</sup> Die Unterrichtssprache im Kindergarten ist grundsätzlich Mundart.
+
+<sup>2</sup> Die Unterrichtssprache in der Primarschule und in der Oberstufe ist grundsätzlich die Standardsprache.
+
+<sup>3</sup> Der Regierungsrat regelt durch Verordnung, in welchen Lernsituationen im Kindergarten ausnahmsweise die Standardsprache beziehungsweise in welchen Unterrichtssequenzen in der Primarschule und in der Oberstufe ausnahmsweise Mundart verwendet werden kann.
 
 ###### § 13 Lehrplan
 
@@ -728,9 +736,7 @@ beschliesst:
 
 <sup>1</sup> Die Finanzierung und Kostenverteilung der Sonderschulung und der besonderen Förder- und Stützmassnahmen regelt das Betreuungsgesetz.
 
-###### § 68a \* Tagesschulen
-
-<sup>1</sup> Für die zusätzlichen Kosten von Tagesschulen, wie Verpflegung und unterrichtsunabhängige Betreuung, können die Schulträger von den Inhabern der elterlichen Sorge Beiträge verlangen. Diese dürfen höchstens kostendeckend sein.
+###### § 68a \* …
 
 # 7. Behörden
 
@@ -1163,6 +1169,9 @@ Bd. 10 S. 529
 | 05.05.2015 | 01.01.2016 | § 15 Abs. 1<sup>bis</sup> | eingefügt | 2015/6-02 |
 | 05.05.2015 | 01.01.2016 | § 15 Abs. 1<sup>ter</sup> | eingefügt | 2015/6-02 |
 | 05.05.2015 | 01.01.2016 | § 15 Abs. 1<sup>quater</sup> | eingefügt | 2015/6-02 |
+| 12.01.2016 | 01.08.2016 | § 7 Abs. 4 | aufgehoben | 2016/4-01 |
+| 12.01.2016 | 01.08.2016 | § 12a | eingefügt | 2016/3-17 |
+| 12.01.2016 | 01.08.2016 | § 68a | aufgehoben | 2016/4-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1192,6 +1201,7 @@ Bd. 10 S. 529
 | § 7 Abs. 3 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 7 Abs. 3 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 7 Abs. 4 | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
+| § 7 Abs. 4 | 12.01.2016 | 01.08.2016 | aufgehoben | 2016/4-01 |
 | § 7 Abs. 5 | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
 | Titel 2.1. | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 9 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
@@ -1202,6 +1212,7 @@ Bd. 10 S. 529
 | § 11 Abs. 1 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 11 Abs. 1 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
 | § 12 Abs. 2 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
+| § 12a | 12.01.2016 | 01.08.2016 | eingefügt | 2016/3-17 |
 | § 13 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 13 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 13 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
@@ -1354,6 +1365,7 @@ Bd. 10 S. 529
 | § 67b | 31.03.2009 | 01.01.2010 | eingefügt | 2009 S. 303 |
 | § 68 | 02.05.2006 | 01.01.2007 | totalrevidiert | 2006 S. 133 |
 | § 68a | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 133 |
+| § 68a | 12.01.2016 | 01.08.2016 | aufgehoben | 2016/4-01 |
 | § 69 Abs. 1 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 69 Abs. 2 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 69 Abs. 4 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
