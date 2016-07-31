@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "188.211"
 title: "Verordnung der Katholischen Synode betreffend die Besoldungen, Taggelder und Entschädigungen"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/89987/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/184294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18141"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung der Katholischen Synode betreffend die
 Besoldungen, Taggelder und Entschädigungen
 (Besoldungsverordnung)
-vom 13. Dezember 2001 (Stand 1. Januar 2009)
+vom 13. Dezember 2001 (Stand 1. August 2016)
 
 Die Katholische Synode, gestützt auf § 21 Ziffer 11 KOG1),
 beschliesst:
@@ -45,7 +45,8 @@ Regelungen auf kantonaler Ebene
 1 Auf kantonaler Ebene werden geregelt:
 1.
 Von der Synode
-1.1. die Anhänge 1, 3, 4 und 5 gemäss § 2
+1.1.
+die Anhänge 1, 3, 4 und 5 gemäss § 2
 1)
 
 188.21
@@ -64,14 +65,23 @@ V der Katholischen Synode - Besoldungsverordnung
 der allgemeine Stufenanstieg, sofern eine Änderung gegenüber §§ 10
 bis 13 nötig wird.
 Vom Kirchenrat
-2.1. der Anhang 2 gemäss § 2
-2.2. die Besoldung des bischöflichen Kommissars und Regionaldekans
-2.3. Thurgauischer Domherr
-2.4. die Entschädigungen der vom Kirchenrat eingesetzten Kommissionen
-2.5. die Besoldung der landeskirchlichen Angestellten und Beauftragten
-2.6. die Besoldung der Seelsorgebeauftragten im Haupt- oder Nebenamt
-2.7. die Entschädigung der Pfarreiblatt- und der Redaktionskommission
-2.8. die Entschädigung der Mitglieder der Verwaltungskommission der Pensionskasse der Katholischen Landeskirche.
+2.1.
+der Anhang 2 gemäss § 2
+2.2.
+die Besoldung des bischöflichen Kommissars und Regionaldekans
+2.3.
+Thurgauischer Domherr
+2.4.
+die Entschädigungen der vom Kirchenrat eingesetzten Kommissionen
+2.5.
+die Besoldung der landeskirchlichen Angestellten und Beauftragten
+2.6.
+die Besoldung der Seelsorgebeauftragten im Haupt- oder Nebenamt
+2.7.
+die Entschädigung der Pfarreiblatt- und der Redaktionskommission
+2.8.
+die Entschädigung der Mitglieder der Verwaltungskommission der
+Pensionskasse der Katholischen Landeskirche.
 
 § 4
 Regelungen auf Gemeindeebene
@@ -106,15 +116,19 @@ den Zulagen gemäss §§ 23 und 24.
 
 V der Katholischen Synode - Besoldungsverordnung
 
+§ 6
+
 188.211
 
-§ 6
 Einreihungsplan
-1 Der Einreihungsplan enthält die nach Funktionsbereichen und Besoldungsklassen
+
+Der Einreihungsplan enthält die nach Funktionsbereichen und Besoldungsklassen
 geordneten Richtpositionen.
 2 Jede Stelle wird, entsprechend ihrem Schwierigkeitsgrad, einer oder mehreren Besoldungsklassen zugeordnet.
 3 Der Schwierigkeitsgrad wird bestimmt durch die verlangte Ausbildung und Erfahrung, die mit der Stelle verbundenen Anforderungen, die zu tragende Verantwortung
 sowie die psychische und körperliche Belastung.
+1
+
 § 7
 Zuordnung
 1 Für die Zuordnung der einzelnen Stellen gemäss Einreihungsplan ist auf landeskirchlicher Ebene der Kirchenrat zuständig.
@@ -139,15 +153,18 @@ Stufenanstieg allgemein: 1. Normalstufen
 3
 
 188.211
+§ 11
 
 V der Katholischen Synode - Besoldungsverordnung
 
-§ 11
 2. Erfahrungsstufen zweites Maximum
-1 Das zweite Maximum wird nach dem ersten Maximum in 12 Erfahrungsstufen von
+
+Das zweite Maximum wird nach dem ersten Maximum in 12 Erfahrungsstufen von
 je 1.5 % des Klassenminimums erreicht, wobei in der Regel für jedes Dienstjahr die
 Erhöhung um eine Stufe erfolgt.
 2 Der Aufstieg vom ersten Maximum in die Erfahrungsstufen erfordert einen Qualifikationsbeschluss der Exekutive.
+1
+
 § 12
 3. Anlaufstufen
 1 Für die Zeit der Einarbeitung stehen pro Besoldungsklasse zwei Anlaufstufen zur
@@ -202,7 +219,7 @@ Sozialzulagen: 1. Familienzulage
 § 21
 2. Kinderzulage
 1 Die Kinderzulage respektive Ausbildungszulage richtet sich nach dem jeweiligen
-Gesetz über die Kinder- und Ausbildungszulagen 2).
+Gesetz über die Kinder- und Ausbildungszulagen2).
 § 22
 Teuerungszulage
 1 Der Teuerungsausgleich auf den Grundbesoldungen und den Zulagen nach den
@@ -260,16 +277,20 @@ Dienstwohnung, Amtsräume
 
 V der Katholischen Synode - Besoldungsverordnung
 
+§ 29
+
 188.211
 
-§ 29
 Gebührenablieferung
-1 Gebühren und Entschädigungen aus amtlicher Tätigkeit während der Arbeitszeit
+
+Gebühren und Entschädigungen aus amtlicher Tätigkeit während der Arbeitszeit
 sowie Besoldungsbeiträge von Dritten fallen an den Arbeitgeber.
+1
+
 § 30
 Treueprämien
 1 Bei der Erfüllung des 10. und danach aller weiteren fünf Dienstjahre erhalten die
-Angestellten bis zur Erreichung des Rentenalters gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung 1) eine Treueprämie. Diese entspricht der Abgeltung einer halben, für das 25. Dienstjahr einer vollen Monatsgrundbesoldung.
+Angestellten bis zur Erreichung des Rentenalters gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung1) eine Treueprämie. Diese entspricht der Abgeltung einer halben, für das 25. Dienstjahr einer vollen Monatsgrundbesoldung.
 2 Zulagen gemäss § 24 werden dabei nicht berücksichtigt.
 3 Auf schriftliches Gesuch hin kann die Exekutive Treueprämien ganz oder teilweise
 in Ferien umwandeln.
@@ -298,18 +319,20 @@ SR 831.10
 7
 
 188.211
+§ 35
 
 V der Katholischen Synode - Besoldungsverordnung
 
-§ 35
 Probezeit, Kündigung
-1 Die Probezeit dauert einen Monat. Während dieser Zeit kann das Arbeitsverhältnis
+
+Die Probezeit dauert einen Monat. Während dieser Zeit kann das Arbeitsverhältnis
 unter Einhaltung einer Kündigungsfrist von einer Woche aufgelöst werden.
 2 Nach Ablauf der Probezeit ist das Arbeitsverhältnis von jeder Seite im ersten Jahr
 jeweils auf Ende eines Monats unter Wahrung einer Kündigungsfrist von einem Monat kündbar. Im zweiten Dienstjahr gilt eine Kündigungsfrist von zwei Monaten und
 ab drittem Dienstjahr eine solche von drei Monaten.
 3 Katecheten und Personen, die im Schuldienst eingesetzt werden, haben jeweils auf
 Ende des Schulsemesters zu kündigen, wenn nicht besondere Umstände eine Ausnahme rechtfertigen.
+1
 
 2.3. Arbeitszeit, Ferien, Urlaub
 § 36
@@ -338,23 +361,27 @@ Freie Tage
 
 V der Katholischen Synode - Besoldungsverordnung
 
+§ 40
+
 188.211
 
-§ 40
 Ferien, unbezahlter Urlaub
-1 Den Mitarbeiterinnen und Mitarbeitern steht pro Kalenderjahr folgender Ferienanspruch zu: *
+
+Den Mitarbeiterinnen und Mitarbeitern steht pro Kalenderjahr folgender Ferienanspruch zu: *
 1.
 23 Arbeitstage bis zum Kalenderjahr, in welchem das 49. Altersjahr vollendet
 wird;
 2.
 27 Arbeitstage ab dem Kalenderjahr, in welchem das 50. Altersjahr vollendet
 wird.
-2 Ferien, die bis Mitte des folgenden Jahres nicht bezogen werden, gelten als verfal len, es sei denn, die Exekutive bestimme auf Grund eines Gesuchs, unter Beachtung
+2 Ferien, die bis Mitte des folgenden Jahres nicht bezogen werden, gelten als verfallen, es sei denn, die Exekutive bestimme auf Grund eines Gesuchs, unter Beachtung
 entsprechender Umstände, dass die Ferien noch später bezogen werden können.
 3 Bei lange dauernder Dienstabwesenheit zufolge Krankheit oder Unfall kann die
 Exekutive den Ferienanspruch angemessen reduzieren.
 4 Gesuche um unbezahlten Urlaub sind an die Exekutive zu richten, die darüber nach
 freiem Ermessen unter Wahrung der Rechtsgleichheit entscheidet.
+1
+
 § 41
 Fortbildung
 1 Die Arbeitnehmer haben sich regelmässig fortzubilden.
@@ -370,8 +397,7 @@ Krankenversicherung
 des Arbeitnehmers (Krankenkasse).
 § 43
 Unfallversicherung
-1 Der Arbeitgeber versichert die Arbeitnehmer gegen Unfall gemäss den Vorschriften
-des Bundesgesetzes über die Unfallversicherung 1). Die Prämien für die NBU-Versicherung werden zur Hälfte vom Arbeitgeber übernommen.
+1 Der Arbeitgeber versichert die Arbeitnehmer gegen Unfall gemäss den Vorschriften des Bundesgesetzes über die Unfallversicherung 1). Die Prämien für die NBUVersicherung werden zur Hälfte vom Arbeitgeber übernommen.
 
 1)
 
@@ -380,12 +406,13 @@ SR 832.20
 9
 
 188.211
+§ 44
 
 V der Katholischen Synode - Besoldungsverordnung
 
-§ 44
 Besoldung bei Krankheit und Unfall im ersten Jahr
-1 Bei Arbeitsunfähigkeit infolge Krankheit oder Unfall wird dem Arbeitnehmer vor
+
+Bei Arbeitsunfähigkeit infolge Krankheit oder Unfall wird dem Arbeitnehmer vor
 Erreichen des 65. Altersjahres die volle Besoldung während längstens 12 Monaten
 weiter ausgerichtet. Nach Erreichen des 65. Altersjahres bis zum Erreichen des
 70. Altersjahres dauert die Lohnfortzahlung 180 Tage. Nach dem 70. Altersjahr reduziert sich der Anspruch auf 30 Tage.
@@ -402,6 +429,8 @@ Schadenersatzansprüche der Geschädigten an den Arbeitgeber über, soweit diese
 gestützt auf Absatz 1 Leistungen erbringt.
 5 Die Exekutive kann den Besoldungsanspruch angemessen kürzen, sofern der
 Arbeitnehmer die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat und der Arbeitgeber zu Schaden kommt.
+1
+
 § 45
 Anspruch im 2. Jahr
 1 Dauert die Arbeitsaussetzung wegen Krankheit oder Unfall länger als ein Jahr, ist
@@ -422,11 +451,13 @@ Krankenkasse oder einer andern Versicherung das Unfallrisiko zu versichern.
 
 V der Katholischen Synode - Besoldungsverordnung
 
+§ 46
+
 188.211
 
-§ 46
 Arbeitsanpassung verlängerter Urlaub
-1 Bei Schwangerschaft und Niederkunft besteht Anspruch auf die Besoldung während der Dauer von 16 Wochen Arbeitsunterbruch, sofern das Arbeitsverhältnis nach
+
+Bei Schwangerschaft und Niederkunft besteht Anspruch auf die Besoldung während der Dauer von 16 Wochen Arbeitsunterbruch, sofern das Arbeitsverhältnis nach
 der Niederkunft noch während mindestens 6 Monaten weitergeführt wird.
 2 Erfordern gesundheitliche Komplikationen bei Schwangerschaft oder Niederkunft
 einen längeren als in § 22 der Besoldungsverordnung vorgesehenen Urlaub, gelten
@@ -436,12 +467,14 @@ gewährt.
 4 Es besteht ein Anspruch auf unbezahlten Urlaub bis maximal sechs Monate nach
 der Niederkunft.
 5 Endet das Arbeitsverhältnis auf den Zeitpunkt der Niederkunft, so besteht Anspruch auf höchstens 8 Wochen bezahlten Schwangerschaftsurlaub.
+1
+
 § 47
 Wiederherstellung, Härtefälle
 1 Bewirkt ein Rückfall im Zusammenhang mit einer Krankheit oder einem Unfall erneut eine Arbeitsunfähigkeit, wird der Anspruch auf Lohnfortzahlung anteilsmässig
-wiederhergestellt, wenn die volle Arbeitsleistung während mindestens eines Monates
-erfolgt ist.
-2 Bei einer teilweisen Wiederaufnahme der Arbeit findet eine anteilsmässige Wiederherstellung statt, wenn die Arbeitsleistung während mindestens sechs Monaten zusammenhängend und mit gleich bleibender oder steigender Arbeitsfähigkeit erfolgt.
+wiederhergestellt, wenn die volle Arbeitsleistung während mindestens eines Monates erfolgt ist.
+2 Bei einer teilweisen Wiederaufnahme der Arbeit findet eine anteilsmässige Wiederherstellung statt, wenn die Arbeitsleistung während mindestens sechs Monaten
+zusammenhängend und mit gleich bleibender oder steigender Arbeitsfähigkeit erfolgt.
 
 3. Zwingende und nichtzwingende Bestimmungen
 § 48
@@ -458,19 +491,21 @@ Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsgerichtsbarkeit.
 11
 
 188.211
+§ 50
 
 V der Katholischen Synode - Besoldungsverordnung
 
-§ 50
 Kirchgemeinden
-1 Angestellte von Kirchgemeinden sind befugt, Entscheide der Kirchenvorsteherschaft mit Beschwerde beim Kirchenrat anzufechten. Massgebend sind §§ 48 ff.
+
+Angestellte von Kirchgemeinden sind befugt, Entscheide der Kirchenvorsteherschaft mit Beschwerde beim Kirchenrat anzufechten. Massgebend sind §§ 48 ff.
 KOG1).
+1
 
 5. Schluss- und Übergangsbestimmungen
 § 51
 BVG
 1 Die berufliche Vorsorge ist in der Verordnung der Synode über die Pensionskasse
-der Katholischen Landeskirche 2) sowie dem Pensionskassenreglement 3) geregelt.
+der Katholischen Landeskirche2) sowie dem Pensionskassenreglement geregelt.
 § 52
 Lohnfortzahlung im Krankheitsfall
 1 Die Verwaltungskommission der Pensionskasse der Katholischen Landeskirche
@@ -492,15 +527,14 @@ Aufhebung bisherigen Gemeinderechts
 Zweckverbänden etc. sind gehalten, die Anstellungsverhältnisse längstens innert
 Jahresfrist neu zu ordnen, insbesondere die Zuordnungen der betreffenden Stellen
 vorzunehmen und die Einweisungen der Angestellten in die Besoldungspläne. Desgleichen sind besondere Regelungen im Sinne von § 48 vorzunehmen oder zu erneuern.
+
 1)
 2)
-3)
 
 12
 
 188.21
 188.26
-188.261
 
 V der Katholischen Synode - Besoldungsverordnung
 
@@ -510,22 +544,31 @@ V der Katholischen Synode - Besoldungsverordnung
 Element
 Erlass
 § 40 Abs. 1
+Anhang 4
+Anhang 6
 
 Beschluss
 13.12.2001
 30.06.2008
+28.10.2015
+28.10.2015
 
 Inkrafttreten
 01.01.2002
 01.01.2009
+01.08.2016
+01.08.2016
 
 Änderung
 Erstfassung
 geändert
+Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
 3/2002
 29/2008
+---
 
 13
 
@@ -725,45 +768,53 @@ Allfällige Kosten für Übernachtungen werden gesondert vergütet.
 
 Anhang 4
 Taggelder und Entschädigungen für die Mitglieder der
-Synode (Stand 1. Januar 2002)
+Synode (Stand 1. Juni 2014)
 § 1
 1
-Die Taggelder und Entschädigungen an die Mitglieder der Synode betragen:
+Den Mitgliedern der Synode werden folgende Sitzungsgelder und Entschädigungen
+ausgerichtet:
 1.
-Taggelder
+
+Sitzungsgelder
 a.
-Für ganztägige Sitzungen der Synode
-Präsident:
-Fr. 270.–
-Aktuar:
-Fr. 220.–
-Mitglieder:
-Fr. 160.–
+
 b.
-Für halbtägige Sitzungen
-Präsident:
-Fr. 220.–
-Aktuar:
-Fr. 160.–
-Mitglieder:
-Fr. 110.–
-c.
-Für Büro- und Kommissionssitzungen
-halber Tag:
-Fr. 110.–
-ganzer Tag:
-Fr. 160.–
+
 2.
+
+Für Sitzungen der Synode pro Halbtag
+- Präsident/-in:
+- Mitglieder:
+
+Fr. 240.–
+Fr. 120.–
+
+Für Büro- und Kommissionssitzungen pro Halbtag
+- Sitzungsleiter/-in (i. d. R. Präsident/-in):
+Fr. 240.–
+- Mitglieder:
+Fr. 160.–
+
 Entschädigungen
 a.
+
 Für Protokolle der Sitzungen der Synode
-Fr. 325.–
+
+Fr. 400.–
+
 b.
+
 Für Protokolle von Büro- und Kommissionssitzungen
-Fr. 100.–
+
+Fr. 120.–
+
 c.
+
 Für Kommissionsreferate an der Synode
-Fr. 160.–
+(je nach Aufwand)
+
+Fr. 150.– bis 250.–
+
 § 2
 1
 In ausserordentlichen Fällen kann vom Büro oder von der betreffenden Kommission eine zusätzliche Entschädigung festgesetzt werden.
@@ -839,65 +890,80 @@ Fr. 330.–
 
 188.211
 
-Anhang 61)
+Anhang 6
 Besoldungsrichtlinien für Katechetinnen und Katecheten
-im Nebenamt vom 3. Januar 2002
+im Nebenamt vom 28. Oktober 2015
 § 1
 Geltungsbereich
 1
 Die vorliegenden Besoldungsrichtlinien haben Gültigkeit für Personen, die Katechese im Nebenamt erteilen.
 2
-Werden regelmässig mehr als zehn Stunden Religionsunterricht pro Woche erteilt,
-ist ein festes teilzeitliches Anstellungsverhältnis zu begründen.
+Für Katechetinnen und Katecheten ist ein festes teilzeitliches Anstellungsverhältnis
+zu begründen (unter Angabe einer Bandbreite mit minimalem und maximalem
+Beschäftigungsgrad), wobei die definitive Stundenzahl jährlich durch die Kirchenvorsteherschaft festgelegt wird.
+3
+Für alle übergeordneten und in diesen Besoldungsrichtlinien für Katechetinnen und
+Katecheten nicht geregelten Bereiche gilt die Besoldungsverordnung der katholischen Landeskirche Thurgau (BVO)1).
 § 2
-Jahrespauschale Ferien
+Jahrespauschale, Ferien
 1
-Die Besoldung wird in einer Jahresstunde festgelegt, welche mindestens vierteljährlich ausbezahlt wird. In der Jahresstunde sind der 13. Monatslohn und die Ferien
-abgegolten.
+Die Besoldung wird in einer Jahresstunde festgelegt, welche monatlich ausbezahlt
+wird. In der Jahresstunde sind der 13. Monatslohn und die Ferien abgegolten.
 2
 Wird die Besoldung nach Massgabe der erteilten Lektionen ausgerichtet oder ist
 die Abrechnung pro rata temporis vorzunehmen, ist die Jahresstunde durch 40 zu
 teilen. Bei entschuldigtem Ausfall einer Lektion erfolgt kein Abzug.
 § 3
-
-Besoldungsansatz, Einreihungsplan, Stufeneinreihung, Umrechnungssatz,
-Fähigkeitsausweis
+Besoldungsansatz, Einreihungsplan, Stufeneinreihung, Umrechnungssatz
 1
 Die Besoldungsansätze pro Jahresstunde richten sich nach der Lohntabelle der
 Besoldungsverordnung der Katholischen Landeskirche gemäss Anhang 1.
 2
 Es gilt folgender Einreihungsplan:
-1.
-Katecheten und Katechetinnen im Nebenamt für Unter- und Mittelstufe:
-Lohnklasse 13
-2.
-Katecheten und Katechetinnen im Nebenamt für Oberstufe: Lohnklasse 14
-3.
-Katecheten und Katechetinnen mit einem Fähigkeitsausweis einer katechetischen Fachhochschule (KIL oder RPI) oder ähnliches: Lohnklasse 15 bis 16
+1. Katechetinnen und Katecheten im Nebenamt für die Primarstufe: Lohnklasse 14
+2. Katechetinnen und Katecheten im Nebenamt für die Sekundarstufe I:
+Lohnklasse 15
+3. Katechetinnen und Katecheten mit einem Diplom einer katechetischen
+Fachhochschule (Religionspädagogisches Institut Luzern RPI) oder ähnliches: Lohnklassen 16 bis 17
 3
 Die Stufeneinreihung erfolgt aufgrund der Erfahrung.
 4
 Die Jahresstunde beträgt 4,5 % des Jahreslohns der entsprechenden Lohnklasse und
 Lohnstufe, bei Parallellektionen (gleicher Unterrichtsstoff in mehreren Klassen)
 beträgt sie 4 % des Jahreslohnes.
-1) Fassung gemäss V vom 6. Februar 2009, in Kraft gesetzt auf den 1. August 2009.
+1) 188.211
 
 1
 
 188.211
 5
 
-Für Unterrichtende ohne Fähigkeitsausweis beträgt die Jahresstunde 85 % des ordentlichen Besoldungsansatzes.
+Für Unterrichtende ohne Fähigkeitsausweis beträgt die Jahresstunde 85 % des
+ordentlichen Besoldungsansatzes.
 § 4
-Weitere Aufgaben: Elternarbeit Liturgie
+Berufsauftrag
 1
-In den Ansätzen ist die Elternarbeit und das Mitwirken in der Schülerliturgie im
-ordentlichen Rahmen eingeschlossen.
+Über den Unterricht (inkl. Vor- und Nachbereitung) hinaus gehören zum Auftrag
+insbesondere die Gestaltung von Elternabenden, die Gespräche mit Eltern, Behörden
+oder Schulleitungen, die Mitwirkung in der Liturgie (im Kontext des Religionsunterrichts), die Weiterbildung sowie die Zusammenarbeit mit anderen Katechetinnen
+und Katecheten, dem Seelsorgeteam und der Kirchenvorsteherschaft. Die Details
+werden in der Anstellung geregelt.
+2
+Die über den Unterricht hinausgehenden Aufgaben dürfen 15 bis 20 % der Anstellung nicht überschreiten.
 § 5
-Intensivtage
+Zusätzliche Aufgaben
 1
-Für zusätzliche Intensivtage gelten je nach Funktion die Ansätze der Taggelder an
-die Mitglieder der Synode gemäss Anhang 4 der Besoldungsverordnung.
+Zusätzliche Aufgaben wie Sakramentenkatechese, Intensivtage, Liturgien, Ausflüge, Projekte etc. werden nach Aufwand entschädigt. Für die Berechnung des Stundenlohnes gilt die Einstufung der Katechetin oder des Katecheten, bzw. die Entschädigung von Überstunden als Basis, d. h. Jahreslohn geteilt durch die Bruttojahresarbeitszeit.
+2
+Für die Begleitung eines entsprechenden Angebotes gilt der Faktor 1, für die
+Mitleitung wird mit Faktor 1,5 multipliziert, für die Hauptleitung mit Faktor 2; darin
+sind Vor- und Nachbereitung eingeschlossen.
+3
+Im Einvernehmen zwischen der Katechetin bzw. dem Katecheten und der Kirchenvorsteherschaft kann auch eine Pauschalentschädigung vereinbart werden.
+Entschädigung = Präsenzstunden * (
+
+) * Faktor
+
 § 6
 Stufenanstieg
 1
@@ -905,11 +971,14 @@ Beförderungen und Stufenanstiege erfolgen gemäss §§ 9 ff. Besoldungsverordnu
 § 7
 Gültigkeit
 1
-Diese Besoldungsrichtlinien treten auf den 1. August 2009 (Schuljahr 2009/2010)
-in Kraft. Sie ersetzen alle früheren Richtlinien.
+Die revidierten Besoldungsrichtlinien treten per 1. August 2016 (Schuljahr
+2016/17) in Kraft. Sie ersetzen die Richtlinien vom 6. Februar 2009.
 § 8
 Übergangsbestimmung
 1
-Bei der Besoldungsanpassung ist der individuelle Besitzstand zu wahren.
-
+Die Neueinreihung von Katechetinnen und Katecheten in laufenden Anstellungsverhältnissen in die höhere Lohnklasse gemäss § 3 ist bis spätestens 1. August 2017
+vorzunehmen.
+2
+Bei der Besoldungsanpassung kann im Jahr, in dem der Lohnklassenwechsel
+erfolgt, der Stufenanstieg gemäss § 10 BVO ausgesetzt werden.
 2
