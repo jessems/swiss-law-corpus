@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.211"
 title: "Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut)"
 lang: "de"
-version: "2012-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/414.211/versions/151/show_as_json"
+version: "2016-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/414.211/versions/1053/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13606"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Kantonsschule (Organisationsstatut)
 
-vom 20.06.2011 (Stand 01.02.2012)
+vom 20.06.2011 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -66,7 +66,7 @@ beschliesst:
 
 <sup>1</sup> Das Schulgeld ist nach folgender Regelung zu entrichten:
 
-- a. es beträgt nach Abschluss der Schulpflicht Fr. 500.– je Jahr für Studierende, deren unterstützungspflichtige Erziehungsberechtigte zivilrechtlichen Wohnsitz im Kanton haben;
+- a. \* es beträgt nach Abschluss der Schulpflicht Fr. 800.– je Jahr für Studierende, deren unterstützungspflichtige Erziehungsberechtigte zivilrechtlichen Wohnsitz im Kanton haben;
 - b. es entspricht für ausserkantonale Schülerinnen und Schüler sowie Studierende aus Kantonen, die im Rahmen des Regionalen Schulabkommens Innerschweiz Beiträge für den ausserkantonalen Schulbesuch ihrer Studierenden entrichten, dem Schulgeld für Obwaldner Schülerinnen und Schüler sowie Studierende;
 - c. es entspricht für ausserkantonale Schülerinnen und Schüler sowie Studierende aus Kantonen, die keine Beiträge für den ausserkantonalen Schulbesuch ihrer Schülerinnen und Schüler sowie Studierenden entrichten, dem Beitrag, welcher der Kanton im Rahmen des Regionalen Schulabkommens Innerschweiz für Obwaldner Schülerinnen und Schüler sowie Studierende bezahlt, die eine ausserkantonale Maturitätsschule besuchen. Vom festgelegten Betrag gelten Fr. 500.– als eigentlicher Schulgeldbeitrag, der Rest als Betriebskostenbeitrag.
 
@@ -331,7 +331,8 @@ Ursprüngliche Fundstelle: OGS 2011, 35
 
 geändert durch
 
-- AB über die Benützung der kantonalen Gebäude und Anlagen vom 20. Dezember 2011, in Kraft seit 1. Februar 2012 (OGS 2012, 2)
+- AB über die Benützung der kantonalen Gebäude und Anlagen vom 20. Dezember 2011, in Kraft seit 1. Februar 2012 (OGS 2012, 2),
+- Nachtrag vom 26. Januar 2016, in Kraft seit 1. August 2016 (OGS 2016, 10)
 
 OGS 2011, 35
 
@@ -341,12 +342,14 @@ OGS 2011, 35
 |---|---|---|---|---|
 | 20.06.2011 | 01.08.2011 | Erlass | Erstfassung | OGS 2011, 35 |
 | 20.12.2011 | 01.02.2012 | Art. 19 | totalrevidiert | OGS 2012, 2 |
+| 26.01.2016 | 01.08.2016 | Art. 7 Abs. 1, a. | geändert | OGS 2016, 10 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.06.2011 | 01.08.2011 | Erstfassung | OGS 2011, 35 |
+| Art. 7 Abs. 1, a. | 26.01.2016 | 01.08.2016 | geändert | OGS 2016, 10 |
 | Art. 19 | 20.12.2011 | 01.02.2012 | totalrevidiert | OGS 2012, 2 |
 
 [^1]: GDB 410.1
