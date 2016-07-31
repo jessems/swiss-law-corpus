@@ -3,120 +3,97 @@ jurisdiction: "ZH"
 number: "413.251.5"
 title: "Promotionsreglement für die kantonalen Handelsmittelschulen"
 lang: "de"
-version: "2011-08-22"
-source: "https://www.lexfind.ch/tolv/133591/de"
+version: "2016-08-01"
+source: "https://zh.odat.ch/cc/413.251.5-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23820"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Kantonale Handelsmittelschulen – Promotionsreglement
+Promotionsreglement für die kantonalen Handelsmittelschulen
 
-413.251.5
+(vom 10. Januar 1995)[^1]
 
-Promotionsreglement
-für die kantonalen Handelsmittelschulen
-(vom 10. Januar 1995)1
 Der Erziehungsrat beschliesst:
-§ 1. Diese Bestimmungen gelten für die Aufnahme am Ende der Geltungsbereich
-Probezeit und für die Promotion am Ende jeder Zeugnisperiode.
-§ 2.3 Massgeblich sind alle Fächer (ohne Sport), sofern sie in der Massgebliche
-Fächer
-betreffenden Zeugnisperiode unterrichtet worden sind.
-§ 3. Für die definitive Aufnahme bzw. Promotion müssen folgende Aufnahme,
-definitive
-Bedingungen erfüllt sein:3
-Promotion
-a. Durchschnitt mindestens 4,
-b. keine Abweichung von insgesamt mehr als 2½ Punkten unter 4,
-c. nicht mehr als drei Fachnoten unter 4.
-§ 4.3 Erfüllt eine Schülerin oder ein Schüler die Bedingungen für Nichtaufnahme,
-die definitive Promotion nach § 3 nicht, so wird sie oder er am Ende provisorische
-der Probezeit abgewiesen, am Ende einer Zeugnisperiode ins Proviso- Promotion,
-Nichtpromotion
-rium versetzt oder nicht promoviert. Sie oder er wird nicht promoviert,
-wenn sie oder er
-a. in der unmittelbar vorangehenden Zeugnisperiode bereits im Provisorium war
-oder
-b. während ihrer oder seiner ganzen Ausbildung an der Handelsmittelschule einmal im Provisorium war.
-§ 5.3 Die provisorische Promotion wird letztmals am Ende des Letzte
-3. Semesters (2. Klasse) ausgesprochen, die Nichtpromotion letztmals Promotionstermine
-am Ende des 4. Semesters (2. Klasse).
-§ 6.3 1 Während der ganzen Dauer der Ausbildung an der Han- Repetition
-delsmittelschule kann eine Schülerin oder ein Schüler nur einmal repetieren.
-2 Eine Wiederholung bei Nichtbestehen der Abschlussprüfung zählt
-nicht als Repetition im Sinne von Abs. 1.
-§ 7.3 In besonderen Fällen kann der Klassenkonvent zugunsten Besondere Fälle
-der Schülerin oder des Schülers von §§ 3–6 dieser Promotionsbestimmungen abweichen.
 
-1. 10. 11 - 74
+###### § 1 Geltungsbereich
 
-1
+Diese Bestimmungen gelten für die Aufnahme am Ende der Probezeit und für die Promotion am Ende jeder Zeugnisperiode.
 
-413.251.5
+###### § 2[^2] Massgebliche Fächer
 
-Kantonale Handelsmittelschulen – Promotionsreglement
+Massgeblich sind alle Fächer (ohne Sport), sofern sie in der betreffenden Zeugnisperiode unterrichtet worden sind.
 
-Gültigkeit
+###### § 3 Aufnahme, definitive Promotion
 
-§ 8. 1 Dieses Reglement tritt auf Beginn des Schuljahres 1995/96
-(21. August 1995) in Kraft. Es ersetzt das Promotionsreglement für die
-kantonalen Handelsmittelschulen vom 12. Oktober 1982 und gilt für
-Klassen, welche den Ausbildungsgang mit Berufsmaturität absolvieren.
-2 Für die bisherige Ausbildung mit eidgenössisch anerkanntem Diplomabschluss gilt das Promotionsreglement vom 12. Oktober 1982.
+Für die definitive Aufnahme bzw. Promotion müssen folgende Bedingungen erfüllt sein:[^2]
 
-Übergangsbestimmungen
+- a. Durchschnitt mindestens 4,
+- b. keine Abweichung von insgesamt mehr als 2½ Punkten unter 4,
+- c. nicht mehr als drei Fachnoten unter 4.
 
-§ 9.2 Für Schülerinnen und Schüler, welche die Ausbildung vor
-dem Schuljahr 2011/2012 begonnen haben, gelten weiterhin §§ 2–6 des
-bisherigen Promotionsreglements für die kantonalen Handelsmittelschulen vom 10. Januar 1995 (siehe Anhang). Sie gelten längstens bis
-Ende Schuljahr 2016/2017.
+###### § 4[^2] Nichtaufnahme, provisorische Promotion, Nichtpromotion
 
-1
+Erfüllt eine Schülerin oder ein Schüler die Bedingungen für die definitive Promotion nach § 3 nicht, so wird sie oder er am Ende der Probezeit abgewiesen, am Ende einer Zeugnisperiode ins Provisorium versetzt oder nicht promoviert. Sie oder er wird nicht promoviert, wenn sie oder er
 
-OS 66, 501.
-Eingefügt durch Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 503;
-ABl 2011, 1929). In Kraft seit 22. August 2011.
-3 Fassung gemäss Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 503;
-ABl 2011, 1929). In Kraft seit 22. August 2011.
-2
+- a. in der unmittelbar vorangehenden Zeugnisperiode bereits im Provisorium war oder
+- b. während ihrer oder seiner ganzen Ausbildung an der Handelsmittelschule einmal im Provisorium war.
 
-2
+###### § 5[^3]
 
-Kantonale Handelsmittelschulen – Promotionsreglement
+###### § 6[^2] Repetition
 
-413.251.5
+<sup>1</sup> Während der ganzen Dauer der Ausbildung an der Handelsmittelschule kann eine Schülerin oder ein Schüler nur einmal repetieren.
 
-Anhang zu § 92
-Gemäss § 9 (Übergangsbestimmungen) gelten für Schülerinnen und
-Schüler, welche die Ausbildung vor dem Schuljahr 2011/2012 begonnen haben, die nachstehenden Bestimmungen des Promotionsreglements für die kantonalen Handelsmittelschulen, in der Fassung vom
-10. Januar 1995:
-§ 2. Massgeblich sind alle Pflicht- und Wahlpflichtfächer (ohne Massgebliche
-Turnen), sofern sie in der betreffenden Zeugnisperiode unterrichtet Fächer
-worden sind.
-§ 3. Für die definitive Aufnahme bzw. Promotion müssen folgende Aufnahme,
-definitive
-Bedingungen erfüllt sein:
-Promotion
-a. Durchschnitt mindestens 4,
-b. keine Abweichung von insgesamt mehr als 1½ Punkten unter 4.
-Die Abweichung darf zwei Punkte betragen, wenn sie von einem
-einzigen Fach herrührt.
-§ 4. Erfüllt ein Schüler die Bedingungen für die definitive Promo- Nichtaufnahme,
-tion nach § 3 nicht, so wird er am Ende der Probezeit abgewiesen, am provisorische
-Ende einer Zeugnisperiode ins Provisorium versetzt oder nicht promo- Promotion,
-Nichtpromotion
-viert. Er wird nicht promoviert, wenn er
-a. in der unmittelbar vorangehenden Zeugnisperiode bereits im Provisorium war
-oder
-b. während seiner ganzen Ausbildung an der Handelsmittelschule
-zweimal im Provisorium war.
-§ 5. Die provisorische Promotion wird letztmals ein Jahr vor Ab- Letzte
-schluss der Ausbildung an der Handelsmittelschule ausgesprochen, die PromotionsNichtpromotion letztmals ein halbes Jahr vor Abschluss der Ausbildung termine
-an der Handelsmittelschule.
-§ 6. 1 Während der ganzen Dauer der Ausbildung an der Handels- Repetition
-mittelschule kann ein Schüler nur einmal repetieren. Bei Nichtbestehen der Diplomprüfung ist eine zweite Repetition gestattet; die Aufsichtskommission kann dieses Recht in besonderen Fällen entziehen.
-2 Ein Repetent wird definitiv in die neue Klasse aufgenommen.
+<sup>2</sup> Eine Wiederholung bei Nichtbestehen der Abschlussprüfung zählt nicht als Repetition im Sinne von Abs. 1.
 
-1. 10. 11 - 74
+###### § 7[^2] Besondere Fälle
 
-3
+In besonderen Fällen kann der Klassenkonvent zugunsten der Schülerin oder des Schülers von §§ 3–6 dieser Promotionsbestimmungen abweichen.
+
+###### § 8 Gültigkeit
+
+<sup>1</sup> Dieses Reglement tritt auf Beginn des Schuljahres 1995/96 (21. August 1995) in Kraft. Es ersetzt das Promotionsreglement für die kantonalen Handelsmittelschulen vom 12. Oktober 1982 und gilt für Klassen, welche den Ausbildungsgang mit Berufsmaturität absolvieren.
+
+<sup>2</sup> Für die bisherige Ausbildung mit eidgenössisch anerkanntem Diplomabschluss gilt das Promotionsreglement vom 12. Oktober 1982.
+
+###### § 9[^4] Übergangsbestimmungen
+
+Für Schülerinnen und Schüler, welche die Ausbildung vor dem Schuljahr 2011/2012 begonnen haben, gelten weiterhin §§ 2–6 des bisherigen Promotionsreglements für die kantonalen Handelsmittelschulen vom 10. Januar 1995 (siehe Anhang). Sie gelten längstens bis Ende Schuljahr 2016/2017.
+
+# Anhang zu § 9[^4]
+
+Gemäss § 9 (Übergangsbestimmungen) gelten für Schülerinnen und Schüler, welche die Ausbildung vor dem Schuljahr 2011/2012 begonnen haben, die nachstehenden Bestimmungen des Promotionsreglements für die kantonalen Handelsmittelschulen, in der Fassung vom 10. Januar 1995:
+
+###### § 2 Massgebliche Fächer
+
+Massgeblich sind alle Pflicht- und Wahlpflichtfächer (ohne Turnen), sofern sie in der betreffenden Zeugnisperiode unterrichtet worden sind.
+
+###### § 3 Aufnahme, definitive Promotion
+
+Für die definitive Aufnahme bzw. Promotion müssen folgende Bedingungen erfüllt sein:
+
+- a. Durchschnitt mindestens 4,
+- b. keine Abweichung von insgesamt mehr als 1½ Punkten unter 4. Die Abweichung darf zwei Punkte betragen, wenn sie von einem einzigen Fach herrührt.
+
+###### § 4 Nichtaufnahme, provisorische Promotion, Nichtpromotion
+
+Erfüllt ein Schüler die Bedingungen für die definitive Promotion nach § 3 nicht, so wird er am Ende der Probezeit abgewiesen, am Ende einer Zeugnisperiode ins Provisorium versetzt oder nicht promoviert. Er wird nicht promoviert, wenn er
+
+- a. in der unmittelbar vorangehenden Zeugnisperiode bereits im Provisorium war oder
+- b. während seiner ganzen Ausbildung an der Handelsmittelschule zweimal im Provisorium war.
+
+###### § 5 Letzte Promotionstermine
+
+Die provisorische Promotion wird letztmals ein Jahr vor Abschluss der Ausbildung an der Handelsmittelschule ausgesprochen, die Nichtpromotion letztmals ein halbes Jahr vor Abschluss der Ausbildung an der Handelsmittelschule.
+
+###### § 6 Repetition
+
+<sup>1</sup> Während der ganzen Dauer der Ausbildung an der Handelsmittelschule kann ein Schüler nur einmal repetieren. Bei Nichtbestehen der Diplomprüfung ist eine zweite Repetition gestattet; die Aufsichtskommission kann dieses Recht in besonderen Fällen entziehen.
+
+<sup>2</sup> Ein Repetent wird definitiv in die neue Klasse aufgenommen.
+
+[^1]: OS 66, 501.
+[^2]: Fassung gemäss Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 503; ABl 2011, 1929). In Kraft seit 22. August 2011.
+[^3]: Aufgehoben durch Beschluss des Bildungsrates vom 28. September 2015 (OS 71, 5; ABl 2015-10-09). In Kraft seit 1. August 2016.
+[^4]: Eingefügt durch Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 503; ABl 2011, 1929). In Kraft seit 22. August 2011.
