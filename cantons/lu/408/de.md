@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "408"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/53885/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/53886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10130"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 408
 Verordnung
 über die Schuldienste
-vom 21. Dezember 1999 (Stand 1. August 2011)
+vom 21. Dezember 1999 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 9 Absätze 1a und c sowie 2 des Gesetzes über die Volksschulbildung vom
@@ -24,14 +24,14 @@ beschliesst:
 § 1
 
 Gegenstand
-Schuldienste im Sinn dieser Verordnung sind die schul- und kinderpsychologischen (im
-Folgenden: schulpsychologischen Dienste) und die pädagogisch-therapeutischen Dienste.
+Schuldienste im Sinn dieser Verordnung sind die schul- und kinderpsychologischen
+Dienste (im Folgenden: schulpsychologischen Dienste), die pädagogisch-therapeutischen Dienste und die Schulsozialarbeit. *
 1
 
 2
 
-Die pädagogisch-therapeutischen Dienste umfassen die logopädischen Dienste, die
-Therapiestellen für psychomotorische Störungen und die Schulsozialarbeit. *
+Die pädagogisch-therapeutischen Dienste umfassen die logopädischen Dienste und die
+Therapiestellen für psychomotorische Störungen. *
 3
 
 …*
@@ -39,18 +39,16 @@ Therapiestellen für psychomotorische Störungen und die Schulsozialarbeit. *
 § 2*
 
 Schuldienstkreise und Schuldienststandorte
-Der Regierungsrat legt für die einzelnen schulpsychologischen und logopädischen
-Dienste sowie für die Therapiestellen für psychomotorische Störungen die Schuldienstkreise und die Schuldienststandorte fest.
+Der Regierungsrat legt für die schulpsychologischen Dienste und die pädagogischtherapeutischen Dienste die Schuldienstkreise und die Schuldienststandorte fest. *
 1
 
 2
 
-Die Standortgemeinden der Schulen der Sekundarstufe I bilden die Schuldienstkreise
-für die Schulsozialarbeit.
-
 1
 
 *
+
+…*
 
 SRL Nr. 400a
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
@@ -65,14 +63,13 @@ Nr. 408
 
 Richtwerte für Stellenerrichtung
 Für die Errichtung einer vollamtlichen Schuldienststelle gelten folgende Richtzahlen:
-a.
-Schulpsychologischer Dienst: 1500 Lernende des Kindergartens und der Primarstufe,
+a. * Schulpsychologischer Dienst: 1600 Lernende des Kindergartens, der Primarstufe
+und der Sekundarschule,
 b.
 Logopädischer Dienst: 750 Lernende des Kindergartens und der Primarstufe,
 c.
 Psychomotorische Therapiestelle: 1500 Lernende des Kindergartens und der Primarstufe,
-d.
-Schulsozialarbeit: 750 Lernende der Primarstufe und der Sekundarstufe I.
+d. * Schulsozialarbeit: 750 Lernende des Kindergartens, der Primarstufe und der Sekundarschule.
 1
 
 § 4*
@@ -142,8 +139,8 @@ Die Schulleitung oder die Dienststelle Volksschulbildung kann nach Anhören der 
 § 8*
 
 Aufsicht
-Die fachliche und administrative Aufsicht über die Schuldienste der Gemeinden ist Sache der zuständigen Schulpflegen. Die Dienststelle Volksschulbildung kann zur Klärung
-von Fachfragen beigezogen werden.
+Die fachliche und administrative Aufsicht über die Schuldienste der Gemeinden ist Sache der zuständigen Bildungskommissionen. Die Dienststelle Volksschulbildung kann
+zur Klärung von Fachfragen beigezogen werden. *
 1
 
 2 Schuldienste
@@ -267,8 +264,7 @@ Volksschulbildung einberufen und geleitet.
 
 § 15
 
-Aufgaben der kommunalen Therapiestellen für psychomotorische
-Störungen
+Aufgaben der kommunalen Therapiestellen für psychomotorische Störungen
 1
 Die kommunalen Therapiestellen für psychomotorische Störungen
 a.
@@ -294,19 +290,16 @@ von Problemen, die im Zusammenhang mit der Therapie von psychomotorischen
 Störungen stehen.
 1
 
+2.4 Schulsozialarbeit *
+§ 16a *
+1
+
+Organisation
+Die Gemeinden sind für die Organisation der Schulsozialarbeit zuständig. *
+
 6
 
 Nr. 408
-
-2.4 Schulsozialarbeit *
-§ 16a *
-
-Organisation
-Die Standortgemeinden der Schulen der Sekundarstufe I gewähren den Lernenden den
-Zugang zur Schulsozialarbeit oder zu einem gleichwertigen Angebot. Die Gemeinden
-können bei dem Schulkreis der Sekundarstufe I, dem sie angeschlossen sind, bei Bedarf
-gegen entsprechende Entschädigung Leistungen für ihre Lernenden der Primarstufe beziehen.
-1
 
 2
 
@@ -332,7 +325,8 @@ d.
 berät bei Konflikten in der Schule.
 2
 Sie arbeitet mit den übrigen Schuldiensten der Gemeinden, den Schulleitungen und
-weiteren Fachpersonen zusammen.
+weiteren Fachpersonen zusammen. Die Schulleitungen sind in schulischen Belangen
+weisungsberechtigt. *
 1
 
 § 16c *
@@ -358,10 +352,6 @@ Die Betriebskosten der Schuldienste werden von der jeweiligen Trägerschaft getr
 soweit nicht andere Kostenträger Beiträge entrichten.
 1
 
-Nr. 408
-
-7
-
 2
 
 Gemeinden, die ihre Schuldienste gemeinsam führen, tragen die Kosten unter Vorbehalt anderer Vereinbarungen und von Absatz 3 im Verhältnis der Zahl der Lernenden der
@@ -370,11 +360,14 @@ einzelnen Gemeinden. *
 
 …*
 
+Nr. 408
+
 § 18 *
 
+7
 Kantonsbeiträge
 
-In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung 3 gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste mit Ausnahme der Schulsozialarbeit enthalten.
+In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung 3 gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste enthalten. *
 1
 
 2
@@ -407,17 +400,24 @@ a.
 b.
 c.
 
+Die §§ 1–24 und die §§ 37–40 der Verordnung über die Schuldienste vom 22. Dezember 19926 werden auf den 1. Januar 2000 aufgehoben.
+Die §§ 33 und 36 der Verordnung über die Schuldienste7 werden auf den 1. August 2000 aufgehoben.
+Die §§ 34 und 35 der Verordnung über die Schuldienste8 werden auf den 1. Januar
+2001 aufgehoben.
+
+§ 21a *
+
+Übergangsbestimmung der Änderung vom 24. Mai 2016
+Die Bestimmung gemäss § 18 Absatz 2 über die Entrichtung von Betriebsbeiträgen für
+die Schulsozialarbeit gilt für die Sekundarschule bis Ende 2017 und für den Kindergarten und die Primarschule bis Ende 2022.
+1
+
 3
 4
 5
 6
 7
 8
-
-Die §§ 1–24 und die §§ 37–40 der Verordnung über die Schuldienste vom 22. Dezember 19926 werden auf den 1. Januar 2000 aufgehoben.
-Die §§ 33 und 36 der Verordnung über die Schuldienste7 werden auf den 1. August 2000 aufgehoben.
-Die §§ 34 und 35 der Verordnung über die Schuldienste8 werden auf den 1. Januar
-2001 aufgehoben.
 
 SRL Nr. 400a
 SRL Nr. 400a
@@ -451,10 +451,16 @@ Nr. 408
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 1
+§ 1 Abs. 2
 § 1 Abs. 2
 § 1 Abs. 3
 §2
+§ 2 Abs. 1
+§ 2 Abs. 2
 §3
+§ 3 Abs. 1, a.
+§ 3 Abs. 1, d.
 §4
 § 4 Abs. 3
 § 5 Abs. 1
@@ -463,6 +469,7 @@ Erlass
 §7
 § 7 Abs. 2
 §8
+§ 8 Abs. 1
 § 9 Abs. 2
 § 9 Abs. 3
 § 10 Abs. 1, b.
@@ -471,21 +478,31 @@ Erlass
 § 12 Abs. 2
 Titel 2.4
 § 16a
+§ 16a Abs. 1
 § 16b
+§ 16b Abs. 2
 § 16c
 § 16d
 Titel 3
 § 17 Abs. 2
 § 17 Abs. 3
 § 18
+§ 18 Abs. 1
 § 19
+§ 21a
 
 Beschlussdatum
 21.12.1999
+24.05.2016
+11.12.2007
+24.05.2016
 11.12.2007
 11.12.2007
-11.12.2007
+24.05.2016
+24.05.2016
 12.04.2011
+24.05.2016
+24.05.2016
 19.11.2002
 12.04.2011
 11.12.2007
@@ -494,6 +511,7 @@ Beschlussdatum
 11.12.2007
 01.02.2011
 11.12.2007
+24.05.2016
 11.12.2007
 11.12.2007
 12.04.2011
@@ -502,21 +520,31 @@ Beschlussdatum
 01.02.2011
 11.12.2007
 11.12.2007
+24.05.2016
 11.12.2007
+24.05.2016
 11.12.2007
 11.12.2007
 11.12.2007
 19.11.2002
 11.12.2007
 11.12.2007
+24.05.2016
 01.02.2011
+24.05.2016
 
 Inkrafttreten
 01.01.2000
+01.08.2016
+01.01.2008
+01.08.2016
 01.01.2008
 01.01.2008
-01.01.2008
+01.08.2016
+01.08.2016
 01.08.2011
+01.08.2016
+01.08.2016
 01.01.2003
 01.08.2011
 01.01.2008
@@ -525,6 +553,7 @@ Inkrafttreten
 01.01.2008
 01.03.2011
 01.01.2008
+01.08.2016
 01.01.2008
 01.01.2008
 01.08.2011
@@ -533,19 +562,29 @@ Inkrafttreten
 01.03.2011
 01.01.2008
 01.01.2008
+01.08.2016
 01.01.2008
+01.08.2016
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2003
 01.01.2008
 01.01.2008
+01.08.2016
 01.03.2011
+01.08.2016
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
 aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -559,26 +598,37 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
 
 Fundstelle G
 G 1999 392
+G 2016 83
+G 2007 501
+G 2016 83
 G 2007 501
 G 2007 501
-G 2007 501
+G 2016 83
+G 2016 83
 G 2011 135
+G 2016 83
+G 2016 83
 G 2002 527
 G 2011 135
 G 2007 501
@@ -587,6 +637,7 @@ G 2002 527
 G 2007 501
 G 2011 70
 G 2007 501
+G 2016 83
 G 2007 501
 G 2007 501
 G 2011 135
@@ -595,14 +646,18 @@ G 2011 70
 G 2011 70
 G 2007 501
 G 2007 501
+G 2016 83
 G 2007 501
+G 2016 83
 G 2007 501
 G 2007 501
 G 2007 501
 G 2002 527
 G 2007 501
 G 2007 501
+G 2016 83
 G 2011 70
+G 2016 83
 
 10
 
@@ -639,6 +694,17 @@ Beschlussdatum
 12.04.2011
 12.04.2011
 12.04.2011
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
 
 Inkrafttreten
 01.01.2000
@@ -670,6 +736,17 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 Erlass
@@ -701,6 +778,17 @@ Titel 3
 §3
 § 4 Abs. 3
 § 10 Abs. 1, b.
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 1, a.
+§ 3 Abs. 1, d.
+§ 8 Abs. 1
+§ 16a Abs. 1
+§ 16b Abs. 2
+§ 18 Abs. 1
+§ 21a
 
 Änderung
 Erstfassung
@@ -732,6 +820,17 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 1999 392
@@ -763,3 +862,14 @@ G 2011 70
 G 2011 135
 G 2011 135
 G 2011 135
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
+G 2016 83
