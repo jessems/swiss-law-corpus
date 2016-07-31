@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.250"
 title: "Prüfungsreglement Studiengang Sekundarstufe I"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/85029/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/85030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17235"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 216.250
 
 Prüfungsreglement Studiengang Sekundarstufe I
-vom 18. Juni 2014 (Stand 1. September 2014)
+vom 18. Juni 2014 (Stand 1. August 2016)
 
 Der Rat der Pädagogischen Hochschule St.Gallen
 erlässt
@@ -42,33 +42,9 @@ von der Ausbildung ausgeschlossen.
 
 Praktika können nicht kompensiert werden.
 
-Art. 2
+Art. 2*
 
-Fünftes Fach
-
-Ist ein Modul im 5. Fach nicht bestanden, muss dieses Fach abgewählt werden,
-falls dies aufgrund der Fächerwahl möglich ist.
-1
-
-Studierende der Abteilung phil. I, für die das 5. Fach verbindlich ist, müssen das
-nicht bestandene Modul kompensieren.
-2
-
-Studierende der Abteilung phil. II müssen je nach verbleibender Fächerwahl das
-Wirtschafts- oder Sozialpraktikum absolvieren.
-3
-
-1
-2
-3
-
-sGS 216.14.
-sGS 216.230.
-In Vollzug ab 1. September 2014.
-
-nGS 2015-023
-
-216.250
+…
 
 II. Eignungsüberprüfung
 Art. 3
@@ -81,6 +57,17 @@ Die Studierenden werden über Art, Inhalte und Anforderungen der ordentlichen
 und der vertieften Eignungsüberprüfung zu Beginn der berufspraktischen Ausbildung informiert.
 1
 
+1
+2
+3
+
+sGS 216.14.
+sGS 216.230.
+In Vollzug ab 1. September 2014.
+
+nGS 2015-023
+
+216.250
 Art. 4
 
 Bestehen
@@ -126,9 +113,6 @@ c) die Praktikumsverpflichtungen des ersten Studienjahrs erfüllt hat;
 d) die Gebühr für die Zwischenprüfung bezahlt hat.
 1
 
-2
-
-216.250
 Art. 8
 
 Modulabschlüsse
@@ -146,6 +130,9 @@ b) Pädagogik/Psychologie;
 c) Allgemeine Didaktik.
 1
 
+2
+
+216.250
 Art. 10
 
 Bestehen
@@ -161,6 +148,41 @@ Wiederholung
 
 Ist die Zwischenprüfung nicht bestanden, müssen die ungenügenden Teilprüfungen wiederholt werden.
 1
+
+Art. 11a*
+
+Grundkompetenz Deutsch
+
+Im Verlauf des ersten Studienjahrs findet eine Überprüfung der Deutschkompetenz statt.
+1
+
+Die Deutschprüfung umfasst Grundkompetenzen, die für das Unterrichten auf
+der Zielstufe relevant sind.
+2
+
+Die Prorektorin oder der Prorektor erlässt Weisungen über die Rahmenbedingungen.
+3
+
+Art. 11b*
+1
+
+Wiederholung und Ausschluss
+
+Eine nicht bestandene Deutschprüfung kann einmal wiederholt werden.
+
+Wer bei der Wiederholung die Deutschprüfung nicht besteht, wird von der Ausbildung ausgeschlossen.
+2
+
+Art. 11c*
+
+Ausserordentliche Deutschprüfung
+
+Die Prorektorin oder der Prorektor kann auch nach dem ersten Studienjahr eine
+ausserordentliche Überprüfung der Deutschkompetenzen anordnen.
+1
+
+Wer die ausserordentliche Deutschprüfung nicht besteht, wird von der Ausbildung ausgeschlossen.
+2
 
 IV. Berufspraktische Ausbildung
 Art. 12
@@ -178,6 +200,9 @@ sind.
 
 Die Praktika des ersten Studienjahrs sind Teil der Eignungsüberprüfung.
 
+3
+
+216.250
 Art. 13
 
 Bestehen
@@ -195,9 +220,6 @@ Nach dem ersten Studienjahr kann höchstens ein nicht bestandenes Praktikum
 wiederholt werden.
 1
 
-3
-
-216.250
 Wer ein zweites Praktikum nicht besteht, wird von der Ausbildung ausgeschlossen.
 2
 
@@ -237,24 +259,21 @@ b) die vorgeschriebenen Module abgeschlossen hat;
 c) die Masterarbeit bestanden hat.
 1
 
+4
+
+216.250
 Art. 18
 
 Noten im Masterdiplom
 
 Folgende Noten werden im Masterdiplom aufgeführt:
-a) Fachwissenschaft: je eine Note für die Fächer, in denen eine Lehrbefähigung
-angestrebt wird;
-b) Fach-/Bereichsdidaktik: Eine Note in einer Bereichsdidaktik und je eine Note
-Fachdidaktik mit curricularem Wissen in den restlichen Fächern, in denen
-eine Lehrbefähigung angestrebt wird;
+a)* je eine Note für die Fächer, in denen eine Lehrbefähigung angestrebt wird;
+b)* …
 c) Pädagogik/Psychologie;
 d) Allgemeine Didaktik;
 e) Masterarbeit (inkl. Titel der Arbeit).
 1
 
-4
-
-216.250
 2. Bachelor-Portfolio
 Art. 19
 
@@ -308,6 +327,9 @@ Die Masterarbeit ist bestanden, wenn sie mit wenigstens der Note 4,0 bewertet
 wurde.
 1
 
+5
+
+216.250
 Art. 24
 
 Wiederholung und Ausschluss
@@ -317,9 +339,6 @@ a) überarbeitet oder
 b) zu einem neuen Thema nochmals verfasst.
 1
 
-5
-
-216.250
 Im Fall einer Überarbeitung kann höchstens die genügende Note 4,0 erreicht werden.
 2
 
@@ -362,29 +381,93 @@ Der Vollzugsbeginn wird nicht aufgeführt.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 2
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 18, Abs. 1, a)
+Art. 18, Abs. 1, b)
 
 Änderungstyp
 Grunderlass
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
 
 nGS-Fundstelle
 2015-023
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 18.06.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+
+Vollzugsbeginn
 01.09.2014
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+
+Änderungstyp
+Grunderlass
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+
+nGS-Fundstelle
+2015-023
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 18.06.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+
+Vollzugsbeginn
 01.09.2014
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2015-023
+Art. 2
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 18, Abs. 1, a)
+Art. 18, Abs. 1, b)
 
 7
