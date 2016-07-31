@@ -3,475 +3,131 @@ jurisdiction: "GL"
 number: "IV B/11/5"
 title: "Weisung zur Schulgesundheitspflege"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/38814/de"
+version: "2016-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/5/versions/1919/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7612"
-format: "pdf"
+format: "lexwork"
 ---
 
 IV B/11/5
+
 Weisung zur Schulgesundheitspflege
-Vom 26. Juni 2012 (Stand 1. August 2015)
+
+Vom 26.06.2012 (Stand 01.08.2016)
 
 (Erlassen vom Departement Finanzen und Gesundheit am 26. Juni 2012)
-Art. 1
 
-Schulärztliche Untersuchungen
+###### Art. 1 Schulärztliche Untersuchungen
 
-1
+<sup>1</sup> Bei allen Lernenden erfolgt: \*
 
-Bei allen Lernenden erfolgt: *
-a. * die Untersuchung mit Schwergewicht auf Prüfung von Augen und Sehfähigkeit bei Eintritt des Kindes in die obligatorische Schulzeit (Kindergarten);
-b. * die Sechsjahres-Untersuchung sowie die Kontrolle des Impfstatus in
-der Unterstufe der Primarschule.
-c. * die Kontrolle des Impfstatus vor Austritt aus der obligatorischen
-Schulzeit.
-Art. 2
+- a. \* die Untersuchung schwergewichtig auf der Prüfung von Augen und Gehör bei Eintritt des Kinds in die obligatorische Schulzeit (Kindergarten);
+- b. \* die Sechsjahres-Untersuchung sowie die Kontrolle des Impfstatus in der ersten Klasse der Primarschule;
+- c. \* die Kontrolle des Impfstatus insbesondere betreffend Humane Pappillomavirus und Hepatitis B in der sechsten Klasse der Primarschule;
+- d. \* die Kontrolle des Impfstatus und ein Beratungsgespräch vor Austritt aus der obligatorischen Schulzeit.
 
-Impfungen
+###### Art. 2 Impfungen
 
-1
+<sup>1</sup> … \*
 
-…… *
-Das schriftliche Einverständnis der Erziehungsberechtigten und von urteilsfähigen Lernenden ist vor der Impfung einzuholen. *
-3
-Bei Lernenden ab dem zweitletzten obligatorischen Schuljahr wird von
-Urteilsfähigkeit ausgegangen. Diese ist aber von der Schulärztin oder vom
-Schularzt nach Massgabe von Artikel 16 des Zivilgesetzbuches einzelfallweise zu beurteilen, wenn unterschiedliche Haltungen von Erziehungsberechtigten und Lernenden vorliegen.
-4
-Die Erziehungsberechtigten sind bei Impfanfragen auf Artikel 9 Absatz 2
-der Verordnung hinzuweisen, wenn dieser aufgrund des Alters der Lernenden zur Anwendung gelangen könnte.
-2
+<sup>2</sup> Das schriftliche Einverständnis der Erziehungsberechtigten und von urteilsfähigen Lernenden ist vor der Impfung einzuholen. \*
 
-Art. 3
+<sup>3</sup> Bei Lernenden ab dem zweitletzten obligatorischen Schuljahr wird von Urteilsfähigkeit ausgegangen. Diese ist aber von der Schulärztin oder vom Schularzt nach Massgabe von Artikel 16 des Zivilgesetzbuches einzelfallweise zu beurteilen, wenn unterschiedliche Haltungen von Erziehungsberechtigten und Lernenden vorliegen.
 
-Dokumentation
+<sup>4</sup> Die Erziehungsberechtigten sind bei Impfanfragen auf Artikel 9 Absatz 2 der Verordnung hinzuweisen, wenn dieser aufgrund des Alters der Lernenden zur Anwendung gelangen könnte.
 
-1
+###### Art. 3 Dokumentation
 
-Die Ergebnisse der schulärztlichen Untersuchung und die durchgeführten
-Kontrollen des Impfstatus sind von der Schulärztin oder vom Schularzt im
-Gesundheitsheft festzuhalten. *
-2
-Gesundheitshefte, Impf- oder anderweitige Gesundheitsdokumentationen
-können von Schulärztinnen oder Schulärzten bei der Hauptabteilung Gesundheit kostenlos bezogen werden.
-3
-Die Erziehungsberechtigten haben das Gesundheitsheft aufzubewahren
-und für die Dokumentation von gesundheitspflegerischen Leistungen den
-Lernenden mitzugeben.
-4
-Feststellungen über Gebrechen, Krankheiten oder anderweitige gesundheitsschädigende Vorkommnisse teilen Schulärztin oder Schularzt den Erziehungsberechtigten mit; diese sind einzuladen, entsprechende Massnahmen zu ergreifen.
+<sup>1</sup> Die Ergebnisse der schulärztlichen Untersuchung und die durchgeführten Kontrollen des Impfstatus sind von der Schulärztin oder vom Schularzt im Gesundheitsheft festzuhalten. \*
+
+<sup>2</sup> Gesundheitshefte, Impf- oder anderweitige Gesundheitsdokumentationen können von Schulärztinnen oder Schulärzten bei der Hauptabteilung Gesundheit kostenlos bezogen werden.
+
+<sup>3</sup> Die Erziehungsberechtigten haben das Gesundheitsheft aufzubewahren und für die Dokumentation von gesundheitspflegerischen Leistungen den Lernenden mitzugeben.
+
+<sup>4</sup> Feststellungen über Gebrechen, Krankheiten oder anderweitige gesundheitsschädigende Vorkommnisse teilen Schulärztin oder Schularzt den Erziehungsberechtigten mit; diese sind einzuladen, entsprechende Massnahmen zu ergreifen.
+
+<sup>5</sup> Die Ergebnisse aus der Untersuchung gemäss Artikel 1 Buchstabe a werden der behandelnden Ärztin oder dem behandelnden Arzt von der Schulärztin oder vom Schularzt zur Kenntnis gebracht. \*
+
+###### Art. 4 Tarifliste
+
+<sup>1</sup> Die Vergütung der schulärztlichen Untersuchung gemäss Artikel 1 beträgt pro Lernende oder Lernenden: \*
+
+- a.–e. \* …
+- f. \* für die Untersuchung gemäss Buchstabe a:
+- g. \* für die Untersuchung gemäss Buchstabe b:
+- h. \* für die Untersuchung gemäss Buchstabe c:
+- i. \* für die Untersuchung gemäss Buchstabe d:
+
+<sup>2</sup> … \*
+
+###### Art. 5–6 \* …
+
+###### Art. 7 Inkrafttreten
+
+<sup>1</sup> Die Weisung tritt mit der Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit am 1. August 2012 in Kraft.
 
 SBE XII/4 318
 
-1
-
-IV B/11/5
-5
-
-Die Ergebnisse aus der Untersuchung gemäss Artikel 1 Buchstabe a werden der behandelnden Ärztin oder dem behandelnden Arzt von der
-Schulärztin oder vom Schularzt zur Kenntnis gebracht. *
-Art. 4
-
-Tarifliste
-
-1
-
-Die schulärztliche Untersuchung wird mit 45 Franken, die Kontrolle des
-Impfstatus mit 10 Franken pro Lernende oder Lernenden entschädigt. *
-a. * ……
-b. * ……
-c. * ……
-d. * ……
-e. * ……
-2
-…… *
-Art. 5 *
-
-……
-
-Art. 6 *
-
-……
-
-Art. 7
-
-Inkrafttreten
-
-1
-
-Die Weisung tritt mit der Verordnung über die Gesundheitspflege und die
-Zahnpflege während der obligatorischen Schulzeit am 1. August 2012 in
-Kraft.
-
-2
-
-IV B/11/5
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
-
-05.05.2015
-
-01.08.2015
-
-Art. 1 Abs. 1
-
-geändert
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 1 Abs. 1, a.
-
-geändert
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 1 Abs. 1, b.
-
-geändert
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 1 Abs. 1, c.
-
-geändert
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 2 Abs. 1
-
-aufgehoben
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 2 Abs. 2
-
-geändert
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 3 Abs. 1
-
-geändert
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 3 Abs. 5
-
-geändert
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 4 Abs. 1
-
-geändert
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 4 Abs. 1, a.
-
-aufgehoben
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 4 Abs. 1, b.
-
-aufgehoben
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 4 Abs. 1, c.
-
-aufgehoben
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 4 Abs. 1, d.
-
-aufgehoben
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 4 Abs. 1, e.
-
-aufgehoben
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 4 Abs. 2
-
-aufgehoben
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 5
-
-aufgehoben
-
-SBE 2015 12
-
-05.05.2015
-
-01.08.2015
-
-Art. 6
-
-aufgehoben
-
-SBE 2015 12
-
-3
-
-IV B/11/5
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Art. 1 Abs. 1
-
-05.05.2015
-
-01.08.2015
-
-geändert
-
-SBE 2015 12
-
-Art. 1 Abs. 1, a.
-
-05.05.2015
-
-01.08.2015
-
-geändert
-
-SBE 2015 12
-
-Art. 1 Abs. 1, b.
-
-05.05.2015
-
-01.08.2015
-
-geändert
-
-SBE 2015 12
-
-Art. 1 Abs. 1, c.
-
-05.05.2015
-
-01.08.2015
-
-geändert
-
-SBE 2015 12
-
-Art. 2 Abs. 1
-
-05.05.2015
-
-01.08.2015
-
-aufgehoben
-
-SBE 2015 12
-
-Art. 2 Abs. 2
-
-05.05.2015
-
-01.08.2015
-
-geändert
-
-SBE 2015 12
-
-Art. 3 Abs. 1
-
-05.05.2015
-
-01.08.2015
-
-geändert
-
-SBE 2015 12
-
-Art. 3 Abs. 5
-
-05.05.2015
-
-01.08.2015
-
-geändert
-
-SBE 2015 12
-
-Art. 4 Abs. 1
-
-05.05.2015
-
-01.08.2015
-
-geändert
-
-SBE 2015 12
-
-Art. 4 Abs. 1, a.
-
-05.05.2015
-
-01.08.2015
-
-aufgehoben
-
-SBE 2015 12
-
-Art. 4 Abs. 1, b.
-
-05.05.2015
-
-01.08.2015
-
-aufgehoben
-
-SBE 2015 12
-
-Art. 4 Abs. 1, c.
-
-05.05.2015
-
-01.08.2015
-
-aufgehoben
-
-SBE 2015 12
-
-Art. 4 Abs. 1, d.
-
-05.05.2015
-
-01.08.2015
-
-aufgehoben
-
-SBE 2015 12
-
-Art. 4 Abs. 1, e.
-
-05.05.2015
-
-01.08.2015
-
-aufgehoben
-
-SBE 2015 12
-
-Art. 4 Abs. 2
-
-05.05.2015
-
-01.08.2015
-
-aufgehoben
-
-SBE 2015 12
-
-Art. 5
-
-05.05.2015
-
-01.08.2015
-
-aufgehoben
-
-SBE 2015 12
-
-Art. 6
-
-05.05.2015
-
-01.08.2015
-
-aufgehoben
-
-SBE 2015 12
-
-4
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 26.06.2012 | 01.08.2012 | Erlass | Erstfassung | SBE XII/4 318 |
+| 05.05.2015 | 01.08.2015 | Art. 1 Abs. 1 | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 1 Abs. 1, a. | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 1 Abs. 1, b. | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 1 Abs. 1, c. | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 2 Abs. 1 | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 2 Abs. 2 | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 3 Abs. 1 | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 3 Abs. 5 | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 4 Abs. 1 | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 4 Abs. 1, a. | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 4 Abs. 1, b. | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 4 Abs. 1, c. | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 4 Abs. 1, d. | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 4 Abs. 1, e. | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 4 Abs. 2 | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 5 | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 6 | aufgehoben | SBE 2015 12 |
+| 20.12.2016 | 01.08.2016 | Art. 1 Abs. 1, a. | geändert | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 1 Abs. 1, b. | geändert | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 1 Abs. 1, c. | geändert | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 1 Abs. 1, d. | eingefügt | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 1 | geändert | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 1, f. | eingefügt | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 1, g. | eingefügt | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 1, h. | eingefügt | SBE 2016 33 |
+| 20.12.2016 | 01.08.2016 | Art. 4 Abs. 1, i. | eingefügt | SBE 2016 33 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.06.2012 | 01.08.2012 | Erstfassung | SBE XII/4 318 |
+| Art. 1 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 1 Abs. 1, a. | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 1 Abs. 1, a. | 20.12.2016 | 01.08.2016 | geändert | SBE 2016 33 |
+| Art. 1 Abs. 1, b. | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 1 Abs. 1, b. | 20.12.2016 | 01.08.2016 | geändert | SBE 2016 33 |
+| Art. 1 Abs. 1, c. | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 1 Abs. 1, c. | 20.12.2016 | 01.08.2016 | geändert | SBE 2016 33 |
+| Art. 1 Abs. 1, d. | 20.12.2016 | 01.08.2016 | eingefügt | SBE 2016 33 |
+| Art. 2 Abs. 1 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 2 Abs. 2 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 3 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 3 Abs. 5 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 4 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 4 Abs. 1 | 20.12.2016 | 01.08.2016 | geändert | SBE 2016 33 |
+| Art. 4 Abs. 1, a. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 4 Abs. 1, b. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 4 Abs. 1, c. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 4 Abs. 1, d. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 4 Abs. 1, e. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 4 Abs. 1, f. | 20.12.2016 | 01.08.2016 | eingefügt | SBE 2016 33 |
+| Art. 4 Abs. 1, g. | 20.12.2016 | 01.08.2016 | eingefügt | SBE 2016 33 |
+| Art. 4 Abs. 1, h. | 20.12.2016 | 01.08.2016 | eingefügt | SBE 2016 33 |
+| Art. 4 Abs. 1, i. | 20.12.2016 | 01.08.2016 | eingefügt | SBE 2016 33 |
+| Art. 4 Abs. 2 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 5 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 6 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
