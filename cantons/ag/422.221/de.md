@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.221"
 title: "Verordnung über die Kantonale Schule für Berufsbildung"
 lang: "de"
-version: "2015-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/2071/show_as_json"
+version: "2016-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/2246/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1348"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kantonale Schule für Berufsbildung
 
-Vom 07.11.2007 (Stand 01.03.2015)
+Vom 07.11.2007 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -92,7 +92,7 @@ beschliesst:
 
 ###### § 11 Ressourcensteuerung
 
-<sup>1</sup> Für die Mitarbeit im Rahmen des Triageprozesses, für den Unterricht, die Akquisition von Praktikumsplätzen, die Begleitung der Lernenden an den Praktikumsplätzen sowie für das Coaching der Lernenden und sonstige im Zusammenhang mit den Brückenangeboten stehende Leistungen, die von der Kantonalen Schule für Berufsbildung erbracht werden, stehen dieser pro Lernender oder Lernendem Ressourcen im Umfang von insgesamt 2,5 Lehrpersonenlektionen pro Woche zur Verfügung. \*
+<sup>1</sup> Für die Mitarbeit im Rahmen des Triageprozesses, für den Unterricht, die Akquisition von Praktikumsplätzen, die Begleitung der Lernenden an den Praktikumsplätzen sowie für das Coaching der Lernenden und sonstige im Zusammenhang mit den Brückenangeboten stehende Leistungen, die von der Kantonalen Schule für Berufsbildung erbracht werden, stehen dieser pro Lernender oder Lernendem Ressourcen im Umfang von insgesamt 2,4 Lehrpersonenlektionen pro Woche zur Verfügung. \*
 
 ###### § 12 Informationsaustausch
 
@@ -241,6 +241,7 @@ Dr. Grünenfelder
 | 14.01.2015 | 01.03.2015 | Titel 2.3. | aufgehoben | 2015/1-06 |
 | 14.01.2015 | 01.03.2015 | § 22 | aufgehoben | 2015/1-06 |
 | 14.01.2015 | 01.03.2015 | § 23 | aufgehoben | 2015/1-06 |
+| 25.11.2015 | 01.08.2016 | § 11 Abs. 1 | geändert | 2016/3-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -249,6 +250,7 @@ Dr. Grünenfelder
 | Erlass | 07.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 424 |
 | § 11 Abs. 1 | 09.05.2012 | 01.08.2012 | geändert | 2012/3-15 |
 | § 11 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
+| § 11 Abs. 1 | 25.11.2015 | 01.08.2016 | geändert | 2016/3-07 |
 | § 16 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
 | § 16 Abs. 2 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
 | § 16 Abs. 3 | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
