@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.31"
 title: "Gesetz über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/108043/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/108048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20400"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ Gesetz
 über das Dienstverhältnis und die Besoldung der
 Lehrpersonen an den gemeindlichen Schulen *
 (Lehrpersonalgesetz)
-Vom 21. Oktober 1976 (Stand 1. August 2013)
+Vom 21. Oktober 1976 (Stand 1. August 2016)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung1),
+gestützt auf § 41 Bst. b der Kantonsverfassung1), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -47,11 +47,10 @@ GS 20, 739
 412.31
 § 3*
 1
-Der Kanton gewährt den Gemeinden an ihre Aufwendungen für die Besoldungen der Schulleitungen sowie der Lehrpersonen der Vorschulstufe, der
-Primarstufe und der Sekundarstufe I eine einheitliche Normpauschale pro
-Schüler und Kalenderjahr, aufgeteilt in eine Pauschale für den Kindergarten
-und die Primarstufe sowie eine Pauschale für die Oberstufe. Der Regierungsrat legt diese Pauschalen erstmalig unter Berücksichtigung folgender
-Kriterien fest:
+Der Kanton gewährt den Gemeinden an ihre Aufwendungen für die Besoldungen der Schulleitungen sowie der Lehrpersonen der Kindergartenstufe,
+der Primarstufe und der Sekundarstufe I eine einheitliche Normpauschale
+pro Schülerin und Schüler und pro Kalenderjahr, aufgeteilt in eine Pauschale für den Kindergarten und die Primarstufe sowie eine Pauschale für die
+Oberstufe. Der Regierungsrat legt diese Pauschalen erstmalig unter Berücksichtigung folgender Kriterien fest: *
 a) Schülerzahlen;
 b) 50 % der gemeindlichen Aufwendungen für die subventionsberechtigten Besoldungen der auf diesen Stufen unterrichtenden Lehrpersonen
 sowie der Lehrpersonen mit einem entsprechenden Stufendiplom und
@@ -67,9 +66,9 @@ Der Regierungsrat passt die Pauschalen gemäss Absatz 1 und 2 analog zur
 Teuerungszulage an das Staatspersonal an.
 4
 Der Regierungsrat kann aus folgenden Gründen die Pauschalen den veränderten Verhältnissen anpassen:
-a) im Rahmen einer durch Gesetzesänderung beschlossenen generellen
-Reallohnerhöhung für einzelne oder alle Lehrerkategorien oder andere
-nicht kostenneutrale Änderung der Anstellungsbedingungen des Lehrpersonals;
+a) * im Rahmen einer durch Gesetzesänderung beschlossenen generellen
+Reallohnerhöhung für einzelne oder alle Kategorien von Lehrpersonen
+oder andere nicht kostenneutrale Änderung der Anstellungsbedingungen des Lehrpersonals;
 b) vom Kanton für alle Gemeinden verordnete Strukturänderungen;
 c) Neuerungen im Schulwesen, welche mit Mehrkosten verbunden und
 von den Gemeinden obligatorisch einzuführen sind.
@@ -101,7 +100,7 @@ mehr verpflichtet.
 
 …
 
-2. Besoldung der vollamtlichen Lehrer
+2. Besoldung der vollamtlichen Lehrpersonen *
 § 6
 1
 Die Einwohnergemeinden haben an die Lehrpersonen folgende Besoldungen auszurichten: *
@@ -120,11 +119,9 @@ Treue- und Erfahrungszulage
 6.
 allfällige Zulagen gemäss § 17.
 2
-Die einzelnen Lehrerkategorien werden entsprechend der Unterrichtsstufe
-wie folgt den Gehaltsklassen gemäss Personalgesetz1) zugeordnet: *
-A. Vorschulstufe
-a) Lehrpersonen mit Kindergartenlehrdiplom oder Bachelorabschluss für die Vorschulstufe: Klassen 10 – 13
-
+Die einzelnen Kategorien von Lehrpersonen werden entsprechend der Unterrichtsstufe wie folgt den Gehaltsklassen gemäss Personalgesetz 1) zugeordnet: *
+A. * Kindergartenstufe
+a) * Lehrpersonen mit Kindergartenlehrdiplom oder Bachelorabschluss für die Kindergartenstufe: Klassen 10 – 13
 1)
 
 BGS 154.21
@@ -132,22 +129,17 @@ BGS 154.21
 3
 
 412.31
-b)
-
-B.
-
-C.
-
-4
-
-Lehrpersonen für Deutschunterricht als Zweitsprache mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe oder Kindergartenlehrdiplom mit Unterstufenlehrdiplom: Klassen 12 – 15
-(Unterrichtszeit der Primarstufe)
+b) * Lehrpersonen für Deutschunterricht als Zweitsprache mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe oder Bachelor Kindergarten/Unterstufe: Klassen 12 – 15 (Unterrichtszeit
+der Primarstufe)
 c) Schulische Heilpädagoginnen und -pädagogen sowie Sonderschullehrpersonen mit Lehrdiplom in Schulischer Heilpädagogik, Masterabschluss für Schulische Heilpädagogik, Kleinklassenlehrdiplom oder Sonderschullehrdiplom: Klassen 13 – 16
 plus Zulage (Unterrichtszeit der Primarstufe)
-Primarstufe
-a) Lehrpersonen mit Primarlehrdiplom, Bachelorabschluss für die
-Primarstufe, Kindergartenlehrdiplom mit Unterstufenlehrdiplom
-oder Bachelorabschluss für die Vorschul- und Primarstufe: Klassen 12 – 15
+B. * Primarstufe und Grund- oder Basisstufe
+a) * Lehrpersonen mit Primarlehrdiplom, Bachelorabschluss für die
+Primarstufe oder Bachelor Kindergarten/Unterstufe: Klassen 12
+– 15
+a1) * Lehrpersonen mit Kindergartenlehrdiplom für den Unterricht auf
+der Grund- oder Basisstufe: Klassen 12 - 15 (Unterrichtszeit der
+Primarstufe)
 b) Fachlehrpersonen mit Lehrdiplom für Turnen und Sport, Bachelorabschluss für Turnen und Sport, Lehrdiplom für Textiles Werken oder Lehrdiplom für Bildnerisches Gestalten: Klassen 12 –
 15
 c) Kleinklassenlehrpersonen mit Primarlehrdiplom oder Bachelorabschluss für die Primarstufe: Klassen 12 – 15 plus Zulage
@@ -155,11 +147,13 @@ d) Schulische Heilpädagoginnen und -pädagogen, Kleinklassenlehrpersonen sowie 
 Schulischer Heilpädagogik, Masterabschluss für Schulische
 Heilpädagogik, Kleinklassenlehrdiplom oder Sonderschullehrdiplom: Klassen 13 – 16 plus Zulage
 e) Logopädinnen und Logopäden sowie Psychomotoriktherapeutinnen und -therapeuten mit Diplom in Logopädie bzw. Psychomotoriktherapie oder Bachelor für Logopädie bzw. Psychomotoriktherapie: Klassen 13 – 16 plus Zulage
-Sekundarstufe I
+C. Sekundarstufe I
 a) Lehrpersonen mit Sekundarlehrdiplom phil. I oder phil. II, Masterabschluss für die Sekundarstufe I, Diplom für die kooperative
 Oberstufe, Diplom für die Realschule, Diplom für die Werkschule, Diplom für Schulische Heilpädagogik, Masterabschluss für
 Schulische Heilpädagogik oder Sonderschullehrdiplom: Klassen
 15 – 18
+
+4
 
 412.31
 b)
@@ -222,32 +216,37 @@ Für die Erfüllung ihres beruflichen Auftrages wird die Lehrperson nach
 Massgabe der Unterrichtszeit besoldet.
 2
 Der ungekürzte Anspruch auf das gesetzliche Gehalt besteht bei folgender
-Unterrichtszeit:
-a) Für Kindergartenlehrpersonen: 20 1/2 Stunden
-b) Für Primarlehr- und Sonderschullehrpersonen sowie Logopädinnen
-und Logopäden: 22 1/2 Stunden
-c) Für Lehrpersonen für Textiles Werken und Hauswirtschaft: 21 3/4
-Stunden
-d) Für Lehrpersonen der Sekundarstufe I: 21 3/4 Stunden
+wöchentlicher Unterrichtszeit, wobei eine Lektion 45 Minuten dauert: *
+a) * für Kindergartenlehrpersonen: 28 Lektionen;
+b) * für Lehrpersonen der Primarstufe, Logopädinnen und Logopäden sowie Psychomotoriktherapeutinnen und -therapeuten: 30 Lektionen;
+c) * …
+d) * für Lehrpersonen der Sekundarstufe I: 29 Lektionen.
+2a
+Für die Lehrpersonen der Grund- oder Basisstufe gilt die Unterrichtszeit
+der Lehrpersonen auf der Primarstufe. *
 3
-Als Unterrichtszeit gilt auch die individuelle Förderung der Schüler sowie
-im Kindergarten und in den ersten vier Primarklassen der Unterricht mit
-Halbklassen. Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen. 45 Minuten pro Schulwoche und Klasse können auf der Primar- und
-Sekundarstufe I für die Aufgabe der Klassenlehrperson und in der 6. Primarklasse für Arbeiten im Zusammenhang mit dem Übertrittsverfahren angerechnet werden.
+Als Unterrichtszeit gilt auch *
+a) * die individuelle Förderung der Schüler auf der Kindergarten-, Primarund Sekundarstufe I;
+b) * der Unterricht mit Halbklassen im Kindergarten und in den ersten vier
+Primarklassen.
+Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen.
 4
-Für Arbeiten, die sich aus der integrativen Sonderschulung eines oder
-mehrerer Kinder in einer Klasse ergeben, kann die Klassenlehrperson auf
-der Vorschul-, Primar- und Sekundarstufe I 45 Minuten pro Schulwoche als
-Unterrichtszeit anrechnen. *
+Als Unterrichtszeit angerechnet werden: *
+a) * zwei Lektionen pro Klasse auf der Primar- und Sekundarstufe I für die
+Aufgabe der Klassenlehrperson;
 6
 
 412.31
+b) * eine Lektion in der 6. Primarklasse für Arbeiten im Zusammenhang
+mit dem Übertrittsverfahren;
+c) * eine Lektion für Klassenlehrpersonen auf der Kindergarten-, Primarund Sekundarstufe I für Arbeiten, die sich aus der integrativen Sonderschulung eines Kindes oder mehrerer Kinder in einer Klasse ergeben;
+d) * 30 Minuten pro Klasse auf der Kindergartenstufe für die Aufgabe der
+Klassenlehrperson.
 5
-
 Die Direktion für Bildung und Kultur kann in Absprache mit den gemeindlichen Schulbehörden Lehrpersonen für die Übernahme von Aufgaben im
 Auftrag und auf Kosten des Kantons vom Unterricht entlasten. Für eine
-Freistellung vom Unterricht von 45 Minuten während eines Schuljahres
-sind 50 Jahresarbeitsstunden zu leisten.
+Freistellung vom Unterricht von einer Lektion während eines Schuljahres
+sind 50 Jahresarbeitsstunden zu leisten. *
 § 7*
 1
 Die Einwohnergemeinden haben die Lehrpersonen der Musikschulen mindestens in nachstehende Besoldungsklassen einzureihen:
@@ -280,7 +279,12 @@ d) 12. – 15. Klasse: Lehrpersonen mit folgender musikpädagogischer
 Ausbildung
 1.
 SAJM-Fähigkeitsausweis C
+
+7
+
+412.31
 2.
+
 Fähigkeitsausweis für musikalische Früherziehung und Grundschulung
 3.
 Musikstudierende der Berufsausbildung nach Abschluss der
@@ -289,13 +293,7 @@ Theorie- und Pädagogikfächer
 Schulmusikdiplom I (für Theorie-, Chor- und Ensembleleitung)
 5.
 Blasmusik-Dirigentendiplom B (für Instrumentalunterricht)
-
-7
-
-412.31
-e)
-
-13. – 16. Klasse: Lehrpersonen mit konservatorischer Ausbildung im
+e) 13. – 16. Klasse: Lehrpersonen mit konservatorischer Ausbildung im
 Unterrichtsfach
 1.
 Absolventen staatlich anerkannter Musikberufsschulen mit Teilabschluss im Hauptfach oder mit gleichwertigem Spezialausweis
@@ -339,14 +337,15 @@ Die Lehrpersonen der gemeindlichen Musikschulen haben Anspruch auf
 das gesetzliche Gehalt bei folgenden Unterrichtszeiten:
 a) bei Instrumentalunterricht: 29 Lektionen zu 60 Minuten
 b) bei der musikalischen Grundschulung: 29 Lektionen zu 45 Minuten
-2
-Bei der Unterrichtszeit für die Lehrpersonen, die musikalische Grundschulung erteilen, ist berücksichtigt, dass sie im Sinne von § 4 dieses Gesetzes
-zur Mitwirkung bei der Gestaltung und Weiterentwicklung der Schule sowie
-für gemeindliche und schulhausinterne Weiterbildung beigezogen werden.
 
 8
 
 412.31
+2
+
+Bei der Unterrichtszeit für die Lehrpersonen, die musikalische Grundschulung erteilen, ist berücksichtigt, dass sie im Sinne von § 4 dieses Gesetzes
+zur Mitwirkung bei der Gestaltung und Weiterentwicklung der Schule sowie
+für gemeindliche und schulhausinterne Weiterbildung beigezogen werden.
 § 9*
 1
 Die Gemeinden können Lehrpersonen nach einer zwölfjährigen Unterrichtstätigkeit und zum zweiten Mal nach weiteren zwölf Jahren Unterricht
@@ -389,13 +388,13 @@ e) Teuerungszulage.
 
 …
 
+9
+
+412.31
 § 16 *
 
 …
 
-9
-
-412.31
 3. Andere Besoldungen
 § 17 *
 1
@@ -403,7 +402,11 @@ Es werden folgende jährliche Zulagen zum Jahresgehalt gemäss § 6 Abs. 2
 ausgerichtet an:
 a) * Kleinklassen- und Sonderschullehrpersonen sowie Logopädinnen und
 Logopäden: Fr. 3 417.–
-b) Lehrpersonen, welche in einer drei- oder mehrklassigen Schule unterrichten: Fr. 2 605.–
+b) * Lehrpersonen, welche in einer drei- oder mehrklassigen Abteilung auf
+einer Schulstufe unterrichten, mit Ausnahme der Lehrpersonen der
+Grund- oder Basisstufe: Fr. 2 605.–
+c) * Kindergartenlehrpersonen, welche die Funktion der Klassenlehrperson
+ausüben: 2,4 % des aktuellen Bruttojahresgehalts.
 § 18 *
 1
 Der Regierungsrat erlässt Richtlinien über die subventionsberechtigten Tätigkeiten von Lehrpersonen für Schulleitungsaufgaben.
@@ -426,12 +429,6 @@ Lehrpersonen, welche am 31. Dezember 2007 aufgrund des bisherigen
 Lehrerbesoldungsgesetzes in eine höhere Gehaltsklasse und -stufe eingereiht sind, bleiben solange in der betreffenden Gehaltsklasse und -stufe, bis
 die Gehaltseinreihung nach neuem Gesetz höher ist.
 
-5. Schlussbestimmung
-§ 22
-1
-Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der
-Kantonsverfassung auf den 1. Januar 1977 in Kraft.
-
 1)
 
 10
@@ -439,8 +436,12 @@ Kantonsverfassung auf den 1. Januar 1977 in Kraft.
 obsolet
 
 412.31
+5. Schlussbestimmung
+§ 22
+1
+Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der
+Kantonsverfassung auf den 1. Januar 1977 in Kraft.
 2
-
 Auf denselben Zeitpunkt werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere:
 1.
 das Gesetz über die Besoldung der Lehrer an den Volksschulen vom
@@ -661,26 +662,171 @@ Beschluss
 31.01.2008
 06.05.2010
 23.05.2013
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
 
 Inkrafttreten
 01.01.2008
 01.08.2010
 01.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 § 21bis
 § 6ter Abs. 4
 § 6 Abs. 2, D., a)
+Ingress
+§ 6 Abs. 2, B.
+§ 6 Abs. 2, B., a1)
+§ 6ter Abs. 2a
+§ 17 Abs. 1, b)
+Ingress
+§ 3 Abs. 1
+§ 3 Abs. 4, a)
+Titel 2.
+§ 6 Abs. 2
+§ 6 Abs. 2, A.
+§ 6 Abs. 2, A., a)
+§ 6 Abs. 2, A., b)
+§ 6 Abs. 2, B., a)
+§ 6ter Abs. 2
+§ 6ter Abs. 2, a)
+§ 6ter Abs. 2, b)
+§ 6ter Abs. 2, c)
+§ 6ter Abs. 2, d)
+§ 6ter Abs. 3
+§ 6ter Abs. 3, a)
+§ 6ter Abs. 3, b)
+§ 6ter Abs. 4
+§ 6ter Abs. 4, a)
+§ 6ter Abs. 4, b)
+§ 6ter Abs. 4, c)
+§ 6ter Abs. 4, d)
+§ 6ter Abs. 5
+§ 17 Abs. 1, c)
 
 Änderung
 totalrevidiert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 GS Fundstelle
 GS 29, 693
 GS 30, 531
 GS 2013/046
+GS 2015/065
+GS 2015/065
+GS 2015/065
+GS 2015/065
+GS 2015/065
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
 
 13
 
@@ -690,17 +836,29 @@ GS 2013/046
 Element
 Erlass
 Erlasstitel
+Ingress
+Ingress
 §1
 § 1 Abs. 2
 §2
 §3
+§ 3 Abs. 1
+§ 3 Abs. 4, a)
 §4
 §4
 §5
 § 5bis
 § 5ter
+Titel 2.
 § 6 Abs. 1
 § 6 Abs. 2
+§ 6 Abs. 2
+§ 6 Abs. 2, A.
+§ 6 Abs. 2, A., a)
+§ 6 Abs. 2, A., b)
+§ 6 Abs. 2, B.
+§ 6 Abs. 2, B., a)
+§ 6 Abs. 2, B., a1)
 § 6 Abs. 2, D., a)
 § 6 Abs. 3
 § 6 Abs. 5
@@ -710,7 +868,179 @@ Erlasstitel
 § 6 Abs. 9
 § 6bis
 § 6ter
+§ 6ter Abs. 2
+§ 6ter Abs. 2, a)
+
+14
+
+Beschluss
+21.10.1976
+30.08.2007
+02.04.2015
+02.07.2015
+30.08.2007
+31.01.2008
+30.08.2007
+30.08.2007
+02.07.2015
+02.07.2015
+30.08.2007
+31.01.2008
+30.08.2007
+30.08.2007
+30.08.2007
+02.07.2015
+03.05.2007
+31.01.2008
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.04.2015
+02.07.2015
+02.04.2015
+23.05.2013
+31.01.2008
+31.01.2008
+01.09.1994
+31.01.2008
+01.09.1994
+31.01.2008
+31.01.2008
+31.01.2008
+02.07.2015
+02.07.2015
+
+Inkrafttreten
+01.01.1977
+01.01.2008
+01.08.2016
+01.08.2016
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.08.2016
+01.08.2016
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.08.2016
+01.08.2007
+01.01.2008
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2013
+01.01.2008
+01.01.2008
+01.01.1995
+01.01.2008
+01.01.1995
+01.01.2008
+01.01.2008
+01.01.2008
+01.08.2016
+01.08.2016
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+
+GS Fundstelle
+GS 20, 739
+GS 29, 373
+GS 2015/065
+GS 2015/043
+GS 29, 373
+GS 29, 693
+GS 29, 373
+GS 29, 373
+GS 2015/043
+GS 2015/043
+GS 29, 373
+GS 29, 693
+GS 29, 373
+GS 29, 373
+GS 29, 373
+GS 2015/043
+GS 29, 267
+GS 29, 693
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/065
+GS 2015/043
+GS 2015/065
+GS 2013/046
+GS 29, 693
+GS 29, 693
+GS 24, 535
+GS 29, 693
+GS 24, 535
+GS 29, 693
+GS 29, 693
+GS 29, 693
+GS 2015/043
+GS 2015/043
+
+412.31
+Element
+§ 6ter Abs. 2, b)
+§ 6ter Abs. 2, c)
+§ 6ter Abs. 2, d)
+§ 6ter Abs. 2a
+§ 6ter Abs. 3
+§ 6ter Abs. 3, a)
+§ 6ter Abs. 3, b)
 § 6ter Abs. 4
+§ 6ter Abs. 4
+§ 6ter Abs. 4, a)
+§ 6ter Abs. 4, b)
+§ 6ter Abs. 4, c)
+§ 6ter Abs. 4, d)
+§ 6ter Abs. 5
 §7
 §8
 §9
@@ -723,34 +1053,28 @@ Erlasstitel
 § 16
 § 17
 § 17 Abs. 1, a)
+§ 17 Abs. 1, b)
+§ 17 Abs. 1, c)
 § 18
-
-14
+§ 19
+§ 20
+§ 21bis
 
 Beschluss
-21.10.1976
-30.08.2007
-30.08.2007
-31.01.2008
-30.08.2007
-30.08.2007
-30.08.2007
-31.01.2008
-30.08.2007
-30.08.2007
-30.08.2007
-03.05.2007
-31.01.2008
-23.05.2013
-31.01.2008
-31.01.2008
-01.09.1994
-31.01.2008
-01.09.1994
-31.01.2008
-31.01.2008
-31.01.2008
+02.07.2015
+02.07.2015
+02.07.2015
+02.04.2015
+02.07.2015
+02.07.2015
+02.07.2015
 06.05.2010
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
+02.07.2015
 30.08.2007
 30.08.2007
 30.08.2007
@@ -763,32 +1087,28 @@ Beschluss
 30.08.2007
 01.09.1994
 17.12.1998
+02.04.2015
+02.07.2015
+31.01.2008
+30.08.2007
+30.08.2007
 31.01.2008
 
 Inkrafttreten
-01.01.1977
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.08.2007
-01.01.2008
-01.08.2013
-01.01.2008
-01.01.2008
-01.01.1995
-01.01.2008
-01.01.1995
-01.01.2008
-01.01.2008
-01.01.2008
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 01.08.2010
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 01.01.2008
 01.01.2008
 01.01.2008
@@ -801,31 +1121,27 @@ Inkrafttreten
 01.01.2008
 01.01.1995
 01.08.2000
+01.08.2016
+01.08.2016
+01.01.2008
+01.01.2008
+01.01.2008
 01.01.2008
 
 Änderung
-Erstfassung
-geändert
-totalrevidiert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
 geändert
 aufgehoben
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 totalrevidiert
 totalrevidiert
@@ -839,32 +1155,28 @@ aufgehoben
 aufgehoben
 totalrevidiert
 geändert
+geändert
+eingefügt
+totalrevidiert
+aufgehoben
+aufgehoben
 totalrevidiert
 
 GS Fundstelle
-GS 20, 739
-GS 29, 373
-GS 29, 373
-GS 29, 693
-GS 29, 373
-GS 29, 373
-GS 29, 373
-GS 29, 693
-GS 29, 373
-GS 29, 373
-GS 29, 373
-GS 29, 267
-GS 29, 693
-GS 2013/046
-GS 29, 693
-GS 29, 693
-GS 24, 535
-GS 29, 693
-GS 24, 535
-GS 29, 693
-GS 29, 693
-GS 29, 693
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/065
+GS 2015/043
+GS 2015/043
+GS 2015/043
 GS 30, 531
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2015/043
 GS 29, 373
 GS 29, 373
 GS 29, 373
@@ -877,30 +1189,9 @@ GS 29, 373
 GS 29, 373
 GS 24, 535
 GS 26, 305
+GS 2015/065
+GS 2015/043
 GS 29, 693
-
-412.31
-Element
-§ 19
-§ 20
-§ 21bis
-
-Beschluss
-30.08.2007
-30.08.2007
-31.01.2008
-
-Inkrafttreten
-01.01.2008
-01.01.2008
-01.01.2008
-
-Änderung
-aufgehoben
-aufgehoben
-totalrevidiert
-
-GS Fundstelle
 GS 29, 373
 GS 29, 373
 GS 29, 693
