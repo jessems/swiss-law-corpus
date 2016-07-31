@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.212"
 title: "Verordnung des Regierungsrates über die berufliche Grundbildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.212/versions/1118/show_as_json"
+version: "2016-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.212/versions/1312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17970"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates über die berufliche Grundbildung
 
 (BbG)
 
-vom 25.11.2014 (Stand 01.01.2015)
+vom 25.11.2014 (Stand 01.08.2016)
 
 # 1. Unterricht an den Berufsfachschulen
 
@@ -62,7 +62,7 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 <sup>2</sup> Fremdsprachenaufenthalte werden von der Berufsfachschule begleitet und betreut.
 
-<sup>3</sup> Die Kosten für den Schulunterricht im Sprachgebiet gehen zu Lasten der Berufsfachschule. Reise und Unterkunft bezahlen die Lernenden.
+<sup>3</sup> Die Berufsfachschule beteiligt sich an den Kosten für den Schulunterricht im Sprachgebiet. Das Departement regelt die Höhe der Kostenbeteiligung. Reise und Unterkunft bezahlen die Lernenden. \*
 
 ###### § 7 Exkursionen
 
@@ -311,8 +311,6 @@ vom 25.11.2014 (Stand 01.01.2015)
 
 <sup>3</sup> Wird für die Validierung, insbesondere für die Dossiererstellung und das Coaching, eine private Stelle beigezogen, zahlt der Interessent oder die Interessentin diese Leistung selbst.
 
-*Diese Verordnung tritt auf den 1. Januar 2015 in Kraft.*
-
 48/2014
 
 # Änderungstabelle - Nach Paragraph
@@ -320,6 +318,7 @@ vom 25.11.2014 (Stand 01.01.2015)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
+| § 6 Abs. 3 | 08.08.2016 | 01.08.2016 | geändert | 32/2016 |
 
 [^1]: SR 412.101
 [^2]: SR 220
