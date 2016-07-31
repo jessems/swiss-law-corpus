@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.14"
 title: "Studienordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/82869/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/82870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16787"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 216.14
 
 Studienordnung der Pädagogischen Hochschule St.Gallen*
-vom 11. April 2008 (Stand 1. September 2014)
+vom 11. April 2008 (Stand 1. August 2016)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
@@ -155,17 +155,16 @@ II Ziff. 4 dieses Erlasses.
 2
 
 Art. 7
-1
 
 Studienjahr und Semesterstrukturen
 
-Ein Studienjahr umfasst Herbstsemester und Frühjahrssemester.
+Ein Studienjahr umfasst Herbstsemester und Frühjahrssemester. Das Herbstsemester beginnt in den Kalenderwochen 36 bis 38 (September), das Frühjahrssemester in Kalenderwoche 8 (Februar).*
+1
 
-Herbstsemester und Frühjahrssemester werden durch zwei Blockwochen unterbrochen.
+Herbstsemester und Frühjahrssemester werden durch Blockwochen unterbrochen.*
 2
 
-In den Zwischensemesterzeiten können Blockwochen, berufspraktische Studien,
-Prüfungen und weitere Lehrveranstaltungen stattfinden.
+In der vorlesungsfreien Zeit können Blockwochen, berufspraktische Studien, Prüfungen und weitere Lehrveranstaltungen stattfinden.*
 3
 
 Art. 8
@@ -486,6 +485,9 @@ Art. 3
 Gliederungstitel 2.2.
 Art. 5
 Art. 6
+Art. 7, Abs. 1
+Art. 7, Abs. 2
+Art. 7, Abs. 3
 Art. 9
 Gliederungstitel 2.3.
 Art. 12
@@ -520,6 +522,9 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -552,6 +557,9 @@ nGS-Fundstelle
 47–120
 47–120
 47–120
+2016-087
+2016-087
+2016-087
 47–120
 47–120
 45–87
@@ -585,6 +593,9 @@ Erlassdatum
 14.06.2012
 14.06.2012
 14.06.2012
+01.07.2016
+01.07.2016
+01.07.2016
 14.06.2012
 14.06.2012
 29.04.2010
@@ -618,6 +629,9 @@ keine Angabe
 01.09.2012
 01.09.2012
 01.09.2012
+01.08.2016
+01.08.2016
+01.08.2016
 01.09.2012
 01.09.2012
 keine Angabe
@@ -636,36 +650,14 @@ keine Angabe
 01.09.2012
 01.09.2012
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
+9
 
-nGS-Fundstelle
-43–113
-45–87
-45–87
-
+216.14
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 11.04.2008
 29.04.2010
 29.04.2010
-
-Vollzugsbeginn
-01.09.2007
-keine Angabe
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 2
-Art. 12
-
-9
-
-216.14
-Erlassdatum
 29.04.2010
 14.06.2012
 14.06.2012
@@ -694,10 +686,16 @@ Erlassdatum
 18.06.2014
 18.06.2014
 18.06.2014
+01.07.2016
+01.07.2016
+01.07.2016
 
 10
 
 Vollzugsbeginn
+01.09.2007
+keine Angabe
+keine Angabe
 keine Angabe
 01.09.2012
 01.09.2012
@@ -726,8 +724,14 @@ keine Angabe
 01.09.2014
 01.09.2014
 01.09.2014
+01.08.2016
+01.08.2016
+01.08.2016
 
 Bestimmung
+Erlass
+Art. 2
+Art. 12
 Art. 23bis
 Erlasstitel
 Art. 1
@@ -756,8 +760,14 @@ Art. 24
 Art. 13, Abs. 1
 Art. 16, Abs. 1, b)
 Art. 18, Abs. 1, c)
+Art. 7, Abs. 1
+Art. 7, Abs. 2
+Art. 7, Abs. 3
 
 Änderungstyp
+Grunderlass
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -786,8 +796,14 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
+43–113
+45–87
+45–87
 45–87
 47–120
 47–120
@@ -816,3 +832,6 @@ nGS-Fundstelle
 2014-064
 2014-064
 2014-064
+2016-087
+2016-087
+2016-087
