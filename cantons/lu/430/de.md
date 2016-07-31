@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "430"
 title: "Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/430/versions/2835/show_as_json"
+version: "2016-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/430/versions/2872/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10104"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Berufsbildung und die Weiterbildung
 
 (BWG)
 
-vom 12.09.2005 (Stand 01.08.2013)
+vom 12.09.2005 (Stand 01.08.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -230,6 +230,12 @@ Grafik gemäss Anhang 2
 <sup>1</sup> Die Lehrpersonen arbeiten mit den Lernenden, den anderen Lehrpersonen, der Schulleitung und den Organen der Trägerschaft, in der beruflichen Grundbildung überdies mit den Berufsbildnerinnen und Berufsbildnern in den Lehrbetrieben, den Organisationen der Arbeitswelt, den Erziehungsberechtigten, der zuständigen Dienststelle[^4] und den schulischen Diensten zusammen.
 
 <sup>2</sup> Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und Pflichten der Zusammenarbeit wie die Lehrpersonen.
+
+###### § 24a \* Verbot der Unterrichtstätigkeit
+
+<sup>1</sup> Lehrpersonen und Fachpersonen der schulischen Dienste, denen die persönlichen Eigenschaften zur Erfüllung des Bildungs- und Erziehungsauftrags der Berufs- und der Weiterbildung fehlen, wird die Tätigkeit an Schulen im Kanton Luzern verboten.
+
+<sup>2</sup> Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulbehörden oder von Amtes wegen.
 
 # 6 Berufsbildnerinnen und Berufsbildner
 
@@ -511,8 +517,8 @@ K 2005 2243 | G 2006 97
 
 # Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/169)
-- [Anhang 2: Grafik § 7](https://srl.lu.ch/api/annex_document_dictionaries/170)
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/310)
+- [Anhang 2: Grafik § 7](https://srl.lu.ch/api/annex_document_dictionaries/311)
 
 # Änderungstabelle - nach Paragraf
 
@@ -523,6 +529,7 @@ K 2005 2243 | G 2006 97
 | § 3 Abs. 3 | 10.12.2012 | 01.08.2013 | geändert | G 2013 133 |
 | § 6 | 06.11.2007 | 20.01.2008 | Titel geändert | G 2008 3 |
 | § 11 Abs. 1, a. | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 24a | 14.03.2016 | 01.08.2016 | eingefügt | G 2016 73 |
 | § 32 Abs. 1 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 36 Abs. 1, c . | 06.11.2007 | 20.01.2008 | aufgehoben | G 2008 3 |
 | § 36 Abs. 1, d . | 06.11.2007 | 20.01.2008 | aufgehoben | G 2008 3 |
@@ -563,6 +570,7 @@ K 2005 2243 | G 2006 97
 | 11.03.2013 | 01.08.2013 | § 48 Abs. 1 | geändert | G 2013 225 |
 | 11.03.2013 | 01.08.2013 | § 48 Abs. 2 | geändert | G 2013 225 |
 | 11.03.2013 | 01.08.2013 | § 48 Abs. 4 | geändert | G 2013 225 |
+| 14.03.2016 | 01.08.2016 | § 24a | eingefügt | G 2016 73 |
 
 [^1]: GR 2005 934
 [^2]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
