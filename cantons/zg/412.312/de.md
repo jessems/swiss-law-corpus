@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.312"
 title: "Verordnung betreffend Pauschalbeiträge an die Besoldungen des gemeindlichen Lehrpersonals"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/115880/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/115888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21191"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 betreffend Pauschalbeiträge an die Besoldungen des
 gemeindlichen Lehrpersonals und an die Privatschulen
 (Schulsubventions-Verordnung)
-Vom 25. November 2008 (Stand 1. September 2010)
+Vom 25. November 2008 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 1 und 2 des Gesetzes über das Dienstverhältnis und die
@@ -27,16 +27,16 @@ beschliesst:
 § 1
 Normpauschalen
 1
-Die Normpauschalen an die Aufwendungen der Gemeinden für die Besoldungen der Schulleitungen sowie der Lehrpersonen der Vorschul-, Primarund Sekundarstufe I (exkl. Lehrpersonen der Musikschulen) werden wie
-folgt festgelegt:
-a) * Fr. 5103.– pro Schülerin bzw. Schüler der Vorschul- und der Primarstufe;
-b) * Fr. 8898.– pro Schülerin bzw. Schüler der Sekundarstufe I.
+Die Normpauschalen an die Aufwendungen der Gemeinden für die Besoldungen der Schulleitungen sowie der Lehrpersonen der Kindergarten-, Primar- und Sekundarstufe I (exkl. Lehrpersonen der Musikschulen) werden
+wie folgt festgelegt: *
+a) * Fr. 5200.– pro Schülerin bzw. Schüler der Kindergarten- und der Primarstufe;
+b) * Fr. 9054.– pro Schülerin bzw. Schüler der Sekundarstufe I.
 2
 Die Normpauschalen an die zugerischen Privatschulen gemäss § 78 Abs. 2
 des Schulgesetzes betragen:
-a) * Fr. 2551.– pro Zuger Schülerin bzw. Schüler der Vorschul- und der
-Primarstufe;
-b) * Fr. 4449.– pro Zuger Schülerin bzw. Schüler der Sekundarstufe I.
+a) * Fr. 2599.– pro Zuger Schülerin bzw. Schüler der Kindergarten- und
+der Primarstufe;
+b) * Fr. 4527.– pro Zuger Schülerin bzw. Schüler der Sekundarstufe I.
 
 1)
 2)
@@ -52,11 +52,10 @@ GS 29, 979
 § 2
 Berechnungsgrundlagen
 1
-Grundlage für die Berechnung der Normpauschale Vorschulstufe/Primarstufe sind 50 % folgender subventionsberechtigten Aufwendungen aller
-Gemeinden des Kalenderjahres 2007:
-a) Besoldungen der Lehrpersonen der Vorschulstufe und der Primarstufe
-(Lehrerbesoldungsgesetz Stand 2003) inkl. des Schulleitungspools,
-des Schulbetriebs- und Schulentwicklungspools und des Pools für Integrative Schulungsformen;
+Grundlage für die Berechnung der Normpauschale Kindergartenstufe/Primarstufe sind 50 % folgender subventionsberechtigten Aufwendungen aller
+Gemeinden des Kalenderjahres 2007: *
+a) * Besoldungen der Lehrpersonen der Kindergartenstufe und der Primarstufe (Lehrerbesoldungsgesetz Stand 2003) inkl. des Schulleitungspools, des Schulbetriebs- und Schulentwicklungspools und des Pools
+für Integrative Schulungsformen;
 b) 60 % der Besoldungen der Lehrpersonen Textiles Werken/Hauswirtschaft (Lehrerbesoldungsgesetz Stand 2003);
 c) Besoldungen der Logopädie- und Psychomotoriktherapeutinnen und
 -therapeuten (Lehrerbesoldungsgesetz Stand 2003);
@@ -97,9 +96,9 @@ dieses Paragraphen sind auch die Aufwendungen der Gemeinden für die Familienzul
 § 3 Abs. 2 des bisherigen Lehrerbesoldungsgesetzes berücksichtigt.
 6
 Die erstmalige Berechnung der beiden Normpauschalen bemisst sich nach
-der Anzahl Schülerinnen und Schüler der Vorschul- und der Primarstufe
+der Anzahl Schülerinnen und Schüler der Kindergarten- und der Primarstufe
 bzw. der Sekundarstufe I aller gemeindlichen Schulen am 15. September
-2007.
+2007. *
 § 3
 Jahreswochenstunden-Pauschale
 1
@@ -174,35 +173,85 @@ Beschluss
 25.11.2008
 11.08.2009
 24.08.2010
-24.08.2010
-24.08.2010
-24.08.2010
-07.09.2010
 
 Inkrafttreten
 01.01.2008
 01.01.2009
 01.08.2010
+
+24.08.2010
+
 01.08.2010
+
+24.08.2010
+
 01.08.2010
+
+24.08.2010
+
 01.08.2010
+
+07.09.2010
+
 01.09.2010
+
+12.07.2016
+12.07.2016
+
+01.08.2016
+01.08.2016
+
+12.07.2016
+
+01.08.2016
+
+12.07.2016
+
+01.08.2016
+
+12.07.2016
+
+01.08.2016
+
+12.07.2016
+12.07.2016
+
+01.08.2016
+01.08.2016
+
+12.07.2016
+
+01.08.2016
 
 Element
 Erlass
 § 3 Abs. 1
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, b)
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, b)
-§ 5 Abs. 1, a)
+§ 1 Abs. 1,
+a)
+§ 1 Abs. 1,
+b)
+§ 1 Abs. 2,
+a)
+§ 1 Abs. 2,
+b)
+§ 5 Abs. 1,
+a)
+§ 1 Abs. 1
+§ 1 Abs. 1,
+a)
+§ 1 Abs. 1,
+b)
+§ 1 Abs. 2,
+a)
+§ 1 Abs. 2,
+b)
+§ 2 Abs. 1
+§ 2 Abs. 1,
+a)
+§ 2 Abs. 6
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 
@@ -210,10 +259,50 @@ GS Fundstelle
 GS 29, 979
 GS 30, 247
 GS 30, 571
+
+geändert
+
 GS 30, 571
+
+geändert
+
 GS 30, 571
+
+geändert
+
 GS 30, 571
+
+geändert
+
 GS 30, 591
+
+geändert
+geändert
+
+GS 2016/028
+GS 2016/028
+
+geändert
+
+GS 2016/028
+
+geändert
+
+GS 2016/028
+
+geändert
+
+GS 2016/028
+
+geändert
+geändert
+
+GS 2016/028
+GS 2016/028
+
+geändert
+
+GS 2016/028
 
 5
 
@@ -222,10 +311,18 @@ GS 30, 591
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 1 Abs. 1
+§ 1 Abs. 1, a)
 § 1 Abs. 1, a)
 § 1 Abs. 1, b)
+§ 1 Abs. 1, b)
+§ 1 Abs. 2, a)
 § 1 Abs. 2, a)
 § 1 Abs. 2, b)
+§ 1 Abs. 2, b)
+§ 2 Abs. 1
+§ 2 Abs. 1, a)
+§ 2 Abs. 6
 § 3 Abs. 1
 § 5 Abs. 1, a)
 
@@ -233,19 +330,35 @@ Erlass
 
 Beschluss
 25.11.2008
+12.07.2016
 24.08.2010
+12.07.2016
 24.08.2010
+12.07.2016
 24.08.2010
+12.07.2016
 24.08.2010
+12.07.2016
+12.07.2016
+12.07.2016
+12.07.2016
 11.08.2009
 07.09.2010
 
 Inkrafttreten
 01.01.2008
+01.08.2016
 01.08.2010
+01.08.2016
 01.08.2010
+01.08.2016
 01.08.2010
+01.08.2016
 01.08.2010
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 01.01.2009
 01.09.2010
 
@@ -257,12 +370,28 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 29, 979
+GS 2016/028
 GS 30, 571
+GS 2016/028
 GS 30, 571
+GS 2016/028
 GS 30, 571
+GS 2016/028
 GS 30, 571
+GS 2016/028
+GS 2016/028
+GS 2016/028
+GS 2016/028
 GS 30, 247
 GS 30, 591
