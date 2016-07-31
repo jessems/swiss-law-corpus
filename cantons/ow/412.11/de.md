@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "412.11"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/412.11/versions/147/show_as_json"
+version: "2016-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/412.11/versions/1094/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13373"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Volksschulverordnung
 
-vom 16.03.2006 (Stand 01.01.2012)
+vom 16.03.2006 (Stand 01.08.2016)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -122,6 +122,14 @@ beschliesst:
 
 <sup>4</sup> Ein früherer Kindergarteneintritt ist auf Antrag der Erziehungsberechtigten möglich, sofern dies dem Wohl des Kindes entspricht. Die Schulleitung entscheidet über den Antrag.
 
+###### Art. 12a \* Basisstufe
+
+<sup>1</sup> Anstelle der Führung eines Kindergartens mit anschliessender Unterstufe (1. und 2. Klasse Primarschule) können die Einwohnergemeinden ausnahmsweise eine Basisstufe führen. Diese umfasst zwei Jahre Kindergarten und Unterstufe.
+
+<sup>2</sup> Die Führung der Basisstufe ist auf die Aussenschulen beschränkt.
+
+<sup>3</sup> Der Regierungsrat kann weitere Einzelheiten, insbesondere zur Organisation, zu den Lehrplänen und zur Ausbildung der Lehrpersonen, in Ausführungsbestimmungen regeln.
+
 ###### Art. 13 Übertritt in die Primarschule
 
 <sup>1</sup> Kinder, welche bis zum 30. Juni das sechste Altersjahr erreicht haben, treten auf Beginn des nächsten Schuljahres in die Primarschule ein.
@@ -196,11 +204,14 @@ beschliesst:
 
 Ursprüngliche Fundstelle: OGS 2006, 95
 
+Ursprüngliches Inkrafttreten: 1. August 2006 (OGS 2006, 46)
+
 geändert durch
 
 - Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 98),
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 17., OGS 2010, 41),
-- Nachtrag vom 30. Mai 2012, in Kraft rückwirkend seit 1. Januar 2012 (OGS 2012, 38)
+- Nachtrag vom 30. Mai 2012, in Kraft rückwirkend seit 1. Januar 2012 (OGS 2012, 38),
+- Nachtrag vom 14. April 2016, Botschaft und Vorlage des Regierungsrats vom 1. März 2016, Kantonsratsprotokoll vom 14. April 2016 (23.16.01), in Kraft seit 1. August 2016 (OGS 2016, 25)
 
 OGS 2006, 95
 
@@ -213,6 +224,7 @@ OGS 2006, 95
 | 21.05.2010 | 01.01.2011 | Art. 11 Abs. 2 | geändert | OGS 2010, 33 |
 | 30.05.2012 | 01.01.2012 | Art. 17 Abs. 1 | geändert | OGS 2012, 38 |
 | 30.05.2012 | 01.01.2012 | Art. 18 Abs. 2 | aufgehoben | OGS 2012, 38 |
+| 14.04.2016 | 01.08.2016 | Art. 12a | eingefügt | OGS 2016, 25 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -221,6 +233,7 @@ OGS 2006, 95
 | Erlass | 16.03.2006 | 01.08.2006 | Erstfassung | OGS 2006, 95 |
 | Art. 11 Abs. 2 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
 | Art. 11 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 12a | 14.04.2016 | 01.08.2016 | eingefügt | OGS 2016, 25 |
 | Art. 17 Abs. 1 | 30.05.2012 | 01.01.2012 | geändert | OGS 2012, 38 |
 | Art. 18 Abs. 2 | 30.05.2012 | 01.01.2012 | aufgehoben | OGS 2012, 38 |
 
