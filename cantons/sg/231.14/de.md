@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.14"
 title: "Berufsmaturitätsverordnung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.14/versions/1936/show_as_json"
+version: "2016-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.14/versions/2131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17247"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Berufsmaturitätsverordnung
 
 (BMV)
 
-vom 30.06.2015 (Stand 01.08.2015)
+vom 30.06.2015 (Stand 01.08.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -38,9 +38,9 @@ als Verordnung:[^2]
 - a) kantonale Berufsfachschulen;
 - b) private Institutionen.
 
-###### Art. 3 Wirtschaftsmittelschulen
+###### Art. 3 Wirtschaftsmittelschulen und Informatikmittelschulen an kantonalen Mittelschulen\*
 
-<sup>1</sup> Dieser Erlass gilt nicht für Bildungsgänge der Wirtschaftsmittelschulen.
+<sup>1</sup> Dieser Erlass gilt nicht für Bildungsgänge der Wirtschaftsmittelschulen und der Informatikmittelschulen an kantonalen Mittelschulen.\*
 
 # (2.) II. Berufsmaturitätsunterricht
 
@@ -135,12 +135,16 @@ nGS 2015-067
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2015-067 | 30.06.2015 | 01.08.2015 |
+| Art. 3 | Artikeltitel geändert | 2016-072 | 16.08.2016 | 01.08.2016 |
+| Art. 3, Abs. 1 | geändert | 2016-072 | 16.08.2016 | 01.08.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 30.06.2015 | 01.08.2015 | Erlass | Grunderlass | 2015-067 |
+| 16.08.2016 | 01.08.2016 | Art. 3 | Artikeltitel geändert | 2016-072 |
+| 16.08.2016 | 01.08.2016 | Art. 3, Abs. 1 | geändert | 2016-072 |
 
 [^1]: SR 412.103.1; abgekürzt eidg BMV.
 [^2]: Abgekürzt BMV. Im Amtsblatt veröffentlicht am 27. Juli 2015, ABl 2015, 1909 ff.; in Vollzug ab 1. August 2015.
