@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "958a"
 title: "Verordnung über das Sammeln von Gaben und den Verkauf von Abzeichen"
 lang: "de"
-version: "2010-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/958a/versions/2640/show_as_json"
+version: "2016-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/958a/versions/2867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10828"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Sammeln von Gaben und den Verkauf von Abzeichen
 
 (Sammelverordnung)
 
-vom 23.03.1981 (Stand 01.01.2010)
+vom 23.03.1981 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -82,7 +82,7 @@ beschliesst:
 
 <sup>1</sup> Die Bewilligungsinstanz legt den Beginn und die Dauer der Sammlung fest. Sie kann die Bewilligung für eine Sammlung verweigern, wenn sich diese mit andern Sammlungen oder andern Veranstaltungen überschneidet.
 
-<sup>2</sup> Öffentliche Sammlungen dürfen in der Regel nur von Personen über 16 Jahren durchgeführt werden. Sofern Personen unter 16 Jahren zur Sammlung eingesetzt werden sollen, ist vorher die Zustimmung der Schulpflege einzuholen.
+<sup>2</sup> Öffentliche Sammlungen dürfen in der Regel nur von Personen über 16 Jahren durchgeführt werden. Sofern Personen unter 16 Jahren zur Sammlung eingesetzt werden sollen, ist vorher die Zustimmung der Bildungskommission einzuholen. \*
 
 ###### § 8 Bewilligungsentzug
 
@@ -117,12 +117,14 @@ G 1981 37
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 23.03.1981 | 01.07.1981 | Erstfassung | G 1981 37 |
+| § 7 Abs. 2 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 23.03.1981 | 01.07.1981 | Erlass | Erstfassung | G 1981 37 |
+| 24.05.2016 | 01.08.2016 | § 7 Abs. 2 | geändert | G 2016 83 |
 
 [^1]: SRL Nr. 300
 [^2]: heute: Gewerbepolizeigesetz vom 23. Januar 1995, SRL Nr. 955
