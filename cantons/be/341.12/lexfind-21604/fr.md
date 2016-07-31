@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.12"
 title: "Verordnung über den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119238/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/119242/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21604"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 concernant l'exécution de peines privatives de liberté sous forme des
 arrêts domiciliaires sous surveillance électronique (Ordonnance sur les
 arrêts domiciliaires, OAD)
-du 26.05.1999 (état au 01.01.2011)
+du 26.05.1999 (état au 01.08.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 387, alinéa 4, lettre a du Code pénal suisse du 21 décembre 1937
@@ -109,7 +109,7 @@ des peines;
 la personne condamnée dispose d'un hébergement durable et accepte,
 dans le cadre de ce programme, d'autoriser en tout temps son accès,
 sans annonce préalable, aux collaborateurs et collaboratrices de l'Office
-de la privation de liberté et des mesures d'encadrement;
+de l'exécution judiciaire;
 l’hébergement durable de la personne condamnée permet le transfert par
 voie électronique des données de l’appareil de surveillance au moyen
 d’un raccordement à un réseau de téléphonie fixe ou d’un appareil de
@@ -172,9 +172,8 @@ Art. 6
 Programme d'exécution
 1
 La Section de la probation et des formes particulières d’exécution de peines
-(SPFP) de l’Office de la privation de liberté et des mesures d’encadrement
-établit le programme d'exécution de la peine en collaboration avec la personne
-condamnée. *
+(SPFP) de l'Office de l'exécution judiciaire établit le programme d'exécution de
+la peine en collaboration avec la personne condamnée. *
 2
 
 Le programme d’exécution détermine l’emploi du temps quotidien ou
@@ -183,7 +182,10 @@ formation, le sport, les loisirs et autres activités, la participation éventue
 obligatoire à des thérapies individuelles ou de groupe et à des programmes
 spéciaux d’éducation ou de formation ainsi que le conseil et l’encadrement
 psychosociaux. *
+3
 
+La personne condamnée approuve le programme d'exécution par une
+signature.
 1)
 
 RSB 341.11
@@ -192,10 +194,6 @@ RSB 341.11
 
 4
 
-3
-
-La personne condamnée approuve le programme d'exécution par une
-signature.
 Art. 7 *
 Mise en application
 1
@@ -250,6 +248,7 @@ l’autorité de placement et d’exécution ainsi que de la SPFP. *
 
 Si la personne condamnée constate qu'elle ne pourra pas respecter le
 programme d'exécution, elle doit en faire part sans délai à la SPFP. *
+
 1)
 2)
 
@@ -684,6 +683,8 @@ Décision
 22.12.2010
 22.12.2010
 22.12.2010
+08.06.2016
+08.06.2016
 
 10
 Entrée en
@@ -702,6 +703,8 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2011
+01.08.2016
+01.08.2016
 
 Elément
 
@@ -723,6 +726,8 @@ Art. T4-1
 Art. 2 al. 1, a
 Titre T5
 Art. T5-1
+Art. 4 al. 1, b
+Art. 6 al. 1
 
 modifié
 modifié
@@ -738,6 +743,8 @@ introduit
 modifié
 introduit
 introduit
+modifié
+modifié
 
 10-12
 10-12
@@ -753,6 +760,8 @@ introduit
 11-8
 11-8
 11-8
+16-042
+16-042
 
 11
 
@@ -779,6 +788,7 @@ Art. 2 al. 4
 Art. 3
 Art. 4 al. 1
 Art. 4 al. 1, b
+Art. 4 al. 1, b
 Art. 4 al. 1, c
 Art. 5
 Art. 5 al. 1
@@ -787,6 +797,7 @@ Art. 5 al. 3
 Art. 5a
 Art. 5a al. 1
 Art. 5a al. 2
+Art. 6 al. 1
 Art. 6 al. 1
 Art. 6 al. 2
 Art. 7
@@ -802,8 +813,6 @@ Art. 11 al. 1
 Art. 11 al. 2
 Art. 11 al. 4
 Art. 12
-Art. 13 al. 1
-Art. 13 al. 1
 
 26.05.1999
 16.04.2008
@@ -821,6 +830,7 @@ Art. 13 al. 1
 16.04.2008
 16.04.2008
 16.04.2008
+08.06.2016
 23.12.2009
 18.12.2002
 23.12.2009
@@ -830,6 +840,7 @@ Art. 13 al. 1
 23.12.2009
 23.12.2009
 23.12.2009
+08.06.2016
 23.12.2009
 23.12.2009
 23.12.2009
@@ -843,8 +854,6 @@ Art. 13 al. 1
 23.12.2009
 23.12.2009
 23.12.2009
-23.12.2009
-18.12.2002
 23.12.2009
 
 Entrée en
@@ -865,6 +874,7 @@ vigueur
 01.01.2008
 01.01.2008
 01.01.2008
+01.08.2016
 01.01.2010
 01.09.2002
 01.01.2010
@@ -874,6 +884,7 @@ vigueur
 01.01.2010
 01.01.2010
 01.01.2010
+01.08.2016
 01.01.2010
 01.01.2010
 01.01.2010
@@ -887,8 +898,6 @@ vigueur
 01.01.2010
 01.01.2010
 01.01.2010
-01.01.2010
-01.09.2002
 01.01.2010
 
 Modification
@@ -915,6 +924,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 introduit
 modifié
@@ -933,9 +943,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
-modifié
-modifié
 
 99-55
 08-53
@@ -953,6 +962,7 @@ modifié
 08-53
 08-53
 08-53
+16-042
 10-12
 03-13
 10-12
@@ -962,6 +972,7 @@ modifié
 10-12
 10-12
 10-12
+16-042
 10-12
 10-12
 10-12
@@ -976,8 +987,6 @@ modifié
 10-12
 10-12
 10-12
-03-13
-10-12
 
 341.12
 
@@ -987,6 +996,8 @@ Elément
 
 Décision
 
+Art. 13 al. 1
+Art. 13 al. 1
 Art. 14
 Art. 15
 Art. 16
@@ -1004,6 +1015,8 @@ Art. T5-1
 
 18.12.2002
 23.12.2009
+18.12.2002
+23.12.2009
 29.10.2008
 16.04.2008
 18.12.2002
@@ -1019,6 +1032,8 @@ Art. T5-1
 
 Entrée en
 vigueur
+01.09.2002
+01.01.2010
 01.09.2002
 01.01.2010
 01.01.2009
@@ -1042,6 +1057,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -1053,6 +1070,8 @@ introduit
 introduit
 introduit
 
+03-13
+10-12
 03-13
 10-12
 08-122
