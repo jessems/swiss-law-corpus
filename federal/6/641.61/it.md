@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Legge federale del 21 giugno 1996 sull'imposizione degli oli minerali (LIOm)"
 short: "LIOm"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20120101-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sull’imposizione degli oli minerali
 641.61
 
 (LIOm)
-del 21 giugno 1996 (Stato 1° gennaio 2012)
+del 21 giugno 1996 (Stato 1° agosto 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 36ter capoverso 2 e 41ter capoversi 1 e 4 lettera a
-della Costituzione federale1;
-visto il messaggio del Consiglio federale del 5 aprile 19952,
+visti gli articoli 86 e 131 capoverso 1 lettera e nonché 2 della Costituzione
+federale1;2
+visto il messaggio del Consiglio federale del 5 aprile 19953,
 decreta:
 
 Sezione 1: Disposizioni generali
@@ -51,34 +51,41 @@ a.
 gli oli e altri prodotti provenienti dalla distillazione dei catrami di carbon
 fossile ottenuti ad alta temperatura; i prodotti analoghi nei quali i costituenti
 aromatici predominano in peso rispetto ai costituenti non aromatici (voce di
-tariffa 27073);
+tariffa 27074);
 
 b.
 
 gli oli greggi di petrolio o di minerali bituminosi (voce di tariffa 2709);
 
-c.4 gli oli di petrolio o di minerali bituminosi, diversi dagli oli greggi; le preparazioni non nominate né comprese altrove, contenenti, in peso, il 70 per cento o più di olio di petrolio o di minerali bituminosi e delle quali tali oli costituiscono l’elemento di base; residui di oli (voce di tariffa 2710);
-d.
+c.5
 
-il gas di petrolio e altri idrocarburi gassosi (voce di tariffa 2711);
+gli oli di petrolio o di minerali bituminosi, diversi dagli oli greggi; le preparazioni non nominate né comprese altrove, contenenti, in peso, il 70 per cento o più di olio di petrolio o di minerali bituminosi e delle quali tali oli costituiscono l’elemento di base; residui di oli (voce di tariffa 2710);
 
 RU 1996 3371
 1
-[CS 1 3; RU 1982 140, 1994 258 267]
+RS 101
 2
-FF 1995 III 137
+Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2429; FF 2015 2395).
 3
-RS 632.10 all.
+FF 1995 III 137
 4
+RS 632.10 all.
+5
 Nuovo testo giusta il n. 1 dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2001
 (RU 2001 2091).
 
 1
 
 641.61
-e.
 
 Imposte
+
+d.
+
+il gas di petrolio e altri idrocarburi gassosi (voce di tariffa 2711);
+
+e.
 
 le preparazioni lubrificanti (voce di tariffa 3403).
 
@@ -124,11 +131,11 @@ h.
 
 i prodotti della voce di tariffa 3824;
 
-i.5
+i.6
 
 i biodiesel e le miscele della voce di tariffa 3826;
 
-j.6
+j.7
 
 le altre merci che, miscelate o no, sono utilizzate o destinate a essere utilizzate come carburante.
 
@@ -149,27 +156,33 @@ c.
 «depositario autorizzato», chiunque è in possesso di un’autorizzazione
 dell’autorità fiscale che lo abilita a trasformare, estrarre, fabbricare o detenere, in un deposito autorizzato, merci non tassate;
 
-d.7 «carburante proveniente da materie prime rinnovabili» il carburante prodotto
-a partire da biomassa o da altri agenti energetici rinnovabili.
+d.8 «biocarburante», il carburante prodotto a partire da biomassa o da altri agenti
+energetici rinnovabili.
 
-5
 6
 7
+8
 
 2
 
-Nuovo testo giusta il n. 1 dall'all. 3 all'O del 22 giu. 2011 concernente la modifica della
+Nuovo testo giusta il n. 1 dall’all. 3 all’O del 22 giu. 2011 concernente la modifica della
 tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
-Introdotta dal n. 1 dall'all. 3 all'O del 22 giu. 2011 concernente la modifica della tariffa
+Introdotta dal n. 1 dall’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa
 doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
-Introdotta dal n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008 (RU 2008 579;
-FF 2006 3889).
+Introdotta dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo
+giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020 (RU
+2016 2661; FF 2013 4963 5007).
 
 Imposizione degli oli minerali. LF
 
-Art. 3
+Art. 2a9
 
 641.61
+
+Designazione dei biocarburanti
+
+Il Consiglio federale designa i biocarburanti di cui all’articolo 2 capoverso 3 lettera d.
+Art. 3
 
 Oggetto dell’imposta
 
@@ -233,6 +246,18 @@ Autorità fiscale
 
 provvedimenti previsti dalla presente legge e impartisce tutte le istruzioni necessarie
 a tal riguardo la cui emanazione non è espressamente riservata a un’altra autorità.
+
+9
+
+Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020
+(RU 2016 2661; FF 2013 4963 5007).
+
+3
+
+641.61
+
+Imposte
+
 2 L’autorità fiscale conteggia le spese di riscossione sulle entrate dell’imposta sui
 
 carburanti.
@@ -243,13 +268,6 @@ Controlli da parte dell’autorità fiscale
 1 L’autorità fiscale è abilitata a effettuare controlli in qualsiasi momento e senza pre-
 
 avviso, in particolare presso i contribuenti e le persone che devono tenere una contabilità merci o hanno presentato una domanda di restituzione.
-
-3
-
-641.61
-
-Imposte
-
 2 L’autorità fiscale può esigere tutte le informazioni e i libri contabili, i documenti
 
 commerciali e altri documenti importanti per l’esecuzione della presente legge.
@@ -305,12 +323,15 @@ Art. 9
 Persone soggette all’imposta
 
 Sono soggetti all’imposta:
+a.
 
 4
 
-a.
-
 gli importatori;
+
+Imposizione degli oli minerali. LF
+
+641.61
 
 b.
 
@@ -325,11 +346,7 @@ d.
 
 le persone che cedono, utilizzano o fanno utilizzare merci non tassate.
 
-Imposizione degli oli minerali. LF
-
 Art. 10
-
-641.61
 
 Successione fiscale
 
@@ -391,7 +408,7 @@ della presente legge.
 
 Imposte
 
-Art. 12a8
+Art. 12a10
 
 Agevolazione fiscale per il gas naturale e il gas liquido
 
@@ -402,62 +419,118 @@ dell’imposta sugli oli minerali.
 2 L’imposta sugli oli minerali e il supplemento fiscale sugli oli minerali sono riscossi
 
 conformemente alla tariffa dell’allegato 1a della presente legge.
-Art. 12b9
+Art. 12b11
 
-Esenzione dall’imposta per i carburanti provenienti da materie
-prime rinnovabili
+Agevolazione fiscale per biocarburanti
 
-1 I carburanti indigeni provenienti da materie prime rinnovabili sono esentati dal-
+1 Su richiesta, per i biocarburanti è accordata un’agevolazione fiscale se sono soddi-
 
-l’imposta conformemente al capoverso 3.
-2 Tenuto conto dell’offerta indigena, il Consiglio federale stabilisce la quantità di
-
-carburanti provenienti da materie prime rinnovabili che possono essere importati
-esenti da imposta. L’esenzione può essere accordata soltanto se è adempiuto il
-capoverso 3.
-3 Il Consiglio federale designa i carburanti provenienti da materie prime rinnovabili.
-Determina:
-
+sfatte le seguenti esigenze:
 a.
 
-l’entità dell’esenzione fiscale tenendo conto:
-1. in particolare delle materie prime indigene rinnovabili,
-2. del contributo che questi carburanti forniscono alla protezione dell’ambiente e alle finalità della politica energetica,
-3. della competitività di questi carburanti rispetto a quelli di origine fossile;
+dalla coltivazione delle materie prime fino al loro consumo, i biocarburanti
+emettono gas serra in misura notevolmente inferiore rispetto alla benzina
+fossile;
 
 b.
 
-le esigenze minime per la prova di un bilancio ecologico globale positivo
-tenuto conto di condizioni di produzione socialmente accettabili.
+dalla coltivazione delle materie prime fino al loro consumo, nel complesso i
+biocarburanti non inquinano l’ambiente in misura notevolmente maggiore
+rispetto alla benzina fossile;
 
-Art. 12c10
+c.
 
-Neutralità dei proventi
+la coltivazione delle materie prime non ha richiesto un cambiamento di
+destinazione di superfici che presentano un elevato stock di carbonio o una
+grande biodiversità;
 
-1 Le perdite fiscali risultanti dall’agevolazione fiscale secondo l’articolo 12a e dal-
+d.
 
-l’esenzione dall’imposta secondo l’articolo 12b devono essere compensate mediante
-una maggiore imposizione della benzina.
-2 Il Consiglio federale modifica le aliquote d’imposta per la benzina contenute nell’allegato 1 e nell’articolo 12 capoverso 2 e adegua periodicamente le aliquote modificate.
+le materie prime sono state coltivate su superfici acquistate legalmente;
 
-8
-9
+e.
+
+i biocarburanti sono stati prodotti in condizioni socialmente accettabili.
+
+2 Le esigenze di cui al capoverso 1 lettere a–d sono considerate in ogni caso soddi-
+
+sfatte per i biocarburanti prodotti secondo lo stato della tecnica a partire da rifiuti
+biogeni o da residui di produzione biogeni.
+3 Oltre alle esigenze di cui al capoverso 1, il Consiglio federale può prescrivere che
+
+la produzione dei biocarburanti non debba avvenire a scapito della sicurezza alimentare. A questo riguardo tiene conto degli standard riconosciuti a livello internazionale.
+4 Il Consiglio federale determina l’entità dell’agevolazione fiscale tenendo conto
+
+della competitività dei biocarburanti rispetto ai carburanti di origine fossile.
+Art. 12c12
+
+Prova e tracciabilità dei biocarburanti
+
+1 Chiunque intenda ottenere un’agevolazione fiscale per biocarburanti deve provare
+
+che essi soddisfano le esigenze di cui all’articolo 12b capoversi 1 e 3.
 10
+11
+
+12
 
 6
 
 Introdotto dal n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008 con effetto al
 massimo fino al 30 giu. 2020 (RU 2008 579; FF 2006 3889).
-Introdotto dal n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008 con effetto al
-massimo fino al 30 giu. 2020 (RU 2008 579; FF 2006 3889).
-Introdotto dal n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008 con effetto al
-massimo fino al 30 giu. 2020 (RU 2008 579; FF 2006 3889).
+Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo
+giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020 (RU
+2016 2661; FF 2013 4963 5007).
+Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo
+giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020 (RU
+2016 2661; FF 2013 4963 5007).
 
 Imposizione degli oli minerali. LF
 
-Art. 13
-
 641.61
+
+2 La prova consiste in:
+
+a.
+
+indicazioni comprensibili e verificabili che assicurino la tracciabilità dei biocarburanti attraverso tutte le fasi della produzione; e
+
+b.
+
+documenti a sostegno di tali indicazioni.
+
+3 L’autorità fiscale può esigere che l’esattezza delle indicazioni e dei documenti sia
+
+esaminata e attestata da terzi indipendenti riconosciuti.
+4 Il Consiglio federale designa le indicazioni e i documenti necessari. Può alleviare
+
+l’onere della prova, purché sia garantito che le esigenze di cui all’articolo 12b capoversi 1 e 3 sono soddisfatte.
+Art. 12d13
+
+Domanda di agevolazione fiscale per i biocarburanti
+
+1 La domanda di agevolazione fiscale per i biocarburanti deve essere presentata per
+
+scritto all’autorità fiscale prima di consegnare la prima dichiarazione fiscale.
+2 L’autorità fiscale decide in merito all’agevolazione fiscale d’intesa con l’Ufficio
+
+federale dell’ambiente, l’Ufficio federale dell’agricoltura e la Segreteria di Stato
+dell’economia.
+3 Il Consiglio federale disciplina la procedura.
+
+Art. 12e14
+
+Neutralità dei proventi
+
+1 Le perdite fiscali risultanti dall’agevolazione fiscale di cui agli articoli 12a e 12b
+
+devono essere compensate mediante una maggiore imposizione della benzina.
+2 Il
+
+Consiglio federale modifica le aliquote d’imposta per la benzina contenute
+nell’allegato 1 e nell’articolo 12 capoverso 2 e adegua periodicamente le aliquote
+modificate.
+Art. 13
 
 Tariffa determinante per il calcolo dell’imposta
 
@@ -473,6 +546,9 @@ l’impiego sono assoggettate all’aliquota inferiore se la persona che le impi
 depositato un impegno circa l’uso prima del sorgere del credito fiscale.
 2 Chiunque fornisce merci assoggettate all’aliquota inferiore deve:
 
+13
+14
+
 a.
 
 tenere una contabilità merci e
@@ -481,7 +557,17 @@ b.
 
 notificare al destinatario che la merce è oggetto di una riserva d’uso.
 
+Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020
+(RU 2016 2661; FF 2013 4963 5007).
+Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020
+(RU 2016 2661; FF 2013 4963 5007).
+
+7
+
+641.61
 Art. 15
+
+Imposte
 
 Olio da riscaldamento extra leggero
 
@@ -504,7 +590,7 @@ Tasse
 Per le decisioni e altre prestazioni possono essere riscosse tasse. Le aliquote sono
 fissate dal Consiglio federale.
 
-Sezione 4: Agevolazioni fiscali
+Sezione 4: Esenzioni dall’imposta e restituzioni dell’imposta15
 Art. 17
 
 Esenzioni
@@ -532,18 +618,31 @@ e.
 
 le perdite di fabbricazione comprovate, avvenute nelle raffinerie di olio di
 petrolio, e i gas bruciati dalla fiaccola di segnalazione nelle raffinerie;
-7
 
-641.61
 f.
-
-Imposte
 
 le perdite per evaporazione comprovate, avvenute nei punti franchi, sempre
 che non superino l’ampiezza usuale;
 
-g.11 le merci destinate esclusivamente all’uso ufficiale dei beneficiari istituzionali di esenzioni fiscali di cui all’articolo 2 capoverso 1 della legge del 22 giugno 200712 sullo Stato ospite;
-h.13 le merci destinate esclusivamente all’uso personale delle persone beneficiarie di esenzioni fiscali di cui all’articolo 2 capoverso 2 della legge del
+g.16 le merci destinate esclusivamente all’uso ufficiale dei beneficiari istituzionali di esenzioni fiscali di cui all’articolo 2 capoverso 1 della legge del 22 giugno 200717 sullo Stato ospite;
+
+15
+16
+17
+
+8
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al
+30 giu. 2020 (RU 2016 2661; FF 2013 4963 5007).
+Introdotta dal n. II 6 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal
+1° gen. 2008 (RU 2007 6637; FF 2006 7359).
+RS 192.12
+
+Imposizione degli oli minerali. LF
+
+641.61
+
+h.18 le merci destinate esclusivamente all’uso personale delle persone beneficiarie di esenzioni fiscali di cui all’articolo 2 capoverso 2 della legge del
 22 giugno 2007 sullo Stato ospite.
 2 Il Consiglio federale può accordare l’esenzione totale o parziale dall’imposta per i
 carburanti:
@@ -586,33 +685,34 @@ quali, entro 30 giorni dalla data d’esigibilità dell’imposta, il depositari
 2 Il supplemento fiscale sugli oli minerali è restituito se il carburante è stato utilizza-
 
 to per l’agricoltura, la silvicoltura, l’estrazione di pietra da taglio naturale o la pesca
-professionale.14
+professionale.19
 3 Il Dipartimento federale delle finanze può autorizzare la restituzione dell’imposta
 se è comprovata una necessità economica e se la merce è stata utilizzata per uno
 scopo d’interesse generale.
+3bis Per i biocarburanti che non soddisfano le esigenze di cui all’articolo 12b capo-
+
+versi 1 e 3 non possono essere chieste restituzioni dell’imposta secondo il capoverso 3.20
 4 Il Consiglio federale disciplina la procedura di restituzione. Gli importi di poco
 
 conto non sono restituiti.
 5 Sulle restituzioni non è pagato alcun interesse.
 
-11
-12
-13
-14
+18
+19
+20
 
-8
-
-Introdotta dal n. II 6 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal
-1° gen. 2008 (RU 2007 6637; FF 2006 7359).
-RS 192.12
 Introdotta dal n. II 6 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal
 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 Nuovo testo giusta il n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007
 (RU 2007 2693; FF 2006 2283 2305).
+Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020
+(RU 2016 2661; FF 2013 4963 5007).
 
-Imposizione degli oli minerali. LF
+9
 
 641.61
+
+Imposte
 
 Sezione 5: Riscossione dell’imposta
 Art. 19
@@ -637,18 +737,39 @@ l’imposta periodicamente e i depositari autorizzati devono consegnare periodic
 2 Il Consiglio federale fissa i termini di presentazione della dichiarazione fiscale
 
 periodica.
-Art. 20a15
+Art. 20a21
 
 Miscele di carburanti
 
-1 All’atto della dichiarazione delle miscele di carburanti costituite da merci che
+1 All’atto
 
-beneficiano di un’esenzione fiscale e da altri carburanti, i contribuenti devono
-dichiarare la quota di tali merci conformemente all’articolo 12b.
-2 L’esenzione dall’imposta può essere concessa sotto forma di anticipazione. Tale
+della dichiarazione delle miscele di biocarburanti e altri carburanti, i
+contribuenti devono dichiarare separatamente:
+a.
 
-anticipazione è calcolata sulla base dell’aliquota d’imposta vigente per gli altri carburanti. Se la condizione per l’esenzione dall’imposta non è più adempiuta, l’anticipazione deve essere rimborsata.
-3 Il Consiglio federale disciplina la procedura.
+la quota di biocarburanti che soddisfano le esigenze di cui all’articolo 12b
+capoversi 1 e 3;
+
+b.
+
+la quota di biocarburanti che non soddisfano le esigenze di cui all’articolo 12b capoversi 1 e 3; e
+
+c.
+
+la quota di altri carburanti.
+
+2 Vanno
+
+dichiarate separatamente soltanto le quote di carburanti che superano
+un’esigua quantità. Il Consiglio federale stabilisce tale quantità.
+
+3 L’agevolazione
+
+fiscale può essere concessa sotto forma di anticipazione. Tale
+anticipazione è calcolata sulla base dell’aliquota d’imposta vigente per gli altri
+carburanti. Se la condizione per l’agevolazione fiscale non è più adempiuta, l’anticipazione deve essere rimborsata.
+
+4 Il Consiglio federale disciplina la procedura.
 
 Art. 21
 
@@ -658,6 +779,19 @@ Imposizione
 
 alla dichiarazione fiscale definitiva.
 2 Negli altri casi l’importo dell’imposta è fissato dall’autorità fiscale.
+
+21
+
+10
+
+Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo
+giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020 (RU
+2016 2661; FF 2013 4963 5007).
+
+Imposizione degli oli minerali. LF
+
+641.61
+
 3 La dichiarazione fiscale è vincolante per l’estensore quale base per determinare
 l’importo dell’imposta. È fatto salvo l’esito di un controllo ufficiale.
 
@@ -670,17 +804,6 @@ Esigibilità dell’imposta
 
 giorno del mese che segue il giorno dell’esigibilità. Il Consiglio federale fissa gli
 altri termini di pagamento.
-15
-
-Introdotto dal n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008 con effetto al
-massimo fino al 30 giu. 2020 (RU 2008 579; FF 2006 3889).
-
-9
-
-641.61
-
-Imposte
-
 3 In caso di ritardo nel pagamento è dovuto un interesse di mora. Il Dipartimento
 
 federale delle finanze ne fissa l’aliquota.
@@ -700,7 +823,7 @@ se il diritto all’imposta appare compromesso per altri motivi.
 
 2 La decisione concernente la prestazione di garanzie è immediatamente esecutoria.
 
-Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 188916 sull’esecuzione e sul fallimento; l’opposizione al decreto
+Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 188922 sull’esecuzione e sul fallimento; l’opposizione al decreto
 di sequestro è esclusa.
 Art. 24
 
@@ -734,6 +857,17 @@ da ogni atto ufficiale con cui è fatto valere il credito fiscale presso la pers
 soggetta all’imposta.
 
 3 Dopo ogni interruzione, l’intero termine di prescrizione ricomincia a decorrere.
+
+22
+
+RS 281.1
+
+11
+
+641.61
+
+Imposte
+
 4 Il credito fiscale si estingue in ogni caso 15 anni dopo la fine dell’anno civile in cui
 
 è sorto.
@@ -744,17 +878,6 @@ Condono dell’imposta
 1 L’imposta può essere condonata integralmente o parzialmente alla persona sogget-
 
 ta all’imposta:
-
-16
-
-10
-
-RS 281.1
-
-Imposizione degli oli minerali. LF
-
-641.61
-
 a.
 
 se la merce è andata persa per caso o per motivi di forza maggiore;
@@ -817,18 +940,18 @@ Sorveglianza
 
 I depositi autorizzati possono essere subordinati alla sorveglianza dell’autorità
 fiscale.
+
+12
+
+Imposizione degli oli minerali. LF
+
 Art. 30
+
+641.61
 
 Prestazione di garanzie
 
 I depositari autorizzati prestano una garanzia adeguata per l’imposta e gli altri tributi. Per la prestazione di garanzie non sono riscosse tasse né sono pagati interessi.
-
-11
-
-641.61
-
-Imposte
-
 Art. 31
 
 Contabilità merci e obbligo d’annuncio
@@ -876,6 +999,12 @@ presente legge.
 
 sura di statistiche. Il Consiglio federale disciplina i dettagli.
 
+13
+
+641.61
+
+Imposte
+
 Sezione 8: Rimedi giuridici
 Art. 34
 
@@ -885,39 +1014,63 @@ Opposizione
 
 essere fatta opposizione entro 30 giorni. Ne sono escluse le decisioni concernenti la
 prestazione di garanzie.
-
-12
-
-Imposizione degli oli minerali. LF
-
-641.61
-
 2 Le disposizioni relative alla procedura di ricorso amministrativo (art. 51 segg. della
 
-L del 20 dic. 196817 sulla procedura amministrativa) si applicano per analogia alla
+L del 20 dic. 196823 sulla procedura amministrativa) si applicano per analogia alla
 procedura d’opposizione.
 Art. 35
 
 Ricorso alle direzioni di circondario e alla Direzione generale
 delle dogane
 
-1 Le decisioni degli uffici doganali possono essere impugnate entro 60 giorni con
+1 Le decisioni degli uffici doganali possono essere impugnate:
 
-ricorso alla direzione di circondario.18
+a.
+
+in caso di imposizione definitiva all’importazione e all’esportazione, entro
+60 giorni con ricorso alla direzione di circondario;
+
+b.
+
+negli altri casi, entro 30 giorni con ricorso alla Direzione generale delle
+dogane.24
+
 2 Le decisioni di prima istanza delle direzioni di circondario possono essere impu-
 
-gnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.19
-Art. 3620
+gnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.25
+Art. 3626
 Art. 37
 
 Ricorso contro le decisioni concernenti la prestazione di garanzie
 
-1 …21
+1 …27
 2 Il ricorso contro le decisioni concernenti la prestazione di garanzie non ha effetto
 
 sospensivo.
 
-Sezione 9: Disposizioni penali22
+23
+24
+25
+26
+27
+
+14
+
+RS 172.021
+Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016
+(RU 2008 579; FF 2006 3889).
+Nuovo testo giusta il n. 55 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Abrogato dal n. 55 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Abrogato dal n. 55 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+
+Imposizione degli oli minerali. LF
+
+641.61
+
+Sezione 9: Disposizioni penali28
 Art. 38
 
 Messa in pericolo o sottrazione dell’imposta
@@ -927,40 +1080,10 @@ Messa in pericolo o sottrazione dell’imposta
 procura o cerca di procurare un profitto fiscale indebito a sé o a un terzo, è punito
 con la multa sino al quintuplo dell’imposta sottratta o compromessa o dell’indebito
 profitto. È fatta salva l’applicazione degli articoli 14 a 16 della legge federale del
-22 marzo 197423 sul diritto penale amministrativo.
+22 marzo 197429 sul diritto penale amministrativo.
 2 In caso di circostanze aggravanti, il massimo della multa comminata è aumentato
 
 della metà. Può inoltre essere inflitta la detenzione. Sono reputate circostanze aggravanti:
-
-17
-18
-19
-20
-21
-22
-
-23
-
-RS 172.021
-Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008
-(RU 2008 579; FF 2006 3889).
-Nuovo testo giusta il n. 55 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Abrogato dal n. 55 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Abrogato dal n. 55 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
-RS 313.0
-
-13
-
-641.61
-
-Imposte
-
 a.
 
 il fatto di reclutare più persone per commettere un’infrazione;
@@ -989,11 +1112,31 @@ Violazione dell’obbligo di registrazione e di annuncio
 Chiunque, intenzionalmente o per negligenza, omette le registrazioni prescritte
 nell’articolo 31 o le effettua solo in modo lacunoso oppure omette totalmente o parzialmente di fare periodicamente rapporto all’autorità fiscale, è punito con la multa
 sino a 10 000 franchi.
-Art. 4124
+Art. 4130
 
 Inosservanza di prescrizioni d’ordine
 
-Chiunque, intenzionalmente o per negligenza, disattende una prescrizione della presente legge o di un disposto esecutivo, un’istruzione emanata in virtù di tali prescrizioni o una singola decisione notificatagli sotto comminatoria della pena prevista nel
+Chiunque, intenzionalmente o per negligenza, disattende una prescrizione della presente legge o di un disposto esecutivo, un’istruzione emanata in virtù di tali prescri-
+
+28
+
+29
+30
+
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
+RS 313.0
+Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008
+(RU 2008 579; FF 2006 3889).
+
+15
+
+641.61
+
+Imposte
+
+zioni o una singola decisione notificatagli sotto comminatoria della pena prevista nel
 presente articolo, è punito con la multa sino a 5000 franchi.
 Art. 42
 
@@ -1001,27 +1144,11 @@ Relazione con la legge federale sul diritto penale amministrativo
 
 1 Le infrazioni sono perseguite e giudicate conformemente alla legge federale del
 
-22 marzo 197425 sul diritto penale amministrativo.
+22 marzo 197431 sul diritto penale amministrativo.
 2 L’autorità competente per perseguire e giudicare è l’Amministrazione federale
 
 delle dogane.
-Art. 4326
-
-24
-25
-26
-
-14
-
-Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008
-(RU 2008 579; FF 2006 3889).
-RS 313.0
-Abrogato dal n. 9 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal
-1° mag. 2007 (RU 2007 1411; FF 2004 485).
-
-Imposizione degli oli minerali. LF
-
-641.61
+Art. 4332
 
 Sezione 10: Disposizioni transitorie
 Art. 44
@@ -1059,7 +1186,20 @@ Olio da riscaldamento
 1 Chiunque possiede merci che, prima dell’entrata in vigore della presente legge,
 
 sono state sdoganate come olio da riscaldamento da usare in quanto tale e non sono
-state né colorate né marcate conformemente alle prescrizioni, deve pagare la differenza tra i dazi pagati e l’imposta gravante l’olio Diesel il giorno dell’entrata in
+state né colorate né marcate conformemente alle prescrizioni, deve pagare la diffe31
+32
+
+16
+
+RS 313.0
+Abrogato dal n. 9 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
+
+Imposizione degli oli minerali. LF
+
+641.61
+
+renza tra i dazi pagati e l’imposta gravante l’olio Diesel il giorno dell’entrata in
 vigore della presente legge, tranne per gli oli da riscaldamento medi e pesanti.
 2 I consumatori di olio da riscaldamento non soggetti alla tassa reversale in virtù del
 
@@ -1075,30 +1215,24 @@ Restituzioni
 
 Le domande di restituzione per le merci assoggettate all’aliquota di favore e consumate prima dell’entrata in vigore della presente legge sono trattate secondo le disposizioni della stessa.
 
-15
-
-641.61
-
 Sezione 11: Referendum ed entrata in vigore
 Art. 49
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199727
+Data dell’entrata in vigore: 1° gennaio 199733
 
-27
-
-16
+33
 
 DCF del 20 nov. 1996.
 
-Imposte
+17
 
 641.61
 
-Imposizione degli oli minerali. LF
+Imposte
 
-Allegato 128
+Allegato 134
 (art. 12 cpv. 1)
 
 Tariffa d’imposta sugli oli minerali
@@ -1132,20 +1266,20 @@ a 15 °C.
 2709.
 2710.
 
-28
+34
+
+18
 
 0010
 0090
 
-Oli e altri prodotti provenienti dalla distillazione dei
-catrami di carbon fossile ottenuti ad alta temperatura;
-prodotti analoghi nei quali i costituenti aromatici predominano in peso rispetto ai costituenti non aromatici:
+Oli e altri prodotti provenienti dalla distillazione dei catrami di carbon fossile ottenuti ad alta temperatura; prodotti analoghi nei quali i costituenti aromatici predominano in peso rispetto ai costituenti non aromatici:
 – benzolo:
 – – destinati a essere utilizzati come carburante
 – – altri
 – toluolo:
 – – destinati a essere utilizzati come carburante
-– – – – altri
+– – altri
 – xilolo:
 – – destinati a essere utilizzati come carburante
 – – altri
@@ -1155,23 +1289,23 @@ prodotti analoghi nei quali i costituenti aromatici predominano in peso rispetto
 – altre miscele d’idrocarburi aromatici nei quali 65 %
 o più del loro volume (comprese le perdite) distilla
 a 250°C, secondo il metodo ASTM D 86:
-– – – – destinate a essere utilizzate come carburante
+– – destinate a essere utilizzate come carburante
 – – altre
 – altri:
 – – oli di creosoto:
-– – destinati a essere utilizzati come carburante
-– – altri
-– altri:
-– – destinati a essere utilizzati come carburante
-– – altri
+– – – destinati a essere utilizzati come carburante
+– – – altri
+– – altri:
+– – – destinati a essere utilizzati come carburante
+– – – altri
 Oli greggi di petrolio o di minerali bituminosi:
 – – destinati a essere utilizzati come carburante
 – – altri
 Oli di petrolio o di minerali bituminosi, diversi dagli oli
-greggi; preparazioni non nominate né comprese
-altrove, contenenti, in peso, 70 % o più di oli di
-petrolio o di minerali bituminosi e delle quali questi oli
-costituiscono l’elemento base; residui di oli:
+greggi; preparazioni non nominate né comprese altrove,
+contenenti, in peso, 70 % o più di oli di petrolio o di
+minerali bituminosi e delle quali questi oli costituiscono
+l’elemento base; residui di oli:
 
 431.20
 8.80
@@ -1192,25 +1326,19 @@ costituiscono l’elemento base; residui di oli:
 8.80
 
 Aggiornato giusta dal n. 1 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), dal n. I
-dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995) e dal n. 1 dall'all. 3 all'O del
+dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995) e dal n. 1 dall’all. 3 all’O del
 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012
 (RU 2011 3331).
 
-17
+Imposizione degli oli minerali. LF
 
 641.61
 
 Voce di tariffa
 
-Imposte
-
-Designazione della merce
-
 Aliquota
 di dazio
 Fr.
-per 1000 l
-a 15 °C
 
 1211
 1212
@@ -1224,12 +1352,12 @@ a 15 °C
 1991
 1992
 
+Designazione della merce
+
 – oli di petrolio o di minerali bituminosi (diversi dagli
 oli greggi) e preparazioni non nominate né comprese
-altrove, contenenti in peso 70 % o più di oli di
-petrolio o di minerali bituminosi e delle quali questi
-oli costituiscono l’elemento base, diversi da quelli
-contenenti biodiesel e diversi dai residui di oli:
+altrove, contenenti in peso 70 % o più di oli di petrolio
+o di minerali bituminosi e delle quali questi oli costituiscono l’elemento base, diversi da quelli contenenti biodiesel e diversi dai residui di oli:
 – – oli leggeri e loro preparazioni:
 – – – destinati a essere utilizzati come carburante:
 – – – – benzina e sue frazioni
@@ -1268,11 +1396,10 @@ per 1000 kg
 1999
 
 – – – – – medio o pesante
-– – – – distillati di oli minerali di cui meno del 20 %
-in volume distilla prima di 300°C, non
-miscelati
-– – – – distillati di oli minerali di cui meno del 20 %
-in volume distilla prima di 300°C, miscelati
+– – – – distillati di oli minerali di cui meno del 20 % in
+volume distilla prima di 300 °C, non miscelati
+– – – – distillati di oli minerali di cui meno del 20 % in
+volume distilla prima di 300 °C, miscelati
 – – – – grassi minerali lubrificanti
 – – – – altri distillati e prodotti
 
@@ -1286,47 +1413,45 @@ a 15 °C
 
 2010
 2090
-9100
-9900
-
-18
 
 – oli di petrolio o di minerali bituminosi (diversi dagli
 oli greggi) e preparazioni non nominate né comprese
-altrove, contenenti in peso 70 % o più di oli di
-petrolio o di minerali bituminosi e delle quali questi
-oli costituiscono l’elemento base, contenenti
-biodiesel, diversi dai residui di oli:
+altrove, contenenti in peso 70 % o più di oli di petrolio
+o di minerali bituminosi e delle quali questi oli costituiscono l’elemento base, contenenti biodiesel, diversi
+dai residui di oli:
 – – destinati a essere utilizzati come carburante
 – – destinati ad altri usi (solo quota fossile)
-– residui di oli:
-– – contenenti dei difenili policlorurati (PCB),
-dei trifenili policlorurati (PTC) o dei difenili
-policromati (PBB)
-– – altri
 
 458.70
 3.00
+per 1000 kg
+
+9100
+9900
+
+– residui di oli:
+– – contenenti dei difenili policlorurati (PCB), dei
+trifenili policlorurati (PTC) o dei difenili
+policromati (PBB)
+– – altri
 
 11.90
 11.90
+per 1000 l
+a 15 °C
 
-Imposizione degli oli minerali. LF
+2711.
+
+Gas di petrolio e altri idrocarburi gassosi:
+– liquefatti:
+– – gas naturale:
+
+19
 
 641.61
 
 Voce di tariffa
 
-Aliquota
-di dazio
-Fr.
-
-Designazione della merce
-
-per 1000 l
-a 15 °C
-
-2711.
 1110
 1190
 1210
@@ -1338,9 +1463,14 @@ a 15 °C
 1910
 1990
 
-Gas di petrolio e altri idrocarburi gassosi:
-– – liquefatti:
-– – gas naturale:
+Imposte
+
+Designazione della merce
+
+Aliquota
+di dazio
+Fr.
+
 – – – destinato a essere utilizzato come carburante
 – – – altro
 – – propano:
@@ -1349,10 +1479,10 @@ Gas di petrolio e altri idrocarburi gassosi:
 – – butani:
 – – – destinati a essere utilizzati come carburante
 – – – altri
-– – – etilene, propilene, butilene e butadiene:
+– – etilene, propilene, butilene e butadiene:
 – – – destinati a essere utilizzati come carburante
 – – – altri
-– – – altri:
+– – altri:
 – – – destinati a essere utilizzati come carburante
 – – – altri
 
@@ -1399,6 +1529,10 @@ a 15 °C
 2911
 2991
 2902.
+1110
+1910
+
+20
 
 Idrocarburi aciclici:
 – saturi:
@@ -1424,59 +1558,38 @@ Idrocarburi aciclici:
 – – – diversi da quelli gassosi:
 – – – – destinati a essere utilizzati come carburante
 Idrocarburi ciclici:
-
-209.10
-439.80
-209.10
-209.10
-209.10
-209.10
-439.80
-209.10
-439.80
-
-19
-
-641.61
-
-Voce di tariffa
-
-1110
-1910
-2010
-3010
-4110
-4210
-4310
-4410
-6010
-7010
-9010
-2905.
-
-1110
-1210
-1410
-1610
-1910
-2210
-2920
-2909.
-
-1910
-
-20
-
-Imposte
-
-Designazione della merce
-
 – cicloparaffinici, cicloolefinici o cicloterpenici:
 – – cicloesano:
 – – – destinato a essere utilizzato come carburante
 – – altri:
 – – – destinati a essere utilizzati come carburante
 – benzene:
+
+209.10
+439.80
+209.10
+209.10
+209.10
+209.10
+439.80
+209.10
+439.80
+
+439.80
+439.80
+
+Imposizione degli oli minerali. LF
+
+641.61
+
+Voce di tariffa
+
+Designazione della merce
+
+Aliquota
+di dazio
+Fr.
+
 – – destinato a essere utilizzato come carburante
 – toluene:
 – – destinato a essere utilizzato come carburante
@@ -1507,7 +1620,7 @@ o nitrosi:
 – – – destinati a essere utilizzati come carburante
 – – ottanolo (alcole ottilico) e suoi isomeri:
 – – – destinati a essere utilizzati come carburante
-– – – altri:
+– – altri:
 – – – destinati a essere utilizzati come carburante
 – monoalcoli non saturi:
 – – alcoli terpenici aciclici:
@@ -1524,14 +1637,39 @@ o nitrosi:
 – – – destinati a essere utilizzati come carburante
 – eteri cicloparaffinici, cicloolefinici, cicloterpenici e
 loro derivati alogenati, solfonati, nitrati o nitrosi:
+– – destinati a essere utilizzati come carburante
+– eteri aromatici e loro derivati alogenati, solfonati,
+nitrati o nitrosi:
+– – destinati a essere utilizzati come carburante
+– eteri-alcoli e loro derivati alogenati, solfonati, nitrati
+o nitrosi:
 
-Aliquota
-di dazio
-Fr.
+439.80
 
-439.80
-439.80
-439.80
+2010
+3010
+4110
+4210
+4310
+4410
+6010
+7010
+9010
+2905.
+
+1110
+1210
+1410
+1610
+1920
+2210
+2910
+2909.
+
+1910
+2010
+3010
+
 439.80
 439.80
 439.80
@@ -1550,25 +1688,26 @@ Fr.
 439.80
 
 420.60
+420.60
+420.60
 
-Imposizione degli oli minerali. LF
+21
 
 641.61
 
 Voce di tariffa
 
+4310
+4420
+4910
+5010
+
+6010
+
+Imposte
+
 Designazione della merce
 
-Aliquota
-di dazio
-Fr.
-
-– – destinati a essere utilizzati come carburante
-– eteri aromatici e loro derivati alogenati, solfonati,
-nitrati o nitrosi:
-– – destinati a essere utilizzati come carburante
-– eteri-alcoli e loro derivati alogenati, solfonati,
-nitrati o nitrosi:
 – – eteri monobutilici dell’etilenglicole o del
 dietilenglicole:
 – – – destinati a essere utilizzati come carburante
@@ -1579,32 +1718,19 @@ dietilenglicole:
 – – – destinati a essere utilizzati come carburante
 – eteri-fenoli, eteri-alcoli-fenoli e loro derivati
 alogenati, solfonati, nitrati o nitrosi:
-
-420.60
-
-2010
-3010
-
-4310
-4420
-4910
-
-5010
-
-6010
-
 – – destinati a essere utilizzati come carburante
 – perossidi di alcoli, perossidi di eteri, perossidi di
-chetoni, e loro derivati alogenati, solfonati, nitrati o
-nitrosi:
+chetoni, e loro derivati alogenati, solfonati, nitrati
+o nitrosi:
 – – destinati a essere utilizzati come carburante
 
-420.60
+Aliquota
+di dazio
+Fr.
 
 420.60
 420.60
 420.60
-
 420.60
 
 420.60
@@ -1618,12 +1744,12 @@ per 1000 kg
 Preparazioni lubrificanti (compresi gli oli da taglio,
 le preparazione per eliminare il grippaggio dei dadi,
 le preparazioni antiruggine o anticorrosione e le
-preparazioni per la sformatura, a base di lubrificanti) e
-preparazioni dei tipi utilizzati per l’ensimaggio delle
-materie tessili, per oliare o ingrassare il cuoio, le pelli o
-altre materie, escluse quelle contenenti come costituenti
-di base 70 % o più, in peso, di oli di petrolio o di
-minerali bituminosi:
+preparazioni per la sformatura, a base di lubrificanti)
+e preparazioni dei tipi utilizzati per l’ensimaggio delle
+materie tessili, per oliare o ingrassare il cuoio, le pelli
+o altre materie, escluse quelle contenenti come
+costituenti di base 70 % o più, in peso, di oli di petrolio
+o di minerali bituminosi:
 – contenenti oli di petrolio o di minerali bituminosi:
 – – altre, diverse da quelle della voce 3403.1100
 – altre:
@@ -1639,37 +1765,28 @@ a 15 °C
 9010
 3814.
 0010
+3817.
+3824.
+
+0010
+
+9030
+
+22
 
 Preparazioni antidetonanti, inibitori di ossidazione,
 additivi peptizzanti, preparazioni per migliorare la
 viscosità, additivi contro la corrosione e altri additivi
-preparati, per oli minerali (compresa la benzina) o per
-altri liquidi adoperati per gli stessi scopi degli oli
+preparati, per oli minerali (compresa la benzina) o
+per altri liquidi adoperati per gli stessi scopi degli oli
 minerali:
 – altri (preparazioni antidetonanti e additivi per oli
 lubrificanti):
 – – destinati a essere utilizzati come carburante
-Solventi e diluenti organici compositi, non nominati né
-compresi altrove; preparazioni per togliere pitture e
+Solventi e diluenti organici compositi, non nominati
+né compresi altrove; preparazioni per togliere pitture e
 vernici:
 – destinati a essere utilizzati come carburante
-
-420.60
-
-420.60
-
-21
-
-641.61
-
-Imposte
-
-Voce di tariffa
-
-Designazione della merce
-
-3817.
-
 Alchilbenzeni in miscele e alchilnaftaleni in miscele,
 diversi da quelli delle voci 2707 o 2902:
 – destinati a essere utilizzati come carburante
@@ -1679,52 +1796,57 @@ o delle industrie connesse (comprese quelle costituite da
 miscele di prodotti naturali), non nominati né compresi
 altrove:
 – altri:
-– – prodotti destinati a essere utilizzati come
-carburante
-Carburanti di altri prodotti di base
+– – prodotti destinati a essere utilizzati come carburante
 
-3824.
+420.60
 
-0010
+420.60
+420.60
 
-9030
+420.60
+
+Imposizione degli oli minerali. LF
+
+641.61
+
+Voce di tariffa
+
+Designazione della merce
 
 Aliquota
 di dazio
 Fr.
 
-420.60
-
-420.60
-420.60
-per 1000 kg
-
 3826.
-0010
-0090
-
-22
 
 Biodiesel e sue miscele, non contenenti oli di petrolio
 né minerali bituminosi o contenenti, in peso, meno del
 70 %:
 – destinati a essere utilizzati come carburante
 – destinati ad altri usi (solo quota fossile)
+Carburanti di altri prodotti di base
+
+0010
+0090
+...
 
 458.70
 3.00
+420.60
+
+23
 
 641.61
 
-Imposizione degli oli minerali. LF
+Imposte
 
-Allegato 1a29
+Allegato 1a35
 (art. 12a cpv. 2)
 
 Tariffa d’imposta per il gas naturale e il gas liquido utilizzati
 come carburante
 Voce di
-tariffa30
+tariffa36
 
 2711.
 
@@ -1741,7 +1863,7 @@ tariffa30
 Designazione della merce
 
 Imposizione Agevolazio- Imposizione Imposta
-fiscale31
+fiscale37
 ne fiscale fiscale
 sugli oli
 minerali
@@ -1815,7 +1937,8 @@ a 15 °C
 
 126.70
 
-Gas di petrolio e altri idrocarburi gassosi:
+Gas di petrolio e altri
+idrocarburi gassosi:
 – liquefatti:
 – – gas naturale, non
 miscelato:
@@ -1846,15 +1969,43 @@ carburante
 utilizzato come
 carburante
 
-per 1000 kg per 1000 kg per 1000 kg per 1000 kgper 1000 kg
+per 1000 kg per 1000 kg per 1000 kg per 1000 kg per 1000 kg
 
 – allo stato gassoso:
 – – gas naturale:
+2110 – – – destinato a essere
+utilizzato come
+carburante
+– – altri:
+2910 – – – destinato a essere
+utilizzato come
+carburante
+35
+36
 
-29
-30
+37
 
-31
+24
+
+809.20
+
+587.00
+
+222.20
+
+112.50
+
+109.70
+
+809.20
+
+587.00
+
+222.20
+
+112.50
+
+109.70
 
 Introdotto dal n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008 con effetto al
 massimo fino al 30 giu. 2020 (RU 2008 579; FF 2006 3889).
@@ -1864,78 +2015,15 @@ Il testo può essere consultato all’indirizzo www.ezv.admin.ch. Le modifiche s
 riprese nella tariffa doganale, consultabile all’indirizzo www.tares.ch.
 Imposta sugli oli minerali e supplemento fiscale sugli oli minerali.
 
-23
-
-641.61
-
-Voce di
-tariffa30
-
-Imposte
-
-Designazione della merce
-
-2110 – – – destinato a essere
-utilizzato come
-carburante
-– – altri:
-2910 – – – destinato a essere
-utilizzato come
-carburante
-
-24
-
-Imposizione Agevolazio- Imposizione Imposta
-fiscale31
-ne fiscale fiscale
-sugli oli
-minerali
-(art. 12)
-(art. 12a) (art. 12a)
-
-Supplemento fiscale
-sugli oli
-minerali
-
-Fr.
-
-Fr.
-
-Fr.
-
-Fr.
-
-Fr.
-
-809.20
-
-587.00
-
-222.20
-
-112.50
-
-109.70
-
-809.20
-
-587.00
-
-222.20
-
-112.50
-
-109.70
-
 Imposizione degli oli minerali. LF
 
 641.61
 Allegato 2
 
 Diritto vigente: modifica
-...32
+...38
 
-32
+38
 
 Le mod. possono essere consultate alla RU 1996 3371.
 
