@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/134233/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/134235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten
 in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV)
-vom 22.06.2006 (Stand 01.08.2015)
+vom 22.06.2006 (Stand 01.08.2016)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -284,6 +284,16 @@ Generalsekretariat
 Sulgeneckstrasse 70
 3005 Bern
 Sie ist auch auf Internet verfügbar unter: www.edk.ch/dyn/14354.php
+Art. A1-2 *
+1
+Die Änderung vom 30. Oktober 2014 des Anhangs zur BFSV wird nur in Form
+eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
+Sie ist auch auf Internet verfügbar unter: http://www.edk.ch/dyn/14354.php
 
 Bern, 22. Juni 2006
 
@@ -301,26 +311,31 @@ Beschluss
 22.06.2006
 25.10.2013
 25.10.2013
+30.10.2014
 
 Inkrafttreten
 01.08.2007
 01.08.2015
 01.08.2015
+01.08.2016
 
 Element
 Erlass
 Titel A1
 Art. A1-1
+Art. A1-2
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 07-78
 15-34
 15-34
+15-53
 
 439.16-1
 
@@ -331,23 +346,28 @@ Element
 Erlass
 Titel A1
 Art. A1-1
+Art. A1-2
 
 Beschluss
 22.06.2006
 25.10.2013
 25.10.2013
+30.10.2014
 
 Inkrafttreten
 01.08.2007
 01.08.2015
 01.08.2015
+01.08.2016
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 07-78
 15-34
 15-34
+15-53
