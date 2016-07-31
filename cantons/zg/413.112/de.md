@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.112"
 title: "Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/112484/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/112493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20847"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Ausführungsbestimmungen 2 zum Einführungsgesetz
 Berufsbildung (Regelung des Qualifikationsverfahrens)
-Vom 30. Mai 2008 (Stand 1. Juni 2008)
+Vom 30. Mai 2008 (Stand 1. August 2016)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August
@@ -50,8 +50,9 @@ Krankheit und Unfall
 1
 Lernende, die wegen Krankheit, Unfall oder aus anderen wichtigen Gründen nicht an der Prüfung teilnehmen können, haben dies unverzüglich der
 Prüfungsleitung zumelden. Bei Krankheit oder Unfall ist ein Arztzeugnis
-einzureichen. Die Lernende oder der Lernende hat sich zu Beginn der Prüfung zu entscheiden, ob sie bzw. er diese aus gesundheitlichen Gründen
-ohne Vorbehalte ablegen kann. Plötzliche Erkrankungen während einer Prüfung können nicht berücksichtigt werden.
+einzureichen. Die Lernende oder der Lernende hat sich zu Beginn der Prüfung zu entscheiden, ob sie bzw. er diese aus gesundheitlichen Gründen ohne
+Vorbehalte ablegen kann. Plötzliche Erkrankungen während einer Prüfung
+können nicht berücksichtigt werden.
 § 5
 Aufteilung der Abschlussprüfung
 1
@@ -62,10 +63,9 @@ Behinderung
 Behinderungen oder Lern- und Leistungsschwierigkeiten von Lernenden
 sind bei Beginn der beruflichen Grundbildung von der Berufsfachschule zu
 erfassen. Sie hat ein Journal der Fördermassnahmen zu führen. Gesuche um
-Berücksichtigung einer Behinderung im Sinn von Art. 35 Abs. 3 der Verordnung über die Berufsbildung (BBV)1) sind dem Amt zusammen mit der Prüfungsanmeldung unter Beilage von Arztzeugnissen bzw. Gutachten sowie
-dem Journal der Fördermassnahmen einzureichen. Eine nachträglich geltend
-gemachte Behinderung wird als Grund für eine Prüfungserleichterung nicht
-anerkannt.
+Berücksichtigung einer Behinderung im Sinn von Art. 35 Abs. 3 der Verordnung über die Berufsbildung (BBV) 1) sind dem Amt zusammen mit der
+Prüfungsanmeldung unter Beilage von Arztzeugnissen bzw. Gutachten sowie dem Journal der Fördermassnahmen einzureichen. Eine nachträglich
+geltend gemachte Behinderung wird als Grund für eine Prüfungserleichterung nicht anerkannt.
 § 7
 Fernbleiben
 1
@@ -212,9 +212,15 @@ Regierungsrat festgelegt. Berufsfachschul-Lehrpersonen, die im Rahmen ihres Arbe
 Materialkosten
 1
 Das der Kandidatin oder dem Kandidaten von der Prüfungsorganisation
-zur Verfügung gestellte Prüfungsmaterial wird den Lehrbetrieben in Rechnung gestellt, sofern ein Betrag von Fr. 200.– überschritten wird.
+zur Verfügung gestellte Prüfungsmaterial wird den Lehrbetrieben in Rechnung gestellt, sofern ein Betrag von Fr. 20.– überschritten wird. *
 2
 Personen ohne Lehrvertrag werden die Materialkosten gemäss Abs. 1 direkt in Rechnung gestellt.
+§ 21a *
+Mietkosten
+1
+Die der Prüfungsorganisation für die Benutzung von Räumlichkeiten in
+Rechnung gestellten Mietkosten werden den Lehrbetrieben weiterverrechnet, sofern ein Betrag von Fr. 20.– pro Kandidatin/Kandidat überschritten
+wird.
 § 22
 Wiederholung des Qualifikationsverfahrens
 1
@@ -239,11 +245,6 @@ Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung vom 31.
 Dezember 20012) aufgehoben.
-§ 26
-Inkrafttreten
-1
-Diese Ausführungsbestimmungen treten am 1. Juni 2008 in Kraft.
-
 1)
 2)
 
@@ -253,41 +254,69 @@ SR 412.101.241
 GS 27, 327
 
 413.112
+§ 26
+Inkrafttreten
+1
+Diese Ausführungsbestimmungen treten am 1. Juni 2008 in Kraft.
+
+7
+
+413.112
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 30.05.2008
+28.05.2015
+28.05.2015
+
+8
 
 Inkrafttreten
 01.06.2008
+01.08.2016
+01.08.2016
 
 Element
 Erlass
+§ 21 Abs. 1
+§ 21a
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 GS Fundstelle
 GS 29, 763
-
-7
+GS 2015/023
+GS 2015/023
 
 413.112
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-8
+§ 21 Abs. 1
+§ 21a
 
 Beschluss
 30.05.2008
+28.05.2015
+28.05.2015
 
 Inkrafttreten
 01.06.2008
+01.08.2016
+01.08.2016
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 GS Fundstelle
 GS 29, 763
+GS 2015/023
+GS 2015/023
+
+9
