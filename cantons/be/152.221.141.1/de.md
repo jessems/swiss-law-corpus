@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Polizei- und Militärdirektion"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/132967/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/132970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23690"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Delegation von Befugnissen der Polizei- und Militärdirektion
 (DelDV POM)
-vom 28.02.2011 (Stand 01.02.2014)
+vom 28.02.2011 (Stand 01.08.2016)
 
 Die Polizei- und Militärdirektion des Kantons Bern,
 gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September
@@ -26,7 +26,7 @@ von Finanzen und Leistungen (FLV 4)), Artikel 21 Absatz 2, Artikel 25 Absatz 4
 und Artikel 43 Absatz 1 des Gesetzes vom 20. Juni 1995 über die Organisation
 des Regierungsrates und der Verwaltung (OrG 5)) sowie Artikel 5 Absatz 2 der
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der
-Polizei- und Militärdirektion (Organisationsverordnung POM, OrV POM 6)),
+Polizei- und Militärdirektion (Organisationsverordnung POM, OrV POM 6)), *
 beschliesst:
 
 1 Gegenstand
@@ -76,11 +76,13 @@ Im Verhinderungsfall kommt die Befugnis nach Absatz 1 den Stellvertreterinnen un
 Art. 4
 
 2. Sonderfälle
-2.1 Amt für Freiheitsentzug und Betreuung *
+2.1 Amt für Justizvollzug *
 1
-Die Vorsteherin oder der Vorsteher des Amts für Freiheitsentzug und Betreuung (FB) ist zuständig für die Anstellung ihrer oder seiner Stellvertreterin bzw.
-ihres oder seines Stellvertreters, der Stabschefin oder des Stabschefs, der Vorsteherinnen und Vorsteher der Abteilungen, der Vollzuganstalten, der Jugendheime, der Gefängnisregionen, der Bewachungsstation und des Transportdienstes. Die Vorsteherinnen und Vorsteher dieser Gliederungseinheiten sind
-zuständig für die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter.
+Die Vorsteherin oder der Vorsteher des Amts für Justizvollzug (AJV) ist zuständig für die Anstellung ihrer oder seiner Stellvertreterin bzw. ihres oder sei nes Stellvertreters, der Stabschefin oder des Stabschefs, der Vorsteherinnen
+und Vorsteher der Abteilungen, der Vollzuganstalten, der Jugendheime, der
+Gefängnisregionen, der Bewachungsstation und des Transportdienstes. Die
+Vorsteherinnen und Vorsteher dieser Gliederungseinheiten sind zuständig für
+die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter. *
 2
 
 Im Verhinderungsfall kommt die Befugnis nach Absatz 1 den Stellvertreterinnen und Stellvertretern zu.
@@ -209,11 +211,11 @@ Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweilige
 Art. 10
 
 Untergeordnete Gliederungseinheiten
-1. Bereich Amt FB
+1. Bereich AJV *
 1
 Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des
-FB werden vollumfänglich an die Stabschefin oder den Stabschef, die Vorsteherinnen und Vorsteher der Abteilungen, der Vollzugsanstalten, der Gefängnisregionen, der Bewachungsstation und des Transportdienstes delegiert, soweit
-sie ihre Gliederungseinheiten betreffen.
+AJV werden vollumfänglich an die Stabschefin oder den Stabschef, die Vorsteherinnen und Vorsteher der Abteilungen, der Vollzugsanstalten, der Gefängnisregionen, der Bewachungsstation und des Transportdienstes delegiert, soweit
+sie ihre Gliederungseinheiten betreffen. *
 2
 
 Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter.
@@ -484,6 +486,11 @@ Beschluss
 06.12.2013
 06.12.2013
 06.12.2013
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 Inkrafttreten
 01.05.2011
@@ -509,6 +516,11 @@ Inkrafttreten
 01.02.2014
 01.02.2014
 01.02.2014
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 Erlass
@@ -534,6 +546,11 @@ Art. 19 Abs. 1, e
 Art. 19 Abs. 1, f
 Art. 20a
 Anhang 1
+Ingress
+Art. 4
+Art. 4 Abs. 1
+Art. 10
+Art. 10 Abs. 1
 
 Änderung
 Erstfassung
@@ -559,6 +576,11 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
 
 BAG-Fundstelle
 11-25
@@ -584,6 +606,11 @@ BAG-Fundstelle
 14-12
 14-12
 14-12
+16-043
+16-043
+16-043
+16-043
+16-043
 
 152.221.141.1
 
@@ -592,15 +619,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Art. 2
 Art. 3
 Art. 3 Abs. 1
 Art. 4
+Art. 4
+Art. 4 Abs. 1
 Art. 5
 Art. 6
 Art. 6 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 4
+Art. 10
+Art. 10 Abs. 1
 Art. 11
 Art. 11 Abs. 3
 Art. 13 Abs. 1
@@ -617,15 +649,20 @@ Anhang 1
 
 Beschluss
 28.02.2011
+08.06.2016
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+08.06.2016
+08.06.2016
 06.12.2013
 06.12.2013
 06.12.2013
 06.12.2013
 06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
+08.06.2016
+08.06.2016
 06.12.2013
 06.12.2013
 06.12.2013
@@ -642,15 +679,20 @@ Beschluss
 
 Inkrafttreten
 01.05.2011
+01.08.2016
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.08.2016
+01.08.2016
 01.02.2014
 01.02.2014
 01.02.2014
 01.02.2014
 01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
+01.08.2016
+01.08.2016
 01.02.2014
 01.02.2014
 01.02.2014
@@ -667,14 +709,19 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 aufgehoben
 Titel geändert
 geändert
 Titel geändert
 Titel geändert
+geändert
+Titel geändert
 Titel geändert
 geändert
 geändert
+geändert
+Titel geändert
 geändert
 Titel geändert
 geändert
@@ -692,15 +739,20 @@ Inhalt geändert
 
 BAG-Fundstelle
 11-25
+16-043
+14-12
+14-12
+14-12
+14-12
+16-043
+16-043
 14-12
 14-12
 14-12
 14-12
 14-12
-14-12
-14-12
-14-12
-14-12
+16-043
+16-043
 14-12
 14-12
 14-12
