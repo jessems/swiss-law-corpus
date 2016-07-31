@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordonnance du 14 novembre 2012 sur l'établissement de documents de voyage pour étrangers (ODV)"
 short: "ODV"
 lang: "fr"
-version: "2015-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20151120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20151120-fr-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20160801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ pour étrangers
 143.5
 
 (ODV)
-du 14 novembre 2012 (Etat le 20 novembre 2015)
+du 14 novembre 2012 (Etat le 1er août 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 59, al. 6, et 111, al. 6, de la loi fédérale du 16 décembre 2005
@@ -76,7 +76,7 @@ RS 0.142.30
 RS 0.142.40
 5
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 1
@@ -103,8 +103,15 @@ d.
 le numéro et le type du document.
 
 3 Le contenu de la puce est certifié par une signature électronique.
-4 Le règlement (CE) no 2252/20046 est applicable.
+4 Le règlement (CE) no 2252/20046 est applicable
 
+Art. 2a7
+
+Lecture de la puce
+
+Le Département fédéral de justice et police peut conclure des accords internationaux
+relatifs à la lecture des empreintes digitales enregistrées dans la puce avec les Etats
+qui respectent le règlement (CE) no 2252/20048 et ses dispositions d’exécution.
 Art. 3
 
 Titre de voyage pour réfugiés
@@ -119,7 +126,7 @@ b.
 l’étranger reconnu comme réfugié par un autre Etat selon la Convention du
 28 juillet 1951 relative au statut des réfugiés, pour autant que le transfert de
 responsabilité selon l’art. 2 de l’Accord européen du 16 octobre 1980 sur le
-transfert de la responsabilité à l’égard des réfugiés7 ait eu lieu.
+transfert de la responsabilité à l’égard des réfugiés9 ait eu lieu.
 
 Art. 4
 
@@ -131,9 +138,37 @@ Passeport pour étrangers
 2 Un étranger dépourvu de documents de voyage mais titulaire d’une autorisation de
 
 séjour ou d’une carte de légitimation octroyée en vertu de l’art. 17, al. 1, de
-l’ordonnance du 7 décembre 2007 sur l’Etat hôte8 peut bénéficier d’un passeport
+l’ordonnance du 7 décembre 2007 sur l’Etat hôte10 peut bénéficier d’un passeport
 pour étrangers.
 3 Le statut d’apatride est mentionné dans le passeport.
+
+6
+
+7
+8
+
+9
+10
+
+2
+
+R (CE) no 2252/2004 du Conseil du 13 déc. 2004 établissant des normes pour
+les éléments de sécurité et les éléments biométriques intégrés dans les passeports et les
+documents de voyage délivrés par les Etats membres, JO L 385 du 29.12.2004, p. 1;
+version modifiée par le R (CE) no 444/2009, JO L 142 du 6.6.2009, p. 1.
+Introduit par le ch. I de l’O du 7 juil. 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2637).
+Règlement (CE) no 2252/2004 du Conseil du 13 décembre 2004 établissant des normes
+pour les éléments de sécurité et les éléments biométriques intégrés dans les passeports et
+les documents de voyage délivrés par les Etats membres, JO L 385 du 29.12.2004, p. 1;
+modifié en dernier lieu par le règlement (CE) no 444/2009, JO L 142 du 6.6.2009, p. 1.
+RS 0.142.305
+RS 192.121
+
+Etablissement de documents de voyage pour étrangers. O
+
+143.5
+
 4 Un passeport pour étrangers peut être établi en faveur d’un requérant d’asile, d’une
 
 personne à protéger ou d’une personne admise à titre provisoire qui sont dépourvus
@@ -143,26 +178,7 @@ l’art. 9.
 
 conformément à l’al. 4. Le motif du voyage et la destination peuvent également y
 figurer.
-
-6
-
-7
-8
-
-2
-
-R (CE) no 2252/2004 du Conseil du 13 déc. 2004 établissant des normes pour
-les éléments de sécurité et les éléments biométriques intégrés dans les passeports et les
-documents de voyage délivrés par les Etats membres, JO L 385 du 29.12.2004, p. 1;
-version modifiée par le R (CE) no 444/2009, JO L 142 du 6.6.2009, p. 1.
-RS 0.142.305
-RS 192.121
-
-Etablissement de documents de voyage pour étrangers. O
-
 Art. 5
-
-143.5
 
 Certificat d’identité pour requérants d’asile
 
@@ -191,7 +207,7 @@ Visa de retour
 
 d’un document de voyage valable émis par leur Etat d’origine ou de provenance et
 reconnu par la Suisse doivent obtenir, pour voyager à l’étranger, un visa de retour.
-L’art. 15 de l’ordonnance du 22 octobre 2008 sur l’entrée et l’octroi de visas9 n’est
+L’art. 15 de l’ordonnance du 22 octobre 2008 sur l’entrée et l’octroi de visas11 n’est
 pas applicable.
 2 Un visa de retour est octroyé par le SEM aux conditions visées à l’art. 9, al. 1 et 4.
 3 Un requérant d’asile, qu’il soit débouté ou non, obtient un visa de retour avant son
@@ -206,7 +222,18 @@ Facilitations pour écoliers
 
 Les écoliers qui voyagent avec leur classe dans l’espace Schengen ne sont pas tenus
 d’obtenir de document de voyage ou de visa de retour s’ils s’inscrivent sur la liste
-visée dans l’annexe à la décision 94/795/JAI10, qui vaut comme document de
+
+11
+
+RS 142.204
+
+3
+
+143.5
+
+Documents d’identité
+
+visée dans l’annexe à la décision 94/795/JAI12, qui vaut comme document de
 voyage.
 Art. 9
 
@@ -216,21 +243,8 @@ Motifs de voyage
 
 un document de voyage ou un visa de retour du SEM:
 a.
-9
-10
 
 en cas de grave maladie ou de décès d’un membre de la famille;
-RS 142.204
-D 94/795/JAI du Conseil, du 30 nov. 1994, relative à une action commune adoptée par le
-Conseil sur la base de l’art. K.3, par. 2, let b) du traité sur l’Union européenne en ce qui
-concerne les facilités de déplacement des écoliers ressortissants de pays tiers résidant
-dans un Etat membre, JO L 327 du 19.12.94, p. 1.
-
-3
-
-143.5
-
-Documents d’identité
 
 b.
 
@@ -278,7 +292,20 @@ voyage au sens de l’al. 4, let. b, dans l’Etat d’origine ou dans l’Etat 
 est exclu.
 7 Les al. 1 à 6 s’appliquent par analogie aux personnes à protéger.
 
+12
+
+4
+
+D 94/795/JAI du Conseil, du 30 nov. 1994, relative à une action commune adoptée par le
+Conseil sur la base de l’art. K.3, par. 2, let b) du traité sur l’Union européenne en ce qui
+concerne les facilités de déplacement des écoliers ressortissants de pays tiers résidant
+dans un Etat membre, JO L 327 du 19.12.94, p. 1.
+
+Etablissement de documents de voyage pour étrangers. O
+
 Art. 10
+
+143.5
 
 Etrangers dépourvus de documents de voyage
 
@@ -304,12 +331,6 @@ reconnaissance de la condition de personne dépourvue de documents de voyage.
 
 qu’ils prennent contact avec les autorités compétentes de leur Etat d’origine ou de
 provenance.
-4
-
-Etablissement de documents de voyage pour étrangers. O
-
-143.5
-
 4 La condition de personne dépourvue de documents de voyage est constatée par le
 
 SEM dans le cadre de l’examen de la demande.
@@ -352,17 +373,20 @@ Durée de validité
 a.
 
 titre de voyage pour réfugiés: cinq ans;
+5
+
+143.5
+
+Documents d’identité
 
 b.
 
 passeport pour étrangers remis aux personnes visées à l’art. 4, al. 1 et 2: cinq
 ans;
 
-c.
-
-passeport pour étrangers remis aux personnes visées à l’art. 4, al. 4: dix
-mois;
-
+c.13 passeport pour étrangers remis aux personnes visées à l’art. 4, al. 4: dix
+mois; ce passeport perd sa validité après que le voyage autorisé au sens de
+l’art. 9 a eu lieu;
 d.
 
 certificat d’identité: sept mois;
@@ -378,13 +402,6 @@ un seul retour.
 notamment lorsque l’étranger possède une autorisation de séjour à l’année ou
 compte élire domicile dans un autre Etat.
 4 La durée de validité d’un document de voyage ne peut pas être prorogée.
-
-5
-
-143.5
-
-Documents d’identité
-
 5 Si
 
 la fabrication de documents de voyage est impossible pendant une longue
@@ -418,8 +435,19 @@ ser les représentations suisses à l’étranger à délivrer un document de vo
 
 avoir perçu les émoluments pour la saisie de la photographie et des
 empreintes digitales, ainsi que pour la couverture des frais de matériel et de fabrication, le SEM invite le requérant à faire saisir, pour établir les documents de voyage
-en vertu de l’art. 2, sa photographie et ses empreintes digitales par l’autorité compétente de son lieu de domicile. Cette dernière transmet les données saisies conformément à l’annexe 1 au centre chargé de fabriquer les documents.
 
+13
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 7 juil. 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2637).
+
+Etablissement de documents de voyage pour étrangers. O
+
+143.5
+
+en vertu de l’art. 2, sa photographie et ses empreintes digitales par l’autorité compétente de son lieu de domicile. Cette dernière transmet les données saisies conformément à l’annexe 1 au centre chargé de fabriquer les documents.
 7 Le centre chargé de fabriquer les documents de voyage envoie directement le
 
 document de voyage à l’adresse indiquée par le requérant. Les documents qui n’ont
@@ -439,34 +467,55 @@ ser sa demande de visa de retour.
 
 voyage prévu.
 3 L’art. 14, al. 3 et 4, s’applique par analogie.
-
-6
-
-Etablissement de documents de voyage pour étrangers. O
-
-143.5
-
-4 Le SEM décide de l’octroi d’un visa de retour et en informe le requérant.11
+4 Le SEM décide de l’octroi d’un visa de retour et en informe le requérant.14
 5 Après payement de l’émolument, le requérant doit se présenter à l’autorité compé-
 
 tente de son lieu de domicile afin que celle-ci saisisse sa photographie et ses
 empreintes digitales conformément à l’art. 6 de l’ordonnance VIS du 18 décembre
-201312.13
+201315.16
 6 Le SEM est informé de la saisie des données et établit le visa de retour. Il remet au
 
-requérant son document de voyage muni du visa de retour.14
-7 Le canton est dédommagé des frais que lui occasionne la saisie biométrique.15
+requérant son document de voyage muni du visa de retour.17
+7 Le canton est dédommagé des frais que lui occasionne la saisie biométrique.18
 
 Art. 16
 
 Saisie de la photographie et des empreintes digitales
-pour les documents de voyage16
+pour les documents de voyage19
 
 1 L’autorité cantonale compétente prend une photographie numérique du requérant.
 
-L’art. 9, al. 2, de l’ordonnance du 20 septembre 2002 sur les documents d’identité17
+L’art. 9, al. 2, de l’ordonnance du 20 septembre 2002 sur les documents d’identité20
 s’applique par analogie en ce qui concerne les exigences auxquelles la photographie
 doit satisfaire. Si le requérant dispose lui-même d’une photographie numérique,
+
+14
+15
+16
+17
+18
+19
+20
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
+(RO 2015 4237).
+RS 142.512
+Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
+(RO 2015 4237).
+Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
+(RO 2015 4237).
+Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
+(RO 2015 4237).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
+(RO 2015 4237).
+RS 143.11
+
+7
+
+143.5
+
+Documents d’identité
+
 l’autorité cantonale compétente en contrôle la qualité et s’assure que les critères sont
 remplis.
 2 L’autorité d’établissement compétente saisit à plat l’empreinte des index gauche et
@@ -489,33 +538,7 @@ Restitution et annulation de documents de voyage
 2 Sur demande, ils peuvent être remis à leur titulaire ou aux parents du titulaire si
 
 celui-ci est décédé.
-11
-12
-13
-14
-15
-16
-17
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
-(RO 2015 4237).
-RS 142.512
-Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
-(RO 2015 4237).
-Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
-(RO 2015 4237).
-Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
-(RO 2015 4237).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
-(RO 2015 4237).
-RS 143.11
-
-7
-
-143.5
 Art. 18
-
-Documents d’identité
 
 Traitement
 
@@ -525,6 +548,8 @@ Art. 19
 Refus
 
 1 Le SEM refuse d’établir un document de voyage ou un visa de retour lorsque:
+
+8
 
 a.
 
@@ -555,7 +580,11 @@ e.
 l’étranger fait l’objet d’un mandat de détention pour un crime ou un délit
 dans le système de recherches informatisées de police (RIPOL) ou est enregistré dans le système d’information Schengen (SIS);
 
+Etablissement de documents de voyage pour étrangers. O
+
 f.
+
+143.5
 
 l’admission provisoire, l’autorisation de séjour ou l’autorisation d’établissement constitutive du statut actuel de l’étranger n’est plus valable.
 
@@ -581,12 +610,6 @@ qu’il entre à nouveau en sa possession.
 
 voyage retrouvés ne sont pas rendus à leur titulaire mais remis au SEM, qui les rend
 inutilisables.
-8
-
-Etablissement de documents de voyage pour étrangers. O
-
-143.5
-
 5 La perte d’un document de voyage fait l’objet d’une inscription dans RIPOL
 
 effectuée par:
@@ -631,6 +654,12 @@ lorsque les autorités fédérales ou cantonales compétentes le demandent parce
 que le titulaire fait l’objet d’une poursuite pénale en Suisse pour un crime ou
 un délit;
 
+9
+
+143.5
+
+Documents d’identité
+
 d.
 
 lorsque les autorités fédérales ou cantonales compétentes le demandent parce
@@ -663,13 +692,6 @@ document de voyage est exempt d’émoluments.
 2 En cas de perte ou si le document est devenu inutilisable, ou s’il a été détérioré par
 
 négligence, le SEM peut percevoir un émolument conformément à l’annexe 2.
-
-9
-
-143.5
-
-Documents d’identité
-
 3 Le tarif des émoluments perçus est fixé à l’annexe 2.
 4 L’autorité
 
@@ -691,8 +713,20 @@ Investigations à l’étranger
 
 S’il doit mener des investigations approfondies à l’étranger, le SEM facture les frais
 effectifs correspondants. Le tarif de ces émoluments est régi par l’ordonnance du
-29 novembre 2006 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses18.
+29 novembre 2006 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses21.
+
+21
+
+10
+
+[RO 2006 5321. RO 2015 3849 art. 17]. Voir actuellement l’O du 7 oct. 2015 sur les
+émoluments du DFAE (RS 191.11).
+
+Etablissement de documents de voyage pour étrangers. O
+
 Art. 26
+
+143.5
 
 Encaissement des émoluments et des débours
 
@@ -703,7 +737,7 @@ Art. 27
 
 Applicabilité de l’ordonnance générale sur les émoluments
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments19 s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments22 s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de
 réglementation particulière.
 Art. 28
 
@@ -721,19 +755,6 @@ données qui ne sont plus nécessaires en permanence sont proposées aux
 Archives fédérales pour archivage. Le SEM détruit les données déclarées sans valeur
 archivistique par les Archives fédérales.
 
-18
-19
-
-10
-
-[RO 2006 5321. RO 2015 3849 art. 17]. Voir actuellement l’O du 7 oct. 2015 sur les
-émoluments du DFAE (RS 191.11).
-RS 172.041.1
-
-Etablissement de documents de voyage pour étrangers. O
-
-143.5
-
 2 Les données relatives à une pièce de légitimation enregistrées dans le système ISR
 
 sont détruites vingt ans après le premier enregistrement si elles ne sont pas conservées par les Archives fédérales. Celles-ci décident de l’opportunité de conserver des
@@ -750,7 +771,7 @@ traitées dans le système ISR.
 les données sur l’étranger qui sont enregistrées dans le système ISR.
 3 Le refus, la restriction et le report de la communication des renseignements sont
 
-régis par l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données20.
+régis par l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données23.
 4 Toute personne peut demander la rectification des données inexactes la concernant.
 5 Les autres droits des intéressés sont régis par l’art. 25 de la loi fédérale du 19 juin
 
@@ -761,7 +782,21 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 20 janvier 2010 sur l’établissement de documents de voyage pour
 
-étrangers21 est abrogée.
+étrangers24 est abrogée.
+22
+23
+24
+
+RS 172.041.1
+RS 235.1
+[RO 2010 621]
+
+11
+
+143.5
+
+Documents d’identité
+
 2 La modification du droit en vigueur est réglée dans l’annexe 4.
 
 Art. 32
@@ -776,19 +811,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er décembre 2012.
 
-20
-21
-
-RS 235.1
-[RO 2010 621]
-
-11
+12
 
 143.5
 
-Documents d’identité
+Etablissement de documents de voyage pour étrangers. O
 
-Annexe 122
+Annexe 125
 (art. 28)
 
 Autorisation de consulter ou de traiter des données
@@ -1056,16 +1085,14 @@ C
 
 C
 
-22
-
-12
+25
 
 Nouvelle teneur selon le ch. II de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
 (RO 2015 4237).
 
-143.5
+13
 
-Etablissement de documents de voyage pour étrangers. O
+143.5
 
 SEM Lecteur
 
@@ -1089,6 +1116,8 @@ Confédération
 SEM Admin
 
 Nom du champ de données
+
+Documents d’identité
 
 Numéro du document de voyage
 (art. 111, al. 2, let. c, LEtr)
@@ -1411,11 +1440,11 @@ C
 
 C
 
-13
+14
 
 143.5
 
-Documents d’identité
+Etablissement de documents de voyage pour étrangers. O
 
 SEM Lecteur
 
@@ -1498,16 +1527,16 @@ et Bureaux
 des passeports
 Postes de police
 
-14
-
 Postes de police désignés par les cantons pour les vérifications
 d’identité et l’enregistrement des déclarations de perte de
 documents de voyage (art. 20, al. 5, let. a, ODV et 111, al. 5,
 let. c, LEtr)
 
+15
+
 143.5
 
-Etablissement de documents de voyage pour étrangers. O
+Documents d’identité
 
 Annexe 2
 (art. 23, al. 2 et 3)
@@ -1577,11 +1606,11 @@ refus de la demande (art. 2 de l’ordonnance générale du
 
 CHF 150.–
 
-15
+16
 
 143.5
 
-Documents d’identité
+Etablissement de documents de voyage pour étrangers. O
 
 Annexe 3
 (art. 23, al. 4)
@@ -1653,7 +1682,7 @@ Adultes
 
 –
 
-Visa de retour sans données biométriques23
+Visa de retour sans données biométriques26
 Enfants
 
 –
@@ -1682,37 +1711,32 @@ Enfants
 Adultes
 
 somme
-restante24
+restante27
 
 25.–
 
 20.–
 
-23
-24
-
-16
+26
+27
 
 Dans une première phase, le visa de retour sera émis sans saisie biométrique.
 Les 20 francs remis au canton sont déduits des 60 euros prélevés pour le visa.
-
-Etablissement de documents de voyage pour étrangers. O
-
-143.5
-Annexe 4
-(art. 31)
-
-Modification du droit en vigueur
-…25
-
-25
-
-Les mod. peuvent être consultées au RO 2012 6049.
 
 17
 
 143.5
 
+Documents d’identité
+
+Annexe 4
+(art. 31)
+
+Modification du droit en vigueur
+…28
+
+28
+
 18
 
-Documents d’identité
+Les mod. peuvent être consultées au RO 2012 6049.
