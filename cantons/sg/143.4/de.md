@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.4"
 title: "Ergänzende Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/70542/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/70546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13968"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ergänzende Verordnung über das Arbeitsverhältnis der
 Mittelschul-Lehrpersonen
-vom 15. Juni 2004 (Stand 1. August 2015)
+vom 15. Juni 2004 (Stand 1. August 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -343,8 +343,7 @@ Lektionen, die wegen Praktika der Schülerinnen und Schüler, besonderer Unterri
 1
 
 Lehrpersonen mit einem Beschäftigungsgrad von weniger als 100 Prozent, deren
-Arbeitsumfang während der Praktika, besonderer Unterrichtswochen oder
-während der Aufnahme- oder Schlussprüfungen ihren Beschäftigungsgrad überschreitet, wird der Mehreinsatz im Lehrauftrag gutgeschrieben oder ausbezahlt.*
+Arbeitsumfang während der Praktika, besonderer Unterrichtswochen oder während der Aufnahme- oder Schlussprüfungen ihren Beschäftigungsgrad überschreitet, wird der Mehreinsatz im Lehrauftrag gutgeschrieben oder ausbezahlt.*
 2
 
 Art. 17*
@@ -371,6 +370,19 @@ Bei einem geringeren Beschäftigungsgrad wird die Altersentlastung anteilmässig
 gewährt.*
 3
 
+Rektorinnen und Rektoren beziehen keine Altersentlastung nach Abs. 1 dieser
+Bestimmung. Für sie gilt hingegen Art. 61 der Personalverordnung vom 13. Dezember 20118.*
+4
+
+7
+8
+
+6
+
+Art. 57 der Personalverordnung, sGS 143.11.
+sGS 143.11.
+
+143.4
 Art. 18a*
 
 Besondere Ressourcen
@@ -381,13 +393,6 @@ a)* je Schule: 22 Stellenprozente;
 b)* je Klasse: 0,9 Stellenprozente.
 1
 
-7
-
-6
-
-Art. 57 der Personalverordnung, sGS 143.11.
-
-143.4
 Art. 19
 
 b) Amtspool*
@@ -438,26 +443,26 @@ Art. 23*
 
 …
 
-Art. 24*
-
-…*
-
 (4.)
 
 7
 
 143.4
+Art. 24*
+
+…*
+
 Art. 25
 
 Aufhebung bisherigen Rechts
 
-Die Ergänzende Dienst- und Besoldungsordnung für die Inhaber von Schulämtern und die Lehrer der staatlichen Mittelschulen vom 2. März 19828 wird aufgehoben.
+Die Ergänzende Dienst- und Besoldungsordnung für die Inhaber von Schulämtern und die Lehrer der staatlichen Mittelschulen vom 2. März 19829 wird aufgehoben.
 1
 
 Art. 26
 1
 
-8
+9
 
 8
 
@@ -519,10 +524,8 @@ geändert
 aufgehoben
 geändert
 geändert
-Artikeltitel
-geändert
-Artikeltitel
-geändert
+Artikeltitel geändert
+Artikeltitel geändert
 eingefügt
 aufgehoben
 geändert
@@ -530,8 +533,7 @@ geändert
 aufgehoben
 eingefügt
 geändert
-Artikeltitel
-geändert
+Artikeltitel geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -541,8 +543,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 geändert
 geändert
@@ -688,6 +689,7 @@ Art. 18, Abs. 1, b), 1.
 Art. 18, Abs. 1, b), 2.
 Art. 18, Abs. 2
 Art. 18, Abs. 3
+Art. 18, Abs. 4
 Art. 18a
 Art. 18a
 Art. 18a, Abs. 1
@@ -707,14 +709,12 @@ Anhang 1
 
 Änderungstyp
 eingefügt
-Artikeltitel
-geändert
+Artikeltitel geändert
 eingefügt
 geändert
 aufgehoben
 geändert
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 geändert
 eingefügt
@@ -722,13 +722,12 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
-Artikeltitel
+eingefügt
+Artikeltitel geändert
 geändert
 geändert
 geändert
-geändert
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 geändert
 geändert
@@ -736,8 +735,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-Artikeltitel
-geändert
+Artikeltitel geändert
 aufgehoben
 Inhalt geändert
 
@@ -775,6 +773,7 @@ keine Angabe
 2015-046
 2015-046
 2015-046
+2016-060
 48–78
 2015-046
 
@@ -784,6 +783,7 @@ keine Angabe
 24.03.2015
 24.03.2015
 24.03.2015
+03.05.2016
 05.02.2013
 24.03.2015
 
@@ -793,6 +793,7 @@ keine Angabe
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2016
 01.01.2013
 01.08.2015
 
@@ -849,10 +850,7 @@ keine Angabe
 
 Änderungstyp
 Grunderlass
-Artikeltitel
-geändert
-Artikeltitel
-geändert
+Artikeltitel geändert
 
 nGS-Fundstelle
 39–66
@@ -865,32 +863,28 @@ Erlassdatum Vollzugsbeginn
 13.12.2011
 keine Angabe
 
+10
+
 Bestimmung
 Erlass
 Art. 11
 
-13.12.2011
-
-Art. 12
-
-10
-
-keine Angabe
-
-47–32
-
 143.4
-Erlassdatum
+Erlassdatum Vollzugsbeginn
 13.12.2011
-13.12.2011
-13.12.2011
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 12
+
+13.12.2011
+13.12.2011
+13.12.2011
+
+keine Angabe
+keine Angabe
+keine Angabe
+
 Art. 12bis
 Art. 18
 Art. 24
@@ -996,9 +990,7 @@ Art. 15
 24.03.2015
 24.03.2015
 24.03.2015
-24.03.2015
 
-01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1010,13 +1002,12 @@ Art. 15, Abs. 2
 Art. 15, Abs. 3
 Art. 15, Abs. 3, a)
 Art. 15, Abs. 3, b)
-Art. 16
 
 Änderungstyp
+Artikeltitel geändert
 eingefügt
 geändert
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1037,8 +1028,7 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
-Artikeltitel
-geändert
+Artikeltitel geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -1047,17 +1037,15 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
-Artikeltitel
-geändert
 
 nGS-Fundstelle
+47–32
 47–32
 47–32
 47–32
@@ -1096,22 +1084,25 @@ nGS-Fundstelle
 2015-046
 2015-046
 2015-046
-2015-046
 
 11
 
 143.4
-Erlassdatum
+Erlassdatum Vollzugsbeginn
 24.03.2015
-24.03.2015
-24.03.2015
-
-Vollzugsbeginn
-01.08.2015
-01.08.2015
 01.08.2015
 
 Bestimmung
+Art. 16
+
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+
 Art. 16, Abs. 2
 Art. 17
 Art. 18
@@ -1163,6 +1154,7 @@ Art. 19
 24.03.2015
 24.03.2015
 24.03.2015
+03.05.2016
 
 01.08.2015
 01.08.2015
@@ -1172,6 +1164,7 @@ Art. 19
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2016
 
 Art. 19, Abs. 1
 Art. 21, Abs. 1
@@ -1181,27 +1174,26 @@ Art. 22
 Art. 23
 Art. 24
 Anhang 1
+Art. 18, Abs. 4
 
 12
 
 Änderungstyp
+Artikeltitel geändert
 eingefügt
 aufgehoben
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 geändert
 eingefügt
 eingefügt
 aufgehoben
 eingefügt
-Artikeltitel
+Artikeltitel geändert
 geändert
 geändert
 geändert
-geändert
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 geändert
 geändert
@@ -1210,6 +1202,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 Inhalt geändert
+eingefügt
 
 nGS-Fundstelle
 2015-046
@@ -1234,6 +1227,8 @@ nGS-Fundstelle
 2015-046
 2015-046
 2015-046
+2015-046
+2016-060
 
 143.4
 Anhang 1
