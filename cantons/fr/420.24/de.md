@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.24"
 title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/22294/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/22301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "pdf"
 ---
@@ -289,6 +289,8 @@ a) Unterricht, das heisst:
 – eigentlicher Unterricht,
 – Korrekturarbeit und Beurteilung der Lernenden,
 – andere Unterrichtsformen gemäss Pflichtenheft;
+– Expertenaufgaben bei den Qualifikationsverfahren gemäss Artikel
+56 Abs. 2 BBiG;
 b) pädagogische und erzieherische Begleitung der Lernenden,
 insbesondere:
 – Empfang, Unterstützung, Betreuung, Begleitung, Beratung und
@@ -305,26 +307,19 @@ schulischen Veranstaltungen und an den verschiedenen
 Schulprojekten,
 – Zusammenarbeit mit der Schuldirektion und dem Amt, Erledigung
 von Organisations- und Verwaltungsaufgaben für diese Einheiten;
-d) Weiterbildung, das heisst:
-– Aktualisierung von Fachwissen und Fachkompetenzen,
 6
 
 Lehrpersonal der Volkswirtschaftsdirektion – R
 
-–
-–
-–
-–
-–
-
 420.24
 
-Entwicklung der persönlichen und sozialen Kompetenzen,
-Evaluation der eigenen Arbeit,
-Besuch von Weiterbildungskursen,
-Studium von Fachliteratur,
-Super- und Intervision.
-
+d) Weiterbildung, das heisst:
+– Aktualisierung von Fachwissen und Fachkompetenzen,
+– Entwicklung der persönlichen und sozialen Kompetenzen,
+– Evaluation der eigenen Arbeit,
+– Besuch von Weiterbildungskursen,
+– Studium von Fachliteratur,
+– Super- und Intervision.
 Art. 18
 Festlegung der Arbeitszeit
 1
@@ -373,16 +368,16 @@ Altersentlastung
 Lehrpersonen, die für mindestens ein Jahr und mehr angestellt sind,
 erhalten ab dem Schuljahr, das auf ihr vollendetes 50. Altersjahr folgt, eine
 Altersentlastung.
-2 Lehrpersonen mit einem Vollpensum haben Anspruch auf eine Reduktion
-ihrer Unterrichtszeit um zwei Unterrichtseinheiten pro Woche.
 7
 
 Lehrpersonal der Volkswirtschaftsdirektion – R
 
 420.24
 
-3 Lehrpersonen mit einem Teilpensum haben Anspruch auf eine Reduktion
+2 Lehrpersonen mit einem Vollpensum haben Anspruch auf eine Reduktion
 
+ihrer Unterrichtszeit um zwei Unterrichtseinheiten pro Woche.
+3 Lehrpersonen mit einem Teilpensum haben Anspruch auf eine Reduktion
 im
 Verhältnis
 zu
@@ -392,17 +387,11 @@ die
 in
 der
 Besoldungsberechnung berücksichtigt wird.
-4 Lehrpersonen, die die Reduktion bereits im Monat, der auf den 50.
-Geburtstag folgt, beanspruchen möchten, erhalten auf ihr Gesuch hin ab
-Schuljahresbeginn bis zum Ende des Geburtstagsmonats einen unbezahlten
-Teilurlaub.
+4…
+
 Art. 22
-
 Weitere Entlastungen
-
-1
-
-Die Verantwortung für eine Klasse, die insbesondere die normale
+1 Die Verantwortung für eine Klasse, die insbesondere die normale
 individuelle Betreuung und Begleitung umfasst, gibt Anspruch auf eine
 Entlastung von maximal einer Unterrichtseinheit pro Woche.
 2 Auf Antrag der Schulen kann das Amt eine Entlastung für die individuelle
@@ -415,12 +404,8 @@ werden.
 5 Auf Antrag der Schulen genehmigt das Amt die Beschreibung der
 Aufgaben und die damit verbundenen Entlastungen.
 Art. 23
-
 Präsenzzeit am Arbeitsort
-
-1
-
-Es obliegt der Schuldirektion, die Präsenzzeit der Lehrpersonen am
+1 Es obliegt der Schuldirektion, die Präsenzzeit der Lehrpersonen am
 Arbeitsort für die Aufgaben nach Artikel 17 Bst. b–d festzulegen.
 1bis Zusätzlich zur eigentlichen Unterrichtszeit sind die Lehrpersonen einige
 Minuten vor und nach dem Unterricht am Arbeitsort anwesend.
@@ -666,9 +651,19 @@ Formel nach Artikel 45 pro erteilte Unterrichtslektion bezahlt.
 Art. 41
 Stellvertretungen für drei Monate und mehr
 Stellvertretungen für drei Monate und mehr werden im Monatslohn bezahlt.
-Um dem Ferienanspruch und der unterrichtsfreien Zeit Rechnung zu tragen,
-wird der Lohn für eine Dauer von 9,6 Tagen pro geleistete
-Unterrichtswoche bezahlt.
+Der Lohn wird für eine Dauer, die der Anzahl erteilter Unterrichtstage
+entspricht, zuzüglich einer Anzahl Tage, die den Ferienanspruch, die
+Feiertage und die unterrichtsfreie Zeit berücksichtigt, bezahlt. Die Anzahl
+Tage, während denen der Lohn bezahlt wird, wird wie folgt berechnet:
+Anzahl erteilter Unterrichtstage  7  52
+Anzahl Schultage des laufenden Schuljahres
+
+13
+
+Lehrpersonal der Volkswirtschaftsdirektion – R
+
+420.24
+
 8. KAPITEL
 Über- und Zusatzstunden (Art. 49–53 StPR)
 Art. 42
@@ -677,16 +672,8 @@ Definitionen
 Vollpensum geleistet werden.
 2 Zusatzstunden sind Unterrichtslektionen, die zusätzlich zu einem
 Teilpensum geleistet werden.
-13
-
-Lehrpersonal der Volkswirtschaftsdirektion – R
-
 Art. 43
-
-420.24
-
 Grundsätze
-
 1 Die Lehrperson hat keinen Anspruch auf Über- oder Zusatzstunden.
 2 Über- und Zusatzstunden sind Unterrichtslektionen, die von der
 Schuldirektion im Einverständnis mit der betroffenen Lehrperson verlangt
@@ -697,7 +684,6 @@ Unterrichtseinheiten umfassen und nicht während mehr als zwei Jahren
 geleistet werden.
 4 Die Überstunden dürfen nicht zulasten einer festen Teilzeitstelle vergeben
 werden.
-
 Art. 44
 
 Kompensation und Vergütung der Überstunden
@@ -719,28 +705,30 @@ Anzahl wöchentlicher Unterrichtseinheiten des Vollzeitunterrichts  52 Wochen
 3 Die Überstunden sind bei der Pensionskasse des Staatspersonals nicht
 
 versichert.
-
 Art. 45
-Vergütung der Zusatzstunden
-1 Zusatzstunden werden vergütet. Die Vergütung entspricht dem
-Grundgehalt, das um den Anteil des 13. Monatsgehalts, den Ferienanteil
-und den Feiertageanteil erhöht wird. Die Vergütung wird wie folgt
-berechnet:
-Jährliche Grundbesoldung für ein Vollpensum der Lehrperson
-Anzahl wöchentlicher Unterrichtseinheiten des Vollzeitunterrichts  52 Wochen
-2 Das 13. Monatsgehalt beträgt 8,33 % des Grundgehalts.
-3 Der Ferienanteil beträgt 15,55 % und der Feiertagsanteil 2 % des
-Grundgehalts.
 
+Vergütung der Zusatzstunden
+
+1
+
+Zusatzstunden werden vergütet. Die Vergütung entspricht dem
+Grundgehalt, das um den Anteil des 13. Monatsgehalts, den Ferienanteil
 14
 
 Lehrpersonal der Volkswirtschaftsdirektion – R
 
 420.24
 
-4
+und den Feiertageanteil erhöht wird. Die Vergütung wird wie folgt
+berechnet:
+Jährliche Grundbesoldung für ein Vollpensum der Lehrperson
+Anzahl wöchentlicher Unterrichtseinheiten des Vollzeitunterrichts  52 Wochen
+2 Das 13. Monatsgehalt beträgt 8,33 % des Grundgehalts.
+3
 
-Die Zusatzstunden sind bei der Pensionskasse des Staatspersonals
+Der Ferienanteil beträgt 15,55 % und der Feiertagsanteil 2 % des
+Grundgehalts.
+4 Die Zusatzstunden sind bei der Pensionskasse des Staatspersonals
 versichert.
 9. KAPITEL
 Ferien und Urlaub (Art. 60–71 StPR)
@@ -776,7 +764,14 @@ b) bei Mutterschaftsurlaub, Militär- oder Zivildienst
 Die Ferien der Lehrperson werden nicht aufgeschoben, wenn sie mit dem
 Mutterschaftsurlaub, dem Militär-, dem Zivildienst oder mit
 Zivilschutzkursen zusammenfallen.
+
+15
+
+Lehrpersonal der Volkswirtschaftsdirektion – R
+
 Art. 49
+
+420.24
 
 Unbezahlter Urlaub oder unbezahlter Teilurlaub
 
@@ -785,14 +780,7 @@ Unbezahlter Urlaub oder unbezahlter Teilurlaub
 von höchstens zwei Jahren gewähren.
 2 Es besteht kein Anrecht auf unbezahlten Urlaub. Dieser kann aufgrund
 der Bedürfnisse des Unterrichts und der Schule verweigert werden.
-
-15
-
-Lehrpersonal der Volkswirtschaftsdirektion – R
-
 Art. 50
-
-420.24
 
 Gehaltskürzung bei unbezahltem Urlaub
 
@@ -800,8 +788,15 @@ Bezieht eine Lehrperson einen unbezahlten Urlaub, so wird die
 Gehaltskürzung wie folgt berechnet:
 a) Urlaub von 1 bis zu 20 Tagen: die Einheiten für den nicht erteilten
 Unterricht werden entsprechend der Formel nach Artikel 45 abgezogen;
-b) Urlaub von 21 bis zu 364 Tagen: die Gehaltszahlung wird für eine Zeit
-von 9,6 Tagen pro nicht erteilte Unterrichtswoche unterbrochen;
+b) Urlaub von 21 bis 364 Tagen: die Gehaltszahlung wird für eine Zeit, die
+der Anzahl nicht erteilter Unterrichtstage entspricht, zuzüglich einer
+Anzahl Tage, die den Ferienanspruch, die Feiertage und die
+unterrichtsfreie Zeiten berücksichtigt, unterbrochen. Die Anzahl der
+Tage, während der die Gehaltszahlung unterbrochen wird, wird wie
+folgt berechnet:
+Anzahl nicht erteilter Unterrichtstage  7  52
+Anzahl Schultage des laufenden Schuljahres
+
 c) Urlaub von einem Jahr und mehr: die Gehaltszahlung wird während der
 ganzen Urlaubsdauer unterbrochen.
 Art. 51
@@ -814,14 +809,24 @@ oder darauf folgenden Tag bezogen werden.
 10. KAPITEL
 Vergütung der Fahrkosten (Art. 122–127 StPR)
 Art. 52
+
 Dienstreise
+
 1 Als Dienstreise gilt die von der oder dem Vorgesetzten angeordnete Reise
+
 der Lehrperson zu einem Unterrichtsort, der nicht im Vertrag erwähnt ist.
 2 Die Dienstreise wird als Arbeitszeit angerechnet und gibt Anspruch auf
 Vergütung der Fahrkosten gemäss Artikel 122–127 StPR.
 3 Dienstreisen sind zeitlich beschränkt, sie können höchstens für ein
 Schuljahr angeordnet werden.
+
+16
+
+Lehrpersonal der Volkswirtschaftsdirektion – R
+
 Art. 53
+
+420.24
 
 Anrechnung der Fahrzeit
 
@@ -835,25 +840,18 @@ Vergütung der Fahrkosten
 
 Die Vergütung der Fahrkosten wird nach der Tabelle im Anhang II des
 Staatspersonalreglements berechnet.
-
-16
-
-Lehrpersonal der Volkswirtschaftsdirektion – R
-
-420.24
-
 11. KAPITEL
 Schlussbestimmungen
 Art. 55
+
 Aufhebung bisherigen Rechts
+
 Der Beschluss vom 16. Juli 1993 über das Dienstverhältnis und die
 Besoldung des Lehrpersonals der Berufsschulen, das eine Ausbildung beim
 Schweizerischen Institut für Berufspädagogik (SIBP) absolviert (SGF
 420.24), wird aufgehoben.
 Art. 56
-
 Änderung bisherigen Rechts
-
 Das Verzeichnis im Anhang zum Beschluss vom 19. November 1990 über
 die Einreihung der Funktionen des Staatspersonals (SGF 122.72.21) wird
 wie folgt geändert:

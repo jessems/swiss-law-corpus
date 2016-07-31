@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.24"
 title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/22294/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/22301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "pdf"
 ---
@@ -283,6 +283,8 @@ a) l’enseignement, qui comprend :
 – la correction des travaux et l’évaluation des personnes en formation,
 – les formes particulières d’enseignement définies dans le cahier des
 charges ;
+– les tâches en tant qu’expert ou experte aux procédures de
+qualification, selon l’article 56 al. 2 LFP ;
 b) le suivi pédagogique et éducatif des personnes en formation, qui
 comprend notamment :
 – l’accueil, le soutien, l’encadrement, l’accompagnement, le conseil
@@ -301,17 +303,19 @@ entités ;
 d) la formation continue, qui comprend :
 – la mise à jour des connaissances et compétences professionnelles,
 – le développement des compétences personnelles et sociales,
-– l’évaluation de ses propres activités,
-– la fréquentation de cours de formation,
 6
 
 Personnel enseignant de la Direction de l'économie et de l'emploi – R
 
 –
 –
+–
+–
 
 420.24
 
+l’évaluation de ses propres activités,
+la fréquentation de cours de formation,
 la lecture de la littérature spécialisée,
 la supervision et l’intervision.
 
@@ -359,9 +363,6 @@ enseignantes engagés pour un an et plus à partir du début de l’année
 scolaire qui suit la date où ils ont 50 ans révolus.
 2 Les enseignants et enseignantes engagés à plein temps ont droit à une
 décharge de deux unités hebdomadaires.
-3 Les enseignants et enseignantes engagés à temps partiel ont droit à une
-décharge proportionnelle à leur taux d’activité, prise en compte dans le
-calcul de leur traitement.
 
 7
 
@@ -369,11 +370,11 @@ Personnel enseignant de la Direction de l'économie et de l'emploi – R
 
 420.24
 
-4 Les enseignants et enseignantes qui souhaitent obtenir la décharge dès le
+3 Les enseignants et enseignantes engagés à temps partiel ont droit à une
 
-mois qui suit la date de leur 50e anniversaire peuvent obtenir un congé
-partiel non payé depuis le début de l’année scolaire jusqu’à la fin du mois
-de leur anniversaire.
+décharge proportionnelle à leur taux d’activité, prise en compte dans le
+calcul de leur traitement.
+4…
 Art. 22
 
 Autres décharges
@@ -393,12 +394,8 @@ l’enseignant ou à l’enseignante.
 5 Sur la proposition des Ecoles, le Service valide les descriptifs des tâches
 et les décharges correspondantes.
 Art. 23
-
 Temps de présence sur le lieu de travail
-
-1
-
-La direction de l’Ecole est compétente pour définir la présence des
+1 La direction de l’Ecole est compétente pour définir la présence des
 enseignants et enseignantes sur le lieu de travail pour les tâches énoncées à
 l’article 17 let. b à d.
 1bis En plus de l’horaire des personnes en formation, les enseignants et
@@ -650,15 +647,13 @@ Art. 41
 Remplacements d’une durée égale ou supérieure à trois mois
 
 Les remplacements d’une durée égale ou supérieure à trois mois sont
-rémunérés mensuellement. Pour qu’il soit tenu compte du droit aux
-vacances et des périodes de non-classe, le traitement est versé pendant une
-période correspondant à 9,6 jours par semaine d’enseignement accomplie.
-CHAPITRE 8
-Heures supplémentaires et complémentaires (art. 49 à 53 RPers)
-Art. 42
-Définitions
-1 Sont des heures supplémentaires de travail les unités d’enseignement
-supplémentaires accomplies en sus d’un horaire d’enseignement complet.
+rémunérés mensuellement. Le traitement est versé pendant une période
+égale au nombre de jours d’enseignement accomplis majoré d’un nombre
+de jours correspondant au droit aux vacances, aux jours chômés et aux
+périodes de non-classe. Le nombre de jours où le traitement est versé est
+calculé comme il suit :
+Nombre de jours d’enseignement accomplis  7  52
+Nombre de jours de classe de l’année scolaire en cours
 
 13
 
@@ -666,8 +661,13 @@ Personnel enseignant de la Direction de l'économie et de l'emploi – R
 
 420.24
 
+CHAPITRE 8
+Heures supplémentaires et complémentaires (art. 49 à 53 RPers)
+Art. 42
+Définitions
+1 Sont des heures supplémentaires de travail les unités d’enseignement
+supplémentaires accomplies en sus d’un horaire d’enseignement complet.
 2 Sont des heures complémentaires de travail les unités d’enseignement
-
 complémentaires accomplies en sus d’un horaire d’enseignement inférieur à
 un plein-temps.
 Art. 43
@@ -687,11 +687,8 @@ deux ans.
 4 Les heures supplémentaires ne peuvent être attribuées au détriment d’un
 poste fixe à temps partiel.
 Art. 44
-
 Compensation et rémunération des heures supplémentaires
-
 1 Les heures supplémentaires annuelles sont en principe compensées, par
-
 convention, sur l’année scolaire suivante.
 2 Lorsqu’elles ne peuvent pas être compensées, elles sont rémunérées selon
 les règles suivantes :
@@ -705,9 +702,15 @@ calculée comme il suit :
 Traitement de base annuel à plein temps de l’enseignant ou de l’enseignante  45 semaines
 Nombre d’unités d’enseignement hebdomadaire à plein temps  52 semaines
 3 Les heures supplémentaires ne sont pas assurées auprès de la Caisse de
-
 prévoyance du personnel de l’Etat.
+
+14
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
 Art. 45
+
+420.24
 
 Rémunération de l’heure complémentaire
 
@@ -719,20 +722,13 @@ Traitement de base annuel à plein temps de l’enseignant ou de l’enseignante
 Nombre d’unités d’enseignement hebdomadaire à plein temps  52 semaines
 2 Le treizième salaire est égal à 8,33 % de la rémunération de base.
 
-14
-
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
-420.24
-
 3 Le droit aux vacances s’élève à 15,55 % et les jours chômés à 2 % de la
-
 rémunération de base.
 4 Les heures complémentaires sont assurées auprès de la Caisse de
 prévoyance du personnel de l’Etat.
+
 CHAPITRE 9
 Vacances et congés (art. 60 à 71 RPers)
-
 Art. 46
 Durée des vacances
 1 Le personnel enseignant a droit à sept semaines de vacances au moins,
@@ -755,7 +751,14 @@ reporté proportionnellement à la durée de son incapacité ; il n’excédera
 toutefois pas quatre semaines. La période des vacances reportées est arrêtée
 par la direction de l’Ecole en fonction des nécessités de l’enseignement et
 des désirs de l’enseignant ou de l’enseignante.
+
+15
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
 Art. 48
+
+420.24
 
 b) en cas de congé de maternité ou de service militaire et civil
 
@@ -763,27 +766,29 @@ Les vacances de l’enseignant ou de l’enseignante ne sont pas suspendues
 lorsqu’elles coïncident avec le congé de maternité ou le service militaire, le
 service civil ou de protection civile.
 Art. 49
+
 Congé non payé total ou partiel
+
 1 Un congé non payé d’une durée maximale de deux ans peut être octroyé
+
 par l’autorité d’engagement à l’enseignant ou à l’enseignante.
 2 Un congé non payé ne constitue pas un droit et peut être refusé en
 fonction des nécessités de l’enseignement et de l’Ecole.
-15
-
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
 
 Art. 50
-
-420.24
-
 Réduction du traitement en cas de congé non payé
-
 Lorsqu’un enseignant ou une enseignante bénéficie d’un congé non payé, la
 réduction du traitement se calcule comme il suit :
 a) congé de 1 à 20 jours : les unités d’enseignement non accomplies sont
 déduites selon la formule prévue à l’article 45 du présent règlement ;
 b) congé de 21 à 364 jours : le traitement est suspendu durant une période
-correspondant à 9,6 jours par semaine d’enseignement non accomplie ;
+égale au nombre de jours d’enseignement non accomplis majoré d’un
+nombre de jours correspondant au droit aux vacances, aux jours chômés
+et aux périodes de non-classe ; le nombre de jours où le traitement est
+suspendu est calculé comme il suit :
+Nombre de jours d’enseignement non accomplis  7  52
+Nombre de jours de classe de l’année scolaire en cours
+
 c) congé d’une année et plus : le traitement est suspendu durant toute la
 période du congé.
 Art. 51
@@ -801,15 +806,20 @@ Déplacement de service
 enseignant, sur ordre du ou de la supérieur-e hiérarchique, pour se rendre
 sur un ou des lieux de travail autres que l’Ecole figurant dans son contrat,
 pour y dispenser son enseignement.
+16
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+420.24
+
 2 Le déplacement de service donne droit à une prise en compte de la durée
+
 des trajets durant le temps de travail ainsi qu’à l’indemnité de transport
 conformément aux articles 122 à 127 RPers.
 3 Le déplacement de service est limité dans le temps, mais peut représenter
 au maximum une année scolaire.
 Art. 53
-
 Prise en compte de la durée des trajets
-
 La durée des trajets est convertie en unités d’enseignement de la façon
 suivante :
 Nombre de kilomètres effectués en une semaine  0,5
@@ -821,25 +831,18 @@ Montant de l’indemnité de transport
 
 L’indemnité de transport est calculée selon le barème figurant dans
 l’annexe II du règlement du personnel de l’Etat.
-
-16
-
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
-420.24
-
 CHAPITRE 11
 Dispositions finales
 Art. 55
+
 Abrogation
+
 L’arrêté du 16 juillet 1993 concernant le statut et la rémunération du
 personnel enseignant des écoles professionnelles accomplissant une
 formation auprès de l’Institut suisse de pédagogie pour la formation
 professionnelle (ISP-FP) (RSF 420.24) est abrogé.
 Art. 56
-
 Modification
-
 Le tableau en annexe de l’arrêté du 19 novembre 1990 concernant la
 classification des fonctions du personnel de l’Etat (RSF 122.72.21) est
 modifié comme il suit.
