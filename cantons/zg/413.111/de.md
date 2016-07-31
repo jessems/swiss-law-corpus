@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.111"
 title: "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/105950/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/105953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20190"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Ausführungsbestimmungen 1 zum Einführungsgesetz
 Berufsbildung
-Vom 5. Juni 2012 (Stand 1. August 2013)
+Vom 5. Juni 2012 (Stand 1. August 2016)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a–c des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August
@@ -55,11 +55,7 @@ GS 31, 531
 Der Kanton subventioniert die überbetrieblichen Kurse gemäss dem Reglement zur Subventionierung von überbetrieblichen Kursen der Schweizerischen Berufsbildungsämter-Konferenz. Dabei wird in der Regel die offizielle Pauschale pro ÜK-Tag und lernender Person ausbezahlt (Bundesanteil
 plus Kantonsteil 1).
 3
-Der Kanton subventioniert alle ÜK-Kommissionen, welche Kurse im
-Kanton Zug durchführen, mit einem Kantonsanteil 2, welcher in Abhängigkeit des Kantonsanteils 1 festgelegt wird
-a) in Form einer reduzierten Miete bei ÜK-Kursen an Kantonalen Schulen;
-b) in der Höhe von 30–50 % des jeweiligen Kantonsanteils 1 bei allen
-anderen ÜK-Kursen.
+…*
 4
 Der Kanton kann in folgenden Fällen der ÜK-Kommission oder dem
 kantonalen oder regionalen Berufsverband einen zusätzlichen Kantonsteil 2
@@ -86,12 +82,7 @@ Kantonsbeitrags leisten.
 Bildungsbewilligung
 1
 Die Bildungsbewilligung ist vor dem Abschluss von Lehrverträgen einzuholen.
-
 2
-
-413.111
-2
-
 Bildungsbewilligungen werden unbefristet erteilt, erlöschen jedoch nach
 5 Jahren, wenn während dieser Zeitspanne keine Lernenden ausgebildet
 worden sind.
@@ -101,6 +92,9 @@ Verantwortliche Berufsbildnerinnen und Berufsbildner
 Die verantwortlichen Berufsbildnerinnen und Berufsbildner können vom
 Amt zu Informationsveranstaltungen und Weiterbildungsmassnahmen im
 Zusammenhang mit der betrieblichen Ausbildung verpflichtet werden.
+2
+
+413.111
 § 5
 Lehrvertragsformulare
 1
@@ -121,16 +115,7 @@ Promotion an den öffentlichen Schulen vom 5. Juni 19821) vorweisen, können pr�
 2
 Schülerinnen und Schüler, die aus einem anderen Schultyp der Sekundarstufe 2 in eine Berufslehre übertreten, werden prüfungsfrei in die lehrbegleitende Berufsmaturitätsschule aufgenommen, sofern das Aufnahmeverfahren
 dieses Schultyps mindestens den Limiten bzw. den Anforderungen des Aufnahmeverfahrens für die lehrbegleitenden Berufsmaturitätsschulen entspricht.
-
-1)
-
-BGS 412.113
-
 3
-
-413.111
-3
-
 Schülerinnen und Schüler, welche die Bedingungen für den prüfungsfreien
 Eintritt an lehrbegleitende Berufsmaturitätsschulen nicht erfüllen, können
 eine Aufnahmeprüfung absolvieren. Die Aufnahmeprüfungen für die lehrbegleitenden Berufsmaturitätsschulen erfolgen – je nach Berufsmaturitätstypus – am Gewerblich-industriellen Bildungszentrum Zug (GIBZ) oder am
@@ -139,7 +124,16 @@ führen die Aufnahmeprüfungen durch und entscheiden über die Aufnahme.
 4
 Die Aufnahmeprüfungen erstrecken sich über den Schulstoff der ersten 5
 Semester der Sekundarschule in den Fächern Mathematik, Deutsch, Französisch und Englisch.
+
+1)
+
+BGS 412.113
+
+3
+
+413.111
 5
+
 Schülerinnen und Schüler mit ausserkantonalem Wohnsitz, aber mit Lehrort im Kanton Zug, haben den Nachweis über das bestandene Aufnahmeverfahren des Wohnortkantons beizubringen.
 6
 Die Anmeldung an die lehrbegleitende Berufsmaturitätsschule erfolgt
@@ -168,13 +162,6 @@ Die Kosten für den Schulbesuch von Repetentinnen und Repetenten ohne
 Lehrvertrag, welche die ursprüngliche Lehrzeit im Kanton Zug absolviert
 haben, werden vom Kanton Zug übernommen. Die Materialkosten für die
 Lehrabschlussprüfung gehen zu Lasten der Lernenden.
-1)
-
-4
-
-SR 412.101
-
-413.111
 § 10
 Aufhebung bisherigen Rechts
 1
@@ -184,12 +171,13 @@ Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbes
 Inkrafttreten
 1
 Diese Ausführungsbestimmungen treten am 1. Juli 2012 in Kraft.
-
+1)
 2)
 
-GS 29, 763
+4
 
-5
+SR 412.101
+GS 29, 763
 
 413.111
 
@@ -199,64 +187,74 @@ Beschluss
 06.09.2013
 06.09.2013
 06.09.2013
-
-6
+28.05.2015
 
 Inkrafttreten
 01.07.2012
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2016
 
 Element
 Erlass
 § 7 Abs. 1
 § 7 Abs. 7
 § 7 Abs. 9
+§ 2 Abs. 3
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+aufgehoben
 
 GS Fundstelle
 GS 31, 531
 GS 2013/055
 GS 2013/055
 GS 2013/055
+GS 2015/022
+
+5
 
 413.111
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 2 Abs. 3
 § 7 Abs. 1
 § 7 Abs. 7
 § 7 Abs. 9
 
+6
+
 Beschluss
 05.06.2012
+28.05.2015
 06.09.2013
 06.09.2013
 06.09.2013
 
 Inkrafttreten
 01.07.2012
+01.08.2016
 01.08.2013
 01.08.2013
 01.08.2013
 
 Änderung
 Erstfassung
+aufgehoben
 geändert
 geändert
 geändert
 
 GS Fundstelle
 GS 31, 531
+GS 2015/022
 GS 2013/055
 GS 2013/055
 GS 2013/055
-
-7
