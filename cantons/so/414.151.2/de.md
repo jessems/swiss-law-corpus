@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.151.2"
 title: "Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.151.2/versions/3962/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.151.2/versions/4509/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14959"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen
 
-Vom 20.06.1994 (Stand 01.08.2012)
+Vom 20.06.1994 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -38,9 +38,9 @@ beschliesst:
 <sup>1</sup> Es werden folgende Einschreibegebühren erhoben:
 
 - a)\* Allgemeine jährliche Einschreibegebühr: 30 Franken;
-- b)\* Einschreibegebühr für den Besuch des Instrumentalunterrichts pro Semester:
-  -  250 Franken für Klavier und Orgel;
-  -  230 Franken für alle anderen Instrumente.
+- b)\* Einschreibegebühr für den Besuch des Instrumentalunterrichts pro Semester: 275 Franken für alle Instrumente.
+  -  …
+  -  …
 
 ###### § 4 Befreiung von der Einschreibegebühr\*
 
@@ -101,6 +101,9 @@ GS 93, 161
 | 28.02.2012 | 01.08.2012 | § 4 | Sachüberschrift geändert | GS 2012, 12 |
 | 28.02.2012 | 01.08.2012 | § 4 Abs. 1 | geändert | GS 2012, 12 |
 | 28.02.2012 | 01.08.2012 | § 4 Abs. 2 | eingefügt | GS 2012, 12 |
+| 15.09.2015 | 01.08.2016 | § 3 Abs. 1, b) | geändert | GS 2015, 46 |
+| 15.09.2015 | 01.08.2016 | § 3 Abs. 1, b), 1. | aufgehoben | GS 2015, 46 |
+| 15.09.2015 | 01.08.2016 | § 3 Abs. 1, b), 2. | aufgehoben | GS 2015, 46 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -110,6 +113,9 @@ GS 93, 161
 | § 1 Abs. 1 | 28.02.2012 | 01.08.2012 | geändert | GS 2012, 12 |
 | § 3 Abs. 1, a) | 28.02.2012 | 01.08.2012 | geändert | GS 2012, 12 |
 | § 3 Abs. 1, b) | 31.10.2005 | 01.08.2006 | geändert | - |
+| § 3 Abs. 1, b) | 15.09.2015 | 01.08.2016 | geändert | GS 2015, 46 |
+| § 3 Abs. 1, b), 1. | 15.09.2015 | 01.08.2016 | aufgehoben | GS 2015, 46 |
+| § 3 Abs. 1, b), 2. | 15.09.2015 | 01.08.2016 | aufgehoben | GS 2015, 46 |
 | § 4 | 28.02.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 12 |
 | § 4 Abs. 1 | 28.02.2012 | 01.08.2012 | geändert | GS 2012, 12 |
 | § 4 Abs. 2 | 28.02.2012 | 01.08.2012 | eingefügt | GS 2012, 12 |
