@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.351"
 title: "Ordonnance concernant les examens ordinaires de la maturité gymnasiale dans les lycées de la République et Canton du Jura"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/46905/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/46907/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8815"
 format: "pdf"
 ---
@@ -190,8 +190,8 @@ Lycée cantonal.
 3
 
 Il est inscrit dans le certificat de maturité gymnasiale une note
-d'éducation physique qui n'entre toutefois pas en ligne de compte pour le
-nombre des points ni pour celui des insuffisances.
+d'éducation physique et sportive qui n'entre toutefois pas en ligne de
+compte pour le nombre des points ni pour celui des insuffisances.20)
 Fin de
 l'enseignement
 des branches de
@@ -381,10 +381,11 @@ ou supérieures à 4 sont suffisantes.
 2 Les notes d'école et les notes d'examen peuvent être exprimées sous
 
 forme de décimale.
-3 La note obtenue dans une branche est la moyenne arithmétique des
+3
 
-bulletins de la dernière année complète durant laquelle la branche en
-question a été enseignée.
+La note d'école correspond à la moyenne des notes de la dernière
+année complète durant laquelle la branche en question a été
+enseignée.20)
 4 La note d'examen est le résultat d'ensemble de la prestation d'examen
 
 pour chaque branche; elle est fixée en commun par le maître et l'expert.
@@ -414,16 +415,21 @@ Conditions de
 réussite
 
 Art. 16a11)17) Le certificat de maturité gymnasiale est délivré quand :
-a) pour l'ensemble des disciplines de la maturité gymnasiale fixées par
+a)
+
+pour l'ensemble des disciplines de la maturité gymnasiale fixées par
 l’Ordonnance du Conseil fédéral/Règlement de la CDIP sur la
 reconnaissance des certificats de maturité gymnasiale du 16
 janvier/15 février 199512), le double de la somme de tous les écarts
 vers le bas par rapport à la note 4 n'est pas supérieur à la somme
-simple de tous les écarts vers le haut par rapport à cette même note;
-et
-b) quatre notes au plus sont insuffisantes,
-c) aucune note n'est inférieure à 2.
-
+simple de tous les écarts vers le haut par rapport à cette même
+note; et
+b)
+quatre notes au plus sont insuffisantes,
+c)
+aucune note n'est inférieure à 2;
+d)21) la somme des notes des disciplines langue 1, langue 2,
+mathématiques et option spécifique est de 16 au moins.
 Séance finale
 
 Art. 17 1 A la fin des examens a lieu une séance qui réunit des
@@ -445,11 +451,10 @@ Canton du Jura" puis la mention "Certificat de maturité établi
 conformément à l'Ordonnance du Conseil fédéral/Règlement de la
 CDIP sur la reconnaissance des certificats de maturité gymnasiale du
 16 janvier/15 février 1995";
-b) le nom de l'école qui a délivré le certificat;
-
 7
 
 412.351
+b) le nom de l'école qui a délivré le certificat;
 c) le nom, les prénoms, le lieu d'origine (pour les étrangers la nationalité
 et le lieu de naissance) ainsi que la date de naissance du détenteur;
 d) la période durant laquelle le détenteur a fréquenté l'école comme
@@ -505,13 +510,14 @@ DE LA REPUBLIQUE ET CANTON DU
 JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
+
 Disposition transitoire de la modification du 30 juin 1992
 La présente modification entre en vigueur le 1 er août 1992. Elle déploie
-ses effets pour la première fois pour les élèves promus de 1 ère en 2ème
+ses effets pour la première fois pour les élèves promus de 1ère en 2ème
 année du lycée au terme de l'année scolaire 1991/1992.
 Dispositions transitoires et finales de la modification du 12
 décembre 2000
-1 La présente modification entre en vigueur le 1er janvier 2001 et déploie
+1 La présente modification entre en vigueur le 1 er janvier 2001 et déploie
 
 ses premiers effets pour les élèves qui se soumettront aux examens de
 maturité pour la session 2003.
@@ -525,17 +531,16 @@ l'ancien droit et qui, du fait d'un redoublement, se soumettront aux
 examens sous le nouveau droit est réglée de cas en cas par les
 directeurs après consultation du Service de l'enseignement, le nouveau
 droit servant de référence.
-
-9
-
-412.351
-
 Dispositions transitoires et finales de la modification du 24 juin 2008
 1 La présente modification entre en vigueur le 1 er août 2008. Elle déploie
 
 ses premiers effets pour les élèves qui se soumettront aux examens de la
 maturité gymnasiale pour la session 2011 pour le Lycée cantonal et 2012
 pour le Lycée St-Charles.
+
+9
+
+412.351
 2 Le droit ancien demeure en vigueur pour les élèves qui se soumettront
 
 aux examens de la maturité gymnasiale aux sessions de 2009 et 2010,
@@ -547,6 +552,15 @@ l'ancien droit et qui, du fait d'un redoublement, se soumettront aux
 examens sous le nouveau droit est réglée de cas en cas par les
 directeurs après consultation du Service de la formation des niveaux
 secondaire ll et tertiaire, le nouveau droit servant de référence.
+Dispositions transitoires et finales de la modification du 5 juillet
+2016
+1 La présente modification entre en vigueur le 1 er août 2016 et déploie ses
+
+effets pour les élèves qui débutent leurs études lycéennes à la rentrée
+2016 ou qui répètent leur première année.
+2 Pour les autres élèves, l'ancien droit est applicable jusqu'au 31 juillet
+
+2020.
 
 1)
 
@@ -570,9 +584,16 @@ Introduit par le ch. I de l'ordonnance du 30 juin 1992, en vigueur depuis le 1 e
 1992. Abrogé par le ch. I de l'ordonnance du 12 décembre 2000, en vigueur depuis le
 1er janvier 2001
 9)
-Introduit par le ch. I de l'ordonnance du 12 décembre 2000, en vigueur depuis le 1er
+Introduit par le ch. I de l'ordonnance du 12 décembre 2000, en vigueur depuis le 1 er
 janvier 2001
+2)
+
+10
+
+412.351
+
 10)
+
 Nouvelle teneur selon le ch. I de l'ordonnance du 28 juin 1988, en vigueur depuis le
 1er août 1988. Abrogé par le ch. I de l'ordonnance du 12 décembre 2000, en vigueur
 depuis le 1er janvier 2001
@@ -583,16 +604,10 @@ depuis le 1er août 1992. Nouvelle teneur selon le ch. I de l'ordonnance du 12
 décembre 2000, en vigueur depuis le 1er janvier 2001
 12)
 RS 413.11
-2)
-
-10
-
-412.351
-
 13)
-
 RSJU 175.1
-Introduit par le ch. I de l'ordonnance du 30 juin 1992, en vigueur depuis le 1er août
+14)
+Introduit par le ch. I de l'ordonnance du 30 juin 1992, en vigueur depuis le 1 er août
 1992
 15) er
 1 janvier 1979
@@ -600,10 +615,17 @@ Introduit par le ch. I de l'ordonnance du 30 juin 1992, en vigueur depuis le 1er
 depuis le 1er août 2008
 17) Nouvelle teneur selon le ch. l de l'ordonnance du 24 juin 2008, en vigueur depuis le
 1er août 2008
-18) Introduit par le ch. l de l'ordonnance du 24 juin 2008, en vigueur depuis le 1 er août
+18) Introduit par le ch. l de l'ordonnance du 24 juin 2008, en vigueur depuis le 1er août
 2008
 19) Abrogé par le ch. l de l'ordonnance du 24 juin 2008, en vigueur depuis le 1 er août
 2008
-14)
+20) Nouvelle teneur selon le ch. I de l'ordonnance du 5 juillet 2016, en vigueur depuis le
+1er août 2016
+21) Introduite par le ch. I de l'ordonnance du 5 juillet 2016, en vigueur depuis le 1 er août
+2016
 
 11
+
+412.351
+
+12
