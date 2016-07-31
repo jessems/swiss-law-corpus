@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "412.012"
 title: "Landesschulkommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/5567/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/5569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1475"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 1
 
 412.012
@@ -58,9 +58,9 @@ Entsprechende Gesuche sind der Schulleitung möglichst frühzeitig einzureichen.
 
 1 Mit Revisionen vom 22. August 2007, 28. November 2007, 27. August 2008, 17. Dezember 2008,
 18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 22. Juni 2011, 20. Juni 2012,
-26. Februar 2014 und 20. Januar 2016.
+26. Februar 2014, 20. Januar 2016 und 31. August 2016.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 
 412.012
 
@@ -117,7 +117,7 @@ das konkrete Programm vorliegen. Es hat zu enthalten:
 2 Ergänzt (Abs. 5) durch LdsKB vom 26. Februar 2014 (Inkrafttreten: 1. August 2014). Abgeändert
 durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 3
 
 a)
@@ -178,7 +178,7 @@ c) zu erwartende Auswirkungen auf die eigene Schulpraxis;
 2 Abgeändert (Abs. 1) durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
 3 Abgeändert durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 
 412.012
 
@@ -200,8 +200,8 @@ Für Schüler aus der Primarschule gilt für die Aufnahme grundsätzlich das gle
 Anmelde- und Aufnahmeverfahren wie für die Sekundarschulen.
 3
 
-Für Schüler aus der ersten Sekundarklasse ist gemäss Promotionsordnung (Art.
-58 Abs. 1 Landesschulkommissionsbeschluss zum Schulgesetz) die Durchschnittsnote 5, sowie die Empfehlung der abgebenden Klassenlehrkraft erforderlich.
+Für Schüler aus der ersten Sekundarklasse ist gemäss Promotionsordnung
+(Art. 58 Abs. 1, Landesschulkiommissionsbeschluss zum Schulgesetz) die Durchschnittsnote 5, sowie die Empfehlung der abgebenden Klassenlehrperson erforderlich.
 4
 
 Für ausserkantonale Schüler gilt ein den speziellen Verhältnissen angepasstes
@@ -224,9 +224,10 @@ Es steht den Inhabern der elterlichen Sorge frei, das Kind zum Zeitpunkt der
 Herbstferien an die Sekundarschule zu versetzen.
 
 1 Abgeändert (Abs. 1) durch LdsKB vom 28. November 2007 und 13. Januar 2010 (Inkrafttreten:
-1. August 2010).
+1. August 2010). Abgeändert (Abs. 3) durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August
+2016).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 5
 
 412.012
@@ -282,7 +283,7 @@ Sekundarschule zu versetzen.
 2 Abgeändert durch LdsKB vom 28. November 2007. Abgeändert durch LdsKB vom 17. Dezember
 2008 (Inkrafttreten: 1. Januar 2009).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 
 412.012
 
@@ -291,7 +292,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2016
 C. Übrige Eintritte
 Art. 18
 Schüler, welche von einem Gymnasium mit eidg. anerkannter Maturität ans Gymnasium Appenzell übertreten, werden der abgebenden Schule entsprechend definitiv bzw. provisorisch eingestuft.
-Art. 19
+Art. 191
 1
 
 Schüler aus anderen Schulen haben sich einem Eignungstest in den Fächern
@@ -309,114 +310,107 @@ Schüler eingestuft wird; die Aufnahme erfolgt provisorisch.
 
 Fremdsprachige Schüler müssen die deutsche Sprache so gut beherrschen, dass
 sie dem Unterricht folgen können.
+5
+
+Die Schulleitung kann pro Schuljahr maximal vier Gastschüler, für welche kein
+Schulgeld erhoben wird, aufnehmen.
 D. Rechtsmittel
 Art. 20
 Gegen Aufnahmeentscheide kann innert zehn Tagen schriftlich Beschwerde bei der
 Landesschulkommission eingereicht werden.
 IV. Absenzen, Dispensationen und Urlaube
 
-Art. 21
+Art. 212
 Als Absenz gilt jede nicht besuchte Lektion oder Veranstaltung im Sinne von Art. 19
-Abs. 1 GymV, d.h. alle obligatorischen Schulstunden und Schulanlässe, Wahlpflicht- und Freifächer.
-Art. 22
-1
+Abs. 1 GymV, d.h. alle obligatorischen Unterrichtslektionen der Pflicht-, Wahlpflichtund Freifächer, alle Veranstaltungen im Rahmen von Projekttagen, Sonderwochen
+usw., sowie alle Schulanlässe
 
-Die Meldung der Absenzen erfolgt auf einem offiziellen Absenzenformular. Jede
-Absenz muss darauf eingetragen und bei Unmündigkeit von den Inhabern der elterlichen Sorge oder einer anderen zeichnungsberechtigten Person (gesetzlicher Vertreter, Präfekt) bestätigt werden.
-2
+1 Eingefügt (Abs. 5) durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
+2 Abgeändert durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
 
-Über jede Absenz muss die Schule sofort orientiert werden.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 7
 
 412.012
 
-3
-
-Die Absenzen werden im Zeugnis eingetragen; die Zählung erstreckt sich fortlaufend auf die jeweilige Zeugnisperiode.
-Art. 23
+Art. 221
+Als entschuldigte Absenzen gelten Krankheit und Unfall. Im Zweifelsfall kann ein
+ärztliches Zeugnis verlangt werden.
+Art. 232
+Bleibt ein Schüler der Schule fern, hat er darüber sofort das Sekretariat zu informieren.
+Art. 243
 1
 
-Als Entschuldigungen gelten:
-a) Unfall oder Krankheit. Im Zweifelsfall kann ein ärztliches Zeugnis verlangt werden.
-b) Von der Schulleitung erteilte Sonderbewilligungen.
+Die Meldung der Absenz erfolgt auf dem offiziellen Absenzenformular. Jede Absenz ist darauf zu vermerken und bei Unmündigkeit von den Inhabern der elterlichen Sorge oder einer anderen zeichnungsberechtigten Person (gesetzlicher Vertreter, Präfekt) zu bestätigen.
 2
 
-Die schriftlichen Absenzmeldungen sind der Klassenlehrperson und den betroffenen Fachlehrpersonen unmittelbar nach Wiederaufnahme des Unterrichtsbesuchs
-innerhalb einer Woche unaufgefordert vorzulegen; andernfalls gelten die Absenzen
-als unentschuldigt.
-Art. 24
-1
-
-Die Schulleitung kann bei Vorliegen wichtiger Gründe für voraussehbare Absenzen
-Urlaub gewähren.
-2
-
-Das jeweilige Urlaubsgesuch ist schriftlich begründet, bei Unmündigkeit mit der
-Unterschrift der Inhaber der elterlichen Sorge oder einer zeichnungsberechtigten
-Person (gesetzlicher Vertreter, Präfekt) versehen, möglichst frühzeitig der Schulleitung einzureichen.
+Die Absenzmeldungen sind den betroffenen Fachlehrpersonen nach Wiederaufnahme des Unterrichtsbesuchs unaufgefordert innerhalb einer Woche zur Gegenzeichnung vorzulegen, andernfalls gelten die Absenzen als unentschuldigt.
 3
 
-Für eine längerfristige gesundheitliche Dispensation muss ein Arztzeugnis vorliegen.
-4
-
-Die schriftlich erteilte Urlaubsbewilligung ist der Klassenlehrperson und den betroffenen Fachlehrpersonen vor der Absenz unaufgefordert vorzulegen.
-Art. 25
-Unentschuldigte Absenzen werden von der Schulleitung gemäss Art. 6 i.V. Art. 21
-GymV disziplinarisch geahndet.
-Art. 26
+Alle Absenzen werden im Zeugnis vermerkt, wobei die Zählung der Absenzen für
+die jeweilige Zeugnisperiode fortlaufend erfolgt.
+Art. 254
 1
 
 Verspätungen werden von den jeweiligen Fachlehrpersonen geahndet.
 
 2
 
-Grössere bzw. wiederholte Verspätungen gelten als Absenz und werden entsprechend beurteilt.
-Art. 27
+Grössere bzw. wiederholte Verspätungen gelten als Absenz und werden entsprechend behandelt.
+Art. 265
 1
 
-Von der Klassenlehrperson wird ein Schüler bestimmt, welcher die Verantwortung
-für das Klassenbuch trägt.
+Unentschuldigte Absenzen werden von der Schulleitung gemäss Art. 6 in Verbindung mit Art. 21 GymV disziplinarisch geahndet.
 2
 
-Das Klassenbuch ist auf dem Lehrerpult des Klassenzimmers zu deponieren.
+Unentschuldigte Absenzen meldet die betroffene Fachlehrperson umgehend und
+mit Begründung der jeweiligen Klassenlehrperson und der Schulleitung.
+Art. 276
+1
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Ist eine Abwesenheit vorherseh- bzw. planbar, kann die Schulleitung bei Vorliegen
+triftiger Gründe eine Schuldispens gewähren.
+1 Abgeändert durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
+2 Abgeändert durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
+3 Abgeändert durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
+4 Abgeändert durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
+5 Abgeändert durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
+6 Abgeändert durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
+
+Gesetzessammlung Appenzell I. Rh. – August 2016
 
 412.012
 
 8
 
-3
-
-Der Klassenbuchführer trägt darin sämtliche Aufgaben, Prüfungen und speziellen
-Arbeitsaufträge ein.
-Art. 28
-1
-
-Die Fachlehrperson prüft zu Beginn der Schulstunde das persönliche Absenzenblatt, trägt die Absenzen und Verspätungen ein und gibt dieses regelmässig und
-jeweils zu den durch die Schulleitung vorgegebenen Terminen den zuständigen
-Klassenlehrpersonen ab.
 2
 
-Über unentschuldigte Absenzen sind umgehend die jeweiligen Klassenlehrpersonen wie auch die Schulleitung zu orientieren.
-Art. 29
-1
-
-Die Klassenlehrperson kontrolliert die Absenzen und Entschuldigungen regelmässig.
-2
-
-Die erfolgte Kontrolle ist mit Datum und Visum zu bestätigen.
-
+Das jeweilige Dispensationsgesuch ist schriftlich begründet, bei Unmündigkeit mit
+der Unterschrift der Inhaber der elterlichen Sorge oder einer anderen zeichnungsberechtigten Person (gesetzlicher Vertreter, Präfekt) versehen, möglichst frühzeitig
+der Schulleitung einzureichen.
 3
 
-Entschuldigungen sind von der Klassenlehrperson während eines Semesters aufzubewahren.
+Die schriftlich erteilte Dispens ist den betroffenen Fachlehrpersonen unaufgefordert
+noch vor der Abwesenheit zur Gegenzeichnung vorzulegen.
 4
 
-Am Ende jedes Semesters überträgt die Klassenlehrperson die Absenzen auf die
-Notenbogen.
-Art. 29a1
+Für eine längerfristige gesundheitsbedingte Schuldispens ist ergänzend ein Arztzeugnis vorzulegen.
+Art. 281
+1
+
+Die Klassenlehrperson kontrolliert die Absenzen und Dispensen.
+
+2
+
+Absenzmeldungen und bewilligte Schuldispensen sind durch die Klassenlehrperson während eine Semesters aufzubewahren.
+3
+
+Für die Übertragung von entschuldigten und unentschuldigten Absenzen sowie
+Schuldispensen ins Notensystem sind die Fachlehrpersonen verantwortlich.
+4
+
+Die Klassenlehrpersonen kontrollieren die Einträge jeweils am Ende eines Semesters.
+Art. 292
 1
 
 Art. 26b – Art. 26l des Landesschulkommissionsbeschlusses zum Schulgesetz
@@ -427,23 +421,28 @@ sportlich oder musisch begabter Schüler.
 An die Stelle des schulführenden Schulrates im Sinne von Art. 26b Abs. 1 des
 Landesschulkommissionsbeschlusses zum Schulgesetz tritt die Schulleitung im
 Sinne von Art. 6 der Gymnasialverordnung.
+Art. 29a3
+
 V. Festlegung der wöchentlichen Schultage
 
 Art. 30
 Am Gymnasium St. Antonius, Appenzell sind die Werktage, mit Ausnahme des
 Samstages, Schultage.
+
+1 Abgeändert durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
+2 Abgeändert durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
+3 Eingefügt durch LdsKB vom 22. Juni 2011. Aufgehoben durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
+
+Gesetzessammlung Appenzell I. Rh. – August 2016
+9
+
+412.012
+
 Art. 31
 1
 
 Die Lektionen (37 - 38 Lektionen pro Woche) sind möglichst gleichmässig auf neun
 Schulhalbtage zu verteilen.
-1 Eingefügt durch LdsKB vom 22. Juni 2011.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
-9
-
-412.012
-
 2
 
 Der Mittwochnachmittag ist in der Regel schulfrei zu halten.
@@ -487,34 +486,34 @@ Art. 33a1
 1
 
 Den Inhabern der elterlichen Sorge steht das Recht zu, jederzeit bei der Fachlehrkraft Einsicht in die schriftlichen Prüfungen zu nehmen bzw. diese einzuverlangen.
-2
-
-Der Schüler führt ein durch die Schule abgegebenes Notenblatt und hält dieses
-stets auf dem aktuellsten Stand. Die Einsichtnahme der Inhaber der elterlichen Sorge kann unterschriftlich bestätigt werden.
 
 1Eingefügt durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010). Neue Fassung durch
-LdsKB vom 30. März 2010.
+LdsKB vom 30. März 2010. Abgeändert (Abs. 3 - 5) durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 
 412.012
 
 10
 
+2
+
+Der Schüler führt ein durch die Schule abgegebenes Notenblatt und hält dieses
+stets auf dem aktuellsten Stand. Die Einsichtnahme der Inhaber der elterlichen Sorge kann unterschriftlich bestätigt werden.
 3
 
-Die Klassenlehrkraft informiert die Inhaber der elterlichen Sorge mindestens einmal
-pro Schulsemester schriftlich über den Leistungsstand des Schülers. Die Einsichtnahme ist unterschriftlich zu bestätigen. Die Klassenlehrkraft fordert die Bestätigung
-innert Wochenfrist zurück.
+Die Klassenlehrperson informiert die Inhaber der elterlichen Sorge mindestens
+einmal pro Schulsemester schriftlich über den Leistungsstand des Schülers. Die
+Einsichtnahme ist unterschriftlich zu bestätigen. Die Klassenlehrperson fordert die
+Bestätigung innert Wochenfrist zurück.
 4
 
-Bei wesentlichen Änderung in der Leistung und im Verhalten orientiert die Lehrkraft
-die Inhaber der elterlichen Sorge rechtzeitig und bespricht mit ihnen die möglichen
-Folgerungen.
+Bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Lehrperson die Inhaber der elterlichen Sorge rechtzeitig und bespricht mit ihnen die
+möglichen Folgerungen.
 5
 
-Mündige Schüler teilen der Lehrkraft schriftlich mit, ob die Information gemäss den
-Abs. 1 bis 4 dieses Artikels auch weiterhin an die ehemaligen Inhaber der elterlichen Gewalt erfolgen sollen oder nicht.
+Mündige Schüler teilen der Lehrperson schriftlich mit, ob die Information gemäss
+den Abs. 1 bis 4 dieses Artikels auch weiterhin an die ehemaligen Inhaber der elterlichen Gewalt erfolgen soll oder nicht.
 Art. 34
 1
 
@@ -544,20 +543,21 @@ Gestalten, Musik, Informatik, Sport (1. bis 4. Klasse), Religionswissenschaften/
 2
 
 Falls Mathematik in verschiedenen Fächern (Arithmetik, Algebra, Geometrie) unterrichtet wird, so wird im Zeugnis für jedes Unterrichtsfach eine separate Note gesetzt.
+
+1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008). Abgeändert (Abs. 1
+ergänzt und Abs. 3 angefügt) durch LdsKB vom 18. März 2009 (Inkrafttreten: 1. August 2009).
+
+Gesetzessammlung Appenzell I. Rh. – August 2016
+11
+
+412.012
+
 3
 
 Das Fach Sport zählt in den 1. bis 4. Klassen zur ordentlichen Promotion, jedoch
 ohne die Doppelkompensation allfälliger Negativnoten unter 4.00. In der 5. und
 6. Klasse erfährt das Grundlagenfach Sport keine promotionsrelevante Benotung;
 ausgenommen als ordentliches Ergänzungsfach.
-1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008). Abgeändert (Abs. 1
-ergänzt und Abs. 3 angefügt) durch LdsKB vom 18. März 2009 (Inkrafttreten: 1. August 2009).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
-11
-
-412.012
-
 Art. 371
 1
 
@@ -596,19 +596,18 @@ Art. 40
 
 In begründeten Ausnahmefällen kann die Promotionskonferenz eine zweite provisorische Promotion innerhalb von drei Semestern aussprechen bzw. eine zweite
 Repetition ermöglichen.
-2
-
-In begründeten Ausnahmefällen kann die Promotionskonferenz auch eine erste
-Repetition verweigern.
-
 1 Abgeändert (Abs. 1) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 
 412.012
 
 12
 
+2
+
+In begründeten Ausnahmefällen kann die Promotionskonferenz auch eine erste
+Repetition verweigern.
 Art. 41
 1
 
@@ -639,32 +638,32 @@ Die Landesschulkommission setzt eine kantonale Maturitätskommission ein.
 
 Die kantonale Maturitätskommission besteht aus mindestens neun Mitgliedern. Der
 Rektor ist Mitglied von Amtes wegen. Die übrigen Mitglieder werden von der Landesschulkommission gewählt, eines als Lehrpersonenvertretung auf Vorschlag der
-Lehrerschaft.
+Lehrpersonenkonferenz.
 3
 
 Die Landesschulkommission bezeichnet den Präsidenten; im Übrigen konstituiert
 sich die Kommission selbst.
 4
 
-Die Amtsdauer, beginnend am 1. August und endend am 31. Juli, beträgt ein Jahr;
-die Mitglieder sind wieder wählbar.
+Die Amtsdauer, beginnend am 1. August und endend am 31. Juli, beträgt vier Jahre; die Mitglieder sind wieder wählbar.
 5
 
 Die Kommission ist als Gesamtkommission bei Anwesenheit von mindestens fünf
 Mitgliedern beschlussfähig.
-6
-
-Als Aufsichts- und Rekurskommission amtet die Landesschulkommission.
-
 1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-2 Abgeändert (Abs. 4) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2013)
+2 Abgeändert (Abs. 4) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2013). Abgeändert
+(Abs. 2 und 4) durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 13
 
 412.012
 
-Art. 44
+6
+
+Als Aufsichts- und Rekurskommission amtet die Landesschulkommission.
+Art. 441
+
 1
 
 Die Maturitätskommission leitet die Prüfungen und setzt deren Ergebnisse fest.
@@ -675,7 +674,7 @@ Der Präsident bestimmt im Einvernehmen mit der Schulleitung den Prüfungstermin
 und den Prüfungsplan.
 3
 
-Der Aktuar erstattet alljährlich Bericht über ihre Tätigkeit an die Landesschulkommission zuhanden der Standeskommission und des Grossen Rates.
+Der Aktuar erstattet alljährlich Bericht über ihre Tätigkeit an die Landesschulkommission.
 Art.45
 1
 
@@ -690,9 +689,9 @@ Zu den Maturitätsprüfungen haben freien Zutritt:
 die Mitglieder der Landesschulkommission
 die Mitglieder der schweizerischen Maturitätskommission
 die Lehrpersonen des Gymnasiums.
-Art. 47
-Die Entschädigung der Mitglieder der kantonalen Maturitätskommission und der
-Examinatoren wird durch Beschluss der Landesschulkommission geregelt.
+Art. 472
+Die Entschädigung der Mitglieder der Maturitätskommission richtet sich nach dem
+Standeskommissionsbeschluss über die Entschädigung von Behördenmitgliedern.
 B. Die Prüfungen
 Art. 48
 Die Maturitätsprüfung soll feststellen, ob der Kandidat/die Kandidatin durch Verarbeitung des gymnasialen Bildungsstoffes die Hochschulreife erlangt hat. Diese setzt
@@ -702,17 +701,19 @@ Art. 49
 
 Die Anforderungen für die einzelnen Fächer sind in einem Ausbildungsprogramm
 enthalten, welches sich am Rahmenlehrplan der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren (EDK) und an den Stoffprogrammen des Gymnasiums ausrichtet.
-2
+1 Abgeändert (Abs. 3) durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
+2 Abgeändert durch LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
 
-Bei der Prüfung ist im wesentlichen das Unterrichtsprogramm der letzten zwei Jahre zu berücksichtigen und ebensoviel Gewicht ist auf die geistige Reife und die
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 
 412.012
 
 14
 
+kantonalen Erziehungsdirektoren (EDK) und an den Stoffprogrammen des Gymnasiums ausrichtet.
+2
+
+Bei der Prüfung ist im wesentlichen das Unterrichtsprogramm der letzten zwei Jahre zu berücksichtigen und ebensoviel Gewicht ist auf die geistige Reife und die
 Selbständigkeit im Denken zu legen wie auf den Umfang der erworbenen Kenntnisse.
 Art. 501
 1
@@ -752,17 +753,18 @@ Das Maturitätszeugnis ist über die Maturitätsfächer auszustellen.
 2
 
 Als solche gelten die Grundlagenfächer:
-a) Deutsch
-b) eine zweite Landessprache
-c) eine dritte Sprache (eine dritte Landessprache, Englisch oder eine alte Sprache)
-d) Mathematik
+
 1 Abs. 2 aufgehoben, nachfolgende Absätze nachgerückt durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 2 Abs. 5 aufgehoben durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 3 Abs. 2 und 3 abgeändert, Abs. 5 und 6 aufgehoben durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 15
 
+a)
+b)
+c)
+d)
 e)
 f)
 g)
@@ -772,6 +774,10 @@ j)
 
 412.012
 
+Deutsch
+eine zweite Landessprache
+eine dritte Sprache (eine dritte Landessprache, Englisch oder eine alte Sprache)
+Mathematik
 Biologie
 Chemie
 Physik
@@ -820,6 +826,16 @@ Am gleichen Tag darf nur eine schriftliche Prüfung abgenommen werden.
 
 Die schriftlichen Prüfungen werden durch eine Lehrperson dauernd überwacht.
 
+1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008) und LdsKB vom
+26. Februar 2014 (Inkrafttreten: 1. August 2014).
+2 Abgeändert (Abs. 3) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+
+Gesetzessammlung Appenzell I. Rh. – August 2016
+
+412.012
+
+16
+
 4
 
 Der Examinator bewertet die schriftlichen Arbeiten und schlägt hiefür der Maturitätskommission die Benotung vor.
@@ -827,17 +843,6 @@ Der Examinator bewertet die schriftlichen Arbeiten und schlägt hiefür der Matu
 
 Die schriftlichen Arbeiten liegen für alle, die Zutritt zu den Prüfungen haben, zur
 Einsichtnahme auf.
-
-1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008) und LdsKB vom
-26. Februar 2014 (Inkrafttreten: 1. August 2014).
-2 Abgeändert (Abs. 3) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
-
-412.012
-
-16
-
 6
 
 Um die Gleichwertigkeit der Prüfungen bei den verschiedenen Examinatoren zu
@@ -880,23 +885,21 @@ c)
 
 in der Maturaarbeit aufgrund des Arbeitsprozesses, der schriftlichen Arbeit und
 der mündlichen Präsentation.
-Art. 582
-
-Die Leistungen in den Maturitätsfächern werden in ganzen und halben Noten ausgedrückt. 6.0 ist die höchste, 1.0 die tiefste Note. Noten unter 4.0 stehen für ungenügende Leistungen, Grenzwerte (.25 / .75) werden aufgerundet.
 
 1 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-2 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 17
 
 412.012
 
-Art. 591
+Art. 581
+Die Leistungen in den Maturitätsfächern werden in ganzen und halben Noten ausgedrückt. 6.0 ist die höchste, 1.0 die tiefste Note. Noten unter 4.0 stehen für ungenügende Leistungen, Grenzwerte (.25 / .75) werden aufgerundet.
+Art. 592
 Die Maturität ist bestanden, wenn in den Maturitätsfächern:
 a) die doppelte Summe aller Notenabweichungen von 4.0 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4.0 nach oben und
 b) nicht mehr als vier Noten unter 4.0 erteilt werden.
-Art. 602
+Art. 603
 1
 
 Ein Kandidat, der nach Art. 59 dieses Beschlusses die Prüfung nicht bestanden
@@ -910,7 +913,7 @@ die Noten der ersten Prüfung übernommen.
 3
 
 Für die Nachprüfung ist in jedem Fall die volle Prüfungsgebühr zu entrichten.
-Art. 613
+Art. 614
 
 Der Maturitätsausweis enthält:
 a) die Aufschrift «Schweizerische Eidgenossenschaft» sowie als Untertitel: «Kanton Appenzell Innerrhoden»;
@@ -923,19 +926,23 @@ e) die Angaben der Zeit, während derer der Inhaber als regelmässiger Schüler 
 Lehranstalt besucht hat, mit dem genauen Datum des Eintrittes und Austrittes;
 f) die Maturitätsnoten der einzelnen Fächer nach Art. 52;
 g) das Thema und die Note der Maturaarbeit;
-h) die Unterschrift des kantonalen Erziehungsdirektors und des Rektors der Schule;
-i) Schulcode des Schweizerischen Hochschulinformationssystems (SHIS).
 
 1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-2 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-3 Abgeändert (lit. f und g) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+2 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+3 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+4 Abgeändert (lit. f und g) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – August 2016
 
 412.012
 
+h)
+i)
+
 18
 
+die Unterschrift des kantonalen Erziehungsdirektors und des Rektors der Schule;
+Schulcode des Schweizerischen Hochschulinformationssystems (SHIS).
 VIII. Abgabe von Lehrmitteln
 
 Art. 62
@@ -959,22 +966,11 @@ der kantonalen Lehrmittelverwaltung zu beziehen.
 IX. Schlussbestimmung
 
 Art. 64bis1
-1
-
-Für die Promotion der Schüler, die im Schuljahr 2008/09 eine 4., 5. oder 6. Klasse
-besuchen, gilt die Neuerung gemäss Beschluss der Landesschulkommission vom
-27. August 2008 nicht. Sie richtet sich nach bisherigem Recht.
-2
-
-Die Neuerung gemäss Beschluss der Landesschulkommission vom 27. August
-2008 gilt erstmals für die Maturaprüfung im Schuljahr 2011/12.
-3
-
-Wer die Maturaprüfung im Schuljahr 2010/11 nicht besteht, kann die Wiederholungsprüfung nach altem Recht ablegen.
 Art. 652
 1
 
 Dieser Beschluss tritt am 1. August 2007 in Kraft.
 
-1 Eingefügt durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+1 Eingefügt durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008). Aufgehoben durch
+LdsKB vom 31. August 2016 (Inkrafttreten: 1. August 2016).
 2 Abgeändert durch LdsKB vom 22. August 2007.
