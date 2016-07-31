@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.14"
 title: "Studienordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.14/versions/1761/show_as_json"
+version: "2016-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.14/versions/2157/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16787"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studienordnung der Pädagogischen Hochschule St.Gallen\*
 
-vom 11.04.2008 (Stand 01.09.2014)
+vom 11.04.2008 (Stand 01.08.2016)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -97,11 +97,11 @@ als Studienordnung:[^2]
 
 ###### Art. 7 Studienjahr und Semesterstrukturen
 
-<sup>1</sup> Ein Studienjahr umfasst Herbstsemester und Frühjahrssemester.
+<sup>1</sup> Ein Studienjahr umfasst Herbstsemester und Frühjahrssemester. Das Herbstsemester beginnt in den Kalenderwochen 36 bis 38 (September), das Frühjahrssemester in Kalenderwoche 8 (Februar).\*
 
-<sup>2</sup> Herbstsemester und Frühjahrssemester werden durch zwei Blockwochen unterbrochen.
+<sup>2</sup> Herbstsemester und Frühjahrssemester werden durch Blockwochen unterbrochen.\*
 
-<sup>3</sup> In den Zwischensemesterzeiten können Blockwochen, berufspraktische Studien, Prüfungen und weitere Lehrveranstaltungen stattfinden.
+<sup>3</sup> In der vorlesungsfreien Zeit können Blockwochen, berufspraktische Studien, Prüfungen und weitere Lehrveranstaltungen stattfinden.\*
 
 ###### Art. 8 Verfall von ECTS-Kreditpunkten
 
@@ -290,6 +290,9 @@ nGS 43–113
 | Gliederungstitel 2.2. | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 5 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 6 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
+| Art. 7, Abs. 1 | geändert | 2016-087 | 01.07.2016 | 01.08.2016 |
+| Art. 7, Abs. 2 | geändert | 2016-087 | 01.07.2016 | 01.08.2016 |
+| Art. 7, Abs. 3 | geändert | 2016-087 | 01.07.2016 | 01.08.2016 |
 | Art. 9 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Gliederungstitel 2.3. | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 12 | geändert | 45–87 | 29.04.2010 | *keine Angabe* |
@@ -343,6 +346,9 @@ nGS 43–113
 | 18.06.2014 | 01.09.2014 | Art. 13, Abs. 1 | geändert | 2014-064 |
 | 18.06.2014 | 01.09.2014 | Art. 16, Abs. 1, b) | aufgehoben | 2014-064 |
 | 18.06.2014 | 01.09.2014 | Art. 18, Abs. 1, c) | aufgehoben | 2014-064 |
+| 01.07.2016 | 01.08.2016 | Art. 7, Abs. 1 | geändert | 2016-087 |
+| 01.07.2016 | 01.08.2016 | Art. 7, Abs. 2 | geändert | 2016-087 |
+| 01.07.2016 | 01.08.2016 | Art. 7, Abs. 3 | geändert | 2016-087 |
 
 [^1]: sGS 216.0.
 [^2]: nGS 43–113. Von der Regierung genehmigt am 14. Mai 2008, im Amtsblatt veröffentlicht am 26. Mai 2008, ABl 2008, 2019 ff.; in Vollzug ab 1. September 2007.
