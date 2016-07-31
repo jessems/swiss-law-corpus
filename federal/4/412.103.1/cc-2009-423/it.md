@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr)"
 short: "OMPr"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20131001-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla maturità professionale federale
 412.103.1
 
 (Ordinanza sulla maturità professionale, OMPr)
-del 24 giugno 2009 (Stato 1° ottobre 2013)
+del 24 giugno 2009 (Stato 1° agosto 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 5 della legge del 13 dicembre 20021 sulla formazione
@@ -168,12 +168,12 @@ il tempo medio richiesto per lo studio individuale e per lavori individuali o
 di gruppo;
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
 dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 412.103.1
 
-Ordinanza sulla maturità professionale
+O sulla maturità professionale
 
 e.
 
@@ -186,8 +186,8 @@ comprende almeno
 1440 lezioni.
 Art. 6
 
-Inammissibilità delle deduzioni salariali e computo dell’orario
-di lavoro.
+Inammissibilità delle deduzioni salariali e computo dell’orario di
+lavoro.
 
 1 Non sono ammesse deduzioni salariali per la frequenza dell’insegnamento per
 
@@ -343,7 +343,7 @@ trasferimento, di gestione di progetti e di comunicazione.
 
 4
 
-Ordinanza sulla maturità professionale
+O sulla maturità professionale
 
 412.103.1
 
@@ -490,7 +490,7 @@ base alla pagella.
 
 RS 412.101
 
-Ordinanza sulla maturità professionale
+O sulla maturità professionale
 
 412.103.1
 
@@ -590,11 +590,31 @@ Periodo di svolgimento degli esami finali
 pratica al termine della formazione, gli esami finali possono tenersi prima dell’inizio
 della pratica. Il progetto didattico interdisciplinare viene elaborato verso la fine del
 periodo di pratica.
-Art. 23
+Art. 234
 
-Diplomi di lingue riconosciuti
+Diplomi di lingue straniere riconosciuti
 
-La SEFRI può riconoscere i diplomi di lingue straniere. In tal caso, il diploma sostituisce in tutto o in parte l’esame finale nella materia corrispondente.
+1 La SEFRI può riconoscere i diplomi di lingue straniere.
+2 Per i candidati che sostengono un esame per l’ottenimento di un diploma di lingue
+
+straniere riconosciuto tale esame sostituisce l’esame finale nella materia corrispondente. Ciò vale anche nel caso in cui il diploma, riconosciuto all’inizio dell’insegnamento per l’ottenimento della maturità professionale, perda tale riconoscimento in
+un secondo tempo.
+3 Le scuole professionali convertono il risultato dell’esame di lingue straniere nella
+
+nota d’esame conformemente all’articolo 24 capoverso 1.
+4 L’esame
+
+di lingue straniere sostenuto prima dell’inizio dell’insegnamento per
+l’ottenimento della maturità professionale sostituisce l’esame finale solo se:
+a.
+
+il diploma di lingue straniere è stato effettivamente conseguito; e
+
+b.
+
+quando si è svolto il diploma di lingue straniere era riconosciuto dalla
+SEFRI.
+
 Art. 24
 
 Calcolo delle note
@@ -613,6 +633,17 @@ strali nella materia corrispondente o nell’approccio interdisciplinare.
 4 Le note attribuite nelle materia dell’ambito complementare corrispondono a quelle
 
 finali.
+4
+
+8
+
+Nuovo testo giusta il n. I dell’O del 6 giu. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2645).
+
+O sulla maturità professionale
+
+412.103.1
+
 5 Nell’approccio interdisciplinare la nota si compone in parti uguali della nota del
 
 progetto didattico interdisciplinare e della nota finale.
@@ -627,8 +658,6 @@ Art. 25
 Superamento dell’esame
 
 1 Ai fini del superamento dell’esame di maturità professionale sono considerate:
-
-8
 
 a.
 
@@ -645,10 +674,6 @@ le note nelle materie dell’ambito complementare;
 d.
 
 la nota ottenuta nell’approccio interdisciplinare.
-
-Ordinanza sulla maturità professionale
-
-412.103.1
 
 2 Le condizioni per la promozione di cui all’articolo 17 capoverso 4 si applicano per
 
@@ -697,6 +722,12 @@ Conseguenze dell’insuccesso dell’esame
 
 formazione seguito durante la formazione professionale di base consegue l’attestato
 federale di capacità, purché le condizioni per il suo ottenimento siano soddisfatte.
+9
+
+412.103.1
+
+Istruzione professionale
+
 2 L’autorità cantonale disciplina la portata e lo svolgimento degli esami sostituitivi
 
 necessari e emana disposizioni sulle situazioni particolari.
@@ -730,12 +761,6 @@ la nota ottenuta nell’approccio interdisciplinare;
 f.
 
 la nota e il tema del progetto didattico interdisciplinare;
-
-9
-
-412.103.1
-
-Istruzione professionale
 
 g.
 
@@ -790,7 +815,13 @@ i docenti sono sufficientemente qualificati.
 4 La SEFRI decide, previa consultazione della Commissione federale di maturità
 professionale.
 
+10
+
+O sulla maturità professionale
+
 Art. 30
+
+412.103.1
 
 Revoca del riconoscimento
 
@@ -809,16 +840,7 @@ Qualifiche dei docenti
 
 Per la qualifica dei docenti dei cicli di formazione per la maturità professionale
 federale si applicano i requisiti minimi di cui agli articoli 40, 42, 43, 46, 48 e 49
-dell’ordinanza del 19 novembre 20034 sulla formazione professionale.
-4
-
-10
-
-RS 412.101
-
-Ordinanza sulla maturità professionale
-
-412.103.1
+dell’ordinanza del 19 novembre 20035 sulla formazione professionale.
 
 Sezione 7: Esecuzione
 Art. 32
@@ -846,7 +868,7 @@ Commissione federale di maturità professionale
 1 La Commissione federale di maturità professionale è composta al massimo di
 
 quindici rappresentanti dei Cantoni, delle organizzazioni del mondo del lavoro, delle
-scuole professionali e delle scuole universitarie professionali.5
+scuole professionali e delle scuole universitarie professionali.6
 2 Essa si costituisce autonomamente.
 3 Essa svolge i compiti e le funzioni secondo l’articolo 71 LFPr.
 4 Essa può presentare proposte alla SEFRI, in particolare per lo sviluppo della matu-
@@ -856,7 +878,20 @@ rità professionale.
 
 con la Commissione federale della formazione professionale e con la Commissione
 federale per i responsabili della formazione professionale.
+
+5
+6
+
+RS 412.101
+Nuovo testo giusta il n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013
+(RU 2013 3093)
+
+11
+
+412.103.1
 Art. 34
+
+Istruzione professionale
 
 Cantoni
 
@@ -867,24 +902,10 @@ Art. 35
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 30 novembre 19986 sulla maturità professionale è abrogata.
-2 …7
+1 L’ordinanza del 30 novembre 19987 sulla maturità professionale è abrogata.
+2 …8
 
-5
-6
-7
-
-Nuovo testo giusta il n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013
-(RU 2013 3093)
-[RU 1999 1367, 2004 5041]
-La mod. può essere consultata alla RU 2009 3447.
-
-11
-
-412.103.1
-Art. 368
-
-Istruzione professionale
+Art. 369
 
 Disposizioni transitorie
 
@@ -907,9 +928,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2009.
 
+7
 8
+9
 
 12
 
+[RU 1999 1367, 2004 5041]
+La mod. può essere consultata alla RU 2009 3447.
 Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 1° ago. 2013
 (RU 2013 2315).

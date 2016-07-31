@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)"
 short: "OMPr"
 lang: "fr"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20131001-fr-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20160801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la maturité professionnelle fédérale
 412.103.1
 
 (OMPr)
-du 24 juin 2009 (Etat le 1er octobre 2013)
+du 24 juin 2009 (Etat le 1er août 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 25, al. 5, de la loi fédérale du 13 décembre 2002 sur la formation
@@ -61,7 +61,7 @@ La maturité professionnelle fédérale comprend:
 a.
 
 une formation professionnelle initiale sanctionnée par un certificat fédéral de
-capacité; et
+capacité, et
 
 b.
 
@@ -171,10 +171,10 @@ c.
 
 le temps de présence à l’école;
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
-Maturité professionnelle fédérale
+Maturité professionnelle fédérale. O
 
 412.103.1
 
@@ -349,7 +349,7 @@ de formation est consacré au développement de compétences méthodologiques
 d’approche interdisciplinaire et de résolution de problèmes.
 4
 
-Maturité professionnelle fédérale
+Maturité professionnelle fédérale. O
 
 412.103.1
 
@@ -389,7 +389,8 @@ initiales et des domaines d’études apparentés des hautes écoles spécialis�
 
 b.
 
-la part, d’heures de formation attribuée aux différentes branches et le nombre de périodes d’enseignement dans chaque branche;
+la part, d’heures de formation attribuée aux différentes branches et le
+nombre de périodes d’enseignement dans chaque branche;
 
 c.
 
@@ -490,7 +491,7 @@ toutes les notes prises en compte.
 
 RS 412.101
 
-Maturité professionnelle fédérale
+Maturité professionnelle fédérale. O
 
 Art. 17
 
@@ -602,12 +603,31 @@ Moment des examens finaux
 fin de formation, les examens finaux peuvent être organisés avant le début de la
 période de stage. Le travail interdisciplinaire centré sur un projet est rédigé vers la
 fin du stage.
-Art. 23
+Art. 234
 
-Diplômes de langue reconnus
+Diplômes de langue étrangère reconnus
 
-Le SEFRI peut reconnaître des diplômes de langues étrangères. Dans ce cas, le
-diplôme remplace tout ou partie de l’examen final dans la branche correspondante.
+1 Le SEFRI peut reconnaître des diplômes de langue étrangère.
+2 Pour les candidats qui passent un examen pour un diplôme de langue étrangère
+
+reconnu, l’examen de diplôme remplace l’examen final dans la branche correspondante. Cela vaut aussi dans les cas où le diplôme de langue étrangère était reconnu
+au début de l’enseignement menant à la maturité professionnelle, mais a perdu la
+reconnaissance au cours de cet enseignement.
+3 Les écoles professionnelles convertissent le résultat de l’examen de diplôme en une
+
+note d’examen selon l’art. 24, al. 1.
+4 Si l’examen de diplôme a été passé avant le début de l’enseignement menant à la
+
+maturité professionnelle, il remplace l’examen final uniquement:
+a.
+
+s’il a débouché sur la délivrance du diplôme de langue étrangère, et
+
+b.
+
+si le diplôme de langue étrangère était reconnu par le SEFRI au moment où
+l’examen a été passé.
+
 Art. 24
 
 Calcul des notes
@@ -618,6 +638,17 @@ de la note d’examen et de la note d’école.
 2 La note d’examen correspond à la prestation notée ou à la moyenne des prestations
 
 d’examen dans la branche considérée.
+4
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2645).
+
+Maturité professionnelle fédérale. O
+
+412.103.1
+
 3 La note d’école correspond à la moyenne des notes des bulletins semestriels obte-
 
 nues dans la branche concernée ou pour le travail interdisciplinaire.
@@ -633,14 +664,7 @@ du processus d’élaboration, du produit final et de la présentation.
 7 L’art. 16 s’applique par analogie à l’appréciation des prestations et au calcul des
 
 notes.
-
-8
-
-Maturité professionnelle fédérale
-
 Art. 25
-
-412.103.1
 
 Critères de réussite
 
@@ -703,6 +727,12 @@ la note d’école est prise en compte si elle est suffisante.
 
 représenter à l’examen, seules les nouvelles notes d’école comptent pour le calcul
 des notes.
+9
+
+412.103.1
+
+Formation professionnelle
+
 7 L’autorité cantonale décide de la date de répétition de l’examen.
 
 Art. 27
@@ -717,13 +747,7 @@ pour l’obtenir.
 2 L’autorité cantonale fixe l’étendue et l’organisation des examens de remplacement
 
 nécessaires ainsi que les dispositions applicables aux situations particulières.
-
-9
-
-412.103.1
 Art. 28
-
-Formation professionnelle
 
 Certificat fédéral de maturité professionnelle
 
@@ -784,6 +808,8 @@ Principe, conditions et procédure
 doivent être reconnues par la Confédération.
 2 Elles sont reconnues si:
 
+10
+
 a.
 
 les dispositions de la présente ordonnance et du plan d’études cadre sont
@@ -797,6 +823,10 @@ c.
 
 des procédures de qualification adéquates sont prévues;
 
+Maturité professionnelle fédérale. O
+
+412.103.1
+
 d.
 
 des instruments appropriés d’assurance qualité et de développement de la
@@ -806,20 +836,13 @@ e.
 
 les enseignants sont suffisamment qualifiés.
 
-3 Les demandes de reconnaissance sont présentées au SEFRI par l’autorité cantona-
+3 Les demandes de reconnaissance sont présentées au SEFRI par l’autorité canto-
 
-le.
+nale.
 4 Le SEFRI décide de la reconnaissance après avoir consulté la Commission fédérale
 
 de la maturité professionnelle.
-
-10
-
-Maturité professionnelle fédérale
-
 Art. 30
-
-412.103.1
 
 Annulation de la reconnaissance
 
@@ -838,7 +861,7 @@ Art. 31
 Qualification du corps enseignant
 
 Les exigences minimales définies aux art. 40, 42, 43, 46, 48 et 49 de l’ordonnance
-du 19 novembre 2003 sur la formation professionnelle4 s’appliquent à la qualification des enseignants des filières de formation de la maturité professionnelle
+du 19 novembre 2003 sur la formation professionnelle5 s’appliquent à la qualification des enseignants des filières de formation de la maturité professionnelle
 fédérale.
 
 Section 7
@@ -850,6 +873,9 @@ Art. 32
 Confédération
 
 Le SEFRI a les tâches et les attributions suivantes:
+
+5
+
 a.
 
 il exerce la haute surveillance sur la maturité professionnelle fédérale;
@@ -864,14 +890,21 @@ il statue sur les projets pilotes et sur les propositions des autorités cantona
 dérogeant aux dispositions de la présente ordonnance ou du plan d’études
 cadre.
 
+RS 412.101
+
+11
+
+412.103.1
 Art. 33
+
+Formation professionnelle
 
 Commission fédérale de la maturité professionnelle
 
 1 La Commission fédérale de la maturité professionnelle se compose au maximum
 
 de quinze représentants des cantons, des organisations du monde du travail, des
-écoles professionnelles et des hautes écoles spécialisées.5
+écoles professionnelles et des hautes écoles spécialisées.6
 2 Elle se constitue elle-même.
 3 Elle assume les tâches et les fonctions définies à l’art. 71 LFPr.
 4 Elle peut présenter des propositions au SEFRI, notamment en ce qui concerne le
@@ -881,19 +914,7 @@ développement ultérieur de la maturité professionnelle.
 
 nelle, notamment avec la Commission fédérale de la formation professionnelle et la
 Commission fédérale pour les responsables de la formation professionnelle.
-4
-5
-
-RS 412.101
-Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 3093).
-
-11
-
-412.103.1
 Art. 34
-
-Formation professionnelle
 
 Cantons
 
@@ -908,10 +929,10 @@ Art. 35
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 30 novembre 1998 sur la maturité professionnelle6 est abrogée.
-2 …7
+1 L’ordonnance du 30 novembre 1998 sur la maturité professionnelle7 est abrogée.
+2 …8
 
-Art. 368
+Art. 369
 
 Dispositions transitoires
 
@@ -928,19 +949,35 @@ bre 2014 au plus tard.
 5 Les plans d’études des filières de formation reconnues sont adaptés à la présente
 
 ordonnance le 31 décembre 2014 au plus tard.
+
+6
+7
+8
+9
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 3093).
+[RO 1999 1367, 2004 5041]
+La mod. peut être consultées au RO 2009 3447.
+Nouvelle teneur selon le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 1er août 2013
+(RO 2013 2315).
+
+Maturité professionnelle fédérale. O
+
 Art. 37
+
+412.103.1
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2009.
 
-6
-7
-8
+13
 
-12
+412.103.1
 
-[RO 1999 1367, 2004 5041]
-La mod. peut être consultées au RO 2009 3447.
-Nouvelle teneur selon le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 1er août 2013
-(RO 2013 2315).
+14
+
+Formation professionnelle
