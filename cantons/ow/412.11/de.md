@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "412.11"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/68555/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/68556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13373"
 format: "pdf"
 ---
 
 412.11
 Volksschulverordnung
-vom 16. März 2006 (Stand 1. Januar 2012)
+vom 16. März 2006 (Stand 1. August 2016)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 75 und 120 des Bildungsgesetzes vom 16. März
 20061),
@@ -23,28 +23,18 @@ Geltungsbereich
 
 1
 
-Diese Verordnung regelt in Ergänzung des Bildungsgesetzes die
-Ausbildung auf der Volksschulstufe.
+Diese Verordnung regelt in Ergänzung des Bildungsgesetzes die Ausbildung auf der Volksschulstufe.
 Art. 2
 
 Unterrichtszeiten und Lektionsdauer
 
 1
 
-Der Schulrat legt die wöchentlichen
-unterrichtsfreien Halbtage fest.
-
-Unterrichtstage
-
-und
-
-die
-
+Der Schulrat legt die wöchentlichen Unterrichtstage und die unterrichtsfreien Halbtage fest.
 2
 
 Die Schulleitung bestimmt unter Beachtung der Blockzeiten die täglichen
-Unterrichtszeiten und die Pausen für die verschiedenen Stufen und
-Klassen.
+Unterrichtszeiten und die Pausen für die verschiedenen Stufen und Klassen.
 3
 
 Die Unterrichtszeit pro Lektion beträgt 45 Minuten.
@@ -59,28 +49,16 @@ Die Blockzeiten umfassen den Zeitrahmen von vier Lektionen an fünf
 Vormittagen für den obligatorischen Kindergarten und die Primarschule.
 2
 
-Für kurzfristige Schulausfälle und ordentliche unterrichtsfreie Zeiten
-innerhalb der Blockzeiten ist die Betreuung der Schülerinnen und Schüler
+Für kurzfristige Schulausfälle und ordentliche unterrichtsfreie Zeiten innerhalb der Blockzeiten ist die Betreuung der Schülerinnen und Schüler
 sicherzustellen.
 3
 
-Das zuständige
-Einzelheiten.
-1
+Das zuständige Departement regelt weitere Ausnahmen und Einzelheiten.
+1)
 
 GDB 410.1
 
 OGS 2006, 95
-
-Departement
-
-regelt
-
-weitere
-
-Ausnahmen
-
-und
 
 412.11
 Art. 4
@@ -93,15 +71,12 @@ Die Einwohnergemeinde erhebt mit geeigneten Mitteln den Bedarf an
 schulergänzenden Tagesstrukturen und entsprechenden Angeboten.
 2
 
-Der Einwohnergemeinderat legt die Höhe der Beiträge der
-Erziehungsberechtigten in einem Reglement fest, sofern die
-Einwohnergemeinde die schulergänzenden Tagesstrukturen selber
-anbietet.
+Der Einwohnergemeinderat legt die Höhe der Beiträge der Erziehungsberechtigten in einem Reglement fest, sofern die Einwohnergemeinde die
+schulergänzenden Tagesstrukturen selber anbietet.
 3
 
 Für die Führung von schulergänzenden Tagesstrukturen stellt die
-Einwohnergemeinde ihre vorhandene Infrastruktur unentgeltlich zur
-Verfügung und trägt die diesbezüglichen Betriebskosten.
+Einwohnergemeinde ihre vorhandene Infrastruktur unentgeltlich zur Verfügung und trägt die diesbezüglichen Betriebskosten.
 4
 
 Überträgt die Einwohnergemeinde die Führung von schulergänzenden
@@ -115,24 +90,21 @@ Stundenplan
 
 Die Lehrpersonen gestalten den Stundenplan im Rahmen der Vorgaben
 zu den Blockzeiten gemäss Art. 3 dieser Verordnung, der kantonalen
-Stundentafel und der von der Schulleitung festgelegten täglichen
-Unterrichtszeiten.
+Stundentafel und der von der Schulleitung festgelegten täglichen Unterrichtszeiten.
 2
 
 Die Schulleitung ist für die Einhaltung der Vorgaben verantwortlich.
 
 3
 
-In begründeten Fällen kann das zuständige Amt auf Antrag der
-Schulleitung Abweichungen von den Vorgaben bewilligen.
+In begründeten Fällen kann das zuständige Amt auf Antrag der Schulleitung Abweichungen von den Vorgaben bewilligen.
 Art. 6
 
 Klassengrössen
 
 1
 
-Die Anzahl der Schülerinnen und Schüler einer Klasse beträgt
-höchstens:
+Die Anzahl der Schülerinnen und Schüler einer Klasse beträgt höchstens:
 a.
 Kindergarten
 24
@@ -167,28 +139,17 @@ Abweichungen in den Klassengrössen
 
 Die Höchstbestände gemäss Art. 6 dieser Verordnung können um
 höchstens zwei Schülerinnen oder Schüler überschritten werden, sofern
-diese Abweichung voraussichtlich nicht länger als zwei Jahre dauert.
-Weitergehende Ausnahmen bedürfen der Genehmigung des zuständigen
-Departements.
+diese Abweichung voraussichtlich nicht länger als zwei Jahre dauert. Weitergehende Ausnahmen bedürfen der Genehmigung des zuständigen Departements.
 Art. 8
 
 Promotion und Übertritt
 
 1
 
-Ist es auf Grund von Leistung und Entwicklungsstand angezeigt, so
-wiederholen oder überspringen Schülerinnen und Schüler der
-Volksschulstufe im Rahmen der Promotionsbestimmungen eine Klasse.
+Ist es auf Grund von Leistung und Entwicklungsstand angezeigt, so wiederholen oder überspringen Schülerinnen und Schüler der Volksschulstufe im Rahmen der Promotionsbestimmungen eine Klasse.
 2
 
-Der Regierungsrat regelt den Übertritt von der Primarschule in die
-Sekundarstufe
-I
-sowie
-die
-Promotionsbestimmungen
-in
-Ausführungsbestimmungen.
+Der Regierungsrat regelt den Übertritt von der Primarschule in die Sekundarstufe I sowie die Promotionsbestimmungen in Ausführungsbestimmungen.
 Art. 9
 
 Förderangebote
@@ -218,15 +179,12 @@ a.
 werden schulpflichtige, aber noch nicht in allen Teilen schulfähige
 Schülerinnen und Schüler unterrichtet;
 b.
-wird der Lehrstoff der ersten Primarklasse auf zwei Schuljahre
-verteilt;
+wird der Lehrstoff der ersten Primarklasse auf zwei Schuljahre verteilt;
 c.
 gilt der Besuch der beiden Schuljahre als ein Pflichtschuljahr.
 2
 
-Kleinklassen (in der Primarschule) und Werkklassen (in der
-Orientierungsschule) werden von Schülerinnen und Schülern mit
-besondern pädagogischen Bedürfnissen besucht.
+Kleinklassen (in der Primarschule) und Werkklassen (in der Orientierungsschule) werden von Schülerinnen und Schülern mit besondern pädagogischen Bedürfnissen besucht.
 
 3
 
@@ -237,13 +195,10 @@ c. Verfahren
 
 1
 
-Die Schulleitung entscheidet auf Antrag der Lehrpersonen und der
-Erziehungsberechtigten über die geeigneten Förderangebote.
+Die Schulleitung entscheidet auf Antrag der Lehrpersonen und der Erziehungsberechtigten über die geeigneten Förderangebote.
 2
 
-Sind die Beteiligten mit diesem Entscheid nicht einverstanden, so
-entscheidet der Schulrat nach Anhörung des Schulpsychologischen
-Dienstes. *
+Sind die Beteiligten mit diesem Entscheid nicht einverstanden, so entscheidet der Schulrat nach Anhörung des Schulpsychologischen Dienstes. *
 2. Bestimmungen für einzelne Stufen
 Art. 12
 
@@ -260,27 +215,35 @@ Die Einwohnergemeinde meldet den Schulleitungen die Kinder, die bis
 zum massgebenden Stichtag das fünfte Altersjahr vollendet haben.
 3
 
-Die Schulleitungen informieren die Erziehungsberechtigten, deren
-Kinder in das obligatorische Kindergartenjahr aufgenommen werden.
+Die Schulleitungen informieren die Erziehungsberechtigten, deren Kinder in das obligatorische Kindergartenjahr aufgenommen werden.
 4
 
-Ein
-früherer
-Kindergarteneintritt
-ist
-auf
-Antrag
-der
-Erziehungsberechtigten möglich, sofern dies dem Wohl des Kindes
-entspricht. Die Schulleitung entscheidet über den Antrag.
-Art. 13
+Ein früherer Kindergarteneintritt ist auf Antrag der Erziehungsberechtigten möglich, sofern dies dem Wohl des Kindes entspricht. Die Schulleitung entscheidet über den Antrag.
+Art. 12a *
 
-Übertritt in die Primarschule
+Basisstufe
 
 1
 
+Anstelle der Führung eines Kindergartens mit anschliessender Unterstufe (1. und 2. Klasse Primarschule) können die Einwohnergemeinden ausnahmsweise eine Basisstufe führen. Diese umfasst zwei Jahre Kindergarten und Unterstufe.
+2
+
+Die Führung der Basisstufe ist auf die Aussenschulen beschränkt.
+
+3
+
+Der Regierungsrat kann weitere Einzelheiten, insbesondere zur Organisation, zu den Lehrplänen und zur Ausbildung der Lehrpersonen, in Ausführungsbestimmungen regeln.
+Art. 13
+1
+
+Übertritt in die Primarschule
+
 Kinder, welche bis zum 30. Juni das sechste Altersjahr erreicht haben,
 treten auf Beginn des nächsten Schuljahres in die Primarschule ein.
+
+4
+
+412.11
 2
 
 Die Schulleitung kann auf Antrag der Erziehungsberechtigten jüngere
@@ -292,17 +255,14 @@ Kindergartenlehrperson noch nicht schulfähige Kinder um höchstens ein
 Jahr vom Eintritt in die Primarschule zurückstellen. Die Beteiligten sind
 vor dem Entscheid anzuhören.
 Art. 14
-1
 
 Organisationsform der Orientierungsschule
 a. Allgemeines
 
-Der Einwohnergemeinderat hat für die Orientierungsschule eine der
-beiden in Art. 15 und 16 dieser Verordnung definierten
-Organisationsformen zu wählen.
-4
+1
 
-412.11
+Der Einwohnergemeinderat hat für die Orientierungsschule eine der beiden in Art. 15 und 16 dieser Verordnung definierten Organisationsformen
+zu wählen.
 2
 
 Ausnahmen bewilligt auf Gesuch hin das zuständige Departement.
@@ -314,13 +274,11 @@ b. Kooperative Orientierungsschule
 1
 
 Die kooperative Orientierungsschule umfasst die Stammklassen und die
-Niveaugruppen; beide werden auf einer grundlegenden und einer
-erweiterten Anforderungsstufe unterrichtet.
+Niveaugruppen; beide werden auf einer grundlegenden und einer erweiterten Anforderungsstufe unterrichtet.
 2
 
 Das zuständige Departement legt fest, welche Fächer in Niveaugruppen
-geführt werden. Die übrigen Fächer werden in den Stammklassen
-unterrichtet.
+geführt werden. Die übrigen Fächer werden in den Stammklassen unterrichtet.
 3
 
 Der Regierungsrat regelt die Zuteilung der Schülerinnen und Schüler zu
@@ -334,12 +292,15 @@ c. Integrierte Orientierungsschule
 Die integrierte Orientierungsschule umfasst die Stammklassen und die
 Niveaugruppen. Die Stammklassen bestehen aus Schülerinnen und
 Schülern verschiedener Anforderungsstufen. Die Niveaugruppen werden
-auf einer grundlegenden und einer erweiterten Anforderungsstufe
-unterrichtet.
+auf einer grundlegenden und einer erweiterten Anforderungsstufe unterrichtet.
 2
 
 Das zuständige Departement legt fest, welche Fächer in Niveaugruppen
 geführt werden. Die übrigen Fächer werden in Stammklassen unterrichtet.
+
+5
+
+412.11
 3. Kantonsbeiträge
 Art. 17
 
@@ -352,9 +313,8 @@ Abs. 2 des Bildungsgesetzes2) werden an die Einwohnergemeinden oder
 an private Institutionen bis 31. Juli 2014 Beiträge geleistet. *
 2
 
-Die Höhe der Beiträge richtet sich nach der Anzahl der
-Betreuungseinheiten. Eine Betreuungseinheit entspricht der Betreuung
-eines Kindes während einer Stunde.
+Die Höhe der Beiträge richtet sich nach der Anzahl der Betreuungsein heiten. Eine Betreuungseinheit entspricht der Betreuung eines Kindes
+während einer Stunde.
 3
 
 Pro Betreuungseinheit wird Fr. 1.40 entrichtet.
@@ -362,20 +322,14 @@ Pro Betreuungseinheit wird Fr. 1.40 entrichtet.
 4
 
 Voraussetzung für die Beiträge ist ein Betriebskonzept, das die vom
-zuständigen Departement aufgestellten Minimalanforderungen und
-Qualitätskriterien erfüllt.
+zuständigen Departement aufgestellten Minimalanforderungen und Qualitätskriterien erfüllt.
 5
-2
 
 Das zuständige Departement regelt die Einzelheiten.
-GDB 410.1
-5
 
-412.11
 6
 
-Das zuständige Amt prüft die Gesuche und entscheidet über die
-Zusicherung der Beiträge.
+Das zuständige Amt prüft die Gesuche und entscheidet über die Zusicherung der Beiträge.
 4. Schlussbestimmungen
 Art. 18
 
@@ -383,8 +337,7 @@ Art. 18
 
 1
 
-Für die Umsetzung der nachfolgenden Artikel gelten folgende
-Übergangsfristen:
+Für die Umsetzung der nachfolgenden Artikel gelten folgende Übergangsfristen:
 a.
 Art. 3 bis zu Beginn des Schuljahres 2007/08;
 b.
@@ -407,12 +360,23 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 ...3)
+2)
+3)
+
+6
+
+GDB 410.1
+Die Änderung bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
+können unter OGS 2006, 95 konsultiert werden
+
+412.11
 b.
-die Richtlinien des Erziehungsdepartements betreffend
-Festsetzung von Blockzeiten im Kindergarten und in
-Primarschule vom 19. Januar 19944);
-c.
+
+die Richtlinien des Erziehungsdepartements betreffend die Festsetzung von Blockzeiten im Kindergarten und in der Primarschule vom
+19. Januar 19944);
 ...5)
+
+c.
 2
 
 ...6)
@@ -420,46 +384,37 @@ c.
 Art. 20
 1
 
-3
-
-4
-5
-
-6
-
-7
-
-6
-
-die
-der
-
 Inkrafttreten
 
 Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 7)
 
-Die Änderung bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
-können unter OGS 2006, 95 konsultiert werden
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2006, 95
+Ursprüngliches Inkrafttreten: 1. August 2006 (OGS 2006, 46)
+geändert durch
+- Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie
+sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008,
+98),
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 17., OGS 2010, 41),
+- Nachtrag vom 30. Mai 2012, in Kraft rückwirkend seit 1. Januar 2012
+(OGS 2012, 38),
+- Nachtrag vom 14. April 2016, Botschaft und Vorlage des Regierungsrats
+vom 1. März 2016, Kantonsratsprotokoll vom 14. April 2016 (23.16.01), in
+Kraft seit 1. August 2016 (OGS 2016, 25)
+
+4)
+5)
+
+6)
+
+7)
+
 Unveröffentlicht
 Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
 kann unter OGS 2006, 95 konsultiert werden
 Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
 kann unter OGS 2006, 95 konsultiert werden
 Vom Regierungsrat auf 1. August 2006 in Kraft gesetzt (OGS 2006, 46)
-
-412.11
-Informationen zum Erlass
-Ursprüngliche Fundstelle: OGS 2006, 95
-geändert durch
-- Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie
-sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von
-Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS
-2008, 98),
-- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1.
-Januar 2011 (OGS 2010, 33 Ziff. III. 17., OGS 2010, 41),
-- Nachtrag vom 30. Mai 2012, in Kraft rückwirkend seit 1. Januar 2012
-(OGS 2012, 38)
-
 7
 
 412.11
@@ -480,30 +435,35 @@ Fundstelle
 21.05.2010
 30.05.2012
 30.05.2012
+14.04.2016
 
 01.08.2006
 01.01.2009
 01.01.2011
 01.01.2012
 01.01.2012
+01.08.2016
 
 Erlass
 Art. 11 Abs. 2
 Art. 11 Abs. 2
 Art. 17 Abs. 1
 Art. 18 Abs. 2
+Art. 12a
 
 Erstfassung
 geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 
 OGS 2006, 95
 OGS 2008, 98
 OGS 2010, 33
 OGS 2012, 38
 OGS 2012, 38
+OGS 2016, 25
 
 8
 
@@ -523,30 +483,35 @@ Fundstelle
 Erlass
 Art. 11 Abs. 2
 Art. 11 Abs. 2
+Art. 12a
 Art. 17 Abs. 1
 Art. 18 Abs. 2
 
 16.03.2006
 25.11.2008
 21.05.2010
+14.04.2016
 30.05.2012
 30.05.2012
 
 01.08.2006
 01.01.2009
 01.01.2011
+01.08.2016
 01.01.2012
 01.01.2012
 
 Erstfassung
 geändert
 geändert
+eingefügt
 geändert
 aufgehoben
 
 OGS 2006, 95
 OGS 2008, 98
 OGS 2010, 33
+OGS 2016, 25
 OGS 2012, 38
 OGS 2012, 38
 
