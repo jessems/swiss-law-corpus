@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/127118/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/127121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Polizei- und Militärdirektion
 (Organisationsverordnung POM; OrV POM)
-vom 18.10.1995 (Stand 01.01.2015)
+vom 18.10.1995 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 30 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -41,7 +41,7 @@ Aufgaben im Bereich des Sports, unter Vorbehalt der Zuständigkeiten der Erziehu
 Art. 2
 Generalsekretariat und übrige Organisationseinheiten
 1
-Die Polizei- und Militärdirektion gliedert sich gemäss Anhang in das Generalsekretariat (GS POM) und folgende Organisationseinheiten: *
+Die Polizei- und Militärdirektion gliedert sich gemäss Anhang 1 in das Generalsekretariat (GS POM) und folgende Organisationseinheiten: *
 a
 b
 1)
@@ -57,8 +57,7 @@ BSG 152.01
 
 2
 
-c
-Amt für Freiheitsentzug und Betreuung (FB),
+c * Amt für Justizvollzug (AJV),
 d * Amt für Migration und Personenstand (MIP),
 e * Amt für Bevölkerungsschutz, Sport und Militär (BSM).
 2
@@ -268,9 +267,9 @@ Das Amt besorgt das Finanz-, Rechnungs- und Personalwesen, die Informatik, das C
 6
 
 Art. 10
-Amt für Freiheitsentzug und Betreuung (FB)
+Amt für Justizvollzug (AJV) *
 1
-Das Amt für Freiheitsentzug und Betreuung
+Das Amt für Justizvollzug *
 a
 
 erfüllt alle mit dem Freiheitsentzug und der Betreuung zusammenhängenden Aufgaben,
@@ -634,6 +633,11 @@ Beschluss
 22.10.2014
 22.10.2014
 05.11.2014
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 10
 Inkrafttreten
@@ -649,6 +653,11 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 Art. 7 Abs. 1, r
@@ -663,6 +672,11 @@ Art. 7 Abs. 1, d
 Art. 8 Abs. 1, g
 Art. 12 Abs. 1, l
 Art. 8 Abs. 1, k
+Art. 2 Abs. 1
+Art. 2 Abs. 1, c
+Art. 10
+Art. 10 Abs. 1
+Anhang 1
 
 Änderung
 eingefügt
@@ -677,6 +691,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+Inhalt geändert
 
 BAG-Fundstelle
 08-122
@@ -691,6 +710,11 @@ BAG-Fundstelle
 14-97
 14-97
 14-109
+16-042
+16-042
+16-042
+16-042
+16-042
 
 11
 
@@ -701,6 +725,8 @@ Element
 Erlass
 Art. 1 Abs. 2
 Art. 2 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 1, c
 Art. 2 Abs. 1, d
 Art. 2 Abs. 1, e
 Art. 2 Abs. 3, a
@@ -727,6 +753,8 @@ Art. 8 Abs. 1, l
 Art. 9 Abs. 1, c
 Art. 9 Abs. 1, d
 Art. 9 Abs. 1, e
+Art. 10
+Art. 10 Abs. 1
 Art. 10 Abs. 1, d
 Art. 11
 Art. 11 Abs. 1
@@ -736,15 +764,13 @@ Art. 11 Abs. 1, e
 Art. 11 Abs. 1, f
 Art. 11 Abs. 1, g
 Art. 11 Abs. 1, h
-Art. 12
-Art. 12 Abs. 1
-Art. 12 Abs. 1, b
-Art. 12 Abs. 1, c
 
 Beschluss
 18.10.1995
 14.05.2008
 14.05.2008
+08.06.2016
+08.06.2016
 14.05.2008
 17.09.2003
 17.09.2003
@@ -771,6 +797,8 @@ Beschluss
 09.02.2011
 14.05.2008
 20.10.2004
+08.06.2016
+08.06.2016
 01.12.1999
 14.05.2008
 20.12.2000
@@ -780,15 +808,13 @@ Beschluss
 14.05.2008
 14.05.2008
 14.05.2008
-17.09.2003
-17.09.2003
-19.01.2000
-17.09.2003
 
 Inkrafttreten
 01.01.1996
 01.08.2008
 01.08.2008
+01.08.2016
+01.08.2016
 01.08.2008
 01.01.2004
 01.01.2004
@@ -815,6 +841,8 @@ Inkrafttreten
 01.05.2011
 01.08.2008
 01.01.2005
+01.08.2016
+01.08.2016
 01.04.2000
 01.08.2008
 01.01.2001
@@ -824,10 +852,6 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2008
-01.01.2004
-01.01.2004
-01.01.2001
-01.01.2004
 
 Änderung
 Erstfassung
@@ -840,6 +864,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -859,6 +885,8 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
+Titel geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -868,15 +896,13 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 95-88
 08-60
 08-60
+16-042
+16-042
 08-60
 03-88
 03-88
@@ -903,6 +929,8 @@ BAG-Fundstelle
 11-20
 08-60
 04-86
+16-042
+16-042
 00-8
 08-60
 01-9
@@ -912,13 +940,13 @@ BAG-Fundstelle
 08-60
 08-60
 08-60
-03-88
-03-88
-00-15
-03-88
 
 152.221.141
 Element
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 1, b
+Art. 12 Abs. 1, c
 Art. 12 Abs. 1, d
 Art. 12 Abs. 1, e
 Art. 12 Abs. 1, f
@@ -931,9 +959,14 @@ Art. 13
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, d
 Anhang 1
+Anhang 1
 
 12
 Beschluss
+17.09.2003
+17.09.2003
+19.01.2000
+17.09.2003
 19.01.2000
 17.09.2003
 14.05.2008
@@ -946,8 +979,13 @@ Beschluss
 25.04.2001
 19.01.2000
 17.09.2003
+08.06.2016
 
 Inkrafttreten
+01.01.2004
+01.01.2004
+01.01.2001
+01.01.2004
 01.01.2001
 01.01.2004
 01.08.2008
@@ -960,8 +998,13 @@ Inkrafttreten
 01.05.2001
 01.01.2001
 01.01.2004
+01.08.2016
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -974,8 +1017,13 @@ aufgehoben
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
+03-88
+03-88
+00-15
+03-88
 00-15
 03-88
 08-60
@@ -988,13 +1036,14 @@ BAG-Fundstelle
 01-32
 00-15
 03-88
+16-042
 
 1
 
 152.221.141-A1
 
 Anhang 1 zu Artikel 2
-(Stand 01.01.2004)
+(Stand 01.08.2016)
 
 POLIZEI- UND MILITÄRDIREKTION
 Organigramm
@@ -1014,8 +1063,7 @@ Schifffahrts
 amt
 
 Amt für
-Freiheitsentzug und
-Betreuung
+Justizvollzug
 
 Amt für
 Migration und
@@ -1031,7 +1079,7 @@ und Militär
 
 (SVSA)
 
-(FB)
+(AJV)
 
 (MIP)
 

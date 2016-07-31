@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/127118/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/127121/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de la police et des affaires
 militaires (Ordonnance d'organisation POM, OO POM)
-du 18.10.1995 (état au 01.01.2015)
+du 18.10.1995 (état au 01.08.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 30 et 50, lettre b de la loi du 20 juin 1995 sur
@@ -61,13 +61,12 @@ unités administratives
 1
 La Direction de la police et des affaires militaires comprend le Secrétariat
 général (SG POM) et les unités administratives suivantes figurant dans
-l’organigramme en annexe: *
+l’organigramme de l'annexe 1: *
 a
 la Police cantonale (POCA),
 b
 l'Office de la circulation routière et de la navigation (OCRN),
-c
-l'Office de la privation de liberté et des mesures d'encadrement (OPLE),
+c * l'Office de l'exécution judiciaire (OEJ),
 d * l’Office de la population et des migrations (OPM),
 e * l'Office de la sécurité civile, du sport et des affaires militaires (OSSM),
 2
@@ -306,38 +305,33 @@ L'office s'occupe des finances, de la comptabilité, du personnel, de
 l'informatique, du contrôle de gestion ainsi que d'autres tâches inter-offices
 dans son domaine de compétences.
 Art. 10
-
-Office de la privation de liberté et des mesures d'encadrement
-(OPLE)
+Office de l'exécution judiciaire (OEJ) *
 1
-L'Office de la privation de liberté et des mesures d'encadrement
+L'Office de l'exécution judiciaire *
 a
-b
-
-c
-d*
 
 accomplit toutes les tâches ayant trait à la privation de liberté et aux
 mesures d'encadrement;
+b
 encadre les personnes prévenues ou condamnées, par l'intermédiaire du
 service de probation et en collaboration avec les familles et les proches,
 en leur fournissant une assistance continue conformément aux méthodes
 appliquées pour le travail social;
+c
 est responsable de la planification, de la conception, de la direction et de
 l'exploitation des établissements d'exécution des peines et des mesures
 et des foyers d'éducation;
-s'occupe de l'administration de l'application des peines et des mesures et
+d * s'occupe de l'administration de l'application des peines et des mesures et
 tient un registre de l'application des peines et des mesures.
+2
+L'office s'occupe des finances, de la comptabilité, du personnel, de
+l'informatique, du contrôle de gestion ainsi que d'autres tâches inter-offices
+dans son domaine de compétences.
 
 7
 
 152.221.141
 
-2
-
-L'office s'occupe des finances, de la comptabilité, du personnel, de
-l'informatique, du contrôle de gestion ainsi que d'autres tâches inter-offices
-dans son domaine de compétences.
 Art. 11
 Office de la population et des migrations (OPM) *
 1
@@ -376,6 +370,10 @@ a
 b*
 c*
 
+d*
+e*
+f*
+
 exécute et surveille toutes les tâches concernant le personnel et le
 matériel qui incombent au canton dans le domaine des affaires militaires;
 est le service cantonal chargé de la protection civile et de la protection
@@ -384,19 +382,19 @@ exécute les tâches de la Direction de la police et des affaires militaires
 liées à des catastrophes ou des situations d'urgence, dans la mesure où
 elles ne sont pas expressément confiées à une autre unité
 organisationnelle;
+dirige à l'échelon cantonal la formation des états-majors civils de conduite
+et assure la préparation des interventions coordonnées;
+assiste les organes de conduite civils face à des catastrophes et en
+situations d'urgence;
+…
 
 152.221.141
 
 8
 
-d*
+g*
 
-dirige à l'échelon cantonal la formation des états-majors civils de conduite
-et assure la préparation des interventions coordonnées;
-e * assiste les organes de conduite civils face à des catastrophes et en
-situations d'urgence;
-f* …
-g * enregistre et impose les militaires astreints à payer la taxe militaire
+enregistre et impose les militaires astreints à payer la taxe militaire
 attribués au canton de Berne et procède à l'encaissement de la taxe;
 h * administre et exploite les installations militaires bernoises;
 i * se charge des tâches d'approvisionnement économique, sous réserve de
@@ -433,29 +431,35 @@ Modification de textes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
+2.
+
 1)
+
+2)
 
 loi du 11 septembre 1985 sur les secours en cas de catastrophe et la
 défense générale dans le canton de Berne (LCD) 1),
+ordonnance du 17 décembre 1986 sur les secours en cas de catastrophe
+et la défense générale dans le canton de Berne (OCD)2),
+
 Abrogée; actuellement L du 19. 3. 2014 sur la protection de la population et sur la protection
 civile (LCPPCi); RSB 521.1
+Abrogée, actuellement O cantonale du 22. 10. 2014 sur la protection de la population (OCPP);
+RSB 521.10
 
 9
 
 152.221.141
 
-2.
-
-ordonnance du 17 décembre 1986 sur les secours en cas de catastrophe
-et la défense générale dans le canton de Berne (OCD)1),
-ordonnance du 15 mai 1970 concernant la commission cantonale pour la
-protection civile2),
-ordonnance du 2 septembre 1987 sur la protection civile dans le canton
-de Berne (OPCB)3),
-ordonnance du 11 mai 1994 sur la protection contre le feu et les services
-de défense (OPFSD)4).
-
 3.
+
+ordonnance du 15 mai 1970 concernant la commission cantonale pour la
+protection civile1),
+ordonnance du 2 septembre 1987 sur la protection civile dans le canton
+de Berne (OPCB)2),
+ordonnance du 11 mai 1994 sur la protection contre le feu et les services
+de défense (OPFSD)3).
+
 4.
 5.
 
@@ -467,17 +471,13 @@ La présente ordonnance entre en vigueur le 1er janvier 1996.
 Berne, 18 octobre 1995
 
 1)
-
 2)
 3)
-4)
 
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 
-Abrogée, actuellement O cantonale du 22. 10. 2014 sur la protection de la population (OCPP);
-RSB 521.10
 Abrogée, actuellement O cantonale du 3. 12. 2014 sur la protection civile (OCPCi); RSB 521.11
 Abrogée, actuellement O cantonale du 3. 12. 2014 sur la protection civile (OCPCi); RSB 521.11
 RSB 871.111, nouveau titre du 18. 9. 2002: O sur la protection contre le feu et sur les sapeurspompiers (OPFSP); ROB 02–64
@@ -721,6 +721,11 @@ Décision
 22.10.2014
 22.10.2014
 05.11.2014
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 152.221.141
 Entrée en
@@ -738,6 +743,11 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Elément
 
@@ -758,6 +768,11 @@ Art. 7 al. 1, d
 Art. 8 al. 1, g
 Art. 12 al. 1, l
 Art. 8 al. 1, k
+Art. 2 al. 1
+Art. 2 al. 1, c
+Art. 10
+Art. 10 al. 1
+Annexe 1
 
 modifié
 introduit
@@ -772,6 +787,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+titre modifié
+modifié
+Contenu modifié
 
 08-122
 08-122
@@ -786,6 +806,11 @@ modifié
 14-97
 14-97
 14-109
+16-042
+16-042
+16-042
+16-042
+16-042
 
 152.221.141
 
@@ -799,6 +824,8 @@ Décision
 Texte législatif
 Art. 1 al. 2
 Art. 2 al. 1
+Art. 2 al. 1
+Art. 2 al. 1, c
 Art. 2 al. 1, d
 Art. 2 al. 1, e
 Art. 2 al. 3, a
@@ -825,6 +852,8 @@ Art. 8 al. 1, l
 Art. 9 al. 1, c
 Art. 9 al. 1, d
 Art. 9 al. 1, e
+Art. 10
+Art. 10 al. 1
 Art. 10 al. 1, d
 Art. 11
 Art. 11 al. 1
@@ -833,14 +862,12 @@ Art. 11 al. 1, d
 Art. 11 al. 1, e
 Art. 11 al. 1, f
 Art. 11 al. 1, g
-Art. 11 al. 1, h
-Art. 12
-Art. 12 al. 1
-Art. 12 al. 1, b
 
 18.10.1995
 14.05.2008
 14.05.2008
+08.06.2016
+08.06.2016
 14.05.2008
 17.09.2003
 17.09.2003
@@ -867,6 +894,8 @@ Art. 12 al. 1, b
 09.02.2011
 14.05.2008
 20.10.2004
+08.06.2016
+08.06.2016
 01.12.1999
 14.05.2008
 20.12.2000
@@ -875,16 +904,14 @@ Art. 12 al. 1, b
 14.05.2008
 14.05.2008
 14.05.2008
-14.05.2008
-17.09.2003
-17.09.2003
-19.01.2000
 
 Entrée en
 vigueur
 01.01.1996
 01.08.2008
 01.08.2008
+01.08.2016
+01.08.2016
 01.08.2008
 01.01.2004
 01.01.2004
@@ -911,6 +938,8 @@ vigueur
 01.05.2011
 01.08.2008
 01.01.2005
+01.08.2016
+01.08.2016
 01.04.2000
 01.08.2008
 01.01.2001
@@ -919,10 +948,6 @@ vigueur
 01.08.2008
 01.08.2008
 01.08.2008
-01.08.2008
-01.01.2004
-01.01.2004
-01.01.2001
 
 Modification
 
@@ -938,6 +963,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 abrogé
 modifié
@@ -957,6 +984,8 @@ introduit
 modifié
 abrogé
 abrogé
+titre modifié
+modifié
 modifié
 titre modifié
 modifié
@@ -964,15 +993,13 @@ modifié
 modifié
 abrogé
 abrogé
-modifié
-abrogé
-titre modifié
-modifié
 modifié
 
 95-88
 08-60
 08-60
+16-042
+16-042
 08-60
 03-88
 03-88
@@ -999,6 +1026,8 @@ modifié
 11-20
 08-60
 04-86
+16-042
+16-042
 00-8
 08-60
 01-9
@@ -1007,10 +1036,6 @@ modifié
 08-60
 08-60
 08-60
-08-60
-03-88
-03-88
-00-15
 
 13
 
@@ -1020,6 +1045,10 @@ Elément
 
 Décision
 
+Art. 11 al. 1, h
+Art. 12
+Art. 12 al. 1
+Art. 12 al. 1, b
 Art. 12 al. 1, c
 Art. 12 al. 1, d
 Art. 12 al. 1, e
@@ -1033,7 +1062,12 @@ Art. 13
 Art. 14 al. 1, b
 Art. 14 al. 1, d
 Annexe 1
+Annexe 1
 
+14.05.2008
+17.09.2003
+17.09.2003
+19.01.2000
 17.09.2003
 19.01.2000
 17.09.2003
@@ -1047,9 +1081,14 @@ Annexe 1
 25.04.2001
 19.01.2000
 17.09.2003
+08.06.2016
 
 Entrée en
 vigueur
+01.08.2008
+01.01.2004
+01.01.2004
+01.01.2001
 01.01.2004
 01.01.2001
 01.01.2004
@@ -1063,11 +1102,16 @@ vigueur
 01.05.2001
 01.01.2001
 01.01.2004
+01.08.2016
 
 Modification
 
 Référence ROB
 
+abrogé
+titre modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1081,7 +1125,12 @@ abrogé
 modifié
 modifié
 Contenu modifié
+Contenu modifié
 
+08-60
+03-88
+03-88
+00-15
 03-88
 00-15
 03-88
@@ -1095,9 +1144,13 @@ Contenu modifié
 01-32
 00-15
 03-88
+16-042
 
 1
 Annexe 1 à l’article 2
-(état au 01.01.2004)
+(état au 01.08.2016)
+
+Direction de la police
+et des affaires militaires
 
 152.221.141-A1
