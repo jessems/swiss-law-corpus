@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.151.2"
 title: "Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/75234/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/75236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14959"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Erhebung von
 Schulgeldern und Einschreibegebühren
 an den Kantonsschulen
-Vom 20. Juni 1994 (Stand 1. August 2012)
+Vom 20. Juni 1994 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 13 des Gesetzes über die Kantonsschule Solothurn vom
@@ -30,7 +30,7 @@ Schulgelder werden ausschliesslich von ausserkantonalen Schülern und
 Schülerinnen erhoben.
 2
 Die Schulgelder richten sich nach dem jeweiligen Regionalen Schulabkommen zwischen den Kantonen Bern, Luzern, Freiburg, Solothurn, BaselStadt, Basel-Landschaft und Aargau über die gegenseitige Aufnahme von
-Schülern und Lehrlingen aus den Partnerkantonen2).
+Schülern und Lehrlingen aus den Partnerkantonen 2).
 3
 Schüler und Schülerinnen, deren Wohnsitzkanton das Schulgeld nicht
 übernimmt, haben zusammen mit der Anmeldung für eine Abteilung der
@@ -43,11 +43,11 @@ Es werden folgende Einschreibegebühren erhoben:
 a)*
 Allgemeine jährliche Einschreibegebühr: 30 Franken;
 b)* Einschreibegebühr für den Besuch des Instrumentalunterrichts pro
-Semester:
-1.
-250 Franken für Klavier und Orgel;
-2.
-230 Franken für alle anderen Instrumente.
+Semester: 275 Franken für alle Instrumente.
+1.*
+…
+2.*
+…
 § 4
 Befreiung von der Einschreibegebühr*
 1
@@ -149,12 +149,25 @@ Element
 
 28.02.2012
 28.02.2012
+15.09.2015
+15.09.2015
 
 01.08.2012
 01.08.2012
+01.08.2016
+01.08.2016
+
+15.09.2015
+
+01.08.2016
 
 § 4 Abs. 1
 § 4 Abs. 2
+§ 3 Abs. 1, b)
+§ 3 Abs. 1, b),
+1.
+§ 3 Abs. 1, b),
+2.
 
 Änderung
 totalrevidiert
@@ -166,13 +179,22 @@ Sachüberschrift
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 2012, 12
 GS 2012, 12
 GS 2012, 12
+
+aufgehoben
+
+GS 2015, 46
+
 GS 2012, 12
 GS 2012, 12
+GS 2015, 46
+GS 2015, 46
 
 3
 
@@ -182,19 +204,53 @@ Element
 § 1 Abs. 1
 § 3 Abs. 1, a)
 § 3 Abs. 1, b)
+§ 3 Abs. 1, b)
+§ 3 Abs. 1, b),
+1.
+§ 3 Abs. 1, b),
+2.
 §4
 
 Beschluss
 28.02.2012
 28.02.2012
 31.10.2005
-28.02.2012
+15.09.2015
+15.09.2015
 
 Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2006
+01.08.2016
+01.08.2016
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2012, 12
+GS 2012, 12
+GS 2015, 46
+GS 2015, 46
+
+15.09.2015
+
+01.08.2016
+
+aufgehoben
+
+GS 2015, 46
+
+28.02.2012
+
 01.08.2012
+
+GS 2012, 12
 
 § 4 Abs. 1
 § 4 Abs. 2
@@ -211,12 +267,6 @@ Inkrafttreten
 01.08.2002
 01.08.2002
 
-4
-
-Änderung
-geändert
-geändert
-geändert
 Sachüberschrift
 geändert
 geändert
@@ -224,10 +274,8 @@ eingefügt
 totalrevidiert
 totalrevidiert
 
-GS Fundstelle
-GS 2012, 12
-GS 2012, 12
-GS 2012, 12
+4
+
 GS 2012, 12
 GS 2012, 12
 -
