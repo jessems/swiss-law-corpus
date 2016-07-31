@@ -1,213 +1,108 @@
 ---
 jurisdiction: "JU"
 number: "173.461.551"
-title: "Ordonnance concernant les indemnités pour dépenses spéciales accordées aux membres de la police cantonale et aux geôliers"
+title: "Ordonnance concernant le remboursement des dépenses spéciales des employés de la police cantonale"
 lang: "fr"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/49539/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/49540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9352"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-173.461.551
+Ordonnance concernant le remboursement des dépenses spéciales des employés de la police cantonale[^1]
 
-Ordonnance
-concernant les indemnités pour dépenses spéciales
-accordées aux membres de la police cantonale et aux
-geôliers
 du 18 décembre 1979
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 5, lettre d, et 32 de la loi du 26 octobre 1978 sur la police
-cantonale1),
-vu les articles 35, 37, alinéa 2, et 38, alinéa 3, de l’ordonnance
-d’exécution de la loi sur la police cantonale du 6 décembre 1978,
-vu l’article 13 du décret du 6 décembre 1978 concernant le traitement
-des magistrats et fonctionnaires de la République et Canton du Jura2),
+
+vu les articles 5, lettre d, et 32 de la loi du 26 octobre 1978 sur la police cantonale[^2],
+
+vu les articles 35, 37, alinéa 2, et 38, alinéa 3, de l’ordonnance d’exécution de la loi sur la police cantonale du 6 décembre 1978,
+
+vu l’article 13 du décret du 6 décembre 1978 concernant le traitement des magistrats et fonctionnaires de la République et Canton du Jura[^3],
+
 arrête :
 
-CHAPITRE PREMIER : Indemnités accordées aux membres de la
-police cantonale
-Article premier3) 1 Une indemnité annuelle pour inconvénients de
-service fixée à 2 110 francs est versée à chacun des membres de la
-police cantonale.
-2 Un supplément de 1 170 francs est accordé aux agents de la police de
+# CHAPITRE PREMIER : Indemnités accordées aux membres de la police cantonale
 
-sûreté.
-Les indemnités qui précèdent sont adaptées à l’indice OFIAMT de
-100 points de décembre 1982.
-3
+###### Article premier[^4][^5]
 
-4 Elles seront adaptées à l’évolution du coût de la vie selon les modalités
+La présente ordonnance règle le remboursement des dépenses spéciales des employés de la police cantonale. Elle fixe également l'indemnité accordée aux personnes intervenant dans le cadre d'une fouille, à la demande de la police cantonale ou des établissements de détention.
 
-appliquées aux traitements des magistrats, fonctionnaires, employés et
-enseignants de la République et Canton du Jura.
-Art. 220) Une indemnité est versée aux membres de la police cantonale
-bénéficiant d'un téléphone portable connecté au service d'aide à
-l'engagement de la police cantonale.
+###### Art. 2[^6]
 
-1
+###### Art. 3[^7]
 
-173.461.551
-Art. 317)
-Art. 46)19) 1 L’indemnité de logement est versée sous la forme d'un
-supplément au traitement de base fixé de la manière suivante :
-a) 276.95 francs par mois pour une personne mariée ou qui est tenue de
-contribuer à l'entretien d'un enfant;
-b) 110.75 francs par mois pour une personne célibataire.
-2 Est déterminante la situation familiale de l'intéressé le 1 er du mois au
+###### Art. 4[^6]
 
-cours duquel l'indemnité est versée.
-Les montants qui précèdent sont adaptés à l’indice des prix à la
-consommation de 100 points de décembre 1982.
-3
+###### Art. 5[^8][^5]
 
-4 Ils seront adaptés à l’évolution du coût de la vie selon les modalités
+Pour les frais de pension des chiens de police, un montant de 3 000 francs est versé annuellement.
 
-appliquées aux traitements des employés de l'Etat.
-5 Pour les logements de service, un loyer à déterminer de cas en cas
+###### Art. 6[^6]
 
-sera perçu.
-Art. 57) 1 Pour les frais de pension des chiens de police, un montant de
-1 000 francs est versé annuellement.
-2 Ce montant correspond à l’indice OFIAMT de 109,5 points du 1 er juillet
+###### Art. 7[^7]
 
-1987. II est indexé selon les principes fixés à l’article premier, alinéas 3
-et 4.
-Art. 68) 1 Pour les frais de déménagement, un montant maximum de
-800 francs, selon facture, est accordé.
-2 Une subvention allant jusqu’à 500 francs est également octroyée au vu
+###### Art. 8 et 9[^6]
 
-des inconvénients résultant d’un déménagement imposé.
-Art. 717)
-Art. 8 Les membres de la police ont droit à cinq jours de repos
-supplémentaires par année, jours à prendre entre le 1 er novembre et le
-30 avril.18)
-Art. 9
+###### Art. 10[^9]
 
-Les indemnités prévues aux articles 1er et 4 sont versées
+<sup>1</sup> Sous réserve de l’alinéa 2 ci-après, les dispositions de l’ordonnance concernant le remboursement des dépenses des magistrats, fonctionnaires et employés de la République et Canton du Jura[^10] sont applicables.
 
-2
+<sup>2</sup> Lorsqu’un agent est en service commandé d’au moins quatre heures, entre 20 heures et 6 heures, il a droit à une indemnité de subsistance de nuit de 15 francs.[^11]
 
-173.461.551
-mensuellement, celles de l’article 2 semestriellement.
-Art. 104) 1 Sous réserve de l’alinéa 2 ci-après, les dispositions de
-l’ordonnance concernant le remboursement des dépenses des
-magistrats, fonctionnaires et employés de la République et Canton du
-Jura11) sont applicables.
-2 Lorsqu’un agent est en service commandé d’au moins quatre heures,
+# CHAPITRE II : Indemnité forfaitaire pour fouille[^5]
 
-entre 20 heures et 6 heures, il a droit à une indemnité de subsistance de
-nuit de 15 francs.8)
-CHAPITRE II : Indemnités supplémentaires accordées aux geôliers,
-à leurs remplaçants et aux agents escortant les
-détenus
-SECTION 1 : Indemnités supplémentaires aux geôliers et à leurs
-remplaçants
-Art. 1112) 1 Les geôliers titulaires des prisons de Delémont, Porrentruy et
-des Franches-Montagnes ont droit, pour les repas servis aux détenus, à
-un montant équivalant à celui qu’ils versent à l’hôpital préparant lesdits
-repas.
-2
+## SECTION 1 : …[^6]
 
-Pour chaque fouille accomplie, une femme étrangère au corps de
-police a droit à une indemnité forfaitaire de 25 francs.
-Art. 1212) Un titulaire ou son remplaçant a droit à une indemnité
-journalière de 20 francs lorsqu’il assume seul le service à la prison et
-pour autant que celle-ci soit occupée.
-Art 12a13) 1 Les indemnités prévues aux articles 11 et 12 s’entendent à
-l’indice OFIAMT de 100 points du 1er janvier 1983.
-Elles seront adaptées à I’évolution des coûts de la vie selon les
-modalités appliquées aux traitements des magistrats, fonctionnaires,
-employés et enseignants de la République et Canton du Jura.
-2
+###### Art. 11[^12][^5]
 
-3
+La personne sollicitée par la police cantonale ou les établissements de détention reçoit une indemnité de 50 francs par fouille corporelle qu'elle accomplit, si elle n'est pas indemnisée, par comptabilisation de son temps de travail ou financièrement, par son employeur.
 
-173.461.551
+###### Art. 12 et 12a[^6]
 
-SECTION 2 : Indemnités d’escorte
-Art. 13 1 Les geôliers, leurs remplaçants ou les agents escortant les
-détenus en dehors du Canton ont droit à l’indemnité suivante :
- pour les trente premiers kilomètres parcourus par
-chemin de fer ou en voiture
- pour chaque kilomètre supplémentaire
- par kilomètre de route parcouru à pied
+## SECTION 2 : …[^6]
 
-40 centimes
-25 centimes
-1,10 francs
+###### Art. 13[^6]
 
-mais au minimum 9 francs et au maximum 53 francs.14)
-2 Pour le calcul de cette indemnité, seuls sont pris en considération les
+###### Art. 14[^13]
 
-kilomètres correspondant au voyage aller.
-Art. 1415)
-SECTION 3 : Notes de frais
-Art. 15 Les notes de frais concernant les indemnités prévues dans le
-présent chapitre sont examinées et transmises conformément aux
-articles 12 et 13 de l’ordonnance concernant le remboursement des
-dépenses des magistrats et fonctionnaires.16)
+## SECTION 3 : …[^6]
+
+###### Art. 15[^6]
+
 CHAPITRE Ill : Dispositions finales
-Art. 16 1 La présente ordonnance entre en vigueur immédiatement.
-2 Elle abroge l’arrêté du 5 juillet 1979.
+
+###### Art. 16
+
+<sup>1</sup> La présente ordonnance entre en vigueur immédiatement.
+
+<sup>2</sup> Elle abroge l’arrêté du 5 juillet 1979.
 
 Delémont, le 18 décembre 1979
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le chancelier : Joseph Boinay
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : François Lachat Le chancelier : Joseph Boinay
 
-4
-
-173.461.551
-
-1)
-
-RSJU 551.1
-RSJU 173.411
-3 Nouvelle teneur selon le ch. I de l’ordonnance du 19 mars 1985, en vigueur depuis le
-1er avril 1985
-4) Nouvelle teneur selon le ch. I de l’ordonnance du 28 février 1989, en vigueur depuis
-le 1er juin 1989
-5) Ordonnance abrogée. II y a lieu de se référer à l’ordonnance du 21 mai 1991
-concernant le remboursement des dépenses des magistrats, fonctionnaires et
-employés de la République et Canton du Jura (RSJU 173.461)
-6) Nouvelle teneur selon le ch. I de l’ordonnance du 3 octobre 1989, en vigueur depuis
-le 1er janvier 1990
-7) Nouvelle teneur selon le ch. I de l’ordonnance du 25 août 1987, en vigueur depuis le
-1er janvier 1988
-8) Nouvelle teneur selon le ch. I de l’ordonnance du 7 juillet 1992, en vigueur depuis le
-1er août 1992
-9) Nouvelle teneur selon le ch. I de l’ordonnance du 1 er décembre 1981, en vigueur
-depuis le 1er janvier 1980
-10) Introduit par le ch. I de l’ordonnance du 1 er décembre 1981, en vigueur depuis le
-1er janvier 1980
-11) RSJU 173.461
-12) Nouvelle teneur selon le ch. I de l’ordonnance du 6 juillet 1993, en vigueur depuis le
-1er juin 1993
-13) Introduit par le ch. I de l’ordonnance du 2 septembre 1986, en vigueur depuis le
-1er janvier 1987
-14) Nouvelle teneur selon le ch. I de l’ordonnance du 25 juin 1991, en vigueur depuis le
-1er juin 1991
-15) Abrogé par le ch. I de l’ordonnance du 2 septembre 1986, en vigueur depuis le 1 er
-janvier 1987
-16) Actuellement art. 11 et 12 de l’ordonnance du 21 mai 1991 concernant le
-remboursement des dépenses des magistrats, fonctionnaires et employés de la
-République et Canton du Jura (RSJU 173.461)
-17) Abrogé par le ch. I de l'ordonnance du 26 janvier 2010, en vigueur depuis le 1 er
-janvier 2010
-18) Nouvelle teneur selon le ch. I de l'ordonnance du 26 janvier 2010, en vigueur depuis
-le 1er janvier 2010
-19) Nouvelle teneur selon le ch. I de l'ordonnance du 30 novembre 2010, en vigueur
-depuis le 1er janvier 2011
-20) Nouvelle teneur selon le ch. I de l'ordonnance du 25 janvier 2011, en vigueur depuis
-le 1er février 2011
-2)
-
-5
-
-173.461.551
-
-6
+[^1]: Nouvelle teneur du titre selon l'article 22 de l'ordonnance du 1er décembre 2015 relative aux indemnités versées aux employés de l'Etat pour inconvénients particuliers, en vigueur depuis le 1er août 2016 (RSJU 173.462)
+[^2]: RSJU 551.1
+[^3]: RSJU 173.411 3 Nouvelle teneur selon le ch. I de l’ordonnance du 19 mars 1985, en vigueur depuis le 1er avril 1985
+[^4]:
+[^5]: Nouvelle teneur selon l'article 22 de l'ordonnance du 1er décembre 2015 relative aux indemnités versées aux employés de l'Etat pour inconvénients particuliers, en vigueur depuis le 1er août 2016 (RSJU 173.462)
+[^6]: Abrogé(e)(s) par l'article 22 de l'ordonnance du 1er décembre 2015 relative aux indemnités versées aux employés de l'Etat pour inconvénients particuliers, en vigueur depuis le 1er août 2016 (RSJU 173.462)
+[^7]: Abrogé par le ch. I de l'ordonnance du 26 janvier 2010, en vigueur depuis le 1er janvier 2010
+[^8]: Nouvelle teneur selon le ch. I de l’ordonnance du 25 août 1987, en vigueur depuis le 1er janvier 1988
+[^9]: Nouvelle teneur selon le ch. I de l’ordonnance du 28 février 1989, en vigueur depuis le 1er juin 1989
+[^10]: RSJU 173.461
+[^11]: Nouvelle teneur selon le ch. I de l’ordonnance du 7 juillet 1992, en vigueur depuis le 1er août 1992
+[^12]: Nouvelle teneur selon le ch. I de l’ordonnance du 6 juillet 1993, en vigueur depuis le 1er juin 1993
+[^13]: Abrogé par le ch. I de l’ordonnance du 2 septembre 1986, en vigueur depuis le 1er janvier 1987
+[^14]: Ordonnance abrogée. II y a lieu de se référer à l’ordonnance du 21 mai 1991 concernant le remboursement des dépenses des magistrats, fonctionnaires et employés de la République et Canton du Jura (RSJU 173.461)
+[^15]: Nouvelle teneur selon le ch. I de l’ordonnance du 3 octobre 1989, en vigueur depuis le 1er janvier 1990
+[^16]: Nouvelle teneur selon le ch. I de l’ordonnance du 1er décembre 1981, en vigueur depuis le 1er janvier 1980
+[^17]: Introduit par le ch. I de l’ordonnance du 1er décembre 1981, en vigueur depuis le 1er janvier 1980
+[^18]: Introduit par le ch. I de l’ordonnance du 2 septembre 1986, en vigueur depuis le 1er janvier 1987
+[^19]: Nouvelle teneur selon le ch. I de l’ordonnance du 25 juin 1991, en vigueur depuis le 1er juin 1991
+[^20]: Actuellement art. 11 et 12 de l’ordonnance du 21 mai 1991 concernant le remboursement des dépenses des magistrats, fonctionnaires et employés de la République et Canton du Jura (RSJU 173.461)
+[^21]: Nouvelle teneur selon le ch. I de l'ordonnance du 26 janvier 2010, en vigueur depuis le 1er janvier 2010
+[^22]: Nouvelle teneur selon le ch. I de l'ordonnance du 30 novembre 2010, en vigueur depuis le 1er janvier 2011
+[^23]: Nouvelle teneur selon le ch. I de l'ordonnance du 25 janvier 2011, en vigueur depuis le 1er février 2011
