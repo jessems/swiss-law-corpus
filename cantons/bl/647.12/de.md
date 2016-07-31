@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/7095/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/7097/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ format: "pdf"
 
 Verordnung
 für die Schulleitung und die Schulsekretariate *
-Vom 13. Mai 2003 (Stand 1. August 2013)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841), beschliesst:
+Vom 13. Mai 2003 (Stand 1. August 2016)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841),
+beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1*
@@ -32,7 +33,7 @@ Auftrag *
 1
 Die Schulleitungen haben folgenden Auftrag:
 a.
-sie sind für die pädagogischen, personellen, organisatorischen und
+Sie sind für die pädagogischen, personellen, organisatorischen und
 administrativen Belange ihrer Schulen zuständig;
 b.
 sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
@@ -47,7 +48,6 @@ zusammen.
 Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und den Mitarbeiterinnen und Mitarbeitern der Schulsekretariate in personellen, pädagogischen, organisatorischen und administrativen Fragen weisungsberechtigt. *
 3
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
-
 1) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
@@ -72,7 +72,7 @@ sichergestellt und die fachlichen Anforderungen erfüllt werden können. *
 Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
 (Rektor/Rektorin). Co-Vorsitzende sind möglich.
 3
-Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
+…*
 4
 Im Übrigen konstituiert sich die Schulleitung selbst.
 
@@ -82,10 +82,17 @@ Anstellungsverfahren
 1
 Offene Schulleitungsstellen sind öffentlich auszuschreiben.
 2
-Der Schulrat legt nach Rücksprache mit einer Vertretung des Lehrerinnenund Lehrerkonvents den Ablauf des Auswahlverfahrens fest.
+Der Schulrat legt unter Mitwirkung der Schulleitung sowie der Vertretung des
+Lehrerinnen- und Lehrerkonvents und der Vertretung der Schülerinnen und
+Schüler der Sekundarstufe II im Schulrat den Ablauf des Auswahlverfahrens
+fest. *
 3
-Der Lehrerinnen- und Lehrerkonvent hat das Recht, seine Empfehlungen vor
-dem Schulrat zu vertreten.
+Die Schulleitung sowie die Vertretung des Lehrerinnen- und Lehrerkonvents
+und die Vertretung der Schülerinnen und Schüler der Sekundarstufe II im
+Schulrat können Empfehlungen zu den Anforderungskriterien und zu den Bewerberinnen und Bewerbern abgeben. *
+4
+Alle Beteiligten am Auswahlverfahren und der abschliessenden Wahl des
+Schulleitungsmitglieds unterstehen der Schweigepflicht. *
 § 5
 Ausbildungsvoraussetzungen
 1
@@ -97,13 +104,6 @@ eine anerkannte Schulleitungsausbildung oder eine gleichwertige Führungsausbild
 2
 Die Ausbildung gemäss Absatz 1 Buchstabe b kann auch unmittelbar nach
 der Anstellung erworben werden.
-§ 6
-
-Anstellung von Schulleitungsmitgliedern mit pädagogischer
-Ausbildung
-1
-Die Schulleitungsmitglieder der Volksschule mit pädagogischer Ausbildung
-erhalten für ihre Unterrichts- und ihre Schulleitungstätigkeit je einen unbefristeten Anstellungsvertrag.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -113,8 +113,14 @@ GS 34.1027
 
 647.12
 
-2
+§ 6
 
+Anstellung von Schulleitungsmitgliedern mit pädagogischer
+Ausbildung
+1
+Die Schulleitungsmitglieder der Volksschule mit pädagogischer Ausbildung
+erhalten für ihre Unterrichts- und ihre Schulleitungstätigkeit je einen unbefristeten Anstellungsvertrag.
+2
 Die Schulleitungsmitglieder mit pädagogischer Ausbildung der Berufsfachschulen, Musikschulen und Gymnasien erhalten einen unbefristeten Arbeitsvertrag für ihr ganzes Pensum. Darin ist die Unterrichtsverpflichtung zu regeln.
 § 7
 Rückkehr in die Lehrtätigkeit
@@ -148,12 +154,8 @@ Lektionensockel und einer Leitungszeitzuteilung, welche aufgrund der Klassenzahl
 Die Leitungszeit wird auf der Basis der Pflichtstundenzahl der Lehrerinnen
 und Lehrer der entsprechenden Schulart berechnet. *
 2 bis
-Die Leitungszeit wird in reguläre Arbeitszeit im Sinne einer 42 Stunden Woche umgerechnet und führt zu einer Anstellung in Prozenten, analog den Anstellungen für das Verwaltungspersonal. *
-2 ter
-Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100% liegen. Ein Schulleitungsmitglied kann sich
-in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb
-des Schuljahres kompensiert werden. *
-
+Die Leitungszeit wird in reguläre Arbeitszeit im Sinne einer 42-StundenWoche umgerechnet und führt zu einer Anstellung in Prozenten, analog den
+Anstellungen für das Verwaltungspersonal. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -161,9 +163,14 @@ GS 34.1027
 647.12
 
 4
-3
 
+Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100% liegen. Ein Schulleitungsmitglied kann sich
+in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb
+des Schuljahres kompensiert werden. *
+3
 Die Leitungszeit wird alle 2 Schuljahre durch das Amt für Volksschulen überprüft und ist bei veränderten Verhältnissen aufgrund der Klassenzahl des Vorjahres auf den 1. August anzupassen.
+2 ter
+
 § 10 *
 Lektionensockel
 1
@@ -185,16 +192,16 @@ b.
 § 11 *
 Leitungszeitzuteilung
 1
-Für Kindergärten und Primarschulen beträgt die Leitungszeitzuteilung bis Juli
-2015 1 Lektion pro Klasse, ab August 2015 1.1 Lektionen pro Klasse und ab
-August 2019 1.25 Lektionen pro Klasse. *
+Für Kindergärten und Primarschulen beträgt die Leitungszeitzuteilung bis
+Juli 2015 1 Lektion pro Klasse, ab August 2015 1,1 Lektionen pro Klasse und
+ab August 2019 1,25 Lektionen pro Klasse. *
 1 bis
 Dem Schulrat ist es freigestellt, die Leitungszeitzuteilung bereits früher bis
-zum Maximum von 1.25 Lektionen pro Klasse anzuheben. Für besondere Aufgaben im Rahmen der Schulentwicklung oder für die Gemeinde kann der
+zum Maximum von 1,25 Lektionen pro Klasse anzuheben. Für besondere Aufgaben im Rahmen der Schulentwicklung oder für die Gemeinde kann der
 Schulrat befristete Mehrpensen oder Überstunden für die Schulleitung anordnen. *
 2
-Für Sekundarschulen (inkl. Werkjahr) beträgt die Leitungszeitzuteilung 1.25
-Lektionen pro Klasse. *
+Für Sekundarschulen (inkl. Werkjahr) beträgt die Leitungszeitzuteilung
+1,25 Lektionen pro Klasse. *
 3
 Bei der Integrativen Schulungsform (ISF) entspricht die Leitungszeitzuteilung
 der Anzahl indizierter Förderlektionen geteilt durch die Pflichtlektionen der jeweiligen Schulstufe multipliziert mit dem entsprechenden Leitungsansatz gemäss den Absätzen 1 und 2. *
@@ -204,16 +211,6 @@ Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf Erhöhung 
 
 …
 
-§ 13 *
-
-Lohneinreihung von Schulleitungsmitgliedern mit pädagogischer Ausbildung
-1
-Die Schulleitungsmitglieder mit pädagogischer Ausbildung werden für ihre
-Schulleitungstätigkeit in folgende Lohnklassen eingereiht:
-a.
-Kindergarten ohne Vorschul Heilpädagogik (VSH): Lohnklasse 12
-b.
-Kindergarten mit Vorschul Heilpädagogik (VSH): Lohnklasse 11
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -222,15 +219,28 @@ GS 34.1027
 
 647.12
 
-c.
+§ 13 *
 
+Lohneinreihung von Schulleitungsmitgliedern mit pädagogischer Ausbildung
+1
+Die Schulleitungsmitglieder mit pädagogischer Ausbildung werden für ihre
+Schulleitungstätigkeit in folgende Lohnklassen eingereiht:
+a.
+Kindergarten ohne Vorschul Heilpädagogik (VSH)
+Lohnklasse 12;
+b.
+Kindergarten mit Vorschul Heilpädagogik (VSH)
+Lohnklasse 11;
+c.
 Primarschule ohne Integrative Schulungsform (ISF) und Kleinklassen
-(KK): Lohnklasse 11
+(KK)
+Lohnklasse 11;
 d.
-Primarschule mit Integrativer Schulungsform (ISF) und Kleinklassen (KK):
-Lohnklasse 10
+Primarschule mit Integrativer Schulungsform (ISF) und Kleinklassen (KK)
+Lohnklasse 10;
 e.
-Sekundarschule (inkl. Werkjahr): Lohnklasse 9
+Sekundarschule (inkl. Werkjahr)
+Lohnklasse 9.
 2
 Die Einreihung in die höhere Lohnklasse gemäss Buchstaben b und d setzt
 voraus, dass an der Schule mindestens 10 Kinder im Umfang von mindestens
@@ -239,16 +249,16 @@ voraus, dass an der Schule mindestens 10 Kinder im Umfang von mindestens
 Wird die VSH, ISF oder der KK-Unterricht in einem Kreisschulverband geführt, wird die Kreisschulleitung für Spezielle Förderung in die entsprechend
 höhere Lohnklasse eingereiht.
 4
-Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 Prozent
-als Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in
-die Lohnklassen gemäss Absatz 1 eingereiht, sofern sie ihre Lehrtätigkeit an
-einer Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. *
+Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50% als
+Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die
+Lohnklassen gemäss Absatz 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
+Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. *
 4 bis
 Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen
 Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum. *
 5
-Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 Prozent
-als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die
+Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50% als
+Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die
 Lohnklassen gemäss Absatz 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
 3.2 Berufsfachschulen, Gymnasien
 § 14 *
@@ -262,10 +272,6 @@ Unterrichtsverpflichtung
 1
 Die Rektorinnen und Rektoren der Berufsfachschulen und Gymnasien haben
 bei einem Vollpensum eine Unterrichtsverpflichtung von durchschnittlich 4 Lektionen pro Woche. Sie können diese an ein anderes Schulleitungsmitglied delegieren.
-2
-Die übrigen Schulleitungsmitglieder mit pädagogischer Ausbildung der Berufsfachschulen und Gymnasien haben bei einem Vollpensum durchschnittlich eine
-Unterrichtsverpflichtung von 6 Lektionen pro Woche.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -274,23 +280,33 @@ GS 34.1027
 
 647.12
 
+Die übrigen Schulleitungsmitglieder mit pädagogischer Ausbildung der Berufsfachschulen und Gymnasien haben bei einem Vollpensum durchschnittlich eine
+Unterrichtsverpflichtung von 6 Lektionen pro Woche.
+2
+
 § 16 *
 Stellenplan
 1
 Den Schulen der Sekundarstufe II stehen für Schulleitungsaufgaben folgende
 Stellenprozente zur Verfügung:
 a.
-Berufsfachschulen Liestal, Münchenstein und Muttenz: je 240%
+Berufsfachschulen Liestal, Münchenstein und Muttenz
+je 240%;
 b.
-Berufsfachschule Muttenz für die Führung der Kantonalen Techniker / innenschule für Informatik (KTSI): 30%
+Berufsfachschule Muttenz für die Führung der Kantonalen Techniker / innenschule für Informatik (KTSI)
+30%;
 c.
-Gymnasien Muttenz, Münchenstein, Oberwil: je 295%
+Gymnasien Muttenz, Münchenstein, Oberwil
+je 295%;
 d.
-Gymnasium Liestal: 365%
+Gymnasium Liestal
+365%;
 e.
-Gymnasium Laufental-Thierstein: 225%
+Gymnasium Laufental-Thierstein
+225%;
 f.
-Amt für Berufsbildung und Berufsberatung für die besonderen Schulleitungsaufgaben: 100%
+Amt für Berufsbildung und Berufsberatung für die besonderen Schulleitungsaufgaben
+100%.
 2
 Dem Gymnasium, dessen Rektorin oder Rektor die Dienstelle Gymnasien
 leitet, stehen zusätzliche Personalressourcen im Umfang von maximal 70% zur
@@ -316,16 +332,6 @@ Lohneinreihung
 Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung
 werden je nach Ausbildung in die Lohnklasse 10 oder 11 eingereiht.
 
-4 Aufgaben
-§ 20
-Pflichtenheft
-1
-Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
-a.
-sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume
-zu;
-b.
-sie genehmigt die Stundenpläne;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -334,10 +340,19 @@ GS 34.1027
 
 647.12
 
+4 Aufgaben
+§ 20
+Pflichtenheft
+1
+Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
+a.
+Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume
+zu;
+b.
+sie genehmigt die Stundenpläne;
 c.
-d.
-
 sie besucht die Lehrerinnen und Lehrer im Unterricht;
+d.
 sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
 die Personalakten;
 e.
@@ -379,7 +394,6 @@ sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen der Schularten und Schulen ergänzt werden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -397,10 +411,9 @@ Unterrichtsbesuche durch:
 a.
 bei Stellenbewerberinnen und Stellenbewerbern nach Bedarf;
 b.
-bei Lehrerinnen und Lehrern in der Probezeit spätestens einen Monat vor
-Ablauf derselben;
+bei Lehrerinnen und Lehrern in der Probezeit spätestens 1 Monat vor Ablauf derselben;
 c.
-bei Lehrerinnen und Lehrern mit unbefristeten oder über ein Jahr befristeten Arbeitsverträgen in der Regel ein Mal jährlich;
+bei Lehrerinnen und Lehrern mit unbefristeten oder über 1 Jahr befristeten Arbeitsverträgen in der Regel 1-mal jährlich;
 d.
 auf Wunsch der Lehrerinnen und Lehrer.
 2
@@ -418,7 +431,7 @@ Die Unterrichtsbesuche von Fachpersonen erfolgen aufgrund vorbesprochener Beurte
 Die Eindrücke von den Unterrichtsbesuchen werden durch die Fachpersonen
 zuhanden der Schulleitung, der Lehrerinnen und Lehrer und deren Personalakten schriftlich festgehalten.
 4
-Die für die Schulart zuständige Dienststelle erlässt über den Unterrichtsbesuch von Fachpersonen Richtlinien und sorgt für deren Aus- und Weiterbildung.
+Die für die Schulart zuständige Dienststelle erlässt über den Unterrichtsbesuch von Fachpersonen Richtlinien und sorgt für deren Aus- und Weiterbil dung.
 § 23
 Unterrichtsbesuche durch Mitglieder des Schulrates
 1
@@ -443,7 +456,7 @@ Lehrerinnen und Lehrer *
 1
 Die Mitglieder der Schulleitung führen mit den Lehrerinnen und Lehrern folgende Mitarbeiterinnen- und Mitarbeitergespräche durch: *
 a.
-bei unbefristeten und bei auf mehr als 12 Monaten befristeten Arbeitsverträgen spätestens einen Monat vor Ablauf der allfälligen Probezeit;
+bei unbefristeten und bei auf mehr als 12 Monaten befristeten Arbeitsverträgen spätestens 1 Monat vor Ablauf der allfälligen Probezeit;
 b.
 nach Ablauf der Probezeit regelmässig oder auf Wunsch der Schulleitung
 oder der Mitarbeiterin oder des Mitarbeiters.
@@ -482,7 +495,6 @@ f.
 die individuelle Zielvereinbarung;
 g.
 die Arbeitsbedingungen an der Schule.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -490,10 +502,11 @@ GS 34.1027
 647.12
 
 10
-2
 
 Die Lehrerinnen und Lehrer haben das Recht, aus ihrer Sicht die Leistungen
 der Schulleitung zu beurteilen.
+2
+
 § 28
 Zweitgespräch *
 1
@@ -561,7 +574,7 @@ Empfehlungen: Die anrechenbare Arbeitszeit für das Sekretariat beträgt 1
 Stunde pro Klasse/Woche und Kalenderjahr. Zudem können für besondere
 Aufgaben ein befristetes Mehrpensum oder Überstunden angeordnet werden. *
 2
-Für Integrative Schulungsform (ISF) erhöht sich die massgebende Klassenzahl um
+Für Integrative Schulungsform (ISF) erhöht sich die massgebende Klassenzahl um:
 a.
 1 Klasse für 14-27 Lektionen;
 b.
@@ -582,7 +595,7 @@ Die Lohnzahlung erfolgt durch den Kanton.
 Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in die Lohnklasse und die Zuweisung der Erfahrungsstufe vor.
 § 32d * Ressourcen der Sekundarstufe I
 1
-Der Umfang der Arbeitszeit umfasst 1.0, ab Schuljahr 2015/2016 1.1 Stunden
+Der Umfang der Arbeitszeit umfasst 1,0, ab Schuljahr 2015/2016 1,1 Stunden
 pro Klasse/Woche und Kalenderjahr. *
 2
 Für Integrative Schulungsform (ISF) werden folgende Klassenzahlen zusätzlich berücksichtigt:
@@ -600,12 +613,12 @@ GS 34.1027
 
 647.12
 
-3
-
 Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf Erhöhung der Arbeitszeit.
 4
 Der Umfang der Arbeitszeit wird alle 2 Schuljahre vom Amt für Volksschulen
 auf den 1. August überprüft und ist bei veränderten Verhältnissen anzupassen.
+3
+
 § 32e * Befristete Umwandlung
 1
 Bei speziellem Bedarf kann an den Volksschulen auf Antrag der Schulleitung
@@ -1176,6 +1189,46 @@ aufgehoben
 
 GS 38.200
 
+23.08.2016
+
+01.08.2016
+
+§ 3 Abs. 3
+
+aufgehoben
+
+GS 2016.036
+
+23.08.2016
+
+01.08.2016
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2016.036
+
+23.08.2016
+
+01.08.2016
+
+§ 4 Abs. 3
+
+geändert
+
+GS 2016.036
+
+23.08.2016
+
+01.08.2016
+
+§ 4 Abs. 4
+
+eingefügt
+
+GS 2016.036
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -1254,6 +1307,46 @@ GS 37.21
 eingefügt
 
 GS 37.21
+
+§ 3 Abs. 3
+
+23.08.2016
+
+01.08.2016
+
+aufgehoben
+
+GS 2016.036
+
+§ 4 Abs. 2
+
+23.08.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.036
+
+§ 4 Abs. 3
+
+23.08.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.036
+
+§ 4 Abs. 4
+
+23.08.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.036
 
 § 7 Abs. 1
 
@@ -1535,6 +1628,23 @@ totalrevidiert
 
 GS 37.21
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+16
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 28
 
 25.06.2013
@@ -1574,23 +1684,6 @@ GS 38.200
 geändert
 
 GS 38.200
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-16
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 29
 
