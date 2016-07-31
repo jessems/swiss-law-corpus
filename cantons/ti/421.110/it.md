@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "421.110"
 title: "Regolamento della legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca"
 lang: "it"
-version: "2016-02-26"
-source: "https://www.lexfind.ch/tolv/124819/it"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/124829/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22395"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Art. 1
 Il Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipartimento) è
 competente per l’applicazione della legge sull’Università della Svizzera italiana, sulla Scuola
 universitaria professionale della Svizzera italiana e sugli Istituti di ricerca del 3 ottobre 1995 (di
-seguito Legge) e del presente regolamento.
+seguito legge) e del presente regolamento.
 Capitolo secondo
 Università della Svizzera italiana (USI) e Scuola universitaria professionale
 della Svizzera italiana (SUPSI)
@@ -57,9 +57,42 @@ membri e coordina le linee strategiche della politica universitaria cantonale, n
 competenze e dell’autonomia dei rispettivi organi decisionali.
 2La Divisione della cultura e degli studi universitari (di seguito DCSU) ne assume i compiti di
 segretariato.
-Capitolo terzo
-Protezione della denominazione
+1
 
+Capitolo terzo
+Affiliazione e associazione di enti terzi
+
+1
+
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+
+Procedura di affiliazione
+2
+1L’affiliazione di una facoltà, di un dipartimento o di un istituto a USI o SUPSI è valutata
+Art. 3a
+in prima istanza dal Consiglio dell’USI o dal Consiglio della SUPSI. In tale procedura il consiglio
+tiene conto dei requisiti di cui agli art. 13 e 16 della legge.
+2L’accordo di affiliazione per essere valido deve essere approvato preliminarmente dal Consiglio
+di Stato se non comporta oneri finanziari o dal Gran Consiglio se comporta oneri finanziari per il
+Cantone.
+3Facoltà, dipartimenti o istituti affiliati con l’approvazione del Gran Consiglio sono finanziati di
+regola attraverso i contratti di prestazioni della scuola affiliante, che devono essere in tal senso
+modificati. I contributi cantonali sono versati in modo integrale dall’ente affiliante all’ente affiliato
+secondo quanto specificato nell’accordo di affiliazione.
+Procedura di associazione
+3
+1L’associazione di un istituto pubblico o privato all’USI o alla SUPSI è valutata in prima
+Art. 3b
+istanza dal Consiglio dell’USI o dal Consiglio della SUPSI tenendo conto dei requisiti di cui all’art.
+16 della legge o di requisiti equivalenti.
+2La proposta di associazione viene comunicata dal Consiglio dell’USI o dal Consiglio della SUPSI
+al Consiglio di Stato, al quale spetta la ratifica definitiva.
+3L’ente associato e la scuola associante stipulano un accordo di associazione.
+4Eventuali contributi cantonali vengono versati direttamente all’ente associato attraverso un
+contratto di prestazioni specifico.
+Capitolo quarto
+4
+Protezione della denominazione
 Denominazioni tutelate
 Art. 4
 Le denominazioni tutelate che necessitano di autorizzazione, inclusi i casi di
@@ -71,7 +104,7 @@ c) ateneo;
 d) politecnico (sostantivo e aggettivo);
 e) alta scuola (o altre accezioni corrispondenti ai termini «Hochschule» oppure «haute école»);
 f) facoltà;
-1
+5
 g) …
 Effetti dell’autorizzazione
 1È vietato usare le denominazioni tutelate senza autorizzazione da parte delle scuole e
@@ -93,8 +126,20 @@ l’esame preliminare.
 2L’autorizzazione provvisoria è valida al massimo per due anni e può venire rinnovata per
 giustificati motivi. A tal fine il titolare informa il Consiglio di Stato sullo stato della procedura di
 accreditamento.
+2
+
+Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+4
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+5
+Lett. abrogata dal R 24.2.2016; in vigore dal 26.2.2016 - BU 2016, 95.
+3
+
 3L’autorizzazione provvisoria è revocata se la decisione di accreditamento è negativa.
-4L’autorizzazione provvisoria deve essere esplicitamente dichiarata come tale nella
+4L’autorizzazione provvisoria deve essere esplicitamente dichiarata come
+
+tale nella
 comunicazione a terzi secondo la formulazione indicata nella decisione del Consiglio di Stato.
 Autorizzazione definitiva
 1L’autorizzazione definitiva è concessa dal Consiglio di Stato quando l’autorità di
@@ -121,10 +166,6 @@ Obbligo di informare
 Art. 9
 I titolari di un’autorizzazione provvisoria o definitiva sono responsabili della
 comunicazione tempestiva di tutte le modifiche del loro status alla DCSU.
-1
-
-Lett. abrogata dal R 24.2.2016; in vigore dal 26.2.2016 - BU 2016, 95.
-
 Sospensione e revoca dell’autorizzazione
 Art. 10
 In caso di violazione delle prescrizioni dell’art. 5 nonché di mancate comunicazioni o di
@@ -150,11 +191,17 @@ b) verifica la conformità delle informazioni fornite agli studenti sul valore d
 sullo status di accreditamento;
 c) chiede alle scuole o agli istituti l’immediata rettifica delle informazioni non chiare, errate o
 ingannevoli fornite a terzi;
-d) segnala all’autorità penale i casi di cui all’art. 14 cpv. 10 della Legge.
-Capitolo quarto
+d) segnala all’autorità penale i casi di cui all’art. 14 cpv. 10 della legge.
+Capitolo quinto
+6
 Istituti di ricerca
+
+6
+
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+
 Modalità per i contributi
-1I contributi di cui all’art. 16 cpv. 3 della Legge possono essere erogati:
+1I contributi di cui all’art. 16 cpv. 3 della legge possono essere erogati:
 Art. 13
 a) come partecipazione al capitale di dotazione o per sostenere particolari fasi di sviluppo;
 b) per il tramite di un contratto di prestazioni, di regola per istituzioni consolidate con le quali è
@@ -169,23 +216,24 @@ di alto profilo accademico e può avvalersi di esperti esterni. La DCSU ne assum
 Sviluppo della ricerca e di poli scientifici
 di competenze
 Art. 14
-Per finanziare i contributi previsti all’art. 10 cpv. 1 lett. a) e c) il Cantone può avvalersi di
+Per finanziare i contributi previsti all’art. 13 cpv. 1 lett. a) e c) il Cantone può avvalersi di
 un credito quadro per lo sviluppo della ricerca scientifica.
 Valorizzazione dei risultati della ricerca
 Art. 15
 La valorizzazione dei risultati della ricerca deve essere prevista espressamente dallo
 statuto dell’Istituto che richiede i contributi cantonali.
-Capitolo quinto
+Capitolo sesto
+7
 Contenzioso
 Autorità di ricorso
 Art. 16
-Oltre a quanto previsto dagli art. 11a e 14 della Legge, contro tutte le decisioni
-emanate in ultima istanza dagli organi o dalle autorità dell’USI o della SUPSI nonché dal Consiglio
-di Stato in applicazione della legge e del regolamento, è dato ricorso al Tribunale cantonale
+Oltre a quanto previsto dagli art. 11a e 14 della legge, contro tutte le decisioni emanate
+in ultima istanza dagli organi o dalle autorità dell’USI o della SUPSI nonché dal Consiglio di Stato
+in applicazione della legge e del regolamento, è dato ricorso al Tribunale cantonale
 amministrativo.
-Capitolo sesto
+Capitolo settimo
+8
 Norme finali
-
 Abrogazione
 Art. 17
 Il regolamento della legge sull’Università della Svizzera italiana, sulla Scuola
@@ -194,11 +242,15 @@ abrogato.
 Entrata in vigore
 Art. 18
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-2
+9
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2014, 109.
 
-2
+7
 
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+9
 Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
+8
