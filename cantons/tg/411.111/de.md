@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/1094/show_as_json"
+version: "2016-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/1267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Volksschule
 
-vom 11.12.2007 (Stand 01.01.2015)
+vom 11.12.2007 (Stand 01.08.2016)
 
 # 1. Aufsicht und kantonale Leistungen
 
-## 1.1. Aufsicht
+## 1.1. … \*
 
 ###### § 1 Aufsicht
 
@@ -29,23 +29,22 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 <sup>4</sup> Die mit der Aufsicht betraute Stelle kann zur Behebung von Mängeln Weisungen erteilen.
 
-## 1.2. Unterstützung
+## 1.2. … \*
 
 ###### § 2 Dienstleistungen
 
-<sup>1</sup> Der Kanton bietet Unterstützung mit folgenden Dienstleistungen:
+<sup>1</sup> Der Kanton berät und unterstützt Lehrpersonen, Schulleitungen, Behörden und deren Mitglieder in berufsbezogenen Fragen und in schulischen Angelegenheiten, namentlich: \*
 
-- 1. Unterstützung und Beratung von Lehrpersonen und Schulleitungen in berufsbezogenen Fragen;
-- 2. Beratung von Behörden oder deren Mitglieder in schulischen Angelegenheiten;
-- 3. Beratung der Schulen in Entwicklungs- und Veränderungsprozessen;
-- 4. Beratung bei schulischen, erzieherischen oder persönlichen Schwierigkeiten von Schülern oder Schülerinnen;
-- 5. Vermittlung und Empfehlung pädagogisch-psychologischer, heilpädagogischer oder ärztlicher Massnahmen;
-- 6. Beratung bei der Umsetzung integrativer Massnahmen;
-- 7. Evaluation zur systematischen, ganzheitlichen Rückmeldung von Stärken und Schwächen;
-- 8. Beratung in finanziellen Fragen;
-- 9. Förderung präventiver Massnahmen;
-- 10. Vermittlung in schulischen Konflikten;
-- 11. Unterstützung in Krisensituationen.
+- 1.–2. \* …
+- 3. \* in Entwicklungs- und Veränderungsprozessen;
+- 4. \* bei schulischen, erzieherischen oder persönlichen Schwierigkeiten von Schülern oder Schülerinnen;
+- 5. \* mit Vermittlung und Empfehlung pädagogisch-psychologischer, heilpädagogischer oder ärztlicher Massnahmen;
+- 6. \* bei der Umsetzung integrativer Massnahmen;
+- 7. \* mit Evaluation zur systematischen, ganzheitlichen Rückmeldung von Stärken und Schwächen von Schulen;
+- 8. \* in finanziellen Fragen;
+- 9. \* mit Förderung präventiver Massnahmen;
+- 10. \* mit Vermittlung in schulischen Konflikten;
+- 11. \* in Krisensituationen.
 
 <sup>2</sup> Für angeforderte Dienstleistungen, die in zeitlicher oder sachlicher Hinsicht ein Grundangebot überschreiten, sind Kostenbeiträge zu erheben. Das Departement legt einen Tarif fest.
 
@@ -71,7 +70,7 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 <sup>3</sup> Zu Beratungs- und zu Dokumentationszwecken können personenbezogene Daten erhoben werden, soweit es sich nicht um besonders schützenswerte Daten im Sinne der Datenschutzgesetzgebung handelt und der Schutz vor Missbrauch gewährleistet ist.
 
-## 1.3. Beiträge
+## 1.3. … \*
 
 ###### § 5 \* …
 
@@ -97,8 +96,8 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 <sup>1</sup> Die für die Personalführung zuständige Person
 
-- 1. führt jährliche Mitarbeitergespräche durch;
-- 2. führt hierzu Unterrichtsbesuche durch;
+- 1. \* führt jährliche Mitarbeitergespräche;
+- 2. \* besucht den Unterricht;
 - 3. führt mindestens alle zwei Jahre eine Mitarbeiterbeurteilung mit Zielvereinbarung durch, für Teilzeitangestellte mit einem Anstellungsgrad von unter 50 % mindestens alle drei Jahre.
 
 <sup>2</sup> Wird die Führung durch ein Behördenmitglied wahrgenommen, muss sich dieses entsprechend der Aufgabe in Pädagogik, Personal- und Betriebsführung ausbilden und wie eine eingesetzte Schulleitung regelmässig weiterbilden. Das Amt kann einen Ausbildungsnachweis verlangen.
@@ -111,7 +110,7 @@ vom 11.12.2007 (Stand 01.01.2015)
 - 2. evaluieren ihre Organisation, die Führung sowie den Unterricht regelmässig intern, lassen sie kantonal evaluieren und
 - 3. sorgen für die Umsetzung der Planung, Konzepte und Regelungen.
 
-<sup>2</sup> Das Departement kann Qualitätsvorgaben zu Schulorganisation, Unterricht, Qualitätsentwicklung und Personal- sowie pädagogischer Führung im Rahmen einer Richtlinie festlegen.
+<sup>2</sup> Das Departement kann Vorgaben zur Qualität von Schulorganisation, Unterricht, Entwicklung und personeller sowie pädagogischer Führung festlegen. \*
 
 ###### § 10 Rekurse in der Schulgemeinde
 
@@ -129,7 +128,7 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 <sup>1</sup> Die Schulgemeinden legen die pädagogischen Grundsätze fest.
 
-<sup>2</sup> Der Unterricht wird von der für die Personalführung zuständigen Person regelmässig besucht und beurteilt. Es besteht ein Konzept für die Besuche und die Beurteilung mittels anerkannter Methoden.
+<sup>2</sup> Der Unterricht wird von der für die Personalführung zuständigen Person regelmässig besucht und beurteilt. Es besteht ein Konzept für die Besuche und die Beurteilung. \*
 
 <sup>3</sup> Das Departement kann die Durchführung von standardisierten Beurteilungstests obligatorisch erklären.
 
@@ -137,7 +136,7 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 <sup>1</sup> Die Schulen stehen für Unterrichtsbesuche der Erziehungsberechtigten bereit. Weitere Personen können den Unterricht in Absprache mit der Lehrperson besuchen.
 
-<sup>2</sup> Die Schulen können Besuchstage durchführen, die auch an Samstagen stattfinden können.
+<sup>2</sup> … \*
 
 ###### § 14 Klassengrösse
 
@@ -165,20 +164,13 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 <sup>3</sup> Zur Vermeidung von Lücken bei absehbaren Ausfällen kann der Stundenplan entsprechend angepasst werden. Die Erziehungsberechtigten sind spätestens einen Monat im Voraus zu informieren.
 
-<sup>4</sup> Entstehen Lücken aufgrund von Kursen zur Schulentwicklung, kann der Unterricht pro Semester höchstens einen Tag ausfallen. Die Erziehungsberechtigten sind spätestens einen Monat im Voraus zu informieren.
+<sup>4</sup> … \*
 
 ###### § 17 Schuljahr und Ferien
 
 <sup>1</sup> Das Schuljahr beginnt am 1. August und endet am 31. Juli.
 
-<sup>2</sup> Die Ferien umfassen 12 Wochen und verteilen sich wie folgt auf das Schuljahr:
-
-- 1. im Frühling:
-- 2. im Sommer:
-- 3. im Herbst:
-- 4. im Winter:
-
-<sup>3</sup> Die Schulgemeinde kann die 12. Woche an Pfingsten oder im Herbst einräumen.
+<sup>2–3</sup> … \*
 
 <sup>4</sup> Das Departement legt die Ferientermine fest und erlässt ergänzende Regelungen.
 
@@ -187,6 +179,12 @@ vom 11.12.2007 (Stand 01.01.2015)
 <sup>1</sup> Gesuche um vorzeitige Entlassung aus der Schulpflicht sind begründet und dokumentiert dem Departement einzureichen.
 
 <sup>2</sup> Hat ein Kind die zur Erfüllung der Schulpflicht erforderlichen Schuljahre bereits absolviert, kann die Schulgemeinde aus wichtigem Grund die vorzeitige Beendigung der Schule anordnen oder bewilligen.
+
+###### § 18a \* Finanzielle Beiträge
+
+<sup>1</sup> Die Schulgemeinden können für obligatorische Lagerwochen von den Erziehungsberechtigten pauschal maximal 200 Franken erheben. Für Schneesportlager darf die Pauschale maximal 300 Franken pro Woche betragen.
+
+<sup>2</sup> Für Sprachkurse kann eine Kostenbeteiligung auferlegt werden, wenn zumutbare Möglichkeiten bestanden hätten, die deutsche Sprache zu erlernen. Die Schulgemeinden informieren die Erziehungsberechtigten frühzeitig über entsprechende Angebote.
 
 # 3. Schulleitung
 
@@ -252,11 +250,11 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 ###### § 24 Übertritt in die Sekundarschule
 
-<sup>1</sup> Die Klassenlehrperson stellt der aufnehmenden Schulgemeinde aufgrund der gezeigten Leistungen und weiterer Anhaltspunkte für die künftige Leistungsentwicklung Antrag auf Aufnahme eines Schülers oder einer Schülerin in einen Typ, ein Niveau oder einen Leistungszug. Der Antrag ist zu dokumentieren und mit den Erziehungsberechtigten zu besprechen.
+<sup>1</sup> Die Klassenlehrperson stellt der für die Sekundarschule verantwortlichen Schulgemeinde aufgrund der gezeigten Leistungen und weiterer Anhaltspunkte für die künftige Leistungsentwicklung Antrag auf Aufnahme eines Schülers oder einer Schülerin in einen Typ, ein Niveau oder einen Leistungszug. Der Antrag ist zu dokumentieren und mit den Erziehungsberechtigten zu besprechen. \*
 
 <sup>2</sup> Für die Zuteilung in einen Typ, ein Niveau oder einen Leistungszug mit Anforderungen, die im Vergleich zum Antrag oder zur vorgesehenen Zuteilung höher liegen, kann eine Prüfung abgelegt werden.
 
-<sup>3</sup> Die aufnehmende Gemeinde nimmt die Zuteilung vor.
+<sup>3</sup> Die für die Sekundarschule verantwortliche Gemeinde nimmt die Zuteilung vor. \*
 
 <sup>4</sup> Das Departement erlässt ergänzende Bestimmungen, insbesondere zur Zuteilung in Fächern mit Niveauführung, mit denen erst in der Sekundarschule begonnen wird.
 
@@ -268,7 +266,7 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 <sup>1</sup> Für Wechsel von Niveau, Typ und Leistungszug in der Sekundarschule gilt § 24 Absatz 1 sinngemäss.
 
-<sup>2</sup> Wechsel können auf den Beginn jedes Semesters vorgenommen werden. Im Einverständnis mit den Erziehungsberechtigten können sie auch zu anderen Zeitpunkten erfolgen.
+<sup>2</sup> Wechsel können auf den Beginn jedes Semesters oder auf weitere von der Schulgemeinde festgelegte Termine vorgenommen werden. Im Einverständnis mit den Erziehungsberechtigten sowie bei Sekundarschulen ohne äussere Typengliederung oder ohne Niveauführung können sie auch zu anderen Zeitpunkten erfolgen. \*
 
 <sup>3</sup> Das Departement erlässt ergänzende Bestimmungen zur Promotion und zu Wechseln.
 
@@ -289,7 +287,7 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 <sup>2</sup> Die Schulgemeinde erlässt ein Förderkonzept, welches folgende Bereiche regelt: \*
 
-- 1. \* Zielsetzung und Festlegung der sonderpädagogischen Massnahmen sowie der Massnahmen der Begabtenförderung;
+- 1. \* Zielsetzung und Festlegung der sonderpädagogischen Massnahmen von der frühen Kindheit bis Ende der Schulpflicht sowie der Massnahmen der Begabtenförderung;
 - 2. \* Umgang mit sonderschulbedürftigen Kindern;
 - 3. \* Verfahren und Zuständigkeiten betreffend Anordnung von Massnahmen;
 - 4. \* Zusammenarbeit aller beteiligten Personen;
@@ -336,15 +334,23 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 <sup>2</sup> Die Schulung in Sonderklassen kann mit teilweisem Unterricht in der Regelklasse verbunden werden.
 
-###### § 35 Timeout-Klassen
+###### § 35 \* …
 
-<sup>1</sup> Timeout-Klassen sind spezielle Sonderklassen, welche der vorübergehenden Beschulung sowie der Beobachtung und Persönlichkeitsförderung verhaltensauffälliger Schüler und Schülerinnen dienen.
+###### § 35a \* Lernzielanpassungen
 
-<sup>2</sup> Die Platzierung darf nur in begründeten Ausnahmefällen drei Monate übersteigen.
+<sup>1</sup> Erreicht ein Schüler oder eine Schülerin trotz differenziertem Unterricht und sonderpädagogischen Massnahmen Lernziele nicht, können Lernzielanpassungen bewilligt werden.
 
-<sup>3</sup> Es ist nach Möglichkeit der Lernstoff der Regelklasse zu vermitteln. Die Reintegration in die Regelklasse ist anzustreben.
+<sup>2</sup> Lernzielanpassungen sind regelmässig zu überprüfen, insbesondere bei Stufenübertritten.
 
-<sup>4</sup> Das Departement erlässt ein verbindliches Konzept.
+<sup>3</sup> Sie werden im Zeugnis vermerkt.
+
+###### § 35b \* Dispensationen
+
+<sup>1</sup> Ist ein Schüler oder eine Schülerin nicht in der Lage, individuelle minimale Lernziele zu erreichen, und ist er oder sie einer besonders hohen schulischen Belastung ausgesetzt, kann mit dem Einverständnis der Erziehungsberechtigten eine Dispensation von einem Fach erfolgen. Die Dispensation ist der Schulaufsicht vorgängig zur Kenntnis zu bringen.
+
+<sup>2</sup> Nicht besuchte Lektionen sind durch geeignete fördernde Massnahmen zu kompensieren.
+
+<sup>3</sup> § 35a Absätze 2 und 3 gelten sinngemäss.
 
 ###### § 36 Arbeitseinsätze
 
@@ -361,6 +367,8 @@ vom 11.12.2007 (Stand 01.01.2015)
 <sup>1</sup> Der Förderung besonders begabter Kinder ist durch eine individuelle Betreuung und durch die Einrichtung spezifischer Programme und Organisationsformen Rechnung zu tragen.
 
 <sup>2</sup> Die Förderung geschieht in der Regel integriert in den Regelklassenunterricht.
+
+<sup>3</sup> Die Schulgemeinde kann Abweichungen im Stundenplan und Absenzen bewilligen, die für die Teilnahme an spezifischen Förderprogrammen unabhängig der Fachrichtung erforderlich sind. Sie hat hierzu die Zustimmung der Schulaufsicht einzuholen, soweit in einem Semester durchschnittlich mehr als zwei Wochenlektionen betroffen sind. \*
 
 ###### § 38 Begabtenförderung in Sport und Musik
 
@@ -392,9 +400,11 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 ###### § 42 \* Vorverlegen und Hinausschieben von Ein- und Übertritt
 
-<sup>1</sup> Ein Vorverlegen des Eintritts in den Kindergarten oder des Übertritts in die Primarschule ist möglich, wenn zu erwarten ist, dass die erforderlichen Leistungen leicht erfüllt werden und die soziale sowie emotionale Entwicklung gesund erfolgen.
+<sup>1</sup> Ein Vorverlegen des Eintritts in den Kindergarten oder des Übertritts in die Primarschule erfolgt nach den Regelungen des Überspringens einer Klasse. \*
 
 <sup>2</sup> Ein Hinausschieben des Eintritts in den Kindergarten oder des Übertritts in die Primarschule ist möglich, wenn mit dem vorgesehenen Eintritt oder Übertritt die schulische oder persönliche Entwicklung gefährdet wäre.
+
+<sup>3</sup> Ein Ein- oder Übertritt kann in Ausnahmefällen rückgängig gemacht werden. \*
 
 # 6. Religionsunterricht
 
@@ -402,7 +412,7 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 <sup>1</sup> Der Religionsunterricht als konfessionelle Glaubenslehre wird von den Landeskirchen erteilt und in Zusammenarbeit mit den Schulträgern organisiert. Er kann unentgeltlich in Räumlichkeiten der Schulträger abgehalten werden.
 
-<sup>2</sup> Maximal zwei Lektionen pro Woche können in die ordentliche Unterrichtszeit integriert werden. Findet der Religionsunterricht während der Blockzeit statt, muss die Betreuung von Kindern, die den Religionsunterricht nicht besuchen, sichergestellt sein.
+<sup>2</sup> Maximal zwei Lektionen pro Woche können am Vormittag vor oder innerhalb der Blockzeit oder am Nachmittag in die ordentliche Unterrichtszeit integriert werden. Findet der Religionsunterricht während der Blockzeit statt, muss die Betreuung von Kindern, die den Religionsunterricht nicht besuchen, durch die Schule sichergestellt sein. \*
 
 <sup>3</sup> Die Kosten des Religionsunterrichts gehen zu Lasten der Landeskirchen.
 
@@ -457,20 +467,48 @@ ABl. 50/2007
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | ABl. 50/2007 |
+| Titel 1.1. | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
+| Titel 1.2. | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
+| § 2 Abs. 1 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 1. | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
+| § 2 Abs. 1, 2. | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
+| § 2 Abs. 1, 3. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 4. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 5. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 6. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 7. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 8. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 9. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 10. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 11. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
 | § 4a | 11.03.2008 | 15.03.2008 | eingefügt | 11/2008 |
+| Titel 1.3. | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
 | § 5 | 27.09.2011 | 01.01.2012 | aufgehoben | 39/2011 |
 | § 6 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
+| § 8 Abs. 1, 1. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 8 Abs. 1, 2. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 9 Abs. 2 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 12 Abs. 2 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 13 Abs. 2 | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
 | § 14 Abs. 1, 2a. | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
 | § 16 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
+| § 16 Abs. 4 | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
+| § 17 Abs. 2 | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
+| § 17 Abs. 3 | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
+| § 18a | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
 | § 19 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 19 Abs. 1 | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 20 | 15.12.2009 | 01.01.2010 | geändert | 51/2009 |
 | § 22 | 15.12.2009 | 01.01.2010 | geändert | 51/2009 |
 | § 23a | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
 | § 23b | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
+| § 24 Abs. 1 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 24 Abs. 3 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 26 Abs. 2 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
 | § 28 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 28 Abs. 2, 1. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 28 Abs. 2, 1. | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
+| § 28 Abs. 2, 1. | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
 | § 28 Abs. 2, 2. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 28 Abs. 2, 3. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 28 Abs. 2, 4. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
@@ -486,11 +524,18 @@ ABl. 50/2007
 | § 32 Abs. 1 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
 | § 32 Abs. 2 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
 | § 32 Abs. 3 | 28.09.2010 | 01.01.2011 | aufgehoben | 39/2010 |
+| § 35 | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
+| § 35a | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
+| § 35b | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
 | § 36 Abs. 4 | 28.09.2010 | 01.01.2011 | aufgehoben | 39/2010 |
 | § 37 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
+| § 37 Abs. 3 | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
 | § 41 | 27.09.2011 | 01.01.2012 | geändert | 39/2011 |
 | § 42 | 27.09.2011 | 01.01.2012 | geändert | 39/2011 |
+| § 42 Abs. 1 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 42 Abs. 3 | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
 | § 43 | 15.09.2009 | 01.01.2010 | geändert | 38/2009 |
+| § 43 Abs. 2 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
 | § 47 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
 | § 47 Abs. 1 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
 | § 47 Abs. 1, 1. | 28.05.2013 | 01.01.2014 | aufgehoben | 22/2013 |
