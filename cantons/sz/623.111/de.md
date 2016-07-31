@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "623.111"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/82798/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/82800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16775"
 format: "pdf-layout"
 ---
@@ -65,11 +65,11 @@ Der Regierungsrat erlässt auf Antrag des Erziehungsrats ein Rahmenkonzept zur Q
 
 # III. Schulgelder, Gebühren
 
-###### § 8 Schulgeld und Kursgebühren
+###### § 8[^3] Schulgeld und Kursgebühren
 
 <sup>1</sup> Das Schulgeld für den Regelunterricht an den kantonalen Mittelschulen beträgt für
 
-- a) Schülerinnen und Schüler mit Wohnsitz im Kanton Schwyz Fr. 500.-- pro Schuljahr
+- a) Schülerinnen und Schüler mit Wohnsitz im Kanton Schwyz Fr. 700.-- pro Schuljahr,
 - b) Schülerinnen und Schüler mit ausserkantonalem Wohnsitz Fr. 3 500.-- pro Schuljahr.
 
 <sup>2</sup> Für Schülerinnen und Schüler aus Kantonen, mit denen der Kanton Schwyz ein Schulgeldabkommen abgeschlossen hat, wird das gleiche Schulgeld erhoben wie für Schwyzer Schülerinnen und Schüler.
@@ -81,7 +81,7 @@ Der Regierungsrat erlässt auf Antrag des Erziehungsrats ein Rahmenkonzept zur Q
 | b) Freifächer (eine bis drei Lektionen) | Fr. 50.-- bis Fr. 200.--, |
 | c) Spezialunterrichtsangebote | je nach Aufwand. |
 
-###### § 9[^3] Prüfungsgebühren
+###### § 9[^4] Prüfungsgebühren
 
 <sup>1</sup> Die Gebühren für die Abschlussprüfungen an allen Mittelschulen werden wie folgt festgelegt:
 
@@ -102,16 +102,17 @@ Die kantonalen Mittelschulen haben die Kursgebühren für fakultative Unterricht
 
 ###### § 11 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Beschlusses wird der Regierungsratsbeschluss über den Vollzug der Gesetzgebung über die Mittelschulen (Mittelschulstatut) vom 1. Oktober 1973[^4] aufgehoben.
+Mit dem Inkrafttreten dieses Beschlusses wird der Regierungsratsbeschluss über den Vollzug der Gesetzgebung über die Mittelschulen (Mittelschulstatut) vom 1. Oktober 1973[^5] aufgehoben.
 
 ###### § 12 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt rückwirkend auf den 1. August 2009 in Kraft.[^5]
+<sup>1</sup> Dieser Beschluss tritt rückwirkend auf den 1. August 2009 in Kraft.[^6]
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-73 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 9. Dezember 2015 (FHV, GS 24-60h).
+[^1]: GS 22-73 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 9. Dezember 2015 (FHV, GS 24-60h) und vom 18. Mai 2016 (GS 24-68).
 [^2]: SRSZ 623.110.
-[^3]: Abs. 2 in der Fassung vom 9. Dezember 2015.
-[^4]: GS 16-339.
-[^5]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
+[^3]: Abs. 1 Bst. a in der Fassung vom 18. Mai 2016.
+[^4]: Abs. 2 in der Fassung vom 9. Dezember 2015.
+[^5]: GS 16-339.
+[^6]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) und vom 18. Mai 2016 am 1. August 2016 (Abl 2016 1202) in Kraft getreten.
