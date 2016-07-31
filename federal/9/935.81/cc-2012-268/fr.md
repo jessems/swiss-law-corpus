@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Loi fédérale du 18 mars 2011 sur les professions relevant du domaine de la psychologie (Loi sur les professions de la psychologie, LPsy)"
 short: "LPsy"
 lang: "fr"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20130901-fr-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20160801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la psychologie*
 935.81
 
 (Loi sur les professions de la psychologie, LPsy)
-du 18 mars 2011 (Etat le 1er septembre 2013)
+du 18 mars 2011 (Etat le 1er août 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, et 97, al. 1, de la Constitution1,
@@ -73,6 +73,11 @@ g.
 les conditions d’utilisation des dénominations professionnelles protégées et
 des titres postgrades fédéraux.
 
+3 La formation postgrade en psychothérapie et l’exercice de la profession dans ce
+
+domaine sont régis, pour les titulaires d’un diplôme fédéral en médecine humaine,
+par la loi du 23 juin 2006 sur les professions médicales3.
+
 RO 2012 1929
 *
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
@@ -80,17 +85,14 @@ Les termes désignant des personnes s’appliquent également aux femmes et aux 
 RS 101
 2
 FF 2009 6235
+3
+RS 811.11
 
 1
 
 935.81
 
 Services
-
-3 La formation postgrade en psychothérapie et l’exercice de la profession dans ce
-
-domaine sont régis, pour les titulaires d’un diplôme fédéral en médecine humaine,
-par la loi du 23 juin 2006 sur les professions médicales3.
 
 Chapitre 2
 Diplômes des hautes écoles et dénomination professionnelle
@@ -136,17 +138,15 @@ Dénomination professionnelle de psychologue
 La personne qui a obtenu un diplôme en psychologie reconnu conformément à la
 présente loi peut faire usage de la dénomination de psychologue.
 
-3
 4
 5
 
 2
 
-RS 811.11
 RS 414.20
 RS 414.71
 
-Loi sur les professions de la psychologie
+L sur les professions de la psychologie
 
 935.81
 
@@ -304,7 +304,7 @@ postgrade fédéral correspondant.
 
 4
 
-Loi sur les professions de la psychologie
+L sur les professions de la psychologie
 
 935.81
 
@@ -442,7 +442,7 @@ La durée de validité de l’accréditation est de sept ans au plus.
 
 6
 
-Loi sur les professions de la psychologie
+L sur les professions de la psychologie
 
 Art. 18
 
@@ -478,9 +478,9 @@ Art. 20
 
 Informations
 
-1 L’instance d’accréditation peut à tout moment exiger des organisations responsa-
+1 L’instance d’accréditation peut à tout moment exiger des organisations respon-
 
-bles des filières de formation postgrade qu’elles lui fournissent les renseignements
+sables des filières de formation postgrade qu’elles lui fournissent les renseignements
 ou documents nécessaires; elle peut également effectuer des inspections chez elles.
 2 Si elle constate un comportement qui ne respecte pas les critères d’accréditation,
 
@@ -581,7 +581,7 @@ RS 0.142.112.681
 RS 0.632.31
 RS 935.01
 
-Loi sur les professions de la psychologie
+L sur les professions de la psychologie
 
 Art. 26
 
@@ -734,7 +734,7 @@ pénal, le délai de prescription plus long prévu par le droit pénal est appli
 
 10
 
-Loi sur les professions de la psychologie
+L sur les professions de la psychologie
 
 935.81
 
@@ -828,9 +828,111 @@ sement de ses tâches le requière.
 
 Section 3
 
-...
+Registre
 
-Art. 38 à 43
+Art. 38
+
+Compétence
+
+Le DFI tient un registre dans lequel figurent:
+a.
+
+les titulaires d’un titre postgrade fédéral ou d’un titre postgrade étranger
+reconnu;
+
+b.
+
+les titulaires d’une autorisation d’exercer la psychothérapie à titre d’activité
+économique privée;
+
+c.
+
+les personnes qui ont déclaré leur activité conformément à l’art. 23.
+
+Art. 39
+
+Buts
+
+1 Les buts du registre sont les suivants:
+
+a.
+
+information et protection des patients et des clients;
+
+b.
+
+assurance qualité;
+
+c.
+
+établissement de statistiques;
+
+d.
+
+information de services étrangers.
+
+2 Le registre vise par ailleurs à simplifier les procédures nécessaires à l’octroi des
+
+autorisations de pratiquer.
+Art. 40
+
+Contenu
+
+1 Le registre contient les données nécessaires à la poursuite des buts fixés. Les
+
+données sensibles au sens de l’art. 3, let. c, de la loi fédérale du 19 juin 1992 sur la
+protection des données10 en font partie.
+2 Le Conseil fédéral édicte des dispositions sur les données personnelles contenues
+
+dans le registre et sur les modalités de leur traitement.
+Art. 41
+
+Obligation d’annoncer
+
+1 Les autorités cantonales compétentes annoncent sans retard au DFI tout octroi ou
+
+refus d’une autorisation d’exercer la psychothérapie à titre d’activité économique
+privée ainsi que toute modification de l’autorisation, notamment toute restriction à
+l’exercice de la profession et toute mesure disciplinaire.
+2 Les organisations responsables d’une filière de formation postgrade annoncent tout
+
+octroi d’un titre postgrade fédéral.
+10
+
+12
+
+RS 235.1
+
+L sur les professions de la psychologie
+
+Art. 42
+
+935.81
+
+Communication de données
+
+1 Les données contenues dans le registre peuvent être consultées en ligne.
+2 Les données du registre sont publiques, à l’exception des données relatives aux
+
+mesures disciplinaires et aux restrictions levées ainsi qu’aux motifs du retrait ou du
+refus de l’autorisation visés à l’art. 26, qui ne peuvent être consultées que par les
+autorités chargées de l’octroi des autorisations de pratiquer.
+Art. 43
+
+Radiation et élimination d’inscriptions
+
+1 Les restrictions sont éliminées du registre cinq ans après leur levée.
+2 Les avertissements, blâmes et amendes sont éliminées du registre cinq ans après le
+
+prononcé de la mesure disciplinaire concernée.
+3 L’inscription dans le registre d’une interdiction temporaire de pratiquer est com-
+
+plétée, dix ans après la levée de la mesure disciplinaire en question, par la mention
+«radié».
+4 Toutes les inscriptions relatives à une personne sont éliminées du registre dès que
+
+celle-ci atteint l’âge de 80 ans ou qu’une autorité annonce son décès. Les données
+peuvent ensuite être utilisées à des fins statistiques sous une forme anonyme.
 
 Chapitre 7
 
@@ -843,7 +945,7 @@ Voies de droit
 1 Pour autant qu’elles ne soient pas des autorités cantonales, les organisations res-
 
 ponsables des filières de formation postgrade accréditées, se conformant à la loi
-fédérale du 20 décembre 1968 sur la procédure administrative10, prennent des décisions portant sur les points suivants:
+fédérale du 20 décembre 1968 sur la procédure administrative11, prennent des décisions portant sur les points suivants:
 a.
 
 la validation d’acquis et de périodes de formation postgrade;
@@ -872,8 +974,17 @@ dans des annonces de quelque nature que ce soit ou dans tout autre document dest
 à ses relations d’affaires usurpe un titre ou une dénomination comme suit:
 a.
 
+11
+
 se dit psychologue ou utilise une autre dénomination faisant croire à tort
 qu’elle a obtenu un diplôme reconnu en vertu de la présente loi (art. 2 et 3);
+RS 172.021
+
+13
+
+935.81
+
+Services
 
 b.
 
@@ -887,14 +998,6 @@ formation postgrade accréditée régie par la présente loi.
 
 2 La poursuite pénale incombe aux cantons.
 
-10
-
-12
-
-RS 172.021
-
-Loi sur les professions de la psychologie
-
 Chapitre 8
 
 Dispositions finales
@@ -902,8 +1005,6 @@ Dispositions finales
 Art. 46
 
 Surveillance
-
-935.81
 
 Le Conseil fédéral surveille l’exécution de la présente loi.
 Art. 47
@@ -916,15 +1017,15 @@ Art. 48
 Modification du droit en vigueur
 
 Les actes mentionnés ci-après sont modifiés comme suit:
-…11
+…12
 Art. 49
 
 Dispositions transitoires
 
-1 Le Conseil fédéral établit, après consultation de la commission, une liste des filiè-
+1 Le Conseil fédéral établit, après consultation de la commission, une liste des fi-
 
-res de formation postgrade en psychothérapie accréditées à titre provisoire pour une
-durée de cinq ans à compter de l’entrée en vigueur de la présente loi. Les titres
+lières de formation postgrade en psychothérapie accréditées à titre provisoire pour
+une durée de cinq ans à compter de l’entrée en vigueur de la présente loi. Les titres
 obtenus dans le cadre de ces filières ont valeur de titres fédéraux.
 2 Les titres postgrades obtenus avant l’entrée en vigueur de la présente loi au terme
 
@@ -942,27 +1043,38 @@ d’autorisation, en vertu du droit cantonal, pour exercer la psychothérapie à
 d’activité économique privée sous leur propre responsabilité professionelle devront
 être titulaires d’une autorisation valable au plus tard cinq ans après l’entrée en
 vigueur de la présente loi.
+
+12
+
+14
+
+Les mod. peuvent être consultées au RO 2012 1929.
+
+L sur les professions de la psychologie
+
 Art. 50
+
+935.81
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:12 1er avril 2013
+Date de l’entrée en vigueur:13 1er avril 2013
 Art. 36 et 37: 1er mai 2012.
-Art. 38 à 43 entrent en vigueur ultérieurement.
-
-11
-12
-
-Les mod. peuvent être consultées au RO 2012 1929.
-O du 15 mars 2013 (RO 2013 915)
+Art. 38 à 43:14 1er août 2016.
 
 13
+14
+
+O du 15 mars 2013 (RO 2013 915)
+O du 6 juil. 2016 (RO 2016 2601)
+
+15
 
 935.81
 
-14
+16
 
 Services

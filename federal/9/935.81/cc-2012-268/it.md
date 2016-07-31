@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Legge federale del 18 marzo 2011 sulle professioni psicologiche (LPPsi)"
 short: "LPPsi"
 lang: "it"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20130901-it-pdf-a.pdf"
+version: "2016-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20160801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle professioni psicologiche
 935.81
 
 (LPPsi)
-del 18 marzo 2011 (Stato 1° settembre 2013)
+del 18 marzo 2011 (Stato 1° agosto 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1 e 97 capoverso 1 della Costituzione federale1;
@@ -792,8 +792,111 @@ Servizi
 Commissione delle professioni psicologiche può trattare dati personali per
 quanto necessario all’adempimento dei suoi compiti.
 
-Sezione 3: …
-Art. 38 a 43
+Sezione 3: Registro
+Art. 38
+
+Competenza
+
+Il DFI tiene un registro:
+a.
+
+dei titolari di un titolo federale di perfezionamento o di un titolo estero di
+perfezionamento riconosciuto;
+
+b.
+
+dei titolari di un’autorizzazione di esercitare la psicoterapia nel settore privato;
+
+c.
+
+delle persone che si sono annunciate conformemente all’articolo 23.
+
+Art. 39
+
+Scopo
+
+1 Il registro ha lo scopo di:
+
+a.
+
+informare e tutelare i pazienti e i clienti;
+
+b.
+
+garantire la qualità;
+
+c.
+
+fornire dati statistici; e
+
+d.
+
+informare i servizi esteri.
+
+2 È inoltre inteso a semplificare le procedure necessarie per il rilascio dell’autoriz-
+
+zazione di esercitare la professione.
+Art. 40
+
+Contenuto
+
+1 Il registro contiene i dati necessari al conseguimento dello scopo. Vi rientrano
+
+anche dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c
+della legge federale del 19 giugno 199211 sulla protezione dei dati.
+2 Il Consiglio federale emana disposizioni dettagliate sui dati personali contenuti nel
+
+registro e sul loro trattamento.
+Art. 41
+
+Obbligo di notifica
+
+1 Le autorità cantonali competenti notificano senza indugio al DFI ogni rilascio,
+
+rifiuto o modifica di un’autorizzazione di esercitare la psicoterapia nel settore privato, segnatamente qualsiasi restrizione all’esercizio della professione, come pure
+qualsiasi misura disciplinare.
+2 Le
+
+organizzazioni responsabili di un ciclo di perfezionamento notificano ogni
+rilascio di titoli federali di perfezionamento.
+
+11
+
+12
+
+RS 235.1
+
+Professioni psicologiche. LF
+
+Art. 42
+
+935.81
+
+Comunicazione dei dati
+
+1 I dati contenuti nel registro sono consultabili in rete.
+2 Di massima i dati sono accessibili al pubblico; i dati relativi a misure disciplinari, a
+
+restrizioni soppresse, come pure ai motivi di revoca o rifiuto di un’autorizzazione di
+cui all’articolo 26 sono a disposizione esclusivamente delle autorità competenti per
+il rilascio dell’autorizzazione di esercitare la professione.
+Art. 43
+
+Cancellazione ed eliminazione di iscrizioni nel registro
+
+1 L’iscrizione di una restrizione è eliminata dal registro cinque anni dopo la sua
+
+soppressione.
+2 L’iscrizione di avvertimenti, ammonimenti e multe è eliminata dal registro cinque
+
+anni dopo la pronuncia della misura.
+3 Il divieto temporaneo di esercitare la professione è annullato nel registro con la
+
+menzione «cancellato» dieci anni dopo la sua soppressione.
+4 Tutte le iscrizioni relative a una persona sono eliminate dal registro non appena
+
+quest’ultima ha compiuto l’80° anno di età o un’autorità ne annuncia il decesso. I
+dati, anonimizzati, possono in seguito essere utilizzati a fini statistici.
 
 Capitolo 7: Tutela giurisdizionale e disposizioni penali
 Art. 44
@@ -803,7 +906,7 @@ Tutela giurisdizionale
 1 Se non sono autorità cantonali, le organizzazioni responsabili di cicli di perfezio-
 
 namento accreditati prendono decisioni ai sensi della legge federale del 20 dicembre
-196811 sulla procedura amministrativa su:
+196812 sulla procedura amministrativa su:
 a.
 
 la computabilità delle prestazioni di formazione e dei periodi di perfezionamento;
@@ -832,9 +935,18 @@ Abuso di titoli e di denominazioni professionali
 di ogni genere o in altri documenti destinati ai rapporti d’affari:
 a.
 
-si definisce psicologo o psicologa oppure utilizza una denominazione professionale che può essere confusa con quella di psicologo, senza essere titolare di un diploma in psicologia riconosciuto conformemente alla presente
-legge (art. 2 e 3);
+12
 
+si definisce psicologo o psicologa oppure utilizza una denominazione professionale che può essere confusa con quella di psicologo, senza essere titoRS 172.021
+
+13
+
+935.81
+
+Servizi
+
+lare di un diploma in psicologia riconosciuto conformemente alla presente
+legge (art. 2 e 3);
 b.
 
 pretende di possedere, senza averlo legittimamente acquisito, un titolo federale di perfezionamento o un titolo estero di perfezionamento riconosciuto
@@ -846,16 +958,6 @@ utilizza un titolo o una denominazione che induce a credere erroneamente
 che egli abbia portato a termine un perfezionamento accreditato conformemente alla presente legge.
 
 2 Il perseguimento penale spetta ai Cantoni.
-
-11
-
-12
-
-RS 172.021
-
-Professioni psicologiche. LF
-
-935.81
 
 Capitolo 8: Disposizioni finali
 Art. 46
@@ -872,7 +974,7 @@ Art. 48
 
 Modifica del diritto vigente
 
-…12
+…13
 Art. 49
 
 Disposizioni transitorie
@@ -896,27 +998,37 @@ cantonale non necessitavano di un’autorizzazione per esercitare la psicoterapi
 settore privato sotto la propria responsabilità professionale sono tenute a disporre di
 un’autorizzazione valida entro cinque anni dall’entrata in vigore della presente
 legge.
+13
+
+14
+
+Le mod. possono essere consultate alla RU 2012 1929.
+
+Professioni psicologiche. LF
+
 Art. 50
+
+935.81
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:13 1° aprile 2013
-art. 36 e 37 sono entrati in vigore il 1° maggio 2012
-art. 38 a 43 entreranno in vigore in un secondo tempo
+Data dell’entrata in vigore:14 1° aprile 2013
+art. 36 e 37: 1° maggio 2012
+art. 38 a 43:15 1° agosto 2016
 
-12
-13
+14
+15
 
-Le mod. possono essere consultate alla RU 2012 1929.
 O del 15 mar. 2013 (RU 2013 915).
+O del 6 lug. 2016 (RU 2016 2601).
 
-13
+15
 
 935.81
 
-14
+16
 
 Servizi
