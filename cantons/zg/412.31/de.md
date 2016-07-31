@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.31"
 title: "Gesetz über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.31/versions/1293/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.31/versions/1510/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20400"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über das Dienstverhältnis und die Besoldung der Lehrpersonen an den 
 
 (Lehrpersonalgesetz)
 
-Vom 21. Oktober 1976 (Stand 1. August 2013)
+Vom 21. Oktober 1976 (Stand 1. August 2016)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1],
+gestützt auf § 41 Bst. b der Kantonsverfassung[^1], \*
 
 beschliesst:
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 3 \*
 
-<sup>1</sup> Der Kanton gewährt den Gemeinden an ihre Aufwendungen für die Besoldungen der Schulleitungen sowie der Lehrpersonen der Vorschulstufe, der Primarstufe und der Sekundarstufe I eine einheitliche Normpauschale pro Schüler und Kalenderjahr, aufgeteilt in eine Pauschale für den Kindergarten und die Primarstufe sowie eine Pauschale für die Oberstufe. Der Regierungsrat legt diese Pauschalen erstmalig unter Berücksichtigung folgender Kriterien fest:
+<sup>1</sup> Der Kanton gewährt den Gemeinden an ihre Aufwendungen für die Besoldungen der Schulleitungen sowie der Lehrpersonen der Kindergartenstufe, der Primarstufe und der Sekundarstufe I eine einheitliche Normpauschale pro Schülerin und Schüler und pro Kalenderjahr, aufgeteilt in eine Pauschale für den Kindergarten und die Primarstufe sowie eine Pauschale für die Oberstufe. Der Regierungsrat legt diese Pauschalen erstmalig unter Berücksichtigung folgender Kriterien fest: \*
 
 - a) Schülerzahlen;
 - b) 50 % der gemeindlichen Aufwendungen für die subventionsberechtigten Besoldungen der auf diesen Stufen unterrichtenden Lehrpersonen sowie der Lehrpersonen mit einem entsprechenden Stufendiplom und einer Funktion im pädagogischen Bereich (z.B. Schulleitung);
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>4</sup> Der Regierungsrat kann aus folgenden Gründen die Pauschalen den veränderten Verhältnissen anpassen:
 
-- a) im Rahmen einer durch Gesetzesänderung beschlossenen generellen Reallohnerhöhung für einzelne oder alle Lehrerkategorien oder andere nicht kostenneutrale Änderung der Anstellungsbedingungen des Lehrpersonals;
+- a) \* im Rahmen einer durch Gesetzesänderung beschlossenen generellen Reallohnerhöhung für einzelne oder alle Kategorien von Lehrpersonen oder andere nicht kostenneutrale Änderung der Anstellungsbedingungen des Lehrpersonals;
 - b) vom Kanton für alle Gemeinden verordnete Strukturänderungen;
 - c) Neuerungen im Schulwesen, welche mit Mehrkosten verbunden und von den Gemeinden obligatorisch einzuführen sind.
 
@@ -70,7 +70,7 @@ beschliesst:
 
 ###### § 5<sup>ter</sup> \* …
 
-# 2. Besoldung der vollamtlichen Lehrer
+# 2. Besoldung der vollamtlichen Lehrpersonen \*
 
 ###### § 6
 
@@ -85,14 +85,15 @@ beschliesst:
 - 5. Treue- und Erfahrungszulage
 - 6. allfällige Zulagen gemäss § 17.
 
-<sup>2</sup> Die einzelnen Lehrerkategorien werden entsprechend der Unterrichtsstufe wie folgt den Gehaltsklassen gemäss Personalgesetz[^2] zugeordnet: \*
+<sup>2</sup> Die einzelnen Kategorien von Lehrpersonen werden entsprechend der Unterrichtsstufe wie folgt den Gehaltsklassen gemäss Personalgesetz[^2] zugeordnet: \*
 
-- A. Vorschulstufe
-  -  Lehrpersonen mit Kindergartenlehrdiplom oder Bachelorabschluss für die Vorschulstufe: Klassen 10 – 13
-  -  Lehrpersonen für Deutschunterricht als Zweitsprache mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe oder Kindergartenlehrdiplom mit Unterstufenlehrdiplom: Klassen 12 – 15 (Unterrichtszeit der Primarstufe)
+- A. \* Kindergartenstufe
+  -  Lehrpersonen mit Kindergartenlehrdiplom oder Bachelorabschluss für die Kindergartenstufe: Klassen 10 – 13
+  -  Lehrpersonen für Deutschunterricht als Zweitsprache mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe oder Bachelor Kindergarten/Unterstufe: Klassen 12 – 15 (Unterrichtszeit der Primarstufe)
   -  Schulische Heilpädagoginnen und -pädagogen sowie Sonderschullehrpersonen mit Lehrdiplom in Schulischer Heilpädagogik, Masterabschluss für Schulische Heilpädagogik, Kleinklassenlehrdiplom oder Sonderschullehrdiplom: Klassen 13 – 16 plus Zulage (Unterrichtszeit der Primarstufe)
-- B. Primarstufe
-  -  Lehrpersonen mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe, Kindergartenlehrdiplom mit Unterstufenlehrdiplom oder Bachelorabschluss für die Vorschul- und Primarstufe: Klassen 12 – 15
+- B. \* Primarstufe und Grund- oder Basisstufe
+  -  Lehrpersonen mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe oder Bachelor Kindergarten/Unterstufe: Klassen 12 – 15
+  -  Lehrpersonen mit Kindergartenlehrdiplom für den Unterricht auf der Grund- oder Basisstufe: Klassen 12 - 15 (Unterrichtszeit der Primarstufe)
   -  Fachlehrpersonen mit Lehrdiplom für Turnen und Sport, Bachelorabschluss für Turnen und Sport, Lehrdiplom für Textiles Werken oder Lehrdiplom für Bildnerisches Gestalten: Klassen 12 – 15
   -  Kleinklassenlehrpersonen mit Primarlehrdiplom oder Bachelorabschluss für die Primarstufe: Klassen 12 – 15 plus Zulage
   -  Schulische Heilpädagoginnen und -pädagogen, Kleinklassenlehrpersonen sowie Sonderschullehrpersonen mit Lehrdiplom in Schulischer Heilpädagogik, Masterabschluss für Schulische Heilpädagogik, Kleinklassenlehrdiplom oder Sonderschullehrdiplom: Klassen 13 – 16 plus Zulage
@@ -134,18 +135,30 @@ beschliesst:
 
 <sup>1</sup> Für die Erfüllung ihres beruflichen Auftrages wird die Lehrperson nach Massgabe der Unterrichtszeit besoldet.
 
-<sup>2</sup> Der ungekürzte Anspruch auf das gesetzliche Gehalt besteht bei folgender Unterrichtszeit:
+<sup>2</sup> Der ungekürzte Anspruch auf das gesetzliche Gehalt besteht bei folgender wöchentlicher Unterrichtszeit, wobei eine Lektion 45 Minuten dauert: \*
 
-- a) Für Kindergartenlehrpersonen: 20 1/2 Stunden
-- b) Für Primarlehr- und Sonderschullehrpersonen sowie Logopädinnen und Logopäden: 22 1/2 Stunden
-- c) Für Lehrpersonen für Textiles Werken und Hauswirtschaft: 21 3/4 Stunden
-- d) Für Lehrpersonen der Sekundarstufe I: 21 3/4 Stunden
+- a) \* für Kindergartenlehrpersonen: 28 Lektionen;
+- b) \* für Lehrpersonen der Primarstufe, Logopädinnen und Logopäden sowie Psychomotoriktherapeutinnen und -therapeuten: 30 Lektionen;
+- c) \* …
+- d) \* für Lehrpersonen der Sekundarstufe I: 29 Lektionen.
 
-<sup>3</sup> Als Unterrichtszeit gilt auch die individuelle Förderung der Schüler sowie im Kindergarten und in den ersten vier Primarklassen der Unterricht mit Halbklassen. Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen. 45 Minuten pro Schulwoche und Klasse können auf der Primar- und Sekundarstufe I für die Aufgabe der Klassenlehrperson und in der 6. Primarklasse für Arbeiten im Zusammenhang mit dem Übertrittsverfahren angerechnet werden.
+<sup>2a</sup> Für die Lehrpersonen der Grund- oder Basisstufe gilt die Unterrichtszeit der Lehrpersonen auf der Primarstufe. \*
 
-<sup>4</sup> Für Arbeiten, die sich aus der integrativen Sonderschulung eines oder mehrerer Kinder in einer Klasse ergeben, kann die Klassenlehrperson auf der Vorschul-, Primar- und Sekundarstufe I 45 Minuten pro Schulwoche als Unterrichtszeit anrechnen. \*
+<sup>3</sup> Als Unterrichtszeit gilt auch \*
 
-<sup>5</sup> Die Direktion für Bildung und Kultur kann in Absprache mit den gemeindlichen Schulbehörden Lehrpersonen für die Übernahme von Aufgaben im Auftrag und auf Kosten des Kantons vom Unterricht entlasten. Für eine Freistellung vom Unterricht von 45 Minuten während eines Schuljahres sind 50 Jahresarbeitsstunden zu leisten.
+- a) \* die individuelle Förderung der Schüler auf der Kindergarten-, Primar- und Sekundarstufe I;
+- b) \* der Unterricht mit Halbklassen im Kindergarten und in den ersten vier Primarklassen.
+
+Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen.
+
+<sup>4</sup> Als Unterrichtszeit angerechnet werden: \*
+
+- a) \* zwei Lektionen pro Klasse auf der Primar- und Sekundarstufe I für die Aufgabe der Klassenlehrperson;
+- b) \* eine Lektion in der 6. Primarklasse für Arbeiten im Zusammenhang mit dem Übertrittsverfahren;
+- c) \* eine Lektion für Klassenlehrpersonen auf der Kindergarten-, Primar- und Sekundarstufe I für Arbeiten, die sich aus der integrativen Sonderschulung eines Kindes oder mehrerer Kinder in einer Klasse ergeben;
+- d) \* 30 Minuten pro Klasse auf der Kindergartenstufe für die Aufgabe der Klassenlehrperson.
+
+<sup>5</sup> Die Direktion für Bildung und Kultur kann in Absprache mit den gemeindlichen Schulbehörden Lehrpersonen für die Übernahme von Aufgaben im Auftrag und auf Kosten des Kantons vom Unterricht entlasten. Für eine Freistellung vom Unterricht von einer Lektion während eines Schuljahres sind 50 Jahresarbeitsstunden zu leisten. \*
 
 ###### § 7 \*
 
@@ -238,7 +251,8 @@ beschliesst:
 <sup>1</sup> Es werden folgende jährliche Zulagen zum Jahresgehalt gemäss § 6 Abs. 2 ausgerichtet an:
 
 - a) \* Kleinklassen- und Sonderschullehrpersonen sowie Logopädinnen und Logopäden: Fr. 3 417.–
-- b) Lehrpersonen, welche in einer drei- oder mehrklassigen Schule unterrichten: Fr. 2 605.–
+- b) \* Lehrpersonen, welche in einer drei- oder mehrklassigen Abteilung auf einer Schulstufe unterrichten, mit Ausnahme der Lehrpersonen der Grund- oder Basisstufe: Fr. 2 605.–
+- c) \* Kindergartenlehrpersonen, welche die Funktion der Klassenlehrperson ausüben: 2,4 % des aktuellen Bruttojahresgehalts.
 
 ###### § 18 \*
 
@@ -313,6 +327,35 @@ GS 20, 739
 | 31.01.2008 | 01.01.2008 | § 21<sup>bis</sup> | totalrevidiert | GS 29, 693 |
 | 06.05.2010 | 01.08.2010 | § 6<sup>ter</sup> Abs. 4 | geändert | GS 30, 531 |
 | 23.05.2013 | 01.08.2013 | § 6 Abs. 2, D., a) | geändert | GS 2013/046 |
+| 02.04.2015 | 01.08.2016 | Ingress | geändert | GS 2015/065 |
+| 02.04.2015 | 01.08.2016 | § 6 Abs. 2, B. | geändert | GS 2015/065 |
+| 02.04.2015 | 01.08.2016 | § 6 Abs. 2, B., a1) | eingefügt | GS 2015/065 |
+| 02.04.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 2a | eingefügt | GS 2015/065 |
+| 02.04.2015 | 01.08.2016 | § 17 Abs. 1, b) | geändert | GS 2015/065 |
+| 02.07.2015 | 01.08.2016 | Ingress | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 3 Abs. 1 | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 3 Abs. 4, a) | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | Titel 2. | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6 Abs. 2 | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6 Abs. 2, A. | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6 Abs. 2, A., a) | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6 Abs. 2, A., b) | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6 Abs. 2, B., a) | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 2 | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 2, a) | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 2, b) | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 2, c) | aufgehoben | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 2, d) | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 3 | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 3, a) | eingefügt | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 3, b) | eingefügt | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 4 | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 4, a) | eingefügt | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 4, b) | eingefügt | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 4, c) | eingefügt | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 4, d) | eingefügt | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 5 | geändert | GS 2015/043 |
+| 02.07.2015 | 01.08.2016 | § 17 Abs. 1, c) | eingefügt | GS 2015/043 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -320,17 +363,29 @@ GS 20, 739
 |---|---|---|---|---|
 | Erlass | 21.10.1976 | 01.01.1977 | Erstfassung | GS 20, 739 |
 | Erlasstitel | 30.08.2007 | 01.01.2008 | geändert | GS 29, 373 |
+| Ingress | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
+| Ingress | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 1 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
 | § 1 Abs. 2 | 31.01.2008 | 01.01.2008 | aufgehoben | GS 29, 693 |
 | § 2 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
 | § 3 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
+| § 3 Abs. 1 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 3 Abs. 4, a) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 4 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
 | § 4 | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 693 |
 | § 5 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 5<sup>bis</sup> | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 5<sup>ter</sup> | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
+| Titel 2. | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 6 Abs. 1 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 267 |
 | § 6 Abs. 2 | 31.01.2008 | 01.01.2008 | geändert | GS 29, 693 |
+| § 6 Abs. 2 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6 Abs. 2, A. | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6 Abs. 2, A., a) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6 Abs. 2, A., b) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6 Abs. 2, B. | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
+| § 6 Abs. 2, B., a) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6 Abs. 2, B., a1) | 02.04.2015 | 01.08.2016 | eingefügt | GS 2015/065 |
 | § 6 Abs. 2, D., a) | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 6 Abs. 3 | 31.01.2008 | 01.01.2008 | aufgehoben | GS 29, 693 |
 | § 6 Abs. 5 | 31.01.2008 | 01.01.2008 | geändert | GS 29, 693 |
@@ -340,7 +395,22 @@ GS 20, 739
 | § 6 Abs. 9 | 31.01.2008 | 01.01.2008 | geändert | GS 29, 693 |
 | § 6<sup>bis</sup> | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 693 |
 | § 6<sup>ter</sup> | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 693 |
+| § 6<sup>ter</sup> Abs. 2 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 2, a) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 2, b) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 2, c) | 02.07.2015 | 01.08.2016 | aufgehoben | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 2, d) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 2a | 02.04.2015 | 01.08.2016 | eingefügt | GS 2015/065 |
+| § 6<sup>ter</sup> Abs. 3 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 3, a) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 3, b) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
 | § 6<sup>ter</sup> Abs. 4 | 06.05.2010 | 01.08.2010 | geändert | GS 30, 531 |
+| § 6<sup>ter</sup> Abs. 4 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 4, a) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 4, b) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 4, c) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 4, d) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 5 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 7 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
 | § 8 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
 | § 9 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
@@ -353,6 +423,8 @@ GS 20, 739
 | § 16 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 17 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
 | § 17 Abs. 1, a) | 17.12.1998 | 01.08.2000 | geändert | GS 26, 305 |
+| § 17 Abs. 1, b) | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
+| § 17 Abs. 1, c) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
 | § 18 | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 693 |
 | § 19 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 20 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
