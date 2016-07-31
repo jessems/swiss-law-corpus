@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.825"
 title: "Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2012-02-01"
-source: "https://zh.odat.ch/cc/414.253.825-076.html"
+version: "2016-08-01"
+source: "https://zh.odat.ch/cc/414.253.825-094.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23599"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,13 +30,7 @@ Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung 
 
 Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden in einem Anhang geregelt.
 
-###### § 3 Partnerhochschulen
-
-Die ZHAW und die Hochschule Luzern (HSLU) bieten den Masterstudiengang gemeinsam an.
-
-###### § 4 Gremien des Studiengangs
-
-Die Partnerhochschulen ernennen ein Steering Committee und eine gemeinsame Studiengangleitung. Ein Organisationsreglement bestimmt deren Aufgaben.
+§§ 3 und 4.[^4]
 
 ###### § 5 Teilzeitstudium und Umfang
 
@@ -69,19 +63,15 @@ An der ZHAW oder andernorts erworbene ECTS-Credits sind ab dem Zeitpunkt ihrer V
 
 <sup>4</sup> Die Eignungsabklärung gemäss Abs. 3 lit. c erfolgt durch die Studiengangleitung auf der Grundlage des Bewerbungsdossiers und eines standardisierten Interviews.
 
-###### § 8 Abweisung durch die Partnerhochschule
-
-Bewerberinnen und Bewerber, die von der Partnerhochschule nicht für den Studiengang zugelassen wurden, können für denselben Studienjahrgang nicht von der ZHAW zugelassen werden.
+###### § 8[^4]
 
 # C. Module
 
-###### § 9 Durchführung
+###### § 9[^5] Durchführung
 
 <sup>1</sup> Module werden in der Regel einmal jährlich angeboten.
 
-<sup>2</sup> Das Steering Committee entscheidet auf Vorschlag der Studiengangleitung über die Durchführung der Module.
-
-<sup>3</sup> Es besteht kein Anspruch auf einen Platz in einem bestimmten Modul.
+<sup>2</sup> Es besteht kein Anspruch auf einen Platz in einem bestimmten Modul.
 
 ###### § 10 Modulsprachen
 
@@ -91,7 +81,7 @@ Die Module werden in deutscher oder englischer Sprache durchgeführt.
 
 ###### § 11 Noten
 
-<sup>1</sup> Die Bewertung einzelner Leistungsnachweise erfolgt grundsätzlich in Zehntelsnotenschritten. Abweichend hiervon, kann in der Modulbeschreibung eine Bewertung in Viertelsnotenschritten oder als «bestanden» beziehungsweise «nicht bestanden» festgelegt werden.
+<sup>1</sup> Die Bewertung einzelner Leistungsnachweise erfolgt grundsätzlich in Zehntelsnotenschritten. Abweichend hiervon kann in der Modulbeschreibung eine Bewertung in Viertelsnotenschritten oder als «bestanden» beziehungsweise «nicht bestanden» festgelegt werden.
 
 <sup>2</sup> Die Bewertung von Modulen erfolgt gerundet auf halbe Notenschritte oder als «bestanden» beziehungsweise «nicht bestanden».
 
@@ -128,14 +118,12 @@ Ein Modul ist bestanden, wenn
 
 Das Masterstudium wird mit dem Titel «Master of Science ZFH in Banking and Finance» abgeschlossen.
 
-###### § 17 Abschluss des Studiums
+###### § 17[^5] Abschluss des Studiums
 
 Der Mastertitel wird vergeben, wenn
 
 - a. alle erforderlichen Pflichtmodule bestanden sind,
-- b. die Masterarbeit an einer der Partnerhochschulen verfasst und bestanden wurde,
-- c. 90 ECTS-Credits insgesamt erreicht sind,
-- d. mindestens 45 ECTS-Credits an den Partnerhochschulen erworben wurden.
+- b. 90 ECTS-Credits insgesamt erreicht sind.
 
 ###### § 18 Abschlussnote
 
@@ -155,7 +143,16 @@ Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang Banki
 
 <sup>2</sup> Die Bewertung und Gewichtung von bereits abgeschlossenen Modulen ändert sich dadurch nicht. Die Studiengangleitung regelt die Berücksichtigung von bereits erbrachten Leistungsnachweisen aus noch nicht abgeschlossenen Modulen bei Bedarf durch individuelle Transferregelungen.
 
+# H. Übergangsbestimmung vom 7. April 2016[^6]
+
+###### § 21[^6] Übergangsbestimmung
+
+Studierende, die ihr Studium vor dem Herbstsemester 2016/ 2017 aufgenommen haben, schliessen dieses nach der vor der Änderung vom 7. April 2016 geltenden Regelung ab.
+
 [^1]: OS 67,
 [^2]: ; Begründung siehe ABl 2011, 3463. Vom Fachhochschulrat genehmigt am 8. November 2011.
 [^3]: LS 414.252.3.
-[^4]: Inkrafttreten: 1. Februar 2012.
+[^4]: Aufgehoben durch B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
+[^5]: Fassung gemäss B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
+[^6]: Eingefügt durch B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
+[^7]: Inkrafttreten: 1. Februar 2012.
