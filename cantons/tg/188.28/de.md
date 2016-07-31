@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "188.28"
 title: "Verordnung der Katholischen Synode über den Religionsunterricht an der Volksschule"
 lang: "de"
-version: "2001-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/188.28/versions/1031/show_as_json"
+version: "2016-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/188.28/versions/2069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17637"
 format: "lexwork"
 ---
@@ -13,25 +13,25 @@ format: "lexwork"
 
 Verordnung der Katholischen Synode über den Religionsunterricht an der Volksschule
 
-vom 14.12.2000 (Stand 01.08.2001)
+vom 14.12.2000 (Stand 01.08.2016)
 
-Die Katholische Synode des Kantons Thurgau, gestützt auf die §§ 21 Ziffern 8 und 12 sowie 102 KOG[^1],
+Die Katholische Synode des Kantons Thurgau, gestützt auf § 21 Ziff. 8 und Ziff. 12 sowie § 102 KOG[^1],
 
 **beschliesst:**
 
 # 1. Der Religionsunterricht
 
-###### § 1 Umschreibung, Ziel
+###### § 1 Umschreibung und Ziel \*
 
-<sup>1</sup> Der Religionsunterricht dient dem Verkündigungsauftrag der Kirche und der religiösen Bildung.
+<sup>1</sup> Der schulische und ausserschulische Religionsunterricht dient dem Verkündigungsauftrag der Kirche und der religiösen Bildung. \*
 
 <sup>2</sup> Er will den Kindern und Jugendlichen die Welt des Glaubens und der kirchlichen Gemeinschaft erfahrbar machen.
 
-<sup>3</sup> Er begleitet sie bei der Persönlichkeitsbildung und Sinnfindung.
+<sup>3</sup> Er begleitet sie bei der Persönlichkeitsbildung und der Sinnfindung. \*
 
 ###### § 2 Inhalt
 
-<sup>1</sup> Der Religionsunterricht vermittelt den Kindern und Jugendlichen die Botschaft der Bibel und die Lehre der Katholischen Kirche. Er macht sie mit wichtigen Gestalten und Ereignissen der Glaubensgeschichte vertraut.
+<sup>1</sup> Der Religionsunterricht vermittelt den Kindern und Jugendlichen die Botschaft der Bibel und die Lehre der katholischen Kirche. Er macht sie mit wichtigen Gestalten und Ereignissen der Glaubensgeschichte vertraut. \*
 
 <sup>2</sup> Die Kinder und Jugendlichen setzen sich mit Lebens- und Glaubensfragen auseinander und lernen christliche Grundwerte kennen. Zugleich erleben sie die Gemeinschaft mit Gott, untereinander und in der Pfarrei.
 
@@ -41,35 +41,43 @@ Die Katholische Synode des Kantons Thurgau, gestützt auf die §§ 21 Ziffern 8 
 
 ###### § 3 Lehrplan
 
-<sup>1</sup> Der Religionsunterricht richtet sich nach den Rahmenplänen der Schweizerischen Bischofskonferenz und den Unterrichtsplänen der Katholischen Landeskirche Thurgau.
+<sup>1</sup> Der Religionsunterricht richtet sich nach den Lehrplänen für den kirchlichen Religionsunterricht im Kanton Thurgau, welche auf den entsprechenden Rahmenplänen der Deutschschweizerischen Ordinarienkonferenz (DOK) basieren. \*
 
-<sup>2</sup> In Bezug auf den Biblischen Unterricht empfiehlt sich die Absprache mit den Lehrkräften der Volksschule gemäss Lehrplan der Primarschule.
+<sup>2</sup> Die Lehrpläne werden durch das regionale Bischofsvikariat nach Rücksprache mit dem Katholischen Kirchenrat Thurgau genehmigt. \*
 
-###### § 4 Verpflichtung
+<sup>3</sup> Bei Überschneidungen der Lehrpläne des Religionsunterrichts mit dem Lehrplan der Volksschule in ganzen Fach- oder einzelnen Kompetenzbereichen sollen Absprachen zwischen katechetisch Tätigen und den Lehrpersonen der Volksschule getroffen werden. \*
 
-<sup>1</sup> Die Kirchgemeinden sind verpflichtet, den Religionsunterricht gemäss §§ 6 und 7 zu gewährleisten.
+###### § 4 Verpflichtung und Dispensation \*
 
-<sup>2</sup> An der dritten Klasse der Oberstufe kann die Pfarrei-/Gemeindeleitung in Zusammenarbeit mit der Kirchenvorsteherschaft anstelle des obligatorischen Unterrichts freiwilligen Unterricht anbieten, dessen Besuch für die Angemeldeten obligatorisch ist.
+<sup>1</sup> Die Kirchgemeinden sind verpflichtet, den Religionsunterricht an den Volks-, Privat- und Sonderschulen gemäss § 6 und § 7 zu gewährleisten. \*
 
-<sup>3</sup> Der Besuch des Religionsunterrichts ist im Rahmen des kirchlichen Angebotes für alle römisch-katholischen Schulpflichtigen an der Volksschule und an Privat- und Sonderschulen obligatorisch.
+<sup>2</sup> An der dritten Klasse der Sekundarstufe I kann die Leitung der Pfarrei in Absprache mit dem Pastoralraumteam und mit der Kirchenvorsteherschaft anstelle des obligatorischen Unterrichts freiwilligen Unterricht anbieten, dessen Besuch für die Angemeldeten obligatorisch ist. \*
 
-<sup>4</sup> Das Wiederholen einer Klasse oder ein Stufenwechsel entbindet nicht vom Besuch des Religionsunterrichts. Kinder der Einschulungsklasse besuchen den Religionsunterricht der 1. Klasse während eines Jahres.
+<sup>3</sup> Der Besuch des Religionsunterrichts ist im Rahmen des kirchlichen Angebotes für alle römisch-katholischen Schulpflichtigen obligatorisch. \*
+
+<sup>4</sup> Die Kirchenvorsteherschaft nimmt Kenntnis, wenn Erziehungsberechtigte Kinder vom Religionsunterricht abmelden. \*
+
+<sup>5</sup> Die Leitung der Pfarrei entscheidet in Absprache mit der Kirchenvorsteherschaft über die Dispensation vom Unterricht. \*
+
+<sup>6</sup> Die Kirchenvorsteherschaft entscheidet in Absprache mit der Leitung der Pfarrei über den Ausschluss aus disziplinarischen Gründen. \*
+
+<sup>7</sup> Das Wiederholen einer Klasse oder ein Stufenwechsel entbindet nicht vom Besuch des Religionsunterrichts. Kinder der Einschulungsklasse besuchen den Religionsunterricht der 1. Klasse während eines Jahres. \*
 
 ###### § 5 Zusammenarbeit
 
-<sup>1</sup> Die für den Religionsunterricht Verantwortlichen bemühen sich um die Zusammenarbeit mit Müttern und Vätern mit dem Ziel, die Verantwortung für die religiöse Bildung der Kinder und Jugendlichen gemeinsam wahrzunehmen.
+<sup>1</sup> Die für den Religionsunterricht Verantwortlichen bemühen sich um die Zusammenarbeit mit Erziehungsverantwortlichen mit dem Ziel, die Verantwortung für die religiöse Bildung der Kinder und Jugendlichen gemeinsam wahrzunehmen. \*
 
 <sup>2</sup> Sie fördern den Einbezug in die Pfarrei und machen auf das kirchliche Freizeitangebot aufmerksam.
 
-<sup>3</sup> Durch die Absprache und Zusammenarbeit mit der Schule und der Evangelischen Kirche, insbesondere im Bereich Unterrichtsformen, gemeinsamen Veranstaltungen sowie vernetztem Unterrichten gewinnt der Religionsunterricht an Bedeutung und Verbindlichkeit.
+<sup>3</sup> Durch Absprache und Zusammenarbeit mit der Schule und der evangelischen Kirche, insbesondere in den Bereichen von Unterrichtsformen, gemeinsamen Veranstaltungen sowie vernetztem Unterrichten, gewinnt der Religionsunterricht an Bedeutung und Verbindlichkeit. \*
 
 <sup>4</sup> Regionale Absprachen sind empfehlenswert.
 
 ###### § 6 Angebot und Formen
 
-<sup>1</sup> Gemäss der regierungsrätlichen Verordnung über die Volksschule und den Kindergarten vom 12. Dezember 1995 §§ 11 und 12[^2] steht den Kirchgemeinden das Recht zu, zwei Wochenstunden pro Klasse während der ordentlichen Unterrichtszeit zu erteilen und dafür die Schulräume unentgeltlich in Anspruch zu nehmen.
+<sup>1</sup> Gemäss § 43 der Verordnung des Regierungsrates über die Volksschule[^2] steht den Kirchgemeinden das Recht zu, zwei Wochenstunden pro Klasse während der ordentlichen Unterrichtszeit zu erteilen und dafür die Schulräume unentgeltlich in Anspruch zu nehmen. \*
 
-<sup>2</sup> Das Angebot des Religionsunterrichts soll auf jeder Stufe eine Jahreslektion (Richtwert 40 Lektionen pro Jahr) nicht unterschreiten.
+<sup>2</sup> Für die neun obligatorischen Schuljahre muss der Religionsunterricht während mindestens einer Jahreslektion (Richtwert 40 Lektionen pro Jahr) angeboten werden. Die Gesamtsumme von mindestens 360 Wochenlektionen à 45 Minuten kann während der obligatorischen Volksschulzeit auf die Schuljahre verteilt werden. \*
 
 <sup>3</sup> Der Religionsunterricht kann in verschiedenen Formen erteilt werden. Es sind dies regelmässige Wochenlektionen oder Unterrichtsblöcke, Heimgruppenunterricht, Intensivtage, Projektwochen, Unterrichtslager u. a. m.
 
@@ -79,53 +87,62 @@ Die Katholische Synode des Kantons Thurgau, gestützt auf die §§ 21 Ziffern 8 
 
 ###### § 7 Absprachen
 
-<sup>1</sup> Die konkrete Form des Religionsunterrichtes auf allen Stufen wird von der Pfarrei-/Gemeindeleitung in Zusammenarbeit mit der Kirchenvorsteherschaft festgelegt.
+<sup>1</sup> Die konkrete Form des Religionsunterrichtes auf allen Stufen wird von der Leitung der Pfarrei in Zusammenarbeit mit der Kirchenvorsteherschaft festgelegt. \*
 
-<sup>2</sup> Wo Jugendliche aus verschiedenen Kirchgemeinden den Unterricht gemeinsam besuchen, bestimmt die Pfarrei-/Gemeindeleitung des Schulorts in Absprache mit den beteiligten Verantwortlichen über die Form und das Angebot des Religionsunterrichts.
+<sup>2</sup> Wo Jugendliche aus verschiedenen Kirchgemeinden den Unterricht gemeinsam besuchen, stellt die Kirchenvorsteherschaft des Schulorts in Absprache mit den beteiligten Verantwortlichen das Angebot des Religionsunterrichts sicher. Die Kirchenvorsteherschaften regeln die entsprechende Entschädigung gemäss § 10. \*
 
 <sup>3</sup> Die Kirchenvorsteherschaften sind gehalten, mit dem andern Konfessionsteil und der zuständigen Schulbehörde eine gleichlautende Regelung anzustreben.
 
 ###### § 8 Organisation
 
-<sup>1</sup> Die Klassengrösse richtet sich nach den örtlichen Gegebenheiten. Sie soll in der Regel wenigstens acht und höchstens zwanzig betragen. Überkonfessionelle Klassen entsprechen gewöhnlich der Grösse und Zusammensetzung des schulischen Klassenverbands.
+<sup>1</sup> Die Klassengrösse beträgt zwischen wenigstens sechs und höchstens zwanzig Schülerinnen und Schülern. Über- oder Unterschreitungen bedürfen der Bewilligung der Kirchenvorsteherschaft. \*
 
-<sup>2</sup> Wo der Religionsunterricht innerhalb von schulischen Blockzeiten stattfindet, liegt die Verantwortung für die Einhaltung der Unterrichtszeit auf kirchlicher Seite.
+<sup>2</sup> Den Bedürfnissen einer Pfarrei entsprechend können für den Religionsunterricht Schülerinnen und Schüler auch verschiedenen Klassen oder Schulhäusern entstammen sowie altersdurchmischt unterrichtet werden. \*
 
-<sup>3</sup> Der Besuch des Religionsunterrichts wird im Zeugnis der Primarschule und der Oberstufe eingetragen.
+<sup>3</sup> Überkonfessionelle Klassen entsprechen gewöhnlich der Grösse und Zusammensetzung des schulischen Klassenverbands. \*
 
-<sup>4</sup> Will eine Kirchenvorsteherschaft und Pfarrei-/Gemeindeleitung aus bestimmten Gründen von der in den §§ 6 und 7 geregelten Unterrichtsorganisation abweichen, bedarf es hiefür der Einwilligung des Kirchenrats und des Regionaldekans.
+<sup>4</sup> Wo der Religionsunterricht innerhalb von schulischen Blockzeiten stattfindet, liegt die Verantwortung für die Einhaltung der Unterrichtszeit auf kirchlicher Seite. \*
+
+<sup>5</sup> Der Besuch des Religionsunterrichts wird im Zeugnis der Primarschule und der Sekundarstufe I eingetragen. \*
+
+<sup>6</sup> Wollen die Kirchenvorsteherschaft und die Leitung der Pfarrei aus bestimmten Gründen von der in § 6 und § 7 geregelten Unterrichtsorganisation abweichen, bedarf es hiefür nach Rücksprache mit dem Pastoralraumteam der Einwilligung des Kirchenrats und des regionalen Bischofsvikariates. \*
 
 ###### § 9 Lehrmittel
 
-<sup>1</sup> Die Lehrmittel werden von der Kommission für Katechese und AV-Medien im Einvernehmen mit dem Regionaldekan festgelegt. Ein entsprechendes Verzeichnis wird den Kirchgemeinden und den Unterrichtenden jährlich zugestellt.
+<sup>1</sup> Für den Religionsunterricht empfiehlt die Fachstelle Katechese Lehrmittel, welche auf den Lehrplänen für den kirchlichen Religionsunterricht im Kanton Thurgau basieren. Ein entsprechendes Verzeichnis wird den Kirchgemeinden und den Unterrichtenden jährlich zugestellt. \*
 
-<sup>2</sup> Die Lehrmittel werden durch die Kirchgemeinden unentgeltlich abgegeben.
+<sup>2</sup> Die Lehrmittel werden durch die Kirchgemeinden beschafft und unentgeltlich abgegeben. \*
 
 ###### § 10 Kosten
 
 <sup>1</sup> Die Kosten für den Religionsunterricht werden von der Kirchgemeinde getragen.
 
-<sup>2</sup> Wo mehrere Kirchgemeinden zusammenarbeiten, übernimmt die Kirchenvorsteherschaft des Schulortes die Koordination. Wird ein spezielles Organ mit der Durchführung im Sinne von §§ 6 und 7 betraut, ist durch die Kirchenvorsteherschaften ein entsprechender Vertrag abzuschliessen (§ 100 Absatz 2 KOG[^3]).
+<sup>2</sup> Wo mehrere Kirchgemeinden zusammenarbeiten, übernimmt die Kirchenvorsteherschaft des Schulortes die Koordination, sofern diese nicht durch eine Vereinbarung im Pastoralraum geregelt ist. Wird ein spezielles Organ mit der Durchführung im Sinne von § 6 und § 7 betraut, ist durch die Kirchenvorsteherschaften ein entsprechender Vertrag abzuschliessen (§ 100 Abs. 2 KOG[^3]). \*
 
-<sup>3</sup> Die Kosten für den Religionsunterricht werden in der Regel nach der Schülerzahl aufgeschlüsselt.
+<sup>3</sup> Die Kosten für den Religionsunterricht werden als Schüler/-innen-Pauschale durch den Kirchenrat festgelegt. \*
 
 <sup>4</sup> Privat- und Sonderschulen, die Religionsunterricht im Sinne dieser Verordnung erteilen, haben Anspruch auf die Erstattung der entsprechenden Besoldungskosten. Sie sind auf die am Religionsunterricht teilnehmenden Jugendlichen aufzuschlüsseln und bei jenen Kirchgemeinden geltend zu machen, in denen die Eltern oder Erziehungsverantwortlichen Wohnsitz haben.
 
 # 2. Die Unterrichtenden
 
-###### § 11 Lehrauftrag, Missio
+###### § 11 Lehrauftrag und Missio \*
 
-<sup>1</sup> Zur Erteilung von Religionsunterricht an der Volksschule sowie an den Privat- und Sonderschulen sind Personen mit der bischöflichen Missio ermächtigt, sowie diejenigen katechetisch ausgebildeten Laien, die über einen entsprechenden Fähigkeitsausweis sowie über eine kirchliche Beauftragung verfügen.
+<sup>1</sup> Zur Erteilung von Religionsunterricht an der Volksschule sowie an den Privat- und Sonderschulen sind Personen mit der bischöflichen Missio ermächtigt sowie diejenigen katechetisch ausgebildeten Laien, die über einen entsprechenden Fähigkeitsausweis sowie über eine kirchliche Beauftragung durch die Leitung der Pfarrei verfügen. \*
 
-###### § 12 Fortbildung, Erfahrungsaustausch, Supervision
+###### § 12 Berufsauftrag \*
 
-<sup>1</sup> Die Unterrichtenden sind verpflichtet, sich regelmässig fortzubilden.
+<sup>1</sup> Über die Unterrichtstätigkeit hinaus sind die Unterrichtenden verpflichtet: \*
+
+- a) \* Elternarbeit zu leisten
+- b) \* in der Liturgie (im Kontext des Religionsunterrichts) mitzuwirken
+- c) \* sich weiterzubilden
+- d) \* mit anderen Katecheten/-innen zusammenzuarbeiten.
 
 <sup>2</sup> Den Unterrichtenden wird Supervision und Intervision empfohlen.
 
 <sup>3</sup> Die Kirchgemeinden beteiligen sich an den Kosten gemäss Vereinbarung.
 
-<sup>4</sup> Ein Erfahrungsaustausch in lokalen oder überregionalen stufenbezogenen Gruppen wird empfohlen.
+<sup>4</sup> … \*
 
 ###### § 13 Besoldungsrichtlinien
 
@@ -135,84 +152,69 @@ Die Katholische Synode des Kantons Thurgau, gestützt auf die §§ 21 Ziffern 8 
 
 ###### § 14 Anstellung
 
-<sup>1</sup> Die Unterrichtenden werden durch die Kirchenvorsteherschaften in Absprache mit der Pfarrei-/Gemeindeleitung angestellt (§ 100 KOG[^4]).
+<sup>1</sup> Die Unterrichtenden werden durch die Kirchenvorsteherschaften in Absprache mit der Leitung der Pfarrei angestellt (§ 100 KOG[^4]). \*
 
-###### § 15 Aufsicht, Dispensation
+###### § 15 Aufsicht \*
 
-<sup>1</sup> Die Kirchenvorsteherschaften begleiten den Religionsunterricht an der Volksschule und an den Privat- und Sonderschulen gleicher Stufe durch Schulbesuche und Teilnahme an Veranstaltungen. Sie nehmen Kenntnis über die Fortbildung der Unterrichtenden.
+<sup>1</sup> Die Kirchenvorsteherschaften sorgen für die Begleitung des Religionsunterrichts an der Volksschule und an den Privat- und Sonderschulen durch Schulbesuche und Teilnahme an Veranstaltungen. Sie nehmen Kenntnis über die Weiterbildung der Unterrichtenden. \*
 
 <sup>2</sup> Die Kirchenvorsteherschaften beaufsichtigen den Religionsunterricht in organisatorischer Hinsicht. Es wird ihnen empfohlen, Ressortverantwortliche zu bezeichnen.
 
-<sup>3</sup> Die Pfarrei-/Gemeindeleitung und die Kirchenvorsteherschaft arbeiten mit der Katechetischen Arbeitsstelle zusammen. Die Kirchenvorsteherschaft teilt ihr zu Beginn des Schuljahres die Organisation des Religionsunterrichts mit.
+<sup>3</sup> Für inhaltliche Fragen des Religionsunterrichtes sind die kirchlich Verantwortlichen zuständig, insbesondere die Leitung der Pfarrei, das Bischofsvikariat und in letzter Instanz der Bischof. \*
 
-<sup>4</sup> Die Kirchenvorsteherschaften entscheiden in Absprache mit der Pfarrei-/Gemeindeleitung über die Dispensation vom Religionsunterricht und über den Ausschluss aus disziplinarischen Gründen.
+<sup>4</sup> Die Leitung der Pfarrei, der oder die Strategieverantwortliche im Pastoralraum und die Kirchenvorsteherschaft arbeiten mit der Fachstelle Katechese zusammen. Diese kann insbesondere für Beratungen beigezogen oder mit Inspektionen beauftragt werden. \*
 
-<sup>5</sup> Für inhaltliche Fragen des Religionsunterrichtes sind die kirchlich Verantwortlichen zuständig, insbesondere der Dekan, der Regionaldekan und in letzter Instanz der Bischof.
+<sup>5</sup> … \*
 
-###### § 16 Oberaufsicht, Richtlinien, Ausführungsbestimmungen
+###### § 16 Oberaufsicht, Richtlinien und Ausführungsbestimmungen \*
 
-<sup>1</sup> Die Oberaufsicht über den Religionsunterricht obliegt in organisatorischer Hinsicht dem Kirchenrat und in inhaltlichen Fragen dem Regionaldekan und dem Bischof.
+<sup>1</sup> Die Oberaufsicht über den Religionsunterricht obliegt in organisatorischer Hinsicht dem Kirchenrat und in inhaltlichen Fragen dem Bischof. \*
 
 <sup>2</sup> Der Kirchenrat kann im Rahmen seiner Zuständigkeit zu einzelnen Paragraphen der Verordnung über den Religionsunterricht besondere Richtlinien und Ausführungsbestimmungen erlassen.
 
-# 4. Katechetische Arbeitsstelle
+# 4. Fachstelle Katechese \*
 
-###### § 17 Aufgaben, Kosten
+###### § 17 Aufgaben und Kosten \*
 
-<sup>1</sup> Die Landeskirche unterhält eine Katechetische Arbeitsstelle mit folgenden Aufgaben:
+<sup>1</sup> Die Landeskirche unterhält eine Fachstelle Katechese mit folgenden Aufgaben: \*
 
-- 1. Ausbildung von nebenamtlichen Katechetinnen und Katecheten
-- 2. Fortbildungsangebote für alle Unterrichtenden
-- 3. Vermittlung von Supervisionsangeboten
+- 1. \* Ausbildung von Katechetinnen und Katecheten in Teilzeit
+- 2. \* Weiterbildungsangebote für alle katechetisch Tätigen
+- 3. \* …
 - 4. Berufsbegleitende Betreuung und Beratung der Unterrichtenden
-- 5. Beratung und Unterstützung der Kirchenvorsteherschaft und der Pfarrei-/Gemeindeleitung in Fragen des Religionsunterrichts
-- 6. Begleit- und Kontrollaufgaben im Auftrag der Kirchenvorsteherschaft und der Pfarrei-/Gemeindeleitung, sowie des Kirchenrats und des Regionaldekans
-- 7. Zusammenarbeit mit andern Stellen.
+- 5. \* Beratung und Unterstützung der Kirchenvorsteherschaft und der Leitung der Pfarrei in Fragen des Religionsunterrichts
+- 6. \* Begleit- und Kontrollaufgaben im Auftrag der Kirchenvorsteherschaft, der Leitung der Pfarrei, des Kirchenrats und des regionalen Bischofsvikariates
+- 7. \* Zusammenarbeit mit andern Stellen
+- 8. \* Unterhalt einer Sammlung von Fachliteratur und audiovisuellen Medien zur Unterstützung von Religionsunterricht, Erwachsenenbildung und Jugendarbeit
+- 9. \* Medienverleih und Medienberatung
 
-<sup>2</sup> Die Kosten für die Katechetische Arbeitsstelle werden von der Landeskirche getragen.
+<sup>2</sup> Die Kosten für die Fachstelle Katechese werden von der Landeskirche getragen. \*
 
 <sup>3</sup> Für besondere Dienstleistungen und Beratungen kann den Kirchgemeinden Rechnung gestellt werden gemäss der vom Kirchenrat festgelegten Gebührenordnung.
 
-# 5. AV-Medienstelle
+<sup>4</sup> Der Medienverleih ist für die Thurgauer Kirchgemeinden beider Konfessionen und deren Beauftragte sowie für Dritte kostenlos. \*
 
-###### § 18 Aufgaben, Kosten
+# 5. … \*
 
-<sup>1</sup> Die Landeskirche unterhält eine AV-Medienstelle mit folgenden Aufgaben:
+###### § 18 \* …
 
-- 1. Unterhalt einer Sammlung von Fachliteratur und audiovisuellen Medien zur Unterstützung von Religions- und Bibelunterricht, Erwachsenenbildung und Jugendarbeit sowie für Liturgie, Verkündigung und Diakonie
-- 2. Medienverleih und Medienberatung
-- 3. Fortbildungs- und Visionierungsangebote
-- 4. Zusammenarbeit mit andern Stellen.
+# 6. … \*
 
-<sup>2</sup> Die Kosten für die AV-Medienstelle werden von der Landeskirche getragen.
-
-<sup>3</sup> Die Dienstleistungen der AV-Medienstelle sind für die Thurgauer Kirchgemeinden beider Konfessionen und deren Beauftragte kostenlos. Dritte bezahlen in der Regel die vom Kirchenrat festgelegten Gebühren.
-
-# 6. Kommission für Katechese und AV-Medien
-
-###### § 19 Aufgaben, Konstituierung, Entschädigung
-
-<sup>1</sup> Der Kirchenrat bestellt eine Kommission für Katechese und AV-Medien. Sie unterstützt, fördert und kontrolliert die Tätigkeit der beiden Arbeitsstellen. Sie ist Beratungsorgan des Kirchenrates in Fragen des Religionsunterrichtes und des Mediendienstes.
-
-<sup>2</sup> Die Kommission besteht aus fünf bis sieben Mitgliedern, die vom Kirchenrat auf eine Amtsdauer von vier Jahren gewählt werden. Die Kommissionssitzungen finden in der Regel für die entsprechende Arbeitsstelle getrennt statt. Die Stellenleitung und falls angezeigt weitere Verantwortliche nehmen an den Sitzungen mit beratender Stimme teil.
-
-<sup>3</sup> Der Kirchenrat bestimmt das Kommissionspräsidium. Im übrigen konstituiert sich die Kommission selber.
-
-<sup>4</sup> Für die Entschädigung der Kommission sind die Bestimmungen der Besoldungsverordnung der Landeskirche[^5] massgebend.
+###### § 19 \* …
 
 # 7. Beschwerderecht
 
 ###### § 20 Beschwerden
 
-<sup>1</sup> Entscheide der Kirchenvorsteherschaften können im Sinne von §§ 48 ff. KOG[^6] an den Kirchenrat weitergezogen werden.
+<sup>1</sup> Entscheide der Kirchenvorsteherschaften können im Sinne von §§ 48 ff. KOG[^5] an den Kirchenrat weitergezogen werden.
 
-<sup>2</sup> Bezüglich den Entscheiden der Kommission für Katechese und AV-Medien sind die Bestimmungen von §§ 48 ff. KOG sinngemäss anwendbar.
+<sup>2</sup> … \*
 
 # 8. Schlussbestimmungen
 
 ###### § 21 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt auf den 1. August 2001 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2001 in Kraft. \*
 
 ###### § 22
 
@@ -225,10 +227,76 @@ Die Katholische Synode des Kantons Thurgau, gestützt auf die §§ 21 Ziffern 8 
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 14.12.2000 | 01.08.2001 | Erstfassung | 14/2001 |
+| § 1 | 15.06.2015 | 01.08.2016 | Titel geändert | 31/2016 |
+| § 1 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 1 Abs. 3 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 2 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 3 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 3 Abs. 2 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 3 Abs. 3 | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 4 | 15.06.2015 | 01.08.2016 | Titel geändert | 31/2016 |
+| § 4 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 4 Abs. 2 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 4 Abs. 3 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 4 Abs. 4 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 4 Abs. 5 | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 4 Abs. 6 | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 4 Abs. 7 | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 5 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 5 Abs. 3 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 6 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 6 Abs. 2 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 7 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 7 Abs. 2 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 8 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 8 Abs. 2 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 8 Abs. 3 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 8 Abs. 4 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 8 Abs. 5 | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 8 Abs. 6 | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 9 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 9 Abs. 2 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 10 Abs. 2 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 10 Abs. 3 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 11 | 15.06.2015 | 01.08.2016 | Titel geändert | 31/2016 |
+| § 11 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 12 | 15.06.2015 | 01.08.2016 | Titel geändert | 31/2016 |
+| § 12 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 12 Abs. 1, a) | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 12 Abs. 1, b) | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 12 Abs. 1, c) | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 12 Abs. 1, d) | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 12 Abs. 4 | 15.06.2015 | 01.08.2016 | aufgehoben | 31/2016 |
+| § 14 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 15 | 15.06.2015 | 01.08.2016 | Titel geändert | 31/2016 |
+| § 15 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 15 Abs. 3 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 15 Abs. 4 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 15 Abs. 5 | 15.06.2015 | 01.08.2016 | aufgehoben | 31/2016 |
+| § 16 | 15.06.2015 | 01.08.2016 | Titel geändert | 31/2016 |
+| § 16 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| Titel 4. | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 17 | 15.06.2015 | 01.08.2016 | Titel geändert | 31/2016 |
+| § 17 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 17 Abs. 1, 1. | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 17 Abs. 1, 2. | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 17 Abs. 1, 3. | 15.06.2015 | 01.08.2016 | aufgehoben | 31/2016 |
+| § 17 Abs. 1, 5. | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 17 Abs. 1, 6. | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 17 Abs. 1, 7. | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 17 Abs. 1, 8. | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 17 Abs. 1, 9. | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| § 17 Abs. 2 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
+| § 17 Abs. 4 | 15.06.2015 | 01.08.2016 | eingefügt | 31/2016 |
+| Titel 5. | 15.06.2015 | 01.08.2016 | aufgehoben | 31/2016 |
+| § 18 | 15.06.2015 | 01.08.2016 | aufgehoben | 31/2016 |
+| Titel 6. | 15.06.2015 | 01.08.2016 | aufgehoben | 31/2016 |
+| § 19 | 15.06.2015 | 01.08.2016 | aufgehoben | 31/2016 |
+| § 20 Abs. 2 | 15.06.2015 | 01.08.2016 | aufgehoben | 31/2016 |
+| § 21 Abs. 1 | 15.06.2015 | 01.08.2016 | geändert | 31/2016 |
 
-[^1]: 188.21
-[^2]: Jetzt § 43 der Verordnung des Regierungsrates über die Volksschule, 411.111.
-[^3]: 188.21
-[^4]: 188.21
-[^5]: 188.211
-[^6]: 188.21
+[^1]: RB 188.21
+[^2]: RB 411.111
+[^3]: RB 188.21
+[^4]: RB 188.21
+[^5]: RB 188.21
