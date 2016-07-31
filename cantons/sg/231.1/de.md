@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/1763/show_as_json"
+version: "2016-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/2130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15661"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Berufsbildung
 
 (EG-BB)
 
-vom 23.09.2007 (Stand 01.01.2015)
+vom 23.09.2007 (Stand 01.08.2016)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -58,6 +58,12 @@ als Gesetz:[^3]
 ###### Art. 4 Lehrwerkstätten
 
 <sup>1</sup> Der Kanton kann Lehrwerkstätten für Bekleidungsgestalterinnen und Bekleidungsgestalter sowie für Gestalterinnen und Gestalter führen.
+
+<sup>2</sup> Die zuständige Stelle des Kantons regelt Organisation, Aufnahmeverfahren und Promotion, soweit diese nicht durch Bundesrecht geregelt sind.
+
+###### Art. 4a\* Informatikmittelschule
+
+<sup>1</sup> Der Kanton kann eine Informatikmittelschule für die berufliche Grundbildung in Informatik mit Berufsmaturität technischer Richtung führen.
 
 <sup>2</sup> Die zuständige Stelle des Kantons regelt Organisation, Aufnahmeverfahren und Promotion, soweit diese nicht durch Bundesrecht geregelt sind.
 
@@ -360,11 +366,17 @@ als Gesetz:[^3]
 
 <sup>2</sup> Vorbehalten bleiben interkantonale Vereinbarungen.
 
+## (5.4.) 4. Informatikmittelschule\*
+
+###### Art. 39a\* Gebühren und Schulgelder
+
+<sup>1</sup> Gebühren und Schulgelder an einer Informatikmittelschule richten sich nach dem Mittelschulgesetz vom 12. Juni 1980[^21].
+
 # (6.) VI. Rechtspflege
 
 ###### Art. 40 Grundsatz
 
-<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^21], soweit dieser Erlass nichts anderes bestimmt.
+<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^22], soweit dieser Erlass nichts anderes bestimmt.
 
 ###### Art. 41 Rekurs a) Rektorin oder Rektor
 
@@ -394,17 +406,17 @@ als Gesetz:[^3]
 
 ###### Art. 45 Akteneinsicht im Strafverfahren
 
-<sup>1</sup> Die Strafbehörden gewähren der zuständigen Stelle des Kantons Akteneinsicht in Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes.[^22]
+<sup>1</sup> Die Strafbehörden gewähren der zuständigen Stelle des Kantons Akteneinsicht in Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes.[^23]
 
 # (7.) VII. Schlussbestimmungen
 
-###### Art. 46 [^23]
+###### Art. 46 [^24]
 
-###### Art. 47 [^24]
+###### Art. 47 [^25]
 
 ###### Art. 48 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung vom 19. Juni 1983[^25] wird aufgehoben.
+<sup>1</sup> Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung vom 19. Juni 1983[^26] wird aufgehoben.
 
 ###### Art. 49 Vollzugsbeginn
 
@@ -412,7 +424,7 @@ als Gesetz:[^3]
 
 ###### Art. 50 Referendum
 
-<sup>1</sup> Dieser Beschluss untersteht dem obligatorischen Finanzreferendum.[^26]
+<sup>1</sup> Dieser Beschluss untersteht dem obligatorischen Finanzreferendum.[^27]
 
 nGS 42-115
 
@@ -422,6 +434,7 @@ nGS 42-115
 |---|---|---|---|---|
 | Erlass | Grunderlass | 42-115 | 23.09.2007 | 01.01.2008 |
 | Art. 1, Abs. 1, c) | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
+| Art. 4a | eingefügt | 2016-071 | 09.08.2016 | 01.08.2016 |
 | Art. 9, Abs. 2 | geändert | 2014–051 | 29.04.2014 | 01.08.2014 |
 | Art. 18 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Gliederungstitel 4.1 | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
@@ -430,6 +443,8 @@ nGS 42-115
 | Art. 36 | geändert | 47–43 | 31.01.2012 | *keine Angabe* |
 | Art. 36a | eingefügt | 47–43 | 31.01.2012 | *keine Angabe* |
 | Art. 37a | eingefügt | 2014-066 | 05.08.2014 | 01.01.2015 |
+| Gliederungstitel 5.4. | eingefügt | 2016-071 | 09.08.2016 | 01.08.2016 |
+| Art. 39a | eingefügt | 2016-071 | 09.08.2016 | 01.08.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -445,6 +460,9 @@ nGS 42-115
 | 29.04.2014 | 01.08.2014 | Art. 27a | eingefügt | 2014–051 |
 | 29.04.2014 | 01.08.2014 | Art. 27b | eingefügt | 2014–051 |
 | 05.08.2014 | 01.01.2015 | Art. 37a | eingefügt | 2014-066 |
+| 09.08.2016 | 01.08.2016 | Art. 4a | eingefügt | 2016-071 |
+| 09.08.2016 | 01.08.2016 | Gliederungstitel 5.4. | eingefügt | 2016-071 |
+| 09.08.2016 | 01.08.2016 | Art. 39a | eingefügt | 2016-071 |
 
 [^1]: ABl 2006, 2733 ff.
 [^2]: Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (SR 412.10; abgekürzt BBG); eidgenössische Verordnung über die Berufsbildung vom 19. November 2003 (SR 412.101; abgekürzt BBV).
@@ -466,9 +484,10 @@ nGS 42-115
 [^18]: Art. 9 Abs. 3 dieses Erlasses.
 [^19]: Vgl. Art. 6 ff. StipG, sGS 211.5.
 [^20]: Art. 45 BBG, SR 412.10.
-[^21]: sGS 951.1.
-[^22]: SR 412.10.
-[^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^21]: sGS 215.1.
+[^22]: sGS 951.1.
+[^23]: SR 412.10.
 [^24]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^25]: nGS 36–76 (sGS 231.1)
-[^26]: Art. 6 RIG, sGS 125.1.
+[^25]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^26]: nGS 36–76 (sGS 231.1)
+[^27]: Art. 6 RIG, sGS 125.1.
