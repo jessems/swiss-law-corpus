@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.311.1"
 title: "Règlement concernant l’organisation des études au Lycée cantonal"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/49167/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/49168/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9280"
 format: "pdf"
 ---
@@ -158,12 +158,15 @@ des disciplines
 
 Art. 10 Les possibilités de choix offertes aux élèves sont réglées par
 les conditions suivantes :
-1. pour la deuxième langue nationale, le choix de l'italien nécessite
+1.
+
+pour la deuxième langue nationale, le choix de l'italien nécessite
 d'avoir suivi un cours d'italien à l'école secondaire ou d'être
 italophone ou de choisir l'allemand comme option spécifique ou de
 provenir d'un établissement où l'allemand n'est pas enseigné;
-2. pour la troisième langue, le choix de l'anglais, de l'italien, du latin
-ou du grec nécessite d’avoir suivi les cours dispensés à l'école
+11)
+2. pour la troisième langue, le choix de l'anglais, de l'italien ou du
+latin nécessite d’avoir suivi les cours dispensés à l'école
 secondaire dans la discipline considérée;
 3. une langue étudiée comme discipline fondamentale ne peut pas
 être choisie comme option spécifique;
@@ -173,9 +176,9 @@ spécifique et comme option complémentaire;
 3
 
 412.311.1
-5. pour l'option spécifique, le choix du latin ou du grec nécessite
-d’avoir suivi les cours dispensés à l'école secondaire dans la
-discipline considérée;
+5.11) pour l'option spécifique, le choix du latin nécessite d’avoir suivi les
+cours dispensés à l'école secondaire dans la discipline
+considérée;
 6. le choix d'une option spécifique dans le domaine des sciences
 exclut le choix de l'option complémentaire "applications des
 mathématiques";
@@ -184,33 +187,42 @@ mathématiques";
 8. le choix de l'option spécifique "musique" postule celui des "arts
 visuels" comme discipline fondamentale;
 9. le choix d'une option spécifique dans le domaine des arts exclut
-celui des arts visuels, de la musique, du théâtre et du sport comme
-option complémentaire.
-Art. 116) La répartition hebdomadaire des disciplines durant les trois
+celui des arts visuels, de la musique, du théâtre et du sport
+comme option complémentaire.
+Art. 116)11) La répartition hebdomadaire des disciplines durant les trois
 années de cursus du Lycée s'établit comme il suit :
 
 Répartition
 hebdomadaire
 des disciplines
 
+2e
+non
+bilingue
+
+2e
+bilingue
+
 3e
-
-4
-
-4
-
-5
-
-3
-
-3
-
-5
+non
+bilingue
 
 Français
 
+4
+
+4
+
+5
+
 Allemand
 Italien
+
+3
+
+3
+
+5
 
 Italien
 Anglais
@@ -224,74 +236,99 @@ Grec
 4
 
 Mathématiques
-Physique
 
 5
-2
 
 3
-2
 
 4
-0
 
-Chimie
-Biologie
+Physique
 
 2
-2
 
-2
 2
 
 0
-0
 
-Mathématiques
-& Sciences
+Mathématiques &
+Sciences
 expérimentales
 
 Langue 1
 
-2e
+1e
+bilingue
 
 Langue 2
 
 1e
+non
+bilingue
 
 Langue 3
 
 Disciplines
 fondamentales
 
-Options spécifiques
+Physique en allemand
 
-Options
-complémentaires
+3
 
-Allemand
-Italien
-Anglais
-Latin
-Grec
-Espagnol
-Physique / Application
-des mathématiques1)
+2
 
-Chimie – Biologie1)
-
-Application des
-mathématiques
-Physique
-Informatique
-Chimie
-Biologie
+3e
+bilingue
 
 4
 
-1
+2
+
+Biologie
 
 2
+
+2
+
+0
+
+Chimie
+
+2
+
+2
+
+0
+
+4
+
+412.311.1
+
+Disciplines
+fondamentales
+
+1e
+bilingue
+
+1
+
+Histoire en allemand
+
+2e
+non
+bilingue
+
+2e
+bilingue
+
+3e
+non
+bilingue
+
+2
+2
+
+3
 
 2
 
@@ -320,113 +357,137 @@ Géographie + Sciences
 
 1
 
-Arts
-
-Arts visuels ou musique2)
+Arts visuels ou musique
 
 2
 
 2
+
+0
+
+Arts visuels ou musique en
+allemand
+
+3
 
 0
 
 Disciplines
 cantonales
 
+2
+
 Philosophie ou
+
+0
+
+2
+
+2
+
 Mathématiques et
+
+0
+
+2
+
+0
+
 Philosophie
 
 0
-0
+
 0
 
-2
-2
-0
-
-2
-0
 2
 
 Option spécifique
-Option complémentaire
-
-5
-0
 
 4
-2
+
+4
 
 6
-3
 
-Education physique
-
-2
-
-2
-
-2
-
-Travail de maturité
+Option complémentaire
 
 0
 
-0.5
+2
 
-0.5
+3
 
+Education physique et
+sportive
+
+2
+
+2
+
+2
+
+Philosophie en allemand
+
+0
+
+Education physique et
+sportive en allemand
+Travail de maturité
 Total
+
+Options
+spécifiques
+scientifiques
+
+0
+
+2
+0
+34
+
+3
+
+2
+
+2
+0.5
+
+0.5
+36
+
+3e
+bilingue
+
+2
+
+Options
+
+Arts
 
 Sciences
 humaines
 
 Histoire
 
-Options
+1e
+non
+bilingue
 
-412.311.1
+35.5
 
-Options
-spécifiques
-scientifiques
+37.5
 
-35
+34.5
 
-35.5 34.5
-
-Histoire
-Géographie
-Economie - Droit
-
-Economie - Droit
-
-Science des
-religions
-Arts visuels
-Musique
-Théâtre
-
-Arts visuels
-Musique
-Théâtre
-
-Sport
-
-1) Ces options spécifiques intègrent un cours de
-mathématiques
-2) A cela s'ajoute, pour la musique, une heure
-hebdomadaire de pratique instrumentale ou
-chorale
+36.5
 
 Art. 12 1 Les options spécifiques d'orientation scientifique regroupent
 dans une approche décloisonnée plusieurs disciplines selon la
-répartition suivante6) :
+répartition suivante6)11) :
 a) Option spécifique "Physique et applications des mathématiques"
 
 Physique
-Applications mathématiques
+Application des mathématiques
 Mathématiques
 
 1e
@@ -436,44 +497,47 @@ Mathématiques
 3e
 
 2
-2
-1
-
-2
-2
-2
-
-3
-2
-1
-
-1e
-
-2e
-
-3e
-
-3
-2
 0
-
-2
-2
 2
 
 2
+2
+2
+
 3
+2
 1
 
+5
+
+412.311.1
 b) Option spécifique "Biologie et chimie"
 
 Biologie
 Chimie
 Mathématiques
+Biochimie
 
-5
+1e
 
-412.311.1
+2e
+
+3e
+
+2
+2
+0
+0
+
+2
+2
+2
+0
+
+2
+2
+1
+1
 
 2 Le choix d'une option spécifique d'orientation scientifique entraîne en
 
@@ -489,10 +553,9 @@ cours
 de
 
 Art. 13 1 Les élèves qui ont choisi la musique en qualité de discipline
-fondamentale, d'option spécifique ou d'option complémentaire suivent,
-en supplément de l'enseignement figurant à la grille horaire, un
-enseignement de musique instrumentale pour l'instrument de leur
-choix.
+fondamentale ou d'option spécifique suivent, en supplément de
+l'enseignement figurant à la grille horaire, un enseignement de musique
+instrumentale pour l'instrument de leur choix.11)
 2 Le Lycée assure un enseignement de la musique instrumentale pour
 
 un ensemble déterminé d'instruments à raison d'une demi-leçon
@@ -501,59 +564,62 @@ hebdomadaire par élève.
 
 Les élèves peuvent suivre l'enseignement de la musique
 instrumentale en dehors du Lycée pour autant qu'ils puissent ainsi
-acquérir un niveau d'aptitudes au moins analogue à celui qui est
-assuré au Lycée. Ils reçoivent à ce titre une indemnité forfaitaire
-annuelle dont le montant est fixé par le Département.6)
+acquérir un niveau d'aptitudes au moins analogue à celui qui est assuré
+au Lycée. Ils reçoivent à ce titre une indemnité forfaitaire annuelle dont
+le montant est fixé par le Département.6)
 4 Les élèves peuvent suivre les cours de la chorale qui est considérée
 
 comme instrument de leur choix.7)
 Education
 physique
 
-Art. 14 1 L'enseignement de l'éducation physique est obligatoire pour
-tous les élèves, les cas de dispense temporaire ou durable demeurant
-réservés sur la base de certificats médicaux appropriés.
+Art. 1411) 1 L'enseignement de l'éducation physique et sportive est
+obligatoire pour tous les élèves, les cas de dispense temporaire ou
+durable demeurant réservés sur la base de certificats médicaux
+appropriés.
 2
 
 Les résultats obtenus par les élèves en éducation physique et
-sportive donnent lieu à l'inscription d'une note dans le bulletin
-semestriel. Cette note compte pour la promotion des élèves. 6)
-3
-
-Au cas où un élève ne pourrait pas suivre les cours d'éducation
-physique pour des raisons médicales, les professeurs mettent en
-place un programme spécial qui est évalué et compte pour la
-promotion.7)
-Art. 158)
+sportive donnent lieu à l'inscription d'une note dans le bulletin scolaire
+annuel. Cette note compte pour la promotion des élèves.
 
 6
 
 412.311.1
 
+3
+
+Au cas où un élève ne pourrait pas suivre les cours d'éducation
+physique et sportive pour des raisons médicales, les professeurs
+mettent en place un programme spécial qui est évalué et compte pour
+la promotion.
+Art. 158)
 Cours de base
 en anglais
 
 Art. 16 Les élèves qui n'ont choisi l'anglais ni comme discipline
-fondamentale ni comme option spécifique ont la possibilité de suivre
-un cours de base en anglais selon une dotation de deux leçons
+fondamentale ni comme option spécifique ont la possibilité de suivre un
+cours de base en anglais selon une dotation de deux leçons
 hebdomadaires annuelles.
 
 Cours facultatifs
 
 Art. 17 1 Les élèves ont la faculté de compléter leur programme
-obligatoire en choisissant un ou deux cours facultatifs, organisés par
-le Lycée lui-même ou en collaboration avec d’autres établissements.
+obligatoire en choisissant un ou deux cours facultatifs, organisés par le
+Lycée lui-même ou en collaboration avec d’autres établissements.
 2 Les cours facultatifs portent principalement sur des domaines qui ne
 
 sont enseignés ni comme discipline fondamentale, ni en option
 spécifique et ni en option complémentaire, à l'exception du théâtre qui
-peut être proposé sous la forme d'atelier préparant un spectacle. 6)
-3 L'inscription d'un élève à un cours facultatif l'engage pour toute la
+peut être proposé sous la forme d'atelier préparant un spectacle.6)
+3 L'inscription
 
+d'un élève à un cours facultatif l'engage pour toute la
 durée du cours ou, pour les cours qui s'étendent sur une année ou
 plus, pour une année complète.
-4 Les cours facultatifs peuvent être dispensés selon l'horaire annuel
+4
 
+Les cours facultatifs peuvent être dispensés selon l'horaire annuel
 traditionnel, mais aussi de manière concentrée ou irrégulière en cours
 d'année scolaire. Ils sont organisés en procédant au regroupement
 d'élèves de classes, de degrés, voire d'établissements différents.
@@ -571,39 +637,38 @@ Art. 18 1 Les normes en matière d'effectifs sont fixées de la manière
 suivante :
 1. pour les disciplines fondamentales, les effectifs des groupes se
 situent entre 15 et 23 élèves; cependant, en première année, une
-leçon de français est dispensée dans le cadre de sections de
-classe avec un effectif qui ne comptera pas moins de 6 élèves et
-pas plus de 13 élèves;
+leçon de français est dispensée dans le cadre de sections de classe
+avec un effectif qui ne comptera pas moins de 6 élèves et pas plus
+de 13 élèves;
+7
+
+412.311.1
 2.
+
+3.6)
+4.6)
+
 pour les options spécifiques, les effectifs des groupes se situent
 entre 8 et 20 élèves; cependant, pour les options spécifiques
 scientifiques, l'enseignement spécifique de la physique, de la
 biologie et de la chimie est dispensé sous la forme de travaux
 pratiques dans le cadre de sections de classe selon les effectifs
 prévus au chiffre 1;
-6)
-3.
 pour les options complémentaires, les effectifs des groupes se
 situent entre 8 et 16 élèves;
-7
+pour les cours facultatifs, un effectif minimal de 8 élèves par cours
+à l'ouverture de celui-ci est requis.
 
-412.311.1
-4.6)
+2 Les normes ci-dessus servent de référence pour la constitution initiale
 
-pour les cours facultatifs, un effectif minimal de 8 élèves par
-cours à l'ouverture de celui-ci est requis.
+des groupes; les fluctuations des effectifs durant le cursus d'études,
+notamment en fonction de départs ou de non-promotions, demeurent
+réservées.
+3 La direction du Lycée compose les groupes d'élèves en fonction de la
 
-2
-
-Les normes ci-dessus servent de référence pour la constitution
-initiale des groupes; les fluctuations des effectifs durant le cursus
-d'études, notamment en fonction de départs ou de non-promotions,
-demeurent réservées.
-3 La direction du Lycée compose les groupes d'élèves en fonction de
-
-la grille horaire, des choix des élèves et des normes ci-dessus. Elle
-veille à concilier le maintien d'une offre aussi large que possible avec
-les préceptes d’une gestion économe.
+grille horaire, des choix des élèves et des normes ci-dessus. Elle veille
+à concilier le maintien d'une offre aussi large que possible avec les
+préceptes d’une gestion économe.
 4 Pour assurer le maintien de certaines disciplines conformément aux
 
 normes ci-dessus, l'enseignement peut être organisé de manière
@@ -617,18 +682,17 @@ d'effectifs.6)
 SECTION 3 : Travail de maturité
 Généralités
 
-Art. 19 1 Dans le courant des deux années qui précèdent les
-examens de maturité, chaque élève doit effectuer, seul ou en groupe
-restreint, un travail de maturité. Ce travail donne lieu à une production
-assortie d’un commentaire écrit ainsi qu'à une soutenance orale
-devant un jury.
+Art. 19 1 Dans le courant des deux années qui précèdent les examens
+de maturité, chaque élève doit effectuer, seul ou en groupe restreint,
+un travail de maturité. Ce travail donne lieu à une production assortie
+d’un commentaire écrit ainsi qu'à une soutenance orale devant un jury.
 2
 
 Le sujet du travail de maturité doit être original, à la portée d'un
 lycéen et d'une ampleur appropriée.
 Le travail de maturité tend à la mise en œuvre de méthodes de
-recherche, à la promotion d'approches transdisciplinaires et, autant
-que possible, au développement du travail en groupe.
+recherche, à la promotion d'approches transdisciplinaires et, autant que
+possible, au développement du travail en groupe.
 3
 
 8
@@ -640,7 +704,7 @@ de maturité
 
 Art. 20 1 Les élèves effectuent leur travail de maturité dans une
 discipline enseignée au Lycée cantonal dont ils suivent ou ont suivi
-l'enseignement durant une année au moins. 6)10)
+l'enseignement durant une année au moins.6)10)
 2
 
 Durant le premier semestre de deuxième année, les groupes de
@@ -728,35 +792,28 @@ responsable procède avec les élèves à une évaluation intermédiaire.
 L'évaluation du travail de maturité et de sa soutenance orale est
 opérée au moyen du barème habituel des notes, 6 étant la meilleure
 et 1 la plus mauvaise; l'usage des demi-points est autorisé.6)
-5 L'élève ou le groupe d'élèves dont le travail de maturité a été évalué
-
-au moyen d'une note inférieure à 4 peut présenter un complément à
-son travail de maturité sur la base de corrections. Ce complément
-débouche sur une nouvelle évaluation qui revêt alors un caractère
-définitif.6)
+5 …12)
 6 …8)
-
-10
-
-412.311.1
 
 Implication des
 professeurs
 
 Art. 24 1 Les professeurs participent de manière appropriée et
 équitable à l'accomplissement des travaux de maturité.
+
+10
+
+412.311.1
+
 2 La direction du Lycée veille à une répartition judicieuse des tâches
 
 occasionnées par les travaux de maturité.
-3 Les professeurs responsables de travaux de maturité sont mis au
+3 L'indemnité versée à l’éventuel expert extérieur prévu à l’article 23,
 
-bénéfice d'une leçon hebdomadaire annuelle d'allégement pour six
-travaux de groupes et/ou huit travaux individuels. L’éventuel expert
-extérieur prévu à l’article 23, alinéa 2, reçoit une indemnité
-conformément à l’ordonnance du 3 mai 1983 fixant l’indemnisation
-des experts et des membres des commissions d’examens des écoles
-cantonales relevant du Département de l’Education et des Affaires
-sociales5).
+alinéa 2, ainsi que l'allégement horaire des professeurs responsables
+de travaux de maturité sont réglés par l'ordonnance du 30 octobre
+2001 concernant les personnes associées aux examens des écoles
+moyennes5).11)
 SECTION 4 : Plan d’études
 Plan d’études
 
@@ -784,11 +841,6 @@ français afin de permettre la délivrance d'un certificat de maturité avec
 mention bilingue tel que prévu par l'article 18 du règlement sur la
 reconnaissance des certificats de maturité gymnasiale et par les
 recommandations de la commission suisse de maturité.
-
-11
-
-412.311.1
-
 2 Indépendamment de l'enseignement dans la langue concernée, la
 
 formule d'enseignement bilingue porte, sur les trois années du cursus
@@ -797,7 +849,12 @@ langue concernée et dans les disciplines réparties dans divers
 domaines.
 3 Les conditions particulières d'accès, d'études et de certification finale
 
-de cette formule sont fixées dans des directives du Département. 6)
+de cette formule sont fixées dans des directives du Département.6)
+
+11
+
+412.311.1
+
 Sportifs ou
 artistes de
 haut niveau
@@ -814,62 +871,72 @@ L'aménagement est décidé par le directeur général du Centre
 jurassien d'enseignement et de formation sur proposition de la
 direction du Lycée cantonal.6)
 SECTION 5 : Conditions de promotion et examens6)
-Notes
-semestrielles
+Notes du premier
+semestre
 
-Art. 29 1 Toutes les disciplines fondamentales, l'option spécifique et
-l'option complémentaire font l'objet d'une appréciation semestrielle
-inscrite dans le bulletin scolaire remis aux élèves à la fin de chaque
-semestre.6)
+Art. 2911) 1 Toutes les disciplines fondamentales, l'option spécifique et
+l'option complémentaire font l'objet d'une appréciation indicative
+inscrite dans le bulletin intermédiaire remis aux élèves à la fin du
+premier semestre.
 2
 
-Les résultats scolaires du semestre sont appréciés au moyen de
-l'échelle de notes de 1 à 6, la note 6 étant la meilleure. Les notes sont
-exprimées en points et en demi-points.
+Les résultats scolaires sont appréciés au moyen de l'échelle de
+notes de 1 à 6, la note 6 étant la meilleure. Les notes sont exprimées
+au dixième de points.
 3
 
 Les notes 4 à 6 sanctionnent des résultats suffisants, les notes
 inférieures à 4 des résultats insuffisants.
-4
+4 La moyenne des disciplines regroupant plusieurs branches résulte
 
-La moyenne semestrielle des disciplines regroupant plusieurs
-branches résulte de la moyenne arithmétique des notes semestrielles
-de chacune des branches de la discipline pondérées selon la dotation
-en leçons hebdomadaires de ces branches durant le semestre
-concerné. Cette moyenne est arrondie au demi-point le plus proche.
-Si la partie décimale de la moyenne est 0.25 ou 0.75, on arrondit vers
-le haut.
+de la moyenne arithmétique des notes obtenues dans chacune des
+branches de la discipline pondérées selon la dotation en leçons
+hebdomadaires de ces branches. Cette moyenne est exprimée au
+dixième de point. Elle est arrondie vers le haut à partir de 5 centièmes.
+Notes de
+promotion
+annuelle
+
+Art. 306)11) 1 La promotion annuelle des élèves est déterminée par la
+moyenne des notes de l'ensemble de l'année scolaire obtenues dans
+les disciplines fondamentales énumérées à l'article 7, ainsi que dans
+l'option spécifique et dans l'option complémentaire. Cette moyenne est
+arrondie au demi-point le plus proche. Si la partie décimale de la
+moyenne est 0.25 ou 0.75, on arrondit vers le haut.
+2 A la fin de l'année scolaire, un bulletin scolaire annuel indiquant au
+
+minimum toutes les notes de promotion annuelle est remis aux élèves.
 
 12
 
 412.311.1
-
-Disciplines de
-promotion
-annuelle
-
-Art. 306) La promotion annuelle des élèves est déterminée par la
-moyenne des notes des deux bulletins semestriels obtenues dans les
-disciplines fondamentales énumérées à l'article 7, ainsi que dans
-l'option spécifique et dans l'option complémentaire.
 
 Bulletin suffisant
 
 Art. 316) La promotion annuelle est obtenue si, pour l'ensemble des
 disciplines de promotion, toutes les conditions suivantes sont
 remplies :
-1. le double de la somme de tous les écarts vers le bas par rapport à
-la note 4 n'est pas supérieur à la somme simple de tous les écarts
-vers le haut par rapport à cette même note;
-2. quatre notes annuelles au plus sont inférieures à 4;
-3. aucune note n'est inférieure à 2.
+1.
 
+le double de la somme de tous les écarts vers le bas par rapport
+à la note 4 n'est pas supérieur à la somme simple de tous les
+écarts vers le haut par rapport à cette même note;
+11)
+2.
+quatre notes de promotion annuelle au plus sont inférieures à 4;
+3.
+aucune note n'est inférieure à 2;
+13)
+4.
+la somme des notes de promotion annuelle des disciplines
+langue 1, langue 2, mathématiques et option spécifique est de
+16 au moins.
 Promotion
 annuelle
 
 Art. 326) 1 Les décisions relatives à la promotion des élèves
-interviennent à la fin de chaque année et sont prises sur la base des
-bulletins scolaires semestriels.
+interviennent à la fin de chaque année et sont prises sur la base du
+bulletin scolaire annuel.11)
 2
 
 Les élèves qui ont obtenu des notes de promotion annuelle ne
@@ -1058,18 +1125,22 @@ d'une moyenne inférieure à 3.25;
 
 412.311.1
 b) au terme de la troisième année d'école de commerce :
- un total d'au moins 54 points par addition des notes semestrielles
-des deux bulletins pour les 6 disciplines suivantes : français,
-deuxième langue nationale, anglais, mathématiques, finances et
-comptabilité, économie et droit;
- pour les 6 disciplines précitées, pas plus de deux notes
+
+un total d'au moins 54 points par addition des notes
+semestrielles des deux bulletins pour les 6 disciplines
+suivantes : français, deuxième langue nationale, anglais,
+mathématiques, finances et comptabilité, économie et droit;
+
+pour les 6 disciplines précitées, pas plus de deux notes
 inférieures à 4;
- pour les disciplines de biologie, de chimie et de physique, pas
-plus de deux moyennes annuelles inférieures à 3.75 et pas plus
-d'une moyenne inférieure à 3.25;
- pour les disciplines de français, deuxième langue nationale et
+
+pour les disciplines de biologie, de chimie et de physique, pas
+plus de deux moyennes annuelles inférieures à 3.75 et pas
+plus d'une moyenne inférieure à 3.25;
+
+pour les disciplines de français, deuxième langue nationale et
 mathématiques, pas plus d'une moyenne annuelle inférieure à
-4.6.6)10)
+4.6)10)11)
 2 Dans le cadre de la voie longue, un élève n'est autorisé qu'à un seul
 
 redoublement.
@@ -1097,19 +1168,17 @@ l'année scolaire 2000-2001 pour les élèves de deuxième et troisième
 années du Lycée cantonal et durant l'année scolaire 2001-2002 pour
 les élèves de troisième année.
 
-17
-
-412.311.1
-
 Entrée en
 vigueur
 
 Art. 44 Le présent règlement prend effet le 1er août 2000.
 Delémont, le 17 janvier 2001
-
 DEPARTEMENT DE
 L’EDUCATION
 La Ministre : Anita Rion
+17
+
+412.311.1
 Disposition transitoires et finales de la modification du 11 juillet
 2008
 1 La présente modification entre en vigueur le 1 er août 2008.
@@ -1118,13 +1187,21 @@ Disposition transitoires et finales de la modification du 11 juillet
 scolaire 2008-2009 pour les élèves de deuxième et troisième années
 du Lycée cantonal et durant l'année scolaire 2009-2010 pour les
 élèves de troisième année.
+Disposition transitoires et finales de la modification du 7 juillet
+2016
+1 La présente modification entre en vigueur le 1 er août 2016.
+2 La modification des articles 23, alinéa 5, et 29 à 32 déploie ses effets
+
+pour les élèves qui débutent leurs études lycéennes à la rentrée 2016
+ou qui répètent leur première année. Pour les autres élèves, l'ancien
+droit est applicable jusqu'au 31 juillet 2020.
 
 1)
 
 RS 413.11
 RSJU 412.11
 3) RSJU 412.351
-5) RSJU 410.257
+5) RSJU 412.354
 6) Nouvelle teneur selon le ch. l du règlement du 11 juillet 2008, en vigueur depuis
 le 1er août 2008
 7) Introduit par le ch. l du règlement du 11 juillet 2008, en vigueur depuis le 1 er août
@@ -1135,6 +1212,12 @@ le 1er août 2008
 vigueur depuis le 1er août 2015
 10) Nouvelle teneur selon le ch. l du règlement du 5 juin 2015, en vigueur depuis le
 1er août 2015
+11) Nouvelle teneur selon le ch. I du règlement du 7 juillet 2016, en vigueur depuis le
+1er août 2016
+12) Abrogé par le ch. I du règlement du 7 juillet 2016, en vigueur depuis le 1 er août
+2016
+13) Introduit par le ch. I du règlement du 7 juillet 2016, en vigueur depuis le 1 er août
+2016
 2)
 
 18
