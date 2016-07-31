@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/78007/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/78009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15661"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zur Bundesgesetzgebung über die Berufsbildung
-vom 23. September 2007 (Stand 1. Januar 2015)
+vom 23. September 2007 (Stand 1. August 2016)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 3. Oktober 20061 Kenntnis genommen
@@ -94,6 +94,18 @@ Die zuständige Stelle des Kantons regelt Organisation, Aufnahmeverfahren und
 Promotion, soweit diese nicht durch Bundesrecht geregelt sind.
 2
 
+Art. 4a*
+
+Informatikmittelschule
+
+Der Kanton kann eine Informatikmittelschule für die berufliche Grundbildung in
+Informatik mit Berufsmaturität technischer Richtung führen.
+1
+
+Die zuständige Stelle des Kantons regelt Organisation, Aufnahmeverfahren und
+Promotion, soweit diese nicht durch Bundesrecht geregelt sind.
+2
+
 2. Brückenangebote
 Art. 5
 
@@ -110,8 +122,19 @@ c) den Integrationskurs. Vorbehalten bleibt der Integrationskurs für fremdsprac
 
 2
 
+4
+5
+6
+
+2
+
 Die Regierung erlässt ein Aufnahmekonzept.
 
+Vgl. Art. 17 Abs. 2 BBG.
+Vgl. Art. 12 BBG.
+sGS 213.1.
+
+231.1
 Sie kann die Zahl der Klassen beschränken, wenn die Nachfrage das Angebot an
 Ausbildungsplätzen übersteigt.
 3
@@ -123,22 +146,8 @@ Inhalt
 Das allgemeine Berufsvorbereitungsjahr und der Vorkurs für Gestaltung:
 a) erleichtern Jugendlichen mit Bedarf nach Unterstützung die Berufswahl;
 b) dienen der Eignungsabklärung;
+c) schaffen die Voraussetzungen für den Einstieg in eine berufliche Grundbildung.
 1
-
-4
-5
-6
-
-2
-
-Vgl. Art. 17 Abs. 2 BBG.
-Vgl. Art. 12 BBG.
-sGS 213.1.
-
-231.1
-c)
-
-schaffen die Voraussetzungen für den Einstieg in eine berufliche Grundbildung.
 
 Die Vorlehre erleichtert leistungswilligen Jugendlichen den Zugang zu einer
 Lehrstelle.
@@ -176,12 +185,21 @@ Die zuständige Stelle des Kantons kann die Führung der Ausbildungsgänge Dritt
 Art. 9
 1
 
+7
+8
+
 (2.4.)
 
 Grundsätze
 
 Der Kanton führt Berufsfachschulen. Die Regierung bestimmt die Standorte.
 
+Vgl. Art. 16 Abs. Bst. a und Art. 20 BBG.
+Vgl. Art. 20 Abs. 2 BBG.
+
+3
+
+231.1
 Die Berufsfachschule kann höhere Berufsbildung und Weiterbildung anbieten.
 Die zuständige Stelle des Kantons kann die Durchführung des Gestalterischen
 Vorkurses für Erwachsene einer Berufsfachschule übertragen.*
@@ -192,20 +210,13 @@ diese alle Lernenden im Kanton unterrichten und die Kosten in einem angemessenen
 3
 
 Art. 10
-1
-
-7
-8
 
 Zuteilung
 
+1
+
 Die zuständige Stelle des Kantons teilt die Lernenden den Berufsfachschulen zu.
-Vgl. Art. 16 Abs. Bst. a und Art. 20 BBG.
-Vgl. Art. 20 Abs. 2 BBG.
 
-3
-
-231.1
 2
 
 Sie hört die Organisationen der Arbeitswelt an.
@@ -253,6 +264,15 @@ Vorbehalten bleibt eine Mitfinanzierung durch den Kanton. Sie richtet sich nach
 Art. 32 dieses Erlasses.
 2
 
+9
+10
+
+4
+
+Vgl. Art. 32 BBV.
+Vgl. Art. 22 Abs. 3 und 4 BBG.
+
+231.1
 Art. 14
 
 Schulbetrieb
@@ -274,15 +294,6 @@ Lernende beachten die Vorschriften der Schulordnung und verhalten sich in
 Schule und Öffentlichkeit anständig und rücksichtsvoll.
 1
 
-9
-10
-
-4
-
-Vgl. Art. 32 BBV.
-Vgl. Art. 22 Abs. 3 und 4 BBG.
-
-231.1
 Sie achten Lehrpersonen sowie andere Lernende als Persönlichkeiten und unterlassen verletzende Äusserungen.
 2
 
@@ -321,6 +332,13 @@ nach Art. 9 Abs. 3 dieses Erlasses.
 
 Die Organisationen der Arbeitswelt sind angemessen vertreten.
 
+11
+
+Vgl. Art. 24 Abs. 5 Bst. b BBG.
+
+5
+
+231.1
 Art. 18*
 
 b) Aufgaben
@@ -335,13 +353,6 @@ Sie wählt die Rektorin oder den Rektor und ist für die Begründung des Arbeits
 des Arbeitsverhältnisses der Lehrpersonen kann im Schulreglement an untere Organe delegiert werden.
 3
 
-11
-
-Vgl. Art. 24 Abs. 5 Bst. b BBG.
-
-5
-
-231.1
 Schulreglement, Benützungsreglement und Wahl der Rektorin oder des Rektors
 bedürfen der Genehmigung durch das zuständige Departement.
 4
@@ -372,6 +383,13 @@ Die Anerkennung setzt voraus, dass bundesrechtliche Vorgaben, insbesondere die
 Anforderungen an die Berufsbildungsverantwortlichen und an das Bildungsangebot, eingehalten werden und die Mitwirkung im Qualifikationsverfahren sichergestellt ist.
 2
 
+12
+
+6
+
+Vgl. Art. 16 Abs. 2 Bst. a BBG.
+
+231.1
 5. Abschlussprüfung13
 Art. 21
 
@@ -389,17 +407,6 @@ Der Kanton trägt die Kosten für Organisation und Durchführung von Abschlusspr
 die Organisationen der Arbeitswelt durchgeführt werden.
 3
 
-12
-13
-14
-
-6
-
-Vgl. Art. 16 Abs. 2 Bst. a BBG.
-Vgl. Art. 33 ff. BBG.
-Vgl. Art. 37 ff. BBG.
-
-231.1
 Art. 22
 
 Wiederholung
@@ -435,6 +442,23 @@ Weiterbildung
 
 Der Kanton fördert die Weiterbildung durch Information und Beratung.
 
+13
+14
+15
+16
+17
+
+Vgl. Art. 33 ff. BBG.
+Vgl. Art. 37 ff. BBG.
+Vgl. Art. 33 BBV.
+Vgl. Art. 29 Abs. 1 der eidgenössischen Berufsmaturitätsverordnung vom 30. November 1998
+(SR 412.103.1).
+Vgl. Art. 42 ff. BBG, Art. 23 ff. BBV.
+
+7
+
+231.1
+
 IV. Berufs-, Studien- und Laufbahnberatung
 Art. 25
 
@@ -465,18 +489,6 @@ von Personen ohne anerkannten Abschluss auf der Sekundarstufe II sind unentgeltl
 
 Für weitere Angebote können Gebühren erhoben werden.
 
-15
-16
-17
-
-Vgl. Art. 33 BBV.
-Vgl. Art. 29 Abs. 1 der eidgenössischen Berufsmaturitätsverordnung vom 30. November 1998
-(SR 412.103.1).
-Vgl. Art. 42 ff. BBG, Art. 23 ff. BBV.
-
-7
-
-231.1
 IVbis. Gestalterischer Vorkurs für Erwachsene*
 Art. 27a*
 
@@ -501,6 +513,10 @@ Schulgeld
 Wer den Gestalterischen Vorkurs für Erwachsene absolviert, entrichtet ein Schulgeld von Fr. 6500.– (Vollzeit) und Fr. 9750.– (berufsbegleitend).
 1
 
+8
+
+231.1
+
 V. Finanzierung
 1. Kostenbeteiligung
 Art. 28
@@ -521,13 +537,6 @@ b) ausserkantonale Angebote
 Der Kanton trägt die Kosten für den ausserkantonalen obligatorischen Berufsfachschulunterricht und für den Besuch von interkantonalen Fachkursen.
 1
 
-18
-
-8
-
-Art. 9 Abs. 3 dieses Erlasses.
-
-231.1
 Art. 30
 
 Beiträge
@@ -558,6 +567,15 @@ Beiträge an ausserkantonale Angebote werden geleistet, wenn im Kanton kein
 gleichwertiges Angebot besteht. Massgebend ist der stipendienrechtliche Wohnsitz19 der Lernenden. Die zuständige Stelle des Kantons bezeichnet die beitragsberechtigten Angebote.
 2
 
+18
+19
+
+Art. 9 Abs. 3 dieses Erlasses.
+Vgl. Art. 6 ff. StipG, sGS 211.5.
+
+9
+
+231.1
 3
 
 Vorbehalten bleiben interkantonale Vereinbarungen.
@@ -576,13 +594,6 @@ b) zum Ausgleich regionaler Unterschiede beim Weiterbildungsangebot.
 
 Ein Beitrag beträgt höchstens 90 Prozent der Kosten.
 
-19
-
-Vgl. Art. 6 ff. StipG, sGS 211.5.
-
-9
-
-231.1
 Art. 33
 
 d) Ausbildung von Lehrpersonen
@@ -626,10 +637,13 @@ Der Kanton erhebt Gebühren zwischen 10 und 20 Prozent der Kosten für:
 a) …
 b) kantonale Lehrwerkstätten;
 c) Aufnahmeverfahren für den Berufsmaturitätsunterricht;
-d) Angebote an kantonalen Höheren Fachschulen. In begründeten Fällen kann
-auf die Erhebung einer Gebühr verzichtet werden.
 1
 
+10
+
+231.1
+d) Angebote an kantonalen Höheren Fachschulen. In begründeten Fällen kann
+auf die Erhebung einer Gebühr verzichtet werden.
 Für Frei- und Stützkurse kann er im Ausnahmefall Gebühren zwischen 10 und 20
 Prozent der Kosten erheben.
 2
@@ -641,9 +655,6 @@ Gebühren zwischen 15 und 30 Prozent der Kosten
 Der Kanton erhebt Gebühren zwischen 15 und 30 Prozent der Kosten für kantonale Brückenangebote.
 1
 
-10
-
-231.1
 Art. 37
 
 Gebühren von höchstens 50 Prozent der Kosten
@@ -685,6 +696,24 @@ Der Kanton erhebt vom Wohnortskanton oder von den Lernenden ein kostendeckendes 
 
 Vorbehalten bleiben interkantonale Vereinbarungen.
 
+20
+
+Art. 45 BBG, SR 412.10.
+
+11
+
+231.1
+4. Informatikmittelschule*
+Art. 39a*
+
+(5.4.)
+
+Gebühren und Schulgelder
+
+Gebühren und Schulgelder an einer Informatikmittelschule richten sich nach
+dem Mittelschulgesetz vom 12. Juni 198021.
+1
+
 VI. Rechtspflege
 Art. 40
 
@@ -693,19 +722,10 @@ Art. 40
 Grundsatz
 
 Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über die
-Verwaltungsrechtspflege vom 16. Mai 196521, soweit dieser Erlass nichts anderes
+Verwaltungsrechtspflege vom 16. Mai 196522, soweit dieser Erlass nichts anderes
 bestimmt.
 1
 
-20
-21
-
-Art. 45 BBG, SR 412.10.
-sGS 951.1.
-
-11
-
-231.1
 Art. 41
 
 Rekurs
@@ -740,6 +760,15 @@ b) Verfügungen über die Aufnahme in die Berufsmittelschule und den Ausschluss 
 c) Verfügungen über das Ergebnis der Abschlussprüfung der beruflichen Grundbildung und der Berufsmittelschule, einschliesslich Noten.
 1
 
+21
+22
+
+12
+
+sGS 215.1.
+sGS 951.1.
+
+231.1
 Art. 44
 
 Zivilrechtliche Streitigkeiten
@@ -753,25 +782,17 @@ Art. 45
 Akteneinsicht im Strafverfahren
 
 Die Strafbehörden gewähren der zuständigen Stelle des Kantons Akteneinsicht in
-Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes. 22
+Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes. 23
 1
-
-22
-
-12
-
-SR 412.10.
-
-231.1
 
 VII. Schlussbestimmungen
 Art. 46
 
-23
+24
 
 Art. 47
 
-24
+25
 
 Art. 48
 
@@ -780,7 +801,7 @@ Aufhebung bisherigen Rechts
 (7.)
 
 Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung vom
-19. Juni 198325 wird aufgehoben.
+19. Juni 198326 wird aufgehoben.
 1
 
 Art. 49
@@ -795,13 +816,15 @@ Vollzugsbeginn
 
 Referendum
 
-Dieser Beschluss untersteht dem obligatorischen Finanzreferendum. 26
+Dieser Beschluss untersteht dem obligatorischen Finanzreferendum. 27
 
 23
 24
 25
 26
+27
 
+SR 412.10.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 36–76 (sGS 231.1)
@@ -815,6 +838,7 @@ Art. 6 RIG, sGS 125.1.
 Bestimmung
 Erlass
 Art. 1, Abs. 1, c)
+Art. 4a
 Art. 9, Abs. 2
 Art. 18
 Gliederungstitel 4.1
@@ -823,22 +847,28 @@ Art. 27b
 Art. 36
 Art. 36a
 Art. 37a
+Gliederungstitel 5.4.
+Art. 39a
 
 Änderungstyp
 Grunderlass
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
 nGS-Fundstelle
 42-115
 2014–051
+2016-071
 2014–051
 47–31
 2014–051
@@ -847,10 +877,13 @@ nGS-Fundstelle
 47–43
 47–43
 2014-066
+2016-071
+2016-071
 
 Erlassdatum
 23.09.2007
 29.04.2014
+09.08.2016
 29.04.2014
 25.01.2011
 29.04.2014
@@ -859,10 +892,13 @@ Erlassdatum
 31.01.2012
 31.01.2012
 05.08.2014
+09.08.2016
+09.08.2016
 
 Vollzugsbeginn
 01.01.2008
 01.08.2014
+01.08.2016
 01.08.2014
 keine Angabe
 01.08.2014
@@ -871,6 +907,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2015
+01.08.2016
+01.08.2016
 
 Änderungstyp
 Grunderlass
@@ -879,6 +917,9 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -895,6 +936,9 @@ nGS-Fundstelle
 2014–051
 2014–051
 2014-066
+2016-071
+2016-071
+2016-071
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -908,6 +952,9 @@ Erlassdatum
 29.04.2014
 29.04.2014
 05.08.2014
+09.08.2016
+09.08.2016
+09.08.2016
 
 14
 
@@ -922,6 +969,9 @@ keine Angabe
 01.08.2014
 01.08.2014
 01.01.2015
+01.08.2016
+01.08.2016
+01.08.2016
 
 Bestimmung
 Erlass
@@ -934,3 +984,6 @@ Gliederungstitel 4.1
 Art. 27a
 Art. 27b
 Art. 37a
+Art. 4a
+Gliederungstitel 5.4.
+Art. 39a
