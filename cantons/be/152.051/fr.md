@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Harmonisierung amtlicher Register"
 lang: "fr"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/131336/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/131341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'harmonisation des registres officiels (OReg)
-du 12.03.2008 (état au 01.02.2016)
+du 12.03.2008 (état au 01.08.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2 à 4, 6, 14 et 15 de la loi du 28 novembre 2006 sur
@@ -441,8 +441,8 @@ militaires:
 1. * la Police cantonale, pour l’accomplissement des tâches qui lui sont
 confiées en vertu de l'article 1, alinéa 1 de la loi du 8 juin 1997 sur la
 police (LPol)1),
-2. * l’Office de la privation de liberté et des mesures d’encadrement, pour
-l’accomplissement de tâches d’exécution des peines,
+2. * l'Office de l'exécution judiciaire, pour l’accomplissement de tâches
+d’exécution des peines,
 3. * l’Office de la population et des migrations, pour la délivrance des
 documents d’identité et pour l’accomplissement des tâches qui lui incombent en matière d’état civil et du Service des migrations,
 4. * l’Office de la circulation routière et de la navigation, pour
@@ -2149,6 +2149,15 @@ Annexe 1
 
 Annexe 3
 
+08.06.2016
+08.06.2016
+
+01.08.2016
+01.08.2016
+
+Art. 14 al. 1, e, 2.
+Annexe 1
+
 modifié
 abrogé
 abrogé
@@ -2173,8 +2182,12 @@ Titre et contenu
 modifiés
 Titre et contenu
 modifiés
+modifié
+Contenu modifié
 
 16-001
+16-042
+16-042
 
 152.051
 
@@ -2417,6 +2430,7 @@ Art. 14 al. 1, e
 Art. 14 al. 1, e
 Art. 14 al. 1, e, 1.
 Art. 14 al. 1, e, 2.
+Art. 14 al. 1, e, 2.
 Art. 14 al. 1, e, 3.
 Art. 14 al. 1, e, 4.
 Art. 14 al. 1, e, 5.
@@ -2452,7 +2466,6 @@ Art. 14 al. 1, s
 Art. 14 al. 1, t
 Art. 14 al. 1, t
 Art. 14 al. 1, u
-Art. 14 al. 1, u
 
 09.12.2015
 09.12.2015
@@ -2462,6 +2475,7 @@ Art. 14 al. 1, u
 09.12.2015
 09.12.2015
 09.12.2015
+08.06.2016
 09.12.2015
 09.12.2015
 09.12.2015
@@ -2497,7 +2511,6 @@ Art. 14 al. 1, u
 29.10.2014
 09.12.2015
 29.10.2014
-09.12.2015
 
 Entrée en
 vigueur
@@ -2509,6 +2522,7 @@ vigueur
 01.02.2016
 01.02.2016
 01.02.2016
+01.08.2016
 01.02.2016
 01.02.2016
 01.02.2016
@@ -2544,7 +2558,6 @@ vigueur
 01.01.2015
 01.02.2016
 01.01.2015
-01.02.2016
 
 Modification
 
@@ -2558,16 +2571,17 @@ modifié
 modifié
 introduit
 introduit
-introduit
-introduit
-introduit
-modifié
-modifié
 modifié
 introduit
 introduit
 introduit
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
 introduit
 introduit
 abrogé
@@ -2593,7 +2607,6 @@ abrogé
 introduit
 abrogé
 introduit
-abrogé
 
 16-001
 16-001
@@ -2603,6 +2616,7 @@ abrogé
 16-001
 16-001
 16-001
+16-042
 16-001
 16-001
 16-001
@@ -2638,7 +2652,6 @@ abrogé
 14-99
 16-001
 14-99
-16-001
 
 152.051
 
@@ -2648,6 +2661,7 @@ Elément
 
 Décision
 
+Art. 14 al. 1, u
 Art. 14 al. 1, v
 Art. 14 al. 1, v
 Art. 14 al. 2
@@ -2691,96 +2705,95 @@ Art. 18 al. 2, h
 Art. 18 al. 2, h
 Art. 18 al. 2, i
 Art. 18 al. 2, k
-Art. 18 al. 3
 
-29.10.2014
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-26.10.2011
-09.12.2015
-01.07.2009
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-26.10.2011
-26.10.2011
 09.12.2015
 29.10.2014
 09.12.2015
 09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
 26.10.2011
 09.12.2015
 01.07.2009
 09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+26.10.2011
+26.10.2011
+09.12.2015
+29.10.2014
+09.12.2015
+09.12.2015
+26.10.2011
+09.12.2015
+01.07.2009
 09.12.2015
 09.12.2015
 09.12.2015
 
 Entrée en
 vigueur
-01.01.2015
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2012
-01.02.2016
-01.10.2009
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2012
-01.01.2012
 01.02.2016
 01.01.2015
 01.02.2016
 01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.10.2009
+01.10.2009
+01.10.2009
+01.10.2009
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
 01.01.2012
 01.02.2016
 01.10.2009
 01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.01.2012
+01.01.2012
+01.02.2016
+01.01.2015
+01.02.2016
+01.02.2016
+01.01.2012
+01.02.2016
+01.10.2009
 01.02.2016
 01.02.2016
 01.02.2016
@@ -2789,6 +2802,7 @@ Modification
 
 Référence ROB
 
+abrogé
 introduit
 abrogé
 modifié
@@ -2832,8 +2846,8 @@ introduit
 modifié
 introduit
 introduit
-modifié
 
+16-001
 14-99
 16-001
 16-001
@@ -2877,7 +2891,6 @@ modifié
 16-001
 16-001
 16-001
-16-001
 
 29
 
@@ -2887,6 +2900,7 @@ Elément
 
 Décision
 
+Art. 18 al. 3
 Art. 18 al. 3, a
 Art. 18 al. 3, b
 Art. 18 al. 3, c
@@ -2930,7 +2944,6 @@ Art. 22a
 Art. 22a al. 1
 Art. 23 al. 1
 Art. 23 al. 2, a
-Art. 23 al. 2, b
 
 09.12.2015
 09.12.2015
@@ -2971,8 +2984,8 @@ Art. 23 al. 2, b
 09.12.2015
 09.12.2015
 09.12.2015
-24.10.2012
 09.12.2015
+24.10.2012
 09.12.2015
 09.12.2015
 09.12.2015
@@ -3018,8 +3031,8 @@ vigueur
 01.02.2016
 01.02.2016
 01.02.2016
-01.01.2013
 01.02.2016
+01.01.2013
 01.02.2016
 01.02.2016
 01.02.2016
@@ -3028,6 +3041,7 @@ Modification
 
 Référence ROB
 
+modifié
 abrogé
 abrogé
 abrogé
@@ -3068,11 +3082,11 @@ modifié
 modifié
 abrogé
 introduit
-modifié
 modifié
 modifié
 modifié
 
+16-001
 16-001
 16-001
 16-001
@@ -3116,7 +3130,6 @@ modifié
 16-001
 16-001
 16-001
-16-001
 
 152.051
 
@@ -3126,6 +3139,7 @@ Elément
 
 Décision
 
+Art. 23 al. 2, b
 Art. 23 al. 2, c
 Art. 23 al. 5
 Art. 24 al. 2
@@ -3145,6 +3159,7 @@ Art. T1-1
 Annexe 1
 Annexe 1
 
+09.12.2015
 09.12.2015
 09.12.2015
 09.12.2015
@@ -3169,6 +3184,7 @@ vigueur
 01.02.2016
 01.02.2016
 01.02.2016
+01.02.2016
 01.09.2010
 01.02.2016
 01.02.2016
@@ -3185,16 +3201,19 @@ vigueur
 01.01.2015
 01.02.2016
 
+Annexe 1
 Annexe 2
 Annexe 2
 Annexe 3
 Annexe 3
 
+08.06.2016
 01.07.2009
 24.10.2012
 29.10.2014
 09.12.2015
 
+01.08.2016
 01.10.2009
 01.01.2013
 01.01.2015
@@ -3210,6 +3229,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -3223,12 +3243,14 @@ introduit
 Contenu modifié
 Titre et contenu
 modifiés
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
 Titre et contenu
 modifiés
 
+16-001
 16-001
 16-001
 16-001
@@ -3247,6 +3269,7 @@ modifiés
 10-60
 14-99
 16-001
+16-042
 09-81
 12-96
 14-99
@@ -3910,8 +3933,7 @@ Office de l'agriculture et de la nature
 
 L
 
-Office de la privation de liberté et des mesures
-d'encadrement
+Office de l'exécution judiciaire
 
 1.1
 Tribunaux civils et pénaux
@@ -3934,7 +3956,7 @@ Office d'informatique et d'organisation et Intendance des impôts, Support aux c
 
 Annexe 1 aux articles 2, alinéas 1 à 3, 4, alinéa 5, 6, alinéa 1, 7, alinéa 2 et 14, alinéa 1
 
-(état au 01.02.2016)
+(état au 01.08.2016)
 
 Droits d’accès à GERES
 
@@ -4800,8 +4822,7 @@ Office de l'agriculture et de la nature
 
 L
 
-Office de la privation de liberté et des mesures
-d'encadrement
+Office de l'exécution judiciaire
 
 Secrétariat général de l'INS
 
@@ -5287,8 +5308,7 @@ L
 
 L
 
-Office de la privation de liberté et des mesures
-d'encadrement
+Office de l'exécution judiciaire
 
 L
 
@@ -5475,7 +5495,7 @@ e
 26. Secrétariat général de l’INS
 27. Préfectures
 28. Tribunaux civils et pénaux
-29. Office de la privation de liberté et des mesures d'encadrement
+29. Office de l'exécution judiciaire
 30. Office de l’agriculture et de la nature
 31. Ligue bernoise contre le cancer, Screening du sein
 
