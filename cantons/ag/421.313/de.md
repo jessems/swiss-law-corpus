@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/6270/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/6274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. August 2015)
+Vom 27. Juni 2012 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -587,6 +587,10 @@ Beschluss
 02.07.2014
 21.01.2015
 11.02.2015
+09.12.2015
+27.01.2016
+08.06.2016
+08.06.2016
 
 Inkrafttreten
 01.08.2014
@@ -611,6 +615,10 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Element
 §4
@@ -635,6 +643,10 @@ Titel 2.6.
 Anhang 4
 Anhang 3
 Anhang 5
+Anhang 3
+Anhang 5
+Anhang 2
+Anhang 3
 
 Änderung
 Titel geändert
@@ -656,6 +668,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -683,6 +699,10 @@ AGS 2015/3-3
 AGS 2015/3-3
 AGS 2015/2-3
 AGS 2015/3-6
+AGS 2016/3-10
+AGS 2016/2-12
+AGS 2016/3-25
+AGS 2016/3-25
 
 13
 
@@ -706,10 +726,14 @@ Titel 2.6.
 § 35 Abs. 2
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 4
 Anhang 4
+Anhang 5
 Anhang 5
 Anhang 5
 
@@ -732,12 +756,16 @@ Beschluss
 26.03.2014
 26.03.2014
 25.06.2014
+08.06.2016
 26.03.2014
 21.01.2015
+09.12.2015
+08.06.2016
 26.03.2014
 02.07.2014
 26.03.2014
 11.02.2015
+27.01.2016
 
 Inkrafttreten
 01.08.2014
@@ -756,12 +784,16 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.09.2014
+01.08.2016
+01.08.2014
+01.08.2015
+01.08.2016
+01.08.2016
 01.08.2014
 01.08.2015
 01.08.2014
 01.08.2015
-01.08.2014
-01.08.2015
+01.08.2016
 
 Änderung
 Titel geändert
@@ -780,11 +812,15 @@ geändert
 aufgehoben
 eingefügt
 Inhalt geändert
+Inhalt geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 eingefügt
 Inhalt geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
@@ -804,12 +840,16 @@ AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/4-9
+AGS 2016/3-25
 AGS 2014/3-13
 AGS 2015/2-3
+AGS 2016/3-10
+AGS 2016/3-25
 AGS 2014/3-13
 AGS 2015/3-3
 AGS 2014/3-13
 AGS 2015/3-6
+AGS 2016/2-12
 
 421.313
 Anhang 1 1 (Stand 1. August 2013) 2
@@ -919,26 +959,24 @@ Lehrplan Volksschule
 
 Kindergarten
 
-Inkrafttreten: 1. September 2014 1
+Inkrafttreten: 1. August 2016
 
-1
+Anhang 2 zur Verordnung über die Volksschule vom 27. Juni 2012 (SAR 421.313)
 
-AGS 2014/4-9
-
-SAR 421.313
+421.313
 
 Herausgeber
-
 Departement Bildung, Kultur und Sport
 Abteilung Volksschule
 Bachstrasse 15
 5001 Aarau
 Copyright
-© 2014 Kanton Aargau
+© 2016 Kanton Aargau
 
 2 von 56
 
 Inhaltsverzeichnis
+
 Einführung
 Vorwort
 Gesetzliche Grundlagen für den Kindergarten im Kanton Aargau
@@ -1239,6 +1277,38 @@ soll die Lehrperson anregen, geeignete Mittel und Weg für die Kindergruppe
 und für einzelne Kinder zu suchen und zu finden. Die Anregungen sind als
 Impulse zu verstehen, das eigene Repertoire zu überprüfen und Einseitigkeiten zu vermeiden.
 
+Die Kinder werden im
+Erlernen von Mundart
+durch deren regelmässige
+Verwendung unterstützt.
+Sie lernen Unterschiede
+zwischen Mundart und
+Standardsprache
+wahrzunehmen.
+
+Die Unterrichtssprache im Kindergarten ist gemäss § 12a des Schulgesetzes grundsätzlich Mundart. Mit Unterrichtssprache ist jene Sprache gemeint,
+in welcher die Lehrperson mit den Schülerinnen und Schülern des Kindergartens im Unterricht spricht. Mit Mundart sind alle deutschschweizerischen
+und diejenigen nichtschweizerischen Mundarten mit alemannischem Ursprung gemeint. Die Kinder sind frei in der Verwendung der Sprachform
+Mundart oder Standardsprache (Hochdeutsch).
+Einzelne Unterrichtssequenzen in Hochdeutsch sind möglich; sie sollen aber
+beschränkt sein auf Situationen mit klarem Bezug zur hochdeutschen Sprache (zum Beispiel Reime, Verse, Geschichten, Lieder, Rollenspiele). Der
+Unterricht soll es zulassen, mit hochdeutschen Wörtern und Begriffen zu
+arbeiten oder die hochdeutsche Sprache gezielt einzusetzen, wenn es die
+sprachlichen Voraussetzungen der Kinder erfordern.
+Die Standardsprache soll dabei insbesondere im Zusammenhang mit folgenden beiden Grobzielen aus dem Bereich Sachkompetenz zum Einsatz
+kommen:
+−
+Begriffe aufbauen und differenzieren: Begriffe unterscheiden, zuordnen
+und richtig anwenden
+−
+Regeln der Umgangssprache erleben und anwenden: Mit Lauten und
+Worten experimentieren und spielen / Den Rhythmus der Sprache in
+Versen erleben
+Vorrangiges Ziel ist dabei die Vorbereitung auf die Unterrichtssprache in der
+Primarschule und das Wahrnehmen von Unterschieden zwischen Mundart
+und Standardsprache. Der Förderunterricht in DaZ kann in Standardsprache
+unterrichtet werden, wenn es im Hinblick auf den Übertritt in die Primarschule angezeigt ist.
+
 10 von 56
 
 Leitideen zur Selbstkompetenz
@@ -1246,6 +1316,7 @@ Leitideen zur Selbstkompetenz
 übernehmen und entsprechend zu handeln."
 
 Im Kindergarten stehen die folgenden Aspekte im Vordergrund:
+
 Die Kinder
 differenzieren
 elementare Fähigkeiten
@@ -1632,6 +1703,7 @@ Umsetzung
 - Andere Meinungen anhören und respektieren lernen
 - Sich immer besser in die Lage des Gegenübers versetzen können
 - Körperliche und psychische Grenzen respektieren lernen
+
 - Freude im Kindergartenalltag durch Geschichten, Lieder, Verse, Bilder
 erfahren und teilen
 - Trost-Lieder, -Verse und -Rituale kennen und in entsprechenden Situationen singen, durchführen oder aufsagen, einander trösten
@@ -1673,6 +1745,7 @@ lernen
 - Ein Zusammengehörigkeitsgefühl entwickeln und geniessen
 - Schutz und Hilfe in der Gemeinschaft erfahren und selber anbieten
 - Notwendige Regeln des Zusammenlebens anerkennen und einhalten
+
 - Aufgaben im Kindergartenalltag gemeinsam planen und ausführen
 - Grössere Aktivitäten wie Feste, Theateraufführungen und Elterneinladungen vorbereiten und durchführen
 - Spiele des gegenseitigen Kennenlernens, Namenspiele, StimmenErkennungsspiele, Merkspiele einüben
@@ -1711,6 +1784,7 @@ zur Umsetzung
 - Den Wissensstand des Gegenübers beim Erzählen zunehmend berücksichtigen lernen
 - Mit anderssprachigen Menschen kommunizieren
 - Einfache Gesprächsregeln einhalten
+
 - Einander Alltagserlebnisse, erfundene Geschichten, Witze erzählen
 - Geschichten, Szenen, Verse, Lieder mit verteilten Rollen nachspielen
 - Freies Rollenspiel, pantomimische Darstellung, Identifikation und Gespräch
@@ -1829,6 +1903,7 @@ zur Umsetzung
 - Offenheit andern gegenüber erhalten oder gewinnen
 - Gemeinsamkeiten und Verschiedenheiten der Geschlechter erleben und
 thematisieren
+
 - Menschen unterschiedlichen Alters, aus verschiedenen gesellschaftlichen
 Stellungen, mit Behinderungen, anderer Hautfarbe, aus verschiedenen Kulturen, mit anderen Religionen begegnen
 - Ausdrucksformen anderer Kulturen wie Musik, Tanz, Bild usw. kennen
@@ -1954,6 +2029,7 @@ zur Umsetzung
 diese wahrnehmen und verbalisieren
 - Grob-, fein- und graphomotorische Fertigkeiten weiterentwickeln
 - Regeln der Handhabung kennen lernen und umsetzen
+
 - Mit Ball, Seil, Reif, Stelzen usw. Erfahrungen sammeln, Spielformen kennen lernen
 - Sport- und Spielgeräte wie Bogenschaukel, Bänke, Klettergeräte, Schaukelringe usw. auf vielseitige Art und Weise nutzen
 - Mit Zeichen- und Malwerkzeugen verschiedene Darstellungsarten ausprobieren
@@ -2121,6 +2197,7 @@ zur Umsetzung
 - Laute und Lautverbindungen korrekt artikulieren
 - Den Rhythmus der Sprache in Versen erleben
 - Sich beim Verständigen an einfache Regeln halten
+
 - Mit Mundgeräuschen experimentieren und gestalten
 - Mit Zunge, Lippen, Atem spielerisch umgehen
 - Mit Lauten, Rhythmen und dem Tonfall der Sprache spielen
@@ -2159,6 +2236,7 @@ differenzieren
 - Eigene Vorhaben planen, beschreiben und realisieren
 - Zusammenhänge zwischen gleichartigen Problemen erkennen lernen
 - Entdeckungs- und Lösungswege beschreiben und vergleichen
+
 - Mit verschiedenen Materialien bauen: unterschiedliche Gebilde, Kugelbahnen usw.
 - Schwimm- und Flugfähigkeit verschiedener Materialien erforschen
 - Mit Fahr-, Roll-, Dreh- und Flugmechanismen experimentieren
@@ -2910,6 +2988,7 @@ Richtziel
 Grobziele
 
 Richtziel
+
 Grobziele
 
 Entscheidungsfähigkeit weiterentwickeln
@@ -2970,9 +3049,11 @@ Richtziel
 Grobziele
 
 Richtziel
+
 Grobziele
 
 Richtziel
+
 Grobziele
 
 Kommunikationsfähigkeit differenzieren
@@ -3016,6 +3097,7 @@ Richtziel
 Grobziele
 
 Richtziel
+
 Grobziele
 
 Richtziel
@@ -3070,6 +3152,7 @@ Lebensbereich korrekt benennen und anschaulich beschreiben
 54 von 56
 
 Richtziel
+
 Grobziele
 
 Regeln der Umgangssprache erleben und
@@ -3093,9 +3176,11 @@ differenzieren
 - Entdeckungs- und Lösungswege beschreiben und vergleichen
 
 Richtziel
+
 Grobziele
 
 Richtziel
+
 Grobziele
 
 Beziehungen und Gesetzmässigkeiten
@@ -3137,9 +3222,11 @@ Lehrplan Volksschule
 
 Primarschule und Oberstufe
 
-Inkrafttreten: 1. August 2015
+Inkrafttreten: 1. August 2016
 
-SAR 421.313
+Anhang 3 zur Verordnung über die Volksschule vom 27. Juni 2012 (SAR 421.313)
+
+421.313
 
 Herausgeber
 Departement Bildung, Kultur und Sport
@@ -3147,429 +3234,9 @@ Abteilung Volksschule
 Bachstrasse 15
 5001 Aarau
 Copyright
-© 2015 Kanton Aargau
+© 2016 Kanton Aargau
 
 2 von 2
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0I N H A L T 0000
-
-Inhaltsverzeichnis
-
-LEITIDEEN
-- Leitideen der Volksschule
-- Leitideen der Primarschule
-- Leitideen der Oberstufe
-LERNORGANISATION
-- Stundentafeln (Primar-, Real-, Sekundar-, Bezirksschule)
-- Bestimmungen zum Stundenplan
-- Erläuterungen zum Aufbau der Fachlehrpläne
-- Glossar
-DEUTSCH
-
-FREMDSPRACHEN
-- Französisch
-- Englisch
-- Italienisch
-- Latein
-MATHEMATIK
-
-REALIEN (PRIMAR- UND REALSCHULE)
-- Mensch und Zeit
-- Mensch und Raum
-- Mensch und Natur
-- Mensch und Technik
-- Mensch und Mitmensch
-- Mensch und Wirtschaft
-
-0Inhaltsverzeichnis
-
-1000000
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0I N H A L T 0000
-
-GESCHICHTE
-
-GEOGRAFIE
-
-BIOLOGIE
-
-PHYSIK
-
-CHEMIE
-
-ETHIK UND RELIGIONEN
-
-FACHBEREICH GESTALTEN
-- Bildnerisches Gestalten
-- Werken
-- Textiles Werken
-HAUSWIRTSCHAFT
-
-MUSIK
-
-BEWEGUNG UND SPORT
-
-FÄCHERÜBERGREIFENDE AUFGABEN
-- Gesundheitsförderung
-- Medienerziehung
-- Informatik
-- Berufswahlvorbereitung
-- Soziale Mitwelt
-
-0Inhaltsverzeichnis
-
-2000000
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0L E I T I D E E N 0000
-
-1. LEITIDEEN DER VOLKSSCHULE
-- Gesetzliche Grundlagen
-- Aufgaben der Volksschule
-- Didaktische Leitsätze
-
-2. LEITIDEEN FÜR DIE PRIMARSCHULE
-- Gesetzliche Grundlagen
-- Aufgaben der Primarschule
-
-3. LEITIDEEN DER OBERSTUFE
-- Gesetzliche Grundlagen
-- Aufgaben der Oberstufe
-
-0Leitideen
-
-0000000
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0L E I T I D E E N 0000
-
-Leitideen für die Volksschule
-
-GESETZLICHE GRUNDLAGE
-_________________________________________________________________________________________________________
-
-Die gesetzliche Grundlage bildet § 10 des Schulgesetzes vom 17. März
-1981.
-
-AUFGABEN DER VOLKSSCHULE
-_________________________________________________________________________________________________________
-
-Die Schule unterstützt die Kinder und Jugendlichen in ihrer geistigen,
-emotionalen, sozialen und motorischen Entwicklung und vermittelt ihnen
-eine breite Allgemeinbildung. Sie leistet einen Beitrag zur Persönlichkeitsbildung und zu einer aktiven und erfüllten Lebensgestaltung der
-Schülerinnen und Schüler. Die Primarschule macht die Kinder mit den
-Anforderungen der Schule und der Gesellschaft vertraut. Sie vermittelt
-grundlegende Kulturtechniken und gültige Ausdrucksformen für selbstständiges Denken und Handeln. Der Unterricht in der Oberstufe baut auf
-der Primarschule auf. In der Oberstufe erwerben sich die Schülerinnen
-und Schüler eine vertiefte Allgemeinbildung, die es ihnen ermöglicht, sich
-in allen wesentlichen Bereichen der Gesellschaft zurechtzufinden, wichtige Entwicklungen des Zeitgeschehens zu verstehen und aktiv am öffentlichen Leben teilzunehmen.
-
-Beitrag zur Persönlichkeitsbildung
-In einer zunehmend komplexer werdenden Welt, in der Kinder und Jugendliche mit vielfältigen Entscheidungssituationen, Ansprüchen und
-Möglichkeiten konfrontiert werden, trägt die Volksschule dazu bei, dass
-sie ihr gegenwärtiges und späteres Leben aktiv und erfüllt gestalten können. Die Volksschule soll beiden Geschlechtern ein Leben und Lernen
-ohne Benachteiligung ermöglichen, die Interessen von Mädchen und
-Knaben berücksichtigen und sie hinführen zu einem gleichberechtigten
-Zusammenleben.
-
-0Leitideen
-
-1000000
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0L E I T I D E E N 0000
-
-Die Eltern tragen die Verantwortung für die Erziehung ihrer Kinder und
-pflegen Kontakt zur Schule. Die Schule erfüllt ihren Erziehungs- und Bildungsauftrag in enger Zusammenarbeit mit dem Elternhaus. Sie unterstützt die Eltern in ihrem Erziehungsauftrag. Die gemeinsame Verantwortung setzt gegenseitiges Vertrauen voraus. Dies macht regelmässige
-Kontakte nötig. Die Lehrpersonen orientieren die Eltern über Leistungsänderungen und Verhaltensentwicklung ihrer Kinder. Persönlichkeitsbildend wirkt die Schule, indem die Lehrpersonen im Unterricht vor allem
-die folgenden Fähigkeiten ihrer Schülerinnen und Schüler fördern:
-Die Fähigkeit, die sich stellenden Lebensaufgaben mit Mut und Zuversicht anzugehen und zu bewältigen.
-Die Fähigkeit, die eigene Person und die eigenen Gefühle zu akzeptieren.
-Die Fähigkeit, Verantwortung für das eigene Handeln zu übernehmen,
-sich für das als gut Erkannte einzusetzen und sich dem negativ Beurteilten zu widersetzen.
-Die Fähigkeit, sich und andere zu verstehen, mit andern Menschen wirkungsvoll zusammenzuarbeiten, sich andern mitzuteilen, gegenüber Andersdenkenden und Benachteiligten Toleranz zu üben und Benachteiligten zu helfen.
-Die Fähigkeit, mit der natürlichen und kulturellen Umwelt sinnvoll und
-verantwortungsbewusst umzugehen.
-Die Fähigkeit, in seiner eigenen Umwelt schöpferisch und gestaltend tätig
-zu werden und Neuem offen zu begegnen.
-Die Fähigkeit, Meinungen und Urteile kritisch zu prüfen und dazu - eigene
-Wertungen zu entwickeln.
-Die Fähigkeit, selbstständig und kritisch zu lernen und sich dabei Erkenntnisse zu erwerben, die für die Lösung der im menschlichen Leben
-auftauchenden Probleme bedeutsam sind.
-
-0Leitideen
-
-2000000
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0L E I T I D E E N 0000
-
-Vermittlung der Grundausbildung
-Die Schülerinnen und Schüler stehen in einem Netz von Beziehungen zu
-ihrer natürlichen und kulturellen Mitwelt. Die Schule hat die Aufgabe, die
-Erfahrungen und Erlebnisse, die das Leben zufällig und ungeordnet darbietet, aufzunehmen und daraus Begriffe und Ordnungen zu entwickeln,
-die es Schülerinnen und Schülern erlauben, ihre Welt besser zu verstehen und verantwortlicher zu handeln.
-In den folgenden Lebensbereichen vermittelt die Volksschule Grundkenntnisse, -fähigkeiten und -fertigkeiten. Die genannten Lebensbereiche
-finden als Lernbereiche Eingang in den Unterricht.
-Lebensbereiche
-
-Lernbereiche
-
-Mit den Grundbedürfnissen des Alltags leben
-
-Sich ernähren, wohnen, arbeiten, sich kleiden,
-sich versorgen
-Sich pflegen, zur Gesundheit Sorge tragen, seine
-Anlagen und Kräfte gebrauchen, sich schöpferisch
-betätigen
-Sich andern mitteilen, mit andern zusammenarbeiten, eigene Interessen zugunsten des Gemeinwohls zurückstellen
-Die natürliche Umwelt kennen, sachgerecht mit ihr
-umgehen können und sie respektieren lernen
-Die kulturelle Umgebung kennen, Werte verstehen
-und unterscheiden lernen, die Vergangenheit zum
-besseren Verständnis der Gegenwart kennen,
-Lösungen für die Zukunft suchen
-Sich informieren, sich unterhalten, Informationen
-kritisch auswählen und verarbeiten
-Problemlösungsmuster kennen und Probleme
-lösen, mit Informationen umgehen (auswählen,
-verarbeiten, darstellen), mit der Technik und ihren
-Mitteln verantwortungsbewusst umgehen und ihre
-Möglichkeiten und Grenzen kennen
-
-Mit dem eigenen Selbst, den körperlichen und
-seelischen Anlagen und Kräften, seinen Ausdrucksmöglichkeiten leben
-In der Familie, in Gruppen, in der Öffentlichkeit, in
-der Demokratie, mit anderen Generationen leben
-Mit der Natur, mit den Tieren und Pflanzen leben
-Mit der Kultur, mit der Geschichtlichkeit leben
-
-Mit den Massenmedien
-Mit der Wissenschaft, mit der Technik, mit
-den Informations- und Kommunikationstechnologien
-leben
-
-In und mit der Schule leben
-
-Lernen als aktives Verarbeiten von Erfahrungen
-
-Mit der Freizeit leben
-In der Welt der Arbeit, der Industrie, der Wirtschaft
-leben
-In der einen Welt mit andern Kulturen und Sprachen leben
-
-Seine Lebensmöglichkeiten erweitern, sich erholen
-Sich in der Arbeitswelt orientieren, sich begründet
-für eine bestimmte Arbeit entscheiden
-Sich in fremden Sprachen verständigen können.
-Die eigenen Kulturerfahrungen relativieren, Differenzen aushalten, unterschiedliche Werte und
-Normen als gleichwertig akzeptieren
-Seinen Standort in der Welt kennen lernen
-
-Mit der Pluralität, mit dem Wandel der Werte und
-Normen leben
-Mit der Transzendenz leben
-
-Glaubenswerte kennen lernen, spüren, dass sich
-die Welt nicht allein rational verstehen lässt
-0Leitideen
-
-3000000
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0L E I T I D E E N 0000
-
-DIDAKTISCHE LEITSÄTZE
-_________________________________________________________________________________________________________
-
-Die Volksschule unterstützt die Persönlichkeitsentwicklung, indem das
-Lehren und Lernen sich an den folgenden Leitsätzen orientieren:
-Ganzheitliches Lernen
-In der Volksschule wird ein lebendiges Lernen gefördert, in dem Erleben,
-Handeln und Denken eine Einheit bilden. Im Unterricht sollen Lernerfahrungen möglich werden, welche die Schülerinnen und Schüler in geistiger, gefühlsmässiger und körperlicher Hinsicht fördern. Ein ganzheitlicher
-Unterricht spricht zugleich verschiedene Fähigkeiten der Kinder an.
-Die in der Schule dargestellten Weltausschnitte sind immer in einen für
-Schülerinnen und Schüler begreifbaren Lebens- und Situationszusammenhang einzubetten. Der Unterricht orientiert sich an den Interessen,
-Erfahrungen und Bedürfnissen der Schülerinnen und Schüler.
-Das Lernen zielt auf das Wahrnehmen und Erkennen von Zusammenhängen als auch auf grundlegende Einblicke durch Fragestellungen aus
-verschiedenen Blickrichtungen.
-Indem die Schule ganzheitliches Erleben und Verstehen ebenso fördert
-wie analytisches Denken, schafft sie die wesentliche Grundlage für das
-spätere Leben als Erwachsener in einer arbeitsteiligen und spezialisierten Gesellschaft.
-Selbsttätiges Lernen
-In der Volksschule wird die Eigentätigkeit der Schülerinnen und Schüler
-in allen Bereichen gefördert. Das Lernen der Schülerinnen und Schüler
-wird durch das Lehren der Lehrperson angeregt, begleitet, unterstützt
-und ergänzt. Die Schülerinnen und Schüler setzen sich in vielfältigen
-Formen mit Lerngegenständen auseinander. Sie erleben im eigenen Tun,
-wie sie Probleme angehen und lösen können und werden dadurch zu
-selbstständigem Weiterdenken motiviert.
-Gemeinschaftsbildendes Lernen
-In vielen Lebensbereichen ist der Mensch auf die Zusammenarbeit mit
-andern Menschen angewiesen. In der Volksschule lernen die Schülerinnen und Schüler, wie man wirkungsvoll mit andern zusammenarbeiten
-kann. Soziales und selbsttätiges Lernen werden gleichermassen gefördert.
-
-0Leitideen
-
-4000000
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0L E I T I D E E N 0000
-
-Fächerübergreifendes Lernen
-Schülerinnen und Schüler erleben ihre Umwelt nicht nach Fächern oder
-Themenschwer-punkten sortiert. Leicht ergibt der Fachunterricht für die
-Schülerinnen und Schüler ein unkoordiniertes Nebeneinander von Zielen
-und Inhalten.
-Im fächerübergreifenden Lernen wird ein Lerngegenstand aus der Perspektive verschiedener Fächer gemeinsam angegangen und bearbeitet.
-In dem von der Lehrperson gewählten Unterrichtsthema sollen sich Lernziele und Inhalte aus verschiedensten Fächern miteinander verknüpfen
-lassen. Die Lehrpersonen treffen Absprachen bezüglich der Inhalte, der
-Methoden und der Ziele.
-Exemplarisches Lernen
-Angesichts der Vielfalt der möglichen Themen in den Fachbereichen ist
-es nicht möglich, Vollständigkeit anzustreben. Der Unterricht orientiert
-sich an einer beispielhaften Auswahl wesentlicher Inhalte, aus der die
-Schülerinnen und Schüler Kenntnisse und Erkenntnisse gewinnen können. Notwendig sind Gründlichkeit und Vertiefung, damit daraus gewonnene Kenntnisse und Erkenntnisse auf ähnliche Problemstellungen und
-Erfahrungen übertragen werden können.
-Individualisierendes Lernen
-Lernschritte und Aufgabenstellungen sind so weit als möglich dem individuellen Entwicklungsstand und den Lernvoraussetzungen sowie den Anliegen und Interessen der Schülerinnen und Schüler anzupassen.
-Die Differenzierung des unterrichtlichen Angebots dient der optimalen
-Förderung der Schülerinnen und Schüler beim Erwerb von Fähigkeiten,
-Fertigkeiten, Kenntnissen und Haltungen sowie bei der Ausbildung von
-Selbstständigkeit und Kooperationsfähigkeit.
-Diese Anpassung des Unterrichts an die Schülerinnen und Schüler kann
-unterschiedliche Schwerpunkte und Ausmasse haben. Sie geht von der
-zeitlichen Passung (wer langsamer arbeitet, erhält mehr Zeit für die Ausführung der einzelnen Lernschritte) über die lernstrategische Passung (es
-werden je nach Lernvoraussetzung und Lerntyp unterschiedliche Lernschritte vorgeschlagen) bis zur Berücksichtigung unterschiedlicher Lernziele und unter-schiedlicher inhaltlicher Schwerpunkte.
-
-0Leitideen
-
-5000000
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0L E I T I D E E N 0000
-
-Leitideen für die Primarschule
-
-GESETZLICHE GRUNDLAGE
-_________________________________________________________________________________________________________
-
-Die gesetzliche Grundlage bildet § 19 des Schulgesetzes vom 17. März
-1981.
-
-AUFGABEN DER PRIMARSCHULE
-_________________________________________________________________________________________________________
-
-Das Kind erlebt in der Primarschule eine entscheidende Entwicklungsphase: Den Übergang von einer eher magischen, egozentrischen kindlichen Ausprägung zu einer eher objektiven und sachlichen Weltanschauung. Parallel dazu verläuft eine kontinuierliche Loslösung von der frühkindlichen Bindung an die Eltern.
-Die Primarschule muss am Anfang eine Übergangsphase bewältigen,
-nämlich den Einstieg in die Schule. In ihr wird das Kind allmählich mit den
-neuen Inhalten, Wertungen und Ordnungen vertraut. Die ursprüngliche
-Freude und Begeisterung der Kinder für das Entdecken und Lernen neuer Inhalte soll erhalten und verstärkt werden.
-Die Lehrperson als Bezugsperson und ihr Verhältnis zu den Schülerinnen
-und Schülern spielen in dieser Phase eine entscheidende Rolle. Die Primarschule soll deshalb den Wünschen des Kindes nach Zuwendung,
-Schutz, Geborgenheit und Anerkennung gerecht werden.
-Die Primarschule vermittelt den Schülerinnen und Schülern die Grundlagen der elementaren Kulturtechniken, des Lesens, Schreibens und
-Rechnens. In der Primarschule werden Schülerinnen und Schüler verschiedenster Herkunft und Begabung gemeinsam unterrichtet. Deshalb
-muss sie sich bemühen, allen Möglichkeiten individueller Begabung gerecht zu werden und allen Schülerinnen und Schülern bei der Entfaltung
-ihrer Persönlichkeit zu helfen. Dazu gehört auch die Auseinandersetzung
-mit Geschlechterbildern in der Schule mit der Absicht, Mädchen und
-Knaben auf ein gleichberechtigtes Zusammenleben hinzuführen.
-Die Primarschule ist auf eine ausgewogene Bildung der menschlichen
-Kräfte bedacht: Körper, Verstand, Gemüt, Wille, Gemeinschaftssinn sowie handwerkliche und künstlerisch-schöpferische Fähigkeiten sollen
-gleichermassen angeregt, gepflegt und gefördert werden. In der Primarschule werden die Schülerinnen und Schüler zunehmend selbstständiger
-und erwerben sich erste Arbeits- und Lerntechniken. Sie erweitern ihre
-Möglichkeiten, sich mit einem Partner oder einer Gruppe auseinander zu
-setzen. Sie lernen, mit der Umwelt sachgerecht und verantwortungsbewusst umzugehen.
-
-0Leitideen
-
-6000000
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0L E I T I D E E N 0000
-
-Leitideen für die Oberstufe
-
-GESETZLICHE GRUNDLAGE
-_________________________________________________________________________________________________________
-
-Die gesetzliche Grundlagen bilden die §§ 21 und 23 des Schulgesetzes
-vom 17. März 1981.
-
-AUFGABEN DER OBERSTUFE
-_________________________________________________________________________________________________________
-
-In der Oberstufe der Volksschule erwerben sich die Schülerinnen und
-Schüler eine vertiefte Allgemeinbildung, die es ihnen ermöglicht, sich in
-allen wesentlichen Bereichen der Gesellschaft zurechtzufinden, wichtige
-Entwicklungen des Zeitgeschehens zu verstehen und aktiv am öffentlichen Leben teilzunehmen.
-Die geistigen, gemüthaften und körperlichen Anlagen und Fähigkeiten
-der Schülerinnen und Schüler sollen gefördert und entwickelt werden.
-Insbesondere ist die Bereitschaft, selbstständig Neues zu lernen, zu pflegen. Schülerinnen und Schüler sind auf ein lebenslanges Lernen vorzubereiten. Die Auseinandersetzung mit Geschlechterbildern ist zu fördern:
-Mädchen und Knaben sind auf ein gleichberechtigtes Zusammenleben
-hinzuführen. Die Oberstufe leistet so einen wichtigen Beitrag zur Persönlichkeitsbildung.
-Verbunden mit den inhaltlichen Zielen der Lehrpläne sollen die Schülerinnen und Schüler vor allem zu Beginn der Oberstufe lernen, mit ihren
-Mitschülerinnen und Mitschülern umzugehen, sie zu verstehen, mit ihnen
-zu sprechen, gemeinsam eine Arbeit anzugehen und durchzuführen. Die
-Schülerinnen und Schüler lernen, wie man lernt, wie man Arbeiten effizient erledigt und wie man wirkungsvoll verschiedene Arbeitstechniken
-einsetzt.
-Später stehen die Selbstfindung und die Förderung der Selbstständigkeit
-im Vordergrund. Die Schülerinnen und Schüler befassen sich intensiv mit
-ihren Neigungen und Fähigkeiten und werden so fähig, sich begründet für
-einen Beruf oder eine weitere Ausbildung zu entscheiden. Sie lernen,
-übernommene Arbeiten selbstständig und auch partnerschaftlich (in
-Teamarbeit) zu erfüllen, sich für ihr Handeln Ziele zu setzen und zu kontrollieren, wie diese erreicht wurden. Die Schülerinnen und Schüler übernehmen so in zunehmendem Masse Verantwortung für ihr eigenes Lernen.
-
-0Leitideen
-
-7000000
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0L E I T I D E E N 0000
-
-Aufgaben der Realschule
-Die Realschule vermittelt den Schülerinnen und Schülern eine breite Allgemeinbildung und die Grundlagen für das Ergreifen einer Berufslehre.
-In der Realschule soll in besonderem Masse ein ganzheitliches, an den
-Bedürfnissen der Schülerinnen und Schüler orientiertes Lernen gepflegt
-werden, das ihnen hilft, sich gemäss den eigenen Neigungen und Fähigkeiten Ziele zu setzen und diese zu erreichen und somit Vertrauen in die
-eigene Lern- und Leistungsfähigkeit zu finden.
-Der Unterricht in der Realschule ist so zu gestalten, dass die Schülerinnen und Schüler in Ruhe die notwendigen Grundkenntnisse und fertigkeiten wiederholen und üben können, bis sie sicher darüber verfügen. Die dazu zur Verfügung stehenden Gestaltungselemente wie Schaffung von Freiräumen im Unterricht und Differenzierung des unterrichtlichen Angebots fördern und verstärken auch die Selbstfindung, die eigene
-Motivierung und die Sozialisation.
-Aufgaben der Sekundarschule
-Die Sekundarschule vermittelt den Schülerinnen und Schülern eine breite
-Allgemeinbildung und die Grundlagen für eine anspruchsvolle berufliche
-Ausbildung.
-Sie erwartet von ihren Schülerinnen und Schülern Lernfähigkeit, geistige
-Beweglichkeit, Abstraktionsfähigkeit sowie Fleiss und Ausdauer.
-Die Sekundarschule ermöglicht eine sehr variantenreiche Organisation
-des Unterrichts, die den zum Teil sehr verschiedenen Lernbedürfnissen
-der Schülerinnen und Schüler Rechnung trägt und sie zur Selbstständigkeit anleitet.
-Aufgaben der Bezirksschule
-Die Bezirksschule vermittelt den Schülerinnen und Schülern eine breite
-Allgemeinbildung und schafft die Grundlagen für den Besuch einer Maturitätsschule oder das Ergreifen einer anspruchsvollen beruflichen Ausbildung.
-Die Bezirksschule stellt von allen drei Oberstufenschultypen die höchsten
-intellektuellen Ansprüche an Schülerinnen und Schüler.
-Sie stellt hohe Ansprüche in Bezug auf Lernfähigkeit, Lerntempo, geistige
-Beweglichkeit, Abstraktionsfähigkeit und Selbstständigkeit der Schülerinnen und Schüler.
-Die Schülerinnen und Schüler bekommen Gelegenheit, selbstständig von
-Kenntnissen zu Erkenntnissen vorzustossen.
-
-0Leitideen
-
-8000000
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
 
@@ -3583,18 +3250,21 @@ Lernorganisation
 - Sekundarschule
 - Bezirksschule
 
-2. BESTIMMUNGEN ZUM STUNDENPLAN
+2. UNTERRICHTSSPRACHE
+
+3. BESTIMMUNGEN ZUM STUNDENPLAN
 - Gestaltung des Stundenplans
 - Halbklassenunterricht
 - Wahlfächer
 - Bestimmungen zu einzelnen Fächern
 - Fächerübergreifende Aufgaben
-3. ERLÄUTERUNGEN ZUM AUFBAU DER FACHLEHRPLÄNE
+
+4. ERLÄUTERUNGEN ZUM AUFBAU DER FACHLEHRPLÄNE
 - Fachspezifische Leitideen
 - Ziele und Inhalte
 - Unterrichtsthema und Unterrichtsorganisation
 
-4. GLOSSAR
+5. GLOSSAR
 
 0Lernorganisation
 
@@ -4581,7 +4251,7 @@ J
 
 1
 
-156
+117
 
 Alte Sprachen
 
@@ -4603,7 +4273,7 @@ Naturkunde
 
 117
 
-4
+3
 
 2
 2
@@ -4621,7 +4291,7 @@ Naturkunde
 
 1
 
-4
+3
 
 2
 2
@@ -4799,7 +4469,7 @@ Klassenlehrerstunde
 
 78
 
-156
+117
 
 Ethik und Religionen
 
@@ -4843,6 +4513,20 @@ Verordnung über die Ressourcierung der Volksschule (SAR 421.321).
 
 0L E R N O R G A N I S A T I O N 0000
 
+Unterrichtssprache
+
+UNTERRICHTSSPRACHE
+_________________________________________________________________________________________________________
+
+Im Unterricht in der Primarschule und Oberstufe ist grundsätzlich die
+Standardsprache (Hochdeutsch) zu verwenden. Die Lehrpersonen können Mundart im Unterricht gezielt einsetzen. Die Schülerinnen und Schüler sollen die Möglichkeit erhalten, Mundart in vereinzelten Sequenzen
+bewusst anzuwenden beispielsweise in Situationen mit klarem Bezug zu
+mundartlichen Vorgaben oder Situationen (Verse, Lieder, Texte oder Zitate in Mundart, Rollenspiele zur Auseinandersetzung mit ausserschulischen, in Mundart zu bewältigenden Alltagssituationen).
+Vorrangige Ziele sind dabei die Förderung der kommunikativen Kompetenz der Schülerinnen und Schüler sowie die Unterschiede und Gemeinsamkeiten zwischen Standardsprache und Mundart bewusst zu machen.
+Mundartsequenzen haben gezielt zu erfolgen, um sprachverwirrende Situationen (insbesondere sprunghaftes Wechseln zwischen den Sprachformen) zu vermeiden.
+Von der Regelung bezüglich der Unterrichtssprache (Mundart und Standardsprache) ausgenommen ist der Fremdsprachenunterricht, in welchem wo immer möglich und methodisch sinnvoll, die Zielsprache zu
+verwenden ist.
+
 Bestimmungen zum Stundenplan
 
 GESTALTUNG DES STUNDENPLANS
@@ -4858,13 +4542,6 @@ Für Lehrausgänge, Projekt- und Arbeitswochen der (Gesamt-) Schule
 bzw. der Abteilung kann der Stundenplan für die entsprechenden Tage
 und Wochen geändert werden. Eltern und Behörden sind rechtzeitig darüber zu informieren.
 
-HALBKLASSENUNTERRICHT
-_________________________________________________________________________________________________________
-
-Für ausgewählte Fächer gelten besondere Höchstzahlen pro Lerngruppe.
-Diese sind geregelt in der Verordnung über die Ressourcierung der
-Volksschule (SAR 421.321).
-
 0Lernorganisation
 
 5000000
@@ -4872,6 +4549,13 @@ Volksschule (SAR 421.321).
 0Lehrplan für die Volksschule des Kantons Aargau00000
 
 0L E R N O R G A N I S A T I O N 0000
+
+HALBKLASSENUNTERRICHT
+_________________________________________________________________________________________________________
+
+Für ausgewählte Fächer gelten besondere Höchstzahlen pro Lerngruppe.
+Diese sind geregelt in der Verordnung über die Ressourcierung der
+Volksschule (SAR 421.321).
 
 WAHLFÄCHER / WAHLPFLICHTFÄCHER
 _________________________________________________________________________________________________________
@@ -5546,63 +5230,43 @@ Sprachkompetenz das Verstehen und Erklären von Wortbedeutungen sowie die Wortsc
 
 4 0Deutsch
 
-Lehrplan für die Volksschule des Kantons Aargau
-L
+0Lehrplan für die Volksschule des Kantons Aargauxxx 00000
 
-E
-
-I
-
-T
-
-I
-
-D
-
-E
-
-E
-
-N
+L L E I T I D E E Nxxx 0000
 
 3. HANDSCHRIFT
 
-Schreiben ist eine grundlegende Kulturfertigkeit der Menschen. Es
-ermöglicht das Festhalten des Wortes in der Schrift. Im Rahmen des
-Deutschunterrichts wird auch dem Aufbau und der Entwicklung der
-Handschrift Beachtung geschenkt. Der Schreibunterricht ist in allen
-Klassen der Primarschule im Deutschunterricht oder fächerübergreifend integriert.
-Schülerinnen und Schüler lernen, fliessend und leserlich zu schreiben. Es werden günstige Bewegungsabläufe geübt, damit ein ökonomisches und zügiges Schreiben ohne Verkrampfung und Zeitverlust möglich wird. Sie entwickeln eine persönliche Handschrift und
-pflegen eine übersichtliche Darstellung.
+Schreiben ist eine grundlegende Kulturfertigkeit der Menschen. Es ermöglicht das Festhalten des Wortes in der Schrift. Im Rahmen des Deutschunterrichts wird auch dem Aufbau und der Entwicklung der Handschrift Beachtung geschenkt. Der Schreibunterricht ist in allen Klassen der Primarschule im Deutschunterricht oder fächerübergreifend integriert.
+Schülerinnen und Schüler lernen, fliessend und leserlich zu schreiben. Es
+werden günstige Bewegungsabläufe geübt, damit ein ökonomisches und
+zügiges Schreiben ohne Verkrampfung und Zeitverlust möglich wird. Sie
+entwickeln eine persönliche Handschrift und pflegen eine übersichtliche
+Darstellung.
 
 4. DIDAKTISCHE HINWEISE
 
-Der Unterricht richtet sich nach den didaktischen Leitsätzen in den
-allgemeinen Leitideen. Im Folgenden werden Besonderheiten im
-Unterricht des Fachs Deutsch dargestellt.
-
-Mundart und Standardsprache
-Der Deutschunterricht soll die Ausdrucksfähigkeit in beiden Sprachformen fördern. Vom 1. Schuljahr an ist die Standardsprache in der
-Regel Unterrichtssprache.
-Vom 3. Schuljahr an muss der Unterricht in allen Fächern konsequent in der Standardsprache erteilt werden.
+Der Unterricht richtet sich nach den didaktischen Leitsätzen in den allgemeinen Leitideen. Im Folgenden werden Besonderheiten im Unterricht des
+Fachs Deutsch dargestellt.
 
 Deutsch als Fremdsprache
-Viele Kinder wachsen mehrsprachig auf. Für fremdsprachige Kinder
-ist die Erhaltung ihrer Muttersprache als Familiensprache für die
-Identitätsfindung zwischen zwei Kulturen und für eine eventuelle
-Rückkehr ins Herkunftsland von grosser Bedeutung. Gute Kenntnisse der Erstsprache beeinflussen das Erlernen des Deutschen als
-Zweitsprache positiv.
-Möglichst gute Kenntnisse der deutschen Sprache sind für fremdsprachige Kinder und Jugendliche für ihre schulische Entwicklung
-und ihre gesellschaftliche Integration von zentraler Bedeutung. Vielfältige Lernformen tragen dazu bei, insbesondere der Situation
-fremdsprachiger Kinder gerecht zu werden.
+Viele Kinder wachsen mehrsprachig auf. Für fremdsprachige Kinder ist die
+Erhaltung ihrer Muttersprache als Familiensprache für die Identitätsfindung
+zwischen zwei Kulturen und für eine eventuelle Rückkehr ins Herkunftsland
+von grosser Bedeutung. Gute Kenntnisse der Erstsprache beeinflussen
+das Erlernen des Deutschen als Zweitsprache positiv.
+Möglichst gute Kenntnisse der deutschen Sprache sind für fremdsprachige
+Kinder und Jugendliche für ihre schulische Entwicklung und ihre gesellschaftliche Integration von zentraler Bedeutung. Vielfältige Lernformen
+tragen dazu bei, insbesondere der Situation fremdsprachiger Kinder gerecht zu werden.
 
 Umgang mit verschiedenen Medien
-Schülerinnen und Schüler werden vertraut mit der Benutzung von
-Bibliotheken und Mediotheken. Dort finden sie altersgerechte Medien, in denen sie sich informieren und die sie lesen können.
-Leseecken, z.B. in Bibliotheken, regen die Schülerinnen und Schüler
-zum Lesen an.
+Schülerinnen und Schüler werden vertraut mit der Benutzung von Bibliotheken und Mediotheken. Dort finden sie altersgerechte Medien, in denen
+sie sich informieren und die sie lesen können.
+Leseecken, z.B. in Bibliotheken, regen die Schülerinnen und Schüler zum
+Lesen an.
 
-Deutsch 05
+0Deutsch
+
+5xxx000000
 
 Lehrplan für die Volksschule des Kantons Aargau
 L
@@ -34585,13 +34249,15 @@ DEPARTEMENT
 BILDUNG, KULTUR UND SPORT
 Abteilung Volksschule
 
-Lehrmittel Volksschule
+Lehrmittel Volksschule *
 
 Verzeichnis über die obligatorischen und alternativ-obligatorischen Lehrmittel
 
-Inkrafttreten. 1. August 2015
+Inkrafttreten 1. August 2016
 
-SAR 421.313
+Anhang 5 zur Verordnung über die Volksschule vom 27. Juni 2012 (SAR 421.313)
+
+421.313
 
 Hinweis
 Im Anhang zur Verordnung über die Volksschule sind die Titel der obligatorischen und alternativ-obligatorischen
@@ -34741,7 +34407,7 @@ Klett und Balmer
 
 a
 
-2 von 6
+2 von 7
 
 Englisch
 Here Comes Super Bus 1
@@ -34897,16 +34563,45 @@ Zürich
 
 a
 
-3 von 6
+3 von 7
 
 Realschule
 Deutsch
+Sprachwelt Deutsch
+
 Autorenteam
 
 Schulverlag plus /
 LMV Zürich / ILZ
 
-v
+a
+
+Die Sprachstarken 7
+
+Thomas Lindauer, Werner
+Senn (Hrsg.)
+
+Klett und Balmer
+
+a
+
+Die Sprachstarken 8
+
+Thomas Lindauer, Werner
+Senn (Hrsg.)
+
+Klett und Balmer
+
+a
+
+Die Sprachstarken 9
+
+Thomas Lindauer, Werner
+Senn (Hrsg.)
+
+Klett und Balmer
+
+a
 
 New Inspiration 2
 
@@ -35014,8 +34709,6 @@ LMV Zürich / ilz
 
 a
 
-Sprachwelt Deutsch
-
 Englisch
 
 Französisch
@@ -35024,16 +34717,45 @@ Italienisch
 
 Mathematik
 
-4 von 6
+4 von 7
 
 Sekundarschule
 Deutsch
+Sprachwelt Deutsch
+
 Autorenteam
 
 Schulverlag plus /
 LMV Zürich / ILZ
 
-v
+a
+
+Die Sprachstarken 7
+
+Thomas Lindauer, Werner
+Senn (Hrsg.)
+
+Klett und Balmer
+
+a
+
+Die Sprachstarken 8
+
+Thomas Lindauer, Werner
+Senn (Hrsg.)
+
+Klett und Balmer
+
+a
+
+Die Sprachstarken 9
+
+Thomas Lindauer, Werner
+Senn (Hrsg.)
+
+Klett und Balmer
+
+a
 
 New Inspiration 2
 
@@ -35141,8 +34863,6 @@ LMV Zürich / ilz
 
 a
 
-Sprachwelt Deutsch
-
 Englisch
 
 Französisch
@@ -35151,7 +34871,7 @@ Italienisch
 
 Mathematik
 
-5 von 6
+5 von 7
 
 Bezirksschule
 Deutsch
@@ -35161,6 +34881,33 @@ Autorenteam
 
 Schulverlag plus /
 LMV Zürich / ILZ
+
+a
+
+Die Sprachstarken 7
+
+Thomas Lindauer, Werner
+Senn (Hrsg.)
+
+Klett und Balmer
+
+a
+
+Die Sprachstarken 8
+
+Thomas Lindauer, Werner
+Senn (Hrsg.)
+
+Klett und Balmer
+
+a
+
+Die Sprachstarken 9
+
+Thomas Lindauer, Werner
+Senn (Hrsg.)
+
+Klett und Balmer
 
 a
 
@@ -35274,6 +35021,19 @@ Klett und Balmer
 
 a
 
+Englisch
+
+Französisch
+
+Italienisch
+
+Latein
+prima.nova
+
+Mathematik
+
+6 von 7
+
 Mathematik Sekundarstufe I
 Band 1
 
@@ -35301,15 +35061,4 @@ LMV Zürich / ilz
 
 a
 
-Englisch
-
-Französisch
-
-Italienisch
-
-Latein
-prima.nova
-
-Mathematik
-
-6 von 6
+7 von 7
