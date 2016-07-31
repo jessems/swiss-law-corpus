@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/23022/fr"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/23026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -383,11 +383,11 @@ Subventions – R
 
 45.1
 
-Loi du 23 mai 1985 sur l’école enfantine, l’école
-primaire et l’école du cycle d’orientation (loi scolaire)
-Art. 108 al. 2 : subventions aux communes pour les
-frais afférents aux services de psychologie scolaire, de
-logopédie et de psychomotricité
+Loi du 9 septembre 2014 sur la scolarité obligatoire
+(loi scolaire, LS)
+Art. 65 al. 2 : subventions aux communes pour leurs
+frais afférents aux services de logopédie, de
+psychologie et de psychomotricité
 Loi du 11 avril 1991 sur l’enseignement secondaire
 supérieur
 Art. 71 al. 1 : subventions aux écoles privées
