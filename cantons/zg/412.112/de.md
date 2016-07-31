@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.112"
 title: "Reglement zum Schulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.112/versions/1210/show_as_json"
+version: "2016-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.112/versions/1564/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20475"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>zum Schulgesetz \*
 
-Vom 10. Juni 1992 (Stand 1. August 2013)
+Vom 10. Juni 1992 (Stand 1. August 2016)
 
 Der Bildungsrat des Kantons Zug,
 
@@ -73,19 +73,25 @@ beschliesst:
 
 <sup>1</sup> Lernzielanpassungen sind Massnahmen der besonderen Förderung.
 
-<sup>2</sup> Vorübergehende Lernzielanpassungen in einem oder mehreren Fächern können in der Regel für maximal zwei Jahre angeordnet werden, dies
+<sup>2</sup> Vorübergehende Lernzielanpassungen können in der Regel für maximal zwei Jahre angeordnet werden, dies \*
 
-- a) als Folge eines besonderen Ereignisses;
-- b) bei Schülern mit ungenügenden Deutschkenntnissen;
-- c) bei Schülern mit fehlendem Fremdsprachenunterricht vor der Wohnsitznahme im Kanton Zug.
+- a) \* in einem oder mehreren Fächern:
+  -  als Folge besonderer Ereignisse;
+  -  bei Schülern mit ungenügenden Deutschkenntnissen;
+  -  bei Schülern mit fehlendem Fremdsprachenunterricht vor der Wohnsitznahme im Kanton Zug.
+- b) \* in mehreren Fächern:
+  -  bei Schülern mit Beeinträchtigungen im Lernen, die Lernzielanpassungen notwendig machen, und gestützt auf die Stellungnahme des Schulpsychologischen Dienstes.
+- c) \* …
 
 <sup>3</sup> Überdauernde Lernzielanpassungen in einem oder mehreren Fächern können angeordnet werden, wenn die Lernziele deutlich nicht erreicht werden und die mutmassliche Leistungsentwicklung zeigt, dass dies auch künftig der Fall sein wird.
+
+<sup>3a</sup> Sofern keine Lernbehinderung vorliegt, dürfen überdauernde Lernzielanpassungen, mit Ausnahme bei Vorliegen einer schweren Lese-Rechtschreib-Störung, in maximal zwei Fächern vorgenommen werden. \*
 
 <sup>4</sup> In Ausnahmefällen ist im Zusammenhang mit überdauernden Lernzielanpassungen eine Dispensation von einem oder mehreren Fächern möglich.
 
 ###### § 6b \* Laufbahnbestimmende Massnahmen
 
-<sup>1</sup> Laufbahnbestimmende Massnahmen sind die überdauernden Lernzielanpassungen in mehreren Fächern oder die Zuweisung in eine Kleinklasse für besondere Förderung.
+<sup>1</sup> Als laufbahnbestimmende Massnahmen werden die überdauernden Lernzielanpassungen aufgrund einer Lernbehinderung bezeichnet, die dazu führen, dass der Schüler in Bezug auf seine schulischen und beruflichen Laufbahnmöglichkeiten eingeschränkt wird. \*
 
 ###### § 6c \* Schulisches Standortgespräch
 
@@ -155,23 +161,19 @@ In jeder Klasse ist eine Aufgabenkontrolle zu führen, bei mehreren Fachlehrern 
 
 ###### § 15 \* …
 
-# 9. Konferenzen
+# 9. … \*
 
-###### § 16 Stufenkonferenzen
+## 9a. Obligatorische Anlässe der Lehrpersonen \*
 
-<sup>1</sup> Die Stufenkonferenzen befassen sich mit stufenspezifischen Erziehungs-, Bildungs- und Schulfragen. Sie werden von einem Vorstand geleitet, der sich aus 5 bis 7 Mitgliedern zusammensetzt und von der Stufe gewählt wird. Nach jeder Sitzung und Konferenz ist dem Bildungsrat ein Kurzprotokoll zuzustellen. \*
+###### § 16 \* …
 
-<sup>2</sup> Es bestehen folgende Konferenzen: Kindergartenstufe; Unterstufe; Mittelstufe I; Mittelstufe II; Realschulstufe; Sekundarschulstufe; Sonderschul- und Kleinklassenstufe (inkl. Logopädie, Legasthenie-, Dyskalkulie- und psychomotorische Therapie); Textiles Werken und Hauswirtschaft.
+###### § 16a \* Lehrerinnen- und Lehrertag
 
-Jede Lehrperson gehört obligatorisch der Stufenkonferenz jener Schulstufe oder Fachgruppe an, in welcher sie unterrichtet.
+<sup>1</sup> Die Direktion für Bildung und Kultur organisiert in Zusammenarbeit mit den Leitungen der Fachgruppen den Lehrerinnen- und Lehrertag.
 
-###### § 17 \* Stufenpräsidentenkonferenz
+###### § 17 \* …
 
-<sup>1</sup> Die Präsidentenkonferenz aller Stufenkonferenzen befasst sich mit stufenübergreifenden Schulfragen und koordiniert die vom Bildungsrat angeordnete Jahresversammlung aller Stufenkonferenzen.
-
-###### § 18 Entschädigungen
-
-<sup>1</sup> Die Entschädigung für die Konferenzen richtet sich nach separaten Beschlüssen der Direktion für Bildung und Kultur und der Finanzdirektion.
+###### § 18 \* …
 
 # 10. \*
 
@@ -289,6 +291,22 @@ GS 24, 71
 | 08.07.2013 | 01.08.2013 | § 25 | Titel geändert | GS 2013/041 |
 | 08.07.2013 | 01.08.2013 | § 25 Abs. 1 | geändert | GS 2013/041 |
 | 08.07.2013 | 01.08.2013 | § 25a | eingefügt | GS 2013/041 |
+| 02.12.2015 | 01.08.2016 | § 6a Abs. 2 | geändert | GS 2016/031 |
+| 02.12.2015 | 01.08.2016 | § 6a Abs. 2, a) | geändert | GS 2016/031 |
+| 02.12.2015 | 01.08.2016 | § 6a Abs. 2, a), 1. | eingefügt | GS 2016/031 |
+| 02.12.2015 | 01.08.2016 | § 6a Abs. 2, a), 2. | eingefügt | GS 2016/031 |
+| 02.12.2015 | 01.08.2016 | § 6a Abs. 2, a), 3. | eingefügt | GS 2016/031 |
+| 02.12.2015 | 01.08.2016 | § 6a Abs. 2, b) | geändert | GS 2016/031 |
+| 02.12.2015 | 01.08.2016 | § 6a Abs. 2, b), 1. | eingefügt | GS 2016/031 |
+| 02.12.2015 | 01.08.2016 | § 6a Abs. 2, c) | aufgehoben | GS 2016/031 |
+| 02.12.2015 | 01.08.2016 | § 6a Abs. 3a | eingefügt | GS 2016/031 |
+| 02.12.2015 | 01.08.2016 | § 6b Abs. 1 | geändert | GS 2016/031 |
+| 06.04.2016 | 01.08.2016 | Titel 9. | aufgehoben | GS 2016/015 |
+| 06.04.2016 | 01.08.2016 | Titel 9a. | eingefügt | GS 2016/015 |
+| 06.04.2016 | 01.08.2016 | § 16 | aufgehoben | GS 2016/015 |
+| 06.04.2016 | 01.08.2016 | § 16a | eingefügt | GS 2016/015 |
+| 06.04.2016 | 01.08.2016 | § 17 | aufgehoben | GS 2016/015 |
+| 06.04.2016 | 01.08.2016 | § 18 | aufgehoben | GS 2016/015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -315,7 +333,17 @@ GS 24, 71
 | § 6 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | Titel 3a | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
 | § 6a | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
+| § 6a Abs. 2 | 02.12.2015 | 01.08.2016 | geändert | GS 2016/031 |
+| § 6a Abs. 2, a) | 02.12.2015 | 01.08.2016 | geändert | GS 2016/031 |
+| § 6a Abs. 2, a), 1. | 02.12.2015 | 01.08.2016 | eingefügt | GS 2016/031 |
+| § 6a Abs. 2, a), 2. | 02.12.2015 | 01.08.2016 | eingefügt | GS 2016/031 |
+| § 6a Abs. 2, a), 3. | 02.12.2015 | 01.08.2016 | eingefügt | GS 2016/031 |
+| § 6a Abs. 2, b) | 02.12.2015 | 01.08.2016 | geändert | GS 2016/031 |
+| § 6a Abs. 2, b), 1. | 02.12.2015 | 01.08.2016 | eingefügt | GS 2016/031 |
+| § 6a Abs. 2, c) | 02.12.2015 | 01.08.2016 | aufgehoben | GS 2016/031 |
+| § 6a Abs. 3a | 02.12.2015 | 01.08.2016 | eingefügt | GS 2016/031 |
 | § 6b | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
+| § 6b Abs. 1 | 02.12.2015 | 01.08.2016 | geändert | GS 2016/031 |
 | § 6c | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
 | § 7 Abs. 1, c) | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 8 Abs. 3, c) | 27.03.1995 | 01.08.1995 | geändert | GS 25, 157 |
@@ -329,8 +357,14 @@ GS 24, 71
 | § 14 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 15 | 08.07.2013 | 01.08.2013 | aufgehoben | GS 2013/041 |
 | § 15 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| Titel 9. | 06.04.2016 | 01.08.2016 | aufgehoben | GS 2016/015 |
+| Titel 9a. | 06.04.2016 | 01.08.2016 | eingefügt | GS 2016/015 |
+| § 16 | 06.04.2016 | 01.08.2016 | aufgehoben | GS 2016/015 |
 | § 16 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| § 16a | 06.04.2016 | 01.08.2016 | eingefügt | GS 2016/015 |
 | § 17 | 09.07.2007 | 01.08.2007 | totalrevidiert | GS 29, 283 |
+| § 17 | 06.04.2016 | 01.08.2016 | aufgehoben | GS 2016/015 |
+| § 18 | 06.04.2016 | 01.08.2016 | aufgehoben | GS 2016/015 |
 | Titel 10. | 19.06.2008 | 01.08.2008 | aufgehoben | GS 29, 821 |
 | § 19 | 19.06.2008 | 01.08.2008 | aufgehoben | GS 29, 821 |
 | § 20 | 19.06.2008 | 01.08.2008 | aufgehoben | GS 29, 821 |
