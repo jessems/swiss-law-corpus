@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/55347/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/55349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10416"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 275
 Verordnung
 über die Staatsanwaltschaft
-vom 14. Dezember 2010 (Stand 1. April 2016)
+vom 14. Dezember 2010 (Stand 1. August 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4
@@ -316,8 +316,10 @@ Nr. 275
 
 Mitteilungen an Behörden
 Die Staatsanwaltschaft informiert über die Eröffnung und die Erledigung von Strafverfahren bei Verbrechen und Vergehen gemäss § 87 Absatz 2 JusG insbesondere *
-a.
-das Bildungs- und Kulturdepartement, wenn eine Lehrperson eines strafbaren Verhaltens beschuldigt wird, welche ihre Lehrtätigkeit beeinträchtigen könnte,
+a. * das Bildungs- und Kulturdepartement, wenn eine Lehrperson, eine Fachperson der
+schulischen Dienste oder eine Lehrperson an einer Musikschule eines strafbaren
+Verhaltens beschuldigt wird, welches ihre Tätigkeit im Rahmen des beruflichen
+Auftrages beeinträchtigen könnte,
 b. * die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei
 Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte
 und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem Gesundheitsgesetz vom 13. September 200511 gegen die Betäubungsmittelgesetzgebung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
@@ -343,14 +345,6 @@ Die Staatsanwaltschaft informiert die Luzerner Polizei über Fälle gemäss Arti
 Absatz 1e und f der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat)
 vom 2. April 200913. *
 
-5 Aufsicht
-§ 15
-
-Zusammenarbeit der Aufsichtsbehörden
-Die Aufsichtsbehörden informieren sich gegenseitig über wichtige aufsichtsrechtliche
-Belange.
-1
-
 11
 12
 13
@@ -362,6 +356,14 @@ SRL Nr. 354
 Nr. 275
 
 7
+
+5 Aufsicht
+§ 15
+
+Zusammenarbeit der Aufsichtsbehörden
+Die Aufsichtsbehörden informieren sich gegenseitig über wichtige aufsichtsrechtliche
+Belange.
+1
 
 2
 
@@ -398,6 +400,18 @@ Er oder sie erlässt Richtlinien über die Information der Öffentlichkeit und d
 durch die Staatsanwältinnen und -anwälte sowie die Jugendanwältinnen und -anwälte im
 polizeilichen Ermittlungsverfahren und im Untersuchungsverfahren. Vorbehalten bleibt
 Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 15.
+
+14
+
+15
+
+Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+SR 312.0 (AS 2010 1881)
+
+8
+
+Nr. 275
+
 3
 
 Im Übrigen gilt das Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November
@@ -406,21 +420,8 @@ Im Übrigen gilt das Reglement über die Information der Öffentlichkeit durch d
 § 18
 1
 
-14
-
-15
-16
-
 Medienstelle
 Die Staatsanwaltschaft betreibt mit der Luzerner Polizei eine Medienstelle.
-
-Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
-SR 312.0 (AS 2010 1881)
-SRL Nr. 28
-
-8
-
-Nr. 275
 
 7 Schlussbestimmungen
 § 19
@@ -454,7 +455,17 @@ Kriens, Malters, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schon
 Schwarzenberg, Udligenswil, Vitznau, Weggis.
 1
 
+16
+17
+
+SRL Nr. 28
+G 2000 188 (SRL Nr. 316)
+
+Nr. 275
+
 § A1-3
+
+9
 
 Abteilung 3 (Sitz Sursee)
 Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil,
@@ -464,13 +475,9 @@ Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon,
 Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell.
 1
 
-17
-
-G 2000 188 (SRL Nr. 316)
+10
 
 Nr. 275
-
-9
 
 Änderungstabelle - nach Paragraf
 Element
@@ -490,6 +497,7 @@ Ingress
 § 11 Abs. 4
 § 12a
 § 14 Abs. 1
+§ 14 Abs. 1, a.
 § 14 Abs. 1, b.
 § 14 Abs. 1, d.
 § 14 Abs. 3
@@ -511,6 +519,7 @@ Beschlussdatum
 03.02.2015
 22.09.2015
 03.12.2013
+24.05.2016
 03.12.2013
 27.11.2012
 21.01.2011
@@ -532,6 +541,7 @@ Inkrafttreten
 01.03.2015
 01.11.2015
 01.01.2014
+01.08.2016
 01.01.2014
 01.01.2013
 01.02.2011
@@ -554,6 +564,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 
@@ -574,13 +585,14 @@ G 2015 82
 G 2015 82
 G 2015 238
 G 2013 624
+G 2016 83
 G 2013 624
 G 2012 319
 G 2011 47
 
-10
-
 Nr. 275
+
+11
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -603,6 +615,7 @@ Beschlussdatum
 13.10.2015
 13.10.2015
 13.10.2015
+24.05.2016
 
 Inkrafttreten
 01.01.2011
@@ -624,6 +637,7 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.04.2016
+01.08.2016
 
 Element
 Erlass
@@ -645,6 +659,7 @@ Ingress
 § 5 Abs. 3
 § 5 Abs. 4
 § 5 Abs. 5
+§ 14 Abs. 1, a.
 
 Änderung
 Erstfassung
@@ -666,6 +681,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2010 350
@@ -687,3 +703,4 @@ G 2015 248
 G 2015 248
 G 2015 248
 G 2015 248
+G 2016 83
