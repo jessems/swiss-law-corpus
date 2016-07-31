@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.212"
 title: "Verordnung des Regierungsrates über die berufliche Grundbildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/88876/de"
+version: "2016-08-01"
+source: "https://www.lexfind.ch/tolv/88881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17970"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die berufliche
 Grundbildung (BbG)
-vom 25. November 2014 (Stand 1. Januar 2015)
+vom 25. November 2014 (Stand 1. August 2016)
 
 1. Unterricht an den Berufsfachschulen
 § 1
@@ -68,7 +68,9 @@ Fremdsprachenaufenthalte
 1 Die Berufsfachschulen haben das Recht, Fremdsprachenaufenthalte im Rahmen
 des ordentlichen Unterrichts durchzuführen.
 2 Fremdsprachenaufenthalte werden von der Berufsfachschule begleitet und betreut.
-3 Die Kosten für den Schulunterricht im Sprachgebiet gehen zu Lasten der Berufs fachschule. Reise und Unterkunft bezahlen die Lernenden.
+3 Die Berufsfachschule beteiligt sich an den Kosten für den Schulunterricht im
+Sprachgebiet. Das Departement regelt die Höhe der Kostenbeteiligung. Reise und
+Unterkunft bezahlen die Lernenden. *
 § 7
 Exkursionen
 1 Wenn Berufsfachschulen zu Unterrichtszwecken Exkursionen organisieren, sind
@@ -92,19 +94,19 @@ Absenzen
 insbesondere:
 1.
 Erfüllung gesetzlicher Pflichten;
-2.
-Krankheit und Unfall, welche den Schulbesuch ausschliessen;
 
 2
 
 RRV berufliche Grundbildung (BbG)
 
+2.
 3.
 4.
 5.
 
 412.212
 
+Krankheit und Unfall, welche den Schulbesuch ausschliessen;
 Notfallarbeiten im Ausbildungsbetrieb, wenn das übrige Personal ebenfalls
 dafür eingesetzt wird;
 Betriebsferien bis maximal zwei Wochen;
@@ -363,7 +365,8 @@ Ausbildungen mit ausserkantonalem Bezug
 1 Der Kanton zahlt die Kosten für die bewilligten oder angeordneten Besuche ausserkantonaler Schulen und Angebote nach Massgabe interkantonaler Vereinbarungen.
 Vorbehalten bleibt die Kostenpflicht der Lernenden gemäss Gebührenordnung des
 Standortkantons oder der betreffenden Schule.
-2 Besuchen Personen mit einem ausserkantonalen Ausbildungsort öffentliche Angebote im Kanton Thurgau, legt das Departement das Schulgeld fest. Die Kostenrege lung in interkantonalen Vereinbarungen bleibt vorbehalten.
+2 Besuchen Personen mit einem ausserkantonalen Ausbildungsort öffentliche
+Angebote im Kanton Thurgau, legt das Departement das Schulgeld fest. Die Kostenregelung in interkantonalen Vereinbarungen bleibt vorbehalten.
 3 Beim Besuch ausserkantonaler überbetrieblicher Kurse werden Beiträge gemäss interkantonalen Vereinbarungen bezahlt, in Kantonen, mit denen keine Vereinbarung
 besteht, höchstens aber der Beitragssatz des Standortkantons. Nicht übernommen
 werden Leistungsansprüche aus kantonalen Berufsbildungsfonds.
@@ -375,8 +378,6 @@ Kosten der Validierung
 eine private Stelle beigezogen, zahlt der Interessent oder die Interessentin diese
 Leistung selbst.
 
-Diese Verordnung tritt auf den 1. Januar 2015 in Kraft.
-
 9
 
 412.212
@@ -386,17 +387,22 @@ RRV berufliche Grundbildung (BbG)
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 6 Abs. 3
 
 10
 
 Beschluss
 25.11.2014
+08.08.2016
 
 Inkrafttreten
 01.01.2015
+01.08.2016
 
 Änderung
 Erstfassung
+geändert
 
 Amtsblatt
 48/2014
+32/2016
