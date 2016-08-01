@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordinanza del 22 ottobre 2008 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2016-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160516/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160516-it-pdf-a.pdf"
+version: "2016-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160802/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160802-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 22 ottobre 2008 (Stato 16 maggio 2016)
+del 22 ottobre 2008 (Stato 2 agosto 2016)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -2066,82 +2066,91 @@ nella ristorazione, nei lavori di pulizia in aziende o a domicilio,
 nei servizi di sorveglianza e di sicurezza, o nel settore a luci rosse
 Antigua e Barbuda
 
-Palau
+Messico
 
 Argentina
 
-Panama
+Nicaragua
 
 Australia
 
-Paraguay
+Palau
 
 Bahamas
 
-Perù
+Panama
 
 Barbados
 
-Repubblica di Corea
+Paraguay
 
 Brasile
 
-Saint Kitts e Nevis
+Perù
 
 Canada
 
-Saint Lucia
+Repubblica di Corea
 
 Cile
 
-Saint Vincent e Grenadine
+Saint Kitts e Nevis
 
 Colombia
 
-Samoa
+Saint Lucia
 
 Costa Rica
 
-Seicelle
+Saint Vincent e Grenadine
 
 Croazia
 
-Stati Uniti d’America
+Samoa
 
 Dominica
 
-Timor-Leste
+Seicelle
 
 El Salvador
 
-Tonga
+Stati Uniti d’America
 
 Emirati Arabi Uniti
 
-Trinidad e Tobago
+Timor-Leste
 
 Grenada
 
-Uruguay
+Tonga
 
 Guatemala
 
-Vanuatu
+Trinidad e Tobago
 
 Honduras
 
-Venezuela
+Tuvalu
 
 Hong Kong
+
+Uruguay
+
+Isole Marshall
+
+Vanuatu
+
 Israele
+
+Venezuela
+
+Kiribati
 Macao
 Maurizio
-Messico
-Nicaragua
 
 151
 
 30
 
 Introdotto dal n. II dell’O del 12 giu. 2015 (RU 2015 1867). Nuovo testo giusta il n. I
-dell’O del DFGP del 4 mar. 2016, in vigore dal 29 mar. 2016 (RU 2016 923).
+dell’O del DFGP del 6 lug. 2016, in vigore dal 2 ago. 2016 (RU 2016 2635).

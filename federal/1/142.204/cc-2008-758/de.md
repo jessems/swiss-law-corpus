@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Verordnung vom 22. Oktober 2008 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2016-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160516/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160516-de-pdf-a.pdf"
+version: "2016-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160802/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160802-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 22. Oktober 2008 (Stand am 16. Mai 2016)
+vom 22. Oktober 2008 (Stand am 2. August 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -2121,87 +2121,96 @@ Migration
 Anhang 3151
 (Art. 4 Abs. 4 Bst. b)
 
-Staaten und Gebietskörperschaften, deren Angehörige ab dem
-achten Tag der Erwerbstätigkeit oder ab dem ersten Tag der
-Erwerbstätigkeit im Bauhaupt- oder Baunebengewerbe,
+Staaten und Gebietskörperschaften, deren Angehörige
+ab dem achten Tag der Erwerbstätigkeit oder ab dem ersten Tag
+der Erwerbstätigkeit im Bauhaupt- oder Baunebengewerbe,
 im Gastgewerbe, im Reinigungsgewerbe in Betrieben oder
-Haushalten, im Überwachungs- und Sicherheitsdienst oder im
-Erotikgewerbe der Visumpflicht unterliegen
+Haushalten, im Überwachungs- und Sicherheitsdienst oder
+im Erotikgewerbe der Visumpflicht unterliegen
 Antigua und Barbuda
 
-Paraguay
+Palau
 
 Argentinien
 
-Peru
+Panama
 
 Australien
 
-Republik Korea
+Paraguay
 
 Bahamas
 
-Samoa
+Peru
 
 Barbados
 
-Seychellen
+Republik Korea
 
 Brasilien
 
-St. Kitts und Nevis
+Samoa
 
 Chile
 
-St. Lucia
+Seychellen
 
 Costa Rica
 
-St. Vincent und die Grenadinen
+St. Kitts und Nevis
 
 Dominica
 
-Timor-Leste
+St. Lucia
 
 El Salvador
 
-Tonga
+St. Vincent und die Grenadinen
 
 Grenada
 
-Trinidad und Tobago
+Timor-Leste
 
 Guatemala
 
-Uruguay
+Tonga
 
 Honduras
 
-Vanuatu
+Trinidad und Tobago
 
 Hongkong
 
-Venezuela
+Tuvalu
 
 Israel
 
-Vereinigte Arabische Emirate
+Uruguay
 
 Kanada
 
-Vereinigte Staaten
+Vanuatu
+
+Kiribati
+
+Venezuela
 
 Kolumbien
+
+Vereinigte Arabische Emirate
+
 Kroatien
+
+Vereinigte Staaten
+
 Macau
+Marshallinseln
 Mauritius
 Mexiko
 Nicaragua
-Palau
-Panama
 151
 
 32
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015 (AS 2015 1867). Fassung gemäss Ziff. I
-der V des EJPD vom 4. März 2016, in Kraft seit 29. März 2016 (AS 2016 923).
+der V des EJPD vom 6. Juli 2016, in Kraft seit 2. Aug. 2016 (AS 2016 2635).
