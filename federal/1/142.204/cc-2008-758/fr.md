@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2016-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160516/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160516-fr-pdf-a.pdf"
+version: "2016-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160802-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 16 mai 2016)
+du 22 octobre 2008 (Etat le 2 août 2016)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -2173,88 +2173,97 @@ Entrée et octroi de visas. O
 Annexe 3151
 (art. 4, al. 4, let. b)
 
-Etats et collectivités territoriales dont les ressortissants sont
-soumis à l’obligation de visa dès le huitième jour où ils exercent
-une activité lucrative ou dès le premier jour s’ils travaillent
-dans la construction, le génie civil, le second œuvre, l’hôtellerie,
-la restauration, le nettoyage industriel ou domestique,
-la surveillance, la sécurité ou l’industrie du sexe
+Etats et collectivités territoriales dont les ressortissants
+sont soumis à l’obligation de visa dès le huitième jour où
+ils exercent une activité lucrative ou dès le premier jour
+s’ils travaillent dans la construction, le génie civil, le second
+œuvre, l’hôtellerie, la restauration, le nettoyage industriel
+ou domestique, la surveillance, la sécurité ou l’industrie du sexe
 Antigua-et-Barbuda
 
-Palaos
+Mexique
 
 Argentine
 
-Panama
+Nicaragua
 
 Australie
 
-Paraguay
+Palaos
 
 Bahamas
 
-Pérou
+Panama
 
 Barbade
 
-République de Corée
+Paraguay
 
 Brésil
 
-Sainte-Lucie
+Pérou
 
 Canada
 
-Saint-Kitts-et-Nevis
+République de Corée
 
 Chili
 
-Saint-Vincent-et-les-Grenadines
+Sainte-Lucie
 
 Colombie
 
-Samoa
+Saint-Kitts-et-Nevis
 
 Costa Rica
 
-Seychelles
+Saint-Vincent-et-les-Grenadines
 
 Croatie
 
-Timor-Leste
+Samoa
 
 Dominique
 
-Tonga
+Seychelles
 
 El Salvador
 
-Trinité-et-Tobago
+Timor-Leste
 
 Emirats arabes unis
 
-Uruguay
+Tonga
 
 Etats-Unis
 
-Vanuatu
+Trinité-et-Tobago
 
 Grenade
 
-Venezuela
+Tuvalu
 
 Guatemala
+
+Uruguay
+
 Honduras
+
+Vanuatu
+
 Hong Kong
+
+Venezuela
+
+Îles Marshall
 Israël
+Kiribati
 Macao
 Maurice
-Mexique
-Nicaragua
 151
 
 Introduite par le ch. II de l’O du 12 juin 2015 (RO 2015 1867). Nouvelle teneur selon le
-ch. I de l’O du DFJP du 4 mars 2016, en vigueur depuis le 29 mars 2016 (RO 2016 923).
+ch. I de l’O du DFJP du 6 juil. 2016, en vigueur depuis le 2 août 2016 (RO 2016 2635).
 
 31
 
