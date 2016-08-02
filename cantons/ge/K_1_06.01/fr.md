@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 06.01"
 title: "Règlement d'application de la loi sur le réseau de soins et le maintien à domicile"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/179680/fr"
+version: "2016-08-03"
+source: "https://www.lexfind.ch/tolv/190681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31846"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ K 1 06.01
 
 Tableau historique
 du 16 décembre 2009
-(Entrée en vigueur : 1 er février 2010)
+(Entrée en vigueur : 1er février 2010)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008 (ci‑après : la loi),
@@ -92,12 +92,12 @@ Mission
 
 1 Conformément à l'article 10, alinéa 3, lettre f, de la loi, la commission de coordination désigne un groupe d'experts composé de représentants des différents partenaires du réseau de
 soins.
+
 2 Ce groupe d'experts, saisi par le département, a pour tâche de concilier les partenaires et les bénéficiaires d'une orientation en cas de désaccords relatifs à celle-ci.
 3 Pour faciliter la rapidité des interventions, le groupe d'experts constitue en son sein des délégations formées de 3 membres.
 Procédure
 
 4 A réception du dossier, la délégation désignée auditionne le bénéficiaire et/ou ses proches, l'institution concernée et les professionnels du programme d'accès aux soins et procède
-
 aux investigations complémentaires nécessaires.
 5 A l'issue de ces démarches, la délégation propose au bénéficiaire la solution d'orientation la plus adéquate compte tenu de ses besoins.
 6 Les demandes sont traitées avec toute la célérité requise dans un délai maximum défini par la commission de coordination.
@@ -171,15 +171,61 @@ Chapitre I Dispositions générales
 Art. 17 Acteurs
 Les médecins traitants, les organisations d'aide et de soins à domicile, les structures intermédiaires, les proches aidants, les communes et les milieux associatifs agissent en
 complémentarité pour assurer le maintien à domicile.
+
 Art. 18 Reconnaissance d'utilité publique des partenaires
 1 Le Conseil Etat reconnaît d'utilité publique les partenaires répondant aux conditions de l'article 22 de la loi.
 2 Une requête écrite doit être adressée au département accompagnée des documents nécessaires à cette fin.
+Art. 18A(5) Conditions d’obtention du financement résiduel pour les organisations d'aide et de soins à domicile
+1 Le financement résiduel, au sens de l'article 25a de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, est accordé aux organisations d'aide et de soins à domicile qui
+dispensent des soins prévus à l'article 7 de l'ordonnance du DFI sur les prestations dans l'assurance obligatoire des soins en cas de maladie, du 29 septembre 1995, et qui respectent
+les conditions suivantes afin de garantir le contrôle des coûts, la qualité et l’économicité des prestations :
+a) être autorisées en qualité d'institution de santé au sens de la loi sur la santé, du 7 avril 2006;
+b) effectuer l'évaluation des besoins requis selon l'outil standardisé reconnu par l'Association suisse des services d'aide et de soins à domicile;
+c) fournir, 7 jours sur 7 et 24 heures sur 24, sur l'ensemble du territoire cantonal, des soins à domicile reconnus comme nécessaires à la couverture des besoins du canton de
+Genève et en assurer la continuité et le suivi;
+d) prendre en charge 7 jours sur 7 et 24 heures sur 24 les besoins en soins urgents et les nouvelles demandes et en assurer la continuité;
+e) garantir au sein de l'organisation la prise en charge et le suivi des soins infirmiers prescrits, y compris en cas d'absence planifiée ou imprévue;
+f) être signataires de la charte de collaboration des partenaires du réseau de soins;
+g) utiliser MonDossierMedical.ch;
+h) participer à 2 mesures au minimum des plans cantonaux menés sous l'égide du département;
+i) s'engager à mettre en place une démarche qualité reconnue, soit dans le cadre du concept de qualité développé par les associations suisses de soins à domicile, soit une autre
+démarche reconnue;
+j) disposer d'un plan de formation continue du personnel et participer à l'effort de relève en professionnels de la santé, selon les objectifs fixés par le département;
+k) poursuivre une politique salariale conforme aux conventions collectives ou répondre aux normes cantonales appliquées aux professionnels concernés;
+l) fournir au département les informations statistiques requises et nécessaires à la définition de la politique sanitaire du canton;
+m) fournir les informations comptables nécessaires afin de permettre au Conseil d'Etat de fixer le coût résiduel propre à chaque organisation d’aide et de soins à domicile;
+n) se conformer aux modalités et processus de facturation prévus par le département pour le financement résiduel du coût des soins.
+2 La contribution de l'Etat au financement résiduel fait l'objet d'une convention entre l’Etat et l’organisation concernée, qui précise les droits et obligations de chaque partie. Cette
+contribution n'est pas soumise à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
+Art. 18B(5) Conditions d’obtention du financement résiduel pour les infirmiers et infirmières exerçant à titre indépendant
+1 Le financement résiduel, au sens de l'article 25a de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, est accordé aux infirmières et infirmiers exerçant à titre indépendant, qui
+dispensent des soins prévus à l'article 7 de l'ordonnance du DFI sur les prestations dans l'assurance obligatoire des soins en cas de maladie, du 29 septembre 1995, et qui respectent
+les conditions suivantes afin de garantir le contrôle des coûts, la qualité et l’économicité des prestations :
+a) être au bénéfice d'un droit de pratiquer au sens de la loi sur la santé, du 7 avril 2006;
+b) effectuer l'évaluation des besoins requis selon l'outil standardisé reconnu par l'Association suisse des services d'aide et de soins à domicile;
+c) être en mesure de fournir, 7 jours sur 7 et 24 heures sur 24, sur l'ensemble du territoire cantonal, des soins à domicile reconnus comme nécessaires à la couverture des
+besoins du canton de Genève et en assurer la continuité et le suivi;
+d) être en mesure de répondre 7 jours sur 7 et 24 heures sur 24 aux besoins en soins urgents et aux nouvelles demandes et en assurer la continuité;
+e) garantir la prise en charge et le suivi des soins infirmiers prescrits par une relève entre infirmiers et infirmières exerçant à titre indépendant, y compris en cas d'absence
+planifiée ou imprévue;
+f) être signataires de la charte de collaboration des partenaires du réseau de soins;
+g) utiliser MonDossierMedical.ch;
+h) participer à 2 mesures au minimum des plans cantonaux menés sous l'égide du département;
+i) s'engager à mettre en place une démarche qualité reconnue, soit dans le cadre du concept de qualité développé par les associations suisses de soins à domicile, soit une autre
+démarche reconnue;
+j) suivre une formation continue;
+k) être affiliés à une caisse de compensation, au sens de l'article 64 de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946;
+l) fournir au département les informations statistiques requises et nécessaires à la définition de la politique sanitaire du canton;
+m) fournir les informations comptables nécessaires afin de permettre au Conseil d'Etat de fixer le coût résiduel propre à chaque infirmier ou infirmière exerçant à titre
+indépendant;
+n) se conformer aux modalités et processus de facturation prévus par le département pour le financement résiduel du coût des soins.
+2 La contribution de l'Etat au financement résiduel fait l'objet d'une convention entre l’Etat et l’infirmière ou l’infirmier exerçant à titre indépendant, qui précise les droits et obligations de
+chaque partie. Cette contribution n'est pas soumise à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 Art. 19 Planification des locaux et subventions aux communes
 1 Conformément à l'article 4 de la loi, il est procédé chaque année à une planification des locaux mis à disposition de l'aide à domicile par les communes.
 2 Celles-ci peuvent obtenir une subvention pour :
 a) la construction, l'acquisition, la location, la rénovation et la transformation des locaux destinés à l'aide et aux soins à domicile fournis par l’Institution de maintien, d’aide et de
 soins à domicile(2);
-
 b) la location de locaux pour les foyers de jour existants et la location de surfaces pour de nouveaux foyers de jour et/ou une antenne d'un centre de maintien à domicile dans les
 immeubles avec encadrement pour personnes âgées (IEPA).
 3 Les institutions qui occupent les locaux financent le mobilier et l'intendance courante des locaux.
@@ -212,6 +258,7 @@ l'exclusion, aux violences domestiques ou aux troubles du comportement.
 Art. 25 Admission des bénéficiaires
 1 Les organisations d'aide et de soins à domicile se coordonnent avec le programme d'accès aux soins pour assurer la prise en charge du bénéficiaire dans le délai prescrit par sa
 situation.
+
 2 Les bénéficiaires sont admis sur la base d'un contrat de prestations d'aide ou de soins signé entre le bénéficiaire ou son représentant légal et l'organisation d'aide et de soins à
 domicile, qui définit notamment les prestations, leur fréquence et leur durée.
 
@@ -267,7 +314,6 @@ c) l'absence momentanée de proches aidants;
 d) l'hospitalisation d'un proche aidant;
 e) une mesure de répit pour les proches aidants ou pour la personne elle-même;
 f) les travaux d'aménagement d'un appartement ou d'un immeuble avec encadrement pour les personnes nécessitant des prestations d'aide et de soins à domicile.
-
 2 Les admissions peuvent se faire soit depuis le domicile du bénéficiaire, soit depuis le service des urgences des Hôpitaux universitaires de Genève ou, exceptionnellement, depuis un
 autre service des Hôpitaux universitaires de Genève. Elles sont planifiées en coordination avec le programme d'accès aux soins.
 3 La durée de séjour est au minimum de 5 jours et au maximum de 45 jours par année. Des dérogations peuvent être accordées d'entente entre l'unité d’accueil temporaire de répit, le
@@ -298,6 +344,7 @@ avéré, pour autant qu'elle ait résidé dans le canton au minimum pendant 2 an
 3 L'outil d'évaluation standardisée est celui qui sert à déterminer les besoins en aide et soins à domicile.
 4 L'outil d'évaluation standardisée doit être approuvé par le département.
 5 D'entente avec l'exploitant, le propriétaire de l’immeuble avec encadrement pour personnes âgées peut déroger aux critères d'attribution des logements.
+
 6 Au surplus, pour les logements qui sont soumis à la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, les conditions d'accès au logement prévues par
 cette loi doivent être respectées, sous réserve de dérogationsaccordées par le service chargé de l'application de la loi générale sur le logement et la protection des locataires, du 4
 décembre 1977.
@@ -385,6 +432,7 @@ Art. 35 Identification du besoin de soutien des proches aidants
 a) les professionnels du programme d'accès aux soins;
 b) les professionnels de l'aide à domicile;
 c) les professionnels de l'aide sociale;
+
 d) les milieux associatifs concernés.
 2 Une fois ce besoin d'aide avéré, il est communiqué au professionnel référent de la personne aidée et, cas échéant, aux professionnels du programme d'accès aux soins pour la mise
 en place des mesures nécessaires.
@@ -418,6 +466,9 @@ Art. 38 Clause abrogatoire
 Le règlement d'application de la loi sur les centres d'action sociale et de santé, du 31 octobre 2001, est abrogé.
 Art. 39 Entrée en vigueur
 Le présent règlement entre en vigueur simultanément à la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008, soit le 1 er février 2010.
+Art. 40(5) Dispositions transitoires
+Les organisations d'aide et de soins à domicile ainsi que les infirmières et infirmiers exerçant à titre indépendant qui perçoivent, au moment de l'entrée en vigueur des articles 18A et
+18B, un montant au titre du financement résiduel du coût des soins doivent se mettre en conformité avec ces dispositions dans les 6 mois suivant leur entrée en vigueur.
 
 RSG
 
@@ -445,9 +496,14 @@ Entrée en vigueur
 27.04.2016
 01.07.2016
 
+27.07.2016
+
+03.08.2016
+
 Modifications :
 1. n.t. : 13, 31/2b 3°
 2. n.t. : rectification selon 7C/1, B 2 05 (1/2b, 9/2, 9/4, 9/5, 19/2a)
 3. n. : 32A, 32B, 32C, 32D, 32E; n.t. : 31, 32
 4. n.t. : 1/2d, 9/4 phr. 1;
 a. : 1/2e (d. : 1/2f-i >> 1/2e-h)
+5. n. : 18A, 18B, 40
