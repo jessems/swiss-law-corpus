@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.06"
 title: "Règlement sur les noms géographiques et la numérotation des bâtiments"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/169978/fr"
+version: "2016-08-03"
+source: "https://www.lexfind.ch/tolv/169979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30896"
 format: "pdf"
 ---
@@ -104,8 +104,8 @@ Art. 13(3) Principes
 l'exige.
 2 L’orthographe des noms de rues (artères) et des objets topographiques a force obligatoire pour les autorités.
 3 Les dénominations courtes se référant à la toponymie locale sont privilégiées.
-4 A titre exceptionnel, une dérogation peut être accordée par le Conseil d'Etat pour des noms de personnalités importantes décédées depuis plus de 10 ans et qui ont marqué de
-manière pérenne l'histoire de Genève. Ces noms peuvent être proposés pour dénommer des rues (artères) et des objets topographiques.
+4 A titre exceptionnel, une dérogation peut être accordée par le Conseil d'Etat pour des noms de personnalités importantes décédées, en principe, depuis plus de 10 ans et qui ont
+marqué de manière pérenne l'histoire de Genève. Ces noms peuvent être proposés pour dénommer des rues (artères) et des objets topographiques.(8)
 5 Sur le territoire du canton, des rues (artères) ou des objets topographiques ne doivent pas recevoir une dénomination identique ou de même consonance.
 6 Les noms de rues (artères) fixés sont communiqués à l’Office fédéral de la statistique, ainsi qu’aux fournisseurs de services universels au sens des articles 2 à 4 de la loi fédérale sur
 la poste, du 30 avril 1997.
@@ -215,6 +215,7 @@ R sur les noms géographiques et la numérotation des bâtiments
 04.03.2013
 15.05.2014
 25.06.2014
+27.07.2016
 
 01.06.2010
 18.05.2010
@@ -223,6 +224,7 @@ R sur les noms géographiques et la numérotation des bâtiments
 04.03.2013
 15.05.2014
 02.07.2014
+03.08.2016
 
 Modifications :
 1. n.t. : 5°cons., 8/2
@@ -232,3 +234,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (8/1d)
 6. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5, 6 (note), 6, 8/1a, 8/1b, 8/3, 9, 10/1, 10/2, 10/3, 12/2, 15/4, 16/1, 16/2, 17/2, 22, 23/2, 24/2, 24/3, 27, 29, 32/1)
 7. n.t. : 6°cons., 6, 8/1a, 8/1b, 8/3, 9, 10, 12/2, 15/4, 16/1, 16/2, 17/2, 22, 23/2, 24/2, 24/3, 27, 29
+8. n.t. : 13/4
