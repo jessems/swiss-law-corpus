@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Seearbeitsübereinkommen, 2006 vom 23. Februar 2006 (mit Regeln und Code sowie Anhängen)"
 lang: "de"
-version: "2016-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20160404/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20160404-de-pdf-a.pdf"
+version: "2016-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20160803/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20160803-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20102
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Februar 2011
 Für die Schweiz in Kraft getreten am 20. August 2013
 
-(Stand am 4. April 2016)
+(Stand am 3. August 2016)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation (IAO)
 die vom Verwaltungsrat des Internationalen Arbeitsamtes (IAA) nach Genf einberufen wurde und am 7. Februar 2006 zu ihrer vierundneunzigsten Tagung zusammengetreten ist;
@@ -6326,13 +6326,14 @@ Datum der Konsultation.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 4. April 201632
+Geltungsbereich am 3. August 201632
 Vertragsstaaten
 
 Ratifikation
 
 Inkrafttreten
 
+Algerien
 Antigua und Barbuda
 Argentinien
 Australien
@@ -6348,6 +6349,7 @@ China
 Dänemark
 Färöer
 Deutschland
+Estland
 Fidschi
 Finnland
 Frankreich
@@ -6355,11 +6357,13 @@ Neukaledonien
 Gabun
 Ghana
 Griechenland
+Honduras
 Indien
 Iran
 Irland
 Italien
 Japan
+Jordanien
 Kanada
 Kap Verde
 Kiribati
@@ -6369,11 +6373,9 @@ Korea (Süd-)
 Kroatien
 Lettland
 Liberia
-Litauen
-Luxemburg
-Malaysia
-Malediven
 
+22. Juli
+2016
 11. August
 2011
 28. Mai
@@ -6401,6 +6403,8 @@ Malediven
 2013
 16. August
 2013
+5. Mai
+2016
 10. Oktober
 2014
 9. Januar
@@ -6414,6 +6418,8 @@ Malediven
 2013
 4. Januar
 2013
+6. Juni
+2016
 9. Oktober
 2015
 11. Juni
@@ -6423,6 +6429,8 @@ Malediven
 19. November 2013
 5. August
 2013
+27. April
+2016
 15. Juni
 2010
 6. Oktober
@@ -6441,14 +6449,9 @@ Malediven
 2011
 7. Juni
 2006
-20. August
-2013
-20. September 2011
-20. August
-2013
-7. Oktober
-2014
 
+22. Juli
+2017
 20. August
 2013
 28. Mai
@@ -6477,6 +6480,8 @@ Malediven
 2014
 16. August
 2014
+5. Mai
+2017
 10. Oktober
 2015
 9. Januar
@@ -6490,6 +6495,8 @@ Malediven
 2014
 4. Januar
 2014
+6. Juni
+2017
 9. Oktober
 2016
 11. Juni
@@ -6499,6 +6506,8 @@ Malediven
 19. November 2014
 5. August
 2014
+27. Mai
+2016
 20. August
 2013
 6. Oktober
@@ -6517,20 +6526,12 @@ Malediven
 2013
 20. August
 2013
-20. August
-2014
-20. August
-2013
-20. August
-2014
-7. Oktober
-2015
 
 32
 
 122
 
-AS 2013 2511 2793, 2014 1227 3539 und 2016 1247.
+AS 2013 2511 2793, 2014 1227 3539, 2016 1247 und 2909.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -6544,12 +6545,17 @@ Ratifikation
 
 Inkrafttreten
 
+Litauen
+Luxemburg
+Malaysia
+Malediven
 Malta
 Marokko
 Marshallinseln
 Mauritius
 Mongolei
 Montenegro
+Myanmar
 Neuseeland a
 Nicaragua
 Niederlande
@@ -6560,6 +6566,7 @@ Palau
 Panama
 Philippinen
 Polen
+Portugal
 Rumänien
 Russland
 Samoa
@@ -6568,10 +6575,12 @@ Schweiz
 Serbien
 Seychellen
 Singapur
+Slowenien
 Spanien
 St. Kitts und Nevis
 St. Vincent und die Grenadinen
 Südafrika
+Thailand
 Togo
 Tuvalu
 Ungarn
@@ -6580,9 +6589,14 @@ Bermudas
 Gibraltar
 Insel Man
 Kaimaninseln
-Vietnam
-Zypern
 
+20. August
+2013
+20. September 2011
+20. August
+2013
+7. Oktober
+2014
 22. Januar
 2013
 10. September 2012
@@ -6592,6 +6606,8 @@ Zypern
 1. September 2015
 3. Februar
 2015
+25. Mai
+2016
 9. März
 2016
 20. Dezember 2013
@@ -6610,6 +6626,8 @@ Zypern
 2012
 3. Mai
 2012
+12. Mai
+2016
 24. November 2015
 20. August
 2012
@@ -6624,6 +6642,8 @@ Zypern
 2014
 15. Juni
 2011
+15. April
+2016
 4. Februar
 2010
 21. Februar
@@ -6631,6 +6651,8 @@ Zypern
 9. November 2010
 20. Juni
 2013
+7. Juni
+2016
 14. März
 2012
 16. Februar
@@ -6647,11 +6669,15 @@ Zypern
 2013
 7. August
 2013
-8. Mai
-2013
-20. Juli
-2012
 
+20. August
+2014
+20. August
+2013
+20. August
+2014
+7. Oktober
+2015
 22. Januar
 2014
 10. September 2013
@@ -6662,6 +6688,8 @@ Zypern
 1. September 2016
 3. Februar
 2016
+25. Mai
+2017
 9. März
 2017
 20. Dezember 2014
@@ -6681,6 +6709,8 @@ Zypern
 2013
 20. August
 2013
+12. Mai
+2017
 24. November 2016
 20. August
 2013
@@ -6695,6 +6725,8 @@ Zypern
 2015
 20. August
 2013
+15. April
+2017
 20. August
 2013
 20. August
@@ -6703,6 +6735,8 @@ Zypern
 2013
 20. Juni
 2014
+7. Juni
+2017
 20. August
 2013
 20. August
@@ -6719,19 +6753,36 @@ Zypern
 2014
 7. August
 2014
-8. Mai
-2014
-20. August
-2013
-
-a
-
-Das Übereinkommen gilt nicht für Tokelau.
 
 123
 
 0.822.81
 
+Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+
+Vietnam
+Zypern
+
+8. Mai
+20. Juli
+
+a
+
+Das Übereinkommen gilt nicht für Tokelau.
+
 124
 
-Arbeitnehmerschutz
+Inkrafttreten
+
+2013
+2012
+
+8. Mai
+20. August
+
+2014
+2013
