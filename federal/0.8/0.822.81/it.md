@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convenzione sul lavoro marittimo, 2006 del 23 febbraio 2006 (con norme, codice e allegati)"
 lang: "it"
-version: "2016-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20160404/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20160404-it-pdf-a.pdf"
+version: "2016-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20160803/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20160803-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 1° ottobre 20102
 Documento di ratifica svizzero depositato il 21 febbraio 2011
 Entrata in vigore per la Svizzera il 20 agosto 2013
 
-(Stato 4 aprile 2016)
+(Stato 3 agosto 2016)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro (OIL),
 convocata a Ginevra dal Consiglio di Amministrazione dell’Ufficio Internazionale
@@ -2420,8 +2420,7 @@ l’occupazione nel settore marittimo e ad incoraggiare l’avanzamento di carri
 delle attitudini professionali e maggiori opportunità di impiego per i marittimi domiciliati nel suo territorio.
 Norma A2.8
 
-Sviluppo della carriera e delle attitudini professionali ed
-opportunità di impiego dei marittimi
+Sviluppo della carriera e delle attitudini professionali ed opportunità di impiego dei marittimi
 
 1. Ogni Stato Membro deve avere linee di politica nazionali dirette ad incoraggiare
 lo sviluppo della carriera e delle attitudini professionale e le opportunità di impiego
@@ -2444,13 +2443,11 @@ nave riguardano principalmente la sicurezza delle operazioni e della navigazione
 incluso l’addestramento in corso.
 Linea guida B2.8
 
-Sviluppo della carriera e delle attitudini professionali
-ed opportunità di impiego dei marittimi
+Sviluppo della carriera e delle attitudini professionalied opportunità di impiego dei marittimi
 
 Linea guida B2.8.1
 
-Misure per promuovere la carriera e le attitudini
-professionali e le opportunità di impiego dei marittimi
+Misure per promuovere la carriera e le attitudini professionali e le opportunità di impiego dei marittimi
 
 1. Le misure da adottare per raggiungere gli obiettivi enunciati nella Norma A2.8
 potrebbero includere, in particolare, le seguenti:
@@ -2764,8 +2761,7 @@ k)
 sulle navi diverse dalle navi passeggeri e dalle navi speciali, le cabine per i
 marittimi che assolvono le funzioni di ufficiali della nave, qualora non sia
 previsto un salotto personale o una sala ricreazione, la superficie per occupante non deve essere inferiore a:
-i) 7.5 metri quadrati nelle navi inferiori a tremila tonnellate di stazza
-lorda;
+i) 7.5 metri quadrati nelle navi inferiori a tremila tonnellate di stazza lorda;
 ii) 8.5 metri quadrati nelle navi di 3000 o più tonnellate di stazza lorda ma
 inferiori a 10000 tonnellate di stazza lorda;
 iii) 10 metri quadrati nelle navi di 10 000 o più tonnellate di stazza lorda;
@@ -3224,8 +3220,8 @@ a tutti i marittimi.
 
 Linea guida B3.1.11
 
-Impianti ricreativi, posta ed accordi per la visita a bordo
-della nave
+Impianti ricreativi, posta ed accordi per la visita a
+bordo della nave
 
 1. Impianti e servizi ricreativi dovrebbero essere sottoposti a revisione frequentemente per garantire che essi siano adeguati alle necessità dei marittimi alla luce dei
 mutamenti derivanti dall’evoluzione tecnica, delle condizioni operative e degli altri
@@ -3708,8 +3704,7 @@ prese disposizioni per garantire, quando necessario, la continuazione della cura
 integrazione delle servizi sanitari disponibili per loro.
 Linea guida B4.1.4
 
-Assistenza medica alle altre navi e cooperazione
-internazionale
+Assistenza medica alle altre navi e cooperazione internazionale
 
 1. Ogni Stato Membro dovrebbe prestare la dovuta attenzione alla sua partecipazione in attività di cooperazione internazionale in materia di assistenza, di programmi e di ricerca nei settori della tutela della salute e dell’assistenza medica.
 Siffatta cooperazione potrebbe mirare a:
@@ -3922,8 +3917,8 @@ cui la legislazione relativa all’assicurazione sociale o all’indennità dei 
 prevedano una prestazione per le spese delle esequie.
 Regolamento 4.3
 
-Tutela della salute e della sicurezza e prevenzione degli
-infortuni
+Tutela della salute e della sicurezza e prevenzione
+degli infortuni
 
 Scopo: Garantire che l’ambiente di lavoro dei marittimi a bordo delle navi favorisca la loro sicurezza e la loro salute sul luogo di lavoro
 1. Ogni Stato Membro deve garantire che i marittimi che lavorano a bordo delle
@@ -4382,8 +4377,7 @@ concernente la sicurezza e la salute dei marittimi che possa essere stata pubbli
 dall’OIL.
 Linea guida B4.3.9
 
-Formazione relativa alla tutela della sicurezza e della
-salute sul lavoro ed alla prevenzione degli infortuni sul
+Formazione relativa alla tutela della sicurezza e dellasalute sul lavoro ed alla prevenzione degli infortuni sul
 lavoro
 
 1. I programmi relativi alla formazione di cui al paragrafo 1 a) della Norma A4.3,
@@ -5151,13 +5145,12 @@ adottate nell’ambito dell’IMO.
 87
 
 0.822.81
+Regolamento 5.1.3
 
 Tutela dei lavoratori
 
-Regolamento 5.1.3
-
-Certificato di lavoro marittimo e dichiarazione
-di conformità del lavoro marittimo
+Certificato di lavoro marittimo e dichiarazione di
+conformità del lavoro marittimo
 
 1. Il presente regolamento si applica alle navi di:
 a)
@@ -5197,8 +5190,8 @@ accessibile al pubblico.
 essere esaminati ed approvati, sono esposte nella Parte A del Codice.
 Norma A5.1.3
 
-Certificato di lavoro marittimo e dichiarazione di conformità
-del lavoro marittimo
+Certificato di lavoro marittimo e dichiarazione di conformità del
+lavoro marittimo
 
 1. Il certificato di lavoro marittimo deve essere rilasciato alla nave dall’autorità
 competente o da una organizzazione riconosciuta debitamente autorizzata a questo
@@ -5368,8 +5361,8 @@ stata adottata.
 riconosciuta deve tener conto della gravità o della frequenza degli inadempimenti.
 Linea guida B5.1.3
 
-Certificato di lavoro marittimo e dichiarazione
-di conformità del lavoro marittimo
+Certificato di lavoro marittimo e dichiarazione di
+conformità del lavoro marittimo
 
 1. L’enunciazione delle prescrizioni nazionali che appaiono nella Parte I della
 dichiarazione di conformità del lavoro marittimo dovrebbe includere oppure essere
@@ -6702,11 +6695,12 @@ ed il numero di telefono dello specialista e la data della consultazione.
 
 Lavoro marittimo. Conv. 2006
 
-Campo d’applicazione il 4 aprile 201632
+Campo d’applicazione il 3 agosto 201632
 Stati partecipanti
 
 Ratifica
 
+Algeria
 Antigua e Barbuda
 Argentina
 Australia
@@ -6727,6 +6721,7 @@ Corea del Sud
 Croazia
 Danimarca
 Faeröer, Isole
+Estonia
 Figi
 Filippine
 Finlandia
@@ -6736,18 +6731,17 @@ Gabon
 Germania
 Ghana
 Giappone
+Giordania
 Grecia
+Honduras
 India
 Iran
 Irlanda
 Italia
 Kenya
 Kiribati
-Lettonia
-Liberia
-Lituania
-Lussemburgo
 
+22 luglio
 11 agosto
 28 maggio
 21 dicembre
@@ -6768,6 +6762,7 @@ Lussemburgo
 12 febbraio
 23 giugno
 9 luglio
+5 maggio
 10 ottobre
 20 agosto
 9 gennaio
@@ -6777,22 +6772,21 @@ Lussemburgo
 16 agosto
 16 agosto
 5 agosto
+27 aprile
 4 gennaio
+6 giugno
 9 ottobre
 11 giugno
 21 luglio
 19 novembre
 31 luglio
 24 ottobre
-12 agosto
-7 giugno
-20 agosto
-20 settembre
 
 32
 
 Entrata in vigore
 
+2016
 2011
 2014
 2011
@@ -6813,6 +6807,7 @@ Entrata in vigore
 2010
 2011
 2013
+2016
 2014
 2012
 2013
@@ -6822,18 +6817,17 @@ Entrata in vigore
 2013
 2013
 2013
+2016
 2013
+2016
 2015
 2014
 2014
 2013
 2014
 2011
-2011
-2006
-2013
-2011
 
+22 luglio
 20 agosto
 28 maggio
 20 agosto
@@ -6854,6 +6848,7 @@ Entrata in vigore
 20 agosto
 20 agosto
 9 luglio
+5 maggio
 10 ottobre
 20 agosto
 9 gennaio
@@ -6863,18 +6858,17 @@ Entrata in vigore
 16 agosto
 16 agosto
 5 agosto
+27 maggio
 4 gennaio
+6 giugno
 9 ottobre
 11 giugno
 21 luglio
 19 novembre
 31 luglio
 20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
 
+2017
 2013
 2015
 2013
@@ -6895,6 +6889,7 @@ Entrata in vigore
 2013
 2013
 2014
+2017
 2015
 2013
 2014
@@ -6904,19 +6899,17 @@ Entrata in vigore
 2014
 2014
 2014
+2016
 2014
+2017
 2016
 2015
 2015
 2014
 2015
-2013
-2013
-2013
-2014
 2013
 
-RU 2013 2511 2793, 2014 1227 539 e 2016 1247.
+RU 2013 2511 2793, 2014 1227 539, 2016 1247 e 2909.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -6930,6 +6923,10 @@ Stati partecipanti
 
 Ratifica
 
+Lettonia
+Liberia
+Lituania
+Lussemburgo
 Malaysia
 Maldive
 Malta
@@ -6938,15 +6935,17 @@ Marshall, Isole
 Maurizio
 Mongolia
 Montenegro
+Myanmar
 Nicaragua
 Nigeria
 Norvegia
-Nuova Zelanda a
+Nuova Zelandaa
 Paesi Bassi
 Curaçao
 Palau
 Panama
 Polonia
+Portogallo
 Regno Unito
 Bermuda
 Cayman, Isole
@@ -6960,15 +6959,18 @@ Samoa
 Seicelle
 Serbia
 Singapore
+Slovenia
 Spagna
 Sudafrica
 Svezia
 Svizzera
+Thailandia
 Togo
-Tuvalu
-Ungheria
-Vietnam
 
+12 agosto
+7 giugno
+20 agosto
+20 settembre
 20 agosto
 7 ottobre
 22 gennaio
@@ -6977,6 +6979,7 @@ Vietnam
 30 maggio
 1° settembre
 3 febbraio
+25 maggio
 20 dicembre
 18 giugno
 10 febbraio
@@ -6986,6 +6989,7 @@ Vietnam
 29 maggio
 6 febbraio
 3 maggio
+12 maggio
 7 agosto
 7 agosto
 7 agosto
@@ -6999,23 +7003,22 @@ Vietnam
 7 gennaio
 15 marzo
 15 giugno
+15 aprile
 4 febbraio
 20 giugno
 12 giugno
 21 febbraio
+7 giugno
 14 marzo
-16 febbraio
-31 luglio
-8 maggio
-
-a
-
-La Convenzione non si applica a Tokelau.
 
 122
 
 Entrata in vigore
 
+2011
+2006
+2013
+2011
 2013
 2014
 2013
@@ -7024,6 +7027,7 @@ Entrata in vigore
 2014
 2015
 2015
+2016
 2013
 2013
 2009
@@ -7033,6 +7037,7 @@ Entrata in vigore
 2012
 2009
 2012
+2016
 2013
 2013
 2013
@@ -7046,15 +7051,18 @@ Entrata in vigore
 2014
 2013
 2011
+2016
 2010
 2013
 2012
 2011
+2016
 2012
-2012
-2013
-2013
 
+20 agosto
+20 agosto
+20 agosto
+20 agosto
 20 agosto
 7 ottobre
 22 gennaio
@@ -7063,6 +7071,7 @@ Entrata in vigore
 30 maggio
 1° settembre
 3 febbraio
+25 maggio
 20 dicembre
 18 giugno
 20 agosto
@@ -7072,6 +7081,7 @@ Entrata in vigore
 20 agosto
 20 agosto
 20 agosto
+12 maggio
 7 agosto
 7 agosto
 7 agosto
@@ -7085,15 +7095,18 @@ Entrata in vigore
 7 gennaio
 15 marzo
 20 agosto
+15 aprile
 20 agosto
 20 giugno
 20 agosto
 20 agosto
+7 giugno
 20 agosto
-20 agosto
-31 luglio
-8 maggio
 
+2013
+2013
+2014
+2013
 2014
 2015
 2014
@@ -7102,6 +7115,7 @@ Entrata in vigore
 2015
 2016
 2016
+2017
 2014
 2014
 2013
@@ -7111,6 +7125,7 @@ Entrata in vigore
 2013
 2013
 2013
+2017
 2014
 2014
 2014
@@ -7124,11 +7139,52 @@ Entrata in vigore
 2015
 2014
 2013
+2017
 2013
 2014
 2013
 2013
+2017
 2013
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
+
+Stati partecipanti
+
+Ratifica
+
+Tuvalu
+Ungheria
+Vietnam
+
+16 febbraio
+31 luglio
+8 maggio
+
+a
+
+Entrata in vigore
+
+2012
+2013
+2013
+
+20 agosto
+31 luglio
+8 maggio
+
 2013
 2014
 2014
+
+La Conv. non si applica a Tokelau.
+
+123
+
+0.822.81
+
+124
+
+Tutela dei lavoratori
