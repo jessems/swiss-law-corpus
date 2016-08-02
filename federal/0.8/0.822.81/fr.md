@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convention du travail maritime, 2006 du 23 février 2006 (avec règles, code et annexes)"
 lang: "fr"
-version: "2016-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20160404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20160404-fr-pdf-a.pdf"
+version: "2016-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20160803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20160803-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 1er octobre 20101
 Instrument de ratification déposé par la Suisse le 21 février 2011
 Entrée en vigueur pour la Suisse le 20 août 2013
 
-(Etat le 4 avril 2016)
+(Etat le 3 août 2016)
 
 La Conférence générale de l’Organisation internationale du Travail (OIT),
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -199,6 +199,10 @@ g)
 contrat d’engagement maritime renvoie à la fois au contrat de travail du
 marin et au rôle d’équipage;
 
+h)
+
+service de recrutement et de placement des gens de mer désigne toute personne, société, institution, agence ou autre organisation du secteur public ou
+
 RS 0.747.305.412
 
 3
@@ -207,12 +211,8 @@ RS 0.747.305.412
 
 Protection des travailleurs
 
-h)
-
-service de recrutement et de placement des gens de mer désigne toute personne, société, institution, agence ou autre organisation du secteur public ou
 du secteur privé s’occupant du recrutement de gens de mer pour le compte
 d’armateurs ou de leur placement auprès d’armateurs;
-
 i)
 
 navire désigne tout bâtiment ne naviguant pas exclusivement dans les eaux
@@ -752,9 +752,10 @@ acquittés de manière adéquate des obligations énoncées dans la partie A.
 Protection des travailleurs
 
 Les règles et le code
+
 Titre 1
-Conditions minimales requises pour le travail des gens de mer à bord
-d’un navire
+Conditions minimales requises pour le travail des gens de mer à
+bord d’un navire
 Règle 1.1
 
 Age minimum
@@ -794,6 +795,13 @@ interdit lorsque le travail est susceptible de compromettre leur santé ou leur 
 Les types de travail en question seront déterminés par la législation nationale ou par
 l’autorité compétente, après consultation des organisations d’armateurs et de gens de
 mer intéressées, conformément aux normes internationales applicables.
+
+16
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 Principe directeur B1.1
 
 Age minimum
@@ -801,14 +809,7 @@ Age minimum
 1. Lorsqu’ils établissent des règlements relatifs aux conditions de travail et de vie,
 les Membres devraient accorder une attention particulière aux besoins des jeunes de
 moins de 18 ans.
-
-16
-
-Travail maritime. Conv. 2006
-
 Règle 1.2
-
-0.822.81
 
 Certificat médical
 
@@ -842,28 +843,26 @@ concerne les procédures d’examen médical.
 au travail en termes notamment de durée, de domaine d’activité ou de zone géographique, les gens de mer peuvent se faire examiner à nouveau par un autre médecin
 ou par un arbitre médical indépendants.
 6. Le certificat médical indique notamment que:
+a)
 
 21
-
-a)
 
 l’ouïe et la vue de l’intéressé, ainsi que la perception des couleurs s’il s’agit
 d’une personne devant être employée à des tâches pour lesquelles l’aptitude
 au travail risque d’être diminuée par le daltonisme, sont toutes satisfaisantes;
-
-b)
-
-l’intéressé n’est atteint d’aucun problème médical qui risque d’être aggravé
-par le service en mer, de le rendre inapte à ce service ou de mettre en danger
-la santé d’autres personnes à bord.
 
 RS 0.747.341.2
 
 17
 
 0.822.81
+b)
 
 Protection des travailleurs
+
+l’intéressé n’est atteint d’aucun problème médical qui risque d’être aggravé
+par le service en mer, de le rendre inapte à ce service ou de mettre en danger
+la santé d’autres personnes à bord.
 
 7. A moins qu’une période plus courte ne soit prescrite en raison de la nature des
 fonctions que l’intéressé aura à exécuter ou en vertu de la STCW:
@@ -919,8 +918,6 @@ fonctions à bord des navires
 1. Pour travailler à bord d’un navire, un marin doit avoir suivi une formation, être
 titulaire d’un certificat de capacité ou être qualifié à un autre titre pour exercer ses
 fonctions.
-2. Les gens de mer ne doivent être autorisés à travailler à bord d’un navire que s’ils
-ont suivi avec succès une formation à la sécurité individuelle à bord des navires.
 
 18
 
@@ -928,6 +925,8 @@ Travail maritime. Conv. 2006
 
 0.822.81
 
+2. Les gens de mer ne doivent être autorisés à travailler à bord d’un navire que s’ils
+ont suivi avec succès une formation à la sécurité individuelle à bord des navires.
 3. Les formations et brevets conformes aux instruments ayant force obligatoire
 adoptés par l’OMI sont considérés comme répondant aux prescriptions des par. 1 et
 2 de la présente règle.
@@ -1129,8 +1128,7 @@ gens de mer, là où ils existent;
 d)
 
 déterminer, compte dûment tenu du respect de la vie privée et de la nécessité
-de protéger la confidentialité, les conditions dans lesquelles les données
-personnelles sur les gens de mer peuvent être traitées par les services de
+de protéger la confidentialité, les conditions dans lesquelles les données personnelles sur les gens de mer peuvent être traitées par les services de
 recrutement et de placement des gens de mer, y compris la collecte, la conservation, le recoupement et la communication de ces données à des tiers;
 
 e)
@@ -1219,19 +1217,19 @@ h)
 les procédures établies pour traiter les cas d’incompétence ou d’indiscipline
 conformément aux principes d’équité, à la législation et à la pratique nationales et, le cas échéant, aux conventions collectives;
 
+i)
+
+les procédures propres à assurer, dans la mesure où cela est réalisable, que
+tous les certificats et documents obligatoires présentés par les gens de mer
+
 23
 
 0.822.81
 
 Protection des travailleurs
 
-i)
-
-les procédures propres à assurer, dans la mesure où cela est réalisable, que
-tous les certificats et documents obligatoires présentés par les gens de mer
 pour obtenir un emploi sont à jour et n’ont pas été obtenus frauduleusement,
 et que les références professionnelles sont vérifiées;
-
 j)
 
 les procédures propres à assurer que les demandes d’informations ou de conseils formulées par les proches des gens de mer lorsque les gens de mer sont
@@ -1272,7 +1270,9 @@ la planification de la main-d’œuvre, compte tenu de l’offre et de la demand
 de gens de mer et des besoins du secteur maritime.
 
 Titre 2
+
 Conditions d’emploi
+
 Règle 2.1
 
 Contrat d’engagement maritime
@@ -1286,19 +1286,19 @@ conditions telles que l’intéressé a le loisir d’en examiner les clauses et
 demander conseil à cet égard et de les accepter librement avant de signer.
 3. Dans la mesure où la législation et la pratique du Membre le permettent, le contrat d’engagement maritime s’entend comme incluant les conventions collectives
 applicables.
-
-24
-
-Travail maritime. Conv. 2006
-
 Norme A2.1
-
-0.822.81
 
 Contrat d’engagement maritime
 
 1. Tout Membre adopte une législation exigeant que les navires qui battent son
 pavillon respectent les prescriptions suivantes:
+
+24
+
+Travail maritime. Conv. 2006
+
+0.822.81
+
 a)
 
 à bord des navires battant son pavillon, les gens de mer doivent être en possession d’un contrat d’engagement maritime signé par le marin et l’armateur
@@ -1361,11 +1361,6 @@ de naissance;
 b)
 
 le nom et l’adresse de l’armateur;
-25
-
-0.822.81
-
-Protection des travailleurs
 
 c)
 
@@ -1374,6 +1369,12 @@ le lieu et la date de la conclusion du contrat d’engagement maritime;
 d)
 
 la fonction à laquelle le marin doit être affecté;
+
+25
+
+0.822.81
+
+Protection des travailleurs
 
 e)
 
@@ -1436,13 +1437,6 @@ question contienne suffisamment d’informations, accompagnées de leur traducti
 en anglais, pour faciliter l’accès à un autre emploi ou pour satisfaire aux conditions
 de service en mer requises à des fins d’avancement ou de promotion. Un livret de
 débarquement peut satisfaire aux prescriptions du par. 1 e) de cette norme.
-
-26
-
-0.822.81
-
-Travail maritime. Conv. 2006
-
 Règle 2.2
 
 Salaires
@@ -1450,6 +1444,12 @@ Salaires
 Objet: assurer aux gens de mer la rétribution de leurs services
 1. Tous les gens de mer doivent être rétribués pour leur travail régulièrement et
 intégralement conformément à leur contrat d’engagement.
+26
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 Norme A2.2
 
 Salaires
@@ -1500,12 +1500,6 @@ matelot qualifié désigne tout marin qui est jugé posséder la compétence pro
 exigée d’un matelot affecté au service du pont, autre que les tâches du personnel d’encadrement ou spécialisé, ou tout marin défini comme tel par la
 législation ou la pratique nationale ou en vertu d’une convention collective;
 
-27
-
-0.822.81
-
-Protection des travailleurs
-
 b)
 
 salaire ou solde de base désigne la rémunération perçue, quels qu’en soient
@@ -1517,10 +1511,15 @@ c)
 
 salaire forfaitaire désigne un salaire composé du salaire de base et d’autres
 prestations liées au salaire; le salaire forfaitaire peut inclure la rémunération
+27
+
+0.822.81
+
+Protection des travailleurs
+
 de toutes les heures supplémentaires effectuées et toutes autres prestations
 liées au salaire, ou il peut n’inclure que certaines prestations dans le cas d’un
 forfait partiel;
-
 d)
 
 durée du travail désigne le temps durant lequel les gens de mer sont tenus de
@@ -1579,16 +1578,16 @@ effectuées en sus des heures couvertes par le salaire forfaitaire, le taux
 horaire devrait être supérieur d’au moins 25 % au taux horaire de base correspondant à la durée normale du travail telle que définie au par. 1 du présent principe directeur; le même principe devrait être appliqué aux heures
 supplémentaires couvertes par le salaire forfaitaire;
 
-Travail maritime. Conv. 2006
-
-0.822.81
-
 c)
 
 pour la partie du salaire intégralement ou partiellement forfaitaire qui correspond à la durée normale du travail, telle que définie au par. 1 a) du présent principe directeur, la rémunération ne devrait pas être inférieure au
 salaire minimum applicable;
 
+Travail maritime. Conv. 2006
+
 d)
+
+0.822.81
 
 pour les gens de mer dont le salaire est partiellement forfaitaire, des registres
 de toutes les heures supplémentaires effectuées devraient être tenus et émargés comme prévu au par. 1 d) du présent principe directeur.
@@ -1646,16 +1645,14 @@ h)
 les retenues sur salaires ne devraient être autorisées que si:
 i) cela est expressément prévu par la législation nationale ou une convention collective applicable et le marin a été informé, de la façon que
 l’autorité compétente considère comme la plus appropriée, des conditions dans lesquelles ces retenues sont opérées;
+ii) elles ne dépassent pas au total la limite éventuellement établie par la
+législation nationale, les conventions collectives ou les décisions judiciaires;
+
 29
 
 0.822.81
 
 Protection des travailleurs
-
-ii)
-
-elles ne dépassent pas au total la limite éventuellement établie par la
-législation nationale, les conventions collectives ou les décisions judiciaires;
 
 i)
 
@@ -1724,14 +1721,14 @@ la somme qui lui reste due.
 
 RS 0.822.727.3
 
-0.822.81
-
 Travail maritime. Conv. 2006
+
+0.822.81
 
 Principe directeur B2.2.4
 
-Montant mensuel minimum du salaire ou de la solde
-de base des matelots qualifiés
+Montant mensuel minimum du salaire ou de la solde de
+base des matelots qualifiés
 
 1. Le salaire ou la solde de base pour un mois civil de service d’un matelot qualifié
 ne devrait pas être inférieur au montant établi périodiquement par la Commission
@@ -1778,27 +1775,26 @@ ne soit pas moins favorable que ladite norme.
 qu’entraîne une fatigue excessive des gens de mer, notamment de ceux dont les
 tâches ont une incidence sur la sécurité de la navigation et sur la sûreté et la sécurité
 de l’exploitation du navire.
-
-31
-
-0.822.81
-
-Protection des travailleurs
-
 5. Les limites des heures de travail ou de repos sont établies comme suit:
 a)
 
 le nombre maximal d’heures de travail ne doit pas dépasser:
 i) 14 heures par période de 24 heures;
-ii) 72 heures par période de sept jours;
+31
 
+0.822.81
+ii)
+
+Protection des travailleurs
+
+72 heures par période de sept jours;
+
+ou
 b)
 
 le nombre minimal d’heures de repos ne doit pas être inférieur à:
 i) 10 heures par période de 24 heures;
 ii) 77 heures par période de sept jours.
-
-ou
 
 6. Les heures de repos ne peuvent être scindées en plus de deux périodes, dont l’une
 d’une durée d’au moins six heures, et l’intervalle entre deux périodes consécutives
@@ -1835,17 +1831,16 @@ modèle normalisé établi par l’OIT. Ils sont dans les langues indiquées au 
 la présente norme. Le marin reçoit un exemplaire des inscriptions aux registres le
 concernant, qui doit être émargé par le capitaine, ou par une personne autorisée par
 ce dernier, ainsi que par le marin.
-
+13. Rien dans les par. 5 et 6 de la présente norme n’empêche un Membre d’adopter
+une législation nationale ou une procédure permettant à l’autorité compétente
+d’autoriser ou d’enregistrer des conventions collectives prévoyant des dérogations
+aux limites fixées. Ces dérogations doivent, dans la mesure du possible, être conformes aux dispositions de la présente norme mais peuvent tenir compte de périodes
 32
 
 0.822.81
 
 Travail maritime. Conv. 2006
 
-13. Rien dans les par. 5 et 6 de la présente norme n’empêche un Membre d’adopter
-une législation nationale ou une procédure permettant à l’autorité compétente
-d’autoriser ou d’enregistrer des conventions collectives prévoyant des dérogations
-aux limites fixées. Ces dérogations doivent, dans la mesure du possible, être conformes aux dispositions de la présente norme mais peuvent tenir compte de périodes
 de congé plus fréquentes ou plus longues, ou de l’octroi de congés compensatoires
 aux gens de mer de quart ou aux gens de mer travaillant à bord de navires affectés à
 des voyages de courte durée.
@@ -2292,8 +2287,8 @@ Membre concerné en cas de pertes ou de lésions découlant de la perte du navir
 du naufrage.
 Principe directeur B2.6
 
-Indemnisation des gens de mer en cas de perte du navire
-ou de naufrage
+Indemnisation des gens de mer en cas de perte du
+navire ou de naufrage
 
 Principe directeur B2.6.1
 
@@ -2328,15 +2323,14 @@ un équipage suffisant, en nombre et en qualité, pour assurer la sécurité et 
 navire et de son personnel, quelles que soient les conditions d’exploitation, conformément au document spécifiant les effectifs minima de sécurité ou à tout autre
 document équivalent établi par l’autorité compétente, et pour satisfaire aux normes
 de la présente Convention.
-
+2. Pour déterminer, approuver ou réviser les effectifs d’un navire, l’autorité compétente tient compte de la nécessité d’éviter ou de restreindre une durée du travail
+excessive afin d’assurer un repos suffisant et de limiter la fatigue, ainsi que des
 40
 
 0.822.81
 
 Travail maritime. Conv. 2006
 
-2. Pour déterminer, approuver ou réviser les effectifs d’un navire, l’autorité compétente tient compte de la nécessité d’éviter ou de restreindre une durée du travail
-excessive afin d’assurer un repos suffisant et de limiter la fatigue, ainsi que des
 principes énoncés à ce sujet dans les instruments internationaux applicables, notamment ceux de l’OMI.
 3. Lorsqu’elle détermine les effectifs, l’autorité compétente tient compte de toutes
 les prescriptions de la règle 3.2 et de la norme A3.2 concernant l’alimentation et le
@@ -2356,8 +2350,8 @@ participer, avec ou sans d’autres personnes ou autorités, au fonctionnement d
 mécanisme.
 Règle 2.8
 
-Développement des carrières et des aptitudes professionnelles
-et possibilités d’emploi des gens de mer
+Développement des carrières et des aptitudes professionnelles et
+possibilités d’emploi des gens de mer
 
 Objet: promouvoir le développement des carrières et des aptitudes professionnelles
 ainsi que les possibilités d’emploi des gens de mer
@@ -2388,15 +2382,13 @@ Protection des travailleurs
 
 Principe directeur B2.8
 
-Développement des carrières et des aptitudes
-professionnelles et possibilités d’emploi des gens
-de mer
+Développement des carrières et des aptitudes professionnelles et possibilités d’emploi des gens de mer
 
 Principe directeur B2.8.1
 
-Mesures tendant à promouvoir le développement
-des carrières et des aptitudes professionnelles ainsi que
-les possibilités d’emploi des gens de mer
+Mesures tendant à promouvoir le développement des
+carrières et des aptitudes professionnelles ainsi que les
+possibilités d’emploi des gens de mer
 
 1. Les mesures à prendre pour atteindre les objectifs énoncés dans la norme A2.8
 pourraient notamment être les suivantes:
@@ -2440,13 +2432,15 @@ atténuer les effets préjudiciables aux gens de mer, compte tenu de la situatio
 
 Travail maritime. Conv. 2006
 
-0.822.81
-
 Titre 3
+
 Logement, loisirs, alimentation et service de table
+
 Règle 3.1
 
 Logement et loisirs
+
+0.822.81
 
 Objet: assurer que les gens de mer disposent à bord d’un logement et de lieux de
 loisirs décents
@@ -2495,13 +2489,14 @@ b)
 envisage dûment de suivre les principes directeurs énoncés dans la partie B
 du code.
 
+3. Les inspections prescrites par la règle 5.1.4 ont lieu:
+
 43
 
 0.822.81
 
 Protection des travailleurs
 
-3. Les inspections prescrites par la règle 5.1.4 ont lieu:
 a)
 
 lors de la première immatriculation du navire ou lors d’une nouvelle immatriculation;
@@ -2574,6 +2569,7 @@ d)
 
 sur les navires à passagers, et sur les navires spéciaux construits conformément aux dispositions du Recueil de règles de sécurité applicables aux navires spéciaux de l’OMI, 1983, et de ses versions ultérieures (dénommés
 ci-après «navires spéciaux»), l’autorité compétente peut, sous réserve que
+des dispositions satisfaisantes soient prises pour l’éclairage et la ventilation,
 
 RS 0.747.363.33
 
@@ -2581,7 +2577,6 @@ Travail maritime. Conv. 2006
 
 0.822.81
 
-des dispositions satisfaisantes soient prises pour l’éclairage et la ventilation,
 permettre que les cabines soient installées au-dessous de la ligne de charge
 mais en aucun cas juste au-dessous des coursives de service;
 e)
@@ -2640,18 +2635,15 @@ aux prescriptions suivantes:
 a)
 
 sur les navires autres que les navires à passagers, chaque marin doit disposer
-d’une cabine individuelle; dans le cas des navires d’une jauge brute inférieure à 3000 ou des navires spéciaux, l’autorité compétente peut, après con-
-
+d’une cabine individuelle; dans le cas des navires d’une jauge brute inférieure à 3000 ou des navires spéciaux, l’autorité compétente peut, après consultation des organisations d’armateurs et de gens de mer intéressées,
+autoriser des dérogations à cette prescription;
 45
 
 0.822.81
 
-Protection des travailleurs
-
-sultation des organisations d’armateurs et de gens de mer intéressées,
-autoriser des dérogations à cette prescription;
-
 46
+
+Protection des travailleurs
 
 b)
 
@@ -2721,18 +2713,18 @@ ii) 8,5 mètres carrés sur les navires d’une jauge brute égale ou supérieur
 iii) 10 mètres carrés sur les navires d’une jauge brute égale ou supérieure à
 10 000;
 
-Travail maritime. Conv. 2006
-
 l)
-
-0.822.81
 
 sur les navires à passagers et les navires spéciaux, la superficie par occupant
 des cabines destinées aux gens de mer qui exercent les fonctions d’officier,
+
+Travail maritime. Conv. 2006
+
+0.822.81
+
 lorsque ceux-ci ne disposent pas d’un salon particulier ou d’un bureau, ne
 doit pas être inférieure à 7,5 mètres carrés pour les officiers subalternes et à
 8,5 mètres carrés pour les officiers supérieurs. On entend par officiers subalternes les officiers au niveau opérationnel et par officiers supérieurs les officiers chargés de la gestion;
-
 m) le capitaine, le chef mécanicien et le second capitaine doivent disposer d’une
 pièce contiguë à leur cabine qui leur servira de salon particulier ou de bureau
 ou d’un espace équivalent. L’autorité compétente peut exempter de cette
@@ -2781,6 +2773,7 @@ c)
 à bord de tout navire, il y a lieu de prévoir en un endroit approprié au minimum des toilettes, un lavabo et une baignoire ou une douche, ou les deux,
 pour chaque groupe de six personnes ou moins qui ne disposent pas
 d’installations personnelles;
+
 47
 
 0.822.81
@@ -3146,8 +3139,7 @@ des deux, et de lavabos, alimentés en eau douce courante, chaude et froide.
 
 Principe directeur B3.1.10
 
-Articles de literie, ustensiles de table et
-articles divers
+Articles de literie, ustensiles de table et articles divers
 
 1. Tout Membre devrait envisager d’appliquer les principes suivants:
 a)
@@ -3169,9 +3161,8 @@ fournis par l’armateur à tous les gens de mer.
 
 Principe directeur B3.1.11
 
-Installations de loisirs et dispositions
-concernant le courrier et les visites à bord
-des navires
+Installations de loisirs et dispositions concernant le
+courrier et les visites à bord des navires
 
 1. Il faudrait réexaminer fréquemment les installations et services de loisirs afin
 d’assurer qu’ils soient adaptés aux besoins des gens de mer, compte tenu de
@@ -3216,13 +3207,13 @@ g)
 
 des moyens de réaliser des travaux d’artisanat pour se détendre;
 
-0.822.81
-
-Travail maritime. Conv. 2006
-
 h)
 
 des appareils électroniques tels que radios, télévisions, magnétoscopes, lecteurs de CD/DVD, ordinateurs, logiciels, magnétophones à cassettes;
+
+0.822.81
+
+Travail maritime. Conv. 2006
 
 i)
 
@@ -3268,13 +3259,14 @@ fonctionnement des machines.
 devraient être conformes aux directives internationales de l’OIT relatives aux
 niveaux d’exposition, y compris celles figurant dans le recueil de directives pratiques du BIT intitulé Les facteurs ambiants sur le lieu de travail, 2001, et, le cas
 échéant, aux normes de protection particulières recommandées par l’OMI, ainsi qu’à
+tout texte modificatif ou complémentaire ultérieur relatif aux niveaux de bruit acceptables à bord des navires. Un exemplaire des instruments applicables, en anglais ou
+
 55
 
 0.822.81
 
 Protection des travailleurs
 
-tout texte modificatif ou complémentaire ultérieur relatif aux niveaux de bruit acceptables à bord des navires. Un exemplaire des instruments applicables, en anglais ou
 dans la langue de travail du navire, devrait être conservé à bord et être à la disposition des gens de mer.
 5. Le logement, les lieux de loisirs et le service de table ne devraient pas être exposés à des vibrations excessives.
 Règle 3.2
@@ -3320,6 +3312,8 @@ l’instruction nécessaire.
 3. Les armateurs veillent à ce que les gens de mer engagés comme cuisinier de
 navire soient formés, qualifiés et reconnus compétents pour le poste conformément
 aux dispositions de la législation du Membre concerné.
+4. Les prescriptions visées au par. 3 de la présente norme incluent la nécessité de
+suivre avec succès un cours de formation agréé ou reconnu par l’autorité compétente, portant sur l’aptitude pratique à faire la cuisine, l’hygiène personnelle et
 
 56
 
@@ -3327,8 +3321,6 @@ aux dispositions de la législation du Membre concerné.
 
 Travail maritime. Conv. 2006
 
-4. Les prescriptions visées au par. 3 de la présente norme incluent la nécessité de
-suivre avec succès un cours de formation agréé ou reconnu par l’autorité compétente, portant sur l’aptitude pratique à faire la cuisine, l’hygiène personnelle et
 l’hygiène alimentaire, le stockage des vivres, la gestion des stocks, et la protection
 de l’environnement et la santé et la sécurité dans le service de cuisine et de table.
 5. A bord des navires opérant avec un effectif prescrit de moins de dix personnes
@@ -3381,6 +3373,9 @@ fourniture de vivres ou de matériel de cuisine et de table pour les navires, de
 gens de mer intéressées. A cette fin, il faudrait utiliser des moyens appropriés de
 diffusion, tels que manuels, brochures, affiches, graphiques ou annonces dans des
 périodiques professionnels.
+2. L’autorité compétente devrait faire des recommandations en vue d’éviter le
+gaspillage de vivres, de faciliter le maintien d’un niveau adéquat d’hygiène et
+d’assurer une organisation du travail optimale.
 
 57
 
@@ -3388,9 +3383,6 @@ périodiques professionnels.
 
 Protection des travailleurs
 
-2. L’autorité compétente devrait faire des recommandations en vue d’éviter le
-gaspillage de vivres, de faciliter le maintien d’un niveau adéquat d’hygiène et
-d’assurer une organisation du travail optimale.
 3. En coopération avec des agences et des organisations compétentes, l’autorité
 compétente devrait élaborer du matériel didactique et diffuser des informations à
 bord concernant les méthodes propres à assurer une alimentation et un service de
@@ -3421,8 +3413,8 @@ certificats de capacité de cuisinier de navire délivrés par des Membres ayant
 la présente Convention ou la Convention no 69 sur le diplôme de capacité des cuisiniers de navire, 1946, ou par toute autre institution agréée.
 
 Titre 4
-Protection de la santé, soins médicaux, bien-être et protection
-en matière de sécurité sociale
+Protection de la santé, soins médicaux, bien-être et protection en
+matière de sécurité sociale
 Règle 4.1
 
 Soins médicaux à bord des navires et à terre
@@ -3435,6 +3427,8 @@ leur santé et ont accès à des soins médicaux rapides et adéquats pendant la
 leur service à bord.
 2. La protection et les soins visés au par. 1 de la présente règle sont en principe
 assurés gratuitement aux gens de mer.
+3. Tout Membre s’assure que les gens de mer travaillant à bord de navires qui se
+trouvent sur son territoire ont accès à ses installations médicales à terre s’ils requièrent des soins médicaux immédiats.
 
 58
 
@@ -3442,8 +3436,6 @@ Travail maritime. Conv. 2006
 
 0.822.81
 
-3. Tout Membre s’assure que les gens de mer travaillant à bord de navires qui se
-trouvent sur son territoire ont accès à ses installations médicales à terre s’ils requièrent des soins médicaux immédiats.
 4. Les dispositions énoncées dans le code concernant la protection de la santé et les
 soins médicaux à bord comportent des normes relatives à des mesures visant à
 assurer aux gens de mer une protection de la santé et des soins médicaux aussi
@@ -3495,22 +3487,21 @@ a)
 
 tout navire dispose d’une pharmacie de bord, de matériel médical et d’un
 guide médical, dont les spécifications sont prescrites par l’autorité compétente et qui sont inspectés régulièrement par elle. Les prescriptions nationales doivent tenir compte du type de navire, du nombre de personnes à
+bord, de la nature, de la destination et de la durée des voyages ainsi que des
+normes médicales recommandées sur le plan national et international;
 
+b)
+
+tout navire ayant à son bord 100 personnes ou plus et effectuant normalement des voyages internationaux de plus de trois jours doit disposer d’un
 59
 
 0.822.81
 
 Protection des travailleurs
 
-bord, de la nature, de la destination et de la durée des voyages ainsi que des
-normes médicales recommandées sur le plan national et international;
-b)
-
-tout navire ayant à son bord 100 personnes ou plus et effectuant normalement des voyages internationaux de plus de trois jours doit disposer d’un
 médecin qualifié chargé des soins médicaux. La législation nationale détermine également, compte tenu notamment de facteurs comme la durée, la
 nature et les conditions du voyage et le nombre des gens de mer, quels autres
 navires doivent disposer d’un médecin à bord;
-
 c)
 
 les navires n’ayant pas de médecin à bord doivent compter au moins un
@@ -3561,14 +3552,14 @@ b)
 
 tous les autres navires disposent d’au moins un marin ayant reçu la formation agréée en soins médicaux exigée par la STCW, comprenant une formation pratique et une formation à des techniques de soins d’urgence comme la
 thérapie intraveineuse, qui doit permettre aux intéressés de participer efficacement à des programmes coordonnés d’assistance médicale aux navires en
-
-Travail maritime. Conv. 2006
-
-0.822.81
-
 mer et d’assurer aux malades et aux blessés un niveau de soins médicaux
 satisfaisant au cours de la période pendant laquelle ils sont susceptibles de
 rester à bord.
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 2. Les formations visées au par. 1 du présent principe directeur devraient être fondées sur le contenu des éditions les plus récentes du Guide médical international de
 bord, du Guide des soins médicaux d’urgence à donner en cas d’accidents dus à des
 marchandises dangereuses, du Document destiné à servir de guide – Guide international de formation maritime, et de la partie médicale du Code international des
@@ -3604,17 +3595,18 @@ l’utilisation du guide médical de bord et de la partie médicale de l’édit
 récente du Code international des signaux, afin de pouvoir comprendre le type
 d’informations nécessaires au médecin consulté ainsi que les conseils qu’ils en
 reçoivent.
-61
-
-0.822.81
 Principe directeur B4.1.2
-
-Protection des travailleurs
 
 Modèle de rapport médical
 
 1. Le modèle de rapport médical pour les gens de mer prescrit dans la partie A du
 code devrait être conçu de manière à faciliter les échanges d’informations médicales
+61
+
+0.822.81
+
+Protection des travailleurs
+
 et assimilées concernant les gens de mer entre le navire et la terre en cas de maladie
 ou d’accident.
 Principe directeur B4.1.3
@@ -3677,15 +3669,15 @@ d)
 
 débarquer les gens de mer à terre en vue d’un traitement d’urgence;
 
-0.822.81
-
-Travail maritime. Conv. 2006
-
 e)
 
 rapatrier les gens de mer hospitalisés à l’étranger dès que cela est réalisable,
 conformément à l’avis médical des médecins traitant le cas, en tenant
 compte des souhaits et des besoins du marin;
+
+0.822.81
+
+Travail maritime. Conv. 2006
 
 f)
 
@@ -3738,13 +3730,7 @@ charge des gens de mer ayant leur domicile sur son territoire des soins médicau
 appropriés et suffisants, en attendant la création d’un service de soins médicaux
 ouvert aux travailleurs en général et aux personnes à leur charge quand de tels
 services n’existent pas, et informer le BIT des mesures prises à cet effet.
-
-63
-
-0.822.81
 Règle 4.2
-
-Protection des travailleurs
 
 Responsabilité des armateurs
 
@@ -3754,6 +3740,12 @@ d’une maladie, d’un accident ou d’un décès survenant en relation avec le
 appliquées à bord des navires qui battent son pavillon pour assurer aux gens de mer
 travaillant à bord de ces navires le droit à une assistance et à un soutien matériel de
 la part de l’armateur pour faire face aux conséquences financières des maladies,
+63
+
+0.822.81
+
+Protection des travailleurs
+
 accidents ou décès survenant pendant leur service dans le cadre d’un contrat
 d’engagement maritime ou résultant de leur emploi dans le cadre de ce contrat.
 2. La présente règle est sans préjudice des autres moyens de droit dont le marin
@@ -3799,14 +3791,8 @@ de la maladie.
 verse:
 a)
 
-64
-
 la totalité du salaire tant que le malade ou le blessé demeure à bord ou
 jusqu’à ce qu’il ait été rapatrié conformément à la présente Convention;
-
-0.822.81
-
-Travail maritime. Conv. 2006
 
 b)
 
@@ -3819,6 +3805,12 @@ législation du Membre concerné.
 4. La législation nationale peut limiter l’obligation de l’armateur de verser à un
 marin débarqué tout ou partie de son salaire à une période qui ne peut être inférieure
 à 16 semaines à partir du jour de l’accident ou du début de la maladie.
+64
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 5. La législation nationale peut exempter l’armateur de toute responsabilité pour:
 a)
 
@@ -3862,13 +3854,6 @@ contribue à leur santé et à leur sécurité au travail
 battent son pavillon bénéficient d’un système de protection de la santé au travail et à
 ce qu’ils vivent, travaillent et se forment à bord des navires dans un environnement
 sûr et sain.
-
-65
-
-0.822.81
-
-Protection des travailleurs
-
 2. Tout membre, après consultation des organisations représentatives des armateurs
 et des gens de mer et en tenant compte des codes, directives et normes applicables
 recommandées par les organisations internationales, les administrations nationales et
@@ -3879,7 +3864,12 @@ son pavillon.
 précisées dans le code, en tenant compte des instruments internationaux applicables,
 et fixe les normes relatives à la protection de la sécurité et de la santé au travail et à
 la prévention des accidents à bord des navires battant son pavillon.
+65
+
+0.822.81
 Norme A4.3
+
+Protection des travailleurs
 
 Protection de la santé et de la sécurité et prévention des accidents
 
@@ -3918,19 +3908,16 @@ des situations dangereuses ainsi qu’à l’enquête sur les accidents du trava
 survenus à bord et à leur notification.
 
 2. Les dispositions prévues au par. 1 de la présente norme doivent:
-a)
 
 66
+
+a)
 
 tenir compte des instruments internationaux applicables relatifs à la protection de la sécurité et de la santé au travail en général, ainsi qu’aux risques
 particuliers, et traiter de tous les aspects de la prévention des accidents du
 travail et des lésions et maladies professionnelles qui sont susceptibles de
 s’appliquer au travail des gens de mer, et particulièrement de ceux qui sont
 propres à l’exercice du métier de marin;
-
-Travail maritime. Conv. 2006
-
-0.822.81
 
 b)
 
@@ -3950,9 +3937,13 @@ d)
 
 indiquer l’autorité dont sont investis les gens de mer du navire qui ont été
 nommés ou élus en tant que délégués à la sécurité aux fins de participer aux
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 réunions du comité de sécurité du navire. Un tel comité doit être établi sur
 les bateaux à bord desquels se trouvent cinq marins ou plus.
-
 3. La législation et les autres mesures visées au par. 3 de la règle 4.3 sont régulièrement examinées en consultation avec les représentants des organisations d’armateurs et de gens de mer et, si nécessaire, révisées compte tenu de l’évolution de la
 technologie et de la recherche, afin de faciliter une amélioration constante des politiques et programmes en matière de sécurité et de santé au travail et d’assurer un
 milieu de travail sans danger aux gens de mer employés à bord des navires qui
@@ -3985,13 +3976,6 @@ mer et tiennent compte des orientations fournies par l’OIT à ce sujet.
 mer afin de prendre des mesures pour informer tous les gens de mer des risques
 particuliers rencontrés à bord des navires sur lesquels ils travaillent, par exemple par
 l’affichage d’avis officiels exposant les instructions à ce sujet.
-
-67
-
-0.822.81
-
-Protection des travailleurs
-
 8. L’autorité compétente exige des armateurs, lorsqu’ils évaluent les risques dans le
 cadre de la gestion de la sécurité et de la santé au travail, qu’ils se réfèrent aux
 informations statistiques appropriées émanant de leurs navires et aux statistiques
@@ -4003,13 +3987,19 @@ des accidents
 
 Principe directeur B4.3.1
 
-Dispositions concernant les accidents du travail et
-les lésions et maladies professionnelles
+Dispositions concernant les accidents du travail et les
+lésions et maladies professionnelles
 
 1. Les dispositions visées à la norme A4.3 devraient tenir compte du recueil de
 directives pratiques du BIT intitulé Prévention des accidents à bord des navires en
 mer et dans les ports, 1996, et de ses versions ultérieures, ainsi que des autres
 normes et directives connexes de l’OIT, et des autres normes, directives et recueils
+67
+
+0.822.81
+
+Protection des travailleurs
+
 pratiques internationaux concernant la protection de la sécurité et de la santé au
 travail, y compris les niveaux d’exposition qui y figurent.
 2. L’autorité compétente devrait veiller à ce que les directives nationales relatives à
@@ -4069,9 +4059,6 @@ l)
 cargaisons dangereuses et lest;
 
 m) équipement de protection individuelle des gens de mer;
-
-68
-
 n)
 
 travail dans des espaces confinés;
@@ -4083,10 +4070,6 @@ effets physiques et mentaux de la fatigue;
 p)
 
 effets de la dépendance envers les drogues et l’alcool;
-
-0.822.81
-
-Travail maritime. Conv. 2006
 
 q)
 
@@ -4105,6 +4088,13 @@ accidents du travail. Les mesures nécessaires devraient tenir dûment compte du
 principe de prévention selon lequel, entre autres choses, la lutte contre les risques à
 la source, l’adaptation des tâches à l’individu, particulièrement en ce qui concerne la
 conception des lieux de travail, et le remplacement de ce qui est dangereux par des
+
+68
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 éléments exempts de danger ou moins dangereux, doivent primer sur l’utilisation
 d’équipement de protection individuelle pour les gens de mer.
 4. Par ailleurs, l’autorité compétente devrait veiller à ce qu’il soit tenu compte des
@@ -4150,12 +4140,7 @@ c)
 évaluer les risques et réduire l’exposition au bruit dans toutes les installations prévues pour le logement, les loisirs et le service de table, ainsi que
 dans la salle des machines et les autres locaux abritant des machines.
 
-69
-
-0.822.81
 Principe directeur B4.3.3
-
-Protection des travailleurs
 
 Exposition aux vibrations
 
@@ -4173,6 +4158,11 @@ a)
 
 informer les gens de mer des dangers qu’une exposition prolongée à des
 vibrations comporte pour leur santé;
+69
+
+0.822.81
+
+Protection des travailleurs
 
 b)
 
@@ -4205,17 +4195,7 @@ des statistiques
 
 1. Tous les accidents du travail et les maladies professionnelles devraient être
 signalés pour faire l’objet d’enquêtes et pour que des statistiques détaillées soient
-établies, analysées et publiées, en tenant compte de la protection des données per25
-
-70
-
-RS 0.822.721.9
-
-0.822.81
-
-Travail maritime. Conv. 2006
-
-sonnelles des gens de mer concernés. Les rapports ne devraient pas être limités aux
+établies, analysées et publiées, en tenant compte de la protection des données personnelles des gens de mer concernés. Les rapports ne devraient pas être limités aux
 cas d’accidents et de maladies mortels ni aux accidents impliquant le navire.
 2. Les statistiques visées au par. 1 du présent principe directeur devraient porter sur
 le nombre, la nature, les causes et les conséquences des accidents, des lésions et des
@@ -4230,6 +4210,16 @@ Enquêtes
 1. L’autorité compétente devrait entreprendre une enquête sur les causes et les
 circonstances de tous les accidents du travail et de toutes les lésions et maladies
 professionnelles entraînant des pertes de vies humaines ou de graves lésions corporelles, ainsi que sur tous autres cas spécifiés par la législation nationale.
+25
+
+70
+
+RS 0.822.721.9
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 2. Il faudrait envisager d’inclure les points suivants parmi ceux qui pourraient faire
 l’objet d’une enquête:
 a)
@@ -4274,12 +4264,6 @@ autres organismes intéressés puissent y jouer un rôle actif, y compris par de
 comme l’organisation de sessions d’information et l’adoption de directives sur les
 niveaux d’exposition maxima aux facteurs ambiants potentiellement nocifs et aux
 autres risques ou les résultats d’une évaluation systématique des risques. En particulier, il faudrait créer des commissions mixtes, nationales ou locales, chargées de la
-71
-
-0.822.81
-
-Protection des travailleurs
-
 prévention et de la protection de la sécurité et de la santé au travail ou des groupes
 de travail ad hoc et des comités à bord, au sein desquels les organisations d’armateurs et de gens de mer intéressées seraient représentées.
 3. Lorsque ces activités sont menées au niveau de la compagnie, il conviendrait
@@ -4296,6 +4280,12 @@ a)
 l’élaboration de directives et de politiques nationales relatives aux systèmes
 de gestion de la sécurité et de la santé au travail et de dispositions, de règles
 et de manuels relatifs à la prévention des accidents;
+
+71
+
+0.822.81
+
+Protection des travailleurs
 
 b)
 
@@ -4323,9 +4313,8 @@ compte de tout recueil de directives pratiques concernant la sécurité et la sa
 gens de mer éventuellement publié par l’OIT.
 Principe directeur B4.3.9
 
-Formation relative à la protection en matière
-de sécurité et de santé au travail et à la prévention
-des accidents du travail
+Formation relative à la protection en matière de sécurité et de santé au travail et à la prévention des accidents
+du travail
 
 1. Les programmes relatifs à la formation visée au par. 1 a) de la norme A4.3
 devraient être périodiquement revus et mis à jour pour tenir compte de l’évolution
@@ -4335,13 +4324,6 @@ les langues et dans les méthodes de travail à bord.
 2. L’information publique relative à la protection en matière de sécurité et de santé
 au travail et à la prévention des accidents devrait être continue. Elle pourrait revêtir
 les formes suivantes:
-
-72
-
-0.822.81
-
-Travail maritime. Conv. 2006
-
 a)
 
 matériel éducatif audiovisuel, tel que films, à utiliser dans les centres de
@@ -4366,10 +4348,16 @@ gens de mer, y compris des campagnes sur les méthodes de travail sûres.
 3. L’information publique visée au par. 2 du présent principe directeur devrait tenir
 compte des nationalités, langues et cultures différentes des gens de mer à bord d’un
 navire.
+
+72
+
+Travail maritime. Conv. 2006
+
+0.822.81
+
 Principe directeur B4.3.10
 
-Education des jeunes gens de mer
-en matière de sécurité et de santé
+Education des jeunes gens de mer en matière de sécurité et de santé
 
 1. Les règlements sur la sécurité et la santé devraient se référer aux dispositions
 générales concernant les examens médicaux, avant l’entrée en fonction et en cours
@@ -4421,12 +4409,6 @@ i)
 
 l’entretien de l’équipement électrique;
 
-73
-
-0.822.81
-
-Protection des travailleurs
-
 j)
 
 le contact avec des matières potentiellement dangereuses ou avec des agents
@@ -4449,6 +4431,12 @@ officielles de prévention des accidents à l’intention des jeunes, ainsi qu�
 4. Les programmes d’éducation et de formation des jeunes gens de mer, tant à terre
 qu’à bord, devraient prévoir un enseignement sur les dangers que l’abus d’alcool, de
 drogues et d’autres substances potentiellement nocives peut avoir sur leur santé et
+73
+
+0.822.81
+
+Protection des travailleurs
+
 leur bien-être, ainsi que sur les risques et problèmes posés par le VIH/SIDA et les
 autres activités dangereuses pour la santé.
 Principe directeur B4.3.11
@@ -4464,9 +4452,6 @@ des recueils de directives pratiques publiés par l’OIT, ainsi que des normes 
 3. Les Membres devraient tenir compte de la nécessité d’une coopération internationale en vue de la promotion continue d’activités relatives à la protection en
 matière de sécurité et de santé au travail et à la prévention des accidents du travail.
 Cette coopération pourrait revêtir les formes suivantes:
-
-74
-
 a)
 
 accords bilatéraux ou multilatéraux visant à uniformiser les normes et les
@@ -4493,10 +4478,6 @@ e)
 
 collaboration pour la production et l’utilisation du matériel de formation;
 
-0.822.81
-
-Travail maritime. Conv. 2006
-
 f)
 
 mise en commun des moyens matériels ou assistance mutuelle pour la formation des gens de mer dans le domaine de la protection en matière de sécurité et de santé au travail, de la prévention des accidents et des méthodes de
@@ -4512,6 +4493,13 @@ installations et services à terre afin d’assurer leur santé et leur bien-êt
 soient aisément accessibles. Il doit aussi promouvoir la mise en place d’installations
 de bien-être, telles que celles qui sont énumérées dans le code, dans des ports déterminés en vue d’assurer aux gens de mer des navires se trouvant dans ces ports
 l’accès à des installations et services de bien-être adéquats.
+
+74
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 2. Les responsabilités du Membre concernant les installations à terre telles que les
 installations et services culturels, de bien-être, de loisirs et d’information, sont
 énoncées dans le code.
@@ -4550,12 +4538,6 @@ tenir compte, dans la mise en œuvre de ces mesures, des besoins particuliers
 des gens de mer en matière de sécurité, de santé et de loisirs, surtout à
 l’étranger et à leur arrivée dans des zones de guerre.
 
-75
-
-0.822.81
-
-Protection des travailleurs
-
 2. Les dispositions prises pour le contrôle des installations et services de bien-être
 devraient prévoir la participation des organisations représentatives des armateurs et
 des gens de mer intéressées.
@@ -4571,6 +4553,12 @@ a)
 des consultations entre autorités compétentes en vue d’offrir des installations
 et services de bien-être aux gens de mer, dans les ports et à bord des navires,
 ou de les améliorer;
+
+75
+
+0.822.81
+
+Protection des travailleurs
 
 b)
 
@@ -4612,9 +4600,6 @@ des organisations bénévoles.
 
 3. Les installations nécessaires de bien-être et de loisirs devraient être créées ou
 développées dans les ports. Elles devraient comprendre:
-
-76
-
 a)
 
 des salles de réunion et de détente, selon les besoins;
@@ -4633,10 +4618,6 @@ d)
 le cas échéant, des installations permettant de pratiquer la religion et
 d’obtenir des conseils personnels.
 
-0.822.81
-
-Travail maritime. Conv. 2006
-
 4. Ces installations peuvent être fournies en mettant à la disposition des gens de
 mer, selon leurs besoins, les installations destinées à un usage plus général.
 5. Lorsqu’un grand nombre de gens de mer de différentes nationalités ont besoin,
@@ -4650,6 +4631,13 @@ cela est nécessaire. Ils devraient offrir des services équivalant à ceux d’
 bonne classe et devraient, autant que possible, être bien situés et ne pas se trouver à
 proximité immédiate des installations portuaires. Ces hôtels ou foyers devraient être
 soumis à un contrôle approprié, les prix devraient être raisonnables et, lorsque cela
+
+76
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 est nécessaire et réalisable, des dispositions devraient être prises pour permettre de
 loger les familles des gens de mer.
 7. Ces installations devraient être ouvertes à tous les gens de mer sans distinction de
@@ -4684,13 +4672,7 @@ cas échéant, d’organisations bénévoles et d’organismes sociaux.
 locaux des organismes de bien-être étrangers devraient être associés, conformément
 à la législation nationale, aux travaux des conseils de bien-être portuaires, régionaux
 ou nationaux.
-
-77
-
-0.822.81
 Principe directeur B4.4.4
-
-Protection des travailleurs
 
 Financement des installations de bien-être
 
@@ -4717,7 +4699,13 @@ contributions volontaires d’autres sources.
 2. Lorsque des impôts, taxes et autres droits spéciaux sont prévus afin de financer
 les services de bien-être, ils ne devraient être employés qu’aux fins pour lesquelles
 ils sont levés.
+
+77
+
+0.822.81
 Principe directeur B4.4.5
+
+Protection des travailleurs
 
 Diffusion d’informations et mesures de facilitation
 
@@ -4755,12 +4743,6 @@ bénéficier de la protection consulaire appropriée.
 3. Lorsqu’un marin est incarcéré ou consigné, pour quelque raison que ce soit, sur le
 territoire d’un Membre, l’autorité compétente devrait, si le marin le demande, en
 informer immédiatement l’Etat du pavillon ainsi que l’Etat dont le marin est ressortissant. L’autorité compétente devrait rapidement informer le marin de son droit de
-78
-
-Travail maritime. Conv. 2006
-
-0.822.81
-
 présenter une telle demande. L’Etat dont le marin est ressortissant devrait informer
 rapidement la famille du marin. L’autorité compétente devrait autoriser les agents
 consulaires de ces Etats à voir immédiatement le marin et à lui rendre visite régulièrement par la suite aussi longtemps qu’il sera incarcéré.
@@ -4770,7 +4752,14 @@ navire se trouve dans ses eaux territoriales et en particulier aux abords des po
 5. Les responsables dans les ports et à bord des navires devraient faire tout leur
 possible pour permettre aux gens de mer d’aller à terre au plus tôt après l’arrivée du
 navire au port.
+
+78
+
+Travail maritime. Conv. 2006
+
 Règle 4.5
+
+0.822.81
 
 Sécurité sociale
 
@@ -4804,12 +4793,6 @@ par. 1 de la présente norme.
 assurer la protection de sécurité sociale complémentaire prévue au par. 1 de la
 présente norme à tous les gens de mer résidant habituellement sur son territoire.
 Cette responsabilité peut être mise en œuvre, par exemple, au moyen d’accords
-79
-
-0.822.81
-
-Protection des travailleurs
-
 bilatéraux ou multilatéraux en la matière ou de systèmes fondés sur des cotisations.
 La protection ainsi garantie ne doit pas être moins favorable que celle dont jouissent
 les personnes travaillant à terre qui résident sur le territoire du Membre en question.
@@ -4818,6 +4801,13 @@ norme, les Membres peuvent établir, par des accords bilatéraux ou multilatéra
 par des dispositions adoptées dans le cadre des organisations régionales d’intégration économique, d’autres règles relatives à la législation de la sécurité sociale
 applicable aux gens de mer.
 5. Les responsabilités de tout Membre concernant les gens de mer à bord des navires qui battent son pavillon comprennent celles qui sont prévues par les règles 4.1
+
+79
+
+0.822.81
+
+Protection des travailleurs
+
 et 4.2 et par les dispositions correspondantes du code ainsi que celles qui sont inhérentes à ses obligations générales en vertu du droit international.
 6. Tout Membre doit examiner les diverses modalités selon lesquelles, en l’absence
 d’une couverture suffisante dans les branches mentionnées au par. 1 de la présente
@@ -4852,12 +4842,6 @@ et les prestations en cas d’accident du travail ou de maladie professionnelle.
 pourront être fournies par voie d’assurance, d’accords bilatéraux ou multilatéraux ou
 d’autres moyens appropriés, en tenant compte des dispositions des conventions
 collectives applicables. Lorsque de telles mesures sont adoptées, les gens de mer
-80
-
-Travail maritime. Conv. 2006
-
-0.822.81
-
 auxquels elles s’appliquent devraient être informés des modalités selon lesquelles la
 protection assurée par les diverses branches de la sécurité sociale sera fournie.
 3. Lorsque les gens de mer relèvent de plus d’une législation nationale en matière
@@ -4866,6 +4850,12 @@ par accord mutuel celle des législations qui s’appliquera, en tenant compte d
 intéressés, ainsi que la préférence de ceux-ci.
 4. Les procédures à définir en vertu du par. 9 de la norme A4.5 devraient être conçues de manière à couvrir tous les différends relatifs aux réclamations des gens de
 mer intéressés, quelle que soit la manière dont la couverture est assurée.
+80
+
+Travail maritime. Conv. 2006
+
+0.822.81
+
 5. Tout Membre ayant des gens de mer nationaux ou des gens de mer non nationaux, ou les deux, employés à bord des navires battant son pavillon devrait offrir la
 protection de sécurité sociale prévue par la présente Convention, telle qu’applicable,
 et devrait réexaminer périodiquement les branches de la protection de sécurité sociale visée au par. 1 de la norme A4.5 en vue d’identifier toute autre branche utile
@@ -4883,7 +4873,9 @@ notamment en ce qui concerne le versement des cotisations aux régimes de sécur
 sociale.
 
 Titre 5
+
 Conformité et mise en application des dispositions
+
 1. Les règles qui figurent sous ce titre précisent la responsabilité de tout Membre
 quant au plein respect et à l’application des principes et droits définis dans les articles de la présente Convention ainsi que des obligations spécifiques mentionnées
 sous ses titres 1, 2, 3 et 4.
@@ -4892,19 +4884,18 @@ partie A du code par des dispositions équivalentes dans l’ensemble, ne s’ap
 pas à la partie A du code relevant du présent titre.
 3. Conformément au par. 2 de l’art. VI, tout Membre doit s’acquitter des responsabilités qui lui incombent en application des règles de la manière indiquée dans les
 normes correspondantes de la partie A du code en tenant dûment compte des principes directeurs correspondants de la partie B du code.
-
-81
-
-0.822.81
-
-Protection des travailleurs
-
 4. Les dispositions du présent titre sont mises en œuvre en tenant compte du fait que
 les gens de mer et les armateurs, comme toute autre personne, sont égaux devant la
 loi et ont droit à une protection juridique égale; ils ont accès sans faire l’objet de
 discrimination aux cours, tribunaux ou autres mécanismes de règlement des différends. Les dispositions du présent titre ne portent pas attribution de compétence
 matérielle ou territoriale.
+
+81
+
+0.822.81
 Règle 5.1
+
+Protection des travailleurs
 
 Responsabilités de l’Etat du pavillon
 
@@ -4935,23 +4926,13 @@ certifiée.
 5. Des informations sur le système mentionné au par. 2 de la présente règle, y
 compris la méthode utilisée pour évaluer son efficacité, doivent figurer dans les
 rapports soumis par le Membre au BIT en vertu de l’art. 22 de la Constitution.
-Norme A5.1.1
-
-Principes généraux
-
+Norme A5.1.1 Principes généraux
 1. Tout Membre définit des objectifs et des normes précis pour l’administration de
 ses systèmes d’inspection et de certification, ainsi que des procédures générales
 appropriées pour évaluer dans quelle mesure ces objectifs sont atteints et ces normes
 respectées.
 2. Tout Membre exige qu’un exemplaire de la présente Convention soit tenu à
 disposition à bord de tous les navires battant son pavillon.
-
-82
-
-0.822.81
-
-Travail maritime. Conv. 2006
-
 Principe directeur B5.1.1
 
 Principes généraux
@@ -4962,6 +4943,12 @@ auxquels se réfèrent les règles 5.1.1 et 5.1.2 et qui sont intéressés par l
 de travail et de vie des gens de mer à bord des navires.
 2. En vue d’assurer plus efficacement la coopération entre les inspecteurs et les
 armateurs, les gens de mer et leurs organisations respectives, et afin de maintenir ou
+82
+
+Travail maritime. Conv. 2006
+
+0.822.81
+
 d’améliorer les conditions de travail et de vie des gens de mer, l’autorité compétente
 devrait consulter à intervalles réguliers les représentants desdites organisations quant
 aux meilleurs moyens d’atteindre ces objectifs. Les modalités de ces consultations
@@ -4978,10 +4965,7 @@ dit expressément qu’elles seront réalisées par l’autorité compétente ou
 reconnu.
 2. Les rapports mentionnés au par. 5 de la règle 5.1.1 doivent contenir des informations relatives à tout organisme reconnu, à la portée des pouvoirs qui lui sont conférés et aux dispositions prises par le Membre pour assurer que les activités autorisées
 sont menées à bien de façon complète et efficace.
-Norme A5.1.2
-
-Habilitation des organismes reconnus
-
+Norme A5.1.2 Habilitation des organismes reconnus
 1. Aux fins de l’habilitation visée au par. 1 de la règle 5.1.2, l’autorité compétente
 doit examiner la compétence et l’indépendance de l’organisme intéressé et établir
 que celui-ci a démontré que, dans la mesure nécessaire à l’exercice des activités
@@ -5007,17 +4991,19 @@ d)
 
 sa taille, sa structure, son expérience et ses moyens correspondent au type et
 à la portée de l’habilitation.
-83
-
-0.822.81
-
-Protection des travailleurs
 
 2. Toute habilitation accordée en matière d’inspection doit au moins autoriser
 l’organisme reconnu à exiger la correction des défauts qu’il aura constatés quant aux
 conditions de travail et de vie des gens de mer et à effectuer des inspections dans ce
 domaine si l’Etat du port le lui demande.
 3. Tout Membre doit établir:
+
+83
+
+0.822.81
+
+Protection des travailleurs
+
 a)
 
 un système propre à assurer l’adéquation des tâches réalisées par les organismes reconnus, y compris des informations sur l’ensemble des dispositions
@@ -5062,9 +5048,6 @@ est indépendant et capable de rendre compte de son action.
 3. L’autorité compétente devrait conclure un accord écrit avec tout organisme
 qu’elle reconnaît en vue d’une habilitation. Cet accord devrait notamment porter sur
 les aspects suivants:
-
-84
-
 a)
 
 champ d’application;
@@ -5094,11 +5077,7 @@ g)
 notification de l’habilitation par l’autorité compétente à l’organisme
 reconnu;
 
-Travail maritime. Conv. 2006
-
 h)
-
-0.822.81
 
 contrôle par l’autorité compétente des activités déléguées à l’organisme
 reconnu.
@@ -5106,6 +5085,13 @@ reconnu.
 4. Tout Membre devrait exiger des organismes reconnus qu’ils élaborent un système
 pour la qualification du personnel employé comme inspecteurs de sorte à assurer la
 mise à jour régulière de leurs connaissances et compétences.
+
+84
+
+Travail maritime. Conv. 2006
+
+0.822.81
+
 5. Tout Membre devrait exiger des organismes reconnus qu’ils tiennent des registres
 de leurs services de sorte à pouvoir établir qu’ils ont agi conformément aux normes
 applicables pour les aspects couverts par ces services.
@@ -5115,8 +5101,8 @@ des organismes agissant au nom de l’administration adoptées dans le cadre de
 l’OMI.
 Règle 5.1.3
 
-Certificat de travail maritime et déclaration de conformité
-du travail maritime
+Certificat de travail maritime et déclaration de conformité du travail
+maritime
 
 1. La présente règle s’applique aux navires:
 a)
@@ -5145,13 +5131,6 @@ concerne les conditions de travail et de vie des gens de mer et énonçant les m
 adoptées par l’armateur pour assurer le respect de ces prescriptions sur le navire ou
 les navires concernés.
 5. Le certificat de travail maritime et la déclaration de conformité du travail maritime doivent être conformes au modèle prescrit par le code.
-
-85
-
-0.822.81
-
-Protection des travailleurs
-
 6. Lorsque l’autorité compétente du Membre ou un organisme reconnu dûment
 habilité à cet effet a vérifié par une inspection qu’un navire battant le pavillon du
 Membre respecte ou continue de respecter les normes de la présente Convention,
@@ -5159,13 +5138,17 @@ elle doit délivrer ou renouveler le certificat de travail maritime correspondan
 consigner dans un fichier accessible au public.
 7. Des prescriptions détaillées concernant le certificat de travail maritime et la
 déclaration de conformité du travail maritime, y compris une liste des points devant
+
+85
+
+0.822.81
+
+Protection des travailleurs
+
 faire l’objet d’une inspection et être approuvés, sont énoncées dans la partie A du
 code.
-Norme A5.1.3
-
-Certificat de travail maritime et déclaration de conformité
+Norme A5.1.3 Certificat de travail maritime et déclaration de conformité
 du travail maritime
-
 1. Le certificat de travail maritime est délivré au navire, pour une durée n’excédant
 pas cinq ans, par l’autorité compétente ou par un organisme reconnu dûment habilité
 à cet effet. La liste des points qui doivent être inspectés et jugés conformes à la
@@ -5194,9 +5177,6 @@ trois mois avant la date d’échéance du certificat en cours, le nouveau certi
 travail maritime est valide pour une durée n’excédant pas cinq ans à partir de la date
 à laquelle l’inspection en question a eu lieu.
 5. Le certificat de travail maritime peut être délivré à titre provisoire:
-
-86
-
 a)
 
 aux nouveaux navires, à la livraison;
@@ -5210,14 +5190,17 @@ c)
 lorsqu’un armateur prend à son compte l’exploitation d’un navire qui est
 nouveau pour cet armateur.
 
-Travail maritime. Conv. 2006
-
-0.822.81
-
 6. Un certificat de travail maritime ne peut être délivré à titre provisoire que pour
 une durée n’excédant pas six mois par l’autorité compétente ou un organisme reconnu dûment habilité à cet effet.
 7. Un certificat de travail maritime provisoire n’est délivré qu’une fois qu’il a été
 établi que:
+
+86
+
+Travail maritime. Conv. 2006
+
+0.822.81
+
 a)
 
 le navire a été inspecté, dans la mesure où cela est raisonnablement possible,
@@ -5268,17 +5251,17 @@ assurer une conformité continue avec les prescriptions nationales entre deux
 inspections ainsi que les mesures proposées pour assurer une amélioration
 continue.
 
+L’autorité compétente ou l’organisme reconnu dûment habilité à cet effet certifie la
+partie II et délivre la déclaration de conformité du travail maritime.
+11. Le résultat de toutes les inspections ou autres vérifications effectuées ultérieurement sur le navire et tous défauts importants relevés au cours de ces vérifications
+sont consignés, de même que la date du constat qu’il a été remédié aux défauts. Ces
+informations, accompagnées d’une traduction en anglais lorsqu’elles ne sont pas
 87
 
 0.822.81
 
 Protection des travailleurs
 
-L’autorité compétente ou l’organisme reconnu dûment habilité à cet effet certifie la
-partie II et délivre la déclaration de conformité du travail maritime.
-11. Le résultat de toutes les inspections ou autres vérifications effectuées ultérieurement sur le navire et tous défauts importants relevés au cours de ces vérifications
-sont consignés, de même que la date du constat qu’il a été remédié aux défauts. Ces
-informations, accompagnées d’une traduction en anglais lorsqu’elles ne sont pas
 consignées dans cette langue, sont soit transcrites sur la déclaration de conformité du
 travail maritime, soit annexées à ce document, soit tenues à la disposition des gens
 de mer, des inspecteurs de l’Etat du pavillon, des fonctionnaires autorisés de l’Etat
@@ -5327,22 +5310,20 @@ et qu’aucune mesure corrective prescrite n’a été prise.
 17. Lorsqu’un retrait de certificat de travail maritime est envisagé conformément au
 par. 16 de la présente norme, l’autorité compétente ou l’organisme reconnu tient
 compte de la gravité ou de la fréquence des manquements.
-
-88
-
-0.822.81
-
-Travail maritime. Conv. 2006
-
 Principe directeur B5.1.3
 
-Certificat de travail maritime et déclaration
-de conformité du travail maritime
+Certificat de travail maritime et déclaration de conformité du travail maritime
 
 1. L’énoncé des prescriptions nationales figurant dans la partie I de la déclaration de
 conformité du travail maritime devrait inclure ou être accompagné de références aux
 dispositions législatives régissant les conditions de travail et de vie des gens de mer
 pour chacune des prescriptions énumérées à l’annexe A5-I. Lorsque la législation
+88
+
+Travail maritime. Conv. 2006
+
+0.822.81
+
 nationale reprend précisément les prescriptions énoncées dans la présente Convention, il suffira d’y faire référence. Lorsqu’une disposition de la présente Convention
 est mise en œuvre par des dispositions équivalentes dans l’ensemble, conformément
 au par. 3 de l’art. VI, elle devrait être identifiée et une explication concise devrait
@@ -5378,24 +5359,22 @@ délais, communiquer à l’autorité compétente de l’autre Membre copie du c
 de travail maritime et de la déclaration de conformité du travail maritime conservés
 à bord du navire avant le changement de pavillon et, le cas échéant, copie des rapports d’inspection pertinents si l’autorité compétente en fait la demande dans les
 trois mois suivant la date du changement du pavillon.
-89
-
-0.822.81
 Règle 5.1.4
-
-Protection des travailleurs
 
 Inspection et mise en application
 
 1. Tout Membre vérifie, par un système efficace et coordonné d’inspections périodiques, de surveillance et d’autres mesures de contrôle, que les navires qui battent
 son pavillon respectent les prescriptions de la présente Convention telles qu’elles
 sont mises en œuvre par la législation nationale.
+89
+
+0.822.81
+
+Protection des travailleurs
+
 2. La partie A du code contient des prescriptions détaillées au sujet du système
 d’inspection et de mise en application mentionné au par. 1 de la présente règle.
-Norme A5.1.4
-
-Inspection et mise en application
-
+Norme A5.1.4 Inspection et mise en application
 1. Tout Membre dispose d’un système d’inspection des conditions faites aux gens
 de mer à bord des navires battant son pavillon, notamment pour vérifier que les
 mesures relatives aux conditions de travail et de vie énoncées dans la déclaration de
@@ -5435,16 +5414,16 @@ b)
 à procéder à tous examens, contrôles ou enquêtes qu’ils jugent nécessaires
 pour s’assurer que les normes sont strictement respectées;
 
-Travail maritime. Conv. 2006
-
 c)
-
-0.822.81
 
 à exiger qu’il soit remédié à tout manquement et à interdire à un navire de
 quitter le port jusqu’à ce que les mesures nécessaires aient été prises lorsqu’ils ont des raisons de croire que les manquements constituent une infraction grave aux prescriptions de la présente Convention, y compris les droits
 des gens de mer, ou représentent un grave danger pour la sécurité, la santé
 ou la sûreté des gens de mer.
+
+Travail maritime. Conv. 2006
+
+0.822.81
 
 8. Toute mesure prise en vertu du par. 7 c) de la présente norme doit pouvoir faire
 l’objet d’un recours devant l’autorité judiciaire ou administrative.
@@ -5485,6 +5464,11 @@ ne dépassant pas six mois à partir de la fin de l’année.
 14. Dans le cas d’une enquête faisant suite à un incident majeur, le rapport est
 soumis à l’autorité compétente dès que possible et au plus tard un mois après la
 conclusion de l’enquête.
+15. Lorsqu’il est procédé à une inspection ou lorsque des mesures sont prises conformément aux dispositions de la présente norme, tous les efforts raisonnables sont
+faits pour éviter que le navire ne soit indûment retenu ou retardé.
+16. Des indemnités sont versées conformément à la législation nationale pour tout
+préjudice ou perte résultant de l’exercice illicite des pouvoirs des inspecteurs. La
+charge de la preuve incombe dans chaque cas au plaignant.
 
 91
 
@@ -5492,11 +5476,6 @@ conclusion de l’enquête.
 
 Protection des travailleurs
 
-15. Lorsqu’il est procédé à une inspection ou lorsque des mesures sont prises conformément aux dispositions de la présente norme, tous les efforts raisonnables sont
-faits pour éviter que le navire ne soit indûment retenu ou retardé.
-16. Des indemnités sont versées conformément à la législation nationale pour tout
-préjudice ou perte résultant de l’exercice illicite des pouvoirs des inspecteurs. La
-charge de la preuve incombe dans chaque cas au plaignant.
 17. Des sanctions appropriées et d’autres mesures correctives sont prévues et effectivement appliquées par tout Membre en cas d’infraction aux prescriptions de la
 présente Convention, y compris les droits des gens de mer, et d’entrave à l’exercice
 des fonctions des inspecteurs.
@@ -5530,9 +5509,6 @@ d’être saisie de façon confidentielle de toute information relative à des i
 gens de mer, soumise par les gens de mer directement ou par l’intermédiaire de leurs
 représentants et faire en sorte que les inspecteurs puissent enquêter sans délai à ce
 sujet, y compris:
-
-92
-
 a)
 
 en habilitant le capitaine, les gens de mer ou les représentants de ces derniers
@@ -5546,13 +5522,12 @@ plus efficaces de donner effet aux prescriptions de la présente Convention et
 d’œuvrer à une amélioration continue des conditions faites aux gens de mer
 à bord des navires.
 
-Travail maritime. Conv. 2006
-
-0.822.81
-
 4. Les inspecteurs devraient être pleinement formés et suffisamment nombreux pour
 pouvoir s’acquitter efficacement de leurs tâches compte dûment tenu des éléments
 suivants:
+
+92
+
 a)
 
 l’importance des tâches leur incombant, en particulier le nombre, la nature et
@@ -5562,7 +5537,11 @@ b)
 
 les ressources mises à la disposition des inspecteurs;
 
+Travail maritime. Conv. 2006
+
 c)
+
+0.822.81
 
 les conditions pratiques dans lesquelles l’inspection doit être effectuée pour
 être efficace.
@@ -5609,11 +5588,6 @@ marchandises, d’eau potable, de vivres, de matériaux et de substances utilis�
 f)
 
 à la suite d’une inspection, à porter immédiatement à l’attention de l’armateur, de l’exploitant du navire ou du capitaine les manquements pouvant porter préjudice à la santé et à la sécurité des personnes à bord;
-93
-
-0.822.81
-
-Protection des travailleurs
 
 g)
 
@@ -5625,6 +5599,12 @@ h)
 
 à aviser l’autorité compétente de tout accident du travail ou maladie professionnelle affectant des gens de mer dans les cas et selon la manière prescrits
 par la législation.
+
+93
+
+0.822.81
+
+Protection des travailleurs
 
 9. Lorsqu’un échantillon est prélevé ou emporté conformément au par. 8 e) du
 présent principe directeur, l’armateur ou son représentant et, selon le cas, un marin
@@ -5673,20 +5653,10 @@ ayant porté plainte.
 3. Les dispositions de la présente règle et des sections correspondantes du code sont
 sans préjudice du droit du marin de chercher réparation par tout moyen légal lui
 paraissant approprié.
-Norme A5.1.5
-
-Procédures de plainte à bord
-
+Norme A5.1.5 Procédures de plainte à bord
 1. Sans préjudice d’une portée plus large que la législation ou les conventions
 collectives nationales pourront préciser, les gens de mer pourront avoir recours aux
 procédures à bord pour porter plainte sur toute question constituant selon eux une
-
-94
-
-0.822.81
-
-Travail maritime. Conv. 2006
-
 infraction aux prescriptions de la présente Convention, y compris les droits des gens
 de mer.
 2. Tout Membre veille à ce que la législation prévoie l’établissement de procédures
@@ -5695,6 +5665,13 @@ Ces procédures doivent viser à ce que le litige à l’origine de la plainte s
 niveau le plus bas possible. Cependant, dans tous les cas, les gens de mer ont le droit
 de porter plainte directement auprès du capitaine et, s’ils le jugent nécessaire, auprès
 d’autorités extérieures appropriées.
+
+94
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 3. Les gens de mer ont le droit d’être accompagnés ou représentés pendant la procédure de plainte à bord et des mesures seront prévues pour prévenir la victimisation
 de gens de mer ayant porté plainte. Le terme victimisation désigne tout acte malveillant, quel qu’en soit l’auteur, à l’encontre d’un marin ayant présenté une plainte qui
 n’est pas manifestement abusive ni calomnieuse.
@@ -5737,12 +5714,6 @@ a)
 les plaintes devraient être soumises au chef de service du marin qui porte
 plainte ou à son responsable hiérarchique;
 
-95
-
-0.822.81
-
-Protection des travailleurs
-
 b)
 
 le chef de service ou le responsable hiérarchique du marin devrait s’efforcer
@@ -5759,6 +5730,12 @@ d)
 
 les gens de mer devraient en tout temps avoir le droit d’être accompagnés et
 représentés par un autre marin de leur choix à bord du navire concerné;
+
+95
+
+0.822.81
+
+Protection des travailleurs
 
 e)
 
@@ -5785,10 +5762,7 @@ ayant entraîné blessure ou perte de vie humaine qui implique un navire battant
 pavillon. Le rapport final de cette enquête est en principe rendu public.
 2. Les Membres doivent coopérer en vue de faciliter les enquêtes sur les accidents
 maritimes graves visés au par. 1 de la présente règle.
-Norme A5.1.6
-
-Accidents maritimes
-
+Norme A5.1.6 Accidents maritimes
 (Pas de dispositions)
 Principe directeur B5.1.6
 
@@ -5810,13 +5784,6 @@ Inspections dans le port
 1. Chaque navire étranger faisant escale, dans le cours normal de son activité ou
 pour une raison inhérente à son exploitation, dans le port d’un Membre est susceptible d’être inspecté, conformément aux dispositions du par. 4 de l’art. V, pour
 vérifier la conformité aux prescriptions de la présente Convention relatives aux
-
-96
-
-Travail maritime. Conv. 2006
-
-0.822.81
-
 conditions de travail et de vie des gens de mer à bord du navire, y compris les droits
 des gens de mer.
 2. Tout Membre accepte le certificat de travail maritime et la déclaration de conformité du travail maritime exigés par la règle 5.1.3 comme attestant, sauf preuve
@@ -5824,7 +5791,13 @@ contraire, la conformité aux prescriptions de la présente Convention, y compri
 droits des gens de mer. En conséquence, sauf dans les cas précisés dans le code,
 l’inspection dans ses ports est limitée à un contrôle du certificat et de la déclaration.
 3. Les inspections dans les ports sont effectuées par des fonctionnaires autorisés,
-conformément aux dispositions du code et des autres accords internationaux applicables régissant les inspections menées sur le territoire du Membre au titre du contrôle des navires par l’Etat du port. Ces inspections se limitent à vérifier que les
+conformément aux dispositions du code et des autres accords internationaux appli96
+
+Travail maritime. Conv. 2006
+
+0.822.81
+
+cables régissant les inspections menées sur le territoire du Membre au titre du contrôle des navires par l’Etat du port. Ces inspections se limitent à vérifier que les
 aspects examinés sont conformes aux prescriptions applicables des articles et des
 règles de la présente Convention ainsi que de la seule partie A du code.
 4. Les inspections effectuées en application de la présente règle se fondent sur un
@@ -5834,10 +5807,7 @@ navires relâchant dans le port du Membre intéressé sont conformes aux prescri
 de la présente Convention, y compris les droits des gens de mer.
 5. Des informations relatives au système visé au par. 4 de la présente règle, y compris la méthode utilisée pour évaluer son efficacité, figurent dans les rapports soumis
 par les Membres en application de l’art. 22 de la Constitution.
-Norme A5.2.1
-
-Inspections dans le port
-
+Norme A5.2.1 Inspections dans le port
 1. Lorsqu’un fonctionnaire autorisé, s’étant présenté à bord pour effectuer une
 inspection et ayant demandé, le cas échéant, le certificat de travail maritime et la
 déclaration de conformité du travail maritime, constate que:
@@ -5869,12 +5839,6 @@ travail et de vie à bord du navire. Une telle inspection sera en tout état de 
 effectuée lorsque les conditions de travail et de vie dont il est jugé ou allégué
 qu’elles ne sont pas conformes pourraient constituer un réel danger pour la sécurité,
 la santé ou la sûreté des gens de mer, ou lorsque le fonctionnaire autorisé a des
-97
-
-0.822.81
-
-Protection des travailleurs
-
 raisons de croire que tout manquement constitue une infraction grave aux prescriptions de la présente Convention, y compris les droits des gens de mer.
 2. Lorsqu’une inspection plus approfondie est effectuée sur un navire étranger dans
 le port d’un Membre par des fonctionnaires autorisés dans les circonstances indiquées au par. 1 a), b) ou c) de la présente norme, elle porte, en principe, sur les
@@ -5882,6 +5846,12 @@ points énumérés à l’annexe A5-III.
 3. Lorsqu’une plainte est déposée en vertu du par. 1 d) de la présente norme,
 l’inspection doit se limiter en général à l’objet de la plainte, à moins que la plainte
 ou son instruction ne fournisse de solides raisons de procéder à une inspection
+97
+
+0.822.81
+
+Protection des travailleurs
+
 approfondie, conformément au par. 1 b) de la présente norme. Aux fins du par. 1 d)
 de la présente norme, il faut entendre par «plainte» toute information soumise par un
 marin, un organisme professionnel, une association, un syndicat ou, de manière
@@ -5926,12 +5896,6 @@ de la présente Convention, y compris les droits des gens de mer,
 le fonctionnaire autorisé prend des mesures pour assurer que le navire ne prendra pas
 la mer tant que les non-conformités visées aux let. a) ou b) du présent paragraphe
 n’auront pas été rectifiées, ou encore tant qu’il n’aura pas accepté un plan visant à
-98
-
-0.822.81
-
-Travail maritime. Conv. 2006
-
 les rectifier et ne sera pas convaincu que le plan sera mis en œuvre rapidement. Si le
 navire est interdit d’appareiller, le fonctionnaire autorisé en informe sans délai l’Etat
 du pavillon et invite un de ses représentants à être présent, si possible, et demande
@@ -5940,6 +5904,12 @@ informe également, sans délai, les organisations d’armateurs et de gens de m
 appropriées de l’Etat du port où a eu lieu l’inspection.
 7. Tout Membre veille à ce que ses fonctionnaires autorisés reçoivent des orientations, du type indiqué dans la partie B du code, concernant la nature des circonstances qui justifient l’immobilisation d’un navire en vertu du par. 6 de la présente
 norme.
+98
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 8. Dans l’exercice des responsabilités qui lui incombent en vertu de la présente
 norme, tout Membre évite, dans toute la mesure possible, d’immobiliser ou de
 retarder indûment un navire. S’il est établi qu’un navire a été indûment immobilisé
@@ -5971,26 +5941,24 @@ constitutif d’une infraction grave.
 3. Les Membres devraient, autant que possible, coopérer les uns avec les autres pour
 l’adoption de directives relatives aux politiques d’inspection, reconnues au niveau
 international, notamment en ce qui concerne les circonstances justifiant l’immobilisation d’un navire.
-
-99
-
-0.822.81
 Règle 5.2.2
-
-Protection des travailleurs
 
 Procédures de traitement à terre des plaintes des gens de mer
 
 1. Tout Membre veille à ce que les gens de mer se trouvant à bord de navires faisant
 escale dans un port situé sur son territoire qui font état d’une infraction à des prescriptions de la Convention, y compris les droits des gens de mer, aient le droit de
 déposer une plainte pour y remédier de façon rapide et concrète.
-Norme A5.2.2
-
-Procédures de traitement à terre des plaintes des gens de mer
-
+Norme A5.2.2 Procédures de traitement à terre des plaintes des gens de mer
 1. Une plainte d’un marin alléguant une infraction aux prescriptions de la présente
 Convention, y compris les droits des gens de mer, peut être déposée auprès d’un
 fonctionnaire autorisé au port où le navire fait escale. Dans ce cas, ledit fonctionnaire doit entreprendre une enquête initiale.
+
+99
+
+0.822.81
+
+Protection des travailleurs
+
 2. Dans les cas appropriés, eu égard à la nature de la plainte, l’enquête initiale doit
 vérifier si les procédures de plaintes à bord prévues à la règle 5.1.5 ont été envisagées. Le fonctionnaire autorisé peut également mener une inspection plus détaillée
 conformément à la norme A5.2.1.
@@ -6018,12 +5986,6 @@ de mer
 1. Lorsqu’une plainte visée à la norme A5.2.2 est traitée par un fonctionnaire autorisé, celui-ci devrait déterminer dans un premier temps s’il s’agit d’une plainte de
 nature générale qui concerne tous les gens de mer à bord du navire ou une catégorie
 d’entre eux, ou d’une plainte relative au cas particulier du marin concerné.
-100
-
-Travail maritime. Conv. 2006
-
-0.822.81
-
 2. Si la plainte est de nature générale, le recours à une inspection plus détaillée,
 conformément à la norme A5.2.1, devrait être envisagé.
 3. Si la plainte concerne un cas particulier, il convient de prendre connaissance de
@@ -6033,6 +5995,13 @@ disponibles à bord du navire. De bonnes raisons doivent exister pour justifier
 l’examen d’une plainte avant que toute procédure de plainte à bord du navire ait été
 envisagée. Celles-ci incluent l’inadéquation ou la lenteur des procédures internes ou
 encore la crainte du plaignant de subir des représailles pour avoir déposé une plainte.
+
+100
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
 4. Dans toute enquête relative à une plainte, le fonctionnaire autorisé devrait donner
 au capitaine, à l’armateur et à toute personne impliquée dans la plainte la possibilité
 de faire connaître leurs vues.
@@ -6071,12 +6040,6 @@ Responsabilités du fournisseur de main-d’œuvre
 applicables à l’administration et aux activités des services de recrutement et de
 placement des gens de mer établis sur son territoire au moyen d’un système
 d’inspection et de surveillance et par des procédures légales en cas d’infraction aux
-101
-
-0.822.81
-
-Protection des travailleurs
-
 dispositions en matière de licence et autres prescriptions prévues dans la norme
 A1.4.
 Principe directeur B5.3
@@ -6088,13 +6051,13 @@ territoire du Membre et fournissant les services d’un marin à un armateur, o�
 se trouvent, devraient être tenus de s’engager à veiller au respect par l’armateur des
 termes des contrats d’engagement maritime conclus avec les gens de mer.
 
-102
-
-Travail maritime. Conv. 2006
+101
 
 0.822.81
-Annexe A5-I
 
+Protection des travailleurs
+
+Annexe A5-I
 Conditions de travail et de vie des gens de mer devant être inspectées et approuvées
 par l Etat du pavillon avant la certification d’un navire conformément à la norme
 A5.1.3, par. 1:
@@ -6114,11 +6077,11 @@ Soins médicaux à bord
 Procédures de plainte à bord
 Paiement des salaires
 
-103
+102
 
 0.822.81
 
-Protection des travailleurs
+Travail maritime. Conv. 2006
 
 Annexe A5-II
 Certificat de travail maritime
@@ -6149,8 +6112,6 @@ Il est certifié:
 
 27
 
-104
-
 Que ce navire a été inspecté et que sa conformité aux prescriptions de la
 Convention et aux dispositions de la déclaration de conformité du travail
 maritime ci-jointe a été vérifiée.
@@ -6165,11 +6126,12 @@ charger des tâches et obligations incombant aux armateurs aux termes de la pré
 convention, indépendamment du fait que d’autres entités ou personnes s’acquittent en son
 nom de certaines de ces tâches ou responsabilités. (Art. II.1 j) de la convention).
 
+103
+
 0.822.81
-
-Travail maritime. Conv. 2006
-
 2.
+
+Protection des travailleurs
 
 Que les conditions de travail et de vie des gens de mer telles que spécifiées à
 l’annexe A5-I de la Convention ont été jugées correspondre aux prescriptions nationales adoptées par le pays susmentionné pour mettre en œuvre la
@@ -6209,11 +6171,11 @@ Il est certifié que le navire a fait l’objet d’une inspection supplémentai
 Convention (nouvelle immatriculation ou modification substantielle du logement) ou
 pour d’autres raisons.
 
-105
+104
+
+Travail maritime. Conv. 2006
 
 0.822.81
-
-Protection des travailleurs
 
 Inspection supplémentaire:
 
@@ -6249,11 +6211,11 @@ Lieu: ......................................................................
 Date: ......................................................................
 (Sceau ou cachet, selon le cas, de l’autorité)
 
-106
+105
 
 0.822.81
 
-Travail maritime. Conv. 2006
+Protection des travailleurs
 
 Convention du travail maritime, 2006
 Déclaration de conformité du travail maritime – Partie I
@@ -6297,7 +6259,7 @@ e)
 les prescriptions relatives à une catégorie spécifique de navires prévues par
 la législation nationale sont également mentionnées sous la rubrique correspondante.
 
-1. Age minimum (règle 1.1) .......................................................................................
+1. Age minimum (règle 1.1) ........................................................................................
 2. Certificat médical (règle 1.2) ..................................................................................
 3. Qualifications des gens de mer (règle 1.3) .............................................................
 4. Contrats d’engagement maritime (règle 2.1) ..........................................................
@@ -6305,24 +6267,24 @@ la législation nationale sont également mentionnées sous la rubrique correspo
 ou agréé ou réglementé (règle 1.4) .........................................................................
 6. Durée du travail ou du repos (règle 2.3) .................................................................
 7. Effectifs du navire (règle 2.7) .................................................................................
-8. Logement (règle 3.1) ..............................................................................................
-9. Installations de loisirs à bord (règle 3.1) ................................................................
-107
+8. Logement (règle 3.1) ...............................................................................................
+9. Installations de loisirs à bord (règle 3.1) .................................................................
+106
 
 0.822.81
 
-Protection des travailleurs
+Travail maritime. Conv. 2006
 
 10. Alimentation et service de table (règle 3.2) ............................................................
 11. Santé et sécurité et prévention des accidents (règle 4.3) ........................................
 12. Soins médicaux à bord (règle 4.1) ..........................................................................
 13. Procédures de plainte à bord (règle 5.1.5) ..............................................................
-14. Paiement des salaires (règle 2.2) .............................................................................
+14. Paiement des salaires (règle 2.2) ............................................................................
 Nom: .......................................................................
 Titre: .......................................................................
 Signature: ................................................................
 Lieu: ........................................................................
-Date: ........................................................................
+Date: .......................................................................
 (Sceau ou cachet, selon le cas, de l’autorité)
 Dispositions équivalentes dans l’ensemble
 (Note: biffer le paragraphe sans objet)
@@ -6336,14 +6298,14 @@ Nom: .......................................................................
 Titre: .......................................................................
 Signature: ................................................................
 Lieu: ........................................................................
-Date: ........................................................................
+Date: .......................................................................
 (Sceau ou cachet, selon le cas, de l’autorité)
 
-108
+107
 
 0.822.81
 
-Travail maritime. Conv. 2006
+Protection des travailleurs
 
 Dérogations conformément au titre 3
 (Note: biffer le paragraphe sans objet)
@@ -6356,14 +6318,14 @@ Nom: .......................................................................
 Titre: .......................................................................
 Signature: ................................................................
 Lieu: ........................................................................
-Date: .......................................................................
+Date: ........................................................................
 (Sceau ou cachet, selon le cas, de l’autorité)
 
-109
+108
+
+Travail maritime. Conv. 2006
 
 0.822.81
-
-Protection des travailleurs
 
 Déclaration de conformité du travail maritime – Partie II
 Mesures adoptées pour assurer la conformité continue entre deux inspections
@@ -6402,11 +6364,11 @@ ou agréé ou réglementé (règle 1.4) ........................................
 14. Paiement des salaires (règle 2.2) .................................................................. 
 ...........................................................................................................................
 
-110
+109
 
 0.822.81
 
-Travail maritime. Conv. 2006
+Protection des travailleurs
 
 Je soussigné certifie que les mesures ci-dessus ont été établies afin d’assurer entre
 les inspections la conformité continue aux prescriptions citées dans la partie I.
@@ -6419,7 +6381,7 @@ Nom de la personne habilitée à signer: ...................
 Titre: .......................................................................
 Signature de la personne habilitée à signer: ...........
 .................................................................................
-Date: .......................................................................
+Date: ........................................................................
 (Sceau ou cachet de l’armateur)
 Les mesures susvisées ont été vérifiées par (indiquer le nom de l’autorité compétente ou de l’organisme dûment reconnu) et, après inspection du navire, ont été
 jugées conformes aux objectifs visés à l’al. b) du par. 10 de la norme A5.1.3 en ce
@@ -6432,10 +6394,12 @@ Adresse: ..................................................................
 .................................................................................
 Signature: ................................................................
 Lieu: ........................................................................
-Date: .......................................................................
+Date: ........................................................................
 (Sceau ou cachet, selon le cas, de l’autorité)
 
 28
+
+110
 
 Armateur désigne le propriétaire du navire ou une autre entité ou personne, telle que le
 gérant, l’agent ou l’affréteur coque nue, à laquelle le propriétaire a confié la responsabilité
@@ -6444,11 +6408,9 @@ charger des tâches et obligations incombant aux armateurs aux termes de la pré
 convention, indépendamment du fait que d’autres entités ou personnes s’acquittent en son
 nom de certaines de ces tâches ou responsabilités. (Art. II.1 j) de la convention)
 
-111
-
 0.822.81
 
-Protection des travailleurs
+Travail maritime. Conv. 2006
 
 Certificat de travail maritime provisoire
 Etabli en vertu des dispositions de l’art. V et du titre 5 de la Convention
@@ -6470,6 +6432,11 @@ Type de navire: ................................................................
 Nom et adresse de l’armateur30: ...................................................................................
 .......................................................................................................................................
 Il est certifié, aux fins du par. 7 de la norme A5.1.3 de la Convention, que:
+
+29
+
+30
+
 a)
 
 ce navire a été inspecté, dans la mesure de ce qui est raisonnable et possible,
@@ -6487,12 +6454,6 @@ c)
 le capitaine est averti des prescriptions de la Convention et des obligations
 relatives à sa mise en œuvre;
 
-29
-
-30
-
-112
-
 Pour les navires couverts par les dispositions transitoires concernant le jaugeage adoptées
 par l’OMI, la jauge brute est celle qui est indiquée dans la rubrique OBSERVATIONS du
 Certificat international de jaugeage des navires (1969). (Art. II.1 c) de la convention)
@@ -6503,11 +6464,12 @@ charger des tâches et obligations incombant aux armateurs aux termes de la pré
 convention, indépendamment du fait que d’autres entités ou personnes s’acquittent en son
 nom de certaines de ces tâches ou responsabilités. (Art. II.1 j) de la convention)
 
-Travail maritime. Conv. 2006
-
-d)
+111
 
 0.822.81
+d)
+
+Protection des travailleurs
 
 les informations requises ont été présentées à l’autorité compétente ou à
 l’organisme reconnu en vue de l’établissement d’une déclaration de conformité du travail maritime.
@@ -6519,13 +6481,13 @@ Etabli à ……………......………............. le .......................
 Signature du fonctionnaire dûment autorisé ayant établi le présent certificat provisoire ...............................................................................................................................
 (Sceau ou cachet, selon le cas, de l’autorité qui délivre le certificat)
 
-113
+112
+
+Travail maritime. Conv. 2006
 
 0.822.81
-
-Protection des travailleurs
-
 Annexe A5-III
+
 Eléments généraux sujets à un contrôle détaillé par un fonctionnaire autorisé de l
 Etat du port effectuant une inspection au titre de la norme A5.2.1:
 Age minimum
@@ -6544,11 +6506,11 @@ Soins médicaux à bord
 Procédures de plainte à bord
 Paiement des salaires
 
-114
+113
 
 0.822.81
 
-Travail maritime. Conv. 2006
+Protection des travailleurs
 
 Annexe B5-I Exemple de déclaration nationale
 Voir principe directeur B5.1.3, par. 5
@@ -6608,11 +6570,11 @@ Le terme «nuit» s’entend de la période comprise entre 21 heures et 6 heures
 moins que le ministère des Transports maritimes (le «ministère») n’en dispose
 autrement.
 
-115
+114
+
+Travail maritime. Conv. 2006
 
 0.822.81
-
-Protection des travailleurs
 
 L’annexe A donne des exemples de travaux dangereux interdits aux personnes de
 moins de 18 ans. Dans le cas des navires de charge, aucune personne de moins
@@ -6629,11 +6591,11 @@ Les examens médicaux répondent aux prescriptions des directives OIT/OMS mentio
 .......................................................................................................................................
 .......................................................................................................................................
 
-116
-
-Travail maritime. Conv. 2006
+115
 
 0.822.81
+
+Protection des travailleurs
 
 Déclaration de conformité du travail maritime – Partie II
 Mesures adoptées pour assurer la conformité permanente entre deux inspections
@@ -6665,18 +6627,19 @@ nom, son numéro de téléphone et la date de la consultation.
 .......................................................................................................................................
 .......................................................................................................................................
 
-117
+116
 
 0.822.81
 
-Protection des travailleurs
+Travail maritime. Conv. 2006
 
-Champ d’application le 4 avril 201631
+Champ d’application le 3 août 201631
 Etats parties
 
 Ratification
 
 Afrique du Sud
+Algérie
 Allemagne
 Antigua-et-Barbuda
 Argentine
@@ -6699,6 +6662,7 @@ Croatie
 Danemark
 Iles Féroé
 Espagne
+Estonie
 Fidji
 Finlande
 France
@@ -6706,18 +6670,16 @@ Nouvelle-Calédonie
 Gabon
 Ghana
 Grèce
+Honduras
 Hongrie
 Iles Marshall
 Inde
 Iran
 Irlande
 Italie
-Japon
-Kenya
-Kiribati
-Lettonie
 
 20 juin
+22 juillet
 16 août
 11 août
 28 mai
@@ -6740,6 +6702,7 @@ Lettonie
 23 juin
 9 juillet
 4 février
+5 mai
 10 octobre
 9 janvier
 28 février
@@ -6747,24 +6710,20 @@ Lettonie
 25 septembre
 16 août
 4 janvier
+6 juin
 31 juillet
 25 septembre
 9 octobre
 11 juin
 21 juillet
 19 novembre
-5 août
-31 juillet
-24 octobre
-12 août
 
 31
-
-118
 
 Entrée en vigueur
 
 2013
+2016
 2013
 2011
 2014
@@ -6787,6 +6746,7 @@ Entrée en vigueur
 2011
 2013
 2010
+2016
 2014
 2013
 2013
@@ -6794,18 +6754,16 @@ Entrée en vigueur
 2014
 2013
 2013
+2016
 2013
 2007
 2015
 2014
 2014
 2013
-2013
-2014
-2011
-2011
 
 20 juin
+22 juillet
 16 août
 20 août
 28 mai
@@ -6828,6 +6786,7 @@ Entrée en vigueur
 20 août
 9 juillet
 20 août
+5 mai
 10 octobre
 9 janvier
 28 février
@@ -6835,18 +6794,16 @@ Entrée en vigueur
 25 septembre
 16 août
 4 janvier
+6 juin
 31 juillet
 20 août
 9 octobre
 11 juin
 21 juillet
 19 novembre
-5 août
-31 juillet
-20 août
-20 août
 
 2014
+2017
 2014
 2013
 2015
@@ -6869,6 +6826,7 @@ Entrée en vigueur
 2013
 2014
 2013
+2017
 2015
 2014
 2014
@@ -6876,29 +6834,33 @@ Entrée en vigueur
 2015
 2014
 2014
+2017
 2014
 2013
 2016
 2015
 2015
 2014
-2014
-2015
-2013
-2013
 
-RO 2013 2511 2793, 2014 1227 3539, 2016 1247.
+RO 2013 2511 2793, 2014 1227 3539, 2016 1247 2909.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
+117
+
 0.822.81
 
-Travail maritime. Conv. 2006
+Protection des travailleurs
 
 Etats parties
 
 Ratification
 
+Japon
+Jordanie
+Kenya
+Kiribati
+Lettonie
 Libéria
 Lituanie
 Luxembourg
@@ -6909,6 +6871,7 @@ Maroc
 Maurice
 Mongolie
 Monténégro
+Myanmar
 Nicaragua
 Nigéria
 Norvège
@@ -6919,6 +6882,7 @@ Pays-Bas
 Curaçao
 Philippines
 Pologne
+Portugal
 Roumanie
 Royaume-Uni
 Bermudes
@@ -6932,12 +6896,17 @@ Samoa
 Serbie
 Seychelles
 Singapour
+Slovénie
 Suisse
 Suède
+Thaïlande
 Togo
-Tuvalu
-Vietnam
 
+5 août
+27 avril
+31 juillet
+24 octobre
+12 août
 7 juin
 20 août
 20 septembre
@@ -6948,6 +6917,7 @@ Vietnam
 30 mai
 1er septembre
 3 février
+25 mai
 20 décembre
 18 juin
 10 février
@@ -6958,6 +6928,7 @@ Vietnam
 14 avril
 20 août
 3 mai
+12 mai
 24 novembre
 7 août
 7 août
@@ -6971,16 +6942,21 @@ Vietnam
 15 mars
 7 janvier
 15 juin
+15 avril
 21 février
 12 juin
+7 juin
 14 mars
-16 février
-8 mai
 
-a
+118
 
 Entrée en vigueur
 
+2013
+2016
+2014
+2011
+2011
 2006
 2013
 2011
@@ -6991,6 +6967,7 @@ Entrée en vigueur
 2014
 2015
 2015
+2016
 2013
 2013
 2009
@@ -7001,6 +6978,7 @@ Entrée en vigueur
 2015
 2012
 2012
+2016
 2015
 2013
 2013
@@ -7014,12 +6992,17 @@ Entrée en vigueur
 2013
 2014
 2011
+2016
 2011
 2012
+2016
 2012
-2012
-2013
 
+5 août
+27 mai
+31 juillet
+20 août
+20 août
 20 août
 20 août
 20 août
@@ -7030,6 +7013,7 @@ Entrée en vigueur
 30 mai
 1er septembre
 3 février
+25 mai
 20 décembre
 18 juin
 20 août
@@ -7040,6 +7024,7 @@ Entrée en vigueur
 14 avril
 20 août
 20 août
+12 mai
 24 novembre
 7 août
 7 août
@@ -7053,12 +7038,17 @@ Entrée en vigueur
 15 mars
 7 janvier
 20 août
+15 avril
 20 août
 20 août
+7 juin
 20 août
-20 août
-8 mai
 
+2014
+2016
+2015
+2013
+2013
 2013
 2014
 2013
@@ -7069,6 +7059,7 @@ Entrée en vigueur
 2015
 2016
 2016
+2017
 2014
 2014
 2013
@@ -7079,6 +7070,7 @@ Entrée en vigueur
 2015
 2013
 2013
+2017
 2016
 2014
 2014
@@ -7092,9 +7084,36 @@ Entrée en vigueur
 2014
 2015
 2013
+2017
 2013
 2013
+2017
 2013
+
+0.822.81
+
+Travail maritime. Conv. 2006
+
+Etats parties
+
+Ratification
+
+Tuvalu
+Vietnam
+
+16 février
+8 mai
+
+a
+
+Entrée en vigueur
+
+2012
+2013
+
+20 août
+8 mai
+
 2013
 2014
 
