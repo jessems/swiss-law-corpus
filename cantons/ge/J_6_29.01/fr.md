@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/178576/fr"
+version: "2016-08-03"
+source: "https://www.lexfind.ch/tolv/178578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -75,27 +75,31 @@ Elle veille à ce que les conditions dont dépend l'autorisation soient remplies
 communale concernée.
 Art. 9 Normes d'encadrement pédagogique
 1 En vue de garantir la qualité de la prise en charge éducative, les structures d’accueil de la petite enfance doivent employer du personnel qualifié.
-2 La répartition du personnel éducatif dans les équipes doit respecter la proportion de ⅔ d’éducatrices et éducateurs diplômés pour ⅓ d’éducatrices et éducateurs auxiliaires (ou
-aides). Une proportion de ½ de titulaires du diplôme et ½ d’auxiliaires peut être tolérée en cas de pénurie de personnel qualifié.
-3 Les normes d'encadrement, utiles pour le calcul du nombre de postes éducatifs dont doit disposer une institution pour être autorisée, sont les suivantes :
+2 La répartition du personnel éducatif encadrant les enfants doit respecter la proportion de 60% d'éducatrices et éducateurs de l'enfance titulaires d'un diplôme d'une école supérieure
+et de 40% de titulaires d'un certificat fédéral de capacité d'assistantes et d'assistants socio-éducatifs. Les éducatrices et éducateurs auxiliaires ou aides au bénéfice d'un titre du niveau
+secondaire II achevé peuvent être admis. La reconnaissance des personnes en voie de formation en tant que personnel éducatif encadrant les enfants est également possible. Le
+département en précise les conditions par voie de directive.(14)
+3 Une proportion de 50% d'éducatrices et éducateurs de l'enfance titulaires d'un diplôme d'une école supérieure peut être temporairement tolérée en cas de pénurie de cette catégorie
+de personnel.(14)
+4 Les normes d'encadrement, utiles pour le calcul du nombre de postes éducatifs dont doit disposer une institution pour être autorisée, sont les suivantes :
 a) enfants de moins de 12 mois : 1 adulte présent pour 4 enfants présents;
 b) enfants de 12 à 24 mois : 1 adulte présent pour 5 enfants présents;
 c) enfants de 2 à 3 ans : 1 adulte présent pour 8 enfants présents;
-d) enfants de 3 à 4 ans : 1 adulte présent pour 10 enfants présents.
-4 Toutefois, pour des raisons de sécurité, l'effectif du personnel présent auprès des enfants à tout moment de la journée ne doit pas être inférieur à deux adultes dont au moins une
-éducatrice ou un éducateur diplômé, ou un titulaire d'un certificat fédéral de capacité d'assistant socio-éducatif.(12)
-5 Le cas échéant, le calcul est adapté de façon appropriée afin de tenir compte des enfants avec besoins spéciaux.
-6 Lorsque les circonstances le justifient, des dérogations peuvent être accordées de cas en cas sur les normes d'encadrement pour les enfants de 3 à 4 ans et sur la proportion de
-personnel diplômé.
+d) enfants de 3 à 4 ans : 1 adulte présent pour 10 enfants présents. (14)
+5 Toutefois, pour des raisons de sécurité, l'effectif du personnel présent auprès des enfants à tout moment de la journée ne doit pas être inférieur à deux adultes dont au moins une
+éducatrice ou un éducateur diplômé, ou un titulaire d'un certificat fédéral de capacité d'assistant socio-éducatif.(14)
+6 Le cas échéant, le calcul est adapté de façon appropriée afin de tenir compte des enfants avec besoins spéciaux. (14)
+7 Lorsque les circonstances le justifient, des dérogations peuvent être accordées de cas en cas sur les normes d'encadrement pour les enfants de 3 à 4 ans et sur la proportion de
+personnel diplômé.(14)
 
 Chapitre III(7) Procédure d’autorisation et surveillance de l'accueil familial de jour
 Art. 10(7) Autorisation d'accueillir des enfants
+
 1 La personne qui, publiquement, s'offre à accueillir régulièrement dans son cadre familial, à la journée et contre rémunération, des enfants de moins de 12 ans doit s'annoncer et
 solliciter une autorisation auprès de l'autorité de surveillance.
 2 La personne pratiquant l’accueil familial de jour est employée par une structure de coordination ou directement engagée ou mandatée par les parents.
 3 L'autorisation ne peut être délivrée que si les qualités personnelles, les aptitudes éducatives, l'état de santé de la personne pratiquant l'accueil familial de jour et des autres personnes
 vivant dans son ménage ainsi que les conditions de logement offrent toute garantie que l'enfant placé bénéficie de soins adéquats, d'une prise en charge respectant ses besoins
-
 fondamentaux et favorisant son développement et que le bien-être des autres enfants vivant dans la famille est sauvegardé.
 4 Par ailleurs, la personne pratiquant l'accueil familial de jour doit être majeure, avoir l'expérience de l'éducation d'enfants, présenter un extrait du casier judiciaire, maîtriser la langue
 française parlée et répondre aux exigences de formation de l'article 16.
@@ -174,41 +178,25 @@ Chapitre V(3)
 [Art. 18, 19, 20, 21, 22] (3)
 
 Chapitre VI Commission cantonale de la petite enfance
-Art. 23 Compétences et mission
-1 La commission émet des préavis et peut formuler des recommandations ou énoncer toute proposition utile concernant la politique de la petite enfance.
-2 Elle favorise la communication et la coordination entre les instances, services ou partenaires privés et publics qui agissent dans le domaine de la petite enfance.
-3 Elle publie annuellement un rapport sur le développement du secteur de la petite enfance dans le canton.
 
+Art. 23(14) Compétences et mission
+La commission cantonale de la petite enfance (ci-après : la commission) est chargée :
+a) de fournir des préavis ou de faire des recommandations dans le domaine de l'accueil de la petite enfance, en particulier sur la qualité des prestations offertes;
+b) de favoriser la communication et la coordination entre les instances, services ou partenaires privés et publics qui agissent dans le domaine de la petite enfance;
+c) d’établir chaque année un rapport d'activité qu'elle remet au Conseil d'Etat.
 Art. 24 Fonctionnement
-1 La commission est rattachée administrativement à la direction générale de l’office de l’enfance et de la jeunesse (9) qui en assure la présidence et le secrétariat.
+1 La commission est rattachée administrativement à la direction générale de l’office de l’enfance et de la jeunesse qui en assure le secrétariat. (14)
 2 (5)
 3 Le budget de fonctionnement de la commission est inscrit au budget de la direction générale de l’office de l’enfance et de la jeunesse (9).
 4 La commission peut créer des groupes de travail ayant une mission limitée dans le temps et peut faire appel à des spécialistes extérieurs.
 5 La commission se réunit au moins trois fois l’an.
 Art. 25 Composition
-1 La commission cantonale de la petite enfance est composée de 20 membres, soit : (5)
-a) de 2 représentants de l’Etat, à savoir :
-1° la directrice ou le directeur général de l’office de l’enfance et de la jeunesse (9) ou son représentant,
-2° la directrice ou le directeur du bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques ou son représentant; (13)
-b) de 3 représentants des communes, à savoir :
-1° 2 représentants de l’Association des communes genevoises,
-2° 1 représentant de la Ville de Genève;
-c) de 4 représentants des services spécialisés du département de l’instruction publique, de la culture et du sport (6), à savoir :
-1° 1 représentant du service d'autorisation et de surveillance de l'accueil de jour (9),
-2° 1 représentant de la division petite enfance du service de santé de l’enfance et de la jeunesse (9),
-3° 1 représentant du service de la recherche en éducation,
-4° 1 représentant de l’école d’éducatrices et éducateurs du jeune enfant;
-d) de 6 représentants des associations ou employeurs privés actifs dans le secteur de la petite enfance, à savoir :
-1° 1 représentant de Pro Juventute-Genève,
-2° 2 représentants des associations d’accueil familial de jour, (7)
-3° 1 représentant de l'Association des crèches d’entreprises,
-4° 1 représentant de la Fédération genevoise des institutions de la petite enfance,
-5° 1 représentant de l’Association genevoise des crèches suburbaines;
-e) de 4 représentants des associations professionnelles ou syndicales, à savoir :
-1° 1 représentant de l’Association genevoise des éducatrices et éducateurs du jeune enfant,
-2° 1 représentant de l’Association genevoise des directrices et directeurs de crèches,
-3° 2 représentants des syndicats du personnel;
-f) 1 représentant d’associations de parents usagers. (5)
+1 La commission est composée comme suit :
+a) 1 président désigné par le Conseil d’Etat;
+b) 3 représentants des communes, à savoir 1 représentant de la Ville de Genève et 2 représentants désignés par l'Association des communes genevoises;
+c) 5 représentants des services spécialisés de l'Etat;
+d) 6 représentants des associations ou employeurs privés actifs dans le secteur de la petite enfance;
+e) 4 représentants des associations professionnelles ou syndicales. (14)
 2 Les membres de la commission sont désignés par le Conseil d’Etat, sur proposition des milieux intéressés qu’ils représentent. (5)
 
 Chapitre VII(12) Evaluation et planification de l'accueil préscolaire
@@ -262,11 +250,10 @@ ANNEXE(7)
 
 Contrat régissant le statut des personnes
 pratiquant l’accueil familial de jour
-Vu l'article 10, alinéa 9, de la loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour, du 14 novembre 2003 (ci-après : la loi),
+Tableau historiqueVu l'article 10, alinéa 9, de la loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour, du 14 novembre 2003 (ci-après : la loi),
 le Conseil d'Etat édicte le présent modèle de contrat applicable aux personnes pratiquant l'accueil familial de jour à titre dépendant.
 
 Chapitre I Champ d’application
-
 Art. 1 Accueillante familiale et employeur
 1 Est considérée comme accueillante familialePour faciliter la lecture du document, le féminin est utilisé pour désigner les deux sexes. la personne autorisée, au sens de la loi, soit celle
 qui, publiquement s'offre à accueillir régulièrement dans son cadre familial, à la journée et contre rémunération, des enfants de moins de 12 ans.
@@ -278,6 +265,7 @@ gère les montants payés par les parents et, cas échéant, les subventions. Po
 autorisation d'exploitation délivrée par le département.
 
 Chapitre II Objet et durée du contrat
+
 Art. 2 Mission
 1 L’accueillante familiale a pour mission de pratiquer, à son domicile et contre rémunération, l’accueil familial de jour d’enfants de 0 à 12 ans, qui lui sont attribués par l’employeur, selon
 un horaire et des conditions convenus d'entente avec elle.
@@ -348,7 +336,6 @@ Art. 16 Salaire
 salaire horaire. pour l’accueil d'enfants d'âge préscolaire et de …….. F En application de l'article 10, alinéa 6, de la loi, il appartient à la structure de coordination de fixer le salaire
 horaire. pour l’accueil d'enfants d'âge scolaire. En sus, le montant du salaire comprend une indemnité afférente aux vacances correspondant à 10,64% de la rémunération horaire.
 2 L’employeur, sur la base de la convention de placement, définit le nombre d’heures fixes d’accueil journalier de l’enfant.
-
 3 Le salaire est versé mensuellement sur le compte de l’accueillante familiale, sauf pour l’indemnité afférente aux vacances qui est versée à l’issue des périodes de vacances
 proportionnellement à celle-ci.
 4 En cas de maladie ou d'absence de l'enfant, l'accueillante familiale reçoit le salaire horaire pendant les 30 premiers jours d'absence de l'enfant. Pendant l'absence de l'enfant,
@@ -359,6 +346,7 @@ l'employeur peut proposer l'accueil d'un autre enfant durant les heures de trava
 Art. 17 Frais
 En sus du salaire, l’employeur verse mensuellement une allocation destinée à rembourser, de manière forfaitaire, les frais engagés par l’accueillante familiale liés à l’accueil. Cette
 allocation est fixée d’entente avec l’administration fiscale cantonale (AFC). Elle peut être modifiée chaque année sur décision de l’administration fiscale cantonale.
+
 Art. 18 Frais de repas et de collations
 1 L’employeur rembourse, en outre, mensuellement les frais de repas et de collations pour les enfants sur la base d’un tarif forfaitaire établi chaque année.
 2 Les frais de repas et de collations sont dus à l’accueillante familiale pendant les 3 premiers jours d'absence d'un enfant ou si l’absence n’est pas annoncée au moins 3 jours à
@@ -485,8 +473,8 @@ Repas du soir
 
 7F
 
-Il est recommandé aux employeurs de se procurer un exemplaire du titre 10 du code des obligations (contrat de travail) auprès de l’Office fédéral des constructions et de la logistique
-(OFCL), Diffusion des publications fédérales, 3003 Berne ou à l'adresse www.publicationsfederales.admin.ch
+Il est recommandé aux employeurs de se procurer un exemplaire du titre dixième du code des obligations (contrat de travail) auprès de l’Office fédéral des constructions et de la
+logistique (OFCL), Diffusion des publications fédérales, 3003 Berne ou à l'adresse www.publicationsfederales.admin.ch
 
 RSG
 
@@ -521,6 +509,8 @@ jeunesse », « service de santé de l'enfance et de la jeunesse » et « servic
 11. n.t. : rectification selon 7C/1, B 2 05 (annexe (8/1))
 12. n.t. : 9/4, 14/1, 14/2, chap. VII, 26, 28, 29
 13. n.t. : 25/1a 2°
+14. n. : (d. : 9/3-6 >> 9/4-7) 9/3;
+n.t. : 9/2, 23, 24/1, 25/1
 
 20.02.2007 20.02.2007
 11.11.2008 11.11.2008
@@ -536,3 +526,4 @@ jeunesse », « service de santé de l'enfance et de la jeunesse » et « servic
 09.09.2013 09.09.2013
 08.10.2014 15.10.2014
 19.08.2015 01.09.2015
+27.07.2016 03.08.2016
