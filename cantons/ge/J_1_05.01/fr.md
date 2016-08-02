@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/174503/fr"
+version: "2016-08-03"
+source: "https://www.lexfind.ch/tolv/174504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -24,12 +24,35 @@ vu la loi sur l'inspection et les relations du travail, du 12 mars 2004, (8)
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 Missions
+Art. 1 Office cantonal de l'inspection et des relations du travail (20)
 L'office cantonal de l'inspection et des relations du travail (ci-après : l'office) est notamment chargé :
 a) d'effectuer les contrôles qui relèvent de sa compétence dans les entreprises ainsi qu'auprès des employeurs, travailleurs et indépendants; (8)
 b) d'intervenir en cas d'inobservation d'une prescription ou d'une décision et de prendre toutes les mesures utiles pour rétablir l'ordre légal;
 c) d'infliger les sanctions de sa compétence et de dénoncer pour le surplus aux autorités pénales les cas qui doivent l'être;
 d) de gérer l'information nécessaire à ses activités, notamment sous forme électronique.
+Art. 1A (20) Inspection paritaire des entreprises
+1 L’inspection paritaire des entreprises est chargée d'effectuer les contrôles que la loi lui attribue. Elle a les prérogatives visées à l’article 2B de la loi sur l’inspection et les relations du
+travail, du 12 mars 2004.
+Nombre des inspecteurs paritaires
+
+2 Pour la période du 11 mai 2016 au 30 novembre 2018, les inspecteurs paritaires sont au nombre de 28.
+Prestation de serment
+
+3 Avant d’entrer en fonction, les inspecteurs paritaires prêtent, devant le conseiller d’Etat chargé du département de la sécurité et de l’économie (ci‑après : département), le serment
+prévu à l’article 4, alinéa 1, de la loi sur la prestation des serments, du 24 septembre 1965, applicable par analogie.
+Rémunération et financement
+
+4 Les membres de l’inspection paritaire des entreprises sont rémunérés, conformément aux honoraires prévus à l’article 24, alinéa 10, du règlement sur les commissions officielles, du
+10 mars 2010, pour les tâches suivantes :
+a) contrôles sur pièces et en entreprise;
+b) courriers à l’attention des entreprises;
+c) rédaction de rapports destinés aux autorités;
+d) participation aux formations continues;
+e) participation aux séances convoquées par le bureau paritaire;
+f) activités du bureau paritaire.
+5 Le temps nécessaire aux tâches est validé par le bureau paritaire.
+6 Les frais de l’inspection paritaire des entreprises sont pris en charge par le canton. Les montants concernés sont versés à l’association paritaire UAPG-CGAS pour les mesures
+d’accompagnement.
 Art. 2 Moyens
 1 Les représentants de l'office sont notamment habilités à :
 a) accéder à toute heure aux locaux et installations des entreprises ainsi qu'à tout autre lieu de travail;
@@ -75,6 +98,7 @@ Section 2(19) Examen des plans et autorisation d'exploiter
 Art. 9 (19)
 Art. 10(19) Principes
 1 Tout projet de construction, transformation, reprise ou aménagement de locaux de travail, de même que de locaux sanitaires et d’entrepôts rattachés à des locaux de travail, fait
+
 l’objet d’un examen par l’office.
 2 Les plans des entreprises industrielles ou assimilées sont soumis à la procédure d’approbation; les plans des entreprises non industrielles sont soumis à la procédure de préavis.
 3 L'office, dans le cadre de son examen, se prononce sur les plans qui figurent dans la demande d'autorisation de construire, au sens de l'article 2 de la loi sur les constructions et les
@@ -95,7 +119,6 @@ commerce, du 13 mars 1964 (ci-après : la loi sur le travail).
 3 Lorsqu'il existe de sérieux motifs de douter que l'installation projetée résiste aux charges et aux contraintes auxquelles elle sera soumise lors d'une utilisation conforme aux
 prescriptions, l’office peut exiger la réalisation de l’expertise technique prévue à l'article 3 de l’ordonnance 4; celle-ci est aux frais du requérant.
 4 S'il accepte les plans, l'office y appose son visa d'approbation et communique sa décision au requérant.
-
 5 Si le projet de construction nécessite une autorisation de construire, au sens de l'article 1 de la loi sur les constructions, l'article 3A de la loi sur les constructions est applicable.
 6 L’office peut assortir sa décision de réserves.
 Prévention incendie
@@ -163,6 +186,7 @@ l'article 6 de l’ordonnance 3.(19)
 Section 4 Protections spéciales
 Art. 20(19) Protection des jeunes travailleurs
 1 La loi sur le travail et l'ordonnance 5 relative à la loi sur le travail, du 28 septembre 2007 (ci-après : l’ordonnance 5), fixent les conditions auxquelles un employeur peut occuper des
+
 jeunes travailleurs.
 2 L'employeur veille au respect des dispositions en faveur des jeunes travailleurs, notamment en matière de santé, de moralité et de durée du travail et du repos, prévues aux articles
 29 à 32 de la loi sur le travail, et de l'ordonnance 5.
@@ -181,7 +205,6 @@ Art. 22(19) Sécurité des produits
 1 Lorsque l'office constate que des employeurs utilisent des produits ne répondant pas aux normes de la loi fédérale sur la sécurité des produits, du 12 juin 2009, il notifie au Secrétariat
 d'Etat à l'économie ainsi qu'aux organes chargés de contrôler l'application de cette loi les produits présentant ou supposés présenter des défectuosités.
 2 Les organes de contrôle de cette loi, au sens de l'alinéa 1, sont :
-
 a) la SUVA;
 b) le Bureau suisse de prévention des accidents (bpa);
 c) les organisations spécialisées désignées par le Département fédéral de l'économie, de la formation et de la recherche.
@@ -244,6 +267,7 @@ Art. 39(1) Compétences de la commission des mesures d'accompagnement
 1992 (ci-après : la commission), instruit les plaintes ou questions qui lui sont transmises par le conseil de surveillance.
 2 Le conseil de surveillance peut également déléguer à la commission d'autres compétences, notamment celle de chercher un accord avec les employeurs concernés, conformément à
 l'article 360b, alinéa 3, du code des obligations.(19)
+
 3 Si un accord paraît d'emblée exclu ou si la tentative d'accord échoue avant l'écoulement du délai de 2 mois, la commission en informe le conseil de surveillance, afin qu'il prenne des
 mesures immédiates.
 
@@ -262,7 +286,6 @@ Art. 41 Contrôle du respect des usages
 au moins un deuxième contrôle dans les 12 mois qui suivent. En cas d'accord entre le département et la commission paritaire concernée, ce contrôle et les contrôles ultérieurs sont
 effectués par cette dernière sur la base d'un contrat de prestation.
 3 Le contrat de prestation précise notamment le type, la fréquence et les modalités de contrôle ainsi que l'indemnisation prévue.
-
 Art. 42 Etendue du contrôle
 1 Dans le cadre du contrôle du respect des usages, l'employeur est tenu de donner accès à ses locaux à l'office ou à la commission paritaire chargée du contrôle par délégation. (19)
 2 Il tient à leur disposition ou fournit à leur demande toutes pièces utiles à l'établissement du respect des usages.
@@ -329,6 +352,7 @@ Art. 46 Requête d'extension ordinaire
 1 L'extension doit être demandée par toutes les parties signataires et adressée au Conseil d'Etat avec copie pour l'office.
 2 Le Conseil d'Etat nomme, le cas échéant, les experts indépendants, au sens de l'article 11 de la loi fédérale permettant d'étendre le champ d'application de la convention collective
 de travail, du 28 septembre 1956. (19)
+
 3 Le Conseil d'Etat statue relativement aux frais engendrés par la procédure d'extension. Cette décision est assimilée à un jugement exécutoire, conformément à l'article 15 de la loi
 fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956.(19)
 Art. 47 Requête d'extension facilitée
@@ -348,7 +372,6 @@ situation sociale dans le canton, notamment en matière de conventions collectiv
 a) recevoir gratuitement des parties signataires, en format électronique et en trois exemplaires papier conformes à l'original, dans les 15 jours qui suivent leur signature, toutes les
 conventions collectives conclues sur le territoire du canton;
 b) recevoir gratuitement de toute association concernée, en format électronique et en 3 exemplaires papier conformes à l'original, dans les 15 jours qui suivent leur signature,
-
 toute convention collective dont le champ d'application dépasse celui du canton de Genève;
 c) déterminer, pour chaque convention collective, les associations d'employeurs et d'employés signataires, ainsi que les adhésions individuelles et en tenir les listes et
 statistiques à jour;
@@ -414,6 +437,7 @@ Art. 57(19) Définition
 Le répertoire des entreprises du canton de Genève (ci-après : répertoire) est une base de données cantonale sur l'activité exercée par le secteur privé, public et international dans le
 canton de Genève. Il contient des informations relatives aux entreprises, entités, collectivités et établissements qui en dépendent (ci-après : entreprises), quelle que soit leur forme
 juridique.
+
 Art. 58 But
 Le répertoire vise en particulier à :
 a) rationaliser la gestion des services de l'administration;
@@ -434,7 +458,6 @@ i) nature des locaux; (19)
 j) données importées du registre du commerce; (19)
 k) numéro de téléphone; (19)
 l) numéro de télécopieur; (19)
-
 m) site Internet et adresse de messagerie électronique; (19)
 n) données relatives aux conventions collectives de travail et aux usages; (19)
 o) données relatives à l'emploi. (19)
@@ -494,6 +517,7 @@ sont nécessaires en raison de la mauvaise exécution de ses prescriptions.
 Art. 66C(8) Frais de traduction
 Les frais de traduction sont facturés selon le règlement relatif aux traducteurs-jurés, du 6 décembre 2004.
 Art. 67(19) Emoluments pour examen des plans et autorisation d'exploiter
+
 1 L'office perçoit un émolument de 100 F à 1 400 F pour tout examen de plans concernant la construction, la transformation ou l'aménagement de locaux de travail, locaux sanitaires ou
 entrepôts pour entreprises industrielles et non industrielles.
 2 L’émolument est calculé en fonction de la surface des locaux soumis, sur la base du calcul effectué par le requérant et joint à la requête, selon le barème suivant :
@@ -681,6 +705,8 @@ F
 
 1 000 160
 
+80
+
 1 001 à
 
 2 000 250
@@ -688,8 +714,6 @@ F
 2 001 à
 
 3 000 400
-
-80
 
 plus 200 F par tranche de 1 000 heures jusqu'à concurrence d'un maximum de 1 400 F. (19)
 Art. 69(19) Emolument pour la délivrance de l’attestation relative à l’emploi
@@ -704,7 +728,6 @@ l'article 6 de la loi fédérale concernant des mesures en matière de lutte con
 3 En cas de condamnation pénale, le montant facturé des frais de contrôle ne peut sauf exception dépasser le quintuple de l’amende prononcée. A défaut d’amende, le maximum est
 égal à la valeur de la sanction sous forme de jours-amende. (19)
 Art. 70(13)
-
 Art. 71(19) Emoluments perçus par le répertoire des entreprises du canton de Genève
 1 Les extraits du répertoire visés aux articles 62 et 63 sont soumis à des émoluments. Les tarifs sont les suivants :
 a) extraits fournis sur la base de critères déterminés, 20 centimes par adresse jusqu'à 1 000 adresses, mais au minimum 50 F, et 10 centimes par adresse dès la 1 001 e
@@ -797,6 +820,7 @@ n.t. : 4, section 2 du chap. II, 10, 11, 12, 13, 15/2, 15/3, 16, 17, 19/1, 19/3,
 45/4, 46/2, 46/3, 48 (note), 48/3, 57, 58/b, 58/d, 59/1h, 59/1i, 59/1j, 59/1m, 60, 61, 62, 63, 64, 65, chap. VI, 66, 66A, 67, 68 (note), 68/2, 69, 69A, 69B (note), 71, 72, section 2
 du chap. VI, 73 (note), 73/3, 74, 75/6;
 a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
+20. n. : 1A; n.t. : 1 (note)
 
 15.02.2006 23.02.2006
 30.05.2006 30.05.2006
@@ -818,3 +842,5 @@ a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
 15.05.2014 15.05.2014
 01.09.2014 01.09.2014
 24.06.2015 01.07.2015
+
+27.07.2016 03.08.2016
