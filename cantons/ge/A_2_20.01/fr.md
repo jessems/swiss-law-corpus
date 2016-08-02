@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2016-07-06"
-source: "https://www.lexfind.ch/tolv/179775/fr"
+version: "2016-08-03"
+source: "https://www.lexfind.ch/tolv/179776/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ a) la commission consultative et de suivi de l'école inclusive;
 b) la commission consultative du Fonds cantonal d'art contemporain;
 c) le conseil consultatif du sport;
 d) la commission cantonale d’aide au sport;
-e) la commission cantonale de la petite enfance, de l’enfance et de la jeunesse;
+e) la commission cantonale de la petite enfance; (38)
 f) la commission de l'éducation spécialisée;
 g) le conseil interprofessionnel pour la formation;
 h) le groupe pour le développement de la politique de formation continue à des fins professionnelles;
@@ -95,7 +95,8 @@ dd) la commission de taxation des agents d'affaires;
 ee) la commission de taxation des agents intermédiaires;
 ff) la commission de surveillance des agents en fonds de commerce;
 gg) la commission consultative du tourisme;
-hh) la commission consultative tripartite instituée par le règlement d’exécution de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement. (33)
+hh) la commission consultative tripartite instituée par le règlement d’exécution de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement; (33)
+ii) l’inspection paritaire des entreprises. (37)
 Art. 5 (23) Département de l’aménagement, du logement et de l’énergie
 Dépendent du département de l’aménagement, du logement et de l’énergie :
 a) la commission consultative cantonale pour l'aménagement du territoire;
@@ -105,8 +106,8 @@ d) la commission d'architecture;
 e) la chambre des architectes et des ingénieurs;
 f) (34)
 g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
-h) la commission consultative sur les questions énergétiques;
 
+h) la commission consultative sur les questions énergétiques;
 i) la commission du standard énergétique;
 j) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les économies d’énergie;
 k) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
@@ -195,8 +196,8 @@ Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
 Art. 14 Règlement interne
 Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
-Art. 15 Présidence
 
+Art. 15 Présidence
 La présidence de la commission :
 a) assure la planification des tâches et leur suivi;
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
@@ -252,8 +253,10 @@ a) un forfait de 120 F par dossier rapporteur;
 b) un forfait de 20 F par dossier lecteur. (16)
 8 En dérogation à l'alinéa 2, la présidence de la commission cantonale d'éthique de la recherche est rémunérée sur la base d'un mandat. (21)
 9 En dérogation aux alinéas 1 et 2, les psychiatres membres de la commission d'évaluation de la dangerosité sont rémunérés à raison de 200 F par heure. (25)
-10 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
-est rattachée.(25)
+10 En dérogation à l’alinéa 2, les membres de l’inspection paritaire des entreprises sont rémunérés à raison de 65 F par heure, quel que soit leur statut, pour les tâches qui leur
+incombent.(37)
+11 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
+est rattachée.(37)
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
 ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
@@ -274,9 +277,9 @@ par analogie en ce qui concerne le remboursement aux membres de la commission de
 3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 10 (31).
 Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
+
 Art. 30 Notion d’institution subventionnée
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
-
 indemnités et les aides financières, du 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus de l’institution ou dépasse
 100 000 F.
 
@@ -403,6 +406,12 @@ Entrée en vigueur
 25.05.2016
 06.07.2016
 
+27.07.2016
+27.07.2016
+
+03.08.2016
+03.08.2016
+
 Modifications :
 1. n. : 7/k
 2. n.t. : 3/c
@@ -445,3 +454,5 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 35. n. : 4/a
 36. n.t. : 24/4;
 a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
+37. n. : 4/ii, ( d. : 24/10 >> 24/11) 24/10
+38. n.t. : 3/e
