@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Übereinkommen der Vereinten Nationen vom 11. April 1980 über Verträge über den internationalen Warenkauf"
 lang: "de"
-version: "2014-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20140624/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20140624-de-pdf-a.pdf"
+version: "2016-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20160804/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20160804-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Oktober 19892
 Schweizerische Beitrittsurkunde hinterlegt am 21. Februar 1990
 In Kraft getreten für die Schweiz am 1. März 1991
 
-(Stand am 24. Juni 2014)
+(Stand am 4. August 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Hinblick auf die allgemeinen Ziele der Entschliessungen, die von der Sechsten
@@ -437,8 +437,7 @@ wenn ein Zeitpunkt im Vertrag bestimmt ist oder aufgrund des Vertrages bestimmt 
 b)
 
 wenn ein Zeitraum im Vertrag bestimmt ist oder aufgrund des Vertrages bestimmt werden kann, jederzeit innerhalb dieses Zeitraums, sofern sich nicht
-aus den Umständen ergibt, dass der Käufer den Zeitpunkt zu wählen hat,
-oder
+aus den Umständen ergibt, dass der Käufer den Zeitpunkt zu wählen hat, oder
 
 c)
 
@@ -1130,9 +1129,7 @@ Wirkungen der Aufhebung
 Art. 81
 1 Die Aufhebung des Vertrages befreit beide Parteien von ihren Vertragspflichten,
 
-mit Ausnahme etwaiger Schadenersatzpflichten. Die Aufhebung berührt nicht Bestimmungen des Vertrages über die Beilegung von Streitigkeiten oder sonstige
-Bestimmungen des Vertrages, welche die Rechte und Pflichten der Parteien nach
-Vertragsaufhebung regeln.
+mit Ausnahme etwaiger Schadenersatzpflichten. Die Aufhebung berührt nicht Bestimmungen des Vertrages über die Beilegung von Streitigkeiten oder sonstige Bestimmungen des Vertrages, welche die Rechte und Pflichten der Parteien nach Vertragsaufhebung regeln.
 2 Hat eine Partei den Vertrag ganz oder teilweise erfüllt, so kann sie ihre Leistung
 
 von der anderen Partei zurückfordern. Sind beide Parteien zur Rückgabe verpflichtet, so sind die Leistungen Zug um Zug zurückzugeben.
@@ -1179,9 +1176,8 @@ b)
 
 Obligationenrecht
 
-wenn es ihm unmöglich ist, die Ware ganz oder teilweise zurückzugeben
-oder sie ganz oder teilweise im wesentlichen in dem Zustand zurückzugeben, in dem er sie erhalten hat, er aber dennoch die Aufhebung des Vertrages
-erklärt oder vom Verkäufer Ersatzlieferung verlangt hat.
+wenn es ihm unmöglich ist, die Ware ganz oder teilweise zurückzugeben oder sie ganz oder teilweise im wesentlichen in dem Zustand zurückzugeben,
+in dem er sie erhalten hat, er aber dennoch die Aufhebung des Vertrages erklärt oder vom Verkäufer Ersatzlieferung verlangt hat.
 
 Abschnitt VI
 Erhaltung der Ware
@@ -1288,9 +1284,9 @@ Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass die
 Übereinkommen sich auf alle seine Gebietseinheiten oder nur auf eine oder mehrere
 derselben erstreckt; er kann seine Erklärung jederzeit durch eine neue Erklärung
 ändern.
-2 Die Erklärungen sind dem Depositar zu notifizieren und haben ausdrücklich an-
+2 Die Erklärungen sind dem Depositar zu notifizieren und haben ausdrücklich anzu-
 
-zugeben, auf welche Gebietseinheiten das Übereinkommen sich erstreckt.
+geben, auf welche Gebietseinheiten das Übereinkommen sich erstreckt.
 3 Erstreckt sich das Übereinkommen aufgrund einer Erklärung nach diesem Artikel
 
 auf eine oder mehrere, jedoch nicht auf alle Gebietseinheiten eines Vertragsstaats
@@ -1449,7 +1445,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Obligationenrecht
 
-Geltungsbereich am 24. Juni 20143
+Geltungsbereich am 4. August 20163
 Vertragsstaaten
 
 Ratifikation
@@ -1466,6 +1462,9 @@ Argentinien*
 1983 B
 Armenien*
 2. Dezember 2008 B
+Aserbaidschan*
+3. Mai
+2016 B
 Australien*
 17. März
 1988 B
@@ -1538,15 +1537,11 @@ Griechenland
 Guinea
 23. Januar
 1991 B
+Guyana
+25. September 2014 B
 Honduras
 10. Oktober
 2002 B
-Irak
-5. März
-1990 B
-Island*
-10. Mai
-2001 B
 3
 
 30
@@ -1557,12 +1552,14 @@ Inkrafttreten
 1. Juni
 1. Januar
 1. Januar
+1. Juni
 1. April
 
 1988
 2010
 1988
 2010
+2017
 1989
 
 1. April
@@ -1611,14 +1608,13 @@ Inkrafttreten
 1999
 1. Februar
 1992
+1. Oktober
+2015
 1. November 2003
-1. April
-1991
-1. Juni
-2002
 
-AS 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659, 2012 2553 und
-2014 2153. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659, 2012 2553,
+2014 2153 und 2016 2891. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.221.211.1
 
@@ -1633,6 +1629,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Irak
+Island*
 Israel
 Italien
 Japan
@@ -1648,7 +1646,8 @@ Lettland
 Libanon
 Liberia
 Litauen
-Luxemburg*
+Luxemburg
+Madagaskar
 Mauretanien
 Mazedonien
 Mexiko
@@ -1673,10 +1672,11 @@ Serbien
 Singapur*
 Slowakei*
 Slowenien
-Spanien
-St. Vincent und die Grenadinen*
-Syrien
 
+5. März
+1990 B
+10. Mai
+2001 B
 22. Januar
 2002 B
 11. Dezember 1986
@@ -1705,6 +1705,7 @@ Syrien
 1995 B
 30. Januar
 1997 B
+24. September 2014 B
 20. August
 1999 B
 22. November 2006 N
@@ -1745,12 +1746,11 @@ Syrien
 1993 N
 7. Januar
 1994 N
-24. Juli
-1990 B
-12. September 2000 B
-19. Oktober
-1982 B
 
+1. April
+1991
+1. Juni
+2002
 1. Februar
 2003
 1. Januar
@@ -1781,6 +1781,8 @@ Syrien
 1996
 1. Februar
 1998
+1. Oktober
+2015
 1. September 2000
 17. November 1991
 1. Januar
@@ -1825,12 +1827,6 @@ Syrien
 1993
 25. Juni
 1991
-1. August
-1991
-1. Oktober
-2001
-1. Januar
-1988
 31
 
 0.221.211.1
@@ -1845,16 +1841,25 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Spanien
+St. Vincent und die Grenadinen*
+Syrien
 Tschechische Republik*
 Türkei
 Uganda
 Ukraine*
-Ungarn*
+Ungarn
 Uruguay
 Usbekistan
 Vereinigte Staaten*
+Vietnam*
 Zypern
 
+24. Juli
+1990 B
+12. September 2000 B
+19. Oktober
+1982 B
 30. September 1993 N
 7. Juli
 2010 B
@@ -1868,9 +1873,16 @@ Zypern
 1999 B
 27. November 1996 B
 11. Dezember 1986
+18. Dezember 2015 B
 7. März
 2005 B
 
+1. August
+1991
+1. Oktober
+2001
+1. Januar
+1988
 1. Januar
 1993
 1. August
@@ -1886,14 +1898,14 @@ Zypern
 1. Dezember 1997
 1. Januar
 1988
+1. Januar
+2017
 1. April
 2006
 
-*
-
-32
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+32

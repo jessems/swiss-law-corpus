@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convenzione delle Nazioni Unite dell'11 aprile 1980 sui contratti di compravendita internazionale di merci"
 lang: "it"
-version: "2014-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20140624/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20140624-it-pdf-a.pdf"
+version: "2016-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20160804/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20160804-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 6 ottobre 19892
 Strumento di adesione depositato dalla Svizzera il 21 febbraio 1990
 Entrata in vigore per la Svizzera il 1° marzo 1991
 
-(Stato 24 giugno 2014)
+(Stato 4 agosto 2016)
 
 Gli Stati partecipi della presente Convenzione,
 visti gli obiettivi generali iscritti nelle risoluzioni relative all’instaurazione di un
@@ -34,7 +34,7 @@ internazionale di merci e compatibili con i diversi sistemi sociali, economici e
 favorirà lo sviluppo del commercio internazionale,
 hanno convenuto quanto segue:
 
-Parte prima
+Parte prima:
 Campo d’applicazione e disposizioni generali
 Capitolo I:
 Campo d’applicazione
@@ -53,8 +53,7 @@ legge di uno Stato contraente.
 
 RU 1991 307; FF 1989 I 601
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1991 306
 
@@ -203,7 +202,7 @@ dichiarazione conforme all’articolo 96 della presente Convenzione. Le parti no
 Art. 13
 Ai fini della presente Convenzione, il termine «scritto» comprende anche le comunicazioni inviate per telegramma o telex.
 
-Parte II
+Parte II:
 Conclusione del contratto
 Art. 14
 1 La proposta di concludere un contratto, rivolta a una o più persone determinate,
@@ -322,7 +321,7 @@ ogni altra manifestazione d’intenzione «perviene» al destinatario quando gli
 fatta verbalmente o è consegnata con qualsiasi altro mezzo al destinatario stesso, alla
 sua stabile organizzazione, al suo indirizzo postale o, se non vi è stabile organizzazione o indirizzo postale, alla sua residenza abituale.
 
-Parte III
+Parte III:
 Compravendita di merci
 Capitolo I:
 Disposizioni generali
@@ -579,8 +578,8 @@ fatta eccezione per il lucro cessante se ha una scusa ragionevole per aver omess
 denuncia richiesta.
 
 Sezione III
-Diritti del compratore in caso di violazione del contratto da parte
-del venditore
+Diritti del compratore in caso di violazione del contratto da parte del
+venditore
 Art. 45
 1 Se il venditore non adempie uno qualsiasi degli obblighi risultanti per lui dal con-
 
@@ -800,8 +799,8 @@ b)
 nel ritirare la merce.
 
 Sezione III
-Diritti del venditore in caso di violazione del contratto da parte
-del compratore
+Diritti del venditore in caso di violazione del contratto da parte del
+compratore
 Art. 61
 1 Se il compratore non adempie uno degli obblighi risultanti per lui dal contratto o
 
@@ -1206,7 +1205,7 @@ Nella misura del possibile, essa deve notificare all’altra parte l’intenzion
 ammontare equivalente alle spese ragionevoli di conservazione e di vendita delle
 merci. Essa deve l’importo eccedente all’altra parte.
 
-Parte IV
+Parte IV:
 Disposizioni finali
 Art. 89
 Il Segretario generale dell’Organizzazione delle Nazioni Unite è designato depositario della presente Convenzione.
@@ -1407,7 +1406,7 @@ la presente Convenzione.
 Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
-Campo d’applicazione il 24 giugno 20143
+Campo d’applicazione il 4 agosto 20163
 Stati partecipanti
 
 Ratifica
@@ -1425,6 +1424,7 @@ eccezione dell’Isola Christmas,
 delle Isole Cocos (Keeling) e
 delle Isole Ashmore e Cartier
 Austria
+Azerbaigian*
 Bahrein
 Belarus*
 Belgio
@@ -1449,7 +1449,6 @@ Ecuador
 Egitto
 El Salvador
 Estonia*
-Finlandia*
 
 13 maggio
 19 luglio
@@ -1481,6 +1480,7 @@ Finlandia*
 
 17 marzo
 29 dicembre
+3 maggio
 25 settembre
 9 ottobre
 31 ottobre
@@ -1505,10 +1505,10 @@ Finlandia*
 6 dicembre
 27 novembre
 20 settembre
-15 dicembre
 
 1988
 1987
+2016 A
 2013 A
 1989 A
 1996 A
@@ -1533,11 +1533,12 @@ Finlandia*
 1982 A
 2006 A
 1993 A
-1987
 
 1° aprile
 1989
 1° gennaio 1989
+1° giugno
+2017
 1° ottobre
 2014
 1° novembre 1990
@@ -1578,14 +1579,13 @@ Finlandia*
 1° dicembre 2007
 1° ottobre
 1994
-1° gennaio 1989
 
 3
 
 Entrata in vigore
 
-RU 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659, 2012 2553 e
-2014 2153.
+RU 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659, 2012 2553,
+2014 2153 e 2016 2891.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1602,6 +1602,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Finlandia*
 Francia
 Gabon
 Georgia
@@ -1609,6 +1610,7 @@ Germania*
 Giappone
 Grecia
 Guinea
+Guyana
 Honduras
 Iraq
 Islanda*
@@ -1620,8 +1622,9 @@ Lettonia
 Libano
 Liberia
 Lituania
-Lussemburgo*
+Lussemburgo
 Macedonia
+Madagascar
 Mauritania
 Messico
 Moldova
@@ -1643,10 +1646,8 @@ Singapore*
 Siria
 Slovacchia*
 Slovenia
-Spagna
-Stati Uniti*
-Svezia*
 
+15 dicembre
 6 agosto
 15 dicembre
 16 agosto
@@ -1654,6 +1655,7 @@ Svezia*
 1° luglio
 12 gennaio
 23 gennaio
+25 settembre
 10 ottobre
 5 marzo
 10 maggio
@@ -1667,6 +1669,7 @@ Svezia*
 18 gennaio
 30 gennaio
 22 novembre
+24 settembre
 20 agosto
 29 dicembre
 13 ottobre
@@ -1688,14 +1691,12 @@ Svezia*
 19 ottobre
 28 maggio
 7 gennaio
-24 luglio
-11 dicembre
-15 dicembre
 
 30
 
 Entrata in vigore
 
+1987
 1982
 2004 A
 1994 A
@@ -1703,6 +1704,7 @@ Entrata in vigore
 2008 A
 1998 A
 1991 A
+2014 A
 2002 A
 1990 A
 2001 A
@@ -1716,6 +1718,7 @@ Entrata in vigore
 1995 A
 1997 A
 2006 S
+2014 A
 1999 A
 1987 A
 1994 A
@@ -1737,10 +1740,8 @@ Entrata in vigore
 1982 A
 1993 S
 1994 S
-1990 A
-1986
-1987
 
+1° gennaio 1989
 1° gennaio 1988
 1° gennaio 2006
 1° settembre 1995
@@ -1749,6 +1750,8 @@ Entrata in vigore
 2009
 1° febbraio 1999
 1° febbraio 1992
+1° ottobre
+2015
 1° novembre 2003
 1° aprile
 1991
@@ -1767,6 +1770,8 @@ Entrata in vigore
 1° febbraio 1996
 1° febbraio 1998
 17 novembre 1991
+1° ottobre
+2015
 1° settembre 2000
 1° gennaio 1989
 1° novembre 1995
@@ -1799,10 +1804,6 @@ Entrata in vigore
 1° gennaio 1993
 25 giugno
 1991
-1° agosto
-1991
-1° gennaio 1988
-1° gennaio 1989
 
 0.221.211.1
 
@@ -1816,15 +1817,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Spagna
+Stati Uniti*
+Svezia*
 Svizzera
 Turchia
 Ucraina*
 Uganda
-Ungheria*
+Ungheria
 Uruguay
 Uzbekistan
+Vietnam*
 Zambia
 
+24 luglio
+11 dicembre
+15 dicembre
 21 febbraio
 7 luglio
 3 gennaio
@@ -1832,12 +1840,14 @@ Zambia
 16 giugno
 25 gennaio
 27 novembre
+18 dicembre
 6 giugno
-
-*
 
 Entrata in vigore
 
+1990 A
+1986
+1987
 1990 A
 2010 A
 1990 A
@@ -1845,8 +1855,12 @@ Entrata in vigore
 1983
 1999 A
 1996 A
+2015 A
 1986 A
 
+1° agosto
+1° gennaio
+1° gennaio
 1° marzo
 1° agosto
 1° febbraio
@@ -1855,7 +1869,11 @@ Entrata in vigore
 1° febbraio
 1° dicembre
 1° gennaio
+1° gennaio
 
+1991
+1988
+1989
 1991
 2011
 1991
@@ -1863,13 +1881,14 @@ Entrata in vigore
 1988
 2000
 1997
+2017
 1988
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 31
 

@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convention des Nations Unies du 11 avril 1980 sur les contrats de vente internationale de marchandises"
 lang: "fr"
-version: "2014-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20140624/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20140624-fr-pdf-a.pdf"
+version: "2016-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20160804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20160804-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 6 octobre 19891
 Instrument d’adhésion déposé par la suisse le 21 février 1990
 Entrée en vigueur pour la Suisse le 1er mars 1991
 
-(Etat le 24 juin 2014)
+(Etat le 4 août 2016)
 
 Les Etats parties à la présente Convention
 ayant présent à l’esprit les objectifs généraux inscrits dans les résolutions relatives à
@@ -36,8 +36,7 @@ sont convenus de ce qui suit:
 
 Première partie
 Champ d’application et dispositions générales
-Chapitre I
-Champ d’application
+Chapitre I Champ d’application
 Art. 1
 1 La présente Convention s’applique aux contrats de vente de marchandises entre des
 
@@ -56,6 +55,7 @@ d’un Etat contractant.
 différents lorsque ce fait ne ressort ni du contrat, ni de transactions antérieures entre
 les parties, ni de renseignements donnés par elles à un moment quelconque avant la
 conclusion ou lors de la conclusion du contrat.
+
 RO 1991 307; FF 1989 I 709
 1
 RO 1991 306
@@ -134,8 +134,7 @@ Contrats de vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
-Chapitre II
-Dispositions générales
+Chapitre II Dispositions générales
 Art. 7
 1 Pour l’interprétation de la présente Convention, il sera tenu compte de son caractère international et de la nécessité de promouvoir l’uniformité de son application
 ainsi que d’assurer le respect de la bonne foi dans le commerce international.
@@ -323,8 +322,7 @@ Contrats de vente internationale de marchandises. Conv. des Nations Unies
 
 Troisième partie
 Vente de marchandises
-Chapitre I
-Dispositions générales
+Chapitre I Dispositions générales
 Art. 25
 Une contravention au contrat commise par l’une des parties est essentielle, lorsqu’elle cause à l’autre partie un préjudice tel qu’elle la prive substantiellement de ce
 que celle-ci était en droit d’attendre du contrat, à moins que la partie en défaut n’ait
@@ -355,14 +353,15 @@ sous une autre forme. Toutefois, le comportement de l’une des parties peut l�
 
 Droit des obligations
 
-Chapitre II
-Obligations du vendeur
+Chapitre II Obligations du vendeur
 Art. 30
 Le vendeur s’oblige, dans les conditions prévues au contrat et par la présente Convention, à livrer les marchandises, à en transférer la propriété et, s’il y a lieu, à
 remettre les documents s’y rapportant.
 
 Section I
+
 Livraison des marchandises et remise des documents
+
 Art. 31
 Si le vendeur n’est pas tenu de livrer les marchandises en un autre lieu particulier,
 son obligation de livraison consiste:
@@ -396,6 +395,8 @@ les conditions usuelles pour un tel transport.
 3 Si le vendeur n’est pas tenu de souscrire lui-même une assurance de transport, il
 
 doit fournir à l’acheteur, à la demande de celui-ci, tous renseignements dont il dispose qui sont nécessaires à la conclusion de cette assurance.
+Art. 33
+Le vendeur doit livrer les marchandises:
 
 8
 
@@ -403,8 +404,6 @@ Contrats de vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
-Art. 33
-Le vendeur doit livrer les marchandises:
 a)
 
 si une date est fixée par le contrat ou déterminable par référence au contrat, à
@@ -456,16 +455,17 @@ d)
 
 elles sont emballées ou conditionnées selon le mode habituel pour les marchandises du même type ou, à défaut de mode habituel, d’une manière propre à les conserver et à les protéger.
 
+3 Le vendeur n’est pas responsable, au regard des al. a) à d) du paragraphe pré-
+
+cédent, d’un défaut de conformité que l’acheteur connaissait ou ne pouvait ignorer
+au moment de la conclusion du contrat.
+
 9
 
 0.221.211.1
 
 Droit des obligations
 
-3 Le vendeur n’est pas responsable, au regard des al. a) à d) du paragraphe pré-
-
-cédent, d’un défaut de conformité que l’acheteur connaissait ou ne pouvait ignorer
-au moment de la conclusion du contrat.
 Art. 36
 1 Le vendeur est responsable, conformément au contrat et à la présente Convention,
 
@@ -504,6 +504,7 @@ dénonce pas au vendeur, en précisant la nature de ce défaut dans un délai ra
 formité s’il ne le dénonce pas au plus tard dans un délai de deux ans à compter de la
 date à laquelle les marchandises lui ont été effectivement remises, à moins que ce
 délai ne soit incompatible avec la durée d’une garantie contractuelle.
+
 10
 
 Contrats de vente internationale de marchandises. Conv. des Nations Unies
@@ -705,28 +706,28 @@ prendre livraison ou de refuser d’en prendre livraison.
 accepter ou refuser de prendre livraison de la quantité excédentaire. Si l’acheteur
 accepte d’en prendre livraison en tout ou en partie, il doit la payer au tarif du contrat.
 
-Chapitre III
-Obligations de l’acheteur
+Chapitre III Obligations de l’acheteur
 Art. 53
 L’acheteur s’oblige, dans les conditions prévues au contrat et par la présente Convention, à payer le prix et à prendre livraison des marchandises.
 
+Section I
+
+Paiement du prix
+
+Art. 54
+L’obligation qu’a l’acheteur de payer le prix comprend celle de prendre les mesures
+et d’accomplir les formalités destinées à permettre le paiement du prix qui sont prévues par le contrat ou par les lois et les règlements.
 14
 
 Contrats de vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
-Section I
-Paiement du prix
-Art. 54
-L’obligation qu’a l’acheteur de payer le prix comprend celle de prendre les mesures
-et d’accomplir les formalités destinées à permettre le paiement du prix qui sont prévues par le contrat ou par les lois et les règlements.
 Art. 55
 Si la vente est valablement conclue sans que le prix des marchandises vendues ait été
 fixé dans le contrat expressément ou implicitement ou par une disposition permettant
-de le déterminer, les parties sont réputées, sauf indications contraires, s’être tacitement référées au prix habituellement pratiqué au moment de la conclusion du
-contrat, dans la branche commerciale considérée, pour les mêmes marchandises
-vendues dans des circonstances comparables.
+de le déterminer, les parties sont réputées, sauf indications contraires, s’être tacitement référées au prix habituellement pratiqué au moment de la conclusion du contrat, dans la branche commerciale considérée, pour les mêmes marchandises vendues
+dans des circonstances comparables.
 Art. 56
 Si le prix est fixé d’après le poids des marchandises, c’est le poids net qui, en cas de
 doute, détermine ce prix.
@@ -759,20 +760,21 @@ pédition sous condition que celles-ci ou les documents représentatifs ne seron
 n’est pas tenu de payer le prix avant d’avoir eu la possibilité
 d’examiner les marchandises, à moins que les modalités de livraison ou de paiement
 dont sont convenues les parties ne lui en laissent pas la possibilité.
-
-15
-
-0.221.211.1
-
-Droit des obligations
-
 Art. 59
 L’acheteur doit payer le prix à la date fixée au contrat ou résultant du contrat et de la
 présente Convention, sans qu’il soit besoin d’aucune demande ou autre formalité de
 la part du vendeur.
 
+15
+
+0.221.211.1
+
 Section II
+
+Droit des obligations
+
 Prise de livraison
+
 Art. 60
 L’obligation de l’acheteur de prendre livraison consiste:
 a)
@@ -815,17 +817,17 @@ pour l’exécution de ses obligations.
 2 A moins qu’il n’ait reçu de l’acheteur une notification l’informant que celui-ci
 
 n’exécuterait pas ses obligations dans le délai ainsi imparti, le vendeur ne peut, avant
-16
-
-Contrats de vente internationale de marchandises. Conv. des Nations Unies
-
-0.221.211.1
-
 l’expiration de ce délai, se prévaloir d’aucun des moyens dont il dispose en cas de
 contravention au contrat. Toutefois, le vendeur ne perd pas, de ce fait, le droit de
 demander des dommages-intérêts pour retard dans l’exécution.
 Art. 64
 1 Le vendeur peut déclarer le contrat résolu:
+
+16
+
+Contrats de vente internationale de marchandises. Conv. des Nations Unies
+
+0.221.211.1
 
 a)
 
@@ -872,18 +874,18 @@ différente. Si, après réception de la communication du vendeur, l’acheteur 
 pas cette possibilité dans le délai ainsi imparti, la spécification effectuée par le
 vendeur est définitive.
 
+Chapitre IV Transfert des risques
+Art. 66
+La perte ou la détérioration des marchandises survenue après le transfert des risques
+à l’acheteur ne libère pas celui-ci de son obligation de payer le prix, à moins que ces
+événements ne soient dus à un fait du vendeur.
+
 17
 
 0.221.211.1
 
 Droit des obligations
 
-Chapitre IV
-Transfert des risques
-Art. 66
-La perte ou la détérioration des marchandises survenue après le transfert des risques
-à l’acheteur ne libère pas celui-ci de son obligation de payer le prix, à moins que ces
-événements ne soient dus à un fait du vendeur.
 Art. 67
 1 Lorsque le contrat de vente implique un transport des marchandises et que le ven-
 
@@ -918,16 +920,16 @@ que l’acheteur sait que les marchandises sont mises à sa disposition en ce li
 
 ses ne sont réputées avoir été mises à la disposition de l’acheteur que lorsqu’elles ont
 été clairement identifiées aux fins du contrat.
+Art. 70
+Si le vendeur a commis une contravention essentielle au contrat, les dispositions des
+art. 67, 68 et 69 ne portent pas atteinte aux moyens dont l’acheteur dispose en raison
+de cette contravention.
+
 18
 
 Contrats de vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
-
-Art. 70
-Si le vendeur a commis une contravention essentielle au contrat, les dispositions des
-art. 67, 68 et 69 ne portent pas atteinte aux moyens dont l’acheteur dispose en raison
-de cette contravention.
 
 Chapitre V
 Dispositions communes aux obligations du vendeur et de l’acheteur
@@ -974,17 +976,18 @@ Art. 73
 d’une obligation relative à une livraison constitue une contravention essentielle au
 contrat en ce qui concerne cette livraison, l’autre partie peut déclarer le contrat
 résolu pour ladite livraison.
+2 Si l’inexécution par l’une des parties d’une obligation relative à une livraison
+
+donne à l’autre partie de sérieuses raisons de penser qu’il y aura contravention
+essentielle au contrat en ce qui concerne des obligations futures, elle peut déclarer le
+contrat résolu pour l’avenir, à condition de le faire dans un délai raisonnable.
+
 19
 
 0.221.211.1
 
 Droit des obligations
 
-2 Si l’inexécution par l’une des parties d’une obligation relative à une livraison
-
-donne à l’autre partie de sérieuses raisons de penser qu’il y aura contravention
-essentielle au contrat en ce qui concerne des obligations futures, elle peut déclarer le
-contrat résolu pour l’avenir, à condition de le faire dans un délai raisonnable.
 3 L’acheteur qui déclare le contrat résolu pour une livraison peut, en même temps, le
 
 déclarer résolu pour les livraisons déjà reçues ou pour les livraisons futures si, en
@@ -992,7 +995,9 @@ raison de leur connexité, ces livraisons ne peuvent être utilisées aux fins e
 par les parties au moment de la conclusion du contrat.
 
 Section II
+
 Dommages-intérêts
+
 Art. 74
 Les dommages-intérêts pour une contravention au contrat commise par une partie
 sont égaux à la perte subie et au gain manqué par l’autre partie par suite de la contravention. Ces dommages-intérêts ne peuvent être supérieurs à la perte subie et au gain
@@ -1017,36 +1022,40 @@ résolution.
 
 des marchandises aurait dû être effectuée ou, à défaut de prix courant en ce lieu, le
 prix courant pratiqué en un autre lieu qu’il apparaît raisonnable de prendre comme
-
+lieu de référence, en tenant compte des différences dans les frais de transport des
+marchandises.
+Art. 77
+La partie qui invoque la contravention au contrat doit prendre les mesures raisonnables eu égard aux circonstances, pour limiter la perte, y compris le gain manqué,
 20
 
 Contrats de vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
-lieu de référence, en tenant compte des différences dans les frais de transport des
-marchandises.
-Art. 77
-La partie qui invoque la contravention au contrat doit prendre les mesures raisonnables eu égard aux circonstances, pour limiter la perte, y compris le gain manqué,
 résultant de la contravention. Si elle néglige de le faire, la partie en défaut peut
 demander une réduction des dommages-intérêts égale au montant de la perte qui
 aurait dû être évitée.
 
 Section III
+
 Intérêts
+
 Art. 78
 Si une partie ne paie pas le prix ou toute autre somme due, l’autre partie a droit à des
 intérêts sur cette somme, sans préjudice des dommages-intérêts qu’elle serait fondée
 à demander en vertu de l’art. 74.
 
 Section IV
+
 Exonération
+
 Art. 79
 1 Une partie n’est pas responsable de l’inexécution de l’une quelconque de ses obli-
 
 gations si elle prouve que cette inexécution est due à un empêchement indépendant
-de sa volonté et que l’on ne pouvait raisonnablement attendre d’elle qu’elle le prenne en considération au moment de la conclusion du contrat, qu’elle le prévienne ou
-le surmonte ou qu’elle en prévienne ou surmonte les conséquences.
+de sa volonté et que l’on ne pouvait raisonnablement attendre d’elle qu’elle le
+prenne en considération au moment de la conclusion du contrat, qu’elle le prévienne
+ou le surmonte ou qu’elle en prévienne ou surmonte les conséquences.
 2 Si l’inexécution par une partie est due à l’inexécution par un tiers qu’elle a chargé
 
 d’exécuter tout ou partie du contrat, cette partie n’est exonérée de sa responsabilité
@@ -1067,13 +1076,6 @@ effets sur sa capacité d’exécuter. Si l’avertissement n’arrive pas à de
 un délai raisonnable à partir du moment où la partie qui n’a pas exécuté a connu ou
 aurait dû connaître l’empêchement, celle-ci est tenue à des dommages-intérêts du
 fait de ce défaut de réception.
-
-21
-
-0.221.211.1
-
-Droit des obligations
-
 5 Les dispositions du présent article n’interdisent pas à une partie d’exercer tous ses
 
 droits autres que celui d’obtenir des dommages-intérêts en vertu de la présente Convention.
@@ -1081,8 +1083,16 @@ Art. 80
 Une partie ne peut pas se prévaloir d’une inexécution par l’autre partie dans la
 mesure où cette inexécution est due à un acte ou à une omission de sa part.
 
+21
+
+0.221.211.1
+
 Section V
+
+Droit des obligations
+
 Effets de la résolution
+
 Art. 81
 1 La résolution du contrat libère les deux parties de leurs obligations, sous réserve
 
@@ -1120,12 +1130,6 @@ Art. 83
 L’acheteur qui a perdu le droit de déclarer le contrat résolu ou d’exiger du vendeur
 la livraison de marchandises de remplacement en vertu de l’art. 82 conserve le droit
 de se prévaloir de tous les autres moyens qu’il tient du contrat et de la présente Convention.
-22
-
-Contrats de vente internationale de marchandises. Conv. des Nations Unies
-
-0.221.211.1
-
 Art. 84
 1 Si le vendeur est tenu de restituer le prix, il doit aussi payer des intérêts sur le
 
@@ -1133,6 +1137,9 @@ montant de ce prix à compter du jour du paiement.
 2 L’acheteur doit au vendeur l’équivalent de tout profit qu’il a retiré des marchandi-
 
 ses ou d’une partie de celles-ci:
+
+22
+
 a)
 
 lorsqu’il doit les restituer en tout ou en partie; ou
@@ -1141,10 +1148,17 @@ b)
 
 lorsqu’il est dans l’impossibilité de restituer tout ou partie des marchandises
 ou de les restituer en tout ou en partie dans un état sensiblement identique à
+
+Contrats de vente internationale de marchandises. Conv. des Nations Unies
+
+0.221.211.1
+
 celui dans lequel il les a reçues et que néanmoins il a déclaré le contrat résolu ou a exigé du vendeur la livraison de marchandises de remplacement.
 
 Section VI
+
 Conservation des marchandises
+
 Art. 85
 Lorsque l’acheteur tarde à prendre livraison des marchandises ou qu’il n’en paie pas
 le prix, alors que le paiement du prix et la livraison doivent se faire simultanément,
@@ -1164,13 +1178,6 @@ paragraphe sont régis par le paragraphe précédent.
 Art. 87
 La partie qui est tenue de prendre des mesures pour assurer la conservation des marchandises peut les déposer dans les magasins d’un tiers aux frais de l’autre partie, à
 condition que les frais qui en résultent ne soient pas déraisonnables.
-
-23
-
-0.221.211.1
-
-Droit des obligations
-
 Art. 88
 1 La partie qui doit assurer la conservation des marchandises conformément aux
 
@@ -1181,7 +1188,13 @@ partie, dans des conditions raisonnables, son intention de vendre.
 2 Lorsque les marchandises sont sujettes à une détérioration rapide ou lorsque leur
 
 conservation entraînerait des frais déraisonnables, la partie qui est tenue d’assurer la
-conservation des marchandises conformément aux art. 85 ou 86 doit raisonnablement s’employer à les vendre. Dans la mesure du possible, elle doit notifier à
+conservation des marchandises conformément aux art. 85 ou 86 doit raisonna23
+
+0.221.211.1
+
+Droit des obligations
+
+blement s’employer à les vendre. Dans la mesure du possible, elle doit notifier à
 l’autre partie son intention de vendre.
 3 La partie qui vend les marchandises a le droit de retenir sur le produit de la vente
 
@@ -1210,13 +1223,6 @@ signataires, à partir de la date à laquelle elle sera ouverte à la signature.
 4 Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion seront
 
 déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
-
-24
-
-Contrats de vente internationale de marchandises. Conv. des Nations Unies
-
-0.221.211.1
-
 Art. 92
 1 Tout Etat contractant pourra, au moment de la signature, de la ratification, de l’ac-
 
@@ -1229,6 +1235,12 @@ l’égard de la deuxième partie ou de la troisième partie de la présente Con
 sera pas considéré comme étant un Etat contractant, au sens du par. 1 de l’art. 1 de la
 Convention, pour les matières régies par la partie de la Convention à laquelle cette
 déclaration s’applique.
+24
+
+Contrats de vente internationale de marchandises. Conv. des Nations Unies
+
+0.221.211.1
+
 Art. 93
 1 Tout Etat contractant qui comprend deux ou plusieurs unités territoriales dans les-
 
@@ -1242,10 +1254,12 @@ unités territoriales auxquelles la Convention s’applique.
 3 Si, en vertu d’une déclaration faite conformément au présent article, la présente
 
 convention s’applique à l’une ou plusieurs des unités territoriales d’un Etat contractant, mais non pas à toutes, et si l’établissement d’une partie au contrat est situé dans
-cet Etat, cet établissement sera considéré, aux fins de la présente Convention, comme n’étant pas situé dans un Etat contractant, à moins qu’il ne soit situé dans une
-unité territoriale à laquelle la Convention s’applique.
-4 Si un Etat contractant ne fait pas de déclaration en vertu du par. 1 du présent article, la Convention s’appliquera à l’ensemble du territoire de cet Etat.
+cet Etat, cet établissement sera considéré, aux fins de la présente Convention,
+comme n’étant pas situé dans un Etat contractant, à moins qu’il ne soit situé dans
+une unité territoriale à laquelle la Convention s’applique.
+4 Si un Etat contractant ne fait pas de déclaration en vertu du par. 1 du présent ar-
 
+ticle, la Convention s’appliquera à l’ensemble du territoire de cet Etat.
 Art. 94
 1 Deux ou plusieurs Etats contractants qui, dans des matières régies par la présente
 
@@ -1260,18 +1274,19 @@ Etats non contractants peut, à tout moment, déclarer que la Convention ne s’
 3 Lorsqu’un Etat à l’égard duquel une déclaration a été faite en vertu du paragraphe
 
 précédent devient par la suite un Etat contractant, la déclaration mentionnée aura, à
-25
-
-0.221.211.1
-
-Droit des obligations
-
 partir de la date à laquelle la présente Convention entrera en vigueur à l’égard de ce
 nouvel Etat contractant, les effets d’une déclaration faite en vertu du par. 1, à condition que le nouvel Etat contractant s’y associe ou fasse une déclaration unilatérale à
 titre réciproque.
 Art. 95
 Tout Etat peut déclarer, au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, qu’il ne sera pas lié par l’al. b) du par. 1 de
 l’art. 1 de la présente Convention.
+
+25
+
+0.221.211.1
+
+Droit des obligations
+
 Art. 96
 Tout Etat contractant dont la législation exige que les contrats de vente soient conclus ou constatés par écrit peut à tout moment déclarer, conformément à l’art. 12,
 que toute disposition de l’art. 11, de l’art. 29 ou de la deuxième partie de la présente
@@ -1305,13 +1320,6 @@ de ce même article.
 Art. 98
 Aucune réserve n’est autorisée autre que celles qui sont expressément autorisées par
 la présente Convention.
-
-26
-
-Contrats de vente internationale de marchandises. Conv. des Nations Unies
-
-0.221.211.1
-
 Art. 99
 1 La présente Convention entrera en vigueur, sous réserve des dispositions du par. 6
 
@@ -1323,6 +1331,12 @@ déclaration faite en vertu de l’art. 92.
 
 hérera après le dépôt du dixième instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la Convention, à l’exception de la partie exclue, entrera en
 vigueur à l’égard de cet Etat, sous réserve des dispositions du par. 6 du présent
+26
+
+Contrats de vente internationale de marchandises. Conv. des Nations Unies
+
+0.221.211.1
+
 article, le premier jour du mois suivant l’expiration d’une période de douze mois
 après la date du dépôt de l’instrument de ratification, d’acceptation, d’approbation
 ou d’adhésion.
@@ -1352,13 +1366,6 @@ sions effectuées à l’égard de la présente Convention par des Etats parties
 elles-mêmes pris effet. Le dépositaire de la présente Convention s’entendra avec le
 Gouvernement néerlandais, dépositaire des conventions de 1964, pour assurer la
 coordination nécessaire à cet égard.
-
-27
-
-0.221.211.1
-
-Droit des obligations
-
 Art. 100
 1 La présente Convention s’applique à la formation des contrats conclus à la suite
 
@@ -1369,6 +1376,13 @@ des Etats contractants visés à l’al. a) du par. 1 de l’art. 1 ou de l’Et
 
 entrée en vigueur à l’égard des Etats contractants visés à l’al. a) du par. 1 de l’art. 1
 ou de l’Etat contractant visé à l’alinéa b) du paragraphe 1 de l’article premier.
+
+27
+
+0.221.211.1
+
+Droit des obligations
+
 Art. 101
 1 Tout Etat contractant pourra dénoncer la présente Convention, ou la deuxième ou
 
@@ -1391,7 +1405,7 @@ Contrats de vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
-Champ d’application le 24 juin 20142
+Champ d’application le 4 août 20162
 Etats parties
 
 Ratification
@@ -1413,6 +1427,7 @@ l’Ile Christmas, des Iles
 Cocos (Keeling) et des Iles
 Ashmore et Cartier
 Autriche
+Azerbaïdjan*
 Bahreïn
 Bélarus*
 Belgique
@@ -1435,7 +1450,6 @@ Egypte
 El Salvador
 Equateur
 Espagne
-Estonie*
 
 13 mai
 21 décembre
@@ -1471,6 +1485,7 @@ Estonie*
 
 17 mars
 29 décembre
+3 mai
 25 septembre
 9 octobre
 31 octobre
@@ -1493,10 +1508,10 @@ Estonie*
 27 novembre
 27 janvier
 24 juillet
-20 septembre
 
 1988
 1987
+2016 A
 2013 A
 1989 A
 1996 A
@@ -1519,10 +1534,10 @@ Estonie*
 2006 A
 1992 A
 1990 A
-1993 A
 
 1er avril
 1er janvier
+1er juin
 1er octobre
 1er novembre
 1er novembre
@@ -1545,10 +1560,10 @@ Estonie*
 1er décembre
 1er février
 1er août
-1er octobre
 
 1989
 1989
+2017
 2014
 1990
 1997
@@ -1571,14 +1586,13 @@ Estonie*
 2007
 1993
 1991
-1994
 
 2
 
 Entrée en vigueur
 
 RO 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659, 2012 2553,
-2014 2153.
+2014 2153, 2016 2891.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1595,6 +1609,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Estonie*
 Etats-Unis*
 Finlande*
 France
@@ -1602,8 +1617,9 @@ Gabon
 Géorgie
 Grèce
 Guinée
+Guyana
 Honduras
-Hongrie*
+Hongrie
 Iraq
 Islande*
 Israël
@@ -1615,8 +1631,9 @@ Lettonie
 Liban
 Libéria
 Lituanie
-Luxembourg*
+Luxembourg
 Macédoine
+Madagascar
 Mauritanie
 Mexique
 Moldova
@@ -1636,10 +1653,8 @@ République tchèque*
 Roumanie
 Russie*
 Saint-Marin
-Saint-Vincent-et-les Grenadines*
-Serbie
-Singapour*
 
+20 septembre
 11 décembre
 15 décembre
 6 août
@@ -1647,6 +1662,7 @@ Singapour*
 16 août
 12 janvier
 23 janvier
+25 septembre
 10 octobre
 16 juin
 5 mars
@@ -1662,6 +1678,7 @@ Singapour*
 18 janvier
 30 janvier
 22 novembre
+24 septembre
 20 août
 29 décembre
 13 octobre
@@ -1681,14 +1698,12 @@ Singapour*
 22 mai
 16 août
 22 février
-12 septembre
-12 mars
-16 février
 
 30
 
 Entrée en vigueur
 
+1993 A
 1986
 1987
 1982
@@ -1696,6 +1711,7 @@ Entrée en vigueur
 1994 A
 1998 A
 1991 A
+2014 A
 2002 A
 1983
 1990 A
@@ -1711,6 +1727,7 @@ Entrée en vigueur
 1995 A
 1997 A
 2006 S
+2014 A
 1999 A
 1987 A
 1994 A
@@ -1730,10 +1747,8 @@ Entrée en vigueur
 1991 A
 1990 A
 2012 A
-2000 A
-2001 S
-1995
 
+1er octobre
 1er janvier
 1er janvier
 1er janvier
@@ -1741,6 +1756,7 @@ Entrée en vigueur
 1er septembre
 1er février
 1er février
+1er octobre
 1er novembre
 1er janvier
 1er avril
@@ -1756,6 +1772,7 @@ Entrée en vigueur
 1er février
 1er février
 17 novembre
+1er octobre
 1er septembre
 1er janvier
 1er novembre
@@ -1775,10 +1792,8 @@ Entrée en vigueur
 1er juin
 1er septembre
 1er mars
-1er octobre
-27 avril
-1er mars
 
+1994
 1988
 1989
 1988
@@ -1786,6 +1801,7 @@ Entrée en vigueur
 1995
 1999
 1992
+2015
 2003
 1988
 1991
@@ -1801,6 +1817,7 @@ Entrée en vigueur
 1996
 1998
 1991
+2015
 2000
 1989
 1995
@@ -1820,9 +1837,6 @@ Entrée en vigueur
 1992
 1991
 2013
-2001
-1992
-1996
 
 Contrats de vente internationale de marchandises. Conv. des Nations Unies
 
@@ -1833,6 +1847,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Saint-Vincent-et-les Grenadines*
+Serbie
+Singapour*
 Slovaquie*
 Slovénie
 Suède*
@@ -1841,8 +1858,12 @@ Syrie
 Turquie
 Ukraine*
 Uruguay
+Vietnam*
 Zambie
 
+12 septembre
+12 mars
+16 février
 28 mai
 7 janvier
 15 décembre
@@ -1851,14 +1872,16 @@ Zambie
 7 juillet
 3 janvier
 25 janvier
+18 décembre
 6 juin
-
-*
 
 0.221.211.1
 
 Entrée en vigueur
 
+2000 A
+2001 S
+1995
 1993 S
 1994 S
 1987
@@ -1867,8 +1890,12 @@ Entrée en vigueur
 2010 A
 1990 A
 1999 A
+2015 A
 1986 A
 
+1er octobre
+27 avril
+1er mars
 1er janvier
 25 juin
 1er janvier
@@ -1878,7 +1905,11 @@ Entrée en vigueur
 1er février
 1er février
 1er janvier
+1er janvier
 
+2001
+1992
+1996
 1993
 1991
 1989
@@ -1887,13 +1918,13 @@ Entrée en vigueur
 2011
 1991
 2000
+2017
 1988
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 31
 
