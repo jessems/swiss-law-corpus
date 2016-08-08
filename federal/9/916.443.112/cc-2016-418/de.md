@@ -4,8 +4,8 @@ sr: "916.443.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/418"
 title: "Verordnung des BLV vom 20. Juli 2016 über Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis (<i>Lumpy skin disease</i>) aus Bulgarien und Griechenland"
 lang: "de"
-version: "2016-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/418/20160722/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-418-20160722-de-pdf-a.pdf"
+version: "2016-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/418/20160809/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-418-20160809-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Dermatitis nodularis (Lumpy skin disease) aus
 Bulgarien und Griechenland
-vom 20. Juli 2016 (Stand am 22. Juli 2016)
+vom 20. Juli 2016 (Stand am 9. August 2016)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -93,52 +93,53 @@ Fleischerzeugnissen
 sen von Rindern und Wildwiederkäuern aus den im Anhang aufgeführten Sperrzonen ist verboten.
 2 Erlaubt sind die folgenden Einfuhren:
 
+a.5 die Einfuhr von frischem Fleisch und von Fleischzubereitungen von Rindern
+und Wildwiederkäuern aus Gebieten Griechenlands ausserhalb der im
+Anhang aufgeführten Sperrzonen, sofern die zuständigen Behörden die Ausfuhr entsprechend den Bedingungen von Artikel 5 Absatz 2 des Durchführungsbeschlusses 2015/15006 genehmigt haben;
+b.7 die Einfuhr von Fleischerzeugnissen aus frischem Fleisch von Rindern und
+Wildwiederkäuern aus den im Anhang aufgeführten Sperrzonen, sofern die
+zuständigen Behörden des betroffenen Landes die Ausfuhr entsprechend den
+Bedingungen von Artikel 6 Absatz 3 des Durchführungsbeschlusses
+2015/1500 oder von Artikel 6 Absatz 3 des Durchführungsbeschlusses
+2016/6458 genehmigt haben;
+c.
+
 4
 
 5
-
 6
+
+7
+8
 
 2
 
-a.
-
-die Einfuhr von frischem Fleisch und von Fleischzubereitungen von Rindern
-und Wildwiederkäuern aus Gebieten Bulgariens und Griechenlands ausserhalb der im Anhang aufgeführten Sperrzonen, sofern die zuständigen Behörden des betroffenen Landes die Ausfuhr entsprechend den Bedingungen
-von Artikel 5 Absatz 2 des Durchführungsbeschlusses 2015/15005 oder von
-Artikel 5 Absatz 2 des Durchführungsbeschlusses 2016/6456 genehmigt haben;
-
-b.
-
-die Einfuhr von Fleischerzeugnissen aus frischem Fleisch von Rindern und
-Wildwiederkäuern aus den im Anhang aufgeführten Sperrzonen, sofern die
-zuständigen Behörden des betroffenen Landes die Ausfuhr entsprechend den
-Bedingungen der Artikel 6 Absatz 3 der genannten Durchführungsbeschlüsse genehmigt haben;
-
-c.
-
 die Einfuhr von Fleischerzeugnissen, die innerhalb der im Anhang aufgeführten Sperrzonen hergestellt wurden, jedoch aus frischem Fleisch von
-Rindern und Wildwiederkäuern von ausserhalb der Sperrzone stammen, sofern die zuständigen Behörden des betroffenen Landes die Ausfuhr entspre-
-
 Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung
 der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
 gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben
 und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU)
 2015/9, ABl. L 3 vom 7.1.2015, S. 10.
+Fassung gemäss Ziff. I der V des BLV vom 5. Aug. 2016, in Kraft seit 9. Aug. 2016
+(AS 2016 2811).
 Durchführungsbeschluss (EU) 2015/1500 der Kommission vom 7. September 2015
-betreffend bestimmte Massnahmen zum Schutz gegen die Lumpy-skin-Krankheit in Griechenland und zur Aufhebung des Durchführungsbeschlusses (EU) 2015/1423, ABl. L 234
-vom 8.9.2015, S. 19; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1116;
-ABl. L 186 vom 9.7.2016, S 24.
+betreffend bestimmte Massnahmen zum Schutz gegen die Lumpy-skin-Krankheit in
+Griechenland und zur Aufhebung des Durchführungsbeschlusses (EU) 2015/1423;
+ABl. L 234 vom 8.9.2015, S. 19; zuletzt geändert durch Durchführungsbeschluss (EU)
+2016/1255; ABl. L 205 vom 30.7.2016, S. 20.
+Fassung gemäss Ziff. I der V des BLV vom 5. Aug. 2016, in Kraft seit 9. Aug. 2016
+(AS 2016 2811).
 Durchführungsbeschluss (EU) 2016/645 der Kommission vom 22. April 2016 über
-bestimmte Massnahmen zum Schutz gegen die Lumpy-skin-Krankheit in Bulgarien,
-ABl. L 108 vom 23.4.2016, S. 61.
+bestimmte Massnahmen zum Schutz gegen die Lumpy-skin-Krankheit in Bulgarien;
+ABl. L 108 vom 23.4.2016, S. 61; zuletzt geändert durch Durchführungsbeschluss (EU)
+2016/1183; ABl. L 195 vom 20.7.2016, S. 75.
 
 Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis
 (Lumpy skin disease) aus Bulgarien und Griechenland. V des BLV
 
 916.443.112
 
-chend den Bedingungen der Artikel 6 Absatz 4 der genannten Durchführungsbeschlüsse genehmigt haben.
+Rindern und Wildwiederkäuern von ausserhalb der Sperrzone stammen, sofern die zuständigen Behörden des betroffenen Landes die Ausfuhr entsprechend den Bedingungen der Artikel 6 Absatz 4 der genannten Durchführungsbeschlüsse genehmigt haben.
 Art. 6
 
 Einfuhr von Kolostrum, Milch und Milcherzeugnissen
@@ -164,7 +165,7 @@ Wildwiederkäuern aus den im Anhang aufgeführten Sperrzonen ist verboten.
 2 Für die Einfuhr von verarbeiteten tierischen Nebenprodukten von Rindern und
 
 Wildwiederkäuern aus den im Anhang aufgeführten Sperrzonen gilt die Verordnung
-des EDI vom 18. November 20157 über die Ein-, Durch- und Ausfuhr von Tieren
+des EDI vom 18. November 20159 über die Ein-, Durch- und Ausfuhr von Tieren
 und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen.
 Art. 8
 
@@ -172,7 +173,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 22. Juli 2016 in Kraft.
 
-7
+9
 
 SR 916.443.111
 
@@ -182,36 +183,37 @@ SR 916.443.111
 
 Landwirtschaftliche Produktion
 
-Anhang
+Anhang10
 (Art. 2–7)
 
 Sperrzonen
 1. Bulgarien
-Folgende Oblaste in Bulgarien sind als Sperrzonen definiert worden:
-Oblaste
-
-Chaskowo
-Stara Sagora
+Das gesamte Hoheitsgebiet Bulgariens ist Sperrzone.
 
 2. Griechenland
-Folgende Regionalbezirke in Griechenland sind als Sperrzonen definiert worden:
+2.1 Folgende Regionen in Griechenland sind als Sperrzonen definiert
+worden:
+Regionen
+
+Attika
+Zentralgriechenland
+Zentralmakedonien
+Ostmakedonien und Thrakien
+Epirus
+Peloponnes
+Thessalien
+Westgriechenland
+Westmakedonien
+
+2.2 Folgende Regionalbezirke in Griechenland sind als Sperrzonen
+definiert worden:
 Regionalbezirk
 
-Chalkidiki
-Drama
-Evros
-Florina
-Imathia
-Kastoria
-Kavala
-Kilkis
-Kozani
 Limnos
-Pella
-Piera
-Rodopi
-Serres
-Thessaloniki
-Xanthi
+
+10
 
 4
+
+Fassung gemäss Ziff. II der V des BLV vom 5. Aug. 2016, in Kraft seit 9. Aug. 2016
+(AS 2016 2811).

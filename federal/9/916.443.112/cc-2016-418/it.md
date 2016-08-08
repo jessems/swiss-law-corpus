@@ -4,8 +4,8 @@ sr: "916.443.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/418"
 title: "Ordinanza dell'USAV del 20 luglio 2016 che istituisce provvedimenti per evitare l'introduzione della dermatosi nodulare (<i>Lumpy skin disease</i>) dalla Bulgaria e dalla Grecia"
 lang: "it"
-version: "2016-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/418/20160722/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-418-20160722-it-pdf-a.pdf"
+version: "2016-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/418/20160809/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-418-20160809-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione della
 dermatosi nodulare (Lumpy skin disease) dalla Bulgaria e
 dalla Grecia
-del 20 luglio 2016 (Stato 22 luglio 2016)
+del 20 luglio 2016 (Stato 9 agosto 2016)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -96,56 +96,55 @@ bovini e ruminanti selvatici dalle zone soggette a restrizioni elencate nell’a
 vietata.
 2 Sono possibili le seguenti importazioni:
 
+a.5 importazione di carne fresca e preparati di carne di bovini e ruminanti selvatici da aree della Grecia esterne alle zone soggette a restrizioni elencate
+nell’allegato, se le autorità competenti hanno autorizzato l’esportazione conformemente alle condizioni stabilite nell’articolo 5 capoverso 2 della decisione di esecuzione 2015/15006;
+b.7 importazione di prodotti a base di carne fresca di bovini e ruminanti selvatici
+dalle zone soggette a restrizioni elencate nell’allegato se le autorità competenti del Paese interessato hanno autorizzato l’esportazione conformemente
+alle condizioni stabilite nell’articolo 6 capoverso 3 della decisione di esecuzione 2015/1500 o nell’articolo 6 capoverso 3 della decisione di esecuzione
+2016/6458;
+c.
+
 4
 
 5
-
 6
 
+7
+8
+
 2
-
-a.
-
-importazione di carne fresca e preparati di carne di bovini e ruminanti selvatici da aree della Bulgaria e della Grecia esterne alle zone soggette a restrizioni elencate nell’allegato, se le autorità competenti del Paese interessato
-hanno autorizzato l’esportazione conformemente alle condizioni stabilite
-nell’articolo 5 capoverso 2 della decisione di esecuzione 2015/15005 o
-nell’articolo 5 capoverso 2 della decisione di esecuzione 2016/6456;
-
-b.
-
-importazione di prodotti a base di carne fresca di bovini e ruminanti selvatici
-dalle zone soggette a restrizioni elencate nell’allegato se le autorità competenti del Paese interessato hanno autorizzato l’esportazione conformemente
-alle condizioni stabilite nell’articolo 6 capoverso 3 delle decisioni di esecuzione sopracitate;
-
-c.
 
 importazione di prodotti a base di carne, fabbricati nelle zone soggette a
 restrizioni elencate nell’allegato ma partendo da carne fresca di bovini e
 ruminanti selvatici provenienti da aree esterne alle zone soggette a
-restrizioni se le autorità competenti del Paese interessato hanno autorizzato
-l’esportazione conformemente alle condizioni stabilite nell’articolo 6
-capoverso 4 delle decisioni di esecuzione sopracitate.
-
 Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del
 Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti
 derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per
 quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2015/9,
 GU L 3 del 7.1.2015, pag. 10.
+Nuovo testo giusta il n. I dell’O dell’USAV del 5 ago. 2016, in vigore dal 9 ago. 2016
+(RU 2016 2811).
 Decisione di esecuzione (UE) 2015/1500 della Commissione, del 7 settembre 2015,
 relativa ad alcune misure di protezione contro la dermatite nodulare contagiosa in Grecia
 e che abroga la decisione di esecuzione (UE) 2015/1423, GU L 234 dell’8.9.2015,
-pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1116, GU L 186
-del 9.7.2016, pag. 24.
+pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1255, GU L 205
+del 30.7.2016, pag. 20.
+Nuovo testo giusta il n. I dell’O dell’USAV del 5 ago. 2016, in vigore dal 9 ago. 2016
+(RU 2016 2811).
 Decisione di esecuzione (UE) 2016/645 della Commissione, del 22 aprile 2016, relativa
 ad alcune misure di protezione contro la dermatite nodulare contagiosa in Bulgaria,
-GU L 108 del 23.4.2016, pag. 61.
+GU L 108 del 23.4.2016, pag. 61; modificata da ultimo dalla decisione di esecuzione
+2016/1183, GU L 195 del 20.7.2016, pag 75.
 
 Provvedimenti per evitare l’introduzione della dermatosi nodulare
 (Lumpy skin disease) dalla Bulgaria e dalla Grecia. O dell’USAV
 
-Art. 6
-
 916.443.112
+
+restrizioni se le autorità competenti del Paese interessato hanno autorizzato
+l’esportazione conformemente alle condizioni stabilite nell’articolo 6
+capoverso 4 delle decisioni di esecuzione sopracitate.
+Art. 6
 
 Importazione di colostro, latte e prodotti lattiero-caseari
 
@@ -166,7 +165,7 @@ ruminanti selvatici dalle zone soggette a restrizioni elencate nell’allegato �
 2 Per l’importazione di sottoprodotti di origine animale trasformati di bovini e rumi-
 
 nanti selvatici dalle zone soggette a restrizioni elencate nell’allegato si applica
-l’ordinanza del DFI del 18 novembre 20157 concernente l’importazione, il transito e
+l’ordinanza del DFI del 18 novembre 20159 concernente l’importazione, il transito e
 l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE,
 Islanda e Norvegia.
 Art. 8
@@ -175,7 +174,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 22 luglio 2016.
 
-7
+9
 
 RS 916.443.111
 
@@ -185,36 +184,35 @@ RS 916.443.111
 
 Produzione agricola
 
-Allegato
+Allegato10
 (art. 2–7)
 
 Zone soggette a restrizioni
 1. Bulgaria
-Sono state definite zone soggette a restrizioni le seguenti regioni della Bulgaria:
-Regione
-
-Chaskowo
-Stara Sagora
+Tutto il territorio della Bulgaria è considerato zona soggetta a restrizioni.
 
 2. Grecia
-Sono state definite zone soggette a restrizioni le seguenti unità regionali della Grecia:
+2.1 Sono state definite zone soggette a restrizioni le seguenti regioni della Grecia:
+Regioni
+
+Attica
+Grecia centrale
+Macedonia centrale
+Macedonia orientale e Tracia
+Epiro
+Peloponneso
+Tessaglia
+Grecia occidentale
+Macedonia occidentale
+2.2 Sono state definite zone soggette a restrizioni le seguenti unità regionali della
+Grecia:
 Unità regionale
 
-Chalkidiki
-Drama
-Evros
-Florina
-Imathia
-Kastoria
-Kavala
-Kilkis
-Kozani
 Limnos
-Pella
-Piera
-Rodopi
-Serres
-Thessaloniki
-Xanthi
+
+10
 
 4
+
+Nuovo testo giusta il n. II dell’O dell’USAV del 5 ago. 2016, in vigore dal 9 ago. 2016
+(RU 2016 2811).
