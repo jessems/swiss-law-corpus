@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Fakultativprotokoll vom 18. Dezember 2002 zum Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2015-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20150121/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20150121-de-pdf-a.pdf"
+version: "2016-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20160811/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20160811-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009
 In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 21. Januar 2015)
+(Stand am 11. August 2016)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -96,8 +96,8 @@ Folgenden als «nationaler Präventionsmechanismus» bezeichnet).
 
 SR 0.120
 
-Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprotokoll
+Folter und andere grausame, grausame oder erniedrigende Behandlung
+oder Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -189,8 +189,8 @@ zur Anwendung:
 
 4
 
-Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprotokoll
+Folter und andere grausame, grausame oder erniedrigende Behandlung
+oder Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -285,8 +285,8 @@ arbeitet zur Verhütung von Folter im Allgemeinen mit den zuständigen Organen u
 anderer grausamer, unmenschlicher oder erniedrigender Behandlung oder
 Strafe hinwirken.
 
-Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprotokoll
+Folter und andere grausame, grausame oder erniedrigende Behandlung
+oder Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -392,8 +392,8 @@ der betreffenden Person veröffentlicht werden.
 einen öffentlichen Tätigkeitsbericht vor.
 8
 
-Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprotokoll
+Folter und andere grausame, grausame oder erniedrigende Behandlung
+oder Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -489,8 +489,8 @@ Weise benachteiligt werden.
 
 10
 
-Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprotokoll
+Folter und andere grausame, grausame oder erniedrigende Behandlung
+oder Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -562,8 +562,8 @@ dieses Protokolls wirksam zu fördern.
 
 12
 
-Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprotokoll
+Folter und andere grausame, grausame oder erniedrigende Behandlung
+oder Strafe. Fakultativprotokoll
 
 0.105.1
 
@@ -638,12 +638,12 @@ Abschriften dieses Protokolls.
 
 SR 0.192.120.1
 
-Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprotokoll
-
 0.105.1
 
-Geltungsbereich am 21. Januar 20158
+Folter und andere grausame, grausame oder erniedrigende Behandlung
+oder Strafe. Fakultativprotokoll
+
+Geltungsbereich am 11. August 20168
 Vertragsstaaten
 
 Ratifikation
@@ -655,6 +655,7 @@ Albanien
 Argentinien
 Armenien
 Aserbaidschan*
+Belize
 Benin
 Bolivien
 Bosnien und Herzegowina*
@@ -677,6 +678,7 @@ Guatemala
 Honduras
 Italien
 Kambodscha
+Kap Verde
 Kasachstan*
 Kirgisistan
 Kongo (Kinshasa)
@@ -693,6 +695,7 @@ Luxemburg
 14. September 2006 B
 28. Januar
 2009
+4. September 2015 B
 20. September 2006
 23. Mai
 2006
@@ -730,6 +733,8 @@ Luxemburg
 2013
 30. März
 2007
+1. April
+2016
 22. Oktober
 2008
 29. Dezember 2008 B
@@ -752,6 +757,8 @@ Luxemburg
 2006
 27. Februar
 2009
+4. Oktober
+2015
 20. Oktober
 2006
 22. Juni
@@ -792,6 +799,8 @@ Luxemburg
 2013
 29. April
 2007
+1. Mai
+2016
 21. November 2008
 28. Januar
 2009
@@ -811,7 +820,7 @@ Luxemburg
 
 8
 
-AS 2009 5449, 2010 6407, 2011 4555, 2013 697, 2014 511 und 2015 379.
+AS 2009 5449, 2010 6407, 2011 4555, 2013 697, 2014 511, 2015 379 und 2016 2951.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -837,12 +846,13 @@ Mauritius
 Mazedonien
 Mexiko
 Moldau
+Mongolei
 Montenegro*
 Mosambik
 Nauru
-Neuseelanda
+Neuseeland a
 Nicaragua
-Niederlandeb
+Niederlande b
 Niger
 Nigeria
 Norwegen
@@ -854,6 +864,7 @@ Peru
 Philippinen*
 Polen
 Portugal
+Ruanda
 Rumänien*
 Schweden
 Schweiz
@@ -861,6 +872,7 @@ Senegal
 Serbien
 Slowenien
 Spanien
+Südsudan
 Togo
 Tschechische Republik
 Tunesien
@@ -885,6 +897,8 @@ Uruguay
 2005
 24. Juli
 2006
+12. Februar
+2015
 6. März
 2009
 1. Juli
@@ -913,6 +927,8 @@ Uruguay
 14. September 2005
 15. Januar
 2013
+30. Juni
+2015 B
 2. Juli
 2009
 14. September 2005
@@ -924,6 +940,8 @@ Uruguay
 2007 B
 4. April
 2006
+30. April
+2015 B
 20. Juli
 2010
 10. Juli
@@ -952,6 +970,8 @@ Uruguay
 2006
 23. August
 2006
+14. März
+2015
 5. April
 2009
 31. Juli
@@ -985,6 +1005,8 @@ Uruguay
 2006
 14. Februar
 2013
+30. Juli
+2015
 1. August
 2009
 22. Juni
@@ -998,6 +1020,8 @@ Uruguay
 2007
 22. Juni
 2006
+30. Mai
+2015
 19. August
 2010
 9. August
@@ -1015,8 +1039,10 @@ Uruguay
 
 16
 
-Folter und andere grausame, grausame oder erniedrigende Behandlung oder
-Strafe. Fakultativprotokoll
+0.105.1
+
+Folter und andere grausame, grausame oder erniedrigende Behandlung
+oder Strafe. Fakultativprotokoll
 
 Vertragsstaaten
 
@@ -1039,23 +1065,16 @@ Zypern
 24. Februar
 29. Mai
 
-*
-
-a
-b
-
-0.105.1
-
 2006
 2014
 2009
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Protokoll gilt nicht für Tokelau.
-Für das Königreich in Europa.
+a Das Protokoll gilt nicht für Tokelau.
+b Für das Königreich in Europa.
 
 17
 

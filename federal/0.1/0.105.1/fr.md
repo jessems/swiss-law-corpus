@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocole facultatif du 18 décembre 2002 se rapportant à la Convention contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2015-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20150121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20150121-fr-pdf-a.pdf"
+version: "2016-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20160811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20160811-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 20 mars 20091
 Instrument de ratification suisse déposé le 24 septembre 2009
 Entré en vigueur pour la Suisse le 24 octobre 2009
 
-(Etat le 21 janvier 2015)
+(Etat le 11 août 2016)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -675,7 +675,7 @@ RS 0.192.120.1
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 21 janvier 20157
+Champ d’application le 11 août 20167
 Etats parties
 
 Ratification
@@ -687,6 +687,7 @@ Argentine
 Arménie
 Autriche
 Azerbaïdjan*
+Belize
 Bénin
 Bolivie
 Bosnie et Herzégovine*
@@ -695,6 +696,7 @@ Bulgarie
 Burkina Faso
 Burundi
 Cambodge
+Cap-Vert
 Chili
 Chypre
 Congo (Kinshasa)
@@ -718,8 +720,6 @@ Kirghizistan
 Liban
 Libéria
 Liechtenstein
-Lituanie
-Luxembourg
 
 1er octobre
 4 décembre
@@ -727,6 +727,7 @@ Luxembourg
 14 septembre
 4 décembre
 28 janvier
+4 septembre
 20 septembre
 23 mai
 24 octobre
@@ -735,6 +736,7 @@ Luxembourg
 7 juillet
 18 octobre
 30 mars
+1er avril
 12 décembre
 29 avril
 23 septembre
@@ -758,8 +760,6 @@ Luxembourg
 22 décembre
 22 septembre
 3 novembre
-20 janvier
-19 mai
 
 7
 
@@ -773,6 +773,7 @@ Entrée en vigueur
 2006 A
 2012
 2009
+2015 A
 2006
 2006
 2008
@@ -781,6 +782,7 @@ Entrée en vigueur
 2010
 2013 A
 2007
+2016
 2008
 2009
 2010 A
@@ -804,8 +806,6 @@ Entrée en vigueur
 2008 A
 2004 A
 2006
-2014 A
-2010
 
 22 juin
 3 janvier
@@ -813,6 +813,7 @@ Entrée en vigueur
 14 octobre
 3 janvier
 27 février
+4 octobre
 20 octobre
 22 juin
 23 novembre
@@ -821,6 +822,7 @@ Entrée en vigueur
 6 août
 17 novembre
 29 avril
+1er mai
 11 janvier
 29 mai
 23 octobre
@@ -844,8 +846,6 @@ Entrée en vigueur
 21 janvier
 22 juin
 3 décembre
-19 février
-18 juin
 
 2006
 2009
@@ -853,6 +853,7 @@ Entrée en vigueur
 2006
 2013
 2009
+2015
 2006
 2006
 2008
@@ -861,6 +862,7 @@ Entrée en vigueur
 2010
 2013
 2007
+2016
 2009
 2009
 2010
@@ -884,10 +886,8 @@ Entrée en vigueur
 2009
 2006
 2006
-2014
-2010
 
-RO 2009 5463, 2010 6407, 2011 4555, 2013 697, 2014 511, 2015 379.
+RO 2009 5449, 2010 6407, 2011 4555, 2013 697, 2014 511, 2015 379 et 2016 2951.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -899,6 +899,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lituanie
+Luxembourg
 Macédoine
 Maldives
 Mali
@@ -908,6 +910,7 @@ Maurice
 Mauritanie
 Mexique
 Moldova
+Mongolie
 Monténégro*
 Mozambique
 Nauru
@@ -915,11 +918,11 @@ Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélandea
+Nouvelle-Zélande a
 Pakistan
 Panama
 Paraguay
-Pays-Basb
+Pays-Bas b
 Pérou
 Philippines*
 Pologne
@@ -928,15 +931,20 @@ République tchèque
 Roumanie*
 Royaume-Uni
 Ile de Man
+Rwanda
 Sénégal
 Serbie
 Slovénie
+Soudan du Sud
 Suède
 Suisse
 Togo
 Tunisie
 Turquie
+Ukraine
 
+20 janvier
+19 mai
 13 février
 15 février
 12 mai
@@ -946,6 +954,7 @@ Turquie
 3 octobre
 11 avril
 24 juillet
+12 février
 6 mars
 1er juillet
 24 janvier
@@ -966,19 +975,24 @@ Turquie
 2 juillet
 10 décembre
 24 février
+30 juin
 18 octobre
 26 septembre
 23 janvier
+30 avril
 14 septembre
 24 septembre
 20 juillet
 29 juin
 27 septembre
+19 septembre
 
 0.105.1
 
 Entrée en vigueur
 
+2014 A
+2010
 2009
 2006
 2005
@@ -988,6 +1002,7 @@ Entrée en vigueur
 2012
 2005
 2006
+2015
 2009
 2014 A
 2013 A
@@ -1008,15 +1023,20 @@ Entrée en vigueur
 2009
 2003
 2014
+2015 A
 2006
 2006
 2007 A
+2015 A
 2005
 2009
 2010
 2011 A
 2011
+2006
 
+19 février
+18 juin
 15 mars
 22 juin
 22 juin
@@ -1026,6 +1046,7 @@ Entrée en vigueur
 2 novembre
 22 juin
 23 août
+14 mars
 5 avril
 31 juillet
 23 février
@@ -1046,15 +1067,20 @@ Entrée en vigueur
 1er août
 22 juin
 24 février
+30 juillet
 17 novembre
 26 octobre
 22 février
+30 mai
 22 juin
 24 octobre
 19 août
 29 juillet
 27 octobre
+19 octobre
 
+2014
+2010
 2009
 2006
 2006
@@ -1064,6 +1090,7 @@ Entrée en vigueur
 2012
 2006
 2006
+2015
 2009
 2014
 2013
@@ -1084,14 +1111,17 @@ Entrée en vigueur
 2009
 2006
 2014
+2015
 2006
 2006
 2007
+2015
 2006
 2009
 2010
 2011
 2011
+2006
 
 15
 
@@ -1104,18 +1134,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
-Ukraine
 Uruguay
 
-19 septembre 2006
-8 décembre 2005
+8 décembre
 
-19 octobre
+Entrée en vigueur
+
+2005
+
 22 juin
 
-2006
 2006
 
 * Réserves et déclarations
