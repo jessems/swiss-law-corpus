@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocole du 10 mars 1988 pour la répression d'actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental"
 lang: "fr"
-version: "2014-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20140319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20140319-fr-pdf-a.pdf"
+version: "2016-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20160811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20160811-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 28 septembre 19922
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entré en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 19 mars 2014)
+(Etat le 11 août 2016)
 
 Les Etats Parties au présent Protocole,
 étant parties à la Convention pour la répression d’actes illicites contre la sécurité de
@@ -31,22 +31,21 @@ tenant compte des dispositions de ladite Convention,
 affirmant que les questions qui ne sont pas réglementées par le présent Protocole
 continueront d’être régies par les règles et principes du droit international général,
 sont convenus de ce qui suit:
+
 Art. 1
-1.4 Les dispositions des par. 1 c), d), e), f), g), h) et 2 a) de l’art. 1, celles des art. 2bis,
-5, 5bis et 7 et celles des art. 10 à 16, y compris les art. 11bis, 11ter et 12bis, de la
-Convention pour la répression d’actes illicites contre la sécurité de la navigation
-maritime, telle que modifiée par le Protocole de 2005 relatif à la Convention pour la
+1. Les dispositions des par. 1 c), d), e), f), g), h) et 2 a) de l’art. 1, celles des art. 2bis,
+5, 5bis et 7 et celles des art. 10 à 16, y compris les art. 11bis, 11ter et 12bis, de la Convention pour la répression d’actes illicites contre la sécurité de la navigation maritime, telle que modifiée par le Protocole de 2005 relatif à la Convention pour la
 répression d’actes illicites contre la sécurité de la navigation maritime, s’appliquent
 également mutatis mutandis aux infractions visées aux art. 2, 2bis et 2ter du présent
-Protocole lorsque ces infractions sont commises à bord ou à l’encontre de platesformes fixes situées sur le plateau continental.
-2. Dans les cas où le présent Protocole n’est pas applicable conformément au par.
-1, ses dispositions sont toutefois applicables si l’auteur ou l’auteur présumé de l’infraction est découvert sur le territoire d’un Etat Partie autre que l’Etat dans les eaux
-intérieures ou dans la mer territoriale duquel la plate-forme fixe est située.
+Protocole lorsque ces infractions sont commises à bord ou à l’encontre de platesformes fixes situées sur le plateau continental. 4
+2. Dans les cas où le présent Protocole n’est pas applicable conformément au par. 1,
+ses dispositions sont toutefois applicables si l’auteur ou l’auteur présumé de l’in-
 
 RO 1993 1923; FF 1992 II 1533
 1
 Les Am. du 14 oct. 2005 (RS 0.747.711.1; RO 2010 3345) sont insérés dans le présent
-texte. Ces Am. ne régissent que les rapports entre les Etats les ayant ratifés. Voir par conséquent leur propre champ d’application.
+texte. Ces Am. ne régissent que les rapports entre les Etats les ayant ratifés. Voir par
+conséquent leur propre champ d’application.
 2
 Art. 1 al. 1 let. b de l’AF du 28 sept. 1992 (RO 1993 1909).
 3
@@ -62,6 +61,8 @@ FF 2008 1041).
 
 Navigation
 
+fraction est découvert sur le territoire d’un Etat Partie autre que l’Etat dans les eaux
+intérieures ou dans la mer territoriale duquel la plate-forme fixe est située.
 3. Aux fins du présent Protocole, «plate-forme fixe» désigne une île artificielle, une
 installation ou un ouvrage attaché en permanence au fond de la mer aux fins de
 l’exploration ou de l’exploitation de ressources ou à d’autres fins économiques.
@@ -87,18 +88,17 @@ d)5 place ou fait placer sur une plate-forme fixe, par quelque moyen que ce soit
 un dispositif ou une substance propre à détruire la plate-forme fixe ou de
 nature à compromettre sa sécurité.
 e)6 …
-2.7 Commet également une infraction toute personne qui menace de commettre
-l’une quelconque des infractions visées aux par. 1 b) et c), si cette menace est de
-nature à compromettre la sécurité de la plate-forme fixe, ladite menace étant assortie
-ou non, en vertu du droit interne, d’une condition, afin de contraindre une personne
-physique ou morale à accomplir ou à s’abstenir d’accomplir un acte quelconque.
+2. Commet également une infraction toute personne qui menace de commettre l’une
+quelconque des infractions visées aux par. 1 b) et c), si cette menace est de nature à
+compromettre la sécurité de la plate-forme fixe, ladite menace étant assortie ou non,
+en vertu du droit interne, d’une condition, afin de contraindre une personne physique
+ou morale à accomplir ou à s’abstenir d’accomplir un acte quelconque. 7
 Art. 2bis 8
 Commet une infraction au sens du présent Protocole toute personne qui illicitement
 et délibérément, lorsque cet acte, par sa nature ou son contexte, vise à intimider une
 population ou à contraindre un gouvernement ou une organisation internationale à
 accomplir ou à s’abstenir d’accomplir un acte quelconque:
 a)
-
 5
 
 6
@@ -110,7 +110,6 @@ a)
 
 utilise contre ou à bord d’une plate-forme fixe, ou déverse à partir d’une
 plate-forme fixe, des explosifs, des matières radioactives ou des armes BCN,
-d’une manière qui provoque ou risque de provoquer la mort ou des dommages corporels ou matériels graves; ou
 
 Nouvelle teneur selon l’art. 3 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
 13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3345 3343;
@@ -129,12 +128,14 @@ situées sur le plateau continental. Prot.
 
 0.747.711
 
+d’une manière qui provoque ou risque de provoquer la mort ou des dommages corporels ou matériels graves; ou
 b)
 
 déverse, à partir d’une plate-forme fixe, des hydrocarbures, du gaz naturel
 liquéfié, ou d’autres substances nocives ou potentiellement dangereuses, qui
 ne sont pas visés à l’al. a), en quantités ou concentrations qui provoquent ou
-risquent de provoquer la mort ou des dommages corporels ou matériels graves; ou
+risquent de provoquer la mort ou des dommages corporels ou matériels
+graves; ou
 
 c)
 
@@ -175,22 +176,17 @@ ii) en sachant que le groupe a l’intention de commettre une infraction visée
 à l’art. 2 ou 2bis.
 
 Art. 3
-1.10 Chaque Etat Partie prend les mesures nécessaires pour établir sa compétence
-aux fins de connaître des infractions visées aux art. 2, 2bis et 2ter quand l’infraction
-est commise:
+1. Chaque Etat Partie prend les mesures nécessaires pour établir sa compétence aux
+fins de connaître des infractions visées aux art. 2, 2bis et 2ter quand l’infraction est
+commise:
 a)
 
 9
-
-10
 
 à l’encontre ou à bord d’une plate-forme fixe alors qu’elle se trouve sur le
 plateau continental de cet Etat; ou
 
 Introduit par l’art. 4 al. 2 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3345 3343;
-FF 2008 1041).
-Nouvelle teneur selon l’art. 5 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
 13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3345 3343;
 FF 2008 1041).
 
@@ -201,7 +197,7 @@ b)
 
 Navigation
 
-par un ressortissant de cet Etat.
+par un ressortissant de cet Etat.10
 
 2. Un Etat Partie peut également établir sa compétence aux fins de connaître de
 l’une quelconque de ces infractions:
@@ -219,13 +215,14 @@ c)
 lorsqu’elle est commise dans le but de contraindre cet Etat à accomplir un
 acte quelconque ou à s’en abstenir.
 
-3.11 Tout Etat Partie qui a établi sa compétence pour les cas visés au par. 2 en informe le Secrétaire général. Si ledit Etat Partie annule ensuite cette compétence, il en
-informe le Secrétaire général.
-4.12 Chaque Etat Partie prend les mesures nécessaires pour établir sa compétence
-aux fins de connaître des infractions visées aux art. 2, 2bis et 2ter dans les cas où
-l’auteur présumé de l’infraction se trouve sur son territoire et où il ne l’extrade pas
-vers l’un quelconque des Etats Parties qui ont établi leur compétence conformément
-aux par. 1 et 2.
+3. Tout Etat Partie qui a établi sa compétence pour les cas visés au par. 2 en informe
+le Secrétaire général. Si ledit Etat Partie annule ensuite cette compétence, il en
+informe le Secrétaire général. 11
+4. Chaque Etat Partie prend les mesures nécessaires pour établir sa compétence aux
+fins de connaître des infractions visées aux art. 2, 2bis et 2ter dans les cas où l’auteur
+présumé de l’infraction se trouve sur son territoire et où il ne l’extrade pas vers l’un
+quelconque des Etats Parties qui ont établi leur compétence conformément aux
+par. 1 et 2. 12
 5. Le présent Protocole n’écarte aucune compétence pénale exercée conformément à
 la législation nationale.
 Art. 4
@@ -242,8 +239,8 @@ Les clauses finales du Protocole de 2005 pour la répression d’actes illicites
 sécurité des plates-formes fixes situées sur le plateau continental sont les art. 8 à 13
 du Protocole de 2005 relatif au Protocole pour la répression d’actes illicites contre la
 sécurité des plates-formes fixes situées sur le plateau continental. Dans le présent
-Protocole, les références aux Etats Parties sont considérées comme des références
-aux Etats Parties au Protocole de 2005.
+
+10
 
 11
 
@@ -253,6 +250,9 @@ aux Etats Parties au Protocole de 2005.
 
 4
 
+Nouvelle teneur selon l’art. 5 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
+13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3345 3343;
+FF 2008 1041).
 Nouvelle teneur selon l’art. 5 al. 2 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
 13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3345 3343;
 FF 2008 1041).
@@ -267,6 +267,8 @@ situées sur le plateau continental. Prot.
 
 0.747.711
 
+Protocole, les références aux Etats Parties sont considérées comme des références
+aux Etats Parties au Protocole de 2005.
 Art. 5
 1. Le présent Protocole est ouvert le 10 mars 1988 à Rome et, du 14 mars 1988 au
 9 mars 1989, au Siège de l’Organisation maritime internationale (dénommée ciaprès «l’Organisation»), à la signature de tout Etat qui a signé la Convention. Il reste
@@ -304,14 +306,13 @@ auprès du Secrétaire général.
 3. La dénonciation prend effet un an après la date à laquelle le Secrétaire général a
 reçu l’instrument de dénonciation ou à l’expiration de tout délai plus long énoncé
 dans cet instrument.
-4. Une dénonciation de la Convention par un Etat Partie est réputée être une dénonciation du présent Protocole par cette Partie.
-
 5
 
 0.747.711
 
 Navigation
 
+4. Une dénonciation de la Convention par un Etat Partie est réputée être une dénonciation du présent Protocole par cette Partie.
 Art. 8
 1. Une conférence peut être convoquée par l’Organisation en vue de réviser ou de
 modifier le présent Protocole.
@@ -368,11 +369,12 @@ Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 
 Navigation
 
-Champ d'application le 19 mars 201415
+Champ d’application le 11 août 201615
 Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
 Afghanistan
 Afrique du Sud
@@ -408,11 +410,9 @@ Chili
 Chine*
 Chypre
 Comores
+Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
-Croatie
-Cuba*
 
 23 septembre
 8 juillet
@@ -448,11 +448,9 @@ Cuba*
 20 août
 2 février
 6 mars
+28 mai
 10 juin
 25 mars
-23 mars
-18 mars
-20 novembre
 
 15
 
@@ -494,11 +492,9 @@ Entrée en vigueur
 1991
 2000 A
 2008 A
+2015 A
 2003
 2003
-2012 A
-2005 A
-2001 A
 
 22 décembre
 6 octobre
@@ -534,11 +530,9 @@ Entrée en vigueur
 1er mars
 2 mai
 4 juin
+26 août
 8 septembre
 23 juin
-21 juin
-16 novembre
-18 février
 
 2003
 2005
@@ -574,28 +568,27 @@ Entrée en vigueur
 1992
 2000
 2008
+2015
 2003
 2003
-2012
-2005
-2002
 
-RO 1993 1928, 2002 3839, 2004 2755, 2005 4441, 2008 101, 2010 2297, 2014 765.
+RO 1993 1923, 2002 3839, 2004 2755, 2005 4441, 2008 101, 2010 2297, 2014 765 et
+2016 2961.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 Répression d’actes illicites contre la sécurité des plates-formes fixes
 situées sur le plateau continental. Prot.
 
-0.747.711
-
 Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
-Entrée en vigueur
-
+Côte d’Ivoire
+Croatie
+Cuba*
 Danemark*
 Djibouti
 Dominique
@@ -636,89 +629,102 @@ Kiribati
 Koweït
 Laos
 Lesotho
-Lettonie
-Liban
-Libéria
-Libye
 
+23 mars
+18 mars
+20 novembre
 25 août
-1995
 9 juin
-2004 A
 12 octobre
-2004 A
 8 janvier
-1993
-7 décembre 2000 A
-15 septembre 2005 A
+7 décembre
+15 septembre
 10 mars
-2003 A
 7 juillet
-1989
 28 janvier
-2004 A
-6 décembre 1994
+6 décembre
 21 mai
-2008 A
 28 avril
-2000 A
-2 décembre 1991
+2 décembre
 1er août
-2006 A
-1er novembre 2002 A
+1er novembre
 11 juin
-1993
 9 janvier
-2002 A
 26 août
-2009 A
 1er février
-2005 A
 14 janvier
-2004 A
 14 octobre
-2008 A
 30 janvier
-2003 A
 17 mai
-2005 A
-9 novembre 1989
+9 novembre
 16 octobre
-1995 A
 15 octobre
-1999 A
 30 octobre
-2009 A
-10 septembre 2004 A
+10 septembre
 28 mai
-2002 A
 6 janvier
-2009
 26 janvier
-1990
 19 août
-2005
 24 avril
-1998 A
 2 juillet
-2004
-24 novembre 2003 A
+24 novembre
 21 janvier
-2002 A
-17 novembre 2005 A
+17 novembre
 30 juin
-2003 A
 20 mars
-2012 A
 25 juin
-2013 A
-4 décembre 2002 A
-16 décembre 1994 A
-5 octobre
-1995
-8 août
-2002 A
 
+0.747.711
+
+Entrée en vigueur
+
+2012 A
+2005 A
+2001 A
+1995
+2004 A
+2004 A
+1993
+2000 A
+2005 A
+2003 A
+1989
+2004 A
+1994
+2008 A
+2000 A
+1991
+2006 A
+2002 A
+1993
+2002 A
+2009 A
+2005 A
+2004 A
+2008 A
+2003 A
+2005 A
+1989
+1995 A
+1999 A
+2009 A
+2004 A
+2002 A
+2009
+1990
+2005
+1998 A
+2004
+2003 A
+2002 A
+2005 A
+2003 A
+2012 A
+2013 A
+
+21 juin
+16 novembre
+18 février
 23 novembre
 7 septembre
 10 janvier
@@ -759,11 +765,10 @@ Libye
 28 septembre
 18 juin
 23 septembre
-4 mars
-16 mars
-3 janvier
-6 novembre
 
+2012
+2005
+2002
 1995
 2004
 2005
@@ -804,10 +809,6 @@ Libye
 2003
 2012
 2013
-2003
-1995
-1996
-2002
 9
 
 0.747.711
@@ -818,7 +819,12 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
+Lettonie
+Liban
+Libéria
+Libye
 Liechtenstein
 Lituanie
 Luxembourg
@@ -842,6 +848,7 @@ Namibie
 Nauru
 Nicaragua
 Niger
+Nigéria
 Nioué
 Norvège
 Nouvelle-Zélande
@@ -858,13 +865,11 @@ Pologne
 Portugal
 Qatar
 République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
-Ile de Man
-Russie
-Sainte-Lucie
 
+4 décembre
+16 décembre
+5 octobre
+8 août
 8 novembre
 30 janvier
 5 janvier
@@ -888,6 +893,7 @@ Sainte-Lucie
 11 août
 4 juillet
 30 août
+18 juin
 22 juin
 18 avril
 10 juin
@@ -904,17 +910,15 @@ Sainte-Lucie
 5 janvier
 18 septembre
 12 août
-10 décembre
-2 juin
-3 mai
-8 février
-4 mai
-20 mai
 
 10
 
 Entrée en vigueur
 
+2002 A
+1994 A
+1995
+2002 A
 2002 A
 2003 A
 2011 A
@@ -938,6 +942,7 @@ Entrée en vigueur
 2005 A
 2007 A
 2006 A
+2015
 2009 A
 1991
 1999
@@ -954,89 +959,96 @@ Entrée en vigueur
 1996 A
 2003 A
 2009 A
-2004
-1993 A
-1991
-1999
-2001
-2004 A
 
-6 février
-2003
-30 avril
-2003
-5 avril
-2011
-5 novembre 2007
-14 décembre 2006
-10 avril
-2014
-26 mai
-2014
-28 juillet
-2002
-18 février
-2002
-8 avril
-2002
-1er novembre 2004
-16 avril
-2008
-11 août
-1994
-9 janvier
-2006
-25 avril
-2002
-20 février
-2006
-3 juin
-2006
-8 avril
-2003
-18 décembre 2003
-6 décembre 2005
-9 novembre 2005
-2 octobre
-2007
-28 novembre 2006
-20 septembre 2009
-1er mars
-1992
-8 septembre 1999
-1er mars
-1992
-24 décembre 2000
-19 décembre 2000
 4 mars
-2002
-1er octobre 2002
-10 février
-2005
-3 juin
-1992
-17 octobre
-2001
+16 mars
+3 janvier
+6 novembre
+6 février
+30 avril
 5 avril
-2004
+5 novembre
+14 décembre
+10 avril
+26 mai
+28 juillet
+18 février
+8 avril
+1er novembre
+16 avril
+11 août
+9 janvier
+25 avril
+20 février
+3 juin
+8 avril
+18 décembre
+6 décembre
+9 novembre
+2 octobre
+28 novembre
+18 septembre
+20 septembre
 1er mars
-1992
+8 septembre
+1er mars
+24 décembre
+19 décembre
+4 mars
+1er octobre
+10 février
+3 juin
+17 octobre
+5 avril
+1er mars
 4 avril
+17 décembre
+10 novembre
+
+2003
+1995
 1996
-17 décembre 2003
-10 novembre 2009
-10 mars
-2005
-31 août
-1993
-1er mars
-1992
-7 mai
-1999
-2 août
-2001
-18 août
+2002
+2003
+2003
+2011
+2007
+2006
+2014
+2014
+2002
+2002
+2002
 2004
+2008
+1994
+2006
+2002
+2006
+2006
+2003
+2003
+2005
+2005
+2007
+2006
+2015
+2009
+1992
+1999
+1992
+2000
+2000
+2002
+2002
+2005
+1992
+2001
+2004
+1992
+1996
+2003
+2009
 
 Répression d’actes illicites contre la sécurité des plates-formes fixes
 situées sur le plateau continental. Prot.
@@ -1045,12 +1057,22 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
+République tchèque
+Roumanie
+Royaume-Uni
+Ile de Man
+Jersey
+Russie
+Sainte-Lucie
+Saint-Marin
 Saint-Vincent-et-les Grenadines
 Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
+Singapour
 Slovaquie
 Slovénie
 Soudan
@@ -1071,11 +1093,20 @@ Vanuatu
 Vietnam
 Yémen
 
+10 décembre
+2 juin
+3 mai
+8 février
+17 octobre
+4 mai
+20 mai
+15 décembre
 9 octobre
 5 mai
 9 août
 2 mars
 24 janvier
+12 août
 8 décembre
 18 juillet
 22 mai
@@ -1096,17 +1127,24 @@ Yémen
 12 juillet
 30 juin
 
-*
-
 0.747.711
 
 Entrée en vigueur
 
+2004
+1993 A
+1991
+1999
+2014
+2001
+2004 A
+2014 A
 2001 A
 2006 A
 2004 A
 2005 A
 1989
+2015 A
 2000 A
 2003 A
 2000 A
@@ -1127,11 +1165,20 @@ Entrée en vigueur
 2002 A
 2000 A
 
+10 mars
+31 août
+1er mars
+7 mai
+17 octobre
+2 août
+18 août
+15 mars
 7 janvier
 3 août
 7 novembre
 31 mai
 1er mars
+10 novembre
 8 mars
 16 octobre
 20 août
@@ -1152,11 +1199,20 @@ Entrée en vigueur
 10 octobre
 28 septembre
 
+2005
+1993
+1992
+1999
+2014
+2001
+2004
+2015
 2002
 2006
 2004
 2005
 1992
+2015
 2000
 2003
 2000
@@ -1177,11 +1233,10 @@ Entrée en vigueur
 2002
 2000
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
 consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
-www.imo.org/ ou obtenus à la DDIP/DFAE, Section des traités internationaux,
-3003 Berne.
+www.imo.org ou obtenus à la DDIP/DFAE, Section des traités internationaux, 3003 Berne.
 
 11
 
