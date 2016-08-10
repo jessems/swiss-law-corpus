@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convention du 10 mars 1988 pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2014-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20140319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20140319-fr-pdf-a.pdf"
+version: "2016-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20160811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20160811-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19922
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entrée en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 19 mars 2014)
+(Etat le 11 août 2016)
 
 Les Etats Parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies3 concernant le maintien de la paix et de la sécurité internationales et le développement de
@@ -43,8 +43,7 @@ unilatéralement et en collaboration avec les autres Etats, ainsi qu’aux organ
 spéciale à toutes les situations – notamment le colonialisme, le racisme, les situaRO 1993 1910; FF 1992 II 1533
 1
 Les Am. du 14 oct. 2005 (RS 0.747.712; RO 2010 3355) sont insérés dans le présent
-texte. Ces Am. ne régissent que les rapports entre les Etats les ayant ratifés. Voir par
-conséquent leur propre champ d’application.
+texte. Ces Am. ne régissent que les rapports entre les Etats les ayant ratifés. Voir par conséquent leur propre champ d’application.
 2
 Art. 1 al.1 let. a de l’AF du 28 sept. 1992 (RO 1993 1909).
 3
@@ -80,6 +79,7 @@ Convention continueront d’être régies par les règles et principes du droit 
 reconnaissant la nécessité pour tous les Etats, dans la lutte contre les actes illicites
 contre la sécurité de navigation maritime, de respecter strictement les règles et principes du droit international général,
 sont convenus de ce qui suit:
+
 Art. 14
 (1) Aux fins de la présente Convention:
 a)
@@ -92,8 +92,8 @@ a)
 n’est pas attaché en permanence au fond de la mer, y compris les engins à
 portance dynamique, les engins submersibles ou tout autre engin flottant.
 
-Nouvelle teneur selon l’art. 2 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le 13 juin
-2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+Nouvelle teneur selon l’art. 2 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 
 Répression d’actes illicites contre la sécurité de la navigation maritime. Conv.
@@ -144,15 +144,15 @@ e)
 
 «Produit chimique toxique» s’entend de tout produit chimique qui, par son
 action chimique sur des processus biologiques, peut provoquer chez les êtres
-humains ou les animaux la mort, une incapacité temporaire ou des domma3
+humains ou les animaux la mort, une incapacité temporaire ou des dom3
 
 0.747.71
 
 Navigation
 
-ges permanents. Cela comprend tous les produits chimiques de ce type, quels
-qu’en soient l’origine ou le mode de fabrication, qu’ils soient obtenus dans
-des installations, dans des munitions ou ailleurs.
+mages permanents. Cela comprend tous les produits chimiques de ce type,
+quels qu’en soient l’origine ou le mode de fabrication, qu’ils soient obtenus
+dans des installations, dans des munitions ou ailleurs.
 f)
 
 «Précurseur» s’entend de tout réactif chimique qui entre à un stade quelconque dans la fabrication d’un produit chimique toxique, quel que soit le
@@ -212,8 +212,8 @@ période de conflit armé, au sens donné à ces termes en droit international h
 4
 
 RS 0.732.011
-Introduit par l’art. 3 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353; FF 2008 1041).
+Introduit par l’art. 3 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en
+vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353; FF 2008 1041).
 
 Répression d’actes illicites contre la sécurité de la navigation maritime. Conv.
 
@@ -222,8 +222,7 @@ Répression d’actes illicites contre la sécurité de la navigation maritime. 
 Etat dans l’exercice de leurs fonctions officielles, en tant qu’elles sont régies par
 d’autres règles de droit international.
 3. Aucune disposition de la présente Convention ne porte atteinte aux droits, obligations et responsabilités qui découlent du Traité sur la non-prolifération des armes
-nucléaires7, conclu à Washington, Londres et Moscou le 1er juillet 1968, de la
-Convention sur l’interdiction de la mise au point, de la fabrication et du stockage des
+nucléaires7, conclu à Washington, Londres et Moscou le 1er juillet 1968, de la Convention sur l’interdiction de la mise au point, de la fabrication et du stockage des
 armes bactériologiques (biologiques) ou à toxines et sur leur destruction8, conclue à
 Washington, Londres et Moscou le 10 avril 1972 ou de la Convention sur l’interdiction de la mise au point, de la fabrication, du stockage et de l’emploi des armes
 chimiques et sur leur destruction9, conclue à Paris le 13 janvier 1993, pour les Etats
@@ -262,7 +261,9 @@ f)
 communique une information qu’elle sait être fausse et, de ce fait, compromet la sécurité de la navigation d’un navire.
 
 g)11 …
-
+2. Commet également une infraction toute personne qui menace de commettre l’une
+quelconque des infractions visées aux par. 1 b), c) et e), si cette menace est de nature
+à compromettre la sécurité de la navigation du navire en question, ladite menace
 7
 8
 9
@@ -274,7 +275,7 @@ RS 0.515.03
 RS 0.515.07
 RS 0.515.08
 Nouvelle teneur selon l’art. 4 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 Abrogée par l’art. 4 al. 3 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le 13 juin 2008
 et avec effet pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353; FF 2008 1041).
@@ -285,11 +286,9 @@ et avec effet pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353; FF 2008
 
 Navigation
 
-2.12 Commet également une infraction toute personne qui menace de commettre
-l’une quelconque des infractions visées aux par. 1 b), c) et e), si cette menace est de
-nature à compromettre la sécurité de la navigation du navire en question, ladite
-menace étant assortie ou non, en vertu du droit interne, d’une condition, afin de
-contraindre une personne physique ou morale à accomplir ou à s’abstenir d’accomplir un acte quelconque.
+étant assortie ou non, en vertu du droit interne, d’une condition, afin de contraindre
+une personne physique ou morale à accomplir ou à s’abstenir d’accomplir un acte
+quelconque.12
 Art. 3bis 13
 1. Commet une infraction au sens de la présente Convention toute personne qui
 illicitement et délibérément:
@@ -321,27 +320,27 @@ b)
 
 transporte à bord d’un navire:
 i) des explosifs ou des matières radioactives, en sachant que ceux-ci sont
-destinés à provoquer ou à menacer de provoquer la mort, des dommages corporels ou matériels graves, ladite menace étant assortie ou non,
-en vertu du droit interne, d’une condition, afin d’intimider une population ou de contraindre un gouvernement ou une organisation internationale à accomplir ou à s’abstenir d’accomplir un acte quelconque, ou
+destinés à provoquer ou à menacer de provoquer la mort, des dommages corporels ou matériels graves, ladite menace étant assortie ou
+non, en vertu du droit interne, d’une condition, afin d’intimider une population ou de contraindre un gouvernement ou une organisation internationale à accomplir ou à s’abstenir d’accomplir un acte quelconque,
+ou
 ii) toute arme BCN, en sachant qu’il s’agit d’une arme BCN au sens de
 l’art. 1, ou
-iii) des matières brutes ou produits fissiles spéciaux, équipements ou matières spécialement conçus ou préparés pour le traitement, l’utilisation ou
+iii) des matières brutes ou produits fissiles spéciaux, équipements ou matières spécialement conçus ou préparés pour le traitement, l’utilisation
+ou la production de produits fissiles spéciaux, en sachant que ces matières, produits ou équipements sont destinés à une activité explosive
 
 Nouvelle teneur selon l’art. 4 al. 4 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 Introduit par l’art. 4 al. 5 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 
 Répression d’actes illicites contre la sécurité de la navigation maritime. Conv.
 
 0.747.71
 
-la production de produits fissiles spéciaux, en sachant que ces matières,
-produits ou équipements sont destinés à une activité explosive nucléaire
-ou à toute autre activité nucléaire non soumise à des garanties en vertu
-d’un accord de garanties généralisées de l’AIEA, ou
+nucléaire ou à toute autre activité nucléaire non soumise à des garanties
+en vertu d’un accord de garanties généralisées de l’AIEA, ou
 iv) des équipements, matières ou logiciels ou des technologies connexes
 qui contribuent de manière significative à la conception, la fabrication
 ou au lancement d’une arme BCN, en ayant l’intention de les utiliser à
@@ -389,10 +388,10 @@ tente de commettre une infraction visée au par. 1 de l’art. 3, au par. 1 a) i
 ou iii) de l’art. 3bis ou à l’al. a) du présent article; ou
 
 Introduit par l’art. 4 al. 6 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 Introduit par l’art. 4 al. 7 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 
 7
@@ -448,10 +447,10 @@ cette qualité, commis une infraction visée par la présente Convention. Cette 
 8
 
 Nouvelle teneur selon l’art. 5 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 Introduit par l’art. 5 al. 2 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 
 Répression d’actes illicites contre la sécurité de la navigation maritime. Conv.
@@ -495,12 +494,14 @@ c)
 lorsqu’elle est commise dans le but de contraindre cet Etat à accomplir un
 acte quelconque ou à s’en abstenir.
 
-3.19 Tout Etat Partie qui a établi sa compétence pour les cas visés au par. 2 en informe le Secrétaire général. Si ledit Etat Partie annule ensuite cette compétence, il en
-informe le Secrétaire général.
-4.20 Chaque Etat Partie prend les mesures nécessaires pour établir sa compétence
-aux fins de connaître des infractions visées aux art. 3, 3bis, 3ter et 3quater dans les cas
-où l’auteur présumé de l’infraction se trouve sur son territoire et où il ne l’extrade
-pas vers l’un quelconque des Etats Parties qui ont établi leur compétence conformément aux par. 1 et 2 du présent article.
+3. Tout Etat Partie qui a établi sa compétence pour les cas visés au par. 2 en informe
+le Secrétaire général. Si ledit Etat Partie annule ensuite cette compétence, il en
+informe le Secrétaire général.19
+4. Chaque Etat Partie prend les mesures nécessaires pour établir sa compétence aux
+fins de connaître des infractions visées aux art. 3, 3bis, 3ter et 3quater dans les cas où
+l’auteur présumé de l’infraction se trouve sur son territoire et où il ne l’extrade pas
+vers l’un quelconque des Etats Parties qui ont établi leur compétence conformément
+aux par. 1 et 2 du présent article.20
 5. La présente Convention n’écarte aucune compétence pénale exercée conformément à la législation nationale.
 
 18
@@ -510,13 +511,13 @@ pas vers l’un quelconque des Etats Parties qui ont établi leur compétence co
 20
 
 Nouvelle teneur selon l’art. 6 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 Nouvelle teneur selon l’art. 6 al. 2 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 Nouvelle teneur selon l’art. 6 al. 3 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 
 9
@@ -555,29 +556,28 @@ au par. 1 de l’art. 6 et, s’il le juge opportun, tous autres Etats intéress
 procède à l’enquête à titre préliminaire visée au par. 2 du présent article en communique rapidement les conclusions auxdits Etats et leur indique s’il entend exercer sa
 compétence.
 Art. 8
-1.21 Le capitaine d’un navire d’un Etat Partie (l’«Etat du pavillon») peut remettre
-aux autorités de tout autre Etat Partie (l’«Etat destinataire») toute personne dont elle
-a des raisons sérieuses de penser qu’elle a commis une infraction visée à l’art. 3, 3bis,
-3ter ou 3quater.
+1. Le capitaine d’un navire d’un Etat Partie (l’«Etat du pavillon») peut remettre aux
+autorités de tout autre Etat Partie (l’«Etat destinataire») toute personne dont elle a
+des raisons sérieuses de penser qu’elle a commis une infraction visée à l’art. 3, 3bis,
+3ter ou 3quater.21
 2. L’Etat du pavillon veille à ce que le capitaine de son navire soit tenu, lorsque cela
 est possible dans la pratique et si possible avant d’entrer dans la mer territoriale de
-l’Etat destinataire avec à son bord toute personne qu’il se propose de remettre
-conformément aux dispositions du par. 1, de notifier aux autorités de l’Etat destinataire son intention de remettre cette personne et les raisons qui motivent cette décision.
-
+l’Etat destinataire avec à son bord toute personne qu’il se propose de remettre conformément aux dispositions du par. 1, de notifier aux autorités de l’Etat destinataire
+son intention de remettre cette personne et les raisons qui motivent cette décision.
+3. L’Etat destinataire accepte la remise de ladite personne, sauf s’il a des raisons de
+croire que la Convention ne s’applique pas aux faits qui motivent la remise, et agit
 21
 
 10
 
 Nouvelle teneur selon l’art. 8 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 
 Répression d’actes illicites contre la sécurité de la navigation maritime. Conv.
 
 0.747.71
 
-3. L’Etat destinataire accepte la remise de ladite personne, sauf s’il a des raisons de
-croire que la Convention ne s’applique pas aux faits qui motivent la remise, et agit
 conformément aux dispositions de l’art. 7. Tout refus de recevoir une personne doit
 être motivé.
 4. L’Etat du pavillon veille à ce que le capitaine de son navire soit tenu de communiquer aux autorités de l’Etat destinataire les éléments de preuve ayant trait à
@@ -613,10 +613,11 @@ Etat Partie («la Partie requérante») ont affaire à un navire qui bat le pavi
 montre les marques d’immatriculation d’un autre Etat («la première Partie»), et qui
 se trouve au large de la mer territoriale d’un Etat, quel qu’il soit, alors que la Partie
 requérante a des raisons sérieuses de soupçonner que le navire ou une personne à
+bord du navire a été, est ou est sur le point d’être impliqué dans la commission d’une
 22
 
 Introduit par l’art. 8 al. 2 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 
 11
@@ -625,7 +626,6 @@ FF 2008 1041).
 
 Navigation
 
-bord du navire a été, est ou est sur le point d’être impliqué dans la commission d’une
 infraction visée à l’art. 3, 3bis, 3ter ou 3quater, et que la Partie requérante souhaite
 arraisonner le navire:
 a)
@@ -649,8 +649,7 @@ qu’il pourrait imposer conformément au par. 7, ou
 ii) procède à l’arraisonnement et à la fouille avec ses propres agents de la
 force publique ou autres agents, ou
 iii) procède à l’arraisonnement et à la fouille en liaison avec la Partie
-requérante, sous réserve de toute condition qu’il pourrait imposer
-conformément au par. 7, ou
+requérante, sous réserve de toute condition qu’il pourrait imposer conformément au par. 7, ou
 iv) refuse d’autoriser un arraisonnement et une fouille.
 La Partie requérante ne doit pas arraisonner le navire, ni prendre les mesures
 décrites à l’al. 5 b) sans l’autorisation expresse de l’Etat du pavillon.
@@ -658,7 +657,8 @@ décrites à l’al. 5 b) sans l’autorisation expresse de l’Etat du pavillon
 d)
 
 En déposant ou après avoir déposé son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, un Etat Partie peut notifier au Secrétaire
-général qu’à l’égard des navires battant son pavillon ou montrant ses marques d’immatriculation, la Partie requérante a reçu l’autorisation d’arraisonner et de fouiller le navire, sa cargaison et les personnes à bord, et
+général qu’à l’égard des navires battant son pavillon ou montrant ses
+marques d’immatriculation, la Partie requérante a reçu l’autorisation d’arraisonner et de fouiller le navire, sa cargaison et les personnes à bord, et
 d’interroger les personnes à bord, afin de trouver et d’examiner le document
 de nationalité et de déterminer si une infraction visée à l’art. 3, 3bis, 3ter ou
 3quater a été, est en train ou est sur le point d’être commise, si la première
@@ -668,7 +668,8 @@ l’accusé de réception d’une demande de confirmation de la nationalité.
 e)
 
 En déposant ou après avoir déposé son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, un Etat Partie peut notifier au Secrétaire
-général qu’à l’égard des navires battant son pavillon ou montrant ses marques d’immatriculation, la Partie requérante est autorisée à arraisonner et
+général qu’à l’égard des navires battant son pavillon ou montrant ses
+marques d’immatriculation, la Partie requérante est autorisée à arraisonner et
 fouiller un navire, sa cargaison et les personnes à bord, et à interroger les
 personnes à bord afin de déterminer si une infraction visée à l’art. 3, 3bis, 3ter
 ou 3quater a été, est en train ou est sur le point d’être commise.
@@ -731,7 +732,8 @@ Navigation
 v)
 
 tient dûment compte de la nécessité de ne pas porter préjudice aux intérêts commerciaux ou juridiques de l’Etat du pavillon;
-vi) veille, dans la limite des moyens disponibles, à ce que toute mesure prise à l’égard du navire ou de sa cargaison soit écologiquement rationnelle compte tenu des circonstances;
+vi) veille, dans la limite des moyens disponibles, à ce que toute mesure
+prise à l’égard du navire ou de sa cargaison soit écologiquement rationnelle compte tenu des circonstances;
 vii) veille à ce que les personnes à bord contre lesquelles des poursuites
 pourraient être entamées au titre de l’une quelconque des infractions
 visées à l’art. 3, 3bis, 3ter ou 3quater, bénéficient des mesures de protection prévues au par. 2 de l’art. 10, quel que soit le lieu où elles se trouvent;
@@ -831,30 +833,30 @@ l’action pénale selon une procédure conforme à la législation de cet Etat.
 Navigation
 
 rités prennent leur décision dans les mêmes conditions que pour toute autre infraction de caractère grave conformément aux lois de cet Etat.
-2.23 Toute personne placée en détention ou contre laquelle toute autre mesure est
-prise ou procédure engagée en vertu de la présente Convention se voit garantir un
-traitement équitable et, en particulier, jouit de tous les droits et bénéficie de toutes
-les garanties prévus par la législation de l’Etat sur le territoire duquel elle se trouve
-et les dispositions applicables du droit international, y compris celles qui ont trait
-aux droits de l’homme.
+2. Toute personne placée en détention ou contre laquelle toute autre mesure est prise
+ou procédure engagée en vertu de la présente Convention se voit garantir un traitement équitable et, en particulier, jouit de tous les droits et bénéficie de toutes les
+garanties prévus par la législation de l’Etat sur le territoire duquel elle se trouve et
+les dispositions applicables du droit international, y compris celles qui ont trait aux
+droits de l’homme.23
 Art. 11
-1.24 Les infractions visées aux art. 3, 3bis, 3ter et 3quater sont de plein droit considérées comme cas d’extradition dans tout traité d’extradition existant entre Etats Parties. Les Etats Parties s’engagent à considérer ces infractions comme cas
-d’extradition dans tout traité d’extradition qu’ils pourront conclure entre eux par la
-suite.
-2.25 Un Etat Partie qui subordonne l’extradition à l’existence d’un traité a la faculté,
+1. Les infractions visées aux art. 3, 3bis, 3ter et 3quater sont de plein droit considérées
+comme cas d’extradition dans tout traité d’extradition existant entre Etats Parties.
+Les Etats Parties s’engagent à considérer ces infractions comme cas d’extradition
+dans tout traité d’extradition qu’ils pourront conclure entre eux par la suite.24
+2. Un Etat Partie qui subordonne l’extradition à l’existence d’un traité a la faculté,
 lorsqu’il reçoit une demande d’extradition d’un autre Etat Partie avec lequel il n’est
 pas lié par un traité d’extradition, de considérer la présente Convention comme
 constituant la base juridique de l’extradition en ce qui concerne les infractions visées
-aux art. 3, 3bis, 3ter et 3quater. L’extradition est assujettie aux autres conditions prévues par la législation de l’Etat Partie requis.
-3.26 Les Etats Parties qui ne subordonnent pas l’extradition à l’existence d’un traité
+aux art. 3, 3bis, 3ter et 3quater. L’extradition est assujettie aux autres conditions prévues par la législation de l’Etat Partie requis.25
+3. Les Etats Parties qui ne subordonnent pas l’extradition à l’existence d’un traité
 reconnaissent les infractions visées aux art. 3, 3bis, 3ter et 3quater comme cas d’extradition entre eux, sans préjudice des conditions prévues par la législation de l’Etat
-Partie requis.
-4.27 Si nécessaire, les infractions visées aux art. 3, 3bis, 3ter et 3quater sont réputées,
-aux fins d’extradition entre Etats Parties, avoir été commises tant au lieu de leur
-perpétration qu’en un lieu relevant de la juridiction de l’Etat Partie qui demande
-l’extradition.
+Partie requis.26
+4. Si nécessaire, les infractions visées aux art. 3, 3bis, 3ter et 3quater sont réputées, aux
+fins d’extradition entre Etats Parties, avoir été commises tant au lieu de leur perpétration qu’en un lieu relevant de la juridiction de l’Etat Partie qui demande
+l’extradition.27
 5. Un Etat Partie qui reçoit plus d’une demande d’extradition émanant d’Etats qui
 ont établi leur compétence conformément aux dispositions de l’art. 7 et qui décide de
+ne pas engager des poursuites tient dûment compte, lorsqu’il choisit l’Etat vers
 23
 
 24
@@ -868,26 +870,25 @@ ont établi leur compétence conformément aux dispositions de l’art. 7 et qui
 16
 
 Nouvelle teneur selon l’art. 9 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 Nouvelle teneur selon l’art. 10 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355;
 FF 2008 1041).
 Nouvelle teneur selon l’art. 10 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 Nouvelle teneur selon l’art. 10 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 Nouvelle teneur selon l’art. 10 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 
 Répression d’actes illicites contre la sécurité de la navigation maritime. Conv.
 
 0.747.71
 
-ne pas engager des poursuites tient dûment compte, lorsqu’il choisit l’Etat vers
 lequel l’auteur ou l’auteur présumé de l’infraction doit être extradé, des intérêts et
 responsabilités de l’Etat Partie dont le navire battait le pavillon au moment de la
 perpétration de l’infraction.
@@ -897,8 +898,7 @@ compte de la question de savoir si cette personne peut exercer ses droits, tels 
 prévus au par. 3 de l’art. 7, dans l’Etat requérant.
 7. S’agissant des infractions définies dans la présente Convention, les dispositions
 de tous les traités et accords d’extradition conclus entre Etats Parties sont modifiées
-entre Etats Parties dans la mesure où elles sont incompatibles avec la présente
-Convention.
+entre Etats Parties dans la mesure où elles sont incompatibles avec la présente Convention.
 Art. 11bis 28
 Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats Parties, aucune des infractions visées à l’art. 3, 3bis, 3ter ou 3quater n’est considérée comme une
 infraction politique, comme une infraction connexe à une infraction politique ou
@@ -912,25 +912,21 @@ une obligation d’extradition ou d’entraide judiciaire, si l’Etat Partie re
 raisons sérieuses de penser que la demande d’extradition pour les infractions visées à
 l’art. 3, 3bis, 3ter ou 3quater ou la demande d’entraide concernant de telles infractions a
 été présentée aux fins de poursuivre ou de punir une personne pour des raisons
-tenant à sa race, sa religion, sa nationalité, son origine ethnique, ses opinions politiques ou son sexe, ou que faire droit à la demande porterait préjudice à la situation de
-cette personne pour l’une quelconque de ces raisons.
+tenant à sa race, sa religion, sa nationalité, son origine ethnique, ses opinions politiques ou son sexe, ou que faire droit à la demande porterait préjudice à la situation
+de cette personne pour l’une quelconque de ces raisons.
 Art. 12
-1.30 Les Etats Parties s’accordent l’entraide judiciaire la plus large possible pour
-toute procédure pénale relative aux infractions visées aux art. 3, 3bis, 3ter et 3quater, y
+1. Les Etats Parties s’accordent l’entraide judiciaire la plus large possible pour toute
+procédure pénale relative aux infractions visées aux art. 3, 3bis, 3ter et 3quater, y com-
+
 28
 
 29
 
-30
-
 Introduit par l’art. 10 al. 2 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 Introduit par l’art. 10 al. 3 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
-FF 2008 1041).
-Nouvelle teneur selon l’art. 11 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 
 17
@@ -939,7 +935,7 @@ FF 2008 1041).
 
 Navigation
 
-compris pour l’obtention des éléments de preuve dont ils disposent et qui sont nécessaires aux fins de la procédure.
+pris pour l’obtention des éléments de preuve dont ils disposent et qui sont nécessaires aux fins de la procédure.30
 2. Les Etats Parties s’acquittent de leurs obligations en vertu du par. 1 en conformité
 avec tout traité d’entraide judiciaire qui peut exister entre eux. En l’absence d’un tel
 traité, les Etats Parties s’accordent cette entraide en conformité avec leur législation
@@ -989,12 +985,17 @@ nationalité, ne peut pas être poursuivie ou détenue ou soumise à d’autres 
 raison d’actes ou de condamnations antérieurs à son départ du territoire de l’Etat à
 partir duquel elle a été transférée.
 
+30
+
 31
 
 18
 
+Nouvelle teneur selon l’art. 11 al. 1 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+FF 2008 1041).
 Introduit par l’art. 11 al.2 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 
 Répression d’actes illicites contre la sécurité de la navigation maritime. Conv.
@@ -1052,10 +1053,10 @@ définitif au Secrétaire général.
 33
 
 Nouvelle teneur selon l’art. 12 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 Nouvelle teneur selon l’art. 13 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 
 19
@@ -1064,10 +1065,10 @@ FF 2008 1041).
 
 Navigation
 
-3.34 Les renseignements communiqués conformément aux par. 1 et 2 sont transmis
+3. Les renseignements communiqués conformément aux par. 1 et 2 sont transmis
 par le Secrétaire général à tous les Etats Parties, aux membres de l’Organisation, aux
 autres Etats concernés et aux organisations intergouvernementales internationales
-compétentes.
+compétentes.34
 Art. 16
 1. Tout différend entre des Etats Parties concernant l’interprétation ou l’application
 de la présente Convention qui ne peut pas être réglé par voie de négociation dans un
@@ -1084,8 +1085,8 @@ lesdites dispositions envers tout Etat Partie qui a formulé une telle réserve.
 à tout moment lever cette réserve par une notification adressée au Secrétaire général.
 Art. 16bis 36
 
-Clauses finales de la Convention de 2005 pour la répression
-d’actes illicites contre la sécurité de la navigation maritime
+Clauses finales de la Convention de 2005 pour la répression d’actes
+illicites contre la sécurité de la navigation maritime
 
 Les clauses finales de la Convention de 2005 pour la répression d’actes illicites
 contre la sécurité de la navigation maritime sont les art. 17 à 24 du Protocole de
@@ -1108,10 +1109,10 @@ l’adhésion.
 20
 
 Nouvelle teneur selon l’art. 14 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
-13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
+13 juin 2008, en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353;
 FF 2008 1041).
 RS 0.193.501
-Introduit par l’art. 16 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le 13 juin 2008 et
+Introduit par l’art. 16 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le 13 juin 2008,
 en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353; FF 2008 1041).
 
 Répression d’actes illicites contre la sécurité de la navigation maritime. Conv.
@@ -1228,8 +1229,8 @@ adoptée par l’Assemblée générale des Nations Unies le 9 décembre 1999.
 
 37
 
-Introduite par l’art. 7 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353; FF 2008 1041).
+Introduite par l’art. 7 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en
+vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353; FF 2008 1041).
 
 23
 
@@ -1237,11 +1238,12 @@ en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3355 3353; FF 2008 10
 
 Navigation
 
-Champ d’application le 19 mars 201438
+Champ d’application le 11 août 201638
 Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
 Afghanistan
 Afrique du Sud
@@ -1277,11 +1279,10 @@ Chili
 Chine*
 Chypre
 Comores
+Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
-Croatie
-Cuba*
 
 23 septembre
 8 juillet
@@ -1317,11 +1318,10 @@ Cuba*
 20 août
 2 février
 6 mars
+28 mai
 14 mai
 25 mars
 23 mars
-18 août
-20 novembre
 
 38
 
@@ -1363,11 +1363,10 @@ Entrée en vigueur
 1991
 2000 A
 2008 A
+2015 A
 2003 A
 2003
 2012 A
-2005 A
-2001 A
 
 22 décembre
 6 octobre
@@ -1403,11 +1402,10 @@ Entrée en vigueur
 1er mars
 2 mai
 4 juin
+26 août
 12 août
 23 juin
 21 juin
-16 novembre
-18 février
 
 2003
 2005
@@ -1443,14 +1441,13 @@ Entrée en vigueur
 1992
 2000
 2008
+2015
 2003
 2003
 2012
-2005
-2002
 
-RO 1993 1921, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381, 2010 2295, 2012 671,
-2014 763.
+RO 1993 1910, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381, 2010 2295, 2012 671,
+2014 763 et 2016 2959.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1460,7 +1457,10 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
+Croatie
+Cuba*
 Danemark*
 Djibouti
 Dominique
@@ -1491,6 +1491,7 @@ Iles Cook
 Iles Marshall
 Inde*
 Iran*
+Iraq
 Irlande
 Islande
 Israël* **
@@ -1502,11 +1503,9 @@ Kazakhstan
 Kenya
 Kiribati
 Koweït
-Laos
-Lesotho
-Lettonie
-Liban
 
+18 août
+20 novembre
 25 août
 9 juin
 31 août
@@ -1537,6 +1536,7 @@ Liban
 29 novembre
 15 octobre
 30 octobre
+21 mars
 10 septembre
 28 mai
 6 janvier
@@ -1548,15 +1548,13 @@ Liban
 21 janvier
 17 novembre
 30 juin
-20 mars
-7 novembre
-4 décembre
-16 décembre
 
 0.747.71
 
 Entrée en vigueur
 
+2005 A
+2001 A
 1995
 2004 A
 2001 A
@@ -1587,6 +1585,7 @@ Entrée en vigueur
 1994 A
 1999 A
 2009 A
+2014
 2004 A
 2002 A
 2009
@@ -1598,11 +1597,9 @@ Entrée en vigueur
 2002 A
 2005 A
 2003 A
-2012 A
-2011 A
-2002 A
-1994 A
 
+16 novembre
+18 février
 23 novembre
 7 septembre
 29 novembre
@@ -1633,6 +1630,7 @@ Entrée en vigueur
 27 février
 13 janvier
 28 janvier
+19 juin
 9 décembre
 26 août
 6 avril
@@ -1644,11 +1642,9 @@ Entrée en vigueur
 21 avril
 16 février
 28 septembre
-18 juin
-5 février
-4 mars
-16 mars
 
+2005
+2002
 1995
 2004
 2001
@@ -1679,6 +1675,7 @@ Entrée en vigueur
 1995
 2000
 2010
+2014
 2004
 2002
 2009
@@ -1690,10 +1687,6 @@ Entrée en vigueur
 2002
 2006
 2003
-2012
-2012
-2003
-1995
 25
 
 0.747.71
@@ -1704,7 +1697,12 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
+Laos
+Lesotho
+Lettonie
+Liban
 Libéria
 Libye
 Liechtenstein
@@ -1742,15 +1740,11 @@ Pakistan
 Palaos
 Panama
 Paraguay
-Pays-Bas
-Aruba
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
-Pérou
-Philippines
-Pologne
-Portugal*
 
+20 mars
+7 novembre
+4 décembre
+16 décembre
 5 octobre
 8 août
 8 novembre
@@ -1788,9 +1782,15 @@ Portugal*
 4 décembre
 3 juillet
 12 novembre
-5 mars
-15 décembre
 
+26
+
+Entrée en vigueur
+
+2012 A
+2011 A
+2002 A
+1994 A
 1995
 2002 A
 2002 A
@@ -1828,9 +1828,11 @@ Portugal*
 2001 A
 2002 A
 2004 A
-1992
-2004
 
+18 juin
+5 février
+4 mars
+16 mars
 3 janvier
 6 novembre
 6 février
@@ -1868,9 +1870,11 @@ Portugal*
 4 mars
 1er octobre
 10 février
-3 juin
-15 décembre
 
+2012
+2012
+2003
+1995
 1996
 2002
 2003
@@ -1908,53 +1912,38 @@ Portugal*
 2002
 2002
 2005
-1992
-2004
-
-10 octobre
-19 juillet
-6 janvier
-25 juin
-5 janvier
-
-2010
-2001 A
-2004
-1991
-1996 A
-
-10 octobre
-17 octobre
-5 avril
-1er mars
-4 avril
-
-2010
-2001
-2004
-1992
-1996
-
-26
-
-Entrée en vigueur
 
 Répression d’actes illicites contre la sécurité de la navigation maritime. Conv.
+
+0.747.71
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
+Entrée en vigueur
+
+Pays-Bas
+Aruba
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Pérou
+Philippines
+Pologne
+Portugal*
 Qatar*
 République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
 Ile de Man
+Jersey
 Russie*
 Sainte-Lucie
 Saint-Kitts-et-Nevis
+Saint-Marin
 Saint-Vincent-et-les Grenadines
 Samoa
 Sao Tomé-et-Principe
@@ -1967,7 +1956,7 @@ Slovénie
 Soudan
 Sri Lanka
 Suède
-Suisse
+Suisse*
 Swaziland
 Syrie
 Tadjikistan
@@ -1980,20 +1969,35 @@ Turkménistan
 Turquie*
 Tuvalu
 Ukraine
-Uruguay
-Vanuatu
-Vietnam*
-Yémen
 
+5 mars
+15 décembre
+
+1992
+2004
+
+3 juin
+15 décembre
+
+1992
+2004
+
+10 octobre
+19 juillet
+6 janvier
+25 juin
+5 janvier
 18 septembre
 3 juillet
 10 décembre
 2 juin
 3 mai
 8 février
+17 octobre
 4 mai
 20 mai
 17 janvier
+15 décembre
 9 octobre
 18 mai
 5 mai
@@ -2019,27 +2023,23 @@ Yémen
 6 mars
 2 décembre
 21 avril
-10 août
-18 février
-12 juillet
-30 juin
 
-*
-**
-
-0.747.71
-
-Entrée en vigueur
-
+2010
+2001 A
+2004
+1991
+1996 A
 2003 A
 2008 A
 2004 A
 1993 A
 1991
 1999
+2014
 2001
 2004 A
 2002 A
+2014 A
 2001 A
 2004 A
 2006 A
@@ -2065,20 +2065,23 @@ Entrée en vigueur
 1998
 2005 A
 1994
-2001 A
-1999 A
-2002 A
-2000 A
 
+10 octobre
+17 octobre
+5 avril
+1er mars
+4 avril
 17 décembre
 1er octobre
 10 mars
 31 août
 1er mars
 7 mai
+17 octobre
 2 août
 18 août
 17 avril
+15 mars
 7 janvier
 16 août
 3 août
@@ -2104,20 +2107,23 @@ Entrée en vigueur
 4 juin
 2 mars
 20 juillet
-8 novembre
-19 mai
-10 octobre
-28 septembre
 
+2010
+2001
+2004
+1992
+1996
 2003
 2008
 2005
 1993
 1992
 1999
+2014
 2001
 2004
 2002
+2015
 2002
 2004
 2006
@@ -2143,22 +2149,62 @@ Entrée en vigueur
 1998
 2006
 1994
+27
+
+0.747.71
+
+Navigation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Succession (S)
+
+Uruguay
+Vanuatu
+Vietnam*
+Yémen
+
+10 août
+18 février
+12 juillet
+30 juin
+
+Entrée en vigueur
+
+2001 A
+1999 A
+2002 A
+2000 A
+
+8 novembre
+19 mai
+10 octobre
+28 septembre
+
 2001
 1999
 2002
 2000
 
-Réserves et déclarations.
-Objections.
+* Réserves et déclarations.
+** Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
 peuvent être consultés à l’adresse du site Internet de l’Organisation maritime
-internationale (OMI): www.imo.org ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+internationale (OMI): www.imo.org ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 
-27
+Déclaration
+Suisse39
+Art. 2bis
+La Suisse déclare que l’art. 2bis de la Convention SUA dans la version du Protocole
+du 14 octobre 2005 ne doit pas être interprété comme excusant ou rendant licites des
+actes par ailleurs illicites ou comme excluant l'exercice de poursuites sous l'empire
+d'autres lois.
 
-0.747.71
+39
 
 28
 
-Navigation
+Art. 1 al. 3 de l’AF du 13 juin 2008 (RO 2010 3353).
