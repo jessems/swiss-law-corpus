@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convenzione del 10 marzo 1988 per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2014-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20140319/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20140319-it-pdf-a.pdf"
+version: "2016-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20160811/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20160811-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,34 +21,35 @@ Approvata dall’Assemblea federale il 28 settembre 19923
 Ratificata dalla Svizzera con strumento depositato il 12 marzo 1993
 Entrata in vigore per la Svizzera il 10 giugno 1993
 
-(Stato 19 marzo 2014)
+(Stato 11 agosto 2016)
 
 Gli Stati Parte della presente Convenzione,
 tenendo presente gli obiettivi ed i principi della Carta delle Nazioni Unite4 relativi al
 mantenimento della pace e della sicurezza internazionali nonché allo sviluppo di
-amichevoli relazioni e della cooperazione tra gli Stati,
+amichevoli relazioni e della cooperazione tra gli Stati;
 riconoscendo in particolare che ognuno ha diritto alla vita, alla libertà ed alla sicurezza della propria persona così come previsto nella Dichiarazione universale dei
-diritti dell’uomo e nel Patto internazionale sui diritti civili e politici,
+diritti dell’uomo e nel Patto internazionale sui diritti civili e politici;
 profondamente preoccupati per l’intensificazione, nel mondo intero, di atti di terrorismo di ogni genere che pongono a repentaglio o distruggono vite umane innocenti,
 mettono in pericolo le libertà fondamentali e seriamente minacciano la dignità delle
-persone,
+persone;
 considerando che atti illeciti diretti contro la sicurezza della navigazione marittima
 mettono in pericolo la sicurezza delle persone e dei beni, intralciano gravemente lo
 svolgimento dei servizi marittimi e indeboliscono la fiducia dei popoli della terra
-nella sicurezza della navigazione marittima,
+nella sicurezza della navigazione marittima;
 considerando che tali atti sono motivo di grave preoccupazione per la comunità
-internazionale nel suo insieme,
+internazionale nel suo insieme;
 convinti dell’urgente necessità di sviluppare una cooperazione internazionale tra gli
 Stati per quanto riguarda l’elaborazione e l’adozione di misure efficaci e di natura
 pratica per prevenire ogni atto illecito diretto contro la sicurezza della navigazione
-marittima, e perseguire in giudizio e punire gli autori di tali reati,
+marittima, e perseguire in giudizio e punire gli autori di tali reati;
 richiamando la Risoluzione 40/61 dell’Assemblea generale delle Nazioni Unite del
 9 dicembre 1985, con la quale fra l’altro «si invitano tutti gli Stati unilateralmente ed
 in collaborazione con altri Stati, nonché gli organi competenti dell’Organizzazione
+delle Nazioni Unite, a contribuire alla eliminazione graduale delle cause di fondo del
+terrorismo internazionale ed a prestare una particolare attenzione a tutte le situazioni
 RU 1993 1910; FF 1992 II 1313
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Gli em. del 14 ott. 2005 (RS 0.747.712; RU 2010 3355) sono inseriti nel presente testo.
 Questi em. sono in vigore solo nei rapporti tra gli Stati che li hanno ratificati. Vedi
@@ -64,35 +65,34 @@ RS 0.120
 
 Navigazione
 
-delle Nazioni Unite, a contribuire alla eliminazione graduale delle cause di fondo del
-terrorismo internazionale ed a prestare una particolare attenzione a tutte le situazioni
 – tra cui il colonialismo, il razzismo, le situazioni che rivelano violazioni massicce e
 flagranti dei diritti dell’uomo e delle libertà fondamentali, nonché quelle legate alla
 occupazione straniera – che potrebbero suscitare gli atti di terrorismo internazionale
-e porre a repentaglio la pace e la sicurezza internazionale»,
+e porre a repentaglio la pace e la sicurezza internazionale»;
 ricordando inoltre che la risoluzione 40/61 «inequivocabilmente condanna, in quanto
 criminali, tutti gli atti, metodi e pratiche di terrorismo, ovunque siano perpetrati e
 chiunque ne siano i loro autori, in particolare gli atti che mettono in pericolo le
-relazioni amichevoli tra gli Stati e la loro sicurezza»,
+relazioni amichevoli tra gli Stati e la loro sicurezza»;
 ricordando altresì che con la risoluzione 40/61 l’Organizzazione marittima internazionale era invitata a «studiare il problema del terrorismo a bordo di navi o contro
-di esse, al fine di formulare raccomandazioni per l’adozione di opportune misure»,
+di esse, al fine di formulare raccomandazioni per l’adozione di opportune misure»;
 tenendo presente la risoluzione A.584(14) del 20 novembre 1985 dell’Assemblea
 dell’Organizzazione marittima internazionale, che richiedeva l’elaborazione di
 misure miranti a prevenire atti illeciti che pongano a repentaglio la sicurezza delle
-navi e l’incolumità dei loro passeggeri e dei loro equipaggi,
+navi e l’incolumità dei loro passeggeri e dei loro equipaggi;
 notando che gli atti dell’equipaggio i quali rientrano nella normale disciplina di
-bordo non sono presi in considerazione dalla presente Convenzione,
+bordo non sono presi in considerazione dalla presente Convenzione;
 affermando l’auspicabilità di mantenere allo studio le norme relative alla prevenzione ed al controllo degli atti illeciti contro le navi e persone che si trovano a bordo di
 esse, al fine di aggiornarle se necessario e, a questo fine, prendendo nota delle
 «Misure volte a prevenire gli atti illeciti contro passeggeri ed equipaggi a bordo di
 navi», raccomandate dal Comitato per la sicurezza marittima dell’Organizzazione
-marittima internazionale,
+marittima internazionale;
 affermando inoltre che le questioni non regolate dalla presente Convenzione continueranno ad essere disciplinate dalle norme e dai principi del diritto internazionale
-generale,
+generale;
 riconoscendo la necessità per tutti gli Stati, nella lotta contro gli atti illeciti diretti
 contro la sicurezza della navigazione marittima, di rispettare rigorosamente le norme
 ed i principi del diritto internazionale generale,
 hanno convenuto quanto segue:
+
 Art. 15
 1. Ai fini della presente Convenzione:
 a)
@@ -278,7 +278,7 @@ di tali atti sia di natura tale da mettere in pericolo la sicurezza della naviga
 f)
 
 comunica informazioni che sa essere erronee, mettendo così in pericolo la
-sicurezza di navigazione di una nave;
+sicurezza di navigazione di una nave.
 
 g)12 ...
 
@@ -304,11 +304,11 @@ con effetto per la Svizzera il 28 lug. 2010 (RU 2010 3355 3353; FF 2008 985).
 
 Navigazione
 
-2.13 Commette altresì un reato ai sensi della presente Convenzione chiunque minaccia di commettere uno qualunque dei reati di cui alle lettere b), c) ed e) del paragrafo
-1, se la minaccia è tale da mettere in pericolo la sicurezza della navigazione della
-nave in questione, sia tale minaccia accompagnata o no, secondo la legislazione
-nazionale, da una condizione intesa a costringere una persona fisica o giuridica a
-compiere o ad astenersi dal compiere un qualsivoglia atto.
+2. Commette altresì un reato ai sensi della presente Convenzione chiunque minaccia
+di commettere uno qualunque dei reati di cui alle lettere b), c) ed e) del paragrafo 1,
+se la minaccia è tale da mettere in pericolo la sicurezza della navigazione della nave
+in questione, sia tale minaccia accompagnata o no, secondo la legislazione nazionale, da una condizione intesa a costringere una persona fisica o giuridica a compiere o
+ad astenersi dal compiere un qualsivoglia atto.13
 Art. 3bis 14
 1. Commette un reato ai sensi della presente Convenzione chiunque illecitamente e
 intenzionalmente:
@@ -509,13 +509,13 @@ c)
 quando il reato è commesso allo scopo di costringere tale Stato a compiere
 un qualunque atto o ad astenersene.
 
-3.20 Ogni Stato Parte che ha istituito la propria giurisdizione nei casi di cui al paragrafo 2 lo notifica al Segretario Generale. Se in seguito detto Stato Parte annulla tale
-competenza, ne dà notifica al Segretario Generale.
-4.21 Ogni Stato Parte adotta i provvedimenti necessari al fine di istituire la propria
+3. Ogni Stato Parte che ha istituito la propria giurisdizione nei casi di cui al paragrafo 2 lo notifica al Segretario Generale. Se in seguito detto Stato Parte annulla tale
+competenza, ne dà notifica al Segretario Generale.20
+4. Ogni Stato Parte adotta i provvedimenti necessari al fine di istituire la propria
 giurisdizione per giudicare i reati di cui agli articoli 3, 3bis, 3ter e 3quater nei casi in cui
 il presunto autore del reato si trova sul suo territorio ed esso non lo estrada verso uno
 qualsiasi degli Stati Parte che hanno istituito la loro giurisdizione, in conformità con
-i paragrafi 1 e 2 del presente articolo.
+i paragrafi 1 e 2 del presente articolo.21
 5. La presente Convenzione non esclude alcuna giurisdizione penale esercitata in
 conformità con la legislazione nazionale.
 
@@ -571,9 +571,9 @@ completo dei fini per i quali i diritti sono concessi in virtù del paragrafo 3.
 giurisdizione in conformità con il paragrafo 1 dell’articolo 6 e, se lo ritenga opportuno, a tutti gli altri Stati interessati. Lo Stato che procede all’inchiesta preliminare di
 cui al paragrafo 2 del presente articolo comunica rapidamente le conclusioni pertinenti ai suddetti Stati ed indica loro se intende esercitare la propria giurisdizione.
 Art. 8
-1.22 Il capitano di una nave di uno Stato Parte (lo «Stato della bandiera») può consegnare alle Autorità di ogni altro Stato Parte (lo «Stato destinatario») ogni persona
-nei confronti della quale abbia fondati motivi di ritenere che essa ha commesso uno
-dei reati di cui all’articolo 3, 3bis, 3ter o 3quater.
+1. Il capitano di una nave di uno Stato Parte (lo «Stato della bandiera») può consegnare alle Autorità di ogni altro Stato Parte (lo «Stato destinatario») ogni persona nei
+confronti della quale abbia fondati motivi di ritenere che essa ha commesso uno dei
+reati di cui all’articolo 3, 3bis, 3ter o 3quater.22
 2. Lo Stato della bandiera fa in modo che il capitano di una nave sia tenuto se ciò è
 in pratica possibile, e possibilmente prima di rientrare nel mare territoriale dello
 Stato destinatario con a bordo una persona che egli intenda consegnare in conformità
@@ -840,23 +840,25 @@ fatto che il reato sia stato commesso o meno sul suo territorio, alle proprie au
 competenti per l’esercizio dell’azione penale, secondo il procedimento previsto dalla
 propria legislazione. Dette autorità prendono la loro decisione alle stesse condizioni
 che per ogni altro reato di natura grave prevista dalle leggi dello Stato.
-2.24 Ogni persona posta in detenzione o contro la quale è presa un’altra misura o
+2. Ogni persona posta in detenzione o contro la quale è presa un’altra misura o
 avviata una procedura in virtù della presente Convenzione si vede garantire un
 trattamento equo e, in particolare, gode di tutti i diritti e beneficia di tutte le garanzie
 previste dalla legislazione dello Stato nel territorio del quale si trova e delle disposizioni applicabili del diritto internazionale, comprese quelle che riguardano i diritti
-dell’uomo.
+dell’uomo.24
 Art. 11
-1.25 I reati menzionati negli articoli 3, 3bis, 3ter e 3quater sono considerati a pieno
-titolo come casi di estradizione in ogni trattato di estradizione esistente fra Stati
-Parte. Gli Stati Parte s’impegnano a considerare questi reati come casi di estradizione in ogni trattato di estradizione che potranno concludere fra di loro successivamente.
-2.26 Uno Stato Parte che subordina l’estradizione all’esistenza di un trattato ha la
+1. I reati menzionati negli articoli 3, 3bis, 3ter e 3quater sono considerati a pieno titolo
+come casi di estradizione in ogni trattato di estradizione esistente fra Stati Parte. Gli
+Stati Parte s’impegnano a considerare questi reati come casi di estradizione in ogni
+trattato di estradizione che potranno concludere fra di loro successivamente.25
+2. Uno Stato Parte che subordina l’estradizione all’esistenza di un trattato ha la
 facoltà, quando riceve una richiesta di estradizione da un altro Stato Parte con il
 quale non è legato da un trattato di estradizione, di considerare la presente Convenzione come base giuridica dell’estradizione per quanto concerne i reati menzionati
 negli articoli 3, 3bis, 3ter e 3quater. L’estradizione è soggetta alle altre condizioni
-previste dalla legislazione dello Stato Parte richiesto.
-3.27 Gli Stati Parte che non subordinano l’estradizione all’esistenza di un trattato
+previste dalla legislazione dello Stato Parte richiesto.26
+3. Gli Stati Parte che non subordinano l’estradizione all’esistenza di un trattato
 riconoscono i reati menzionati negli articoli 3, 3bis, 3ter e 3quater come casi di estradizione fra di loro, senza pregiudizio per le condizioni previste dalla legislazione dello
-Stato Parte richiesto.
+Stato Parte richiesto.27
+4. Se necessario, i reati menzionati negli articoli 3, 3bis, 3ter e 3quater sono considerati, ai fini dell’estradizione fra Stati Parte, essere stati commessi sia nel luogo in cui
 
 24
 25
@@ -884,9 +886,8 @@ marittima. Conv.
 
 0.747.71
 
-4.28 Se necessario, i reati menzionati negli articoli 3, 3bis, 3ter e 3quater sono considerati, ai fini dell’estradizione fra Stati Parte, essere stati commessi sia nel luogo in cui
 sono stati perpetrati sia in un luogo della giurisdizione dello Stato Parte che chiede
-l’estradizione.
+l’estradizione.28
 5. Uno Stato Parte che riceve più di una richiesta di estradizione proveniente da
 Stati che hanno istituito la propria giurisdizione in conformità con le disposizioni
 dell’articolo 7, e che decide di non intentare l’azione penale, tiene debitamente
@@ -934,10 +935,10 @@ entrato in vigore per la Svizzera il 28 lug. 2010 (RU 2010 3355 3353; FF 2008 98
 Navigazione
 
 Art. 12
-1.31 Gli Stati Parte si accordano reciproca assistenza giudiziaria in tutta la misura
-del possibile per ogni procedimento penale relativo ai reati previsti negli articoli 3,
-3bis, 3ter e 3quater, compreso l’ottenimento degli elementi di prova di cui dispongono e
-che sono necessari ai fini del procedimento.
+1. Gli Stati Parte si accordano reciproca assistenza giudiziaria in tutta la misura del
+possibile per ogni procedimento penale relativo ai reati previsti negli articoli 3, 3bis,
+3ter e 3quater, compreso l’ottenimento degli elementi di prova di cui dispongono e che
+sono necessari ai fini del procedimento.31
 2. Gli Stati Parti adempiono ai loro obblighi ai sensi del paragrafo 1 in conformità
 con i trattati di assistenza giudiziaria eventualmente in vigore tra di loro. In assenza
 di tali trattati, gli Stati Parti si prestano assistenza in conformità con la propria legislazione nazionale.
@@ -1055,9 +1056,9 @@ entrato in vigore per la Svizzera il 28 lug. 2010 (RU 2010 3355 3353; FF 2008 98
 Navigazione
 
 2. Lo Stato Parte nel quale un procedimento penale è stato intentato contro il presunto autore del reato ne comunica, in conformità con la propria legislazione nazionale, il risultato definitivo al Segretario generale.
-3.35 Le informazioni comunicate in conformità dei paragrafi 1 e 2 sono trasmesse
-dal Segretario generale a tutti gli Stati Parte, ai Membri dell’Organizzazione, agli
-altri Stati interessati e alle organizzazioni intergovernative internazionali competenti.
+3. Le informazioni comunicate in conformità dei paragrafi 1 e 2 sono trasmesse dal
+Segretario generale a tutti gli Stati Parte, ai Membri dell’Organizzazione, agli altri
+Stati interessati e alle organizzazioni intergovernative internazionali competenti.35
 Art. 16
 1. Ogni controversia tra due o più Stati Parti relativa all’interpretazione o all’applicazione della presente Convenzione che non possa essere risolta per via negoziale
 entro un termine ragionevole, è sottoposta ad arbitrato a richiesta di uno di essi. Se le
@@ -1228,7 +1229,7 @@ in vigore per la Svizzera il 28 lug. 2010 (RU 2010 3355 3353; FF 2008 985).
 
 Navigazione
 
-Campo d’applicazione il 19 marzo 201439
+Campo d’applicazione l’11 agosto 201639
 Stati partecipanti
 
 Ratifica
@@ -1269,7 +1270,9 @@ Cile
 Cina*
 Cipro
 Comore
+Congo (Kinshasa)
 Corea (Sud)
+Costa d’Avorio
 Costa Rica
 
 23 settembre
@@ -1305,7 +1308,9 @@ Costa Rica
 20 agosto
 2 febbraio
 6 marzo
+28 maggio
 14 maggio
+23 marzo
 25 marzo
 
 39
@@ -1347,7 +1352,9 @@ Entrata in vigore
 1991
 2000 A
 2008 A
+2015 A
 2003 A
+2012 A
 2003
 
 22 dicembre
@@ -1383,7 +1390,9 @@ Entrata in vigore
 1° marzo
 2 maggio
 4 giugno
+26 agosto
 12 agosto
+21 giugno
 23 giugno
 
 2003
@@ -1419,11 +1428,13 @@ Entrata in vigore
 1992
 2000
 2008
+2015
 2003
+2012
 2003
 
-RU 1993 1910, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381, 2010 2295, 2012 671
-e 2014 763.
+RU 1993 1910, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381, 2010 2295, 2012 671,
+2014 763 e 2016 2959.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1441,7 +1452,6 @@ successione (S)
 
 Entrata in vigore
 
-Costa d’Avorio
 Croazia
 Cuba*
 Danimarca*
@@ -1475,6 +1485,7 @@ Guyana
 Honduras
 India*
 Iran*
+Iraq
 Irlanda
 Islanda
 Isole Cook
@@ -1482,9 +1493,9 @@ Isole Marshall
 Israele* **
 Italia
 Kazakstan
+Kenya
+Kiribati
 
-23 marzo
-2012 A
 18 agosto
 2005 A
 20 novembre 2001 A
@@ -1542,6 +1553,8 @@ Kazakstan
 1999 A
 30 ottobre
 2009 A
+21 marzo
+2014
 10 settembre 2004 A
 28 maggio
 2002 A
@@ -1553,8 +1566,10 @@ Kazakstan
 26 gennaio
 1990
 24 novembre 2003 A
+21 gennaio
+2002 A
+17 novembre 2005 A
 
-21 giugno
 16 novembre
 18 febbraio
 23 novembre
@@ -1588,6 +1603,7 @@ Kazakstan
 15 agosto
 13 gennaio
 28 gennaio
+19 giugno
 9 dicembre
 26 agosto
 10 giugno
@@ -1595,8 +1611,9 @@ Kazakstan
 6 aprile
 1° marzo
 22 febbraio
+21 aprile
+16 febbraio
 
-2012
 2005
 2002
 1995
@@ -1630,6 +1647,7 @@ Kazakstan
 2005
 2000
 2010
+2014
 2004
 2002
 2007
@@ -1637,7 +1655,8 @@ Kazakstan
 2009
 1992
 2004
-
+2002
+2006
 25
 
 0.747.71
@@ -1651,8 +1670,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Kenya
-Kiribati
 Kuwait
 Laos
 Lesotho
@@ -1693,9 +1710,11 @@ Paesi Bassi
 Aruba
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
+Pakistan
+Palau
+Panama
+Paraguay
 
-21 gennaio
-17 novembre
 30 giugno
 20 marzo
 7 novembre
@@ -1735,8 +1754,6 @@ Sant’Eustachio e Saba)
 5 marzo
 15 dicembre
 
-2002 A
-2005 A
 2003 A
 2012 A
 2011 A
@@ -1776,10 +1793,6 @@ Sant’Eustachio e Saba)
 1992
 2004
 
-21 aprile
-2002
-16 febbraio
-2006
 28 settembre 2003
 18 giugno
 2012
@@ -1847,16 +1860,32 @@ Sant’Eustachio e Saba)
 15 dicembre 2004
 
 10 ottobre
+20 settembre
+4 dicembre
+3 luglio
+12 novembre
 
 2010
+2000 A
+2001 A
+2002 A
+2004 A
 
 10 ottobre
+19 dicembre
+4 marzo
+1° ottobre
+10 febbraio
 
 26
 
 Entrata in vigore
 
 2010
+2000
+2002
+2002
+2005
 
 0.747.71
 
@@ -1870,22 +1899,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Pakistan
-Palau
-Panama
-Paraguay
 Perù
 Polonia
 Portogallo*
 Qatar*
 Regno Unito*
 Isola di Man
+Jersey
 Romania
 Russia*
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Samoa
+San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -1900,7 +1927,7 @@ Stati Uniti
 Sudafrica
 Sudan
 Svezia
-Svizzera
+Svizzera*
 Swaziland
 Tagikistan
 Tanzania
@@ -1911,23 +1938,25 @@ Tunisia*
 Turchia*
 Turkmenistan
 Tuvalu
+Ucraina
+Uganda
+Ungheria
+Uruguay
 
-20 settembre
-4 dicembre
-3 luglio
-12 novembre
 19 luglio
 25 giugno
 5 gennaio
 18 settembre
 3 maggio
 8 febbraio
+17 ottobre
 2 giugno
 4 maggio
 17 gennaio
 20 maggio
 9 ottobre
 18 maggio
+15 dicembre
 5 maggio
 24 gennaio
 9 agosto
@@ -1953,25 +1982,27 @@ Tuvalu
 6 marzo
 8 giugno
 2 dicembre
+21 aprile
+11 novembre
+9 novembre
+10 agosto
 
 Entrata in vigore
 
-2000 A
-2001 A
-2002 A
-2004 A
 2001 A
 1991
 1996 A
 2003 A
 1991
 1999
+2014
 1993 A
 2001
 2002 A
 2004 A
 2001 A
 2004 A
+2014 A
 2006 A
 1989
 2004 A
@@ -1997,23 +2028,25 @@ Entrata in vigore
 1998
 1999 A
 2005 A
+1994
+2003 A
+1989
+2001 A
 
-19 dicembre
-4 marzo
-1° ottobre
-10 febbraio
 17 ottobre
 1° marzo
 4 aprile
 17 dicembre
 1° marzo
 7 maggio
+17 ottobre
 31 agosto
 2 agosto
 17 aprile
 18 agosto
 7 gennaio
 16 agosto
+15 marzo
 3 agosto
 1° marzo
 7 novembre
@@ -2039,23 +2072,25 @@ Entrata in vigore
 4 giugno
 6 settembre
 2 marzo
+20 luglio
+9 febbraio
+1° marzo
+8 novembre
 
-2000
-2002
-2002
-2005
 2001
 1992
 1996
 2003
 1992
 1999
+2014
 1993
 2001
 2002
 2004
 2002
 2004
+2015
 2006
 1992
 2004
@@ -2081,7 +2116,10 @@ Entrata in vigore
 1998
 1999
 2006
-
+1994
+2004
+1992
+2001
 27
 
 0.747.71
@@ -2095,61 +2133,49 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Ucraina
-Uganda
-Ungheria
-Uruguay
 Uzbekistan
 Vanuatu
 Vietnam*
 Yemen
 
-21 aprile
-11 novembre
-9 novembre
-10 agosto
 25 settembre
 18 febbraio
 12 luglio
 30 giugno
 
-*
-**
-
-28
-
 Entrata in vigore
 
-1994
-2003 A
-1989
-2001 A
 2000 A
 1999 A
 2002 A
 2000 A
 
-20 luglio
-9 febbraio
-1° marzo
-8 novembre
 24 dicembre
 19 maggio
 10 ottobre
 28 settembre
 
-1994
-2004
-1992
-2001
 2000
 1999
 2002
 2000
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo in inglese
-può essere consultato sul sito Internet dell’Organizzazione internazionale marittima
-(IMO): www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo in inglese può
+essere consultato sul sito Internet dell’Organizzazione internazionale marittima (IMO):
+www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+Dichiarazione
+Svizzera40
+Articolo 2bis
+La Svizzera dichiara che l’articolo 2bis della Convenzione SUA nella versione del
+Protocollo del 14 ottobre 2005 non deve essere interpretato per scusare o rendere
+leciti atti peraltro illeciti o per escludere il perseguimento penale secondo altre leggi.
+
+40
+
+28
+
+Art. 1 cpv. 3 del DF del 13 giu. 2008 (RU 2010 3353).

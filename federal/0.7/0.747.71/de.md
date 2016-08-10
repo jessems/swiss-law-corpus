@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Übereinkommen vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2014-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20140319/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20140319-de-pdf-a.pdf"
+version: "2016-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20160811/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20160811-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 28. September 19923
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 19. März 2014)
+(Stand am 11. August 2016)
 
 Die Vertragsstaaten dieses Übereinkommens –
 in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen4 betreffend die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die
@@ -145,8 +145,7 @@ abhängen oder
 D) Zwecke der Aufrechterhaltung der öffentlichen Ordnung, einschliesslich der innerstaatlichen Bekämpfung von Unruhen,
 solange diese nach Art und Menge mit solchen Zwecken vereinbar sind,
 2. Munition oder Geräte, die eigens dazu entworfen sind, durch die
-toxischen Eigenschaften der unter Ziffer ii Unterabsatz 1 bezeichneten toxischen Chemikalien, welche infolge der Verwendung solcher Munition oder solcher Geräte freigesetzt würden, den Tod
-oder sonstige Körperschäden herbeizuführen;
+toxischen Eigenschaften der unter Ziffer ii Unterabsatz 1 bezeichneten toxischen Chemikalien, welche infolge der Verwendung solcher Munition oder solcher Geräte freigesetzt würden, den Tod oder sonstige Körperschäden herbeizuführen;
 
 3
 
@@ -807,9 +806,9 @@ schliessen, um in Übereinstimmung mit diesem Artikel durchgeführte Strafverfol
 Strafverfolgungsbeamten und anderen befugten Beamten und in seinem Auftrag
 handelnde Strafverfolgungsbeamte und andere dazu befugte Beamte anderer Vertragsstaaten ermächtigt sind, nach diesem Artikel zu handeln.
 15. Jeder Vertragsstaat benennt bei oder nach Hinterlegung seiner Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunde die Behörde oder, falls erforderlich, die Behörden, die Ersuchen um Hilfeleistung, um die Bestätigung der Staatszugehörigkeit und um die Genehmigung, geeignete Massnahmen zu treffen, entgegennehmen und beantworten. Die Benennung, einschliesslich der Angaben zur
-Kontaktaufnahme, wird dem Generalsekretär innerhalb eines Monats, nachdem der
-Staat Vertragspartei wurde, notifiziert; dieser unterrichtet alle anderen Vertragsstaaten innerhalb eines Monats nach der Benennung. Jeder Vertragsstaat ist dafür verantwortlich, dass jede Änderung der Benennung oder von Angaben zur Kontaktaufnahme über den Generalsekretär umgehend notifiziert wird.
+Annahme-, Genehmigungs- oder Beitrittsurkunde die Behörde oder, falls erforderlich, die Behörden, die Ersuchen um Hilfeleistung, um die Bestätigung der Staatszugehörigkeit und um die Genehmigung, geeignete Massnahmen zu treffen, entgegennehmen und beantworten. Die Benennung, einschliesslich der Angaben zur Kontaktaufnahme, wird dem Generalsekretär innerhalb eines Monats, nachdem der Staat
+Vertragspartei wurde, notifiziert; dieser unterrichtet alle anderen Vertragsstaaten
+innerhalb eines Monats nach der Benennung. Jeder Vertragsstaat ist dafür verantwortlich, dass jede Änderung der Benennung oder von Angaben zur Kontaktaufnahme über den Generalsekretär umgehend notifiziert wird.
 Art. 9
 Dieses Übereinkommen lässt die Regeln des Völkerrechts über die Zuständigkeit
 von Staaten für Untersuchungs- oder Durchsetzungsmassnahmen an Bord von
@@ -1159,8 +1158,7 @@ Art. 21
 2. Der Generalsekretär
 a)
 
-unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
-oder ihm beigetreten sind, sowie alle Mitglieder der Organisation über
+unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, sowie alle Mitglieder der Organisation über
 i) jede neue Unterzeichnung oder Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde sowie den jeweiligen
 Zeitpunkt,
 ii) den Zeitpunkt des Inkrafttretens dieses Übereinkommens,
@@ -1229,11 +1227,12 @@ Eingefügt durch Art. 7 des Prot. vom 14. Okt. 2005, von der BVers genehmigt am
 
 Schifffahrt
 
-Geltungsbereich am 19. März 201440
+Geltungsbereich am 11. August 201640
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1274,6 +1273,7 @@ Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
+El Salvador
 
 23. September 2003 B
 8. Januar
@@ -1343,6 +1343,7 @@ Ecuador
 2004 B
 10. März
 2003
+7. Dezember 2000 B
 
 22. Dezember 2003
 8. April
@@ -1403,13 +1404,16 @@ Ecuador
 7. September 2004
 8. Juni
 2003
+7. März
+2001
 
 40
 
 26
 
-AS 1993 1910, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381, 2010 2295, 2012 671
-und 2014 763. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1993 1910, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381, 2010 2295, 2012 671,
+2014 763 und 2016 2959. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.747.71
 
@@ -1420,10 +1424,10 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-El Salvador
 Estland
 Fidschi
 Finnland
@@ -1439,6 +1443,7 @@ Guinea-Bissau
 Guyana
 Honduras
 Indien*
+Irak
 Iran*
 Irland
 Island
@@ -1456,6 +1461,7 @@ Katar*
 Kenia
 Kiribati
 Komoren
+Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba*
@@ -1466,7 +1472,6 @@ Lettland
 Libanon
 Liberia
 
-7. Dezember 2000 B
 15. Februar
 2002 B
 21. Mai
@@ -1493,6 +1498,8 @@ Liberia
 2005 B
 15. Oktober
 1999 B
+21. März
+2014
 30. Oktober
 2009 B
 10. September 2004 B
@@ -1523,6 +1530,8 @@ Liberia
 17. November 2005 B
 6. März
 2008 B
+28. Mai
+2015 B
 14. Mai
 2003 B
 18. August
@@ -1538,8 +1547,6 @@ Liberia
 5. Oktober
 1995
 
-7. März
-2001
 16. Mai
 2002
 19. August
@@ -1567,6 +1574,8 @@ Liberia
 2005
 13. Januar
 2000
+19. Juni
+2014
 28. Januar
 2010
 9. Dezember 2004
@@ -1594,6 +1603,8 @@ Liberia
 2006
 4. Juni
 2008
+26. August
+2015
 12. August
 2003
 16. November 2005
@@ -1610,7 +1621,6 @@ Liberia
 1995
 3. Januar
 1996
-
 27
 
 0.747.71
@@ -1621,6 +1631,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1715,6 +1726,9 @@ Portugal*
 1999
 4. Juli
 2007 B
+5. März
+1992
+15. Dezember 2004
 
 6. November 2002
 6. Februar
@@ -1759,9 +1773,8 @@ Portugal*
 9. November 2005
 8. September 1999
 2. Oktober 2007
-
-15. Dezember 2004
-
+3. Juni
+1992
 15. Dezember 2004
 
 10. Oktober
@@ -1826,16 +1839,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
 Rumänien
 Russland*
 Samoa
+San Marino
 São Tomé und Príncipe
 Saudi-Arabien
 Schweden
-Schweiz
+Schweiz*
 Senegal
 Serbien
 Seychellen
@@ -1878,6 +1893,7 @@ Insel Man
 2001
 18. Mai
 2004 B
+15. Dezember 2014 B
 5. Mai
 2006 B
 2. Februar
@@ -1952,6 +1968,8 @@ Insel Man
 2001
 16. August
 2004
+15. März
+2015
 3. August
 2006
 3. Mai
@@ -2021,7 +2039,6 @@ Insel Man
 1992
 7. Mai
 1999
-
 29
 
 0.747.71
@@ -2032,32 +2049,35 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
+Jersey
 Vietnam*
 Zypern
 
+17. Oktober
 12. Juli
 2. Februar
 
-*
-**
-
 Inkrafttreten
 
+2014
 2002 B
 2000 B
 
+17. Oktober
 10. Oktober
 2. Mai
 
+2014
 2002
 2000
 
-Vorbehalte und Erklärungen.
-Einwendungen.
+* Vorbehalte und Erklärungen.
+** Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 
 Erklärung
 Schweiz41
