@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protokoll vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2014-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20140319/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20140319-de-pdf-a.pdf"
+version: "2016-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20160811/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20160811-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 28. September 19923
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 19. März 2014)
+(Stand am 11. August 2016)
 
 Die Vertragsstaaten dieses Protokolls –
 als Vertragsparteien des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt4,
@@ -33,16 +33,17 @@ in Bekräftigung des Grundsatzes, dass für Fragen, die in diesem Protokoll nich
 geregelt sind, weiterhin die Regeln und Grundsätze des allgemeinen Völkerrechts
 gelten –
 sind wie folgt übereingekommen:
+
 Art. 1
-1.5 Artikel 1 Absatz 1 Buchstaben c, d, e, f, g und h sowie Artikel 1 Absatz 2 Buchstabe a, die Artikel 2bis, 5, 5bis und 7 sowie die Artikel 10–16 einschliesslich der
+1. Artikel 1 Absatz 1 Buchstaben c, d, e, f, g und h sowie Artikel 1 Absatz 2 Buchstabe a, die Artikel 2bis, 5, 5bis und 7 sowie die Artikel 10–16 einschliesslich der
 Artikel 11bis, 11ter und 12bis des Übereinkommens zur Bekämpfung widerrechtlicher
 Handlungen gegen die Sicherheit der Seeschifffahrt in seiner durch das Protokoll
 von 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen
 gegen die Sicherheit der Seeschifffahrt geänderten Fassung finden sinngemäss auch
-auf die in den Artikeln 2, 2bis und 2ter dieses Protokolls genannten Straftaten Anwendung, wenn diese auf festen Plattformen, die sich auf dem Festlandsockel befinden, oder gegen solche festen Plattformen begangen werden.
+auf die in den Artikeln 2, 2bis und 2ter dieses Protokolls genannten Straftaten Anwendung, wenn diese auf festen Plattformen, die sich auf dem Festlandsockel befinden, oder gegen solche festen Plattformen begangen werden.5
 AS 1993 1923; BBl 1992 II 1561
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 Die Änd. vom 14. Okt. 2005 (SR 0.747.711.1; AS 2010 3345) sind im vorliegenden Text
 eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe deshalb ihren eigenen Geltungsbereich
@@ -206,24 +207,23 @@ von einem Angehörigen dieses Staates.
 a)
 
 wenn sie von einem Staatenlosen begangen wird, der seinen gewöhnlichen
-Aufenthalt in diesem Staat hat, oder
+Aufenthalt in diesem Staat hat; oder
 
 b)
 
-wenn bei ihrer Begehung ein Angehöriger dieses Staates festgehalten, bedroht, verletzt oder getötet wird oder
+wenn bei ihrer Begehung ein Angehöriger dieses Staates festgehalten, bedroht, verletzt oder getötet wird; oder
 
 c)
 
 wenn sie mit dem Ziel begangen wird, diesen Staat zu einem Tun oder Unterlassen zu nötigen.
 
-3.12 Jeder Vertragsstaat, der seine Gerichtsbarkeit nach Absatz 2 begründet hat,
+3. Jeder Vertragsstaat, der seine Gerichtsbarkeit nach Absatz 2 begründet hat,
 notifiziert dies dem Generalsekretär. Hebt der Vertragsstaat diese Gerichtsbarkeit
-später wieder auf, so notifiziert er dies dem Generalsekretär.
-4.13 Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit über die in den Artikeln 2, 2bis und 2ter genannten Straftaten für den Fall zu
-begründen, dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er den
-Verdächtigen nicht an einen der Vertragsstaaten ausliefert, die in Übereinstimmung
-mit den Absätzen 1 und 2 des vorliegenden Artikels ihre Gerichtsbarkeit begründet
-haben.
+später wieder auf, so notifiziert er dies dem Generalsekretär.12
+4. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit
+über die in den Artikeln 2, 2bis und 2ter genannten Straftaten für den Fall zu begründen, dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er den Verdächtigen nicht an einen der Vertragsstaaten ausliefert, die in Übereinstimmung mit
+den Absätzen 1 und 2 des vorliegenden Artikels ihre Gerichtsbarkeit begründet
+haben.13
 5. Dieses Protokoll schliesst eine Strafgerichtsbarkeit, die nach innerstaatlichem
 Recht ausgeübt wird, nicht aus.
 Art. 4
@@ -274,12 +274,12 @@ ausdrücken,
 a)
 
 indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
-unterzeichnen oder
+unterzeichnen; oder
 
 b)
 
 indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung
-unterzeichnen und später ratifizieren, annehmen oder genehmigen oder
+unterzeichnen und später ratifizieren, annehmen oder genehmigen; oder
 
 c)
 
@@ -297,8 +297,8 @@ haben. Dieses Protokoll tritt jedoch nicht vor dem Inkrafttreten des Übereinkom
 
 14
 
-Eingefügt durch Art. 7 Abs. 3 des Prot. vom 14. Okt. 2005, von der BVers genehmigt am
-13. Juni 2008 und in Kraft getreten für die Schweiz am 28. Juli 2010 (AS 2010 3345
+Eingefügt durch Art. 7 Abs. 3 des Prot. vom 14. Okt. 2005, von der BVers genehmigt
+am 13. Juni 2008 und in Kraft getreten für die Schweiz am 28. Juli 2010 (AS 2010 3345
 3343; BBl 2008 1153).
 
 5
@@ -373,11 +373,12 @@ SR 0.120
 
 Schifffahrt
 
-Geltungsbereich am 19. März 201416
+Geltungsbereich am 11. August 201616
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -411,6 +412,14 @@ China*
 Costa Rica
 Côte d’Ivoire
 Dänemark*
+Deutschland
+Dominica
+Dominikanische Republik
+Dschibuti
+Ecuador
+El Salvador
+Estland
+Fidschi
 
 23. September 2003 B
 8. Januar
@@ -467,6 +476,20 @@ Dänemark*
 2012 B
 25. August
 1995
+6. November 1990 B
+12. Oktober
+2004 B
+12. August
+2009 B
+9. Juni
+2004 B
+10. März
+2003 B
+7. Dezember 2000 B
+28. Januar
+2004 B
+21. Mai
+2008 B
 
 22. Dezember 2003
 8. April
@@ -520,14 +543,28 @@ Dänemark*
 21. Juni
 2012
 23. November 1995
+1. März
+1992
+10. Januar
+2005
+10. November 2009
+7. September 2004
+8. Juni
+2003
+7. März
+2001
+27. April
+2004
+19. August
+2008
 
 16
 
 8
 
-AS 1993 1928, 2002 3839, 2004 2755, 2005 4441, 2008 101, 2010 2297 und 2014 765.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA www.eda.admin.ch/vertraege).
+AS 1993 1923, 2002 3839, 2004 2755, 2005 4441, 2008 101, 2010 2297, 2014 765, 2016
+2961. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 0.747.711
 
@@ -538,17 +575,10 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Deutschland
-Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
-Estland
-Fidschi
 Finnland
 Frankreich*
 Georgien
@@ -578,6 +608,7 @@ Katar
 Kenia
 Kiribati
 Komoren
+Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba*
@@ -585,21 +616,13 @@ Kuwait
 Laos
 Lesotho
 Lettland
+Libanon
+Liberia
+Libyen
+Liechtenstein
+Litauen
+Luxemburg
 
-6. November 1990 B
-12. Oktober
-2004 B
-12. August
-2009 B
-9. Juni
-2004 B
-10. März
-2003 B
-7. Dezember 2000 B
-28. Januar
-2004 B
-21. Mai
-2008 B
 28. April
 2000 B
 2. Dezember 1991
@@ -652,6 +675,8 @@ Lettland
 17. November 2005 B
 6. März
 2008 B
+28. Mai
+2015 B
 10. Juni
 2003
 18. März
@@ -664,21 +689,17 @@ Lettland
 25. Juni
 2013 B
 4. Dezember 2002 B
+16. Dezember 1994 B
+5. Oktober
+1995
+8. August
+2002 B
+8. November 2002 B
+30. Januar
+2003 B
+5. Januar
+2011 B
 
-1. März
-1992
-10. Januar
-2005
-10. November 2009
-7. September 2004
-8. Juni
-2003
-7. März
-2001
-27. April
-2004
-19. August
-2008
 27. Juli
 2000
 1. März
@@ -727,6 +748,8 @@ Lettland
 2006
 4. Juni
 2008
+26. August
+2015
 8. September 2003
 16. November 2005
 18. Februar
@@ -737,6 +760,17 @@ Lettland
 23. September 2013
 4. März
 2003
+16. März
+1995
+3. Januar
+1996
+6. November 2002
+6. Februar
+2003
+30. April
+2003
+5. April
+2011
 9
 
 0.747.711
@@ -747,15 +781,10 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Libanon
-Liberia
-Libyen
-Liechtenstein
-Litauen
-Luxemburg
 Madagaskar
 Malawi
 Malediven
@@ -779,6 +808,7 @@ Neuseeland
 Nicaragua
 Niederlande*
 Niger
+Nigeria
 Niue
 Norwegen
 Oman
@@ -793,19 +823,13 @@ Polen
 Portugal
 Rumänien
 Russland
+San Marino
 São Tomé und Príncipe
 Saudi-Arabien
+Schweden
+Schweiz
+Senegal
 
-16. Dezember 1994 B
-5. Oktober
-1995
-8. August
-2002 B
-8. November 2002 B
-30. Januar
-2003 B
-5. Januar
-2011 B
 15. September 2006 B
 10. Januar
 2014 B
@@ -847,6 +871,8 @@ Saudi-Arabien
 1992
 30. August
 2006 B
+18. Juni
+2015
 22. Juni
 2009 B
 18. April
@@ -870,22 +896,17 @@ Saudi-Arabien
 1993 B
 4. Mai
 2001
+15. Dezember 2014 B
 5. Mai
 2006 B
 2. Februar
 2006
+13. September 1990
+12. März
+1993
+9. August
+2004 B
 
-16. März
-1995
-3. Januar
-1996
-6. November 2002
-6. Februar
-2003
-30. April
-2003
-5. April
-2011
 14. Dezember 2006
 10. April
 2014
@@ -924,6 +945,7 @@ Saudi-Arabien
 3. Juni
 1992
 28. November 2006
+18. September 2015
 20. September 2009
 1. März
 1992
@@ -950,10 +972,17 @@ Saudi-Arabien
 1993
 2. August
 2001
+15. März
+2015
 3. August
 2006
 3. Mai
 2006
+1. März
+1992
+10. Juni
+1993
+7. November 2004
 
 10
 
@@ -966,14 +995,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Schweden
-Schweiz
-Senegal
 Serbien
 Seychellen
+Singapur
 Slowakei
 Slowenien
 Spanien
@@ -1000,18 +1028,16 @@ Vereinigte Arabische Emirate*
 Vereinigte Staaten
 Vereinigtes Königreich*
 Insel Man
+Jersey
 Vietnam
 Zypern
 
-13. September 1990
-12. März
-1993
-9. August
-2004 B
 2. März
 2005 B
 24. Januar
 1989
+12. August
+2015 B
 8. Dezember 2000 B
 18. Juli
 2003 B
@@ -1057,20 +1083,18 @@ Zypern
 1991
 8. Februar
 1999
+17. Oktober
+2014
 12. Juli
 2002 B
 2. Februar
 2000 B
 
-1. März
-1992
-10. Juni
-1993
-7. November 2004
 31. Mai
 2005
 1. März
 1992
+10. November 2015
 8. März
 2000
 16. Oktober
@@ -1118,18 +1142,17 @@ Zypern
 1992
 7. Mai
 1999
+17. Oktober
+2014
 10. Oktober
 2002
 2. Mai
 2000
 
-*
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI):
-www.imo.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern
-bezogen werden.
+www.imo.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 11
 
