@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocollo facoltativo del 18 dicembre 2002 alla Convenzione contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2015-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20150121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20150121-it-pdf-a.pdf"
+version: "2016-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20160811/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20160811-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall'Assemblea federale il 20 marzo 20092
 Strumento di ratificazione depositato dalla Svizzera il 24 settembre 2009
 Entrato in vigore per la Svizzera il 24 ottobre 2009
 
-(Stato 21 gennaio 2015)
+(Stato 11 agosto 2016)
 
 Preambolo
 Gli Stati Parte al presente Protocollo,
@@ -66,7 +66,7 @@ strumenti non giudiziari a carattere preventivo, fondati su visite periodiche ne
 luoghi di detenzione,
 hanno convenuto quanto segue:
 
-Parte I
+Parte I:
 Principi generali
 Art. 1
 Il presente Protocollo si prefigge di istituire un sistema di visite periodiche, effettuate da organismi indipendenti internazionali e nazionali, nei luoghi in cui si
@@ -110,7 +110,7 @@ altre pene o trattamenti crudeli, inumani o degradanti.
 uno stabilimento di sorveglianza pubblico o privato dal quale essa non è autorizzata
 a uscire liberamente, ordinato da un’autorità giudiziaria o amministrativa o da qualsiasi altra autorità pubblica.
 
-Parte II
+Parte II:
 Sottocomitato per la prevenzione
 Art. 5
 1. Il Sottocomitato per la prevenzione si compone di dieci membri. Il numero dei
@@ -256,7 +256,7 @@ contro la tortura hanno luogo simultaneamente.
 
 Diritti dell’uomo e libertà fondamentali
 
-Parte III
+Parte III:
 Mandato del Sottocomitato per la prevenzione
 Art. 11
 Il Sottocomitato per la prevenzione:
@@ -392,7 +392,7 @@ articoli 12 e 14 con il Sottocomitato per la prevenzione o di prendere conformem
 migliorare la situazione, su domanda del Sottocomitato per la prevenzione il Comitato contro la tortura può decidere, alla maggioranza dei suoi membri e sentito lo
 Stato Parte interessato, di fare una dichiarazione pubblica in proposito o di pubblicare il rapporto del Sottocomitato per la prevenzione.
 
-Parte IV
+Parte IV:
 Meccanismi nazionali per la prevenzione
 Art. 17
 Ogni Stato Parte mantiene, designa o istituisce, al più tardi un anno dopo l’entrata in
@@ -492,7 +492,7 @@ merito ai possibili provvedimenti di attuazione.
 Art. 23
 Gli Stati Parte al presente Protocollo s’impegnano a pubblicare e a divulgare i rapporti annuali dei meccanismi nazionali per la prevenzione.
 
-Parte V
+Parte V:
 Dichiarazione
 Art. 24
 1. Al momento della ratifica, gli Stati Parte possono fare una dichiarazione secondo
@@ -509,7 +509,7 @@ Prot. facoltativo
 
 0.105.1
 
-Parte VI
+Parte VI:
 Disposizioni finanziarie
 Art. 25
 1. Le spese risultanti dai lavori del Sottocomitato per la prevenzione istituito in virtù
@@ -528,7 +528,7 @@ d’educazione dei meccanismi nazionali per la prevenzione.
 Governi, delle organizzazioni intergovernative e non governative e di altri enti
 privati o pubblici.
 
-Parte VII
+Parte VII:
 Disposizioni finali
 Art. 27
 1. Il presente Protocollo è aperto alla firma di tutti gli Stati firmatari della Convenzione.
@@ -653,7 +653,7 @@ copia certificata conforme a tutti gli Stati.
 Tortura ed altre pene o trattamenti crudeli, inumani o degradanti.
 Prot. facoltativo
 
-Campo d’applicazione il 21 gennaio 20158
+Campo d’applicazione l’11 agosto 20168
 Stati partecipanti
 
 Ratifica
@@ -664,6 +664,7 @@ Argentina
 Armenia
 Austria
 Azerbaigian*
+Belize
 Benin
 Bolivia
 Bosnia ed Erzegovina*
@@ -672,6 +673,7 @@ Bulgaria
 Burkina Faso
 Burundi
 Cambogia
+Capo Verde
 Ceca, Repubblica
 Cile
 Cipro
@@ -702,6 +704,7 @@ Liechtenstein
 14 settembre
 4 dicembre
 28 gennaio
+4 settembre
 20 settembre
 23 maggio
 24 ottobre
@@ -710,6 +713,7 @@ Liechtenstein
 7 luglio
 18 ottobre
 30 marzo
+1° aprile
 10 luglio
 12 dicembre
 29 aprile
@@ -744,6 +748,7 @@ Entrata in vigore
 2006 A
 2012
 2009
+2015 A
 2006
 2006
 2008
@@ -752,6 +757,7 @@ Entrata in vigore
 2010
 2013 A
 2007
+2016
 2006
 2008
 2009
@@ -782,6 +788,7 @@ Entrata in vigore
 14 ottobre
 3 gennaio
 27 febbraio
+4 ottobre
 20 ottobre
 22 giugno
 23 novembre
@@ -790,6 +797,7 @@ Entrata in vigore
 6 agosto
 17 novembre
 29 aprile
+1° maggio
 9 agosto
 11 gennaio
 29 maggio
@@ -820,6 +828,7 @@ Entrata in vigore
 2006
 2013
 2009
+2015
 2006
 2006
 2008
@@ -828,6 +837,7 @@ Entrata in vigore
 2010
 2013
 2007
+2016
 2006
 2009
 2009
@@ -853,9 +863,9 @@ Entrata in vigore
 2006
 2006
 
-RU 2009 5449, 2010 6407, 2011 4555, 2013 697, 2014 511 e 2015 379.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2009 5449, 2010 6407, 2011 4555, 2013 697, 2014 511, 2015 379 e 2016 2951.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 15
 
@@ -879,6 +889,7 @@ Mauritania
 Maurizio
 Messico
 Moldova
+Mongolia
 Montenegro*
 Mozambico
 Nauru
@@ -897,10 +908,12 @@ Portogallo
 Regno Unito
 Man, Isola di
 Romania*
+Ruanda
 Senegal
 Serbia
 Slovenia
 Spagna
+Sudan del Sud
 Svezia
 Svizzera
 Togo
@@ -919,6 +932,7 @@ Ucraina
 21 giugno
 11 aprile
 24 luglio
+12 febbraio
 6 marzo
 1° luglio
 24 gennaio
@@ -937,10 +951,12 @@ Ucraina
 10 dicembre
 24 febbraio
 2 luglio
+30 giugno
 18 ottobre
 26 settembre
 23 gennaio
 4 aprile
+30 aprile
 14 settembre
 24 settembre
 20 luglio
@@ -963,6 +979,7 @@ Entrata in vigore
 2005 A
 2005
 2006
+2015
 2009
 2014 A
 2013 A
@@ -981,10 +998,12 @@ Entrata in vigore
 2003
 2014
 2009
+2015 A
 2006
 2006
 2007 A
 2006
+2015 A
 2005
 2009
 2010
@@ -1003,6 +1022,7 @@ Entrata in vigore
 22 giugno
 22 giugno
 23 agosto
+14 marzo
 5 aprile
 31 luglio
 23 febbraio
@@ -1021,10 +1041,12 @@ Entrata in vigore
 22 giugno
 24 febbraio
 1° agosto
+30 luglio
 17 novembre
 26 ottobre
 22 febbraio
 22 giugno
+30 maggio
 22 giugno
 24 ottobre
 19 agosto
@@ -1043,6 +1065,7 @@ Entrata in vigore
 2006
 2006
 2006
+2015
 2009
 2014
 2013
@@ -1061,10 +1084,12 @@ Entrata in vigore
 2006
 2014
 2009
+2015
 2006
 2006
 2007
 2006
+2015
 2006
 2009
 2010
@@ -1088,11 +1113,6 @@ Uruguay
 12 gennaio
 8 dicembre
 
-*
-
-a
-b
-
 Entrata in vigore
 
 2012 A
@@ -1104,13 +1124,13 @@ Entrata in vigore
 2012
 2006
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU.Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Il Prot. non vale per Tokelau.
-Il Prot. si applica al Regno in Europa.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU.Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Il Prot. non vale per Tokelau.
+b Il Prot. si applica al Regno in Europa.
 
 17
 
