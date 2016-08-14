@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.17"
 title: "Reglement über die Höhere Fachschule Landwirtschaft"
 lang: "de"
-version: "2014-09-15"
-source: "https://www.lexfind.ch/tolv/117846/de"
+version: "2016-08-15"
+source: "https://www.lexfind.ch/tolv/117852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21420"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Höhere Fachschule Landwirtschaft
 (Reglement HFLW)
-Vom 9. Juli 2012 (Stand 15. September 2014)
+Vom 9. Juli 2012 (Stand 15. August 2016)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung)
@@ -93,24 +93,24 @@ Näheres regelt die Rektorin bzw. der Rektor des LBBZ Schluechthof in einem Prom
 Diplomprüfung
 1
 Die Diplomprüfung besteht aus mehreren mündlichen und schriftlichen
-Prüfungen. Die Prüfungen sind in drei Prüfungssessionen aufgeteilt:
-a) Prüfungssession 1:
-1.
-Rechnungswesen;
-2. * Kommunikation;
-3. * Produktionstechnik.
-b) Prüfungssession 2:
-1.
-Mathematik.
-c) Prüfungssession 3:
-1.
-Korrespondenz;
-2.
+Prüfungen, welche in Prüfungssessionen aufgeteilt sind. *
+a) * …
+b) * …
+c) * …
+2
+Geprüft werden folgende Fächer: *
+a) Korrespondenz;
+b) Produktionstechnik;
+c) Rechnungswesen;
+d) Kommunikation;
+e) Mathematik;
+f)
 Verkauf;
-3.
-angewandte Medienkunde;
-4.
-interdisziplinäre Prüfung.
+g) angewandte Medienkunde.
+3
+Zusätzlich wird eine interdisziplinäre Prüfung abgenommen. *
+4
+Die Rektorin bzw. der Rektor des LBBZ Schluechthof bestimmt die Aufteilung der Fächer bzw. der interdisziplinären Prüfung auf die Prüfungssessionen. *
 § 8
 Wiederholung der Prüfungen
 1
@@ -135,7 +135,6 @@ Die Prüfungskommission setzt sich aus den Lehrpersonen der Höheren
 Fachschule Landwirtschaft zusammen. *
 3
 Den Vorsitz hat das Amt für Berufsbildung. *
-
 3
 
 413.17
@@ -157,14 +156,18 @@ und die Gebühren fest.
 § 12a *
 Weitergeltung bisherigen Rechts
 1
-Bei Änderungen dieses Reglements gilt für die Studentinnen und Studenten diejenige Version, welche zum Zeitpunkt ihres Studienbeginns in Kraft
-war. *
+Für Studentinnen und Studenten, welche die Ausbildung vor dem Jahr
+2016 begonnen haben, gilt der § 7 des Reglements über die Höhere Fachschule Landwirtschaft (Reglement HFLW) in der Fassung vom 4. September 20131). *
 § 13
 Inkrafttreten
 1
 Dieses Reglement tritt am 1. August 2012 in Kraft.
 
+1)
+
 4
+
+Reglement HFLW vom 4. September 2013
 
 413.17
 
@@ -186,6 +189,14 @@ Beschluss
 03.09.2014
 03.09.2014
 03.09.2014
+19.09.2016
+19.09.2016
+19.09.2016
+19.09.2016
+19.09.2016
+19.09.2016
+19.09.2016
+19.09.2016
 
 Inkrafttreten
 01.08.2012
@@ -204,6 +215,14 @@ Inkrafttreten
 15.09.2014
 15.09.2014
 15.09.2014
+15.08.2016
+15.08.2016
+15.08.2016
+15.08.2016
+15.08.2016
+15.08.2016
+15.08.2016
+15.08.2016
 
 Element
 Erlass
@@ -222,6 +241,14 @@ Erlass
 § 7 Abs. 1, a), 2.
 § 7 Abs. 1, a), 3.
 § 12a Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, c)
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 7 Abs. 4
+§ 12a Abs. 1
 
 Änderung
 Erstfassung
@@ -238,6 +265,14 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 geändert
 
@@ -258,6 +293,14 @@ GS 2013/049
 GS 2014/051
 GS 2014/051
 GS 2014/051
+GS 2016/035
+GS 2016/035
+GS 2016/035
+GS 2016/035
+GS 2016/035
+GS 2016/035
+GS 2016/035
+GS 2016/035
 
 5
 
@@ -273,13 +316,21 @@ Erlass
 § 6 Abs. 1, i)
 § 6 Abs. 1, j)
 § 6 Abs. 1, k)
+§ 7 Abs. 1
+§ 7 Abs. 1, a)
 § 7 Abs. 1, a), 2.
 § 7 Abs. 1, a), 3.
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, c)
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 7 Abs. 4
 § 10 Abs. 1
 § 10 Abs. 2
 § 10 Abs. 3
 § 11 Abs. 3
 § 12a
+§ 12a Abs. 1
 § 12a Abs. 1
 
 6
@@ -293,14 +344,22 @@ Beschluss
 21.08.2013
 21.08.2013
 21.08.2013
+19.09.2016
+19.09.2016
 03.09.2014
 03.09.2014
+19.09.2016
+19.09.2016
+19.09.2016
+19.09.2016
+19.09.2016
 21.08.2013
 21.08.2013
 21.08.2013
 21.08.2013
 21.08.2013
 03.09.2014
+19.09.2016
 
 Inkrafttreten
 01.08.2012
@@ -311,14 +370,22 @@ Inkrafttreten
 04.09.2013
 04.09.2013
 04.09.2013
+15.08.2016
+15.08.2016
 15.09.2014
 15.09.2014
+15.08.2016
+15.08.2016
+15.08.2016
+15.08.2016
+15.08.2016
 04.09.2013
 04.09.2013
 04.09.2013
 04.09.2013
 04.09.2013
 15.09.2014
+15.08.2016
 
 Änderung
 Erstfassung
@@ -330,12 +397,20 @@ geändert
 eingefügt
 eingefügt
 geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 GS Fundstelle
@@ -347,11 +422,19 @@ GS 2013/049
 GS 2013/049
 GS 2013/049
 GS 2013/049
+GS 2016/035
+GS 2016/035
 GS 2014/051
 GS 2014/051
+GS 2016/035
+GS 2016/035
+GS 2016/035
+GS 2016/035
+GS 2016/035
 GS 2013/049
 GS 2013/049
 GS 2013/049
 GS 2013/049
 GS 2013/049
 GS 2014/051
+GS 2016/035
