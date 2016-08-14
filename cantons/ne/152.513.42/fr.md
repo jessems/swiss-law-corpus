@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.42"
 title: "Arrêté concernant les assistants techniques des écoles professionnelles"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61196/fr"
+version: "2016-08-15"
+source: "https://www.lexfind.ch/tolv/61198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11571"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ janvier
 1998
 
 Arrêté
-concernant les assistants techniques
-des écoles professionnelles
+concernant les assistants techniques des écoles
+professionnelles
 
-Etat au
-er
-1 août 2013
+Etat en
+août 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 23 juin 19811);
@@ -49,18 +48,17 @@ d'ingénieure ou d'ingénieur HES ou d'un titre jugé équivalent.
 
 Ils peuvent être engagés selon trois statuts:
 
-a) assistante technique junior et assistant technique junior;
-b) assistante technique et assistant technique;
-c) assistante technique senior et assistant technique senior: personne ayant
-des compétences essentielles à la bonne marche du service technique du
-secondaire 2 (STS2).
+a) assistante technique junior et assistant technique junior pour les titulaires
+d'un CFC;
+b) assistante technique ES/HES et assistant technique ES/HES pour les
+titulaires d'un diplôme ES ou HES;
+c) assistante technique senior et assistant technique senior: personne titulaire
+d'un diplôme ES ou HES et ayant des compétences essentielles à la bonne
+marche du service informatique du secondaire 2 (SiS2).
 Fonction
 
 Art. 2 Les assistants techniques sont détachés auprès des ateliers et
 laboratoires par les directions d'écoles et ont les obligations suivantes:
-a) exécuter des travaux de nature technique ou administrative;
-b) participer à des travaux de développement;
-
 o
 
 FO 1998 N 9
@@ -75,18 +73,21 @@ FO 1996 N° 97; actuellement R du 9 mars 2005 (RSN 152.511.10)
 5)
 Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
 6)
-Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
+Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
+modifié par A du 3 février 2016 (FO 2016 N° 5) avec effet au début de l’année scolaire 20162017
 
 1
 
 152.513.42
+a) exécuter des travaux de nature technique ou administrative;
+b) participer à des travaux de développement;
 c) exercer le contrôle des installations et des équipements qui leur sont
 confiés.
 Activités
 particulières
 
-Art. 37) Dans le cadre de leur fonction, les assistants techniques et les
-assistants techniques senior peuvent également être chargés des activités
+Art. 37) Dans le cadre de leur fonction, les assistants techniques ES/HES et
+les assistants techniques senior peuvent également être chargés des activités
 suivantes:
 a) donner au maximum l'équivalent de 240 périodes annuelles d'enseignement
 dans la mesure où ils disposent de la formation pédagogique exigée;
@@ -94,8 +95,8 @@ b) participer à des activités parascolaires.
 
 Nature du contrat
 
-Art. 48) 1Les assistants techniques junior et les assistants techniques sont
-engagés sur la base d'un contrat de droit privé de durée déterminée.
+Art. 48) 1Les assistants techniques junior et les assistants techniques ES/HES
+sont engagés sur la base d'un contrat de droit privé de durée déterminée.
 2
 
 Sauf dispositions particulières, le contrat est régi par le code des obligations.
@@ -105,22 +106,32 @@ fonction des
 assistants
 techniques junior
 
-Art. 59) Les assistants techniques junior sont de jeunes titulaires d'un CFC et
-sont engagés pour une année scolaire au maximum.
+Art. 59) 1Les assistants techniques junior sont engagés pour une année
+scolaire.
+2
 
-Durée de la
-fonction des
-assistants
+L'engagement peut être reconduit jusqu'à concurrence d'une durée de deux
+ans.
+3
+
+Exceptionnellement, il peut être admis, avec l'accord du département, une
+année supplémentaire de fonction.
+4
+
+Avec l'accord de leur direction, les assistants techniques junior débutant une
+formation supérieure en emploi en lien avec leur activité, peuvent être engagés
+par contrat de durée déterminée jusqu'à la fin prévue de leur formation.
+Durée de fonction
+des assistants
 techniques
+ES/HES
 
 Art. 5a10)
+scolaire.
 
-2à4
-
-Abrogés
 1
 
-Les assistants techniques sont engagés pour une année scolaire.
+Les assistants techniques ES/HES sont engagés pour une année
 
 2
 
@@ -132,16 +143,33 @@ Exceptionnellement, il peut être admis, avec l'accord du département, une
 année supplémentaire de fonction.
 4
 
-Les assistants techniques doivent être informés trois mois à l'avance lorsque
-le contrat n'est pas renouvelé.
+Abrogé.
+
+7)
+
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
+A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017
+8)
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
+A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017
+9)
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
+A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017
+10)
+Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
+modifié par A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 20162017
+
+2
+
+152.513.42
 Durée de la
 fonction des
 assistants
 techniques senior
 
 Art. 5b11) 1A l'échéance du délai de deux ans fixé ci-dessus, les assistants
-techniques peuvent être promus assistants techniques senior et être engagés
-pour une durée indéterminée.
+techniques ES/HES peuvent être promus assistants techniques senior et être
+engagés pour une durée indéterminée.
 2
 
 Ils sont alors nommés conformément aux dispositions de la loi sur le statut de
@@ -164,26 +192,10 @@ Traitement
 Art. 712) Les assistants techniques sont mis au bénéfice des classes de
 traitement prévues à l'article 10 du règlement concernant les traitements de la
 fonction publique, soit:
-7)
-
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
-9)
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
-10)
-Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
-11)
-Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
-12)
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
-8)
-
-2
-
-152.513.42
 a) assistants techniques junior: 17a-16a-15a;
-b) assistants techniques: 13a-12a-11a;
+b) assistants techniques ES/HES: 13a-12a-11a;
 c) assistants techniques senior: 12a-11a-10a.
+
 Vacances
 
 Art. 8 Les assistants techniques ont droit à six semaines de vacances par
@@ -195,35 +207,36 @@ Art. 913) 1Les assistants techniques sont affiliés à la Caisse de pensions de
 l'Etat, dans les limites fixées par la loi cantonale.
 2
 
-Les assistants techniques et senior font d'office partie de la Caisse cantonale
-de remplacement du personnel des établissements d'enseignement public.
+Les assistants techniques ES/HES et senior font d'office partie de la Caisse
+cantonale de remplacement du personnel des établissements d'enseignement
+public.
 3
 
 Ils sont assurés contre les accidents professionnels et non-professionnels
 conformément aux dispositions légales en vigueur.
-Résiliation
-anticipée du
-contrat de droit
-privé
-
-Art. 1014) Si des circonstances particulières le justifient, l'engagement peut
-être résilié d'un commun accord avant son échéance.
-
+Art. 1014)
 Publication
 
 Art. 1115) Le Département de l'éducation et de la famille est chargé de
 l'application du présent règlement, qui sera publié dans la Feuille officielle et
 inséré au Recueil de la législation neuchâteloise.
 
-13)
+11)
 
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
+Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
+modifié par A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 20162017
+12)
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
+A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017
+13)
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
+A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017
+14)
+Abrogé par A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 20162017
 15)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
-14)
 
 3
