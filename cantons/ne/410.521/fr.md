@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "410.521"
-title: "Arrêté définissant les modalités d'appréciation du travail des élèves et les critères de promotion dans les années 6 et 7 de la scolarité obligatoire"
+title: "Arrêté définissant les modalités d'appréciation du travail des élèves et les critères de promotion dans l’année 7 de la scolarité obligatoire"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/60710/fr"
+version: "2016-08-15"
+source: "https://www.lexfind.ch/tolv/60711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11490"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ février
 
 Arrêté
 définissant les modalités d'appréciation du travail des
-élèves et les critères de promotion dans les années 6 et 7
-de la scolarité obligatoire1)
+élèves et les critères de promotion dans l’année 7 de la
+scolarité obligatoire1)
 
 Etat en
-août 2015
+août 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation scolaire, du 28 mars 19842);
@@ -42,14 +42,13 @@ Dispositions générales
 But
 
 Article premier7) Le présent arrêté définit les modalités de promotion dans
-les années 6 et 7 de la scolarité obligatoire.
+l’année 7 de la scolarité obligatoire.
 Art. 28)
 
 1)
 
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
-2015-2016
+2014-2015, A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire 20152016 et A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 o
 FO 2005 N 15
 2)
@@ -64,8 +63,7 @@ RSN 410.311
 RSN 410.312
 7)
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
-2015-2016
+2014-2015, A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire 20152016 et A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 8)
 Abrogé par A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire 20142015
 
@@ -107,7 +105,7 @@ connaissance de l'environnement;
 éducation musicale;
 activités créatrices;
 éducation physique;
-allemand (en 6e et en 7e).
+allemand.
 
 2
 
@@ -122,8 +120,7 @@ cantonales
 
 Art. 510) En fin d’année scolaire, le Département de l’éducation et de la
 famille11) (ci-après: le département) organise des épreuves de référence pour
-les élèves de 6e et de 7e années qui servent à mesurer l'acquisition des
-objectifs du programme.
+les élèves qui servent à mesurer l'acquisition des objectifs du programme.
 
 Bulletin
 d'informations
@@ -138,7 +135,7 @@ d’enseignement.
 3
 
 Toute communication d’une situation problématique fait l’objet d’un entretien
-entre les enseignants et les parents.
+entre les enseignant-e-s et les parents.
 4
 
 Une rubrique est ouverte à l’élève et à ses parents.
@@ -146,12 +143,10 @@ Une rubrique est ouverte à l’élève et à ses parents.
 9)
 
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
-2015-2016
+2014-2015, A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire 20152016 et A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 10)
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
-2015-2016
+2014-2015, A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire 20152016 et A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 11)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
@@ -159,7 +154,8 @@ er
 (FO 2013 N° 31), avec effet au 1 août 2013.
 12)
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015
+2014-2015 et A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
 
 2
 
@@ -170,8 +166,12 @@ A la fin de l’année scolaire, le bulletin d’informations devient la propri�
 parents.
 Carnet scolaire
 
-Art. 713) 1Un carnet scolaire qui couvre notamment les années 6 et 7 de la
-scolarité obligatoire est remis à l’élève à la fin de chaque année scolaire.
+Art. 713)
+
+1
+
+Un carnet scolaire est remis à l'élève à la fin de l'année scolaire.
+
 2
 
 Il donne des informations globales sous forme de codes et de commentaires.
@@ -182,8 +182,8 @@ Abrogé.
 
 4
 
-Une rubrique est ouverte aux enseignants des cours de langue et de culture
-d’origine.
+Une rubrique est ouverte aux enseignant-e-s des cours de langue et de
+culture d’origine.
 Séance des
 parents
 
@@ -206,19 +206,7 @@ rencontrées par leur enfant.
 CHAPITRE 3
 Passage et promotion des élèves
 Art. 1014)
-e
-
-Passage de 6 en
-e
-7
-
-Art. 1115) 1Au terme de la 6e année, le passage en 7e année est automatique.
-En 6e année, les codes qui expriment l’évaluation sommative n’ont qu’une
-valeur indicative.
-2
-
-Sont réservés les cas particuliers.
-
+Art. 1115)
 Normes de
 promotion au
 terme des cycles
@@ -234,24 +222,6 @@ Sont réservés les cas particuliers.
 
 Abrogé.
 
-13)
-
-Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
-2015-2016
-14)
-Abrogé par A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire 20142015
-15)
-Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015
-16)
-Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
-2015-2016
-
-3
-
-410.521
 Dérogations
 
 Art. 1317)
@@ -261,6 +231,26 @@ répétée.
 
 Lorsque les circonstances le justifient, l'année scolaire peut être
 
+13)
+
+Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
+2014-2015, A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire 20152016 et A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+14)
+Abrogé par A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire 20142015
+15)
+Abrogé par A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+16)
+Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
+2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
+2015-2016
+17)
+
+Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
+2014-2015, A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire 2015-
+
+3
+
+410.521
 2
 
 Lorsque des circonstances particulières l’exigent, un retour dans l'année
@@ -276,7 +266,7 @@ scolaire communale ou intercommunale compétente est nécessaire dans les
 cas prévus aux alinéas 1 et 2.
 5
 
-L’accord de toutes les parties (enseignants, parents, autorités scolaires
+L’accord de toutes les parties (enseignant-e-s, parents, autorités scolaires
 compétentes ou par délégation la direction d’école) est nécessaire dans les
 cas décrits aux alinéas 2 et 3.
 6
@@ -307,11 +297,7 @@ Publication
 Art. 16 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-17)
-
-Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
-2015-2016
+2016 et A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 18)
 FO 2002 N° 65
 19)
