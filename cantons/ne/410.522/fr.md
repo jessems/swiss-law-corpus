@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.522"
 title: "Arrêté concernant l'évaluation des apprentissages de l'élève dans le cycle 1"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/64547/fr"
+version: "2016-08-15"
+source: "https://www.lexfind.ch/tolv/64549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12387"
 format: "pdf"
 ---
@@ -19,11 +19,11 @@ concernant l'évaluation des apprentissages de l'élève
 dans le cycle 1
 
 Etat en
-août 2015
+août 2016
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
-vu la loi sur l'organisation scolaire (LOS), du 28 mars 1984)2;
+vu la loi sur l'organisation scolaire (LOS), du 28 mars 19842);
 sur la proposition de la conseillère d'Etat, cheffe du Département de
 l'éducation et de la famille,
 arrête:
@@ -32,12 +32,13 @@ CHAPITRE PREMIER
 Disposition générale
 Objet
 
-Article premier Le présent arrêté définit les modalités d’évaluation des
+Article premier3) Le présent arrêté définit les modalités d’évaluation des
 apprentissages de l'élève dans le premier cycle de la scolarité obligatoire
-(années 1 à 4) et les critères de promotion au cycle 2.
+(années 1 à 4) et les critères de promotion au cycle 2 sous réserve des écoles
+spécialisées et des institutions avec classe-s interne-s.
 
 CHAPITRE 2
-Évaluation
+Evaluation
 Fonctions de
 l'évaluation
 
@@ -46,14 +47,14 @@ a) l'aide à l'apprentissage;
 b) la reconnaissance des connaissances et des compétences.
 
 Rôle de
-l'enseignant
+l'enseignant-e
 
-Art. 3 1L'enseignant analyse et interprète les données recueillies sur les
+Art. 34) 1L'enseignant-e analyse et interprète les données recueillies sur les
 apprentissages de l'élève lors d'activités accomplies à l'école (observations,
 traces écrites ou orales, etc.).
 2
 
-Sur la base des informations recueillies, l'enseignant prend des décisions
+Sur la base des informations recueillies, l'enseignant-e prend des décisions
 pédagogiques pour favoriser la progression des apprentissages de l'élève.
 Les disciplines ou
 domaines
@@ -63,11 +64,6 @@ disciplinaires
 Art. 4 1Les disciplines ou domaines disciplinaires (ci-après: les disciplines)
 figurant dans le Plan d'études romand (ci-après: PER) sont évalués tout au
 long du cycle 1.
-2
-
-L'autorité scolaire compétente, d'entente avec le service de l’enseignement
-obligatoire (ci-après: le service), détermine les disciplines non évaluées dans
-certaines situations particulières.
 
 o
 
@@ -76,22 +72,41 @@ FO 2014 N 21
 RSN 410.23
 2)
 RSN 410.10
+3)
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+4)
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
 
 1
 
 410.522
-Art. 5 1L'enseignant consigne ses observations au sens de l'article 3 dans un
-"Recueil de traces" et un "Document des acquis de connaissances et de
-compétences".
+2
+
+L'autorité scolaire compétente, d'entente avec le service de l’enseignement
+obligatoire (ci-après: le service), détermine les disciplines non évaluées dans
+certaines situations particulières.
+Art. 55) 1L'enseignant-e consigne ses observations au sens de l’article 3 dans
+un "Recueil de traces des progressions" et un "Document des acquis de
+connaissances et de compétences".
 
 Modalités
 d'évaluation
 
 2
 
-Ces documents sont élaborés par l'enseignant, selon ses besoins et ses
+Le document "Recueil de traces des progressions" permet à l’enseignant-e de
+regrouper des travaux représentatifs des progressions de l’élève.
+3
+
+Le "Document des acquis de connaissances et de compétences", permet à
+l’enseignant-e de noter des compétences observées chez l’élève.
+4
+
+Ces documents sont élaborés par l’enseignant-e, selon ses besoins et ses
 sensibilités, en suivant les consignes du service.
-Art. 6 1En fin d’année scolaire, le Département de l’éducation et de la famille
+Art. 66) 1En fin d’année scolaire, le Département de l’éducation et de la famille
 organise des épreuves de référence pour les élèves de 3e et 4e années; ces
 épreuves contribuent, entre autres moyens, à mesurer l’acquisition de
 connaissances et de compétences.
@@ -101,8 +116,8 @@ référence
 
 2
 
-Les résultats de l'élève aux épreuves de référence sont introduits dans le
-"Document des acquis de connaissances et de compétences".
+Les résultats de l’élève aux épreuves de référence sont communiqués aux
+parents.
 Art. 7 A partir de la 3e année, les disciplines suivantes font l’objet d’un code
 de fin d’année inscrit dans le bulletin annuel:
 
@@ -141,14 +156,26 @@ Ils signifient que les apprentissages de l’élève:
 
 A: dépassent les attentes de fin de cycle;
 B: répondent aux attentes de fin de cycle;
+5)
+
+6)
+
+2
+
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+
+410.522
 C: répondent dans leur majeure partie aux attentes de fin de cycle;
 D: ne répondent pas aux attentes de fin de cycle.
 Élève ayant des
 besoins éducatifs
 particuliers
 
-Art. 10 Pour l’élève ayant des besoins éducatifs particuliers, les membres du
-corps enseignant et de direction concernés doivent tenir compte, dans
+Art. 107) Pour l’élève ayant des besoins éducatifs particuliers, les membres
+du corps enseignant-e et de direction concernés doivent tenir compte, dans
 l'évaluation de ses apprentissages, des éventuelles mesures d'adaptation dont
 il bénéficie selon les dispositions cantonales en vigueur.
 
@@ -156,15 +183,12 @@ CHAPITRE 3
 Parcours de l'élève dans le cycle 1
 Durée
 
-2
-
 Art. 11
 
 1
 
 Le cycle 1 s'effectue en principe en quatre ans.
 
-410.522
 2
 
 Dans des cas exceptionnels, lorsque les intérêts de l’élève le commandent,
@@ -211,19 +235,31 @@ Décision de
 promotion ou de
 non-promotion
 
-Art. 15 1Au terme du cycle 1, l’autorité scolaire compétente décide, sur
-proposition de l'enseignant, de la promotion ou de la non-promotion des
+Art. 158) 1Au terme du cycle 1, l’autorité scolaire compétente décide, sur
+proposition de l'enseignant-e, de la promotion ou de la non-promotion des
 élèves.
 2
 
-Avant toute décision de non-promotion, l’enseignant prend contact avec les
+Avant toute décision de non-promotion, l’enseignant-e prend contact avec les
 représentants légaux et les avise de la situation au cours d’un entretien
 personnel.
+7)
+
+8)
+
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+
+3
+
+410.522
 Décision de
 promotion par
 dérogation
 
-Art. 16 1Au terme du cycle 1, en dérogation des conditions de promotion
+Art. 169) 1Au terme du cycle 1, en dérogation des conditions de promotion
 précitées, une promotion par dérogation peut être décidée dans les cas
 particuliers suivants:
 a) un élève non francophone scolarisé dans le canton depuis une durée
@@ -237,12 +273,8 @@ l’autorisation du service, une promotion par dérogation dans une autre
 situation que celles prévues à l’alinéa 1 peut être envisagée.
 3
 
-L’autorité scolaire compétente décide, sur proposition de l'enseignant, d'une
+L’autorité scolaire compétente décide, sur proposition de l'enseignant-e, d'une
 promotion par dérogation d’un élève.
-
-3
-
-410.522
 Passage au cycle
 2
 
@@ -260,41 +292,53 @@ Communication avec les parents
 Séance des
 parents
 
-Art. 18
-
-1
-
-Une séance de parents est organisée avant les vacances d'automne.
-
+Art. 1810) 1Une séance de parents est organisée avant les vacances
+d'automne.
 2
 
 Au cours de celle-ci, les modalités de l'évaluation des apprentissages sont
 présentées aux parents; ceux-ci sont informés qu'ils peuvent consulter, sur
-demande auprès de l'enseignant, le "Recueil de traces" et le "Document des
-acquis de connaissances et de compétences".
+demande auprès de l’enseignant-e, le "Recueil de traces des progressions".
 Entretien
 d'évaluation:
 principe et
 organisation
 
-Art. 19 1L'enseignant rencontre les parents de l’élève au moins une fois par
-année afin de les informer de l’état de la progression des apprentissages.
+Art. 1911) 1L’enseignant-e rencontre les parents de l’élève au moins une fois
+par année, en principe entre les mois de janvier et de mai, afin de les informer
+de l’état de la progression des apprentissages.
 2
 
-L’enseignant conduit l’entretien et s'appuie sur le "Recueil de traces", le
-"Document des acquis de connaissances et de compétences" ainsi que le
-document "Entretien avec les parents".
-3
+Pour rendre visible et expliquer la progression de l’élève, l’enseignant-e se
+base sur:
+a) en 1ère année : le "Recueil de traces des progressions", le "Document des
+acquis de connaissances et de compétences" et le document "Activités et
+apprentissages";
+b) en 2e, 3e et 4e années : le "Recueil de traces des progressions", le
+"Document des acquis de connaissances et de compétences" et le
+document "Evaluation-bilan".
 
-Cet entretien d'évaluation est organisé entre janvier et mai.
+9)
 
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+10)
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+11)
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+
+4
+
+410.522
 Documents
 officiels
 
-Art. 20 1Afin d’harmoniser la forme de l’évaluation et sa communication, le
-service édite les supports cantonaux suivants:
-a) le bulletin scolaire contenant les documents de fin d’année;
-b) le document "Entretien avec les parents".
+Art. 2012) 1Afin d’harmoniser la forme de l’évaluation et sa communication, le
+service édite les supports cantonaux que sont le document "Activités et
+apprentissages", le document "Evaluation-bilan" et le bulletin scolaire
+contenant les documents de fin d’année.
 2
 
 Les supports cantonaux précités constituent des documents officiels dont
@@ -303,21 +347,7 @@ l’utilisation est obligatoire.
 
 Leur forme et leur structure sont définies par le service.
 
-Document
-"Entretien avec les
-parents"
-
-Art. 21 1Le document «Entretien avec les parents» est rempli par l’enseignant
-préalablement à l’entretien. Il contient des informations sur les progressions
-des élèves:
-a) dans les domaines disciplinaires;
-b) dans les capacités transversales;
-c) dans la formation générale.
-2Suite
-
-à l'entretien, l'enseignant et les parents signent le document précité
-attestant ainsi qu'ils ont pris part à l'entretien; l'original du document est ensuite
-transmis aux parents et une copie reste propriété du centre scolaire concerné.
+Art. 2113)
 Art. 22 1Le bulletin scolaire est remis à l'élève lors de son entrée dans l'école
 publique neuchâteloise.
 2
@@ -329,9 +359,6 @@ Il suit l'élève tout au long de la scolarité obligatoire.
 Au terme de la 1ère et de la 2e année, un feuillet attestant en principe de la
 poursuite de scolarité de l'élève dans l'année suivante est inséré dans le
 bulletin scolaire.
-4
-
-410.522
 4Au terme de la 3e et de la 4e année, un feuillet attestant des codes A, B, C ou
 
 D pour chaque discipline concernée est inséré dans le bulletin scolaire.
@@ -346,13 +373,7 @@ peuvent être insérés dans le bulletin scolaire.
 
 CHAPITRE 6
 Dispositions transitoires et finales
-Ecoles
-spécialisées et
-institutions
-
-Art. 233) Le présent arrêté est applicable à la rentrée scolaire 2016-2017
-dans les écoles spécialisées et les institutions avec classes internes.
-
+Art. 2314)
 Entrée en vigueur
 et publication
 
@@ -363,9 +384,13 @@ scolaire 2014-2015.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-3)
+12)
 
-Teneur selon A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
-2015-2016
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+13)
+Abrogé par A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+14)
+Abrogé par A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 
 5
