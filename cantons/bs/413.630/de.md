@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.630"
 title: "Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt"
 lang: "de"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/17787/de"
+version: "2016-08-15"
+source: "https://www.lexfind.ch/tolv/17793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4126"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ Abschlussverordnung FMS
 
 Verordnung über die Abschlüsse an der Fachmaturitätsschule
 Basel-Stadt (Abschlussverordnung FMS)
-Vom 5. April 2005 (Stand 17. August 2015)
+Vom 5. April 2005 (Stand 15. August 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 des Schulgesetzes vom 4. April 1929 1), auf Antrag
 des Erziehungsrates,
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1.
+§ 1
 Die Verordnung regelt die Organisation und Durchführung der Abschlussprüfungen an der Fachmaturitätsschule Basel-Stadt.
 2
 … 2)
@@ -32,21 +32,22 @@ Die Verordnung regelt die Organisation und Durchführung der Abschlussprüfungen
 
 II. Abschlussprüfungen, selbstständige Arbeit und
 Fachmaturitätsarbeit
-§ 2.
+§ 2
 
 Zeitpunkt der Prüfungen
 
 Die Abschlussprüfungen zur Erlangung des Fachmittelschulausweises finden am Ende des 2. Semesters der 3. Klasse statt.
 2
-Vorgezogene Prüfungen zum Fachmittelschulausweis am Ende des 2.
-Semesters der 2. Klasse sind in Geographie möglich.
+Vorgezogene Prüfungen zum Fachmittelschulausweis am Ende des
+2. Semesters der 2. Klasse sind in Geographie möglich.
 1
 
-§ 3.
+§ 3
 
 Prüfungsleitung
 
-Die Prüfungsleitung obliegt dem Rektorat. Sie ist für die Durchführung der Prüfungen zuständig, entscheidet über die Dispensationen und teilt mit, ob der Fachmittelschulausweis bzw. das Fachmaturitätszeugnis erteilt oder verweigert wird.
+Die Prüfungsleitung obliegt dem Rektorat. Sie ist für die Durchführung der Prüfungen zuständig, entscheidet über die Dispensationen
+und teilt mit, ob der Fachmittelschulausweis bzw. das Fachmaturitätszeugnis erteilt oder verweigert wird.
 2
 Die Prüfungsleitung bestimmt die Modalitäten der Prüfungen, der
 Praktika, der selbstständigen Arbeit und der Fachmaturitätsarbeit, soweit sie nicht in dieser Verordnung festgelegt sind.
@@ -62,7 +63,7 @@ Aufgehoben am 3. März 2015, wirksam seit 17. August 2015 (KB 07.03.2015)
 1
 
 413.630
-§ 4.
+§ 4
 
 Mittelschulen
 
@@ -78,48 +79,47 @@ Beigezogene Fachpersonen unterbreiten der Prüfungsleitung ihre
 Prüfungskriterien.
 1
 
-§ 5.
+§ 5
 
 Betreuungspersonen der selbstständigen Arbeiten und
 Fachmaturitätsarbeiten
 
-Die Betreuung einer selbstständigen Arbeit bzw. Fachmaturitätsarbeit wird von der Prüfungsleitung einer geeigneten Fachperson
-übertragen.
+Die Betreuung einer selbstständigen Arbeit bzw. Fachmaturitätsarbeit wird von der Prüfungsleitung einer geeigneten Fachperson übertragen.
 2
 Die Betreuungspersonen vereinbaren mit der Schülerin oder dem
 Schüler das Thema der selbstständigen Arbeit bzw. Fachmaturitätsarbeit und unterbreiten dieses zur Genehmigung der Prüfungsleitung.
 Zur Bewertung der Leistungen der selbstständigen Arbeit bzw. Fachmaturitätsarbeit erstellen sie einen Beurteilungskommentar.
 1
 
-§ 6.
+§ 6
 
 Expertinnen und Experten
 
 Die Prüfungsleitung überträgt das Amt einer Prüfungsexpertin oder
 eines -experten auf geeignete Fachpersonen, insbesondere aus dem
 Kreise der Lehrkräfte anderer Mittelschulen, der Lehrkräfte an Höheren Fachschulen, Fachhochschulen, Pädagogischen Hochschulen
-und weiteren Ausbildungsstätten, auf welche die Fachmaturitätsschule
-Basel-Stadt mit ihren Fachrichtungen hinführt.
+und weiteren Ausbildungsstätten, auf welche die Fachmaturitätsschule Basel-Stadt mit ihren Fachrichtungen hinführt.
 2
-Die Prüfungsexpertinnen und -experten nehmen Einblick in die Aufgabestellungen der schriftlichen Arbeiten, sind an den ganzen mündlichen Prüfungen und mindestens an Teilen der praktischen Prüfungen
-anwesend. Sie sind mitverantwortlich für den korrekten Ablauf der
-Prüfungen und die korrekte Bewertung der Leistungen.
+Die Prüfungsexpertinnen und -experten nehmen Einblick in die
+Aufgabestellungen der schriftlichen Arbeiten, sind an den ganzen
+mündlichen Prüfungen und mindestens an Teilen der praktischen
+Prüfungen anwesend. Sie sind mitverantwortlich für den korrekten
+Ablauf der Prüfungen und die korrekte Bewertung der Leistungen.
 3
 Über den Verlauf der mündlichen Prüfungen bzw. die Resultate der
 praktischen Prüfungen erstellen die Prüfungsexpertinnen und -experten ein Protokoll.
 4
 Die Prüfungsleitung überträgt das Amt einer Expertin oder eines
-Experten für selbstständige Arbeiten bzw. Fachmaturitätsarbeiten geeigneten Fachpersonen aus dem Lehrkörper der Fachmaturitätsschule
-Basel-Stadt bzw. der Praktikumsorte.
+Experten für selbstständige Arbeiten bzw. Fachmaturitätsarbeiten geeigneten Fachpersonen aus dem Lehrkörper der Fachmaturitätsschule Basel-Stadt bzw. der Praktikumsorte.
 1
 
-§ 7.
+§ 7
 
 Notensetzung und -bekanntgabe
 
 Die Examinatorinnen und Examinatoren legen die Noten der
-schriftlichen, mündlichen und praktischen Prüfungen, die Betreuungspersonen die Noten für die selbstständige Arbeit bzw. die Fachmaturitätsarbeit fest. Die Expertinnen und Experten geben ihr Einverständnis zur Bewertung. Ist eine Einigung nicht möglich, entscheidet die
-Prüfungsleitung.
+schriftlichen, mündlichen und praktischen Prüfungen, die Betreuungspersonen die Noten für die selbstständige Arbeit bzw. die Fachmaturitätsarbeit fest. Die Expertinnen und Experten geben ihr Einverständnis zur Bewertung. Ist eine Einigung nicht möglich, entscheidet
+die Prüfungsleitung.
 1
 
 2
@@ -136,7 +136,7 @@ dürfen erst zum von der Prüfungsleitung festgesetzten Termin den
 Kandidatinnen und Kandidaten bekanntgegeben werden.
 2
 
-§ 8.
+§ 8
 
 Prüfungsfächer
 
@@ -145,14 +145,17 @@ Lernbereichen «Sprachen», «Mathematik und Naturwissenschaften»,
 «Sozialwissenschaften» sowie «Musische Aktivitäten und Sport» mindestens ein Fach.
 2
 Die Prüfung umfasst in allen Fachrichtungen: Deutsch, eine weitere
-mindestens zwei Jahre belegte Sprache, Mathematik, ein berufsfeldbezogenes Fach und zwei weitere Fächer gemäss der nachstehenden Liste. 4)
+mindestens zwei Jahre belegte Sprache, Mathematik, ein berufsfeldbezogenes Fach und zwei weitere Fächer gemäss der nachstehenden
+Liste. 4)
 1
 
-§ 9.
+§ 9
 
 Prüfungsart
 
-Die Fächer Deutsch, Französisch, Englisch, Italienisch, Spanisch, Türkisch und Pädagogik/Psychologie werden schriftlich und mündlich geprüft.
+Die Fächer Deutsch, Französisch, Englisch, Italienisch, Spanisch,
+Türkisch und Pädagogik/Psychologie werden schriftlich und mündlich
+geprüft.
 2
 Die Fächer Mathematik, Anwendungen der Mathematik, Biologie,
 Ernährungslehre, Gesundheitsfragen, Naturwissenschaften integriert,
@@ -160,10 +163,12 @@ Recht und Gesellschaft (in der Fachrichtung Soziale Arbeit), Visuelle
 Kommunikation, Betriebswirtschaftslehre und Physik/Chemie werden
 schriftlich geprüft.
 3
-Die Fächer Humanbiologie, Geographie, Geschichte, Kunstbetrachtung, Recht und Gesellschaft (ausser in der Fachrichtung Soziale Arbeit), Psychologie und Philosophie/Ethik werden mündlich geprüft.
+Die Fächer Humanbiologie, Geographie, Geschichte, Kunstbetrachtung, Recht und Gesellschaft (ausser in der Fachrichtung Soziale
+Arbeit), Psychologie und Philosophie/Ethik werden mündlich geprüft.
 4
 Die Fächer Sport, Musik, Tanz, Körper/ Stimme/Bewegung, der individuelle Unterricht in Musik oder Tanz oder Theater, Bildnerisches
-Gestalten, Grafisches Gestalten, Räumliches Gestalten, Textiles Gestalten, Bildnerisches/Räumliches Gestalten und Medienwissen werden praktisch geprüft. 5)
+Gestalten, Grafisches Gestalten, Räumliches Gestalten, Textiles Gestalten, Bildnerisches/Räumliches Gestalten, Film und Medienwissen
+werden praktisch geprüft. 5)
 5
 Schriftliche Prüfungen werden unter ständiger Aufsicht geschrieben.
 6
@@ -171,7 +176,7 @@ Die Prüfungsleitung legt vor Beginn des Prüfungssemesters fest, unter welchen 
 dieser Festlegung.
 1
 
-§ 10.
+§ 10
 
 Prüfungsinhalte
 
@@ -182,12 +187,12 @@ In der Aufgabenstellung und Bewertung der Prüfungen soll Einheitlichkeit angest
 5)
 
 § 8 Abs. 2: Liste der Prüfungsfächer im Anhang.
-§ 9 Abs. 4 geändert durch RRB vom 18. 12. 2012 (wirksam seit 12. 8. 2013).
+Fassung vom 12. Januar 2016, wirksam seit 15. August 2016 (KB 16.01.2016)
 
 3
 
 413.630
-§ 11.
+§ 11
 
 Mittelschulen
 
@@ -205,22 +210,23 @@ bzw. der Fachmaturitätsarbeit wird von der Prüfungsleitung festgelegt
 und rechtzeitig bekanntgegeben.
 1
 
-§ 12.
+§ 12
 
 Leistungsbewertung
 
-Die Noten der Abschlussprüfungen, die Noten im Fachmittelschulausweis und im Fachmaturitätszeugnis werden durch ganze
-Noten (6 = sehr gut; 5 = gut; 4 = genügend; 3 = ungenügend, 2 =
-schlecht; 1 = sehr schlecht) und durch halbe Noten (5,5; 4,5; 3,5; 2,5;
-1,5) bewertet. Noten unter 4 stehen für ungenügende Leistungen.
+Die Noten der Abschlussprüfungen, die Noten im Fachmittelschulausweis und im Fachmaturitätszeugnis werden durch ganze Noten (6
+= sehr gut; 5 = gut; 4 = genügend; 3 = ungenügend, 2 = schlecht; 1 =
+sehr schlecht) und durch halbe Noten (5,5; 4,5; 3,5; 2,5; 1,5) bewertet.
+Noten unter 4 stehen für ungenügende Leistungen.
 2
-Bei Besonderen Schulanlässen ohne notenmässige Beurteilung (Projektwoche, Kulturprojekt, Studienreise, fachrichtungsspezifisches
+Bei Besonderen Schulanlässen ohne notenmässige Beurteilung
+(Projektwoche, Kulturprojekt, Studienreise, fachrichtungsspezifisches
 Praktikum) lauten die Bewertungen: «mit Auszeichnung erfüllt», «erfüllt» oder «nicht erfüllt». Das Prädikat «nicht erfüllt» steht für ungenügende Leistungen.
 3
 Das berufsfeldbezogene Praktikum der 2. Klasse wird mit dem Prädikat «absolviert» bestätigt.
 1
 
-§ 13.
+§ 13
 
 Noten der geprüften Fächer im Fachmittelschulausweis
 
@@ -231,21 +237,23 @@ Für die geprüften Fächerkombinationen wird im Fachmittelschulausweis eine Not
 Die geprüften Fächer und Fächerkombinationen werden im Fachmittelschulausweis gekennzeichnet.
 1
 
-§ 14.
+§ 14
 Die Erfahrungsnote eines geprüften Faches ist das ungerundete
 arithmetische Mittel aus den letzten beiden Zeugnisnoten des betreffenden Faches. Bei geprüften Fächerkombinationen ist die Erfahrungsnote das ungerundete arithmetische Mittel der jeweils zwei letzten Zeugnisnoten beider Fächer.
 2
 Die Prüfungsnote ist die Note der praktischen Prüfung, der schriftlichen Prüfung oder das ungerundete arithmetische Mittel aus der
 schriftlichen und mündlichen Prüfung.
 3
-Ergibt die Berechnung der Note im Fachmittelschulausweis ein arithmetisches Mittel von ,25 bzw. ,75, wird auf die nächste halbe bzw. ganze Note aufgerundet.
+Ergibt die Berechnung der Note im Fachmittelschulausweis ein
+arithmetisches Mittel von ,25 bzw. ,75, wird auf die nächste halbe bzw.
+ganze Note aufgerundet.
 1
 
 4
 
 Abschlussverordnung FMS
 
-§ 15.
+§ 15
 
 413.630
 
@@ -259,7 +267,7 @@ Als Note wird in den nicht geprüften Fächern die Erfahrungsnote
 des entsprechenden Faches in den Fachmittelschulausweis eingetragen.
 1
 
-§ 16.
+§ 16
 Die Erfahrungsnote ist das arithmetische Mittel der beiden letzten
 Zeugnisnoten im betreffenden Fach.
 2
@@ -268,21 +276,22 @@ arithmetisches Mittel von ,25 bzw. ,75, wird auf die nächste halbe bzw.
 ganze Note aufgerundet.
 1
 
-§ 17.
+§ 17
 
 Erfahrungsnote und Noten im Fachmittelschulausweis
 bei Dispensation
 
 Ist eine Schülerin oder ein Schüler während des ganzen Schuljahres
 oder im 2. Semester des abschliessenden Unterrichtes eines Faches
-oder von den Besonderen Schulanlässen (Projektwoche, Kulturprojekt, Studienreise) dispensiert, erfolgt keine Leistungsbewertung.
-Der Eintrag im Fachmittelschulausweis lautet: dispensiert.
+oder von den Besonderen Schulanlässen (Projektwoche, Kulturprojekt, Studienreise) dispensiert, erfolgt keine Leistungsbewertung. Der
+Eintrag im Fachmittelschulausweis lautet: dispensiert.
 2
 Ist eine Schülerin oder ein Schüler nur während des 1. Semesters des
-abschliessenden Unterrichtes eines Faches oder einer Fächerkombination dispensiert, wird bei nicht geprüften Fächern die letzte Zeugnisnote im betreffenden Fach als Note in den Fachmittelschulausweis gesetzt. Bei geprüften Fächern wird die letzte Zeugnisnote im betreffenden Fach zur Erfahrungsnote.
+abschliessenden Unterrichtes eines Faches oder einer Fächerkombination dispensiert, wird bei nicht geprüften Fächern die letzte Zeugnisnote im betreffenden Fach als Note in den Fachmittelschulausweis
+gesetzt. Bei geprüften Fächern wird die letzte Zeugnisnote im betreffenden Fach zur Erfahrungsnote.
 1
 
-§ 18.
+§ 18
 
 Selbstständige Arbeit/Fachmaturitätsarbeit
 
@@ -290,17 +299,16 @@ Im Laufe der 2. und 3. Klasse erstellen alle Schülerinnen und Schüler
 eine schriftlich kommentierte selbstständige Arbeit, welche zu präsentieren ist. Der Kommentar erläutert den Entstehungsprozess der
 Arbeit.
 2
-Als eine Bedingung zur Erlangung der Fachmaturität wird eine Fachmaturitätsarbeit erstellt, welche aus einem schriftlichen/praktischen
-Teil und einer mündlichen Präsentation besteht. 6)
+Als eine Bedingung zur Erlangung der Fachmaturität wird eine
+Fachmaturitätsarbeit erstellt, welche aus einem schriftlichen/praktischen Teil und einer mündlichen Präsentation besteht. 6)
 3
 Die selbstständige Arbeit bzw. die Fachmaturitätsarbeit kann alleine
 oder bei einem geeigneten Thema zu zweit erstellt werden. Über die
 Zulassung der gemeinsamen Erstellung einer selbstständigen Arbeit
 bzw. Fachmaturitätsarbeit entscheidet die Prüfungsleitung.
 4
-Die weiteren Rahmenbedingungen, insbesondere bezüglich der Wahl
-des Themas und der Betreuungsperson sowie die Bewertungskriterien
-werden von der Prüfungsleitung festgelegt.
+Die weiteren Rahmenbedingungen, insbesondere bezüglich der
+Wahl des Themas und der Betreuungsperson sowie die Bewertungskriterien werden von der Prüfungsleitung festgelegt.
 1
 
 6)
@@ -317,7 +325,7 @@ Die Schülerinnen und Schüler haben mit ihrer Unterschrift zu bestätigen, dass
 selbstständig, ohne Verwendung unerlaubter Hilfsmittel, unter korrekter Angabe der benutzten Quellen und unter Nennung der beigezogenen Auskunftspersonen erstellt wurde.
 5
 
-§ 19.
+§ 19
 
 Bewertung der selbstständigen Arbeit/Fachmaturitätsarbeit
 
@@ -326,7 +334,8 @@ für die Präsentation. 7)
 2
 Bei Teamarbeiten vereinbaren Prüfungsleitung und Teammitglieder
 vor Arbeitsbeginn schriftlich, ob die selbstständige Arbeit bzw. die
-Fachmaturitätsarbeit individuell bewertet wird, oder ob alle Teammitglieder die gleiche Note und den gleichen Beurteilungskommentar erhalten. Bei Uneinigkeit entscheidet die Prüfungsleitung.
+Fachmaturitätsarbeit individuell bewertet wird, oder ob alle Teammitglieder die gleiche Note und den gleichen Beurteilungskommentar
+erhalten. Bei Uneinigkeit entscheidet die Prüfungsleitung.
 3
 Wer den Abgabetermin aus triftigem Grunde nicht einhalten kann,
 hat vor Ablauf des Abgabetermins ein Gesuch um Fristverlängerung
@@ -336,7 +345,7 @@ Note 1 bewertet. Bei zu spät eingereichten selbstständigen Arbeiten
 bzw. Fachmaturitätsarbeiten bleiben begründete Ausnahmen vorbehalten.
 1
 
-§ 20.
+§ 20
 
 Bestehensnormen
 
@@ -350,13 +359,13 @@ c)
 die Summe aller Notenabweichungen von 4,0 nach unten
 nicht mehr als 2,0 beträgt
 d)
-die Besonderen Schulanlässe (Projektwoche, Land- und Sozialpraktikum, Kulturprojekt, berufsfeldbezogenes Praktikum,
-Studienreise) absolviert worden sind.
+die Besonderen Schulanlässe (Projektwoche, Land- und
+Sozialpraktikum, Kulturprojekt, berufsfeldbezogenes Praktikum, Studienreise) absolviert worden sind.
 2
 Dispensationen haben keinen Einfluss auf das Bestehen.
 1
 
-§ 21.
+§ 21
 1
 
 Das Fachmaturitätszeugnis erhält, wer kumulativ
@@ -370,8 +379,7 @@ von Fachmittelschulen vom 12. Juni 2003 zusätzlichen praktischen Leistungen bzw
 7)
 
 Fassung vom 3. März 2015, wirksam seit 17. August 2015 (KB 07.03.2015)
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und
--buchstaben.
+Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und buchstaben.
 
 8)
 
@@ -383,39 +391,35 @@ Abschlussverordnung FMS
 
 c) 9)
 
-im schriftlichen/praktischen Teil sowie in der Präsentation der
-Fachmaturitätsarbeit jeweils mindestens die Bewertung genügend erhalten hat.
+im schriftlichen/praktischen Teil sowie in der Präsentation
+der Fachmaturitätsarbeit jeweils mindestens die Bewertung
+genügend erhalten hat.
 
-§ 22.
+§ 22
 
 Abschlusskonferenz/Fachmaturitätskonferenz, Validierung der Noten
 
-Nach der Prüfung führt die Prüfungsleitung mit den Examinatorinnen und Examinatoren, den Expertinnen und Experten, den
-Betreuungspersonen der selbstständigen Arbeiten sowie denjenigen
-Lehrkräften, die in den nicht geprüften Fächern den abschliessenden
-Unterricht erteilt haben, eine Abschlusskonferenz durch.
+Nach der Prüfung führt die Prüfungsleitung mit den Examinatorinnen und Examinatoren, den Expertinnen und Experten, den Betreuungspersonen der selbstständigen Arbeiten sowie denjenigen Lehrkräften, die in den nicht geprüften Fächern den abschliessenden Unterricht erteilt haben, eine Abschlusskonferenz durch.
 2
 An der Abschlusskonferenz werden die Leistungsbewertungen für
 den Fachmittelschulausweis überprüft und validiert.
 3
-Eine Aussprache hat über all jene Kandidatinnen und Kandidaten zu
-erfolgen, deren Fachmittelschulabschluss in Frage gestellt ist.
+Eine Aussprache hat über all jene Kandidatinnen und Kandidaten
+zu erfolgen, deren Fachmittelschulabschluss in Frage gestellt ist.
 1
 
-§ 23.
-Nach dem Erbringen der praktischen Leistungen bzw. dem Nachweis
-der ergänzten Allgemeinbildung und dem Erstellen der Fachmaturitätsarbeiten führt die Prüfungsleitung mit den Betreuungspersonen
-und Expertinnen und Experten der Fachmaturitätsarbeiten sowie den
-Lehrpersonen der erweiterten Allgemeinbildung eine Fachmaturitätskonferenz durch.
+§ 23
+Nach dem Erbringen der praktischen Leistungen bzw. dem Nachweis der ergänzten Allgemeinbildung und dem Erstellen der Fachmaturitätsarbeiten führt die Prüfungsleitung mit den Betreuungspersonen und Expertinnen und Experten der Fachmaturitätsarbeiten sowie
+den Lehrpersonen der erweiterten Allgemeinbildung eine Fachmaturitätskonferenz durch.
 2
 An der Fachmaturitätskonferenz werden die Leistungsbewertungen
 für die Fachmaturität überprüft und validiert.
 3
-Eine Aussprache hat über all jene Kandidatinnen und Kandidaten zu
-erfolgen, deren Fachmaturität in Frage gestellt ist.
+Eine Aussprache hat über all jene Kandidatinnen und Kandidaten
+zu erfolgen, deren Fachmaturität in Frage gestellt ist.
 1
 
-§ 24.
+§ 24
 
 Unerlaubte Hilfsmittel und andere Unredlichkeiten
 
@@ -434,12 +438,12 @@ In besonders schweren Fällen kann die Vorsteherin bzw. der Vorsteher des Erzieh
 10)
 
 Fassung vom 3. März 2015, wirksam seit 17. August 2015 (KB 07.03.2015)
-§ 24 Abs. 4: Mit der Änderung des Schulgesetzes vom 14. 1. 2009 ist der Begriff «Inspektion» geändert worden in «Schulkommission».
+§ 24 Abs. 4: Mit der Änderung des Schulgesetzes vom 14. 1. 2009 ist der Be griff «Inspektion» geändert worden in «Schulkommission».
 
 7
 
 413.630
-§ 25.
+§ 25
 
 Mittelschulen
 
@@ -457,13 +461,12 @@ oder ein Schüler ohne ausreichende Begründung einer Abschlussprüfung fernblei
 Eine erbrachte Prüfungsleistung kann nicht nachträglich aus gesundheitlichen Gründen für ungültig erklärt werden.
 1
 
-§ 26.
+§ 26
 
 Wiederholung von Abschlusselementen zur Erlangung
 des Fachmittelschulausweises bzw. der Fachmaturität
 
-Wer die Bedingungen für die Erlangung des Fachmittelschulausweises nicht erfüllt hat, kann entweder das letzte Schuljahr und die
-Prüfungen oder nur die Prüfungen oder nur die selbstständige Arbeit
+Wer die Bedingungen für die Erlangung des Fachmittelschulausweises nicht erfüllt hat, kann entweder das letzte Schuljahr und die Prüfungen oder nur die Prüfungen oder nur die selbstständige Arbeit
 wiederholen.
 2
 Werden nur die Prüfungen wiederholt, werden die letztmaligen Erfahrungsnoten, die Note der selbstständigen Arbeit und die Noten der
@@ -482,7 +485,7 @@ zulässig.
 Erfolgt in der 3. Klasse eine freiwillige Repetition nach dem 1. Semester, so gilt dies als erster gescheiterter Versuch, den Fachmittelschulausweis zu erlangen.
 1
 
-§ 27.
+§ 27
 Wer nach dem Erwerb des Fachmittelschulausweises die Bedingungen für die Erlangung der Fachmaturität nicht erfüllt hat, kann die
 praktischen Leistungen bzw. den Nachweis über die erweiterte Allgemeinbildung nochmals erbringen und/oder eine neue Fachmaturitätsarbeit erstellen.
 2
@@ -496,7 +499,7 @@ Abschlussverordnung FMS
 413.630
 
 III. Fachmittelschulausweis
-§ 28.
+§ 28
 1
 
 Der Fachmittelschulausweis enthält:
@@ -527,7 +530,7 @@ die Unterschriften der Vorsteherin bzw. des Vorstehers des
 Erziehungsdepartementes und der Rektorin oder des Rektors der Fachmaturitätsschule.
 
 IV. Fachmaturitätszeugnis
-§ 29.
+§ 29
 1
 
 Der Fachmittelschulausweis enthält:
@@ -570,14 +573,17 @@ Erziehungsdepartementes und der Rektorin oder des Rektors der Fachmaturitätssch
 Mittelschulen
 
 V. Rechtsmittel
-§ 30.
-Gegen Verfügungen der Prüfungsleitung und der Abschlusskonferenz bzw. der Fachmaturitätskonferenz kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw.
-den zuständigen Departementsvorsteher rekurriert werden. 11)
+§ 30
+Gegen Verfügungen der Prüfungsleitung und der Abschlusskonferenz bzw. der Fachmaturitätskonferenz kann nach den allgemeinen
+Bestimmungen an die zuständige Departementsvorsteherin bzw. den
+zuständigen Departementsvorsteher rekurriert werden. 11)
 1
 
 VI. Schluss- und Übergangsbestimmungen
-§ 31.
-Durch die vorliegende Verordnung wird die Verordnung über die Diplomprüfungen und die Diplomarbeit an der Diplommittelschule Basel-Stadt (Diplomprüfungsverordnung DMS) vom 9. Mai 2000 aufgehoben.
+§ 31
+Durch die vorliegende Verordnung wird die Verordnung über die
+Diplomprüfungen und die Diplomarbeit an der Diplommittelschule
+Basel-Stadt (Diplomprüfungsverordnung DMS) vom 9. Mai 2000 aufgehoben.
 2
 Für Schülerinnen und Schüler der dreijährigen Diplommittelschule,
 welche das Diplom in regulärer Schulzeit bis zum Jahre 2006 erreichen können, gilt die bisherige Verordnung weiterhin.
@@ -587,7 +593,7 @@ Schülerinnen und Schüler, welche die Abschlussprüfungen im Jahre
 Diplomprüfungen der Diplommittelschule Basel-Stadt vom 9. Mai
 2000 geprüft.
 4
-Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2005/2006 am 15. August 2005 wirksam.
+Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schul jahres 2005/2006 am 15. August 2005 wirksam.
 1
 
 11)
@@ -603,7 +609,7 @@ Anhang
 
 413.630
 
-Liste der Prüfungsfächer zu § 8 1)
+Liste der Prüfungsfächer zu § 81)
 Fachrichtung
 Gesundheit /
 Naturwissenschaften
@@ -624,13 +630,13 @@ Soziale Arbeit
 
 2. Sprache
 
-–c) Französisch
+– Französisch
 – Italienisch
 – Englisch
 – Spanisch a)
 – Türkisch a)
 
-–c) Französisch
+– Französisch
 – Englisch
 – Spanisch a)
 – Türkisch a)
@@ -662,28 +668,33 @@ Räumliches Gestalten
 –c) Recht und Gesellschaft
 – Pädagogik / Psychologie
 
+– Biologie
+– Naturwissenschaften
+integriert
+– Humanbiologie
+– Ernährungslehre
+– Anwendungen
+der Mathematik
+– Physik/Chemie
+
+– Gesundheitsfragen
+– Naturwissenschaften
+integriert
+– Humanbiologie
+– Ernährungslehre
+– Anwendungen
+der Mathematik
+– Physik/Chemie
+
+c)
+
 Naturwissenschaften
 
-–c) Biologie
-– Naturwissenschaften
-integriert
-– Humanbiologie
-– Ernährungslehre
-– Anwendungen
-der Mathematik
-– Physik/Chemie
+c)
 
-–c) Gesundheitsfragen
-– Naturwissenschaften
-integriert
-– Humanbiologie
-– Ernährungslehre
-– Anwendungen
-der Mathematik
-– Physik/Chemie
+Sozialwissenschaften
 
-Sozialwissen- –d) Geschichte
-schaften
+–d) Geschichte
 – Geographie b)
 – Recht und Gesellschaft
 – Psychologie
@@ -700,6 +711,10 @@ schaften
 – Pädagogik / Psychologie
 – Philosophie / Ethik
 
+Musische
+Aktivitäten
+und Sport
+
 –d) Bildnerisches
 Gestalten
 – Grafisches Gestalten
@@ -709,8 +724,9 @@ Gestalten
 – Musik
 – Sport
 – Tanz
+– Film
 
-–c) Bildnerisches /
+– Bildnerisches /
 Räumliches Gestalten
 – Grafisches Gestalten
 – Textiles Gestalten
@@ -718,8 +734,9 @@ Räumliches Gestalten
 – Musik
 – Sport
 – Tanz
+– Film
 
-–d) Bildnerisches
+– Bildnerisches
 Gestalten
 – Grafisches Gestalten
 – Räumliches Gestalten
@@ -728,21 +745,18 @@ Gestalten
 – Musik
 – Sport
 – Tanz
+– Film
 
-–c) Französisch
+– Französisch
 – Englisch
 – Spanisch a)
 – Türkisch a)
 
-–c) Französisch
+– Französisch
 – Italienisch
 – Englisch
 – Spanisch a)
 – Türkisch a)
-
-Musische
-Aktivitäten
-und Sport
 
 3. Sprache
 
@@ -758,8 +772,10 @@ Nur vorgezogen in der 2. Klasse.
 1 Fach pro Fächergruppe muss gewählt werden.
 Mind. 1 Fach der Fächergruppe muss gewählt werden.
 
-Liste geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008) und geändert durch RRB vom 26. 5. 2009 (wirksam seit 10. 8. 2009). Liste erneut
-geändert durch RRB vom 18. 12. 2012 (wirksam seit 12. 8. 2013).
+Liste geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008), durch RRB vom 26. 5. 2009 (wirksam seit 10. 8. 2009) und durch RRB vom
+18. 12. 2012 (wirksam seit 12. 8. 2013). Liste erneut geändert durch RRB vom 12. 1. 2016 (wirksam seit 15. 8. 2016), erneut geändert durch RRB
+vom 14. 6. 2016 (wirksam seit 15. 8. 2016).
+
 1
 
 413.630 Anhang
@@ -779,7 +795,6 @@ Kommunikation / Medien
 1. Sprache
 
 –c) Deutsch
-– Italienisch
 
 –c) Deutsch
 
@@ -788,6 +803,7 @@ Kommunikation / Medien
 2. Sprache
 
 –c) Französisch
+– Italienisch
 – Englisch
 – Spanisch a)
 – Türkisch a)
@@ -811,6 +827,14 @@ Mathematik
 
 –c) Mathematik
 
+Berufsfeldbezogenes
+Fach
+
+– Bildnerisches
+Gestalten
+– Visuelle
+Kommunikation
+
 – Musik
 – Körper / Stimme /
 Bewegung
@@ -821,8 +845,9 @@ Tanzunterricht
 –c) Medienwissen
 – Betriebswirtschaftslehre
 
-Naturwissen- –c) Naturwissenschaften
-schaften
+Naturwissenschaften
+
+– Naturwissenschaften
 integriert
 – Humanbiologie
 – Ernährungslehre
@@ -830,7 +855,7 @@ integriert
 der Mathematik
 – Physik/Chemie
 
-–c) Naturwissenschaften
+– Naturwissenschaften
 integriert
 – Humanbiologie
 – Ernährungslehre
@@ -838,7 +863,7 @@ integriert
 der Mathematik
 – Physik/Chemie
 
-–c) Naturwissenschaften
+– Naturwissenschaften
 integriert
 – Humanbiologie
 – Ernährungslehre
@@ -846,8 +871,9 @@ integriert
 der Mathematik
 – Physik/Chemie
 
-Sozialwissen- –d) Geschichte
-schaften
+Sozialwissenschaften
+
+–d) Geschichte
 – Geographie b)
 – Recht und Gesellschaft
 – Philosophie / Ethik
@@ -859,7 +885,7 @@ schaften
 – Philosophie / Ethik
 – Psychologie
 
-–c) Geschichte
+– Geschichte
 – Geographie b)
 – Medienwissen
 – Betriebswirtschaftslehre
@@ -871,18 +897,18 @@ Musische
 Aktivitäten
 und Sport
 
-–c) Bildnerisches
+– Bildnerisches
 Gestalten
 – Visuelle
 Kommunikation
 – Räumliches Gestalten
 – Textiles Gestalten
-– Kunstbetrachtung
 – Musik
 – Sport
 – Tanz
+– Film
 
-–c) Musik
+– Musik
 – Körper / Stimme /
 Bewegung
 – Instrumental- /
@@ -896,6 +922,7 @@ Gestalten
 – Kunstbetrachtung
 – Sport
 – Tanz
+– Film
 
 –d) Bildnerisches
 Gestalten
@@ -906,27 +933,26 @@ Gestalten
 – Musik
 – Sport
 – Tanz
+– Film
 
 3. Sprache
 
-–c) Französisch
-– Englisch
-– Spanisch a)
-– Türkisch a)
-
-–c) Französisch
+– Französisch
 – Italienisch
 – Englisch
 – Spanisch a)
 – Türkisch a)
 
-–c) Französisch
+– Französisch
+– Italienisch
 – Englisch
 – Spanisch a)
 – Türkisch a)
 
-Berufsfeldbezogenes
-Fach
+– Französisch
+– Englisch
+– Spanisch a)
+– Türkisch a)
 
 a)
 b)
@@ -936,11 +962,6 @@ d)
 2
 
 c)
-
-– Bildnerisches
-Gestalten
-– Visuelle
-Kommunikation
 
 c)
 
