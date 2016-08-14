@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.17"
 title: "Reglement über die Höhere Fachschule Landwirtschaft"
 lang: "de"
-version: "2014-09-15"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.17/versions/1369/show_as_json"
+version: "2016-08-15"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.17/versions/1569/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21420"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Höhere Fachschule Landwirtschaft
 
 (Reglement HFLW)
 
-Vom 9. Juli 2012 (Stand 15. September 2014)
+Vom 9. Juli 2012 (Stand 15. August 2016)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -71,19 +71,25 @@ verfügt:
 
 ###### § 7 Diplomprüfung
 
-<sup>1</sup> Die Diplomprüfung besteht aus mehreren mündlichen und schriftlichen Prüfungen. Die Prüfungen sind in drei Prüfungssessionen aufgeteilt:
+<sup>1</sup> Die Diplomprüfung besteht aus mehreren mündlichen und schriftlichen Prüfungen, welche in Prüfungssessionen aufgeteilt sind. \*
 
-- a) Prüfungssession 1:
-  -  Rechnungswesen;
-  -  Kommunikation;
-  -  Produktionstechnik.
-- b) Prüfungssession 2:
-  -  Mathematik.
-- c) Prüfungssession 3:
-  -  Korrespondenz;
-  -  Verkauf;
-  -  angewandte Medienkunde;
-  -  interdisziplinäre Prüfung.
+- a) \* …
+- b) \* …
+- c) \* …
+
+<sup>2</sup> Geprüft werden folgende Fächer: \*
+
+- a) Korrespondenz;
+- b) Produktionstechnik;
+- c) Rechnungswesen;
+- d) Kommunikation;
+- e) Mathematik;
+- f) Verkauf;
+- g) angewandte Medienkunde.
+
+<sup>3</sup> Zusätzlich wird eine interdisziplinäre Prüfung abgenommen. \*
+
+<sup>4</sup> Die Rektorin bzw. der Rektor des LBBZ Schluechthof bestimmt die Aufteilung der Fächer bzw. der interdisziplinären Prüfung auf die Prüfungssessionen. \*
 
 ###### § 8 Wiederholung der Prüfungen
 
@@ -121,7 +127,7 @@ verfügt:
 
 ###### § 12a \* Weitergeltung bisherigen Rechts
 
-<sup>1</sup> Bei Änderungen dieses Reglements gilt für die Studentinnen und Studenten diejenige Version, welche zum Zeitpunkt ihres Studienbeginns in Kraft war. \*
+<sup>1</sup> Für Studentinnen und Studenten, welche die Ausbildung vor dem Jahr 2016 begonnen haben, gilt der § 7 des Reglements über die Höhere Fachschule Landwirtschaft (Reglement HFLW) in der Fassung vom 4. September 2013[^3]. \*
 
 ###### § 13 Inkrafttreten
 
@@ -149,6 +155,14 @@ GS 31, 591
 | 03.09.2014 | 15.09.2014 | § 7 Abs. 1, a), 2. | geändert | GS 2014/051 |
 | 03.09.2014 | 15.09.2014 | § 7 Abs. 1, a), 3. | eingefügt | GS 2014/051 |
 | 03.09.2014 | 15.09.2014 | § 12a Abs. 1 | geändert | GS 2014/051 |
+| 19.09.2016 | 15.08.2016 | § 7 Abs. 1 | geändert | GS 2016/035 |
+| 19.09.2016 | 15.08.2016 | § 7 Abs. 1, a) | aufgehoben | GS 2016/035 |
+| 19.09.2016 | 15.08.2016 | § 7 Abs. 1, b) | aufgehoben | GS 2016/035 |
+| 19.09.2016 | 15.08.2016 | § 7 Abs. 1, c) | aufgehoben | GS 2016/035 |
+| 19.09.2016 | 15.08.2016 | § 7 Abs. 2 | eingefügt | GS 2016/035 |
+| 19.09.2016 | 15.08.2016 | § 7 Abs. 3 | eingefügt | GS 2016/035 |
+| 19.09.2016 | 15.08.2016 | § 7 Abs. 4 | eingefügt | GS 2016/035 |
+| 19.09.2016 | 15.08.2016 | § 12a Abs. 1 | geändert | GS 2016/035 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -162,14 +176,23 @@ GS 31, 591
 | § 6 Abs. 1, i) | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
 | § 6 Abs. 1, j) | 21.08.2013 | 04.09.2013 | eingefügt | GS 2013/049 |
 | § 6 Abs. 1, k) | 21.08.2013 | 04.09.2013 | eingefügt | GS 2013/049 |
+| § 7 Abs. 1 | 19.09.2016 | 15.08.2016 | geändert | GS 2016/035 |
+| § 7 Abs. 1, a) | 19.09.2016 | 15.08.2016 | aufgehoben | GS 2016/035 |
 | § 7 Abs. 1, a), 2. | 03.09.2014 | 15.09.2014 | geändert | GS 2014/051 |
 | § 7 Abs. 1, a), 3. | 03.09.2014 | 15.09.2014 | eingefügt | GS 2014/051 |
+| § 7 Abs. 1, b) | 19.09.2016 | 15.08.2016 | aufgehoben | GS 2016/035 |
+| § 7 Abs. 1, c) | 19.09.2016 | 15.08.2016 | aufgehoben | GS 2016/035 |
+| § 7 Abs. 2 | 19.09.2016 | 15.08.2016 | eingefügt | GS 2016/035 |
+| § 7 Abs. 3 | 19.09.2016 | 15.08.2016 | eingefügt | GS 2016/035 |
+| § 7 Abs. 4 | 19.09.2016 | 15.08.2016 | eingefügt | GS 2016/035 |
 | § 10 Abs. 1 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
 | § 10 Abs. 2 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
 | § 10 Abs. 3 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
 | § 11 Abs. 3 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
 | § 12a | 21.08.2013 | 04.09.2013 | eingefügt | GS 2013/049 |
 | § 12a Abs. 1 | 03.09.2014 | 15.09.2014 | geändert | GS 2014/051 |
+| § 12a Abs. 1 | 19.09.2016 | 15.08.2016 | geändert | GS 2016/035 |
 
 [^1]: BGS 413.11
 [^2]: BGS 153.3
+[^3]: Reglement HFLW vom 4. September 2013
