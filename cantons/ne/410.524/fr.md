@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "410.524"
-title: "Arrêté concernant le cycle 2 et l'évaluation des apprentissages de l'élève en 5e année"
+title: "Arrêté concernant le cycle 2 et l'évaluation des apprentissages de l'élève en 5e et en 6e année s de la scolarité obligatoire"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/64716/fr"
+version: "2016-08-15"
+source: "https://www.lexfind.ch/tolv/64718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12454"
 format: "pdf"
 ---
@@ -16,14 +16,14 @@ juillet
 
 Arrêté
 concernant le cycle 2 et l'évaluation des apprentissages
-de l'élève en 5e année
+de l'élève en 5e et en 6e années de la scolarité obligatoire1)
 
 Etat en
-août 2015
+août 2016
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
-vu la loi sur l'organisation scolaire (LOS), du 28 mars 19842);
+vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19832);
+vu la loi sur l'organisation scolaire (LOS), du 28 mars 19843);
 sur la proposition de la conseillère d'Etat, cheffe du Département de
 l'éducation et de la famille,
 arrête:
@@ -32,8 +32,8 @@ CHAPITRE PREMIER
 Dispositions générales
 But
 
-Article premier Le présent arrêté définit les principes régissant le cycle 2 et
-l'évaluation des apprentissages de l'élève en 5e année de la scolarité
+Article premier4) Le présent arrêté définit les principes régissant le cycle 2 et
+l'évaluation des apprentissages de l'élève en 5e et 6e années de la scolarité
 obligatoire.
 
 Durée
@@ -55,7 +55,7 @@ La décision de prolonger le cycle 2 d'une année se prend au terme des quatre
 ans sauf cas particulier et d'entente avec les représentants légaux.
 
 CHAPITRE 2
-Evaluation et passage en 6e année
+Evaluation des apprentissages de l’élève en 5e et en 6e années5)
 Fonctions de
 l'évaluation
 
@@ -64,34 +64,45 @@ a) l'aide à l'apprentissage;
 b) la reconnaissance des connaissances et des compétences.
 
 Rôle de
-l'enseignant
+l'enseignant-e
 
-Art. 4 1L'enseignant analyse et interprète les données recueillies sur les
+Art. 46) 1L'enseignant-e analyse et interprète les données recueillies sur les
 apprentissages de l'élève lors d'activités accomplies à l'école notamment par le
 biais d’observations, de traces écrites ou orales.
-2
 
-Sur la base des informations recueillies, l'enseignant prend des décisions
-pédagogiques pour favoriser la progression des apprentissages de l'élève.
-Modalités
-d'évaluation
-
-Art. 5 L'enseignant consigne, dans le respect des directives du service de
-l'enseignement obligatoire (ci-après: le service), ses observations au sens de
-o
-
-FO 2015 N 27
 1)
-RSN 410.23
+
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+o
+FO 2015 N 27
 2)
+RSN 410.23
+3)
 RSN 410.10
+4)
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+5)
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
 
 1
 
 410.524
+2
+
+Sur la base des informations recueillies, l'enseignant-e prend des décisions
+pédagogiques pour favoriser la progression des apprentissages de l'élève.
+Modalités
+d'évaluation
+
+Art. 57) L'enseignant-e consigne, dans le respect des directives du service de
+l'enseignement obligatoire (ci-après: le service), ses observations au sens de
 l’article 4 dans un classeur qui réunit des traces significatives de la progression
 des apprentissages de l'élève et un document qui récapitule les acquis de
 connaissances et de compétences observés.
+
 Codes de fin
 d’année évaluation
 formative
@@ -107,8 +118,8 @@ D: avec beaucoup de difficulté.
 Disciplines
 évaluées
 
-Art. 7 1Les disciplines et domaines disciplinaires figurant dans le Plan
-d'études romand sont évalués tout au long de la 5e année.
+Art. 78) 1Les disciplines et domaines disciplinaires figurant dans le Plan
+d'études romand sont évalués tout au long des 5e et 6e années.
 2
 
 Les disciplines suivantes font l’objet d’un code de fin d’année inscrit dans le
@@ -141,8 +152,29 @@ Elève ayant des
 besoins éducatifs
 particuliers
 
-Art. 9 Pour l'élève ayant des besoins éducatifs particuliers, les membres du
-corps enseignant et de direction concernés doivent tenir compte, dans
+Art. 99) Pour l'élève ayant des besoins éducatifs particuliers, les membres du
+corps enseignant-e et de direction concernés doivent tenir compte, dans
+
+6)
+
+7)
+
+8)
+
+9)
+
+2
+
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+
+410.524
 l'évaluation de ses apprentissages, des éventuelles mesures d'adaptation dont
 il bénéficie selon les dispositions cantonales en vigueur.
 
@@ -151,16 +183,13 @@ Communication avec les parents
 Séance des
 parents
 
-Art. 10 1Une séance de parents est organisée avant les vacances d'automne
-durant laquelle les modalités de l'évaluation des apprentissages sont
-présentées aux parents.
+Art. 1010) 1Une séance de parents est organisée avant les vacances
+d'automne durant laquelle les modalités de l'évaluation des apprentissages
+sont présentées aux parents.
 2
 
-Ils peuvent, sur demande, consulter le classeur auprès de l'enseignant.
+Ils peuvent, sur demande, consulter le classeur auprès de l'enseignant-e.
 
-2
-
-410.524
 Supports
 cantonaux
 
@@ -170,51 +199,77 @@ constituent des documents officiels dont l'utilisation est obligatoire.
 
 Bilan
 
-Art. 12 1Le bilan est remis aux représentants légaux à la fin du mois de
+Art. 1211) 1Le bilan est remis aux représentants légaux à la fin du mois de
 janvier afin de les informer des progressions des apprentissages de l’élève
 dans les domaines disciplinaires, les capacités transversales et la formation
 générale.
 2
 
-Il est signé par les représentants légaux et l'enseignant.
+Il est signé par les représentants légaux et l'enseignant-e.
 
 Bulletin scolaire
 
-Art. 13 1En fin d’année, un feuillet attestant en principe de la poursuite de la
-scolarité de l'élève en 6e année est inséré dans le bulletin scolaire.
+Art. 1312) 1En fin d’année, un feuillet attestant en principe de la poursuite de la
+scolarité de l'élève de la 5e à la 6e année ou de la 6e à la 7e année est inséré
+dans le bulletin scolaire.
 2
 
 Ce feuillet atteste des codes A, B, C ou D de chaque discipline concernée.
 
 3
 
-Un espace y est ouvert aux enseignants des cours de langues et de culture
+Un espace y est ouvert aux enseignant-e-s des cours de langues et de culture
 d’origine.
 Entretien
 d'évaluation
 
-Art. 14 L'enseignant rencontre les représentants légaux de l'élève au moins
-une fois par année, entre les mois de février et de mai, afin de les informer, en
-s'appuyant sur le classeur et le bilan, de l'état de la progression des
-apprentissages de l’élève.
+Art. 1413) L'enseignant-e rencontre les représentants légaux de l'élève au
+moins une fois par année, entre les mois de février et de mai, afin de les
+informer, en s'appuyant sur le classeur et le bilan, de l'état de la progression
+des apprentissages de l’élève.
 
 CHAPITRE 4
 Dispositions transitoires et finales
 Réforme du cycle
 2
 
-Art. 15 Les dispositions spécifiques régissant les modalités d'appréciation du
-travail des élèves et les critères de promotion dans les années 6 et 7 de la
-scolarité obligatoire sont réservées.
+Art. 1514) Les dispositions spécifiques régissant l'organisation des années 7
+et 8 ainsi que les modalités d'appréciation du travail des élèves et les critères
+de promotion de 7e et de 8e sont réservées.
 
+10)
+
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+11)
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+12)
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+13)
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+14)
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
+
+3
+
+410.524
 Entrée en vigueur
 et publication
 
-Art. 16 1Le présent arrêté entre en vigueur au début de l'année scolaire 20152016 sous réserve des écoles spécialisées et des institutions avec classes
-internes où il entre en vigueur au début de l'année scolaire 2016-2017.
+Art. 1615) 1Le présent arrêté entre en vigueur au début de l'année scolaire
+2015-2016 des écoles spécialisées et des institutions avec classe-s interne-s.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-3
+15)
+
+4
+
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
