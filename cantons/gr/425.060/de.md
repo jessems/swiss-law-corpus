@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/47305/de"
+version: "2016-08-15"
+source: "https://www.lexfind.ch/tolv/47309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über das Aufnahmeverfahren an den
 Mittelschulen (AufnahmeV)
-Vom 2. September 2008 (Stand 1. August 2015)
+Vom 2. September 2008 (Stand 15. August 2016)
 
 Gestützt auf Art. 45 der Kantonsverfassung1) sowie Art. 19 des Mittelschulgesetzes2)
 von der Regierung erlassen am 2. September 2008
@@ -234,9 +234,7 @@ Art. 16
 2. aus der sechsten Primarklasse *
 1
 Die Übertrittsnote in die erste Gymnasialklasse berechnet sich anhand des ersten
-Semesterzeugnisses der sechsten Primarklasse als auf zwei Dezimalstellen gerundeter Durchschnitt der Noten in den Fächern Mathematik, Erstsprache, Zweitsprache,
-Englisch, Geografie, Geschichte, Naturlehre, Zeichnen und Gestalten, Singen und
-Musik sowie Sporterziehung. *
+Semesterzeugnisses der sechsten Primarklasse als auf zwei Dezimalstellen gerundeter Durchschnitt der Noten im Fach Mathematik sowie des nicht gerundeten Durchschnitts der Noten in der Erstsprache und in der Zweitsprache. *
 Art. 17
 3. aus der zweiten Sekundarklasse *
 1
@@ -257,6 +255,7 @@ Arithmetik und Algebra sowie in Geometrie.
 3
 Für die Zulassung in die vierte Gymnasialklasse wird in der bei der Prüfungsanmeldung bezeichneten Erstsprache, in Englisch, in Mathematik und in zwei weiteren
 durch das Amt auf Antrag der Schule zu bestimmenden Fächern geprüft. *
+
 6
 
 425.060
@@ -670,6 +669,7 @@ Beschluss
 30.06.2015
 30.06.2015
 30.06.2015
+09.08.2016
 
 10
 
@@ -689,6 +689,7 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+15.08.2016
 
 Element
 Art. 19 Abs. 1
@@ -706,6 +707,7 @@ Art. 23 Abs. 2
 Art. 24 Abs. 2
 Art. 25 Abs. 1
 Art. 25 Abs. 2
+Art. 16 Abs. 1
 
 Änderung
 geändert
@@ -720,6 +722,7 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -740,6 +743,7 @@ AGS Fundstelle
 2015-029
 2015-029
 2015-029
+2016-017
 
 425.060
 
@@ -795,6 +799,7 @@ Art. 15 Abs. 1, 2.
 Art. 16
 Art. 16 Abs. 1
 Art. 16 Abs. 1
+Art. 16 Abs. 1
 Art. 17
 Art. 17 Abs. 1
 Art. 18 Abs. 1
@@ -805,7 +810,6 @@ Art. 18 Abs. 2
 Art. 18 Abs. 3
 Art. 19
 Art. 19 Abs. 1
-Art. 19 Abs. 2
 
 Beschluss
 02.09.2008
@@ -858,6 +862,7 @@ Beschluss
 30.06.2015
 23.09.2014
 30.06.2015
+09.08.2016
 30.06.2015
 30.06.2015
 30.06.2015
@@ -867,7 +872,6 @@ Beschluss
 30.06.2015
 30.06.2015
 21.06.2011
-30.06.2015
 30.06.2015
 
 Inkrafttreten
@@ -921,6 +925,7 @@ Inkrafttreten
 01.08.2015
 01.10.2014
 01.08.2015
+15.08.2016
 01.08.2015
 01.08.2015
 01.08.2015
@@ -930,7 +935,6 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2011
-01.08.2015
 01.08.2015
 
 Änderung
@@ -984,6 +988,7 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -993,7 +998,6 @@ geändert
 aufgehoben
 geändert
 totalrevidiert
-geändert
 geändert
 
 AGS Fundstelle
@@ -1034,7 +1038,7 @@ AGS Fundstelle
 2015-029
 2015-029
 2015-029
-2015-029
+2016-017
 2015-029
 2015-029
 2015-029
@@ -1048,6 +1052,7 @@ AGS Fundstelle
 
 425.060
 Element
+Art. 19 Abs. 2
 Art. 20 Abs. 1
 Art. 21 Abs. 1
 Art. 22 Abs. 1
@@ -1069,6 +1074,7 @@ Art. 28
 Beschluss
 30.06.2015
 30.06.2015
+30.06.2015
 21.06.2011
 30.06.2015
 30.06.2015
@@ -1084,6 +1090,7 @@ Beschluss
 21.06.2011
 
 Inkrafttreten
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2011
@@ -1105,6 +1112,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1118,6 +1126,7 @@ geändert
 aufgehoben
 
 AGS Fundstelle
+2015-029
 2015-029
 2015-029
 2015-029

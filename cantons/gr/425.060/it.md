@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "it"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/47305/it"
+version: "2016-08-15"
+source: "https://www.lexfind.ch/tolv/47309/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sulla procedura d'ammissione alle scuole medie
 (Ordinanza sull'ammissione)
-del 2 settembre 2008 (stato 1 agosto 2015)
+del 2 settembre 2008 (stato 15 agosto 2016)
 
 emanata dal Governo il 2 settembre 2008
 visti l'art. 45 della Costituzione cantonale1) e l'art. 19 della legge sulle scuole medie 2)
@@ -22,9 +22,9 @@ visti l'art. 45 della Costituzione cantonale1) e l'art. 19 della legge sulle scu
 Art. 1
 Principio
 1
-Per l'ammissione alla sezione liceale, di scuola media di commercio o di diploma
-di una scuola media va seguita una procedura d'ammissione secondo le disposizioni
-della presente ordinanza. *
+Per l'ammissione alla sezione liceale, di scuola media di commercio o di scuola
+specializzata di una scuola media va seguita una procedura d'ammissione secondo le
+disposizioni della presente ordinanza. *
 2
 Le scuole medie private possono stabilire ulteriori presupposti per l'ammissione oltre quelli contemplati dalla presente ordinanza.
 Art. 2
@@ -39,8 +39,7 @@ Art. 3
 Procedura d'ammissione con esame d'ammissione
 1
 Per accedere alla prima, alla terza o alla quarta classe del liceo, nonché alla prima
-classe della scuola media di commercio o della scuola media di diploma, i candidati
-devono superare un esame d'ammissione cantonale. *
+classe della scuola media di commercio o della scuola specializzata, i candidati de vono superare un esame d'ammissione cantonale. *
 
 1)
 2)
@@ -65,8 +64,7 @@ continuazione della formazione in questa sezione della scuola d'origine secondo 
 2. * …
 3. * in caso di ammissione alla sezione sulla base di una procedura d'ammissione
 cantonale o di una procedura d'ammissione equivalente riconosciuta dallo Stato superata fuori Cantone;
-4. * in caso di ammissione alla quinta classe del liceo subito dopo il conseguimento del diploma di una scuola media di commercio con maturità professionale,
-di un diploma di una scuola media di diploma o di una maturità professionale;
+4. * in caso di ammissione alla quinta classe del liceo subito dopo il conseguimento del certificato di una scuola media di commercio con maturità professiona le, di un certificato di scuola specializzata o di una maturità specializzata;
 l'opzione specifica va però scelta in base alla licenza.
 2
 Gli allievi provenienti da un sistema formativo estero ammessi in virtù dell'articolo 4 capoverso 1 devono soddisfare le condizioni di promozione al termine dell'anno
@@ -76,23 +74,25 @@ In altri casi eccezionali, in particolare in caso di ammissioni per un periodo i
 Art. 4a *
 Ammissione provvisoria
 1
-Le scuole medie private possono ammettere provvisoriamente alla prima, alla seconda o alla terza classe del liceo, rispettivamente alla prima classe della scuola media di commercio o di diploma, allievi provenienti da fuori Cantone per i quali i presupposti di cui all'articolo 4 capoverso 1 non sono soddisfatti. Il presupposto per
-un'ammissione provvisoria è che la prima lingua di questi allievi sia una lingua cantonale oppure che essi dispongano di conoscenze di una lingua cantonale pari almeno al livello B1 del quadro comune europeo di riferimento.
+Le scuole medie private possono ammettere provvisoriamente alla prima, alla seconda o alla terza classe del liceo, rispettivamente alla prima classe della scuola media di commercio o della scuola specializzata, allievi provenienti da fuori Cantone
+per i quali i presupposti di cui all'articolo 4 capoverso 1 non sono soddisfatti. Il presupposto per un'ammissione provvisoria è che la prima lingua di questi allievi sia
+una lingua cantonale oppure che essi dispongano di conoscenze di una lingua cantonale pari almeno al livello B1 del quadro comune europeo di riferimento.
 2
 Gli allievi ammessi provvisoriamente devono sostenere l'esame d'ammissione cantonale alla terza classe del liceo rispettivamente alla prima classe della scuola media
-di commercio e di diploma in occasione della prossima sessione d'esame possibile.
+di commercio e della scuola specializzata in occasione della prossima sessione d'esa me possibile.
+
+2
+
+425.060
 3
+
 In casi eccezionali motivati, l'Ufficio può autorizzare, su richiesta, allievi ammessi
 provvisoriamente a sostenere l'esame d'ammissione cantonale soltanto alla sessione
 d'esame successiva. Un'autorizzazione può essere rilasciata soltanto se la nuova data
 d'esame è antecedente il passaggio alla quinta classe del liceo rispettivamente alla
-seconda classe della scuola media di commercio o di diploma e se l'allievo diventa
-maggiorenne al più presto nell'anno dell'esame.
-2
-
-425.060
+seconda classe della scuola media di commercio o della scuola specializzata e se
+l'allievo diventa maggiorenne al più presto nell'anno dell'esame.
 4
-
 Se nel corso dell'ammissione provvisoria un genitore trasferisce il proprio domicilio nel Cantone dei Grigioni entro tre mesi prima dell'esame d'ammissione cantonale, l'allievo ammesso provvisoriamente deve abbandonare la scuola media con effetto al momento della presa di domicilio.
 
 2. Organizzazione dell'esame d'ammissione
@@ -132,17 +132,16 @@ d'ammissione alla prima classe del liceo della durata di sei anni;
 2.
 di aver frequentato la scuola secondaria, di norma la seconda classe, in caso di
 esame d'ammissione alla terza classe del liceo, nonché alla prima classe della
-scuola media di commercio o di diploma;
-3.
-di frequentare la scuola media di commercio o di diploma, di norma la prima
-classe, in caso di esame d'ammissione alla quarta classe del liceo.
-2
-In casi eccezionali motivati, l'Ufficio può, su richiesta, autorizzare l'ammissione
-all'esame per casi che si scostano dal caso normale.
-
+scuola media di commercio o della scuola specializzata;
 3
 
 425.060
+3.
+
+di frequentare la scuola media di commercio o la scuola specializzata, di norma la prima classe, in caso di esame d'ammissione alla quarta classe del liceo.
+2
+In casi eccezionali motivati, l'Ufficio può, su richiesta, autorizzare l'ammissione
+all'esame per casi che si scostano dal caso normale.
 Art. 7b *
 3. Allievi provenienti da fuori Cantone
 1
@@ -156,8 +155,7 @@ Gruppo direttivo e gruppi d'esame
 1
 L'Ufficio designa un gruppo direttivo, un gruppo d'esame per ciascuna materia esaminata per la prima classe del liceo e un altro gruppo d'esame per ciascuna materia
 esaminata per la terza classe del liceo nonché per la prima classe della scuola media
-di commercio e di diploma. Esso stabilisce la direzione del gruppo direttivo e dei
-gruppi d'esame. *
+di commercio e della scuola specializzata. Esso stabilisce la direzione del gruppo direttivo e dei gruppi d'esame. *
 2
 I membri del gruppo direttivo e dei gruppi d'esame che non fanno parte del corpo
 insegnante della Scuola cantonale grigione vengono indennizzati secondo le disposizioni valide per i collaboratori a titolo accessorio del Cantone.
@@ -178,16 +176,16 @@ Il gruppo d'esame per la prima classe del liceo è composto di regola, per ogni 
 delle scuole medie private e da due insegnanti di scuola elementare.
 2
 Il gruppo d'esame per la terza classe del liceo, nonché per la prima classe della
-scuola media di commercio e della scuola media di diploma, è composto di regola,
-per ogni materia esaminata, da due insegnanti della Scuola cantonale grigione, da
-due insegnanti delle scuole medie private e da due insegnanti di scuola secondaria.
-3
-I gruppi d'esame elaborano le definizioni dei compiti con soluzioni e istruzioni per
-la correzione vincolanti e stilano un rapporto a destinazione del gruppo direttivo. *
-
+scuola media di commercio e della scuola specializzata, è composto di regola, per
+ogni materia esaminata, da due insegnanti della Scuola cantonale grigione, da due
+insegnanti delle scuole medie private e da due insegnanti di scuola secondaria.
 4
 
 425.060
+3
+
+I gruppi d'esame elaborano le definizioni dei compiti con soluzioni e istruzioni per
+la correzione vincolanti e stilano un rapporto a destinazione del gruppo direttivo. *
 Art. 11 *
 Direzione degli esami
 1
@@ -227,25 +225,28 @@ d'ammissione: *
 del liceo direttamente dalla sesta classe elementare di una scuola che rientra
 nel campo d'applicazione della legge per le scuole popolari del Cantone dei
 Grigioni;
-2. * in caso di partecipazione all'esame d'ammissione cantonale alla terza classe
-del liceo, rispettivamente alla prima classe della scuola media di commercio o
-di diploma direttamente dalla seconda classe secondaria di una scuola che
-rientra nel campo d'applicazione della legge per le scuole popolari del Cantone dei Grigioni.
 
 5
 
 425.060
+2. *
+
+in caso di partecipazione all'esame d'ammissione cantonale alla terza classe
+del liceo, rispettivamente alla prima classe della scuola media di commercio o
+della scuola specializzata direttamente dalla seconda classe secondaria di una
+scuola che rientra nel campo d'applicazione della legge per le scuole popolari
+del Cantone dei Grigioni.
+
 Art. 16
 2. dalla sesta classe elementare *
 1
-Il voto di passaggio alla prima classe del liceo si calcola sulla base della prima pagella semestrale della sesta classe elementare quale media arrotondata al secondo decimale dei voti ottenuti nelle materie matematica, prima lingua, seconda lingua, inglese, geografia, storia, scienze naturali, disegno ed educazione figurativa, canto e
-musica, nonché educazione fisica. *
+Il voto di passaggio alla prima classe del liceo si calcola sulla base della prima pagella semestrale della sesta classe elementare quale media arrotondata al secondo decimale dei voti ottenuti nella materia matematica nonché della media non arrotondata dei voti ottenuti nella prima e nella seconda lingua. *
 Art. 17
 3. dalla seconda classe secondaria *
 1
-Il voto di passaggio alla terza classe del liceo, rispettivamente alla prima classe del la scuola media di commercio o della scuola media di diploma si calcola sulla base
-della prima pagella semestrale della seconda classe secondaria quale media arrotondata al secondo decimale dei voti ottenuti nelle materie geografia, storia/civica ed
-economia, scienze naturali, arti visive, canto e musica, nonché educazione fisica. *
+Il voto di passaggio alla terza classe del liceo, rispettivamente alla prima classe del la scuola media di commercio o della scuola specializzata si calcola sulla base della
+prima pagella semestrale della seconda classe secondaria quale media arrotondata al
+secondo decimale dei voti ottenuti nelle materie geografia, storia/civica ed economia, scienze naturali, arti visive, canto e musica, nonché educazione fisica. *
 
 4. Oggetto degli esami d'ammissione e valutazione
 Art. 18
@@ -254,8 +255,7 @@ Materie d'esame
 Si tengono esclusivamente per iscritto gli esami per l'ammissione: *
 1. * alla prima classe del liceo nella prima lingua definita al momento dell'iscrizione all'esame e in matematica;
 2. * alla terza classe del liceo, alla prima classe della scuola media di commercio o
-della scuola media di diploma nella lingua prima definita al momento
-dell'iscrizione all'esame, in inglese, in aritmetica e in algebra, nonché in geo metria.
+della scuola specializzata nella lingua prima definita al momento dell'iscrizione all'esame, in inglese, in aritmetica e in algebra, nonché in geometria.
 2
 …*
 3
@@ -267,16 +267,17 @@ Voti delle materie d'esame
 1
 Le prestazioni nelle materie d'esame vengono valutate con quarti di voto. Fatta eccezione per il voto d'esame nella prima lingua in caso di esame d'ammissione cantonale per la prima classe del liceo, ogni materia d'esame dà un voto della materia
 d'esame. *
+
+6
+
+425.060
 2
+
 Il voto della materia d'esame per le lingue cantonali in caso di esame d'ammissione
 cantonale per la prima classe del liceo si calcola quale media arrotondata al secondo
 decimale di norma del voto d'esame nella prima lingua e del voto delle prestazioni
 scolastiche nella seconda lingua cantonale nel primo semestre dell'anno scolastico in
 corso della sesta classe elementare. *
-
-6
-
-425.060
 Art. 20
 Inclusione del voto di passaggio
 1
@@ -297,9 +298,7 @@ di 0,75 punti verso il basso;
 se la differenza fra i voti delle materie d'esame e il voto 4 non ammonta a più
 di 1,5 punti verso il basso;
 3. * per la quarta classe del liceo nonché per la prima classe della scuola media di
-commercio e di diploma se la media dell'esame raggiunge il valore di 4 e se la
-differenza fra i voti delle materie d'esame e il voto 4 non ammonta a più di
-1,5 punti verso il basso.
+commercio e della scuola specializzata se la media dell'esame raggiunge il valore di 4 e se la differenza fra i voti delle materie d'esame e il voto 4 non ammonta a più di 1,5 punti verso il basso.
 2
 …*
 3
@@ -319,12 +318,12 @@ Conclusione della procedura d'ammissione alla prima classe del liceo
 1
 Chi al termine della prima classe del liceo è promosso, ha concluso con successo la
 procedura d'ammissione.
-2
-Una mancata promozione al termine della prima classe del liceo comporta il trasferimento alla scuola popolare. *
-
 7
 
 425.060
+2
+
+Una mancata promozione al termine della prima classe del liceo comporta il trasferimento alla scuola popolare. *
 Art. 25
 Obbligo di notificare
 1
@@ -681,6 +680,7 @@ Decisione
 30.06.2015
 30.06.2015
 30.06.2015
+09.08.2016
 
 10
 
@@ -700,6 +700,7 @@ Entrata in vigore
 01.08.2015
 01.08.2015
 01.08.2015
+15.08.2016
 
 Elemento
 Art. 19 cpv. 1
@@ -717,6 +718,7 @@ Art. 23 cpv. 2
 Art. 24 cpv. 2
 Art. 25 cpv. 1
 Art. 25 cpv. 2
+Art. 16 cpv. 1
 
 Cambiamento
 modifica
@@ -731,6 +733,7 @@ abrogazione
 abrogazione
 modifica
 introduzione
+modifica
 modifica
 modifica
 modifica
@@ -751,6 +754,7 @@ Rimando AGS
 2015-029
 2015-029
 2015-029
+2016-017
 
 425.060
 
@@ -806,6 +810,7 @@ Art. 15 cpv. 1, 2.
 Art. 16
 Art. 16 cpv. 1
 Art. 16 cpv. 1
+Art. 16 cpv. 1
 Art. 17
 Art. 17 cpv. 1
 Art. 18 cpv. 1
@@ -816,7 +821,6 @@ Art. 18 cpv. 2
 Art. 18 cpv. 3
 Art. 19
 Art. 19 cpv. 1
-Art. 19 cpv. 2
 
 Decisione
 02.09.2008
@@ -869,6 +873,7 @@ Decisione
 30.06.2015
 23.09.2014
 30.06.2015
+09.08.2016
 30.06.2015
 30.06.2015
 30.06.2015
@@ -878,7 +883,6 @@ Decisione
 30.06.2015
 30.06.2015
 21.06.2011
-30.06.2015
 30.06.2015
 
 Entrata in vigore
@@ -932,6 +936,7 @@ Entrata in vigore
 01.08.2015
 01.10.2014
 01.08.2015
+15.08.2016
 01.08.2015
 01.08.2015
 01.08.2015
@@ -941,7 +946,6 @@ Entrata in vigore
 01.08.2015
 01.08.2015
 01.08.2011
-01.08.2015
 01.08.2015
 
 Cambiamento
@@ -995,6 +999,7 @@ modifica
 modifica titolo
 modifica
 modifica
+modifica
 modifica titolo
 modifica
 modifica
@@ -1004,7 +1009,6 @@ modifica
 abrogazione
 modifica
 revisione totale
-modifica
 modifica
 
 Rimando AGS
@@ -1045,7 +1049,7 @@ Rimando AGS
 2015-029
 2015-029
 2015-029
-2015-029
+2016-017
 2015-029
 2015-029
 2015-029
@@ -1059,6 +1063,7 @@ Rimando AGS
 
 425.060
 Elemento
+Art. 19 cpv. 2
 Art. 20 cpv. 1
 Art. 21 cpv. 1
 Art. 22 cpv. 1
@@ -1080,6 +1085,7 @@ Art. 28
 Decisione
 30.06.2015
 30.06.2015
+30.06.2015
 21.06.2011
 30.06.2015
 30.06.2015
@@ -1095,6 +1101,7 @@ Decisione
 21.06.2011
 
 Entrata in vigore
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2011
@@ -1116,6 +1123,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 introduzione
 introduzione
 introduzione
@@ -1129,6 +1137,7 @@ modifica
 abrogazione
 
 Rimando AGS
+2015-029
 2015-029
 2015-029
 2015-029

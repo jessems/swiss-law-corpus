@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "rm"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/47305/rm"
+version: "2016-08-15"
+source: "https://www.lexfind.ch/tolv/47309/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart la procedura d'admissiun a las scolas
 medias (ordinaziun d'admissiun a las scolas medias)
-dals 02-09-2008 (versiun dals 01-08-2015)
+dals 02-09-2008 (versiun dals 15-08-2016)
 
 sa basond sin l'art. 45 da la constituziun chantunala1) sco er sin l'art. 19 da la lescha
 davart las scolas medias2)
@@ -291,9 +291,8 @@ Art. 16
 1
 La nota d'admissiun a la 1. classa gimnasiala vegn calculada a maun da l'emprim
 attestat da semester da la 6. classa primara sco media arrundada sin duas cifras
-suenter il punct da las notas dals roms matematica, emprima lingua e segunda
-lingua, englais, geografia, istorgia, instrucziun da la natira, dissegnar e furmar, chant
-e musica sco er educaziun sportiva. *
+suenter il punct da las notas dal rom matematica sco er da la media betg arrundada
+da las notas en l'emprima lingua ed en la segunda lingua. *
 Art. 17
 3. or da la 2. classa secundara *
 1
@@ -315,17 +314,16 @@ a l'examen ed en matematica;
 commerziala u da la scola media spezialisada en l'emprima lingua ch'è
 vegnida inditgada tar l'annunzia a l'examen, en englais, en aritmetica ed en
 algebra sco er en geometria.
+2
+…*
 6
 
 425.060
-2
+3
 
-…*
 Per l'admissiun a la 4. classa gimnasiala vegn fatg l'examen en l'emprima lingua
 ch'è vegnida inditgada tar l'annunzia a l'examen, en englais, en matematica ed en dus
 auters roms che vegnan designads da l'uffizi sin proposta da la scola. *
-3
-
 Art. 19 *
 Notas dals roms d'examen
 1
@@ -749,6 +747,7 @@ Conclus
 30-06-2015
 30-06-2015
 30-06-2015
+09-08-2016
 
 Entrada en vigur
 01-08-2015
@@ -766,6 +765,7 @@ Entrada en vigur
 01-08-2015
 01-08-2015
 01-08-2015
+15-08-2016
 
 Element
 Art. 19 al. 1
@@ -783,6 +783,7 @@ Art. 23 al. 2
 Art. 24 al. 2
 Art. 25 al. 1
 Art. 25 al. 2
+Art. 16 al. 1
 
 Modificaziun
 midada
@@ -797,6 +798,7 @@ aboliziun
 aboliziun
 midada
 integraziun
+midada
 midada
 midada
 midada
@@ -817,6 +819,7 @@ Publicaziun en la CUL
 2015-029
 2015-029
 2015-029
+2016-017
 
 11
 
@@ -874,6 +877,7 @@ Art. 15 al. 1, 2.
 Art. 16
 Art. 16 al. 1
 Art. 16 al. 1
+Art. 16 al. 1
 Art. 17
 Art. 17 al. 1
 Art. 18 al. 1
@@ -884,7 +888,6 @@ Art. 18 al. 2
 Art. 18 al. 3
 Art. 19
 Art. 19 al. 1
-Art. 19 al. 2
 
 12
 
@@ -939,6 +942,7 @@ Conclus
 30-06-2015
 23-09-2014
 30-06-2015
+09-08-2016
 30-06-2015
 30-06-2015
 30-06-2015
@@ -948,7 +952,6 @@ Conclus
 30-06-2015
 30-06-2015
 21-06-2011
-30-06-2015
 30-06-2015
 
 Entrada en vigur
@@ -1002,6 +1005,7 @@ Entrada en vigur
 01-08-2015
 01-10-2014
 01-08-2015
+15-08-2016
 01-08-2015
 01-08-2015
 01-08-2015
@@ -1011,7 +1015,6 @@ Entrada en vigur
 01-08-2015
 01-08-2015
 01-08-2011
-01-08-2015
 01-08-2015
 
 Modificaziun
@@ -1065,6 +1068,7 @@ midada
 midada dal titel
 midada
 midada
+midada
 midada dal titel
 midada
 midada
@@ -1074,7 +1078,6 @@ midada
 aboliziun
 midada
 revisiun totala
-midada
 midada
 
 Publicaziun en la CUL
@@ -1115,7 +1118,7 @@ Publicaziun en la CUL
 2015-029
 2015-029
 2015-029
-2015-029
+2016-017
 2015-029
 2015-029
 2015-029
@@ -1127,6 +1130,7 @@ Publicaziun en la CUL
 
 425.060
 Element
+Art. 19 al. 2
 Art. 20 al. 1
 Art. 21 al. 1
 Art. 22 al. 1
@@ -1146,6 +1150,7 @@ Art. 28
 Conclus
 30-06-2015
 30-06-2015
+30-06-2015
 21-06-2011
 30-06-2015
 30-06-2015
@@ -1161,6 +1166,7 @@ Conclus
 21-06-2011
 
 Entrada en vigur
+01-08-2015
 01-08-2015
 01-08-2015
 01-08-2011
@@ -1182,6 +1188,7 @@ midada
 midada
 midada
 midada
+midada
 integraziun
 integraziun
 integraziun
@@ -1195,6 +1202,7 @@ midada
 aboliziun
 
 Publicaziun en la CUL
+2015-029
 2015-029
 2015-029
 2015-029
