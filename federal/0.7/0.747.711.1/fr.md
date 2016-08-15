@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protocole de 2005 du 14 octobre 2005 relatif au Protocole pour la répression d'actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental"
 lang: "fr"
-version: "2015-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20150813/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20150813-fr-pdf-a.pdf"
+version: "2016-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20160816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20160816-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entré en vigueur pour la Suisse le 28 juillet 2010
 
-(Etat le 13 août 2015)
+(Etat le 16 août 2016)
 
 Les Etats parties au présent Protocole,
 étant Parties au Protocole pour la répression d’actes illicites contre la sécurité des
@@ -91,7 +91,7 @@ a)
 
 utilise contre ou à bord d’une plate-forme fixe, ou déverse à partir d’une
 plate-forme fixe, des explosifs, des matières radioactives ou des armes BCN,
-d’une manière qui provoque ou risque de provoquer la mort ou des dommages corporels ou matériels graves; ou
+d’une manière qui provoque ou risque de provoquer la mort ou des dommages corporels ou matériels graves, ou
 
 b)
 
@@ -99,7 +99,7 @@ déverse, à partir d’une plate-forme fixe, des hydrocarbures, du gaz naturel
 liquéfié, ou d’autres substances nocives ou potentiellement dangereuses, qui
 ne sont pas visés à l’al. a), en quantités ou concentrations qui provoquent ou
 risquent de provoquer la mort ou des dommages corporels ou matériels
-graves; ou
+graves, ou
 
 c)
 
@@ -118,22 +118,22 @@ a)
 
 illicitement et délibérément blesse ou tue toute personne, lorsque ces faits
 présentent un lien de connexité avec l’une des infractions visées au par. 1 de
-l’art. 2 ou à l’art. 2bis; ou
+l’art. 2 ou à l’art. 2bis, ou
 
 b)
 
 tente de commettre une infraction visée au par. 1 de l’art. 2, à l’al. a) ou b)
-de l’art. 2bis ou à l’al. a) du présent article; ou
+de l’art. 2bis ou à l’al. a) du présent article, ou
 
 c)
 
 se rend complice d’une infraction visée à l’art. 2 ou 2bis ou à l’al. a) ou b) du
-présent article; ou
+présent article, ou
 
 d)
 
 organise la commission d’une infraction visée à l’art. 2 ou 2bis ou à l’al. a)
-ou b) du présent article ou donne l’ordre à d’autres personnes de la commettre; ou
+ou b) du présent article ou donne l’ordre à d’autres personnes de la commettre, ou
 
 e)
 
@@ -153,7 +153,7 @@ commise:
 a)
 
 à l’encontre ou à bord d’une plate-forme fixe alors qu’elle se trouve sur le
-plateau continental de cet Etat; ou
+plateau continental de cet Etat, ou
 
 b)
 
@@ -213,13 +213,13 @@ l’adhésion.
 par:
 a)
 
-signature sans réserve quant à la ratification, l’acceptation ou l’approbation;
+signature sans réserve quant à la ratification, l’acceptation ou l’approbation,
 ou
 
 b)
 
 signature sous réserve de ratification, d’acceptation ou d’approbation, suivie
-de ratification, d’acceptation ou d’approbation; ou
+de ratification, d’acceptation ou d’approbation, ou
 
 c)
 
@@ -297,7 +297,7 @@ ii) de la date d’entrée en vigueur du présent Protocole,
 iii) du dépôt de tout instrument de dénonciation du présent Protocole ainsi
 que de la date à laquelle il a été reçu et de la date à laquelle la dénonciation prend effet,
 iv) de toute communication faite en application de tout article du présent
-Protocole; et
+Protocole, et
 
 b)
 
@@ -330,13 +330,15 @@ situées sur le plateau continental. Prot. de 2005
 
 0.747.711.1
 
-Champ d’application le 13 août 20155
+Champ d’application le 16 août 20165
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Algérie
+Allemagne
+Antigua-et-Barbuda
 Arabie Saoudite
 Autriche
 Bulgarie
@@ -346,6 +348,7 @@ Cuba
 Djibouti
 Espagne
 Estonie
+Etats-Unis
 Fidji
 Grèce
 Iles Marshall
@@ -358,6 +361,7 @@ Norvège
 Palaos
 Panama
 Pays-Bas a
+Portugal
 Qatar
 République dominicaine
 Saint-Marin
@@ -369,6 +373,8 @@ Uruguay
 Vanuatu
 
 25 janvier
+29 janvier
+24 novembre
 31 juillet
 18 juin
 7 octobre
@@ -378,6 +384,7 @@ Vanuatu
 23 avril
 16 avril
 16 mai
+28 août
 21 mai
 11 septembre
 9 mai
@@ -390,6 +397,7 @@ Vanuatu
 29 septembre
 24 février
 1er mars
+1er septembre
 10 janvier
 9 octobre
 15 décembre
@@ -407,6 +415,8 @@ a
 Entrée en vigueur
 
 2011 A
+2016
+2015
 2013 A
 2010
 2010
@@ -416,6 +426,7 @@ Entrée en vigueur
 2014 A
 2008
 2008
+2015
 2008 A
 2013
 2008 A
@@ -428,6 +439,7 @@ Entrée en vigueur
 2011 A
 2011 A
 2011 A
+2015 A
 2014 A
 2010 A
 2014 A
@@ -439,6 +451,8 @@ Entrée en vigueur
 2008 A
 
 25 avril
+28 avril
+22 février
 29 octobre
 16 septembre
 5 janvier
@@ -448,6 +462,7 @@ Entrée en vigueur
 22 juillet
 28 juillet
 28 juillet
+26 novembre
 28 juillet
 10 décembre
 28 juillet
@@ -460,6 +475,7 @@ Entrée en vigueur
 28 décembre
 25 mai
 30 mai
+30 novembre
 10 avril
 28 juillet
 15 mars
@@ -471,6 +487,8 @@ Entrée en vigueur
 28 juillet
 
 2011
+2016
+2016
 2013
 2010
 2011
@@ -480,6 +498,7 @@ Entrée en vigueur
 2014
 2010
 2010
+2015
 2010
 2013
 2010
@@ -492,6 +511,7 @@ Entrée en vigueur
 2011
 2011
 2011
+2015
 2014
 2010
 2015
@@ -505,7 +525,7 @@ Entrée en vigueur
 Pour le Royaume en Europe et la partie caribéenne des Pays-Bas (Bonaire, Sint Eustatius et
 Saba).
 
-RO 2010 3351, 2011 3821, 2014 767, 2015 2931.
+RO 2010 3351, 2011 3821, 2014 767, 2015 2931, 2016 3007.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
