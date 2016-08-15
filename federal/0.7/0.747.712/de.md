@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2015-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20150813/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20150813-de-pdf-a.pdf"
+version: "2016-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20160816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20160816-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 13. August 2015)
+(Stand am 16. August 2016)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -1042,7 +1042,7 @@ Geschehen zu London am 14. Oktober 2005.
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
 der Seeschifffahrt. Prot. von 2005
 
-Geltungsbereich am 13. August 201523
+Geltungsbereich am 16. August 201623
 Vertragsstaaten
 
 Ratifikation
@@ -1051,9 +1051,11 @@ Beitritt (B)
 Inkrafttreten
 
 Algerien
+Antigua und Barbuda
 Bulgarien
 Cook-Inseln
 Côte d’Ivoire
+Deutschland
 Dominikanische Republik
 Dschibuti
 Estland
@@ -1068,12 +1070,13 @@ Liechtenstein
 Marshallinseln
 Mauretanien
 Nauru
-Niederlandea
+Niederlande a
 Nigeria
 Norwegen
 Österreich
 Palau
 Panama
+Portugal
 San Marino
 Saudi-Arabien
 Schweden
@@ -1084,15 +1087,19 @@ St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Türkei
+Uruguay
 
 25. Januar
 2011 B
+24. November 2015 B
 7. Oktober
 2010
 12. März
 2007 B
 23. März
 2012 B
+29. Januar
+2016 B
 9. März
 2010 B
 23. April
@@ -1128,6 +1135,7 @@ Türkei
 29. September 2011 B
 24. Februar
 2011 B
+1. September 2015
 15. Dezember 2014 B
 31. Juli
 2013 B
@@ -1145,15 +1153,21 @@ Türkei
 2010 B
 19. Juli
 2010
+29. April
+2015 B
 
 25. April
 2011
+22. Februar
+2016
 5. Januar
 2011
 28. Juli
 2010
 21. Juni
 2012
+28. April
+2016
 28. Juli
 2010
 22. Juli
@@ -1188,6 +1202,7 @@ Türkei
 28. Dezember 2011
 25. Mai
 2011
+30. November 2015
 15. März
 2015
 29. Oktober
@@ -1207,10 +1222,14 @@ Türkei
 2010
 17. Oktober
 2010
+28. Juli
+2015
 
 23
 
-AS 2010 3355, 2011 3823, 2014 769 und 2015 2933. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA www.eda.admin.ch/vertraege).
+AS 2010 3355, 2011 3823, 2014 769, 2015 2933 und 2016 3009.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 23
 
@@ -1223,11 +1242,11 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Uruguay
 Vanuatu
+Vereinigte Staaten
 
-29. April
 20. August
+28. August
 
 *
 
@@ -1235,17 +1254,16 @@ a
 
 Inkrafttreten
 
-2015 B
 2008 B
-
-28. Juli
-28. Juli
-
 2015
+
+28. Juli
 2010
+26. November 2015
 
 Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
 Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire,
@@ -1255,11 +1273,6 @@ Erklärung
 Schweiz24
 Artikel 2bis
 Die Schweiz erklärt, dass Artikel 2bis des SUA-Übereinkommens in der Fassung des
-Protokolls vom 14. Oktober 2005 nicht so auszulegen ist, als würden dadurch ansonsten rechtswidrige Handlungen entschuldigt oder rechtmässig oder als würde die
-strafrechtliche Verfolgung nach anderen Gesetzen verhindert.
+Protokolls vom 14. Oktober 2005 nicht so auszulegen ist, als würden dadurch an-
 
 24
-
-24
-
-Art. 1 Abs. 3 des BRB vom 13. Juni 2008 (AS 2010 3353).
