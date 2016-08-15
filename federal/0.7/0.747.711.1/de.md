@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Protokoll zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2015-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20150813/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20150813-de-pdf-a.pdf"
+version: "2016-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20160816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20160816-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 13. August 2015)
+(Stand am 16. August 2016)
 
 Die Vertragsstaaten dieses Protokolls,
 als Vertragsparteien des am 10. März 19883 in Rom beschlossenen Protokolls zur
@@ -322,7 +322,7 @@ SR 0.120
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester
 Plattformen, die sich auf dem Festlandsockel befinden. Prot. von 2005
 
-Geltungsbereich am 13. August 20156
+Geltungsbereich am 16. August 20166
 Vertragsstaaten
 
 Ratifikation
@@ -331,8 +331,10 @@ Beitritt (B)
 Inkrafttreten
 
 Algerien
+Antigua und Barbuda
 Bulgarien
 Côte d’Ivoire
+Deutschland
 Dominikanische Republik
 Dschibuti
 Estland
@@ -347,11 +349,12 @@ Liechtenstein
 Marshallinseln
 Mauretanien
 Nauru
-Niederlandea
+Niederlande a
 Norwegen
 Österreich
 Palau
 Panama
+Portugal
 San Marino
 Saudi-Arabien
 Schweden
@@ -361,13 +364,17 @@ St. Lucia
 St. Vincent und die Grenadinen
 Uruguay
 Vanuatu
+Vereinigte Staaten
 
 25. Januar
 2011 B
+24. November 2015
 7. Oktober
 2010
 23. März
 2012 B
+29. Januar
+2016
 9. Oktober
 2010 B
 23. April
@@ -401,6 +408,7 @@ Vanuatu
 29. September 2011 B
 24. Februar
 2011 B
+1. September 2015 B
 15. Dezember 2014 B
 31. Juli
 2013 B
@@ -416,13 +424,19 @@ Vanuatu
 2015 B
 20. August
 2008 B
+28. August
+2015
 
 25. April
 2011
+22. Februar
+2016
 5. Januar
 2011
 21. Juni
 2012
+28. April
+2016
 28. Juli
 2010
 22. Juli
@@ -456,6 +470,7 @@ Vanuatu
 28. Dezember 2011
 25. Mai
 2011
+30. November 2015
 15. März
 2015
 29. Oktober
@@ -473,6 +488,7 @@ Vanuatu
 2015
 28. Juli
 2010
+26. November 2015
 
 a
 
@@ -481,7 +497,9 @@ Eustatius und Saba).
 
 6
 
-AS 2010 3345, 2011 3821, 2014 767 und 2015 2931. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2010 3345, 2011 3821, 2014 767, 2015 2931 und 2016 3007.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 7
 
