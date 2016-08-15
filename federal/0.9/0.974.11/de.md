@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Satzung der Organisation der Vereinten Nationen vom 8. April 1979 für industrielle Entwicklung (mit Anhängen)"
 lang: "de"
-version: "2013-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20130808/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20130808-de-pdf-a.pdf"
+version: "2016-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20160816/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20160816-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 19802
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Februar 1981
 In Kraft getreten für die Schweiz am 21. Juni 1985
 
-(Stand am 8. August 2013)
+(Stand am 16. August 2016)
 
 Präambel
 Die Vertragsstaaten dieser Satzung,
@@ -53,7 +53,7 @@ SR 0.120
 
 0.974.11
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 dass es wesentlich ist, die Industrialisierung durch alle möglichen koordinierten
 Massnahmen, einschliesslich Verbesserung, der Weitergabe und der Angleichung
@@ -68,8 +68,7 @@ und zu Frieden und Sicherheit auf der ganzen Welt und zum Wohlstand aller Völke
 in Übereinstimmung mit den Zielen und Grundsätzen der Charta der Vereinten
 Nationen beizutragen,
 eingedenk dieser Richtlinien
-bestrebt, im Einklang mit Kapitel IX der Charta der Vereinten Nationen eine Spezialorganisation mit der Bezeichnung Organisation der Vereinten Nationen für industrielle Entwicklung (UNIDO) (im folgenden als «Organisation» bezeichnet) zu
-errichten, welche die zentrale Aufgabe, für die Überprüfung und Förderung der
+bestrebt, im Einklang mit Kapitel IX der Charta der Vereinten Nationen eine Spezialorganisation mit der Bezeichnung Organisation der Vereinten Nationen für industrielle Entwicklung (UNIDO) (im folgenden als «Organisation» bezeichnet) zu errichten, welche die zentrale Aufgabe, für die Überprüfung und Förderung der
 Koordination aller Tätigkeiten des Systems der Vereinten Nationen auf dem Gebiet
 der industriellen Entwicklung, in Übereinstimmung mit den Befugnissen, welche die
 Charta der Vereinten Nationen dem Wirtschafts- und Sozialrat überträgt sowie das,
@@ -91,10 +90,9 @@ Aufgaben
 
 Die Organisation trifft ganz allgemein alle Massnahmen, die zur Verwirklichung der
 oben genannten Ziele notwendig und zweckmässig sind, und unternimmt im besonderen folgende Schritte:
-
 2
 
-UNIDO
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
 
 0.974.11
 
@@ -112,9 +110,10 @@ zentrale Koordinierungsaufgabe zu übernehmen;
 
 c)
 
-sie schafft neue und entwickelt bestehende Konzepte und Ansätze der industriellen Entwicklung auf globaler, regionaler und nationaler Ebene sowie in
-den einzelnen Wirtschaftszweigen und führt im Hinblick auf die Festlegung
-neuer Richtlinien für eine harmonische und ausgewogene industrielle Entwicklung Studien und Untersuchungen durch, wobei sie gebührend berücksichtigt, wie Länder mit verschiedenen sozialökonomischen Systemen Industrialisierungsprobleme lösen;
+sie schafft neue und entwickelt bestehende Konzepte und Ansätze der industriellen Entwicklung auf globaler, regionaler und nationaler Ebene sowie
+in den einzelnen Wirtschaftszweigen und führt im Hinblick auf die Festlegung neuer Richtlinien für eine harmonische und ausgewogene industrielle
+Entwicklung Studien und Untersuchungen durch, wobei sie gebührend berücksichtigt, wie Länder mit verschiedenen sozialökonomischen Systemen
+Industrialisierungsprobleme lösen;
 
 d)
 
@@ -154,13 +153,12 @@ dem Blick zu verlieren;
 
 0.974.11
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 j)
 
 sie fördert, begünstigt und unterstützt die Entwicklung, Auswahl, Anpassung, Weitergabe und Anwendung industrieller Technologien, wobei sie den
-sozialökonomischen Bedingungen und den besonderen Bedürfnissen der
-betreffenden Industrie Rechnung trägt und die Weitergabe von Technologien
+sozialökonomischen Bedingungen und den besonderen Bedürfnissen der betreffenden Industrie Rechnung trägt und die Weitergabe von Technologien
 der Industrie- an die Entwicklungsländer und auch zwischen den Entwicklungsländern selbst besonders berücksichtigt;
 
 k)
@@ -211,9 +209,9 @@ Grundsätzen der Organisation zustimmen:
 
 4
 
-0.974.11
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
 
-UNIDO
+0.974.11
 
 a)
 
@@ -269,7 +267,7 @@ alle freiwilligen Beiträge, die es vor der Hinterlegung angekündigt hat.
 
 0.974.11
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 Kapitel III
 Organe
@@ -340,9 +338,9 @@ d)
 sie ist befugt, mit Zweidrittelmehrheit der anwesenden und abstimmenden
 Mitglieder Abkommen oder Übereinkommen zu beschliessen, die in die Zuständigkeit der Organisation fallende Angelegenheiten betreffen, und bezüglich solcher Abkommen oder Übereinkommen Empfehlungen an die Mitglieder zu richten;
 
-0.974.11
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
 
-UNIDO
+0.974.11
 
 e)
 
@@ -400,7 +398,7 @@ Haushalts und Betriebshaushalts sowie die Durchführung anderer Beschlüsse der 
 
 0.974.11
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 b)
 
@@ -460,9 +458,9 @@ Ausschusses können wiedergewählt werden.
 
 8
 
-0.974.11
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
 
-UNIDO
+0.974.11
 
 3. a)
 
@@ -520,7 +518,7 @@ Vereinten Nationen. Bei der Einstellung von Personal und der Regelung der Anstel
 
 0.974.11
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 der Organisation die Dienste von Personen zu sichern, die Leistungsfähigkeit, fachliche Eignung und Ehrenhaftigkeit besitzen. Es ist gebührend zu berücksichtigen,
 dass es wichtig ist, die Personalauswahl auf breiter und ausgewogener geographischer Grundlage vorzunehmen.
@@ -551,8 +549,7 @@ Haushalt» bezeichnet),
 
 b)
 
-Ausgaben, die aus freiwilligen Beiträgen an die Organisation und aus anderen, gegebenenfalls in der Finanzordnung vorgesehenen Einnahmen zu
-bestreiten sind (als «Betriebshaushalt» bezeichnet).
+Ausgaben, die aus freiwilligen Beiträgen an die Organisation und aus anderen, gegebenenfalls in der Finanzordnung vorgesehenen Einnahmen zu bestreiten sind (als «Betriebshaushalt» bezeichnet).
 
 3. Aus dem ordentlichen Haushalt werden, wie in Anhang II vorgesehen, die Verwaltungs- und Forschungsausgaben und andere ordentliche Ausgaben der Organisation sowie Ausgaben für sonstige Tätigkeiten bestritten.
 4. Aus dem Betriebshaushalt werden Ausgaben für technische Unterstützung und
@@ -562,17 +559,15 @@ Art. 14
 Programme und Haushalte
 
 1. Der Generaldirektor erstellt einen Entwurf des Arbeitsprogramms für das jeweils
-folgende Rechnungsjahr und unterbreitet ihn über den Programm- und Haushaltsausschuss zu der in der Finanzordnung festgesetzten Zeit dem Rat, zusammen
-mit den entsprechenden Voranschlägen für die aus dem ordentlichen Haushalt zu
-finanzierenden Tätigkeiten. Gleichzeitig legt der Generaldirektor Vorschläge und
-Kostenvoranschläge für die Tätigkeiten vor, die aus den freiwilligen Beiträgen an
-die Organisation zu finanzieren sind.
+folgende Rechnungsjahr und unterbreitet ihn über den Programm- und Haushaltsausschuss zu der in der Finanzordnung festgesetzten Zeit dem Rat, zusammen mit
+den entsprechenden Voranschlägen für die aus dem ordentlichen Haushalt zu finanzierenden Tätigkeiten. Gleichzeitig legt der Generaldirektor Vorschläge und Kostenvoranschläge für die Tätigkeiten vor, die aus den freiwilligen Beiträgen an die
+Organisation zu finanzieren sind.
 
 10
 
-0.974.11
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
 
-UNIDO
+0.974.11
 
 2. Der Programm- und Haushaltsausschuss prüft die Vorschläge des Generaldirektors und unterbreitet dem Rat seine Empfehlungen zu dem vorgeschlagenen Arbeitsprogramm und den entsprechenden Voranschlägen für den ordentlichen Haushalt
 und den Betriebshaushalt. Die Empfehlungen des Ausschusses bedürfen zur Annahme der Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder.
@@ -595,10 +590,8 @@ der Finanzordnung aufgestellt und genehmigt.
 6. Entschliessungen, Beschlüsse oder Änderungen, die mit Kosten verbunden sein
 können und die noch nicht nach den Absätzen 2 und 3 geprüft wurden, können von
 der Konferenz nur genehmigt werden, wenn ihnen ein vom Generaldirektor aufgestellter Kostenvoranschlag beigefügt ist. Entschliessungen, Beschlüsse oder Änderungen, die nach Ansicht des Generaldirektors mit Kosten verbunden sind, können
-von der Konferenz nicht genehmigt werden, bevor der Programm- und Haushaltsausschuss und danach der Rat, die zur gleichen Zeit wie die Konferenz tagen,
-Gelegenheit hatten, nach den Absätzen 2 und 3 tätig zu werden. Der Rat legt seine
-Beschlüsse der Konferenz vor. Die Genehmigung solcher Entschliessungen, Beschlüsse und Änderungen durch die Konferenz bedarf der Zweidrittelmehrheit aller
-Mitglieder.
+von der Konferenz nicht genehmigt werden, bevor der Programm- und Haushaltsausschuss und danach der Rat, die zur gleichen Zeit wie die Konferenz tagen, Gelegenheit hatten, nach den Absätzen 2 und 3 tätig zu werden. Der Rat legt seine Beschlüsse der Konferenz vor. Die Genehmigung solcher Entschliessungen, Beschlüsse
+und Änderungen durch die Konferenz bedarf der Zweidrittelmehrheit aller Mitglieder.
 Art. 15
 
 Pflichtbeiträge
@@ -616,7 +609,7 @@ nicht überschreiten.
 0.974.11
 Art. 16
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 Freiwillige Beiträge an die Organisationen
 
@@ -667,9 +660,9 @@ Arbeitsvereinbarungen mit solchen Organisationen treffen.
 
 12
 
-0.974.11
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
 
-UNIDO
+0.974.11
 
 Kapitel VI
 Rechtsfragen
@@ -727,7 +720,7 @@ so hat dieses das Recht, sich nach vom Rat zu beschliessenden Regeln vertreten z
 0.974.11
 b)
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 Ist die Streitigkeit nach Auffassung einer Streitpartei nicht gemäss Absatz 1
 Buchstabe a zufriedenstellend beigelegt worden, so kann diese Partei die
@@ -791,9 +784,9 @@ Nationen in New York zur Unterzeichnung auf.
 
 14
 
-0.974.11
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
 
-UNIDO
+0.974.11
 
 2. Diese Satzung bedarf der Ratifikation, Annahme oder Genehmigung durch die
 Unterzeichnerstaaten. Die Ratifikations-, Annahme- oder Genehmigungsurkunden
@@ -849,7 +842,7 @@ diese Satzung betreffenden Fragen.
 0.974.11
 Art. 29
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 Verbindliche Wortlaute
 
@@ -859,10 +852,9 @@ spanische Wortlaut dieser Satzung sind gleichermassen verbindlich.
 
 16
 
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
+
 0.974.11
-
-UNIDO
-
 Anhang I
 
 Staatenlisten
@@ -889,7 +881,7 @@ dieser Satzung gültig sind.)
 
 0.974.11
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 Anhang II
 
@@ -919,10 +911,9 @@ Zustimmung der betreffenden Länder unterliegt, als Bezugsrahmen für diese Tät
 
 18
 
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
+
 0.974.11
-
-UNIDO
-
 Anhang III
 
 Vorschriften über Schiedsgerichte und Vergleichskommissionen
@@ -970,7 +961,7 @@ nicht aber der Streitparteien, werden von der Organisation getragen.
 
 20
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 Schiedssprüche und Berichte
 a) Das Schiedsgericht schliesst sein Verfahren mit einem Schiedsspruch,
@@ -979,11 +970,11 @@ b) Die Schlichtungskommission schliesst ihr Verfahren mit einem an alle
 Streitparteien gerichteten Bericht; er enthält Empfehlungen, welche die
 Parteien ernstlich zu berücksichtigen haben.
 
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
+
 0.974.11
 
-UNIDO
-
-Geltungsbereich am 8. August 20134
+Geltungsbereich am 16. August 20164
 Vertragsstaaten
 
 Ratifikation
@@ -1006,7 +997,6 @@ Bahrain
 Bangladesch
 Barbados
 Belarus*
-Belgien
 Belize
 Benin
 Bhutan
@@ -1021,7 +1011,6 @@ Chile
 China
 Costa Rica
 Côte d’Ivoire
-Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
@@ -1031,6 +1020,8 @@ El Salvador
 Eritrea
 Fidschi
 Finnland
+Gabun
+Gambia
 
 9. September 1981
 9. Januar
@@ -1057,7 +1048,6 @@ Finnland
 1980
 17. Juni
 1985
-18. November 1981
 27. Februar
 1986 B
 3. März
@@ -1083,8 +1073,6 @@ Finnland
 26. Oktober
 1987
 4. November 1981
-27. Mai
-1981
 13. Juli
 1983
 8. Juni
@@ -1102,6 +1090,10 @@ Finnland
 21. Dezember 1981
 5. Juni
 1981
+1. Februar
+1982
+12. Juni
+1986 B
 
 21. Juni
 1985
@@ -1126,8 +1118,6 @@ Finnland
 4. April
 1986
 28. Juni
-1985
-21. Juni
 1985
 21. Juni
 1985
@@ -1163,8 +1153,6 @@ Finnland
 1985
 21. Juni
 1985
-21. Juni
-1985
 27. November 1985
 21. Juni
 1985
@@ -1179,18 +1167,22 @@ Finnland
 30. Dezember 1985
 21. Juni
 1985
+6. August
+1985
+12. Juni
+1986
 
 4
 
-AS 1985 1307, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063,
-2011 1029 und 2013 2729. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1985 1287, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063,
+2011 1029, 2013 2729 und 2016 3011. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA www.eda.admin.ch/vertraege).
 
 21
 
 0.974.11
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 Vertragsstaaten
 
@@ -1199,13 +1191,9 @@ Beitritt (B)
 
 Inkrafttreten
 
-Frankreich
-Gabun
-Gambia
 Georgien
 Ghana
 Grenada
-Griechenland
 Guatemala
 Guinea
 Guinea-Bissau
@@ -1230,6 +1218,7 @@ Kasachstan
 Katar
 Kenia
 Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -1244,21 +1233,16 @@ Lesotho
 Libanon
 Liberia
 Libyen
+Luxemburg
+Madagaskar
+Malawi
 
-30. März
-1982
-1. Februar
-1982
-12. Juni
-1986 B
 30. Oktober
 1992 B
 8. Februar
 1982
 16. Januar
 1986 B
-10. Juni
-1983
 8. Juli
 1983
 23. Juni
@@ -1300,6 +1284,8 @@ Libyen
 13. November 1981
 8. April
 1993 B
+9. Februar
+2016 B
 25. November 1981
 10. Mai
 1985
@@ -1325,21 +1311,18 @@ Libyen
 1990
 29. Januar
 1981
+9. September 1983
+18. Januar
+1980
+30. Mai
+1980
 
-21. Juni
-1985
-6. August
-1985
-12. Juni
-1986
 30. Oktober
 1992
 30. Juli
 1985
 16. Januar
 1986
-21. Juni
-1985
 21. Juni
 1985
 21. Juni
@@ -1386,6 +1369,8 @@ Libyen
 1985
 8. April
 1993
+9. Februar
+2016
 30. Juli
 1985
 9. Januar
@@ -1413,12 +1398,18 @@ Libyen
 1990
 8. August
 1985
+21. Juni
+1985
+21. Juni
+1985
+19. Juli
+1985
 
 22
 
-0.974.11
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
 
-UNIDO
+0.974.11
 
 Vertragsstaaten
 
@@ -1427,14 +1418,12 @@ Beitritt (B)
 
 Inkrafttreten
 
-Luxemburg
-Madagaskar
-Malawi
 Malaysia
 Malediven
 Mali
 Malta
 Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mazedonien
@@ -1466,18 +1455,15 @@ Paraguay
 Peru
 Philippinen
 Polen
-Portugal
 Ruanda
 Rumänien
 Russland
 Sambia
 Samoa
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
 
-9. September 1983
-18. Januar
-1980
-30. Mai
-1980
 28. Juli
 1980
 10. Mai
@@ -1487,6 +1473,8 @@ Samoa
 4. November 1982
 30. Juli
 1985
+16. März
+2015 B
 29. Juni
 1981
 9. Dezember 1981
@@ -1518,12 +1506,6 @@ Samoa
 
 21. Juni
 1985
-21. Juni
-1985
-19. Juli
-1985
-21. Juni
-1985
 10. Mai
 1988
 17. Juli
@@ -1532,6 +1514,8 @@ Samoa
 1985
 30. Juli
 1985
+16. März
+2015
 9. August
 1985
 21. Juni
@@ -1587,8 +1571,6 @@ Samoa
 1980
 5. März
 1985
-21. Mai
-1984
 18. Januar
 1983
 28. November 1980
@@ -1597,6 +1579,12 @@ Samoa
 15. Mai
 1981
 11. Dezember 2008 B
+22. Februar
+1985
+21. Juni
+1985 B
+28. Juli
+1980
 
 21. Juni
 1985
@@ -1633,14 +1621,18 @@ Samoa
 1985
 21. Juni
 1985
+11. Dezember 2008
+14. April
+1986
 21. Juni
 1985
-11. Dezember 2008
+21. Juni
+1985
 23
 
 0.974.11
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit
 
 Vertragsstaaten
 
@@ -1649,9 +1641,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
 Schweiz
 Senegal
 Serbien
@@ -1692,13 +1681,8 @@ Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
+Vietnam
 
-22. Februar
-1985
-21. Juni
-1985 B
-28. Juli
-1980
 10. Februar
 1981
 24. Oktober
@@ -1768,13 +1752,9 @@ Vereinigte Arabische Emirate
 28. Januar
 1983
 4. Dezember 1981
+6. Mai
+1983
 
-14. April
-1986
-21. Juni
-1985
-21. Juni
-1985
 21. Juni
 1985
 21. Juni
@@ -1849,43 +1829,38 @@ Vereinigte Arabische Emirate
 1985
 1. August
 1985
+19. Juli
+1985
 
 24
 
-0.974.11
-
-UNIDO
+Organisation der Vereinten Nationen für industrielle Entwicklung. Satzung
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-Vietnam
 Zentralafrikanische Republik
 Zypern
 
-6. Mai
 8. Januar
 28. April
 
-*
+0.974.11
 
 Inkrafttreten
 
-1983
 1982
 1983
 
-19. Juli
 9. Januar
 21. Juni
 
-1985
 1986
 1985
 
-Vorbehalte und Erklärungen
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
@@ -1896,4 +1871,4 @@ http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sek
 
 26
 
-Wirtschaftliche und technische Zusammenarbeit
+Technische und wissenschaftliche Zusammenarbeit

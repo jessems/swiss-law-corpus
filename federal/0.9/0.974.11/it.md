@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Atto costitutivo dell'Organizzazione delle Nazioni Unite per lo sviluppo industriale, dell'8 aprile 1979 (con All.)"
 lang: "it"
-version: "2013-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20130808/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20130808-it-pdf-a.pdf"
+version: "2016-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20160816/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20160816-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 20 giugno 19802
 Ratificato con strumenti depositati dalla Svizzera il 10 febbraio 1981
 Entrato in vigore per la Svizzera il 21 giugno 1985
 
-(Stato 8 agosto 2013)
+(Stato 16 agosto 2016)
 
 Preambolo
 Gli Stati partecipi del presente Atto costitutivo,
@@ -46,8 +46,7 @@ Paese;
 
 RU 1985 1287; FF 1979 III 1033
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 20 giu. 1980 (RU 1985 1286).
 3
@@ -57,7 +56,7 @@ RS 0.120
 
 0.974.11
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
 la cooperazione internazionale per lo sviluppo rappresenta l’obiettivo ed il dovere
 comune di tutti i Paesi, onde appare imprescindibile promuovere l’industrializzazione tramite il coordinamento di tutte le misure possibili, compresi la messa in
@@ -79,7 +78,7 @@ Unite conferisce al Consiglio economico e sociale, nonché agli accordi applicab
 tema di relazioni,
 Convengono di stabilire il presente Atto costitutivo.
 
-Capitolo I
+Capitolo I:
 Obiettivi e funzioni
 Art. 1
 
@@ -108,7 +107,7 @@ sviluppare, potenziare ed ammodernare le loro fabbriche;
 Gli Stati Uniti avrebbero desiderato sostituire la locuzione: «all’instaurazione di un nuovo
 ordine economico internazionale» mediante quest’altra locuzione: «al nuovo ordine economico internazionale in divenire».
 
-ONUDI
+Organizzazione delle Nazioni Unite per lo sviluppo industriale. Atto costitutivo
 
 0.974.11
 
@@ -165,13 +164,14 @@ j)
 
 Promuove e favorisce l’elaborazione e la selezione, l’adeguamento, il trasferimento e l’impiego delle tecnologie industriali, e vi contribuisce, tenendo
 conto della situazione socio-economica e dei bisogni particolari delle pertinenti industrie e, segnatamente, appuntando l’attenzione sul trasferimento di
-tecnologie dai Paesi industrializzati verso quelli in sviluppo, nonché tra i Paesi in sviluppo stessi;
+tecnologie dai Paesi industrializzati verso quelli in sviluppo, nonché tra i
+Paesi in sviluppo stessi;
 
 3
 
 0.974.11
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
 k)
 
@@ -216,7 +216,7 @@ Contribuisce, su istanza dei governi dei Paesi in sviluppo, a riunire i capitali
 esterni per il finanziamento di precisi progetti industriali, a condizioni giuste,
 eque e reciprocamente accettabili.
 
-Capitolo II
+Capitolo II:
 Partecipazione
 Art. 3
 
@@ -231,13 +231,13 @@ Gli Stati membri dell’Organizzazione delle Nazioni Unite o membri di
 un’istituzione specializzata o dell’Agenzia internazionale dell’energia nucleare possono essere ammessi, come Membri dell’Organizzazione, ove partecipino al presente Atto costitutivo, giusta l’articolo 24 e il paragrafo 2
 dell’articolo 25;
 
-0.974.11
-
-ONUDI
+Organizzazione delle Nazioni Unite per lo sviluppo industriale. Atto costitutivo
 
 b)
 
 Art. 4
+
+0.974.11
 
 Gli Stati diversi da quelli indicati nel capoverso a) possono venire ammessi
 come Membri dell’Organizzazione qualora partecipino al presente Atto
@@ -282,9 +282,9 @@ recesso.
 
 0.974.11
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
-Capitolo III
+Capitolo III:
 Organi
 Art. 7
 
@@ -318,7 +318,8 @@ Conferenza generale
 2. a)
 
 La Conferenza tiene una sessione ordinaria ogni due anni, tranne sua diversa
-decisione. È convocata in sessione straordinaria dal Direttore generale, su istanza del Consiglio o della maggioranza dei Membri.
+decisione. È convocata in sessione straordinaria dal Direttore generale, su
+istanza del Consiglio o della maggioranza dei Membri.
 
 b)
 
@@ -355,11 +356,11 @@ e)
 Formula raccomandazioni ai Membri e alle organizzazioni internazionali su
 questioni che ricadono nella competenza della Organizzazione;
 
-0.974.11
-
-ONUDI
+Organizzazione delle Nazioni Unite per lo sviluppo industriale. Atto costitutivo
 
 f)
+
+0.974.11
 
 Prende ogni altro adeguato provvedimento per consentire all’Organizzazione
 di promuovere le proprie finalità e di adempiere ai propri compiti.
@@ -418,7 +419,7 @@ Fa rapporto alla Conferenza, ad ogni sessione ordinaria, circa le proprie attivi
 
 0.974.11
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
 d)
 
@@ -477,9 +478,9 @@ contraria del Consiglio.
 
 8
 
-0.974.11
+Organizzazione delle Nazioni Unite per lo sviluppo industriale. Atto costitutivo
 
-ONUDI
+0.974.11
 
 4. Il Comitato:
 a)
@@ -535,7 +536,7 @@ un reclutamento effettuato su una base geografica ampia ed equa.
 
 0.974.11
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
 6. Il Direttore generale agisce in tale sua qualità a tutte le riunioni della Conferenza,
 del Consiglio e del Comitato dei programmi e bilanci, nonché nello svolgimento di
@@ -543,7 +544,7 @@ ogni altra funzione attribuitagli da questi organi. Egli redige un rapporto annu
 attività dell’Organizzazione. Inoltre presenta alla Conferenza o al Consiglio,
 secondo i casi, tutti gli altri rapporti che risultassero necessari.
 
-Capitolo IV
+Capitolo IV:
 Programma di lavoro e questioni finanziarie
 Art. 12
 
@@ -589,9 +590,9 @@ membri presenti e votanti.
 
 10
 
-0.974.11
+Organizzazione delle Nazioni Unite per lo sviluppo industriale. Atto costitutivo
 
-ONUDI
+0.974.11
 
 3. Il Consiglio esamina le proposte del Direttore generale contemporaneamente alle
 raccomandazioni del Comitato dei programmi e bilanci, ed adotta il programma di
@@ -642,7 +643,7 @@ governative, con riserva che le condizioni connesse a tali contributi risultino 
 0.974.11
 Art. 17
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
 Fondo di sviluppo industriale
 
@@ -652,7 +653,7 @@ di sviluppo industriale, finanziato mediante i contributi spontanei, di cui nell
 direttive generali di funzionamento, stabilite, dalla Conferenza o dal Consiglio in
 nome della Conferenza, nel quadro del regolamento finanziario dell’Organizzazione.
 
-Capitolo V
+Capitolo V:
 Cooperazione e coordinamento
 Art. 18
 
@@ -679,7 +680,7 @@ svolgenti un’attività affine a quella dell’Organizzazione. Il Direttore gen
 2. Fatti salvi questi accordi e queste relazioni, il Direttore generale può stabilire
 delle intese di lavoro con dette organizzazioni.
 
-Capitolo VI
+Capitolo VI:
 Questioni giuridiche
 Art. 20
 
@@ -691,11 +692,11 @@ sede con la maggioranza dei due terzi di tutti i Membri.
 
 12
 
-0.974.11
-
-ONUDI
+Organizzazione delle Nazioni Unite per lo sviluppo industriale. Atto costitutivo
 
 Art. 21
+
+0.974.11
 
 Capacità giuridica, privilegi e immunità
 
@@ -757,7 +758,7 @@ dell’Assemblea generale delle Nazioni Unite, a chiedere alla Corte internazion
 
 0.974.11
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
 giustizia di dare un parere consultivo su qualunque questione giuridica insorgente
 nel corso delle attività dell’Organizzazione.
@@ -819,11 +820,11 @@ capoverso b) del detto articolo, potranno aderirvi depositando un strumento d’
 
 14
 
-0.974.11
-
-ONUDI
+Organizzazione delle Nazioni Unite per lo sviluppo industriale. Atto costitutivo
 
 Art. 25
+
+0.974.11
 
 Entrata in vigore
 
@@ -879,7 +880,7 @@ fanno parimente fede.
 
 0.974.11
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
 Allegato I
 
@@ -900,10 +901,9 @@ vigore del presente Atto costitutivo).
 
 16
 
+Organizzazione delle Nazioni Unite per lo sviluppo industriale. Atto costitutivo
+
 0.974.11
-
-ONUDI
-
 Allegato II
 
 Bilancio ordinario
@@ -941,12 +941,12 @@ consenso del Paese interessato – in quanto quadro di riferimento per dette att
 
 0.974.11
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
 Allegato III
 
-Normativa concernente i tribunali arbitrali e le commissioni
-di conciliazione
+Normativa concernente i tribunali arbitrali e le commissioni di
+conciliazione
 Tranne contraria decisione di tutti i Membri parti d’una controversia non composta
 giusta i disposti del paragrafo 1 a) dell’articolo 22 e deferita a un tribunale arbitrale
 giusta il paragrafo 1 b) i) B) dell’articolo 22 o a una commissione di conciliazione
@@ -985,11 +985,12 @@ b) I membri del tribunale o della commissione sono rimunerati giusta il
 regolamento finanziario dell’Organizzazione. Il Direttore generale presta i servizi di segreteria necessari consultandosi col Presidente del tribunale o della commissione. Tutte le spese del tribunale o della commissione e dei loro membri, ma non delle parti in lite vanno a carico
 dell’Organizzazione.
 
-ONUDI
+Organizzazione delle Nazioni Unite per lo sviluppo industriale. Atto costitutivo
 
 4.
 
 0.974.11
+
 Sentenze e rapporti
 a) Il tribunale arbitrale chiude la propria procedura con un lodo che vincola tutte le parti.
 b) La commissione di conciliazione chiude la propria procedura con un
@@ -999,9 +1000,9 @@ rapporto che comunica a tutte le parti in lite e che contiene delle raccomandazi
 
 0.974.11
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
-Campo d’applicazione l’8 agosto 20135
+Campo d’applicazione il 16 agosto 20165
 Stati partecipanti
 
 Ratifica
@@ -1021,7 +1022,6 @@ Bahrein
 Bangladesh
 Barbados
 Belarus*
-Belgio
 Belize
 Benin
 Bhutan
@@ -1045,7 +1045,6 @@ Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
-Corea (Sud)
 
 9 settembre
 19 aprile
@@ -1061,7 +1060,6 @@ Corea (Sud)
 5 novembre
 30 maggio
 17 giugno
-18 novembre
 27 febbraio
 3 marzo
 25 ottobre
@@ -1085,7 +1083,6 @@ Corea (Sud)
 16 maggio
 9 luglio
 14 settembre
-30 dicembre
 
 5
 
@@ -1107,7 +1104,6 @@ Entrata in vigore
 1980
 1980
 1985
-1981
 1986 A
 1983
 1983
@@ -1131,7 +1127,6 @@ Entrata in vigore
 1983
 1982
 1981
-1980
 
 21 giugno
 19 aprile
@@ -1145,7 +1140,6 @@ Entrata in vigore
 13 novembre
 4 aprile
 28 giugno
-21 giugno
 21 giugno
 21 giugno
 27 febbraio
@@ -1171,7 +1165,6 @@ Entrata in vigore
 12 luglio
 8 luglio
 24 giugno
-21 giugno
 
 1985
 1988
@@ -1184,7 +1177,6 @@ Entrata in vigore
 1993
 1986
 1986
-1985
 1985
 1985
 1985
@@ -1211,27 +1203,24 @@ Entrata in vigore
 1985
 1985
 1985
-1985
 
 RU 1985 1287, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063, 2011
-1029 e 2013 2729.
+1029, 2013 2729 e 2016 3011.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
-0.974.11
-
-ONUDI
+Organizzazione delle Nazioni Unite per lo sviluppo industriale. Atto costitutivo
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Corea (Sud)
 Costa Rica
 Côte d’Ivoire
 Croazia
 Cuba
-Danimarca
 Dominica
 Dominicana, Repubblica
 Ecuador
@@ -1243,7 +1232,6 @@ Etiopia
 Figi
 Filippine
 Finlandia
-Francia
 Gabon
 Gambia
 Georgia
@@ -1253,7 +1241,6 @@ Giamaica
 Giappone
 Gibuti
 Giordania
-Grecia
 Grenada
 Guatemala
 Guinea
@@ -1270,12 +1257,14 @@ Irlanda
 Israele*
 Italia*
 Kazakstan
+Kenya
+Kirghizistan
 
+30 dicembre
 26 ottobre
 4 novembre
 2 giugno
 16 marzo
-27 maggio
 8 giugno
 29 marzo
 15 aprile
@@ -1287,7 +1276,6 @@ Kazakstan
 21 dicembre
 7 gennaio
 5 giugno
-30 marzo
 1° febbraio
 12 giugno
 30 ottobre
@@ -1297,7 +1285,6 @@ Kazakstan
 3 giugno
 20 agosto
 30 agosto
-10 giugno
 16 gennaio
 8 luglio
 23 giugno
@@ -1314,13 +1301,17 @@ Kazakstan
 25 novembre
 25 marzo
 3 giugno
+13 novembre
+8 aprile
+
+0.974.11
 
 Entrata in vigore
 
+1980
 1987
 1981
 1992 A
-1981
 1981
 1982
 1983
@@ -1334,7 +1325,6 @@ Entrata in vigore
 1980
 1981
 1982
-1982
 1986 A
 1992 A
 1983
@@ -1343,7 +1333,6 @@ Entrata in vigore
 1980
 1991
 1982
-1983
 1986 A
 1983
 1980
@@ -1360,11 +1349,13 @@ Entrata in vigore
 1983
 1985
 1997 A
+1981
+1993 A
 
+21 giugno
 26 ottobre
 21 giugno
 2 giugno
-21 giugno
 21 giugno
 27 novembre
 21 giugno
@@ -1377,7 +1368,6 @@ Entrata in vigore
 30 dicembre
 21 giugno
 21 giugno
-21 giugno
 6 agosto
 12 giugno
 30 ottobre
@@ -1387,7 +1377,6 @@ Entrata in vigore
 21 giugno
 20 agosto
 29 ottobre
-21 giugno
 16 gennaio
 21 giugno
 21 giugno
@@ -1404,11 +1393,13 @@ Entrata in vigore
 21 giugno
 21 giugno
 3 giugno
+21 giugno
+8 aprile
 
+1985
 1987
 1985
 1992
-1985
 1985
 1985
 1985
@@ -1422,7 +1413,6 @@ Entrata in vigore
 1985
 1985
 1985
-1985
 1986
 1992
 1985
@@ -1430,7 +1420,6 @@ Entrata in vigore
 1985
 1985
 1991
-1985
 1985
 1986
 1985
@@ -1448,20 +1437,21 @@ Entrata in vigore
 1985
 1985
 1997
+1985
+1993
 
 21
 
 0.974.11
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Kenya
-Kirghizistan
+Kiribati
 Kuwait
 Laos*
 Lesotho
@@ -1477,6 +1467,7 @@ Maldive
 Mali
 Malta
 Marocco
+Marshall, Isole
 Mauritania
 Maurizio
 Messico
@@ -1504,8 +1495,7 @@ Panama
 Papua Nuova Guinea
 Paraguay
 
-13 novembre
-8 aprile
+9 febbraio
 7 aprile
 3 giugno
 18 giugno
@@ -1521,6 +1511,7 @@ Paraguay
 24 luglio
 4 novembre
 30 luglio
+16 marzo
 29 giugno
 9 dicembre
 21 gennaio
@@ -1541,8 +1532,7 @@ Paraguay
 10 ottobre
 10 ottobre
 
-1981
-1993 A
+2016 A
 1982
 1980
 1981
@@ -1558,6 +1548,7 @@ Paraguay
 1981
 1982
 1985
+2015 A
 1981
 1981
 1980
@@ -1578,8 +1569,7 @@ Paraguay
 1980
 1980
 
-21 giugno
-8 aprile
+9 febbraio
 30 luglio
 3 settembre
 21 giugno
@@ -1595,6 +1585,7 @@ Paraguay
 17 luglio
 21 giugno
 30 luglio
+16 marzo
 9 agosto
 21 giugno
 21 giugno
@@ -1615,8 +1606,7 @@ Paraguay
 21 giugno
 21 giugno
 
-1985
-1993
+2016
 1985
 1985
 1985
@@ -1632,6 +1622,7 @@ Paraguay
 1985
 1985
 1985
+2015
 1985
 1985
 1985
@@ -1684,9 +1675,7 @@ Paraguay
 
 Entrata in vigore
 
-0.974.11
-
-ONUDI
+Organizzazione delle Nazioni Unite per lo sviluppo industriale. Atto costitutivo
 
 Stati partecipanti
 
@@ -1695,7 +1684,6 @@ Adesione (A)
 
 Perù
 Polonia
-Portogallo
 Qatar
 Rep. Centrafricana
 Romania
@@ -1736,10 +1724,10 @@ Tuvalu
 Ucraina*
 Uganda
 Ungheria
+Uruguay
 
 13 settembre
 5 marzo
-21 maggio
 9 dicembre
 8 gennaio
 28 novembre
@@ -1780,12 +1768,14 @@ Ungheria
 10 giugno
 23 marzo
 15 agosto
+24 dicembre
+
+0.974.11
 
 Entrata in vigore
 
 1982
 1985
-1984
 1985 A
 1982
 1980
@@ -1826,8 +1816,8 @@ Entrata in vigore
 1985
 1983
 1983
+1980
 
-21 giugno
 21 giugno
 21 giugno
 9 dicembre
@@ -1870,8 +1860,8 @@ Entrata in vigore
 21 giugno
 21 giugno
 2 luglio
+21 giugno
 
-1985
 1985
 1985
 1985
@@ -1914,19 +1904,19 @@ Entrata in vigore
 1985
 1985
 1985
+1985
 
 23
 
 0.974.11
 
-Cooperazione economica e tecnica
+Cooperazione tecnica e scientifica
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
@@ -1935,7 +1925,6 @@ Yemen
 Zambia
 Zimbabwe
 
-24 dicembre
 26 aprile
 17 agosto
 28 gennaio
@@ -1944,9 +1933,12 @@ Zimbabwe
 15 maggio
 21 giugno
 
+*
+
+24
+
 Entrata in vigore
 
-1980
 1994 A
 1987 A
 1983
@@ -1955,7 +1947,6 @@ Entrata in vigore
 1981
 1985 A
 
-21 giugno
 26 aprile
 17 agosto
 21 giugno
@@ -1964,7 +1955,6 @@ Entrata in vigore
 21 giugno
 21 giugno
 
-1985
 1994
 1987
 1985
@@ -1973,10 +1963,8 @@ Entrata in vigore
 1985
 1985
 
-* Riserve e dichiarazioni.
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
 consultare sul sito Internet dell’Organizzazione della Nazioni Unite:
 http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.
-
-24
