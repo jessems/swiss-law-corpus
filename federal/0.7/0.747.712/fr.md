@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocole de 2005 du 14 octobre 2005 relatif à la Convention pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2015-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20150813/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20150813-fr-pdf-a.pdf"
+version: "2016-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20160816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20160816-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entré en vigueur pour la Suisse le 28 juillet 2010
 
-(Etat le 13 août 2015)
+(Etat le 16 août 2016)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -191,8 +191,8 @@ décisionnel, sur ce mouvement.
 c)
 
 «Dommages corporels ou matériels graves» s’entend des:
-i) dommages corporels graves; ou
-ii) destructions massives d’un lieu public, d’une installation gouvernementale ou publique, d’une infrastructure ou d’un système de transport public entraînant des pertes économiques considérables; ou
+i) dommages corporels graves, ou
+ii) destructions massives d’un lieu public, d’une installation gouvernementale ou publique, d’une infrastructure ou d’un système de transport public entraînant des pertes économiques considérables, ou
 iii) dommages substantiels à l’environnement, notamment l’air, le sol, les
 eaux, la faune ou la flore.
 
@@ -341,7 +341,7 @@ ou
 iii) utilise un navire d’une manière qui provoque la mort ou des dommages
 corporels ou matériels graves, ou
 iv) menace de commettre l’une quelconque des infractions visées à l’al. a)
-i), ii) ou iii), ladite menace étant assortie ou non, en vertu du droit interne, d’une condition; ou
+i), ii) ou iii), ladite menace étant assortie ou non, en vertu du droit interne, d’une condition, ou
 
 b)
 
@@ -402,23 +402,23 @@ a)
 
 illicitement et délibérément blesse ou tue toute personne, lorsque ces faits
 présentent un lien de connexité avec la commission de l’une des infractions
-visées au par. 1 de l’art. 3 ou à l’art. 3bis ou 3ter; ou
+visées au par. 1 de l’art. 3 ou à l’art. 3bis ou 3ter, ou
 
 b)
 
 tente de commettre une infraction visée au par. 1 de l’art. 3, au par. 1 a) i),
-ii) ou iii) de l’art. 3bis ou à l’al. a) du présent article; ou
+ii) ou iii) de l’art. 3bis ou à l’al. a) du présent article, ou
 
 c)
 
 se rend complice d’une infraction visée à l’art. 3, 3bis ou 3ter ou à l’al. a) ou
-b) du présent article; ou
+b) du présent article, ou
 
 d)
 
 organise la commission d’une infraction visée à l’art. 3, 3bis ou 3ter ou à
 l’al. a) ou b) du présent article ou donne l’ordre à d’autres personnes de la
-commettre; ou
+commettre, ou
 
 e)
 
@@ -543,14 +543,14 @@ arraisonner le navire:
 a)
 
 elle demande, conformément aux par. 1 et 2, que la première Partie confirme
-la déclaration de nationalité; et
+la déclaration de nationalité, et
 
 b)
 
 si la nationalité est confirmée, la Partie requérante demande à la première
 Partie (ci-après dénommée «l’Etat du pavillon») l’autorisation d’arraisonner
 le navire et de prendre les mesures appropriées, lesquelles peuvent notamment consister à stopper le navire, monter à bord et fouiller le navire, sa cargaison et les personnes à bord et à interroger les personnes à bord afin de déterminer si une infraction visée à l’art. 3, 3bis, 3ter ou 3quater a été, est en train
-ou est sur le point d’être commise; et
+ou est sur le point d’être commise, et
 
 c)
 
@@ -649,7 +649,7 @@ pourraient être entamées au titre de l’une quelconque des infractions
 visées à l’art. 3, 3bis, 3ter ou 3quater, bénéficient des mesures de protection prévues au par. 2 de l’art. 10, quel que soit le lieu où elles se trouvent;
 viii) veille à ce que le capitaine d’un navire soit informé de son intention de
 procéder à l’arraisonnement et ait, ou ait eu, la possibilité de contacter
-dans les plus brefs délais le propriétaire du navire et l’Etat du pavillon;
+dans les plus brefs délais le propriétaire du navire et l’Etat du pavillon,
 et
 ix) s’efforce par tous les moyens raisonnables d’éviter qu’un navire soit
 indûment retenu ou retardé.
@@ -661,7 +661,7 @@ responsabilité de l’Etat du pavillon, les Etats Parties sont responsables des
 dommages ou pertes qui leur sont imputables à la suite des mesures prises en
 vertu du présent article, lorsque:
 i) les motifs de ces mesures se révèlent dénués de fondement, à condition
-que le navire n’ait commis aucun acte justifiant les mesures prises; ou
+que le navire n’ait commis aucun acte justifiant les mesures prises;,ou
 
 13
 
@@ -680,7 +680,7 @@ c)
 
 Lorsque un Etat Partie prend des mesures à l’encontre d’un navire, conformément à la présente Convention, il tient dûment compte de la nécessité de
 ne pas porter atteinte:
-i) aux droits et obligations des Etats côtiers et à l’exercice de leur juridiction conformément au droit international de la mer; ou
+i) aux droits et obligations des Etats côtiers et à l’exercice de leur juridiction conformément au droit international de la mer, ou
 ii) au pouvoir de l’Etat du pavillon d’exercer sa juridiction et son contrôle
 pour les questions d’ordre administratif, technique et social concernant
 le navire.
@@ -918,13 +918,13 @@ par:
 
 a)
 
-signature sans réserve quant à la ratification, l’acceptation ou l’approbation;
+signature sans réserve quant à la ratification, l’acceptation ou l’approbation,
 ou
 
 b)
 
 signature sous réserve de ratification, d’acceptation ou d’approbation, suivie
-de ratification, d’acceptation ou d’approbation; ou
+de ratification, d’acceptation ou d’approbation, ou
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
 Prot. de 2005
@@ -1005,7 +1005,7 @@ sont ouverts à la participation de tous les Etats;
 
 b)
 
-sont entrés en vigueur; et
+sont entrés en vigueur, et
 
 c)
 
@@ -1083,13 +1083,15 @@ Fait à Londres, ce quatorze octobre deux mille cinq.
 
 Navigation
 
-Champ d’application le 13 août 201522
+Champ d’application le 16 août 201622
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Algérie
+Allemagne
+Antigua-et-Barbuda
 Arabie Saoudite
 Autriche
 Bulgarie
@@ -1099,6 +1101,7 @@ Cuba
 Djibouti
 Espagne
 Estonie
+Etats-Unis
 Fidji
 Grèce
 Iles Cook
@@ -1113,6 +1116,7 @@ Norvège
 Palaos
 Panama
 Pays-Bas a
+Portugal
 Qatar*
 République dominicaine
 Saint-Kitts-et-Nevis
@@ -1124,9 +1128,10 @@ Suède
 Suisse*
 Turquie
 Uruguay
-Vanuatu
 
 25 janvier
+29 janvier
+24 novembre
 31 juillet
 18 juin
 7 octobre
@@ -1136,6 +1141,7 @@ Vanuatu
 23 avril
 16 avril
 16 mai
+28 août
 21 mai
 11 septembre
 12 mars
@@ -1150,6 +1156,7 @@ Vanuatu
 29 septembre
 24 février
 1er mars
+1er septembre
 10 janvier
 9 mars
 29 mars
@@ -1161,7 +1168,6 @@ Vanuatu
 15 octobre
 19 juillet
 29 avril
-20 août
 
 22
 
@@ -1170,6 +1176,8 @@ Vanuatu
 Entrée en vigueur
 
 2011 A
+2016 A
+2015 A
 2013 A
 2010
 2010
@@ -1179,6 +1187,7 @@ Entrée en vigueur
 2014 A
 2008
 2008
+2015
 2008 A
 2013
 2007 A
@@ -1193,6 +1202,7 @@ Entrée en vigueur
 2011 A
 2011 A
 2011
+2015
 2014 A
 2010 A
 2007 A
@@ -1204,9 +1214,10 @@ Entrée en vigueur
 2008 A
 2010
 2015 A
-2008 A
 
 25 avril
+28 avril
+22 février
 29 octobre
 16 septembre
 5 janvier
@@ -1216,6 +1227,7 @@ Entrée en vigueur
 22 juillet
 28 juillet
 28 juillet
+26 novembre
 28 juillet
 10 décembre
 28 juillet
@@ -1230,6 +1242,7 @@ Entrée en vigueur
 28 décembre
 25 mai
 30 mai
+30 novembre
 10 avril
 28 juillet
 28 juillet
@@ -1241,9 +1254,10 @@ Entrée en vigueur
 28 juillet
 17 octobre
 28 juillet
-28 juillet
 
 2011
+2016
+2016
 2013
 2010
 2011
@@ -1253,6 +1267,7 @@ Entrée en vigueur
 2014
 2010
 2010
+2015
 2010
 2013
 2010
@@ -1267,6 +1282,7 @@ Entrée en vigueur
 2011
 2011
 2011
+2015
 2014
 2010
 2010
@@ -1278,11 +1294,12 @@ Entrée en vigueur
 2010
 2010
 2015
-2010
 
-RO 2010 3376, 2011 3823, 2014 769, 2015 2933.
+RO 2010 3376, 2011 3823, 2014 769, 2015 2933, 2016 3009.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
+
+0.747.712
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
 Prot. de 2005
@@ -1292,9 +1309,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
-0.747.712
+Vanuatu
+
+20 août
 
 Entrée en vigueur
+
+2008 A
+
+28 juillet
+
+2010
 
 * Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
@@ -1314,7 +1339,7 @@ d’autres lois.
 
 23
 
-Art. 1 al. 3 de l'AF du 13 juin 2008 (RO 2010 3353)
+Art. 1 al. 3 de l’AF du 13 juin 2008 (RO 2010 3353)
 
 23
 

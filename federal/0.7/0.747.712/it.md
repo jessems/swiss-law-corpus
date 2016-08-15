@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo alla Convenzione per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2015-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20150813/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20150813-it-pdf-a.pdf"
+version: "2016-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20160816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20160816-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,32 +21,31 @@ Approvato dall’Assemblea federale il 13 giugno 20082
 Strumento di ratifica depositato il 15 ottobre 2008
 Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 13 agosto 2015)
+(Stato 16 agosto 2016)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
 essendo parti della Convenzione per la repressione di atti illeciti contro la sicurezza
-della navigazione marittima, conclusa a Roma il 10 marzo 19883,
+della navigazione marittima, conclusa a Roma il 10 marzo 19883;
 riconoscendo che gli atti terroristici costituiscono una minaccia per la pace e la
-sicurezza internazionali,
+sicurezza internazionali;
 tenendo presente la risoluzione A.924(22) dell’Assemblea dell’Organizzazione
 marittima internazionale che chiede di rivedere le misure tecniche e giuridiche
 internazionali esistenti e di prevedere nuove misure che consentano di prevenire e
 reprimere il terrorismo contro le navi e di migliorare la sicurezza a bordo e a terra, in
 modo da ridurre i rischi per i passeggeri, gli equipaggi e il personale portuale, a
-bordo di navi e nelle zone portuali, come pure per le navi e i loro carichi,
+bordo di navi e nelle zone portuali, come pure per le navi e i loro carichi;
 coscienti della Dichiarazione sulle misure intese a eliminare il terrorismo internazionale, allegata alla risoluzione 49/60 dell’Assemblea generale delle Nazioni Unite del
 9 dicembre 1994, nella quale, fra le altre disposizioni, gli Stati membri dell’Organizzazione delle Nazioni Unite ribadiscono solennemente la loro condanna categorica, in quanto criminali e ingiustificabili, di tutti gli atti, i metodi e le pratiche di
 terrorismo, ovunque essi siano compiuti e chiunque ne siano gli autori, segnatamente
-di quelli che compromettono le relazioni amichevoli fra gli Stati e i popoli e minacciano l’integrità territoriale e la sicurezza degli Stati,
+di quelli che compromettono le relazioni amichevoli fra gli Stati e i popoli e minacciano l’integrità territoriale e la sicurezza degli Stati;
 considerate la risoluzione 51/210 dell’Assemblea generale delle Nazioni Unite del
 17 dicembre 1996 e la Dichiarazione complementare alla Dichiarazione del 1994
-sulle misure intese a eliminare il terrorismo internazionale annessa a quest’ultima,
+sulle misure intese a eliminare il terrorismo internazionale annessa a quest’ultima;
 richiamate le risoluzioni 1368 (2001) e 1373 (2001) del Consiglio di sicurezza delle
 Nazioni Unite, che esprimono la volontà della comunità internazionale di combattere
 il terrorismo in tutte le sue forme e in tutte le sue manifestazioni e che, a questo
-scopo, affidano mansioni e responsabilità agli Stati, tenuto conto delle minacce che
-gli attentati terroristici continuano a far pesare,
+
 RU 2010 3355; FF 2008 985
 1
 Dal testo originale francese.
@@ -61,10 +60,12 @@ RS 0.747.71
 
 Navigazione
 
+scopo, affidano mansioni e responsabilità agli Stati, tenuto conto delle minacce che
+gli attentati terroristici continuano a far pesare;
 richiamata pure la risoluzione 1540 (2004) del Consiglio di sicurezza delle Nazioni
 Unite che considera necessario che tutti gli Stati adottino urgentemente misure
 effettive supplementari per impedire la proliferazione di armi nucleari, chimiche e
-biologiche e di loro vettori,
+biologiche e di loro vettori;
 richiamati inoltre la Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili, conclusa a Tokio il 14 settembre 19634; la Convenzione per la repressione della cattura illecita di aeromobili, conclusa all’Aia il
 16 dicembre 19705; la Convenzione per la repressione d’atti illeciti contro la sicurezza dell’aviazione civile, conclusa a Montreal il 23 settembre 19716; la Convenzione sulla prevenzione e la repressione dei reati contro le persone che godono di
 una protezione internazionale, ivi compresi gli agenti diplomatici, adottata
@@ -82,12 +83,10 @@ esplosivo, adottata dall’Assemblea generale delle Nazioni Unite il 15 dicembre
 199713; la Convenzione internazionale per la repressione del finanziamento del
 terrorismo, adottata dall’Assemblea generale delle Nazioni Unite il 9 dicembre
 199914 e la Convenzione internazionale sulla lotta contro il terrorismo nucleare,
-adottata dall’Assemblea generale delle Nazioni Unite il 13 aprile 200515,
+adottata dall’Assemblea generale delle Nazioni Unite il 13 aprile 200515;
 tenuto conto dell’importanza della Convenzione delle Nazioni Unite sul diritto
-marittimo, conclusa a Montego Bay il 10 dicembre 198216, e del diritto internazionale consuetudinario marittimo,
-richiamate la risoluzione 59/46 dell’Assemblea generale delle Nazioni Unite in cui si
-ribadisce che la cooperazione internazionale e le misure adottate dagli Stati per
-lottare contro il terrorismo dovrebbero essere applicate nel rispetto dei principi
+marittimo, conclusa a Montego Bay il 10 dicembre 198216, e del diritto internazionale consuetudinario marittimo;
+
 4
 5
 6
@@ -123,6 +122,9 @@ Prot. del 2005
 
 0.747.712
 
+richiamate la risoluzione 59/46 dell’Assemblea generale delle Nazioni Unite in cui si
+ribadisce che la cooperazione internazionale e le misure adottate dagli Stati per
+lottare contro il terrorismo dovrebbero essere applicate nel rispetto dei principi
 sanciti nello Statuto delle Nazioni Unite17, dei principi del diritto internazionale e
 delle pertinenti convenzioni internazionali, come pure la risoluzione 59/24 dell’Assemblea generale delle Nazioni Unite che impegna vivamente gli Stati a divenire parti della Convenzione per la repressione di atti illeciti contro la sicurezza della
 navigazione marittima e del relativo Protocollo, li invita a partecipare all’esame di
@@ -132,7 +134,7 @@ compresi gli atti terroristici, e li impegna pure vivamente a prendere le misure
 per assicurare l’applicazione effettiva di tali strumenti, in particolare adottando,
 all’occorrenza, disposizioni legislative che consentano di disporre di un quadro
 d’intervento appropriato di fronte ai furti a mano armata e agli atti di terrorismo
-commessi in mare,
+commessi in mare;
 notando pure l’importanza degli emendamenti alla Convenzione internazionale del
 1974 per la salvaguardia della vita umana in mare18 e del Codice internazionale per
 la sicurezza delle navi e delle installazioni portuali (Codice ISPS), adottati nel 2002
@@ -140,11 +142,11 @@ dalla Conferenza dei Governi contraenti della predetta convenzione al fine di is
 fra i governi, gli organismi pubblici, le amministrazioni nazionali e locali e i settori
 marittimo e portuale per individuare le minacce contro la sicurezza e prendere
 provvedimenti di salvaguardia contro gli incidenti di sicurezza che minacciano le
-navi o le installazioni portuali utilizzate nel commercio internazionale,
+navi o le installazioni portuali utilizzate nel commercio internazionale;
 richiamata inoltre la risoluzione 58/187 dell’Assemblea generale delle Nazioni
 Unite, in cui si ribadisce che gli Stati devono adoperarsi affinché ogni provvedimento preso per combattere il terrorismo rispetti gli obblighi che incombono loro in virtù
 del diritto internazionale, in particolare degli strumenti internazionali relativi ai
-diritti dell’uomo e ai rifugiati, come pure al diritto umanitario,
+diritti dell’uomo e ai rifugiati, come pure al diritto umanitario;
 ritenendo necessario adottare disposizioni a complemento di quelle della Convenzione, al fine di reprimere gli atti terroristici violenti supplementari contro la
 sicurezza della navigazione marittima internazionale e di rafforzare l’effetto utile
 della Convenzione,
@@ -154,7 +156,6 @@ Art. 1
 Ai fini del presente Protocollo:
 1. per «Convenzione» s’intende la Convenzione per la repressione di atti illeciti
 contro la sicurezza della navigazione marittima, conclusa a Roma il 10 marzo 1988.
-
 17
 18
 
@@ -505,7 +506,8 @@ Art. 8bis
 1. Gli Stati Parte cooperano per quanto possibile allo scopo di prevenire e reprimere
 gli atti illeciti menzionati nella Convenzione, conformemente al diritto internazionale, e rispondono alle richieste inoltrate in virtù del presente articolo entro termini
 ragionevoli.
-
+2. Ogni richiesta inoltrata in virtù del presente articolo dovrebbe, se possibile,
+indicare il nome della nave sospetta, il numero OMI d’identificazione della nave, il
 10
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
@@ -513,8 +515,6 @@ Prot. del 2005
 
 0.747.712
 
-2. Ogni richiesta inoltrata in virtù del presente articolo dovrebbe, se possibile,
-indicare il nome della nave sospetta, il numero OMI d’identificazione della nave, il
 porto d’immatricolazione, i porti d’origine e di destinazione e ogni altra informazione pertinente. Se una richiesta è fatta oralmente, la Parte richiedente conferma la
 richiesta per scritto non appena possibile. La Parte interpellata conferma immediatamente la ricezione di ogni richiesta inoltrata per scritto o oralmente.
 3. Gli Stati Parte tengono conto dei rischi e delle difficoltà presentate dall’ispezione
@@ -556,6 +556,7 @@ pubbliche o con altri agenti, o
 iii) procede all’ispezione e alla perquisizione in relazione con la Parte
 richiedente, fatta salva qualsiasi condizione che esso potrebbe imporre
 conformemente al paragrafo 7, o
+iv) rifiuta di autorizzare un’ispezione e una perquisizione.
 
 11
 
@@ -563,7 +564,6 @@ conformemente al paragrafo 7, o
 
 Navigazione
 
-iv) rifiuta di autorizzare un’ispezione e una perquisizione.
 La Parte richiedente non deve ispezionare la nave, né prendere le misure
 descritte nel paragrafo 5 b) senza l’autorizzazione esplicita dello Stato della
 bandiera.
@@ -607,6 +607,7 @@ delle persone o di quelle che risultano da pertinenti accordi bilaterali o multi
 ha il diritto di esercitare la sua giurisdizione su una nave, un carico o altri beni o su
 persone trattenuti a bordo, come pure di ordinare la revoca del sequestro, la confisca,
 il sequestro e l’avvio di perseguimenti. Tuttavia, lo Stato della bandiera può, fatte
+
 12
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
@@ -750,14 +751,15 @@ previste dalla legislazione dello Stato Parte richiesto.
 riconoscono i reati menzionati negli articoli 3, 3bis, 3ter e 3quater come casi di estradizione fra di loro, senza pregiudizio per le condizioni previste dalla legislazione dello
 Stato Parte richiesto.
 4. Se necessario, i reati menzionati negli articoli 3, 3bis, 3ter e 3quater sono considerati, ai fini dell’estradizione fra Stati Parte, essere stati commessi sia nel luogo in cui
-sono stati perpetrati sia in un luogo della giurisdizione dello Stato Parte che chiede
-l’estradizione.
+
 15
 
 0.747.712
 
 Navigazione
 
+sono stati perpetrati sia in un luogo della giurisdizione dello Stato Parte che chiede
+l’estradizione.
 2. Aggiungere il testo seguente quale articolo 11bis della Convenzione:
 Art. 11bis
 Ai fini dell’estradizione o dell’assistenza giudiziaria fra Stati Parte, nessuno dei reati
@@ -1069,13 +1071,14 @@ Prot. del 2005
 
 0.747.712
 
-Campo d’applicazione il 13 agosto 201523
+Campo d’applicazione il 16 agosto 201623
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Algeria
+Antigua e Barbuda
 Arabia Saudita
 Austria
 Bulgaria
@@ -1086,6 +1089,7 @@ Cuba
 Dominicana, Repubblica
 Estonia
 Figi
+Germania
 Giamaica
 Gibuti
 Grecia
@@ -1096,9 +1100,10 @@ Mauritania
 Nauru
 Nigeria
 Norvegia
-Paesi Bassia
+Paesi Bassi a
 Palau
 Panama
+Portogallo
 Qatar*
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
@@ -1106,11 +1111,13 @@ San Marino
 Santa Lucia
 Serbia
 Spagna
+Stati Uniti d’America
 Svezia
 Svizzera*
 Turchia
 
 25 gennaio
+24 novembre
 31 luglio
 18 giugno
 7 ottobre
@@ -1121,6 +1128,7 @@ Turchia
 9 marzo
 16 maggio
 21 maggio
+29 gennaio
 28 novembre
 23 aprile
 11 settembre
@@ -1134,6 +1142,7 @@ Turchia
 1° marzo
 29 settembre
 24 febbraio
+1° settembre
 10 gennaio
 29 marzo
 5 luglio
@@ -1141,6 +1150,7 @@ Turchia
 8 novembre
 8 luglio
 16 aprile
+28 agosto
 22 settembre
 15 ottobre
 19 luglio
@@ -1150,6 +1160,7 @@ Turchia
 Entrata in vigore
 
 2011 A
+2015 A
 2013 A
 2010
 2010
@@ -1160,6 +1171,7 @@ Entrata in vigore
 2010 A
 2008
 2008 A
+2016 A
 2013 A
 2014 A
 2013
@@ -1173,6 +1185,7 @@ Entrata in vigore
 2011
 2011 A
 2011 A
+2015
 2014 A
 2007 A
 2010 A
@@ -1180,11 +1193,13 @@ Entrata in vigore
 2012 A
 2010
 2008
+2015
 2014
 2008 A
 2010
 
 25 aprile
+22 febbraio
 29 ottobre
 16 settembre
 5 gennaio
@@ -1195,6 +1210,7 @@ Entrata in vigore
 28 luglio
 28 luglio
 28 luglio
+28 aprile
 26 febbraio
 22 luglio
 10 dicembre
@@ -1208,6 +1224,7 @@ Entrata in vigore
 30 maggio
 28 dicembre
 25 maggio
+30 novembre
 10 aprile
 28 luglio
 3 ottobre
@@ -1215,11 +1232,13 @@ Entrata in vigore
 6 febbraio
 6 ottobre
 28 luglio
+26 novembre
 21 dicembre
 28 luglio
 17 ottobre
 
 2011
+2016
 2013
 2010
 2011
@@ -1230,6 +1249,7 @@ Entrata in vigore
 2010
 2010
 2010
+2016
 2014
 2014
 2013
@@ -1243,6 +1263,7 @@ Entrata in vigore
 2011
 2011
 2011
+2015
 2014
 2010
 2010
@@ -1250,13 +1271,14 @@ Entrata in vigore
 2013
 2010
 2010
+2015
 2014
 2010
 2010
 
-RU 2010 3355, 2011 3823, 2014 769 e 2015 2933.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+RU 2010 3355, 2011 3823, 2014 769, 2015 2933 e 2016 3009.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 23
 
