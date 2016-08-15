@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Acte constitutif de l'Organisation des Nations Unies pour le développement industriel, du 8 avril 1979 (avec annexes)"
 lang: "fr"
-version: "2013-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20130808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20130808-fr-pdf-a.pdf"
+version: "2016-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20160816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20160816-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,35 +21,34 @@ Approuvé par l’Assemblée fédérale le 20 juin 19801
 Instrument de ratification déposé par la Suisse le 10 février 1981
 Entré en vigueur pour la Suisse le 21 juin 1985
 
-(Etat le 8
+(Etat le 16
 
-août 2013)
+août 2016)
 
 Préambule
 Les Etats parties au présent Acte constitutif,
-Agissant conformément à la Charte des Nations Unies2,
-Ayant présent à l’esprit les objectifs généraux des résolutions adoptées à la sixième
+agissant conformément à la Charte des Nations Unies2,
+ayant présent à l’esprit les objectifs généraux des résolutions adoptées à la sixième
 session extraordinaire de l’Assemblée générale des Nations Unies relatives à
 l’instauration d’un Nouvel ordre économique international, de la Déclaration et du
 Plan d’action de Lima concernant le développement et la coopération industriels,
 adoptés par la deuxième Conférence générale de l’Organisation des Nations Unies
 pour le développement industriel, et de la résolution de la septième session extraordinaire de l’Assemblée générale des Nations Unies relative au développement et à
 la coopération économique internationale,
-Déclarant que:
-Il est nécessaire d’instaurer un ordre économique et social juste et équitable, ce qu’il
+déclarant que:
+il est nécessaire d’instaurer un ordre économique et social juste et équitable, ce qu’il
 faudrait réaliser en éliminant les inégalités économiques, en établissant des relations
 économiques internationales rationnelles et équitables, en opérant des changements
 sociaux et économiques dynamiques et en favorisant les modifications structurelles
 nécessaires dans le développement de l’économie mondiale,
-L’industrialisation est un instrument dynamique de croissance essentiel au développement économique et social accéléré, notamment des pays en développement, à
+l’industrialisation est un instrument dynamique de croissance essentiel au développement économique et social accéléré, notamment des pays en développement, à
 l’amélioration du niveau de vie et de la qualité de la vie des populations de tous les
 pays, ainsi qu’à l’instauration d’un ordre économique et social équitable,
-Tous les pays ont le droit souverain de s’industrialiser et tout processus d’industrialisation doit viser de manière générale à assurer un développement socio-économique auto-entretenu et intégré et devrait comporter les changements requis pour
+tous les pays ont le droit souverain de s’industrialiser et tout processus d’industrialisation doit viser de manière générale à assurer un développement socio-économique auto-entretenu et intégré et devrait comporter les changements requis pour
 assurer une participation juste et effective de tous les peuples à l’industrialisation de
 leur pays,
-La coopération internationale en vue du développement représentant l’objectif et le
+la coopération internationale en vue du développement représentant l’objectif et le
 devoir communs de tous les pays, il est essentiel de promouvoir l’industrialisation au
-moyen de toutes les mesures concertées possibles, y compris la mise au point, le
 RO 1985 1287; FF 1979 III 1069
 1
 RO 1985 1286
@@ -62,24 +61,27 @@ RS 0.120
 
 Coopération technique et scientifique
 
+moyen de toutes les mesures concertées possibles, y compris la mise au point, le
 transfert et l’adaptation de technologies aux niveaux global, régional et national,
 ainsi qu’au niveau des différents secteurs,
-Tous les pays, quel que soit leur système économique et social, sont résolus à promouvoir le bien-être commun de leurs peuples grâce à des mesures individuelles et
+tous les pays, quel que soit leur système économique et social, sont résolus à promouvoir le bien-être commun de leurs peuples grâce à des mesures individuelles et
 collectives visant à développer la coopération économique internationale sur la base
 de l’égalité souveraine, à renforcer l’indépendance économique des pays en développement, à assurer à ces pays une part équitable dans la production industrielle
 mondiale et à contribuer à la paix internationale et à la sécurité et à la prospérité de
 toutes les nations, conformément aux buts et aux principes de la Charte des Nations
 Unies,
-Ayant présent à l’esprit ces idées directrices,
-Désireux d’établir, aux termes du Chap. IX de la Charte des Nations Unies, une institution spécialisée portant le nom d’Organisation des Nations Unies pour le développement industriel (ONUDI) (ci-après dénommée «l’Organisation») qui devra
+ayant présent à l’esprit ces idées directrices,
+désireux d’établir, aux termes du Chap. IX de la Charte des Nations Unies, une institution spécialisée portant le nom d’Organisation des Nations Unies pour le développement industriel (ONUDI) (ci-après dénommée «l’Organisation») qui devra
 jouer le rôle central et être responsable d’examiner et de promouvoir la coordination
 de toutes les activités menées dans le domaine du développement industriel par les
 organismes des Nations Unies, conformément aux attributions que la Charte des
 Nations Unies confère au Conseil économique et social, ainsi qu’aux accords applicables en matière de relations,
-Conviennent du présent Acte constitutif.
+conviennent du présent Acte constitutif.
 
-Chapitre premier
+Chapitre I
+
 Objectifs et fonctions
+
 Art. 1
 
 Objectifs
@@ -99,21 +101,22 @@ générale, toutes les mesures nécessaires et appropriées et, en particulier:
 
 a)
 
-Favorise et fournit, selon les besoins, une assistance aux pays en développement, pour la promotion et l’accélération de leur industrialisation, et en particulier pour le développement, l’expansion et la modernisation de leurs
+favorise et fournit, selon les besoins, une assistance aux pays en développement, pour la promotion et l’accélération de leur industrialisation, et en particulier pour le développement, l’expansion et la modernisation de leurs
 industries;
 
 b)
 
-Conformément à la Charte des Nations Unies, suscite, coordonne et suit les
+conformément à la Charte des Nations Unies, suscite, coordonne et suit les
 activités des organismes des Nations Unies en vue de permettre à l’Organisation de jouer un rôle central de coordination dans le domaine du développement industriel;
 
-ONUDI
+Organisation des Nations Unies pour le développement industriel.
+Acte constitutif
 
 0.974.11
 
 c)
 
-Crée de nouveaux concepts et approches, et développe les concepts et approches existants, applicables au développement industriel aux niveaux global,
+crée de nouveaux concepts et approches, et développe les concepts et approches existants, applicables au développement industriel aux niveaux global,
 régional et national, ainsi qu’au niveau des différents secteurs, et exécute des
 études et des enquêtes tendant à formuler de nouvelles lignes d’action en vue
 d’un développement industriel harmonieux et équilibré, en tenant dûment
@@ -122,30 +125,29 @@ compte des méthodes employées par les pays ayant des systèmes sociaux et
 
 d)
 
-Promeut et favorise l’élaboration et l’utilisation de techniques de planification, et contribue à la formulation de programmes de développement et de
+promeut et favorise l’élaboration et l’utilisation de techniques de planification, et contribue à la formulation de programmes de développement et de
 programmes scientifiques et technologiques ainsi que de plans pour l’industrialisation dans les secteurs public, coopératif et privé;
 
 e)
 
-Favorise l’élaboration d’une approche intégrée et interdisciplinaire en vue de
+favorise l’élaboration d’une approche intégrée et interdisciplinaire en vue de
 l’industrialisation accélérée des pays en développement, et y contribue;
 
 f)
 
-Constitue une enceinte et un instrument au service des pays en développement et des pays industrialisés pour leurs contacts, leurs consultations et, à la
+constitue une enceinte et un instrument au service des pays en développement et des pays industrialisés pour leurs contacts, leurs consultations et, à la
 demande des pays intéressés, pour leurs négociations tendant à l’industrialisation des pays en développement;
 
 g)
 
-Assiste les pays en développement dans la création et la gestion d’industrie,
-y compris d’industries liées à l’agriculture et d’industries de base, afin de
-parvenir à la pleine utilisation des ressources naturelles et humaines localement disponibles, d’assurer la production de biens destinés aux marchés
-intérieurs et à l’exportation et de contribuer à l’autonomie économique de
-ces pays;
+assiste les pays en développement dans la création et la gestion d’industrie, y
+compris d’industries liées à l’agriculture et d’industries de base, afin de parvenir à la pleine utilisation des ressources naturelles et humaines localement
+disponibles, d’assurer la production de biens destinés aux marchés intérieurs
+et à l’exportation et de contribuer à l’autonomie économique de ces pays;
 
 h)
 
-Sert de centre d’échanges d’informations industrielles et, en conséquence,
+sert de centre d’échanges d’informations industrielles et, en conséquence,
 rassemble et contrôle de façon sélective, analyse et élabore aux fins de diffusion des données concernant tous les aspects du développement industriel
 aux niveaux global, régional et national ainsi qu’au niveau des différents
 secteurs, y compris les échanges portant sur les données d’expérience et les
@@ -154,17 +156,22 @@ en développement dotés de systèmes sociaux et économiques différents;
 
 i)
 
-Consacre une attention particulière à l’adoption de mesures spéciales visant
-à aider les pays en développement les moins avancés, sans littoral ou insulaires, ainsi que les pays en développement les plus gravement touchés par des
+consacre une attention particulière à l’adoption de mesures spéciales visant à
+aider les pays en développement les moins avancés, sans littoral ou insulaires, ainsi que les pays en développement les plus gravement touchés par des
 crises économiques ou des catastrophes naturelles, sans perdre de vue les
 intérêts des autres pays en développement;
 
 j)
 
-Promeut et favorise l’élaboration, la sélection, l’adaptation, le transfert et
+promeut et favorise l’élaboration, la sélection, l’adaptation, le transfert et
 l’utilisation de technologies industrielles, et y contribue, compte tenu de la
 situation socio-économique et des besoins particuliers des industries concernées, en prenant particulièrement en considération le transfert de technologies des pays industrialisés aux pays en développement, ainsi qu’entre pays
 en développement eux-mêmes;
+
+k)
+
+organise et favorise des programmes de formation industrielle visant à aider
+les pays en développement à former le personnel technique et les autres per-
 
 3
 
@@ -172,49 +179,44 @@ en développement eux-mêmes;
 
 Coopération technique et scientifique
 
-k)
-
-Organise et favorise des programmes de formation industrielle visant à aider
-les pays en développement à former le personnel technique et les autres personnels appropriés nécessaires à divers stades pour leur développement
+sonnels appropriés nécessaires à divers stades pour leur développement
 industriel accéléré;
-
 l)
 
-Donne des conseils et une assistance, en étroite coopération avec les organismes compétents des Nations Unies, les institutions spécialisées et l’Agence
+donne des conseils et une assistance, en étroite coopération avec les organismes compétents des Nations Unies, les institutions spécialisées et l’Agence
 internationale de l’énergie atomique, aux pays en développement pour
 l’exploitation, la conservation et la transformation sur place de leurs ressources naturelles en vue de favoriser l’industrialisation de ces pays,
 
-m) Fournit des installations pilotes et de démonstration en vue d’accélérer
+m) fournit des installations pilotes et de démonstration en vue d’accélérer
 l’industrialisation de secteurs particuliers;
 n)
 
-Elabore des mesures spéciales destinées à promouvoir la coopération dans le
+élabore des mesures spéciales destinées à promouvoir la coopération dans le
 domaine industriel entre les pays en développement ainsi qu’entre ces pays
 et les pays développés;
 
 o)
 
-Contribue, en coopération avec d’autres organismes appropriés, à la planification régionale du développement industriel des pays en développement
+contribue, en coopération avec d’autres organismes appropriés, à la planification régionale du développement industriel des pays en développement
 dans le cadre des groupements régionaux et sous-régionaux de ces pays;
 
 p)
 
-Favorise et promeut la création et le renforcement d’associations industrielles, commerciales et professionnelles, et d’organisations analogues qui faciliteraient la pleine utilisation des ressources internes des pays en développement en vue de développer leurs industries nationales;
+favorise et promeut la création et le renforcement d’associations industrielles, commerciales et professionnelles, et d’organisations analogues qui faciliteraient la pleine utilisation des ressources internes des pays en développement en vue de développer leurs industries nationales;
 
 q)
 
-Contribue à la création et à la gestion d’une infrastructure institutionnelle en
+contribue à la création et à la gestion d’une infrastructure institutionnelle en
 vue de fournir à l’industrie des services de réglementation, de conseil et de
 développement;
 
 r)
 
-Contribue, à la demande des gouvernements des pays en développement, à
+contribue, à la demande des gouvernements des pays en développement, à
 l’obtention de capitaux extérieurs pour le financement de projets industriels
 donnés, à des conditions justes, équitables et mutuellement acceptables.
 
-Chapitre II
-Participation
+Chapitre II Participation
 Art. 3
 
 Membres
@@ -226,23 +228,24 @@ ses objectifs et à ses principes:
 
 a)
 
-Les Etats membres de l’Organisation des Nations Unies ou d’une institution
+les Etats membres de l’Organisation des Nations Unies ou d’une institution
 spécialisée ou de l’Agence internationale de l’énergie atomique peuvent être
 admis comme Membres de l’Organisation en devenant parties au présent
 Acte constitutif conformément à l’Art. 24 et au par. 2 de l’Art. 25;
 
 b)
 
-Les Etats autres que ceux visés à l’al. a) peuvent être admis comme Membres de l’Organisation en devenant parties au présent Acte constitutif
-conformément au par. 3 de l’Art. 24 et à l’al. c) du par. 2 de l’Art. 25, après
+les Etats autres que ceux visés à l’al. a) peuvent être admis comme Membres
+de l’Organisation en devenant parties au présent Acte constitutif conformément au par. 3 de l’Art. 24 et à l’al. c) du par. 2 de l’Art. 25, après que leur
+admission a été approuvée par la Conférence, à la majorité des deux tiers des
+Membres présents et votants, sur recommandation du Conseil.
+
+Organisation des Nations Unies pour le développement industriel.
+Acte constitutif
+
+Art. 4
 
 0.974.11
-
-ONUDI
-
-que leur admission a été approuvée par la Conférence, à la majorité des deux
-tiers des Membres présents et votants, sur recommandation du Conseil.
-Art. 4
 
 Observateurs
 
@@ -251,9 +254,8 @@ aux observateurs auprès de l’Assemblée générale des Nations Unies, à moin
 Conférence n’en décide autrement.
 2. Sans préjudice des dispositions du par. 1, la Conférence est habilitée à inviter
 d’autres observateurs à participer aux travaux de l’Organisation.
-3. Les observateurs sont autorisés à participer aux travaux de l’Organisation
-conformément aux règlements intérieurs pertinents et aux dispositions du présent
-Acte constitutif.
+3. Les observateurs sont autorisés à participer aux travaux de l’Organisation conformément aux règlements intérieurs pertinents et aux dispositions du présent Acte
+constitutif.
 Art. 5
 
 Suspension
@@ -280,14 +282,7 @@ notification a été faite. Le Membre qui se retire s’acquitte en outre de tou
 contribution volontaire non assortie de conditions qu’il a annoncée avant de notifier
 son retrait.
 
-5
-
-0.974.11
-
-Coopération technique et scientifique
-
-Chapitre III
-Organes
+Chapitre III Organes
 Art. 7
 
 Organes principaux et organes subsidiaires
@@ -295,15 +290,20 @@ Organes principaux et organes subsidiaires
 1. Les principaux organes de l’Organisation sont:
 a)
 
-La Conférence générale (dénommée «la Conférence»);
+la Conférence générale (dénommée «la Conférence»);
 
 b)
 
-Le Conseil du développement industriel (dénommé «le Conseil»);
+le Conseil du développement industriel (dénommé «le Conseil»);
 
+5
+
+0.974.11
 c)
 
-Le Secrétariat.
+Coopération technique et scientifique
+
+le Secrétariat.
 
 2. Il est créé un Comité des programmes et des budgets pour aider le Conseil à préparer et à examiner le programme de travail, le budget ordinaire et le budget opérationnel de l’Organisation ainsi que d’autres questions financières intéressant l’Organisation.
 3. D’autres organes subsidiaires, notamment des comités techniques, peuvent être
@@ -316,58 +316,57 @@ Conférence générale
 1. La Conférence se compose des représentants de tous les Membres.
 2. a)
 
-La Conférence tient une session ordinaire tous les deux ans, à moins qu’elle
+la Conférence tient une session ordinaire tous les deux ans, à moins qu’elle
 n’en décide autrement. Elle est convoquée en session extraordinaire par le
 Directeur général, sur la demande du Conseil ou de la majorité de tous les
 Membres.
 
-b) La Conférence tient sa session ordinaire au Siège de l’Organisation, à moins
+b) la Conférence tient sa session ordinaire au Siège de l’Organisation, à moins
 qu’elle n’en décide autrement. Le Conseil détermine le lieu où doivent se
 tenir les sessions extraordinaires.
 3. Outre les autres fonctions spécifiées dans le présent Acte constitutif, la Conférence:
-
-6
-
 a)
 
-Détermine les principes directeurs et les orientations générales de l’Organisation;
+détermine les principes directeurs et les orientations générales de l’Organisation;
 
 b)
 
-Examine les rapports du Conseil, du Directeur général et des organes subsidiaires de la Conférence;
+examine les rapports du Conseil, du Directeur général et des organes subsidiaires de la Conférence;
 
 c)
 
-Approuve le programme de travail, le budget ordinaire et le budget opérationnel de l’Organisation conformément aux dispositions de l’Art. 14, fixe le
-barème des quotes-parts conformément aux dispositions de l’Art. 15,
-approuve le règlement financier de l’Organisation et contrôle l’utilisation
-effective des ressources financières de l’Organisation;
+approuve le programme de travail, le budget ordinaire et le budget opérationnel de l’Organisation conformément aux dispositions de l’Art. 14, fixe le barème des quotes-parts conformément aux dispositions de l’Art. 15, approuve
+le règlement financier de l’Organisation et contrôle l’utilisation effective des
+ressources financières de l’Organisation;
 
 d)
 
-Est habilitée à adopter, à la majorité des deux tiers des Membres présents et
+est habilitée à adopter, à la majorité des deux tiers des Membres présents et
 votants, des conventions ou des accords portant sur toute question relevant
 de la compétence de l’Organisation, et à faire des recommandations aux
 Membres au sujet de ces conventions ou accords;
 
-0.974.11
-
-ONUDI
-
 e)
 
-Fait des recommandations aux Membres et aux organisations internationales
+fait des recommandations aux Membres et aux organisations internationales
 sur des questions qui relèvent de la compétence de l’Organisation;
 
 f)
 
-Prend toute autre mesure appropriée pour permettre à l’Organisation de promouvoir ses objectifs et de remplir ses fonctions.
+prend toute autre mesure appropriée pour permettre à l’Organisation de promouvoir ses objectifs et de remplir ses fonctions.
 
 4. La Conférence peut déléguer au Conseil ceux de ses pouvoirs et fonctions qu’elle
 considère souhaitable de déléguer, à l’exception de ceux qui sont prévus à l’al. b) de
 l’Art. 3; à l’Art. 4; aux al. a), b), c) et d) du par. 3 de l’Art. 8; au par. 1 de l’Art. 9; au
 par. 1 de l’Art. 10; au par. 2 de l’Art. 11; aux par. 4 et 6 de l’Art. 14; à l’Art. 15; à
 l’Art. 18, à l’al. b) du par. 2 et à l’al. b) du par. 3 de l’Art. 23; et à l’Annexe I.
+6
+
+Organisation des Nations Unies pour le développement industriel.
+Acte constitutif
+
+0.974.11
+
 5. La Conférence établit son règlement intérieur.
 6. Chaque Membre dispose d’une voix à la Conférence. Les décisions sont prises à
 la majorité des Membres présents et votants, sauf disposition contraire du présent
@@ -401,47 +400,49 @@ du Conseil.
 lui sont déléguées par la Conférence, le Conseil:
 a)
 
-Agissant sous l’autorité de la Conférence, suit la réalisation du programme
-de travail approuvé et du budget ordinaire ou du budget opérationnel correspondant ainsi que des autres décisions de la Conférence;
+agissant sous l’autorité de la Conférence, suit la réalisation du programme de
+travail approuvé et du budget ordinaire ou du budget opérationnel correspondant ainsi que des autres décisions de la Conférence;
 
 b)
 
-Recommande à la Conférence un barème des quotes-parts pour les dépenses
+recommande à la Conférence un barème des quotes-parts pour les dépenses
 imputables sur le budget ordinaire;
 
 c)
 
-Fait rapport à la Conférence à chaque session ordinaire sur les activités du
+fait rapport à la Conférence à chaque session ordinaire sur les activités du
 Conseil;
+
+d)
+
+prie les Membres de fournir des renseignements sur leurs activités intéressant les travaux de l’Organisation;
+
+e)
+
+conformément aux décisions de la Conférence et compte tenu de événements
+qui peuvent se produire entre les sessions du Conseil ou de la Conférence,
+autorise le Directeur général à prendre les mesures que le Conseil considère
+nécessaires pour répondre aux situations imprévues, compte dûment tenu des
+fonctions et des ressources financières de l’Organisation;
+
 7
 
 0.974.11
 
 Coopération technique et scientifique
 
-d)
-
-Prie les Membres de fournir des renseignements sur leurs activités intéressant les travaux de l’Organisation;
-
-e)
-
-Conformément aux décisions de la Conférence et compte tenu de événements qui peuvent se produire entre les sessions du Conseil ou de la Conférence, autorise le Directeur général à prendre les mesures que le Conseil
-considère nécessaires pour répondre aux situations imprévues, compte
-dûment tenu des fonctions et des ressources financières de l’Organisation;
-
 f)
 
-Si le poste de Directeur général devient vacant entre les sessions de la
-Conférence, désigne un Directeur général par intérim pour remplir cette
-fonction jusqu’à la session ordinaire ou extraordinaire suivante de la Conférence;
+si le poste de Directeur général devient vacant entre les sessions de la Conférence, désigne un Directeur général par intérim pour remplir cette fonction
+jusqu’à la session ordinaire ou extraordinaire suivante de la Conférence;
 
 g)
 
-Etablit l’ordre du jour provisoire de la Conférence;
+établit l’ordre du jour provisoire de la Conférence;
 
 h)
 
-S’acquitte des autres fonctions qui peuvent être nécessaires pour atteindre les
+s’acquitte des autres fonctions qui peuvent être nécessaires pour atteindre les
 objectifs de l’Organisation, sous réserve des limitations stipulées dans le
 présent Acte constitutif.
 
@@ -467,37 +468,38 @@ Etats tiendront compte de leurs qualifications et de leur expérience personnell
 3. a)
 
 Le Comité tient au moins une session par an. Il peut également être convoqué par le Directeur général, sur la demande du Conseil ou du Comité
-lui-même;
+lui-même.
 
 b)
 
 Les sessions se tiennent au Siège de l’Organisation, sauf décision contraire
 du Conseil.
 
+4. Le Comité:
+
 8
 
-0.974.11
-
-ONUDI
-
-4. Le Comité:
 a)
 
-Exerce les fonctions qui lui sont assignées aux termes de l’Article 14;
+exerce les fonctions qui lui sont assignées aux termes de l’Article 14;
 
 b)
 
-Etablit, en vue de sa soumission au Conseil, le projet de barème de quotes-parts pour les dépenses imputables sur le budget ordinaire;
+établit, en vue de sa soumission au Conseil, le projet de barème de quotes-parts pour les dépenses imputables sur le budget ordinaire;
 
 c)
 
-Exerce les autres fonctions que peuvent lui assigner la Conférence ou le
-Conseil dans le domaine financier;
+exerce les autres fonctions que peuvent lui assigner la Conférence ou le Conseil dans le domaine financier;
 
 d)
 
-Rend compte au Conseil à chacune de ses sessions ordinaires de toutes ses
+rend compte au Conseil à chacune de ses sessions ordinaires de toutes ses
 activités et soumet au Conseil, de sa propre initiative, des avis ou des propositions concernant des questions financières.
+
+Organisation des Nations Unies pour le développement industriel.
+Acte constitutif
+
+0.974.11
 
 5. Le Comité établit son règlement intérieur.
 6. Chaque membre du Comité dispose d’une voix. Les décisions du Comité sont
@@ -529,6 +531,10 @@ personnel soumis au régime commun des Nations Unies. La considération dominant
 plus hautes qualités de travail, de compétence et d’intégrité. Sera dûment prise en
 considération l’importance d’un recrutement effectué sur une base géographique
 large et équitable.
+6. Le Directeur général agit en cette qualité à toutes les réunions de la Conférence,
+du Conseil et du Comité des programmes et des budgets, et remplit toutes autres
+fonctions dont il est chargé par ces organes. Il établit un rapport annuel sur les activités de l’Organisation. En outre, il présente à la Conférence ou au Conseil, suivant
+le cas, tous autres rapports qui peuvent être nécessaires.
 
 9
 
@@ -536,13 +542,7 @@ large et équitable.
 
 Coopération technique et scientifique
 
-6. Le Directeur général agit en cette qualité à toutes les réunions de la Conférence,
-du Conseil et du Comité des programmes et des budgets, et remplit toutes autres
-fonctions dont il est chargé par ces organes. Il établit un rapport annuel sur les activités de l’Organisation. En outre, il présente à la Conférence ou au Conseil, suivant
-le cas, tous autres rapports qui peuvent être nécessaires.
-
-Chapitre IV
-Programme de travail et questions financières
+Chapitre IV Programme de travail et questions financières
 Art. 12
 
 Dépenses des délégations
@@ -558,13 +558,12 @@ ses budgets approuvés.
 2. Les dépenses de l’Organisation sont réparties entre les catégories suivantes:
 a)
 
-Dépenses à financer par des contributions mises en recouvrement (appelées
+dépenses à financer par des contributions mises en recouvrement (appelées
 le «budget ordinaire»);
 
 b)
 
-Dépenses à financer par des contributions volontaires à l’Organisation et
-toutes autres ressources qui peuvent être prévues dans le règlement financier
+dépenses à financer par des contributions volontaires à l’Organisation et toutes autres ressources qui peuvent être prévues dans le règlement financier
 (appelées le «budget opérationnel»).
 
 3. Le budget ordinaire pourvoit aux dépenses d’administration, aux dépenses de
@@ -585,22 +584,23 @@ général et présente au Conseil ses recommandations concernant le programme de
 travail et les prévisions correspondantes relatives au budget ordinaire et au budget
 opérationnel. Les recommandations du Comité sont adoptées à la majorité des deux
 tiers des membres présents et votants.
-
-10
-
-0.974.11
-
-ONUDI
-
 3. Le Conseil examine les propositions du Directeur général en même temps que
 toutes recommandations du Comité des programmes et des budgets et adopte le programme de travail, le budget ordinaire et le budget opérationnel, avec les modifications qu’il juge nécessaires, afin de les soumettre à la Conférence pour examen et
 approbation. Le Conseil adopte ces textes à la majorité des deux tiers des membres
 présents et votants.
 4. a)
 
-La Conférence examine et approuve, à la majorité des deux tiers des Membres présents et votants, le programme de travail ainsi que le budget ordinaire et le budget opérationnel correspondants qui lui sont soumis par le
-Conseil.
+10
 
+La Conférence examine et approuve, à la majorité des deux tiers des Membres présents et votants, le programme de travail ainsi que le budget ordi-
+
+Organisation des Nations Unies pour le développement industriel.
+Acte constitutif
+
+0.974.11
+
+naire et le budget opérationnel correspondants qui lui sont soumis par le
+Conseil.
 b)
 
 La Conférence peut apporter des ajustements au programme de travail ainsi
@@ -632,15 +632,7 @@ Contributions volontaires à l’Organisation
 
 Sous réserve du Règlement financier de l’Organisation, le Directeur général peut, au
 nom de l’Organisation, accepter des contributions volontaires à l’Organisation –
-notamment dons, legs et subventions – faites par des gouvernements, des organisations intergouvernementales ou des organisations ou autres sources non gouverne-
-
-11
-
-0.974.11
-
-Coopération technique et scientifique
-
-mentales, sous réserve que les conditions attachées à ces contributions volontaires
+notamment dons, legs et subventions – faites par des gouvernements, des organisations intergouvernementales ou des organisations ou autres sources non gouvernementales, sous réserve que les conditions attachées à ces contributions volontaires
 soient compatibles avec les objectifs et la politique de l’Organisation.
 Art. 17
 
@@ -650,21 +642,25 @@ Pour augmenter ses ressources et renforcer son aptitude à répondre avec rapidi
 souplesse aux besoins des pays en développement, l’Organisation dispose d’un
 Fonds de développement industriel, financé à l’aide des contributions volontaires à
 l’Organisation visées à l’Art. 16 et des autres ressources qui peuvent être prévues
+11
+
+0.974.11
+
+Coopération technique et scientifique
+
 dans le règlement financier de l’Organisation. Le Directeur général administre le
 Fonds de développement industriel conformément aux directives générales régissant
 le fonctionnement du Fonds, établies par la Conférence ou par le Conseil agissant au
 nom de la Conférence, et conformément au règlement financier de l’Organisation.
 
-Chapitre V
-Coopération et coordination
+Chapitre V Coopération et coordination
 Art. 18
 
 Relations avec l’Organisation des Nations Unies
 
 L’Organisation est reliée à l’Organisation des Nations Unies; elle en constitue l’une
 des institutions spécialisées visées à l’Art. 57 de la Charte des Nations Unies. Tout
-accord conclu conformément à l’Art. 63 de la Charte doit être approuvé par la
-Conférence à la majorité des deux tiers des Membres présents et votants sur recommandation du Conseil.
+accord conclu conformément à l’Art. 63 de la Charte doit être approuvé par la Conférence à la majorité des deux tiers des Membres présents et votants sur recommandation du Conseil.
 Art. 19
 
 Relations avec d’autres organisations
@@ -673,26 +669,19 @@ Relations avec d’autres organisations
 directives établies par la Conférence:
 a)
 
-Conclure des accords établissant des relations appropriées avec d’autres
+conclure des accords établissant des relations appropriées avec d’autres
 organisations du système des Nations Unies et avec d’autres organisations
 intergouvernementales ou gouvernementales;
 
 b)
 
-Etablir des relations appropriées avec des organisations non gouvernementales et autres ayant des activités apparentées à celles de l’Organisation. Lorsqu’il établit des relations de ce genre avec des organisations nationales, le
+établir des relations appropriées avec des organisations non gouvernementales et autres ayant des activités apparentées à celles de l’Organisation. Lorsqu’il établit des relations de ce genre avec des organisations nationales, le
 Directeur général consulte les gouvernements intéressés.
 
 2. Sous réserve de ces accords et relations, le Directeur général peut établir des
 arrangements de travail avec lesdites organisations.
 
-12
-
-0.974.11
-
-ONUDI
-
-Chapitre VI
-Questions juridiques
+Chapitre VI Questions juridiques
 Art. 20
 
 Siège
@@ -707,25 +696,30 @@ Capacité juridique, privilèges et immunités
 1. L’Organisation jouit sur le territoire de chacun de ses Membres de la capacité
 juridique et des privilèges et immunités qui lui sont nécessaires pour exercer ses
 fonctions et atteindre ses objectifs. Les représentants des Membres et les fonctionnaires de l’Organisation jouissent des privilèges et immunités nécessaires pour exercer en toute indépendance leurs fonctions en rapport avec l’Organisation.
+12
+
+Organisation des Nations Unies pour le développement industriel.
+Acte constitutif
+
+0.974.11
+
 2. La capacité juridique, les privilèges et les immunités visés au par. 1 seront:
 a)
 
-Sur le territoire de tout Membre qui a adhéré, pour ce qui est de l’Organisation, à la Convention sur les privilèges et immunités des institutions spécialisées, ceux qui sont définis dans les clauses types de ladite Convention
+sur le territoire de tout Membre qui a adhéré, pour ce qui est de l’Organisation, à la Convention sur les privilèges et immunités des institutions spécialisées, ceux qui sont définis dans les clauses types de ladite Convention
 modifiée par une annexe à ladite Convention, approuvée par le Conseil;
 
 b)
 
-Sur le territoire de tout Membre qui n’a pas adhéré, pour ce qui est de
+sur le territoire de tout Membre qui n’a pas adhéré, pour ce qui est de
 l’Organisation, à la Convention sur les privilèges et immunités des institutions spécialisées, mais qui a adhéré à la Convention sur les privilèges et
-immunités des Nations Unies, ceux qui sont définis dans cette dernière
-Convention, à moins que ledit Etat ne notifie au Dépositaire, au moment du
-dépôt de son instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion, qu’il n’appliquera pas cette dernière Convention à l’Organisation; la Convention sur les privilèges et immunités des Nations Unies cesse de s’appliquer à l’Organisation trente jours après que ledit Etat en a donné
-notification au Dépositaire;
+immunités des Nations Unies, ceux qui sont définis dans cette dernière Convention, à moins que ledit Etat ne notifie au Dépositaire, au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, qu’il n’appliquera pas cette dernière Convention à l’Organisation; la
+Convention sur les privilèges et immunités des Nations Unies cesse de
+s’appliquer à l’Organisation trente jours après que ledit Etat en a donné notification au Dépositaire;
 
 c)
 
-Ceux qui sont définis dans d’autres accords conclus par l’Organisation.
+ceux qui sont définis dans d’autres accords conclus par l’Organisation.
 
 Art. 22
 
@@ -745,16 +739,10 @@ Si le différend n’a pas été réglé conformément aux dispositions du par. 
 la satisfaction de l’une quelconque des parties au différend, ladite partie peut
 soumettre la question:
 
-13
-
-0.974.11
-
-Coopération technique et scientifique
-
 soit i)
 
 si les parties sont d’accord:
-A à la Cour internationale de justice; ou
+A à la Cour internationale de justice, ou
 B à un tribunal arbitral;
 
 soit ii)
@@ -767,7 +755,13 @@ et de la commission de conciliation sont énoncées dans l’Annexe III au prés
 l’autorisation de l’Assemblée générale des Nations Unies, à demander à la Cour
 internationale de justice de donner un avis consultatif sur toute question juridique se
 posant dans le cadre des activités de l’Organisation.
+
+13
+
+0.974.11
 Art. 23
+
+Coopération technique et scientifique
 
 Amendements
 
@@ -780,33 +774,33 @@ général à tous les Membres, et ne peut être examiné par la Conférence qu�
 force obligatoire à l’égard de tous les Membres lorsque:
 a)
 
-Le Conseil l’a recommandé à la Conférence;
+le Conseil l’a recommandé à la Conférence;
 
 b)
 
-Il a été approuvé par la Conférence à la majorité des deux tiers de tous les
-Membres; et
+il a été approuvé par la Conférence à la majorité des deux tiers de tous les
+Membres, et
 
 c)
 
-Les deux tiers des Membres ont déposé des instruments de ratification,
+les deux tiers des Membres ont déposé des instruments de ratification,
 d’acceptation ou d’approbation dudit amendement auprès du Dépositaire.
 
 3. Un amendement relatif aux art. 6, 9, 10, 13, 14 ou 23 ou à l’Annexe II entre en
 vigueur et a force obligatoire à l’égard de tous les Membres lorsque:
 a)
 
-Le Conseil l’a recommandé à la Conférence à la majorité des deux tiers de
+le Conseil l’a recommandé à la Conférence à la majorité des deux tiers de
 tous les membres du Conseil;
 
 b)
 
-Il a été approuvé par la Conférence à la majorité des deux tiers de tous les
+il a été approuvé par la Conférence à la majorité des deux tiers de tous les
 membres; et
 
 c)
 
-Les trois quarts des Membres ont déposé des instruments de ratification,
+les trois quarts des Membres ont déposé des instruments de ratification,
 d’acceptation ou d’approbation dudit amendement auprès du dépositaire.
 
 Art. 24
@@ -817,13 +811,6 @@ Signature, ratification, acceptation, approbation et adhésion
 l’al. a) de l’Art. 3 au Ministère fédéral des affaires étrangères de la République
 d’Autriche jusqu’au 7 octobre 1979, puis au Siège de l’Organisation des Nations
 Unies, à New York, jusqu’à la date d’entrée en vigueur dudit Acte constitutif.
-
-14
-
-0.974.11
-
-ONUDI
-
 2. Le présent Acte constitutif fera l’objet d’une ratification, acceptation ou approbation par les Etats signataires. Les instruments de ratification, d’acceptation ou
 d’approbation de ces Etats seront déposés auprès du Dépositaire.
 3. Après l’entrée en vigueur du présent Acte constitutif conformément au par. 1 de
@@ -839,23 +826,31 @@ Entrée en vigueur
 ayant déposé leur instrument de ratification, d’acceptation ou d’approbation auront
 avisé le Dépositaire qu’ils se sont mis d’accord, après s’être consultés, pour que le
 présent Acte constitutif entre en vigueur.
+
+14
+
+Organisation des Nations Unies pour le développement industriel.
+Acte constitutif
+
+0.974.11
+
 2. Le présent Acte constitutif entrera en vigueur:
 a)
 
-Pour les Etats ayant procédé à la notification visée au par. 1, à la date de
+pour les Etats ayant procédé à la notification visée au par. 1, à la date de
 l’entrée en vigueur du présent Acte constitutif;
 
 b)
 
-Pour les Etats ayant déposé leur instrument de ratification, d’acceptation ou
+pour les Etats ayant déposé leur instrument de ratification, d’acceptation ou
 d’approbation avant l’entrée en vigueur du présent Acte constitutif, mais
 n’ayant pas procédé à la notification visée au par. 1, à la date ultérieure à
 laquelle ils auront avisé le Dépositaire que le présent Acte constitutif entre
-en vigueur à leur égard
+en vigueur à leur égard;
 
 c)
 
-Pour les Etats ayant déposé leur instrument de ratification, d’acceptation,
+pour les Etats ayant déposé leur instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion après l’entrée en vigueur du présent Acte constitutif, à la date dudit dépôt.
 
 Art. 26
@@ -878,24 +873,19 @@ Dépositaire
 1. Le Secrétaire général de l’Organisation des Nations Unies est le dépositaire du
 présent Acte constitutif.
 2. Le Dépositaire avise les Etats intéressés et le Directeur général de toutes questions concernant le présent Acte constitutif.
-
-15
-
-0.974.11
 Art. 29
-
-Coopération technique et scientifique
 
 Textes authentiques
 
 Les textes anglais, arabe, chinois, espagnol, français et russe du présent Acte constitutif font également foi.
 (Suivent les signatures)
 
-16
-
-ONUDI
+15
 
 0.974.11
+
+Coopération technique et scientifique
+
 Annexe I
 
 Listes d’Etats
@@ -912,11 +902,12 @@ qui ont été établies par l’Assemblée générale des Nations Unies aux fins
 la section II de sa résolution 2152 (XXI) et qui sont valables à la date de l’entrée en
 vigueur du présent Acte constitutif.)
 
-17
+16
+
+Organisation des Nations Unies pour le développement industriel.
+Acte constitutif
 
 0.974.11
-
-Coopération technique et scientifique
 
 Annexe II
 
@@ -925,13 +916,13 @@ A. 1.
 
 Les dépenses d’administration et de recherche et autres dépenses ordinaires
 de l’Organisation sont considérées comme comprenant:
-a) Les dépenses relatives aux conseillers interrégionaux et régionaux;
-b) Les dépenses relatives aux services consultatifs à court terme fournis
-par les fonctionnaires de l’Organisation;
-c) Les dépenses relatives aux réunions, y compris les réunions techniques,
+a) les dépenses relatives aux conseillers interrégionaux et régionaux;
+b) les dépenses relatives aux services consultatifs à court terme fournis par
+les fonctionnaires de l’Organisation;
+c) les dépenses relatives aux réunions, y compris les réunions techniques,
 prévues dans le programme de travail financé par le budget ordinaire de
 l’Organisation;
-d) Les dépenses d’appui au programme encourues au titre des projets
+d) les dépenses d’appui au programme encourues au titre des projets
 d’assistance technique, dans la mesure où ces dépenses ne sont pas
 remboursées à l’Organisation par la source de financement desdits projets.
 
@@ -949,11 +940,11 @@ au système de développement des Nations Unies, compte tenu de l’importance q
 y a d’utiliser le mécanisme de programmation par pays du Programme des Nations
 Unies pour le développement – qui est subordonné au consentement des pays intéressés- comme cadre de référence pour ces activités.
 
-18
+17
 
 0.974.11
 
-ONUDI
+Coopération technique et scientifique
 
 Annexe III
 
@@ -974,6 +965,8 @@ avant l’expiration d’un délai de dix-huit mois suivant la soumission du dif
 parties peut aviser le Directeur général qu’elle souhaite soumettre le différend à une commission de conciliation. Si les parties ont convenu d’un autre
 mode de règlement, elles peuvent en aviser le Directeur général dans les trois
 mois suivant l’achèvement de cette procédure particulière.
+
+18
 
 2.
 
@@ -997,17 +990,15 @@ la majorité des membres.
 b) Les membres du tribunal ou de la commission sont rémunérés conformément au règlement financier de l’Organisation. Le Directeur général
 fournit les services de secrétariat nécessaires, en consultation avec le
 Président du tribunal ou de la commission. Tous les frais du tribunal ou
-19
+
+Organisation des Nations Unies pour le développement industriel.
+Acte constitutif
 
 0.974.11
-
-Coopération technique et scientifique
 
 de la commission et de ses membres, mais non des parties au différend,
 sont à la charge de l’Organisation.
 4.
-
-20
 
 Sentences et rapports
 a) Le tribunal arbitral clôt sa procédure par une sentence qui lie toutes les
@@ -1016,11 +1007,13 @@ b) La commission de conciliation clôt sa procédure par un rapport qu’elle
 communique à toutes les parties au différend et qui contient des
 recommandations dont lesdites parties tiennent le plus grand compte.
 
+19
+
 0.974.11
 
-ONUDI
+Coopération technique et scientifique
 
-Champ d’application le 8 août 20133
+Champ d’application le 16 août 20163
 Etats parties
 
 Ratification
@@ -1042,7 +1035,6 @@ Bahreïn
 Bangladesh
 Barbade
 Bélarus*
-Belgique
 Belize
 Bénin
 Bhoutan
@@ -1064,6 +1056,8 @@ Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
+Corée (Sud)
+Costa Rica
 
 9 septembre
 24 octobre
@@ -1081,7 +1075,6 @@ Corée (Nord)
 5 novembre
 30 mai
 17 juin
-18 novembre
 27 février
 3 mars
 25 octobre
@@ -1103,8 +1096,12 @@ Corée (Nord)
 16 mai
 9 juillet
 14 septembre
+30 décembre
+26 octobre
 
 3
+
+20
 
 Entrée en vigueur
 
@@ -1124,7 +1121,6 @@ Entrée en vigueur
 1980
 1980
 1985
-1981
 1986 A
 1983
 1983
@@ -1146,6 +1142,8 @@ Entrée en vigueur
 1983
 1982
 1981
+1980
+1987
 
 21 juin
 24 octobre
@@ -1161,7 +1159,6 @@ Entrée en vigueur
 13 novembre
 4 avril
 28 juin
-21 juin
 21 juin
 21 juin
 27 février
@@ -1185,6 +1182,8 @@ Entrée en vigueur
 12 juillet
 8 juillet
 24 juin
+21 juin
+26 octobre
 
 1985
 2000
@@ -1202,7 +1201,6 @@ Entrée en vigueur
 1985
 1985
 1985
-1985
 1986
 1985
 1985
@@ -1224,29 +1222,25 @@ Entrée en vigueur
 1985
 1985
 1985
+1985
+1987
 
 RO 1985 1307, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063,
-2011 1029 et 2013 2729.
+2011 1029, 2013 2729, 2016 3011.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-21
-
-0.974.11
-
-Coopération technique et scientifique
+Organisation des Nations Unies pour le développement industriel.
+Acte constitutif
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Corée (Sud)
-Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
-Danemark
 Djibouti
 Dominique
 Egypte
@@ -1258,12 +1252,10 @@ Espagne
 Ethiopie
 Fidji
 Finlande
-France
 Gabon
 Gambie
 Géorgie
 Ghana
-Grèce
 Grenade
 Guatemala
 Guinée
@@ -1273,6 +1265,7 @@ Guyana
 Haïti
 Honduras
 Hongrie
+Iles Marshall
 Inde
 Indonésie
 Iran
@@ -1286,13 +1279,13 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
+Kiribati
+Koweït
+Laos*
 
-30 décembre
-26 octobre
 4 novembre
 2 juin
 16 mars
-27 mai
 20 août
 8 juin
 9 janvier
@@ -1304,12 +1297,10 @@ Kirghizistan
 23 février
 21 décembre
 5 juin
-30 mars
 1er février
 12 juin
 30 octobre
 8 février
-10 juin
 16 janvier
 8 juillet
 23 juin
@@ -1319,6 +1310,7 @@ Kirghizistan
 9 juillet
 3 mars
 15 août
+16 mars
 21 janvier
 10 novembre
 9 août
@@ -1332,16 +1324,16 @@ Kirghizistan
 3 juin
 13 novembre
 8 avril
+9 février
+7 avril
+3 juin
 
-22
+0.974.11
 
 Entrée en vigueur
 
-1980
-1987
 1981
 1992 A
-1981
 1981
 1991
 1982
@@ -1355,11 +1347,9 @@ Entrée en vigueur
 1981
 1981
 1982
-1982
 1986 A
 1992 A
 1982
-1983
 1986 A
 1983
 1980
@@ -1369,6 +1359,7 @@ Entrée en vigueur
 1982
 1983
 1983
+2015 A
 1980
 1980
 1985
@@ -1382,12 +1373,12 @@ Entrée en vigueur
 1997 A
 1981
 1993 A
+2016 A
+1982
+1980
 
 21 juin
-26 octobre
-21 juin
 2 juin
-21 juin
 21 juin
 20 août
 27 novembre
@@ -1400,12 +1391,10 @@ Entrée en vigueur
 21 juin
 30 décembre
 21 juin
-21 juin
 6 août
 12 juin
 30 octobre
 30 juillet
-21 juin
 16 janvier
 21 juin
 21 juin
@@ -1415,6 +1404,7 @@ Entrée en vigueur
 5 août
 21 juin
 2 juillet
+16 mars
 21 juin
 21 juin
 9 août
@@ -1428,12 +1418,12 @@ Entrée en vigueur
 3 juin
 21 juin
 8 avril
+9 février
+30 juillet
+3 septembre
 
 1985
-1987
-1985
 1992
-1985
 1985
 1991
 1985
@@ -1447,11 +1437,9 @@ Entrée en vigueur
 1985
 1985
 1985
-1985
 1986
 1992
 1985
-1985
 1986
 1985
 1985
@@ -1461,6 +1449,7 @@ Entrée en vigueur
 1985
 1985
 1985
+2015
 1985
 1985
 1985
@@ -1474,20 +1463,20 @@ Entrée en vigueur
 1997
 1985
 1993
+2016
+1985
+1985
+21
 
 0.974.11
 
-ONUDI
+Coopération technique et scientifique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
-Koweït
-Laos*
 Lesotho
 Liban
 Libéria
@@ -1531,9 +1520,9 @@ Sint Eustatius et Saba)
 Sint Maarten
 Pérou
 Philippines
+Pologne
+Qatar
 
-7 avril
-3 juin
 18 juin
 2 août
 10 mai
@@ -1573,8 +1562,6 @@ Philippines
 10 octobre
 10 octobre
 
-1982
-1980
 1981
 1983
 1990
@@ -1614,8 +1601,6 @@ Philippines
 1980
 1980
 
-30 juillet
-3 septembre
 21 juin
 6 août
 10 mai
@@ -1655,8 +1640,6 @@ Philippines
 21 juin
 21 juin
 
-1985
-1985
 1985
 1985
 1990
@@ -1700,35 +1683,42 @@ Philippines
 10 octobre
 13 septembre
 7 janvier
+5 mars
+9 décembre
 
 1980
 1980
 1982
 1980
+1985
+1985 A
 
 21 juin
 21 juin
 21 juin
 21 juin
+21 juin
+9 décembre
 
 1985
 1985
 1985
 1985
-23
+1985
+1985
 
-0.974.11
+22
 
-Coopération technique et scientifique
+Entrée en vigueur
+
+Organisation des Nations Unies pour le développement industriel.
+Acte constitutif
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Pologne
-Portugal
-Qatar
 République centrafricaine
 République dominicaine
 République tchèque
@@ -1771,10 +1761,8 @@ Uruguay
 Vanuatu
 Venezuela
 Vietnam
+Yémen
 
-5 mars
-21 mai
-9 décembre
 8 janvier
 29 mars
 22 janvier
@@ -1817,14 +1805,12 @@ Vietnam
 17 août
 28 janvier
 6 mai
+29 janvier
 
-24
+0.974.11
 
 Entrée en vigueur
 
-1985
-1984
-1985 A
 1982
 1983
 1993 A
@@ -1867,10 +1853,8 @@ Entrée en vigueur
 1987 A
 1983
 1983
+1982
 
-21 juin
-21 juin
-9 décembre
 9 janvier
 21 juin
 22 janvier
@@ -1913,10 +1897,8 @@ Entrée en vigueur
 17 août
 21 juin
 19 juillet
+29 juillet
 
-1985
-1985
-1985
 1986
 1985
 1993
@@ -1959,50 +1941,40 @@ Entrée en vigueur
 1987
 1985
 1985
+1985
+
+23
 
 0.974.11
 
-ONUDI
+Coopération technique et scientifique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Yémen
 Zambie
 Zimbabwe
 
-29 janvier
 15 mai
 21 juin
 
-*
-
 Entrée en vigueur
 
-1982
 1981
 1985 A
 
-29 juillet
 21 juin
 21 juin
 
 1985
 1985
-1985
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
 
-25
-
-0.974.11
-
-26
-
-Coopération technique et scientifique
+24
