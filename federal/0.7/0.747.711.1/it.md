@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo al Protocollo per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2015-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20150813/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20150813-it-pdf-a.pdf"
+version: "2016-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20160816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20160816-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,13 +22,13 @@ Approvato dall'Assemblea federale il 13 giugno 20082
 Ratificato con strumento depositato dalla Svizzera il 15 ottobre 2008
 Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 13 agosto 2015)
+(Stato 16 agosto 2016)
 
 Gli Stati Parte al presente Protocollo,
 essendo parti del Protocollo per la repressione di atti illeciti contro la sicurezza delle
 piattaforme fisse situate sulla piattaforma continentale, concluso a Roma il 10 marzo
-19883,
-riconoscendo che le ragioni per le quali il Protocollo del 2005 relativo alla Convenzione4 per la repressione di atti illeciti contro la sicurezza della navigazione marittima è stato elaborato sono valide anche per le piattaforme fisse situate sulla piattaforma continentale,
+19883;
+riconoscendo che le ragioni per le quali il Protocollo del 2005 relativo alla Convenzione4 per la repressione di atti illeciti contro la sicurezza della navigazione marittima è stato elaborato sono valide anche per le piattaforme fisse situate sulla piattaforma continentale;
 tenendo conto delle disposizioni dei predetti Protocolli,
 hanno convenuto quanto segue:
 
@@ -39,9 +39,6 @@ contro la sicurezza delle piattaforme fisse situate sulla piattaforma continenta
 concluso a Roma il 10 marzo 1988.
 2. Per «Organizzazione» s’intende l’Organizzazione marittima internazionale.
 3. Per «Segretario generale» s’intende il Segretario generale dell’Organizzazione.
-Art. 2
-Sostituire il paragrafo 1 dell’articolo 1 del Protocollo del 1988 con il testo
-seguente:
 
 RU 2010 3345; FF 2008 985
 1
@@ -59,6 +56,9 @@ RS 0.747.712
 
 Navigazione
 
+Art. 2
+Sostituire il paragrafo 1 dell’articolo 1 del Protocollo del 1988 con il testo
+seguente:
 1. Le disposizioni dei paragrafi 1 c), d), e), f), g), h) e 2 a) dell’articolo 1, quelle
 degli articoli 2bis, 5, 5bis e 7 e quelle degli articoli 10–16, compresi gli articoli 11bis,
 11ter e 12bis della Convenzione per la repressione di atti illeciti contro la sicurezza
@@ -102,14 +102,14 @@ b)
 
 scarica da una piattaforma fissa idrocarburi, gas naturale liquefatto o altre
 sostanze nocive o potenzialmente pericolose che non sono contemplate nella
-lettera a) in quantità e concentrazioni tali da provocare o rischiare di provocare la morte o danni corporali o materiali gravi; o
 
 Repressione di atti illeciti contro la sicurezza delle piattaforme fisse
 situate sulla piattaforma continentale. Prot. del 2005
 
-c)
-
 0.747.711.1
+
+lettera a) in quantità e concentrazioni tali da provocare o rischiare di provocare la morte o danni corporali o materiali gravi; o
+c)
 
 minaccia di commettere uno qualsiasi dei reati menzionati nelle lettere a)
 o b), sia tale minaccia accompagnata o no, secondo la legislazione nazionale,
@@ -164,8 +164,6 @@ da un cittadino di tale Stato.
 
 2. Sostituire il paragrafo 3 dell’articolo 3 del Protocollo del 1988 con il testo
 seguente:
-3. Ogni Stato Parte che ha istituito la propria giurisdizione nei casi di cui al paragrafo 2 lo notifica al Segretario generale. Se in seguito detto Stato Parte annulla tale
-competenza, ne dà notifica al Segretario generale.
 
 3
 
@@ -173,6 +171,8 @@ competenza, ne dà notifica al Segretario generale.
 
 Navigazione
 
+3. Ogni Stato Parte che ha istituito la propria giurisdizione nei casi di cui al paragrafo 2 lo notifica al Segretario generale. Se in seguito detto Stato Parte annulla tale
+competenza, ne dà notifica al Segretario generale.
 3. Sostituire il paragrafo 4 dell’articolo 3 del Protocollo del 1988 con il testo
 seguente:
 4. Ogni Stato Parte adotta i provvedimenti necessari al fine di istituire la propria
@@ -215,17 +215,18 @@ alla sede dell’Organizzazione marittima internazionale. Esso rimane poi aperto
 l’adesione.
 2. Gli Stati possono esprimere il loro consenso ad essere vincolati dal presente
 Protocollo mediante:
-a)
 
 4
-
-la firma senza riserva per quanto riguarda la ratifica, l’accettazione o
-l’approvazione; oppure
 
 Repressione di atti illeciti contro la sicurezza delle piattaforme fisse
 situate sulla piattaforma continentale. Prot. del 2005
 
 0.747.711.1
+
+a)
+
+la firma senza riserva per quanto riguarda la ratifica, l’accettazione o
+l’approvazione; oppure
 
 b)
 
@@ -273,8 +274,6 @@ Revisione e modifica
 
 1. L’Organizzazione può convocare una Conferenza per la revisione o la modifica
 del presente Protocollo.
-2. Il Segretario generale convoca una conferenza degli Stati Parte al presente Protocollo per la revisione o l’adozione di emendamenti al presente Protocollo, a richiesta
-di un terzo degli Stati Parte che non sia inferiore a cinque.
 
 5
 
@@ -282,6 +281,8 @@ di un terzo degli Stati Parte che non sia inferiore a cinque.
 
 Navigazione
 
+2. Il Segretario generale convoca una conferenza degli Stati Parte al presente Protocollo per la revisione o l’adozione di emendamenti al presente Protocollo, a richiesta
+di un terzo degli Stati Parte che non sia inferiore a cinque.
 3. Ogni strumento di ratifica, accettazione, approvazione o adesione, depositato
 dopo la data di entrata in vigore di un emendamento al presente Protocollo si applica
 al Protocollo così come emendato.
@@ -323,7 +324,6 @@ In fede di che, i sottoscritti, a tal fine debitamente autorizzati dai loro risp
 Governi, hanno apposto la loro firma al presente Protocollo.
 Fatto a Londra il quattordici ottobre due mila cinque.
 (Seguono le firme)
-
 5
 
 6
@@ -335,13 +335,14 @@ situate sulla piattaforma continentale. Prot. del 2005
 
 0.747.711.1
 
-Campo d’applicazione il 13 agosto 20156
+Campo d’applicazione il 16 agosto 20166
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Algeria
+Antigua e Barbuda
 Arabia Saudita
 Austria
 Bulgaria
@@ -351,6 +352,7 @@ Cuba
 Dominicana, Repubblica
 Estonia
 Figi
+Germania
 Giamaica
 Gibuti
 Grecia
@@ -360,20 +362,23 @@ Marshall, Isole
 Mauritania
 Nauru
 Norvegia
-Paesi Bassia
+Paesi Bassi a
 Palau
 Panama
+Portogallo
 Qatar
 Saint Vincent e Grenadine
 San Marino
 Santa Lucia
 Spagna
+Stati Uniti d’America
 Svezia
 Svizzera
 Uruguay
 Vanuatu
 
 25 gennaio
+24 novembre
 31 luglio
 18 giugno
 7 ottobre
@@ -383,6 +388,7 @@ Vanuatu
 9 ottobre
 16 maggio
 21 maggio
+29 gennaio
 28 novembre
 23 aprile
 11 settembre
@@ -395,11 +401,13 @@ Vanuatu
 1° marzo
 29 settembre
 24 febbraio
+1° settembre
 10 gennaio
 5 luglio
 15 dicembre
 8 novembre
 16 aprile
+28 agosto
 22 settembre
 15 ottobre
 29 aprile
@@ -412,6 +420,7 @@ a
 Entrata in vigore
 
 2011 A
+2015
 2013 A
 2010
 2010
@@ -421,6 +430,7 @@ Entrata in vigore
 2010 A
 2008
 2008 A
+2016
 2013 A
 2014 A
 2013
@@ -433,17 +443,20 @@ Entrata in vigore
 2011 A
 2011 A
 2011 A
+2015 A
 2014 A
 2010
 2014 A
 2012 A
 2008
+2015
 2014
 2008 A
 2015 A
 2008 A
 
 25 aprile
+22 febbraio
 29 ottobre
 16 settembre
 5 gennaio
@@ -453,6 +466,7 @@ Entrata in vigore
 28 luglio
 28 luglio
 28 luglio
+28 aprile
 26 febbraio
 22 luglio
 10 dicembre
@@ -465,17 +479,20 @@ Entrata in vigore
 30 maggio
 28 dicembre
 25 maggio
+30 novembre
 10 aprile
 3 ottobre
 15 marzo
 6 febbraio
 28 luglio
+26 novembre
 21 dicembre
 28 luglio
 28 luglio
 28 luglio
 
 2011
+2016
 2013
 2010
 2011
@@ -485,6 +502,7 @@ Entrata in vigore
 2010
 2010
 2010
+2016
 2014
 2014
 2013
@@ -497,11 +515,13 @@ Entrata in vigore
 2011
 2011
 2011
+2015
 2014
 2010
 2015
 2013
 2010
+2015
 2014
 2010
 2015
@@ -509,14 +529,7 @@ Entrata in vigore
 
 Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e Saba).
 
-RU 2010 3345, 2011 3821, 2014 767 e 2015 2931.
+RU 2010 3345, 2011 3821, 2014 767, 2015 2931 e 2016 3007.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
 
 7
-
-0.747.711.1
-
-8
-
-Navigazione
