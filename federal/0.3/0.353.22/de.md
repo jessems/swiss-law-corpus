@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage)"
 lang: "de"
-version: "2014-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20140429/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20140429-de-pdf-a.pdf"
+version: "2016-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20160817/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20160817-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Schweizerische Ratifikationsurkunde hinterlegt am 23. September 2003
 Für die Schweiz in Kraft getreten am 23. Oktober 2003
 
-(Stand am 29. April 2014)
+(Stand am 17. August 2016)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -41,7 +41,7 @@ die freundschaftlichen Beziehungen zwischen den Staaten und den Völkern gefähr
 unmissverständlich als kriminell und nicht zu rechtfertigen verurteilen,
 im Hinblick darauf, dass die Staaten in der Erklärung über Massnahmen zur Beseitigung des internationalen Terrorismus auch aufgefordert werden, den Anwendungsbereich der bestehenden völkerrechtlichen Bestimmungen über die Verhütung,
 Bekämpfung und Beseitigung des Terrorismus in allen seinen Arten und Erscheinungsformen dringend zu überprüfen, um sicherzustellen, dass es einen umfassenden rechtlichen Rahmen gibt, der alle Aspekte der Frage erfasst,
-unter Hinweis auf Absatz 3 Buchstabe f der Resolution 51/210 der Generalversammlung vom 17. Dezember 1996, in der die Versammlung alle Staaten aufgefordert hat,
+
 AS 2004 2535; BBl 2002 5390
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -57,6 +57,7 @@ SR 0.120
 
 Auslieferung
 
+unter Hinweis auf Absatz 3 Buchstabe f der Resolution 51/210 der Generalversammlung vom 17. Dezember 1996, in der die Versammlung alle Staaten aufgefordert hat,
 Massnahmen zu ergreifen, um durch geeignete innerstaatliche Massnahmen die
 Finanzierung von Terroristen und terroristischen Organisationen zu verhindern und
 zu bekämpfen, gleichviel ob diese unmittelbar oder mittelbar durch Organisationen
@@ -83,19 +84,19 @@ sowie im Hinblick darauf, dass die bestehenden multilateralen Rechtsinstrumente
 diese Finanzierung nicht ausdrücklich behandeln,
 in der Überzeugung, dass es dringend notwendig ist, die internationale Zusammenarbeit zwischen den Staaten bei der Ausarbeitung und Annahme wirksamer Massnahmen zur Verhütung der Finanzierung des Terrorismus sowie zu deren Bekämpfung durch die Strafverfolgung und die Bestrafung der Urheber zu verstärken,
 sind wie folgt übereingekommen:
+
 Art. 1
 Im Sinne dieses Übereinkommens bedeutet der Ausdruck
 1. «finanzielle Mittel» Vermögenswerte jeder Art, materielle oder immaterielle,
 bewegliche oder unbewegliche, wie auch immer diese erworben wurden, sowie
-rechtserhebliche Schriftstücke oder Urkunden jedweder, einschliesslich elektronischer oder digitaler, Form, die das Recht auf solche Vermögenswerte oder Rechte
-daran belegen, darunter, ohne darauf beschränkt zu sein, Bankkredite, Reiseschecks,
-
-2
+rechtserhebliche Schriftstücke oder Urkunden jedweder, einschliesslich elektroni2
 
 Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 0.353.22
 
+scher oder digitaler, Form, die das Recht auf solche Vermögenswerte oder Rechte
+daran belegen, darunter, ohne darauf beschränkt zu sein, Bankkredite, Reiseschecks,
 Bankschecks, Zahlungsanweisungen, Aktien, Wertpapiere, Schuldverschreibungen,
 Wechsel und Akkreditive;
 2. «staatliche oder öffentliche Einrichtung» alle ständigen oder nichtständigen
@@ -135,8 +136,6 @@ Ist ein Vertragsstaat nicht mehr Vertragspartei eines in der Anlage aufgeführte
 Erklärung nach diesem Artikel abgeben.
 
 3. Die tatsächliche Verwendung der finanziellen Mittel zur Begehung einer in Absatz 1 Buchstabe a oder b genannten Straftat ist nicht Voraussetzung für die Einstufung einer Handlung als Straftat im Sinne von Absatz 1.
-4. Eine Straftat begeht auch, wer versucht, eine in Absatz 1 genannte Straftat zu
-begehen.
 
 3
 
@@ -144,6 +143,8 @@ begehen.
 
 Auslieferung
 
+4. Eine Straftat begeht auch, wer versucht, eine in Absatz 1 genannte Straftat zu
+begehen.
 5. Eine Straftat begeht ferner, wer
 a)
 
@@ -495,11 +496,10 @@ lassen; dazu gehören auch Angaben über den Namen des Kunden, die
 Rechtsform, die Adresse, die Geschäftsführer und über Bestimmungen
 über die Befugnis, für die juristische Person Verpflichtungen einzugehen;
 iii) Vorschriften zu erlassen, durch welche die Finanzinstitute verpflichtet
-werden, den zuständigen Behörden umgehend alle komplexen, ungewöhnlich umfangreichen Geschäfte sowie alle ungewöhnlichen Geschäftsschemen zu melden, die keinen erkennbaren wirtschaftlichen
-oder offenkundig rechtmässigen Zweck haben, ohne dabei befürchten
-zu müssen, dass sie, wenn sie, ihren Verdacht in gutem Glauben melden, dafür wegen Nichtbeachtung einer Beschränkung der Offenlegung
-von Informationen strafrechtlich oder zivilrechtlich zur Verantwortung
-gezogen werden;
+werden, den zuständigen Behörden umgehend alle komplexen, ungewöhnlich umfangreichen Geschäfte sowie alle ungewöhnlichen Geschäftsschemen zu melden, die keinen erkennbaren wirtschaftlichen oder offenkundig rechtmässigen Zweck haben, ohne dabei befürchten zu
+müssen, dass sie, wenn sie, ihren Verdacht in gutem Glauben melden,
+dafür wegen Nichtbeachtung einer Beschränkung der Offenlegung von
+Informationen strafrechtlich oder zivilrechtlich zur Verantwortung gezogen werden;
 iv) die Finanzinstitute zu verpflichten, alle erforderlichen Unterlagen über
 Inlands- wie auch Auslandsgeschäfte mindestens fünf Jahre lang aufzubewahren.
 
@@ -720,17 +720,17 @@ SR 0.353.21
 
 Auslieferung
 
-Geltungsbereich am 29. April 201413
+Geltungsbereich am 17. August 201613
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
 Afghanistan
 Ägypten*
-Äthiopien*
 Albanien
 Algerien*
 Andorra*
@@ -740,6 +740,7 @@ Antigua und Barbuda
 Argentinien*
 Armenien
 Aserbaidschan
+Äthiopien*
 Australien**
 Bahamas*
 Bahrain*
@@ -766,13 +767,10 @@ Costa Rica
 Côte d’Ivoire
 Dänemark* ** a
 Deutschland**
-Dominica
 
 24. September 2003 B
 1. März
 2005
-20. März
-2012 B
 10. April
 2002
 8. November 2001
@@ -790,6 +788,8 @@ Dominica
 2004
 26. Oktober
 2001
+20. März
+2012 B
 26. September 2002
 1. November 2005
 21. September 2004
@@ -833,14 +833,11 @@ Dominica
 2002
 17. Juni
 2004
-24. September 2004 B
 
 24. Oktober
 2003
 31. März
 2005
-19. April
-2012
 10. Mai
 2002
 10. April
@@ -857,6 +854,8 @@ Dominica
 2004
 10. April
 2002
+19. April
+2012
 26. Oktober
 2002
 1. Dezember 2005
@@ -903,16 +902,13 @@ Dominica
 26. September 2002
 17. Juli
 2004
-24. Oktober
-2004
 
 13
 
 16
 
-AS 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665, 2011
-4611, 2013 1323 und 2014 1017. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665,
+2011 4611, 2013 1323, 2014 1017 und 2016 3093. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
@@ -922,9 +918,11 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador*
@@ -934,6 +932,7 @@ Fidschi
 Finnland**
 Frankreich* **
 Gabun
+Gambia
 Georgien*
 Ghana
 Grenada
@@ -966,11 +965,8 @@ Kenia
 Kirgisistan
 Kiribati
 Kolumbien*
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)*
 
+24. September 2004 B
 4. September 2008
 13. März
 2006
@@ -987,6 +983,8 @@ Korea (Nord-)*
 2002
 10. März
 2005
+8. Juli
+2015 B
 27. September 2002
 6. September 2002
 13. Dezember 2001 B
@@ -1041,14 +1039,9 @@ Korea (Nord-)*
 2003 B
 15. September 2005
 14. September 2004
-25. September 2003
-20. April
-2007
-28. Oktober
-2005
-25. Juli
-2013
 
+24. Oktober
+2004
 4. Oktober
 2008
 12. April
@@ -1067,6 +1060,8 @@ Korea (Nord-)*
 2002
 9. April
 2005
+7. August
+2015
 27. Oktober
 2002
 6. Oktober
@@ -1128,13 +1123,7 @@ Korea (Nord-)*
 2005
 14. Oktober
 2004
-25. Oktober
-2003
-20. Mai
-2007
-27. November 2005
-24. August
-2013
+
 17
 
 0.353.22
@@ -1145,9 +1134,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)*
 Korea (Süd-)
 Kroatien*
 Kuba*
@@ -1187,13 +1181,14 @@ Nicaragua*
 Niederlande* ** c
 Aruba*
 Curaçao*
-Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)*
-Sint Maarten*
-Niger
-Nigeria
-Niue
 
+25. September 2003
+20. April
+2007
+28. Oktober
+2005
+25. Juli
+2013
 17. Februar
 2004
 1. Dezember 2003
@@ -1258,6 +1253,13 @@ Niue
 22. März
 2010
 
+25. Oktober
+2003
+20. Mai
+2007
+27. November 2005
+24. August
+2013
 18. März
 2004
 31. Dezember 2003
@@ -1327,41 +1329,18 @@ Niue
 22. März
 2010
 
-22. März
-2010
-22. März
-2010
-30. September 2004 B
-16. Juni
-2003
-22. Juni
-2009 B
-
-22. März
-22. März
-30. Oktober
-16. Juli
-22. Juli
-
 18
-
-2010
-2010
-2004
-2003
-2009
 
 Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
-0.353.22
-
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)*
+Sint Maarten*
+Niger
+Nigeria
+Niue
 Norwegen* **
 Oman*
 Österreich**
@@ -1375,7 +1354,7 @@ Philippinen*
 Polen**
 Portugal**
 Ruanda
-Rumänien*
+Rumänien* **
 Russland*
 São Tomé und Príncipe
 Salomoninseln
@@ -1399,15 +1378,24 @@ St. Lucia*
 St. Vincent und die Grenadinen*
 Südafrika
 Sudan
-Suriname*
-Swasiland
-Syrien*
-Tadschikistan
-Tansania
-Thailand*
-Togo
-Tonga
 
+0.353.22
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+22. März
+2010
+22. März
+2010
+30. September 2004 B
+16. Juni
+2003
+22. Juni
+2009 B
 15. Juli
 2002
 10. November 2011 B
@@ -1464,21 +1452,17 @@ Tonga
 2003
 5. Mai
 2003
-19. Juli
-2013 B
-4. April
-2003 B
-24. April
-2005 B
-16. Juli
-2004
-22. Januar
-2003 B
-29. September 2004
-10. März
-2003
-9. Dezember 2002 B
 
+22. März
+2010
+22. März
+2010
+30. Oktober
+2004
+16. Juli
+2003
+22. Juli
+2009
 14. August
 2002
 10. Dezember 2011
@@ -1546,22 +1530,7 @@ Tonga
 2003
 4. Juni
 2003
-18. August
-2013
-4. Mai
-2003
-24. Mai
-2005
-15. August
-2004
-21. Februar
-2003
-29. Oktober
-2004
-9. April
-2003
-8. Januar
-2003
+
 19
 
 0.353.22
@@ -1572,16 +1541,26 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Suriname*
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
+Thailand*
+Timor-Leste
+Togo
+Tonga
 Trinidad und Tobago*
 Tschechische Republik**
 Tunesien*
 Türkei*
 Turkmenistan
 Uganda
-Ukraine
+Ukraine*
 Ungarn* **
 Uruguay
 Usbekistan
@@ -1590,6 +1569,8 @@ Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten* **
 Vereinigtes Königreich**
+Anguilla
+Bermudas
 Britische Jungferninseln
 Guernsey
 Insel Man
@@ -1598,6 +1579,22 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern*
 
+19. Juli
+2013 B
+4. April
+2003 B
+24. April
+2005 B
+16. Juli
+2004
+22. Januar
+2003 B
+29. September 2004
+27. Mai
+2014 B
+10. März
+2003
+9. Dezember 2002 B
 23. September 2009 B
 27. Dezember 2005
 10. Juni
@@ -1622,6 +1619,10 @@ Zypern*
 2002
 7. März
 2001
+20. April
+2015
+3. Oktober
+2014
 17. Mai
 2012
 25. September 2008
@@ -1632,6 +1633,24 @@ Zypern*
 2008
 30. November 2001
 
+18. August
+2013
+4. Mai
+2003
+24. Mai
+2005
+15. August
+2004
+21. Februar
+2003
+29. Oktober
+2004
+26. Juni
+2014
+9. April
+2003
+8. Januar
+2003
 23. Oktober
 2009
 26. Januar
@@ -1659,6 +1678,10 @@ Zypern*
 2002
 10. April
 2002
+20. April
+2015
+3. Oktober
+2014
 16. Juni
 2012
 25. September 2008
@@ -1671,24 +1694,16 @@ Zypern*
 10. April
 2002
 
-*
-**
-
-a
-b
-c
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
+a Das Übereink. gilt nicht für die Färöer und für Grönland.
+b Das Übereink. gilt nicht für Tokelau.
+c Für das Königreich in Europa.
 
 20
-
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Das Übereink. gilt nicht für die Färöer und für Grönland.
-Das Übereink. gilt nicht für Tokelau.
-Für das Königreich in Europa.
 
 Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 

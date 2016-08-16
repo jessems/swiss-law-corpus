@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convenzione internazionale del 9 dicembre 1999 per la repressione del finanziamento del terrorismo (con all.)"
 lang: "it"
-version: "2014-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20140429/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20140429-it-pdf-a.pdf"
+version: "2016-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20160817/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20160817-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,33 +20,33 @@ Approvata dall’Assemblea federale il 12 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 Entrata in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 29 aprile 2014)
+(Stato 17 agosto 2016)
 
 Preambolo
 Gli Stati Parte della presente Convenzione,
 avendo presenti gli obiettivi e i principi della Carta delle Nazioni Unite3 relativi al
 mantenimento della pace e della sicurezza internazionali nonché allo sviluppo di
-relazioni di buon vicinato, di amicizia e di cooperazione tra gli Stati,
-profondamente preoccupati dal moltiplicarsi, in tutto il mondo, degli atti di terrorismo in ogni sua forma e manifestazione,
+relazioni di buon vicinato, di amicizia e di cooperazione tra gli Stati;
+profondamente preoccupati dal moltiplicarsi, in tutto il mondo, degli atti di terrorismo in ogni sua forma e manifestazione;
 ricordando la Dichiarazione del cinquantesimo anniversario dell’Organizzazione
 delle Nazioni Unite, che figura nella risoluzione 50/6 dell’Assemblea generale del
-24 ottobre 1995,
+24 ottobre 1995;
 ricordando altresì tutte le risoluzioni dell’Assemblea generale in materia, in particolare la risoluzione 49/60 del 9 dicembre 1994 ed il relativo allegato che riproduce la
 Dichiarazione sulle misure volte ad eliminare il terrorismo internazionale, nella
 quale gli Stati Membri dell’Organizzazione delle Nazioni Unite hanno solennemente
 ribadito la loro categorica condanna, in quanto criminali ed ingiustificabili, di tutti
 gli atti, metodi e prassi terroristiche ovunque avvengano ed a prescindere da chi ne
 siano gli autori, in particolare di quelli che mettono a repentaglio le relazioni amichevoli fra gli Stati ed i popoli e minacciano l’integrità territoriale e la sicurezza
-degli Stati,
+degli Stati;
 notando che nella Dichiarazione sulle misure volte ad eliminare il terrorismo internazionale, l’Assemblea ha inoltre incoraggiato gli Stati ad esaminare con urgenza la
 portata delle disposizioni giuridiche internazionali in vigore concernenti la prevenzione, la repressione e l’eliminazione del terrorismo in tutte le sue forme e manifestazioni, per accertare che esista un quadro giuridico generale che includa tutti gli
-aspetti della questione,
+aspetti della questione;
 ricordando la risoluzione 51/210 dell’Assemblea Generale, in data 17 dicembre
 1996, al cui comma f) paragrafo 3 l’Assemblea invita gli Stati a prendere provvedimenti per prevenire ed impedire, con adeguati mezzi interni, il finanziamento di
+terroristi o di organizzazioni terroristiche, che abbia luogo sia direttamente sia
 RU 2004 2535; FF 2002 4815
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 lett. a del DF del 12 mar. 2003 (RU 2004 2519).
 3
@@ -58,30 +58,30 @@ RS 0.120
 
 Estradizione
 
-terroristi o di organizzazioni terroristiche, che abbia luogo sia direttamente sia
 indirettamente per il tramite di organizzazioni aventi anche, o che pretendono di
 avere, uno scopo di beneficenza, culturale o sociale o che sono altresì implicate in
 attività illegali quali il traffico illecito di armi, il traffico di stupefacenti e
 l’estorsione di fondi, ivi compreso lo sfruttamento di persone in vista di finanziare
 attività terroristiche e considerare, se del caso, l’opportunità di adottare una regolamentazione per prevenire e impedire i movimenti dei fondi sospettati di essere
 destinati a fini terroristici, senza tuttavia ostacolare in alcun modo la libertà di circolazione dei capitali legittimi, intensificando gli scambi d’informazioni sui movimenti
-internazionali di tali fondi,
+internazionali di tali fondi;
 ricordando altresì la risoluzione 52/165 dell’Assemblea Generale in data 15 dicembre 1997, con la quale l’Assemblea ha invitato gli Stati a considerare in particolare
 l’attuazione di misure quali quelle enumerate ai commi a)–f) del paragrafo 3 della
-risoluzione 51/210 di detta Assemblea del 17 dicembre 1996,
+risoluzione 51/210 di detta Assemblea del 17 dicembre 1996;
 ricordando inoltre la risoluzione 53/108 dell’Assemblea Generale, in data 8 dicembre 1998, con la quale l’Assemblea ha deciso che il Comitato speciale istituito
 mediante la risoluzione 51/210 del 17 dicembre 1996, avrebbe elaborato un progetto
 di convenzione internazionale per la repressione del finanziamento del terrorismo, al
-fine di completare gli strumenti internazionali esistenti che riguardano il terrorismo,
+fine di completare gli strumenti internazionali esistenti che riguardano il terrorismo;
 considerando che il finanziamento del terrorismo è un argomento che preoccupa
-profondamente l’intera comunità internazionale,
+profondamente l’intera comunità internazionale;
 notando che il numero e la gravità degli atti di terrorismo internazionale sono in
-funzione delle risorse finanziarie che i terroristi possono ottenere,
-notando altresì che gli strumenti giuridici multilaterali esistenti non trattano espressamente il finanziamento del terrorismo,
+funzione delle risorse finanziarie che i terroristi possono ottenere;
+notando altresì che gli strumenti giuridici multilaterali esistenti non trattano espressamente il finanziamento del terrorismo;
 convinti dell’urgente necessità di rafforzare la cooperazione internazionale fra gli
 Stati in vista dell’elaborazione e dell’adozione di misure efficaci volte a prevenire il
 finanziamento del terrorismo ed a reprimerlo perseguendo e punendo gli autori,
 hanno convenuto quanto segue:
+
 Art. 1
 Ai fini della presente Convenzione:
 1. Per «fondi» s’intendono beni di ogni genere, materiali o immateriali, mobili o
@@ -90,22 +90,21 @@ proprietà o un interesse su questi beni, e in particolare crediti bancari, asse
 viaggio, assegni bancari, vaglia, azioni, titoli, obbligazioni, cambiali e lettere di
 credito, tale enumerazione non essendo esauriente.
 2. Per «installazione governativa o pubblica» s’intende qualsiasi installazione o
-mezzo di trasporto di tipo permanente o temporaneo, utilizzato o occupato dai
-rappresentanti di uno Stato, da membri del governo, del parlamento o della magistratura o dagli agenti o dal personale di uno Stato o di qualsiasi altra autorità o ente
-2
+mezzo di trasporto di tipo permanente o temporaneo, utilizzato o occupato dai rappresentanti di uno Stato, da membri del governo, del parlamento o della magistratura
+o dagli agenti o dal personale di uno Stato o di qualsiasi altra autorità o ente pubbli2
 
 Repressione del finanziamento del terrorismo. Conv. internazionale
 
 0.353.22
 
-pubblico, ovvero dagli agenti o dal personale di un’organizzazione intergovernativa,
+co, ovvero dagli agenti o dal personale di un’organizzazione intergovernativa,
 nell’ambito delle loro funzioni ufficiali.
 3. Per «proventi» s’intendono tutti i fondi ricavati, direttamente o indirettamente,
 dalla perpetrazione di un reato quale previsto all’articolo 2, o ottenuti direttamente o
 indirettamente, attraverso la perpetrazione di tale reato.
 Art. 2
-1. Commette reato ai sensi della presente Convenzione ogni persona che, con qualsiasi mezzo, direttamente o indirettamente, illecitamente e deliberatamente fornisce o
-raccoglie fondi nell’intento di vederli utilizzati, o sapendo che saranno utilizzati, in
+1. Commette reato ai sensi della presente Convenzione ogni persona che, con qualsiasi mezzo, direttamente o indirettamente, illecitamente e deliberatamente fornisce
+o raccoglie fondi nell’intento di vederli utilizzati, o sapendo che saranno utilizzati, in
 tutto o in parte, al fine di commettere:
 a)
 
@@ -139,8 +138,7 @@ del presente articolo.
 5. Commette altresì reato chiunque:
 a)
 
-partecipa in quanto complice ad un reato ai sensi dei paragrafi 1 o 4 del
-presente articolo;
+partecipa in quanto complice ad un reato ai sensi dei paragrafi 1 o 4 del presente articolo;
 
 b)
 
@@ -182,15 +180,13 @@ considerare reati, secondo il proprio diritto interno, i reati di cui all’arti
 
 b)
 
-punire tali reati mediante pene appropriate, in considerazione della loro
-gravità.
+punire tali reati mediante pene appropriate, in considerazione della loro gravità.
 
 Art. 5
 1. Ogni Stato Parte, in conformità ai principi del suo diritto interno, adotta le misure
 necessarie affinché sia coinvolta la responsabilità di una persona giuridica ubicata
-sul suo territorio o istituita sotto il dominio della sua legislazione, quando una
-persona responsabile della direzione o del controllo di tale persona giuridica ha, in
-tale qualità, commesso un reato di cui all’articolo 2. Tale responsabilità può essere
+sul suo territorio o istituita sotto il dominio della sua legislazione, quando una persona responsabile della direzione o del controllo di tale persona giuridica ha, in tale
+qualità, commesso un reato di cui all’articolo 2. Tale responsabilità può essere
 penale, civile o amministrativa.
 2. Tale responsabilità è coinvolta, senza pregiudizio della responsabilità penale delle
 persone fisiche che hanno commesso i reati.
@@ -233,8 +229,7 @@ reati se:
 a)
 
 il reato aveva come scopo, o ha avuto come risultato, la perpetrazione di un
-reato di cui all’articolo 2, paragrafo 1, commi a) o b) sul suo territorio o
-contro un suo cittadino;
+reato di cui all’articolo 2, paragrafo 1, commi a) o b) sul suo territorio o contro un suo cittadino;
 
 b)
 
@@ -579,8 +574,7 @@ sono entrati in vigore;
 
 c)
 
-sono stati oggetto della ratifica, dell’accettazione, dell’approvazione o
-dell’adesione di almeno 22 Stati Parte alla presente Convenzione.
+sono stati oggetto della ratifica, dell’accettazione, dell’approvazione o dell’adesione di almeno 22 Stati Parte alla presente Convenzione.
 
 2. Dopo l’entrata in vigore della presente Convenzione, ogni Stato Parte può proporre un tale emendamento. Ogni proposta di emendamento è comunicata per scritto al
 depositario, il quale informa tutti gli Stati Parte sulle proposte che sono conformi
@@ -642,6 +636,7 @@ certificata conforme a tutti gli Stati.
 In fede di che, i sottoscritti, a tal fine debitamente autorizzati dai rispettivi Governi,
 hanno firmato la presente Convenzione, che è stata aperta alla firma a New York il
 10 gennaio 2000.
+
 (Seguono le firme)
 
 13
@@ -725,7 +720,7 @@ RS 0.353.21
 
 Repressione del finanziamento del terrorismo. Conv. internazionale
 
-Campo d’applicazione il 29 aprile 201413
+Campo d’applicazione il 17 agosto 201613
 Stati partecipanti
 
 Ratifica
@@ -768,6 +763,7 @@ Cile*
 Cina*
 Hong Kong*
 Macao*
+Cipro*
 
 24 settembre
 10 aprile
@@ -806,6 +802,7 @@ Macao*
 19 aprile
 19 aprile
 19 aprile
+30 novembre
 
 13
 
@@ -848,6 +845,7 @@ Entrata in vigore
 2006
 2006
 2006
+2001
 
 24 ottobre
 10 maggio
@@ -886,6 +884,7 @@ Entrata in vigore
 19 maggio
 19 maggio
 19 maggio
+10 aprile
 
 2003
 2002
@@ -924,9 +923,10 @@ Entrata in vigore
 2006
 2006
 2006
+2002
 
 RU 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665, 2011
-4611, 2013 1323 e 2014 1017.
+4611, 2013 1323, 2014 1017 e 2016 3093.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -941,7 +941,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Cipro*
 Colombia*
 Comore
 Congo (Brazzaville)
@@ -966,6 +965,7 @@ Filippine*
 Finlandia**
 Francia* **
 Gabon
+Gambia
 Georgia*
 Germania**
 Ghana
@@ -985,8 +985,8 @@ Honduras
 India
 Indonesia*
 Iraq
+Irlanda**
 
-30 novembre
 14 settembre
 25 settembre
 20 aprile
@@ -1011,6 +1011,7 @@ Iraq
 28 giugno
 7 gennaio
 10 marzo
+8 luglio
 27 settembre
 17 giugno
 6 settembre
@@ -1030,12 +1031,12 @@ Iraq
 22 aprile
 29 giugno
 16 novembre
+30 giugno
 
 16
 
 Entrata in vigore
 
-2001
 2004
 2003
 2007
@@ -1060,6 +1061,7 @@ Entrata in vigore
 2002
 2002
 2005
+2015 A
 2002
 2004
 2002
@@ -1079,8 +1081,8 @@ Entrata in vigore
 2003
 2006
 2012 A
+2005
 
-10 aprile
 14 ottobre
 25 ottobre
 20 maggio
@@ -1105,6 +1107,7 @@ Entrata in vigore
 28 luglio
 10 aprile
 9 aprile
+7 agosto
 27 ottobre
 17 luglio
 6 ottobre
@@ -1124,8 +1127,8 @@ Entrata in vigore
 22 maggio
 29 luglio
 16 dicembre
+30 luglio
 
-2002
 2004
 2003
 2007
@@ -1150,6 +1153,7 @@ Entrata in vigore
 2002
 2002
 2005
+2015
 2002
 2004
 2002
@@ -1169,6 +1173,7 @@ Entrata in vigore
 2003
 2006
 2012
+2005
 
 0.353.22
 
@@ -1179,7 +1184,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Irlanda**
 Islanda*
 Isole Cook*
 Isole Marshall
@@ -1223,8 +1227,9 @@ Nicaragua*
 Niger
 Nigeria
 Niue
+Norvegia* **
+Nuova Zelanda* b
 
-30 giugno
 15 aprile
 4 marzo
 27 gennaio
@@ -1268,10 +1273,11 @@ Niue
 30 settembre
 16 giugno
 22 giugno
+15 luglio
+4 novembre
 
 Entrata in vigore
 
-2005
 2002
 2004
 2003 A
@@ -1315,8 +1321,9 @@ Entrata in vigore
 2004 A
 2003
 2009 A
+2002
+2002
 
-30 luglio
 15 maggio
 3 aprile
 26 febbraio
@@ -1360,8 +1367,9 @@ Entrata in vigore
 30 ottobre
 16 luglio
 22 luglio
+14 agosto
+4 dicembre
 
-2005
 2002
 2004
 2003
@@ -1405,7 +1413,8 @@ Entrata in vigore
 2004
 2003
 2009
-
+2002
+2002
 17
 
 0.353.22
@@ -1417,8 +1426,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Norvegia* **
-Nuova Zelanda* b
 Oman*
 Paesi Bassi* ** c
 Aruba*
@@ -1436,12 +1443,14 @@ Polonia**
 Portogallo**
 Qatar*
 Regno Unito**
+Anguilla
+Bermuda
 Guernesey
 Isola di Man
 Jersey
 Vergini Britanniche, Isole
 Repubblica Centrafricana
-Romania*
+Romania* **
 Ruanda
 Russia*
 Saint Kitts e Nevis
@@ -1461,30 +1470,23 @@ Siria*
 Slovacchia* **
 Slovenia
 Spagna* **
+Sri Lanka
 
-15 luglio
-4 novembre
 10 novembre
 7 febbraio
 23 marzo
 22 marzo
 
-2002
-2002
 2011 A
 2002
 2005
 2010
 
-14 agosto
-4 dicembre
 10 dicembre
 10 aprile
 23 marzo
 22 marzo
 
-2002
-2002
 2011
 2002
 2005
@@ -1502,6 +1504,8 @@ Spagna* **
 18 ottobre
 27 giugno
 7 marzo
+20 aprile
+3 ottobre
 25 settembre
 25 settembre
 25 settembre
@@ -1527,6 +1531,7 @@ Spagna* **
 13 settembre
 23 settembre
 9 aprile
+8 settembre
 
 2010
 2010
@@ -1540,6 +1545,8 @@ Spagna* **
 2002
 2008 A
 2001
+2015
+2014
 2008
 2008
 2008
@@ -1565,6 +1572,7 @@ Spagna* **
 2002
 2004
 2002
+2000
 
 22 marzo
 22 marzo
@@ -1578,6 +1586,8 @@ Spagna* **
 17 novembre
 27 luglio
 10 aprile
+20 aprile
+3 ottobre
 25 settembre
 25 settembre
 25 settembre
@@ -1603,6 +1613,7 @@ Spagna* **
 13 ottobre
 23 ottobre
 9 maggio
+10 aprile
 
 2010
 2010
@@ -1616,6 +1627,8 @@ Spagna* **
 2002
 2008
 2002
+2015
+2014
 2008
 2008
 2008
@@ -1641,6 +1654,7 @@ Spagna* **
 2002
 2004
 2002
+2002
 
 18
 
@@ -1655,7 +1669,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Sri Lanka
 Stati Uniti* **
 Sudafrica
 Sudan
@@ -1666,13 +1679,14 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia*
+Timor Est
 Togo
 Tonga
 Trinidad e Tobago*
 Tunisia*
 Turchia*
 Turkmenistan
-Ucraina
+Ucraina*
 Uganda
 Ungheria* **
 Uruguay
@@ -1683,7 +1697,6 @@ Vietnam*
 Yemen*
 Zimbabwe*
 
-8 settembre
 26 giugno
 1° maggio
 5 maggio
@@ -1694,6 +1707,7 @@ Zimbabwe*
 16 luglio
 22 gennaio
 29 settembre
+27 maggio
 10 marzo
 9 dicembre
 23 settembre
@@ -1713,7 +1727,6 @@ Zimbabwe*
 
 Entrata in vigore
 
-2000
 2002
 2003
 2003
@@ -1724,6 +1737,7 @@ Entrata in vigore
 2004
 2003 A
 2004
+2014 A
 2003
 2002 A
 2009 A
@@ -1741,7 +1755,6 @@ Entrata in vigore
 2010 A
 2013 A
 
-10 aprile
 26 luglio
 31 maggio
 4 giugno
@@ -1752,6 +1765,7 @@ Entrata in vigore
 15 agosto
 21 febbraio
 29 ottobre
+26 giugno
 9 aprile
 8 gennaio
 23 ottobre
@@ -1770,7 +1784,6 @@ Entrata in vigore
 1° marzo
 
 2002
-2002
 2003
 2003
 2013
@@ -1780,6 +1793,7 @@ Entrata in vigore
 2004
 2003
 2004
+2014
 2003
 2003
 2009
@@ -1798,17 +1812,15 @@ Entrata in vigore
 2013
 
 * Riserve e dichiarazioni.
-** Obiezioni
+** Obiezioni.
 Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle
-della Svizzera. Il testo, in francese e inglese, può essere consultato all’indirizzo:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a
-La Conv. non s’applica né alle Isole Faeröer né alla Groenlandia.
-b
-La Conv. non vale per Tokelau.
-c
-Per il Regno in Europa.
+della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
+a La Conv. non s’applica né alle Isole Faeröer né alla Groenlandia.
+b La Conv. non vale per Tokelau.
+c Per il Regno in Europa.
 
 Obiezione
 Obiezione della Svizzera riguardo alla riserva della Namibia
