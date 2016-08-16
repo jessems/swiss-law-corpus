@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convention internationale du 9 décembre 1999 pour la répression du financement du terrorisme (avec annexe)"
 lang: "fr"
-version: "2014-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20140429/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20140429-fr-pdf-a.pdf"
+version: "2016-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20160817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20160817-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,15 +20,15 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 29
+(Etat le 17
 
-avril 2014)
+août 2016)
 
 Préambule
-Les Etats parties à la présente Convention,
+Les États parties à la présente Convention,
 ayant à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le
 maintien de la paix et de la sécurité internationales et le développement des relations
-de bon voisinage, d’amitié et de coopération entre les Etats,
+de bon voisinage, d’amitié et de coopération entre les États,
 profondément préoccupés par la multiplication, dans le monde entier, des actes de
 terrorisme sous toutes ses formes et manifestations,
 rappelant la Déclaration du cinquantième anniversaire de l’Organisation des Nations
@@ -36,16 +36,15 @@ Unies, qui figure dans la résolution 50/6 de l’Assemblée générale du 24 oc
 1995,
 rappelant également toutes les résolutions de l’Assemblée générale en la matière,
 notamment la résolution 49/60 du 9 décembre 1994 et son annexe reproduisant la
-Déclaration sur les mesures visant à éliminer le terrorisme international, dans laquelle les Etats Membres de l’Organisation des Nations Unies ont réaffirmé solennellement qu’ils condamnaient catégoriquement comme criminels et injustifiables
+Déclaration sur les mesures visant à éliminer le terrorisme international, dans laquelle les États Membres de l’Organisation des Nations Unies ont réaffirmé solennellement qu’ils condamnaient catégoriquement comme criminels et injustifiables
 tous les actes, méthodes et pratiques terroristes, où qu’ils se produisent et quels
 qu’en soient les auteurs, notamment ceux qui compromettent les relations amicales
-entre les Etats et les peuples et menacent l’intégrité territoriale et la sécurité des
-Etats,
-notant que dans la Déclaration sur les mesures visant à éliminer le terrorisme international, l’Assemblée a également encouragé les Etats à examiner d’urgence la portée des dispositions juridiques internationales en vigueur qui concernent la prévention, la répression et l’élimination du terrorisme sous toutes ses formes et manifestations, afin de s’assurer qu’il existe un cadre juridique général couvrant tous les aspects de la question,
+entre les États et les peuples et menacent l’intégrité territoriale et la sécurité des
+États,
+notant que dans la Déclaration sur les mesures visant à éliminer le terrorisme international, l’Assemblée a également encouragé les États à examiner d’urgence la portée des dispositions juridiques internationales en vigueur qui concernent la prévention, la répression et l’élimination du terrorisme sous toutes ses formes et manifestations, afin de s’assurer qu’il existe un cadre juridique général couvrant tous les aspects de la question,
 rappelant la résolution 51/210 de l’Assemblée générale, en date du 17 décembre
-1996, à l’al. f) du par. 3 de laquelle l’Assemblée a invité les Etats à prendre des mesures pour prévenir et empêcher, par les moyens internes appropriés, le financement
+1996, à l’al. f) du par. 3 de laquelle l’Assemblée a invité les États à prendre des mesures pour prévenir et empêcher, par les moyens internes appropriés, le financement
 de terroristes ou d’organisations terroristes, qu’il s’effectue soit de manière directe,
-soit indirectement par l’intermédiaire d’organisations qui ont aussi ou prétendent
 RO 2004 2535; FF 2002 5014
 1
 Art. 1 al. 1 let. a de l’AF du 12 mars 2003 (RO 2004 2519)
@@ -58,13 +57,14 @@ RS 0.120
 
 Extradition
 
+soit indirectement par l’intermédiaire d’organisations qui ont aussi ou prétendent
 avoir un but caritatif, culturel ou social, ou qui sont également impliquées dans des
 activités illégales telles que le trafic illicite d’armes, le trafic de stupéfiants et
 l’extorsion de fonds, y compris l’exploitation de personnes aux fins de financer des
 activités terroristes, et en particulier envisager, si besoin est, d’adopter une réglementation pour prévenir et empêcher les mouvements de fonds soupçonnés d’être
 destinés à des fins terroristes, sans entraver en aucune manière la liberté de circulation des capitaux légitimes, et intensifier les échanges d’informations sur les mouvements internationaux de tels fonds,
 rappelant également la résolution 52/165 de l’Assemblée générale, en date du
-15 décembre 1997, dans laquelle l’Assemblée a invité les Etats à considérer en particulier la mise en oeuvre de mesures telles que celles qui sont énumérées aux al. a)
+15 décembre 1997, dans laquelle l’Assemblée a invité les États à considérer en particulier la mise en oeuvre de mesures telles que celles qui sont énumérées aux al. a)
 à f) du par. 3 de sa résolution 51/210 du 17 décembre 1996,
 rappelant en outre la résolution 53/108 de l’Assemblée générale, en date du
 8 décembre 1998, par laquelle l’Assemblée a décidé que le Comité spécial créé par
@@ -76,10 +76,11 @@ des ressources financières que les terroristes peuvent obtenir,
 notant également que les instruments juridiques multilatéraux existants ne traitent
 pas expressément du financement du terrorisme,
 convaincus de la nécessité urgente de renforcer la coopération internationale entre
-les Etats pour l’élaboration et l’adoption de mesures efficaces destinées à prévenir le
+les États pour l’élaboration et l’adoption de mesures efficaces destinées à prévenir le
 financement du terrorisme ainsi qu’à le réprimer en en poursuivant et punissant les
 auteurs,
 sont convenus de ce qui suit:
+
 Art. 1
 Aux fins de la présente Convention:
 1. «Fonds» s’entend des biens de toute nature, corporels ou incorporels, mobiliers ou
@@ -88,14 +89,14 @@ juridiques sous quelque forme que ce soit, y compris sous forme électronique ou
 numérique, qui attestent un droit de propriété ou un intérêt sur ces biens, et notamment les crédits bancaires, les chèques de voyage, les chèques bancaires, les mandats, les actions, les titres, les obligations, les traites et les lettres de crédit, sans que
 cette énumération soit limitative.
 2. «Installation gouvernementale ou publique» s’entend de toute installation ou de
-tout moyen de transport, de caractère permanent ou temporaire, qui est utilisé ou occupé par des représentants d’un Etat, des membres du gouvernement, du parlement
-ou de la magistrature, ou des agents ou personnels d’un Etat ou de toute autre auto2
+tout moyen de transport, de caractère permanent ou temporaire, qui est utilisé ou oc2
 
 Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
 
-rité ou entité publique, ou par des agents ou personnels d’une organisation intergouvernementale, dans le cadre de leurs fonctions officielles.
+cupé par des représentants d’un État, des membres du gouvernement, du parlement
+ou de la magistrature, ou des agents ou personnels d’un État ou de toute autre autorité ou entité publique, ou par des agents ou personnels d’une organisation intergouvernementale, dans le cadre de leurs fonctions officielles.
 3. «Produits» s’entend de tous fonds tirés, directement ou indirectement, de la commission d’une infraction telle que prévue à l’art. 2, ou obtenus, directement ou indirectement, grâce à la commission d’une telle infraction.
 Art. 2
 1. Commet une infraction au sens de la présente Convention toute personne qui, par
@@ -116,15 +117,15 @@ une population ou à contraindre un gouvernement ou une organisation internation
 2. a)
 
 en déposant son instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion, un Etat partie qui n’est pas partie à un traité énuméré dans
+d’adhésion, un État partie qui n’est pas partie à un traité énuméré dans
 l’annexe visée à l’al. a) du par. 1 du présent article peut déclarer que, lorsque
 la présente Convention lui est appliquée, ledit traité est réputé ne pas figurer
 dans cette annexe. Cette déclaration devient caduque dès l’entrée en vigueur
-du traité pour l’Etat partie, qui en notifie le dépositaire;
+du traité pour l’État partie, qui en notifie le dépositaire;
 
 b)
 
-Lorsqu’un Etat partie cesse d’être partie à un traité énuméré dans l’annexe, il
+Lorsqu’un État partie cesse d’être partie à un traité énuméré dans l’annexe, il
 peut faire au sujet dudit traité la déclaration prévue dans le présent article.
 
 3. Pour qu’un acte constitue une infraction au sens du par. 1, il n’est pas nécessaire
@@ -165,12 +166,12 @@ une infraction au sens du par. 1 du présent article.
 ii)
 
 Art. 3
-La présente Convention ne s’applique pas lorsque l’infraction est commise à l’intérieur d’un seul Etat, que l’auteur présumé est un national de cet Etat et se trouve sur
-le territoire de cet Etat, et qu’aucun autre Etat n’a de raison, en vertu du par. 1 ou du
+La présente Convention ne s’applique pas lorsque l’infraction est commise à l’intérieur d’un seul État, que l’auteur présumé est un national de cet État et se trouve sur
+le territoire de cet État, et qu’aucun autre État n’a de raison, en vertu du par. 1 ou du
 par. 2 de l’art. 7, d’établir sa compétence, étant entendu que les dispositions des
 art. 12 à 18, selon qu’il convient, s’appliquent en pareil cas.
 Art. 4
-Chaque Etat partie prend les mesures qui peuvent être nécessaires pour:
+Chaque État partie prend les mesures qui peuvent être nécessaires pour:
 a)
 
 ériger en infractions pénales au regard de son droit interne les infractions visées à l’art. 2;
@@ -180,17 +181,17 @@ b)
 punir ces infractions de peines appropriées compte tenu de leur gravité.
 
 Art. 5
-1. Chaque Etat partie, conformément aux principes de son droit interne, prend les
+1. Chaque État partie, conformément aux principes de son droit interne, prend les
 mesures nécessaires pour que la responsabilité d’une personne morale située sur son
 territoire ou constituée sous l’empire de sa législation soit engagée lorsqu’une personne responsable de la direction ou du contrôle de cette personne morale a, en cette
 qualité, commis une infraction visée à l’art. 2. Cette responsabilité peut être pénale,
 civile ou administrative.
 2. Elle est engagée sans préjudice de la responsabilité pénale des personnes physiques qui ont commis les infractions.
-3. Chaque Etat partie veille en particulier à ce que les personnes morales dont la responsabilité est engagée en vertu du par. 1 fassent l’objet de sanctions pénales, civiles
+3. Chaque État partie veille en particulier à ce que les personnes morales dont la responsabilité est engagée en vertu du par. 1 fassent l’objet de sanctions pénales, civiles
 ou administratives efficaces, proportionnées et dissuasives. Ces sanctions peuvent
 être notamment d’ordre pécuniaire.
 Art. 6
-Chaque Etat partie adopte les mesures qui peuvent être nécessaires, y compris, s’il y
+Chaque État partie adopte les mesures qui peuvent être nécessaires, y compris, s’il y
 a lieu, d’ordre législatif, pour que les actes criminels relevant de la présente Convention ne puissent en aucune circonstance être justifiés par des considérations de
 nature politique, philosophique, idéologique, raciale, ethnique, religieuse ou d’autres
 motifs analogues.
@@ -202,7 +203,7 @@ Répression du financement du terrorisme. Conv. internationale.
 0.353.22
 
 Art. 7
-1. Chaque Etat partie adopte les mesures qui peuvent être nécessaires pour établir sa
+1. Chaque État partie adopte les mesures qui peuvent être nécessaires pour établir sa
 compétence en ce qui concerne les infractions visées à l’art. 2 lorsque:
 a)
 
@@ -211,13 +212,13 @@ l’infraction a été commise sur son territoire;
 b)
 
 l’infraction a été commise à bord d’un navire battant son pavillon ou d’un
-aéronef immatriculé conformément à sa législation au moment des faits; ou
+aéronef immatriculé conformément à sa législation au moment des faits, ou
 
 c)
 
 l’infraction a été commise par l’un de ses nationaux.
 
-2. Chaque Etat partie peut également établir sa compétence sur de telles infractions
+2. Chaque État partie peut également établir sa compétence sur de telles infractions
 lorsque:
 a)
 
@@ -226,7 +227,7 @@ nationaux;
 
 b)
 
-l’infraction avait pour but, ou a eu pour résultat, la commission d’une infraction visée à l’art. 2, par. 1, al. a) ou b), contre une installation gouvernementale ou publique dudit Etat située en dehors de son territoire, y compris
+l’infraction avait pour but, ou a eu pour résultat, la commission d’une infraction visée à l’art. 2, par. 1, al. a) ou b), contre une installation gouvernementale ou publique dudit État située en dehors de son territoire, y compris
 ses locaux diplomatiques ou consulaires;
 
 c)
@@ -242,20 +243,22 @@ son territoire;
 e)
 
 l’infraction a été commise à bord d’un aéronef exploité par le Gouvernement
-dudit Etat.
+dudit État.
 
-3. Lors de la ratification, de l’acceptation ou de l’approbation de la présente Convention ou de l’adhésion à celle-ci, chaque Etat partie informe le Secrétaire général de
+3. Lors de la ratification, de l’acceptation ou de l’approbation de la présente Convention ou de l’adhésion à celle-ci, chaque État partie informe le Secrétaire général de
 l’Organisation des Nations Unies de la compétence qu’il a établie conformément au
-par. 2. En cas de modification, l’Etat partie concerné en informe immédiatement le
+par. 2. En cas de modification, l’État partie concerné en informe immédiatement le
 Secrétaire général.
-4. Chaque Etat partie adopte également les mesures qui peuvent être nécessaires
+4. Chaque État partie adopte également les mesures qui peuvent être nécessaires
 pour établir sa compétence en ce qui concerne les infractions visées à l’art. 2 dans
 les cas où l’auteur présumé de l’infraction se trouve sur son territoire et où il ne
-l’extrade pas vers l’un quelconque des Etats parties qui ont établi leur compétence
+l’extrade pas vers l’un quelconque des États parties qui ont établi leur compétence
 conformément au par. 1 ou au par. 2.
-5. Lorsque plus d’un Etat partie se déclare compétent à l’égard d’une infraction visée à l’art. 2, les Etats parties intéressés s’efforcent de coordonner leur action comme il convient, en particulier pour ce qui est des conditions d’engagement des poursuites et des modalités d’entraide judiciaire.
+5. Lorsque plus d’un État partie se déclare compétent à l’égard d’une infraction visée à l’art. 2, les États parties intéressés s’efforcent de coordonner leur action
+comme il convient, en particulier pour ce qui est des conditions d’engagement des
+poursuites et des modalités d’entraide judiciaire.
 6. Sans préjudice des normes du droit international général, la présente Convention
-n’exclut l’exercice d’aucune compétence pénale établie par un Etat partie conformément à son droit interne.
+n’exclut l’exercice d’aucune compétence pénale établie par un État partie conformément à son droit interne.
 
 5
 
@@ -264,27 +267,27 @@ n’exclut l’exercice d’aucune compétence pénale établie par un Etat part
 Extradition
 
 Art. 8
-1. Chaque Etat partie adopte, conformément aux principes de son droit interne, les
+1. Chaque État partie adopte, conformément aux principes de son droit interne, les
 mesures nécessaires à l’identification, à la détection, au gel ou à la saisie de tous
 fonds utilisés ou destinés à être utilisés pour commettre les infractions visées à
 l’art. 2, ainsi que du produit de ces infractions, aux fins de confiscation éventuelle.
-2. Chaque Etat partie adopte, conformément aux principes de son droit interne, les
+2. Chaque État partie adopte, conformément aux principes de son droit interne, les
 mesures nécessaires à la confiscation des fonds utilisés ou destinés à être utilisés
 pour la commission des infractions visées à l’art. 2, ainsi que du produit de ces infractions.
-3. Chaque Etat partie intéressé peut envisager de conclure des accords prévoyant de
-partager avec d’autres Etats parties, systématiquement ou au cas par cas, les fonds
+3. Chaque État partie intéressé peut envisager de conclure des accords prévoyant de
+partager avec d’autres États parties, systématiquement ou au cas par cas, les fonds
 provenant des confiscations visées dans le présent article.
-4. Chaque Etat partie envisage de créer des mécanismes en vue de l’affectation des
+4. Chaque État partie envisage de créer des mécanismes en vue de l’affectation des
 sommes provenant des confiscations visées au présent article à l’indemnisation des
 victimes d’infractions visées à l’art. 2, par. 1, al. a) ou b), ou de leur famille.
 5. Les dispositions du présent article sont appliquées sans préjudice des droits des
 tiers de bonne foi.
 Art. 9
 1. Lorsqu’il est informé que l’auteur ou l’auteur présumé d’une infraction visée à
-l’art. 2 pourrait se trouver sur son territoire, l’Etat partie concerné prend les mesures
+l’art. 2 pourrait se trouver sur son territoire, l’État partie concerné prend les mesures
 qui peuvent être nécessaires conformément à sa législation interne pour enquêter sur
 les faits portés à sa connaissance.
-2. S’il estime que les circonstances le justifient, l’Etat partie sur le territoire duquel
+2. S’il estime que les circonstances le justifient, l’État partie sur le territoire duquel
 se trouve l’auteur ou l’auteur présumé de l’infraction prend les mesures appropriées
 en vertu de sa législation interne pour assurer la présence de cette personne aux fins
 de poursuites ou d’extradition.
@@ -293,20 +296,20 @@ présent article est en droit:
 a)
 
 de communiquer sans retard avec le plus proche représentant qualifié de
-l’Etat dont elle a la nationalité ou qui est autrement habilité à protéger ses
-droits ou, s’il s’agit d’une personne apatride, de l’Etat sur le territoire duquel
+l’État dont elle a la nationalité ou qui est autrement habilité à protéger ses
+droits ou, s’il s’agit d’une personne apatride, de l’État sur le territoire duquel
 elle a sa résidence habituelle;
 
 b)
 
-de recevoir la visite d’un représentant de cet Etat;
+de recevoir la visite d’un représentant de cet État;
 
 c)
 
 d’être informée des droits que lui confèrent les al. a) et b) du présent paragraphe.
 
 4. Les droits énoncés au par. 3 du présent article s’exercent dans le cadre des lois et
-règlements de l’Etat sur le territoire duquel se trouve l’auteur ou l’auteur présumé de
+règlements de l’État sur le territoire duquel se trouve l’auteur ou l’auteur présumé de
 l’infraction, étant entendu toutefois que ces lois et règlements doivent permettre la
 pleine réalisation des fins pour lesquelles les droits énoncés au par. 3 du présent article sont accordés.
 
@@ -317,38 +320,38 @@ Répression du financement du terrorisme. Conv. internationale.
 0.353.22
 
 5. Les dispositions des par. 3 et 4 du présent article sont sans préjudice du droit de
-tout Etat partie ayant établi sa compétence conformément à l’al. c) du par. 1 ou à
+tout État partie ayant établi sa compétence conformément à l’al. c) du par. 1 ou à
 l’al. d) du par. 2 de l’art. 7 d’inviter le Comité international de la Croix-Rouge à
 communiquer avec l’auteur présumé de l’infraction et à lui rendre visite.
-6. Lorsqu’un Etat partie a placé une personne en détention conformément aux dispositions du présent article, il avise immédiatement de cette détention, ainsi que des
-circonstances qui la justifient, directement ou par l’intermédiaire du Secrétaire général de l’Organisation des Nations Unies, les Etats parties qui ont établi leur compétence conformément aux par. 1 ou 2 de l’art. 7 et, s’il le juge opportun, tous autres
-Etats parties intéressés. L’Etat qui procède à l’enquête visée au par. 1 du présent article en communique rapidement les conclusions auxdits Etats parties et leur indique
+6. Lorsqu’un État partie a placé une personne en détention conformément aux dispositions du présent article, il avise immédiatement de cette détention, ainsi que des
+circonstances qui la justifient, directement ou par l’intermédiaire du Secrétaire général de l’Organisation des Nations Unies, les États parties qui ont établi leur compétence conformément aux par. 1 ou 2 de l’art. 7 et, s’il le juge opportun, tous autres
+États parties intéressés. L’État qui procède à l’enquête visée au par. 1 du présent article en communique rapidement les conclusions auxdits États parties et leur indique
 s’il entend exercer sa compétence.
 Art. 10
-1. Dans les cas où les dispositions de l’art. 7 sont applicables, l’Etat partie sur le territoire duquel se trouve l’auteur présumé de l’infraction est tenu, s’il ne l’extrade
+1. Dans les cas où les dispositions de l’art. 7 sont applicables, l’État partie sur le territoire duquel se trouve l’auteur présumé de l’infraction est tenu, s’il ne l’extrade
 pas, de soumettre l’affaire, sans retard excessif et sans aucune exception, que
 l’infraction ait été ou non commise sur son territoire, à ses autorités compétentes
 pour qu’elles engagent des poursuites pénales selon la procédure prévue par sa
 législation. Ces autorités prennent leur décision dans les mêmes conditions que pour
-toute autre infraction de caractère grave conformément aux lois de cet Etat.
-2. Chaque fois que la législation interne d’un Etat partie ne l’autorise à extrader ou à
+toute autre infraction de caractère grave conformément aux lois de cet État.
+2. Chaque fois que la législation interne d’un État partie ne l’autorise à extrader ou à
 remettre un de ses nationaux qu’à la condition que l’intéressé lui sera rendu pour
 purger la peine à laquelle il aura été condamné à l’issue du procès ou de la procédure
-pour lesquels l’extradition ou la remise est demandée, et que cet Etat et l’Etat demandant l’extradition acceptent cette formule et les autres conditions qu’ils peuvent
+pour lesquels l’extradition ou la remise est demandée, et que cet État et l’État demandant l’extradition acceptent cette formule et les autres conditions qu’ils peuvent
 juger appropriées, l’extradition ou la remise conditionnelle vaudra exécution par
-l’Etat partie requis de l’obligation prévue au paragraphe 1 du présent article.
+l’État partie requis de l’obligation prévue au paragraphe 1 du présent article.
 Art. 11
 1. Les infractions prévues à l’art. 2 sont de plein droit considérées comme cas
-d’extradition dans tout traité d’extradition conclu entre Etats parties avant l’entrée en
-vigueur de la présente Convention. Les Etats parties s’engagent à considérer ces infractions comme cas d’extradition dans tout traité d’extradition qu’ils pourront
+d’extradition dans tout traité d’extradition conclu entre États parties avant l’entrée en
+vigueur de la présente Convention. Les États parties s’engagent à considérer ces infractions comme cas d’extradition dans tout traité d’extradition qu’ils pourront
 conclure entre eux par la suite.
-2. Un Etat partie qui subordonne l’extradition à l’existence d’un traité a la faculté,
-lorsqu’il reçoit une demande d’extradition d’un autre Etat partie avec lequel il n’est
+2. Un État partie qui subordonne l’extradition à l’existence d’un traité a la faculté,
+lorsqu’il reçoit une demande d’extradition d’un autre État partie avec lequel il n’est
 pas lié par un traité d’extradition, de considérer la présente Convention comme
-constituant la base juridique de l’extradition en ce qui concerne les infractions prévues à l’art. 2. L’extradition est assujettie aux autres conditions prévues par la législation de l’Etat requis.
-3. Les Etats parties qui ne subordonnent pas l’extradition à l’existence d’un traité
+constituant la base juridique de l’extradition en ce qui concerne les infractions prévues à l’art. 2. L’extradition est assujettie aux autres conditions prévues par la législation de l’État requis.
+3. Les États parties qui ne subordonnent pas l’extradition à l’existence d’un traité
 reconnaissent les infractions prévues à l’art. 2 comme cas d’extradition entre eux,
-sans préjudice des conditions prévues par la législation de l’Etat requis.
+sans préjudice des conditions prévues par la législation de l’État requis.
 7
 
 0.353.22
@@ -356,37 +359,36 @@ sans préjudice des conditions prévues par la législation de l’Etat requis.
 Extradition
 
 4. Si nécessaire, les infractions prévues à l’art. 2 sont réputées, aux fins d’extradition
-entre Etats parties, avoir été commises tant au lieu de leur perpétration que sur le
-territoire des Etats ayant établi leur compétence conformément aux par. 1 et 2 de
+entre États parties, avoir été commises tant au lieu de leur perpétration que sur le
+territoire des États ayant établi leur compétence conformément aux par. 1 et 2 de
 l’art. 7.
-5. Les dispositions relatives aux infractions visées à l’art. 2 de tous les traités ou accords d’extradition conclus entre Etats parties sont réputées être modifiées entre
-Etats parties dans la mesure où elles sont incompatibles avec la présente Convention.
+5. Les dispositions relatives aux infractions visées à l’art. 2 de tous les traités ou accords d’extradition conclus entre États parties sont réputées être modifiées entre
+États parties dans la mesure où elles sont incompatibles avec la présente Convention.
 Art. 12
-1. Les Etats parties s’accordent l’entraide judiciaire la plus large possible pour toute
+1. Les États parties s’accordent l’entraide judiciaire la plus large possible pour toute
 enquête ou procédure pénale ou procédure d’extradition relative aux infractions visées à l’art. 2, y compris pour l’obtention des éléments de preuve en leur possession
 qui sont nécessaires aux fins de la procédure.
-2. Les Etats parties ne peuvent invoquer le secret bancaire pour refuser de faire droit
+2. Les États parties ne peuvent invoquer le secret bancaire pour refuser de faire droit
 à une demande d’entraide judiciaire.
 3. La partie requérante ne communique ni n’utilise les informations ou les éléments
 de preuve fournis par la partie requise pour des enquêtes, des poursuites pénales ou
 des procédures judiciaires autres que celles visées dans la demande sans le consentement préalable de la partie requise.
-4. Chaque Etat partie peut envisager d’établir des mécanismes afin de partager avec
-d’autres Etats parties les informations ou les éléments de preuve nécessaires pour
+4. Chaque État partie peut envisager d’établir des mécanismes afin de partager avec
+d’autres États parties les informations ou les éléments de preuve nécessaires pour
 établir les responsabilités pénales, civiles ou administratives, comme prévu à l’art. 5.
-5. Les Etats parties s’acquittent des obligations qui leur incombent en vertu des
+5. Les États parties s’acquittent des obligations qui leur incombent en vertu des
 par. 1 et 2 en conformité avec tout traité ou autre accord d’entraide judiciaire ou
 d’échange d’informations qui peut exister entre eux. En l’absence d’un tel traité ou
-accord, les Etats parties s’accordent cette entraide en conformité avec leur législation interne.
+accord, les États parties s’accordent cette entraide en conformité avec leur législation interne.
 Art. 13
 Aucune des infractions visées à l’art. 2 ne peut être considérée, aux fins d’extradition ou d’entraide judiciaire, comme une infraction fiscale. En conséquence, les
-Etats parties ne peuvent invoquer uniquement le caractère fiscal de l’infraction pour
+États parties ne peuvent invoquer uniquement le caractère fiscal de l’infraction pour
 refuser une demande d’entraide judiciaire ou d’extradition.
 Art. 14
-Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats parties, aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique,
-comme une infraction connexe à une infraction politique ou comme une infraction
-inspirée par des mobiles politiques. En conséquence, une demande d’extradition ou
-d’entraide judiciaire fondée sur une telle infraction ne peut être rejetée pour la seule
-raison qu’elle concerne une infraction politique, une infraction connexe à une infraction politique, ou une infraction inspirée par des mobiles politiques.
+Pour les besoins de l’extradition ou de l’entraide judiciaire entre États parties, aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique, comme une infraction connexe à une infraction politique ou comme une infraction inspirée par des mobiles politiques. En conséquence, une demande d’extradition
+ou d’entraide judiciaire fondée sur une telle infraction ne peut être rejetée pour la
+seule raison qu’elle concerne une infraction politique, une infraction connexe à une
+infraction politique, ou une infraction inspirée par des mobiles politiques.
 
 8
 
@@ -395,15 +397,15 @@ Répression du financement du terrorisme. Conv. internationale.
 0.353.22
 
 Art. 15
-Aucune disposition de la présente Convention ne doit être interprétée comme énonçant une obligation d’extradition ou d’entraide judiciaire si l’Etat partie requis a des
+Aucune disposition de la présente Convention ne doit être interprétée comme énonçant une obligation d’extradition ou d’entraide judiciaire si l’État partie requis a des
 raisons sérieuses de croire que la demande d’extradition pour les infractions visées à
 l’art. 2 ou la demande d’entraide concernant de telles infractions a été présentée aux
 fins de poursuivre ou de punir une personne pour des raisons tenant à sa race, sa religion, sa nationalité, son origine ethnique ou ses opinions politiques, ou que faire
 droit à la demande porterait préjudice à la situation de cette personne pour l’une
 quelconque de ces raisons.
 Art. 16
-1. Toute personne détenue ou purgeant une peine sur le territoire d’un Etat partie
-dont la présence est requise dans un autre Etat partie à des fins d’identification ou de
+1. Toute personne détenue ou purgeant une peine sur le territoire d’un État partie
+dont la présence est requise dans un autre État partie à des fins d’identification ou de
 témoignage ou pour qu’elle apporte son concours à l’établissement des faits dans le
 cadre d’une enquête ou de poursuites relatives aux infractions visées à l’art. 2 peut
 faire l’objet d’un transfert si les conditions ci-après sont réunies:
@@ -413,35 +415,35 @@ ladite personne y consent librement et en toute connaissance de cause;
 
 b)
 
-les autorités compétentes des deux Etats concernés y consentent, sous réserve des conditions qu’elles peuvent juger appropriées.
+les autorités compétentes des deux États concernés y consentent, sous réserve des conditions qu’elles peuvent juger appropriées.
 
 2. Aux fins du présent article:
 a)
 
-l’Etat vers lequel le transfert est effectué a le pouvoir et l’obligation de garder l’intéressé en détention, sauf demande ou autorisation contraire de la part
-de l’Etat à partir duquel la personne a été transférée;
+l’État vers lequel le transfert est effectué a le pouvoir et l’obligation de garder l’intéressé en détention, sauf demande ou autorisation contraire de la part
+de l’État à partir duquel la personne a été transférée;
 
 b)
 
-l’Etat vers lequel le transfert est effectué s’acquitte sans retard de l’obligation de remettre l’intéressé à la garde de l’Etat à partir duquel le transfert a
+l’État vers lequel le transfert est effectué s’acquitte sans retard de l’obligation de remettre l’intéressé à la garde de l’État à partir duquel le transfert a
 été effectué, conformément à ce qui aura été convenu au préalable ou à ce
-que les autorités compétentes des deux Etats auront autrement décidé;
+que les autorités compétentes des deux États auront autrement décidé;
 
 c)
 
-l’Etat vers lequel le transfert est effectué ne peut exiger de l’Etat à partir duquel le transfert est effectué qu’il engage une procédure d’extradition pour
+l’État vers lequel le transfert est effectué ne peut exiger de l’État à partir duquel le transfert est effectué qu’il engage une procédure d’extradition pour
 que l’intéressé lui soit remis;
 
 d)
 
 il est tenu compte de la période que l’intéressé a passée en détention dans
-l’Etat vers lequel il a été transféré aux fins du décompte de la peine à purger
-dans l’Etat à partir duquel il a été transféré.
+l’État vers lequel il a été transféré aux fins du décompte de la peine à purger
+dans l’État à partir duquel il a été transféré.
 
-3. A moins que l’Etat partie à partir duquel une personne doit être transférée en vertu
+3. À moins que l’État partie à partir duquel une personne doit être transférée en vertu
 du présent article ne donne son accord, ladite personne, quelle que soit sa nationalité, ne peut pas être poursuivie ou détenue ou soumise à d’autres restrictions à sa
-liberté de mouvement sur le territoire de l’Etat vers lequel elle est transférée à raison
-d’actes ou de condamnations antérieurs à son départ du territoire de l’Etat à partir
+liberté de mouvement sur le territoire de l’État vers lequel elle est transférée à raison
+d’actes ou de condamnations antérieurs à son départ du territoire de l’État à partir
 duquel elle a été transférée.
 
 9
@@ -454,10 +456,10 @@ Art. 17
 Toute personne placée en détention ou contre laquelle toute autre mesure est prise ou
 procédure engagée en vertu de la présente Convention se voit garantir un traitement
 équitable et, en particulier, jouit de tous les droits et bénéficie de toutes les garanties
-prévus par la législation de l’Etat sur le territoire duquel elle se trouve et les dispositions applicables du droit international, y compris celles qui ont trait aux droits de
+prévus par la législation de l’État sur le territoire duquel elle se trouve et les dispositions applicables du droit international, y compris celles qui ont trait aux droits de
 l’homme.
 Art. 18
-1. Les Etats parties coopèrent pour prévenir les infractions visées à l’art. 2 en prenant toutes les mesures possibles, notamment en adaptant si nécessaire leur législation interne, afin d’empêcher et de contrecarrer la préparation sur leurs territoires
+1. Les États parties coopèrent pour prévenir les infractions visées à l’art. 2 en prenant toutes les mesures possibles, notamment en adaptant si nécessaire leur législation interne, afin d’empêcher et de contrecarrer la préparation sur leurs territoires
 respectifs d’infractions devant être commises à l’intérieur ou à l’extérieur de ceuxci, notamment:
 
 10
@@ -472,7 +474,7 @@ b)
 
 des mesures faisant obligation aux institutions financières et aux autres professions intervenant dans les opérations financières d’utiliser les moyens
 disponibles les plus efficaces pour identifier leurs clients habituels ou occasionnels, ainsi que les clients dans l’intérêt desquels un compte est ouvert,
-d’accorder une attention particulière aux opérations inhabituelles ou suspectes et de signaler les opérations présumées découler d’activités criminelles. A cette fin, les Etats parties doivent envisager:
+d’accorder une attention particulière aux opérations inhabituelles ou suspectes et de signaler les opérations présumées découler d’activités criminelles. À cette fin, les États parties doivent envisager:
 i) d’adopter des réglementations interdisant l’ouverture de comptes dont
 le titulaire ou le bénéficiaire n’est pas identifié ni identifiable et des mesures garantissant que ces institutions vérifient l’identité des véritables
 détenteurs de ces opérations;
@@ -494,7 +496,7 @@ Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
 
-2. Les Etats parties coopèrent également à la prévention des infractions visées à
+2. Les États parties coopèrent également à la prévention des infractions visées à
 l’art. 2 en envisageant:
 a)
 
@@ -506,7 +508,7 @@ des mesures réalistes qui permettent de détecter ou de surveiller le transport
 physique transfrontière d’espèces et d’effets au porteur négociables, sous réserve qu’elles soient assujetties à des garanties strictes visant à assurer que
 l’information est utilisée à bon escient et qu’elles n’entravent en aucune façon la libre circulation des capitaux.
 
-3. Les Etats parties coopèrent en outre à la prévention des infractions visées à l’art. 2
+3. Les États parties coopèrent en outre à la prévention des infractions visées à l’art. 2
 en échangeant des renseignements exacts et vérifiés conformément à leur législation
 interne et en coordonnant les mesures administratives et autres mesures prises, le cas
 échéant, afin de prévenir la commission des infractions visées à l’art. 2, et notamment en:
@@ -522,35 +524,34 @@ i) l’identité, les coordonnées et les activités des personnes dont il est r
 infractions;
 ii) les mouvements de fonds en rapport avec la commission de ces infractions.
 
-4. Les Etats parties peuvent échanger des informations par l’intermédiaire de l’Organisation internationale de police criminelle (Interpol).
+4. Les États parties peuvent échanger des informations par l’intermédiaire de l’Organisation internationale de police criminelle (Interpol).
 Art. 19
-L’Etat partie dans lequel une action pénale a été engagée contre l’auteur présumé de
+L’État partie dans lequel une action pénale a été engagée contre l’auteur présumé de
 l’infraction en communique, dans les conditions prévues par sa législation interne ou
 par les procédures applicables, le résultat définitif au Secrétaire général de
-l’Organisation des Nations Unies, qui en informe les autres Etats parties.
+l’Organisation des Nations Unies, qui en informe les autres États parties.
 Art. 20
-Les Etats parties s’acquittent des obligations découlant de la présente Convention
+Les États parties s’acquittent des obligations découlant de la présente Convention
 dans le respect des principes de l’égalité souveraine et de l’intégrité territoriale des
-Etats, ainsi que de celui de la non-ingérence dans les affaires intérieures des autres
-Etats.
-
-11
+États, ainsi que de celui de la non-ingérence dans les affaires intérieures des autres
+États.
+Art. 21
+Aucune disposition de la présente Convention n’a d’incidence sur les autres droits,
+obligations et responsabilités des États et des individus en vertu du droit internatio11
 
 0.353.22
 
 Extradition
 
-Art. 21
-Aucune disposition de la présente Convention n’a d’incidence sur les autres droits,
-obligations et responsabilités des Etats et des individus en vertu du droit international, en particulier les buts de la Charte des Nations Unies, le droit international humanitaire et les autres conventions pertinentes.
+nal, en particulier les buts de la Charte des Nations Unies, le droit international humanitaire et les autres conventions pertinentes.
 Art. 22
-Aucune disposition de la présente Convention n’habilite un Etat partie à exercer sur
-le territoire d’un autre Etat partie une compétence ou des fonctions qui sont exclusivement réservées aux autorités de cet autre Etat partie par son droit interne.
+Aucune disposition de la présente Convention n’habilite un État partie à exercer sur
+le territoire d’un autre État partie une compétence ou des fonctions qui sont exclusivement réservées aux autorités de cet autre État partie par son droit interne.
 Art. 23
 1. L’annexe peut être modifiée par l’ajout de traités pertinents réunissant les conditions suivantes:
 a)
 
-être ouverts à la participation de tous les Etats;
+être ouverts à la participation de tous les États;
 
 b)
 
@@ -559,27 +560,30 @@ b)
 c)
 
 avoir fait l’objet de la ratification, de l’acceptation, de l’approbation ou de
-l’adhésion d’au moins 22 Etats parties à la présente Convention.
+l’adhésion d’au moins 22 États parties à la présente Convention.
 
-2. Après l’entrée en vigueur de la présente Convention, tout Etat partie peut proposer
+2. Après l’entrée en vigueur de la présente Convention, tout État partie peut proposer
 un tel amendement. Toute proposition d’amendement est communiquée par écrit au
-dépositaire, qui avise tous les Etats parties des propositions qui réunissent les conditions énoncées au par. 1 et sollicite leur avis au sujet de l’adoption de l’amendement
+dépositaire, qui avise tous les États parties des propositions qui réunissent les conditions énoncées au par. 1 et sollicite leur avis au sujet de l’adoption de l’amendement
 proposé.
-3. L’amendement proposé est réputé adopté à moins qu’un tiers des Etats parties ne
+3. L’amendement proposé est réputé adopté à moins qu’un tiers des États parties ne
 s’y oppose par écrit dans les 180 jours suivant sa communication.
-4. Une fois adopté, l’amendement entre en vigueur, pour tous les Etats parties ayant
+4. Une fois adopté, l’amendement entre en vigueur, pour tous les États parties ayant
 déposé un instrument de ratification, d’acceptation ou d’approbation, 30 jours après
-le dépôt du vingt-deuxième de ces instruments. Pour chacun des Etats parties qui
+le dépôt du vingt-deuxième de ces instruments. Pour chacun des États parties qui
 ratifient, acceptent ou approuvent l’amendement après le dépôt du vingt-deuxième
-instrument, l’amendement entre en vigueur le trentième jour suivant le dépôt par ledit Etat partie de son instrument de ratification, d’acceptation ou d’approbation.
+instrument, l’amendement entre en vigueur le trentième jour suivant le dépôt par ledit État partie de son instrument de ratification, d’acceptation ou d’approbation.
 Art. 24
-1. Tout différend entre des Etats parties concernant l’interprétation ou l’application
+1. Tout différend entre des États parties concernant l’interprétation ou l’application
 de la présente Convention qui ne peut pas être réglé par voie de négociation dans un
-délai raisonnable est soumis à l’arbitrage, à la demande de l’un de ces Etats. Si, dans
+délai raisonnable est soumis à l’arbitrage, à la demande de l’un de ces États. Si, dans
 les six mois qui suivent la date de la demande d’arbitrage, les parties ne parviennent
 pas à se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre
 elles peut soumettre le différend à la Cour internationale de Justice, en déposant une
 requête conformément au Statut de la Cour.
+2. Tout État peut, au moment où il signe, ratifie, accepte ou approuve la présente
+Convention ou y adhère, déclarer qu’il ne se considère pas lié par les dispositions du
+par. 1 du présent article. Les autres États parties ne sont pas liés par lesdites dispositions envers tout État partie qui a formulé une telle réserve.
 
 12
 
@@ -587,36 +591,33 @@ Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
 
-2. Tout Etat peut, au moment où il signe, ratifie, accepte ou approuve la présente
-Convention ou y adhère, déclarer qu’il ne se considère pas lié par les dispositions du
-par. 1 du présent article. Les autres Etats parties ne sont pas liés par lesdites dispositions envers tout Etat partie qui a formulé une telle réserve.
-3. Tout Etat qui a formulé une réserve conformément aux dispositions du par. 2 du
+3. Tout État qui a formulé une réserve conformément aux dispositions du par. 2 du
 présent article peut la retirer à tout moment en adressant une notification à cet effet
 au Secrétaire général de l’Organisation des Nations Unies.
 Art. 25
-1. La présente Convention est ouverte à la signature de tous les Etats du 10 janvier
+1. La présente Convention est ouverte à la signature de tous les États du 10 janvier
 2000 au 31 décembre 2001, au Siège de l’Organisation des Nations Unies, à New
 York.
 2. La présente Convention est soumise à ratification, acceptation ou approbation.
 Les instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
-3. La présente Convention est ouverte à l’adhésion de tout Etat. Les instruments
+3. La présente Convention est ouverte à l’adhésion de tout État. Les instruments
 d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. 26
 1. La présente Convention entrera en vigueur le trentième jour qui suivra la date de
 dépôt auprès du Secrétaire général de l’Organisation des Nations Unies du vingtdeuxième instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-2. Pour chacun des Etats qui ratifieront, accepteront ou approuveront la Convention
+2. Pour chacun des États qui ratifieront, accepteront ou approuveront la Convention
 ou y adhéreront après le dépôt du vingt-deuxième instrument de ratification,
 d’acceptation, d’approbation ou d’adhésion, la Convention entrera en vigueur le
-trentième jour après le dépôt par cet Etat de son instrument de ratification,
+trentième jour après le dépôt par cet État de son instrument de ratification,
 d’acceptation, d’approbation ou d’adhésion.
 Art. 27
-1. Tout Etat partie peut dénoncer la présente Convention en adressant une notification écrite à cet effet au Secrétaire général de l’Organisation des Nations Unies.
+1. Tout État partie peut dénoncer la présente Convention en adressant une notification écrite à cet effet au Secrétaire général de l’Organisation des Nations Unies.
 2. La dénonciation prendra effet un an après la date à laquelle la notification aura été
 reçue par le Secrétaire général de l’Organisation des Nations Unies.
 Art. 28
 L’original de la présente Convention, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général
 de l’Organisation des Nations Unies, qui en fera tenir copie certifiée conforme à tous
-les Etats.
+les États.
 
 13
 
@@ -705,8 +706,8 @@ RS 0.353.21
 
 Extradition
 
-Champ d’application le 29 avril 201412
-Etats parties
+Champ d’application le 17 août 201612
+États parties
 
 Ratification
 Adhésion (A)
@@ -912,14 +913,14 @@ Entrée en vigueur
 2006
 2006
 
-RO 2004 2549, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665,
-2011 4611, 2013 1323, 2014 1017.
+RO 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665,
+2011 4611, 2013 1323, 2014 1017, 2016 3093.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 Répression du financement du terrorisme. Conv. internationale.
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
@@ -938,18 +939,19 @@ Cuba*
 Danemark* ** a
 Djibouti
 Dominique
-Egypte*
+Égypte*
 El Salvador*
 Emirats arabes unis*
-Equateur*
+Équateur*
 Espagne* **
 Estonie **
-Etats-Unis* **
-Ethiopie*
+États-Unis* **
+Éthiopie*
 Fidji
 Finlande**
 France* **
 Gabon
+Gambie
 Géorgie*
 Ghana
 Grèce**
@@ -962,13 +964,12 @@ Guyana
 Haïti
 Honduras
 Hongrie* **
-Iles Cook*
-Iles Marshall
+Îles Cook*
+Îles Marshall
 Inde
 Indonésie*
 Iraq
 Irlande**
-Islande*
 
 30 novembre
 14 septembre
@@ -996,6 +997,7 @@ Islande*
 28 juin
 7 janvier
 10 mars
+8 juillet
 27 septembre
 6 septembre
 16 avril
@@ -1014,7 +1016,6 @@ Islande*
 29 juin
 16 novembre
 30 juin
-15 avril
 
 0.353.22
 
@@ -1046,6 +1047,7 @@ Entrée en vigueur
 2002
 2002
 2005
+2015 A
 2002
 2002
 2004
@@ -1064,7 +1066,6 @@ Entrée en vigueur
 2006
 2012 A
 2005
-2002
 
 10 avril
 14 octobre
@@ -1092,6 +1093,7 @@ Entrée en vigueur
 28 juillet
 10 avril
 9 avril
+7 août
 27 octobre
 6 octobre
 16 mai
@@ -1110,7 +1112,6 @@ Entrée en vigueur
 29 juillet
 16 décembre
 30 juillet
-15 mai
 
 2002
 2004
@@ -1138,6 +1139,7 @@ Entrée en vigueur
 2002
 2002
 2005
+2015
 2002
 2002
 2004
@@ -1156,18 +1158,18 @@ Entrée en vigueur
 2006
 2012
 2005
-2002
 17
 
 0.353.22
 
 Extradition
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Islande*
 Israël*
 Italie**
 Jamaïque
@@ -1212,8 +1214,8 @@ Niger
 Nigéria
 Nioué
 Norvège* **
-Nouvelle-Zélande* b
 
+15 avril
 10 février
 27 mars
 16 septembre
@@ -1258,12 +1260,12 @@ Nouvelle-Zélande* b
 16 juin
 22 juin
 15 juillet
-4 novembre
 
 18
 
 Entrée en vigueur
 
+2002
 2003
 2003
 2005
@@ -1308,8 +1310,9 @@ Entrée en vigueur
 2003
 2009 A
 2002
-2002
 
+15 mai
+2002
 12 mars
 2003
 26 avril
@@ -1388,19 +1391,19 @@ Entrée en vigueur
 2009
 14 août
 2002
-4 décembre 2002
 
 Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
 
-Etats parties
+Entrée en vigueur
+
+États parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Nouvelle-Zélande* b
 Oman*
 Ouganda
 Ouzbékistan
@@ -1423,11 +1426,13 @@ Qatar*
 République centrafricaine
 République dominicaine
 République tchèque**
-Roumanie*
+Roumanie* **
 Royaume-Uni**
+Anguilla
+Bermudes
 Guernesey
-Ile de Man
-Iles Vierges britanniques
+Île de Man
+Îles Vierges britanniques
 Jersey
 Russie*
 Rwanda
@@ -1436,17 +1441,15 @@ Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines*
 Sainte-Lucie*
-Salomon, Iles
+Salomon, Îles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
 Sierra Leone
-Singapour*
-Slovaquie* **
-Slovénie
 
+4 novembre
 10 novembre
 5 novembre
 9 juillet
@@ -1459,6 +1462,7 @@ Slovénie
 23 mars
 22 mars
 
+2002
 2011 A
 2003
 2001
@@ -1471,6 +1475,7 @@ Slovénie
 2005
 2010
 
+4 décembre
 10 décembre
 5 décembre
 10 avril
@@ -1483,6 +1488,7 @@ Slovénie
 23 mars
 22 mars
 
+2002
 2011
 2003
 2002
@@ -1507,6 +1513,8 @@ Slovénie
 27 décembre
 9 janvier
 7 mars
+20 avril
+3 octobre
 25 septembre
 25 septembre
 17 mai
@@ -1525,9 +1533,6 @@ Slovénie
 10 octobre
 30 mars
 26 septembre
-30 décembre
-13 septembre
-23 septembre
 
 2010
 2010
@@ -1541,6 +1546,8 @@ Slovénie
 2005
 2003
 2001
+2015
+2014
 2008
 2008
 2012
@@ -1559,9 +1566,6 @@ Slovénie
 2002
 2004
 2003
-2002
-2002
-2004
 
 22 mars
 22 mars
@@ -1575,6 +1579,8 @@ Slovénie
 26 janvier
 8 février
 10 avril
+20 avril
+3 octobre
 25 septembre
 25 septembre
 16 juin
@@ -1593,9 +1599,6 @@ Slovénie
 9 novembre
 29 avril
 26 octobre
-29 janvier
-13 octobre
-23 octobre
 
 2010
 2010
@@ -1609,6 +1612,8 @@ Slovénie
 2006
 2003
 2002
+2015
+2014
 2008
 2008
 2012
@@ -1627,20 +1632,20 @@ Slovénie
 2002
 2004
 2003
-2003
-2002
-2004
 19
 
 0.353.22
 
 Extradition
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Singapour*
+Slovaquie* **
+Slovénie
 Soudan
 Sri Lanka
 Suède**
@@ -1651,13 +1656,14 @@ Syrie*
 Tadjikistan
 Tanzanie
 Thaïlande*
+Timor-Leste
 Togo
 Tonga
 Trinité-et-Tobago*
 Tunisie*
 Turkménistan
 Turquie*
-Ukraine
+Ukraine*
 Uruguay
 Vanuatu
 Venezuela*
@@ -1665,6 +1671,9 @@ Vietnam*
 Yémen*
 Zimbabwe*
 
+30 décembre
+13 septembre
+23 septembre
 5 mai
 8 septembre
 6 juin
@@ -1675,6 +1684,7 @@ Zimbabwe*
 16 juillet
 22 janvier
 29 septembre
+27 mai
 10 mars
 9 décembre
 23 septembre
@@ -1691,6 +1701,9 @@ Zimbabwe*
 
 Entrée en vigueur
 
+2002
+2002
+2004
 2003
 2000
 2002
@@ -1701,6 +1714,7 @@ Entrée en vigueur
 2004
 2003 A
 2004
+2014 A
 2003
 2002 A
 2009 A
@@ -1715,6 +1729,9 @@ Entrée en vigueur
 2010 A
 2013 A
 
+29 janvier
+13 octobre
+23 octobre
 4 juin
 10 avril
 6 juillet
@@ -1725,6 +1742,7 @@ Entrée en vigueur
 15 août
 21 février
 29 octobre
+26 juin
 9 avril
 8 janvier
 23 octobre
@@ -1741,6 +1759,9 @@ Entrée en vigueur
 
 2003
 2002
+2004
+2003
+2002
 2002
 2003
 2013
@@ -1749,6 +1770,7 @@ Entrée en vigueur
 2004
 2003
 2004
+2014
 2003
 2003
 2009
@@ -1765,16 +1787,14 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 ** Objections.
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais peuvent être consultés sous:
-http://treaties.un.org/ ou obtenus à la DDIP/DFAE, Section des traités internationaux,
+Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la
+Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être
+consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à
+la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
-a
-La convention ne s’applique pas aux îles Féroé et au Groenland.
-b
-La convention ne s’applique pas aux Tokélau.
-c
-Pour le royaume en Europe.
+a La convention ne s’applique pas aux îles Féroé et au Groenland.
+b La convention ne s’applique pas aux Tokélau.
+c Pour le royaume en Europe.
 
 20
 
@@ -1795,9 +1815,9 @@ Convention dans la mesure où la définition des actes de terrorisme de la Conve
 est limitée. Le Conseil fédéral est d’avis qu’on ne peut en aucun cas, pour justifier
 pareils actes, invoquer l’exercice du droit des peuples à disposer d’eux-mêmes. En
 conséquence la réserve est incompatible avec l’objet et le but de la Convention.
-Il est dans l’intérêt commun des Etats que les instruments auxquels ils ont choisi de
+Il est dans l’intérêt commun des États que les instruments auxquels ils ont choisi de
 devenir parties soient respectés dans leur objet et dans leur but par toutes les parties
-et que les Etats soient prêts à modifier leur législation pour s’aquitter de leurs obligations conventionnelles. Le Conseil fédéral suisse estime qu’une réserve incompatible avec l’objet et le but de la Convention est invalide et ne porte pas d’effet
+et que les États soient prêts à modifier leur législation pour s’aquitter de leurs obligations conventionnelles. Le Conseil fédéral suisse estime qu’une réserve incompatible avec l’objet et le but de la Convention est invalide et ne porte pas d’effet
 juridique.
 Le Conseil fédéral suisse fait objection à la réserve de la République de Namibie.
 Cette objection ne fait pas obstacle à l’entrée en vigueur de la Convention, dans son
