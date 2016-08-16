@@ -1,133 +1,127 @@
 ---
 jurisdiction: "NE"
 number: "461.13"
-title: "Règlement d'exécution de l'ordonnance fédérale sur la qualité écologique (OQE)"
+title: "Règlement d'exécution des dispositions de l'ordonnance fédérale sur les paiements directs relatives aux contributions pour la qualité de la biodiversité de niveau II et pour la mise en réseau"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54639/fr"
+version: "2016-08-17"
+source: "https://www.lexfind.ch/tolv/226115/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10271"
 format: "pdf"
 ---
 
 461.13
-24
-novembre
-2004
+17
+août
+2016
 
-Règlement d'exécution
-de l'ordonnance fédérale sur la qualité écologique (OQE)
+Règlement
+d'exécution des dispositions de l'ordonnance fédérale sur
+les paiements directs relatives aux contributions pour la
+qualité de la biodiversité de niveau II et pour la mise en
+réseau
 
-Etat au
-er
-1 août 2013
+État au
+17 août 2016
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'agriculture (LAgr), du 29 avril 19981);
-vu l'ordonnance sur les paiements directs versés dans l'agriculture (OPD), du 7
-décembre 19982);
-vu l'ordonnance sur la qualité écologique (OQE), du 4 avril 20013);
-vu la loi fédérale sur la protection de la nature et du paysage (LPN), du
-1er juillet 19664);
-vu la loi sur la promotion de l'agriculture, du 23 juin 19975);
-vu la loi sur la protection de la nature (LCPN), du 22 juin 19946);
-sur la proposition des conseillers d'Etat, chefs des Départements de
-l'économie publique et de la gestion du territoire,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi fédérale sur l'agriculture (LAgr), du 29 avril 19981) ;
+vu l'ordonnance sur les paiements directs versés dans l'agriculture (OPD), du
+23 octobre 20132) ;
+vu l'ordonnance sur la coordination des contrôles dans les exploitations
+agricoles (OCCEA), du 23 octobre 20133) ;
+vu la loi fédérale sur la protection de la nature et du paysage (LPN), du 1er
+juillet 19664) ;
+vu la loi sur la promotion de l'agriculture (LPAgr), du 23 juin 19975) ;
+vu la loi sur la protection de la nature (LCPN), du 22 juin 19946) ;
+sur la proposition du conseiller d'État, chef du Département du développement
+territorial et de l'environnement,
+arrête :
 
 CHAPITRE PREMIER
 Autorités compétentes
 Département
 
-Article premier7) 1Le Département du développement territorial et de
-l'environnement (ci-après: le département) est chargé de l'exécution de l'OQE
-pour tout ce qui a trait aux modalités de versement des contributions à la
-qualité écologique et à l’obtention d’aides financières de la Confédération.
-2
+Article premier Conformément à la LPAgr et à son règlement d'exécution
+(RELPAgr)7), le Département du développement territorial et de
+l'environnement (ci-après : DDTE) pourvoit à l'exécution des dispositions de
+l'ordonnance fédérale sur les paiements directs relatives aux contributions pour
+la qualité de la biodiversité de niveau II et pour la mise en réseau (ci-après :
+volet biodiversité).
 
-Sauf disposition contraire du présent règlement, le département est chargé de
-toutes les autres tâches d'exécution de l'OQE.
 Service de
-l’agriculture
+l'agriculture
 
-Art. 28) 1Le service de l’agriculture (ci-après: SAGR) est l'organe d'exécution
-du département.
-2
-
-Par l’intermédiaire de son office des paiements directs (ci-après: OPDI), il a
-pour tâches de:
-a) en tenant compte des délais fixés par l'OQE, publier chaque année dans
+Art. 2 Le service de l'agriculture (ci-après : SAGR) est chargé par
+l’intermédiaire de son office des paiements directs (ci-après : OPDI), des
+tâches suivantes :
+a) en tenant compte des délais fixés par l'OPD, publier chaque année dans
 l'organe officiel de la Chambre neuchâteloise d'agriculture et de viticulture et
-dans la Feuille officielle les délais et modalités de dépôt des demandes des
-contributions et des rapports concernant les réseaux;
-o
 
-FO 2004 N 93
-1)
-RS 910.1
-2)
-RS 910.13
-3)
-RS 910.14
-4)
-RS 451
-5)
-RSN 910.1
-6)
-RSN 461.10
-7)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-8)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+FO 2016 No 33
+1) RS 910.1
+2) RS 910.13
+3) RS 910.15
+4) RS 451
+5) RSN 910.1
+6) RSN 461.10
+7) RSN 910.10
 
 1
 
 461.13
-b) verser les contributions;
-c) tenir, par commune et pour chaque exploitation, un registre des surfaces
-bénéficiant de contributions;
+dans la Feuille officielle les délais et modalités de dépôt des demandes des
+contributions et des rapports concernant les réseaux ;
+b) verser les contributions ;
+c) tenir un registre des surfaces bénéficiant de contributions et intégrer ces
+surfaces dans un système d'information géographique ;
 d) requérir des aides financières auprès de l'Office fédéral de l'agriculture.
 Service de la
 faune, des forêts
 et de la nature
 
-Art. 39) 1Le service de la faune, des forêts et de la nature, par l'intermédiaire
-de sa section nature (ci-après: la section nature) est l'organe d'exécution du
-département.
+Art. 3 1Le service de la faune, des forêts et de la nature (ci-après : SFFN) par
+sa section nature (ci-après : section nature) exerce toutes les tâches qui ne
+sont pas expressément réservées à d'autres autorités.
 2
 
-Il exerce toutes les tâches qui ne sont pas expressément réservées à d'autres
-autorités.
-3
+Il lui appartient notamment de :
 
-Il lui appartient notamment de:
-
-a) coordonner la mise en œuvre de l'OQE au niveau cantonal;
-b) formuler à l'intention du Conseil d'Etat, en collaboration avec l'OPDI, toutes
-propositions concernant la mise en œuvre de l'OQE, notamment au sujet
-des exigences minimales pour l'attribution de contributions à la qualité
-écologique;
+a) coordonner au niveau cantonal la mise en œuvre des dispositions de l'OPD
+relatives aux contributions pour la qualité de la biodiversité de niveau II et
+pour la mise en réseau ;
+b) formuler à l'intention du Conseil d'État, en collaboration avec l'OPDI, toutes
+propositions concernant la mise en œuvre de ce volet biodiversité,
+notamment au sujet des exigences minimales pour l'attribution de
+contributions à la biodiversité ;
 c) dispenser aux intéressés tous conseils et informations en relation avec la
-mise en réseau de surfaces de compensation écologique (ci-après: SCE).
+mise en réseau de surfaces de promotion de la biodiversité (ci-après :
+SPB) ;
+d) organiser les contrôles (contrôles de base et contrôles supplémentaires)
+conformément aux exigences de la Confédération ;
+e) nommer les experts pour le niveau de qualité II.
 Commission pour
 la promotion de la
-qualité écologique
+biodiversité dans
+la zone agricole
 a) rôle
 
-Art. 410) 1Une commission pour la promotion de la qualité écologique (ciaprès: la commission) participe à titre consultatif à la mise en œuvre de l'OQE
-et contribue à assurer la coordination.
+Art. 4 1Une commission pour la promotion de la biodiversité dans la zone
+agricole (ci-après : la commission) participe à titre consultatif à la mise en
+œuvre du volet biodiversité et contribue à assurer la coordination avec d'autres
+aides financières touchant à la zone agricole, en particulier avec les
+contributions à la qualité du paysage prévues par l'OPD.
 2
 
-La commission est notamment consultée dans les cas suivants:
+La commission est notamment consultée dans les cas suivants :
 
 a) lors de la fixation des exigences minimales en matière de qualité biologique
-des SCE (ci-après: critères qualité) et de mise en réseau (ci-après: critères
-réseau);
-b) lors de l'examen des projets de mise en réseau;
-c) lors de l'organisation du contrôle de la qualité biologique et des réseaux;
-d) lors de la nomination d'experts par la section nature.
+des SPB (ci-après : critères qualité) et de mise en réseau (ci-après : critères
+réseau) ;
+b) lors de la fixation du barème des contributions ;
+c) lors de l'examen des projets de mise en réseau et lors des demandes de
+renouvellement des réseaux approuvés ;
+d) lors de l'organisation des contrôles (contrôle de base et contrôles
+supplémentaires) de la qualité biologique et des réseaux.
 3
 
 Les membres de la commission peuvent assister aux visions locales
@@ -135,159 +129,147 @@ effectuées lors des expertises.
 b) composition et
 nomination
 
-Art. 511)
+Art. 5
 
 1
 
-La commission comprend les membres suivants:
+La commission comprend les membres suivants :
 
-a) le chef de la section nature, qui la préside;
-b) le chef de l’OPDI;
-c) trois représentants des milieux agricoles;
-d) trois représentants d'une ou plusieurs associations de protection de la
-nature;
-e) un autre membre du service de la faune, des forêts et de la nature, ou un
-membre du service de l'énergie et de l'environnement.
-
-9)
-
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-11)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2008 (FO 2008 N° 52)
-et A du 22 février 2010 (FO 2010 N° 8)
-10)
-
+a) le chef de la section nature, qui la préside ;
+b) le chef de l’OPDI ;
+c) un autre collaborateur de l'OPDI ;
 2
 
 461.13
+d) trois représentants des milieux agricoles ;
+e) trois représentants d'associations de protection de la nature ;
+f) deux ou trois membres issus du SFFN ou du service de l'énergie et de
+l'environnement.
 2
 
-A l'exception du chef de la section nature et du chef de l'OPDI, qui en font
+À l'exception du chef de la section nature et du chef de l'OPDI qui en font
 partie d'office, les membres de la commission sont nommés pour une durée de
-quatre ans par le Conseil d'Etat, sur proposition du chef du département.
+quatre ans par le Conseil d'État, sur proposition du chef du DDTE.
 3
 
 La commission peut en outre s'adjoindre la collaboration de spécialistes
 qualifiés, avec voix consultative.
 c) fonctionnement
 
-Art. 612) 1La section nature assure le secrétariat de la commission, qui
+Art. 6 1La section nature du SFFN assure le secrétariat de la commission, qui
 s'organise elle-même pour le surplus.
 2
 
 Les membres de la commission sont tenus de garder le secret au sujet des
-faits dont ils ont eu connaissance dans l'exercice de leur fonction;
+faits dont ils ont eu connaissance dans l'exercice de leur fonction.
 
 CHAPITRE 2
 Exigences minimales en matière de qualité biologique et de mise
 en réseau
-Fixation des
+Critères qualité et
+réseau
+a) fixation des
 critères
 
-Art. 713) 1La section nature, en collaboration avec l'OPDI, élabore des
-propositions de critères qualité et de critères réseau, puis les soumet à la
-commission.
+Art. 7 1La section nature, en collaboration avec l'OPDI, élabore des
+propositions de critères réseau.
 2
 
-Les critères sont ensuite adoptés par le Conseil d'Etat, ainsi que le barème
-des contributions à la qualité écologique.
-Publication
+Elle élabore des propositions de critères qualité complétant les critères
+fédéraux en la matière, lorsqu'il y a lieu de tenir compte de particularités
+régionales.
+3
 
-Art. 814) 1Après leur approbation par l'Office fédéral de l'agriculture, les
-critères qualité, les critères réseau et le barème des contributions sont publiés
-séparément. En tant qu'annexes 1 et 2 au présent règlement, ils en font partie
-intégrante.
+Les critères sont ensuite adoptés par le Conseil d'État, ainsi que le barème
+des contributions.
+b) publication
+
+Art. 8 1Après leur approbation par l'office fédéral de l'agriculture, les critères
+qualité et les critères réseau sont publiés séparément. En tant qu'annexes 1 et
+2 au présent règlement, ils en font partie intégrante.
 2
 
 Ils peuvent être consultés en tout temps auprès de la section nature et de
-l'OPDI.
+l'OPDI, ainsi que sur le site internet de l'État.
+Conventions de
+protection
+
+Art. 9 Le versement des contributions du volet biodiversité est subordonné à
+la conclusion d'une convention de protection pour les surfaces soumises à des
+contraintes de protection de la nature en vertu des articles 18a, 18b, 23c et
+23d LPN.
 
 CHAPITRE 3
-Qualité biologique: octroi des contributions et contrôles
-Section 1: Procédure d'octroi des contributions
+Octroi des contributions et contrôles pour la qualité biologique
+Section 1 : procédure d'octroi des contributions
 Dépôt de la
 demande
 
-Art. 9 Le requérant dépose sa demande auprès de l'OPDI au moyen des
-formules ad hoc, dûment remplies et signées.
-
-Expertise
-d'attestation de la
-qualité
-
-Art. 10 La qualité biologique des SCE proposées fait l'objet d'une expertise,
-qui a pour but de déterminer si les surfaces correspondent aux critères fixés
-par le Conseil d'Etat.
-
-Décision d'octroi
-
-Art. 1115) 1Le SAGR détermine sur la base des critères qualité si les surfaces
-proposées peuvent être approuvées pour une durée d'utilisation de six ans et
-si le requérant a droit à la contribution requise. Le cas échéant, il fixe le
-montant de celle-ci.
-
-12)
-
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-14)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-15)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-13)
+Art. 10 Le requérant dépose sa demande auprès de l'OPDI au moyen des
+formulaires papier ou électroniques fournis par ledit office, dans les délais fixés
+à cet effet.
 
 3
 
 461.13
+Contrôle de base
+
+Art. 11 La qualité biologique des surfaces proposées fait l'objet d'un contrôle
+de base au sens de la législation fédérale sur les contrôles dans les
+exploitations agricoles, qui a pour but de déterminer si les surfaces
+correspondent aux critères fixés par le Conseil d'État.
+
+Décision d'octroi
+
+Art. 12 1Le SAGR détermine, sur la base des critères qualité, si les surfaces
+proposées peuvent être approuvées pour une durée d'utilisation de 8 ans et si
+le requérant a droit à la contribution requise. Le cas échéant, il fixe le montant
+de celle-ci.
 2
 
 Cette décision est rendue selon la procédure fixée par le règlement général
-d'exécution de la loi sur la promotion de l'agriculture, du 17 décembre 199716),
-pour les décisions relatives aux contributions prévues par le droit fédéral.
+d'exécution de la loi sur la promotion de l'agriculture (RELPAgr), du 22 juin
+2009, pour les décisions en matière de paiements directs.
+3
 
-Section 2: Contrôles
-Expertise de
-contrôle
+La durée d'utilisation peut être réduite aux conditions fixées par l'OPD.
 
-Art. 1217) 1Le SAGR veille à ce que des expertises soient effectuées
-régulièrement pour contrôler la qualité biologique des SCE bénéficiant de
-subventions.
+Section 2 : Contrôles
+Contrôles
+
+Art. 13 1Le SFFN, en collaboration avec l'OPDI, veille à ce que des contrôles
+de la qualité biologique de niveau II soient effectués conformément aux
+exigences fixées par le droit fédéral pour les contrôles des exploitations
+agricoles.
 2
 
-Une telle expertise doit avoir lieu au moins une fois pendant la durée
-d'utilisation obligatoire de six ans.
+Un nouveau contrôle de base est effectué au cours de la dernière année
+d’utilisation des surfaces pour lesquelles le requérant dépose une demande
+renouvellement.
 Réduction et refus
 des contributions
 
-Art. 1318) S'il s'avère, à l'occasion de l'expertise de contrôle ou à tout autre
-stade de la durée d'utilisation, que les contributions doivent être réduites ou
-refusées pour l'un ou plusieurs des motifs mentionnés par l'OQE, le SAGR
-réexamine sa décision.
-
-Renouvellement
-de l'utilisation
-
-Art. 14 A l'issue de la durée d'utilisation obligatoire, le requérant peut
-formuler une nouvelle demande pour une durée de six ans, sur la base d'une
-nouvelle expertise.
+Art. 14 S'il s'avère, à l'occasion de ces contrôles ou à tout autre stade de la
+durée d'utilisation, que les contributions doivent être réduites ou refusées pour
+l'un ou plusieurs des motifs mentionnés par l'OPD, le SAGR réexamine la
+situation dans une nouvelle décision.
 
 CHAPITRE 4
-Réseaux écologiques: octroi des contributions et contrôles
-Section 1: Procédure d'octroi des contributions
+Octroi des contributions et contrôles pour les réseaux écologiques
+Section 1 : procédure d'octroi des contributions
 Approbation du
 réseau
 a) présentation du
 projet
 
-Art. 1519) 1Le projet de réseau est présenté à la section nature, selon les
-modalités définies dans l'annexe 1.
+Art. 15 1Le projet de réseau et de renouvellement d'un réseau est présenté à
+la section nature, selon les modalités définies dans l'annexe 1.
 
 b) tâches de la
 section nature
 
-Art. 1620) 1Conformément aux modalités fixées dans l'annexe 1, la section
-nature est chargé de:
+Art. 16 Conformément aux modalités fixées dans l'annexe 1, la section nature
+est chargée de :
 
 2
 
@@ -296,134 +278,109 @@ de projet, qui les représente tout au long de la procédure d'approbation et de
 mise en œuvre du réseau.
 
 a) préaviser à l'intention du porteur de projet le périmètre et les objectifs
-provisoires du réseau proposés par celui-ci;
-b) consulter si nécessaire d'autres services de l'Etat pendant la procédure
-d'approbation;
-c) transmettre le projet définitif au département, avec son préavis.
-
-c) approbation
-
-16)
-
-RSN 910.10
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-18)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-19)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-20)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-17)
+provisoires du réseau proposés par celui-ci ;
+b) consulter si nécessaire d'autres services de l'État pendant la procédure
+d'approbation ;
+c) soumettre le projet à la commission pour la promotion de la qualité
+écologique ;
 
 4
 
 461.13
-Art. 17 Lorsqu'il correspond aux critères définis par le Conseil d'Etat, le projet
-de réseau est approuvé par le département, pour une durée d'utilisation de six
-ans.
+d) transmettre le projet définitif et les demandes de renouvellement au DDTE
+avec son préavis.
+c) approbation
+
+Art. 17 1Lorsqu'il correspond aux critères définis par le Conseil d'État, le
+projet de réseau ou de renouvellement est approuvé par le DDTE pour une
+durée d'utilisation de 8 ans.
+2
+
+La durée d'utilisation peut être réduite ou augmentée aux conditions fixées par
+l'OPD.
 Versement des
 contributions
 a) demande
 
 Art. 18 Une fois la décision d'approbation entrée en force, les exploitants
 partenaires du réseau peuvent demander à bénéficier des contributions, en
-adressant à l'OPDI dans les délais fixés à cet effet les formules ad hoc,
-dûment remplies et signées.
+adressant à l'OPDI les formulaires papier ou électroniques fournis par ledit
+office dans les délais fixés à cet effet.
 
 b) rapport annuel
 
-Art. 1921) Dans les délais fixés à cet effet par l'OPDI, le porteur de projet
-remet chaque année à la section nature un rapport contenant la liste, la
-localisation et le type des surfaces qui ont fait l'objet d'une demande de
-contribution.
+Art. 19 Dans les délais fixés à cet effet par l'OPDI, le porteur de projet remet
+chaque année à la section nature la liste, la localisation et le type des surfaces
+qui ont fait l'objet d'une demande de contribution.
 
 c) décision
 
-Art. 2022) Sur la base du rapport annuel contrôlé par la section nature, le
-SAGR détermine si les requérants ont droit à la contribution requise et, le cas
-échéant, en fixe le montant, selon la procédure fixée par le règlement général
-d'exécution de la loi sur la promotion de l'agriculture pour les décisions
-relatives aux contributions prévues par le droit fédéral.
+Art. 20 Sur la base du contrôle effectué par la section nature, le SAGR
+détermine si les requérants ont droit à la contribution requise et, le cas
+échéant, en fixe le montant, selon la procédure fixée par le RELPAgr, pour les
+décisions en matière de paiements directs.
 
-Section 2: Contrôles
+Section 2 : contrôles
 Pendant la durée
 d'utilisation
 obligatoire
 a) rapport
 
-Art. 2123) Au plus tard trois ans après l'entrée en force de la décision
+Art. 21 Au plus tard 4 ans après l'entrée en force de la décision
 d'approbation, le porteur de projet remet à la section nature un rapport
 intermédiaire décrivant le fonctionnement du réseau.
 
-b) expertise
+b) contrôle
 
-Art. 2224) S'il l'estime nécessaire au vu du rapport, la section nature peut
-charger un expert de contrôler le fonctionnement du réseau.
+Art. 22 Le SFFN, en collaboration avec l'OPDI, veille à ce que des contrôles
+du fonctionnement des réseaux soient effectués conformément aux exigences
+fixées par le droit fédéral pour les contrôles des exploitations agricoles.
 
 c) décision
 
-Art. 2325) 1S'il s'avère, à l'occasion du contrôle ou à tout autre stade de la
-durée d'utilisation, que les contributions doivent être réduites ou refusées pour
-l'un ou plusieurs des motifs mentionnés par l'OQE, le SAGR réexamine sa
-décision.
+Art. 23 1S'il s'avère, à l'occasion du contrôle ou à tout autre stade de la durée
+d'utilisation, que les contributions doivent être réduites ou refusées pour des
+motifs mentionnés par l'OPD, le SAGR réexamine sa décision.
 2
 
 Le cas échéant, la section nature lui transmet le rapport intermédiaire, voire
-les résultats d'expertise, avec son préavis.
+les résultats du contrôle, avec son préavis.
 A l'issue de la
 durée d'utilisation
 obligatoire
 a) rapport
 
-Art. 2426) 1Au plus tard six mois avant la fin de la sixième année d'utilisation,
-le porteur de projet remet à la section nature un rapport final sur le
+Art. 24 1Au plus tard six mois avant la fin de la 8e année d'utilisation, le
+porteur de projet remet à la section nature un rapport final sur le
 fonctionnement du réseau.
 2
 
-Le cas échéant, le rapport précise que les partenaires du réseau entendent
-conserver ce dernier pour une nouvelle période de six ans et propose
-d'éventuelles adaptations du projet.
-
-21)
-
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-23)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-24)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-25)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-26)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-22)
+Le rapport précise si les partenaires du réseau entendent renouveler le
+réseau pour une nouvelle période de 8 ans et propose le cas échéant des
+adaptations du projet.
+b) conservation du Art. 25 1Si les partenaires demandent à renouveler le réseau, le DDTE statue
+réseau
+sur leur requête.
 
 5
 
 461.13
-b) conservation du Art. 2527) 1Si les partenaires demandent
-réseau
-département statue sur leur requête.
-
-à conserver le réseau, le
-
 2
 
 Au préalable, la section nature peut charger un expert de contrôler le
 fonctionnement du réseau.
 
 CHAPITRE 5
-Règles communes pour les expertises relatives à la qualité
-biologique et aux réseaux écologiques
-Contre-expertises
+Règles communes pour les contrôles relatifs à la qualité biologique
+et aux réseaux écologiques
+Contre-expertise
 
-Art. 26 Dès qu'ils ont pris connaissance du résultat d'une expertise, le
-requérant ou le porteur de projet disposent de dix jours pour demander une
-contre-expertise.
+Art. 26 Le requérant ou le porteur de projet dispose de 10 jours dès réception
+du résultat du contrôle pour demander une contre-expertise.
 
 Experts
 
-Art. 2728) 1Les expertises et les contre-expertises sont effectuées par des
+Art. 27 1Les contrôles et les contre-expertises sont effectuées par des
 professionnels qualifiés, désignés par la section nature.
 2
 
@@ -432,135 +389,134 @@ d'organisations présentant toutes garanties de compétence et d'indépendance.
 Déroulement des
 expertises
 
-Art. 28 1Les expertises et les contre-expertises ont lieu en présence de
-l'exploitant ou de son représentant.
+Art. 28 1Les contrôles sont effectués après avoir averti les exploitants. Les
+contre-expertises ont lieu en présence de l'exploitant ou de son représentant.
 2
 
 Le requérant est tenu de fournir les renseignements et les pièces justificatives
 nécessaires. Il doit permettre aux experts d'accéder aux terres.
 Financement
 
-Art. 29 1Le coût des expertises d'attestation de la qualité biologique est à la
-charge des requérants.
+Art. 29
+
+1
+
+Le coût des contrôles de base est à la charge des requérants.
+
 2
 
-L'Etat prend en charge le coût des expertises de contrôle de la qualité
-biologique et des réseaux.
+L'État peut subventionner jusqu'à hauteur de 25% le coût des contrôles de
+renouvellement.
 3
 
+L'État prend en charge les contrôles supplémentaires prévus par l'OCCEA
+ainsi que les frais liés à l'élaboration des contrats LPN.
+4
+
 Le coût des contre-expertises est supporté par les requérants. Il est toutefois
-pris en charge par l'Etat lorsque la contre-expertise établit, contrairement à
+pris en charge par l'État lorsque la contre-expertise établit, contrairement à
 l'expertise, que les surfaces concernées correspondent aux critères adoptés
-par le Conseil d'Etat.
+par le Conseil d'État.
 
 CHAPITRE 6
 Dispositions financières
 Part cantonale
 
-Art. 30 La part des contributions qui n'est pas prise en charge par la
+Art. 30 La part des contributions réseaux qui n'est pas prise en charge par la
 Confédération est versée sous forme d'aide financière.
 
 Autres
 subventions
 cantonales
-a) qualité
-biologique
-
-Art. 31 L'Etat peut subventionner sous forme d'aide financière le coût des
-expertises d'attestation de la qualité, au maximum à concurrence du 25% de
-leur coût total.
-
-b) réseaux
+a) réseaux
 écologiques
 
-Art. 3229) 1L'Etat peut également subventionner sous forme d'aide financière
-les coûts d'élaboration et de mise en place de réseaux servant de référence ou
+Art. 31 1L'État peut également subventionner sous forme d'aide financière les
+coûts d'élaboration et de mise en place de réseaux. Aucune subvention ne
+sera en revanche versée lors d'une demande de renouvellement.
 
-27)
+b) octroi des
+subventions
 
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-29)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-28)
+Art. 32
 
-6
-
-461.13
-comprenant des secteurs particulièrement sensibles du point de vue de la
-protection de la nature et du paysage.
 2
-
-La subvention pourra couvrir la totalité du coût des opérations précitées.
-
-3
 
 La demande de subvention, accompagnée d'un devis, doit être adressée à la
 section nature.
-c) octroi des
-subventions
 
-Art. 33
+2
 
 1
 
 Les subventions cantonales sont versées à fonds perdus.
 
-2
-
 Les subventions autres que la part cantonale sont allouées par décision du
-département.
+DDTE.
+
+6
+
+461.13
 Limites
 
-Art. 34 La part cantonale et les autres subventions cantonales sont versées
+Art. 33 1La part cantonale et les autres subventions cantonales sont versées
 dans les limites des crédits budgétaires.
+2
+
+Elles sont réduites proportionnellement aux réductions éventuelles qui
+seraient décidées par la Confédération.
 
 CHAPITRE 7
 Voies de droit
 Réclamation
 
-Art. 3530) Les décisions du SAGR peuvent faire l’objet d’une réclamation
-auprès dudit service, conformément au règlement général d’exécution de la loi
-sur la promotion de l’agriculture.
-
-Recours
-
-Art. 3631) Les décisions du département peuvent faire l’objet d’un recours
-auprès du Tribunal cantonal, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197932).
+Art. 34 Les décisions du SAGR peuvent faire l’objet d’une réclamation auprès
+dudit service, conformément au RELPAgr.
 
 Renvoi aux règles
 ordinaires
 
-Art. 37 Sous réserve des dispositions particulières du présent règlement, la
-procédure et les voies de droit sont régies par la LPJA et la loi sur
-l’organisation du Conseil d’Etat et de l’administration cantonale, du 22 mars
-198333).
+Art. 35 Sous réserve des dispositions particulières du présent règlement, la
+procédure et les voies de droit sont régies par la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 19798) et la loi sur l’organisation
+du Conseil d’État et de l’administration cantonale (LCE), du 22 mars 19839).
 
 CHAPITRE 8
-Disposition finale
+Dispositions finales
+Modification du
+droit en vigueur
+
+Art. 36 Le règlement général d'exécution de la loi sur la promotion de
+l'agriculture (RELPAgr), du 22 juin 2009, est complété comme suit :
+Art. 24a
+Les contributions pour la qualité de la biodiversité de niveau II et pour la
+mise en réseau sont régies par le règlement d'exécution spécifique à ces
+contributions.
+
+Abrogation
+
+Art. 37 Le présent règlement abroge le règlement d'exécution de
+l'ordonnance fédérale sur la qualité écologique (OQE), du 24 novembre
+200410).
+
 Entrée en vigueur
 
 Art. 38
 
 1
 
-Le présent règlement entre immédiatement en vigueur.
+Le présent règlement entre en vigueur immédiatement.
 
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
+législation neuchâteloise.
 
-30)
+8)
 
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-32)
 RSN 152.130
-33)
 RSN 152.100
-31)
+10) FO 2004 N° 93
+9)
 
 7
