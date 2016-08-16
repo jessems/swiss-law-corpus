@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "910.10"
 title: "Règlement général d'exécution de la loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2015-12-31"
-source: "https://www.lexfind.ch/tolv/54057/fr"
+version: "2016-08-17"
+source: "https://www.lexfind.ch/tolv/54059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10162"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ général d'exécution de la loi sur la promotion de
 l'agriculture (RELPAgr)
 
 Etat au
-31 décembre 2015
+17 août 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la promotion de l'agriculture (LPAgr), du 28 janvier 20091);
@@ -455,11 +455,11 @@ réclamation
 Art. 24 Le service statue sur la réclamation en prenant une décision sujette à
 recours.
 
-Contributions pour Art. 24a17) Les contributions pour la qualité de la biodiversité de niveaux II et
+Contributions pour Art. 24a17) Les contributions pour la qualité de la biodiversité de niveau II et
 la qualité de la
-III et pour la mise en réseau sont régies par le règlement d'exécution
+pour la mise en réseau sont régies par le règlement d'exécution spécifique à
 biodiversité et pour
-la mise en réseau spécifique à ces contributions.
+la mise en réseau ces contributions.
 
 Section 2: Crédits d'investissements, aides aux exploitations paysannes
 et autres mesures d'accompagnement social
@@ -482,14 +482,14 @@ Financement
 
 Art. 27 Les crédits d'investissements et l'aide aux exploitations paysannes
 sont financés par:
-
 17)
 
 6
 
 er
 
-Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015 et
+modifié par R du 17 août 2016 (RSN 461.13; FO 2016 N° 33) avec effet au 17 août 2016
 
 910.10
 a) le fonds d'investissement agricole;
@@ -897,7 +897,10 @@ d'experts, du 26 décembre 1972.
 
 Lorsqu'ils sont chargés de certains actes d'enquête, ils ont droit à une
 indemnité d'instruction de 50 à 250 francs.
+3
 
+Pour les objets examinés par voie de circulation, l'indemnité est de 10 à 50
+francs par dossier.
 24)
 
 Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
@@ -905,10 +908,6 @@ Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
 11
 
 910.10
-3
-
-Pour les objets examinés par voie de circulation, l'indemnité est de 10 à 50
-francs par dossier.
 4
 
 Les titulaires de fonctions publiques ne peuvent toutefois prétendre qu'aux
