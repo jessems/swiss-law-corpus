@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160713/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160713-it-pdf-a.pdf"
+version: "2016-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160818/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160818-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 13 luglio 2016)
+del 18 novembre 2015 (Stato 18 agosto 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -265,10 +265,10 @@ della GU L 195 del 2.6.2004, pag. 12.
 4
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del 14 gen.
-2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475), del 30 mar. 2016 (RU 2016 1045),
-del 31 mar. 2016 (RU 2016 1047), del 21 apr. 2016 (RU 2016 1203), del 27 mag. 2016
-(RU 2016 1661), del 21 giu. 2016 (RU 2016 2261), del 30 giu. 2016 (RU 2016 2309)
-e dell’11 lug. 2016, in vigore dal 13 lug. 2016 (RU 2016 2557).
+2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 31 mar. 2016 (RU 2016
+1047), del 21 apr. 2016 (RU 2016 1203), del 27 mag. 2016 (RU 2016 1661), del 21 giu.
+2016 (RU 2016 2261), del 30 giu. 2016 (RU 2016 2309), dell’11 lug. 2016 (RU 2016
+2557) e dell’11 ago. 2016, in vigore dal 18 ago. 2016 (RU 2016 2911).
 
 4
 
@@ -769,8 +769,8 @@ n. 206/2010
 parti autorizzati a introdurre nell’Unione europea determinati animali
 e carni fresche e che definisce le condizioni di certificazione
 veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
-regolamento di esecuzione (UE) 2016/922, GU L 154 dell’11.6.2016,
-pag. 21.
+regolamento di esecuzione (UE) 2016/1248, GU L 204 del 29.7.2016,
+pag. 112.
 60. Regolamento (UE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
 n. 605/2010
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160713/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160713-fr-pdf-a.pdf"
+version: "2016-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160818/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160818-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 13 juillet 2016)
+du 18 novembre 2015 (Etat le 18 août 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -272,10 +272,10 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 4
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
-14 janv. 2016 (RO 2016 55), du 29 janv. 2016 (RO 2016 475), du 30 mars 2016
-(RO 2016 1045), du 31 mars 2016 (RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du
-27 mai 2016 (RO 2016 1661), du 21 juin 2016 (RO 2016 2261), du 30 juin 2016
-(RO 2016 2309) et du 11 juil. 2016, en vigueur depuis le 13 juil. 2016 (RO 2016 2557).
+14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 31 mars 2016
+(RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du 27 mai 2016 (RO 2016 1661), du
+21 juin 2016 (RO 2016 2261), du 30 juin 2016 (RO 2016 2309), du 11 juil. 2016 (RO
+2016 2557) et du 11 août 2016, en vigueur depuis le 18 août 2016 (RO 2016 2911).
 
 4
 
@@ -810,8 +810,9 @@ Règlement (UE) no 206/2010 de la Commission du 12 mars 2010
 ou territoires en provenance desquels l’introduction dans l’Union
 européenne de certains animaux et viandes fraîches est autorisée, et
 définissant les exigences applicables en matière de certification
-vétérinaire, JO L 73 du 20.3.2010, p. 1; modifié en dernier lieu par le
-règlement d’exécution (UE) 2016/922, JO L 154 du 11.6.2016, p. 21.
+vétérinaire, JO L 73 du 20.3.2010, p. 1; modifié en dernier lieu par
+le règlement d’exécution (UE) 2016/1248, JO L 204 du 29.7.2016,
+p. 112.
 
 60. Règlement (CE)
 no 605/2010
@@ -865,15 +866,6 @@ des contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1 ; modifié en dernier lieu par le
 règlement (UE) no 2015/9, JO L 3 du 7.1.2015, p. 10
 
-65. Décision
-2011/163/UE
-
-Décision 2011/163/UE de la Commission du 16 mars 2011 relative à
-l’approbation des plans soumis par les pays tiers conformément à
-l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011,
-p. 40; modifiée en dernier lieu par la décision d’exécution (UE)
-2016/601, JO L 103 du 19.4.2016, p. 43
-
 11
 
 916.443.106
@@ -883,6 +875,15 @@ Production agricole
 Acte législatif de l’UE
 
 Titre et date de publication du texte législatif et de l’acte modificateur
+
+65. Décision
+2011/163/UE
+
+Décision 2011/163/UE de la Commission du 16 mars 2011 relative à
+l’approbation des plans soumis par les pays tiers conformément à
+l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011,
+p. 40; modifiée en dernier lieu par la décision d’exécution (UE)
+2016/601, JO L 103 du 19.4.2016, p. 43
 
 66. Décision
 d’exécution
@@ -961,6 +962,17 @@ Décision d’exécution 2013/519/UE de la Commission du 21 octobre
 desquels les importations de chiens, de chats et de furets sont autorisées ainsi que le modèle du certificat sanitaire devant accompagner
 ces importations, JO L 281 du 23.10.2013, p. 20
 
+12
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
+
+916.443.106
+
+Acte législatif de l’UE
+
+Titre et date de publication du texte législatif et de l’acte modificateur
+
 74. Règlement (UE)
 no 1079/2013
 
@@ -968,17 +980,6 @@ Règlement (UE) no 1079/2013 de la Commission du 31 octobre 2013
 portant dispositions d’application transitoires des règlements du
 Parlement européen et du Conseil (CE) no 853/2004 et (CE)
 no 854/2004, version du JO L 292 du 1.11.2013, p. 10
-
-12
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
-
-Acte législatif de l’UE
-
-916.443.106
-
-Titre et date de publication du texte législatif et de l’acte modificateur
 
 75. …
 76. Règlement
