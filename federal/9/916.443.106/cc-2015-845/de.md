@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160713/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160713-de-pdf-a.pdf"
+version: "2016-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160818/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160818-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 13. Juli 2016)
+vom 18. November 2015 (Stand am 11. August 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -249,11 +249,11 @@ ABl. L 232 vom 5.8.2014, S. 5.
 4
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55), vom 29. Jan. 2016 (AS 2016 475), vom 30. März 2016
-(AS 2016 1045), vom 31. März 2016 (AS 2016 1047), vom 21. April 2016
-(AS 2016 1203), vom 27. Mai 2016 (AS 2016 1661), vom 21. Juni 2016 (AS 2016 2261),
-vom 30. Juni 2016 (AS 2016 2309) und vom 11. Juli 2016, in Kraft seit 13. Juli 2016
-(AS 2016 2557).
+14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 31. März 2016
+(AS 2016 1047), vom 21. April 2016 (AS 2016 1203), vom 27. Mai 2016
+(AS 2016 1661), vom 21. Juni 2016 (AS 2016 2261), vom 30. Juni 2016 (AS 2016 2309),
+vom 11. Juli 2016 (AS 2016 2557) und vom 11. Aug. 2016, in Kraft seit 18. Aug. 2016
+(AS 2016 2911).
 
 4
 
@@ -817,7 +817,7 @@ aus denen das Verbringen bestimmter Tiere und bestimmten frischen
 Fleisches in die Europäische Union zulässig ist, und zur Festlegung
 der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
-(EU) 2016/922, ABl. L 154 vom 11.6.2016, S. 21.
+(EU) 2016/1248, ABl. L 204 vom 29.7.2016, S. 112.
 
 60. Verordnung (EU)
 Nr. 605/2010
