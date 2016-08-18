@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "930.110"
 title: "Regolamento della legge sulle imprese artigianali"
 lang: "it"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/131601/it"
+version: "2016-08-19"
+source: "https://www.lexfind.ch/tolv/131603/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23421"
 format: "pdf"
 ---
@@ -168,20 +168,28 @@ prescindere dalla fissazione di termini e avviare immediatamente questi procedim
 Capitolo quarto
 Disposizioni varie e finali
 Tasse e emolumenti
+1
 1Le tasse previste dall’art. 19 della legge sono stabilite come segue:
 Art. 11
-a) iscrizione all’albo, fr. 2’000.–, rispettivamente fr. 1’500.– per le imprese facenti parte di
-associazioni affiliate all’UAE;
-b) verifiche tecniche delle conoscenze e competenze professionali, da un minimo di fr. 300.– a
-un massimo di fr. 2’000.–;
-c) tenuta a giorno, fr. 300.– all’anno per categoria professionale.
+a) iscrizione all’albo, fr. 600.–;
+b) tenuta a giorno, fr. 400.– all’anno per categoria professionale.
 2Per le imprese che chiedono di essere iscritte all’albo in più categorie, la tassa di iscrizione
 corrisponde all’importo previsto dalla lettera a) del precedente capoverso più fr. 300.– per
 categoria.
+2bisRimangono riservati i disposti della legge federale sul mercato interno (LMI) del
+6 ottobre 1995. In particolare è possibile prescindere dal prelievo delle tasse di iscrizione e di
+tenuta a giorno per i richiedenti aventi sede o domicilio in un altro Cantone, nella misura in cui gli
+stessi sono abilitati ad operare nel loro Cantone di origine e rispettano i requisiti degli art. 6 e 7
+della legge.
 3Gli emolumenti per le procedure disciplinari e le altre decisioni della commissione sono
 determinati tenendo conto dell’effettivo onere amministrativo.
 4Le tasse e gli emolumenti come pure i proventi delle sanzioni ai sensi degli art. 20 e 22 della
 legge sono incassati dalla commissione tramite la direzione.
+
+1
+
+Art. modificato dal R 16.8.2016; in vigore dal 19.8.2016 - BU 2016, 373.
+
 Finanziamento
 1Le indennità ai membri della commissione sono corrisposte secondo il regolamento
 Art. 12
@@ -191,7 +199,6 @@ Consiglio di Stato del 6 maggio 2008. Quelle per i membri delle sottocommissioni
 2Le rimanenti spese sono assunte dalla commissione.
 3La direzione tiene la contabilità delle entrate e delle uscite e dello stato patrimoniale della
 commissione secondo i principi della gestione finanziaria e in particolare quelli dell’equilibrio
-
 finanziario, della parsimonia e dell’economicità. L’ufficio del controlling e dei servizi centrali
 (UCOSC) del Dipartimento del territorio ne verifica annualmente la correttezza e segnala al
 Consiglio di Stato eventuali situazioni di non conformità.
