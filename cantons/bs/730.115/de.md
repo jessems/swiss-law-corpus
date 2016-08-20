@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2015-11-22"
-source: "https://www.lexfind.ch/tolv/19233/de"
+version: "2016-08-21"
+source: "https://www.lexfind.ch/tolv/19235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Bau- und Planungsverordnung: Ausführungsbestimmungen
 
 Ausführungsbestimmungen zur Bau- und
 Planungsverordnung 1) (ABPV)
-Vom 15. Januar 2009 (Stand 22. November 2015)
+Vom 15. Januar 2009 (Stand 21. August 2016)
 Das Bauinspektorat 2),
 gestützt auf § 67 der Bau- und Planungsverordnung (BPV) vom 19.
 Dezember 2000 3), erlässt folgende Ausführungsbestimmungen:
-§ 1.
+§ 1
 1
 
 Zweck
@@ -38,7 +38,7 @@ dem Bauinspektorat 4). bezüglich der Ausnahmebewilligungserteilung (Anhang 1).
 
 1. Kapitel: Bauinspektorat
 I. Baubewilligungen
-§ 2.
+§ 2
 Das Bauinspektorat 5) koordiniert und leitet das Baubewilligungsverfahren sowie die Überwachung der Bauausführung bis zur Freigabe.
 2
 Das Bauinspektorat 6) nimmt dabei insbesondere die folgenden Aufgaben wahr:
@@ -88,18 +88,18 @@ hinaus hat das Bau- und Verkehrsdepartement dem Bauinspektorat
 die Entscheidbefugnis in allen Fällen gemäss der Aufstellung in Anhang 1 delegiert (§ 25 Abs. 2 BPV).
 
 II. Bauaufsicht
-§ 3.
+§ 3
 Das Bauinspektorat 8) überwacht die bestehenden Bauten und Anlagen mit Bezug auf deren Sicherheit und auf die Einhaltung der Baugesetzgebung. Es geht dabei Reklamationen Dritter im Zusammenhang mit dem baulichen Zustand von Bauten und Anlagen nach
 oder wird aufgrund eigener Kenntnisse und Feststellungen tätig.
 1
 
-§ 4.
+§ 4
 Das Bauinspektorat 9) kontrolliert bei Veränderungen von Parzellen,
 ob die baurechtlichen Vorschriften eingehalten sind (§ 152 BPG).
 1
 
 III. Delegation der Zuständigkeit
-§ 5.
+§ 5
 Das Bauinspektorat 10) leitet das Verfahren für alle Vorhaben, welche
 auf Privatparzellen ausgeführt werden sollen oder welche bei Beanspruchung der Allmend der Nutzung der Privatparzellen dienen.
 2
@@ -130,7 +130,7 @@ Bau- und Planungsverordnung: Ausführungsbestimmungen
 730.115
 
 2. Kapitel: Arten der Bewilligungsverfahren
-§ 6.
+§ 6
 1
 
 Das Bauinspektorat 12) führt folgende Bewilligungsverfahren durch:
@@ -144,7 +144,7 @@ d)
 generelles Baubegehren (§ 32 BPV).
 
 (2.)I. Generelles Baubegehren (§ 32 BPV) 13)
-§ 7.
+§ 7
 Zur Abklärung von Grundsatzfragen oder wesentlichen Teilfragen
 für die Projektierung eines Vorhabens, dessen Realisierung eine Baubewilligung voraussetzt, kann ein generelles Baubegehren durchgeführt werden.
 2
@@ -155,7 +155,7 @@ für die weitere Projektierung des Vorhabens.
 1
 
 (2.)II. Ordentliches Bewilligungsverfahren (§ 30 BPV)
-§ 8.
+§ 8
 Das ordentliche Bewilligungsverfahren besteht aus dem Prüfungsverfahren und dem Einspracheverfahren. Auf Anordnung des Bauinspektorates 14) wird vorgängig ein Zulassungsverfahren durchgeführt.
 2
 Im ordentlichen Bewilligungsverfahren werden Bauten, Anlagen und
@@ -187,7 +187,7 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
 Hochbauten
 
 (2.II.)1. Zulassungsverfahren
-§ 9.
+§ 9
 Das Zulassungsverfahren dient der Abklärung von Grundsatzfragen
 oder wesentlichen Teilfragen, die für die Erteilung einer Bewilligung
 entscheidend sind.
@@ -198,7 +198,7 @@ Die Publikation des Bauvorhabens erfolgt nach positiv abgeschlossener Vorprüfun
 1
 
 (2.II.)2. Einspracheverfahren
-§ 10.
+§ 10
 Im ordentlichen Bewilligungsverfahren wird zusammen mit dem
 Prüfverfahren ein Einspracheverfahren durchgeführt. Das Einspracheverfahren wird durch die Publikation des Bauvorhabens im
 Kantonsblatt sowie im Internet eingeleitet. Massgeblich für den Fristenlauf ist die Publikation im Kantonsblatt.
@@ -206,7 +206,7 @@ Kantonsblatt sowie im Internet eingeleitet. Massgeblich für den Fristenlauf ist
 
 (2.)III. Vereinfachtes Bewilligungsverfahren (§ 31 BPV)
 (2.III.)1. Verfahren
-§ 11.
+§ 11
 Im vereinfachten Bewilligungsverfahren wird ein Prüfverfahren
 durchgeführt. Muss ein Vorhaben publiziert werden, so kann das Bauinspektorat 17) ein Zulassungsverfahren durchführen.
 2
@@ -237,7 +237,7 @@ Bau- und Planungsverordnung: Ausführungsbestimmungen
 730.115
 
 (2.III.)2. Bauvorhaben im vereinfachten Bewilligungsverfahren
-§ 12.
+§ 12
 Im vereinfachten Bewilligungsverfahren werden Vorhaben ohne wesentliche Aussenwirkungen, somit insbesondere die folgenden Vorhaben geprüft:
 a)
 Bauten, Anlagen und Veränderungen innerhalb bestehender
@@ -266,7 +266,7 @@ Höhe in Bereichen ohne geschützte Bäume.
 1
 
 (2.)IV. Meldeverfahren (§ 27 BPV)
-§ 13.
+§ 13
 Für folgende Vorhaben genügt eine Meldung an das Bau- und Gastgewerbeinspektorat: 22)
 a)
 Beseitigung von Bauten und Anlagen, die nicht Gebäude
@@ -357,7 +357,7 @@ direkten Erledigung zugewiesen. Davon ausgenommen sind Meldungen für Solaranlag
 3
 
 (2.)V. Bewilligungsfreie Bauten und Anlagen
-§ 14.
+§ 14
 Die nachfolgenden Vorhaben sind ohne Baubewilligung und Meldung an das Bau- und Gastgewerbeinspektorat zulässig: 29)
 a)
 Firmenaufschriften und Eigenreklamen bis zu einer Fläche
@@ -415,6 +415,7 @@ s) 32)
 
 t) 33)
 u) 34)
+v) 35)
 
 Hochbauten
 
@@ -432,20 +433,19 @@ oder innerhalb bewilligter Familiengartenareale, soweit die
 betroffene Liegenschaft sich weder in der Stadt- oder Dorfbild-Schutzzone befindet noch im Denkmalverzeichnis aufgeführt ist;
 Bagatelländerungen und Lageänderungen von Sendeantennen innerhalb des Toleranzbereiches gemäss der Vollzugshilfe
 des Bau- und Gastgewerbeinspektorates;
-ein Provisorium pro Parzelle und Jahr für die maximale Dauer von insgesamt 2 Wochen.
+ein Provisorium pro Parzelle und Jahr für die maximale Dauer von insgesamt 2 Wochen;
+beleuchtete Fassadendekorationen zwischen Mitte November
+und Mitte Januar. Untersagt sind himmelwärts abstrahlende
+Leuchten. Die Beleuchtung ist zwischen 01:00 Uhr und 06:00
+Uhr auszuschalten.
 
 3. Kapitel: Baubewilligungsverfahren
 (3.)1. Abschnitt: Verfahrensbeteiligte
 (3.1.)I. Bauherrschaft
-§ 15.
+§ 15
 Die Bauherrschaft stellt das Baubegehren. Wo die Bauherrschaft
 selbst nicht fachkundig ist, hat sie für das Verfassen des Bauprojektes
 und die Baueingabe eine Fachperson beizuziehen (§ 37 BPV).
-2
-Ein Wechsel der Bauherrschaft während des Baubewilligungsverfahrens ist dem Bauinspektorat sofort schriftlich mitzuteilen. Für das
-Bauinspektorat 35) gilt der Wechsel mit dem Eingang der Mitteilung als
-erfolgt. Die neue Bauherrschaft tritt in das Verfahren in dem Stadium
-ein, in dem es sich befindet.
 1
 
 § 14 lit. r eingefügt durch den Beschluss des Bauinspektorates vom 23. 4.
@@ -460,7 +460,7 @@ Fassung vom 13. November 2015, wirksam seit 22. November 2015 (KB
 Eingefügt am 13. November 2015, wirksam seit 22. November 2015 (KB
 21.11.2015)
 35)
-§ 15 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+Eingefügt am 8. August 2016, wirksam seit 21. August 2016 (KB 20.08.2016)
 31)
 
 8
@@ -469,23 +469,28 @@ Bau- und Planungsverordnung: Ausführungsbestimmungen
 
 730.115
 
+Ein Wechsel der Bauherrschaft während des Baubewilligungsverfahrens ist dem Bauinspektorat sofort schriftlich mitzuteilen. Für das
+Bauinspektorat 36) gilt der Wechsel mit dem Eingang der Mitteilung als
+erfolgt. Die neue Bauherrschaft tritt in das Verfahren in dem Stadium
+ein, in dem es sich befindet.
+3
 Die Bauherrschaft wird für die Dauer des Baubewilligungsverfahrens bis zum Entscheid von der oder dem im Baubegehrensformular
 genannten Projektverfasserin oder Projektverfasser vertreten. Bei der
 Bauausführung wird die Bauherrschaft durch die verantwortliche
 Fachperson vertreten. Die Bauherrschaft hat einen Wechsel der sie
-vertretenden Personen dem Bauinspektorat sofort schriftlich mitzuteilen. Für das Bauinspektorat 36) gilt der Wechsel mit dem Eingang der
+vertretenden Personen dem Bauinspektorat sofort schriftlich mitzuteilen. Für das Bauinspektorat 37) gilt der Wechsel mit dem Eingang der
 Mitteilung als erfolgt.
-3
+2
 
 (3.1.)II. Projektverfasserin und Projektverfasser
-§ 16.
+§ 16
 Für ein Baubegehren, die Pläne, Nachweise und Berechnungen hat
 eine einzige Person als Projektverfasserin oder Projektverfasser zu
 unterzeichnen. Diese Person ist für die Projektierung des Vorhabens
 gemäss den gesetzlichen Vorschriften und den Regeln der Baukunde
 verantwortlich.
 2
-Auf Verlangen des Bauinspektorates 37) hat sich die Projektverfasserin oder der Projektverfasser über die notwendigen Fachkenntnisse
+Auf Verlangen des Bauinspektorates 38) hat sich die Projektverfasserin oder der Projektverfasser über die notwendigen Fachkenntnisse
 auszuweisen (§ 37 BPV). Die Eignung in fachtechnischer Hinsicht
 wird jenen Personen zuerkannt, die ihr Fachwissen durch eine ausreichende Fachausbildung oder Berufspraxis nachweisen können.
 3
@@ -495,22 +500,16 @@ die unterzeichnete Person über.
 1
 
 (3.1.)III. Verantwortliche Fachpersonen
-§ 17.
+§ 17
 Die Bauarbeiten sind durch eine einzige verantwortliche Fachperson
 zu leiten (§ 57 BPV). Die verantwortliche Fachperson trägt die Verantwortung für die Ausführung des bewilligten Vorhabens gemäss den
 Regeln der Baukunde.
-2
-Die Projektverfasserin oder der Projektverfasser übernimmt als verantwortliche Fachperson mit der Einreichung des Baubegehrens auch
-die Verantwortung für die Bauausführung, sofern dem Bauinspektorat 38) nicht ausdrücklich etwas anderes mitgeteilt wird.
-3
-Bei einem Wechsel der verantwortlichen Fachperson gelten die Vorschriften wie bei einem Wechsel der Projektverfasserin oder des
-Projektverfassers (§ 16 Abs. 3 ABPV).
 1
 
+§ 15 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 15 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 16 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 38)
-§ 17 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 16 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 36)
 37)
 
@@ -520,8 +519,15 @@ Projektverfassers (§ 16 Abs. 3 ABPV).
 
 Hochbauten
 
+Die Projektverfasserin oder der Projektverfasser übernimmt als verantwortliche Fachperson mit der Einreichung des Baubegehrens auch
+die Verantwortung für die Bauausführung, sofern dem Bauinspektorat 39) nicht ausdrücklich etwas anderes mitgeteilt wird.
+3
+Bei einem Wechsel der verantwortlichen Fachperson gelten die Vorschriften wie bei einem Wechsel der Projektverfasserin oder des
+Projektverfassers (§ 16 Abs. 3 ABPV).
+2
+
 (3.1.)IV. Grundeigentümerschaft
-§ 18.
+§ 18
 Die Grundeigentümerschaft bestätigt mit ihrer Unterschrift im Baubegehrensformular, dass sie mit der Einreichung des Baubegehrens
 einverstanden ist und von dessen Inhalt Kenntnis genommen hat.
 2
@@ -531,7 +537,7 @@ Liegenschaft verantwortlich, wenn sie nicht die Bauherrschaft ist.
 
 2. Abschnitt: Verfahren der Baubewilligung
 (2.I.)1. Arten der Formulare
-§ 19.
+§ 19
 Für Baubegehren sowie die Meldeverfahren sind die nachfolgenden
 Formulare zu verwenden:
 a)
@@ -549,18 +555,17 @@ Meldeformular.
 1
 
 (2.II.)3. Anzahl Gesuchsunterlagen
-§ 20.
+§ 20
 Mit jedem Baubegehren ist mindestens die in den Formularen angegebene Anzahl Gesuchsexemplare inklusive sämtlicher Unterlagen
 einzureichen.
 2
-Zum Beschleunigen des Baubewilligungsverfahrens können in Absprache mit dem Bauinspektorat 39) zusätzliche Gesuchsexemplare eingereicht werden.
-3
-Bei generellen Baubegehren sowie bei komplizierten Bauvorhaben,
-insbesondere solche mit Umweltverträglichkeitsprüfung, ist die Anzahl Gesuchsexemplare sowie der weiteren Unterlagen mit dem Bauinspektorat abzusprechen.
+Zum Beschleunigen des Baubewilligungsverfahrens können in Absprache mit dem Bauinspektorat 40) zusätzliche Gesuchsexemplare eingereicht werden.
 1
 
 39)
+40)
 
+§ 17 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 20 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 
 10
@@ -569,9 +574,13 @@ Bau- und Planungsverordnung: Ausführungsbestimmungen
 
 730.115
 
+Bei generellen Baubegehren sowie bei komplizierten Bauvorhaben,
+insbesondere solche mit Umweltverträglichkeitsprüfung, ist die Anzahl Gesuchsexemplare sowie der weiteren Unterlagen mit dem Bauinspektorat abzusprechen.
+3
+
 (2.III.)3. Notwendige Angaben und Unterlagen
 (2.III.3.)1. Formular und Unterschriften
-§ 21.
+§ 21
 
 a) Formular: Originale und Kopien
 
@@ -582,13 +591,13 @@ Ein Gesuchsdossier muss das Originalformular, einen Grundbuchplanauszug sowie di
 enthalten. Für die weiteren Gesuchsdossiers können Kopien verwendet werden.
 1
 
-§ 22.
+§ 22
 
 b) Notwendige Unterschriften
 
 Das amtliche Formular ist von der Grundeigentümerschaft, der Bauherrschaft und der Projektverfasserin oder dem Projektverfasser,
 sämtliche weiteren Unterlagen müssen von der Projektverfasserin
-oder dem Projektverfasser unterzeichnet sein. Auf schriftliches Gesuch hin kann das Bauinspektorat 40) Ausnahmen, namentlich für generelle Baubegehren, gewähren. Das Meldeformular ist nur von der
+oder dem Projektverfasser unterzeichnet sein. Auf schriftliches Gesuch hin kann das Bauinspektorat 41) Ausnahmen, namentlich für generelle Baubegehren, gewähren. Das Meldeformular ist nur von der
 Bauherrschaft zu unterzeichnen.
 2
 Besitzt die Bauherrschaft ein Baurecht an einem Grundstück, so ist
@@ -600,7 +609,7 @@ ist von der entsprechenden Stockwerkeigentümerschaft zu unterzeichnen.
 1
 
 (2.III.3.)2. Situationsgrundlagen für Baubegehren
-§ 23.
+§ 23
 
 a) Situationsgrundlagen
 
@@ -608,22 +617,24 @@ Dem Baubegehren ist das Dokument «Situationsgrundlagen für
 Baugehren» des Grundbuch- und Vermessungsamtes im Original,
 Ausdruck maximal 3 Monate alt, beizulegen. Auf diesem Dokument
 dürfen keine Eintragungen vorgenommen werden.
-2
-Neue Hausnummern sind im Grundbuchplan durch das Tiefbauamt,
-Abteilung Verkehrsbauten/Baulinien und Landerwerb, eintragen zu
-lassen.
 1
 
-40)
+41)
 
 § 22 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
 
 11
 
 730.115
-§ 24.
 
 Hochbauten
+
+Neue Hausnummern sind im Grundbuchplan durch das Tiefbauamt,
+Abteilung Verkehrsbauten/Baulinien und Landerwerb, eintragen zu
+lassen.
+2
+
+§ 24
 
 b) Kopie des Situationsplans aus den Situationsgrundlagen
 
@@ -652,7 +663,7 @@ sind insbesondere Gebäude, Anbauten und Grenzabstände zu vermassen (Fertigmass
 sowie gegenüber den Baulinien und Parzellengrenzen, resp. Gebäudehauptfassaden zu definieren und zu vermassen.
 
 (2.III.3.)3. Pläne und Beilagen
-§ 25.
+§ 25
 
 a) Inhalt der Pläne und Beilagen
 
@@ -661,7 +672,7 @@ Raumaufteilung, die vorgesehenen Baustoffe, die Nutzungen und allfällige Zweck�
 und Neubepflanzungen, Energie- und Schallisolation und alle zur Beurteilung erforderliche Masse ersichtlich sein.
 1
 
-§ 26.
+§ 26
 
 b) Massstab der Pläne
 
@@ -670,19 +681,19 @@ oder 1:50 einzureichen. Für alle Pläne ist der gleiche Massstab zu verwenden. 
 Objekten ausnahmsweise andere Massstäbe zulassen oder vorschreiben.
 1
 
-(2.III.3.)4. Weitere Unterlagen
-§ 27.
-Je nach Bauvorhaben sind weitere Unterlagen erforderlich, welche
-für die Prüfung notwendig sind. Diese Unterlagen sind aus den Baubegehrensformularen ersichtlich.
-1
-
 12
 
 Bau- und Planungsverordnung: Ausführungsbestimmungen
 
-§ 28.
-
 730.115
+
+(2.III.3.)4. Weitere Unterlagen
+§ 27
+Je nach Bauvorhaben sind weitere Unterlagen erforderlich, welche
+für die Prüfung notwendig sind. Diese Unterlagen sind aus den Baubegehrensformularen ersichtlich.
+1
+
+§ 28
 
 a) Berechnung der Bruttogeschossflächen (§§ 5ff. BPG)
 
@@ -691,7 +702,7 @@ eine Berechnung der bestehenden, der geplanten und der gesetzlich
 zulässigen Bruttogeschossflächen einzureichen.
 1
 
-§ 29.
+§ 29
 
 b) Kanalisationsbegehren
 
@@ -699,14 +710,16 @@ Soweit im Rahmen des Baubewilligungsverfahrens über Anlagen der
 Haus- und Grundstücksentwässerung und Anlagen zur Versickerung,
 zur Abwasservorbehandlung sowie über die Einleitung von Abwasser
 in die Kanalisation bzw. in ein Gewässer entschieden werden muss, ist
-dem Bauinspektorat 41) zusammen mit dem Baubegehren ein Kanalisationsbegehren gemäss kantonaler Gewässerschutzverordnung einzureichen.
+dem Bauinspektorat 42) zusammen mit dem Baubegehren ein Kanalisationsbegehren gemäss kantonaler Gewässerschutzverordnung einzureichen.
 1
 
-§ 30.
+§ 30
 
 c) Grundbuchauszüge und Zustimmung Berechtigter
 
-Wenn sich ein Bauvorhaben im Bereich einer Servitut oder einer anderen Eigentumsbeschränkung befindet, ist ein Grundbuchauszug einzureichen, aus dem der Wortlaut der Servitut oder Eigentumsbeschränkung sowie der eventuelle Plan dazu hervor geht.
+Wenn sich ein Bauvorhaben im Bereich einer Servitut oder einer
+anderen Eigentumsbeschränkung befindet, ist ein Grundbuchauszug
+einzureichen, aus dem der Wortlaut der Servitut oder Eigentumsbeschränkung sowie der eventuelle Plan dazu hervor geht.
 2
 Wenn für Bauvorhaben Nachbargrundstücke benutzt werden sollen,
 insbesondere bei Anbauten bei Gebäudegruppen in der Zone 2a (§ 31
@@ -714,17 +727,17 @@ Abs. 2 BPG), Erdankern und Aussenisolationen ist das schriftliche
 Einverständnis der Betroffenen einzuholen.
 1
 
-§ 31.
+§ 31
 
 d) Ausführungspläne
 
-Das Bauinspektorat 42) kann im Bauentscheid für ein Bauvorhaben
+Das Bauinspektorat 43) kann im Bauentscheid für ein Bauvorhaben
 die Eingabe von Ausführungsplänen verlangen.
 2
 Mit der Bauausführung darf erst begonnen werden, wenn das Bauinspektorat die Ausführungspläne genehmigt hat.
 1
 
-§ 32.
+§ 32
 
 e) Erdbebentüchtigkeit
 
@@ -732,16 +745,10 @@ Bei Neubauten sind die Bestimmungen der SIA-Norm 261 einzuhalten.
 2
 Die Überprüfung bestehender Gebäude bezüglich Erdbeben richtet
 sich nach dem SIA-Merkblatt 2018.
-3
-Bei Umbauten (Anbau, Aufbau oder Aufstockung, Eingriff in die
-Tragstruktur) sind Gebäude entsprechend dem SIA-Merkblatt 2018
-zu ertüchtigen.
-4
-Bei Sanierungen ohne Umbauten darf die Tragstruktur durch Schlitze und Aussparungen im Mauerwerk nicht geschwächt werden, andernfalls gelten dieselben Forderungen wie bei Umbauten.
 1
 
-41)
 42)
+43)
 
 § 29: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 31 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
@@ -749,9 +756,18 @@ Bei Sanierungen ohne Umbauten darf die Tragstruktur durch Schlitze und Aussparun
 13
 
 730.115
-§ 33.
 
 Hochbauten
+
+Bei Umbauten (Anbau, Aufbau oder Aufstockung, Eingriff in die
+Tragstruktur) sind Gebäude entsprechend dem SIA-Merkblatt 2018
+zu ertüchtigen.
+4
+Bei Sanierungen ohne Umbauten darf die Tragstruktur durch Schlitze und Aussparungen im Mauerwerk nicht geschwächt werden,
+andernfalls gelten dieselben Forderungen wie bei Umbauten.
+3
+
+§ 33
 
 f) Anträge auf Ausnahmebewilligung (§ 80 BPG und § 25
 BPV)
@@ -761,7 +777,7 @@ Wenn das Bauvorhaben Abweichungen von Bauvorschriften vorsieht, sind die Anträg
 
 (2.IV.)3. Formvorschriften für Pläne
 (2.IV.3.)1. Format und Beschriftung der Pläne
-§ 34.
+§ 34
 Sämtliche Pläne müssen auf dauerhaftem Papier angefertigt, im Aktenformat DIN A4 (21 cm auf 29,7 cm) gefaltet und aussen deutlich
 angeschrieben sein. Elektronisch eingereichte Pläne werden nicht akzeptiert.
 2
@@ -777,7 +793,7 @@ und dem Datum des Bauentscheides zu bezeichnen.
 1
 
 (2.IV.3.)2. Darstellung der Bauteile und Pläne
-§ 35.
+§ 35
 Die Eingabepläne sind gemäss der SIA-Norm 400 darzustellen.
 Auf allen Plänen sind die nachfolgenden Bauteile und Beschriftungen wie folgt hervorzuheben:
 a)
@@ -802,7 +818,7 @@ Bau- und Planungsverordnung: Ausführungsbestimmungen
 730.115
 
 (2.IV.3.)3. Notwendige Angaben in Plänen
-§ 36.
+§ 36
 Auf allen Plänen sind die Räume zu vermassen und ihre bestehende
 und neue Nutzung zu bezeichnen. Aus den Plänen müssen die Abmessungen namentlich von Aussenwänden und Trennbauteilen, Decken,
 Treppen, Korridoren, Dächern, Kaminen, Antennen sowie das lichte
@@ -812,7 +828,7 @@ Für alle Räume, die gesetzliches Licht benötigen, ist zusätzlich die
 Grundfläche und die Fläche der anrechenbaren Fenster anzugeben.
 1
 
-§ 37.
+§ 37
 In den Schnittplänen sind die Höhenkoten und das Profil der entsprechenden Zone sowie die Lichteinfallswinkel einzutragen.
 2
 In den Schnitt- und Fassadenplänen ist das gewachsene Terrain gestrichelt und das neue Terrain mit ausgezogenen Linien anzugeben.
@@ -834,15 +850,15 @@ auch ein separater Plan eingereicht werden.
 
 (2.V.)3 Einspracheverfahren und Publikation
 (2.V.3.)1. Publikation
-§ 38.
-Das Bauinspektorat 43) publiziert die Baubegehren im Kantonsblatt
+§ 38
+Das Bauinspektorat 44) publiziert die Baubegehren im Kantonsblatt
 und im Internet.
 2
 Massgeblich für die Dauer der Einsprachefrist ist die Publikation im
 Kantonsblatt.
 1
 
-43)
+44)
 
 § 38 Abs. 1 : Jetzt: Bau- und Gastgewerbeinspektorat.
 
@@ -853,7 +869,7 @@ Kantonsblatt.
 Hochbauten
 
 (2.V.3.)2. Inhalt der Publikation
-§ 39.
+§ 39
 1
 
 Der Text der Publikation enthält folgende Bestandteile:
@@ -868,7 +884,7 @@ Zeit und Ort der Planauflage;
 e)
 Einsprachefrist.
 
-§ 40.
+§ 40
 1
 
 Einen besonderen Hinweis in der Publikation erfordern:
@@ -884,9 +900,9 @@ e)
 Entscheidpublikation bei grosser Anzahl Einsprachen.
 
 (2.V.3.)3. Hinweisschild
-§ 41.
+§ 41
 Auf alle publizierten Baubegehren wird durch ein Hinweisschild im
-Gelände, das durch das Bauinspektorat 44) veranlasst wird, hingewiesen. Bei Reklamen wird auf ein Hinweisschild verzichtet.
+Gelände, das durch das Bauinspektorat 45) veranlasst wird, hingewiesen. Bei Reklamen wird auf ein Hinweisschild verzichtet.
 2
 Das Hinweisschild enthält den Text der Publikation im Kantonsblatt.
 3
@@ -896,12 +912,12 @@ betroffenen Parzelle angebracht.
 
 (2.VI.)3. Akteneinsicht
 (2.VI.3.)1. Während der Einsprachefrist
-§ 42.
-Während der Einsprachefrist liegen die Akten beim Bauinspektorat 45) für Interessierte zur Einsichtnahme auf.
+§ 42
+Während der Einsprachefrist liegen die Akten beim Bauinspektorat 46) für Interessierte zur Einsichtnahme auf.
 1
 
-44)
 45)
+46)
 
 § 41 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 42 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
@@ -912,14 +928,14 @@ Bau- und Planungsverordnung: Ausführungsbestimmungen
 
 730.115
 
-Während der Einsprachefrist können von allen aufliegenden Unterlagen und Plänen auf dem vom Bauinspektorat 46) bezeichneten
+Während der Einsprachefrist können von allen aufliegenden Unterlagen und Plänen auf dem vom Bauinspektorat 47) bezeichneten
 Gerät in Selbstbedienung unentgeltlich Kopie in den Formaten A4
 oder A3 erstellt werden. Kopien in grösseren Formaten sind nicht
 möglich.
 2
 
 (2.VI.3.)2. Nach Ablauf der Einsprachefrist
-§ 43.
+§ 43
 Nach Ablauf der Einsprachefrist haben die Verfahrenbeteiligten sowie die Einsprecherinnen und Einsprecher Anspruch auf Akteneinsicht. In die Stellungnahmen der mitwirkenden Behörden ist vor dem
 Entscheid nur den Verfahrensbeteiligten Einsicht zu geben. Kopien
 sind wie während der Auflagefrist möglich.
@@ -931,18 +947,18 @@ Baubegehren vorzunehmen.
 1
 
 (2.VI.3.)3. Akteneinsicht bei nicht publizierten Baubegehren
-§ 44.
+§ 44
 Die Unterlagen von nicht publizierten Baubegehren sind nicht öffentlich. Akteneinsicht ist grundsätzlich nur den Verfahrensbeteiligten
 zu gewähren.
 2
 Andere Personen haben anhand eines Gesuches ihr Interesse an der
 Akteneinsicht detailliert darzulegen. Über die Gesuche entscheidet
-das Bauinspektorat 47) im Einzelfall.
+das Bauinspektorat 48) im Einzelfall.
 1
 
 (2.VI.3.)4. Akteneinsicht in archivierte Bauakten
-§ 45.
-Die beim Bauinspektorat 48) aufbewahrten Baupläne können von den
+§ 45
+Die beim Bauinspektorat 49) aufbewahrten Baupläne können von den
 Eigentümerinnen oder Eigentümern der Bauten und ihren Bevollmächtigten, Fassadenpläne auch von bauwilligen Nachbarinnen oder
 Nachbarn und ihren Architektinnen oder Architekten ausgeliehen
 oder eingesehen werden.
@@ -953,10 +969,10 @@ verweigert werden. In diesem Fall werden Kopien abgegeben.
 
 § 42 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 44 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-48)
+49)
 § 45 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-46)
 47)
+48)
 
 17
 
@@ -973,34 +989,34 @@ Für verlorene und beschädigte Akten ist Schadenersatz zu leisten.
 
 (2.VII.)3. Prüfung der Baubegehren
 (2.VII.3.)1. Zwischenberichte
-§ 46.
+§ 46
 Wird bei der Prüfung des Baubegehrens festgestellt, dass aufgrund
 von Anträgen mitwirkender Behörden zusätzliche Unterlagen erforderlich sind oder das Baubegehren überarbeitet werden muss, so kann
-das Bauinspektorat 49) der Projektverfasserin oder dem Projektverfasser in einem Zwischenbericht die Mängel bekannt geben. Die entsprechenden gesetzlichen Grundlagen sind von den mitwirkenden Behörden anzugeben.
+das Bauinspektorat 50) der Projektverfasserin oder dem Projektverfasser in einem Zwischenbericht die Mängel bekannt geben. Die entsprechenden gesetzlichen Grundlagen sind von den mitwirkenden Behörden anzugeben.
 2
 Die Projektverfasserin oder der Projektverfasser hat das Baubegehren innerhalb von drei Monaten zu ergänzen resp. zu überarbeiten.
 Geht innerhalb dieser Frist keine Stellungnahme ein, entscheidet das
-Bauinspektorat 50) über das Baubegehren.
+Bauinspektorat 51) über das Baubegehren.
 1
 
 (2.VII.3.)2. Modell oder Aussteckung
-§ 47.
-Das Bauinspektorat 51) kann von sich aus oder auf Antrag einer mitwirkenden Behörde verlangen, dass ein Modell eingereicht und je
+§ 47
+Das Bauinspektorat 52) kann von sich aus oder auf Antrag einer mitwirkenden Behörde verlangen, dass ein Modell eingereicht und je
 nach Bedeutung des Bauvorhabens eine Profilierung erstellt wird.
 1
 
 (2.VIII.)3. Bauentscheid und Einspracheentscheid
 (2.VIII.3.)1. Inhalt des Bauentscheids
-§ 48.
+§ 48
 Durch Bedingungen und Auflagen im Bauentscheid können Detailänderungen vorgeschrieben werden.
 1
 
 § 46 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 46 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-51)
+52)
 § 47: Jetzt: Bau- und Gastgewerbeinspektorat.
-49)
 50)
+51)
 
 18
 
@@ -1008,17 +1024,17 @@ Bau- und Planungsverordnung: Ausführungsbestimmungen
 
 730.115
 
-In den im Baubegehren enthaltenen Plänen, Beilagen und Nachweisen bezeichnen das Bauinspektorat 52) und die mitwirkenden Behörden Beanstandungen und präzisierende Anforderungen mit grüner
+In den im Baubegehren enthaltenen Plänen, Beilagen und Nachweisen bezeichnen das Bauinspektorat 53) und die mitwirkenden Behörden Beanstandungen und präzisierende Anforderungen mit grüner
 Farbe. Solche Plankorrekturen sind Auflagen des Entscheides gleichgestellt und bilden Bestandteil des Bauentscheides.
 3
 Soll die Festsetzung einer allfälligen Mehrwertabgabe erst nach Erteilung der Baubewilligung erfolgen, so wird ein diesbezüglicher Vorbehalt in den Bauentscheid aufgenommen.
 2
 
 (2.VIII.3.)2. Einspracheentscheid
-§ 49.
+§ 49
 Die Einsprachen werden gleichzeitig mit dem Bauentscheid beantwortet.
 2
-Liegen Einsprachen vor, so ist der Bauentscheid des Bauinspektorates 53) erst vollstreckbar, wenn die Rekursfrist unbenützt abgelaufen
+Liegen Einsprachen vor, so ist der Bauentscheid des Bauinspektorates 54) erst vollstreckbar, wenn die Rekursfrist unbenützt abgelaufen
 ist.
 3
 Erfolgt während des Baubewilligungsverfahrens ein Planaustausch
@@ -1027,7 +1043,7 @@ vorgängig beantwortet.
 1
 
 (2.VIII.3.)3. Zustellung der Entscheide
-§ 50.
+§ 50
 
 a) Bauentscheid
 
@@ -1036,22 +1052,22 @@ ausdrücklich anderes bestimmt.
 2
 Der Einzahlungsschein für die Gebührenrechnung wird der Bauherrschaft mit einer Kopie des Bauentscheides zugestellt, wenn die Bauherrschaft im Baubegehren nicht ausdrücklich anderes bestimmt.
 3
-Ein vollständiges Gesuchsdossier mit Originalplänen und Unterlagen bleibt bei den Akten des Bauinspektorates 54).
+Ein vollständiges Gesuchsdossier mit Originalplänen und Unterlagen bleibt bei den Akten des Bauinspektorates 55).
 4
 Wird mit dem Bauentscheid auch ein Entscheid über die Mehrwertabgabe getroffen, so ist der Bauentscheid zusätzlich der Grundeigentümerschaft sowie allen Berechtigten von selbständigen und dauernden Baurechten am Grundstück zu eröffnen.
 1
 
 § 48 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 49 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-54)
+55)
 § 50 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
-52)
 53)
+54)
 
 19
 
 730.115
-§ 51.
+§ 51
 
 Hochbauten
 
@@ -1061,36 +1077,36 @@ Der Einspracheentscheid und eine Ausfertigung des Bauentscheides
 werden den Einsprecherinnen und Einsprechern grundsätzlich persönlich zugestellt. Der Versand erfolgt gleichzeitig mit dem Bauentscheid.
 1
 
-§ 52.
+§ 52
 Gehen gegen ein Bauvorhaben mehr als zwanzig Einsprachen ein, so
 wird das Dispositiv des Entscheides über die Einsprache publiziert. Es
 gelten hierfür die für die Publikation von Bauvorhaben aufgestellten
 Bestimmungen. Ein Hinweis im Gelände erfolgt jedoch nicht.
 2
-Für den Fristenlauf massgeblich ist das Datum der Publikation. 55)
+Für den Fristenlauf massgeblich ist das Datum der Publikation. 56)
 1
 
-§ 53.
+§ 53
 Einsprachen, die mehrere Unterschriften aufweisen, gelten als eine
 Einsprache. Die Einsprachebeantwortung erfolgt nur an die Erstunterzeichnerin oder den Erstunterzeichner.
 1
 
 (2.VIII.3.)4. Wirkung des Bauentscheides
-§ 54.
+§ 54
 Die Baubewilligung ermächtigt die Bauherrschaft, die im Baubegehren bezeichneten Bauten und Anlagen nach Massgabe des Bauentscheides ausführen zu lassen.
 2
 Die Bewilligung gilt auch für spätere Berechtigte, wenn nicht ausdrücklich anderes bestimmt ist.
 1
 
 (2.VIII.3.)5. Dauer der Gültigkeit des Bauentscheides
-§ 55.
+§ 55
 Die Baubewilligung gilt für die Dauer von drei Jahren. Die Gültigkeitsdauer wird vom Datum des Bauentscheides an gerechnet. Wird
 gegen den Bauentscheid rekurriert, so beginnt die Gültigkeitsdauer
 mit Eröffnung des Entscheides der Rekursinstanz, die das Verfahren
 abschliesst.
 1
 
-55)
+56)
 
 § 52 Abs. 2 in der Fassung des Beschlusses des Bauinspektorats vom 11. 8.
 2010 (wirksam seit 15. 8. 2010).
@@ -1102,40 +1118,16 @@ Bau- und Planungsverordnung: Ausführungsbestimmungen
 730.115
 
 (2.IX.)3. Verlängerung von Provisorien
-§ 56.
+§ 56
 Sollen Bauten und Anlagen, die nur als Provisorien bewilligt wurden,
-über die bewilligte Dauer hinaus bestehen bleiben, so muss die Bauherrschaft beim Bauinspektorat 56) ein neues Baubegehren einreichen.
+über die bewilligte Dauer hinaus bestehen bleiben, so muss die Bauherrschaft beim Bauinspektorat 57) ein neues Baubegehren einreichen.
 Für dieses Baubegehren gelten die gleichen Verfahrensvorschriften,
 wie für das ursprüngliche.
 1
 
-3. Abschnitt: Verfahren der Bauausführung
-(3.)I. Ausführung der Bauten und Anlagen
-(3.I.)1. Baubeginn und Abbrucharbeiten
-§ 57.
-Als Abbruchbeginn gilt der Zeitpunkt, in welchem die öffentlichen
-Werkleitungen abgetrennt und das Gebäude durch Abbrucharbeiten
-unbewohnbar oder unbenutzbar wird.
-1
-
-(3.I.)2. Vorzeitiger Baubeginn oder Gebäudeabbruch
-§ 58.
-Das Bauinspektorat 57) kann auf schriftliches Gesuch hin aus wichtigen Gründen einen vorzeitigen Baubeginn oder Abbruch bewilligen.
-1
-
-(3.I.)3. Projektänderungen während der Bauausführung
-§ 59.
-Soll während der Ausführung von den bewilligten Plänen abgewichen werden, so sind hierüber rechtzeitig abgeänderte Pläne zur Genehmigung einzureichen.
-2
-Sind wesentliche Abweichungen vorgesehen, so kann das Bauinspektorat ein neues Baubegehren verlangen und dessen Publikation verfügen. In diesem Fall sind die Bauarbeiten einzustellen. Das Bauinspektorat 58) kann jedoch zulassen, dass die Bauarbeiten fortgeführt werden, sofern sich die Änderung nicht auf die begonnenen Arbeiten auswirkt.
-1
+57)
 
 § 56: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 58: Jetzt: Bau- und Gastgewerbeinspektorat.
-58)
-§ 59 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-56)
-57)
 
 21
 
@@ -1143,44 +1135,78 @@ Sind wesentliche Abweichungen vorgesehen, so kann das Bauinspektorat ein neues B
 
 Hochbauten
 
+3. Abschnitt: Verfahren der Bauausführung
+(3.)I. Ausführung der Bauten und Anlagen
+(3.I.)1. Baubeginn und Abbrucharbeiten
+§ 57
+Als Abbruchbeginn gilt der Zeitpunkt, in welchem die öffentlichen
+Werkleitungen abgetrennt und das Gebäude durch Abbrucharbeiten
+unbewohnbar oder unbenutzbar wird.
+1
+
+(3.I.)2. Vorzeitiger Baubeginn oder Gebäudeabbruch
+§ 58
+Das Bauinspektorat 58) kann auf schriftliches Gesuch hin aus wichtigen Gründen einen vorzeitigen Baubeginn oder Abbruch bewilligen.
+1
+
+(3.I.)3. Projektänderungen während der Bauausführung
+§ 59
+Soll während der Ausführung von den bewilligten Plänen abgewichen werden, so sind hierüber rechtzeitig abgeänderte Pläne zur Genehmigung einzureichen.
+2
+Sind wesentliche Abweichungen vorgesehen, so kann das Bauinspektorat ein neues Baubegehren verlangen und dessen Publikation verfügen. In diesem Fall sind die Bauarbeiten einzustellen. Das Bauinspektorat 59) kann jedoch zulassen, dass die Bauarbeiten fortgeführt werden, sofern sich die Änderung nicht auf die begonnenen Arbeiten auswirkt.
+1
+
 (3.I.)4. Anzeigen
-§ 60.
+§ 60
 
 a) Baubeginn
 
 Als Baubeginn gilt der Beginn von Abbruch-, Aushub-, Umbau- oder
 Montagearbeiten auf der Baustelle.
 2
-Als Baubeginn ist dem Bauinspektorat 59) schriftlich anzuzeigen:
+Als Baubeginn ist dem Bauinspektorat 60) schriftlich anzuzeigen:
 a)
 bei überbauten Grundstücken: der Beginn der Abbrucharbeiten;
-b)
-bei nicht überbauten Grundstücken: der Beginn des Aushubes;
-c)
-bei Umbauten: der Beginn der Aushub-, Abbruch- oder Umbauarbeiten;
-d)
-bei Anlagen: der Beginn der Montagearbeiten.
 1
 
-§ 61.
+§ 58: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 59 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+60)
+§ 60 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+58)
+59)
 
+22
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
+
+b)
+c)
+d)
+§ 61
+
+730.115
+
+bei nicht überbauten Grundstücken: der Beginn des Aushubes;
+bei Umbauten: der Beginn der Aushub-, Abbruch- oder Umbauarbeiten;
+bei Anlagen: der Beginn der Montagearbeiten.
 b) Vollendung des Rohbaues
 
-Die Vollendung des Rohbaues ist dem Bauinspektorat 60) zu melden,
+Die Vollendung des Rohbaues ist dem Bauinspektorat 61) zu melden,
 sobald das bewilligte Gebäudevolumen errichtet ist.
 2
 Wird bereits vor Vollendung des Rohbaues mit dem Innenausbau begonnen, ist die Meldung gemäss Abs. 1 zu diesem Zeitpunkt einzureichen.
 1
 
-§ 62.
+§ 62
 
 c) Vollendung der Baute oder Anlage
 
-Die Vollendung der Baute oder Anlage ist dem Bauinspektorat 61) anzuzeigen, wenn die Baute oder Anlage keine wesentlichen Sicherheitsmängel aufweist und den Anforderungen des Umwelt- und Gesundheitsschutzes entspricht.
+Die Vollendung der Baute oder Anlage ist dem Bauinspektorat 62) anzuzeigen, wenn die Baute oder Anlage keine wesentlichen Sicherheitsmängel aufweist und den Anforderungen des Umwelt- und Gesundheitsschutzes entspricht.
 1
 
 (3.I.)5. Absteckungen, Schnurgerüstkontrollen und Grenzangaben
-§ 63.
+§ 63
 
 a) Grenzangaben des Grundbuch- und Vermessungsamtes
 
@@ -1200,20 +1226,7 @@ die gesetzlich zulässigen Gebäudedimensionen, sofern diese
 von Bauten betroffen sind.
 1
 
-§ 60 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 61 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-61)
-§ 62: Jetzt: Bau- und Gastgewerbeinspektorat.
-59)
-60)
-
-22
-
-Bau- und Planungsverordnung: Ausführungsbestimmungen
-
-§ 64.
-
-730.115
+§ 64
 
 b) Absteckungen
 
@@ -1224,7 +1237,18 @@ b)
 den Höhenbezugspunkt, der vom kantonalen Höhenfixpunktnetz abzuleiten ist.
 1
 
-§ 65.
+61)
+62)
+
+§ 61 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 62: Jetzt: Bau- und Gastgewerbeinspektorat.
+
+23
+
+730.115
+§ 65
+
+Hochbauten
 
 c) Kontrollen des Grundbuch- und Vermessungsamtes
 
@@ -1237,7 +1261,7 @@ Grenze einhalten müssen, zu kontrollieren, sofern die Absteckung
 nicht durch das Grundbuch- und Vermessungsamt durchgeführt worden ist.
 1
 
-§ 66.
+§ 66
 Die Beseitigung von amtlichen Vermessungseinrichtungen wie
 Grenzsteinen, Grenzzeichen, Vermessungsfixpunkten erfolgt durch
 das Grundbuch- und Vermessungsamt aufgrund eines Auftrages der
@@ -1246,47 +1270,49 @@ betroffenen Eigentümer.
 
 (3.)II Abnahmen
 (3.II.)1. Durchführung
-§ 67.
+§ 67
 Nach Fertigstellung der Bau- und Einrichtungsarbeiten erfolgen die
 Abnahmen durch die zuständigen Behörden zusammen mit der verantwortlichen Fachperson.
 2
-Das Bauinspektorat 62) kann jederzeit Teilabnahmen anordnen.
+Das Bauinspektorat 63) kann jederzeit Teilabnahmen anordnen.
 1
 
 (3.II.)2. Freigabe
-§ 68.
-Das Bauinspektorat 63) fordert die mitwirkenden Behörden auf, ihre
+§ 68
+Das Bauinspektorat 64) fordert die mitwirkenden Behörden auf, ihre
 Abnahmen durchzuführen. Es setzt den mitwirkenden Behörden Frist
 zur Meldung festgestellter Mängel.
 1
 
-62)
-63)
+§ 69
+Werden bei der Abnahme nur untergeordnete Mängel festgestellt, so
+gibt das Bauinspektorat 65) den Bau oder die Anlage provisorisch zur
+Benützung frei.
+1
 
 § 67 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 68: Jetzt: Bau- und Gastgewerbeinspektorat.
+65)
+§ 69 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+63)
+64)
 
-23
+24
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
 
 730.115
 
-Hochbauten
-
-§ 69.
-Werden bei der Abnahme nur untergeordnete Mängel festgestellt, so
-gibt das Bauinspektorat 64) den Bau oder die Anlage provisorisch zur
-Benützung frei.
-2
-Wenn keine Mängel vorliegen und sämtliche Vorschriften des Entscheides des Bauinspektorates 65) erfüllt sind, gibt das Bauinspektorat
+Wenn keine Mängel vorliegen und sämtliche Vorschriften des Entscheides des Bauinspektorates 66) erfüllt sind, gibt das Bauinspektorat
 den Bau oder die Anlagen definitiv zur Benützung frei.
 3
 Mit der definitiven Benützungsfreigabe ist das Baubewilligungsverfahren des betreffenden Baubegehrens abgeschlossen.
-1
+2
 
 4. Kapitel: Definition materieller Vorschriften
 (4.)1. Abschnitt: Bebauung: Messung der Wandhöhe, natürlicher
 Boden
-§ 70.
+§ 70
 Das gewachsene Terrain ist der bei Einreichung des Baugesuches bestehende Verlauf des Bodens. Kleine Geländeunebenheiten im Bereich des Gebäudegrundrisses werden vernachlässigt.
 2
 Auf frühere Verhältnisse ist zurückzugreifen, wenn das Terrain im
@@ -1297,7 +1323,7 @@ Abgrabungen an Gebäuden dürfen maximal ein Drittel der jeweiligen Fassadenlän
 
 (4.)2. Abschnitt: Reklamen: Eigen- und Fremdreklamen (§ 18
 BPV)
-§ 71.
+§ 71
 Eigenreklamen werben für Firmen, Betriebe, Dienstleistungen, Veranstaltungen und dergleichen, die mit dem Standort der Reklame in
 einem örtlichen Zusammenhang stehen.
 2
@@ -1306,27 +1332,25 @@ keinem örtlichen Zusammenhang stehen. Nicht als örtlicher Zusammenhang gilt di
 3
 Firmenaufschriften bestehen aus dem Firmennamen, dem oder den
 Branchenhinweisen (z.B. «Baustoffe», «Metzgerei», «Café», «Restaurant») und gegebenenfalls einem Firmensignet; sie werden am Gebäude der Firma selbst oder in dessen unmittelbarer Nähe angebracht.
+4
+Der örtliche Zusammenhang von Firmen, Betrieben, Dienstleistungen, Veranstaltungen und dergleichen mit dem Standort der Reklame
+ist gegeben, wenn die Reklame am Gebäude selbst oder in dessen unmittelbarer Nähe angebracht ist (z.B. Vorgarten, Betriebsareal, Garten).
 1
 
-64)
-65)
+(4.)3. Abschnitt: Bauweise und Ausstattung: Sicherheit
 
-§ 69 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+66)
+
 § 69 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 
-24
-
-Bau- und Planungsverordnung: Ausführungsbestimmungen
+25
 
 730.115
 
-Der örtliche Zusammenhang von Firmen, Betrieben, Dienstleistungen, Veranstaltungen und dergleichen mit dem Standort der Reklame
-ist gegeben, wenn die Reklame am Gebäude selbst oder in dessen unmittelbarer Nähe angebracht ist (z.B. Vorgarten, Betriebsareal, Garten).
-4
+Hochbauten
 
-(4.)3. Abschnitt: Bauweise und Ausstattung: Sicherheit
-§ 72.
-Das Bauinspektorat 66) führt eine Liste der Normen und Richtlinien,
+§ 72
+Das Bauinspektorat 67) führt eine Liste der Normen und Richtlinien,
 die es als dem Stand der Technik und der Baukunde entsprechend anerkennt. Sämtliche Bauten und Anlagen sind gemäss den vom Bauinspektorat anerkannten Normen und Richtlinien zu planen, auszuführen und zu unterhalten.
 2
 Soweit Normen fehlen, sind die Bauten und Anlagen fachgerecht zu
@@ -1341,11 +1365,11 @@ der Genehmigung durch das Bau- und Verkehrsdepartement. Sie werden am 31. Januar
 die Ausführungsbestimmungen zur Bau- und Planungsverordnung
 (ABPV) vom 2. Dezember 2003 aufgehoben.
 
-66)
+67)
 
 § 72 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
 
-25
+26
 
 Bau- und Planungsverordnung: Ausführungsbestimmungen
 
