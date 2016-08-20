@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.350"
 title: "Verordnung betreffend die von den IWB Industrielle Werke Basel zu entrichtende Konzessionsgebühr"
 lang: "de"
-version: "2010-12-30"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.350/versions/2473/show_as_json"
+version: "2016-08-21"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.350/versions/3904/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4758"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die von den IWB Industrielle Werke Basel zu entrichtende Konzessionsgebühr
 
-Vom 21. Dezember 2010 (Stand 30. Dezember 2010)
+Vom 21. Dezember 2010 (Stand 21. August 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -37,9 +37,9 @@ beschliesst:
 
 ###### § 4 Ablieferung der Konzessionsgebühr
 
-<sup>1</sup> Die IWB entrichten bis spätestens Ende März des Folgejahres, erstmals Ende März 2011 für das Jahr 2010, die gesamte für das Vorjahr gemäss § 2 geschuldete Konzessionsgebühr an den Kanton. Zu Kontrollzwecken übermitteln die IWB dem Departement für Wirtschaft, Soziales und Umwelt zum gleichen Zeitpunkt eine nach den Bereichen Elektrizität, Fernwärme, Erdgas und Trinkwasser gegliederte Aufstellung, die Auskunft über die Abrechnung gegenüber den Kundinnen und Kunden gibt.
+<sup>1</sup> Die IWB entrichten bis spätestens Ende März des Folgejahres, erstmals Ende März 2011 für das Jahr 2010, die gesamte für das Vorjahr gemäss § 2 geschuldete Konzessionsgebühr an den Kanton. \*
 
-<sup>2</sup> Das Departement für Wirtschaft, Soziales und Umwelt kann zur Überprüfung der Abrechnung weitere Auskünfte verlangen und in sämtliche Unterlagen der IWB Einsicht nehmen.
+<sup>2</sup> Das Departement für Wirtschaft, Soziales und Umwelt kann zur Überprüfung der Verrechnung der Konzessionsgebühr an die Kundinnen und Kunden der IWB alle notwendigen Auskünfte verlangen und in sämtliche Unterlagen der IWB Einsicht nehmen. \*
 
 <sup>3</sup> Die Gemeinden Bettingen und Riehen erhalten jährlich einen fixen Anteil an der Konzessionsgebühr in Höhe von 0,5% (Bettingen) beziehungsweise 5% (Riehen).
 
@@ -52,12 +52,16 @@ KB 29.12.2010
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 21.12.2010 | 30.12.2010 | Erlass | Erstfassung | KB 29.12.2010 |
+| 16.08.2016 | 21.08.2016 | § 4 Abs. 1 | geändert | KB 20.08.2010 |
+| 16.08.2016 | 21.08.2016 | § 4 Abs. 2 | geändert | KB 20.08.2010 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 30.12.2010 | Erstfassung | KB 29.12.2010 |
+| § 4 Abs. 1 | 16.08.2016 | 21.08.2016 | geändert | KB 20.08.2010 |
+| § 4 Abs. 2 | 16.08.2016 | 21.08.2016 | geändert | KB 20.08.2010 |
 
 [^1]: SG 772.300.
 [^2]: Wirksam seit 30. 12. 2010.
