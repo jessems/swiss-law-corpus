@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordinanza del DFI del 23 novembre 2005 sugli oggetti che vengono a contatto con le mucose, la pelle e i capelli nonché sulle candele, sui fiammiferi, sugli accendini e sugli articoli per scherzi (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU)"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20150701-it-pdf-a.pdf"
+version: "2016-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20160823/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20160823-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli oggetti che vengono a contatto con le mucose,
 la pelle e i capelli nonché sulle candele, sui fiammiferi,
 sugli accendini e sugli articoli per scherzi
 (Ordinanza sugli oggetti che vengono a contatto con il corpo umano)1
-del 23 novembre 2005 (Stato 1° luglio 2015)
+del 23 novembre 2005 (Stato 23 agosto 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 31 capoverso 5, 38–40, 41 capoverso 2, 42 capoversi 2 e 3, 43
@@ -70,8 +70,8 @@ Derrate alimentari e oggetti d’uso
 Capitolo 2:
 Oggetti d’uso che vengono a contatto con le mucose, la pelle e i capelli
 Sezione 1:
-Requisiti per gli oggetti contenenti metallo che vengono a contatto
-con la pelle6
+Requisiti per gli oggetti contenenti metallo che vengono a contatto con
+la pelle6
 Art. 27
 
 Oggetti contenenti nichelio8
@@ -250,6 +250,7 @@ rimangono sulla pelle. Si applicano le concentrazioni massime ivi menzionate. No
 sono ammesse le combinazioni di diversi conservanti che figurano nella OCos.21
 
 16
+
 17
 18
 19
@@ -259,7 +260,8 @@ sono ammesse le combinazioni di diversi conservanti che figurano nella OCos.21
 4
 
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
-(RU 2008 1161).
+(RU 2008 1161). La correzione del 23 ago. 2016 concerne soltanto il testo francese
+(RU 2016 2967).
 RS 817.023.31
 Nuovo testo giusta il n. II 5 dell’O del DFI del 5 giu. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1981).
@@ -1336,7 +1338,7 @@ Elemento o composto
 Concentrazione massima nel prodotto pronto
 per lʼuso
 
-1 Metalli pesanti
+1. Metalli pesanti
 Arsenico (As)
 Bario (Ba)
 Piombo (Pb)
@@ -1361,11 +1363,13 @@ Stagno (Sn)
 50 mg/kg
 50 mg/kg
 
-2 Altre sostanze
+2. Altre sostanze
 Idrocarburi policiclici aromatici (PAH)
-Benzo(a)pirene (BaP)
 
 0,5 mg/kg
+
+Benzo(a)pirene (BaP)
+
 5 g/kg
 
 65
@@ -1381,79 +1385,21 @@ O sugli oggetti che vengono a contatto con il corpo umano
 
 817.023.41
 Allegato 367
-(art. 15)
+(art. 10, 11 cpv. 3 e 12 cpv. 1)
 
-Norme tecniche concernenti gli oggetti d’uso per lattanti e
-bambini piccoli68
+Norme tecniche applicabili agli oggetti rivestiti che rilasciano
+nichelio68
 Numero
 
 Titolo
 
-Riferimento
-Gazzetta ufficiale
-UE
+SN EN ISO 14534:2009
 
-SN EN 1273-1:2005
+Ottica oftalmica – Lenti a contatto e prodotti per la cura delle
+lenti a contatto – Requisiti fondamentali
+Simboli grafici utilizzati per l’etichettatura dei dispositivi medici
 
-Articoli per puericultura – Girelli –
-Requisiti di sicurezza e metodi di prova
-
-SN EN 1400-1:2002
-
-GU C 38
-del 17.2.2009,
-pag. 12
-GU C 38
-del 17.2.2009,
-pag. 12
-
-Articoli per puericultura – Succhietti
-per neonati e bambini piccoli –
-Parte 1: requisiti generali di sicurezza e
-informazioni relative al prodotto
-GU C 38
-Articoli per puericultura – Succhietti
-del 17.2.2009,
-per neonati e bambini piccoli –
-pag. 12
-Parte 2: Requisiti meccanici e prove
-GU C 38
-Articoli per puericultura – Succhietti
-del 17.2.2009,
-per neonati e bambini piccoli –
-pag. 12
-Parte 3: Requisiti chimici e prove
-GU C 38
-Articoli per puericultura – Sacche porta
-del 17.2.2009,
-bambini e supporti – Requisiti di sicurezza
-pag. 13
-e metodi di prova
-GU C 38
-Articoli per puericultura – Sacche porta
-del 17.2.2009,
-bambini e supporti – Requisiti di sicurezza
-pag. 13
-e metodi di prova
-Articoli per puericultura – Zaini porta-bambini – GU C 38
-del 17.2.2009,
-Requisiti di sicurezza e metodi di prova –
-pag. 13
-Parte 1: Zaini porta-bambini con telaio
-GU C 38
-Articoli per puericultura –
-del 17.2.2009,
-Parte 1: Dispositivi per bere –
-pag. 14
-Requisiti generali meccanici e prove
-
-SN EN 1400-2:2002
-SN EN 1400-3:2002
-SN EN 1466:2004
-SN EN 12586:1999 con
-emendamento AC:2002
-SN EN 13209-1:2004
-SN EN 14350-1:2004
+SN EN 980:2008
 
 67
 
@@ -1472,7 +1418,7 @@ svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 Derrate alimentari e oggetti d’uso
 
 Allegato 469
-(art. 15)
+art. 15)
 
 Norme tecniche concernenti gli oggetti d’uso per lattanti e
 bambini piccoli70
@@ -1480,33 +1426,54 @@ Numero
 
 Titolo
 
-Riferimenti
-Gazzetta Ufficiale
-CE
+Riferimento
+Gazzetta ufficiale
+UE
+
+SN EN 1273-1:2005
+
+Articoli per puericultura – Girelli –
+Requisiti di sicurezza e metodi di prova
 
 SN EN 1400-1:2002
 
-Articoli per puericultura – Succhietti per neonati
-e bambini piccoli – Parte 1: requisiti generali di
-sicurezza e informazioni relative al prodotto
-Articoli per puericultura – Succhietti per neonati
-e bambini piccoli – Parte 2: Requisiti meccanici
-e prove
-Articoli per puericultura – Succhietti per neonati
-e bambini piccoli – Parte 3: Requisiti chimici
-e prove
-Articoli per puericultura – Sacche porta bambini
-e supporti – Requisiti di sicurezza e metodi
-di prova
+Articoli per puericultura – Succhietti
+per neonati e bambini piccoli –
+Parte 1: requisiti generali di sicurezza e
+informazioni relative al prodotto
+Articoli per puericultura – Succhietti
+per neonati e bambini piccoli –
+Parte 2: Requisiti meccanici e prove
+Articoli per puericultura – Succhietti
+per neonati e bambini piccoli –
+Parte 3: Requisiti chimici e prove
+Articoli per puericultura – Sacche porta
+bambini e supporti – Requisiti di sicurezza e
+metodi di prova
+Articoli per puericultura – Sacche porta
+bambini e supporti – Requisiti di sicurezza e
+metodi di prova
+Articoli per puericultura –
+Zaini porta-bambini – Requisiti di sicurezza e
+metodi di prova – Parte 1: Zaini porta-bambini
+con telaio
 Articoli per puericultura – Parte 1: Dispositivi
 per bere – Requisiti generali meccanici e prove
 
-2004/C 100/04
+GU C 38
+del 17.2.2009,
+pag. 12
+GU C 38
+del 17.2.2009,
+pag. 12
 
 SN EN 1400-2:2002
 SN EN 1400-3:2002
+SN EN 1466:2004
 SN EN 12586:1999 con
 emendamento AC:2002
+SN EN 13209-1:2004
+
 SN EN 14350-1:2004
 
 69
@@ -1515,10 +1482,24 @@ SN EN 14350-1:2004
 
 22
 
-2004/C 100/04
-2004/C 100/04
-2004/C 100/04
-2005/L 271/51
+GU C 38
+del 17.2.2009,
+pag. 12
+GU C 38
+del 17.2.2009,
+pag. 12
+GU C 38
+del 17.2.2009,
+pag. 13
+GU C 38
+del 17.2.2009,
+pag. 13
+GU C 38
+del 17.2.2009,
+pag. 13
+GU C 38
+del 17.2.2009,
+pag. 14
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010 (RU 2010 4763).
 Aggiornato dal n. II cpv. 2 dell’O del DFI del 21 dic. 2011 (RU 2012 401) e dal n. II
@@ -1882,8 +1863,8 @@ GU C 38
 del 17.2.2009,
 pag. 13
 Accendini – Accendini di sicurezza bambini – GU L 198
-del 20.7.2006,
 Requisiti in materia di sicurezza e metodi
+del 20.7.2006,
 pag. 44
 di prova
 
