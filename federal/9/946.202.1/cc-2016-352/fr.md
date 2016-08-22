@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordonnance du 3 juin 2016 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20160701-fr-pdf-a.pdf"
+version: "2016-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20160823/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20160823-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le contrôle des biens utilisables à des fins civiles
 et militaires, des biens militaires spécifiques
 et des biens stratégiques
 (Ordonnance sur le contrôle des biens, OCB)
-du 3 juin 2016 (Etat le 1er juillet 2016)
+du 3 juin 2016 (Etat le 23 août 2016)
 
 Le Conseil fédéral suisse,
 vu la loi du 13 décembre 1996 sur le contrôle des biens (LCB)1,
@@ -542,7 +542,7 @@ Conditions d’importation particulières
 1 Quiconque veut importer des biens mentionnés à l’annexe 2, partie 1, doit confir-
 
 mer par écrit à l’OFEN qu’il a connaissance du fait que les biens sont soumis aux
-obligations internationales.
+obligations internationales.10
 2 L’OFEN peut exiger de l’importateur et du destinataire final de ces biens qu’il
 
 fournisse la preuve de l’importation conforme aux prescriptions légales ou de la
@@ -594,7 +594,11 @@ Art. 25
 penser qu’ils sont destinés au développement, à la production, à l’utilisation, à la
 transmission ou à l’engagement d’armes ABC doit demander un permis au SECO.
 
+10
+
 8
+
+Erratum du 23 août 2016, ne concerne que le texte italien (RO 2016 2969).
 
 O sur le contrôle de biens
 
@@ -648,7 +652,7 @@ experts.
 2 Le personnel des associations professionnelles et des organisations spécialisées,
 
 ainsi que les experts sont tenus au secret de fonction au sens de l’art. 320 du code
-pénal10.
+pénal11.
 
 Chapitre 5
 
@@ -660,7 +664,7 @@ Publication
 
 Le texte des annexes 1 à 3 n’est publié ni au Recueil officiel du droit fédéral ni au
 Recueil systématique du droit fédéral.
-10
+11
 
 RS 311.0
 
@@ -673,7 +677,7 @@ Commerce extérieur
 
 Abrogation d’un autre acte
 
-L’ordonnance du 25 juin 1997 sur le contrôle des biens11 est abrogée.
+L’ordonnance du 25 juin 1997 sur le contrôle des biens12 est abrogée.
 Art. 31
 
 Modification d’autres actes
@@ -685,7 +689,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2016.
 
-11
+12
 
 10
 
@@ -697,10 +701,10 @@ ch. II 22, 2011 3981, 2012 1703 annexe 6 ch. II 1 1773 6781 app. 2 ch. 4, 2014 2
 O sur le contrôle de biens
 
 946.202.1
-Annexes 1 à 312
+Annexes 1 à 313
 (art. 2, al. 2, et 3, al. 1 et 2)
 
-12
+13
 
 Les annexes 1 à 3 ne sont pas publiées au RO. Elles peuvent être consultées à l’adresse
 suivante: www.seco.admin.ch > Economie extérieure et Coopération économique >
@@ -729,20 +733,20 @@ Annexe 5
 
 Biens soumis au régime national de contrôle à l’exportation
 
-13
 14
+15
 
 1.
 
 Les armes, les éléments essentiels d’armes, les accessoires d’armes, les munitions et les éléments de munitions au sens de la LArm qui ne sont pas
 soumis à la législation sur le matériel de guerre ni visés à l’annexe 3. Sont
 exemptés du trafic à titre non professionnel les couteaux et les poignards
-selon l’art. 7 de l’ordonnance du 2 juillet 2008 sur les armes13.
+selon l’art. 7 de l’ordonnance du 2 juillet 2008 sur les armes14.
 
 2.
 
 Les matières explosives et la poudre de guerre au sens de la loi du 25 mars
-1977 sur les explosifs14 qui ne sont pas soumises à la législation sur le matériel de guerre ni visées aux annexes 2 et 3.
+1977 sur les explosifs15 qui ne sont pas soumises à la législation sur le matériel de guerre ni visées aux annexes 2 et 3.
 
 RS 514.541
 RS 941.41
@@ -842,9 +846,9 @@ Annexe 8
 
 Modification d’autres actes
 Les actes mentionnés ci-après sont modifiés comme suit:
-…15
+…16
 
-15
+16
 
 16
 

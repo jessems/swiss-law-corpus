@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Verordnung vom 3. Juni 2016 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20160701-de-pdf-a.pdf"
+version: "2016-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20160823/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20160823-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter sowie strategischer Güter
 946.202.1
 
 (Güterkontrollverordnung, GKV)
-vom 3. Juni 2016 (Stand am 1. Juli 2016)
+vom 3. Juni 2016 (Stand am 23. August 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Güterkontrollgesetz vom 13. Dezember 19961 (GKG),
@@ -155,9 +155,7 @@ Staat nach Anhang 6 ausgeführt werden;
 
 d.
 
-Feuerwaffen mit dazugehöriger Munition, die von ausländischen Staaten
-beauftragte Sicherheitsbegleiterinnen oder -begleiter nach angemeldeten
-offiziellen Besuchen wieder ausführen;
+Feuerwaffen mit dazugehöriger Munition, die von ausländischen Staaten beauftragte Sicherheitsbegleiterinnen oder -begleiter nach angemeldeten offiziellen Besuchen wieder ausführen;
 
 e.
 
@@ -229,8 +227,7 @@ den Einsatz von ABC-Waffen bestimmt sind;
 b.
 
 zur konventionellen Aufrüstung eines Staats in einem Mass beitragen, das zu
-einer erhöhten regionalen Spannung oder Instabilität führt oder einen
-bewaffneten Konflikt verschärft;
+einer erhöhten regionalen Spannung oder Instabilität führt oder einen bewaffneten Konflikt verschärft;
 
 c.
 
@@ -524,7 +521,7 @@ Besondere Einfuhrbedingungen
 
 1 Wer Güter nach Anhang 2 Teil 1 einführen will, muss gegenüber dem BFE schrift-
 
-lich bestätigen, Kenntnis davon zu haben, dass die Güter internationalen Verpflichtungen unterstehen.
+lich bestätigen, Kenntnis davon zu haben, dass die Güter internationalen Verpflichtungen unterstehen.10
 2 Das BFE kann vom Importeur und Endempfänger dieser Güter den Nachweis über
 
 die ordnungsgemässe Einfuhr oder den Endverbleib verlangen.
@@ -562,7 +559,11 @@ dies gilt auch für voraus- oder nachgesandtes Reisegepäck.
 
 einem Lager für Massengüter oder einem Zollfreilager.
 
+10
+
 8
+
+Die Berichtigung vom 23. Aug. 2016 betrifft nur den italienischen Text (AS 2016 2969).
 
 Güterkontrollverordnung
 
@@ -616,18 +617,16 @@ Technische Beratung
 1 Das SECO kann zur technischen Beratung andere Bundesbehörden, Branchenver-
 
 bände, fachkundige Organisationen sowie Fachleute beiziehen.
-2 Das Personal der Verbände und fachkundigen Organisationen sowie die Fachleute
-
-sind zur Wahrung des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches10 verpflichtet.
-10
-
-SR 311.0
 
 9
 
 946.202.1
 
 Aussenhandel
+
+2 Das Personal der Verbände und fachkundigen Organisationen sowie die Fachleute
+
+sind zur Wahrung des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches11 verpflichtet.
 
 5. Kapitel: Schlussbestimmungen
 Art. 29
@@ -640,7 +639,7 @@ Art. 30
 
 Aufhebung eines anderen Erlasses
 
-Die Güterkontrollverordnung vom 25. Juni 199711 wird aufgehoben.
+Die Güterkontrollverordnung vom 25. Juni 199712 wird aufgehoben.
 Art. 31
 
 Änderung anderer Erlasse
@@ -653,26 +652,25 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Juli 2016 in Kraft.
 
 11
+12
 
 10
 
-[AS 1997 1704, 1999 2471, 2000 187 Art. 21 Ziff. 11, 2002 349 Ziff. II, 2005 601
-Anhang 7 Ziff. 43537, 2007 1469 Anhang 4 Ziff. 63, 2008 5525 Anhang 4 Ziff. II 3,
+SR 311.0
+[AS 1997 1704, 1999 2471, 2000 187 Art. 21 Ziff. 11, 2002 349 Ziff. II, 2005 601 Anhang 7 Ziff. 4 3537, 2007 1469 Anhang 4 Ziff. 63, 2008 5525 Anhang 4 Ziff. II 3,
 2009 6937 Anhang 4 Ziff. II 22, 2011 3981, 2012 1703 Anhang 6 Ziff. II 1 1773 6781
 Beilage 2 Ziff. 4, 2014 2507 4553, 2016 493]
 
 Güterkontrollverordnung
 
 946.202.1
-Anhänge 1–312
+Anhänge 1–313
 (Art. 2 Abs. 2 und 3 Abs. 1 und 2)
 
-12
+13
 
 Der Text der Anhänge 1–3 wird nicht in der AS publiziert. Er kann unter
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit >
-Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter >
-Rechtliche Grundlagen und Güterlisten eingesehen werden.
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten eingesehen werden.
 
 11
 
@@ -696,20 +694,20 @@ Anhang 5
 
 Güter, die nationalen Ausfuhrkontrollen unterliegen
 
-13
 14
+15
 
 1.
 
 Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition und
 Munitionsbestandteile nach dem WG, die nicht der Kriegsmaterialgesetzgebung unterliegen und von Anhang 3 nicht erfasst werden. Ausgenommen
 sind im nichtgewerbsmässigen Verkehr Messer und Dolche nach Artikel 7
-der Waffenverordnung vom 2. Juli 200813.
+der Waffenverordnung vom 2. Juli 200814.
 
 2.
 
 Sprengmittel und Schiesspulver nach dem Sprengstoffgesetz vom 25. März
-197714, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
+197715, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
 den Anhängen 2 und 3 erfasst werden.
 
 SR 514.541
@@ -810,9 +808,9 @@ Anhang 8
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-...15
+…16
 
-15
+16
 
 16
 
