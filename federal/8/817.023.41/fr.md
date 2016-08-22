@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20150701-fr-pdf-a.pdf"
+version: "2016-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20160823/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20160823-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ la peau ou le système pileux et capillaire, et sur les bougies,
 les allumettes, les briquets et les articles de farces et attrapes
 (Ordonnance sur les objets destinés à entrer en contact
 avec le corps humain)1
-du 23 novembre 2005 (Etat le 1er juillet 2015)
+du 23 novembre 2005 (Etat le 23 août 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 31, al. 5, 38 à 40, 41, al. 2, 42, al. 2 et 3, 43, al. 3, et 80, al. 9,
@@ -216,8 +216,8 @@ mettre en danger la santé du consommateur lorsqu’elles sont utilisées confor
 3 Sont interdits dans ces produits:
 
 a.15 les amines aromatiques énumérées à l’annexe 1a et les colorants azoïques ou
-les pigments énumérés à l’annexe 1a qui forment des amines aromatiques
-par réduction; l’art. 21 est applicable par analogie;
+les pigments qui, par réduction, forment des amines aromatiques énumérées
+à l’annexe 1a; l’art. 21 est applicable par analogie;
 b.
 
 les colorants énumérés à l’annexe 2;
@@ -264,7 +264,7 @@ est exclu.20
 4
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
-1er avril 2008 (RO 2008 1161).
+1er avril 2008 (RO 2008 1161). Erratum du 23 août 2016 (RO 2016 2967).
 RS 817.023.31
 Nouvelle teneur selon le ch. II 5 de l’O du DFI du 5 juin 2015, en vigueur depuis le
 1er juil. 2015 (RO 2015 1981).
