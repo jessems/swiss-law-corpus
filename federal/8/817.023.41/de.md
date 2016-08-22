@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Verordnung des EDI vom 23. November 2005 über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel (Verordnung über Gegenstände für den Humankontakt, HKV)"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20150701-de-pdf-a.pdf"
+version: "2016-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20160823/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20160823-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ Streichhölzer, Feuerzeuge und Scherzartikel
 817.023.41
 
 (Verordnung über Gegenstände für den Humankontakt)1
-vom 23. November 2005 (Stand am 1. Juli 2015)
+vom 23. November 2005 (Stand am 23. August 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 31 Absatz 5, 38–40, 41 Absatz 2, 42 Absätze 2 und 3,
-43 Absatz 3 und 80 Absatz 9 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20052 (LGV),
+43 Absatz 3 und 80 Absatz 9 der Lebensmittel- und
+Gebrauchsgegenständeverordnung vom 23. November 20052 (LGV),
 verordnet:
 
 1. Kapitel: Gegenstand und Geltungsbereich
@@ -122,11 +123,10 @@ Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 20
 (AS 2009 2391).
 Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 5301).
-Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010 (AS 2010 4763). Fassung
-gemäss Ziff. I der V des EDI vom 21. Dez. 2011, in Kraft seit 1. Febr. 2012
-(AS 2012 401). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010 (AS 2010 4763). Fassung gemäss Ziff. I der V des EDI vom 21. Dez. 2011, in Kraft seit 1. Febr. 2012 (AS 2012 401).
+Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
+V über Gegenstände für den Humankontakt
 
 b.
 
@@ -175,7 +175,12 @@ Sorgfaltspflicht
 Personen, die Piercings, Tätowierungen und Permanent-Make-up an Drittpersonen
 anbringen, haben alle zumutbaren Vorkehrungen zu treffen, damit keine Infektionen
 übertragen werden können.
+Art. 5
 
+Anforderungen an Piercing, Tätowierfarben und Farben
+für Permanent-Make-up
+
+1 Piercing dürfen zu keiner bleibenden Verfärbung der Haut führen.
 13
 14
 15
@@ -188,14 +193,9 @@ SR 930.11
 3
 
 817.023.41
-Art. 5
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anforderungen an Piercing, Tätowierfarben und Farben
-für Permanent-Make-up
-
-1 Piercing dürfen zu keiner bleibenden Verfärbung der Haut führen.
 2 Tätowierfarben und Farben für Permanent-Make-up dürfen bei bestimmungsge-
 
 mässer Anwendung die Gesundheit der Konsumentinnen und Konsumenten nicht
@@ -218,12 +218,9 @@ d.
 
 Stoffe gemäss Anhang 4 VKos;
 
-e.18
-
-Stoffe, die nach der in Anhang 2 Ziffer 1 ChemV genannten Fassung
+e.18 Stoffe, die nach der in Anhang 2 Ziffer 1 ChemV genannten Fassung
 der Verordnung (EG) Nr. 1272/2008 als karzinogen, mutagen oder reproduktionstoxisch (CMR) der Kategorie 1A, 1B oder 2 eingestuft werden; die
 Übergangsbestimmungen nach Anhang 2 Ziffer 4 ChemV sind anwendbar;
-
 f.
 
 Aroma- und Riechstoffe.
@@ -243,6 +240,7 @@ Kombinationen von verschiedenen in der VKos aufgeführten Konservierungsmitteln
 sind nicht zulässig.21
 
 16
+
 17
 18
 19
@@ -252,7 +250,8 @@ sind nicht zulässig.21
 4
 
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 1161).
+(AS 2008 1161). Die Berichtigung vom 23. Aug. 2016 betrifft nur den französischen Text
+(AS 2016 2967).
 SR 817.023.31
 Fassung gemäss Ziff. II 5 der V des EDI vom 5. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1981).
@@ -263,7 +262,7 @@ Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5121).
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
+V über Gegenstände für den Humankontakt
 
 Art. 6
 
@@ -415,7 +414,7 @@ durch die Fachperson festzulegen ist,
 Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 5301).
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
+V über Gegenstände für den Humankontakt
 
 3.
 4.
@@ -562,7 +561,7 @@ Aufgehoben durch Ziff. I der V des EDI vom 13. Okt. 2010, mit Wirkung seit
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5121). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
+V über Gegenstände für den Humankontakt
 
 817.023.41
 
@@ -712,7 +711,7 @@ Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 
 (AS 2010 4763). Siehe auch die UeB der Änd. am Schluss dieses Textes.
 SR 814.81
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
+V über Gegenstände für den Humankontakt
 
 817.023.41
 
@@ -762,7 +761,9 @@ Feuerzeuge
 
 che durch mechanische Reibung an einem Zündstein oder durch Ausnutzung piezoelektrischer Effekte ausgelöst werden. Sie dienen in der Regel zum beabsichtigten
 Anzünden von Raucherartikeln wie Zigaretten, Zigarren und Pfeifen oder von Gegenständen wie Papier und Dochten.
+2 Als Brennstoff dürfen Benzin oder Flüssiggase wie Propan oder Butan verwendet
 
+werden.
 50
 51
 
@@ -777,9 +778,6 @@ Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 
 
 Lebensmittel und Gebrauchsgegenstände
 
-2 Als Brennstoff dürfen Benzin oder Flüssiggase wie Propan oder Butan verwendet
-
-werden.
 3 Feuerzeuge müssen mit einer Kindersicherung nach Absatz 4 versehen sein. Davon
 
 ausgenommen sind nachfüllbare Feuerzeuge, die die folgenden Voraussetzungen
@@ -842,18 +840,18 @@ b.
 Panamarindenpulver (Quillaja saponaria) und seine Saponine enthaltenden
 Derivate;
 
-ABl. L 171 vom 7.7.1999, S. 12
-
-Verordnung über Gegenstände für den Humankontakt. V des EDI
-
-817.023.41
-
 c.
 
 Pulver aus der Wurzel der grünen Nieswurz (Helleborus viridis) und der
 Christrose (Helleborus niger);
 
+ABl. L 171 vom 7.7.1999, S. 12
+
+V über Gegenstände für den Humankontakt
+
 d.
+
+817.023.41
 
 Pulver aus der Wurzel des weissen Germer (Veratrum album) und des
 schwarzen Germer (Veratrum nigrum);
@@ -973,7 +971,7 @@ AS 2008 1161
 AS 2010 4763
 AS 2012 401
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
+V über Gegenstände für den Humankontakt
 
 817.023.41
 
@@ -1031,9 +1029,10 @@ Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 25. Nov. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 5301).
 Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
-
 817.023.41
+
+V über Gegenstände für den Humankontakt
+
 Anhang 1a61
 (Art. 5 Abs. 3 Bst. a)
 
@@ -1280,7 +1279,9 @@ Solvent Violet 9
 
 CI = Colour Index
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
+817.023.41
+
+V über Gegenstände für den Humankontakt
 
 CI-Name
 
@@ -1299,8 +1300,6 @@ Solvent Yellow 3
 11000
 11020
 11160
-
-817.023.41
 
 19
 
@@ -1358,10 +1357,9 @@ Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 5301).
 Nach Extraktion in wässeriger Lösung bei pH 5,5
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
+V über Gegenstände für den Humankontakt
 
 817.023.41
-
 Anhang 366
 (Art. 10, 11 Abs. 3 und 12 Abs. 1)
 
@@ -1477,7 +1475,7 @@ Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010 (AS 2010 4763). 
 Abs. 3 der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 5301).
 Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
+V über Gegenstände für den Humankontakt
 
 817.023.41
 Anhang 570
@@ -1554,9 +1552,10 @@ Garne und Gewebe, die zur Abgabe an die Konsumentinnen und Konsumenten bestimmt 
 Bereinigt gemäss Ziff. II Abs. 3 der V des EDI vom 13. Okt. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4763).
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
-
 817.023.41
+
+V über Gegenstände für den Humankontakt
+
 Anhang 7
 (Art. 21 Abs. 1)
 
@@ -1765,7 +1764,7 @@ Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 25. Nov. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 5301).
 Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
-Verordnung über Gegenstände für den Humankontakt. V des EDI
+V über Gegenstände für den Humankontakt
 
 817.023.41
 Anhang 8a75
