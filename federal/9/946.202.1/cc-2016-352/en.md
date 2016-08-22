@@ -4,8 +4,8 @@ sr: "946.202.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Verordnung vom 3. Juni 2016 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollverordnung, GKV)"
 lang: "en"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20160701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20160701-en-pdf-a.pdf"
+version: "2016-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20160823/en/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20160823-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,10 @@ English is not an official language of the Swiss Confederation. This translation
 provided for information purposes only and has no legal force.
 
 Ordinance
-on the Export, Import and Transit of
-Dual Use Goods, Specific Military Goods
-and Strategic Goods
+on the Export, Import and Transit of Dual Use Goods,
+Specific Military Goods and Strategic Goods
 (Goods Control Ordinance, GCO)
-of 3 June 2016 (Status as of 1 July 2016)
-
-Please note: this translation does not yet include the amendments of 23.8.2016
+of 3 June 2016 (Status as of 23 August 2016)
 
 The Swiss Federal Council,
 based on the Goods Control Act of 13 December 19961 (GCA),
@@ -62,6 +59,11 @@ Definitions
 
 1 Further to the definitions in Article 3 GCA, in this Ordinance:
 
+a.
+
+NBC weapons: nuclear explosive devices, biological and chemical weapons,
+and their delivery systems;
+
 AS 2016 2195
 1
 SR 946.202
@@ -73,15 +75,9 @@ SR 510.10
 1
 
 946.202.1
+b.
 
 Foreign Trade
-
-a.
-
-NBC weapons: nuclear explosive devices, biological and chemical weapons,
-and their delivery systems;
-
-b.
 
 partner state: state that participates in international control measures that
 Switzerland supports that are non-binding under international law.
@@ -136,6 +132,7 @@ Exceptions
 No export licence is required for:
 
 4
+5
 
 2
 
@@ -148,15 +145,16 @@ b.
 
 chemicals in accordance with Annex 2 Part 2 with ECN 1C111 or ECN
 1C350, provided they are used as samples and the total quantity per supply
+amounts to less than 1 kg; Article 14 paragraph 1 letter a of the Chemicals
+Control Ordinance of 21 August 20135 remains reserved;
 
 SR 632.14
+SR 946.202.21
 
 Goods Control Ordinance
 
 946.202.1
 
-amounts to less than 1 kg; Article 14 paragraph 1 letter a of the Chemicals
-Control Ordinance of 21 August 20135 remains reserved;
 c.
 
 firearms with their parts and components and accessories as well as the ammunition and ammunition parts and components pertaining thereto which are
@@ -213,16 +211,6 @@ Refusal
 1 There are grounds for refusal in accordance with Article 6 paragraph 1 letters a and
 
 b GCA in particular if there is reason to believe that the goods that are to be exported:
-5
-
-SR 946.202.21
-
-3
-
-946.202.1
-
-Foreign Trade
-
 a.
 
 are intended for the development, manufacture, use, passing on or deployment of NBC weapons;
@@ -231,8 +219,12 @@ b.
 
 contribute to the conventional armament in a State to an extent that leads to
 increased regional tension or instability or an escalation in an armed conflict;
+3
 
+946.202.1
 c.
+
+Foreign Trade
 
 will not remain in the possession of the declared end recipient.
 
@@ -301,20 +293,17 @@ Additional requirements for granting a general export licence
 
 Swiss or Liechtenstein commercial register. Universities and public institutions are
 exempt from this requirement.
-
-4
-
-Goods Control Ordinance
-
-946.202.1
-
 2 The natural person or the officers of the legal entity making the application must
 
 not have received a legally binding conviction in the two years prior to filing of the
 application for offences against:
 a.
 
+4
+
 the GCA;
+
+Goods Control Ordinance
 
 b.
 
@@ -333,6 +322,8 @@ e.
 the Federal Act of 25 June 19828 on International Trade Measures.
 
 Art. 11
+
+946.202.1
 
 Documents
 
@@ -518,11 +509,15 @@ Special import conditions
 1 Any person who wishes to import goods in accordance with Annex 2 Part 1 must
 
 provide the SFOE with written confirmation that they are aware that the goods are
-subject to international obligations.
+subject to international obligations. 10
 2 The SFOE may request proof of import in due form or of end use from the import-
 
 er and end recipient.
 3 It may verify the end use of the goods in on-site inspections.
+
+10
+
+The correction of 23 Aug. 2016 relates to the Italian text only (AS 2016 2969).
 
 7
 
@@ -631,7 +626,7 @@ tions and specialist individuals to obtain technical advice.
 2 Employees of the associations and specialist organisations and the specialist indi-
 
 viduals are obliged to maintain official secrecy as defined in Article 320 of the
-Criminal Code10.
+Criminal Code11.
 
 Chapter 5
 
@@ -647,21 +642,21 @@ Art. 30
 
 Repeal of legislation
 
-The Goods Control Ordinance of 25 June 199711 is repealed.
+The Goods Control Ordinance of 25 June 199712 is repealed.
 Art. 31
 
 Amendment of legislation
 
 The amendment of legislation is regulated in Annex 8.
 
-10
 11
+12
 
 SR 311.0
 [AS 1997 1704, 1999 2471, 2000 187 Art. 21 No 11, 2002 349 No II, 2005 601 Annex 7
 No 4 3537, 2007 1469 Annex 4 No 63, 2008 5525 Annex 4 No II 3, 2009 6937 Annex 4
-No II 22, 2011 3981, 2012 1703 Annex 6 No II 1 1773 6781 Attachment 2 No 4, 2014
-2507 4553, 2016 493]
+No II 22, 2011 3981, 2012 1703 Annex 6 No II 1 1773 6781 Attachment 2 No 4,
+2014 2507 4553, 2016 493]
 
 9
 
@@ -679,14 +674,13 @@ This Ordinance comes into force on 1 July 2016.
 Goods Control Ordinance
 
 946.202.1
-Annexes 1–312
+Annexes 1–313
 (Art. 2 para. 2 and 3 para. 1 and 2)
 
-12
+13
 
 Annexes 1–3 are not published in the AS. They may be consulted under
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit >
-Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter >
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter >
 Rechtliche Grundlagen und Güterlisten.
 
 11
@@ -711,20 +705,20 @@ Annex 5
 
 Goods subject to national export controls
 
-13
 14
+15
 
 1.
 
 Weapons, essential weapons parts and components, weapons accessories,
 ammunition or ammunition parts and components in terms of the WA that
-are not subject to the legislation on war material and are not included in Annex 3. Exempted from the foregoing are knives and daggers in terms of Article 7 of the Weapons Ordinance of 2 July 200813 that are in non-commercial
+are not subject to the legislation on war material and are not included in Annex 3. Exempted from the foregoing are knives and daggers in terms of Article 7 of the Weapons Ordinance of 2 July 200814 that are in non-commercial
 circulation
 
 2.
 
 Explosives and propellant powder under the Explosives Act of 25 March
-197714 that are not subject to the legislation on war material and are not included in Annexes 2 and 3.
+197715 that are not subject to the legislation on war material and are not included in Annexes 2 and 3.
 
 SR 514.541
 SR 941.41
@@ -825,9 +819,9 @@ Annex 8
 
 Amendment of other legislation
 The legislation below is amended as follows:
-…15
+…16
 
-15
+16
 
 16
 
