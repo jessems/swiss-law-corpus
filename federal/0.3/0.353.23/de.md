@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Internationales Übereinkommen vom 13. April 2005 zur Bekämpfung nuklearterroristischer Handlungen"
 lang: "de"
-version: "2015-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20150409/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20150409-de-pdf-a.pdf"
+version: "2016-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20160825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20160825-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20083
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 14. November 2008
 
-(Stand am 9. April 2015)
+(Stand am 25. August 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta4 der Vereinten Nationen5 betreffend
@@ -46,9 +46,7 @@ Verhütung, Bekämpfung und Beseitigung aller Arten und Erscheinungsformen des
 
 AS 2009 493; BBl 2008 1153
 1
-Mit Deutschland (D) und Österreich (A) abgestimmte deutsche Übersetzung des
-französischen Originaltexts. Abweichungen in den jeweiligen nationalen Übersetzungen
-sind gekennzeichnet.
+Mit Deutschland (D) und Österreich (A) abgestimmte deutsche Übersetzung des französischen Originaltexts. Abweichungen in den jeweiligen nationalen Übersetzungen sind gekennzeichnet.
 2
 AS 2009 2793
 3
@@ -146,6 +144,7 @@ a)
 radioaktives Material besitzt oder eine Vorrichtung anfertigt oder besitzt
 und:
 i) beabsichtigt, den Tod oder eine schwere Körperverletzung zu verursachen, oder
+ii) beabsichtigt, bedeutende Sach- oder Umweltschäden zu verursachen;
 
 D: «können».
 A, D: «förmlich».
@@ -153,12 +152,9 @@ A, D: «förmlich».
 3
 
 0.353.23
-ii)
 b)
 
 Auslieferung
-
-beabsichtigt, bedeutende Sach- oder Umweltschäden zu verursachen;
 
 radioaktives Material oder eine Vorrichtung auf irgendeine Weise verwendet
 oder eine Kernanlage auf eine solche Weise verwendet oder beschädigt, dass
@@ -210,6 +206,7 @@ Dieses Übereinkommen findet keine Anwendung, wenn die Straftat innerhalb eines
 einzigen Staates begangen wird, der Verdächtige und die Opfer Angehörige dieses
 Staates sind, der Verdächtige im Hoheitsgebiet dieses Staates aufgefunden wird und
 kein anderer Staat nach Artikel 9 Absatz 1 oder 2 seine Gerichtsbarkeit begründen
+kann, mit der Massgabe, dass in solchen Fällen die jeweils zutreffenden Bestimmungen der Artikel 7, 12 und 14–17 Anwendung finden.
 
 8
 
@@ -221,7 +218,6 @@ Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
 0.353.23
 
-kann, mit der Massgabe, dass in solchen Fällen die jeweils zutreffenden Bestimmungen der Artikel 7, 12 und 14–17 Anwendung finden.
 Art. 4
 1. Dieses Übereinkommen berührt nicht die sonstigen Rechte, Verpflichtungen und
 Verantwortlichkeiten, die sich für Staaten und Einzelpersonen aus dem Völkerrecht,
@@ -258,8 +254,14 @@ gerechtfertigt werden können, indem politische, philosophische, weltanschaulich
 rassische, ethnische, religiöse oder sonstige Erwägungen ähnlicher Art angeführt
 werden, und dass für solche Straftaten Strafen verhängt werden, die der Schwere der
 Tat entsprechen.
+Art. 7
+1. Die Vertragsstaaten arbeiten zusammen:
+a)
 
 9
+
+indem sie alle durchführbaren Massnahmen treffen, wozu erforderlichenfalls
+auch eine Anpassung ihres innerstaatlichen Rechts gehört, um Vorbereitungen in ihren jeweiligen Hoheitsgebieten für die Begehung der in Artikel 2
 
 A: «Satzung».
 
@@ -269,19 +271,12 @@ A: «Satzung».
 
 Auslieferung
 
-Art. 7
-1. Die Vertragsstaaten arbeiten zusammen:
-a)
-
-indem sie alle durchführbaren Massnahmen treffen, wozu erforderlichenfalls
-auch eine Anpassung ihres innerstaatlichen Rechts gehört, um Vorbereitungen in ihren jeweiligen Hoheitsgebieten für die Begehung der in Artikel 2
 genannten Straftaten innerhalb oder ausserhalb ihrer Hoheitsgebiete zu verhindern und diesen entgegenzuwirken, einschliesslich Massnahmen, um in
 ihren Hoheitsgebieten rechtswidrige Tätigkeiten von Personen, Gruppen und
 Organisationen zu verbieten, welche die Begehung dieser Straftaten fördern,
 dazu anstiften, sie organisieren, wissentlich finanzieren oder wissentlich
 technische Unterstützung oder Informationen dafür bereitstellen oder solche
 Straftaten begehen;
-
 b)
 
 indem sie im Einklang mit ihrem innerstaatlichen Recht und in der hier festgelegten Weise und den hier festgelegten Bedingungen genaue, nachgeprüfte
@@ -301,6 +296,13 @@ physischen Schutz von Kernmaterial gefährden würden.
 zuständigen Behörden und Verbindungsstellen mit, die für die Übermittlung und den
 Empfang der in diesem Artikel genannten Informationen verantwortlich sind. Der
 Generalsekretär der Vereinten Nationen übermittelt die Angaben über die zuständigen Behörden und Verbindungsstellen allen Vertragsstaaten und der Internationalen
+Atomenergie-Organisation. Zu diesen Behörden und Verbindungsstellen muss
+ständiger Zugang gewährleistet sein.
+Art. 8
+Zum Zweck der Verhütung von Straftaten nach diesem Übereinkommen bemühen
+sich die Vertragsstaaten nach Kräften, unter Berücksichtigung der einschlägigen
+Empfehlungen und Aufgaben der Internationalen Atomenergie-Organisation geeig-
+
 10
 
 6
@@ -311,12 +313,7 @@ Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
 0.353.23
 
-Atomenergie-Organisation. Zu diesen Behörden und Verbindungsstellen muss
-ständiger Zugang gewährleistet sein.
-Art. 8
-Zum Zweck der Verhütung von Straftaten nach diesem Übereinkommen bemühen
-sich die Vertragsstaaten nach Kräften, unter Berücksichtigung der einschlägigen
-Empfehlungen und Aufgaben der Internationalen Atomenergie-Organisation geeignete Massnahmen zu treffen, um den Schutz von radioaktivem Material zu gewährleisten.
+nete Massnahmen zu treffen, um den Schutz von radioaktivem Material zu gewährleisten.
 Art. 9
 1. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit
 über die in Artikel 2 genannten Straftaten zu begründen, wenn:
@@ -363,13 +360,6 @@ dem Beitritt zu diesem notifiziert jeder Vertragsstaat dem Generalsekretär der 
 dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er ihn nicht an einen
 der Vertragsstaaten ausliefert, die in Übereinstimmung mit Absatz 1 oder 2 ihre
 Gerichtsbarkeit begründet haben.
-
-7
-
-0.353.23
-
-Auslieferung
-
 5. Dieses Übereinkommen schliesst die Ausübung einer Strafgerichtsbarkeit, die
 von einem Vertragsstaat nach innerstaatlichem Recht begründet ist, nicht aus.
 Art. 10
@@ -377,6 +367,12 @@ Art. 10
 Artikel 2 genannte Straftat begangen wurde oder begangen wird oder dass eine
 Person, die eine solche Straftat begangen hat oder verdächtigt wird, eine solche
 begangen zu haben, sich möglicherweise in seinem Hoheitsgebiet befindet, so trifft
+7
+
+0.353.23
+
+Auslieferung
+
 er die nach innerstaatlichem Recht notwendigen Massnahmen, um den Sachverhalt,
 über den er unterrichtet wurde, zu untersuchen.
 2. Hält der Vertragsstaat, in dessen Hoheitsgebiet sich der Täter oder Verdächtige
@@ -412,7 +408,13 @@ anderen interessierten Vertragsstaat unmittelbar oder über den Generalsekretär
 Vereinten Nationen die Tatsache, dass diese Person in Haft ist, und die Umstände
 an, welche die Haft rechtfertigen. Der Staat, der die Untersuchung nach Absatz 1
 durchführt, unterrichtet die genannten Vertragsstaaten umgehend über das Ergebnis
-
+der Untersuchung und teilt ihnen mit, ob er seine Gerichtsbarkeit auszuüben beabsichtigt.
+Art. 11
+1. In den Fällen, in denen Artikel 9 Anwendung findet, ist der Vertragsstaat, in
+dessen Hoheitsgebiet sich der Verdächtige befindet, wenn er ihn nicht ausliefert,
+verpflichtet, den Fall ohne irgendeine Ausnahme und unabhängig davon, ob die
+Straftat in seinem Hoheitsgebiet begangen wurde, ohne ungebührliche Verzögerung
+seinen zuständigen Behörden zum Zweck der strafrechtlichen Verfolgung in einem
 11
 12
 13
@@ -427,13 +429,6 @@ Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
 0.353.23
 
-der Untersuchung und teilt ihnen mit, ob er seine Gerichtsbarkeit auszuüben beabsichtigt.
-Art. 11
-1. In den Fällen, in denen Artikel 9 Anwendung findet, ist der Vertragsstaat, in
-dessen Hoheitsgebiet sich der Verdächtige befindet, wenn er ihn nicht ausliefert,
-verpflichtet, den Fall ohne irgendeine Ausnahme und unabhängig davon, ob die
-Straftat in seinem Hoheitsgebiet begangen wurde, ohne ungebührliche Verzögerung
-seinen zuständigen Behörden zum Zweck der strafrechtlichen Verfolgung in einem
 Verfahren nach seinem Recht zu unterbreiten. Diese Behörden treffen ihre Entscheidung in der gleichen Weise wie im Fall einer anderen Straftat schwerer Art nach
 dem Recht dieses Staates.
 2. Darf ein Vertragsstaat nach innerstaatlichem Recht eigene Staatsangehörige nur
@@ -462,6 +457,13 @@ Artikel 2 genannten Straftaten anzusehen. Die Auslieferung unterliegt im Übrige
 den im Recht des ersuchten Staates vorgesehenen Bedingungen.
 3. Vertragsstaaten, welche die Auslieferung nicht vom Bestehen eines Vertrags
 abhängig machen, erkennen unter sich die in Artikel 2 genannten Straftaten als
+auslieferungsfähige Straftaten vorbehaltlich der im Recht des ersuchten Staates
+vorgesehenen Bedingungen an.
+4. Die in Artikel 2 genannten Straftaten werden für die Zwecke der Auslieferung
+zwischen Vertragsstaaten nötigenfalls so behandelt, als seien sie nicht nur an dem
+Ort, an dem sie sich ereignet haben, sondern auch in den Hoheitsgebieten der Staaten begangen worden, die nach Artikel 9 Absätze 1 und 2 ihre Gerichtsbarkeit begründet haben.
+5. Die Bestimmungen aller Auslieferungsverträge und sonstigen Übereinkünfte über
+Auslieferung zwischen den Vertragsstaaten gelten hinsichtlich der in Artikel 2
 
 9
 
@@ -469,14 +471,6 @@ abhängig machen, erkennen unter sich die in Artikel 2 genannten Straftaten als
 
 Auslieferung
 
-auslieferungsfähige Straftaten vorbehaltlich der im Recht des ersuchten Staates
-vorgesehenen Bedingungen an.
-
-4. Die in Artikel 2 genannten Straftaten werden für die Zwecke der Auslieferung
-zwischen Vertragsstaaten nötigenfalls so behandelt, als seien sie nicht nur an dem
-Ort, an dem sie sich ereignet haben, sondern auch in den Hoheitsgebieten der Staaten begangen worden, die nach Artikel 9 Absätze 1 und 2 ihre Gerichtsbarkeit begründet haben.
-5. Die Bestimmungen aller Auslieferungsverträge und sonstigen Übereinkünfte über
-Auslieferung zwischen den Vertragsstaaten gelten hinsichtlich der in Artikel 2
 genannten Straftaten als im Verhältnis zwischen den Vertragsstaaten geändert,
 soweit sie mit diesem Übereinkommen unvereinbar sind.
 Art. 14
@@ -499,16 +493,6 @@ Art. 16
 Dieses Übereinkommen ist nicht so auszulegen, als enthalte es eine Verpflichtung
 zur Auslieferung oder Rechtshilfe, wenn der ersuchte Vertragsstaat ernstliche Gründe für die Annahme hat, dass das Auslieferungsersuchen wegen in Artikel 2 genannter Straftaten oder das Ersuchen um Rechtshilfe in Bezug auf solche Straftaten
 gestellt worden ist, um eine Person wegen ihrer Rasse, ihrer Religion, ihrer Staatsangehörigkeit, ihrer ethnischen Herkunft oder ihrer politischen Anschauungen zu
-14
-
-10
-
-A: «verweigert».
-
-Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
-
-0.353.23
-
 verfolgen oder zu bestrafen, oder dass die Lage dieser Person aus einem dieser
 Gründe erschwert werden könnte, wenn dem Ersuchen stattgegeben würde.
 Art. 17
@@ -518,6 +502,18 @@ Zweck der Einvernahme15, der Identifizierung oder einer sonstigen Hilfeleistung 
 Beschaffung von Beweisen für Ermittlungen oder die strafrechtliche Verfolgung
 wegen Straftaten nach diesem Übereinkommen ersucht wird, darf überstellt werden,
 wenn die folgenden Bedingungen erfüllt sind:
+14
+15
+
+10
+
+A: «verweigert».
+A, D: «Vernehmung».
+
+Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
+
+0.353.23
+
 a)
 
 Die Person gibt in Kenntnis sämtlicher Umstände aus freien Stücken ihre
@@ -559,21 +555,12 @@ Hoheitsgebiet des Staates, von dem sie überstellt wurde, strafrechtlich verfolg
 Haft gehalten oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen werden.
 Art. 18
 1. Bei der Beschlagnahme von radioaktivem Material, Vorrichtungen oder Kernanlagen oder der anderweitigen Übernahme der Kontrolle darüber, nachdem eine in
-
-15
-16
-
-A, D: «Vernehmung».
-A: «zurückzustellen».
-
-11
-
-0.353.23
-
-Auslieferung
-
 Artikel 2 genannte Straftat begangen wurde, hat der Vertragsstaat, in dessen Besitz
 sie sich befinden:
+
+16
+17
+
 a)
 
 Massnahmen zu treffen, um das radioaktive Material, die Vorrichtung oder
@@ -587,6 +574,15 @@ anwendbaren Sicherungsmassnahmen17 der Internationalen AtomenergieOrganisation v
 c)
 
 die Empfehlungen zum physischen Schutz und die Gesundheits- und Sicherheitsanforderungen zu beachten, die von der Internationalen AtomenergieOrganisation veröffentlicht wurden.
+
+A: «zurückzustellen».
+A: «Sicherheitskontrollmassnahmen».
+
+11
+
+0.353.23
+
+Auslieferung
 
 2. Nach Abschluss eines Verfahrens im Zusammenhang mit einer in Artikel 2
 genannten Straftat oder, falls nach dem Völkerrecht erforderlich, zu einem früheren
@@ -617,23 +613,8 @@ Staatsangehörigen oder Gebietsansässigen eines Vertragsstaats, wurden sie nich
 Hoheitsgebiet eines Vertragsstaats gestohlen oder sonst auf widerrechtliche Weise
 beschafft oder ist kein Staat bereit, sie nach Absatz 3 entgegenzunehmen, so ist
 vorbehaltlich des Absatzes 3 Buchstabe19 b nach Konsultationen zwischen den
-17
-18
-19
-
-12
-
-A: «Sicherheitskontrollmassnahmen».
-A: «lit.».
-A: «lit.».
-
-Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
-
-0.353.23
-
 beteiligten Staaten und gegebenenfalls zuständigen internationalen Organisationen
 ein gesonderter Beschluss über ihre Entsorgung zu treffen.
-
 5. Für die Zwecke der Absätze 1, 2, 3 und 4 kann der Vertragsstaat, in dessen Besitz
 sich das radioaktive Material, die Vorrichtung oder die Kernanlage befindet, andere
 Vertragsstaaten, insbesondere die beteiligten Vertragsstaaten, und die zuständigen
@@ -642,6 +623,18 @@ zuständigen internationalen Organisationen werden aufgefordert, grösstmöglich
 Hilfe nach diesem Absatz zu gewähren.
 6. Die Vertragsstaaten, die nach diesem Artikel an der Entsorgung oder Verwahrung des radioaktiven Materials, der Vorrichtung oder der Kernanlage beteiligt sind,
 unterrichten den Generaldirektor der Internationalen Atomenergie-Organisation über
+18
+19
+
+12
+
+A: «lit.».
+A: «lit.».
+
+Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
+
+0.353.23
+
 die Art der Entsorgung oder Verwahrung. Der Generaldirektor der Internationalen
 Atomenergie-Organisation übermittelt diese Informationen den anderen Vertragsstaaten.
 7. Dieser Artikel berührt nicht die Regeln des Völkerrechts betreffend die Haftung
@@ -663,12 +656,6 @@ Unversehrtheit der Staaten sowie der Nichteinmischung in die inneren Angelegenhe
 Art. 22
 Dieses Übereinkommen berechtigt einen Vertragsstaat nicht, im Hoheitsgebiet eines
 anderen Vertragsstaats Gerichtsbarkeit auszuüben oder Aufgaben wahrzunehmen,
-13
-
-0.353.23
-
-Auslieferung
-
 die nach innerstaatlichem Recht ausschliesslich den Behörden dieses anderen Vertragsstaats vorbehalten sind.
 Art. 23
 1. Jede Streitigkeit zwischen zwei oder mehr Vertragsstaaten über die Auslegung
@@ -679,6 +666,12 @@ sechs Monaten nach dem Zeitpunkt, zu dem das Schiedsverfahren verlangt worden
 ist, über seine Ausgestaltung nicht einigen, so kann jede dieser Parteien die Streitigkeit dem Internationalen Gerichtshof unterbreiten, indem sie einen seinem Statut
 entsprechenden Antrag stellt.
 2. Jeder Staat kann bei der Unterzeichnung, Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder dem Beitritt zu diesem erklären, dass er sich
+13
+
+0.353.23
+
+Auslieferung
+
 durch Absatz 1 nicht als gebunden betrachtet. Die anderen Vertragsstaaten sind
 gegenüber einem Vertragsstaat, der einen solchen Vorbehalt angebracht hat, durch
 Absatz 1 nicht gebunden.
@@ -696,13 +689,6 @@ Art. 25
 beim Generalsekretär der Vereinten Nationen in Kraft.
 2. Für jeden Staat, der dieses Übereinkommen nach Hinterlegung der zweiundzwanzigsten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde ratifiziert, annimmt, genehmigt oder ihm beitritt, tritt es am dreissigsten Tag nach Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch
 diesen Staat in Kraft.
-
-14
-
-Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
-
-0.353.23
-
 Art. 26
 1. Ein Vertragsstaat kann eine Änderung dieses Übereinkommens vorschlagen. Der
 Änderungsvorschlag wird dem Depositar20 vorgelegt; dieser leitet ihn unverzüglich
@@ -715,6 +701,16 @@ Konsens beschlossen werden. Ist dies nicht möglich, so werden Änderungen mit
 Zweidrittelmehrheit aller Vertragsstaaten beschlossen. Eine auf der Konferenz
 beschlossene Änderung wird vom Depositar umgehend an alle Vertragsstaaten
 weitergeleitet.
+20
+
+14
+
+A, D: hier und im ganzen Artikel «Verwahrer».
+
+Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
+
+0.353.23
+
 4. Die nach Absatz 3 beschlossene Änderung tritt für jeden Vertragsstaat, der seine
 Ratifikations-, Annahme-, Beitritts- oder Genehmigungsurkunde zu der Änderung
 hinterlegt, am dreissigsten Tag nach dem Zeitpunkt in Kraft, an dem zwei Drittel der
@@ -731,17 +727,13 @@ allen Staaten beglaubigte Abschriften.
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Übereinkommen, das am 14. September 2005 am Sitz der Vereinten Nationen in New York zur Unterzeichnung aufgelegt wurde, unterschrieben.
 (Es folgen die Unterschriften)
 
-20
-
-A, D: hier und im ganzen Artikel «Verwahrer».
-
 15
 
 0.353.23
 
 Auslieferung
 
-Geltungsbereich am 9. April 201521
+Geltungsbereich am 25. August 201621
 Vertragsstaaten
 
 Ratifikation
@@ -752,6 +744,7 @@ Inkrafttreten
 Afghanistan
 Algerien*
 Antigua und Barbuda
+Argentinien*
 Armenien**
 Aserbaidschan*
 Australien
@@ -766,7 +759,8 @@ China*
 Macau
 Costa Rica*
 Côte d’Ivoire
-Dänemarka
+Dänemark a
+Groenland
 Deutschland
 Dominikanische Republik
 Dschibuti
@@ -780,20 +774,20 @@ Guinea-Bissau
 Indien*
 Indonesien*
 Irak
-Jamaika
+Jamaika*
 Japan
-Jemen
+Jemen*
+Jordanien
 Kanada*
 Kasachstan
-Katar*
-Kenia
-Kirgisistan
 
 25. März
 2013
 3. März
 2011 B
 1. Dezember 2009 B
+8. April
+2016
 22. September 2010
 28. Januar
 2009
@@ -817,6 +811,8 @@ Kirgisistan
 2012 B
 20. März
 2007
+15. Juli
+2016
 8. Februar
 2008
 11. Juni
@@ -843,20 +839,19 @@ Kirgisistan
 2007
 13. Oktober
 2014 B
+29. Januar
+2016
 21. November 2013
 31. Juli
 2008
-15. Januar
-2014
-13. April
-2006
-2. Oktober 2007
 
 24. April
 2013
 2. April
 2011
 31. Dezember 2009
+8. Mai
+2016
 22. Oktober 2010
 27. Februar
 2009
@@ -880,6 +875,8 @@ Kirgisistan
 2012
 7. Juli
 2007
+15. Juli
+2016
 9. März
 2008
 11. Juli
@@ -908,22 +905,18 @@ Kirgisistan
 2014
 2. September 2007
 12. November 2014
+28. Februar
+2016
 21. Dezember 2013
 30. August
 2008
-14. Februar
-2014
-7. Juli
-2007
-1. November 2007
 
 21
 
 16
 
-AS 2009 493 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989 und 2015 1123.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2009 493 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123 und
+2016 3095. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
@@ -936,6 +929,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Katar*
+Kenia
+Kirgisistan
 Kiribati
 Komoren
 Kongo (Kinshasa)
@@ -960,8 +956,9 @@ Mexiko
 Moldau*
 Mongolei
 Nauru
+Neuseeland b
 Nicaragua
-Niederlande** b
+Niederlande** c
 Niger
 Nigeria
 Norwegen
@@ -977,11 +974,12 @@ Salomoninseln
 San Marino
 Saudi-Arabien*
 Schweden
-Schweiz
-Serbien
-Slowakei
-Slowenien
 
+15. Januar
+2014
+13. April
+2006
+2. Oktober 2007
 26. September 2008
 12. März
 2007 B
@@ -1018,6 +1016,8 @@ Slowenien
 6. Oktober 2006
 24. August
 2010 B
+18. März
+2016
 25. Februar
 2009
 30. Juni
@@ -1046,12 +1046,12 @@ Slowenien
 7. Dezember 2007
 18. August
 2014
-15. Oktober 2008
-26. September 2006
-23. März
-2006
-17. Dezember 2009
 
+14. Februar
+2014
+7. Juli
+2007
+1. November 2007
 26. Oktober 2008
 7. Juli
 2007
@@ -1092,6 +1092,8 @@ Slowenien
 7. Juli
 2007
 23. September 2010
+17. April
+2016
 27. März
 2009
 30. Juli
@@ -1124,13 +1126,6 @@ Slowenien
 6. Januar
 2008
 17. September 2014
-14. November 2008
-7. Juli
-2007
-7. Juli
-2007
-16. Januar
-2010
 17
 
 0.353.23
@@ -1144,6 +1139,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Schweiz
+Serbien
+Slowakei
+Slowenien
 Spanien
 Sri Lanka
 St. Lucia*
@@ -1153,14 +1152,21 @@ Tschechische Republik**
 Tunesien
 Turkmenistan
 Türkei*
-Ukraine
+Ukraine*
 Ungarn
+Uruguay
 Usbekistan*
 Vereinigte Arabische Emirate*
 Vereinigtes Königreich
+Vereinigte Staaten*
 Zentralafrikanische Republik
 Zypern
 
+15. Oktober 2008
+26. September 2006
+23. März
+2006
+17. Dezember 2009
 22. Februar
 2007
 27. September 2007
@@ -1178,16 +1184,26 @@ Zypern
 25. September 2007
 12. April
 2007
+4. März
+2016
 29. April
 2008 B
 10. Januar
 2008 B
 24. September 2009
+30. September 2015
 19. Februar
 2008 B
 28. Januar
 2008
 
+14. November 2008
+7. Juli
+2007
+7. Juli
+2007
+16. Januar
+2010
 7. Juli
 2007
 27. Oktober 2007
@@ -1206,11 +1222,14 @@ Zypern
 25. Oktober 2007
 7. Juli
 2007
+3. April
+2016
 29. Mai
 2008
 9. Februar
 2008
 24. Oktober 2009
+30. Oktober 2015
 20. März
 2008
 27. Februar
@@ -1218,18 +1237,13 @@ Zypern
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die * im oben erwähnten Geltungsbereich umfassen nicht die Erklärungen aller Vertragsparteien (siehe Art. 7 Abs. 4) zur Bezeichnung der zuständigen Behörden und Verbindungsstellen, die für die Übermittlung und den Empfang der in Artikel 7
-genannten Informationen verantwortlich sind.
+Die * im oben erwähnten Geltungsbereich umfassen nicht die Erklärungen aller Vertragsparteien (siehe Art. 7 Abs. 4) zur Bezeichnung der zuständigen Behörden und Verbindungsstellen, die für die Übermittlung und den Empfang der in Artikel 7 genannten Informationen verantwortlich sind.
 Die * im oben erwähnten Geltungsbereich umfassen auch nicht die Erklärungen aller Vertragsparteien (siehe Art. 9 Abs. 3), die in Übereinstimmung mit Artikel 9 Absatz 2 zur Begründung der Gerichtsbarkeit eines Staates nach innerstaatlichem Recht abgegeben wurden.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a
-
-Das Übereinkommen ist nicht auf die Färöer Inseln und auf Grönland anwendbar.
-
-b
-
-Für das Königreich in Europa.
+a Das Übereinkommen ist nicht für die Färöer Inseln.
+b Das Übereinkommen gilt nicht für Tokelau.
+c Für das Königreich in Europa.
 
 Erklärungen der Schweiz
 Gemäss Artikel 7 Absatz 4 des Internationalen Übereinkommens zur Bekämpfung
@@ -1237,15 +1251,15 @@ nuklearterroristischer Handlungen erklärt die Schweiz, dass für die Übermittl
 und den Empfang der in Artikel 7 genannten Informationen die Einsatzzentrale des
 Bundesamts für Polizei, Nussbaumstrasse 29, CH-3003 Bern, Tel. +41 31 322 44 50,
 Fax +41 31 322 53 04, zuständig ist.
-Gemäss Artikel 9 Absatz 3 des Internationalen Übereinkommens zur Bekämpfung
-nuklearterroristischer Handlungen erklärt die Schweiz, dass sie ihre Gerichtsbarkeit
-über die in Artikel 2 genannten Straftaten für Fälle gemäss Artikel 9 Absatz 2 Buch18
+18
 
 Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
 0.353.23
 
-stabe a, b, d und e begründet. Bei Fällen gemäss Artikel 9 Absatz 2 Buchstabe c des
+Gemäss Artikel 9 Absatz 3 des Internationalen Übereinkommens zur Bekämpfung
+nuklearterroristischer Handlungen erklärt die Schweiz, dass sie ihre Gerichtsbarkeit
+über die in Artikel 2 genannten Straftaten für Fälle gemäss Artikel 9 Absatz 2 Buchstabe a, b, d und e begründet. Bei Fällen gemäss Artikel 9 Absatz 2 Buchstabe c des
 Übereinkommens ist die Gerichtsbarkeit begründet, wenn sich der Täter in der
 Schweiz befindet oder an die Schweiz ausgeliefert wird.
 Diese Erklärungen wurden am 15. Oktober 2008 abgegeben.

@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convention internationale du 13 avril 2005 pour la répression des actes de terrorisme nucléaire"
 lang: "fr"
-version: "2015-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20150409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20150409-fr-pdf-a.pdf"
+version: "2016-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20160825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20160825-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 20082
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entrée en vigueur pour la Suisse le 14 novembre 2008
 
-(Etat le 9 avril 2015)
+(Etat le 25 août 2016)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies3 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -98,21 +98,20 @@ précités;
 soit l’isotope 235, soit l’isotope 233, soit ces deux isotopes, en quantité telle
 que le rapport entre les teneurs isotopiques pour la somme de ces deux isotopes et l’isotope 238 est supérieur au rapport entre l’isotope 235 et l’isotope
 238 dans l’uranium naturel.
+3. «Installation nucléaire» s’entend:
+a)
 
 2
+
+de tout réacteur nucléaire, y compris un réacteur embarqué à bord d’un
+navire, d’un véhicule, d’un aéronef ou d’un engin spatial comme source
 
 Répression des actes de terrorisme nucléaire. Conv. internationale
 
 0.353.23
 
-3. «Installation nucléaire» s’entend:
-a)
-
-de tout réacteur nucléaire, y compris un réacteur embarqué à bord d’un
-navire, d’un véhicule, d’un aéronef ou d’un engin spatial comme source
 d’énergie servant à propulser ledit navire, véhicule, aéronef ou engin spatial,
 ou à toute autre fin;
-
 b)
 
 de tout dispositif ou engin de transport aux fins de produire, stocker, retraiter
@@ -121,7 +120,7 @@ ou transporter des matières radioactives.
 4. «Engin» s’entend:
 a)
 
-de tout dispositif explosif nucléaire; ou
+de tout dispositif explosif nucléaire, ou
 
 b)
 
@@ -159,6 +158,9 @@ i) dans l’intention d’entraîner la mort d’une personne ou de lui causer d
 dommages corporels graves, ou
 ii) dans l’intention de causer des dégâts substantiels à des biens ou à
 l’environnement, ou
+iii) dans l’intention de contraindre une personne physique ou morale, une
+organisation internationale ou un gouvernement à accomplir un acte ou
+à s’en abstenir.
 
 3
 
@@ -166,9 +168,6 @@ l’environnement, ou
 
 Extradition
 
-iii) dans l’intention de contraindre une personne physique ou morale, une
-organisation internationale ou un gouvernement à accomplir un acte ou
-à s’en abstenir.
 2. Commet également une infraction quiconque:
 a)
 
@@ -215,15 +214,15 @@ régies par la présente Convention, et les activités accomplies par les forces
 d’un Etat dans l’exercice de leurs fonctions officielles, en tant qu’elles sont régies
 par d’autres règles de droit international, ne sont pas régies non plus par la présente
 Convention.
+3. Les dispositions du par. 2 du présent article ne s’interprètent pas comme excusant
+ou rendant licites des actes par ailleurs illicites, ni comme excluant l’exercice de
+poursuites sous l’empire d’autres lois.
 4
 
 Répression des actes de terrorisme nucléaire. Conv. internationale
 
 0.353.23
 
-3. Les dispositions du par. 2 du présent article ne s’interprètent pas comme excusant
-ou rendant licites des actes par ailleurs illicites, ni comme excluant l’exercice de
-poursuites sous l’empire d’autres lois.
 4. La présente Convention n’aborde ni ne saurait être interprétée comme abordant
 en aucune façon la question de la licéité de l’emploi ou de la menace de l’emploi des
 armes nucléaires par des Etats.
@@ -267,15 +266,16 @@ de ces crimes. En particulier, tout Etat Partie fait le nécessaire pour informe
 sans délai les autres Etats visés à l’art. 9 de toute infraction visée à l’art. 2 et
 de tous préparatifs de telles infractions dont il aurait eu connaissance, ainsi
 que pour en informer, le cas échéant, les organisations internationales.
+
+2. Les Etats Parties prennent les mesures voulues en accord avec leur législation
+nationale pour préserver le caractère confidentiel de toute information reçue à titre
+confidentiel d’un autre Etat Partie en application des dispositions de la présente
 5
 
 0.353.23
 
 Extradition
 
-2. Les Etats Parties prennent les mesures voulues en accord avec leur législation
-nationale pour préserver le caractère confidentiel de toute information reçue à titre
-confidentiel d’un autre Etat Partie en application des dispositions de la présente
 Convention, ou obtenue du fait de leur participation à des activités menées en application de la présente Convention. Si les Etats Parties communiquent à titre confidentiel des informations à des organisations internationales, ils font le nécessaire pour
 que le caractère confidentiel en soit préservé.
 3. Les dispositions de la présente Convention n’imposent pas à un Etat Partie
@@ -327,16 +327,16 @@ c)
 l’infraction est commise par un apatride qui a sa résidence habituelle sur son
 territoire; ou
 
-Répression des actes de terrorisme nucléaire. Conv. internationale
-
-0.353.23
-
 d)
 
 l’infraction commise a pour objectif de contraindre ledit Etat à accomplir un
 acte quelconque ou à s’en abstenir; ou
 
+Répression des actes de terrorisme nucléaire. Conv. internationale
+
 e)
+
+0.353.23
 
 l’infraction est commise à bord d’un aéronef exploité par le gouvernement
 dudit Etat.
@@ -382,6 +382,10 @@ d’être informée des droits que lui confèrent les let. a et b.
 règlements de l’Etat sur le territoire duquel se trouve l’auteur ou l’auteur présumé de
 l’infraction, étant entendu toutefois que ces lois et règlements doivent permettre la
 pleine réalisation des fins pour lesquelles les droits sont accordés en vertu du par. 3.
+5. Les dispositions des par. 3 et 4 du présent article sont sans préjudice du droit de
+tout Etat Partie ayant établi sa compétence, conformément à la let. c du par. 1 ou à la
+let. c du par. 2 de l’art. 9, d’inviter le Comité international de la Croix-Rouge à
+communiquer avec l’auteur présumé de l’infraction et à lui rendre visite.
 
 7
 
@@ -389,10 +393,6 @@ pleine réalisation des fins pour lesquelles les droits sont accordés en vertu 
 
 Extradition
 
-5. Les dispositions des par. 3 et 4 du présent article sont sans préjudice du droit de
-tout Etat Partie ayant établi sa compétence, conformément à la let. c du par. 1 ou à la
-let. c du par. 2 de l’art. 9, d’inviter le Comité international de la Croix-Rouge à
-communiquer avec l’auteur présumé de l’infraction et à lui rendre visite.
 6. Lorsqu’un Etat Partie a placé une personne en détention conformément aux
 dispositions du présent article, il avise immédiatement de cette détention, ainsi que
 des circonstances qui la justifient, directement ou par l’intermédiaire du Secrétaire
@@ -427,19 +427,18 @@ d’extradition dans tout traité d’extradition conclu entre Etats Parties ava
 en vigueur de la présente Convention. Les Etats Parties s’engagent à considérer ces
 infractions comme cas d’extradition dans tout traité d’extradition à conclure par la
 suite entre eux.
-
-8
-
-Répression des actes de terrorisme nucléaire. Conv. internationale
-
-0.353.23
-
 2. Lorsqu’un Etat Partie qui subordonne l’extradition à l’existence d’un traité est
 saisi d’une demande d’extradition par un autre Etat Partie avec lequel il n’est pas lié
 par un traité d’extradition, l’Etat Partie requis a la latitude de considérer la présente
 Convention comme constituant la base juridique de l’extradition en ce qui concerne
 les infractions prévues à l’art. 2. L’extradition est subordonnée aux autres conditions
 prévues par la législation de l’Etat requis.
+8
+
+Répression des actes de terrorisme nucléaire. Conv. internationale
+
+0.353.23
+
 3. Les Etats Parties qui ne subordonnent pas l’extradition à l’existence d’un traité
 reconnaissent les infractions prévues à l’art. 2 comme cas d’extradition entre eux
 dans les conditions prévues par la législation de l’Etat requis.
@@ -469,15 +468,16 @@ Aucune disposition de la présente Convention ne doit être interprétée comme 
 des raisons sérieuses de croire que la demande d’extradition pour les infractions
 visées à l’art. 2 ou la demande d’entraide concernant de telles infractions a été
 présentée aux fins de poursuivre ou de punir une personne pour des considérations
+de race, de religion, de nationalité, d’origine ethnique ou d’opinions politiques, ou
+que donner suite à cette demande porterait préjudice à la situation de cette personne
+pour l’une quelconque de ces considérations.
+
 9
 
 0.353.23
 
 Extradition
 
-de race, de religion, de nationalité, d’origine ethnique ou d’opinions politiques, ou
-que donner suite à cette demande porterait préjudice à la situation de cette personne
-pour l’une quelconque de ces considérations.
 Art. 17
 1. Toute personne détenue ou purgeant une peine sur le territoire d’un Etat Partie
 dont la présence dans un autre Etat Partie est requise aux fins de témoignage ou
@@ -526,16 +526,13 @@ Art. 18
 1. Après avoir saisi des matières ou engins radioactifs ou des installations nucléaires
 ou avoir pris d’une autre manière le contrôle de ces matières, engins ou installations
 après la perpétration d’une infraction visée à l’art. 2, l’Etat Partie qui les détient doit:
-a)
 
 10
 
+a)
+
 prendre les mesures nécessaires pour neutraliser les matériaux ou engins
 radioactifs, ou les installations nucléaires;
-
-Répression des actes de terrorisme nucléaire. Conv. internationale
-
-0.353.23
 
 b)
 
@@ -543,7 +540,11 @@ veiller à ce que les matériaux nucléaires soient détenus de manière conform
 aux garanties applicables de l’Agence internationale de l’énergie atomique;
 et
 
+Répression des actes de terrorisme nucléaire. Conv. internationale
+
 c)
+
+0.353.23
 
 prendre en considération les recommandations applicables à la protection
 physique ainsi que les normes de santé et de sécurité publiées par l’Agence
@@ -589,14 +590,14 @@ et la coopération d’autres Etats Parties, et en particulier des Etats Parties
 et des organisations internationales compétentes, en particulier l’Agence internationale de l’énergie atomique. Les Etats Parties et les organisations internationales
 compétentes sont encouragés à fournir dans toute la mesure possible une assistance
 en application des dispositions du présent paragraphe.
+6. Les Etats Parties qui décident du sort des matières ou engins radioactifs ou des
+installations nucléaires ou qui les conservent conformément au présent article informent le Directeur général de l’Agence internationale de l’énergie atomique du sort
 11
 
 0.353.23
 
 Extradition
 
-6. Les Etats Parties qui décident du sort des matières ou engins radioactifs ou des
-installations nucléaires ou qui les conservent conformément au présent article informent le Directeur général de l’Agence internationale de l’énergie atomique du sort
 qu’ils ont réservé à ces matières, engins ou installations ou de la manière dont ils les
 conservent. Le Directeur général de l’Agence internationale de l’énergie atomique
 transmet ces informations aux autres Etats Parties.
@@ -625,6 +626,9 @@ les six mois qui suivent la date de la demande d’arbitrage, les parties ne par
 pas à se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre
 elles peut soumettre le différend à la Cour internationale de Justice, en déposant une
 requête conformément au Statut de la Cour.
+2. Tout Etat peut, au moment où il signe, ratifie, accepte ou approuve la présente
+Convention ou y adhère, déclarer qu’il ne se considère pas lié par les dispositions du
+par. 1 du présent article. Les autres Etats Parties ne sont pas liés par lesdites dispositions envers tout Etat Partie qui a formulé une telle réserve.
 
 12
 
@@ -632,9 +636,6 @@ Répression des actes de terrorisme nucléaire. Conv. internationale
 
 0.353.23
 
-2. Tout Etat peut, au moment où il signe, ratifie, accepte ou approuve la présente
-Convention ou y adhère, déclarer qu’il ne se considère pas lié par les dispositions du
-par. 1 du présent article. Les autres Etats Parties ne sont pas liés par lesdites dispositions envers tout Etat Partie qui a formulé une telle réserve.
 3. Tout Etat qui a formulé une réserve conformément aux dispositions du par. 2 du
 présent article peut à tout moment lever cette réserve par une notification adressée
 au Secrétaire général de l’Organisation des Nations Unies.
@@ -665,6 +666,11 @@ l’envoi des convocations.
 3. La conférence ne néglige aucun effort pour que les amendements soient adoptés
 par consensus. Au cas où elle ne peut y parvenir, les amendements sont adoptés à la
 majorité des deux tiers de tous les Etats Parties. Tout amendement adopté à la Conférence est immédiatement communiqué par le dépositaire à tous les Etats Parties.
+4. L’amendement adopté conformément au par. 3 du présent article entrera en
+vigueur, pour chaque Etat Partie qui dépose son instrument de ratification,
+d’acceptation ou d’approbation de l’amendement, ou d’adhésion à l’amendement, le
+trentième jour suivant la date à laquelle les deux tiers des Etats Parties auront déposé
+leur instrument pertinent. Par la suite, l’amendement entrera en vigueur pour tout
 
 13
 
@@ -672,11 +678,6 @@ majorité des deux tiers de tous les Etats Parties. Tout amendement adopté à l
 
 Extradition
 
-4. L’amendement adopté conformément au par. 3 du présent article entrera en
-vigueur, pour chaque Etat Partie qui dépose son instrument de ratification,
-d’acceptation ou d’approbation de l’amendement, ou d’adhésion à l’amendement, le
-trentième jour suivant la date à laquelle les deux tiers des Etats Parties auront déposé
-leur instrument pertinent. Par la suite, l’amendement entrera en vigueur pour tout
 Etat Partie le trentième jour suivant la date à laquelle il aura déposé son instrument
 pertinent.
 Art. 27
@@ -699,7 +700,7 @@ Répression des actes de terrorisme nucléaire. Conv. internationale
 
 0.353.23
 
-Champ d’application le 9 avril 20154
+Champ d’application le 25 août 20164
 Etats parties
 
 Ratification
@@ -711,6 +712,7 @@ Algérie*
 Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite*
+Argentine*
 Arménie**
 Australie
 Autriche
@@ -733,17 +735,15 @@ Costa Rica*
 Côte d’Ivoire
 Croatie
 Cuba*
-Danemarka
+Danemark a
+Groenland
 Djibouti
 El Salvador*
 Emirats arabes unis*
 Espagne
+Etats-Unis*
 Fidji
 Finlande**
-France
-Gabon
-Géorgie*
-Guinée-Bissau
 
 25 mars
 9 mai
@@ -751,6 +751,7 @@ Guinée-Bissau
 8 février
 1er décembre
 7 décembre
+8 avril
 22 septembre
 16 mars
 14 septembre
@@ -774,16 +775,14 @@ Guinée-Bissau
 30 mai
 17 juin
 20 mars
+15 juillet
 25 avril
 27 novembre
 10 janvier
 22 février
+30 septembre
 15 mai
 13 janvier
-11 septembre
-1er octobre
-23 avril
-6 août
 
 4
 
@@ -795,6 +794,7 @@ Entrée en vigueur
 2008
 2009 A
 2007
+2016
 2010
 2012
 2006
@@ -818,16 +818,14 @@ Entrée en vigueur
 2007
 2009 A
 2007
+2016
 2014
 2006
 2008 A
 2007
+2015
 2008 A
 2009
-2013
-2007
-2010 A
-2008 A
 
 24 avril
 7 juillet
@@ -835,6 +833,7 @@ Entrée en vigueur
 9 mars
 31 décembre
 6 janvier
+8 mai
 22 octobre
 15 avril
 7 juillet
@@ -858,16 +857,14 @@ Entrée en vigueur
 7 juillet
 17 juillet
 7 juillet
+15 juillet
 25 mai
 7 juillet
 9 février
 7 juillet
+30 octobre
 14 juin
 12 février
-11 octobre
-31 octobre
-23 mai
-5 septembre
 
 2013
 2007
@@ -875,6 +872,7 @@ Entrée en vigueur
 2008
 2009
 2008
+2016
 2010
 2012
 2007
@@ -898,18 +896,17 @@ Entrée en vigueur
 2007
 2009
 2007
+2016
 2014
 2007
 2008
 2007
+2015
 2008
 2009
-2013
-2007
-2010
-2008
 
-RO 2009 493, 2009 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123.
+RO 2009 493, 2009 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123,
+2016 3095.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -924,13 +921,18 @@ Etats parties
 Ratification
 Adhésion (A)
 
+France
+Gabon
+Géorgie*
+Guinée-Bissau
 Hongrie
 Iles Salomon
 Inde*
 Indonésie*
 Iraq
 Japon
-Jamaïque
+Jamaïque*
+Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
@@ -957,19 +959,18 @@ Nicaragua
 Niger
 Nigéria
 Norvège
+Nouvelle-Zélande b
 Ouzbékistan*
 Panama
 Paraguay
-Pays-Bas** b
+Pays-Bas** c
 Pérou
 Pologne
-Portugal
-Qatar*
-République centrafricaine
-République dominicaine
-République tchèque**
-Roumanie
 
+11 septembre
+1er octobre
+23 avril
+6 août
 12 avril
 24 septembre
 1er décembre
@@ -977,6 +978,7 @@ Roumanie
 13 mai
 3 août
 27 décembre
+29 janvier
 31 juillet
 13 avril
 2 octobre
@@ -1003,23 +1005,22 @@ Roumanie
 2 juillet
 25 septembre
 20 février
+18 mars
 29 avril
 21 juin
 29 janvier
 30 juin
 29 mai
 8 avril
-25 septembre
-15 janvier
-19 février
-11 juin
-25 juillet
-24 janvier
 
 16
 
 Entrée en vigueur
 
+2013
+2007
+2010 A
+2008 A
 2007
 2009 A
 2006
@@ -1027,6 +1028,7 @@ Entrée en vigueur
 2013 A
 2007
 2013
+2016
 2008
 2006
 2007
@@ -1053,19 +1055,18 @@ Entrée en vigueur
 2008 A
 2012 A
 2014
+2016
 2008 A
 2007
 2009
 2010
 2009
 2010
-2014
-2014
-2008 A
-2008 A
-2006
-2007
 
+11 octobre
+31 octobre
+23 mai
+5 septembre
 7 juillet
 24 octobre
 7 juillet
@@ -1073,6 +1074,7 @@ Entrée en vigueur
 12 juin
 2 septembre
 26 janvier
+28 février
 30 août
 7 juillet
 1er novembre
@@ -1099,19 +1101,18 @@ Entrée en vigueur
 1er août
 25 octobre
 22 mars
+17 avril
 29 mai
 21 juillet
 28 février
 30 juillet
 28 juin
 8 mai
-25 octobre
-14 février
-20 mars
-11 juillet
-7 juillet
-7 juillet
 
+2013
+2007
+2010
+2008
 2007
 2009
 2007
@@ -1119,6 +1120,7 @@ Entrée en vigueur
 2013
 2007
 2014
+2016
 2008
 2007
 2007
@@ -1145,18 +1147,13 @@ Entrée en vigueur
 2008
 2012
 2014
+2016
 2008
 2007
 2009
 2010
 2009
 2010
-2014
-2014
-2008
-2008
-2007
-2007
 
 Répression des actes de terrorisme nucléaire. Conv. internationale
 
@@ -1165,6 +1162,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Portugal
+Qatar*
+République centrafricaine
+République dominicaine
+République tchèque**
+Roumanie
 Royaume-Uni
 Russie*
 Saint-Marin
@@ -1179,9 +1182,16 @@ Suisse
 Tunisie
 Turkménistan
 Turquie*
-Ukraine
-Yémen
+Ukraine*
+Uruguay
+Yémen*
 
+25 septembre
+15 janvier
+19 février
+11 juin
+25 juillet
+24 janvier
 24 septembre
 29 janvier
 16 décembre
@@ -1197,12 +1207,19 @@ Yémen
 28 mars
 24 septembre
 25 septembre
+4 mars
 13 octobre
 
 0.353.23
 
 Entrée en vigueur
 
+2014
+2014
+2008 A
+2008 A
+2006
+2007
 2009
 2007
 2014 A
@@ -1218,8 +1235,15 @@ Entrée en vigueur
 2008 A
 2012
 2007
+2016
 2014 A
 
+25 octobre
+14 février
+20 mars
+11 juillet
+7 juillet
+7 juillet
 24 octobre
 7 juillet
 15 janvier
@@ -1235,8 +1259,15 @@ Entrée en vigueur
 27 avril
 24 octobre
 25 octobre
+3 avril
 12 novembre
 
+2014
+2014
+2008
+2008
+2007
+2007
 2009
 2007
 2015
@@ -1252,6 +1283,7 @@ Entrée en vigueur
 2008
 2012
 2007
+2016
 2014
 
 * Réserves et déclarations.
@@ -1262,12 +1294,13 @@ compétents chargés de communiquer et de recevoir les informations visées dans
 Les * du champ d’application ci-dessus ne comprennent pas non plus les déclarations de
 tous les Etats parties (voir art. 9, par. 3) concernant la compétence que chaque Etat partie a
 établie en vertu de sa législation nationale conformément à l’art. 9, par. 2.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
-a La Convention ne s’applique pas aux îles Féroé et au Groenland.
-b Pour le Royaume en Europe.
+Les réserves et déclarations ne sont pas publiées au RO à l’exception de celles de la Suisse.
+Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des
+Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne
+a La Convention ne s’applique pas aux îles Féroé.
+b La Convention ne s’applique pas aux Tokélaou.
+c Pour le Royaume en Europe.
 
 Déclarations de la Suisse
 Conformément à l’art. 7, par. 4, de la Convention internationale pour la répression
@@ -1275,15 +1308,16 @@ des actes de terrorisme nucléaire, la Suisse déclare que l’autorité compét
 chargée de communiquer et de recevoir les informations visées dans l’art. 7, est la
 Centrale d’engagement de l’Office fédéral de la police, Nussbaumstrasse 29,
 CH-3003 Berne, téléphone +41 31 322 44 50, télécopie +41 31 322 53 04.
+17
+
+0.353.23
+
+Extradition
+
 Conformément à l’art. 9, par. 3, de la Convention internationale pour la répression
 des actes de terrorisme nucléaire, la Suisse déclare qu’elle établit sa compétence
 pénale sur les infractions visées à l’art. 2 de la Convention dans les cas prévus aux
 al. a, b, d et e de l’art. 9, par. 2. S’agissant de l’alinéa c de l’art. 9, par. 2, la compétence est donnée si l’auteur se trouve en Suisse ou est extradé en Suisse.
 L’action susmentionnée a été effectuée le 15 octobre 2008.
-17
-
-0.353.23
 
 18
-
-Extradition
