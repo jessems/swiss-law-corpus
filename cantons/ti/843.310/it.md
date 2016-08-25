@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "843.310"
 title: "Regolamento della legge d’applicazione della legge federale concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro e della legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero"
 lang: "it"
-version: "2014-11-28"
-source: "https://www.lexfind.ch/tolv/128006/it"
+version: "2016-08-26"
+source: "https://www.lexfind.ch/tolv/128011/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22829"
 format: "pdf"
 ---
@@ -98,10 +98,11 @@ Art. 4
 lavoro, 6 in rappresentanza dei lavoratori e 6 in rappresentanza del Cantone.
 2I membri sono nominati dal Consiglio di Stato su proposta delle parti rappresentate.
 Presidenza
-1La presidenza è decisa dalla commissione. La carica è assunta a rotazione tra le parti
+7
+1La presidenza è decisa dalla commissione.
 Art. 5
-rappresentate.
-2Il mandato dura 2 anni ed è rinnovabile esclusivamente per ulteriori 2 anni.
+2La presidenza ruota, di principio, a turno per la durata di due anni tra le parti rappresentate. Sono
+possibili ulteriori periodi di mandato.
 Funzionamento
 1La commissione organizza liberamente il proprio funzionamento interno,
 Art. 6
@@ -136,7 +137,6 @@ che stabilisce l’ammontare dell’indennità e il numero di controlli da effet
 settore.
 Capitolo quarto:
 Disposizioni finali
-
 5
 
 Lett. modificata dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500; precedente modifica: BU
@@ -144,16 +144,18 @@ Lett. modificata dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500; prec
 6
 Lett. abrogata dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500; precedente modifica: BU
 2011, 371.
+7
+Art. modificato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 385.
 
 Disposizione finale
 Art. 11
 Il presente Regolamento, unitamente al suo allegato di modifica di altri regolamenti, è
 pubblicato nel Bollettino Ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
-7
+8
 vigore.
 
 Pubblicato nel BU 2008, 560.
 
-7
+8
 
 Entrata in vigore: 26 settembre 2008 - BU 2008, 560.
