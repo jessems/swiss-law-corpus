@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "730.110"
 title: "Regolamento di applicazione della legge sulle commesse pubbliche e del concordato intercantonale sugli appalti pubblici"
 lang: "it"
-version: "2015-07-03"
-source: "https://www.lexfind.ch/tolv/125354/it"
+version: "2016-08-26"
+source: "https://www.lexfind.ch/tolv/125358/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22459"
 format: "pdf"
 ---
 
-7.1.4.1.6
+730.110
+
 Regolamento
 di applicazione della legge sulle commesse pubbliche
 e del concordato intercantonale sugli appalti pubblici
@@ -57,8 +58,7 @@ Art. 4
 in merito all’esecuzione di opere di edilizia o genio civile.
 1bisSalvo indicazioni particolari contenute nelle condizioni di gara, per esecuzione di opere di
 edilizia o genio civile si intende la fornitura e la posa di tutto quanto è necessario per rendere
-2
-l’opera agibile. Sono escluse le forniture di attrezzature e/o beni mobili.
+l’opera agibile. Sono escluse le forniture di attrezzature e/o beni mobili.2
 2Si definisce commessa di fornitura, un contratto a titolo oneroso tra committente e offerente in
 merito all’acquisto di beni mobili, segnatamente mediante compravendita, leasing, locazione,
 affitto o nolo-vendita.
@@ -70,15 +70,16 @@ la fornitura di una prestazione che non può essere annoverata tra le commesse e
 
 Titolo modificato dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 194.
 Cpv. introdotto dal R 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 106.
+1
 
+730.110
 4Per le commesse assoggettate agli accordi internazionali vale inoltre la lista allegata agli accordi
 
 GATT/OMC (Organizzazione Mondiale del Commercio).
 Valore della commessa
 1I valori soglia nel settore dei trattati internazionali sono definiti dall’Organo
 Art. 5
-3
-intercantonale per gli appalti pubblici (OiAp) in base all’art. 4 cpv. 2 lett. c) CIAP.
+intercantonale per gli appalti pubblici (OiAp) in base all’art. 4 cpv. 2 lett. c) CIAP. 3
 2Nel calcolo del valore della commessa si deve tenere conto di ogni forma di indennizzo.
 L’imposta sul valore aggiunto, in seguito IVA, non viene considerata.
 3Una commessa non può essere suddivisa con l’intento di eludere l’applicazione delle disposizioni
@@ -90,8 +91,7 @@ a) nel caso di contratti di durata determinata, il valore totale stimato delle c
 loro durata, se essa è inferiore o uguale a dodici mesi o il loro valore totale, compreso il
 valore residuo di stima, se la loro durata supera dodici mesi;
 b) nel caso di contratti di durata indeterminata, la rata mensile moltiplicata per 48.
-Disposizioni in materia di protezione
-dei lavoratori
+Disposizioni in materia di protezione dei lavoratori
 1Il committente deve prevedere nel contratto che l’offerente:
 Art. 6
 a) rispetti le disposizioni vigenti in materia di protezione dei lavoratori e le condizioni di lavoro,
@@ -129,11 +129,15 @@ sul Foglio ufficiale svizzero di commercio (FUSC) o su una piattaforma elettroni
 Confederazione e dei Cantoni (simap.ch).
 4In caso di contestazione, per il calcolo dei termini, fa stato la pubblicazione apparsa sul FU
 cantonale.
-Lingua dell’avviso di gara
+
 3
+
+2
 
 Cpv. modificato dal R 8.6.2010; in vigore dal 1.7.2010 - BU 2010, 211.
 
+730.110
+Lingua dell’avviso di gara
 1L’avviso deve essere pubblicato in lingua italiana.
 Art. 9
 2Per le commesse internazionali occorre allestire un riassunto in lingua francese che contiene le
@@ -143,7 +147,6 @@ b) prestazione richiesta;
 c) termine per la domanda di partecipazione nella procedura selettiva o per la presentazione
 dell’offerta;
 d) indirizzo a cui può essere richiesta la documentazione di gara.
-
 Documenti di gara
 1La lingua della procedura è l’italiano.
 Art. 10
@@ -170,13 +173,11 @@ n) gli eventuali premi in caso di anticipata consegna;
 o) le modalità di presentazione delle offerte;
 p) il capitolato d’oneri o il capitolato d’appalto;
 q) i termini per l’eventuale sopralluogo tecnico o l’incontro con la committenza.
-3I disposti dei cpv. 1 e 2 valgono pure per la procedura a invito. 4
+3I disposti dei cpv. 1 e 2 valgono pure per la procedura a invito.4
 4Nella seconda fase della procedura selettiva occorre allestire una documentazione completa con
 l’indicazione inoltre dei criteri di aggiudicazione.
 Capitolato d'appalto e capitolato d'oneri
-5
-1Il capitolato d’appalto (condizioni e elenco prezzi) è riferito alle commesse edili e alle
-Art. 11
+Art. 115 1Il capitolato d’appalto (condizioni e elenco prezzi) è riferito alle commesse edili e alle
 forniture: esso si basa sulle norme professionali in vigore ed è allestito secondo posizioni
 standardizzate e riconosciute dalle categorie professionali.
 2Il capitolato d’oneri è proprio delle prestazioni di servizio: esso contiene le condizioni e una
@@ -187,8 +188,7 @@ disposizione dei concorrenti da parte del committente. Quelli, come il capitolat
 devono essere compilati e inoltrati con l’offerta devono essere forniti in due esemplari anche in
 forma cartacea; gli altri possono esserlo anche soltanto in forma digitale. Ai concorrenti che non
 inoltrano l’offerta possono essere addebitate le spese di riproduzione e spedizione di tali
-6
-documenti.
+documenti.6
 4Il committente può far capo a consulenti esterni del ramo per l’allestimento dei documenti di gara.
 5Su richiesta, il capitolato rispettivamente il capitolato d’oneri è messo gratuitamente a
 disposizione anche alle associazioni di categoria legittimate a rappresentare la professione
@@ -197,15 +197,15 @@ Informazioni supplementari
 1Il committente risponde nel modo più sollecito a domande sui documenti di gara nella
 Art. 12
 misura in cui le informazioni supplementari non avvantaggino il singolo offerente.
-
-4
-
 Cpv. modificato dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
 Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354.
-6
-Cpv. modificato dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 437.
+6 Cpv. modificato dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 437.
+4
 5
 
+3
+
+730.110
 2Informazioni fornite ad un offerente devono nel contempo essere comunicate a tutti gli altri
 
 offerenti.
@@ -256,8 +256,7 @@ b) il valore e il genere della commessa;
 c) il Paese d’origine della prestazione;
 d) la disposizione del capoverso 1 secondo cui la commessa è stata aggiudicata mediante
 incarico diretto.
-Termini per le commesse assoggettate
-alla LCPubb
+Termini per le commesse assoggettate alla LCPubb
 1Per la presentazione delle domande di partecipazione o la presentazione delle offerte
 Art. 14
 in una procedura libera o selettiva sono applicabili i seguenti termini minimi:
@@ -273,6 +272,10 @@ Termini per le commesse internazionali
 Art. 15
 a) 40 giorni dalla messa a disposizione dei documenti nella procedura di pubblico concorso per
 la presentazione di un’offerta;
+4
+
+730.110
+b)
 
 25 giorni dalla pubblicazione dell’avviso per una domanda di partecipazione nella procedura
 selettiva. Il termine di consegna di un’offerta non può essere inferiore a 40 giorni, calcolati dal
@@ -290,8 +293,6 @@ c) in casi urgenti, che rendono impossibile il rispetto dei termini di cui al ca
 non può comunque essere inferiore a 10 giorni.
 3La proroga di un termine vale per tutti gli offerenti. Essa dev’essere comunicata a questi ultimi
 simultaneamente e tempestivamente.
-b)
-
 Specifiche tecniche
 1Le specifiche tecniche sono definite:
 Art. 16
@@ -327,18 +328,20 @@ incontro con la committenza.
 2Se previsto nell’avviso di gara il sopralluogo tecnico è obbligatorio per ogni concorrente che
 intenda partecipare alla gara.
 2bisPer opere sussidiate ai sensi dell’art. 60 l’istanza esecutiva competente per l’erogazione del
-7
-sussidio può imporre il sopralluogo.
+sussidio può imporre il sopralluogo.7
 3Il concorrente deve essere rappresentato da un suo titolare o da un dipendente con mansioni
 tecniche che deve essere presente per tutta la durata del sopralluogo.
 4All’inizio del sopralluogo sarà redatto un verbale di presenza, che dovrà essere controfirmato dai
 partecipanti anche alla fine del sopralluogo.
 5Sull’ora di inizio del sopralluogo in base all’avviso di gara non sono ammesse tolleranze.
-Centro di consulenza
+
 7
 
 Cpv. introdotto dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 194.
+5
 
+730.110
+Centro di consulenza
 1Il Consiglio di Stato istituisce un Centro di consulenza composto, oltre che da un
 Art. 18
 consulente giuridico e da un rappresentante delle scuole universitarie che non hanno diritto di
@@ -352,7 +355,6 @@ Unione associazioni dell’edilizia (UAE)
 2I compiti del centro sono:
 a) consulenza;
 b) collaborazione col dipartimento per la stesura di direttive di applicazione.
-
 Capitolo III
 Concorsi di progettazione
 Scopo
@@ -400,9 +402,11 @@ e) la selezione dei partecipanti al concorso (solo nel caso di procedura seletti
 siano stati incaricati dell’esame preliminare secondo l’art. 24 del presente regolamento.
 Anonimato
 Art. 23
+6
 
 1I progetti di concorso devono essere presentati in forma anonima.
 
+730.110
 2Il committente assicura l’anonimato nei termini stabiliti dal regolamento professionale in materia
 
 di concorsi.
@@ -462,8 +466,11 @@ Il vincitore:
 a) di un concorso di idee non può vantare il diritto ad un ulteriore mandato di progettazione;
 b) di un concorso di progetto ha diritto di regola al mandato così come è formulato nel
 programma del concorso.
-Deroghe
 
+7
+
+730.110
+Deroghe
 1Gli autori di proposte di concorso hanno diritto ad un indennizzo pari ad un terzo del
 Art. 31
 montepremi quando:
@@ -475,7 +482,6 @@ b) il committente utilizza la proposta di concorso senza affidare il mandato al 
 definitivamente alla realizzazione del progetto la pretesa di un indennizzo decade.
 4Se il committente ritorna sulle sue decisioni entro dieci anni la pretesa può essere di nuovo fatta
 valere.
-
 Pubblicazione
 1Il committente comunica per scritto a tutti i partecipanti, la decisione motivata della
 Art. 32
@@ -490,9 +496,7 @@ Capitolo IV
 Offerente
 
 Idoneità degli offerenti
-8
-1Gli offerenti devono essere iscritti nel rispettivo albo professionale, se esistente per la
-Art. 34
+Art. 348 1Gli offerenti devono essere iscritti nel rispettivo albo professionale, se esistente per la
 professione e adempiere almeno ai seguenti requisiti di idoneità:
 a) per le opere da impresario-costruttore e di pavimentazione: di un titolare, membro dirigente
 effettivo o direttore iscritti a RC con diritto di firma, in possesso di un diploma di studio
@@ -524,12 +528,15 @@ almeno uno dei titolari o un membro dirigente effettivo deve possedere i requisi
 e prestarvi la parte preponderante della sua attività professionale.
 3Il committente, nell’ambito delle singole procedure di commesse pubbliche, può richiedere
 requisiti di idoneità superiori.
-8
-
 Art. modificato dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 381; precedente modifica: BU 2009,
 157 e 208.
 Norma transitoria: la modifica dell’art. 34 è applicabile nelle procedure in corso e non ancora sfociate in
 una decisione di aggiudicazione.
+8
+
+8
+
+730.110
 
 Incompatibilità
 Art. 35
@@ -537,9 +544,7 @@ Le persone e le imprese, che hanno partecipato alla preparazione della
 documentazione e della procedura di aggiudicazione in maniera tale da poter influenzare
 l’aggiudicazione a loro favore, non possono prendere parte alla procedura.
 Subappalto
-9
-1Se gli atti di gara prevedono la possibilità di subappalto, valgono le seguenti
-Art. 36
+Art. 369 1Se gli atti di gara prevedono la possibilità di subappalto, valgono le seguenti
 condizioni:
 a) il concorrente deve allegare all’offerta l’elenco dei subappaltatori che con lui collaboreranno
 nell’esecuzione della commessa. Per ogni subappalto potrà essere indicato un solo
@@ -569,9 +574,7 @@ lavoro.
 vigilanza sottopone al Consiglio di Stato una proposta di sanzione ai sensi dell’art. 45 della
 LCPubb.
 Prestito di manodopera
-10
-1Il concorrente deve di principio eseguire la commessa completa in proprio.
-Art. 37
+Art. 3710 1Il concorrente deve di principio eseguire la commessa completa in proprio.
 2La messa a disposizione di personale da una ditta all’altra è concessa alle seguenti condizioni:
 a) contratto di fornitura scritto tra la ditta fornitrice di manodopera e la ditta deliberataria del
 lavoro nel quale vengono definiti i reciproci rapporti e obbligazioni;
@@ -591,17 +594,17 @@ commessa. Entro tale limite, il prestito o la messa a disposizione della manodop
 di agenzie interinali è disciplinato in funzione del numero di operai previsti per lo svolgimento
 della commessa:
 – sino a 5, nessun prestito è ammesso;
-– tra 6 e 10, è ammesso il prestito di un solo operaio;
-9
-
 Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354; precedente modifica: BU
 2012, 106.
-10
-Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354.
+10 Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354.
+9
 
+9
+
+730.110
+– tra 6 e 10, è ammesso il prestito di un solo operaio;
 – più di 11, al massimo il 10% degli operai.
 3Informazioni sul numero dei dipendenti verranno verificate presso le associazioni di categoria o
-
 presso le commissioni paritetiche cantonali o presso l’Ufficio cantonale del lavoro.
 4La presente disposizione vale anche per le ditte che fanno capo a manodopera proveniente da
 aziende di collocamento e lavoro temporaneo.
@@ -627,10 +630,8 @@ del CIAP;
 2Il concorrente deve provare, su richiesta del committente, di non trovarsi in una delle condizioni
 previste dalla lettera b) presentando un certificato rilasciato dall’Ufficio esecuzioni e fallimenti in cui
 ha sede la ditta.
-Dichiarazioni oneri sociali,
-imposte e rispetto CCL
-1All’offerta devono essere allegate le dichiarazioni comprovanti l’avvenuto pagamento
-Art. 39
+Dichiarazioni oneri sociali, imposte e rispetto CCL
+Art. 3911 1All’offerta devono essere allegate le dichiarazioni comprovanti l’avvenuto pagamento
 di:
 a) AVS/AI/IPG;
 b) Assicurazione perdita di guadagno in caso di malattia;
@@ -639,39 +640,49 @@ d) Cassa pensione (LPP);
 e) Pensionamento anticipato (PEAN), per le categorie assoggettate;
 f) Contributi professionali;
 g) Imposte alla fonte;
-h) Imposte cantonali e comunali cresciute in giudicato;
-2Inoltre all’offerta deve essere allegata la dichiarazione della Commissione paritetica competente
-che attesti il rispetto dei contratti collettivi di lavoro vigenti nei Cantoni per le categorie di arti e
+h) Imposte cantonali e comunali cresciute in giudicato.
+2All’offerta deve inoltre essere allegata la dichiarazione della Commissione paritetica competente
+che attesti il rispetto dei contratti collettivi di lavoro vigenti nel Cantone per le categorie di arti e
 mestieri alle quali si riferisce la commessa.
-3Il committente, se constata che all’offerta non sono allegate una o più dichiarazioni, ha l’obbligo di
-richiederle immediatamente, assegnando un termine di almeno 5 giorni per produrli.
-4L’offerta è esclusa dalla procedura di aggiudicazione se i documenti richiesti non sono prodotti
-entro il termine impartito.
-5Le dichiarazioni svizzere sono valide unicamente se attestano l’avvenuto pagamento degli oneri
-sociali trimestrali:
-a) per i concorsi da inoltrare dal 1° gennaio al 31 marzo il pagamento dei contributi fino al 30
-settembre dell’anno precedente;
-b) per i concorsi da inoltrare dal 1° aprile al 30 giugno il pagamento dei contributi fino al 31
-dicembre dell’anno precedente;
-c) per i concorsi da inoltrare dal 1° luglio al 30 settembre il pagamento dei contributi fino al 31
-marzo;
-d) per i concorsi da inoltrare dal 1° ottobre al 31 dicembre il pagamento dei contributi fino al 30
-giugno.
-6La data di emissione delle dichiarazioni comprovanti l’avvenuto pagamento delle imposte
-cantonali e comunali, non deve essere antecedente a 3 mesi rispetto alla data di scadenza del
-concorso.
+3Le dichiarazioni devono comprovare l’adempimento dei requisiti al giorno del loro rilascio o al
+giorno determinante per l’emittente e non possono essere state rilasciate più di 12 mesi prima
+dell’inoltro dell’offerta o un periodo inferiore esatto dal committente nel bando o nella richiesta di
+offerta. Le dilazioni di pagamento degli oneri sociali e delle imposte non sono ammesse e
+comportano l’esclusione dell’offerta.
+4…
+5…
+6…
+6bis…
+7…
+8…
+9I concorrenti con domicilio o sede in uno Stato estero, devono produrre i documenti equivalenti.
 
-6bisPer commesse fino a fr. 5000.-- le dichiarazioni di cui ai capoversi precedenti sono sostituite da
 11
 
-un’autocertificazione dell’offerente.
-7Con l’inoltro dell’offerta il concorrente autorizza il committente a verificare presso gli enti preposti
-l’esattezza delle dichiarazioni effettuate dall’offerente in sede di autocertificazione, segnatamente
-12
-l’adempimento del pagamento dei diversi contributi sociali e delle imposte.
-8Le dilazioni di pagamento degli oneri sociali e delle imposte non sono ammesse e comportano
-l’esclusione dell’offerta.
-9I concorrenti con domicilio o sede in uno Stato estero, devono produrre i documenti equivalenti.
+10
+
+Art. modificato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 383.
+
+730.110
+Iscrizione agli albi, autocertificazione, liberatoria
+Art. 39a12 1Sono dispensati, anche parzialmente, dalla produzione della documentazione richiesta
+dall’art. 39 gli offerenti che attestano l’iscrizione in un Albo professionale cantonale che ponga
+delle esigenze equivalenti.
+2In sostituzione della produzione dei documenti richiesti dall’art. 39 è ammessa
+l’autocertificazione, quale documento di portata giuridica accresciuta ai sensi dell’art. 110 cpv. 4
+del Codice penale, se il valore della commessa è inferiore a fr. 10’000.-- o anche per valori
+superiori o inferiori se il committente, con approvazione preventiva dell’autorità di vigilanza
+delegata, lo richiede.
+3Mediante l’inoltro dell’offerta, l’offerente legittima il committente a consultare direttamente i dati
+che fossero già in suo possesso, in deroga ai vincoli del segreto d’ufficio o fiscale ai quali fossero
+sottoposti.
+4Il committente può comunque chiedere in ogni tempo, fissando un termine perentorio di
+esecuzione:
+a) l’autorizzazione a consultare tutti i dati già in suo possesso che fossero coperti da segreto,
+segnatamente fiscale;
+b) la produzione dei documenti esatti dall’art. 39 per completazione atti o verifica.
+L’omissione e/o il ritardo nell’esecuzione determinano la nullità dell’offerta e la segnalazione
+all’autorità di vigilanza delegata, senza necessità di comminatoria di tali conseguenze.
 Capitolo V
 Offerte
 Contenuto dell’offerta
@@ -686,9 +697,7 @@ contenute negli atti di gara.
 purché non costituiscano condizioni in deroga alle prescrizioni del capitolato d’appalto e del
 capitolato d’oneri.
 Sicurezza sul lavoro
-13
-1Per le commesse edili il progettista è tenuto a sviluppare un concetto di sicurezza per
-Art. 41
+Art. 4113 1Per le commesse edili il progettista è tenuto a sviluppare un concetto di sicurezza per
 lo svolgimento del cantiere che preveda le misure proprie pianificate nelle varie fasi di lavoro.
 2Le misure vanno riportate negli atti d’appalto sotto forma di posizioni di capitolato o indicazioni
 nelle prescrizioni affinché l’offerente possa avere un’idea il più possibile completa delle misure
@@ -707,6 +716,16 @@ entro il termine impartito.
 sicurezza e salute sul cantiere coordinato tra la direzione dei lavori e tutte le ditte incaricate
 dall’appalto. Quale strumento operativo può essere utilizzato il «Piano di sicurezza e salute sul
 cantiere» elaborato dalla SUVA o strumenti simili.
+
+Art. introdotto dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 383.
+Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354; precedente modifica: BU
+2012, 106.
+12
+13
+
+11
+
+730.110
 Motivi di esclusione
 1Sono escluse in particolare le offerte:
 Art. 42
@@ -717,23 +736,8 @@ d) mancanti di prezzi unitari o di prezzi a corpo;
 e) mancanti delle firme richieste;
 f) che contengono proposte di sconto non richieste dai documenti di gara;
 g) che nel capitolato presentano correzioni o raschiamenti a prezzi unitari o a corpo e non fanno
-14
-uso del foglio di correzione.
-
-11
-
-Cpv. introdotto dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 194.
-Cpv. modificato dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 437.
-13
-Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354; precedente modifica: BU
-2012, 106.
-14
-Lett. introdotta dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
-12
-
-2Errori aritmetici presenti nell’elenco
-
-prezzi non sono motivo di esclusione e devono essere
+uso del foglio di correzione.14
+2Errori aritmetici presenti nell’elenco prezzi non sono motivo di esclusione e devono essere
 rettificati dal committente previa comunicazione a tutti i concorrenti.
 Facoltà d'indagine
 1Il concorrente è tenuto a presentare in sede d’esame dell’offerta tutte le analisi
@@ -780,6 +784,14 @@ Fr. 500'000.- per l’impresario costruttore e le opere di pavimentazione;
 Fr. 100'000.- per gli impianti speciali;
 Fr. 50'000.- per le altre categorie artigianali.
 3Il presente articolo non si applica alle commesse di prestazioni di servizio.
+
+14
+
+12
+
+Lett. introdotta dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
+
+730.110
 Capitolo VI
 Appalto generale e appalto totale
 Principio
@@ -795,9 +807,7 @@ ricorrere all’appalto dell’intera opera ad un unico offerente che si rende r
 dell’appaltante per la sua prestazione e per quelle delle altre categorie artigianali.
 2Tutti gli aggiudicatari che concorrono all’esecuzione dell’opera devono individualmente soddisfare
 ai requisiti della legge.
-
 3Le prestazioni di servizio sono escluse per definizione dall’appalto generale.
-
 Garanzie
 1Per l’appalto generale alla firma del contratto il committente deve richiedere una
 Art. 51
@@ -843,11 +853,21 @@ Art. 55
 Il committente può indire una nuova procedura di aggiudicazione o rinunciare
 totalmente o parzialmente alla commessa, escluso ogni obbligo di risarcimento in particolare
 quando:
-a) nessuna delle offerte presentate soddisfa ai criteri e alle esigenze tecniche fissate nei
+
+13
+
+730.110
+a)
+b)
+c)
+d)
+
+nessuna delle offerte presentate soddisfa ai criteri e alle esigenze tecniche fissate nei
 documenti di gara;
-b) si può contare su offerte più convenienti a seguito del mutamento delle condizioni tecnichequadro o viene a mancare il principio della concorrenza;
-c) quando il progetto viene modificato in modo sostanziale;
-d) quando le offerte valide presentate superano manifestamente il limite dei crediti allocati.
+si può contare su offerte più convenienti a seguito del mutamento delle condizioni tecnichequadro o viene a mancare il principio della concorrenza;
+quando il progetto viene modificato in modo sostanziale;
+quando le offerte valide presentate superano manifestamente il limite dei crediti allocati.
+
 Notifica delle decisioni
 1Il committente rende note le sue decisioni e le rispettive motivazioni ai concorrenti.
 Art. 56
@@ -856,13 +876,8 @@ contenere le seguenti indicazioni:
 a) nome e indirizzo del o degli aggiudicatari o selezionati;
 b) tipo di procedura impiegata;
 c) oggetto e entità della commessa;
-
-d)
-e)
-
-motivi essenziali dell’esclusione dall’aggiudicazione;
-termini di ricorso e tribunale competente.
-
+d) motivi essenziali dell’esclusione dall’aggiudicazione;
+e) termini di ricorso e tribunale competente.
 Pubblicazione dell’aggiudicazione
 1Per gli appalti relativi al settore sottoposto ai trattati internazionali, il committente
 Art. 57
@@ -884,53 +899,58 @@ Art. 58
 documentazione di gara.
 2Per l’acquisto di prodotti alla borsa merci, il committente può rinunciare alla forma scritta.
 Pagamenti
-15
-1Il pagamento della mercede deve avvenire in valuta, e di regola in CHF (franchi
-Art. 59
+Art. 5915 1Il pagamento della mercede deve avvenire in valuta, e di regola in CHF (franchi
 svizzeri).
 2Il committente concorda con l’offerente un termine di pagamento, normalmente di 30 giorni, a
 contare dalla ricezione della fattura.
-Compiti del Dipartimento
-Art. 60
-Quando il sussidio ai sensi dell’art. 3 della Legge sui sussidi cantonali del 22 giugno
-1994 da parte di enti pubblici supera il 50% della spesa sussidiabile o 1’000’000.-- di franchi,
+Responsabilità di applicazione16
+Art. 6017 1Il committente ha la responsabilità di allestire il bando, verificare le offerte e di
+procedere all’aggiudicazione rispettando la legge, il concordato e il regolamento.
+2Il committente assoggettato per sussidio è inoltre tenuto ad ottenere in via preventiva dall’istanza
+esecutiva competente per il sussidio:
+a) l’autorizzazione per procedure ad invito o incarico diretto;
+b) l’approvazione delle decisioni di cui all’art. 37 della legge.
+3L’istanza esecutiva competente per il sussidio può imporre al committente la designazione di un
+consulente indipendente e dare istruzioni o formulare richieste a quest’ultimo.
+
+Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354.
+Nota marginale modificata dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 383.
+17 Art. modificato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 383.
+15
 16
-valgono le seguenti norme complementari:
-a) il capitolato d’appalto deve essere sottoposto per approvazione preventiva al Dipartimento
-competente;
-b) la procedura a invito e l’incarico diretto devono essere preventivamente autorizzati dal
-Dipartimento competente;
-c) le offerte sono aperte in seduta pubblica dall’organo esecutivo della stazione appaltante; il
-Dipartimento competente ha facoltà di delegare un suo rappresentante;
-d) il Dipartimento competente esamina le offerte dal profilo della validità e stabilisce l’elenco
-delle offerte entranti in linea di conto per l’aggiudicazione;
-e) l’aggiudicazione avviene ad opera dell’ente appaltante conformemente alle norme di legge;
-f) la delibera o la decisione di riapertura della gara devono essere sottoposte per la ratifica al
-Dipartimento competente;
-g) tosto l’aggiudicazione è ratificata, l’appaltante dà comunicazione scritta a tutti i concorrenti,
-nel modo indicato dall’art. 56 del presente Regolamento.
+
+14
+
+730.110
+Consulente indipendente
+Art. 60a18 1Il consulente indipendente verifica il rispetto della legge, del concordato, del
+regolamento e delle condizioni del bando da parte del committente ed attesta, tramite rapporti
+all’istanza esecutiva competente per il sussidio, l’esito di tali verifiche.
+2La designazione del consulente indipendente dev’essere approvata dall’istanza esecutiva
+competente per il sussidio, la quale può impartire istruzioni o formulare richieste.
+3Le spese del consulente indipendente sono a carico del committente e vengono riconosciute
+quale spesa computabile per il sussidio per la parte eccedente il valore soglia fissato dall’istanza
+esecutiva competente per il sussidio e approvata dal Consiglio di Stato.
 Capitolo IX
 Vigilanza
-Vigilanza
-Art. 61
-Il Consiglio di Stato esercita la funzione di autorità di vigilanza per il tramite dell’Ufficio
-lavori sussidiati e appalti del Dipartimento del territorio.
+Autorità di vigilanza delegata19
+Art. 6120 1Il Consiglio di Stato esercita la vigilanza tramite l’Ufficio lavori sussidiati e appalti del
+Dipartimento del territorio (ULSA).
+2Nell’ambito della sua attività, l’ULSA può chiedere rapporti e dare istruzioni ai committenti, alle
+istanze esecutive competenti per i sussidi ed ai consulenti indipendenti.
+3In casi particolari l’ULSA può ordinare ai committenti soggetti alla legge di designare un
+consulente indipendente.
+4Compatibilmente con i suoi compiti di vigilanza l’ULSA assicura anche la consulenza generale in
+materia.
+5I servizi cantonali e i consulenti indipendenti sono tenuti a segnalare all’ULSA, con rapporto, i
+casi di gravi violazioni delle leggi o del regolamento.
 Sanzioni
 1Le sanzioni previste dall’art. 45 della LCPubb sono pure applicabili per le commesse
 Art. 62
 sottoposte ai trattati internazionali.
-15
-16
-
-Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354.
-Frase modificata dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
-
-2Le
-
-decisioni di esclusione ai sensi dell’art. 45 LCPubb sono comunicate ai committenti
+2Le decisioni di esclusione ai sensi dell’art. 45 LCPubb sono comunicate ai committenti
 assoggettati alla LCPubb tramite pubblicazione sul Foglio ufficiale e/o sul sito internet dell’Ufficio
-17
-dei lavori sussidiati e degli appalti.
+dei lavori sussidiati e degli appalti.21
 Capitolo X
 Norme finali
 Statistica
@@ -955,13 +975,25 @@ f) l’offerta considerata.
 per ogni commessa aggiudicata mediante incarico diretto deve indicare:
 a) il nome del committente;
 b) il valore e il genere della commessa;
-c) il Paese d’origine della prestazione;
-d) la disposizione dell’art. 13 cpv. 1 in base alla quale la commessa è stata aggiudicata
+Art. introdotto dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 383.
+Nota marginale modificata dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 383.
+20 Art. modificato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 383.
+21 Cpv. introdotto dal R 8.2.2011; in vigore dall’11.2.2011 - BU 2011, 103.
 18
-mediante incarico diretto.
-Pubblicazione della lista delle commesse del Cantone
 19
-Art. 64a 1La lista delle commesse pubbliche a invito o incarico con importi superiori a fr. 5000.-ai sensi dell’art. 7 cpv. 3 LCPubb contiene i dati seguenti:
+
+15
+
+730.110
+c)
+d)
+
+il Paese d’origine della prestazione;
+la disposizione dell’art. 13 cpv. 1 in base alla quale la commessa è stata aggiudicata
+mediante incarico diretto.22
+
+Pubblicazione della lista delle commesse del Cantone
+Art. 64a23 1La lista delle commesse pubbliche a invito o incarico con importi superiori a fr. 5000.-ai sensi dell’art. 7 cpv. 3 LCPubb contiene i dati seguenti:
 a) committente;
 b) tipo di commessa;
 c) data dell’aggiudicazione;
@@ -983,23 +1015,12 @@ Norma abrogativa
 Art. 65
 È abrogato il Regolamento di applicazione della legge sulle commesse pubbliche del 1°
 ottobre 2001.
-17
-
-Cpv. introdotto dal R 8.2.2011; in vigore dall’11.2.2011 - BU 2011, 103.
-Lett. modificata dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 437.
-19
-Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 137; precedenti modifiche: BU
-2009, 157; BU 2013, 437.
-18
-
 Entrata in vigore
 Art. 66
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-20
-esecutivi ed entra immediatamente in vigore.
+esecutivi ed entra immediatamente in vigore.24
 
 Pubblicato nel BU 2006, 326.
-
 Avviso di concorso per commesse edili: procedura libera
 
 Allegato 1a
@@ -1009,19 +1030,37 @@ L’avviso di concorso deve contenere le seguenti informazioni:
 obbligatoriamente da elencare solo quando sono condizioni contrattuali).
 1.
 2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
 
 Nome, indirizzo, numeri di telefono e di fax del committente.
 Breve descrizione dell’oggetto del concorso (luogo d’esecuzione, caratteristiche, quantità
 principali).
-3. Il concorso è soggetto [alla LCPubb del 20 febbraio 2001]* [al CIAP del 15 marzo 2001]*
+Il concorso è soggetto [alla LCPubb del 20 febbraio 2001]* [al CIAP del 15 marzo 2001]*
 e successive norme integrative, e sarà aggiudicato nell’ambito di una procedura libera.
-4. Criteri e sotto criteri di aggiudicazione, con le rispettive ponderazioni.
-5. Termini di esecuzione dei lavori (inizio, termini intermedi, fine).
-6. Informazioni su varianti, offerte parziali e suddivisione dell’opera in lotti.
-7. Indicazioni concernenti i requisiti particolari dei concorrenti, o che limitano la partecipazione a
+Criteri e sotto criteri di aggiudicazione, con le rispettive ponderazioni.
+Termini di esecuzione dei lavori (inizio, termini intermedi, fine).
+Informazioni su varianti, offerte parziali e suddivisione dell’opera in lotti.
+Indicazioni concernenti i requisiti particolari dei concorrenti, o che limitano la partecipazione a
 certe categorie professionali, o che vietano la formazione di consorzi.
-8. Servizio presso il quale possono essere richieste informazioni supplementari.
-9. Termine e modalità d’iscrizione al concorso.
+Servizio presso il quale possono essere richieste informazioni supplementari.
+Termine e modalità d’iscrizione al concorso.
+
+Lett. modificata dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 437.
+Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 137; precedenti modifiche: BU
+2009, 157; BU 2013, 437.
+24 Entrata in vigore: 15 settembre 2006 - BU 2006, 326.
+22
+23
+
+16
+
+730.110
 10. Termine e modalità di consegna degli atti di appalto.
 11. Luogo, data e ora dell’eventuale sopralluogo.
 12. Termine e modalità d’inoltro delle offerte.
@@ -1059,10 +1098,6 @@ certe categorie professionali, o che vietano la formazione di consorzi.
 15. Luogo, data e ora dell’apertura delle offerte.
 16. Termini e modalità di ricorso.
 [..]* Indicare la legge (LCPubb o CIAP) alla quale il concorso è assoggettato
-20
-
-Entrata in vigore: 15 settembre 2006 - BU 2006, 326.
-
 Avviso di concorso per forniture: procedura libera
 
 Allegato 2
@@ -1096,6 +1131,9 @@ procedura libera
 
 Allegato 3
 
+17
+
+730.110
 L’avviso di concorso deve contenere le seguenti informazioni:
 (i testi in grassetto sono da riprendere senza modifiche, le indicazioni in corsivo sono
 obbligatoriamente da elencare solo quando sono condizioni contrattuali).
@@ -1130,6 +1168,7 @@ Lavori edilizi e genio civile (prestazioni edili)
 5.
 6.
 7.
+8.
 
 Allegato 4
 Classificazione
@@ -1137,23 +1176,19 @@ centrale dei prodotti (CPC)
 N. di riferimento
 
 Preparazione dei luoghi e dei cantieri di costruzione
-Lavori edilizi
-Lavori di genio civile
-Montaggio e costruzione di opere prefabbricate
-Lavori di aziende di costruzione specializzate
-Lavori d’installazione
-Lavori di ristrutturazione e finitura
-
 511
+Lavori edilizi
 512
+Lavori di genio civile
 513
+Montaggio e costruzione di opere prefabbricate
 514
+Lavori di aziende di costruzione specializzate
 515
+Lavori d’installazione
 516
+Lavori di ristrutturazione e finitura
 517
-
-8.
-
 Locazione o leasing di attrezzature di costruzione
 518
 o demolizione, comprese le prestazioni per il personale
@@ -1182,21 +1217,9 @@ servizi delle banche centrali
 10. Consulenza aziendale e relative attività
 11. Architettura, pianificazione urbana e paesaggistica
 12. Consulenza tecnica e pianificazione, prestazioni tecniche
-integrate, relativa consulenza scientifica e tecnica, esperimenti
-tecnici e analisi di progetti edili
-13. Mandato di studio (aggiudicazione di commesse identiche
-a più offerenti allo scopo di elaborare proposte di soluzione)
-14. Consulenza tecnica e pianificazione, prestazioni tecniche
-integrate, relativa consulenza scientifica e tecnica,
-esperimenti tecnici e analisi, sempre che non riguardino
-progetti edili
-15. Pubblicità, informazione e relazioni pubbliche
-16. Pulizia di edifici e gestione d’immobili
-17. Edizione e stampa
-18. Smaltimento dei rifiuti e eliminazione delle acque luride;
-servizi sanitari e simili
+25
 
-21
+18
 
 Ad eccezione dei servizi d’arbitrato e di conciliazione.
 
@@ -1213,10 +1236,24 @@ Ad eccezione dei servizi d’arbitrato e di conciliazione.
 84
 862
 864
-21
-865, 866
+865, 86625
 867
 867
+
+730.110
+integrate, relativa consulenza scientifica e tecnica, esperimenti
+tecnici e analisi di progetti edili
+13. Mandato di studio (aggiudicazione di commesse identiche
+a più offerenti allo scopo di elaborare proposte di soluzione)
+14. Consulenza tecnica e pianificazione, prestazioni tecniche
+integrate, relativa consulenza scientifica e tecnica,
+esperimenti tecnici e analisi, sempre che non riguardino
+progetti edili
+15. Pubblicità, informazione e relazioni pubbliche
+16. Pulizia di edifici e gestione d’immobili
+17. Edizione e stampa
+18. Smaltimento dei rifiuti e eliminazione delle acque luride;
+servizi sanitari e simili
 
 867
 867
@@ -1225,3 +1262,5 @@ Ad eccezione dei servizi d’arbitrato e di conciliazione.
 874-82201-82206
 88442
 94
+
+19
