@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/847"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE-DFI)"
 short: "OITE-UE-DFI"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20160101-it-pdf-a.pdf"
+version: "2016-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20160827/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20160827-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Stati membri
 dell’UE, Islanda e Norvegia
 (OITE-UE-DFI)
-del 18 novembre 2015 (Stato 1° gennaio 2016)
+del 18 novembre 2015 (Stato 27 agosto 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoverso 2, 6 capoverso 2, 10 capoverso 4, 24 capoverso 3 e
@@ -42,13 +42,11 @@ mentari:
 a.
 
 per gli animali della specie bovina, una garanzia attestante che gli animali
-sono indenni da rinotracheite bovina infettiva e vulvovaginite pustolosa
-infettiva (IBR/IPV);
+sono indenni da rinotracheite bovina infettiva e vulvovaginite pustolosa infettiva (IBR/IPV);
 
 b.
 
-per gli animali della specie suina, una garanzia attestante che gli animali
-sono indenni dalla malattia di Aujeszky;
+per gli animali della specie suina, una garanzia attestante che gli animali sono indenni dalla malattia di Aujeszky;
 
 c.
 
@@ -74,8 +72,7 @@ RS 916.443.11
 Produzione agricola
 
 sono stati vaccinati almeno 30 giorni prima della produzione delle uova
-da cova, qualora la vaccinazione sia stata effettuata con un vaccino
-vivo.
+da cova, qualora la vaccinazione sia stata effettuata con un vaccino vivo.
 
 2 Le garanzie sanitarie di cui al capoverso 1 lettere a e b vengono riconosciute uni-
 
@@ -107,7 +104,7 @@ nel traffico con Stati membri dell’UE, Islanda e Norvegia. O del DFI
 
 916.443.111
 
-Allegato 1
+Allegato 12
 (art. 1)
 
 Atti normativi determinanti dell’UE sulle condizioni armonizzate
@@ -176,17 +173,10 @@ condizioni di polizia sanitaria da applicare negli scambi intracomunitari di ovi
 ultimo dalla decisione di esecuzione 2013/784/UE, GU L 346 del
 20.12.2013, pag. 75.
 
-7.
+2
 
-Direttiva
-92/65/CEE
-
-Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che stabilisce
-norme sanitarie per gli scambi e le importazioni nella Comunità di
-animali, sperma, ovuli ed embrioni non soggetti, per quanto riguarda
-le condizioni di polizia sanitaria, alle normative comunitarie specifiche di cui all’allegato A, sezione I, della direttiva 90/425/CEE,
-GU L 268 del 14.9.1992, pag. 54; modificata da ultimo dal regolamento di esecuzione (UE) n. 846/2014, GU L 232 del 5.8.2014,
-pag. 5.
+Aggiornato dal n. I dell’O dell’USAV del 25 ago. 2016, in vigore dal 27 ago. 2016
+(RU 2016 2987).
 
 3
 
@@ -198,6 +188,18 @@ Atto legislativo di base UE
 
 Titolo e data di pubblicazione dell’atto legislativo di base nonché atti modificatori con
 date di pubblicazione
+
+7.
+
+Direttiva
+92/65/CEE
+
+Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che stabilisce
+norme sanitarie per gli scambi e le importazioni nella Comunità di
+animali, sperma, ovuli ed embrioni non soggetti, per quanto riguarda
+le condizioni di polizia sanitaria, alle normative comunitarie specifiche di cui all’allegato A, sezione I, della direttiva 90/425/CEE,
+GU L 268 del 14.9.1992, pag. 54; modificata da ultimo dal regolamento di esecuzione (UE) n. 846/2014, GU L 232 del 5.8.2014,
+pag. 5.
 
 8.
 
@@ -213,12 +215,12 @@ riguarda i patogeni, alla direttiva 90/425/CEE, GU L 62 del 15.3.1993,
 pag. 49; modificata da ultimo dalla direttiva 2001/41, GU L 157 del
 30.4.2004, pag. 33.
 
-9.
+9. Regolamento (CE)
+n. 999/2001
 
-Regolamento (CE) Regolamento (UE) n. 999/2001 del Parlamento europeo e del Consin. 999/2001
-glio, del 22 maggio 2001, recante disposizioni per la prevenzione, il
+Regolamento (UE) n. 999/2001 del Parlamento europeo e del Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il
 controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal
-regolamento (UE) n. 2015/1162, GU L 188 del 16.7.2015, pag. 3.
+regolamento (UE) n. 2016/1396, GU L 225 del 19.8.2016, pag. 76.
 
 10. Direttiva
 2002/99/CE
@@ -249,24 +251,24 @@ sulla protezione degli animali durante il trasporto e le operazioni
 correlate che modifica le direttive 64/432/CEE e 93/119/CE e il
 regolamento (CE) n. 1255/97, versione della GU L 3 del 5.1.2005,
 pag. 1.
-15. Regolamento (CE) Regolamento (CE) n. 1739/2005 della Commissione, del 21 ottobre
-n. 1739/2005
-2005, che stabilisce norme sanitarie per la circolazione degli animali
-da circo tra gli Stati membri, versione della GU L 279 del 22.10.2005,
-pag. 47.
 
 4
 
 Importazione, transito edesportazione di animali e prodotti animali
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O del DFI
 
-916.443.111
-
 Atto legislativo di base UE
+
+916.443.111
 
 Titolo e data di pubblicazione dell’atto legislativo di base nonché atti modificatori con
 date di pubblicazione
 
+15. Regolamento (CE) Regolamento (CE) n. 1739/2005 della Commissione, del 21 ottobre
+n. 1739/2005
+2005, che stabilisce norme sanitarie per la circolazione degli animali
+da circo tra gli Stati membri, versione della GU L 279 del 22.10.2005,
+pag. 47.
 16. Direttiva
 2006/88/CE
 
@@ -327,6 +329,17 @@ Decisione 2010/346/UE della Commissione, del 18 giugno 2010,
 recante misure di protezione nei confronti dell’anemia infettiva equina
 in Romania, nella versione della GU L 155 del 22.6.2010, pag. 48.
 
+5
+
+916.443.111
+
+Produzione agricola
+
+Atto legislativo di base UE
+
+Titolo e data di pubblicazione dell’atto legislativo di base nonché atti modificatori con
+date di pubblicazione
+
 23. Decisione
 2010/470/UE
 
@@ -335,17 +348,6 @@ stabilisce modelli di certificati sanitari per gli scambi allʼinterno
 dellʼUnione di sperma, ovuli ed embrioni di animali delle specie
 equina, ovina e caprina nonché di ovuli ed embrioni di animali della
 specie suina, GU L 228 del 31.8.2010, pag. 15;
-
-5
-
-916.443.111
-
-Atto legislativo di base UE
-
-Produzione agricola
-
-Titolo e data di pubblicazione dell’atto legislativo di base nonché atti modificatori con
-date di pubblicazione
 
 24. Regolamento (CE) Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio
 n. 142/2011
@@ -382,7 +384,7 @@ nel traffico con Stati membri dell’UE, Islanda e Norvegia. O del DFI
 
 916.443.111
 
-Allegato 2
+Allegato 23
 (art. 2 cpv. 2)
 
 Condizioni per il riconoscimento delle garanzie sanitarie
@@ -392,7 +394,7 @@ Garanzie sanitarie per gli animali della specie bovina
 
 Le garanzie sanitarie di cui all’articolo 2 capoverso 1 lettera a sono riconosciute
 unicamente se sono soddisfatti i requisiti di cui agli articoli 2 e 3 della decisione
-2004/558/CE2.
+2004/558/CE4.
 
 2
 
@@ -400,17 +402,20 @@ Garanzie sanitarie per gli animali della specie suina
 
 Le garanzie sanitarie di cui all’articolo 2 capoverso 1 lettera b sono riconosciute
 unicamente se sono soddisfatti i requisiti di cui all’articolo 1 della decisione
-2008/185/CE3.
-
-2
+2008/185/CE5.
 
 3
+4
 
+5
+
+Aggiornato dal n. I dell’O dell’USAV del 25 ago. 2016, in vigore dal 27 ago. 2016
+(RU 2016 2987).
 Decisione 2004/558/CE della Commissione, del 15 luglio 2004, che stabilisce le modalità
 d’applicazione della direttiva 64/432/CEE del Consiglio per quanto riguarda le garanzie
 complementari per gli scambi intracomunitari di animali della specie bovina in relazione
 alla rinotracheite bovina infettiva e l’approvazione dei programmi di eradicazione presentati da alcuni Stati membri, GU L 249 del 23.7.2004, pag. 20; modificata da ultimo dalla
-decisione di esecuzione (UE) 2015/1765, GU L 257 del 2.10.2015, pag. 44.
+decisione di esecuzione (UE) 2016/1101, GU L 182 del 7.7.2016, pag. 51.
 Decisione 2008/185/CE della Commissione, del 21 febbraio 2008, che stabilisce garanzie
 supplementari per la malattia di Aujeszky negli scambi intracomunitari di suini, e fissa i
 criteri relativi alle informazioni da fornire su tale malattia, GU L 59 del 4.3.2008, pag. 19;
@@ -451,14 +456,12 @@ oppure
 
 c.
 
-una serie di pagine numerate in modo da indicarne la posizione nella
-sequenza (ad esempio «pagina 2 di 4»).
+una serie di pagine numerate in modo da indicarne la posizione nella sequenza (ad esempio «pagina 2 di 4»).
 
 5. I certificati sanitari devono recare un numero di identificazione unico. In un
 certificato sanitario composto di una serie di pagine, ciascuna pagina deve recare
 detto numero.
 6. Eventuali modifiche si effettuano depennando le indicazioni erronee e aggiungendo la firma e il timbro della persona che rilascia il certificato.
 7. I certificati sanitari devono essere rilasciati prima che la partita cui si riferisce
-esca dal controllo dell’autorità competente del Paese di spedizione.
 
 8
