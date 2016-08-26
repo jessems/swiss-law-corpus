@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/171596/fr"
+version: "2016-08-27"
+source: "https://www.lexfind.ch/tolv/171597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -1121,6 +1121,10 @@ c) les membres de la commission de préavis de la médiation.
 4 En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas 16 à 18, de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont
 maintenus de plein droit en tant que premiers procureurs.(2)
 5 L’article 17, alinéa 1, dans sa teneur du 27 mai 2011 s’applique lors du premier renouvellement du conseil supérieur de la magistrature postérieur à son adoption. (11)
+Modification du 2 juin 2016
+
+6 Le mandat des membres du conseil supérieur de la magistrature visés à l’article 17, alinéa 1, lettres c à e, est prolongé jusqu’à l’entrée en fonction du conseil supérieur de la
+magistrature désigné conformément à l’article 126 de la constitution de la République et canton de Genève, du 14 octobre 2012.(25)
 
 RSG
 
@@ -1205,3 +1209,5 @@ n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2
 13.11.2014 13.11.2014
 24. n.t. : 91/3
 12.03.2015 09.05.2015
+25. n. : 145/6
+02.06.2016 27.08.2016
