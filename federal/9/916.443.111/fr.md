@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/847"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les États membres de l'UE, l'Islande, la Norvège et l’Irlande du Nord (OITE-UE-DFI)"
 short: "OITE-UE-DFI"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20160101-fr-pdf-a.pdf"
+version: "2016-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20160827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20160827-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux avec
 les Etats membres de l’UE, l’Islande et la Norvège
 (OITE-UE-DFI)
-du 18 novembre 2015 (Etat le 1er janvier 2016)
+du 18 novembre 2015 (Etat le 27 août 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2, 6, al. 2, 10, al. 4, 24, al. 3, et 25, al. 1, de l’ordonnance du
@@ -110,7 +110,7 @@ animaux avec les Etats membres de l’UE, l’Islande et la Norvège. O du DFI
 
 916.443.111
 
-Annexe 1
+Annexe 12
 (art. 1)
 
 Actes législatifs de l’UE fixant les conditions harmonisées sur les
@@ -125,10 +125,9 @@ Directive
 64/432/CEE
 
 Directive 64/432/CEE du Conseil du 26 juin 1964 relative à des
-problèmes de police sanitaire en matière d’échanges
-intracommunautaires d’animaux des espèces bovine et porcine,
-JO L 121 du 29.7.1964, p. 1977; modifiée en dernier lieu par la
-décision d’exécution (UE) 2015/819; JO L 129 du 27.5.2015, p. 28
+problèmes de police sanitaire en matière d’échanges intracommunautaires d’animaux des espèces bovine et porcine, JO L 121 du
+29.7.1964, p. 1977; modifiée en dernier lieu par la décision
+d’exécution (UE) 2015/819; JO L 129 du 27.5.2015, p. 28
 
 2.
 
@@ -157,8 +156,7 @@ du 14.8.2008, p. 40
 Directive
 90/425/CEE
 
-Directive 90/425/CEE du Conseil du 26 juin 1990 relative aux
-contrôles vétérinaires et zootechniques applicables dans les échanges
+Directive 90/425/CEE du Conseil du 26 juin 1990 relative aux contrôles vétérinaires et zootechniques applicables dans les échanges
 intracommunautaires de certains animaux vivants et produits dans la
 perspective de la réalisation du marché intérieur, JO L 224 du
 18.8.1990, p. 29; modifiée en dernier lieu par la directive
@@ -181,24 +179,14 @@ Directive
 91/68/CEE
 
 Directive 91/68/CEE du Conseil du 28 janvier 1991 relative à des
-problèmes de police sanitaire en matière d’échanges
-intracommunautaires d’animaux des espèces ovine et caprine, JO L 46
-du 19.2.1991, p. 19; modifiée en dernier lieu par la décision
-d’exécution 2013/784/UE, JO L 346 du 20.12.2013, p. 75
+problèmes de police sanitaire en matière d’échanges intracommunautaires d’animaux des espèces ovine et caprine, JO L 46 du 19.2.1991,
+p. 19; modifiée en dernier lieu par la décision d’exécution
+2013/784/UE, JO L 346 du 20.12.2013, p. 75
 
-7.
+2
 
-Directive
-92/65/CEE
-
-Directive 92/65/CEE du Conseil du 13 juillet 1992 définissant les
-conditions de police sanitaire régissant les échanges et les
-importations dans la Communauté d’animaux, de spermes, d’ovules et
-d’embryons non soumis, en ce qui concerne les conditions de police
-sanitaire, aux réglementations communautaires spécifiques visées à
-l’annexe A section I de la directive 90/425/CEE, JO L 268 du
-14.9.1992, p. 54; modifiée en dernier lieu par le règlement d’exécution
-(UE) 846/2014, JO L 232 du 5.8.2014, p. 5
+Mise à jour selon le ch. I de l’O de l’OSAV du 25 août 2016, en vigueur depuis le
+27 août 2016 (RO 2016 2987).
 
 3
 
@@ -209,6 +197,19 @@ Production agricole
 Acte législatif de l’UE
 
 Titre et date de publication de l’acte législatif et de l’acte modificateur
+
+7.
+
+Directive
+92/65/CEE
+
+Directive 92/65/CEE du Conseil du 13 juillet 1992 définissant les
+conditions de police sanitaire régissant les échanges et les importations dans la Communauté d’animaux, de spermes, d’ovules et
+d’embryons non soumis, en ce qui concerne les conditions de police
+sanitaire, aux réglementations communautaires spécifiques visées à
+l’annexe A section I de la directive 90/425/CEE, JO L 268 du
+14.9.1992, p. 54; modifiée en dernier lieu par le règlement d’exécution
+(UE) 846/2014, JO L 232 du 5.8.2014, p. 5
 
 8.
 
@@ -225,16 +226,13 @@ pathogènes, de la directive 90/425/CEE, JO L 62 du 15.3.1993, p. 49;
 modifiée en dernier lieu par la directive 2001/41, JO L 157 du
 30.4.2004, p. 33
 
-9.
-
-Règlement (CE)
+9. Règlement (CE)
 no 999/2001
 
 Règlement (CE) no 999/2001 du Parlement européen et du Conseil du
 mardi 22 mai 2001 fixant des règles pour la prévention, le contrôle et
-l’éradication de certaines encéphalopathies spongiformes
-transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu
-par le règlement (UE) 2015/1162, JO L 188 du 16.7.2015, p. 3
+l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le
+règlement (UE) 2016/1396, JO L 225 du 19.8.2016, p. 76
 
 10. Directive
 2002/99/CE
@@ -278,9 +276,19 @@ p. 6
 no 1/2005
 
 Règlement (CE) no 1/2005 du Conseil du 22 décembre 2004 relatif à
-la protection des animaux pendant le transport et les opérations
-annexes et modifiant les directives 64/432/CEE et 93/119/CE et le
+la protection des animaux pendant le transport et les opérations annexes et modifiant les directives 64/432/CEE et 93/119/CE et le
 règlement (CE) no 1255/97, JO L 3 du 5.1.2005, p. 1
+
+4
+
+Echanges d’importation, de transit et d’exportation d’animaux et de produits
+animaux avec les Etats membres de l’UE, l’Islande et la Norvège. O du DFI
+
+916.443.111
+
+Acte législatif de l’UE
+
+Titre et date de publication de l’acte législatif et de l’acte modificateur
 
 15. Règlement (CE)
 no 1739/2005
@@ -297,52 +305,36 @@ Directive 2006/88/CE du Conseil du 24 octobre 2006 relative aux
 conditions de police sanitaire applicables aux animaux et aux produits
 d’aquaculture, et relative à la prévention de certaines maladies chez
 les animaux aquatiques et aux mesures de lutte contre ces maladies
-JO L 328 du 24.11.2006, p. 14; modifiée en dernier lieu par la
-directive d’exécution 2014/22/UE, JO L 44 du 14.2.2014, p. 45
-
-4
-
-Echanges d’importation, de transit et d’exportation d’animaux et de produits
-animaux avec les Etats membres de l’UE, l’Islande et la Norvège. O du DFI
-
-916.443.111
-
-Acte législatif de l’UE
-
-Titre et date de publication de l’acte législatif et de l’acte modificateur
+JO L 328 du 24.11.2006, p. 14; modifiée en dernier lieu par la directive d’exécution 2014/22/UE, JO L 44 du 14.2.2014, p. 45
 
 17. Décision
 2008/185/CE
 
-Décision 2008/185/CE de la Commission du 21 février 2008
-établissant des garanties supplémentaires concernant la maladie
-d’Aujeszky pour les porcs destinés aux échanges intracommunautaires
-et fixant les critères relatifs aux renseignements à fournir sur cette
-maladie, JO L 59 du 4.3.2008, p. 19; modifiée en dernier lieu par la
-décision d’exécution (UE) no 2015/398, JO L 66 du 11.3.2015, p. 16
+Décision 2008/185/CE de la Commission du 21 février 2008 établissant des garanties supplémentaires concernant la maladie d’Aujeszky
+pour les porcs destinés aux échanges intracommunautaires et fixant les
+critères relatifs aux renseignements à fournir sur cette maladie,
+JO L 59 du 4.3.2008, p. 19; modifiée en dernier lieu par la décision
+d’exécution (UE) no 2015/398, JO L 66 du 11.3.2015, p. 16
 
 18. Règlement (CE)
 no 1251/2008
 
 Règlement (CE) no 1251/2008 de la Commission du 12 décembre
 2008 portant application de la directive 2006/88/CE du Conseil en ce
-qui concerne les conditions et les exigences de certification
-applicables à la mise sur le marché et à l’importation dans la
-Communauté d’animaux d’aquaculture et de produits issus de ces
-animaux et établissant une liste des espèces vectrices, JO L 337 du
-16.12.2008, p. 41 ; modifié en dernier lieu par le règlement
-d’exécution (UE) no 25/2014, JO L 9 du 14.01.2014, p. 5
+qui concerne les conditions et les exigences de certification applicables à la mise sur le marché et à l’importation dans la Communauté
+d’animaux d’aquaculture et de produits issus de ces animaux et
+établissant une liste des espèces vectrices, JO L 337 du 16.12.2008,
+p. 41 ; modifié en dernier lieu par le règlement d’exécution (UE)
+no 25/2014, JO L 9 du 14.01.2014, p. 5
 
 19. Règlement (CE)
 no 1069/2009
 
 Règlement (CE) no 1069/2009 du Parlement européen et du Conseil
 du 21 octobre 2009 établissant des règles sanitaires applicables aux
-sous-produits animaux et produits dérivés non destinés à la
-consommation humaine et abrogeant le règlement (CE) no 1774/2002
-(règlement relatif aux sous-produits animaux) JO L 300 du
-14.11.2009, p. 1 ; modifié en dernier lieu par le règlement (UE)
-no 1385/2013, JO L 354 du 28.12.2013, p. 86
+sous-produits animaux et produits dérivés non destinés à la consommation humaine et abrogeant le règlement (CE) no 1774/2002 (règlement relatif aux sous-produits animaux) JO L 300 du 14.11.2009,
+p. 1 ; modifié en dernier lieu par le règlement (UE) no 1385/2013,
+JO L 354 du 28.12.2013, p. 86
 
 20. Directive
 2009/156/CEE
@@ -357,11 +349,10 @@ du 23.7.2010, p. 1; modifiée en dernier lieu par la directive
 2009/158/CE
 
 Directive 2009/158/CE du Conseil du 30 novembre 2009 relative aux
-conditions de police sanitaire régissant les échanges
-intracommunautaires et les importations en provenance des pays tiers
-de volailles et d’œufs à couver, JO L 343 du 22.12.2009, p. 74;
-modifiée en dernier lieu par la décision d’exécution 2011/879/UE,
-JO L 343 du 23.12.2011, p. 105
+conditions de police sanitaire régissant les échanges intracommunautaires et les importations en provenance des pays tiers de volailles et
+d’œufs à couver, JO L 343 du 22.12.2009, p. 74; modifiée en dernier
+lieu par la décision d’exécution 2011/879/UE, JO L 343 du
+23.12.2011, p. 105
 
 22. Décision
 2010/346/UE
@@ -369,6 +360,16 @@ JO L 343 du 23.12.2011, p. 105
 Décision 2010/346/UE de la Commission du 18 juin 2010 relative à
 des mesures de protection concernant l’anémie infectieuse des équidés
 en Roumanie, version du JO L 155 du 22.6.2010, p. 48
+
+5
+
+916.443.111
+
+Production agricole
+
+Acte législatif de l’UE
+
+Titre et date de publication de l’acte législatif et de l’acte modificateur
 
 23. Décision
 2010/470/UE
@@ -385,23 +386,12 @@ no 142/2011
 
 Règlement (UE) no 142/2011 de la Commission du 25 février 2011
 portant application du règlement (CE) n 1069/2009 du Parlement
-européen et du Conseil établissant des règles sanitaires applicables
-aux sous-produits animaux et produits dérivés non destinés à la
-consommation humaine et portant application de la directive 97/78/CE
-du Conseil en ce qui concerne certains échantillons et articles
-exemptés des contrôles vétérinaires effectués aux frontières en vertu
-de cette directive, JO L 54 du 26.2.2011, p. 1 ; modifié en dernier lieu
-par le règlement (UE) no 2015/9, JO L 3 du 7.1.2015, p. 10
-
-5
-
-916.443.111
-
-Production agricole
-
-Acte législatif de l’UE
-
-Titre et date de publication de l’acte législatif et de l’acte modificateur
+européen et du Conseil établissant des règles sanitaires applicables aux
+sous-produits animaux et produits dérivés non destinés à la consommation humaine et portant application de la directive 97/78/CE du
+Conseil en ce qui concerne certains échantillons et articles exemptés
+des contrôles vétérinaires effectués aux frontières en vertu de cette
+directive, JO L 54 du 26.2.2011, p. 1 ; modifié en dernier lieu par le
+règlement (UE) no 2015/9, JO L 3 du 7.1.2015, p. 10
 
 25. Règlement (UE)
 no 576/2013
@@ -420,9 +410,7 @@ Règlement d’exécution (UE) no 577/2013 de la Commission du
 relatifs aux mouvements non commerciaux de chiens, de chats et de
 furets, l’établissement de listes de territoires et de pays tiers ainsi que
 les exigences en matière de format, de présentation et de langues
-applicables aux déclarations attestant la conformité à certaines
-conditions prévues par le règlement (UE) no 576/2013 du Parlement
-européen et du Conseil ; modifiée par le règlement d’exécution (UE)
+applicables aux déclarations attestant la conformité à certaines conditions prévues par le règlement (UE) no 576/2013 du Parlement européen et du Conseil ; modifiée par le règlement d’exécution (UE)
 no 1219/2014, JO L du 14.11.2014, p. 23.
 
 6
@@ -432,7 +420,7 @@ animaux avec les Etats membres de l’UE, l’Islande et la Norvège. O du DFI
 
 916.443.111
 
-Annexe 2
+Annexe 23
 (art. 2, al. 2)
 
 Conditions d’acceptation des garanties sanitaires additionnelles
@@ -442,7 +430,7 @@ Garanties sanitaires additionnelles pour les animaux de l’espèce
 bovine
 
 Les garanties sanitaires additionnelles visées à l’art. 2, al. 1, let. a, ne sont acceptées
-que si les conditions fixées aux art. 2 et 3 de la décision 2004/558/CE2 sont remplies.
+que si les conditions fixées aux art. 2 et 3 de la décision 2004/558/CE4 sont remplies.
 
 2
 
@@ -450,18 +438,21 @@ Garanties sanitaires additionnelles pour les animaux de l’espèce
 porcine
 
 Les garanties sanitaires additionnelles visées à l’art. 2, al. 1, let. b, ne sont acceptées
-que si les conditions fixées à l’art. 1 de la décision 2008/185/CE3 sont remplies.
-
-2
+que si les conditions fixées à l’art. 1 de la décision 2008/185/CE5 sont remplies.
 
 3
+4
 
+5
+
+Mise à jour selon le ch. I de l’O de l’OSAV du 25 août 2016, en vigueur depuis le
+27 août 2016 (RO 2016 2987).
 Décision 2004/558/CE de la Commission du 15 juillet 2004 mettant en œuvre la directive
 64/432/CEE du Conseil en ce qui concerne des garanties additionnelles pour les échanges
 intracommunautaires de bovins en rapport avec la rhinotrachéite infectieuse bovine et
 l’approbation des programmes d’éradication présentés par certains Etats membres,
 JO L 249 du 23.7.2004, p. 20 ; modifiée en dernier lieu par la décision d’exécution (UE)
-no 2015/1765, JO L 257 du 2.10.2015, p. 44.
+no 2016/1101, JO L 182 du 7.7.2016, p. 51.
 Décision 2008/185/CE de la Commission du 21 février 2008 établissant des garanties
 supplémentaires concernant la maladie d’Aujeszky pour les porcs destinés aux échanges
 intracommunautaires et fixant les critères relatifs aux renseignements à fournir sur cette
@@ -507,10 +498,8 @@ d’une séquence de pages numérotées de manière à indiquer qu’il s’agit
 page spécifique d’une séquence finie (par exemple: «page 2 sur 4»).
 
 5. Les certificats doivent porter un numéro d’identification unique. Lorsque le
-certificat se compose d’une séquence de pages, chaque page doit indiquer ce
-numéro.
-6. Les éventuelles modifications doivent être effectuées au moyen de ratures
-dûment signées et cachetées par la personne chargée de la certification.
+certificat se compose d’une séquence de pages, chaque page doit indiquer ce numéro.
+6. Les éventuelles modifications doivent être effectuées au moyen de ratures dûment signées et cachetées par la personne chargée de la certification.
 7. Le certificat doit être délivré avant que le lot auquel il se réfère ne quitte le service de contrôle de l’autorité compétente du pays expéditeur.
 
 8

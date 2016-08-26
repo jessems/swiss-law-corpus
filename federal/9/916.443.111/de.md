@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/847"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU-EDI)"
 short: "EDAV-EU-EDI"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20160101-de-pdf-a.pdf"
+version: "2016-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20160827/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20160827-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 Tierprodukten im Verkehr mit den EU-Mitgliedstaaten,
 Island und Norwegen
 (EDAV-EU-EDI)
-vom 18. November 2015 (Stand am 1. Januar 2016)
+vom 18. November 2015 (Stand am 27. August 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absatz 2, 6 Absatz 2, 10 Absatz 4, 24 Absatz 3 und
@@ -108,7 +108,7 @@ den EU-Mitgliedstaaten, Island und Norwegen. V des EDI
 
 916.443.111
 
-Anhang 1
+Anhang 12
 (Art. 1 )
 
 Massgebende Erlasse der EU über die harmonisierten
@@ -181,6 +181,21 @@ tierseuchenrechtlicher Fragen beim innergemeinschaftlichen Handelsverkehr mit Sc
 zuletzt geändert durch Durchführungsbeschluss 2013/784/EU,
 ABl. L 346 vom 20.12.2013, S. 75.
 
+2
+
+Bereinigt gemäss Ziff. I der V des BLV vom 25. Aug. 2016, in Kraft seit 27. Aug. 2016
+(AS 2016 2987).
+
+3
+
+916.443.111
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
+
 7.
 
 Richtlinie
@@ -193,16 +208,6 @@ Gemeinschaftsregelungen nach Anhang A Abschnitt I der Richtlinie
 90/425/EWG unterliegen, ABl. L 268 vom 14.9.1992, S. 54; zuletzt
 geändert durch Durchführungsverordnung (EU) Nr. 846/2014,
 ABl. L 232 vom 5.8.2014, S. 5.
-
-3
-
-916.443.111
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
 
 8.
 
@@ -218,14 +223,12 @@ Kapitel I der Richtlinie 89/662/EWG und – in Bezug auf Krankheitserreger – d
 15.3.1993, S. 49; zuletzt geändert durch Richtlinie 2001/41,
 ABl. L 157 vom 30.4.2004, S. 33.
 
-9.
-
-Verordnung (EG)
+9. Verordnung (EG)
 Nr. 999/2001
 
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des
 Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle
-und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2015/1162, ABl. L 188 vom 16.7.2015, S. 3.
+und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2016/1396, ABl. L 225 vom 19.8.2016, S. 76.
 
 10. Richtlinie
 2002/99/EG
@@ -269,14 +272,6 @@ den Schutz von Tieren beim Transport und damit zusammenhängenden Vorgängen sow
 93/119/EG und der Verordnung (EG) Nr. 1255/97, Fassung gemäss
 ABl. L 3 vom 5.1.2005, S. 1.
 
-15. Verordnung (EG)
-Nr. 1739/2005
-
-Verordnung (EG) Nr. 1739/2005 der Kommission vom 21. Oktober
-2005 zur Festlegung der Veterinärbedingungen für die Verbringung
-von Zirkustieren zwischen Mitgliedstaaten, Fassung gemäss
-ABl. L 279 vom 22.10.2005, S. 47.
-
 4
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit
@@ -287,6 +282,14 @@ den EU-Mitgliedstaaten, Island und Norwegen. V des EDI
 EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
+
+15. Verordnung (EG)
+Nr. 1739/2005
+
+Verordnung (EG) Nr. 1739/2005 der Kommission vom 21. Oktober
+2005 zur Festlegung der Veterinärbedingungen für die Verbringung
+von Zirkustieren zwischen Mitgliedstaaten, Fassung gemäss
+ABl. L 279 vom 22.10.2005, S. 47.
 
 16. Richtlinie
 2006/88/EG
@@ -352,15 +355,6 @@ Beschluss 2010/346/EU der Kommission vom 18. Juni 2010 über
 Massnahmen zum Schutz vor der infektiösen Anämie der Einhufer in
 Rumänien, Fassung gemäss ABl. L 155 vom 22.6.2010, S. 48.
 
-23. Beschluss
-2010/470/EU
-
-Beschluss 2010/470/EU der Kommission vom 26. August 2010 mit
-Muster-Veterinärbescheinigungen für den Handel innerhalb der Union
-mit Samen, Eizellen und Embryonen von Pferden, Schafen und
-Ziegen sowie mit Eizellen und Embryonen von Schweinen,
-ABl. L 228 vom 31.8.2010, S. 15; zuletzt geändert durch Durchführungsbeschluss (EU) 2015/261, ABl. L 52 vom 24.2.2015, S. 1.
-
 5
 
 916.443.111
@@ -370,6 +364,16 @@ Landwirtschaftliche Produktion
 EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
+
+23. Beschluss
+2010/470/EU
+
+Beschluss 2010/470/EU der Kommission vom 26. August 2010 mit
+Muster-Veterinärbescheinigungen für den Handel innerhalb der Union
+mit Samen, Eizellen und Embryonen von Pferden, Schafen und Ziegen
+sowie mit Eizellen und Embryonen von Schweinen, ABl. L 228 vom
+31.8.2010, S. 15; zuletzt geändert durch Durchführungsbeschluss (EU)
+2015/261, ABl. L 52 vom 24.2.2015, S. 1.
 
 24. Verordnung (EU)
 Nr. 142/2011
@@ -407,7 +411,7 @@ Bedingungen gemäss der Verordnung (EU) Nr. 576/2013 des Europäischen Parlament
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit
 den EU-Mitgliedstaaten, Island und Norwegen. V des EDI
 
-Anhang 2
+Anhang 23
 (Art. 2 Abs. 2)
 
 Voraussetzungen für die Anerkennung
@@ -417,24 +421,27 @@ von Gesundheitsgarantien
 Gesundheitsgarantien für Tiere der Rindergattung
 
 Die Gesundheitsgarantien nach Artikel 2 Absatz 1 Buchstabe a werden nur anerkannt, wenn die Anforderungen nach den Artikeln 2 und 3 der Entscheidung
-2004/558/EG2 erfüllt sind.
+2004/558/EG4 erfüllt sind.
 
 2
 
 Gesundheitsgarantien für Tiere der Schweinegattung
 
-Die Gesundheitsgarantien nach Artikel 2 Absatz 1 Buchstabe b werden nur anerkannt, wenn die Anforderungen nach Artikel 1 der Entscheidung 2008/185/EG3
+Die Gesundheitsgarantien nach Artikel 2 Absatz 1 Buchstabe b werden nur anerkannt, wenn die Anforderungen nach Artikel 1 der Entscheidung 2008/185/EG5
 erfüllt sind.
 
-2
-
 3
+4
 
+5
+
+Bereinigt gemäss Ziff. I der V des BLV vom 25. Aug. 2016, in Kraft seit 27. Aug. 2016
+(AS 2016 2987).
 Entscheidung 2004/558/EG der Kommission vom 15. Juli 2004 zur Umsetzung der
 Richtlinie 64/432/EWG des Rates hinsichtlich ergänzender Garantien im innergemeinschaftlichen Handel mit Rindern in Bezug auf die infektiöse bovine Rhinotracheitis und
 der Genehmigung der von einigen Mitgliedstaaten vorgelegten Tilgungsprogramme,
 ABl. L 249 vom 23.7.2004, S. 20; zuletzt geändert durch Durchführungsbeschluss (EU)
-2015/1765, ABl. L 257 vom 2.10.2015, S. 44.
+2016/1101, ABl. L 182 vom 7.7.2016, S. 51.
 Entscheidung 2008/185/EG der Kommission vom 21. Februar 2008 zur Festlegung
 zusätzlicher Garantien für den innergemeinschaftlichen Handel mit Schweinen hinsichtlich der Aujeszky-Krankheit und der Kriterien für die Informationsübermittlung,
 ABl. L 59 vom 4.3.2008, S. 19; zuletzt geändert durch Durchführungsbeschluss (EU)
