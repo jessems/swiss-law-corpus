@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordonnance de lOSAV du 21 octobre 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2016-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160823/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160823-fr-pdf-a.pdf"
+version: "2016-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160827-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine présente dans certains Etats
 membres de l’Union européenne1
-du 21 octobre 2014 (Etat le 23 août 2016)
+du 21 octobre 2014 (Etat le 27 août 2016)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -275,8 +275,8 @@ la ville républicaine (republikas pilsēta) de Jelgava;
 
 la ville républicaine (republikas pilsēta) de Jūrmala.
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 18 août 2016, en vigueur depuis le
-23 août 2016 (RO 2016 2913).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 25 août 2016, en vigueur depuis le
+27 août 2016 (RO 2016 2971).
 
 Mesures destinées à prévenir la propagation de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
@@ -361,15 +361,14 @@ Brańsk avec la ville de Brańsk, de Boćki, de Rudka et de Wyszki, la partie
 de la commune (gmina) de Bielsk Podlaski située à l’ouest de la ligne formée par la route no 19 (allant vers le nord à partir de la ville de Bielsk
 Podlaski) et prolongée par la limite orientale de la ville de Bielsk Podlaski et
 la route no 66 (allant vers le sud à partir de la ville de Bielsk Podlaski), la
-
+ville de Bielsk Podlaski, la partie de la commune (gmina) d’Orla située à
+l’ouest de la route no 66;
 5
 
 916.443.107
 
 Production agricole
 
-ville de Bielsk Podlaski, la partie de la commune (gmina) d’Orla située à
-l’ouest de la route no 66, dans le district (powiat) de Bielsko-Biała;
 –
 
 dans le district (powiat) de Białystok, les communes (gminy) de Choroszcz,
@@ -436,7 +435,12 @@ Jabłonna Lacka, de Sterdyń et de Repki;
 –
 
 dans le district (powiat) de Siedlce, les communes (gminy) de Korczew, de
-Przesmyki et de Paprotnia;
+Przesmyki, de Paprotnia de Suchożebry, de Mordy, de Siedlce et de
+Zbuczyn;
+
+–
+
+le district (powiat) de la ville de Siedlce;
 
 –
 
@@ -445,11 +449,12 @@ Troszyn, de Czerwin et de Goworowo;
 
 –
 
-le district (powiat) de Łosice;
+dans le district (powiat) de Łosice, les communes (gminy) d'Olszanka, de
+Łosice et de Platerów;
 
 –
 
-le district (powiat) d’Ostrów;
+le district (powiat) d’Ostrów Mazowiecka;
 
 dans la voïvodie de Lublin:
 
@@ -461,20 +466,20 @@ dans le district (powiat) de Włodawa, la commune (gmina) de Hanna;
 
 –
 
-dans le district (powiat) de Biała Podlaska, les communes (gminy) de Konstantynów, de Janów Podlaski, de Leśna Podlaska, de Rokitno, de Biała Podlaska, de Zalesie, de Terespol avec la ville de Terespol, de Piszczac, de
-Kodeń, de Tuczna, de Sławatycze et de Sosnówka;
-
-–
-
-le district (powiat) de la ville de Biała Podlaska.
+dans le district (powiat) de Biała Podlaska, les communes (gminy) de Miedzyrzec Podlaski avec la ville de Miedzyrzec Podlaski, de Drelów, de Łomazy, de Rossosz, de Piszczac, de Kodeń, de Tuczna, de Sławatycze, de Wisznice et de Sosnówka;
 
 Mesures destinées à prévenir la propagation de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
+
+–
 
 2
 2.1
 
 916.443.107
+
+dans le district (powiat) de Radzyń Podlaski, les communes (gminy) de
+Kąkolewnica Wschodnia et de Komarówka Podlaska.
 
 Risque découlant de la population de porcs sauvages contaminée
 par le virus de la peste porcine africaine
@@ -570,7 +575,9 @@ la commune (vald) d’Avanduse;
 –
 
 la commune (vald) de Haaslava;
+7
 
+916.443.107
 –
 
 la commune (vald) de Haljala;
@@ -578,9 +585,7 @@ la commune (vald) de Haljala;
 –
 
 la commune (vald) de Halliste;
-7
 
-916.443.107
 –
 
 la commune (vald) de Kambja;
@@ -694,15 +699,15 @@ Kalnciems, de Līvbērze et de Valgunde;
 dans la municipalité (novads) de Kandava, les communes rurales (pagasti)
 de Cēre, de Kandava, de Zemīte et de Zante, la ville de Kandava;
 
-–
-
-dans la municipalité (novads) de Limbaži, les communes rurales (pagasti) de
-Skulte, de Vidriži, de Limbaži et d’Umurga;
-
 Mesures destinées à prévenir la propagation de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
 
 916.443.107
+
+–
+
+dans la municipalité (novads) de Limbaži, les communes rurales (pagasti) de
+Skulte, de Vidriži, de Limbaži et d’Umurga;
 
 –
 
@@ -826,16 +831,15 @@ la municipalité (novads) de Koknese;
 –
 
 la municipalité (novads) de Krimulda;
-
-–
-
-la municipalité (novads) de Krustpils;
-
 9
 
 916.443.107
 
 10
+
+–
+
+la municipalité (novads) de Krustpils;
 
 –
 
@@ -1037,11 +1041,11 @@ Merkinės;
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Vilnius,
-les parties des conseils des seniors (seniūnija) de Sudervė et de Dūkštai situées au nord-est de la route no 171, les conseils des seniors (seniūnijos) de
+les parties des conseils des seniors (seniūnija) de Sudervė et de Dūkštai
+situées au nord-est de la route no 171, les conseils des seniors (seniūnijos) de
 Maišiagala, de Zujūnų, d’Avižienių, de Riešės, de Paberžės, de Nemenčinės,
 de Nemenčinės (ville), de Sužionių, de Buivydžių, de Bezdonių, de Lavoriškių, de Mickūnų, de Šatrininkų, de Kalvelių, de Nemėžių, de Rudaminos,
 de Rūkainių, de Medininkų, de Marijampolio, de Pagirių, de Juodšilių;
-
 11
 
 916.443.107
@@ -1087,7 +1091,7 @@ la commune (rajono savivaldybė, municipalité de district) de Biržai;
 
 –
 
-la commune (rajono savivaldybė, municipalité de district) de Druskininkai;
+la municipalité simple (savivaldybė) de Druskininkai;
 
 –
 
@@ -1234,7 +1238,7 @@ la partie de la commune (vald) de Viiratsi située à l’est de la ligne défin
 par la partie occidentale de la route no 92 jusqu’au croisement avec la route
 no 155, puis de la route no 155 jusqu’au croisement avec la route no 24156,
 puis de la route no 24156 jusqu’à la traversée de la rivière Verilaske et enfin
-de la rivière Verilaske à la frontière méridionale de la commune;
+de la rivière Verilaske à la limite méridionale de la commune;
 
 –
 
@@ -1560,9 +1564,6 @@ la commune (rajono savivaldybė, municipalité de district) de Trakai.
 Pologne
 
 Les zones suivantes en Pologne:
-
-16
-
 –
 
 dans le district (powiat) d’Hajnówka, les communes (gminy) de Czyże, de
@@ -1571,7 +1572,17 @@ Białowieża, d’Hajnówka avec la ville d’Hajnówka, de Narew et de Narewka;
 –
 
 dans le district (powiat) de Siemiatycze, les communes (gminy) de Mielnik,
-de Nurzec-Stacja et de Siemiatycze avec la ville de Siemiatycze.
+de Nurzec-Stacja et de Siemiatycze avec la ville de Siemiatycze;
+
+dans la voïvodie (województwo) de Mazovie:
+–
+
+dans le district (powiat) de Łosice, les communes (gminy) de Sarnaki, de
+Stara Kornica et de Huszlew
+
+dans la voïvodie (województwo) de Lublin:
+
+16
 
 Mesures destinées à prévenir la propagation de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
@@ -1579,6 +1590,14 @@ présente dans certains Etats membres de l’UE. O de l’OSAV
 4
 
 916.443.107
+
+–
+
+dans le district (powiat) de Biała Podlaska, les communes (gminy) de Konstantynów, de Janów Podlaski, de Leśna Podlaska, de Rokitno, de Biała Podlaska, de Zalesie et de Terespol avec la ville de Terespol;
+
+–
+
+le district (powiat) de la ville de Biała Podlaska.
 
 Risque découlant des exploitations porcines et de la population
 de porcs sauvages contaminées par le virus de la peste porcine

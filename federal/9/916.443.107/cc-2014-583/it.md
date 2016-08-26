@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2016-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160823/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160823-it-pdf-a.pdf"
+version: "2016-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160827/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160827-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 21 ottobre 2014 (Stato 23 agosto 2016)
+del 21 ottobre 2014 (Stato 27 agosto 2016)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -263,8 +263,8 @@ Le seguenti zone in Lituania:
 
 4
 
-Nuovo testo giusta il n. I dellʼO dellʼUSAV del 18 ago. 2016, in vigore dal 23 ago. 2016
-(RU 2016 2913).
+Nuovo testo giusta il n. I dellʼO dellʼUSAV del 25 ago. 2016, in vigore dal 27 ago. 2016
+(RU 2016 2971).
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
@@ -335,7 +335,7 @@ parte del comune di Bielsk Podlaski situata a ovest della linea tracciata dalla
 strada n. 19 (a nord della città di Bielsk Podlaski) e prolungata dal confine
 orientale della città di Bielsk Podlaski e dalla strada n. 66 (a sud della città di
 Bielsk Podlaski), la città di Bielsk Podlaski, la parte del comune di Orla
-situata a ovest della strada n. 66, nella provincia (powiat) di Bielsk;
+situata a ovest della strada n. 66;
 
 –
 
@@ -405,8 +405,12 @@ i comuni (gminy) di Ceranów, Jabłonna Lacka, Sterdyń e Repki nella provincia 
 
 –
 
-i comuni (gminy) di Korczew, Przesmyki, Paprotnia nella provincia (powiat)
-di Siedlce;
+i comuni (gminy) di Korczew, Przesmyki, Paprotnia, Suchożebry, Mordy,
+Siedlce e Zbuczyn nella provincia (powiat) di Siedlce;
+
+–
+
+la provincia (powiat) della città di Siedlce;
 
 –
 
@@ -415,7 +419,7 @@ i comuni (gminy) di Rzekuń, Troszyn, Czerwin e Goworowo nella provincia
 
 –
 
-la provincia di Łosice;
+i comuni (gminy) di Olszanka, Łosice e Platerów nella provincia di Łosice;
 
 –
 
@@ -428,13 +432,12 @@ il comune (gmina) di Hanna nella provincia (powiat) di Włodawa;
 
 –
 
-i comuni (gminy) di Konstantynów, Janów Podlaski, Leśna Podlaska, Rokitno, Biała Podlaska, Zalesie, Terespol con la città di Terespol, Piszczac,
-Kodeń, Tuczna, Sławatycze e Sosnówka nella provincia (powiat) di Biała
-Podlaska;
+i comuni (gminy) di Miedzyrzec Podlaski con la città di Miedzyrzec Podlaski, Drelów, Łomazy, Rossosz, Piszczac, Kodeń, Tuczna, Sławatycze, Wisznice e Sosnówka nella provincia (powiat) di Biała Podlaska;
 
 –
 
-la provincia (powiat) della città di Biała Podlaska.
+il comune (gmina) di Kąkolewnica Wschodnia e Komarówka Podlaska nella
+provincia (powiat) di Radzyń.
 
 2
 2.1
@@ -470,7 +473,7 @@ da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
-la contea (maakond) di Harjumaa, esclusa la parte del comune (vald) di
+la contea (maakond) di Harjumaa, esclusi la parte del comune (vald) di
 Kuusalu situata a sud della strada n. 1 (E20), il comune (vald) di Aegviidu, il
 comune (vald) di Anija;
 
@@ -1025,7 +1028,7 @@ il comune distrettuale (rajono savivaldybė) di Biržai;
 
 –
 
-il comune distrettuale (rajono savivaldybė) di Druskininkai;
+il comune (savivaldybė) di Druskininkai;
 
 –
 
@@ -1264,8 +1267,6 @@ nel comune (novads) di Gulbenes, le frazioni (pagasti) di Beļavas, Galgauskas, 
 
 916.443.107
 
-14
-
 Produzione agricola
 
 –
@@ -1340,8 +1341,7 @@ il comune (novads) di Rēzeknes;
 
 –
 
-il comune (novads) di Riebiņu, 12.8.2016 L 217/48 Gazzetta ufficiale
-dell'Unione europea IT;
+il comune (novads) di Riebiņu;
 
 –
 
@@ -1383,23 +1383,25 @@ la città (republikas pilsēta) di Daugavpils;
 
 la città (republikas pilsēta) di Rēzekne.
 
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
 3.3
-
-916.443.107
 
 Lituania
 
-Le seguenti zone in Lituania
+Le seguenti zone in Lituania:
 –
+
+14
 
 nel comune distrettuale (rajono savivaldybė) di Anykščiai, le frazioni
 (seniūnijos) di Debeikių, Skiemonių, Viešintų, Andrioniškio, Svėdasų,
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
+916.443.107
+
 Troškūnų, Traupio e la parte della frazione di Anykščiai situata a nord-est
 delle strade n. 121 e n. 119;
-
 –
 
 nel comune distrettuale (rajono savivaldybė) di Alytus, la frazione (seniūnija) di Butrimonių;
@@ -1470,30 +1472,41 @@ il comune distrettuale (rajono savivaldybė) di Kupiškis;
 
 il comune distrettuale (rajono savivaldybė) di Trakai.
 
-15
-
-916.443.107
-
 3.4
-
-Produzione agricola
 
 Polonia
 
 Le seguenti zone in Polonia:
-Nel voivodato della Podlachia:
+–
+
+i comuni (gminy) di Czyże, Białowieża, Hajnówka con la città di Hajnówka,
+Narew e Narewka nella provincia (powiat) di Hajnówka;
+15
+
+916.443.107
+–
+
+Produzione agricola
+
+i comuni (gminy) di Mielnik, Nurzec-Stacja e Siemiatycze con la città di
+Siemiatycze nella provincia di Siemiatycze.
+
+Nel voivodato della Masovia:
+–
+
+i comuni (gminy) di Sarnaki, Stara Kornica e Huszlew nella provincia (powiat) di Łosice.
+
+Nel voivodato di Lublino:
 
 4
 
 –
 
-i comuni (gminy) di Czyże, Białowieża, Hajnówka con la città di Hajnówka,
-Narew e Narewka nella provincia (powiat) di Hajnówka;
+i comuni (gminy) di Konstantynów, Janów Podlaski, Leśna Podlaska, Rokitno, Biała Podlaska, Zalesie e Terespol con la città di Terespol, nella provincia (powiat) di Biała Podlaska;
 
 –
 
-i comuni (gminy) di Mielnik, Nurzec-Stacja, Siemiatycze con la città di
-Siemiatycze nella provincia di Siemiatycze.
+la provincia (powiat) della città di Biała Podlaska.
 
 Rischio riconducibile alle aziende suinicole infette dal virus della
 peste suina africana e alla popolazione di suini selvatici infetta da
