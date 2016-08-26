@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2016-06-18"
-source: "https://www.lexfind.ch/tolv/174696/fr"
+version: "2016-08-27"
+source: "https://www.lexfind.ch/tolv/174697/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ r) se prononcer sur les demandes de levée d'immunité; revêtant un caractère 
 fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;(83)
 s) saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion. (111)
 Art. 3 (105) Modes d’initiatives
-Les députés titulaires exercent leur droit d’initiative en présentant :
+Les membres du Grand Conseil exercent leur droit d’initiative en présentant : (117)
 a) un projet de loi;
 b) une proposition de motion;
 c) une proposition de résolution;
@@ -722,8 +722,8 @@ formées par un député au nom du bureau ou d'une commission unanime.(106)
 5 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non
 controversés.(106)
 6 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant
-automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion à l’ordre du jour depuis plus d’une
-année. (106)
+automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion, les propositions de résolution, les
+postulats et les rapports divers à l’ordre du jour depuis plus d’une année.(118)
 7 Le bureau peut fixer l’heure du débat. (106)
 Art. 98 Regroupement
 1 Le bureau peut proposer la discussion conjointe d’objets présentant des analogies.
@@ -2027,6 +2027,8 @@ n.t. : 106/2, 107A/1, 109/1, 115
 115. n. : 145/2, 145/3, 145/4, 145/5, 234/4;
 n.t. : 145 (note)
 116. n.t. : 2/i
+117. n.t. : 3 phr. 1
+118. n.t. : 97/6
 
 14.06.2007 28.08.2007
 
@@ -2082,3 +2084,5 @@ n.t. : 145 (note)
 05.06.2015 29.08.2015
 29.01.2016 30.03.2016
 22.04.2016 18.06.2016
+02.06.2016 27.08.2016
+03.06.2016 27.08.2016
