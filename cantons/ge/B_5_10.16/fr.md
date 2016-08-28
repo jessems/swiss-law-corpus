@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/172515/fr"
+version: "2016-08-29"
+source: "https://www.lexfind.ch/tolv/172516/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -1159,8 +1159,7 @@ c) la formation pédagogique ou didactique manquante est initiée ou poursuivie 
 HES ou le transfert dans une autre fonction de l'Etat, comme annoncé par l'intéressé dès le début de la phase transitoire;
 d) la durée du travail demeure celle spécifiée par le statut antérieur du personnel des fondations;
 e) la durée des vacances demeure celle spécifiée par le statut antérieur du personnel des fondations;
-f) pour le surplus, le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002, s'applique
-par analogie. (11)
+f) pour le surplus, le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B, du 12 juin 2002, s'applique par analogie. (34)
 4 Le membre du personnel enseignant de la Haute école de travail social et de la Haute école de santé qui est promu, au 1 er janvier 2005, à l'une des fonctions du corps professoral
 HES est mis au bénéfice des dispositions du présent règlement y relatives avec effet rétroactif au 1 er octobre 2004. Toutefois, en dérogation à l'article 39, alinéa 2, dernière phrase,
 seules les dispositions sur la promotion, à l'exception de celles de l'article 36 du présent règlement, lui sont applicables.
@@ -1182,9 +1181,9 @@ d) la durée du travail demeure celle spécifiée par les statuts antérieurs du
 e) la durée des vacances demeure celle spécifiée par les statuts antérieurs du personnel des fondations;
 f) les activités accessoires et extérieures rémunérées sont soumises aux articles 14 à 16 du présent règlement ainsi qu'à leurs dispositions d'applications qui s'appliquent par
 analogie;
-g) pour le surplus, le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002, s'applique
-par analogie, à l'exception de l'article 1, alinéa 1, lettre a, des articles 6 à 10 et de l’article 25 du titre I, des titres II, IV, V et VIII, les membres du personnel enseignant étant
-assimilés à des chargés d'enseignement dans la mesure où ils disposent du titre requis, ou à des suppléants s'ils ne disposent pas du titre requis.(13)
+g) pour le surplus, le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B, du 12 juin 2002, s'applique par analogie, à l'exception de
+l'article 1, alinéa 1, lettre a, des articles 6 à 10 et de l’article 25 du titre I, des titres II, IV, V et VIII, les membres du personnel enseignant étant assimilés à des chargés
+d'enseignement dans la mesure où ils disposent du titre requis, ou à des suppléants s'ils ne disposent pas du titre requis.(34)
 9 Le membre du personnel enseignant de la fondation du Conservatoire de musique de Genève ou de l'Institut Jaques-Dalcroze qui est promu, au 1 er janvier 2009, à l'une des
 fonctions du corps professoral HES est mis au bénéfice des dispositions du présent règlement y relatives avec effet au 1er janvier 2009.(13)
 Art. 107 Entrée en vigueur
@@ -1251,6 +1250,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 31. n.t. : 31/6
 32. n.t. : 105/1
 33. n.t. : 10°cons., 52A/1, 61/4, 64/3, 101G/2
+34. n.t. : 106/3f, 106/8g
 
 22.10.2003 30.10.2003
 
@@ -1288,6 +1288,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 26.03.2014
 16.12.2015
 20.01.2016
+27.07.2016
 
 01.01.2009
 09.04.2009
@@ -1309,3 +1310,4 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 02.04.2014
 19.12.2015
 27.01.2016
+29.08.2016
