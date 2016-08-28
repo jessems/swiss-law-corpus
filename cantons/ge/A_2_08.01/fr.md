@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2016-07-06"
-source: "https://www.lexfind.ch/tolv/179986/fr"
+version: "2016-08-29"
+source: "https://www.lexfind.ch/tolv/179987/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -92,8 +92,8 @@ relations internationales de la Suisse et de la fiscalité notamment, et qui ont
 b) tout document par ailleurs couvert par un autre secret protégé par le droit fédéral, une loi ou un règlement;
 c) le dossier administratif du membre du personnel, au sens des articles 17 du règlement d’application de la loi générale relative au personnel de l’administration cantonale, du
 pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999, 17 du règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire
-ne relevant pas des hautes écoles, du 12 juin 2002, 61 du règlement fixant le statut du corps enseignant HES, du 10 octobre 2001, et 15 du règlement sur la collaboration
-hospitalo-universitaire et le statut du corps professoral, du 19 janvier 2011;
+B, du 12 juin 2002, 61 du règlement fixant le statut du corps enseignant HES, du 10 octobre 2001, et 15 du règlement sur la collaboration hospitalo-universitaire et le statut du
+corps professoral, du 19 janvier 2011;(14)
 d) le fichier contenant l’ensemble des données relatives au personnel (système d’information des ressources humaines).
 3 Sont également soustraits au droit d’accès au sens de l’article 26, alinéa 3, de la loi les notes, avis de droit, correspondances, courriels, rapports et autres écrits échangés :
 a) entre membres du Conseil d’Etat, de délégations de celui-ci, du collège des secrétaires généraux ou des collèges spécialisés;
@@ -480,6 +480,7 @@ données personnelles
 04.03.2015
 20.01.2016
 29.06.2016
+27.07.2016
 
 03.09.2012
 20.03.2013
@@ -494,6 +495,7 @@ données personnelles
 11.03.2015
 27.01.2016
 06.07.2016
+29.08.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
@@ -509,3 +511,4 @@ Modifications :
 11. n.t. : 10/12
 12. n.t. : 6°cons.
 13. n.t. : 16/8
+14. n.t. : 7/2c
