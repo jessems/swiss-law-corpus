@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/173021/fr"
+version: "2016-08-29"
+source: "https://www.lexfind.ch/tolv/173022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Art. 1 Définition
 1 Le pôle de formation professionnelle est un regroupement de métiers apparentés, réunis dans un cadre administratif et organisationnel englobant l’ensemble des niveaux de formation
 régis par la loi.
 2 Les pôles de formation professionnelle sont les suivants :
-a) arts appliqués;
+a) arts;(12)
 b) commerce;
 c) construction;
 d) services et hôtellerie / restauration;
@@ -770,3 +770,5 @@ n.t. : 16, 17/2, 18, 25/3, 28/1, 31, 39, 52/3, chap. II du titre X, 93
 16.12.2015 19.12.2015
 11. n.t. : 28/1
 20.01.2016 27.01.2016
+12. n.t. : 1/2a
+29.06.2016 29.08.2016
