@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.78"
 title: "Règlement des formations professionnelles commerciales à l'école de commerce de Genève"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/173319/fr"
+version: "2016-08-29"
+source: "https://www.lexfind.ch/tolv/173321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31229"
 format: "pdf"
 ---
@@ -32,9 +32,9 @@ vu le programme-cadre des apprenties pharmassistantes et apprentis pharmassistan
 vu le programme-cadre des apprenties et apprentis de bureau, du 5 novembre 1973;
 vu la loi sur l’instruction publique, du 17 septembre 2015; (6)
 vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi cantonale sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (3)
-vu le règlement de l’enseignement secondaire, du 14 octobre 1998;
+vu le règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016; (7)
 vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995;
-vu le règlement concernant la formation commerciale pour porteurs de maturité menant au diplôme cantonal d’assistant en gestion et en administration, du 21 novembre 1990,
+vu le règlement relatif à la formation commerciale pour porteurs de maturité menant au diplôme cantonal d’assistant en gestion et en administration, du 29 juin 2016, (8)
 arrête :
 
 Titre I Dispositions générales
@@ -69,8 +69,8 @@ qui est rééligible. Ils veillent en particulier à garantir l’égalité de t
 4 La direction générale de l'école de commerce est en liaison constante avec l'office pour l'orientation, la formation professionnelle et continue, notamment en ce qui concerne les
 contrats d’apprentissage et les examens de fin d’apprentissage.(2)
 5 Elle élabore un règlement interne qui complète le présent règlement et coordonne ses pratiques pour garantir l’égalité de traitement dans les décisions de promotion et d’obtention du
-diplôme ou du certificat pour les élèves d’une même filière, quel que soit l’établissement d’enseignement. Conformément à l’article 50 du règlement de l’enseignement secondaire, ce
-règlement interne est approuvé par la direction générale de l'enseignement secondaire postobligatoire.
+diplôme ou du certificat pour les élèves d’une même filière, quel que soit l’établissement d’enseignement. Conformément à l’article 67 du règlement de l’enseignement secondaire II et
+tertiaire B, du 29 juin 2016, ce règlement interne est approuvé par la direction générale de l'enseignement secondaire postobligatoire. (7)
 
 Chapitre III Liaisons externes
 Art. 4 Principe
@@ -91,8 +91,8 @@ directives internes établies par les directions générales du cycle d'orientat
 responsable du département de l'instruction publique, de la culture et du sport (4).
 Art. 7 Admission dans les classes du 10 e degré pour les élèves qui ne sont pas issus d’une école publique suisse
 1 L’élève qui n’est pas issu d'une école publique suisse est soumis à des examens de français, d’allemand, de mathématiques et, le cas échéant, d’anglais.
-2 Demeurent réservées les dispositions de l’article 17, alinéas 2 et 3, du règlement de l’enseignement secondaire, du 14 octobre 1998, ainsi que les dispositionsconcernant les élèves
-non francophones. (1)
+2 Demeurent réservées les dispositions de l’article 22, alinéas 2 et 3, du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016, ainsi que les dispositionsconcernant
+les élèves non francophones.(7)
 Art. 8 Admission dans les classes des 11 e et 12 e degrés de l’école de commerce
 Pour être admis dans les classes des 11 e et 12e degrés d'un établissement de l’école de commerce, l’élève qui n'y a pas accompli l'année précédente doit réussir des examens
 d'admission dans les disciplines définies par le règlement interne, sauf s'il provient d'une école de même type reconnue par le Secrétariat d’Etat à la formation, à la recherche et à
@@ -101,8 +101,8 @@ l’innovation(5), et s’il est promu au degré supérieur.
 Art. 9 Admission d’élèves suisses de retour de l’étranger
 Les directions peuvent accorder des dispenses pour les examens d’admission aux élèves suisses rentrés de l'étranger s'ils possèdent les connaissances suffisantes pour suivre
 l'enseignement.
-Art. 10 Appréciation des examens d’admission
-Les examens d'admission sont appréciés selon l’échelle de notes définie dans le règlement de l'enseignement secondaire.
+Art. 10(7) Appréciation des examens d’admission
+Les examens d'admission sont appréciés selon l’échelle de notes définie dans le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
 
 Chapitre III Conditions de promotion et d'obtention du certificat annuel
 Art. 11 Disciplines
@@ -121,7 +121,8 @@ mathématiques;
 éducation physique.
 2 Le choix de l'italien est subordonné aux contraintes d'effectifs inhérentes à l'ouverture de cours. (1)
 Art. 12 Notes
-1 Toutes les disciplines d’enseignement font l’objet d’une évaluation fondée sur l’échelle fédérale de notes définie dans le règlement de l’enseignement secondaire, du 14 octobre 1998.
+1 Toutes les disciplines d’enseignement font l’objet d’une évaluation fondée sur l’échelle fédérale de notes définie dans le règlement de l’enseignement secondaire II et tertiaire B, du 29
+juin 2016.(7)
 2 L’année scolaire étant divisée en périodes, la note pour une période d’enseignement est établie au dixième et représente une moyenne des travaux effectués durant cette période.
 3 Pour chaque discipline d’enseignement, la note annuelle est la moyenne arithmétique, établie au dixième, des notes des périodes d’enseignement de cette discipline.
 4 La moyenne générale est la moyenne arithmétique, établie au dixième, de l’ensemble des notes annuelles.
@@ -130,25 +131,26 @@ Principe
 
 L’élève, en fonction de son profil, filière « diplôme » ou filière« diplôme maturité professionnelle commerciale », est soumis à des normes de promotion différentes.
 Art. 14 Conditions de promotion de 1 re en 2 e année
-1 Est promu l’élève qui obtient la note annuelle de 4,0 au moins pour chacune des huit disciplines d’enseignement inscrites au programme : français, allemand ou italien, anglais,
-gestion d’entreprise, bureautique, géographie, mathématique, éducation physique.(1)
+1 Est promu l’élève qui obtient la note annuelle de 4,0 au moins pour chacune des 8 disciplines d’enseignement inscrites au programme : français, allemand ou italien, anglais, gestion
+d’entreprise, bureautique, géographie, mathématique, éducation physique.(1)
 2 Est promu par tolérance, l’élèvedont les résultats satisfont aux conditions suivantes :
 a) une moyenne générale égale ou supérieure à 4,0 pour les 8 disciplines décrites à l’alinéa 1;
 b) la somme des écarts à 4,0 des notes insuffisantes, parmi les 8 notes de disciplines décrites à l’alinéa 1, ne doit pas dépasser 2,0;
 c) pour la filière « diplôme », au maximum 3 notes inférieures à 4,0 parmi les 8 disciplines décrites à l’alinéa 1;
 d) pour la filière « diplôme maturité professionnelle commerciale » au maximum 2 notes inférieures à 4,0 parmi les 8 disciplines décrites à l’alinéa 1.
-3 Restent réservées les dispositions concernant la promotion par dérogation définies dans le règlement de l’enseignement secondaire.
+3 Restent réservées les dispositions concernant la promotion par dérogation définies dans le règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016. (7)
 Art. 15 Conditions de promotion de 2 e en 3 e année
-1 Est promu l’élève qui obtient la note annuelle de 4,0 au moins pour chacune des douze disciplines d’enseignement inscrites au programme : français, allemand ou italien, anglais,
-gestion d’entreprise, bureautique, histoire, civisme, géographie, droit, sciences naturelles, mathématiques, éducation physique. (1)
-2 Est promu par tolérance, l’élèvedont les résultats satisfont aux conditions suivantes :
+1 Est promu l’élève qui obtient la note annuelle de 4,0 au moins pour chacune des 12 disciplines d’enseignement inscrites au programme : français, allemand ou italien, anglais, gestion
+d’entreprise, bureautique, histoire, civisme, géographie, droit, sciences naturelles, mathématiques, éducation physique.(1)
+2 Est promu par tolérance, l’élève dont les résultats satisfont aux conditions suivantes :
 a) une moyenne générale égale ou supérieure à 4,0 pour les 12 disciplines décrites à l’alinéa 1;
-b) la somme des écarts à 4,0 des notes insuffisantes, parmi les 9 notes de disciplines ou groupes de disciplines décrits respectivement sous c) et d), ne doit pas dépasser 2,0;
+b) la somme des écarts à 4,0 des notes insuffisantes, parmi les 9 notes de disciplines ou groupes de disciplines décrits respectivement sous lettres c et d, ne doit pas dépasser
+2,0;
 c) pour la filière « diplôme », au maximum 3 notes inférieures à 4,0 parmi les 9 disciplines ou groupes de disciplines suivants : français, allemand ou italien, anglais,
 mathématiques, gestion d’entreprise, bureautique, sciences naturelles, histoire/géographie, droit/civisme; (1)
 d) pour la filière « diplôme maturité professionnelle commerciale », au maximum 2 notes inférieures à 4,0 parmi les 9 disciplines ou groupes de disciplines suivants : français,
 allemand ou italien, anglais, mathématiques, gestion d’entreprise, bureautique, sciences naturelles, histoire/géographie, droit/civisme. (1)
-3 Restent réservées les dispositions concernant la promotion par dérogation définies dans le règlement de l’enseignement secondaire.
+3 Restent réservées les dispositions concernant la promotion par dérogation définies dans le règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016. (7)
 Art. 16 Obtention du certificat annuel
 Un certificat est décerné aux élèves des 10 e ou 11 e degrés, promus sans tolérance ni dérogation, qui obtiennent une moyenne générale annuelle égale ou supérieure à 5,0.
 Art. 17 Répétition d’une année
@@ -177,12 +179,12 @@ g) histoire (oral).
 3 Le règlement interne de l’école de commerce précise les modalités des examens, en particulier en définissantleur nature, leur forme, leur durée et leur objet, ainsi que le rôle des jurés
 d’examens.
 Art. 20 Notes d’examens
-1 Les notes des maîtres et des jurés sont établies conformément à l’échelle de notes définie dans le règlement de l’enseignement secondaire.
+1 Les notes des maîtres et des jurés sont établies conformément à l’échelle de notes définie dans le règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016. (7)
 2 La note d’un examen écrit ou oral est la moyenne arithmétique, établie au dixième, des notes de la maîtresse ou du maître et de la jurée ou du juré.
 3 La note d’examen est la moyenne arithmétique, établie au dixième, des notes des examens écrits et oraux.
+
 Art. 21 Notes de diplôme
 1 Le diplôme est délivré sur la base des notes obtenues au cours du 12 e degré.
-
 2 Pour les disciplines à examens, la note de diplôme est la moyenne arithmétique entre la note annuelle et la note d’examen. Cette dernière est elle-même une moyenne de 2 notes
 lorsqu’il y a 2 examens.
 3 Pour les disciplines sans examen, la note de diplôme est la note annuelle.
@@ -227,7 +229,7 @@ Art. 27 Admission
 Chapitre III Conditions de promotion et d’obtention du certificat annuel
 Art. 28 Conditions de promotion
 1 Les conditions cantonales de promotion dans la classe supérieure sont précisées pour chaque filière dans le règlement interne de l’école. Elles s’inspirent des normes fédérales.
-2 Demeurent réservées les dispositions concernant la promotion par dérogation, définies dans le règlement de l’enseignement secondaire.
+2 Demeurent réservées les dispositions concernant la promotion par dérogation, définies dans le règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016. (7)
 Art. 29(6) Obtention du certificat annuel
 Le certificat annuel est décerné par l’école conformément à son règlement interne.
 Art. 30(2) Bulletins scolaires
@@ -245,9 +247,9 @@ La maturité professionnelle d'orientation commerciale est régie par l'ordonnan
 maturité professionnelle, du 19 janvier 1995.
 
 Titre V Formation commerciale pour porteurs de maturité gymnasiale
-Art. 33 Réglementation particulière
-La formation commerciale pour porteurs de maturité gymnasiale est régie par le règlement concernant la formation commerciale pour porteurs de maturité menant au diplôme cantonal
-d’assistante ou d’assistant en gestion et en administration, du 21 novembre 1990.
+Art. 33(8) Réglementation particulière
+La formation commerciale pour porteurs de maturité gymnasiale est régie par le règlement relatif à la formation commerciale pour porteurs de maturité menant au diplôme cantonal
+d’assistant en gestion et en administration, du 29 juin 2016.
 
 Titre VI Dispositions finales et transitoires
 Art. 34 Clause abrogatoire
@@ -280,12 +282,16 @@ Entrée en vigueur
 18.05.2010
 04.03.2013
 20.01.2016
+29.06.2016
+29.06.2016
 
 02.04.2005
 01.04.2008
 18.05.2010
 04.03.2013
 27.01.2016
+29.08.2016
+29.08.2016
 
 Modifications :
 1. n. : 11/2;
@@ -296,3 +302,5 @@ a. : 4/3, titre VII, 36-41
 4. n.t. : rectification selon 7C/1, B 2 05 (6)
 5. n.t. : rectification selon 7C/1, B 2 05 (8)
 6. n.t. : 11°cons., 29
+7. n.t. : 13°cons., 3/5, 7/2, 10, 12/1, 14/3, 15/3, 20/1, 28/2
+8. n.t. : 15°cons., 33
