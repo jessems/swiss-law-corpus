@@ -1,17 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "B 5 10.04"
-title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
+title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2016-03-02"
-source: "https://www.lexfind.ch/tolv/173812/fr"
+version: "2016-08-29"
+source: "https://www.lexfind.ch/tolv/173813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
 
 Règlement fixant le statut des membres du corps
-enseignant primaire, secondaire et tertiaire ne
-relevant pas des hautes écoles(10)
+enseignant primaire, secondaire et tertiaire B(45)
 (RStCE)
 
 B 5 10.04
@@ -37,21 +36,21 @@ a) les fonctionnaires;
 b) les chargées et chargés d'enseignement;
 c) les membres du personnel enseignant en formation :
 1° les maîtresses et maîtres en formation dans l'enseignement professionnel,
-2° les maîtresses et maîtres stagiaires en responsabilité dans l'enseignement général secondaire et tertiaire ne relevant pas des hautes écoles (ci-après : maîtresses ou
-maîtres stagiaires en responsabilité);(20)
+2° les maîtresses et maîtres stagiaires en responsabilité dans l'enseignement général secondaire et tertiaire B (ci-après : maîtresses ou maîtres stagiaires en
+responsabilité); (45)
 d) les suppléantes et suppléants :
 1° dans l'enseignement primaire,
 2° dans l'enseignement secondaire,
 3° auxiliaires dans l'enseignement secondaire; (20)
 e) les remplaçantes et remplaçants;
 f) les vacataires dans l'enseignement professionnel. (20)
-Art. 1A (20) Composition du corps enseignant secondaire et tertiaire ne relevant pas des hautes écoles
-Le corps enseignant secondaire et tertiaire ne relevant pas des hautes écoles est constitué :
+Art. 1A (20) Composition du corps enseignant secondaire et tertiaire B (45)
+Le corps enseignant secondaire et tertiaire B est constitué : (45)
 a) par des maîtresses et maîtres d'enseignement général, titulaires d'un grade universitaire et du diplôme d'enseignement requis par :
 1° le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité, du 4 juin 1998,
-et, dans la mesure du possible,
+et, pour les disciplines enseignées dans les 2 degrés du secondaire :
 2° les dispositions concernant l'obtention du diplôme combiné (secondaire I et écoles de maturité) du règlement concernant la reconnaissance des diplômes de hautes
-écoles pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999, adopté par la Conférence suisse des directeurs cantonaux de l'instruction publique;
+écoles pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999, adopté par la Conférence suisse des directeurs cantonaux de l'instruction publique;(45)
 b) par des maîtresses et maîtres d'enseignement professionnel, titulaires d'un titre professionnel reconnu et d'un diplôme ou certificat pédagogique conforme à la législation
 fédérale sur la formation professionnelle;
 c) par des maîtresses et maîtres de discipline spéciale pour l'économie familiale et les travaux manuels, titulaires d'un diplôme professionnel, du diplôme de culture générale et
@@ -122,36 +121,24 @@ tous les 15 jours.(43)
 Art. 7B (32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement secondaire I et II
 1 La charge de travail est fixée selon le système des postes lorsque la charge d'enseignement s'élève à 10 périodes ou plus par semaine.
 2 Conformément à l'article 25 de la loi sur le traitement, le taux d'activité des maîtresses et maîtres de l'enseignement secondaire I et II est défini selon le système des postes.
-3 Le système des postes comprend, pour les maîtresses et maîtres jusqu'à 60 ans, 4 niveaux avec une charge d'enseignement variant selon les fourchettes de périodes suivantes :
+3 Le système des postes comprend 4 niveaux avec une charge d'enseignement variant selon les fourchettes de périodes suivantes :
 a) de 20 périodes à 24 périodes – poste complet;
 b) de 16 périodes à 19 périodes – poste à 80% du temps plein;
 c) de 13 périodes à 15 périodes – poste à 63% du temps plein;
-d) de 10 périodes à 12 périodes – poste à 50% du temps plein.
-4 Pour les maîtresses et maîtres dès l'âge de 60 ans, les fourchettes d'heures sont les suivantes :
-a) de 19 périodes à 23 périodes – poste complet;
-b) de 15 périodes à 18 périodes – poste à 80% du temps plein;
-c) de 12,5 périodes à 14,5 périodes – poste à 63% du temps plein;
-d) de 9,5 périodes à 11,5 périodes – poste à 50% du temps plein. (b)
-5 La moyenne de carrière, calculée dès le premier engagement d'un poste, correspond aux moyennes suivantes pour les maîtresses et maîtres jusqu'à 60 ans :
+d) de 10 périodes à 12 périodes – poste à 50% du temps plein. (44)
+4 La moyenne de carrière, calculée dès le premier engagement d'un poste, correspond aux moyennes suivantes :
 a) de 22 périodes pour le poste complet;
-b) de 17,50 périodes pour le poste à 80% du temps plein;
+b) de 17,5 périodes pour le poste à 80% du temps plein;
 c) de 14 périodes pour le poste à 63% du temps plein;
-d) de 11 périodes pour le poste à 50% du temps plein. (43)
-6 La moyenne de carrière, calculée dès le premier engagement d'un poste et jusqu'à l'âge légal de la retraite, correspond aux moyennes suivantes pour les maîtresses et maîtres dès
-l'âge de 60 ans :
-a) de 21 périodes pour le poste complet;
-b) de 16,5 périodes pour le poste à 80% du temps plein;
-c) de 13,5 périodes pour le poste à 63% du temps plein;
-d) de 10,5 périodes pour le poste à 50% du temps plein. (b)
-7 Les postes sont calculés aux 100 es de période. A titre exceptionnel, la fourchette d'un poste peut être dépassée comme suit :
+d) de 11 périodes pour le poste à 50% du temps plein. (44)
+5 Les postes sont calculés aux 100 es de période. A titre exceptionnel, la fourchette d'un poste peut être dépassée comme suit :
 a) la fourchette d'un poste à temps partiel peut être dépassée d'une demi‑période au maximum; au-delà de cette limite, le taux d'activité est augmenté;
-b) la fourchette d'un poste à temps complet peut être dépassée d'une période au maximum; le dépassement est résorbé l'année suivante, sauf exception au-dessous de la
-moyenne du poste.(43)
-8 Pour les maîtresses et maîtres d'ateliers et de métiers, la durée moyenne d'enseignement pour un poste à temps complet est de 34 périodes. La gestion du poste s'effectue comme
-celle de maîtresse ou maître d'enseignement général après avoir appliqué un rapport de conversion de périodes de 22 sur 34.
-9 La réserve individuelle de carrière, ou cumul des écarts à la moyenne de carrière prévue aux alinéas 5 et 6, est égale à zéro au minimum tous les 5 ans et au moment du départ à la
-retraite planifié. Dans tous les cas, la réserve individuelle de carrière ne peut être supérieure à 4 périodes.
-10 La durée d'une période d'enseignement correspond à 45 minutes.
+b) la fourchette d'un poste à temps complet peut être dépassée d'une période au maximum; le dépassement est résorbé l'année suivante. (44)
+6 Pour les maîtresses et maîtres d'ateliers et de métiers, la durée moyenne d'enseignement pour un poste à temps complet est de 34 périodes. La gestion du poste s'effectue comme
+celle de maîtresse ou maître d'enseignement général après avoir appliqué un rapport de conversion de périodes de 22 sur 34. (44)
+7 La réserve individuelle de carrière, ou cumul des écarts à la moyenne de carrière prévue à l’alinéa 4, est égale à zéro au minimum tous les 5 ans et au moment du départ à la retraite
+planifié. Dans tous les cas, la réserve individuelle de carrière ne peut être supérieure à 4 périodes.(44)
+8 La durée d'une période d'enseignement correspond à 45 minutes. (44)
 Art. 7C (32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement spécialisé
 1 Pour les classes spécialisées, le temps de travail en présence des élèves est de 24 heures hebdomadaires pleines, pour un temps plein, durant les 38,5 semaines d'enseignement.
 Les heures de présence pour les postes à temps partiel sont proportionnelles à celles des postes à temps complet. Les temps d'accueil, les périodes d'enseignement et la surveillance
@@ -181,7 +168,6 @@ entraînés pour l’école par ces travaux.
 Art. 11 Personnel enseignant à temps partiel
 Les membres du corps enseignant occupés à temps partiel ne peuvent exercer une activité incompatible avec leur fonction ou qui peut porter préjudice à l’accomplissement des devoirs
 de service.
-
 Art. 12(35) Exercice d’un mandat électif
 1 Les membres du corps enseignant ne peuvent exercer un mandat électif incompatible avec leur fonction ou qui porte préjudice à l'accomplissement des devoirs de service.
 2 Une autorisation de l'autorité compétente est nécessaire si le mandat est exercé pendant les heures de travail. L'absence doit être compensée. L'autorisation fixe les modalités de la
@@ -191,6 +177,7 @@ traitement.
 Art. 13 Responsabilité civile
 1 Les membres du corps enseignant sont civilement responsables, envers l’Etat comme envers les tiers, des dommages causés par eux d’une manière illicite, soit intentionnellement,
 soit par négligence ou imprudence grave, dans l’exercice de leur activité au service de l’Etat.
+
 2 En cas d’action engagée par un tiers contre une maîtresse ou un maître au sujet de son activité professionnelle, l’Etat se substitue à la maîtresse ou au maître dès le moment de
 l’assignation.
 Art. 14 Responsabilité pénale
@@ -265,7 +252,6 @@ communication électronique mis à disposition par l'Etat doit utiliser ces ress
 compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
 décence.
 3 Toute propagande politique ou religieuse est interdite.
-
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
 un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
@@ -274,6 +260,7 @@ général. Ces mesures respectent, dans toute la mesure du possible, la sphère 
 Art. 22 Absences
 1 Un membre du corps enseignant empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le plus tôt possible son supérieur direct et justifier son absence.
 2 Tout accident doit être signalé dans le plus bref délai au service des assurances de l’Etat.
+
 3 Un certificat médical peut être exigé.
 4 Les absences sont contrôlées par l’autorité scolaire.
 Art. 23 Interdiction d’accepter des dons
@@ -391,6 +378,7 @@ traitement;
 1° En cas d’examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue d'obtenir un titre exigé, un congé de 2 semaines avec maintien
 du traitement plein peut être accordé; une 3e semaine de congé peut être accordée mais elle entraîne une retenue d’un quart de traitement; à partir de la 4 e semaine, le
 traitement est supprimé. Les différents congés pris dans le courant d’une année scolaire s’additionnent pour le calcul de la retenue;
+
 2° En cas d'examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue de l'obtention d'un titre auprès de l'IUFE, ou d'une autre haute
 école pédagogique équivalente, un congé peut être accordé sur présentation d'une attestation de l'institut ou de la haute école concerné-e :
 – 2 jours avec maintien du traitement plein pour un examen,
@@ -468,7 +456,6 @@ dérivant d’un dommage causé intentionnellement peuvent être compensées san
 Art. 37 Service obligatoire
 1 En cas d’absence pour cause de service militaire, de service civil ou de protection civile obligatoire, le membre du personnel enseignant de nationalité suisse a droit à la totalité de son
 traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l’Etat, jusqu’à concurrence du traitement versé.
-
 2 Pendant la première année d’activité, le traitement n’est pas versé durant l'école de recrue ou le service civil de remplacement.
 3 La conseillère ou le conseiller d'Etat chargé du département peut réduire ou supprimer le traitement lorsque le membre du personnel enseignant accomplit un service volontaire ou
 subit une peine d'arrêts en dehors du service, ou si l'Etat devait être mis abusivement à contribution en payant le traitement entier.(11)
@@ -476,6 +463,7 @@ subit une peine d'arrêts en dehors du service, ou si l'Etat devait être mis ab
 ans après cette période.
 
 Chapitre VIII Assurances
+
 Art. 38(4)
 Art. 39 Assurance-accidents
 1 L’Etat pourvoit à l’assurance des membres du personnel enseignant contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur
@@ -546,14 +534,14 @@ disposition.
 4 La formule d’entretien est signée par les deux parties. Les divergences éventuelles peuvent y figurer ou faire l’objet d’une note rédigée par l’intéressé.
 5 Un recours auprès de l’autorité hiérarchique supérieure est ouvert. Le membre du personnel enseignant peut se faire accompagner d’une personne de son choix.
 Art. 49 Affectation
-
 1 La lettre de nomination ne limite pas le droit du département de confier à l'intéressée ou l’intéressé une fonction ou un enseignement dans une autre école ou, le cas échéant, dans
-un autre niveau d'enseignement (primaire ou secondaire, y inclus le tertiaire non HES) que celui pour lequel il a été nommé. En principe, un changement d'affectation ne peut entraîner
-de diminution de salaire. Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la résiliation des rapports de service pour motif fondé au sens
-de l'article 141, alinéa 3, de la loi sur l'instruction publique. (43)
+un autre niveau d'enseignement (primaire ou secondaire, y inclus le tertiaire B) que celui pour lequel il a été nommé. En principe, un changement d'affectation ne peut entraîner de
+diminution de salaire. Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la résiliation des rapports de service pour motif fondé au sens de
+l'article 141, alinéa 3, de la loi sur l'instruction publique.(45)
 2 Tout fonctionnaire peut demander son changement d’affectation.
 
 Chapitre II Mise au concours des fonctions permanentes
+
 Art. 50(29) Renseignements complémentaires
 1 Lorsque les documents fournis par les candidats ne donnent pas tous les renseignements nécessaires à l’évaluation des candidatures, des tests de la personnalité ou des tests
 d’évaluation des potentiels peuvent être effectués.
@@ -632,12 +620,12 @@ visées à l'article 142, alinéa 1, lettre c, de la loi sur l’instruction pub
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (30)
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
-
 Art. 58(7) Suspension provisoire
 1 Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat peut, de son propre chef ou à la demande de l'intéressé, suspendre
 provisoirement le membre du personnel enseignant auquel une faute, de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction, est reprochée.
 2 Cette décision est notifiée par lettre motivée.
 3 La suspension provisoire peut entraîner la suppression de toutes prestations à la charge de l'Etat.
+
 4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des
 devoirs de service ou de fonction peut cependant agir rétroactivement au jour d'ouverture de l'enquête administrative.
 Art. 59 Autorité disciplinaire
@@ -715,11 +703,11 @@ professionnelle exigée :
 1° qui est en période probatoire en vue d'une nomination;
 2° qui exerce dans l'enseignement professionnel une activité accessoire à l'année parallèlement à une activité professionnelle principale du même domaine;
 3° qui dispense un enseignement professionnel spécialisé pour une durée déterminée;
-
 4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, sauf dans des situations particulières justifiées.
 Art. 67(27) Autorité d’engagement
 1 L’engagement d'une chargée ou d'un chargé d'enseignement est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions d’engagement (titres et taux d’activité).
+
 Art. 67A(20) Inscription avant engagement – formation professionnelle
 Lorsqu’une fonction permanente d'enseignante ou d'enseignant de formation professionnelle au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, est à
 pourvoir, la direction de l'établissement scolaire ouvre une inscription interne au sein du département et une inscription publique, qui doivent permettre aux candidates et candidats de
@@ -800,7 +788,6 @@ travailler.
 4 La décision est notifiée par lettre motivée après que l'intéressée ou l'intéressé a été entendu.
 Art. 79 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une chargée ou un chargé d'enseignement n'est plus en mesure, pour des
-
 raisons de santé ou d'invalidité, de remplir ses devoirs de fonction. (11)
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser la chargée ou le chargé d’enseignement dans une autre fonction.
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la chargée ou le chargé
@@ -847,11 +834,11 @@ professionnelles concernées pour les écoles professionnelles.(37)
 
 Titre V(20) Dispositions relatives aux maîtresses et maîtres en formation dans l'enseignement professionnel
 Chapitre I Définition, engagement
-Art. 84(42) Maîtresse ou maître en formation dans l'enseignement professionnel
-Est une maîtresse ou un maître en formation dans l'enseignement professionnel la maîtresse ou le maître de l'enseignement secondaire et tertiaire ne relevant pas des hautes écoles
-chargé d'un enseignement professionnel ou la maîtresse ou le maître de formation professionnelle, de métier ou de cultures pratiques, qui est au bénéfice du titre professionnel reconnu
-selon l'article 129, alinéa 8, de la loi sur l'instruction publique, et d'une expérience professionnelle, et qui prépare en emploi un diplôme ou un certificat pédagogique conforme à la
-législation fédérale sur la formation professionnelle.
+Art. 84(45) Maîtresse ou maître en formation dans l'enseignement professionnel
+Est une maîtresse ou un maître en formation dans l'enseignement professionnel la maîtresse ou le maître de l'enseignement secondaire et tertiaire B chargé d'un enseignement
+professionnel ou la maîtresse ou le maître de formation professionnelle, de métier ou de cultures pratiques, qui est au bénéfice du titre professionnel reconnu selon l'article 129, alinéa
+8, de la loi sur l'instruction publique, et d'une expérience professionnelle, et qui prépare en emploi un diplôme ou un certificat pédagogique conforme à la législation fédérale sur la
+formation professionnelle.
 Art. 85(20) Autorité d'engagement
 1 L'engagement d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel est du ressort de la direction générale de l’enseignement secondaire II, selon les
 directives du département. Celles-ci précisent en particulier les conditions d'engagement (titres et taux d'activité) de la maîtresse ou du maître en formation.(43)
@@ -881,12 +868,12 @@ h) l’affiliation à la Caisse de prévoyance de l'Etat de Genève. (37)
 identique d’une année scolaire à l’autre.(43)
 
 Chapitre II Traitement, absence pour cause de maladie ou d’accident
-
 Art. 89 Traitement
 Le traitement est fixé par la loi sur le traitement.
 Art. 90 Absence pour cause de maladie ou d'accident
 1 Pendant la première année de service à l’Etat de Genève, le traitement est :
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
+
 1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
 b) supprimé après 3 mois d'absence continue ou discontinue.
@@ -960,12 +947,12 @@ Art. 98(20) Conditions
 secondaire à l'Université de Genève, ou dans tout institut de formation d'enseignantes et d'enseignants ayant conclu une convention de partenariat avec le département.
 2 Peuvent également être engagées en tant que maîtresses et maîtres stagiaires en responsabilité les personnes inscrites au diplôme de formation continue pour l’enseignement
 secondaire, s’agissant des disciplines concernées par ce diplôme.(37)
-
 Art. 99(20) Autorité d'engagement
 L'engagement des maîtresses et maîtres stagiaires en responsabilité est du ressort des directions générales, d'entente avec les directions d'établissements scolaires.
 Art. 100 (20) Durée
 1 La durée du stage doit répondre aux exigences de la formation.
 2 Elle est d’une année scolaire, non renouvelable, sauf cas de force majeure, pour le cursus maîtrise universitaire. (37)
+
 3 Elle est de deux années scolaires, non renouvelable, sauf cas de force majeure, pour le cursus diplôme de formation continue. (37)
 Art. 101 (20) Contrat
 Le contrat fait l'objet d'une lettre de l'autorité d'engagement qui mentionne notamment :
@@ -1043,6 +1030,7 @@ Chapitre V(20) Voies de recours
 Art. 112 (20) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 109, lettre b, et 111 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
 auprès de la chambre administrative de la Cour de justice.(42)
+
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
@@ -1115,13 +1103,13 @@ a) en cas de suppression de l’activité exercée par la suppléante ou le supp
 b) lorsqu’une formation pédagogique n’est pas régulièrement suivie;
 c) en cas d’insuffisance de prestations;
 d) en cas d'inaptitude à remplir les exigences du poste;
-
 e) en cas de disparition durable d'un motif d'engagement.
 2 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut libérer, le cas échéant immédiatement, la
 suppléante ou le suppléant de son obligation de travailler.
 3 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service avec effet immédiat, en particulier en cas de violation grave des devoirs de service
 ou de fonction. Dans ce cas, la conseillère ou le conseiller d’Etat chargé du département libère en principe immédiatement la suppléante ou le suppléant de son obligation de travailler.
 4 La décision est notifiée par lettre motivée après que l'intéressée ou l'intéressé a été entendu.
+
 Art. 125 (20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 En cas de rupture de l’engagement en cours d’année scolaire, les suppléantes et les suppléants reçoivent une indemnité de vacances de 16% calculée sur le montant du traitement
@@ -1193,12 +1181,12 @@ Chapitre III(20) Responsabilité disciplinaire et sanctions
 Art. 135 (20) Responsabilité disciplinaire pour faute
 1 Les suppléantes ou suppléants qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet d'une sanction disciplinaire.
 2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par la suppléante ou le suppléantet sur les poursuites pénales dont elle ou il peut être l'objet.
-
 3 La responsabilité disciplinaire se prescrit par 1 an après la découverte de la violation des devoirs de service ou de fonction et en tout cas 5 ans après la dernière violation.
 Art. 136 (20) Sanctions disciplinaires
 Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravité :
 a) prononcé par la supérieure ou le supérieur hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
+
 b) prononcée par la conseillère ou le conseiller d'Etat chargé du département :
 2° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 137 (20) Procédure
@@ -1275,6 +1263,7 @@ l'objet d'une rétribution mensuelle ont droit à une indemnité se substituant 
 Chapitre III(20) Fin des rapports de service
 Art. 149 (20) Fin des rapports de service
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
+
 2 Le contrat est révocable en tout temps par les deux parties avec effet immédiat.
 
 Chapitre IV(20) Voie judiciaire
@@ -1347,11 +1336,11 @@ Art. 162 (20) Composition et organisation
 représentants du corps enseignant.
 2 Elle est présidée par la conseillère ou le conseiller d’Etat chargé du département ou à défaut par sa représentante ou son représentant.
 3 La commission s’organise librement. Elle peut, en particulier, créer des sous-commissions, présidées par l’un de ses membres et recourir au service d’autres fonctionnaires en qualité
-
 d’experts.
 4 Le secrétariat de la commission est assuré par le département.
 Art. 163 (20) Décharge
 Les membres de la commission paritaire sont mis au bénéfice d’une décharge pour l’exercice de leur mandat.
+
 Art. 164 (20) Durée, désignation, élection
 1 La commission paritaire est constituée pour une durée de 5 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonction le 1 er décembre suivant.(41)
 2 Sur proposition du département, le Conseil d’Etat nomme par arrêté les membres de la commission paritaire.
@@ -1394,14 +1383,14 @@ RSG
 
 Intitulé
 
-B 5 10.04
-
-R fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes
-écoles
-
 Date
 Entrée en
 d'adoption vigueur
+
+B 5 10.04
+
+R fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B
+
 12.06.2002 01.09.2002
 
 a. ad 28/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale et les
@@ -1519,3 +1508,8 @@ a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7, 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 9
 n.t. : 1B/2, 1B/4, 5A, 7A/2, 7B/5, 7B/7, 7C/3, 40B/2, chap. I du titre II, 42, 43, 44, 46/2, 47/1 phr. 1, 49/1, 51A (note), 51A/1, 56/1c, 62/2, 67/1, 70/2c, 70/2e, 70/3, 76, 78, 80/1,
 85/1, 88/1, 88/2c, 88/2e, 88/3, 93, 95, 97/1, 111/1, 111/4, 113/1, 114/1, 117/2e, 117/3, 124, 127/1, 129, 132/2e, 132/4, 138, 141/1, 143, titre X, 152/1;
 a. : 6°cons., 51, 77, 94, 123
+44. n.t. : 7B/3, 7B/4, 7B/5, 7B/6, 7B/7, 7B/8;
+22.06.2016 29.08.2016
+a. : 7B/9, 7B/10
+45. n.t. : intitulé du règlement, 1/c 2°, 1A (note), 1A phr. 1, 1A/a, 49/1, 84
+27.07.2016 29.08.2016
