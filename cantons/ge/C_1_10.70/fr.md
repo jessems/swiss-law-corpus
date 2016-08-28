@@ -1,212 +1,578 @@
 ---
 jurisdiction: "GE"
 number: "C 1 10.70"
-title: "Règlement relatif à la formation « école du degré diplôme » à l’école de culture générale"
+title: "Règlement relatif à l’école de culture générale"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/175254/fr"
+version: "2016-08-29"
+source: "https://www.lexfind.ch/tolv/175255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31404"
 format: "pdf"
 ---
 
-Règlement relatif à la formation « école du degré
-diplôme » à l’école de culture générale
-(REDD)
+Règlement relatif à l’école de culture générale
+(RECG)
 
 C 1 10.70
 
 Tableau historique
-du 8 mai 2002
-(Entrée en vigueur : 16 mai 2002)
+du 29 juin 2016
+(Entrée en vigueur : 29 août 2016)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu le concordat intercantonal sur la coordination scolaire, du 14 décembre 1970;
-vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’études, adopté par la conférence suisse des directrices et directeurs cantonaux de l’instruction publique le 18
-février 1993;
-vu les directives pour la reconnaissance des diplômes d’écoles du degré diplôme, approuvées par la conférence suisse des directrices et directeurs cantonaux de l’instruction publique
-le 11 juin 1987;
-vu la loi sur l’instruction publique, du 17 septembre 2015; (4)
-vu les plans d’études-cadre des écoles du degré diplôme, approuvés par le comité de la conférence suisse des directrices et directeurs cantonaux de l’instruction publique le 2
-septembre 1988;
-vu le règlement de l’enseignement secondaire, du 14 octobre 1998,
+vu le règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique concernant la reconnaissance des certificats délivrés par les écoles de culture générale, du
+12 juin 2003;
+vu la loi sur l'instruction publique, du 17 septembre 2015;
+vu le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016,
 arrête :
 
-Chapitre I Dispositions générales
+Titre I Dispositions générales
 Art. 1 Principe et but
-1 Le règlement de la formation « école du degré diplôme » dispensée à l’école de culture générale fixe les dispositions régissant l’admission et la promotion des élèves, les conditions
-d’examens et d’obtention des titres.
-2 Cette formation donne accès à des écoles professionnelles de niveau tertiaire non universitaire, notamment dans les domaines de la santé, du social et de l’éducation.
-3 Elle fait suite au 9 e degré de la scolarité obligatoire et comprend 3 degrés numérotés de 1 à 3 (du 10 e au 12 e degré de scolarité).
-4 Durant la formation, l’orientation scolaire et professionnelle est assurée de façon continue, en particulier par :
-a) l’observation des progrès et de l’attitude de l’élève;
-b) des informations données sur les études, les professions et leurs exigences;
-c) des entretiens entre l’élève, la maîtresse ou le maître de groupe, la famille de l’élève mineur, les conseillères et les conseillers d’orientation et la direction;
-d) des cours, des stages ou des ateliers spécifiques organisés à l’intention des élèves;
-e) des stages et des visites organisés par l'office pour l'orientation, la formation professionnelle et continue, en collaboration avec la direction de l’école. (2)
-Art. 2 Structure générale
-1 L’école de culture générale est constituée des établissements dispensant une formation « école du degré diplôme ». Elle comprend :
-a) une formation à plein temps, qui dispense un enseignement théorique et pratique durant trois années;
-b) une formation pour adultes qui dispense un enseignement théorique et pratique permettant l’obtention du diplôme de culture générale ou des attestations de formation
-complémentaire; les dispositions y relatives figurent au chapitre V du présent règlement.
-2 Conformément au règlement de l’enseignement secondaire, la conférence des directrices et directeurs, des directrices et directeurs adjoints assure la coordination de la formation
-« école du degré diplôme ».
-Art. 3 Organisation des disciplines d’enseignement
-1 L’école de culture générale dispense un enseignement dans des disciplines qui sont réparties en disciplines obligatoires et en disciplines à choix. Ce choix est fonction des goûts des
-élèves, de leurs aptitudes et de leurs projets professionnels.
-2 Certaines disciplines peuvent comporter des niveaux ou des orientations qui se distinguent par le rythme, le contenu ou les objectifs d’enseignement.
-3 Les disciplines sont regroupées dans les huit disciplines de base suivantes :
-a) français;
+1 Le présent règlement fixe les règles régissant l'organisation de la formation à l'école de culture générale, l’admission et la promotion des élèves ainsi que les conditions d’examens et
+d’obtention des certificats.
+2 La formation à l’école de culture générale prépare aux filières d'études du degré tertiaire B.
+3 L’école de culture générale est une école du degré secondaire II qui :
+a) dispense une formation générale approfondie;
+b) offre des disciplines en relation avec les domaines professionnels suivants : arts et design, communication et information, musique, pédagogie, santé et travail social;
+c) accompagne l'élève dans l'élaboration d'un projet professionnel.
+4 Les écoles de culture générale délivrent un certificat d'école de culture générale donnant accès à certaines filières d’études du degré tertiaire B ainsi qu’un certificat de maturité
+spécialisée donnant accès à certains domaines et filières des hautes écoles spécialisées et des hautes écoles pédagogiques.
+Art. 2 Terminologie
+1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique indifféremment aux femmes et aux hommes.
+2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant légal.
+Art. 3 Structure générale
+L’école de culture générale est constituée des établissements dispensant une formation de culture générale approfondie. Elle comprend :
+a) une année préparatoire pour les élèves ne remplissant pas les conditions d'admission en première;
+b) une formation à plein temps, de 3 ans, qui dispense un enseignement théorique et pratique menant au certificat de culture générale;
+c) une formation pour adultes qui dispense un enseignement théorique et pratique permettant l’obtention d'un certificat de culture générale et fait l'objet d'un règlement ad hoc;
+d) une formation complémentaire aux certificats de l'école de culture générale menant à un certificat de maturité spécialisée.
+
+Titre II Ecole de culture générale à plein temps
+Chapitre I Organisation des formations
+Art. 4 Durée des formations
+1 La formation à l’école de culture générale fait suite à la 11 e année de la scolarité obligatoire et dure 3 ans jusqu’à l’obtention du certificat de culture générale.
+2 La formation menant au certificat de maturité spécialisée dure, en fonction des orientations, de 20 à 40 semaines. Celle-ci s'accomplit après l'obtention du certificat de culture
+générale.
+Art. 5 Formation générale
+1 L'école de culture générale dispense un enseignement dans les domaines d'étude suivants :
+a) langues et communication;
 b) mathématiques;
-c) langues;
-d) sciences expérimentales;
-e) sciences humaines;
-f) arts;
-g) gestion - économie pratique;
-h) éducation physique.
-4 L’organisation des disciplines d’enseignement pour la formation « école du degré diplôme » pour adultes est précisée à l’article 20 du présent règlement.
+c) sciences expérimentales;
+d) sciences humaines;
+e) activités artistiques;
+f) sport.
+2 L’école de culture générale dispense un enseignement dans des disciplines qui sont réparties en disciplines obligatoires et en disciplines à choix. Ce choix est fonction des projets
+professionnels des élèves, de leurs aptitudes et de leurs goûts.
+3 Les formations proposées à l’école de culture générale se rapportent aux domaines professionnels ou aux filières d’études suivants :
+a) arts et design;
+b) communication et information;
+c) musique;
+d) pédagogie;
+e) santé;
+f) travail social.
+Art. 6 Stage pratique intra-certificat
+Un stage pratique extrascolaire de 2 semaines au minimum, placé sous la responsabilité d'un professionnel qualifié et validé par l'école, est obligatoire pendant la formation menant au
+certificat de l'école de culture générale.
+Art. 7 Travail personnel de certificat
+1 Un travail personnel de certificat (ci-après : travail personnel) préparé et présenté pendant la formation est obligatoire.
+2 Le travail personnel permet à l'élève de démontrer sa capacité à mener et à présenter de façon autonome une recherche approfondie dans les domaines d’études de la formation
+générale ou dans le domaine professionnel envisagé.
+3 Il s'étend sur 1 année et est suivi par un ou plusieurs enseignants.
+4 Il fait l'objet d'une évaluation chiffrée.
 
 Chapitre II Conditions d’admission
-Art. 4 (1) Admission au 10 e degré pour les élèves provenant du cycle d’orientation
-Pour les années 2003-2004 et 2004-2005, les conditions et modalités d'admission au 10 e degré sont régies par les articles 13 et 16 du règlement de l'enseignement secondaire et les
-directives internes établies par les directions générales du cycle d'orientation et de l'enseignement secondaire postobligatoire, approuvées par le conseiller ou la conseillère d'Etat
-responsable du département de l'instruction publique, de la culture et du sport (3) (ci-après : département).
-Art. 5 Admission dans les classes du 10 e degré pour les élèves qui ne sont pas issus d’une école publique suisse
-1 Les élèves qui ne sont pas issus d’une école publique suisse, ou ceux qui proviennent d’autres filières que celles mentionnées dans les conditions d’admission de l’école, sont soumis
-à des examens d’admission en français, en mathématiques et, le cas échéant, dans la ou les langues vivantes dont ils désirent poursuivre l’étude; ils doivent avoir accompli avec succès
-l’équivalent de 9 années de scolarité obligatoire.
+Art. 8 Limite d'âge
+En principe, pour entrer en formation à l'école de culture générale, un élève ne peut avoir plus de 2 années d’avance ou de retard sur l’âge de référence pour le degré scolaire
+concerné.
+Art. 9 Admission en année préparatoire des élèves provenant de 11 e année du cycle d'orientation
+1 Sont admis en année préparatoire les élèves issus de 11 e année du cycle d'orientation :
+a) non promus de section littéraire et scientifique;
+b) non promus de section langues vivantes et communication et qui obtiennent une moyenne des disciplines principales égale ou supérieure à 3,5;
+c) promus de section communication et technologie.
+2 Les élèves non francophones n'ont pas accès à l'année préparatoire.
+Art. 10 Admission en 1 re année des élèves provenant de 11 e année du cycle d'orientation
+Sont admis en 1 re année les élèves issus de 11 e année du cycle d'orientation :
+a) promus de section littéraire et scientifique;
+b) non promus de section littéraire et scientifique avec un total en français, mathématiques et allemand ou anglais supérieur ou égal à 9,0;
+c) promus de section langues vivantes et communication;
+d) promus de section communication et technologie avec une moyenne des disciplines principales égale ou supérieure à 4,5.
+Art. 11 Admission dans les classes de 1 re année pour les élèves qui ne sont pas issus d’une école publique suisse
+
+1 Les élèves qui ne sont pas issus d'une école publique suisse sont soumis à des examens d'admission de français, d’allemand, d’anglais et de mathématiques.
 2 Les élèves issus des écoles privées genevoises membres de l'Association genevoise des écoles privées sont dispensés des examens d'admission, s'ils sont promus dans l'école
-privée.(1)
-3 Demeurent réservées les dispositions concernant les élèves non francophones. (1)
-Art. 6 Admission dans les classes des 11 e et 12 e degrés de l’école de culture générale
-Pour être admis dans les classes des 11 e et 12e degrés d’un établissement de l’école de culture générale, les élèves qui n’y ont pas accompli l’année précédente doivent réussir des
-examens d’admission ou satisfaire aux conditions de transfert édictées par la direction générale de l’enseignement secondaire postobligatoire. S’ils proviennent promus d’une école de
-même type, reconnue par la conférence suisse des directrices et directeurs cantonaux de l’instruction publique, ils sont dispensés d’examens d’admission. Ces élèves peuvent être
-astreints à suivre des cours de rattrapage en fonction de la formation suivie préalablement.
-Art. 7 Admission d’élèves suisses de retour de l’étranger
-Les directions peuvent accorder des dispenses d’examens aux élèves suisses rentrés de l’étranger s’ils possèdent les connaissances jugées suffisantes pour suivre l’enseignement.
-Art. 8 Appréciation des examens d’admission
-Les examens d’admission sont appréciés par des notes exprimées à l’entier ou à la demie selon l’échelle de notes définie dans le règlement de l’enseignement secondaire.
+privée.
+3 Demeurent réservées les dispositions concernant les élèves non francophones.
+Art. 12 Admission dans les classes de 2 e et 3 e années
+1 Pour être admis dans les classes des 2 e et 3 e années d'un établissement de l'école de culture générale, les élèves qui n'y ont pas accompli l'année précédente doivent :
+a) satisfaire aux conditions de transfert prévues à l'article 33 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016;
+b) être promus d'une école de même type, reconnue par la Conférence suisse des directeurs cantonaux de l'instruction publique.
+2 Peuvent être admis en 2 e année les élèves issus de 11 e année au cycle d'orientation promus de section littéraire et scientifique avec une moyenne générale et une moyenne de
+français et de mathématiques égale ou supérieure à 5,0, et :
+a) une moyenne en arts visuels égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle arts;
+b) une moyenne en allemand et en anglais égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle communication et information;
+c) une moyenne en physique égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle santé;
+d) une moyenne en géographie et en histoire égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle socio-éducative.
+3 Peuvent également être admis en 2 e année les élèves qui réussissent des examens d'admission en français, mathématiques et dans 2 des langues suivantes : allemand, italien ou
+anglais.
+4 Un élève ne peut pas entrer en classe terminale par le biais d'un examen d'admission.
+Art. 13 Admission d’élèves suisses de retour de l’étranger
+La direction générale de l'enseignement secondaire II, sur préavis de la conférence des directeurs de l’école de culture générale, peut accorder des dispenses pour les examens
+d’admission aux élèves suisses rentrés de l'étranger s'ils possèdent les connaissances suffisantes pour suivre l'enseignement.
 
-Chapitre III Conditions de promotion
-Art. 9 Notes
-1 Toutes les disciplines d’enseignement font l’objet d’une évaluation fondée sur l’échelle de notes définie dans le règlement de l’enseignement secondaire.
-2 Pour chaque discipline, la note annuelle est la moyenne, établie au dixième, de toutes les notes de période et le cas échéant de la note d’une ou des épreuves trimestrielles ou
-semestrielles.
-Art. 10 Conditions de promotion
-1 La promotion est décidée sur la base des cours suivis, des moyennes d’année et des épreuves trimestrielles.
-2 Est promu l’élève qui :
-a) obtient une moyenne annuelle finale égale ou supérieure à 4,0 pour chacune des disciplines de base, quels que soient le niveau et le type de cours de langue suivi;
+Chapitre III Essai
+Art. 14 Essai
+1 Un élève est soumis à un essai d'une durée d'un semestre lors d’une admission en 1 re et en 2 e années, lors d’une promotion par dérogation ou lors d’un redoublement.
+2 La situation de l’élève au bénéfice d’un essai est examinée par la direction de l’établissement et les maîtres qui enseignent à cet élève à la fin de la période.
+3 En cas de non-promotion, la direction peut imposer une réorientation de l’élève.
+4 La période d'essai peut exceptionnellement être prolongée d'un semestre. En cas de non-promotion au terme de cette seconde période d'essai, l'élève ne peut pas prétendre à l'octroi
+d'une dérogation ou d'un redoublement.
 
-b) n’a aucune moyenne annuelle de cours inférieure à 2,5.
-3 Est promu par compensation l’élève qui a une note comprise entre 3,0 et 3,9 dans une discipline de base s'il remplit une des deux conditions suivantes :
-a) la note insuffisante est compensée par une note égale ou supérieure à 4,5 dans trois autres disciplines de base;
-b) la note est compensée par une note égale ou supérieure à 4,5, lorsque la discipline de base insuffisante est l’anglais niveau S ou les mathématiques niveau A.
-4 La compensation ne peut s’appliquer que s’il n’y a pas plus de trois moyennes annuelles de cours entre 3,5 et 3,9, ou une moyenne annuelle entre 2,5 et 3,4 et une autre entre 3,5 et
-3,9.
-5 La promotion par dérogation, le redoublement ou l’essai éventuels sont régis par le règlement de l’enseignement secondaire.
+Chapitre IV Conditions de promotion
+Art. 15 Notes
+1 Toutes les disciplines d’enseignement font l’objet d’une évaluation fondée sur l’échelle de notes définie dans le règlement de l’enseignement secondaire II et tertiaire B, du 29 juin
+2016.
+2 L’année scolaire étant divisée en périodes, la note pour une période d’enseignement est établie au dixième et représente une moyenne de plusieurs travaux significatifs effectués
+durant cette période.
+3 Pour chaque discipline d’enseignement, la note annuelle est la moyenne arithmétique, établie au dixième, des notes de chacune des périodes d’enseignement et des épreuves de fin
+d'année dans les disciplines concernées en 1 re et 2 e années.
+4 La moyenne générale est la moyenne arithmétique, établie au dixième, de l’ensemble des notes annuelles.
+Art. 16 Disciplines d’enseignement en préparatoire
+Les disciplines ou domaines d’enseignement en année préparatoire sont les suivants :
+a) français;
+b) mathématiques;
+c) langue seconde 1 : allemand ou anglais;
+d) langue seconde 2 : allemand ou anglais;
+e) sciences expérimentales;
+f) sciences humaines;
+g) arts et informatique;
+h) sport.
+Art. 17 Promotion à l'issue de l'année préparatoire
+1 Est admis en 1 re année l’élève, issu de l'année préparatoire à l'école de culture générale, qui obtient la note annuelle de 4,0 au moins pour chacune des 8 disciplines
+d’enseignement.
+2 Est admis par tolérance l’élèvedont les résultats satisfont aux conditions suivantes :
+a) une moyenne générale égale ou supérieure à 4,0;
+b) au maximum 2 notes inférieures à 4,0;
+c) la moyenne de français ou la moyenne de mathématiques égale ou supérieure à 4,0;
+d) un total de 16,0 pour les quatre disciplines suivantes : français, mathématiques, allemand et anglais (12,0 pour les élèves sans allemand).
+3 Demeurent réservées les dispositions concernant la promotion par dérogation, définies à l'article 30 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
+Art. 18 Disciplines d’enseignement en 1 re année
+Les disciplines ou domaines d’enseignement en 1 re année sont les suivants :
+a) français;
+b) mathématiques;
+c) langue seconde 1 : allemand, italien ou anglais;
+d) langue seconde 2 : allemand, italien ou anglais;
+e) sciences expérimentales;
+f) sciences humaines;
+g) arts et informatique;
+h) sport.
+Art. 19 Disciplines faisant l'objet d'une épreuve de fin d'année
+1 Les disciplines faisant l'objet d'une épreuve écrite de fin d'année en 1 re année sont les suivantes :
+a) français;
+b) mathématiques;
+c) langue seconde 1 : allemand, italien ou anglais;
+d) langue seconde 2 : allemand, italien ou anglais.
+2 Seuls les élèves qui ont suivi régulièrement les cours de l'année sont admis aux épreuves de fin d'année.
+Art. 20 Conditions de promotion de 1 re en 2 e année
+1 Est promu l’élève qui obtient la note annuelle de 4,0 au moins pour chacune des 8 disciplines d’enseignement.
+2 Est promu par tolérance l’élèvedont les résultats satisfont aux conditions suivantes :
+a) une moyenne générale égale ou supérieure à 4,0 pour les disciplines décrites à l'article 18;
+b) au maximum 2 notes inférieures à 4,0 parmi les disciplines décrites à l'article 18;
+c) la somme des écarts à 4,0 des notes insuffisantes, parmi les notes de disciplines décrites à l'article 18 ne doit pas dépasser 1,5.
+3 Restent réservées les dispositions concernant la promotion par dérogation, définies à l'article 30 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
+Art. 21 Disciplines communes d’enseignement en 2 e année
+1 Les disciplines fondamentales communes à toutes les options spécifiques préprofessionnelles en 2 e année sont les suivantes :
+a) français;
+b) mathématiques;
+c) langue seconde 1 : allemand ou italien ou anglais;
+d) langue seconde 2 : allemand, italien ou anglais;
 
-Chapitre IV Obtention du diplôme
-Art. 11 Disciplines faisant l’objet d’un examen de diplôme
-1 Les disciplines suivantes font obligatoirement l’objet d’un examen de diplôme : français, mathématiques, une langue vivante, une science expérimentale, civisme et économie
-nationale, philosophie.
-2 L’élève est également soumis à des examens de diplôme dans différentes options spécifiques à son plan d’études.
-3 L’organisation et le contrôle des examens de diplôme sont communs aux deux établissements, dans le but de garantir l’équivalence des titres délivrés.
-4 Selon les disciplines, les examens peuvent être écrits, oraux et/ou pratiques.
-Art. 12 Sessions d’examens
-Les examens de diplôme ont lieu en deux sessions, l’une après le 1 er semestre, l’autre en fin d’année.
-Art. 13 Admissibilité
-Seuls les élèves qui ont suivi régulièrement les cours de la dernière année sont admis aux examens de diplôme.
-Art. 14 Examens
-En vue d’assurer une égalité de traitement entre les élèves, les questions d’examen sont préparées par chaque maîtresse ou maître examinateur ou par le collège des maîtresses et
-maîtres examinateurs et sont approuvées préalablement par la direction de l’établissement.
-Art. 15 Absence et fraude lors des examens de diplôme
-1 Toute absence sans motif reconnu valable entraîne l’annulation du travail au cours duquel elle a eu lieu (note 1).
-2 Toute fraude ou tentative de fraude lors des examens de diplôme entraîne l’annulation de la session.
-Art. 16 Critères de réussite
-1 L’attribution du diplôme est décidée sur la base des cours suivis, des moyennes d’année calculées au dixième et des examens de diplôme.
-2 Le diplôme est délivré à l’élève de 3 e année qui :
-a) obtient une moyenne annuelle finale égale ou supérieure à 4,0 pour chacune des disciplines de base, quels que soient le niveau ou l’orientation des cours suivis;
-b) n’a aucune moyenne annuelle de cours inférieure à 2,5.
-3 Un élève peut avoir une note comprise entre 3,0 et 3,9 dans une seule discipline de base s’il remplit une des deux conditions suivantes :
-a) la note insuffisante est compensée par une note égale ou supérieure à 4,5 dans deux autres disciplines de base;
-b) la note est compensée par une note égale ou supérieure à 4,5 dans une autre discipline de base, pour autant que cette discipline compensatoire soit composée d’au moins
-deux enseignements, ou qu’il s’agisse du français, des mathématiques ou d’une langue.
-4 La compensation ne peut s'appliquer que s’il n’y a pas plus de trois moyennes annuelles de cours entre 3,5 et 3,9, ou une moyenne annuelle entre 2,5 et 3,4 et une autre entre 3,5 et
-3,9.
-Art. 17 Attribution du diplôme
-1 La directrice ou le directeur, sur proposition du conseil de diplôme siégeant à huis clos, décide de l’attribution des diplômes.
-2 Font partie de droit du conseil de diplôme la maîtresse ou le maître de groupe/classe, les maîtresses et maîtres qui ont attribué au moins une note prise en compte pour l’attribution
-du diplôme.
-3 En cas de vote, toutes les disciplines d’enseignement ont le même poids.
+e) sport.
+2 L'élève choisit, de plus, une discipline à option en lien avec son domaine d'étude.
+Art. 22 Disciplines d’enseignement relatives à l’option spécifique préprofessionnelle arts
+1 Les disciplines fondamentales supplémentaires sont les suivantes :
+a) sciences expérimentales 1 : chimie, physique, biologie ou science et environnement;
+b) sciences expérimentales 2 : chimie, physique, biologie ou science et environnement;
+c) histoire ou géographie;
+d) civisme et économie.
+2 Les disciplines spécifiques préprofessionnelles sont les suivantes :
+a) histoire de l'art;
+b) atelier 1;
+c) atelier 2.
+Art. 23 Disciplines d’enseignement relatives à l’option spécifique préprofessionnelle communication et information
+1 Les disciplines fondamentales supplémentaires sont les suivantes :
+a) sciences expérimentales 1 : chimie, physique, biologie ou science et environnement;
+b) sciences expérimentales 2 : chimie, physique, biologie ou science et environnement;
+c) histoire ou géographie;
+d) civisme et économie;
+e) arts.
+2 Les disciplines spécifiques préprofessionnelles sont les suivantes :
+a) système d'information I (informatique et web);
+b) économie I (économie et marketing).
+Art. 24 Disciplines d’enseignement relatives à l’option spécifique préprofessionnelle santé
+1 Les disciplines fondamentales supplémentaires sont les suivantes :
+a) histoire ou géographie;
+b) civisme et économie;
+c) arts.
+2 Les disciplines spécifiques préprofessionnelles sont les suivantes :
+a) physique;
+b) chimie;
+c) biologie.
+Art. 25 Disciplines d’enseignement relatives à l’option spécifique préprofessionnelle socio-éducative
+1 Les disciplines fondamentales supplémentaires sont les suivantes :
+a) sciences expérimentales 1 : chimie, physique, biologie ou science et environnement;
+b) sciences expérimentales 2 : chimie, physique, biologie ou science et environnement;
+c) arts.
+2 Les disciplines spécifiques préprofessionnelles sont les suivantes :
+a) sciences humaines et sociales Ia (géographie);
+b) sciences humaines et sociales Ib (histoire);
+c) éléments juridiques et politiques I (droit).
+Art. 26 Disciplines faisant l'objet d'une épreuve de fin d'année
+1 Les disciplines faisant l'objet d'une épreuve écrite ou orale de fin d'année en 2 e année sont les suivantes :
+a) français;
+b) mathématiques;
+c) langue seconde 1 : allemand, italien ou anglais;
+d) langue seconde 2 : allemand, italien ou anglais;
+e) chaque discipline de l'option spécifique préprofessionnelle.
+2 Seuls les élèves qui ont suivi régulièrement les cours de l'année sont admis aux épreuves de fin d'année.
+Art. 27 Conditions de promotion de 2 e année en 3 e année
+1 Est promu l’élève qui obtient la note annuelle de 4,0 au moins pour chacune des disciplines communes d’enseignement décrites à l'article 21 et pour chacune des disciplines de
+l'option spécifique préprofessionnelle choisie décrites aux articles 22 à 25.
+2 Est promu par tolérance l’élèvedont les résultats satisfont aux conditions suivantes :
+a) une moyenne générale égale ou supérieure à 4,0 pour l'ensemble des disciplines décrites aux articles 21 à 25;
+b) au maximum 3 notes inférieures à 4,0;
+c) la somme des écarts à 4,0 des notes insuffisantes ne doit pas dépasser 1,5.
+3 Restent réservées les dispositions concernant la promotion par dérogation, définies à l'article 30 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
+Art. 28 Obtention d'un certificat annuel
+Un certificat est décerné au terme des 1 re et 2 e années aux élèves promus sans tolérance ni dérogation qui obtiennent une moyenne générale annuelle égale ou supérieure à 5,0.
 
-Chapitre V Formation « école du degré diplôme » pour adultes
-Art. 18 Buts
-1 La formation « école du degré diplôme » pour adultes a pour but :
-a) de rendre possible – pour des personnes qui ont interrompu leurs études secondaires – l’acquisition des connaissances nécessaires à l’obtention du diplôme de l’école de
+Chapitre V Examens finaux et obtention du certificat de l’école de culture générale
+Art. 29 Disciplines ou travaux communs d'enseignement comptant pour le certificat de l’école de culture générale
+Les disciplines dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
+a) français;
+b) langue seconde 1 : allemand, italien ou anglais;
+c) mathématiques;
+d) philosophie;
+e) sport;
+f) travail personnel;
+g) discipline à option en lien avec un domaine d'étude.
+Art. 30 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle arts comptant pour le certificat de l’école de culture générale
+1 Les disciplines générales dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
+a) langue seconde 2 : allemand, italien ou anglais (note de 2 e );
+b) sciences humaines (note moyenne de 2 e );
+c) sciences expérimentales (note moyenne de 2 e ).
+2 Les disciplines spécifiques dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
+a) atelier 1;
+b) atelier 2;
+c) histoire de l'art;
+d) atelier interdisciplinaire;
+e) approfondissement artistique.
+Art. 31 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle communication et information comptant pour le certificat de l'école de culture générale
+1 Les disciplines générales dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
+a) sciences humaines (note moyenne de 2 e );
+b) sciences expérimentales (note moyenne de 2 e );
+c) arts (note de 2 e ).
+2 Les disciplines spécifiques dont les notes comptent pour le certificat de l'école de culture générale sont les suivantes :
+a) économie II (gestion et comptabilité);
+b) langue seconde 2 : allemand, italien ou anglais;
+c) atelier langue seconde 2 : allemand, italien ou anglais;
+
+d) système d'information II (multimédia);
+e) sociologie des médias.
+Art. 32 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle santé comptant pour le certificat de l’école de culture générale
+1 Les disciplines générales dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
+a) langue seconde 2 : allemand, italien ou anglais (note de 2 e );
+b) sciences humaines (note moyenne de 2 e );
+c) arts (note de 2 e ).
+2 Les disciplines spécifiques dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
+a) biologie;
+b) chimie;
+c) physique;
+d) psychologie ou santé.
+Art. 33 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle socio-éducative comptant pour le certificat de l'école de culture générale
+1 Les disciplines générales dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
+a) langue seconde 2 : allemand, italien ou anglais (note de 2 e );
+b) sciences expérimentales (note moyenne de 2 e );
+c) arts (note de 2 e ).
+2 Les disciplines spécifiques dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
+a) sciences humaines et sociales II (géographie ou histoire);
+b) éléments juridiques et politiques II (politique et citoyenneté);
+c) économie politique;
+d) sociologie;
+e) psychologie.
+Art. 34 Disciplines faisant l’objet d’un examen final
+1 Le certificat de l'école de culture générale est obtenu dans l'une des options spécifiques préprofessionnelles suivantes : arts, communication et information, santé ou socio-éducative.
+2 Pour l’obtention du certificat de l’école de culture générale, des examens ont lieu dans les disciplines suivantes :
+a) français (écrit et oral);
+b) langue seconde 1 : allemand, italien ou anglais (écrit et oral);
+c) mathématiques (écrit);
+d) philosophie (oral).
+3 Des examens ont également lieu dans les disciplines suivantes :
+Option spécifique préprofessionnelle arts
+
+a) atelier 1 (pratique);
+b) atelier 2 (écrit ou oral);
+c) histoire de l’art (écrit).
+Option spécifique préprofessionnelle communication et information
+
+a) langue seconde 2 (oral);
+b) économie II : gestion et comptabilité (écrit);
+c) sociologie des médias (écrit).
+Option spécifique préprofessionnelle santé
+
+a) biologie (écrit);
+b) chimie (écrit);
+c) physique (écrit).
+Option spécifique préprofessionnelle socio-éducative
+
+a) économie politique (écrit);
+b) géographie ou histoire (écrit);
+c) psychologie (écrit).
+4 Les directives internes précisent les modalités des examens, en particulier en définissant leur date, leur nature, leur forme, leur durée et leur objet, ainsi que le rôle des jurés
+d’examens.
+Art. 35 Session d’examens
+1 La session d’examens finaux se déroule en fin d'année terminale.
+2 Certains examens peuvent être anticipés.
+Art. 36 Notes d’examens
+1 Les notes des maîtres et des jurés sont établies selon l’échelle de notes définie à l'article 27 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
+2 La note d’un examen est la moyenne arithmétique, établie au dixième, des notes du maître et du juré, puis arrondie au demi-point.
+3 La note d’examen est la moyenne arithmétique, établie au dixième, des notes des examens écrits et oraux.
+Art. 37 Notes du certificat de l'école de culture générale
+1 Le certificat de l'école de culture générale est délivré sur la base des notes obtenues au cours des 2 e et 3 e années.
+2 Pour les disciplines à examen, la note du certificat de l'école de culture générale est la moyenne arithmétique entre la note annuelle et la note d’examen.
+3 Pour les disciplines sans examen, la note du certificat de l'école de culture générale est la note annuelle obtenue durant la dernière année d’enseignement.
+4 En cas de transfert d’une autre filière vers l'école de culture générale, les notes des 2 e , 3 e et 4 e années peuvent être prises en compte pour l’obtention du certificat de l’école de
+culture générale, aux conditions définies dans la directive relative aux transferts édictée par la direction générale de l'enseignement secondaire II.
+Art. 38 Admissibilité
+Seuls les élèves qui ont suivi régulièrement les cours de la dernière année sont admis aux examens du certificat de l’école de culture générale.
+Art. 39 Examens
+1 En vue d’assurer une égalité de traitement entre les élèves, les questions d’examen sont préparées par les enseignants chargés du cours ou par une commission de rédaction des
+examens.
+2 Chaque examen est validé par la commission des examens présidée par la conférence des directeurs des écoles de culture générale.
+Art. 40 Critères de réussite pour l’obtention du certificat de l'école de culture générale
+1 La réussite du certificat de l'école de culture générale est subordonnée aux conditions cumulatives suivantes :
+a) une moyenne générale égale ou supérieure à 4,0 pour l'ensemble des disciplines décrites aux articles 29 à 33;
+b) au maximum 3 notes insuffisantes;
+c) la somme des écarts à 4,0 des notes insuffisantes ne doit pas dépasser 2,0.
+2 L'obtention du certificat de l'école de culture générale est conditionnée à la réussite du certificat et à la validation formelle du stage pratique intra-certificat.
+3 Le certificat de l'école de culture générale est délivré avec mention si la moyenne générale est égale ou supérieure à 5,0.
+Art. 41 Attribution du certificat de l'école de culture générale
+1 Le directeur, sur proposition de la conférence des maîtres siégeant à huis clos, décide de l'attribution des certificats de l’école de culture générale.
+2 Participent à la conférence les maîtres qui ont attribué une note prise en compte pour l'obtention du certificat de l’école de culture générale.
+3 Le certificat de l'école de culture générale ne peut être délivré par dérogation.
+
+Titre III Maturité spécialisée
+Chapitre I Dispositions générales
+Art. 42 Principes
+Le département de l’instruction publique, de la culture et du sport délivre un certificat de maturité spécialisée dans les orientations suivantes :
+a) arts et design;
+
+b) communication et information;
+c) musique;
+d) pédagogie;
+e) santé;
+f) travail social.
+Art. 43 But
+La maturité spécialisée atteste les connaissances, les savoir-faire et l’aptitude générale du titulaire à accéder à une formation professionnelle de degré tertiaire A dispensée dans une
+haute école spécialisée de son orientation ou une haute école pédagogique.
+Art. 44 Contenus généraux
+La maturité spécialisée comprend :
+a) le certificat de l'école de culture générale avec mention de l'option spécifique préprofessionnelle choisie;
+b) les prestations complémentaires au certificat de l'école de culture générale sous forme de stages, de pratiques individuelles et, selon le type de maturité spécialisée, de
+modules théoriques ou pratiques;
+c) le travail de maturité spécialisée dans le domaine professionnel choisi.
+
+Chapitre II Admission
+Art. 45 Admission
+1 L’admission à la formation qui mène au certificat de maturité spécialisée est subordonnée aux conditions cumulatives suivantes :
+a) l'obtention du certificat de l'école de culture générale dans l’option spécifique préprofessionnelle suivie;
+b) une moyenne annuelle minimale de 4,0 dans l'option spécifique préprofessionnelle choisie;
+c) le respect des conditions spécifiques à chaque orientation de maturité spécialisée décrites aux alinéas 2 à 7.
+Maturité spécialisée arts et design
+
+2 Pour être admis en maturité spécialisée arts et design l’élève doit préalablement avoir réussi le concours d’admission en année passerelle arts et design, organisé par le centre de
+formation professionnelle arts.
+Maturité spécialisée communication et information
+
+3 Pour être admis en maturité spécialisée communication et information, l’élève doit préalablement avoir atteint un niveau B1 certifié selon le cadre européen commun de référence
+(CECR) :
+a) en anglais pour l'informatique de gestion;
+b) en allemand, anglais ou italien pour l'information documentaire;
+c) en allemand et en anglais pour l'orientation tourisme.
+Maturité spécialisée musique
+
+4 Pour être admis en maturité spécialisée musique, l’élève doit préalablement :
+a) attester d’une pratique musicale de 5 à 10 ans;
+b) avoir réussi l’épreuve d’admission organisée en collaboration avec la Haute école de musique de Genève, constituée d’une audition de pratique instrumentale ou vocale ainsi
+que d’un entretien.
+Maturité spécialisée pédagogie
+
+5 Pour être admis en maturité spécialisée pédagogie, l'élève doit préalablement :
+a) avoir atteint une moyenne annuelle égale ou supérieure à 4,0 dans chacune des disciplines suivantes :
+– français,
+– mathématiques,
+– travail personnel,
+– en allemand et en anglais (lecture et expression) ou avoir attesté un niveau B1 certifié selon le cadre européen commun de référence (CECR);
+b) avoir validé un séjour linguistique dans un pays germanophone d'une durée d'au moins 6 semaines consécutives.
+Maturité spécialisée santé
+
+6 Pour être admis en maturité spécialisée santé, l'élève doit préalablement :
+a) avoir accompli 6 semaines de stage dans le domaine de la santé ou du social, dont au moins 4 semaines dans le domaine des soins, réalisées après l'obtention du certificat de
+l'école de culture générale et validées par les écoles de culture générale;
+b) rédiger un rapport de stage évalué suffisant par la commission ad hoc des écoles de culture générale.
+Maturité spécialisée travail social
+
+7 Pour être admis en maturité spécialisée travail social, l’élève doit préalablement :
+a) avoir accompli 8 semaines de stage dans le domaine du social au sens large réalisées après l'obtention du certificat de l'école de culture générale et validées par les écoles de
 culture générale;
-b) de proposer aux personnes qui ont obtenu leur diplôme ou un autre titre et qui souhaitent prendre une nouvelle orientation, un complément de formation selon les disciplines ou
-niveaux spécifiques exigés, avec la possibilité d’obtenir une attestation de l’école.
-2 A cet effet, l’école de culture générale comporte une section spécifique pour adultes dénommée « école de culture générale pour adultes ».
-Art. 19 Conditions d’admission
-1 Le niveau scolaire à l’admission doit être équivalent à celui de la fin de la scolarité obligatoire du système genevois.
-2 L’âge minimum requis est, en principe, de 20 ans.
-3 Les étudiantes et étudiants qui ont quitté une école secondaire ne peuvent être admis qu’après un délai d’une année, pendant laquelle ils doivent avoir exercé une activité
-professionnelle ou jugée similaire.
-Art. 20 Regroupement de l’enseignement
-L’enseignement est regroupé :
-a) en un tronc commun comprenant des enseignements dans les disciplines suivantes : français, langue(s) étrangère(s), mathématiques, sciences expérimentales, histoiregéographie, informatique, éducation artistique, éducation civique, économie pratique;
-b) en un choix de disciplines spécifiques à chacune des orientations préprofessionnelles auxquelles prépare l’école, à savoir les domaines de la santé, du social et de l’éducation.
-Art. 21 Système d’unités de valeurs capitalisables
-La formation à l’école de culture générale pour adultes est organisée selon un système d’unités de valeurs capitalisables qui permet :
-a) de prendre en compte toutes les connaissances déjà acquises par l’étudiante ou l’étudiant, soit sur présentation de diplômes admis par l’école, soit après avoir été évaluées
-par des tests d’équivalence;
-b) de planifier les études dans le temps, selon les dispositions et la situation personnelle de chaque étudiante ou étudiant.
-Art. 22 Durée des études
-1 La durée des études est fonction du niveau scolaire de l’étudiante ou de l’étudiant et des connaissances que l’étudiante ou l’étudiant a préalablement acquises dans les disciplines
-proposées par l’école.
-2 Elle est, en principe, de deux ans.
-Art. 23 Evaluation
-1 Les tests d’équivalence mentionnés à l’article 21, lettre a, sont appréciés par la mention « acquis » ou « non acquis », tout comme l’ensemble des examens.
-2 Seule la réussite d’un test d’équivalence, ou une équivalence accordée par l’école, dispense l’étudiante ou l’étudiant de suivre le cours correspondant.
-Art. 24 Présentation à l’examen
-Toute étudiante ou tout étudiant inscrit à un cours doit se présenter à l’examen correspondant dès la fin de la période de cours. La direction peut autoriser un report de l’examen à la
-session suivante sur la base d’une demande écrite et motivée de l’intéressé.
-Art. 25 Répétition d’examen, échec éliminatoire
-En cas d’examen non acquis, une étudiante ou un étudiant a le droit de se présenter une deuxième fois à un examen pour une même discipline. Un deuxième échec est éliminatoire.
-Art. 26 Réinscription à un cours
-Lorsque des circonstances exceptionnelles le justifient et sur demande expresse de l’intéressé, la direction peut autoriser l’étudiante ou l’étudiant en échec définitif de se réinscrire à un
-cours.
-Art. 27 Fréquentation scolaire
-Sauf cas de force majeure, les étudiantes et étudiants sont tenus à la fréquentation régulière des cours et des travaux pratiques.
+b) rédiger un rapport de stage évalué suffisant par la commission ad hoc des écoles de culture générale;
+c) avoir conclu un contrat de stage de 20 semaines au minimum avec une institution du domaine social.
 
-Art. 28 Conditions d’obtention du diplôme
-1 Le diplôme est décerné à toute étudiante ou tout étudiant ayant capitalisé le nombre d’unités de valeur exigé pour l’orientation choisie.
-2 La capitalisation des unités de valeur suppose la réussite des examens finals pour chaque unité d’enseignement ou l’obtention d’une équivalence pour une unité d’enseignement.
-Art. 29 Libellé du diplôme de culture générale
-1 Les étudiantes et étudiants qui remplissent les conditions prévues à l’article 28 reçoivent le diplôme de culture générale signé par la conseillère ou le conseiller d’Etat responsable du
-département(3) et par la directrice ou le directeur de l’école.
-2 Sont mentionnées toutes les unités de valeur acquises par l’étudiante ou l’étudiant.
-Art. 30 Attestation
-En cas de non-obtention du diplôme ou lorsque l’étudiante ou l’étudiant prépare un complément de formation, une attestation peut être fournie par la direction de l’école de culture
-générale pour adultes, pour chaque unité d’enseignement réussie par l’étudiante ou l’étudiant dans le cadre de ses études au sein de l’école.
+Chapitre III Organisation
+Art. 46 Stages et prestations complémentaires
+Maturité spécialisée arts et design
 
-Chapitre VI Dispositions finales et transitoires
-Art. 31 Règlement interne de l’école
-Le règlement interne, commun aux établissements de l’école de culture générale, complète le présent règlement.
-Art. 32 Normes transitoires intercantonales et/ou fédérales
-1 Dans l'attente des normes de la Conférence suisse des directrices et directeurs cantonaux de l'instruction publique définissant les conditions d'obtention du titre décerné par les
-écoles, le département édicte des dispositions transitoires concernant :
-– l'organisation des disciplines d'enseignement;
-– les conditions de promotion;
-– les disciplines faisant l'objet d'un examen de diplôme;
-– les critères de réussite. (1)
-2 Afin d'assurer que les élèves remplissent les conditions d'admission dans certaines filières des hautes écoles spécialisées (HES), selon des normes transitoires intercantonales et/ou
-fédérales, des dispositions du département, dérogeant au présent règlement, peuvent être adoptées à titre transitoire. (1)
-3 Les dispositions transitoires du département doivent, avant leur entrée en vigueur, être approuvées par la conseillère ou le conseiller d'Etat chargé du département. (1)
-Art. 33 Clause abrogatoire
-Le règlement de l’école de culture générale, du 14 juillet 1976, est abrogé.
-Art. 34 Entrée en vigueur
-Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+1 Les prestations complémentaires comprennent des cours de formation générale et des ateliers professionnels spécifiques dispensées dans le cadre de l'année passerelle arts et
+design du centre de formation professionnelle arts.
+Maturité spécialisée communication et information
+
+2 Les prestations complémentaires comprennent :
+a) pour la filière information documentaire, des stages d’une durée totale de 40 semaines à 80%, divisibles en stages d’au moins 10 semaines effectués dans le même lieu, ainsi
+que des cours dispensés par la Haute école de gestion de Genève;
+b) pour la filière informatique de gestion, des cours et des ateliers de pratique professionnelle dispensés dans le cadre de l’année passerelle de l’école supérieure d’informatique
+de gestion;
+c) pour la filière tourisme :
+1° 24 semaines de stages encadrés, dont 12 au minimum dans le même lieu, ainsi qu’un module théorique dispensé par la Haute école de gestion du Valais,
+2° 12 semaines de séjour dans une région linguistique correspondant à l'une des langues cibles de la maturité spécialisée (allemand et/ou anglais) validées, par un
+employeur ou une institution qui atteste d'une activité dans la langue cible,
+3° préparation à la certification de niveau B2 dans au moins une des langues cibles de la maturité spécialisée (allemand et/ou anglais).
+Maturité spécialisée musique
+
+3 Les prestations complémentaires comprennent :
+a) 2 projets de stages semestriels, validés par la Haute école de musique;
+b) des cours complémentaires individuels dispensés par un professeur de la Haute école de musique, d’un 1 er instrument ou de la voix et d’un 2 e instrument ou de pose de la
+voix;
+c) de cours complémentaires semi-collectifs de solfège, d’écriture et d’analyse musicales, dispensés par un professeur de la Haute école de musique.
+Maturité spécialisée pédagogie
+
+4 Les prestations complémentaires comprennent :
+a) pour le 50% du temps d'étude hebdomadaire, un cours préparatoire obligatoire d'une durée de 32 semaines, réparti comme suit :
+– français,
+– allemand,
+– mathématiques,
+– sciences expérimentales (biologie, chimie, physique),
+– sciences humaines (histoire, géographie);
+b) un cours d'anglais inclus dans le cours préparatoire à titre de discipline cantonale;
+c) pour le 25% du temps d'étude hebdomadaire, des activités d'autoapprentissage, le 25% restant étant consacré au travail à domicile.
+Maturité spécialisée santé
+
+5 Les prestations complémentaires comprennent une formation complémentaire organisée par la Haute école de santé, d'une durée de 32 semaines, hormis les 4 semaines
+consacrées à la réalisation du travail de maturité spécialisée santé, incluant :
+a) 14 semaines de bases théoriques et de préparation aux stages, dont 10 semaines de cours pratiques;
+b) 8 semaines de stage spécifique encadré de pratique professionnelle et d'approche du monde du travail dans des organisations et institutions socio-sanitaires;
+c) 6 semaines d'activité professionnelle dans le monde du travail.
+Maturité spécialisée travail social
+
+6 Les prestations complémentaires comprennent des stages d'une durée totale de 32 semaines dont :
+a) 20 semaines de stage spécifique accompli dans le domaine social, placé sous la responsabilité de l'école de culture générale, encadré par l'école de culture générale et la
+Haute école de travail social;
+b) 12 semaines d'activité professionnelle dans le monde du travail.
+Art. 47 Participation aux prestations complémentaires
+
+1 La participation aux prestations complémentaires est obligatoire.
+2 La direction de l'école de culture générale peut décider de ne pas valider les prestations complémentaires en cas d'absentéisme avéré.
+Art. 48 Travail de maturité spécialisée
+1 Le travail de maturité spécialisée est réalisé dans le domaine professionnel choisi.
+2 Il est préparé de façon personnelle, dans le domaine des prestations complémentaires, et il comprend un document écrit et/ou une démonstration pratique et est défendu oralement.
+3 Les modalités de réalisation du travail de maturité spécialisée sont spécifiques à chaque orientation de maturité spécialisée et précisées dans les plaquettes annuelles de présentation
+de chacune des orientations de maturité spécialisée : arts et design, communication et information (information documentaire, informatique de gestion ou tourisme), musique,
+pédagogie, santé et travail social.
+Art. 49 Fraude ou plagiat dans le cadre du travail de maturité spécialisée
+1 Toute fraude ou tentative de fraude, tout plagiat ou tentative de plagiat est passible d'une sanction qui va de l'annulation du travail à l'exclusion de la filière de maturité spécialisée.
+2 En cas d'annulation de la première version du travail de maturité spécialisée, l'élève est tenu d'effectuer un nouveau travail qui doit être présenté selon le calendrier de la volée
+suivante.
+3 Une seconde fraude ou tentative de fraude, un second plagiat ou tentative de plagiat au travail de maturité entraîne l'échec définitif au titre de maturité spécialisée.
+
+Chapitre IV Obtention du certificat de maturité spécialisée
+Art. 50 Validation des prestations complémentaires
+1 Les prestations complémentaires sont évaluées et/ou validées par :
+Maturité spécialisée arts et design
+
+– le centre de formation professionnelle arts en collaboration avec la filière correspondante de la Haute école d'art et de design de Genève;
+Maturité spécialisée communication et information
+
+a) l'école de culture générale, en collaboration avec la filière correspondante de la Haute école de gestion de Genève, pour la filière information documentaire;
+b) l'école supérieure d'informatique de gestion et la filière correspondante de la Haute école de gestion de Genève, pour la filière informatique de gestion;
+c) l'école de culture générale en collaboration avec la filière tourisme de la Haute école de gestion du Valais, pour la filière tourisme;
+Maturité spécialisée musique
+
+– la Haute école de musique;
+Maturité spécialisée pédagogie
+
+– l'école de culture générale;
+Maturité spécialisée santé
+
+– la Haute école de santé de Genève;
+Maturité spécialisée travail social
+
+– l'institution de stage, en collaboration avec la Haute école de travail social.
+2 Les prestations complémentaires sont réussies, si l'élève remplit les conditions suivantes :
+Maturité spécialisée musique
+
+a) la note du premier instrument doit être égale ou supérieure à 4,0;
+b) la moyenne du second instrument et des 2 cours théoriques doit être égale ou supérieure à 4,0;
+Maturité spécialisée pédagogie
+
+a) la moyenne des notes des 5 disciplines d'examen visées à l'article 46, alinéa 4, et du travail de maturité spécialisée doit être égale ou supérieure à 4,0;
+b) au maximum 2 disciplines insuffisantes;
+c) et la somme des écarts à la moyenne ne dépasse pas 1,0;
+Maturité spécialisée santé
+
+a) la moyenne finale des 4 unités de cours suivi durant les 14 semaines de bases théoriques et de préparation aux stages doit être égale ou supérieure à 4,0;
+b) l'évaluation du stage spécifique santé dans une institution socio-sanitaire doit être égale ou supérieure à 4,0;
+c) les 6 semaines de pratique professionnelle dans le monde du travail au sens large doivent être validées par la Haute école de santé.
+Art. 51 Le travail de maturité spécialisée
+1 Le travail de maturité spécialisée est évalué par l'école de culture générale, en collaboration avec la haute école correspondante.
+2 Un référent de la haute école du domaine d'orientation de la maturité spécialisée est membre du jury d'évaluation du travail de maturité spécialisée.
+3 Pour l'évaluation du travail de maturité spécialisée arts et design, le jury comprend en plus un représentant de la passerelle du centre de formation professionnelle arts.
+4 Pour l'évaluation du travail de maturité spécialisée communication et information, orientation informatique de gestion, le jury comprend de plus un représentant de l’école supérieure
+d’informatique de gestion;
+5 Pour l'évaluation du travail de maturité spécialisée pédagogie, le jury comprend en principe un juré d'une haute école pédagogique, cas échéant, un enseignant d'une autre filière de
+l'enseignement secondaire II.
+6 Un travail de maturité spécialisée non rendu dans les délais, quelle que soit l'orientation choisie, entraîne une pénalité qui oblige l'élève à utiliser son droit unique de remédiation.
+Art. 52 Obtention du titre
+La maturité spécialisée est réussie si les prestations complémentaires définies à l'article 46 ont été validées et si le travail de maturité spécialisée, exécuté et rendu dans les délais, a
+obtenu au moins la mention « suffisant » ou la note de 4,0.
+Art. 53 Non-validation des prestations complémentaires et échec au travail de maturité spécialisée
+L’élève qui n’obtient pas la validation des prestations complémentaires définies à l'article 46 peut se présenter à une remédiation selon les conditions et les modalités définies dans les
+directives internes.
+Art. 54 Interruption de l'année
+Sauf justes motifs validés par la direction de l'école, l'élève est exclu de la formation en cas d'interruption de l'année de maturité spécialisée.
+Art. 55 Echec au travail de maturité spécialisée
+1 L’élève qui n’obtient pas au moins la mention « suffisant » ou la note de 4,0 à son travail de maturité spécialisée a la possibilité dans un délai de 2 semaines à compter de la
+notification de le compléter avant de le soutenir à nouveau par oral. Dans ce cas, la meilleure mention possible est « suffisant ».
+2 En maturité spécialisée pédagogie, l'élève qui n'obtient pas au moins la mention « suffisant » ne peut pas se présenter à l'examen de maturité.
+Art. 56 Echec au titre
+En cas d’échec aux prestations complémentaires et/ou au travail de maturité spécialisée, l’élève est exclu de la filière maturité spécialisée et ne peut pas se réinscrire une deuxième
+fois.
+Art. 57 Libellé du certificat de maturité spécialisée
+Le certificat de maturité spécialisée comporte :
+a) la dénomination de l’école et du canton où l’école a son siège;
+b) les données personnelles du certifié;
+c) la mention indiquant que le certificat de maturité spécialisée est reconnu à l’échelon national;
+d) la validation et l’appréciation des disciplines de la formation générale du certificat de l'école de culture générale;
+e) la validation et l’appréciation des disciplines suivies en option spécifique préprofessionnelle du certificat;
+f) la validation du sujet et l’appréciation du travail personnel réalisé dans le cadre du certificat;
+g) la validation et l’appréciation des prestations complémentaires accomplies dans le cadre de la maturité spécialisée;
+h) le sujet et l’appréciation du travail de maturité spécialisée;
+i) la signature de la direction de l’école et de l’instance cantonale compétente;
+j) le lieu et la date.
+
+Titre IV Dispositions finales et transitoires
+Art. 58 Règlement de l'enseignement secondaire II et tertiaire B
+Le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016, est applicable à titre subsidiaire pour toute problématique non traitée par le présent règlement.
+Art. 59 Clause abrogatoire
+Le règlement relatif à la formation « école du degré diplôme » à l’école de culture générale, du 8 mai 2002, est abrogé.
+Art. 60 Entrée en vigueur
+Le présent règlement entre en vigueur le 29 août 2016.
 
 RSG
 
@@ -214,35 +580,12 @@ Intitulé
 
 C 1 10.70
 
-R relatif à la formation « école du degré diplôme » à l'école de culture générale
+R relatif à l'école de culture générale
+
+Modification : néant
 
 Date d'adoption
+29.06.2016
 
 Entrée en vigueur
-
-08.05.2002
-
-16.05.2002
-
-1. n. : (d. : 32/1-2 >> 32/2-3) 32/1;
-n.t. : 4, 5/2-3
-2. n.t. : 1/4 e
-
-18.06.2003
-
-26.06.2003
-
-23.03.2005
-
-02.04.2005
-
-3. n.t. : rectification selon 7C/1, B 2 05 (4, 29/1)
-4. n.t. : 4°cons.
-
-18.05.2010
-20.01.2016
-
-18.05.2010
-27.01.2016
-
-Modifications :
+29.08.2016
