@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, maîtresses et maîtres stagiaires en responsabilité, suppléantes et suppléants dans l'enseignement primaire, ainsi que suppléantes et suppléants dans l'enseignement secondaire"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/171990/fr"
+version: "2016-08-29"
+source: "https://www.lexfind.ch/tolv/171991/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ vu la loi concernant le traitement et les diverses prestations alloués aux memb
 vu la loi sur l'instruction publique, du 17 septembre 2015, en particulier ses articles 122, 129, 131, 132 et 133, (10)
 arrête :
 
-Chapitre I Dispositions communes aux maîtresses et maîtres de l’enseignement primaire, secondaire et
-tertiaire non HES(4)
+Chapitre I(11) Dispositions communes aux maîtresses et maîtres de l’enseignement primaire, secondaire et
+tertiaire B
 Art. 1 Traitement initial
 Le traitement initial dépend de la classe prévue pour la fonction. Il est fixé conformément à l'échelle des traitements définie à l'article 2 de la loi et aux articles 1 à 6 du présent
 règlement.
@@ -264,6 +264,7 @@ Modifications :
 8. n.t. : 9, 10/a 2°, 10/b 2°
 9. n. : 7A; n.t. : 8/1
 10. n.t. : 3°cons.
+11. n.t. : chap. I
 
 22.10.2003 30.10.2003
 29.11.2004 01.09.2003
@@ -275,3 +276,4 @@ Modifications :
 26.06.2013 03.07.2013
 11.06.2014 25.08.2014
 20.01.2016 27.01.2016
+27.07.2016 29.08.2016
