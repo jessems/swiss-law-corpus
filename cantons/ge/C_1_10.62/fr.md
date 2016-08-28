@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.62"
 title: "Règlement de l’école des arts décoratifs"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/170768/fr"
+version: "2016-08-29"
+source: "https://www.lexfind.ch/tolv/170769/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30981"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu l’ordonnance fédérale relative à la création et la gestion des Hautes �
 vu l’ordonnance concernant l’organisation, les conditions d’admission, la promotion et l’examen final de l’école professionnelle supérieure, du 8 février 1983;
 vu la loi sur l’instruction publique, du 17 septembre 2015; (9)
 vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (5)
-vu le règlement de l’enseignement secondaire, du 14 octobre 1998; (2)
+vu le règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016; (10)
 vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995,
 arrête :
 
@@ -82,23 +82,23 @@ Art. 12 Participation des étudiants, élèves et parents
 1 L’étudiant et l’élève, et si ce dernier est mineur son représentant légal, doivent être entendus avant qu’une décision affectant sensiblement sa situation ne soit prise par l’école. Les
 dispositions en matière d’évaluation de travaux et d’examens demeurent réservées.
 2 (4)
-3 Pour l’école d’arts appliqués, la participation des élèves et de leurs parents est assurée conformément aux articles 10 et 11 du règlement de l’enseignement secondaire, du 14 octobre
-1998.
-Art. 13(7) Devoirs relatifs au comportement des étudiants et élèves en général
-Les règles générales concernant la discipline et la fréquentation des études sont définies par le règlement de l'enseignement secondaire, du 14 octobre 1998.
+3 Pour l’école d’arts appliqués, la participation des élèves et de leurs parents est assurée conformément aux articles 15 et 16 du règlement de l’enseignement secondaire II et tertiaire
+B, du 29 juin 2016.(10)
+Art. 13(10) Devoirs relatifs au comportement des étudiants et élèves en général
+Les règles générales concernant la discipline et la fréquentation des études sont définies par le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
 
 Chapitre VI Coordination interne et externe
 [Art. 14, 15, 16, 17] (4)
 Art. 18 Ecole d’arts appliqués – Coordination interne
 La coordination interne est assurée par la direction en collaboration avec :
-a) les maîtres de classes dont les responsabilités sont définies à l’article 8 du règlement de l’enseignement secondaire, du 14 octobre 1998;
+a) les maîtres de classes dont les responsabilités sont définies à l’article 14 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016; (10)
 b) les présidents de filière et de groupe. Le président de chaque filière ou groupe, en principe un maître nommé, est élu chaque année à bulletins secrets par les membres
 enseignant dans la filière ou les membres du groupe;
 c) le conseil de classe comprenant l’ensemble des maîtres enseignant dans une classe qui arrête notamment les résultats relatifs à la promotion et à l’obtention du certificat;
 d) les conférences partielles, par niveau, par branche ou discipline;
 e) les conférences de métier comprenant tous les maîtres enseignant aux élèves d’un même métier, coordonnent les programmes des diverses disciplines, informent les maîtres
-sur l’évolution du métier et suivent l’évolution de la technique. Présidée par un membre de la direction, chaque conférence de métier se réunit au moins en début et en fin d’année
 
+sur l’évolution du métier et suivent l’évolution de la technique. Présidée par un membre de la direction, chaque conférence de métier se réunit au moins en début et en fin d’année
 scolaire;
 f) les groupes d’études mandatés par la direction.
 Art. 19 Ecole d’arts appliqués – Coordination externe
@@ -106,13 +106,14 @@ Pour l’école d’arts appliqués la coordination externe est assurée par la 
 conformément à l’article 139 de la loi sur la formation professionnelle.
 
 Chapitre VII Participation du corps enseignant – Pratique professionnelle
-Art. 20 Corps enseignant – Associations professionnelles
+Art. 20(10) Corps enseignant – Associations professionnelles
 1 La direction de l’école des arts décoratifs assure la liaison avec l’ensemble du corps enseignant par :
-a) la conférence générale des maîtres de l’école d’arts appliqués dont le rôle est précisé par l’article 9, alinéa 1, du règlement de l’enseignement secondaire, du 14 octobre 1998;
+a) la conférence générale des maîtres de l’école d’arts appliqués dont le rôle est précisé par l’article 13, alinéa 3, du règlement de l’enseignement secondaire II et tertiaire B, du 29
+juin 2016;
 b) la commission mixte de la haute école d’arts appliqués;
-c) le conseil paritaire de l’école d’arts appliqués, selon l’article 9, alinéa 3, du règlement de l’enseignement secondaire, du 14 octobre 1998.
-2 La direction de l’école des arts décoratifs entretient des liens avec les comités des associations professionnelles qui représentent les maîtres, selon l’article 9, alinéa 4, du règlement
-de l’enseignement secondaire, du 14 octobre 1998.
+c) le conseil paritaire de l’école d’arts appliqués, selon l’article 13, alinéa 5, du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
+2 La direction de l’école des arts décoratifs entretient des liens avec les comités des associations professionnelles qui représentent les maîtres, selon l’article 13, alinéa 6, du règlement
+de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
 Art. 21(9) Pratique professionnelle
 Une pratique professionnelle est exigée de l’enseignant chargé des disciplines de formation artistique et professionnelle en plus des titres professionnels requis par la loi fédérale sur les
 hautes écoles spécialisées, du 6 octobre 1995, ou par la loi sur l’instruction publique, du 17 septembre 2015.
@@ -133,8 +134,8 @@ a) en 1 re année d’apprentissage en école;
 b) en classe préparatoire.
 Demeurent réservées les directives internes établies par les directions générales du cycle d'orientation et de l'enseignement postobligatoire, approuvées par le conseiller ou la
 conseillère d'Etat responsable du département.
-4 L'admission des élèves qui ne sont pas issus d'une école publique suisse est régie par l'article 17 du règlement de l'enseignement secondaire, du 14 octobre 1998. Ces élèves sont
-soumis au concours d'entrée.
+4 L'admission des élèves qui ne sont pas issus d'une école publique suisse est régie par l'article 22 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016. Ces
+élèves sont soumis au concours d'entrée.(10)
 5 Les élèves provenant de 9 e année des écoles publiques suisses sont admis sur concours, pour autant que leur formation puisse être considérée comme équivalente à celle des
 élèves promus de 9e année de l’enseignement public genevois.
 6 Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la maturité professionnelle, du 11 janvier 1995.
@@ -180,8 +181,8 @@ b) pour les cours théoriques : qu’une seule branche dont la moyenne est infé
 2 Il est possible de doubler une année en atelier d’apprentissage. Un second échec est éliminatoire.
 3 L’élève dont les absences sont de plus de 100 heures au cours d’une année scolaire peut ne pas être promu.
 4 Le conseil de direction de l’école, sur proposition de la conférence des maîtres de la classe, peut néanmoins accorder la promotion à des élèves qui, sans satisfaire toutes les
-conditions requises, méritent cette mesure, notamment par les progrès qu’ils ont accomplis au cours de l’année. Un élève ne peut pas bénéficier de cette mesure deux fois de suite.
 
+conditions requises, méritent cette mesure, notamment par les progrès qu’ils ont accomplis au cours de l’année. Un élève ne peut pas bénéficier de cette mesure deux fois de suite.
 Art. 33 Apprentis en entreprise – Contrôle des résultats scolaires
 1 Le maître d’apprentissage et le représentant légal peuvent en tout temps prendre connaissance des résultats obtenus par l’élève en consultant « l’avis permanent des résultats
 scolaires ».
@@ -215,7 +216,7 @@ Chapitre XI Ecole des arts décoratifs – Gratuité – Taxes, fournitures et m
 élèves
 Art. 37(8) Taxes
 1 Les étudiants et élèves paient une taxe semestrielle de 500 F.
-2 Les conditions d'exonération et les modalités de paiement sont fixées par le règlement de l'enseignement secondaire, du 14 octobre 1998.
+2 Les conditions d'exonération et les modalités de paiement sont fixées par le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016. (10)
 Art. 38(9) Fourniture et matériel scolaire
 Un émolument pour les fournitures et matériel scolaire mis à disposition des étudiants de la haute école d’arts appliqués peut être perçu selon l’article 53, alinéa 2, de la loi sur
 l’instruction publique, du 17 septembre 2015.
@@ -232,8 +233,8 @@ département détermine dans quelle mesure une indemnité spéciale peut lui êt
 Chapitre XII Voies de droit
 Art. 40(4)
 Art. 41(1)
-Art. 42(7) Ecoles d'arts appliqués – Voies de recours
-Les voies de recours sont régies par les articles 29 et 30 du règlement de l'enseignement secondaire, du 14 octobre 1998.
+Art. 42(10) Ecoles d'arts appliqués – Voies de recours
+Les voies de recours sont régies par les articles 39 et 40 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
 Art. 43(7)
 
 Chapitre XIII Dispositions diverses, transitoires et finales
@@ -272,6 +273,7 @@ Entrée en vigueur
 30.06.2010
 27.05.2015
 20.01.2016
+29.06.2016
 
 25.05.2000
 26.06.2003
@@ -282,6 +284,7 @@ Entrée en vigueur
 30.08.2010
 03.06.2015
 27.01.2016
+29.08.2016
 
 Modifications :
 1. n.t. : 40; a. : 41
@@ -293,3 +296,4 @@ Modifications :
 7. n.t. : 13, 42; a. : 43
 8. n.t. : 37; a. : 38/2
 9. n.t. : 5°cons., 21, 38
+10. n.t. : 7°cons., 12/3, 13, 18/a, 20, 23/4, 37/2, 42
