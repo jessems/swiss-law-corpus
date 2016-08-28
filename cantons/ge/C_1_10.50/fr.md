@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.50"
 title: "Règlement du centre de formation professionnelle santé-social"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/171465/fr"
+version: "2016-08-29"
+source: "https://www.lexfind.ch/tolv/171466/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31039"
 format: "pdf"
 ---
@@ -208,7 +208,7 @@ Art. 14(13)
 
 Chapitre III Corps enseignant
 Art. 15(19) Personnel enseignant
-1 Le personnel enseignant du centre est soumis au règlement fixant le statut du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002.
+1 Le personnel enseignant du centre est soumis au règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B, du 12 juin 2002. (26)
 2 Lorsque les membres du personnel enseignant exercent une activité clinique, ils sont en outre soumis au secret professionnel des médecins au sens de l'article 321 du code pénal
 suisse.
 Art. 16(12) Mission de la maîtresse ou du maître de formation professionnelle
@@ -227,11 +227,11 @@ direction et les représentantes et représentants des maîtresses et maîtres d
 enseignant du centre souhaitent aborder en commun.
 3 Il est en outre compétent pour :
 a) négocier les modifications du cahier des charges des membres du corps enseignant du centre, conformément à l'article 7 du règlement fixant le statut des membres du corps
-enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002;
+enseignant primaire, secondaire et tertiaire B, du 12 juin 2002;(26)
 b) examiner les questions relatives aux objectifs et aux modalités de la formation professionnelle initiale et continue du corps enseignant, dans la mesure où elles sont spécifiques
 au centre;
 c) élaborer l'accord définissant les modalités financières et d'organisation du perfectionnement professionnel, ainsi que la gestion de celui-ci, selon l'article 83 du règlement fixant
-le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002.
+le statut des membres du corps enseignant primaire, secondaire et tertiaire B, du 12 juin 2002.(26)
 
 Chapitre IV(12) Dispositions générales relatives aux étudiantes et étudiants
 Art. 18(12) Définition
@@ -263,13 +263,13 @@ Art. 22(21) Comportement des élèves
 écoles, la ponctualité et le respect d'autrui. Ils doivent pouvoir compter sur la collaboration des parents ou des représentants légaux des élèves mineurs.
 2 Une tenue vestimentaire correcte et adaptée au lieu scolaire est exigée des élèves.
 3 Les élèves qui enfreignent ces règles, soit intentionnellement, soit par négligence, commettent une faute disciplinaire et peuvent faire l'objet d'interventions pédagogiques et/ou d’une
-sanction disciplinaire proportionnées à la gravité de l'infraction, selon les articles 34 à 34D du règlement de l'enseignement secondaire, du 14 octobre 1998.
+sanction disciplinaire proportionnées à la gravité de l'infraction, selon les articles 47 à 51 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.(25)
 4 Une agression contre un membre de la communauté scolaire ou une atteinte à ses biens, commise hors du périmètre de l'établissement scolaire et en dehors d'une activité organisée
 par ou placée sous la responsabilité de l'école ou du centre, peut également fonder une sanction disciplinaire.
 5 Les parents ou les représentants légaux des élèves mineurs sont informés des sanctions prises.
-Art. 23(21) Voies de recours
-1 Les voies de recours sont régies par les articles 29 et 30 du règlement de l'enseignement secondaire, du 14 octobre 1998.
-2 En matière de sanctions, les voies de recours sont régies par l'article 34E du règlement de l'enseignement secondaire, du 14 octobre 1998.
+Art. 23(25) Voies de recours
+1 Les voies de recours sont régies par les articles 39 et 40 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
+2 En matière de sanctions, les voies de recours sont régies par l'article 52 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
 Art. 24(21)
 Art. 24A(7) Fournitures et matériel scolaires
 Un émolument est perçu en contrepartie de la valeur des fournitures et du matériel scolaires mis à disposition des étudiants. Un dépôt de garantie peut être demandé pour les
@@ -280,8 +280,8 @@ Chapitre I Conditions d’admission
 Art. 25 Ouverture des inscriptions
 1 La direction du centre ouvre chaque année une inscription et fait connaître, pour chaque école de niveau tertiaire, le délai d'inscription et le contingent de candidates et candidats qui
 peut être admis en première année d’étude. Les contingents sont déterminés par les directions d’école en fonction des places d’études disponibles et, en particulier, de celles sur les
-lieux de stages.(16)
 
+lieux de stages.(16)
 2 L’ouverture de l’inscription et l’effectif des contingents sont annoncés dans la Feuille d’avis officielle, en principe au mois de février pour des études commençant au début de l’année
 scolaire suivante.(13)
 Art. 26(12) Conditions
@@ -367,8 +367,8 @@ Admission différée
 2 Le candidat admis qui, pour cause de force majeure, n’a pu commencer ses études à la date prévue, peut l’être, sur décision de l’école, l’année suivante exclusivement.
 
 Chapitre III Assurances, horaire et vacances
-Art. 35(7) Assurance-accidents
 
+Art. 35(7) Assurance-accidents
 1 Les étudiantes et étudiants sont au bénéfice d’une assurance-accidents complémentaire à la loi fédérale sur l'assurance-maladie, du 18 mars 1994, couvrant les accidents survenant
 pendant les activités scolaires, à l’école et sur les lieux de stage, ainsi que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent et pour en revenir. La prime
 annuelle est à la charge de l’étudiante et de l'étudiant.(16)
@@ -440,7 +440,7 @@ Lorsque les absences d’un étudiant dépassent 20 jours ouvrables par an et qu
 direction de l’école lui impose le complément de formation adéquat.
 Art. 49(23) Taxes
 1 Les étudiantes et étudiants paient une taxe semestrielle de 500 F.
-2 Les conditions d'exonération et les modalités de paiement sont fixées par le règlement de l'enseignement secondaire, du 14 octobre 1998.
+2 Les conditions d'exonération et les modalités de paiement sont fixées par le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016. (25)
 Art. 50 Règlement d’études
 1 Chaque école possède un règlement d’études soumis au préavis de la commission consultative et à celui du conseil de direction. Il doit être approuvé, en outre, par la conseillère ou
 le conseiller d’Etat chargé du département. (13)
@@ -448,7 +448,6 @@ le conseiller d’Etat chargé du département. (13)
 3 Le règlement d’études doit être remis aux étudiants au début de leur formation au plus tard. (7)
 
 Titre III(16) Ecoles professionnelles
-
 Chapitre I(16) Admissions
 Art. 51(16) Conditions de domicile
 1 Peuvent être admis dans les formations professionnelles initiales du niveau secondaire II :
@@ -477,7 +476,7 @@ Première année d’assistante et assistant en soins et santé communautaire et
 
 1 Peuvent s'inscrire en 1 re année de la formation, en école à plein temps, les élèves promus de 9 e du cycle d’orientation âgés d'au moins 16 ans révolus au 1 er septembre de leur
 première année de formation.
-2 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par l’article 17 du règlement de l’enseignement secondaire, du 14 octobre 1998.
+2 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par l’article 22 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016. (25)
 3 Le nombre de places disponibles est fixé chaque année par le conseil de direction en fonction du nombre de places de stages mis à disposition par les employeurs.
 4 Les candidates et candidats doivent assister à l'une des séances d'information organisée par l'école.
 5 Ils doivent envoyer, pour la date annoncée lors de la séance d’information, un dossier de candidature contenant :
@@ -529,8 +528,8 @@ Art. 72(7)
 
 Titre IV Dispositions finales et transitoires
 Art. 73 Clause abrogatoire
-Sont abrogés :
 
+Sont abrogés :
 a) le règlement sur les écoles des professions de la santé, du 25 avril 1979;
 b) le règlement concernant la formation de nurse, du 16 janvier 1974.
 Art. 74 Entrée en vigueur
@@ -611,12 +610,16 @@ R du centre de formation professionnelle santé-social
 02.11.2011
 27.05.2015
 20.01.2016
+29.06.2016
+27.07.2016
 
 11.11.2008
 30.08.2010
 10.11.2011
 03.06.2015
 27.01.2016
+29.08.2016
+29.08.2016
 
 Modifications :
 1. n.t. : 26/5e, chap. II du titre II, 30/1, 40/1 (note), 62
@@ -654,3 +657,5 @@ a. : 7/2, 17 (sous-notes), 17/3, 17/4, 17/5
 22. a. : 62/3
 23. n.t. : 49, 51/1d
 24. n.t. : 7°cons., 62/1
+25. n.t. : 22/3, 23, 49/2, 53/2
+26. n.t. : 15/1, 17A/3a, 17A/3c
