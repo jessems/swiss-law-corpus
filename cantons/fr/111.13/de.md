@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2014"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2015"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/21529/de"
+version: "2016-08-30"
+source: "https://www.lexfind.ch/tolv/21531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "pdf"
 ---
 
 111.13
 Verordnung
-vom 1. September 2015
+vom 30. August 2016
 
 über den Bestand der zivilrechtlichen Bevölkerung der
-Gemeinden im Kanton Freiburg am 31. Dezember 2014
+Gemeinden im Kanton Freiburg am 31. Dezember 2015
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 6 Abs. 1 des Gesetzes vom 7. Februar 2006 über die
@@ -26,7 +26,7 @@ auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 Art. 1
 Der Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton
-Freiburg am 31. Dezember 2014 wird im Anhang zu dieser Verordnung
+Freiburg am 31. Dezember 2015 wird im Anhang zu dieser Verordnung
 veröffentlicht.
 Art. 2
 Diese Verordnung tritt sofort in Kraft.
@@ -35,9 +35,9 @@ Diese Verordnung tritt sofort in Kraft.
 
 111.13
 
-Bestand der Bevölkerung am 31. Dezember 2014 – V
+Bestand der Bevölkerung am 31. Dezember 2015 – V
 
-Zivilrechtliche Bevölkerung am 31. Dezember 2014
+Zivilrechtliche Bevölkerung am 31. Dezember 2015
 Gemeinden
 
 Zivilrechtliche
@@ -50,11 +50,11 @@ Autigny
 Avry
 Belfaux
 
-802
-68
-774
-1 859
-3 114
+864
+71
+803
+1 874
+3 217
 
 La Brillaz
 Chénens
@@ -62,11 +62,11 @@ Chésopelloz
 Corminbœuf
 Corpataux-Magnedens
 
-1 863
-803
-125
-2 239
-1 296
+1 898
+854
+123
+2 332
+1 313
 
 Corserey
 Cottens
@@ -74,11 +74,11 @@ Ependes
 Farvagny
 Ferpicloz
 
-394
-1 441
-1 105
-2 215
-275
+418
+1 490
+1 112
+2 236
+285
 
 Fribourg/Freiburg
 Givisiez
@@ -86,11 +86,11 @@ Le Glèbe
 Granges-Paccot
 Grolley
 
-38 288
-3 118
-1 246
-3 170
-1 911
+38 489
+3 125
+1 260
+3 358
+1 900
 
 Hauterive (FR)
 Marly
@@ -98,11 +98,11 @@ Matran
 Le Mouret
 Neyruz
 
-2 407
-8 095
-1 564
-3 104
-2 504
+2 415
+8 083
+1 539
+3 073
+2 572
 
 Noréaz
 Pierrafortscha
@@ -111,14 +111,14 @@ Prez-vers-Noréaz
 Rossens
 
 623
-141
-690
-964
-1 293
+139
+686
+1 002
+1 335
 
 2
 
-Bestand der Bevölkerung am 31. Dezember 2014 – V
+Bestand der Bevölkerung am 31. Dezember 2015 – V
 
 Gemeinden
 
@@ -129,22 +129,22 @@ Bevölkerung
 Senèdes
 La Sonnaz
 Treyvaux
-Villarsel-sur-Marly
 Villars-sur-Glâne
+Villarsel-sur-Marly
 
-152
-1 051
-1 441
-83
-12 137
+156
+1 078
+1 442
+12 142
+86
 
 Vuisternens-en-Ogoz
 
-975
+995
 
 TOTAL
 
-103 330
+104 388
 
 SENSEBEZIRK – 19 Gemeinden
 Alterswil
@@ -153,11 +153,11 @@ Brünisried
 Düdingen
 Giffers
 
-2 034
-3 389
-649
-7 679
-1 528
+2 047
+3 381
+659
+7 794
+1 535
 
 Heitenried
 Oberschrot
@@ -165,11 +165,11 @@ Plaffeien
 Plasselb
 Rechthalten
 
-1 377
-1 162
-1 978
-1 048
-1 095
+1 373
+1 185
+1 982
+1 021
+1 073
 
 St. Antoni
 St. Silvester
@@ -177,29 +177,29 @@ St. Ursen
 Schmitten
 Tafers
 
-1 936
-966
-1 294
-4 055
-3 253
+2 014
+963
+1 305
+4 040
+3 286
 
 Tentlingen
 Ueberstorf
 Wünnewil-Flamatt
 Zumholz
 
-1 282
-2 376
-5 444
-405
+1 329
+2 357
+5 455
+397
 
 TOTAL
 
-42 950
+43 196
 
 3
 
-Bestand der Bevölkerung am 31. Dezember 2014 – V
+Bestand der Bevölkerung am 31. Dezember 2015 – V
 
 Gemeinden
 
@@ -214,11 +214,11 @@ Broc
 Bulle
 Châtel-sur-Montsalvens
 
-1 242
-529
-2 514
-21 464
-262
+1 291
+546
+2 506
+21 991
+274
 
 Corbières
 Crésuz
@@ -226,11 +226,11 @@ Echarlens
 Grandvillard
 Gruyères
 
-821
-324
-812
-806
-2 090
+839
+331
+814
+795
+2 153
 
 Hauteville
 Haut-Intyamon
@@ -238,11 +238,11 @@ Jaun
 Marsens
 Morlon
 
-615
-1 488
-664
-1 797
-585
+643
+1 523
+662
+1 809
+592
 
 Le Pâquier
 Pont-en-Ogoz
@@ -250,11 +250,11 @@ Pont-la-Ville
 Riaz
 La Roche
 
-1 101
-1 749
-591
-2 348
-1 558
+1 142
+1 775
+590
+2 376
+1 613
 
 Sâles
 Sorens
@@ -262,19 +262,19 @@ Val-de-Charmey
 Vaulruz
 Vuadens
 
-1 444
-1 066
-2 384
-1 049
-2 277
+1 447
+1 098
+2 416
+1 032
+2 282
 
 TOTAL
 
-51 580
+52 540
 
 4
 
-Bestand der Bevölkerung am 31. Dezember 2014 – V
+Bestand der Bevölkerung am 31. Dezember 2015 – V
 
 Gemeinden
 
@@ -289,11 +289,11 @@ Courgevaux
 Courlevon
 Courtepin
 
-515
-2 098
-1 421
-305
-3 634
+527
+2 120
+1 428
+293
+3 681
 
 Cressier
 Fräschels
@@ -301,11 +301,11 @@ Galmiz
 Gempenach
 Greng
 
-896
-455
-647
-301
-174
+932
+460
+645
+307
+177
 
 Gurmels
 Haut-Vully
@@ -313,11 +313,11 @@ Jeuss
 Kerzers
 Kleinbösingen
 
-4 070
-1 397
-422
-4 828
-590
+4 142
+1 375
+415
+4 848
+602
 
 Lurtigen
 Meyriez
@@ -325,11 +325,11 @@ Misery-Courtion
 Muntelier
 Murten/Morat
 
-183
-599
-1 763
-953
-6 545
+181
+592
+1 835
+955
+6 638
 
 Ried bei Kerzers
 Salvenach
@@ -337,19 +337,19 @@ Ulmiz
 Villarepos
 Wallenried
 
-1 093
-551
-405
-604
-452
+1 095
+593
+414
+611
+447
 
 TOTAL
 
-34 901
+35 313
 
 5
 
-Bestand der Bevölkerung am 31. Dezember 2014 – V
+Bestand der Bevölkerung am 31. Dezember 2015 – V
 
 Gemeinden
 
@@ -364,11 +364,11 @@ Chapelle
 Le Châtelard
 Châtonnaye
 
-283
-684
-262
-373
-760
+272
+687
+259
+377
+786
 
 Ecublens
 La Folliaz
@@ -376,11 +376,11 @@ Grangettes
 Massonnens
 Mézières
 
-318
-948
-198
-506
-1 015
+332
+955
+191
+516
+995
 
 Montet
 Romont
@@ -388,29 +388,29 @@ Rue
 Siviriez
 Torny
 
-388
-5 108
-1 470
-2 230
-883
+392
+5 193
+1 473
+2 243
+885
 
 Ursy
 Villaz-Saint-Pierre
 Villorsonnens
 Vuisternens-devant-Romont
 
-2 827
-1 186
-1 295
-2 183
+2 936
+1 231
+1 304
+2 251
 
 TOTAL
 
-22 917
+23 278
 
 6
 
-Bestand der Bevölkerung am 31. Dezember 2014 – V
+Bestand der Bevölkerung am 31. Dezember 2015 – V
 
 Gemeinden
 
@@ -425,11 +425,11 @@ Châtillon
 Cheiry
 Cheyres
 
-445
-733
-442
-392
-1 373
+483
+769
+447
+379
+1 411
 
 Cugy
 Delley-Portalban
@@ -437,11 +437,11 @@ Domdidier
 Dompierre
 Estavayer-le-Lac
 
-1 640
-1 038
-2 948
-994
-6 134
+1 633
+1 066
+3 064
+1 022
+6 208
 
 Fétigny
 Gletterens
@@ -449,11 +449,11 @@ Léchelles
 Lully
 Ménières
 
-931
-957
-751
-1 076
-378
+962
+1 004
+804
+1 124
+414
 
 Montagny
 Les Montets
@@ -461,11 +461,11 @@ Morens
 Murist
 Nuvilly
 
-2 274
-1 404
-158
-604
-398
+2 354
+1 405
+154
+621
+408
 
 Prévondavaux
 Rueyres-les-Prés
@@ -473,11 +473,11 @@ Russy
 Saint-Aubin
 Sévaz
 
-61
-423
-221
-1 596
-250
+65
+432
+216
+1 659
+270
 
 Surpierre
 Vallon
@@ -485,19 +485,19 @@ Vernay
 Villeneuve
 Vuissens
 
-332
-390
-1 067
-372
-253
+330
+404
+1 119
+374
+245
 
 TOTAL
 
-30 035
+30 846
 
 7
 
-Bestand der Bevölkerung am 31. Dezember 2014 – V
+Bestand der Bevölkerung am 31. Dezember 2015 – V
 
 Gemeinden
 
@@ -505,32 +505,32 @@ Gemeinden
 Zivilrechtliche
 Bevölkerung
 
-VIVISBACHBEZIRK – 9 Gemeinden
+VIVISBACHBEZIRK– 9 Gemeinden
 Attalens
 Bossonnens
 Châtel-Saint-Denis
 Le Flon
 Granges
 
-3 189
-1 462
-6 363
-1 171
-840
+3 295
+1 494
+6 455
+1 175
+834
 
 Remaufens
 Saint-Martin
 Semsales
 La Verrerie
 
-1 042
-1 042
-1 398
-1 157
+1 044
+1 034
+1 414
+1 155
 
 TOTAL
 
-17 664
+17 900
 
 ZUSAMMENSTELLUNG
 BEZIRKE – 163 Gemeinden
@@ -542,16 +542,16 @@ Glanebezirk
 Broyebezirk
 Vivisbachbezirk
 
-103 330
-42 950
-51 580
-34 901
-22 917
-30 035
-17 664
+104 388
+43 196
+52 540
+35 313
+23 278
+30 846
+17 900
 
 Kanton Freiburg
 
-303 377
+307 461
 
 8
