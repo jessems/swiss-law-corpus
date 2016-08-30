@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2011-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20111027/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20111027-de-pdf-a.pdf"
+version: "2016-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20160831/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20160831-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 27. Oktober 2011)
+(Stand am 31. August 2016)
 
 Die Vertragsstaaten dieses Paktes,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -103,7 +103,7 @@ bei der Ausübung aller in diesem Pakt festgelegten bürgerlichen und politische
 Rechte sicherzustellen.
 2
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 0.103.2
 
@@ -165,9 +165,13 @@ Art. 8
 (1) Niemand darf in Sklaverei gehalten werden; Sklaverei und Sklavenhandel in
 allen ihren Formen sind verboten.
 (2) Niemand darf in Leibeigenschaft gehalten werden.
-(3) a) Niemand darf gezwungen werden, Zwangs- oder Pflichtarbeit zu verrichten;
+(3)
 
 4
+
+a)
+
+Niemand darf gezwungen werden, Zwangs- oder Pflichtarbeit zu verrichten;
 
 b)
 
@@ -189,7 +193,7 @@ Leben oder das Wohl der Gemeinschaft bedrohen;
 iv) jede Arbeit oder Dienstleistung, die zu den normalen Bürgerpflichten
 gehört.
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 0.103.2
 
@@ -277,7 +281,7 @@ a)
 Er ist unverzüglich und im Einzelnen in einer ihm verständlichen Sprache
 über Art und Grund der gegen ihn erhobenen Anklage zu unterrichten;
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 b)
 
@@ -311,8 +315,7 @@ er die Verhandlungssprache des Gerichts nicht versteht oder spricht;
 
 g)
 
-er darf nicht gezwungen werden, gegen sich selbst als Zeuge auszusagen
-oder sich schuldig zu bekennen.
+er darf nicht gezwungen werden, gegen sich selbst als Zeuge auszusagen oder sich schuldig zu bekennen.
 
 (4) Gegen Jugendliche ist das Verfahren in einer Weise zu führen, die ihrem Alter
 entspricht und ihre Wiedereingliederung in die Gesellschaft fördert.
@@ -386,7 +389,7 @@ b)
 für den Schutz der nationalen Sicherheit, der öffentlichen Ordnung (ordre
 public), der Volksgesundheit oder der öffentlichen Sittlichkeit.
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 0.103.2
 
@@ -470,7 +473,7 @@ Angehörigen ihrer Gruppe ihr eigenes kulturelles Leben zu pflegen, ihre eigene 
 
 10
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 0.103.2
 
@@ -548,7 +551,7 @@ geworden ist.
 
 12
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 0.103.2
 
@@ -634,7 +637,7 @@ Wird die Sache nicht innerhalb von sechs Monaten nach Eingang der einleitenden M
 die Sache dem Ausschuss zu unterbreiten, indem er diesem und dem anderen
 Staat eine entsprechende Mitteilung macht.
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 0.103.2
 
@@ -734,7 +737,7 @@ b)
 wenn die Sache auf der Grundlage der Achtung der in diesem Pakt anerkannten Menschenrechte gütlich geregelt worden ist, beschränkt die Kommission ihren Bericht auf eine kurze Darstellung des Sachverhalts und der
 erzielten Regelung;
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 0.103.2
 
@@ -809,7 +812,7 @@ nach Hinterlegung seiner eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
 
 SR 0.193.501
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 0.103.2
 
@@ -856,7 +859,7 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 27. Oktober 20116
+Geltungsbereich am 31. August 20166
 Vertragsstaaten
 
 Ratifikation
@@ -1022,14 +1025,14 @@ Dominica
 
 20
 
-AS 1993 770 3103, 1996 717, 2003 4079, 2004 1375, 2005 2615, 2007 415 3837,
-2008 645, 2009 7097, 2010 2987 und 2011 6527.
+AS 1993 750 3103, 1996 717, 2003 4079, 2004 1375, 2005 2615, 2007 415 3837,
+2008 645, 2009 7097, 2010 2987, 2011 6527 und 2016 3149.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
 0.103.2
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 Vertragsstaaten
 
@@ -1055,7 +1058,7 @@ Grenada
 Griechenland**
 Guatemala
 Guinea*
-Guinea-Bissau
+Guinea-Bissau*
 Guyana*
 Haiti
 Honduras
@@ -1297,9 +1300,9 @@ Nigeria
 Norwegen* **
 Österreich* **
 Pakistan* **
+Palästina
 Panama
 Papua-Neuguinea
-Paraguay
 
 12. Oktober
 1992 N
@@ -1420,12 +1423,12 @@ Paraguay
 10. September 1978
 23. Juni
 2010
+2. April
+2014 B
 8. März
 1977
 21. Juli
 2008 B
-10. Juni
-1992 B
 
 11. März
 1979
@@ -1439,17 +1442,18 @@ Paraguay
 1976
 10. Dezember 1978
 23. September 2010
+2. Juli
+2014
 8. Juni
 1977
 21. Oktober
 2008
-10. September 1992
 
 22
 
 0.103.2
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 Vertragsstaaten
 
@@ -1459,6 +1463,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Paraguay
 Peru*
 Philippinen*
 Polen* **
@@ -1468,7 +1473,7 @@ Rumänien*
 Russland*
 Sambia
 Samoa*
-San Marino
+San Marino*
 Schweden* **
 Schweiz* **
 Senegal*
@@ -1502,8 +1507,9 @@ Uganda
 Ukraine*
 Ungarn* **
 Uruguay**
-Usbekistan
 
+10. Juni
+1992 B
 28. April
 1978
 23. Oktober
@@ -1581,8 +1587,8 @@ Usbekistan
 1974
 1. April
 1970
-28. September 1995 B
 
+10. September 1992
 28. Juli
 1978
 23. Januar
@@ -1660,7 +1666,6 @@ Usbekistan
 1976
 23. März
 1976
-28. Dezember 1995
 23
 
 0.103.2
@@ -1675,6 +1680,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Usbekistan
 Vanuatu
 Venezuela*
 Vereinigte Staaten* **
@@ -1698,6 +1704,7 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern**
 
+28. September 1995 B
 21. November 2008
 10. Mai
 1978
@@ -1724,6 +1731,7 @@ Zypern**
 20. Mai
 1976
 
+28. Dezember 1995
 21. Februar
 2009
 10. August
@@ -1754,9 +1762,6 @@ Zypern**
 
 20. August
 
-*
-**
-
 1976
 
 20. Mai
@@ -1781,11 +1786,11 @@ Zypern**
 23. März
 1976
 
-Vorbehalte und Erklärungen.
-Einwendungen.
+* Vorbehalte und Erklärungen.
+** Einwendungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 Erklärung betreffend Anerkennung der Zuständigkeit
 des Ausschusses für Menschenrechte auf Grund des Artikels 41
@@ -1800,7 +1805,7 @@ Vertragsstaat geltend macht, ein anderer Vertragsstaat komme seinen Verpflichtun
 
 AS 2010 2987
 
-Bürgerliche und politische Rechte
+Bürgerliche und politische Rechte. Internationaler Pakt
 
 0.103.2
 

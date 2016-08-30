@@ -4,13 +4,14 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici"
 lang: "it"
-version: "2011-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20111027/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20111027-it-pdf-a.pdf"
+version: "2016-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20160831/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20160831-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.103.2
 Traduzione 1
+
+0.103.2
 
 Patto internazionale
 relativo ai diritti civili e politici
@@ -19,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 27 ottobre 2011)
+(Stato 31 agosto 2016)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni
@@ -43,11 +44,13 @@ Art. 1
 1. Tutti i popoli hanno il diritto di autodeterminazione. In virtù di questo diritto, essi
 decidono liberamente del loro statuto politico e perseguono liberamente il loro
 sviluppo economico, sociale e culturale.
+2. Per raggiungere i loro fini, tutti i popoli possono disporre liberamente delle
+proprie ricchezze e delle proprie risorse naturali, senza pregiudizio degli obblighi
+derivanti dalla cooperazione economica internazionale, fondata sul principio del
 
 RU 1993 750; FF 1991 I 925
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1993 747
 3
@@ -59,9 +62,6 @@ RS 0.120
 
 Diritti dell’uomo e libertà fondamentali
 
-2. Per raggiungere i loro fini, tutti i popoli possono disporre liberamente delle
-proprie ricchezze e delle proprie risorse naturali, senza pregiudizio degli obblighi
-derivanti dalla cooperazione economica internazionale, fondata sul principio del
 mutuo interesse, e dal diritto internazionale. In nessun caso un popolo può essere
 privato dei propri mezzi di sussistenza.
 3. Gli Stati parti del presente Patto, ivi compresi quelli che sono responsabili
@@ -109,7 +109,7 @@ Patto.
 
 2
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 0.103.2
 
@@ -198,7 +198,7 @@ della propria libertà, se non per i motivi e secondo la procedura previsti dall
 
 4
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 0.103.2
 
@@ -305,7 +305,7 @@ a interrogare o far interrogare i testimoni a carico e ad ottenere la citazione 
 l’interrogatorio dei testimoni a discarico nelle stesse condizioni dei testimoni
 a carico;
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 0.103.2
 
@@ -397,7 +397,7 @@ necessarie in una società democratica, nell’interesse della sicurezza naziona
 
 8
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 0.103.2
 
@@ -488,7 +488,7 @@ aventi esperienza giuridica.
 
 10
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 0.103.2
 
@@ -571,7 +571,7 @@ proprio regolamento interno.
 ovvero nell’Ufficio delle Nazioni Unite a Ginevra.
 12
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 0.103.2
 
@@ -688,7 +688,7 @@ Per ogni questione, il rapporto è comunicato agli Stati parte interessati.
 
 14
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 0.103.2
 
@@ -791,7 +791,7 @@ generali o speciali in vigore tra loro.
 
 16
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 0.103.2
 
@@ -876,7 +876,7 @@ b)
 della data in cui il presente Patto entrerà in vigore, in conformità all’articolo
 49, e della data in cui entreranno in vigore gli emendamenti ai sensi dell’articolo 51.
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 0.103.2
 
@@ -892,7 +892,7 @@ egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 27 ottobre 20116
+Campo d’applicazione il 31 agosto 20166
 Stati partecipanti
 
 Ratifica
@@ -937,6 +937,7 @@ Hong Kong
 Macao*
 Cipro**
 Colombia
+Congo (Brazzaville)*
 
 24 gennaio
 4 ottobre
@@ -1074,21 +1075,25 @@ Colombia
 3 dicembre
 2 aprile
 29 ottobre
+5 ottobre
 
 1997
 1999
 1969
 1969
+1983 A
 
 1° luglio
 20 dicembre
 23 marzo
 23 marzo
+5 gennaio
 
 1997
 1999
 1976
 1976
+1984
 
 6
 
@@ -1096,14 +1101,12 @@ Colombia
 
 Entrata in vigore
 
-RU 1993 769 3103, 1996 717, 2003 4079, 2004 1375, 2005 2615, 2007 415 3837,
-2008 645, 2009 7097, 2010 2987 e 2011 6527.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 1993 750 3103, 1996 717, 2003 4079, 2004 1375, 2005 2615, 2007 415 3837, 2008
+645, 2009 7097, 2010 2987, 2011 6527 e 2016 3149. Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
 
 0.103.2
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 Stati partecipanti
 
@@ -1114,18 +1117,17 @@ successione (S)
 
 Entrata in vigore
 
-Congo (Brazzaville)*
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)*
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia*
 Danimarca* **
 Dominica
 Dominicana, Repubblica
 Ecuador*
-Egitto
+Egitto*
 El Salvador
 Eritrea
 Estonia**
@@ -1147,7 +1149,7 @@ Grenada
 Guatemala
 Guinea equatoriale
 Guinea*
-Guinea-Bissau
+Guinea-Bissau*
 Guyana*
 Haiti
 Honduras
@@ -1157,9 +1159,9 @@ Iran
 Iraq
 Irlanda* **
 Islanda*
+Israele*
+Italia* **
 
-5 ottobre
-1983 A
 1° novembre 1976 A
 14 settembre 1981 A
 10 aprile
@@ -1233,8 +1235,10 @@ Islanda*
 1989
 22 agosto
 1979
+3 ottobre
+1991
+15 settembre 1978
 
-5 gennaio
 1° febbraio
 14 dicembre
 10 luglio
@@ -1277,8 +1281,9 @@ Islanda*
 23 marzo
 8 marzo
 22 novembre
+3 gennaio
+15 dicembre
 
-1984
 1977
 1981
 1990
@@ -1321,7 +1326,8 @@ Islanda*
 1976
 1990
 1979
-
+1992
+1978
 21
 
 0.103.2
@@ -1335,8 +1341,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Israele*
-Italia* **
 Kazakstan
 Kenya
 Kirghizistan
@@ -1378,9 +1382,10 @@ Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
+Pakistan* **
+Palestina
+Panama
 
-3 ottobre
-15 settembre
 24 gennaio
 1° maggio
 7 ottobre
@@ -1420,8 +1425,6 @@ Sint Maarten
 11 dicembre
 11 dicembre
 
-1991
-1978
 2006
 1972 A
 1994 A
@@ -1461,8 +1464,6 @@ Sint Maarten
 1978
 1978
 
-3 gennaio
-15 dicembre
 24 aprile
 23 marzo
 7 gennaio
@@ -1502,8 +1503,6 @@ Sint Maarten
 11 marzo
 11 marzo
 
-1992
-1978
 2006
 1976
 1995
@@ -1545,15 +1544,27 @@ Sint Maarten
 
 11 dicembre
 11 dicembre
+23 giugno
+2 aprile
+8 marzo
 
 1978
 1978
+2010
+2014 A
+1977
 
 11 marzo
 11 marzo
+23 settembre
+2 luglio
+8 giugno
 
 1979
 1979
+2010
+2014
+1977
 
 22
 
@@ -1561,7 +1572,7 @@ Entrata in vigore
 
 0.103.2
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 Stati partecipanti
 
@@ -1572,8 +1583,6 @@ successione (S)
 
 Entrata in vigore
 
-Pakistan* **
-Panama
 Papua Nuova Guinea
 Paraguay
 Perù*
@@ -1601,7 +1610,7 @@ Ruanda
 Russia*
 Saint Vincent e Grenadine
 Samoa*
-San Marino
+San Marino*
 Seicelle
 Senegal*
 Serbia
@@ -1616,9 +1625,9 @@ Stati Uniti d’America* **
 Sudafrica*
 Sudan
 Suriname
+Svezia* **
+Svizzera* **
 
-23 giugno
-8 marzo
 21 luglio
 10 giugno
 28 aprile
@@ -1636,8 +1645,6 @@ Suriname
 20 maggio
 20 maggio
 
-2010
-1977
 2008 A
 1992 A
 1978
@@ -1655,8 +1662,6 @@ Suriname
 1976
 1976
 
-23 settembre
-8 giugno
 21 ottobre
 10 settembre
 28 luglio
@@ -1674,8 +1679,6 @@ Suriname
 20 agosto
 20 agosto
 
-2010
-1977
 2008
 1992
 1978
@@ -1723,6 +1726,8 @@ Suriname
 10 dicembre
 18 marzo
 28 dicembre
+6 dicembre
+18 giugno
 
 1976
 1981 A
@@ -1746,6 +1751,8 @@ Suriname
 1998
 1986 A
 1976 A
+1971
+1992 A
 
 20 agosto
 8 agosto
@@ -1769,6 +1776,8 @@ Suriname
 10 marzo
 18 giugno
 28 marzo
+23 marzo
+18 settembre
 
 1976
 1981
@@ -1792,6 +1801,8 @@ Suriname
 1999
 1986
 1977
+1976
+1992
 23
 
 0.103.2
@@ -1805,8 +1816,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Svezia* **
-Svizzera* **
 Swaziland
 Tagikistan
 Tanzania
@@ -1829,8 +1838,6 @@ Yemen*
 Zambia
 Zimbabwe*
 
-6 dicembre
-18 giugno
 26 marzo
 4 gennaio
 11 giugno
@@ -1853,13 +1860,8 @@ Zimbabwe*
 10 aprile
 13 maggio
 
-*
-**
-
 Entrata in vigore
 
-1971
-1992 A
 2004 A
 1999 A
 1976 A
@@ -1882,8 +1884,6 @@ Entrata in vigore
 1984 A
 1991 A
 
-23 marzo
-18 settembre
 26 giugno
 4 aprile
 11 settembre
@@ -1906,8 +1906,6 @@ Entrata in vigore
 10 luglio
 13 agosto
 
-1976
-1992
 2004
 1999
 1976
@@ -1930,16 +1928,15 @@ Entrata in vigore
 1984
 1991
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
-Le obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
-consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+I testi francesi e inglesi si potevano consultare sul Sito Internet della Organizzazione delle
+Nazioni Unite: http://treaties.un.org/ od ottenere alla Direzione del diritto internazionale
+pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
-Dichiarazioni in merito al riconoscimento della competenza
-del Comitato dei diritti dell’uomo in virtù dell’articolo 41
+Dichiarazioni in merito al riconoscimento della competenza del
+Comitato dei diritti dell’uomo in virtù dell’articolo 41
 Svizzera
 La Svizzera dichiara, in virtù dell’articolo 41, di riconoscere, per una durata di
 cinque anni (a decorrere dal 16 aprile 2010)7, la competenza del Comitato dei diritti
@@ -1952,7 +1949,7 @@ afferma che un altro Stato parte non adempie i suoi obblighi derivantigli dal Pa
 
 RU 2010 2987
 
-Diritti civili e politici
+Diritti civili e politici. Patto internazionale
 
 0.103.2
 
