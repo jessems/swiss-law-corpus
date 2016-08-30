@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Pacte international du 16 décembre 1966 relatif aux droits civils et politiques"
 lang: "fr"
-version: "2011-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20111027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20111027-fr-pdf-a.pdf"
+version: "2016-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20160831/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20160831-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 27 octobre 2011)
+(Etat le 31
+
+août 2016)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -42,7 +44,10 @@ Art. 1
 1. Tous les peuples ont le droit de disposer d’eux-mêmes. En vertu de ce droit, ils
 déterminent librement leur statut politique et assurent librement leur développement
 économique, social et culturel.
-
+2. Pour atteindre leurs fins, tous les peuples peuvent disposer librement de leurs
+richesses et de leurs ressources naturelles, sans préjudice des obligations qui découlent de la coopération économique internationale, fondée sur le principe de l’intérêt
+mutuel, et du droit international. En aucun cas, un peuple ne pourra être privé de ses
+propres moyens de subsistance.
 RO 1993 750; FF 1991 I 1129
 1
 RO 1993 747
@@ -55,10 +60,6 @@ RS 0.120
 
 Droits de l’homme et libertés fondamentales
 
-2. Pour atteindre leurs fins, tous les peuples peuvent disposer librement de leurs
-richesses et de leurs ressources naturelles, sans préjudice des obligations qui découlent de la coopération économique internationale, fondée sur le principe de l’intérêt
-mutuel, et du droit international. En aucun cas, un peuple ne pourra être privé de ses
-propres moyens de subsistance.
 3. Les Etats parties au présent Pacte, y compris ceux qui ont la responsabilité
 d’administrer des territoires non autonomes et des territoires sous tutelle, sont tenus
 de faciliter la réalisation du droit des peuples à disposer d’eux-mêmes, et de respecter ce droit, conformément aux dispositions de la Charte des Nations Unies.
@@ -76,38 +77,38 @@ vigueur.
 3. Les Etats parties au présent Pacte s’engagent à:
 a)
 
-Garantir que toute personne dont les droits et libertés reconnus dans le présent Pacte auront été violés disposera d’un recours utile, alors même que la
+garantir que toute personne dont les droits et libertés reconnus dans le présent Pacte auront été violés disposera d’un recours utile, alors même que la
 violation aurait été commise par des personnes agissant dans l’exercice de
 leurs fonctions officielles;
 
 b)
 
-Garantir que l’autorité compétente, judiciaire, administrative ou législative,
+garantir que l’autorité compétente, judiciaire, administrative ou législative,
 ou toute autre autorité compétente selon la législation de l’Etat, statuera sur
 les droits de la personne qui forme le recours et à développer les possibilités
 de recours juridictionnel;
 
 c)
 
-Garantir la bonne suite donnée par les autorités compétentes à tout recours
+garantir la bonne suite donnée par les autorités compétentes à tout recours
 qui aura été reconnu justifié.
 
 Art. 3
 Les Etats parties au présent Pacte s’engagent à assurer le droit égal des hommes et
 des femmes de jouir de tous les droits civils et politiques énoncés dans le présent
 Pacte.
-
-2
-
-Droits civils et politiques
-
-0.103.2
-
 Art. 4
 1. Dans le cas où un danger public exceptionnel menace l’existence de la nation et
 est proclamé par un acte officiel, les Etats parties au présent Pacte peuvent prendre,
 dans la stricte mesure où la situation l’exige, des mesures dérogeant aux obligations
 prévues dans le présent Pacte, sous réserve que ces mesures ne soient pas incompatibles avec les autres obligations que leur impose le droit international et qu’elles
+
+2
+
+Droits civils et politiques. Pacte international
+
+0.103.2
+
 n’entraînent pas une discrimination fondée uniquement sur la race, la couleur, le
 sexe, la langue, la religion ou l’origine sociale.
 2. La disposition précédente n’autorise aucune dérogation aux art. 6, 7, 8 (par 1 et
@@ -130,23 +131,21 @@ Art. 6
 1. Le droit à la vie est inhérent à la personne humaine. Ce droit doit être protégé par
 la loi. Nul ne peut être arbitrairement privé de la vie.
 2. Dans les pays où la peine de mort n’a pas été abolie, une sentence de mort ne
-peut être prononcée que pour les crimes les plus graves, conformément à la législation en vigueur au moment où le crime a été commis et qui ne doit pas être en
-contradiction avec les dispositions du présent Pacte ni avec la Convention pour la
-prévention et la répression du crime de génocide. Cette peine ne peut être appliquée
+peut être prononcée que pour les crimes les plus graves, conformément à la législation en vigueur au moment où le crime a été commis et qui ne doit pas être en contradiction avec les dispositions du présent Pacte ni avec la Convention pour la prévention et la répression du crime de génocide. Cette peine ne peut être appliquée
 qu’en vertu d’un jugement définitif rendu par un tribunal compétent.
 3. Lorsque la privation de la vie constitue le crime de génocide, il est entendu
 qu’aucune disposition du présent article n’autorise un Etat partie au présent Pacte à
 déroger d’aucune manière à une obligation quelconque assumée en vertu des dispositions de la Convention pour la prévention et la répression du crime de génocide.
+4. Tout condamné à mort a le droit de solliciter la grâce ou la commutation de la
+peine. L’amnistie, la grâce ou la commutation de la peine de mort peuvent dans tous
+les cas être accordées.
+5. Une sentence de mort ne peut être imposée pour des crimes commis par des personnes âgées de moins de 18 ans et ne peut être exécutée contre des femmes enceintes.
 3
 
 0.103.2
 
 Droits de l’homme et libertés fondamentales
 
-4. Tout condamné à mort a le droit de solliciter la grâce ou la commutation de la
-peine. L’amnistie, la grâce ou la commutation de la peine de mort peuvent dans tous
-les cas être accordées.
-5. Une sentence de mort ne peut être imposée pour des crimes commis par des personnes âgées de moins de 18 ans et ne peut être exécutée contre des femmes enceintes.
 6. Aucune disposition du présent article ne peut être invoquée pour retarder ou
 empêcher l’abolition de la peine capitale par un Etat partie au présent Pacte.
 Art. 7
@@ -159,38 +158,31 @@ leurs formes, sont interdits.
 2. Nul ne sera tenu en servitude.
 3. a)
 
-Nul ne sera astreint à accomplir un travail forcé ou obligatoire;
+Nul ne sera astreint à accomplir un travail forcé ou obligatoire.
 
 b)
 
 L’alinéa a du présent paragraphe ne saurait être interprété comme interdisant, dans les pays où certains crimes peuvent être punis de détention
 accompagnée de travaux forcés, l’accomplissement d’une peine de travaux
-forcés, infligée par un tribunal compétent;
+forcés, infligée par un tribunal compétent.
 
 c)
 
 N’est pas considéré comme «travail forcé ou obligatoire» au sens du présent
 paragraphe:
-i) Tout travail ou service, non visé à l’al. b, normalement requis d’un individu qui est détenu en vertu d’une décision de justice régulière ou qui,
+i) tout travail ou service, non visé à l’al. b, normalement requis d’un individu qui est détenu en vertu d’une décision de justice régulière ou qui,
 ayant fait l’objet d’une telle décision, est libéré conditionnellement;
-ii) Tout service de caractère militaire et, dans les pays où l’objection de
+ii) tout service de caractère militaire et, dans les pays où l’objection de
 conscience est admise, tout service national exigé des objecteurs de
 conscience en vertu de la loi;
-iii) Tout service exigé dans les cas de force majeure ou de sinistres qui
+iii) tout service exigé dans les cas de force majeure ou de sinistres qui
 menacent la vie ou le bien-être de la communauté;
-iv) Tout travail ou tout service formant partie des obligations civiques normales.
+iv) tout travail ou tout service formant partie des obligations civiques normales.
 
 Art. 9
 1. Tout individu a droit à la liberté et à la sécurité de sa personne. Nul ne peut faire
 l’objet d’une arrestation ou d’une détention arbitraires. Nul ne peut être privé de sa
 liberté, si ce n’est pour des motifs et conformément à la procédure prévus par la loi.
-
-4
-
-Droits civils et politiques
-
-0.103.2
-
 2. Tout individu arrêté sera informé, au moment de son arrestation, des raisons de
 cette arrestation et recevra notification, dans le plus court délai, de toute accusation
 portée contre lui.
@@ -199,6 +191,12 @@ plus court délai devant un juge ou une autre autorité habilitée par la loi à
 fonctions judiciaires, et devra être jugé dans un délai raisonnable ou libéré. La
 détention de personnes qui attendent de passer en jugement ne doit pas être de règle,
 mais la mise en liberté peut être subordonnée à des garanties assurant la comparution
+4
+
+Droits civils et politiques. Pacte international
+
+0.103.2
+
 de l’intéressé à l’audience, à tous les autres actes de la procédure et, le cas échéant,
 pour l’exécution du jugement.
 4. Quiconque se trouve privé de sa liberté par arrestation ou détention a le droit
@@ -212,7 +210,7 @@ la dignité inhérente à la personne humaine.
 
 Les prévenus sont, sauf dans des circonstances exceptionnelles, séparés des
 condamnés et sont soumis à un régime distinct, approprié à leur condition de
-personnes non condamnées;
+personnes non condamnées.
 
 b)
 
@@ -230,13 +228,6 @@ librement et d’y choisir librement sa résidence.
 3. Les droits mentionnés ci-dessus ne peuvent être l’objet de restrictions que si celles-ci sont prévues par la loi, nécessaires pour protéger la sécurité nationale, l’ordre
 public, la santé ou la moralité publiques, ou les droits et libertés d’autrui, et compatibles avec les autres droits reconnus par le présent Pacte.
 4. Nul ne peut être arbitrairement privé du droit d’entrer dans son propre pays.
-
-5
-
-0.103.2
-
-Droits de l’homme et libertés fondamentales
-
 Art. 13
 Un étranger qui se trouve légalement sur le territoire d’un Etat partie au présent
 Pacte ne peut en être expulsé qu’en exécution d’une décision prise conformément à
@@ -244,6 +235,12 @@ la loi et, à moins que des raisons impérieuses de sécurité nationale ne s’
 il doit avoir la possibilité de faire valoir les raisons qui militent contre son expulsion
 et de faire examiner son cas par l’autorité compétente, ou par une ou plusieurs personnes spécialement désignées par ladite autorité, en se faisant représenter à cette
 fin.
+5
+
+0.103.2
+
+Droits de l’homme et libertés fondamentales
+
 Art. 14
 1. Tous sont égaux devant les tribunaux et les cours de justice. Toute personne a
 droit à ce que sa cause soit entendue équitablement et publiquement par un tribunal
@@ -261,27 +258,24 @@ ou sur la tutelle des enfants.
 ce que sa culpabilité ait été légalement établie.
 3. Toute personne accusée d’une infraction pénale a droit, en pleine égalité, au
 moins aux garanties suivantes:
-
-6
-
 a)
 
-A être informée, dans le plus court délai, dans une langue qu’elle comprend
+à être informée, dans le plus court délai, dans une langue qu’elle comprend
 et de façon détaillée, de la nature et des motifs de l’accusation portée contre
 elle;
 
 b)
 
-A disposer du temps et des facilités nécessaires à la préparation de sa
-défense et à communiquer avec le conseil de son choix;
+à disposer du temps et des facilités nécessaires à la préparation de sa défense
+et à communiquer avec le conseil de son choix;
 
 c)
 
-A être jugée sans retard excessif;
+àêtre jugée sans retard excessif;
 
 d)
 
-A être présente au procès et à se défendre elle-même ou à avoir l’assistance
+à être présente au procès et à se défendre elle-même ou à avoir l’assistance
 d’un défenseur de son choix; si elle n’a pas de défenseur, à être informée de
 son droit d’en avoir un, et, chaque fois que l’intérêt de la justice l’exige, à se
 voir attribuer d’office un défenseur, sans frais, si elle n’a pas les moyens de
@@ -289,27 +283,29 @@ le rémunérer;
 
 e)
 
-A interroger ou faire interroger les témoins à charge et à obtenir la comparution et l’interrogatoire des témoins à décharge dans les mêmes conditions
+à interroger ou faire interroger les témoins à charge et à obtenir la comparution et l’interrogatoire des témoins à décharge dans les mêmes conditions
 que les témoins à charge;
 
 f)
 
-A se faire assister gratuitement d’un interprète si elle ne comprend pas ou ne
+à se faire assister gratuitement d’un interprète si elle ne comprend pas ou ne
 parle pas la langue employée à l’audience;
-
-Droits civils et politiques
 
 g)
 
-0.103.2
-
-A ne pas être forcée de témoigner contre elle-même ou de s’avouer coupable.
+à ne pas être forcée de témoigner contre elle-même ou de s’avouer coupable.
 
 4. La procédure applicable aux jeunes gens qui ne sont pas encore majeurs au regard
 de la loi pénale tiendra compte de leur âge et de l’intérêt que présente leur rééducation.
 5. Toute personne déclarée coupable d’une infraction a le droit de faire examiner
-par une juridiction supérieure la déclaration de culpabilité et la condamnation,
-conformément à la loi.
+par une juridiction supérieure la déclaration de culpabilité et la condamnation, conformément à la loi.
+
+6
+
+Droits civils et politiques. Pacte international
+
+0.103.2
+
 6. Lorsqu’une condamnation pénale définitive est ultérieurement annulée ou lorsque
 la grâce est accordée parce qu’un fait nouveau ou nouvellement révélé prouve qu’il
 s’est produit une erreur judiciaire, la personne qui a subi une peine à raison de cette
@@ -337,13 +333,6 @@ famille, son domicile ou sa correspondance, ni d’atteintes illégales à son h
 à sa réputation.
 2. Toute personne a droit à la protection de la loi contre de telles immixtions ou de
 telles atteintes.
-
-7
-
-0.103.2
-
-Droits de l’homme et libertés fondamentales
-
 Art. 18
 1. Toute personne a droit à la liberté de pensée, de conscience et de religion; ce
 droit implique la liberté d’avoir ou d’adopter une religion ou une conviction de son
@@ -353,6 +342,12 @@ des rites, les pratiques et l’enseignement.
 d’adopter une religion ou une conviction de son choix.
 3. La liberté de manifester sa religion ou ses convictions ne peut faire l’objet que
 des seules restrictions prévues par la loi et qui sont nécessaires à la protection de la
+7
+
+0.103.2
+
+Droits de l’homme et libertés fondamentales
+
 sécurité, de l’ordre et de la santé publique, ou de la morale ou des libertés et droits
 fondamentaux d’autrui.
 4. Les Etats parties au présent Pacte s’engagent à respecter la liberté des parents et,
@@ -369,12 +364,12 @@ spéciaux et des responsabilités spéciales. Il peut en conséquence être soum
 nécessaires:
 a)
 
-Au respect des droits ou de la réputation d’autrui;
+au respect des droits ou de la réputation d’autrui;
 
 b)
 
-A la sauvegarde de la sécurité nationale, de l’ordre public, de la santé ou de
-la moralité publiques.
+à la sauvegarde de la sécurité nationale, de l’ordre public, de la santé ou de la
+moralité publiques.
 
 Art. 20
 1. Toute propagande en faveur de la guerre est interdite par la loi.
@@ -386,13 +381,6 @@ que des seules restrictions imposées conformément à la loi et qui sont néces
 dans une société démocratique, dans l’intérêt de la sécurité nationale, de la sûreté
 publique, de l’ordre public ou pour protéger la santé ou la moralité publiques, ou les
 droits et les libertés d’autrui.
-
-8
-
-Droits civils et politiques
-
-0.103.2
-
 Art. 22
 1. Toute personne a le droit de s’associer librement avec d’autres, y compris le droit
 de constituer des syndicats et d’y adhérer pour la protection de ses intérêts.
@@ -401,6 +389,13 @@ la loi et qui sont nécessaires dans une société démocratique, dans l’inté
 moralité publiques ou les droits et les libertés d’autrui. Le présent article n’empêche
 pas de soumettre à des restrictions légales l’exercice de ce droit par les membres des
 forces armées et de la police.
+
+8
+
+Droits civils et politiques. Pacte international
+
+0.103.2
+
 3. Aucune disposition du présent article ne permet aux Etats parties à la Convention
 de 19483 de l’Organisation internationale du Travail concernant la liberté syndicale
 et la protection du droit syndical de prendre des mesures législatives portant atteinte
@@ -424,8 +419,27 @@ sa condition de mineur.
 2. Tout enfant doit être enregistré immédiatement après sa naissance et avoir un
 nom.
 3. Tout enfant a le droit d’acquérir une nationalité.
+Art. 25
+Tout citoyen a le droit et la possibilité, sans aucune des discriminations visées à
+l’art. 2 et sans restrictions déraisonnables:
 
 3
+
+a)
+
+de prendre part à la direction des affaires publiques, soit directement, soit par
+l’intermédiaire de représentants librement choisis;
+
+b)
+
+de voter et d’être élu, au cours d’élections périodiques, honnêtes, au suffrage
+universel et égal et au scrutin secret, assurant l’expression libre de la volonté
+des électeurs;
+
+c)
+
+d’accéder, dans des conditions générales d’égalité, aux fonctions publiques
+de son pays.
 
 RS 0.822.719.7
 
@@ -434,24 +448,6 @@ RS 0.822.719.7
 0.103.2
 
 Droits de l’homme et libertés fondamentales
-
-Art. 25
-Tout citoyen a le droit et la possibilité, sans aucune des discriminations visées à
-l’art. 2 et sans restrictions déraisonnables:
-a)
-
-De prendre part à la direction des affaires publiques, soit directement, soit
-par l’intermédiaire de représentants librement choisis;
-
-b)
-
-De voter et d’être élu, au cours d’élections périodiques, honnêtes, au suffrage universel et égal et au scrutin secret, assurant l’expression libre de la
-volonté des électeurs;
-
-c)
-
-D’accéder, dans des conditions générales d’égalité, aux fonctions publiques
-de son pays.
 
 Art. 26
 Toutes les personnes sont égales devant la loi et ont droit sans discrimination à une
@@ -472,13 +468,6 @@ définies ci-après.
 2. Le Comité est composé de ressortissants des Etats parties au présent Pacte, qui
 doivent être des personnalités de haute moralité et possédant une compétence reconnue dans le domaine des droits de l’homme. Il sera tenu compte de l’intérêt que présente la participation aux travaux du Comité de quelques personnes ayant une expérience juridique.
 3. Les membres du Comité sont élus et siègent à titre individuel.
-
-10
-
-Droits civils et politiques
-
-0.103.2
-
 Art. 29
 1. Les membres du Comité sont élus au scrutin secret sur une liste de personnes
 réunissant les conditions prévues à l’art. 28, et présentées à cet effet par les Etats
@@ -491,7 +480,13 @@ Art. 30
 vigueur du présent Pacte.
 2. Quatre mois au moins avant la date de toute élection au Comité, autre qu’une
 élection en vue de pourvoir à une vacance déclarée conformément à l’art. 34, le
-Secrétaire général de l’Organisation des Nations Unies invite par écrit les Etats parties au présent Pacte à désigner, dans un délai de trois mois, les candidats qu’ils proposent comme membres du Comité.
+Secrétaire général de l’Organisation des Nations Unies invite par écrit les Etats par10
+
+Droits civils et politiques. Pacte international
+
+0.103.2
+
+ties au présent Pacte à désigner, dans un délai de trois mois, les candidats qu’ils proposent comme membres du Comité.
 3. Le Secrétaire général de l’Organisation des Nations Unies dresse la liste alphabétique de toutes les personnes ainsi présentées en mentionnant les Etats parties qui les
 ont présentées et la communique aux Etats parties au présent Pacte au plus tard un
 mois avant la date de chaque élection.
@@ -512,13 +507,6 @@ présentés à nouveau. Toutefois, le mandat de neuf des membres élus lors de l
 réunion visée au par. 4 de l’art. 30.
 2. A l’expiration du mandat, les élections ont lieu conformément aux dispositions
 des articles précédents de la présente partie du Pacte.
-
-11
-
-0.103.2
-
-Droits de l’homme et libertés fondamentales
-
 Art. 33
 1. Si, de l’avis unanime des autres membres, un membre du Comité a cessé de remplir ses fonctions pour toute cause autre qu’une absence de caractère temporaire, le
 Président du Comité en informe le Secrétaire général de l’Organisation des Nations
@@ -531,6 +519,12 @@ Art. 34
 1. Lorsqu’une vacance est déclarée conformément à l’art. 33 et si le mandat du
 membre à remplacer n’expire pas dans les six mois qui suivent la date à laquelle la
 vacance a été déclarée, le Secrétaire général de l’Organisation des Nations Unies en
+11
+
+0.103.2
+
+Droits de l’homme et libertés fondamentales
+
 avise les Etats parties au présent Pacte qui peuvent, dans un délai de deux mois,
 désigner des candidats conformément aux dispositions de l’art. 29 en vue de pourvoir à la vacance.
 2. Le Secrétaire général de l’Organisation des Nations Unies dresse la liste alphabétique des personnes ainsi présentées et la communique aux Etats parties au présent
@@ -550,13 +544,6 @@ efficacement des fonctions qui lui sont confiées en vertu du présent Pacte.
 Art. 37
 1. Le Secrétaire général de l’Organisation des Nations Unies convoque les membres
 du Comité, pour la première réunion, au Siège de l’Organisation.
-
-12
-
-Droits civils et politiques
-
-0.103.2
-
 2. Après sa première réunion, le Comité se réunit à toute occasion prévue par son
 règlement intérieur.
 3. Les réunions du Comité ont normalement lieu au Siège de l’Organisation des
@@ -569,6 +556,13 @@ Art. 39
 sont rééligibles.
 2. Le Comité établit lui-même son règlement intérieur; celui-ci doit, toutefois,
 contenir entre autres les dispositions suivantes:
+
+12
+
+Droits civils et politiques. Pacte international
+
+0.103.2
+
 a)
 
 le quorum est de douze membres;
@@ -582,12 +576,12 @@ Art. 40
 mesures qu’ils auront arrêtées et qui donnent effet aux droits reconnus dans le présent Pacte et sur les progrès réalisés dans la jouissance de ces droits:
 a)
 
-Dans un délai d’un an à compter de l’entrée en vigueur du présent Pacte,
-pour chaque Etat partie intéressé en ce qui le concerne;
+dans un délai d’un an à compter de l’entrée en vigueur du présent Pacte, pour
+chaque Etat partie intéressé en ce qui le concerne;
 
 b)
 
-Par la suite, chaque fois que le Comité en fera la demande.
+par la suite, chaque fois que le Comité en fera la demande.
 
 2. Tous les rapports seront adressés au Secrétaire général de l’Organisation des
 Nations Unies qui les transmettra au Comité pour examen. Les rapports devront
@@ -599,21 +593,12 @@ adresse aux Etats parties ses propres rapports, ainsi que toutes observations g�
 reçus d’Etats parties au présent Pacte.
 5. Les Etats parties au présent Pacte peuvent présenter au Comité des commentaires
 sur toute observation qui serait faite en vertu du par. 4 du présent article.
-
-13
-
-0.103.2
-
-Droits de l’homme et libertés fondamentales
-
 Art. 41
 1. Tout Etat partie au présent Pacte peut, en vertu du présent article, déclarer à tout
 moment qu’il reconnaît la compétence du Comité pour recevoir et examiner des
 communications dans lesquelles un Etat partie prétend qu’un autre Etat partie ne
 s’acquitte pas de ses obligations au titre du présent Pacte. Les communications présentées en vertu du présent article ne peuvent être reçues et examinées que si elles
-émanent d’un Etat partie qui a fait une déclaration reconnaissant, en ce qui le
-concerne, la compétence du Comité. Le Comité ne reçoit aucune communication
-intéressant un Etat partie qui n’a pas fait une telle déclaration. La procédure ci-après
+émanent d’un Etat partie qui a fait une déclaration reconnaissant, en ce qui le concerne, la compétence du Comité. Le Comité ne reçoit aucune communication intéressant un Etat partie qui n’a pas fait une telle déclaration. La procédure ci-après
 s’applique à l’égard des communications reçues conformément au présent article:
 a)
 
@@ -621,9 +606,17 @@ Si un Etat partie au présent Pacte estime qu’un autre Etat également partie 
 ce pacte n’en applique pas les dispositions, il peut appeler, par communication écrite, l’attention de cet Etat sur la question. Dans un délai de trois mois
 à compter de la réception de la communication, l’Etat destinataire fera tenir à
 l’Etat qui a adressé la communication des explications ou toutes autres
-déclarations écrites élucidant la question, qui devront comprendre, dans toute la mesure possible et utile, des indications sur ses règles de procédure et
-sur les moyens de recours soit déjà utilisés, soit en instance, soit encore ouverts.
+déclarations écrites élucidant la question, qui devront comprendre, dans
+toute la mesure possible et utile, des indications sur ses règles de procédure
 
+13
+
+0.103.2
+
+Droits de l’homme et libertés fondamentales
+
+et sur les moyens de recours soit déjà utilisés, soit en instance, soit encore
+ouverts.
 b)
 
 Si, dans un délai de six mois à compter de la date de réception de la communication originale par l’Etat destinataire, la question n’est pas réglée à la
@@ -636,8 +629,6 @@ Le Comité ne peut connaître d’une affaire qui lui est soumise qu’après s�
 assuré que tous les recours internes disponibles ont été utilisés et épuisés,
 conformément aux principes de droit international généralement reconnus.
 Cette règle ne s’applique pas dans les cas où les procédures de recours excèdent les délais raisonnables.
-
-14
 
 d)
 
@@ -665,22 +656,14 @@ h)
 
 Le Comité doit présenter un rapport dans un délai de douze mois à compter
 du jour où il a reçu la notification visée à l’al. b:
-
-Droits civils et politiques
-
-i)
-ii)
-
-0.103.2
-
-Si une solution a pu être trouvée conformément aux dispositions de
+i) si une solution a pu être trouvée conformément aux dispositions de
 l’alinéa e, le Comité se borne, dans son rapport, à un bref exposé des
 faits et de la solution intervenue;
-Si une solution n’a pu être trouvée conformément aux dispositions de
+ii) si une solution n’a pu être trouvée conformément aux dispositions de
 l’alinéa e, le Comité se borne, dans son rapport, à un bref exposé des
 faits; le texte des observations écrites et le procès-verbal des observations orales présentées par les Etats parties intéressés sont joints au rapport.
-
 Pour chaque affaire, le rapport est communiqué aux Etats parties intéressés.
+
 2. Les dispositions du présent article entreront en vigueur lorsque dix Etats parties
 au présent Pacte auront fait la déclaration prévue au paragraphe 1 du présent article.
 Ladite déclaration est déposée par l’Etat partie auprès du Secrétaire général de
@@ -688,16 +671,22 @@ l’Organisation des Nations Unies, qui en communique copie aux autres Etats par
 Une déclaration peut être retirée à tout moment au moyen d’une notification adressée au Secrétaire général. Ce retrait est sans préjudice de l’examen de toute question
 qui fait l’objet d’une communication déjà transmise en vertu du présent article;
 aucune autre communication d’un Etat partie ne sera reçue après que le Secrétaire
+
+14
+
+Droits civils et politiques. Pacte international
+
+0.103.2
+
 général aura reçu notification du retrait de la déclaration, à moins que l’Etat partie
 intéressé n’ait fait une nouvelle déclaration.
 Art. 42
 1. a)
 
 Si une question soumise au Comité conformément à l’art. 41 n’est pas réglée
-à la satisfaction des Etats parties intéressés, le Comité peut, avec l’assentiment préalable des Etats parties intéressés, désigner une commission de
-conciliation ad hoc (ci-après dénommée la Commission). La Commission
-met ses bons offices à la disposition des Etats parties intéressés, afin de parvenir à une solution amiable de la question, fondée sur le respect du présent
-Pacte;
+à la satisfaction des Etats parties intéressés, le Comité peut, avec l’assentiment préalable des Etats parties intéressés, désigner une commission de conciliation ad hoc (ci-après dénommée la Commission). La Commission met
+ses bons offices à la disposition des Etats parties intéressés, afin de parvenir
+à une solution amiable de la question, fondée sur le respect du présent Pacte.
 
 b)
 
@@ -715,13 +704,6 @@ Pacte, ni d’un Etat partie qui n’a pas fait la déclaration prévue à l’a
 Nations Unies ou à l’Office des Nations Unies à Genève. Toutefois, elle peut se
 réunir en tout autre lieu approprié que peut déterminer la Commission en consultation avec le Secrétaire général de l’Organisation des Nations Unies et les Etats
 parties intéressés.
-
-15
-
-0.103.2
-
-Droits de l’homme et libertés fondamentales
-
 5. Le secrétariat prévu à l’art. 36 prête également ses services aux commissions
 désignées en vertu du présent article.
 6. Les renseignements obtenus et dépouillés par le Comité sont mis à la disposition
@@ -731,25 +713,30 @@ lui fournir tout renseignement complémentaire pertinent.
 délai maximum de douze mois après qu’elle en aura été saisie, la Commission soumet un rapport au Président du Comité qui le communique aux Etats parties intéressés:
 a)
 
-Si la Commission ne peut achever l’examen de la question dans les douze
+si la Commission ne peut achever l’examen de la question dans les douze
 mois, elle se borne à indiquer brièvement dans son rapport où elle en est de
 l’examen de la question;
 
 b)
 
-Si l’on est parvenu à un règlement amiable de la question, fondé sur le respect des droits de l’homme reconnus dans le présent Pacte, la Commission
+si l’on est parvenu à un règlement amiable de la question, fondé sur le respect des droits de l’homme reconnus dans le présent Pacte, la Commission
 se borne à indiquer brièvement dans son rapport les faits et le règlement
 auquel on est parvenu;
 
 c)
 
-Si l’on n’est pas parvenu à un règlement au sens de l’al. b, la Commission
+si l’on n’est pas parvenu à un règlement au sens de l’al. b, la Commission
 fait figurer dans son rapport ses conclusions sur tous les points de fait relatifs
-à la question débattue entre les Etats parties intéressés ainsi que ses constatations sur les possibilités de règlement amiable de l’affaire; le rapport renferme également les observations écrites et un procès-verbal des observations orales présentées par les Etats parties intéressés;
+15
 
+0.103.2
+
+Droits de l’homme et libertés fondamentales
+
+à la question débattue entre les Etats parties intéressés ainsi que ses constatations sur les possibilités de règlement amiable de l’affaire; le rapport renferme également les observations écrites et un procès-verbal des observations orales présentées par les Etats parties intéressés;
 d)
 
-Si le rapport de la Commission est soumis conformément à l’al. c, les Etats
+si le rapport de la Commission est soumis conformément à l’al. c, les Etats
 parties intéressés font savoir au Président du Comité, dans un délai de trois
 mois après la réception du rapport, s’ils acceptent ou non les termes du rapport de la Commission.
 
@@ -765,13 +752,6 @@ Les membres du Comité et les membres des commissions de conciliation ad hoc qui
 pourraient être désignés conformément à l’art. 42 ont droit aux facilités, privilèges et
 immunités reconnus aux experts en mission pour l’Organisation des Nations Unies,
 tels qu’ils sont énoncés dans les sections pertinentes de la Convention sur les privilèges et les immunités des Nations Unies.
-
-16
-
-Droits civils et politiques
-
-0.103.2
-
 Art. 44
 Les dispositions de mise en œuvre du présent Pacte s’appliquent sans préjudice des
 procédures instituées en matière de droits de l’homme aux termes ou en vertu des
@@ -782,6 +762,12 @@ internationaux généraux ou spéciaux qui les lient.
 Art. 45
 Le Comité adresse chaque année à l’Assemblée générale des Nations Unies, par
 l’intermédiaire du Conseil économique et social, un rapport sur ses travaux.
+
+16
+
+Droits civils et politiques. Pacte international
+
+0.103.2
 
 Cinquième partie
 Art. 46
@@ -805,16 +791,6 @@ autre Etat invité par l’Assemblée générale des Nations Unies à devenir pa
 déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 3. Le présent Pacte sera ouvert à l’adhésion de tout Etat visé au par. 1 du présent
 article.
-4
-
-RS 0.193.501
-
-17
-
-0.103.2
-
-Droits de l’homme et libertés fondamentales
-
 4. L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Secrétaire
 général de l’Organisation des Nations Unies.
 5. Le Secrétaire général de l’Organisation des Nations Unies informe tous les Etats
@@ -825,6 +801,17 @@ Art. 49
 Secrétaire général de l’Organisation des Nations Unies du trente-cinquième instrument de ratification ou d’adhésion.
 2. Pour chacun des Etats qui ratifieront le présent Pacte ou y adhéreront après le
 dépôt du trente-cinquième instrument de ratification ou d’adhésion, ledit Pacte
+
+4
+
+RS 0.193.501
+
+17
+
+0.103.2
+
+Droits de l’homme et libertés fondamentales
+
 entrera en vigueur trois mois après la date du dépôt par cet Etat de son instrument de
 ratification ou d’adhésion.
 Art. 50
@@ -844,26 +831,26 @@ Pacte.
 3. Lorsque ces amendements entrent en vigueur, ils sont obligatoires pour les Etats
 parties qui les ont acceptés, les autres Etats parties restant liés par les dispositions du
 présent Pacte et par tout amendement antérieur qu’ils ont accepté.
-
-18
-
-Droits civils et politiques
-
-0.103.2
-
 Art. 52
 Indépendamment des notifications prévues au par. 5 de l’art. 48, le Secrétaire général de l’Organisation des Nations Unies informera tous les Etats visés au par. 1 dudit
 article:
+
+18
+
 a)
 
-Des signatures apposées au présent Pacte et des instruments de ratification et
+des signatures apposées au présent Pacte et des instruments de ratification et
 d’adhésion déposés conformément à l’art. 48;
 
 b)
 
-De la date à laquelle le présent Pacte entrera en vigueur conformément à
+de la date à laquelle le présent Pacte entrera en vigueur conformément à
 l’art. 49 et de la date à laquelle entreront en vigueur les amendements prévus
 à l’art.. 51.
+
+Droits civils et politiques. Pacte international
+
+0.103.2
 
 Art. 53
 1. Le présent Pacte, dont les textes anglais, chinois, espagnol, français et russe font
@@ -878,7 +865,7 @@ certifiée conforme du présent Pacte à tous les Etats visés à l’art. 48.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 27 octobre 20115
+Champ d’application le 31 août 20165
 Etats parties
 
 Ratification
@@ -923,7 +910,6 @@ Hong Kong
 Macao*
 Chypre**
 Colombie
-Congo (Brazzaville)*
 
 24 janvier
 10 décembre
@@ -1061,25 +1047,21 @@ Congo (Brazzaville)*
 3 décembre
 2 avril
 29 octobre
-5 octobre
 
 1997
 1999
 1969
 1969
-1983 A
 
 1er juillet
 20 décembre
 23 mars
 23 mars
-5 janvier
 
 1997
 1999
 1976
 1976
-1984
 
 5
 
@@ -1088,12 +1070,13 @@ Congo (Brazzaville)*
 Entrée en vigueur
 
 RO 1993 769 3103, 1996 717, 2003 4079, 2004 1375, 2005 2615, 2007 415 3837, 2008
-645, 2009 7097, 2010 2987 et 2011 6527. Une version du champ d’application mise à
-jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+645, 2009 7097, 2010 2987, 2011 6527, 2016 3149.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.103.2
 
-Droits civils et politiques
+Droits civils et politiques. Pacte international
 
 Etats parties
 
@@ -1102,6 +1085,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Congo (Brazzaville)*
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)*
@@ -1130,7 +1114,7 @@ Grenade
 Guatemala
 Guinée*
 Guinée équatoriale
-Guinée-Bissau
+Guinée-Bissau*
 Guyana*
 Haïti
 Honduras
@@ -1145,8 +1129,8 @@ Israël*
 Italie* **
 Jamaïque
 Japon*
-Jordanie
 
+5 octobre
 1er novembre
 14 septembre
 10 avril
@@ -1190,10 +1174,10 @@ Jordanie
 15 septembre
 3 octobre
 21 juin
-28 mai
 
 Entrée en vigueur
 
+1983 A
 1976 A
 1981 A
 1990 A
@@ -1237,8 +1221,8 @@ Entrée en vigueur
 1978
 1975
 1979
-1975
 
+5 janvier
 1er février
 14 décembre
 10 juillet
@@ -1282,8 +1266,8 @@ Entrée en vigueur
 15 décembre
 23 mars
 21 septembre
-23 mars
 
+1984
 1977
 1981
 1990
@@ -1327,7 +1311,6 @@ Entrée en vigueur
 1978
 1976
 1979
-1976
 21
 
 0.103.2
@@ -1341,6 +1324,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
@@ -1379,13 +1363,13 @@ Nouvelle-Zélande*
 Ouganda
 Ouzbékistan
 Pakistan* **
+Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* **
-Aruba
-Curaçao
 
+28 mai
 24 janvier
 1er mai
 7 octobre
@@ -1424,17 +1408,17 @@ Curaçao
 21 juin
 28 septembre
 23 juin
+2 avril
 8 mars
 21 juillet
 10 juin
-11 décembre
-11 décembre
 11 décembre
 
 22
 
 Entrée en vigueur
 
+1975
 2006
 1972 A
 1994 A
@@ -1473,13 +1457,13 @@ Entrée en vigueur
 1995 A
 1995 A
 2010
+2014 A
 1977
 2008 A
 1992 A
 1978
-1978
-1978
 
+23 mars
 24 avril
 23 mars
 7 janvier
@@ -1518,13 +1502,13 @@ Entrée en vigueur
 21 septembre
 28 décembre
 23 septembre
+2 juillet
 8 juin
 21 octobre
 10 septembre
 11 mars
-11 mars
-11 mars
 
+1976
 2006
 1976
 1995
@@ -1563,19 +1547,27 @@ Entrée en vigueur
 1995
 1995
 2010
+2014
 1977
 2008
 1992
 1979
-1979
-1979
 
 0.103.2
 
-Droits civils et politiques
+Droits civils et politiques. Pacte international
 
 Etats parties
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Aruba
+Curaçao
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Sint Maarten
@@ -1605,7 +1597,7 @@ Sainte-Hélène et dépendances
 Cunha)
 Russie*
 Rwanda
-Saint-Marin
+Saint-Marin*
 Saint-Vincent-et-les Grenadines
 Samoa*
 Sénégal*
@@ -1618,15 +1610,18 @@ Somalie
 Soudan
 Sri Lanka*
 Suède* **
-Suisse* **
-Suriname
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
+11 décembre
+11 décembre
 
-Entrée en vigueur
+1978
+1978
+
+11 mars
+11 mars
+
+1979
+1979
 
 11 décembre
 11 décembre
@@ -1740,8 +1735,6 @@ Entrée en vigueur
 18 mars
 11 juin
 6 décembre
-18 juin
-28 décembre
 
 1976
 1973
@@ -1759,8 +1752,6 @@ Entrée en vigueur
 1986 A
 1980 A
 1971
-1992 A
-1976 A
 
 20 août
 23 mars
@@ -1778,8 +1769,6 @@ Entrée en vigueur
 18 juin
 11 septembre
 23 mars
-18 septembre
-28 mars
 
 1976
 1976
@@ -1797,8 +1786,6 @@ Entrée en vigueur
 1986
 1980
 1976
-1992
-1977
 23
 
 0.103.2
@@ -1812,6 +1799,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suisse* **
+Suriname
 Swaziland
 Syrie*
 Tadjikistan
@@ -1833,6 +1822,8 @@ Yémen*
 Zambie
 Zimbabwe*
 
+18 juin
+28 décembre
 26 mars
 21 avril
 4 janvier
@@ -1854,11 +1845,10 @@ Zimbabwe*
 10 avril
 13 mai
 
-*
-**
-
 Entrée en vigueur
 
+1992 A
+1976 A
 2004 A
 1969 A
 1999 A
@@ -1880,6 +1870,8 @@ Entrée en vigueur
 1984 A
 1991 A
 
+18 septembre
+28 mars
 26 juin
 23 mars
 4 avril
@@ -1901,6 +1893,8 @@ Entrée en vigueur
 10 juillet
 13 août
 
+1992
+1977
 2004
 1976
 1999
@@ -1922,15 +1916,14 @@ Entrée en vigueur
 1984
 1991
 
-Réserves et déclarations.
-Objections.
+* Réserves et déclarations.
+** Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
+site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
-Déclaration reconnaissant la compétence du Comité des droits
-de l’homme en vertu de l’art. 41
+Déclaration reconnaissant la compétence du Comité des droits de
+l’homme en vertu de l’art. 41
 Suisse
 La Suisse déclare, en vertu de l’art. 41, qu’elle reconnaît, pour une durée de cinq ans
 (à partir du 16 avril 2010),6 la compétence du Comité des droits de l’homme pour
@@ -1943,22 +1936,22 @@ qu’un autre Etat partie ne s’acquitte pas de ses obligations au titre du Pac
 
 RO 2010 2987
 
-Droits civils et politiques
+Droits civils et politiques. Pacte international
 
 0.103.2
 
 Autres réserves et déclarations
 Suisse7
 Art. 10, par. 2, let. b:
-...8
+…8
 Art. 12, par. 1:
 Le droit de circuler et de choisir librement sa résidence est applicable sous réserve
 des dispositions de la législation fédérale sur les étrangers, selon lesquelles les autorisations de séjour et d’établissement ne sont valables que pour le canton qui les a
 délivrées.
 Art. 14, par. 1 et 5
-...9
+…9
 Art. 14, par. 3, let. d et f:
-...10
+…10
 Art. 20:
 La Suisse se réserve le droit de ne pas adopter de nouvelles mesures visant à interdire la propagande en faveur de la guerre, qui est proscrite par l’art. 20, par. 1.
 Art. 25, let. b:
