@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/172147/fr"
+version: "2016-08-31"
+source: "https://www.lexfind.ch/tolv/172148/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -240,19 +240,16 @@ c) sont aptes au placement.
 4 Les articles 45E, alinéas 1 à 3, et 45H de la loi cantonale sont applicables.
 Art. 40 Recherche de poste
 L'office agissant sur délégation du département est chargé de la recherche des emplois de solidarité au sens de l'article 45E.
-Art. 41 Changement d'emploi
-1 L'office peut, dans la mesure des places disponibles, proposer un nouvel emploi de solidarité au bénéficiaire qui ne répond pas aux exigences du poste pour des raisons qui ne lui
-sont pas imputables et qui en fait la demande écrite. (7)
-2 Il en va de même pour le bénéficiaire qui, sans faute de sa part, perd son emploi de solidarité.
+Art. 41(10)
 Art. 42 Convention
 1 Une convention entre l'autorité compétente, représentée par le chef du département ou par la personne à laquelle il délègue cette compétence, et l'institution partenaire est établie et
 signée par les deux parties avant le début de la collaboration.
 2 Cette convention règle notamment le but et la durée de la collaboration, les bases légales, le montant de la contribution au paiement du salaire, les droits et les devoirs des parties,
 les modalités de résiliation ou de modification de la collaboration et la procédure à suivre en cas de litige.
-
 Art. 42A(7) Transfert de domicile
 En cas de transfert par le bénéficiaire d'un emploi de solidarité de son domicile hors du canton de Genève, l'Etat cesse le versement de sa participation au salaire à l'échéance du délai
 de congé convenu dans le contrat de travail, mais au plus tard au terme du troisième mois suivant l'annonce du changement de domicile à l'employeur.
+
 Art. 43(9) Marché complémentaire de l'emploi
 1 Le marché complémentaire de l'emploi, au sens de l'article 45D, alinéa 1, de la loi cantonale, rassemble les activités de production de biens ou de services ayant une utilité pour la
 collectivité ou répondant à un besoin social, mais qui sont délaissées par les entreprises privées à but lucratif en raison d'un manque de rentabilité lié notamment au besoin
@@ -292,73 +289,6 @@ Les dispositions d'application de la loi fédérale contenues dans le présent r
 Art. 51 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er février 2008.
 
-RSG Intitulé
-J 2 20.01 R d’exécution de la loi en matière de chômage
-
-Date d'adoption Entrée en vigueur
-23.01.2008
-
-01.02.2008
-
-1. n.t. : 48/2, 48/3
-
-19.11.2008
-
-01.01.2009
-
-2. n.t. : 11/2
-
-08.12.2008
-
-01.01.2009
-
-3. n. : 44A
-
-04.02.2009
-
-12.02.2009
-
-4. n.t. : 43/1
-
-24.11.2010
-
-01.01.2011
-
-5. n.t. : 6; a. : 1/b (d. : 1/c >> 1/b), 7
-
-27.07.2011
-
-01.01.2012
-
-6. n. : (d. : 3/2 >> 3/3) 3/2
-
-25.01.2012
-
-01.02.2012
-
-7. n. : 24A, 34A, 34B, 39A, 42A, 44A/3;
-n.t. : 8 (note), 23, chap. III du titre III, 32, 34/1, 36, 37, 39, 41/1, 44/1;
-a. : 9, 24/3, 26
-
-25.07.2012
-
-01.08.2012
-
-8. n.t. : rectification selon 7C/1, B 2 05 (2, 45/b)
-
-15.05.2014
-
-15.05.2014
-
-9. n.t. : chap. IV du titre III, 39/2, 39/3, 43, 44A;
-a. : 44
-
-20.01.2016
-
-27.01.2016
-
-Modifications :
-
 RSG
 
 Intitulé
@@ -397,6 +327,10 @@ Entrée en vigueur
 15.05.2014
 27.01.2016
 
+24.08.2016
+
+31.08.2016
+
 Modifications :
 1. n.t. : 48/2, 48/3
 2. n.t. : 11/2
@@ -410,3 +344,4 @@ a. : 9, 24/3, 26
 8. n.t. : rectification selon 7C/1, B 2 05 (2, 45/b)
 9. n.t. : chap. IV du titre III, 39/2, 39/3, 43, 44A;
 a. : 44
+10. a. : 41
