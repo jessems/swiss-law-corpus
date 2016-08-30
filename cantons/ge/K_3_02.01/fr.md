@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2016-03-23"
-source: "https://www.lexfind.ch/tolv/178735/fr"
+version: "2016-08-31"
+source: "https://www.lexfind.ch/tolv/178736/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -190,8 +190,9 @@ Art. 23 Droits
 1 Sous réserve des dispositions de la loi et de ses règlements, seuls les pharmaciens inscrits ont le droit d’honorer des ordonnances pour des médicaments. Ils ont, de plus, le droit :
 a) de préparer et de remettre les médicaments au public;
 b) d’effectuer les analyses médicales ordinaires dans les conditions prévues par le droit fédéral;
-c) de donner, en cas d’urgence, les soins immédiatement nécessaires.
-2 Les pharmaciens inscrits n’ont notamment pas le droit de poser un diagnostic ou d’entreprendre un traitement médical.
+c) de donner, en cas d’urgence, les soins immédiatement nécessaires;
+d) de procéder à certaines vaccinations, pour autant qu'ils soient en possession du certificat de formation complémentaire FPH Vaccination et prélèvements sanguins. (16)
+2 Les pharmaciens inscrits n'ont notamment pas le droit de poser un diagnostic ou d'entreprendre un traitement médical, à l'exception de la vaccination prévue à l'alinéa 1, lettre d. (16)
 Art. 24 Devoirs
 1 Le pharmacien doit user de son autorité pour inciter le patient à prendre toute mesure propre à la sauvegarde de sa santé. Il l’engage notamment à consulter un médecin lorsqu’il a
 connaissance d’un état pathologique ou d’un usage abusif de médicaments.
@@ -266,8 +267,8 @@ d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
 2 Elle doit également être titulaire, au choix :
 a) d’un titre postgrade fédéral en psychologie clinique;
 b) d’un titre postgrade étranger en psychologie clinique reconnu en vertu du droit fédéral.
-3 Toute personne qui veut exercer la psychologie clinique à titre dépendant, sous la responsabilité d’un psychologue visé à l’alinéa 1, doit être titulaire, au choix :
 
+3 Toute personne qui veut exercer la psychologie clinique à titre dépendant, sous la responsabilité d’un psychologue visé à l’alinéa 1, doit être titulaire, au choix :
 a) d’un master en psychologie;
 b) d’une licence en psychologie;
 c) d’un diplôme en psychologie;
@@ -348,9 +349,9 @@ Art. 33 Droits
 2 Dans les limites de leurs droits et compétences, les assistants en podologie sont soumis à toutes les obligations que la loi et le présent règlement imposent aux podologues.
 3 Les assistants en podologie ont le droit :
 a) de faire un constat podologique simple;
+
 b) de donner des conseils en matière d’hygiène et de chaussage;
 c) de traiter les affections épidermiques et unguéales ne présentant pas de signe d’infection.
-
 4 Les assistants en podologie n’ont pas le droit :
 a) de fournir des prestations pour des personnes appartenant à des groupes à risques;
 b) d’établir des plans de traitements complexes;
@@ -427,8 +428,8 @@ l’article 50. (4)
 d’ergothérapeute confère à son titulaire le droit de participer à l’ensemble des mesures de santé et de soins visant à permettre au patient de retrouver ou de conserver une autonomie
 personnelle optimale dans les actes de la vie quotidienne, en stimulant sa capacité à les accomplir et/ou en intégrant des moyens de compensation.
 3 Les ergothérapeutes travaillent en étroite collaboration avec les médecins traitants et fournissent les prestations ergothérapeutiques sur prescription ou ordonnance du médecin.
-Art. 50(4) Lieu de pratique
 
+Art. 50(4) Lieu de pratique
 Le stage visé à l’article 49, alinéa 1, doit se dérouler dans le cabinet d'un ergothérapeute, dans un cabinet médical ou une institution de santé sous la direction d'un ergothérapeute ayant
 une expérience professionnelle d'au moins 2 ans ou un médecin spécialiste dans le domaine concerné.
 
@@ -511,8 +512,8 @@ ophtalmologue.
 
 Chapitre XVI Ostéopathes
 Art. 63(4) Titre
-1 Toute personne qui veut exercer la profession d’ostéopathe à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme intercantonal délivré
 
+1 Toute personne qui veut exercer la profession d’ostéopathe à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme intercantonal délivré
 par la Conférence suisse des directrices et directeurs cantonaux de la santé.
 2 Toute personne effectuant son stage pratique dans le but de se présenter à la seconde partie de l’examen intercantonal travaille sous la supervision d’un ostéopathe autorisé selon
 l’alinéa 1.
@@ -599,8 +600,8 @@ Art. 78A(15) Titre
 1 L'exercice de la profession de spécialiste en analyses médicales pour les domaines de la chimie clinique, de l'immunologie clinique, de la microbiologie médicale et de l'hématologie
 est réservé aux porteurs d'un titre de spécialiste délivré par la Foederatio Analyticorum Medicinalium Helveticorum (FAMH), ou d'un titre jugé équivalent par l'autorité fédérale
 compétente.
-2 L'exercice de la profession de spécialiste en analyses médicales dans les domaines de la pathologie et de la cytologie est réservé aux titulaires du diplôme fédéral de médecin et du
 
+2 L'exercice de la profession de spécialiste en analyses médicales dans les domaines de la pathologie et de la cytologie est réservé aux titulaires du diplôme fédéral de médecin et du
 titre de spécialiste en pathologie, ou de titres reconnus équivalents en vertu du droit fédéral.
 
 Chapitre XXII Techniciens ambulanciers
@@ -720,6 +721,7 @@ a. : chap. XX du titre III, 71, 72, 73, 74, 75
 15. n. : 1/c 23 e tiret, 7, chap. XXIA du titre III, 78A, 88/7;
 n.t. : 3/5;
 a. : 24D
+16. n. : 23/1d; n.t. : 23/2
 
 13.09.2006 21.09.2006
 13.06.2007 01.07.2007
@@ -738,3 +740,5 @@ a. : 24D
 29.10.2014 05.11.2014
 29.04.2015 06.05.2015
 16.03.2016 23.03.2016
+
+24.08.2016 31.08.2016
