@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2016-03-23"
-source: "https://www.lexfind.ch/tolv/178756/fr"
+version: "2016-08-31"
+source: "https://www.lexfind.ch/tolv/178757/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -486,6 +486,25 @@ expresse que le patient s’engage formellement à présenter une nouvelle ordon
 Art. 68 Remise de médicaments
 Lorsqu'il remet un médicament, le pharmacien doit s'assurer que le patient est clairement informé, notamment sur le mode d'emploi et les conditions de conservation. Il doit pouvoir
 garantir, si nécessaire, un espace de confidentialité.
+Art. 68A(16) Autorisation de vacciner
+1 Toute pharmacie désirant effectuer des vaccinations doit préalablement l'annoncer au pharmacien cantonal.
+2 L'annonce, signée par le pharmacien responsable, doit comprendre :
+a) le nom du ou des pharmaciens appelés à vacciner;
+b) leur attestation de formation;
+c) l'identification du local servant aux vaccinations.
+3 Le pharmacien cantonal valide la demande dans les 10 jours suivant la réception de l'annonce et fixe l'échéance de l'autorisation de vacciner à la date d'échéance du certificat de
+formation complémentaire du pharmacien désigné pour vacciner.
+4 La validation de l'annonce est soumise à émolument.
+Art. 68B(16) Conditions à remplir pour vacciner
+1 La vaccination doit être réalisée par un pharmacien formé, au sens de l'article 23, alinéa 1, lettre d, du règlement sur les professions de la santé, du 22 août 2006.
+2 L'officine doit disposer d'un local permettant de garantir la confidentialité et de respecter les conditions d'hygiène nécessaires. Le local doit comporter un équipement permettant de
+faire face aux situations d'urgence.
+3 Des procédures doivent garantir le bon déroulement de l'acte. Toute vaccination doit de plus être documentée et figurer dans le dossier du patient.
+
+Art. 68C(16) Vaccinations
+1 La vaccination en pharmacie n'est pas soumise à ordonnance médicale.
+2 Seules les personnes âgées entre 16 et 65 ans ne présentant pas de facteurs de risques peuvent être vaccinées en pharmacie.
+3 Une directive établie par le médecin cantonal et le pharmacien cantonal précise les modalités concernant le déroulement de la vaccination, notamment le type de vaccin admis.
 Art. 69 Dossier du patient
 Le pharmacien responsable doit tenir, pour chaque patient, un dossier contenant au minimum les informations relatives à la remise de produits thérapeutiques sur ordonnance. Celui-ci
 doit contenir notamment le nom du prescripteur, le nom et la posologie des produits thérapeutiques remis ou les résultats des analyses médicales effectuées.
@@ -498,7 +517,6 @@ Art. 72 Antidotes
 Les pharmacies doivent tenir en stock les antidotes selon la liste telle qu'arrêtée par la Conférence suisse des directrices et directeurs cantonaux de la santé.
 Art. 73 Mesures de sécurité particulières
 Les médicaments et les substances particulièrement recherchés à des fins de toxicomanie sont détenus dans des coffres solides, fermés à clé et scellés dans le mur.
-
 Art. 74 Limitation du libre-service
 1 La présentation en libre-service de médicaments dont la dispensation au public est réservée aux pharmacies est interdite.
 2 Certains médicaments de la catégorie de remise D peuvent également faire l'objet d'une interdiction sur décision du pharmacien cantonal.
@@ -566,6 +584,7 @@ a) est installée conformément aux exigences des lois et règlements en vigueur
 b) est placée sous la responsabilité d'un droguiste inscrit qui assume personnellement la surveillance de la droguerie.
 
 Section 2 Personnel
+
 Art. 84 Droguiste responsable
 1 Le droguiste responsable d'une droguerie (ci-après : droguiste responsable) doit être inscrit dans le registre des droguistes. Il doit être au bénéfice d'une assurance responsabilité
 civile professionnelle telle que prévue à l'article 85 de la loi.
@@ -584,7 +603,6 @@ Section 3 Locaux et équipements
 Art. 87 Locaux et équipements
 1 La droguerie doit avoir une entrée sur la voie publique et être clairement séparée de tout autre commerce ou institution de santé. Une pharmacie peut toutefois exploiter un rayon de
 droguerie.
-
 2 Les locaux doivent être bien éclairés, ventilés et rigoureusement propres.
 3 Les drogueries nouvellement créées comprennent au minimum (les locaux mentionnés aux lettres a, b, c et d ayant entre eux une communication directe) :
 a) un local de vente, d'une superficie d'au moins 20 m 2 ;
@@ -645,6 +663,7 @@ si le commerce ne compte que des opticiens du groupe b. Il doit être au bénéf
 2 Un opticien ne peut être responsable que d'un seul commerce.
 3 Deux opticiens au plus peuvent se partager la responsabilité d'un même commerce, à condition de remplir tous les deux les conditions personnelles liées à l'autorisation d'exploitation.
 4 Le titulaire de l'autorisation d'exploitation d'un commerce d'optique informe immédiatement le pharmacien cantonal de tout changement concernant le responsable.(9)
+
 Art. 100 (9) Remplacement du responsable
 Lorsque l'absence du responsable dépasse 30 jours consécutifs, un autre responsable doit être désigné.
 Art. 101 (9) Ouverture au public
@@ -662,7 +681,6 @@ Art. 103 (9) Documentation
 Chaque commerce d'optique doit détenir ou pouvoir se référer instantanément et facilement aux législations fédérales et cantonales en vigueur dans sa sphère d'activités.
 
 Section 4 Exploitation
-
 Art. 104 (9) Dossier patient
 Les responsables doivent tenir pour chaque patient un dossier contenant au minimum les informations relatives à l'exécution de la prescription d'un médecin ophtalmologue et le cas
 échéant aux examens de la vue et à l'adaptation des lentilles de contact.
@@ -749,6 +767,8 @@ a. : section 4 du chap. IV du titre II
 15. n. : (d. : 18/2 >> 18/3) 18/2, 23/2, 40/2, 49/2, 51/2;
 16.03.2016
 n.t. : 2/3, 7, 25/1a, 25/1b, 26A/2, 27/1, 29/1, 53
+16. n. : 68A, 68B, 68C
+24.08.2016
 
 01.07.2007
 05.07.2007
@@ -770,3 +790,4 @@ Modifications :
 02.07.2014
 06.05.2015
 23.03.2016
+31.08.2016
