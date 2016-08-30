@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département de l’emploi, des affaires sociales et de la santé et ses services"
 lang: "fr"
-version: "2016-05-25"
-source: "https://www.lexfind.ch/tolv/178792/fr"
+version: "2016-08-31"
+source: "https://www.lexfind.ch/tolv/178793/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -180,7 +180,8 @@ a) autorisation de pratiquer une profession de la santé :
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (15)
 3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
 
-100 à 400 F (4)
+100 à
+400 F (4)
 
 4° professionnel déjà autorisé dans un autre canton
 
@@ -198,10 +199,10 @@ b) autorisation d'exploiter une institution de santé :
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (9)
 2° modification de l'autorisation d'exploiter précitée (selon nature de la modification)
 
-200 à 500 F (1)
+200 à
+500 F (1)
 
-c) autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin
-2007 :
+c) autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin 2007 :
 1° délivrance de l'autorisation
 
 300 F
@@ -219,8 +220,8 @@ d) autorisation relative à l'utilisation de fluides frigorigènes dans les inst
 100 F (2)
 
 e) médicaments, sang et produits sanguins :
-1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins
-selon le règlement sur les produits thérapeutiques du 22 août 2006
+1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins selon le
+règlement sur les produits thérapeutiques du 22 août 2006
 2° pour le renouvellement ou la modification de l'autorisation précitée
 
 200 F
@@ -244,7 +245,11 @@ g) autorisation pour une pharmacie, un établissement médical ou médico-social
 
 100 F (2)
 
-h) spécialités de comptoir :
+h) annonce permettant la vaccination en pharmacie
+
+50 F(17)
+
+i) spécialités de comptoir :
 1° pour la délivrance de l'autorisation de mettre dans le commerce des spécialités de comptoir contenant un principe actif
 
 100 F
@@ -254,33 +259,29 @@ h) spécialités de comptoir :
 150 F
 
 3° pour le renouvellement ou la modification des autorisations précitées
+j) inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
 
-75 F(2)
+75 F(17)
 
-i) inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
 1° par heure d'inspection et par inspecteur
-
-250 F
-
 2° par heure de préparation et de rédaction du rapport
 
-250 F (4)
+250 F
+250 F (17)
 
-j) inspections diverses :
+k) inspections diverses :
 par heure d'inspection et par inspecteur
 
-250 F (2)
+250 F (17)
 
-k) inspection effectuée en raison d'une infraction à la législation :
+l) inspection effectuée en raison d'une infraction à la législation :
 par heure d'inspection et par inspecteur
+m) tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
 
-250 F (2)
+250 F (17)
+200 F (17)
 
-l) tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
-
-200 F (2)
-
-m) émoluments divers :
+n) émoluments divers :
 1° attestations diverses, par document
 
 30 F
@@ -305,7 +306,7 @@ m) émoluments divers :
 
 – 2e rappel
 
-25 F(2)
+25 F(17)
 
 2 Lors d'une délégation d'inspection selon l'article 17 du règlement sur les produits thérapeutiques, du 22 août 2006, l'inspecteur délégué facture directement ses prestations à
 l'entreprise concernée en appliquant par analogie les tarifs prévus à l'alinéa 1, lettre g.
@@ -377,11 +378,9 @@ la carte)
 100 F à 300 F
 
 6° autorisation d'exhibition d'animaux
-
-100 F à 1 000 F
-
 7° décision en lien avec les affaires canines, la loi fédérale sur les épizooties, du 1 er juillet 1966, et/ou la loi fédérale sur la protection des animaux, du
 
+100 F à 1 000 F
 200 F à 500 F
 
 16 décembre 2005
@@ -517,9 +516,11 @@ d) études multicentriques
 500 à 1 300 F
 
 e) travaux de bachelor/master
-f) travaux spéciaux
 
 100 à 500 F
+
+f) travaux spéciaux
+
 200 F par heure
 
 Protocoles avec financement partiel
@@ -630,11 +631,13 @@ ses services
 28.10.2015
 16.03.2016
 18.05.2016
+24.08.2016
 
 29.04.2015
 01.01.2016
 23.03.2016
 25.05.2016
+31.08.2016
 
 Modifications :
 1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
@@ -660,3 +663,4 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 14. n. : 1/n
 15. n.t. : 1/a 2°, 2/1a 2°
 16. n. : cons., 3/1g 9°; n.t. : 3/1f, 3/1g 1°
+17. n. : (d. : 2/1h-m >> 2/1i-n) 2/1h
