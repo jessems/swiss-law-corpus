@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV)"
 short: "RAV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20160101-de-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20160901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Revisorinnen und Revisoren
 221.302.3
 
 (Revisionsaufsichtsverordnung, RAV)
-vom 22. August 2007 (Stand am 1. Januar 2016)
+vom 22. August 2007 (Stand am 1. September 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 2, 15 Absatz 2, 21 Absatz 3, 33 Absatz 2,
@@ -1178,26 +1178,26 @@ einander elektronischen Zugriff auf Zulassungsgesuche, die Unterlagen dazu und a
 die übrigen Akten gewähren.61
 2 Die Aufsichtsbehörde kann die Herausgabe von Akten verweigern, wenn:
 
-a.
-
 61
 
 16
 
+a.
+
 die Akten ihrer internen Meinungsbildung dienen;
+
+b.
+
+deren Herausgabe ein laufendes Verfahren gefährden oder die Erfüllung ihrer Aufsichtstätigkeit beeinträchtigen würde;
 
 Fassung gemäss Anhang Ziff. 1 der Krankenversicherungsaufsichtsverordnung vom
 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
 
 Revisionsaufsichtsverordnung
 
-221.302.3
-
-b.
-
-deren Herausgabe ein laufendes Verfahren gefährden oder die Erfüllung ihrer Aufsichtstätigkeit beeinträchtigen würde;
-
 c.
+
+221.302.3
 
 sie mit den Zielen der Revisionsaufsicht oder mit deren Zweck nicht vereinbar ist.
 
@@ -1241,7 +1241,11 @@ erstatten (Aufsichtsbericht). Sie müssen den Bericht bis zum 30. September einr
 
 jahr zugelassen wurden oder in diesem Kalenderjahr von der Aufsichtsbehörde
 überprüft werden.
+Art. 31
 
+Aktualisierte Zulassungsunterlagen
+
+Das staatlich beaufsichtigte Revisionsunternehmen muss die aktualisierten Zulassungsunterlagen zusammen mit dem Bericht nach Artikel 30 einreichen.
 62
 63
 
@@ -1253,14 +1257,9 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 17
 
 221.302.3
-Art. 31
+Art. 32
 
 Ergänzungs- und Ausführungserlasse zum OR
-
-Aktualisierte Zulassungsunterlagen
-
-Das staatlich beaufsichtigte Revisionsunternehmen muss die aktualisierten Zulassungsunterlagen zusammen mit dem Bericht nach Artikel 30 einreichen.
-Art. 32
 
 Vorgehen bei der Überprüfung
 
@@ -1308,6 +1307,13 @@ die Prüfung in den Amtssprachen des Bundes angeboten wird; das Reglement kann d
 reglementes.
 3 Sie kann selbst ein Prüfungsreglement erstellen und Prüfungen durchführen.
 
+Art. 35
+
+Vermeidung von Interessenkonflikten
+
+1 Die Direktorin oder der Direktor sowie das Personal der Aufsichtsbehörde müssen
+
+von der Revisionsbranche unabhängig sein.
 64
 65
 66
@@ -1326,15 +1332,8 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 
 Revisionsaufsichtsverordnung
 
-Art. 35
-
 221.302.3
 
-Vermeidung von Interessenkonflikten
-
-1 Die Direktorin oder der Direktor sowie das Personal der Aufsichtsbehörde müssen
-
-von der Revisionsbranche unabhängig sein.
 2 …68
 
 Art. 36
@@ -1391,12 +1390,21 @@ die Übertragung der Zulassung (Art. 21a).
 2 Die Gebühr pro Zulassung beträgt für:71
 
 a.
+
+natürliche Personen: 800 Franken;
+
+b.
+
+Revisionsunternehmen: 1500 Franken.
+
+3 Die Gebühr für die Erstzulassung eines Einzelunternehmens, in dem nur die Inha-
+
+berin oder der Inhaber Revisionsdienstleistungen erbringt, ist mit der Gebühr für die
 68
 69
 70
 71
 
-natürliche Personen: 800 Franken;
 Aufgehoben durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, mit
 Wirkung seit 1. Jan. 2015 (AS 2014 4295).
 SR 172.041.1
@@ -1408,15 +1416,9 @@ Kraft seit 1. Jan. 2015 (AS 2014 4295).
 19
 
 221.302.3
-b.
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-Revisionsunternehmen: 1500 Franken.
-
-3 Die Gebühr für die Erstzulassung eines Einzelunternehmens, in dem nur die Inha-
-
-berin oder der Inhaber Revisionsdienstleistungen erbringt, ist mit der Gebühr für die
 Zulassung der Inhaberin oder des Inhabers abgegolten. Für die Erneuerung der
 Zulassung wird vom Einzelunternehmen ebenfalls die Gebühr für die Zulassung
 natürlicher Personen erhoben.
@@ -1460,6 +1462,14 @@ Anpassung an die Teuerung
 
 Das Eidgenössische Justiz- und Polizeidepartement kann die Gebührenansätze an die
 Teuerung anpassen.
+Art. 42
+
+Aufsichtsabgabe
+
+1 Die Aufsichtsbehörde erhebt von den staatlich beaufsichtigten Revisionsunterneh-
+
+men jährlich eine Aufsichtsabgabe zur Finanzierung der nicht durch Gebühren
+gedeckten Kosten.
 
 72
 73
@@ -1476,16 +1486,8 @@ Aufgehoben durch Ziff. I der V vom 14. Nov. 2012, mit Wirkung seit 1. Dez. 2012
 
 Revisionsaufsichtsverordnung
 
-Art. 42
-
 221.302.3
 
-Aufsichtsabgabe
-
-1 Die Aufsichtsbehörde erhebt von den staatlich beaufsichtigten Revisionsunterneh-
-
-men jährlich eine Aufsichtsabgabe zur Finanzierung der nicht durch Gebühren
-gedeckten Kosten.
 2 Die Aufsichtsabgabe ergibt sich aus dem Verhältnis der Prüfhonorare des einzel-
 
 nen Revisionsunternehmens zur Summe aller Prüfhonorare, welche die staatlich
@@ -1526,7 +1528,9 @@ a.
 im Gesuch um Zulassung falsche Angaben macht;
 
 b.77 ohne Zulassung Bezeichnungen wie «zugelassene Revisorin», «zugelassener
-Revisor», «zugelassene Revisionsexpertin», «zugelassener Revisionsexperte», «zugelassene leitende Prüferin», «zugelassener leitender Prüfer», «zuge75
+Revisor», «zugelassene Revisionsexpertin», «zugelassener Revisionsexperte», «zugelassene leitende Prüferin», «zugelassener leitender Prüfer», «zugelassenes Revisionsunternehmen», «staatlich beaufsichtigtes Revisionsunternehmen» oder «zugelassene Prüfgesellschaft» verwendet (Art. 12 Abs. 3);
+
+75
 76
 77
 
@@ -1543,7 +1547,6 @@ Kraft seit 1. Jan. 2015 (AS 2014 4295).
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-lassenes Revisionsunternehmen», «staatlich beaufsichtigtes Revisionsunternehmen» oder «zugelassene Prüfgesellschaft» verwendet (Art. 12 Abs. 3);
 c.78 trotz vorgängiger Androhung gegen die Mitwirkungspflicht nach Artikel 14
 verstösst.
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 50 000 Franken.79
@@ -1588,6 +1591,7 @@ ordentlichen Weg erneut eingereicht werden.
 7 Revisionsdienstleistungen, die mit provisorischer Zulassung erbracht werden, sind
 
 auch dann rechtsgültig, wenn nachträglich keine definitive Zulassung erteilt wird.
+
 78
 79
 
@@ -1630,9 +1634,9 @@ dessen Angemessenheit und Wirksamkeit überwachen (Art. 9 Abs. 1).
 
 die keine ordentlichen, aber eingeschränkte Revisionen
 durchführen, in denen nur eine Person über die notwendige Zulassung verfügt und
-die über kein internes Qualitätssicherungssystem verfügen, müssen ab dem
-1. September 2016 einem System der regelmässigen Beurteilung ihrer Prüftätigkeit
-durch gleichrangige Berufsleute angeschlossen sein (Art. 9 Abs. 2).
+die über kein internes Qualitätssicherungssystem verfügen, müssen ab dem 1. September 2017 einem System der regelmässigen Beurteilung ihrer Prüftätigkeit durch
+gleichrangige Berufsleute angeschlossen sein (Art. 9 Abs. 2).81
+
 Art. 50
 
 Zulassung von natürlichen Personen nach altem Recht
@@ -1644,7 +1648,7 @@ Revisionsexpertinnen oder Revisionsexperten oder als Revisorinnen oder Revisoren
 zugelassen werden, wenn sie nachweisen, dass sie:
 a.
 
-am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 199281 über die
+am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 199282 über die
 fachlichen Anforderungen an besonders befähigte Revisoren verfügt haben;
 
 b.
@@ -1654,33 +1658,35 @@ den Gebieten des Rechnungswesens und der Rechnungsrevision tätig gewesen sind.
 
 2 Der Nachweis von beaufsichtigter Fachpraxis ist nicht notwendig.
 
-Art. 51
-
-Rotationspflicht
-
-Die Frist von sieben Jahren für die Rotation der leitenden Revisorin oder des leitenden Revisors (Art. 730a Abs. 2 OR) beginnt mit dem Inkrafttreten der Änderung des
 80
 81
+82
 
 Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6071).
+Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016
+(AS 2016 2931).
 [AS 1992 1210]
 
 23
 
 221.302.3
+Art. 51
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-Obligationenrechts vom 16. Dezember 200582 zu laufen. Die leitende Revisorin oder
+Rotationspflicht
+
+Die Frist von sieben Jahren für die Rotation der leitenden Revisorin oder des leitenden Revisors (Art. 730a Abs. 2 OR) beginnt mit dem Inkrafttreten der Änderung des
+Obligationenrechts vom 16. Dezember 200583 zu laufen. Die leitende Revisorin oder
 der leitende Revisor darf nach dem Inkrafttreten höchstens noch sieben Jahresrechnungen prüfen.
-Art. 51a83
+Art. 51a84
 
 Übergangsbestimmungen zur Änderung vom 5. November 2014
 
 1 Prüfgesellschaften, die ausschliesslich einer Selbstregulierungsorganisation gemäss
 
-GwG84 angeschlossene Finanzintermediäre prüfen (Art. 11a Abs. 2), müssen die
+GwG85 angeschlossene Finanzintermediäre prüfen (Art. 11a Abs. 2), müssen die
 Zulassungsvoraussetzung nach Artikel 11b Buchstabe a zwei Jahre nach Inkrafttreten dieser Änderung erfüllen.
 2 Leitende Prüferinnen und leitende Prüfer, die am Tag des Inkrafttretens dieser
 
@@ -1691,7 +1697,7 @@ Absatz 2 Buchstabe a, 11g Absatz 2 Buchstabe a und 11j zwei Jahre nach Inkrafttr
 
 leitenden Prüfern, die beim Inkrafttreten dieser Änderung von der FINMA nicht
 entschieden sind, werden von der Aufsichtsbehörde nach neuem Recht beurteilt.
-Art. 51b85
+Art. 51b86
 
 Übergangsbestimmung zur Änderung vom 1. Juli 2015
 
@@ -1706,16 +1712,15 @@ Inkrafttreten
 Kraft.
 2 Artikel 10 Absatz 1 tritt am 1. Oktober 2015 in Kraft. Die Artikel 13 Absatz 2 und
 
-20 Buchstabe j der Fassung vom 22. August 200786 treten nicht in Kraft.87
+20 Buchstabe j der Fassung vom 22. August 200787 treten nicht in Kraft.88
 3 Artikel 21 tritt am 1. September 2009 in Kraft.
 4 Die Ziffern II/7, II/8 und II/9 des Anhangs treten am 1. Januar 2008 in Kraft.
-
-82
 83
 84
 85
 86
 87
+88
 
 24
 
@@ -1730,19 +1735,19 @@ Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2
 Revisionsaufsichtsverordnung
 
 221.302.3
-Anhang 188
+Anhang 189
 (Art. 46)
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 15. Juni 199289 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
+Die Verordnung vom 15. Juni 199290 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
 II
 Die nachfolgenden Verordnungen werden wie folgt geändert:
-…90
+…91
 
-88
 89
 90
+91
 
 Urspünglich: Anhang.
 [AS 1992 1210]
@@ -1754,7 +1759,7 @@ Urspünglich: Anhang.
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-Anhang 291
+Anhang 292
 (Art. 10 Abs. 2)
 
 Liste der anerkannten ausländischen
@@ -1852,7 +1857,7 @@ Conselho Nacional de Supervisao de Auditoria (CNSA)
 
 Portugal
 
-91
+92
 
 26
 
