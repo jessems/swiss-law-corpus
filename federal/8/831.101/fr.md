@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Règlement du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS)"
 short: "RAVS"
 lang: "fr"
-version: "2016-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20160601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20160601-fr-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20160901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-vieillesse et survivants
 831.101
 
 (RAVS)1
-du 31 octobre 1947 (Etat le 1er juin 2016)
+du 31 octobre 1947 (Etat le 1er septembre 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -4823,9 +4823,9 @@ Art. 134quater 393
 
 Communication et vérification du numéro d’assuré
 
-1 La CdC communique le numéro d’assuré à Infostar et à SYMIC automatiquement
+1 La CdC communique le numéro d’assuré à Infostar, à SYMIC et à E-VERA auto-
 
-par voie électronique immédiatement après l’avoir attribué.394
+matiquement par voie électronique immédiatement après l’avoir attribué.394
 2 Elle établit une procédure standard qui permet la communication et la vérification
 
 des numéros d’assuré pour des collections de données entières.
@@ -4835,9 +4835,7 @@ d’interrogation des données.
 4 Elle peut créer d’autres solutions techniques pour assurer la communication et la
 
 vérification des données. Elle peut à cet effet collaborer avec les services et institutions annoncés.
-5 Les données de services ou d’institutions habilités à utiliser systématiquement le
 
-numéro d’assuré ou tenus de le faire peuvent être comparées aux fins de communication ou de vérification des numéros.
 388
 389
 390
@@ -4858,18 +4856,21 @@ RS 431.02
 RS 832.10
 Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 5271).
-Entre en vigueur le 1er janv. 2008.
+Nouvelle teneur selon l’art. 17 ch. 2 de l’O du 17 août 2016 sur le système d’information
+E-VERA, en vigueur depuis le 1er sept. 2016 (RO 2016 2933).
 
 Assurance-vieillesse et survivants. R
 
 831.101
 
+5 Les données de services ou d’institutions habilités à utiliser systématiquement le
+
+numéro d’assuré ou tenus de le faire peuvent être comparées aux fins de communication ou de vérification des numéros.
 6 Le numéro d’assuré est communiqué et vérifié sur demande dans des cas particu-
 
 liers.
 Art. 134quinquies 395 Mesures de précaution
 1 Les services qui tiennent des registres visés à l’art. 2 LHR396 et les assureurs au
-
 sens de l’art. 11 LAMal397 ne sont autorisés à saisir le numéro d’assuré pour la
 première mise à jour complète de leurs fichiers électroniques que si le numéro leur a
 été communiqué au moyen d’une des procédures visées à l’art. 134quater, al. 2 ou 4.
@@ -4933,6 +4934,7 @@ RS 831.20
 71
 
 831.101
+
 2.
 3.
 4.
@@ -4941,8 +4943,6 @@ RS 831.20
 7.
 8.
 9.
-
-b.
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
@@ -4962,6 +4962,8 @@ l’assurance militaire406,
 de la prévoyance professionnelle si les organes d’exécution sont soumis
 à l’obligation d’annoncer prévue aux art. 24a à 24c de la loi du
 17 décembre 1993 sur le libre passage407;
+
+b.
 
 le fonds de garantie LPP prévu à l’art. 56 de la loi fédérale du 25 juin 1982
 sur la prévoyance professionnelle vieillesse, survivants et invalidité408;

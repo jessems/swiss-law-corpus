@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV)"
 short: "AHVV"
 lang: "de"
-version: "2016-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20160601/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20160601-de-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20160901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.101
 
 (AHVV)1
-vom 31. Oktober 1947 (Stand am 1. Juni 2016)
+vom 31. Oktober 1947 (Stand am 1. September 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -4737,9 +4737,9 @@ Art. 134quater 387
 
 Bekanntgabe und Verifizierung der Versichertennummer
 
-1 Die ZAS gibt Infostar und ZEMIS die Versichertennummer unmittelbar nach der
+1 Die ZAS gibt Infostar, ZEMIS und E-VERA die Versichertennummer unmittelbar
 
-Zuweisung automatisiert und in elektronischer Form bekannt.388
+nach der Zuweisung automatisiert und in elektronischer Form bekannt.388
 2 Sie legt ein Standardverfahren fest, welches die Bekanntgabe und Verifizierung der
 
 Versichertennummer für ganze Datenbestände erlaubt.
@@ -4771,7 +4771,8 @@ SR 431.02
 SR 832.10
 Eingefügt durch Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Dez. 2007
 (AS 2007 5271).
-Tritt am 1. Jan. 2008 in Kraft.
+Fassung gemäss Art. 17 Ziff. 2 der Verordnung E-VERA vom 17. Aug. 2016, in Kraft seit
+1. Sept. 2016 (AS 2016 2933).
 
 Alters- und Hinterlassenenversicherung. V
 
