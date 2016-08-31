@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.11.1"
 title: "RÈGLEMENT d'application de la loi du 17 novembre 1975 sur la police cantonale"
 lang: "fr"
-version: "2015-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/30920db4-7fac-47c2-b672-bd25c9ff2c38/html"
+version: "2016-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a19659fb-1195-4f62-9f91-4ff45af570b6/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18970"
 format: "portal-html"
 ---
@@ -176,7 +176,7 @@ arrête
 
 ###### Art. 19 Affiliation à la Caisse de pensions[^13]
 
-<sup>1</sup> Les aspirants sont assurés auprès de la Caisse de pensions de l'Etat de Vaud dès qu'ils remplissent les conditions de l'article 7a de la loi sur la caisse de pensions de l'Etat de Vaud.
+<sup>1</sup> Les aspirants sont assurés auprès de la Caisse de pensions de l'Etat de Vaud dès qu'ils en remplissent les conditions d'affiliation.
 
 <sup>2</sup> …
 
