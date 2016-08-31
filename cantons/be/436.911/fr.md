@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/113558/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/113564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la Haute école pédagogique germanophone (OHEP)
-du 13.04.2005 (état au 01.08.2016)
+du 13.04.2005 (état au 01.09.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 5, alinéa 4, 19, alinéa 2, 20, alinéa 6, 21, alinéa 2, 22, alinéa 4,
@@ -373,15 +373,45 @@ Art. 15a *
 Art. 15b * Engagement à durée déterminée
 1
 L’article 16a, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
-(LPers)1) ne s’applique pas aux enseignants et aux enseignantes dont
-l’engagement est rétribué par des contributions de tiers ou des moyens
-octroyés pour une durée déterminée.
+(LPers)1) ne s’applique pas aux enseignants et aux enseignantes. *
+2
+
+Les enseignants et les enseignantes engagés pour une durée déterminée à la
+Haute école pédagogique germanophone depuis plus de cinq ans sans
+interruption ont droit aux rentes particulières prévues à l’article 33 LPers en cas
+de résiliation non fautive de leurs rapports de travail. Les articles 33 à 35 LPers
+s’appliquent par analogie. *
+3
+
+La durée des engagements en tant qu’assistant ou assistante ou formateur
+ou formatrice en établissement n’entre pas dans le calcul de la durée
+d’engagement visée à l’alinéa 2. *
+4
+
+La fin de rapports de travail à durée déterminée causée par l’expiration du
+contrat est assimilée à une résiliation non fautive des rapports de travail au
+sens de l’alinéa 2. *
+6
+
+La Haute école pédagogique germanophone indemnise l’institution de
+prévoyance compétente pour les prestations et la charge administrative
+supplémentaires ainsi que les pertes de recettes résultant des droits à des
+rentes particulières visés à l’alinéa 2. *
 Art. 16
 Fin de l’engagement
 1
 Les enseignants et les enseignantes ainsi que l’autorité d'engagement
 peuvent résilier par écrit l’engagement pour la fin d’un semestre, moyennant un
 préavis de trois mois. *
+
+1)
+
+RSB 153.01
+
+436.911
+
+8
+
 2
 
 Les parties peuvent s’entendre sur un autre terme ou délai de préavis que
@@ -396,15 +426,6 @@ au plus tard à la fin du semestre au cours duquel ils atteignent l’âge de 65
 Dans des cas motivés, l’autorité d'engagement peut autoriser un enseignant
 ou une enseignante à prendre sa retraite à la fin du mois au cours duquel il ou
 elle atteint l’âge de 65 ans. *
-
-1)
-
-RSB 153.01
-
-436.911
-
-8
-
 Art. 18
 
 Congés de recherche ou de formation
@@ -448,6 +469,11 @@ une année avant le début du congé.
 
 La demande de congé doit être motivée. Elle doit en particulier contenir des
 indications sur le projet envisagé.
+
+9
+
+436.911
+
 3
 
 Une fois le congé terminé, il doit faire l’objet d’un rapport écrit au recteur ou à
@@ -465,13 +491,7 @@ un degré d’occupation de 50 pour cent au moins,
 un engagement à durée indéterminée,
 l’accomplissement de six années de service révolues et
 la satisfaction de l’exigence formulée à l’article 18, alinéa 2.
-
-9
-
-436.911
-
 2
-
 Pour le calcul des années de service, les années accomplies dans les
 instituts de formation du personnel enseignant du canton de Berne ainsi qu’à la
 section du «Höheres Lehramt» de l’Université de Berne doivent être prises en
@@ -505,6 +525,11 @@ conséquence.
 Si un congé de recherche ou de formation doit être avancé pour un juste
 motif, la durée d’attente avant le prochain congé peut être prolongée en
 conséquence.
+
+436.911
+
+10
+
 Art. 24
 7. Obligation de rembourser
 1
@@ -524,11 +549,6 @@ deuxième année qui suit le congé.
 2
 L’obligation de rembourser ne s’applique pas en cas de décès ou d’invalidité
 de l’enseignant ou de l’enseignante.
-
-436.911
-
-10
-
 3
 
 Si l’obligation de rembourser constitue une situation de rigueur particulière
@@ -560,6 +580,10 @@ matière de conseil ou de formation continue ainsi que des mandats
 d’administrateur ou d’administratrice sont régies par les dispositions des
 articles 6 à 9.
 
+11
+
+436.911
+
 3.3 Assistants et assistantes
 Art. 26
 Catégories
@@ -587,11 +611,6 @@ titre de fin d’études au degré tertiaire. *
 
 L’engagement comme assistant ou assistante auxiliaire requiert
 l’immatriculation en tant qu’étudiant ou étudiante dans une haute école.
-
-11
-
-436.911
-
 Art. 28
 
 Mandat
@@ -629,6 +648,10 @@ participer à la préparation, à la conduite et à l’évaluation de cours;
 collaborer à des projets de recherche et de développement;
 accomplir des mandats dans le domaine des prestations de service.
 
+436.911
+
+12
+
 Art. 30
 Durée de l’engagement
 1
@@ -647,13 +670,7 @@ cinq ans au plus. *
 Art. 30a * Engagement à durée déterminée
 1
 L’article 16a, alinéa 2 LPers ne s’applique pas aux assistants et aux
-assistantes dont l’engagement est rétribué par des contributions de tiers ou
-des moyens octroyés pour une durée déterminée.
-
-436.911
-
-12
-
+assistantes. *
 Art. 31
 Fin de l’engagement
 1
@@ -686,6 +703,11 @@ enseignantes.
 
 Le mandat de base comprend la préparation, la conduite et l’évaluation des
 stages des étudiants et des étudiantes.
+
+13
+
+436.911
+
 Art. 33
 Classement
 1
@@ -709,11 +731,6 @@ Le conseil de l’école fixe les indemnités pour les différentes formes de st
 conformément à l’alinéa 3 ainsi que les indemnités versées en cas
 d’encadrement à temps partiel. Le règlement édicté est porté à la
 connaissance de la Direction de l’instruction publique. *
-
-13
-
-436.911
-
 Art. 33a * Engagement à durée déterminée
 1
 L’article 16a, alinéa 2 LPers ne s’applique pas aux formateurs et aux
@@ -732,15 +749,24 @@ Degré préscolaire et degré primaire *
 Est admis aux études pour le degré préscolaire et le degré primaire
 quiconque a accompli une formation préalable sanctionnée par *
 a*
+b*
+c*
+d*
 
 une maturité fédérale ou une maturité gymnasiale reconnue à l’échelon
 national,
-b * une maturité spécialisée orientation pédagogie,
-c * une maturité professionnelle conforme aux conditions fixées par le
+une maturité spécialisée orientation pédagogie,
+une maturité professionnelle conforme aux conditions fixées par le
 Conseil suisse des hautes écoles sur la base du droit fédéral ou
-d * un diplôme équivalent aux formations préalables mentionnées aux lettres
+un diplôme équivalent aux formations préalables mentionnées aux lettres
 a à c.
+
+436.911
+
+14
+
 2
+
 Le recteur ou la rectrice statue sur la reconnaissance de l’équivalence d’un
 diplôme au sens de l’alinéa 1, lettre d. A cet effet, il ou elle se base sur les
 directives du Conseil suisse des hautes écoles. *
@@ -759,19 +785,13 @@ Art. 35a * Degré secondaire I
 Est admis aux études pour le degré secondaire I quiconque a accompli une
 formation préalable sanctionnée par
 a
-b
 
 une maturité fédérale ou une maturité gymnasiale reconnue à l’échelon
 national ou
+b
 un diplôme équivalent aux formations préalables mentionnées à la lettre
 a.
-
-436.911
-
-14
-
 2
-
 Le recteur ou la rectrice statue sur la reconnaissance de l’équivalence d’un
 diplôme au sens de l’alinéa 1, lettre b. A cet effet, il ou elle se base sur les
 directives du Conseil suisse des hautes écoles.
@@ -798,6 +818,11 @@ l’alinéa 1 en ayant obtenu un master ou un diplôme équivalent. *
 Si le diplôme de la Haute école pédagogique germanophone est obtenu dans
 une spécialité, il faut avoir réussi ses études dans cette spécialité en tant que
 branche principale ou major avec au moins 120 points ECTS. *
+
+15
+
+436.911
+
 4
 
 Si le diplôme de la Haute école pédagogique germanophone est obtenu dans
@@ -823,13 +848,7 @@ a*
 
 possède un diplôme d’enseignement reconnu en Suisse pour le degré
 préscolaire, le degré primaire, le degré secondaire I ou II et
-
-15
-
-436.911
-
 b
-
 justifie d’une expérience pratique de l’enseignement d’au moins deux ans
 à un degré d’occupation annuel d’au moins 50% après avoir obtenu l’un
 des diplômes d’enseignement visés à la lettre a.
@@ -857,6 +876,10 @@ germanophone. *
 
 Les autres conditions d’admission sont réservées.
 
+436.911
+
+16
+
 4.2 Restrictions d’admission
 Art. 39
 Principe
@@ -872,15 +895,6 @@ conditions de l’alinéa 1 et de l’article 30, alinéa 2 LHEP 1), fixer le no
 places pour la filière d’études concernée et décider que les candidats et
 candidates à cette filière doivent se soumettre à une procédure permettant de
 déterminer leurs aptitudes à y être admis.
-
-1)
-
-RSB 436.91
-
-436.911
-
-16
-
 Art. 40
 Procédure permettant de déterminer les aptitudes
 1
@@ -913,8 +927,17 @@ financières ordinaires de la Haute école pédagogique.
 4
 
 Au surplus, l’ordonnance du 2 juillet 1980 concernant les indemnités
-journalières et de déplacement des membres des commissions cantonales 1)
+journalières et de déplacement des membres des commissions cantonales 2)
 est applicable.
+1)
+2)
+
+RSB 436.91
+RSB 152.256
+
+17
+
+436.911
 
 6 Administration de la Haute école pédagogique
 Art. 42
@@ -933,16 +956,10 @@ La commission de recours est composée de
 a
 b
 c
-1)
 
 trois enseignants et enseignantes,
 un autre collaborateur ou une autre collaboratrice,
 un étudiant ou une étudiante.
-RSB 152.256
-
-17
-
-436.911
 
 Art. 44
 Quorum et prise de décision
@@ -971,6 +988,11 @@ Le plan de développement de la Haute école pédagogique tient compte du
 programme de législature et du plan financier du canton ainsi que des objectifs
 et évolutions de la politique scientifique et financière dans le domaine des
 hautes écoles à l’échelle suisse.
+
+436.911
+
+18
+
 2
 
 Il contribue à coordonner la politique cantonale de l’enseignement supérieur
@@ -996,11 +1018,6 @@ collaboration avec la Haute école pédagogique.
 
 Les valeurs financières de référence liées à la fourniture des prestations sont
 fixées conformément à l’article 48e, alinéas 2 et 3.
-
-436.911
-
-18
-
 4
 
 Des indicateurs et des valeurs cibles permettant d’évaluer la réalisation des
@@ -1026,6 +1043,10 @@ fixées conformément à l’article 48e, alinéa 2, lettre b et alinéa 3.
 4
 
 Les dispositions de l’article 47, alinéas 2, 4 et 5 sont applicables par analogie.
+
+19
+
+436.911
 
 8.1b Rapports *
 8.1b.1 Rapport de gestion *
@@ -1053,11 +1074,6 @@ Art. 48b * Comptes annuels
 1
 Les comptes annuels de la Haute école pédagogique se composent du bilan,
 du compte de résultat, du tableau des flux de trésorerie et d’une annexe.
-
-19
-
-436.911
-
 2
 
 L’annexe contient des informations complémentaires et explicatives
@@ -1073,6 +1089,10 @@ processus cantonaux.
 La Direction de l’instruction publique présente les comptes annuels au
 Conseil-exécutif pour approbation accompagnés du rapport du Contrôle des
 finances.
+
+436.911
+
+20
 
 8.1b.2 Rapport sur l’exécution des prestations et rapports
 intermédiaires *
@@ -1110,11 +1130,6 @@ réalisation des objectifs.
 Le Conseil-exécutif mène en règle générale un entretien annuel avec la
 direction de la Haute école pédagogique à propos des enjeux et des priorités
 de la politique de la formation.
-
-436.911
-
-20
-
 6
 
 La Direction de l’instruction publique assure la collaboration des Directions
@@ -1125,7 +1140,11 @@ Art. 48e * Subvention cantonale annuelle
 1
 Le Conseil-exécutif arrête le montant de la subvention cantonale annuelle
 accordée à la Haute école pédagogique.
+
+21
 2
+
+436.911
 
 La subvention cantonale annuelle comprend
 
@@ -1168,10 +1187,6 @@ pédagogique.
 
 La Haute école pédagogique réglemente la gestion de ses moyens.
 
-21
-
-436.911
-
 Art. 48g * Principes de présentation des comptes
 1
 La Haute école pédagogique établit sa propre comptabilité. Celle-ci comprend
@@ -1180,6 +1195,16 @@ une comptabilité financière et une comptabilité analytique d’exploitation.
 
 La comptabilité financière est établie selon les normes de présentation des
 comptes SWISS GAAP RPC1).
+
+1)
+
+Swiss Generally Accepted Accounting Principles – Recommandations relatives à la présentation
+des comptes SWISS GAAP RPC, disponibles sur http://www.verlagskv.ch/ (Webshop).
+
+436.911
+
+22
+
 3
 
 La comptabilité analytique d’exploitation se fonde sur le manuel de la
@@ -1221,20 +1246,6 @@ Art. 48k * Administration des traitements
 1
 L’Office du personnel du canton assure le versement des traitements et
 l’affiliation de la Haute école pédagogique aux assurances sociales.
-
-1)
-
-2)
-
-Swiss Generally Accepted Accounting Principles – Recommandations relatives à la présentation
-des comptes SWISS GAAP RPC, disponibles sur http://www.verlagskv.ch/ (Webshop).
-Disponible auprès de la Conférence suisse des rectrices et recteurs des hautes écoles
-pédagogiques (COHEP), Thunstrasse 43a, 3005 Berne, http://www.cohep.ch/
-
-436.911
-
-22
-
 2
 
 L’administration des traitements est effectuée par la Haute école pédagogique
@@ -1243,6 +1254,15 @@ au moyen du système d’information sur le personnel du canton de Berne.
 
 Le canton et la Haute école pédagogique concluent un contrat stipulant les
 prestations à fournir ainsi que leurs droits et obligations.
+
+2)
+
+Disponible auprès de la Conférence suisse des rectrices et recteurs des hautes écoles
+pédagogiques (COHEP), Thunstrasse 43a, 3005 Berne, http://www.cohep.ch/
+
+23
+
+436.911
 
 8.1e Immeubles *
 Art. 48l *
@@ -1292,11 +1312,7 @@ Art. 50 *
 2. Taxe d’études
 1
 La taxe d’études s’élève à 750 francs par semestre. *
-
-23
 2
-
-436.911
 
 …*
 
@@ -1305,6 +1321,11 @@ Art. 51
 1
 Les taxes d’examen perçues pour une filière d’études achevée sans répétition
 d’examen ne doivent pas excéder un montant total de 500 francs.
+
+436.911
+
+24
+
 2
 
 Les taxes perçues pour les différents examens sont fixées dans les
@@ -1348,21 +1369,22 @@ enseignants des degrés préscolaire et primaire 1) et de l’article 4, alinéa
 règlement de la CDIP du 26 août 1999 concernant la reconnaissance des
 diplômes de hautes écoles pour les enseignantes et enseignants du degré
 secondaire I2) s’élève à 600 francs. *
+Art. 54
+Procédure servant à déterminer les aptitudes
+1
+La taxe perçue pour la procédure servant à déterminer les aptitudes s’élève à
+200 francs.
+
 1)
 2)
 
 Recueil des bases légales de la CDIP, ch. 4.2.2.3
 Recueil des bases légales de la CDIP, ch. 4.2.2.4
 
+25
+
 436.911
 
-24
-
-Art. 54
-Procédure servant à déterminer les aptitudes
-1
-La taxe perçue pour la procédure servant à déterminer les aptitudes s’élève à
-200 francs.
 Art. 55
 Auditeurs et auditrices
 1
@@ -1406,14 +1428,14 @@ l’école. *
 Les étudiants et les étudiantes versent une redevance de 24 francs par
 semestre pour les institutions sociales, culturelles et sportives désignées dans
 les statuts de l’école.
-
-25
-
-436.911
-
 Art. 58a * Taxe de mise en congé
 1
 La taxe de mise en congé s’élève à 100 francs par semestre.
+
+436.911
+
+26
+
 2
 
 Les étudiants et étudiantes qui bénéficient d’une mise en congé et font partie
@@ -1453,26 +1475,25 @@ Il y a infraction au règlement disciplinaire lorsque des étudiants ou des
 ou enfreignent, pendant leurs études, les interdictions ou prescriptions légales
 ainsi que les consignes données par le recteur ou la rectrice, la direction de
 l’école, les responsables d’instituts ou les enseignants et les enseignantes.
-
-1)
-2)
-
-RSB 436.91
-RSB 436.91
-
-436.911
-
-26
-
 2
 
 Il y a infraction au principe d’intégrité de la science lorsque des étudiants ou
 des étudiantes *
 a
+1)
+2)
 
 utilisent les résultats de recherche de tiers sans en citer la source et les
 font passer ainsi pour les leurs;
+RSB 436.91
+RSB 436.91
+
+27
+
+436.911
+
 b
+
 falsifient des résultats de recherche en présentant intentionnellement de
 manière erronée le processus de recherche ou
 c
@@ -1507,10 +1528,6 @@ bonne marche de la haute école. *
 D’autres mesures juridiques comme l’engagement d’une poursuite pénale ou
 le retrait de titres sont réservées.
 
-27
-
-436.911
-
 9 Dispositions transitoires et dispositions finales
 Art. 60
 Profil requis des enseignants et des enseignantes
@@ -1523,6 +1540,15 @@ animateurs et les animatrices de cours peuvent être engagés comme
 enseignants et enseignantes à la Haute école pédagogique, par dérogation
 aux conditions fixées à l’article 13 de la présente ordonnance et à l’article 21,
 alinéa 1 LHEP1).
+
+1)
+
+RSB 436.91
+
+436.911
+
+28
+
 Art. 61
 Etudiants et étudiantes soumis à l’ancien droit
 1
@@ -1549,26 +1575,12 @@ Les actes législatifs suivants sont modifiés:
 1.
 2.
 3.
-1)
-2)
-
-3)
-4)
 
 Ordonnance du 21 décembre 1994 sur le statut du personnel enseignant
-(OSE):2)
-Ordonnance du 27 mai 1998 sur l’Université (OUni): 3)
+(OSE):1)
+Ordonnance du 27 mai 1998 sur l’Université (OUni): 2)
 Ordonnance du 5 mai 2004 sur la Haute école spécialisée bernoise
-(OHESB):4)
-RSB 436.91
-Abrogée par O du 28.3.2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–
-57
-Abrogée par O du 12.9.2012 sur l'Université (OUni); RSB 436.111.1
-RSB 436.811
-
-436.911
-
-28
+(OHESB):3)
 
 Art. 64
 Abrogation d’actes législatifs
@@ -1578,9 +1590,11 @@ Les actes législatifs suivants sont abrogés:
 2.
 
 3.
-4.
-5.
-6.
+
+1)
+
+2)
+3)
 
 Verordnung vom 15. August 2001 über die deutschsprachige Lehrerinnenund Lehrerbildung (LLBV) (RSB 430.210.131, seulement en allemand),
 Ordonnance du 7 janvier 1976 concernant les commissions chargées du
@@ -1590,6 +1604,17 @@ Lehrerinnen- und Lehrfortbildung) (RSB 430.210.42),
 Ordonnance du 21 août 1985 concernant l’Ecole normale de pédagogie
 spécialisée pour la partie germanophone du canton de Berne (RSB
 430.210.511),
+Abrogée par O du 28.3.2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–
+57
+Abrogée par O du 12.9.2012 sur l'Université (OUni); RSB 436.111.1
+RSB 436.811
+
+29
+
+436.911
+
+4.
+
 Verordnung vom 26. Juni 2002 über die Ausbildung der Lehrkräfte für
 Schulische Heilpädagogik (RSB 430.210.71, seulement en allemand),
 Ordonnance du 22 novembre 1977 sur la formation, les examens et le
@@ -1598,6 +1623,9 @@ brevet de maître de l’enseignement secondaire supérieur (RSB
 Ordonnance du 16 septembre 1992 concernant la formation, les examens
 et le diplôme des maîtres et maîtresses de branches économiques
 (magister rerum politicarum) (RSB 430.215.1).
+
+5.
+6.
 
 Art. 65
 Abrogation d’arrêtés du Conseil-exécutif
@@ -1609,6 +1637,9 @@ Les arrêtés du Conseil-exécutif suivants sont abrogés:
 4.
 5.
 6.
+7.
+8.
+9.
 
 Regierungsratsbeschluss 1499 vom 25. Juni 1997 über die Universität;
 Abteilung für das Höhere Lehramt, Vergütungen für Lehrpraktika,
@@ -1625,13 +1656,6 @@ Aufsichtskommission des Institutes für die Grundausbildung der
 Lehrpersonen für die Sekundarstufe I,
 Regierungsratsbeschluss 3088 vom 28. August 2002 über die Kantonale
 Diplomprüfungs- und Diplomanerkennungskommission,
-
-29
-
-436.911
-
-7.
-
 Regierungsratsbeschluss 3514 vom 16. Oktober 2002 über die
 Aufsichtskommission des Institutes für die Grundausbildung der
 Lehrpersonen für den Kindergarten und die Primarstufe Bern Marzili,
@@ -1641,13 +1665,14 @@ Regierungsratsbeschluss 0769 vom 10. März 2004 über die Kantonale
 Konferenz der Lehrerinnen- und Lehrerbildung (KKLLB); Rücktritt
 Präsident und Vizepräsident; Neuwahl Präsidium und Vizepräsidium.
 
-8.
-9.
-
 Art. 66
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er septembre 2005.
+
+436.911
+
+30
 
 T1 Dispositions transitoires de la modification du 12.03.2008 *
 Art. T1-1 *
@@ -1675,10 +1700,6 @@ Art. T3-1 *
 Les émoluments prévus aux articles 50, 52 et 55 sont prélevés selon le
 nouveau tarif à partir du semestre de printemps 2012.
 
-436.911
-
-30
-
 T4 Dispositions transitoires de la modification du 6.05.2015 *
 Art. T4-1 *
 1
@@ -1694,15 +1715,25 @@ disciplines spécialisées avant le 1er janvier 2016 et qui démarrent leur form
 tard lors du semestre de printemps 2020, peuvent accomplir leur formation sur
 la base des dispositions de l’ancien droit.
 
+31
+
+436.911
+
+T5 Dispositions transitoires de la modification du 22.06.2016 *
+Art. T5-1 *
+1
+La durée des engagements conclus selon l’ancien droit entre dans le calcul
+de la durée d’engagement visée à l’article 15b, alinéa 2 OHEP.
+
 Berne, le 13 avril 2005
 
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
 
-31
-
 436.911
+
+32
 
 Tableau des modifications par date de décision
 Décision
@@ -1924,7 +1955,7 @@ modifié
 11-50
 11-50
 
-436.911
+33
 Décision
 25.05.2011
 25.05.2011
@@ -1971,7 +2002,7 @@ Décision
 30.10.2013
 30.10.2013
 
-32
+436.911
 Entrée en
 vigueur
 01.08.2011
@@ -2111,8 +2142,8 @@ modifié
 modifié
 modifié
 introduit
-titre modifié
 modifié
+titre modifié
 introduit
 
 11-50
@@ -2160,7 +2191,7 @@ introduit
 13-95
 13-95
 
-33
+436.911
 Décision
 30.10.2013
 30.10.2013
@@ -2207,7 +2238,7 @@ Décision
 06.05.2015
 06.05.2015
 
-436.911
+34
 Entrée en
 vigueur
 01.01.2014
@@ -2396,7 +2427,7 @@ modifié
 15-42
 15-42
 
-436.911
+35
 Décision
 06.05.2015
 06.05.2015
@@ -2412,8 +2443,16 @@ Décision
 06.05.2015
 06.05.2015
 24.02.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 
-34
+436.911
 Entrée en
 vigueur
 01.08.2015
@@ -2430,6 +2469,14 @@ vigueur
 01.08.2015
 01.08.2015
 01.08.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Elément
 
@@ -2451,6 +2498,14 @@ Art. 58b
 Titre T4
 Art. T4-1
 Art. 50 al. 2
+Art. 15b al. 1
+Art. 15b al. 2
+Art. 15b al. 3
+Art. 15b al. 4
+Art. 15b al. 6
+Art. 30a al. 1
+Titre T5
+Art. T5-1
 
 modifié
 modifié
@@ -2466,6 +2521,14 @@ introduit
 introduit
 introduit
 abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
 
 15-42
 15-42
@@ -2481,10 +2544,18 @@ abrogé
 15-42
 15-42
 16-020
-
-35
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
 
 436.911
+
+36
 
 Tableau des modifications par disposition
 Elément
@@ -2524,14 +2595,14 @@ Art. 15
 Art. 15a
 Art. 15a
 Art. 15b
+Art. 15b al. 1
+Art. 15b al. 2
+Art. 15b al. 3
+Art. 15b al. 4
+Art. 15b al. 6
 Art. 16 al. 1
 Art. 17 al. 2
 Art. 22 al. 1
-Art. 24 al. 1
-Art. 27 al. 2
-Art. 29
-Art. 30 al. 2
-Art. 30 al. 3
 
 13.04.2005
 30.10.2013
@@ -2566,14 +2637,14 @@ Art. 30 al. 3
 12.03.2008
 06.05.2015
 25.05.2011
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 15.10.2008
 15.10.2008
 30.10.2013
-25.05.2011
-25.05.2011
-25.05.2011
-15.10.2008
-25.05.2011
 
 Entrée en
 vigueur
@@ -2610,14 +2681,14 @@ vigueur
 01.06.2008
 01.08.2015
 01.08.2011
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 01.01.2009
 01.01.2009
 01.01.2014
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2009
-01.08.2011
 
 Modification
 
@@ -2657,10 +2728,10 @@ introduit
 abrogé
 introduit
 modifié
-modifié
-modifié
-modifié
-modifié
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -2698,24 +2769,30 @@ modifié
 08-37
 15-42
 11-50
+16-045
+16-045
+16-045
+16-045
+16-045
 08-114
 08-114
 13-95
-11-50
-11-50
-11-50
-08-114
-11-50
+
+37
 
 436.911
-
-36
 
 Elément
 
 Décision
 
+Art. 24 al. 1
+Art. 27 al. 2
+Art. 29
+Art. 30 al. 2
+Art. 30 al. 3
 Art. 30a
+Art. 30a al. 1
 Art. 33 al. 4
 Art. 33a
 Art. 35
@@ -2753,207 +2830,207 @@ Art. 37
 Art. 37 al. 1
 Art. 37 al. 1, a
 Art. 37 al. 1, a
+
+25.05.2011
+25.05.2011
+25.05.2011
+15.10.2008
+25.05.2011
+25.05.2011
+22.06.2016
+12.03.2008
+06.05.2015
+12.03.2008
+10.01.2013
+06.05.2015
+06.05.2015
+06.05.2015
+06.05.2015
+25.05.2011
+25.05.2011
+06.05.2015
+25.05.2011
+25.05.2011
+06.05.2015
+30.10.2013
+06.05.2015
+06.05.2015
+06.05.2015
+06.05.2015
+10.01.2013
+10.01.2013
+06.05.2015
+06.05.2015
+28.06.2006
+28.06.2006
+06.05.2015
+28.06.2006
+06.05.2015
+28.06.2006
+30.10.2013
+06.05.2015
+06.05.2015
+12.03.2008
+06.05.2015
+06.05.2015
+10.01.2013
+10.01.2013
+
+Entrée en
+vigueur
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2009
+01.08.2011
+01.08.2011
+01.09.2016
+01.06.2008
+01.08.2015
+01.06.2008
+01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2012
+01.08.2011
+01.08.2015
+01.01.2012
+01.08.2011
+01.08.2015
+01.01.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2013
+01.01.2014
+01.08.2015
+01.08.2015
+01.09.2006
+01.09.2006
+01.08.2015
+01.09.2006
+01.08.2015
+01.09.2006
+01.01.2014
+01.08.2015
+01.08.2015
+01.06.2008
+01.08.2015
+01.08.2015
+01.08.2013
+01.01.2014
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+introduit
+titre modifié
+titre modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+
+11-50
+11-50
+11-50
+08-114
+11-50
+11-50
+16-045
+08-37
+15-42
+08-37
+13-9
+15-42
+15-42
+15-42
+15-42
+11-134
+11-50
+15-42
+11-134
+11-50
+15-42
+13-95
+15-42
+15-42
+15-42
+15-42
+13-9
+13-95
+15-42
+15-42
+06-77
+06-77
+15-42
+06-77
+15-42
+06-77
+13-95
+15-42
+15-42
+08-37
+15-42
+15-42
+13-9
+13-95
+
+436.911
+
+38
+
+Elément
+
+Décision
+
 Art. 38
 Art. 38 al. 1
 Art. 38 al. 1
 Art. 38 al. 1, a
 Art. 38 al. 1, c
 Art. 38 al. 2
-
-25.05.2011
-12.03.2008
-06.05.2015
-12.03.2008
-10.01.2013
-06.05.2015
-06.05.2015
-06.05.2015
-06.05.2015
-25.05.2011
-25.05.2011
-06.05.2015
-25.05.2011
-25.05.2011
-06.05.2015
-30.10.2013
-06.05.2015
-06.05.2015
-06.05.2015
-06.05.2015
-10.01.2013
-10.01.2013
-06.05.2015
-06.05.2015
-28.06.2006
-28.06.2006
-06.05.2015
-28.06.2006
-06.05.2015
-28.06.2006
-30.10.2013
-06.05.2015
-06.05.2015
-12.03.2008
-06.05.2015
-06.05.2015
-10.01.2013
-10.01.2013
-06.05.2015
-10.01.2013
-10.01.2013
-25.05.2011
-12.03.2008
-12.03.2008
-
-Entrée en
-vigueur
-01.08.2011
-01.06.2008
-01.08.2015
-01.06.2008
-01.08.2013
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.01.2012
-01.08.2011
-01.08.2015
-01.01.2012
-01.08.2011
-01.08.2015
-01.01.2014
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2013
-01.01.2014
-01.08.2015
-01.08.2015
-01.09.2006
-01.09.2006
-01.08.2015
-01.09.2006
-01.08.2015
-01.09.2006
-01.01.2014
-01.08.2015
-01.08.2015
-01.06.2008
-01.08.2015
-01.08.2015
-01.08.2013
-01.01.2014
-01.08.2015
-01.08.2013
-01.01.2014
-01.08.2011
-01.06.2008
-01.06.2008
-
-Modification
-
-Référence ROB
-
-introduit
-modifié
-introduit
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-introduit
-titre modifié
-titre modifié
-titre modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-modifié
-introduit
-
-11-50
-08-37
-15-42
-08-37
-13-9
-15-42
-15-42
-15-42
-15-42
-11-134
-11-50
-15-42
-11-134
-11-50
-15-42
-13-95
-15-42
-15-42
-15-42
-15-42
-13-9
-13-95
-15-42
-15-42
-06-77
-06-77
-15-42
-06-77
-15-42
-06-77
-13-95
-15-42
-15-42
-08-37
-15-42
-15-42
-13-9
-13-95
-15-42
-13-9
-13-95
-11-50
-08-37
-08-37
-
-37
-
-436.911
-
-Elément
-
-Décision
-
 Art. 38 al. 3
 Art. 38 al. 3
 Art. 38a
@@ -2992,13 +3069,13 @@ Art. 52 al. 2
 Art. 52 al. 3
 Art. 53
 Art. 53 al. 1
-Art. 53 al. 2
-Art. 55 al. 1
-Art. 56a
-Art. 58 al. 1
-Art. 58a
-Art. 58b
 
+06.05.2015
+10.01.2013
+10.01.2013
+25.05.2011
+12.03.2008
+12.03.2008
 10.01.2013
 10.01.2013
 25.05.2011
@@ -3037,15 +3114,15 @@ Art. 58b
 25.05.2011
 06.05.2015
 06.05.2015
-06.05.2015
-09.11.2011
-25.05.2011
-25.05.2011
-12.03.2008
-06.05.2015
 
 Entrée en
 vigueur
+01.08.2015
+01.08.2013
+01.01.2014
+01.08.2011
+01.06.2008
+01.06.2008
 01.08.2013
 01.01.2014
 01.08.2011
@@ -3084,17 +3161,17 @@ vigueur
 01.08.2011
 01.08.2015
 01.08.2015
-01.08.2015
-01.01.2012
-01.08.2011
-01.08.2011
-01.06.2008
-01.08.2015
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
+modifié
+abrogé
+modifié
+introduit
 modifié
 modifié
 introduit
@@ -3133,13 +3210,13 @@ modifié
 introduit
 titre modifié
 modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
 
+15-42
+13-9
+13-95
+11-50
+08-37
+08-37
 13-9
 13-95
 11-50
@@ -3178,21 +3255,21 @@ introduit
 11-50
 15-42
 15-42
-15-42
-11-134
-11-50
-11-50
-08-37
-15-42
+
+39
 
 436.911
-
-38
 
 Elément
 
 Décision
 
+Art. 53 al. 2
+Art. 55 al. 1
+Art. 56a
+Art. 58 al. 1
+Art. 58a
+Art. 58b
 Titre 8.3
 Art. 59a
 Titre 8a
@@ -3207,7 +3284,15 @@ Titre T3
 Art. T3-1
 Titre T4
 Art. T4-1
+Titre T5
+Art. T5-1
 
+06.05.2015
+09.11.2011
+25.05.2011
+25.05.2011
+12.03.2008
+06.05.2015
 12.03.2008
 12.03.2008
 25.05.2011
@@ -3222,9 +3307,17 @@ Art. T4-1
 09.11.2011
 06.05.2015
 06.05.2015
+22.06.2016
+22.06.2016
 
 Entrée en
 vigueur
+01.08.2015
+01.01.2012
+01.08.2011
+01.08.2011
+01.06.2008
+01.08.2015
 01.06.2008
 01.06.2008
 01.08.2011
@@ -3239,12 +3332,22 @@ vigueur
 01.01.2012
 01.08.2015
 01.08.2015
+01.09.2016
+01.09.2016
 
 Modification
 
 Référence ROB
 
 introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -3259,6 +3362,12 @@ introduit
 introduit
 introduit
 
+15-42
+11-134
+11-50
+11-50
+08-37
+15-42
 08-37
 08-37
 11-50
@@ -3273,3 +3382,5 @@ introduit
 11-134
 15-42
 15-42
+16-045
+16-045
