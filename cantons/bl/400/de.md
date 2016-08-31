@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/9137/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/9139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Bundesgesetzes über die Raumplanung und achtet insbesondere darauf, dass:
 a.
 durch raumwirksame Massnahmen die natürlichen Lebensgrundlagen im
 Baselbiet geschützt werden;
-1) SGS 100, GS 29.276
+1) GS 29.276, SGS 100
 2) In der Volksabstimmung vom 15. März 1998 angenommen.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -265,7 +265,7 @@ Die Einsprachen sind von der Bau- und Umweltschutzdirektion so weit als
 möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten
 Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 19881) kostenlos. *
 
-1) SGS 175, GS 29.677
+1) GS 29.677, SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -623,7 +623,7 @@ Die Gemeinden führen innert 3 Monaten nach Ablauf der Einsprachefrist das
 Verständigungsverfahren durch. Wenn keine Verständigung erfolgt, beantragen sie innert dieser Frist dem Regierungsrat die Abweisung der Einsprachen
 und die Genehmigung der Zonenvorschriften.
 
-1) SGS 175, GS 29.677
+1) GS 29.677, SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1036,7 +1036,7 @@ Die betroffenen Grundeigentümerinnen und Grundeigentümer werden mit eingeschri
 Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb
 des Umlegungsperimeters oder daran angrenzend liegen, können innerhalb
 der Auflagefrist beim Regierungsrat schriftlich und begründet Beschwerde erheben. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 19881) kostenlos. Sobald über die Beschwerde rechtskräftig entschieden ist, gilt die Baulandumlegung als beschlossen. *
-1) SGS 175, GS 29.677
+1) GS 29.677, SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1193,7 +1193,7 @@ Auf Antrag der Vollzugskommission kann der Regierungsrat eine Teilgenehmigung au
 3
 Der genehmigte Neuzuteilungsplan bildet den Rechtsgrundausweis für die
 Eintragung des neuen Besitzstandes in das Grundbuch.
-1) SGS 175, GS 29.677
+1) GS 29.677, SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2523,7 +2523,7 @@ Der Regierungsrat legt die notwendigen Anpassungen in der Verordnung vom
 27. Oktober 19981) zum Raumplanungs- und Baugesetz fest. Für diejenigen
 Gemeinden, die ihre Zonenvorschriften noch nicht an die IVHB angepasst haben, gilt weiterhin das bisherige Recht.
 
-1) SGS 400.11, GS 33.340
+1) GS 33.340, SGS 400.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2568,14 +2568,14 @@ der Gewässer
 Das Gesetz vom 2. September 1974 10) über den Wasserbau und die Nutzung
 der Gewässer wird wie folgt geändert: ...11)
 
-1) SGS 175, GS 29.677
+1) GS 29.677, SGS 175
 2) GS 33.331
-3) SGS 271, GS 31.847
+3) GS 31.847, SGS 271
 4) GS 33.331
 5) GS 33.333
-6) SGS 211, GS 16.104
+6) GS 16.104, SGS 211
 7) GS 33.333
-8) SGS 540, GS 21.425
+8) GS 21.425, SGS 540
 9) GS 33.334
 10) GS 25.653, SGS 445
 11) GS 33.335
@@ -2628,17 +2628,17 @@ a.
 das Baugesetz vom 15. Juni 196713);
 b.
 das Dekret vom 27. Januar 196914) zum Baugesetz vom 15. Juni 1967;
-1) SGS 780, GS 30.787
+1) GS 30.787, SGS 780
 2) GS 33.335
-3) SGS 334, GS 27.476
+3) GS 27.476, SGS 334
 4) GS 33.335
 5) GS 22.34, SGS 221
 6) GS 33.336
-7) SGS 180, GS 24.293
+7) GS 24.293, SGS 180
 8) GS 33.336
-9) SGS 430, GS 29.252
+9) GS 29.252, SGS 430
 10) GS 33.336
-11) SGS 421, GS 31.323
+11) GS 31.323, SGS 421
 12) GS 33.338
 13) GS 23.607, SGS 400
 14) GS 24.22, SGS 400.1
