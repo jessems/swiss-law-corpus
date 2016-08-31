@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/169614/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/169616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -111,23 +111,29 @@ La responsabilité pour actes illicites commis par un membre du personnel est r�
 Art. 14 Responsabilité pénale
 Indépendamment des sanctions administratives qui peuvent leur être infligées en application du présent règlement, les membres du personnel qui enfreignent leurs devoirs de service
 restent passibles des peines prévues par les dispositions pénales fédérales et cantonales.
-Art. 14A(23)Prise en charge des frais de procédure et honoraires d'avocat
+Art. 14A(32)Prise en charge des frais de procédure et honoraires d'avocat
 1 Les frais de procédure et honoraires d'avocat effectifs à la charge d'un membre du personnel en raison d'une procédure de nature civile, pénale ou administrative initiée contre lui par
 des tiers pour des faits en relation avec son activité professionnelle sont pris en charge par l'Etat pour autant que, cumulativement :
-a) la procédure ne soit pas initiée par l'Etat lui-même;
-b) le membre du personnel n'ait pas commis de faute grave et intentionnelle.
+a) le membre du personnel concerné ait obtenu au préalable l'accord du chef du département ou de la personne déléguée par lui quant à ladite prise en charge;
+b) le membre du personnel n'ait pas commis de faute grave et intentionnelle;
+c) la procédure ne soit pas initiée par l'Etat lui-même.
 2 Les frais de procédure et honoraires d'avocat effectifs liés à une procédure initiée par un membre du personnel en relation avec son activité professionnelle sont également pris en
 charge pour autant que, cumulativement :
-a) le membre du personnel concerné ait obtenu au préalable l'accord du chef de département, quant à la procédure à intenter;
+a) le membre du personnel concerné ait obtenu au préalable l'accord du chef du département ou de la personne déléguée par lui, quant à la procédure à intenter;
 b) le membre du personnel n'ait pas commis de faute grave et intentionnelle;
 c) la procédure ne soit pas dirigée contre l'Etat.
-3 La prise en charge des frais de procédure et honoraires d'avocat intervient en principe sous forme d'avances en cours de procédure, sur la base d'une décision du chef du
-département.
-4 La prise en charge s'élève au maximum aux montants à la charge du membre du personnel, sur la base de justificatifs détaillés. Le département revoit en particulier l'exactitude, la
-pertinence et la quotité des demandes de provisions et des factures produites. Il peut demander au membre du personnel concerné de les faire taxer.
-5 La prise en charge des frais de procédure et honoraires d'avocat est subsidiaire à la couverture de ceux-ci par une éventuelle assurance de l'Etat ou du membre du personnel
-concerné, par un syndicat ou une association professionnelle ou par un autre tiers.
-6 Les dépens judiciairement alloués au membre du personnel sont cédés à l'Etat. Ceux auxquels le membre du personnel est condamné sont remboursés par l'Etat.
+3 Les frais de procédure et honoraires d'avocat liés à une procédure initiée par un membre du personnel contre un autre membre du personnel ne sont pas pris en charge.
+4 La prise en charge des frais de procédure et honoraires d’avocat intervient en principe sous forme d’avances en cours de procédure, sur la base d’une décision du département
+concerné.
+5 La prise en charge s'élève au maximum à 100 000 F par cas, comprenant :
+a) les frais de procédure;
+b) les honoraires d'avocat jusqu'à un tarif horaire de maximum 300 F et un montant maximal de 25 000 F par instance.
+6 Dans des cas exceptionnels, un montant supérieur à 100 000 F par cas peut être alloué après accord du chef du département.
+7 La prise en charge des frais de procédure et honoraires d'avocat est subsidiaire à leur couverture par une éventuelle assurance de l'Etat ou du membre du personnel concerné, par un
+syndicat ou une association professionnelle ou par un autre tiers.
+8 La personne bénéficiaire de la prise en charge cède à l'Etat les dépens qui lui ont été alloués. L'Etat procède par compensation sur le traitement selon l'article 40. L'Etat rembourse à
+la personne bénéficiaire les dépens auxquels cette dernière a été condamnée.
+9 Les modalités de la prise en charge des frais de procédure et honoraires d'avocat sont fixées dans une directive.
 Art. 15 Inventions
 1 Les inventions, brevetables ou non, qu’un membre du personnel a faites ou auxquelles il a participé dans l’exercice de son activité au service de l’Etat, et en exécution de son cahier
 des charges, appartiennent à l’Etat.
@@ -173,12 +179,12 @@ Art. 20 Respect de l’intérêt de l’Etat
 Les membres du personnel sont tenus au respect de l’intérêt de l’Etat et doivent s’abstenir de tout ce qui peut lui porter préjudice.
 Art. 21 Attitude générale
 Les membres du personnel se doivent, par leur attitude :
+
 a) d’entretenir des relations dignes et correctes avec leurs supérieurs, leurs collègues et leurs subordonnés; de permettre et de faciliter la collaboration entre ces personnes;
 b) d’établir des contacts empreints de compréhension et de tact avec le public;
 c) de justifier et de renforcer la considération et la confiance dont la fonction publique doit être l’objet.
 Art. 22 Exécution du travail
 1 Les membres du personnel se doivent de remplir tous les devoirs de leur fonction consciencieusement et avec diligence.
-
 2 Ils se doivent de respecter leur horaire de travail.
 3 Ils se doivent d’assumer personnellement leur travail et de s’abstenir de toute occupation étrangère au service pendant les heures de travail.
 4 Ils se doivent de s’entraider et de se suppléer notamment lors de maladies ou de congés.
@@ -255,12 +261,12 @@ Art. 31 Principe
 1 Les congés ont pour but de libérer un membre du personnel de ses obligations professionnelles afin qu’il puisse satisfaire à certains devoirs, tâches ou obligations non
 professionnels.
 2 Si une cause de congé survient pendant une période de vacances, le droit au congé ne naît pas, sauf pour les congés officiels. Les causes de congé qui surviennent pendant une
+
 absence, notamment pour maladie, maternité, accident, service militaire, service civil et protection civile, ne donnent pas lieu à compensation.
 3 A moins qu’ils ne soient déduits de la durée des vacances annuelles, les congés que les membres du personnel sont autorisés à prendre pour tout motif étranger à ceux
 expressément prévus par le présent règlement sont soumis aux dispositions relatives aux congés extraordinaires.
 Art. 32 Congés officiels
 1 Les jours de congés officiels sont :
-
 a) le 1 er janvier ou le 2 janvier, si le 1 er janvier tombe un dimanche;
 b) le Vendredi Saint;
 c) les lundis de Pâques et de Pentecôte;
@@ -278,8 +284,7 @@ Art. 33 Congés spéciaux
 1 Les membres du personnel ont droit aux congés spéciaux suivants :
 a) mariage ou partenariat enregistré
 
-5
-jours (9)
+5 jours (9)
 
 b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint ou du partenaire enregistré
 
@@ -287,13 +292,11 @@ b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint
 
 c) pour le père : naissance ou adoption d’un enfant, durant l’année qui suit la naissance ou l’accueil de l’enfant
 
-10
-jours (17)
+10 jours (17)
 
 d) dècès du conjoint ou partenaire enregistré
 
-5
-jours (9)
+5 jours (9)
 
 e) décès d’un ascendant ou d’un descendant au 1 er degré
 
@@ -305,7 +308,7 @@ f) décès d’un ascendant ou descendant au 2 e degré
 
 g) décès d’un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
 
-2
+2 jours (9)
 
 h) décès d’un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
 
@@ -331,10 +334,9 @@ m) déménagement (une seule fois par an)
 
 2 jours
 
-jours (9)
-
-n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une obligation
-d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à 6 ans)
+n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
+obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à
+6 ans)
 ou 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (9)
 2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
 Art. 34 Congé maternité
@@ -377,10 +379,10 @@ en fonction. (16)
 Titre V Dispositions générales
 Chapitre I Remise des pièces
 Art. 38 Remise des pièces
+
 1 Le membre du personnel régulier et l’agent spécialisé reçoivent, au moment de leur engagement, un exemplaire de toute loi et tout règlement fixant le statut et la rémunération du
 personnel de l’administration ainsi que les prestations sociales.
 2 Chaque membre du personnel reçoit tout document pouvant lui être utile pour l’accomplissement de sa tâche.
-
 Art. 39 Certificat
 A la fin des rapports de service, le membre du personnel reçoit un certificat de sa hiérarchie portant sur la nature et la durée du travail ainsi que sur la qualité de son travail et son
 comportement. A la demande expresse du membre du personnel, le certificat ne porte que sur la nature et la durée du travail.
@@ -456,9 +458,9 @@ Art. 47(15) Procédure
 2 La nomination peut cependant être proposée ou sollicitée en tout temps dès le début de l'engagement au service de l'Etat.
 3 L'auxiliaire ayant occupé un poste sans interruption depuis 3 ans peut également être nommé.
 4 La décision de nomination fait l'objet d'une lettre à l'intéressé.
+
 Art. 48(15) Lettre de nomination
 1 La lettre de nomination mentionne notamment :
-
 a) la fonction occupée par le fonctionnaire;
 b) le taux d'activité;
 c) la classe et le traitement correspondant.
@@ -537,11 +539,11 @@ Art. 58 Principe
 1 Le traitement de l'employé est fixé conformément aux dispositions applicables aux fonctionnaires. (15)
 2 L’employé a droit à son traitement dès le jour où il occupe son emploi et jusqu’au jour où il cesse de l’occuper pour cause de démission ou pour toute autre cause.
 Art. 59 Absence pour cause de maladie ou d’accident
+
 1 Pendant la première année de service, le traitement est :
 a) réduit de moitié, en cas d’absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
-
 b) supprimé après 3 mois d’absence continue ou discontinue.
 2 En cas d'abus ou lorsque la maladie est due à une faute grave de l'employé, le traitement peut être réduit ou supprimé. (15)
 3 En cas d’accident ou lorsque les rapports de service ont duré plus d’une année, les dispositions de l’article 54 sont applicables.
@@ -580,7 +582,7 @@ Art. 66 Dispositions générales
 1 La situation de la personne en formation au sein de l'administration est réglée par la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et la loi sur la formation
 professionnelle, du 15 juin 2007. (12)
 2 Les dispositions des articles 67 à 73 du présent règlement ne sont applicables qu’à titre complémentaire.
-3 Les dispositions du titre X du code des obligations sont applicables à titre supplétif.
+3 Les dispositions du titre dixième du code des obligations sont applicables à titre supplétif.
 
 Chapitre II Conditions
 Art. 67 Conditions
@@ -612,10 +614,10 @@ Chapitre I Conditions
 Art. 74 Conditions
 Peut être engagée comme stagiaire toute personne, définie à l’article 9, alinéa 2, de la loi, capable, en règle générale, d’exercer ses droits civils.
 Art. 75 Durée
+
 1 La durée du stage est de 6 mois à 2 ans au maximum.
 2 Elle est fixée au début du stage par l’office du personnel qui, dans des cas spéciaux, peut la prolonger ou l’abréger sur préavis du directeur de stage.
 3 En principe, le stagiaire doit tout son temps à l’Etat.
-
 Art. 76(15) Engagement
 L'engagement fait l'objet d'une lettre de l'office du personnel qui mentionne notamment :
 a) le genre de formation à acquérir;
@@ -693,12 +695,12 @@ a) veiller à la diffusion de toute information concernant les objectifs et le f
 b) (3)
 c) définir les objectifs et les modalités de la formation et du perfectionnement professionnel;
 d) faire toute remarque, critique ou suggestion propre à atteindre les buts assignés à l’organisation du travail;
+
 e) s’assurer que les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
 f) veiller au respect des dispositions relatives aux inventions, aux suggestions, aux horaires, aux heures supplémentaires ainsi qu’aux dossiers administratifs;
 g) se préoccuper de la salubrité, de l’hygiène des locaux et de la prévention des accidents;
 h) participer aux efforts de réadaptation des invalides;
 i) participer aux efforts de réhabilitation et de réintégration des auxiliaires sous patronage;
-
 j) veiller à l’exercice normal des droits syndicaux au sein de l’administration.
 Art. 90 Composition
 1 La commission paritaire est composée d’un président et de 18 membres, soit 9 représentants du Conseil d’Etat et 9 représentants du personnel de l’administration.
@@ -805,6 +807,7 @@ vigueur
 24.09.2014
 14.01.2015
 16.12.2015
+31.08.2016
 
 31.08.2010
 15.03.2011
@@ -819,6 +822,7 @@ vigueur
 01.01.2016
 21.01.2015
 19.12.2015
+01.09.2016
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -863,3 +867,4 @@ n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 29. n.t. : 29/5
 30. n.t. : 10A
 31. n.t. : 92/1
+32. n.t. : 14A
