@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.215.1"
 title: "Verordnung über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und Gas"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/104353/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/104360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20031"
 format: "pdf"
 ---
@@ -16,13 +16,13 @@ format: "pdf"
 Verordnung
 über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und
 Gas (VKF)
-vom 14.04.2004 (Stand 01.01.2015)
+vom 14.04.2004 (Stand 01.09.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Buchstabe d des Gesetzes vom 16. November 1989 zur
-Reinhaltung der Luft (Lufthygienegesetz) 1) sowie Artikel 17 und 33 Absatz 1 des
-Energiegesetzes vom 14. Mai 1981 (EnG)2),
-auf Antrag der Volkswirtschaftsdirektion,
+Reinhaltung der Luft (Lufthygienegesetz, LHG) 1) und Artikel 61 Absatz 1 des
+Kantonalen Energiegesetzes vom 15. Mai 2011 (KEnG)2),
+auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -50,7 +50,7 @@ Für jede Anlage ist ein Kontrollheft zu führen, in das sämtliche Reinigungsun
 Das Kontrollheft ist in der Nähe der Anlage aufzubewahren.
 
 BSG 823.1
-Aufgehoben durch Kantonales Energiegesetz vom 15. 5. 2011, BSG 741.1
+BSG 741.1
 3)
 SR 814.318.142.1
 * Änderungstabellen am Schluss des Erlasses
@@ -64,11 +64,15 @@ SR 814.318.142.1
 Art. 5 *
 Messgeräte
 1
-Für die Messungen sind Messgeräte zu verwenden, die vom Bundesamt für
-Metrologie und Akkreditierung (metas) zugelassen sind.
+Für die Messungen sind Messgeräte zu verwenden, die vom Eidgenössischen Institut für Metrologie (METAS) zugelassen sind. *
 Art. 6 *
 
 …
+
+Art. 6a *
+Übermittlung
+1
+Die Übermittlung der Ergebnisse erfolgt über eine elektronische Plattform.
 
 2 Vollzug der Feuerungskontrolle
 Art. 7
@@ -102,7 +106,8 @@ Kontrolle
 Emissionen und Abgasverluste werden gemäss LRV kontrolliert.
 2
 
-Messungen sind aufgrund der Messempfehlungen des Bundesamtes für Umwelt (BAFU) durchzuführen (Emissions-Messempfehlungen für stationäre Anlagen, Version 2013). Sie erfolgen während der ordentlichen Betriebszeit der Anlage. *
+Messungen sind aufgrund der Messempfehlungen des Bundesamtes für Umwelt (BAFU) durchzuführen (Emissionsmessung bei Feuerungen für Öl, Gas
+und Holz, Version 2013). *
 3
 
 Sie ist rechtzeitig anzukünden.
@@ -111,7 +116,6 @@ Art. 10
 Kontrollrhythmus
 1
 Die Anlagen werden in der Regel alle zwei Jahre kontrolliert.
-
 1)
 
 BSG 154.21
@@ -213,22 +217,19 @@ Art. 17
 1
 Abnahme- und Nachmessungen durch Installations- und Servicefirmen gelten
 nur dann als nach den Vorschriften dieser Verordnung ausgeführt, wenn das
-dafür eingesetzte Personal die vom Bundesamt für Umwelt (BAFU) vorgesehenen Ausbildungsmodule erfolgreich abgeschlossen hat. *
+dafür eingesetzte Personal die vom BAFU vorgesehenen Ausbildungsmodule
+erfolgreich abgeschlossen hat. *
 2
 
-Die für Messungen im Sinne von Absatz 1 eingesetzten Personen sind dem
-beco schriftlich zu melden.
+…*
+
 3
+
+…*
+
 4
 
-Das beco führt eine Liste dieser Personen.
-
-Erfüllt eine Person ihre Aufgaben nicht oder nur mangelhaft, so kann das
-beco sie von Messungen im Sinne von Absatz 1 ausschliessen; die Person sowie die Firma sind vor dem Entscheid anzuhören.
-
-5
-
-823.215.1
+…*
 
 5 Schlussbestimmungen
 Art. 18
@@ -236,6 +237,11 @@ Aufhebung eines Erlasses
 1
 Die Verordnung vom 23. Mai 1990 über die Kontrolle der Feuerungsanlagen
 mit Heizöl «Extra leicht» und Gas mit einer Feuerungswärmeleistung bis zu einem Megawatt (VKF) (BSG 823.215.1) wird aufgehoben.
+
+5
+
+823.215.1
+
 Art. 19
 Inkrafttreten
 1
@@ -263,6 +269,14 @@ Beschluss
 27.10.2010
 18.06.2014
 18.06.2014
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 
 Inkrafttreten
 01.07.2004
@@ -273,6 +287,14 @@ Inkrafttreten
 01.01.2011
 01.01.2015
 01.01.2015
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Element
 Erlass
@@ -283,6 +305,14 @@ Art. 8 Abs. 3
 Art. 17 Abs. 1
 Art. 6
 Art. 9 Abs. 2
+Ingress
+Art. 5 Abs. 1
+Art. 6a
+Art. 9 Abs. 2
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
 
 Änderung
 Erstfassung
@@ -293,6 +323,14 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 04-28
@@ -303,6 +341,14 @@ BAG-Fundstelle
 10-98
 14-65
 14-65
+16-044
+16-044
+16-044
+16-044
+16-044
+16-044
+16-044
+16-044
 
 7
 
@@ -311,50 +357,90 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Art. 2
 Art. 5
+Art. 5 Abs. 1
 Art. 6
 Art. 6
+Art. 6a
 Art. 8 Abs. 3
 Art. 9 Abs. 2
+Art. 9 Abs. 2
 Art. 17 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
 
 Beschluss
 14.04.2004
+22.06.2016
 27.10.2010
 27.10.2010
+22.06.2016
 25.06.2008
 18.06.2014
+22.06.2016
 27.10.2010
 18.06.2014
+22.06.2016
 27.10.2010
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 
 Inkrafttreten
 01.07.2004
+01.09.2016
 01.01.2011
 01.01.2011
+01.09.2016
 01.09.2008
 01.01.2015
+01.09.2016
 01.01.2011
 01.01.2015
+01.09.2016
 01.01.2011
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
+eingefügt
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 04-28
+16-044
 10-98
 10-98
+16-044
 08-80
 14-65
+16-044
 10-98
 14-65
+16-044
 10-98
+16-044
+16-044
+16-044
+16-044
