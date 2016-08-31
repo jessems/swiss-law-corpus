@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2014-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20140626/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20140626-fr-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20160901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,13 @@ format: "pdf"
 Texte original
 
 Amendement au Protocole de Montréal
-relatif à des substances qui appauvrissent
-la couche d’ozone
+relatif à des substances qui appauvrissent la couche d’ozone
 Conclu à Beijing le 3 décembre 1999
 Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 26 juin 2014)
+(Etat le 1er septembre 2016)
 
 Art. 1
 
@@ -52,7 +51,8 @@ Toutefois, pour répondre aux besoins intérieurs fondamentaux des Parties visé
 par. 1 de l’art. 5, son niveau calculé de production peut excéder cette limite d’un
 maximum de 15 % de son niveau calculé de production des substances réglementées
 du Groupe I de l’Annexe C tel que défini ci-dessus.
-
+D. Art. 2I
+Insérer l’article ci-après à la suite de l’art. 2H du Protocole.
 RO 2003 3294; FF 2002 906
 1
 RO 2003 3287
@@ -62,12 +62,9 @@ RS 0.814.021
 1
 
 0.814.021.4
+Art. 2I
 
 Protection de l’équilibre écologique
-
-D. Art. 2I
-Insérer l’article ci-après à la suite de l’art. 2H du Protocole.
-Art. 2I
 
 Bromochlorométhane
 
@@ -76,23 +73,23 @@ de l’annexe C soient égaux à zéro. Ce paragraphe s’appliquera, sauf si le
 décident d’autoriser le niveau de production ou de consommation qui est nécessaire
 pour répondre aux utilisations dont elles conviennent qu’elles sont essentielles.
 E. Art. 3
-A l’art. 3 du Protocole, remplacer les mots: Art. 2, 2A à 2H par les mots: Art. 2,
+À l’art. 3 du Protocole, remplacer les mots: Art. 2, 2A à 2H par les mots: Art. 2,
 2A à 2I
 F. Art. 4, par. 1quinquies et 1sexies
 Après le par. 1quater, ajouter les paragraphes suivants:
-1quinquies. A compter du 1er janvier 2004, chaque Partie interdit l’importation des
-substances réglementées du Groupe I de l’annexe C à partir de tout Etat non-Partie
+1quinquies. À compter du 1er janvier 2004, chaque Partie interdit l’importation des
+substances réglementées du Groupe I de l’annexe C à partir de tout État non-Partie
 au présent Protocole.
 1sexies. Dans un délai d’un an à compter de la date d’entrée en vigueur du présent
 paragraphe, chaque Partie interdit l’importation des substances réglementées du
-Groupe III de l’Annexe C à partir de tout Etat qui n’est pas Partie au présent Protocole.
+Groupe III de l’Annexe C à partir de tout État qui n’est pas Partie au présent Protocole.
 G. Art. 4, par. 2quinquies et 2sexies
 Après le par. 2quater de l’art. 4, ajouter les paragraphes suivants:
-2quinquies. A compter du 1er janvier 2004, chaque Partie interdit l’exportation des
-substances réglementées du Groupe I de l’annexe C à destination de tout Etat nonPartie au présent Protocole.
+2quinquies. À compter du 1er janvier 2004, chaque Partie interdit l’exportation des
+substances réglementées du Groupe I de l’annexe C à destination de tout État nonPartie au présent Protocole.
 2sexies. Dans un délai d’un an à compter de la date d’entrée en vigueur du présent
 paragraphe, chaque Partie interdit l’exportation des substances réglementées du
-Groupe III de l’Annexe C à destination de tout Etat qui n’est pas Partie au présent
+Groupe III de l’Annexe C à destination de tout État qui n’est pas Partie au présent
 Protocole.
 H. Art. 4, par. 5 à 7
 Aux par. 5 à 7 de l’art. 4 du Protocole, remplacer les mots: Annexes A et B, Groupe
@@ -102,6 +99,7 @@ Au par. 8 de l’art. 4 du Protocole, remplacer les mots: Art. 2A à 2E, art. 2G
 par les mots: Art. 2A à 2I
 J. Art. 5, par. 4
 Au par. 4 de l’art. 5, remplacer les mots: Art. 2A à 2H par les mots: Art. 2A à 2I
+
 2
 
 0.814.021.4
@@ -114,10 +112,10 @@ Aux par. 5 et 6 de l’art. 5 du Protocole, remplacer les mots: Art. 2A à 2E pa
 mots: Art. 2A à 2E et art. 2I
 L. Art. 5, par. 8ter a)
 Ajouter à la fin de l’al. a) du par. 8ter de l’art. 5 du Protocole la phrase ci-après:
-A compter du 1er janvier 2016, chaque Partie visée au par. I du présent article observe les mesures de réglementation stipulées au par. 8 de l’art. 2F, et pour déterminer si elle se conforme à ces mesures de réglementation, elle recourt à la moyenne
+À compter du 1er janvier 2016, chaque Partie visée au par. I du présent article observe les mesures de réglementation stipulées au par. 8 de l’art. 2F, et pour déterminer si elle se conforme à ces mesures de réglementation, elle recourt à la moyenne
 de ses niveaux calculés de production et de consommation en 2015.
 M. Art. 6
-A l’art. 6 du Protocole, remplacer les mots: Art. 2A à 2H par les mots: Art. 2A à 2I
+À l’art. 6 du Protocole, remplacer les mots: Art. 2A à 2H par les mots: Art. 2A à 2I
 N. Art. 7, par. 2
 Au par. 2 de l’art. 7 du Protocole, remplacer les mots: Annexes B et C par les mots:
 Annexe B et Groupes I et II de l’Annexe C
@@ -131,9 +129,9 @@ P. Art. 10
 Au par. 1 de l’art. 10 du Protocole, remplacer les mots: Art. 2A à 2E par les mots:
 Art. 2A à 2E et art. 2I
 Q. Art. 17
-A l’art. 17, remplacer les mots: Art. 2A à 2H par les mots: Art. 2A à 2I
+À l’art. 17, remplacer les mots: Art. 2A à 2H par les mots: Art. 2A à 2I
 R. Annexe C
-A l’Annexe C du Protocole, ajouter le Groupe suivant:
+À l’Annexe C du Protocole, ajouter le Groupe suivant:
 Groupe
 
 Substance
@@ -160,7 +158,7 @@ Protection de l’équilibre écologique
 
 Relation avec l’Amendement de 1997
 
-Aucun Etat ni organisation régionale d’intégration économique ne peut déposer un
+Aucun État ni organisation régionale d’intégration économique ne peut déposer un
 instrument de ratification, d’acceptation ou d’approbation du présent Amendement
 ou d’adhésion au présent Amendement, s’il n’a pas précédemment, ou simultanément, déposé un tel instrument à l’Amendement adopté par les Parties à leur neuvième Réunion à Montréal le 17 septembre 1997.
 Art. 3
@@ -168,14 +166,14 @@ Art. 3
 Entrée en vigueur
 
 1. Le présent Amendement entre en vigueur le 1er janvier 2001, sous réserve du dépôt, à cette date, d’au moins 20 instruments de ratification, d’acceptation ou
-d’approbation de l’Amendement par des Etats ou des organisations régionales
+d’approbation de l’Amendement par des États ou des organisations régionales
 d’intégration économique qui sont Parties au Protocole de Montréal relatif à des
 substances qui appauvrissent la couche d’ozone. Si, à cette date, cette condition n’a
 pas été respectée, le présent Amendement entrera en vigueur le quatre-vingt-dixième
 jour suivant la date à laquelle cette condition aura été remplie.3
 2. Aux fins du par. 1, aucun des instruments déposés par une organisation régionale
 d’intégration économique ne doit être considéré comme un instrument venant
-s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
+s’ajouter aux instruments déjà déposés par les États membres de ladite organisation.
 3. Postérieurement à son entrée en vigueur, tel que prévu au par. 1, le présent instrument entre en vigueur pour toute autre Partie au Protocole le quatre-vingt-dixième
 jour suivant la date du dépôt de son instrument de ratification, d’acceptation ou
 d’approbation.4
@@ -194,8 +192,8 @@ RO 2004 1567
 Substances qui appauvrissent la couche d’ozone.
 Am. de 1999 au Prot. de Montréal
 
-Champ d’application le 26 juin 20145
-Etats parties
+Champ d’application le 1er septembre 20165
+États parties
 
 Ratification
 Adhésion (A)
@@ -236,7 +234,6 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine
 
 17 juin
 11 novembre
@@ -274,7 +271,6 @@ Chine
 9 février
 30 novembre
 3 mai
-19 mai
 
 5
 
@@ -316,7 +312,6 @@ Entrée en vigueur
 2001
 2011
 2000
-2010
 
 15 septembre
 9 février
@@ -354,7 +349,6 @@ Entrée en vigueur
 25 février
 28 février
 25 février
-17 août
 
 2004
 2005
@@ -392,10 +386,9 @@ Entrée en vigueur
 2002
 2012
 2002
-2010
 
-RO 2003 3298, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723, 2010
-1465, 2011 831, 2012 1569, 2013 405 1331, 2014 2265.
+RO 2003 3294, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723,
+2010 1465, 2011 831, 2012 1569, 2013 405 1331, 2014 2265, 2016 3259.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -405,11 +398,12 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Protection de l’équilibre écologique
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Chine
 Hong Kong
 Macao
 Chypre
@@ -426,15 +420,15 @@ Cuba
 Danemark
 Djibouti
 Dominique
-Egypte
+Égypte
 El Salvador
-Emirats arabes unis
-Equateur
-Erythrée
-Espagne
+Émirats arabes unis
+Équateur
+Érythrée
+Espagne*
 Estonie
-Etats-Unis
-Ethiopie
+États-Unis
+Éthiopie
 Fidji
 Finlande
 France
@@ -452,10 +446,10 @@ Guyana
 Haïti
 Honduras
 Hongrie
-Iles Cook
-Iles Marshall
-Inde
+Îles Cook
+Îles Marshall
 
+19 mai
 19 mai
 19 mai
 2 septembre
@@ -500,12 +494,12 @@ Inde
 23 avril
 22 décembre
 19 mai
-3 mars
 
 6
 
 Entrée en vigueur
 
+2010
 2010
 2010
 2004
@@ -550,8 +544,8 @@ Entrée en vigueur
 2002
 2003 A
 2004 A
-2003 A
 
+17 août
 17 août
 17 août
 1er décembre
@@ -596,8 +590,8 @@ Entrée en vigueur
 22 juillet
 21 mars
 17 août
-1er juin
 
+2010
 2010
 2010
 2004
@@ -642,18 +636,18 @@ Entrée en vigueur
 2002
 2004
 2004
-2003
 
 0.814.021.4
 
 Substances qui appauvrissent la couche d’ozone.
 Am. de 1999 au Prot. de Montréal
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Inde
 Indonésie
 Iran
 Iraq
@@ -664,6 +658,7 @@ Italie
 Jamaïque
 Japon
 Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
@@ -686,6 +681,7 @@ Mali
 Malte
 Maroc
 Maurice
+Mauritanie
 Mexique
 Micronésie
 Moldova
@@ -695,10 +691,8 @@ Monténégro
 Mozambique
 Myanmar
 Namibie
-Nauru
-Népal
-Nicaragua
 
+3 mars
 26 janvier
 14 février
 25 juin
@@ -709,6 +703,7 @@ Nicaragua
 24 septembre
 30 août
 1er février
+19 septembre
 9 octobre
 5 octobre
 9 août
@@ -731,6 +726,7 @@ Nicaragua
 22 décembre
 19 septembre
 24 mars
+4 décembre
 12 septembre
 27 novembre
 5 décembre
@@ -740,12 +736,10 @@ Nicaragua
 11 novembre
 30 janvier
 1er octobre
-10 septembre
-18 mai
-7 novembre
 
 Entrée en vigueur
 
+2003 A
 2006
 2013
 2008 A
@@ -756,6 +750,7 @@ Entrée en vigueur
 2003 A
 2002
 2001
+2014
 2013
 2005
 2004 A
@@ -778,6 +773,7 @@ Entrée en vigueur
 2003
 2012
 2003
+2014
 2007
 2001 A
 2006 A
@@ -787,10 +783,8 @@ Entrée en vigueur
 2010 A
 2012 A
 2007
-2004 A
-2012 A
-2012
 
+1er juin
 26 avril
 15 mai
 23 septembre
@@ -801,6 +795,7 @@ Entrée en vigueur
 23 décembre
 28 novembre
 25 février
+18 décembre
 7 janvier
 3 janvier
 7 novembre
@@ -823,6 +818,7 @@ Entrée en vigueur
 21 mars
 18 décembre
 22 juin
+4 mars
 11 décembre
 25 février
 5 mars
@@ -832,10 +828,8 @@ Entrée en vigueur
 9 février
 29 avril
 30 décembre
-9 décembre
-16 août
-5 février
 
+2003
 2006
 2013
 2008
@@ -846,6 +840,7 @@ Entrée en vigueur
 2003
 2002
 2002
+2014
 2014
 2006
 2004
@@ -868,6 +863,7 @@ Entrée en vigueur
 2004
 2012
 2003
+2015
 2007
 2002
 2007
@@ -877,20 +873,20 @@ Entrée en vigueur
 2011
 2012
 2007
-2004
-2012
-2013
 7
 
 0.814.021.4
 
 Protection de l’équilibre écologique
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Nauru
+Népal
+Nicaragua
 Niger
 Nigéria
 Nioué
@@ -905,7 +901,8 @@ Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Basa *
+Pays-Bas a *
+Gibraltar
 Pérou
 Philippines
 Pologne
@@ -923,7 +920,7 @@ Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
-Salomon, Iles
+Salomon, Îles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -932,11 +929,10 @@ Seychelles
 Sierra Leone
 Singapour
 Slovaquie
-Slovénie
-Somalie
-Soudan
-Soudan du Sud
 
+10 septembre
+18 mai
+7 novembre
 25 août
 24 mai
 22 décembre
@@ -952,6 +948,7 @@ Soudan du Sud
 12 novembre
 18 juillet
 13 novembre
+5 août
 26 septembre
 23 mai
 13 avril
@@ -978,15 +975,14 @@ Soudan du Sud
 29 août
 10 janvier
 22 mai
-23 janvier
-1er août
-18 mai
-16 octobre
 
 8
 
 Entrée en vigueur
 
+2004 A
+2012 A
+2012
 2005
 2004
 2003 A
@@ -1002,6 +998,7 @@ Entrée en vigueur
 2013 A
 2006 A
 2001
+2014
 2012
 2006
 2006
@@ -1028,11 +1025,10 @@ Entrée en vigueur
 2001 A
 2007 A
 2002
-2003
-2001 A
-2004 A
-2012 A
 
+9 décembre
+16 août
+5 février
 23 novembre
 22 août
 21 mars
@@ -1048,6 +1044,7 @@ Entrée en vigueur
 10 février
 16 octobre
 25 février
+5 août
 25 décembre
 21 août
 12 juillet
@@ -1074,11 +1071,10 @@ Entrée en vigueur
 25 février
 10 avril
 20 août
-23 avril
-25 février
-16 août
-14 janvier
 
+2004
+2012
+2013
 2005
 2004
 2004
@@ -1094,6 +1090,7 @@ Entrée en vigueur
 2014
 2006
 2002
+2014
 2012
 2006
 2006
@@ -1120,21 +1117,21 @@ Entrée en vigueur
 2002
 2007
 2002
-2003
-2002
-2004
-2013
 
 0.814.021.4
 
 Substances qui appauvrissent la couche d’ozone.
 Am. de 1999 au Prot. de Montréal
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Slovénie
+Somalie
+Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -1163,6 +1160,10 @@ Yémen
 Zambie
 Zimbabwe
 
+23 janvier
+1er août
+18 mai
+16 octobre
 27 novembre
 28 mars
 28 août
@@ -1191,12 +1192,12 @@ Zimbabwe
 11 octobre
 1er mars
 
-*
-
-a
-
 Entrée en vigueur
 
+2003
+2001 A
+2004 A
+2012 A
 2002
 2002
 2002
@@ -1225,6 +1226,10 @@ Entrée en vigueur
 2007 A
 2012 A
 
+23 avril
+25 février
+16 août
+14 janvier
 25 février
 26 juin
 26 novembre
@@ -1255,6 +1260,10 @@ Entrée en vigueur
 
 2003
 2002
+2004
+2013
+2003
+2002
 2002
 2006
 2006
@@ -1281,12 +1290,11 @@ Entrée en vigueur
 2008
 2012
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Pour le Royaume en Europe.
 
 9
 

@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2014-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20140626/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20140626-de-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20160901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 26. Juni 2014)
+(Stand am 1. September 2016)
 
 Art. 1
 
@@ -54,8 +54,7 @@ Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absa
 Produktion diese Grenze um bis zu 15 v.H. des berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage C, wie vorstehend definiert, übersteigen.
 AS 2003 3294; BBl 2002 947
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 2003 3287
 3
@@ -75,9 +74,8 @@ Bromchlormethan
 
 Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der
 am 1. Januar 2002 beginnt, und in jedem Zwölfmonatszeitraum danach, der berechnete Umfang ihres Verbrauchs und ihrer Produktion des geregelten Stoffes in Gruppe III der Anlage C Null nicht übersteigt. Dieser Absatz findet Anwendung, soweit
-nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des
-Verbrauchs zu gestatten, der zur Erfüllung von Zwecken notwendig ist, die von
-ihnen einvernehmlich als wesentlich erachtet werden.
+nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten, der zur Erfüllung von Zwecken notwendig ist, die von ihnen
+einvernehmlich als wesentlich erachtet werden.
 E. Artikel 3
 In Artikel 3 des Protokolls werden die Worte Artikel 2, 2A bis 2H durch folgende
 Worte ersetzt: Artikel 2, 2A bis 2I
@@ -192,7 +190,7 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 Stoffe, die zu einem Abbau der Ozonschicht führen.
 Änd. von 1999 des Montrealer Prot.
 
-Geltungsbereich am 26. Juni 20144
+Geltungsbereich am 1. September 20164
 Vertragsstaaten
 
 Ratifikation
@@ -366,8 +364,8 @@ Costa Rica
 4
 
 AS 2003 3294, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723, 2010
-1465, 2011 831, 2012 1569, 2013 405 1331 und 2014 2265. Eine aktualisierte Fassung
-des Geltungsbereiches findet sich auf der Internetseite des EDA
+1465, 2011 831, 2012 1569, 2013 405 1331, 2014 2265, 2016 3259). Eine aktualisierte
+Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
 (www.eda.admin.ch/vertraege).
 
 5
@@ -427,6 +425,7 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 
 28. Juni
 2012
@@ -506,6 +505,7 @@ Kap Verde
 9. Februar
 2001
 30. November 2011
+19. September 2014
 
 26. September 2012
 23. Dezember 2003
@@ -584,6 +584,7 @@ Kap Verde
 2002
 28. Februar
 2012
+18. Dezember 2014
 
 6
 
@@ -630,6 +631,7 @@ Mali
 Malta
 Marokko
 Marshallinseln
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko
@@ -642,7 +644,6 @@ Mosambik
 Myanmar
 Namibia
 Nauru
-Nepal
 
 29. Januar
 2009
@@ -694,6 +695,7 @@ Nepal
 19. September 2012
 19. Mai
 2004 B
+4. Dezember 2014
 24. März
 2003
 23. Mai
@@ -713,8 +715,6 @@ Nepal
 1. Oktober
 2007
 10. September 2004 B
-18. Mai
-2012 B
 
 29. April
 2009
@@ -770,6 +770,8 @@ Nepal
 18. Dezember 2012
 17. August
 2004
+4. März
+2015
 22. Juni
 2003
 21. August
@@ -790,8 +792,6 @@ Nepal
 2012
 30. Dezember 2007
 9. Dezember 2004
-16. August
-2012
 7
 
 0.814.021.4
@@ -806,6 +806,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Nepal
 Neuseeland
 Tokelau
 Nicaragua
@@ -845,11 +846,13 @@ Singapur
 Slowakei
 Slowenien
 Somalia
-Spanien
+Spanien*
 Sri Lanka
 St. Kitts und Nevis
 St. Lucia
 
+18. Mai
+2012 B
 8. Juni
 2001
 8. Juni
@@ -922,6 +925,8 @@ St. Lucia
 2009
 12. Dezember 2001
 
+16. August
+2012
 25. Februar
 2002
 25. Februar
@@ -1047,6 +1052,7 @@ Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
+Gibraltar
 Vietnam
 Zentralafrikanische Republik
 Zypern
@@ -1102,6 +1108,8 @@ Zypern
 2003
 12. Oktober
 2001
+5. August
+2014
 3. Dezember 2004
 29. Mai
 2008
@@ -1164,21 +1172,20 @@ Zypern
 30. Dezember 2003
 25. Februar
 2002
+5. August
+2014
 3. März
 2005
 27. August
 2008
 1. Dezember 2004
 
-*
-
-a
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern bezogen werden.
-Für das Königreich in Europa.
+a Für das Königreich in Europa.
 
 9
 
