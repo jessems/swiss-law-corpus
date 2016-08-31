@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "836.01"
 title: "LOI d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/108690/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/108706/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20447"
 format: "pdf"
 ---
 
-Adopté le 23.09.2008, entrée en vigueur le 01.01.2009 - Etat au 01.01.2013 (en vigueur)
+Adopté le 23.09.2008, entrée en vigueur le 01.01.2009 - Etat au 01.09.2016 (en vigueur)
 
 LOI
 d'application de la loi fédérale sur les allocations familiales et sur des prestations
@@ -59,10 +59,9 @@ Sont compétentes pour l’exécution de la LAFam :
 a. la Caisse cantonale d’allocations familiales (ci-après : CCAF) ;
 b. les caisses d’allocations familiales au sens de l’article 14, lettres a) et c) LAFam.
 Art. 3
-Genres d'allocations et montants 2
+Genres d'allocations et montants 2, 3
 1
-Le montant minimum de l'allocation pour enfant s'élève à 200 francs. Il est fixé à 230 francs à compter du 1er
-janvier 2014 et à 250 francs dès le 1er janvier 2017.
+Le montant minimum de l'allocation pour enfant s'élève à 300 francs.
 1bis
 Le montant minimum de l'allocation de formation professionnelle s'élève à 400 francs.
 1ter
@@ -81,6 +80,7 @@ montant de l’allocation est doublé.
 4
 Le Conseil d'Etat indexe les montants des allocations définies par les alinéas 1 à 3 selon les règles fixées par la
 LAFamBpour les montants minimaux des allocations familiales.
+(Voir Titre VIII - Dispositions transitoires de la loi du 29 septembre 2015).
 Art. 4
 Travailleurs agricoles
 1
@@ -141,7 +141,7 @@ non agricole. Ce taux doit permettre de couvrir les prestations et les frais d'a
 2
 Les frais d'administration s'élèvent au maximum à 0.12% du revenu soumis à cotisations selon la LAFam.
 Art. 7
-Fonds de surcompensation pour les salariés exerçant une activité lucrative non agricole 2
+Fonds de surcompensation pour les salariés exerçant une activité lucrative non agricole 2, 3
 1
 Le Fonds de surcompensation est une association au sens des articles 60 et suivants du Code civil suisse (ci-après : CC).
 Le règlement du Fonds de surcompensation définit son financement, son fonctionnement et ses attributions. Il précise
@@ -153,7 +153,7 @@ affiliés au sens de l'article 11, alinéa 1 LAFam. Ce Fonds a les objectifs sui
 a. équilibrer les charges résultant du paiement des allocations familiales
 b. ...
 c. participer au financement de la Fondation pour l'accueil de jour des enfants ; le taux est fixé confromément aux
-dispositions de la loi du 20 juin 2006 sur l'acceuil de jour des enfants ;
+dispositions de la loi du 20 juin 2006 sur l'accueil de jour des enfants ;
 d. accomplir d’autres tâches qui lui sont confiées par les dispositions légales cantonales ;
 e. participer au financement de la Fondation en faveur de la formation professionnelle le taux est fixé par le Conseil de
 Fondation et ratifié par le Conseil d'Etat. Il ne peut dépasser 0.1% des salaires.
@@ -747,10 +747,44 @@ Art. 2
 Les familles bénéficiant de l'allocation augmentée au sens de l'article 3, alinéa 1 ter de la loi, pour jeunes en formation et
 pour lesquelles, du fait de la modification du montant de l'allocation augmentée, le montant total des allocations familiales
 reçues serait diminué, restent au bénéfice du montant versé précédemment.
+
+TITRE VIII
+
+DISPOSITIONS TRANSITOIRES DE LA LOI DU 29 SEPTEMBRE 2015
+
+Art. 2
+1
+
+Le montant minimum de l’allocation pour enfant au sens de l’article 3, alinéa 1, de la loi s’élève à 230 francs
+jusqu’au 31 août 2016. Il est fixé à 250 francs du 1er septembre 2016 au 31 décembre 2018.
+2
+Le montant minimum de l’allocation de formation professionnelle au sens de l’article 3, alinéa 1bis, de la loi s’élève
+à 300 francs jusqu’au 31 août 2016. Il est fixé à 330 francs dès le 1er septembre 2016 et à 360 francs du 1er
+janvier 2019 au 31 décembre 2021.
+3
+Le montant minimum de l’augmentation des allocations selon l’article 3, alinéa 1ter, de la loi s’élève à 140 francs
+jusqu’au 31 août 2016. Cette augmentation est fixée à 120 francs à compter du 1er septembre 2016 et à 80 francs du 1er
+janvier 2019 au 31 décembre 2021.
+Art. 3
+1
+
+La charge financière en lien avec les hausses suivantes est supportée par l’Etat pour la période comprise entre le 1er
+septembre 2016 et le 31 décembre 2016 :
+a. hausse de l’allocation pour enfant de 230 à 250 francs ;
+b. hausse de l’allocation de formation professionnelle de 300 à 330 francs ;
+c. baisse de l’allocation augmentée de 140 à 120 francs.
+2
+Le Conseil d’Etat fixe les modalités de prise en charge des montants correspondants.
+Art. 4
+1
+
+Le montant total des allocations perçues par un ayant droit au 31 décembre 2021 ne sera pas réduit conformément aux
+nouvelles dispositions en vigueur dès le 1er janvier 2022, tant et aussi longtemps que le nombre d’enfants de la famille et le
+type d’allocations versées restent identiques.
 Entrée en vigueur : 01.01.2009
 
 en vigueur
-Etat au 01.01.2013
+Etat au 01.09.2016
 
 Tableau des modifications ( LVLAFam )
 
@@ -758,21 +792,30 @@ Tableau des modifications ( LVLAFam )
 
 Loi d'application de la loi fédérale sur les allocations familiales et
 sur des prestations cantonales en faveur de la famille (LVLAFam)
-
-836.01-01
-
 du 23.09.2008
 
 (RA/FAO 03.10.2008)
 
-ev le 01.01.2009
+EMPL :
+Législature 2007-2012,
+TOME 6 Conseil d'Etat
 
-(RA/FAO 25.11.2008)
+1er débat :
+TOME 6 Grand Conseil 203
+
+2ème débat :
+TOME 6 Grand Conseil 287
+
+836.01-01
 
 modif. en
 bloc le 09.11.2010
 
 (RA/FAO 23.11.2010)
+
+ev le 01.01.2009
+
+(RA/FAO 25.11.2008)
 
 ev le 31.12.2012
 
@@ -1096,8 +1139,6 @@ historique
 
 1,2
 
-41a
-
 Modification
 
 historique
@@ -1106,6 +1147,7 @@ Introduction
 
 historique
 
+41a
 42
 
 2
@@ -1133,6 +1175,39 @@ historique
 46
 
 2
+
+Modification
+
+historique
+
+836.01-03
+
+modif. en
+bloc le 29.09.2015
+
+(RA/FAO 02.10.2015)
+
+ev le 01.09.2016
+
+(RA/FAO 03.05.2016)
+Actes liés
+
+Art.
+3
+
+Alinéa(s)
+1bis, 1ter
+
+7
+
+2c
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 Modification
 
