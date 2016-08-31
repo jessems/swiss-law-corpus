@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.113"
 title: "Verordnung über die Einwerbung und die Verwendung zusätzlicher Mittel (Fundraising) der Universität Zürich"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/134161/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/134164/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23994"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ II. Begriffe
 Einwerbung von Zuwendungen und Sponsoringbeiträgen bei Unternehmen, Organisationen und Privatpersonen sowie im Rahmen von
 Public Private Partnerships (PPP). Es kann sich um Geldleistungen
 oder Sachleistungen handeln.
-1. 7. 15 - 89
+1. 10. 16 - 94
 
 1
 
@@ -146,11 +146,11 @@ oder einer international vergleichbaren Behörde unterstehen.
 V. Zuständigkeiten
 § 18. 1 Die Entgegennahme von Zuwendungen erfolgt in der Re- UZH
 Foundation
-gel durch die UZH Foundation, wenn
-a. die Zuwendung für ein mehrjähriges Projekt ausgerichtet wird oder
-b. die Zuwendung Fr. 250 000 oder mehr beträgt oder
-c. die Zuwendung direkt der UZH Foundation angeboten wird.
-1. 7. 15 - 89
+gel durch die UZH Foundation, wenn6
+a. die Zuwendung Fr. 500 000 oder mehr beträgt oder
+b. die Zuwendung direkt der UZH Foundation angeboten wird.
+
+1. 10. 16 - 94
 
 3
 
@@ -183,7 +183,7 @@ Zuständigkeiten
 der Universität Zürich vom 16. November 20095.
 
 VI. Stiftungsprofessuren
-Benennng und
+Benennung und
 Finanzierung
 von Stiftungsprofessuren
 
@@ -237,7 +237,7 @@ der Universität unter Beachtung des Merkblatts für die Nutzung von
 Kommunikationsmitteln und Infrastruktur der Universität Zürich
 zu Werbezwecken und zur Imageförderung Dritter vom 16. Juni
 2009 in seiner jeweils gültigen Fassung,
-1. 7. 15 - 89
+1. 10. 16 - 94
 
 5
 
@@ -276,6 +276,8 @@ Inkrafttreten: 1. Juni 2015.
 3 LS 170.4.
 4 LS 415.11.
 5 LS 415.112.
+6 Fassung gemäss URB vom 23. Mai 2016 (OS 71, 312; ABl 2016-06-10). In Kraft
+seit 1. September 2016.
 2
 
 6
