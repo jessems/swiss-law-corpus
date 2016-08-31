@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2016-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160610-it-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20142
 Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
 Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 10 giugno 2016)
+(Stato 1° settembre 2016)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione sulla diversità biologica3, qui di seguito denominata «la Convenzione»;
@@ -1269,17 +1269,19 @@ la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 10 giugno 20166
+Campo d’applicazione il 1° settembre 20166
 Stati partecipanti
 
-Ratifica
+Ratificazione
 Adesione (A)
 
 Albania
+Belgio*
 Benin
 Bhutan
 Bielorussia
 Botswana
+Bulgaria
 Burkina Faso
 Burundi
 Cambogia
@@ -1313,14 +1315,14 @@ India
 Indonesia
 Kazakistan
 Kenya
-Kirghizistan
-Laos
 
 29 gennaio
+9 agosto
 22 gennaio
 30 settembre
 26 giugno
 21 febbraio
+11 agosto
 10 gennaio
 3 luglio
 19 gennaio
@@ -1354,8 +1356,6 @@ Laos
 24 settembre
 17 giugno
 7 aprile
-15 giugno
-26 settembre
 
 6
 
@@ -1364,10 +1364,12 @@ Laos
 Entrata in vigore
 
 2013 A
+2016
 2014
 2013
 2014 A
 2013 A
+2016
 2014
 2014 A
 2015
@@ -1401,14 +1403,14 @@ Entrata in vigore
 2013
 2015 A
 2014
-2015 A
-2012 A
 
 12 ottobre
+7 novembre
 12 ottobre
 12 ottobre
 12 ottobre
 12 ottobre
+9 novembre
 12 ottobre
 12 ottobre
 19 aprile
@@ -1442,18 +1444,18 @@ Entrata in vigore
 12 ottobre
 15 settembre
 12 ottobre
-13 settembre
-12 ottobre
 
-RU 2014 3141, 2015 695 3839, 2016 987 e 2291.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+RU 2014 3141, 2015 695 3839, 2016 987 2291 e 3153.
+Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 2014
+2016
 2014
 2014
 2014
 2014
+2016
 2014
 2014
 2015
@@ -1484,8 +1486,6 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2014
-2014
-2015
 2014
 2015
 2014
@@ -1493,11 +1493,17 @@ DFAE (www.dfae.admin.ch/trattati).
 Accesso alle risorse genetiche e giusta ed equa condivisione
 dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
 
+0.451.432
+
 Stati partecipanti
 
-Ratifica
+Ratificazione
 Adesione (A)
 
+Entrata in vigore
+
+Kirghizistan
+Laos
 Lesotho
 Liberia
 Madagascar
@@ -1507,12 +1513,16 @@ Mauritania
 Maurizio
 Messico
 Micronesia
+Moldova
 Mongolia
 Mozambico
 Myanmar
 Namibia
 Niger
 Norvegia
+Paesi Bassi
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Pakistan
 Panama
 Perù
@@ -1534,8 +1544,9 @@ Ungheria
 Unione europea*
 Uruguay
 Vanuatu
-Vietnam
 
+15 giugno
+26 settembre
 12 novembre
 17 agosto
 3 luglio
@@ -1545,12 +1556,76 @@ Vietnam
 17 dicembre
 16 maggio
 30 gennaio
+23 agosto
 21 maggio
 7 luglio
 8 gennaio
 15 maggio
 2 luglio
 1° ottobre
+19 agosto
+
+2015 A
+2012 A
+2014 A
+2015 A
+2014
+2014 A
+2014 A
+2015
+2012 A
+2012
+2013
+2016
+2013
+2014
+2014 A
+2014 A
+2014
+2013
+2016
+
+13 settembre
+12 ottobre
+10 febbraio
+15 novembre
+12 ottobre
+24 novembre
+8 gennaio
+16 novembre
+12 ottobre
+12 ottobre
+12 ottobre
+21 novembre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+17 novembre
+
+2015
+2014
+2015
+2015
+2014
+2014
+2015
+2015
+2014
+2014
+2014
+2016
+2014
+2014
+2014
+2014
+2014
+2014
+2016
+
+19 agosto
 23 novembre
 12 dicembre
 8 luglio
@@ -1572,27 +1647,8 @@ Vietnam
 16 maggio
 14 luglio
 1° luglio
-23 aprile
 
-0.451.432
-
-Entrata in vigore
-
-2014 A
-2015 A
-2014
-2014 A
-2014 A
-2015
-2012 A
-2012
-2013
-2013
-2014
-2014 A
-2014 A
-2014
-2013
+2016
 2015 A
 2012
 2014
@@ -1614,23 +1670,8 @@ Entrata in vigore
 2014
 2014
 2014
-2014 A
 
-10 febbraio
-15 novembre
-12 ottobre
-24 novembre
-8 gennaio
-16 novembre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
+17 novembre
 21 febbraio
 12 ottobre
 12 ottobre
@@ -1652,23 +1693,8 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 12 ottobre
-12 ottobre
 
-2015
-2015
-2014
-2014
-2015
-2015
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
+2016
 2016
 2014
 2014
@@ -1685,7 +1711,6 @@ Entrata in vigore
 2014
 2014
 2016
-2014
 2014
 2014
 2014
@@ -1700,25 +1725,30 @@ Protezione della natura e del paesaggio
 
 Stati partecipanti
 
-Ratifica
+Ratificazione
 Adesione (A)
 
+Vietnam
 Zambia
 
+23 aprile
 20 maggio
 
 Entrata in vigore
 
+2014 A
 2016 A
 
+12 ottobre
 18 agosto
 
+2014
 2016
 
 * Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese
-possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il Prot. non si applica a Hong Kong e Macao.
 b Il Prot. non si applica alla Groenlandia e alle Isole Faeröer.
