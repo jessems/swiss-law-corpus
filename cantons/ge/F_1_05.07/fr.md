@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.07"
 title: "Règlement général sur le personnel de la police"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/180386/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/180388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32000"
 format: "pdf"
 ---
@@ -90,9 +90,51 @@ forfaitaire pour leurs débours. Le cas échéant, celle‑ci est fixée en acco
 2 Pour le surplus, le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février
 2007, s'applique.
 
+Section 3A (1) Prise en charge des frais de procédure et honoraires d’avocat
+Art. 9A (1) Objet
+
+1 Les frais de procédure et honoraires d'avocats effectifs à la charge d'un policier ou d'un assistant de sécurité publique, en raison d'une procédure de nature civile, pénale ou
+administrative, initiée contre lui par des tiers pour des faits en relation avec son activité professionnelle, sont pris en charge par l'Etat pour autant que, cumulativement :
+a) le policier ou l’assistant de sécurité publique concerné ait obtenu au préalable l'accord du chef du département ou de la personne déléguée par lui quant à ladite prise en
+charge;
+b) le policier ou l'assistant de sécurité publique n'ait pas commis de faute grave et intentionnelle;
+c) la procédure ne soit pas initiée par l'Etat lui-même.
+2 Les frais de procédure et honoraires d'avocats effectifs liés à une procédure initiée par un policier ou un assistant de sécurité publique en relation avec son activité professionnelle
+sont également pris en charge pour autant que, cumulativement :
+a) le policier ou l’assistant de sécurité publique concerné ait obtenu au préalable l'accord du chef du département ou de la personne déléguée par lui quant à la procédure à
+intenter;
+b) le policier ou l’assistant de sécurité publique n'ait pas commis de faute grave et intentionnelle;
+c) la procédure ne soit pas dirigée contre l'Etat.
+3 Les frais de procédure et honoraires d'avocat liés à une procédure initiée par un membre du personnel contre un autre membre du personnel ne sont pas pris en charge.
+Art. 9B (1) Etendue
+1 La prise en charge intervient en principe sous forme d'avances en cours de procédure, sur la base d'une décision du département.
+2 La prise en charge s'élève au maximum à 100 000 F par cas, comprenant :
+a) les frais de procédure;
+b) les honoraires d'avocat jusqu'à un tarif horaire de maximum 300 F de l'heure et un montant maximal de 25 000 F par instance.
+3 Dans des cas exceptionnels, un montant supérieur à 100 000 F par cas peut être alloué après accord du chef du département.
+4 La prise en charge s'effectue sur la base de justificatifs détaillés. Le département revoit en particulier l'exactitude, la pertinence et la quotité des demandes de provision et des factures
+produites. Il peut demander au policier et à l'assistant de sécurité publique de les faire taxer.
+5 La personne bénéficiaire de la prise en charge cède à l'Etat les dépens qui lui ont été alloués. L'Etat procède par compensation sur le traitement selon l'article 40 du règlement
+d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999. L'Etat rembourse à
+la personne bénéficiaire les dépens auxquels cette dernière a été condamnée.
+Art. 9C (1) Requête
+Le policier ou l'assistant de sécurité publique adresse sa requête de prise en charge au département au moyen du formulaire de demande ad hoc, dès qu'il a connaissance d'une
+procédure initiée contre lui par des tiers ou dès qu’il entend engager une procédure contre des tiers. La requête doit être accompagnée notamment d’une description détaillée des faits
+ainsi que de tous les documents requis, à défaut de quoi le département n'entre pas en matière.
+Art. 9D (1) Obligations de la personne requérante ou bénéficiaire de la prise en charge
+1 La personne requérante doit fournir les renseignements et pièces nécessaires à l'appréciation de sa demande Si la personne requérante ne respecte pas ses obligations, sa requête
+est rejetée.
+2 La personne bénéficiaire renseigne le département sur le déroulement des procédures et transmet toute ordonnance, tout jugement ou arrêt rendus dans la procédure dont l'Etat
+prend en charge les frais de procédure et honoraires d'avocat et répond à toute demande de renseignement ou de transmission d’ordonnance, de jugement ou d'arrêt.
+3 Si la personne bénéficiaire ne respecte pas ses obligations, le département peut suspendre ou supprimer la prise en charge.
+4 La personne requérante ou bénéficiaire qui fournit intentionnellement des renseignements incomplets ou inexacts peut faire l'objet d'une dénonciation pénale.
+Art. 9E(1) Suppression de la prise en charge
+1 La prise en charge est supprimée lorsque les conditions d'octroi ne sont plus remplies ou qu'il s'avère qu'elles ne l'ont jamais été.
+2 Dans cette dernière hypothèse, la personne bénéficiaire restitue les avances reçues du département, lequel peut compenser le traitement selon l'article 40 du règlement d'application
+de la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999.
+
 Section 4 Recrutement et formation
 Art. 10 Engagement de personnel administratif
-
 La mise au concours d'une fonction permanente d'un membre du personnel administratif se fait conformément aux articles 50 à 52A du règlement d'application de la loi générale
 relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999.
 Art. 11 Formation initiale
@@ -136,6 +178,7 @@ Section 6 Procédure disciplinaire
 Art. 16 Enquête administrative
 1 En cas d’ouverture d’une enquête administrative par le chef du département, celui-ci désigne une personne qui a les compétences requises en qualité d’enquêteur.
 2 Lorsque le commandant ouvre une enquête administrative, il conduit lui‑même l’enquête ou désigne à cette fin un chef de service ou un officier, après avoir préalablement informé le
+
 chef du département.
 3 L’enquête administrative doit être menée dans le respect du principe de célérité. Les parties doivent communiquer sans tarder à l’enquêteur tous les moyens de preuve dont elles
 requièrent l’administration.
@@ -173,7 +216,6 @@ La réussite de l'école de police constitue un prérequis indispensable de la p
 Art. 24 Période probatoire
 1 A l’issue de l’école, les policiers sont engagés par le Conseil d’Etat pour 2 ans à titre d’épreuve. Durant cette période, ils sont soumis à des évaluations.
 2 Au terme de la période probatoire de 2 ans, celle-ci peut être prolongée d’au maximum 1 an.
-
 3 Si la nomination n’est pas demandée au terme de la période probatoire, l’engagement prend fin d’office. L’article 31, alinéa 2, de la loi est réservé.
 Art. 25 Stages
 1 Au terme de l'école, les policiers en formation doivent suivre plusieurs stages pratiques dans les services opérationnels.
@@ -217,6 +259,7 @@ Art. 31 Catégories
 En fonction des tâches qui leur sont dévolues, les assistants de sécurité publique se répartissent en 4 catégories :
 a) assistants de sécurité publique (niveau 1);
 b) assistants de sécurité publique spécialisés (niveau 2);
+
 c) assistants de sécurité publique armés (niveau 3);
 d) assistants de sécurité publique armés spécialisés (niveau 4).
 Art. 32 Grades
@@ -257,7 +300,6 @@ c) le règlement relatif aux indemnités pour risques inhérents à la fonction 
 Art. 38 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er mai 2016.
 Art. 39 Dispositions transitoires
-
 Indemnité pour risques inhérents à la fonction
 
 1 Jusqu’à l’entrée en vigueur de la nouvelle grille salariale mentionnée à l’article 67, alinéa 1, de la loi, les policiers perçoivent une indemnité pour risques inhérents à la fonction dont le
@@ -299,10 +341,17 @@ F 1 05.07
 
 R général sur le personnel de la police
 
-Modification : néant
-
 Date d'adoption
-16.03.2016
 
 Entrée en vigueur
+
+16.03.2016
+
 01.05.2016
+
+31.08.2016
+
+01.09.2016
+
+Modifications :
+1. n. : section 3A du chap. I, 9A, 9B, 9C, 9D, 9E
