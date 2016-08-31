@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.511"
 title: "Besondere Studienordnung für den Bachelor of Arts in Musik und den Bachelor of Arts in Musik und Bewegung der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2012-02-01"
-source: "https://zh.odat.ch/cc/414.263.511-076.html"
+version: "2016-09-01"
+source: "https://zh.odat.ch/cc/414.263.511-094.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23873"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -93,7 +93,7 @@ Das gestufte Aufnahmeverfahren besteht aus:
 - d. Improvisationsprüfung,
 - e. Weitere studiengangs-, vertiefungs- oder schwerpunktspezifische Prüfungsteile.
 
-<sup>2</sup> Für die Bewertung sind insbesondere folgende Kriterien massgebend:
+<sup>2</sup> Für die Bewertung sind insbesondere folgende Aspekte zu berücksichtigen[^4]:
 
 - a. Musikalisch-künstlerische Fähigkeiten,
 - b. Handwerkliches und sprachliches Können,
@@ -120,26 +120,24 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 <sup>1</sup> Die Studiengänge BA in Musik und BA in Musik und Bewegung sind modular strukturiert.
 
-<sup>2</sup> Der Studiengang BA in Musik ist in Vertiefungen gegliedert, die wiederum in Schwerpunkte gegliedert sind:
+<sup>2</sup> Der Studiengang BA in Musik ist in Vertiefungen und Schwerpunkte gegliedert:[^4]
 
-- a. Instrument/Gesang (mit Schwerpunkten Klassik, Jazz oder Pop),
-- b. Schulmusik (mit Schwerpunkten Klassik, Musik und Bewegung, Jazz oder Pop),
-- c. Kirchenmusik (mit Schwerpunkten Orgel, Chorleitung oder Orgel und Chorleitung),
-- d. Dirigieren (mit Schwerpunkten Orchesterleitung und Chorleitung),
-- e. Komposition und Musiktheorie (mit Schwerpunkten Komposition, Elektroakustische Komposition, Komposition für Film, Theater und Medien oder Musiktheorie),
-- f. Tonmeister (mit Schwerpunkten Klassik, Jazz oder Pop).
+- a. Klassik (mit Schwerpunkten Instrumental/Vokal, Orchesterleitung, Chorleitung weltlich),
+- b. Jazz und Pop (mit Schwerpunkten Instrumental/Vokal Jazz, Instrumental/Vokal Pop),
+- c. Schulmusik (mit Schwerpunkten Klassik, Jazz, Pop),
+- d. Kirchenmusik (mit Schwerpunkten Orgel, Chorleitung geistlich, Orgel und Chorleitung geistlich),
+- e. Komposition und Musiktheorie (mit Schwerpunkten Zeitgenössische Komposition, Elektroakustische Komposition, Komposition für Film, Theater und Medien, Musiktheorie),
+- f. Tonmeister (mit Schwerpunkten Klassik, Jazz, Pop).
 
 <sup>3</sup> Die Lehrangebote können in sämtlichen Lehrformen der ZHdK durchgeführt werden.
 
-###### § 9 Wahl und Anrechnung der Z-Modul-Lehrangebote
+###### § 9[^4] Disziplin- und departementsübergreifende Lehrangebote
 
-<sup>1</sup> Die Studierenden müssen im Verlaufe des Studiums 9 ECTS-Punkte in den studiengangsübergreifenden Z-Modulen absolvieren. Die Z-Modul-Lehrveranstaltungen sind inter- und transdisziplinär ausgerichtete Wahlpflichtangebote und finden in der Regel als einwöchige Lehrveranstaltung in der Zwischensemesterzeit statt.
+<sup>1</sup> Die Studierenden müssen einen Teil der Studienleistungen in den disziplin- und departementsübergreifenden Modulen der ZHdK erbringen.
 
-<sup>2</sup> Ein Z-Modul erbringt 1,5 bis 9 ECTS-Punkte.
+<sup>2</sup> Die Hochschulleitung regelt die Einzelheiten dieser Module.
 
-<sup>3</sup> Die Z-Module können ab dem zweiten Semester besucht werden.
-
-<sup>4</sup> Auswahl und Belegungsrhythmus der drei Z-Module werden von der oder dem Studierenden bestimmt, gegebenenfalls in Abstimmung mit der Studiengangsleitung und in Übereinstimmung mit den Vorgaben des Studiengangs.
+<sup>3</sup> Bis zur Genehmigung dieses Reglements müssen im Verlaufe des Studiums 9 ECTS-Punkte in den fachübergreifenden Z-Modulen absolviert werden.
 
 ###### § 10 Studiendauer und Studienumfang
 
@@ -155,9 +153,9 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 # E. Studienleistungen und Bewertungen
 
-###### § 12 Studienleistungen und Leistungsnachweise
+###### § 12[^4] Studienleistungen und Leistungsnachweise
 
-<sup>1</sup> Studienleistungen werden als Einzel- oder Gruppenarbeiten in Kursen und Modulen erbracht.
+<sup>1</sup> Studienleistungen werden als Einzel- oder Gruppenarbeiten in Lehrveranstaltungen erbracht.
 
 <sup>2</sup> Leistungsnachweise werden insbesondere in folgenden Formen erbracht:
 
@@ -165,7 +163,7 @@ Das gestufte Aufnahmeverfahren besteht aus:
 - b. Projektarbeiten, Präsentationen, Referate,
 - c. schriftliche und mündliche Prüfungen,
 - d. schriftliche Arbeiten, Übungen und Berichte,
-- e. Testierung von Kursen, Modulen und erbrachten Aufwandsleistungen,
+- e. Absolvieren von Modulen und sonstigen Lehrveranstaltungen,
 - f. Standort- und Evaluationsgespräche,
 - g. Praktika,
 - h. Diplomprüfung: Bachelorprojekt.
@@ -174,13 +172,15 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 <sup>4</sup> Zuständig für die Beurteilung und Durchführung der Leistungsnachweise sind die Dozierenden. In Zweifelsfällen entscheidet die Studiengangsleitung.
 
-<sup>5</sup> Mindestens 80% des Kontaktunterrichts gemäss Einschreibung müssen nachweisbar besucht werden; ansonsten gilt dieser als nicht besucht.
+<sup>5</sup> Mindestens 80% der Lehrveranstaltung müssen nachweisbar besucht werden; ansonsten gilt diese als nicht besucht.
+
+<sup>6</sup> Bei produktionsorientierten Lehrveranstaltungen wird die erforderliche Präsenz durch die Projektleitung festgelegt.
 
 ###### § 13 Bewertung der Leistungsnachweise
 
 <sup>1</sup> Die Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» oder mit den Noten 6 bis 1 in Viertelschritten bewertet.
 
-<sup>2</sup> Für die Bewertung sind insbesondere folgende Kriterien massgebend:
+<sup>2</sup> Für die Bewertung sind insbesondere folgende Aspekte zu berücksichtigen[^4]:
 
 - a. Musikalisch-künstlerische Fähigkeiten,
 - b. Handwerkliches und sprachliches Können,
@@ -206,9 +206,9 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 ###### § 14 Erteilung von ECTS-Punkten
 
-<sup>1</sup> ECTS-Punkte werden in den Kursen und Modulen erteilt, wenn der Leistungsnachweis erfolgreich erbracht wurde.
+<sup>1</sup> ECTS-Punkte werden in den Modulen und Lehrveranstaltungen erteilt, wenn der Leistungsnachweis erfolgreich erbracht wurde.[^4]
 
-<sup>2</sup> ECTS-Punkte zu einem Modul werden entweder vollständig oder gar nicht vergeben.
+<sup>2</sup> ECTS-Punkte zu Modulen oder Lehrveranstaltungen werden entweder vollständig oder gar nicht vergeben.[^4]
 
 <sup>3</sup> Bei Gruppenarbeiten wird das gemeinsam erzielte Arbeitsprodukt allen Gruppenmitgliedern gleichmässig zugerechnet. Einzelleistungen werden soweit als möglich getrennt beurteilt.
 
@@ -252,11 +252,11 @@ Beim Nachweis gleichwertiger Studienleistungen, die innerhalb vorangegangener Ho
 
 # F. Organisation des Studiums
 
-###### § 20 Praktikum
+###### § 20[^4] Praktikum
 
-<sup>1</sup> Art, Inhalt und Dauer allfälliger Praktika werden in den Ausbildungskonzepten geregelt.
+<sup>1</sup> Die Studiengangsleitung genehmigt Art, Inhalt, Dauer sowie Anerkennung des allfälligen Praktikums vor Praktikumsbeginn.
 
-<sup>2</sup> Ein Praktikum kann nur anerkannt werden, wenn die in den Ausbildungskonzepten geregelten inhaltlichen und organisatorischen Anforderungen erfüllt werden.
+<sup>2</sup> Das Praktikum kann nur anerkannt werden, wenn die in einer Vereinbarung geregelten inhaltlichen und organisatorischen Anforderungen erfüllt werden.
 
 <sup>3</sup> Die Studierenden bemühen sich in der Regel selber um einen Praktikumsplatz.
 
@@ -268,7 +268,7 @@ Die Studiengangsleitung entscheidet über die Bewilligung von Urlaub und Studien
 
 <sup>1</sup> Gast- und Austauschsemester können an Hochschulen im In- und Ausland absolviert werden, wenn die Studienangebote den Ausbildungszielen entsprechen.
 
-<sup>2</sup> Gast- und Austauschsemester an anderen Hochschulen sind in der Regel im Umfang von einem Studienjahr im fünften und sechsten Semester möglich.
+<sup>2</sup> Gast- und Austauschsemester an anderen Hochschulen sind in der Regel im Umfang von einem Semester möglich.[^4]
 
 <sup>3</sup> Die Studiengangsleitung bewilligt Gast- und Austauschsemester. In einer Lernvereinbarung werden die im Rahmen von Gast- und Austauschsemestern zu besuchenden Studienangebote und deren Anerkennung seitens der ZHdK festgehalten.
 
@@ -316,12 +316,19 @@ Diese Studienordnung ersetzt die Allgemeinen Prüfungsbestimmungen des Bachelor 
 
 # I. Übergangsbestimmung
 
-###### § 29 Allgemein
+###### § 29[^5]
 
-<sup>1</sup> Studierende, die ihr Studium vor Inkrafttreten dieser Studienordnung aufgenommen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
+# J. Übergangsbestimmung zur Änderung vom 16. März 2016[^6]
+
+###### § 30[^6] Vertiefungen «Instrument/ Gesang» und «Dirigieren»
+
+<sup>1</sup> Studierende, die ihr Studium in der Vertiefung «Instrument/Gesang» und «Dirigieren» vor dem Herbstsemester 2016/17 begonnen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
 
 <sup>2</sup> Bisherige Studienleistungen werden angerechnet.
 
 [^1]: OS 66, 793; Begründung siehe ABl 2011, 2374. Vom Fachhochschulrat genehmigt am 30. August 2011.
 [^2]: Inkrafttreten: 1. Februar 2012.
 [^3]: LS 414.262.
+[^4]: Fassung gemäss B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^5]: Aufgehoben durch B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^6]: Eingefügt durch B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft seit 1. September 2016.
