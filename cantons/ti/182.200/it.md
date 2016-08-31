@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "182.200"
 title: "Legge sulle aggregazioni e separazioni dei Comuni"
 lang: "it"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/107686/it"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/107694/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20362"
 format: "pdf"
 ---
 
-2.1.4.3
+182.200
+
 Legge
 sulle aggregazioni e separazioni dei Comuni
 (del 16 dicembre 2003)
@@ -39,19 +40,15 @@ istanze superiori e per favorire una corretta ripartizione delle competenze tra 
 Comuni;
 c) per perseguire, in sintonia con gli obiettivi del Piano direttore cantonale, nell’ambito di entità
 territoriali coerenti, una concreta progettualità pianificatoria, un ordinamento e uno sviluppo
-1
-sostenibile e competitivo del territorio cantonale;
+sostenibile e competitivo del territorio cantonale;1
 d) per ricercare una localizzazione ottimale delle infrastrutture di servizio alla popolazione;
 e) per conseguire nel singolo Comune una funzionalità amministrativa e una sua gestione
 finanziaria autonoma, basate su criteri di razionalità ed economicità nella spesa pubblica;
 f) per ridurre il numero dei Consorzi;
-2
-g) per porre le basi per un adeguato e equilibrato sviluppo socio-economico in ogni regione.
+g) per porre le basi per un adeguato e equilibrato sviluppo socio-economico in ogni regione.2
 Piano cantonale delle aggregazioni
 a) Contenuti e adozione
-3
-1Tenuto conto degli obiettivi dell’articolo 2, il Consiglio di Stato elabora un Piano
-Art. 2a
+Art. 2a3 1Tenuto conto degli obiettivi dell’articolo 2, il Consiglio di Stato elabora un Piano
 cantonale delle aggregazioni.
 2Il Piano è comprensivo:
 –
@@ -67,27 +64,28 @@ un termine di quattro mesi per formulare le loro osservazioni.
 rinvia totalmente o parzialmente al Consiglio di Stato, affinché lo modifichi nel senso indicato dalla
 discussione parlamentare. La presentazione nel corso del dibattito parlamentare di emendamenti
 per il voto è esclusa.
-5Il Consiglio di Stato può proporre modifiche al Piano, presentandole al Gran Consiglio al più tardi
-con la sua proposta ai sensi dell’art. 7.
-b) effetti
+
+Lett. modificata dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+2 Lett. introdotta dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+3 Art. introdotto dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
 1
 
-Lett. modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-Lett. introdotta dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-3
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-2
+1
 
-4
+182.200
+5Il Consiglio di Stato può proporre modifiche al Piano, presentandole al Gran Consiglio al più tardi
 
-1Il Piano cantonale delle aggregazioni integra le intenzioni e gli impegni politici del
-Art. 2b
+con la sua proposta ai sensi dell’art. 7.
+b) effetti
+Art. 2b4 1Il Piano cantonale delle aggregazioni integra le intenzioni e gli impegni politici del
 Cantone in materia di politica di aggregazione; le decisioni in merito del Governo e del Gran
-Consiglio si orientano al Piano, in particolare quelle degli art. 4a, 5, 7, 8 e 9.
+Consiglio si orientano al Piano, in particolare quelle degli art. 4a, 5, 7, 8, 9 e 9a.5
 2Il Consiglio di Stato, si adopera nel promuovere gli indirizzi del Piano anche attraverso gli
 strumenti e gli aiuti finanziari delle altre politiche settoriali, quali quella perequativa, dello sviluppo
 territoriale, della promozione economica regionale.
-
 Aggregazione e separazione
 Art. 3
 La circoscrizione o il numero dei Comuni vengono modificati per decreto legislativo
@@ -101,9 +99,8 @@ Capitolo II
 Procedura di aggregazione
 Avvio della procedura
 a) su istanza
-5
 1L’istanza per l’avvio della procedura di aggregazione ai sensi dell’art. 3 lett. a e b va
-Art. 4
+Art. 46
 presentata al Consiglio di Stato; essa deve proporre uno scenario di aggregazione e indicare i
 Comuni coinvolti.
 2L’istanza va sottoscritta da tutti i Comuni coinvolti, ovvero per ciascuno di essi da uno dei
@@ -121,9 +118,7 @@ organica comunale.
 diritto di istanza secondo i precedenti capoversi.
 b) decisione del Consiglio di Stato;
 Commissione di studio
-6
-1Entro un anno dall’introduzione dell’istanza, il Consiglio di Stato avvia uno studio
-Art. 4a
+Art. 4a7 1Entro un anno dall’introduzione dell’istanza, il Consiglio di Stato avvia uno studio
 d’aggregazione, definendone il comprensorio; esso nomina una Commissione, in cui sono
 rappresentati tutti i Comuni coinvolti.
 2Tenuto conto degli obiettivi di legge e del Piano cantonale delle aggregazioni è data facoltà al
@@ -138,42 +133,38 @@ decide il seguito.
 4Contro le decisioni negative del Consiglio di Stato ai sensi dei capoversi precedenti ai Municipi, ai
 Legislativi e ai cittadini dei Comuni interessati è data facoltà di ricorso al Gran Consiglio entro il
 termine di 30 giorni.
-7
+Art. introdotto dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+5 Cpv. modificato dalla L 20.6.2016; in vigore dal 1.9.2016 - BU 2016, 375.
+6 Art. modificato dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+7 Art. introdotto dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+4
 
-c) d’ufficio
+2
+
+182.200
+
+c) d’ufficio8
 1Tenuto conto degli obiettivi di legge e del Piano cantonale delle aggregazioni, il
 Art. 5
 Consiglio di Stato può avviare uno studio di aggregazione d’ufficio definendone il comprensorio,
-
-4
-
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-6
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-7
-Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU
-2013, 402.
-5
-
-rispettivamente inserire d’ufficio uno o più Comuni in uno studio avviato ai sensi dell’art. 4; sono
-8
-applicabili l’art. 4a cpv. 1 e 2 e l’art. 6.
+rispettivamente inserire d’ufficio uno o più Comuni, frazioni e parti di un Comune, in uno studio
+avviato ai sensi dell’art. 4; sono applicabili l’art. 4a cpv. 1 e 2 e l’art. 6.9
 2Sono riservati i disposti della Legge sulla perequazione finanziaria intercomunale.
 Studio d’aggregazione;
-9
-preavvisi comunali
-10
-1
-Art. 6
-La Commissione redige entro il termine fissato lo studio con la sua proposta di
+preavvisi comunali10
+1La Commissione redige entro il termine fissato lo studio con la sua proposta di
+Art. 611
 aggregazione e lo inoltra al Consiglio di Stato. Essa unisce le prese di posizione dei Municipi dei
 Comuni coinvolti, formulata dopo aver sentito i Consigli comunali, e degli altri istanti ai sensi
 dell’art. 4 cpv. 2.
 2Il Consiglio di Stato esamina lo studio e se del caso ne chiede il completamento. Su richiesta o
 preavviso degli istanti e dei Municipi coinvolti, il Consiglio di Stato per giustificati motivi può
-escludere uno o più Comuni dal comprensorio di aggregazione, a condizione che il progetto non
-sia modificato sostanzialmente. È data facoltà di ricorso ai sensi dell’art. 4a cpv. 4.
+escludere uno o più Comuni, frazioni o parti di un Comune dal comprensorio di aggregazione, a
+condizione che il progetto non sia modificato sostanzialmente. È data facoltà di ricorso ai sensi
+dell’art. 4a cpv. 4.12
 3In seguito trasmette ai Municipi la sua proposta, affinché la sottopongano con il loro preavviso
 alle rispettive assemblee, in via consultiva, entro un termine che sarà loro fissato; va garantita
 un’adeguata informazione alla popolazione.
@@ -181,28 +172,43 @@ un’adeguata informazione alla popolazione.
 organizzato un ufficio di voto.
 5Per il resto il Consiglio di Stato stabilisce le modalità della votazione consultiva.
 Proroga elezioni generali
-11
-1Nei Comuni nei quali entro la fine del mese di novembre precedente alle elezioni
-Art. 6a
+Art. 6a13 1Nei Comuni nei quali entro la fine del mese di novembre precedente alle elezioni
 generali si è tenuta una votazione consultiva con esito favorevole e in quelli per cui sussiste una
 proposta di aggregazione tramite messaggio governativo oppure un decreto di aggregazione del
 Gran Consiglio ancorché non ancora definitivo, il Consiglio di Stato può decidere di prescindere
-12
-dalle elezioni generali.
+dalle elezioni generali.14
 2Le elezioni nel nuovo Comune devono in ogni caso potersi tenere entro un anno dalle elezioni
 generali, riservati i casi in cui è pendente una procedura ricorsuale.
 Proposta del Consiglio di Stato
-13
 1Il Consiglio di Stato sottopone al Gran Consiglio la proposta di aggregazione o di
-Art. 7
+Art. 715
 abbandono.
 2Esso può proporre l’aggregazione di un numero inferiore di Comuni rispetto al progetto posto in
 votazione consultiva, a condizione che non vi si discosti sostanzialmente.
 Decisione del Gran Consiglio
 a) in generale
-14
+
+Nota marginale modificata dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti
+modifiche: BU 2011, 503; BU 2012, 147.
+9 Cpv. modificato dalla L 20.6.2016; in vigore dal 1.9.2016 - BU 2016, 375; precedenti modifiche: BU
+2011, 503; BU 2012, 147; BU 2013, 402.
+10 Nota marginale modificata dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti
+modifiche: BU 2011, 503; BU 2012, 147.
+11 Art. modificato dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+12 Cpv. modificato dalla L 20.6.2016; in vigore dal 1.9.2016 - BU 2016, 375.
+13 Art. introdotto dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+14 Cpv. modificato dalla L 24.3.2015; in vigore dal 1.6.2015 - BU 2015, 245.
+15 Art. modificato dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+8
+
+3
+
+182.200
 1Tenuto conto dell’interesse generale, degli obiettivi di legge e del Piano cantonale
-Art. 8
+Art. 816
 delle aggregazioni, il Gran Consiglio decide sulla proposta di aggregazione con decreto legislativo
 sottoposto a referendum facoltativo.
 2Il Gran Consiglio può decidere l’aggregazione di un numero inferiore di Comuni rispetto al
@@ -210,45 +216,25 @@ progetto posto in votazione consultiva, alle condizioni dell’art. 7 cpv. 2.
 3Il decreto legislativo stabilisce il nome del nuovo Comune tenendo conto anche di riferimenti
 storico-toponomastici, il distretto e il circolo a cui viene attribuito e tutte le modalità applicative
 necessarie.
+
 b) preavvisi assembleari non favorevoli
 Art. 9
 Con il voto della maggioranza assoluta dei suoi membri, tenuto conto dell’esito della
 votazione consultiva in tutto il comprensorio, il Gran Consiglio può decidere l’aggregazione anche
 quando i preavvisi assembleari non sono favorevoli, in particolare:
-
-8
-
-Cpv. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU
-2013, 402.
-10
-Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-11
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-12
-Cpv. modificato dalla L 24.3.2015; in vigore dal 1.6.2015 - BU 2015, 245.
-13
-Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-14
-Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-9
-
-a)
-b)
-
-c)
-
-quando la pregiudicata struttura finanziaria e le limitate risorse economiche di un Comune
+a) quando la pregiudicata struttura finanziaria e le limitate risorse economiche di un Comune
 non gli permettono più di conseguire il pareggio della gestione corrente;
-se la partecipazione di un Comune alla costituzione di un nuovo Comune è necessaria per
+b) se la partecipazione di un Comune alla costituzione di un nuovo Comune è necessaria per
 ragioni geografiche, pianificatorie, territoriali, di sviluppo economico, di funzionalità dei servizi
 e di apporto di risorse umane e finanziarie;
-se perdura l’impossibilità di un Comune di costituire i suoi organi o di assicurare una normale
+c) se perdura l’impossibilità di un Comune di costituire i suoi organi o di assicurare una normale
 amministrazione o quando gli organi comunali si sottraggono in modo deliberato ai loro doveri
 d’ufficio.
+Art. 9a17 Nel rispetto delle premesse e delle condizioni dell’art. 9, il Gran Consiglio può decidere
+la separazione di frazioni o parti di territorio da un Comune ai sensi dell’art. 3 lett. b), anche
+quando il preavviso assembleare non è favorevole.
 Capitolo III
 Procedura di separazione di frazioni o parti di territorio
-
 Requisiti
 1Le decisioni tendenti alla separazione di frazioni o parti di territorio da un Comune per
 Art. 10
@@ -258,21 +244,33 @@ condizioni:
 a) le frazioni o le parti di territorio che si trovino topograficamente riunite in modo che il nuovo
 Comune costituisca un’entità territoriale coerente;
 b) la costituzione del nuovo Comune soddisfi gli obiettivi di legge e il Piano cantonale delle
-15
-aggregazioni.
-2Sono applicabili per analogia gli art. 4, 4a, 6, 6a, 7, 8. 16
+aggregazioni.18
+2Sono applicabili per analogia gli art. 4, 4a, 6, 6a, 7, 8.19
 Capitolo IV
 Costituzione del nuovo Comune
-17
-
-Elezione dei poteri Comunali
-18
-1Decretata la costituzione del nuovo Comune, il Consiglio di Stato stabilisce la data per
-Art. 11
+Elezione dei poteri Comunali20
+Art. 1121 1Decretata la costituzione del nuovo Comune, il Consiglio di Stato stabilisce la data per
 la convocazione dell’assemblea per l’elezione dei poteri comunali.
 2...
 3...
 4Sono riservati i disposti della Legge sull’esercizio dei diritti politici.
+Art. modificato dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+17 Art. introdotto dalla L 20.6.2016; in vigore dal 1.9.2016 - BU 2016, 375.
+18 Lett. modificata dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+19 Cpv. modificato dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+20 Nota marginale modificata dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti
+modifiche: BU 2011, 503; BU 2012, 147.
+21 Art. modificato dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+16
+
+4
+
+182.200
+
 Entrata in funzione del nuovo Comune
 1Il nuovo Municipio entra immediatamente in carica dopo le elezioni.
 Art. 12
@@ -294,34 +292,18 @@ Le contestazioni circa la definizione dei rapporti patrimoniali nei casi di aggr
 separazione di frazioni o parti di Comuni sono devolute al Tribunale cantonale amministrativo,
 quale istanza unica.
 Rapporti d’impiego
-15
-
-Lett. modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
-402.
-16
-Cpv. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
-402.
-17
-Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147;
-BU 2013, 402.
-18
-Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-
 1Riservate disposizioni particolari nel decreto di aggregazione, tutti i rapporti di lavoro
 Art. 15
 riguardanti i Comuni aggregati sono automaticamente sciolti per la fine del terzo mese successivo
 all’entrata in carica del Municipio del nuovo Comune; il termine è prorogabile dal Consiglio di Stato
-19
-per giustificati motivi.
+per giustificati motivi.22
 2Il Municipio prende le disposizioni transitorie necessarie.
 3È riservata la corresponsione dell’indennità prevista dalla Legge concernente l’organico dei
 segretari.
 4È riservata la corresponsione di un’indennità per soppressione di funzione agli altri dipendenti
 non riassunti se prevista dai regolamenti organici precedenti.
 5Gli anni di servizio in un Comune aggregato sono cumulati a quelli prestati nel nuovo Comune ai
-20
-fini dei diritti dei dipendenti.
-
+fini dei diritti dei dipendenti.23
 Regolamenti comunali
 1Entro sei mesi dall’entrata in funzione, il nuovo Comune provvede ad emanare il
 Art. 16
@@ -342,9 +324,19 @@ pubblici devono essere adeguati entro un anno dall’entrata in funzione del nuo
 termine è prorogabile dal Consiglio di Stato per giustificati motivi.
 2Gli eletti negli organi consortili e negli altri enti pubblici o privati rimangono in carica fino alle
 elezioni generali successive alle aggregazioni e separazioni.
-3Sono inoltre riservate disposizioni particolari del decreto di aggregazione e del Consiglio di
-21
-Stato.
+
+Cpv. modificato dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+23 Cpv. introdotto dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+22
+
+5
+
+182.200
+3Sono inoltre riservate disposizioni particolari del decreto di aggregazione e del Consiglio di Stato.
+24
+
 Capitolo V
 Aiuti finanziari
 Scopi
@@ -355,7 +347,7 @@ a) il risanamento finanziario dei Comuni con disavanzi strutturali di gestione c
 la riduzione sino al totale annullamento dei debiti verso i terzi, al fine di conseguire nel nuovo
 Comune una gestione finanziaria autonoma basata su criteri di razionalità ed economicità
 nella spesa pubblica;
-b) ...
+b) ...;
 c) il sussidiamento di investimenti particolarmente significativi per il nuovo Comune;
 d) in circostanze particolari, la risoluzione di situazioni anomale a seguito di considerevoli
 peggioramenti conseguenti all’aggregazione nell’applicazione della Legge sulla perequazione
@@ -366,21 +358,8 @@ delle percentuali di sussidio e di partecipazione degli art. 11 e 12 Legge sulla
 finanziaria intercomunale,
 –
 del calcolo individuale per quanto riguarda la determinazione del contributo di livellamento
-22
-degli art. 4 e 5 Legge sulla perequazione finanziaria intercomunale.
-
-19
-
-Cpv. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
-402.
-20
-Cpv. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-21
-Cpv. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
-402.
-
+degli art. 4 e 5 Legge sulla perequazione finanziaria intercomunale.25
 2I Comuni che sorgono da aggregazioni entro 12 mesi dalla loro costituzione, devono allestire un
-
 piano finanziario quadriennale, da utilizzare quale strumento per perseguire l’equilibrio finanziario
 della gestione corrente a medio termine, garantire un adeguato autofinanziamento e contenere il
 debito pubblico.
@@ -398,52 +377,56 @@ la maggiorazione o la riduzione delle percentuali di sussidio o di partecipazion
 art. 11 e 12 Legge sulla perequazione finanziaria intercomunale per il periodo massimo di un
 quadriennio.
 2Il decreto di aggregazione stabilisce l’entità e le modalità dell’aiuto.
-3...23
+3...26
 4Sono inoltre riservati i disposti della Legge sulla perequazione finanziaria intercomunale.
 Finanziamento degli aiuti
 1Gli aiuti alle aggregazioni previsti all’art. 19 cpv. 1 lett. a e c sono di regola finanziati
 Art. 21
-24
-mediante crediti quadro, da stanziare dal Gran Consiglio con decreto legislativo.
+mediante crediti quadro, da stanziare dal Gran Consiglio con decreto legislativo.27
 2La ripartizione del credito sui singoli progetti viene stabilita dal Gran Consiglio nei decreti di
 aggregazione.
 Capitolo VI
 Disposizioni transitorie e finali
 Disposizioni transitorie:
 procedure in corso
+
+Cpv. modificato dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+25 Cpv. modificato dalla L 17.3.2011 in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+26 Cpv. abrogato dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+27 Cpv. modificato dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+24
+
+6
+
+182.200
 1La presente legge è applicabile anche alle procedure in corso al momento della sua
 Art. 22
 entrata in vigore, e per le quali il Gran Consiglio non abbia ancora votato il decreto di
 aggregazione al momento della sua entrata in vigore.
 2L’art. 6 cpv. 1 non si applica ai progetti di aggregazione le cui istanze in base all’art. 4 sono già
-25
-state accolte dal Consiglio di Stato al momento della sua entrata in vigore.
+state accolte dal Consiglio di Stato al momento della sua entrata in vigore.28
+
 Piano cantonale delle aggregazioni
-26
-Art. 22a 1Il Piano cantonale delle aggregazioni è sottoposto al Gran Consiglio entro un anno
+Art. 22a29 1Il Piano cantonale delle aggregazioni è sottoposto al Gran Consiglio entro un anno
 dall’entrata in vigore degli art. 2a e 2b.
 2La procedura di elaborazione del Piano fino alla sua adozione in Gran Consiglio, non blocca
 l’avvio e la continuazione delle procedure ai sensi dell’art. 4 e segg.
 Entrata in vigore
 Art. 23
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
-27
-nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.
+nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.30
 
 Pubblicata nel BU 2004, 55.
 
-22
+Cpv. introdotto dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+29 Art. introdotto dalla L 17.3.2011; in vigore dal 27.9.2013 - BU 2013, 402; precedenti modifiche: BU
+2011, 503; BU 2012, 147.
+30 Entrata in vigore: 13 febbraio 2004 - BU 2004, 55.
+28
 
-Cpv. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
-402.
-23
-Cpv. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-24
-Cpv. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
-402.
-25
-Cpv. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-26
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
-27
-Entrata in vigore: 13 febbraio 2004 - BU 2004, 55.
+7
