@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Ordinanza del 28 novembre 2014 concernente l'importazione, il transito e l'esportazione di animali da compagnia (OITEAc)"
 short: "OITEAc"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-755-20160101-it-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-755-20160901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordinanza
 concernente l’importazione, il transito
 e l’esportazione di animali da compagnia
 
-916.443.14
+000.000
 
 (OITEAc)
-del 28 novembre 2014 (Stato 1° gennaio 2016)
+del 28 novembre 2014 (Stato 1° settembre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 25 e 53a della legge del 1° luglio 19661 sulle epizoozie;
@@ -132,9 +132,8 @@ all’importazione provenienti da Paesi terzi
 1 Nell’importazione di animali di compagnia da Paesi terzi possono essere portati
 
 con sé al massimo cinque animali da compagnia secondo le disposizioni della presente ordinanza. Se il numero di animali portati con sé è superiore a tale limite, per
-tutti gli animali si applica l’ordinanza del 18 novembre 20158 concernente
-l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico
-con Paesi terzi.9
+tutti gli animali si applica l’ordinanza del 18 novembre 20158 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con
+Paesi terzi.9
 2 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) autorizza, su
 
 richiesta, l’importazione di oltre cinque animali da compagnia se:
@@ -192,7 +191,7 @@ Riserva delle misure atte a evitare la propagazione di un’epizoozia
 
 propagazione di un’epizoozia, conformemente all’articolo 24 capoverso 3 lettera a
 della legge del 1° luglio 1966 sulle epizoozie.
-2 ...10
+2 …10
 
 Sezione 2: Cani, gatti e furetti
 Art. 6
@@ -221,8 +220,8 @@ Stati e territori in cui la presenza di rabbia urbana non può essere esclusa.
 10
 
 Abrogato dal n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione, il transito
-e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, con effetto dal
-1° gen. 2016 (RU 2015 5201).
+e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, con effetto
+dal 1° gen. 2016 (RU 2015 5201).
 
 3
 
@@ -291,9 +290,9 @@ b.
 un veterinario abilitato; in questo caso, tali annotazioni devono essere confermate, tramite visto, dall’autorità competente.
 
 RS 916.443.11
-Nuovo testo giusta il n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione, il
-transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore
-dal 1° gen. 2016 (RU 2015 5201).
+Nuovo testo giusta il n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione,
+il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi,
+in vigore dal 1° gen. 2016 (RU 2015 5201).
 
 Importazione, transito ed esportazione di animali da compagnia. O
 
@@ -345,8 +344,8 @@ attestante una vaccinazione precedente.
 cante.
 Art. 12
 
-Animali provenienti dall’UE e da altri Stati europei che utilizzano un
-passaporto per animali da compagnia riconosciuto dall’UE
+Animali provenienti dall’UE e da altri Stati europei che utilizzano
+un passaporto per animali da compagnia riconosciuto dall’UE
 
 1 Cani, gatti e furetti provenienti da Stati di cui all’articolo 6 capoverso 1 lettera a
 
@@ -467,8 +466,8 @@ Art. 15
 Titolazione per animali provenienti da Stati e territori in cui
 la presenza di rabbia urbana non può essere esclusa
 
-1 La titolazione per cani, gatti e furetti provenienti da Stati e territori di cui all’articolo 6 capoverso 1 lettera c di anticorpi neutralizzanti, che deve essere di almeno 0,5
-Ul/ml, è rilevata su un campione di sangue prelevato da un veterinario abilitato
+1 La titolazione per cani, gatti e furetti provenienti da Stati e territori di cui all’articolo 6 capoverso 1 lettera c di anticorpi neutralizzanti, che deve essere di almeno
+0,5 Ul/ml, è rilevata su un campione di sangue prelevato da un veterinario abilitato
 almeno 30 giorni dopo la vaccinazione e tre mesi prima dell’importazione.
 2 Il termine di tre mesi non si applica in caso di reimportazione di un animale il cui
 passaporto per animali da compagnia attesti che la titolazione è stata effettuata con
@@ -485,8 +484,9 @@ a.
 
 il detentore o la persona autorizzata presenta una dichiarazione, conformemente ai requisiti di cui all’allegato 4 numero 5, firmata di proprio pugno
 attestante che, durante il transito attraverso lo Stato o il territorio di cui
-www.usav.admin.ch >Temi >Affari internazionali > Viaggiare con animali da compagnia, derrate alimentari e souvenir > Viaggiare in Svizzera con animali da compagnia >
-Cani, gatti furetti provenienti dall’UE (animali da compagnia)
+
+www.usav.admin.ch > Animali > Viaggiare con animali da compagnia > Cani, gatti e
+furetti
 
 7
 
@@ -596,8 +596,9 @@ o alla persona autorizzata.
 
 15
 
-Introdotto dal n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal
-1° gen. 2016 (RU 2015 5201).
+Introdotto dal n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione,
+il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi,
+in vigore dal 1° gen. 2016 (RU 2015 5201).
 
 9
 
@@ -655,9 +656,9 @@ animali nel traffico con Paesi terzi.
 
 10
 
-Nuovo testo giusta il n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione, il
-transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore
-dal 1° gen. 2016 (RU 2015 5201).
+Nuovo testo giusta il n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione,
+il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi,
+in vigore dal 1° gen. 2016 (RU 2015 5201).
 RS 916.443.10
 
 Importazione, transito ed esportazione di animali da compagnia. O
@@ -880,8 +881,8 @@ pesci d’acquario e animali acquatici tenuti per scopi ornamentali;
 14
 
 Regolamento (UE) n. 576/2013 del Parlamento europeo e del Consiglio, del 12 giugno
-2013, sui movimenti a carattere non commerciale di animali da compagnia e che abroga il
-regolamento (CE) n. 998/2003, versione della GU L 178 del 28.6.2013, pag. 1.
+2013, sui movimenti a carattere non commerciale di animali da compagnia e che abroga
+il regolamento (CE) n. 998/2003, versione della GU L 178 del 28.6.2013, pag. 1.
 Direttiva 2009/158/CE del Consiglio, del 30 novembre 2009, relativa alle norme di
 polizia sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai paesi
 terzi di pollame e uova da cova, GU L 343 del 22.12.2009, pag. 74; modificato da ultimo
@@ -965,13 +966,14 @@ Australia
 
 Bahrein
 
-Aggiornato dal n. I dell’O dell’USAV del 3 mar. 2015, in vigore dal 1° apr. 2015
-(RU 2015 799).
+Aggiornato dal n. I delle O dell’USAV del 3 mar. 2015 (RU 2015 799) e del 9 giu. 2016,
+in vigore dal 1° set. 2016 (RU 2016 2273).
 Regolamento di esecuzione (UE) n. 577/2013 della Commissione, del 28 giugno 2013,
 relativo ai modelli dei documenti di identificazione per i movimenti a carattere non commerciale di cani, gatti e furetti, alla definizione di elenchi di territori e paesi terzi, e ai
 requisiti relativi al formato, all’aspetto e alle lingue delle dichiarazioni attestanti il rispetto
 di determinate condizioni di cui al regolamento (UE) n. 576/2013 del Parlamento europeo
-e del Consiglio, GU L 178 del 28.6.2013, pag. 109; modificato dal regolamento di esecuzione (UE) n. 1219/2014, GU L 329 del 14.11.2014, pag. 23.
+e del Consiglio, GU L 178 del 28.6.2013, pag. 109; modificato da ultimo dal regolamento
+di esecuzione (UE) 2016/561, GU L 96 del 12.4.2016, pag. 26.
 
 Importazione, transito ed esportazione di animali da compagnia. O
 
@@ -1004,7 +1006,7 @@ Bermuda
 22. Canada
 23. Malaysia
 24. Maurizio
-25. ...
+25. …
 26. Macedonia
 27. Messico
 28. Montserrat
@@ -1066,8 +1068,8 @@ Se un animale è munito di un altro microchip, il detentore o la persona
 autorizzata deve fornire a ogni controllo i mezzi necessari per la lettura dello
 stesso.
 
-2. Passaporto per animali da compagnia per animali provenienti da
-Stati di cui all’articolo 6 capoverso 1 lettera a
+2. Passaporto per animali da compagnia per animali provenienti
+da Stati di cui all’articolo 6 capoverso 1 lettera a
 2.1
 
 Il passaporto per animali da compagnia destinato agli animali provenienti da
@@ -1118,7 +1120,8 @@ principio attivo ricombinato esprimente la glicoproteina immunizzante del virus 
 
 Requisiti per il vaccino, se viene somministrato:
 4.2.1
-in Svizzera: omologazione conformemente alla legge del 15 dicembre 200029 sugli agenti terapeutici;
+in Svizzera: omologazione conformemente alla legge del
+15 dicembre 200029 sugli agenti terapeutici;
 4.2.2
 in uno Stato membro dell’UE: approvazione per la commercializzazione conformemente alle prescrizioni europee;
 4.2.3
@@ -1157,8 +1160,8 @@ Si applicano i requisiti di cui agli allegati II e III della decisione 2007/25/C
 Decisione 2007/25/CE della Commissione, del 22 dicembre 2006, relativa a talune misure
 di protezione contro l’influenza aviaria ad alta patogenicità e ai movimenti di volatili al
 seguito dei rispettivi proprietari all’interno della Comunità, GU L 8 del 13.1.2007,
-pag. 29; modificata da ultimo dalla decisione di esecuzione 2013/635/UE, GU L 293 del
-5.11.2013, pag. 40.
+pag. 29; modificata da ultimo dalla decisione di esecuzione 2013/635/UE, GU L 293
+del 5.11.2013, pag. 40.
 
 21
 
@@ -1181,6 +1184,6 @@ Gli atti normativi qui appresso sono modificati come segue:
 
 22
 
-[RU 2007 2769, 2008 4191, 2012 2865, 2013 2141 3111 all. n. II 3, 2014 2243 all. n. 4
-4055]
+[RU 2007 2769, 2008 4191, 2012 2865, 2013 2141 3111 all. n. II 3, 2014 2243
+all. n. 4 4055]
 Le mod. possono essere consultate alla RU 2014 4521.
