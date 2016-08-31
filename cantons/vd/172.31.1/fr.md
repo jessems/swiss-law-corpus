@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/123300/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/123307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
 format: "pdf"
 ---
 
-Adopté le 09.12.2002, entrée en vigueur le 01.01.2003 - Etat au 01.01.2015 (en vigueur)
+Adopté le 09.12.2002, entrée en vigueur le 01.01.2003 - Etat au 01.09.2016 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud
@@ -1682,7 +1682,7 @@ Le Département des financesAest chargé de l'exécution du présent règlement 
 l'exception des articles 39, alinéa 1 et 52, alinéa 1, dont l'entrée en vigueur sera fixée par le Conseil d'Etat ultérieurement.
 
 en vigueur
-Etat au 01.01.2015
+Etat au 01.09.2016
 
 Tableau des modifications ( RLPers-VD )
 
@@ -2069,7 +2069,12 @@ Alinéa(s)
 
 3
 
+172.31.1-09
+
 En vigueur le
+
+modif. en
+bloc le 16.11.2016
 
 Etat
 Modification
@@ -2077,6 +2082,33 @@ Modification
 historique
 
 Abrogation
+
+historique
+
+(RA/FAO 29.11.2016)
+
+ev le 01.01.2017
+
+(RA/FAO 29.11.2016)
+Actes liés
+
+Art.
+35a
+
+Alinéa(s)
+
+58
+
+2
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
+Modification
 
 historique
 
