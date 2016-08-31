@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "415.416.2"
-title: "Verordnung über den Weiterbildungsstudiengang «LL. M. in International Tax Law» an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
+title: "Verordnung über die Weiterbildungsstudiengänge CAS und LL. M. in International Tax Law an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2015-07-01"
-source: "https://zh.odat.ch/cc/415.416.2-089.html"
+version: "2016-09-01"
+source: "https://zh.odat.ch/cc/415.416.2-094.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23760"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über den Weiterbildungsstudiengang «LL.M. in International Tax Law» an der Rechtswissenschaftlichen Fakultät der Universität Zürich
+Verordnung über die Weiterbildungsstudiengänge CAS und LL. M. in International Tax Law an der Rechtswissenschaftlichen Fakultät der Universität Zürich
 
-(vom 8. März 2010)[^1]
+(vom 23. Mai 2016)[^1][^2]
 
 Der Universitätsrat beschliesst:
 
@@ -20,229 +20,281 @@ Der Universitätsrat beschliesst:
 
 ###### § 1 Anwendungsbereich
 
-Diese Verordnung regelt die Durchführung und die Organisation des Weiterbildungsstudiengangs «LL.M. in International Tax Law» an der Rechtswissenschaftlichen Fakultät der Universität Zürich.
+Diese Verordnung regelt die Durchführung und die Organisation der Weiterbildungsstudiengänge CAS und LL.M. in International Tax Law an der Rechtswissenschaftlichen Fakultät der Universität Zürich. Der Fakultätsvorstand erlässt auf Vorschlag der Studienkommission ausführende Bestimmungen.
 
 ###### § 2 Trägerschaft
 
 Die Trägerschaft obliegt der Rechtswissenschaftlichen Fakultät der Universität Zürich.
 
-###### § 3 Verliehene Titel
+###### § 3 Verliehene Abschlüsse und Titel
 
-Die Rechtswissenschaftliche Fakultät der Universität Zürich verleiht den Titel «LL.M. UZH in International Tax Law» (LL.M., 60 ECTS) als Ausweis für einen erfolgreich abgeschlossenen Studiengang.
+<sup>1</sup> Die Rechtswissenschaftliche Fakultät der Universität Zürich verleiht folgende Abschlüsse und Titel als Ausweise über erfolgreich abgeschlossene Studiengänge:
+
+- a. CAS UZH in International Tax Law (CAS UZH)
+- b. LL.M. UZH in International Tax Law (LL.M. UZH)
+
+<sup>2</sup> Die Erzielung mehrerer Titel, die auf denselben Kreditpunkten beruhen, ist nicht möglich. Beim Erwerb eines LL.M. wird ein allfällig zuvor ausgestelltes Zertifikat aberkannt. Allfällige bereits ausgestellte Abschlussdokumente werden eingezogen.
 
 ###### § 4 Zielsetzung
 
-<sup>1</sup> Der Studiengang ist eine berufsbegleitende universitäre Weiterbildung mit dem Zweck, die Teilnehmenden auf dem Gebiet des internationalen Steuerrechts weiterzubilden. Er verbindet akademische Lehre und Forschung mit den Bedürfnissen der juristischen Praxis.
+<sup>1</sup> Die Studiengänge sind universitäre Weiterbildungen mit dem Ziel, fundierte theoretische und praktische Kenntnisse im internationalen Steuerrecht zu vermitteln. Sie dienen dem Erwerb eines umfassenden Fachwissens im internationalen Steuerrecht unter Berücksichtigung der praktischen Anwendung und der Behandlung und Lösung aktueller Problemstellungen im Bereich der Besteuerung grenzüberschreitender Sachverhalte.
 
-<sup>2</sup> Der Studiengang dient folgenden Zielen:
+<sup>2</sup> Die Studiengänge verbinden akademische Lehre und Forschung mit der praxisbezogenen Anwendung und fördern gleichzeitig fachliche, methodische sowie soziale Kompetenzen.
 
-- 1. Wissenserweiterung, d.h. Erwerb von neuen Kenntnissen im Bereich des internationalen Steuerrechts,
-- 2. Wissensvertiefung, d.h. Analyse des neuen Wissens aus der Sicht der praktischen Anwendung,
-- 3. Wissensverwertung, d.h. Behandlung und Lösung aktueller Problemstellungen von Rechtsfragen im Bereich des internationalen Steuerrechts.
+###### § 5 Zulassung zu den Studiengängen
 
-###### § 5 Zulassung zum LL.M.
-
-<sup>1</sup> Die Teilnehmerinnen und Teilnehmer verfügen über einen juristischen oder ökonomischen Universitätsabschluss auf Masterstufe sowie Berufserfahrung. In Ausnahmefällen können Personen mit einer vergleichbaren Qualifikation zugelassen werden. Über die Gleichwertigkeit entscheidet der Leitende Ausschuss «sur dossier» und abschliessend. Er kann die Zulassung von einem erfolgreichen Aufnahmegespräch abhängig machen.
+<sup>1</sup> Die Studierenden verfügen über einen Hochschulabschluss auf Masterstufe in Rechtswissenschaft oder Wirtschaftswissenschaften sowie mehrjährige Berufserfahrung. In Ausnahmefällen können Personen mit einem Hochschulbachelor in Rechtswissenschaft oder Wirtschaftswissenschaften sowie spezifischer Berufserfahrung oder mit einer gleichwertigen Qualifikation zugelassen werden. Über die Gleichwertigkeit entscheidet die Studienkommission «sur dossier» und abschliessend. Sie kann für Studienbewerberinnen und -bewerber, die ausnahmsweise zugelassen werden sollen, die Zulassung von einem erfolgreichen Aufnahmegespräch mit der Studiengangleitung abhängig machen.
 
 <sup>2</sup> Einzelne Module oder Teile davon können einem weiteren Personenkreis der universitären und ausseruniversitären Öffentlichkeit zugänglich gemacht werden. Der Besuch einzelner Module führt nicht zu einem Abschluss.
 
-<sup>3</sup> Pro Studiengang werden maximal 30 Studierende zugelassen. Diese werden an der Rechtswissenschaftlichen Fakultät der Universität Zürich immatrikuliert.
+<sup>3</sup> Zu den Studiengängen werden in der Regel maximal 25 Weiterbildungsstudierende pro Modul zugelassen. Diese werden an der Rechtswissenschaftlichen Fakultät der Universität Zürich immatrikuliert bzw. registriert.
 
-<sup>4</sup> Die Studienkommission erlässt die Richtlinien, nach welchen das Aufnahmeverfahren geregelt wird.
+<sup>4</sup> Die Studierenden legen sich zu Beginn auf einen Abschluss fest. Ein Übertritt in einen umfangreicheren Studiengang ist auf Antrag an die Studienkommission möglich, wenn die für den angestrebten Abschluss vorgegebenen Zulassungskriterien erfüllt sind. Die Studienkommission kann den Übertritt von der Erfüllung zusätzlicher Auflagen abhängig machen.
+
+<sup>5</sup> Es besteht kein Anspruch auf Zulassung.
 
 # II. Organisation
 
 ###### § 6 Rechtswissenschaftliche Fakultät
 
-<sup>1</sup> Die Rechtswissenschaftliche Fakultät übt die Aufsicht über den Studiengang aus. Der Studiengang unterliegt den Qualitätsanforderungen der Universität Zürich.
+<sup>1</sup> Die Rechtswissenschaftliche Fakultät übt die Aufsicht über die Studiengänge aus und genehmigt die Studienordnung und Reglemente. Die Studiengänge unterliegen den Qualitätsanforderungen der Universität Zürich.
 
-<sup>2</sup> Sie wählt auf Vorschlag der Studienkommission die Präsidentin oder den Präsidenten der Studienkommission sowie die Mitglieder der Studienkommission.
+<sup>2</sup> Die Rechtswissenschaftliche Fakultät wählt die Präsidentin oder den Präsidenten der Studienkommission aus ihren Reihen und auf deren oder dessen Vorschlag die übrigen Mitglieder sowie die Studiengangleiterin oder den Studiengangleiter.
 
-<sup>3</sup> Sie verleiht den Titel «LL.M. UZH in International Tax Law».
+<sup>3</sup> Die Rechtswissenschaftliche Fakultät verleiht den Abschluss «CAS UZH in International Tax Law» sowie den Titel «LL.M. UZH in International Tax Law».
 
-###### § 7 Studienkommission
+<sup>4</sup> Die Fakultät erlässt ein Reglement über die Gewinnverteilung und Verlusttragung.
 
-<sup>1</sup> Die Studienkommission besteht aus mindestens sechs Mitgliedern sowie einer Präsidentin oder einem Präsidenten. Die Studiengangleiterin oder der Studiengangleiter nimmt an den Sitzungen mit beratender Stimme teil.
+###### § 7 Fakultätsvorstand
 
-<sup>2</sup> Neben der Präsidentin oder dem Präsidenten wird die Hälfte der Mitglieder der Studienkommission aus den Reihen der Professorinnen und Professoren der Rechtswissenschaftlichen Fakultät der Universität Zürich bestellt. Die übrigen Mitglieder der Studienkommission sind anerkannte Fachleute im Bereich des internationalen Steuerrechts. Die Präsidentin oder der Präsident hat bei Stimmengleichheit den Stichentscheid.
+<sup>1</sup> Dem Fakultätsvorstand obliegt die Gesamtleitung über die Weiterbildungsstudiengänge.
 
-<sup>3</sup> Die Mitglieder sowie die Präsidentin oder der Präsident werden auf vier Jahre gewählt. Wiederwahl ist zulässig.
+<sup>2</sup> Er hat insbesondere folgende Aufgaben und Kompetenzen:
 
-<sup>4</sup> Die Studienkommission hat insbesondere folgende Aufgaben:
+- a. Festlegung der Grundsätze zur Budgetierung und der Rechenschaftsberichte sowie des Zeitpunkts ihrer Einreichung,
+- b. Genehmigung des Budgets und des Rechenschaftsberichts,
+- c. Genehmigung der Studien- und Kursgebühren, der Dozierendenhonorare sowie Bewilligung von Ausgaben ausserhalb des Budgets,
+- d. Führen von Genehmigungsverfahren bezüglich der Erlasse, die von den Oberbehörden geprüft und genehmigt werden müssen,
+- e. Berichterstattung zuhanden der universitären Stellen,
+- f. Entscheid über Einsprachen gegen die Bewertung von Leistungsnachweisen,
+- g. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich des Finanzreglements der Universität Zürich[^3],
+- h. Entscheid über die Annahme und die Vergabe von gestifteten Stipendien von privaten Institutionen unter Berücksichtigung der Leitlinien der Stipendiengeber.
 
-- a. strategische Ausrichtung und Weiterentwicklung des Programms, Genehmigung des Curriculums, Erlass von Richtlinien,
-- b. Wahl der Mitglieder des Leitenden Ausschusses,
-- c. Ernennung der Studiengangleiterin oder des Studiengangleiters,
-- d. Regelung der Qualitätssicherung, insbesondere Bestimmung der Evaluationskriterien und der zu erreichenden Leistungen sowie Festlegung der Kreditpunkte für die einzelnen Module,
-- e. Genehmigung des Budgets, Festlegung der Studien- und Kursgelder, der Dozierendenhonorare und der Jahresrechnung sowie Bewilligung von Ausgaben ausserhalb des Budgets,
-- f. Unterbreitung von Vorschlägen an die Trägerfakultät für die Bestellung der Mitglieder der Studienkommission und dessen Präsidiums,
-- g. Genehmigung des jährlichen Rechenschaftsberichts,
-- h. Antrag an die Fakultät zur Verleihung des Titels «LL.M. UZH in International Taxation Law».
+###### § 8 Studienkommission
 
-<sup>5</sup> Die Studienkommission kann zur inhaltlichen Unterstützung einen Beirat aus mindestens drei namhaften Persönlichkeiten auf dem Gebiet des internationalen Steuerrechtes wählen.
+<sup>1</sup> Die Studienkommission besteht aus sechs bis zehn Mitgliedern sowie zusätzlich einer Präsidentin oder einem Präsidenten. Die Studiengangleiterin oder der Studiengangleiter nimmt an den Sitzungen mit beratender Stimme teil.
 
-###### § 8 Beirat
+<sup>2</sup> Mindestens die Hälfte der Mitglieder sind Professorinnen oder Professoren der Rechtswissenschaftlichen Fakultät der Universität Zürich. Die übrigen Mitglieder sind anerkannte Fachleute im Bereich des internationalen Steuerrechts.
 
-<sup>1</sup> Der Beirat besteht aus mindestens drei erfahrenen Persönlichkeiten aus dem Bereich des internationalen Steuerrechts. Die Amtszeit der gewählten Mitglieder beträgt vier Jahre. Wiederwahl ist zulässig. Der Beirat konstituiert sich selbst.
+<sup>3</sup> Die Präsidentin oder der Präsident wird von der Rechtswissenschaftlichen Fakultät gewählt. Sie oder er hat bei Stimmengleichheit den Stichentscheid.
 
-<sup>2</sup> Der Beirat hat beratende Funktion und unterstützt die Studienkommission sowie die Studiengangleiterin oder den Studiengangleiter.
+<sup>4</sup> Die Mitglieder werden auf vier Jahre gewählt. Wiederwahl ist zulässig.
 
-###### § 9 Leitender Ausschuss
+<sup>5</sup> Die Studienkommission hat insbesondere folgende Aufgaben:
 
-<sup>1</sup> Der Leitende Ausschuss setzt sich aus der Präsidentin oder dem Präsidenten der Studienkommission als der oder dem Vorsitzenden sowie zwei weiteren Mitgliedern der Studienkommission zusammen. Die Studiengangleiterin oder der Studiengangleiter nimmt an den Sitzungen mit beratender Stimme teil.
+- a. strategische Ausrichtung und Weiterentwicklung des Programms,
+- b. Erstellung und Abnahme des Lehrplans sowie Zuordnung von ECTS Credits,
+- c. Entscheid über die wissenschaftliche Kooperation mit anderen Institutionen,
+- d. Wahl der Dozierenden auf Antrag der Studiengangleiterin bzw. des Studiengangleiters,
+- e. Entscheid über die Zulassung von Studierenden auf Antrag der Studiengangleiterin bzw. des Studiengangleiters,
+- f. Entscheid über ein abzulegendes Aufnahmegespräch,
+- g. Entscheid über die Anrechnung von ECTS Credits aus äquivalenten Programmen von in- oder ausländischen universitären Hochschulen,
+- h. Entscheid über die Anerkennung von erbrachten Leistungsnachweisen,
+- i. Regelung der Qualitätssicherung, insbesondere durch die Festlegung der Zulassungsprinzipien und Bestimmung der Evaluationskriterien,
+- j. Antrag an die Rechtswissenschaftliche Fakultät auf Verleihung des Abschlusses «CAS UZH in International Tax Law» sowie des Titels «LL.M. UZH in International Tax Law».
 
-<sup>2</sup> Die Mitglieder werden auf vier Jahre gewählt. Wiederwahl ist zulässig.
+<sup>6</sup> Die Studienkommission ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
 
-<sup>3</sup> Der Leitende Ausschuss hat insbesondere folgende Aufgaben:
+<sup>7</sup> Die Studienkommission ist beschlussfähig, wenn mindestens fünf ihrer Mitglieder anwesend sind; Zirkulationsbeschlüsse sind zulässig. Sie tagt bei Bedarf, zumindest einmal im Jahr.
 
-- a. Erteilung der Lehraufträge,
-- b. Überwachung des Budgets und der Jahresrechnung,
-- c. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich § 14 des Finanzreglements der Universität Zürich[^1],
-- d. Entscheid über die Zulassung von Teilnehmerinnen und Teilnehmern zum Weiterbildungsstudiengang,
-- e. Entscheid über die Anrechnung von Kreditpunkten aus einem äquivalenten in- oder ausländischen Programm,
-- f. Entscheid über die Anerkennung von erbrachten Leistungsnachweisen,
-- g. Entscheid über Einsprachen gegen die Bewertung von Leistungsnachweisen,
-- h. Antragstellung zur Genehmigung des Curriculums und der Zuordnung der ECTS-Punkte zuhanden der Studienkommission,
-- i. Erlass von Richtlinien und Merkblättern,
-- k. Vorbereitung der Sitzungen der Studienkommission.
+###### § 9 Studiengangleitung
 
-<sup>4</sup> Der Leitende Ausschuss ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
+<sup>1</sup> Die Studiengangleiterin oder der Studiengangleiter ist für die operative Führung der Weiterbildungsstudiengänge verantwortlich. Sie oder er vertritt zusammen mit der Präsidentin oder dem Präsidenten der Studienkommission die Studiengänge nach aussen.
 
-###### § 10 Studiengangleitung
+<sup>2</sup> Die Studiengangleiterin bzw. der Studiengangleiter ist insbesondere verantwortlich für:
 
-<sup>1</sup> Die Studiengangleiterin oder der Studiengangleiter wird durch die Studienkommission gewählt.
+- a. Organisation und Durchführung der Studiengänge,
+- b. Beratung der Studierenden in Bezug auf die Weiterbildungsstudiengänge und den damit verbundenen Studienleistungen,
+- c. Antrag an die Studienkommission über die zuzulassenden Studierenden,
+- d. Abwicklung der Studierendenadministration,
+- e. Durchführung der Leistungsnachweise in Zusammenarbeit mit den für den jeweiligen Fachbereich zuständigen Dozierenden,
+- f. Organisation und Führung des European Credit Transfer Systems (ECTS),
+- g. Marktforschung und Ausarbeitung von Vorschlägen für Lehrkonzepte, Studienprogramme, Studiengelder und zur Qualitätssicherung,
+- h. Pflege des Kontaktes mit den gegenwärtigen und künftigen Dozierenden sowie Förderung der Zusammenarbeit,
+- i. Evaluation der einzelnen Module sowie der gesamten Studiengänge,
+- j. Erstellung des Budgets und der Rechnung pro Durchgang sowie des Rechenschaftsberichts,
+- k. Überwachung des Budgets und der Rechnung,
+- l. Anstellung und Führung der Mitarbeitenden der Studiengänge,
+- m. Vorbereitung der Sitzungen der Studienkommission,
+- n. Pflege des Kontaktes mit den Ehemaligen der Weiterbildung sowie mit den entsprechenden Verbänden.
 
-<sup>2</sup> Die Studiengangleiterin oder der Studiengangleiter ist für die operative Führung des Studiengangs verantwortlich. Zusammen mit der Präsidentin oder dem Präsidenten des Leitenden Ausschusses vertritt sie oder er den Studiengang nach aussen.
+###### § 10 Lehrkörper
 
-<sup>3</sup> Die Studiengangleiterin oder der Studiengangleiter ist insbesondere verantwortlich für:
+<sup>1</sup> Der Lehrkörper besteht aus Dozierenden der Universität Zürich sowie aus beigezogenen Referentinnen und Referenten anderer Hochschulen und weiteren Fachpersonen aus dem Bereich des internationalen Steuerrechts. Die Kernthemen werden vorwiegend von Dozierenden der Universität Zürich übernommen. Die Auswahl des Lehrkörpers gewährleistet die inhaltliche Verbindung mit der Forschung an der Universität Zürich.
 
-- a. Organisation und Durchführung des Studiengangs,
-- b. Durchführung der Leistungsnachweise in Zusammenarbeit mit den für den jeweiligen Fachbereich zuständigen Dozentinnen und Dozenten,
-- c. Pflege des Kontaktes mit den gegenwärtigen und künftigen Dozentinnen und Dozenten und Förderung der Zusammenarbeit untereinander,
-- d. Entwicklung von Lehrkonzepten,
-- e. Anstellung und Führung der Mitarbeiterinnen und Mitarbeiter des Studiengangs,
-- f. Antrag an den Leitenden Ausschuss über die Zulassung der Teilnehmerinnen und Teilnehmer,
-- g. Meldung der Studierenden an die Fachstelle für Weiterbildung der Universität Zürich zur Immatrikulation an der Universität Zürich,
-- h. Ausarbeitung von Vorschlägen für Studienprogramme, Studiengelder und zur Qualitätssicherung, Konzeption und Führung der Homepage,
-- i. Organisation und Führung des Kreditpunktesystems,
-- k. Erstellung des Budgets und der Rechnungen pro Jahr und Studiengang,
-- l. Erstellung eines jährlichen Rechenschaftsberichtes,
-- m. Evaluation der Studientätigkeit,
-- n. Pflege des Kontaktes zu den Ehemaligen der Weiterbildung sowie mit der Wirtschaft und den Aufsichtsbehörden.
+<sup>2</sup> Für die Dozierenden der Universität Zürich besteht weder ein Anspruch auf Mitwirkung an den Weiterbildungsstudiengängen noch eine Verpflichtung dazu.
 
-<sup>4</sup> Die Studiengangleiterin oder der Studiengangleiter kann Kompetenzen an ein Mitglied des Leitenden Ausschusses übertragen.
+# III. Module, ECTS Credits und Leistungsnachweise
 
-###### § 11 Lehrkörper
+###### § 11 Module
 
-<sup>1</sup> Der Lehrkörper besteht aus Dozierenden der Universität Zürich sowie aus beigezogenen Referentinnen und Referenten anderer Universitäten sowie anerkannten Fachleuten aus dem Bereich des internationalen Steuerrechts. Die zentralen Themen werden vorwiegend von Dozierenden der Universität Zürich übernommen. Die Auswahl des Lehrkörpers gewährleistet, dass der Studiengang inhaltlich mit der Forschungstätigkeit und dem Wissen der Universität Zürich verbunden ist.
+<sup>1</sup> Der Stoff gliedert sich in inhaltlich und zeitlich kohärente Module, die in Deutsch oder Englisch angeboten werden. Die Ziele und die Inhalte der Module werden in der Ausschreibung der Studiengänge definiert. Es wird unterschieden zwischen:
 
-<sup>2</sup> Der Lehrkörper wird für seine Tätigkeit separat entschädigt.
+- a. Pflichtmodulen: Module, die für alle Studierenden eines Studiengangs obligatorisch sind, und
+- b. Wahlpflichtmodulen: Module, die aus einer vorgegebenen Liste (Wahlpflichtpool) auszuwählen sind.
 
-<sup>3</sup> Für die Dozierenden der Universität Zürich besteht kein Anspruch und keine Verpflichtung zur Mitwirkung am Studiengang.
+<sup>2</sup> Die Studienkommission kann Teile der Weiterbildungsstudiengänge an in- oder ausländischen universitären Hochschulen durchführen.
 
-# III. Module, Leistungsnachweise und Kreditpunkte
+###### § 12 European Credit Transfer and Accumulation System
 
-###### § 12 Kreditpunktesystem
+<sup>1</sup> Die Studienleistungen werden gemäss dem European Credit Transfer and Accumulation System (ECTS) bemessen.
 
-<sup>1</sup> Die Studienleistungen werden gemäss dem europäischen Kreditpunktesystem (ECTS) bemessen.
+<sup>2</sup> ECTS Credits werden für bestandene Module sowie für die angenommene Abschlussarbeit vergeben.
 
-<sup>2</sup> Der Stoff gliedert sich in inhaltlich und zeitlich kohärente Module. Die Ziele und die Inhalte der Module werden in der Kursausschreibung beschrieben. Die Studienkommission kann Teile der Weiterbildungsstudiengänge an ausländischen Universitäten und Partnerinstitutionen durchführen.
+<sup>3</sup> Ein ECTS Credit entspricht einer Arbeitsleistung von etwa 30 Stunden.
 
-<sup>3</sup> ECTS-Punkte werden für bestandene Module sowie für die angenommene Abschlussarbeit vergeben.
+<sup>4</sup> Auf Antrag entscheidet die Studienkommission über die Anrechnung von maximal 10 ECTS Credits an den LL.M. aus einem äquivalenten Programm einer in- oder ausländischen universitären Hochschule. Eine Anrechnung von ECTS Credits an den CAS ist nicht möglich. Angerechnet werden nur ECTS Credits, jedoch keine Noten.
 
-<sup>4</sup> Ein ECTS-Punkt entspricht dabei einer Arbeitsleistung von 30 Stunden.
-
-<sup>5</sup> Auf Antrag entscheidet der Leitende Ausschuss über die Anrechnung von maximal 15 ECTS-Punkten aus einem äquivalenten in- oder ausländischen Programm.
+<sup>5</sup> Die im Rahmen des CAS erreichten ECTS Credits und Benotungen können an den LL.M. angerechnet werden.
 
 ###### § 13 Leistungsnachweise
 
-<sup>1</sup> Ein Modul gilt dann als bestanden, wenn der dazugehörige Leistungsnachweis mit Erfolg erbracht worden ist. Ein Leistungsnachweis besteht insbesondere aus:
+<sup>1</sup> Ein Modul gilt dann als bestanden, wenn der dazugehörige Leistungsnachweis mit Erfolg erbracht worden ist. Ein Leistungsnachweis kann insbesondere bestehen aus:
 
 - a. mündlichen oder schriftlichen Prüfungen über den Stoff eines Moduls,
 - b. Referaten im Rahmen eines Moduls,
 - c. schriftlichen Arbeiten im Rahmen eines Moduls,
-- d. dem Nachweis von im Selbststudium erbrachten Studienleistungen.
+- d. Falldokumentationen.
 
-<sup>2</sup> Die jeweilige Form des Leistungsnachweises wird von der Studiengangleiterin oder dem Studiengangleiter mit dem Leitenden Ausschuss und in Absprache mit der zuständigen Dozentin oder dem Dozenten festgelegt.
+<sup>2</sup> Die jeweilige Form des Leistungsnachweises wird von der Studiengangleiterin oder dem Studiengangleiter in Absprache mit der zuständigen Dozentin oder dem zuständigen Dozenten festgelegt.
 
-<sup>3</sup> Die Bewertung der Leistungsnachweise erfolgt durch die Dozierenden, welche die Veranstaltungen durchgeführt haben.
+<sup>3</sup> Die Bewertung der Leistungsnachweise erfolgt durch die Dozierenden, welche die entsprechende Veranstaltung durchgeführt haben.
 
-<sup>4</sup> Ein ungenügender Leistungsnachweis kann einmal wiederholt werden. Die Wiederholung muss am nächstmöglichen Termin, frühestens aber einen Monat ab Mitteilung des Nichtbestehens stattfinden. Ansonsten gilt der Leistungsnachweis als definitiv nicht bestanden.
+<sup>4</sup> Als genügend bewertete Leistungsnachweise können nicht wiederholt werden.
 
-<sup>5</sup> Die Studierenden erhalten am Ende des Semesters eine Aufstellung über die bisher erworbenen Kreditpunkte. Diese Mitteilung unterliegt bezüglich der neuen Leistungsausweise der Einsprache an den Leitenden Ausschuss. Die Einsprache ist innert 30 Tagen einzureichen. Der Einspracheentscheid des Leitenden Ausschusses unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+<sup>5</sup> Schriftliche Arbeiten werden von einer Dozentin oder einem Dozenten betreut und bewertet. Sie sind zusätzlich in elektronischer Form einzureichen. Es gelten die Regeln der Rechtswissenschaftlichen Fakultät zum richtigen Zitieren und zur Vermeidung von Plagiaten. Die Arbeit kann mit entsprechender Software auf unredliche Handlungen überprüft werden.
 
-###### § 14 Abschlussarbeit
+###### § 14 Nichtbestehen eines Pflicht- oder Wahlpflichtmoduls
 
-<sup>1</sup> Die Studierenden verfassen eine Abschlussarbeit.
+<sup>1</sup> Ein als nicht genügend bewerteter Leistungsnachweis in Pflichtmodulen kann zweimal wiederholt werden.
 
-<sup>2</sup> Die Abschlussarbeit gilt als obligatorischer Leistungsnachweis gemäss § 13.
+<sup>2</sup> Ein als nicht genügend bewerteter Leistungsnachweis in Wahlpflichtmodulen kann einmal wiederholt werden.
 
-###### § 15 Abmeldung von Leistungsnachweisen
+<sup>3</sup> Bei Leistungsnachweisen in Wahlpflichtmodulen sind für den LL.M.-Studiengang während des gesamten Studiengangs insgesamt maximal sechs Fehlversuche für alle Wahlpflichtmodule zusammen gestattet. Für den CAS-Studiengang sind insgesamt maximal vier Fehlversuche für alle Wahlpflichtmodule zusammen gestattet.
 
-<sup>1</sup> Tritt vor Beginn oder während der Durchführung eines Leistungsnachweises ein zwingender, unvorhersehbarer oder unabwendbarer Verhinderungsgrund ein, ist der Studiengangleiterin oder dem Studiengangleiter unverzüglich ein schriftliches, begründetes und mit einer entsprechenden Bestätigung (insbesondere einem ärztlichen Zeugnis) versehenes Abmeldegesuch einzureichen.
+<sup>4</sup> Ein ungenügender Leistungsnachweis kann jeweils am nächstmöglichen Termin, spätestens nach drei Monaten ab Kenntnis des Nichtbestehens, wiederholt werden. Andernfalls gilt er als nicht bestanden.
 
-<sup>2</sup> Wird das Abmeldegesuch von der Studiengangleiterin oder dem Studiengangleiter nicht bewilligt, gilt der Leistungsnachweis als nicht bestanden.
+###### § 15 Abmeldung
 
-<sup>3</sup> Die verspätete Geltendmachung von Abmeldungsgründen, die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
+<sup>1</sup> Tritt vor Beginn eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist der Studiengangleiterin oder dem Studiengangleiter unverzüglich ein schriftliches, begründetes und mit einer entsprechenden Bestätigung (insbesondere einem ärztlichen Zeugnis) versehenes Abmeldegesuch einzureichen.
 
-<sup>4</sup> Bleibt eine Studierende oder ein Studierender der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt der Leistungsnachweis als nicht bestanden.
+<sup>2</sup> Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während eines Leistungsnachweises ein, so ist dies der Examinatorin oder dem Examinator bzw. der Aufsicht mitzuteilen. Das Abmeldegesuch bzw. die schriftliche Mitteilung ist innerhalb von zwei Arbeitstagen zusammen mit den entsprechenden Bestätigungen (insbesondere einem ärztlichen Zeugnis) der Studiengangleiterin oder dem Studiengangleiter einzureichen.
+
+<sup>3</sup> Im Zweifelsfall kann eine vertrauensärztliche Abklärung verlangt werden.
+
+<sup>4</sup> Die Geltendmachung von Abmeldungsgründen, die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
+
+<sup>5</sup> Über die Genehmigung einer Abmeldung oder eines Abbruchs des Leistungsnachweises entscheidet die Studiengangleiterin oder der Studiengangleiter. Wird das Abmeldegesuch abgelehnt, gilt der Leistungsnachweis als nicht bestanden.
+
+<sup>6</sup> Bleibt eine Studentin oder ein Student der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt dieser als nicht bestanden.
 
 ###### § 16 Benotung
 
-<sup>1</sup> Die Leistungsnachweise und die Abschlussarbeit werden in der Regel mit den Noten 1–6 bewertet. Halbe Noten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit dem Prädikat «bestanden» oder «nicht bestanden» bewertet.
+<sup>1</sup> Die Leistungsnachweise sowie die Abschlussarbeit werden in der Regel mit den Noten 1 bis 6 bewertet. Halbe Noten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
 
-<sup>2</sup> Die Schlussnote errechnet sich aus dem gewichteten Mittel der Einzelnoten.
+<sup>2</sup> Die Gesamtnote errechnet sich aus dem gewichteten Mittel der Einzelnoten. Sie wird exakt berechnet und auf eine Kommastelle gerundet.
 
-<sup>3</sup> Die Schlussnote bestimmt das Prädikat wie folgt: ab 5,5 summa cum laude (vorzüglich), ab 5 magna cum laude (sehr gut).[^2]
+<sup>3</sup> Beim LL.M.-Titel wird ein Prädikat verliehen. Die Gesamtnote bestimmt das Prädikat wie folgt: ab 5,5 summa cum laude (vorzüglich), ab 5 magna cum laude (sehr gut).
 
-###### § 17 Diploma Supplement
+###### § 17 Betrugshandlungen
 
-Zu jedem Abschluss wird ein Diploma Supplement in deutscher und englischer Sprache ausgestellt.
+<sup>1</sup> Bei Betrugshandlungen, insbesondere wenn jemand unerlaubte Hilfsmittel mitbringt oder verwendet oder sich bei der Durchführung des Leistungsnachweises unerlaubterweise unterhält, ein Plagiat einreicht oder aufgrund von unrichtigen oder unvollständigen Angaben zugelassen wurde, erklärt die Studienkommission den Leistungsnachweis als nicht bestanden, die Zulassung als erschlichen oder einen ausgestellten Ausweis als ungültig.
 
-###### § 18 Betrugshandlungen
+<sup>2</sup> Wurde die Zulassung als erschlichen erklärt, erfolgt sofort ein Ausschluss aus dem Studiengang.
 
-<sup>1</sup> Bei Betrugshandlungen, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, sich während der Durchführung eines Leistungsnachweises unerlaubterweise unterhält, die Abschlussarbeit nicht selbstständig verfasst oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erwirkt hat, erklärt die Studienkommission den Leistungsnachweis oder die Abschlussarbeit als nicht bestanden oder einen ausgestellten Ausweis als ungültig.
+<sup>3</sup> Wurde aufgrund des als nicht bestanden erklärten Leistungsnachweises oder aufgrund der erschlichenen Zulassung ein Abschluss oder ein Titel gemäss § 3 verliehen, so wird dieser aufgrund eines Fakultätsbeschlusses aberkannt; allfällig bereits ausgestellte Urkunden werden eingezogen.
 
-<sup>2</sup> Wurde aufgrund des ungültig erklärten Leistungsnachweises oder der Abschlussarbeit ein Titel gemäss § 2 verliehen, so wird dieser aufgrund eines Fakultätsbeschlusses aberkannt; allfällig bereits ausgestellte Urkunden werden eingezogen.
+<sup>4</sup> Die Studienkommission beschliesst, ob ein Disziplinarverfahren beantragt werden soll.
 
-# IV. Studienabschluss
+###### § 18 Rechtsmittel
 
-###### § 19 LL. – M. UZH in International Tax Law
+Die Studierenden erhalten nach jeweils einem Semester eine Aufstellung über die bisher erworbenen ECTS Credits. Gegen die Aufstellung kann bezüglich der neu darin aufgeführten Leistungen innert einer Frist von 30 Tagen Einsprache beim Fakultätsvorstand gemacht werden. Der Entscheid des Fakultätsvorstands unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen. Dieser ist innert 30 Tagen möglich.
 
-<sup>1</sup> Der Studiengang dauert drei Semester.
+# IV. Studienabschlüsse
 
-<sup>2</sup> Der LL.M.-Abschluss wird verliehen, wenn mindestens 60 ECTS-Punkte erworben wurden, die Abschlussarbeit angenommen worden ist sowie das Studiengeld vollumfänglich geleistet wurde.
+###### § 19 CAS UZH in International Tax Law
 
-<sup>3</sup> Studierende, denen der Titel nicht verliehen wird, erhalten einen Nachweis über die erbrachten Leistungen.
+<sup>1</sup> Der CAS-Studiengang umfasst 18 bis 22 Präsenztage und erstreckt sich über zwei bis drei Semester. Es sind drei Schwerpunktrichtungen möglich:
+
+- 1. Comparative Law,
+- 2. Individual Taxation,
+- 3. Corporate Taxation.
+
+<sup>2</sup> Der Abschluss wird verliehen, wenn mindestens 18 ECTS Credits erworben sind und die Studiengebühren vollumfänglich geleistet wurden.
+
+<sup>3</sup> Studierende, denen das Zertifikat nicht verliehen wird, erhalten einen Nachweis über die erbrachten Leistungen.
+
+###### § 20 LL. – M. UZH in International Tax Law
+
+<sup>1</sup> Der LL.M.-Studiengang umfasst 48 bis 56 Präsenztage und dauert mindestens 3 Semester.
+
+<sup>2</sup> Der LL.M.-Titel wird verliehen, wenn mindestens 60 ECTS Credits erworben worden sind, die Abschlussarbeit mit Erfolg bestanden wurde sowie die Studiengebühren vollumfänglich geleistet wurden.
+
+<sup>3</sup> Studierende, denen der
+
+- LL.
+- M. -Titel nicht verliehen wird, erhalten einen Nachweis oder gegebenenfalls ein Zertifikat über die erbrachten Leistungen.
+
+###### § 21 Abschlussarbeit
+
+<sup>1</sup> Die Abschlussarbeit besteht in der Regel aus einer wissenschaftlichen Abhandlung eines Themas aus dem Bereich des internationalen Steuerrechts. Sie ergibt 10 ECTS Credits.
+
+<sup>2</sup> Die Abschlussarbeit wird entweder angenommen oder, falls sie ungenügend ist, zur einmaligen Verbesserung innerhalb von maximal zwei Monaten zurückgegeben. Eine wiederum als ungenügend qualifizierte Arbeit wird definitiv abgelehnt.
+
+<sup>3</sup> Die Abschlussarbeit ist zusätzlich in elektronischer Form einzureichen. Die Arbeit kann mit entsprechender Software auf unredliche Handlungen überprüft werden.
+
+<sup>4</sup> Die Abschlussarbeit wird von einer Dozentin oder einem Dozenten betreut.
+
+###### § 22 Diploma Supplement
+
+Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und englischer Sprache ausgestellt.
 
 # V. Finanzen
 
-###### § 20 Studiengeld
+###### § 23 Studiengebühren
 
-<sup>1</sup> Der Studiengang ist kostendeckend durchzuführen. Die Studiengangleiterin oder der Studiengangleiter setzt zur Erreichung der Kostendeckung die in jedem Semester minimal erforderliche Zahl von Neueintretenden fest. Wird diese Zahl nicht erreicht, wird im betreffenden Semester keine neue Durchführung angeboten.
+<sup>1</sup> Die Studiengänge sind kostendeckend durchzuführen. Die Studienkommission setzt zur Erreichung der Kostendeckung die minimal erforderliche Zahl der Studierenden fest.
 
-<sup>2</sup> Die Kosten werden von den Studierenden, von Sponsoren und den Teilnehmenden einzelner Module oder Teilen davon getragen.
+<sup>2</sup> Die Kosten werden von den Studierenden und den Teilnehmenden einzelner Module oder Teilen davon sowie von allfälligen Sponsoren getragen.
 
-<sup>3</sup> Das Studiengeld beträgt für den MAS-Studiengang zwischen Fr. 25 000 und Fr. 50 000. Das Studiengeld kann auf Antrag an den Leitenden Ausschuss ganz oder teilweise erlassen werden. Der Leitende Ausschuss erlässt entsprechende Richtlinien.
+<sup>3</sup> Die Studiengebühren für den CAS-Studiengang betragen zwischen Fr. 9000 und Fr. 15 000.
 
-<sup>4</sup> Für die Teilnahme an einzelnen Modulen oder Teilen davon legt die Studiengangleiterin oder der Studiengangleiter ein angemessenes Kursgeld fest.
+<sup>4</sup> Die Studiengebühren für den LL.M.-Studiengang betragen zwischen Fr. 30 000 und Fr. 45 000.
 
-<sup>5</sup> Im Studiengeld sind mit Ausnahme der nicht während des Studiengangs abgegebenen Lehrmittel sämtliche Gebühren eingeschlossen. Spesen der Teilnehmenden für Übernachtungen, Reisen und Verpflegung sind nicht berücksichtigt.
+<sup>5</sup> Die Kursgebühren für Besuche einzelner Module werden im Rahmen der Genehmigung des Budgets vom Fakultätsvorstand festgelegt.
 
-<sup>6</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Zürich[^1].
+<sup>6</sup> Bei einem Wechsel des Weiterbildungsstudiengangs sind die jeweils für den neu gewählten Studiengang festgelegten Studiengebühren massgebend, wobei ein Wechsel nur zu einem umfangreicheren Weiterbildungsstudiengang zulässig ist. Bereits geleistete Studiengebühren werden unter Berücksichtigung des durch den Wechsel verursachten administrativen Mehraufwandes an die Studiengebühren des umfangreicheren Weiterbildungsstudiengangs angerechnet.
 
-###### § 21 Rücktritt
+<sup>7</sup> Die Studiengebühren können auf Antrag an den Fakultätsvorstand ganz oder teilweise erlassen werden. Es besteht kein Anspruch auf Reduktion der Studiengebühren bei einer genehmigten Teildispensation aufgrund der Anrechnung von Studienleistungen aus äquivalenten in- oder ausländischen Ausbildungen oder bei einem freiwilligen Verzicht der Studentin bzw. des Studenten auf Leistungen des Studiengangs.
 
-<sup>1</sup> Nach Erhalt der Aufnahmebestätigung kann innerhalb von zehn Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden. Danach gelten die gesamten Studiengebühren als geschuldet. Bei einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet. In Härtefällen entscheidet der Leitende Ausschuss.
+<sup>8</sup> In den Studiengebühren sind mit Ausnahme der nicht während des Studiengangs abgegebenen Lehrmittel sowie der Reise- und Unterkunftskosten sämtliche Gebühren eingeschlossen.
+
+<sup>9</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Zürich[^3].
+
+###### § 24 Rücktritt
+
+<sup>1</sup> Nach Erhalt der Aufnahmebestätigung kann innerhalb von zehn Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden. Danach gelten die gesamten Studiengebühren als geschuldet. Bei einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet. In Härtefällen entscheidet der Fakultätsvorstand.
 
 <sup>2</sup> Kursgebühren für den Besuch von einzelnen Modulen oder Teilen davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zurückerstattet. Bei Abmeldung nach diesem Datum verfällt der Anspruch auf Rückerstattung.
 
-# VI. Schlussbestimmung
+# VI. Übergangsbestimmung
 
-###### § 22 Inkrafttreten
+###### § 25 Übergangsbestimmung
 
-Die vorliegende Verordnung tritt am 1. April 2010 in Kraft.
+<sup>1</sup> Die vorliegende Verordnung gilt für alle Studierenden, die den Studiengang ab 1. Januar 2017 aufnehmen.
 
-[^1]: OS 65, 276.
-[^2]: Fassung gemäss URB vom 7. April 2015 (OS 70, 186; ABl 2015-04-24). In Kraft seit 1. Juli 2015.
+<sup>2</sup> Die Verordnung über den Weiterbildungsstudiengang «LL.M. in International Tax Law» an der Rechtswissenschaftlichen Fakultät der Universität Zürich vom 8. März 2010 gilt weiterhin für alle Studierenden, die ihr Studium vor dem 1. Januar 2017 aufgenommen haben.
+
+[^1]: OS 71, 314; Begründung siehe ABl 2016-06-10.
+[^2]: Inkrafttreten: 1. September 2016.
 [^3]: LS 415.112.
