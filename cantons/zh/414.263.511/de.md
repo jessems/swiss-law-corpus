@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.511"
 title: "Besondere Studienordnung für den Bachelor of Arts in Musik und den Bachelor of Arts in Musik und Bewegung der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/133779/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/133781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23873"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ gilt. Der Bachelorabschluss kann zudem Voraussetzungen für einen
 Eintritt in Berufe im Musikmanagement, in der Kulturadministration
 oder in der Musikpublizistik vermitteln.
 
-1. 4. 12 - 76
+1. 10. 16 - 94
 
 1
 
@@ -109,7 +109,7 @@ c. Eignungsgespräch,
 d. Improvisationsprüfung,
 e. Weitere studiengangs-, vertiefungs- oder schwerpunktspezifische
 Prüfungsteile.
-2 Für die Bewertung sind insbesondere folgende Kriterien massgebend:
+2 Für die Bewertung sind insbesondere folgende Aspekte zu berücksichtigen5:
 a. Musikalisch-künstlerische Fähigkeiten,
 b. Handwerkliches und sprachliches Können,
 c. Künstlerisches Potenzial,
@@ -129,7 +129,7 @@ Diese besteht aus mindestens je einer Vertretung der Studiengangsleitung und der
 Eignungsabklärung. In der Regel findet diese im Lauf des vorherigen
 Semesters statt.
 
-1. 4. 12 - 76
+1. 10. 16 - 94
 
 3
 
@@ -142,32 +142,29 @@ Studienangebot
 und -aufbau
 
 § 8. 1 Die Studiengänge BA in Musik und BA in Musik und Bewegung sind modular strukturiert.
-2 Der Studiengang BA in Musik ist in Vertiefungen gegliedert, die
-wiederum in Schwerpunkte gegliedert sind:
-a. Instrument/Gesang (mit Schwerpunkten Klassik, Jazz oder Pop),
-b. Schulmusik (mit Schwerpunkten Klassik, Musik und Bewegung,
-Jazz oder Pop),
-c. Kirchenmusik (mit Schwerpunkten Orgel, Chorleitung oder Orgel
-und Chorleitung),
-d. Dirigieren (mit Schwerpunkten Orchesterleitung und Chorleitung),
-e. Komposition und Musiktheorie (mit Schwerpunkten Komposition,
-Elektroakustische Komposition, Komposition für Film, Theater und
-Medien oder Musiktheorie),
-f. Tonmeister (mit Schwerpunkten Klassik, Jazz oder Pop).
+2 Der Studiengang BA in Musik ist in Vertiefungen und Schwerpunkte gegliedert:5
+a. Klassik (mit Schwerpunkten Instrumental/Vokal, Orchesterleitung,
+Chorleitung weltlich),
+b. Jazz und Pop (mit Schwerpunkten Instrumental/Vokal Jazz, Instrumental/Vokal Pop),
+c. Schulmusik (mit Schwerpunkten Klassik, Jazz, Pop),
+d. Kirchenmusik (mit Schwerpunkten Orgel, Chorleitung geistlich,
+Orgel und Chorleitung geistlich),
+e. Komposition und Musiktheorie (mit Schwerpunkten Zeitgenössische Komposition, Elektroakustische Komposition, Komposition
+für Film, Theater und Medien, Musiktheorie),
+f. Tonmeister (mit Schwerpunkten Klassik, Jazz, Pop).
 3 Die Lehrangebote können in sämtlichen Lehrformen der ZHdK
 durchgeführt werden.
 
-Wahl und Anrechnung der
-Z-Modul-Lehrangebote
+Disziplin- und
+departementsübergreifende
+Lehrangebote
 
-§ 9. 1 Die Studierenden müssen im Verlaufe des Studiums 9 ECTSPunkte in den studiengangsübergreifenden Z-Modulen absolvieren.
-Die Z-Modul-Lehrveranstaltungen sind inter- und transdisziplinär ausgerichtete Wahlpflichtangebote und finden in der Regel als einwöchige
-Lehrveranstaltung in der Zwischensemesterzeit statt.
-2 Ein Z-Modul erbringt 1,5 bis 9 ECTS-Punkte.
-3 Die Z-Module können ab dem zweiten Semester besucht werden.
-4 Auswahl und Belegungsrhythmus der drei Z-Module werden von
-der oder dem Studierenden bestimmt, gegebenenfalls in Abstimmung
-mit der Studiengangsleitung und in Übereinstimmung mit den Vorgaben des Studiengangs.
+§ 9.5 1 Die Studierenden müssen einen Teil der Studienleistungen
+in den disziplin- und departementsübergreifenden Modulen der ZHdK
+erbringen.
+2 Die Hochschulleitung regelt die Einzelheiten dieser Module.
+3 Bis zur Genehmigung dieses Reglements müssen im Verlaufe des
+Studiums 9 ECTS-Punkte in den fachübergreifenden Z-Modulen absolviert werden.
 
 Studiendauer
 und Studienumfang
@@ -186,6 +183,7 @@ Ausnahmen können sich durch projekt- oder produktionsspezifische
 Erfordernisse ergeben.
 2 Die Tages- und Wochenstrukturen orientieren sich am Curriculum, wie es im Studienführer ausgewiesen ist. Ausnahmen können sich
 durch projekt- oder produktionsspezifische Erfordernisse ergeben.
+
 4
 
 Bachelor of Arts in Musik / in Musik und Bewegung
@@ -193,8 +191,8 @@ Bachelor of Arts in Musik / in Musik und Bewegung
 414.263.511
 
 E. Studienleistungen und Bewertungen
-§ 12. 1 Studienleistungen werden als Einzel- oder Gruppenarbei- Studienleistungen und
-ten in Kursen und Modulen erbracht.
+§ 12.5 1 Studienleistungen werden als Einzel- oder Gruppenarbei- Studienleistungen und
+ten in Lehrveranstaltungen erbracht.
 Leistungs2 Leistungsnachweise werden insbesondere in folgenden Formen
 nachweise
 erbracht:
@@ -202,20 +200,19 @@ a. Musikalisch-künstlerische Performance,
 b. Projektarbeiten, Präsentationen, Referate,
 c. schriftliche und mündliche Prüfungen,
 d. schriftliche Arbeiten, Übungen und Berichte,
-e. Testierung von Kursen, Modulen und erbrachten Aufwandsleistungen,
+e. Absolvieren von Modulen und sonstigen Lehrveranstaltungen,
 f. Standort- und Evaluationsgespräche,
 g. Praktika,
 h. Diplomprüfung: Bachelorprojekt.
 3 Die verbindlichen Prüfungsinhalte und -anforderungen werden
 im Studienführer vor Semesterbeginn publiziert.
 4 Zuständig für die Beurteilung und Durchführung der Leistungsnachweise sind die Dozierenden. In Zweifelsfällen entscheidet die Studiengangsleitung.
-5 Mindestens 80% des Kontaktunterrichts gemäss Einschreibung
-müssen nachweisbar besucht werden; ansonsten gilt dieser als nicht
-besucht.
+5 Mindestens 80% der Lehrveranstaltung müssen nachweisbar besucht werden; ansonsten gilt diese als nicht besucht.
+6 Bei produktionsorientierten Lehrveranstaltungen wird die erforderliche Präsenz durch die Projektleitung festgelegt.
 § 13. 1 Die Leistungsnachweise werden mit «bestanden» oder Bewertung der
 «nicht bestanden» oder mit den Noten 6 bis 1 in Viertelschritten be- Leistungsnachweise
 wertet.
-2 Für die Bewertung sind insbesondere folgende Kriterien massgebend:
+2 Für die Bewertung sind insbesondere folgende Aspekte zu berücksichtigen5:
 a. Musikalisch-künstlerische Fähigkeiten,
 b. Handwerkliches und sprachliches Können,
 c. Künstlerisches Potenzial,
@@ -227,7 +224,7 @@ g. Team- und Kommunikationsfähigkeit (soziale Kompetenz).
 internen und/oder externen Fachexpertinnen und -experten bestehen,
 werden von der Studiengangsleitung eingesetzt.
 
-1. 4. 12 - 76
+1. 10. 16 - 94
 
 5
 
@@ -255,10 +252,8 @@ e.
 Erteilung von
 ECTS-Punkten
 
-§ 14. 1 ECTS-Punkte werden in den Kursen und Modulen erteilt,
-wenn der Leistungsnachweis erfolgreich erbracht wurde.
-2 ECTS-Punkte zu einem Modul werden entweder vollständig oder
-gar nicht vergeben.
+§ 14. 1 ECTS-Punkte werden in den Modulen und Lehrveranstaltungen erteilt, wenn der Leistungsnachweis erfolgreich erbracht wurde.5
+2 ECTS-Punkte zu Modulen oder Lehrveranstaltungen werden entweder vollständig oder gar nicht vergeben.5
 3 Bei Gruppenarbeiten wird das gemeinsam erzielte Arbeitsprodukt
 allen Gruppenmitgliedern gleichmässig zugerechnet. Einzelleistungen
 werden soweit als möglich getrennt beurteilt.
@@ -317,9 +312,10 @@ Frist nachgebessert werden können.
 6 Die Termine und Fristen für Wiederholungs- oder Ersatzprüfungen sowie Ersatzleistungsnachweise werden von der Studiengangsleitung festgelegt.
 
 F. Organisation des Studiums
-§ 20. 1 Art, Inhalt und Dauer allfälliger Praktika werden in den Praktikum
-Ausbildungskonzepten geregelt.
-2 Ein Praktikum kann nur anerkannt werden, wenn die in den Ausbildungskonzepten geregelten inhaltlichen und organisatorischen Anforderungen erfüllt werden.
+§ 20.5 1 Die Studiengangsleitung genehmigt Art, Inhalt, Dauer Praktikum
+sowie Anerkennung des allfälligen Praktikums vor Praktikumsbeginn.
+2 Das Praktikum kann nur anerkannt werden, wenn die in einer
+Vereinbarung geregelten inhaltlichen und organisatorischen Anforderungen erfüllt werden.
 3 Die Studierenden bemühen sich in der Regel selber um einen
 Praktikumsplatz.
 § 21. Die Studiengangsleitung entscheidet über die Bewilligung Urlaub, Studienunterbruch
@@ -327,7 +323,7 @@ von Urlaub und Studienunterbruch.
 § 22. 1 Gast- und Austauschsemester können an Hochschulen im Gast- und AusIn- und Ausland absolviert werden, wenn die Studienangebote den tauschsemester
 Ausbildungszielen entsprechen.
 
-1. 4. 12 - 76
+1. 10. 16 - 94
 
 7
 
@@ -336,8 +332,7 @@ Ausbildungszielen entsprechen.
 Bachelor of Arts in Musik / in Musik und Bewegung
 
 2 Gast- und Austauschsemester an anderen Hochschulen sind in
-der Regel im Umfang von einem Studienjahr im fünften und sechsten
-Semester möglich.
+der Regel im Umfang von einem Semester möglich.5
 3 Die Studiengangsleitung bewilligt Gast- und Austauschsemester.
 In einer Lernvereinbarung werden die im Rahmen von Gast- und Austauschsemestern zu besuchenden Studienangebote und deren Anerkennung seitens der ZHdK festgehalten.
 
@@ -396,9 +391,15 @@ H. Schlussbestimmung
 ruar 2010.
 
 I. Übergangsbestimmung
-§ 29. 1 Studierende, die ihr Studium vor Inkrafttreten dieser Stu- Allgemein
-dienordnung aufgenommen haben, werden für das weitere Studium
-dieser Studienordnung unterstellt.
+§ 29.6
+
+J. Übergangsbestimmung zur Änderung vom 16. März 20164
+§ 30.4 1 Studierende, die ihr Studium in der Vertiefung «Instru- Vertiefungen
+ment/Gesang» und «Dirigieren» vor dem Herbstsemester 2016/17 be- «Instrument/
+und
+gonnen haben, werden für das weitere Studium dieser Studienordnung Gesang»
+«Dirigieren»
+unterstellt.
 2 Bisherige Studienleistungen werden angerechnet.
 
 1
@@ -406,6 +407,12 @@ dieser Studienordnung unterstellt.
 OS 66, 793; Begründung siehe ABl 2011, 2374. Vom Fachhochschulrat genehmigt am 30. August 2011.
 2 Inkrafttreten: 1. Februar 2012.
 3 LS 414.262.
-1. 4. 12 - 76
+4 Eingefügt durch B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft
+seit 1. September 2016.
+5 Fassung gemäss B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft
+seit 1. September 2016.
+6 Aufgehoben durch B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In
+Kraft seit 1. September 2016.
+1. 10. 16 - 94
 
 9
