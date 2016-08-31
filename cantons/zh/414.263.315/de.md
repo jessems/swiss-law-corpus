@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.315"
 title: "Besondere Studienordnung für den Master of Arts in Art Education der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2014-09-15"
-source: "https://zh.odat.ch/cc/414.263.315-086.html"
+version: "2016-09-01"
+source: "https://zh.odat.ch/cc/414.263.315-094.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23691"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,25 +24,25 @@ beschliesst:
 
 ###### § 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Grundsätze der Zulassung zum Studium und der Organisation des Studiums im Master of Arts in Art Education im Departement Kulturanalysen und -Vermittlung. Sie gilt für die Vertiefungen:
+<sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Grundsätze der Zulassung zum Studium und der Organisation des Studiums im Master of Arts in Art Education im Departement Kulturanalysen und Vermittlung. Sie gilt für die Vertiefungen:[^3]
 
-- a. Bilden und Vermitteln (Lehrende für Bildnerisches Gestalten an Maturitätsschulen),
-- b. [^3] Ausstellen und Vermitteln (Ausstellungsmacherinnen / Ausstellungsmacher und Kulturvermittelnde),
-- c. Publizieren und Vermitteln (Expertinnen und Experten der fachnahen öffentlich-medialen Kommunikation).
+- a. Kunstpädagogik (Lehrende für Bildnerisches Gestalten an Maturitätsschulen),
+- b. Curatorial Studies (Kuratorinnen und Kuratoren sowie Kunst- und Kulturvermittelnde),
+- c. Kulturpublizistik (Expertinnen und Experten in den Bereichen Journalismus/Publizistik, Organisationskommunikation sowie Medienkonzeption).
 
 <sup>2</sup> Soweit die BSO keine Regelung enthält, gelten die Bestimmungen der ASO.
 
 <sup>3</sup> Das Ausbildungskonzept regelt die inhaltlichen Ziele und Grundlagen.
 
-###### § 2[^3] Ziele des Studiums
+###### § 2[^4] Ziele des Studiums
 
 <sup>1</sup> Das Studium schafft als praxisorientiertes Bildungsangebot die Voraussetzung für eine anspruchsvolle berufliche Tätigkeit in der Vermittlung von Kultur, Kunst und Design.
 
 <sup>2</sup> Die Absolventinnen und Absolventen sind befähigt, Praktiken, Produkte, Prozesse und Diskurse in diesen Bereichen umfassend zu reflektieren und in unterschiedlichen Kontexten und Medien sowie für verschiedene Zielgruppen zu vermitteln.
 
-<sup>3</sup> Neben einem gemeinsamen Basisprogramm führen die Vertiefungen zu drei unterschiedlichen Abschlüssen.[^4]
+<sup>3</sup> Neben einem gemeinsamen Basisprogramm führen die Vertiefungen zu drei unterschiedlichen Abschlüssen.[^5]
 
-<sup>4</sup> In der Vertiefung «Bilden und Vermitteln» werden der Masterabschluss und das Lehrdiplom für Maturitätsschulen im Fach Bildnerisches Gestalten gemäss dem konsekutiv aufgebauten Studium und aufgrund der integrierten Ausbildung zeitgleich erlangt. Das Studium richtet sich nach den Vorgaben des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+<sup>4</sup> In der Vertiefung «Kunstpädagogik» werden der Masterabschluss und das Lehrdiplom für Maturitätsschulen im Fach Bildnerisches Gestalten gemäss dem konsekutiv aufgebauten Studium und aufgrund der integrierten Ausbildung zeitgleich erlangt. Das Studium richtet sich nach den Vorgaben des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).[^3]
 
 # B. Zulassung zum Studium
 
@@ -58,13 +58,13 @@ beschliesst:
 
 <sup>3</sup> Die verfügbaren Studienplätze werden im Rahmen des Aufnahmeverfahrens aufgrund einer Bestenliste vergeben.
 
-<sup>4</sup> Die Aufnahme sur dossier ist für die Vertiefungen «Ausstellen und Vermitteln» und «Publizieren und Vermitteln» möglich.[^4]
+<sup>4</sup> Die Aufnahme sur dossier ist für die Vertiefungen «Curatorial Studies» und «Kulturpublizistik» möglich.[^3]
 
 <sup>5</sup> Die Zulassung zum Studium gilt unter der Bedingung, dass der Masterstudiengang durchgeführt wird.
 
-###### § 4[^3] Besondere Voraussetzungen für die Vertiefung «Bilden und Vermitteln»
+###### § 4 Besondere Voraussetzungen für die Vertiefung «Kunstpädagogik»
 
-<sup>1</sup> Folgende besondere Regelungen gelten für die Vertiefung «Bilden und Vermitteln»:[^4]
+<sup>1</sup> Folgende besondere Regelungen gelten für die Vertiefung «Kunstpädagogik»:[^3]
 
 - a. Die Erlangung des Lehrdiploms für Maturitätsschulen setzt eine gymnasiale Maturität oder ein EDK-anerkanntes Primarlehrerdiplom voraus.
 - b. Eine Aufnahme sur dossier ist möglich mit Ausnahme von lit. a.
@@ -82,7 +82,7 @@ Das gestufte Zulassungsverfahren besteht aus:
 - c. der Eignungsabklärung,
 - d. dem Entscheid über die Zulassung zum Studium.
 
-###### § 6[^3] Zulassung zur Eignungsabklärung
+###### § 6[^4] Zulassung zur Eignungsabklärung
 
 <sup>1</sup> Zur Eignungsabklärung wird zugelassen, wer die Voraussetzungen gemäss § 3 und gegebenenfalls § 4 erfüllt und folgende Unterlagen eingereicht hat:
 
@@ -92,7 +92,7 @@ Das gestufte Zulassungsverfahren besteht aus:
 - d. Arbeitsproben mit Bezug zu den für das Studium der Vertiefung relevanten Feldern,
 - e. begründetes Motivationsschreiben mit Angaben zum Berufsziel.
 
-<sup>2</sup> Bewerberinnen und Bewerber für die Vertiefung «Bilden und Vermitteln», welche das Lehrdiplom für Maturitätsschulen erlangen möchten, haben zusätzlich die Unterlagen gemäss § 4 einzureichen.
+<sup>2</sup> Bewerberinnen und Bewerber für die Vertiefung «Kunstpädagogik», welche das Lehrdiplom für Maturitätsschulen erlangen möchten, haben zusätzlich die Unterlagen gemäss § 4 einzureichen.[^3]
 
 ###### § 7 Eignungsabklärung
 
@@ -100,11 +100,11 @@ Das gestufte Zulassungsverfahren besteht aus:
 
 <sup>2</sup> Der erste Teil der Eignungsabklärung besteht aus der Begutachtung der eingereichten Unterlagen und Arbeitsproben. Die positive Beurteilung dieser Unterlagen ist die Voraussetzung für die Einladung zum zweiten Teil der Eignungsabklärung.
 
-<sup>3</sup> Der zweite Teil der Eignungsabklärung kann ein individuelles Aufnahmegespräch oder ein individuelles Aufnahmegespräch und eine Prüfung beinhalten.[^4]
+<sup>3</sup> Der zweite Teil der Eignungsabklärung kann ein individuelles Aufnahmegespräch oder ein individuelles Aufnahmegespräch und eine Prüfung beinhalten.[^5]
 
-<sup>4</sup> Die positive Gesamtbeurteilung der eingereichten Unterlagen und des Gesprächs ist Voraussetzung für die Zulassung zum Studium.[^5]
+<sup>4</sup> Die positive Gesamtbeurteilung der eingereichten Unterlagen und des Gesprächs ist Voraussetzung für die Zulassung zum Studium.[^6]
 
-<sup>5</sup> Eine nicht bestandene fachliche Eignungsabklärung kann einmal pro Studiengang wiederholt werden.[^5]
+<sup>5</sup> Eine nicht bestandene fachliche Eignungsabklärung kann einmal pro Studiengang wiederholt werden.[^6]
 
 ###### § 8 Beurteilungskriterien
 
@@ -121,7 +121,7 @@ Für die Eignungsabklärung sind insbesondere folgende Kriterien massgebend:
 
 <sup>1</sup> Für die Eignungsabklärung ist die Studiengangsleitung zuständig.
 
-<sup>2</sup> Sie bestimmt für jede Vertiefung eine Prüfungskommission, bestehend aus mindestens zwei Dozierenden des Studiengangs.[^3]
+<sup>2</sup> Sie bestimmt für jede Vertiefung eine Prüfungskommission, bestehend aus mindestens zwei Dozierenden des Studiengangs.[^4]
 
 <sup>3</sup> Über die definitive Zulassung entscheidet die Departementsleitung auf Antrag der Studiengangsleitung. Die Studiengangsleitung stützt ihre Anträge auf die Ergebnisse der Prüfungskommission.
 
@@ -141,15 +141,15 @@ Für die Eignungsabklärung sind insbesondere folgende Kriterien massgebend:
 
 <sup>3</sup> Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder bei längerem Ausfall einer oder eines Dozierenden durch Unfall oder Krankheit kann eine angekündigte Lehrveranstaltung abgesagt werden. Es besteht kein Anspruch auf Ersatz.
 
-###### § 11 Studiendauer und Studienumfang
+###### § 11[^3] Studiendauer und Studienumfang
 
 <sup>1</sup> Die für alle Vertiefungen gemeinsamen Module des Basisprogramms entsprechen 20 ECTS-Punkten.
 
-<sup>2</sup> Das Studium der Vertiefungen «Ausstellen und Vermitteln» und «Publizieren und Vermitteln» umfasst 90 ECTS-Punkte und ist in mindestens drei und höchstens sechs Semestern zu absolvieren.
+<sup>2</sup> Das Studium der Vertiefungen «Curatorial Studies» und «Kulturpublizistik» umfasst 120 ECTS-Punkte und ist in mindestens vier und höchstens acht Semestern zu absolvieren.
 
-<sup>3</sup> Das Studium in der Vertiefung «Bilden und Vermitteln» umfasst 120 ECTS-Punkte einschliesslich der für das Lehrdiplom für Maturitätsschulen erforderlichen beruflichen Ausbildung. Das Studium ist in mindestens vier und höchstens acht Semestern zu absolvieren. Es erfolgt konsekutiv und schliesst in der Regel an den Bachelorstudiengang in Vermittlung von Kunst und Design, Vertiefung Bildnerisches Gestalten an Maturitätsschulen, an.[^3]
+<sup>3</sup> Das Studium in der Vertiefung «Kunstpädagogik» umfasst 120 ECTS-Punkte einschliesslich der für das Lehrdiplom für Maturitätsschulen erforderlichen beruflichen Ausbildung. Das Studium ist in mindestens vier und höchstens acht Semestern zu absolvieren. Es erfolgt konsekutiv und schliesst in der Regel an den Bachelorstudiengang Art Education, Vertiefung Bildnerisches Gestalten an Maturitätsschulen, an.
 
-<sup>4</sup> ...[^6]
+<sup>4</sup> ...[^7]
 
 ###### § 12 Semesterstrukturen
 
@@ -217,13 +217,13 @@ Als Leistungsnachweise gelten insbesondere:
 
 <sup>4</sup> Wer ungenügende Leistungen erbringt, hat nicht bestanden. Dasselbe gilt bei Fernbleiben oder Abbruch, falls keine Gründe gemäss § 20 nachgewiesen werden.
 
-###### § 18 Anrechnung bereits erworbener ECTS-Punkte
+###### § 18 Anrechnung andernorts erworbener ECTS-Punkte
 
 <sup>1</sup> Studienleistungen aus anderen Modulen oder Campus-Punkte gemäss § 14 Abs. 6 ASO können anstelle eines oder mehrerer Pflicht- oder Wahlpflicht-Module angerechnet werden, wenn sie in Inhalt und Lernzielen vergleichbar und von der Studiengangsleitung vorgängig anerkannt worden sind.
 
 <sup>2</sup> Beim Nachweis gleichwertiger Studienleistungen, die innerhalb vorangegangener abgeschlossener Ausbildungen erbracht wurden, kann der Erlass von Teilen der Ausbildung beantragt werden. Zuständig für den Entscheid ist die Departementsleitung auf Antrag der Studiengangsleitung.
 
-<sup>3</sup> Für die Vertiefung «Bilden und Vermitteln» werden vorgängig erbrachte Studienleistungen gemäss den Grundsätzen der Richtlinien der EDK\* angerechnet.[^5]
+<sup>3</sup> Für die Vertiefung «Kunstpädagogik» werden vorgängig erbrachte Studienleistungen gemäss den Grundsätzen der Richtlinien der EDK\* angerechnet.[^3]
 
 ###### § 19 Unbegründet versäumte Leistungsnachweise
 
@@ -253,19 +253,19 @@ Als Leistungsnachweise gelten insbesondere:
 
 # F. Organisation des Studiums
 
-###### § 22 Praktikum
+###### § 22[^3] Praktikum
 
 <sup>1</sup> Die Studiengangsleitung genehmigt Art und Dauer des Praktikums vor Praktikumsbeginn.
 
 <sup>2</sup> Der Inhalt und die Anforderungen des Praktikums werden im Ausbildungskonzept geregelt.
 
-<sup>3</sup> In der Vertiefung «Ausstellen und Vermitteln» ist das Praktikum in den Studienverlauf integriert. Diese Studienleistung ist mehrheitlich im Zwischensemester zu erbringen.
+<sup>3</sup> In der Vertiefung «Curatorial Studies» ist das Praktikum in den Studienverlauf integriert. Alternativ können Praxisprojekte belegt werden.
 
-<sup>4</sup> In der Vertiefung «Bilden und Vermitteln» sind die Praktika in den Studienverlauf integriert. Als Praktika gelten längere selbst verantwortete Lehr- und Vermittlungstätigkeiten sowie Lehrproben.[^4]
+<sup>4</sup> In der Vertiefung «Kunstpädagogik» sind die Praktika in den Studienverlauf integriert. Als Praktika gelten längere selbst verantwortete Lehr- und Vermittlungstätigkeiten sowie Lehrproben.
 
-<sup>5</sup> In der Vertiefung «Publizieren und Vermitteln» werden Praktika entsprechend den individuellen Ausbildungszielen (Berufsfeld, Interessengebiet) mit der Vertiefungsleitung vorbesprochen und eingegrenzt. Es ist möglich, anstelle eines Praktikums oder ergänzend zu einem solchen ein Mentorat zu absolvieren.
+<sup>5</sup> In der Vertiefung «Kulturpublizistik» werden Praktika entsprechend den individuellen Ausbildungszielen (Berufsfeld, Interessengebiet) mit der Vertiefungsleitung vorbesprochen und eingegrenzt. Es ist möglich, anstelle eines Praktikums oder ergänzend zu einem solchen ein Mentorat zu absolvieren.
 
-<sup>6</sup> Die Studierenden bemühen sich selber um die Praktikumsplätze.
+<sup>6</sup> Die Studierenden bemühen sich selber um die Praktikumsplätze. Diejenigen der Vertiefung «Kunstpädagogik» wählen aus einer vorgegebenen Institutsliste aus.
 
 <sup>7</sup> Die Studiengangsleitung anerkennt das Praktikum, wenn die im Ausbildungskonzept geregelten inhaltlichen und organisatorischen Anforderungen erfüllt werden.
 
@@ -278,10 +278,10 @@ Als Leistungsnachweise gelten insbesondere:
 <sup>3</sup> Für die Zulassung zur Eignungsabklärung sind folgende Unterlagen einzureichen:
 
 - a. Lebenslauf,
-- b. Studienabsicht und Masterprojektidee,
+- b. [^3] Studienabsicht,
 - c. Motivationsschreiben für den Wechsel,
 - d. bisherige Studienleistungen in ECTS-Punkten,
-- e. Bewerberinnen und Bewerber für die Vertiefung «Bilden und Vermitteln» haben zusätzlich die unter § 6 für diese Vertiefung geforderten Nachweise zu erbringen.
+- e. [^3] Bewerberinnen und Bewerber für die Vertiefung «Kunstpädagogik» haben zusätzlich die unter § 6 für diese Vertiefung geforderten Nachweise zu erbringen.
 
 <sup>4</sup> Die positive Beurteilung dieser Unterlagen ist Voraussetzung für ein individuelles Aufnahmegespräch.
 
@@ -317,11 +317,11 @@ Als Leistungsnachweise gelten insbesondere:
 
 <sup>1</sup> Für die Zulassung zum Abschlusssemester müssen die gemäss Ausbildungskonzept und Lehrplan erforderlichen Studienleistungen im Umfang von mindestens 60 bzw. 90 ECTS-Punkten geleistet werden.
 
-<sup>2</sup> Das Masterdiplom in der Vertiefung «Ausstellen und Vermitteln» sowie «Publizieren und Vermitteln» wird verliehen, wenn 90 ECTS-Punkte erreicht wurden sowie alle Leistungsnachweise bestanden worden sind.
+<sup>2</sup> Das Masterdiplom in der Vertiefung «Curatorial Studies» sowie «Kulturpublizistik» wird verliehen, wenn 120 ECTS-Punkte erreicht wurden sowie alle Leistungsnachweise bestanden worden sind.
 
-<sup>3</sup> Das Masterdiplom in der Vertiefung «Bilden und Vermitteln» und das Lehrdiplom für Maturitätsschulen werden erteilt, wenn 120 ECTS-Punkte gemäss § 11 Abs. 3 erreicht wurden sowie alle Leistungsnachweise bestanden worden sind.
+<sup>3</sup> Das Masterdiplom in der Vertiefung «Kunstpädagogik» und das Lehrdiplom für Maturitätsschulen werden erteilt, wenn 120 ECTS-Punkte gemäss § 11 Abs. 3 erreicht wurden sowie alle Leistungsnachweise bestanden worden sind.
 
-<sup>4</sup> Die Lehrdiplomurkunde für die Vertiefung «Bilden und Vermitteln» richtet sich nach dem Anerkennungsreglement der EDK. Die Diplomurkunde enthält den Vermerk «Lehrdiplom für Maturitätsschulen, Fachrichtung Bildnerisches Gestalten».
+<sup>4</sup> Die Lehrdiplomurkunde für die Vertiefung «Kunstpädagogik» richtet sich nach dem Anerkennungsreglement der EDK. Die Diplomurkunde enthält den Vermerk «Lehrdiplom für Maturitätsschulen, Fachrichtung Bildnerisches Gestalten».
 
 <sup>5</sup> Zum Masterdiplom werden der Diplomzusatz und ein Notenblatt mit den Bewertungen der erbrachten Studienleistungen ausgestellt.
 
@@ -329,28 +329,35 @@ Als Leistungsnachweise gelten insbesondere:
 
 # H. Schlussbestimmungen
 
-###### § 29[^6]
+###### § 29[^7]
 
 ###### § 30 Inkrafttreten
 
 Die BSO tritt nach der Genehmigung durch den Fachhochschulrat am 1. November 2009 in Kraft.
 
-# I. Übergangsbestimmung zur Änderung vom 28. September 2011[^7]
+# I. Übergangsbestimmung zur Änderung vom 28. September 2011[^8]
 
-###### § 31[^7] Schwerpunkt Erwachsenenbildung
+###### § 31[^9]
 
-Für Studierende, die ihr Studium mit dem Schwerpunkt Erwachsenenbildung bis und mit Herbstsemester 2010/11 begonnen haben, gilt bis Ende Frühlingssemester 2013 weiterhin die BSO in der Fassung vom 26. August 2009.
+# J. Übergangsbestimmung zur Änderung vom 7. Mai 2014[^6]
 
-# J. Übergangsbestimmung zur Änderung vom 7. Mai 2014[^5]
-
-###### § 32[^5] Lehrdiplom für Maturitätsschulen
+###### § 32[^6] Lehrdiplom für Maturitätsschulen
 
 Studierende, die ihr Studium in der Vertiefung «Bilden und Vermitteln» vor dem Herbstsemester 2014/15 aufgenommen haben, schliessen dieses nach § 11 Abs. 3 in der Fassung vom 26. August 2009 und dem entsprechenden Ausbildungskonzept ab.
 
+# K. Übergangsbestimmung zur Änderung vom 20. Januar 2016[^10]
+
+###### § 33[^10] Vertiefungen «Ausstellen und Vermitteln» und «Publizieren und Vermitteln»
+
+Studierende, die ihr Studium in der Vertiefung «Ausstellen und Vermitteln» oder «Publizieren und Vermitteln» vor dem Herbstsemester 2016/17 begonnen haben, schliessen es spätestens bis im Frühlingssemester 2018 und mit einer Studienleistung von 90 ECTS-Punkten nach §§ 11 Abs. 2 und 28 Abs. 2 in der Fassung vom 26. August 2009 und dem entsprechenden Ausbildungskonzept ab.
+
 [^1]: OS 64, 605. Vom Fachhochschulrat genehmigt am 29. September 2009.
 [^2]: LS 414.262.
-[^3]: Fassung gemäss B vom 7. Mai 2014 (OS 69, 340; ABl 2014-06-13). In Kraft seit 15. September 2014.
-[^4]: Fassung gemäss B vom 28. September 2011 (OS 67, 40; ABl 2011, 3758). In Kraft seit 1. April 2012.
-[^5]: Eingefügt durch B vom 7. Mai 2014 (OS 69, 340; ABl 2014-06-13). In Kraft seit 15. September 2014.
-[^6]: Aufgehoben durch B vom 28. September 2011 (OS 67, 40; ABl 2011, 3758). In Kraft seit 1. April 2012.
-[^7]: Eingefügt durch B vom 28. September 2011 (OS 67, 40; ABl 2011, 3758). In Kraft seit 1. April 2012.
+[^3]: Fassung gemäss B vom 20. Januar 2016 (OS 71, 241; ABl 2016-04-29). In Kraft seit 1. September 2016.
+[^4]: Fassung gemäss B vom 7. Mai 2014 (OS 69, 340; ABl 2014-06-13). In Kraft seit 15. September 2014.
+[^5]: Fassung gemäss B vom 28. September 2011 (OS 67, 40; ABl 2011, 3758). In Kraft seit 1. April 2012.
+[^6]: Eingefügt durch B vom 7. Mai 2014 (OS 69, 340; ABl 2014-06-13). In Kraft seit 15. September 2014.
+[^7]: Aufgehoben durch B vom 28. September 2011 (OS 67, 40; ABl 2011, 3758). In Kraft seit 1. April 2012.
+[^8]: Eingefügt durch B vom 28. September 2011 (OS 67, 40; ABl 2011, 3758). In Kraft seit 1. April 2012.
+[^9]: Aufgehoben durch B vom 20. Januar 2016 (OS 71, 241; ABl 2016-04-29). In Kraft seit 1. September 2016.
+[^10]: Eingefügt durch B vom 20. Januar 2016 (OS 71, 241; ABl 2016-04-29). In Kraft seit 1. September 2016.
