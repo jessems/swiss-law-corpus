@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit der Ukraine (Ukraine-Verordnung)"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20160701-de-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20160901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit der Ukraine
 196.127.67
 
 (Ukraine-Verordnung)
-vom 25. Mai 2016 (Stand am 1. Juli 2016)
+vom 25. Mai 2016 (Stand am 1. September 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151 über
@@ -76,7 +76,7 @@ Diese Verordnung tritt am 1. Juli 2016 in Kraft und gilt bis zum 27. Februar 201
 Ukraine-Verordnung
 
 196.127.67
-Anhang
+Anhang2
 (Art. 1)
 
 Ausländische politisch exponierte Personen und
@@ -100,14 +100,17 @@ Borys Viktorovych KOLESNIKOV, geboren am 25. Oktober 1962, ehemaliger Infrastruk
 Yuriy Volodymyrovych KOLOBOV, geboren am 8. April 1973, ehemaliger Finanzminister
 Volodymyr Vasylovych KOZAK, geboren am 9. August 1959, ehemaliger Infrastrukturminister
 Olena Leonidivna LUKASH, geboren am 12. November 1976, ehemalige Justizministerin
-Mykola Volodymyrovych PRYSYAZHNYUK, geboren am 3. Januar 1960, ehemaliger
-Minister für Agrarpolitik und Nahrungsmittelindustrie
 Viktor Pavlovych PSHONKA, geboren am 6. Februar 1954, ehemaliger Generalstaatsanwalt
 Eduard Anatoliyovych STAVYTSKY, geboren am 4. Oktober 1972, ehemaliger
 Minister für Energiewirtschaft und Kohleindustrie
 Oleksandr (Aleksandr) Viktorovych YANUKOVYCH, geboren am 10. Juli 1973,
 Sohn des ehemaligen Präsidenten, Geschäftsmann
 Viktor Fedorovych YANUKOVYCH, geboren am 9. Juli 1950, ehemaliger Präsident
+2
+
+Bereinigt gemäss Ziff. I der V des EDA vom 27. Juli 2016, in Kraft seit 1. Sept. 2016
+(AS 2016 2929).
+
 3
 
 196.127.67

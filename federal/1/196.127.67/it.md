@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto dell'Ucraina (O-Ucraina)"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20160701-it-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20160901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 di blocco di valori patrimoniali nel contesto dell’Ucraina
 (O-Ucraina)
-del 25 maggio 2016 (Stato 1° luglio 2016)
+del 25 maggio 2016 (Stato 1° settembre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 30 della legge del 18 dicembre 20151 sui valori patrimoniali
@@ -76,7 +76,7 @@ La presente ordinanza di blocco entra in vigore il 1° luglio 2016 con effetto f
 O-Ucraina
 
 196.127.67
-Allegato
+Allegato2
 (art. 1)
 
 Persone politicamente esposte all’estero e persone loro vicine i
@@ -97,8 +97,6 @@ Borys Viktorovych KOLESNIKOV, nato il 25 ottobre 1962, ex ministro delle infrast
 Yuriy Volodymyrovych KOLOBOV, nato l’8 aprile 1973, ex ministro delle finanze
 Volodymyr Vasylovych KOZAK, nato il 9 agosto 1959, ex ministro delle infrastrutture
 Olena Leonidivna LUKASH, nata il 12 novembre 1976, ex ministra della giustizia
-Mykola Volodymyrovych PRYSYAZHNYUK, nato il 3 gennaio 1960, ex ministro
-della politica agraria e dell’industria alimentare
 Viktor Pavlovych PSHONKA, nato il 6 febbraio 1954, ex procuratore generale
 Eduard Anatoliyovych STAVYTSKY, nato il 4 ottobre 1972, ex ministro dell’energia
 e dell’industria del carbone
@@ -111,6 +109,11 @@ Vitaliy Yuriyovych ZAKHARCHENKO, nato il 20 gennaio 1963, ex ministro
 dell’interno
 Oleksii Mykolayovych AZAROV, figlio dell’ex primo ministro Azarov
 Serhiy Vitaliyovych KURCHENKO, nato il 21 settembre 1985, imprenditore
+2
+
+Aggiornato dal n. I dell’O del DFAE del 27 lug. 2016, in vigore dal 1° set. 2016
+(RU 2016 2929).
+
 3
 
 196.127.67
