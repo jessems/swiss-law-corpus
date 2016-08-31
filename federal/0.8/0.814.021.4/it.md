@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 3 dicembre 1999"
 lang: "it"
-version: "2014-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20140626/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20140626-it-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20160901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 26 giugno 2014)
+(Stato 1° settembre 2016)
 
 Art. 1
 
@@ -53,14 +53,15 @@ Tuttavia, onde soddisfare il fabbisogno nazionale di base delle Parti operanti a
 del paragrafo 1 dell’articolo 5, il livello calcolato di produzione di una Parte può
 superare fino ad un massimo del 15 per cento il suo livello calcolato di produzione
 delle sostanze controllate appartenenti al gruppo I dell’Allegato C di cui più sopra.
+
 RU 2003 3294; FF 2002 906
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
-2
+Dal testo originale francese.
 RU 2003 3287
-3
 RS 0.814.021
+
+1
+2
+3
 
 1
 
@@ -104,16 +105,17 @@ degli Allegati C ed E sono sostituite da: Allegati A, B, C, ed E
 I. Articolo 4 paragrafo 8
 Al paragrafo 8 dell’articolo 4 del Protocollo, le parole: articoli che vanno da 2A a 2E,
 articoli 2G e 2H sono sostituite da: articoli che vanno da 2A a 2I
-J. Articolo 5 paragrafo 4
-Al paragrafo 4 dell’articolo 5 del Protocollo, le parole: articoli che vanno da 2A a 2H
-sono sostituite da: articoli che vanno da 2A a 2I
+
 2
+
+Sostanze che impoveriscono lo strato d’ozono.
+Em. del 1999 al Prot. di Montreal
 
 0.814.021.4
 
-Sostanze che impoveriscono lo strato d’ozono.
-Emendamento del 1999 al Prot. di Montreal
-
+J. Articolo 5 paragrafo 4
+Al paragrafo 4 dell’articolo 5 del Protocollo, le parole: articoli che vanno da 2A a 2H
+sono sostituite da: articoli che vanno da 2A a 2I
 K. Articolo 5 paragrafi 5 e 6
 Ai paragrafi 5 e 6 dell’articolo 5 del Protocollo, le parole: articoli che vanno da 2A a
 2E sono sostituite da: articoli che vanno da 2A a 2E e articolo 2I
@@ -144,6 +146,13 @@ All’articolo 17 del Protocollo, le parole: articoli che vanno da 2A a 2H saran
 sostituite da: articoli che vanno da 2A a 2I
 R. Allegato C
 All’Allegato C del Protocollo è aggiunto il seguente gruppo:
+
+3
+
+0.814.021.4
+
+Protezione dell’equilibrio ecologico
+
 Gruppo
 
 Sostanza
@@ -162,13 +171,7 @@ bromoclorometano
 
 Gruppo III
 CH2BrCl
-
-3
-
-0.814.021.4
 Art. 2
-
-Protezione dell’equilibrio ecologico
 
 Collegamenti con l’emendamento del 1997
 
@@ -200,9 +203,9 @@ approvazione.
 0.814.021.4
 
 Sostanze che impoveriscono lo strato d’ozono.
-Emendamento del 1999 al Prot. di Montreal
+Em. del 1999 al Prot. di Montreal
 
-Campo d’applicazione il 26 giugno 20144
+Campo d’applicazione il 1° settembre 20164
 Stati partecipanti
 
 Ratifica
@@ -245,8 +248,6 @@ Canada
 Capo Verde
 Ceca, Repubblica
 Centrafricana, Repubblica
-Ciad
-Cile
 
 17 giugno
 25 maggio
@@ -283,8 +284,6 @@ Cile
 30 novembre
 9 maggio
 29 maggio
-2 gennaio
-3 maggio
 
 4
 
@@ -325,8 +324,6 @@ Entrata in vigore
 2011
 2001
 2008
-2013
-2000
 
 15 settembre
 23 agosto
@@ -363,8 +360,6 @@ Entrata in vigore
 28 febbraio
 25 febbraio
 27 agosto
-2 aprile
-25 febbraio
 
 2004
 2006
@@ -401,11 +396,9 @@ Entrata in vigore
 2012
 2002
 2008
-2013
-2002
 
 RU 2003 3294, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723, 2010 1465,
-2011 831, 2012 1569, 2013 405 1331 e 2014 2265.
+2011 831, 2012 1569, 2013 405 1331, 2014 2265 e 2016 3259.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -422,6 +415,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Ciad
+Cile
 Cina
 Hong Kong
 Macao
@@ -461,103 +458,79 @@ Gibuti
 Giordania
 Grecia
 Grenada
-Guatemala
-Guinea
-Guinea equatoriale
-Guinea-Bissau
 
-19 maggio
-19 maggio
-19 maggio
-2 settembre
-15 settembre
-2 dicembre
-19 ottobre
-23 marzo
-13 dicembre
-9 gennaio
-28 giugno
-1° dicembre
-25 aprile
-12 settembre
-24 settembre
-7 marzo
-1° ottobre
-31 gennaio
-6 marzo
-13 novembre
-16 febbraio
-5 luglio
-22 dicembre
-25 novembre
-19 febbraio
-23 maggio
-18 giugno
-25 luglio
-4 dicembre
-30 aprile
-8 aprile
-28 ottobre
-8 agosto
-24 settembre
-30 agosto
-6 febbraio
-1° febbraio
-27 gennaio
-12 gennaio
-21 gennaio
-28 febbraio
-11 luglio
-12 novembre
-
-6
-
-Entrata in vigore
-
-2010
-2010
-2010
-2004
-2006 A
-2002 A
-2001 A
-2005 A
-2001 A
-2004
-2012
-2008
-2002
-2005
-2003
-2006 A
-2009
-2013 A
-2009
-2007 A
-2005 A
-2005 A
-2003
-2009
-2007 A
-2006
-2001
-2003
-2000 A
-2008
-2011 A
-2002
-2005 A
-2003 A
-2002
+2 gennaio
 2013
-2001
-2006
-2004 A
-2002 A
-2012 A
+3 maggio
+2000
+19 maggio
+2010
+19 maggio
+2010
+19 maggio
+2010
+2 settembre 2004
+15 settembre 2006 A
+2 dicembre 2002 A
+19 ottobre
+2001 A
+23 marzo
+2005 A
+13 dicembre 2001 A
+9 gennaio
+2004
+28 giugno
+2012
+1° dicembre 2008
+25 aprile
+2002
+12 settembre 2005
+24 settembre 2003
+7 marzo
+2006 A
+1° ottobre
+2009
+31 gennaio
+2013 A
+6 marzo
+2009
+13 novembre 2007 A
+16 febbraio
+2005 A
+5 luglio
+2005 A
+22 dicembre 2003
+25 novembre 2009
+19 febbraio
 2007 A
-2002 A
+23 maggio
+2006
+18 giugno
+2001
+25 luglio
+2003
+4 dicembre 2000 A
+30 aprile
+2008
+8 aprile
+2011 A
+28 ottobre
+2002
+8 agosto
+2005 A
+24 settembre 2003 A
+30 agosto
+2002
+6 febbraio
+2013
+1° febbraio 2001
+27 gennaio
+2006
+12 gennaio
+2004 A
 
+2 aprile
+25 febbraio
 17 agosto
 17 agosto
 17 agosto
@@ -597,11 +570,11 @@ Entrata in vigore
 25 febbraio
 27 aprile
 11 aprile
-21 aprile
-28 maggio
-9 ottobre
-10 febbraio
 
+6
+
+2013
+2002
 2010
 2010
 2010
@@ -641,15 +614,11 @@ Entrata in vigore
 2002
 2006
 2004
-2002
-2012
-2007
-2003
 
 0.814.021.4
 
 Sostanze che impoveriscono lo strato d’ozono.
-Emendamento del 1999 al Prot. di Montreal
+Em. del 1999 al Prot. di Montreal
 
 Stati partecipanti
 
@@ -658,6 +627,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guatemala
+Guinea
+Guinea equatoriale
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -671,6 +644,7 @@ Isole Cook
 Isole Marshall
 Israele
 Italia
+Kazakistan
 Kenya
 Kirghizistan
 Kiribati
@@ -692,16 +666,13 @@ Maldive
 Mali
 Malta
 Marocco
+Mauritania
 Maurizio
-Messico
-Micronesia
-Moldova
-Monaco
-Mongolia
-Montenegro
-Mozambico
-Myanmar
 
+21 gennaio
+28 febbraio
+11 luglio
+12 novembre
 2 giugno
 8 ottobre
 14 settembre
@@ -715,6 +686,7 @@ Myanmar
 19 maggio
 15 aprile
 22 ottobre
+19 settembre
 9 ottobre
 5 ottobre
 9 agosto
@@ -736,18 +708,15 @@ Myanmar
 25 marzo
 22 dicembre
 19 settembre
+4 dicembre
 24 marzo
-12 settembre
-27 novembre
-5 dicembre
-3 aprile
-24 giugno
-23 ottobre
-11 novembre
-30 gennaio
 
 Entrata in vigore
 
+2002 A
+2012 A
+2007 A
+2002 A
 2008
 2013 A
 2007 A
@@ -761,6 +730,7 @@ Entrata in vigore
 2004 A
 2004
 2004
+2014
 2013
 2005
 2004 A
@@ -782,16 +752,13 @@ Entrata in vigore
 2004
 2003
 2012
+2014
 2003
-2007
-2001 A
-2006 A
-2003
-2008
-2006 S
-2010 A
-2012 A
 
+21 aprile
+28 maggio
+9 ottobre
+10 febbraio
 31 agosto
 6 gennaio
 13 dicembre
@@ -805,6 +772,7 @@ Entrata in vigore
 17 agosto
 14 luglio
 20 gennaio
+18 dicembre
 7 gennaio
 3 gennaio
 7 novembre
@@ -826,16 +794,13 @@ Entrata in vigore
 23 giugno
 21 marzo
 18 dicembre
+4 marzo
 22 giugno
-11 dicembre
-25 febbraio
-5 marzo
-2 luglio
-22 settembre
-3 giugno
-9 febbraio
-29 aprile
 
+2002
+2012
+2007
+2003
 2008
 2014
 2007
@@ -849,6 +814,7 @@ Entrata in vigore
 2004
 2004
 2005
+2014
 2014
 2006
 2004
@@ -870,15 +836,9 @@ Entrata in vigore
 2004
 2004
 2012
+2015
 2003
-2007
-2002
-2007
-2003
-2008
-2006
-2011
-2012
+
 7
 
 0.814.021.4
@@ -892,6 +852,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Messico
+Micronesia
+Moldova
+Monaco
+Mongolia
+Montenegro
+Mozambico
+Myanmar
 Namibia
 Nauru
 Nepal
@@ -903,7 +871,7 @@ Norvegia
 Nuova Zelanda
 Tokelau
 Oman
-Paesi Bassia*
+Paesi Bassi a*
 Pakistan
 Palau
 Panama
@@ -914,6 +882,7 @@ Polonia
 Portogallo
 Qatar
 Regno Unito
+Gibilterra
 Romania
 Ruanda
 Russia
@@ -924,18 +893,15 @@ Salomone, Isole
 Samoa
 San Marino
 Santa Sede*
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore
-Siria
-Slovacchia
-Slovenia
-Somalia
-Spagna
 
+12 settembre
+27 novembre
+5 dicembre
+3 aprile
+24 giugno
+23 ottobre
+11 novembre
+30 gennaio
 1° ottobre
 10 settembre
 18 maggio
@@ -958,6 +924,7 @@ Spagna
 8 maggio
 29 gennaio
 12 ottobre
+5 agosto
 17 novembre
 7 gennaio
 14 dicembre
@@ -968,22 +935,19 @@ Spagna
 4 ottobre
 23 aprile
 5 maggio
-19 novembre
-26 agosto
-8 ottobre
-22 marzo
-29 agosto
-10 gennaio
-11 maggio
-22 maggio
-23 gennaio
-1° agosto
-19 febbraio
 
 8
 
 Entrata in vigore
 
+2007
+2001 A
+2006 A
+2003
+2008
+2006 S
+2010 A
+2012 A
 2007
 2004 A
 2012 A
@@ -1006,6 +970,7 @@ Entrata in vigore
 2006
 2009
 2001
+2014
 2005
 2004 A
 2005
@@ -1016,18 +981,15 @@ Entrata in vigore
 2001
 2009 A
 2008 A
-2001 A
-2002 A
-2003
-2005 A
-2001 A
-2007 A
-2012 A
-2002
-2003
-2001 A
-2002
 
+11 dicembre
+25 febbraio
+5 marzo
+2 luglio
+22 settembre
+3 giugno
+9 febbraio
+29 aprile
 30 dicembre
 9 dicembre
 16 agosto
@@ -1050,6 +1012,7 @@ Entrata in vigore
 6 agosto
 29 aprile
 25 febbraio
+5 agosto
 15 febbraio
 6 aprile
 14 marzo
@@ -1060,18 +1023,15 @@ Entrata in vigore
 25 febbraio
 22 luglio
 3 agosto
-25 febbraio
-24 novembre
-6 gennaio
-20 giugno
-25 febbraio
-10 aprile
-9 agosto
-20 agosto
-23 aprile
-25 febbraio
-20 maggio
 
+2007
+2002
+2007
+2003
+2008
+2006
+2011
+2012
 2007
 2004
 2012
@@ -1094,6 +1054,7 @@ Entrata in vigore
 2006
 2009
 2002
+2014
 2006
 2004
 2006
@@ -1104,22 +1065,11 @@ Entrata in vigore
 2002
 2009
 2008
-2002
-2002
-2004
-2005
-2002
-2007
-2012
-2002
-2003
-2002
-2002
 
 0.814.021.4
 
 Sostanze che impoveriscono lo strato d’ozono.
-Emendamento del 1999 al Prot. di Montreal
+Em. del 1999 al Prot. di Montreal
 
 Stati partecipanti
 
@@ -1128,6 +1078,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria
+Slovacchia
+Slovenia
+Somalia
+Spagna*
 Sri Lanka
 Stati Uniti
 Sudafrica
@@ -1158,9 +1119,18 @@ Vanuatu
 Venezuela
 Vietnam
 Yemen
-Zambia
-Zimbabwe
 
+19 novembre
+26 agosto
+8 ottobre
+22 marzo
+29 agosto
+10 gennaio
+11 maggio
+22 maggio
+23 gennaio
+1° agosto
+19 febbraio
 27 novembre
 1° ottobre
 11 novembre
@@ -1191,11 +1161,20 @@ Zimbabwe
 22 dicembre
 3 dicembre
 13 ottobre
-11 ottobre
-1° marzo
 
 Entrata in vigore
 
+2001 A
+2002 A
+2003
+2005 A
+2001 A
+2007 A
+2012 A
+2002
+2003
+2001 A
+2002
 2002
 2003
 2004 A
@@ -1226,9 +1205,18 @@ Entrata in vigore
 2006
 2004
 2009 A
-2007 A
-2012 A
 
+25 febbraio
+24 novembre
+6 gennaio
+20 giugno
+25 febbraio
+10 aprile
+9 agosto
+20 agosto
+23 aprile
+25 febbraio
+20 maggio
 25 febbraio
 30 dicembre
 9 febbraio
@@ -1259,9 +1247,18 @@ Entrata in vigore
 22 marzo
 3 marzo
 11 gennaio
-9 gennaio
-30 maggio
 
+2002
+2002
+2004
+2005
+2002
+2007
+2012
+2002
+2003
+2002
+2002
 2003
 2003
 2005
@@ -1292,22 +1289,42 @@ Entrata in vigore
 2007
 2005
 2010
-2008
-2012
-
-*
-
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Al Regno in Europa.
 
 9
 
 0.814.021.4
 
-10
-
 Protezione dell’equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Zambia
+Zimbabwe
+
+11 ottobre
+1° marzo
+
+Entrata in vigore
+
+2007 A
+2012 A
+
+9 gennaio
+30 maggio
+
+2008
+2012
+
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Al Regno in Europa.
+
+10
