@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/113558/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/113564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die deutschsprachige Pädagogische Hochschule (PHV)
-vom 13.04.2005 (Stand 01.08.2016)
+vom 13.04.2005 (Stand 01.09.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 5 Absatz 4, 19 Absatz 2, 20 Absatz 6, 21 Absatz 2, 22 Ab satz 4, 23 Absatz 4, 24 Absatz 2, 25 Absatz 2, 26 Absatz 2, 27 Absatz 2, 30 Ab satz 4, 31 Absatz 4, 41 Absatz 3, 42 Absatz 4, 53 Absatz 4, 54 Absatz 3, 56 Ab satz 3, 57 Absatz 4, 61 Absatz 1 Buchstabe b und Absätze 2 und 4 des Geset zes vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG1)),
@@ -319,8 +319,24 @@ Art. 15a *
 
 Art. 15b * Befristung
 1
-Für Dozentinnen und Dozenten, deren Anstellung durch Drittmittel oder befristete Mittel finanziert wird, gilt Artikel 16a Absatz 2 des Personalgesetzes vom
-16. September 2004 (Personalgesetz, PG1)) nicht.
+Für Dozentinnen und Dozenten gilt Artikel 16a Absatz 2 des Personalgesetzes vom 16. September 2004 (PG)1) nicht. *
+2
+
+Befristet angestellte Dozentinnen und Dozenten, die länger als fünf Jahre
+ohne Unterbruch an der Pädagogischen Hochschule angestellt sind, haben bei
+einer unverschuldeten Auflösung des Arbeitsverhältnisses Anspruch auf besondere Renten gemäss Artikel 33 PG. Die Artikel 33 bis 35 PG sind sinngemäss
+anwendbar. *
+3
+
+Die Dauer der Anstellung als Assistentin oder Assistent sowie als Praxislehrkraft wird nicht an die Anstellungsdauer gemäss Absatz 2 angerechnet. *
+4
+
+Einer unverschuldeten Auflösung des Arbeitsverhältnisses gemäss Absatz 2
+ist die Beendigung des befristeten Arbeitsverhältnisses durch Zeitablauf gleichgestellt. *
+6
+
+Die Pädagogische Hochschule vergütet der zuständigen Vorsorgeeinrichtung
+die aus den besonderen Rentenansprüchen nach Absatz 2 anfallenden Mehrleistungen und Mindereinnahmen sowie den damit verbundenen administrativen Aufwand. *
 Art. 16
 Beendigung des Dienstverhältnisses
 1
@@ -334,6 +350,15 @@ Zeitpunkt des Rücktritts
 1
 Die Dozentinnen und Dozenten treten in der Regel spätestens auf Ende des
 Semesters zurück, in dem sie ihr 65. Altersjahr vollenden.
+
+1)
+
+BSG 153.01
+
+436.911
+
+8
+
 2
 
 Die Anstellungsbehörde kann in begründeten Fällen den Rücktritt auf Ende
@@ -354,15 +379,6 @@ der Pädagogischen Hochschule liegen.
 3
 
 Zuständig für die Gewährung von Forschungs- und Bildungsurlauben für Dozentinnen und Dozenten ist die Rektorin oder der Rektor.
-
-1)
-
-BSG 153.01
-
-436.911
-
-8
-
 4
 
 Die Institutsleiterin oder der Institutsleiter koordiniert die Urlaubsgesuche der
@@ -390,6 +406,11 @@ geplanten Vorhaben zu geben.
 
 Nach Ablauf des Urlaubs ist der Rektorin oder dem Rektor schriftlich darüber
 Bericht zu erstatten.
+
+9
+
+436.911
+
 Art. 21
 4. Voraussetzungen
 1
@@ -417,11 +438,6 @@ Jahre vor Erreichen der Altersgrenze anzutreten.
 
 Ausnahmsweise und aus wichtigen Gründen kann von den Voraussetzungen
 gemäss Absatz 1 abgewichen werden.
-
-9
-
-436.911
-
 Art. 22
 5. Stellvertretung
 1
@@ -447,14 +463,21 @@ zwei Jahren nach Bezug des Urlaubs aus dem Kantonsdienst aus, ist das während d
 wie folgt zurückzuzahlen: *
 a
 b
-c
 
 bei Austritt während des Urlaubs: 100 Prozent,
 bei Austritt im ersten Jahr nach dem Urlaub: 50 Prozent,
+
+436.911
+
+10
+
+c
+
 bei Austritt im zweiten Jahr nach dem Urlaub: 25 Prozent.
-2
 Die Rückzahlungsverpflichtung gilt nicht bei Tod oder Invalidität der Dozentin
 oder des Dozenten.
+2
+
 3
 
 Bedeutet die Rückzahlungsverpflichtung für die Dozentin oder den Dozenten
@@ -466,21 +489,15 @@ Nebenbeschäftigungen
 Folgende Nebenbeschäftigungen innerhalb des Fachgebiets einer Dozentin
 oder eines Dozenten sind nicht bewilligungspflichtig:
 a
-b
-c
 
 Lehraufträge an anderen schweizerischen Hochschulen bis zu zwei Lektionen pro Woche,
+b
 Lehraufträge an anderen schweizerischen Schulen bis zu zwei Lektionen
 pro Woche,
+c
 gelegentliche Lehrverpflichtungen in der Weiterbildung ausserhalb der
 Pädagogischen Hochschule,
-
-436.911
-
-10
-
 d
-
 gelegentlich ausgeübte Tätigkeiten im Dienstleistungsbereich wie Vorträge, wissenschaftliche Publikationen, Tätigkeit als Prüfungsexpertin oder
 Prüfungsexperte sowie Mitarbeit in wissenschaftlichen, künstlerischen und
 fachspezifischen Gremien ausserhalb der Pädagogischen Hochschule.
@@ -506,6 +523,11 @@ Anforderungen
 1
 Die Anstellung als Oberassistentin oder als Oberassistent setzt ein Doktorat
 voraus.
+
+11
+
+436.911
+
 2
 
 Die Anstellung als wissenschaftliche Assistentin oder als wissenschaftlicher
@@ -523,22 +545,16 @@ Assistentinnen und wissenschaftliche Assistenten
 Die Oberassistentinnen und Oberassistenten sowie die wissenschaftlichen
 Assistentinnen und wissenschaftlichen Assistenten können insbesondere eingesetzt werden für
 a
-b
-c
-d
 
 die Unterstützung bei der Vorbereitung, Durchführung und Auswertung
 von Lehrveranstaltungen,
+b
 die Durchführung von parallel geführten Lehrveranstaltungen,
+c
 die Mitarbeit in Forschungs- und Entwicklungsprojekten,
+d
 Aufträge im Bereich Dienstleistung.
-
-11
-
-436.911
-
 2
-
 Sie verfolgen in der Regel zugleich ihre eigenen wissenschaftlichen Arbeiten,
 namentlich Dissertation oder Habilitation.
 3
@@ -566,6 +582,11 @@ Dauer der Anstellung
 Die Dauer der Anstellung als Oberassistentin oder Oberassistent sowie als
 wissenschaftliche Assistentin oder wissenschaftlicher Assistent ist auf jeweils
 höchstens sechs Jahre befristet.
+
+436.911
+
+12
+
 2
 
 Die Gesamtdauer der Anstellungen als Oberassistentin oder Oberassistent
@@ -578,8 +599,7 @@ Die Dauer der Anstellung als Hilfsassistentin oder Hilfsassistent beträgt
 höchstens fünf Jahre. *
 Art. 30a * Befristung
 1
-Für Assistentinnen und Assistenten, deren Anstellung durch Drittmittel oder
-befristete Mittel finanziert wird, gilt Artikel 16a Absatz 2 PG nicht.
+Für Assistentinnen und Assistenten gilt Artikel 16a Absatz 2 PG nicht. *
 Art. 31
 Beendigung des Dienstverhältnisses
 1
@@ -590,10 +610,6 @@ b
 
 bei einer Anstellungsdauer bis zu einem Jahr: ein Monat,
 bei einer Anstellungsdauer von mehr als einem Jahr: zwei Monate.
-
-436.911
-
-12
 
 3.4 Praxislehrkräfte
 Art. 32
@@ -620,6 +636,11 @@ Personalgesetzgebung eingereiht.
 
 Praxislehrkräften mit Grundauftrag wird für die vollzeitliche Betreuung einer
 oder eines Studierenden eine Entschädigung von 350 Franken pro Praktikumswoche ausgerichtet.
+
+13
+
+436.911
+
 3
 
 Für die gleichzeitige Betreuung von mehr als einer oder einem Studierenden
@@ -639,11 +660,6 @@ Grundsatz
 1
 Wer an der Pädagogischen Hochschule studieren und Prüfungen ablegen
 will, muss die Zulassungsvoraussetzungen erfüllen und immatrikuliert sein.
-
-13
-
-436.911
-
 Art. 35 *
 Vorschulstufe und Primarstufe *
 1
@@ -668,6 +684,10 @@ Sie bedürfen der Genehmigung der Erziehungsdirektion. *
 
 …*
 
+436.911
+
+14
+
 Art. 35a * Sekundarstufe I
 1
 Zum Studium der Sekundarstufe I wird zugelassen, wer über eine der folgenden Vorbildungen verfügt:
@@ -691,11 +711,6 @@ Zum Studium der Sekundarstufe II wird zugelassen, wer mindestens über
 einen universitären Zwischenabschluss in den auf die Ausbildung bezogenen
 Fächern oder, in Bereichen, in welchen kein universitäres Studium möglich ist,
 mindestens über einen Zwischenabschluss einer Fachhochschule verfügt. *
-
-436.911
-
-14
-
 2
 
 Vor der Diplomierung an der Pädagogischen Hochschule muss der Abschluss
@@ -718,6 +733,11 @@ muss dieses weitere Fach im Fachstudium als Nebenfach bzw. Minor im Umfang von m
 
 Über die Anerkennung der Gleichwertigkeit eines Diploms gemäss Absatz 2
 entscheidet die Rektorin oder der Rektor. *
+
+15
+
+436.911
+
 Art. 37 *
 Schulische Heilpädagogik *
 1
@@ -740,11 +760,6 @@ Art. 38a * Zulassung nach endgültigem Ausschluss
 Nach Ablauf einer Karenzfrist von zwei Jahren seit dem endgültigen Ausschluss gemäss Artikel 27a PHG von einer anderen Hochschule kann zum gleichen Studiengang zugelassen werden, wer nachweisen kann, dass sie oder er
 die Defizite, die zum Ausschluss geführt haben, in der Zwischenzeit behoben
 hat. *
-
-15
-
-436.911
-
 2
 
 Eine sofortige Zulassung ist möglich, wenn der Ausschluss von der anderen
@@ -769,6 +784,11 @@ Der Regierungsrat kann auf Antrag des Schulrats unter den Voraussetzungen
 von Absatz 1 sowie Artikel 30 Absatz 2 PHG die Anzahl Studienplätze für den
 entsprechenden Studiengang festlegen und beschliessen, dass Studienanwärterinnen und Studienanwärter für die Zulassung zu jenem Studiengang eine
 Eignungsabklärung absolvieren müssen.
+
+436.911
+
+16
+
 Art. 40
 Eignungsabklärung
 1
@@ -790,13 +810,7 @@ c
 12 000 Franken für die Präsidentin oder den Präsidenten,
 6000 Franken für die Vizepräsidentin oder den Vizepräsidenten,
 2400 Franken für die übrigen stimmberechtigten Mitglieder, die nicht Mitarbeiterinnen oder Mitarbeiter der Pädagogischen Hochschule sind.
-
-436.911
-
-16
-
 3
-
 Die Taggelder und Entschädigungen werden aus den ordentlichen Mitteln der
 Pädagogischen Hochschule entrichtet.
 4
@@ -820,10 +834,16 @@ Die Rekurskommission setzt sich zusammen aus
 a
 b
 c
+1)
 
 drei Dozentinnen oder Dozenten,
 einer weiteren Mitarbeiterin oder einem weiteren Mitarbeiter,
 einer Studentin oder einem Studenten.
+BSG 152.256
+
+17
+
+436.911
 
 Art. 44
 Beschlussfähigkeit und Beschlussfassung
@@ -841,14 +861,6 @@ Art. 45
 Reglement
 1
 Der Schulrat erlässt ein Reglement über die Rekurskommission, welches insbesondere deren Arbeitsweise regelt und von der Erziehungsdirektion genehmigt wird.
-
-1)
-
-BSG 152.256
-
-17
-
-436.911
 
 8 Planung, Steuerung und Finanzierung *
 8.1 Hochschulplanung *
@@ -880,6 +892,11 @@ mit der Pädagogischen Hochschule.
 
 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 48e
 Absätze 2 und 3 bestimmt.
+
+436.911
+
+18
+
 4
 
 Zur Beurteilung der Zielerreichung werden im Leistungsauftrag Indikatoren
@@ -895,11 +912,6 @@ Die Erziehungsdirektion erlässt in den Bereichen Weiterbildung sowie Dienstleis
 
 Dieser wird in der Regel für einen Zeitraum von vier Jahren beschlossen,
 kann jedoch jährlich den aktuellen Bedürfnissen angepasst werden.
-
-436.911
-
-18
-
 3
 
 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 48e
@@ -925,6 +937,11 @@ Der Geschäftsbericht wird dem Grossen Rat zur Kenntnis gebracht, zusammen mit d
 Art. 48a * Tätigkeitsschwerpunkte
 1
 Die Tätigkeitsschwerpunkte im Geschäftsbericht der Pädagogischen Hochschule umfassen eine Übersicht über generelle Entwicklungen sowie über prägende Ereignisse im Berichtsjahr.
+
+19
+
+436.911
+
 Art. 48b * Jahresrechnung
 1
 Die Jahresrechnung der Pädagogischen Hochschule besteht aus Bilanz, Erfolgsrechnung, Geldflussrechnung und einem Anhang.
@@ -940,10 +957,6 @@ der Erziehungsdirektion nach Massgabe der gesamtstaatlichen Prozesse vorgegebene
 
 Die Erziehungsdirektion legt dem Regierungsrat die Jahresrechnung mit dem
 Bericht der Finanzkontrolle zur Genehmigung vor.
-
-19
-
-436.911
 
 8.1b.2 Leistungsbericht und Zwischenberichte *
 Art. 48c *
@@ -973,6 +986,11 @@ Die Erziehungsdirektion erstattet dem Regierungsrat im Rahmen der Genehmigung de
 5
 
 Der Regierungsrat führt mit der Pädagogischen Hochschule in der Regel jährlich ein Gespräch über bildungspolitische Herausforderungen und Schwerpunkte.
+
+436.911
+
+20
+
 6
 
 Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen sicher.
@@ -984,17 +1002,12 @@ Der Regierungsrat beschliesst den jährlichen Kantonsbeitrag an die
 Pädagogische Hochschule.
 2
 
+Der jährliche Kantonsbeitrag umfasst
+
 a
 
-Der jährliche Kantonsbeitrag umfasst
 eine Abgeltung für die Grundausbildung, deren Bemessung auf der Anzahl der Studierenden und den gesamtschweizerischen Durchschnittskosten der Studiengänge basiert, sowie
-
-436.911
-
-20
-
 b
-
 eine pauschale Abgeltung für die Bereiche Weiterbildung sowie Dienstleistungen für Lehrpersonen und Schulleitungen, deren Bemessung sich an
 den zu erwartenden Kosten der im Leistungsauftrag der Erziehungsdirektion vorgeschriebenen Weiterbildungs- und Dienstleistungsangebote orientiert.
 3
@@ -1025,6 +1038,11 @@ Art. 48g * Grundsätze der Rechnungslegung
 1
 Die Pädagogische Hochschule führt eine eigene Rechnung. Diese beinhaltet
 eine Finanzbuchhaltung und eine Betriebsbuchhaltung.
+
+21
+
+436.911
+
 2
 
 Die Finanzbuchhaltung entspricht dem Rechnungslegungsstandard SWISS
@@ -1040,18 +1058,6 @@ Stichtag des Abschlusses ist der 31. Dezember.
 
 Die Pädagogische Hochschule erarbeitet ein Handbuch zur Rechnungslegung, das von der Finanzkontrolle zu prüfen und von der Erziehungsdirektion
 zu genehmigen ist.
-1)
-
-2)
-
-Swiss Generally Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung
-SWISS GAAP FER; zu beziehen bei: http://www.verlagskv.ch/ (Webshop).
-Zu beziehen bei der Schweizerischen Konferenz der Rektorinnen und Rektoren der Pädagogischen Hochschulen (COHEP), Thunstrasse 43a, 3005 Bern; http://www.cohep.ch/.
-
-21
-
-436.911
-
 Art. 48h * Liquiditätsmanagement
 1
 Der Kanton stellt die Liquidität der Pädagogischen Hochschule sicher.
@@ -1084,6 +1090,17 @@ Die Gehaltsadministration der Pädagogischen Hochschule erfolgt mittels Personal
 
 Der Kanton und die Pädagogische Hochschule schliessen einen Vertrag über
 die zu erbringenden Leistungen sowie über ihre Rechte und Pflichten ab.
+1)
+
+2)
+
+Swiss Generally Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung
+SWISS GAAP FER; zu beziehen bei: http://www.verlagskv.ch/ (Webshop).
+Zu beziehen bei der Schweizerischen Konferenz der Rektorinnen und Rektoren der Pädagogischen Hochschulen (COHEP), Thunstrasse 43a, 3005 Bern; http://www.cohep.ch/.
+
+436.911
+
+22
 
 8.1e Liegenschaften *
 Art. 48l *
@@ -1096,11 +1113,6 @@ Sie legt im Rahmen des Controllingverfahrens Rechenschaft über den Flächenkons
 
 Das Amt für Hochschulen prüft die Entwicklungsplanung und beantragt dem
 Amt für Grundstücke und Gebäude die Bereitstellung der notwendigen räumlichen Infrastruktur.
-
-436.911
-
-22
-
 4
 
 Die Pädagogische Hochschule teilt dem Amt für Hochschulen sowie dem Amt
@@ -1137,6 +1149,11 @@ Art. 51
 3. Prüfungsgebühren
 1
 Die Prüfungsgebühren für einen Studiengang, der ohne Prüfungswiederholungen absolviert wird, dürfen den Gesamtbetrag von 500 Franken nicht übersteigen.
+
+23
+
+436.911
+
 2
 
 Die Gebühren für die einzelnen Prüfungen werden in den Studienreglementen
@@ -1157,11 +1174,6 @@ Die Gebühr für die Anmeldung zum Vorbereitungskurs beträgt 100 Franken.
 
 Die Gebühr für den Vorbereitungskurs für Grundausbildungen beträgt 750
 Franken pro Semester. *
-
-23
-
-436.911
-
 3
 
 Für Personen mit ausserkantonalem oder ausländischem stipendienrechtlichen Wohnsitz beträgt die Gebühr für den Vorbereitungskurs für Grundausbildungen 3500 Franken pro Semester. *
@@ -1187,6 +1199,16 @@ Auskultantinnen und Auskultanten
 Auskultantinnen und Auskultanten sind interessierte Personen, die einzelne
 Veranstaltungen der Grundausbildungen besuchen. Sie entrichten 50 Franken
 pro Semesterwochenstunde, maximal aber 750 Franken pro Semester. *
+1)
+2)
+
+Rechtssammlung der EDK, Ziffer 4.2.2.3
+Rechtssammlung der EDK, Ziffer 4.2.2.4
+
+436.911
+
+24
+
 Art. 56
 Weiterbildung der Lehrkräfte
 1
@@ -1201,16 +1223,6 @@ Dienstleistungen im Bereich Bildungsmedien
 1
 Der Schulrat regelt die Gebühren für die Inanspruchnahme von Dienstleistungen im Bereich Bildungsmedien. Das Reglement bedarf der Genehmigung der
 Erziehungsdirektion.
-1)
-2)
-
-Rechtssammlung der EDK, Ziffer 4.2.2.3
-Rechtssammlung der EDK, Ziffer 4.2.2.4
-
-436.911
-
-24
-
 Art. 58
 Abgabe für soziale und kulturelle Einrichtungen
 1
@@ -1235,6 +1247,10 @@ Für besondere Leistungen ausserhalb des ordentlichen Immatrikulationsoder Beurl
 
 Die Rektorin oder der Rektor legt die Gebühr in einem Reglement fest.
 
+25
+
+436.911
+
 Art. 59
 Gebührenbefreiung
 1
@@ -1247,10 +1263,6 @@ Art. 59a *
 1
 Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 59 PHG ein Reglement, welches der Erziehungsdirektion jeweils
 zur Kenntnis zu bringen ist.
-
-25
-
-436.911
 
 8a Disziplinarrecht *
 Art. 59b *
@@ -1281,9 +1293,15 @@ oder der zuständige Institutsleiter der fehlbaren Person einen Verweis erteilen
 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der Wissenschaft kann die
 Rektorin oder der Rektor
 a
-b
 
 einen Verweis erteilen,
+
+436.911
+
+26
+
+b
+
 den Ausschluss von einzelnen Lehrveranstaltungen sowie von der Benützung einzelner Einrichtungen der Pädagogischen Hochschule für die Dauer von einem oder mehreren Semestern verfügen, wobei diese Sanktionen miteinander verbunden werden können,
 c
 den vorübergehenden oder dauerhaften Ausschluss vom Studium an der
@@ -1294,10 +1312,6 @@ administrative oder organisatorische Massnahmen treffen. *
 6
 
 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von Titeln, bleiben vorbehalten.
-
-436.911
-
-26
 
 9 Übergangs- und Schlussbestimmungen
 Art. 60
@@ -1320,6 +1334,11 @@ Erste Aufnahmeprüfungen
 1
 Der Gründungsschulrat erlässt das Reglement gemäss Artikel 38 Absatz 4
 rechtzeitig, so dass die ersten Aufnahmeprüfungen vor Beginn des Wintersemesters 2005/2006 durchgeführt werden können.
+
+27
+
+436.911
+
 Art. 63
 Änderung von Erlassen
 1
@@ -1328,22 +1347,10 @@ Folgende Erlasse werden geändert:
 2.
 3.
 
-1)
-2)
-3)
-
 Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte
 (LAV1)):
 Verordnung vom 27. Mai 1998 über die Universität (Universitätsverordnung, UniV)2) :
 Verordnung vom 5. Mai 2004 über die Berner Fachhochschule (Fachhochschulverordnung, FaV3)):
-
-Aufgehoben durch V vom 28.3.2007 über die Anstellung der Lehrkräfte, BSG 430.251.0
-Aufgehoben durch V vom 12.9.2012 über die Universität, BSG 436.111.1
-BSG 436.811
-
-27
-
-436.911
 
 Art. 64
 Aufhebung von Erlassen
@@ -1375,15 +1382,29 @@ Folgende Regierungsratsbeschlüsse werden aufgehoben:
 1.
 2.
 3.
-4.
-5.
-6.
-7.
+
+1)
+2)
+3)
 
 Regierungsratsbeschluss 1499 vom 25. Juni 1997 über die Universität;
 Abteilung für das Höhere Lehramt, Vergütungen für Lehrpraktika,
 Regierungsratsbeschluss 2570 vom 29. August 2001 über die Genehmigung der Aufsichtskommission des Institutes für Lehrerinnen- und Lehrerbildung Pädagogisches Ausbildungszentrum NMS,
 Regierungsratsbeschluss 1558 vom 8. Mai 2002 über die Aufsichtskommission des Institutes für Schulische Heilpädagogik; Wahl der Kommissionsmitglieder,
+Aufgehoben durch V vom 28.3.2007 über die Anstellung der Lehrkräfte, BSG 430.251.0
+Aufgehoben durch V vom 12.9.2012 über die Universität, BSG 436.111.1
+BSG 436.811
+
+436.911
+4.
+5.
+6.
+7.
+8.
+9.
+
+28
+
 Regierungsratsbeschluss 2546 vom 3. Juli 2002 über das Amt für Lehrerinnen-, Lehrer- und Erwachsenenbildung: Aufsichtskommission des Institutes für Allgemeinbildende Studien (ASFB),
 Regierungsratsbeschluss 3087 vom 28. August 2002 über die Aufsichtskommission des Institutes für die Grundausbildung der Lehrpersonen für
 die Sekundarstufe I,
@@ -1391,13 +1412,6 @@ Regierungsratsbeschluss 3088 vom 28. August 2002 über die Kantonale
 Diplomprüfungs- und Diplomanerkennungskommission,
 Regierungsratsbeschluss 3514 vom 16. Oktober 2002 über die Aufsichtskommission des Institutes für die Grundausbildung der Lehrpersonen für
 den Kindergarten und die Primarstufe Bern Marzili,
-
-436.911
-8.
-9.
-
-28
-
 Regierungsratsbeschluss 0438 vom 11. Februar 2004 über den Stellenplan der Institute und Organe der Lehrerinnen- und Lehrerbildung,
 Regierungsratsbeschluss 0769 vom 10. März 2004 über die Kantonale
 Konferenz der Lehrerinnen- und Lehrerbildung (KKLLB); Rücktritt Präsident und Vizepräsident; Neuwahl Präsidium und Vizepräsidium.
@@ -1424,6 +1438,10 @@ Artikel 38a findet erstmals für das Studienjahr 2011/2012 Anwendung.
 
 Die Gebühren werden erstmals für das Frühjahrssemester 2012 nach den Bestimmungen dieser Änderung erhoben.
 
+29
+
+436.911
+
 T3 Übergangsbestimmungen der Änderung vom 09.11.2011 *
 Art. T3-1 *
 1
@@ -1434,17 +1452,18 @@ T4 Übergangsbestimmungen der Änderung vom 6.05.2015 *
 Art. T4-1 *
 1
 Die bestehenden Guthaben des Langzeitkontos der Mitglieder der Schulleitung sowie der Dozentinnen und Dozenten sind innert fünf Jahren seit Inkrafttreten dieser Änderung auszugleichen oder finanziell abzugelten. Die finanzielle Abgeltung kann auf Wunsch gestaffelt erfolgen.
-
-29
-
-436.911
-
 2
 
 Studierende der Sekundarstufe II, die ihr Fachstudium vor dem 1. Januar
 2016 aufgenommen haben und die Ausbildung an der Pädagogischen Hochschule während des Fachstudiums oder direkt anschliessend an dieses bis
 spätestens Frühjahrssemester 2020 beginnen, können die Ausbildung nach
 den Bestimmungen des bisherigen Rechts absolvieren.
+
+T5 Übergangsbestimmungen der Änderung vom 22.06.2016 *
+Art. T5-1 *
+1
+Die Dauer der nach bisherigem Recht abgeschlossenen Arbeitsverhältnisse
+ist an die Anstellungsdauer gemäss Artikel 15b Absatz 2 PHV anrechenbar.
 
 Bern, 13. April 2005
 
@@ -1861,8 +1880,8 @@ geändert
 geändert
 geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2164,6 +2183,14 @@ Beschluss
 06.05.2015
 06.05.2015
 24.02.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 
 436.911
 Inkrafttreten
@@ -2178,6 +2205,14 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Element
 Art. 37 Abs. 1
@@ -2191,6 +2226,14 @@ Art. 58b
 Titel T4
 Art. T4-1
 Art. 50 Abs. 2
+Art. 15b Abs. 1
+Art. 15b Abs. 2
+Art. 15b Abs. 3
+Art. 15b Abs. 4
+Art. 15b Abs. 6
+Art. 30a Abs. 1
+Titel T5
+Art. T5-1
 
 Änderung
 geändert
@@ -2204,6 +2247,14 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 15-42
@@ -2217,6 +2268,14 @@ BAG-Fundstelle
 15-42
 15-42
 16-020
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
 
 436.911
 
@@ -2257,15 +2316,15 @@ Art. 15
 Art. 15a
 Art. 15a
 Art. 15b
+Art. 15b Abs. 1
+Art. 15b Abs. 2
+Art. 15b Abs. 3
+Art. 15b Abs. 4
+Art. 15b Abs. 6
 Art. 16 Abs. 1
 Art. 17 Abs. 2
 Art. 22 Abs. 1
 Art. 24 Abs. 1
-Art. 27 Abs. 2
-Art. 29
-Art. 30 Abs. 2
-Art. 30 Abs. 3
-Art. 30a
 
 Beschluss
 13.04.2005
@@ -2301,14 +2360,14 @@ Beschluss
 12.03.2008
 06.05.2015
 25.05.2011
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 15.10.2008
 15.10.2008
 30.10.2013
-25.05.2011
-25.05.2011
-25.05.2011
-15.10.2008
-25.05.2011
 25.05.2011
 
 Inkrafttreten
@@ -2345,14 +2404,14 @@ Inkrafttreten
 01.06.2008
 01.08.2015
 01.08.2011
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 01.01.2009
 01.01.2009
 01.01.2014
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2009
-01.08.2011
 01.08.2011
 
 Änderung
@@ -2390,14 +2449,14 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 05-34
@@ -2433,18 +2492,24 @@ BAG-Fundstelle
 08-37
 15-42
 11-50
+16-045
+16-045
+16-045
+16-045
+16-045
 08-114
 08-114
 13-95
 11-50
-11-50
-11-50
-08-114
-11-50
-11-50
 
 35
 Element
+Art. 27 Abs. 2
+Art. 29
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 30a
+Art. 30a Abs. 1
 Art. 33 Abs. 4
 Art. 33a
 Art. 35
@@ -2484,204 +2549,204 @@ Art. 37 Abs. 1, a
 Art. 37 Abs. 1, a
 Art. 38
 Art. 38 Abs. 1
+
+436.911
+Beschluss
+25.05.2011
+25.05.2011
+15.10.2008
+25.05.2011
+25.05.2011
+22.06.2016
+12.03.2008
+06.05.2015
+12.03.2008
+10.01.2013
+06.05.2015
+06.05.2015
+06.05.2015
+06.05.2015
+25.05.2011
+25.05.2011
+06.05.2015
+25.05.2011
+25.05.2011
+06.05.2015
+30.10.2013
+06.05.2015
+06.05.2015
+06.05.2015
+06.05.2015
+10.01.2013
+10.01.2013
+06.05.2015
+06.05.2015
+28.06.2006
+28.06.2006
+06.05.2015
+28.06.2006
+06.05.2015
+28.06.2006
+30.10.2013
+06.05.2015
+06.05.2015
+12.03.2008
+06.05.2015
+06.05.2015
+10.01.2013
+10.01.2013
+06.05.2015
+10.01.2013
+
+Inkrafttreten
+01.08.2011
+01.08.2011
+01.01.2009
+01.08.2011
+01.08.2011
+01.09.2016
+01.06.2008
+01.08.2015
+01.06.2008
+01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2012
+01.08.2011
+01.08.2015
+01.01.2012
+01.08.2011
+01.08.2015
+01.01.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2013
+01.01.2014
+01.08.2015
+01.08.2015
+01.09.2006
+01.09.2006
+01.08.2015
+01.09.2006
+01.08.2015
+01.09.2006
+01.01.2014
+01.08.2015
+01.08.2015
+01.06.2008
+01.08.2015
+01.08.2015
+01.08.2013
+01.01.2014
+01.08.2015
+01.08.2013
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
+11-50
+11-50
+08-114
+11-50
+11-50
+16-045
+08-37
+15-42
+08-37
+13-9
+15-42
+15-42
+15-42
+15-42
+11-134
+11-50
+15-42
+11-134
+11-50
+15-42
+13-95
+15-42
+15-42
+15-42
+15-42
+13-9
+13-95
+15-42
+15-42
+06-77
+06-77
+15-42
+06-77
+15-42
+06-77
+13-95
+15-42
+15-42
+08-37
+15-42
+15-42
+13-9
+13-95
+15-42
+13-9
+
+436.911
+Element
 Art. 38 Abs. 1
 Art. 38 Abs. 1, a
 Art. 38 Abs. 1, c
 Art. 38 Abs. 2
 Art. 38 Abs. 3
 Art. 38 Abs. 3
-
-436.911
-Beschluss
-12.03.2008
-06.05.2015
-12.03.2008
-10.01.2013
-06.05.2015
-06.05.2015
-06.05.2015
-06.05.2015
-25.05.2011
-25.05.2011
-06.05.2015
-25.05.2011
-25.05.2011
-06.05.2015
-30.10.2013
-06.05.2015
-06.05.2015
-06.05.2015
-06.05.2015
-10.01.2013
-10.01.2013
-06.05.2015
-06.05.2015
-28.06.2006
-28.06.2006
-06.05.2015
-28.06.2006
-06.05.2015
-28.06.2006
-30.10.2013
-06.05.2015
-06.05.2015
-12.03.2008
-06.05.2015
-06.05.2015
-10.01.2013
-10.01.2013
-06.05.2015
-10.01.2013
-10.01.2013
-25.05.2011
-12.03.2008
-12.03.2008
-10.01.2013
-10.01.2013
-
-Inkrafttreten
-01.06.2008
-01.08.2015
-01.06.2008
-01.08.2013
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.01.2012
-01.08.2011
-01.08.2015
-01.01.2012
-01.08.2011
-01.08.2015
-01.01.2014
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2013
-01.01.2014
-01.08.2015
-01.08.2015
-01.09.2006
-01.09.2006
-01.08.2015
-01.09.2006
-01.08.2015
-01.09.2006
-01.01.2014
-01.08.2015
-01.08.2015
-01.06.2008
-01.08.2015
-01.08.2015
-01.08.2013
-01.01.2014
-01.08.2015
-01.08.2013
-01.01.2014
-01.08.2011
-01.06.2008
-01.06.2008
-01.08.2013
-01.01.2014
-
-Änderung
-geändert
-eingefügt
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-Titel geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-
-BAG-Fundstelle
-08-37
-15-42
-08-37
-13-9
-15-42
-15-42
-15-42
-15-42
-11-134
-11-50
-15-42
-11-134
-11-50
-15-42
-13-95
-15-42
-15-42
-15-42
-15-42
-13-9
-13-95
-15-42
-15-42
-06-77
-06-77
-15-42
-06-77
-15-42
-06-77
-13-95
-15-42
-15-42
-08-37
-15-42
-15-42
-13-9
-13-95
-15-42
-13-9
-13-95
-11-50
-08-37
-08-37
-13-9
-13-95
-
-436.911
-Element
 Art. 38a
 Art. 38a Abs. 1
 Art. 38a Abs. 2
@@ -2721,15 +2786,15 @@ Art. 53 Abs. 1
 Art. 53 Abs. 2
 Art. 55 Abs. 1
 Art. 56a
-Art. 58 Abs. 1
-Art. 58a
-Art. 58b
-Titel 8.3
-Art. 59a
-Titel 8a
 
 36
 Beschluss
+10.01.2013
+25.05.2011
+12.03.2008
+12.03.2008
+10.01.2013
+10.01.2013
 25.05.2011
 06.05.2015
 06.05.2015
@@ -2769,14 +2834,14 @@ Beschluss
 06.05.2015
 09.11.2011
 25.05.2011
-25.05.2011
-12.03.2008
-06.05.2015
-12.03.2008
-12.03.2008
-25.05.2011
 
 Inkrafttreten
+01.01.2014
+01.08.2011
+01.06.2008
+01.06.2008
+01.08.2013
+01.01.2014
 01.08.2011
 01.08.2015
 01.08.2015
@@ -2816,14 +2881,14 @@ Inkrafttreten
 01.08.2015
 01.01.2012
 01.08.2011
-01.08.2011
-01.06.2008
-01.08.2015
-01.06.2008
-01.06.2008
-01.08.2011
 
 Änderung
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2863,14 +2928,14 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+13-95
+11-50
+08-37
+08-37
+13-9
+13-95
 11-50
 15-42
 15-42
@@ -2910,15 +2975,15 @@ BAG-Fundstelle
 15-42
 11-134
 11-50
-11-50
-08-37
-15-42
-08-37
-08-37
-11-50
 
 37
 Element
+Art. 58 Abs. 1
+Art. 58a
+Art. 58b
+Titel 8.3
+Art. 59a
+Titel 8a
 Art. 59b
 Art. 59b Abs. 2
 Art. 59b Abs. 5
@@ -2930,10 +2995,18 @@ Titel T3
 Art. T3-1
 Titel T4
 Art. T4-1
+Titel T5
+Art. T5-1
 
 436.911
 Beschluss
 25.05.2011
+12.03.2008
+06.05.2015
+12.03.2008
+12.03.2008
+25.05.2011
+25.05.2011
 30.10.2013
 30.10.2013
 12.03.2008
@@ -2944,8 +3017,16 @@ Beschluss
 09.11.2011
 06.05.2015
 06.05.2015
+22.06.2016
+22.06.2016
 
 Inkrafttreten
+01.08.2011
+01.06.2008
+01.08.2015
+01.06.2008
+01.06.2008
+01.08.2011
 01.08.2011
 01.01.2014
 01.08.2013
@@ -2957,8 +3038,18 @@ Inkrafttreten
 01.01.2012
 01.08.2015
 01.08.2015
+01.09.2016
+01.09.2016
 
 Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2973,6 +3064,12 @@ eingefügt
 
 BAG-Fundstelle
 11-50
+08-37
+15-42
+08-37
+08-37
+11-50
+11-50
 13-95
 13-95
 08-37
@@ -2983,3 +3080,5 @@ BAG-Fundstelle
 11-134
 15-42
 15-42
+16-045
+16-045
