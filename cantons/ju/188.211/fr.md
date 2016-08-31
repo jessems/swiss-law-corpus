@@ -3,467 +3,302 @@ jurisdiction: "JU"
 number: "188.211"
 title: "Règlement sur le stage et les examens d’avocat"
 lang: "fr"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/48707/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/48709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9195"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-188.211
+Règlement sur le stage et les examens d’avocat
 
-Règlement
-sur le stage et les examens d’avocat
 du 30 janvier 2004
 
 Le Tribunal cantonal de la République et Canton du Jura,
-vu les articles 30, 33, 35, alinéa 5, et 38, alinéa 2, de la loi du 3 septembre
-2003 concernant la profession d’avocat1),
+
+vu les articles 30, 33, 35, alinéa 5, et 38, alinéa 2, de la loi du 3 septembre 2003 concernant la profession d’avocat[^1],
+
+vu l'article 25, alinéa 2bis, du décret du 24 mars 2010 fixant les émoluments de l'administration cantonale[^2],[^3]
+
 arrête :
 
-CHAPITRE PREMIER : Dispositions générales
-Objet
-
-Terminologie
-
-Article premier Le présent règlement a pour objet le fonctionnement de la
-commission des examens d’avocat, le déroulement du stage d’avocat, les
-modalités de l’examen et les conditions de la délivrance du brevet d’avocat,
-ainsi que les modalités de l’épreuve d’aptitude et de l’entretien de vérification
-des compétences professionnelles pour les avocats ressortissant des Etats
-membres de l’UE ou de l’AELE.
-Art. 2 Les termes désignant des personnes s’appliquent indifféremment aux
-femmes et aux hommes.
-CHAPITRE II : Commission des examens d’avocat
-Art. 310)
-
-Organisation
-
-Art. 4 1 La commission des examens d’avocat est présidée par un juge
-permanent du Tribunal cantonal nommé par celui-ci.
-2 Elle désigne elle-même son vice-président.
-3
-
-Elle désigne un greffier ou un autre membre du personnel du Tribunal
-cantonal qui fonctionne en qualité de secrétaire.4)
-
-1
-
-188.211
-
-Fonctionnement
-
-Art. 511) 1 La présence de cinq membres de la commission des examens est
-suffisante pour la validité de ses décisions. L’article 20 est réservé.
-2
-
-Quand le nombre des membres disponibles de la commission n'est pas
-suffisant, le président ou le vice-président fait appel à des membres
-extraordinaires.
-CHAPITRE III : Stage, examens, épreuves d’aptitude et entretiens de
-vérification
-SECTION 1 : Stage
-Entrée en stage
-
-Art. 68) 1 Peut entrer en stage le candidat qui est régulièrement inscrit au
-tableau des avocats stagiaires, conformément à l’article 32 de la loi
-concernant la profession d’avocat1).
-2 Le président de la commission statue sur l'admission au stage lorsque le
-
-candidat réunit manifestement les conditions prévues par la loi concernant la
-profession d’avocat1).
-3 Si tel n'est pas
-
-le cas, le président soumet la demande d'admission aux
-autres membres de la commission.
-4 A son entrée en stage, le candidat fait la promesse solennelle devant le
-
-président du Tribunal cantonal. Il ne la fait pas à nouveau s’il est appelé, en
-cours de stage, à exercer une fonction de greffier en remplacement.
-Durée
-
-Art. 7 1 La durée du stage est de deux ans. Cette durée peut être prolongée
-d’un an au plus. L'article 27 est réservé.
-En règle générale, le stage s’effectue sans interruption. Toutefois, des
-interruptions dues à des causes telles que maladie, accident, maternité ou
-accomplissement d’une obligation légale sont admissibles et sont comptées
-dans la durée du stage à raison de quatre semaines au plus sur l’année. Les
-vacances auxquelles le stagiaire a droit ne sont pas considérées comme
-interruption du stage.
-2
-
-2
-
-188.211
-
-3 La commission des examens d’avocat peut réduire la durée minimale du
-
-stage en reconnaissant comme période de stage une activité juridique,
-lucrative ou non, utile à la formation d’avocat, si elle a été exercée par un
-candidat dans un service administratif ou une administration judiciaire avant
-son inscription au tableau. Cependant, la réduction ne peut excéder trois mois
-et, dans tous les cas, l’équivalence ne peut être accordée qu’à raison de la
-moitié de la période au cours de laquelle le candidat a exercé l’activité
-concernée.
-Le stage devra être accompli au plus tard au moment de l’inscription à
-l’examen d’avocat (art. 18).
-4
-
-Déroulement du
-stage
-
-Art. 8 1 Le stage est effectué auprès des maîtres de stage désignés à l’article
-33, alinéa 3, de la loi concernant la profession d’avocat 1).
-2 Le stagiaire remet à la commission des examens, avant le début de son
-
-stage, une planification du déroulement du stage, en indiquant les maîtres de
-stage auprès desquels il effectuera ses périodes de stage ainsi que la durée
-de celles-ci. Il informera la commission des examens de chaque changement.
-Conditions et
-étendue
-
-Art. 9 1 Le stage est effectué, en règle générale, à plein temps, sous la
-surveillance du maître de stage et aux conditions prévues par l’article 34 de la
-loi concernant la profession d’avocat1).
-2 En cas de nécessité, la commission des examens d’avocat peut autoriser
-
-l’accomplissement du stage à temps partiel (au moins 50%), en prolongeant
-sa durée en conséquence.
-3 En outre, avec l’accord du maître de stage, la commission des examens
-
-d’avocat peut autoriser le stagiaire à exercer, à temps complet ou à temps
-partiel, au plus pendant six mois, une activité juridique rémunérée, notamment
-une activité de greffier auprès des tribunaux; cette activité compte comme
-période de stage à raison de la moitié au prorata du taux d’occupation.
-Les activités du stagiaire auprès d’une étude d’avocat consistent,
-notamment, à conseiller les clients de l’étude, à rédiger des pièces de
-procédure et à plaider devant les tribunaux. L’avocat maître de stage forme
-personnellement le stagiaire, y consacre le temps nécessaire, veille à ce qu’il
-reçoive une formation complète et à ce qu’il puisse exercer pleinement ses
-activités de stagiaire.
-4
-
-3
+# CHAPITRE PREMIER : Dispositions générales
 
-188.211
-
-5 Les activités du stagiaire auprès des autorités judiciaires consistent à suivre
+###### Article premier Objet
 
-les audiences des tribunaux civils, pénaux et administratifs et à prendre part à
-l’activité qui s’y déroule, notamment en rédigeant les considérants de
-jugements et en effectuant des recherches juridiques.
-6
+Le présent règlement a pour objet le fonctionnement de la commission des examens d’avocat, le déroulement du stage d’avocat, les modalités de l’examen et les conditions de la délivrance du brevet d’avocat, ainsi que les modalités de l’épreuve d’aptitude et de l’entretien de vérification des compétences professionnelles pour les avocats ressortissant des Etats membres de l’UE ou de l’AELE.
 
-Le maître de stage accorde au stagiaire le temps nécessaire à la
-fréquentation des cours destinés à compléter sa formation. 9)
-Certificat de fin
-de stage
+###### Art. 2 Terminologie
 
-Art. 108) L’accomplissement du stage est constaté par des attestations
-délivrées par les maîtres de stage auprès desquels le stagiaire a travaillé.
-Celles-ci indiquent la durée du stage.
+Les termes désignant des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-Compétences de
-la commission
+# CHAPITRE II : Commission des examens d’avocat
 
-Art. 11 La commission des examens statue sur toutes les questions relatives
-au stage qui ne seraient pas réglées par les présentes dispositions.
-SECTION 2 : Examen d'avocat
+###### Art. 3[^4]
 
-Nature de
-l'examen
+###### Art. 4 Organisation
 
-Art. 12 1 L’examen d’avocat comprend une série d’épreuves écrites et une
-série d’épreuves orales, ainsi qu'une épreuve de plaidoirie.
-2 Il porte sur les connaissances théoriques et pratiques des candidats.
+<sup>1</sup> La commission des examens d’avocat est présidée par un juge permanent du Tribunal cantonal nommé par celui-ci.
 
-Epreuves écrites
+<sup>2</sup> Elle désigne elle-même son vice-président.
 
-Art. 13 1 Le candidat subit trois épreuves écrites dans les matières
-suivantes :
-a) droit public et procédure administrative;
-b) droit privé et procédure civile;
-c) droit pénal et procédure pénale.8)
-2 Pour chaque épreuve écrite, le candidat dispose de huit heures.
+<sup>3</sup> Elle désigne un greffier ou un autre membre du personnel du Tribunal cantonal qui fonctionne en qualité de secrétaire.[^5]
 
-Nature des
-épreuves écrites
-et moyens
-auxiliaires
+###### Art. 5[^6] Fonctionnement
 
-Art. 14 1 Les épreuves écrites ont pour objet les travaux prévus à l’article
-35a, alinéa 2, de la loi concernant la profession d’avocat1).11)
-2
+<sup>1</sup> La présence de cinq membres de la commission des examens est suffisante pour la validité de ses décisions. L’article 20 est réservé.
 
-Le candidat dispose des textes légaux. Il peut en outre consulter les
-ouvrages et la jurisprudence mis à sa disposition par les examinateurs.
+<sup>2</sup> Quand le nombre des membres disponibles de la commission n'est pas suffisant, le président ou le vice-président fait appel à des membres extraordinaires.
 
-4
+# CHAPITRE III : Stage, examens, épreuves d’aptitude et entretiens de vérification
 
-188.211
+## SECTION 1 : Stage
 
-Epreuves orales
+###### Art. 6[^7] Entrée en stage
 
-Art. 158) Le candidat subit cinq épreuves orales, d’une durée de trente
-minutes chacune, portant sur les branches suivantes :
-a) procédure civile, voies de recours au niveau fédéral et procédures
-judiciaires et de plainte du droit de la poursuite pour dettes et de la faillite;
-b) procédure pénale et voies de recours au niveau fédéral;
-c) droit public jurassien, selon une liste des actes normatifs cantonaux établie
-par la commission des examens;
-d) procédure administrative jurassienne, éléments de procédure
-administrative fédérale et voies de recours au niveau fédéral;
-e) législation sur la profession d’avocat, organisation judiciaire jurassienne et
-garanties fondamentales en matière de justice.
+<sup>1</sup> Le candidat qui requiert son inscription au tableau des avocats stagiaires conformément à l’article 32 de la loi concernant la profession d’avocat[^1] joint à sa demande :
 
-Epreuve de
-plaidoirie
+- a) une copie de son titre au sens de l'article 32, alinéa 2, lettre a, de la loi concernant la profession d'avocat[^1];
+- b) un extrait de son casier judiciaire;
+- c) un extrait du registre des poursuites le concernant;
+- d) une attestation sur l'honneur qu'il n'a pas échoué de manière définitive à l'examen du barreau dans un autre canton ou dans un autre Etat;
+- e) son plan de stage et les pièces justificatives y relatives;
+- f) une pièce attestant du paiement de l'émolument pour l'inscription au tableau.[^8]
 
-Art. 16 1 La plaidoirie, d’une durée de quinze minutes au maximum, peut être
-prononcée en matière civile, pénale ou administrative.
-2
+<sup>2</sup> Le président de la commission statue sur l'admission au stage. Si la demande est incomplète, il impartit un bref délai au candidat pour la compléter.[^8]
 
-Session
-d'examens
+<sup>3</sup> En cas de doute sur la réalisation des conditions pour l'admission au stage, le président soumet la demande aux autres membres de la commission.[^8]
 
-Le candidat dispose de six heures pour préparer sa plaidoirie.
+<sup>4</sup> A son entrée en stage, le candidat fait la promesse solennelle devant le président du Tribunal cantonal. Il ne la fait pas à nouveau s’il est appelé, en cours de stage, à exercer une fonction de greffier en remplacement.
 
-Art. 17 1 Il y a en principe chaque année deux sessions, l’une au printemps,
-l’autre en automne.
-2
+###### Art. 6a[^3] Refus d'inscription et radiation
 
-Chaque session est annoncée à deux reprises au Journal officiel, six
-semaines au moins d’avance.
-Inscription
+Avant de refuser l'inscription ou de radier un candidat du tableau des avocats stagiaires, la commission lui donne l'occasion de se déterminer. Pour le reste, la procédure applicable est la même que celle prévue à l'article 34 de la loi concernant la profession d'avocat[^1].
 
-Art. 18 Les demandes d’admission à l’examen sont adressées, par écrit,
-avec les certificats de fin de stage, à la commission des examens d’avocat,
-trois semaines au moins avant l’ouverture de la session.
+###### Art. 7 Durée
 
-Admission à
-l'examen
+1…[^9]
 
-Art. 19 1 Le président de la commission statue sur l’admission à l’examen
-lorsque le candidat réunit manifestement les conditions prévues par la loi
-concernant la profession d’avocat1) et le présent règlement.
-2 Si tel n’est pas le cas, le président soumettra la demande d’admission aux
+2…[^9]
 
-autres membres de la commission.
-Examinateurs
+<sup>3</sup> La commission des examens d’avocat peut réduire la durée minimale du stage en reconnaissant comme période de stage une activité juridique, lucrative ou non, utile à la formation d’avocat, si elle a été exercée par un candidat dans un service administratif ou une administration judiciaire avant son inscription au tableau. Cependant, la réduction ne peut excéder trois mois et, dans tous les cas, l’équivalence ne peut être accordée qu’à raison de la moitié de la période au cours de laquelle le candidat a exercé l’activité concernée.
 
-Art. 20 1 Avant chaque session d’examens, le président répartit entre cinq
-membres au moins les matières sur lesquelles portent tant les épreuves
-écrites que les épreuves orales.
+<sup>4</sup> Le stage devra être accompli au plus tard au moment de l’inscription à l’examen d’avocat (art. 18).
 
-5
+###### Art. 8 Déroulement du stage
 
-188.211
+<sup>1</sup> Le stage est effectué auprès des maîtres de stage désignés à l’article 33, alinéa 3, de la loi concernant la profession d’avocat[^1].
 
-2 Cinq examinateurs sont désignés pour corriger chaque épreuve écrite, dont
+<sup>2</sup> Le stagiaire informe la commission des examens de chaque changement dans son plan de stage.[^8]
 
-un est chargé de préparer le cas soumis au candidat et de faire une
-proposition de correction.
-3 Deux examinateurs sont désignés pour chaque examen oral.
-4 Cinq examinateurs sont désignés pour l’épreuve de plaidoirie. 4)
+###### Art. 9 Conditions et étendue
 
-Désistement
+<sup>1</sup> Le stage est effectué, en règle générale, à plein temps, sous la surveillance du maître de stage et aux conditions prévues par l’article 34 de la loi concernant la profession d’avocat[^1].
 
-Art. 21 1 L’examinateur est tenu de se désister lorsque les conditions de
-l’article 39 du Code de procédure administrative2) sont réalisées.
-2 Il en va de même lorsque le candidat a accompli une partie de son stage à
+<sup>2</sup> En cas de nécessité, la commission des examens d’avocat peut autoriser l’accomplissement du stage à temps partiel (au moins 50%), en prolongeant sa durée en conséquence.
 
-l’étude de l’examinateur.
-3 La commission statue en cas de litige.
+<sup>3</sup> En outre, avec l’accord du maître de stage, la commission des examens d’avocat peut autoriser le stagiaire à exercer, à temps complet ou à temps partiel, au plus pendant six mois, une activité juridique rémunérée, notamment une activité de greffier auprès des tribunaux; cette activité compte comme période de stage à raison de la moitié au prorata du taux d’occupation.
 
-Publicité
+<sup>4</sup> Les activités du stagiaire auprès d’une étude d’avocat consistent, notamment, à conseiller les clients de l’étude, à rédiger des pièces de procédure et à plaider devant les tribunaux. L’avocat maître de stage forme personnellement le stagiaire, y consacre le temps nécessaire, veille à ce qu’il reçoive une formation complète et à ce qu’il puisse exercer pleinement ses activités de stagiaire.
 
-Art. 22 Les examens oraux et l’épreuve de plaidoirie sont publics. Les
-travaux écrits se font sous surveillance.
+<sup>5</sup> Les activités du stagiaire auprès des autorités judiciaires consistent à suivre les audiences des tribunaux civils, pénaux et administratifs et à prendre part à l’activité qui s’y déroule, notamment en rédigeant les considérants de jugements et en effectuant des recherches juridiques.
 
-Notes et
-évaluation
+<sup>6</sup> Le maître de stage accorde au stagiaire le temps nécessaire à la fréquentation des cours destinés à compléter sa formation.[^10]
 
-Art. 23 1 Les épreuves écrites et orales, ainsi que l'épreuve de plaidoirie, sont
-évaluées au moyen des notes de 6 à 1, 6 étant la meilleure. Les fractions plus
-petites qu’un demi-point ne sont pas admises.4)
-2 Une épreuve est réussie si le candidat obtient au moins la note 4.
-3 …5)
+###### Art. 10[^7][^8] Certificat de fin de stage
 
-Réussite de
-l'examen
+L’accomplissement du stage est constaté par des attestations délivrées par les maîtres de stage auprès desquels le stagiaire a travaillé. Celles-ci indiquent la durée du stage et d'éventuelles interruptions supérieures à un mois, sauf les vacances auxquelles le stagiaire a droit.
 
-Art. 244) 1 Le candidat qui réussit la série des épreuves écrites peut se
-présenter aux épreuves orales et à l’épreuve de plaidoirie.
-2 La série des épreuves écrites est réussie si la moyenne des notes atteint 4
+###### Art. 11 Compétences de la commission
 
-et pour autant que le candidat n’ait pas obtenu une note inférieure à 4 dans
-plus d’une épreuve ou une note inférieure à 2 dans une épreuve.
-3 L'examen est réussi si le candidat obtient aux
+La commission des examens statue sur toutes les questions relatives au stage qui ne seraient pas réglées par les présentes dispositions.
 
-cinq épreuves orales et à
-l'épreuve de plaidoirie une moyenne de 4 et pour autant que, dans ces six
-épreuves, il n'ait pas obtenu une note inférieure à 4 dans plus d'une épreuve
-ou une note inférieure à 2 dans une épreuve.8)
+## SECTION 2 : Examen d'avocat
 
-6
+###### Art. 12 Nature de l'examen
 
-188.211
+<sup>1</sup> L’examen d’avocat comprend une série d’épreuves écrites et une série d’épreuves orales, ainsi qu'une épreuve de plaidoirie.
 
-Tentatives et
-échecs
+<sup>2</sup> Il porte sur les connaissances théoriques et pratiques des candidats.
 
-Art. 25 1 La série des épreuves écrites et celle composée des épreuves
-orales et de l'épreuve de plaidoirie peuvent être passées trois fois chacune.4)
-2
+###### Art. 13 Epreuves écrites
 
-La série réussie des épreuves écrites est acquise, de même que toute
-épreuve écrite, orale ou l'épreuve de plaidoirie pour laquelle le candidat a
-obtenu une note qui n'est pas inférieure à 5.4)
-3
+<sup>1</sup> Le candidat subit trois épreuves écrites dans les matières suivantes :
 
-Sous réserve des cas de force majeure sur lesquels la commission des
-examens statue, le candidat qui ne se présente pas à une série ou qui se
-retire après le début d’une série est réputé avoir échoué dans la série en
-cause; il doit répéter la série, sauf les épreuves acquises.
-4 Le candidat qui influe ou essaie d’influer sur la
+- a) droit public et procédure administrative;
+- b) droit privé et procédure civile;
+- c) droit pénal et procédure pénale.[^7]
 
-note d’une épreuve écrite en
-trichant, notamment en utilisant des moyens non autorisés, est réputé avoir
-échoué à la série des examens écrits. La personne chargée de la surveillance
-des travaux écrits signale le cas à la commission des examens qui statue.
-Certificat
-d'examen
+<sup>2</sup> Pour chaque épreuve écrite, le candidat dispose de huit heures.
 
-Art. 26 1 La commission des examens délivre au candidat un certificat
-mentionnant la note obtenue pour chaque épreuve et la moyenne de chacune
-des deux séries.4)
-2 Le résultat de l’examen est consigné dans un procès-verbal qui est conservé
+###### Art. 14 Nature des épreuves écrites et moyens auxiliaires
 
-par le Tribunal cantonal.
-Prolongation du
-stage
+<sup>1</sup> Les épreuves écrites ont pour objet les travaux prévus à l’article 35a, alinéa 2, de la loi concernant la profession d’avocat[^1].[^6]
 
-Art. 27 Le candidat qui a échoué aux épreuves écrites peut obtenir, à sa
-demande, une prolongation du stage d’une durée d’un an au maximum.
-SECTION 3 : Epreuve d’aptitude
+<sup>2</sup> Le candidat dispose des textes légaux. Il peut en outre consulter les ouvrages et la jurisprudence mis à sa disposition par les examinateurs.
 
-Inscription
+###### Art. 15[^7] Epreuves orales
 
-Art. 28 Les demandes d’admission à l’épreuve d’aptitude sont adressées, par
-écrit, à la commission des examens d’avocat, avec les documents attestant
-que les conditions prescrites à l’article 31, alinéa 1, lettres a et b, de la loi
-fédérale du 23 juin 2000 sur la libre circulation des avocats (LLCA) 3), sont
-remplies.
+Le candidat subit cinq épreuves orales, d’une durée de trente minutes chacune, portant sur les branches suivantes :
 
-Session
+- a) procédure civile, voies de recours au niveau fédéral et procédures judiciaires et de plainte du droit de la poursuite pour dettes et de la faillite;
+- b) procédure pénale et voies de recours au niveau fédéral;
+- c) droit public jurassien, selon une liste des actes normatifs cantonaux établie par la commission des examens;
+- d) procédure administrative jurassienne, éléments de procédure administrative fédérale et voies de recours au niveau fédéral;
+- e) législation sur la profession d’avocat, organisation judiciaire jurassienne et garanties fondamentales en matière de justice.
 
-Art. 29 L’épreuve peut être organisée en dehors des sessions prévues pour
-les examens d’avocat.
+###### Art. 16 Epreuve de plaidoirie
 
-Modalités et
-contenu
+<sup>1</sup> La plaidoirie, d’une durée de quinze minutes au maximum, peut être prononcée en matière civile, pénale ou administrative.
 
-Art. 30 1 L’épreuve d’aptitude se déroule oralement.
+<sup>2</sup> Le candidat dispose de six heures pour préparer sa plaidoirie.
 
-7
+###### Art. 17 Session d'examens
 
-188.211
+<sup>1</sup> Il y a en principe chaque année deux sessions, l’une au printemps, l’autre en automne.
 
-2 Elle porte sur les matières qui font l’objet des épreuves écrites et orales de
+<sup>2</sup> Chaque session est annoncée à deux reprises au Journal officiel, six semaines au moins d’avance.
 
-l’examen d’avocat et qui sont substantiellement différentes de celles
-comprises dans le cadre de la formation suivie par le candidat dans son Etat
-de provenance. Il est également tenu compte de l’expérience professionnelle
-du candidat.
-Les exigences de l’épreuve d’aptitude sont définies précisément, dans
-chaque cas, sur la base des pièces et des indications fournies par le candidat.
-Ces exigences lui sont communiquées au moins trois mois avant la date fixée
-pour l’épreuve.
-3
+###### Art. 18 Inscription
 
-Application
+Les demandes d’admission à l’examen sont adressées, par écrit, avec les certificats de fin de stage, à la commission des examens d’avocat, trois semaines au moins avant l’ouverture de la session.
 
-Art. 31 Pour le surplus, les dispositions pertinentes de la section 2 ci-dessus
-s’appliquent par analogie.
-SECTION 4 : Entretien de vérification
+###### Art. 18a[^3] Emoluments pour l'inscription aux examens
 
-Inscription
+Le candidat qui ne se présente qu'aux épreuves orales ou à une partie de celles-ci s'acquitte d'un émolument réduit de 200 points
 
-Art. 32
-Les demandes d’entretien de vérification des compétences
-professionnelles sont adressées, par écrit, à la commission des examens
-d’avocat, avec toutes les pièces utiles.
+###### Art. 19 Admission à l'examen
 
-Entretien
+<sup>1</sup> Le président de la commission statue sur l’admission à l’examen lorsque le candidat réunit manifestement les conditions prévues par la loi concernant la profession d’avocat[^1] et le présent règlement.
 
-Art. 33 1 L’entretien, d’une durée maximale de deux heures, est conduit par
-une délégation de la commission composée de trois membres désignés par le
-président.
-2 L’entretien vise à évaluer les compétences professionnelles (art. 32 LLCA 3))
+<sup>2</sup> Si tel n’est pas le cas, le président soumettra la demande d’admission aux autres membres de la commission.
 
-du candidat. Celui-ci peut être questionné sur les matières qui font l’objet des
-épreuves de l’examen d’avocat. L’article 30, alinéa 3, est applicable par
-analogie.
-CHAPITRE IV : Dispositions transitoires et finales7)
-Session
-d'examens
-d'automne
-2010
+###### Art. 20 Examinateurs
 
-Art. 33a6) Lors de la session d'examens d'automne 2010, les épreuves orales
-porteront sur les branches suivantes :
-a) éléments principaux du Code de procédure civile suisse, procédure civile
-jurassienne, voies de recours au niveau fédéral et procédures judiciaires
-et de plainte du droit de la poursuite pour dettes et de la faillite;
-b) éléments principaux du Code de procédure pénale suisse, procédure
-pénale jurassienne et voies de recours au niveau fédéral;
-c) droit public jurassien, selon une liste des actes normatifs cantonaux établie
-par la commission des examens;
+<sup>1</sup> Avant chaque session d’examens, le président répartit entre cinq membres au moins les matières sur lesquelles portent tant les épreuves écrites que les épreuves orales.
 
-8
+<sup>2</sup> Cinq examinateurs sont désignés pour corriger chaque épreuve écrite, dont un est chargé de préparer le cas soumis au candidat et de faire une proposition de correction.
 
-188.211
-d) procédure administrative jurassienne, éléments
-de procédure
-administrative fédérale, voies de recours au niveau fédéral et législation
-sur la profession d'avocat.
-Abrogation du
-droit antérieur
+<sup>3</sup> Deux examinateurs sont désignés pour chaque examen oral.
 
-Art. 34 Le règlement du 18 novembre 1980 sur le stage et les examens
-d'avocat est abrogé.
+<sup>4</sup> Cinq examinateurs sont désignés pour l’épreuve de plaidoirie.[^5]
 
-Entrée en
-vigueur
+###### Art. 21 Désistement
 
-Art. 35 Le présent règlement entre en vigueur le 1er mars 2004.
+<sup>1</sup> L’examinateur est tenu de se désister lorsque les conditions de l’article 39 du Code de procédure administrative[^11] sont réalisées.
+
+<sup>2</sup> Il en va de même lorsque le candidat a accompli une partie de son stage à l’étude de l’examinateur.
+
+<sup>3</sup> La commission statue en cas de litige.
+
+###### Art. 22 Publicité
+
+Les examens oraux et l’épreuve de plaidoirie sont publics. Les travaux écrits se font sous surveillance.
+
+###### Art. 23 Notes et évaluation
+
+<sup>1</sup> Les épreuves écrites et orales, ainsi que l'épreuve de plaidoirie, sont évaluées au moyen des notes de 6 à 1, 6 étant la meilleure. Les fractions plus petites qu’un demi-point ne sont pas admises.[^5]
+
+<sup>2</sup> Une épreuve est réussie si le candidat obtient au moins la note 4.
+
+<sup>3</sup> …[^12]
+
+###### Art. 24[^5] Réussite de l'examen
+
+<sup>1</sup> Le candidat qui réussit la série des épreuves écrites peut se présenter aux épreuves orales et à l’épreuve de plaidoirie.
+
+<sup>2</sup> La série des épreuves écrites est réussie si la moyenne des notes atteint 4 et pour autant que le candidat n’ait pas obtenu une note inférieure à 4 dans plus d’une épreuve ou une note inférieure à 2 dans une épreuve.
+
+<sup>3</sup> L'examen est réussi si le candidat obtient aux cinq épreuves orales et à l'épreuve de plaidoirie une moyenne de 4 et pour autant que, dans ces six épreuves, il n'ait pas obtenu une note inférieure à 4 dans plus d'une épreuve ou une note inférieure à 2 dans une épreuve.[^7]
+
+###### Art. 25 Tentatives et échecs
+
+<sup>1</sup> La série des épreuves écrites et celle composée des épreuves orales et de l'épreuve de plaidoirie peuvent être passées trois fois chacune.[^5]
+
+<sup>2</sup> La série réussie des épreuves écrites est acquise, de même que toute épreuve écrite, orale ou l'épreuve de plaidoirie pour laquelle le candidat a obtenu une note qui n'est pas inférieure à 5.[^5]
+
+<sup>3</sup> Sous réserve des cas de force majeure sur lesquels la commission des examens statue, le candidat qui ne se présente pas à une série ou qui se retire après le début d’une série est réputé avoir échoué dans la série en cause; il doit répéter la série, sauf les épreuves acquises.
+
+<sup>4</sup> Le candidat qui influe ou essaie d’influer sur la note d’une épreuve écrite en trichant, notamment en utilisant des moyens non autorisés, est réputé avoir échoué à la série des examens écrits. La personne chargée de la surveillance des travaux écrits signale le cas à la commission des examens qui statue.
+
+###### Art. 26 Certificat d'examen
+
+<sup>1</sup> La commission des examens délivre au candidat un certificat mentionnant la note obtenue pour chaque épreuve et la moyenne de chacune des deux séries.[^5]
+
+<sup>2</sup> Le résultat de l’examen est consigné dans un procès-verbal qui est conservé par le Tribunal cantonal.
+
+###### Art. 27 Prolongation du stage
+
+Le candidat qui a échoué aux épreuves écrites peut obtenir, à sa demande, une prolongation du stage d’une durée d’un an au maximum.
+
+## SECTION 3 : Epreuve d’aptitude
+
+###### Art. 28 Inscription
+
+Les demandes d’admission à l’épreuve d’aptitude sont adressées, par écrit, à la commission des examens d’avocat, avec les documents attestant que les conditions prescrites à l’article 31, alinéa 1, lettres a et b, de la loi fédérale du 23 juin 2000 sur la libre circulation des avocats (LLCA)[^13], sont remplies.
+
+###### Art. 29 Session
+
+L’épreuve peut être organisée en dehors des sessions prévues pour les examens d’avocat.
+
+###### Art. 30 Modalités et contenu
+
+<sup>1</sup> L’épreuve d’aptitude se déroule oralement.
+
+<sup>2</sup> Elle porte sur les matières qui font l’objet des épreuves écrites et orales de l’examen d’avocat et qui sont substantiellement différentes de celles comprises dans le cadre de la formation suivie par le candidat dans son Etat de provenance. Il est également tenu compte de l’expérience professionnelle du candidat.
+
+<sup>3</sup> Les exigences de l’épreuve d’aptitude sont définies précisément, dans chaque cas, sur la base des pièces et des indications fournies par le candidat. Ces exigences lui sont communiquées au moins trois mois avant la date fixée pour l’épreuve.
+
+###### Art. 31 Application
+
+Pour le surplus, les dispositions pertinentes de la section 2 ci-dessus s’appliquent par analogie.
+
+## SECTION 4 : Entretien de vérification
+
+###### Art. 32 Inscription
+
+Les demandes d’entretien de vérification des compétences professionnelles sont adressées, par écrit, à la commission des examens d’avocat, avec toutes les pièces utiles.
+
+###### Art. 33 Entretien
+
+<sup>1</sup> L’entretien, d’une durée maximale de deux heures, est conduit par une délégation de la commission composée de trois membres désignés par le président.
+
+<sup>2</sup> L’entretien vise à évaluer les compétences professionnelles (art. 32 LLCA[^13]) du candidat. Celui-ci peut être questionné sur les matières qui font l’objet des épreuves de l’examen d’avocat. L’article 30, alinéa 3, est applicable par analogie.
+
+# CHAPITRE IV : Dispositions transitoires et finales[^14]
+
+###### Art. 33a[^15] Session d'examens d'automne 2010
+
+Lors de la session d'examens d'automne 2010, les épreuves orales porteront sur les branches suivantes :
+
+- a) éléments principaux du Code de procédure civile suisse, procédure civile jurassienne, voies de recours au niveau fédéral et procédures judiciaires et de plainte du droit de la poursuite pour dettes et de la faillite;
+- b) éléments principaux du Code de procédure pénale suisse, procédure pénale jurassienne et voies de recours au niveau fédéral;
+- c) droit public jurassien, selon une liste des actes normatifs cantonaux établie par la commission des examens;
+- d) procédure administrative jurassienne, éléments de procédure administrative fédérale, voies de recours au niveau fédéral et législation sur la profession d'avocat.
+
+###### Art. 34 Abrogation du droit antérieur
+
+Le règlement du 18 novembre 1980 sur le stage et les examens d'avocat est abrogé.
+
+###### Art. 35 Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1er mars 2004.
+
 Porrentruy, le 30 janvier 2004
 
-AU NOM DU TRIBUNAL CANTONAL
-Le président : Gérard Piquerez
-Le premier greffier : Jean Moritz
+AU NOM DU TRIBUNAL CANTONAL Le président : Gérard Piquerez Le premier greffier : Jean Moritz
 
-1)
-
-RSJU 188.11
-RSJU 175.1
-3) RS 935.61
-4) Nouvelle teneur selon le ch. l du règlement du 24 janvier 2008, en vigueur depuis le
-1er mars 2008
-5) Abrogé par le ch. l du règlement du 24 janvier 2008, en vigueur depuis le 1 er mars 2008
-6) Introduit par le ch. I du règlement du 15 juin 2010, en vigueur depuis le 1er octobre 2010
-7) Nouvelle teneur du titre selon le ch. I du règlement du 15 juin 2010, en vigueur depuis le
-1er octobre 2010
-8) Nouvelle teneur selon le ch. I du règlement du 15 juin 2010, en vigueur depuis le 1 er janvier
-2011
-9) Introduit par le ch. I du règlement du 15 juin 2010, en vigueur depuis le 1 er janvier 2011
-10) Abrogé par le ch. l du règlement du 4 octobre 2011, en vigueur depuis le 1 er novembre
-2011
-11) Nouvelle teneur selon le ch. l du règlement du 4 octobre 2011, en vigueur depuis le 1er
-novembre 2011
-2)
-
-9
-
-188.211
-
-10
+[^1]: RSJU 188.11
+[^2]: RSJU 176.21
+[^3]: Introduit par le ch. I du règlement du 27 juin 2016, en vigueur depuis le 1er septembre 2016
+[^4]: Abrogé par le ch. l du règlement du 4 octobre 2011, en vigueur depuis le 1er novembre 2011
+[^5]: Nouvelle teneur selon le ch. l du règlement du 24 janvier 2008, en vigueur depuis le 1er mars 2008
+[^6]: Nouvelle teneur selon le ch. l du règlement du 4 octobre 2011, en vigueur depuis le 1er novembre 2011
+[^7]: Nouvelle teneur selon le ch. I du règlement du 15 juin 2010, en vigueur depuis le 1er janvier 2011
+[^8]: Nouvelle teneur selon le ch. I du règlement du 27 juin 2016, en vigueur depuis le 1er septembre 2016
+[^9]: Abrogé par le ch. I du règlement du 27 juin 2016, en vigueur depuis le 1er septembre 2016
+[^10]: Introduit par le ch. I du règlement du 15 juin 2010, en vigueur depuis le 1er janvier 2011
+[^11]: RSJU 175.1
+[^12]: Abrogé par le ch. l du règlement du 24 janvier 2008, en vigueur depuis le 1er mars 2008
+[^13]: RS 935.61
+[^14]: Nouvelle teneur du titre selon le ch. I du règlement du 15 juin 2010, en vigueur depuis le 1er octobre 2010
+[^15]: Introduit par le ch. I du règlement du 15 juin 2010, en vigueur depuis le 1er octobre 2010
