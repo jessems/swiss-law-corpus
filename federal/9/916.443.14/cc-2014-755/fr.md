@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Ordonnance du 28 novembre 2014 concernant l'importation, le transit et l'exportation d'animaux de compagnie (OITE-AC)"
 short: "OITE-AC"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-755-20160101-fr-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-755-20160901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’importation, le transit et l’exportation
 d’animaux de compagnie
 (OITE-AC)
-du 28 novembre 2014 (Etat le 1er janvier 2016)
+du 28 novembre 2014 (Etat le 1er septembre 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 25 et 53a de la loi du 1er juillet 1966 sur les épizooties1,
@@ -57,17 +57,6 @@ ordonnance du 18 novembre 2015 réglant les échanges d’importation, de
 transit et d’exportation d’animaux et de produits animaux avec les États
 membres de l’UE, l’Islande et la Norvège4.5
 
-3 Sont réservées les ordonnances suivantes:
-
-a.
-
-ordonnance du 23 avril 2008 sur la protection des animaux6;
-
-b.
-
-ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et
-de flore protégées7.
-
 RO 2014 4521
 1
 RS 916.40
@@ -81,15 +70,25 @@ RS 916.443.11
 Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
 d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
 tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
-6
-RS 455.1
 
 1
 
 916.443.14
-Art. 2
 
 Production agricole
+
+3 Sont réservées les ordonnances suivantes:
+
+a.
+
+ordonnance du 23 avril 2008 sur la protection des animaux6;
+
+b.
+
+ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et
+de flore protégées7.
+
+Art. 2
 
 Définitions
 
@@ -141,16 +140,28 @@ nombre est inférieur ou égal à cinq. Si un voyageur emporte plus de cinq anim
 l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux avec les pays tiers8 est applicable à
 tous les animaux.9
-2 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)
 
-autorise sur demande l’importation de plus de cinq animaux de compagnie lorsque:
-
+6
 7
 8
 9
 
 2
 
+RS 455.1
+RS 453.0
+RS 916.443.10
+Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+
+Importation, transit et exportation d’animaux de compagnie. O
+
+916.443.14
+
+2 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)
+
+autorise sur demande l’importation de plus de cinq animaux de compagnie lorsque:
 a.
 
 l’importation est temporaire;
@@ -160,17 +171,7 @@ b.
 le détenteur ou une personne autorisée prend avec soi des animaux de compagnie en vue de la participation à des concours, à des expositions, à des
 manifestations sportives ou en vue de l’entraînement pour de telles manifestations; et
 
-RS 453.0
-RS 916.443.10
-Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
-d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
-tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
-
-Importation, transit et exportation d’animaux de compagnie. O
-
 c.
-
-916.443.14
 
 le détenteur ou la personne autorisée apporte la preuve que les animaux:
 1. sont inscrits à cette fin ou enregistrés auprès d’une association qui
@@ -215,8 +216,19 @@ Classification des Etats et territoires
 territoires sont classés en trois catégories:
 a.
 
+10
+
 Etats membres de l’UE et autres Etats européens utilisant un passeport pour
 animal de compagnie reconnu par l’UE;
+Abrogé par le ch. II 4 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
+
+3
+
+916.443.14
+
+Production agricole
 
 b.
 
@@ -229,18 +241,7 @@ Etats et territoires où la rage urbaine ne peut être exclue.
 
 2 Les Etats et territoires visés à l’al. 1 sont mentionnés à l’annexe 3.
 
-10
-
-Abrogé par le ch. II 4 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
-d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
-tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
-
-3
-
-916.443.14
 Art. 7
-
-Production agricole
 
 Nombre maximal
 
@@ -294,14 +295,6 @@ Certificat vétérinaire
 
 4
 
-a.
-
-par un vétérinaire officiel désigné par l’autorité compétente du pays de provenance; ou
-
-b.
-
-par un vétérinaire autorisé; ces inscriptions doivent être validées par l’autorité compétente au moyen d’un visa.
-
 RS 916.443.11
 Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
 d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
@@ -310,6 +303,14 @@ tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
 Importation, transit et exportation d’animaux de compagnie. O
 
 916.443.14
+
+a.
+
+par un vétérinaire officiel désigné par l’autorité compétente du pays de provenance, ou
+
+b.
+
+par un vétérinaire autorisé; ces inscriptions doivent être validées par l’autorité compétente au moyen d’un visa.
 
 3 Il doit comprendre une déclaration signée par le détenteur ou la personne autorisée
 
@@ -353,7 +354,18 @@ d’une vaccination précédente.
 5 La vaccination doit être faite conformément au protocole de vaccination établi par
 le fabricant.
 
+13
+
+Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+
+5
+
+916.443.14
 Art. 12
+
+Production agricole
 
 Animaux en provenance de l’UE ou d’autres Etats européens
 accompagnés d’un passeport pour animal de compagnie reconnu
@@ -365,19 +377,6 @@ doivent être accompagnés d’un passeport pour animal de compagnie.
 2 Les animaux doivent avoir fait l’objet d’une vaccination antirabique valable. La
 
 vaccination doit être inscrite dans le passeport pour animal de compagnie.
-
-13
-
-Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
-d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
-tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
-
-5
-
-916.443.14
-
-Production agricole
-
 3 Les animaux âgés de moins de 12 semaines sans vaccination antirabique et les
 
 animaux âgés de 12 à 16 semaines ayant reçu une vaccination antirabique qui n’est
@@ -386,7 +385,7 @@ a.
 
 lorsqu’une déclaration du détenteur conforme aux exigences fixées à
 l’annexe 4, ch. 5, atteste que les animaux n’ont pas eu de contacts depuis
-leur naissance avec des animaux sauvages d’espèces sensibles à la rage; ou
+leur naissance avec des animaux sauvages d’espèces sensibles à la rage, ou
 
 b.
 
@@ -420,21 +419,28 @@ vaccination doit être inscrite sur le certificat vétérinaire.
 
 animaux âgés de 12 à 16 semaines ayant reçu une vaccination antirabique qui n’est
 pas encore valable conformément à l’art. 11, al. 2, let. a, peuvent être importés:
+
+6
+
 a.
 
 lorsqu’une déclaration du détenteur conforme aux exigences fixées à
 l’annexe 4, ch. 5, atteste que les animaux n’ont pas eu de contacts depuis
-leur naissance avec des animaux sauvages d’espèces sensibles à la rage; ou
+leur naissance avec des animaux sauvages d’espèces sensibles à la rage, ou
 
 b.
 
 lorsqu’ils accompagnent leur mère dont ils dépendent encore et qui, conformément au certificat vétérinaire, a reçu une vaccination antirabique avant
 leur naissance.
 
+Importation, transit et exportation d’animaux de compagnie. O
+
 Art. 14
 
-Animaux provenant d’Etats et territoires où la rage urbaine ne
-peut être exclue
+916.443.14
+
+Animaux provenant d’Etats et territoires où la rage urbaine
+ne peut être exclue
 
 1 Les chiens, les chats et les furets provenant d’Etats et territoires visés à l’art. 6,
 
@@ -442,15 +448,10 @@ al. 1, let. c, doivent être accompagnés d’un certificat vétérinaire.
 2 Le certificat vétérinaire doit attester:
 
 a.
-6
 
-une vaccination antirabique valable; et
-
-Importation, transit et exportation d’animaux de compagnie. O
+une vaccination antirabique valable, et
 
 b.
-
-916.443.14
 
 un titrage d’anticorps à l’égard de la rage effectué dans un laboratoire agréé
 par la Commission européenne; l’OSAV publie la liste des laboratoires
@@ -462,7 +463,7 @@ agréés sur Internet14.
 le certificat vétérinaire n’est pas requis pour les animaux:
 a.
 
-qui ont été vaccinés contre la rage et soumis à un titrage d’anticorps en territoire d’importation ou dans un Etat visé à l’art. 6, al. 1, let. a; et
+qui ont été vaccinés contre la rage et soumis à un titrage d’anticorps en territoire d’importation ou dans un Etat visé à l’art. 6, al. 1, let. a, et
 
 b.
 
@@ -496,30 +497,28 @@ d’anticorps ne doit pas être renouvelé.
 
 importés d’Etats ou territoires visés à l’art. 6, al. 1, let. c, le titrage d’anticorps n’est
 pas requis pour les animaux:
+a.
 
 14
 
-a.
-
-lorsque le détenteur ou la personne autorisée fournit une déclaration conforme aux exigences fixées à l’annexe 4, ch. 5, dont il ou elle est le signataire, établissant que les animaux n’ont pas été en contact avec des animaux
-d’espèces sensibles à la rage au cours du transit par l’Etat ou le territoire visé
-à l’art. 6, al. 1, let c; et
-
-b.
-
-lorsque les animaux sont restés confinés dans le moyen de transport ou à
-l’intérieur du périmètre d’un aéroport international.
-
-www.osav.admin.ch > Thèmes > Affaires internationales > Voyager avec des animaux de
-compagnie, des aliments et des souvenirs > Voyager en Suisse avec des animaux de compagnie > Chiens, chats, furets de pays tiers (animaux de compagnie)
+lorsque le détenteur ou la personne autorisée fournit une déclaration conforme aux exigences fixées à l’annexe 4, ch. 5, dont il ou elle est le signawww.osav.admin.ch > Animaux > Voyager avec des animaux de compagnie > Chiens,
+chats et furets
 
 7
 
 916.443.14
 
-Section 3
-
 Production agricole
+
+taire, établissant que les animaux n’ont pas été en contact avec des animaux
+d’espèces sensibles à la rage au cours du transit par l’Etat ou le territoire visé
+à l’art. 6, al. 1, let c, et
+b.
+
+lorsque les animaux sont restés confinés dans le moyen de transport ou à
+l’intérieur du périmètre d’un aéroport international.
+
+Section 3
 
 Oiseaux
 
@@ -568,26 +567,25 @@ compagnie vers les Etats membres de l’UE, vers l’Islande et vers la Norvège
 exigences de police des épizooties du pays de destination s’appliquent à
 l’exportation vers d’autres Etats.
 
+8
+
+Importation, transit et exportation d’animaux de compagnie. O
+
+916.443.14
+
 Chapitre 4
 
 Obligations lors du passage de la frontière
 
 Art. 19
 
-Obligation de présenter le passeport pour animal de compagnie, le
-certificat vétérinaire ou l’autorisation
+Obligation de présenter le passeport pour animal de compagnie,
+le certificat vétérinaire ou l’autorisation
 
 Lors de l’importation ou du transit d’animaux de compagnie pour lesquels un passeport pour animal de compagnie, un certificat vétérinaire ou une autorisation est
 nécessaire, le détenteur ou la personne autorisée doit présenter à l’administration des
 douanes le passeport pour animal de compagnie, le certificat vétérinaire ou l’autorisation.
-
-8
-
-Importation, transit et exportation d’animaux de compagnie. O
-
 Art. 20
-
-916.443.14
 
 Traduction des documents
 
@@ -626,6 +624,19 @@ Art. 23a15
 Communication des données
 
 En cas de soupçon d’infractions aux législations sur les épizooties et sur la protection des animaux, les entreprises de transport sont tenues de fournir aux autorités
+
+15
+
+Introduit par le ch. II 4 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+
+9
+
+916.443.14
+
+Production agricole
+
 d’exécution, sur demande, les données concernant le détenteur ou la personne autorisée.
 
 Section 2
@@ -638,18 +649,7 @@ Contrôle du respect des dispositions sur l’importation et le transit
 L’administration des douanes contrôle le respect des dispositions sur l’importation,
 lorsque les chiens, les chats et les furets sont importés, et le respect des dispositions
 sur le transit, lorsqu’ils transitent.
-15
-
-Introduit par le ch. II 4 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
-d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
-tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
-
-9
-
-916.443.14
 Art. 25
-
-Production agricole
 
 Inscription du contrôle
 
@@ -684,26 +684,6 @@ effectuer un contrôle vétérinaire de frontière complet selon l’ordonnance 
 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation
 d’animaux et de produits animaux avec les pays tiers17.
 
-Section 4
-
-Mesures
-
-Art. 28
-
-Mesures à prendre par l’administration des douanes
-
-Si l’administration des douanes constate que les conditions d’importation ou de
-transit applicables aux animaux de compagnie ne sont pas respectées, elle le notifie à
-l’autorité vétérinaire du canton sur le territoire duquel le contrôle a été effectué. Si
-les animaux proviennent de pays tiers et sont importés ou transitent par un aéroport
-national, elle le notifie au Service vétérinaire de frontière.
-Art. 29
-
-Mesures à prendre par l’autorité vétérinaire cantonale
-
-1 Si les conditions d’importation ou de transit applicables aux animaux de compa-
-
-gnie ne sont pas remplies, l’autorité vétérinaire cantonale compétente prend les
 16
 
 17
@@ -717,8 +697,28 @@ RS 916.443.10
 
 Importation, transit et exportation d’animaux de compagnie. O
 
+Section 4
+
+Mesures
+
+Art. 28
+
+Mesures à prendre par l’administration des douanes
+
 916.443.14
 
+Si l’administration des douanes constate que les conditions d’importation ou de
+transit applicables aux animaux de compagnie ne sont pas respectées, elle le notifie à
+l’autorité vétérinaire du canton sur le territoire duquel le contrôle a été effectué. Si
+les animaux proviennent de pays tiers et sont importés ou transitent par un aéroport
+national, elle le notifie au Service vétérinaire de frontière.
+Art. 29
+
+Mesures à prendre par l’autorité vétérinaire cantonale
+
+1 Si les conditions d’importation ou de transit applicables aux animaux de compa-
+
+gnie ne sont pas remplies, l’autorité vétérinaire cantonale compétente prend les
 mesures nécessaires pour protéger la santé de l’être humain et des animaux. Font
 exception les animaux de compagnie en provenance de pays tiers qui sont importés
 ou qui transitent par un aéroport national; pour ces animaux, l’art. 30 s’applique.
@@ -761,6 +761,11 @@ l’identité et la provenance des animaux;
 b.
 
 la protection de la santé de l’être humain et des animaux.
+11
+
+916.443.14
+
+Production agricole
 
 2 En cas d’importation illégale ou de transit illégal, l’autorité de poursuite pénale
 cantonale compétente ou l’OSAV ouvre une poursuite pénale. S’il y a de plus infraction à la législation douanière, l’administration des douanes ouvre une poursuite
@@ -769,13 +774,7 @@ pénale.
 autorités cantonales compétentes, les mandats de répression et les prononcés pénaux
 pour les infractions ayant fait l’objet d’une enquête par l’administration des douanes.
 
-11
-
-916.443.14
-
 Chapitre 7
-
-Production agricole
 
 Emoluments et prise en charge des coûts
 
@@ -818,6 +817,19 @@ vétérinaires exerçant en Suisse et disposant de l’autorisation cantonale d�
 profession de vétérinaire ou par les vétérinaires employés auprès d’une personne
 disposant de cette autorisation. Ce sont les seuls autorisés à inscrire les indications
 sur le détenteur et sur l’animal dans le passeport.
+18
+19
+
+12
+
+RS 916.472
+RS 172.041.11. A partir du 1er janv. 2015: O du 19 nov. 2014 sur les émoluments relatifs
+aux publications (RO 2014 4329).
+
+Importation, transit et exportation d’animaux de compagnie. O
+
+916.443.14
+
 2 En délivrant un passeport pour animal de compagnie, le vétérinaire doit enregistrer
 
 les données suivantes:
@@ -837,20 +849,8 @@ le numéro du passeport pour animal de compagnie délivré.
 4 Elles doivent être communiquées sur demande à l’OSAV et aux autorités d’exé-
 
 cution cantonales.
-18
-19
-
-12
-
-RS 916.472
-RS 172.041.11. A partir du 1er janv. 2015: O du 19 nov. 2014 sur les émoluments relatifs
-aux publications (RO 2014 4329).
-
-Importation, transit et exportation d’animaux de compagnie. O
 
 Chapitre 9
-
-916.443.14
 
 Information et formation
 
@@ -1020,15 +1020,15 @@ Australie
 
 Bahreïn
 
-Mise à jour selon le ch. I de l’O de l’OSAV du 3 mars 2015, en vigueur depuis le
-1er avr. 2015 (RO 2015 799).
-R d’ex. (UE) no 577/2013 de la Commission du 28 juin 2013 concernant les modèles de
-documents d’identification relatifs aux mouvements non commerciaux de chiens, de chats
-et de furets, l’établissement de listes de territoires et de pays tiers ainsi que les exigences
-en matière de format, de présentation et de langues applicables aux déclarations attestant
-la conformité à certaines conditions prévues par le règlement (UE) no 576/2013 du
-Parlement européen et du Conseil, JO L 178 du 28.6.2013, p. 109; modifiée par le R d’ex.
-(UE) no 1219/2014, JO L du 14.11.2014, p. 23.
+Mise à jour selon le ch. I des O de l’OSAV du 3 mars 2015 (RO 2015 799) et du
+9 juin 2016, en vigueur depuis le 1er sept. 2016 (RO 2016 2273).
+Règlement d’exécution (UE) no 577/2013 de la Commission du 28 juin 2013 concernant
+les modèles de documents d’identification relatifs aux mouvements non commerciaux de
+chiens, de chats et de furets, l’établissement de listes de territoires et de pays tiers ainsi
+que les exigences en matière de format, de présentation et de langues applicables aux
+déclarations attestant la conformité à certaines conditions prévues par le règlement (UE)
+no 576/2013 du Parlement européen et du Conseil, JO L 178 du 28.6.2013, p. 109; modifié en dernier lieu par le règlement d’exécution (UE) 2016/561, JO L 96 du 12.4.2016,
+p. 26.
 
 Importation, transit et exportation d’animaux de compagnie. O
 
@@ -1174,8 +1174,10 @@ Vaccination antirabique
 4.1
 
 Catégories de vaccins autorisées:
-4.1.1 vaccin inactivé ayant un degré d’efficacité d’au moins une unité antigénique internationale (norme OMS); ou
-4.1.2 vaccin recombinant qui exprime la glycoprotéine immunisante du virus de la rage dans un virus vivant utilisé comme vecteur.
+4.1.1 vaccin inactivé ayant un degré d’efficacité d’au moins une unité
+antigénique internationale (norme OMS); ou
+4.1.2 vaccin recombinant qui exprime la glycoprotéine immunisante du
+virus de la rage dans un virus vivant utilisé comme vecteur.
 
 4.2
 
