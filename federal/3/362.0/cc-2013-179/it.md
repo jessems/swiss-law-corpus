@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Ordinanza dell' 8 marzo 2013 sulla parte nazionale del Sistema d'informazione di Schengen (N-SIS) e sull'ufficio SIRENE (Ordinanza N-SIS)"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-179-20151001-it-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-179-20160901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di Schengen (N-SIS) e sull’ufficio SIRENE
 362.0
 
 (Ordinanza N-SIS)
-dell’8 marzo 2013 (Stato 1° ottobre 2015)
+dell’8 marzo 2013 (Stato 1° settembre 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 355e del Codice penale1;
@@ -283,7 +283,7 @@ per controllare e diffondere le segnalazioni di persone,
 di documenti d’identità rubati, altrimenti sottratti o invalidati,
 6. il servizio responsabile della gestione del sistema automatico d’identificazione delle impronte digitali (AFIS): per trattare i dati segnaletici,
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
 gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. 2 dell’all. all’O del 2 set. 2015, in vigore dal 1° ott. 2015
 (RU 2015 3035).
@@ -386,13 +386,9 @@ Art. 8
 
 Organizzazione
 
-1 Fedpol
+1 Fedpol dirige l’ufficio SIRENE svizzero. È autorizzato a emanare istruzioni orga-
 
-dirige l’ufficio SIRENE svizzero conformemente alle disposizioni del
-manuale SIRENE (decisione di esecuzione 2013/115/UE14). È autorizzato a emanare
-ulteriori istruzioni organizzative e tecniche che precisano i compiti dell’ufficio
-SIRENE.15
-
+nizzative e tecniche che precisano i compiti dell’ufficio SIRENE.14
 2 L’ufficio SIRENE è l’interlocutore e il servizio di collegamento per:
 
 a.
@@ -414,8 +410,6 @@ L’ufficio SIRENE esegue i compiti seguenti:
 
 14
 
-15
-
 6
 
 a.
@@ -431,23 +425,20 @@ c.
 
 diffonde nel SIS tutte le restanti segnalazioni di persone; sono eccettuate le
 segnalazioni della SEM ai fini della non ammissione e del divieto di soggiorno nei confronti di cittadini di Stati terzi;
-Decisione di esecuzione 2013/115/UE della Commissione, del 26 feb. 2013, riguardante
-il manuale Sirene e altre disposizioni di attuazione per il sistema d’informazione
-Schengen di seconda generazione (SIS II), GU L 71 del 14.3.2013, pag. 1; modificata
-dalla decisione di esecuzione (UE) 2015/219, GU L 44 del 18.2.2015, pag. 75.
-Nuovo testo giusta il n. I dell’O del 25 feb. 2015, in vigore dal 26 feb. 2015
-(RU 2015 717).
-
-362.0
-
-O N-SIS
 
 d.
 
 verifica le segnalazioni in uscita compresi i dati complementari, nonché le
 informazioni supplementari controllandone l’ammissibilità formale, l’esattezza, la completezza e l’attualità; sono eccettuate le segnalazioni della SEM
-ai fini della non ammissione e del divieto di soggiorno nei confronti di cittadini di Stati terzi;
 
+Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016
+(RU 2016 2945).
+
+362.0
+
+O N-SIS
+
+ai fini della non ammissione e del divieto di soggiorno nei confronti di cittadini di Stati terzi;
 e.
 
 ordina, su incarico dell’UFG, di aggiungere un indicatore di validità alle segnalazioni in entrata per l’arresto ai fini dell’estradizione;
@@ -516,11 +507,6 @@ pseudonimi;
 b.
 
 data di nascita;
-7
-
-362.0
-
-Coordinamento e prestazioni di servizio della polizia
 
 c.
 
@@ -529,8 +515,12 @@ sesso;
 d.
 
 motivo della segnalazione;
+7
 
+362.0
 e.
+
+Coordinamento e prestazioni di servizio della polizia
 
 misura da adottare.
 
@@ -592,22 +582,22 @@ zione delle segnalazioni interconnesse.
 autorità possono vedere le connessioni soltanto se dispongono del diritto
 d’accesso alle segnalazioni interconnesse.
 
+5 Se una connessione tra segnalazioni creata da un altro Stato Schengen non è com-
+
+patibile con il diritto svizzero o con gli obblighi internazionali della Svizzera,
+l’ufficio SIRENE è tenuto ad adottare le misure necessarie affinché le autorità
+svizzere non possano vedere tale connessione.
 8
 
 362.0
 
 O N-SIS
 
-5 Se una connessione tra segnalazioni creata da un altro Stato Schengen non è com-
-
-patibile con il diritto svizzero o con gli obblighi internazionali della Svizzera,
-l’ufficio SIRENE è tenuto ad adottare le misure necessarie affinché le autorità
-svizzere non possano vedere tale connessione.
 Art. 15
 
 Scambio di informazioni supplementari
 
-1 Conformemente alle disposizioni del manuale SIRENE16, l’ufficio SIRENE scam-
+1 Conformemente alle disposizioni del manuale SIRENE15, l’ufficio SIRENE scam-
 
 bia con altri uffici SIRENE e con le autorità svizzere competenti le informazioni
 supplementari, necessarie nell’ambito della segnalazione:
@@ -670,8 +660,11 @@ soggiorno in SIMIC e trasmette all’ufficio SIRENE tutte le informazioni supple
 3 In casi urgenti le autorità di cui al capoverso 1 si rivolgono direttamente all’ufficio
 
 SIRENE.
+4 Sono fatte salve le procedure disciplinate in modo speciale per le segnalazioni per
 
-16
+l’arresto ai fini dell’estradizione (art. 24 e 25).
+
+15
 
 Cfr. nota relativa all’art. 8 cpv. 1.
 
@@ -681,9 +674,6 @@ Cfr. nota relativa all’art. 8 cpv. 1.
 
 Coordinamento e prestazioni di servizio della polizia
 
-4 Sono fatte salve le procedure disciplinate in modo speciale per le segnalazioni per
-
-l’arresto ai fini dell’estradizione (art. 24 e 25).
 Art. 17
 
 Segnalazioni di oggetti
@@ -703,15 +693,15 @@ registrate tramite uno dei seguenti sistemi d’informazione:
 a.
 
 il registro informatizzato dei veicoli e dei detentori di veicoli (MOFIS) di cui
-all’articolo 104a della legge federale del 19 dicembre 195817 sulla circolazione stradale;
+all’articolo 104a della legge federale del 19 dicembre 195816 sulla circolazione stradale;
 
 b.
 
-il sistema d’informazione sui documenti d’identità (ISA) di cui all’articolo 11 della legge del 22 giugno 200118 sui documenti d’identità;
+il sistema d’informazione sui documenti d’identità (ISA) di cui all’articolo 11 della legge del 22 giugno 200117 sui documenti d’identità;
 
 c.
 
-il sistema d’informazione per documenti di viaggio (ISR) di cui all’articolo 111 LStr19.
+il sistema d’informazione per documenti di viaggio (ISR) di cui all’articolo 111 LStr18.
 
 Art. 18
 
@@ -744,7 +734,10 @@ adottare.
 l’arresto ai fini dell’estradizione.
 4 Esso informa senza indugio il Servizio giuridico di fedpol in merito a un divieto
 
-d’entrata pronunciato in virtù degli articoli 67 capoverso 4 e 68 capoverso 3 LStr20
+d’entrata pronunciato in virtù degli articoli 67 capoverso 4 e 68 capoverso 3 LStr19
+quando viene fermata una persona segnalata ai fini della non ammissione e del
+divieto di soggiorno.
+16
 17
 18
 19
@@ -754,13 +747,12 @@ d’entrata pronunciato in virtù degli articoli 67 capoverso 4 e 68 capoverso 3
 RS 741.01
 RS 143.1
 RS 142.20
+RS 142.20
 
 362.0
 
 O N-SIS
 
-quando viene fermata una persona segnalata ai fini della non ammissione e del
-divieto di soggiorno.
 Art. 19
 
 Procedura in caso di riscontro positivo all’estero
@@ -777,8 +769,8 @@ consentito rinunciare a prendere contatto ai sensi del capoverso 1, se la misura
 
 Capitolo 6: Categorie di segnalazione
 Sezione 1:
-Segnalazioni di cittadini di Stati terzi
-ai fini della non ammissione e del divieto di soggiorno
+Segnalazioni di cittadini di Stati terzi ai fini della non ammissione e del
+divieto di soggiorno
 Art. 20
 
 Condizione
@@ -795,7 +787,7 @@ Procedura di segnalazione
 sione e del divieto di soggiorno.
 2 Ai divieti d’entrata pronunciati dal Servizio giuridico di fedpol secondo gli arti-
 
-coli 67 capoverso 4 e 68 capoverso 3 LStr21, si applica la procedura di segnalazione
+coli 67 capoverso 4 e 68 capoverso 3 LStr20, si applica la procedura di segnalazione
 di cui all’articolo 16 capoverso 1.
 3 La SEM e il Servizio giuridico di fedpol garantiscono che l’ufficio SIRENE, al
 
@@ -808,7 +800,10 @@ Misure
 1 In caso di riscontro positivo alla frontiera, l’entrata è negata sempre che non sia
 
 applicata la procedura di cui al capoverso 3.
+2 In caso di riscontro positivo sul territorio nazionale, le autorità competenti per
 
+l’esecuzione della LStr21 stabiliscono la misura da adottare nel caso concreto conformemente alle basi giuridiche, sempre che non sia applicata la procedura di cui al
+capoverso 3.
 20
 21
 
@@ -821,14 +816,10 @@ RS 142.20
 
 Coordinamento e prestazioni di servizio della polizia
 
-2 In caso di riscontro positivo sul territorio nazionale, le autorità competenti per
-
-l’esecuzione della LStr22 stabiliscono la misura da adottare nel caso concreto conformemente alle basi giuridiche, sempre che non sia applicata la procedura di cui al
-capoverso 3.
 3 Se sono segnalati cittadini di Stati terzi autorizzati a circolare liberamente in virtù
-dell’Accordo del 21 giugno 199923 tra la Confederazione Svizzera, da una parte, e la
+dell’Accordo del 21 giugno 199922 tra la Confederazione Svizzera, da una parte, e la
 Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle
-persone oppure in virtù della Convenzione del 4 gennaio 196024 istitutiva dell’Associazione europea di libero scambio, l’ufficio SIRENE consulta lo Stato Schengen
+persone oppure in virtù della Convenzione del 4 gennaio 196023 istitutiva dell’Associazione europea di libero scambio, l’ufficio SIRENE consulta lo Stato Schengen
 autore della segnalazione al fine di comunicare senza indugio alle autorità svizzere i
 motivi alla base della segnalazione.
 
@@ -876,14 +867,17 @@ SIRENE anche per e-mail, per fax o per telefono.
 
 verso 1 può indirizzare la propria richiesta di segnalazione direttamente all’ufficio
 SIRENE.
+3 Se la richiesta di segnalazione è indirizzata direttamente all’ufficio SIRENE, esso
+consulta l’UFG e, su incarico di quest’ultimo, diffonde la segnalazione.
+4 Se mancano documenti o dati oppure se sono incompleti, l’ufficio SIRENE consul-
+
+ta le autorità responsabili della Confederazione o dei Cantoni.
 
 22
 23
-24
 
 12
 
-RS 142.20
 RS 0.142.112.681
 RS 0.632.31
 
@@ -891,11 +885,6 @@ RS 0.632.31
 
 O N-SIS
 
-3 Se la richiesta di segnalazione è indirizzata direttamente all’ufficio SIRENE, esso
-consulta l’UFG e, su incarico di quest’ultimo, diffonde la segnalazione.
-4 Se mancano documenti o dati oppure se sono incompleti, l’ufficio SIRENE consul-
-
-ta le autorità responsabili della Confederazione o dei Cantoni.
 5 La richiesta scritta e i relativi documenti devono essere inviati all’UFG in ogni
 
 caso al più tardi il giorno feriale successivo; in caso contrario la segnalazione è
@@ -963,12 +952,7 @@ b.
 
 di cui si deve accertare il luogo di dimora.
 
-13
-
-362.0
 Art. 29
-
-Coordinamento e prestazioni di servizio della polizia
 
 Condizioni
 
@@ -976,13 +960,15 @@ Condizioni
 a.
 
 devono essere assolutamente internate per decisione di un’autorità competente; o
+13
 
+362.0
 b.
-
-sono minorenni.
-
 Art. 30
 
+Coordinamento e prestazioni di servizio della polizia
+
+sono minorenni.
 Misure
 
 1 L’ufficio SIRENE comunica allo Stato Schengen autore della segnalazione il luogo
@@ -1018,8 +1004,6 @@ Condizioni
 su domanda di un’autorità di perseguimento penale o di un tribunale.
 2 È consentito segnalare soltanto le persone seguenti:
 
-14
-
 a.
 
 i testimoni;
@@ -1033,19 +1017,21 @@ c.
 gli imputati o i condannati cui devono essere notificati una sentenza penale,
 altri documenti o un’ingiunzione di presentarsi per espiare una pena detentiva.
 
-362.0
-
-O N-SIS
-
 Art. 32
 
 Misura
 
 L’ufficio SIRENE comunica allo Stato Schengen autore della segnalazione il domicilio o il luogo di dimora della persona.
 
+14
+
+362.0
+
+O N-SIS
+
 Sezione 5:
-Segnalazioni di persone e oggetti ai fini di una sorveglianza discreta
-o di un controllo mirato
+Segnalazioni di persone e oggetti ai fini di una sorveglianza discreta o di
+un controllo mirato
 Art. 33
 
 Condizioni
@@ -1083,7 +1069,7 @@ cantonale lo prevede e se sussistono indizi concreti di un collegamento con reat
 gravi o con gravi minacce di cui al capoverso 2.
 5 Per reati gravi ai sensi dei capoversi 2 e 4 s’intendono i reati di cui all’articolo 286
 
-capoverso 2 del Codice di procedura penale25.
+capoverso 2 del Codice di procedura penale24.
 Art. 34
 
 Misure
@@ -1092,7 +1078,7 @@ Misure
 
 segnalazione, tramite l’ufficio SIRENE, le informazioni elencate qui di seguito raccolte in occasione dei controlli di polizia:
 
-25
+24
 
 a.
 
@@ -1101,14 +1087,6 @@ il luogo, il momento e il motivo del controllo;
 b.
 
 l’itinerario e la destinazione del viaggio;
-
-RS 312.0
-
-15
-
-362.0
-
-Coordinamento e prestazioni di servizio della polizia
 
 c.
 
@@ -1122,6 +1100,13 @@ il veicolo, il natante, l’aeromobile o il container usati;
 e.
 
 gli oggetti trasportati;
+RS 312.0
+
+15
+
+362.0
+
+Coordinamento e prestazioni di servizio della polizia
 
 f.
 
@@ -1231,7 +1216,7 @@ per prevenire un reato grave.
 3 Per
 
 reati gravi ai sensi del capoverso 2 lettera c s’intendono i reati di cui
-all’articolo 286 capoverso 2 del Codice di procedura penale26.
+all’articolo 286 capoverso 2 del Codice di procedura penale25.
 
 Art. 39
 
@@ -1257,7 +1242,7 @@ Distinzione tra persone con caratteristiche simili
 segnalante se, quando registra o diffonde una nuova segnalazione, constata che è già
 segnalata una persona con i medesimi elementi di descrizione dell’identità. Verifica
 se si tratta della medesima persona.
-26
+25
 
 RS 312.0
 
@@ -1283,7 +1268,7 @@ Segnalazioni multiple
 uscita.
 2 Se in occasione della segnalazione di una persona o di un oggetto risulta che è già
 
-oggetto di una segnalazione in uscita, l’ufficio SIRENE stabilisce, in base al manuale SIRENE27 e dopo aver consultato le autorità segnalanti, quale segnalazione ha la
+oggetto di una segnalazione in uscita, l’ufficio SIRENE stabilisce, in base al manuale SIRENE26 e dopo aver consultato le autorità segnalanti, quale segnalazione ha la
 priorità.
 3 Se in occasione della segnalazione di una persona risulta che essa è già oggetto di
 una segnalazione in entrata, l’ufficio SIRENE si accorda sull’inserimento della
@@ -1317,7 +1302,7 @@ permettere alla persona la cui identità è stata usurpata di comprovare la prop
 
 tati soltanto i seguenti dati personali:
 
-27
+26
 
 18
 
@@ -1450,7 +1435,7 @@ Scambio di dati con Europol ed Eurojust
 
 richiamo ai dati registrati nel SIS in virtù degli articoli 23, 32 e 34. Il trattamento
 delle informazioni ottenute tramite la consultazione del SIS è soggetto all’approvazione dell’autorità segnalante. Il trattamento deve rispettare le disposizioni
-dell’Accordo del 24 settembre 200428 tra la Confederazione Svizzera e l’Ufficio
+dell’Accordo del 24 settembre 200427 tra la Confederazione Svizzera e l’Ufficio
 europeo di polizia. Europol può chiedere ulteriori informazioni alla Svizzera, purché
 sia essa ad aver effettuato la segnalazione.
 2 Nell’ambito dei loro compiti, i membri nazionali di Eurojust e i loro assistenti pos-
@@ -1472,7 +1457,7 @@ Archiviazione
 
 sono destinati alla cancellazione, assieme a tutti i documenti che vi si riferiscono:
 a.
-28
+27
 
 20
 
@@ -1518,7 +1503,7 @@ delle segnalazioni la cui durata di conservazione è stata prorogata.
 i dati necessari per allestire le statistiche.
 3 Nell’ambito degli obblighi di comunicazione sanciti dagli Accordi di associazione
 
-alla normativa di Schengen29, è consentito comunicare le statistiche agli organi
+alla normativa di Schengen28, è consentito comunicare le statistiche agli organi
 dell’UE.
 
 Sezione 2: Diritti degli interessati
@@ -1548,7 +1533,7 @@ informazione.
 
 informata sulle misure adottate al più tardi tre mesi dopo la ricezione della sua
 richiesta.
-29
+28
 
 Tali Acc. sono elencati nell’all. 1.
 
@@ -1565,7 +1550,7 @@ Diritto di informazione in caso d’ingiunzione di divieto di entrata
 1 I cittadini di Stati terzi oggetto di una segnalazione ai fini della non ammissione e
 
 del divieto di soggiorno ricevono d’ufficio le informazioni di cui all’articolo 8 della
-legge federale del 19 giugno 199230 sulla protezione dei dati (LPD).
+legge federale del 19 giugno 199229 sulla protezione dei dati (LPD).
 2 È consentito rinunciare a informare la persona interessata conformemente al capo-
 
 verso 1 se:
@@ -1587,8 +1572,8 @@ Art. 52
 
 Risarcimento dei danni
 
-La responsabilità per danni correlati alla gestione del SIS è retta dagli articoli
-19a–19c della legge del 14 marzo 195831 sulla responsabilità.
+La responsabilità per danni correlati alla gestione del SIS è retta dagli articoli 19a–
+19c della legge del 14 marzo 195830 sulla responsabilità.
 
 Sezione 3:
 Sicurezza dei dati, consulenza in materia di protezione dei dati e
@@ -1601,12 +1586,12 @@ Sicurezza dei dati
 
 a.
 
-l’ordinanza del 14 giugno 199332 relativa alla legge federale sulla protezione
+l’ordinanza del 14 giugno 199331 relativa alla legge federale sulla protezione
 dei dati;
 
 b.
 
-l’ordinanza del 9 dicembre 201133 sull’informatica nell’Amministrazione
+l’ordinanza del 9 dicembre 201132 sull’informatica nell’Amministrazione
 federale;
 
 c.
@@ -1619,10 +1604,10 @@ verso 2 le misure organizzative e tecniche da adottare per evitare il trattament
 autorizzato dei dati e disciplina la verbalizzazione automatica del trattamento e della
 consultazione dei dati.
 
+29
 30
 31
 32
-33
 
 22
 
@@ -1695,10 +1680,10 @@ Art. 57
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 maggio 200834 sulla parte nazionale del Sistema d’informazione
+L’ordinanza del 7 maggio 200833 sulla parte nazionale del Sistema d’informazione
 di Schengen (N-SIS) e sull’ufficio SIRENE è abrogata.
 
-34
+33
 
 [RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18]
 
@@ -1728,44 +1713,46 @@ Gli accordi di associazione della Svizzera alla normativa di Schengen sono:
 
 f.
 
+34
 35
 36
 37
 38
 39
-40
 
 a.
 
-l’Accordo del 26 ottobre 200435 tra la Confederazione Svizzera, l’Unione
+l’Accordo del 26 ottobre 200434 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-l’Accordo del 26 ottobre 200436 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+l’Accordo del 26 ottobre 200435 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-la Convenzione del 22 settembre 201137 tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la
+la Convenzione del 22 settembre 201136 tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la
 Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo
 dell’acquis di Schengen;
 
 d.
 
-l’Accordo del 17 dicembre 200438 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+l’Accordo del 17 dicembre 200437 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-l’Accordo del 28 aprile 200539 tra la Confederazione Svizzera e il Regno di
+l’Accordo del 28 aprile 200538 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-il Protocollo del 28 febbraio 200840 tra la Confederazione Svizzera,
-l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra la
-Confederazione Svizzera, l’Unione europea e la Comunità europea,
-riguardante l’associazione della Confederazione Svizzera
-all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+il Protocollo del 28 febbraio 200839 tra la Confederazione Svizzera,
+l’Unione europea, la Comunità europea e il Principato del
+Liechtenstein sull’adesione del Principato del Liechtenstein
+all’Accordo tra la Confederazione Svizzera, l’Unione europea e la
+Comunità europea, riguardante l’associazione della Confederazione
+Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis
+di Schengen.
 RS 0.362.31
 RS 0.362.1
 RS 0.362.11
@@ -1785,15 +1772,19 @@ Diritti d’accesso e di trattamento concernenti il sistema di gestione delle pr
 Livelli d’accesso
 A
 
-= consultare
+=
+
+consultare
 
 B
 
-= trattare
+=
 
-vuoto
+trattare
 
-= nessun diritto d’accesso
+vuoto =
+
+nessun diritto d’accesso
 
 Abbreviazioni delle autorità
 fedpol I
@@ -1803,8 +1794,7 @@ Ufficio federale di polizia: Servizio giuridico
 fedpol II
 
 Ufficio federale di polizia: servizi responsabili della corrispondenza con Interpol, Centrale operativa e ufficio SIRENE (*I servizi
-responsabili della corrispondenza con Interpol dispongono soltanto del diritto di consultazione, ad eccezione del commissariato
-Identificazioni internazionali.)
+responsabili della corrispondenza con Interpol dispongono soltanto del diritto di consultazione, ad eccezione del commissariato Identificazioni internazionali.)
 
 UFG I
 
@@ -1859,25 +1849,29 @@ B
 Coordinamento e prestazioni di servizio della polizia
 
 362.0
-Allegato 341
+Allegato 340
 (art. 7 cpv. 2 e 11 cpv. 1)
 
-1
+1.
 
 Diritti d’accesso e di trattamento dei dati memorizzati nel SIS
 
 Livelli d’accesso
 A
 
-= consultare
+=
+
+consultare
 
 B
 
-= trattare
+=
 
-vuoto
+trattare
 
-= nessun diritto d’accesso
+vuoto =
+
+nessun diritto d’accesso
 
 Abbreviazioni delle autorità
 fedpol I
@@ -1922,7 +1916,7 @@ UFG I
 
 Ufficio federale di giustizia: ambito direzionale Assistenza giudiziaria internazionale
 
-41
+40
 
 28
 
@@ -2570,8 +2564,9 @@ A
 
 A
 
-k. Documenti d’identità quali passaporti, carte d’identità, licenze di condurre, titoli di
-soggiorno e documenti di viaggio
+k. Documenti d’identità quali passaporti,
+carte d’identità, licenze di condurre, titoli
+di soggiorno e documenti di viaggio
 
 A
 
@@ -2740,7 +2735,7 @@ A
 
 Coordinamento e prestazioni di servizio della polizia
 
-2
+2.
 Dati memorizzati nel SIS
 2.1
 Segnalazioni di persone
@@ -2775,8 +2770,7 @@ Mento
 Denti
 Andatura
 
-2.1.2 Informazioni supplementari in caso di usurpazione
-di identità
+2.1.2 Informazioni supplementari in caso di usurpazione di identità
 Informazioni sull’avvertimento
 Cognomi
 Nomi
@@ -2785,14 +2779,14 @@ Cognomi utilizzati precedentemente
 Pseudonimi
 Caratteristica fisica
 Numero del documento
+Data di rilascio
+Autorità di rilascio
+
 32
 
 O N-SIS
 
 362.0
-
-Data di rilascio
-Autorità di rilascio
 
 2.1.3 Informazioni su dati binari
 Tipo di immagine
@@ -2824,13 +2818,19 @@ Categoria
 Marca
 Modello
 Calibro
-RFID set ID42
+RFID set ID41
 Numero del tag RFID
 
 2.2.3 Documento d’identità
 Numero del documento 1
 Numero del documento 2
-42
+Categoria
+Stato
+Rilasciato a
+Rilasciato il
+Cognomi
+Nomi
+41
 
 RFID: Radio frequency identification (tecnologia d’identificazione tramite radiofrequenza)
 
@@ -2840,12 +2840,6 @@ RFID: Radio frequency identification (tecnologia d’identificazione tramite rad
 
 Coordinamento e prestazioni di servizio della polizia
 
-Categoria
-Stato
-Rilasciato a
-Rilasciato il
-Cognomi
-Nomi
 Data di nascita
 Sesso
 Furto/Perdita
@@ -2881,12 +2875,6 @@ Colore
 Numero di serie
 Numero di flotta
 Numero del motore
-34
-
-O N-SIS
-
-362.0
-
 Capacità del motore
 Marca del motore
 Numero d’immatricolazione
@@ -2894,6 +2882,12 @@ RFID set ID
 Numero del tag RFID
 VIN
 Avvertimento
+
+34
+
+O N-SIS
+
+362.0
 
 2.2.7 Aeromobile
 Categoria
@@ -2930,12 +2924,6 @@ Quantità di alberi
 Numero di marca
 Numero di scafo
 Quantità di scafi
-35
-
-362.0
-
-Coordinamento e prestazioni di servizio della polizia
-
 Materiale dello scafo
 Numero della vela
 Numero d’identificazione esterno
@@ -2947,6 +2935,12 @@ Marca e numero di serie
 Categoria
 Marca
 Tipo
+35
+
+362.0
+
+Coordinamento e prestazioni di servizio della polizia
+
 Anno di produzione
 Colore
 Potenza del motore
@@ -2964,8 +2958,7 @@ Potenza del motore
 Tipo di carburante
 
 2.2.10 Container
-Numero del Bureau International des Containers et du Transport Intermodal
-(numero BIC)
+Numero del Bureau International des Containers et du Transport Intermodal (numero BIC)
 Altri numeri
 Altezza (m)
 Larghezza (m)
@@ -2977,11 +2970,6 @@ Avvertimento
 Targa
 Stato
 Furto/perdita
-36
-
-O N-SIS
-
-362.0
 
 2.2.12 Titolo
 International Securities Identification Number (numero ISIN)
@@ -2997,6 +2985,12 @@ Serie
 Ufficio di pagamento
 Codice d’identificazione bancaria (BIC, Bank Identifier Code)
 Giurisprudenza
+36
+
+O N-SIS
+
+362.0
+
 Importo originario
 Mercato valutario
 Unit
@@ -3029,9 +3023,12 @@ Coordinamento e prestazioni di servizio della polizia
 Allegato 4
 (art. 26 cpv. 2 e 3)
 
-Informazioni supplementari relative alle segnalazioni
-per l’arresto ai fini dell’estradizione
-1 Identità
+Informazioni supplementari relative alle segnalazioni per
+l’arresto ai fini dell’estradizione
+1.
+
+Identità
+
 Cognomi
 Nomi
 Cognomi alla nascita
@@ -3042,7 +3039,11 @@ Sesso
 Nazionalità
 Pseudonimo
 Identità usurpate
-2 Ulteriori informazioni sull’identità
+
+2.
+
+Ulteriori informazioni sull’identità
+
 Luogo di domicilio / ultimo indirizzo conosciuto
 Lingue parlate o comprese dalla persona
 Descrizione della persona ricercata, comprese le caratteristiche fisiche imalterabili o
@@ -3058,7 +3059,11 @@ Autorità di rilascio
 Data di scadenza
 Cognome e nome del padre
 Cognome e nome della madre
-3 Informazioni sul mandato d’arresto/sulla sentenza
+
+3.
+
+Informazioni sul mandato d’arresto/sulla sentenza
+
 Mandato d’arresto, sentenza passata in giudicato ed esecutiva o documento dal
 medesimo effetto giuridico
 Data del mandato d’arresto
@@ -3066,22 +3071,26 @@ Denominazione dell’autorità/del tribunale che ha emesso il mandato o pronunci
 la sentenza
 Indirizzo
 Numero del fascicolo/numero di riferimento
-Data della sentenza o del documento dal medesimo effetto giuridico
-Pena massima comminata
-Pena inflitta
 38
-
-O N-SIS
 
 362.0
 
+O N-SIS
+
+Data della sentenza o del documento dal medesimo effetto giuridico
+Pena massima comminata
+Pena inflitta
 Pena rimanente da scontare
 Misure
 Durata della pena o della misura
 Liberazione condizionale, successo del periodo di prova, revisione della sentenza
 penale
 Sentenza contumaciale, informazioni sulla sentenza contumaciale, garanzie legali
-4 Informazioni sui reati
+
+4.
+
+Informazioni sui reati
+
 Numero di reati
 Data/periodo di commissione dei reati
 Luoghi dei reati
@@ -3089,24 +3098,39 @@ Descrizione dei fatti e delle conseguenze
 Grado di partecipazione (autore principale, coautore, complice, altro)
 Disposizioni di legge applicabili
 Qualificazione giuridica dei reati
-5 Ulteriori informazioni
+
+5.
+
+Ulteriori informazioni
+
 Altre circostanze pertinenti inerenti al caso
 Informazioni sulla confisca di beni patrimoniali
 Descrizione dei beni patrimoniali (compresa la loro ubicazione)
-6 Informazioni specifiche sull’Autorità centrale (UFG)
+
+6.
+
+Informazioni specifiche sull’Autorità centrale (UFG)
+
 Denominazione dell’Autorità centrale
 Indirizzo/casella postale
 Persona di contatto
 Numero di telefono
 Numero di fax
 E-mail
-7 Allegati
+
+7.
+
+Allegati
+
 Formato del file
 Nome del file
-8 Altre informazioni
+
+8.
+
+Altre informazioni
+
 Connessioni con altre segnalazioni
 Avvisi di pericolo (persona armata, violenta, in fuga)
-
 39
 
 362.0
