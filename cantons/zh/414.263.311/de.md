@@ -1,21 +1,21 @@
 ---
 jurisdiction: "ZH"
 number: "414.263.311"
-title: "Besondere Studienordnung für den Bachelor of Arts in Vermittlung von Kunst und Design der Zürcher Hochschule der Künste"
+title: "Besondere Studienordnung für den Bachelor of Arts in Art Education der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2014-09-15"
-source: "https://www.lexfind.ch/tolv/133014/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/133015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23698"
 format: "pdf"
 ---
 
-Vermittlung von Kunst und Design an der ZHdK
+Bachelor of Arts in Art Education der ZHdK
 
 414.263.311
 
 Besondere Studienordnung
-für den Bachelor of Arts in Vermittlung von Kunst
-und Design der Zürcher Hochschule der Künste
+für den Bachelor of Arts in Art Education
+der Zürcher Hochschule der Künste8
 (vom 26. August 2009)1
 Die Hochschulleitung,
 gestützt auf § 2 Abs. 2 der Allgemeinen Studienordnung der Zürcher
@@ -24,8 +24,9 @@ beschliesst:
 
 A. Allgemeines
 § 1. 1 Die Besondere Studienordnung (BSO) regelt die Zulassung Gegenstand und
-zum Studium und die Organisation des Studiums im Studiengang Geltungsbereich
-Bachelor of Arts in Vermittlung von Kunst und Design im Departement Kulturanalysen und Vermittlung und gilt für die Vertiefungen:5
+zum Studium und die Organisation des Studiums im Studiengang Ba- Geltungsbereich
+chelor of Arts in Art Education im Departement Kulturanalysen und
+Vermittlung und gilt für die Vertiefungen:8
 a. Bildnerisches Gestalten an Maturitätsschulen,
 b. Ästhetische Bildung/Soziokultur.
 2 Soweit die BSO keine Regelung enthält, gelten die Bestimmungen der ASO.
@@ -35,16 +36,15 @@ Bildungs- und Kulturbereich ausgebildet. In den zwei Vertiefungen Studiums
 entwickeln sie Lehr-Lern-Kompetenzen für unterschiedliche Zielgruppen.
 2 Die Studierenden der Vertiefung Bildnerisches Gestalten an Maturitätsschulen werden entsprechend den Vorgaben des Reglements über
 die Anerkennung der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) auf
-ihre berufliche Tätigkeit vorbereitet. Das Lehrdiplom für Maturitätsschulen, Fachrichtung Bildnerisches Gestalten, wird nach dem konsekutiven Studium im Master of Arts in Art Education, Vertiefung Bilden und Vermitteln, oder einem vergleichbaren Masterstudiengang
-erlangt.
+ihre berufliche Tätigkeit vorbereitet. Das Lehrdiplom für Maturitätsschulen, Fachrichtung Bildnerisches Gestalten, wird nach dem konsekutiven Studium im Master of Arts in Art Education, Vertiefung Kunstpädagogik, oder einem vergleichbaren Masterstudiengang erlangt.8
 
-1. 10. 14 - 86
+1. 10. 16 - 94
 
 1
 
 414.263.311
 
-Vermittlung von Kunst und Design an der ZHdK
+Bachelor of Arts in Art Education der ZHdK
 
 3 Die Studierenden der Vertiefung Ästhetische Bildung/Soziokultur werden auf die Vermittlung von Kunst, Design und Kultur vorbereitet, insbesondere auf das Anleiten und das Begleiten der Herstellung entsprechender Werke und Produkte.
 
@@ -82,7 +82,7 @@ der Zulassung zur fachlichen Eignungsabklärung,
 der fachlichen Eignungsabklärung,
 dem Entscheid über die Zulassung zum Studium.
 
-Vermittlung von Kunst und Design an der ZHdK
+Bachelor of Arts in Art Education der ZHdK
 
 414.263.311
 
@@ -120,13 +120,13 @@ und Termine
 zuständig.
 2 Sie bestimmt für jede Vertiefung eine Prüfungskommission, bestehend aus mindestens zwei Dozierenden des Studiengangs.7
 
-1. 10. 14 - 86
+1. 10. 16 - 94
 
 3
 
 414.263.311
 
-Vermittlung von Kunst und Design an der ZHdK
+Bachelor of Arts in Art Education der ZHdK
 
 3 Über die definitive Zulassung entscheidet die Departementsleitung auf Antrag der Studiengangsleitung. Die Studiengangsleitung
 stützt ihre Anträge auf die Ergebnisse der Prüfungskommission.
@@ -165,7 +165,7 @@ des Studiengangs.
 
 4
 
-Vermittlung von Kunst und Design an der ZHdK
+Bachelor of Arts in Art Education der ZHdK
 
 414.263.311
 
@@ -204,13 +204,13 @@ für diesen Entscheid ist die Studiengangsleitung.
 tungen werden mit «bestanden» oder «nicht bestanden» oder mit den
 Buchstaben A bis F bewertet.
 
-1. 10. 14 - 86
+1. 10. 16 - 94
 
 5
 
 414.263.311
 
-Vermittlung von Kunst und Design an der ZHdK
+Bachelor of Arts in Art Education der ZHdK
 
 2 Im Falle von Team-Teaching werden die Studienleistungen von
 den Dozierenden gemeinsam bewertet. In strittigen Fällen entscheidet
@@ -250,7 +250,7 @@ Primarstufe, der Sekundarstufe I, für Maturitätsschulen und für Sonderpädago
 
 6
 
-Vermittlung von Kunst und Design an der ZHdK
+Bachelor of Arts in Art Education der ZHdK
 
 414.263.311
 
@@ -288,13 +288,13 @@ gelten Hospitationen, Übungen sowie längere selbst verantwortete
 Lehr- und Vermittlungstätigkeiten und Lehrproben.
 4 Die Studierenden bemühen sich selbst um einen Praktikumsplatz.
 
-1. 10. 14 - 86
+1. 10. 16 - 94
 
 7
 
 414.263.311
 
-Vermittlung von Kunst und Design an der ZHdK
+Bachelor of Arts in Art Education der ZHdK
 
 5 Die Studiengangsleitung anerkennt das Praktikum, wenn die im
 Ausbildungskonzept geregelten inhaltlichen und organisatorischen
@@ -348,7 +348,7 @@ Infrastruktur
 
 8
 
-Vermittlung von Kunst und Design an der ZHdK
+Bachelor of Arts in Art Education der ZHdK
 
 414.263.311
 
@@ -384,7 +384,7 @@ LS 410.5.
 3 LS 414.262.
 2
 
-1. 10. 14 - 86
+1. 10. 16 - 94
 
 9
 
@@ -392,7 +392,7 @@ LS 410.5.
 
 4
 
-Vermittlung von Kunst und Design an der ZHdK
+Bachelor of Arts in Art Education der ZHdK
 
 Eingefügt durch B vom 29. August 2012 (OS 67, 582; ABl 2012-10-12). In
 Kraft seit 1. Februar 2013.
@@ -402,5 +402,7 @@ seit 1. Februar 2013.
 15. September 2014.
 7 Fassung gemäss B vom 7. Mai 2014 (OS 69, 337; ABl 2014-06-13). In Kraft seit
 15. September 2014.
+8 Fassung gemäss B vom 20. Januar 2016 (OS 71, 239; ABl 2016-04-29). In Kraft
+seit 1. September 2016.
 
 10
