@@ -3,13 +3,13 @@ jurisdiction: "ZH"
 number: "414.263.315"
 title: "Besondere Studienordnung für den Master of Arts in Art Education der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2014-09-15"
-source: "https://www.lexfind.ch/tolv/132972/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/132975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23691"
 format: "pdf"
 ---
 
-Master of Arts in Art Education an der ZHdK
+Master of Arts in Art Education der ZHdK
 
 414.263.315
 
@@ -26,11 +26,11 @@ A. Allgemeines
 § 1. 1 Die Besondere Studienordnung (BSO) regelt die Grund- Gegenstand und
 sätze der Zulassung zum Studium und der Organisation des Studiums Geltungsbereich
 im Master of Arts in Art Education im Departement Kulturanalysen
-und -Vermittlung. Sie gilt für die Vertiefungen:
-a. Bilden und Vermitteln (Lehrende für Bildnerisches Gestalten an
-Maturitätsschulen),
-b.7 Ausstellen und Vermitteln (Ausstellungsmacherinnen / Ausstellungsmacher und Kulturvermittelnde),
-c. Publizieren und Vermitteln (Expertinnen und Experten der fachnahen öffentlich-medialen Kommunikation).
+und Vermittlung. Sie gilt für die Vertiefungen:9
+a. Kunstpädagogik (Lehrende für Bildnerisches Gestalten an Maturitätsschulen),
+b. Curatorial Studies (Kuratorinnen und Kuratoren sowie Kunst- und
+Kulturvermittelnde),
+c. Kulturpublizistik (Expertinnen und Experten in den Bereichen Journalismus/Publizistik, Organisationskommunikation sowie Medienkonzeption).
 2 Soweit die BSO keine Regelung enthält, gelten die Bestimmungen
 der ASO.
 3 Das Ausbildungskonzept regelt die inhaltlichen Ziele und Grundlagen.
@@ -43,18 +43,19 @@ reflektieren und in unterschiedlichen Kontexten und Medien sowie für
 verschiedene Zielgruppen zu vermitteln.
 3 Neben einem gemeinsamen Basisprogramm führen die Vertiefungen zu drei unterschiedlichen Abschlüssen.4
 
-1. 10. 14 - 86
+1. 10. 16 - 94
 
 1
 
 414.263.315
 
-Master of Arts in Art Education an der ZHdK
+Master of Arts in Art Education der ZHdK
 
-4 In der Vertiefung «Bilden und Vermitteln» werden der Masterabschluss und das Lehrdiplom für Maturitätsschulen im Fach Bildnerisches Gestalten gemäss dem konsekutiv aufgebauten Studium und
-aufgrund der integrierten Ausbildung zeitgleich erlangt. Das Studium
-richtet sich nach den Vorgaben des Reglements über die Anerkennung
-der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+4 In der Vertiefung «Kunstpädagogik» werden der Masterabschluss
+und das Lehrdiplom für Maturitätsschulen im Fach Bildnerisches Gestalten gemäss dem konsekutiv aufgebauten Studium und aufgrund
+der integrierten Ausbildung zeitgleich erlangt. Das Studium richtet sich
+nach den Vorgaben des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der
+kantonalen Erziehungsdirektoren (EDK).9
 
 B. Zulassung zum Studium
 Allgemeine
@@ -69,18 +70,16 @@ soweit erforderlich, über genügend Englischkenntnisse verfügt, um
 dem Unterricht folgen zu können.
 2 Die Zahl der Studienplätze ist beschränkt.
 3 Die verfügbaren Studienplätze werden im Rahmen des Aufnahmeverfahrens aufgrund einer Bestenliste vergeben.
-4 Die Aufnahme sur dossier ist für die Vertiefungen «Ausstellen
-und Vermitteln» und «Publizieren und Vermitteln» möglich.4
+4 Die Aufnahme sur dossier ist für die Vertiefungen «Curatorial Studies» und «Kulturpublizistik» möglich.9
 5 Die Zulassung zum Studium gilt unter der Bedingung, dass der
 Masterstudiengang durchgeführt wird.
 
 Besondere
 Voraussetzungen
-für die Vertiefung «Bilden
-und Vermitteln»
+für die Vertiefung «Kunstpädagogik»
 
-§ 4.7 1 Folgende besondere Regelungen gelten für die Vertiefung
-«Bilden und Vermitteln»:4
+§ 4. 1 Folgende besondere Regelungen gelten für die Vertiefung
+«Kunstpädagogik»:9
 a. Die Erlangung des Lehrdiploms für Maturitätsschulen setzt eine
 gymnasiale Maturität oder ein EDK-anerkanntes Primarlehrerdiplom voraus.
 b. Eine Aufnahme sur dossier ist möglich mit Ausnahme von lit. a.
@@ -92,7 +91,7 @@ allfälliger Nachleistungen wird vor Beginn des Studiums von der Studiengangslei
 
 2
 
-Master of Arts in Art Education an der ZHdK
+Master of Arts in Art Education der ZHdK
 
 414.263.315
 
@@ -120,9 +119,8 @@ Tertiärstufe,
 d. Arbeitsproben mit Bezug zu den für das Studium der Vertiefung
 relevanten Feldern,
 e. begründetes Motivationsschreiben mit Angaben zum Berufsziel.
-2 Bewerberinnen und Bewerber für die Vertiefung «Bilden und
-Vermitteln», welche das Lehrdiplom für Maturitätsschulen erlangen
-möchten, haben zusätzlich die Unterlagen gemäss § 4 einzureichen.
+2 Bewerberinnen und Bewerber für die Vertiefung «Kunstpädagogik», welche das Lehrdiplom für Maturitätsschulen erlangen möchten,
+haben zusätzlich die Unterlagen gemäss § 4 einzureichen.9
 § 7. 1 Die Eignungsabklärung findet in einem zweistufigen Ver- Eignungsabklärung
 fahren statt.
 2 Der erste Teil der Eignungsabklärung besteht aus der Begutachtung der eingereichten Unterlagen und Arbeitsproben. Die positive
@@ -137,13 +135,13 @@ pro Studiengang wiederholt werden.6
 terien massgebend:
 a. gestalterisch-künstlerische, kulturwissenschaftliche oder pädagogische Kompetenz in Bezug auf eigene Fragestellungen im gewählten Ausbildungsfeld,
 
-1. 10. 14 - 86
+1. 10. 16 - 94
 
 3
 
 414.263.315
 
-Master of Arts in Art Education an der ZHdK
+Master of Arts in Art Education der ZHdK
 
 b. herausragende Fach- und Methodenkompetenz in der Herkunftsdisziplin,
 c. differenzierte ästhetische Wahrnehmungskompetenz und sprachliche Ausdrucksfähigkeit,
@@ -177,21 +175,20 @@ Krankheit kann eine angekündigte Lehrveranstaltung abgesagt werden. Es besteht 
 Studiendauer
 und Studienumfang
 
-§ 11. 1 Die für alle Vertiefungen gemeinsamen Module des Basisprogramms entsprechen 20 ECTS-Punkten.
+§ 11.9 1 Die für alle Vertiefungen gemeinsamen Module des Basisprogramms entsprechen 20 ECTS-Punkten.
 
 4
 
-Master of Arts in Art Education an der ZHdK
+Master of Arts in Art Education der ZHdK
 
 414.263.315
 
-2 Das Studium der Vertiefungen «Ausstellen und Vermitteln» und
-«Publizieren und Vermitteln» umfasst 90 ECTS-Punkte und ist in mindestens drei und höchstens sechs Semestern zu absolvieren.
-3 Das Studium in der Vertiefung «Bilden und Vermitteln» umfasst
+2 Das Studium der Vertiefungen «Curatorial Studies» und «Kulturpublizistik» umfasst 120 ECTS-Punkte und ist in mindestens vier und
+höchstens acht Semestern zu absolvieren.
+3 Das Studium in der Vertiefung «Kunstpädagogik» umfasst
 120 ECTS-Punkte einschliesslich der für das Lehrdiplom für Maturitätsschulen erforderlichen beruflichen Ausbildung. Das Studium ist
 in mindestens vier und höchstens acht Semestern zu absolvieren. Es
-erfolgt konsekutiv und schliesst in der Regel an den Bachelorstudiengang in Vermittlung von Kunst und Design, Vertiefung Bildnerisches
-Gestalten an Maturitätsschulen, an.7
+erfolgt konsekutiv und schliesst in der Regel an den Bachelorstudiengang Art Education, Vertiefung Bildnerisches Gestalten an Maturitätsschulen, an.
 4 . . .5
 
 § 12. 1 Das Semester umfasst zwei siebenwöchige Sequenzen sowie Semesterstrukturen
@@ -227,7 +224,7 @@ Standortgespräche,
 Kolloquien,
 Diplomarbeit.
 
-1. 10. 14 - 86
+1. 10. 16 - 94
 
 Leistungsnachweise
 
@@ -235,7 +232,7 @@ Leistungsnachweise
 
 414.263.315
 
-Master of Arts in Art Education an der ZHdK
+Master of Arts in Art Education der ZHdK
 
 Bewertungen
 
@@ -283,7 +280,7 @@ gar nicht vergeben.
 
 6
 
-Master of Arts in Art Education an der ZHdK
+Master of Arts in Art Education der ZHdK
 
 414.263.315
 
@@ -291,7 +288,7 @@ Master of Arts in Art Education an der ZHdK
 § 20 nachgewiesen werden.
 
 § 18. 1 Studienleistungen aus anderen Modulen oder Campus- Anrechnung
-Punkte gemäss § 14 Abs. 6 ASO können anstelle eines oder mehrerer bereits
+Punkte gemäss § 14 Abs. 6 ASO können anstelle eines oder mehrerer andernorts
 Pflicht- oder Wahlpflicht-Module angerechnet werden, wenn sie in erworbener
 ECTS-Punkte
 Inhalt und Lernzielen vergleichbar und von der Studiengangsleitung
@@ -300,9 +297,9 @@ vorgängig anerkannt worden sind.
 vorangegangener abgeschlossener Ausbildungen erbracht wurden, kann
 der Erlass von Teilen der Ausbildung beantragt werden. Zuständig für
 den Entscheid ist die Departementsleitung auf Antrag der Studiengangsleitung.
-3 Für die Vertiefung «Bilden und Vermitteln» werden vorgängig
-erbrachte Studienleistungen gemäss den Grundsätzen der Richtlinien
-der EDK* angerechnet.6
+3 Für die Vertiefung «Kunstpädagogik» werden vorgängig erbrachte
+Studienleistungen gemäss den Grundsätzen der Richtlinien der EDK*
+angerechnet.9
 § 19. 1 Ein unbegründet versäumter Leistungsnachweis gilt als Unbegründet
 versäumte
 nicht bestanden.
@@ -325,13 +322,13 @@ und Ersatz
 * Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen
 der Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschul- und
 Primarstufe, der Sekundarstufe I, für Maturitätsschulen und für Sonderpädagogik vom 28. Januar 2008.
-1. 10. 14 - 86
+1. 10. 16 - 94
 
 7
 
 414.263.315
 
-Master of Arts in Art Education an der ZHdK
+Master of Arts in Art Education der ZHdK
 
 2 Nicht bestandene Module sind in der Regel am nächstmöglichen
 regulären Termin zu wiederholen.
@@ -343,19 +340,18 @@ Bedingungen nicht erfüllte Leistungsnachweise innerhalb einer festgelegten Fris
 F. Organisation des Studiums
 Praktikum
 
-§ 22. 1 Die Studiengangsleitung genehmigt Art und Dauer des
+§ 22.9 1 Die Studiengangsleitung genehmigt Art und Dauer des
 Praktikums vor Praktikumsbeginn.
 2 Der Inhalt und die Anforderungen des Praktikums werden im
 Ausbildungskonzept geregelt.
-3 In der Vertiefung «Ausstellen und Vermitteln» ist das Praktikum
-in den Studienverlauf integriert. Diese Studienleistung ist mehrheitlich
-im Zwischensemester zu erbringen.
-4 In der Vertiefung «Bilden und Vermitteln» sind die Praktika in
-den Studienverlauf integriert. Als Praktika gelten längere selbst verantwortete Lehr- und Vermittlungstätigkeiten sowie Lehrproben.4
-5 In der Vertiefung «Publizieren und Vermitteln» werden Praktika
-entsprechend den individuellen Ausbildungszielen (Berufsfeld, Interessengebiet) mit der Vertiefungsleitung vorbesprochen und eingegrenzt. Es ist möglich, anstelle eines Praktikums oder ergänzend zu
-einem solchen ein Mentorat zu absolvieren.
+3 In der Vertiefung «Curatorial Studies» ist das Praktikum in den
+Studienverlauf integriert. Alternativ können Praxisprojekte belegt werden.
+4 In der Vertiefung «Kunstpädagogik» sind die Praktika in den Studienverlauf integriert. Als Praktika gelten längere selbst verantwortete
+Lehr- und Vermittlungstätigkeiten sowie Lehrproben.
+5 In der Vertiefung «Kulturpublizistik» werden Praktika entsprechend den individuellen Ausbildungszielen (Berufsfeld, Interessengebiet) mit der Vertiefungsleitung vorbesprochen und eingegrenzt. Es
+ist möglich, anstelle eines Praktikums oder ergänzend zu einem solchen ein Mentorat zu absolvieren.
 6 Die Studierenden bemühen sich selber um die Praktikumsplätze.
+Diejenigen der Vertiefung «Kunstpädagogik» wählen aus einer vorgegebenen Institutsliste aus.
 7 Die Studiengangsleitung anerkennt das Praktikum, wenn die im
 Ausbildungskonzept geregelten inhaltlichen und organisatorischen
 Anforderungen erfüllt werden.
@@ -371,16 +367,16 @@ dieser auf das Ende des vorangehenden Semesters angesetzt.
 
 8
 
-Master of Arts in Art Education an der ZHdK
+Master of Arts in Art Education der ZHdK
 
 414.263.315
 
 3 Für die Zulassung zur Eignungsabklärung sind folgende Unterlagen einzureichen:
 a. Lebenslauf,
-b. Studienabsicht und Masterprojektidee,
+b.9 Studienabsicht,
 c. Motivationsschreiben für den Wechsel,
 d. bisherige Studienleistungen in ECTS-Punkten,
-e. Bewerberinnen und Bewerber für die Vertiefung «Bilden und Vermitteln» haben zusätzlich die unter § 6 für diese Vertiefung geforderten Nachweise zu erbringen.
+e.9 Bewerberinnen und Bewerber für die Vertiefung «Kunstpädagogik» haben zusätzlich die unter § 6 für diese Vertiefung geforderten Nachweise zu erbringen.
 4 Die positive Beurteilung dieser Unterlagen ist Voraussetzung für
 ein individuelles Aufnahmegespräch.
 
@@ -403,26 +399,28 @@ instrumente wie Computer, Kamera usw. grundsätzlich selber auf.
 Netzwerkintegration und Peripherie, soweit sie mit dem Studium in
 Zusammenhang steht.
 
-1. 10. 14 - 86
+1. 10. 16 - 94
 
 9
 
 414.263.315
 
-Master of Arts in Art Education an der ZHdK
+Master of Arts in Art Education der ZHdK
 
 G. Diplom
 Diplom
 
-§ 28.7 1 Für die Zulassung zum Abschlusssemester müssen die
+§ 28.9 1 Für die Zulassung zum Abschlusssemester müssen die
 gemäss Ausbildungskonzept und Lehrplan erforderlichen Studienleistungen im Umfang von mindestens 60 bzw. 90 ECTS-Punkten geleistet
 werden.
-2 Das Masterdiplom in der Vertiefung «Ausstellen und Vermitteln»
-sowie «Publizieren und Vermitteln» wird verliehen, wenn 90 ECTSPunkte erreicht wurden sowie alle Leistungsnachweise bestanden worden sind.
-3 Das Masterdiplom in der Vertiefung «Bilden und Vermitteln» und
-das Lehrdiplom für Maturitätsschulen werden erteilt, wenn 120 ECTSPunkte gemäss § 11 Abs. 3 erreicht wurden sowie alle Leistungsnachweise bestanden worden sind.
-4 Die Lehrdiplomurkunde für die Vertiefung «Bilden und Vermitteln» richtet sich nach dem Anerkennungsreglement der EDK. Die
-Diplomurkunde enthält den Vermerk «Lehrdiplom für Maturitätsschulen, Fachrichtung Bildnerisches Gestalten».
+2 Das Masterdiplom in der Vertiefung «Curatorial Studies» sowie
+«Kulturpublizistik» wird verliehen, wenn 120 ECTS-Punkte erreicht
+wurden sowie alle Leistungsnachweise bestanden worden sind.
+3 Das Masterdiplom in der Vertiefung «Kunstpädagogik» und das
+Lehrdiplom für Maturitätsschulen werden erteilt, wenn 120 ECTSPunkte gemäss § 11 Abs. 3 erreicht wurden sowie alle Leistungsnachweise bestanden worden sind.
+4 Die Lehrdiplomurkunde für die Vertiefung «Kunstpädagogik»
+richtet sich nach dem Anerkennungsreglement der EDK. Die Diplomurkunde enthält den Vermerk «Lehrdiplom für Maturitätsschulen,
+Fachrichtung Bildnerisches Gestalten».
 5 Zum Masterdiplom werden der Diplomzusatz und ein Notenblatt
 mit den Bewertungen der erbrachten Studienleistungen ausgestellt.
 6 Die Diplomurkunde und die Zusätze werden am Ende des Abschlusssemesters ausgehändigt.
@@ -434,23 +432,30 @@ Inkrafttreten
 § 30. Die BSO tritt nach der Genehmigung durch den Fachhochschulrat am 1. November 2009 in Kraft.
 
 I. Übergangsbestimmung zur Änderung vom 28. September 20113
-Schwerpunkt
-Erwachsenenbildung
+§ 31.10
 
-§ 31.3 Für Studierende, die ihr Studium mit dem Schwerpunkt
-Erwachsenenbildung bis und mit Herbstsemester 2010/11 begonnen
-haben, gilt bis Ende Frühlingssemester 2013 weiterhin die BSO in der
-Fassung vom 26. August 2009.
+J. Übergangsbestimmung zur Änderung vom 7. Mai 20146
+Lehrdiplom
+für Maturitätsschulen
 
+§ 32.6 Studierende, die ihr Studium in der Vertiefung «Bilden und
+Vermitteln» vor dem Herbstsemester 2014/15 aufgenommen haben,
+schliessen dieses nach § 11 Abs. 3 in der Fassung vom 26. August 2009
+und dem entsprechenden Ausbildungskonzept ab.
 10
 
-Master of Arts in Art Education an der ZHdK
+Master of Arts in Art Education der ZHdK
 
 414.263.315
 
-J. Übergangsbestimmung zur Änderung vom 7. Mai 20146
-§ 32.6 Studierende, die ihr Studium in der Vertiefung «Bilden und Lehrdiplom
-Vermitteln» vor dem Herbstsemester 2014/15 aufgenommen haben, für Maturitätsschliessen dieses nach § 11 Abs. 3 in der Fassung vom 26. August 2009 schulen
+K. Übergangsbestimmung zur Änderung vom 20. Januar 20168
+§ 33.8 Studierende, die ihr Studium in der Vertiefung «Ausstellen Vertiefungen
+und Vermitteln» oder «Publizieren und Vermitteln» vor dem Herbst- «Ausstellen und
+und
+semester 2016/17 begonnen haben, schliessen es spätestens bis im Früh- Vermitteln»
+«Publizieren
+lingssemester 2018 und mit einer Studienleistung von 90 ECTS-Punk- und Vermitteln»
+ten nach §§ 11 Abs. 2 und 28 Abs. 2 in der Fassung vom 26. August 2009
 und dem entsprechenden Ausbildungskonzept ab.
 
 1
@@ -467,8 +472,14 @@ Kraft seit 1. April 2012.
 15. September 2014.
 7 Fassung gemäss B vom 7. Mai 2014 (OS 69, 340; ABl 2014-06-13). In Kraft seit
 15. September 2014.
+8 Eingefügt durch B vom 20. Januar 2016 (OS 71, 241; ABl 2016-04-29). In Kraft
+seit 1. September 2016.
+9 Fassung gemäss B vom 20. Januar 2016 (OS 71, 241; ABl 2016-04-29). In Kraft
+seit 1. September 2016.
+10 Aufgehoben durch B vom 20. Januar 2016 (OS 71, 241; ABl 2016-04-29). In
+Kraft seit 1. September 2016.
 2
 
-1. 10. 14 - 86
+1. 10. 16 - 94
 
 11
