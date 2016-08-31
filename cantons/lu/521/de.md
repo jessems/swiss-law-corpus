@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/52898/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/52899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 521
 Studienordnung
 für die Ausbildung an der Hochschule Luzern,
 FH Zentralschweiz
-vom 13. Juni 2014* (Stand 1. September 2014)
+vom 13. Juni 2014* (Stand 1. September 2016)
 
 Der Fachhochschulrat der Hochschule Luzern,
 gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011 1,
@@ -280,25 +280,37 @@ Art. 16
 
 Wiederholung von Modulen
 Nicht bestandene Module können einmal wiederholt werden, sofern sie weiterhin im
-Lernangebot sind. Es besteht kein Anrecht auf die unmittelbare Wiederholung des Moduls.
+Lernangebot sind; vorbehalten bleibt Absatz 1bis. Es besteht kein Anrecht auf die unmittelbare Wiederholung des Moduls. 4
+
 1
 
-2
-Konsekutivmodule können erst besucht werden, wenn das jeweils vorherige Modul bestanden wird.
-3
+4
 
-Studierende, die ein Pflicht- oder Wahlpflichtmodul auch im Rahmen der Wiederholung nicht bestehen, können das Studium nicht weiterführen und sind vom Besuch aller
+Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
+(G 2016 239).
 
 Nr. 521
 
 7
 
+1bis
+Ausnahmsweise kann ein nicht bestandenes Modul ein zweites Mal wiederholt
+werden, sofern die Departemente in den Studienreglementen ausdrücklich eine zweite
+Wiederholungsmöglichkeit vorsehen. 5
+2
+Konsekutivmodule können erst besucht werden, wenn das jeweils vorherige Modul bestanden wird.
+3
+
+Studierende, die ein Pflicht- oder Wahlpflichtmodul auch im Rahmen der Wiederholung nicht bestehen, können das Studium nicht weiterführen und sind vom Besuch aller
 weiteren Module per sofort ausgeschlossen. Für den Ausschluss aus dem Studium aufgrund wiederholt ungenügender Leistung ist die Leitung Bachelor- beziehungsweise
 Master-Ausbildung zuständig.
 4
+
 Ist ein Modul bestanden, können für das gleiche oder ein inhaltlich ähnliches Modul
 keine weiteren Credits erworben werden. Ferner ist es nicht möglich, durch erneutes
-Absolvieren solcher Module eine bessere Bewertung zu erreichen.
+Absolvieren solcher Module eine bessere Bewertung zu erreichen. Ausnahmsweise
+können die Departemente in den Studienreglementen ausdrücklich eine abweichende
+Regelung vorsehen. 6
 
 Art. 17
 
@@ -327,18 +339,28 @@ Bei Kooperations-Master-Studiengängen werden gemeinsame Diplomurkunden ausgeste
 Das Diplomzeugnis enthält die Ergebnisse sämtlicher für das Bachelor- oder das Master-Diplom anrechenbarer Module. Ferner werden mit entsprechender Kennzeichnung
 alle an der Hochschule Luzern bestandenen, aber nicht für das Bachelor- oder MasterDiplom angerechneten Module ausgewiesen.
 5
+
 Der Diplomzusatz gibt in standardisierter Form Auskunft über Studieninhalte und über
 akademische und berufliche Qualifikationen.
+5
+Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
+(G 2016 239).
+6
+Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
+(G 2016 239).
+
+8
+
+Nr. 521
 
 2. Bachelor-Ausbildung
 Art. 18
 
 Umfang
-
-1
-
 Die Bachelor-Ausbildung umfasst Studienleistungen im Umfang von 180 Credits und
 entspricht einer Studiendauer von drei Jahren bei einem Vollzeitstudium.
+
+1
 
 2
 
@@ -348,25 +370,17 @@ festlegen, welche Leistungsnachweise im Rahmen der Berufstätigkeit zu erbringen
 Praktika, Berufstätigkeiten mit besonderer Begleitung oder Berufstätigkeiten, in deren
 Rahmen besondere Leistungsnachweise erbracht werden müssen, sind nicht einschlägige
 Berufstätigkeiten im Sinn dieser Bestimmung.
-
-8
-
-Nr. 521
-
 3
+
 Die Struktur der Studiengänge wie auch die Möglichkeiten des teilzeitlichen Studiums
 mit bzw. ohne studienrelevante Berufstätigkeit sowie Details zur operativen Umsetzung
 der Ausbildung regeln die Departemente in ihren Studienreglementen.
 
-Art. 19
-
-Studienabschluss
-
+Art. 19 Studienabschluss
 Die Bachelor-Ausbildung ist abgeschlossen, wenn
 a. alle gemäss Studienplan definierten Module bestanden und die erforderlichen 180
 Credits erworben sind und
 b. die Bachelor-Arbeit mindestens mit dem Grade «E» oder äquivalent bewertet wurde.
-
 Art. 20
 
 Titel
@@ -386,26 +400,27 @@ Umfang
 Die Master-Ausbildung an der Hochschule Luzern umfasst Studienleistungen im Umfang von mindestens 90 und maximal 120 Credits.
 
 2
-
 Die Struktur der Studiengänge, die konkret erforderliche Anzahl Credits wie auch die
 Möglichkeiten des teilzeitlichen Studiums und Details zur operativen Umsetzung der
 Ausbildung regeln die Departemente in ihren Studienreglementen.
-3
 
+Nr. 521
+
+9
+
+3
 Master-Studiengänge, die in Zusammenarbeit mit einer oder mehreren anderen Hochschulen durchgeführt werden (Kooperations-Master-Studiengänge) oder Joint/DualDegree-Programme, werden in separaten Studienreglementen geregelt.
 
 Art. 22
 
 Zulassung
+
 Voraussetzung für die Zulassung zur Master-Ausbildung an der Hochschule Luzern sind
 ein Bachelor-Diplom oder ein gleichwertiger Hochschulabschluss. Die Departemente
 regeln das Nähere.
 
-Nr. 521
-
 Art. 23
 
-9
 Studienabschluss
 
 Die Master-Ausbildung ist abgeschlossen, wenn
@@ -415,6 +430,7 @@ b. die Master-Thesis mindestens mit dem Grade «E» oder äquivalent bewertet wu
 Art. 24
 
 Titel
+
 Die verliehenen Titel lauten
 a. «Master of Science Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MSc Hochschule Luzern/FHZ) oder
 b. «Master of Arts Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MA Hochschule Luzern/FHZ).
@@ -423,11 +439,11 @@ b. «Master of Arts Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkü
 Art. 25
 
 Ausbildung
-Die Ausbildung zur Lehrbefähigung an den Maturitätsschulen an der Hochschule Luzern umfasst fachdidaktische, erziehungswissenschaftliche und berufspraktische Ausbildungsinhalte im Umfang von 60 Credits.
+
 1
 
+Die Ausbildung zur Lehrbefähigung an den Maturitätsschulen an der Hochschule Luzern umfasst fachdidaktische, erziehungswissenschaftliche und berufspraktische Ausbildungsinhalte im Umfang von 60 Credits.
 2
-
 Die Studienziele, die Studieninhalte, die Struktur der Studiengänge, die Anzahl Credits
 pro Ausbildungsbereich, die Qualifikation der Studierenden und der Praxislehrpersonen,
 die Verbindung von Theorie und Praxis sowie Lehre und Forschung wie auch die Möglichkeiten des teilzeitlichen Studiums regeln die Departemente in ihren Studienreglementen und ihren Studienführern.
@@ -435,24 +451,27 @@ die Verbindung von Theorie und Praxis sowie Lehre und Forschung wie auch die Mö
 Art. 26
 
 Zulassung
+
 Voraussetzungen für die Zulassung zur Ausbildung zum Lehrdiplom für Maturitätsschulen an der Hochschule Luzern sind
 a. eine anerkannte gymnasiale Maturität oder ein Primarlehrdiplom,
-b. ein Bachelor-Diplom oder ein gleichwertiger Hochschulabschluss sowie
-c. das Bestehen einer Eignungsprüfung.
-
-Art. 27
-1
-
-Lehrbefähigung und Berufsqualifikation
-
-Die erfolgreich absolvierte Lehrdiplom-Ausbildung führt erst in Kombination mit einer
-erfolgreich absolvierten fachwissenschaftlichen Ausbildung auf Master-Stufe zur Lehrbefähigung an Maturitätsschulen.
 
 10
 
 Nr. 521
 
+b. ein Bachelor-Diplom oder ein gleichwertiger Hochschulabschluss sowie
+c. das Bestehen einer Eignungsprüfung.
+
+Art. 27
+
+Lehrbefähigung und Berufsqualifikation
+Die erfolgreich absolvierte Lehrdiplom-Ausbildung führt erst in Kombination mit einer
+erfolgreich absolvierten fachwissenschaftlichen Ausbildung auf Master-Stufe zur Lehrbefähigung an Maturitätsschulen.
+
+1
+
 2
+
 Die Berufsqualifikation setzt sowohl den Erwerb eines Lehr- wie auch eines MasterDiploms voraus, wobei der Master-Abschluss vorgängig oder gleichzeitig mit der Lehrdiplom-Ausbildung absolviert werden muss.
 
 Art. 28
@@ -468,14 +487,12 @@ b. die fachwissenschaftliche Master-Ausbildung erfolgreich abgeschlossen wurde.
 Art. 29
 
 Titel und Lehrdiplom
-
-1
-
 Die Diplomurkunde sowie der mit dem Lehrdiplom verliehene Titel richten sich nach
 dem Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom
 4. Juni 1998 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.
-2
+1
 
+2
 Die Modalitäten für die Erteilung des Lehrdiploms werden in den Studienreglementen
 geregelt.
 
@@ -493,27 +510,18 @@ die Beratungsmöglichkeiten und die Vergünstigungen der Hochschule Luzern in
 Anspruch zu nehmen.
 1
 
-2
-
-Der Beginn und das Ende des Unterrichtsbetriebs werden von den Departementen festgelegt und kommuniziert.
-
-Art. 31
-
-Informationen im Zusammenhang mit dem Studium
-
-Die Studierenden haben das Recht auf Mitwirkung gemäss Statut der Fachhochschule
-Zentralschweiz - Hochschule Luzern (FHZ-Statut) vom 7. Juni 2013 4. Sie haben insbe4
-
-SRL Nr. 520b
-
 Nr. 521
 
 11
 
-sondere das Recht, sich in persönlichen wie studentischen Angelegenheiten im Zusammenhang mit dem Studium an die Organe und die Dozierenden der Hochschule Luzern
+2
+Der Beginn und das Ende des Unterrichtsbetriebs werden von den Departementen festgelegt und kommuniziert.
+
+Art. 31 Informationen im Zusammenhang mit dem Studium
+Die Studierenden haben das Recht auf Mitwirkung gemäss Statut der Fachhochschule
+Zentralschweiz - Hochschule Luzern (FHZ-Statut) vom 7. Juni 2013 7. Sie haben insbesondere das Recht, sich in persönlichen wie studentischen Angelegenheiten im Zusammenhang mit dem Studium an die Organe und die Dozierenden der Hochschule Luzern
 zu wenden. Studienrelevante Informationen wie Studienreglemente, Modulbeschriebe,
 Richtlinien und Weisungen werden den Studierenden in geeigneter Form mitgeteilt.
-
 Art. 32
 1
 
@@ -530,33 +538,40 @@ Studienrichtungsleitung mitteilen. Die Departemente regeln das Nähere.
 
 Für abgebrochene Semester sind die vollen Semestergebühren geschuldet.
 
-Art. 33 Pflichten
+Art. 33
+
+Pflichten
+
 Die Studierenden sind insbesondere verpflichtet,
 a. die Studienordnung, die Studienreglemente, Modulbeschriebe, Richtlinien und Weisungen einzuhalten und sich regelmässig über Änderungen zu informieren,
 b. sich regelmässig über den Studienbetrieb zu informieren und ihre Erreichbarkeit sicherzustellen,
-c. die Gebühren gemäss der Gebührenverordnung HSLU vom 14. Dezember 2012 5
+c. die Gebühren gemäss der Gebührenverordnung HSLU vom 14. Dezember 2012 8
 sowie den Gebührenweisungen der Hochschule Luzern zu entrichten,
 d. die vorgeschriebenen Module zu belegen, um die entsprechenden Credits zu erwerben,
 e. die ihnen zur Verfügung gestellte Infrastruktur (z.B. Software, Werkstätten) ausschliesslich zu Studienzwecken und mit der gebotenen Sorgfalt zu nutzen.
 
-VI. Geistiges Eigentum
-Art. 34
+7
+8
 
-Urheberrechte und Erfindungen
-Studierende räumen der Hochschule Luzern Verwendungs- und Verwertungsrechte an
-ihren urheberrechtlich geschützten Werken sowie Erfindungen ein, welche sie im Rahmen der Ausbildung schaffen. Die Rechte umfassen das unentgeltliche, zeitlich und örtlich unbeschränkte Recht, das urheberrechtlich geschützte Werk oder die Erfindung wie
-auch eine damit verbundene Marke zu veröffentlichen, zu vervielfältigen oder auf andere Art zu nutzen und zu verwerten.
-1
-
-5
-
+SRL Nr. 520b
 SRL Nr. 520e
 
 12
 
 Nr. 521
 
+VI. Geistiges Eigentum
+Art. 34
+
+Urheberrechte und Erfindungen
+
+1
+
+Studierende räumen der Hochschule Luzern Verwendungs- und Verwertungsrechte an
+ihren urheberrechtlich geschützten Werken sowie Erfindungen ein, welche sie im Rahmen der Ausbildung schaffen. Die Rechte umfassen das unentgeltliche, zeitlich und örtlich unbeschränkte Recht, das urheberrechtlich geschützte Werk oder die Erfindung wie
+auch eine damit verbundene Marke zu veröffentlichen, zu vervielfältigen oder auf andere Art zu nutzen und zu verwerten.
 2
+
 Die Urheberpersönlichkeitsrechte sowie das Recht Studierender, das urheberrechtlich
 geschützte Werk, die Erfindung oder die Marke weiterhin selbst zu nutzen und zu verwerten, bleiben gewahrt. Vorbehalten bleibt Artikel 35.
 
@@ -573,13 +588,12 @@ verwenden und verwerten zu dürfen. Die Hochschule Luzern kann diese Rechte Drit
 Art. 36
 
 Verwendungszweck
-
-1
-
 Die Hochschule Luzern verwendet die ihr übertragenen Rechte grundsätzlich zu Zwecken im Zusammenhang mit dem Studium. Dazu gehören insbesondere die Archivierung, Dokumentation, Information, Katalogisierung in der Bibliothek beziehungsweise
 Mediothek, Werbung sowie Öffentlichkeitsarbeit. Darüber hinaus ist die Hochschule
 Luzern berechtigt, Dritten im Rahmen einer Zusammenarbeit, insbesondere bei studentischen Abschluss- und Projektarbeiten, in den Bereichen anwendungsorientierter Forschung und Entwicklung sowie bei Dienstleistungen, Rechte an urheberrechtlich geschützten studentischen Werken, verwandten Schutzrechten oder Erfindungen
 einzuräumen oder zu übertragen.
+1
+
 2
 
 Die Hochschule Luzern darf nach vorgängiger Information der oder des Studierenden
@@ -588,31 +602,32 @@ Tonbild- oder Datenträger machen. Die Aufnahmen dürfen von der Hochschule Luze
 ins Internet gestellt werden (Live-Stream, Podcast).
 
 Art. 37
-
-Vergütung
-Wird bei der Verwendung urheberrechtlich geschützter Werke, verwandter Schutzrechte und Erfindungen zu wirtschaftlichen und kommerziellen Zwecken ein wirtschaftlicher
-Gewinn erzielt, ist die Hochschule Luzern verpflichtet, mit der oder dem Studierenden
-eine angemessene Vergütung zu vereinbaren.
 1
 
-2
-Ein wirtschaftlicher Gewinn wird namentlich dann erzielt, wenn die Nettoeinnahmen
-insgesamt die durch die Hochschule Luzern getragene, ungedeckt gebliebene Finanzierung (z.B. Produktionskosten) übersteigen.
+Vergütung
+
+Wird bei der Verwendung urheberrechtlich geschützter Werke, verwandter Schutzrechte und Erfindungen zu wirtschaftlichen und kommerziellen Zwecken ein wirtschaftlicher
 
 Nr. 521
 
 13
+
+Gewinn erzielt, ist die Hochschule Luzern verpflichtet, mit der oder dem Studierenden
+eine angemessene Vergütung zu vereinbaren.
+2
+
+Ein wirtschaftlicher Gewinn wird namentlich dann erzielt, wenn die Nettoeinnahmen
+insgesamt die durch die Hochschule Luzern getragene, ungedeckt gebliebene Finanzierung (z.B. Produktionskosten) übersteigen.
 
 VII. Disziplinarordnung
 1. Disziplinartatbestände
 Art. 38
 
 Verletzung der Rechtsordnung der Hochschule Luzern
-
-1
-
 Bei Verstössen von Studierenden gegen die Rechtsordnung der Hochschule Luzern
 oder gegen die Anordnungen der zuständigen Organe oder der Dozierenden können Disziplinarmassnahmen verordnet werden.
+1
+
 2
 Die Disziplinarmassnahmen richten sich nach der Schwere oder der Häufigkeit des
 Verstosses.
@@ -643,24 +658,24 @@ Wird ein derartiges unlauteres Verhalten nachträglich aufgedeckt, können Depar
 
 Die Verfügung weiterer Disziplinarmassnahmen bleibt vorbehalten.
 
+14
+
 Art. 40
 1
-2
 
+Nr. 521
 Verhinderung oder Abmeldung bei Leistungsnachweisen und Modulen
 
 Von der Hochschule Luzern gesetzte Termine und Fristen sind verbindlich.
 
+2
 Wer zu einem Leistungsnachweis aus wichtigen Gründen nicht antreten oder den Leistungsnachweis beziehungsweise das Modul nicht vollenden kann, hat die für den Leistungsnachweis verantwortliche Person umgehend zu informieren und gegebenenfalls ein
 Arztzeugnis vorzulegen.
-
-14
-
-Nr. 521
-
 3
+
 Die unentschuldigte Nichteinhaltung von Terminen und Fristen beziehungsweise das
 unentschuldigte Fernbleiben vom Leistungsnachweis oder Modul kann Disziplinarmassnahmen zur Folge haben.
+
 4
 
 Die Departemente regeln das Nähere.
@@ -696,22 +711,25 @@ b. sich wissenschaftlich unkorrekt gemäss Artikel 39 verhalten haben,
 c. ihren Zahlungspflichten trotz Mahnung nicht nachgekommen sind,
 d. in schwerwiegender Weise gegen die Rechtsordnung oder das Ansehen der Hochschule Luzern verstossen haben.
 
+Nr. 521
+
+15
+
 VIII. Einspracheverfahren
 Art. 43
 
 Begriff
-Die Einsprache ist gegen einen Notenentscheid zulässig, sofern sie sich gegen eine ungenügende Bewertung richtet oder damit ein nicht wiedergutzumachender Nachteil abgewendet werden kann.
+
 1
 
+Die Einsprache ist gegen einen Notenentscheid zulässig, sofern sie sich gegen eine ungenügende Bewertung richtet oder damit ein nicht wiedergutzumachender Nachteil abgewendet werden kann.
 2
+
 Die Einsprache im Sinn dieser Studienordnung verpflichtet die zuständige Instanz, den
 angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu entscheiden.
 
-Nr. 521
-
 Art. 44
 
-15
 Einspracheinstanz
 
 1
@@ -724,22 +742,24 @@ Die Prüfungsbefugnis der Einspracheinstanz ist nicht beschränkt.
 Art. 45
 
 Form und Frist der Einsprache
-
-1
-
 Die Einsprache ist innert 20 Tagen seit Zustellung des Notenentscheides schriftlich bei
 der Leitung Bachelor- oder der Leitung Master-Ausbildung einzureichen. Der angefochtene Entscheid und sämtliche Beweisurkunden sind beizulegen.
+1
 
 2
 
 Die Einsprache hat einen Antrag und eine Begründung zu enthalten.
 
-Art. 46 Einsicht
+Art. 46
+
+Einsicht
 Die zur Einsprache berechtigten Studierenden können Einsicht in die Bewertungsunterlagen nehmen.
+
 Art. 47
 1
 
 Wirkung der Einsprache
+
 Der Einsprache kommt keine aufschiebende Wirkung zu.
 
 2
@@ -760,13 +780,17 @@ Instruktion
 
 Die Einspracheinstanz kann den Rechtsdienst der Hochschule Luzern oder andere juristisch befähigte Personen mit der Instruktion beauftragen.
 
+16
+
 Art. 50
 
+Nr. 521
 Einspracheentscheid
-Die Einspracheinstanz ist an die Anträge der oder des Studierenden nicht gebunden.
-Sie kann den angefochtenen Entscheid zugunsten oder zuungunsten der oder des Studierenden abändern.
+
 1
 
+Die Einspracheinstanz ist an die Anträge der oder des Studierenden nicht gebunden.
+Sie kann den angefochtenen Entscheid zugunsten oder zuungunsten der oder des Studierenden abändern.
 2
 
 Der Entscheid ist der oder dem Studierenden schriftlich zu eröffnen und zu begründen.
@@ -775,11 +799,8 @@ Der Entscheid ist der oder dem Studierenden schriftlich zu eröffnen und zu begr
 
 Der Einspracheentscheid tritt an die Stelle des angefochtenen Entscheids.
 
-16
-
 Art. 51
 
-Nr. 521
 Rückzug der Einsprache und Wiedererwägung
 
 Bis zum Einspracheentscheid kann die Einsprache zurückgezogen oder der angefochtene
@@ -793,6 +814,7 @@ Verfahrenskosten und Kostenvorschuss
 
 Für das Einspracheverfahren können amtliche Kosten (Spruch-, Schreibgebühr usw.)
 erhoben werden.
+
 2
 
 Eine Parteientschädigung wird im Einspracheverfahren nicht zugesprochen.
@@ -800,23 +822,33 @@ Eine Parteientschädigung wird im Einspracheverfahren nicht zugesprochen.
 3
 
 Die Einspracheinstanz kann von der oder dem Studierenden einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen. Wenn die oder der Studierende den Kostenvorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht
-leistet, braucht die Einspracheinstanz auf die Rechtsvorkehr nicht einzutreten. Im Übrigen findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 6 Anwendung.
+leistet, braucht die Einspracheinstanz auf die Rechtsvorkehr nicht einzutreten. Im Übrigen findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 9 Anwendung.
 4
+
 Die Kostenansätze richten sich nach § 2 Gebührentarif und Kostenverordnung für die
-Staatsverwaltung vom 28. Mai 1982 7. Die Höhe der Amtskosten bemisst sich nach dem
+Staatsverwaltung vom 28. Mai 1982 10. Die Höhe der Amtskosten bemisst sich nach dem
 Zeit- und Arbeitsaufwand. Die Einspracheinstanz kann im Härtefall die Amtskosten
 ganz oder teilweise erlassen.
 
 IX. Schlussbestimmungen
-Art. 53
-
-Aufhebung bisherigen Rechts
-
+Art. 53 Aufhebung bisherigen Rechts
 Die Studienordnung für die Ausbildung an der Hochschule Luzern, FH-Zentralschweiz
-vom 4. September 2013 8 wird aufgehoben.
+vom 4. September 2013 11 wird aufgehoben.
+
+9
+
+SRL Nr. 40
+SRL Nr. 681
+G 2013 395 (SRL Nr. 521)
+
+10
+11
+
+Nr. 521
 
 Art. 54
 
+17
 Inkrafttreten
 
 Die Studienordnung für die Ausbildung an der Hochschule Luzern, FH-Zentralschweiz
@@ -825,17 +857,10 @@ Luzern, 13. Juni 2014
 Im Namen des Fachhochschulrates
 Der Präsident: Anton Lauber
 Die Leiterin Rechtsdienst: Marija Bucher-Djordjevic
-6
-7
-8
 
-SRL Nr. 40
-SRL Nr. 681
-G 2013 395 (SRL Nr. 521)
+18
 
 Nr. 521
-
-17
 Anhang 1
 
 Voraussetzungen für die Zulassung zur
@@ -853,15 +878,15 @@ und ein erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern �
 Technik und Architektur.
 Dem Zulassungsstudium ist eine bestandene Aufnahmeprüfung für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht.
 
-18
-
 Nr. 521
+
+19
 Anhang 2
 
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
 Wirtschaft
-I. Bachelor of Science in Business Administration
+I. … 12
 Als Zulassungsvoraussetzungen zum Studiengang Bachelor of Science in Business Administration gelten:
 a. eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer abgeschlossenen kaufmännischen Grundausbildung,
 b. eine eidgenössisch anerkannte Berufsmaturität ohne abgeschlossene kaufmännische
@@ -876,28 +901,88 @@ Arbeitserfahrung in einem der Studienrichtung verwandten Beruf
 sowie
 g. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
-II. Bachelor of Science in Wirtschaftsinformatik /
-Business Information Technology
-Als Zulassungsvoraussetzungen zum Studiengang Bachelor of Science in Wirtschaftsinformatik / Business Information Technology gelten:
+II. … 13
+
+12
+
+Der Titel «I. Bachelor of Science in Business Administration» wurde durch Änderung vom 1. September
+2016, in Kraft seit dem 1. September 2016 (G 2016 239), aufgehoben.
+Der Abschnitt «II. Bachelor of Science in Wirtschaftsinformatik / Business Information Technology»
+wurde durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239),
+aufgehoben.
+13
+
+20
+
+Nr. 521
+Anhang 2a 14
+
+Voraussetzungen für die Zulassung zur
+Bachelor-Ausbildung an der Hochschule Luzern –
+Informatik
+I. Bachelor Informatik
+Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
+a. eine abgeschlossene einschlägige Berufslehre mit anerkannter Berufsmaturität,
+b. eine abgeschlossene nicht einschlägige Berufslehre mit anerkannter Berufsmaturität
+und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
+c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
+d. der Abschluss einer Technikerschule im entsprechenden Fachgebiet oder
+e. eine andere gleichwertige, das heisst mindestens dreijährige Ausbildung auf Sekundarstufe II, mehrjährige Berufspraxis auf dem Gebiet der gewählten Studienrichtung
+und ein erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern –
+Technik und Architektur
+sowie
+g. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+Dem Zulassungsstudium gemäss Unterabsatz e ist eine bestandene Aufnahmeprüfung
+für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht.
+
+II. Bachelor Wirtschaftsinformatik
+Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung
+gelten:
 a. eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer abgeschlossenen kaufmännischen oder technischen Grundausbildung,
-b. eine eidgenössisch anerkannte Berufsmaturität ohne abgeschlossene kaufmännische
-oder technische Grundausbildung und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
+
+14
+
+Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
+(G 2016 239).
 
 Nr. 521
 
-19
+21
 
+b. eine eidgenössisch anerkannte Berufsmaturität ohne abgeschlossene kaufmännische oder technische Grundausbildung und mindestens ein Jahr Arbeitserfahrung in
+einem der Studienrichtung verwandten Beruf,
 c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Arbeitserfahrung in
 einem der Studienrichtung verwandten Beruf,
 d. eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
 e. ein bereichsspezifisches Diplom einer anerkannten höheren Fachschule oder einer
 anerkannten höheren Fachprüfung und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf oder
-f. eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein Jahr
-Arbeitserfahrung in einem der Studienrichtung verwandten Beruf
+f. eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein
+Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf
 sowie
 g. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
-20
+III. Bachelor Digital Ideation
+1
+
+Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung
+Digital Ideation, Schwerpunkt Design, gelten die Voraussetzungen für die Zulassung
+zur Bachelor-Ausbildung an der Hochschule Luzern − Design und Kunst, Abschnitt II.
+Bachelor Design.
+2
+
+Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung
+Digital Ideation, Schwerpunkt Informatik, gelten die Voraussetzungen für die Zulassung zur Bachelor-Ausbildung Informatik.
+3
+
+Ergänzend zu den Voraussetzungen gemäss den Absätzen 1 bzw. 2 wird in jedem Fall
+das Bestehen einer gestalterischen Eignungsabklärung an der Hochschule Luzern – Informatik vorausgesetzt.
+4
+
+Die Aufnahme in die Bachelor-Ausbildung Digital Ideation wird bei Erfüllung der
+formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden
+Studienplätze beschränkt.
+
+22
 
 Nr. 521
 Anhang 3
@@ -928,15 +1013,15 @@ Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gr
 
 Nr. 521
 
-21
+23
 Anhang 4
 
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
 Design und Kunst
-I. Bachelor Kunst und Vermittlung, Bachelor Film
-Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Kunst
-und Vermittlung sowie den Studiengang Film gelten:
+I. Bachelor Bildende Kunst, Bachelor Film 15
+Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Bildende
+Kunst sowie den Studiengang Film gelten: 16
 a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität,
 b. eine eidgenössisch anerkannte oder gleichwertige berufliche Grundausbildung mit
 Berufsmaturität,
@@ -945,9 +1030,30 @@ d. der Nachweis einer anderen anerkannten gleichwertigen allgemeinbildenden Ausb
 sowie in jedem Fall
 e. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
+Ia. Bachelor Vermittlung von Kunst und Design 17
+Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Vermittlung von Kunst und Design gelten:
+a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität,
+b. ein Primarlehrdiplom oder
+c. ein gleichwertiger Abschluss (Berufsmaturität und bestandene Passerelle)
+sowie in jedem Fall
+d. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+
+15
+Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
+(G 2016 239).
+16
+Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
+(G 2016 239).
+17
+Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
+(G 2016 239).
+
+24
+
+Nr. 521
+
 II. Bachelor Design
 1
-
 Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für die Studiengänge im Bereich Design, das heisst Visuelle Kommunikation oder Produkt- und Industriedesign,
 gelten
 a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität,
@@ -956,21 +1062,16 @@ Berufsmaturität,
 c. eine eidgenössisch anerkannte oder gleichwertige, der Studienrichtung verwandte
 berufliche Grundausbildung mit Berufsmaturität oder
 d. der Abschluss einer Fachmittelschule mit Fachmaturität
+
 sowie
 e. in Ergänzung zu a, b und d der Nachweis einer mindestens einjährigen der Studienrichtung verwandten Arbeitspraxis oder der Besuch des einjährigen gestalterischen
 Vorkurses an der Hochschule Luzern – Design und Kunst oder einer gleichwertigen
 Vorbildung.
-
-22
-
-Nr. 521
-
 2
 In Ergänzung zu den Voraussetzungen gemäss a bis d werden zudem dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache vorausgesetzt.
 
 III. Bachelor-Studienrichtung Design Management International
 1
-
 Ergänzend zu den Voraussetzungen gemäss Abschnitt II gelten für die Zulassung zur
 Bachelor-Studienrichtung Design Management International folgende Voraussetzungen:
 a. ein einjähriges, der Studienrichtung verwandtes Praxisjahr sowie
@@ -989,18 +1090,28 @@ Management International zusätzlich das erfolgreiche Bestehen einer künstleris
 
 In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft.
 
+Nr. 521
+
+25
+
 3
 
 Die Aufnahme in das Studium an der Hochschule Luzern – Design und Kunst wird bei
 Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt.
 
 V. Bachelor «sur dossier»
-Insbesondere in den Studiengängen Kunst und Vermittlung sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn
-eine ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat.
+Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine
+ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber
+oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat. 18
+
+18
+
+Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
+(G 2016 239).
+
+26
 
 Nr. 521
-
-23
 Anhang 5
 
 Voraussetzungen für die Zulassung zur
