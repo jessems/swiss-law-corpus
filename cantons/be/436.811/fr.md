@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/113807/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/113808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la Haute école spécialisée bernoise (OHESB)
-du 05.05.2004 (état au 01.01.2016)
+du 05.05.2004 (état au 01.09.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 57, alinéas 2 et 3 de la loi du 19 juin 2003 sur la Haute école
@@ -78,8 +78,8 @@ RSB 435.411
 3
 
 Les conditions d’engagement des enseignants et des enseignantes de la
-formation professionnelle supérieure sont régies par les articles 15, 16 à 19,
-22b, 24 à 38 et 43 à 46.
+formation professionnelle supérieure sont régies par l’article 14b, alinéa 1 et les
+articles 15, 17 à 19, 22b, 24 à 38, 43 et 45. *
 4
 
 L’autorité d’engagement des enseignants et des enseignantes de la formation
@@ -280,9 +280,38 @@ Art. 14a * Engagement à durée déterminée
 1
 L’article 16a, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
 (LPers)1) ne s’applique pas aux chargés et chargées de cours, aux assistants
-et assistantes ni aux collaborateurs et collaboratrices scientifiques rétribués par
-des contributions de tiers, dans la mesure où ils sont engagés pour une durée
-déterminée.
+et assistantes ni aux collaborateurs et collaboratrices scientifiques. *
+2
+
+Les collaborateurs et les collaboratrices scientifiques engagés pour une durée
+déterminée à la Haute école spécialisée bernoise depuis plus de cinq ans sans
+interruption ont droit aux rentes particulières prévues à l’article 33 LPers en cas
+de résiliation non fautive de leurs rapports de travail. Les articles 33 à 35 LPers
+s’appliquent par analogie. *
+3
+
+La durée des engagements en tant que chargé ou chargée de cours ou
+assistant ou assistante n’entre pas dans le calcul de la durée d’engagement
+visée à l’alinéa 2. *
+4
+
+La fin de rapports de travail à durée déterminée causée par l’expiration du
+contrat est assimilée à une résiliation non fautive des rapports de travail au
+sens de l’alinéa 2. *
+1)
+
+RSB 153.01
+
+436.811
+
+6
+
+6
+
+La Haute école spécialisée bernoise indemnise l’institution de prévoyance
+compétente pour les prestations et la charge administrative supplémentaires
+ainsi que les pertes de recettes résultant des droits à des rentes particulières
+visés à l’alinéa 2. *
 Art. 14b *
 
 Saisie du temps de travail, solde de vacances et solde horaire,
@@ -292,15 +321,6 @@ Les enseignants et les enseignantes ne sont pas concernés par la saisie du
 temps de travail, ni par la réglementation relative à l’indemnisation financière
 du solde de vacances telles qu’elles sont prévues par la législation sur le
 personnel et n’ont pas de compte épargne-temps.
-
-1)
-
-RSB 153.01
-
-436.811
-
-6
-
 2
 
 Les membres de la direction de la Haute école spécialisée disposant du droit
@@ -317,7 +337,13 @@ des enseignantes sont régies par la présente ordonnance. *
 
 Les activités annexes extérieures au domaine de spécialité des enseignants
 et des enseignantes et celles des autres collaborateurs et collaboratrices sont
-régies par la législation sur le personnel.
+régies par la législation sur le personnel. L’alinéa 3 est réservé. *
+3
+
+Les dispositions de la présente ordonnance relatives aux activités annexes
+exercées dans le domaine de spécialité (art. 30 à 36) s’appliquent aux mandats
+d’administrateur ou d’administratrice et aux mandats dans les conseils de
+fondation des membres du corps enseignant. *
 Art. 15a * Titres
 1
 Ont le droit de porter le titre de professeur ou professeure
@@ -334,6 +360,11 @@ Si un enseignant ou une enseignante ne remplit pas les critères définis à
 l’alinéa 1, lettre c, le recteur ou la rectrice peut, à titre exceptionnel et pour de
 justes motifs, octroyer le droit de porter le titre de professeur ou de
 professeure. *
+
+7
+
+436.811
+
 3
 
 Ce droit s’éteint à la cessation de l’activité dans la Haute école spécialisée
@@ -355,11 +386,6 @@ L’autorité d'engagement ainsi que les enseignants et les enseignantes
 peuvent résilier l’engagement pour la fin d’un semestre, moyennant un préavis
 de trois mois. Les parties peuvent s’entendre sur un autre terme ou délai de
 préavis. *
-
-7
-
-436.811
-
 Art. 18
 Vacances
 1
@@ -375,6 +401,11 @@ au plus tard à la fin du semestre au cours duquel ils atteignent l’âge de 65
 Dans des cas motivés, l’autorité d'engagement peut autoriser un enseignant
 ou une enseignante à prendre sa retraite à la fin du mois au cours duquel il ou
 elle atteint l’âge de 65 ans. *
+
+436.811
+
+8
+
 Art. 20
 Exigences
 1
@@ -410,15 +441,8 @@ pôles de recherche et de formation de la Haute école spécialisée bernoise.
 
 Le mandat est adapté périodiquement. Le conseil de l’école règle les
 modalités de détail par voie de règlement. *
-
-1)
-
-RSB 435.411
-
-436.811
 Art. 22 *
 
-8
 …
 
 Art. 22a *
@@ -433,6 +457,15 @@ peuvent être engagés à un taux d’occupation fluctuant dans une fourchette d
 
 L’engagement peut être adapté à l’intérieur de la fourchette au début de
 chaque semestre moyennant un préavis de 30 jours.
+
+1)
+
+RSB 435.411
+
+9
+
+436.811
+
 3
 
 Dans la législation sur le personnel et sur la Haute école spécialisée
@@ -474,18 +507,14 @@ formation continue, peuvent être déchargés de certaines parties de leur
 mandat et perçoivent une indemnité de fonction annuelle de 2000 à 20'000
 francs. *
 2
-3
 
 …*
+
+3
 
 Le conseil de l’école fixe l’ampleur de l’allégement horaire et le montant de
 l’indemnité de fonction dans un règlement qui doit être porté à la connaissance
 de la Direction de l’instruction publique et de la Direction des finances.
-
-9
-
-436.811
-
 Art. 25
 
 Congés de recherche ou de formation
@@ -499,6 +528,11 @@ scientifiques ou à une formation continue dans son domaine de spécialité en
 
 La compétence d’accorder des congés de recherche ou de formation à des
 enseignants ou enseignantes est dévolue au recteur ou à la rectrice.
+
+436.811
+
+10
+
 3
 
 Un enseignant ou une enseignante ne peut obtenir plus de 18 mois de congé
@@ -545,10 +579,6 @@ A titre exceptionnel et pour de justes motifs, il peut être dérogé aux condit
 
 Le département réglemente le remplacement pendant le congé.
 
-436.811
-
-10
-
 Art. 28
 4. Ajournement
 1
@@ -560,6 +590,11 @@ conséquence.
 Si un congé de recherche ou de formation doit être avancé pour un juste
 motif, la durée d’attente avant le prochain congé peut être prolongée en
 conséquence.
+
+11
+
+436.811
+
 Art. 29
 5. Obligation de rembourser
 1
@@ -607,25 +642,26 @@ des prestations de services telles que des activités de conseil, des
 mandats d’administrateur ou d’administratrice, des mandats dans les
 conseils de fondation ou des arbitrages.
 
-11
-
-436.811
-
 Art. 31
 2. Activités annexes généralement autorisées
 1
 Les activités annexes suivantes sont généralement autorisées:
 a
 b
-c
-d
-e
 
 mandats d’enseignement dans d’autres hautes écoles suisses, s’ils ne
 représentent pas plus de deux leçons par semaine,
 mandats d’enseignement dans d’autres hautes écoles suisses, s’ils ne
 représentent pas plus de quatre leçons par semaine pour une année
 d’études maximum,
+
+436.811
+c
+d
+e
+
+12
+
 mandats d’enseignement dans d’autres écoles suisses, s’ils ne
 représentent pas plus de deux leçons par semaine,
 charges d’enseignement occasionnelles pour la formation continue en
@@ -668,11 +704,6 @@ cent au moins communiquent chaque année leurs activités annexes au recteur
 ou à la rectrice sous forme de déclaration personnelle. Ils indiquent le temps
 qui y a été consacré, les revenus qui en ont découlé ainsi que l’infrastructure
 qu’ils ont utilisée à la Haute école spécialisée bernoise.
-
-436.811
-
-12
-
 2
 
 Le recteur ou la rectrice établit chaque année un rapport consolidé sur les
@@ -681,6 +712,10 @@ supérieur. *
 3
 
 …*
+
+13
+
+436.811
 
 Art. 35
 6. Assurance
@@ -733,12 +768,13 @@ peut être donné. *
 
 Un mandat d’enseignement peut être attribué par mandat de droit privé. *
 
-13
 5
+
+Le conseil de l’école fixe les modalités de détail dans un règlement. *
 
 436.811
 
-Le conseil de l’école fixe les modalités de détail dans un règlement. *
+14
 
 3.2.4 Enseignants et enseignantes invités
 Art. 38
@@ -794,9 +830,9 @@ b
 un mois lorsque l’engagement a duré un an au maximum;
 deux mois lorsque l’engagement a duré plus d’un an.
 
-436.811
+15
 
-14
+436.811
 
 3.2.6 Collaborateurs et collaboratrices scientifiques
 Art. 41
@@ -852,9 +888,9 @@ mentionner que le traitement est financé par des fonds de tiers.
 Dans des cas motivés, le recteur ou la rectrice peut fixer un traitement
 particulier ou un traitement forfaitaire unique.
 
-15
-
 436.811
+
+16
 
 4
 
@@ -914,9 +950,9 @@ RS 831.40
 
 …
 
-436.811
+17
 
-16
+436.811
 
 Art. 51 *
 
@@ -982,10 +1018,10 @@ Restriction d’admission
 Il y a restriction d’admission lorsque dans un département, un domaine de
 spécialité ou une filière d’études, le nombre de places est fixé. *
 
-17
+436.811
 2
 
-436.811
+18
 
 La fixation d’une restriction d’admission présuppose que
 
@@ -1035,9 +1071,9 @@ par la direction de la haute école spécialisée. Sur proposition de cette dern
 le conseil de l’école édicte un règlement approuvé par la Direction de
 l’instruction publique.
 
-436.811
+19
 
-18
+436.811
 
 3.3.3 … *
 Art. 61
@@ -1088,11 +1124,10 @@ c
 droit de vote, ayant une charge de travail supplémentaire et ne faisant pas
 partie du personnel de la Haute école spécialisée bernoise;
 
-19
-
 436.811
-
 d
+
+20
 
 5000 francs pour les autres membres du conseil de l’école disposant du
 droit de vote et ne faisant pas partie du personnel de la Haute école
@@ -1136,9 +1171,9 @@ La Direction de l’instruction publique assure la participation des Directions
 concernées, la Haute école spécialisée bernoise celle des unités
 administratives concernées.
 
-436.811
+21
 
-20
+436.811
 
 5.1a Mandat de prestations *
 Art. 68 *
@@ -1191,9 +1226,9 @@ Les comptes annuels de la Haute école spécialisée bernoise se composent
 du bilan, du compte de résultat, du tableau des flux de trésorerie et d’une
 annexe.
 
-21
-
 436.811
+
+22
 
 2
 
@@ -1248,9 +1283,9 @@ Le Conseil-exécutif mène en règle générale un entretien annuel avec la
 direction de la Haute école spécialisée bernoise à propos des enjeux et des
 priorités de la politique de la formation.
 
-436.811
+23
 
-22
+436.811
 
 6
 
@@ -1310,9 +1345,9 @@ comptes SWISS GAAP RPC1).
 Swiss Generally Accepted Accounting Principles – Recommandations relatives à la présentation
 des comptes SWISS GAAP RPC, à commander sous http://www.verlagskv.ch (Webshop)
 
-23
-
 436.811
+
+24
 
 3
 
@@ -1367,9 +1402,9 @@ spécialisée bernoise.
 Le canton et la Haute école spécialisée bernoise concluent un contrat
 stipulant les prestations à fournir ainsi que leurs droits et obligations.
 
-436.811
+25
 
-24
+436.811
 
 5.1e Immeubles *
 Art. 69l *
@@ -1426,9 +1461,9 @@ La taxe d’examen s’élève à 150 francs.
 Si le candidat ou la candidate réussit l’examen, la taxe d’inscription est
 déduite de la taxe d’examen.
 
-25
-
 436.811
+
+26
 
 Art. 71a * Taxe pour l’examen d’aptitude
 1
@@ -1483,9 +1518,9 @@ juin 2003 sur les hautes écoles spécialisées (AHES); RSB 439.21
 Ancien article 72a, modifié le 6.05.2015
 RSB 435.411
 
-436.811
+27
 
-26
+436.811
 
 Art. 73 *
 Dispense de taxes
@@ -1540,9 +1575,9 @@ cours pour lesquels elles manifestent un intérêt. Elles s’acquittent de 150
 francs par heure de cours hebdomadaire sur une base semestrielle, mais au
 maximum de 1200 francs par semestre. *
 
-27
-
 436.811
+
+28
 
 Art. 78
 Taxes pour les prestations de service de droit public *
@@ -1597,9 +1632,9 @@ un étudiant ou une étudiante.
 
 RSB 435.411
 
-436.811
+29
 
-28
+436.811
 
 3
 
@@ -1658,9 +1693,9 @@ manière erronée le processus de recherche ou
 contreviennent d’une autre manière aux règles de bonne pratique
 scientifique.
 
-29
-
 436.811
+
+30
 
 3
 
@@ -1719,10 +1754,11 @@ RSB 435.411
 RSB 153.011.1
 RSB 153.311.1
 
-436.811
-3.
+31
 
-30
+436.811
+
+3.
 
 Ordonnance du 21 décembre 1994 sur le statut du personnel enseignant
 (OSE)4)
@@ -1778,9 +1814,9 @@ indemnisation financière selon l'article 22b.
 Abrogée par O du 28.3.2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–
 57
 
-31
-
 436.811
+
+32
 
 3
 
@@ -1814,6 +1850,16 @@ du droit de vote doit être compensé ou indemnisé dans les cinq ans qui suiven
 l’entrée en vigueur de la présente modification. Sur demande, le versement de
 l’indemnisation financière peut être échelonné.
 
+T5 Dispositions transitoires de la modification du 22.06.2016 *
+Art. T5-1 *
+1
+La durée des engagements conclus selon l’ancien droit entre dans le calcul
+de la durée d’engagement visée à l’article 14a, alinéa 2 OHESB.
+
+33
+
+436.811
+
 A1 … *
 A2 … *
 Berne, le 5 mai 2004
@@ -1824,7 +1870,7 @@ le chancelier: Nuspliger
 
 436.811
 
-32
+34
 
 Tableau des modifications par date de décision
 Décision
@@ -2046,7 +2092,7 @@ modifié
 08-36
 08-36
 
-33
+35
 Décision
 12.03.2008
 12.03.2008
@@ -2192,27 +2238,27 @@ Art. 32 al. 1
 Art. 32 al. 4
 Art. 45a
 
-titre modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
 modifié
 titre modifié
+modifié
 abrogé
-abrogé
-abrogé
-titre modifié
-abrogé
-abrogé
+modifié
 modifié
 abrogé
 titre modifié
 modifié
+abrogé
+abrogé
+abrogé
+titre modifié
+abrogé
+abrogé
+modifié
+abrogé
+titre modifié
 modifié
 titre modifié
+modifié
 titre modifié
 modifié
 introduit
@@ -2329,7 +2375,7 @@ Décision
 30.10.2013
 30.10.2013
 
-34
+36
 Entrée en
 vigueur
 01.08.2011
@@ -2518,7 +2564,7 @@ modifié
 13-94
 13-94
 
-35
+37
 Décision
 30.10.2013
 30.10.2013
@@ -2671,8 +2717,8 @@ modifié
 modifié
 modifié
 introduit
+modifié
 titre modifié
-modifié
 abrogé
 abrogé
 abrogé
@@ -2687,8 +2733,8 @@ introduit
 modifié
 introduit
 introduit
+modifié
 titre modifié
-modifié
 introduit
 introduit
 introduit
@@ -2782,8 +2828,18 @@ Décision
 06.05.2015
 06.05.2015
 06.05.2015
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 
-36
+38
 Entrée en
 vigueur
 01.01.2014
@@ -2812,6 +2868,16 @@ vigueur
 01.08.2015
 01.08.2015
 01.08.2015
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Elément
 
@@ -2845,6 +2911,16 @@ Art. 72b
 Art. 75
 Titre T4
 Art. T4-1
+Art. 1a al. 3
+Art. 14a al. 1
+Art. 14a al. 2
+Art. 14a al. 3
+Art. 14a al. 4
+Art. 14a al. 6
+Art. 15 al. 2
+Art. 15 al. 3
+Titre T5
+Art. T5-1
 
 abrogé
 introduit
@@ -2872,6 +2948,16 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
 
 13-94
 13-94
@@ -2899,8 +2985,18 @@ introduit
 15-41
 15-41
 15-41
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
 
-37
+39
 
 436.811
 
@@ -2913,6 +3009,7 @@ Texte législatif
 Art. 1 al. 2, d
 Art. 1 al. 2, f
 Art. 1a
+Art. 1a al. 3
 Art. 1a al. 5
 Art. 1a al. 6
 Art. 1a al. 7
@@ -2932,29 +3029,29 @@ Art. 13 al. 2
 Art. 14 al. 1
 Art. 14a
 Art. 14a
+Art. 14a al. 1
+Art. 14a al. 2
+Art. 14a al. 3
+Art. 14a al. 4
+Art. 14a al. 6
 Art. 14b
 Art. 15
 Art. 15
 Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
 Art. 15a
 Art. 15a al. 2
 Art. 15b
 Art. 16
 Art. 17 al. 1
 Art. 19 al. 2
-Art. 21 al. 1, a
-Art. 21 al. 1, b
-Art. 21 al. 3
-Art. 22
-Art. 22
-Art. 22a
-Art. 22a al. 4
-Art. 22b
 
 05.05.2004
 30.10.2013
 25.05.2011
 25.05.2011
+22.06.2016
 06.05.2015
 06.05.2015
 06.05.2015
@@ -2974,24 +3071,23 @@ Art. 22b
 28.06.2006
 25.05.2011
 30.10.2013
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 06.05.2015
 25.05.2011
 25.05.2011
 12.03.2008
+22.06.2016
+22.06.2016
 25.05.2011
 30.10.2013
 30.10.2013
 30.10.2013
 15.10.2008
 15.10.2008
-30.10.2013
-30.10.2013
-17.12.2008
-28.06.2006
-30.10.2013
-28.06.2006
-06.05.2015
-13.09.2006
 
 Entrée en
 vigueur
@@ -2999,6 +3095,7 @@ vigueur
 01.01.2014
 01.08.2011
 01.08.2011
+01.09.2016
 01.08.2015
 01.08.2015
 01.08.2015
@@ -3018,24 +3115,23 @@ vigueur
 01.09.2006
 01.08.2011
 01.01.2014
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 01.08.2015
 01.08.2011
 01.08.2011
 01.06.2008
+01.09.2016
+01.09.2016
 01.08.2011
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2009
 01.01.2009
-01.01.2014
-01.01.2014
-01.01.2009
-01.09.2006
-01.01.2014
-01.09.2006
-01.08.2015
-01.01.2007
 
 Modification
 
@@ -3048,6 +3144,7 @@ introduit
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -3064,29 +3161,29 @@ introduit
 modifié
 introduit
 modifié
+modifié
+introduit
+introduit
+introduit
+introduit
 introduit
 modifié
 titre modifié
 modifié
+modifié
+introduit
 introduit
 introduit
 introduit
 abrogé
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-introduit
 
 04-30
 13-94
 11-49
 11-49
+16-045
 15-41
 15-41
 15-41
@@ -3106,33 +3203,40 @@ introduit
 06-78
 11-49
 13-94
+16-045
+16-045
+16-045
+16-045
+16-045
 15-41
 11-49
 11-49
 08-36
+16-045
+16-045
 11-49
 13-94
 13-94
 13-94
 08-114
 08-114
-13-94
-13-94
-09-12
-06-78
-13-94
-06-78
-15-41
-06-100
 
 436.811
 
-38
+40
 
 Elément
 
 Décision
 
+Art. 21 al. 1, a
+Art. 21 al. 1, b
+Art. 21 al. 3
+Art. 22
+Art. 22
+Art. 22a
+Art. 22a al. 4
+Art. 22b
 Art. 22b
 Art. 22b
 Art. 22b
@@ -3169,6 +3273,201 @@ Art. 43
 Art. 43
 Art. 43
 Art. 44
+
+30.10.2013
+30.10.2013
+17.12.2008
+28.06.2006
+30.10.2013
+28.06.2006
+06.05.2015
+13.09.2006
+12.03.2008
+12.03.2008
+06.05.2015
+06.05.2015
+06.05.2015
+06.05.2015
+25.05.2011
+12.03.2008
+12.03.2008
+25.05.2011
+15.10.2008
+17.12.2008
+12.03.2008
+17.12.2008
+25.05.2011
+25.05.2011
+17.12.2008
+12.03.2008
+12.03.2008
+28.06.2006
+30.10.2013
+30.10.2013
+25.05.2011
+30.10.2013
+25.05.2011
+30.10.2013
+30.10.2013
+15.10.2008
+15.10.2008
+25.05.2011
+28.06.2006
+28.06.2006
+15.10.2008
+30.10.2013
+30.10.2013
+30.10.2013
+
+Entrée en
+vigueur
+01.01.2014
+01.01.2014
+01.01.2009
+01.09.2006
+01.01.2014
+01.09.2006
+01.08.2015
+01.01.2007
+01.06.2008
+01.06.2008
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2011
+01.06.2008
+01.06.2008
+01.08.2011
+01.01.2009
+01.01.2009
+01.06.2008
+01.01.2009
+01.08.2011
+01.08.2011
+01.01.2009
+01.06.2008
+01.06.2008
+01.09.2006
+01.01.2014
+01.01.2014
+01.08.2011
+01.01.2014
+01.08.2011
+01.01.2014
+01.01.2014
+01.01.2009
+01.01.2009
+01.08.2011
+01.09.2006
+01.09.2006
+01.01.2009
+01.01.2014
+01.01.2014
+01.01.2014
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+introduit
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+abrogé
+
+13-94
+13-94
+09-12
+06-78
+13-94
+06-78
+15-41
+06-100
+08-36
+08-36
+15-41
+15-41
+15-41
+15-41
+11-49
+08-36
+08-36
+11-49
+08-114
+09-12
+08-36
+09-12
+11-49
+11-49
+09-12
+08-36
+08-36
+06-78
+13-94
+13-94
+11-49
+13-94
+11-49
+13-94
+13-94
+08-114
+08-114
+11-49
+06-78
+06-78
+08-114
+13-94
+13-94
+13-94
+
+41
+
+436.811
+
+Elément
+
+Décision
+
 Art. 45a
 Art. 45a
 Art. 46
@@ -3177,201 +3476,6 @@ Art. 48
 Art. 49
 Art. 49
 Art. 49
-
-12.03.2008
-12.03.2008
-06.05.2015
-06.05.2015
-06.05.2015
-06.05.2015
-25.05.2011
-12.03.2008
-12.03.2008
-25.05.2011
-15.10.2008
-17.12.2008
-12.03.2008
-17.12.2008
-25.05.2011
-25.05.2011
-17.12.2008
-12.03.2008
-12.03.2008
-28.06.2006
-30.10.2013
-30.10.2013
-25.05.2011
-30.10.2013
-25.05.2011
-30.10.2013
-30.10.2013
-15.10.2008
-15.10.2008
-25.05.2011
-28.06.2006
-28.06.2006
-15.10.2008
-30.10.2013
-30.10.2013
-30.10.2013
-17.12.2008
-30.10.2013
-30.10.2013
-28.06.2006
-25.05.2011
-28.06.2006
-12.03.2008
-12.03.2008
-
-Entrée en
-vigueur
-01.06.2008
-01.06.2008
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2011
-01.06.2008
-01.06.2008
-01.08.2011
-01.01.2009
-01.01.2009
-01.06.2008
-01.01.2009
-01.08.2011
-01.08.2011
-01.01.2009
-01.06.2008
-01.06.2008
-01.09.2006
-01.01.2014
-01.01.2014
-01.08.2011
-01.01.2014
-01.08.2011
-01.01.2014
-01.01.2014
-01.01.2009
-01.01.2009
-01.08.2011
-01.09.2006
-01.09.2006
-01.01.2009
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2009
-01.01.2014
-01.01.2014
-01.09.2006
-01.08.2011
-01.09.2006
-01.06.2008
-01.06.2008
-
-Modification
-
-Référence ROB
-
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-abrogé
-introduit
-abrogé
-abrogé
-modifié
-abrogé
-titre modifié
-modifié
-titre modifié
-
-08-36
-08-36
-15-41
-15-41
-15-41
-15-41
-11-49
-08-36
-08-36
-11-49
-08-114
-09-12
-08-36
-09-12
-11-49
-11-49
-09-12
-08-36
-08-36
-06-78
-13-94
-13-94
-11-49
-13-94
-11-49
-13-94
-13-94
-08-114
-08-114
-11-49
-06-78
-06-78
-08-114
-13-94
-13-94
-13-94
-09-12
-13-94
-13-94
-06-78
-11-49
-06-78
-08-36
-08-36
-
-39
-
-436.811
-
-Elément
-
-Décision
-
 Art. 49 al. 1
 Art. 50 al. 1
 Art. 50 al. 1
@@ -3408,15 +3512,15 @@ Art. 61 al. 1
 Art. 61 al. 1
 Titre 3.3.4
 Art. 62 al. 1
-Art. 65
-Art. 65
-Art. 65
-Art. 65
-Art. 66 al. 1
-Art. 66 al. 1
-Art. 66 al. 2
-Art. 66 al. 2
 
+17.12.2008
+30.10.2013
+30.10.2013
+28.06.2006
+25.05.2011
+28.06.2006
+12.03.2008
+12.03.2008
 28.06.2008
 28.06.2006
 12.03.2008
@@ -3453,17 +3557,17 @@ Art. 66 al. 2
 06.05.2015
 28.06.2006
 28.06.2006
-13.04.2005
-28.06.2006
-30.10.2013
-06.05.2015
-28.06.2006
-06.05.2015
-28.06.2006
-06.05.2015
 
 Entrée en
 vigueur
+01.01.2009
+01.01.2014
+01.01.2014
+01.09.2006
+01.08.2011
+01.09.2006
+01.06.2008
+01.06.2008
 01.09.2006
 01.09.2006
 01.06.2008
@@ -3500,41 +3604,41 @@ vigueur
 01.08.2015
 01.09.2006
 01.09.2006
-01.09.2005
-01.09.2006
-01.01.2014
-01.01.2016
-01.08.2007
-01.08.2015
-01.08.2007
-01.08.2015
 
 Modification
 
 Référence ROB
 
-modifié
-modifié
-abrogé
-modifié
-abrogé
-titre modifié
-abrogé
-titre modifié
-modifié
-abrogé
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-titre modifié
-modifié
-titre modifié
 introduit
+abrogé
+abrogé
+modifié
+abrogé
+titre modifié
 modifié
 titre modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+titre modifié
+abrogé
+titre modifié
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+introduit
+titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -3544,20 +3648,20 @@ modifié
 modifié
 abrogé
 titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 modifié
 modifié
 
+09-12
+13-94
+13-94
+06-78
+11-49
+06-78
+08-36
+08-36
 06-78
 06-78
 08-36
@@ -3594,23 +3698,23 @@ modifié
 15-41
 06-78
 06-78
-05-34
-06-78
-13-94
-15-41
-06-78
-15-41
-06-78
-15-41
 
 436.811
 
-40
+42
 
 Elément
 
 Décision
 
+Art. 65
+Art. 65
+Art. 65
+Art. 65
+Art. 66 al. 1
+Art. 66 al. 1
+Art. 66 al. 2
+Art. 66 al. 2
 Art. 66 al. 3
 Titre 5
 Titre 5.1
@@ -3647,15 +3751,15 @@ Art. 72 al. 1
 Art. 72 al. 1
 Art. 72 al. 3
 Art. 72a
-Art. 72a
-Art. 72b
-Art. 72b
-Art. 73
-Art. 74
-Art. 74 al. 1
-Art. 74 al. 2
-Art. 74 al. 3
 
+13.04.2005
+28.06.2006
+30.10.2013
+06.05.2015
+28.06.2006
+06.05.2015
+28.06.2006
+06.05.2015
 28.06.2006
 30.10.2013
 30.10.2013
@@ -3692,17 +3796,17 @@ Art. 74 al. 3
 09.11.2011
 28.06.2006
 06.05.2015
-06.05.2015
-12.03.2008
-06.05.2015
-28.06.2006
-30.10.2013
-28.06.2006
-13.04.2005
-12.03.2008
 
 Entrée en
 vigueur
+01.09.2005
+01.09.2006
+01.01.2014
+01.01.2016
+01.08.2007
+01.08.2015
+01.08.2007
+01.08.2015
 01.09.2006
 01.01.2014
 01.01.2014
@@ -3739,14 +3843,6 @@ vigueur
 01.01.2012
 01.09.2006
 01.08.2015
-01.08.2015
-01.06.2008
-01.08.2015
-01.09.2006
-01.01.2014
-01.09.2006
-01.09.2005
-01.06.2008
 
 Modification
 
@@ -3756,47 +3852,55 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
 introduit
 introduit
 modifié
-modifié
-titre modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
 modifié
 titre modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+titre modifié
 modifié
 modifié
 introduit
 titre modifié
-modifié
-introduit
-introduit
-modifié
-titre modifié
-modifié
-modifié
-modifié
 
+05-34
+06-78
+13-94
+15-41
+06-78
+15-41
+06-78
+15-41
 06-78
 13-94
 13-94
@@ -3833,16 +3937,8 @@ modifié
 11-134
 06-78
 15-41
-15-41
-08-36
-15-41
-06-78
-13-94
-06-78
-05-34
-08-36
 
-41
+43
 
 436.811
 
@@ -3850,6 +3946,14 @@ Elément
 
 Décision
 
+Art. 72a
+Art. 72b
+Art. 72b
+Art. 73
+Art. 74
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 74 al. 3
 Art. 75
 Art. 75
 Art. 77 al. 1
@@ -3873,10 +3977,20 @@ Titre T3
 Art. T3-1
 Titre T4
 Art. T4-1
+Titre T5
+Art. T5-1
 Titre A1
 Titre A1
 Titre A2
 
+06.05.2015
+12.03.2008
+06.05.2015
+28.06.2006
+30.10.2013
+28.06.2006
+13.04.2005
+12.03.2008
 30.10.2013
 06.05.2015
 25.05.2011
@@ -3900,12 +4014,22 @@ Titre A2
 30.10.2013
 06.05.2015
 06.05.2015
+22.06.2016
+22.06.2016
 28.06.2006
 12.03.2008
 12.03.2008
 
 Entrée en
 vigueur
+01.08.2015
+01.06.2008
+01.08.2015
+01.09.2006
+01.01.2014
+01.09.2006
+01.09.2005
+01.06.2008
 01.01.2014
 01.08.2015
 01.08.2011
@@ -3929,6 +4053,8 @@ vigueur
 01.01.2014
 01.08.2015
 01.08.2015
+01.09.2016
+01.09.2016
 01.09.2006
 01.06.2008
 01.06.2008
@@ -3937,6 +4063,14 @@ Modification
 
 Référence ROB
 
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
 abrogé
 introduit
 modifié
@@ -3960,10 +4094,20 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 modifié
 abrogé
 abrogé
 
+15-41
+08-36
+15-41
+06-78
+13-94
+06-78
+05-34
+08-36
 13-94
 15-41
 11-49
@@ -3987,6 +4131,8 @@ abrogé
 13-94
 15-41
 15-41
+16-045
+16-045
 06-78
 08-36
 08-36

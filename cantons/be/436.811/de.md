@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/113807/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/113808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Berner Fachhochschule (Fachhochschulverordnung, FaV)
-vom 05.05.2004 (Stand 01.01.2016)
+vom 05.05.2004 (Stand 01.09.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 57 Absatz 2 und 3 des Gesetzes vom 19. Juni 2003 über
@@ -74,7 +74,8 @@ BSG 435.411
 3
 
 Für die Anstellungsverhältnisse der Dozentinnen und Dozenten der höheren
-Berufsbildung gelten die Artikel 15, 16 bis 19, 22b, 24 bis 38 und 43 bis 46.
+Berufsbildung gelten die Artikel 14b Absatz 1, 15, 17 bis 19, 22b, 24 bis 38 und
+43 und 45. *
 4
 
 Anstellungsbehörde für die Dozentinnen und Dozenten der höheren Berufsbildung ist die Departementsleiterin oder der Departementsleiter.
@@ -127,13 +128,12 @@ materiellen und ideellen Güter in das Eigentum der Berner Fachhochschule
 
 Das Finanzreglement regelt die Einzelheiten, namentlich die Zuständigkeiten
 und die Abgaben zur Deckung der Verwaltungskosten. *
-6
-
-…*
 
 3
+6
 
 436.811
+…*
 
 Art. 5
 Urheber- und Patentrechte
@@ -169,17 +169,17 @@ Begriff
 1
 Die Angehörigen der Berner Fachhochschule sind die Studierenden sowie die
 Mitarbeiterinnen und Mitarbeiter.
+
+436.811
+
+4
+
 Art. 9
 Gleichstellung von Frauen und Männern
 1
 Die Berner Fachhochschule setzt sich in ihrem Bereich für die Verwirklichung
 der tatsächlichen Gleichstellung und der Chancengleichheit von Frauen und
 Männern ein.
-
-436.811
-
-4
-
 2
 
 Das Statut regelt die Ausgestaltung der Gleichstellung, insbesondere das
@@ -221,6 +221,11 @@ Art. 12 *
 Stellenbewirtschaftung
 1
 Die Rektorin oder der Rektor ist für die Stellenbewirtschaftung sowie das Personalcontrolling im Rektorat und in den Departementen zuständig.
+
+5
+
+436.811
+
 Art. 13
 
 Zuständigkeiten
@@ -230,14 +235,7 @@ Anstellungsbehörde sind *
 a
 
 der Schulrat für die Rektorin oder den Rektor sowie die Departementsleiterinnen und Departementsleiter,
-
-5
-
-436.811
-
-b*
-
-die Rektorin oder der Rektor für die Dozentinnen und Dozenten sowie die
+b * die Rektorin oder der Rektor für die Dozentinnen und Dozenten sowie die
 Mitarbeiterinnen und Mitarbeiter des Rektorats sowie
 c
 die Departementsleiterin oder der Departementsleiter für die Mitarbeiterinnen und Mitarbeiter des Departements.
@@ -254,7 +252,37 @@ Die Rektorin oder der Rektor legt das Anfangsgehalt der übrigen Mitarbeiterinne
 der Personalgesetzgebung fest.
 Art. 14a * Befristung
 1
-Soweit Lehrbeauftragte, Assistentinnen und Assistenten sowie durch Drittmittel finanzierte wissenschaftliche Mitarbeiterinnen und Mitarbeiter befristet angestellt werden, gilt Artikel 16a Absatz 2 des Personalgesetzes vom 16. September 2004 (Personalgesetz, PG)1) nicht.
+Für Lehrbeauftragte, Assistentinnen und Assistenten sowie wissenschaftliche
+Mitarbeiterinnen und Mitarbeiter gilt Artikel 16a Absatz 2 des Personalgesetzes
+vom 16. September 2004 (PG)1) nicht. *
+2
+
+Befristet angestellte wissenschaftliche Mitarbeiterinnen und Mitarbeiter, die
+länger als fünf Jahre ohne Unterbruch an der Berner Fachhochschule ange stellt sind, haben bei einer unverschuldeten Auflösung des Arbeitsverhältnisses
+Anspruch auf besondere Renten gemäss Artikel 33 PG. Die Artikel 33 bis 35
+PG sind sinngemäss anwendbar. *
+3
+
+Die Dauer der Anstellung als Lehrbeauftragte oder Lehrbeauftragter sowie
+Assistentin oder Assistent wird nicht an die Anstellungsdauer gemäss Absatz 2
+angerechnet. *
+4
+
+Einer unverschuldeten Auflösung des Arbeitsverhältnisses gemäss Absatz 2
+ist die Beendigung des befristeten Arbeitsverhältnisses durch Zeitablauf gleichgestellt. *
+1)
+
+BSG 153.01
+
+436.811
+
+6
+
+6
+
+Die Berner Fachhochschule vergütet der zuständigen Vorsorgeeinrichtung die
+aus den besonderen Rentenansprüchen nach Absatz 2 anfallenden Mehrleistungen und Mindereinnahmen sowie den damit verbundenen administrativen
+Aufwand. *
 Art. 14b * Arbeitszeiterfassung, Ferien- und Zeitguthaben, Langzeitkonto
 1
 Dozentinnen und Dozenten sind von der Arbeitszeiterfassungsowie den Regelungen betreffend die finanzielle Abgeltungvon Ferienguthaben gemäss Personalgesetzgebung ausgenommen und führen kein Langzeitkonto.
@@ -271,15 +299,11 @@ Dozenten richten sich nach dieser Verordnung. *
 
 Die Nebenbeschäftigungen ausserhalb des Fachgebiets von Dozentinnen
 und Dozenten sowie die Nebenbeschäftigungen der übrigen Mitarbeiterinnen
-und Mitarbeiter richten sich nach der Personalgesetzgebung.
-1)
+und Mitarbeiter richten sich nach der Personalgesetzgebung. Vorbehalten
+bleibt Absatz 3. *
+3
 
-BSG 153.01
-
-436.811
-
-6
-
+Für die Verwaltungs- und Stiftungsratsmandate von Dozentinnen und Dozenten gelten die Bestimmungen dieser Verordnung über die Nebenbeschäftigungen innerhalb des Fachgebiets (Art. 30 bis 36). *
 Art. 15a * Funktionsbezeichnung
 1
 Das Recht, die Funktionsbezeichnung Professorin oder Professor zu führen,
@@ -296,6 +320,11 @@ Erfüllt eine Dozentin oder ein Dozent die Voraussetzungen gemäss Absatz 1
 Buchstabe c nicht, kann die Rektorin oder der Rektor ausnahmsweise und aus
 wichtigen Gründen das Führen der Funktionsbezeichnung Professorin oder
 Professor bewilligen. *
+
+7
+
+436.811
+
 3
 
 Dieses Recht erlischt bei Aufgabe der Tätigkeit an der Berner Fachhochschule.
@@ -331,11 +360,6 @@ Semesters zurück, in dem sie ihr 65. Altersjahr vollenden.
 Die Anstellungsbehörde kann in begründeten Fällen den Rücktritt auf Ende
 des Monats bewilligen, in dem die Dozentin oder der Dozent das 65. Altersjahr
 vollendet. *
-
-7
-
-436.811
-
 Art. 20
 Anforderungen
 1
@@ -349,6 +373,11 @@ Eine fehlende methodisch-didaktische Qualifikation gemäss Artikel 20 Absatz
 nachgeholt werden. Dafür können die Dozentinnen und Dozenten bis zu zehn
 Prozent ihrer Arbeitszeit einsetzen. Die Fachhochschulleitung kann einzelne
 Weiterbildungsveranstaltungen hiefür obligatorisch erklären.
+
+436.811
+
+8
+
 Art. 21
 Auftrag
 1
@@ -385,11 +414,6 @@ Unter Einhaltung einer Ankündigungsfrist von 30 Tagen kann der Einsatz innerhal
 Massgebend für die Bestimmungen über den Beschäftigungsgrad in der Personalgesetzgebung und in der Gesetzgebung über die Berner Fachhochschule
 ist grundsätzlich der durchschnittliche tatsächliche Beschäftigungsgrad der
 letzten fünf Jahre.
-
-436.811
-
-8
-
 4
 
 Für die Berechnung des Ferienanspruchs, des Anspruchs auf arbeitsfreie
@@ -408,6 +432,10 @@ sie aufgrund von Aufträgen Dritter entstanden sind,
 sie aus betrieblichen Gründen nicht bezogen werden können und
 …
 die Abgeltung aus Drittmitteln finanziert werden kann.
+
+9
+
+436.811
 
 Art. 23 *
 
@@ -441,11 +469,6 @@ Zuständig für die Gewährung von Forschungs- und Bildungsurlauben für Dozenti
 
 Einer Dozentin oder einem Dozenten können im Verlauf ihrer oder seiner Anstellung an der Berner Fachhochschule insgesamt maximal 18 Monate Urlaub
 gewährt werden.
-
-9
-
-436.811
-
 Art. 26
 2. Gesuch, Berichterstattung
 1
@@ -458,6 +481,11 @@ geplanten Vorhaben und über die mit der Departementsleiterin oder dem Departeme
 3
 
 Nach Ablauf eines Urlaubs ist der Rektorin oder dem Rektor auf dem Dienstweg darüber Bericht zu erstatten.
+
+436.811
+
+10
+
 Art. 27
 3. Voraussetzungen
 1
@@ -491,11 +519,6 @@ Muss ein Forschungs- und Bildungsurlaub aus einem wichtigen Grund verschoben wer
 
 Muss ein Forschungs- und Bildungsurlaub aus einem wichtigen Grund vorverschoben werden, wird die Zeitdauer bis zum nächstfolgenden Forschungs- und
 Bildungsurlaub entsprechend verlängert.
-
-436.811
-
-10
-
 Art. 29
 5. Rückzahlungsverpflichtung
 1
@@ -517,6 +540,11 @@ oder des Dozenten.
 Bedeutet die Rückzahlungsverpflichtung für die Dozentin oder den Dozenten
 eine besondere Härte, kann die Rektorin oder der Rektor teilweise oder ganz
 auf die Rückforderung verzichten.
+
+11
+
+436.811
+
 Art. 30
 
 Nebenbeschäftigungen innerhalb des Fachgebiets
@@ -543,6 +571,7 @@ a
 b
 c
 d
+e
 
 Lehraufträge an anderen schweizerischen Hochschulen bis zu zwei Lektionen pro Woche,
 Lehraufträge an anderen schweizerischen Hochschulen bis zu vier Lektionen pro Woche während höchstens einem Studienjahr,
@@ -550,13 +579,6 @@ Lehraufträge an anderen schweizerischen Schulen bis zu zwei Lektionen
 pro Woche,
 gelegentliche Lehrverpflichtungen in der Weiterbildung ausserhalb der
 Berner Fachhochschule,
-
-11
-
-436.811
-
-e
-
 gelegentlich ausgeübte Tätigkeiten im Dienstleistungsbereich, wie Vorträge, wissenschaftliche Publikationen, Tätigkeit als Prüfungsexpertin oder
 Prüfungsexperte sowie Mitarbeit in wissenschaftlichen, künstlerischen und
 fachspezifischen Gremien ausserhalb der Berner Fachhochschule.
@@ -573,6 +595,10 @@ wird die Bewilligung an die Bedingung geknüpft, den Beschäftigungsgrad herabzu
 3
 
 …*
+
+436.811
+
+12
 
 4
 
@@ -603,11 +629,6 @@ Art. 35
 6. Versicherung
 1
 Die Versicherung von Risiken aus Nebenbeschäftigungen ist Sache der Dozentinnen und Dozenten.
-
-436.811
-
-12
-
 Art. 36
 7. Entschädigung und Infrastruktur
 1
@@ -627,6 +648,11 @@ c
 Diensträume beansprucht werden.
 3
 Wird für die Ausübung der Nebenbeschäftigung eine länger dauernde Beanspruchung erwartet, ist die Entschädigung durch Vertrag zwischen der Departementsleiterin oder dem Departementsleiter und der oder dem Nebenbeschäftigten zu regeln.
+
+13
+
+436.811
+
 4
 
 Eine Pauschalierung der Entschädigung auf Grund von Richtwerten ist zulässig. Die Departementsleiterin oder der Departementsleiter legt die Richtwerte
@@ -657,15 +683,12 @@ Art. 38
 1
 Gastdozentinnen und Gastdozenten sind Dozentinnen und Dozenten, die vorübergehend mit einem Lehrauftrag an der Berner Fachhochschule tätig sind.
 2
-3
 
 Ihre Anstellung ist befristet. *
 
+3
+
 Sie werden durch Einreihung in eine Gehaltsklasse oder einen Pauschalbetrag entschädigt, sofern ihr Aufenthalt nicht durch Drittmittel finanziert wird.
-
-13
-
-436.811
 
 3.2.5 Assistentinnen und Assistenten
 Art. 39
@@ -685,6 +708,11 @@ Art. 40
 Anforderungen, Anstellungsverhältnis
 1
 Assistentinnen und Assistenten verfügen grundsätzlich über ein abgeschlossenes Hochschulstudium.
+
+436.811
+
+14
+
 2
 
 Ihre Anstellung ist auf höchstens fünf Jahre befristet. Aus wichtigen Gründen
@@ -713,10 +741,6 @@ mit.
 
 Die Dauer der Anstellung ist in der Regel nicht befristet.
 
-436.811
-
-14
-
 3.2.7 Hilfsassistentinnen und Hilfsassistenten
 Art. 42
 1
@@ -740,6 +764,10 @@ während der unterrichtsfreien Zeit.
 5
 
 Das Anstellungsverhältnis kann beidseitig unter Einhaltung einer Kündigungsfrist von einem Monat jeweils auf Ende des Monats aufgelöst werden.
+
+15
+
+436.811
 
 3.2.8 Durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter
 Art. 43 *
@@ -768,11 +796,6 @@ Berufliche Vorsorge
 Die Rektorin oder der Rektor kann in begründeten Fällen die durch Drittmittel
 finanzierten Mitarbeiterinnen und Mitarbeiter von einem Beitritt in die Bernische
 Pensionskasse befreien.
-
-15
-
-436.811
-
 2
 
 In diesen Fällen richtet sich die berufliche Vorsorge nach dem durch das Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und
@@ -792,6 +815,14 @@ Art. 47
 1
 Wer an der Berner Fachhochschule studieren und Prüfungen ablegen will,
 muss die Zulassungsvoraussetzungen erfüllen und immatrikuliert sein.
+
+1)
+
+SR 831.40
+
+436.811
+
+16
 
 3.3.2 Zulassung zum Bachelor- und Masterstudium *
 Art. 48 *
@@ -826,15 +857,7 @@ Aufnahmeprüfung *
 
 2
 
-1)
-
 …*
-
-SR 831.40
-
-436.811
-
-16
 
 3
 
@@ -857,6 +880,11 @@ Anerkennung von Studienleistungen *
 1
 Die Anerkennung von Studienleistungen, die an anderen Bildungsinstitutionen
 erbracht worden sind, wird in den Studien- und Prüfungsreglementen geregelt.
+
+17
+
+436.811
+
 Art. 56a * Zulassung zur Masterstufe *
 1
 Die Zulassung zum Studium auf der Masterstufe richtet sich nach Bundesrecht.
@@ -878,20 +906,13 @@ Eine Zulassungsbeschränkung in einem Departement, Fachbereich oder Studiengang 
 Die Anordnung einer Zulassungsbeschränkung setzt voraus, dass
 
 a
-b*
-c
 
 die Berner Fachhochschule geeignete Massnahmen zur Vermeidung der
 Beschränkungen ergriffen hat,
-die Ressourcen des Kantons und der Berner Fachhochschule eine Verbesserung der Aufnahmekapazität nicht zulassen und
+b * die Ressourcen des Kantons und der Berner Fachhochschule eine Verbesserung der Aufnahmekapazität nicht zulassen und
+c
 ein ordnungsgemässes Studium nicht mehr sichergestellt werden kann.
-
-17
-
-436.811
-
 3
-
 Der Regierungsrat legt auf Antrag der Erziehungsdirektion die Anzahl Studienplätze für das betreffende Departement, den betreffenden Fachbereich oder
 den betreffenden Studiengang für das erste Studienjahr fest. *
 4
@@ -906,6 +927,11 @@ Art. 59
 1
 In Departementen, Fachbereichen und Studiengängen, die von Zulassungsbeschränkungen bedroht sind, sind alle Möglichkeiten auszuschöpfen, die finanziell tragbar und für die Gewährleistung der Ausbildungsqualität verantwortbar sind, um den Bewerberinnen und Bewerbern den Zugang zum Studium zu
 ermöglichen. *
+
+436.811
+
+18
+
 Art. 60
 3. Immatrikulation bei Zulassungsbeschränkungen
 1
@@ -925,10 +951,6 @@ Zulassung nach endgültigem Ausschluss *
 1
 Nach dem endgültigen Ausschluss gemäss Artikel 25 FaG von einer Fachhochschule wird nach Ablauf von zwei Jahren zum gleichen Studiengang zugelassen, wer eine Berufstätigkeit von zwei Jahren auf dem Fachgebiet des Studiengangs nachweisen kann. Die Erfüllung der übrigen Zulassungsvoraussetzungen bleibt vorbehalten. *
 
-436.811
-
-18
-
 3.3.4 Rahmenreglement für Kompetenznachweise *
 Art. 62
 1
@@ -940,6 +962,10 @@ die Studienreglemente der Berner Fachhochschule, die von der Erziehungsdirektion
 Art. 63
 1
 Sitz der Berner Fachhochschule ist Bern.
+
+19
+
+436.811
 
 4.2 Die Berner Fachhochschule als Gesamtheit
 4.2.1 Schulrat
@@ -968,10 +994,6 @@ Mitarbeiter der Berner Fachhochschule sind,
 die nicht Mitarbeiterinnen und Mitarbeiter der Berner Fachhochschule
 sind.
 
-19
-
-436.811
-
 4.3 Studienjahr
 Art. 66
 1
@@ -986,6 +1008,10 @@ Juli. *
 Die weitere Gliederung des Studienjahrs ist innerhalb der Berner Fachhochschule unter Berücksichtigung überregionaler Koordinationsbestrebungen
 grundsätzlich einheitlich. Den speziellen Bedürfnissen der einzelnen Departemente kann Rechnung getragen werden. Die Rektorin oder der Rektor legt die
 weitere Gliederung des Studienjahrs fest. *
+
+436.811
+
+20
 
 5 Planung, Steuerung und Finanzierung *
 5.1 Hochschulplanung *
@@ -1011,11 +1037,6 @@ Der Leistungsauftrag des Regierungsrates wird in der Regel für einen Zeitraum v
 
 Die Erziehungsdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit
 mit der Berner Fachhochschule.
-
-436.811
-
-20
-
 3
 
 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 69e
@@ -1035,6 +1056,11 @@ Art. 69 *
 Abgabe *
 1
 Die Berner Fachhochschule legt dem Amt für Hochschulen jährlich ihren Geschäftsbericht mit den Tätigkeitsschwerpunkten und der Jahresrechnung vor.
+
+21
+
+436.811
+
 2
 
 Die Erziehungsdirektion bestimmt den Zeitpunkt der Abgabe unter Berücksichtigung der gesamtstaatlichen Prozesse.
@@ -1062,10 +1088,6 @@ der Erziehungsdirektion nach Massgabe der gesamtstaatlichen Prozesse vorgegebene
 Die Erziehungsdirektion legt die Jahresrechnung dem Regierungsrat mit dem
 Bericht der Finanzkontrolle zur Genehmigung vor.
 
-21
-
-436.811
-
 5.1b.2 Leistungsbericht und Zwischenberichte *
 Art. 69c *
 1
@@ -1079,6 +1101,11 @@ Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen
 Art. 69d *
 1
 Zwischen der Erziehungsdirektion und der Berner Fachhochschule findet jährlich mindestens ein Controlling-Gespräch statt.
+
+436.811
+
+22
+
 2
 
 Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung des Leistungsauftrags.
@@ -1108,23 +1135,16 @@ a
 b
 c
 d
+e
 
 Anzahl der Studierenden,
 gesamtschweizerische Durchschnittskosten der Fachbereiche,
 Zielerreichung des Leistungsauftrags,
 personalrechtliche und gehaltsmässige Vorgaben des Kantons,
-
-436.811
-
-22
-
-e
-
 Jahresrechnung der Berner Fachhochschule.
+3
 Die Rückzahlung oder Erhöhung eines beschlossenen Kantonsbeitrags bei
 der Erzielung von Überschüssen oder Unterdeckungen ist ausgeschlossen.
-3
-
 Art. 69f * Weitere finanzielle Mittel
 1
 Die Berner Fachhochschule finanziert sich über den jährlichen Kantonsbeitrag
@@ -1137,6 +1157,10 @@ Sämtliche Mittel sind Vermögen der Berner Fachhochschule.
 3
 
 Die Berner Fachhochschule regelt die Bewirtschaftung ihrer Mittel.
+
+23
+
+436.811
 
 Art. 69g * Grundsätze der Rechnungslegung
 1
@@ -1172,15 +1196,6 @@ zu erbringenden Leistungen sowie über ihre Rechte und Pflichten ab.
 Art. 69i * Versicherungsmanagement
 1
 Der Kanton stellt die Versicherungen der Berner Fachhochschule sicher.
-1)
-
-Swiss Generally Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung
-SWISS GAAP FER zu beziehen bei: http://www.verlagskv.ch (Webshop)
-
-23
-
-436.811
-
 2
 
 Das Versicherungsmanagement der Berner Fachhochschule erfolgt durch die
@@ -1195,6 +1210,16 @@ Das Personalamt des Kantons stellt die Gehaltsauszahlung und den Anschluss an di
 2
 
 Die Gehaltsadministration der Berner Fachhochschule erfolgt mittels Personal- und Informationssystem des Kantons durch die Berner Fachhochschule.
+
+1)
+
+Swiss Generally Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung
+SWISS GAAP FER zu beziehen bei: http://www.verlagskv.ch (Webshop)
+
+436.811
+
+24
+
 3
 
 Der Kanton und die Berner Fachhochschule schliessen einen Vertrag über die
@@ -1232,10 +1257,6 @@ Die Gebühr für die Anmeldung zu einem Studiengang beträgt 100 Franken. *
 
 Die Immatrikulationsgebühr beträgt 100 Franken.
 
-436.811
-
-24
-
 3
 
 Führt die Anmeldung zur Immatrikulation, wird die Anmeldegebühr als Immatrikulationsgebühr angerechnet. Bei mehreren Anmeldungen werden die übrigen Anmeldegebühren nicht zurückerstattet. *
@@ -1244,13 +1265,17 @@ Aufnahmeprüfung
 1
 Die Einschreibegebühr für Aufnahmeprüfungen beträgt 50 Franken.
 2
+3
 
 Die Prüfungsgebühr beträgt 150 Franken.
 
-3
-
 Wird die Aufnahmeprüfung erfolgreich abgelegt, wird die Einschreibegebühr
 an die Prüfungsgebühr angerechnet.
+
+25
+
+436.811
+
 Art. 71a * Gebühr für Eignungsabklärung
 1
 Die Gebühr für die Eignungsabklärung vor Aufnahme des Studiums beträgt
@@ -1281,16 +1306,7 @@ Fotokopien, welche den Studierenden des Bachelor- und Masterstudiums abgegeben w
 
 Die Rektorin oder der Rektor legt die Materialpauschale pro Studiengang in
 Weisungen fest.
-
-1)
-
-GRB vom 23.11.2004 über den Beitritt des Kt. Bern zur interkantonalen Fachhochschulvereinbarung vom 12. 6. 2003, BSG 439.21
-
-25
-
-436.811
-
-Art. 72b * Beurlaubungsgebühr1)
+Art. 72b * Beurlaubungsgebühr2)
 1
 Die Beurlaubungsgebühr beträgt 100 Franken pro Semester.
 2
@@ -1304,6 +1320,17 @@ Gebührenbefreiung
 Studierende, die an einer anderen Fachhochschule oder universitären Hochschule immatrikuliert sind und aufgrund einer Vereinbarung vorübergehend an
 der Berner Fachhochschule studieren, sind von der Studiengebühr sowie der
 Abgabe für soziale, kulturelle und Sporteinrichtungen befreit.
+1)
+
+2)
+
+GRB vom 23.11.2004 über den Beitritt des Kt. Bern zur interkantonalen Fachhochschulvereinbarung vom 12. 6. 2003, BSG 439.21
+bisheriger Artikel 72a, geändert am 6.05.2015
+
+436.811
+
+26
+
 Art. 74
 Prüfungsgebühren *
 1
@@ -1336,14 +1363,6 @@ sind.
 3
 
 Die oder der Verantwortliche der Weiterbildungsveranstaltung legt die Kursgebühren in Absprache mit der Departementsleiterin oder dem Departementsleiter fest.
-1)
-
-bisheriger Artikel 72a, geändert am 6.05.2015
-
-436.811
-
-26
-
 Art. 77
 Fachhörerinnen und Fachhörer
 1
@@ -1352,6 +1371,10 @@ Art. 78
 Gebühren für öffentlich-rechtliche Dienstleistungen *
 1
 Der Schulrat regelt die Gebühren für die öffentlich-rechtlichen Dienstleistungen. *
+
+27
+
+436.811
 
 5.3 Lohnpromille
 Art. 79 *
@@ -1383,18 +1406,9 @@ eine juristische Ausbildung verfügt und nicht der Berner Fachhochschule angehö
 Die weiteren Mitglieder setzen sich zusammen aus
 
 a*
-1)
-
-zwei Dozentinnen oder Dozenten,
-
-BSG 435.411
-
-27
-
-436.811
-
 b*
 
+zwei Dozentinnen oder Dozenten,
 einer Assistentin, einem Assistenten, einer wissenschaftlichen Mitarbeiterin oder einem wissenschaftlichen Mitarbeiter und
 c
 einer Studentin oder einem Studenten.
@@ -1404,6 +1418,14 @@ der Rekurskommission auf drei Jahre. Wiederwahl ist möglich.
 4
 
 Die Rekurskommission kann bei Bedarf Fachreferentinnen oder Fachreferenten ohne Stimmrecht beiziehen. Die Fachhochschulleitung schlägt eine Auswahl von Fachreferentinnen und Fachreferenten unter angemessener Berücksichtigung der verschiedenen Departemente vor.
+1)
+
+BSG 435.411
+
+436.811
+
+28
+
 5
 
 Sie ist gegenüber den Organen der Berner Fachhochschule nicht weisungsgebunden.
@@ -1438,24 +1460,23 @@ die Hausordnungen, die Studienreglemente oder während ihres Studiums gegen Verb
 Ein Verstoss gegen den Grundsatz der Lauterkeit der Wissenschaft liegt vor,
 wenn Studierende *
 a
-b
 
 Forschungsergebnisse Dritter ohne Angabe der Quellen verwenden und
 damit als eigene ausgeben,
+b
 Forschungsergebnisse durch bewusst tatsachenwidrige Darstellung der
 Forschungsabläufe fälschen oder
-
-436.811
-
-28
-
 c
-
 in anderer Weise gegen die Regeln guter wissenschaftlicher Praxis verstossen.
 3
 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen den
 Grundsatz der Lauterkeit der Wissenschaft kann die Leiterin oder der Leiter
 des zuständigen Departements der fehlbaren Person einen Verweis erteilen.
+
+29
+
+436.811
+
 4
 
 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der Wissenschaft kann die
@@ -1492,21 +1513,27 @@ Art. 84
 1
 Folgende Erlasse werden geändert:
 1.
+2.
+
 1)
 
-Verordnung vom 12. Mai 1993 über das öffentliche Dienstrecht (Personalverordnung, PV)1):
-Aufgehoben durch Personalgesetz vom 16.9.2004; BSG 153.01, jetzt Personalverordnung vom
+2)
 
-29
+Verordnung vom 12. Mai 1993 über das öffentliche Dienstrecht (Personalverordnung, PV)1):
+Verordnung vom 26. Juni 1996 über das Gehalt (GehV) 2):
+
+Aufgehoben durch Personalgesetz vom 16.9.2004; BSG 153.01, jetzt Personalverordnung vom
+18. 5. 2005; BSG 153.011.1
+Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung
+vom 18.5.2005; BSG 153.011.1
 
 436.811
-
-2.
 3.
 
-Verordnung vom 26. Juni 1996 über das Gehalt (GehV) 1):
+30
+
 Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte
-(LAV2)):
+(LAV3)):
 
 Art. 85
 Aufhebung eines Erlasses
@@ -1545,22 +1572,18 @@ Art. T1-1 *
 1
 Über Gesuche für die Ausübung einer bewilligungspflichtigen Nebenbeschäftigung von Dozentinnen und Dozenten, die vor dem 1. Juni 2008 eingereicht
 wurden, entscheidet die Erziehungsdirektion.
-1)
-
-2)
-
-18. 5. 2005; BSG 153.011.1
-Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung
-vom 18.5.2005; BSG 153.011.1
-Aufgehoben durch V vom 28.3.2007 über die Anstellung der Lehrkräfte, BSG 430.251.0
-
-436.811
-
-30
-
 2
 
 Zeitguthaben, die vor dem 1. Juni 2008 entstanden sind, können gemäss Artikel 22b finanziell abgegolten werden.
+
+3)
+
+Aufgehoben durch V vom 28.3.2007 über die Anstellung der Lehrkräfte, BSG 430.251.0
+
+31
+
+436.811
+
 3
 
 Der Schulrat nimmt die Befugnis gemäss Artikel 49 Absatz 2 erstmals im Hinblick auf den Beginn des Studienjahres 2008/2009 wahr. Bis und mit dem Studienjahr 2007/2008 gelten die bisherigen Bestimmungen.
@@ -1586,6 +1609,16 @@ und Dozenten sowie von den stimmberechtigten Mitgliedernder Fachhochschulleitung
 oder finanziell abzugelten. Die finanzielle Abgeltung kann auf Wunsch gestaffelt
 erfolgen.
 
+T5 Übergangsbestimmungen der Änderung vom 22.06.2016 *
+Art. T5-1 *
+1
+Die Dauer der nach bisherigem Recht abgeschlossenen Arbeitsverhältnisse
+ist an die Anstellungsdauer gemäss Artikel 14a Absatz 2 FaV anrechenbar.
+
+436.811
+
+32
+
 A1 … *
 A2 … *
 Bern, 5. Mai 2004
@@ -1594,7 +1627,7 @@ Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 
-31
+33
 
 436.811
 
@@ -1773,7 +1806,7 @@ geändert
 eingefügt
 geändert
 geändert
-Titel geändert
+geändert
 
 BAG-Fundstelle
 04-30
@@ -1867,7 +1900,7 @@ Beschluss
 25.05.2011
 25.05.2011
 
-32
+34
 Inkrafttreten
 01.06.2008
 01.06.2008
@@ -1963,26 +1996,26 @@ Art. 1 Abs. 2, f
 Art. 1a
 
 Änderung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
 Titel geändert
+geändert
 aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-aufgehoben
-aufgehoben
+geändert
 geändert
 aufgehoben
 Titel geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
 geändert
 Titel geändert
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -2056,7 +2089,7 @@ BAG-Fundstelle
 11-49
 11-49
 
-33
+35
 Beschluss
 25.05.2011
 25.05.2011
@@ -2341,7 +2374,7 @@ Beschluss
 30.10.2013
 30.10.2013
 
-34
+36
 Inkrafttreten
 01.01.2014
 01.01.2014
@@ -2441,8 +2474,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 Titel geändert
-geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2457,8 +2490,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 Titel geändert
-geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2530,7 +2563,7 @@ BAG-Fundstelle
 13-94
 13-94
 
-35
+37
 Beschluss
 30.10.2013
 06.05.2015
@@ -2554,6 +2587,16 @@ Beschluss
 06.05.2015
 06.05.2015
 06.05.2015
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 
 436.811
 Inkrafttreten
@@ -2579,6 +2622,16 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Element
 Art. T3-1
@@ -2603,6 +2656,16 @@ Art. 72b
 Art. 75
 Titel T4
 Art. T4-1
+Art. 1a Abs. 3
+Art. 14a Abs. 1
+Art. 14a Abs. 2
+Art. 14a Abs. 3
+Art. 14a Abs. 4
+Art. 14a Abs. 6
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Titel T5
+Art. T5-1
 
 Änderung
 eingefügt
@@ -2624,6 +2687,16 @@ geändert
 geändert
 Titel geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2651,10 +2724,20 @@ BAG-Fundstelle
 15-41
 15-41
 15-41
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
 
 436.811
 
-36
+38
 
 Änderungstabelle - nach Artikel
 Element
@@ -2662,6 +2745,7 @@ Erlass
 Art. 1 Abs. 2, d
 Art. 1 Abs. 2, f
 Art. 1a
+Art. 1a Abs. 3
 Art. 1a Abs. 5
 Art. 1a Abs. 6
 Art. 1a Abs. 7
@@ -2681,10 +2765,17 @@ Art. 13 Abs. 2
 Art. 14 Abs. 1
 Art. 14a
 Art. 14a
+Art. 14a Abs. 1
+Art. 14a Abs. 2
+Art. 14a Abs. 3
+Art. 14a Abs. 4
+Art. 14a Abs. 6
 Art. 14b
 Art. 15
 Art. 15
 Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
 Art. 15a
 Art. 15a Abs. 2
 Art. 15b
@@ -2692,20 +2783,13 @@ Art. 16
 Art. 17 Abs. 1
 Art. 19 Abs. 2
 Art. 21 Abs. 1, a
-Art. 21 Abs. 1, b
-Art. 21 Abs. 3
-Art. 22
-Art. 22
-Art. 22a
-Art. 22a Abs. 4
-Art. 22b
-Art. 22b
 
 Beschluss
 05.05.2004
 30.10.2013
 25.05.2011
 25.05.2011
+22.06.2016
 06.05.2015
 06.05.2015
 06.05.2015
@@ -2725,10 +2809,17 @@ Beschluss
 28.06.2006
 25.05.2011
 30.10.2013
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 06.05.2015
 25.05.2011
 25.05.2011
 12.03.2008
+22.06.2016
+22.06.2016
 25.05.2011
 30.10.2013
 30.10.2013
@@ -2736,20 +2827,13 @@ Beschluss
 15.10.2008
 15.10.2008
 30.10.2013
-30.10.2013
-17.12.2008
-28.06.2006
-30.10.2013
-28.06.2006
-06.05.2015
-13.09.2006
-12.03.2008
 
 Inkrafttreten
 01.07.2004
 01.01.2014
 01.08.2011
 01.08.2011
+01.09.2016
 01.08.2015
 01.08.2015
 01.08.2015
@@ -2769,10 +2853,17 @@ Inkrafttreten
 01.09.2006
 01.08.2011
 01.01.2014
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 01.08.2015
 01.08.2011
 01.08.2011
 01.06.2008
+01.09.2016
+01.09.2016
 01.08.2011
 01.01.2014
 01.01.2014
@@ -2780,14 +2871,6 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2014
-01.01.2014
-01.01.2009
-01.09.2006
-01.01.2014
-01.09.2006
-01.08.2015
-01.01.2007
-01.06.2008
 
 Änderung
 Erstfassung
@@ -2797,6 +2880,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2813,24 +2897,23 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 Titel geändert
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
 geändert
 
 BAG-Fundstelle
@@ -2838,6 +2921,7 @@ BAG-Fundstelle
 13-94
 11-49
 11-49
+16-045
 15-41
 15-41
 15-41
@@ -2857,10 +2941,17 @@ BAG-Fundstelle
 06-78
 11-49
 13-94
+16-045
+16-045
+16-045
+16-045
+16-045
 15-41
 11-49
 11-49
 08-36
+16-045
+16-045
 11-49
 13-94
 13-94
@@ -2868,17 +2959,17 @@ BAG-Fundstelle
 08-114
 08-114
 13-94
-13-94
-09-12
-06-78
-13-94
-06-78
-15-41
-06-100
-08-36
 
-37
+39
 Element
+Art. 21 Abs. 1, b
+Art. 21 Abs. 3
+Art. 22
+Art. 22
+Art. 22a
+Art. 22a Abs. 4
+Art. 22b
+Art. 22b
 Art. 22b
 Art. 22b
 Art. 22b Abs. 1
@@ -2916,6 +3007,198 @@ Art. 43
 Art. 44
 Art. 45a
 Art. 45a
+
+436.811
+Beschluss
+30.10.2013
+17.12.2008
+28.06.2006
+30.10.2013
+28.06.2006
+06.05.2015
+13.09.2006
+12.03.2008
+12.03.2008
+06.05.2015
+06.05.2015
+06.05.2015
+06.05.2015
+25.05.2011
+12.03.2008
+12.03.2008
+25.05.2011
+15.10.2008
+17.12.2008
+12.03.2008
+17.12.2008
+25.05.2011
+25.05.2011
+17.12.2008
+12.03.2008
+12.03.2008
+28.06.2006
+30.10.2013
+30.10.2013
+25.05.2011
+30.10.2013
+25.05.2011
+30.10.2013
+30.10.2013
+15.10.2008
+15.10.2008
+25.05.2011
+28.06.2006
+28.06.2006
+15.10.2008
+30.10.2013
+30.10.2013
+30.10.2013
+17.12.2008
+30.10.2013
+
+Inkrafttreten
+01.01.2014
+01.01.2009
+01.09.2006
+01.01.2014
+01.09.2006
+01.08.2015
+01.01.2007
+01.06.2008
+01.06.2008
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2011
+01.06.2008
+01.06.2008
+01.08.2011
+01.01.2009
+01.01.2009
+01.06.2008
+01.01.2009
+01.08.2011
+01.08.2011
+01.01.2009
+01.06.2008
+01.06.2008
+01.09.2006
+01.01.2014
+01.01.2014
+01.08.2011
+01.01.2014
+01.08.2011
+01.01.2014
+01.01.2014
+01.01.2009
+01.01.2009
+01.08.2011
+01.09.2006
+01.09.2006
+01.01.2009
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2009
+01.01.2014
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+eingefügt
+aufgehoben
+
+BAG-Fundstelle
+13-94
+09-12
+06-78
+13-94
+06-78
+15-41
+06-100
+08-36
+08-36
+15-41
+15-41
+15-41
+15-41
+11-49
+08-36
+08-36
+11-49
+08-114
+09-12
+08-36
+09-12
+11-49
+11-49
+09-12
+08-36
+08-36
+06-78
+13-94
+13-94
+11-49
+13-94
+11-49
+13-94
+13-94
+08-114
+08-114
+11-49
+06-78
+06-78
+08-114
+13-94
+13-94
+13-94
+09-12
+13-94
+
+436.811
+Element
 Art. 46
 Titel 3.3.2
 Art. 48
@@ -2924,198 +3207,6 @@ Art. 49
 Art. 49
 Art. 49 Abs. 1
 Art. 50 Abs. 1
-
-436.811
-Beschluss
-12.03.2008
-06.05.2015
-06.05.2015
-06.05.2015
-06.05.2015
-25.05.2011
-12.03.2008
-12.03.2008
-25.05.2011
-15.10.2008
-17.12.2008
-12.03.2008
-17.12.2008
-25.05.2011
-25.05.2011
-17.12.2008
-12.03.2008
-12.03.2008
-28.06.2006
-30.10.2013
-30.10.2013
-25.05.2011
-30.10.2013
-25.05.2011
-30.10.2013
-30.10.2013
-15.10.2008
-15.10.2008
-25.05.2011
-28.06.2006
-28.06.2006
-15.10.2008
-30.10.2013
-30.10.2013
-30.10.2013
-17.12.2008
-30.10.2013
-30.10.2013
-28.06.2006
-25.05.2011
-28.06.2006
-12.03.2008
-12.03.2008
-28.06.2008
-28.06.2006
-
-Inkrafttreten
-01.06.2008
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2011
-01.06.2008
-01.06.2008
-01.08.2011
-01.01.2009
-01.01.2009
-01.06.2008
-01.01.2009
-01.08.2011
-01.08.2011
-01.01.2009
-01.06.2008
-01.06.2008
-01.09.2006
-01.01.2014
-01.01.2014
-01.08.2011
-01.01.2014
-01.08.2011
-01.01.2014
-01.01.2014
-01.01.2009
-01.01.2009
-01.08.2011
-01.09.2006
-01.09.2006
-01.01.2009
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2009
-01.01.2014
-01.01.2014
-01.09.2006
-01.08.2011
-01.09.2006
-01.06.2008
-01.06.2008
-01.09.2006
-01.09.2006
-
-Änderung
-Titel geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-
-BAG-Fundstelle
-08-36
-15-41
-15-41
-15-41
-15-41
-11-49
-08-36
-08-36
-11-49
-08-114
-09-12
-08-36
-09-12
-11-49
-11-49
-09-12
-08-36
-08-36
-06-78
-13-94
-13-94
-11-49
-13-94
-11-49
-13-94
-13-94
-08-114
-08-114
-11-49
-06-78
-06-78
-08-114
-13-94
-13-94
-13-94
-09-12
-13-94
-13-94
-06-78
-11-49
-06-78
-08-36
-08-36
-06-78
-06-78
-
-436.811
-Element
 Art. 50 Abs. 1
 Art. 51
 Art. 51
@@ -3153,17 +3244,17 @@ Art. 62 Abs. 1
 Art. 65
 Art. 65
 Art. 65
-Art. 65
-Art. 66 Abs. 1
-Art. 66 Abs. 1
-Art. 66 Abs. 2
-Art. 66 Abs. 2
-Art. 66 Abs. 3
-Titel 5
-Titel 5.1
 
-38
+40
 Beschluss
+30.10.2013
+28.06.2006
+25.05.2011
+28.06.2006
+12.03.2008
+12.03.2008
+28.06.2008
+28.06.2006
 12.03.2008
 28.06.2006
 12.03.2008
@@ -3201,16 +3292,16 @@ Beschluss
 13.04.2005
 28.06.2006
 30.10.2013
-06.05.2015
-28.06.2006
-06.05.2015
-28.06.2006
-06.05.2015
-28.06.2006
-30.10.2013
-30.10.2013
 
 Inkrafttreten
+01.01.2014
+01.09.2006
+01.08.2011
+01.09.2006
+01.06.2008
+01.06.2008
+01.09.2006
+01.09.2006
 01.06.2008
 01.09.2006
 01.06.2008
@@ -3248,20 +3339,20 @@ Inkrafttreten
 01.09.2005
 01.09.2006
 01.01.2014
-01.01.2016
-01.08.2007
-01.08.2015
-01.08.2007
-01.08.2015
-01.09.2006
-01.01.2014
-01.01.2014
 
 Änderung
 aufgehoben
 geändert
 aufgehoben
 Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
 aufgehoben
 Titel geändert
 geändert
@@ -3273,11 +3364,11 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
 Titel geändert
+geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -3287,14 +3378,6 @@ geändert
 geändert
 aufgehoben
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3305,6 +3388,14 @@ geändert
 geändert
 
 BAG-Fundstelle
+13-94
+06-78
+11-49
+06-78
+08-36
+08-36
+06-78
+06-78
 08-36
 06-78
 08-36
@@ -3342,17 +3433,17 @@ BAG-Fundstelle
 05-34
 06-78
 13-94
-15-41
-06-78
-15-41
-06-78
-15-41
-06-78
-13-94
-13-94
 
-39
+41
 Element
+Art. 65
+Art. 66 Abs. 1
+Art. 66 Abs. 1
+Art. 66 Abs. 2
+Art. 66 Abs. 2
+Art. 66 Abs. 3
+Titel 5
+Titel 5.1
 Art. 67
 Titel 5.1a
 Art. 68
@@ -3390,17 +3481,17 @@ Art. 72a
 Art. 72b
 Art. 72b
 Art. 73
-Art. 74
-Art. 74 Abs. 1
-Art. 74 Abs. 2
-Art. 74 Abs. 3
-Art. 75
-Art. 75
-Art. 77 Abs. 1
-Art. 78
 
 436.811
 Beschluss
+06.05.2015
+28.06.2006
+06.05.2015
+28.06.2006
+06.05.2015
+28.06.2006
+30.10.2013
+30.10.2013
 30.10.2013
 30.10.2013
 28.06.2006
@@ -3438,16 +3529,16 @@ Beschluss
 12.03.2008
 06.05.2015
 28.06.2006
-30.10.2013
-28.06.2006
-13.04.2005
-12.03.2008
-30.10.2013
-06.05.2015
-25.05.2011
-25.05.2011
 
 Inkrafttreten
+01.01.2016
+01.08.2007
+01.08.2015
+01.08.2007
+01.08.2015
+01.09.2006
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2014
 01.09.2006
@@ -3485,63 +3576,63 @@ Inkrafttreten
 01.06.2008
 01.08.2015
 01.09.2006
-01.01.2014
-01.09.2006
-01.09.2005
-01.06.2008
-01.01.2014
-01.08.2015
-01.08.2011
-01.08.2011
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
 geändert
-geändert
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
 geändert
 Titel geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
-Titel geändert
 geändert
-geändert
-geändert
-aufgehoben
 eingefügt
 geändert
 Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
 
 BAG-Fundstelle
+15-41
+06-78
+15-41
+06-78
+15-41
+06-78
+13-94
+13-94
 13-94
 13-94
 06-78
@@ -3579,17 +3670,17 @@ BAG-Fundstelle
 08-36
 15-41
 06-78
-13-94
-06-78
-05-34
-08-36
-13-94
-15-41
-11-49
-11-49
 
 436.811
 Element
+Art. 74
+Art. 74 Abs. 1
+Art. 74 Abs. 2
+Art. 74 Abs. 3
+Art. 75
+Art. 75
+Art. 77 Abs. 1
+Art. 78
 Art. 78 Abs. 1
 Art. 79
 Art. 79 Abs. 1
@@ -3609,12 +3700,22 @@ Titel T3
 Art. T3-1
 Titel T4
 Art. T4-1
+Titel T5
+Art. T5-1
 Titel A1
 Titel A1
 Titel A2
 
-40
+42
 Beschluss
+30.10.2013
+28.06.2006
+13.04.2005
+12.03.2008
+30.10.2013
+06.05.2015
+25.05.2011
+25.05.2011
 25.05.2011
 13.04.2005
 25.05.2011
@@ -3634,11 +3735,21 @@ Beschluss
 30.10.2013
 06.05.2015
 06.05.2015
+22.06.2016
+22.06.2016
 28.06.2006
 12.03.2008
 12.03.2008
 
 Inkrafttreten
+01.01.2014
+01.09.2006
+01.09.2005
+01.06.2008
+01.01.2014
+01.08.2015
+01.08.2011
+01.08.2011
 01.08.2011
 01.09.2005
 01.08.2011
@@ -3658,11 +3769,21 @@ Inkrafttreten
 01.01.2014
 01.08.2015
 01.08.2015
+01.09.2016
+01.09.2016
 01.09.2006
 01.06.2008
 01.06.2008
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -3670,6 +3791,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3687,6 +3810,14 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+13-94
+06-78
+05-34
+08-36
+13-94
+15-41
+11-49
+11-49
 11-49
 05-34
 11-49
@@ -3706,6 +3837,8 @@ BAG-Fundstelle
 13-94
 15-41
 15-41
+16-045
+16-045
 06-78
 08-36
 08-36
