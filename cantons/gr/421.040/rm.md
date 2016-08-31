@@ -3,522 +3,331 @@ jurisdiction: "GR"
 number: "421.040"
 title: "Verordnung über das Aufnahmeverfahren betreffend Talentklassen"
 lang: "rm"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/52645/rm"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/263275/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9892"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-421.040
+Ordinaziun davart la procedura d'admissiun en classas da talent (OACT)
 
-Ordinaziun davart la procedura d'admissiun en classas da
-talent (OACT)
-dals 16-12-2014 (versiun dals 01-08-2015)
+dals 16-12-2014 (versiun dals 01-09-2016)
 
-sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
+sa basond sin l'art. 45 al. 1 da la constituziun chantunala[^1]
+
 relaschada da la regenza ils 16 da december 2014
 
-1. Disposiziuns generalas
-Art. 1
-Object
-1
-Questa ordinaziun regla la procedura d'admissiun per entrar en ina classa da talent
-en ils secturs da talent "sport" e "musica".
-Art. 2
-Finamira da la procedura d'admissiun
-1
-Cun la procedura d'admissiun vegni examinà, sche las candidatas ed ils candidats
-èn adattads per frequentar ina scola da talents.
-Art. 3
-Examen d'admissiun *
-1
-Per entrar en la 1., 2. u 3. classa da talent sto da princip vegnir fatg in examen
-d'admissiun.
-2
-…*
-Art. 4
-Termin d'entrada
-1
-L'entrada en ina classa da talent sto per regla avair lieu il cumenzament da l'onn da
-scola. En cas motivads po l'uffizi permetter excepziuns.
+# 1. Disposiziuns generalas
 
-1)
+###### Art. 1 Object
 
-DG 110.100
+<sup>1</sup> Questa ordinaziun regla la procedura d'admissiun per entrar en ina classa da talent en ils secturs da talent "sport" e "musica".
 
-* tabellas da las modificaziuns a la fin dal relasch
+###### Art. 2 Finamira da la procedura d'admissiun
 
-1
+<sup>1</sup> Cun la procedura d'admissiun vegni examinà, sche las candidatas ed ils candidats èn adattads per frequentar ina scola da talents.
 
-421.040
-Art. 4a *
-Dumber da plazzas
-1
-La scola da talents communitgescha a l'uffizi mintgamai fin la fin da schaner las
-plazzas che stattan a disposiziun il proxim onn da scola en las classas da talent che
-vegnan manadas dad ella.
-Art. 5 *
+###### Art. 3 Examen d'admissiun \*
 
-…
+<sup>1</sup> Per entrar en la 1., 2. u 3. classa da talent sto da princip vegnir fatg in examen d'admissiun.
 
-2. Premissas d'admissiun ed organisaziun da l'examen
-d'admissiun
-Art. 6
-Premissas d'admissiun
-1
-A l'examen d'admissiun vegnan admess scolaras e scolars da la 6. classa da la scola
-primara per entrar en la 1. classa da talent sco er scolaras e scolars da la 1. u da la 2.
-classa da la scola secundara u reala per entrar en la 2. respectivamain en la 3. classa
-da talent.
-2
-Per vegnir admess a l'examen d'admissiun ston esser avant maun fin la fin dal temp
-d'annunzia ils suandants mussaments en scrit da l'associaziun chantunala da la
-disciplina da sport correspundenta respectivamain da l'associaziun da las scolas da
-chant e da musica dal Grischun u d'ina associaziun surordinada:
-a)
-conferma ch'i po vegnir spetgà en il futur in nivel aut da prestaziun da la
-candidata respectivamain dal candidat pervia dals resultats da prestaziun
-extraordinaris cun in potenzial sviluppabel;
-b)
-cumprova che la candidata respectivamain il candidat è vegnì promovì
-individualmain e sistematicamain ordaifer la scola en media per almain 10
-uras per emna durant l'ultim mez onn avant l'annunzia per l'examen
-d'admissiun;
-c) * garanzia che la promoziun ordaifer la scola vegnia surpigliada e ch'ina
-cunvegna da partenadi correspundenta vegnia fatga da l'associaziun u d'ina da
-sias uniuns commembras respectivamain d'ina da sias scolas commembras a
-partir da l'entrada en la classa da talent;
-d) * garanzia ch'ils daners da scola da candidatas e da candidats extrachantunals
-vegnian surpigliads.
-Art. 7
-Consequenza giuridica en cas d'ina annunzia retardada
-1
-Sche l'annunzia vegn fatga memia tard, n'èsi betg pussaivel da sa participar a
-l'examen d'admissiun.
-Art. 8
-Taxa d'examen
-1
-Cun l'annunzia a l'examen sto vegnir pajada ina taxa d'examen. Questa taxa
-importa maximalmain 400 francs e vegn fixada da l'uffizi. *
+<sup>2</sup> … \*
 
-2
+###### Art. 4 Termin d'entrada
 
-421.040
-Art. 9
-Gruppa directiva
-1
-L'uffizi nominescha ina gruppa directiva. Quella consista da tschintg commembras
-e commembers.
-2
-La gruppa directiva è responsabla per preparar, per realisar e per evaluar ils
-examens d'admissiun. Ella dispona da la cumpetenza da relaschar directivas envers
-las gruppas d'examen.
-3
-La gruppa directiva prenda las decisiuns d'admissiun, constatescha ils resultats da
-l'examen e communitgescha a las scolas da talents ils resultats che las pertutgan. *
-Art. 10
-Gruppas d'examen
-1
-L'uffizi nominescha mintgamai ina gruppa d'examen per ils secturs da talent
-"sport" e "musica". Las gruppas d'examen sa cumponan per regla da mintgamai
-quatter commembras e commembers.
-2
-Las gruppas d'examen elavuran las dumondas cun indicaziuns da correctura liantas
-e cun tabellas da valitaziun ed erueschan ils resultats da l'examen per mauns da la
-gruppa directiva.
-Art. 11
-Ulteriuras disposiziuns
-1
-L'uffizi relascha ulteriuras disposiziuns concernentg l'organisaziun e la realisaziun
-da l'examen d'admissiun.
+<sup>1</sup> L'entrada en ina classa da talent sto per regla avair lieu il cumenzament da l'onn da scola. En cas motivads po l'uffizi permetter excepziuns.
 
-3. Object e valitaziun da l'examen d'admissiun
-3.1. EXAMEN D'ADMISSIUN EN IL SECTUR DA TALENT
-"SPORT"
-Art. 12
-Parts da l'examen en general
-1
-L'examen d'admissiun en il sectur da talent "sport" cumpiglia las suandantas parts:
-a)
-test da la motorica da sport;
-b)
-cumprova da prestaziun;
-c) * test da motivaziun.
-Art. 13
-Test da la motorica da sport
-1
-Cun il test da la motorica da sport vegnan examinadas particularmain:
-a)
-las abilitads coordinativas;
-b)
-la cundiziun;
-c)
-la forza.
+###### Art. 4a \* Dumber da plazzas
 
-3
+<sup>1</sup> La scola da talents communitgescha a l'uffizi mintgamai fin la fin da schaner las plazzas che stattan a disposiziun il proxim onn da scola en las classas da talent che vegnan manadas dad ella.
 
-421.040
-Art. 14
-Cumprova da prestaziun
-1
-La cumprova da prestaziun cumpiglia ina cumpilaziun dals 5 megliers resultats
-realisads ils ultims 2 onns en la disciplina da sport correspundenta.
-2
-Tar disciplinas da sport da squadra stat en il center la prestaziun individuala da la
-candidata respectivamain dal candidat.
-Art. 15
-Test da motivaziun *
-1
-Il test da motivaziun cuntegna dumondas davart caracteristicas persunalas
-relevantas per la prestaziun, davart la motivaziun e davart l'orientaziun a finamiras
-sco er davart l'ambient social. *
-2
-La gruppa directiva po decretar ch'il test da motivaziun vegnia manà tras da la
-scola giavischada. *
+###### Art. 5 \*…
 
-3.2. EXAMEN D'ADMISSIUN EN IL SECTUR DA TALENT
-"MUSICA"
-Art. 16
-Parts da l'examen en general
-1
-L'examen d'admissiun en il sectur da talent "musica" cumpiglia las suandantas
-parts:
-a)
-test musical;
-b)
-cumprova da prestaziun;
-c) * test da motivaziun.
-Art. 17
-Test musical
-1
-Cun il test musical vegnan examinads particularmain:
-a)
-il sunar in toc musica tschernì sez;
-b)
-il sunar giu dal fegl;
-c)
-exercizis da ritmica;
-d)
-l'udir intervals, la determinaziun generala da dur e mol;
-e)
-il chantar avant ed il chantar suenter motivs melodics simpels.
-Art. 18
-Cumprova da prestaziun
-1
-La cumprova da prestaziun cumpiglia ina cumpilaziun represchentativa da concerts
-e da curs da musica absolvids, da participaziuns a concurrenzas e da cumposiziuns
-elavuradas (cumponista u cumponist ed ovra) durant ils ultims 2 onns.
-Art. 19
-Test da motivaziun *
-1
-Il test da motivaziun cuntegna dumondas davart caracteristicas persunalas
-relevantas per la prestaziun, davart la motivaziun e davart l'orientaziun a finamiras
-sco er davart l'ambient social. *
-4
+###### Art. 5a \* Admissiun provisorica
 
-421.040
-2
+<sup>1</sup> Sin dumonda po l'uffizi permetter en cas excepziunals motivads che scolaras extrachantunalas e scolars extrachantunals pon vegnir admess provisoricamain en las scolas da talents. En quest connex ston esser ademplidas las premissas tenor l'artitgel 6.
 
-La gruppa directiva po decretar ch'il test da motivaziun vegnia manà tras da la
-scola giavischada. *
+<sup>2</sup> Scolaras e scolars admess provisoricamain ston absolver l'examen d'admissiun al proxim termin d'examen pussaivel. Sche l'examen d'admissiun na reussescha betg, sto la scolara u il scolar bandunar la scola da talents per la fin da l'onn da scola.
 
-3.3. VALITAZIUN E PREMISSAS PER REUSSIR
-Art. 20
-Valitaziun e taxaziun
-1
-Las parts da l'examen vegnan taxadas egualmain e valitadas cun notas entiras u cun
-mesas notas.
-2
-Tar il test da la motorica da sport e tar il test musical sco er tar la cumprova da
-prestaziun sto vegnir resguardada la vegliadetgna relativa. Cun giuditgar la
-cumprova da prestaziun sto ultra da quai vegnir tegnì spezialmain quint da
-l'impurtanza da l'occurrenza, da la classificaziun cuntanschida e da la spessezza da
-prestaziun.
-Art. 21
-Premissas per reussir
-1
-L'examen d'admissiun è reussì, sche la media da l'examen cuntanscha la valur 4.5 e
-sche la summa da las divergenzas da las notas d'examen vers engiu cun la nota 4
-n'importa betg dapli che 1 punct. *
-2
-La media da l'examen vegn calculada sco media betg arrundada da las notas da las
-parts da l'examen.
+# 2. Premissas d'admissiun ed organisaziun da l'examen d'admissiun
 
-4. Decisiun d'admissiun e protecziun giuridica *
-Art. 21a *
-Decisiun d'admissiun
-1
-Las scolas da talents decidan entaifer 20 dis suenter ch'ils resultats da l'examen èn
-vegnids communitgads, sch'ellas vulan admetter las scolaras ed ils scolars che las
-pertutgan e communitgeschan ad ellas ed ad els il medem mument lur decisiun
-d'admissiun.
-2
-L'examen d'admissiun reussì dat a las scolaras ed als scolars il dretg d'entrar en la
-scola da talents da lur tscherna tar il proxim termin d'entrada, premess ch'i stettian a
-disposiziun plazzas avunda en la classa da talent correspundenta.
-3
-L'instituziun responsabla per la scola regla la procedura d'admissiun. En cas ch'i
-dat memia bleras candidatas e memia blers candidats èn particularmain criteris da
-prestaziun ed il profil da la scola en il sectur dal talent respectiv criteris da selecziun
-decisivs.
-4
-Sch'i stattan anc a disposiziun plazzas libras en ina scola da talents betg tschernida,
-sto l'entrada vegnir pussibilitada a scolaras ed a scolars betg selecziunads.
+###### Art. 6 Premissas d'admissiun
 
-5
+<sup>1</sup> A l'examen d'admissiun vegnan admess scolaras e scolars da la 6. classa da la scola primara per entrar en la 1. classa da talent sco er scolaras e scolars da la 1. u da la 2. classa da la scola secundara u reala per entrar en la 2. respectivamain en la 3. classa da talent.
 
-421.040
-Art. 22
-Via giudiziala
-1
-Cunter decisiuns concernent l'inadmissiun a l'examen d'admissiun e concernent la
-decisiun da nunadmissiun da la scola da talents poi vegnir fatg recurs entaifer 10 dis
-tar il departament. *
+<sup>2</sup> Per vegnir admess a l'examen d'admissiun ston esser avant maun entaifer il termin fixà ils suandants mussaments da l'associaziun chantunala grischuna da la disciplina da sport correspundenta respectivamain da l'associaziun da las scolas da chant e da musica dal Grischun u d'ina associaziun surordinada sco er – en scrit – las suandantas indicaziuns da las candidatas e dals candidats: \*
 
-5. Disposiziuns finalas
-Art. 23
-Execuziun
-1
-L'execuziun è chaussa da l'uffizi.
+- a) conferma ch'i po vegnir spetgà en il futur in nivel aut da prestaziun da la candidata respectivamain dal candidat pervia dals resultats da prestaziun extraordinaris cun in potenzial sviluppabel;
+- b) cumprova che la candidata respectivamain il candidat è vegnì promovì individualmain e sistematicamain ordaifer la scola en media per almain 10 uras per emna durant l'ultim mez onn avant l'annunzia per l'examen d'admissiun;
+- c) \* garanzia che la promoziun ordaifer la scola vegnia surpigliada e ch'ina cunvegna da partenadi correspundenta vegnia fatga da l'associaziun u d'ina da sias uniuns commembras respectivamain d'ina da sias scolas commembras a partir da l'entrada en la classa da talent;
+- d) \* garanzia ch'ils daners da scola da candidatas e da candidats extrachantunals vegnian surpigliads;
+- e) \* in'actuala "valitaziun prognostica, integrativa e sistematica da vart dal trenader (PISTE)" naziunala u ina valitaziun equivalenta dal talent;
+- f) \* las persunalias, ina lingua chantunala sco emprima lingua, la scola giavischada ed ina descripziun curta da la promoziun da fin ussa en il sectur da talent.
 
-6
+###### Art. 7 Consequenzas giuridicas, sche las indicaziuns ed ils mussaments vegnan inoltrads memia tard \*
 
-421.040
+<sup>1</sup> Sche las indicaziuns ed ils mussaments tenor l'artitgel 6 alinea 2 vegnan inoltrads memia tard, n'èsi betg pli pussaivel da sa participar a l'examen d'admissiun. \*
+
+###### Art. 8 Taxa d'examen
+
+<sup>1</sup> Cun l'annunzia a l'examen sto vegnir pajada ina taxa d'examen. Questa taxa importa maximalmain 400 francs e vegn fixada da l'uffizi. \*
+
+###### Art. 9 Gruppa directiva
+
+<sup>1</sup> L'uffizi nominescha ina gruppa directiva. Quella consista da tschintg commembras e commembers.
+
+<sup>2</sup> La gruppa directiva ha las suandantas incumbensas: \*
+
+- a) \* preparar e realisar l'examen d'admissiun. En quest connex po la realisaziun da la part da l'examen "profil da persunalitad" vegnir surdada a terzas persunas;
+- b) \* elavurar las dumondas dal test da la motorica da sport e dal test musical;
+- c) \* giuditgar las singulas parts da l'examen. En quest connex vegn la part da l'examen "valitaziun specifica dal potenzial" giuditgada ensemen cun duas represchentantas u dus represchentants da l'associaziun chantunala respectiva;
+- d) \* prender las decisiuns concernent l'admissiun u concernent l'inadmissiun a l'examen d'admissiun respectivamain concernent la reussida u concernent la nunreussida da l'examen d'admissiun.
+
+<sup>3</sup> … \*
+
+###### Art. 10 \*…
+
+###### Art. 11 Ulteriuras disposiziuns
+
+<sup>1</sup> L'uffizi relascha ulteriuras disposiziuns concernentg l'organisaziun e la realisaziun da l'examen d'admissiun.
+
+# 3. Object e valitaziun da l'examen d'admissiun
+
+## 3.1. EXAMEN D'ADMISSIUN EN IL SECTUR DA TALENT "SPORT"
+
+###### Art. 12 Parts da l'examen en general
+
+<sup>1</sup> L'examen d'admissiun en il sectur da talent "sport" cumpiglia las suandantas parts:
+
+- a) test da la motorica da sport;
+- b) \* valitaziun specifica dal potenzial;
+- c) \* profil da persunalitad.
+
+###### Art. 13 Test da la motorica da sport
+
+<sup>1</sup> Cun il test da la motorica da sport vegnan examinadas particularmain:
+
+- a) las abilitads coordinativas;
+- b) la cundiziun;
+- c) la forza.
+
+###### Art. 14 Valitaziun specifica dal potenzial \*
+
+<sup>1</sup> La valitaziun specifica dal potenzial vegn fatga sin basa da l'artitgel 6 alinea 2 litera e. \*
+
+<sup>2</sup> … \*
+
+###### Art. 15 Profil da persunalitad \*
+
+<sup>1</sup> Il profil da persunalitad cuntegna dumondas davart caracteristicas persunalas ch'èn relevantas per la prestaziun sco per exempel la motivaziun e l'orientaziun a finamiras. \*
+
+<sup>2</sup> … \*
+
+## 3.2. EXAMEN D'ADMISSIUN EN IL SECTUR DA TALENT "MUSICA"
+
+###### Art. 16 Parts da l'examen en general
+
+<sup>1</sup> L'examen d'admissiun en il sectur da talent "musica" cumpiglia las suandantas parts:
+
+- a) test musical;
+- b) \* valitaziun specifica dal potenzial;
+- c) \* profil da persunalitad.
+
+###### Art. 17 Test musical
+
+<sup>1</sup> Cun il test musical vegnan examinads particularmain:
+
+- a) \*…
+- b) il sunar giu dal fegl;
+- c) exercizis da ritmica;
+- d) l'udir intervals, la determinaziun generala da dur e mol;
+- e) \* il chantar avant ed il chantar suenter motivs melodics simpels;
+- f) \* enconuschientschas da las basas teoreticas.
+
+###### Art. 18 Valitaziun specifica dal potenzial \*
+
+<sup>1</sup> La valitaziun specifica dal potenzial vegn fatga sin basa da l'artitgel 6 alinea 2 litera e. \*
+
+###### Art. 19 Profil da persunalitad \*
+
+<sup>1</sup> Il profil da persunalitad cuntegna dumondas davart caracteristicas persunalas ch'èn relevantas per la prestaziun sco per exempel la motivaziun e l'orientaziun a finamiras. \*
+
+<sup>2</sup> … \*
+
+## 3.3. VALITAZIUN E PREMISSAS PER REUSSIR
+
+###### Art. 20 Valitaziun e taxaziun
+
+<sup>1</sup> Las parts da l'examen vegnan valitadas cun notas entiras, cun mesas notas u cun quartas notas e quintadas sco suonda: \*
+
+- a) \* test da la motorica da sport u test musical 30 pertschient
+- b) \* valitaziun specifica dal potenzial 40 pertschient
+- c) \* profil da persunalitad 30 pertschient
+
+<sup>2</sup> Tar il test da la motorica da sport e tar il test musical sto vegnir resguardada la vegliadetgna relativa. Cun giuditgar la valitaziun specifica dal potenzial en il sectur da talent "sport" sto ultra da quai vegnir tegnì spezialmain quint da l'impurtanza da la disciplina da sport. \*
+
+###### Art. 21 Premissas per reussir
+
+<sup>1</sup> L'examen d'admissiun è reussì, sche la media da l'examen cuntanscha la valur 4.5 e sche la summa da las divergenzas da las notas d'examen vers engiu cun la nota 4 n'importa betg dapli che 1 punct. \*
+
+<sup>2</sup> La media da l'examen vegn calculada sco media betg arrundada da las notas da las parts da l'examen.
+
+# 4. Procedura da decisiun e protecziun giuridica \*
+
+###### Art. 21a \* Procedura da decisiun \*
+
+<sup>1</sup> Entaifer 20 dis suenter il di d'examen communitgescha la gruppa directiva a las scolas da talents las decisiuns che las pertutgan concernent l'examen d'admissiun reussì. Las scolas da talents decidan davart l'admissiun respectivamain davart la nunadmissiun e communitgeschan questas decisiuns ensemen cun la decisiun d'examen a las persunas pertutgadas entaifer 10 dis suenter la communicaziun dals resultats da l'examen. Il medem mument communitgescha la gruppa directiva las decisiuns davart la nunreussida da l'examen d'admissiun a las scolaras pertutgadas ed als scolars pertutgads. \*
+
+<sup>2</sup> L'examen d'admissiun reussì dat a las scolaras ed als scolars il dretg d'entrar en la scola da talents da lur tscherna tar il proxim termin d'entrada, premess ch'i stettian a disposiziun plazzas avunda en la classa da talent correspundenta. Las instituziuns responsablas per la scola che mainan atgnas classas da talent èn obligadas da permetter a lur scolaras ed a lur scolars da frequentar ina classa da talent en in'autra instituziun responsabla per la scola e da pajar ils daners da scola. \*
+
+<sup>3</sup> L'instituziun responsabla per la scola regla la procedura d'admissiun. En cas ch'i dat memia bleras candidatas e memia blers candidats èn particularmain criteris da prestaziun ed il profil da la scola en il sectur dal talent respectiv criteris da selecziun decisivs.
+
+<sup>4</sup> Sch'i stattan anc a disposiziun plazzas libras en ina scola da talents betg tschernida, sto l'entrada vegnir pussibilitada a scolaras ed a scolars betg selecziunads.
+
+###### Art. 22 Via giudiziala
+
+<sup>1</sup> Cunter decisiuns da la gruppa directiva concernent l'inadmissiun a l'examen d'admissiun e concernent la nunreussida da l'examen d'admissiun sco er concernent la decisiun da nunadmissiun da las scolas da talents poi vegnir fatg recurs entaifer 10 dis tar il departament. \*
+
+# 5. Disposiziuns finalas
+
+###### Art. 23 Execuziun
+
+<sup>1</sup> L'execuziun è chaussa da l'uffizi.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-16-12-2014
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
 
-Entrada en vigur
-01-01-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-
-Element
-relasch
-Art. 3
-Art. 3 al. 2
-Art. 4a
-Art. 5
-Art. 6 al. 2, c)
-Art. 6 al. 2, d)
-Art. 8 al. 1
-Art. 9 al. 3
-Art. 12 al. 1, c)
-Art. 15
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 16 al. 1, c)
-Art. 19
-Art. 19 al. 1
-Art. 19 al. 2
-Art. 21 al. 1
-Titel 4.
-Art. 21a
-Art. 22 al. 1
-
-Modificaziun
-emprima versiun
-midada dal titel
-aboliziun
-integraziun
-aboliziun
-midada
-integraziun
-midada
-midada
-midada
-midada dal titel
-midada
-midada
-midada
-midada dal titel
-midada
-midada
-midada
-midada
-integraziun
-midada
-
-Publicaziun en la CUL
-2014-037
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-
-7
-
-421.040
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 16-12-2014 | 01-01-2015 | relasch | emprima versiun | 2014-037 |
+| 30-06-2015 | 01-08-2015 | Art. 3 | midada dal titel | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 3 al. 2 | aboliziun | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 4a | integraziun | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 5 | aboliziun | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 6 al. 2, c) | midada | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 6 al. 2, d) | integraziun | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 8 al. 1 | midada | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 9 al. 3 | midada | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 12 al. 1, c) | midada | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 15 | midada dal titel | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 15 al. 1 | midada | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 15 al. 2 | midada | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 16 al. 1, c) | midada | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 19 | midada dal titel | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 19 al. 1 | midada | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 19 al. 2 | midada | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 21 al. 1 | midada | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Titel 4. | midada | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 21a | integraziun | 2015-028 |
+| 30-06-2015 | 01-08-2015 | Art. 22 al. 1 | midada | 2015-028 |
+| 23-08-2016 | 01-09-2016 | Art. 5a | integraziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 6 al. 2 | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 6 al. 2, d) | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 6 al. 2, e) | integraziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 6 al. 2, f) | integraziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 7 | midada dal titel | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 7 al. 1 | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 9 al. 2 | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 9 al. 2, a) | integraziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 9 al. 2, b) | integraziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 9 al. 2, c) | integraziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 9 al. 2, d) | integraziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 9 al. 3 | aboliziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 10 | aboliziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 12 al. 1, b) | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 12 al. 1, c) | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 14 | midada dal titel | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 14 al. 1 | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 14 al. 2 | aboliziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 15 | midada dal titel | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 15 al. 1 | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 15 al. 2 | aboliziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 16 al. 1, b) | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 16 al. 1, c) | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 17 al. 1, a) | aboliziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 17 al. 1, e) | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 17 al. 1, f) | integraziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 18 | midada dal titel | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 18 al. 1 | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 19 | midada dal titel | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 19 al. 1 | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 19 al. 2 | aboliziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 20 al. 1 | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 20 al. 1, a) | integraziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 20 al. 1, b) | integraziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 20 al. 1, c) | integraziun | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 20 al. 2 | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Titel 4. | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 21a | midada dal titel | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 21a al. 1 | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 21a al. 2 | midada | 2016-018 |
+| 23-08-2016 | 01-09-2016 | Art. 22 al. 1 | midada | 2016-018 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 3
-Art. 3 al. 2
-Art. 4a
-Art. 5
-Art. 6 al. 2, c)
-Art. 6 al. 2, d)
-Art. 8 al. 1
-Art. 9 al. 3
-Art. 12 al. 1, c)
-Art. 15
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 16 al. 1, c)
-Art. 19
-Art. 19 al. 1
-Art. 19 al. 2
-Art. 21 al. 1
-Titel 4.
-Art. 21a
-Art. 22 al. 1
 
-8
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 16-12-2014 | 01-01-2015 | emprima versiun | 2014-037 |
+| Art. 3 | 30-06-2015 | 01-08-2015 | midada dal titel | 2015-028 |
+| Art. 3 al. 2 | 30-06-2015 | 01-08-2015 | aboliziun | 2015-028 |
+| Art. 4a | 30-06-2015 | 01-08-2015 | integraziun | 2015-028 |
+| Art. 5 | 30-06-2015 | 01-08-2015 | aboliziun | 2015-028 |
+| Art. 5a | 23-08-2016 | 01-09-2016 | integraziun | 2016-018 |
+| Art. 6 al. 2 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 6 al. 2, c) | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Art. 6 al. 2, d) | 30-06-2015 | 01-08-2015 | integraziun | 2015-028 |
+| Art. 6 al. 2, d) | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 6 al. 2, e) | 23-08-2016 | 01-09-2016 | integraziun | 2016-018 |
+| Art. 6 al. 2, f) | 23-08-2016 | 01-09-2016 | integraziun | 2016-018 |
+| Art. 7 | 23-08-2016 | 01-09-2016 | midada dal titel | 2016-018 |
+| Art. 7 al. 1 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 8 al. 1 | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Art. 9 al. 2 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 9 al. 2, a) | 23-08-2016 | 01-09-2016 | integraziun | 2016-018 |
+| Art. 9 al. 2, b) | 23-08-2016 | 01-09-2016 | integraziun | 2016-018 |
+| Art. 9 al. 2, c) | 23-08-2016 | 01-09-2016 | integraziun | 2016-018 |
+| Art. 9 al. 2, d) | 23-08-2016 | 01-09-2016 | integraziun | 2016-018 |
+| Art. 9 al. 3 | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Art. 9 al. 3 | 23-08-2016 | 01-09-2016 | aboliziun | 2016-018 |
+| Art. 10 | 23-08-2016 | 01-09-2016 | aboliziun | 2016-018 |
+| Art. 12 al. 1, b) | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 12 al. 1, c) | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Art. 12 al. 1, c) | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 14 | 23-08-2016 | 01-09-2016 | midada dal titel | 2016-018 |
+| Art. 14 al. 1 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 14 al. 2 | 23-08-2016 | 01-09-2016 | aboliziun | 2016-018 |
+| Art. 15 | 30-06-2015 | 01-08-2015 | midada dal titel | 2015-028 |
+| Art. 15 | 23-08-2016 | 01-09-2016 | midada dal titel | 2016-018 |
+| Art. 15 al. 1 | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Art. 15 al. 1 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 15 al. 2 | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Art. 15 al. 2 | 23-08-2016 | 01-09-2016 | aboliziun | 2016-018 |
+| Art. 16 al. 1, b) | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 16 al. 1, c) | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Art. 16 al. 1, c) | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 17 al. 1, a) | 23-08-2016 | 01-09-2016 | aboliziun | 2016-018 |
+| Art. 17 al. 1, e) | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 17 al. 1, f) | 23-08-2016 | 01-09-2016 | integraziun | 2016-018 |
+| Art. 18 | 23-08-2016 | 01-09-2016 | midada dal titel | 2016-018 |
+| Art. 18 al. 1 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 19 | 30-06-2015 | 01-08-2015 | midada dal titel | 2015-028 |
+| Art. 19 | 23-08-2016 | 01-09-2016 | midada dal titel | 2016-018 |
+| Art. 19 al. 1 | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Art. 19 al. 1 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 19 al. 2 | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Art. 19 al. 2 | 23-08-2016 | 01-09-2016 | aboliziun | 2016-018 |
+| Art. 20 al. 1 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 20 al. 1, a) | 23-08-2016 | 01-09-2016 | integraziun | 2016-018 |
+| Art. 20 al. 1, b) | 23-08-2016 | 01-09-2016 | integraziun | 2016-018 |
+| Art. 20 al. 1, c) | 23-08-2016 | 01-09-2016 | integraziun | 2016-018 |
+| Art. 20 al. 2 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 21 al. 1 | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Titel 4. | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Titel 4. | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 21a | 30-06-2015 | 01-08-2015 | integraziun | 2015-028 |
+| Art. 21a | 23-08-2016 | 01-09-2016 | midada dal titel | 2016-018 |
+| Art. 21a al. 1 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 21a al. 2 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
+| Art. 22 al. 1 | 30-06-2015 | 01-08-2015 | midada | 2015-028 |
+| Art. 22 al. 1 | 23-08-2016 | 01-09-2016 | midada | 2016-018 |
 
-Conclus
-16-12-2014
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-
-Entrada en vigur
-01-01-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-
-Modificaziun
-emprima versiun
-midada dal titel
-aboliziun
-integraziun
-aboliziun
-midada
-integraziun
-midada
-midada
-midada
-midada dal titel
-midada
-midada
-midada
-midada dal titel
-midada
-midada
-midada
-midada
-integraziun
-midada
-
-Publicaziun en la CUL
-2014-037
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
-2015-028
+[^1]: DG 110.100
