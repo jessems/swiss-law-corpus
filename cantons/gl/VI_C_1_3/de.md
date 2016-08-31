@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/1/3"
 title: "Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/3/versions/1726/show_as_json"
+version: "2016-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/3/versions/1902/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7598"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ VI C/1/3
 
 Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit \*
 
-Vom 21.11.2000 (Stand 01.01.2015)
+(Berufskostenverordnung, BKV)
+
+Vom 21.11.2000 (Stand 01.09.2016)
 
 Der Regierungsrat,
 
@@ -70,9 +72,7 @@ verordnet:
 
 <sup>2</sup> Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbstständige Erwerbstätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
 
-###### Art. 7 Weiterbildungs- und Umschulungskosten
-
-<sup>1</sup> Abziehbar sind die mit der gegenwärtigen Berufsausübung unmittelbar zusammenhängenden Weiterbildungs- und Umschulungskosten. Nicht abzugsfähig sind eigentliche Ausbildungskosten (Art. 32 Ziff. 2 StG).
+###### Art. 7 \* …
 
 ###### Art. 8 Auswärtiger Wochenaufenthalt
 
@@ -143,6 +143,8 @@ Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden täglichen Hauptma
 | 25.11.2014 | 01.01.2015 | Art. A1-2 | eingefügt | SBE 2014 66 |
 | 25.11.2014 | 01.01.2015 | Art. A1-3 | eingefügt | SBE 2014 66 |
 | 25.11.2014 | 01.01.2015 | Art. A1-4 | eingefügt | SBE 2014 66 |
+| 30.08.2016 | 01.09.2016 | Erlasstitel | geändert | SBE 2016 24 |
+| 30.08.2016 | 01.09.2016 | Art. 7 | aufgehoben | SBE 2016 24 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -150,9 +152,11 @@ Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden täglichen Hauptma
 |---|---|---|---|---|
 | Erlass | 21.11.2000 | 01.01.2001 | Erstfassung | - |
 | Erlasstitel | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Erlasstitel | 30.08.2016 | 01.09.2016 | geändert | SBE 2016 24 |
 | Ingress | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
 | Art. 3 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
 | Art. 3 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | SBE 2014 66 |
+| Art. 7 | 30.08.2016 | 01.09.2016 | aufgehoben | SBE 2016 24 |
 | Titel A1. | 25.11.2014 | 01.01.2015 | eingefügt | SBE 2014 66 |
 | Art. A1-1 | 25.11.2014 | 01.01.2015 | eingefügt | SBE 2014 66 |
 | Art. A1-2 | 25.11.2014 | 01.01.2015 | eingefügt | SBE 2014 66 |
