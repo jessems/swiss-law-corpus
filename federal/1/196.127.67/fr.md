@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de l'Ukraine (O-Ukraine)"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20160701-fr-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20160901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 de blocage de valeurs patrimoniales dans le contexte
 de l’Ukraine
 (O-Ukraine)
-du 25 mai 2016 (Etat le 1er juillet 2016)
+du 25 mai 2016 (Etat le 1er septembre 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
@@ -75,7 +75,7 @@ jusqu’au 27 février 2017.
 O-Ukraine
 
 196.127.67
-Annexe
+Annexe2
 (art. 1)
 
 Personnes politiquement exposées à l’étranger et
@@ -101,8 +101,6 @@ Yuriy Volodymyrovych KOLOBOV, né le 8 avril 1973, ancien Ministre des finances
 Volodymyr Vasylovych KOZAK, né le 9 août 1959, ancien Ministre des infrastructures
 Olena Leonidivna LUKASH, née le 12 novembre 1976, ancienne Ministre de la
 justice
-Mykola Volodymyrovych PRYSYAZHNYUK, né le 3 janvier 1960, ancien Ministre de
-la politique agraire et de l’industrie alimentaire
 Viktor Pavlovych PSHONKA, né le 6 février 1954, ancien Procureur général
 Eduard Anatoliyovych STAVYTSKY, né le 4 octobre 1972, ancien Ministre de
 l’énergie et de l’industrie du charbon
@@ -111,6 +109,10 @@ l’ancien Président, homme d’affaires
 Viktor Fedorovych YANUKOVYCH, né le 9 juillet 1950, ancien Président
 Oleksandr (Aleksandr) Serhiyovych YEFREMOV, né le 22 août 1954, Chef du
 groupe politique du parti des régions
+2
+
+Mise à jour selon le ch. I de l’O du DFAE du 27 juil. 2016, en vigueur le 1er sept. 2016
+(RO 2016 2929).
 
 3
 
