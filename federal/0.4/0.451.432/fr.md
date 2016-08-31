@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2016-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160610-fr-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20141
 Instrument de ratification déposé par la Suisse le 11 juillet 2014
 Entré en vigueur pour la Suisse le 12 octobre 2014
 
-(Etat le 10 juin 2016)
+(Etat le 1er septembre 2016)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention sur la diversité biologique2, ci-après dénommée «la
@@ -1264,7 +1264,7 @@ découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
-Champ d’application le 10 juin 20165
+Champ d’application le 1er septembre 20165
 Etats parties
 
 Ratification
@@ -1273,8 +1273,10 @@ Adhésion (A)
 Allemagne
 Afrique du Sud
 Albanie
+Belgique*
 Bhoutan
 Botswana
+Bulgarie
 Burkina Faso
 Burundi
 Bélarus
@@ -1306,14 +1308,14 @@ Hongrie
 Iles Marshall
 Inde
 Indonésie
-Jordanie
-Kazakhstan
 
 21 avril
 10 janvier
 29 janvier
+9 août
 30 septembre
 21 février
+11 août
 10 janvier
 3 juillet
 26 juin
@@ -1345,8 +1347,6 @@ Kazakhstan
 10 octobre
 9 octobre
 24 septembre
-10 janvier
-17 juin
 
 5
 
@@ -1355,8 +1355,10 @@ Entrée en vigueur
 2016
 2013
 2013 A
+2016
 2013
 2013 A
+2016
 2014
 2014 A
 2014 A
@@ -1388,14 +1390,14 @@ Entrée en vigueur
 2014 A
 2012
 2013
-2012
-2015 A
 
 20 juillet
 12 octobre
 12 octobre
+7 novembre
 12 octobre
 12 octobre
+9 novembre
 12 octobre
 12 octobre
 12 octobre
@@ -1427,14 +1429,14 @@ Entrée en vigueur
 8 janvier
 12 octobre
 12 octobre
-12 octobre
-15 septembre
 
 2016
 2014
 2014
+2016
 2014
 2014
+2016
 2014
 2014
 2014
@@ -1466,10 +1468,8 @@ Entrée en vigueur
 2015
 2014
 2014
-2014
-2015
 
-RO 2014 3141, 2015 695 3839, 2016 987 2291.
+RO 2014 3141, 2015 695 3839, 2016 987 2291 3153.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1484,6 +1484,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Laos
@@ -1495,6 +1497,7 @@ Maurice
 Mauritanie
 Mexique
 Micronésie
+Moldova
 Mongolie
 Mozambique
 Myanmar
@@ -1504,6 +1507,9 @@ Norvège
 Ouganda
 Pakistan
 Panama
+Pays-Bas
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou
 Philippines
 République dominicaine
@@ -1523,8 +1529,9 @@ Union européenne*
 Uruguay
 Vanuatu
 Vietnam
-Zambie
 
+10 janvier
+17 juin
 7 avril
 15 juin
 26 septembre
@@ -1536,6 +1543,7 @@ Zambie
 18 août
 16 mai
 30 janvier
+23 août
 21 mai
 7 juillet
 8 janvier
@@ -1545,6 +1553,84 @@ Zambie
 25 juin
 23 novembre
 12 décembre
+19 août
+
+2012
+2015 A
+2014
+2015 A
+2012 A
+2014 A
+2015 A
+2014
+2014 A
+2012 A
+2015
+2012
+2013
+2016
+2013
+2014
+2014 A
+2014 A
+2014
+2013
+2014 A
+2015 A
+2012
+2016
+
+12 octobre
+15 septembre
+12 octobre
+13 septembre
+12 octobre
+10 février
+15 novembre
+12 octobre
+24 novembre
+12 octobre
+16 novembre
+12 octobre
+12 octobre
+21 novembre
+12 octobre
+12 octobre
+12 octobre
+12 octobre
+12 octobre
+12 octobre
+12 octobre
+21 février
+12 octobre
+17 novembre
+
+2014
+2015
+2014
+2015
+2014
+2015
+2015
+2014
+2014
+2014
+2015
+2014
+2014
+2016
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2016
+2014
+2016
+
+19 août
 8 juillet
 29 septembre
 13 novembre
@@ -1564,30 +1650,8 @@ Zambie
 14 juillet
 1er juillet
 23 avril
-20 mai
 
-Entrée en vigueur
-
-2014
-2015 A
-2012 A
-2014 A
-2015 A
-2014
-2014 A
-2012 A
-2015
-2012
-2013
-2013
-2014
-2014 A
-2014 A
-2014
-2013
-2014 A
-2015 A
-2012
+2016
 2014
 2015 A
 2014
@@ -1607,28 +1671,8 @@ Entrée en vigueur
 2014
 2014
 2014 A
-2016 A
 
-12 octobre
-13 septembre
-12 octobre
-10 février
-15 novembre
-12 octobre
-24 novembre
-12 octobre
-16 novembre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
-12 octobre
-21 février
-12 octobre
+17 novembre
 12 octobre
 28 décembre
 11 février
@@ -1648,72 +1692,60 @@ Entrée en vigueur
 12 octobre
 12 octobre
 12 octobre
+
+2016
+2014
+2015
+2015
+2016
+2016
+2014
+2014
+2016
+2014
+2014
+2016
+2014
+2014
+2014
+2016
+2014
+2014
+2014
+2014
+
+24
+
+Entrée en vigueur
+
+Accès aux ressources génétiques et partage juste et équitable des avantages
+découlant de leur utilisation. Prot. de Nagoya
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Zambie
+
+20 mai
+
+0.451.432
+
+Entrée en vigueur
+
+2016 A
+
 18 août
 
-2014
-2015
-2014
-2015
-2015
-2014
-2014
-2014
-2015
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2016
-2014
-2014
-2015
-2015
-2016
-2016
-2014
-2014
-2016
-2014
-2014
-2016
-2014
-2014
-2014
-2016
-2014
-2014
-2014
-2014
 2016
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 peuvent être consultés à l’adresse du site Internet des Nations Unies : http://treaties.un.org
 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-
-24
-
-Accès aux ressources génétiques et partage juste et équitable des avantages
-découlant de leur utilisation. Prot. de Nagoya
-
-Etats parties
-a
-b
-
-Ratification
-Adhésion (A)
-
-0.451.432
-
-Entrée en vigueur
-
-Le Protocole ne s’applique pas à Hong Kong et Macao
-Le Protocole ne s’applique ni au Groenland ni aux îles Féroé.
+a Le Protocole ne s’applique pas à Hong Kong et Macao
+b Le Protocole ne s’applique ni au Groenland ni aux îles Féroé.
 
 25
 
