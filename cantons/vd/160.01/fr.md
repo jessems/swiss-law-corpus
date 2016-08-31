@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "160.01"
 title: "LOI sur l'exercice des droits politiques"
 lang: "fr"
-version: "2016-02-15"
-source: "https://www.lexfind.ch/tolv/110083/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/110101/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20601"
 format: "pdf"
 ---
 
-Adopté le 16.05.1989, entrée en vigueur le 01.01.1990 - Etat au 15.02.2016 (en vigueur)
+Adopté le 16.05.1989, entrée en vigueur le 01.01.1990 - Etat au 01.09.2016 (en vigueur)
 
 LOI
 sur l'exercice des droits politiques
@@ -142,7 +142,7 @@ Chapitre II
 Organisation des scrutins
 
 Art. 9
-Calendrier17
+Calendrier 17
 1
 Les élections et votations populaires ont lieu aux dates fixées par la loi ou par l'autorité compétente.
 2
@@ -179,7 +179,7 @@ Exercice des droits politiques
 160.01
 
 Art. 12
-Bureau électoral17
+Bureau électoral 17
 1
 Chaque commune constitue un bureau électoral, composé du président et des scrutateurs du conseil communal ou général.
 2
@@ -187,10 +187,10 @@ Le département peut autoriser les communes à diviser les bureaux en sections.
 3
 Le président du conseil préside le bureau.
 4
-En s'adressant notamment aux partis politiques, le bureau peut faire appel à d'autres électeurs pour assurer le déroulement
-du scrutin.
+En s'adressant notamment aux partis politiques, le bureau peut faire appel à d'autres personnes disposant de l'exercice des
+droits civils au sens de l'article 13 du code civil suisse pour assurer le déroulement du scrutin.
 5
-Tout électeur est tenu d'accepter sa désignation dans sa commune de domicile, sauf juste motif.
+Chaque personne est tenue d'accepter sa désignation dans sa commune de domicile, sauf juste motif.
 6
 En cas de besoin, le président du bureau électoral peut faire appel à des personnes non domiciliées dans la commune pour
 l'assister dans le dépouillement.
@@ -1098,7 +1098,7 @@ En cas d'égalité des suffrages, le sort décide.
 3
 Les résultats sont publiés dans la Feuille des avis officiels.
 Art. 78
-Vacance de siège pendant la législature17
+Vacance de siège pendant la législature 17
 1
 En cas de vacance de siège pendant la législature, il est procédé à une élection complémentaire dans un délai de nonante
 jours, selon le système majoritaire à deux tours, à moins que l'élection générale n'intervienne dans les six mois.
@@ -1153,7 +1153,7 @@ majoritaire, à l'exception des articles 76a et 76b.
 3
 Le bureau électoral communal est compétent pour prendre les décisions et proclamer les candidats élus.
 Art. 83
-Dépôt des listes17
+Dépôt des listes 17
 1
 Les listes de candidats doivent être déposées au greffe municipal sous la signature :
 a. de dix électeurs dans le système proportionnel;
@@ -1238,7 +1238,7 @@ termes généraux ou exclusivement sous celle d'un projet rédigé de toutes pi�
 L'unité de rang est respectée lorsque l'initiative contient des propositions relevant d'une seule catégorie d'actes pour
 lesquels l'initiative est autorisée.
 Art. 89
-Annonce de l'initiative17
+Annonce de l'initiative 17
 1
 Toute demande d'initiative doit être annoncée au département avant la récolte des signatures par au moins sept électeurs
 constituant le comité.
@@ -1267,7 +1267,7 @@ Examen préliminaire 8, 17
 Le département refuse la récolte de signatures, après avoir préalablement entendu le comité d'initiative, lorsque :
 a. le titre de l'initiative induit en erreur, contient des éléments de publicité commerciale ou prête à confusion ;
 b. la liste ne satisfait pas aux exigences de forme posées par la présente loi ;
-c. l'objet de l'initiative ne s'inscrit pas dans le cadre de l'article 78 de la Constitution du Canton de VaudA.
+c. l'objet de l'initiative ne s'inscrit pas dans le cadre de l'article 78 de la Constitution du Canton de Vaud A.
 2
 …
 3
@@ -1279,18 +1279,18 @@ d'Etat pour validation et autorisation de récolter des signatures.
 5
 …
 Art. 90a
-Validité de l'initiative17
+Validité de l'initiative 17
 1
 Avant d'autoriser la récolte de signatures, le Conseil d'Etat statue à bref délai, de manière motivée sur la validité de
 l'initiative. Il constate sa nullité si :
 a. elle est contraire au droit supérieur ;
 b. elle viole l'unité de rang, de forme ou de matière.
 Art. 90b
-Publication17
+Publication 17
 1
 Une fois validés par le Conseil d'Etat, le titre et le texte de l'initiative sont publiés dans la Feuille des avis officiels.
 Art. 90c
-Gratuité17
+Gratuité 17
 1
 La procédure de validation de l'initiative par le Conseil d'Etat est gratuite.
 2
@@ -1884,7 +1884,7 @@ nombre de signatures valables prescrit.
 Pour le surplus, les dispositions de la présente loi relative au référendum en matière cantonale et à l'initiative en matière
 communale sont applicables par analogie.
 Art. 111
-Aboutissement4, 11, 17
+Aboutissement 4, 11, 17
 1
 Lorsque la demande de référendum a abouti, la municipalité en informe le département par l'intermédiaire du préfet ainsi
 que les électeurs par affichage au pilier public.
@@ -1915,7 +1915,7 @@ soit signée par 10'000 de ces électeurs.
 6
 Une même liste ne peut porter que des signatures d'électeurs domiciliés dans la commune.
 Art. 113
-Publication17
+Publication 17
 1
 Le comité de direction publie les objets soumis au référendum dans la Feuille des avis officiels, dans les quatorze jours
 qui suivent leur adoption.
@@ -1931,7 +1931,7 @@ les autorités cantonales aux communes concernées, et leur indique la date d'af
 même jour dans toutes les communes, dans les quatorze jours qui suivent la notification de l'approbation préalable par les
 autorités cantonales.
 Art. 114
-Annonce de la demande – délai référendaire17
+Annonce de la demande – délai référendaire 17
 1
 La demande de référendum doit être annoncée par écrit au préfet du district dans lequel l'association a son siège,
 accompagnée d'un exemplaire des listes de signatures, sous la signature d'au moins sept électeurs constituant le comité,
@@ -2016,14 +2016,14 @@ tard dans les trois jours qui suivent la publication du résultat ou la notifica
 2
 L'article 7, alinéa 1, est réservé.
 Art. 120
-Mémoire17
+Mémoire 17
 1
 Le recours s'exerce par écrit et contient un exposé sommaire des faits, les motifs ainsi que les conclusions.
 2
 En matière d'élection ou de votation, le recourant doit rendre vraisemblable que la nature et l'importance des irrégularités
 dont il fait état ont pu influencer de façon déterminante le résultat.
 3
-L'article 27, alinéas 4 et 5 de la loi sur la procédure administrativeAest applicable.
+L'article 27, alinéas 4 et 5 de la loi sur la procédure administrative Aest applicable.
 Art. 121
 Instruction 7, 17
 1
@@ -2037,7 +2037,7 @@ Une fois l'instruction close, le dossier est transmis à l'autorité compétente
 L'autorité compétente soumet le rapport de l'autorité d'instruction aux parties. Elle peut compléter l'instruction si
 nécessaire.
 3ter
-L'article 85, alinéas 1 et 2 de la loi sur la procédure administrativeAest applicable.
+L'article 85, alinéas 1 et 2 de la loi sur la procédure administrative Aest applicable.
 
 160.01
 
@@ -2122,7 +2122,7 @@ SECTION II
 RECOURS CONTRE LES DÉCISIONS RELATIVES A LA VALIDITÉ D'UNE INITIATIVE POPULAIRE 7
 
 Art. 123g
-Principe7, 9, 17
+Principe 7, 9, 17
 1
 Les décisions relatives à la validité d'une initiative cantonale ou communale sont susceptibles de recours à la Cour
 constitutionnelle.
@@ -2207,25 +2207,25 @@ de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entré
 TITRE VII
 
 DISPOSITIONS TRANSITOIRES DE LA LOI DU 5 FÉVRIER 2013
-Art. 2
-Dispositions transitoires - Essai de vote électronique par internet
+Art. 129
+Dispositions transitoires - Essai de vote électronique par internet 19
 1
 En dérogation à l'article 17, alinéa 2 de la loi sur l'exercice des droits politiques, le Conseil d'Etat instaure à titre d'essai un
-système de vote électronique pour les Suisses de l'étranger. L'essai prend fin au plus tard le 30 juin 2016.
+système de vote électronique pour les Suisses de l'étranger. L'essai prend fin au plus tard le 30 juin 2021.
 2
 Le Conseil d'Etat peut procéder par hébergement auprès d'un autre canton ayant développé un système de vote
 électronique par internet si ce dernier est pleinement agréé par la Confédération.
 3
 Le Conseil d'Etat pilote l'essai en collaboration avec la Commission des systèmes d'information du Grand Conseil.
 4
-Le Conseil d'Etat rapporte au Grand Conseil sur cet essai au plus tard à fin février 2016. Sur la base du rapport, le Grand
-Conseil décide de la suite à donner à l'essai.
+Le Conseil d'Etat rapporte au Grand Conseil sur cet essai au plus tard à fin novembre 2020. Sur la base du rapport, le
+Grand Conseil décide de la suite à donner à l'essai.
 5
 L'accord de la Confédération est en tous points réservé.
 Entrée en vigueur : 01.01.1990.
 
 en vigueur
-Etat au 15.02.2016
+Etat au 01.09.2016
 
 Tableau des modifications ( LEDP )
 
@@ -2650,30 +2650,24 @@ Modification
 
 Abrogation
 
+25
+
+26
+
+Inconnue
+
+2
+
+27
+
+Caduc
+
 historique
-
-Introduction
-
 Par arrêté du 25.03.2002, le historique
 Conseil d'Etat a différé
 l'entrée en vigueur du nouvel
 art. 25, dont le texte sera le
-suivant:"L'électeur dispose
-d'un bulletin de vote sur
-lequel il exprime sa volonté
-exclusivement en cochant la
-case "oui" ou la case "non"
-correspondant à chacune des
-questions posées au moyen
-d'une croix.Lors d'un vote sur
-une initiative et un
-contreprojet, l'électeur doit au
-surplus exprimer sa volonté
-en cochant, sur le bulletin de
-vote, la case "initiative" ou la
-case "contreprojet" pour
-répondre à la question
-subsidiaire posée."
+suivant:
 
 Introduction
 
@@ -2684,15 +2678,6 @@ Modification
 historique
 historique
 
-25
-
-26
-
-30.11.0002
-
-2
-
-27
 28
 
 2
@@ -2705,23 +2690,9 @@ Introduction
 
 Abrogation
 
-historique
-
 28
 
 1c
-
-Introduction
-
-Par arrêté du 25.03.2002, le historique
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 28, alinéa 1, lettre c, dont
-le texte sera le
-suivant:"contiennent d'autres
-inscriptions qu'une croix, ou
-plus d'une réponse par
-question;"
 
 28
 
@@ -2745,7 +2716,16 @@ historique
 
 36
 
-30.11.0002
+Inconnue
+
+Caduc
+
+historique
+Par arrêté du 25.03.2002, le historique
+Conseil d'Etat a différé
+l'entrée en vigueur du nouvel
+art. 28, alinéa 1, lettre c, dont
+le texte sera le suivant:
 
 37
 
@@ -2804,16 +2784,18 @@ Abrogation
 
 historique
 
-Modification
-
-historique
-
 42
 48
 
 1
 
+Modification
+
+historique
+
 53
+
+1,5,6
 
 Modification
 
@@ -2848,8 +2830,6 @@ Modification
 historique
 
 69
-
-1,5,6
 
 1
 
@@ -3142,6 +3122,8 @@ Alinéa(s)
 
 ev le 01.01.2005
 
+(RA/FAO 2004 667)
+
 160.01-07
 
 modif. en
@@ -3171,13 +3153,17 @@ En vigueur le
 Etat
 Introduction
 
-Alinéa(s)
+historique
 
-(RA/FAO 2004 667)
-
-(RA/FAO 2004 764)
+Introduction
 
 historique
+
+Introduction
+
+historique
+
+Alinéa(s)
 
 T5, C1, S1,
 Ss1
@@ -3185,13 +3171,7 @@ T5, C1, S1,
 Ss2
 T5, C1, S2
 
-Introduction
-
-historique
-
-Introduction
-
-historique
+(RA/FAO 2004 764)
 
 Introduction
 
@@ -3279,6 +3259,11 @@ Introduction
 
 historique
 
+121a
+123
+
+3,4
+
 123e
 
 Introduction
@@ -3326,11 +3311,6 @@ historique
 Introduction
 
 historique
-
-121a
-123
-
-3,4
 
 160.01-08
 
@@ -3902,6 +3882,13 @@ historique
 modif. en
 bloc le 30.05.2006
 
+EMPL :
+16.05.2006 pm 305
+
+1er débat :
+16.05.2006 pm 356, 23.05.2006 am 418,
+pm 432
+
 (RA/FAO 16.06.2006)
 
 ev le 15.02.2006
@@ -3911,13 +3898,6 @@ ev le 01.09.2006
 (RA/FAO 17.02.2006)
 
 (RA/FAO 15.08.2006)
-
-EMPL :
-16.05.2006 pm 305
-
-1er débat :
-16.05.2006 pm 356, 23.05.2006 am 418,
-pm 432
 
 L'entrée en vigueur est subordonnée à celle de la loi sur le découpage territorial (RSV 132.15)
 Art.
@@ -3965,11 +3945,12 @@ historique
 Alinéa(s)
 t
 
-En vigueur le
-
 t
 
 47a
+
+En vigueur le
+
 48
 
 1,2
@@ -4010,18 +3991,6 @@ Modification
 
 historique
 
-Modification
-
-historique
-
-Modification
-
-historique
-
-Modification
-
-historique
-
 54a
 54b
 
@@ -4033,6 +4002,19 @@ historique
 1b
 
 60
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
 61a
 
 1
@@ -4247,8 +4229,6 @@ historique
 
 6
 
-52
-
 Introduction
 
 historique
@@ -4257,6 +4237,7 @@ Modification
 
 historique
 
+52
 53
 
 2
@@ -4357,10 +4338,6 @@ Introduction
 
 historique
 
-Modification
-
-historique
-
 107
 
 3
@@ -4372,20 +4349,24 @@ historique
 
 110a
 110
+116a
 
 t
 
-116a
 117
 
 2
 
 160.01-16
 
+Modification
+
 modif. en
 bloc le 29.05.2012
 
 (RA/FAO 26.06.2012)
+
+historique
 
 ev le 01.01.2013
 
@@ -4849,6 +4830,56 @@ Art.
 
 Alinéa(s)
 2
+
+160.01-19
+
+En vigueur le
+
+modif. en
+bloc le 31.05.2016
+
+Etat
+Modification
+
+(RA/FAO 06.09.2016)
+
+historique
+
+ev le 01.09.2016
+
+(RA/FAO 06.09.2016)
+Actes liés
+
+Art.
+T7
+
+Alinéa(s)
+1,4
+
+160.01-20
+
+En vigueur le
+
+modif. en
+bloc le 22.05.2018
+
+Etat
+Modification
+
+(RA/FAO 05.06.2018)
+
+historique
+
+ev le 01.09.2018
+
+(RA/FAO 28.08.2018)
+Actes liés
+
+Art.
+12
+
+Alinéa(s)
+4,5
 
 En vigueur le
 
