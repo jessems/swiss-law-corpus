@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.165"
 title: "LOI sur les préfets et les préfectures"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/76949e1e-ecf5-4b93-83ec-72758d723bd0/html"
+version: "2016-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.165?id=da4cebec-d3ab-4838-ac04-a374643117bd"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22286"
 format: "portal-html"
 ---
@@ -59,7 +59,7 @@ décrète
 
 ###### Art. 5 Autorité hiérarchique
 
-<sup>1</sup> Le préfet relève directement du Conseil d'Etat. Il est placé sous l'autorité administrative du chef du département en charge des préfets (ci-après : le département) .
+<sup>1</sup> Le préfet relève directement du Conseil d'Etat. Il est placé sous l'autorité administrative du chef du département en charge des préfets (ci-après : le département)[^2] .
 
 <sup>2</sup> L'indépendance du préfet dans l'exercice de ses compétences juridictionnelles est garantie.
 
@@ -71,7 +71,7 @@ décrète
 
 <sup>2</sup> Ils sont nommés pour la période allant jusqu'au 31 décembre de l'année de fin de la législature.
 
-<sup>3</sup> Les préfets ne sont pas soumis à la loi sur le personnel de l'Etat de Vaud (ci-après : LPers)[^2] .
+<sup>3</sup> Les préfets ne sont pas soumis à la loi sur le personnel de l'Etat de Vaud (ci-après : LPers)[^3] .
 
 ###### Art. 7 Reconduction
 
@@ -89,7 +89,7 @@ décrète
 
 <sup>1</sup> Le préfet peut donner sa démission moyennant un préavis de six mois pour la fin d'un mois.
 
-<sup>2</sup> Pour le surplus, la fin des rapports de travail est régie par les articles 54, lettres a) à d) et f), 55 à 57, 61 et 62 LPers[^2] , qui s'appliquent par analogie.
+<sup>2</sup> Pour le surplus, la fin des rapports de travail est régie par les articles 54, lettres a) à d) et f), 55 à 57, 61 et 62 LPers[^3] , qui s'appliquent par analogie.
 
 ###### Art. 9 Assermentation
 
@@ -97,17 +97,17 @@ décrète
 
 <sup>2</sup> La teneur du serment est la suivante :
 
-<sup>3</sup> « Vous promettez d'être fidèle à la Constitution fédérale[^3] et à la Constitution du canton de Vaud[^4] , de maintenir et de défendre la liberté et l'indépendance du pays, d'exercer vos fonctions avec conscience, diligence et fidélité, et de vous conformer scrupuleusement aux devoirs généraux et particuliers qui vous sont ou vous seront imposés par les lois et leurs dispositions d'application. Vous promettez ainsi d'agir en toutes circonstances conformément aux intérêts de l'Etat et de vous abstenir de tout ce qui pourrait lui causer perte ou dommage. »
+<sup>3</sup> « Vous promettez d'être fidèle à la Constitution fédérale[^4] et à la Constitution du canton de Vaud[^5] , de maintenir et de défendre la liberté et l'indépendance du pays, d'exercer vos fonctions avec conscience, diligence et fidélité, et de vous conformer scrupuleusement aux devoirs généraux et particuliers qui vous sont ou vous seront imposés par les lois et leurs dispositions d'application. Vous promettez ainsi d'agir en toutes circonstances conformément aux intérêts de l'Etat et de vous abstenir de tout ce qui pourrait lui causer perte ou dommage. »
 
 ## Chapitre III Droits et devoirs du préfet
 
-###### Art. 10 Rémunération[^5]
+###### Art. 10 Rémunération[^6]
 
 <sup>1</sup> Le Conseil d'Etat fixe le salaire des préfets.
 
-<sup>2</sup> Les articles 14 à 16, 21 à 24, 26, 30 à 35, 40 à 42 LPers[^3] s'appliquent par analogie à ces magistrats.
+<sup>2</sup> Les articles 14 à 16, 21 à 24, 26, 30 à 35, 40 à 42 LPers[^4] s'appliquent par analogie à ces magistrats.
 
-<sup>3</sup> Les préfets sont soumis à la loi sur la Caisse de pensions de l'Etat de Vaud.
+<sup>3</sup> Les préfets sont assurés à la Caisse de pensions de l'Etat de Vaud.
 
 ###### Art. 11 Formation
 
@@ -151,7 +151,7 @@ décrète
 
 <sup>2</sup> Il veille activement à la mise en oeuvre des décisions du Conseil d'Etat.
 
-###### Art. 17 Compétences administratives[^6]
+###### Art. 17 Compétences administratives[^7]
 
 <sup>1</sup> Le préfet exerce les compétences administratives que lui confèrent les lois spéciales.
 
@@ -164,7 +164,7 @@ décrète
 - e. l'inspection et l'examen d'actes, de comptes et de registres, conformément aux instructions des départements intéressés, et chaque fois qu'il en est requis par l'autorité compétente ;
 - f. la conciliation en matière d'apprentissage.
 
-###### Art. 18 Compétences en matière pénale[^7]
+###### Art. 18 Compétences en matière pénale[^8]
 
 <sup>1</sup> Le préfet statue sur toute cause que la législation pénale place dans sa compétence. Il pourvoit notamment :
 
@@ -176,8 +176,8 @@ décrète
 
 <sup>1</sup> Le préfet exerce la compétence de président de la commission de conciliation en matière de baux prévue par :
 
-- a. la loi fixant la procédure dans les contestations relatives aux baux à loyer immobiliers et aux baux à ferme non agricoles[^8] ;
-- b. la loi d'application de la loi fédérale sur le bail à ferme agricole[^9] .
+- a. la loi fixant la procédure dans les contestations relatives aux baux à loyer immobiliers et aux baux à ferme non agricoles[^9] ;
+- b. la loi d'application de la loi fédérale sur le bail à ferme agricole[^10] .
 
 ###### Art. 20 Bons offices
 
@@ -217,7 +217,7 @@ décrète
 
 ###### Art. 28 Récusation et surveillance
 
-<sup>1</sup> En matière juridictionnelle, la récusation et la surveillance sont réglées par les lois d'organisation judiciaire[^10] et de procédure[^11] .
+<sup>1</sup> En matière juridictionnelle, la récusation et la surveillance sont réglées par les lois d'organisation judiciaire[^11] et de procédure[^12] .
 
 <sup>2</sup> Dans les autres cas, le préfet peut se récuser spontanément ou être récusé par le chef du département.
 
@@ -229,7 +229,7 @@ décrète
 
 ###### Art. 30 Information
 
-<sup>1</sup> Le préfet et le département en charge des relations avec les communes s'informent mutuellement des questions importantes qui sont pendantes entre l'Etat et les autorités communales du district concerné.
+<sup>1</sup> Le préfet et le département en charge des relations avec les communes[^2] s'informent mutuellement des questions importantes qui sont pendantes entre l'Etat et les autorités communales du district concerné.
 
 <sup>2</sup> De même, les autorités communales doivent renseigner le préfet sur les questions importantes relatives à leurs rapports avec l'Etat.
 
@@ -263,7 +263,7 @@ décrète
 
 <sup>1</sup> Le département coordonne l'allocation des ressources humaines et financières à disposition de chaque préfecture.
 
-<sup>2</sup> Les collaboratrices et collaborateurs des préfectures sont soumis à la LPers[^2] .
+<sup>2</sup> Les collaboratrices et collaborateurs des préfectures sont soumis à la LPers[^3] .
 
 ###### Art. 37 Contrôle
 
@@ -286,15 +286,15 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Règlement du 07.11.2007 d'application de la loi du 27.03.2007 sur les préfets et les préfectures ( BLV 172.165.1)
-[^2]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^3]: Mise à jour par l'art.2 de la loi du 10.11.1998 modifiant la loi du 29.05.1973 sur les préfets (RA 1998 422)
-[^4]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^5]: Historique: Modif. 3 du 10.05.2016 (Modification Al. 3; entrée en vigueur au 01.09.2016)
-[^6]: Historique: Modif. 2 du 09.06.2009 (Modification Al. 2; entrée en vigueur au 01.08.2009)
-[^7]: Historique: Modif. 1 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^8]: Loi du 12.05.1982 fixant la procédure dans les contestations relatives aux baux à loyer immobiliers et aux baux à ferme non agricoles ( BLV 221.311). Abrogé par loi du 09.11.2010 sur la juridiction en matière de bail (BLV 173.655)
-[^9]: Loi du 10.09.1986 d'application de la loi fédérale du 04.10.1985 sur le bail à ferme agricole (BLV 221.313)
-[^10]: Loi du 12.12.1979 sur l'organisation judiciaire (BLV 173.01)
-[^11]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-[^12]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
-[^13]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^4]: Mise à jour par l'art.2 de la loi du 10.11.1998 modifiant la loi du 29.05.1973 sur les préfets (RA 1998 422)
+[^5]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^6]: Historique: Modif. 3 du 10.05.2016 (Modification Al. 3; entrée en vigueur au 01.09.2016)
+[^7]: Historique: Modif. 2 du 09.06.2009 (Modification Al. 2; entrée en vigueur au 01.08.2009)
+[^8]: Historique: Modif. 1 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^9]: Loi du 12.05.1982 fixant la procédure dans les contestations relatives aux baux à loyer immobiliers et aux baux à ferme non agricoles ( BLV 221.311). Abrogé par loi du 09.11.2010 sur la juridiction en matière de bail (BLV 173.655)
+[^10]: Loi du 10.09.1986 d'application de la loi fédérale du 04.10.1985 sur le bail à ferme agricole (BLV 221.313)
+[^11]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[^12]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[^13]: Loi du 12.12.1979 sur l'organisation judiciaire (BLV 173.01)
