@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL)"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20150901-de-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20160901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der ETH Lausanne
 414.132.3
 
 (Ausbildungsverordnung ETHL)
-vom 14. Juni 2004 (Stand am 1. September 2015)
+vom 14. Juni 2004 (Stand am 1. September 2016)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 gestützt auf Artikel 3 Absatz 1 Buchstabe b der ETHZ-ETHL-Verordnung vom
@@ -53,6 +53,13 @@ b.
 
 Master.
 
+2 Die Urkunde trägt das Siegel der ETHL und den Namen des Inhabers oder der
+
+Inhaberin. Sie ist unterschrieben vom Präsidenten oder von der Präsidentin der
+ETHL, vom Vizepräsidenten oder von der Vizepräsidentin für akademische Angelegenheiten und vom Vorsteher oder der Vorsteherin der Sektion. Sie wird ergänzt
+durch das «Diploma Supplement», das Auskunft gibt über Stufe, Einbettung, Inhalt
+und Status des erfolgreich absolvierten Studiengangs. Die Urkunde nennt das Fach-
+
 AS 2004 4335
 1
 SR 414.110.37
@@ -68,13 +75,8 @@ Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 12. Juni 2006, in Kraft 
 
 Hochschule
 
-2 Die Urkunde trägt das Siegel der ETHL und den Namen des Inhabers oder der
-
-Inhaberin. Sie ist unterschrieben vom Präsidenten oder von der Präsidentin der
-ETHL, vom Vizepräsidenten oder von der Vizepräsidentin für akademische Angelegenheiten und vom Vorsteher oder der Vorsteherin der Sektion. Sie wird ergänzt
-durch das «Diploma Supplement», das Auskunft gibt über Stufe, Einbettung, Inhalt
-und Status des erfolgreich absolvierten Studiengangs. Die Urkunde nennt das Fachgebiet und – für den Master – die Berufsbezeichnung des Inhabers oder der Inhaberin sowie gegebenenfalls die besondere thematischen Ausrichtung.
-3 Der Bachelortitel soll die Zulassung zum Masterstudium an einer anderen Hochschule erleichtern. Er wird Studierenden verliehen, die sich vor dem Masterabschluss an der ETHL exmatrikulieren.
+gebiet und – für den Master – die Berufsbezeichnung des Inhabers oder der Inhaberin sowie gegebenenfalls die besondere thematischen Ausrichtung.
+3 …4
 4 Inhaberinnen und Inhaber eines ETHL-Diploms (Art. 15 Abs. 1) sind befugt, sich
 Inhaberin oder Inhaber eines Masters der ETHL zu nennen (Anhang I).
 5 Die Liste der Titel und der entsprechenden Berufsbezeichnungen nach Fachgebie-
@@ -99,27 +101,40 @@ Kreditpunkte pro Lehrstoff richtet sich nach der studentischen Arbeitsleistung, 
 zur Erreichung des Lernziels erbracht werden muss.
 2 Die ECTS-Kreditpunkte werden entsprechend den Bestimmungen der Studienkon-
 
-trollverordnung ETHL vom 14. Juni 20044 angesammelt. Die in Artikel 6 Absatz 1
-besagter Verordnung erwähnten Vollzugsreglemente über die Studienkontrolle
-definieren die jedem Fach zugewiesene Anzahl Kreditpunkte.
-3 Die Studienpläne nach Artikel 6 Absatz 2 der Studienkontrollverordnung ETHL
+trollverordnung ETHL vom 30. Juni 20155 angesammelt. Die in Artikel 5 besagter
+Verordnung erwähnten Vollzugsreglemente über die Studienkontrolle definieren die
+jedem Studienbereich zugewiesene Anzahl Kreditpunkte.6
+3 Die
 
-sind so konzipiert, dass pro Studienjahr 60 ECTS-Kreditpunkte erzielt werden
-können.
-Art. 5
+Studienpläne nach Artikel 5 der Studienkontrollverordnung ETHL sind so
+konzipiert, dass pro Studienjahr 60 ECTS-Kreditpunkte erzielt werden können.7
+
+Art. 58
 
 Erforderliche Anzahl ECTS-Kreditpunkte
 
 1 Das Bachelorstudium hat erfolgreich durchlaufen, wer die 180 ECTS-Kreditpunkte
 
-gemäss der Studienkontrollverordnung ETHL vom 14. Juni 20045 und den Vollzugsreglementen nach Artikel 6 Absatz 1 besagter Verordnung erworben hat.
+gemäss der Studienkontrollverordnung ETHL vom 30. Juni 20159 und den Vollzugsreglementen nach Artikel 5 besagter Verordnung erworben hat.
 
 4
 5
+6
+7
+8
+9
 
 2
 
+Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung
+seit 1. Sept. 2016 (AS 2015 2539).
 SR 414.132.2
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit
+1. Sept. 2016 (AS 2015 2539).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit
+1. Sept. 2016 (AS 2015 2539).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit
+1. Sept. 2016 (AS 2015 2539).
 SR 414.132.2
 
 Ausbildungsverordnung ETHL
@@ -128,10 +143,9 @@ Ausbildungsverordnung ETHL
 
 2 Das Masterstudium hat erfolgreich durchlaufen, wer, entsprechend der Studien-
 
-kontrollverordnung ETHL vom 14. Juni 2004 und den Vollzugsreglementen, zusätzlich zum Bachelor 60 ECTS-Kreditpunkte beziehungsweise 90 ECTS-Kreditpunkte
-in den Sektionen, welche dies gemäss Anhang I verlangen, erworben sowie die
+kontrollverordnung ETHL vom 30. Juni 2015 und den Vollzugsreglementen, zusätzlich zum Bachelor 60 ECTS-Kreditpunkte beziehungsweise in den Bereichen, welche dies gemäss Anhang I verlangen, 90 ECTS-Kreditpunkte erworben sowie die
 Masterarbeit, für die 30 Kreditpunkte vergeben werden, erfolgreich abgeschlossen
-hat.6
+hat.
 
 2. Abschnitt: Bachelor
 Art. 6
@@ -149,14 +163,13 @@ b.
 
 der Bachelorstufe.
 
-2 Diese beiden Studienabschnitte müssen innerhalb von sechs Jahren erfolgreich
+2 …10
 
-absolviert werden.
 Art. 7
 
 Grundstufe
 
-1 Die Grundstufe dauert zwei Semester und endet mit der Grundstufenprüfung.
+1 Die Grundstufe dauert zwei Semester.11
 2 Sie dient dazu, die grundlegenden Kenntnisse zu überprüfen, die notwendigen
 
 Fähigkeiten für das weitere Studium der Naturwissenschaften zu vermitteln und eine
@@ -173,23 +186,32 @@ Bachelorstufe
 2 Sie dient der Vermittlung der allgemeinen und fachspezifischen wissenschaftlichen
 Grundkenntnisse, ergänzt durch Kenntnisse in einem Bereich der Geistes- und
 Sozialwissenschaften.
-3 Die maximal zulässige Studiendauer für die Bachelorstufe beträgt vier Jahre.
-4 Mit dem Erwerb von 120 ECTS-Kreditpunkten gilt die Bachelorstufe als bestan-
+3 Sie muss spätestens vier Jahre nach bestandener Grundstufe oder bei einer Zulas-
 
-den. Der erfolgreiche Abschluss der Bachelorstufe ist die Voraussetzung für die
-Zulassung zum Masterprogramm. Artikel 31 Absatz 1 der Studienkontrollverordnung ETHL vom 14. Juni 20047 bleibt vorbehalten.8
-6
-7
+sung zu einem höheren Semester innert einer Frist, die der doppelten Anzahl der zu
+absolvierenden Semester entspricht, erfolgreich abgeschlossen werden.12
 
-Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 12. Juni 2006, in Kraft seit
-23. Okt. 2006 (AS 2006 3307).
-SR 414.132.2
+10
+11
+12
+
+Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung
+seit 1. Sept. 2016 (AS 2015 2539).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit
+1. Sept. 2016 (AS 2015 2539).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit
+1. Sept. 2016 (AS 2015 2539).
 
 3
 
 414.132.3
 
 Hochschule
+
+4 Die Bachelorstufe gilt mit dem Erwerb von 120 ECTS-Kreditpunkten als bestan-
+
+den. Der erfolgreiche Abschluss der Bachelorstufe ist die Voraussetzung für die
+Zulassung zum Masterprogramm. Artikel 29 Absatz 1 der Studienkontrollverordnung ETHL vom 30. Juni 201513 bleibt vorbehalten.14
 
 3. Abschnitt: Master
 Art. 9
@@ -206,15 +228,7 @@ b.
 
 der Masterarbeit.
 
-2 Die maximal zulässige Studiendauer für beide Abschnitte zusammen beträgt
-
-a.
-
-drei Jahre, wenn auf der Masterstufe 60 ECTS-Kreditpunkte benötigt werden;
-
-b.
-
-vier Jahre, wenn auf der Masterstufe 90 Kreditpunkte benötigt werden.
+2 …15
 
 Art. 10
 
@@ -230,48 +244,58 @@ Jahr, maximal zulässig sind zwei Jahre; die Regelstudienzeit für die Masterstu
 3 Mit dem Erwerb von 60 beziehungsweise 90 ECTS-Kreditpunkten gilt die Master-
 
 stufe als bestanden.
-Art. 11
+Art. 1116
 
 Masterarbeit
 
-1 Wer die Masterarbeit erfolgreich abschliesst, erwirbt 30 ECTS-Kreditpunkte.
-2 Die bestandene Masterstufe ist Voraussetzung für die Inangriffnahme der Master-
+1 Die
 
-arbeit. Artikel 31 Absatz 3 der Studienkontrollverordnung ETHL vom 14. Juni 20049
-bleibt vorbehalten.10
+Masterarbeit dauert ein Semester; wer sie erfolgreich abschliesst, erwirbt
+30 ECTS-Kreditpunkte.
 
-4. Abschnitt: Studiendauer
-Art. 12
+2 Die Masterarbeit muss innerhalb eines Jahres nach bestandener Masterstufe oder
 
-Auflagen betreffend die Studiendauer
+gegebenenfalls nach der bedingten Zulassung (Art. 29 Abs. 3 der Studienkontrollverordnung ETHL vom 30. Juni 201517) erfolgreich abgeschlossen werden.
+3 Die bestandene Masterstufe ist Voraussetzung für die Inangriffnahme der Master-
 
-1 Die nötigen Kreditpunkte sind innert den in dieser Verordnung für die einzelnen
-
-Studienabschnitte festgesetzten Fristen zu erwerben. Eine Unterbrechung des Studiums zwischen der Grund und der Bachelorstufe sowie zwischen der Masterstufe und
-der Masterarbeit ist nicht zulässig.
-8
-9
-10
+arbeit. Artikel 29 Absatz 3 der Studienkontrollverordnung ETHL vom 30. Juni 2015
+bleibt vorbehalten; ist dieser anwendbar, so kann die Masterarbeit nur dann erfolgreiche abgeschlossen werden, wenn zuvor die Masterstufe bestanden ist.
+13
+14
+15
+16
+17
 
 4
 
-Dritter Satz eingefügt durch Ziff. III der V der ETHL-Schulleitung vom 2. Juni 2008,
-in Kraft seit 1. Sept. 2008 (AS 2008 3721).
 SR 414.132.2
-Fassung gemäss Ziff. III der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
-1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit
+1. Sept. 2016 (AS 2015 2539).
+Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung
+seit 1. Sept. 2016 (AS 2015 2539).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit
+1. Sept. 2016 (AS 2015 2539).
+SR 414.132.2
 
 Ausbildungsverordnung ETHL
 
 414.132.3
 
-2 In Abweichung von Absatz 1 kann der Vizepräsident oder die Vizepräsidentin für
+4. Abschnitt: Studiendauer
+Art. 1218
 
-akademische Angelegenheiten die Maximaldauer eines Studienabschnitts verlängern
-oder eine Unterbrechung zwischen zwei Programmabschnitten bewilligen, wenn der
-oder die Studierende einen wichtigen Grund, insbesondere eine lange Krankheit,
-Mutterschaft oder Militärdienst, geltend macht, sobald er oder sie davon Kenntnis
-erlangt und bevor die maximal zulässige Studiendauer abgelaufen ist.
+An die Studiendauer geknüpfte Bedingungen
+
+1 Die nötigen Kreditpunkte sind innert den in dieser Verordnung für die einzelnen
+
+Studienabschnitte festgesetzten Fristen zu erwerben.
+2 In Abweichung von Absatz 1 kann die Schule die Maximaldauer eines Studienab-
+
+schnitts verlängern oder eine Unterbrechung zwischen zwei Programmabschnitten
+bewilligen, wenn der oder die Studierende einen wichtigen Grund, insbesondere eine
+lange Krankheit, Mutterschaft oder Dienstpflicht, geltend macht; er oder sie hat den
+Grund geltend zu machen, sobald er oder sie davon Kenntnis erlangt und bevor die
+maximal zulässige Studiendauer abgelaufen ist.
 
 5. Abschnitt: Weitere Bestimmungen
 Art. 13
@@ -285,10 +309,8 @@ die Masterarbeit an einer anderen Hochschule, in der öffentlichen Verwaltung od
 in der Industrie zu verfassen und während dieser Zeit an der ETHL immatrikuliert zu
 bleiben. Die an der Gasthochschule absolvierten Studienleistungen werden angerechnet, sofern das Studienprogramm vorgängig mit dem zuständigen Studienbereichsleiter oder der zuständigen Studienbereichsleiterin an der ETHL festgelegt
 wurde.
-2 Die Richtlinien des Vizepräsidenten oder der Vizepräsidentin für akademische
+2 Die Richtlinien der Schule sind anwendbar.19
 
-Angelegenheiten (Internetadresse: http://daawww.epfl.ch/daa/sac/textleg.htm) sind
-anwendbar.
 Art. 14
 
 Änderung bisherigen Rechts
@@ -309,6 +331,13 @@ Inkrafttreten
 
 Kraft.
 2 Anhang II tritt am 1. Januar 2005 in Kraft.
+18
+19
+
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit
+1. Sept. 2016 (AS 2015 2539).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit
+1. Sept. 2016 (AS 2015 2539).
 
 5
 
@@ -316,7 +345,7 @@ Kraft.
 
 Hochschule
 
-Anhang I11
+Anhang I20
 (Art. 3 Abs. 5)
 
 Titel und Berufsbezeichnungen
@@ -354,7 +383,7 @@ Mechanical Engineering
 (Dipl. Masch.-Ing. ETH)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Mikrotechnik
 Microengineering
@@ -382,7 +411,7 @@ Bachelor of Science BSc
 Physik
 Physics
 
-Master* of Science MSc
+Master of Science MSc
 
 Physik
 Physics
@@ -415,21 +444,21 @@ Chemieingenieurwesen
 Chemistry and Chemical
 Engineering
 
-Master* of Science MSc
+Master of Science MSc
 
 Molekulare und biologische Chemie
 Molecular and Biological
 Chemistry
 
-11
+20
 
 6
 
 Chemiker/in (Dipl. Chem.
 ETH)
 
-Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 18. Mai 2015, in Kraft seit
-1. Sept. 2015 (AS 2015 2535).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 20. Juli 2016, in Kraft seit
+1. Sept. 2016 (AS 2016 2873).
 
 414.132.3
 
@@ -438,6 +467,9 @@ Ausbildungsverordnung ETHL
 Bachelor und Master
 
 Sektionen/Lehrgebiete
+
+Den Master begleitende
+Berufsbezeichnung
 
 Master of Science MSc
 
@@ -449,9 +481,6 @@ Chemical Engineering and
 Biotechnology
 
 Bachelor of Science BSc
-
-Den Master begleitende
-Berufsbezeichnung
 
 Mathematik
 Mathematics
@@ -482,11 +511,11 @@ Mathematics for education (Dipl. Math.-Did. ETH-PH)
 
 Master of Science MSc
 
-Rechnergestützte Wissen- Ingenieur/in in rechnergestützten Wissenschaften
-schaften
+Rechnergestützte Wissen- Ingenieur/in in rechnerschaften
+gestützten Wissenschaften
 Computational Science and (Dipl. Rechnerwiss.-Ing.
-ETH)
 Engineering
+ETH)
 
 Bachelor of Science BSc
 Master* of Science MSc
@@ -520,11 +549,11 @@ Bachelor of Science BSc
 Master of Science MSc
 
 Lebenswissenschaften und
-Technologie
+-technologie
 Life Sciences and Technology
 
-Ingenieur/in in Lebenswissenschaften und Technologie
-(Dipl. Lebenswiss. & Technol.-Ing. ETH)
+Ingenieur/in in Lebenswissenschaften und -technologie
+(Dipl. Lebenswiss. & -technol.-Ing. ETH)
 
 Master of Science MSc
 
@@ -581,13 +610,24 @@ Energiemanagement und
 Nachhaltigkeit
 (Dipl. Ener.-Manag.Nachh.-Ing. ETH)
 
+Master of Science MSc
+
+Digitale Geisteswissenschaften
+Digital Humanities
+
+Ingenieur/in in digitalen
+Geisteswissenschaften
+(Dipl. Digit.-Hum.-Ing.
+ETH)
+
 *
 
-Master zu 90 ECTS-Kreditpunkten (Masterstufe im Umfang von 60 Kreditpunkten), die
-anderen Master sind zu 120 Kreditpunkten.
+Master zu 90 ECTS-Kreditpunkten (Masterstufe im Umfang von 60 Kreditpunkten),
+die anderen Master sind zu 120 Kreditpunkten.
 ** Masterstudiengang, der auch eine Fachausbildung «Mikro- und Nanotechnologie in
-integrierten Systemen» beinhaltet. Der Studiengang führt zum Master of Science in Elektrotechnik und wird gemeinsam mit zwei anderen universitären Institutionen vergeben.
-*** Dieser Master wird gemeinsam mit der ETHZ verliehen.
+integrierten Systemen» beinhaltet. Der Studiengang führt zum Master of Science in
+Elektrotechnik und wird gemeinsam mit zwei anderen universitären Institutionen vergeben.
+*** Dieser Master wird gemeinsam mit der ETH Zürich verliehen.
 **** Dieser Master wird gemeinsam mit der Pädagogischen Hochschule Waadt verliehen.
 
 8
@@ -599,9 +639,9 @@ Anhang II
 (Art. 14)
 
 Änderung bisherigen Rechts
-…12
+…21
 
-12
+21
 
 Die Änderungen können unter AS 2004 4335 konsultiert werden.
 
