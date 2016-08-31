@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.309"
 title: "Verordnung des Erziehungsrates betreffend die Schulordnung der Pädagogischen Hochschule Schaffhausen"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/72700/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/72702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14391"
 format: "pdf"
 ---
@@ -17,9 +17,7 @@ der Pädagogischen Hochschule Schaffhausen
 vom 23. Juni 2004
 
 Der Erziehungsrat des Kantons Schaffhausen,
-1)
-
-gestützt auf Art. 25 des Schulgesetzes vom 27. April 1981 ,
+gestützt auf Art. 25 des Schulgesetzes vom 27. April 1981 1),
 verordnet:
 
 I.
@@ -86,11 +84,10 @@ Die Autos von Studierenden sowie von Besuchern und Besucherinnen müssen ausserh
 In den Schulgebäuden ist das Rauchen untersagt.
 
 III.
-§7
 
 Unterricht
-4)
 
+§ 7 4)
 §8
 Wahl- und
 Freifächer
@@ -101,7 +98,7 @@ Für die Wahlfächer und die Freifachkurse bzw. Module haben
 sich die Studierenden semester- oder jahresweise bzw. für die gesamte Kursdauer schriftlich anzumelden und zu verpflichten. Die
 Wahlentscheide sind grundsätzlich für die gesamte Dauer der Erteilung des gewählten Fachs verbindlich.
 2 Über die ausnahmsweise Änderung von Wahlentscheiden entscheidet die Schulleitung auf schriftlich begründetes Gesuch hin.
-3 Für die Bearbeitung von Änderungsgesuchen werden administrative Gebühren gemäss § 1 Abs. 2 der Verordnung über die ordentlichen Gebühren, Gebühren für zusätzliche Angebote und Studien1
+3 Für die Bearbeitung von Änderungsgesuchen werden administrative Gebühren gemäss § 1 Abs. 2 der Verordnung über die ordentlichen Gebühren, Gebühren für zusätzliche Angebote und Stu1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -109,20 +106,18 @@ V des ER betreffend Schulordnung der PHS
 
 413.309
 
-gelder an der Pädagogischen Hochschule Schaffhausen vom
-5)
-1. Oktober 2003 erhoben.
+diengelder an der Pädagogischen Hochschule Schaffhausen vom
+1. Oktober 2003 erhoben. 5)
 4 … 4)
 §9
 Die Dozierenden besprechen mit ihren Lerngruppen zu Beginn der UnterrichtsLehrveranstaltung Lehrziele, Lehrprogramm und Unterrichtsgestal- besprechung
 tung.
 
 IV.
-§ 10
 
 Absenzenwesen
-5)
 
+§ 10 5)
 1 Die Teilnahme an Lehrveranstaltungen, zu welchen die Studie- Präsenz
 renden eingeschrieben sind, ist grundsätzlich obligatorisch.
 2 Es wird Präsenz, Mitarbeit und Erfüllung der Aufgaben erwartet.
@@ -130,16 +125,10 @@ Für die Basiskompetenzmodule können besondere Regelungen erlassen werden.
 3 Die Anforderungen für die Erfüllung eines Moduls werden für jedes Modul einzeln festgelegt. Sie werden den Studierenden jeweils
 zu Beginn des Moduls bekannt gegeben.
 
-§ 11
-
-5)
-
+§ 11 5)
 Die für die Ausbildungsveranstaltung verantwortlichen Dozierenden Präsenzkontrollieren die Präsenz. Sie machen die Studierenden zu Beginn kontrolle
 des Moduls auf die Konsequenzen bei Absenzen aufmerksam.
-§ 12
-
-5)
-
+§ 12 5)
 1 Absenzen dürfen höchstens 20 % der Präsenzzeit von Lehrver- Absenzen
 anstaltungen ausmachen. Es werden keine Entschuldigungen eingefordert. Nicht gültig ist diese Regelung für den Instrumentalunterricht sowie für die berufspraktische Ausbildung.
 2 Wenn die Minimalanforderungen betreffend Präsenz nicht erfüllt
@@ -167,8 +156,7 @@ Auskunft
 Alle Studierenden haben das Recht, bei den Dozierenden, den
 Mentoren bzw. Mentorinnen, den Prorektoren bzw. Prorektorinnen
 oder beim Rektor bzw. bei der Rektorin und weiteren Personen
-5)
-gemäss den Verantwortlichkeiten Auskunft oder Rat zu holen.
+gemäss den Verantwortlichkeiten Auskunft oder Rat zu holen. 5)
 2 Wenn möglich sollen Anliegen unter den Beteiligten direkt besprochen und geregelt werden.
 
 § 14
@@ -218,13 +206,11 @@ V des ER betreffend Schulordnung der PHS
 413.309
 
 verpflichten, die Regeln des journalistischen Anstandes einzuhalten.
-§ 18
+§ 18 6)
+Jeder Studiengang wählt einen Vertreter bzw. eine Vertreterin.
 
-5)
+Studiengangsvertretung 5)
 
-Jeder Studiengang wählt eine Vertretung. Diese besteht aus zwei Studiengangs5)
-bis drei Studierenden. Es müssen sowohl die Vorschulstufe wie vertretung
-auch die Primarstufe darin vertreten sein.
 § 19
 Studierende können verpflichtet werden, Aufgaben in der Schul- Aufgaben in der
 Schulgemeingemeinschaft zu übernehmen.
@@ -236,10 +222,11 @@ Studierendenorganisation, Vereine,
 Veranstaltungen
 
 § 20
-1 Die Studierenden sind berechtigt, sich in einer Studierendenorga- Studierendenorganisation
+Die Studierenden sind berechtigt, sich in einer Studierendenorga- Studierendenorganisation
 nisation zusammenzuschliessen.
 2 Die Stellung, die Rechte und die Pflichten der Studierendenorganisation werden durch Verordnung der Aufsichtskommission der
 Pädagogischen Hochschule festgelegt (Art. 54c Schulgesetz).
+1
 
 § 21
 Vereine von Studierenden oder Angestellten, die in ihrem Namen Vereine
@@ -261,10 +248,11 @@ petenzen
 a) durch die Dozierenden: Wegweisung aus der Unterrichtsstunde;
 b) durch die Schulleitung:
 1. Verweis;
+2. Arbeit für die Gemeinschaft;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2017
 
 5
 
@@ -272,7 +260,6 @@ Schaffhauser Rechtsbuch 1997
 
 V des ER betreffend Schulordnung der PHS
 
-2. Arbeit für die Gemeinschaft;
 3. Wegweisen vom Unterricht bis auf die Dauer von zwei Wochen. Die Studierenden haben jede Folge aus dem Versäumnis selber zu tragen;
 4. Androhung des Ausschlusses aus der Schule;
 c) durch die Konferenz der Dozierenden: Ausschluss aus der
@@ -290,8 +277,7 @@ Gehör
 
 Vor der Verhängung einer Massnahme gemäss § 23 Abs. 1 lit. b
 Ziff. 2 – 4 und § 23 Abs. 1 lit. c ist der bzw. die Studierende anzuhören.
-2
-Wird ein Ausschluss gemäss § 23 Abs. 1 lit. c in Erwägung gezogen, ist der bzw. die Studierende berechtigt, eine Person seines
+2 Wird ein Ausschluss gemäss § 23 Abs. 1 lit. c in Erwägung gezogen, ist der bzw. die Studierende berechtigt, eine Person seines
 bzw. ihres Vertrauens zur Anhörung beizuziehen. Von der Anhörung ist ein Protokoll aufzunehmen.
 
 § 25
@@ -304,15 +290,13 @@ Fristen,
 Verfahren
 
 Gegen schriftlich verfügte Disziplinarmassnahmen gemäss § 23
-5)
-kann bei der Aufsichtskommission Rekurs erhoben werden.
+kann bei der Aufsichtskommission Rekurs erhoben werden. 5)
 2
 Die Frist für sämtliche Rekurse beträgt 20 Tage, sofern nicht in
 besonders dringlichen Fällen die anordnende Behörde die Frist abkürzt.
 3
 Das Verfahren richtet sich nach den Vorschriften des Gesetzes
-2)
-über den Rechtsschutz in Verwaltungssachen .
+über den Rechtsschutz in Verwaltungssachen 2).
 1
 
 § 27
@@ -353,9 +337,11 @@ Aufgehoben durch ERB vom 25. September 2013, in Kraft getreten
 am 1. Oktober 2013 (Amtsblatt 2013, S. 1426).
 5) Fassung gemäss ERB vom 25. September 2013, in Kraft getreten
 am 1. Oktober 2013 (Amtsblatt 2013, S. 1426).
+6) Fassung gemäss ERB vom 22. Juni 2016, in Kraft getreten am
+1. September 2016 (Amtsblatt 2016, S. 1039).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2017
 
 7
