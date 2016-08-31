@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.111"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/81539/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/81543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16544"
 format: "pdf"
 ---
@@ -65,10 +65,12 @@ Sprachliche Gleichbehandlung
 
 Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen
 und Männer.
-SRSZ 1.1.2015
+
+SRSZ 1.2.2016
 
 1
 
+361.111
 II. Prämienverbilligung
 §5
 
@@ -84,11 +86,12 @@ Das Reinvermögen per 1. Januar des massgebenden Jahres ist auszuweisen.
 Die Einkommen und Vermögen der Ehegatten und eingetragener Partner werden zusammengezählt.
 1
 
-§6
+§64
 
 b) Empfänger von Ergänzungsleistungen und Sozialhilfeempfänger
 
-Empfänger von Ergänzungsleistungen und Sozialhilfeempfänger haben während der Dauer der Unterstützungsbedürftigkeit Anspruch auf die ganze Richtprämie.
+Sozialhilfeempfänger haben Anspruch auf die tatsächlich geschuldete Prämie,
+jedoch höchstens auf die ganze Richtprämie.
 2
 Während des Bezuges von Ergänzungsleistungen zur AHV/IV wird die Prämienverbilligung von Amtes wegen ausgerichtet.
 3
@@ -117,28 +120,26 @@ Abs. 2 des Gesetzes.
 
 Gemeinsamer Anspruch
 
-Der Begriff Ausbildung richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006 (FamZG). 4
+Der Begriff Ausbildung richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006 (FamZG). 5
 2
 Der Nachweis der Ausbildung ist zusammen mit dem Gesuch einzureichen.
+3
+Keine gemeinsame Berechnung gemäss § 11 Abs. 2 des Gesetzes erfolgt, wenn
+die jungen Erwachsenen in Ausbildung oder die Eltern die Prämienverbilligung
+als Bezüger von Ergänzungsleistungen zur AHV/IV oder als Sozialhilfeempfänger
+beziehen.
 1
 
 2
 
 361.111
-Keine gemeinsame Berechnung gemäss § 11 Abs. 2 des Gesetzes erfolgt, wenn
-die jungen Erwachsenen in Ausbildung oder die Eltern die Prämienverbilligung
-als Bezüger von Ergänzungsleistungen zur AHV/IV oder als Sozialhilfeempfänger
-beziehen.
-
-3
-
 §9
 
 Wirtschaftliche Verhältnisse
 
 Für die Bestimmung der zeitlich massgebenden Verhältnisse wird auf folgende
 Steuerveranlagung abgestellt:
-a) Die jüngste rechtskräftige Steuerveranlagung muss eine Steuerperiode gemäss § 50 Abs. 2 des Steuergesetzes vom 9. Februar 2000 (StG) 5 betreffen, die maximal drei Jahre vor dem Beginn des Anspruchsjahres zurückliegt.
+a) Die jüngste rechtskräftige Steuerveranlagung muss eine Steuerperiode gemäss § 50 Abs. 2 des Steuergesetzes vom 9. Februar 2000 (StG) 6 betreffen, die maximal drei Jahre vor dem Beginn des Anspruchsjahres zurückliegt.
 b) Beruht die jüngste rechtskräftige Steuerveranlagung auf einer Ermessensveranlagung, so entfällt der Anspruch auf Prämienverbilligung für das Anspruchsjahr.
 2
 Liegt keine rechtskräftige Steuerveranlagung nach Abs. 1 Bst. a vor, wird die
@@ -178,15 +179,9 @@ Anmeldeformular zu.
 Weitere Personen, welche kein Anmeldeformular erhalten haben und einen
 Anspruch auf Prämienverbilligung erheben wollen, beziehen das Anmeldeformular bei der AHV-Zweigstelle ihrer Wohngemeinde oder bei der Ausgleichskasse
 Schwyz.
-1
-
-SRSZ 1.1.2015
-
 3
-
 Das vollständig ausgefüllte Anmeldeformular ist mit allen erforderlichen Unterlagen bei der Ausgleichskasse Schwyz einzureichen.
-
-3
+1
 
 § 13
 
@@ -199,10 +194,16 @@ nach den Weisungen der Ausgleichskasse Schwyz zur Anmeldung berechtigt.
 1
 2
 
+SRSZ 1.2.2016
+
+3
+
+361.111
 § 14
 
 Anmeldefrist
 
+1
 Die Anmeldung ist bis spätestens am 30.September des Jahres, welches dem
 Anspruchsjahr vorausgeht, einzureichen.
 2
@@ -216,7 +217,6 @@ Monaten nach der Geburt des Kindes gestellt wird.
 3
 Personen, die der Quellensteuer unterliegen, müssen die Anmeldung innerhalb
 des Anspruchsjahres einreichen.
-1
 
 § 15
 
@@ -239,7 +239,7 @@ auf Prämienverbilligung sowie die Höhe und Dauer der Verbilligung mit.
 Ansprüche, die erst später ermittelt werden, werden periodisch nachgemeldet.
 3
 Die Krankenversicherer stellen die Jahresrechnung gemäss Art. 106c Abs. 3
-der Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV) 6 der
+der Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV) 7 der
 Ausgleichskasse Schwyz jeweils bis zum 31. März des dem Anspruchsjahr folgenden Jahres zu.
 1
 
@@ -249,16 +249,10 @@ Ausgleichskasse Schwyz jeweils bis zum 31. März des dem Anspruchsjahr folgenden
 
 Die Prämienverbilligungen werden den Krankenkassen als einmalige Zahlung
 bis spätestens Ende Juni des Anspruchsjahres ausbezahlt.
-
-1
-
-4
-
-361.111
+2
 Prämienverbilligungen, die nicht in der Zahlung berücksichtigt sind, werden
 periodisch überwiesen.
-
-2
+1
 
 § 18
 
@@ -268,6 +262,9 @@ Für die Berechnung der Beiträge der einzelnen Gemeinden gemäss § 13 Abs. 2
 des Gesetzes ist die Einwohnerzahl gemäss der jährlichen Statistik des Volkswirtschaftsdepartements über die Personen mit zivilrechtlichem Wohnsitz in den
 Gemeinden massgebend.
 
+4
+
+361.111
 III. Nichtbezahlen von Prämien und Kostenbeteiligungen
 § 19
 
@@ -276,10 +273,10 @@ Gleichwertige Verfügungen und Rechtstitel
 Ergänzend zu Art. 105i KVV sind Verfügungen der Fürsorgebehörden über die
 Ausrichtung von wirtschaftlicher Sozialhilfe einem Verlustschein im Sinne von
 Art. 64a Abs. 3 des Bundesgesetzes über die Krankenversicherung vom
-18. März 1994 (KVG) 7 gleichgesetzt.
+18. März 1994 (KVG) 8 gleichgesetzt.
 2
 Weiter gelten als Rechtstitel:
-a) definitive Verlustscheine nach den Art. 127, 149 und 265 SchKG; 8
+a) definitive Verlustscheine nach den Art. 127, 149 und 265 SchKG; 9
 b) die Pfändungsurkunde nach Art. 115 Abs. 1 SchKG, wenn kein pfändbares
 Vermögen vorhanden ist;
 c) ein Auszug aus dem Handelsregister nach einer konkursamtlichen Liquidation (Art. 193 SchKG);
@@ -305,20 +302,14 @@ Finanzierung und Abrechnung mit den Gemeinden
 
 Die Ausgleichskasse Schwyz überweist den Krankenkassen die Forderungen
 nach Art. 64a Abs. 4 KVG direkt.
-
-1
-
-SRSZ 1.1.2015
-
-5
-
+2
 Die Gemeinden entrichten die Anteile an den Kosten gemäss § 12b Abs. 2 des
 Gesetzes innert 30 Tagen nach Zustellung der Abrechnung. Als zuständige Gemeinde gilt diejenige, in welcher der Verlustschein oder der gleichwertige
 Rechtstitel ausgestellt wurde.
 3
 Rückerstattungen der Krankenkassen gemäss Art. 64a Abs. 5 KVG werden der
 Gemeinde gutgeschrieben, welche die ursprünglichen Kosten übernommen hat.
-2
+1
 
 IV. Schluss- und Übergangsbestimmungen
 § 22
@@ -326,19 +317,24 @@ IV. Schluss- und Übergangsbestimmungen
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz
-über die Prämienverbilligung in der Krankenpflegeversicherung vom 11. Dezember 2007 9 aufgehoben.
+über die Prämienverbilligung in der Krankenpflegeversicherung vom 11. Dezember 2007 10 aufgehoben.
+SRSZ 1.2.2016
+
+5
+
+361.111
 § 23
 
 Anspruchsjahr 2013
 
 Die Ansprüche und das Verfahren für die Geltendmachung sowie die Auszahlung
 der Prämienverbilligung für das Jahr 2013 richten sich nach der Vollzugsverordnung zum Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung
-vom 11. Dezember 2007. 10
+vom 11. Dezember 2007. 11
 § 24
 
 Inkrafttreten, Publikation
 
-Diese Verordnung tritt am 1. Januar 2013 in Kraft. 11
+Diese Verordnung tritt am 1. Januar 2013 in Kraft. 12
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
@@ -346,26 +342,29 @@ Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
 
-GS 23-60.
+GS 23-60 mit Änderungen vom 8. September 2015 (GS 24-51).
 SRSZ 361.100.
 3
 SR 830.1.
 4
-SR 836.2.
+Abs. 1 in der Fassung vom 8. September 2015.
 5
-SRSZ 172.200.
+SR 836.2.
 6
-SR 832.102.
+SRSZ 172.200.
 7
-SR 832.10.
+SR 832.102.
 8
-SR 281.1.
+SR 832.10.
 9
-GS 21-158.
+SR 281.1.
 10
 GS 21-158.
 11
-Abl 2012 2878.
+GS 21-158.
+12
+Abl 2012 2878; Änderungen vom 8. September 2015 am 1. September 2016 (Abl 2015
+2066) in Kraft getreten.
 2
 
 6
