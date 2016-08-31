@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordonnance du 22 août 2007 sur l'agrément et la surveillance des réviseurs (Ordonnance sur la surveillance de la révision, OSRev)"
 short: "OSRev"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20160101-fr-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20160901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’agrément et la surveillance des réviseurs
 221.302.3
 
 (Ordonnance sur la surveillance de la révision, OSRev)
-du 22 août 2007 (Etat le 1er janvier 2016)
+du 22 août 2007 (Etat le 1er septembre 2016)
 
 Le Conseil fédéral,
 vu les art. 10, al. 2, 15, al. 2, 21, al. 3, 33, al. 2, 39, al. 1, let. d, et 41 de la loi
@@ -1688,9 +1688,9 @@ supervisent l’adéquation et l’efficacité (art. 9, al. 1).
 2 Les entreprises de révision qui n’effectuent pas de contrôles ordinaires mais des
 
 contrôles restreints, dans lesquelles seulement une personne dispose de l’agrément
-nécessaire et qui ne disposent pas d’un système d’assurance qualité, doivent être
-affiliées, à partir du 1er septembre 2016, à un système d’évaluation régulière menée
-par des professionnels de même rang (art. 9, al. 2).
+nécessaire et qui ne disposent pas d’un système d’assurance-qualité, doivent être
+affiliées, à partir du 1er septembre 2017, à un système d’évaluation régulière menée
+par des professionnels de même rang (art. 9, al. 2).82
 Art. 50
 
 Agrément de personnes physique selon l’ancien droit
@@ -1698,30 +1698,31 @@ Agrément de personnes physique selon l’ancien droit
 1 Les personnes physiques peuvent être agréées conformément à l’art. 43, al. 6, LSR
 
 en tant qu’experts-réviseurs ou en tant que réviseurs si elles prouvent:
+a.
 
 81
 82
-
-a.
+83
 
 qu’elles avaient accompli, au 1er juillet 1992, l’une des formations requises
-par l’art. 1, al. 1, de l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés82 et qu’elles avaient
+par l’art. 1, al. 1, de l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés83 et qu’elles avaient
 l’expérience pratique requise par cette disposition;
-
-b.
-
-qu’elles ont, depuis le 1er juillet 1992, travaillé majoritairement et sans interruption significative dans les domaines de la comptabilité et de la révision
-comptable.
 
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6071).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er sept. 2016
+(RO 2016 2931).
 [RO 1992 1210]
 
 23
 
 221.302.3
+b.
 
 Dispositions complémentaires et d’exécution du CO
+
+qu’elles ont, depuis le 1er juillet 1992, travaillé majoritairement et sans interruption significative dans les domaines de la comptabilité et de la révision
+comptable.
 
 2 Il n’est pas nécessaire qu’elles attestent d’une pratique professionnelle acquise
 
@@ -1732,17 +1733,17 @@ Devoir de rotation
 
 Le délai de sept ans fixé pour la rotation des personnes qui dirigent la révision
 (art. 730a, al. 2, CO) commence à courir dès l’entrée en vigueur de la modification
-du code des obligations du 16 décembre 200583. Une fois cette dernière entrée en
+du code des obligations du 16 décembre 200584. Une fois cette dernière entrée en
 vigueur, la personne qui dirige la révision ne peut réviser plus que sept exercices
 comptables.
-Art. 51a84
+Art. 51a85
 
 Dispositions transitoires de la modification du 5 novembre 2014
 
 1 Les
 
 sociétés d’audit qui auditent exclusivement des intermédiaires financiers
-affiliés à un organisme d’autorégulation au sens de la LBA85 (art. 11a, al. 2) doivent
+affiliés à un organisme d’autorégulation au sens de la LBA86 (art. 11a, al. 2) doivent
 remplir la condition de l’art. 11b, let. a, deux ans après l’entrée en vigueur de la
 présente modification.
 
@@ -1757,7 +1758,7 @@ prévues aux art. 11d, al. 2, let. a, 11e, al. 2, let. a, 11f, al. 2, let. a, 11
 n’ont pas encore fait l’objet d’une décision de la FINMA lors de l’entrée en vigueur
 de la présente modification sont traitées par l’autorité de surveillance en application
 du nouveau droit.
-Art. 51b86
+Art. 51b87
 
 Disposition transitoire relative à la modification du 1er juillet 2015
 
@@ -1767,18 +1768,11 @@ suisse au moment de l’entrée en vigueur de la modification du 1er juillet 201
 auxquelles l’obligation d’obtenir un agrément ne s’applique pas, doivent s’annoncer
 au plus tard dans les trois mois suivant l’entrée en vigueur de la modification du
 1er juillet 2015 auprès de l’autorité de surveillance.
-Art. 52
 
-Entrée en vigueur
-
-1 La présente ordonnance entre en vigueur le 1er septembre 2007 sous réserve des
-
-al. 2 à 4.
-
-83
 84
 85
 86
+87
 
 24
 
@@ -1791,15 +1785,22 @@ Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct.
 
 O sur la surveillance de la révision
 
+Art. 52
+
 221.302.3
 
+Entrée en vigueur
+
+1 La présente ordonnance entre en vigueur le 1er septembre 2007 sous réserve des
+
+al. 2 à 4.
 2 L’art. 10, al. 1, entre en vigueur le 1er octobre 2015. Les art. 13, al. 2, et 20, let. j,
-dans la teneur du 22 août 200787 n’entrent pas en vigueur.88
+dans la teneur du 22 août 200788 n’entrent pas en vigueur.89
 3 L’art. 21 entre en vigueur le 1er septembre 2009.
 4 Les ch. II/7, II/8 et II/9 de l’annexe entrent en vigueur le 1er janvier 2008.
 
-87
 88
+89
 
 RO 2007 3989
 Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2015
@@ -1811,20 +1812,20 @@ Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 
 
 Dispositions complémentaires et d’exécution du CO
 
-Annexe 189
+Annexe 190
 (art. 46)
 
 Abrogation et modification du droit en vigueur
 I
 L’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs
-particulièrement qualifiés90 est abrogée.
+particulièrement qualifiés91 est abrogée.
 II
 Sont modifiés comme suit:
-…91
+…92
 
-89
 90
 91
+92
 
 26
 
@@ -1836,7 +1837,7 @@ Les mod. peuvent être consultées au RO 2007 3989.
 
 O sur la surveillance de la révision
 
-Annexe 292
+Annexe 293
 (art. 10, al. 2)
 
 Liste des autorités étrangères reconnues
@@ -1932,7 +1933,7 @@ Conselho Nacional de Supervisao de Auditoria (CNSA)
 Portugal
 
 Contabile (CSIPPC)
-92
+93
 
 Introduite par le ch. II de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2015
 (RO 2015 2439).

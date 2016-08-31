@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordinanza del 22 agosto 2007 sull'abilitazione e la sorveglianza dei revisori (Ordinanza sui revisori, OSRev)"
 short: "OSRev"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20160101-it-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20160901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’abilitazione e la sorveglianza dei revisori
 221.302.3
 
 (Ordinanza sui revisori, OSRev)1
-del 22 agosto 2007 (Stato 1° gennaio 2016)
+del 22 agosto 2007 (Stato 1° settembre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 2, 15 capoverso 2, 21 capoverso 3, 33 capoverso 2,
@@ -400,8 +400,8 @@ mandati di verifica nell’ambito di vigilanza secondo l’articolo 11a per il q
 
 c.
 
-a prescindere dalla sua forma giuridica, rispetta le disposizioni riguardanti
-la documentazione e la conservazione dei documenti secondo l’articolo 730c CO.
+a prescindere dalla sua forma giuridica, rispetta le disposizioni riguardanti la
+documentazione e la conservazione dei documenti secondo l’articolo 730c CO.
 
 Art. 11c27
 
@@ -663,8 +663,8 @@ della lezione.
 
 Art. 11i35
 
-Condizioni agevolate per l’abilitazione alla verifica degli
-intermediari finanziari direttamente sottoposti alla FINMA
+Condizioni agevolate per l’abilitazione alla verifica degli intermediari
+finanziari direttamente sottoposti alla FINMA
 (art. 9a cpv. 4 LSR)
 
 1 Le imprese di revisione sono abilitate quali società di audit alla verifica degli
@@ -717,8 +717,8 @@ responsabili.
 
 Art. 11j36
 
-Abilitazione alla verifica degli intermediari finanziari affiliati
-a un organismo di autodisciplina ai sensi della LRD37
+Abilitazione alla verifica degli intermediari finanziari affiliati a un
+organismo di autodisciplina ai sensi della LRD37
 
 1 Ai fini della dimostrazione richiesta all’articolo 11g capoverso 1 lettere a e b nonché
 2 lettera a, gli auditor responsabili che controllano esclusivamente intermediari
@@ -1134,8 +1134,8 @@ Art. 25
 
 Disposizioni di complemento e d’applicazione del CO
 
-Condizioni relative alla conservazione elettronica dei dati
-e sicurezza dei dati
+Condizioni relative alla conservazione elettronica dei dati e sicurezza
+dei dati
 
 1 I sistemi elettronici impiegati per il registro e per la conservazione degli atti devono
 
@@ -1644,9 +1644,9 @@ l’adeguatezza e l’efficacia (art. 9 cpv. 1).
 2 Le imprese di revisione che non eseguono revisioni ordinarie ma revisioni limitate in
 
 cui soltanto una persona dispone della necessaria abilitazione e che non dispongono di
-un sistema interno di garanzia della qualità devono essere collegate dal
-1° settembre 2016 a un sistema di valutazione regolare della loro attività di controllo
-da parte di professionisti di pari grado (art. 9 cpv. 2).
+un sistema interno di garanzia della qualità devono essere collegate dal 1° settembre
+2017 a un sistema di valutazione regolare della loro attività di controllo da parte di
+professionisti di pari grado (art. 9 cpv. 2).81
 Art. 50
 
 Abilitazione di persone fisiche che hanno operato in base al diritto
@@ -1658,7 +1658,7 @@ applicazione dell’articolo 43 capoverso 6 LSR, se dimostrano che:
 a.
 
 entro il 1° luglio 1992 hanno potuto seguire una delle formazioni e la relativa
-pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 199281
+pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 199282
 sui requisiti professionali dei revisori particolarmente qualificati;
 
 b.
@@ -1674,26 +1674,28 @@ Art. 51
 Obbligo di rotazione
 
 Il termine di sette anni per la rotazione dei capi revisori (art. 730a cpv. 2 CO) decorre
-dall’entrata in vigore della modifica del 16 dicembre 200582 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
+dall’entrata in vigore della modifica del 16 dicembre 200583 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
 annuali al massimo.
-Art. 51a83
+Art. 51a84
 
 Disposizione transitoria della modifica del 5 novembre 2014
 
 1 Le società di audit che controllano esclusivamente intermediari finanziari affiliati a
 
-un organismo di autodisciplina ai sensi della LRD84 (art. 11a cpv. 2) devono soddisfare le condizioni di abilitazione di cui all’articolo 11b lettera a entro due anni
+un organismo di autodisciplina ai sensi della LRD85 (art. 11a cpv. 2) devono soddisfare le condizioni di abilitazione di cui all’articolo 11b lettera a entro due anni
 dall’entrata in vigore della presente modifica.
-2 Gli auditor responsabili che alla data dell’entrata in vigore della presente modifica
 
-dispongono di un’abilitazione rilasciata dalla FINMA oppure operano per un organismo di autodisciplina ai sensi della LRD devono soddisfare le condizioni riguar80
+80
 81
 82
 83
 84
+85
 
 Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6071).
+Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016
+(RU 2016 2931).
 [RU 1992 1210]
 RU 2007 4751
 Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
@@ -1706,14 +1708,16 @@ RS 955.0
 
 Disposizioni di complemento e d’applicazione del CO
 
-danti le ore di verifica negli ambiti di vigilanza degli articoli 11d capoverso 2 lettera a, 11e capoverso 2 lettera a, 11f capoverso 2 lettera a, 11g capoverso 2 lettera a e
+2 Gli auditor responsabili che alla data dell’entrata in vigore della presente modifica
+
+dispongono di un’abilitazione rilasciata dalla FINMA oppure operano per un organismo di autodisciplina ai sensi della LRD devono soddisfare le condizioni riguardanti le ore di verifica negli ambiti di vigilanza degli articoli 11d capoverso 2 lettera a, 11e capoverso 2 lettera a, 11f capoverso 2 lettera a, 11g capoverso 2 lettera a e
 11j entro due anni dall’entrata in vigore della presente modifica.
 3 Le domande di abilitazione delle società di audit e degli auditor responsabili che al
 
 momento dell’entrata in vigore della presente modifica non sono ancora state oggetto
 di una decisione della FINMA sono giudicate dall’autorità di sorveglianza secondo il
 nuovo diritto.
-Art. 51b85
+Art. 51b86
 
 Disposizione transitoria della modifica del 1° luglio 2015
 
@@ -1729,14 +1733,14 @@ Entrata in vigore
 1 Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 1° settembre 2007.
 2 L’articolo 10 capoverso 1 entra in vigore il 1° ottobre 2015. L’articolo 13 capo-
 
-verso 2 e l’articolo 20 lettera j della versione del 22 agosto 200786 non entrano in
-vigore.87
+verso 2 e l’articolo 20 lettera j della versione del 22 agosto 200787 non entrano in
+vigore.88
 3 L’articolo 21 entra in vigore il 1° settembre 2009.
 4 I numeri II/7, II/8 e II/9 dell’allegato entrano in vigore il 1° gennaio 2008.
 
-85
 86
 87
+88
 
 24
 
@@ -1747,19 +1751,19 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 20
 O sui revisori
 
 221.302.3
-Allegato 188
+Allegato 189
 (art. 46)
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 15 giugno 199289 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
+L’ordinanza del 15 giugno 199290 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-…90
+…91
 
-88
 89
 90
+91
 
 Originario: allegato.
 [RU 1992 1210]
@@ -1771,7 +1775,7 @@ Le mod. possono essere consultate alla RU 2007 3989.
 
 Disposizioni di complemento e d’applicazione del CO
 
-Allegato 291
+Allegato 292
 (art. 10 cpv. 2)
 
 Elenco delle autorità estere di sorveglianza dei revisori
@@ -1873,12 +1877,9 @@ Conselho Nacional de Supervisao de Auditoria (CNSA)
 
 Portogallo
 
-Consiliul Pentru Supravegherea În Interes Public A Profesiei
-Contabile (CSIPPC)
-
-Romania
-
-91
+Consiliul Pentru Supravegherea În Interes Public A Profesiei Conta- Romania
+bile (CSIPPC)
+92
 
 26
 
