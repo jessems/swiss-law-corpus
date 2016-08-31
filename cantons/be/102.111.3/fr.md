@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111.3"
 title: "Gemeinsames Reglement des Bernjurassischen Rats und des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/134421/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/134424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24084"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Règlement
 commun du Conseil du Jura bernois et du Conseil des affaires
 francophones du district bilingue de Bienne (RcCJB-CAF)
-du 28.03.2007 (état au 01.10.2014)
+du 28.03.2007 (état au 01.09.2016)
 
 Le Conseil du Jura bernois (CJB) et le Conseil des affaires francophones du
 district bilingue de Bienne (CAF),
@@ -48,15 +48,12 @@ les conseils.
 Art. 2
 Collaboration des secrétariats généraux
 1
-Les secrétaires généraux ou les secrétaires générales se rencontrent
-régulièrement pour faire le point sur l’évolution des dossiers communs aux
-deux conseils.
-2
+Les secrétaires généraux ou les secrétaires générales, leurs adjoints ou
+adjointes et leur personnel se coordonnent et se rencontrent régulièrement
+pour faire le point sur l’évolution des dossiers communs aux deux conseils; ils
+veillent à un bon échange d’informations entre les deux conseils, dans le
+respect des prérogatives de chacun. *
 
-Ils renseignent leurs présidents respectifs ou leurs présidentes respectives,
-de même que leurs bureaux respectifs, sur les affaires en cours et font des
-propositions pour les séances plénières de chaque conseil et pour les séances
-communes.
 1)
 
 RSB 102.1
@@ -71,10 +68,16 @@ RSB 102.111.2
 
 2
 
+2
+
+Ils renseignent leurs présidents respectifs ou leurs présidentes respectives,
+de même que leurs bureaux respectifs, sur les affaires en cours et font des
+propositions pour les séances plénières de chaque conseil et pour les séances
+communes.
 3
 
 Ils préparent ensemble les dossiers qui sont traités par les séances plénières
-communes.
+communes ou qui font l’objet de démarches conjointes des conseils. *
 Art. 3
 Collaboration des présidences
 1
@@ -100,9 +103,9 @@ Collaboration de la Section Instruction publique du CJB et de la
 Section formation du CAF *
 1
 La Section Instruction publique du CJB et la Section formation du CAF se
-réunissent en séances communes selon les besoins, au moins une fois par an,
-pour l’examen et la préparation des affaires relevant de la Direction de
-l’instruction publique du canton de Berne. *
+réunissent en séances communes selon les besoins, pour l’examen et la
+préparation des affaires relevant de la Direction de l’instruction publique du
+canton de Berne. *
 2
 
 Les séances communes sont convoquées par les présidents ou les
@@ -130,29 +133,28 @@ Collaboration de la Section culture du CJB et de la Section des
 affaires culturelles du CAF
 1
 La Section Culture du CJB et la Section des affaires culturelles du CAF se
-réunissent en séances communes selon les besoins, au moins une fois par an,
-pour l’examen et la préparation des dossiers communs, notamment dans le
-domaine de la politique culturelle relevant de l’Office de la culture de la
-Direction de l’instruction publique du canton de Berne.
+réunissent en séances communes selon les besoins, pour l’examen et la
+préparation des dossiers communs, notamment dans le domaine de la
+politique culturelle relevant de l’Office de la culture de la Direction de
+l’instruction publique du canton de Berne. *
 2
 
 Les séances communes sont convoquées par les présidents ou les
 présidentes des deux sections.
 3
 
-Le chef ou la cheffe de la Section francophone des affaires culturelles à
-l’Office de la culture de la Direction de l’instruction publique du canton de
-Berne est invité à participer aux séances communes des deux sections, avec
-une délégation de l’Office de la culture ou le président ou la présidente de la
-COFRA lorsque les dossiers l’exigent.
+Le délégué ou la déléguée aux affaires francophones et bilingues de l’Office
+de la culture du canton de Berne est invité à participer aux séances communes
+des deux sections, avec une délégation de l’Office de la culture ou le président
+ou la présidente de la COFRA lorsque les dossiers l’exigent. *
 4
 
 Les séances sont présidées, à tour de rôle, par les présidents ou les
 présidentes des deux sections.
 5
 
-Le chef ou la cheffe de la Section francophone des affaires culturelles à
-l’Office de la culture peut solliciter une séance commune des deux sections.
+Le délégué ou la déléguée aux affaires francophones et bilingues de l’Office
+de la culture peut solliciter une séance commune des deux sections. *
 Art. 7
 
 Collaboration des autres sections permanentes du CJB avec le
@@ -198,6 +200,10 @@ séance plénière extraordinaire.
 
 Les séances sont présidées, à tour de rôle, par les présidents ou les
 présidentes du CJB et du CAF.
+6
+
+Les frais engendrés par les séances communes sont partagés de manière
+équitable sur le budget des deux institutions. *
 Art. 10
 Huis clos des séances
 1
@@ -220,8 +226,9 @@ du CAF qui décident de l’utilité de diffuser ces documents à tous les membr
 de leurs conseils respectifs.
 3
 
-Les présidents ou présidentes du CJB et du CAF s’informent mutuellement
-des décisions prises par leurs conseils lorsqu’ils siègent séparément.
+Les présidents ou présidentes et les secrétariats généraux du CJB et du CAF
+s’informent mutuellement des décisions prises par leurs conseils lorsqu’ils
+siègent séparément. *
 4
 
 La COFRA, par son président ou sa présidente, reçoit les procès-verbaux ou
@@ -272,12 +279,12 @@ Art. 15
 Objectifs communs
 1
 Dans le cadre de l’exercice des compétences énumérées à l’article 14, le CJB
-et le CAF se fixent chaque année un ou plusieurs objectifs communs.
+et le CAF visent chaque année un ou plusieurs objectifs communs. *
 Art. 16
 Coordination scolaire romande et interjurassienne
 1
-Les délégations qui représentent le CJB et le CAF dans les affaires traitant de
-la coordination scolaire romande et interjurassienne sont désignées en séance
+Les sections qui représentent le CJB et le CAF dans les affaires traitant de la
+coordination scolaire romande et interjurassienne sont désignées en séance
 plénière commune ou séparément par les deux conseils, sur la base d’une
 proposition de la Section Instruction publique du CJB et de la Section formation
 du CAF siégeant en séance commune. *
@@ -290,7 +297,8 @@ Instruction publique du CJB et la Section formation du CAF. *
 
 Les décisions se rapportant à la coordination scolaire romande et
 interjurassienne sont du ressort des conseils réunis en séance plénière
-commune. Les modalités en sont définies à l’article 45, alinéa 2 LStP.
+commune; ces compétences peuvent être déléguées à d’autres organes des
+conseils. Les modalités en sont définies à l’article 45, alinéa 2 LStP. *
 4
 
 Lorsque les circonstances l’exigent, il peut être renoncé à l’organisation d’une
@@ -307,15 +315,24 @@ Conception de politique culturelle générale et subventions
 1
 Le CJB et le CAF s’accordent sur les modalités de consultation du CAF:
 a
-b
 
 dans l’élaboration de la conception de politique culturelle générale du
 CJB,
+b
 pour l’octroi des subventions cantonales aux activités culturelles et des
 subventions prélevées sur le Fonds de loterie et sur le Fonds du sport qui
 sont de la compétence du CJB, lorsque l’affaire concerne également la
 population francophone du district bilingue de Bienne.
+2
+Le CJB et le CAF visent notamment à favoriser la vie culturelle régionale par
+l’attribution de soutiens croisés en faveur de projets ou d’acteurs culturels de
+Bienne et du Jura bernois. *
+3
 
+La collaboration du CAF et du CJB dans le domaine culturel s’exerce
+notamment par l’entremise du délégué ou de la déléguée du CJB à la culture,
+qui travaille avec le CAF dans ses fonctions de délégué ou de déléguée aux
+affaires francophones et bilingues de l‘Office de la culture. *
 Art. 18
 Participation politique: affaires communes aux deux conseils
 1
@@ -338,14 +355,27 @@ Si la participation politique s’exerce conjointement, les affaires nécessiten
 l’accord de la majorité de chacun des conseils. Si cette double majorité n’est
 pas acquise, les deux conseils retournent à l’expression séparée de la
 participation politique.
+
+7
+
+102.111.3
+
 Art. 19
-Participation politique: compétence particulière du CAF
+
+Participation politique : compétences particulières du CAF ou du
+CJB *
 1
 Le CAF peut demander à être entendu par le CJB dans les domaines de
 l’exercice de sa participation politique non prévus à l’article 18, notamment
 ceux qui concernent l’octroi de subventions cantonales aux activités culturelles
 se déroulant dans le district bilingue de Bienne et ayant un rapport avec le Jura
 bernois.
+2
+
+Dans le cadre de ses compétences en matière de politique régionale et
+transfrontalière, le CJB informe régulièrement et consulte au préalable le CAF
+dans les cas où la minorité francophone du district bilingue de Bienne est aussi
+concernée. *
 Art. 20
 Autres domaines de compétences
 1
@@ -355,11 +385,6 @@ autres domaines de compétences.
 
 Les échanges ont lieu au niveau des secrétariats généraux, des présidences
 et des bureaux.
-
-7
-
-102.111.3
-
 3
 
 Les présidents ou les présidentes décident ensemble s’il convient de
@@ -397,6 +422,21 @@ Décision
 17.09.2014
 17.09.2014
 17.09.2014
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
 
 Entrée en
 vigueur
@@ -409,6 +449,21 @@ vigueur
 01.10.2014
 01.10.2014
 01.10.2014
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Elément
 
@@ -425,6 +480,21 @@ Art. 5 al. 4
 Art. 5 al. 5
 Art. 16 al. 1
 Art. 16 al. 2
+Art. 2 al. 1
+Art. 2 al. 3
+Art. 5 al. 1
+Art. 6 al. 1
+Art. 6 al. 3
+Art. 6 al. 5
+Art. 9 al. 6
+Art. 11 al. 3
+Art. 15 al. 1
+Art. 16 al. 1
+Art. 16 al. 3
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 19
+Art. 19 al. 2
 
 première version
 titre modifié
@@ -435,9 +505,38 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+introduit
 
 16-023
--
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
 
 9
 
@@ -449,42 +548,89 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 1
+Art. 2 al. 3
 Art. 5
+Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 2
 Art. 5 al. 3
 Art. 5 al. 4
 Art. 5 al. 5
+Art. 6 al. 1
+Art. 6 al. 3
+Art. 6 al. 5
+Art. 9 al. 6
+Art. 11 al. 3
+Art. 15 al. 1
+Art. 16 al. 1
 Art. 16 al. 1
 Art. 16 al. 2
+Art. 16 al. 3
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 19
+Art. 19 al. 2
 
 28.03.2007
+25.08.2016
+25.08.2016
+17.09.2014
+17.09.2014
+25.08.2016
 17.09.2014
 17.09.2014
 17.09.2014
 17.09.2014
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
 17.09.2014
+25.08.2016
 17.09.2014
-17.09.2014
-17.09.2014
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
 
 Entrée en
 vigueur
 01.04.2007
+01.09.2016
+01.09.2016
+01.10.2014
+01.10.2014
+01.09.2016
 01.10.2014
 01.10.2014
 01.10.2014
 01.10.2014
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 01.10.2014
+01.09.2016
 01.10.2014
-01.10.2014
-01.10.2014
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -493,6 +639,33 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+introduit
 
 16-023
--
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
