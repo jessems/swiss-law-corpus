@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "414.263.311"
-title: "Besondere Studienordnung für den Bachelor of Arts in Vermittlung von Kunst und Design der Zürcher Hochschule der Künste"
+title: "Besondere Studienordnung für den Bachelor of Arts in Art Education der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2014-09-15"
-source: "https://zh.odat.ch/cc/414.263.311-086.html"
+version: "2016-09-01"
+source: "https://zh.odat.ch/cc/414.263.311-094.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23698"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Besondere Studienordnung für den Bachelor of Arts in Vermittlung von Kunst und Design der Zürcher Hochschule der Künste
+Besondere Studienordnung für den Bachelor of Arts in Art Education der Zürcher Hochschule der Künste[^1]
 
-(vom 26. August 2009)[^1]
+(vom 26. August 2009)[^2]
 
 Die Hochschulleitung,
 
-gestützt auf § 2 Abs. 2 der Allgemeinen Studienordnung der Zürcher Hochschule der Künste (ZHdK) vom 18. Dezember 2007 (ASO)[^2],
+gestützt auf § 2 Abs. 2 der Allgemeinen Studienordnung der Zürcher Hochschule der Künste (ZHdK) vom 18. Dezember 2007 (ASO)[^3],
 
 beschliesst:
 
@@ -24,7 +24,7 @@ beschliesst:
 
 ###### § 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Zulassung zum Studium und die Organisation des Studiums im Studiengang Bachelor of Arts in Vermittlung von Kunst und Design im Departement Kulturanalysen und Vermittlung und gilt für die Vertiefungen:[^3]
+<sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Zulassung zum Studium und die Organisation des Studiums im Studiengang Bachelor of Arts in Art Education im Departement Kulturanalysen und Vermittlung und gilt für die Vertiefungen:[^1]
 
 - a. Bildnerisches Gestalten an Maturitätsschulen,
 - b. Ästhetische Bildung/Soziokultur.
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Die Studierenden werden für Vermittlungstätigkeiten im Bildungs- und Kulturbereich ausgebildet. In den zwei Vertiefungen entwickeln sie Lehr-Lern-Kompetenzen für unterschiedliche Zielgruppen.
 
-<sup>2</sup> Die Studierenden der Vertiefung Bildnerisches Gestalten an Maturitätsschulen werden entsprechend den Vorgaben des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) auf ihre berufliche Tätigkeit vorbereitet. Das Lehrdiplom für Maturitätsschulen, Fachrichtung Bildnerisches Gestalten, wird nach dem konsekutiven Studium im Master of Arts in Art Education, Vertiefung Bilden und Vermitteln, oder einem vergleichbaren Masterstudiengang erlangt.
+<sup>2</sup> Die Studierenden der Vertiefung Bildnerisches Gestalten an Maturitätsschulen werden entsprechend den Vorgaben des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) auf ihre berufliche Tätigkeit vorbereitet. Das Lehrdiplom für Maturitätsschulen, Fachrichtung Bildnerisches Gestalten, wird nach dem konsekutiven Studium im Master of Arts in Art Education, Vertiefung Kunstpädagogik, oder einem vergleichbaren Masterstudiengang erlangt.[^1]
 
 <sup>3</sup> Die Studierenden der Vertiefung Ästhetische Bildung/Soziokultur werden auf die Vermittlung von Kunst, Design und Kultur vorbereitet, insbesondere auf das Anleiten und das Begleiten der Herstellung entsprechender Werke und Produkte.
 
@@ -48,7 +48,7 @@ beschliesst:
 <sup>1</sup> Zum Studium wird zugelassen, wer:
 
 - a. die Zulassungsvoraussetzungen gemäss den Bestimmungen der Fachhochschulgesetzgebung erfüllt,
-- b. [^3] einen positiven Entscheid der fachlichen Eignungsabklärung vorweist,
+- b. [^5] einen positiven Entscheid der fachlichen Eignungsabklärung vorweist,
 - c. nachweist, dass sie oder er über genügend Deutschkenntnisse und, soweit erforderlich, über genügend Englischkenntnisse verfügt, um dem Unterricht folgen zu können.
 
 <sup>2</sup> Zur Vertiefung Bildnerisches Gestalten an Maturitätsschulen wird zugelassen, wer zusätzlich über eine gymnasiale Maturität oder ein EDK-anerkanntes Primarlehrerdiplom verfügt.[^4]
@@ -63,7 +63,7 @@ beschliesst:
 
 # C. Verfahren
 
-###### § 4[^3] Aufnahmeverfahren
+###### § 4[^5] Aufnahmeverfahren
 
 Das gestufte Aufnahmeverfahren besteht aus:
 
@@ -72,7 +72,7 @@ Das gestufte Aufnahmeverfahren besteht aus:
 - c. der fachlichen Eignungsabklärung,
 - d. dem Entscheid über die Zulassung zum Studium.
 
-###### § 5[^3] Zulassung zur fachlichen Eignungsabklärung
+###### § 5[^5] Zulassung zur fachlichen Eignungsabklärung
 
 Zur fachlichen Eignungsabklärung werden Kandidierende zugelassen, welche die unter § 3 Abs. 1 lit. a und c genannten Voraussetzungen erfüllen und folgende Unterlagen eingereicht haben:
 
@@ -82,7 +82,7 @@ Zur fachlichen Eignungsabklärung werden Kandidierende zugelassen, welche die un
 - d. Portfolio,
 - e. Maturitätszeugnis oder andere Zeugnisse gemäss den Bestimmungen der Fachhochschulgesetzgebung.
 
-###### § 6[^3] Fachliche Eignungsabklärung
+###### § 6[^5] Fachliche Eignungsabklärung
 
 <sup>1</sup> Die fachliche Eignungsabklärung findet in einem dreiteiligen Verfahren statt.
 
@@ -98,13 +98,13 @@ Zur fachlichen Eignungsabklärung werden Kandidierende zugelassen, welche die un
 
 ###### § 7 Beurteilungskriterien
 
-Für die fachliche Eignungsabklärung sind insbesondere folgende Kriterien massgebend:[^3]
+Für die fachliche Eignungsabklärung sind insbesondere folgende Kriterien massgebend:[^5]
 
 - a. [^4] gestalterisch-künstlerisches Potenzial,
 - b. ausgeprägtes Interesse an künstlerischen und ästhetischen, sozialen und kulturellen Phänomenen der Gegenwart und deren Vermittlung sowie an wissenschaftlichen und didaktischen Fragestellungen,
 - c. Kommunikationsfähigkeit, pädagogisch-didaktische Eignung, Sozialkompetenz.
 
-###### § 8[^3] Zuständigkeiten und Termine
+###### § 8[^5] Zuständigkeiten und Termine
 
 <sup>1</sup> Für das Aufnahmeverfahren ist die Studiengangsleitung zuständig.
 
@@ -132,7 +132,7 @@ Für die fachliche Eignungsabklärung sind insbesondere folgende Kriterien massg
 
 <sup>6</sup> Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder bei längerem Ausfall einer oder eines Dozierenden durch Unfall oder Krankheit kann eine angekündigte Lehrveranstaltung abgesagt werden. Es besteht kein Anspruch auf Ersatz.
 
-###### § 10[^3] Wahl und Anrechnung der Z-Modul-Lehrangebote
+###### § 10[^5] Wahl und Anrechnung der Z-Modul-Lehrangebote
 
 <sup>1</sup> Die Studierenden müssen im Verlaufe des Studiums 9 ECTS-Punkte in den studiengangsübergreifenden Z-Modulen absolvieren. Die Z-Modul-Lehrveranstaltungen sind inter- und transdisziplinär ausgerichtete Wahlpflichtangebote und finden in der Regel als einwöchige Lehrveranstaltung in der Zwischensemesterzeit statt.
 
@@ -146,9 +146,9 @@ Für die fachliche Eignungsabklärung sind insbesondere folgende Kriterien massg
 
 <sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 180 ECTS-Punkten.
 
-<sup>2</sup> Das Studium in der Vertiefung Bildnerisches Gestalten an Maturitätsschulen umfasst 180 ECTS-Punkte einschliesslich der für das Lehrdiplom für Maturitätsschulen erforderlichen beruflichen Ausbildung. Das Lehrdiplom wird gemäss § 2 Abs. 2 nach dem konsekutiven Masterstudium erlangt.[^5]
+<sup>2</sup> Das Studium in der Vertiefung Bildnerisches Gestalten an Maturitätsschulen umfasst 180 ECTS-Punkte einschliesslich der für das Lehrdiplom für Maturitätsschulen erforderlichen beruflichen Ausbildung. Das Lehrdiplom wird gemäss § 2 Abs. 2 nach dem konsekutiven Masterstudium erlangt.[^6]
 
-<sup>3</sup> Das Studium ist in mindestens sechs bis höchstens zehn Semestern zu absolvieren.[^3]
+<sup>3</sup> Das Studium ist in mindestens sechs bis höchstens zehn Semestern zu absolvieren.[^5]
 
 ###### § 12 Semesterstrukturen
 
@@ -205,7 +205,7 @@ Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
 
 <sup>2</sup> Beim Nachweis gleichwertiger Studienleistungen, die innerhalb vorangegangener abgeschlossener Ausbildungen erbracht wurden, kann der Erlass von Teilen der Ausbildung beantragt werden. Zuständig für den Entscheid ist die Departementsleitung auf Antrag der Studiengangsleitung.
 
-<sup>3</sup> Für die Vertiefung Bildnerisches Gestalten an Maturitätsschulen werden vorgängig erbrachte Studienleistungen gemäss den Grundsätzen der Richtlinien der EDK\* angerechnet.[^5] \* Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschul- und Primarstufe, der Sekundarstufe I, für Maturitätsschulen und für Sonderpädagogik vom 28. Januar 2008.
+<sup>3</sup> Für die Vertiefung Bildnerisches Gestalten an Maturitätsschulen werden vorgängig erbrachte Studienleistungen gemäss den Grundsätzen der Richtlinien der EDK\* angerechnet.[^6] \* Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschul- und Primarstufe, der Sekundarstufe I, für Maturitätsschulen und für Sonderpädagogik vom 28. Januar 2008.
 
 ###### § 18 Unbegründet versäumte Leistungsnachweise
 
@@ -229,7 +229,7 @@ Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
 
 <sup>2</sup> Nicht bestandene Leistungsnachweise sind in der Regel am nächstmöglichen regulären Termin zu wiederholen.
 
-<sup>3</sup> Die Modulverantwortlichen entscheiden, ob bei nicht bestandenen Leistungsnachweisen, für die keine Prüfungen durchgeführt werden, Ersatzleistungsnachweise erbracht werden können und ob diese gleichwertig sind.[^3]
+<sup>3</sup> Die Modulverantwortlichen entscheiden, ob bei nicht bestandenen Leistungsnachweisen, für die keine Prüfungen durchgeführt werden, Ersatzleistungsnachweise erbracht werden können und ob diese gleichwertig sind.[^5]
 
 <sup>4</sup> Die Modulverantwortlichen legen fest, ob und unter welchen Bedingungen nicht erfüllte Leistungsnachweise innerhalb einer festgelegten Frist einmalig nachgebessert werden können.
 
@@ -274,7 +274,7 @@ Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
 
 ###### § 24 Studienberatung
 
-<sup>1</sup> Die Studierenden haben neben der allgemeinen Studienberatung der Hochschule Anspruch auf eine Studienberatung im Departement Kulturanalysen und Vermittlung.[^3]
+<sup>1</sup> Die Studierenden haben neben der allgemeinen Studienberatung der Hochschule Anspruch auf eine Studienberatung im Departement Kulturanalysen und Vermittlung.[^5]
 
 <sup>2</sup> Für diese ist die Studiengangsleitung verantwortlich.
 
@@ -310,18 +310,19 @@ Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Besondere Studienordnung des Studiengangs Bachelor of Arts in Vermittlung von Gestaltung und Kunst vom 6. September 2005 aufgehoben.
 
-###### § 29[^6] Übergangsbestimmung
+###### § 29[^7] Übergangsbestimmung
 
 Studierende, die ihr Studium vor dem Herbstsemester 2013/14 begonnen haben, können es gemäss § 11 Abs. 2 in der Fassung vom 26. August 2009 in höchstens zwölf Semestern absolvieren.
 
-###### § 30[^5] Übergangsbestimmung zur Änderung vom 7. Mai 2014
+###### § 30[^6] Übergangsbestimmung zur Änderung vom 7. Mai 2014
 
 Studierende, die ihr Studium in der Vertiefung Bildnerisches Gestalten an Maturitätsschulen vor dem Herbstsemester 2014/15 aufgenommen haben, schliessen dieses nach § 11 in der Fassung vom 29. August 2012 und dem entsprechenden Ausbildungskonzept ab.
 
-[^1]: OS 64, 597. Vom Fachhochschulrat genehmigt am 29. September 2009.
-[^2]: LS 414.262.
-[^3]: Fassung gemäss B vom 29. August 2012 (OS 67, 582; ABl 2012-10-12). In Kraft seit 1. Februar 2013.
+[^1]: Fassung gemäss B vom 20. Januar 2016 (OS 71, 239; ABl 2016-04-29). In Kraft seit 1. September 2016.
+[^2]: OS 64, 597. Vom Fachhochschulrat genehmigt am 29. September 2009.
+[^3]: LS 414.262.
 [^4]: Fassung gemäss B vom 7. Mai 2014 (OS 69, 337; ABl 2014-06-13). In Kraft seit 15. September 2014.
-[^5]: Eingefügt durch B vom 7. Mai 2014 (OS 69, 337; ABl 2014-06-13). In Kraft seit 15. September 2014.
-[^6]: Eingefügt durch B vom 29. August 2012 (OS 67, 582; ABl 2012-10-12). In Kraft seit 1. Februar 2013.
-[^7]: LS 410.5.
+[^5]: Fassung gemäss B vom 29. August 2012 (OS 67, 582; ABl 2012-10-12). In Kraft seit 1. Februar 2013.
+[^6]: Eingefügt durch B vom 7. Mai 2014 (OS 69, 337; ABl 2014-06-13). In Kraft seit 15. September 2014.
+[^7]: Eingefügt durch B vom 29. August 2012 (OS 67, 582; ABl 2012-10-12). In Kraft seit 1. Februar 2013.
+[^8]: LS 410.5.
