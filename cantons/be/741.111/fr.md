@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.111"
 title: "Kantonale Energieverordnung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107214/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/107218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20307"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur l’énergie (OCEn)
-du 26.10.2011 (état au 01.01.2012)
+du 26.10.2011 (état au 01.09.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 9 de la loi fédérale du 26 juin 1998 sur l’énergie (LEne) 1) ainsi que
@@ -103,10 +103,10 @@ réalisées en fonction du niveau des connaissances techniques.
 
 Sauf disposition contraire de la présente ordonnance, le niveau des
 connaissances techniques correspond aux exigences et aux modes de calcul
-indiqués dans les normes, les recommandations et les aides à l’application en
-vigueur établies par les associations professionnelles, la Conférence des
-directeurs cantonaux de l’énergie et la Conférence des services cantonaux de
-l’énergie.
+indiqués dans les normes, les fiches techniques, les aides à l’application et les
+recommandations en vigueur établies par les associations professionnelles, la
+Conférence des directeurs cantonaux de l’énergie et la Conférence des
+services cantonaux de l’énergie. *
 
 1)
 
@@ -176,20 +176,30 @@ agents énergétiques de réseau qui sont grandes ou importantes.
 Art. 4
 2. Ordre de priorité des agents énergétiques
 1
-Les zones d'approvisionnement prioritaires au sens de l'article 3, alinéa 3,
-lettre f sont déterminées en fonction des critères et dans l'ordre suivants:
+Dans les zones d’approvisionnement prioritaires au sens de l'article 3, alinéa
+3, lettre f, un seul agent énergétique peut en règle générale être déterminé. *
+1. * …
+2. * …
+3. * …
+4. * …
+5. * …
+2
+L’ordre de priorité suivant est applicable: *
 1.
 2.
 3.
 4.
 5.
 
-rejets de chaleur d'origine locale de haute valeur énergétique;
-rejets de chaleur d'origine locale de faible valeur énergétique et chaleur
-de l'environnement d'origine locale;
-agents énergétiques de réseau renouvelables qui existent déjà;
-agents énergétiques renouvelables régionaux;
-chaleur de l'environnement qui n'est pas d'origine locale.
+première priorité: rejets de chaleur d’origine locale de haute valeur
+énergétique;
+deuxième priorité: rejets de chaleur d’origine locale de faible valeur
+énergétique et chaleur de l’environnement d’origine locale;
+troisième priorité: agents énergétiques de réseau renouvelables qui
+existent déjà;
+quatrième priorité: agents énergétiques renouvelables régionaux;
+cinquième priorité: chaleur de l’environnement qui n’est pas d’origine
+locale.
 
 Art. 5
 Plan directeur régional de l’énergie
@@ -213,24 +223,15 @@ L’Office des affaires communales et de l’organisation du territoire consulte
 l’Office de la coordination environnementale et de l’énergie pour la procédure
 d’examen préalable et d’approbation.
 
-2.2 Bonus d’affectation dans le cas des plans d’affectation des
-communes
-Art. 8
-1
-Un bâtiment remplit des exigences en matière d’utilisation de l’énergie
-nettement plus élevées au sens de l’article 14, alinéa 1, lettre a LCEn si
-a
-b
-
-son isolation thermique contre le froid présente des valeurs inférieures de
-30 pour cent aux valeurs limites en vigueur selon les annexes 1 à 3 et si
-50 pour cent au maximum du besoin en chaleur autorisé en matière de
-chauffage et d’eau chaude est couvert par des énergies non
-renouvelables.
-
 5
 
 741.111
+
+2.2 Bonus d’affectation dans le cas des plans d’affectation des
+communes
+Art. 8 *
+
+…
 
 3 Energie de réseau
 Art. 9
@@ -306,10 +307,10 @@ d’affectation, les exigences de l’annexe 1 sont applicables;
 2. pour tous les éléments de construction touchés par une
 transformation ou un changement d’affectation, les exigences de
 l’annexe 2 sont applicables;
-b
-exigence concernant le respect de la performance globale établie sous
-forme de calcul des besoins en chaleur pour le chauffage: les modes de
-calcul et les exigences figurant à l’annexe 3 sont applicables.
+b * exigence concernant le respect de la performance globale établie sous
+forme de calcul des besoins spécifiques en chaleur pour le chauffage et
+de la puissance de chauffage spécifique: les modes de calcul et les
+exigences figurant à l’annexe 3 sont applicables.
 2
 En cas de transformation ou de changement d’affectation, le calcul des
 besoins en chaleur pour le chauffage doit prendre en considération tous les
@@ -335,12 +336,7 @@ Données climatiques
 Les besoins en chaleur pour le chauffage sont déterminés sur la base des
 données climatiques de la station de Berne Liebefeld pour les bâtiments situés
 à moins de 800 m d’altitude, et sur la base de celles de la station d’Adelboden
-pour les bâtiments situés à 800 m d’altitude ou plus. Les valeurs limites
-établies sur la base des valeurs de l’annexe 3 sont valables pour une
-température annuelle moyenne de 8,5 °C. Si la température annuelle moyenne
-de la station augmente de 1° Kelvin, la valeur limite doit être réduite de huit
-pour cent; si elle baisse de 1° Kelvin, la valeur limite doit être augmentée de
-huit pour cent.
+pour les bâtiments situés à 800 m d’altitude ou plus. *
 2
 
 La variation des données climatiques ne doit pas être répercutée sur les
@@ -382,21 +378,20 @@ les constructions mobilières.
 Les exigences en matière d’isolation thermique contre la chaleur au sens de
 l’article 16 ne s’appliquent pas aux
 a
-
-bâtiments autorisés pour trois ans au maximum (bâtiments provisoires);
-
-741.111
 b
-c
+c*
 d
 
-8
-
+bâtiments autorisés pour trois ans au maximum (bâtiments provisoires);
 changements d’affectation, pour autant qu’aucun local touché ne tombe
 dès lors sous le coup de l’article 16, alinéa 1;
 projets pour lesquels un mode de calcul reconnu montre que la
-consommation d’énergie n’augmentera pas;
+consommation d’énergie n’augmentera pas et que le confort est garanti;
 constructions mobilières.
+
+741.111
+
+8
 
 Art. 18
 Serres et halles gonflables chauffées
@@ -439,11 +434,6 @@ chaleur de condensation lorsque leur température de sécurité est inférieure 
 Si, lors du remplacement d’une chaudière, il n’est pas possible techniquement
 d’utiliser la chaleur de condensation, les exigences de l’alinéa 1 ne s’appliquent
 pas.
-
-9
-
-741.111
-
 Art. 21
 Chauffe-eau et accumulateurs
 1
@@ -456,28 +446,33 @@ des accumulateurs de chaleur qui ne doivent pas remplir d’exigences
 Les chauffe-eau seront conçus pour une température de service maximale de
 60 °C. Font exception les chauffe-eau dont la température doit être plus élevée
 pour des raisons d’exploitation ou d’hygiène.
+
+9
+
+741.111
+
 3
 
-L’eau chaude sanitaire des bâtiments d’habitation, des écoles, des
-restaurants, des hôpitaux, des installations sportives et des piscines couvertes
-nouvellement construits (catégories de bâtiments I, II, IV, VI, VIII, XI et XII selon
-la norme SIA 380/1, «L’énergie thermique dans le bâtiment», édition 2009,
-annexe A) et d’autres gros consommateurs d’eau chaude est chauffée au
-moins à 50 pour cent au moyen d’une énergie renouvelable telle que l’énergie
-solaire (capteurs solaires), la géothermie, l’énergie du bois ou d’un chauffage à
-distance ou de rejets de chaleur qui ne peuvent pas être utilisés autrement.
+L’eau chaude des bâtiments d’habitation, des écoles, des restaurants, des
+hôpitaux, des installations sportives et des piscines couvertes nouvellement
+construits (catégories de bâtiments I, II, IV, VI, VIII, XI et XII selon la norme SIA
+380/1, «L’énergie thermique dans le bâtiment», édition 2009, annexe A) et
+d’autres gros consommateurs d’eau chaude est chauffée au moins à 50 pour
+cent au moyen d’une énergie renouvelable telle que l’énergie solaire (capteurs
+solaires), la géothermie, l’énergie du bois ou d’un chauffage à distance ou de
+rejets de chaleur qui ne peuvent pas être utilisés autrement. *
 4
 
 Dans les bâtiments d’habitation, le montage d’un nouveau chauffage
-électrique direct pour l’eau chaude sanitaire n’est autorisé que si,
-a
-b
+électrique direct pour l’eau chaude n’est autorisé que si, *
+a*
+b*
 
-pendant la période de chauffage, l’eau chaude sanitaire est chauffée ou
+pendant la période de chauffage, l’eau chaude est chauffée ou
 préchauffée avec le générateur de chaleur utilisé pour le chauffage des
 locaux, ou
-si elle est chauffée principalement avec des énergies renouvelables ou
-des rejets de chaleur inutilisables autrement.
+si elle est chauffée au moins à 50 pour cent avec des énergies
+renouvelables ou des rejets de chaleur inutilisables autrement.
 
 Art. 22
 Systèmes d’émission de chaleur
@@ -491,11 +486,6 @@ dimensionnement; le chiffre correspondant pour les chauffages au sol est de
 Font exception le chauffage de halles au moyen de panneaux rayonnants, les
 systèmes de chauffage de serres et les autres installations analogues, pour
 autant que la nécessité d’une température de départ plus élevée soit établie.
-
-741.111
-
-10
-
 3
 
 Les locaux chauffés doivent être équipés de dispositifs permettant d’en fixer
@@ -503,7 +493,14 @@ la température ambiante indépendamment les uns des autres et de régler cette
 dernière automatiquement. Font exception les locaux chauffés principalement
 par le sol, les parois ou le plafond, dont les systèmes de chauffage ont une
 inertie thermique élevée et nécessitent une température de départ de 30 °C
-maximum.
+maximum. En pareil cas, il est nécessaire d’installer au moins un dispositif de
+régulation par unité d’habitation ou unité d’occupation, dans un local de
+référence. *
+
+741.111
+
+10
+
 Art. 23
 Isolation thermique
 1
@@ -515,15 +512,10 @@ a
 
 conduites de distribution de chaleur dans les locaux non chauffés ou à
 l’extérieur;
-b
-conduites d’eau chaude dans les locaux non chauffés ou à l’extérieur,
-excepté celles qui alimentent, sans circulation ni ruban chauffant, des
-points de soutirage isolés;
-c
-conduites de circulation d’eau chaude ou conduites d’eau chaude
-équipées d’un ruban chauffant dans les locaux chauffés;
-d
-conduites d’eau chaude allant de l’accumulateur à la nourrice incluse.
+b * tous les éléments du système de distribution d’eau chaude maintenus en
+température dans des locaux chauffés ou non chauffés et à l’extérieur.
+c* …
+d* …
 2
 Les épaisseurs indiquées à l’annexe 5 sont valables pour des températures
 d’exploitation allant jusqu’à 90 °C. En cas de températures d’exploitation plus
@@ -545,11 +537,6 @@ enterrées ne dépasseront pas les valeurs indiquées à l’annexe 6.
 En cas de remplacement d’un générateur de chaleur, les conduites librement
 accessibles seront adaptées pour répondre aux performances requises à
 l’alinéa 1, pour autant que la place disponible soit suffisante.
-
-11
-
-741.111
-
 Art. 24
 Installations de ventilation et de climatisation
 1
@@ -557,6 +544,11 @@ Les installations de ventilation et de climatisation fonctionnant avec de l’ai
 neuf et de l’air rejeté doivent être équipées d’un récupérateur de chaleur ayant
 un indice de récupération de chaleur correspondant au niveau des
 connaissances techniques.
+
+11
+
+741.111
+
 2
 
 Les installations simples d’air repris des locaux chauffés doivent être
@@ -565,7 +557,13 @@ de chaleur, soit d’un dispositif permettant de valoriser la chaleur de l’air
 lorsque le volume d’air repris est de plus de 1000 mètres cubes à l’heure et
 que la durée d’exploitation dépasse 500 heures par an. Plusieurs installations
 simples d’extraction d’air distinctes mais installées dans le même bâtiment sont
-considérées comme une seule installation.
+considérées comme une seule installation. *
+3
+
+Pour les installations simples d’extraction d’air au sens de l’alinéa 2, d’autres
+solutions sont admises si un calcul professionnel de la consommation
+énergétique permet de prouver qu’elles n’entrainent pas de consommation
+supplémentaire. *
 Art. 25
 Vitesses de l’air
 1
@@ -597,12 +595,7 @@ elles sont inévitables du fait de contraintes spécifiques aux locaux.
 Dans des locaux ou groupes de locaux présentant des affectations ou des
 périodes d’exploitation sensiblement différentes, les installations de ventilation
 et de climatisation doivent comporter des dispositifs permettant de les exploiter
-séparément.
-
-741.111
-
-12
-
+séparément. *
 Art. 26
 
 Isolation thermique des installations de ventilation et de
@@ -610,17 +603,15 @@ climatisation
 1
 Les canaux de ventilation, les tuyaux ainsi que les appareils de ventilation et
 de climatisation doivent être protégés contre les transmissions de chaleur
-(perte ou prise de chaleur) en fonction de la conductibilité thermique du
-matériau isolant (coefficient λ) indiquée à l’annexe 7 et de la différence de
-température à la température de dimensionnement.
+(perte ou prise de chaleur) selon l’état de la technique. *
 2
 
-Les épaisseurs de l’isolation peuvent être réduites dans les cas
-d’intersections, de traversées de murs et de dalles, de conduites peu utilisées
-dont les clapets se trouvent à l’intérieur de l’enveloppe thermique, et de
-problèmes d’espaces survenant lors de la remise à neuf, de la réparation ou du
-remplacement d’une installation, lorsque le respect des valeurs figurant à
-l’annexe 7 ne peut raisonnablement être exigé.
+…*
+
+741.111
+
+12
+
 Art. 27
 Refroidissement, humidification et déshumidification
 1
@@ -650,11 +641,6 @@ disposition n’est pas applicable aux bâtiments d’habitation.
 Eclairage: s’il est démontré que la valeur cible de la puissance spécifique
 pour l’éclairage (pLi) est respectée, il est possible de renoncer à prouver le
 respect de la valeur limite des besoins annuels en électricité pour l’éclairage.
-
-13
-
-741.111
-
 3
 
 Ventilation: s’il est démontré que la valeur limite de la puissance spécifique
@@ -670,6 +656,79 @@ watts par mètre carré pour une nouvelle installation, ou inférieure ou égale
 douze watts par mètre carré pour une installation mise à neuf ou réparée, il est
 possible de renoncer à justifier le respect de la valeur limite des besoins
 annuels en électricité pour la ventilation et la climatisation.
+
+13
+
+741.111
+
+Art. 28a * Installations de domotique pour les nouveaux bâtiments
+1
+Les nouveaux bâtiments des catégories III à XII selon la norme SIA 380/1
+«L’énergie thermique dans le bâtiment», édition 2009, annexe A, comportant
+au moins 5000 mètres carrés de surface de référence énergétique doivent être
+équipés d’installations de domotique.
+2
+
+Les installations de domotique doivent assurer les fonctionnalités de
+surveillance suivantes:
+a
+
+saisie des données relatives à la consommation d’énergie, par agent
+énergétique principal,
+b
+détermination des coefficients de performance énergétique des pompes à
+chaleur et des machines frigorifiques,
+c
+détermination des coefficients de performance énergétique des
+récupérations de chaleur et des utilisations des rejets thermiques,
+d
+enregistrement des durées d’exploitation des composants principaux
+assurant la production et la distribution de chaleur, du froid et de l’air,
+e
+saisie des principales températures de départ et de retour, de la
+température de certains locaux représentatifs, ainsi que de la température
+extérieure.
+3
+Les données collectées selon l’alinéa 2 doivent être représentées de façon
+agréable et facile à comprendre. Elles doivent contenir des indications pour les
+périodes suivantes:
+a
+b
+c
+
+année,
+mois ou semaine et
+jour; les données doivent être collectées au moins sur une période durant
+l’utilisation du bâtiment et une période hors de son utilisation.
+
+Art. 28b * Optimisation de l’exploitation
+1
+L’exploitation des installations techniques doit être optimisée au cours des
+trois années qui suivent la mise en service, puis tous les cinq ans.
+2
+
+L’obligation d’optimiser l’exploitation est applicable aux bâtiments des
+catégories III à XII selon la norme SIA 380/1 «L’énergie thermique dans le
+bâtiment», édition 2009, annexe A, dont la consommation d’électricité est
+supérieure à 200'000 kilowattheures par an.
+
+741.111
+
+14
+
+3
+
+L’optimisation d’une exploitation implique le contrôle des valeurs de consigne
+et d’utilisation des installations de chauffage, de ventilation, de climatisation, de
+réfrigération, des installations sanitaires, ainsi que des systèmes électriques et
+des dispositifs d’automation. Si nécessaire, les installations doivent être
+réinitialisées.
+4
+
+L’exécution de l’optimisation de l’exploitation doit faire l’objet d’un rapport qui
+devra également contenir une indication concernant l’évolution de la
+consommation d’énergie. Ce rapport doit être conservé durant dix ans. Sur
+demande, il doit être présenté aux autorités compétentes.
 Art. 29
 Bâtiments ou unités d’habitation occupés par intermittence
 1
@@ -688,54 +747,57 @@ que par intermittence.
 4.1.3 Part maximale des énergies non renouvelables dans le cas des
 nouveaux bâtiments
 Art. 30
-Besoins en chaleur
+Besoin en énergie pondéré *
 1
-Dans le cas des nouveaux bâtiments, les besoins en chaleur admissibles
-pour le chauffage et la production d’eau chaude peuvent être couverts au
-maximum à 80 pour cent par des énergies non renouvelables.
+Concernant les nouveaux bâtiments, les valeurs limites figurant à l’annexe 7
+sont applicables à la couverture du besoin en énergie pondéré pour le
+chauffage, la production d’eau chaude, la ventilation et la climatisation. *
 2
 
+Les exigences doivent être remplies au moyen de mesures prises sur le
+site. *
+a* …
+b* …
+3
 Les exigences de l’alinéa 1 ne s’appliquent pas aux agrandissements de
 bâtiments considérés comme de nouvelles constructions au sens de l’article 1,
-alinéa 2, dont la surface de référence énergétique
+alinéa 2, dont la surface de référence énergétique *
 a
-b
 
 est inférieure à 50 mètres carrés ou
+
+15
+
+741.111
+
+b
+
 représente au maximum 20 pour cent de la surface de référence
 énergétique de la partie existante du bâtiment sans pour autant dépasser
 1000 mètres carrés.
 
-741.111
-
-14
-
 Art. 31
-Calcul justificatif
+Règles de calcul *
 1
-Pour les nouveaux bâtiments, les besoins en chaleur admissibles
-correspondent à la somme de la valeur limite des besoins spécifiques en
-chaleur pour le chauffage au sens de l’article 14, alinéa 1, lettre b et des
-besoins en chaleur pour la production d’eau chaude déterminés en fonction
-des conditions normales d’utilisation au sens de la norme SIA 380/1
-(«L’énergie thermique dans le bâtiment », édition 2009).
+Le calcul du besoin en énergie pondéré pour le chauffage, la production d’eau
+chaude, la ventilation et la climatisation est régi par l’annexe 7. *
 2
 
-Dans le calcul des besoins en chaleur admissibles pour le chauffage et l’eau
-chaude, l’électricité est pondérée par un facteur deux.
+L’électricité issue d’une propre production n’est pas prise en compte dans le
+calcul du besoin en énergie pondéré, sauf si elle provient d’installations de
+couplage chaleur-force. *
 3
 
-Dans les bâtiments équipés d’installations de ventilation mécaniques, le
-calcul des besoins en chaleur pour le chauffage peut s’effectuer en fonction
-des besoins en énergie effectifs pour la ventilation en incluant l’énergie
-nécessaire au transport de l’air. Le débit d’air neuf nécessaire du point de vue
-de l’hygiène doit être garanti.
+Pour la pondération des agents énergétiques, les facteurs de pondération
+nationaux selon l’annexe 8 sont applicables. *
 Art. 32
-Justification à l’aide de solutions standard
+Justification à l’aide de combinaisons de solutions standard *
 1
-L’exigence indiquée à l’article 30, alinéa 1 peut être prouvée et remplie par la
-mise en œuvre, dans les règles de l’art, d’une des solutions standard figurant à
-l’annexe 8.
+Pour les bâtiments des catégories I et II selon la norme SIA 380/1 «L’énergie
+thermique dans le bâtiment», édition 2009, annexe A, les exigences indiquées
+à l’article 30, alinéa 1 peuvent être prouvées et remplies par la mise en œuvre,
+dans les règles de l’art, d’une des combinaisons de solutions standard figurant
+à l’annexe 9. *
 
 4.1.4 Décompte individuel des frais de chauffage et d’eau chaude
 Art. 33
@@ -758,9 +820,9 @@ thermique (coefficient U) admissible de l’élément de construction séparant 
 système d’émission de chaleur de l’unité d’occupation adjacente est de
 0,7W/m²K au maximum.
 
-15
-
 741.111
+
+16
 
 3
 
@@ -772,8 +834,8 @@ bâtiments est transformée pour répondre aux exigences minimales.
 Art. 34
 Décompte
 1
-Seuls les appareils reconnus conformes par l’Office fédéral de métrologie
-peuvent servir à l’établissement des décomptes.
+Seuls les appareils reconnus conformes par l’Institut fédéral de métrologie
+(METAS) peuvent servir à l’établissement des décomptes. *
 2
 
 La clé de répartition des frais doit respecter les principes formulés dans le
@@ -784,14 +846,13 @@ Exemption
 L’obligation d’installer des appareils de mesure de la consommation et
 l’obligation d’établir un décompte ne s’appliquent pas
 a
-b
+b*
 
 aux bâtiments ni aux groupes de bâtiments auxquels moins de cinq unités
 d’occupation sont raccordées;
 aux installations de chauffage dont la puissance installée (y compris celle
 nécessaire à la production d’eau chaude) ne dépasse pas 20 watts par
-mètre carré de surface de référence énergétique (p. ex. nouveaux
-bâtiments Minergie).
+mètre carré de surface de référence énergétique.
 
 4.1.5 Autres dérogations aux exigences minimales
 Art. 36
@@ -808,11 +869,6 @@ d’électricité
 Il est admissible de construire des installations de production d’électricité à
 utiliser en situation d’urgence et de les exploiter pour des essais ne dépassant
 pas 50 heures par an sans utiliser la chaleur générée par leur exploitation.
-
-741.111
-
-16
-
 Art. 38
 Chauffages électriques fixes à résistances
 1
@@ -822,12 +878,19 @@ a
 
 aux postes de travail individuels situés dans un local non chauffé ou
 insuffisamment chauffé ni
+
+17
+
+741.111
+
 b
+
 aux chauffages de secours au sens des alinéas 2 et 3.
-2
 Dans les cas de pompes à chaleur, des chauffages de secours peuvent être
 utilisés lorsque la température extérieure est inférieure à la température
 servant au dimensionnement.
+2
+
 3
 
 Dans les cas de chauffages à bois alimentés manuellement, l’utilisation de
@@ -863,9 +926,9 @@ sont entièrement rénovés, ils doivent respecter au minimum les exigences du
 standard Minergie conformément au Règlement d’utilisation de la marque
 MINERGIE® du 18 décembre 2009, version de janvier 2010.
 
-17
-
 741.111
+
+18
 
 4.3 Gros consommateurs
 Art. 41
@@ -903,7 +966,7 @@ Exemption
 Durant la période de validité du contrat, les gros consommateurs peuvent être
 exemptés des dispositions suivantes de la LCEn et de la présente ordonnance:
 a
-b
+b*
 c
 d
 e
@@ -915,7 +978,7 @@ k
 l
 
 article 40, alinéa 2 LCEn (chauffages électriques fixes à résistances),
-article 42, alinéa 2 LCEn (part maximale des énergies non renouvelables),
+…
 article 44, alinéa 2 LCEn (utilisation des rejets de chaleur),
 article 46 LCEn (utilisation de chaleur par des installations de production
 d’électricité fonctionnant aux combustibles renouvelables gazeux),
@@ -929,18 +992,24 @@ article 22 OCEn (émission de chaleur),
 article 24, alinéa 2 OCEn (installations de ventilation et de climatisation),
 article 25 OCEn (vitesses de l’air),
 
-741.111
-m
-n
-o
+19
 
-18
+741.111
+
+m
 
 article 26 OCEn (isolation thermique des installations de ventilation et de
 climatisation),
 article 27 OCEn (installations de refroidissement, d’humidification ou de
 déshumidification),
-article 28 OCEn (valeurs limites des besoins en électricité).
+article 28 OCEn (valeurs limites des besoins en électricité),
+article 28b OCEn (optimisation de l’exploitation),
+article 30 OCEn (besoin en énergie pondéré).
+
+n
+o*
+p*
+q*
 
 5 Encouragement
 5.1 Subventions cantonales
@@ -977,20 +1046,19 @@ physiques peuvent bénéficier des subventions cantonales.
 
 Aucune subvention n’est accordée pour les bâtiments et installations qui sont
 entièrement ou majoritairement propriété de la Confédération ou du canton.
-
 1)
 
 RSB 706.111
 
-19
-
 741.111
+
+20
 
 Art. 47
 Forme et contenu des demandes
 1
 Les demandes de subventions cantonales doivent être déposées sous forme
-écrite.
+écrite ou transmises par voie électronique. *
 2
 
 Les demandes d’aides financières au sens des articles 56, alinéa 1, 58 et 59
@@ -1034,9 +1102,9 @@ complet.
 Les aides financières sont versées en fonction des ressources financières
 disponibles.
 
-741.111
+21
 
-20
+741.111
 
 5.1.3 Information, perfectionnement et centres de conseil en énergie
 Art. 51
@@ -1093,9 +1161,9 @@ mandat séparent clairement cette activité de leurs autres activités.
 Ils assurent une disponibilité régulière au moins deux demi-journées par
 semaine et communiquent leurs horaires d’une manière appropriée.
 
-21
-
 741.111
+
+22
 
 4
 
@@ -1145,9 +1213,9 @@ renouvelables ou des rejets de chaleur, ou pour l’amélioration de l’efficac
 énergétique se composent des coûts de planification, de livraison et
 d’exécution.
 
-741.111
+23
 
-22
+741.111
 
 Art. 58
 Bâtiments particulièrement efficaces sur le plan énergétique
@@ -1201,9 +1269,9 @@ alinéa 2, 20, alinéa 2, 30, alinéa 2, 35 et 36 à 39, doit prouver que ces
 conditions sont remplies dans le cadre de la procédure d’octroi du permis de
 construire.
 
-23
-
 741.111
+
+24
 
 Art. 63
 Allègements
@@ -1260,25 +1328,105 @@ La présente ordonnance entre en vigueur le 1er janvier 2012.
 RSB 706.111
 RSB 721.3
 
-741.111
+25
 Berne, le 26 octobre 2011
 
-24
+741.111
 Au nom du Conseil-exécutif,
 le président: Pulver
 le chancelier: Nuspliger
 
-25
-
 741.111
+
+26
 
 Tableau des modifications par date de décision
 Décision
 26.10.2011
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
 
 Entrée en
 vigueur
 01.01.2012
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Elément
 
@@ -1287,14 +1435,220 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 2 al. 2
+Art. 4 al. 1
+Art. 4 al. 1, 1.
+Art. 4 al. 1, 2.
+Art. 4 al. 1, 3.
+Art. 4 al. 1, 4.
+Art. 4 al. 1, 5.
+Art. 4 al. 2
+Art. 8
+Art. 14 al. 1, b
+Art. 15 al. 1
+Art. 17 al. 2, c
+Art. 21 al. 3
+Art. 21 al. 4
+Art. 21 al. 4, a
+Art. 21 al. 4, b
+Art. 22 al. 3
+Art. 23 al. 1, b
+Art. 23 al. 1, c
+Art. 23 al. 1, d
+Art. 24 al. 2
+Art. 24 al. 3
+Art. 25 al. 3
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 28a
+Art. 28b
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 2, a
+Art. 30 al. 2, b
+Art. 30 al. 3
+Art. 31
+Art. 31 al. 1
+Art. 31 al. 2
+Art. 31 al. 3
+Art. 32
+Art. 32 al. 1
+Art. 34 al. 1
 
 première version
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+modifié
+modifié
+abrogé
+introduit
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
 
 11-126
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+
+27
+Décision
+
+741.111
+Elément
+
+Modification
+
+Référence ROB
+
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+
+Entrée en
+vigueur
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+
+Art. 35 al. 1, b
+Art. 42 al. 1, b
+Art. 42 al. 1, o
+Art. 42 al. 1, p
+Art. 42 al. 1, q
+Art. 47 al. 1
+Annexe 1
+Annexe 2
+Annexe 3
+Annexe 7
+
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+
+18.05.2016
+
+01.09.2016
+
+Annexe 8
+
+18.05.2016
+
+01.09.2016
+
+Annexe 9
+
+modifié
+abrogé
+modifié
+introduit
+introduit
+modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Titre et contenu
+modifiés
+introduit
+
+16-037
+16-037
 
 741.111
 
-26
+28
 
 Tableau des modifications par disposition
 Elément
@@ -1302,166 +1656,441 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 2
+Art. 4 al. 1
+Art. 4 al. 1, 1.
+Art. 4 al. 1, 2.
+Art. 4 al. 1, 3.
+Art. 4 al. 1, 4.
+Art. 4 al. 1, 5.
+Art. 4 al. 2
+Art. 8
+Art. 14 al. 1, b
+Art. 15 al. 1
+Art. 17 al. 2, c
+Art. 21 al. 3
+Art. 21 al. 4
+Art. 21 al. 4, a
+Art. 21 al. 4, b
+Art. 22 al. 3
+Art. 23 al. 1, b
+Art. 23 al. 1, c
+Art. 23 al. 1, d
+Art. 24 al. 2
+Art. 24 al. 3
+Art. 25 al. 3
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 28a
+Art. 28b
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 2, a
+Art. 30 al. 2, b
+Art. 30 al. 3
+Art. 31
+Art. 31 al. 1
+Art. 31 al. 2
+Art. 31 al. 3
+Art. 32
+Art. 32 al. 1
+Art. 34 al. 1
 
 26.10.2011
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
 
 Entrée en
 vigueur
 01.01.2012
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+modifié
+modifié
+abrogé
+introduit
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
 
 11-126
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+
+29
+
+741.111
+
+Elément
+
+Décision
+
+Art. 35 al. 1, b
+Art. 42 al. 1, b
+Art. 42 al. 1, o
+Art. 42 al. 1, p
+Art. 42 al. 1, q
+Art. 47 al. 1
+Annexe 1
+Annexe 2
+Annexe 3
+Annexe 7
+
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+
+Entrée en
+vigueur
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+
+Annexe 8
+
+18.05.2016
+
+01.09.2016
+
+Annexe 9
+
+18.05.2016
+
+01.09.2016
+
+Modification
+
+Référence ROB
+
+modifié
+abrogé
+modifié
+introduit
+introduit
+modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Titre et contenu
+modifiés
+introduit
+
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
 
 1
 
 741.111-A1
 
 Annexe 1 à l’article 14, alinéa 1, lettre a, chiffre 1
-(état au 01.01.2012)
+(état au 01.09.2016)
 
-Valeurs limites du coefficient de transmission thermique pour les
-nouveaux bâtiments
-Valeur limite Uli en W/(m2K)
-avec justificatif des ponts thermiques
-Emplacement de Contre l’extérieur
-Contre des lol’élément de ou enterré à moins caux non chaufconstruction de 2 m
-fés ou enterré à
-plus de 2 m
+Valeurs limites pour les nouveaux bâtiments et les nouveaux
+éléments de construction
 
-Elément de
-construction
-Elément opaque
-toit, plafond,
-mur, sol
-Elément opaque avec système
-de chauffage intégré
-Fenêtre, porte vitrée ou porte
-Fenêtre avec corps de chauffe
-en applique
-Porte de plus de 6 m2
-Caisson de stores
+2
 
-Valeur limite Uli en W/(m2K)
-sans justificatif des ponts thermiques
-Contre l’extérieur
-Contre des loou enterré à moins caux non chaufde 2 m
-fés ou enterré à
-plus de 2 m
+Valeurs limites Uli [en W/(m K)]
+Eléments d’enveloppe contre
 
-0,20
+l’extérieur ou enterrés
+à moins de 2 m
 
-0,25
-0,28
+locaux non chauffés
+ou enterrés à plus de
+2m
 
-0,17
-
-0,20
-
-0,25
+Eléments opaques (toit, plafond, mur, sol)
 
 0,17
 
 0,25
 
-1,3
-
-1,6
-
-1,3
-
-1,6
+Fenêtres, portes vitrées
 
 1,0
 
 1,3
 
-1,0
+Portes
 
-1,3
+1,2
 
-1,7
-0,50
-
-2,0
-0,50
+1,5
 
 1,7
-0,50
 
 2,0
+
 0,50
 
-Coefficient linéique de transmission thermique 
-Type 1: Partie saillante telle que balcon ou avant-toit
-Type 2: Interruption de l’isolation thermique par des parois, des dalles ou des plafonds
-Type 3: Interruption de l’enveloppe isolante vers les arêtes horizontales ou verticales
-Type 5: Appui de fenêtre contre mur
-Coefficient ponctuel de transmission thermique 
+0,50
 
-0,25
+Elément
+
+Portes à partir de 6 m
+Caissons de stores
+
+2
+
+Coefficient linéique de transmission thermique Ψ
 
 Valeur limite
-W/(m·K)
+[W/(mK)]
+
+Type 1: parties saillantes, telle que balcon ou avant-toit
+
 0,30
+
+Type 2: interruption de l’isolation thermique par des
+parois, des dalles ou des plafonds
+
 0,20
+
+Type 3: interruption de l’enveloppe isolante vers les
+arêtes horizontales ou verticales
+
 0,20
+
+2
+
+741.111-A1
+
+Coefficient linéique de transmission thermique Ψ
+Type 5: appui de fenêtre contre mur
+
+Valeur limite
+[W/(mK)]
 0,10
-Valeur limite
-W/K
-0,30
 
+Coefficient ponctuel de transmission thermique χ
 Elément ponctuel traversant l’isolation thermique
+
 2
 
-Coefficient U = coefficient de transmission thermique (W/m K)
-2
-Uli = valeur limite du coefficient U (W/m K)
- = coefficient linéique de transmission thermique (W/mK)
+Uli = valeur limite de la valeur U (en W/m K)
+Ψ = coefficient linéique de transmission thermique (en W/mK)
+
+Valeur limite
+[W/K]
+0,30
 
 1
 
 741.111-A2
 
 Annexe 2 à l’article 14, alinéa 1, lettre a, chiffre 2
-(état au 01.01.2012)
+(état au 01.09.2016)
 
-Valeurs limites du coefficient de transmission thermique pour les
-transformations et les changements d’affectation
-Valeur limite Uli en W/(m2K)
-Emplacement de l’élément Contre l’extérieur ou enterré Contre des locaux non
-de construction à moins de 2 m
-chauffés
-ou enterré à plus de 2 m
-
+Valeurs limites pour les éléments de construction lors de
+transformations ou de changements d’affectation
+Valeurs limites Uli [en W/(m2K)]
 Elément
-de construction
-Elément opaque
-toit, plafond,
-mur, sol
-Elément opaque avec système de chauffage intégré
-Fenêtre, porte vitrée ou porte
-Fenêtre avec corps de chauffe en applique
-Porte de plus de 6 m2
-Caisson de stores
+
+Eléments d’enveloppe contre
+
+Eléments opaques (toit, plafond,
+mur, sol)
+Fenêtres, portes vitrées
+Portes
+Portes à partir de 6 m2
+Caissons de stores
+
+l’extérieur ou enterrés à moins de 2 m
+
+locaux non chauffés
+ou enterrés à plus de
+2m
 
 0,25
-0,25
-0,25
-1,3
 1,0
+1,2
 1,7
 0,50
 
 0,28
-0,30
-0,28
-1,6
 1,3
+1,5
 2,0
 0,50
 
@@ -1470,87 +2099,122 @@ Caisson de stores
 741.111-A3
 
 Annexe 3 à l’article 14, alinéa 1, lettre b
-(état au 01.01.2012)
+(état au 01.09.2016)
 
-Valeurs limites des besoins annuels en chaleur pour le chauffage
-s’agissant des nouveaux bâtiments, des transformations et des
-changements d’affectation
-Valeurs limites des besoins annuels en chaleur (pour une température annuelle moyenne
-de 8,5 °C)
-Catégorie de bâtiment
-
-I
-II
-III
-IV
-V
-VI
-VII
-VIII
-IX
-X
-XI
-XII
-
-Habitat collectif
-Habitat individuel
-Bâtiment administratif
-Ecole
-Bâtiment commercial
-Restaurant
-Lieu de rassemblement
-Hôpital
-Industrie
-Entrepôt
-Installation sportive
-Piscine couverte
+Valeurs limites des besoins en chaleur annuels pour le chauffage
+des nouveaux bâtiments, des bâtiments transformés ou changeant
+d’affectation
+Catégorie d’ouvrages
 
 Valeur limite pour les nouveaux bâtiments
 Qh,li0
-Qh,li
-MJ/m2
-MJ/m2
-55
-65
-65
-70
-50
-95
-95
-80
-60
-60
-75
-70
+Ph, li
+∆Qh,li
+2
+2
+kWh/m a kWh/m a W/m2
 
-65
-65
-85
-70
-65
-75
-75
-80
-70
-70
-70
-90
+I
+II
 
-Valeur limite pour les transformations
-ou les changements d’affectation
-Qh,li_transformations/changements
+habitat collectif
+habitat individuel
+III administration
+IV écoles
+V commerce
+VI restauration
+VII lieux de rassemblement
+VIII hôpitaux
+IX industrie
+X dépôts
+XI installations
+sportives
+XII piscines couvertes
+
+14
+
+16
+
+20
+
+16
+16
+18
+13
+24
+24
+
+16
+21
+18
+16
+19
+19
+
+25
+25
+20
+–
+–
+–
+
+20
+15
+15
+
+20
+18
+18
+
+–
+–
+–
+
+19
+
+18
+
+–
+
+19
+
+25
+
+–
+
+Valeur limite pour les
+transformations ou les
+changements
+d’affectation
+Qh,li_transformations / chang.
 d’affectation
 
-MJ/m2
+kWh/m2 a
 
-1,25 * Qh,li_nouveaux bâtiments
+1, 5 * Qh,li_nouveaux bâtiments
 
 2
 
-Qh,li0 = valeur de base pour les besoins en chaleur pour le chauffage (MJ/m )
-Qh,li = facteur d’accroissement pour la détermination de la valeur limite des besoins en chaleur pour le
+741.111-A3
+
+Les valeurs limites des besoins en chaleur annuels (Qh,li) sont applicables pour
+une température moyenne annuelle de +8,5° C. Les valeurs limites pour la
+puissance de chauffage spécifique (Ph,li) sont applicables pour une température
+de dimensionnement de -8°C.
+Si la température annuelle moyenne de la station selon l’article 15, alinéa 1
+augmente de 1°Kelvin, la valeur limite Qh,li doit être réduite de huit pour cent; si
+elle baisse de 1°Kelvin, la valeur limite doit être augmentée de huit pour cent.
+L’adaptation de la valeur limite pour la puissance de chauffage spécifique (Ph,li)
+est fonction de l’écart par rapport à une température de dimensionnement
+de -8°C.
 2
-chauffage (MJ/m )
+
+Qh,li0 = besoins en chaleur pour le chauffage (valeur de base) [en kWh/m ]
+∆Qh,li = facteur d’accroissement pour la détermination de la valeur limite des
+2
+besoins en chaleur pour le chauffage (en kWh/m )
+2
+Ph,li = valeur limite pour la puissance de chauffage spécifique (en W/m )
 
 1
 
@@ -1741,90 +2405,311 @@ Valeur UC = coefficient de transmission thermique de conduites (W/mK)
 
 741.111-A7
 
-Annexe 7 à l’article 26, alinéa 1
-(au 01.01.2012)
+Annexe 7 à l’article 30, alinéa 1
+(état au 01.09.2016)
 
-Epaisseur minimale de l’isolation pour les canaux de ventilation,
-les tuyaux et les appareils de ventilation et de climatisation
-Différence de température en K à la valeur de
-dimensionnement
-Epaisseur d’isolation en mm
-pour  > 0,03 W/mK jusqu’à   0,05 W/mK
+Les besoins en énergie annuels pondérés pour le chauffage, la
+production d’eau chaude, la ventilation et la climatisation dans les
+nouveaux bâtiments ne doivent pas dépasser les valeurs cidessous.
+Catégorie d’ouvrages
+I
+II
+III
+IV
+V
+VI
+VII
+VIII
+IX
+X
+XI
+XII
 
-5
+habitat collectif
+habitat individuel
+administration
+écoles
+commerce
+restauration
+lieux de rassemblement
+hôpitaux
+industrie
+dépôts
+installations sportives
+piscines couvertes
 
-10
+Valeur limite pour les nouveaux bâtiments
+Ehwlk en [kWh/m² a]
+35
+35
+40
+35
+40
+45
+40
+70
+20
+20
+25
+Pas d’exigence pour Ehwlk
 
-15 ou plus
+Ehwlk = besoins en énergie pondérés pour le chauffage, la production d’eau
+chaude, la ventilation et la climatisation
 
-30
+2
 
-60
+741.111-A7
 
-100
+Calcul des besoins en énergie annuels pondérés pour le chauffage, la
+production d’eau chaude, la ventilation et la climatisation:
+
+Pour calculer les besoins en énergie annuels pondérés pour le chauffage, la
+production d’eau chaude, la ventilation et la climatisation, on divise les besoins
+en chaleur pour le chauffage (Qh,eff) et pour l’eau chaude (QWW) par le rendement (η) de l’appareil de chauffage choisi. Le résultat est multiplié par le facteur
+de pondération (g) de l’agent énergétique utilisé. Au résultat de la multiplication,
+on additionne la dépense d’électricité pour la ventilation et la climatisation (ELK)
+également multipliée par le facteur de pondération (g).
+Formule de calcul:
+Ehwlk (en kWh/m²) =
+
+Qη, eff
+Qww
+• g+
+• g + ELK ● g
+η
+η
 
 1
 
 741.111-A8
 
-Annexe 8 à l’article 32
-(au 01.01.2012)
+Annexe 8 à l’article 31, alinéa 3
+(état au 01.09.2016)
 
-Justification à l’aide de solutions standards
-L’exigence requise est considérée comme respectée si le projet répond à l’une des solutions standard ci-dessous et que celle-ci est réalisée dans les règles de l’art:
-1 Isolation thermique renforcée
-2
-– Coefficient U des éléments de construction opaques contre l’ex-térieur ≤ 0,12 W/m K,
-2
-K
-coefficient U des fenêtres ≤ 1,0 W/m
-2 Isolation thermique renforcée, aération douce
-2
-– Coefficient U des éléments de construction opaques contre l’extérieur ≤ 0,15 W/m K,
-2
-coefficient U des fenêtres ≤ 1,0 W/m K
-– Aération douce avec air fourni, air repris et récupérateur de chaleur
-3 Isolation thermique renforcée, installation solaire
-2
-– Coefficient U des éléments de construction opaques contre l’extérieur ≤ 0,15 W/m K,
-2
-coefficient U des fenêtres ≤ 1,0 W/m K
-– Capteurs solaires pour la production d’eau chaude, dont la surface représente au
-moins deux pour cent de la surface de référence énergétique (la surface des capteurs
-solaires correspond à la surface d’absorbeurs vitrés sélectifs)
-4 Chauffage au bois, installation solaire
-– Chauffage au bois pour le chauffage
-– Capteurs solaires pour la production d’eau chaude, dont la surface représente au
-moins deux pour cent de la surface de référence énergétique (la surface des capteurs
-solaires correspond à la surface d’absorbeurs vitrés sélectifs)
-5 Chauffage automatique au bois
-– Chauffage automatique au bois pour le chauffage et la production d’eau chaude toute
-l’année (p. ex. chauffage aux «pellets»)
-6 Pompe à chaleur avec sondes géothermiques ou équipée d’un échangeur eau/eau
-– Pompe à chaleur saumure/eau alimentée à l’électricité avec sondes géothermiques
-ou pompe à chaleur eau/eau avec eaux souterraines ou superficielles comme source
-de chaleur, pour le chauffage et la production d’eau chaude toute l’année
+Facteurs de pondération nationaux
+Agent énergétique
+
+Facteur de pondération national
+
+Electricité
+
+2,0
+
+Mazout, gaz, charbon
+
+1,0
+
+Biomasse (bois, biogaz, gaz
+d’épuration)
+
+0,5
+
+Chaleur à distance (y c. rejets de chaleur de UIOM, STEP, industrie):
+part de chaleur fossile
+≤ 25 %
+≤ 50 %
+≤ 75 %
+> 75 %
+
+0,4
+0,6
+0,8
+1,0
+
+Soleil, chaleur ambiante, géothermie
+
+0
+
+1
+
+741.111-A9
+
+Annexe 9 à l’article 32, alinéa 1
+(état au 01.09.2016)
+
+Justification à l’aide de combinaisons de solutions standard
+
+Producteur de chaleur à combustibles fossiles
+
+G
+
+Pompe à chaleur à gaz
+
+F
+
+Chaudières à bûches
+
+E
+
+
+
+
+
+
+
+
+
+–
+
+–
+
+–
+
+()
+
+()
+
+()
+
+()
+
+
+
+–
+
+–
+
+0,15 W/m2K
+1,00 W/m2K
+
+
+
+
+
+
+
+–
+
+–
+
+–
+
+–
+
+0,15 W/m2K
+0,80 W/m2K
+
+()
+
+()
+
+()
+
+
+
+–
+
+–
+
+–
+
+()
+
+()
+
+()
+
+()
+
+()
+
+
+
+–
+
+Enveloppe du bâtiment
+
+Exigences:
+
+Eléments de construction opaques
+contre l’extérieur
+1 Fenêtres
+
+0,17 W/m2K
+1,00 W/m2K
+
+Ventilation contrôlée
+Eléments de construction opaques
+contre l’extérieur
+Fenêtres
+
+0,17 W/m2K
+1,00 W/m2K
 
 2
 
-741.111-A8
+D
 
-7 Pompe à chaleur utilisant l’air neuf
-– Pompe à chaleur air neuf/eau alimentée à l’électricité, pour le chauffage et la production d’eau chaude toute l’année. La pompe à chaleur doit être dimensionnée de manière que sa puissance thermique puisse couvrir les besoins en chaleur (chauffage et
-production d’eau chaude) pour tout le bâtiment sans appoint électrique; la température de départ maximale pour le chauffage est de 35 °C
-8 Aération douce et installation solaire
-– Aération douce avec air fourni, air repris et récupérateur de chaleur
-– Capteurs solaires pour le chauffage et la production d’eau chaude, dont la surface
-représente au moins cinq pour cent de la surface de référence énergétique (la surface des capteurs solaires correspond à la surface d’absorbeurs vitrés sélectifs)
-9 Installation solaire
-– Capteurs solaires pour le chauffage et la production d’eau chaude d’au moins sept
-pour cent de la surface de référence énergétique (la surface des capteurs solaires
-correspond à la surface d’absorbeurs vitrés sélectifs)
-10 Rejets de chaleur
-– Utilisation des rejets de chaleur (p. ex. chauffage à distance provenant d’une UIOM,
-d’une STEP ou d’une industrie) pour le chauffage et la production d’eau chaude
-toute l’année
-11 Couplage chaleur-force
-– Installations de couplage chaleur-force avec un rendement électrique d’au
-moins 30 pour cent pour au moins 70 pour cent des besoins en chaleur pour le
-chauffage et la production d’eau chaude
+Pompe à chaleur électrique utilisant l’air extérieur
+
+C
+Chaleur à distance d’usines d’incinération des ordures ménagères, de stations d’épuration des eaux
+usées ou d’énergies renouvelables
+
+B
+
+Chauffage au bois automatique
+
+A
+
+Pompe à chaleur électrique
+Sonde géothermique ou eau
+
+Combinaisons de solutions standard Production de chaleur
+
+Installation solaire thermique pour l’eau chaude d'au
+moins 2 % de la SRE
+Eléments de construction opaques
+3 contre l’extérieur
+Fenêtres
+Eléments de construction opaques
+4 contre l’extérieur
+Fenêtres
+Eléments de construction opaques
+contre l’extérieur
+Fenêtres
+5 Ventilation contrôlée
+
+0,15 W/m2K
+1,00 W/m2K
+
+Installation solaire thermique pour l’eau chaude d’au
+moins 2 % de la SRE
+
+2
+
+741.111-A9
+
+Eléments de construction opaques
+contre l’extérieur
+Fenêtres
+6 Ventilation contrôlée
+
+0,15 W/m2K
+0,80 W/m2K
+()
+
+()
+
+()
+
+()
+
+() ()
+
+Installation solaire thermique pour le chauffage et
+l’eau chaude d’au moins 7 % de la SRE
+
+ Une combinaison de solutions standard est possible (exemple: «1A»)
+() Une combinaison de solutions standard est possible mais déjà couverte par d’autres (exemple: «2A»)
+Conditions supplémentaires:
+Le coefficient de performance annuel des pompes à chaleur à gaz doit
+être d’au moins 1,4.
+Le rendement de la récupération de chaleur de la ventilation contrôlée
+doit être d’au moins 80 %.
+Chaleur à distance: raccordement à un réseau de chaleur provenant
+d'usines d’incinération des ordures ménagères, de stations d’épuration
+des eaux usées ou d’énergies renouvelables, pour autant que la part
+d’énergie fossile ≤ 30 %.
+
+
