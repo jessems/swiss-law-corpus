@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.472"
 title: "Verordnung über die Führung des Grundbuches"
 lang: "de"
-version: "2015-12-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.472/versions/4425/show_as_json"
+version: "2016-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.472/versions/4555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16337"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Führung des Grundbuches
 
-Vom 26.09.1995 (Stand 01.12.2015)
+Vom 26.09.1995 (Stand 01.09.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -64,6 +64,16 @@ beschliesst:
 ###### § 7 Einschreibung in das Tagebuch (Art. 81 GBV)\*
 
 <sup>1</sup> Jede Einschreibung in das Tagebuch muss mit einem Hinweis auf die Belege versehen werden.
+
+# 3<sup>bis</sup> Elektronischer Geschäftsverkehr\*
+
+###### § 7<sup>bis</sup>\* Zulassung, Eingaben
+
+<sup>1</sup> Der elektronische Geschäftsverkehr gemäss Art. 39 ff. GBV ist für die Grundbuchämter zugelassen.
+
+<sup>2</sup> Eingaben an das Grundbuchamt sind entweder vollständig in Papierform oder vollständig elektronisch einzureichen. Vorbehalten bleibt Absatz 3.
+
+<sup>3</sup> Zu einer elektronischen Eingabe gehörende Papierschuldbriefe sind unter Angabe der elektronischen Referenznummer innert zehn Tagen nachzureichen.
 
 # 4. Die Eintragungen
 
@@ -277,6 +287,8 @@ GS 93, 655
 | 20.10.2014 | 01.04.2015 | § 21 Abs. 1, a) | geändert | GS 2014, 45 |
 | 15.09.2015 | 01.12.2015 | § 27 | Sachüberschrift geändert | GS 2015, 47 |
 | 15.09.2015 | 01.12.2015 | § 27 Abs. 4 | eingefügt | GS 2015, 47 |
+| 09.05.2016 | 01.09.2016 | Titel 3<sup>bis</sup> | eingefügt | GS 2016, 13 |
+| 09.05.2016 | 01.09.2016 | § 7<sup>bis</sup> | eingefügt | GS 2016, 13 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -296,6 +308,8 @@ GS 93, 655
 | § 6 Abs. 1 | 20.10.2014 | 01.04.2015 | geändert | GS 2014, 45 |
 | § 6 Abs. 2 | 20.10.2014 | 01.04.2015 | aufgehoben | GS 2014, 45 |
 | § 7 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| Titel 3<sup>bis</sup> | 09.05.2016 | 01.09.2016 | eingefügt | GS 2016, 13 |
+| § 7<sup>bis</sup> | 09.05.2016 | 01.09.2016 | eingefügt | GS 2016, 13 |
 | § 8 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
 | § 10 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
 | § 11 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
