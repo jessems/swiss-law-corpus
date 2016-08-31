@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111.3"
 title: "Gemeinsames Reglement des Bernjurassischen Rats und des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/134421/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/134424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24084"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gemeinsames Reglement des Bernjurassischen Rats und des Rats für
 französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
 Biel (R BJR-RFB)
-vom 28.03.2007 (Stand 01.10.2014)
+vom 28.03.2007 (Stand 01.09.2016)
 
 Der Bernjurassische Rat (BJR) und der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel (RFB),
 gestützt auf Artikel 25 des Gesetzes vom 13. September 2004 über das
@@ -48,9 +48,9 @@ zwischen den beiden Räten.
 Art. 2
 Zusammenarbeit der Generalsekretariate
 1
-Die Generalsekretärinnen oder Generalsekretäre treffen sich regelmässig im
-Hinblick auf Standortbestimmungen bei der Entwicklung gemeinsamer Dossiers.
-
+Die Generalsekretärinnen oder Generalsekretäre, ihre Stellvertreterinnen und
+Stellvertreter sowie ihr Personal koordinieren und treffen sich regelmässig im
+Hinblick auf Standortbestimmungen bei der Entwicklung gemeinsamer Dossiers; sie sorgen unter Einhaltung der jeweiligen Befugnisse für einen guten Informationsaustausch zwischen den beiden Räten. *
 1)
 
 RSB 102.1
@@ -71,7 +71,7 @@ Sie informieren ihre jeweiligen Präsidentinnen oder Präsidenten sowie ihre jew
 jeweiligen Plenarsitzungen sowie für die Vollversammlungen beider Räte.
 3
 
-Sie bereiten gemeinsam die Dossiers vor, die in den Vollversammlungen behandelt werden.
+Sie bereiten gemeinsam die Dossiers vor, die in den Vollversammlungen behandelt werden oder die Gegenstand eines gemeinsamen Vorgehens der beiden Räte sind. *
 Art. 3
 Zusammenarbeit der Präsidentinnen und Präsidenten
 1
@@ -93,7 +93,9 @@ Art. 5
 Zusammenarbeit des BJR-Erziehungsausschusses und des RFBBildungsausschusses *
 1
 Der Erziehungsausschuss des BJR und der Bildungsausschuss des RFB
-kommen bei Bedarf, mindestens aber einmal pro Jahr, zu gemeinsamen Sitzungen zusammen, um die Geschäfte aus dem Zuständigkeitsbereich der Erziehungsdirektion des Kantons Bern zu prüfen und vorzubereiten. *
+kommen bei Bedarf zu gemeinsamen Sitzungen zusammen, um die Geschäfte
+aus dem Zuständigkeitsbereich der Erziehungsdirektion des Kantons Bern zu
+prüfen und vorzubereiten. *
 2
 
 Die gemeinsamen Sitzungen werden durch die Vorsitzenden der beiden Ausschüsse einberufen. *
@@ -117,23 +119,23 @@ Art. 6
 Zusammenarbeit der Kulturausschüsse
 1
 Der Kulturausschuss des BJR und der Kulturausschuss des RFB kommen bei
-Bedarf, mindestens aber einmal pro Jahr, zu gemeinsamen Sitzungen zusammen, um gemeinsame, namentlich kulturpolitische Dossiers aus dem Zuständigkeitsbereich des Amts für Kultur der Erziehungsdirektion des Kantons Bern
-zu prüfen und vorzubereiten.
+Bedarf zu gemeinsamen Sitzungen zusammen, um gemeinsame, namentlich
+kulturpolitische Dossiers aus dem Zuständigkeitsbereich des Amts für Kultur
+der Erziehungsdirektion des Kantons Bern zu prüfen und vorzubereiten. *
 2
 
 Die gemeinsamen Sitzungen werden durch die Vorsitzenden der beiden Kulturausschüsse einberufen.
 3
 
-Die Vorsteherin oder der Vorsteher der Abteilung Kulturförderung (französischsprachiger Kantonsteil) des Amts für Kultur der Erziehungsdirektion des
-Kantons Bern ist eingeladen, mit einer Abordnung des Amts für Kultur oder mit
-der Präsidentin oder dem Präsidenten der FRAKO, falls die Dossiers dies erfordern, an den gemeinsamen Sitzungen der beiden Kulturausschüsse teilzunehmen.
+Die oder der Beauftragte für französisch- oder zweisprachige Angelegenheiten des Amts für Kultur des Kantons Bern ist eingeladen, mit einer Abordnung
+des Amts für Kultur oder mit der Präsidentin oder dem Präsidenten der FRA KO, falls die Dossiers dies erfordern, an den gemeinsamen Sitzungen der beiden Kulturausschüsse teilzunehmen. *
 4
 
 Die Sitzungen werden von den Vorsitzenden der beiden Kulturausschüsse im
 Wechsel geleitet.
 5
 
-Die Vorsteherin oder der Vorsteher der Abteilung Kulturförderung (französischsprachiger Kantonsteil) des Amts für Kultur kann eine gemeinsame Sitzung der beiden Kulturausschüsse verlangen.
+Die oder der Beauftragte für französisch- oder zweisprachige Angelegenheiten des Amts für Kultur kann eine gemeinsame Sitzung der beiden Kulturausschüsse verlangen. *
 Art. 7
 
 Zusammenarbeit der anderen ständigen BJR-Ausschüsse mit
@@ -152,18 +154,19 @@ Zusammenarbeit der beiden Räte
 1
 Der BJR und der RFB kommen bei Bedarf, mindestens aber einmal pro Jahr
 und auf Einladung ihrer Präsidentinnen oder Präsidenten, zu Vollversammlungen zusammen.
+2
+
+a
+
+Eine Einberufung ist ausserdem möglich:
+auf Verlangen einer kantonalen Direktion oder der Staatskanzlei,
 
 102.111.3
-2
 
 4
 
-Eine Einberufung ist ausserdem möglich:
-
-a
 b
 
-auf Verlangen einer kantonalen Direktion oder der Staatskanzlei,
 auf Verlangen von mindestens fünf Mitgliedern aus jedem der beiden
 Räte.
 3
@@ -176,6 +179,9 @@ Die Einberufungsfrist kann in dringenden Fällen, namentlich bei ausserordentlic
 
 Die Vollversammlungen werden abwechslungsweise von der Präsidentin oder
 vom Präsidenten des BJR und des RFB geleitet.
+6
+
+Die bei gemeinsamen Sitzungen anfallenden Kosten werden auf angemessene Weise den Budgets der beiden Institutionen angelastet. *
 Art. 10
 Nichtöffentlichkeit der Sitzungen
 1
@@ -196,8 +202,8 @@ den Teilnehmerinnen und Teilnehmern sowie den Präsidentinnen oder Präsidenten 
 ist, diese Unterlagen an alle Mitglieder ihres jeweiligen Rats zu verschicken.
 3
 
-Die Präsidentinnen oder Präsidenten des BJR und des RFB informieren sich
-gegenseitig über die Beschlüsse, die ihre jeweiligen Räte in getrennten Sitzungen gefasst haben.
+Die Präsidentinnen oder Präsidenten und die Generalsekretariate des BJR
+und des RFB informieren sich gegenseitig über die Beschlüsse, die ihre jeweiligen Räte in getrennten Sitzungen gefasst haben. *
 4
 
 Die FRAKO bzw. ihre Präsidentin oder ihr Präsident erhält von den Sitzungen,
@@ -242,14 +248,14 @@ weitere Zuständigkeitsbereiche.
 Art. 15
 Gemeinsame Ziele
 1
-Der BJR und der RFB legen im Rahmen der Ausübung der in Artikel 14 genannten Befugnisse jedes Jahr ein oder mehrere gemeinsame Ziele fest.
+Der BJR und der RFB streben im Rahmen der Ausübung der in Artikel 14 genannten Befugnisse jedes Jahr ein oder mehrere gemeinsame Ziele an. *
 Art. 16
 Schulkoordination mit der Westschweiz und mit dem Kanton Jura
 1
-Die Delegationen, die den BJR und den RFB bei Geschäften vertreten, die
-die Schulkoordination mit der Westschweiz und dem Kanton Jura betreffen,
-werden auf der Grundlage eines in einer gemeinsamen Sitzung erarbeiteten
-Vorschlags des Erziehungsausschusses des BJR und des Bildungsausschusses des RFB von den beiden Räten in einer Vollversammlung oder in getrenn ten Plenarsitzungen bestimmt. *
+Die Ausschüsse, die den BJR und den RFB bei Geschäften vertreten, die die
+Schulkoordination mit der Westschweiz und dem Kanton Jura betreffen, werden auf der Grundlage eines in einer gemeinsamen Sitzung erarbeiteten Vorschlags des Erziehungsausschusses des BJR und des Bildungsausschusses
+des RFB von den beiden Räten in einer Vollversammlung oder in getrennten
+Plenarsitzungen bestimmt. *
 2
 
 Die Dossiers im Zusammenhang mit der Schulkoordination mit der Westschweiz und mit dem Kanton Jura werden von der FRAKO in Zusammenarbeit
@@ -262,7 +268,8 @@ vorbereitet. *
 
 3
 
-Beschlüsse im Zusammenhang mit der Schulkoordination mit der Westschweiz und mit dem Kanton Jura fallen in den Zuständigkeitsbereich der Vollversammlungen. Die entsprechenden Einzelheiten dazu sind in Artikel 45 Absatz 2 SStG festgelegt.
+Beschlüsse im Zusammenhang mit der Schulkoordination mit der Westschweiz und mit dem Kanton Jura fallen in den Zuständigkeitsbereich der Vollversammlungen; diese Befugnisse können an andere Organe der Räte delegiert werden. Die entsprechenden Einzelheiten dazu sind in Artikel 45 Absatz 2
+SStG festgelegt. *
 4
 
 Wenn die Umstände es erfordern, kann im Hinblick auf einen schulkoordinationsrelevanten Beschluss auf die Durchführung einer Vollversammlung verzichtet werden. Der Beschluss bedarf der Mehrheit beider Räte.
@@ -273,13 +280,21 @@ Allgemeines kulturpolitisches Konzept und Kulturförderungsbeiträge
 Der BJR und der RFB einigen sich über die Einzelheiten der Konsultation des
 RFB
 a
-b
 
 bei der Ausarbeitung des allgemeinen kulturpolitischen Konzepts des
 BJR;
+b
 bei der Gewährung von kantonalen Kulturförderungsbeiträgen und von
 Beiträgen aus dem Lotterie- und aus dem Sportfonds, die in den Zuständigkeitsbereich des BJR fallen, wenn das Geschäft auch die französischsprachige Bevölkerung des zweisprachigen Amtsbezirks Biel betrifft.
+2
+Sie streben namentlich die Förderung des regionalen kulturellen Lebens an,
+indem sie Kulturprojekte und Kulturschaffende aus Biel und dem Berner Jura
+mit Quersubventionen unterstützen. *
+3
 
+Die Zusammenarbeit von RFB und BJR im Kulturbereich erfolgt namentlich
+über die BJR-Kulturbeauftragte oder den BJR-Kulturbeauftragten, die oder der
+als Beauftragte oder Beauftragter für französisch- oder zweisprachige Angelegenheiten des Amts für Kultur mit dem RFB zusammenarbeitet. *
 Art. 18
 Politische Mitwirkung: gemeinsame Geschäfte der beiden Räte
 1
@@ -294,20 +309,27 @@ die in Artikel 31 Buchstabe g und Artikel 46 Absatz 1 Buchstabe d SStG
 bezeichneten Ernennungsbeschlüsse.
 2
 Die beiden Ratsbüros einigen sich darüber, ob die politische Mitwirkung gemäss Absatz 1 gemeinsam oder getrennt ausgeübt wird.
-3
-
-Erfolgt die Ausübung der politischen Mitwirkung gemeinsam, bedarf es für die
-Zustimmung der Geschäfte der Mehrheit in beiden Räten. Kommt es zu keiner
-doppelten Mehrheit, üben die beiden Räte die politische Mitwirkung wieder getrennt aus.
 
 7
 
 102.111.3
 
+3
+
+Erfolgt die Ausübung der politischen Mitwirkung gemeinsam, bedarf es für die
+Zustimmung der Geschäfte der Mehrheit in beiden Räten. Kommt es zu keiner
+doppelten Mehrheit, üben die beiden Räte die politische Mitwirkung wieder getrennt aus.
 Art. 19
-Politische Mitwirkung: besondere Befugnis des RFB
+
+Politische Mitwirkung: besondere Befugnisse des RFB oder des
+BJR *
 1
 Der RFB kann verlangen, vom BJR angehört zu werden, wenn es um Bereiche der Ausübung seiner politischen Mitwirkung geht, die nicht in Artikel 18 vorgesehen sind; es geht dabei namentlich um die Gewährung kantonaler Kulturförderungsbeiträge für Projekte, die im zweisprachigen Amtsbezirk Biel stattfinden und einen Bezug zum Berner Jura haben.
+2
+
+Der BJR informiert den RFB regelmässig im Rahmen seiner regionalpolitischen und grenzüberschreitenden Befugnisse und konsultiert ihn vorgängig in
+jenen Fällen, in denen die französischsprachige Minderheit des zweisprachigen
+Amtsbezirks Biel ebenfalls betroffen ist. *
 Art. 20
 Weitere Zuständigkeitsbereiche
 1
@@ -326,8 +348,10 @@ Inkrafttreten
 1
 Dieses Reglement tritt am 1. April 2007 in Kraft.
 
+102.111.3
 Neuenstadt, 28. März 2007
 
+8
 Im Namen des Bernjurassischen Rats
 Der Präsident: Schumacher
 Der Generalsekretär: Greub
@@ -336,9 +360,9 @@ Amtsbezirks Biel
 Die Präsidentin: Sermet-Nicolet
 Der Generalsekretär: Roethlisberger
 
-102.111.3
+9
 
-8
+102.111.3
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -351,6 +375,21 @@ Beschluss
 17.09.2014
 17.09.2014
 17.09.2014
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
 
 Inkrafttreten
 01.04.2007
@@ -362,6 +401,21 @@ Inkrafttreten
 01.10.2014
 01.10.2014
 01.10.2014
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Element
 Erlass
@@ -373,6 +427,21 @@ Art. 5 Abs. 4
 Art. 5 Abs. 5
 Art. 16 Abs. 1
 Art. 16 Abs. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 3
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 3
+Art. 6 Abs. 5
+Art. 9 Abs. 6
+Art. 11 Abs. 3
+Art. 15 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 3
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 19
+Art. 19 Abs. 2
 
 Änderung
 Erstfassung
@@ -384,51 +453,127 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
 
 BAG-Fundstelle
 16-023
--
-
-9
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
 
 102.111.3
+
+10
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1
+Art. 2 Abs. 3
 Art. 5
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 3
 Art. 5 Abs. 4
 Art. 5 Abs. 5
+Art. 6 Abs. 1
+Art. 6 Abs. 3
+Art. 6 Abs. 5
+Art. 9 Abs. 6
+Art. 11 Abs. 3
+Art. 15 Abs. 1
+Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 19
+Art. 19 Abs. 2
 
 Beschluss
 28.03.2007
+25.08.2016
+25.08.2016
+17.09.2014
+17.09.2014
+25.08.2016
 17.09.2014
 17.09.2014
 17.09.2014
 17.09.2014
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
 17.09.2014
+25.08.2016
 17.09.2014
-17.09.2014
-17.09.2014
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
+25.08.2016
 
 Inkrafttreten
 01.04.2007
+01.09.2016
+01.09.2016
+01.10.2014
+01.10.2014
+01.09.2016
 01.10.2014
 01.10.2014
 01.10.2014
 01.10.2014
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 01.10.2014
+01.09.2016
 01.10.2014
-01.10.2014
-01.10.2014
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -437,7 +582,34 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
 
 BAG-Fundstelle
 16-023
--
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
+16-054
