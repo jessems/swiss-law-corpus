@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.111"
 title: "Kantonale Energieverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107214/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/107218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20307"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 741.111
 
 Kantonale Energieverordnung (KEnV)
-vom 26.10.2011 (Stand 01.01.2012)
+vom 26.10.2011 (Stand 01.09.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 des Energiegesetzes des Bundes vom 26. Juni 1998
@@ -84,8 +84,8 @@ Die Massnahmen nach dieser Verordnung sind nach dem Stand der Technik
 zu planen und auszuführen.
 2
 
-Soweit diese Verordnung nichts anderes bestimmt, gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen, Empfehlungen und Vollzugshilfen der Fachorganisationen, der Konferenz Kantonaler
-Energiedirektoren und der Konferenz Kantonaler Energiefachstellen.
+Soweit diese Verordnung nichts anderes bestimmt, gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen, Merkblätter, Vollzugshilfen und Empfehlungen der Fachorganisationen, der Konferenz
+Kantonaler Energiedirektoren und der Konferenz Kantonaler Energiefachstellen. *
 
 2 Energieplanung
 2.1 Kommunale und regionale Richtpläne Energie
@@ -142,17 +142,24 @@ wichtige Verteilinfrastrukturen für leitungsgebundene Energieträger fest.
 Art. 4
 2. Priorisierung der Energieträger
 1
-Für die Festlegung prioritärer Versorgungsgebiete gemäss Artikel 3 Absatz 3
-Buchstabe f gilt folgende Prioritätenordnung:
+In prioritären Versorgungsgebieten gemäss Artikel 3 Absatz 3 Buchstabe f
+darf in der Regel nur ein Energieträger festgelegt werden. *
+1. * …
+2. * …
+3. * …
+4. * …
+5. * …
+2
+Es gilt folgende Prioritätenordnung: *
 1.
 2.
 3.
 4.
 5.
 
-Erste Priorität: Ortsgebundene hochwertige Abwärme,
-Zweite Priorität: Ortsgebundene niederwertige Abwärme und Umweltwärme,
-Dritte Priorität: Bestehende leitungsgebundene erneuerbare Energieträger,
+Erste Priorität: Ortsgebundene, hochwertige Abwärme,
+Zweite Priorität: Ortsgebundene, niederwertige Abwärme und Umweltwärme,
+Dritte Priorität: Bestehende leitungsgebundene, erneuerbare Energieträger,
 Vierte Priorität: Regional verfügbare, erneuerbare Energieträger,
 Fünfte Priorität: Örtlich ungebundene Umweltwärme.
 
@@ -160,6 +167,11 @@ Art. 5
 Regionaler Richtplan Energie
 1
 Für den regionalen Richtplan Energie nach Artikel 11 KEnG gelten sinngemäss die gleichen inhaltlichen Anforderungen wie für den kommunalen Richtplan Energie.
+
+741.111
+
+4
+
 Art. 6
 Form
 1
@@ -169,28 +181,15 @@ die durch wechselseitige Verweisungen miteinander verbunden sind.
 
 Die Darstellung richtet sich nach den Mustern des Amtes für Gemeinden und
 Raumordnung.
-
-741.111
-
-4
-
 Art. 7
 Verfahren
 1
 Das Amt für Gemeinden und Raumordnung hört das Amt für Umweltkoordination und Energie im Vorprüfungs- und Genehmigungsverfahren an.
 
 2.2 Nutzungsbonus bei kommunalen Nutzungsplänen
-Art. 8
-1
-Ein Gebäude erfüllt wesentlich erhöhte Anforderungen im Sinne von Artikel 14
-Absatz 1 Buchstabe a KEnG, wenn
-a
-b
+Art. 8 *
 
-es die für den winterlichen Wärmeschutz geltenden Anforderungen nach
-den Anhängen 1 bis 3 um 30 Prozent unterschreitet und
-höchstens 50 Prozent des zulässigen Wärmebedarfs für Heizung und
-Warmwasser mit nicht erneuerbarer Energie gedeckt werden.
+…
 
 3 Leitungsgebundene Energie
 Art. 9
@@ -249,8 +248,8 @@ Einzelanforderungen an die Wärmedämmung der einzelnen Teile der Gebäudehülle
 1. Für Neubauten und für neue Bauteile bei Umbauten und Umnutzungen gelten die Anforderungen gemäss Anhang 1.
 2. Für alle vom Umbau oder von der Umnutzung betroffenen Bauteile
 gelten die Anforderungen gemäss Anhang 2.
-b
-Systemanforderung anhand des Heizwärmebedarfs: Berechnung und Anforderungen gemäss Anhang 3.
+b * Systemanforderung anhand eines spezifischen Heizwärmebedarfs und einer spezifischen Heizleistung: Berechnung und Anforderungen gemäss
+Anhang 3.
 2
 Bei Umbauten und Umnutzungen muss der Systemnachweis alle Räume umfassen, die Bauteile aufweisen, die vom Umbau oder der Umnutzung betroffen
 sind. Die vom Umbau oder der Umnutzung nicht betroffenen Räume können in
@@ -271,10 +270,7 @@ Klimadaten
 1
 Beim Systemnachweis sind für Höhenlagen unter 800 Meter über Meer die
 Daten der Klimastation Bern Liebefeld, für Höhenlagen ab 800 Meter über
-Meer diejenigen der Station Adelboden zu verwenden. Die mit den Werten von
-Anhang 3 errechneten Grenzwerte gelten für eine Jahresmitteltemperatur von
-8,5 °C. Pro Kelvin höhere oder tiefere Jahresmitteltemperatur der Klimastation
-wird der Grenzwert um acht Prozent reduziert bzw. erhöht.
+Meer diejenigen der Station Adelboden zu verwenden. *
 2
 
 Bei den Einzelanforderungen muss keine Klimakorrektur vorgenommen werden.
@@ -310,14 +306,14 @@ Von den Anforderungen an den sommerlichen Wärmeschutz nach Artikel 16
 sind befreit:
 a
 b
-c
+c*
 d
 
 Gebäude, die für maximal drei Jahre bewilligt werden (provisorische Gebäude),
 Umnutzungen, wenn dadurch keine Räume neu unter Artikel 16 Absatz 1
 fallen,
 Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen
-wird, dass kein erhöhter Energieverbrauch auftreten wird,
+wird, dass kein erhöhter Energieverbrauch auftreten wird und die Behaglichkeit gewährleistet ist,
 Fahrnisbauten.
 
 7
@@ -370,21 +366,20 @@ Wassererwärmer sind für eine Betriebstemperatur von höchstens 60 °C auszuleg
 
 3
 
-Das Brauchwarmwasser in neuen Wohnbauten, Schulen, Restaurants, Spitälern, Sportbauten, Hallenbädern (Gebäudekategorien I, II, IV, VI, VIII, XI und XII
-gemäss der SIA-Norm 380/1, «Thermische Energie im Hochbau», Ausgabe
-2009, Anhang A) und weiteren grossen Warmwasserverbrauchern muss zu
-mindestens 50 Prozent mit erneuerbarer Energie wie Sonnenenergie (Sonnenkollektoren), Geothermie, Holzenergie oder mit Fernwärme oder nicht anders
-nutzbarer Abwärme erwärmt werden.
+Das Warmwasser in neuen Wohnbauten, Schulen, Restaurants, Spitälern,
+Sportbauten, Hallenbädern (Gebäudekategorien I, II, IV, VI, VIII, XI und XII gemäss der SIA-Norm 380/1, «Thermische Energie im Hochbau», Ausgabe 2009,
+Anhang A) und weiteren grossen Warmwasserverbrauchern muss zu mindestens 50 Prozent mit erneuerbarer Energie wie Sonnenenergie (Sonnenkollektoren), Geothermie, Holzenergie oder mit Fernwärme oder nicht anders nutzbarer Abwärme erwärmt werden. *
 4
 
-Der Neueinbau einer direkt-elektrischen Erwärmung des Brauchwarmwassers
-ist in Wohnbauten nur erlaubt, wenn
-a
-b
+Der Neueinbau einer direkt-elektrischen Erwärmung des Warmwassers ist in
+Wohnbauten nur erlaubt, wenn *
+a*
+b*
 
-das Brauchwarmwasser während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird oder
-das Brauchwarmwasser hauptsächlich mit erneuerbarer Energie oder
-nicht anders nutzbarer Abwärme erwärmt wird.
+das Warmwasser während der Heizperiode mit dem Wärmeerzeuger für
+die Raumheizung erwärmt oder vorgewärmt wird oder
+das Warmwasser zu mindestens 50 Prozent mit erneuerbarer Energie
+oder nicht anders nutzbarer Abwärme erwärmt wird.
 
 Art. 22
 Wärmeabgabe
@@ -399,21 +394,22 @@ höhere Vorlauftemperatur benötigen.
 3
 
 In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen,
-die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln. Ausgenommen sind Räume, die überwiegend durch träge Flächenheizungen mit einer Vorlauftemperatur von höchstens 30 °C beheizt werden.
+die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln. Ausgenommen sind Räume, die überwiegend durch träge Flächenheizungen mit einer Vorlauftemperatur von höchstens 30 °C beheizt werden. In diesem Fall ist
+mindestens eine Referenzraumregelung pro Wohn- oder Nutzeinheit zu installieren. *
 Art. 23
 Wärmedämmung
 1
 Folgende Installationen einschliesslich Armaturen und Pumpen sind durchgehend mindestens mit den Dämmstärken gemäss Anhang 5 gegen Wärmeverluste zu dämmen:
 a
-b
-c
-d
+b*
+c*
+d*
 
 Verteilleitungen einer Heizung in unbeheizten Räumen und im Freien,
-Warmwasserleitungen in unbeheizten Räumen und im Freien, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen,
-in beheizten Räumen Warmwasserleitungen von Zirkulationssystemen
-und Warmwasserleitungen mit Begleitheizungen,
-Warmwasserleitungen vom Speicher bis und mit Verteiler.
+alle warmgehaltenen Teile des Warmwasserverteilsystems, in beheizten
+oder in unbeheizten Räumen und im Freien.
+…
+…
 
 9
 
@@ -444,7 +440,12 @@ Stand der Technik aufzuweisen hat.
 Einfache Abluftanlagen von beheizten Räumen sind entweder mit einer
 kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder einer Nutzung der Wärme der Abluft auszurüsten, wenn der Abluftvolumenstrom
 mehr als 1000 Kubikmeter pro Stunde und die Betriebsdauer mehr als 500
-Stunden pro Jahr beträgt. Mehrere getrennte einfache Abluftanlagen im gleichen Gebäude gelten als eine Anlage.
+Stunden pro Jahr betragen. Mehrere getrennte einfache Abluftanlagen im gleichen Gebäude gelten als eine Anlage. *
+3
+
+Für einfache Abluftanlagen nach Absatz 2 sind andere Lösungen zulässig,
+wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird,
+dass kein erhöhter Energieverbrauch eintritt. *
 Art. 25
 Luftgeschwindigkeiten
 1
@@ -462,37 +463,34 @@ bis 2'000 m³/h: 4 m/s,
 bis 4'000 m³/h: 5 m/s,
 bis 10'000 m³/h: 6 m/s,
 über 10'000 m³/h: 7 m/s.
-2
-Grössere Luftgeschwindigkeiten sind zulässig, wenn
-a
-b
-
-mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird,
-dass nicht mehr Energie verbraucht wird,
-die Betriebsdauer weniger als 1000 Stunden pro Jahr beträgt oder
 
 741.111
+2
 
 10
 
-c
+Grössere Luftgeschwindigkeiten sind zulässig, wenn
 
+a
+
+mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird,
+dass nicht mehr Energie verbraucht wird,
+b
+die Betriebsdauer weniger als 1000 Stunden pro Jahr beträgt oder
+c
 grössere Luftgeschwindigkeiten wegen einzelner räumlicher Hindernisse
 nicht vermeidbar sind.
 3
-Bei lufttechnischen Anlagen für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten sind Einrichtungen zu installieren,
-die einen individuellen Betrieb ermöglichen.
+Bei lüftungstechnischen Anlagen für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten sind Einrichtungen zu installieren, die einen individuellen Betrieb ermöglichen. *
 Art. 26
 Wärmedämmung von lüftungstechnischen Anlagen
 1
-Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen müssen je
-nach Temperaturdifferenz im Auslegungsfall und nach Wärmeleitfähigkeitswert
-des Dämmstoffs (λ-Wert) gemäss Anhang 7 gegen Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt werden.
+Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen müssen nach
+dem Stand der Technik gegen Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt werden. *
 2
 
-Bei Kreuzungen, Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen im Bereich der thermischen Hülle sowie bei Platzproblemen
-bei Erneuerungen und Ersatz dürfen die Dämmstärken reduziert werden, wenn
-deren Einhaltung nach den Werten gemäss Anhang 7 unzumutbar ist.
+…*
+
 Art. 27
 Kühlen, Be- und Entfeuchten
 1
@@ -531,6 +529,63 @@ Leistungsbedarf für Lüftung/Klimatisierung für eine neue Anlage sieben Watt
 pro Quadratmeter oder für eine bestehende und erneuerte Anlage zwölf Watt
 pro Quadratmeter oder kleiner ist, kann auf den Nachweis der Einhaltung des
 Grenzwertes für den jährlichen Elektrizitätsbedarf Lüftung/Klimatisierung verzichtet werden.
+Art. 28a * Gebäudeautomation bei Neubauten
+1
+Neubauten der Gebäudekategorien III bis XII gemäss der SIA-Norm 380/1
+«Thermische Energie im Hochbau», Ausgabe 2009, Anhang A, deren Energiebezugsfläche mindestens 5000 Quadratmeter beträgt, sind mit Einrichtungen
+zur Gebäudeautomation auszurüsten.
+2
+
+Die Gebäudeautomation muss folgende Überwachungsfunktionen enthalten:
+
+a
+
+Erfassung der Energieverbrauchsdaten getrennt nach Hauptenergieträger,
+b
+Ermittlung der Energieeffizienz-Kennzahlen der Wärmepumpen und Kältemaschinen,
+c
+Ermittlung der Energieeffizienz-Kennzahlen von Wärmerückgewinnungsund Abwärmenutzungsanlagen,
+d
+Erfassung der Betriebszeiten der Hauptkomponenten für die Aufbereitung
+und Verteilung der Wärme, Kälte und Luft,
+e
+Erfassung der wichtigsten Vor- und Rücklauftemperaturen sowie einiger
+repräsentativer Raumtemperaturen und der Aussentemperatur.
+3
+Die nach Absatz 2 erhobenen Daten müssen benutzerfreundlich dargestellt
+werden. Sie müssen Aussagen für folgende Zeitperioden enthalten:
+a
+b
+c
+
+Jahr,
+Monat oder Woche und
+Tag; pro Tag müssen die Daten mindestens während und ausserhalb der
+Nutzungszeit erhoben werden.
+
+Art. 28b * Betriebsoptimierung
+1
+Der Betrieb der gebäudetechnischen Anlagen ist innerhalb von drei Jahren
+nach Inbetriebsetzung und danach alle fünf Jahre zu optimieren.
+
+741.111
+
+12
+
+2
+
+Die Pflicht zur Betriebsoptimierung gilt für Bauten der Gebäudekategorien III
+bis XII gemäss der SIA-Norm 380/1 «Thermische Energie im Hochbau», Ausgabe 2009, Anhang A, mit einem Elektrizitätsverbrauch von mehr als 200‘000
+Kilowattstunden pro Jahr.
+3
+
+Die Betriebsoptimierung umfasst die Überprüfung der Einstell- und Verbrauchswerte der Anlagen für Heizung, Lüftung, Klima, Kälte, Sanitär, Elektro
+und Gebäudeautomation. Gegebenenfalls sind die Anlagen neu einzustellen.
+4
+
+Die Durchführung der Betriebsoptimierung ist in einem Bericht festzuhalten.
+Dieser muss die Entwicklung des Energieverbrauchs aufzeigen. Er ist während
+zehn Jahren aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen.
 Art. 29
 Zeitweise belegte Gebäude oder Wohneinheiten
 1
@@ -543,44 +598,50 @@ Absatz 1 gilt auch bei der Gesamterneuerung des Heizsystems von bestehenden, nur
 
 4.1.3 Höchstanteil nicht erneuerbarer Energie bei Neubauten
 Art. 30
-Wärmebedarf
+Gewichteter Energiebedarf *
 1
-Bei Neubauten dürfen höchstens 80 Prozent des zulässigen Wärmebedarfs
-für Heizung und Warmwasser mit nicht erneuerbarer Energie gedeckt werden.
+Für Neubauten gelten für die Deckung des gewichteten Energiebedarfs für
+Heizung, Warmwasser, Lüftung und Klimatisierung die Anforderungen gemäss
+Anhang 7. *
 2
 
+Die Anforderungen müssen mit Massnahmen am Standort erfüllt werden. *
+
+a* …
+b* …
+3
 Erweiterungen von bestehenden Gebäuden, die als Neubauten im Sinne von
 Artikel 1 Absatz 2 gelten, sind von den Anforderungen gemäss Absatz 1 befreit,
-wenn die neu geschaffene Energiebezugsfläche
+wenn die neu geschaffene Energiebezugsfläche *
 a
 b
 
 weniger als 50 Quadratmeter oder
 maximal 20 Prozent der Energiebezugsfläche des bestehenden Gebäudeteils und nicht mehr als 1000 Quadratmeter beträgt.
 
-Art. 31
-Rechnerischer Nachweis
-1
-Der zulässige Wärmebedarf für Heizung und Warmwasser in Neubauten ergibt sich aus dem Grenzwert für den spezifischen Heizwärmebedarf nach Artikel 14. Absatz 1 Buchstabe b und dem Wärmebedarf für Warmwasser aufgrund
-der Standardnutzung gemäss SIA-Norm 380/1, «Thermische Energie im
-Hochbau», Ausgabe 2009.
+13
 
 741.111
 
-12
-
+Art. 31
+Berechnungsregeln *
+1
+Die Berechnung des gewichteten Energiebedarfs für Heizung, Warmwasser,
+Lüftung und Klimatisierung richtet sich nach Anhang 7. *
 2
 
-Bei der Berechnung des zulässigen Wärmebedarfs für Heizung und Warmwasser ist Elektrizität mit dem Faktor zwei zu gewichten.
+Elektrizität aus Eigenstromerzeugung wird nicht in die Berechnung des
+gewichteten Energiebedarfs einbezogen. Ausgenommen ist die Elektrizität aus
+Wärmekraftkopplungsanlagen. *
 3
 
-Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung des
-Heizwärmebedarfs der effektive Energiebedarf für Lüftung einschliesslich des
-Energiebedarfs für Luftförderung eingesetzt werden. Der hygienisch notwendige Aussenluftvolumenstrom ist dabei zu gewährleisten.
+Für die Gewichtung der Energieträger gelten die nationalen Gewichtungsfaktoren gemäss Anhang 8. *
 Art. 32
-Nachweis anhand Standardlösung
+Nachweis mit Standardlösungskombination *
 1
-Die Anforderung nach Artikel 30 Absatz 1 kann durch die fachgerechte Ausführung einer der Standardlösungen gemäss Anhang 8 nachgewiesen und erfüllt werden.
+Für die Gebäudekategorien I und II gemäss SIA-Norm 380/1 «Thermische
+Energie im Hochbau», Ausgabe 2009, Anhang A, können die Anforderungen
+nach Artikel 30 Absatz 1 durch die fachgerechte Ausführung einer der Standardlösungskombinationen gemäss Anhang 9 nachgewiesen und erfüllt werden. *
 
 4.1.4 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 Art. 33
@@ -604,28 +665,26 @@ pro Gebäude auszurüsten, wenn mindestens 75 Prozent der Gebäudehülle eines d
 Art. 34
 Abrechnung
 1
-Für die Abrechnungen dürfen nur Geräte verwendet werden, deren Konformität durch das Bundesamt für Metrologie anerkannt ist.
+Für die Abrechnungen dürfen nur Geräte verwendet werden, deren Konformität durch das Eidgenössische Institut für Metrologie METAS anerkannt ist. *
 2
 
 Für die Verteilung der Kosten sind die Grundsätze des Abrechnungsmodells
 des Bundesamtes für Energie einzuhalten.
+
+741.111
+
+14
+
 Art. 35
 Befreiung
 1
 Von der Ausrüstungs- und Abrechnungspflicht befreit sind
 a
+b*
 
 Gebäude und Gebäudegruppen mit weniger als fünf angeschlossenen
 Nutzeinheiten sowie
-
-13
-
-741.111
-
-b
-
-Heizungsanlagen, deren installierte Wärmeerzeugerleistung (inkl. Wärmwasser) 20 Watt pro Quadratmeter Energiebezugsfläche nicht übersteigt
-(z. B. Minergie-Neubauten).
+Heizungsanlagen, deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) 20 Watt pro Quadratmeter Energiebezugsfläche nicht übersteigt.
 
 4.1.5 Weitere Befreiungen von den Minimalanforderungen
 Art. 36
@@ -672,9 +731,9 @@ b
 für die Beheizung einzelner, nicht ständiger Arbeitsplätze im Freien oder
 im Interesse des Gastgewerbes.
 
-741.111
+15
 
-14
+741.111
 
 4.2 Erhöhte Anforderungen
 Art. 40
@@ -718,21 +777,31 @@ Befreiung
 Für die Dauer des Vertrags können die Grossverbraucher von der Einhaltung
 folgender Bestimmungen des KEnG und dieser Verordnung entbunden werden:
 a
-b
+b*
 c
 d
 
 Artikel 40 Absatz 2 KEnG (ortsfeste elektrische Widerstandsheizungen),
-Artikel 42 Absatz 2 KEnG (Höchstanteil nicht erneuerbarer Energie),
+…
 Artikel 44 Absatz 2 KEnG (Abwärmenutzung),
 Artikel 46 KEnG (Wärmenutzung bei mit erneuerbaren gasförmigen
 Brennstoffen betriebenen Elektrizitätserzeugungsanlagen),
 
-15
-
 741.111
-
 e
+f
+g
+h
+i
+k
+l
+m
+n
+o*
+p*
+q*
+
+16
 
 Artikel 47 KEnG (Wärmenutzung bei mit erneuerbaren festen oder flüssigen Brennstoffen betriebenen Elektrizitätserzeugungsanlagen),
 Artikel 48 KEnG (Heizungen im Freien),
@@ -743,17 +812,9 @@ Artikel 24 Absatz 2 KEnV (Lüftungstechnische Anlagen),
 Artikel 25 KEnV (Luftgeschwindigkeiten),
 Artikel 26 KEnV (Wärmedämmung von lüftungstechnischen Anlagen),
 Artikel 27 KEnV (Anlagen zur Kühlung, Befeuchtung oder Entfeuchtung),
-Artikel 28 KEnV (Grenzwerte für den Elektrizitätsbedarf).
-
-f
-g
-h
-i
-k
-l
-m
-n
-o
+Artikel 28 KEnV (Grenzwerte für den Elektrizitätsbedarf),
+Artikel 28b KEnV (Betriebsoptimierung),
+Artikel 30 KEnV (Gewichteter Energiebedarf).
 
 5 Förderung
 5.1 Staatsbeiträge
@@ -781,9 +842,9 @@ perdu) ausgerichtet.
 
 BSG 706.111
 
-741.111
+17
 
-16
+741.111
 
 Art. 46
 Empfängerinnen der Staatsbeiträge
@@ -796,7 +857,7 @@ Für Gebäude und Anlagen, die ganz oder mehrheitlich im Eigentum des Bundes ode
 Art. 47
 Form und Inhalt der Gesuche
 1
-Die Gesuche um Staatsbeiträge sind schriftlich einzureichen.
+Die Gesuche um Staatsbeiträge sind schriftlich oder elektronisch einzureichen. *
 2
 
 Gesuche um Finanzhilfen nach den Artikeln 56 Absatz 1, 58 und 59 KEnG haben alle für die Überprüfung der gesetzlichen, technischen und betrieblichen
@@ -831,9 +892,9 @@ Staatsbeiträge werden nur aufgrund von vollständigen Abrechnungsunterlagen aus
 Finanzhilfen werden im Rahmen der zur Verfügung stehenden finanziellen
 Mittel ausbezahlt.
 
-17
-
 741.111
+
+18
 
 5.1.3 Information, Weiterbildung und Energieberatungsstellen
 Art. 51
@@ -887,9 +948,9 @@ pro Woche sicher und geben die Ansprechzeiten auf geeignete Weise bekannt.
 Sie bieten die Beratungen in der Regel kostenlos an. Für Beratungen vor Ort
 kann ein Unkostenbeitrag in Rechnung gestellt werden.
 
-741.111
+19
 
-18
+741.111
 
 Art. 55
 3. Qualitätssicherung
@@ -936,9 +997,9 @@ neu erstellte Gebäude, die hinsichtlich Gebäudehülle und Gesamtenergieeffizie
 bestehende Gebäude, die nach einer umfassenden energietechnischen
 Erneuerung hinsichtlich Gebäudehülle und Gesamtenergieeffizienz mindestens zur zweitbesten Effizienzklasse des GEAK gehören.
 
-19
-
 741.111
+
+20
 
 Art. 59
 Gebäudeanpassung und Information über Finanzhilfen
@@ -987,9 +1048,9 @@ für Heizungen im Freien gemäss Artikel 48 Absatz 2 KEnG.
 2
 Zu Ausnahmegesuchen nach Artikel 38 KEnG hört das Amt für Umweltkoordination und Energie die kantonale Denkmalpflege an.
 
-741.111
+21
 
-20
+741.111
 
 7 Übergangs- und Schlussbestimmungen
 Art. 65
@@ -1025,289 +1086,921 @@ Im Namen des Regierungsrates
 Der Präsident: Pulver
 Der Staatsschreiber: Nuspliger
 
-21
-
-741.111
-
-Änderungstabelle - nach Beschluss
-Beschluss
-26.10.2011
-
-Inkrafttreten
-01.01.2012
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-11-126
-
 741.111
 
 22
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 26.10.2011
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
 
 Inkrafttreten
 01.01.2012
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+
+Element
+Erlass
+Art. 2 Abs. 2
+Art. 4 Abs. 1
+Art. 4 Abs. 1, 1.
+Art. 4 Abs. 1, 2.
+Art. 4 Abs. 1, 3.
+Art. 4 Abs. 1, 4.
+Art. 4 Abs. 1, 5.
+Art. 4 Abs. 2
+Art. 8
+Art. 14 Abs. 1, b
+Art. 15 Abs. 1
+Art. 17 Abs. 2, c
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 21 Abs. 4, a
+Art. 21 Abs. 4, b
+Art. 22 Abs. 3
+Art. 23 Abs. 1, b
+Art. 23 Abs. 1, c
+Art. 23 Abs. 1, d
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 25 Abs. 3
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 28a
+Art. 28b
+Art. 30
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 2, a
+Art. 30 Abs. 2, b
+Art. 30 Abs. 3
+Art. 31
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 32
+Art. 32 Abs. 1
+Art. 34 Abs. 1
+Art. 35 Abs. 1, b
 
 Änderung
 Erstfassung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 11-126
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+
+23
+
+741.111
+
+Beschluss
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+
+Inkrafttreten
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+
+Element
+Art. 42 Abs. 1, b
+Art. 42 Abs. 1, o
+Art. 42 Abs. 1, p
+Art. 42 Abs. 1, q
+Art. 47 Abs. 1
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 7
+
+18.05.2016
+
+01.09.2016
+
+Anhang 8
+
+18.05.2016
+
+01.09.2016
+
+Anhang 9
+
+Änderung
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+eingefügt
+
+BAG-Fundstelle
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+
+741.111
+
+24
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 2 Abs. 2
+Art. 4 Abs. 1
+Art. 4 Abs. 1, 1.
+Art. 4 Abs. 1, 2.
+Art. 4 Abs. 1, 3.
+Art. 4 Abs. 1, 4.
+Art. 4 Abs. 1, 5.
+Art. 4 Abs. 2
+Art. 8
+Art. 14 Abs. 1, b
+Art. 15 Abs. 1
+Art. 17 Abs. 2, c
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 21 Abs. 4, a
+Art. 21 Abs. 4, b
+Art. 22 Abs. 3
+Art. 23 Abs. 1, b
+Art. 23 Abs. 1, c
+Art. 23 Abs. 1, d
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 25 Abs. 3
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 28a
+Art. 28b
+Art. 30
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 2, a
+Art. 30 Abs. 2, b
+Art. 30 Abs. 3
+Art. 31
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 32
+Art. 32 Abs. 1
+Art. 34 Abs. 1
+Art. 35 Abs. 1, b
+
+Beschluss
+26.10.2011
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+
+Inkrafttreten
+01.01.2012
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+11-126
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+
+25
+
+741.111
+
+Element
+Art. 42 Abs. 1, b
+Art. 42 Abs. 1, o
+Art. 42 Abs. 1, p
+Art. 42 Abs. 1, q
+Art. 47 Abs. 1
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 7
+
+Beschluss
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+
+Inkrafttreten
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+
+Anhang 8
+
+18.05.2016
+
+01.09.2016
+
+Anhang 9
+
+18.05.2016
+
+01.09.2016
+
+Änderung
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+eingefügt
+
+BAG-Fundstelle
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
+16-037
 
 1
 
 741.111-A1
 
 Anhang 1 zu Artikel 14 Absatz 1 Buchstabe a Ziffer 1
-(Stand 01.01.2012)
+(Stand 01.09.2016)
 
-Grenzwerte für Wärmedurchgangskoeffizienten bei Neubauten
+Einzelbauteilgrenzwerte bei Neubauten und neuen Bauteilen
+2
+
+Grenzwerte Uli in W/(m K)
+
 Bauteil gegen
 
-Bauteil
-opake Bauteile
-Dach, Decke,
-Wand, Boden
-opake Bauteile mit Flächenheizungen
-Fenster, Fenstertüren und Türen
-Fenster mit vorgelagerten Heizkörpern
-Tore (Türen grösser als 6 m2)
+Aussenklima oder
+weniger als 2 m
+im Erdreich
+
+unbeheizte Räume
+oder mehr als 2 m im
+Erdreich
+
+opake Bauteile (Dach, Decke,
+Wand, Boden)
+
+0,17
+
+0,25
+
+Fenster, Fenstertüren
+
+1,0
+
+1,3
+
+Türen
+
+1,2
+
+1,5
+
+Tore ab 6 m2
+
+1,7
+
+2,0
+
 Storenkasten
 
-Grenzwerte Uli in W/(m2K)
-mit Wärmebrückennachweis
-Aussenklima
-unbeheizte
-oder weniger als Räume oder
-2 m im Erdreich
-mehr als 2 m im
-Erdreich
-
-Grenzwerte Uli in W/(m2K)
-ohne Wärmebrückennachweis
-Aussenklima
-unbeheizte
-oder weniger als Räume oder
-2 m im Erdreich
-mehr als 2 m im
-Erdreich
-
-0,20
-
-0,25
-0,28
-
-0,17
-
-0,25
-
-0,20
-
-0,25
-
-0,17
-
-0,25
-
-1,3
-
-1,6
-
-1,3
-
-1,6
-
-1,0
-
-1,3
-
-1,0
-
-1,3
-
-1,7
 0,50
 
-2,0
 0,50
 
-1,7
-0,50
+Bauteil
 
-2,0
-0,50
-
-Längenbezogener Wärmedurchgangskoeffizient 
-Typ 1:
-Typ 2:
-Typ 3:
-Typ 5:
-
-Auskragungen in Form von Platten oder Riegeln
-Unterbrechung der Wärmedämmschicht durch Wände, Böden oder Decken
-Unterbrechung der Wärmedämmschicht an horizontalen oder vertikalen Gebäudekanten
-Fensteranschlag
-
-Punktbezogener Wärmedurchgangskoeffizient 
+Längenbezogener Wärmedurchgangskoeffizient
 
 Grenzwert
-W/(m·K)
+W/(mK)
+
+Typ 1: Auskragungen in Form von Platten oder Riegeln
+
 0,30
+
+Typ 2: Unterbrechung der Wärmedämmschicht durch Wände,
+Böden oder Decken
+
 0,20
+
+Typ 3: Unterbrechung der Wärmedämmschicht an horizontalen
+oder vertikalen Gebäudekanten
+
 0,20
+
+Typ 5: Fensteranschlag
+
 0,10
+
+2
+
+741.111-A1
+
+Punktbezogener Wärmedurchgangskoeffizient
+
 Grenzwert
 W/K
-0,30
 
 Punktuelle Durchdringungen der Wärmedämmung
+
+0,30
+
 2
 
-U-Wert = Wärmedurchgangskoeffizient (in W/m K)
-2
 Uli = Grenzwert für U-Wert (in W/m K)
- = Längenbezogener Wärmedurchgangskoeffizient (in W/mK)
+= Längenbezogener Wärmedurchgangskoeffizient (in W/mK)
 
 1
 
 741.111-A2
 
 Anhang 2 zu Artikel 14 Absatz 1 Buchstabe a Ziffer 2
-(Stand 01.01.2012)
+(Stand 01.09.2016)
 
-Grenzwerte für Wärmedurchgangskoeffizienten bei Umbauten und
-Umnutzungen.
+Einzelbauteilgrenzwerte bei Umbauten und Umnutzungen
 2
-
-Bauteil gegen
-Bauteil
-opake Bauteile
-Dach, Decke,
-Wand, Boden
-opake Bauteile mit Flächenheizungen
-Fenster, Fenstertüren und Türen
-Fenster mit vorgelagerten Heizkörpern
-2
-Tore (Türen grösser als 6 m )
-Storenkasten
 
 Grenzwerte Uli in W/(m K)
-Aussenklima oder weniger
-als 2 m
+Aussenklima oder
+weniger als 2 m
 im Erdreich
 
-unbeheizte Räume oder
-mehr als 2 m im Erdreich
+unbeheizte
+Räume oder
+mehr als 2 m im
+Erdreich
+
+opake Bauteile (Dach, Decke, Wand,
+Boden)
 
 0,25
-0,25
-0,25
-1,3
+
+0,28
+
+Fenster, Fenstertüren
+
 1,0
+
+1,3
+
+Türen
+
+1,2
+
+1,5
+
+Tore ab 6 m2
+
 1,7
+
+2,0
+
+Storenkasten
+
 0,50
 
-0,28
-0,30
-0,28
-1,6
-1,3
-2,0
 0,50
+
+Bauteil gegen
+
+Bauteil
 
 1
 
 741.111-A3
 
 Anhang 3 zu Artikel 14 Absatz 1 Buchstabe b
-(Stand 01.01.2012)
+(Stand 01.09.2016)
 
 Grenzwerte für den Heizwärmebedarf pro Jahr von Neubauten,
-Umbauten und Umnutzungen.
-Grenzwerte für den Heizwärmebedarf pro Jahr
-(bei 8,5 °C Jahresmitteltemperatur).
+Umbauten und Umnutzungen
 Gebäudekategorie
 
 Grenzwerte für Neubauten
 
-I
-II
-III
-IV
-V
-VI
-VII
-VIII
-IX
-X
-XI
-XII
-
-Qh,li0
-2
-MJ/m
-55
-65
-65
-70
-50
-95
-95
-80
-60
-60
-75
-70
-
-Wohnen MFH
-Wohnen EFH
-Verwaltung
-Schulen
-Verkauf
-Restaurants
-Versammlungslokale
-Spitäler
-Industrie
-Lager
-Sportbauten
-Hallenbäder
-
-∆Qh,li
-2
-MJ/m
-65
-65
-85
-70
-65
-75
-75
-80
-70
-70
-70
-90
-
-Qh,li0 = Basiswert für Heizwärmebedarf (in MJ/m2)
-∆Qh,li = Steigungsfaktor Grenzwert Heizwärmebedarf (in MJ/m2)
-
 Grenzwerte für Umbauten und Umnutzungen
+
+Ph,li
+2
+W/m
+
 Qh,li_Umbauten/Umnutzungen
 2
-MJ/m
+kWh/m a
 
-1,25 * Qh,li_Neubauten
+Qh,li0
+Qh,li
+2
+kWh/m a kWh/m 2 a
+I
+
+Wohnen MFH
+
+14
+
+16
+
+20
+
+II
+
+Wohnen EFH
+
+16
+
+16
+
+25
+
+III
+
+Verwaltung
+
+16
+
+21
+
+25
+
+IV
+
+Schulen
+
+18
+
+18
+
+20
+
+V
+
+Verkauf
+
+13
+
+16
+
+–
+
+VI
+
+Restaurants
+
+24
+
+19
+
+–
+
+VII
+
+Versammlungslokale
+
+24
+
+19
+
+–
+
+VIII Spitäler
+
+20
+
+20
+
+–
+
+IX
+
+Industrie
+
+15
+
+18
+
+–
+
+X
+
+Lager
+
+15
+
+18
+
+–
+
+XI
+
+Sportbauten
+
+19
+
+18
+
+–
+
+XII Hallenbäder
+
+19
+
+25
+
+–
+
+1,5 * Qh,li_Neubauten
+
+2
+
+741.111-A3
+
+Die Grenzwerte für den Heizwärmebedarf pro Jahr (Qh,li) gelten bei einer Jahresmitteltemperatur von 8,5°C. Die Grenzwerte für die spezifische Heizleistung
+(Ph,li) gelten bei einer Auslegungstemperatur von -8°C.
+Pro Kelvin höhere oder tiefere Jahresmitteltemperatur der Klimastation nach
+Artikel 15 Absatz 1 wird der Grenzwert Qh,li um acht Prozent reduziert bzw. erhöht. Die Anpassung des Grenzwerts für die spezifische Heizleistung (Ph,li) erfolgt entsprechend der Abweichung der Auslegungstemperatur zu -8°C.
+2
+
+Qh,li0 = Basiswert für Heizwärmebedarf (in kWh/m )
+2
+Qh,li = Steigungsfaktor Grenzwert Heizwärmebedarf (in kWh/m )
+2
+Ph,li = Grenzwert für die spezifische Heizleistung (in W/m )
 
 1
 
@@ -1493,78 +2186,331 @@ UR-Wert = Wärmedurchgangskoeffizient bei Rohren (in W/mK)
 
 741.111-A7
 
-Anhang 7 zu Artikel 26 Absatz 1
-(Stand 01.01.2012)
+Anhang 7 zu Artikel 30 Absatz 1
+(Stand 01.09.2016)
 
-Minimale Dämmstärken bei Luftkanälen, Rohren und Geräten von
-Lüftungs- und Klimaanlagen
-Temperaturdifferenz in K im Auslegungsfall
-Dämmstärke in mm
-bei  > 0,03 W/mK bis   0,05 W/mK
+Der gewichtete Energiebedarf pro Jahr für Heizung, Warmwasser,
+Lüftung und Klimatisierung in Neubauten darf den folgenden Wert
+nicht überschreiten
 
-5
+Gebäudekategorie
 
-10
+Grenzwerte für Neubauten
+Ehwlk in kWh/m²
 
-15 oder mehr
+I
 
-30
+Wohnen MFH
 
-60
+35
 
-100
+II
+
+Wohnen EFH
+
+35
+
+III
+
+Verwaltung
+
+40
+
+IV
+
+Schulen
+
+35
+
+V
+
+Verkauf
+
+40
+
+VI
+
+Restaurants
+
+45
+
+VII
+
+Versammlungslokale
+
+40
+
+VIII
+
+Spitäler
+
+70
+
+IX
+
+Industrie
+
+20
+
+X
+
+Lager
+
+20
+
+XI
+
+Sportbauten
+
+25
+
+XII
+
+Hallenbäder
+
+keine Anforderung an Ehwlk
+
+Ehwlk = gewichteter Energiebedarf für Heizung, Warmwasser, Lüftung und Klimatisierung
+
+2
+
+741.111-A7
+
+Berechnung des gewichteten Energiebedarfs pro Jahr für Heizung,
+Warmwasser, Lüftung und Klimatisierung:
+Zur Berechnung des gewichteten Energiebedarfs für Heizung, Warmwasser,
+Lüftung und Klimatisierung wird der Nutzwärmebedarf für Heizung Q h,eff und
+Warmwasser QWW mit den Nutzungsgraden der gewählten Wärmeerzeugungen dividiert und mit dem Gewichtungsfaktor g der eingesetzten Energieträger
+multipliziert sowie der ebenfalls mit dem entsprechenden Gewichtungsfaktor g
+gewichtete Elektrizitätsaufwand für Lüftung und Klimatisierung ELK addiert.
+Berechnungsformel: Ehwlk (in kWh/m²) =
+
+Qh, eff
+
+g+
+
+Qww
+
+g + ELK
+
+g
 
 1
 
 741.111-A8
 
-Anhang 8 zu Artikel 32
-(Stand 01.01.2012)
+Anhang 8 zu Artikel 31 Absatz 3
+(Stand 01.09.2016)
 
-Nachweis anhand Standardlösung.
-Die Anforderung gilt als erbracht, wenn eine der folgenden Standardlösungen fachgerecht
-ausgeführt wird:
-1. Verbesserte Wärmedämmung:
+Nationale Gewichtungsfaktoren
+Energieträger
+
+Nationaler Gewichtungsfaktor
+
+Elektrizität
+
+2,0
+
+Heizöl, Gas, Kohle
+
+1,0
+
+Biomasse (Holz, Biogas, Klärgas)
+
+0,5
+
+Fernwärme (inkl. Abwärme aus KVA,
+ARA, Industrie): Anteil fossil erzeugte
+Wärme
+25 %
+50 %
+75 %
+> 75 %
+
+0,4
+0,6
+0,8
+1,0
+
+Sonne, Umweltwärme, Geothermie
+
+0
+
+1
+
+741.111-A9
+
+Anhang 9 zu Artikel 32 Absatz 1
+(Stand 01.09.2016)
+
+Nachweis mit Standardlösungskombination
+G
+
+Fossiler Wärmeerzeuger
+
+F
+
+Gasbetriebene Wärmepumpe
+
+E
+
+Stückholzfeuerung
+
+D
+
+Elektrische Wärmepumpe Aussenluft
+
+C
+Fernwärme aus Kehrichtverbrennungsanlagen,
+Abwasserreinigungsanlagen oder erneuerbaren
+Energien
+
+B
+
+Automatische Holzfeuerung
+
+A
+Elektrische Wärmepumpe Erdsonde oder Wasser
+
+Standardlösungskombinationen Wärmeerzeugung
+
+
+
+
+
+
+
+
+
+–
+
+–
+
+–
+
+()
+Thermische Solaranlage für Warmwasser mit mind.
+2 % der EBF
+Opake Bauteile gegen aussen
+0,15 W/m2K
+
+3 Fenster
+1,00 W/m2K
 2
-2
-– U-Wert opake Bauteile gegen aussen  0,12 W/m K und U-Wert Fenster  1,0 W/m K
-2. Verbesserte Wärmedämmung, Komfortlüftung:
-2
-2
-– U-Wert opake Bauteile gegen aussen  0,15 W/m K und U-Wert Fenster  1,0 W/m K
-– Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung
-3. Verbesserte Wärmedämmung, Solaranlage:
-2
-2
-– U-Wert opake Bauteile gegen aussen  0,15 W/m K und U-Wert Fenster  1,0 W/m K
-– Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent der Energiebezugsfläche; als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
-4. Holzfeuerung, Solaranlage:
-– Holzfeuerung für Heizung
-– Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent der Energiebezugsfläche. Als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
-5. Automatische Holzfeuerung:
-– Automatische Holzfeuerung für Heizung und Wassererwärmung ganzjährig (z.B. Pelletheizung)
-6. Wärmepumpe mit Erdsonde oder Wasser:
-– Elektrisch angetriebene Sole-Wasser-Wärmepumpe mit Erdwärmesonde oder Wasser-Wasser-Wärmepumpe mit Grund- oder Oberflächenwasser als Wärmequelle, für
-Heizung und Wassererwärmung ganzjährig.
-7. Wärmepumpe mit Aussenluft:
-– Elektrisch angetriebene Aussenluft-Wasser-Wärmepumpe für Heizung und Wassererwärmung ganzjährig. Die Luft-Wasser-Wärmepumpe ist so auszulegen, dass der
-Wärmeleistungsbedarf für das ganze Gebäude und für die Wassererwärmung ohne
-zusätzliche elektrische Nachwärmung erbracht werden kann. Maximale Vorlauftemperatur von 35 °C für die Heizung.
+Opake Bauteile gegen aussen
+0,15 W/m K
+0,80 W/m2K
+()
+4 Fenster
+
+()
+
+()
+
+()
+
+
+
+–
+
+–
+
+
+
+
+
+–
+
+–
+
+–
+
+–
+
+()
+
+()
+
+
+
+–
+
+–
+
+–
+
+()
+
+()
+
+() ()
+
+
+
+–
+
+Gebäudehülle
+
+Anforderungen:
+
+1
+
+Opake Bauteile gegen aussen
+Fenster
+
+0,17 W/m2K
+1,00 W/m2K
+
+Kontrollierte Wohnungslüftung
+Opake Bauteile gegen aussen
+Fenster
+
+0,17 W/m2K
+1,00 W/m2K
 
 2
 
-741.111-A8
+5
 
-8. Komfortlüftung und Solaranlage:
-– Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung
-– Sonnenkollektoren für Heizung und Wassererwärmung mindestens 5 Prozent der
-Energiebezugsfläche; als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
-9. Solaranlage:
-– Sonnenkollektoren für Heizung und Wassererwärmung mindestens 7 Prozent der
-Energiebezugsfläche; als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
-10. Abwärme:
-– Nutzung von Abwärme, z.B. Fernwärme aus KVA, warme Fernwärme aus ARA oder
-Abwärme aus Industrie; für Heizung und Wassererwärmung ganzjährig.
-11. Wärmekraftkopplung:
-– Wärmekraftkopplungsanlage mit einem elektrischen Wirkungsgrad von mindestens
-30 Prozent für mindestens 70 Prozent des Wärmebedarfs für Heizung und Warmwasser.
+Opake Bauteile gegen aussen
+Fenster
+Kontrollierte Wohnungslüftung
+
+0,15 W/m2K
+1,00 W/m2K
+
+Thermische Solaranlage für Warmwasser mit mind.
+2 % der EBF
+
+()
+
+2
+
+6
+
+741.111-A9
+Opake Bauteile gegen aussen
+0,15 W/m2K
+Fenster
+0,80 W/m2K
+Kontrollierte Wohnungslüftung (KWL)
+
+()
+
+()
+
+()
+
+() () ()
+
+Thermische Solaranlage für Heizung und Warmwasser mit mind. 7 % der EBF
+
+ Standardlösungskombination ist möglich (Beispiel: «1A»)
+() Standardlösungskombination ist möglich, aber bereits durch andere
+abgedeckt (Beispiel: «2A»)
+Randbedingungen:
+Die Jahresarbeitszahl für gasbetriebene Wärmepumpen muss mindestens 1,4 betragen.
+Der Wirkungsgrad der Wärmerückgewinnung bei kontrollierter Wohnungslüftung muss mindestens 80 % betragen.
+Fernwärme: Anschluss an ein Netz mit Wärme aus Kehrichtverbrennungsanlagen, Abwasserreinigungsanlagen oder erneuerbaren Energien, sofern fossiler Anteil ≤ 30%.
+
+
