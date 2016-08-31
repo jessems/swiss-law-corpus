@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2015-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f427a44b-8f9e-40b4-9f2c-f07465b74b0b/html"
+version: "2016-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e1dd6045-1a7e-4fdc-bba0-a1efda05793a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
 format: "portal-html"
 ---
@@ -284,6 +284,16 @@ arrête
 
 <sup>2</sup> Dans ce cas, un nouvel entretien d'appréciation a lieu.
 
+###### Art. 35a Réengagement de retraités[^5]
+
+<sup>1</sup> Le réengagement de personnel au bénéfice d'une pension de retraite s'effectue aux conditions cumulatives suivantes :
+
+- a. le salaire du retraité est fixé selon les règles ordinaires, conformément aux exigences et responsabilités liées au poste ;
+- b. les prestations de retraite de la Caisse de pensions de l'Etat de Vaud sont versées en sus, sauf la rente-pont AVS qui est supprimée tant que dure le réengagement ;
+- c. le retraité est engagé par un contrat de durée déterminée dont la durée n'excède en principe pas une année ;
+- d. en dérogation de l'article 34, alinéa 2, le contrat peut être renouvelé sans limite, sous réserve de la lettre e ci-dessous ;
+- e. l'âge du retraité réengagé et en activité n'excède pas 70 ans révolus.
+
 ###### Art. 36 Transfert – a) Dans un autre service (Lpers, art. 21 et 22)
 
 <sup>1</sup> En cas de transfert au sens de l'article 21, lettre a Lpers[^1] , un nouveau contrat est conclu, si le collaborateur change de service. Le collaborateur reste au bénéfice des droits liés à l'ancienneté.
@@ -310,11 +320,11 @@ arrête
 
 ## Section II Salaire
 
-###### Art. 40 …[^5]
+###### Art. 40 …[^6]
 
-###### Art. 41 …[^6]
+###### Art. 41 …[^7]
 
-###### Art. 42 Modification du cahier des charges avec changement de fonction (Lpers, art. 23)[^7]
+###### Art. 42 Modification du cahier des charges avec changement de fonction (Lpers, art. 23)[^8]
 
 <sup>1</sup> Lorsque le cahier des charges du collaborateur est modifié au point qu'il implique un changement de fonction :
 
@@ -335,21 +345,21 @@ arrête
 
 ## Section III Primes
 
-###### Art. 44 …[^8]
+###### Art. 44 …[^9]
 
-###### Art. 45 …[^9]
+###### Art. 45 …[^10]
 
-###### Art. 46 …[^10]
+###### Art. 46 …[^11]
 
-###### Art. 47 …[^11]
+###### Art. 47 …[^12]
 
-###### Art. 48 …[^12]
+###### Art. 48 …[^13]
 
-###### Art. 49 …[^13]
+###### Art. 49 …[^14]
 
-###### Art. 50 …[^14]
+###### Art. 50 …[^15]
 
-###### Art. 51 …[^15]
+###### Art. 51 …[^16]
 
 ## Section IV Indemnités
 
@@ -369,13 +379,13 @@ arrête
 
 <sup>3</sup> Une indemnité de déménagement peut être accordée au collaborateur transféré.
 
-###### Art. 54 Indemnité pour service de piquet (Lpers, art 28)[^16]
+###### Art. 54 Indemnité pour service de piquet (Lpers, art 28)[^17]
 
 <sup>1</sup> …
 
 <sup>2</sup> Une indemnité pour service de piquet est versée selon des modalités fixées par le Conseil d'Etat.
 
-###### Art. 55 …[^17]
+###### Art. 55 …[^18]
 
 ## Section V Prestations diverses
 
@@ -389,15 +399,15 @@ arrête
 
 ## Section VI Protection sociale
 
-###### Art. 57 Allocations pour enfants (Lpers, art. 32)[^18]
+###### Art. 57 Allocations pour enfants (Lpers, art. 32)[^19]
 
-<sup>1</sup> Les collaborateurs reçoivent les allocations pour enfants conformément aux dispositions de la législation vaudoise sur les allocations familiales[^19] .
+<sup>1</sup> Les collaborateurs reçoivent les allocations pour enfants conformément aux dispositions de la législation vaudoise sur les allocations familiales[^20] .
 
 <sup>2</sup> Le Conseil d'Etat fixe par voie de directive le montant des allocations. Sont réservées les dispositions du droit fédéral relatives au calcul des allocations différentielles.
 
 <sup>3</sup> …
 
-###### Art. 58 Paiement du salaire en cas d'incapacité de travail[^20] – a) Durée (Lpers, art. 33 al. 1)
+###### Art. 58 Paiement du salaire en cas d'incapacité de travail[^21] – a) Durée (Lpers, art. 33 al. 1)
 
 <sup>1</sup> En cas d'absence pour cause de maladie ou d'accident constaté par certificat médical, le salaire est payé, sous réserve de l'alinéa 3,
 
@@ -408,7 +418,7 @@ arrête
   - la 2e année pendant deux mois;
   - dès la 3e année pendant quatre mois.
 
-<sup>2</sup> Dans tous les cas, le droit au salaire cesse dès la date à laquelle le collaborateur est reconnu définitivement invalide conformément aux dispositions de la loi sur la Caisse de pensions.
+<sup>2</sup> Dans tous les cas, le droit au salaire cesse dès la date à laquelle le collaborateur est reconnu définitivement invalide conformément aux dispositions régissant la Caisse de pensions de l'Etat de Vaud.
 
 <sup>3</sup> Dans les cas particulièrement dignes d'intérêt, l'autorité d'engagement, sur préavis du SPEV, peut aller au-delà de ces normes. Inversement, elle peut réduire les prestations de l'Etat ou les supprimer, lorsque l'accident ou la maladie est dû à une faute du collaborateur.
 
@@ -430,7 +440,7 @@ arrête
 
 <sup>3</sup> Les réductions de salaire prévues à l'alinéa 2 ne sont opérées que pour le temps de service qui excède celui mentionné à l'alinéa premier ou qui ne coïncide pas avec les vacances.
 
-<sup>4</sup> Les allocations prévues pas la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes astreintes au service militaire ou à la protection civile[^21] sont acquises à l'Etat jusqu'à concurrence du salaire versé.
+<sup>4</sup> Les allocations prévues pas la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes astreintes au service militaire ou à la protection civile[^22] sont acquises à l'Etat jusqu'à concurrence du salaire versé.
 
 <sup>5</sup> Le paiement du salaire est subordonné à un temps de redevance après le dernier service accompli, à défaut de quoi le collaborateur sera appelé à rembourser prorata temporis la différence entre le salaire reçu et les allocations encaissées par l'Etat de la Caisse de compensation.
 
@@ -487,31 +497,31 @@ arrête
 
 ### Sous-section I congé de maternité
 
-###### Art. 66 Principe (Lpers, art. 35 litt. a)[^22]
+###### Art. 66 Principe (Lpers, art. 35 litt. a)[^23]
 
 <sup>1</sup> Le Service accorde à la collaboratrice, sur la base d'un certificat médical, un congé de maternité, pendant la période comprise entre 2 semaines avant et 4 mois après l'accouchement.
 
 <sup>2</sup> Ce congé ne peut être fractionné.
 
-###### Art. 67 Cas spéciaux : absence partielle[^23]
+###### Art. 67 Cas spéciaux : absence partielle[^24]
 
 <sup>1</sup> Toute absence, même partielle, pendant la période prévue à l'article 66 à l'exception des maladies et accidents professionnels, est imputée sur le congé de maternité et entraîne, le cas échéant, une modification correspondante des dates de début et de fin de congé.
 
-###### Art. 68 Ayants droit[^24]
+###### Art. 68 Ayants droit[^25]
 
-<sup>1</sup> Le congé de maternité est accordé aux collaboratrices qui en remplissent les conditions posées par la loi fédérale sur les allocations pour perte de gains en cas de service et de maternité[^21] .
+<sup>1</sup> Le congé de maternité est accordé aux collaboratrices qui en remplissent les conditions posées par la loi fédérale sur les allocations pour perte de gains en cas de service et de maternité[^22] .
 
 <sup>2</sup> Pour celles qui ne rempliraient pas les conditions fixées par ladite loi, une directive du Conseil d'Etat précise les modalités d'octroi du congé, en particulier la possibilité de prévoir un temps de redevance.
 
-###### Art. 69 …[^25]
+###### Art. 69 …[^26]
 
-###### Art. 70 Modification des dates du congé (Lpers, art. 35 litt. a)[^26]
+###### Art. 70 Modification des dates du congé (Lpers, art. 35 litt. a)[^27]
 
 <sup>1</sup> Les dates du congé ne sont pas modifiées en fonction de la date effective de l'accouchement, sauf si celui-ci intervient avant le début du congé accordé ou si une absence intervient dans les deux semaines précédant l'accouchement (art. 67).
 
 <sup>2</sup> Dans ces cas, un congé de maternité de quatre mois est accordé, dès la cessation de l'activité professionnelle, mais au plus tard le jour de l'accouchement.
 
-###### Art. 71 …[^27]
+###### Art. 71 …[^28]
 
 ###### Art. 72 Directive
 
@@ -529,7 +539,7 @@ arrête
 
 ### Sous-section III congé de paternité
 
-###### Art. 75 (Lpers, art. 35 litt. c)[^28]
+###### Art. 75 (Lpers, art. 35 litt. c)[^29]
 
 <sup>1</sup> Sur présentation de l'acte de naissance ou d'une pièce officielle, le collaborateur a droit à un congé de paternité.
 
@@ -549,7 +559,7 @@ arrête
 
 ### Sous-section V congé d'adoption
 
-###### Art. 77 Conditions (Lpers, art. 35 litt. e)[^29]
+###### Art. 77 Conditions (Lpers, art. 35 litt. e)[^30]
 
 <sup>1</sup> Dès l'octroi de l'autorisation d'accueil d'un enfant en vue d'adoption, le collaborateur a droit à un congé d'adoption.
 
@@ -595,7 +605,7 @@ arrête
 
 ## Section IX Autres congés
 
-###### Art. 83 Congés de courte durée (Lpers, art. 35 al. 4)[^30]
+###### Art. 83 Congés de courte durée (Lpers, art. 35 al. 4)[^31]
 
 <sup>1</sup> Le collaborateur a droit à des congés de courte durée payés, dans les cas suivants :
 
@@ -823,7 +833,7 @@ arrête
 - 11 heures par jour lorsque l'horaire variable est appliqué;
 - 10 heures 30 lorsque des heures supplémentaires sont ordonnées.
 
-<sup>2</sup> Des exceptions aux maxima prévus à l'alinéa premier peuvent être admises dans les secteurs soumis à une activité continue (24 heures/24), dans les limites de la loi fédérale sur le travail[^31] ou en cas d'accord entre les parties.
+<sup>2</sup> Des exceptions aux maxima prévus à l'alinéa premier peuvent être admises dans les secteurs soumis à une activité continue (24 heures/24), dans les limites de la loi fédérale sur le travail[^32] ou en cas d'accord entre les parties.
 
 <sup>3</sup> Cette durée maximale ne s'applique pas aux fonctions concernées par l'article 121.
 
@@ -1025,13 +1035,13 @@ arrête
 
 <sup>3</sup> Le contrat est signé par l'autorité d'engagement. Il est également signé par le collaborateur. Il est réputé accepté par le collaborateur s'il n'est pas signé dans un délai que fixera le SPEV.
 
-###### Art. 147 …[^32]
+###### Art. 147 …[^33]
 
-###### Art. 148 …[^33]
+###### Art. 148 …[^34]
 
-###### Art. 149 …[^34]
+###### Art. 149 …[^35]
 
-###### Art. 150 …[^35]
+###### Art. 150 …[^36]
 
 ###### Art. 151 Décisions prises avant le 1er janvier 2003
 
@@ -1051,13 +1061,13 @@ arrête
 
 <sup>1</sup> La durée de l'activité prévue à l'article 80, lettre c commence à courir depuis l'entrée en fonction du collaborateur à l'Etat.
 
-###### Art. 155 Auxiliaires (Lpers, art. 2)[^36]
+###### Art. 155 Auxiliaires (Lpers, art. 2)[^37]
 
 <sup>1</sup> L'auxiliaire est une personne engagée pour une activité irrégulière, et momentanée sauf accord différent entre les parties. Il n'occupe pas un poste.
 
-<sup>2</sup> Le contrat du personnel auxiliaire est soumis au CO[^2] , sous réserve des dispositions relatives aux vacances, aux allocations familiales, à l'assurance accidents, à la maladie et aux jours fériés, pour lesquelles les dispositions du présent règlement sont applicables. Les auxiliaires bénéficient des prestations applicables aux collaborateurs engagés par contrat de durée déterminée s'agissant de la durée du paiement du salaire en cas d'incapacité de travail (art. 58, al. 1, lit. c). Les collaboratrices bénéficient des allocations de maternité conformément aux dispositions de la loi fédérale sur les allocations pour perte de gains et de maternité[^21] .
+<sup>2</sup> Le contrat du personnel auxiliaire est soumis au CO[^2] , sous réserve des dispositions relatives aux vacances, aux allocations familiales, à l'assurance accidents, à la maladie et aux jours fériés, pour lesquelles les dispositions du présent règlement sont applicables. Les auxiliaires bénéficient des prestations applicables aux collaborateurs engagés par contrat de durée déterminée s'agissant de la durée du paiement du salaire en cas d'incapacité de travail (art. 58, al. 1, lit. c). Les collaboratrices bénéficient des allocations de maternité conformément aux dispositions de la loi fédérale sur les allocations pour perte de gains et de maternité[^22] .
 
-<sup>3</sup> Le salaire est fixé par l'autorité d'engagement sur préavis du SPEV. En principe, il ne dépasse pas le minimum de l'article 7 LPP[^37] .
+<sup>3</sup> Le salaire est fixé par l'autorité d'engagement sur préavis du SPEV. En principe, il ne dépasse pas le minimum de l'article 7 LPP[^38] .
 
 <sup>4</sup> Le contrat est passé en la forme écrite lorsque l'engagement est supérieur à trois mois.
 
@@ -1065,7 +1075,7 @@ arrête
 
 ###### Art. 156 Abrogation
 
-<sup>1</sup> A l'exception des articles 34 à 36 l'arrêté du 22 décembre 1950 d'application de la loi de 9 juin 1947 sur le statut général des fonctions publiques cantonales est abrogé[^38] .
+<sup>1</sup> A l'exception des articles 34 à 36 l'arrêté du 22 décembre 1950 d'application de la loi de 9 juin 1947 sur le statut général des fonctions publiques cantonales est abrogé[^39] .
 
 <sup>2</sup> L'arrêté du 24 janvier 2000 relatif aux conflits collectifs et à leurs conséquences est abrogé.
 
@@ -1077,42 +1087,43 @@ arrête
 [^2]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 [^3]: BLV 413
 [^4]: RS section 412.1
-[^5]: Historique: Modif. 6 du 28.11.2008 (Abrogation Art. 40; entrée en vigueur au 01.12.2008)
-[^6]: Historique: Modif. 6 du 28.11.2008 (Abrogation Art. 41; entrée en vigueur au 01.12.2008)
-[^7]: Historique: Modif. 7 du 17.03.2010 (Abrogation Al. 1 b; entrée en vigueur au 01.04.2010)
-[^8]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 44; entrée en vigueur au 01.07.2004)
-[^9]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 45; entrée en vigueur au 01.07.2004)
-[^10]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 46; entrée en vigueur au 01.07.2004)
-[^11]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 47; entrée en vigueur au 01.07.2004)
-[^12]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 48; entrée en vigueur au 01.07.2004)
-[^13]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 49; entrée en vigueur au 01.07.2004)
-[^14]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 50; entrée en vigueur au 01.07.2004)
-[^15]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 51; entrée en vigueur au 01.07.2004)
-[^16]: Historique: Modif. 7 du 17.03.2010 (Abrogation Al. 1; entrée en vigueur au 01.04.2010; Modification Al. t; entrée en vigueur au 01.04.2010)
-[^17]: Historique: Modif. 7 du 17.03.2010 (Abrogation Art. 55; entrée en vigueur au 01.04.2010)
-[^18]: Historique: Modif. 4 du 13.12.2006 (Modification Al. 1-2; entrée en vigueur au 01.01.2007) / Modif. 5 du 20.02.2008 (Modification Al. 2 a; entrée en vigueur au 01.01.2008) / Modif. 8 du 17.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Abrogation Al. 3; entrée en vigueur au 01.01.2015)
-[^19]: Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille ( BLV 836.01)
-[^20]: Historique: Modif. 9 du 02.12.2015 (Introduction Art. 35a; entrée en vigueur au 01.09.2016; Modification Al. 2; entrée en vigueur au 01.09.2016) / Modif. 10 du 16.11.2016 (Introduction Art. 35a; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017)
-[^21]: Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de maternité (RS 834.1)
-[^22]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005) / Modif. 11 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
-[^23]: Historique: Modif. 3 du 29.06.2005 (Modification Art. 67; entrée en vigueur au 01.07.2005) / Modif. 11 du 18.04.2018 (Abrogation Art. 67; entrée en vigueur au 01.05.2018)
-[^24]: Historique: Modif. 3 du 29.06.2005 (Modification Art. 68; entrée en vigueur au 01.07.2005)
-[^25]: Historique: Modif. 3 du 29.06.2005 (Abrogation Art. 69; entrée en vigueur au 01.07.2005)
-[^26]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005) / Modif. 11 du 18.04.2018 (Abrogation Art. 70; entrée en vigueur au 01.05.2018)
-[^27]: Historique: Modif. 3 du 29.06.2005 (Abrogation Art. 71; entrée en vigueur au 01.07.2005)
-[^28]: Historique: Modif. 14 du 09.12.2020 (Modification Al. 2; entrée en vigueur au 01.02.2021; Introduction Al. 3-4; entrée en vigueur au 01.02.2021)
-[^29]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005) / Modif. 14 du 09.12.2020 (Introduction Art. 75, Al. 3-4; entrée en vigueur au 01.02.2021; Abrogation Al. 3; entrée en vigueur au 01.02.2021)
-[^30]: Historique: Modif. 4 du 13.12.2006 (Modification Al. 1 tt 1-2; entrée en vigueur au 01.01.2007)
-[^31]: Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
-[^32]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 147; entrée en vigueur au 01.10.2003)
-[^33]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 148; entrée en vigueur au 01.10.2003)
-[^34]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 149; entrée en vigueur au 01.10.2003)
-[^35]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 150; entrée en vigueur au 01.10.2003)
-[^36]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005)
-[^37]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^38]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
-[^39]: Voir l'organigramme de l'Etat de Vaud
-[^40]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
-[^41]: Code des obligations du 30 mars 1911, RS 220
-[^42]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-[^43]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^5]: Historique: Modif. 9 du 02.12.2015 (Introduction Art. 35a; entrée en vigueur au 01.09.2016) / Modif. 10 du 16.11.2016 (Introduction Art. 35a; entrée en vigueur au 01.01.2017)
+[^6]: Historique: Modif. 6 du 28.11.2008 (Abrogation Art. 40; entrée en vigueur au 01.12.2008)
+[^7]: Historique: Modif. 6 du 28.11.2008 (Abrogation Art. 41; entrée en vigueur au 01.12.2008)
+[^8]: Historique: Modif. 7 du 17.03.2010 (Abrogation Al. 1 b; entrée en vigueur au 01.04.2010)
+[^9]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 44; entrée en vigueur au 01.07.2004)
+[^10]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 45; entrée en vigueur au 01.07.2004)
+[^11]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 46; entrée en vigueur au 01.07.2004)
+[^12]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 47; entrée en vigueur au 01.07.2004)
+[^13]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 48; entrée en vigueur au 01.07.2004)
+[^14]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 49; entrée en vigueur au 01.07.2004)
+[^15]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 50; entrée en vigueur au 01.07.2004)
+[^16]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 51; entrée en vigueur au 01.07.2004)
+[^17]: Historique: Modif. 7 du 17.03.2010 (Abrogation Al. 1; entrée en vigueur au 01.04.2010; Modification Al. t; entrée en vigueur au 01.04.2010)
+[^18]: Historique: Modif. 7 du 17.03.2010 (Abrogation Art. 55; entrée en vigueur au 01.04.2010)
+[^19]: Historique: Modif. 4 du 13.12.2006 (Modification Al. 1-2; entrée en vigueur au 01.01.2007) / Modif. 5 du 20.02.2008 (Modification Al. 2 a; entrée en vigueur au 01.01.2008) / Modif. 8 du 17.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Abrogation Al. 3; entrée en vigueur au 01.01.2015)
+[^20]: Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille ( BLV 836.01)
+[^21]: Historique: Modif. 9 du 02.12.2015 (Modification Al. 2; entrée en vigueur au 01.09.2016) / Modif. 10 du 16.11.2016 (Introduction Art. 35a; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017)
+[^22]: Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de maternité (RS 834.1)
+[^23]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005) / Modif. 11 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
+[^24]: Historique: Modif. 3 du 29.06.2005 (Modification Art. 67; entrée en vigueur au 01.07.2005) / Modif. 11 du 18.04.2018 (Abrogation Art. 67; entrée en vigueur au 01.05.2018)
+[^25]: Historique: Modif. 3 du 29.06.2005 (Modification Art. 68; entrée en vigueur au 01.07.2005)
+[^26]: Historique: Modif. 3 du 29.06.2005 (Abrogation Art. 69; entrée en vigueur au 01.07.2005)
+[^27]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005) / Modif. 11 du 18.04.2018 (Abrogation Art. 70; entrée en vigueur au 01.05.2018)
+[^28]: Historique: Modif. 3 du 29.06.2005 (Abrogation Art. 71; entrée en vigueur au 01.07.2005)
+[^29]: Historique: Modif. 14 du 09.12.2020 (Modification Al. 2; entrée en vigueur au 01.02.2021; Introduction Al. 3-4; entrée en vigueur au 01.02.2021)
+[^30]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005) / Modif. 14 du 09.12.2020 (Introduction Art. 75, Al. 3-4; entrée en vigueur au 01.02.2021; Abrogation Al. 3; entrée en vigueur au 01.02.2021)
+[^31]: Historique: Modif. 4 du 13.12.2006 (Modification Al. 1 tt 1-2; entrée en vigueur au 01.01.2007)
+[^32]: Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
+[^33]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 147; entrée en vigueur au 01.10.2003)
+[^34]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 148; entrée en vigueur au 01.10.2003)
+[^35]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 149; entrée en vigueur au 01.10.2003)
+[^36]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 150; entrée en vigueur au 01.10.2003)
+[^37]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005)
+[^38]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
+[^39]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
+[^40]: Voir l'organigramme de l'Etat de Vaud
+[^41]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
+[^42]: Code des obligations du 30 mars 1911, RS 220
+[^43]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
+[^44]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
