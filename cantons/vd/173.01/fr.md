@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.01"
 title: "LOI d'organisation judiciaire"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/96910/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/96914/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19064"
 format: "pdf"
 ---
 
-Adopté le 12.12.1979, entrée en vigueur le 01.01.1981 - Etat au 01.01.2014 (en vigueur)
+Adopté le 12.12.1979, entrée en vigueur le 01.01.1981 - Etat au 01.09.2016 (en vigueur)
 
 LOI
 d'organisation judiciaire
@@ -668,7 +668,7 @@ Principe
 L'âge obligatoire de la retraite, la démission, la non-réélection, la destitution et le renvoi pour justes motifs, selon le cas,
 peuvent seuls mettre fin à la charge du magistrat judiciaire.
 Art. 48
-Limite d'âge et démission 21, 34
+Limite d'âge et démission 21, 34, 35
 1
 Les magistrats judiciaires sont assurés à la Caisse de pensions de l'Etat de Vaud pour autant qu'ils en remplissent les
 conditions d'affiliation.
@@ -1542,7 +1542,7 @@ loi.
 Entrée en vigueur : 01.01.1981.
 
 en vigueur
-Etat au 01.01.2014
+Etat au 01.09.2016
 
 Tableau des modifications ( LOJV )
 
@@ -3820,6 +3820,16 @@ bloc le 28.10.2008
 
 (RA/FAO 11.11.2008)
 
+EMPL :
+Législature 2007-2012,
+TOME 6 Conseil d'Etat 368
+
+1er débat :
+TOME 6 Grand Conseil 356
+
+2ème débat :
+TOME 6 Grand Conseil 499
+
 ev le 01.01.2009
 
 (RA/FAO 30.12.2008)
@@ -3833,16 +3843,16 @@ Art.
 Alinéa(s)
 1
 
-18
-
-1
-
 En vigueur le
 
 Etat
 Modification
 
 historique
+
+18
+
+1
 
 Modification
 
@@ -4197,6 +4207,7 @@ T2, C3bis
 Alinéa(s)
 
 2
+67
 
 En vigueur le
 
@@ -4210,8 +4221,6 @@ historique
 Introduction
 
 historique
-
-67
 
 1 c,l, 4
 
