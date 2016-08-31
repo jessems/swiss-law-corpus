@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/173813/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/173815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -183,23 +183,29 @@ l’assignation.
 Art. 14 Responsabilité pénale
 Indépendamment des sanctions administratives qui peuvent leur être infligées en application du présent statut, les membres du corps enseignant qui enfreignent leurs devoirs de service
 restent passibles des peines prévues par les dispositions pénales fédérales et cantonales.
-Art. 14A(28)Prise en charge des frais de procédure et honoraires d'avocat
+Art. 14A(46)Prise en charge des frais de procédure et honoraires d'avocat
 1 Les frais de procédure et honoraires d'avocat effectifs à la charge d'un membre du personnel en raison d'une procédure de nature civile, pénale ou administrative initiée contre lui par
 des tiers pour des faits en relation avec son activité professionnelle sont pris en charge par l'Etat pour autant que, cumulativement :
-a) la procédure ne soit pas initiée par l'Etat lui-même;
-b) le membre du personnel n'ait pas commis de faute grave et intentionnelle.
+a) le membre du personnel concerné ait obtenu au préalable l'accord du chef du département ou de la personne déléguée par lui quant à ladite prise en charge;
+b) le membre du personnel n'ait pas commis de faute grave et intentionnelle;
+c) la procédure ne soit pas initiée par l'Etat lui-même.
 2 Les frais de procédure et honoraires d'avocat effectifs liés à une procédure initiée par un membre du personnel en relation avec son activité professionnelle sont également pris en
 charge pour autant que, cumulativement :
-a) le membre du personnel concerné ait obtenu au préalable l'accord du chef de département, quant à la procédure à intenter;
+a) le membre du personnel concerné ait obtenu au préalable l'accord du chef du département ou de la personne déléguée par lui, quant à la procédure à intenter;
 b) le membre du personnel n'ait pas commis de faute grave et intentionnelle;
 c) la procédure ne soit pas dirigée contre l'Etat.
-3 La prise en charge des frais de procédure et honoraires d'avocat intervient en principe sous forme d'avances en cours de procédure, sur la base d'une décision du chef du
-département.
-4 La prise en charge s'élève au maximum aux montants à la charge du membre du personnel, sur la base de justificatifs détaillés. Le département revoit en particulier l'exactitude, la
-pertinence et la quotité des demandes de provisions et des factures produites. Il peut demander au membre du personnel concerné de les faire taxer.
-5 La prise en charge des frais de procédure et honoraires d'avocat est subsidiaire à la couverture de ceux-ci par une éventuelle assurance de l'Etat ou du membre du personnel
-concerné, par un syndicat ou une association professionnelle ou par un autre tiers.
-6 Les dépens judiciairement alloués au membre du personnel sont cédés à l'Etat. Ceux auxquels le membre du personnel est condamné sont remboursés par l'Etat.
+3 Les frais de procédure et honoraires d'avocat liés à une procédure initiée par un membre du personnel contre un autre membre du personnel ne sont pas pris en charge.
+4 La prise en charge des frais de procédure et honoraires d’avocat intervient en principe sous forme d’avances en cours de procédure, sur la base d’une décision du département
+concerné.
+5 La prise en charge s'élève au maximum à 100 000 F par cas, comprenant :
+a) les frais de procédure;
+b) les honoraires d'avocat jusqu'à un tarif horaire de maximum 300 F et un montant maximal de 25 000 F par instance.
+6 Dans des cas exceptionnels, un montant supérieur à 100 000 F par cas peut être alloué après accord du chef du département.
+7 La prise en charge des frais de procédure et honoraires d'avocat est subsidiaire à leur couverture par une éventuelle assurance de l'Etat ou du membre du personnel concerné, par un
+syndicat ou une association professionnelle ou par un autre tiers.
+8 La personne bénéficiaire de la prise en charge cède à l'Etat les dépens qui lui ont été alloués. L'Etat procède par compensation sur le traitement selon l’article 36. L'Etat rembourse à
+la personne bénéficiaire les dépens auxquels cette dernière a été condamnée.
+9 Les modalités de la prise en charge des frais de procédure et honoraires d'avocat sont fixées dans une directive.
 Art. 15 Inventions
 1 Les inventions, brevetables ou non, les créations, les manuels et le matériel d’enseignement qu’une maîtresse ou un maître a réalisés ou auxquels il a participé en exécution d’un
 mandat prévu par son cahier des charges, appartiennent à l’Etat.
@@ -255,12 +261,12 @@ décence.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
 un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
+
 général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(19)
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (19)
 Art. 22 Absences
 1 Un membre du corps enseignant empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le plus tôt possible son supérieur direct et justifier son absence.
 2 Tout accident doit être signalé dans le plus bref délai au service des assurances de l’Etat.
-
 3 Un certificat médical peut être exigé.
 4 Les absences sont contrôlées par l’autorité scolaire.
 Art. 23 Interdiction d’accepter des dons
@@ -378,7 +384,6 @@ traitement;
 1° En cas d’examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue d'obtenir un titre exigé, un congé de 2 semaines avec maintien
 du traitement plein peut être accordé; une 3e semaine de congé peut être accordée mais elle entraîne une retenue d’un quart de traitement; à partir de la 4 e semaine, le
 traitement est supprimé. Les différents congés pris dans le courant d’une année scolaire s’additionnent pour le calcul de la retenue;
-
 2° En cas d'examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue de l'obtention d'un titre auprès de l'IUFE, ou d'une autre haute
 école pédagogique équivalente, un congé peut être accordé sur présentation d'une attestation de l'institut ou de la haute école concerné-e :
 – 2 jours avec maintien du traitement plein pour un examen,
@@ -458,12 +463,12 @@ Art. 37 Service obligatoire
 traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l’Etat, jusqu’à concurrence du traitement versé.
 2 Pendant la première année d’activité, le traitement n’est pas versé durant l'école de recrue ou le service civil de remplacement.
 3 La conseillère ou le conseiller d'Etat chargé du département peut réduire ou supprimer le traitement lorsque le membre du personnel enseignant accomplit un service volontaire ou
+
 subit une peine d'arrêts en dehors du service, ou si l'Etat devait être mis abusivement à contribution en payant le traitement entier.(11)
 4 Durant une période d’avancement, le membre du personnel enseignant a droit à la totalité de son traitement. Il doit toutefois s’engager par écrit à rester au service de l’Etat au moins 2
 ans après cette période.
 
 Chapitre VIII Assurances
-
 Art. 38(4)
 Art. 39 Assurance-accidents
 1 L’Etat pourvoit à l’assurance des membres du personnel enseignant contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur
@@ -536,12 +541,12 @@ disposition.
 Art. 49 Affectation
 1 La lettre de nomination ne limite pas le droit du département de confier à l'intéressée ou l’intéressé une fonction ou un enseignement dans une autre école ou, le cas échéant, dans
 un autre niveau d'enseignement (primaire ou secondaire, y inclus le tertiaire B) que celui pour lequel il a été nommé. En principe, un changement d'affectation ne peut entraîner de
+
 diminution de salaire. Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la résiliation des rapports de service pour motif fondé au sens de
 l'article 141, alinéa 3, de la loi sur l'instruction publique.(45)
 2 Tout fonctionnaire peut demander son changement d’affectation.
 
 Chapitre II Mise au concours des fonctions permanentes
-
 Art. 50(29) Renseignements complémentaires
 1 Lorsque les documents fournis par les candidats ne donnent pas tous les renseignements nécessaires à l’évaluation des candidatures, des tests de la personnalité ou des tests
 d’évaluation des potentiels peuvent être effectués.
@@ -621,11 +626,11 @@ que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'embl
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (30)
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
 Art. 58(7) Suspension provisoire
+
 1 Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat peut, de son propre chef ou à la demande de l'intéressé, suspendre
 provisoirement le membre du personnel enseignant auquel une faute, de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction, est reprochée.
 2 Cette décision est notifiée par lettre motivée.
 3 La suspension provisoire peut entraîner la suppression de toutes prestations à la charge de l'Etat.
-
 4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des
 devoirs de service ou de fonction peut cependant agir rétroactivement au jour d'ouverture de l'enquête administrative.
 Art. 59 Autorité disciplinaire
@@ -704,10 +709,10 @@ professionnelle exigée :
 2° qui exerce dans l'enseignement professionnel une activité accessoire à l'année parallèlement à une activité professionnelle principale du même domaine;
 3° qui dispense un enseignement professionnel spécialisé pour une durée déterminée;
 4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, sauf dans des situations particulières justifiées.
+
 Art. 67(27) Autorité d’engagement
 1 L’engagement d'une chargée ou d'un chargé d'enseignement est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions d’engagement (titres et taux d’activité).
-
 Art. 67A(20) Inscription avant engagement – formation professionnelle
 Lorsqu’une fonction permanente d'enseignante ou d'enseignant de formation professionnelle au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, est à
 pourvoir, la direction de l'établissement scolaire ouvre une inscription interne au sein du département et une inscription publique, qui doivent permettre aux candidates et candidats de
@@ -790,6 +795,7 @@ Art. 79 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une chargée ou un chargé d'enseignement n'est plus en mesure, pour des
 raisons de santé ou d'invalidité, de remplir ses devoirs de fonction. (11)
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser la chargée ou le chargé d’enseignement dans une autre fonction.
+
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la chargée ou le chargé
 d’enseignement, doit être constatée par le médecin-conseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et
 le ou les médecins traitants de l’intéressé.
@@ -870,10 +876,10 @@ identique d’une année scolaire à l’autre.(43)
 Chapitre II Traitement, absence pour cause de maladie ou d’accident
 Art. 89 Traitement
 Le traitement est fixé par la loi sur le traitement.
+
 Art. 90 Absence pour cause de maladie ou d'accident
 1 Pendant la première année de service à l’Etat de Genève, le traitement est :
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
-
 1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
 b) supprimé après 3 mois d'absence continue ou discontinue.
@@ -949,10 +955,10 @@ secondaire à l'Université de Genève, ou dans tout institut de formation d'ens
 secondaire, s’agissant des disciplines concernées par ce diplôme.(37)
 Art. 99(20) Autorité d'engagement
 L'engagement des maîtresses et maîtres stagiaires en responsabilité est du ressort des directions générales, d'entente avec les directions d'établissements scolaires.
+
 Art. 100 (20) Durée
 1 La durée du stage doit répondre aux exigences de la formation.
 2 Elle est d’une année scolaire, non renouvelable, sauf cas de force majeure, pour le cursus maîtrise universitaire. (37)
-
 3 Elle est de deux années scolaires, non renouvelable, sauf cas de force majeure, pour le cursus diplôme de formation continue. (37)
 Art. 101 (20) Contrat
 Le contrat fait l'objet d'une lettre de l'autorité d'engagement qui mentionne notamment :
@@ -1027,10 +1033,10 @@ département, peut résilier avec effet immédiat les rapports de service.(43)
 6 Dans tous les cas, le département renonce en principe immédiatement aux services de la maîtresse ou du maître stagiaire en responsabilité. (37)
 
 Chapitre V(20) Voies de recours
+
 Art. 112 (20) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 109, lettre b, et 111 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
 auprès de la chambre administrative de la Cour de justice.(42)
-
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
@@ -1105,11 +1111,11 @@ c) en cas d’insuffisance de prestations;
 d) en cas d'inaptitude à remplir les exigences du poste;
 e) en cas de disparition durable d'un motif d'engagement.
 2 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut libérer, le cas échéant immédiatement, la
+
 suppléante ou le suppléant de son obligation de travailler.
 3 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service avec effet immédiat, en particulier en cas de violation grave des devoirs de service
 ou de fonction. Dans ce cas, la conseillère ou le conseiller d’Etat chargé du département libère en principe immédiatement la suppléante ou le suppléant de son obligation de travailler.
 4 La décision est notifiée par lettre motivée après que l'intéressée ou l'intéressé a été entendu.
-
 Art. 125 (20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 En cas de rupture de l’engagement en cours d’année scolaire, les suppléantes et les suppléants reçoivent une indemnité de vacances de 16% calculée sur le montant du traitement
@@ -1180,13 +1186,13 @@ enseignant.
 Chapitre III(20) Responsabilité disciplinaire et sanctions
 Art. 135 (20) Responsabilité disciplinaire pour faute
 1 Les suppléantes ou suppléants qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet d'une sanction disciplinaire.
-2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par la suppléante ou le suppléantet sur les poursuites pénales dont elle ou il peut être l'objet.
+2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par la suppléante ou le suppléant et sur les poursuites pénales dont elle ou il peut être l'objet.
 3 La responsabilité disciplinaire se prescrit par 1 an après la découverte de la violation des devoirs de service ou de fonction et en tout cas 5 ans après la dernière violation.
+
 Art. 136 (20) Sanctions disciplinaires
 Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravité :
 a) prononcé par la supérieure ou le supérieur hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
-
 b) prononcée par la conseillère ou le conseiller d'Etat chargé du département :
 2° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 137 (20) Procédure
@@ -1261,9 +1267,9 @@ l'objet d'une rétribution mensuelle ont droit à une indemnité se substituant 
 2 Dans ce cas, les articles 37 et 73 s'appliquent.
 
 Chapitre III(20) Fin des rapports de service
+
 Art. 149 (20) Fin des rapports de service
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
-
 2 Le contrat est révocable en tout temps par les deux parties avec effet immédiat.
 
 Chapitre IV(20) Voie judiciaire
@@ -1338,9 +1344,9 @@ représentants du corps enseignant.
 3 La commission s’organise librement. Elle peut, en particulier, créer des sous-commissions, présidées par l’un de ses membres et recourir au service d’autres fonctionnaires en qualité
 d’experts.
 4 Le secrétariat de la commission est assuré par le département.
+
 Art. 163 (20) Décharge
 Les membres de la commission paritaire sont mis au bénéfice d’une décharge pour l’exercice de leur mandat.
-
 Art. 164 (20) Durée, désignation, élection
 1 La commission paritaire est constituée pour une durée de 5 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonction le 1 er décembre suivant.(41)
 2 Sur proposition du département, le Conseil d’Etat nomme par arrêté les membres de la commission paritaire.
@@ -1513,3 +1519,5 @@ a. : 6°cons., 51, 77, 94, 123
 a. : 7B/9, 7B/10
 45. n.t. : intitulé du règlement, 1/c 2°, 1A (note), 1A phr. 1, 1A/a, 49/1, 84
 27.07.2016 29.08.2016
+46. n.t. : 14A
+31.08.2016 01.09.2016
