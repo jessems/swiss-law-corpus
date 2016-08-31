@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "510.62.1"
 title: "RÈGLEMENT d'application de la loi du 8 mai 2012 sur la géoinformation"
 lang: "fr"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/136169/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/136170/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24297"
 format: "pdf"
 ---
 
-Adopté le 28.11.2012, entrée en vigueur le 01.01.2013 - Etat au 01.03.2015 (en vigueur)
+Adopté le 28.11.2012, entrée en vigueur le 01.01.2013 - Etat au 01.09.2016 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 8 mai 2012 sur la géoinformation
@@ -490,7 +490,7 @@ b. permet la mise à jour d'une géodonnée de base ;
 c. tend à promouvoir ses intérêts ou à soutenir son action ; ou
 d. est exclusivement destinée à des fins de test.
 Art. 36
-Emolument de base
+Emolument de base 2
 1
 L'émolument de base est calculé comme suit :
 a. pour les géodonnées de base, en multipliant la surface de base commandée (km2) par un prix unitaire de 1,
@@ -2861,7 +2861,7 @@ Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 Version 1.1
 
 en vigueur
-Etat au 01.03.2015
+Etat au 01.09.2016
 
 Tableau des modifications ( RLGéo-VD )
 
