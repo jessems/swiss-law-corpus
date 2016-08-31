@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.44"
 title: "Verordnung über die Führung des Pfarrarchivs und der kirchlichen Register"
 lang: "de"
-version: "1973-10-01"
-source: "https://www.lexfind.ch/tolv/134244/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/134245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24022"
 format: "pdf"
 ---
@@ -105,25 +105,29 @@ Verantwortung für die kirchlichen Register demjenigen Pfarrer, der
 das Pfarrarchiv betreut.
 2 Jeder Pfarrer, der in einer Kirchgemeinde eine kirchliche Handlung vollzieht, hat dem am Eintragungsort für die Registerführung
 Verantwortlichen die nötigen Meldungen zu erstatten.
-§ 10. 1 Taufen, Trauungen und Konfirmationen werden in der Ort der
-Kirchgemeinde des Vollzuges, Konversionen am Wohnsitz des Über- Eintragung
-tretenden und Abdankungen am letzten Wohnsitz des Verstorbenen
-ins kirchliche Register eingetragen.
-2 Ausgenommen von dieser Regelung sind Taufen in kantonalen
-Krankenhäusern mit eigenem Taufregister sowie die von den Pfarrern
-der französischen Kirchgemeinschaften Winterthur und Zürich vollzogenen und in deren eigene Register eingetragenen Handlungen. Ferner sollen kirchliche Handlungen, die ausserhalb des Kantons vollzogen,
-nach dortigem Recht aber nicht ins Register eingetragen werden, im
-kirchlichen Register der Wohnsitzgemeinde eines an der Handlung
-beteiligten Gemeindegliedes festgehalten werden.
-§ 11. 1 In die Register der evangelisch-reformierten Kirchgemein- Eintragungsden und der französischen Kirchgemeinschaften Winterthur und Zürich pflichtige
-werden nur Handlungen eingetragen, die von einem nach Massgabe Handlungen
-der Kirchenordnung zum Vollzug kirchlicher Handlungen berechtigten Pfarrer oder Stellvertreter vorgenommen werden.
-2 Vom Pfarrer oder Prediger einer evangelischen Freikirche oder
-Gemeinschaft vollzogene kirchliche Handlungen werden eingetragen,
-sofern ein gleichzeitig der Landeskirche angehörendes Gemeindeglied,
-oder bei Abdankungen dessen Erben, einen entsprechenden Wunsch
-äussern.
-3 Für «ökumenische Trauungen» gelten die vom Kirchenrat herausgegebenen Weisungen.
+§ 10.4 Taufen, Trauungen und Konfirmationen werden in der Ort der
+Kirchgemeinde am Ort des Vollzuges, Abdankungen in der Kirch- Eintragung
+gemeinde am letzten Wohnsitz des Verstorbenen ins kirchliche Regis- a. Grundsatz
+ter eingetragen.
+§ 10 a.3 1 Taufen, Konfirmationen und Trauungen, die durch Pfarr- b. Ausnahmen
+ämter in Institutionen, Pfarrämter mit gemischter Trägerschaft und
+Pfarrämter der Gesamtkirchlichen Dienste sowie in Einrichtungen gemäss § 5 Abs. 1 lit. b der Verordnung über die Seelsorge in Institutionen2 erfolgen, werden in die kirchlichen Register in der Kirchgemeinde
+am Wohnsitz der betreffenden Person eingetragen.
+2 Besteht kein Wohnsitz ausserhalb einer Institution oder einer Einrichtung gemäss § 5 Abs. 1 lit. b der Verordnung über die Seelsorge in
+Institutionen2 oder in einer Kirchgemeinde der Landeskirche, so werden
+Taufen, Konfirmationen, Trauungen und Abdankungen in die Register
+der Kirchgemeinde eingetragen, auf deren Gebiet die Institution, die
+Einrichtung gemäss § 5 Abs. 1 lit. b der Verordnung über die Seelsorge
+in Institutionen2, das Pfarramt mit gemischter Trägerschaft oder das
+Pfarramt der Gesamtkirchlichen Dienste liegt.
+3 Das Pfarramt am Universitätsspital Zürich führt ein Taufregister.
+In dieses werden eingetragen:
+a. Taufen durch das Pfarramt am Universitätsspital Zürich,
+b. Taufen durch ein Pfarramt in einem Spital, sofern keine Eintragung
+gemäss Abs. 1 und 2 erfolgen kann.
+4 Keine Eintragung gemäss § 10 Abs. 1 erfolgt bei Handlungen, die
+von Pfarrerinnen und Pfarrern einer Kirchgemeinschaft vollzogen und
+in die kirchlichen Register dieser Kirchgemeinschaft eingetragen werden.
 
 1. 10. 16 - 94
 
@@ -132,6 +136,24 @@ oder bei Abdankungen dessen Erben, einen entsprechenden Wunsch
 181.44
 
 Führung des Pfarrarchivs und der kirchlichen Register – V
+
+5 Kirchliche Handlungen, die ausserhalb der Landeskirche vollzogen,
+nach dem dortigen Recht aber nicht eingetragen werden, können in den
+kirchlichen Registern der Kirchgemeinde am Wohnsitz eines an der
+Handlung beteiligten Gemeindemitglieds festgehalten werden.
+
+Eintragungspflichtige
+Handlungen
+
+§ 11. 1 In die Register der evangelisch-reformierten Kirchgemeinden und der französischen Kirchgemeinschaften Winterthur und Zürich
+werden nur Handlungen eingetragen, die von einem nach Massgabe
+der Kirchenordnung zum Vollzug kirchlicher Handlungen berechtigten Pfarrer oder Stellvertreter vorgenommen werden.
+2 Vom Pfarrer oder Prediger einer evangelischen Freikirche oder
+Gemeinschaft vollzogene kirchliche Handlungen werden eingetragen,
+sofern ein gleichzeitig der Landeskirche angehörendes Gemeindeglied,
+oder bei Abdankungen dessen Erben, einen entsprechenden Wunsch
+äussern.
+3 Für «ökumenische Trauungen» gelten die vom Kirchenrat herausgegebenen Weisungen.
 
 Änderungen
 und Nachträge
@@ -164,18 +186,17 @@ Archivierung
 
 § 15. Für sämtliche Register sind die durch die Kirchenratskanzlei zu beziehenden einheitlichen Formulare zu verwenden. Abgeschlossene Registerbände bleiben Bestandteil des Pfarrarchivs.
 
-Aufsicht
-
-§ 16. 1 Der Visitator der Bezirkskirchenpflege prüft in jeder Amtsdauer mindestens einmal die kirchlichen Register und nimmt darauf in
-seinem Visitationsbericht Bezug.
-2 Stellt er Mängel fest, so hat der verantwortliche Pfarrer diese innerhalb einer von der Bezirkskirchenpflege festzusetzenden Frist zu beheben. Im Falle von Unklarheiten sind erforderliche Weisungen von der
-Kirchenratskanzlei einzuholen.
-
 4
 
 Führung des Pfarrarchivs und der kirchlichen Register – V
 
 181.44
+
+§ 16. 1 Der Visitator der Bezirkskirchenpflege prüft in jeder Amts- Aufsicht
+dauer mindestens einmal die kirchlichen Register und nimmt darauf in
+seinem Visitationsbericht Bezug.
+2 Stellt er Mängel fest, so hat der verantwortliche Pfarrer diese innerhalb einer von der Bezirkskirchenpflege festzusetzenden Frist zu beheben. Im Falle von Unklarheiten sind erforderliche Weisungen von der
+Kirchenratskanzlei einzuholen.
 
 D. Schlussbestimmung
 § 17. 1 Diese Verordnung tritt am 1. Oktober 1973 in Kraft.
@@ -183,9 +204,22 @@ Inkrafttreten
 2 Sie ersetzt alle ihr widersprechenden früheren Bestimmungen und
 Weisungen.
 
+Übergangsbestimmungen zur Änderung vom 20. April 2016
+(OS 71, 283)
+1 Führen Pfarrämter in Institutionen, Pfarrämter mit gemischter
+Trägerschaft und die Pfarrämter der Gesamtkirchlichen Dienste kirchliche Register, so werden diese mit dem Inkrafttreten von § 10 a geschlossen. Vorbehalten bleibt § 10 a Abs. 3.
+2 Die geschlossenen kirchlichen Register verbleiben im Archiv des
+betreffenden Pfarramts.
+
 1
 
 OS 71, 278.
+LS 181.50.
+3 Eingefügt durch B vom 20. April 2016 (OS 71, 283; ABl 2016-06-10). In Kraft
+seit 1. September 2016.
+4 Fassung gemäss B vom 20. April 2016 (OS 71, 283; ABl 2016-06-10). In Kraft
+seit 1. September 2016.
+2
 
 1. 10. 16 - 94
 
