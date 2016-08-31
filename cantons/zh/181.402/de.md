@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.402"
 title: "Verordnung über das Pfarramt in der Landeskirche"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/134133/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/134135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23985"
 format: "pdf"
 ---
@@ -23,11 +23,11 @@ beschliesst:
 1. Abschnitt: Gegenstand und Geltungsbereich
 § 1. Diese Verordnung regelt in Ergänzung zur Kirchenordnung, Gegenstand
 zur Personalverordnung, zur Vollzugsverordnung zur Personalverordnung und zum Entschädigungsreglement das Pfarramt in der Landeskirche.
-§ 2. Dieser Verordnung unterstehen Pfarrerinnen und Pfarrer Geltungsbereich
+§ 2. 1 Dieser Verordnung unterstehen Pfarrerinnen und Pfarrer Geltungsbereich
 gemäss § 4 PVO.
 a. Pfarrerinnen
-und Pfarrer
-
+2 Die Bestimmungen dieser Verordnung über Pfarrerinnen und und Pfarrer
+Pfarrer in Institutionen gelten für Pfarrerinnen und Pfarrer in Pfarrämtern mit gemischter Trägerschaft und in Pfarrämtern der Gesamtkirchlichen Dienste sinngemäss.14
 § 3. Als Kirchgemeinden im Sinn dieser Verordnung gelten auch: b. Kirchgemeinschaften und
 a. Kirchgemeinschaften im Sinn von Art. 177 Abs. 1 KO,
 Kirchgemeindeverbände
@@ -37,17 +37,18 @@ b. Kirchgemeindeverbände mit eigenen Angestellten.
 A. Grundlagen
 § 4. 1 §§ 5–24 sind anwendbar auf die Wahl von Pfarrerinnen und Geltungsbereich
 Pfarrern auf eine ordentliche, gemeindeeigene oder Ergänzungspfarrstelle.
-2 Die Bestätigungswahl von Pfarrerinnen und Pfarrern auf eine
-ordentliche, gemeindeeigene oder Ergänzungspfarrstelle richtet sich
-nach § 118 des Gesetzes über die politischen Rechte3 und Art. 125 KO.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 1
 
 181.402
 
 Verordnung über das Pfarramt in der Landeskirche
+
+2 Die Bestätigungswahl von Pfarrerinnen und Pfarrern auf eine
+ordentliche, gemeindeeigene oder Ergänzungspfarrstelle richtet sich
+nach § 118 des Gesetzes über die politischen Rechte3 und Art. 125 KO.
 
 Amtsdauer
 
@@ -87,16 +88,18 @@ Voraussetzungen
 § 9. 1 Wird eine Pfarrstelle frei, so prüft der Kirchenrat bei ordentlichen Pfarrstellen gemäss Art. 116 KO und § 71, bei Ergänzungspfarrstellen gemäss Art. 118 KO und § 19 der Verordnung über die Ergänzungspfarrstellen11 und bei gemeindeeigenen Pfarrstellen gemäss Art. 119
 KO, ob die Voraussetzungen für deren Fortbestand erfüllt sind.
 2 Sind die Voraussetzungen gemäss Abs. 1 erfüllt, so lädt der Kirchenrat die Kirchenpflege ein, eine Pfarrwahl für die freie Pfarrstelle einzuleiten.
-3 Die Kirchenpflege beruft binnen vier Monaten nach Vorliegen der
-Einladung gemäss Abs. 2 eine Kirchgemeindeversammlung zur Wahl
-einer Pfarrwahlkommission ein oder beantragt der Kirchgemeindeversammlung binnen derselben Frist das Vorgehen gemäss §§ 23 und 24.
-Der Kirchenrat kann diese Frist auf Gesuch der Kirchenpflege oder
-nach deren Anhörung verlängern.
+
 2
 
 Verordnung über das Pfarramt in der Landeskirche
 
 181.402
+
+3 Die Kirchenpflege beruft binnen vier Monaten nach Vorliegen der
+Einladung gemäss Abs. 2 eine Kirchgemeindeversammlung zur Wahl
+einer Pfarrwahlkommission ein oder beantragt der Kirchgemeindeversammlung binnen derselben Frist das Vorgehen gemäss §§ 23 und 24.
+Der Kirchenrat kann diese Frist auf Gesuch der Kirchenpflege oder
+nach deren Anhörung verlängern.
 
 C. Verfahren mit Pfarrwahlkommission
 § 10. 1 Die Pfarrwahlkommission setzt sich aus den Mitgliedern Pfarrwahlder Kirchenpflege und den von der Kirchgemeindeversammlung zuge- kommission
@@ -121,18 +124,19 @@ kann stattdessen die Zahl der zugewählten Mitglieder der Pfarrwahlkommission he
 § 13. 1 Die Pfarrwahlkommission konstituiert sich mit Ausnahme d. Konstituierung
 der Präsidentin oder des Präsidenten auf dessen oder deren Einladung
 selber.
-2 Die weiterhin in der Kirchgemeinde tätigen Pfarrerinnen und
-Pfarrer sowie die Leiterin oder der Leiter des Gemeindekonvents nehmen an den Sitzungen der Pfarrwahlkommission mit beratender Stimme
-teil.
-3 Leitet eine Pfarrerin oder ein Pfarrer den Gemeindekonvent, so
-nimmt ein weiteres Mitglied des Gemeindekonvents an den Sitzungen der Pfarrwahlkommission mit beratender Stimme teil. Der Gemeindekonvent bestimmt dieses Mitglied.
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 3
 
 181.402
 
 Verordnung über das Pfarramt in der Landeskirche
+
+2 Die weiterhin in der Kirchgemeinde tätigen Pfarrerinnen und
+Pfarrer sowie die Leiterin oder der Leiter des Gemeindekonvents nehmen an den Sitzungen der Pfarrwahlkommission mit beratender Stimme
+teil.
+3 Leitet eine Pfarrerin oder ein Pfarrer den Gemeindekonvent, so
+nimmt ein weiteres Mitglied des Gemeindekonvents an den Sitzungen der Pfarrwahlkommission mit beratender Stimme teil. Der Gemeindekonvent bestimmt dieses Mitglied.
 
 e. Organisation
 und Verfahren
@@ -169,21 +173,18 @@ g. Entlassung
 § 16. 1 Die Pfarrwahlkommission bleibt im Amt, bis die Installation
 der neuen Pfarrerin oder des neuen Pfarrer gemäss Art. 110 KO erfolgt
 ist.
-2 Wird vorher eine weitere Pfarrstelle frei, so kann die Kirchgemeindeversammlung die bestehende Pfarrwahlkommission mit der
-Vorbereitung eines Wahlvorschlags auch für diese Pfarrstelle beauftragen oder eine neue Pfarrwahlkommission bestellen.
-
-Erteilung der
-Wählbarkeit
-
-§ 17. Liegt ein Wahlvorschlag der Pfarrwahlkommission vor, so
-ersucht die Kirchenpflege den Kirchenrat um die Erteilung der Wählbarkeit für die vorgeschlagene Person.
-
 4
 
 Verordnung über das Pfarramt in der Landeskirche
 
 181.402
 
+2 Wird vorher eine weitere Pfarrstelle frei, so kann die Kirchgemeindeversammlung die bestehende Pfarrwahlkommission mit der
+Vorbereitung eines Wahlvorschlags auch für diese Pfarrstelle beauftragen oder eine neue Pfarrwahlkommission bestellen.
+
+§ 17. Liegt ein Wahlvorschlag der Pfarrwahlkommission vor, so Erteilung der
+ersucht die Kirchenpflege den Kirchenrat um die Erteilung der Wähl- Wählbarkeit
+barkeit für die vorgeschlagene Person.
 § 18. Die Kirchenpflege unterbreitet der Kirchgemeindeversamm- Kirchgemeindelung den Wahlvorschlag der Pfarrwahlkommission zur Beschlussfassung, versammlung
 a. Einberufung
 sobald der Kirchenrat die Wählbarkeit erteilt hat.
@@ -210,20 +211,24 @@ Sie können mit Ja oder Nein antworten oder sich der Stimme enthalten. Stimmen f
 und die Wiederholung des gleichen Namens sind ungültig. Die vorgeschlagene Person ist gewählt, wenn sie mehr Ja-Stimmen als NeinStimmen erhalten hat.
 4 Die Kirchenpflege veröffentlicht das Ergebnis der Wahl mit einer
 Rechtsmittelbelehrung im amtlichen Publikationsorgan der Kirchgemeinde.
-§ 21. 1 Die Kirchenpflege teilt der gewählten Person die Wahl b. Wahlunverzüglich schriftlich mit. Sie weist sie auf die Wahlannahme gemäss annahme
+1. 10. 16 - 94
+
+5
+
+181.402
+
+Verordnung über das Pfarramt in der Landeskirche
+
+b. Wahlannahme
+
+§ 21. 1 Die Kirchenpflege teilt der gewählten Person die Wahl
+unverzüglich schriftlich mit. Sie weist sie auf die Wahlannahme gemäss
 Abs. 2 und die Rechtsmittel hin.
 2 Die Wahl gilt als zustande gekommen, wenn die gewählte Person
 gegenüber der Kirchenpflege binnen fünf Tagen nach der Mitteilung
 schriftlich die Wahlannahme erklärt und das Wahlergebnis in Rechtskraft erwachsen ist.
 
-1. 1. 15 - 87
-
-5
-
-181.402
 c. Abschluss
-
-Verordnung über das Pfarramt in der Landeskirche
 
 § 22. 1 Nach Eingang der Wahlannahmeerklärung gemäss § 21
 Abs. 2 informiert die Kirchenpflege den Kirchenrat über die Wahl.
@@ -255,36 +260,31 @@ Verfahren
 2 Kommt eine Wahl nicht zustande oder beschliesst die Kirchgemeindeversammlung die Rückweisung des Wahlvorschlags der Kirchenpflege, so wird die freie Pfarrstelle im Verfahren gemäss §§ 10–22
 besetzt.
 
-3. Abschnitt: Erteilung der Wählbarkeit
-Grundsatz
-
-§ 25. 1 Die Erteilung der Wählbarkeit für den pfarramtlichen
-Dienst in der Landeskirche richtet sich nach Art. 129 und 131 KO.
-
 6
 
 Verordnung über das Pfarramt in der Landeskirche
 
 181.402
 
+3. Abschnitt: Erteilung der Wählbarkeit
+§ 25. 1 Die Erteilung der Wählbarkeit für den pfarramtlichen Grundsatz
+Dienst in der Landeskirche richtet sich nach Art. 129 und 131 KO.
 2 Die Wählbarkeit wird erteilt, wenn die Wahlfähigkeit gemäss Art. 128
 KO, die Handlungsfähigkeit und die zur Führung des betreffenden
 Pfarramts erforderliche fachliche und persönliche Eignung vorliegen.
-
 § 26. 1 Der Kirchenrat erteilt vor jeder Wahl auf eine Pfarrstelle Verfahren
 und vor jeder Anstellung in einem pfarramtlichen Dienst den vorgeschlagenen Personen die Wählbarkeit:
 a. auf Ersuchen der Kirchenpflege bei Vorliegen eines Wahlvorschlags
 der Pfarrwahlkommission oder der Kirchenpflege zuhanden der
 Kirchgemeindeversammlung,
 b. im Übrigen im Rahmen der Anstellungsverfügung.
-2
-
-Auf die Erteilung der Wählbarkeit wird verzichtet bei:
+2 Auf die Erteilung der Wählbarkeit wird verzichtet bei:
 a. Bestätigungswahlen gemäss Art. 125 Abs. 1 KO,
 b. der Anstellung als Stellvertreterin oder Stellvertreter gemäss Art. 121
 Abs. 1 KO und der Verlängerung einer solchen Anstellung,
 c. der Anstellung als Stellvertreterin oder Stellvertreter gemäss Art. 121
 Abs. 1 KO im Blick auf die ausserordentliche Zulassung zum Pfarramt gemäss § 31 lit. b.
+
 § 27. Die Erteilung der Wählbarkeit gemäss Art. 129 Abs. 3 und Wiedererteilung
 131 Abs. 2 KO setzt das Bestehen eines Kolloquiums gemäss § 42 Abs. 1
 voraus. §§ 35–37, 39–41, 44 und 45 finden entsprechend Anwendung.
@@ -298,6 +298,15 @@ oder Institution und
 b. die rechtskräftig erfolgte Wahl in der betreffenden Kirchgemeinde
 oder die rechtskräftige Anstellung in einem pfarramtlichen Dienst
 der betreffenden Institution, für die gemäss §§ 25–27 die Wählbarkeit erteilt wurde.
+
+1. 10. 16 - 94
+
+7
+
+181.402
+
+Verordnung über das Pfarramt in der Landeskirche
+
 2
 
 Keine Installation erfolgt:
@@ -306,15 +315,6 @@ b. nach einer Wahl infolge Wechsels einer gewählten Pfarrerin oder
 eines gewählten Pfarrers auf eine andere Pfarrstelle in derselben
 Kirchgemeinde, der eine Entlassung aus dem Amt gemäss Art. 132
 KO voranging,
-
-1. 1. 15 - 87
-
-7
-
-181.402
-
-Verordnung über das Pfarramt in der Landeskirche
-
 c. von Pfarrerinnen und Pfarrern, die eine Pfarrstelle in einer Institution antreten, nachdem sie unmittelbar zuvor in einem Pfarramt in
 einer Institution tätig waren und für sie in einem solchen Pfarramt
 bereits eine Installation erfolgte,
@@ -347,10 +347,6 @@ a. die in einer Mitgliedskirche des Schweizerischen Evangelischen
 Kirchenbundes ordiniert und zum Pfarramt in dieser Kirche zugelassen wurden und über kein Wahlfähigkeitszeugnis gemäss dem
 Konkordat betreffend die gemeinsame Ausbildung der evangelischreformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum
 Kirchendienst verfügen,
-b. die, soweit von dieser Kirche vorgesehen, über die Ordination in
-einer evangelischen Kirche im Ausland verfügen, die Mitglied der
-Gemeinschaft Evangelischer Kirchen in Europa GEKE oder der
-Weltgemeinschaft Reformierter Kirchen WRK ist, und zum Pfarramt in dieser Kirche zugelassen wurden,
 
 8
 
@@ -358,6 +354,10 @@ Verordnung über das Pfarramt in der Landeskirche
 
 181.402
 
+b. die, soweit von dieser Kirche vorgesehen, über die Ordination in
+einer evangelischen Kirche im Ausland verfügen, die Mitglied der
+Gemeinschaft Evangelischer Kirchen in Europa GEKE oder der
+Weltgemeinschaft Reformierter Kirchen WRK ist, und zum Pfarramt in dieser Kirche zugelassen wurden,
 c. die anstelle eines Studienabschlusses in Theologie an einer universitären Hochschule über eine theologisch-kirchliche Grundausbildung verfügen, die Grundlage für ergänzende Studienleistungen in
 Theologie an einer universitären Hochschule bilden kann.
 § 32. 1 Der Kirchenrat bezeichnet innerhalb der Gesamtkirch- Fachstelle
@@ -386,7 +386,7 @@ zuständigen Stellen des Konkordats betreffend die gemeinsame Ausbildung der eva
 Zulassung zum Kirchendienst. Der Kirchenrat kann die Aufgaben der
 Stelle gemäss Abs. 1 ganz oder teilweise dem Konkordat übertragen.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 9
 
@@ -477,7 +477,7 @@ und Bewerber mit deren Einverständnis weitere Auskünfte und Referenzen ein.
 § 37. 1 Der Kirchenrat teilt seinen Entscheid den Bewerberinnen Entscheid
 und Bewerbern schriftlich begründet und mit einer Rechtsmittelbelehrung versehen mit.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 11
 
@@ -559,7 +559,7 @@ der Gottesdienstordnung, des Diakoniekonzepts und des Religionspädagogischen Ge
 Kolloquium zusätzlich:
 a. eine Probepredigt,
 b. eine Probelektion im Bereich der verbindlichen religionspädagogischen Module.
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 13
 
@@ -644,7 +644,7 @@ Basel oder Bern oder an einer universitären Hochschule, deren
 Studienordnung vom Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer
 und ihre Zulassung zum Kirchendienst10 als gleichwertig anerkannt
 ist,
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 15
 
@@ -733,7 +733,7 @@ B. Verfahren
 § 56. 1 Die Pfarrwahlkommission oder die Kirchenpflege im Ver- Pfarrwahlfahren ohne Pfarrwahlkommission gemäss § 23 fasst zuhanden der kommission und
 Kirchgemeindeversammlung Beschluss über die Aufteilung der Pfarr- Kirchenpflege
 stelle und setzt die Stellenpensen der für die aufgeteilte Pfarrstelle vorgeschlagenen Personen im Einvernehmen mit diesen fest.
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 17
 
@@ -820,7 +820,7 @@ der Aufgaben und Amtspflichten gemäss Abs. 1 nicht beeinträchtigen.
 § 63. 1 Die Stellvertretung von Pfarrerinnen und Pfarrern in auf- Stellvertretung
 geteilten Pfarrstellen richtet sich nach § 89 Abs. 2 PVO.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 19
 
@@ -903,7 +903,7 @@ Bedingungen weiter zu benutzen.
 so steht ihnen das Benutzungsrecht gemäss Abs. 1 während längstens
 sechs Monaten ab dem Zeitpunkt zu, in dem die Aufteilung der Pfarrstelle endet. Verzichten sie von sich aus auf die Übernahme der Stellvertretung, so endet das Benutzungsrecht gemäss § 64 Abs. 3 in dem Zeitpunkt, in dem sie ihren Dienst in der aufgeteilten Pfarrstelle beenden.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 21
 
@@ -987,7 +987,7 @@ sind und in einem bestimmten Umfang Bereitschaftsdienst leisten oder
 im Rahmen der Notfallseelsorge besondere Aufgaben wahrnehmen,
 erhalten eine Funktionszulage. Der Kirchenrat regelt die Einzelheiten.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 23
 
@@ -1003,9 +1003,10 @@ Entschädigungen für die Erfüllung von Aufgaben gemäss § 73 lit. a und f.
 10. Abschnitt: Einzelvertretungen
 Begriff
 
-§ 76. 1 Sind Pfarrerinnen und Pfarrer kurzeitig an der Ausübung
-der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO und § 88 Abs. 1 VVO PVO nicht
-möglich, so ersuchen sie den Kirchenrat um eine Einzelvertretung.
+§ 76. 1 Sind Pfarrerinnen und Pfarrer kurzzeitig an der Ausübung
+der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO sowie §§ 88 Abs. 1 und 88 a Abs. 1
+und 2 VVO PVO nicht möglich, so ersuchen sie den Kirchenrat um
+eine Einzelvertretung.16
 2 Die Einzelvertretung erfolgt als Übernahme eines einzelnen Gottesdienstes oder einer anderen pfarramtlichen Aufgabe im Einzelfall
 oder als Amtswochenvertretung.
 3 Eine Einzelvertretung wird insbesondere zur Verfügung gestellt
@@ -1067,8 +1068,8 @@ an diesen als verbindlich erklärt,
 i. Dekaninnen und Dekanen im Rahmen der Entlastung gemäss
 § 123,
 j. Verhinderung von Vizedekaninnen und Vizedekanen wegen Inanspruchnahme durch ihr Amt.
-2 Im Übrigen trägt die Kirchgemeinde oder Institution, die eine
-Einzelvertretung in Anspruch nimmt, die Kosten dieser Einzelvertretung.
+2 Im Übrigen trägt die Kirchgemeinde, die eine Einzelvertretung in
+Anspruch nimmt, die Kosten dieser Einzelvertretung.15
 
 11. Abschnitt: Lohn
 A. Festsetzung des Anfangslohns
@@ -1077,7 +1078,7 @@ Stufe 1 der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO.
 2 Die Anrechnung von nutzbarer Erfahrung richtet sich nach
 §§ 82–85.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 25
 
@@ -1173,7 +1174,7 @@ Lohnklasse 16 gemäss Anhang 3 VVO PVO eingereiht bei:
 a. Stellvertretung in einer Kirchgemeinde mit nur einer Pfarrstelle,
 b. Stellvertretung von mehr als sechs Monaten Dauer,
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 27
 
@@ -1259,7 +1260,7 @@ Verfügung zu stellenden Wohnräume können deren persönliche Verhältnisse ber
 aus einem Raum bestehen.
 § 95. 1 Zum Pfarrhaus oder zur Pfarrwohnung gehört mindestens Abstellplätze
 ein Autoabstellplatz.
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 29
 
@@ -1344,7 +1345,7 @@ gemäss § 100 Abs. 2 geregelt, so bedürfen die unentgeltliche Überlassung und
 Autoabstellplätze oder einzelner Räume einer Bewilligung durch die
 Kirchenpflege.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 31
 
@@ -1435,7 +1436,7 @@ Raum ganz abgestellt werden.
 gängige Haustiere handelt, die Nachbarschaft nicht belästigt wird und
 keine anderen wichtigen Gründe dagegensprechen. Im Übrigen entscheidet die Kirchenpflege.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 33
 
@@ -1526,7 +1527,7 @@ bei der Rückgabe des Pfarrhauses oder der Pfarrwohnung.
 so trägt die Kirchgemeinde den 3000 Franken übersteigenden Teil der
 Heizkosten.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 35
 
@@ -1615,7 +1616,7 @@ und Vorrichtungen vorgängig eine Bewilligung der Kirchenpflege.
 des Ersatzes der von ihnen getätigten Erneuerungen und Änderungen
 selber.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 37
 
@@ -1699,7 +1700,7 @@ c. 7500 Franken in den Pfarrkapiteln Winterthur und Zürich.
 3 Dekaninnen und Dekane erhalten die Funktionszulage für die
 Dauer der Ausübung ihres Amtes. Sie wird pro Kalenderjahr ausgerichtet.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 39
 
@@ -1783,7 +1784,7 @@ den mit weniger als 1000 Mitgliedern werden erstmals auf Beginn der
 Amtsdauer 2016–2020 der Pfarrerinnen und Pfarrer gemäss §§ 70 und 71
 festgesetzt.
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 41
 
@@ -1861,8 +1862,14 @@ LS 101.
 11 LS 181.421.
 12 SR 220.
 13 Text siehe OS 69, 451.
+14 Eingefügt durch B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft
+seit 1. September 2016.
+15 Fassung gemäss B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft
+seit 1. September 2016.
+16 Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit
+1. September 2016.
 2
 
-1. 1. 15 - 87
+1. 10. 16 - 94
 
 43
