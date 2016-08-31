@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/125079/de"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/125091/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.04.2016)
+vom 22.02.1995 (Stand 01.09.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -1243,9 +1243,9 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
-01.08.2001
-01.01.2002
 01.01.2001
+01.01.2002
+01.08.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -2434,6 +2434,7 @@ Beschluss
 04.11.2015
 11.11.2015
 10.02.2016
+22.06.2016
 
 154.21
 Inkrafttreten
@@ -2464,6 +2465,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.04.2016
+01.09.2016
 
 Element
 Anhang 02C
@@ -2493,8 +2495,10 @@ Anhang 02B
 Anhang 03
 Anhang 08
 Anhang 05B
+Anhang 02E
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2551,6 +2555,7 @@ BAG-Fundstelle
 15-91
 15-95
 16-016
+16-044
 
 154.21
 
@@ -3321,6 +3326,7 @@ Anhang 02E
 Anhang 02E
 Anhang 02E
 Anhang 02E
+Anhang 02E
 Anhang 02F
 Anhang 02F
 Anhang 02F
@@ -3345,7 +3351,6 @@ Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
-Anhang 04A
 Anhang 04A
 
 30
@@ -3369,6 +3374,7 @@ Beschluss
 09.11.2011
 21.10.2015
 21.10.2015
+22.06.2016
 26.11.1997
 21.10.1998
 25.10.2000
@@ -3394,7 +3400,6 @@ Beschluss
 09.11.2011
 04.11.2015
 25.10.1995
-20.10.1999
 
 Inkrafttreten
 01.01.2014
@@ -3416,6 +3421,7 @@ Inkrafttreten
 01.01.2012
 01.01.2016
 01.01.2016
+01.09.2016
 01.02.1998
 01.01.1999
 01.01.2001
@@ -3441,7 +3447,6 @@ Inkrafttreten
 01.01.2012
 01.01.2016
 01.01.1996
-01.01.2000
 
 Änderung
 Inhalt geändert
@@ -3510,6 +3515,7 @@ BAG-Fundstelle
 11-134
 15-81
 15-82
+16-044
 98-2
 98-75
 00-114
@@ -3535,7 +3541,6 @@ BAG-Fundstelle
 11-134
 15-91
 95-102
-99-90
 
 31
 Element
@@ -3548,6 +3553,7 @@ Anhang 04A
 Anhang 04A
 Anhang 04A
 Anhang 04A
+Anhang 04A
 Anhang 04B
 Anhang 04B
 Anhang 04B
@@ -3570,7 +3576,6 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
-Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -3587,6 +3592,7 @@ Anhang 05B
 
 154.21
 Beschluss
+20.10.1999
 25.10.2000
 18.09.2002
 25.06.2003
@@ -3631,9 +3637,9 @@ Beschluss
 20.08.2008
 12.08.2009
 11.01.2012
-19.02.2014
 
 Inkrafttreten
+01.01.2000
 01.01.2001
 22.08.2002
 01.09.2003
@@ -3678,7 +3684,6 @@ Inkrafttreten
 01.11.2008
 01.11.2009
 01.04.2012
-01.05.2014
 
 Änderung
 Inhalt geändert
@@ -3728,6 +3733,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+99-90
 00-110
 02-58
 03-70
@@ -3772,12 +3778,12 @@ BAG-Fundstelle
 08-94
 09-91
 12-15
-14-29
 
 154.21
 Element
 Anhang 05B
 Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -3809,7 +3815,6 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
-Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -3824,6 +3829,7 @@ Anhang 08
 
 32
 Beschluss
+19.02.2014
 03.12.2014
 10.02.2016
 26.02.1997
@@ -3868,9 +3874,9 @@ Beschluss
 26.10.2005
 16.08.2006
 20.06.2007
-29.10.2008
 
 Inkrafttreten
+01.05.2014
 01.02.2015
 01.04.2016
 01.05.1997
@@ -3915,9 +3921,9 @@ Inkrafttreten
 01.01.2006
 01.11.2006
 01.09.2007
-01.01.2009
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name geändert
@@ -3962,9 +3968,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+14-29
 15-4
 16-016
 97-28
@@ -4009,10 +4015,10 @@ BAG-Fundstelle
 05-129
 06-91
 07-75
-08-124
 
 33
 Element
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4044,6 +4050,7 @@ Anhang 10
 154.21
 Beschluss
 29.10.2008
+29.10.2008
 14.10.2009
 22.09.2010
 24.11.2010
@@ -4072,6 +4079,7 @@ Beschluss
 24.10.2012
 
 Inkrafttreten
+01.01.2009
 01.01.2009
 01.01.2010
 01.01.2011
@@ -4117,6 +4125,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
@@ -4130,6 +4139,7 @@ Inhalt geändert
 eingefügt
 
 BAG-Fundstelle
+08-124
 08-125
 09-118
 10-76
@@ -5315,9 +5325,8 @@ gebührenfrei
 
 154.21-A2E
 
-Annexe 2E: Gebührentarif des Amtes für Berner Wirtschaft (beco)
-(Stand 01.01.2016)
-
+Anhang 2E: Gebührentarif des Amtes für Berner Wirtschaft (beco)
+(Stand 01.09.2016)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -5348,6 +5357,7 @@ Taxpunkte
 3.3.2
 3.4
 3.5
+3.5.1
 
 Anlage- und Plangenehmigungen
 Anlage- und Plangenehmigungen
@@ -5384,6 +5394,7 @@ Aufnahme der Erwerbstätigkeit in der Schweiz
 Änderung der Einsatzzeit oder des Einsatzortes
 Familiennachzug (pro Person)
 Sanktionen
+Androhen der Bewilligungssperre
 
 nach Zeitaufwand
 nach Zeitaufwand
@@ -5406,9 +5417,9 @@ gebührenfrei
 500
 200
 100
+nach Zeitaufwand
 
 2
-3.5.1
 3.5.2
 3.5.3
 3.5.4
@@ -5446,9 +5457,9 @@ gebührenfrei
 8.2.4
 8.3
 8.3.1
+8.3.2
 
 154.21-A2E
-Androhen der Bewilligungssperre
 Bewilligungssperre
 Wegweisungsverfügung
 Wegweisungsverfügung mit vorgängiger persönlicher Stellungnahme
@@ -5489,9 +5500,9 @@ Bis 100 kg
 Über 1000 kg
 Wägungen auf öffentlichen Wiegegeräten (Brückenwaagen)
 Je Wägung
+Wägung von Vieh, je Stück
 
 Taxpunkte
-nach Zeitaufwand
 nach Zeitaufwand
 100
 200
@@ -5510,7 +5521,7 @@ nach Zeitaufwand
 100 bis 500
 50 bis 250
 
-20
+16
 
 nach Zeitaufwand
 
@@ -5523,9 +5534,13 @@ nach Zeitaufwand
 90
 120
 15 bis 40
+15
 
 3
-8.3.2
+
+154.21-A2E
+Taxpunkte
+
 8.4
 8.4.1
 8.4.2
@@ -5547,8 +5562,6 @@ nach Zeitaufwand
 10.
 10.1
 
-154.21-A2E
-Wägung von Vieh, je Stück
 Auslagen-Ansätze gemäss eidgenössischem Eichrecht
 Fahrzeugentschädigung je km
 Fahrzeugentschädigung mit Anhänger je km
@@ -5571,8 +5584,6 @@ Wirtschaftsdaten
 Zusammenstellen und Auswerten von Daten, sofern der Zeitaufwand grösser ist
 als eine Stunde; je Auswertung
 
-Taxpunkte
-15
 0.8
 1
 40

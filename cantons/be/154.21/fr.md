@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/125079/fr"
+version: "2016-09-01"
+source: "https://www.lexfind.ch/tolv/125091/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.04.2016)
+du 22.02.1995 (état au 01.09.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les
@@ -1383,9 +1383,9 @@ vigueur
 01.02.2001
 01.01.2002
 01.01.2002
-01.08.2001
-01.01.2002
 01.01.2001
+01.01.2002
+01.08.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -2650,6 +2650,7 @@ Décision
 04.11.2015
 11.11.2015
 10.02.2016
+22.06.2016
 
 26
 Entrée en
@@ -2676,6 +2677,7 @@ vigueur
 01.01.2016
 01.01.2016
 01.04.2016
+01.09.2016
 
 Elément
 
@@ -2705,7 +2707,9 @@ Annexe 02B
 Annexe 03
 Annexe 08
 Annexe 05B
+Annexe 02E
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2751,6 +2755,7 @@ Contenu modifié
 15-91
 15-95
 16-016
+16-044
 
 27
 
@@ -3613,6 +3618,7 @@ Annexe 02E
 Annexe 02E
 Annexe 02E
 Annexe 02E
+Annexe 02E
 Annexe 02F
 Annexe 02F
 Annexe 02F
@@ -3637,7 +3643,6 @@ Annexe 03
 Annexe 03
 Annexe 03
 Annexe 03
-Annexe 04A
 Annexe 04A
 Annexe 04A
 Annexe 04A
@@ -3658,6 +3663,7 @@ Annexe 04A
 09.11.2011
 21.10.2015
 21.10.2015
+22.06.2016
 26.11.1997
 21.10.1998
 25.10.2000
@@ -3690,7 +3696,6 @@ Annexe 04A
 17.09.2008
 24.06.2009
 21.10.2009
-25.08.2010
 
 Entrée en
 vigueur
@@ -3705,6 +3710,7 @@ vigueur
 01.01.2012
 01.01.2016
 01.01.2016
+01.09.2016
 01.02.1998
 01.01.1999
 01.01.2001
@@ -3737,7 +3743,6 @@ vigueur
 01.01.2009
 01.09.2009
 01.01.2010
-01.11.2010
 
 Modification
 
@@ -3799,6 +3804,7 @@ Contenu modifié
 11-134
 15-81
 15-82
+16-044
 98-2
 98-75
 00-114
@@ -3831,7 +3837,6 @@ Contenu modifié
 08-107
 09-71
 09-127
-10-68
 
 154.21
 
@@ -3843,6 +3848,7 @@ Décision
 
 Annexe 04A
 Annexe 04A
+Annexe 04A
 Annexe 04B
 Annexe 04B
 Annexe 04B
@@ -3881,11 +3887,11 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
-Annexe 05C
 Annexe 05C
 Annexe 05C
 Annexe 05C
 
+25.08.2010
 26.10.2011
 09.11.2011
 29.08.2007
@@ -3929,10 +3935,10 @@ Annexe 05C
 26.02.1997
 17.09.2003
 23.03.2005
-17.10.2007
 
 Entrée en
 vigueur
+01.11.2010
 01.01.2012
 01.01.2012
 01.11.2007
@@ -3976,12 +3982,12 @@ vigueur
 01.05.1997
 01.01.2004
 01.06.2005
-01.01.2008
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4025,8 +4031,8 @@ Contenu modifié
 Titre modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
+10-68
 11-129
 11-134
 07-93
@@ -4070,7 +4076,6 @@ Contenu modifié
 97-28
 03-88
 05-25
-07-108
 
 33
 
@@ -4084,6 +4089,7 @@ Annexe 05C
 Annexe 05C
 Annexe 05C
 Annexe 05C
+Annexe 05C
 Annexe 06
 Annexe 06
 Annexe 06
@@ -4107,7 +4113,6 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4125,6 +4130,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 
+17.10.2007
 29.04.2009
 23.12.2009
 27.10.2010
@@ -4168,10 +4174,10 @@ Annexe 08
 14.10.2009
 22.09.2010
 24.11.2010
-04.05.2011
 
 Entrée en
 vigueur
+01.01.2008
 01.07.2009
 01.03.2010
 01.01.2011
@@ -4215,7 +4221,6 @@ vigueur
 01.01.2010
 01.01.2011
 01.02.2011
-01.08.2011
 
 Modification
 
@@ -4266,6 +4271,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+07-108
 09-49
 10-10
 10-108
@@ -4309,7 +4315,6 @@ Contenu modifié
 09-118
 10-76
 10-104
-11-44
 
 154.21
 
@@ -4319,6 +4324,7 @@ Elément
 
 Décision
 
+Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4342,6 +4348,7 @@ Annexe 09
 Annexe 09
 Annexe 10
 
+04.05.2011
 26.10.2011
 09.11.2011
 25.01.2012
@@ -4367,6 +4374,7 @@ Annexe 10
 
 Entrée en
 vigueur
+01.08.2011
 01.01.2012
 01.01.2012
 01.04.2012
@@ -4405,6 +4413,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 abrogé
 introduit
 Contenu modifié
@@ -4417,6 +4426,7 @@ Contenu modifié
 Contenu modifié
 introduit
 
+11-44
 11-125
 11-134
 12-22
@@ -5664,8 +5674,7 @@ gratuit
 154.21-A2E
 
 Annexe 2E: Emoluments de l'Office de l'économie bernoise (beco)
-(état au 01.01.2016)
-
+(état au 01.09.2016)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -5699,6 +5708,7 @@ Points
 3.3.2
 3.4
 3.5
+3.5.1
 
 Approbations d'installations et de plans
 Approbations d'installations et de plans
@@ -5735,6 +5745,7 @@ Prise de l'activité lucrative en Suisse
 Modification de l'horaire ou du lieu de travail
 Regroupement familial (par personne)
 Sanctions
+Menace de blocage d'autorisations
 
 selon le temps requis
 
@@ -5758,9 +5769,9 @@ gratuit
 500
 200
 100
+selon le temps requis
 
 2
-3.5.1
 3.5.2
 3.5.3
 3.5.4
@@ -5797,9 +5808,9 @@ gratuit
 8.2.3
 8.2.4
 8.3
+8.3.1
 
 154.21-A2E
-Menace de blocage d'autorisations
 Blocage d'autorisations
 Décision de renvoi
 Décision de renvoi avec prise de position personnelle préalable
@@ -5842,8 +5853,8 @@ Plus de 100 kg jusqu'à 500 kg
 Plus de 500 kg jusqu'à 1000 kg
 Plus de 1000 kg
 Pesée sur des instruments publics de pesage (ponts bascules)
+Par pesée
 
-selon le temps requis
 selon le temps requis
 100
 200
@@ -5863,7 +5874,7 @@ selon le temps requis
 100 à 500
 50 à 250
 
-20
+16
 
 selon le temps requis
 400
@@ -5874,9 +5885,9 @@ selon le temps requis
 60
 90
 120
+15 à 40
 
 3
-8.3.1
 8.3.2
 8.4
 8.4.1
@@ -5900,7 +5911,6 @@ selon le temps requis
 10.1
 
 154.21-A2E
-Par pesée
 Pesée de bétail, par animal
 Taux de débours selon le droit fédéral sur l'étalonnage
 Indemnité pour véhicule, par km
@@ -5925,7 +5935,6 @@ Données économiques
 Collecte et analyse de données, dans la mesure où le temps requis dépasse
 une heure; par analyse
 
-15 à 40
 15
 0,8
 1
