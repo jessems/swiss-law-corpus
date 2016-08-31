@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20150901-it-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20160901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ presso il Politecnico federale di Losanna
 414.132.3
 
 (Ordinanza sulla formazione al PFL)
-del 14 giugno 2004 (Stato 1° settembre 2015)
+del 14 giugno 2004 (Stato 1° settembre 2016)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031
@@ -76,9 +76,7 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 12 giu. 2006, in
 
 Scuola universitaria
 
-3 Il titolo di bachelor è volto ad agevolare l’ammissione agli studi di master presso
-un’altra scuola universitaria. Il titolo è conferito agli studenti che lasciano il PFL
-prima di aver conseguito il master.
+3 …4
 4 I titolari di un diploma del PFL (art. 15 cpv. 1) sono autorizzati a qualificarsi come
 titolari di un master del PFL (allegato I).
 5 I titoli e le designazioni corrispondenti dei diversi campi di studio sono elencati
@@ -100,37 +98,46 @@ sistema europeo di accumulazione e trasferimento dei crediti (European Credit
 Transfer System, ECTS). Il numero di crediti ECTS per le singole materie è definito
 in funzione del carico di lavoro richiesto per conseguire l’obiettivo formativo.
 2 I crediti ECTS sono acquisiti in modo cumulativo secondo le condizioni definite
-nell’ordinanza del 14 giugno 20044 sulla verifica degli studi al PFL. Nei regolamenti
-di applicazione di cui all’articolo 6 capoverso 1 della suddetta ordinanza è specificato
-il numero di crediti ECTS previsto per le singole discipline.
-3 I piani di studio di cui all’articolo 6 capoverso 2 dell’ordinanza del 14 giugno 2004
+nell’ordinanza del 30 giugno 20155 sulla verifica degli studi al PFL. Nei regolamenti
+di applicazione di verifica degli studi di cui all’articolo 5 della suddetta ordinanza è
+specificato il numero di crediti ECTS previsto per i singoli campi di studio.6
+3 I piani di studio di cui all’articolo 5 dell’ordinanza 30 giugno 2015 sulla verifica
 
-sulla verifica degli studi al PFL sono concepiti in modo da consentire l’acquisizione di
-60 crediti ECTS durante un anno accademico.
-Art. 5
+degli studi al PFL sono concepiti in modo da consentire l’acquisizione di 60 crediti
+ECTS per anno accademico.7
+Art. 58
 
 Crediti ECTS richiesti
 
 1 Conseguono il bachelor gli studenti che hanno acquisito 180 crediti ECTS in
 
-conformità all’ordinanza del 14 giugno 20045 sulla verifica degli studi al PFL e ai
-regolamenti di applicazione di cui all’articolo 6 capoverso 1 della suddetta ordinanza.
-2 Conseguono il master gli studenti che, oltre al bachelor, hanno acquisito 60 o, nelle
+conformità all’ordinanza del 30 giugno 20159 sulla verifica degli studi al PFL e ai
+regolamenti di applicazione di cui all’articolo 5 della suddetta ordinanza.
+2 Conseguono il master gli studenti che, oltre al bachelor, hanno acquisito 60 crediti
 
-sezioni in cui sono richiesti secondo l’allegato I, 90 crediti ECTS e portato a termine
-con successo il progetto di master equivalente a 30 crediti ECTS, in conformità
-all’ordinanza sulla verifica degli studi al PFL e ai regolamenti di applicazione.6
+ECTS, nelle sezioni in cui sono richiesti secondo l’allegato I, 90 crediti ECTS e hanno
+portato a termine con successo il progetto di master equivalente a 30 crediti ECTS, in
+conformità all’ordinanza sulla verifica degli studi al PFL e ai regolamenti di applicazione.
 
 4
 5
 6
+7
+8
+9
 
 2
 
+Abrogato dal n. I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal
+1° set. 2016 (RU 2015 2539).
 RS 414.132.2
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal
+1° set. 2016 (RU 2015 2539).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal
+1° set. 2016 (RU 2015 2539).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal
+1° set. 2016 (RU 2015 2539).
 RS 414.132.2
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 12 giu. 2006, in vigore dal
-23 ott. 2006 (RU 2006 3307).
 
 O sulla formazione al PFL
 
@@ -151,17 +158,14 @@ b.
 
 il ciclo bachelor.
 
-2 I due cicli devono essere portati a termine con successo entro sei anni.
+2 …10
 
 Art. 7
 
 Ciclo propedeutico
 
-1 Il ciclo propedeutico si articola su due semestri e si conclude con l’esame prope-
-
-deutico.
+1 Il ciclo propedeutico si articola su due semestri.11
 2 Gli obiettivi perseguiti con il ciclo propedeutico sono la verifica delle conoscenze di
-
 base, l’acquisizione delle competenze necessarie per proseguire la formazione in
 scienze naturali e un’introduzione alle scienze umane e sociali.
 3 La durata massima degli studi nel ciclo propedeutico è di due anni.
@@ -177,12 +181,35 @@ Ciclo bachelor
 
 fiche generali e specifiche relative al settore di studio e a un settore delle scienze
 umane e sociali.
-3 La durata massima degli studi nel ciclo bachelor è di quattro anni.
+3 Deve essere superato al più tardi quattro anni dopo il superamento del ciclo propedeutico o, in caso di ammissione a un semestre superiore, entro un periodo che
+corrisponde al doppio del numero di semestri da svolgere.12
 4 Il ciclo bachelor è considerato superato con l’acquisizione di 120 crediti ECTS. Il
 
 superamento del ciclo bachelor è la condizione per passare al ciclo master. È fatto
-salvo l’articolo 31 capoverso 1 dell’ordinanza del 14 giugno 2004 7 sulla verifica
-degli studi al PFL.8
+salvo l’articolo 29 capoverso 1 dell’ordinanza del 30 giugno 201513 sulla verifica
+degli studi al PFL.14
+
+10
+11
+12
+13
+14
+
+Abrogato dal n. I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal
+1° set. 2016 (RU 2015 2539).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal
+1° set. 2016 (RU 2015 2539).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal
+1° set. 2016 (RU 2015 2539).
+RS 414.132.2
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal
+1° set. 2016 (RU 2015 2539).
+
+3
+
+414.132.3
+
+Scuola universitaria
 
 Sezione 3: Master
 Art. 9
@@ -190,9 +217,6 @@ Art. 9
 Tappe della formazione
 
 1 Il master si suddivide in due tappe formative:
-
-7
-8
 
 a.
 
@@ -202,25 +226,7 @@ b.
 
 il progetto di master.
 
-RS 414.132.2
-Per. introdotto dal n. III dell’O della Direzione dell’PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3721).
-
-3
-
-414.132.3
-
-Scuola universitaria
-
-2 Le due tappe devono essere portate a termine entro:
-
-a.
-
-tre anni, se per il ciclo master sono richiesti 60 crediti ECTS;
-
-b.
-
-quattro anni, se per il ciclo master sono richiesti 90 crediti ECTS.
+2 …15
 
 Art. 10
 
@@ -234,44 +240,54 @@ durata massima di due anni; per il ciclo master di 90 crediti ECTS è prevista u
 durata normale di un anno e mezzo e una durata massima di tre anni.
 3 Il ciclo master è considerato superato con l’acquisizione di 60 o 90 crediti ECTS.
 
-Art. 11
+Art. 1116
 
 Progetto di master
 
-1 Il superamento del progetto di master permette di acquisire 30 crediti ECTS.
-2 Per avviare il progetto di master è necessario dapprima portare a termine con
+1 Il progetto di master si articola su un semestre e permette di acquisire 30 crediti
 
-successo il ciclo master. È fatto salvo l’articolo 31 capoverso 3 dell’ordinanza del
-14 giugno 20049 sulla verifica degli studi al PFL.10
+ECTS.
+2 Il progetto di master deve essere portato a termine entro un anno dal superamento del
+
+ciclo di master o dall’ammissione con riserva (art. 29 cpv. 3 dell’ordinanza del 30
+giugno 201517 sulla verifica degli studi al PFL).
+3 Per avviare il progetto di master è necessario dapprima portare a termine con
+
+successo il ciclo master. È fatto salvo l’articolo 29 capoverso 3 dell’ordinanza del
+30 giugno 2015 sulla verifica degli studi al PFL; in caso di applicazione di tale
+articolo, il superamento del ciclo master è condizione essenziale per concludere con
+successo il progetto di master.
+
+15
+16
+17
+
+4
+
+Abrogato dal n. I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal
+1° set. 2016 (RU 2015 2539).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal
+1° set. 2016 (RU 2015 2539).
+RS 414.132.2
+
+O sulla formazione al PFL
+
+414.132.3
 
 Sezione 4: Durata della formazione
-Art. 12
+Art. 1218
 
 Condizioni legate alla durata
 
 1 I crediti ECTS richiesti devono essere acquisiti entro la durata massima prevista
 
-dalla presente ordinanza per i singoli cicli di formazione. Non è permesso interrompere gli studi tra il ciclo propedeutico e il ciclo bachelor né tra il ciclo master e il
-progetto di master.
-2 Il vicepresidente per gli affari accademici può, in deroga a quanto previsto al
+dalla presente ordinanza per i singoli cicli di formazione.
+2 La scuola può, in deroga a quanto previsto al capoverso 1, prolungare la durata
 
-capoverso 1, prolungare la durata massima di un ciclo di formazione o accordare
-un’interruzione tra due cicli ad uno studente che possa addurre, non appena ne venga a
-conoscenza o prima che termini la durata massima prevista, un motivo valido, quale
-una malattia prolungata, una maternità o un obbligo militare.
-
-9
-10
-
-4
-
-RS 414.132.2
-Nuovo testo giusta il n. III dell’O della Direzione dell’PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3721).
-
-O sulla formazione al PFL
-
-414.132.3
+massima di un ciclo di formazione o accordare un’interruzione tra due cicli ad uno
+studente che possa addurre, non appena ne venga a conoscenza e prima che termini la
+durata massima prevista, un motivo valido, quale una malattia prolungata, una
+maternità o un obbligo di prestare servizio.
 
 Sezione 5: Altre disposizioni
 Art. 13
@@ -285,9 +301,8 @@ nel settore pubblico o nell’industria. Le verifiche delle prestazioni superate
 successo presso un’altra scuola universitaria sono prese in considerazione se il
 programma di studio è stato precedentemente concordato con il responsabile del
 campo di studio del PFL.
-2 Si applicano le direttive del vicepresidente per gli affari accademici (indirizzo
+2 Si applicano le direttive della scuola.19
 
-internet: http://daawww.epfl.ch/daa/sac/textleg.htm).
 Art. 14
 
 Modifica del diritto vigente
@@ -307,13 +322,21 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 18 ottobre 2004.
 2 L’allegato II entra in vigore il 1° gennaio 2005.
 
+18
+19
+
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal
+1° set. 2016 (RU 2015 2539).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal
+1° set. 2016 (RU 2015 2539).
+
 5
 
 414.132.3
 
 Scuola universitaria
 
-Allegato I11
+Allegato I20
 (art. 3 cpv. 5)
 
 Titoli e designazioni professionali
@@ -353,7 +376,7 @@ Ingegnere meccanico
 (ing. mecc. dipl. PF)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Microtecnica
 Microengineering
@@ -384,7 +407,7 @@ Bachelor of Science BSc
 Fisica
 Physics
 
-Master* of Science MSc
+Master of Science MSc
 
 Fisica
 Physics
@@ -416,12 +439,12 @@ chimica
 Chemistry and Chemical
 Engineering
 
-11
+20
 
 6
 
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 18 mag. 2015, in vigore dal
-1° set. 2015 (RU 2015 2535).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 20 lug. 2016, in vigore dal
+1° set. 2016 (RU 2016 2873).
 
 414.132.3
 
@@ -434,7 +457,7 @@ Sezione/Campo
 Designazione professionale del titolare
 del master
 
-Master* of Science MSc
+Master of Science MSc
 
 Chimica molecolare e
 biologica
@@ -591,19 +614,24 @@ dell’energia e sostenibilità
 (ing. ener. gest. sost. dipl.
 PF)
 
+Master of Science MSc
+
+Informatica umanistica
+Digital Humanities
+
+Ingegnere in informatica
+umanistica
+(ing. inf. uman. dipl. PF)
+
 *
 
 per il master sono richiesti 90 crediti ECTS (per il ciclo master 60 crediti), per gli altri 120
-crediti.
-
-**
-
-master che offre anche un percorso di formazione specialistica in micro e nanotecnologie
+crediti
+** master che offre anche un percorso di formazione specialistica in micro e nanotecnologie
 per sistemi integrati che si conclude con un Master of Science in ingegneria elettrica e
-elettronica conferito in comune con altre due istituzioni universitarie.
-
-*** master conferito in comune con il PFZ.
-**** master conferito in comune con la Haute école pédagogique du canton de Vaud.
+elettronica conferito in comune con altre due istituzioni universitarie
+*** master conferito in comune con il PF di Zurigo
+**** master conferito in comune con la Haute école pédagogique du Canton de Vaud
 
 8
 
@@ -615,9 +643,9 @@ Allegato II
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…12
+…21
 
-12
+21
 
 Le mod. possono essere consultate alla RU 2004 4335.
 
