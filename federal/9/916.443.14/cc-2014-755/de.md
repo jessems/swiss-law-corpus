@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht)"
 short: "EDAV-Ht"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-755-20160101-de-pdf-a.pdf"
+version: "2016-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-755-20160901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ein-, Durch- und Ausfuhr von Heimtieren
 (EDAV-Ht)
-vom 28. November 2014 (Stand am 1. Januar 2016)
+vom 28. November 2014 (Stand am 1. September 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 25 und 53a des Tierseuchengesetzes vom 1. Juli 19661,
@@ -232,7 +232,8 @@ Höchstzahl
 und Norwegen gelten die in Artikel 3 Absätze 1 und 2 festgelegte Höchstzahl und
 die entsprechenden Anforderungen für Ausnahmen sinngemäss. Werden mehr Tiere
 mitgeführt, so gilt für alle Tiere die Verordnung vom 18. November 201511 über die
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EUMitgliedstaaten, Island und Norwegen.12
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den
+EU-Mitgliedstaaten, Island und Norwegen.12
 2 Es ist keine Bewilligung erforderlich.
 
 Art. 8
@@ -242,9 +243,11 @@ Kennzeichnung
 1 Hunde, Katzen und Frettchen müssen mit einem Mikrochip versehen sein, der die
 
 Anforderungen nach Anhang 4 Ziffer 1 erfüllt.
-2 Tiere, die nachweislich vor dem 3. Juli 2011 mit einer lesbaren Tätowierung ge-
+2 Tiere,
 
-kennzeichnet wurden, benötigen keinen Mikrochip.
+die nachweislich vor dem 3. Juli 2011 mit einer lesbaren Tätowierung
+gekennzeichnet wurden, benötigen keinen Mikrochip.
+
 3 Die Kennzeichnung muss vor der Tollwutimpfung nach Artikel 11 und vor einer
 
 allfälligen Titrierung nach Artikel 14 Absatz 2 Buchstabe b erfolgen.
@@ -371,7 +374,8 @@ Kontakt mit wild lebenden Tieren von Arten hatten, die für Tollwut empfänglich
 
 b.
 
-die Tiere ihre Mutter begleiten, von der sie noch abhängig sind und die gemäss Heimtierpass vor der Geburt der Tiere eine Tollwutimpfung erhalten
+die Tiere ihre Mutter begleiten, von der sie noch abhängig sind und die
+gemäss Heimtierpass vor der Geburt der Tiere eine Tollwutimpfung erhalten
 hat.
 
 4 Das BLV kann in begründeten Fällen auf Gesuch hin Ausnahmen von der Toll-
@@ -419,19 +423,20 @@ nicht ausgeschlossen werden kann
 1 Hunde, Katzen und Frettchen aus Staaten und Territorien nach Artikel 6 Absatz 1
 
 Buchstabe c müssen von einer Veterinärbescheinigung begleitet sein.
+
+6
+
+Ein-, Durch- und Ausfuhr von Heimtieren. V
+
+916.443.14
+
 2 In der Veterinärbescheinigung muss bestätigt werden, dass:
 
 a.
 
-6
-
 eine gültige Tollwutimpfung durchgeführt worden ist; und
 
-Ein-, Durch- und Ausfuhr von Heimtieren. V
-
 b.
-
-916.443.14
 
 eine Titrierung von Antikörpern auf Tollwut in einem Laboratorium durchgeführt worden ist, das von der Europäischen Kommission anerkannt ist; das
 BLV publiziert eine Liste der anerkannten Laboratorien im Internet14.
@@ -450,11 +455,13 @@ b.
 
 Impfung und Titrierung gültig sind und entweder im Heimtierpass eingetragen oder speziell ausgewiesen sind.
 
-4 Für Hunde, Katzen und Frettchen aus Staaten und Territorien nach Artikel 6 Ab-
+4 Für
 
-satz 1 Buchstabe c, die im direkten Luftverkehr eingeführt werden, ist eine Bewilligung des BLV erforderlich. Gesuche müssen spätestens 21 Tage vor der Ankunft der
-Tiere beim BLV eingereicht werden und die zur Überprüfung der Einhaltung der
-Einfuhrbestimmungen notwendigen Dokumente enthalten.
+Hunde, Katzen und Frettchen aus Staaten und Territorien nach Artikel 6
+Absatz 1 Buchstabe c, die im direkten Luftverkehr eingeführt werden, ist eine
+Bewilligung des BLV erforderlich. Gesuche müssen spätestens 21 Tage vor der
+Ankunft der Tiere beim BLV eingereicht werden und die zur Überprüfung der
+Einhaltung der Einfuhrbestimmungen notwendigen Dokumente enthalten.
 Art. 15
 
 Titrierung für Tiere aus Staaten und Territorien,
@@ -468,7 +475,7 @@ Tierärztin oder ein berechtigter Tierarzt mindestens 30 Tage nach der Impfung u
 drei Monate vor der Einfuhr entnommen hat.
 2 Die Frist von drei Monaten gilt nicht im Fall der Wiedereinfuhr eines Tiers, aus
 
-dessen Heimtierpass hervorgeht, dass die Titrierung mit positivem Ergebnis durchgeführt worden ist, bevor dieses Tier das Einfuhrgebiet, das Gebiet eines EUMitgliedstaats, von Island oder von Norwegen verlassen hat.
+dessen Heimtierpass hervorgeht, dass die Titrierung mit positivem Ergebnis durchgeführt worden ist, bevor dieses Tier das Einfuhrgebiet, das Gebiet eines EU-Mitgliedstaats, von Island oder von Norwegen verlassen hat.
 3 Die Titrierung muss bei einer Auffrischungsimpfung nach Artikel 11 Absatz 2
 
 Buchstabe b nicht wiederholt werden.
@@ -484,9 +491,7 @@ nach der die Tiere bei der Durchfuhr durch den Staat oder das Territorium
 nach Artikel 6 Absatz 1 Buchstabe c keinen Kontakt zu Tieren von Arten
 hatten, die für Tollwut empfänglich sind; und
 
-www.blv.admin.ch > Themen > Internationales > Reisen mit Heimtieren, Lebensmitteln
-und Souvenirs > Mit Heimtieren in die Schweiz reisen > Hunde, Katzen, Frettchen aus
-Drittländern (Heimtiere)
+www.blv.admin.ch > Tiere > Reisen mit Heimtieren > Hunde, Katzen und Frettchen
 
 7
 
@@ -634,8 +639,9 @@ die Anzahl der beanstandeten Tiere.
 
 2 Die Zollverwaltung übermittelt die erhobenen Zahlen dem BLV.
 
-3. Abschnitt: Zusätzliche Bestimmungen für Kontrollen
-bei der Ein- und Durchfuhr von Vögeln
+3. Abschnitt:
+Zusätzliche Bestimmungen für Kontrollen bei der Ein- und Durchfuhr
+von Vögeln
 Art. 2716
 Für Vögel aus Drittstaaten ist vom grenztierärztlichen Dienst eine vollständige
 grenztierärztliche Kontrolle nach der Verordnung vom 18. November 201517 über
@@ -657,8 +663,7 @@ Massnahmen der kantonalen Veterinärbehörde
 
 so trifft die zuständige kantonale Veterinärbehörde die zum Schutz der Gesundheit
 von Mensch und Tier erforderlichen Massnahmen. Ausgenommen sind Heimtiere
-aus Drittstaaten, die über einen Landesflughafen ein- oder durchgeführt werden; für
-sie gilt Artikel 30.
+
 16
 
 17
@@ -674,6 +679,8 @@ Ein-, Durch- und Ausfuhr von Heimtieren. V
 
 916.443.14
 
+aus Drittstaaten, die über einen Landesflughafen ein- oder durchgeführt werden; für
+sie gilt Artikel 30.
 2 Werden widerrechtlich ein- oder durchgeführte Tiere im Inland durch Private oder
 
 andere Organe als die Zollverwaltung entdeckt und gemeldet, so trifft die zuständige
@@ -719,9 +726,11 @@ Strafverfolgungsbehörde oder das BLV eine Strafverfolgung ein. Liegt gleichzeit
 eine Widerhandlung gegen die Zollvorschriften vor, so leitet die Zollverwaltung eine
 Strafverfolgung ein.
 
-3 Die Zollverwaltung eröffnet und vollstreckt auf Ersuchen des BLV oder der zu-
+3 Die
 
-ständigen kantonalen Behörden die Strafbescheide und -verfügungen wegen Widerhandlungen, die von der Zollverwaltung untersucht wurden.
+Zollverwaltung eröffnet und vollstreckt auf Ersuchen des BLV oder der
+zuständigen kantonalen Behörden die Strafbescheide und -verfügungen wegen
+Widerhandlungen, die von der Zollverwaltung untersucht wurden.
 
 11
 
@@ -961,13 +970,15 @@ Australien
 
 Bahrain
 
-Bereinigt gemäss Ziff. I der V des BLV vom 3. März 2015, in Kraft seit 1. April 2015
-(AS 2015 799).
-Durchführungsverordnung (EU) Nr. 577/2013 der Kommission vom 28. Juni 2013 zu den
-Muster-Identifizierungsdokumenten für die Verbringung von Hunden, Katzen und Frettchen zu anderen als Handelszwecken, zur Erstellung der Listen der Gebiete und Drittländer sowie zur Festlegung der Anforderungen an Format, Layout und Sprache der Erklärungen zur Bestätigung der Einhaltung bestimmter Bedingungen gemäss der Verordnung
-(EU) Nr. 576/2013 des Europäischen Parlaments und des Rates, ABl. L 178 vom
-28.6.2013, S. 109; geändert durch Durchführungsverordnung (EU) Nr. 1219/2014,
-ABl. L 329 vom 14.11.2014, S. 23.
+Bereinigt gemäss Ziff. I der V des BLV vom 3. März 2015 (AS 2015 799) und vom
+9. Juni 2016, in Kraft seit 1. Sept. 2016 (AS 2016 2273).
+Durchführungsverordnung (EU) Nr. 577/2013 der Kommission vom 28. Juni 2013 zu
+den Muster-Identifizierungsdokumenten für die Verbringung von Hunden, Katzen und
+Frettchen zu anderen als Handelszwecken, zur Erstellung der Listen der Gebiete und
+Drittländer sowie zur Festlegung der Anforderungen an Format, Layout und Sprache der
+Erklärungen zur Bestätigung der Einhaltung bestimmter Bedingungen gemäss der Verordnung (EU) Nr. 576/2013 des Europäischen Parlaments und des Rates, ABl. L 178
+vom 28.6.2013, S. 109; zuletzt geändert durch Durchführungsverordnung (EU) 2016/561,
+ABl. L 96 vom 12.4.2016, S. 26.
 
 Ein-, Durch- und Ausfuhr von Heimtieren. V
 
@@ -1104,7 +1115,8 @@ Tollwutvirus in einem Lebendvirusvektor exprimiert.
 4.2
 
 Anforderungen an den Impfstoff bei Verabreichung:
-4.2.1 in der Schweiz: Zulassung nach dem Heilmittelgesetz vom 15. Dezember 200029;
+4.2.1 in der Schweiz: Zulassung nach dem Heilmittelgesetz vom
+15. Dezember 200029;
 4.2.2 in einem EU-Mitgliedstaat: Genehmigung für das Inverkehrbringen
 nach den europäischen Vorschriften;
 4.2.3 in einem Drittstaat: Einhaltung der Anforderungen nach den Kapiteln 1.1.8 und 2.1.13 des Manuel des tests de diagnostic et des vaccins pour les animaux terrestres30 der Weltorganisation für Tiergesundheit.
