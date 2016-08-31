@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.113"
 title: "Verordnung über die Einwerbung und die Verwendung zusätzlicher Mittel (Fundraising) der Universität Zürich"
 lang: "de"
-version: "2015-06-01"
-source: "https://zh.odat.ch/cc/415.113-089.html"
+version: "2016-09-01"
+source: "https://zh.odat.ch/cc/415.113-094.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23994"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -122,11 +122,10 @@ Sponsoringbeiträge sind unabhängig von der Höhe des Beitrags in einem schrift
 
 ###### § 18 UZH Foundation
 
-<sup>1</sup> Die Entgegennahme von Zuwendungen erfolgt in der Regel durch die UZH Foundation, wenn
+<sup>1</sup> Die Entgegennahme von Zuwendungen erfolgt in der Regel durch die UZH Foundation, wenn[^5]
 
-- a. die Zuwendung für ein mehrjähriges Projekt ausgerichtet wird oder
-- b. die Zuwendung Fr. 250 000 oder mehr beträgt oder
-- c. die Zuwendung direkt der UZH Foundation angeboten wird.
+- a. die Zuwendung Fr. 500 000 oder mehr beträgt oder
+- b. die Zuwendung direkt der UZH Foundation angeboten wird.
 
 <sup>2</sup> Alle anderen Zuwendungen werden in der Regel über die Universität entgegengenommen.
 
@@ -153,7 +152,7 @@ Die Zuständigkeit für die Entgegennahme von Zuwendungen und Sponsoringbeiträg
 
 # VI. Stiftungsprofessuren
 
-###### § 21 Benennng und Finanzierung von Stiftungsprofessuren
+###### § 21 Benennung und Finanzierung von Stiftungsprofessuren
 
 <sup>1</sup> Gestiftete Professuren können wie folgt benannt werden:
 
@@ -213,7 +212,7 @@ Sponsoringverträge werden durch die Universität abgeschlossen. Sie nimmt darau
 
 ###### § 26 Prinzip der Öffentlichkeit
 
-<sup>1</sup> Die Universität veröffentlicht die von ihr gestützt auf diese Verordnung abgeschlossenen Verträge. Vorbehalten bleiben die Ausnahmen gemäss Gesetz über die Information und den Datenschutz vom 12. Februar 2007 des Kantons Zürich (IDG)[^5].
+<sup>1</sup> Die Universität veröffentlicht die von ihr gestützt auf diese Verordnung abgeschlossenen Verträge. Vorbehalten bleiben die Ausnahmen gemäss Gesetz über die Information und den Datenschutz vom 12. Februar 2007 des Kantons Zürich (IDG)[^6].
 
 <sup>2</sup> Die Universitätsleitung kann bei Zuwendungen und Sponsoringbeiträgen unter 1 Million Franken auf eine Veröffentlichung verzichten.
 
@@ -229,4 +228,5 @@ Für die Erhebung und Bearbeitung von Daten bestehender und potenzieller Partner
 [^2]: Inkrafttreten: 1. Juni 2015.
 [^3]: LS 415.112.
 [^4]: LS 415.11.
-[^5]: LS 170.4.
+[^5]: Fassung gemäss URB vom 23. Mai 2016 (OS 71, 312; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^6]: LS 170.4.
