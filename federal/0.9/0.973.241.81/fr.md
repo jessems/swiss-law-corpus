@@ -4,8 +4,8 @@ sr: "0.973.241.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/378"
 title: "Accord-cadre du 20 décembre 2007 entre le Conseil fédéral suisse et le Gouvernement de la République de Hongrie concernant la mise en uvre du programme de coopération helvético-hongrois visant à réduire les disparités économiques et sociales au sein de l'Union européenne élargie (avec annexes)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-378-20130101-fr-pdf-a.pdf"
+version: "2016-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20160902/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-378-20160902-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ Traduction1
 Accord-cadre
 entre le Conseil fédéral suisse et le Gouvernement de la République
 de Hongrie concernant la mise en œuvre du programme de coopération
-helvético-hongrois visant à réduire les disparités économiques
-et sociales au sein de l’Union européenne élargie
+helvético-hongrois visant à réduire les disparités économiques et
+sociales au sein de l’Union européenne élargie
 Conclu le 20 décembre 2007
 Entré en vigueur par échange de notes le 22 mai 2008
 
-(Etat le 1er janvier 2013)
+(Etat le 2 septembre 2016)
 
 Le Conseil fédéral suisse
 (ci-après «la Suisse»)
@@ -47,9 +47,9 @@ sont convenus de ce qui suit:
 
 RO 2008 2725
 1
-Traduction du texte original anglais.
+Texte original anglais.
 2
-Non publié dans le RO.
+Non publié au RO.
 
 1
 
@@ -79,14 +79,12 @@ des objectifs communs;
 
 –
 
-le terme «engagement» désigne l’affectation d’un certain montant de la
-contribution à un projet convenu entre les Parties;
+le terme «engagement» désigne l’affectation d’un certain montant de la contribution à un projet convenu entre les Parties;
 
 –
 
 l’expression «accord de projet» désigne un accord entre les Parties et, le cas
-échéant, d’autres parties contractantes, sur la mise en œuvre d’un projet
-convenu entre les Parties;
+échéant, d’autres parties contractantes, sur la mise en œuvre d’un projet convenu entre les Parties;
 
 –
 
@@ -125,27 +123,27 @@ projet final;
 l’expression «fonds d’assistance technique» désigne le fonds affecté au financement des tâches que les autorités hongroises effectuent en sus et qui
 sont exclusivement destinées à la mise en œuvre de la contribution;
 
-Mise en œuvre du programme de coopération visant à réduire
-les disparités économiques et sociales au sein de l’UE élargie.
-Ac.-cadre avec la Hongrie
-
 –
-
-0.973.241.81
 
 l’expression «fonds de bourses d’études» désigne le fonds destiné à financer
 les bourses d’études allouées à des étudiants et à des chercheurs hongrois
 admis dans des établissements d’enseignement supérieur et de recherche en
 Suisse.
 
+Mise en œuvre du programme de coopération visant à réduire
+les disparités économiques et sociales au sein de l’UE élargie.
+Ac.-cadre avec la Hongrie
+
 Art. 2
+
+0.973.241.81
 
 Objectifs
 
 1. Les Parties entendent promouvoir la réduction des disparités économiques et
 sociales au sein de l’UE élargie au moyen de projets qui sont convenus d’un commun accord entre les Parties et qui sont en conformité avec le Mémoire d’entente et
 le Cadre conceptuel pour le Programme de coopération helvético-hongrois, tel
-qu’exposé à l’annexe 13 au présent Accord.
+qu’exposé à l’annexe 1 au présent Accord.
 2. Le présent Accord a pour objectif d’établir un cadre de règles et de procédures
 applicables à la planification et à la mise en œuvre de la coopération entre les Parties.
 Art. 3
@@ -158,8 +156,8 @@ suisses) à la Hongrie pour une période d’engagement de cinq ans et une péri
 paiement de dix ans, à compter de la date d’approbation de la contribution par le
 Parlement suisse, le 14 juin 2007.
 2. La Suisse accepte les soumissions de propositions de projet final selon
-l’annexe 24, chap. 2, pour l’engagement de fonds jusqu’à deux mois avant la fin de
-la période d’engagement.
+l’annexe 2, chap. 2, pour l’engagement de fonds jusqu’à deux mois avant la fin de la
+période d’engagement.
 3. Les fonds non engagés durant la période d’engagement ne seront plus disponibles
 pour le Programme de coopération helvético-hongrois.
 Art. 4
@@ -177,19 +175,7 @@ Utilisation de la contribution
 revêtir l’une des formes suivantes:
 a)
 
-3
-4
-
 assistance financière – incluant subventions, lignes de crédit, fonds de garanties, participations au capital, prêts – et assistance technique;
-
-Non publiée dans le RO.
-Non publiée dans le RO.
-
-3
-
-0.973.241.81
-
-Aide financière à certains pays
 
 b)
 
@@ -206,6 +192,12 @@ fonds d’assistance technique;
 e)
 
 bourses d’études.
+
+3
+
+0.973.241.81
+
+Aide financière à certains pays
 
 2. La contribution est utilisée conformément aux objectifs, principes, stratégies,
 priorités géographiques et thématiques exposés dans le Cadre conceptuel à
@@ -240,8 +232,14 @@ contribution. La Suisse peut soumettre à la Hongrie des propositions sur les pr
 financer, y compris pour les projets d’organisations multilatérales, nationales ou
 transnationales. Les règles et procédures de sélection et de mise en œuvre des projets
 sont définies à l’annexe 2, et celles des subventions globales, du mécanisme de
-
-4
+financement de la préparation des projets, du fonds d’assistance technique et du
+fonds de bourses d’études, à l’annexe 3.
+5. Tous les projets requièrent le soutien de la Hongrie et l’approbation de la Suisse.
+Les Parties attachent une grande importance au suivi, à l’évaluation et à l’audit des
+projets et du Programme de coopération helvético-hongrois, tel que le stipule
+l’annexe 2. La Suisse, ou tout tiers mandaté par ses soins, est habilitée à inspecter,
+surveiller, passer en revue, auditer et évaluer toutes les activités et procédures liées à
+la mise en œuvre des projets financés par la contribution, de la manière jugée appro4
 
 Mise en œuvre du programme de coopération visant à réduire
 les disparités économiques et sociales au sein de l’UE élargie.
@@ -249,14 +247,7 @@ Ac.-cadre avec la Hongrie
 
 0.973.241.81
 
-financement de la préparation des projets, du fonds d’assistance technique et du
-fonds de bourses d’études, à l’annexe 35.
-5. Tous les projets requièrent le soutien de la Hongrie et l’approbation de la Suisse.
-Les Parties attachent une grande importance au suivi, à l’évaluation et à l’audit des
-projets et du Programme de coopération helvético-hongrois, tel que le stipule
-l’annexe 2. La Suisse, ou tout tiers mandaté par ses soins, est habilitée à inspecter,
-surveiller, passer en revue, auditer et évaluer toutes les activités et procédures liées à
-la mise en œuvre des projets financés par la contribution, de la manière jugée appropriée par la Suisse. La Hongrie fournit toutes les informations requises ou utiles à
+priée par la Suisse. La Hongrie fournit toutes les informations requises ou utiles à
 cette fin et prend – ou fait prendre – toutes les dispositions permettant le bon déroulement de tels mandats.
 6. Dès l’entrée en vigueur du présent Accord, la Hongrie ouvre au Trésor public
 hongrois un compte bancaire distinct sur lequel seront versés les fonds reçus de la
@@ -285,17 +276,6 @@ Rencontres annuelles et rapports
 du présent Accord.
 2. La Hongrie organise les rencontres en coopération avec la Suisse. Le SNC présente un rapport annuel un mois avant les rencontres. Ce rapport inclut de manière
 non exhaustive les points énumérés à l’annexe 2.
-
-5
-
-Non publiée dans le RO.
-
-5
-
-0.973.241.81
-
-Aide financière à certains pays
-
 3. Au moment du dernier versement régi par le présent Accord, la Hongrie soumet à
 la Suisse un rapport final évaluant la réalisation de l’objectif du présent Accord ainsi
 qu’un état financier final sur l’utilisation de la contribution, en se basant sur les
@@ -304,10 +284,17 @@ Art. 9
 
 Autorités compétentes
 
-1. La Hongrie a autorisé son Agence nationale de développement à agir en son nom
-en tant que SNC pour le programme de coopération helvético-hongrois. Le SNC a la
-responsabilité globale de la gestion de la contribution en Hongrie, y compris celle de
-l’audit et du contrôle financier.
+1. La Hongrie a autorisé le Bureau du Premier ministre à agir en son nom en tant
+que SNC pour le programme de coopération helvético-hongrois. Le SNC a la res-
+
+5
+
+0.973.241.81
+
+Aide financière à certains pays
+
+ponsabilité globale de la gestion de la contribution en Hongrie, y compris celle de
+l’audit et du contrôle financier.3
 2. La Suisse a autorisé:
 –
 
@@ -315,15 +302,16 @@ le Département fédéral des affaires étrangères, agissant par le truchement 
 la Direction du développement et de la coopération (DDC),
 et
 
-–
-
-le Département fédéral de l’économie6, agissant par le truchement du Secrétariat d’Etat à l’économie (SECO),
-
+le Département fédéral de l’économie4, agissant par le truchement du Secrétariat d’Etat à l’économie (SECO),
 à agir en son nom pour mettre en œuvre le Programme de coopération helvéticohongrois.
 Les projets sont assignés à l’une ou l’autre institution en fonction de ses domaines
 de compétence respectifs.
-3. L’Ambassade de Suisse sert de point de contact au SNC pour tout ce qui concerne l’information officielle relative à la contribution. La communication quotidienne
-entre les autorités compétentes peut être entretenue directement.
+–
+
+3. L’Ambassade de Suisse sert de point de contact au SNC pour tout ce qui concerne l’information officielle relative à la contribution. La communication quotidienne entre les autorités compétentes peut être entretenue directement.
+4. Les Parties se réservent le droit de modifier de manière unilatérale les autorités
+compétentes ou de décider d’une réattribution des tâches après consultation de
+l’autre Partie.5
 Art. 10
 
 Intérêt commun
@@ -339,20 +327,6 @@ sera considéré comme un acte illicite ou une pratique de corruption. Tout acte
 sorte peut constituer un motif suffisant pour dénoncer ou annuler le présent Accord,
 l’accord de projet concerné, la procédure d’attribution du marché ou les contrats en
 résultant, ou pour prendre toute mesure rectificative prévue par le droit applicable.
-
-6
-
-6
-
-Actuellement: Département fédéral de l’économie, de la formation et de la recherche (voir
-RO 2012 3631).
-
-0.973.241.81
-
-Mise en œuvre du programme de coopération visant à réduire
-les disparités économiques et sociales au sein de l’UE élargie.
-Ac.-cadre avec la Hongrie
-
 Art. 11
 
 Dispositions finales
@@ -360,6 +334,25 @@ Dispositions finales
 1. Les Annexes 1, 2 et 3 font partie intégrante du présent Accord.
 2. Tout litige susceptible de résulter de l’application du présent Accord doit être
 réglé par la voie diplomatique.
+3
+4
+5
+
+6
+
+Nouvelle teneur selon la mod. acceptée par échange de lettres des 1er juin et 20 juil. 2016,
+en vigueur depuis le 2 sept. 2016 (RO 2016 2963)
+Actuellement: Département fédéral de l’économie, de la formation et de la recherche
+(voir 2012 3631).
+Introduit par la mod. acceptée par échange de lettres des 1er juin et 20 juil. 2016, en
+vigueur depuis le 2 sept. 2016 (RO 2016 2963)
+
+0.973.241.81
+
+Mise en œuvre du programme de coopération visant à réduire
+les disparités économiques et sociales au sein de l’UE élargie.
+Ac.-cadre avec la Hongrie
+
 3. Tout amendement au présent Accord requiert la forme écrite, l’accord mutuel des
 Parties et l’observation de leurs procédures respectives. Tout amendement aux
 annexes 1, 2 ou 3 du présent Accord requiert la forme écrite et l’accord mutuel des
@@ -394,6 +387,14 @@ Gordon Bajnai
 
 0.973.241.81
 
+Aide financière à certains pays
+
+Annexes 1 à 36
+
+6
+
 8
 
-Aide financière à certains pays
+Ces annexes et leurs mod. ne sont pas publiées au RO (RO 2008 2725, 2016 2963). Elles
+peuvent être consultées en anglais à l’adresse suivante:
+www.erweiterungsbeitrag.admin.ch > Pays > Hongrie > Accord-cadre avec la Hongrie.

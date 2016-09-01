@@ -4,8 +4,8 @@ sr: "0.973.241.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/378"
 title: "Rahmenabkommen vom 20. Dezember 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Ungarn betreffend die Durchführung des schweizerisch-ungarischen Zusammenarbeitsprogramms zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten Europäischen Union (mit Anhängen)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-378-20130101-de-pdf-a.pdf"
+version: "2016-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20160902/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-378-20160902-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ innerhalb der erweiterten Europäischen Union
 Abgeschlossen am 20. Dezember 2007
 In Kraft getreten durch Notenaustausch am 22. Mai 2008
 
-(Stand am 1. Januar 2013)
+(Stand am 2. September 2016)
 
 Der Schweizerische Bundesrat
 (nachfolgend als «Schweiz» bezeichnet)
@@ -139,7 +139,7 @@ Art. 2
 Ziele
 
 1. Die Parteien fördern die Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU durch gemeinsam genehmigte Projekte,
-die in Einklang mit der Vereinbarung und dem Konzeptrahmen für das schweizerisch-ungarische Zusammenarbeitsprogramm gemäss Anhang 13 dieses Abkommens
+die in Einklang mit der Vereinbarung und dem Konzeptrahmen für das schweizerisch-ungarische Zusammenarbeitsprogramm gemäss Anhang 1 dieses Abkommens
 stehen.
 2. Das Ziel dieses Abkommens besteht darin, einen Rahmen mit Regeln und Verfahren für die Planung und Durchführung der Zusammenarbeit zwischen den Parteien zu schaffen.
 Art. 3
@@ -151,7 +151,7 @@ der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU in
 Höhe von bis zu 130,738 Millionen Franken (einhundertdreissig Millionen siebenhundertachtunddreissigtausend Schweizer Franken), der für einen Verpflichtungszeitraum von fünf Jahren und einen Auszahlungszeitraum von zehn Jahren ab der
 Genehmigung des Beitrags durch das Schweizerische Parlament vom 14. Juni 2007
 bereitgestellt wird.
-2. Die Schweiz akzeptiert definitive Projektvorschläge gemäss Anhang 24, Kapitel 2
+2. Die Schweiz akzeptiert definitive Projektvorschläge gemäss Anhang 2, Kapitel 2
 für die Verpflichtung von Mitteln bis zwei Monate vor Ablauf des Verpflichtungszeitraums.
 3. Mittel, die nicht während des Verpflichtungszeitraums zugewiesen werden, sind
 für das schweizerisch-ungarische Zusammenarbeitsprogramm nicht mehr verfügbar.
@@ -168,10 +168,6 @@ Art. 5
 Verwendung des Beitrags
 
 1. Der Beitrag wird zur Finanzierung von Projekten verwendet und kann in folgender Form zugesprochen werden:
-
-3
-4
-
 a)
 
 Finanzhilfe einschliesslich Zuschüsse, Kreditlinien, Kreditgarantien, Kapitalbeteiligungen, Darlehen und technische Hilfe;
@@ -184,15 +180,6 @@ c)
 
 Projektvorbereitungsfazilität;
 
-In der AS nicht publiziert.
-In der AS nicht publiziert.
-
-3
-
-0.973.241.81
-
-Finanzhilfe an einzelne Länder
-
 d)
 
 Fonds für technische Hilfe;
@@ -200,6 +187,12 @@ Fonds für technische Hilfe;
 e)
 
 Stipendien.
+
+3
+
+0.973.241.81
+
+Finanzhilfe an einzelne Länder
 
 2. Der Beitrag ist in Übereinstimmung mit den Zielen, Grundsätzen, Strategien und
 geografischen sowie thematischen Schwerpunkten einzusetzen, die im Konzeptrahmen in Anhang 1 festgelegt sind.
@@ -232,13 +225,11 @@ und Verantwortlichkeiten der Vertragsparteien festgelegt werden.
 4. Ungarn ist verantwortlich für die Unterbreitung von Vorschlägen für Projekte,
 die mit dem Beitrag unterstützt werden sollen. Die Schweiz kann Ungarn Vorschläge zur Finanzierung von Projekten vorlegen, einschliesslich Projekte von
 multilateralen, nationalen oder transnationalen Institutionen. Die Regeln und Verfahren für die Auswahl und Durchführung von Projekten sind in Anhang 2 festgelegt, diejenigen für Globalzuschüsse, die Projektvorbereitungsfazilität, den Fonds für
-technische Hilfe und den Stipendienfonds in Anhang 35.
-
-5
-
+technische Hilfe und den Stipendienfonds in Anhang 3.
+5. Alle Projekte müssen von Ungarn unterstützt und von der Schweiz genehmigt
+werden. Die Parteien messen dem Monitoring, der Evaluation und der Rechnungsprüfung der Projekte und des schweizerisch-ungarischen Zusammenarbeitsprogramms als Ganzes in Einklang mit Anhang 2 eine hohe Bedeutung zu. Die Schweiz
+oder Drittparteien, die in ihrem Auftrag ein Mandat ausführen, können bei sämtlichen Aktivitäten und Verfahren im Zusammenhang mit der Durchführung von
 4
-
-In der AS nicht publiziert.
 
 Durchführung des Zusammenarbeitsprogramms zur Verringerung
 der wirtschaftlichen und sozialen Ungleichheiten innerhalb der
@@ -246,9 +237,6 @@ erweiterten Europäischen Union. Rahmenabkommen mit Ungarn
 
 0.973.241.81
 
-5. Alle Projekte müssen von Ungarn unterstützt und von der Schweiz genehmigt
-werden. Die Parteien messen dem Monitoring, der Evaluation und der Rechnungsprüfung der Projekte und des schweizerisch-ungarischen Zusammenarbeitsprogramms als Ganzes in Einklang mit Anhang 2 eine hohe Bedeutung zu. Die Schweiz
-oder Drittparteien, die in ihrem Auftrag ein Mandat ausführen, können bei sämtlichen Aktivitäten und Verfahren im Zusammenhang mit der Durchführung von
 Projekten, die mit dem Beitrag finanziert werden, Besuche durchführen, MonitoringAufgaben wahrnehmen und Überprüfungen, Audits sowie Evaluationen durchführen, wenn die Schweiz dies für erforderlich hält. Ungarn liefert alle erforderlichen
 oder relevanten Informationen und trifft oder fordert alle Massnahmen zur erfolgreichen Durchführung solcher Mandate.
 6. Nach dem Inkrafttreten dieses Abkommens eröffnet Ungarn beim Ungarischen
@@ -278,32 +266,30 @@ legt einen Monat vor dem Treffen einen Jahresbericht vor. Der Bericht behandelt
 mindestens die in Anhang 2 aufgelisteten Aspekte.
 3. Nach der letzten Auszahlung im Rahmen dieses Abkommens legt Ungarn der
 Schweiz einen Schlussbericht mit einer Auswertung zur Zielerreichung dieses Abkommens und einer abschliessenden Finanzaufstellung zur Verwendung des Beitrags vor, die auf den Rechnungsprüfungen der Projekte basiert.
+Art. 9
+
+Zuständige Behörden
+
+1. Ungarn hat das Büro des Premierministers ermächtigt, in seinem Namen als NKS
+für das schweizerisch-ungarische Zusammenarbeitsprogramm zu handeln. Die NKS
 
 5
 
 0.973.241.81
-Art. 9
 
 Finanzhilfe an einzelne Länder
 
-Zuständige Behörden
-
-1. Ungarn hat die National Development Agency ermächtigt, in seinem Namen als
-NKS für das schweizerisch-ungarische Zusammenarbeitsprogramm zu handeln. Die
-NKS trägt die Gesamtverantwortung für die Verwendung des Beitrags in Ungarn,
-einschliesslich der Verantwortung für Finanzkontrolle und Rechnungsprüfung.
+trägt die Gesamtverantwortung für die Verwendung des Beitrags in Ungarn, einschliesslich der Verantwortung für die Finanzkontrolle und die Rechnungsprüfung.3
 2. Die Schweiz ermächtigt:
 –
 
 das Eidgenössische Departement für auswärtige Angelegenheiten, vertreten
 durch die Direktion für Entwicklung und Zusammenarbeit (DEZA),
-
-–
-
-das Eidgenössische Volkswirtschaftsdepartement6, vertreten durch das
+und
+das Eidgenössische Volkswirtschaftsdepartement4, vertreten durch das
 Staatssekretariat für Wirtschaft (SECO),
 
-und
+–
 
 im Rahmen der Durchführung des schweizerisch-ungarischen Zusammenarbeitsprogramms in ihrem Namen zu handeln.
 Entsprechend den Zuständigkeitsbereichen werden die Projekte einer dieser beiden
@@ -311,6 +297,9 @@ Stellen zugewiesen.
 3. Die Schweizer Botschaft fungiert als Anlaufstelle für die NKS für offizielle
 Informationen zum Beitrag. Die laufende Kommunikation zwischen den zuständigen
 Behörden kann direkt erfolgen.
+4. Die Parteien behalten sich das Recht vor, einseitig die zuständigen Behörden zu
+ändern oder aufgrund von Konsultationen mit der anderen Partei eine Umverteilung
+der Aufgaben zu beschliessen.5
 Art. 10
 
 Gemeinsames Anliegen
@@ -330,15 +319,18 @@ Art. 11
 Schlussbestimmungen
 
 1. Die Anhänge 1, 2 und 3 sind Bestandteil dieses Abkommens.
-2. Streitigkeiten im Zusammenhang mit der Anwendung dieses Abkommens sind
-auf diplomatischem Weg zu lösen.
+3
+4
+5
 
 6
 
-6
-
+Fassung gemäss Änd., angenommen durch Briefwechsel vom 1. Juni und
+20. Juli 2016, in Kraft seit 2. Sept. 2016 (AS 2016 2963).
 Heute: das Eidgenössische Departement für Wirtschaft, Bildung und Forschung
 (siehe AS 2012 3631).
+Eingefügt durch Änd., angenommen durch Briefwechsel vom 1. Juni und
+20. Juli 2016, in Kraft seit 2. Sept. 2016 (AS 2016 2963).
 
 Durchführung des Zusammenarbeitsprogramms zur Verringerung
 der wirtschaftlichen und sozialen Ungleichheiten innerhalb der
@@ -346,6 +338,8 @@ erweiterten Europäischen Union. Rahmenabkommen mit Ungarn
 
 0.973.241.81
 
+2. Streitigkeiten im Zusammenhang mit der Anwendung dieses Abkommens sind
+auf diplomatischem Weg zu lösen.
 3. Jede Änderung an diesem Abkommen bedarf der schriftlichen Form und des
 beiderseitigen Einverständnisses der Parteien in Einklang mit ihren entsprechenden
 Verfahren. Jede Änderung an den Anhängen 1, 2 und 3 dieses Abkommens bedarf
@@ -380,6 +374,15 @@ Gordon Bajnai
 
 0.973.241.81
 
+Finanzhilfe an einzelne Länder
+
+Anhäng 1–36
+
+6
+
 8
 
-Finanzhilfe an einzelne Länder
+Die Anhänge sind in der AS nicht veröffentlicht. Sie können im Internet unter folgender
+Adresse eingesehen werden:
+www.erweiterungsbeitrag.admin.ch/erweiterungsbeitrag/de/home/laender/ungarn1/bilater
+ales-rahmenabkommen-mit-ungarn.html
