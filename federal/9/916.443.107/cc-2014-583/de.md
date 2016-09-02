@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2016-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160827/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160827-de-pdf-a.pdf"
+version: "2016-09-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160903/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160903-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 27. August 2016)
+vom 21. Oktober 2014 (Stand am 3. September 2016)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -191,7 +191,7 @@ Siehe Fussnote zu Art. 2 Abs. 2.
 Landwirtschaftliche Produktion
 
 Anhang11
-(Art. 2 Abs. 1 und 2, 3, 4, 5 Abs. 1, 6 Abs. 1 und 7)
+(Art. 2 Abs. 1 und 2, 3, 4, 5 Abs. 1, 6 Abs. 1, 7)
 
 Betroffene Mitgliedstaaten und Gebiete
 1
@@ -199,9 +199,21 @@ Betroffene Mitgliedstaaten und Gebiete
 
 Risiko hervorgerufen durch eine gewisse Nähe zu der mit der
 Afrikanischen Schweinepest infizierten Wildschweinpopulation
+Estland
+
+Die folgenden Gebiete in Estland:
+Hiiu maakond.
+
+1.2
+
 Lettland
 
 Die folgenden Gebiete in Lettland:
+
+11
+
+4
+
 –
 
 im Bauskas novads die pagasti Īslīces, Gailīšu, Brunavas und Ceraukstes;
@@ -263,27 +275,23 @@ Jelgava republikas pilsēta;
 
 Jūrmala republikas pilsēta.
 
-1.2
+Fassung gemäss Ziff. I der V des BLV vom 2. Sept. 2016, in Kraft seit 3. Sept. 2016
+(AS 2016 3015).
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+1.3
+
+916.443.107
 
 Litauen
 
 Die folgenden Gebiete in Litauen:
 –
 
-11
-
-4
-
 im Jurbarkas rajono savivaldybė die seniūnijos Raudonės, Veliuonos,
 Seredžiaus und Juodaičių;
-
-Fassung gemäss Ziff. I der V des BLV vom 25. Aug. 2016, in Kraft seit 27. Aug. 2016
-(AS 2016 2971).
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-916.443.107
 
 –
 
@@ -329,7 +337,7 @@ Kazlų Rūda savivaldybė;
 
 Marijampolė savivaldybė.
 
-1.3
+1.4
 
 Polen
 
@@ -357,6 +365,12 @@ Duże;
 im powiat siemiatycki die gminy Drohiczyn, Dziadkowice, Grodzisk,
 Milejczyce und Perlejewo;
 
+5
+
+916.443.107
+
+Landwirtschaftliche Produktion
+
 –
 
 im powiat suwalski die gminy Rutka-Tartak, Szypliszki, Suwałki und
@@ -370,9 +384,7 @@ im powiat sokólski die gminy Suchowola und Korycin;
 
 im powiat hajnowski die Teile der gminy Kleszczele und Czeremcha, die
 westlich der Strasse Nr. 66 gelegen sind;
-5
 
-916.443.107
 –
 
 powiat łomżyński;
@@ -405,8 +417,6 @@ powiat wysokomazowiecki;
 
 powiat zambrowski;
 
-Landwirtschaftliche Produktion
-
 in der województwo mazowieckie:
 –
 
@@ -435,6 +445,9 @@ im powiat łosicki die gminy Olszanka, Łosice und Platerów;
 powiat ostrowski;
 
 in der województwo lubelskie:
+
+6
+
 –
 
 im powiat włodawski die gmina Hanna;
@@ -450,8 +463,13 @@ Wisznice und Sosnówka;
 im powiat radzyński die gmina Kąkolewnica Wschodnia und Komarówka
 Podlaska.
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 2
 2.1
+
+916.443.107
 
 Risiko hervorgerufen durch die mit dem Virus
 der Afrikanischen Schweinepest infizierte
@@ -459,12 +477,13 @@ Wildschweinepopulation
 Estland
 
 Die folgenden Gebiete in Estland:
-
-6
-
 –
 
 Kallaste linn;
+
+–
+
+Kuressaare linn;
 
 –
 
@@ -482,11 +501,6 @@ Viljandi linn;
 
 Harjumaa maakond (ohne den südlich der Strasse Nr. 1 (E20) gelegenen Teil
 der Kuusalu vald, den Aegviidu vald und den Anija vald);
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-916.443.107
 
 –
 
@@ -567,6 +581,13 @@ Kambja vald;
 
 Karksi vald;
 
+7
+
+916.443.107
+–
+
+Kihelkonna vald;
+
 –
 
 Koonga vald;
@@ -577,7 +598,15 @@ Kõpu vald;
 
 –
 
+Lääne-Saare vald;
+
+–
+
 Laekvere vald;
+
+–
+
+Leisi vald;
 
 –
 
@@ -597,11 +626,27 @@ Meeksi vald;
 
 –
 
+Muhu vald;
+
+–
+
+Mustjala vald;
+
+–
+
+Orissaare vald;
+
+–
+
 Peipsiääre vald;
 
 –
 
 Piirissaare vald;
+
+–
+
+Pöide vald;
 
 –
 
@@ -613,13 +658,23 @@ Rakvere vald;
 
 –
 
-Saksi vald;
-7
+Ruhnu vald;
 
-916.443.107
+–
+
+Saksi vald;
+
+–
+
+Salme vald;
+
 –
 
 Sõmeru vald;
+
+–
+
+Torgu vald;
 
 –
 
@@ -657,7 +712,12 @@ im Bauskas novads die pagasti Mežotnes, Codes, Dāviņu und Vecsaules;
 im Dobeles novads der östlich der Strasse P98 gelegene Teil der pagasts
 Jaunbērzes;
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 –
+
+916.443.107
 
 im Gulbenes novads die pagasti Lejasciema, Lizuma, Rankas, Druvienas,
 Tirzas und Līgo;
@@ -740,9 +800,6 @@ Cesvaines novads;
 
 Engures novads;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
 Ērgļu novads;
@@ -786,6 +843,12 @@ Jēkabpils novads;
 –
 
 Ķekavas novads;
+
+9
+
+916.443.107
+
+10
 
 –
 
@@ -875,11 +938,6 @@ Ropažu novads;
 
 Salas novads;
 
-916.443.107
-
-9
-
-916.443.107
 –
 
 Salaspils novads;
@@ -928,6 +986,11 @@ Viesītes novads;
 
 Viļakas novads;
 
+Landwirtschaftliche Produktion
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 –
 
 Limbaži pilsēta;
@@ -942,14 +1005,11 @@ Valmiera republikas pilsēta.
 
 2.3
 
-Landwirtschaftliche Produktion
+916.443.107
 
 Litauen
 
 Die folgenden Gebiete in Litauen:
-
-10
-
 –
 
 im Anykščiai rajono savivaldybė die seniūnijos Kavarskas und Kurkliai sowie der südwestlich der Strassen Nr. 121 und Nr. 119 gelegene Teil von
@@ -982,11 +1042,6 @@ der östlich des Flusses Nevėžis gelegene Teil der seniūnija Krekenavos;
 im Prienai rajono savivaldybė die seniūnijos Veiverių, Šilavoto, Naujosios
 Ūtos, Balbieriškio, Ašmintos, Išlaužo und Pakuonių;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-916.443.107
-
 –
 
 im Šalčininkai rajono savivaldybė die seniūnijos Jašiūnų, Turgelių, Akmenynės, Šalčininkų, Gerviškių, Butrimonių, Eišiškių, Poškonių und Dieveniškių;
@@ -1015,7 +1070,9 @@ im Uteno rajono savivaldybė die seniūnijos Sudeikių, Utenos, Utenos miesto, K
 –
 
 im Alytus miesto savivaldybė die seniūnijos Pivašiūnų, Punios, Daugų, Alovės, Nemunaičio, Raitininkų, Miroslavo, Krokialaukio, Simno und Alytaus;
+11
 
+916.443.107
 –
 
 Kaunas miesto savivaldybė;
@@ -1082,16 +1139,14 @@ Visaginas savivaldybė.
 
 2.4
 
+Landwirtschaftliche Produktion
+
 Polen
 
 Die folgenden Gebiete in Polen:
 In der województwo podlaskie:
 
-11
-
-916.443.107
-
-Landwirtschaftliche Produktion
+12
 
 –
 
@@ -1118,9 +1173,14 @@ Strasse Nr. 19 (verlässt die Stadt Bielsk Podlaski in nördlicher Richtung)
 gebildet und durch die östliche Grenze der Stadt Bielsk Podlaski und die
 Strasse Nr. 66 (verlässt die Stadt Bielsk Podlaski in südlicher Richtung) verlängert wird, im powiat bielski der Teil der gmina Orla, der östlich der Strasse Nr. 66 gelegen ist.
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 3
 
 3.1
+
+916.443.107
 
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
 Schweinepest infizierte Schweinehaltungsbetriebe und
@@ -1129,9 +1189,6 @@ Gebiete mit instabiler epidemiologischer Lage
 Estland
 
 Die folgenden Gebiete in Estland:
-
-12
-
 –
 
 Elva linn;
@@ -1190,9 +1247,6 @@ Aegviidu vald;
 
 Anija vald;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
 Kadrina vald;
@@ -1215,11 +1269,19 @@ Laeva vald;
 
 –
 
+Laimjala vald;
+
+–
+
 Nõo vald;
 
 –
 
 Paistu vald;
+
+–
+
+Pihtla vald;
 
 –
 
@@ -1229,6 +1291,9 @@ Puhja vald;
 
 Rakke vald;
 
+13
+
+916.443.107
 –
 
 Rannu vald;
@@ -1259,15 +1324,22 @@ Tarvastu vald;
 
 –
 
-Väike-Maarja vald.
+Väike-Maarja vald;
+
+–
+
+Valjala vald.
 
 3.2
 
-916.443.107
+Landwirtschaftliche Produktion
 
 Lettland
 
 Die folgenden Gebiete in Lettland:
+
+14
+
 –
 
 im Balvu novads die pagasti Kubuļu und Balvu;
@@ -1317,9 +1389,6 @@ Dagdas novads;
 
 Daugavpils novads;
 
-13
-
-916.443.107
 –
 
 Kārsavas novads;
@@ -1355,6 +1424,9 @@ Riebiņu novads;
 –
 
 Rūjienas novads;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -1394,14 +1466,12 @@ Rēzekne republikas pilsēta.
 
 3.3
 
-Landwirtschaftliche Produktion
+916.443.107
 
 Litauen
 
 Die folgenden Gebiete in Litauen:
 –
-
-14
 
 im Anykščiai rajono savivaldybė die seniūnijos Debeikių, Skiemonių,
 Viešintų, Andrioniškio, Svėdasų, Troškūnų und Traupio sowie der nordöstlich der Strassen Nr. 121 und Nr. 119 gelegene Teil der seniūnija Anykščių;
@@ -1434,11 +1504,6 @@ im Kėdainiai rajono savivaldybė die seniūnija Pelėdnagių;
 
 im Prienai rajono savivaldybė die seniūnijos Jiezno und Stakliškių;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-916.443.107
-
 –
 
 im Panevėžys rajono savivaldybė die seniūnijos Miežiškių und Raguvos;
@@ -1466,6 +1531,9 @@ im Utena rajono savivaldybė die seniūnijos Užpalių, Vyžuonų und Leliūnų;
 
 Elektrėnai savivaldybė;
 
+15
+
+916.443.107
 –
 
 Jonava miesto savivaldybė;
@@ -1483,6 +1551,8 @@ Kupiškis rajono savivaldybė;
 Trakai rajono savivaldybė.
 
 3.4
+
+Landwirtschaftliche Produktion
 
 Polen
 
@@ -1522,10 +1592,4 @@ Gebiete, in denen die Krankheit endemisch vorkommt
 Die folgenden Gebiete in Italien:
 Alle Gebiete Sardiniens.
 
-15
-
-916.443.107
-
 16
-
-Landwirtschaftliche Produktion
