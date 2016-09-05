@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 30. August 2012 über die Insolvenz von Banken und Wertpapierhäusern (Bankeninsolvenzverordnung-FINMA, BIV-FINMA)"
 short: "BIV-FINMA"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160101-de-pdf-a.pdf"
+version: "2016-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160906/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160906-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 der Eidgenössischen Finanzmarktaufsicht
 über die Insolvenz von Banken und Effektenhändlern
 (Bankeninsolvenzverordnung-FINMA, BIV-FINMA)
-vom 30. August 2012 (Stand am 1. Januar 2016)
+vom 30. August 2012 (Stand am 6. September 2016)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 gestützt auf die Artikel 28 Absatz 2 und 34 Absatz 3 des Bankengesetzes
@@ -1081,15 +1081,15 @@ Eignerinnen den Sanierungsplan einsehen können.
 
 von dinglichen Rechten und Pflichten an Grundstücken oder Änderungen des Gesellschaftskapitals an, so werden diese Anordnungen mit der Genehmigung des
 Sanierungsplans unmittelbar wirksam. Die nötigen Eintragungen in das Grundbuch,
-das Handelsregister oder in andere Register sind so rasch wie möglich vorzunehmen.
 
 16
 
 Bankeninsolvenzverordnung-FINMA
 
-Art. 46
-
 952.05
+
+das Handelsregister oder in andere Register sind so rasch wie möglich vorzunehmen.22
+Art. 46
 
 Ablehnung durch die Gläubiger und Gläubigerinnen
 
@@ -1119,7 +1119,7 @@ Eigner und Eignerinnen geniessen und die Gläubigerhierarchie berücksichtigt wi
 
 b.
 
-die Vorschriften des Obligationenrechts22 sinngemäss angewendet werden.
+die Vorschriften des Obligationenrechts23 sinngemäss angewendet werden.
 
 2 Sofern die Gewährung eines Bezugsrechts die Sanierung gefährden könnte, kann
 
@@ -1131,6 +1131,7 @@ Grundsätze der Umwandlung von Fremd- in Eigenkapital
 Sieht der Sanierungsplan eine Umwandlung von Fremd- in Eigenkapital vor, so:
 
 22
+23
 
 a.
 
@@ -1147,16 +1148,18 @@ c.
 
 darf die Wandlung von Fremd- in Eigenkapital erst vorgenommen werden,
 wenn die von der Bank ausgegebenen Schuldinstrumente im zusätzlichen
-Kernkapital oder Ergänzungskapital, wie insbesondere bedingte Pflichtwandelanleihen, in Eigenkapital gewandelt wurden;
 
+Die Berichtigung vom 6. Sept. 2016 betrifft nur den französischen Text (AS 2016 3099).
 SR 220
 
 17
 
 952.05
-d.
 
 Banken und Sparkassen
+
+Kernkapital oder Ergänzungskapital, wie insbesondere bedingte Pflichtwandelanleihen, in Eigenkapital gewandelt wurden;
+d.
 
 ist bei der Wandlung von Fremd- in Eigenkapital folgende Rangfolge einzuhalten, wobei Forderungen des nächsten Ranges erst gewandelt werden,
 wenn die Umwandlung von Forderungen des vorangehenden Ranges nicht
@@ -1174,7 +1177,7 @@ Sämtliches Fremd- kann in Eigenkapital gewandelt werden. Ausgenommen sind:
 a.
 
 privilegierte Forderungen der 1. und 2. Klasse nach Artikel 219 Absatz 4
-SchKG23 und Artikel 37a Absätze 1–5 BankG im Umfang der Privilegierung; und
+SchKG24 und Artikel 37a Absätze 1–5 BankG im Umfang der Privilegierung; und
 
 b.
 
@@ -1203,7 +1206,7 @@ weitergeführt und Vermögenswerte oder Vertragsverhältnisse der Bank teilweise
 einen anderen Rechtsträger einschliesslich einer Übergangsbank übertragen werden
 sollen, so muss er namentlich:
 
-23
+24
 
 18
 
@@ -1216,15 +1219,16 @@ b.
 die Vermögenswerte, namentlich die Aktiven, Passiven und Vertragsverhältnisse, die teilweise übertragen werden sollen, sowie deren Gegenleistung
 beschreiben;
 
-c.
-
-die Bankdienstleistungen beschreiben, die weitergeführt und übertragen
-werden sollen;
 SR 281.1
 
 Bankeninsolvenzverordnung-FINMA
 
 952.05
+
+c.
+
+die Bankdienstleistungen beschreiben, die weitergeführt und übertragen
+werden sollen;
 
 d.
 
@@ -1283,7 +1287,7 @@ Bewilligung kann verlängert werden.
 
 Banken und Sparkassen
 
-4. Kapitel:24 Schutz der Finanzmarktinfrastrukturen
+4. Kapitel:25 Schutz der Finanzmarktinfrastrukturen
 Art. 53
 Aufgehoben
 Art. 54
@@ -1293,7 +1297,7 @@ einen Zentralverwahrer oder ein Zahlungssystemsystem
 
 1 Massnahmen, welche die rechtliche Verbindlichkeit einer Weisung im Sinne von
 
-Artikel 89 Absatz 2 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 201525
+Artikel 89 Absatz 2 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 201526
 (FinfraG) einschränken können, sind:
 a.
 
@@ -1319,10 +1323,10 @@ b.
 
 Verrechnungs- und Netting-Bestimmungen sowie Ausfallvereinbarungen
 von zentralen Gegenparteien, Zentralverwahrern und Zahlungssystemen
-nach Artikel 89 Absatz 1 FinfraG26.
+nach Artikel 89 Absatz 1 FinfraG27.
 
 5. Kapitel: …
-Art. 56 und 5727
+Art. 56 und 5728
 
 6. Kapitel: Abschluss des Verfahrens
 Art. 58
@@ -1333,10 +1337,10 @@ Schlussbericht
 
 beauftragte berichtet der FINMA summarisch über den Verlauf des Konkurs- oder
 des Sanierungsverfahrens.
-24
 25
 26
 27
+28
 
 20
 
@@ -1361,7 +1365,7 @@ Ausführungen über die Erledigung sämtlicher die Feststellung der Aktivund Pas
 b.
 
 Angaben über den Stand der an Gläubiger und Gläubigerinnen abgetretenen
-Rechtsansprüche nach Artikel 260 SchKG28; sowie
+Rechtsansprüche nach Artikel 260 SchKG29; sowie
 
 c.
 
@@ -1390,8 +1394,8 @@ Art. 60
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Bankenkonkursverordnung-FINMA vom 30. Juni 200529 wird aufgehoben.
-2 …30
+1 Die Bankenkonkursverordnung-FINMA vom 30. Juni 200530 wird aufgehoben.
+2 …31
 
 Art. 61
 
@@ -1405,9 +1409,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2012 in Kraft.
 
-28
 29
 30
+31
 
 SR 281.1
 [AS 2005 3539, 2008 5613 Ziff. I 3, 2009 1769]

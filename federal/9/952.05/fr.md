@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 30 août 2012 sur l'insolvabilité des banques et des maisons de titres (Ordonnance de la FINMA sur l'insolvabilité bancaire, OIB-FINMA)"
 short: "OIB-FINMA"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160101-fr-pdf-a.pdf"
+version: "2016-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160906/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160906-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Autorité fédérale de surveillance des marchés
 financiers sur l’insolvabilité des banques et des négociants
 en valeurs mobilières
 (Ordonnance de la FINMA sur l’insolvabilité bancaire, OIB-FINMA)
-du 30 août 2012 (Etat le 1er janvier 2016)
+du 30 août 2012 (Etat le 6 septembre 2016)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 vu les art. 28, al. 2, et 34, al. 3, de la loi du 8 novembre 1934 sur les banques (LB)1,
@@ -975,6 +975,9 @@ n’assume pas elle-même les tâches correspondantes.
 choisie soit en mesure, tant sur le plan temporel que sur le plan technique, d’exercer
 le mandat de manière rigoureuse, efficace et effective et à ce qu’aucun conflit
 d’intérêt ne s’oppose à l’attribution du mandat.
+3 Elle définit les attributions du délégué à l’assainissement et détermine si ce dernier
+
+peut agir en lieu et place des organes de la banque. Durant la procédure d’assainis-
 
 14
 
@@ -982,9 +985,7 @@ O de la FINMA sur l’insolvabilité bancaire
 
 952.05
 
-3 Elle définit les attributions du délégué à l’assainissement et détermine si ce dernier
-
-peut agir en lieu et place des organes de la banque. Durant la procédure d’assainissement, le délégué peut en particulier honorer des obligations incombant à la banque
+sement, le délégué peut en particulier honorer des obligations incombant à la banque
 en vue de l’assainissement.
 4 La FINMA fixe le contenu du mandat, notamment en ce qui concerne les coûts,
 
@@ -1074,24 +1075,11 @@ tions définies dans la LB et la présente ordonnance sont remplies.
 
 dique comment les créanciers concernés et les propriétaires peuvent consulter ce
 dernier.
-3 L’homologation du plan d’assainissement s’accompagne de l’entrée en vigueur
+3 Si le plan d’assainissement prescrit le transfert d’immeubles, la concession de
 
-immédiate des dispositions qu'il contient:
-a.
-
-sur le transfert d’immeubles;
-
-b.
-
-sur la cession de droits réels et d’obligations attachés à des immeubles; ou
-
-c.
-
-sur les modifications du capital social.
-
-4 Il convient de procéder dès que possible aux inscriptions nécessaires dans le re-
-
-gistre foncier, dans le registre du commerce ou dans d’autres registres.
+droits et obligations réels immobiliers ou des modifications du capital social, ces
+dispositions prennent immédiatement effet à l’homologation du plan d’assainissement. Il convient de procéder dès que possible aux inscriptions nécessaires dans le
+registre foncier, dans le registre du commerce ou dans d’autres registres.23
 Art. 46
 
 Refus des créanciers
@@ -1126,16 +1114,18 @@ des créanciers soit prise en compte;
 
 b.
 
-les prescriptions du droit des obligations23 s’appliquent par analogie.
+les prescriptions du droit des obligations24 s’appliquent par analogie.
 
 2 Dans la mesure où l’octroi d’un droit de souscription peut porter atteinte à l’assai-
 
 nissement, celui-ci peut être retiré aux propriétaires existants.
 
 23
+24
 
 16
 
+Erratum du 6 sept. 2016 (RO 2016 3099).
 RS 220
 
 O de la FINMA sur l’insolvabilité bancaire
@@ -1184,7 +1174,7 @@ Tous les fonds de tiers peuvent être convertis en fonds propres, sauf:
 a.
 
 les créances privilégiées de première et de deuxième classe selon l’art. 219,
-al. 4, LP24 et l’art. 37a, al. 1 à 5, LB, dans la limite des privilèges accordés;
+al. 4, LP25 et l’art. 37a, al. 1 à 5, LB, dans la limite des privilèges accordés;
 
 b.
 
@@ -1199,7 +1189,7 @@ En parallèle ou en lieu et place de la conversion de fonds de tiers en fonds pr
 la FINMA peut ordonner une réduction de créance partielle ou totale. Les art. 48,
 let. a à c, et 49 s’appliquent de la même manière.
 
-24
+25
 
 RS 281.1
 
@@ -1295,7 +1285,7 @@ transférés.
 déroger aux conditions d’autorisation lors de son octroi. Il est possible de prolonger
 l’autorisation.
 
-Chapitre 425 Protection des infrastructures du marché financier26
+Chapitre 426 Protection des infrastructures du marché financier27
 Art. 53
 Abrogé
 Art. 54
@@ -1306,7 +1296,7 @@ ou un système de paiement
 1 Les mesures qui peuvent restreindre la validité juridique d’un ordre au sens de
 
 l’art. 89, al. 2 de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers
-(LIMF)27 sont:
+(LIMF)28 sont:
 a.
 
 l’ouverture d’une faillite en vertu des art. 33 à 37g LB, et
@@ -1324,12 +1314,12 @@ Accords de compensation
 
 Les accords de compensation visés à l’art. 27, al. 1, LB englobent notamment:
 
-25
-
 26
 
 27
+
 28
+29
 
 a.
 
@@ -1340,7 +1330,7 @@ b.
 
 les dispositions sur la facturation et la compensation et les accords sur la
 défaillance des contreparties centrales, dépositaires centraux ou systèmes de
-paiement selon l’art. 89, al. 1, LIMF28.
+paiement selon l’art. 89, al. 1, LIMF29.
 
 Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O de la FINMA du 3 déc. 2015 sur
 l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016
@@ -1361,7 +1351,7 @@ Chapitre 5
 
 …
 
-Art. 56 et 5729
+Art. 56 et 5730
 
 Chapitre 6
 
@@ -1383,7 +1373,7 @@ de la masse;
 
 b.
 
-des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP30;
+des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP31;
 et
 
 c.
@@ -1417,12 +1407,12 @@ Art. 60
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance de la FINMA du 30 juin 2005 sur la faillite bancaire31 est abrogée.
-2 …32
-29
+1 L’ordonnance de la FINMA du 30 juin 2005 sur la faillite bancaire32 est abrogée.
+2 …33
 30
 31
 32
+33
 
 20
 
