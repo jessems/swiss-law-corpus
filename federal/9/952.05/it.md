@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 30 agosto 2012 sull'insolvenza di banche e società di intermediazione mobiliare (Ordinanza FINMA sull'insolvenza bancaria, OIB-FINMA)"
 short: "OIB-FINMA"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160101-it-pdf-a.pdf"
+version: "2016-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160906/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160906-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di valori mobiliari
 952.05
 
 (Ordinanza FINMA sull’insolvenza bancaria, OIB-FINMA)
-del 30 agosto 2012 (Stato 1° gennaio 2016)
+del 30 agosto 2012 (Stato 6 settembre 2016)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 visti gli articoli 28 capoverso 2 e 34 capoverso 3 della legge dell’8 novembre 19341
@@ -1057,7 +1057,7 @@ modo i creditori interessati e i proprietari possono consultare il piano di risa
 diritti e obblighi reali su fondi o modifiche del capitale sociale, tali disposizioni
 hanno effetto immediato all’atto dell’omologazione del piano di risanamento. Le
 necessarie iscrizioni nel registro fondiario, nel registro di commercio o in altri
-registri devono essere effettuate il più presto possibile.
+registri devono essere effettuate il più presto possibile.22
 Art. 46
 
 Rifiuto da parte dei creditori
@@ -1086,7 +1086,7 @@ gli interessi dei creditori prevalgano su quelli dei proprietari e che sia consi
 
 b.
 
-le prescrizioni del Codice delle obbligazioni22 siano applicate per analogia.
+le prescrizioni del Codice delle obbligazioni23 siano applicate per analogia.
 
 2 Il diritto d’opzione può essere revocato ai proprietari esistenti se la sua concessione
 
@@ -1097,27 +1097,28 @@ Principi della conversione di capitale di terzi in capitale proprio
 
 Se il piano di risanamento prevede una conversione di capitale di terzi in capitale
 proprio:
+a.
 
 22
+23
 
 16
-
-a.
 
 l’entità del capitale di terzi da convertire in capitale proprio deve essere tale
 da consentire alla banca, a risanamento avvenuto, di adempiere con certezza
 alle esigenze di fondi propri necessari per la continuazione dell’attività
 operativa;
 
-b.
-
-il capitale azionario deve essere integralmente ridotto prima della conversione di capitale di terzi in capitale proprio;
-
+La correzione del 6 set. 2016 concerne soltanto il testo francese (RU 2016 3099).
 RS 220
 
 O FINMA sull’insolvenza bancaria
 
 952.05
+
+b.
+
+il capitale azionario deve essere integralmente ridotto prima della conversione di capitale di terzi in capitale proprio;
 
 c.
 
@@ -1142,7 +1143,7 @@ Tutto il capitale di terzi può essere convertito in capitale proprio. Sono escl
 a.
 
 i crediti privilegiati di prima e seconda classe ai sensi dell’articolo 219
-capoverso 4 LEF23 e dell’articolo 37a capoversi 1–5 LBCR nella misura del
+capoverso 4 LEF24 e dell’articolo 37a capoversi 1–5 LBCR nella misura del
 privilegio;
 
 b.
@@ -1168,21 +1169,22 @@ Continuazione di servizi bancari
 1 Se prevede la continuazione di singoli o svariati servizi bancari e il trasferimento di
 
 parte dei beni patrimoniali o delle relazioni contrattuali della banca a un altro soggetto di diritto tra cui una banca transitoria, il piano di risanamento deve segnatamente:
-a.
-
-23
-
-designare il o i soggetti di diritto cui vanno trasferiti siffatti servizi bancari
-ed elementi patrimoniali;
+24
 
 RS 281.1
 
 17
 
 952.05
-b.
 
 Banche e casse di risparmio
+
+a.
+
+designare il o i soggetti di diritto cui vanno trasferiti siffatti servizi bancari
+ed elementi patrimoniali;
+
+b.
 
 descrivere i valori patrimoniali, segnatamente gli attivi, i passivi e le relazioni contrattuali che sono in parte da trasferire, nonché la loro contropartita;
 
@@ -1250,7 +1252,7 @@ O FINMA sull’insolvenza bancaria
 
 952.05
 
-Capitolo 4:24 Protezione delle infrastrutture del mercato finanziario
+Capitolo 4:25 Protezione delle infrastrutture del mercato finanziario
 Art. 53
 Abrogato
 Art. 54
@@ -1260,7 +1262,7 @@ un depositario centrale o un sistema di pagamento
 
 1 Sono misure che possono limitare la vincolatività giuridica di un’istruzione ai sensi
 
-dell’articolo 89 capoverso 2 della legge del 19 giugno 201525 sull’infrastruttura
+dell’articolo 89 capoverso 2 della legge del 19 giugno 201526 sull’infrastruttura
 finanziaria (LInFi):
 a.
 
@@ -1286,10 +1288,10 @@ le disposizioni sul netting in accordi quadro o bilaterali;
 b.
 
 le disposizioni sulla compensazione e sul netting nonché gli accordi
-sull’insolvenza di controparti centrali, depositari centrali e sistemi di pagamento ai sensi dell’articolo 89 capoverso 1 LInFi26.
+sull’insolvenza di controparti centrali, depositari centrali e sistemi di pagamento ai sensi dell’articolo 89 capoverso 1 LInFi27.
 
 Capitolo 5: …
-Art. 56 e 5727
+Art. 56 e 5728
 
 Capitolo 6: Chiusura della procedura
 Art. 58
@@ -1299,10 +1301,10 @@ Rapporto finale
 1 Il liquidatore del fallimento o l’incaricato del risanamento presenta alla FINMA un
 
 rapporto finale sommario sull’andamento della procedura di fallimento o di risanamento.
-24
 25
 26
 27
+28
 
 Nuovo testo giusta il n. II 1 dell’all. 2 all’O FINMA del 3 dic. 2015 sull’infrastruttura
 finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5509).
@@ -1326,7 +1328,7 @@ considerazioni sulla liquidazione di tutti i processi inerenti alla determinazio
 b.
 
 indicazioni sullo stato dei diritti ceduti ai creditori secondo l’articolo 260
-LEF28; nonché
+LEF29; nonché
 
 c.
 
@@ -1357,8 +1359,8 @@ Art. 60
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza FINMA del 30 giugno 200529 sul fallimento bancario è abrogata.
-2 …30
+1 L’ordinanza FINMA del 30 giugno 200530 sul fallimento bancario è abrogata.
+2 …31
 
 Art. 61
 
@@ -1372,12 +1374,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2012.
 
-28
 29
 30
 
 20
 
 RS 281.1
-[RU 2005 3539, 2008 5613 n. I 3, 2009 1769].
-La mod. può essere consultata alla RU 2012 5573.
+[RU 2005 3539, 2008 5613 n. I 3, 2009 1769]
