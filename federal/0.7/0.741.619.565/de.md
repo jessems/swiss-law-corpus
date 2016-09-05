@@ -4,262 +4,151 @@ sr: "0.741.619.565"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/179"
 title: "Abkommen vom 26. Mai 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Moldau über den grenzüberschreitenden Personen- und Güterverkehr auf der Strasse (mit Prot.)"
 lang: "de"
-version: "1998-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/179/19981021/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-179-19981021-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/179/20160906/de/xml/fedlex-data-admin-ch-eli-cc-2002-179-20160906-de-xml-2.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
-Abkommen
-
 0.741.619.565
 
-zwischen dem Schweizerischen Bundesrat und der Regierung
-der Republik Moldova über den grenzüberschreitenden Personen- und
-Güterverkehr auf der Strasse
+AS **2002** 1105
+
+Übersetzung*[^1]*
+
+Abkommen<br>zwischen dem Schweizerischen Bundesrat und der Regierung <br>der Republik Moldau über den grenzüberschreitenden Personen- und Güterverkehr auf der Strasse
+
 Abgeschlossen am 26. Mai 1998
+
 In Kraft getreten durch Notenaustausch am 21. Oktober 1998
 
-(Stand am 21. Mai 2002)
+(Stand am 6. September 2016)
 
-Der Schweizerische Bundesrat
-und
-die Regierung der Republik Moldova,
+Der Schweizerische Bundesrat<br>und<br>die Regierung der Republik Moldau,
+
 im Folgenden Vertragsparteien genannt,
+
 haben im Bestreben, die Personen- und Güterbeförderungen auf der Strasse zwischen den beiden Staaten und im Transit durch ihr Gebiet zu erleichtern,
+
 Folgendes vereinbart:
 
-Art. 1
+###### Art. 1 Anwendungsbereich
 
-Anwendungsbereich
+Die Bestimmungen dieses Abkommens sind anwendbar auf Personen- und Güterbeförderungen, die von oder nach dem Staatsgebiet einer der Vertragsparteien oder im Transit durch eines dieser Staatsgebiete mit Fahrzeugen ausgeführt werden, die im Staatsgebiet der andern Vertragspartei zum Verkehr zugelassen sind.
 
-Die Bestimmungen dieses Abkommens sind anwendbar auf Personen- und Güterbeförderungen, die von oder nach dem Staatsgebiet einer der Vertragsparteien oder
-im Transit durch eines dieser Staatsgebiete mit Fahrzeugen ausgeführt werden, die
-im Staatsgebiet der andern Vertragspartei zum Verkehr zugelassen sind.
-Art. 2
-
-Begriffsbestimmungen
+###### Art. 2 Begriffsbestimmungen
 
 Im Sinne dieses Abkommens bezeichnet:
-1. der Begriff «Unternehmer» eine natürliche oder juristische Person, die entweder
-in der Schweiz oder in der Republik Moldova gemäss den in ihrem Staat geltenden
-Vorschriften berechtigt ist, Personen oder Güter auf der Strasse zu befördern;
-2. der Begriff «Fahrzeug» ein Strassenfahrzeug mit mechanischem Antrieb sowie
-gegebenenfalls dessen Anhänger oder Sattelanhänger, das für die Beförderung
-a)
 
-von mehr als neun sitzenden Reisenden, Fahrer eingeschlossen,
+<sup>1.</sup> der Begriff «Unternehmer» eine natürliche oder juristische Person, die entweder in der Schweiz oder in der Republik Moldau gemäss den in ihrem Staat geltenden Vorschriften berechtigt ist, Personen oder Güter auf der Strasse zu befördern;
 
-b)
+<sup>2.</sup> der Begriff «Fahrzeug» ein Strassenfahrzeug mit mechanischem Antrieb sowie gegebenenfalls dessen Anhänger oder Sattelanhänger, das für die Beförderung
 
-von Gütern
+- a) von mehr als neun sitzenden Reisenden, Fahrer eingeschlossen,
+- b) von Gütern
 
 eingerichtet und zugelassen ist;
-3. der Begriff «Genehmigung» jede Bewilligung, Konzession oder Genehmigung,
-die gemäss den nationalen Vorschriften der Vertragsparteien verlangt wird.
 
-AS 2002 1105
-1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+<sup>3.</sup> der Begriff «Genehmigung» jede Bewilligung, Konzession oder Genehmigung, die gemäss den nationalen Vorschriften der Vertragsparteien verlangt wird.
 
-1
+###### Art. 3 Personenbeförderungen
 
-0.741.619.565
+<sup>1.</sup>
 
-Art. 3
+Die gelegentlichen Personenbeförderungen, die unter den nachfolgenden Voraussetzungen ausgeführt werden, sind von der Genehmigungspflicht ausgenommen:
 
-Strassenverkehr
+- a) die Beförderung der gleichen Personen mit demselben Fahrzeug während der gesamten Reise, deren Ausgangs- und Endpunkt in dem Staat gelegen sind, in dem das Fahrzeug zum Verkehr zugelassen ist, sofern unterwegs oder bei Halten ausserhalb dieses Staatsgebietes Personen weder aufgenommen noch abgesetzt werden (Rundfahrten mit geschlossenen Türen); oder
+- b) die Beförderung von Personengruppen von einem Ort des Staates, in dem das Fahrzeug zum Verkehr zugelassen ist, an einen Ort im Staatsgebiet der anderen Vertragspartei, sofern das Fahrzeug leer in den Staat zurückkehrt, in dem es zum Verkehr zugelassen ist; oder
+- c) die Beförderung von Personengruppen von einem Ort im Staatsgebiet der anderen Vertragspartei, zu einem Ort des Staates, in dem das Fahrzeug zugelassen ist, sofern dieser Dienstleistung eine Leerfahrt vorausgegangen ist und die Reisenden
+  - – vor der Ankunft im Gebiet, in dem sie aufgenommen werden, mit einem Beförderungsvertrag in Gruppen zusammengefasst werden; oder
+  - – vorher von demselben Verkehrsunternehmer nach den unter b) genannten Bedingungen in den anderen Vertragsstaat befördert worden sind und jetzt in ein anderes Land befördert werden; oder
+  - – eingeladen werden, sich in das Gebiet der andern Vertragspartei zu begeben, wobei der Einladende die Beförderungskosten trägt. Die Reisenden müssen einen zusammengehörenden Personenkreis bilden, der nicht nur zum Zweck der Fahrt zusammengestellt wurde.
+- d) Transitfahrten durch das Staatsgebiet der anderen Vertragspartei.
 
-Personenbeförderungen
+<sup>2.</sup>
 
-1. Die gelegentlichen Personenbeförderungen, die unter den nachfolgenden Voraussetzungen ausgeführt werden, sind von der Genehmigungspflicht ausgenommen:
-a)
+Die regelmässigen Personenbeförderungen, die unter den nachfolgenden Voraussetzungen ausgeführt werden, sind von der Genehmigungspflicht ausgenommen:
 
-die Beförderung der gleichen Personen mit demselben Fahrzeug während
-der gesamten Reise, deren Ausgangs- und Endpunkt in dem Staat gelegen
-sind, in dem das Fahrzeug zum Verkehr zugelassen ist, sofern unterwegs
-oder bei Halten ausserhalb dieses Staatsgebietes Personen weder aufgenommen noch abgesetzt werden (Rundfahrten mit geschlossenen Türen); oder
+- – die Pendelfahrten mit Unterbringung im Transit oder nach dem Staatsgebiet der andern Vertragspartei; sowie
+- – die Leerfahrten der Fahrzeuge, die in Zusammenhang mit den Pendelfahrten durchgeführt werden.
 
-b)
+<sup>3.</sup> Bei den in Ziffer 1 und 2 genannten Beförderungen ist ein Kontrollpapier mitzuführen.
 
-die Beförderung von Personengruppen von einem Ort des Staates, in dem
-das Fahrzeug zum Verkehr zugelassen ist, an einen Ort im Staatsgebiet der
-anderen Vertragspartei, sofern das Fahrzeug leer in den Staat zurückkehrt, in
-dem es zum Verkehr zugelassen ist; oder
+<sup>4.</sup> Andere als die in Ziffer 1 und 2 erwähnten Beförderungen sind nach Massgabe des nationalen Rechts der Vertragsparteien genehmigungspflichtig. Die Genehmigungen werden unter Wahrung der Gegenseitigkeit erteilt.
 
-c)
+###### Art. 4[^2] Güterbeförderungen
 
-die Beförderung von Personengruppen von einem Ort im Staatsgebiet der
-anderen Vertragspartei, zu einem Ort des Staates, in dem das Fahrzeug zugelassen ist, sofern dieser Dienstleistung eine Leerfahrt vorausgegangen ist
-und die Reisenden
-– vor der Ankunft im Gebiet, in dem sie aufgenommen werden, mit einem
-Beförderungsvertrag in Gruppen zusammengefasst werden; oder
-– vorher von demselben Verkehrsunternehmer nach den unter b) genannten Bedingungen in den anderen Vertragsstaat befördert worden sind
-und jetzt in ein anderes Land befördert werden; oder
-– eingeladen werden, sich in das Gebiet der andern Vertragspartei zu begeben, wobei der Einladende die Beförderungskosten trägt. Die Reisenden müssen einen zusammengehörenden Personenkreis bilden, der
-nicht nur zum Zweck der Fahrt zusammengestellt wurde.
+<sup>1.</sup>
 
-d)
+Jeder Unternehmer einer Vertragspartei ist berechtigt, ohne eine Genehmigung vorübergehend ein leeres oder beladenes Fahrzeug in das Gebiet der anderen Vertragspartei einzuführen, um Güter zu befördern:
 
-Transitfahrten durch das Staatsgebiet der anderen Vertragspartei.
+- a) zwischen einem Ort im Staatsgebiet der einen Vertragspartei und einem beliebigen Ort im Staatsgebiet der anderen Vertragspartei; oder
+- b) vom Staatsgebiet der anderen Vertragspartei nach einem Drittstaat oder von einem Drittstaat nach dem Staatsgebiet der anderen Vertragspartei; oder
+- c) im Transit durch das Staatsgebiet der anderen Vertragspartei.
 
-2. Die regelmässigen Personenbeförderungen, die unter den nachfolgenden Voraussetzungen ausgeführt werden, sind von der Genehmigungspflicht ausgenommen:
-–
+<sup>2.</sup> Erfolgen die Beförderungen mit einer Kombination von Fahrzeugen, die in verschiedenen Ländern zugelassen sind, so sind die Bestimmungen dieses Abkommens nur dann auf die ganze Fahrzeugkombination anwendbar, wenn das Zugfahrzeug in einem Staatsgebiet einer der beiden Vertragsparteien zugelassen ist.
 
-die Pendelfahrten mit Unterbringung im Transit oder nach dem Staatsgebiet
-der andern Vertragspartei; sowie
+###### Art. 5 Anwendung nationalen Rechts
 
-–
+In allen Belangen, die dieses Abkommen nicht regelt, haben die Unternehmer und die Fahrzeugführer einer Vertragspartei bei Fahrten im Gebiet der anderen Vertragspartei die dort geltenden Gesetze und Reglemente, die nicht diskriminierend angewendet werden, einzuhalten.
 
-die Leerfahrten der Fahrzeuge, die in Zusammenhang mit den Pendelfahrten
-durchgeführt werden.
+###### Art. 6 Verbot landesinterner Beförderungen
 
-3. Bei den in Ziffer 1 und 2 genannten Beförderungen ist ein Kontrollpapier mitzuführen.
-4. Andere als die in Ziffer 1 und 2 erwähnten Beförderungen sind nach Massgabe
-des nationalen Rechts der Vertragsparteien genehmigungspflichtig. Die Genehmigungen werden unter Wahrung der Gegenseitigkeit erteilt.
-Art. 4
+Die Cabotagebeförderungen von Personen und Gütern sind nicht erlaubt. Die in Artikel 10 vorgesehene Gemischte Kommission kann diesbezügliche Erleichterungen vereinbaren.
 
-Güterbeförderungen
+###### Art. 7 Widerhandlungen
 
-1. Jeder Unternehmer einer Vertragspartei ist berechtigt, mittels einer Genehmigung
-vorübergehend ein leeres oder beladenes Fahrzeug in das Gebiet der anderen Vertragspartei einzuführen, um Güter zu befördern:
-2
+<sup>1.</sup> Die zuständigen Behörden der Vertragsparteien sind dafür besorgt, dass die Bestimmungen dieses Abkommens von den Unternehmern eingehalten werden.
 
-Grenzüberschreitender Personen- und Güterverkehr - Abk. mit Moldova
+<sup>2.</sup>
 
-0.741.619.565
+Gegen Unternehmer und Fahrzeugführer, die auf dem Staatsgebiet der anderen Vertragspartei Bestimmungen des Abkommens oder dort geltende Gesetze und Reglemente über die Strassenbeförderungen oder den Strassenverkehr verletzt haben, können auf Verlangen der zuständigen Behörden dieses Staates folgende Massnahmen angeordnet werden, die durch die Behörden des Staates, in dem das Fahrzeug zum Verkehr zugelassen ist, zu vollziehen sind:
 
-a)
+- a) Verwarnung;
+- b) befristeter, teilweiser oder vollständiger Entzug der Berechtigung, Beförderungen auf dem Staatsgebiet der Vertragspartei, in dem die Widerhandlung begangen wurde, auszuführen.
 
-zwischen einem Ort im Staatsgebiet der einen Vertragspartei und einem beliebigen Ort im Staatsgebiet der anderen Vertragspartei; oder
+<sup>3.</sup> Die Behörde, die eine solche Massnahme getroffen hat, unterrichtet hierüber die zuständigen Behörden der anderen Vertragspartei.
 
-b)
+<sup>4.</sup> Vorbehalten bleiben Sanktionen, die gestützt auf das nationale Recht durch die Gerichte oder die zuständigen Behörden der Vertragspartei ergriffen werden können, auf deren Staatsgebiet solche Widerhandlungen begangen wurden.
 
-vom Staatsgebiet der anderen Vertragspartei nach einem Drittstaat oder von
-einem Drittstaat nach dem Staatsgebiet der anderen Vertragspartei; oder
-
-c)
-
-im Transit durch das Staatsgebiet der anderen Vertragspartei.
-
-2. Eine getrennte Bewilligung ist für jede Beförderung und für jedes Fahrzeug zu
-erteilen. Jede Bewilligung ermächtigt zu einer Hin- und Rückfahrt.
-3. Die Bewilligung zur Durchführung von Strassenbeförderungen kann nur durch
-den Unternehmer benützt werden, auf dessen Namen sie ausgestellt wurde; sie darf
-nicht an einen Dritten übertragen werden.
-Art. 5
-
-Anwendung nationalen Rechts
-
-In allen Belangen, die dieses Abkommen nicht regelt, haben die Unternehmer und
-die Fahrzeugführer einer Vertragspartei bei Fahrten im Gebiet der anderen Vertragspartei die dort geltenden Gesetze und Reglemente, die nicht diskriminierend angewendet werden, einzuhalten.
-Art. 6
-
-Verbot landesinterner Beförderungen
-
-Die Cabotagebeförderungen von Personen und Gütern sind nicht erlaubt. Die in Artikel 10 vorgesehene Gemischte Kommission kann diesbezügliche Erleichterungen
-vereinbaren.
-Art. 7
-
-Widerhandlungen
-
-1. Die zuständigen Behörden der Vertragsparteien sind dafür besorgt, dass die Bestimmungen dieses Abkommens von den Unternehmern eingehalten werden.
-2. Gegen Unternehmer und Fahrzeugführer, die auf dem Staatsgebiet der anderen
-Vertragspartei Bestimmungen des Abkommens oder dort geltende Gesetze und Reglemente über die Strassenbeförderungen oder den Strassenverkehr verletzt haben,
-können auf Verlangen der zuständigen Behörden dieses Staates folgende Massnahmen angeordnet werden, die durch die Behörden des Staates, in dem das Fahrzeug
-zum Verkehr zugelassen ist, zu vollziehen sind:
-a)
-
-Verwarnung;
-
-b)
-
-befristeter, teilweiser oder vollständiger Entzug der Berechtigung, Beförderungen auf dem Staatsgebiet der Vertragspartei, in dem die Widerhandlung
-begangen wurde, auszuführen.
-
-3. Die Behörde, die eine solche Massnahme getroffen hat, unterrichtet hierüber die
-zuständigen Behörden der anderen Vertragspartei.
-4. Vorbehalten bleiben Sanktionen, die gestützt auf das nationale Recht durch die
-Gerichte oder die zuständigen Behörden der Vertragspartei ergriffen werden können,
-auf deren Staatsgebiet solche Widerhandlungen begangen wurden.
-
-3
-
-0.741.619.565
-
-Art. 8
-
-Strassenverkehr
-
-Zuständige Behörden
+###### Art. 8 Zuständige Behörden
 
 Die Vertragsparteien geben sich gegenseitig die Behörden bekannt, die zur Durchführung dieses Abkommens ermächtigt sind. Diese Behörden verkehren direkt miteinander.
-Art. 9
 
-Ausführungsbestimmungen
+###### Art. 9 Ausführungsbestimmungen
 
-Die Ausführungsbestimmungen zu diesem Abkommen werden von den zuständigen
-Behörden der Vertragsparteien in einem gleichzeitig mit dem Abkommen erstellten
-Protokoll2 vereinbart.
-Art. 10
+Die Ausführungsbestimmungen zu diesem Abkommen werden von den zuständigen Behörden der Vertragsparteien in einem gleichzeitig mit dem Abkommen erstellten Protokoll[^3] vereinbart.
 
-Gemischte Kommission
+###### Art. 10 Gemischte Kommission
 
-1. Die Vertragsparteien setzen eine Gemischte Kommission für den Vollzug dieses
-Abkommens ein.
-2. Diese Kommission ist auch für die Änderung oder Ergänzung des in Artikel 9 erwähnten Protokolls zuständig.
-3. Im Rahmen der Sitzungen der Gemischten Kommission, die jedes Jahr abwechslungsweise im Staatsgebiet der Vertragsparteien stattfinden, bestimmen die zuständigen Behörden der Vertragsparteien jährlich auf der Basis der Reziprozität die Höhe
-des für das folgende Jahr geltenden Kontingents von Genehmigungen gemäss Artikel 4 Absatz 1 des Abkommens. Die zuständigen Behörden einer Vertragspartei
-können jederzeit die Einberufung einer Sitzung der Gemischten Kommission verlangen.
-Art. 11
+<sup>1.</sup> Die Vertragsparteien setzen eine Gemischte Kommission für den Vollzug dieses Abkommens ein.
 
-Anwendung auf das Fürstentum Liechtenstein
+<sup>2.</sup> Diese Kommission ist auch für die Änderung oder Ergänzung des in Artikel 9 erwähnten Protokolls zuständig.
 
-Dem formellen Wunsch des Fürstentums Liechtenstein entsprechend, erstreckt sich
-das Abkommen auch auf das Fürstentum Liechtenstein, solange dasselbe mit der
-Schweiz durch einen Zollanschlussvertrag3 verbunden ist.
-Art. 12
+<sup>3.</sup> Die Gemischte Kommission hält jedes Jahr Sitzungen ab, die abwechslungsweise im Gebiet jeder Vertragspartei stattfinden. Die zuständigen Behörden einer Vertragspartei können jederzeit die Einberufung einer Sitzung der Gemischten Kommission verlangen.[^4]
 
-Inkrafttreten und Geltungsdauer
+###### Art. 11 Anwendung auf das Fürstentum Liechtenstein
 
-1. Jede der Vertragsparteien gibt der anderen auf diplomatischem Wege davon
-Kenntnis, dass die zum Inkraftsetzen des vorliegenden Abkommens gesetzlich erforderlichen Verfahren durchgeführt worden sind. Das Abkommen tritt mit dem
-Datum der letzten dieser Notifizierungen in Kraft.
-2. Das Abkommen gilt für eine Dauer von 5 Jahren. Es wird jeweils für weitere
-5 Jahre verlängert, sofern es nicht von einer Vertragspartei unter Einhaltung einer
-sechsmonatigen Kündigungsfrist schriftlich gekündigt worden ist.
+Dem formellen Wunsch des Fürstentums Liechtenstein entsprechend, erstreckt sich das Abkommen auch auf das Fürstentum Liechtenstein, solange dasselbe mit der Schweiz durch einen Zollanschlussvertrag[^5] verbunden ist.
 
-2
-3
+###### Art. 12 Inkrafttreten und Geltungsdauer
 
-4
+<sup>1.</sup> Jede der Vertragsparteien gibt der anderen auf diplomatischem Wege davon Kenntnis, dass die zum Inkraftsetzen des vorliegenden Abkommens gesetzlich erforderlichen Verfahren durchgeführt worden sind. Das Abkommen tritt mit dem Datum der letzten dieser Notifizierungen in Kraft.
 
-Dieses Prot. wird in der AS nicht publiziert.
-SR 0.631.112.514
+<sup>2.</sup> Das Abkommen gilt für eine Dauer von 5 Jahren. Es wird jeweils für weitere 5 Jahre verlängert, sofern es nicht von einer Vertragspartei unter Einhaltung einer sechsmonatigen Kündigungsfrist schriftlich gekündigt worden ist.
 
-Grenzüberschreitender Personen- und Güterverkehr - Abk. mit Moldova
+*Zu Urkund dessen* haben die von ihren Regierungen gehörig Bevollmächtigten dieses Abkommen unterzeichnet.
 
-0.741.619.565
+Geschehen zu Kopenhagen, am 26. Mai 1998 in zwei Originalen in französischer und moldavischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 
-Zu Urkund dessen haben die von ihren Regierungen gehörig Bevollmächtigten dieses Abkommen unterzeichnet.
-Geschehen zu Kopenhagen, am 26. Mai 1998 in zwei Originalen in französischer
-und moldavischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
+| Für den <br>Schweizerischen Bundesrat: Moritz Leuenberger | Für die Regierung <br>der Republik Moldau: Iurie Gheorghiţă |
+|---|---|
 
-Für den
-Schweizerischen Bundesrat:
+Art. 4 Abs. 1 des Protokolls vom 19. Mai 2016
 
-Für die Regierung
-der Republik Moldova:
+1. Jede Streitigkeit zwischen den Parteien, die die Auslegung oder Anwendung dieses Protokolls zur Änderung des Abkommens betrifft, wird über die durch Artikel 10 des Abkommens eingesetzte Gemischte Kommission beigelegt.
 
-Moritz Leuenberger
-
-,XULH*KHRUJKL
-
-5
-
-0.741.619.565
-
-6
-
-Strassenverkehr
+[^1]: Übersetzung des französischen Originaltexts.
+[^2]: Fassung gemäss Art. 1 und 3 des Prot. vom 19. Mai 2016, in Kraft getreten durch Notenaustausch am 6. Sept. 2016 (AS 2016 3235).
+[^3]: Dieses Prot. und seine Änd. werden in der AS nicht publiziert (AS 2016 3235).
+[^4]: Fassung gemäss Art. 2 des Prot. vom 19. Mai 2016, in Kraft getreten durch Notenaustausch am 6. Sept. 2016 (AS 2016 3235).
+[^5]: SR 0.631.112.514
