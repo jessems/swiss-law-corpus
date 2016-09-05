@@ -4,8 +4,8 @@ sr: "952.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 30. August 2012 über die Insolvenz von Banken und Wertpapierhäusern (Bankeninsolvenzverordnung-FINMA, BIV-FINMA)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160101-en-pdf-a.pdf"
+version: "2016-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160906/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160906-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,11 @@ Ordinance
 of the Swiss Financial Market Supervisory Authority on the
 Insolvency of Banks and Securities Dealers
 (FINMA Banking Insolvency Ordinance, BIO-FINMA)
-of 30 August 2012 (Status as of 1 January 2016)
-
-Please note: this translation does not yet include the amendments of 6.9.2016
+of 30 August 2012 (Status as of 6 September 2016)
 
 The Swiss Financial Market Supervisory Authority (FINMA),
-based on Article 28 paragraph 2 and Article 34 paragraph 3 of the Banking Act of 8
-November 19341 (BankA),
+based on Article 28 paragraph 2 and Article 34 paragraph 3 of the Banking Act of
+8 November 19341 (BankA),
 Article 36a of the Stock Exchange Act of 24 March 19952 (SESTA),
 and Article 42 of the Mortgage Bond Act of 25 June 19303 (MBA)
 decrees:
@@ -465,8 +463,8 @@ shall set them an appropriate deadline.
 claims under paragraph 3 or responsibility claims under Article 39 BankA.
 Art. 22
 
-Continuation of ongoing proceedings under civil and administrative
-law
+Continuation of ongoing proceedings under civil and
+administrative law
 
 1 The bankruptcy liquidator shall assess claims on the part of the bankruptcy assets
 
@@ -1061,12 +1059,16 @@ ed in the BankA and this Ordinance are met.
 2 It shall give public notice of the approval and the basic features of the restructuring
 
 plan, stating how the affected creditors and owners can inspect the plan.
-2 If the restructuring plan orders the transfer of land, the granting of in rem rights
+3 If the restructuring plan orders the transfer of land, the granting of in rem rights
 
 and obligations over land or changes in the share capital, these orders shall have
 direct effect with the approval of the restructuring plan. The required entries in the
 Land Register, the Commercial Register or in any other register shall be made as
-soon as possible.
+soon as possible.22
+
+22
+
+Correction of 6 Sept. 2016, concerns French text only (AS 2016 3099).
 
 15
 
@@ -1106,7 +1108,7 @@ the hierarchy of creditors is respected;
 
 b.
 
-the provisions of the Swiss Code of Obligations22 apply mutatis mutandis.
+the provisions of the Swiss Code of Obligations23 apply mutatis mutandis.
 
 2 Where granting pre-emption rights may endanger the restructuring, they may be
 
@@ -1119,7 +1121,7 @@ Principles for converting debt capital into equity capital
 
 capital then:
 
-22
+23
 
 16
 
@@ -1168,7 +1170,7 @@ Convertibility of claims
 a.
 
 privileged claims in classes 1 and 2 according to Article 219 paragraph 4
-DEBA23 and Article 37a paragraph 1-5 BankA to the extent that they are
+DEBA24 and Article 37a paragraph 1-5 BankA to the extent that they are
 classed as preferential;
 
 b.
@@ -1198,7 +1200,7 @@ Continuation of banking services
 services to be continued and for certain bank assets or contractual relationships to be
 transferred to another legal entity, including a bridge bank, it must in particular:
 
-23
+24
 
 a.
 
@@ -1271,11 +1273,11 @@ services transferred to it.
 
 deviate from the licensing requirements when granting it. The licence may be extended.
 
-Chapter 424 Protecting Systems and Financial Market Infrastructure
+Chapter 425 Protecting Systems and Financial Market Infrastructure
 Art. 53
 Repealed
 
-24
+25
 
 18
 
@@ -1294,7 +1296,7 @@ custodian or a payment system
 1 The following measures may restrict the legally binding nature of an instruction
 
 within the meaning of Article 89 paragraph 2 of the Financial Market Infrastructure
-Act of 19 June 201525 (FinMIA):
+Act of 19 June 201526 (FinMIA):
 a.
 
 the opening of bankruptcy proceedings under Articles 33-37g BankA; and
@@ -1320,13 +1322,13 @@ netting provisions in bilateral agreements or in framework agreements;
 b.
 
 offsetting and netting provisions as well as default agreements of central
-counterparties, central custodians or payment systems under Article 89 paragraph 1 FinMIA26.
+counterparties, central custodians or payment systems under Article 89 paragraph 1 FinMIA27.
 
 Chapter 5
 
 …
 
-Art. 56 and 5727
+Art. 56 and 5728
 
 Chapter 6
 
@@ -1343,10 +1345,10 @@ marising the progress of the bankruptcy proceedings or the restructuring proceed
 
 information:
 
-25
 26
 27
 28
+29
 
 a.
 
@@ -1356,7 +1358,7 @@ assets and liabilities;
 b.
 
 details of the status of the legal claims assigned to creditors under Article
-260 DEBA28; and
+260 DEBA29; and
 
 SR 958.1
 SR 958.1
@@ -1402,8 +1404,8 @@ Art. 60
 
 Repeal and amendment of prior legislation
 
-1 The FINMA Bankruptcy Ordinance of 30 June 200529 is repealed.
-2 …30
+1 The FINMA Bankruptcy Ordinance of 30 June 200530 is repealed.
+2 …31
 
 Art. 61
 
@@ -1417,8 +1419,8 @@ Commencement
 
 This Ordinance comes into force on 1 November 2012.
 
-29
 30
+31
 
 20
 
