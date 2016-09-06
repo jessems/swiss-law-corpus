@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "171.216"
 title: "Arrêté fixant les indemnités parlementaires"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49482/fr"
+version: "2016-09-07"
+source: "https://www.lexfind.ch/tolv/49483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9341"
 format: "pdf"
 ---
@@ -84,6 +84,15 @@ les commissions interparlementaires.
 
 du billet de deuxième classe.
 Indemnité
+informatique
+
+Art. 6a2) 1 Pour couvrir leurs frais d'équipement informatique personnel et
+leurs frais d'impression, les députés et les suppléants ont droit à une
+indemnité annuelle de 300 francs.
+2 Tout député ou suppléant peut renoncer à cette indemnité moyennant une
+
+annonce écrite adressée au Secrétariat du Parlement.
+Indemnité
 spéciale
 
 Art. 7 Sur proposition de la commission, le Bureau peut décider d’attribuer
@@ -125,8 +134,10 @@ Le président : Gabriel Willemin
 Le secrétaire : Jean-Baptiste Maître
 
 1)
+2)
 
 RSJU 171.21
+Introduit par le ch. I de l'arrêté du 7 septembre 2016
 
 3
 
