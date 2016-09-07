@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/13110/de"
+version: "2016-09-08"
+source: "https://www.lexfind.ch/tolv/13117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ Dekret
 zum Gesetz über die Organisation und die
 Geschäftsführung des Landrats (Geschäftsordnung des
 Landrats)
-Vom 21. November 1994 (Stand 1. Juli 2016)
-
+Vom 21. November 1994 (Stand 8. September 2016)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Absatz 2 der Kantonsverfassung1),
 beschliesst:
@@ -44,7 +43,7 @@ Vorschlag der Landeskanzlei und im Einvernehmen mit den Fraktionen fest. *
 Ratsmitglieder, deren persönliche Interessen von einem Geschäft unmittelbar
 betroffen sind, weisen auf diese Interessenbindung hin, wenn sie sich im Landrat, in der Geschäftleitung, in einer Kommission oder in einer Fraktion dazu
 äussern. *
-1) SGS 100, GS 29.276
+1) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -89,7 +88,8 @@ Weiterbildung
 Die Geschäftsleitung organisiert für die Ratsmitglieder Kurse zur Einführung
 in die parlamentarische Arbeit und zur politischen Weiterbildung. *
 2
-Sie kann Ratsmitgliedern die Teilnahme an Kursen ermöglichen, die von anderer Seite durchgeführt werden. *
+Sie kann Ratsmitgliedern die Teilnahme an Kursen ermöglichen, die von
+anderer Seite durchgeführt werden. *
 2.4 Entschädigungen
 § 9
 Zusammensetzung und Höhe der Entschädigung
@@ -105,8 +105,6 @@ GS 32.77
 
 131.1
 
-2
-
 Mit dem jährlichen Grundbetrag werden die Aufwendungen für Aktenstudium,
 Partei- und Öffentlichkeitsarbeit, Verpflegung, Erwerbsausfall, Betreuungsaufgaben, sonstige Inkonvenienzen, Vorsorgeaufwand, Versicherung und dergleichen abgegolten.
 3
@@ -116,6 +114,8 @@ Ausarbeitung von Kommissionsberichten ausgerichtet. Jede angebrochene
 Stunde wird als ganze entschädigt. *
 4
 Als Wegentschädigung kann ein Jahresabonnement des regionalen Tarifverbundes bezogen werden.
+2
+
 § 10
 Ausserordentliche Entschädigungen
 1
@@ -131,9 +131,13 @@ CHF 1'980 jährlich. *
 Fraktionsentschädigungen
 1
 Den Fraktionen werden folgende Beiträge ausgerichtet:
-a. * Grundbetrag pro Fraktion und Jahr: 15'000 Fr.
+a. * Grundbetrag pro Fraktion und Jahr
 b.
-Zusatzbetrag pro Mitglied und Jahr: 500 Fr.
+Zusatzbetrag pro Mitglied und Jahr
+
+CHF 15'000;
+CHF 500.
+
 § 11a * Anpassung der Entschädigungen
 1
 Zu Beginn jeder Amtsperiode kann die Geschäftsleitung dem Landrat eine
@@ -144,8 +148,7 @@ Anpassung der Entschädigungen an die Teuerung beantragen. *
 § 12
 Jährliche Wahlen
 1
-Der Landrat wählt in der ersten Sitzung jeder Amtsperiode und in der letzten
-Sitzung des Amtsjahres für die Dauer eines Jahres:
+Der Landrat wählt in der 1. Sitzung jeder Amtsperiode und in der letzten Sitzung des Amtsjahres für die Dauer eines Jahres:
 a. * das Landratspräsidium;
 b. * die Vizepräsidien des Landrats;
 * Änderungstabellen am Schluss des Erlasses
@@ -204,7 +207,6 @@ c.
 sie weist die Vorlagen und Eingaben an eine oder mehrere Kommissionen und bestimmt die Federführung;
 d.
 sie stellt dem Landrat Antrag über die Bildung und Grösse von Spezialkommissionen und die direkte Behandlung von Vorlagen;
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -233,7 +235,6 @@ g.
 h.
 i.
 j.
-
 k.
 l.
 m.
@@ -269,12 +270,12 @@ GS 32.77
 
 131.1
 
-2
-
 Die Landeskanzlei stellt den Kommissionen die Landratsprotokolle von
 Grundsatzdebatten, Eintretensdebatten und 1. Lesungen zu.
 3
 Der Regierungsrat bringt der Finanzkommission und den zuständigen ständigen Kommissionen die Leistungsaufträge gemäss § 4 des Dekrets zum Finanzhaushaltsgesetz1) und deren Änderungen zusammen mit dem Voranschlag zur Kenntnis. *
+2
+
 § 22
 Zuweisung eines Geschäfts an mehrere Kommissionen
 1
@@ -305,9 +306,10 @@ Die Kommissionen können das übrige Verfahren im Rahmen der Geschäftsordnung s
 § 25
 Stellvertretung
 1
-Die Fraktionen bestimmen für jede Kommission neben den ihnen zustehenden Mitgliedern einen Stellvertreter oder eine Stellvertreterin.
+Die Fraktionen bestimmen für jede Kommission neben den ihnen zustehenden Mitgliedern 1 Stellvertreter oder 1 Stellvertreterin. Hat eine Fraktion Anspruch auf 3 Kommissionssitze oder mehr, bestimmt sie 2 Stellvertreter oder
+Stellvertreterinnen. *
 
-1) SGS 310.1, GS 32.587
+1) GS 32.587, SGS 310.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -370,8 +372,6 @@ GS 32.77
 
 131.1
 
-2
-
 Die Minderheiten haben das Recht, gleichzeitig mit dem Kommissionsbericht
 eigene Berichte zu veröffentlichen.
 3
@@ -380,6 +380,8 @@ Antrag auf Kenntnisnahme stellen.
 4
 Beschliesst eine Kommission, eine Vorlage vorläufig zurückzustellen, so hat
 sie dem Landrat einen entsprechenden Antrag zu unterbreiten.
+2
+
 3.2.2 Ständige Kommissionen
 § 30
 Bestand, Wahl und Amtsdauer
@@ -491,7 +493,6 @@ Motionen und Postulate, die nicht innert der gesetzlichen Frist seit der
 Die Geschäftsprüfungskommission besteht aus 15 Mitgliedern.
 3
 …*
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -556,7 +557,6 @@ Petitionskommission
 Die Petitionskommission prüft in der Regel die an den Landrat gerichteten Petitionen, Bürgerrechtsgesuche und Begnadigungsgesuche.
 2
 ... *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -565,14 +565,14 @@ GS 32.77
 
 131.1
 
-3
-
 Mitglieder, die im Einzelfall als Richter oder Richterin, als Staatsanwalt oder
 Staatsanwältin, als Untersuchungsbeauftragter oder Untersuchungsbeauftragte, als Rechtsvertreter oder Rechtsvertreterin, oder als Organe des Kindesund Erwachsenenschutzes tätig gewesen sind oder im Strafvollzug mitgewirkt
 haben, begeben sich für die Verhandlungen in der Kommission und im Landrat
 in den Ausstand. *
 4
 Die Petitionskommission besteht aus 7 Mitgliedern.
+3
+
 § 38
 Umweltschutz- und Energiekommission
 1
@@ -668,7 +668,7 @@ Landratssitzungen;
 d.
 sie vermittelt Arbeitsräume für die Ratsmitglieder;
 e.
-sie betreut Besucherinnen und Besucher, die den Landrat in Gruppen be suchen.
+sie betreut Besucherinnen und Besucher, die den Landrat in Gruppen besuchen.
 2
 Die Landeskanzlei unterstützt die Kommissionen, Subkommissionen und soweit als möglich auch die Fraktionen, indem sie:
 a.
@@ -699,7 +699,6 @@ Behandlung von Motionen und Postulaten
 Motionen und Postulate sind bis 15 Minuten nach dem Beginn der Landratssitzung schriftlich und unterzeichnet beim Landratspräsidium einzureichen. Sie
 können an der gleichen Sitzung mündlich begründet werden.
 *
-2
 
 Der Landrat berät Motionen und Postulate an einer der folgenden Landratssitzungen im Anschluss an die Stellungnahme des Regierungsrats. Er entscheidet, ob sie an den Regierungsrat überwiesen werden sollen. Er kann sie jedoch
 vor diesem Entscheid an eine Kommission weisen.
@@ -722,6 +721,7 @@ Motion in ein Postulat umwandeln. *
 6
 Ein Antrag auf Verkürzung der Behandlungsfrist einer Motion oder eines Pos tulats muss bei der Einreichung im Wortlaut des Vorstosses enthalten sein.
 Über den Antrag ist unmittelbar nach dem Überweisungsbeschluss abzustimmen. *
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -939,8 +939,6 @@ GS 32.77
 
 131.1
 
-2
-
 Die Redaktionskommission darf den Inhalt der überprüften Bestimmungen
 nicht verändern.
 3
@@ -953,6 +951,8 @@ die 2. Landschreiberin präsidiert die Redaktionskommission. Als ständige Mitgl
 kantonalen Verwaltung an.
 5
 Die Redaktionskommission kann zu ihren Beratungen das Präsidium der vorberatenden Kommission, Personen aus der zuständigen Direktion der kantonalen Verwaltung und aussenstehende Sachverständige beiziehen. *
+2
+
 § 64
 Eintretensdebatte
 1
@@ -1020,7 +1020,7 @@ zur Kenntnisnahme überweisen.
 1
 Gelangt eine Person mit einem Anliegen, das auch den Zuständigkeitsbereich
 des Ombudsman berührt, an den Landrat oder eine Kommission des Landrats,
-ist das Vorgehen im Sinne von § 8a des Gesetzes über den Ombudsman1) zu
+ist das Vorgehen im Sinne von § 8a des Gesetzes über den Ombudsman 1) zu
 koordinieren.
 § 70
 Berichte
@@ -1040,7 +1040,7 @@ und zu Berichten aus der kantonalen Verwaltung oder von dritter Seite vor dem
 Landrat mündliche Erklärungen abgeben.
 2
 Der Landrat kann darüber eine Debatte durchführen.
-1) SGS 160, GS 29.704
+1) GS 29.704, SGS 160
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1123,7 +1123,7 @@ die Dauer der Beratung den Vorsitz einem Vizepräsidium. *
 Solange ein Vizepräsidium den Vorsitz nicht führt, kann es sich ebenfalls in
 die Rednerliste eintragen. *
 6
-Zur Geschäftsordnung wird das Wort auf Verlangen ausserhalb der Reihenfolge erteilt. Der Redner oder die Rednerin muss sich auf Bemerkungen zur formellen Behandlung des Beratungsgegenstandes oder zur Anwendung der Geschäftsordnung beschränken.
+Zur Geschäftsordnung wird das Wort auf Verlangen ausserhalb der Reihen folge erteilt. Der Redner oder die Rednerin muss sich auf Bemerkungen zur formellen Behandlung des Beratungsgegenstandes oder zur Anwendung der Geschäftsordnung beschränken.
 § 77
 Verbundene Beratung
 1
@@ -1154,14 +1154,14 @@ GS 32.77
 
 131.1
 
-2
-
 Sie sind spätestens an der 2. ordentlichen Oktober-Landratssitzung einzureichen. Sofern nur eine ordentliche Oktober-Landratssitzung stattfindet, sind sie
 spätestens an der ersten November-Landratssitzung einzureichen. Sie können
 an der Sitzung, an der sie dem Landrat bekanntgegeben werden, mündlich begründet werden. *
 3
 Regierungsrat und Finanzkommission haben bei der Beratung des Voranschlags dazu Stellung zu nehmen. Weitergehende Anträge zum Voranschlag
 können nicht mehr gestellt werden.
+2
+
 § 80
 Ordnungsanträge
 1
@@ -1209,8 +1209,6 @@ GS 32.77
 
 131.1
 
-2
-
 Der Landrat kann die vollständige Aufzeichnung der Verhandlungen durch
 Tonband oder Stenographen und Stenographinnen beschliessen.
 3
@@ -1219,6 +1217,8 @@ Einsprachen sind unverzüglich bei der Geschäftsleitung einzureichen. Wenn
 die Geschäftsleitung einen Änderungsantrag abgelehnt hat, so hat sie den Antragsteller oder die Antragstellerin davon zu unterrichten. *
 4
 Der Antragsteller oder die Antragstellerin kann den Entscheid der Geschäftsleitung innert 5 Tagen seit Bekanntgabe beim Landrat anfechten. *
+2
+
 5.3 Abstimmungen
 § 84
 Fragestellung
@@ -3172,6 +3172,26 @@ Inhalt geändert
 
 GS 2016.021
 
+08.09.2016
+
+08.09.2016
+
+§ 25 Abs. 1
+
+geändert
+
+GS 2016.041
+
+08.09.2016
+
+08.09.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.041
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -3778,6 +3798,16 @@ geändert
 
 GS 2014.100
 
+§ 25 Abs. 1
+
+08.09.2016
+
+08.09.2016
+
+geändert
+
+GS 2016.041
+
 § 26 Abs. 1, lit. a.
 
 10.04.2014
@@ -3988,16 +4018,6 @@ geändert
 
 GS 37.384
 
-§ 34 Abs. 3
-
-23.09.2004
-
-01.01.2005
-
-eingefügt
-
-GS 35.251
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -4014,6 +4034,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 34 Abs. 3
+
+23.09.2004
+
+01.01.2005
+
+eingefügt
+
+GS 35.251
 
 § 34 Abs. 3
 
@@ -4415,16 +4445,6 @@ eingefügt
 
 GS 36.263
 
-§ 58 Abs. 1, lit. h.
-
-01.12.2005
-
-01.01.2006
-
-eingefügt
-
-GS 35.762
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -4441,6 +4461,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 58 Abs. 1, lit. h.
+
+01.12.2005
+
+01.01.2006
+
+eingefügt
+
+GS 35.762
 
 § 58 Abs. 2
 
@@ -4842,16 +4872,6 @@ geändert
 
 GS 2014.100
 
-§ 85 Abs. 8
-
-10.04.2014
-
-01.07.2015
-
-geändert
-
-GS 2014.100
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -4868,6 +4888,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 85 Abs. 8
+
+10.04.2014
+
+01.07.2015
+
+geändert
+
+GS 2014.100
 
 § 86
 
@@ -4999,6 +5029,16 @@ Inhalt geändert
 
 GS 2016.021
 
+Anhang 1
+
+08.09.2016
+
+08.09.2016
+
+Inhalt geändert
+
+GS 2016.041
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -5007,6 +5047,18 @@ Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats
 (Geschäftsordnung des Landrats)
 
 2
+23.09.2004
+
+35.251
+
+01.01.2005
+
+LRV 2004/080
+
+SGS-Nr.
+
+131.1
+
 02.05.2002
 
 34.521
@@ -5015,9 +5067,9 @@ Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats
 
 LRV 2002/058
 
-SGS-Nr.
+GS-Nr.
 
-131.1
+32.77
 
 07.02.2002
 
@@ -5027,9 +5079,7 @@ SGS-Nr.
 
 LRV 2001/295
 
-GS-Nr.
-
-32.77
+Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
 
 20.09.2001
 
@@ -5038,6 +5088,8 @@ GS-Nr.
 01.01.2002
 
 LRV 2001/182
+
+In Kraft seit
 
 25.01.2001
 
@@ -5048,9 +5100,6 @@ LRV 2001/182
 LRV 2000/233
 
 Erlasstitel
-
-Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
-In Kraft seit
 
 1. Juli 1995
 
@@ -5066,6 +5115,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+08.09.2016
+
+2016.041
+
+08.09.2016
+
+LRV 2016/087
 
 16.06.2016
 
@@ -5187,12 +5244,4 @@ mit Finanzkontrollgesetz
 
 01.01.2006
 
-23.09.2004
-
-35.251
-
-01.01.2005
-
 LRV 2007/021
-
-LRV 2004/080
