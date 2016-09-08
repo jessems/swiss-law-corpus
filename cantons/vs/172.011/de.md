@@ -3,130 +3,114 @@ jurisdiction: "VS"
 number: "172.011"
 title: "Reglement des Staatsrates"
 lang: "de"
-version: "1997-05-01"
-source: "https://www.lexfind.ch/tolv/96033/de"
+version: "2016-09-09"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.011/versions/1601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18962"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.011
--1-
 
-Reglement
-des Staatsrates
-vom 15. Januar 1997
+Reglement<br>des Staatsrates
+
+vom 15.01.1997 (Stand 09.09.2016)
+
 Der Staatsrat des Kantons Wallis
+
 eingesehen den Artikel 53 der Kantonsverfassung;
-eingesehen die Artikel 73 und folgende des Gesetzes vom 28. März 1996 über
-die Organisation der Räte und die Beziehungen zwischen den Gewalten
-(GORPG);
+
+eingesehen die Artikel 73 und folgende des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORPG);
+
 auf Antrag des Präsidiums,
+
 beschliesst:
-Art. 1
-Verteilung
-Der Staatsrat verteilt die Departemente an der ersten Sitzung nach seiner
-Gesamterneuerung und im Fall von Ersatzwahlen während der Amtsperiode.
-Art. 2
-Präsidium - Rangordnung
-1
-Der Staatsrat wählt seinen Präsidenten und seinen Vizepräsidenten an der
-ersten Sitzung nach seiner Gesamterneuerung für ein Jahr. Für die folgenden
-Jahre findet die Wahl am letzten Mittwoch des Monats April statt.
-2
-Die Rangordnung im Turnus für die Präsidentenwahl erfolgt nach dem
-Amtsalter; bei Gleichheit ist das Alter entscheidend.
-3
-Der Präsident und der Vizepräsident treten ihr Amt am 1. Mai an. Der
-scheidende Präsident ist nicht unmittelbar wieder wählbar.
-Art. 3
-Departementsleitung
-1
-Jedes Departement steht unter der Leitung eines Mitglieds des Staatsrates;
-dieses trägt den Titel eines Departementsvorstehers.
-2
-Jeder Departementsvorsteher hat einen Stellvertreter, der ihn im
-Abwesenheits- oder Verhinderungsfalle vertritt.
-Art. 4
-1
-Der Staatsrat entscheidet über Kompetenzkonflikte zwischen Departementen.
-2
-Betrifft ein Geschäft mehrere Departemente, beauftragt er eines davon mit
-der Führung und mit der Erstellung eines Gesamtberichtes.
-Art. 5
-Verwaltungsrat
-1
-Die Person, die vom Staatsrat bezeichnet wird, den Kanton in einem
-Verwaltungsrat zu vertreten, nimmt in der Gesellschaftsstrategie das
-öffentliche Interesse wahr, wenn nötig durch Einholen von Instruktionen. Sie
-erstattet Bericht über ihre Tätigkeit.
-2
-Der Auftrag eines Vertreters ausserhalb des Staatsrates erlischt am Ende der
-Verwaltungsperiode, in welcher er erteilt wurde und auf alle Fälle am Tag der
 
-172.011
--2ordentlichen Generalversammlung der Aktionäre, an welchem der Vertreter
-das 70. Altersjahr erfüllt.
-3
-Für die Handlungen während diesem Auftrag und die Verantwortlichkeit
-daraus gilt der Vertreter als öffentlicher Beamter. In dieser Eigenschaft sichert
-ihm der Staat denselben Beistand zu, wie seinen Beamten.
-Art. 6
-Nebenbeschäftigungen
-1
-Die Mitglieder des Staatsrates und der Staatskanzler dürfen keine andere
-gewinnbringende Tätigkeit übernehmen oder ausüben, noch eine Leitungsoder Kontrollfunktion in einer Organisation mit wirtschaftlichem Zweck
-innehaben, ausser diese Funktion unterstehe der unmittelbaren Ernennung
-durch den Staatsrat.
-2
-In einem Verzeichnis zuhanden des Staatsrates legen sie ihre wirtschaftlichen
-Interessenverbindungen dar.
+###### Art. 1 Verteilung
 
-Sitzungen
-Art. 7
-Weisung
-Der Staatsrat regelt die Einzelheiten bezüglich der Vorbereitung der
-Sitzungen, der Beratungen sowie der Eröffnung seiner Entscheide mittels
-Weisungen.
-Art. 8
-Dringlichkeit
-1
-Im Dringlichkeitsfalle kann ein Entscheid auf dem Zirkulationswege
-getroffen werden. Dieser Entscheid bedarf der schriftlichen Zustimmung von
-mindestens drei Mitgliedern des Staatsrates und muss in der folgenden
-ordentlichen Sitzung genehmigt werden.
-2
-Kann dieses Verfahren nicht durchgeführt werden und im Falle vorsorglicher
-Massnahmen entscheidet der Präsident unter Vorbehalt der Genehmigung.
-Art. 9
-Protokoll
-1
-Das Protokoll der Sitzung gibt die Beschlüsse des Staatsrates wieder und
-gegebenenfalls das diesbezügliche Abstimmungsergebnis.
-2
-Jedes Mitglied des Staatsrates, das sich widersetzt, sich der Stimme enthält
-oder sich in den Ausstand begibt, hat das Recht, seine Meinung durch
-Vermerk im Protokoll geltend zu machen.
-3
-Das Protokoll ist geheim (Art. 77 GORPG). Den Dienststellen und andern
-Interessierten werden lediglich beglaubigte Auszüge abgegeben.
-Art. 10
-Unterschrift
-Der Präsident unterzeichnet mit dem Staatskanzler die im Namen des
-Staatsrates getroffenen Erlasse.
+<sup>1</sup> Der Staatsrat entscheidet über die Zuteilung der Departemente an der ersten Sitzung nach seiner Gesamterneuerung und im Fall von Ersatzwahlen während der Amtsperiode. Er richtet sich dabei nach dem Anciennitätsprinzip im Amt; bei Gleichheit ist das Alter entscheidend. \*
 
-172.011
--3-
+###### Art. 2 Präsidium - Rangordnung
 
-Verschiedene Bestimmungen
-Art. 11
-Protokollarischer Leitfaden
-Der Staatsrat beschliesst in einem protokollarischen Leitfaden die Gebräuche,
-die bei Feierlichkeiten und im offiziellen Verkehr zu beachten sind.
-Art. 12
-Das vorliegende Reglement wird im Amtsblatt veröffentlicht um am 1. Mai
-1997 in Kraft zu treten; es hebt das Reglement vom 14. Oktober 1987 auf.
-So beschlossen im Staatsrat zu Sitten, den 15. Januar 1997.
-Der Präsident des Staatsrates: Serge Sierro
-Der Staatskanzler: Henri v. Roten
+<sup>1</sup> Der Staatsrat wählt seinen Präsidenten und seinen Vizepräsidenten an der ersten Sitzung nach seiner Gesamterneuerung für ein Jahr. Für die folgenden Jahre findet die Wahl am letzten Mittwoch des Monats April statt.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>2</sup> Die Rangordnung im Turnus für die Präsidentenwahl erfolgt nach dem Amtsalter; bei Gleichheit ist das Alter entscheidend.
+
+<sup>3</sup> Der Präsident und der Vizepräsident treten ihr Amt am 1. Mai an. Der scheidende Präsident ist nicht unmittelbar wieder wählbar.
+
+###### Art. 3 Departementsleitung
+
+<sup>1</sup> Jedes Departement steht unter der Leitung eines Mitglieds des Staatsrates; dieses trägt den Titel eines Departementsvorstehers.
+
+<sup>2</sup> Jeder Departementsvorsteher hat einen Stellvertreter, der ihn im Abwesenheits- oder Verhinderungsfalle vertritt.
+
+###### Art. 4
+
+<sup>1</sup> Der Staatsrat entscheidet über Kompetenzkonflikte zwischen Departementen.
+
+<sup>2</sup> Betrifft ein Geschäft mehrere Departemente, beauftragt er eines davon mit der Führung und mit der Erstellung eines Gesamtberichtes.
+
+###### Art. 5 Verwaltungsrat
+
+<sup>1</sup> Die Person, die vom Staatsrat bezeichnet wird, den Kanton in einem Verwaltungsrat zu vertreten, nimmt in der Gesellschaftsstrategie das öffentliche Interesse wahr, wenn nötig durch Einholen von Instruktionen. Sie erstattet Bericht über ihre Tätigkeit.
+
+<sup>2</sup> Der Auftrag eines Vertreters ausserhalb des Staatsrates erlischt am Ende der Verwaltungsperiode, in welcher er erteilt wurde und auf alle Fälle am Tag der ordentlichen Generalversammlung der Aktionäre, an welchem der Vertreter das 70. Altersjahr erfüllt.
+
+<sup>3</sup> Für die Handlungen während diesem Auftrag und die Verantwortlichkeit daraus gilt der Vertreter als öffentlicher Beamter. In dieser Eigenschaft sichert ihm der Staat denselben Beistand zu, wie seinen Beamten.
+
+###### Art. 6 Nebenbeschäftigungen
+
+<sup>1</sup> Die Mitglieder des Staatsrates und der Staatskanzler dürfen keine andere gewinnbringende Tätigkeit übernehmen oder ausüben, noch eine Leitungs- oder Kontrollfunktion in einer Organisation mit wirtschaftlichem Zweck innehaben, ausser diese Funktion unterstehe der unmittelbaren Ernennung durch den Staatsrat.
+
+<sup>2</sup> In einem Verzeichnis zuhanden des Staatsrates legen sie ihre wirtschaftlichen Interessenverbindungen dar.
+
+# 1 Sitzungen
+
+###### Art. 7 Weisung
+
+<sup>1</sup> Der Staatsrat regelt die Einzelheiten bezüglich der Vorbereitung der Sitzungen, der Beratungen sowie der Eröffnung seiner Entscheide mittels Weisungen.
+
+###### Art. 8 \* Zirkulationsentscheide
+
+<sup>1</sup> Wenn Dringlichkeit besteht oder während der Sommerpause, kann ein Entscheid auf dem Zirkulationsweg getroffen werden. Dieser Entscheid bedarf der schriftlichen Zustimmung von mindestens drei Mitgliedern des Staatsrates, es sei denn, die Beratung wird von zwei Mitgliedern des Staatsrates verlangt. Dieser Entscheid muss im Protokoll der nächsten ordentlichen Sitzung unter «Zirkulationsentscheide» informationshalber aufgeführt werden.
+
+<sup>2</sup> Im Falle von dringlichen vorsorglichen Massnahmen entscheidet der Präsident und informiert die Mitglieder des Staatsrates anlässlich der nächsten ordentlichen Sitzung.
+
+###### Art. 9 Protokoll
+
+<sup>1</sup> Das Protokoll der Sitzung gibt die Beschlüsse des Staatsrates wieder und gegebenenfalls das diesbezügliche Abstimmungsergebnis.
+
+<sup>2</sup> Jedes Mitglied des Staatsrates, das sich widersetzt, sich der Stimme enthält oder sich in den Ausstand begibt, hat das Recht, seine Meinung durch Vermerk im Protokoll geltend zu machen.
+
+<sup>3</sup> Das Protokoll ist geheim (Art. 77 GORPG). Den Dienststellen und andern Interessierten werden lediglich beglaubigte Auszüge abgegeben.
+
+###### Art. 10 Unterschrift
+
+<sup>1</sup> Der Präsident unterzeichnet mit dem Staatskanzler die im Namen des Staatsrates getroffenen Erlasse.
+
+# 2 Verschiedene Bestimmungen
+
+###### Art. 11 Protokollarischer Leitfaden
+
+<sup>1</sup> Der Staatsrat beschliesst in einem protokollarischen Leitfaden die Gebräuche, die bei Feierlichkeiten und im offiziellen Verkehr zu beachten sind.
+
+###### Art. 12
+
+<sup>1</sup> Das vorliegende Reglement wird im Amtsblatt veröffentlicht um am 1. Mai 1997 in Kraft zu treten; es hebt das Reglement vom 14. Oktober 1987 auf.
+
+CSW RO/AGS 1997 f 239 | d 248
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 15.01.1997 | 01.05.1997 | Erlass | Erstfassung | RO/AGS 1997 f 239 \| d 248 |
+| 31.08.2016 | 09.09.2016 | Art. 1 Abs. 1 | geändert | BO/Abl. 37/2016 |
+| 31.08.2016 | 09.09.2016 | Art. 8 | totalrevidiert | BO/Abl. 37/2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 15.01.1997 | 01.05.1997 | Erstfassung | RO/AGS 1997 f 239 \| d 248 |
+| Art. 1 Abs. 1 | 31.08.2016 | 09.09.2016 | geändert | BO/Abl. 37/2016 |
+| Art. 8 | 31.08.2016 | 09.09.2016 | totalrevidiert | BO/Abl. 37/2016 |
