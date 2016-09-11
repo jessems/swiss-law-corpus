@@ -4,8 +4,8 @@ sr: "0.424.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/70"
 title: "Convenzione del 16 dicembre 1988 sulla costruzione e sulla gestione di un laboratorio europeo di radiazione di sincrotrone (con All.)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20130101-it-pdf-a.pdf"
+version: "2016-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20160912/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20160912-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclusa a Parigi il 16 dicembre 1988
 Strumento di ratifica depositato dalla Svizzera il 16 dicembre 1989
 Entrata in vigore per la Svizzera il 9 luglio 2004
 
-(Stato 1° gennaio 2013)
+(Stato 12 settembre 2016)
 
 Il Governo del Regno del Belgio,
 Il Governo del Regno di Danimarca,
@@ -64,6 +64,7 @@ avendo deciso di promuovere la costruzione e la gestione di un Laboratorio europ
 di radiazione di sincrotrone che contenga una sorgente di raggi X ad alte prestazioni,
 ad uso delle loro comunità scientifiche;
 hanno convenuto quanto segue:
+
 Art. 1
 
 Istituzione del laboratorio
@@ -94,26 +95,27 @@ Art. 4
 
 Trasferimento delle persone e delle attrezzature scientifiche
 
-1. Nel rispetto delle norme di sicurezza e di ordine pubblico, ciascuna Parte Contraente si impegna, nell’ambito della propria giurisdizione, a facilitare il movimento e
-la residenza dei cittadini degli Stati delle Parti Contraenti, impiegati da, o distaccati
-presso, la Società, o che svolgano ricerche utilizzando le attrezzature della Società.
+1. Nel rispetto delle norme di sicurezza e di ordine pubblico, ciascuna Parte Contraente si impegna, nell’ambito della propria giurisdizione, a facilitare il movimento
+e la residenza dei cittadini degli Stati delle Parti Contraenti, impiegati da, o distaccati presso, la Società, o che svolgano ricerche utilizzando le attrezzature della Società.
 2. Ogni Parte Contraente s’impegna, nell’ambito della propria giurisdizione, a
 semplificare il rilascio dei documenti di transito per importazioni temporanee di
 attrezzature scientifiche o di campioni che saranno impiegati nelle ricerche presso i
 laboratori della Società.
+
+2
+
+Costruzione e gestione di un laboratorio europeo di radiazione di sincrotrone.
+Conv.
+
 Art. 5
+
+0.424.10
 
 Mezzi finanziari
 
 1. Ciascuna Parte Contraente si impegna a mettere a disposizione dei Membri per i
 quali è responsabile, una somma annuale che copra la loro contribuzione ai costi
 della Società.
-2
-
-Costruzione e gestione di un laboratorio europeo di radiazione di sincrotrone
-
-0.424.10
-
 2. I costi di costruzione, come al paragrafo 3 più avanti, coprono un impianto con
 trenta canali sperimentali, le cui specifiche di riferimento sono riportate nell’allegato 2. Il periodo di costruzione sarà diviso in due fasi: durante la fase I la Società
 costruirà e renderà operativa la sorgente di radiazione di Sincrotrone ed almeno sette
@@ -159,17 +161,17 @@ e pronto per la costruzione, il luogo di Grenoble segnato sulla pianta nell’al
 proporzioni:
 33 % per i Membri della Repubblica di Francia (comprensivo del premio di
 localizzazione pari al 10 %);
-23 % per i Membri della Repubblica Federale di Germania;
-14 % per i Membri della Repubblica Italiana;
-12 % per i Membri del Regno Unito;
-6 % in totale per i Membri del Regno del Belgio e del Regno dei Paesi
-Bassi;
 3
 
 0.424.10
 
 Scienza e ricerca
 
+23 % per i Membri della Repubblica Federale di Germania;
+14 % per i Membri della Repubblica Italiana;
+12 % per i Membri del Regno Unito;
+6 % in totale per i Membri del Regno del Belgio e del Regno dei Paesi
+Bassi;
 4 % per i Membri del Regno di Spagna;
 4 % in totale per i Membri del Regno di Danimarca, della Repubblica di Finlandia, del Regno di Norvegia e del Regno di Svezia;
 4 % per i Membri della Confederazione Svizzera.
@@ -203,16 +205,17 @@ Tasse
 
 1. La Società è soggetta al regime IVA francese. I contributi provenienti dai Membri con sede al di fuori della Francia non saranno soggetti ad IVA francese. Questa
 esenzione non limita il diritto della Società ad eventuali detrazioni.
-2. I prodotti che la Società importerà da altri Paesi saranno esenti da tasse doganali
-secondo le disposizioni della Comunità Europea.
 
 4
 
-Costruzione e gestione di un laboratorio europeo di radiazione di sincrotrone
-
-Art. 8
+Costruzione e gestione di un laboratorio europeo di radiazione di sincrotrone.
+Conv.
 
 0.424.10
+
+2. I prodotti che la Società importerà da altri Paesi saranno esenti da tasse doganali
+secondo le disposizioni della Comunità Europea.
+Art. 8
 
 Accordi con altri utenti
 
@@ -253,8 +256,6 @@ non intervenisse nessun altro provvedimento, ciascuna delle parti in causa potr�
 richiedere al Presidente della Corte di Giustizia della Comunità Europea di effettuare
 le nomine necessarie.
 5. Le decisioni del tribunale saranno prese a maggioranza semplice.
-6. Il tribunale prenderà le sue decisioni sulla base del paragrafo 1 dell’articolo 38
-dello Statuto della Corte Internazionale di Giustizia. Le sue decisioni saranno vincolanti.
 
 5
 
@@ -262,6 +263,8 @@ dello Statuto della Corte Internazionale di Giustizia. Le sue decisioni saranno 
 
 Scienza e ricerca
 
+6. Il tribunale prenderà le sue decisioni sulla base del paragrafo 1 dell’articolo 38
+dello Statuto della Corte Internazionale di Giustizia. Le sue decisioni saranno vincolanti.
 7. Il tribunale stabilirà le norme di procedura ai sensi del Capitolo III della Parte IV
 della Convenzione per la Risoluzione Pacifica delle vertenze internazionali, firmata
 all’Aja il 18 ottobre 19072.
@@ -303,19 +306,19 @@ Durata
 in vigore dopo tale data. Potrà essere revocata con notifica di tre anni, notifica che
 sarà rivolta al Governo della Repubblica Francese. La revoca può avere effetto solo
 al 31 dicembre 2007 oppure alla fine di ogni successivo periodo di tre anni.
-2. Le condizioni e gli effetti della revoca o della fine della Convenzione, in particolare per i costi di smantellamento dell’impianto, degli edifici, e per eventuali coperture di perdite, saranno convenuti tra le Parti Contraenti prima della revoca o della
-fine della Convenzione.
-
-2
+2. Le condizioni e gli effetti della revoca o della fine della Convenzione, in particolare per i costi di smantellamento dell’impianto, degli edifici, e per eventuali coper2
 
 6
 
 RS 0.193.212
 
-Costruzione e gestione di un laboratorio europeo di radiazione di sincrotrone
+Costruzione e gestione di un laboratorio europeo di radiazione di sincrotrone.
+Conv.
 
 0.424.10
 
+ture di perdite, saranno convenuti tra le Parti Contraenti prima della revoca o della
+fine della Convenzione.
 In fede di che, i sottoscritti rappresentanti, avendone ricevuto debita autorizzazione
 dai rispettivi Governi, hanno firmato la presente Convenzione.
 Fatto qui in Parigi, il giorno sedici, del mese di dicembre dell’anno 1988, nelle
@@ -335,8 +338,8 @@ Scienza e ricerca
 Allegati 1–43
 Allegato 1
 
-Statuto modificato dell’European Synchrotron
-Radiation Facility (ESRF)
+Statuto modificato dell’European Synchrotron Radiation
+Facility (ESRF)
 (Laboratorio Europeo di radiazione di sincrotrone)
 
 Allegato 2
@@ -350,10 +353,25 @@ Previsione dell’incidenza annuale di spesa
 Allegato 4
 
 Mappa
-Campo d’applicazione il 19 settembre 2005
-Stati parte
 
-Ratificazione
+3
+
+8
+
+Gli All. non sono pubblicati nella RU. Possono essere ottenuti presso la Segreteria di
+Stato per la formazione, la ricerca e l’innovazione, Organizzazioni internazionali di
+ricerca, 3003 Berna (RU 2012 3631).
+
+Costruzione e gestione di un laboratorio europeo di radiazione di sincrotrone.
+Conv.
+
+0.424.10
+
+Campo d’applicazione il 12 settembre 20164
+Stati partecipanti
+
+Ratifica
+Adesione (A)
 
 Belgio
 Danimarca
@@ -375,15 +393,13 @@ Svizzera
 8 settembre
 2 gennaio
 12 luglio
-9 dicembre
+16 luglio
 14 marzo
 6 luglio
 10 novembre
 16 dicembre
 
-3
-
-8
+4
 
 Entrata in vigore
 
@@ -394,7 +410,7 @@ Entrata in vigore
 1989
 1995
 1989
-1991
+2016 A
 1990
 1990
 1989
@@ -407,7 +423,7 @@ Entrata in vigore
 9 luglio
 9 luglio
 9 luglio
-9 luglio
+16 luglio
 9 luglio
 9 luglio
 9 luglio
@@ -420,12 +436,20 @@ Entrata in vigore
 2004
 2004
 2004
-2004
+2016
 2004
 2004
 2004
 2004
 
-Gli All. non sono pubblicati nella RU. Possono essere ottenuti presso la Segretaria di
-Stato per la formazione, la ricerca e l’innovazione, Organizzazioni internazionali di
-ricerca, 3003 Berna (vedi RU 2012 3631).
+RU 2006 465 e 2016 3251.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
+
+9
+
+0.424.10
+
+10
+
+Scienza e ricerca
