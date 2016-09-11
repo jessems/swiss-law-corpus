@@ -4,8 +4,8 @@ sr: "0.424.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/70"
 title: "Übereinkommen vom 16. Dezember 1988 über den Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage (mit Anhängen)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20130101-de-pdf-a.pdf"
+version: "2016-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20160912/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20160912-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Paris am 16. Dezember 1988
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Dezember 1989
 In Kraft getreten für die Schweiz am 9. Juli 2004
 
-(Stand am 1. Januar 2013)
+(Stand am 12. September 2016)
 
 Die Regierung des Königreichs Belgien,
 die Regierung des Königreichs Dänemark,
@@ -67,6 +67,7 @@ durchgeführten Vorarbeiten sowie gestützt auf das Protokoll vom 22. Dezember
 aufgrund des Beschlusses, den Bau und Betrieb einer Europäischen Synchrotronstrahlungsanlage mit einer leistungsstarken Röntgenstrahlungsquelle zur Nutzung
 durch ihre Wissenschaftler zu fördern,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Errichtung der Anlage
@@ -104,10 +105,9 @@ Anlagen der Gesellschaft Forschung betreiben, zu erleichtern.
 Durchfuhrdokumenten für die vorübergehende Einfuhr von wissenschaftlichen
 Ausrüstungen und Proben, die für die Forschung unter Nutzung der Anlagen der
 Gesellschaft verwendet werden sollen, zu vereinfachen.
-
 2
 
-Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage
+Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage. Übereink.
 
 Art. 5
 
@@ -159,14 +159,13 @@ Beiträge
 1. Die französische Vertragspartei stellt der Gesellschaft kostenlos und in baureifem
 Zustand das Grundstück in Grenoble zur Verfügung, das auf dem als Anhang 4
 beigefügten Lageplan eingezeichnet ist.
-
+2. Die Mitglieder tragen in folgendem Verhältnis zu den Baukosten vor Mehrwertsteuer bei:
 3
 
 0.424.10
 
 Wissenschaft und Forschung
 
-2. Die Mitglieder tragen in folgendem Verhältnis zu den Baukosten vor Mehrwertsteuer bei:
 33 % für die Mitglieder aus der Französischen Republik (einschliesslich eines
 Sitzstaatzuschlags von 10 %),
 23 % für die Mitglieder aus der Bundesrepublik Deutschland,
@@ -208,7 +207,7 @@ Beitragssätze einverstanden erklären.
 
 4
 
-Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage
+Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage. Übereink.
 
 Art. 7
 
@@ -307,7 +306,7 @@ Gruppe von Regierungen.
 
 SR 0.193.212
 
-Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage
+Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage. Übereink.
 
 Art. 13
 
@@ -325,10 +324,9 @@ sowie Entschädigungen für Verluste, werden von den Vertragsparteien vor dem
 Rücktritt oder Ausserkrafttreten einvernehmlich geregelt.
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten unterzeichneten Vertreter dieses Übereinkommen unterschrieben.
 Geschehen zu Paris am 16. Dezember 1988 in deutscher, englischer, französischer,
-italienischer, niederländischer und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv der Regierung der
-Französischen Republik hinterlegt wird; diese übermittelt allen Vertragsparteien und
-allen beitretenden Regierungen beglaubigte Abschriften und notifiziert ihnen später
-alle Änderungen.
+italienischer, niederländischer und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv der Regierung der Französischen Republik hinterlegt wird; diese übermittelt allen Vertragsparteien und allen
+beitretenden Regierungen beglaubigte Abschriften und notifiziert ihnen später alle
+Änderungen.
 (Es folgen die Unterschriften)
 
 7
@@ -364,14 +362,15 @@ Die Anhänge werden in der AS nicht veröffentlicht. Sie können beim Staatsekre
 Bildung, Forschung und Innovation, Internationale Forschungsorganisationen, 3003 Bern,
 eingesehen werden (siehe AS 2012 3631).
 
+Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage. Übereink.
+
 0.424.10
 
-Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage
-
-Geltungsbereich am 19. September 2005
+Geltungsbereich am 12. September 20164
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Belgien
 Dänemark
@@ -392,12 +391,14 @@ Vereinigtes Königreich
 27. August
 29. Dezember
 2. Januar
-9. Dezember
+16. Juli
 12. Juli
 10. November
 16. Dezember
 6. Juli
 14. März
+
+4
 
 Inkrafttreten
 
@@ -407,7 +408,7 @@ Inkrafttreten
 1991
 1989
 1995
-1991
+2016 B
 1989
 1989
 1989
@@ -420,7 +421,7 @@ Inkrafttreten
 9. Juli
 9. Juli
 9. Juli
-9. Juli
+16. Juli
 9. Juli
 9. Juli
 9. Juli
@@ -433,12 +434,15 @@ Inkrafttreten
 2004
 2004
 2004
+2016
 2004
 2004
 2004
 2004
 2004
-2004
+
+AS 2006 465, 2016 3251. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 9
 
