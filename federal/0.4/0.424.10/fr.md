@@ -4,8 +4,8 @@ sr: "0.424.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/70"
 title: "Convention du 16 décembre 1988 relative à la construction et à l'exploitation d'une Installation européenne de rayonnement synchrotron (avec annexes)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20130101-fr-pdf-a.pdf"
+version: "2016-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/70/20160912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-70-20160912-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ Texte original
 0.424.10
 
 Convention
-relative à la construction et à l’exploitation
-d’une Installation européenne de rayonnement synchrotron
+relative à la construction et à l’exploitation d’une
+Installation européenne de rayonnement synchrotron
 Conclue à Paris le 16 décembre 1988
 Instrument de ratification déposé par la Suisse le 16 décembre 1989
 Entrée en vigueur pour la Suisse le 9 juillet 2004
 
-(Etat le 1er janvier 2013)
+(Etat le 12 septembre 2016)
 
 Le Gouvernement de la République fédérale d’Allemagne,
 le Gouvernement du Royaume de Belgique,
@@ -53,7 +53,7 @@ le 10 décembre 1985, et en tenant compte du Protocole en date du 22 décembre
 
 RO 2006 465
 1
-Protocole d’adhésion du Royaume des Pays-Bas du 9 déc. 1991.
+Prot. d’adhésion du Royaume des Pays-Bas du 9 déc. 1991.
 
 1
 
@@ -65,6 +65,7 @@ ayant décidé de promouvoir la construction et l’exploitation d’une Install
 européenne de rayonnement synchrotron abritant une source de rayons X à haute
 performance, destinée à être utilisée par leurs communautés scientifiques,
 sont convenus de ce qui suit:
+
 Art. 1
 
 Création de l’Installation
@@ -88,8 +89,7 @@ Organes
 doit être telle que le Conseil puisse agir en tant qu’assemblée générale des Membres
 de la Société. Chaque Partie contractante prend les dispositions nécessaires pour
 informer le secrétariat du Conseil par écrit de toute nomination ou révocation.
-3. La Société a pour Directeur général un scientifique éminent nommé par le
-Conseil.
+3. La Société a pour Directeur général un scientifique éminent nommé par le Conseil.
 Art. 4
 
 Circulation des personnes et des équipements scientifiques
@@ -105,8 +105,8 @@ d’équipements scientifiques et d’échantillons destinés à être utilisés
 
 2
 
-Construction et exploitation d’une installation européenne
-de rayonnement synchrotron
+Construction et exploitation d’une Installation européenne
+de rayonnement synchrotron. Conv.
 
 Art. 5
 
@@ -129,23 +129,24 @@ s’étendre sur quatre ans et demi supplémentaires à partir de la fin de la p
 3. Les «coûts de construction» sont la somme de:
 a)
 
-Toutes les dépenses exposées pendant la phase I;
+toutes les dépenses exposées pendant la phase I;
 
 b)
 
-La partie des dépenses exposées pendant la phase II qui sont dues à
+la partie des dépenses exposées pendant la phase II qui sont dues à
 l’achèvement de la mise en service de la source, à la construction des lignes
-de lumière complémentaires et à la modification correspondante de la source.
+de lumière complémentaires et à la modification correspondante de la
+source.
 
 4. Les coûts de construction ne doivent pas excéder, en prix de référence 1er janvier
 1987:
 a)
 
-Pendant la phase I: deux milliards deux cents millions de francs français;
+pendant la phase I: deux milliards deux cents millions de francs français;
 
 b)
 
-Pendant la phase II: quatre cents millions de francs français.
+pendant la phase II: quatre cents millions de francs français.
 
 5. Un tableau montrant la répartition annuelle estimée des dépenses est joint en
 annexe 3.
@@ -186,7 +187,8 @@ Les augmentations de contributions des Parties contractantes ou les contribution
 des Gouvernements adhérant à la présente Convention conformément à l’art. 12
 doivent être affectées, d’un montant proportionnel à leur contribution du moment, à
 la réduction des contributions des Membres de chaque Partie contractante versant
-une contribution de plus de 4 %, la prime de site de 10 % n’étant pas prise en compte.
+une contribution de plus de 4 %, la prime de site de 10 % n’étant pas prise en
+compte.
 3. Les Membres contribuent aux dépenses de fonctionnement, T.V.A. exclue, dans
 les proportions suivantes:
 27,5 % pour les Membres de la République française (prime de site de 2 %
@@ -203,25 +205,23 @@ de Finlande, du Royaume de Norvège et du Royaume de Suède;
 Les augmentations de contributions des Parties contractantes ou les contributions
 des Gouvernements adhérant à la présente Convention conformément à l’art. 12
 doivent être affectées à la réduction égale des contributions des Membres français
+4
+
+Construction et exploitation d’une Installation européenne
+de rayonnement synchrotron. Conv.
+
+0.424.10
+
 jusqu’à 26 % et des Membres allemands jusqu’à 25 %, et, lorsque ces niveaux
 auront été atteints, à la réduction de la contribution des membres de chaque Partie
 contractante d’un montant proportionnel à leur contribution du moment, sans que la
 contribution des Membres de n’importe quelle Partie contractante puisse devenir
 inférieure à 4 %.
-
-4
-
-Construction et exploitation d’une installation européenne
-de rayonnement synchrotron
-
-0.424.10
-
 4. S’il apparaît au Conseil qu’il existe un déséquilibre durable et significatif entre le
 pourcentage d’utilisation de l’Installation par la communauté scientifique d’une
 Partie contractante et la contribution des Membres de cette Partie, alors le Conseil
 peut adopter des mesures pour limiter cette utilisation de l’Installation, à moins que
-les Parties contractantes conviennent d’un réajustement approprié des taux de
-contribution tels que définis au par. 3 ci-dessus.
+les Parties contractantes conviennent d’un réajustement approprié des taux de contribution tels que définis au par. 3 ci-dessus.
 Art. 7
 
 Taxes
@@ -258,16 +258,15 @@ Litiges
 
 1. Les Parties contractantes s’efforcent de régler par la négociation tout litige relatif
 à l’interprétation ou à l’application de la présente Convention.
-2. Si les Parties contractantes ne peuvent parvenir à un accord sur le règlement d’un
-litige, chacune des Parties contractantes concernées pourra soumettre celui-ci à la
-décision d’un tribunal arbitral.
-
 5
 
 0.424.10
 
 Science et recherche
 
+2. Si les Parties contractantes ne peuvent parvenir à un accord sur le règlement d’un
+litige, chacune des Parties contractantes concernées pourra soumettre celui-ci à la
+décision d’un tribunal arbitral.
 3. Chaque Partie au litige nomme un arbitre. Cependant, si le litige survient entre
 une Partie contractante et deux ou plusieurs autres Parties contractantes, ces dernières choisiront conjointement un arbitre. Les arbitres ainsi nommés choisissent un
 surarbitre ressortissant d’un Etat autre que les Etats des Parties contractantes en
@@ -304,9 +303,6 @@ la République française qu’ils ont décidé de mettre la Convention en vigue
 eux.
 2. Le Gouvernement de la République française doit informer immédiatement tous
 les gouvernements signataires de la date de chaque notification prévue au paragraphe ci-dessus et de la date d’entrée en vigueur de la présente Convention.
-3. Avant l’entrée en vigueur de la présente Convention, chaque Partie contractante
-peut mettre en oeuvre les dispositions des art. 1 et 3 pour nommer les Membres de la
-Société et leurs délégués au Conseil.
 
 2
 
@@ -314,12 +310,15 @@ Société et leurs délégués au Conseil.
 
 RS 0.193.212
 
-Construction et exploitation d’une installation européenne
-de rayonnement synchrotron
-
-Art. 12
+Construction et exploitation d’une Installation européenne
+de rayonnement synchrotron. Conv.
 
 0.424.10
+
+3. Avant l’entrée en vigueur de la présente Convention, chaque Partie contractante
+peut mettre en oeuvre les dispositions des art. 1 et 3 pour nommer les Membres de la
+Société et leurs délégués au Conseil.
+Art. 12
 
 Adhésion
 
@@ -334,8 +333,8 @@ Durée
 31 décembre 2007 et restera en vigueur après cette date. Elle peut être dénoncée
 moyennant un préavis de trois ans, préavis à notifier au Gouvernement de la République française. Un retrait ne peut prendre effet qu’au 31 décembre 2007 ou à la fin
 de chaque période successive de trois ans.
-1. Les conditions et les effets du retrait ou l’expiration de la Convention, en particulier pour ce qui concerne les coûts de démantèlement de l’Installation et des immeubles de la Société et la compensation pour les pertes éventuelles, doivent être réglés
-par accord entre les Parties contractantes avant ce retrait ou l’expiration de la
+1. Les conditions et les effets du retrait ou l’expiration de la Convention, en particulier pour ce qui concerne les coûts de démantèlement de l’Installation et des immeubles de la Société et la compensation pour les pertes éventuelles, doivent être
+réglés par accord entre les Parties contractantes avant ce retrait ou l’expiration de la
 Convention.
 En foi de quoi, les représentants soussignés, dûment autorisés à cet effet par leurs
 gouvernements respectifs, ont signé la présente Convention.
@@ -352,21 +351,16 @@ Science et recherche
 
 Annexes 1 à 43
 Annexe 1
-
-Statuts modifiés de l’European Synchrotron
-Radiation Facility (ESRF)
+Statuts modifiés de l’European Synchrotron Radiation Facility (ESRF)
 (Installation européenne de rayonnement synchrotron)
 
 Annexe 2
-
 Spécifications techniques escomptées pour la phase I
 
 Annexe 3
-
 Estimation des dépenses annuelles
 
 Annexe 4
-
 Plan du site
 
 3
@@ -375,17 +369,18 @@ Plan du site
 
 Les annexes ne sont pas publiées au RO. Elles peuvent être obtenues auprès du Secrétariat
 d’Etat à la formation, à la recherche et à l’innovation, Organisations internationales de
-recherche, 3003 Berne (voir RO 2012 3631).
+recherche, 3003 Berne (RO 2012 3631).
 
 0.424.10
 
-Construction et exploitation d’une installation européenne
-de rayonnement synchrotron
+Construction et exploitation d’une Installation européenne
+de rayonnement synchrotron. Conv.
 
-Champ d’application le 19 septembre 2005
+Champ d’application le 12 septembre 20164
 Etats parties
 
 Ratification
+Adhésion (A)
 
 Allemagne
 Belgique
@@ -408,10 +403,12 @@ Suisse
 29 décembre
 2 janvier
 12 juillet
-9 décembre
+16 juillet
 14 mars
 10 novembre
 16 décembre
+
+4
 
 Entrée en vigueur
 
@@ -423,7 +420,7 @@ Entrée en vigueur
 1989
 1995
 1989
-1991
+2016 A
 1990
 1989
 1989
@@ -436,7 +433,7 @@ Entrée en vigueur
 9 juillet
 9 juillet
 9 juillet
-9 juillet
+16 juillet
 9 juillet
 9 juillet
 9 juillet
@@ -449,10 +446,14 @@ Entrée en vigueur
 2004
 2004
 2004
+2016
 2004
 2004
 2004
-2004
+
+RO 2006 465, 2016 3251.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 9
 
