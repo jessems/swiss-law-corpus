@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/221_221_221"
 title: "Legge federale del 24 giugno 1977 sulla competenza ad assistere le persone nel bisogno (Legge federale sull'assistenza, LAS)"
 short: "LAS"
 lang: "it"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20151101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20151101-it-pdf-a.pdf"
+version: "2016-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20160913/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20160913-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla competenza ad assistere le persone nel bisogno
 851.1
 
 (Legge federale sull’assistenza, LAS)1
-del 24 giugno 1977 (Stato 1° novembre 2015)
+del 24 giugno 1977 (Stato 13 settembre 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 48 della Costituzione federale2;
@@ -370,7 +370,7 @@ Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 (RU 1991 1328; FF 1990 I 46).
 Abrogati(o) dal n. I della L del 14 dic. 1990, con effetto dal 1° lug. 1992 (RU 1991 1328;
-FF 1990 I 46)..
+FF 1990 I 46).
 Abrogati(o) dal n. I della L del 14 dic. 1990, con effetto dal 1° lug. 1992 (RU 1991 1328;
 FF 1990 I 46).
 Vedi RS 141.0, 142.31, 852.1
@@ -569,14 +569,14 @@ la notifica di cui all’articolo 30.
 gine per determinare il suo obbligo di rimborsare le spese.
 4 Non è necessaria una nuova notifica se l’assistenza dev’essere ripresa dopo un’in-
 
-terruzione di non meno di un anno.
+terruzione di meno di un anno.38
 
 Capitolo 3: Regolamento dei conti
 Art. 32
 1 Di norma entro 60 giorni dalla scadenza di ogni trimestre civile, il Cantone credi-
 
 tore presenta al Cantone debitore un conto complessivo delle spese d’assistenza
-dovute.38
+dovute.39
 2 Per ogni caso assistenziale deve essere allegata una distinta separata delle spese e
 
 degli introiti.
@@ -584,6 +584,7 @@ degli introiti.
 36
 37
 38
+39
 
 10
 
@@ -591,6 +592,8 @@ Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 (RU 1991 1328; FF 1990 I 46).
 Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 (RU 1991 1328; FF 1990 I 46).
+Correzione della CdR dell’AF del 31 ago. 2016, pubblicata il 13 set. 2016
+(RU 2016 3171).
 Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 (RU 1991 1328; FF 1990 I 46).
 
@@ -600,9 +603,9 @@ LF sull’assistenza
 
 3 I coniugi o i partner registrati che vivono in comunione domestica e i figli mino-
 
-renni con lo stesso domicilio assistenziale devono essere trattati, dall’aspetto contabile, come un solo caso assistenziale.39
+renni con lo stesso domicilio assistenziale devono essere trattati, dall’aspetto contabile, come un solo caso assistenziale.40
 4 Il Cantone debitore regola il conto entro un mese, indipendentemente dal regresso
-verso l’ente pubblico tenuto all’assistenza secondo il diritto cantonale.40
+verso l’ente pubblico tenuto all’assistenza secondo il diritto cantonale.41
 
 Capitolo 4: Contenzioso
 Art. 33
@@ -624,8 +627,8 @@ Decisione e ricorso
 respingerla indicando i motivi e richiamandosi esplicitamente al presente articolo.
 2 La decisione di rigetto diventa definitiva se il Cantone opponente, entro 30 giorni
 
-dal ricevimento, non interpone ricorso presso l’autorità giudiziaria cantonale competente.41
-3 ...42
+dal ricevimento, non interpone ricorso presso l’autorità giudiziaria cantonale competente.42
+3 ...43
 
 Titolo sesto: Disposizioni finali
 Art. 35
@@ -639,10 +642,10 @@ Esecuzione
 il governo cantonale è autorizzato ad emanare un ordinamento provvisorio valido
 fino all’entrata in vigore delle prescrizioni cantonali modificate.
 
-39
 40
 41
 42
+43
 
 Nuovo testo giusta il n. 31 dell’all. alla L del 18 giu. 2004 sull’unione domestica
 registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
@@ -666,17 +669,17 @@ Abrogazioni
 Sono abrogati:
 1.
 
-la legge federale del 22 giugno 187543 sulle spese di assistenza a malati e di
+la legge federale del 22 giugno 187544 sulle spese di assistenza a malati e di
 sepoltura a decessi poveri di altri Cantoni;
 
 2.
 
-il concordato del 25 maggio 195944 concernente l’assistenza nel luogo di
+il concordato del 25 maggio 195945 concernente l’assistenza nel luogo di
 domicilio;
 
 3.
 
-la convenzione amministrativa del 17 maggio 196345 concernente gli assistiti
+la convenzione amministrativa del 17 maggio 196346 concernente gli assistiti
 cittadini di più Cantoni.
 
 Art. 37
@@ -696,12 +699,12 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 197946
+Data dell’entrata in vigore: 1° gennaio 197947
 
-43
 44
 45
 46
+47
 
 12
 
