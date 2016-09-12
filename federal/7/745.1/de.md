@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Bundesgesetz vom 20. März 2009 über die Personenbeförderung (Personenbeförderungsgesetz, PBG)"
 short: "PBG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20160101-de-pdf-a.pdf"
+version: "2016-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20160913/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20160913-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 745.1
 
 (Personenbeförderungsgesetz, PBG)
-vom 20. März 20091 (Stand am 1. Januar 2016)
+vom 20. März 20091 (Stand am 13. September 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 87, 92, 95 Absatz 1 und 122 der Bundesverfassung2,
@@ -1531,7 +1531,7 @@ des Unternehmens.
 seinem Geschäftsbericht.
 4 Über die subventionsrechtliche Prüfung hinaus kann das BAV vertiefte Prüfungen
 
-bei den Transportunternehmen vornehmen. Es kann in die gesamte Geschäftsführung des Unternehmens Einsicht nehmen.
+bei den Transportunternehmen vornehmen. Es kann bei Bedarf in die gesamte Geschäftsführung des Unternehmens Einsicht nehmen.45
 Art. 38
 
 Streitigkeiten
@@ -1544,6 +1544,11 @@ BAV nach Anhörung des Unternehmens die nötigen Verfügungen.
 verweigert, so darf über den strittigen Betrag erst verfügt werden, wenn die Sache
 rechtskräftig entschieden ist.
 
+45
+
+Berichtigung des letzten Satzes der RedK vom 31. Aug. 2016, veröffentlicht am
+13. Sept. 2016 (AS 2016 3169).
+
 21
 
 745.1
@@ -1554,7 +1559,7 @@ Personenbeförderung
 Revisionsstelle
 
 Das Unternehmen bestellt unabhängig von seiner Rechtsform eine Revisionsstelle
-nach den Bestimmungen des Obligationenrechts45 über die Revisionsstelle der
+nach den Bestimmungen des Obligationenrechts46 über die Revisionsstelle der
 Aktiengesellschaften.
 
 8. Abschnitt: Besondere Leistungen für öffentliche Verwaltungen
@@ -1599,7 +1604,7 @@ Kundschaft, welche die Haftung des Unternehmens im Voraus ganz oder teilweise
 ausschliessen oder die Beweislast der Kundschaft übertragen, sind nichtig. Der
 Transportvertrag bleibt im Übrigen gültig.
 
-45
+46
 
 22
 
@@ -1724,10 +1729,10 @@ der es das Reisegepäck zurückverlangen kann.
 Art. 51
 1 Für die ausservertragliche Haftung der konzessionierten Unternehmen gelten die
 
-Artikel 40b–40f des Eisenbahngesetzes vom 20. Dezember 195746.
+Artikel 40b–40f des Eisenbahngesetzes vom 20. Dezember 195747.
 2 Für
 
-Motorfahrzeuge gelten die Haftpflichtbestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195847.
+Motorfahrzeuge gelten die Haftpflichtbestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195848.
 
 11. Abschnitt: Aufsicht
 Art. 52
@@ -1740,8 +1745,8 @@ Unternehmen aufzuheben oder ihre Durchführung zu verhindern, wenn sie gegen
 dieses Gesetz, die Konzession, die Bewilligung oder internationale Vereinbarungen
 verstossen oder wichtige Landesinteressen verletzen.
 
-46
 47
+48
 
 24
 
@@ -1760,10 +1765,10 @@ Datenbearbeitung durch das BAV
 
 digen Daten bei den Unternehmen zu erheben und auf andere Weise zu bearbeiten.
 Die Unternehmen müssen die für die amtliche Verkehrsstatistik erforderlichen
-Angaben einreichen.48
+Angaben einreichen.49
 2 Das BAV kann Daten, die zur Ausstellung eines Ausweises dienen, bei den ent-
 
-sprechenden Personen erheben und auf andere Weise bearbeiten.49
+sprechenden Personen erheben und auf andere Weise bearbeiten.50
 3 Zum Zweck der Verkehrsplanung kann es von den Unternehmen verlangen, dass
 
 sie streckenbezogene Daten erheben und einreichen. Es kann diese Daten bekannt
@@ -1791,7 +1796,7 @@ Datenbearbeitung durch Unternehmen
 
 1 Die Unternehmen unterstehen für ihre konzessionierten und bewilligten Tätig-
 
-keiten den Artikeln 16–25bis des Bundesgesetzes vom 19. Juni 199250 über den
+keiten den Artikeln 16–25bis des Bundesgesetzes vom 19. Juni 199251 über den
 Datenschutz (DSG). Handeln sie dabei privatrechtlich, so unterstehen sie stattdessen
 den Artikeln 12–15 DSG.
 2 Sie können besonders schützenswerte Personendaten sowie Persönlichkeitsprofile
@@ -1810,10 +1815,10 @@ Videoüberwachung
 1 Die Unternehmen können zum Schutz der Reisenden, des Betriebes und der Infra-
 
 struktur eine Videoüberwachung einrichten.
-48
-
 49
+
 50
+51
 
 Zweiter Satz eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten
 Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011
@@ -1859,8 +1864,8 @@ die übrigen Streitigkeiten gelten die Vorschriften der Bundesverwaltungsrechtsp
 
 3 Im Beschwerdeverfahren gegen Verfügungen nach Artikel 32i ist die Rüge der
 
-Unangemessenheit unzulässig.51
-Art. 5752
+Unangemessenheit unzulässig.52
+Art. 5753
 
 Übertretungen
 
@@ -1883,8 +1888,8 @@ Personen befördert und dabei einer Verfügung mit Strafandrohung nach diesem Ar
 
 Fahrausweis oder andere Berechtigung ein Fahrzeug benützt.
 
-51
 52
+53
 
 26
 
@@ -1935,7 +1940,7 @@ entgegen den Benützungsvorschriften bettelt.
 
 Bundesrat kann Widerhandlungen gegen Ausführungsbestimmungen oder
 Benützungsvorschriften für strafbar erklären.
-Art. 5853
+Art. 5854
 
 Vergehen
 
@@ -1943,13 +1948,13 @@ Vergehen
 
 sätzlich Videosignale unter Verletzung der in Artikel 55 aufgestellten Vorschriften
 aufzeichnet, aufbewahrt, nutzt oder bekannt gibt.
-2 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.54
+2 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.55
 
 Art. 59
 
 Verfolgung von Amtes wegen
 
-Nach dem Strafgesetzbuch55 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
+Nach dem Strafgesetzbuch56 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
 werden:
 a.
 
@@ -1961,19 +1966,19 @@ b.
 Personen, die anstelle von Angestellten nach Buchstabe a mit einer Aufgabe
 betraut sind.
 
-Art. 6056
+Art. 6057
 
 Zuständigkeit
 
 1 Das BAV ist zuständig für die Verfolgung und Beurteilung von Übertretungen
 
-nach Artikel 57 Absätze 1 und 2.57
+nach Artikel 57 Absätze 1 und 2.58
 
-53
 54
 55
 56
 57
+58
 
 Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
@@ -1993,10 +1998,10 @@ Personenbeförderung
 
 2 Die Kantone sind zuständig für die Verfolgung und Beurteilung von Übertretungen
 
-nach Artikel 57 Absätze 3–5 sowie Vergehen nach Artikel 58.58
+nach Artikel 57 Absätze 3–5 sowie Vergehen nach Artikel 58.59
 3 Das Verfahren vor dem BAV richtet sich nach dem Bundesgesetz vom 22. März
 
-197459 über das Verwaltungsstrafrecht.
+197460 über das Verwaltungsstrafrecht.
 Art. 61
 
 Verwaltungsmassnahmen
@@ -2022,10 +2027,10 @@ in der Ausübung ihrer Funktionen wiederholt zu begründeten Klagen Anlass geben
 von diesen Funktionen zu entheben.
 4 Besteht der Verdacht, dass eine Übertretung nach Artikel 57 Absatz 1 oder 2
 
-begangen worden ist, so kann die Fahrt der betroffenen Fahrzeuge von der Hinterlegung eines Betrages in der Höhe der mutmasslich auszusprechenden Busse abhängig gemacht werden.60
+begangen worden ist, so kann die Fahrt der betroffenen Fahrzeuge von der Hinterlegung eines Betrages in der Höhe der mutmasslich auszusprechenden Busse abhängig gemacht werden.61
 5 Massnahmen nach den Absätzen 1–4 können unabhängig von der Einleitung und
 
-vom Ausgang eines Strafverfahrens getroffen werden.61
+vom Ausgang eines Strafverfahrens getroffen werden.62
 Art. 62
 
 Meldepflicht
@@ -2043,10 +2048,10 @@ Vollzug
 Bundesrat erlässt die Ausführungsvorschriften. Er regelt insbesondere die
 Einzelheiten der Transportverträge.
 
-58
 59
 60
 61
+62
 
 28
 
@@ -2074,7 +2079,7 @@ Art. 64
 
 Aufhebung bisherigen Rechts
 
-Das Personenbeförderungsgesetz vom 18. Juni 199362 wird aufgehoben.
+Das Personenbeförderungsgesetz vom 18. Juni 199363 wird aufgehoben.
 Art. 65
 
 Übergangsbestimmung
@@ -2083,7 +2088,7 @@ Verwaltungsräte oder Mitglieder vergleichbarer Organe, die die Voraussetzungen
 nach Artikel 29 Absatz 1 Buchstabe e nicht erfüllen, dürfen bis drei Jahre nach
 Inkrafttreten dieses Gesetzes im Amt bleiben, ohne dass das Unternehmen deswegen
 den Anspruch auf Abgeltungen verliert.
-Art. 6663
+Art. 6664
 
 Übergangsbestimmung zur Änderung vom 16. März 2012
 
@@ -2091,11 +2096,11 @@ Der Bundesrat unterbreitet der Bundesversammlung den ersten Zahlungsrahmen
 nach Artikel 30a innerhalb von sechs Monaten nach Verabschiedung der Botschaft
 über die nächste Legislaturplanung.
 Datum des Inkrafttretens: 1. Januar 2010
-Art. 29 Abs. 1 Bst. d tritt am 1. Januar 2012 in Kraft64
+Art. 29 Abs. 1 Bst. d tritt am 1. Januar 2012 in Kraft65
 
-62
 63
 64
+65
 
 [AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2, 2006 5753
 Anhang Ziff. 2]

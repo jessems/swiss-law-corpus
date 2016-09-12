@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Loi du 20 mars 2009 sur le transport de voyageurs (LTV)"
 short: "LTV"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20160101-fr-pdf-a.pdf"
+version: "2016-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20160913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20160913-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le transport de voyageurs
 745.1
 
 (LTV)
-du 20 mars 20091 (Etat le 1er janvier 2016)
+du 20 mars 20091 (Etat le 13 septembre 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 87, 92, 95, al. 1, et 122 de la Constitution2,
@@ -1645,7 +1645,7 @@ sous l’angle du droit des subventions.
 4 L’OFT peut effectuer auprès de l’entreprise des contrôles plus approfondis que
 
 celui des comptes sous l’angle du droit des subventions. Si nécessaire, l’OFT est
-autorisé à examiner toute la gestion de l’entreprise.
+autorisé à examiner toute la gestion de l’entreprise.46
 Art. 38
 
 Litiges
@@ -1660,7 +1660,20 @@ Art. 39
 
 Organe de révision
 
-Quelle que soit sa forme juridique, l’entreprise désigne un organe de révision conformément aux dispositions du code des obligations46 sur la révision dans les sociétés anonymes.
+Quelle que soit sa forme juridique, l’entreprise désigne un organe de révision conformément aux dispositions du code des obligations47 sur la révision dans les sociétés anonymes.
+
+46
+47
+
+22
+
+Erratum de la CdR de l’Ass. féd. du 31 août 2016, publié le 13 sept. 2016, ne concerne
+que le texte allemand (RO 2016 3169).
+RS 220
+
+Transport de voyageurs . L
+
+745.1
 
 Section 8
 Prestations particulières en faveur des administrations publiques
@@ -1670,16 +1683,6 @@ Principe
 
 Sauf dispositions contraires de la présente loi et sauf conventions contraires entre les
 intéressés, les prestations particulières des entreprises en faveur de la Confédération,
-46
-
-22
-
-RS 220
-
-Transport de voyageurs . L
-
-745.1
-
 des cantons, des communes et des autres collectivités de droit public, ainsi que de
 leurs établissements et services doivent être indemnisées selon les principes généralement admis dans le commerce.
 Art. 41
@@ -1727,6 +1730,12 @@ a.
 
 le voyageur;
 
+23
+
+745.1
+
+Transport de voyageurs
+
 b.
 
 le porteur de la pièce justificative visée à l’art. 24, lors du transport de bagages.
@@ -1740,12 +1749,6 @@ Exercice des droits
 a.
 
 l’entreprise expéditrice;
-
-23
-
-745.1
-
-Transport de voyageurs
 
 b.
 
@@ -1807,7 +1810,14 @@ Prescription de l’action
 
 Elle reprend son cours à compter du jour où l’entreprise rejette la réclamation. Les
 réclamations ultérieures portant sur le même objet ne suspendent pas la prescription.
+
+24
+
+Transport de voyageurs . L
+
 Art. 49
+
+745.1
 
 Responsabilité collective des entreprises
 
@@ -1817,14 +1827,7 @@ parcours.
 2 L’entreprise subséquente qui assume le transport adhère au contrat de transport
 
 avec les droits et obligations qui en découlent.
-
-24
-
-Transport de voyageurs . L
-
 Art. 50
-
-745.1
 
 Droit de gage
 
@@ -1838,10 +1841,10 @@ Section 10
 Responsabilité extracontractuelle
 
 Art. 51
-1 Les art. 40b à 40f de la loi fédérale du 20 décembre 1957 sur les chemins de fer47
+1 Les art. 40b à 40f de la loi fédérale du 20 décembre 1957 sur les chemins de fer48
 
 s’appliquent à la responsabilité extracontractuelle des entreprises concessionnaires.
-2 Les dispositions de la loi du 19 décembre 1958 sur la circulation routière48 rela-
+2 Les dispositions de la loi du 19 décembre 1958 sur la circulation routière49 rela-
 
 tives à la responsabilité civile s’appliquent aux véhicules à moteur.
 
@@ -1862,30 +1865,19 @@ Traitement des données par l’OFT
 1 Dans le cadre de ses activités de surveillance, l’OFT est habilité à collecter les
 
 données nécessaires auprès des entreprises et à les traiter. Les entreprises fournissent
-les données nécessaires à la statistique officielle des transports.49
+les données nécessaires à la statistique officielle des transports.50
 2 L’OFT
 
 peut collecter auprès des personnes concernées les données servant à
-l’établissement d’un permis et les traiter.50
+l’établissement d’un permis et les traiter.51
 
-3 A des fins de planification des transports, l’OFT peut aussi exiger des entreprises
-
-qu’elles collectent et présentent des données relatives aux tronçons. Il peut publier
-ces données, dans la mesure où cette publication est nécessaire pour atteindre les
-objectifs fixés et répond à un intérêt public majeur.
-
-47
 48
 49
-
 50
 
 RS 742.101
 RS 741.01
 Phrase introduite par le ch. I 7 de la LF du 16 mars 2012 sur la deuxième partie de la
-réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
-2013 1603; FF 2011 857).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la deuxième partie de la
 réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
 2013 1603; FF 2011 857).
 
@@ -1895,6 +1887,11 @@ réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619
 
 Transport de voyageurs
 
+3 A des fins de planification des transports, l’OFT peut aussi exiger des entreprises
+
+qu’elles collectent et présentent des données relatives aux tronçons. Il peut publier
+ces données, dans la mesure où cette publication est nécessaire pour atteindre les
+objectifs fixés et répond à un intérêt public majeur.
 4 Après avoir procédé à un examen fondé sur le principe de la proportionnalité,
 
 l’OFT peut publier des données sensibles lorsque celles-ci permettent de tirer des
@@ -1918,7 +1915,7 @@ Traitement des données par les concessionnaires
 1 Pour leurs activités relevant de la concession et de l’autorisation, les entreprises
 
 sont soumises aux art. 16 à 25bis de la loi fédérale du 19 juin 1992 sur la protection
-des données (LPD)51. Si elles agissent selon le droit privé, elles sont assujetties aux
+des données (LPD)52. Si elles agissent selon le droit privé, elles sont assujetties aux
 art. 12 à 15 LPD.
 2 Les entreprises peuvent traiter des données sensibles et des profils de la personna-
 
@@ -1946,6 +1943,22 @@ analysés le jour ouvrable qui suit l’enregistrement.
 4 Après analyse, les signaux vidéo doivent être conservés dans un lieu protégé contre
 
 le vol. Ils doivent être protégés des abus et détruits au plus tard après 100 jours.
+
+51
+
+52
+
+26
+
+Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
+2013 1603; FF 2011 857).
+RS 235.1
+
+Transport de voyageurs . L
+
+745.1
+
 5 Les enregistrements ne peuvent être communiqués qu’aux autorités de poursuite
 
 pénale ou aux autorités devant lesquelles les entreprises portent plainte ou font
@@ -1953,16 +1966,6 @@ valoir des droits.
 6 Le Conseil fédéral règle les modalités, notamment la manière dont les signaux
 
 vidéo doivent être conservés et protégés des abus.
-
-51
-
-26
-
-RS 235.1
-
-Transport de voyageurs . L
-
-745.1
 
 Section 12
 Administration de la justice, dispositions pénales et mesures
@@ -1976,11 +1979,11 @@ Voies de droit
 juridiction civile.
 2 Les autres litiges sont soumis aux dispositions générales sur la procédure adminis-
 
-trative fédérale.52
+trative fédérale.53
 3 Lors de la procédure de recours contre une décision prise en vertu de l’art. 32i, le
 
-grief de l’inopportunité n’est pas recevable.53
-Art. 5754
+grief de l’inopportunité n’est pas recevable.54
+Art. 5755
 
 Contraventions
 
@@ -2007,10 +2010,10 @@ gence, fait usage d’un véhicule sans détenir de titre de transport valable o
 être autrement autorisé.
 4 Est puni, sur plainte, d’une amende quiconque, intentionnellement:
 
-52
 53
-
 54
+
+55
 
 a.
 
@@ -2020,6 +2023,19 @@ véhicule est en marche;
 b.
 
 jette un objet au-dehors d’un véhicule;
+
+RO 2010 3621
+Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la deuxième partie de la réforme des
+chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
+FF 2011 857).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+
+27
+
+745.1
+
+Transport de voyageurs
 
 c.
 
@@ -2042,19 +2058,7 @@ g.
 
 urine ou défèque ailleurs que dans l’installation prévue à cet effet;
 
-RO 2010 3621
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la deuxième partie de la réforme des
-chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
-1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-
-27
-
-745.1
 h.
-
-Transport de voyageurs
 
 mendie alors que les prescriptions d’utilisation l’interdisent.
 
@@ -2062,7 +2066,7 @@ mendie alors que les prescriptions d’utilisation l’interdisent.
 
 Conseil fédéral peut déclarer punissables les infractions aux dispositions
 d’exécution ou aux prescriptions d’utilisation.
-Art. 5855
+Art. 5856
 
 Délits
 
@@ -2077,7 +2081,7 @@ Art. 59
 
 Poursuite d’office
 
-Les infractions prévues par le code pénal56 sont poursuivies d’office lorsqu’elles
+Les infractions prévues par le code pénal57 sont poursuivies d’office lorsqu’elles
 sont commises contre les personnes suivantes dans l’exercice de leurs fonctions:
 a.
 
@@ -2087,40 +2091,29 @@ b.
 
 les personnes qui exécutent une tâche à la place d’un employé visé à la let. a.
 
-Art. 6057
+Art. 6058
 
 Compétence
 
 1 La poursuite et le jugement des contraventions visées à l’art. 57, al. 1 et 2, relèvent
 
-de la compétence de l’OFT.58
+de la compétence de l’OFT.59
 2 La poursuite et le jugement des contraventions visées aux art. 57, al. 3 à 5, et des
 
-délits visés à l’art. 58 relèvent de la compétence des cantons.59
+délits visés à l’art. 58 relèvent de la compétence des cantons.60
 3 La procédure devant l’OFT est régie par la loi fédérale du 22 mars 1974 sur le droit
 
-pénal administratif60.
-Art. 61
-
-Mesures administratives
-
-1 L’OFT et l’autorité concédante peuvent retirer temporairement ou définitivement
-
-les autorisations, les permis et les certificats ou limiter l’étendue de leur validité
-lorsque:
-a.
-55
-
+pénal administratif61.
 56
-57
 
+57
 58
+
 59
 60
 
 28
 
-la présente loi ou ses dispositions d’exécution sont enfreintes;
 Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la deuxième partie de la
 réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619;
 FF 2011 857).
@@ -2132,13 +2125,24 @@ Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
 Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-RS 313.0
 
 Transport de voyageurs . L
 
-b.
+Art. 61
 
 745.1
+
+Mesures administratives
+
+1 L’OFT et l’autorité concédante peuvent retirer temporairement ou définitivement
+
+les autorisations, les permis et les certificats ou limiter l’étendue de leur validité
+lorsque:
+a.
+
+la présente loi ou ses dispositions d’exécution sont enfreintes;
+
+b.
 
 les restrictions ou charges liées à la concession ne sont pas respectées.
 
@@ -2151,10 +2155,10 @@ bénéfice d’une concession ou d’une autorisation selon les art. 6 à 8 qui,
 l’exercice de leurs fonctions, ont donné lieu à plusieurs reprises à des plaintes fondées doivent être relevés de ces fonctions lorsque l’OFT le requiert.
 4 S’il y a lieu de suspecter une contravention visée à l’art. 57, al. 1 et 2, la course des
 
-véhicules concernés peut être subordonnée au dépôt du montant de l’amende présumée.61
+véhicules concernés peut être subordonnée au dépôt du montant de l’amende présumée.62
 5 Les mesures prévues aux al. 1 à 4 peuvent être prises indépendamment de l’ouver-
 
-ture et de l’issue d’une procédure pénale.62
+ture et de l’issue d’une procédure pénale.63
 Art. 62
 
 Obligation de signaler
@@ -2184,36 +2188,35 @@ des objets trouvés dans le périmètre de l’entreprise.
 
 entreprises à déroger temporairement aux dispositions relatives à l’exécution des
 transports.
-Art. 64
-
-Abrogation du droit en vigueur
-
-La loi du 18 juin 1993 sur le transport de voyageurs63 est abrogée.
 
 61
 62
 63
 
+RS 313.0
 Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
 Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
 (RO 2015 3205; FF 2013 6441).
-[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
-annexe ch. 2]
 
 29
 
 745.1
-Art. 65
+Art. 64
 
 Transport de voyageurs
+
+Abrogation du droit en vigueur
+
+La loi du 18 juin 1993 sur le transport de voyageurs64 est abrogée.
+Art. 65
 
 Disposition transitoire
 
 Les membres de conseils d’administration ou d’organes comparables qui ne remplissent pas les conditions prévues à l’art. 29, al. 1, let. e, peuvent rester en fonction
 jusqu’à trois ans après l’entrée en vigueur de la présente loi, sans que l’entreprise
 perde son droit à l’indemnisation.
-Art. 6664
+Art. 6665
 
 Disposition transitoire relative à la modification du 16 mars 2012
 
@@ -2221,14 +2224,17 @@ Le Conseil fédéral soumet à l’assemblée fédérale le premier plafond des 
 selon l’art. 30a dans les six mois qui suivent l’adoption du message sur le prochain
 programme de la législature.
 Date de l’entrée en vigueur: 1er janvier 2010
-Art. 29, al. 1, let. d: 1er janvier 201265
+Art. 29, al. 1, let. d: 1er janvier 201266
 
 64
-
 65
+
+66
 
 30
 
+[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
+annexe ch. 2]
 Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la deuxième partie de la réforme des
 chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
 FF 2011 857).
