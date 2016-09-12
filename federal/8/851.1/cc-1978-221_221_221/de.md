@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/221_221_221"
 title: "Bundesgesetz vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)"
 short: "ZUG"
 lang: "de"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20151101-de-pdf-a.pdf"
+version: "2016-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20160913/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20160913-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für die Unterstützung Bedürftiger
 851.1
 
 (Zuständigkeitsgesetz, ZUG)1
-vom 24. Juni 1977 (Stand am 1. November 2015)
+vom 24. Juni 1977 (Stand am 13. September 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 48 der Bundesverfassung2,
@@ -128,8 +128,7 @@ Natur ist.
 
 2
 
-Fassung gemäss Anhang Ziff. 6 des BG vom 18. März 1994 über die Krankenversicherung, in Kraft seit 1. Jan. 1996 (AS 1995 1328 1367 Art. 1 Abs. 1;
-BBl 1992 I 93).
+Fassung gemäss Anhang Ziff. 6 des BG vom 18. März 1994 über die Krankenversicherung, in Kraft seit 1. Jan. 1996 (AS 1995 1328 1367 Art. 1 Abs. 1; BBl 1992 I 93).
 
 Zuständigkeitsgesetz
 
@@ -461,7 +460,15 @@ seine Einwohner.
 
 stützten gelten die allfälligen Staatsverträge.
 
+2. Kapitel: Familienrechtliche Unterhalts- und Unterstützungsbeiträge
+Art. 25
+1 Für die Geltendmachung von Unterhalts- oder Unterstützungsbeiträgen, die nach
+
+dem Zivilgesetzbuch32 auf das Gemeinwesen übergegangen sind, ist der Wohnkan-
+
 31
+
+32
 
 8
 
@@ -472,16 +479,13 @@ Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Z
 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359
 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Die Heimschaffung ist im BG vom
 16. Dez. 2005 über die Ausländerinnen und Ausländer (SR 142.20) nicht mehr vorgesehen.
+SR 210
 
 Zuständigkeitsgesetz
 
 851.1
 
-2. Kapitel: Familienrechtliche Unterhalts- und Unterstützungsbeiträge
-Art. 25
-1 Für die Geltendmachung von Unterhalts- oder Unterstützungsbeiträgen, die nach
-
-dem Zivilgesetzbuch32 auf das Gemeinwesen übergegangen sind, ist der Wohnkanton zuständig, bei Ausländern ohne Wohnsitz in der Schweiz der unterstützende
+ton zuständig, bei Ausländern ohne Wohnsitz in der Schweiz der unterstützende
 Aufenthaltskanton.33
 2 Der Heimatkanton ist dafür zuständig, wenn er dem Aufenthaltskanton die Kosten
 
@@ -510,14 +514,18 @@ Recht des unterstützenden Kantons, und dessen Behörden und Gerichte sind zust�
 der Wohnkanton den entsprechenden Anteil aus den eingenommenen Beiträgen.36
 Art. 2737
 
-32
+4. Kapitel: Richtigstellung
+Art. 28
+1 Ein beteiligter Kanton kann eine Richtigstellung verlangen, wenn ein Unterstüt-
+
+zungsfall offensichtlich unrichtig geregelt oder beurteilt worden ist.
+
 33
 34
 35
 36
 37
 
-SR 210
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
@@ -535,11 +543,6 @@ Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990, mit Wirkung seit 1. Juli 1992
 
 Unterstützung bedürftiger Personen in der Schweiz
 
-4. Kapitel: Richtigstellung
-Art. 28
-1 Ein beteiligter Kanton kann eine Richtigstellung verlangen, wenn ein Unterstüt-
-
-zungsfall offensichtlich unrichtig geregelt oder beurteilt worden ist.
 2 Der Aufenthaltskanton und der Heimatkanton können vom bisherigen Wohnkanton
 
 Richtigstellung im Sinne von Artikel 10 Absatz 2 verlangen, wenn Behörden des
@@ -575,6 +578,13 @@ In den übrigen Fällen
 von Unterstützungskosten verlangt, zeigt diesem den Unterstützungsfall binnen
 60 Tagen an. In begründeten Fällen läuft die Frist längstens ein Jahr. Für später
 gemeldete Unterstützungsfälle besteht keine Ersatzpflicht.39
+2 Die Anzeigefrist beginnt, sobald die zuständige Fürsorgebehörde die Unterstützung
+
+beschliesst oder der Wohnkanton vom Aufenthaltskanton eine Anzeige nach Artikel
+30 erhalten hat.
+3 Die Unterstützungsanzeige muss die Angaben enthalten, die für den Heimatkanton
+
+zur Feststellung seiner Kostenersatzpflicht nötig sind.
 
 38
 39
@@ -590,33 +600,26 @@ Zuständigkeitsgesetz
 
 851.1
 
-2 Die Anzeigefrist beginnt, sobald die zuständige Fürsorgebehörde die Unterstützung
-
-beschliesst oder der Wohnkanton vom Aufenthaltskanton eine Anzeige nach Artikel
-30 erhalten hat.
-3 Die Unterstützungsanzeige muss die Angaben enthalten, die für den Heimatkanton
-
-zur Feststellung seiner Kostenersatzpflicht nötig sind.
 4 Muss die Unterstützung nach einem Unterbruch von weniger als einem Jahr wie-
 
-deraufgenommen werden, so ist keine neue Anzeige erforderlich.
+deraufgenommen werden, so ist keine neue Anzeige erforderlich.40
 
 3. Kapitel: Abrechnung
 Art. 32
 1 Der anspruchsberechtigte Kanton stellt dem rückerstattungspflichtigen Kanton in
 
-der Regel binnen 60 Tagen nach Ablauf jedes Quartals für die geschuldeten Unterstützungskosten gesamthaft Rechnung.40
+der Regel binnen 60 Tagen nach Ablauf jedes Quartals für die geschuldeten Unterstützungskosten gesamthaft Rechnung.41
 2 Für jeden Unterstützungsfall ist eine gesonderte Aufstellung der Ausgaben und
 
 Einnahmen beizulegen.
 3 In Hausgemeinschaft lebende Ehegatten, eingetragene Partnerinnen oder Partner
 
 und minderjährige Kinder mit gleichem Unterstützungswohnsitz sind rechnerisch als
-ein Unterstützungsfall zu behandeln.41
+ein Unterstützungsfall zu behandeln.42
 4 Der rückerstattungspflichtige Kanton begleicht die Rechnung binnen Monatsfrist,
 
 ungeachtet eines Rückgriffs auf das nach kantonalem Recht unterstützungspflichtige
-Gemeinwesen.42
+Gemeinwesen.43
 
 4. Kapitel: Rechtspflege
 Art. 33
@@ -630,11 +633,21 @@ Abrechnungen nicht anerkennt, so muss er binnen 30 Tagen beim fordernden Kanton 
 
 Einsprachefrist beginnt mit dem Empfang der Unterstützungsanzeige, der
 Abrechnung oder des Begehrens auf Richtigstellung.
+Art. 34
+
+Beschluss und Beschwerde
+
+1 Anerkennt der fordernde Kanton die Einsprache nicht und wird diese nicht zurück-
+
+gezogen, so muss er sie unter Angabe der Gründe und ausdrücklicher Anrufung dieses Artikels abweisen.
 
 40
 41
 42
+43
 
+Die Berichtigung der RedK der BVers vom 31. Aug. 2016, veröffentlicht am
+13. Sept. 2016 betrifft nur den italienischen Text (AS 2016 3171).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
 Fassung gemäss Anhang Ziff. 33 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
@@ -644,19 +657,16 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 11
 
 851.1
-Art. 34
 
 Unterstützung bedürftiger Personen in der Schweiz
 
-Beschluss und Beschwerde
+2 Der
 
-1 Anerkennt der fordernde Kanton die Einsprache nicht und wird diese nicht zurück-
-
-gezogen, so muss er sie unter Angabe der Gründe und ausdrücklicher Anrufung dieses Artikels abweisen.
-2 Der Abweisungsbeschluss wird rechtskräftig, wenn der einsprechende Kanton
+Abweisungsbeschluss wird rechtskräftig, wenn der einsprechende Kanton
 nicht binnen 30 Tagen nach dem Empfang bei der zuständigen richterlichen Behörde
-des Kantons Beschwerde erhebt.43
-3 …44
+des Kantons Beschwerde erhebt.44
+
+3 …45
 
 6. Titel: Schlussbestimmungen
 Art. 35
@@ -676,27 +686,37 @@ Art. 36
 Aufhebung von Erlassen
 
 Es werden aufgehoben:
+1.
 
-43
+das Bundesgesetz vom 22. Juni 187546 über die Kosten der Verpflegung erkrankter und der Beerdigung verstorbener armer Angehöriger anderer Kantone;
+
+2.
+
+das Konkordat vom 25. Mai 195947 über die wohnörtliche Unterstützung;
+
+3.
+
+die Verwaltungsvereinbarung vom 17. Mai 196348 über die Unterstützung
+von Doppelbürgern.
+
+Art. 37
+
+Übergangsbestimmungen
+
+1 Tatsachen, die für den Wohnsitz erheblich sind, bleiben massgebend, auch wenn
+
+sie vor dem Inkrafttreten dieses Gesetzes eingetreten sind.
+2 Für Unterstützungsfälle, die beim Inkrafttreten dieses Gesetzes als Konkordatsfälle
+
+hängig sind, ist keine neue Unterstützungsanzeige erforderlich.
+
 44
 45
 46
 47
+48
 
 12
-
-1.
-
-das Bundesgesetz vom 22. Juni 187545 über die Kosten der Verpflegung erkrankter und der Beerdigung verstorbener armer Angehöriger anderer Kantone;
-
-2.
-
-das Konkordat vom 25. Mai 195946 über die wohnörtliche Unterstützung;
-
-3.
-
-die Verwaltungsvereinbarung vom 17. Mai 196347 über die Unterstützung
-von Doppelbürgern.
 
 Fassung gemäss Anhang Ziff. 119 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -708,28 +728,18 @@ mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Zuständigkeitsgesetz
 
-Art. 37
+Art. 38
 
 851.1
-
-Übergangsbestimmungen
-
-1 Tatsachen, die für den Wohnsitz erheblich sind, bleiben massgebend, auch wenn
-
-sie vor dem Inkrafttreten dieses Gesetzes eingetreten sind.
-2 Für Unterstützungsfälle, die beim Inkrafttreten dieses Gesetzes als Konkordatsfälle
-
-hängig sind, ist keine neue Unterstützungsanzeige erforderlich.
-Art. 38
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 197948
+Datum des Inkrafttretens: 1. Januar 197949
 
-48
+49
 
 BRB vom 16. Jan. 1978
 

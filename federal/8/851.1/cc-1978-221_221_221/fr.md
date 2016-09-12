@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/221_221_221"
 title: "Loi fédérale du 24 juin 1977 sur la compétence en matière d'assistance des personnes dans le besoin (Loi fédérale en matière d'assistance, LAS)"
 short: "LAS"
 lang: "fr"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20151101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20151101-fr-pdf-a.pdf"
+version: "2016-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20160913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20160913-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+851.1
 Loi fédérale
 sur la compétence en matière d’assistance
 des personnes dans le besoin
-
-851.1
-
 (Loi fédérale en matière d’assistance, LAS)1
-du 24 juin 1977 (Etat le 1er novembre 2015)
+du 24 juin 1977 (Etat le 13 septembre 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 48 de la constitution2,
@@ -60,7 +58,7 @@ l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 25
 
 851.1
 
-Personnes séjournant en Suisse
+Assistance des personnes dans le besoin séjournant en Suisse
 
 Chapitre 2
 
@@ -192,7 +190,7 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1
 
 851.1
 
-Personnes séjournant en Suisse
+Assistance des personnes dans le besoin séjournant en Suisse
 
 3 Il a un domicile d’assistance indépendant:
 
@@ -336,7 +334,7 @@ Anciennement al. 2.
 851.1
 Art. 13
 
-Personnes séjournant en Suisse
+Assistance des personnes dans le besoin séjournant en Suisse
 
 Cas d’urgence
 
@@ -469,7 +467,7 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1
 851.1
 Art. 21
 
-Personnes séjournant en Suisse
+Assistance des personnes dans le besoin séjournant en Suisse
 
 Etrangers non domiciliés en Suisse
 
@@ -596,7 +594,7 @@ FF 1990 I 46).
 
 Chapitre 4
 
-Personnes séjournant en Suisse
+Assistance des personnes dans le besoin séjournant en Suisse
 
 Rectification
 
@@ -670,7 +668,7 @@ un avis selon l’art. 30.
 déterminer son obligation de rembourser les frais.
 4 Un nouvel avis n’est pas nécessaire lorsque des prestations doivent être allouées
 
-après une interruption de moins d’un an.
+après une interruption de moins d’un an.38
 
 Chapitre 3
 
@@ -679,15 +677,15 @@ Comptes
 Art. 32
 1 En principe, dans les 60 jours qui suivent la fin de chaque trimestre civil, le canton
 
-créancier présente au canton débiteur un compte global des frais à rembourser.38
+créancier présente au canton débiteur un compte global des frais à rembourser.39
 2 Il y joint pour chaque cas un état des dépenses et des recettes.
 3 Les conjoints ou partenaires enregistrés et les enfants mineurs qui vivent en com-
 
 munauté domestique et ont le même domicile d’assistance doivent être traités sur le
-plan comptable comme un seul cas d’assistance.39
+plan comptable comme un seul cas d’assistance.40
 4 Le canton débiteur règle le compte dans le délai d’un mois, indépendamment d’un
 
-recours contre la collectivité publique tenue à l’assistance en vertu du droit cantonal.40
+recours contre la collectivité publique tenue à l’assistance en vertu du droit cantonal.41
 Art. 33
 
 Opposition
@@ -711,7 +709,10 @@ au présent article.
 38
 39
 40
+41
 
+Erratum de la CdR de l’Ass. féd. du 31 août 2016, publié le 13 sept. 2016, ne concerne
+que le texte italien (RO 2016 3171).
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
 (RO 1991 1328; FF 1990 I 46).
 Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
@@ -723,12 +724,12 @@ Introduit par le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil.
 
 851.1
 
-Personnes séjournant en Suisse
+Assistance des personnes dans le besoin séjournant en Suisse
 
 2 La décision de rejet entre en force si le canton opposant ne recourt pas dans les
 30 jours qui suivent la notification auprès de l’autorité judiciaire compétente du
-canton qui a statué.41
-3 …42
+canton qui a statué.42
+3 …43
 
 Titre 6
 
@@ -752,15 +753,15 @@ Sont abrogés:
 1.
 
 la loi fédérale du 22 juin 1875 concernant les frais d’entretien et de sépulture
-des ressortissants pauvres d’autres cantons43;
+des ressortissants pauvres d’autres cantons44;
 
 2.
 
-le concordat du 25 mai 1959 sur l’assistance au lieu de domicile44;
+le concordat du 25 mai 1959 sur l’assistance au lieu de domicile45;
 
 3.
 
-la convention administrative du 17 mai 1963 relative aux assistés ressortissants de plusieurs cantons45.
+la convention administrative du 17 mai 1963 relative aux assistés ressortissants de plusieurs cantons46.
 
 Art. 37
 
@@ -773,11 +774,11 @@ sont produits avant l’entrée en vigueur de la présente loi.
 
 qui sont pendants au moment de l’entrée en vigueur de la présente loi.
 
-41
 42
 43
 44
 45
+46
 
 12
 
@@ -790,26 +791,3 @@ Abrogé par le ch. 119 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec 
 [RO 1963 1223, 1964 367 716, 1965 16 860 959, 1966 1674]
 
 LF en matière d’assistance
-
-Art. 38
-
-851.1
-
-Référendum et entrée en vigueur
-
-1 La présente loi est soumise au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er janvier 197946
-
-46
-
-ACF du 16 janv. 1978
-
-13
-
-851.1
-
-14
-
-Personnes séjournant en Suisse
