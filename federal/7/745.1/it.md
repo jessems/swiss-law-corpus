@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Legge federale del 20 marzo 2009 sul trasporto di viaggiatori (Legge sul trasporto di viaggiatori, LTV)"
 short: "LTV"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20160101-it-pdf-a.pdf"
+version: "2016-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20160913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20160913-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasporto di viaggiatori
 745.1
 
 (Legge sul trasporto di viaggiatori, LTV)
-del 20 marzo 20091 (Stato 1° gennaio 2016)
+del 20 marzo 20091 (Stato 13 settembre 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 87, 92, 95 capoverso 1 e 122 della Costituzione federale2;
@@ -70,8 +70,7 @@ FF 2007 2457
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3205; FF 2013 6175).
 6
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 1
 
@@ -194,9 +193,6 @@ dell’autorizzazione prevista dal diritto cantonale per l’uso della via pubbl
 della posa degli impianti elettrici.
 2 L’impresa deve dimostrare che:
 
-8
-9
-
 a.
 
 l’offerta di trasporto nel traffico interno oggetto della richiesta di concessione o di autorizzazione è realizzabile in modo adeguato ed economicamente sostenibile;
@@ -211,18 +207,19 @@ c.
 
 rispetta le norme del diritto del lavoro e garantisce condizioni di lavoro
 equivalenti a quelle usuali nel settore.
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
+
+3 L’UFT può ritirare la concessione o l’autorizzazione se l’impresa:
+8
+9
+
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 3
 
 745.1
 
 Trasporto di viaggiatori
-
-3 L’UFT può ritirare la concessione o l’autorizzazione se l’impresa:
 
 a.
 
@@ -447,12 +444,12 @@ esigenze organizzative.
 3 Le convenzioni sul trasporto diretto e sulla responsabilità possono tener conto degli
 
 interessi particolari di singole imprese soltanto per quanto non pregiudichino gli
+
 15
 
 6
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 L sul trasporto di viaggiatori
 
@@ -582,24 +579,7 @@ egli stesso.
 6 I titoli di trasporto adoperati abusivamente possono essere ritirati.
 7 È fatto salvo il perseguimento penale.
 
-17
-18
-19
-
-8
-
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
-delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-
-L sul trasporto di viaggiatori
-
 Art. 20a20
-
-745.1
 
 Sistemi d’informazione sui viaggiatori senza titolo di trasporto
 valido
@@ -607,6 +587,22 @@ valido
 1 Le imprese titolari di una concessione possono gestire sistemi d’informazione allo
 
 scopo di:
+17
+18
+19
+20
+
+8
+
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205;
+FF 2013 6175).
+
+L sul trasporto di viaggiatori
+
 a.
 
 riscuotere supplementi dai viaggiatori senza titolo di trasporto valido;
@@ -618,6 +614,8 @@ maggiorare il supplemento in caso di recidiva entro due anni;
 c.
 
 sporgere querela per uso di un veicolo senza titolo di trasporto valido.
+
+745.1
 
 2 Possono trattare i seguenti dati nei sistemi d’informazione:
 
@@ -670,8 +668,6 @@ all’associazione di categoria.
 
 6 Il Consiglio federale disciplina in particolare:
 
-20
-
 a.
 
 le modalità dell’accesso mediante procedura di richiamo;
@@ -688,15 +684,6 @@ d.
 
 i termini per la cancellazione e la distruzione dei dati.
 
-Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205;
-FF 2013 6175).
-
-9
-
-745.1
-
-Trasporto di viaggiatori
-
 Art. 21
 
 Responsabilità dell’impresa in virtù del contratto di trasporto
@@ -707,6 +694,13 @@ di viaggiatori
 quando, a causa di un’inosservanza dell’orario, il viaggiatore perde l’ultima coincidenza prevista dall’orario.
 2 Il Consiglio federale può stabilire che ai viaggiatori che perdono una coincidenza
 diversa dall’ultima prevista dall’orario l’impresa deve offrire il viaggio di ritorno
+
+9
+
+745.1
+
+Trasporto di viaggiatori
+
 gratuito o la continuazione del viaggio lungo un altro percorso senza spese supplementari.
 3 L’impresa è liberata da questa responsabilità nella misura in cui provi che il danno
 
@@ -754,6 +748,12 @@ riconsegnarlo dietro prova del diritto di ritirarlo.
 2 Il contratto è concluso non appena l’impresa ha accettato il bagaglio per il tra-
 
 sporto.
+3 Di regola, i bagagli sono trasportati soltanto dietro presentazione di un titolo di tra-
+
+sporto valido. Le tariffe possono tuttavia prevedere la possibilità di trasportare
+bagagli anche senza presentazione di un titolo di trasporto valido; in questo caso il
+prezzo può essere maggiorato.
+
 21
 
 10
@@ -763,14 +763,9 @@ Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 201
 
 L sul trasporto di viaggiatori
 
-745.1
-
-3 Di regola, i bagagli sono trasportati soltanto dietro presentazione di un titolo di tra-
-
-sporto valido. Le tariffe possono tuttavia prevedere la possibilità di trasportare
-bagagli anche senza presentazione di un titolo di trasporto valido; in questo caso il
-prezzo può essere maggiorato.
 Art. 25
+
+745.1
 
 Obblighi accessori del mittente
 
@@ -884,6 +879,7 @@ amministrativa coinvolta in tale procedura.
 2 La Confederazione può accordare agevolazioni alle imprese a traffico ridotto e alle
 
 imprese straniere con poche linee in Svizzera.
+
 22
 23
 24
@@ -896,12 +892,10 @@ Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della 
 delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
 delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 Abrogato dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
 ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 L sul trasporto di viaggiatori
 
@@ -1485,6 +1479,7 @@ Presentazione dei risultati conseguiti nei singoli settori
 
 dei suoi ricavi53 e delle prestazioni finanziarie della Confederazione e dei Cantoni
 risponde essa stessa del suo disavanzo. Essa lo riporta nel nuovo esercizio.
+
 49
 50
 51
@@ -1499,8 +1494,7 @@ Abrogato dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma d
 ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 RS 742.101
 RS 220
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 L sul trasporto di viaggiatori
 
@@ -1521,8 +1515,8 @@ superano i costi globali di tale settore, l’impresa può disporre liberamente 
 disavanzi futuri dello stesso settore. Se cessa la sua attività nel settore concessionario, l’impresa deve sciogliere l’accantonamento.
 Art. 37
 
-Verifica nell’ottica del diritto dei sussidi da parte dell’autorità
-di vigilanza
+Verifica nell’ottica del diritto dei sussidi da parte dell’autorità di
+vigilanza
 
 1 I conti e i bilanci devono essere chiusi alla fine dell’anno di esercizio. Le imprese
 
@@ -1538,7 +1532,7 @@ nell’ottica del diritto dei sussidi.
 4 Oltre alla verifica dei conti nell’ottica del diritto dei sussidi, l’UFT può effettuare
 
 verifiche più approfondite presso le imprese di trasporto. Se necessario, l’UFT può
-prendere visione di tutta la gestione dell’impresa.
+prendere visione di tutta la gestione dell’impresa.56
 Art. 38
 
 Controversie
@@ -1553,11 +1547,12 @@ risolta con decisione passata in giudicato.
 
 54
 55
+56
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+La correzione della CdR dell’AF del 31 ago. 2016, pubblicata il 13 set. 2016 concerne
+soltanto il testo tedesco (RU 2016 3169).
 
 21
 
@@ -1568,7 +1563,7 @@ Trasporto di viaggiatori
 
 Ufficio di revisione
 
-Indipendentemente dalla sua forma giuridica, l’impresa designa un ufficio di revisione secondo le disposizioni del Codice delle obbligazioni56 sull’ufficio di revisione della società anonima.
+Indipendentemente dalla sua forma giuridica, l’impresa designa un ufficio di revisione secondo le disposizioni del Codice delle obbligazioni57 sull’ufficio di revisione della società anonima.
 
 Sezione 8:
 Prestazioni particolari a favore di amministrazioni pubbliche
@@ -1611,7 +1606,7 @@ Sono nulle le disposizioni tariffali e le convenzioni tra l’impresa e gli uten
 escludono anticipatamente, del tutto o in parte, la responsabilità dell’impresa o che
 attribuiscono l’onere della prova all’utente. Per il rimanente, il contratto di trasporto
 rimane valido.
-56
+57
 
 22
 
@@ -1736,31 +1731,30 @@ si trova in possesso dell’impresa o di un terzo al quale può chiederne la res
 Sezione 10: Responsabilità extracontrattuale
 Art. 51
 1 La responsabilità extracontrattuale delle imprese titolari di una concessione è retta
-dagli articoli 40b–40f della legge federale del 20 dicembre 195757 sulle ferrovie.
+dagli articoli 40b–40f della legge federale del 20 dicembre 195758 sulle ferrovie.
 2 Ai veicoli a motore si applicano le disposizioni sulla responsabilità della legge
 
-federale del 19 dicembre 195858 sulla circolazione stradale.
+federale del 19 dicembre 195859 sulla circolazione stradale.
 
 Sezione 11: Vigilanza
 Art. 52
 
 Autorità di vigilanza
 
-Il trasporto pubblico di viaggiatori59 sottostà alla vigilanza dell’UFT. Esso può
+Il trasporto pubblico di viaggiatori60 sottostà alla vigilanza dell’UFT. Esso può
 abrogare le decisioni e le istruzioni di organi o servizi delle imprese o a impedirne
 l’applicazione se infrangono la presente legge, la concessione, l’autorizzazione o
 accordi internazionali oppure ledono importanti interessi nazionali.
 
-57
 58
 59
+60
 
 24
 
 RS 742.101
 RS 741.01
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 L sul trasporto di viaggiatori
 
@@ -1773,10 +1767,10 @@ Trattamento di dati da parte dell’UFT
 1 Nell’ambito della sua attività di vigilanza, l’UFT è autorizzato a rilevare i dati
 
 necessari presso le imprese e a elaborarli. Le imprese forniscono i dati necessari per
-la statistica ufficiale dei trasporti.60
+la statistica ufficiale dei trasporti.61
 2 L’UFT può raccogliere i dati che servono per allestire una licenza presso le per-
 
-sone interessate e trattarli ulteriormente.61
+sone interessate e trattarli ulteriormente.62
 3 Ai fini della pianificazione dei trasporti, l’UFT può chiedere alle imprese di rile-
 
 vare e trasmettergli dati relativi alle tratte. Può divulgarli nella misura necessaria per
@@ -1802,7 +1796,7 @@ Trattamento di dati da parte delle imprese
 
 1 Per le loro attività che rientrano nella concessione o nell’autorizzazione, le imprese
 
-sottostanno agli articoli 16–25bis della legge federale del 19 giugno 199262 sulla
+sottostanno agli articoli 16–25bis della legge federale del 19 giugno 199263 sulla
 protezione dei dati (LPD). Se agiscono secondo il diritto privato, sottostanno invece
 agli articoli 12–15 LPD.
 2 Le imprese possono trattare dati personali degni di particolare protezione e profili
@@ -1821,9 +1815,9 @@ Videosorveglianza
 
 installare una videosorveglianza.
 
-60
 61
 62
+63
 
 Per. introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
 ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
@@ -1870,8 +1864,8 @@ civile.
 strativa federale.
 3 Nella procedura di ricorso contro le decisioni prese conformemente all’articolo 32i
 
-non può essere invocata l’inadeguatezza.63
-Art. 5764
+non può essere invocata l’inadeguatezza.64
+Art. 5765
 
 Contravvenzioni
 
@@ -1895,8 +1889,8 @@ comminatoria della pena prevista dal presente articolo.
 3 A querela di parte, è punito con la multa chiunque, intenzionalmente o per negli-
 
 genza, utilizza un veicolo senza un titolo di trasporto valido o un’altra autorizzazione.
-63
 64
+65
 
 26
 
@@ -1948,7 +1942,7 @@ chiede l’elemosina contravvenendo alle prescrizioni sull’uso.
 
 Consiglio federale può dichiarare punibili le violazioni delle disposizioni
 d’esecuzione o delle prescrizioni sull’uso.
-Art. 5865
+Art. 5866
 
 Delitti
 
@@ -1958,12 +1952,12 @@ violando le prescrizioni di cui all’articolo 55 è punito con una pena detenti
 tre anni o con una pena pecuniaria.
 2 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 ali-
 
-quote giornaliere.66
+quote giornaliere.67
 Art. 59
 
 Perseguimento d’ufficio
 
-I reati previsti dal Codice penale67 sono perseguiti d’ufficio se sono commessi
+I reati previsti dal Codice penale68 sono perseguiti d’ufficio se sono commessi
 contro le seguenti persone durante il loro servizio:
 a.
 
@@ -1974,19 +1968,19 @@ b.
 
 le persone incaricate di un compito in luogo degli impiegati di cui alla lettera a.
 
-Art. 6068
+Art. 6069
 
 Competenze
 
 1 Il perseguimento e il giudizio delle contravvenzioni di cui all’articolo 57 capo-
 
-versi 1 e 2 competono all’UFT.69
+versi 1 e 2 competono all’UFT.70
 
-65
 66
 67
 68
 69
+70
 
 Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
 delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
@@ -2006,8 +2000,8 @@ Trasporto di viaggiatori
 
 2 Il perseguimento e il giudizio delle contravvenzioni di cui all’articolo 57 capo-
 
-versi 3–5 e dei delitti di cui all’articolo 58 competono ai Cantoni.70
-3 La procedura dinanzi all’UFT è retta dalla legge federale del 22 marzo 197471 sul
+versi 3–5 e dei delitti di cui all’articolo 58 competono ai Cantoni.71
+3 La procedura dinanzi all’UFT è retta dalla legge federale del 22 marzo 197472 sul
 
 diritto penale amministrativo.
 Art. 61
@@ -2037,10 +2031,10 @@ fondati devono essere destituiti da tali funzioni.
 4 Se vi è il sospetto che sia stata commessa una contravvenzione di cui all’arti-
 
 colo 57 capoverso 1 o 2, la corsa dei veicoli in questione può essere subordinata al
-deposito di una somma pari alla multa presumibilmente inflitta.72
+deposito di una somma pari alla multa presumibilmente inflitta.73
 5 Le misure di cui ai capoversi 1–4 possono essere prese indipendentemente dal-
 
-l’avvio e dall’esito di un procedimento penale.73
+l’avvio e dall’esito di un procedimento penale.74
 Art. 62
 
 Obbligo di notifica
@@ -2058,10 +2052,10 @@ particolari concernenti i contratti di trasporto.
 2 Il Consiglio federale stabilisce le tasse da riscuotere per l’esecuzione della presente
 legge.
 
-70
 71
 72
 73
+74
 
 28
 
@@ -2088,7 +2082,7 @@ Art. 64
 
 Diritto previgente: abrogazione
 
-La legge del 18 giugno 199374 sul trasporto viaggiatori è abrogata.
+La legge del 18 giugno 199375 sul trasporto viaggiatori è abrogata.
 Art. 65
 
 Disposizione transitoria
@@ -2097,7 +2091,7 @@ I consigli di amministrazione o i membri di organi analoghi che non adempiono le
 condizioni di cui all’articolo 29 capoverso 1 lettera e possono rimanere in carica fino
 a tre anni dopo l’entrata in vigore della presente legge, senza che l’impresa perda il
 diritto alle indennità.
-Art. 6675
+Art. 6676
 
 Disposizione transitoria della modifica del 16 marzo 2012
 
@@ -2105,11 +2099,11 @@ Il Consiglio federale sottopone all’Assemblea federale il primo limite di spes
 secondo l’articolo 30a entro sei mesi dall’adozione del messaggio sul prossimo
 programma di legislatura.
 Data dell’entrata in vigore: 1° gennaio 2010
-L’art. 29 cpv. 1 lett. d entra in vigore il 1° gennaio 201276
+L’art. 29 cpv. 1 lett. d entra in vigore il 1° gennaio 201277
 
-74
 75
 76
+77
 
 [RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2]
 Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
