@@ -1,0 +1,892 @@
+---
+jurisdiction: "TI"
+number: "415.130"
+title: "Decreto esecutivo sulle professioni insegnate nelle scuole professionali nell’anno scolastico 2016/2017"
+lang: "it"
+version: "2016-09-14"
+source: "https://www.lexfind.ch/tolv/131734/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23443"
+format: "pdf"
+---
+
+5.2.2.1.2
+Decreto esecutivo
+sulle professioni insegnate nelle scuole professionali nell’anno
+scolastico 2016/2017
+(del 14 settembre 2016)
+IL CONSIGLIO DI STATO
+DELLA REPUBBLICA E CANTONE TICINO
+visto l’art. 7 del Regolamento delle scuole professionali del 1° luglio 2015
+richiamate le offerte formative riconosciute che portano al conseguimento di un certificato federale
+di formazione pratica (CFP), di un attestato federale di capacità (AFC) con o senza maturità
+professionale o di un diploma di scuola specializzata superiore
+ritenuto che nelle professioni dove non vi è un’adeguata offerta di scuole professionali, la
+scolarizzazione delle persone in formazione avviene fuori cantone in applicazione dell’Accordo
+sulle scuole professionali di base del 22 giugno 2006;decreta:
+visto l’art. 7 del Regolamento delle scuole professionali del 1° luglio 2015
+richiamate le offerte formative riconosciute che portano al conseguimento di un certificato federale
+di formazione pratica (CFP), di un attestato federale di capacità (AFC) con o senza maturità
+professionale o di un diploma di scuola specializzata superiore
+ritenuto che nelle professioni dove non vi è un’adeguata offerta di scuole professionali, la
+scolarizzazione delle persone in formazione avviene fuori cantone in applicazione dell’Accordo
+sulle scuole professionali di base del 22 giugno 2006;
+decreta:
+Centri professionali tecnici (CPT)
+1Le professioni insegnate alle Scuole professionali artigianali e industriali (SPAI)
+Art. 1
+tecniche presso i CPT sono le seguenti:
+PROFESSIONE
+
+CPT
+CPT
+CPT
+CPT
+CPT
+Bellinzona Biasca Locarno Lugano- Mendrisio
+Trevano
+X
+
+ADDETTO/A
+ALL’INFORMATICA CFP
+ADDETTO/A ALLA
+COSTRUZIONE DI BINARI
+CFP
+ADDETTO/A ALLA
+COSTRUZIONE STRADALE
+CFP
+ADDETTO/A ALLA
+X
+LAVORAZIONE DEL LEGNO
+CFP
+ADDETTO/A ALLA LOGISTICA X
+CFP
+ADDETTO/A ALLA TECNICA
+DELLA COSTRUZIONE CFP
+(IMPIANTI SANITARI)
+ADDETTO/A ALLA TECNICA
+DELLA COSTRUZIONE CFP
+(RISCALDAMENTI)
+ADDETTO/A ALLA TECNICA X
+DELLA COSTRUZIONE CFP
+(LATTONERIA)
+ADDETTO/A ALLA TECNICA X
+DELLA COSTRUZIONE CFP
+(VENTILAZIONE)
+ADDETTO/A ALLE
+POLICOSTRUZIONI CFP
+
+X
+
+X
+
+X
+
+X
+
+X
+
+PROFESSIONE
+
+CPT
+CPT
+CPT
+CPT
+CPT
+Bellinzona Biasca Locarno Lugano- Mendrisio
+Trevano
+ADDETTO/A D’ALBERGO CFP
+X
+ADDETTO/A D’ECONOMIA
+X
+DOMESTICA CFP
+ADDETTO/A DEL
+X
+PNEUMATICO CFP
+ADDETTO/A DI CUCINA CFP
+X
+ADDETTO/A DI MACELLERIA
+X
+CFP
+ADDETTO/A DI
+X
+RISTORAZIONE CFP
+ADDETTO/A
+X
+INSTALLATORE/TRICE DI
+SISTEMI DI
+REFRIGERAZIONE CFP
+ADDETTO/A
+X
+OPERATORE/TRICE DI
+EDIFICI E INFRASTRUTTURE
+CFP
+AGENTE TECNICO/A DI
+X
+MATERIE SINTETICHE AFC
+AIUTO GESSATORE/TRICE
+X
+CFP
+AIUTO MECCANICO/A CFP
+X
+AIUTO
+X
+METALCOSTRUTTORE/
+TRICE CFP
+AIUTO MURATORE/TRICE
+X
+CFP
+AIUTO PIASTRELLISTA CFP X
+AIUTO PITTORE/TRICE CFP
+X
+ARTIGIANO/A DEL CUOIO
+X
+E DEI TESSILI AFC
+ASSISTENTE ALLA STAMPA X
+E ALL’ALLESTIMENTO CFP
+ASSISTENTE DI
+X
+MANUTENZIONE PER
+AUTOMOBILI CFP
+ASSISTENTE
+X
+VERNICIATORE/TRICE CFP
+AUTISTA DI VEICOLI
+X
+PESANTI AFC
+CARPENTIERE/A AFC
+X
+CARROZZIERE/A
+X
+LATTONIERE/A AFC
+CARROZZIERE/A
+X
+VERNICIATORE/TRICE AFC
+COSTRUTTORE/TRICE DI
+X
+IMPIANTI DI VENTILAZIONE
+AFC
+COSTRUTTORE/TRICE
+X
+D’IMPIANTI E APPARECCHI
+AFC
+COSTRUTTORE/TRICE
+X
+NAUTICO/A AFC
+COSTRUTTORE/TRICE DI
+BINARI AFC
+
+X
+
+PROFESSIONE
+
+CPT
+CPT
+CPT
+CPT
+CPT
+Bellinzona Biasca Locarno Lugano- Mendrisio
+Trevano
+X
+
+COSTRUTTORE/TRICE
+STRADALE AFC
+CUOCO/A AFC
+CUOCO/A IN DIETETICA AFC
+DISEGNATORE/TRICE AFC
+(ARCHITETTURA)
+DISEGNATORE/TRICE AFC
+(INGEGNERIA CIVILE)
+DISEGNATORE/TRICE AFC
+(PIANIFICAZIONE DEL
+TERRITORIO)
+DISEGNATORE/TRICEX
+METALCOSTRUTTORE/TRIC
+E AFC
+ELETTRICISTA DI
+MONTAGGIO AFC
+ELETTRICISTA PER RETI
+DI DISTRIBUZIONE AFC
+ELETTRONICO/A AFC
+ELETTRONICO/A
+MULTIMEDIALE AFC
+FABBRO/A DI VEICOLI AFC
+X
+FALEGNAME AFC
+X
+FALEGNAME CFP
+X
+GEOMATICO/A AFC
+GESSATORE/TRICECOSTRUTTORE/TRICE A
+SECCO AFC
+IMPIEGATO/A D’ALBERGO
+AFC
+IMPIEGATO/A D’ECONOMIA
+DOMESTICA AFC
+IMPIEGATO/A DI
+GASTRONOMIA
+STANDARDIZZATA AFC
+IMPIEGATO/A
+DI
+RISTORAZIONE AFC
+IMPIEGATO/A IN LOGISTICA X
+AFC
+INFORMATICO/A AFC
+INSTALLATORE/TRICE DI
+RISCALDAMENTI AFC
+INSTALLATORE/TRICE DI
+SISTEMI DI
+REFRIGERAZIONE AFC
+INSTALLATORE/TRICE
+D’IMPIANTI SANITARI AFC
+INSTALLATORE/TRICE
+ELETTRICISTA AFC
+LABORATORISTA AFC
+LATTONIERE/A AFC
+X
+MACELLAIO/A SALUMIERE/A
+AFC
+MANUTENTORE/TRICENAUTI X
+CO/A AFC
+MARMISTA AFC
+X
+MECCANICO/A
+
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+
+X
+X
+
+X
+X
+X
+
+X
+
+X
+X
+X
+
+X
+X
+X
+X
+
+X
+
+PROFESSIONE
+
+CPT
+CPT
+CPT
+CPT
+CPT
+Bellinzona Biasca Locarno Lugano- Mendrisio
+Trevano
+
+D’APPARECCHI A MOTORE
+AFC
+MECCANICO/A DI
+BICICLETTE AFC
+MECCANICO/A DI MACCHINE
+AGRICOLE AFC
+MECCANICO/A DI MACCHINE
+EDILI AFC
+MECCANICO/A DI
+MANUTENZIONE PER
+AUTOMOBILI AFC
+MECCANICO/A DI
+MOTOLEGGERE E
+BICICLETTE AFC
+MECCANICO/A DI
+MOTOVEICOLI AFC
+MECCANICO/A DI
+X
+PRODUZIONE AFC
+MECCATRONICO/A
+D’AUTOMOBILI AFC
+MEDIAMATICO/A AFC
+METALCOSTRUTTORE/TRIC X
+E AFC
+MONTATORE/TRICE IN
+X
+AUTOMAZIONE AFC
+MUGNAIO/A AFC
+MURATORE/TRICE AFC
+ODONTOTECNICO/A AFC
+OPERATORE/TRICE DELLA X
+PIETRA AFC
+OPERATORE/TRICE DI
+EDIFICI E INFRASTRUTTURE
+AFC
+OPERATORE/TRICE IN
+X
+AUTOMAZIONE AFC
+OPERATORE/TRICE IN
+OROLOGERIA CFP
+OPERATORE/TRICE PER LA
+PULIZIA ORDINARIA E
+MANUTENTIVA AFC
+OPERATORE/TRICE PER LA
+PULIZIA ORDINARIA E
+MANUTENTIVA CFP
+OPERATORE/TRICE
+X
+POSTPRESS AFC
+ORAFO/A AFC
+OROLOGIAIO/A DI
+PRODUZIONE AFC
+OTTICO/A AFC
+PANETTIERE/APASTICCIERE/ACONFETTIERE/A AFC
+PANETTIERE/APASTICCIERE/ACONFETTIERE/A CFP
+PARRUCCHIERE/A AFC
+PARRUCCHIERE/A CFP
+
+X
+X
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+X
+
+X
+
+X
+X
+
+X
+
+X
+X
+X
+X
+
+X
+
+X
+X
+
+PROFESSIONE
+
+CPT
+CPT
+CPT
+CPT
+CPT
+Bellinzona Biasca Locarno Lugano- Mendrisio
+Trevano
+X
+
+PIANIFICATORE/TRICE
+ELETTRICISTA AFC
+PIASTRELLISTA AFC
+X
+PITTORE/TRICE AFC
+X
+POLICOSTRUTTORE/TRICE
+X
+AFC
+POLIGRAFO/A AFC
+X
+POLIMECCANICO/A AFC
+X
+POSATORE/TRICE DI
+X
+PAVIMENTI-PARQUET AFC
+POSATORE/TRICE DI PIETRE
+X
+CFP
+PROGETTISTA DI SISTEMI
+X
+DI REFRIGRAZIONE AFC
+PROGETTISTA
+X
+MECCANICO/A AFC
+PROGETTISTA NELLA
+X
+TECNICA DELLA
+COSTRUZIONE IMPIANTI
+SANITARI AFC
+PROGETTISTA NELLA
+X
+TECNICA DELLA
+COSTRUZIONE
+RISCALDAMENTO AFC
+PROGETTISTA NELLA
+X
+TECNICA DELLA
+COSTRUZIONE
+VENTILAZIONE AFC
+RICICLATORE/TRICE AFC
+X
+RIFINITORE/TRICE DI
+X
+PRODOTTI DI OROLOGERIA
+AFC
+SCALPELLINO/A AFC
+X
+SCULTORE/TRICE SU
+X
+PIETRA AFC
+SPAZZACAMINO/A AFC
+X
+TECNICO/A ALIMENTARISTA
+X
+AFC
+TECNOLOGO/A
+X
+D’IMBALLAGGIO AFC
+TECNOLOGO/A DI CHIMICA E
+X
+CHIMICA FARMACEUTICA
+AFC
+TECNOLOGO/A DI STAMPA X
+AFC
+TELEMATICO/A AFC
+X
+VETRAIO/A AFC
+X
+2Le professioni insegnate alle Scuole d’arti e mestieri (SAM) tecniche presso i CPT sono le
+seguenti:
+PROFESSIONE
+
+ADDETTO/A ALLA CUCITURA CFP*
+CREATORE/TRICE
+D’ABBIGLIAMENTO AFC*
+DISEGNATORE/TRICE AFC
+
+CPT
+CPT
+Bellinzona Biasca
+
+CPT
+LuganoTrevano
+
+X
+
+CPT
+LuganoViganello
+X
+
+X
+
+X
+X
+
+(ARCHITETTURA)
+DISEGNATORE/TRICE AFC
+(INGEGNERIA CIVILE)
+ELETTRONICO/A AFC
+X
+ELETTRONICO/A MULTIMEDIALE
+AFC
+INFORMATICO/A AFC
+LABORATORISTA AFC (CHIMICA)
+OPERATORE/TRICE IN
+AUTOMAZIONE AFC
+X
+POLIMECCANICO/A AFC
+X
+PROGETTISTA MECCANICO/A AFC X
+
+X
+
+X
+X
+X
+
+* Il regolamento degli studi definisce dei circondari.
+3Le professioni insegnate alle Scuole specializzate superiori (SSS) tecniche presso i CPT sono le
+
+seguenti:
+PROFESSIONE
+
+CPT
+Bellinzona
+
+TECNICO/A DIPL. SSS IN
+X
+ELETTROTECNICA (TP E PAP)*
+TECNICO/A DIPL. IN
+X
+COSTRUZIONI MECCANICHE (TP
+E PAP)*
+TECNICO/A DIPL. SSS IN
+CONDUZIONE DI LAVORI EDILI
+(TP)*
+TECNICO/A DIPL. SSS IN
+PROGETTAZIONE LAVORI EDILI
+(PAP)*
+TECNICO/A DIPL. SSS IN TECNICA
+DEGLI EDIFICI (PAP)
+TECNICO/A DIPL. SSS IN TECNICA
+DEI SISTEMI CHIMICOFARMACEUTICI (PAP)*
+TECNICO/A DEL TESSILE DIPL.
+SSS, MODA E TECNOLOGIA,
+TECNICO/A DELLA MODA
+PROGETTAZIONE COLLEZIONE
+(TP)*
+TECNICO/A DEL TESSILE DIPL.
+SSS, MODA E TECNOLOGIA,
+TECNICO/A
+DELL’ABBIGLIAMENTO GESTIONE
+DEL PRODOTTO (TP)*
+
+CPT
+CPT
+Trevano LuganoViganello
+
+X
+
+X
+X
+
+X
+
+X
+
+*TP = a tempo pieno, PAP = parallelo all’attività professionale
+
+Centro professionale del verde (CPV)
+Art. 2
+Le professioni insegnate alla SPAI delle professioni della natura presso il CPV sono le
+seguenti:
+PROFESSIONE
+
+ADDETTO/A ALLE ATTIVITÀ AGRICOLE CFP
+AGRICOLTORE/TRICE AFC
+CANTINIERE/A AFC
+CUSTODE DI CAVALLI CFP
+FIORISTA AFC
+FIORISTA CFP
+
+CPV
+BalernaMezzana
+X
+X
+X
+X
+X
+X
+
+GIARDINIERE/A CFP
+GIARDINIERE/A AFC
+ORTICOLTORE/TRICE AFC
+SELVICOLTORE/TRICE AFC
+TECNOLOGO/A DEL LATTE AFC
+
+X
+X
+X
+X
+X
+
+Centro scolastico per le industrie artistiche (CSIA)
+1Le professioni insegnate alla SPAI artistica presso il CSIA sono le seguenti:
+Art. 3
+PROFESSIONE
+
+CSIA
+Lugano
+DECORATORE/TRICE 3D AFC
+X
+DECORATORE/TRICE D’INTERNI AFC
+X
+DISEGNATORE/TRICE
+AFC
+(ARCHITETTURA X
+D’INTERNI)
+FOTOGRAFO/A AFC
+X
+GRAFICO/A AFC
+X
+OPERATORE/TRICE PUBBLICITARIO/A AFC
+X
+SPECIALISTA IN FOTOGRAFIA AFC
+X
+2Le professioni insegnate alla Scuola d’arte applicata (SAA) del CSIA sono le seguenti:
+
+PROFESSIONE
+
+CSIA
+Lugano
+
+X
+CREATORE/TRICE DI TESSUTI AFC
+X
+DECORATORE/TRICE 3D AFC
+DISEGNATORE/TRICE AFC (ARCHITETTURA X
+D’INTERNI)
+X
+INTERACTIVE MEDIA DESIGNER AFC
+X
+GRAFICO/A AFC
+X
+PITTORE/TRICE DI SCENARI AFC
+X
+TECNOLOGO/A TESSILE AFC
+3Le professioni insegnate alla SSS di arti applicate del CSIA sono le seguenti:
+
+PROFESSIONE
+
+CSIA
+Lugano
+
+DESIGNER DIPL. SSS, DESIGN DI PRODOTTO,
+TECHNICAL INDUSTRIAL DESIGN (TP)*
+DESIGNER DIPL. SSS, DESIGN VISIVO, GRAFICA
+DIGITALE WEB DESIGN (TP)*
+DESIGNER DIPL. SSS, DESIGN VISIVO, GRAFICA
+DIGITALE COMPUTER ANIMATION (TP)*
+
+X
+X
+X
+
+*TP = a tempo pieno
+
+Centri professionali commerciali (CPC)
+1Le professioni insegnate alle Scuole professionali commerciali (SPC) presso i CPC
+Art. 4
+sono le seguenti:
+PROFESSIONE
+CPC
+CPC
+CPC
+CPC
+Bellinzona Chiasso Locarno Lugano
+ASSISTENTE DEL COMMERCIO
+AL DETTAGLIO CFP *
+ASSISTENTE DI FARMACIA AFC
+ASSISTENTE D’UFFICIO CFP
+GESTORE/TRICE
+DELL’INFORMAZIONE E DELLA
+DOCUMENTAZIONE AFC
+IMPIEGATO/A DEL COMMERCIO
+AL DETTAGLIO AFC *
+
+X
+
+X
+
+X
+X
+X
+X
+
+X
+
+X
+
+X
+
+IMPIEGATO/A DI COMMERCIO AFC X
+*
+LIBRAIO/A AFC
+X
+OPERATORE/TRICE PER LA
+COMUNICAZIONE CON LA
+CLIENTELA AFC
+
+X
+
+X
+
+X
+
+X
+
+*Il regolamento degli studi definisce dei circondari.
+2Le professioni insegnate alle Scuole medie di commercio (SMC) presso i CPC e alla Scuola
+
+professionale per sportivi d’élite (SPSE) sono le seguenti:
+PROFESSIONE
+
+CPC
+Chiasso
+
+CPC
+CPC
+SPSE
+Locarno Lugano Tenero
+
+IMPIEGATO/A DI COMMERCIO AFC *
+X
+* Il regolamento degli studi definisce dei circondari.
+
+X
+
+X
+
+X
+
+Centri professionali sociosanitari (CPS)
+1Le professioni insegnate alle Scuole medico tecniche (SMT) presso i CPS sono le
+Art. 5
+seguenti:
+PROFESSIONE
+
+CPS
+medicotecnico
+Locarno
+
+ASSISTENTE DENTALE AFC
+ASSISTENTE DI STUDIO MEDICO AFC
+ASSISTENTE DI STUDIO VETERINARIO
+AFC
+ESTETISTA AFC
+GUARDIANO/A DI ANIMALI AFC
+OPERATORE/TRICE PER LA
+PROMOZIONE DELL’ATTIVITÀ FISICA E
+DELLA SALUTE AFC
+
+CPS
+medicotecnico
+Lugano
+X
+
+X
+X
+X
+X
+X
+
+2Le professioni insegnate alla Scuola specializzata per le professioni sanitarie e sociali (SSPSS) e
+
+alla Scuola per operatori sociosanitari (SCOS) presso i CPS sono le seguenti:
+PROFESSIONE
+
+ADDETTO/A ALLE CURE SOCIOSANITARIE
+CFP
+OPERATORE/TRICE SOCIOASSISTENZIALE
+INDIRIZZO INFANZIA AFC
+OPERATORE/TRICE SOCIOASSISTENZIALE
+INDIRIZZO HANDICAP AFC
+OPERATORE/TRICE SOCIOSANITARIO/A
+AFC
+
+CPS
+CPS
+Giubiasco Mendrisi
+o
+Canobbio
+X
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+3Le professioni insegnate alle SSS presso il CPS sono le seguenti:
+
+PROFESSIONE
+
+EDUCATORE/TRICE
+DELL’INFANZIA DIPL. SSS
+(TP)*
+
+CPS
+CPS
+CPS
+CPS Mendrisio
+infermieri medico - medicostico
+tecnico tecnico
+Bellinzon Locarno Lugano
+a -Lugano
+X
+
+INFERMIERE/A DIPL. SSS X
+(TP)*
+PODOLOGO/A DIPL. SSS
+(TP) *
+SOCCORRITORE/TRICE
+X
+DIPL. SSS (TP)*
+SPECIALISTA IN
+ATTIVAZIONE DIPL. SSS
+(PAP)*
+TECNICO/A IN ANALISI
+BIOMEDICHE DIPL. SSS
+(TP)*
+TECNICO/A DI
+RADIOLOGIA MEDICA DIPL.
+SSS (TP)*
+TECNICO/A DI SALA
+OPERATORIA DIPL. SSS
+(TP)*
+
+X
+
+X
+
+X
+
+X
+
+X
+
+*TP = a tempo pieno, PAP = parallelo all’attività professionale
+
+Scuola specializzata superiore alberghiera
+e del turismo (SSSAT)
+Art. 6
+Le professioni insegnate alla SSSAT sono le seguenti:
+PROFESSIONE
+ALBERGATORE/TRICE / RISTORATORE/TRICE DIPL.
+SSS (TP)*
+SPECIALISTA TURISTICO/A DIPL. SSS (TP)*
+
+SSSAT
+Bellinzona
+X
+X
+
+*TP = a tempo pieno, PAP = parallelo all’attività professionale
+
+Scuola specializzata superiore di economia (SSSE)
+Art. 7
+Le professioni insegnate alla SSSE sono le seguenti:
+PROFESSIONE
+
+SSSE
+
+INFORMATICO/A DI GESTIONE DIPL. SSS (TP)*
+X
+ECONOMISTA AZIENDALE DIPL. SSS (PAP)*
+X
+*TP = a tempo pieno, PAP = parallelo all’attività professionale
+Altri percorsi formativi
+Art. 8
+In casi motivati e a titolo eccezionale le scuole professionali possono offrire ulteriori
+percorsi formativi conformi al diritto federale e cantonale con decisione dell’ufficio di formazione di
+riferimento.
+Entrata in vigore
+Art. 9
+Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi, entra in
+vigore il 14 settembre 2016 ed ha la durata dell’anno scolastico 2016/2017.
+
+Pubblicato nel BU 2016, 394.
