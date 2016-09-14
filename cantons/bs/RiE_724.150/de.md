@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 724.150"
 title: "Reglement über die Inanspruchnahme der Allmend"
 lang: "de"
-version: "2004-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20724.150/versions/3074/show_as_json"
+version: "2016-09-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20724.150/versions/3914/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4950"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Inanspruchnahme der Allmend
 
 (Allmendreglement)
 
-Vom 6. April 2004 (Stand 1. Mai 2004)
+Vom 6. April 2004 (Stand 15. September 2016)
 
 Der Gemeinderat Riehen
 
@@ -68,6 +68,8 @@ erlässt gestützt auf § 13 der Ordnung über die Inanspruchnahme der Allmend (
 
 - a) pro dm³ und Jahr
 - b) Mindestgebühr pro Jahr
+
+<sup>4<sup>bis</sup></sup> Für Kulturplakate im Format A2, A3 und A4 pro Jahr und Plakat Fr. 32.–. \*
 
 <sup>5</sup> Für übrige kommerzielle Nutzung pro m² und Tag Fr. 1.50
 
@@ -131,12 +133,14 @@ KB 24.04.2004
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 06.04.2004 | 01.05.2004 | Erlass | Erstfassung | KB 24.04.2004 |
+| 06.09.2016 | 15.09.2016 | § 5 Abs. 4<sup>bis</sup> | eingefügt | KB 14.09.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.04.2004 | 01.05.2004 | Erstfassung | KB 24.04.2004 |
+| § 5 Abs. 4<sup>bis</sup> | 06.09.2016 | 15.09.2016 | eingefügt | KB 14.09.2016 |
 
 [^1]: RiE 724.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
