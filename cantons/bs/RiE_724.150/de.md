@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 724.150"
 title: "Reglement über die Inanspruchnahme der Allmend"
 lang: "de"
-version: "2004-05-01"
-source: "https://www.lexfind.ch/tolv/21701/de"
+version: "2016-09-15"
+source: "https://www.lexfind.ch/tolv/21703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4950"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ RiE 724.150
 
 Reglement über die Inanspruchnahme der Allmend
 (Allmendreglement)
-Vom 6. April 2004 (Stand 1. Mai 2004)
+Vom 6. April 2004 (Stand 15. September 2016)
 Der Gemeinderat Riehen
 erlässt gestützt auf § 13 der Ordnung über die Inanspruchnahme
 der Allmend (Allmendordnung) vom 17. Dezember 2003 1) folgendes
@@ -23,7 +23,7 @@ Reglement:
 
 I. Benützung der Allmend
 A. Allgemeine Bestimmungen
-§ 1.
+§ 1
 
 Gesuche
 
@@ -34,7 +34,7 @@ Unbefristete, mehrjährige Bewilligungen können jederzeit, jedoch
 spätestens bis 30. September auf das Ende eines Kalenderjahres entzogen werden. Die Jahresgebühr wird jährlich zum Voraus in Rechnung gestellt
 1
 
-§ 2.
+§ 2
 
 Zuständigkeit
 
@@ -42,7 +42,7 @@ Die Bewilligung für die vorübergehende Benützung der Allmend
 wird von der zuständigen Stelle der Gemeindeverwaltung erteilt.
 1
 
-§ 3.
+§ 3
 
 Strassensperrungen für Veranstaltungen
 
@@ -65,7 +65,7 @@ RiE 724.150
 Riehen: Einwohnergemeinde
 
 B. Gebühren
-§ 4.
+§ 4
 
 Grundgebühren
 
@@ -73,7 +73,7 @@ Die Grundgebühr zur Deckung des Verwaltungsaufwands beträgt:
 Fr. 20.–
 1
 
-§ 5.
+§ 5
 
 Gebühren für die kommerzielle Benützung der Allmend
 
@@ -111,11 +111,14 @@ Fr. 2.–
 b)
 Mindestgebühr pro Jahr
 Fr. 200.–
+4bis
+Für Kulturplakate im Format A2, A3 und A4 pro Jahr und Plakat
+Fr. 32.–. 3)
 5
 Für übrige kommerzielle Nutzung pro m² und Tag Fr. 1.50
 1
 
-§ 6.
+§ 6
 
 Gebühren für die nicht kommerzielle Benützung der Allmend
 
@@ -128,7 +131,7 @@ pro m² und Woche
 Fr. 1.50
 b)
 Mindestgebühr pro Bewilligung
-Fr.100.–
+Fr. 100.–
 c)
 Angefangene Wochen zählen bei der Berechnung der Gebühren als ganze.
 3
@@ -138,54 +141,59 @@ pro dm³ und Jahr
 Fr. 1.20
 b)
 Mindestgebühr pro Jahr
-Fr.200.–
+Fr. 200.–
 4
 Für Schriften und Reklamen
 a)
 pro m² und Jahr für das maximale, rechteckige Ausmass der
 Oberfläche
-Fr.200.–
-b)
-Mindestgebühr pro Jahr
-Fr.200.–
-5
-Für übrige Benützung pro m² und Tag Fr. –.50
-6
-Für andere Objekte, welche die Allmend beanspruchen
-a)
-pro dm³ und Jahr
-Fr. 1.20
+Fr. 200.–
 1
 
 2)
+
+3)
 
 2
 
 Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und
 -buchstaben.
+Eingefügt am 6. September 2016, wirksam seit 15. September 2016 (KB
+14.09.2016)
 
 Allmendreglement
 
 b)
-
+Mindestgebühr pro Jahr
+Für übrige Benützung pro m² und Tag Fr. –.50
+6
+Für andere Objekte, welche die Allmend beanspruchen
+a)
+pro dm³ und Jahr
+b)
 Mindestgebühr pro Jahr
 
 RiE 724.150
 Fr. 200.–
 
+5
+
+Fr. 1.20
+Fr. 200.–
+
 II. Verleihung von Benützungsrechten und Aufgrabung der
 Allmend
-§ 7.
+§ 7
 
 Verleihung
 
 Gesuche um Verleihung von öffentlich-rechtlichen Benützungsrechten müssen schriftlich bei der Gemeindeverwaltung eingereicht werden.
 2
-Der Gemeinderat oder der Einwohnerrat 3) trifft den Entscheid in
+Der Gemeinderat oder der Einwohnerrat 4) trifft den Entscheid in
 Form eines Verleihungsbeschlusses.
 1
 
-§ 8.
+§ 8
 
 Aufgrabung
 
@@ -200,7 +208,7 @@ Die Bewilligung kann mit Auflagen und Bedingungen versehen werden.
 1
 
 III. Schlussbestimmungen
-§ 9.
+§ 9
 
 Aufhebung bisheriger Erlasse
 
@@ -209,10 +217,10 @@ Schaukästen, Reklametafeln, Anschriften, Reklamebeleuchtungen
 und Warenautomaten vom 6. Januar 1988 wird aufgehoben.
 1
 
-§ 10.
+§ 10
 1
 
-3)
+4)
 
 Publikation
 
