@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160901-fr-pdf-a.pdf"
+version: "2016-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er septembre 2016)
+du 26 octobre 2011 (Etat le 15 septembre 2016)
 
 Le Conseil fédéral suisse,
-vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
-du 29 avril 1998 sur l’agriculture (LAgr)1,
+vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la
+loi du 29 avril 1998 sur l’agriculture (LAgr)1,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement
 et de l’administration2,
 vu les art. 15, al. 2, et 130 de la loi du 18 mars 2005 sur les douanes3,
@@ -1148,8 +1148,8 @@ l’élevage (OE; RS 916.310).
 
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3931).
-Mise à jour selon le ch. II al. 1 de l’O du 23 oct. 2013 (RO 2013 3931), l’annexe à
-l’O du 2 avr. 2014 (RO 2014 979 1201), le ch. I de l’O de l’OFAG du 22 sept. 2014
+Mise à jour selon le ch. II al. 1 de l’O du 23 oct. 2013 (RO 2013 3931), l’annexe à l’O du
+2 avr. 2014 (RO 2014 979 1201), le ch. I de l’O de l’OFAG du 22 sept. 2014
 (RO 2014 3051), le ch. II de l’O du 29 oct. 2014 (RO 2014 4001) et le ch. I de l’O de
 l’OFAG du 19 janv. 2015, en vigueur depuis le 1er fév. 2015 (RO 2015 323).
 
@@ -8956,9 +8956,9 @@ Contingent tarifaire
 
 62
 
-Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. I de l’O du
-20 mai 2015 (RO 2015 1759), le ch. I de l’O de l’OFAG du 23 mars 2016, en vigueur
-depuis le 15 avr. 2016 (RO 2016 1057).
+Mise à jour selon le ch. I des O du 23 mai 2012 (RO 2012 3437), du 20 mai 2015
+(RO 2015 1759) et le ch. I de l’O de l’OFAG du 25 août 2016, en vigueur depuis le
+15 sept. 2016 (RO 2016 3069).
 Applicable à partir du 1er juil. 2012.
 
 O sur les importations agricoles
@@ -9170,9 +9170,9 @@ l’importation et l’exportation de produits agricoles transformés; RS 632.11
 
 64
 
-916.01
-
 O sur les importations agricoles
+
+916.01
 
 5. Marché des œufs et des produits à base d’œufs
 Numéro du contingent tarifaire
@@ -9247,28 +9247,29 @@ Contingent tarifaire
 7. Marché des pommes de terre, y compris pommes de terre de semence
 et produits à base de pommes de terre
 Numéro du
-Désignation de la marchandise
 contingent tarifaire
 [1]
 
-[1]
+Désignation de la marchandise
 
 14
 
-Pommes de terre, y compris pommes de terre de semence
-et produits à base de pommes de terre, dont:
+Pommes de terre, y compris pommes de terre de semence et produits à base de pommes de terre, dont:
 Pommes de terre, pommes de terre de semence inclues
 Augmentation temporaire du contingent tarifaire pour
 les pommes de terre destinées à la transformation [2]
 Augmentation temporaire du contingent tarifaire pour
 les pommes de terre destinées à la transformation [3]
+Augmentation temporaire du contingent tarifaire pour
 
 14.1
 14.1.1
 14.1.2
+14.1.3
 
-Contingent
-tarifaire
+[1]
+
+Contingent tarifaire
 (en tonnes)
 [1]
 
@@ -9276,42 +9277,42 @@ tarifaire
 18 250
 20 000
 10 000
+15 000
 
 65
 
 916.01
 
-Production agricole
-
 Numéro du
-Désignation de la marchandise
 contingent tarifaire
 [1]
 
+14.1.4
+14.1.5
+14.1.6
+14.2
+
+Production agricole
+
+Désignation de la marchandise
 [1]
 
-14.1.3
-
-Augmentation temporaire du contingent tarifaire pour
 les pommes de terre de consommation [4]
 Augmentation temporaire du contingent tarifaire pour
 les pommes de terre de consommation [5]
 Augmentation temporaire du contingent tarifaire pour
 les pommes de terre de semence [6]
+Augmentation temporaire du contingent tarifaire pour
+les pommes de terre destinées à la transformation [7]
 Produits à base de pommes de terre
 
-14.1.4
-14.1.5
-14.2
-
-Contingent
-tarifaire
+Contingent tarifaire
 (en tonnes)
 [1]
 
-15 000
 8 500
 3 500
+10 000
 4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9321,8 +9322,9 @@ L’importation à partir de zones franches conformément au règlement du
 [2] valable du 1er janvier 2016 au 30 juin 2016
 [3] valable du 1er mars 2016 au 30 juin 2016
 [4] valable du 1er février 2016 au 15 juin 2016
-[5] valable à partir du 1er février 2016
+[5] valable du 15 avril 2016 au 15 juin 2016
 [6] valable du 1er février 2016 au 31 décembre 2016
+[7] valable du 15 septembre 2016 au 31 décembre 2016
 
 8. Marché des légumes frais
 Numéro du

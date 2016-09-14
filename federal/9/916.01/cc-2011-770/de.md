@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160901-de-pdf-a.pdf"
+version: "2016-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. September 2016)
+vom 26. Oktober 2011 (Stand am 15. September 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -1228,8 +1228,7 @@ Agrareinfuhrverordnung
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
 [3-1]
 
@@ -1250,10 +1249,9 @@ Diät- und Kindernährmittel
 
 von der GEB und von der Anrechnung ans Zollkontingent ausgenommen:
 Fleisch und Fleischwaren von Wildschweinen sowie Diät- und Kindernährmittel
+Gehört nicht in den Geltungsbereich der SV
 
 [3-5]
-
-Gehört nicht in den Geltungsbereich der SV
 
 Tarifnummer
 
@@ -1291,6 +1289,7 @@ ex 0201.2011
 ex 0201.2011
 ex 0201.2011
 0201.2019
+0201.2091
 
 Zollansatz [1]
 (CHF)
@@ -1301,6 +1300,8 @@ je 100 kg brutto:
 69.00
 
 109.00
+
+159.00
 
 Anzahl Stück/kg brutto
 ohne GEB-Pflicht
@@ -1345,6 +1346,7 @@ ohne GEB-Pflicht
 0
 0
 20
+0
 
 Ergänzungen
 
@@ -1370,6 +1372,7 @@ Ergänzungen
 05.5
 05.7
 05.712
+05
 
 19
 
@@ -1377,7 +1380,6 @@ Ergänzungen
 
 Tarifnummer
 
-0201.2091
 ex 0201.2091
 ex 0201.2091
 ex 0201.2091
@@ -1433,6 +1435,7 @@ ex 0202.3011
 0202.3019
 0202.3091
 ex 0202.3091
+ex 0202.3091
 
 20
 
@@ -1440,8 +1443,6 @@ Landwirtschaftliche Produktion
 
 Zollansatz [1]
 (CHF)
-
-159.00
 
 109.00
 
@@ -1469,7 +1470,6 @@ ohne GEB-Pflicht
 0
 0
 0
-0
 20
 0
 0
@@ -1517,10 +1517,10 @@ ohne GEB-Pflicht
 0
 0
 20
+0
 0
 0
 
-05
 05.3
 05.5
 05.7
@@ -1568,6 +1568,7 @@ ohne GEB-Pflicht
 05.712
 05
 05.3
+05.5
 
 Ergänzungen
 
@@ -1577,7 +1578,6 @@ Agrareinfuhrverordnung
 
 Tarifnummer
 
-ex 0202.3091
 ex 0202.3091
 ex 0202.3091
 ex 0202.3091
@@ -1633,6 +1633,7 @@ ex 0204.4110
 ex 0204.4110
 ex 0204.4110
 0204.4190
+0204.4210
 
 Zollansatz [1]
 (CHF)
@@ -1647,7 +1648,6 @@ ohne GEB-Pflicht
 0
 0
 0
-0
 20
 0
 20
@@ -1699,8 +1699,8 @@ ohne GEB-Pflicht
 0
 0
 20
+0
 
-05.5
 05.7
 05.711
 05.712
@@ -1744,6 +1744,7 @@ Ergänzungen
 05.6
 05.7
 05.72
+05
 
 21
 
@@ -1751,7 +1752,6 @@ Ergänzungen
 
 Tarifnummer
 
-0204.4210
 ex 0204.4210
 ex 0204.4210
 ex 0204.4210
@@ -1807,6 +1807,7 @@ ex 0206.2910
 0206.4999
 0206.8010
 ex 0206.8010
+ex 0206.8010
 
 22
 
@@ -1833,7 +1834,6 @@ ohne GEB-Pflicht
 0
 0
 0
-0
 20
 0
 0
@@ -1883,10 +1883,10 @@ ohne GEB-Pflicht
 20
 0
 20
+0
 0
 0
 
-05
 05.4
 05.6
 05.7
@@ -1929,6 +1929,7 @@ ohne GEB-Pflicht
 05.7
 05
 05.4
+05.6
 
 Ergänzungen
 
@@ -1938,7 +1939,6 @@ Agrareinfuhrverordnung
 
 Tarifnummer
 
-ex 0206.8010
 ex 0206.8010
 0206.8090
 0206.9010
@@ -1994,6 +1994,7 @@ ex 0206.9010
 0207.5599
 0207.6011
 0207.6019
+0207.6021
 
 Zollansatz [1]
 (CHF)
@@ -2025,6 +2026,7 @@ Zollansatz [1]
 36.33
 30.00
 30.00
+30.00
 
 Anzahl Stück/kg brutto
 ohne GEB-Pflicht
@@ -2033,7 +2035,6 @@ ohne GEB-Pflicht
 (Nr)
 
 0
-0
 20
 0
 0
@@ -2088,8 +2089,8 @@ keine GEB-Pflicht
 20
 0
 20
+0
 
-05.6
 05.7
 
 Ergänzungen
@@ -2127,6 +2128,7 @@ Ergänzungen
 [3-5]
 
 06.4
+06.4
 
 23
 
@@ -2134,7 +2136,6 @@ Ergänzungen
 
 Tarifnummer
 
-0207.6021
 0207.6029
 0207.6041
 0207.6049
@@ -2190,6 +2191,7 @@ ex 0210.2010
 1602.3990
 1602.4111
 1602.4119
+1602.4191
 
 24
 
@@ -2198,7 +2200,6 @@ Landwirtschaftliche Produktion
 Zollansatz [1]
 (CHF)
 
-30.00
 30.00
 30.00
 30.00
@@ -2221,67 +2222,65 @@ Zollansatz [1]
 Anzahl Stück/kg brutto
 ohne GEB-Pflicht
 
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+0
+0
+0
+20
+0
+0
+0
+20
+0
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+keine GEB-Pflicht
+0
+20
+0
+20
+0
+20
+keine GEB-Pflicht
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+
 (Teil-) Zollkontingent
 (Nr)
-
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-0
-0
-0
-20
-0
-0
-0
-20
-0
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-keine GEB-Pflicht
-0
-20
-0
-20
-0
-20
-keine GEB-Pflicht
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-
-06.4
 
 Ergänzungen
 
@@ -2295,11 +2294,12 @@ Ergänzungen
 06.1
 06.3 (301)
 06.4
+
+[3-1]
+
 05
 05.1 (102)
 05.7
-
-[3-1]
 
 [3-2]
 
@@ -2336,9 +2336,11 @@ Ergänzungen
 [3-3]
 [3-4]
 [3-4]
+[3-4]
 
 06.4
 06.4
+06.2
 06.2
 
 916.01
@@ -2347,7 +2349,9 @@ Agrareinfuhrverordnung
 
 Tarifnummer
 
-1602.4191
+Zollansatz [1]
+(CHF)
+
 1602.4199
 1602.4210
 ex 1602.4210
@@ -2366,9 +2370,6 @@ ex 1602.5091
 1602.9011
 1602.9019
 
-Zollansatz [1]
-(CHF)
-
 100.00
 
 140.00
@@ -2376,33 +2377,29 @@ Zollansatz [1]
 Anzahl Stück/kg brutto
 ohne GEB-Pflicht
 
+20
+0
+0
+0
+20
+0
+0
+0
+20
+0
+20
+0
+0
+0
+20
+0
+20
+
 (Teil-) Zollkontingent
 (Nr)
 
 Ergänzungen
 
-0
-20
-0
-0
-0
-20
-0
-0
-0
-20
-0
-20
-0
-0
-0
-20
-0
-20
-
-06.2
-
-[3-4]
 [3-4]
 [3-4]
 
@@ -2436,8 +2433,7 @@ Marktordnungsspezifische Vorschriften wie die Verteilung der Zoll- und Teilzollk
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
 [4-1]
 
@@ -2446,8 +2442,7 @@ die anwendbaren beweglichen Teilbeträge (bT) bei der Einfuhr von Erzeugnissen a
 
 [4-2]
 
-innerhalb des besonderen Zollkontingents («Fontalkontingent») eingeführt:
-CHF 50.– je 100 kg brutto
+innerhalb des besonderen Zollkontingents («Fontalkontingent») eingeführt: CHF 50.– je 100 kg brutto
 
 [4-3]
 
@@ -2460,6 +2455,7 @@ Für anderes als Säurekasein ist keine GEB erforderlich.
 Tarifnummer
 
 0401.1010
+0401.2010
 
 Zollansatz
 je 100 kg brutto
@@ -2472,7 +2468,9 @@ ohne GEB-Pflicht
 (Nr)
 
 0
+0
 
+07.1
 07.1
 
 Ergänzungen
@@ -2483,7 +2481,6 @@ Ergänzungen
 
 Tarifnummer
 
-0401.2010
 0401.4000
 0401.5010
 0401.5020
@@ -2539,6 +2536,7 @@ ex 0406.9051
 ex 0406.9051
 0406.9059
 ex 0406.9059
+ex 0406.9059
 
 26
 
@@ -2575,7 +2573,6 @@ ohne GEB-Pflicht
 (Teil-)Zollkontingent
 (Nr)
 
-0
 20
 20
 20
@@ -2609,6 +2606,7 @@ keine GEB-Pflicht
 0
 0
 0
+keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
@@ -2632,7 +2630,6 @@ keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
 
-07.1
 07.6
 07.6
 07.6
@@ -2688,6 +2685,7 @@ keine GEB-Pflicht
 07.6
 07
 07.5
+07.6
 
 Ergänzungen
 
@@ -2711,17 +2709,16 @@ Agrareinfuhrverordnung
 
 Tarifnummer
 
-ex 0406.9059
+Zollansatz
+je 100 kg brutto
+[1] (CHF)
+
 0406.9060
 0406.9091
 0406.9099
 3501.1010
 3501.9011
 3501.9019
-
-Zollansatz
-je 100 kg brutto
-[1] (CHF)
 
 bT [4-1]
 bT [4-1]
@@ -2736,12 +2733,10 @@ ohne GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
-keine GEB-Pflicht
 0
 keine GEB-Pflicht
 keine GEB-Pflicht
 
-07.6
 07.6
 07.6
 07.6
@@ -2769,8 +2764,8 @@ Eieralbumin, zu anderen als technischen Zwecken
 
 [5-3]
 
-Verzicht auf eine Regelung zur Verteilung des Zollkontingents, jede Einfuhr
-wird zum KZA zugelassen (Art. 26 AEV; Art. 3 EiV)
+Verzicht auf eine Regelung zur Verteilung des Zollkontingents, jede
+Einfuhr wird zum KZA zugelassen (Art. 26 AEV; Art. 3 EiV)
 
 Tarifnummer
 
@@ -2902,13 +2897,13 @@ VEAGOG (SR 916.121.10) geregelt.
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
+Im Gebauchstarif www.tares.ch sind weitere anwendbare Zollansätze
 einsehbar.
 
 [7-1]
 
-60 000 Stück können innerhalb des Zollkontingents Nr. 104 nach Freihadelsverordnung 1 vom 18. Juni 2008 (SR 632.421.0) zum Nullzoll eingeführt werden. Das präferenzielle Zollkontingent wird gestaffelt freigegeben
-(Art. 18a VEAGOG) und nach der Reihenfolge der Annahme der Zollanmeldungen zugeteilt.
+60 000 Stück können innerhalb des Zollkontingents Nr. 104 nach Freihadelsverordnung 1 vom 18. Juni 2008 (SR 632.421.0) zum Nullzoll eingeführt werden. Das präferenzielle Zollkontingent wird gestaffelt freigegeben (Art. 18a VEAGOG) und nach der Reihenfolge der Annahme der
+Zollanmeldungen zugeteilt.
 
 Tarifnummer
 
@@ -3002,8 +2997,7 @@ Obst und Gartenbauerzeugnissen (VEAGOG; SR 916.121.10) geregelt.
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
 [8-1]
 
@@ -3131,12 +3125,12 @@ Landwirtschaftliche Produktion
 
 Tarifnummer
 
-0603.1510
-0603.1520
-
 Zollansatz
 je 100 kg brutto
 [1] (CHF)
+
+0603.1510
+0603.1520
 
 552.00
 442.00
@@ -3229,8 +3223,7 @@ Teilzollkontingente 14.1 und 14.2 nach Artikel 37 angegeben.
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
 [9-1]
 
@@ -3274,6 +3267,10 @@ Agrareinfuhrverordnung
 
 Tarifnummer
 
+Zollansatz je
+100 kg brutto
+[1] (CHF)
+
 0701.9010
 ex 0701.9010
 ex 0701.9010
@@ -3297,10 +3294,6 @@ ex 0701.9010
 2005.2099
 2005.9921
 2005.9951
-
-Zollansatz je
-100 kg brutto
-[1] (CHF)
 
 6.00
 
@@ -3400,9 +3393,8 @@ VEAGOG nicht betroffen [10-4].
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar. Bei Vollversorgung dürfen die reduzierten Ausserkontingentszollansätze angewendet werden. Bei der Tarifnummer 0709.3019
-darf der Zollansatz vom 4. Juli bis 9. September angewendet werden.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar. Bei Vollversorgung dürfen die reduzierten Ausserkontingentszollansätze angewendet werden. Bei der Tarifnummer
+0709.3019 darf der Zollansatz vom 4. Juli bis 9. September angewendet werden.
 
 [10-1]
 
@@ -3412,7 +3404,6 @@ Die Tarifnummern-Gruppe nach Artikel 4 VEAGOG ist in der 5. Spalte angegeben.
 [10-2.1] 1. Gruppe (Tomaten)
 [10-2.2] 2. Gruppe (Lollo)
 [10-2.3] 3. Gruppe (Bohnen)
-
 31
 
 916.01
@@ -4430,8 +4421,7 @@ VEAGOG nicht betroffen [12-3].
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar. Bei Vollversorgung dürfen die reduzierten Ausserkontingentszollansätze angewendet werden.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar. Bei Vollversorgung dürfen die reduzierten Ausserkontingentszollansätze angewendet werden.
 
 [12-1]
 
@@ -4723,8 +4713,7 @@ betroffen [13-1].
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
 Tarifnummer
 
@@ -4932,8 +4921,8 @@ zu Futterzwecken)
 
 Gehört eine Tarifnummer zu einer Produktegruppe, so ist diese in der 2. Spalte
 angegeben.
-[14-1.1-11] Tarifnummern, deren Importrichtwert zugleich Schwellenpreis ist,
-sind fett gedruckt
+[14-1.1-11] Tarifnummern, deren Importrichtwert zugleich Schwellenpreis ist, sind
+fett gedruckt
 [14-2]
 
 ausgenommen Bucheckern
@@ -6723,10 +6712,6 @@ Gruppe 6
 Für die Einfuhr der aufgeführten Waren ist keine GEB erforderlich.
 [1]
 
-Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar.
-
 Tarifnummer
 
 0713.1013
@@ -6763,6 +6748,8 @@ Tarifnummer
 
 48
 
+Aufgeführt sind vom Generaltarif abweichende Zollansätze.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 Zollansatz je 100 kg brutto
 [1] (CHF)
 
@@ -6903,8 +6890,7 @@ Landwirtschaftliche Produktion
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
 [15-1]
 
@@ -7343,8 +7329,7 @@ sind in der 3. Spalte vermerkt.
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
 Tarifnummer
 
@@ -7621,8 +7606,7 @@ Marktordnungsspezifische Vorschriften sind in der VermehrungsmaterialVerordnung 
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
 [17-1]
 
@@ -7704,8 +7688,7 @@ festgelegt.
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
 [18-1]
 
@@ -7794,8 +7777,7 @@ Marktordnungsspezifische Vorschriften sind in der Weinverordnung vom 14. Novembe
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
-einsehbar.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
 55
 
@@ -8963,18 +8945,16 @@ Tiere der Schweinegattung
 Das Zollkontingent Nr. 04 wird wie folgt unterteilt:
 Tiere der Schafgattung
 
-500
-
 04.2
 
 Tiere der Ziegengattung
-
-100
 
 12
 
 Samen von Stieren (Dosen/Anwendungseinheiten)
 
+500
+100
 800 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
@@ -9006,8 +8986,8 @@ Umfang des Zollkontingents (Tonnen)
 22 500
 
 Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), vom 20. Mai 2015
-(AS 2015 1759) und der V des BLW vom 23. März 2016, in Kraft seit 15. April 2016
-(AS 2016 1057).
+(AS 2015 1759) und Ziff. I der V des BLW vom 25. Aug. 2016, in Kraft seit
+15. Sept. 2016 (AS 2016 3069).
 Gültig ab 1. Juli 2012.
 
 Agrareinfuhrverordnung
@@ -9300,7 +9280,8 @@ Erzeugnis
 
 14
 
-Kartoffeln, inklusive Saatkartoffeln, sowie Kartoffelprodukte, davon:
+Kartoffeln, inklusive Saatkartoffeln, sowie
+Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
 Vorübergehende Erhöhung des Zollkontingents
 für Veredelungskartoffeln [2]
@@ -9334,6 +9315,7 @@ Zollkontingents
 
 14.1.4
 14.1.5
+14.1.6
 14.2
 
 Landwirtschaftliche Produktion
@@ -9349,19 +9331,24 @@ Vorübergehende Erhöhung des Zollkontingents
 für Speisekartoffeln [5]
 Vorübergehende Erhöhung des Zollkontingents
 für Saatkartoffeln [6]
+Vorübergehende Erhöhung des Zollkontingents
+für Veredlungskartoffeln [7]
 Kartoffelprodukte
 
 8 500
 3 500
+10 000
 4 000
 
-[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen
-nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende Kontingentsmenge angerechnet.
+[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der
+Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
+Kontingentsmenge angerechnet.
 [2] gilt vom 1. Januar 2016 bis zum 30. Juni 2016
 [3] gilt vom 1. März 2016 bis zum 30. Juni 2016
 [4] gilt vom 1. Februar 2016 bis zum 15. Juni 2016
 [5] gilt vom 15. April 2016 bis zum 15. Juni 2016
 [6] gilt vom 1. Februar 2016 bis zum 31. Dezember 2016
+[7] gilt vom 15. September 2016 bis zum 31. Dezember 2016
 
 8. Marktordnung Frisches Gemüse
 Nummer des
@@ -9395,9 +9382,15 @@ Erzeugnis
 
 Tiefkühlgemüse
 
+64
+
 Umfang des Zollkontingents (Tonnen)
 
 4500
+
+916.01
+
+Agrareinfuhrverordnung
 
 10. Marktordnung Frisches Obst
 Nummer des
@@ -9408,23 +9401,6 @@ Erzeugnis
 17
 
 Äpfel, Birnen und Quitten, frisch
-
-64
-
-Umfang des Zollkontingents (Tonnen)
-[1]
-
-15 800
-[2]
-
-916.01
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingents
-
-Erzeugnis
 
 18
 
@@ -9438,6 +9414,8 @@ Andere Früchte, frisch
 Umfang des Zollkontingents (Tonnen)
 [1]
 
+15 800
+[2]
 16 340
 [2]
 13 360
@@ -9514,17 +9492,25 @@ Umfang des Zollkontingents (Tonnen)
 70 000
 [2]
 
+65
+
+916.01
+
+Nummer des
+Zollkontingents
+
+Landwirtschaftliche Produktion
+
+Erzeugnis
+
+Umfang des Zollkontingents (Tonnen)
+[1]
+
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen
 nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der
 Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
 Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
-
-65
-
-916.01
-
-Landwirtschaftliche Produktion
 
 13. Marktordnung Wein, Traubensaft und -most
 Nummer des
