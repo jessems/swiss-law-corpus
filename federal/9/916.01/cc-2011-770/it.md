@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160901-it-pdf-a.pdf"
+version: "2016-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° settembre 2016)
+del 26 ottobre 2011 (Stato 15 settembre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -9217,8 +9217,8 @@ Volume del contingente doganale (capi)
 62
 
 Aggiornato dai n. I delle O del 23 mag. 2012 (RU 2012 3437), del 20 mag. 2015
-(RU 2015 1759), e dal n. I dell'O dell’UFAG del 23 mar. 2016, in vigore dal 15 apr. 2016
-(RU 2016 1057).
+(RU 2015 1759), dal n. I dell’O dell’UFAG del 25 ago. 2016, in vigore dal 15 set. 2016
+(RU 2016 3069).
 Con effetto dal 1° lug. 2012.
 
 O sulle importazioni agricole
@@ -9563,6 +9563,8 @@ Aumento temporaneo del contingente doganale
 per le patate da tavola [5]
 Aumento temporaneo del contingente doganale
 per le patate da semina [6]
+Aumento temporaneo del contingente doganale
+per le patate destinate alla valorizzazione [7]
 Prodotti a base di patate
 
 14.1
@@ -9571,6 +9573,7 @@ Prodotti a base di patate
 14.1.3
 14.1.4
 14.1.5
+14.1.6
 14.2
 
 Volume del
@@ -9585,17 +9588,18 @@ contingente doganale
 15 000
 8 500
 3 500
+10 000
 4 000
 
-[1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni
-dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni
-in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono
+[1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
+zone franche secondo il regolamento del 22 dicembre 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono
 computate sul contingente da ripartire.
 [2] applicabile dal 1° gennaio 2016 al 30 giugno 2016
 [3] applicabile dal 1° marzo 2016 al 30 giugno 2016
 [4] applicabile dal 1° febbraio 2016 al 15 giugno 2016
-[5] applicabile dal 15 aprile 2016 al 15 giugno 2016
+[5] applicabile dal 15° aprile 2016 al 15 giugno 2016
 [6] applicabile dal 1° febbraio 2016 al 31 dicembre 2016
+[7] applicabile dal 15° settembre 2016 al 31 dicembre 2016
 
 66
 
