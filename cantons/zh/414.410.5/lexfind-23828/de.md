@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410.5"
 title: "Weisung zu den Gebühren der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/133628/de"
+version: "2016-09-15"
+source: "https://www.lexfind.ch/tolv/133630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23828"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ c. Gebühren, die im Zusammenhang mit der Benutzung der Bibliothek und der Forsc
 d. Gebühren für die Benützung von Einrichtungen der PHZH durch
 deren Angehörigen, soweit eine Spezialregelung besteht.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 1
 
@@ -121,7 +121,7 @@ a. Semestergebühren der Studiengänge, die zu einem Bachelor- oder
 Masterdiplom führen,
 b. Teilnahmegebühren für MAS-Diplomstudien und CAS-Lehrgänge.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 3
 
@@ -192,7 +192,7 @@ erheblich veränderte Lebensumstände anerkannt werden. Der Entscheid liegt bei 
 Veranstaltungen
 nehmendenzahl werden bereits bezahlte Gebühren zurückerstattet.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 5
 
@@ -262,9 +262,11 @@ Inkrafttreten: 1. Oktober 2015.
 Kraft seit 1. Januar 2016.
 9 Aufgehoben durch B vom 30. September 2015 (OS 70, 423; ABl 2015-10-09).
 In Kraft seit 1. Januar 2016.
+10 Fassung gemäss B vom 6. Juni 2016 (OS 71, 310; ABl 2016-06-17). In Kraft seit
+15. September 2016.
 2
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 7
 
@@ -308,16 +310,6 @@ Fachhochschule gelten analog.
 für Studierende ohne stipendienrechtlichen
 Wohnsitz im Kanton Zürich
 
-1.1.3 Studiengänge für die Ausbildung
-von Berufsbildungsverantwortlichen
-a) mit FHV-Beiträgen
-für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich
-b) ohne FHV-Beiträge
-für Studierende mit stipendienrechtlichem
-Wohnsitz im Kanton Zürich
-für Studierende ohne stipendienrechtlichen
-Wohnsitz im Kanton Zürich
-
 8
 
 Fr. 425 pro ECTS-Punkt
@@ -326,21 +318,33 @@ sowie ASVZ-Beitrag gemäss Verordnung
 über die Studiengebühren an der Zürcher
 Fachhochschule
 
+Weisung zu den Gebühren der PHZH
+1.1.3 Studiengänge für die Ausbildung
+von Berufsbildungsverantwortlichen10
+a) mit FHV-Beiträgen
+für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich
+b) ohne FHV-Beiträge
+für Studierende mit stipendienrechtlichem
+Wohnsitz im Kanton Zürich oder Tätigkeit als
+Berufsbildnerin oder Berufsbildner an einer
+Ausbildungsstätte im Kanton Zürich
+für Studierende ohne stipendienrechtlichen
+Wohnsitz und ohne Tätigkeit als Berufsbildnerin oder Berufsbildner an einer Ausbildungsstätte im Kanton Zürich
+
+414.410.5
+
 Die Gebühren gemäss §§ 2–4 a Verordnung
 über die Studiengebühren an der Zürcher
 Fachhochschule gelten analog.
 Die Gebühren gemäss §§ 2–4 a Verordnung
 über die Studiengebühren an der Zürcher
 Fachhochschule gelten analog.
+
 Fr. 425 pro ECTS-Punkt
 zuzüglich Einschreibe- und Semestergebühr
 sowie ASVZ-Beitrag gemäss Verordnung
 über die Studiengebühren an der Zürcher
 Fachhochschule
-
-414.410.5
-
-Weisung zu den Gebühren der PHZH
 
 1.2 Studiengänge, die zu einem Bachelor- oder Masterdiplom führen
 Erweiterungsstudium Stufenwechsel
@@ -352,6 +356,8 @@ Wohnsitz im Kanton Zürich
 für Studierende ohne stipendienrechtlichen
 Wohnsitz im Kanton Zürich
 
+1. 10. 16 - 94
+
 Es gelten die Gebühren gemäss Verordnung
 über die Studiengebühren an der Zürcher
 Fachhochschule.
@@ -364,12 +370,19 @@ sowie ASVZ-Beitrag gemäss Verordnung
 über die Studiengebühren an der Zürcher
 Fachhochschule
 
+9
+
+414.410.5
+
+Weisung zu den Gebühren der PHZH
+
 1.3 Weitere Angebote
-pro Person
 1.3.1 Sprachabklärung Deutsch
 (für Kandidatinnen und Kandidaten, die den
 Abschluss der Ausbildung auf der Sekundarstufe II nicht in deutscher Sprache absolviert
 haben)
+
+pro Person
 
 Fr. 200
 
@@ -411,15 +424,6 @@ pro Semester
 
 Fr. 10
 
-1. 1. 16 - 91
-
-9
-
-414.410.5
-
-Weisung zu den Gebühren der PHZH
-
-1.4 Bescheinigungen, Administration
 Äquivalenzbescheinigung
 Äquivalenzbescheinigung
 Übersetzung
@@ -448,14 +452,21 @@ pro Fall
 
 Fr. 100
 
+1.4 Bescheinigungen, Administration
 1.4.1 Ausstellung von Diplomdoppeln,
 Äquivalenzbescheinigungen, Übersetzungen
 
+10
+
 Fr. 100
 
 Fr. 300
 Fr. 300
 Fr. 100
+
+414.410.5
+
+Weisung zu den Gebühren der PHZH
 
 2. Gebühren im Zusammenhang mit Weiterbildungsleistungen
 2.1 Weiterbildungen
@@ -482,12 +493,6 @@ Gebühren pro Kurstag.
 
 Mitarbeitende der PHZH erhalten 25 Prozent Ermässigung auf die Teilnahmegebühren für Kurse
 und Module. Die Schreibberatung ist für Mitarbeitende kostenlos.
-
-10
-
-414.410.5
-
-Weisung zu den Gebühren der PHZH
 
 2.2 Weitere Angebote
 2.2.1 Kongresse, Symposien und Tagungen pro Person
@@ -541,6 +546,14 @@ Fr. 100
 Fr. 250
 Fr. 750
 
+1. 10. 16 - 94
+
+11
+
+414.410.5
+
+Weisung zu den Gebühren der PHZH
+
 2.3.5 Ausstellung von Doppeln von
 Diplomen, Zertifikaten und Bestätigungen
 
@@ -566,15 +579,7 @@ Fr. 150
 
 2.3.7 Abmeldung von Weiterbildungsveranstaltungen gemäss § 13 Abs. 3
 
-1. 1. 16 - 91
-
 Fr. 50
-
-11
-
-414.410.5
-
-Weisung zu den Gebühren der PHZH
 
 3. Gebühren für Infrastrukturnutzung und Inkasso
 3.1 Benutzung des medien-lab
@@ -585,6 +590,13 @@ durch Studierende, Teilnehmende von Weiterbildungsstudien und Lehrgängen sowie
 Mitarbeitende
 
 3.2 Benutzung von Kopierern und Druckern
+Benutzung von Kopierern und Druckern
+durch oder für Studierende, Teilnehmende
+von Weiterbildungsveranstaltungen sowie
+für externe Personen
+
+12
+
 pro Seite A4
 
 schwarz/weiss:
@@ -597,6 +609,11 @@ schwarz/weiss:
 Fr. 0.20
 farbig: Fr. 0.80
 
+414.410.5
+
+Weisung zu den Gebühren der PHZH
+
+3.3 Administration
 3.3.1 Ersatz der Campus Card
 
 pro Stück
@@ -642,17 +659,12 @@ Fr. 10
 
 pro Überweisung
 
-Benutzung von Kopierern und Druckern
-durch oder für Studierende, Teilnehmende
-von Weiterbildungsveranstaltungen sowie
-für externe Personen
-
-3.3 Administration
-
 Fr. 20
 (oder Höhe des
 überwiesenen
 Betrags, sofern
 dieser < Fr. 20).
 
-12
+1. 10. 16 - 94
+
+13
