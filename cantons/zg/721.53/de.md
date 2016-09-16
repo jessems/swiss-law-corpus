@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.53"
 title: "Submissionsverordnung"
 lang: "de"
-version: "2015-02-28"
-source: "https://bgs.zg.ch/api/de/texts_of_law/721.53/versions/1415/show_as_json"
+version: "2016-09-17"
+source: "https://bgs.zg.ch/api/de/texts_of_law/721.53/versions/1568/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20786"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Submissionsverordnung
 
 (SubV)
 
-Vom 20. September 2005 (Stand 28. Februar 2015)
+Vom 20. September 2005 (Stand 17. September 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -374,9 +374,9 @@ beschliesst:
 
 - a) bei einem Auftragswert bis Fr. 150'000.– das jeweilige Amt;
 - b) bei einem Auftragswert über Fr. 150’000.– bis Fr. 500’000.– die jeweilige Direktion;
-- c) bei einem Auftragswert über Fr. 500'000.– bis Fr. 2 Mio. die für das betreffende Objekt zuständige regierungsrätliche Baudelegation;
-- d) bei einem Auftragswert über Fr. 2 Mio. der Regierungsrat; der Regierungsrat ist ferner zuständig zur Vergabe von Aufträgen mit einem Auftragswert von über Fr. 500'000.–, sofern für das betreffende Objekt keine regierungsrätliche Delegation besteht;
-- e) \* bei einem Auftragswert zwischen Fr. 500'000.– und Fr. 1,5 Mio. die Baudirektion für Strassenbauvorhaben gemäss dem jeweiligen Kantonsratsbeschluss über das Strassenbauprogramm, auf welchen sich das Projekt stützt[^4].
+- c) \* …
+- d) \* bei einem Auftragswert über Fr. 500'000.– der Regierungsrat;
+- e) \* …
 
 <sup>2</sup> Die Direktion ist berechtigt, ihre Vergabekompetenz bis Fr. 250 000.– zu delegieren.
 
@@ -397,11 +397,11 @@ beschliesst:
 
 ###### § 42 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Vollziehungsverordnung zum Gesetz über das öffentliche Beschaffungswesen (Submissionsverordnung) vom 10. September 1996[^5] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Vollziehungsverordnung zum Gesetz über das öffentliche Beschaffungswesen (Submissionsverordnung) vom 10. September 1996[^4] aufgehoben.
 
 ###### § 43 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am Tage nach der Publikation im Amtsblatt in Kraft[^6].
+<sup>1</sup> Diese Verordnung tritt am Tage nach der Publikation im Amtsblatt in Kraft[^5].
 
 GS 28, 479
 
@@ -412,6 +412,9 @@ GS 28, 479
 | 20.09.2005 | 01.10.2005 | Erlass | Erstfassung | GS 28, 479 |
 | 01.03.2011 | 01.01.2012 | § 40 Abs. 1 | geändert | GS 31, 143 |
 | 17.02.2015 | 28.02.2015 | § 40 Abs. 1, e) | geändert | GS 2015/007 |
+| 13.09.2016 | 17.09.2016 | § 40 Abs. 1, c) | aufgehoben | GS 2016/034 |
+| 13.09.2016 | 17.09.2016 | § 40 Abs. 1, d) | geändert | GS 2016/034 |
+| 13.09.2016 | 17.09.2016 | § 40 Abs. 1, e) | aufgehoben | GS 2016/034 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -419,11 +422,13 @@ GS 28, 479
 |---|---|---|---|---|
 | Erlass | 20.09.2005 | 01.10.2005 | Erstfassung | GS 28, 479 |
 | § 40 Abs. 1 | 01.03.2011 | 01.01.2012 | geändert | GS 31, 143 |
+| § 40 Abs. 1, c) | 13.09.2016 | 17.09.2016 | aufgehoben | GS 2016/034 |
+| § 40 Abs. 1, d) | 13.09.2016 | 17.09.2016 | geändert | GS 2016/034 |
 | § 40 Abs. 1, e) | 17.02.2015 | 28.02.2015 | geändert | GS 2015/007 |
+| § 40 Abs. 1, e) | 13.09.2016 | 17.09.2016 | aufgehoben | GS 2016/034 |
 
 [^1]: BGS 721.51
 [^2]: BGS 721.52
 [^3]: SR 943.02
-[^4]: BGS 751.12
-[^5]: GS 25, 387
-[^6]: Inkrafttreten am 1. Okt. 2005
+[^4]: GS 25, 387
+[^5]: Inkrafttreten am 1. Okt. 2005
