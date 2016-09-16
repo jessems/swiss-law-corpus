@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.53"
 title: "Submissionsverordnung"
 lang: "de"
-version: "2015-02-28"
-source: "https://www.lexfind.ch/tolv/111934/de"
+version: "2016-09-17"
+source: "https://www.lexfind.ch/tolv/111940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20786"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Submissionsverordnung
 (SubV)
-Vom 20. September 2005 (Stand 28. Februar 2015)
+Vom 20. September 2005 (Stand 17. September 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 2 des Submissionsgesetzes vom 2. Juni 20051),
@@ -542,15 +542,9 @@ Zuschlagskompetenzen
 Bei der kantonalen Verwaltung sind zur Vergabe von Aufträgen zuständig: *
 a) bei einem Auftragswert bis Fr. 150'000.– das jeweilige Amt;
 b) bei einem Auftragswert über Fr. 150’000.– bis Fr. 500’000.– die jeweilige Direktion;
-c) bei einem Auftragswert über Fr. 500'000.– bis Fr. 2 Mio. die für das
-betreffende Objekt zuständige regierungsrätliche Baudelegation;
-d) bei einem Auftragswert über Fr. 2 Mio. der Regierungsrat; der Regierungsrat ist ferner zuständig zur Vergabe von Aufträgen mit einem
-Auftragswert von über Fr. 500'000.–, sofern für das betreffende Objekt
-keine regierungsrätliche Delegation besteht;
-e) * bei einem Auftragswert zwischen Fr. 500'000.– und Fr. 1,5 Mio. die
-Baudirektion für Strassenbauvorhaben gemäss dem jeweiligen
-Kantonsratsbeschluss über das Strassenbauprogramm, auf welchen
-sich das Projekt stützt1).
+c) * …
+d) * bei einem Auftragswert über Fr. 500'000.– der Regierungsrat;
+e) * …
 2
 Die Direktion ist berechtigt, ihre Vergabekompetenz bis Fr. 250 000.– zu
 delegieren.
@@ -568,29 +562,27 @@ d) über die Verkürzung der Fristen gemäss § 19.
 2
 Die anderen Auftraggeberinnen und Auftraggeber, die unter das Submissionsgesetz fallen, bestimmen die Verfahrenskompetenzen selber.
 
-1)
-
-14
-
-BGS 751.12
-
-721.53
 10. Schlussbestimmungen
 § 42
 Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieser Verordnung wird die Vollziehungsverordnung
 zum Gesetz über das öffentliche Beschaffungswesen (Submissionsverordnung) vom 10. September 19961) aufgehoben.
+1)
+
+14
+
+GS 25, 387
+
+721.53
 § 43
 Inkrafttreten
 1
 Diese Verordnung tritt am Tage nach der Publikation im Amtsblatt in
 Kraft2).
 
-1)
 2)
 
-GS 25, 387
 Inkrafttreten am 1. Okt. 2005
 
 15
@@ -598,21 +590,40 @@ Inkrafttreten am 1. Okt. 2005
 721.53
 
 Änderungstabelle - Nach Beschluss
+
+16
+
 Beschluss
 20.09.2005
 01.03.2011
 17.02.2015
-
-16
 
 Inkrafttreten
 01.10.2005
 01.01.2012
 28.02.2015
 
+13.09.2016
+
+17.09.2016
+
+13.09.2016
+
+17.09.2016
+
+13.09.2016
+
+17.09.2016
+
 Element
 Erlass
 § 40 Abs. 1
+§ 40 Abs. 1,
+e)
+§ 40 Abs. 1,
+c)
+§ 40 Abs. 1,
+d)
 § 40 Abs. 1,
 e)
 
@@ -626,32 +637,59 @@ GS 28, 479
 GS 31, 143
 GS 2015/007
 
+aufgehoben
+
+GS 2016/034
+
+geändert
+
+GS 2016/034
+
+aufgehoben
+
+GS 2016/034
+
 721.53
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
 § 40 Abs. 1
+§ 40 Abs. 1, c)
+§ 40 Abs. 1, d)
+§ 40 Abs. 1, e)
 § 40 Abs. 1, e)
 
 Beschluss
 20.09.2005
 01.03.2011
+13.09.2016
+13.09.2016
 17.02.2015
+13.09.2016
 
 Inkrafttreten
 01.10.2005
 01.01.2012
+17.09.2016
+17.09.2016
 28.02.2015
+17.09.2016
 
 Änderung
 Erstfassung
 geändert
+aufgehoben
 geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 28, 479
 GS 31, 143
+GS 2016/034
+GS 2016/034
 GS 2015/007
+GS 2016/034
 
 17
