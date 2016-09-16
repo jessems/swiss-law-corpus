@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2015-05-16"
-source: "https://www.lexfind.ch/tolv/102293/de"
+version: "2016-09-17"
+source: "https://www.lexfind.ch/tolv/102296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 153.3
 
 Delegationsverordnung
-Vom 23. November 1999 (Stand 16. Mai 2015)
+Vom 23. November 1999 (Stand 17. September 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 19981),
@@ -94,9 +94,7 @@ im Rahmen eines Zwischenentscheides über die Gewährung der unentgeltlichen Rec
 3
 Sistierungsverfügungen sind nur delegiert, sofern die Parteien die Sistierung einvernehmlich beantragen oder ihr zugestimmt haben. *
 4
-Die zuständige Direktion kann in folgenden Fällen über Einsprachen
-gemäss § 38 des Planungs- und Baugesetzes vom 26. November 19981),
-Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungsund Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden: *
+Die zuständige Direktion kann in folgenden Fällen über Einsprachen gemäss § 38 des Planungs- und Baugesetzes vom 26. November 19981), Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungsund Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden: *
 a) Der Regierungsrat ist offensichtlich nicht zuständig.
 b) * Die Beschwerdeführerin oder der Beschwerdeführer ist offensichtlich
 nicht zur Beschwerde legitimiert.
@@ -177,9 +175,8 @@ Die Direktion des Innern entscheidet aufgrund der Anträge einer vom
 Regierungsrat gewählten Fachkommission;
 r) * Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen sowie das Haager Erwachsenenschutzübereinkommen und
 als Vollzugsbehörde für Rückführungen bei Kindesentführungen
-(Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführungen und die Haager Übereinkommen zum Schutz von Kindern
-und Erwachsenen vom 21. Dezember 2007 [BG-KKE];
-SR 211.222.32);
+(Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführungen und die Haager Übereinkommen zum Schutz von Kindern und
+Erwachsenen vom 21. Dezember 2007 [BG-KKE]; SR 211.222.32);
 
 5
 
@@ -369,6 +366,7 @@ oder mit Auflagen und Bedingungen zu versehen.
 3.
 Die Delegation entfällt auch im Falle einer Koordination eines
 Genehmigungsbeschlusses mit einem Verwaltungsbeschwerdeentscheid gemäss § 42 Abs. 2 PBG.
+d) * …
 
 1)
 2)
@@ -381,9 +379,6 @@ SR 142.20
 SR 142.205
 
 153.3
-d) * Kreditfreigabe (§ 3 KRB über das Strassenbauprogramm,
-BGS 751.12); Vorprojekte für Strassenbauvorhaben, die mutmassliche
-Baukosten ab Fr. 500'000.– auslösen, sind dem Regierungsrat zur Genehmigung einzureichen. Sofern ein Projekt aus mehreren zusammenhängenden Einzelobjekten besteht, ist die Gesamtsumme massgebend.
 e) * Erwerb und Veräusserung von Grundstücken sowie entsprechende
 Dienstbarkeitsgeschäfte, die nicht dauernd der Nutzung für öffentliche
 Zwecke dienen (Finanzvermögen) bis zum Betrag von Fr. 500'000.–
@@ -413,6 +408,7 @@ des Verzeichnisses im Anhang (§ 7 Abs. 2 und 4 GewG vom 25. Nov.
 1999; BGS 731.1);
 p) * Erlass von Gewässerlinien an öffentlichen Gewässern (§ 14 Abs. 1
 GewG vom 25. Nov. 1999; BGS 731.1).
+
 11
 
 153.3
@@ -920,8 +916,8 @@ geändert
 eingefügt
 eingefügt
 geändert
-aufgehoben
 geändert
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -1831,6 +1827,7 @@ Beschluss
 17.02.2015
 17.02.2015
 12.05.2015
+13.09.2016
 
 22
 
@@ -1860,6 +1857,7 @@ Inkrafttreten
 28.02.2015
 28.02.2015
 16.05.2015
+17.09.2016
 
 Element
 § 8 Abs. 1, m)
@@ -1887,6 +1885,7 @@ Element
 § 7 Abs. 1, d)
 § 10 Abs. 1, a)
 § 8 Abs. 1, b)
+§ 7 Abs. 1, d)
 
 Änderung
 eingefügt
@@ -1913,6 +1912,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
+aufgehoben
 aufgehoben
 
 GS Fundstelle
@@ -1941,6 +1941,7 @@ GS 2015/007
 GS 2015/007
 GS 2015/007
 GS 2015/014
+GS 2016/034
 
 153.3
 
@@ -2780,6 +2781,7 @@ Element
 § 7 Abs. 1, c)
 § 7 Abs. 1, d)
 § 7 Abs. 1, d)
+§ 7 Abs. 1, d)
 § 7 Abs. 1, e)
 § 7 Abs. 1, e)
 § 7 Abs. 1, e)
@@ -2801,7 +2803,6 @@ Element
 § 7 Abs. 1, l)
 § 7 Abs. 1, l)
 § 7 Abs. 1, l)
-§ 7 Abs. 1, m)
 
 Beschluss
 24.01.2012
@@ -2821,6 +2822,7 @@ Beschluss
 19.06.2012
 27.05.2008
 17.02.2015
+13.09.2016
 06.01.2004
 06.01.2004
 31.05.2005
@@ -2842,7 +2844,6 @@ Beschluss
 18.12.2001
 27.05.2008
 14.05.2013
-06.01.2004
 
 Inkrafttreten
 01.03.2012
@@ -2862,6 +2863,7 @@ Inkrafttreten
 01.07.2012
 01.06.2008
 28.02.2015
+17.09.2016
 01.01.2004
 01.01.2004
 11.06.2005
@@ -2883,7 +2885,6 @@ Inkrafttreten
 01.01.2002
 01.06.2008
 01.06.2013
-01.01.2004
 
 Änderung
 eingefügt
@@ -2904,6 +2905,7 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -2924,7 +2926,6 @@ geändert
 eingefügt
 geändert
 aufgehoben
-eingefügt
 
 GS Fundstelle
 GS 31, 395
@@ -2944,6 +2945,7 @@ GS 31, 57
 GS 31, 539
 GS 29, 749
 GS 2015/007
+GS 2016/034
 GS 28, 7
 GS 28, 7
 GS 28, 359
@@ -2965,12 +2967,12 @@ GS 29, 749
 GS 27, 293
 GS 29, 749
 GS 2013/020
-GS 28, 7
 
 27
 
 153.3
 Element
+§ 7 Abs. 1, m)
 § 7 Abs. 1, m)
 § 7 Abs. 1, n)
 § 7 Abs. 1, o)
@@ -3009,11 +3011,11 @@ Element
 § 10 Abs. 1, c)
 § 10 Abs. 1, d)
 § 12 Abs. 1, 1., b)
-§ 12 Abs. 1, 2., a)
 
 28
 
 Beschluss
+06.01.2004
 27.05.2008
 27.05.2008
 07.07.2009
@@ -3052,9 +3054,9 @@ Beschluss
 27.05.2008
 27.05.2008
 22.02.2011
-01.04.2014
 
 Inkrafttreten
+01.01.2004
 01.06.2008
 01.06.2008
 01.07.2009
@@ -3093,9 +3095,9 @@ Inkrafttreten
 01.06.2008
 01.06.2008
 01.03.2011
-12.04.2014
 
 Änderung
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -3133,10 +3135,10 @@ geändert
 aufgehoben
 geändert
 eingefügt
-aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 28, 7
 GS 29, 749
 GS 29, 749
 GS 30, 225
@@ -3175,10 +3177,10 @@ GS 2014/008
 GS 29, 749
 GS 29, 749
 GS 31, 57
-GS 2014/008
 
 153.3
 Element
+§ 12 Abs. 1, 2., a)
 § 12 Abs. 1, 2., b)
 § 12 Abs. 1, 2., c)
 § 12 Abs. 1, 3.
@@ -3207,6 +3209,7 @@ Element
 
 Beschluss
 01.04.2014
+01.04.2014
 18.12.2001
 06.01.2004
 22.02.2011
@@ -3234,6 +3237,7 @@ Beschluss
 
 Inkrafttreten
 12.04.2014
+12.04.2014
 01.01.2002
 01.01.2004
 01.03.2011
@@ -3260,6 +3264,7 @@ Inkrafttreten
 01.03.2012
 
 Änderung
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -3287,6 +3292,7 @@ geändert
 Titel geändert
 
 GS Fundstelle
+GS 2014/008
 GS 2014/008
 GS 27, 293
 GS 28, 7
