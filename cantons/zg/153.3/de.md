@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2015-05-16"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/1426/show_as_json"
+version: "2016-09-17"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/1567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Delegationsverordnung
 
-Vom 23. November 1999 (Stand 16. Mai 2015)
+Vom 23. November 1999 (Stand 17. September 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -171,7 +171,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
   -  im kantonalen Verfahren eine Einsprache durch Sachentscheid zu beurteilen ist, oder
   -  im gemeindlichen Verfahren eine Einwendung nicht hat gütlich beigelegt werden können, oder wenn die Direktion erwägt, eine Genehmigung zu verweigern, sie nur teilweise auszusprechen oder mit Auflagen und Bedingungen zu versehen.
   -  Die Delegation entfällt auch im Falle einer Koordination eines Genehmigungsbeschlusses mit einem Verwaltungsbeschwerdeentscheid gemäss § 42 Abs. 2 PBG.
-- d) \* Kreditfreigabe (§ 3 KRB über das Strassenbauprogramm, BGS 751.12); Vorprojekte für Strassenbauvorhaben, die mutmassliche Baukosten ab Fr. 500'000.– auslösen, sind dem Regierungsrat zur Genehmigung einzureichen. Sofern ein Projekt aus mehreren zusammenhängenden Einzelobjekten besteht, ist die Gesamtsumme massgebend.
+- d) \* …
 - e) \* Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die nicht dauernd der Nutzung für öffentliche Zwecke dienen (Finanzvermögen) bis zum Betrag von Fr. 500'000.– (§ 35 Abs. 2 Bst. b FHG, BGS 611.1);
 - f) \* Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die dauernd der Nutzung für öffentliche Zwecke dienen (Verwaltungsvermögen) gestützt auf einen Ausgabenbeschluss des Kantonsrats bis zum Betrag von Fr. 500'000.– (§ 35 Abs. 3 FHG, BGS 611.1);
 - g) \* Entscheid über die Öffentlichkeit von Strassen und Wegen (§ 4 Abs. 2 des Gesetzes über Strassen und Wege vom 30. Mai 1996, BGS 751.14);
@@ -544,6 +544,7 @@ GS 26, 471
 | 17.02.2015 | 28.02.2015 | § 7 Abs. 1, d) | geändert | GS 2015/007 |
 | 17.02.2015 | 28.02.2015 | § 10 Abs. 1, a) | geändert | GS 2015/007 |
 | 12.05.2015 | 16.05.2015 | § 8 Abs. 1, b) | aufgehoben | GS 2015/014 |
+| 13.09.2016 | 17.09.2016 | § 7 Abs. 1, d) | aufgehoben | GS 2016/034 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -719,6 +720,7 @@ GS 26, 471
 | § 7 Abs. 1, c) | 19.06.2012 | 01.07.2012 | geändert | GS 31, 539 |
 | § 7 Abs. 1, d) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 7 Abs. 1, d) | 17.02.2015 | 28.02.2015 | geändert | GS 2015/007 |
+| § 7 Abs. 1, d) | 13.09.2016 | 17.09.2016 | aufgehoben | GS 2016/034 |
 | § 7 Abs. 1, e) | 06.01.2004 | 01.01.2004 | aufgehoben | GS 28, 7 |
 | § 7 Abs. 1, e) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 7 Abs. 1, e) | 31.05.2005 | 11.06.2005 | geändert | GS 28, 359 |
