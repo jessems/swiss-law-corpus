@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convenzione dell'8 novembre 1968 sulla circolazione stradale (con All.)"
 lang: "it"
-version: "2016-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20160323/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20160323-it-pdf-a.pdf"
+version: "2016-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20160919/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20160919-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 15 dicembre 19782
 Istrumento di ratificazione depositato dalla Svizzera l’11 dicembre 1991
 Entrata in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 23 marzo 2016)
+(Stato 19 settembre 2016)
 
 Le Parti contraenti,
 nell’intento di facilitare la circolazione stradale internazionale e di accrescere la
@@ -2749,21 +2749,17 @@ Allegato 2125
 Numero e targa di immatricolazione degli autoveicoli e dei
 rimorchi in circolazione internazionale
 1. Il numero di immatricolazione previsto agli articoli 35 e 36 della Convenzione
-deve essere composto sia di cifre, sia di cifre e di lettere. Le cifre debbono essere
-delle cifre arabe e le lettere debbono essere in caratteri latini maiuscoli. Possono,
-tuttavia, essere impiegate altre cifre o caratteri, ma il numero di immatricolazione
-deve allora essere ripetuto in cifre arabe ed in caratteri latini maiuscoli.
+deve essere composto di cifre o di lettere, oppure di cifre e di lettere. Le cifre debbono essere cifre arabe e le lettere debbono essere in caratteri latini maiuscoli. Possono, tuttavia, essere impiegate altre cifre o caratteri, ma il numero di immatricolazione deve allora essere ripetuto in cifre arabe e in caratteri latini maiuscoli.
 2. Il numero di immatricolazione deve essere composto ed apposto in modo da
 essere leggibile di giorno con tempo chiaro ad una distanza minima di 40 metri (130
 piedi) da un osservatore posto sull’asse del veicolo e con il veicolo fermo; tuttavia le
 Parti contraenti possono, per i veicoli che esse immatricolano, ridurre tale distanza
 minima di leggibilità per i motocicli e per delle categorie speciali di autoveicoli sulle
 quali sarebbe difficile dare ai numeri di immatricolazione delle dimensioni sufficienti perché siano leggibili a 40 metri (130 piedi).
-3. Nel caso in cui il numero di immatricolazione è apposto su di una targa, tale
-targa deve essere piatta e fissata in posizione verticale e perpendicolare al piano
-longitudinale mediano del veicolo. Nel caso in cui il numero è apposto o dipinto sul
-veicolo, la superficie sulla quale è apposto o dipinto deve essere piana e verticale e
-deve essere perpendicolare al piano longitudinale mediano del veicolo.
+3. Nel caso in cui il numero di immatricolazione è apposto su di una targa, tale targa
+deve essere piatta e fissata in posizione verticale e perpendicolare al piano longitudinale mediano del veicolo. Nel caso in cui il numero è apposto o dipinto sul veicolo,
+la superficie sulla quale è apposto o dipinto deve essere piana e verticale e deve
+essere perpendicolare al piano longitudinale mediano del veicolo.
 4. Senza pregiudizio delle disposizioni dell’allegato 5, paragrafo 61, comma g della
 presente Convenzione, il fondo della targa di immatricolazione sulla quale sono
 apposti il numero di immatricolazione e, se del caso, il segno distintivo dello Stato di
@@ -2777,8 +2773,8 @@ quale è scritto il numero di immatricolazione.
 
 50
 
-Aggiornato dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006
-(RU 2007 3599).
+Aggiornato dagli emendamenti del 28 set. 2004 (RU 2007 3599) e del 9 mar. 2015, in
+vigore dal 19 set. 2016 (RU 2016 2299).
 
 0.741.10
 
