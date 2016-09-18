@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convention du 8 novembre 1968 sur la circulation routière (avec annexes)"
 lang: "fr"
-version: "2016-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20160323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20160323-fr-pdf-a.pdf"
+version: "2016-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20160919/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20160919-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 15 décembre 19781
 Instrument de ratification déposé par la Suisse le 11 décembre 1991
 Entrée en vigueur pour la Suisse le 11 décembre 1992
 
-(Etat le 23 mars 2016)
+(Etat le 19 septembre 2016)
 
 Les Parties contractantes,
 désireuses de faciliter la circulation routière internationale et d’accroître la sécurité
@@ -185,8 +185,8 @@ peuvent, à condition de faire une déclaration à cet effet, conformément au
 6
 7
 
-Nouveau terme selon les Am. en vigueur depuis le 3 sept. 1993
-(RO 1993 3402). Il a été tenu compte de cette mod. dans tout le texte.
+Nouveau terme selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402). Il a été
+tenu compte de cette mod. dans tout le texte.
 Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
 (RS 0.741.101 annexe ch. 3).
 
@@ -2725,9 +2725,11 @@ Annexe 2126
 
 Numéro et plaque d’immatriculation des automobiles et des
 remorques en circulation internationale
-1. Le numéro d’immatriculation visé aux articles 35 et 36 de la Convention doit être
-composé soit de chiffres, soit de chiffres et de lettres. Les chiffres doivent être des
-chiffres arabes et les lettres doivent être en caractères latins majuscules. Il peut, toutefois, être employé d’autres chiffres ou caractères, mais le numéro d’immatriculation doit alors être répété en chiffres arabes et en caractères latins majuscules.
+1. Le numéro d’immatriculation visé aux art. 35 et 36 de la Convention doit être
+composé soit de chiffres, soit de lettres, soit de chiffres et de lettres. Les chiffres
+doivent être des chiffres arabes et les lettres doivent être en caractères latins majuscules. Il peut, toutefois, être employé d’autres chiffres ou caractères, mais le numéro
+d’immatriculation doit alors être répété en chiffres arabes et en caractères latins
+majuscules.
 2. Le numéro d’immatriculation doit être composé et apposé de façon à être lisible
 de jour par temps clair à une distance minimale de 40 m (130 pieds) par un observateur placé dans l’axe du véhicule et le véhicule étant arrêté; les Parties contractantes peuvent, toutefois, pour les véhicules qu’elles immatriculent, réduire cette
 distance minimale de lisibilité pour les motocycles et pour des catégories spéciales
@@ -2746,8 +2748,8 @@ laquelle est inscrit le numéro d’immatriculation.
 
 126
 
-Mis à jour par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
+Mise à jour par les Am. du 28 sept. 2004 (RO 2007 3599) et du 9 mars 2015, en vigueur
+depuis le 19 sept. 2016 (RO 2016 2299).
 
 49
 
