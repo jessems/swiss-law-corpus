@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.11"
 title: "Verordnung zum Finanzhaushaltsgesetz"
 lang: "de"
-version: "2013-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/310.11/versions/1600/show_as_json"
+version: "2016-09-20"
+source: "https://bl.clex.ch/api/de/texts_of_law/310.11/versions/1601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2778"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Finanzhaushaltsgesetz
 
-Vom 26.11.1996 (Stand 01.03.2013)
+Vom 26.11.1996 (Stand 20.09.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -300,29 +300,49 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 # 8 Budget und Rechnung
 
+###### § 34a \* Aufgaben- und Finanzplan
+
+<sup>1</sup> Das Budget mit seinen Anhängen und der Finanzplan sind im Aufgaben- und Finanzplan zusammengefasst.
+
+<sup>2</sup> Das Budget bildet das 1. Jahr des Aufgaben- und Finanzplans, der Finanzplan die 3 darauffolgenden Jahre.
+
+<sup>3</sup> Der Aufgaben- und Finanzplan wird dem Landrat zur Festsetzung des Budgets und zur Genehmigung des Finanzplans unterbreitet.
+
 ###### § 35 Budgetrichtlinien
 
-<sup>1</sup> Die Finanz- und Kirchendirektion entwirft für jedes Voranschlagsjahr Richtlinien zur Budgetierung.
+<sup>1</sup> Die Finanz- und Kirchendirektion entwirft jährlich Planungsrichtlinien für den Aufgaben- und Finanzplan. \*
 
-<sup>2</sup> Diese berücksichtigen die letzte Staatsrechnung, den Finanzplan, den Leistungsauftrag sowie die wirtschaftlichen Rahmenbedingungen.
+<sup>2</sup> Diese berücksichtigen insbesondere die letzte Staatsrechnung, das Budget des laufenden Jahres, den Finanzplan, sowie die wirtschaftlichen Rahmenbedingungen. \*
 
-<sup>3</sup> Die Finanz- und Kirchendirektion unterbreitet den Entwurf der Budgetrichtlinien dem Regierungsrat zum Beschluss.
+<sup>3</sup> Die Finanz- und Kirchendirektion unterbreitet den Entwurf der Planungsrichtlinien dem Regierungsrat zum Beschluss. \*
 
-<sup>4</sup> Die vom Regierungsrat beschlossenenen Budgetrichtlinien werden der Finanzkommission zur Kenntnisnahme unterbreitet.
+<sup>4</sup> Die vom Regierungsrat beschlossenen Planungsrichtlinien werden der Finanzkommission zur Kenntnisnahme unterbreitet. \*
 
-<sup>5</sup> Die Verwaltungseinheiten budgetieren nach Massgabe der beschlossenen Budgetrichtlinien.
+<sup>5</sup> Die Verwaltungseinheiten budgetieren und planen nach Massgabe der beschlossenen Planungsrichtlinien. \*
 
 ###### § 36 Finanzplan
 
-<sup>1</sup> Die Finanz- und Kirchendirektion entwirft den Finanzplan zum Budget und zum Regierungsprogramm.
+<sup>1</sup> Die Finanz- und Kirchendirektion entwirft den Aufgaben- und Finanzplan. \*
 
-<sup>2</sup> Die Verwaltungseinheiten liefern der Direktion die angeforderten Unterlagen und das Zahlenmaterial.
+<sup>2</sup> Die Verwaltungseinheiten liefern der Finanz- und Kirchendirektion die angeforderten Unterlagen und das Zahlenmaterial. \*
+
+###### § 36a \* Jahresprogramm
+
+<sup>1</sup> Das Jahresprogramm ist auf das Budget des Aufgaben- und Finanzplans abgestimmt.
+
+<sup>2</sup> Es wird dem Landrat zur Kenntnisnahme unterbreitet.
+
+###### § 36b \* Jahresbericht
+
+<sup>1</sup> Die Staatsrechnung mit ihren Anhängen und der Amtsbericht sind im Jahresbericht zusammengefasst.
+
+<sup>2</sup> Der Jahresbericht wird dem Landrat zur Abnahme der Staatsrechnung und zur Genehmigung des Amtsberichts unterbreitet.
 
 ###### § 37 Spezialfinanzierungen
 
 <sup>1</sup> Spezialfinanzierungen sind Bestandteil der kantonalen Rechnung.
 
-<sup>2</sup> Sie werden im Finanzplan, im Voranschlag und in der Jahresrechnung separat ausgewiesen.
+<sup>2</sup> Sie werden im Aufgaben- und Finanzplan sowie in der Staatsrechnung separat ausgewiesen. \*
 
 <sup>3</sup> Für die Verwaltung der Spezialfinanzierungen ist der Regierungsrat zuständig.
 
@@ -431,6 +451,17 @@ GS 32.669
 | 02.06.2009 | 01.07.2009 | § 7 | aufgehoben | GS 36.1140 |
 | 07.09.2010 | 01.10.2010 | § 12 | aufgehoben | GS 37.205 |
 | 15.01.2013 | 01.03.2013 | § 20 Abs. 1, Bst. b. | geändert | wg. GS 38.12 |
+| 30.08.2016 | 20.09.2016 | § 34a | eingefügt | GS 2016.037 |
+| 30.08.2016 | 20.09.2016 | § 35 Abs. 1 | geändert | GS 2016.037 |
+| 30.08.2016 | 20.09.2016 | § 35 Abs. 2 | geändert | GS 2016.037 |
+| 30.08.2016 | 20.09.2016 | § 35 Abs. 3 | geändert | GS 2016.037 |
+| 30.08.2016 | 20.09.2016 | § 35 Abs. 4 | geändert | GS 2016.037 |
+| 30.08.2016 | 20.09.2016 | § 35 Abs. 5 | geändert | GS 2016.037 |
+| 30.08.2016 | 20.09.2016 | § 36 Abs. 1 | geändert | GS 2016.037 |
+| 30.08.2016 | 20.09.2016 | § 36 Abs. 2 | geändert | GS 2016.037 |
+| 30.08.2016 | 20.09.2016 | § 36a | eingefügt | GS 2016.037 |
+| 30.08.2016 | 20.09.2016 | § 36b | eingefügt | GS 2016.037 |
+| 30.08.2016 | 20.09.2016 | § 37 Abs. 2 | geändert | GS 2016.037 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -446,6 +477,17 @@ GS 32.669
 | § 26 | 17.06.2008 | 01.07.2008 | aufgehoben | GS 36.704 |
 | § 27 | 17.06.2008 | 01.07.2008 | aufgehoben | GS 36.704 |
 | § 28 | 17.06.2008 | 01.07.2008 | aufgehoben | GS 36.704 |
+| § 34a | 30.08.2016 | 20.09.2016 | eingefügt | GS 2016.037 |
+| § 35 Abs. 1 | 30.08.2016 | 20.09.2016 | geändert | GS 2016.037 |
+| § 35 Abs. 2 | 30.08.2016 | 20.09.2016 | geändert | GS 2016.037 |
+| § 35 Abs. 3 | 30.08.2016 | 20.09.2016 | geändert | GS 2016.037 |
+| § 35 Abs. 4 | 30.08.2016 | 20.09.2016 | geändert | GS 2016.037 |
+| § 35 Abs. 5 | 30.08.2016 | 20.09.2016 | geändert | GS 2016.037 |
+| § 36 Abs. 1 | 30.08.2016 | 20.09.2016 | geändert | GS 2016.037 |
+| § 36 Abs. 2 | 30.08.2016 | 20.09.2016 | geändert | GS 2016.037 |
+| § 36a | 30.08.2016 | 20.09.2016 | eingefügt | GS 2016.037 |
+| § 36b | 30.08.2016 | 20.09.2016 | eingefügt | GS 2016.037 |
+| § 37 Abs. 2 | 30.08.2016 | 20.09.2016 | geändert | GS 2016.037 |
 
 [^1]: GS 29.492, SGS 310
 [^2]: Handbuch des Rechnungswesens der öffentlichen Haushalte, 1981, Konferenz der Kantonalen Finanzdirektoren.
