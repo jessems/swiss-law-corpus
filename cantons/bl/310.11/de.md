@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.11"
 title: "Verordnung zum Finanzhaushaltsgesetz"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/10149/de"
+version: "2016-09-20"
+source: "https://www.lexfind.ch/tolv/10151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2778"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Finanzhaushaltsgesetz
-Vom 26. November 1996 (Stand 1. März 2013)
+Vom 26. November 1996 (Stand 20. September 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -486,46 +486,64 @@ GS 32.669
 Ausgaben für die Anpassung regionaler Strassennetzpläne sind in der Laufenden Rechnung zu verbuchen.
 
 8 Budget und Rechnung
+§ 34a * Aufgaben- und Finanzplan
+1
+Das Budget mit seinen Anhängen und der Finanzplan sind im Aufgaben- und
+Finanzplan zusammengefasst.
+2
+Das Budget bildet das 1. Jahr des Aufgaben- und Finanzplans, der Finanzplan die 3 darauffolgenden Jahre.
+3
+Der Aufgaben- und Finanzplan wird dem Landrat zur Festsetzung des Bud gets und zur Genehmigung des Finanzplans unterbreitet.
 § 35
 Budgetrichtlinien
 1
-Die Finanz- und Kirchendirektion entwirft für jedes Voranschlagsjahr Richtlinien zur Budgetierung.
+Die Finanz- und Kirchendirektion entwirft jährlich Planungsrichtlinien für den
+Aufgaben- und Finanzplan. *
 2
-Diese berücksichtigen die letzte Staatsrechnung, den Finanzplan, den Leistungsauftrag sowie die wirtschaftlichen Rahmenbedingungen.
+Diese berücksichtigen insbesondere die letzte Staatsrechnung, das Budget
+des laufenden Jahres, den Finanzplan, sowie die wirtschaftlichen Rahmenbedingungen. *
 3
-Die Finanz- und Kirchendirektion unterbreitet den Entwurf der Budgetrichtlinien dem Regierungsrat zum Beschluss.
+Die Finanz- und Kirchendirektion unterbreitet den Entwurf der Planungsrichtlinien dem Regierungsrat zum Beschluss. *
 4
-Die vom Regierungsrat beschlossenenen Budgetrichtlinien werden der Finanzkommission zur Kenntnisnahme unterbreitet.
+Die vom Regierungsrat beschlossenen Planungsrichtlinien werden der Finanzkommission zur Kenntnisnahme unterbreitet. *
 5
-Die Verwaltungseinheiten budgetieren nach Massgabe der beschlossenen
-Budgetrichtlinien.
+Die Verwaltungseinheiten budgetieren und planen nach Massgabe der beschlossenen Planungsrichtlinien. *
 § 36
 Finanzplan
 1
-Die Finanz- und Kirchendirektion entwirft den Finanzplan zum Budget und
-zum Regierungsprogramm.
+Die Finanz- und Kirchendirektion entwirft den Aufgaben- und Finanzplan. *
 2
-Die Verwaltungseinheiten liefern der Direktion die angeforderten Unterlagen
-und das Zahlenmaterial.
+Die Verwaltungseinheiten liefern der Finanz- und Kirchendirektion die angeforderten Unterlagen und das Zahlenmaterial. *
+§ 36a * Jahresprogramm
+1
+Das Jahresprogramm ist auf das Budget des Aufgaben- und Finanzplans abgestimmt.
+2
+Es wird dem Landrat zur Kenntnisnahme unterbreitet.
+§ 36b * Jahresbericht
+1
+Die Staatsrechnung mit ihren Anhängen und der Amtsbericht sind im Jahres bericht zusammengefasst.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.669
+
+310.11
+
+10
+2
+
+Der Jahresbericht wird dem Landrat zur Abnahme der Staatsrechnung und
+zur Genehmigung des Amtsberichts unterbreitet.
 § 37
 Spezialfinanzierungen
 1
 Spezialfinanzierungen sind Bestandteil der kantonalen Rechnung.
 2
-Sie werden im Finanzplan, im Voranschlag und in der Jahresrechnung separat ausgewiesen.
+Sie werden im Aufgaben- und Finanzplan sowie in der Staatsrechnung separat ausgewiesen. *
 3
 Für die Verwaltung der Spezialfinanzierungen ist der Regierungsrat zuständig.
 4
 Einlagen und Entnahmen aus Spezialfinanzierungen sind in der Laufenden
 Rechnung zu verbuchen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.669
-
-10
-
-310.11
 
 9 Änderungsbestimmungen
 § 38
@@ -546,34 +564,24 @@ Die Verordnung vom 20. Dezember 1994 5) über die Gebühren des Lufthygienemates
 Änderung der Verordnung über die JMS-Dienstverhältnisse
 1
 Die Verordnung vom 10. April 1973 7) über die Dienstverhältnisse in den Jugendmusikschulen wird wie folgt geändert: ...8)
-§ 42
-Änderung der Gebührenverordnung zum Zivilrecht
-1
-Die Verordnung vom 8. Januar 19919) über die Gebühren zum Zivilrecht wird
-wie folgt geändert: ...10)
-§ 43
-Änderung der Verordnung über Beiträge an die JMS
-1
-Die Regierungsratsverordnung vom 10. April 1973 11) über Staatsbeiträge an
-Jugendmusikschulen wird wie folgt geändert: ...12)
-§ 44
-Änderung der Verordnung über Beiträge an Sonderschulen
-1
-Die Verordnung vom 27. Dezember 197713) über die Beiträge an Sonderschulen und Heime wird wie folgt geändert: ...14)
-1) GS 26.289, SGS 140.24
-2) GS 32.678
-3) GS 31.639, SGS 144.271
-4) GS 32.678
-5) GS 31.896, SGS 144.611
-6) GS 32.678
-7) GS 25.88, SGS 156.81
-8) GS 32.678
-9) GS 31.491, SGS 211.71
-10) GS 32.679
-11) GS 25.84, SGS 366.12
-12) GS 32.679
-13) GS 26.648, SGS 368.42
-14) GS 32.679
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+
+GS 26.289, SGS 140.24
+GS 32.678
+GS 31.639, SGS 144.271
+GS 32.678
+GS 31.896, SGS 144.611
+GS 32.678
+GS 25.88, SGS 156.81
+GS 32.678
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -583,52 +591,56 @@ GS 32.669
 
 310.11
 
+§ 42
+Änderung der Gebührenverordnung zum Zivilrecht
+1
+Die Verordnung vom 8. Januar 19911) über die Gebühren zum Zivilrecht wird
+wie folgt geändert: ...2)
+§ 43
+Änderung der Verordnung über Beiträge an die JMS
+1
+Die Regierungsratsverordnung vom 10. April 1973 3) über Staatsbeiträge an
+Jugendmusikschulen wird wie folgt geändert: ...4)
+§ 44
+Änderung der Verordnung über Beiträge an Sonderschulen
+1
+Die Verordnung vom 27. Dezember 19775) über die Beiträge an Sonderschulen und Heime wird wie folgt geändert: ...6)
 § 45
 
 Änderung der Bewilligungsgebührenverordnung für Abfallanlagen
 1
-Die Verordnung vom 14. September 19931) über Bewilligungsgebühren für
-Abfallanlagen wird wie folgt geändert: ...2)
+Die Verordnung vom 14. September 19937) über Bewilligungsgebühren für
+Abfallanlagen wird wie folgt geändert: ...8)
 § 46
 Änderung der Gebührenverordnung zum Energiegesetz
 1
-Die Verordnung vom 12. Oktober 1993 3) über Bewilligungen nach dem Energiegesetz wird wie folgt geändert: ...4)
+Die Verordnung vom 12. Oktober 1993 9) über Bewilligungen nach dem Energiegesetz wird wie folgt geändert: ...10)
 § 47
 Änderung der Verordnung über den Bevölkerungsschutz
 1
-Die Verordnung vom 24. Juli 1990 5) zu Gesetz und Dekret über den zivilen
-Schutz der Bevölkerung und der Kulturgüter wird wie folgt geändert: ... 6)
+Die Verordnung vom 24. Juli 199011) zu Gesetz und Dekret über den zivilen
+Schutz der Bevölkerung und der Kulturgüter wird wie folgt geändert: ... 12)
 § 48
 
 Änderung der Gebührenverordnung über das Gewässerschutzrecht
 1
-Die Verordnung vom 28. März 19957) über die Gebühren für den Vollzug des
-Gewässerschutzrechts wird wie folgt geändert: ... 8)
-§ 49
+Die Verordnung vom 28. März 1995 13) über die Gebühren für den Vollzug des
+Gewässerschutzrechts wird wie folgt geändert: ... 14)
 
-Änderung der Regierungsratsverordnung über den Teuerungsausgleich auf BVK-Renten
-1
-Die Regierungsratsverordnung vom 13. August 1979 9) über die Teuerungszulagen auf den Renten der Beamtenversicherungskasse wird wie folgt geändert:
-...10)
-§ 50
-Änderung der Gebührenverordnung über den Giftverkehr
-1
-Die Verordnung vom 8. Februar 1994 11) über Bewilligungsgebühren für den
-Verkehr mit Giften und für den Umgang mit umweltgefährdenden Stoffen wird
-wie folgt geändert: ...12)
-
-1) GS 31.356, SGS 427.11
-2) GS 32.681
-3) GS 31.376, SGS 490.13
-4) GS 32.681
-5) GS 30.333, SGS 731.11
-6) GS 32.681
-7) GS 32.154, SGS 782.11
+1) GS 31.491, SGS 211.71
+2) GS 32.679
+3) GS 25.84, SGS 366.12
+4) GS 32.679
+5) GS 26.648, SGS 368.42
+6) GS 32.679
+7) GS 31.356, SGS 427.11
 8) GS 32.681
-9) GS 27.142, SGS 834.24
-10) GS 32.682
-11) GS 31.577, SGS 955.51
-12) GS 32.682
+9) GS 31.376, SGS 490.13
+10) GS 32.681
+11) GS 30.333, SGS 731.11
+12) GS 32.681
+13) GS 32.154, SGS 782.11
+14) GS 32.681
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -638,61 +650,73 @@ GS 32.669
 
 310.11
 
+§ 49
+
+Änderung der Regierungsratsverordnung über den Teuerungsausgleich auf BVK-Renten
+1
+Die Regierungsratsverordnung vom 13. August 1979 1) über die Teuerungszulagen auf den Renten der Beamtenversicherungskasse wird wie folgt geändert:
+...2)
+§ 50
+Änderung der Gebührenverordnung über den Giftverkehr
+1
+Die Verordnung vom 8. Februar 19943) über Bewilligungsgebühren für den
+Verkehr mit Giften und für den Umgang mit umweltgefährdenden Stoffen wird
+wie folgt geändert: ...4)
 § 51
 
 Änderung des Regierungsratsbeschlusses betreffend Anweisungen und Liefer- und Werkverträge
 1
-Der Regierungsratsbeschluss vom 15. Februar 1972 1) betreffend Zuständigkeitsordnung für die Unterzeichnung von Anweisungen sowie der Liefer- und
-Werkverträge wird wie folgt geändert: ...2)
+Der Regierungsratsbeschluss vom 15. Februar 1972 5) betreffend Zuständigkeitsordnung für die Unterzeichnung von Anweisungen sowie der Liefer- und
+Werkverträge wird wie folgt geändert: ...6)
 § 52
 
 Änderung der Verordnung über die Besorgung und die Benützung des Staatsarchivs
 1
-Die Verordnung vom 21. Februar 1961 3) über die Besorgung und Benützung
-des Staatsarchivs wird wie folgt geändert: ...4)
+Die Verordnung vom 21. Februar 1961 7) über die Besorgung und Benützung
+des Staatsarchivs wird wie folgt geändert: ...8)
 § 53
 
 Änderung des Regierungsratsbeschlusses betreffend die Festsetzung der Entschädigungen für eingenommene Verpflegungen in den staatlichen Anstalten und Betrieben sowie staatlich
 unterstützten Heimen
 1
-Der Regierungsratsbeschluss vom 29. November 1972 5) betreffend die Festsetzung der Entschädigungen für eingenommene Verpflegungen in den staatlichen Anstalten und Betrieben sowie staatlich unterstützten Heimen wird wie
-folgt geändert: ...6)
+Der Regierungsratsbeschluss vom 29. November 1972 9) betreffend die Festsetzung der Entschädigungen für eingenommene Verpflegungen in den staatlichen Anstalten und Betrieben sowie staatlich unterstützten Heimen wird wie
+folgt geändert: ...10)
+
+1) GS 27.142, SGS 834.24
+2) GS 32.682
+3) GS 31.577, SGS 955.51
+4) GS 32.682
+5) GS 24.689, SGS 140.21
+6) GS 32.682
+7) GS 21.711, SGS 147.12
+8) GS 32.683
+9) GS 24.888, SGS 157.22
+10) GS 32.683
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.669
+
+310.11
+
+13
 § 54
 
 Änderung des Regierungsratsbeschlusses über die Verteilung
 der Kosten der Amtsvormundschaft zwischen Staat und
 Gemeinden und über die Entschädigung nebenamtlicher Amtsvormünder und Fürsorgerinnen
 1
-Der Regierungsratsbeschluss vom 13. November 1962 7) über die Verteilung
+Der Regierungsratsbeschluss vom 13. November 1962 1) über die Verteilung
 der Kosten der Amtsvormundschaft zwischen Staat und Gemeinden und über
 die Entschädigung nebenamtlicher Amtsvormünder und Fürsorgerinnen wird
-wie folgt geändert: ...8)
+wie folgt geändert: ...2)
 § 55
 
 Änderung des Pflichtenhefts für die Amtsvormünder des
 Kantons Basel-Landschaft
 1
-Das Pflichtenheft vom 20. Oktober 1964 9) für die Amtsvormünder des Kantons
-Basel-Landschaft wird wie folgt geändert: ...10)
-
-1) GS 24.689, SGS 140.21
-2) GS 32.682
-3) GS 21.711, SGS 147.12
-4) GS 32.683
-5) GS 24.888, SGS 157.22
-6) GS 32.683
-7) GS 22.181, SGS 214.11
-8) GS 32.684
-9) GS 22.707, SGS 145.13
-10) GS 32.684
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.669
-
-13
-
-310.11
+Das Pflichtenheft vom 20. Oktober 1964 3) für die Amtsvormünder des Kantons
+Basel-Landschaft wird wie folgt geändert: ...4)
 
 10 Schlussbestimmungen
 § 56
@@ -700,10 +724,10 @@ Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-die Verordnung vom 8. Februar 19941) über die Vergabe von Aufträgen an
+die Verordnung vom 8. Februar 19945) über die Vergabe von Aufträgen an
 Dritte und den Abschluss von privatrechtlichen Verträgen durch die Bauund Umweltschutzdirektion,
 b.
-die Weisung der Finanz- und Kirchendirektion vom 3. Februar 1988 2)
+die Weisung der Finanz- und Kirchendirektion vom 3. Februar 1988 6)
 betreffend Verfahrensfragen bei der Ausgabenbewilligung, insbesondere
 im Bereich des Hoch- und Tiefbaus.
 § 57
@@ -711,8 +735,19 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-1) GS 31.581, SGS 144.55
-2) nicht publiziert
+1)
+2)
+3)
+4)
+5)
+6)
+
+GS 22.181, SGS 214.11
+GS 32.684
+GS 22.707, SGS 145.13
+GS 32.684
+GS 31.581, SGS 144.55
+nicht publiziert
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -833,6 +868,116 @@ geändert
 
 wg. GS 38.12
 
+30.08.2016
+
+20.09.2016
+
+§ 34a
+
+eingefügt
+
+GS 2016.037
+
+30.08.2016
+
+20.09.2016
+
+§ 35 Abs. 1
+
+geändert
+
+GS 2016.037
+
+30.08.2016
+
+20.09.2016
+
+§ 35 Abs. 2
+
+geändert
+
+GS 2016.037
+
+30.08.2016
+
+20.09.2016
+
+§ 35 Abs. 3
+
+geändert
+
+GS 2016.037
+
+30.08.2016
+
+20.09.2016
+
+§ 35 Abs. 4
+
+geändert
+
+GS 2016.037
+
+30.08.2016
+
+20.09.2016
+
+§ 35 Abs. 5
+
+geändert
+
+GS 2016.037
+
+30.08.2016
+
+20.09.2016
+
+§ 36 Abs. 1
+
+geändert
+
+GS 2016.037
+
+30.08.2016
+
+20.09.2016
+
+§ 36 Abs. 2
+
+geändert
+
+GS 2016.037
+
+30.08.2016
+
+20.09.2016
+
+§ 36a
+
+eingefügt
+
+GS 2016.037
+
+30.08.2016
+
+20.09.2016
+
+§ 36b
+
+eingefügt
+
+GS 2016.037
+
+30.08.2016
+
+20.09.2016
+
+§ 37 Abs. 2
+
+geändert
+
+GS 2016.037
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.669
@@ -951,6 +1096,116 @@ GS 36.704
 aufgehoben
 
 GS 36.704
+
+§ 34a
+
+30.08.2016
+
+20.09.2016
+
+eingefügt
+
+GS 2016.037
+
+§ 35 Abs. 1
+
+30.08.2016
+
+20.09.2016
+
+geändert
+
+GS 2016.037
+
+§ 35 Abs. 2
+
+30.08.2016
+
+20.09.2016
+
+geändert
+
+GS 2016.037
+
+§ 35 Abs. 3
+
+30.08.2016
+
+20.09.2016
+
+geändert
+
+GS 2016.037
+
+§ 35 Abs. 4
+
+30.08.2016
+
+20.09.2016
+
+geändert
+
+GS 2016.037
+
+§ 35 Abs. 5
+
+30.08.2016
+
+20.09.2016
+
+geändert
+
+GS 2016.037
+
+§ 36 Abs. 1
+
+30.08.2016
+
+20.09.2016
+
+geändert
+
+GS 2016.037
+
+§ 36 Abs. 2
+
+30.08.2016
+
+20.09.2016
+
+geändert
+
+GS 2016.037
+
+§ 36a
+
+30.08.2016
+
+20.09.2016
+
+eingefügt
+
+GS 2016.037
+
+§ 36b
+
+30.08.2016
+
+20.09.2016
+
+eingefügt
+
+GS 2016.037
+
+§ 37 Abs. 2
+
+30.08.2016
+
+20.09.2016
+
+geändert
+
+GS 2016.037
 
 * Änderungstabellen am Schluss des Erlasses
 
