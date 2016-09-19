@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.312.2"
 title: "Règlement d’études et d’examens du Master of Arts en logopédie (Master of Arts in Speech and Language Therapy)"
 lang: "fr"
-version: "2013-09-17"
-source: "https://www.lexfind.ch/tolv/63365/fr"
+version: "2016-09-20"
+source: "https://www.lexfind.ch/tolv/63366/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12075"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’études et d’examens du Master of Arts en logopédie
 (Master of Arts in Speech and Language Therapy)
 
 Etat au
-17 septembre 2013
+20 septembre 2016
 
 Le Conseil de faculté de la Faculté des lettres et sciences humaines,
 vu les articles 36, alinéa 2 et 70, alinéa 2 de la loi sur l’Université, du 5
@@ -240,19 +240,20 @@ est proposée.
 d'études et dans le document concernant le déroulement des stages.
 Echec définitif
 
-Art. 15 Subit un échec définitif la personne:
-a) qui a échoué trois fois à un enseignement obligatoire selon le plan d'études
-et qui n’est plus en mesure d’obtenir une moyenne de 4 au module
-correspondant;
-b) qui a échoué à la prolongation du stage clinique de 2e année;
-c) qui a échoué définitivement à la présentation de son mémoire;
-d) qui n’a pas obtenu les 120 crédits ECTS du programme dans la durée
-d’études maximum.
+Art. 153) Subit un échec définitif la personne qui:
+a) a obtenu deux fois une note inférieure à 4 à l’évaluation d’un enseignement
+isolé et obligatoire ou deux fois une note inférieure à 3 à l’évaluation d’un
+enseignement obligatoire faisant partie d’un module;
+a’) ne peut plus obtenir la moyenne de 4 au moins à un module;
+b) a échoué à la prolongation du stage clinique de 2e année;
+c) a échoué définitivement à la présentation de son mémoire;
+d) n’a pas obtenu les 120 crédits ECTS du programme dans la durée d’études
+maximum.
 
 Droit supplétif
 
 Art. 16 Les dispositions du règlement d’études et d’examens de la Faculté
-des lettres et sciences humaines, du 24 février 20103), s’appliquent à titre
+des lettres et sciences humaines, du 24 février 20104), s’appliquent à titre
 supplétif.
 
 CHAPITRE 4
@@ -264,7 +265,7 @@ académique 2013-2014, soit à mi-septembre 2013.
 2
 
 Il abroge et remplace le règlement d’études et d’examens de la Maîtrise
-universitaire en logopédie, du 19 décembre 20074).
+universitaire en logopédie, du 19 décembre 20075).
 3
 
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -278,10 +279,18 @@ au semestre d’automne 2012.
 
 Ratifié par le rectorat le 14 janvier 2013
 
+Disposition transitoire liée à la modification du 8 mars 20166)
+Les dispositions transitoires prévues à l’article 58 du règlement d’études et
+d’examens de la Faculté des lettres et sciences humaines, du 26 mai 2015,
+s’appliquent par analogie.
 3)
 4)
+5)
+6)
 
 4
 
+Teneur selon A du 8 mars 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
 RSN 416.310.1
 FO 2008 N° 8
+FO 2016 N° 25
