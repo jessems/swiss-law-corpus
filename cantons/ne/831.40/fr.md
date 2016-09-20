@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.40"
 title: "Règlement d'exécution de la loi sur l'harmonisation et la coordination des prestations sociales"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/63572/fr"
+version: "2016-09-21"
+source: "https://www.lexfind.ch/tolv/63574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12123"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'exécution de la loi sur l'harmonisation et la coordination
 des prestations sociales (RELHaCoPS)
 
 Etat au
-er
-1 janvier 2014
+21 septembre 2016
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'harmonisation et la coordination des prestations sociales
@@ -313,16 +312,15 @@ CHAPITRE II
 Prestations
 Prestations
 
-Art. 16
+Art. 164)
 
 1
 
 Les prestations soumises à la LHaCoPS sont les suivantes:
 
 a) avances sur contributions d'entretien, selon la loi sur le recouvrement et
-l'avance des contributions d'entretien (LRACE), du 19 juin 19784);
-b) subventionnement d'emplois temporaires au sens du règlement sur les
-mesures d'intégration professionnelle (RMIP), du 20 décembre 20065);
+l'avance des contributions d'entretien (LRACE), du 19 juin 19785);
+b) abrogée;
 c) subsides en matière d'assurance-maladie obligatoire, selon la loi
 d'introduction de la loi fédérale sur l'assurance-maladie (LILAMal), du 4
 octobre 19956);
@@ -356,14 +354,15 @@ ACCORD, met à jour ou corrige les données qui y figurent déjà, date et
 signe le formulaire;
 d) joint au formulaire toutes les pièces justificatives demandées;
 e) peut solliciter l'aide du guichet ACCORD pour compléter le formulaire.
+
 4)
 5)
 6)
 7)
 8)
 
+Teneur selon A du 21 septembre 2016 (FO 2016 N° 38) avec effet immédiat
 RSN 213.221
-RSN 823.201
 RSN 821.10
 RSN 418.10
 RSN 831.10
