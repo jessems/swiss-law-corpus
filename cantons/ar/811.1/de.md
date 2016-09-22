@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/865/show_as_json"
+version: "2016-09-23"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/1608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-vom 25.11.2007 (Stand 01.01.2015)
+vom 25.11.2007 (Stand 23.09.2016)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 
@@ -108,15 +108,15 @@ beschliessen:
 - c) \* befindet über die Gesundheitsplanung und den Gesundheitsbericht;
 - c<sup>bis</sup>) \* bestimmt über die Spital- und die Pflegeheimplanung sowie über die Spitalliste und die Pflegeheimliste;
 - d) \* erteilt Leistungsaufträge an Spitäler und ähnliche Institutionen des Gesundheitswesens und regelt deren Finanzierung;
-- e) \* wählt den Gesundheitsrat sowie die Ethikkommission;
+- e) \* wählt den Gesundheitsrat sowie den Ethikrat;
 - f) \* …
 - g) bezeichnet Amtsärztinnen oder Amtsärzte;
 - h) kann im Rahmen der Aufgaben des Kantons Organisations- und Qualitätsvorschriften erlassen oder entsprechende Verbandsrichtlinien verbindlich erklären.
 - i) \* legt nach Massgabe des Bundesgesetzes über die Krankenversicherung[^5] den für die Kantonseinwohnerinnen und -einwohner geltenden kantonalen Anteil zur Abgeltung der stationären Leistungen fest.
 
-###### Art. 8 Departement Gesundheit
+###### Art. 8 Departement Gesundheit und Soziales
 
-<sup>1</sup> Das Departement Gesundheit vollzieht das Gesetz.
+<sup>1</sup> Das Departement Gesundheit und Soziales vollzieht das Gesetz.
 
 <sup>2</sup> Auf dem Gebiet des Gesundheitswesens erfüllt es alle Aufgaben, die nicht ausdrücklich einem anderen Organ zugewiesen sind, insbesondere:
 
@@ -137,33 +137,37 @@ beschliessen:
 - e) \* die Einhaltung der Regeln über das Controlling bei den Leistungserbringern zu überwachen;
 - f) \* die Festlegung des für ausserkantonale Behandlungen nach Art. 41 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung[^7] geltenden Referenztarifs.
 
-<sup>4</sup> Mittels Leistungsvereinbarungen kann das Departement Gesundheit Vollzugsaufgaben an öffentliche oder private Leistungserbringer übertragen. Näheres dazu regelt die Verordnung. \*
+<sup>4</sup> Mittels Leistungsvereinbarungen kann das Departement Gesundheit und Soziales Vollzugsaufgaben an öffentliche oder private Leistungserbringer übertragen. Näheres dazu regelt die Verordnung. \*
 
 ###### Art. 9 Gesundheitsrat
 
-<sup>1</sup> Der Gesundheitsrat berät das Departement Gesundheit in Belangen des Gesundheitswesens und nimmt zu Fragen der Gesundheitspolitik Stellung.
+<sup>1</sup> Der Gesundheitsrat berät das Departement Gesundheit und Soziales in Belangen des Gesundheitswesens und nimmt zu Fragen der Gesundheitspolitik Stellung.
 
-<sup>2</sup> Zu wichtigen Vorhaben des Departements Gesundheit ist er anzuhören. Dazu zählen namentlich Gesetzes- und Verordnungsentwürfe, die Gesundheitsplanung und der Gesundheitsbericht sowie Massnahmen der Gesundheitsförderung und der Prävention.
+<sup>2</sup> Zu wichtigen Vorhaben des Departements Gesundheit und Soziales ist er anzuhören. Dazu zählen namentlich Gesetzes- und Verordnungsentwürfe, die Gesundheitsplanung und der Gesundheitsbericht sowie Massnahmen der Gesundheitsförderung und der Prävention.
 
 <sup>3</sup> Der Gesundheitsrat besteht aus höchstens elf Mitgliedern. Die verschiedenen Bereiche des Gesundheitswesens sollen darin ausgewogen vertreten sein. Den Vorsitz führt die Departementsvorsteherin oder der Departementsvorsteher.
 
 <sup>4</sup> Der Gesundheitsrat kann weitere Fachleute beiziehen.
 
-###### Art. 10 Ethikkommission
+###### Art. 10 Ethikrat \*
 
-<sup>1</sup> Die Ethikkommission behandelt die Geschäfte, die ihr durch dieses Gesetz und die gestützt darauf erlassenen Verordnungen zugewiesen werden. Die Ethikkommission kann ethische Fragen des Gesundheitsbereichs auch aus eigener Initiative aufgreifen und gegenüber dem Regierungsrat Stellung nehmen. Der Zusammenschluss mit anderen Ethikkommissionen ist möglich.
+<sup>1</sup> Der Ethikrat behandelt die Geschäfte, die ihm durch dieses Gesetz und die gestützt darauf erlassenen Verordnungen zugewiesen werden. Er kann ethische Fragen des Gesundheitsbereichs auch aus eigener Initiative aufgreifen und gegenüber dem Regierungsrat Stellung nehmen. \*
 
 <sup>2</sup> Insbesondere
 
-- a) berät sie Patientinnen und Patienten, deren Angehörige sowie Gesundheitsfachpersonen, namentlich im Zusammenhang mit lebensverlängernden Massnahmen und Zwangsmassnahmen,
-- b) nimmt sie Stellung, wenn Zweifel über die Tragweite einer Patientenverfügung bestehen,
-- c) wird sie tätig, wo das Bundesrecht eine kantonale Ethikkommission vorsieht.
+- a) \* berät er Patientinnen und Patienten, deren Angehörige sowie Gesundheitsfachpersonen, namentlich im Zusammenhang mit lebensverlängernden Massnahmen und Zwangsmassnahmen,
+- b) \* nimmt er Stellung, wenn Zweifel über die Tragweite einer Patientenverfügung bestehen,
+- c) \* …
 
-<sup>3</sup> Sie besteht aus höchstens sieben Mitgliedern.
+<sup>3</sup> Er besteht aus höchstens sieben Mitgliedern. \*
 
-<sup>4</sup> Die Bevölkerung, Gesundheitsfachpersonen sowie Vertretungen der Institutionen des Gesundheitswesens sollen in ihr angemessen vertreten sein.
+<sup>4</sup> Die Bevölkerung, Gesundheitsfachpersonen sowie Vertretungen der Institutionen des Gesundheitswesens sollen angemessen vertreten sein. \*
 
-<sup>5</sup> Die Ethikkommission kann weitere Fachleute beiziehen.
+<sup>5</sup> Der Ethikrat kann weitere Fachleute beiziehen. \*
+
+###### Art. 10a \* Ethikkommission Ostschweiz
+
+<sup>1</sup> Die Aufgaben aus dem Bereich des eidgenössischen Humanforschungsgesetzes und des eidgenössischen Stammzellenforschungsgesetzes werden der Ethikkommission Ostschweiz übertragen. Der Regierungsrat regelt die Einzelheiten.
 
 ###### Art. 11 \* …
 
@@ -184,7 +188,7 @@ beschliessen:
 
 ###### Art. 13 Statistik und Mitwirkung
 
-<sup>1</sup> Das Departement Gesundheit erhebt die Daten und die weiteren Angaben, die zur Erstellung und Evaluation der Gesundheitsplanung erforderlich sind.
+<sup>1</sup> Das Departement Gesundheit und Soziales erhebt die Daten und die weiteren Angaben, die zur Erstellung und Evaluation der Gesundheitsplanung erforderlich sind.
 
 <sup>2</sup> Die Gesundheitsfachpersonen und die Institutionen des Gesundheitswesens sind verpflichtet, bei der Erhebung der Daten und der weiteren Angaben gemäss Abs. 1 mitzuwirken.
 
@@ -235,7 +239,7 @@ beschliessen:
 
 ###### Art. 19 Schulärztlicher und schulzahnärztlicher Dienst
 
-<sup>1</sup> Die Träger der öffentlichen und privaten Schulen, Kindergärten und Heime sorgen für einen schulärztlichen und schulzahnärztlichen Dienst. Die Aufsicht liegt beim Departement Gesundheit.
+<sup>1</sup> Die Träger der öffentlichen und privaten Schulen, Kindergärten und Heime sorgen für einen schulärztlichen und schulzahnärztlichen Dienst. Die Aufsicht liegt beim Departement Gesundheit und Soziales.
 
 <sup>2</sup> Der schulärztliche und der schulzahnärztliche Dienst beraten Eltern, Behörden und Lehrende in Fragen der Gesundheitserziehung und Prävention.
 
@@ -322,7 +326,7 @@ beschliessen:
 
 ###### Art. 28 b) Wirkungen
 
-<sup>1</sup> Die Ärztin oder der Arzt handelt gemäss der Patientenverfügung. Diese bleibt unberücksichtigt, wenn sie gegen gesetzliche Vorschriften verstösst oder wenn begründete Zweifel bestehen, dass die Patientenverfügung auf freiem Willen beruht oder noch dem mutmasslichen Willen der Patientin oder des Patienten entspricht. Die Ärztin oder der Arzt kann im Zweifel die Ethikkommission anhören. \*
+<sup>1</sup> Die Ärztin oder der Arzt handelt gemäss der Patientenverfügung. Diese bleibt unberücksichtigt, wenn sie gegen gesetzliche Vorschriften verstösst oder wenn begründete Zweifel bestehen, dass die Patientenverfügung auf freiem Willen beruht oder noch dem mutmasslichen Willen der Patientin oder des Patienten entspricht. Die Ärztin oder der Arzt kann im Zweifel den Ethikrat anhören. \*
 
 <sup>2</sup> Im Patientendossier ist festzuhalten, aus welchen Gründen der Patientenverfügung nicht entsprochen wird. \*
 
@@ -334,7 +338,7 @@ beschliessen:
 
 <sup>2</sup> Die Obduktion ist nur zulässig, wenn ihr die verstorbene Person oder deren Angehörige ausdrücklich zugestimmt haben. Der Wille der verstorbenen Person ist stets zu befolgen.
 
-<sup>3</sup> Im Interesse der öffentlichen Gesundheit kann das Departement Gesundheit auch gegen den Willen der verstorbenen Person und deren Angehörigen eine Obduktion anordnen.
+<sup>3</sup> Im Interesse der öffentlichen Gesundheit kann das Departement Gesundheit und Soziales auch gegen den Willen der verstorbenen Person und deren Angehörigen eine Obduktion anordnen.
 
 <sup>4</sup> Die Bestimmungen der Schweizerischen Strafprozessordnung[^10] bleiben vorbehalten.
 
@@ -342,13 +346,9 @@ beschliessen:
 
 <sup>1</sup> Die Entnahme von Organen, Geweben und Zellen zu Transplantationszwecken richtet sich nach dem eidgenössischen Transplantationsgesetz[^11].
 
-<sup>2</sup> Bei urteilsunfähigen oder minderjährigen Personen ist vor der Entnahme die Zustimmung der Ethikkommission einzuholen[^12]. \*
+<sup>2</sup> Bei urteilsunfähigen oder minderjährigen Personen ist vor der Entnahme die Zustimmung des Ethikrats einzuholen[^12]. \*
 
 ###### Art. 33 Forschung
-
-<sup>1</sup> Forschungsvorhaben an Menschen bedürfen einer vorgängigen Bewilligung der Ethikkommission. \*
-
-<sup>2</sup> Die Ethikkommission stellt bei ihrer Entscheidung insbesondere auf das geltende Völker- und Bundesrecht zur Forschung am Menschen sowie ergänzend auf die anerkannten Standesregeln der jeweiligen Forschungsdisziplin ab. \*
 
 # (7.) VII. Gesundheitsfachpersonen
 
@@ -362,7 +362,7 @@ beschliessen:
 
 ###### Art. 35 Berufsausübungsbewilligungen a) Grundsätze
 
-<sup>1</sup> Gesundheitsfachpersonen benötigen eine Bewilligung des Departements Gesundheit, wenn sie selbständig und berufsmässig oder sonstwie gegen Entgelt:
+<sup>1</sup> Gesundheitsfachpersonen benötigen eine Bewilligung des Departements Gesundheit und Soziales, wenn sie selbständig und berufsmässig oder sonstwie gegen Entgelt:
 
 - a) Krankheiten, Verletzungen und andere krankhafte Störungen der körperlichen und psychischen Gesundheit feststellen und behandeln sowie Untersuchungen an Patientinnen und Patienten vornehmen;
 - b) Krankheiten und Verletzungen von Tieren behandeln;
@@ -371,7 +371,7 @@ beschliessen:
 - e) Verrichtungen zur Veränderung der Empfängnis- und Zeugungsfähigkeit vornehmen;
 - f) im Bereich der kantonalen Zuständigkeit Arzneimittel herstellen, weiterverarbeiten, abgeben oder anwenden.
 
-<sup>2</sup> Wer unselbständig, d.h. unter der Verantwortung und direkten Aufsicht einer zur Berufsausübung berechtigten Gesundheitsfachperson tätig ist, bedarf keiner Bewilligung, darf den Beruf aber nur ausüben, wenn alle übrigen Erfordernisse des Gesetzes erfüllt sind. Die verantwortliche Person hat eine Meldepflicht an das Departement Gesundheit.
+<sup>2</sup> Wer unselbständig, d.h. unter der Verantwortung und direkten Aufsicht einer zur Berufsausübung berechtigten Gesundheitsfachperson tätig ist, bedarf keiner Bewilligung, darf den Beruf aber nur ausüben, wenn alle übrigen Erfordernisse des Gesetzes erfüllt sind. Die verantwortliche Person hat eine Meldepflicht an das Departement Gesundheit und Soziales.
 
 <sup>3</sup> Eine Gesundheitsfachperson darf nur solche Tätigkeiten ausüben, für die sie die Bewilligung erhalten hat.
 
@@ -393,7 +393,7 @@ beschliessen:
 
 <sup>2</sup> Die Bewilligung erlischt, wenn die betreffende Person die Tätigkeit aufgibt; bei vorübergehender Einstellung der Tätigkeit erlischt sie nach zwei Jahren.
 
-<sup>3</sup> Stellt eine Gesundheitsfachperson ihre Tätigkeit ganz oder vorübergehend ein, hat sie dies dem Departement Gesundheit zu melden.
+<sup>3</sup> Stellt eine Gesundheitsfachperson ihre Tätigkeit ganz oder vorübergehend ein, hat sie dies dem Departement Gesundheit und Soziales zu melden.
 
 ###### Art. 38 d) Entzug
 
@@ -407,7 +407,7 @@ beschliessen:
 
 ###### Art. 39 Stellvertretung und Assistenztätigkeit
 
-<sup>1</sup> Das Departement Gesundheit regelt die Voraussetzungen, unter denen Stellvertretungen, Assistenztätigkeit und die Weiterführung einer Praxis im Fall der Verhinderung oder des Todes einer Gesundheitsfachperson zulässig sind.
+<sup>1</sup> Das Departement Gesundheit und Soziales regelt die Voraussetzungen, unter denen Stellvertretungen, Assistenztätigkeit und die Weiterführung einer Praxis im Fall der Verhinderung oder des Todes einer Gesundheitsfachperson zulässig sind.
 
 # (8.) VIII. Rechte und Pflichten der Gesundheitsfachpersonen
 
@@ -425,7 +425,7 @@ beschliessen:
 
 <sup>1</sup> Gesundheitsfachpersonen und ihren Mitarbeitenden ist es untersagt, Informationen weiterzugeben, von denen sie in Ausübung ihres Berufes Kenntnis erlangt haben.
 
-<sup>2</sup> Die Gesundheitsfachperson kann durch die Patientin oder den Patienten oder durch das Departement Gesundheit von ihrer Schweigepflicht entbunden werden.
+<sup>2</sup> Die Gesundheitsfachperson kann durch die Patientin oder den Patienten oder durch das Departement Gesundheit und Soziales von ihrer Schweigepflicht entbunden werden.
 
 <sup>3</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Auskunftspflicht gegenüber Behörden oder die Pflicht zur Aussage vor Gericht sowie das Berufsgeheimnis in der medizinischen Forschung nach Art. 321<sup>bis</sup> Abs. 2 des Schweizerischen Strafgesetzbuches[^13].
 
@@ -486,7 +486,7 @@ beschliessen:
 
 ###### Art. 49 Bewilligung
 
-<sup>1</sup> Die Institutionen des Gesundheitswesens bedürfen einer Betriebsbewilligung des Departements Gesundheit.
+<sup>1</sup> Die Institutionen des Gesundheitswesens bedürfen einer Betriebsbewilligung des Departements Gesundheit und Soziales.
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn die Institution
 
@@ -494,7 +494,7 @@ beschliessen:
 - b) zweckmässig organisiert ist,
 - c) über geeignete Räumlichkeiten und die erforderliche Ausrüstung verfügt sowie den Anforderungen an Hygiene und Sicherheit der Patientinnen und Patienten genügt.
 
-<sup>3</sup> Jede Änderung der Voraussetzungen, unter denen die Bewilligung erteilt wurde, ist dem Departement Gesundheit unverzüglich zu melden.
+<sup>3</sup> Jede Änderung der Voraussetzungen, unter denen die Bewilligung erteilt wurde, ist dem Departement Gesundheit und Soziales unverzüglich zu melden.
 
 <sup>4</sup> Bezüglich Werbung unterliegen die Institutionen des Gesundheitswesens den nämlichen Bestimmungen wie die Berufe des Gesundheitswesens.[^14]
 
@@ -551,7 +551,7 @@ beschliessen:
 
 <sup>2</sup> Er legt entsprechend die Liste der Pflegeheime fest, die einen Leistungsauftrag für die Pflege und medizinische Betreuung sowie der Rehabilitation von Langzeitpatientinnen und -patienten erhalten.
 
-<sup>3</sup> Er fordert periodisch die Spitäler und ähnlichen Einrichtungen stationärer Gesundheitsversorgung im Kanton öffentlich auf, ihre Leistungsangebote und entsprechenden Kostenberechnungen dem Departement Gesundheit innert Frist einzureichen.
+<sup>3</sup> Er fordert periodisch die Spitäler und ähnliche Einrichtungen stationärer Gesundheitsversorgung im Kanton öffentlich auf, ihre Leistungsangebote und entsprechenden Kostenberechnungen dem Departement Gesundheit und Soziales innert Frist einzureichen.
 
 <sup>4</sup> Der Regierungsrat kann bei Bedarf für bestimmte Leistungen ausserkantonale Spitäler und ähnliche Institutionen des Gesundheitswesens zum Angebot einladen.
 
@@ -608,7 +608,7 @@ beschliessen:
 
 <sup>1</sup> Die verantwortlichen kantonalen Organe und, soweit nötig, die Versicherer haben Einsicht in die Daten, insbesondere medizinische Leistungsdaten, Qualitätsdaten, Daten des Rechnungswesens und der Kostenrechnung, die für die Erteilung eines Leistungsauftrags und die Kontrolle der Auftragserfüllung relevant sind.
 
-<sup>2</sup> Die Leistungserbringer der Spitalliste und der Pflegeheimliste des Kantons sind verpflichtet, zeitgerecht und vollständig die Daten der medizinischen Statistik und der Krankenhausstatistik bzw. der Statistik der sozialmedizinischen Institutionen dem Bundesamt für Statistik und dem Departement Gesundheit zu liefern.
+<sup>2</sup> Die Leistungserbringer der Spitalliste und der Pflegeheimliste des Kantons sind verpflichtet, zeitgerecht und vollständig die Daten der medizinischen Statistik und der Krankenhausstatistik bzw. der Statistik der sozialmedizinischen Institutionen dem Bundesamt für Statistik und dem Departement Gesundheit und Soziales zu liefern.
 
 <sup>3</sup> Der Kanton und die Versicherer wahren die Geschäftsgeheimnisse der Leistungserbringer sowie den Persönlichkeitsschutz der Patientinnen und Patienten.
 
@@ -616,13 +616,13 @@ beschliessen:
 
 <sup>1</sup> Die Leistungserbringer der Spitalliste und der Pflegeheimliste erstellen bezüglich der vereinbarten Leistungen jedes Jahr einen Bericht über die Geschäftstätigkeit zuhanden des Regierungsrates.
 
-<sup>2</sup> Die Spitäler und anderen Einrichtungen mit Leistungsauftrag liefern periodisch Daten an das Departement Gesundheit zur Evaluation des Leistungsauftrages.
+<sup>2</sup> Die Spitäler und anderen Einrichtungen mit Leistungsauftrag liefern periodisch Daten an das Departement Gesundheit und Soziales zur Evaluation des Leistungsauftrages.
 
-<sup>3</sup> Rechtsstreitigkeiten mit Patientinnen und Patienten sowie Haftungsklagen von diesen oder Dritten sind dem Departement Gesundheit mitzuteilen.
+<sup>3</sup> Rechtsstreitigkeiten mit Patientinnen und Patienten sowie Haftungsklagen von diesen oder Dritten sind dem Departement Gesundheit und Soziales mitzuteilen.
 
 <sup>4</sup> Die Informationen der Leistungserbringer werden soweit möglich anonymisiert übermittelt. Besonders schützenswerte Personendaten dürfen nur soweit nötig bearbeitet und nicht Dritten bekannt gegeben werden.
 
-<sup>5</sup> Das Departement Gesundheit evaluiert periodisch die erbrachten Leistungen und erstattet dem Regierungsrat darüber Bericht.
+<sup>5</sup> Das Departement Gesundheit und Soziales evaluiert periodisch die erbrachten Leistungen und erstattet dem Regierungsrat darüber Bericht.
 
 ###### Art. 52j \* Finanzielles a) Finanzierung
 
@@ -657,7 +657,7 @@ beschliessen:
 
 <sup>1</sup> Der Regierungsrat regelt die Voraussetzungen und das Verfahren für die Erteilung der Betriebsbewilligungen (Art. 30 und Art. 34 Abs. 4 HMG[^17]).
 
-<sup>2</sup> Das Departement Gesundheit erteilt die im Heilmittelgesetz[^18] vorgesehenen kantonalen Bewilligungen, insbesondere für:
+<sup>2</sup> Das Departement Gesundheit und Soziales erteilt die im Heilmittelgesetz[^18] vorgesehenen kantonalen Bewilligungen, insbesondere für:
 
 - a) Die Herstellung von Arzneimitteln im Sinn von Art. 5 Abs. 2 lit. a HMG;
 - b) die Anwendung von verschreibungspflichtigen Arzneimitteln durch entsprechend ausgebildete Fachpersonen (Art. 24 Abs. 3 i.V.m. Art. 25 Abs. 1 lit. c HMG);
@@ -667,11 +667,11 @@ beschliessen:
 - f) den Detailhandel (Art. 30 HMG);
 - g) Betriebe, welche Blut oder Blutprodukte nur lagern (Art. 34 Abs. 4 HMG).
 
-<sup>3</sup> Das Departement Gesundheit ist für die Durchführung der periodischen Betriebskontrollen zuständig.
+<sup>3</sup> Das Departement Gesundheit und Soziales ist für die Durchführung der periodischen Betriebskontrollen zuständig.
 
 ###### Art. 55 Marktüberwachung und Inspektion
 
-<sup>1</sup> Die Überwachung des Marktes und die Durchführung von Inspektionen im Sinn von Art. 58 und Art. 60 HMG[^19] sind Sache des Departements Gesundheit.
+<sup>1</sup> Die Überwachung des Marktes und die Durchführung von Inspektionen im Sinn von Art. 58 und Art. 60 HMG[^19] sind Sache des Departements Gesundheit und Soziales.
 
 <sup>2</sup> Dieses erstattet die Meldungen gemäss Art. 58 Abs. 5 HMG und trifft die in seinen Zuständigkeitsbereich fallenden Verwaltungsmassnahmen.
 
@@ -681,7 +681,7 @@ beschliessen:
 
 ###### Art. 57 Verwaltungsmassnahmen
 
-<sup>1</sup> Das Departement Gesundheit trifft die zum Vollzug erforderlichen Verwaltungsmassnahmen nach Art. 66 Abs. 3 HMG[^21].
+<sup>1</sup> Das Departement Gesundheit und Soziales trifft die zum Vollzug erforderlichen Verwaltungsmassnahmen nach Art. 66 Abs. 3 HMG[^21].
 
 ###### Art. 58 Selbstdispensation
 
@@ -743,9 +743,9 @@ beschliessen:
 
 ###### Art. 65 Ausübung der Aufsicht
 
-<sup>1</sup> Das Departement Gesundheit kann jederzeit Inspektionen und Kontrollen durchführen oder durchführen lassen. Ihren Organen ist der unbeschränkte Zutritt zu Praxis- und Geschäftsräumen zu gewähren. Das Amtsgeheimnis und die Bestimmungen des Datenschutzes sind dabei zu beachten.
+<sup>1</sup> Das Departement Gesundheit und Soziales kann jederzeit Inspektionen und Kontrollen durchführen oder durchführen lassen. Ihren Organen ist der unbeschränkte Zutritt zu Praxis- und Geschäftsräumen zu gewähren. Das Amtsgeheimnis und die Bestimmungen des Datenschutzes sind dabei zu beachten.
 
-<sup>2</sup> Das Departement Gesundheit kann im Bereich des Gesundheitswesens alle zur Beseitigung eines rechtswidrigen Zustandes erforderlichen Massnahmen anordnen. Insbesondere kann es die Schliessung von Räumlichkeiten oder die Beschlagnahme, Einziehung oder Vernichtung von Gegenständen verfügen, die zur Begehung einer rechtswidrigen Handlung dienen, gedient haben oder das Ergebnis einer solchen Handlung sind.
+<sup>2</sup> Das Departement Gesundheit und Soziales kann im Bereich des Gesundheitswesens alle zur Beseitigung eines rechtswidrigen Zustandes erforderlichen Massnahmen anordnen. Insbesondere kann es die Schliessung von Räumlichkeiten oder die Beschlagnahme, Einziehung oder Vernichtung von Gegenständen verfügen, die zur Begehung einer rechtswidrigen Handlung dienen, gedient haben oder das Ergebnis einer solchen Handlung sind.
 
 ###### Art. 66 Strafbestimmung
 
@@ -755,7 +755,7 @@ beschliessen:
 
 ###### Art. 66a \* Rechtsschutz von Patientinnen und Patienten
 
-<sup>1</sup> Patientinnen und Patienten, ihnen nahestehende Personen oder nächste Angehörige sowie gegebenenfalls die gesetzliche Vertretung können wegen der Verletzung der Patientenrechte eine beschwerdefähige Verfügung verlangen. Sie haben sich dazu an die Leitung der Institutionen des Gesundheitswesens zu wenden. Ist die Verletzung durch eine Gesundheitsfachperson ausserhalb einer Institution des Gesundheitswesens zu verantworten, ist das Departement Gesundheit anzurufen.
+<sup>1</sup> Patientinnen und Patienten, ihnen nahestehende Personen oder nächste Angehörige sowie gegebenenfalls die gesetzliche Vertretung können wegen der Verletzung der Patientenrechte eine beschwerdefähige Verfügung verlangen. Sie haben sich dazu an die Leitung der Institutionen des Gesundheitswesens zu wenden. Ist die Verletzung durch eine Gesundheitsfachperson ausserhalb einer Institution des Gesundheitswesens zu verantworten, ist das Departement Gesundheit und Soziales anzurufen.
 
 <sup>2</sup> Die Leitung der Institution oder die Aufsichtsbehörde versucht eine gütliche Einigung. Kann innert 30 Tagen keine gütliche Einigung erreicht werden, erlässt sie eine schriftliche, begründete Verfügung mit einer Rechtsmittelbelehrung.
 
@@ -765,7 +765,7 @@ beschliessen:
 
 <sup>2</sup> Streitigkeiten aus Leistungsaufträgen sind mittels verwaltungsgerichtlicher Klage nach Art. 57 des Gesetzes über die Verwaltungsrechtspflege[^31] vor Obergericht zu bringen.
 
-<sup>3</sup> Bewilligungen der Ethikkommission nach Art. 33 unterliegen dem Rekurs an das Departement Gesundheit.
+<sup>3</sup> Entscheide der Ethikkommission Ostschweiz sind nach Massgabe der interkantonalen Vereinbarung mit Beschwerde beim Obergericht anfechtbar. \*
 
 # (16.) XVI. Schluss- und Übergangsbestimmungen
 
@@ -773,7 +773,7 @@ beschliessen:
 
 <sup>1</sup> Wer nach bisherigem Recht befugt war, im Kanton Appenzell Ausserrhoden einen Beruf oder eine Institution des Gesundheitswesens zu betreiben, ist berechtigt, diese Tätigkeit weiter auszuüben. Dies gilt auch für Zusatz- und Sonderbewilligungen, soweit sie dem neuen Recht nicht widersprechen.
 
-<sup>2</sup> Wer von dieser Befugnis Gebrauch machen will, hat dies innert einer Frist von sechs Monaten seit Inkrafttreten dieses Gesetzes dem Departement Gesundheit schriftlich mitzuteilen.
+<sup>2</sup> Wer von dieser Befugnis Gebrauch machen will, hat dies innert einer Frist von sechs Monaten seit Inkrafttreten dieses Gesetzes dem Departement Gesundheit und Soziales schriftlich mitzuteilen.
 
 <sup>3</sup> Rechte und Pflichten der Gesundheitsfachpersonen und der Institutionen des Gesundheitswesens sowie die Abgabe und Anwendung von Heilmitteln richten sich nach neuem Recht.
 
@@ -896,6 +896,21 @@ Lf. Nr. / Abl. 1037
 | 20.02.2012 | 01.01.2013 | Art. 32 Abs. 2 | geändert | 1206 / 2012, S. 246 |
 | 16.06.2014 | 01.01.2015 | Art. 3 Abs. 3 | aufgehoben | 1266 / 2014, S. 688 |
 | 16.06.2014 | 01.01.2015 | Art. 4 Abs. 1, i) | geändert | 1266 / 2014, S. 688 |
+| 13.06.2016 | 23.09.2016 | Art. 7 Abs. 1, e) | geändert | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 10 | Titel geändert | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 10 Abs. 1 | geändert | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 10 Abs. 2, a) | geändert | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 10 Abs. 2, b) | geändert | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 10 Abs. 2, c) | aufgehoben | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 10 Abs. 3 | geändert | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 10 Abs. 4 | geändert | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 10 Abs. 5 | geändert | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 10a | eingefügt | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 28 Abs. 1 | geändert | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 32 Abs. 2 | geändert | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 33 Abs. 1 | aufgehoben | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 33 Abs. 2 | aufgehoben | 1311 / 2016, S. 836 |
+| 13.06.2016 | 23.09.2016 | Art. 66b Abs. 3 | geändert | 1311 / 2016, S. 836 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -918,6 +933,7 @@ Lf. Nr. / Abl. 1037
 | Art. 7 Abs. 1, c<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 7 Abs. 1, d) | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 7 Abs. 1, e) | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 7 Abs. 1, e) | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
 | Art. 7 Abs. 1, f) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
 | Art. 7 Abs. 1, i) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 8 Abs. 2, d) | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
@@ -930,6 +946,15 @@ Lf. Nr. / Abl. 1037
 | Art. 8 Abs. 3, e) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 8 Abs. 3, f) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 8 Abs. 4 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 10 | 13.06.2016 | 23.09.2016 | Titel geändert | 1311 / 2016, S. 836 |
+| Art. 10 Abs. 1 | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
+| Art. 10 Abs. 2, a) | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
+| Art. 10 Abs. 2, b) | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
+| Art. 10 Abs. 2, c) | 13.06.2016 | 23.09.2016 | aufgehoben | 1311 / 2016, S. 836 |
+| Art. 10 Abs. 3 | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
+| Art. 10 Abs. 4 | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
+| Art. 10 Abs. 5 | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
+| Art. 10a | 13.06.2016 | 23.09.2016 | eingefügt | 1311 / 2016, S. 836 |
 | Art. 11 | 19.09.2011 | 01.01.2012 | aufgehoben | 1198 / 2011, S. 1091 |
 | Art. 12 Abs. 3 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 23 | 19.09.2011 | 01.01.2012 | Titel geändert | 1198 / 2011, S. 1091 |
@@ -952,6 +977,7 @@ Lf. Nr. / Abl. 1037
 | Art. 27 Abs. 3 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 27 Abs. 4 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 28 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 28 Abs. 1 | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
 | Art. 28 Abs. 2 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 29 | 20.02.2012 | 01.01.2013 | aufgehoben | 1206 / 2012, S. 246 |
 | Art. 30 | 20.02.2012 | 01.01.2013 | aufgehoben | 1206 / 2012, S. 246 |
@@ -961,8 +987,11 @@ Lf. Nr. / Abl. 1037
 | Art. 30 Abs. 3 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 30 Abs. 4 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 32 Abs. 2 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
+| Art. 32 Abs. 2 | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
 | Art. 33 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 33 Abs. 1 | 13.06.2016 | 23.09.2016 | aufgehoben | 1311 / 2016, S. 836 |
 | Art. 33 Abs. 2 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 33 Abs. 2 | 13.06.2016 | 23.09.2016 | aufgehoben | 1311 / 2016, S. 836 |
 | Art. 51 | 19.09.2011 | 01.01.2012 | Titel geändert | 1198 / 2011, S. 1091 |
 | Art. 51 Abs. 2 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Titel 10. | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
@@ -985,6 +1014,7 @@ Lf. Nr. / Abl. 1037
 | Titel 15a. | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 66a | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 66b | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 66b Abs. 3 | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
 
 [^1]: KV (bGS 111.1)
 [^2]: Art. 39 BG über die Krankenversicherung (KVG; SR 832.10)
