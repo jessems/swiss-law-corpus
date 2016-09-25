@@ -4,8 +4,8 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Berner Übereinkunft zum Schutze von Werken der Literatur und Kunst, revidiert in Paris am 24. Juli 1971 (mit Anhang)"
 lang: "de"
-version: "2014-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20140207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20140207-de-pdf-a.pdf"
+version: "2016-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20160926/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20160926-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Juni 1993
 In Kraft getreten für die Schweiz am 25. September 1993
 
-(Stand am 7. Februar 2014)
+(Stand am 26. September 2016)
 
 Die Verbandsländer,
 gleichermassen von dem Wunsch geleitet, die Rechte der Urheber an ihren Werken
@@ -47,7 +47,7 @@ Kunst, der Malerei, der Baukunst, der Bildhauerei, Stiche und Lithographien; pho
 den Gebieten der Geographie, Topographie, Architektur oder Wissenschaft.
 AS 1993 2659; BBl 1989 III 477
 1
-Art. 1 Abs. 1 Bst. a des BB vom 4. Juni 1992 (AS 1993 2634).
+Art. 1 Abs. 1 Bst. a des BB vom 4. Juni 1992 (AS 1993 2634)
 2
 SR 0.231.14
 
@@ -115,8 +115,8 @@ Aufenthalt in einem Verbandsland haben, sind für die Anwendung dieser Übereink
 Werkstücke, die je nach der Natur des Werkes in einer Weise zur Verfügung der
 Öffentlichkeit gestellt sein müssen, die deren normalen Bedarf befriedigt. Eine
 Veröffentlichung stellen nicht dar: die Aufführung eines dramatischen, dramatischmusikalischen oder musikalischen Werkes, die Vorführung eines Filmwerks, der
-öffentliche Vortrag eines literarischen Werkes, die Übertragung oder die Rundfunksendung von Werken der Literatur oder Kunst, die Ausstellung eines Werkes
-der bildenden Künste und die Errichtung eines Werkes der Baukunst.
+öffentliche Vortrag eines literarischen Werkes, die Übertragung oder die Rundfunksendung von Werken der Literatur oder Kunst, die Ausstellung eines Werkes der
+bildenden Künste und die Errichtung eines Werkes der Baukunst.
 4) Als gleichzeitig in mehreren Ländern veröffentlicht gilt jedes Werk, das innerhalb von 30 Tagen seit der ersten Veröffentlichung in zwei oder mehr Ländern
 erschienen ist.
 Art. 4
@@ -440,8 +440,7 @@ und der Textsynchronisation des Filmwerks nicht widersetzen.
 c)
 
 Die Frage, ob für die Anwendung des Buchstaben b) die Form der dort genannten Verpflichtung in einem schriftlichen Vertrag oder in einem gleichwertigen Schriftstück bestehen muss, wird durch die Rechtsvorschriften des
-Verbandslands geregelt, in dem der Hersteller des Filmwerks seinen Sitz
-oder seinen gewöhnlichen Aufenthalt hat. Die Rechtsvorschriften des Verbandslands, in dem der Schutz beansprucht wird, können jedoch vorsehen,
+Verbandslands geregelt, in dem der Hersteller des Filmwerks seinen Sitz oder seinen gewöhnlichen Aufenthalt hat. Die Rechtsvorschriften des Verbandslands, in dem der Schutz beansprucht wird, können jedoch vorsehen,
 dass diese Verpflichtung durch einen schriftlichen Vertrag oder durch ein
 gleichwertiges Schriftstück begründet sein muss. Die Länder, die von dieser
 Befugnis Gebrauch machen, müssen dies dem Generaldirektor durch eine
@@ -1669,7 +1668,7 @@ Geschehen zu Paris am 24. Juli 1971.
 
 Urheberrecht
 
-Geltungsbereich am 7. Februar 201417
+Geltungsbereich am 26. September 201617
 Vertragsstaaten
 
 Ratifikation
@@ -1718,6 +1717,7 @@ Brasilien
 Brunei
 Bulgarien
 Burkina Faso
+Burundi
 Chile
 China*
 Hongkong
@@ -1759,6 +1759,8 @@ Côte d’Ivoire
 1974
 20. Oktober
 1975 B
+12. Januar
+2016 B
 25. März
 1975 B
 10. Juli
@@ -1826,6 +1828,8 @@ Deutschland**
 4. Dezember 1974
 24. Januar
 1976
+12. April
+2016
 10. Juli
 1975
 15. Oktober
@@ -1853,7 +1857,7 @@ Deutschland**
 1979
 1973
 
-AS 2004 1291, 2006 757, 2009 2497 und 2014 483.
+AS 2004 1291, 2006 757, 2009 2497, 2014 483 und 2016 3411.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -2088,6 +2092,7 @@ Korea (Nord-)*
 Korea (Süd-)
 Kroatien
 Kuba*
+Kuwait
 Laos
 Lesotho*
 Lettland
@@ -2126,6 +2131,7 @@ Niederlande*
 28. Juli
 1992 N
 20. November 1996 B
+2. September 2014 B
 14. Dezember 2011 B
 27. Juni
 1989 B
@@ -2180,7 +2186,7 @@ Sint Eustatius und Saba)
 Sint Maarten
 Niger
 Nigeria
-Norwegen*
+Niue
 
 9. Oktober
 9. Oktober
@@ -2199,6 +2205,7 @@ Norwegen*
 1991
 20. Februar
 1997
+2. Dezember 2014
 14. März
 2012
 28. September 1989
@@ -2251,21 +2258,13 @@ Norwegen*
 9. Oktober
 18. Februar
 10. Juni
-8. März
+24. Juni
 
 1974
 1974
 1975 B
 1993 B
-1974
-
-Oman*
-
-14. April
-
-1999 B
-
-36
+2016 B
 
 1. Januar
 1975a
@@ -2274,16 +2273,15 @@ Oman*
 21. Mai
 1975
 14. September 1993
-13. Juni
-1974a
-11. Oktober
-1995b
-14. Juli
-1999
+24. September 2016
+
+36
 
 Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
+
+Inkrafttreten
 
 Vertragsstaaten
 
@@ -2291,14 +2289,19 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
+Norwegen*
 
+8. März
+
+Oman*
 Österreich
 Panama
 Paraguay
 Peru
 Philippinen*
 
+14. April
+1999 B
 19. Mai
 1982
 8. März
@@ -2317,11 +2320,9 @@ Portugal*
 Ruanda
 Rumänien
 Russland
-St. Kitts und Nevis
-St. Lucia*
-St. Vincent und die Grenadinen
 Sambia
 Samoa*
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 
@@ -2331,15 +2332,11 @@ Schweden
 9. Juni
 1998
 9. Dezember 1994 B
-3. Januar
-1995 B
-21. Mai
-1993 B
-29. Mai
-1995 B
 13. September 1991 B
 21. April
 2006 B
+14. März
+2016 B
 11. Dezember 2003 B
 14. Juni
 1973
@@ -2370,8 +2367,11 @@ Sri Lanka*
 
 20. Juni
 
+St. Kitts und Nevis
+St. Lucia*
+St. Vincent und die Grenadinen
 Südafrika*
-Sudan
+Sudan*
 Suriname
 Swasiland
 Syrien*
@@ -2379,6 +2379,12 @@ Tadschikistan
 Tansania*
 Thailand*
 
+3. Januar
+1995 B
+21. Mai
+1993 B
+29. Mai
+1995 B
 23. Dezember 1974
 28. September 2000 B
 16. November 1976 B
@@ -2390,19 +2396,18 @@ Thailand*
 1994 B
 29. September 1980 B
 
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
+1974
 
-28. Januar
-1975 B
-14. März
-2001 B
-16. Mai
-1988 B
-18. Dezember 1992 N
+1990 B
 
+1978 B
+
+13. Juni
+1974a
+11. Oktober
+1995b
+14. Juli
+1999
 21. August
 1982
 8. Juni
@@ -2426,16 +2431,12 @@ Tschechische Republik
 9. September 1998
 13. März
 1995
-9. April
-1995
-24. August
-1993
-29. August
-1995
 2. Januar
 1992
 21. Juli
 2006
+14. Juni
+2016
 11. März
 2004
 20. September 1973a
@@ -2458,6 +2459,12 @@ Tschechische Republik
 1974b
 23. September 1978a
 27. Dezember 2005b
+9. April
+1995
+24. August
+1993
+29. August
+1995
 24. März
 1975a
 28. Dezember 2000
@@ -2472,19 +2479,6 @@ Tschechische Republik
 1994
 29. Dezember 1980a
 2. September 1995b
-30. April
-1975
-14. Juni
-2001
-16. August
-1988
-1. Januar
-1993
-
-1990 B
-
-1978 B
-
 37
 
 0.231.15
@@ -2499,15 +2493,29 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
 Tunesien*
 Türkei
+Turkmenistan*
 Ukraine
 Ungarn
 
+28. Januar
+1975 B
+14. März
+2001 B
+16. Mai
+1988 B
+18. Dezember 1992 N
 14. Mai
 1975
 1. Oktober
 1995 B
+29. Februar
+2016 B
 25. Juli
 1995 B
 11. September 1972
@@ -2541,10 +2549,20 @@ Zypern*
 22. April
 1983
 
+30. April
+1975
+14. Juni
+2001
+16. August
+1988
+1. Januar
+1993
 16. August
 1975
 1. Januar
 1996
+29. Mai
+2016
 25. Oktober
 1995
 15. Dezember 1972a
@@ -2569,20 +2587,13 @@ Zypern*
 27. Juli
 1983
 
-*
-**
-
-a
-b
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Weltorganisation für geistiges Eigentum: www.wipo.int/treaties/fr eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Die Ratifikation oder der Beitritt erstreckt sich auf die Artikel 22–38.
+b Die Ratifikation oder der Beitritt erstreckt sich auf die Artikel 1–21.
 
 38
-
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der
-Weltorganisation für geistiges Eigentum: www.ompi.org/treaties/index-fr.html
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
-Die Ratifikation oder der Beitritt erstreckt sich auf die Artikel 22–38.
-Die Ratifikation oder der Beitritt erstreckt sich auf die Artikel 1–21.
