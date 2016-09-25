@@ -4,8 +4,8 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Convenzione di Berna per la protezione delle opere letterarie e artistiche, riveduta a Parigi il 24 luglio 1971 (con annesso)"
 lang: "it"
-version: "2014-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20140207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20140207-it-pdf-a.pdf"
+version: "2016-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20160926/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20160926-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 giugno 19922
 Istrumento di ratificazione depositato dalla Svizzera il 25 giugno 1993
 Entrata in vigore per la Svizzera il 25 settembre 1993
 
-(Stato 7 febbraio 2014)
+(Stato 26 settembre 2016)
 
 I Paesi dell’Unione,
 parimenti animati dal desiderio di proteggere nel modo più efficace ed uniforme
@@ -96,8 +96,7 @@ opere indicate negli alinea precedenti.
 
 2
 
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
 
 0.231.15
 
@@ -145,14 +144,13 @@ presente Convenzione.
 2) Il godimento e l’esercizio di questi diritti non sono subordinati ad alcuna formalità e sono indipendenti dall’esistenza della protezione nel Paese d’origine dell’opera.
 Per conseguenza, al di fuori delle clausole della presente Convenzione, l’estensione
 della protezione e i mezzi di ricorso assicurati all’autore per salvaguardare i propri
-
+diritti sono regolati esclusivamente dalla legislazione del Paese nel quale la protezione è richiesta.
 3
 
 0.231.15
 
 Diritto d’autore
 
-diritti sono regolati esclusivamente dalla legislazione del Paese nel quale la protezione è richiesta.
 3) La protezione nel Paese di origine è regolata dalla legislazione nazionale. Tuttavia l’autore, allorché non appartenga al Paese d’origine dell’opera per la quale è
 protetto dalla presente Convenzione, avrà, in questo Paese, gli stessi diritti degli
 autori nazionali.
@@ -200,8 +198,7 @@ Direttore Generale comunicherà immediatamente il fatto a tutti i Paesi dell’U
 
 4
 
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
 
 0.231.15
 
@@ -289,8 +286,7 @@ lecitamente opere letterarie o artistiche a titolo illustrativo nell’insegname
 
 RS 0.231.12
 
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
 
 0.231.15
 
@@ -327,6 +323,7 @@ trasmettitore di segni, suoni od immagini dell’opera radiodiffusa.
 l’esercizio dei diritti previsti nel precedente alinea 1), ma tali condizioni avranno
 effetto strettamente limitato al Paese che le abbia stabilite. In nessun caso esse
 possono ledere il diritto morale dell’autore, né il diritto spettante all’autore stesso di
+
 7
 
 0.231.15
@@ -374,8 +371,7 @@ lecite, possono esservi sequestrate.
 RS 0.231.12
 RS 0.231.13
 
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
 
 0.231.15
 
@@ -424,6 +420,7 @@ Per «stipulazione contraria o particolare» devesi intendere qualsiasi condizio
 non sono applicabili agli autori di scenari, dialoghi ed opere musicali, creati per la
 realizzazione dell’opera cinematografica, né al realizzatore principale di essa. Tuttavia, i Paesi dell’Unione, la cui legislazione non prevede l’applicazione dell’alinea
 2b) al predetto realizzatore, dovranno notificarlo al Direttore Generale mediante una
+
 9
 
 0.231.15
@@ -475,8 +472,7 @@ dichiarazione a tutti gli altri Paesi dell’Unione.
 
 10
 
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
 
 0.231.15
 
@@ -544,10 +540,9 @@ Le spese di ciascuna delegazione sono a carico del Governo che l’ha designata.
 L’Assemblea:
 i) tratta tutte le questioni concernenti il mantenimento e lo sviluppo
 dell’Unione e l’applicazione della presente Convenzione;
-ii) impartisce all’ufficio internazionale della proprietà intellettuale (denominato in seguito «Ufficio internazionale») contemplato dalla Convenzione istitutiva dell’Organizzazione mondiale della Proprietà Intellettuale7 (denominata in seguito «Organizzazione») le direttive concernenti
-la preparazione delle conferenze di revisione, tenuto debito conto delle
-osservazioni dei Paesi dell’Unione che non sono vincolati dagli articoli
-22 a 26;
+ii) impartisce all’ufficio internazionale della proprietà intellettuale (denominato in seguito «Ufficio internazionale») contemplato dalla Convenzione istitutiva dell’Organizzazione mondiale della Proprietà Intellettuale7 (denominata in seguito «Organizzazione») le direttive concernenti la preparazione delle conferenze di revisione, tenuto debito conto
+delle osservazioni dei Paesi dell’Unione che non sono vincolati dagli
+articoli 22 a 26;
 iii) esamina e approva le relazioni e le attività del Direttore Generale
 dell’Organizzazione relative all’Unione e gli impartisce le necessarie
 direttive sulle questioni che sono di competenza dell’Unione;
@@ -569,8 +564,7 @@ dell’Unione;
 
 RS 0.230
 
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
 
 0.231.15
 
@@ -640,15 +634,14 @@ Art. 23
 
 Il Comitato esecutivo è composto dai Paesi eletti dall’Assemblea tra i propri
 membri. Inoltre, con riserva delle disposizioni dell’articolo 25.7)b), il Paese
-
+sul cui territorio l’Organizzazione ha sede dispone, ex officio, di un seggio
+nel Comitato.
 13
 
 0.231.15
 
 Diritto d’autore
 
-sul cui territorio l’Organizzazione ha sede dispone, ex officio, di un seggio
-nel Comitato.
 b)
 
 Il Governo di ogni Paese membro del Comitato esecutivo è rappresentato da
@@ -706,21 +699,20 @@ Il Comitato esecutivo si riunisce una volta all’anno in sessione ordinaria, su
 convocazione del Direttore Generale, per quanto possibile nel medesimo
 periodo e nel medesimo luogo in cui si riunisce il Comitato di coordinamento dell’Organizzazione.
 
-14
-
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
-
 b)
-
-8) a)
-
-0.231.15
 
 Il Comitato esecutivo è convocato in sessione straordinaria dal Direttore
 Generale sia per iniziativa di quest’ultimo, sia a richiesta del suo presidente
 o di un quarto dei suoi membri.
+
+8) a)
+14
+
 Ciascun Paese membro del Comitato esecutivo dispone di un voto.
+
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
+
+0.231.15
 
 b)
 
@@ -744,9 +736,8 @@ alle riunioni come osservatori.
 Art. 24
 1) a)
 
-I compiti amministrativi spettanti all’Unione sono svolti dall’Ufficio internazionale, che succede all’Ufficio dell’Unione, riunito all’Ufficio
-dell’Unione istituito dalla Convenzione internazionale per la protezione della
-proprietà industriale8.
+I compiti amministrativi spettanti all’Unione sono svolti dall’Ufficio internazionale, che succede all’Ufficio dell’Unione, riunito all’Ufficio dell’Unione istituito dalla Convenzione internazionale per la protezione della proprietà
+industriale8.
 
 b)
 
@@ -770,26 +761,25 @@ qualsiasi altro comitato di esperti o gruppo di lavoro. Il Direttore Generale o 
 membro del personale da lui designato è, d’ufficio, segretario di questi organi.
 7) a)
 
-8
-
 L’Ufficio internazionale prepara, in base alle direttive dell’Assemblea e in
 collaborazione con il Comitato esecutivo, le conferenze di revisione delle
 disposizioni della Convenzione, eccettuate quelle degli articoli 22 a 26.
-
-RS 0.232.01/.04
-
-15
-
-0.231.15
-
-Diritto d’autore
 
 b)
 
 L’Ufficio internazionale può consultare organizzazioni intergovernative e
 organizzazioni internazionali non governative sulla preparazione delle conferenze di revisione.
 
+8
+
+RS 0.232.01/.04
+
+15
+
+0.231.15
 c)
+
+Diritto d’autore
 
 Il Direttore Generale e le persone da lui designate intervengono, senza diritto
 di voto, alle deliberazioni di dette conferenze.
@@ -857,14 +847,13 @@ b)
 Salvo che non l’abbia già fatto, ciascun Paese indica, al momento del deposito del suo strumento di ratifica o d’adesione, in quale delle classi suindicate
 desidera essere collocato. Esso conserva nondimeno la facoltà di cambiare
 classe; tuttavia, se sceglie una classe inferiore, lo deve comunicare
+all’Assemblea in occasione di una delle sue sessioni ordinarie. Il cambiamento di classe prenderà effetto all’inizio dell’anno civile successivo a tale
+sessione.
 
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
 
 0.231.15
 
-all’Assemblea in occasione di una delle sue sessioni ordinarie. Il cambiamento di classe prenderà effetto all’inizio dell’anno civile successivo a tale
-sessione.
 c)
 
 Il rapporto tra l’ammontare del contributo annuo di ciascun Paese e il totale
@@ -921,15 +910,16 @@ Il Paese contemplato nel comma a) e l’Organizzazione hanno ciascuno la
 facoltà di denunciare l’impegno di concedere anticipazioni mediante notificazione scritta. La denuncia prende effetto tre anni dopo la fine dell’anno in
 cui è stata notificata.
 
+8) La verifica dei conti è effettuata, secondo le modalità previste dal regolamento
+finanziario, da uno o più Paesi dell’Unione, oppure da controllori esterni designati,
+col loro consenso, dall’Assemblea.
+
 17
 
 0.231.15
 
 Diritto d’autore
 
-8) La verifica dei conti è effettuata, secondo le modalità previste dal regolamento
-finanziario, da uno o più Paesi dell’Unione, oppure da controllori esterni designati,
-col loro consenso, dall’Assemblea.
 Art. 26
 1) Proposte di modificazione degli articoli 22, 23, 24, 25 e del presente articolo
 possono essere presentate da ciascun Paese membro dell’Assemblea, dal Comitato
@@ -969,19 +959,18 @@ adesione, che la sua ratifica o adesione non è applicabile agli articoli 1 a 21
 all’Annesso; tuttavia, se tale Paese ha già fatto una dichiarazione in conformità all’articolo VI.1) dell’Annesso, può solamente dichiarare nel detto
 strumento che la ratifica o l’adesione non si applica agli articoli 1 a 20.
 
-18
-
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
-
-0.231.15
-
 c)
 
 Ciascun Paese dell’Unione che, conformemente al comma b) abbia escluso
 dagli effetti della ratifica o dell’adesione le disposizioni contemplate nel detto comma può dichiarare, in qualsiasi momento, che estende gli effetti della
 sua ratifica o della sua adesione a queste disposizioni. Tale dichiarazione va
 depositata presso il Direttore Generale.
+
+18
+
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
+
+0.231.15
 
 2) a)
 
@@ -1024,12 +1013,19 @@ parte della presente Convenzione e membro dell’Unione. Gli strumenti di adesio
 vanno depositati presso il Direttore Generale.
 2) a)
 
-9
-
 Con riserva del comma b), la presente Convenzione entra in vigore nei
 riguardi di qualsiasi Paese estraneo all’Unione tre mesi dopo la data in cui il
 Direttore Generale ha notificato il deposito dei suo strumento di adesione,
 salvo che una data posteriore sia stata indicata nello strumento depositato. In
+quest’ultimo caso, la presente Convenzione entra in vigore nei riguardi di
+questo Paese alla data così indicata.
+
+b)
+
+Se l’entrata in vigore in applicazione del comma a) precede l’entrata in vigore degli articoli 1 a 21 e dell’Annesso in applicazione dell’articolo 28.2)a), il
+suddetto Paese sarà vincolato, nell’intervallo, dagli articoli 1 a 20 dell’Atto
+
+9
 
 RS 0.231.01
 
@@ -1039,15 +1035,8 @@ RS 0.231.01
 
 Diritto d’autore
 
-quest’ultimo caso, la presente Convenzione entra in vigore nei riguardi di
-questo Paese alla data così indicata.
-b)
-
-Se l’entrata in vigore in applicazione del comma a) precede l’entrata in vigore degli articoli 1 a 21 e dell’Annesso in applicazione dell’articolo 28.2)a), il
-suddetto Paese sarà vincolato, nell’intervallo, dagli articoli 1 a 20 dell’Atto
 di Bruxelles10 della presente Convenzione, che sono sostituiti agli articoli 1 a
 21 e all’Annesso.
-
 Art. 29bis
 La ratifica del presente Atto o l’adesione a questo Atto da parte dì qualsiasi Paese
 che non sia vincolato dagli articoli 22 a 38 dell’Atto di Stoccolma11 della presente
@@ -1077,6 +1066,11 @@ c)
 Ciascun Paese può ritirare queste riserve in qualsivoglia momento, mediante
 notificazione al Direttore Generale.
 
+Art. 31
+1) Ciascun Paese può dichiarare nel suo strumento di ratifica o di adesione, o notificare per iscritto al Direttore Generale in qualsiasi ulteriore momento, che la presente
+Convenzione è applicabile a tutti o a parte dei territori, designati nella dichiarazione
+o nella notificazione, dei quali esso cura le relazioni con l’estero.
+
 10
 11
 12
@@ -1089,15 +1083,10 @@ RS 0.231.14
 RS 0.230
 [RU 10 219 16 632; CS 11 895 909]
 
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
 
 0.231.15
 
-Art. 31
-1) Ciascun Paese può dichiarare nel suo strumento di ratifica o di adesione, o notificare per iscritto al Direttore Generale in qualsiasi ulteriore momento, che la presente
-Convenzione è applicabile a tutti o a parte dei territori, designati nella dichiarazione
-o nella notificazione, dei quali esso cura le relazioni con l’estero.
 2) Ogni Paese che ha fatto una tale dichiarazione o ha effettuato una tale notificazione può, in qualsivoglia momento, notificare al Direttore Generale che la presente
 Convenzione cessa di essere applicabile a tutti o a parte dei predetti territori.
 3) a)
@@ -1137,7 +1126,12 @@ di adottare la protezione al livello previsto dal presente Atto.
 3) I Paesi che hanno invocato il beneficio di una qualunque delle facoltà previste
 dall’Annesso possono applicare le disposizioni dell’Annesso che riguardano la o le
 facoltà di cui hanno invocato il beneficio nei loro rapporti con gli altri Paesi
-
+dell’Unione i quali non siano vincolati dal presente Atto, a condizione che questi
+ultimi Paesi abbiano accettato questa applicazione.
+Art. 33
+1) Ogni controversia tra due o più Paesi dell’Unione relativa all’interpretazione o
+all’applicazione della presente Convenzione che non sia stata composta mediante
+negoziati, potrà venir deferita da uno qualunque dei Paesi interessati alla Corte
 14
 15
 
@@ -1150,12 +1144,6 @@ RS 0.231.12/.14
 
 Diritto d’autore
 
-dell’Unione i quali non siano vincolati dal presente Atto, a condizione che questi
-ultimi Paesi abbiano accettato questa applicazione.
-Art. 33
-1) Ogni controversia tra due o più Paesi dell’Unione relativa all’interpretazione o
-all’applicazione della presente Convenzione che non sia stata composta mediante
-negoziati, potrà venir deferita da uno qualunque dei Paesi interessati alla Corte
 internazionale di Giustizia mediante una richiesta conforme agli Statuti della Corte,
 a meno che i Paesi interessati non concordino altro modo per dirimerla. L’Ufficio
 internazionale dovrà, ad opera del Paese attore, essere informato del deferimento
@@ -1184,6 +1172,11 @@ avrà ricevuto la notificazione.
 4) La facoltà di denuncia prevista dal presente articolo non potrà essere esercitata
 prima del decorso di un periodo di cinque anni a partire dalla data in cui il Paese è
 divenuto membro dell’Unione.
+Art. 36
+1) Ogni Paese parte della presente Convenzione s’impegna ad adottare, conformemente alla propria costituzione, i provvedimenti necessari per assicurare l’applicazione della Convenzione stessa.
+2) Resta inteso che, dal momento in cui diviene parte della presente Convenzione,
+un Paese deve essere in grado, giusta la propria legislazione interna, di attuare le
+disposizioni della presente Convenzione.
 
 16
 
@@ -1191,16 +1184,10 @@ divenuto membro dell’Unione.
 
 RS 0.231.14
 
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
 
 0.231.15
 
-Art. 36
-1) Ogni Paese parte della presente Convenzione s’impegna ad adottare, conformemente alla propria costituzione, i provvedimenti necessari per assicurare l’applicazione della Convenzione stessa.
-2) Resta inteso che, dal momento in cui diviene parte della presente Convenzione,
-un Paese deve essere in grado, giusta la propria legislazione interna, di attuare le
-disposizioni della presente Convenzione.
 Art. 37
 1) a)
 
@@ -1236,6 +1223,12 @@ aderito e che non sono vincolati dagli articoli 22 a 26 dell’Atto di Stoccolma
 possono, fino al 26 aprile 1975, esercitare, se lo desiderano, i diritti previsti dai
 suddetti articoli come se fossero vincolati dagli stessi. Ogni Paese che intenda valersi di questa facoltà depositerà a tal fine presso il Direttore Generale una notificazione scritta, che prende effetto alla data del suo ricevimento. Tali Paesi sono ritenuti
 membri dell’Assemblea fino allo scadere del detto periodo.
+2) Fintanto che tutti i Paesi dell’Unione non siano divenuti membri dell’Organizzazione, l’Ufficio internazionale dell’Organizzazione funge ugualmente da Ufficio
+dell’Unione e il suo Direttore Generale da Direttore di questo Ufficio.
+3) Allorché tutti i Paesi dell’Unione saranno divenuti membri dell’Organizzazione, i
+diritti, gli obblighi e i beni dell’Ufficio dell’Unione saranno trasferiti all’Ufficio
+internazionale dell’Organizzazione.
+
 17
 
 RS 0.231.14
@@ -1245,19 +1238,6 @@ RS 0.231.14
 0.231.15
 
 Diritto d’autore
-
-2) Fintanto che tutti i Paesi dell’Unione non siano divenuti membri dell’Organizzazione, l’Ufficio internazionale dell’Organizzazione funge ugualmente da Ufficio
-dell’Unione e il suo Direttore Generale da Direttore di questo Ufficio.
-3) Allorché tutti i Paesi dell’Unione saranno divenuti membri dell’Organizzazione, i
-diritti, gli obblighi e i beni dell’Ufficio dell’Unione saranno trasferiti all’Ufficio
-internazionale dell’Organizzazione.
-
-24
-
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
-
-0.231.15
 
 Annesso
 Art. I
@@ -1301,11 +1281,13 @@ potranno continuare ad essere messi in circolazione fino al loro esaurimento.
 5) Ogni Paese che è vincolato dalle disposizioni del presente Atto e che ha depositato una dichiarazione o una notificazione in conformità alle disposizioni dell’articolo
 31.1) riguardo all’applicazione del detto Atto a un territorio particolare la cui situazione può essere considerata come analoga a quella dei Paesi contemplati all’alinea
 1), può, riguardo a questo territorio, fare la dichiarazione prevista all’alinea 1) e la
-notificazione di rinnovo prevista all’alinea 2). Finché tale dichiarazione o notifica25
+notificazione di rinnovo prevista all’alinea 2). Finché tale dichiarazione o notifica-
+
+24
+
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
 
 0.231.15
-
-Diritto d’autore
 
 zione sarà valida, le disposizioni del presente Annesso si applicheranno al territorio
 riguardo al quale essa è stata fatta.
@@ -1364,12 +1346,11 @@ Ogni licenza contemplata nel presente articolo non potrà essere accordata
 prima della scadenza di un termine supplementare di sei mesi, nel caso in cui
 essa può essere ottenuta alla scadenza di un periodo di tre anni, e di nove
 
-26
-
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+25
 
 0.231.15
+
+Diritto d’autore
 
 mesi, nel caso in cui essa può essere ottenuta alla scadenza di un periodo di
 un anno:
@@ -1401,6 +1382,8 @@ essere accordata solo se le condizioni dell’articolo III sono ugualmente ademp
 l’autore abbia ritirato dalla circolazione tutti gli esemplari della sua opera.
 9) a)
 
+26
+
 Una licenza per fare la traduzione di un’opera che è stata pubblicata sotto
 forma stampata o sotto ogni altra forma analoga di riproduzione può anche
 essere accordata a qualunque organismo di radiodiffusione avente la sua
@@ -1413,15 +1396,13 @@ o tecnico destinate agli esperti di una professione determinata;
 iii) la traduzione è utilizzata esclusivamente ai fini enumerati al numero ii)
 nelle emissioni effettuate lecitamente e destinate ai beneficiari sul territorio di detto Paese, comprese le emissioni effettuate per mezzo di registrazioni sonore o visive realizzate lecitamente ed esclusivamente per
 tali emissioni;
+iv) tutte le utilizzazioni fatte della traduzione non hanno alcun carattere
+lucrativo.
 
-27
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
 
 0.231.15
 
-Diritto d’autore
-
-iv) tutte le utilizzazioni fatte della traduzione non hanno alcun carattere
-lucrativo.
 b)
 
 Delle registrazioni sonore o visive di una traduzione fatta da un organismo di
@@ -1470,12 +1451,11 @@ bisogni del grande pubblico, o dell’insegnamento scolastico e universitario,
 ad un prezzo paragonabile a quello che è richiesto nel detto Paese per opere
 analoghe.
 
-28
-
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+27
 
 0.231.15
+
+Diritto d’autore
 
 3) Il periodo a cui si riferisce l’alinea 2)a)i) è di cinque anni. Tuttavia,
 i)
@@ -1537,15 +1517,17 @@ rispettivamente, della lingua e del contenuto dell’edizione pubblicata in virt
 licenza. La messa in circolazione di tutti gli esemplari già prodotti prima della scadenza della licenza potrà continuare fino al loro esaurimento.
 7) a)
 
+28
+
 Con riserva delle disposizioni del comma b), le opere a cui si applica il
 presente articolo sono solo le opere pubblicate sotto forma stampata o sotto
 ogni altra forma analoga di riproduzione.
-29
 
-0.231.15
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
+
 b)
 
-Diritto d’autore
+0.231.15
 
 Il presente articolo si applica del pari alla riproduzione audio-visiva di fissazioni lecite audio-visive quando costituiscano o incorporino opere protette,
 come pure alla traduzione del testo che le accompagna in una lingua di uso
@@ -1596,12 +1578,11 @@ a un altro Paese, un tale invio non si considera, ai fini del comma a), come
 esportazione se sono soddisfatte tutte le condizioni seguenti:
 i) i destinatari sono dei privati cittadini del Paese la cui autorità competente ha concesso la licenza, o organizzazioni raggruppanti tali cittadini;
 
-30
-
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+29
 
 0.231.15
+
+Diritto d’autore
 
 ii)
 
@@ -1648,12 +1629,13 @@ Nel caso di un Paese che abbia cessato di essere considerato Paese in via di
 sviluppo, come è contemplato nell’articolo I.1), una dichiarazione conforme
 al presente alinea resta valida fino alla data in cui scade il termine applicabile ai sensi dell’articolo I.3).
 
-31
+30
 
-0.231.15
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
+
 c)
 
-Diritto d’autore
+0.231.15
 
 Ogni Paese che ha fatto una dichiarazione in conformità al presente alinea
 non può invocare ulteriormente il beneficio della facoltà prevista dall’articolo Il, anche se ritira la detta dichiarazione.
@@ -1691,14 +1673,226 @@ In fede di che, i sottoscritti, a tal fine autorizzati, hanno firmato il present
 Fatto a Parigi, il 24 luglio 197 1.
 (Seguono le firme)
 
-32
+31
 
 0.231.15
 
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+Diritto d’autore
 
-Campo d’applicazione il 7 febbraio 201418
+Campo d’applicazione il 26 settembre 201618
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Albania
+Algeria*
+Andorra
+Antigua e Barbuda
+Arabia Saudita
+Argentina
+
+2 dicembre
+19 gennaio
+2 marzo
+17 dicembre
+11 dicembre
+8 luglio
+
+1993 A
+1998 A
+2004 A
+1999 A
+2003 A
+1980 A
+
+Armenia
+Australia
+Austria
+Azerbaigian
+Bahama*
+Bahrein*
+Bangladesh*
+Barbados
+Belgio
+Belize
+Benin
+Bhutan
+Bielorussia
+Bolivia
+Bosnia ed Erzegovina*
+Botswana
+Brasile
+Brunei
+Bulgaria
+Burkina Faso
+Burundi
+Camerun
+
+19 luglio
+28 novembre
+19 maggio
+4 marzo
+4 ottobre
+29 novembre
+4 febbraio
+16 marzo
+29 giugno
+17 marzo
+9 dicembre
+25 agosto
+12 settembre
+4 agosto
+2 giugno
+15 gennaio
+14 gennaio
+30 maggio
+30 agosto
+20 ottobre
+12 gennaio
+3 agosto
+
+2000 A
+1977 A
+1982
+1999 A
+1976 A
+1996 A
+1999 A
+1983 A
+1999
+2000 A
+1974 A
+2004 A
+1997 A
+1993 A
+1993 S
+1998 A
+1975
+2006 A
+1974
+1975 A
+2016 A
+1973
+
+Canada
+Capo Verde
+Ceca, Repubblica
+Centrafricana, Repubblica
+Cile
+Cina*
+Hong Kong
+Macao
+
+26 marzo
+1998 A
+7 aprile
+1997 A
+18 dicembre 1992 S
+31 maggio
+1977 A
+25 marzo
+1975 A
+10 luglio
+1992 A
+7 luglio
+1997
+1° novembre 1999
+
+18
+
+32
+
+Entrata in vigore
+
+6 marzo
+19 aprile
+2 giugno
+17 marzo
+11 marzo
+8 ottobre
+19 febbraio
+19 ottobre
+1° marzo
+21 agosto
+4 giugno
+8 gennaio
+2 marzo
+4 maggio
+30 luglio
+29 settembre
+17 giugno
+12 marzo
+25 novembre
+12 dicembre
+4 novembre
+1° marzo
+15 aprile
+20 aprile
+30 agosto
+4 dicembre
+24 gennaio
+12 aprile
+10 novembre
+10 ottobre
+26 giugno
+7 luglio
+1° gennaio
+3 settembre
+10 luglio
+15 ottobre
+1° luglio
+20 dicembre
+
+1994
+1998
+2004
+2000
+2004
+1980a
+2000b
+2000
+1978
+1982
+1999
+1977a
+1997
+1999
+1983
+1999
+2000
+1975
+2004
+1997
+1993
+1992
+1998
+1975
+2006
+1974
+1976
+2016
+1973a
+1974b
+1998
+1997
+1993
+1977
+1975
+1992
+1997
+1999
+
+RU 2004 1291, 2006 757, 2009 2497, 2014 483 e 2016 3411.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+0.231.15
+
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
+
 Stati partecipanti
 
 Ratifica
@@ -1708,206 +1902,36 @@ successione (S)
 
 Entrata in vigore
 
-Albania
-Algeria*
-Andorra
-Antigua e Barbuda
-Arabia Saudita
-Argentinaa b
-Armenia
-Australia
-Austria
-Azerbaigian
-Bahamas* a
-Bahrein*
-Bangladesh*
-Barbados
-Belarus
-Belgio
-Belize
-Benin
-Bhutan
-Bolivia
-Bosnia e Erzegovina*
-Botswana
-Brasile
-Brunei
-Bulgaria
-Burkina Faso
-Cameruna b
-Canada
-Capo Verde
-Ceca, Repubblica
-Cile
-Cina*
-Hong Kong
-Macao
 Cipro*
 Colombia
-
-2 dicembre 1993 A
-19 gennaio
-1998 A
-2 marzo
-2004 A
-17 dicembre 1999 A
-11 dicembre 2003 A
-8 luglio
-1980 A
-19 luglio
-2000 A
-28 novembre 1977 A
-19 maggio
-1982
-4 marzo
-1999 A
-4 ottobre
-1976 A
-29 novembre 1996 A
-4 febbraio
-1999 A
-16 marzo
-1983 A
-12 settembre 1997 A
-29 giugno
-1999
-17 marzo
-2000 A
-9 dicembre 1974 A
-25 agosto
-2004 A
-4 agosto
-1993 A
-2 giugno
-1993 S
-15 gennaio
-1998 A
-14 gennaio
-1975
-30 maggio
-2006 A
-30 agosto
-1974
-20 ottobre
-1975 A
-3 agosto
-1973
-26 marzo
-1998 A
-7 aprile
-1997 A
-18 dicembre 1992 S
-25 marzo
-1975 A
-10 luglio
-1992 A
-7 luglio
-1997
-1° novembre 1999
-22 aprile
-1983
-4 dicembre 1987 A
-
-6 marzo
-19 aprile
-2 giugno
-17 marzo
-11 marzo
-8 ottobre
-19 ottobre
-1° marzo
-21 agosto
-4 giugno
-8 gennaio
-2 marzo
-4 maggio
-30 luglio
-12 dicembre
-29 settembre
-17 giugno
-12 marzo
-25 novembre
-4 novembre
-1° marzo
-15 aprile
-20 aprile
-30 agosto
-4 dicembre
-24 gennaio
-10 novembre
-26 giugno
-7 luglio
-1° gennaio
-10 luglio
-15 ottobre
-1° luglio
-20 dicembre
-27 luglio
-7 marzo
-
-18
-
-1994
-1998
-2004
-2000
-2004
-1980
-2000
-1978
-1982
-1999
-1977
-1997
-1999
-1983
-1997
-1999
-2000
-1975
-2004
-1993
-1992
-1998
-1975
-2006
-1974
-1976
-1973
-1998
-1997
-1993
-1975
-1992
-1997
-1999
-1983
-1988
-
-RU 2004 1291, 2006 757, 2009 2497 e 2014 483.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
-33
-
-0.231.15
-
-Diritto d’autore
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Nord)
-Corea (Sud)
+Corea del Nord
+Corea del Sud
 Costa Rica
-Côte d'Ivoirea b
+Costa d’Avorio
+
+22 aprile
+4 dicembre
+17 gennaio
+2 settembre
+28 ottobre
+28 gennaio
+21 maggio
+3 marzo
+1° febbraio
+
+1983
+1987 A
+2005 A
+1975
+1974 A
+2003 A
+1996 A
+1978 A
+1974
+
 Croazia
 Cuba*
 Danimarca
@@ -1918,13 +1942,56 @@ Egitto*
 El Salvador
 Emirati Arabi Uniti*
 Estonia
-Filippine* a b
+Filippine*
+
+28 luglio
+20 novembre
+30 marzo
+7 maggio
+24 settembre
+8 luglio
+2 marzo
+18 novembre
+14 aprile
+26 luglio
+14 aprile
+
+1992 S
+1996 A
+1979
+1999 A
+1997 A
+1991 A
+1977 A
+1993 A
+2004 A
+1994 A
+1980 A
+
 Finlandia
-Franciaa b
+Francia
+
+25 luglio
+11 settembre
+
+1986
+1972
+
 Gabon
 Gambia
 Georgia
-Germania** a b
+Germania**
+
+6 marzo
+7 dicembre
+16 febbraio
+18 ottobre
+
+1975
+1992 A
+1995 A
+1973
+
 Ghana
 Giamaica
 Giappone
@@ -1939,36 +2006,7 @@ Guinea-Bissau
 Guyana
 Haiti
 Honduras
-India* a b
-Indonesia*
-Irlanda
-Islandaa b
-Israele*
 
-17 gennaio
-2 settembre
-28 ottobre
-28 gennaio
-21 maggio
-3 marzo
-1° febbraio
-28 luglio
-20 novembre
-30 marzo
-7 maggio
-24 settembre
-8 luglio
-2 marzo
-18 novembre
-14 aprile
-26 luglio
-14 aprile
-25 luglio
-11 settembre
-6 marzo
-7 dicembre
-16 febbraio
-18 ottobre
 11 luglio
 28 settembre
 20 gennaio
@@ -1983,40 +2021,7 @@ Israele*
 25 luglio
 11 ottobre
 24 ottobre
-7 ottobre
-5 giugno
-2 dicembre
-28 settembre
-24 settembre
 
-34
-
-Entrata in vigore
-
-2005 A
-1975
-1974 A
-2003 A
-1996 A
-1978 A
-1974
-1992 S
-1996 A
-1979
-1999 A
-1997 A
-1991 A
-1977 A
-1993 A
-2004 A
-1994 A
-1980 A
-1986
-1972
-1975
-1992 A
-1995 A
-1973
 1991 A
 1993 A
 1975
@@ -2031,12 +2036,11 @@ Entrata in vigore
 1994 A
 1995 A
 1989 A
-1974
-1997 A
-2004 A
-1984 A
-2003
 
+27 luglio
+1983
+7 marzo
+1988
 17 aprile
 2005
 5 dicembre 1975
@@ -2049,11 +2053,12 @@ Entrata in vigore
 10 giugno
 1978
 4 maggio
-1974
+1974a
+10 ottobre
+1974b
 8 ottobre
 1991
-20 febbraio
-1997
+20 febbraio 1997
 30 giugno
 1979
 7 agosto
@@ -2063,16 +2068,19 @@ Entrata in vigore
 1991
 7 giugno
 1977
-19 febbraio
-1994
+19 febbraio 1994
 14 luglio
 2004
 26 ottobre
 1994
 16 luglio
-1980
+1980a
+18 giugno
+1997b
 1° novembre 1986
-15 dicembre 1972
+15 dicembre 1972a
+10 ottobre
+1974b
 10 giugno
 1975
 7 marzo
@@ -2080,7 +2088,9 @@ Entrata in vigore
 16 maggio
 1995
 22 gennaio
-1974
+1974a
+10 ottobre
+1974b
 11 ottobre
 1991
 1° gennaio 1994
@@ -2106,18 +2116,11 @@ Entrata in vigore
 1996
 25 gennaio
 1990
-10 gennaio
-1975
-5 settembre 1997
-2 marzo
-2005
-28 dicembre 1984
-1° gennaio 2004
+33
 
 0.231.15
 
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
+Diritto d’autore
 
 Stati partecipanti
 
@@ -2126,12 +2129,30 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
+India*
 
+7 ottobre
+
+1974
+
+Indonesia*
+Irlanda
+Islanda
+
+5 giugno
+2 dicembre
+28 settembre
+
+1997 A
+2004 A
+1984 A
+
+Israele*
 Italia
-Kazakstan
+Kazakistan
 Kenya
 Kirghizistan
+Kuwait
 Laos
 Lesotho*
 Lettonia
@@ -2144,7 +2165,7 @@ Macedonia
 Malawi
 Malaysia
 Mali
-Malta* a
+Malta*
 Marocco
 Mauritania
 Maurizio*
@@ -2160,21 +2181,15 @@ Nepal
 Nicaragua
 Niger
 Nigeria
-Norvegia* a b
-Oman*
-Paesi Bassi* a b
-Arubaa
-Curaçaoa
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)a
-Sint Maartena
-Panama
-Paraguay
+Niue
+Norvegia*
 
+24 settembre
 13 agosto
 12 gennaio
 11 marzo
 8 aprile
+2 settembre
 14 dicembre
 27 giugno
 11 maggio
@@ -2203,16 +2218,15 @@ Paraguay
 23 maggio
 18 febbraio
 10 giugno
+24 giugno
 8 marzo
-14 aprile
-9 ottobre
-9 ottobre
-9 ottobre
 
+2003
 1979
 1999 A
 1993 A
 1999 A
+2014 A
 2011 A
 1989 A
 1995 A
@@ -2241,16 +2255,31 @@ Paraguay
 2000 A
 1975 A
 1993 A
-1974
-1999 A
-1974
-1974
+2016 A
 1974
 
+Oman*
+
+14 aprile
+
+1999 A
+
+34
+
+Entrata in vigore
+
+10 gennaio
+6 maggio
+5 settembre
+2 marzo
+28 dicembre
+25 agosto
+1° gennaio
 14 novembre
 12 aprile
 11 giugno
 8 luglio
+2 dicembre
 14 marzo
 28 settembre
 11 agosto
@@ -2279,16 +2308,23 @@ Paraguay
 23 agosto
 21 maggio
 14 settembre
+24 settembre
 13 giugno
+11 ottobre
 14 luglio
-10 gennaio
-1° gennaio
-1° gennaio
 
+1975a
+1984b
+1997
+2005
+1984a
+1999b
+2004
 1979
 1999
 1993
 1999
+2014
 2012
 1989
 1995
@@ -2301,7 +2337,7 @@ Paraguay
 1991
 1990
 1977
-1977
+1977a
 1987
 1976
 1989
@@ -2317,32 +2353,248 @@ Paraguay
 2000
 1975
 1993
-1974
+2016
+1974a
+1995b
 1999
-1975
-1975
-1975
+
+0.231.15
+
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
+Paesi Bassi*
+
+9 ottobre
+
+1974
+
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Panama
+Paraguay
+Perù
+Polonia
+
+9 ottobre
+9 ottobre
+
+1974
+1974
 
 9 ottobre
 9 ottobre
 8 marzo
 9 settembre
+20 maggio
+1° maggio
 
 1974
 1974
 1996 A
 1991 A
+1988 A
+1990 A
+
+Portogallo*
+Qatar
+Regno Unito*
+Man, Isola di
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Santa Lucia*
+Saint Vincent e Grenadine
+Samoa*
+Santa Sede
+São Tomé e Príncipe
+Senegal
+Serbia*
+Singapore*
+Siria*
+Slovacchia
+Slovenia*
+Spagna
+
+10 ottobre
+5 aprile
+29 settembre
+13 dicembre
+9 giugno
+3 novembre
+9 dicembre
+3 gennaio
+21 maggio
+29 maggio
+21 aprile
+20 gennaio
+14 marzo
+2 maggio
+14 giugno
+21 settembre
+11 marzo
+30 dicembre
+12 giugno
+14 novembre
+
+1978 A
+2000 A
+1989
+1995
+1998
+1983 A
+1994 A
+1995 A
+1993 A
+1995 A
+2006 A
+1975
+2016 A
+1975
+2001 S
+1998 A
+2004 A
+1992 S
+1992 S
+1973
+
+Sri Lanka*
+
+20 giugno
+
+1978 A
+
+Stati Uniti d’America
+Sudafrica*
+Sudan*
+Suriname
+Svezia
+
+16 novembre
+23 dicembre
+28 settembre
+16 novembre
+14 giugno
+
+1988 A
+1974
+2000 A
+1976 A
+1973
+
+Svizzera
+Swaziland
+Tagikistan
+
+25 giugno
+14 settembre
+9 dicembre
+
+1993
+1998 A
+1999 A
+
+10 gennaio
+30 gennaio
+1° gennaio
+1° gennaio
+
+1975a
+1986b
+1975a
+1975a
 
 1° gennaio
 1° gennaio
 8 giugno
 2 gennaio
+20 agosto
+4 agosto
+22 ottobre
+12 gennaio
+5 luglio
+2 gennaio
+18 marzo
+9 settembre
+1° marzo
+13 marzo
+9 aprile
+24 agosto
+29 agosto
+21 luglio
+24 aprile
+14 giugno
+12 agosto
+27 aprile
+21 dicembre
+11 giugno
+1° gennaio
+25 giugno
+19 febbraio
+10 ottobre
+23 settembre
+27 dicembre
+1° marzo
+24 marzo
+28 dicembre
+23 febbraio
+20 settembre
+10 ottobre
+25 settembre
+14 dicembre
+9 marzo
 
-1975
-1975
+1975a
+1975a
 1996
 1992
-
+1988
+1990a
+1994b
+1979
+2000
+1990
+1996
+1998
+1984
+1995
+1995
+1993
+1995
+2006
+1975
+2016
+1975
+1992
+1998
+2004
+1993
+1991
+1974a
+1974b
+1978a
+2005b
+1989
+1975a
+2000
+1977
+1973a
+1974b
+1993
+1998
+2000
 35
 
 0.231.15
@@ -2356,287 +2608,127 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Perù
-Poloniaa b
-Portogallo*
-Qatar
-Regno Unito*
-Isola di Man
-Rep. Centrafricana
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia*
-Saint Vincent e Grenadine
-Samoa*
-Santa Sede
-Senegal
-Serbia*
-Singapore*
-Siria*
-Slovacchia
-Slovenia*
-Spagnaa b
-Sri Lanka* a b
-Stati Uniti
-Sudafrica* a
-Sudan*
-Suriname
-Sveziaa b
-Svizzera
-Swaziland
-Tagikistan
+Entrata in vigore
+
 Tanzania*
-Thailandia* a b
+Thailandia*
+
+25 aprile
+29 settembre
+
+1994 A
+1980 A
+
 Togo
 Tonga
 Trinidad e Tobago
 Tunisia*
 Turchia*
+Turkmenistan*
 Ucraina
-Ungheriaa b
-Uruguay
-Uzbekistan*
-Vanuatu
+Ungheria
 
-20 maggio
-1° maggio
-10 ottobre
-5 aprile
-29 settembre
-13 dicembre
-31 maggio
-9 giugno
-3 novembre
-9 dicembre
-3 gennaio
-21 maggio
-29 maggio
-21 aprile
-20 gennaio
-2 maggio
-14 giugno
-21 settembre
-11 marzo
-30 dicembre
-12 giugno
-14 novembre
-20 giugno
-16 novembre
-23 dicembre
-28 settembre
-16 novembre
-14 giugno
-25 giugno
-14 settembre
-9 dicembre
-25 aprile
-29 settembre
 28 gennaio
 14 marzo
 16 maggio
 14 maggio
 1° ottobre
+29 febbraio
 25 luglio
 11 settembre
-21 settembre
-19 gennaio
-27 settembre
 
-36
-
-Entrata in vigore
-
-1988 A
-1990 A
-1978 A
-2000 A
-1989
-1995
-1977 A
-1998
-1983 A
-1994 A
-1995 A
-1993 A
-1995 A
-2006 A
-1975
-1975
-2001 S
-1998 A
-2004 A
-1992 S
-1992 S
-1973
-1978 A
-1988 A
-1974
-2000 A
-1976 A
-1973
-1993
-1998 A
-1999 A
-1994 A
-1980 A
 1975 A
 2001 A
 1988 A
 1975
 1995 A
+2016 A
 1995 A
 1972
-1979
-2005 A
-2012 A
 
-20 agosto
-4 agosto
-12 gennaio
-5 luglio
-2 gennaio
-18 marzo
-3 settembre
-9 settembre
-1° marzo
-13 marzo
-9 aprile
-24 agosto
-29 agosto
-21 luglio
-24 aprile
-12 agosto
-27 aprile
-21 dicembre
-11 giugno
-1° gennaio
-25 giugno
-19 febbraio
-23 settembre
-1° marzo
-24 marzo
-28 dicembre
-23 febbraio
-20 settembre
-25 settembre
-14 dicembre
-9 marzo
-25 luglio
-29 dicembre
-30 aprile
-14 giugno
-16 agosto
-16 agosto
-1° gennaio
-25 ottobre
-15 dicembre
-28 dicembre
-19 aprile
-27 dicembre
-
-1988
-1990
-1979
-2000
-1990
-1996
-1977
-1998
-1984
-1995
-1995
-1993
-1995
-2006
-1975
-1975
-1992
-1998
-2004
-1993
-1991
-1974
-1978
-1989
-1975
-2000
-1977
-1973
-1993
-1998
-2000
-1994
-1980
-1975
-2001
-1988
-1975
-1996
-1995
-1972
-1979
-2005
-2012
-
-0.231.15
-
-Protezione delle opere letterarie e artistiche.
-Conv. di Berna del 1971
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
+Uruguay
+Uzbekistan*
+Vanuatu
 Venezuela*
 Vietnam*
 Yemen*
 Zambia
-Zimbabwea
+Zimbabwe
 
+21 settembre
+19 gennaio
+27 settembre
 20 settembre
 26 giugno
 14 aprile
 13 settembre
 29 settembre
 
-*
-**
-
-a
-b
-
-Entrata in vigore
-
+1979
+2005 A
+2012 A
 1982 A
 2004 A
 2008 A
 1991 A
 1981 A
 
+25 luglio
+29 dicembre
+2 settembre
+30 aprile
+14 giugno
+16 agosto
+16 agosto
+1° gennaio
+29 maggio
+25 ottobre
+15 dicembre
+10 ottobre
+28 dicembre
+19 aprile
+27 dicembre
 30 dicembre
 26 ottobre
 14 luglio
 2 gennaio
 30 dicembre
 
+1994
+1980a
+1995b
+1975
+2001
+1988
+1975
+1996
+2016
+1995
+1972a
+1974b
+1979
+2005
+2012
 1982
 2004
 2008
 1992
-1981
+1981a
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna.
-La ratificazione o l’adesione è applicabile agli art. 22–38.
-La ratificazione o l’adesione è applicabile agli art. 1–21.
+* Riserve e dichiarazioni.
+* Obiezioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà
+intellettuale: www.wipo.int/treaties/fr/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La ratificazione o l’adesione è applicabile agli art. 22–38.
+b La ratificazione o l’adesione è applicabile agli art. 1–21.
+
+36
+
+Protezione delle opere letterarie e artistiche. Conv. di Berna del 1971
+
+0.231.15
 
 37
 
