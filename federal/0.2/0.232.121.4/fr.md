@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Acte de Genève du 2 juillet 1999 de l'Arrangement de La Haye concernant l'enregistrement international des dessins et modèles industriels"
 lang: "fr"
-version: "2014-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20140407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20140407-fr-pdf-a.pdf"
+version: "2016-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20160927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20160927-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 11 juin 20011
 Instrument de ratification déposé par la Suisse le 11 septembre 2002
 Entré en vigueur pour la Suisse le 23 décembre 2003
 
-(Etat le 7 avril 2014)
+(Etat le 27 septembre 2016)
 
 Dispositions liminaires
 Art. 1
@@ -37,7 +37,8 @@ modèles industriels;
 
 ii)
 
-«le présent Acte», l’Arrangement de La Haye tel qu’il résulte du présent Acte;
+«le présent Acte», l’Arrangement de La Haye tel qu’il résulte du présent
+Acte;
 
 iii) «règlement d’exécution», le règlement d’exécution du présent Acte;
 iv) «prescrit» et «prescriptions», respectivement, prescrit par le règlement
@@ -81,13 +82,13 @@ contractantes dont le déposant tire son droit de déposer une demande internati
 moins une des conditions énoncées à l’art. 3; lorsque le déposant peut, en
 vertu de l’art. 3, tirer son droit de déposer une demande internationale de
 plusieurs Parties contractantes, il faut entendre par «Partie contractante du
-déposant» celle qui, parmi ces Parties contractantes, est indiquée comme telle dans la demande internationale;
+déposant» celle qui, parmi ces Parties contractantes, est indiquée comme
+telle dans la demande internationale;
 xv) «territoire d’une Partie contractante», lorsque la Partie contractante est un
 Etat, le territoire de cet Etat et, lorsque la Partie contractante est une organisation intergouvernementale, le territoire sur lequel s’applique le traité constitutif de cette organisation intergouvernementale;
-xvi) «office», l’organisme chargé par une Partie contractante d’accorder la protection aux dessins et modèles industriels sur le territoire de cette Partie
-contractante;
-xvii) «office procédant à un examen», un office qui, d’office, examine les demandes de protection des dessins et modèles industriels déposées auprès de lui
-afin de déterminer, pour le moins, si ces dessins ou modèles satisfont à la
+xvi) «office», l’organisme chargé par une Partie contractante d’accorder la protection aux dessins et modèles industriels sur le territoire de cette Partie contractante;
+xvii) «office procédant à un examen», un office qui, d’office, examine les demandes de protection des dessins et modèles industriels déposées auprès de
+lui afin de déterminer, pour le moins, si ces dessins ou modèles satisfont à la
 condition de nouveauté;
 xviii) «désignation», une demande tendant à ce qu’un enregistrement international produise ses effets dans une Partie contractante; ce terme s’applique également à l’inscription, dans le registre international, de cette demande;
 xix) «Partie contractante désignée» et «office désigné», respectivement la Partie
@@ -209,33 +210,34 @@ une indication des Parties contractantes désignées;
 vi) les taxes prescrites;
 vii) toutes autres indications prescrites.
 2) [Contenu supplémentaire obligatoire de la demande internationale]
-a)
 
 4
 
+a)
+
 Toute Partie contractante dont l’office est un office procédant à un examen
-et dont la législation, au moment où elle devient partie au présent Acte, exige qu’une demande de protection d’un dessin ou modèle industriel contienne
-un ou plusieurs des éléments spécifiés au sous-al. b) pour l’attribution, en
-vertu de cette législation, d’une date de dépôt à cette demande peut notifier
-ces éléments au Directeur général dans une déclaration.
+et dont la législation, au moment où elle devient partie au présent Acte,
+exige qu’une demande de protection d’un dessin ou modèle industriel contienne un ou plusieurs des éléments spécifiés au sous-al. b) pour
+l’attribution, en vertu de cette législation, d’une date de dépôt à cette demande peut notifier ces éléments au Directeur général dans une déclaration.
+
+b)
+
+Les éléments qui peuvent être notifiés en vertu du sous-al. a) sont les suivants:
 
 Enregistrement international des dessins et modèles industriels.
 Acte de Genève
 
 0.232.121.4
 
-b)
+i)
 
-Les éléments qui peuvent être notifiés en vertu du sous-al. a) sont les suivants:
-i) des indications concernant l’identité du créateur du dessin ou modèle
+des indications concernant l’identité du créateur du dessin ou modèle
 industriel qui fait l’objet de la demande;
 ii) une brève description de la reproduction ou des éléments caractéristiques du dessin ou modèle industriel qui fait l’objet de la demande;
 iii) une revendication.
-
 c)
 
-Lorsque la demande internationale contient la désignation d’une Partie
-contractante qui a fait une notification en vertu du sous-al. a), elle doit aussi
+Lorsque la demande internationale contient la désignation d’une Partie contractante qui a fait une notification en vertu du sous-al. a), elle doit aussi
 contenir, de la manière prescrite, tout élément qui a fait l’objet de cette notification.
 
 3) [Autre contenu possible de la demande internationale] La demande internationale peut contenir tous autres éléments spécifiés dans le règlement d’exécution ou
@@ -275,14 +277,14 @@ l’al. 2), une taxe de désignation pour chaque Partie contractante désignée.
 2) [Taxe de désignation individuelle] Toute Partie contractante dont l’office est un
 office procédant à un examen et toute Partie contractante qui est une organisation
 intergouvernementale peut, dans une déclaration, notifier au Directeur général que,
+pour toute demande internationale dans laquelle elle est désignée, ainsi que pour le
+renouvellement de tout enregistrement international découlant d’une telle demande
 5
 
 0.232.121.4
 
 Propriété industrielle
 
-pour toute demande internationale dans laquelle elle est désignée, ainsi que pour le
-renouvellement de tout enregistrement international découlant d’une telle demande
 internationale, la taxe de désignation prescrite visée à l’al. 1) est remplacée par une
 taxe de désignation individuelle dont le montant est indiqué dans la déclaration et
 peut être modifié dans des déclarations ultérieures. Ce montant peut être fixé par
@@ -327,6 +329,7 @@ la date de dépôt est déterminée de la manière prescrite.
 laquelle elle est reçue par le Bureau international, la demande internationale comporte une irrégularité qui est prescrite comme une irrégularité entraînant le report de
 la date de dépôt de la demande internationale, la date de dépôt est la date à laquelle
 la correction de cette irrégularité est reçue par le Bureau international.
+
 6
 
 Enregistrement international des dessins et modèles industriels.
@@ -384,8 +387,7 @@ b)
 
 Jusqu’à la publication de l’enregistrement international par le Bureau international, l’office garde secret tout enregistrement international dont une copie lui a été envoyée par le Bureau international et ne peut utiliser cette copie qu’aux fins de l’examen de l’enregistrement international et de
 demandes de protection de dessins ou modèles industriels déposées dans la
-Partie contractante pour laquelle il est compétent ou pour cette Partie
-contractante. En particulier, il ne peut divulguer le contenu d’un tel enregistrement international à aucune personne extérieure à ses services autre que le
+Partie contractante pour laquelle il est compétent ou pour cette Partie contractante. En particulier, il ne peut divulguer le contenu d’un tel enregistrement international à aucune personne extérieure à ses services autre que le
 titulaire de cet enregistrement international, excepté aux fins d’une procédure administrative ou judiciaire portant sur un conflit relatif au droit de dé7
 
 0.232.121.4
@@ -440,8 +442,8 @@ international ne tient pas compte de la demande d’ajournement de la publicatio
 ii)
 
 si, au lieu de contenir des reproductions du dessin ou modèle industriel, la
-demande internationale était accompagnée de spécimens du dessin ou modèle industriel, le Bureau international ne tient pas compte de la désignation de
-ladite Partie contractante et notifie ce fait au déposant.
+demande internationale était accompagnée de spécimens du dessin ou modèle industriel, le Bureau international ne tient pas compte de la désignation
+de ladite Partie contractante et notifie ce fait au déposant.
 
 4) [Requête en publication anticipée de l’enregistrement international ou en autorisation spéciale d’accès à celui-ci]
 a)
@@ -531,11 +533,10 @@ Le Bureau international transmet sans délai au titulaire une copie de la notifi
 
 b)
 
-Le titulaire dispose des mêmes moyens de recours que si un dessin ou modèle industriel qui fait l’objet de l’enregistrement international avait fait l’objet
-d’une demande de protection en vertu de la législation applicable à l’office
-qui a communiqué le refus. Ces moyens de recours comprennent au moins la
-possibilité d’une révision ou d’un réexamen du refus ou d’un recours contre
-le refus.
+Le titulaire dispose des mêmes moyens de recours que si un dessin ou modèle industriel qui fait l’objet de l’enregistrement international avait fait
+l’objet d’une demande de protection en vertu de la législation applicable à
+l’office qui a communiqué le refus. Ces moyens de recours comprennent au
+moins la possibilité d’une révision ou d’un réexamen du refus ou d’un recours contre le refus.
 
 4) [Retrait du refus] Tout refus peut être retiré, partiellement ou totalement, en tout
 temps par l’office qui l’a communiqué.
@@ -573,8 +574,8 @@ Art. 14
 Effets de l’enregistrement international
 
 1) [Effets identiques à ceux d’une demande selon la législation applicable] A compter de la date de l’enregistrement international, l’enregistrement international produit
-dans chaque Partie contractante désignée au moins les mêmes effets qu’une demande régulièrement déposée en vue de l’obtention de la protection du dessin ou modèle
-industriel en vertu de la législation de cette Partie contractante.
+dans chaque Partie contractante désignée au moins les mêmes effets qu’une demande régulièrement déposée en vue de l’obtention de la protection du dessin ou
+modèle industriel en vertu de la législation de cette Partie contractante.
 2) [Effets identiques à ceux de l’octroi d’une protection selon la législation applicable]
 a)
 
@@ -663,9 +664,7 @@ l’égard d’une, de plusieurs ou de la totalité des Parties contractantes d�
 
 vi) toute invalidation par les autorités compétentes d’une Partie contractante désignée, sur le territoire de cette Partie contractante, des effets de l’enregistrement international à l’égard d’un, de plusieurs ou de la totalité des dessins
 ou modèles industriels faisant l’objet de cet enregistrement,
-vii) toute autre donnée pertinente, indiquée dans le règlement d’exécution,
-concernant les droits sur un, plusieurs ou la totalité des dessins ou modèles
-industriels faisant l’objet de l’enregistrement international.
+vii) toute autre donnée pertinente, indiquée dans le règlement d’exécution, concernant les droits sur un, plusieurs ou la totalité des dessins ou modèles industriels faisant l’objet de l’enregistrement international.
 2) [Effets de l’inscription au registre international] Toute inscription visée aux
 points i), ii), iv), v), vi) et vii) de l’al. 1) produit les mêmes effets que si elle avait été
 faite au registre de l’office de chacune des Parties contractantes concernées, si ce
@@ -773,8 +772,7 @@ moment où ces Etats deviennent liés par le présent Acte;
 
 ii)
 
-s’agissant d’Etats parties au présent Acte, trois mois après la date de la communication qui en est faite par le Directeur général aux autres Parties
-contractantes ou à toute date ultérieure indiquée dans la notification.
+s’agissant d’Etats parties au présent Acte, trois mois après la date de la communication qui en est faite par le Directeur général aux autres Parties contractantes ou à toute date ultérieure indiquée dans la notification.
 
 Art. 20
 
@@ -787,9 +785,6 @@ Art. 21
 Assemblée
 
 1) [Composition]
-
-14
-
 a)
 
 Les Parties contractantes sont membres de la même Assemblée que les Etats
@@ -805,18 +800,23 @@ c)
 
 Les membres de l’Union qui ne sont pas membres de l’Assemblée sont admis aux réunions de l’Assemblée en qualité d’observateurs.
 
+2) [Fonctions]
+a)
+14
+
+L’Assemblée
+
 Enregistrement international des dessins et modèles industriels.
 Acte de Genève
 
 0.232.121.4
 
-2) [Fonctions]
-a)
+i)
 
-L’Assemblée
-i) traite de toutes les questions concernant le maintien et le développement de l’Union et l’application du présent Acte;
-ii) exerce les droits qui lui sont spécialement conférés et s’acquitte des tâches qui lui sont spécialement assignées aux termes du présent Acte ou
-de l’Acte complémentaire de 1967;
+traite de toutes les questions concernant le maintien et le développement de l’Union et l’application du présent Acte;
+ii) exerce les droits qui lui sont spécialement conférés et s’acquitte des
+tâches qui lui sont spécialement assignées aux termes du présent Acte
+ou de l’Acte complémentaire de 1967;
 iii) donne au Directeur général des directives concernant la préparation des
 conférences de révision et décide de la convocation de ces conférences;
 iv) modifie le règlement d’exécution;
@@ -831,7 +831,6 @@ réunions en qualité d’observateurs;
 x) entreprend toute autre action appropriée en vue d’atteindre les objectifs
 de l’Union et s’acquitte de toutes autres fonctions utiles dans le cadre
 du présent Acte.
-
 b)
 
 Sur les questions qui intéressent également d’autres unions administrées par
@@ -856,14 +855,14 @@ concernent sa procédure, ne deviennent exécutoires que lorsque les conditions 
 lesdites décisions aux membres de l’Assemblée qui sont des Etats, qui ont le
 droit de vote sur ladite question et qui n’étaient pas représentés, en les invitant à exprimer par écrit, dans un délai de trois mois à compter de la date de
 la communication, leur vote ou leur abstention. Si, à l’expiration de ce délai,
-15
+le nombre desdits membres ayant ainsi exprimé leur vote ou leur abstention
+est au moins égal au nombre de membres qui faisait défaut pour que le quo15
 
 0.232.121.4
 
 Propriété industrielle
 
-le nombre desdits membres ayant ainsi exprimé leur vote ou leur abstention
-est au moins égal au nombre de membres qui faisait défaut pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires,
+rum fût atteint lors de la session, lesdites décisions deviennent exécutoires,
 pourvu qu’en même temps la majorité nécessaire reste acquise.
 4) [Prise des décisions au sein de l’Assemblée]
 a)
@@ -884,8 +883,7 @@ c)
 
 Sur les questions qui ne concernent que les Etats liés par l’art. 2 de l’Acte
 complémentaire de 1967, les Parties contractantes qui ne sont pas liées par
-ledit article n’ont pas le droit de vote, alors que, sur les questions qui ne
-concernent que les Parties contractantes, seules ces dernières ont le droit de
+ledit article n’ont pas le droit de vote, alors que, sur les questions qui ne concernent que les Parties contractantes, seules ces dernières ont le droit de
 vote.
 
 5) [Majorités]
@@ -902,7 +900,8 @@ L’abstention n’est pas considérée comme un vote.
 a)
 
 L’Assemblée se réunit une fois tous les deux ans en session ordinaire sur
-convocation du Directeur général et, sauf cas exceptionnels, pendant la même période et aux mêmes lieux que l’Assemblée générale de l’Organisation.
+convocation du Directeur général et, sauf cas exceptionnels, pendant la
+même période et aux mêmes lieux que l’Assemblée générale de l’Organisation.
 
 b)
 
@@ -923,7 +922,8 @@ a)
 
 16
 
-L’enregistrement international et les tâches connexes ainsi que les autres tâches administratives concernant l’Union sont assurés par le Bureau international.
+L’enregistrement international et les tâches connexes ainsi que les autres
+tâches administratives concernant l’Union sont assurés par le Bureau international.
 
 Enregistrement international des dessins et modèles industriels.
 Acte de Genève
@@ -1035,15 +1035,11 @@ excédents de recettes et, si ces excédents ne suffisent pas, par un versement 
 effectué par chaque membre de l’Union. Si le fonds devient insuffisant, l’Assemblée
 décide de son augmentation. La proportion et les modalités de versement sont arrêtées par l’Assemblée, sur proposition du Directeur général.
 6) [Avances consenties par l’Etat hôte]
-
-18
-
 a)
 
 L’accord de siège conclu avec l’Etat sur le territoire duquel l’Organisation a
-son siège prévoit que, si le fonds de roulement est insuffisant, cet Etat accorde des avances. Le montant de ces avances et les conditions dans lesquelles
-elles sont accordées font l’objet, dans chaque cas, d’accords séparés entre
-l’Etat en cause et l’Organisation.
+son siège prévoit que, si le fonds de roulement est insuffisant, cet Etat accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
+entre l’Etat en cause et l’Organisation.
 
 b)
 
@@ -1052,13 +1048,15 @@ l’engagement d’accorder des avances moyennant notification par écrit. La
 dénonciation prend effet trois ans après la fin de l’année au cours de laquelle
 elle a été notifiée.
 
+7) [Vérification des comptes] La vérification des comptes est assurée, selon les
+modalités prévues par le règlement financier, par un ou plusieurs Etats membres de
+18
+
 Enregistrement international des dessins et modèles industriels.
 Acte de Genève
 
 0.232.121.4
 
-7) [Vérification des comptes] La vérification des comptes est assurée, selon les
-modalités prévues par le règlement financier, par un ou plusieurs Etats membres de
 l’Union ou par des contrôleurs extérieurs, qui sont, avec leur consentement, désignés
 par l’Assemblée.
 Art. 24
@@ -1107,13 +1105,7 @@ Révision du présent Acte
 des Parties contractantes.
 2) [Révision ou modification de certains articles] Les art. 21, 22, 23 et 26 peuvent
 être modifiés soit par une conférence de révision, soit par l’Assemblée conformément aux dispositions de l’art. 26.
-
-19
-
-0.232.121.4
 Art. 26
-
-Propriété industrielle
 
 Modification de certains articles par l’Assemblée
 
@@ -1123,8 +1115,12 @@ a)
 Des propositions de modification des art. 21, 22, 23 et du présent article par
 l’Assemblée peuvent être présentées par toute Partie contractante ou par le
 Directeur général.
+19
 
+0.232.121.4
 b)
+
+Propriété industrielle
 
 Ces propositions sont communiquées par le Directeur général aux Parties
 contractantes six mois au moins avant d’être soumises à l’examen de
@@ -1162,9 +1158,6 @@ Art. 27
 Conditions et modalités pour devenir partie au présent Acte
 
 1) [Conditions à remplir] Sous réserve des al. 2) et 3) et de l’art. 28,
-
-20
-
 i)
 
 tout Etat membre de l’Organisation peut signer le présent Acte et devenir
@@ -1177,13 +1170,11 @@ protection des dessins et modèles industriels peut être obtenue avec effet sur
 le territoire où s’applique le traité constitutif de l’organisation intergouvernementale peut signer le présent Acte et devenir partie à celui-ci, sous réserve qu’au moins un des Etats membres de l’organisation intergouvernementale soit membre de l’Organisation et que cet office n’ait pas fait l’objet
 d’une notification en vertu de l’art. 19.
 
-Enregistrement international des dessins et modèles industriels.
-Acte de Genève
-
-0.232.121.4
-
 2) [Ratification ou adhésion] Tout Etat ou organisation intergouvernementale visé à
 l’al. 1) peut déposer
+
+20
+
 i)
 
 un instrument de ratification s’il a signé le présent Acte, ou
@@ -1191,6 +1182,11 @@ un instrument de ratification s’il a signé le présent Acte, ou
 ii)
 
 un instrument d’adhésion s’il n’a pas signé le présent Acte.
+
+Enregistrement international des dessins et modèles industriels.
+Acte de Genève
+
+0.232.121.4
 
 3) [Date de prise d’effet du dépôt]
 a)
@@ -1236,6 +1232,10 @@ Date de prise d’effet des ratifications et des adhésions
 1) [Instruments à prendre en considération] Aux fins du présent article, seuls sont
 pris en considération les instruments de ratification ou d’adhésion qui sont déposés
 par les Etats ou organisations intergouvernementales visés à l’art. 27.1) et pour lesquels les conditions de l’art. 27.3), régissant la date de prise d’effet, sont remplies.
+2) [Entrée en vigueur du présent Acte] Le présent Acte entre en vigueur trois mois
+après que six Etats ont déposé leur instrument de ratification ou d’adhésion, à condition que, d’après les statistiques annuelles les plus récentes réunies par le Bureau
+international, trois au moins de ces Etats remplissent au moins une des conditions
+suivantes:
 
 21
 
@@ -1243,10 +1243,6 @@ par les Etats ou organisations intergouvernementales visés à l’art. 27.1) et
 
 Propriété industrielle
 
-2) [Entrée en vigueur du présent Acte] Le présent Acte entre en vigueur trois mois
-après que six Etats ont déposé leur instrument de ratification ou d’adhésion, à condition que, d’après les statistiques annuelles les plus récentes réunies par le Bureau
-international, trois au moins de ces Etats remplissent au moins une des conditions
-suivantes:
 i)
 
 au moins 3000 demandes de protection de dessins ou modèles industriels ont
@@ -1300,17 +1296,18 @@ autre Etat ou ces autres Etats font une déclaration correspondante.
 3) [Retrait de déclarations] Toute déclaration visée à l’al. 1) peut être retirée en tout
 temps par notification adressée au Directeur général. Un tel retrait prend effet trois
 mois après la date de réception de la notification par le Directeur général ou à toute
+date ultérieure indiquée dans la notification. Dans le cas d’une déclaration selon
+l’art. 7.2), le retrait n’a pas d’incidence sur les demandes internationales déposées
+avant la prise d’effet dudit retrait.
+
 22
 
 Enregistrement international des dessins et modèles industriels.
 Acte de Genève
 
-0.232.121.4
-
-date ultérieure indiquée dans la notification. Dans le cas d’une déclaration selon
-l’art. 7.2), le retrait n’a pas d’incidence sur les demandes internationales déposées
-avant la prise d’effet dudit retrait.
 Art. 31
+
+0.232.121.4
 
 Applicabilité des Actes de 1934 et de 1960
 
@@ -1362,15 +1359,16 @@ b)
 Des textes officiels sont établis par le Directeur général, après consultation
 des gouvernements intéressés, dans les autres langues que l’Assemblée peut
 indiquer.
-23
-
-0.232.121.4
-
-Propriété industrielle
 
 2) [Délai pour la signature] Le présent Acte reste ouvert à la signature au siège de
 l’Organisation pendant un an après son adoption.
+
+23
+
+0.232.121.4
 Art. 34
+
+Propriété industrielle
 
 Dépositaire
 
@@ -1384,7 +1382,7 @@ Acte de Genève
 
 0.232.121.4
 
-Champ d’application le 7 avril 201410
+Champ d’application le 27 septembre 201610
 Etats parties
 
 Ratification
@@ -1398,12 +1396,15 @@ Bosnie et Herzégovine
 Botswana
 Brunéi
 Bulgarie
+Corée (Nord)
+Corée (Sud)
 Croatie
 Danemark
 Groenland
 Egypte
 Espagne*
 Estonie
+Etats-Unis
 Finlande
 France
 Départements et territoires
@@ -1412,6 +1413,7 @@ Géorgie
 Ghana
 Hongrie
 Islande
+Japon
 Kirghizistan
 Lettonie
 Liechtenstein*
@@ -1424,10 +1426,6 @@ Monténégro
 Namibie
 Norvège
 Oman
-Organisation africaine de la
-propriété intellectuelle
-(OAPI)
-Pologne
 
 19 février
 13 novembre
@@ -1437,12 +1435,15 @@ Pologne
 5 septembre
 24 septembre
 7 juillet
+13 juin
+31 mars
 12 janvier
 9 septembre
 11 octobre
 27 mai
 23 septembre
 21 mars
+13 février
 1er février
 18 décembre
 
@@ -1454,12 +1455,15 @@ Pologne
 2006 A
 2013 A
 2008
+2016 A
+2014 A
 2004
 2008
 2010
 2004 A
 2003
 2002
+2015
 2011 A
 2006
 
@@ -1471,12 +1475,15 @@ Pologne
 5 décembre
 24 décembre
 7 octobre
+13 septembre
+1er juillet
 12 avril
 9 décembre
 11 janvier
 27 août
 23 décembre
 23 décembre
+13 mai
 1er mai
 18 mars
 
@@ -1488,12 +1495,15 @@ Pologne
 2006
 2013
 2008
+2016
+2014
 2004
 2008
 2011
 2004
 2003
 2003
+2015
 2011
 2007
 
@@ -1502,6 +1512,7 @@ Pologne
 16 juin
 1er février
 6 juillet
+13 février
 17 février
 26 avril
 11 août
@@ -1520,6 +1531,7 @@ Pologne
 2008 A
 2004
 2001 A
+2015 A
 2003 A
 2005
 2003 A
@@ -1538,6 +1550,7 @@ Pologne
 16 septembre
 1er mai
 23 décembre
+13 mai
 23 décembre
 26 juillet
 23 décembre
@@ -1556,6 +1569,7 @@ Pologne
 2008
 2004
 2003
+2015
 2003
 2005
 2003
@@ -1569,21 +1583,12 @@ Pologne
 2010
 2009
 
-16 juin
-2 avril
-
-2008 A
-2009 A
-
-16 septembre 2008
-2 juillet
-2009
-
 10
 
 Entrée en vigueur
 
-RO 2004 865, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969, 2014 965.
+RO 2004 865, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969, 2014 965,
+2016 3413.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1591,13 +1596,11 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.232.121.4
 
-Propriété industrielle
-
 Etats parties
 
-Ratification
-Adhésion (A)
-
+Organisation africaine de la
+propriété intellectuelle (OAPI)
+Pologne
 Roumanie
 Rwanda
 Sao Tomé-et-Principe
@@ -1608,10 +1611,18 @@ Suisse
 Syrie
 Tadjikistan
 Tunisie
+Turkménistan
 Turquie
 Ukraine
 Union européenne
 
+Propriété industrielle
+
+Ratification
+Adhésion (A)
+
+16 juin
+2 avril
 11 mai
 31 mai
 8 septembre
@@ -1622,16 +1633,15 @@ Union européenne
 7 février
 21 décembre
 13 mars
+16 décembre
 1er octobre
 28 mai
 24 septembre
 
-*
-
-26
-
 Entrée en vigueur
 
+2008 A
+2009 A
 2001
 2011 A
 2008 A
@@ -1642,10 +1652,13 @@ Entrée en vigueur
 2008 A
 2011 A
 2012 A
+2015 A
 2004
 2002 A
 2007 A
 
+16 septembre
+2 juillet
 23 décembre
 31 août
 8 décembre
@@ -1656,10 +1669,13 @@ Entrée en vigueur
 7 mai
 21 mars
 13 juin
+16 mars
 1er janvier
 23 décembre
 1er janvier
 
+2008
+2009
 2003
 2011
 2008
@@ -1670,12 +1686,14 @@ Entrée en vigueur
 2008
 2012
 2012
+2016
 2005
 2003
 2008
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la
-propriété intellectuelle: www.wipo.int/treaties/fr/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+propriété intellectuelle: www.wipo.int/treaties/fr/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+26
