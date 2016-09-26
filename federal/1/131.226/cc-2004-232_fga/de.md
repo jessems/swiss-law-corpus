@@ -4,2590 +4,1928 @@ sr: "131.226"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/232_fga"
 title: "Verfassung des Kantons Graubünden, vom 14. September 2003"
 lang: "de"
-version: "2014-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20140924/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20140924-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20160927/de/xml/fedlex-data-admin-ch-eli-cc-2004-232_fga-20160927-de-xml-1.xml"
+format: "akn"
 ---
 
-Verfassung
-des Kantons Graubünden
-
 131.226
 
-vom 18. Mai 2003/14. September 2003 (Stand am 24. September 2013)1
+Verfassung <br>des Kantons Graubünden
+
+vom 18. Mai 2003/14. September 2003 (Stand am 27. September 2016)[^1]
 
 Wir, das Volk des Kantons Graubünden,
-im Bewusstsein unserer Verantwortung vor Gott sowie gegenüber den Mitmenschen
-und der Natur,
-im Bestreben, Freiheit, Frieden und Menschenwürde zu schützen, Demokratie und
-Rechtsstaat zu gewährleisten, Wohlfahrt und soziale Gerechtigkeit zu fördern und
-eine gesunde Umwelt für die künftigen Generationen zu erhalten,
-in der Absicht, die Dreisprachigkeit und kulturelle Vielfalt zu fördern und als Teil
-des geschichtlichen Erbes zu bewahren,
+
+im Bewusstsein unserer Verantwortung vor Gott sowie gegenüber den Mitmenschen und der Natur,
+
+im Bestreben, Freiheit, Frieden und Menschenwürde zu schützen, Demokratie und Rechtsstaat zu gewährleisten, Wohlfahrt und soziale Gerechtigkeit zu fördern und eine gesunde Umwelt für die künftigen Generationen zu erhalten,
+
+in der Absicht, die Dreisprachigkeit und kulturelle Vielfalt zu fördern und als Teil des geschichtlichen Erbes zu bewahren,
+
 geben uns folgende Verfassung:
 
-I. Allgemeine Bestimmungen und Grundsätze
-des staatlichen Handelns
-Art. 1
-Der Kanton
-Graubünden
+# I. Allgemeine Bestimmungen und Grundsätze <br>des staatlichen Handelns
 
-Der Kanton Graubünden ist ein freiheitlicher, demokratischer und
-sozialer Rechtsstaat.
-Art. 2
+## Der Kanton Graubünden
 
-Verhältnis zum
-Bund, zu den
-Kantonen und
-zum Ausland
+###### Art. 1
 
-1 Der Kanton Graubünden ist ein eigenständiger Kanton der Schweize-
+Der Kanton Graubünden ist ein freiheitlicher, demokratischer und sozialer Rechtsstaat.
 
-rischen Eidgenossenschaft.
-2 Er unterstützt den Bund in der Erfüllung seiner Aufgaben.
-3 Er arbeitet mit den anderen Kantonen und mit dem benachbarten
+## Verhältnis zum Bund, zu den Kantonen und zum Ausland
 
-Ausland zusammen.
-4 Er fördert die Verständigung und den Austausch zwischen den Lan-
+###### Art. 2
 
-desteilen und den Sprachgemeinschaften der Schweiz.
+<sup>1</sup> Der Kanton Graubünden ist ein eigenständiger Kanton der Schweizerischen Eidgenossenschaft.
 
-Angenommen in der Volksabstimmung vom 18. Mai und 14. Sept. 2003, in Kraft seit
-1. Jan. 2004. Gewährleistungsbeschluss vom 15. Juni 2004 (BBl 2004 3643 Art. 1 1107).
-1
-Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der
-kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des
-letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+<sup>2</sup> Er unterstützt den Bund in der Erfüllung seiner Aufgaben.
 
-1
+<sup>3</sup> Er arbeitet mit den anderen Kantonen und mit dem benachbarten Ausland zusammen.
 
-Kantonsverfassungen
+<sup>4</sup> Er fördert die Verständigung und den Austausch zwischen den Landesteilen und den Sprachgemeinschaften der Schweiz.
 
-131.226
-Art. 3
-Sprachen
+## Sprachen
 
-1 Deutsch,
+###### Art. 3
 
-Rätoromanisch und Italienisch sind die gleichwertigen
-Landes- und Amtssprachen des Kantons.
+<sup>1</sup> Deutsch, Rätoromanisch und Italienisch sind die gleichwertigen Landes- und Amtssprachen des Kantons.
 
-2 Kanton und Gemeinden unterstützen und ergreifen die erforderlichen
+<sup>2</sup> Kanton und Gemeinden unterstützen und ergreifen die erforderlichen Massnahmen zur Erhaltung und Förderung der rätoromanischen und der italienischen Sprache. Sie fördern die Verständigung und den Austausch zwischen den Sprachgemeinschaften.
 
-Massnahmen zur Erhaltung und Förderung der rätoromanischen und
-der italienischen Sprache. Sie fördern die Verständigung und den
-Austausch zwischen den Sprachgemeinschaften.
-3 Die Gemeinden bestimmen ihre Amts- und Schulsprachen im Rah-
+<sup>3</sup> Die Gemeinden bestimmen ihre Amts- und Schulsprachen im Rahmen ihrer Zuständigkeiten und im Zusammenwirken mit dem Kanton. Sie achten dabei auf die herkömmliche sprachliche Zusammensetzung und nehmen Rücksicht auf die angestammten sprachlichen Minderheiten.[^2]
 
-men ihrer Zuständigkeiten und im Zusammenwirken mit dem Kanton.
-Sie achten dabei auf die herkömmliche sprachliche Zusammensetzung
-und nehmen Rücksicht auf die angestammten sprachlichen Minderheiten.2
-Art. 4
-Gewaltenteilung
-und Gewaltenhemmung
+## Gewaltenteilung und Gewaltenhemmung
 
-1 Der Aufbau des Staates und die Ausübung staatlicher Macht beruhen
+###### Art. 4
 
-auf den Grundsätzen der Gewaltenteilung und Gewaltenhemmung.
-2 Behörden
+<sup>1</sup> Der Aufbau des Staates und die Ausübung staatlicher Macht beruhen auf den Grundsätzen der Gewaltenteilung und Gewaltenhemmung.
 
-wirken zur Erfüllung der Staatsziele im Rahmen ihrer
-Zuständigkeiten zusammen.
-Art. 5
+<sup>2</sup> Behörden wirken zur Erfüllung der Staatsziele im Rahmen ihrer Zuständigkeiten zusammen.
 
-Rechtsstaat
+## Rechtsstaat
 
-1 Grundlage und Schranke des staatlichen Handelns ist das Recht.
-2 Staatliches Handeln muss im öffentlichen Interesse liegen und ver-
+###### Art. 5
 
-hältnismässig sein.
-3 Behörden und Private handeln nach Treu und Glauben.
+<sup>1</sup> Grundlage und Schranke des staatlichen Handelns ist das Recht.
 
-Art. 6
-Individuelle und
-gesellschaftliche
-Verantwortung
+<sup>2</sup> Staatliches Handeln muss im öffentlichen Interesse liegen und verhältnismässig sein.
+
+<sup>3</sup> Behörden und Private handeln nach Treu und Glauben.
+
+## Individuelle und gesellschaftliche Verantwortung
+
+###### Art. 6
 
 Jede Person trägt Verantwortung für sich selbst sowie Mitverantwortung für die Gemeinschaft und für die Erhaltung der Lebensgrundlagen.
 
-II. Grundrechte und Sozialziele
-Art. 7
-Grundrechte
-und Sozialziele
+# II. Grundrechte und Sozialziele
 
-2
-3
+## Grundrechte <br>und Sozialziele
 
-2
+###### Art. 7
 
-Die Grundrechte und Sozialziele sind im Rahmen der Bundesverfassung3 und der für die Schweiz verbindlichen internationalen Abkommen gewährleistet.
+Die Grundrechte und Sozialziele sind im Rahmen der Bundesverfassung[^3] und der für die Schweiz verbindlichen internationalen Abkommen gewährleistet.
 
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-SR 101
+## Verfahrensgarantien und Rechtsschutz
 
-131.226
+###### Art. 8
 
-Graubünden
+Die Verfahrensgarantien und der Rechtsschutz sind im Rahmen der Bundesverfassung[^4] und der für die Schweiz verbindlichen internationalen Abkommen gewährleistet.
 
-Art. 8
-Verfahrensgarantien und
-Rechtsschutz
+# III. Politische Rechte
 
-Die Verfahrensgarantien und der Rechtsschutz sind im Rahmen der
-Bundesverfassung4 und der für die Schweiz verbindlichen internationalen Abkommen gewährleistet.
+## 1. Allgemeines
 
-III. Politische Rechte
-1. Allgemeines
-Art. 9
-Stimm- und
-Wahlrecht
+### Stimm- und Wahlrecht
 
-1 Das Stimm- und Wahlrecht steht allen Schweizerbürgerinnen und
+###### Art. 9
 
--bürgern zu, die das 18. Lebensjahr zurückgelegt haben und im Kanton
-wohnen.
-2 Vom
+<sup>1</sup> Das Stimm- und Wahlrecht steht allen Schweizerbürgerinnen und ‑bürgern zu, die das 18. Lebensjahr zurückgelegt haben und im Kanton wohnen.
 
-Stimm- und Wahlrecht ausgeschlossen sind Personen, die
-wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft
-stehen oder durch eine vorsorgebeauftragte Person vertreten werden.5
+<sup>2</sup> Vom Stimm- und Wahlrecht ausgeschlossen sind Personen, die wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden.[^5]
 
-3 Das Gesetz regelt das Stimm- und Wahlrecht der Auslandschweize-
+<sup>3</sup> Das Gesetz regelt das Stimm- und Wahlrecht der Auslandschweizerinnen und Auslandschweizer in kantonalen Angelegenheiten.
 
-rinnen und Auslandschweizer in kantonalen Angelegenheiten.
-4 Die
+<sup>4</sup> Die Gemeinden können nach Massgabe des kommunalen Rechts Auslandschweizerinnen und Auslandschweizern beziehungsweise Ausländerinnen und Ausländern das Stimmrecht sowie das aktive und passive Wahlrecht in Gemeindeangelegenheiten erteilen.
 
-Gemeinden können nach Massgabe des kommunalen Rechts
-Auslandschweizerinnen und Auslandschweizern beziehungsweise
-Ausländerinnen und Ausländern das Stimmrecht sowie das aktive und
-passive Wahlrecht in Gemeindeangelegenheiten erteilen.
-Art. 10
+### Wahl- und Abstimmungsgrundsätze
 
-Wahl- und
-Abstimmungsgrundsätze
+###### Art. 10
 
-1 Das
+<sup>1</sup> Das allgemeine, gleiche, freie, direkte und geheime Wahl- und Stimmrecht ist gewährleistet. Vorbehalten bleiben offene Abstimmungen in Gemeindeversammlungen.[^6]
 
-allgemeine, gleiche, freie, direkte und geheime Wahl- und
-Stimmrecht ist gewährleistet. Vorbehalten bleiben offene Abstimmungen in Gemeindeversammlungen.6
+<sup>2</sup> Abstimmungsvorlagen sollen einfach und verständlich sein. Eine unverfälschte Willensbildung und Willenskundgabe ist zu gewährleisten.
 
-2 Abstimmungsvorlagen
+### Wahlbefugnisse
 
-sollen einfach und verständlich sein. Eine
-unverfälschte Willensbildung und Willenskundgabe ist zu gewährleisten.
-Art. 11
-
-Wahlbefugnisse
+###### Art. 11
 
 Die Stimmberechtigten wählen:
-1.
 
-4
-5
-6
+- 1. die Mitglieder des Grossen Rates sowie deren Stellvertreterinnen und Stellvertreter;
+- 2. die Mitglieder der Regierung;
+- 3. die bündnerischen Mitglieder des National- und des Ständerates;
+- 4.[^7] die Mitglieder der Regionalgerichte;
+- 5. und 6.[^8] …
+- 7. die Mitglieder der Gemeindebehörden nach Massgabe der Gesetzgebung;
+- 8. weitere Behörden, Amtsträgerinnen und Amtsträger nach Massgabe der Gesetzgebung.
 
-die Mitglieder des Grossen Rates sowie deren Stellvertreterinnen und Stellvertreter;
+## 2. Volksinitiative
 
-SR 101
-Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 1. Jan. 2013.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 4, 2012 195).
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+### Gegenstand
 
-3
+###### Art. 12
 
-Kantonsverfassungen
+<sup>1</sup> 4000 Stimmberechtigte oder ein Siebtel der Gemeinden können mit einer Initiative eine Total- oder Teilrevision der Kantonsverfassung verlangen.
 
-131.226
-2.
+<sup>2</sup>
 
-die Mitglieder der Regierung;
+3000 Stimmberechtigte oder ein Achtel der Gemeinden können mit einer Initiative verlangen:
 
-3.
+- 1. Erlass, Änderung oder Aufhebung eines Gesetzes oder eines gemäss Verfassung der Volksabstimmung unterliegenden Beschlusses;
+- 2. Einreichung einer Standesinitiative an die Bundesversammlung.
 
-die bündnerischen Mitglieder des National- und des Ständerates;
+### Form
 
-4.7 die Mitglieder der Regionalgerichte;
-5. und 6. …8
-7.
+###### Art. 13
 
-die Mitglieder der Gemeindebehörden nach Massgabe der Gesetzgebung;
+<sup>1</sup> Eine Initiative kann als allgemeine Anregung oder als ausgearbeiteter Entwurf eingereicht werden.
 
-8.
+<sup>2</sup> Eine Initiative auf Totalrevision der Kantonsverfassung oder auf Ausarbeitung eines Beschlusses darf nur als allgemeine Anregung eingereicht werden.
 
-weitere Behörden, Amtsträgerinnen und Amtsträger nach
-Massgabe der Gesetzgebung.
+### Ungültigkeit
 
-2. Volksinitiative
-Art. 12
-Gegenstand
+###### Art. 14
 
-1 4000 Stimmberechtigte oder ein Siebtel der Gemeinden können mit
+<sup>1</sup>
 
-einer Initiative eine Total- oder Teilrevision der Kantonsverfassung
-verlangen.
-2 3000 Stimmberechtigte oder ein Achtel der Gemeinden können mit
+Eine Initiative ist ganz oder teilweise ungültig, wenn sie:
 
-einer Initiative verlangen:
-1.
+- 1. die Einheit der Form oder der Materie nicht wahrt;
+- 2. in offensichtlichem Widerspruch zu übergeordnetem Recht steht;
+- 3. undurchführbar ist;
+- 4. eine Rückwirkung vorsieht, die mit rechtsstaatlichen Grundsätzen nicht vereinbar ist.
 
-Erlass, Änderung oder Aufhebung eines Gesetzes oder eines
-gemäss Verfassung der Volksabstimmung unterliegenden Beschlusses;
+<sup>2</sup> Sie kann teilweise für ungültig erklärt werden, falls dadurch der Wille der Initiantinnen und Initianten nicht verfälscht wird und die Vorlage ein sinnvolles Ganzes ergibt.
 
-2.
+<sup>3</sup> Über die Ungültigkeit entscheidet der Grosse Rat. Dieser Entscheid ist an das Verwaltungsgericht weiterziehbar.
 
-Einreichung einer Standesinitiative an die Bundesversammlung.
+### Verfahren
 
-Art. 13
-1 Eine Initiative kann als allgemeine Anregung oder als ausgearbeiteter
+###### Art. 15
 
-Form
+<sup>1</sup> Eine Volksinitiative und ein gestützt auf eine allgemeine Anregung ausgearbeiteter Entwurf müssen innert zwei Jahren seit Einreichung dem Volk zur Abstimmung vorgelegt oder dem fakultativen Referendum unterstellt werden. Die Frist kann durch den Grossen Rat um sechs Monate verlängert werden.
 
-Entwurf eingereicht werden.
-2 Eine
+<sup>2</sup> Der Grosse Rat kann jeder Initiative einen Gegenvorschlag gegenüberstellen.
 
-Initiative auf Totalrevision der Kantonsverfassung oder auf
-Ausarbeitung eines Beschlusses darf nur als allgemeine Anregung
-eingereicht werden.
-Art. 14
+<sup>3</sup> Die Abstimmungen über die Initiative und den Gegenvorschlag finden gleichzeitig statt.
 
-Ungültigkeit
+## 3. Referendum
 
-1 Eine Initiative ist ganz oder teilweise ungültig, wenn sie:
+### Obligatorisches Referendum
 
-1.
-7
-8
-
-4
-
-die Einheit der Form oder der Materie nicht wahrt;
-
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit
-1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4
-3931).
-
-131.226
-
-Graubünden
-
-2.
-
-in offensichtlichem Widerspruch zu übergeordnetem Recht
-steht;
-
-3.
-
-undurchführbar ist;
-
-4.
-
-eine Rückwirkung vorsieht, die mit rechtsstaatlichen Grundsätzen nicht vereinbar ist.
-
-2 Sie
-
-kann teilweise für ungültig erklärt werden, falls dadurch der
-Wille der Initiantinnen und Initianten nicht verfälscht wird und die
-Vorlage ein sinnvolles Ganzes ergibt.
-
-3 Über die Ungültigkeit entscheidet der Grosse Rat. Dieser Entscheid
-
-ist an das Verwaltungsgericht weiterziehbar.
-Art. 15
-Verfahren
-
-1 Eine Volksinitiative und ein gestützt auf eine allgemeine Anregung
-
-ausgearbeiteter Entwurf müssen innert zwei Jahren seit Einreichung
-dem Volk zur Abstimmung vorgelegt oder dem fakultativen Referendum unterstellt werden. Die Frist kann durch den Grossen Rat um
-sechs Monate verlängert werden.
-2 Der Grosse Rat kann jeder Initiative einen Gegenvorschlag gegen-
-
-überstellen.
-3 Die
-
-Abstimmungen über die Initiative und den Gegenvorschlag
-finden gleichzeitig statt.
-
-3. Referendum
-Art. 16
-Obligatorisches
-Referendum
+###### Art. 16
 
 Der Volksabstimmung werden unterstellt:
-1.
 
-Änderungen der Kantonsverfassung;
+- 1. Änderungen der Kantonsverfassung;
+- 2. Abschluss, Änderung oder Kündigung von interkantonalen und internationalen Verträgen mit verfassungsänderndem Inhalt;
+- 3. Volksinitiativen, denen der Grosse Rat nicht zustimmt oder denen er einen Gegenvorschlag gegenüberstellt;
+- 4. Beschlüsse des Grossen Rates über neue einmalige Ausgaben von mehr als zehn Millionen Franken und über neue jährlich wiederkehrende Ausgaben von mehr als einer Million Franken;
+- 5. Beschlüsse des Grossen Rates über Grundsatzfragen gemäss Artikel 19 Absatz 1;
+- 6.[^9] …
 
-2.
+### Fakultatives Referendum
 
-Abschluss, Änderung oder Kündigung von interkantonalen und
-internationalen Verträgen mit verfassungsänderndem Inhalt;
+###### Art. 17
 
-3.
+<sup>1</sup>
 
-Volksinitiativen, denen der Grosse Rat nicht zustimmt oder
-denen er einen Gegenvorschlag gegenüberstellt;
+Wenn 1500 Stimmberechtigte oder ein Zehntel der Gemeinden es verlangen, werden der Volksabstimmung unterstellt:
 
-4.
+- 1. Erlass, Änderung oder Aufhebung von Gesetzen;
+- 2. Abschluss, Änderung oder Kündigung von interkantonalen und internationalen Verträgen mit gesetzesänderndem Inhalt;
+- 3. Beschlüsse des Grossen Rates über neue einmalige Ausgaben zwischen einer Million und zehn Millionen Franken sowie über neue jährlich wiederkehrende Ausgaben zwischen 300 000 und einer Million Franken.
 
-Beschlüsse des Grossen Rates über neue einmalige Ausgaben
-von mehr als zehn Millionen Franken und über neue jährlich
-wiederkehrende Ausgaben von mehr als einer Million Franken;
+<sup>2</sup> Der Grosse Rat kann Beschlüsse, die in seine abschliessende Kompetenz fallen, dem fakultativen Referendum unterstellen. Nicht referendumsfähig sind Beschlüsse über den Steuerfuss, das Budget und die Staatsrechnung sowie Justizgeschäfte und Wahlen.
 
-5.
+<sup>3</sup> Das Begehren um Durchführung der Volksabstimmung ist innert 90 Tagen nach der amtlichen Veröffentlichung des Beschlusses zu stellen.
 
-Beschlüsse des Grossen Rates über Grundsatzfragen gemäss
-Artikel 19 Absatz 1;
+### Dringlichkeitsrecht
 
-6.9 …
-9
+###### Art. 18
 
-Aufgehoben in der Volksabstimmung vom 3. März 2013, mit Wirkung seit 1. Mai 2013.
-Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 6 3723).
+<sup>1</sup> Gesetze, deren In-Kraft-Treten keinen Aufschub erträgt, können sofort in Kraft gesetzt werden, sofern der Grosse Rat mit einer Mehrheit von zwei Dritteln der Mitglieder die Dringlichkeit beschliesst.
 
-5
+<sup>2</sup> Sie unterstehen dem nachträglichen fakultativen Referendum.
 
-Kantonsverfassungen
+### Grundsatzfragen und Varianten
 
-131.226
-Art. 17
-Fakultatives
-Referendum
+###### Art. 19
 
-1 Wenn 1500 Stimmberechtigte oder ein Zehntel der Gemeinden es
+<sup>1</sup> Der Grosse Rat kann Volksabstimmungen über Grundsatzfragen beschliessen.
 
-verlangen, werden der Volksabstimmung unterstellt:
-1.
+<sup>2</sup> Er kann zu einer Vorlage, die dem obligatorischen oder dem fakultativen Referendum untersteht, eine Variante vorschlagen.
 
-Erlass, Änderung oder Aufhebung von Gesetzen;
+<sup>3</sup> Findet die Volksabstimmung statt, so ist neben der Hauptvorlage auch die Variante den Stimmberechtigten zu unterbreiten. Findet keine Volksabstimmung statt, so fällt die Variante dahin.
 
-2.
+## 4. Politische Parteien
 
-Abschluss, Änderung oder Kündigung von interkantonalen und
-internationalen Verträgen mit gesetzesänderndem Inhalt;
+### Stellung
 
-3.
+###### Art. 20
 
-Beschlüsse des Grossen Rates über neue einmalige Ausgaben
-zwischen einer Million und zehn Millionen Franken sowie
-über neue jährlich wiederkehrende Ausgaben zwischen
-300 000 und einer Million Franken.
+<sup>1</sup> Die politischen Parteien wirken bei der Meinungs- und Willensbildung mit.
 
-2 Der Grosse Rat kann Beschlüsse, die in seine abschliessende Kompe-
+<sup>2</sup> Sie können dabei vom Kanton unterstützt werden, sofern ihre Ziele und ihr Aufbau demokratischen und rechtsstaatlichen Grundsätzen entsprechen.
 
-tenz fallen, dem fakultativen Referendum unterstellen. Nicht referendumsfähig sind Beschlüsse über den Steuerfuss, das Budget und die
-Staatsrechnung sowie Justizgeschäfte und Wahlen.
-3 Das
+# IV. Behörden und Gerichte
 
-Begehren um Durchführung der Volksabstimmung ist innert
-90 Tagen nach der amtlichen Veröffentlichung des Beschlusses zu
-stellen.
-Art. 18
+## 1. Allgemeines
 
-Dringlichkeitsrecht
+### Wählbarkeit
 
-1 Gesetze,
+###### Art. 21
 
-deren In-Kraft-Treten keinen Aufschub erträgt, können
-sofort in Kraft gesetzt werden, sofern der Grosse Rat mit einer Mehrheit von zwei Dritteln der Mitglieder die Dringlichkeit beschliesst.
+<sup>1</sup> In die kantonalen Behörden und Gerichte sowie in den Ständerat sind die Stimmberechtigten des Kantons wählbar. Das Gesetz kann vorsehen, dass die Wählbarkeitsvoraussetzung erst bei Amtsantritt erfüllt sein muss.[^10]
 
-2 Sie unterstehen dem nachträglichen fakultativen Referendum.
+<sup>2</sup> Weitere Wählbarkeitsvoraussetzungen für die kantonalen Behörden und Gerichte sowie die Anstellungsvoraussetzungen für das Staatspersonal werden durch Gesetz geregelt.
 
-Art. 19
-Grundsatzfragen
-und Varianten
+<sup>3</sup> Das Gesetz regelt die Einstellung im Amt und die Amtsenthebung von Mitgliedern von Behörden und Gerichten.[^11]
 
-1 Der
+### Unvereinbarkeiten
 
-Grosse Rat kann Volksabstimmungen über Grundsatzfragen
-beschliessen.
+###### Art. 22
 
-2 Er kann zu einer Vorlage, die dem obligatorischen oder dem fakulta-
+<sup>1</sup> Niemand darf seiner unmittelbaren Aufsichtsbehörde angehören.
 
-tiven Referendum untersteht, eine Variante vorschlagen.
-3 Findet die Volksabstimmung statt, so ist neben der Hauptvorlage
+<sup>2</sup> Mitglieder der Regierung und der richterlichen Behörden sowie das voll- und hauptamtliche Personal des Kantons dürfen nicht dem Grossen Rat angehören.
 
-auch die Variante den Stimmberechtigten zu unterbreiten. Findet keine
-Volksabstimmung statt, so fällt die Variante dahin.
+<sup>3</sup> Richterinnen und Richter dürfen nicht gleichzeitig der Regierung oder einer anderen richterlichen Behörde im Kanton angehören.
 
-4. Politische Parteien
-Art. 20
-Stellung
+<sup>4</sup> Mitglieder der Regierung und die vollamtlichen Mitglieder einer richterlichen Behörde dürfen nicht der Bundesversammlung oder dem Bundesgericht angehören.
 
-1 Die politischen Parteien wirken bei der Meinungs- und Willensbildung
+<sup>5</sup> Das Gesetz regelt weitere Fälle der Unvereinbarkeit von Ämtern und Aufgaben, den Verwandtenausschluss sowie die Ausnahmen.
 
-mit.
+### Amtsdauer
 
-6
+###### Art. 23
 
-131.226
+Die Amtsdauer des Grossen Rates, der Regierung, der Gerichte sowie der Mitglieder des Ständerates beträgt vier Jahre.
 
-Graubünden
+### Immunität
 
-2 Sie können dabei vom Kanton unterstützt werden, sofern ihre Ziele
+###### Art. 24
 
-und ihr Aufbau demokratischen und rechtsstaatlichen Grundsätzen
-entsprechen.
+<sup>1</sup> Die Mitglieder des Grossen Rates und der Regierung können für ihre Äusserungen im Grossen Rat und in dessen Kommissionen rechtlich nicht zur Verantwortung gezogen werden.
 
-IV. Behörden und Gerichte
-1. Allgemeines
-Art. 21
-Wählbarkeit
+<sup>2</sup> Das Gesetz kann weitere Arten der Immunität vorsehen und diese auf weitere Personen ausdehnen.
 
-1 In die kantonalen Behörden und Gerichte sowie in den Ständerat sind
+### Information
 
-die Stimmberechtigten des Kantons wählbar. Das Gesetz kann vorsehen, dass die Wählbarkeitsvoraussetzung erst bei Amtsantritt erfüllt
-sein muss.10
-2 Weitere Wählbarkeitsvoraussetzungen für die kantonalen Behörden
+###### Art. 25
 
-und Gerichte sowie die Anstellungsvoraussetzungen für das Staatspersonal werden durch Gesetz geregelt.
-3 Das Gesetz regelt die Einstellung im Amt und die Amtsenthebung
+Behörden und Gerichte informieren die Öffentlichkeit regelmässig über ihre Tätigkeit.
 
-von Mitgliedern von Behörden und Gerichten.11
-Art. 22
-Unvereinbarkeiten
+### Staatshaftung
 
-1 Niemand darf seiner unmittelbaren Aufsichtsbehörde angehören.
-2 Mitglieder der Regierung und der richterlichen Behörden sowie das
+###### Art. 26
 
-voll- und hauptamtliche Personal des Kantons dürfen nicht dem Grossen Rat angehören.
-3 Richterinnen
+<sup>1</sup> Der Kanton, die Regionen und Gemeinden sowie die übrigen öffentlich-rechtlichen Körperschaften und selbständigen Anstalten haften unabhängig vom Verschulden für Schäden, welche ihre Organe und die in ihrem Dienst stehenden Personen in Ausübung dienstlicher Tätigkeiten rechtswidrig verursacht haben.[^12]
 
-und Richter dürfen nicht gleichzeitig der Regierung
-oder einer anderen richterlichen Behörde im Kanton angehören.
+<sup>2</sup> Das Gesetz kann Ausnahmen sowie eine Billigkeitshaftung für Schädigungen durch rechtmässiges Handeln vorsehen.
 
-4 Mitglieder
+## 2. Der Grosse Rat
 
-der Regierung und die vollamtlichen Mitglieder einer
-richterlichen Behörde dürfen nicht der Bundesversammlung oder dem
-Bundesgericht angehören.
+### A. Organisation
 
-5 Das Gesetz regelt weitere Fälle der Unvereinbarkeit von Ämtern und
+#### Zusammensetzung und Wahl
 
-Aufgaben, den Verwandtenausschluss sowie die Ausnahmen.
-Art. 23
-Amtsdauer
+###### Art. 27
 
-10
-11
+<sup>1</sup> Der Grosse Rat besteht aus 120 Mitgliedern.
 
-Die Amtsdauer des Grossen Rates, der Regierung, der Gerichte sowie
-der Mitglieder des Ständerates beträgt vier Jahre.
+<sup>2</sup> Die Wahl erfolgt nach dem Mehrheitswahlverfahren.
 
-Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007.
-Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
-Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007.
-Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
+<sup>3</sup> Der Kanton ist in höchstens 39 Wahlkreise eingeteilt. Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Wahlkreisen sowie die Auswirkungen von Gemeindezusammenschlüssen auf die Anzahl der Wahlkreise.[^13]
 
-7
+<sup>4</sup> Die Sitze werden entsprechend der schweizerischen Wohnbevölkerung auf die Wahlkreise verteilt.
 
-Kantonsverfassungen
+<sup>5</sup> Das Gesetz regelt die Stellvertretung.
 
-131.226
-Art. 24
-Immunität
+#### Stellung der Ratsmitglieder
 
-1 Die Mitglieder des Grossen Rates und der Regierung können für ihre
+###### Art. 28
 
-Äusserungen im Grossen Rat und in dessen Kommissionen rechtlich
-nicht zur Verantwortung gezogen werden.
-2 Das Gesetz kann weitere Arten der Immunität vorsehen und diese auf
+<sup>1</sup> Die Mitglieder des Grossen Rates beraten und stimmen ohne Instruktionen.
 
-weitere Personen ausdehnen.
-Art. 25
-Information
+<sup>2</sup> Sie müssen unter Vorbehalt des Berufsgeheimnisses ihre Interessenbindungen offen legen.
 
-Behörden und Gerichte informieren die Öffentlichkeit regelmässig
-über ihre Tätigkeit.
+<sup>3</sup> Sie verfügen gegenüber der Verwaltung über die durch Gesetz bezeichneten besonderen Auskunfts- und Einsichtsrechte.
 
-Staatshaftung
+#### Öffentlichkeit der Sitzungen
 
-1 Der Kanton, die Regionen und Gemeinden sowie die übrigen öffent-
-
-Art. 26
-lich-rechtlichen Körperschaften und selbständigen Anstalten haften
-unabhängig vom Verschulden für Schäden, welche ihre Organe und
-die in ihrem Dienst stehenden Personen in Ausübung dienstlicher
-Tätigkeiten rechtswidrig verursacht haben.12
-2 Das
-
-Gesetz kann Ausnahmen sowie eine Billigkeitshaftung für
-Schädigungen durch rechtmässiges Handeln vorsehen.
-
-2. Der Grosse Rat
-A. Organisation
-Art. 27
-Zusammensetzung und Wahl
-
-1 Der Grosse Rat besteht aus 120 Mitgliedern.
-2 Die Wahl erfolgt nach dem Mehrheitswahlverfahren.
-3 Der Kanton ist in höchstens 39 Wahlkreise eingeteilt. Das Gesetz
-
-regelt die Zugehörigkeit der Gemeinden zu den Wahlkreisen sowie die
-Auswirkungen von Gemeindezusammenschlüssen auf die Anzahl der
-Wahlkreise.13
-4 Die Sitze werden entsprechend der schweizerischen Wohnbevölke-
-
-rung auf die Wahlkreise verteilt.
-5 Das Gesetz regelt die Stellvertretung.
-
-12
-13
-
-8
-
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-
-Graubünden
-
-131.226
-
-Stellung der
-Ratsmitglieder
-
-1 Die Mitglieder des Grossen Rates beraten und stimmen ohne Instruk-
-
-Art. 28
-tionen.
-2 Sie müssen unter Vorbehalt des Berufsgeheimnisses ihre Interessen-
-
-bindungen offen legen.
-3 Sie verfügen gegenüber der Verwaltung über die durch Gesetz be-
-
-zeichneten besonderen Auskunfts- und Einsichtsrechte.
-Art. 29
-Öffentlichkeit
-der Sitzungen
+###### Art. 29
 
 Die Sitzungen des Grossen Rates sind in der Regel öffentlich.
 
-B. Aufgaben
-Art. 30
-Grundsatz
+### B. Aufgaben
+
+#### Grundsatz
+
+###### Art. 30
 
 Der Grosse Rat übt unter Vorbehalt der Volksrechte die oberste Gewalt aus. Er ist die gesetzgebende Behörde und die oberste Aufsichtsinstanz des Kantons.
-Art. 31
 
-Gesetzgebung
+#### Gesetzgebung
 
-1 Alle wichtigen Bestimmungen sind durch den Grossen Rat in der
+###### Art. 31
 
-Form des Gesetzes zu erlassen.
-2 Wichtige
+<sup>1</sup> Alle wichtigen Bestimmungen sind durch den Grossen Rat in der Form des Gesetzes zu erlassen.
 
-Bestimmungen sind insbesondere jene, für welche die
-Verfassung das Gesetz vorsieht, sowie solche betreffend:
-1.
+<sup>2</sup>
 
-Zweck und Umfang von Grundrechtsbeschränkungen;
+Wichtige Bestimmungen sind insbesondere jene, für welche die Verfassung das Gesetz vorsieht, sowie solche betreffend:
 
-2.
+- 1. Zweck und Umfang von Grundrechtsbeschränkungen;
+- 2. Kreis der Abgabepflichtigen, Gegenstand und Bemessungsgrundlagen von Abgaben, soweit diese nicht von geringfügiger Natur sind;
+- 3. Zweck, Inhalt und Umfang von bedeutenden staatlichen Leistungen;
+- 4. Grundsätze der Aufgabenverteilung zwischen Kanton und Gemeinden;
+- 5. Grundsätze von Organisation und Aufgaben der Behörden und Gerichte;
+- 6. Art und Umfang der Übertragung von hoheitlichen und anderen bedeutenden öffentlichen Aufgaben an Trägerschaften ausserhalb der kantonalen Verwaltung.
 
-Kreis der Abgabepflichtigen, Gegenstand und Bemessungsgrundlagen von Abgaben, soweit diese nicht von geringfügiger
-Natur sind;
+<sup>3</sup> Die Gültigkeit der Gesetze kann befristet werden. Vor der Verlängerung sind die Gesetze auf ihre Wirksamkeit zu prüfen.
 
-3.
+#### Weitere<br>Rechtsetzungskompetenzen
 
-Zweck, Inhalt und Umfang von bedeutenden staatlichen Leistungen;
+###### Art. 32
 
-4.
+<sup>1</sup> Soweit nicht die Form des Gesetzes vorgeschrieben ist, kann der Grosse Rat Verordnungen erlassen, wenn er durch Gesetz ausdrücklich dazu ermächtigt wird.
 
-Grundsätze der Aufgabenverteilung zwischen Kanton und
-Gemeinden;
+<sup>2</sup> Er genehmigt die interkantonalen und internationalen Verträge, soweit nicht die Regierung zum alleinigen Abschluss befugt ist.
 
-5.
+<sup>3</sup> Der Grosse Rat ist in geeigneter Form an der Vorbereitung wichtiger interkantonaler und internationaler Verträge zu beteiligen.
 
-Grundsätze von Organisation und Aufgaben der Behörden und
-Gerichte;
+#### Aufsicht und Oberaufsicht
 
-6.
+###### Art. 33
 
-Art und Umfang der Übertragung von hoheitlichen und anderen bedeutenden öffentlichen Aufgaben an Trägerschaften ausserhalb der kantonalen Verwaltung.
+<sup>1</sup> Der Grosse Rat übt die Aufsicht über die Regierung sowie das Kantonsgericht und das Verwaltungsgericht aus.
 
-3 Die Gültigkeit der Gesetze kann befristet werden. Vor der Verlänge-
+<sup>2</sup> Ihm obliegt die Oberaufsicht über die Verwaltung, die anderen Zweige der Rechtspflege und über andere Träger öffentlicher Aufgaben.
 
-rung sind die Gesetze auf ihre Wirksamkeit zu prüfen.
+#### Planung
 
-9
+###### Art. 34
 
-Kantonsverfassungen
+<sup>1</sup> Der Grosse Rat erlässt die übergeordneten politischen Ziele und Leitsätze.
 
-131.226
-Art. 32
-Weitere
-Rechtsetzungskompetenzen
+<sup>2</sup> Er behandelt das Regierungsprogramm, den Finanzplan und weitere grundlegende politische Planungen der Regierung.
 
-1 Soweit nicht die Form des Gesetzes vorgeschrieben ist, kann der
+<sup>3</sup> Er kann über die Weiterführung der Planung Beschlüsse fassen und der Regierung Aufträge erteilen.
 
-Grosse Rat Verordnungen erlassen, wenn er durch Gesetz ausdrücklich
-dazu ermächtigt wird.
-2 Er
+#### Finanzen
 
-genehmigt die interkantonalen und internationalen Verträge,
-soweit nicht die Regierung zum alleinigen Abschluss befugt ist.
+###### Art. 35
 
-3 Der Grosse Rat ist in geeigneter Form an der Vorbereitung wichtiger
+<sup>1</sup> Der Grosse Rat setzt unter Berücksichtigung des Finanzplans das Budget fest und genehmigt die Staatsrechnung. Das Gesetz kann Ausnahmen vorsehen.[^14]
 
-interkantonaler und internationaler Verträge zu beteiligen.
-Art. 33
-Aufsicht und
-Oberaufsicht
+<sup>2</sup> Er bestimmt die Höhe der Steuern nach Massgabe der Steuergesetzgebung.
 
-1 Der Grosse Rat übt die Aufsicht über die Regierung sowie das Kan-
+<sup>3</sup> Er beschliesst abschliessend über neue einmalige Ausgaben bis zu einer Million Franken und über neue jährlich wiederkehrende Ausgaben bis 300 000 Franken.
 
-tonsgericht und das Verwaltungsgericht aus.
-2 Ihm
+#### Wahlen
 
-obliegt die Oberaufsicht über die Verwaltung, die anderen
-Zweige der Rechtspflege und über andere Träger öffentlicher Aufgaben.
-Art. 34
-
-Planung
-
-1 Der Grosse Rat erlässt die übergeordneten politischen Ziele und Leit-
-
-sätze.
-2 Er behandelt das Regierungsprogramm, den Finanzplan und weitere
-
-grundlegende politische Planungen der Regierung.
-3 Er kann über die Weiterführung der Planung Beschlüsse fassen und
-
-der Regierung Aufträge erteilen.
-Art. 35
-Finanzen
-
-1 Der Grosse Rat setzt unter Berücksichtigung des Finanzplans das
-
-Budget fest und genehmigt die Staatsrechnung. Das Gesetz kann
-Ausnahmen vorsehen.14
-2 Er bestimmt die Höhe der Steuern nach Massgabe der Steuergesetz-
-
-gebung.
-3 Er beschliesst abschliessend über neue einmalige Ausgaben bis zu
-
-einer Million Franken und über neue jährlich wiederkehrende Ausgaben bis 300 000 Franken.
-Art. 36
-Wahlen
+###### Art. 36
 
 Der Grosse Rat wählt:
-1.
 
-14
+- 1. seine Organe und Kommissionen;
+- 2. das Präsidium der Regierung;
+- 3. die Mitglieder des Kantonsgerichtes und des Verwaltungsgerichtes;
+- 4. weitere Amtsinhaberinnen und -inhaber nach Massgabe der Gesetzgebung.
 
-10
+#### Begnadigung
 
-seine Organe und Kommissionen;
+###### Art. 37
 
-Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005.
-Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 5 2891)
+Der Grosse Rat entscheidet über Begnadigungsgesuche. Das Gesetz kann den Entscheid über Begnadigungsgesuche der Regierung übertragen.
 
-131.226
+## 3. Die Regierung
 
-Graubünden
+### A. Organisation
 
-2.
+#### Zusammensetzung
 
-das Präsidium der Regierung;
+###### Art. 38
 
-3.
+<sup>1</sup> Die Regierung besteht aus fünf Mitgliedern.
 
-die Mitglieder des Kantonsgerichtes und des Verwaltungsgerichtes;
+<sup>2</sup> Sie fasst und vertritt ihre Beschlüsse als Kollegialbehörde.
 
-4.
+#### Wahl
 
-weitere Amtsinhaberinnen und -inhaber nach Massgabe der
-Gesetzgebung.
+###### Art. 39
 
-Art. 37
-Begnadigung
+<sup>1</sup> Die Wahl der Regierung erfolgt nach dem Mehrheitswahlverfahren.
 
-Der Grosse Rat entscheidet über Begnadigungsgesuche. Das Gesetz
-kann den Entscheid über Begnadigungsgesuche der Regierung übertragen.
+<sup>2</sup> Das Kantonsgebiet bildet den Wahlkreis.
 
-3. Die Regierung
-A. Organisation
-Art. 38
-Zusammensetzung
+<sup>3</sup> Eine Wiederwahl ist zweimal zulässig.
 
-1 Die Regierung besteht aus fünf Mitgliedern.
+#### Präsidium
 
-Wahl
+###### Art. 40
 
-1 Die Wahl der Regierung erfolgt nach dem Mehrheitswahlverfahren.
+Der Grosse Rat wählt aus der Mitte der Regierung die Präsidentin oder den Präsidenten sowie die Vizepräsidentin oder den Vizepräsidenten für eine Amtsdauer von einem Jahr.
 
-2 Sie fasst und vertritt ihre Beschlüsse als Kollegialbehörde.
+#### Nebenbeschäftigung <br>und Interessenvertretung
 
-Art. 39
-2 Das Kantonsgebiet bildet den Wahlkreis.
-3 Eine Wiederwahl ist zweimal zulässig.
+###### Art. 41
 
-Art. 40
-Präsidium
+<sup>1</sup> Mitgliedern der Regierung ist jede Nebenbeschäftigung untersagt.
 
-Der Grosse Rat wählt aus der Mitte der Regierung die Präsidentin oder
-den Präsidenten sowie die Vizepräsidentin oder den Vizepräsidenten
-für eine Amtsdauer von einem Jahr.
+<sup>2</sup> Die Vertretung des Kantons in Organen von Unternehmungen oder Organisationen, an denen der Kanton beteiligt ist oder welche er unterstützt, ist mit Zustimmung der Regierung zulässig. Das Gesetz kann weitere Ausnahmen vorsehen.
 
-Nebenbeschäftigung
-und Interessenvertretung
+### B. Aufgaben
 
-1 Mitgliedern der Regierung ist jede Nebenbeschäftigung untersagt.
+#### Regierungsaufgaben
 
-Art. 41
-2 Die Vertretung des Kantons in Organen von Unternehmungen oder
+###### Art. 42
 
-Organisationen, an denen der Kanton beteiligt ist oder welche er
-unterstützt, ist mit Zustimmung der Regierung zulässig. Das Gesetz
-kann weitere Ausnahmen vorsehen.
+<sup>1</sup> Die Regierung plant, bestimmt und koordiniert die Ziele und Mittel staatlichen Handelns unter Vorbehalt der Befugnisse der Stimmberechtigten und des Grossen Rates.
 
-11
+<sup>2</sup> Sie erstellt regelmässig ein Regierungsprogramm.
 
-Kantonsverfassungen
+<sup>3</sup> Sie vollzieht die Gesetze und Verordnungen sowie die Beschlüsse des Grossen Rates.
 
-131.226
+<sup>4</sup> Sie vertritt den Kanton nach innen und nach aussen.
 
-B. Aufgaben
-Art. 42
-Regierungsaufgaben
+#### Leitung der Verwaltung
 
-1 Die Regierung plant, bestimmt und koordiniert die Ziele und Mittel
+###### Art. 43
 
-staatlichen Handelns unter Vorbehalt der Befugnisse der Stimmberechtigten und des Grossen Rates.
-2 Sie erstellt regelmässig ein Regierungsprogramm.
-3 Sie vollzieht die Gesetze und Verordnungen sowie die Beschlüsse
+<sup>1</sup> Die Regierung steht der kantonalen Verwaltung vor.
 
-des Grossen Rates.
-4 Sie vertritt den Kanton nach innen und nach aussen.
+<sup>2</sup> Sie sorgt für die rechtmässige und wirksame Tätigkeit der Verwaltung und bestimmt im Rahmen des kantonalen Rechts deren Organisation.
 
-Art. 43
-Leitung der
-Verwaltung
+#### Mitwirkung im Grossen Rat
 
-1 Die Regierung steht der kantonalen Verwaltung vor.
-2 Sie sorgt für die rechtmässige und wirksame Tätigkeit der Verwal-
+###### Art. 44
 
-tung und bestimmt im Rahmen des kantonalen Rechts deren Organisation.
-Art. 44
-Mitwirkung im
-Grossen Rat
+<sup>1</sup> Die Regierung bereitet die Geschäfte des Grossen Rates vor, sofern dieser sie nicht selbständig ausarbeitet.
 
-1 Die Regierung bereitet die Geschäfte des Grossen Rates vor, sofern
+<sup>2</sup> Sie legt dem Grossen Rat Entwürfe für Verfassungsänderungen, Gesetze, Verordnungen und Beschlüsse vor.
 
-dieser sie nicht selbständig ausarbeitet.
-2 Sie
+<sup>3</sup> Die Mitglieder der Regierung nehmen in beratender Funktion an den Sitzungen des Grossen Rates teil und können Anträge stellen.
 
-legt dem Grossen Rat Entwürfe für Verfassungsänderungen,
-Gesetze, Verordnungen und Beschlüsse vor.
+#### Rechtsetzung
 
-3 Die Mitglieder der Regierung nehmen in beratender Funktion an den
+###### Art. 45
 
-Sitzungen des Grossen Rates teil und können Anträge stellen.
-Art. 45
-Rechtsetzung
+<sup>1</sup> Die Regierung erlässt weniger wichtige Bestimmungen in der Form der Verordnung.
 
-1 Die Regierung erlässt weniger wichtige Bestimmungen in der Form
+<sup>2</sup> Sie ist zuständig für das Aushandeln von interkantonalen und internationalen Verträgen; soweit sie in ihre Verordnungskompetenz fallen, ist sie auch für deren Abschluss zuständig.
 
-der Verordnung.
-2 Sie ist zuständig für das Aushandeln von interkantonalen und inter-
+#### Finanzen
 
-nationalen Verträgen; soweit sie in ihre Verordnungskompetenz fallen,
-ist sie auch für deren Abschluss zuständig.
-Art. 46
-Finanzen
+###### Art. 46
 
-Die Regierung erstellt den Finanzplan und verabschiedet das Budget
-sowie die Staatsrechnung zuhanden des Grossen Rates.
-Art. 47
+Die Regierung erstellt den Finanzplan und verabschiedet das Budget sowie die Staatsrechnung zuhanden des Grossen Rates.
 
-Weitere
-Aufgaben
+#### Weitere <br>Aufgaben
 
-12
+###### Art. 47
 
 Weitere Aufgaben der Regierung sind insbesondere:
 
-131.226
+- 1. der Verkehr mit dem Bund und den anderen Kantonen sowie mit dem benachbarten Ausland unter Berücksichtigung von allfälligen Stellungnahmen des Grossen Rates;
+- 2. Wahlen, soweit diese nicht anderen Organen übertragen worden sind;
+- 3. die jährliche Berichterstattung über die Tätigkeit von Regierung und Verwaltung zuhanden des Grossen Rates;
+- 4. die Wahrung der öffentlichen Ordnung und Sicherheit;
+- 5. die Aufsicht über öffentlich-rechtliche Körperschaften sowie andere Träger öffentlicher Aufgaben des Kantons.
 
-Graubünden
+#### Ausserordentliche Lagen
 
-1.
+###### Art. 48
 
-der Verkehr mit dem Bund und den anderen Kantonen sowie
-mit dem benachbarten Ausland unter Berücksichtigung von
-allfälligen Stellungnahmen des Grossen Rates;
+<sup>1</sup> Die Regierung kann ohne gesetzliche Grundlage Verordnungen erlassen oder Beschlüsse fassen, um eingetretenen oder unmittelbar drohenden schwerwiegenden Störungen der öffentlichen Sicherheit sowie sozialen Notständen zu begegnen.
 
-2.
+<sup>2</sup> Solche Verordnungen und Beschlüsse sind vom Grossen Rat zu genehmigen und fallen spätestens ein Jahr nach In-Kraft-Treten dahin.
 
-Wahlen, soweit diese nicht anderen Organen übertragen worden sind;
+### C. Verwaltung
 
-3.
+#### Departemente und Standeskanzlei
 
-die jährliche Berichterstattung über die Tätigkeit von Regierung und Verwaltung zuhanden des Grossen Rates;
+###### Art. 49
 
-4.
+<sup>1</sup> Die kantonale Verwaltung wird nach Geschäftsbereichen in Departemente gegliedert. Die Regierung regelt die Aufgabenbereiche der Departemente durch Verordnung.
 
-die Wahrung der öffentlichen Ordnung und Sicherheit;
+<sup>2</sup> Die Standeskanzlei ist die allgemeine Stabs-, Koordinations- und Verbindungsstelle von Grossem Rat, Regierung und Verwaltung.
 
-5.
+#### Andere Träger öffentlicher Aufgaben
 
-die Aufsicht über öffentlich-rechtliche Körperschaften sowie
-andere Träger öffentlicher Aufgaben des Kantons.
+###### Art. 50
 
-Art. 48
-Ausserordentliche
-Lagen
+<sup>1</sup> Der Kanton kann die Erfüllung von öffentlichen Aufgaben Trägern ausserhalb der kantonalen Verwaltung übertragen.
 
-1 Die Regierung kann ohne gesetzliche Grundlage Verordnungen er-
+<sup>2</sup> Die Aufsicht durch die Regierung, eine angemessene Mitwirkung des Grossen Rates und der Rechtsschutz müssen sichergestellt sein.
 
-lassen oder Beschlüsse fassen, um eingetretenen oder unmittelbar
-drohenden schwerwiegenden Störungen der öffentlichen Sicherheit
-sowie sozialen Notständen zu begegnen.
-2 Solche
+<sup>3</sup> Soweit nicht die Form des Gesetzes vorgeschrieben ist, können selbstständige Anstalten des kantonalen öffentlichen Rechts Verordnungen erlassen, wenn sie durch Gesetz ausdrücklich dazu ermächtigt werden.[^15]
 
-Verordnungen und Beschlüsse sind vom Grossen Rat zu
-genehmigen und fallen spätestens ein Jahr nach In-Kraft-Treten dahin.
+## 4. Gerichte
 
-C. Verwaltung
-Art. 49
-Departemente
-und Standeskanzlei
+### Unabhängigkeit und Unparteilichkeit
 
-1 Die kantonale Verwaltung wird nach Geschäftsbereichen in Depar-
+###### Art. 51
 
-temente gegliedert. Die Regierung regelt die Aufgabenbereiche der
-Departemente durch Verordnung.
-2 Die
+<sup>1</sup> Die Unabhängigkeit und die Unparteilichkeit der Gerichte sind gewährleistet. Die Gerichte sind in ihrer Rechtsprechung nur dem Recht verpflichtet.
 
-Standeskanzlei ist die allgemeine Stabs-, Koordinations- und
-Verbindungsstelle von Grossem Rat, Regierung und Verwaltung.
-Art. 50
+<sup>2</sup> Die Justizverwaltung ist unter Vorbehalt der Befugnisse des Grossen Rates Sache der Gerichte.
 
-Andere Träger
-öffentlicher
-Aufgaben
+<sup>3</sup> Richterinnen und Richter dürfen Parteien nicht in streitigen Verfahren vor der eigenen Instanz vertreten.
 
-1 Der Kanton kann die Erfüllung von öffentlichen Aufgaben Trägern
+<sup>4</sup> Vollamtlichen Mitgliedern einer richterlichen Behörde ist jede Nebenbeschäftigung untersagt. Das Gesetz kann Ausnahmen vorsehen.
 
-ausserhalb der kantonalen Verwaltung übertragen.
-2 Die Aufsicht durch die Regierung, eine angemessene Mitwirkung des
+### Finanzen, Mitwirkung im Grossen Rat und <br>Rechtsetzung
 
-Grossen Rates und der Rechtsschutz müssen sichergestellt sein.
-3 Soweit
+###### Art. 51a[^16]
 
-nicht die Form des Gesetzes vorgeschrieben ist, können
-selbstständige Anstalten des kantonalen öffentlichen Rechts Verordnungen erlassen, wenn sie durch Gesetz ausdrücklich dazu ermächtigt
-werden.15
+<sup>1</sup> Das Kantons- und das Verwaltungsgericht unterbreiten dem Grossen Rat den Entwurf für ihr Budget sowie die Rechnung und den Jahresbericht zur Genehmigung.
 
-15
+<sup>2</sup> Die Präsidentinnen und Präsidenten nehmen an den Sitzungen des Grossen Rates zum Budget, zur Rechnung und zu den Jahresberichten der Gerichte teil. Sie haben beratende Stimme und können Anträge stellen.
 
-Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2007.
-Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
+<sup>3</sup> Soweit nicht die Form des Gesetzes vorgeschrieben ist, können das Kantons- und das Verwaltungsgericht auf dem Gebiet der Justizverwaltung und -aufsicht Verordnungen erlassen, wenn sie durch Gesetz ausdrücklich dazu ermächtigt werden.
 
-13
+### Justizaufsicht
 
-Kantonsverfassungen
+###### Art. 52
 
-131.226
+<sup>1</sup> Das Kantonsgericht übt die Aufsicht über alle Bereiche der Zivil- und Strafrechtspflege aus.
 
-4. Gerichte
-Art. 51
-Unabhängigkeit
-und Unparteilichkeit
+<sup>2</sup> Der Grosse Rat übt die Aufsicht über das Kantonsgericht und das Verwaltungsgericht sowie die Oberaufsicht über die anderen Zweige der Rechtspflege aus.
 
-1 Die
+<sup>3</sup> Aufsicht und Oberaufsicht beschränken sich auf die Geschäftsführung und die Justizverwaltung.
 
-Unabhängigkeit und die Unparteilichkeit der Gerichte sind
-gewährleistet. Die Gerichte sind in ihrer Rechtsprechung nur dem
-Recht verpflichtet.
+### Öffentlichkeit der Gerichtsverhandlungen
 
-2 Die Justizverwaltung ist unter Vorbehalt der Befugnisse des Grossen
+###### Art. 53
 
-Rates Sache der Gerichte.
-3 Richterinnen und Richter dürfen Parteien nicht in streitigen Verfah-
+Die Parteiverhandlungen vor Gericht sind unter Vorbehalt gesetzlicher Ausnahmen öffentlich.
 
-ren vor der eigenen Instanz vertreten.
-4 Vollamtlichen Mitgliedern einer richterlichen Behörde ist jede Ne-
+### Zivil- und Strafgerichtsbarkeit
 
-benbeschäftigung untersagt. Das Gesetz kann Ausnahmen vorsehen.
-Art. 51a16
-Finanzen,
-Mitwirkung im
-Grossen Rat und
-Rechtsetzung
-
-1 Das Kantons- und das Verwaltungsgericht unterbreiten dem Grossen
-
-Rat den Entwurf für ihr Budget sowie die Rechnung und den Jahresbericht zur Genehmigung.
-2 Die Präsidentinnen und Präsidenten nehmen an den Sitzungen des
-
-Grossen Rates zum Budget, zur Rechnung und zu den Jahresberichten
-der Gerichte teil. Sie haben beratende Stimme und können Anträge
-stellen.
-3 Soweit nicht die Form des Gesetzes vorgeschrieben ist, können das
-
-Kantons- und das Verwaltungsgericht auf dem Gebiet der Justizverwaltung und -aufsicht Verordnungen erlassen, wenn sie durch Gesetz
-ausdrücklich dazu ermächtigt werden.
-Art. 52
-Justizaufsicht
-
-1 Das Kantonsgericht übt die Aufsicht über alle Bereiche der Zivil-
-
-und Strafrechtspflege aus.
-2 Der Grosse Rat übt die Aufsicht über das Kantonsgericht und das
-
-Verwaltungsgericht sowie die Oberaufsicht über die anderen Zweige
-der Rechtspflege aus.
-3 Aufsicht und Oberaufsicht beschränken sich auf die Geschäftsfüh-
-
-rung und die Justizverwaltung.
-Art. 53
-Öffentlichkeit
-der Gerichtsverhandlungen
-16
-
-14
-
-Die Parteiverhandlungen vor Gericht sind unter Vorbehalt gesetzlicher
-Ausnahmen öffentlich.
-
-Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007.
-Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
-
-131.226
-
-Graubünden
-
-Art. 54
-Zivil- und Strafgerichtsbarkeit
+###### Art. 54
 
 Die Zivil- und die Strafgerichtsbarkeit werden ausgeübt durch:
-1.
 
-das Kantonsgericht;
+- 1. das Kantonsgericht;
+- 2.[^17] die Regionalgerichte als untere kantonale Gerichte;
+- 3.[^18] …
 
-2.17 die Regionalgerichte als untere kantonale Gerichte;
-3.
+### Verfassungs- und Verwaltungsgerichtsbarkeit
 
-…18
+###### Art. 55
 
-Art. 55
-Verfassungsund Verwaltungsgerichtsbarkeit
+<sup>1</sup> Die letztinstanzliche Beurteilung von öffentlich-rechtlichen Streitigkeiten obliegt dem Verwaltungsgericht, sofern nicht ein Gesetz etwas anderes bestimmt.
 
-1 Die letztinstanzliche Beurteilung von öffentlich-rechtlichen Streitig-
+<sup>2</sup>
 
-keiten obliegt dem Verwaltungsgericht, sofern nicht ein Gesetz etwas
-anderes bestimmt.
-2 Das Verwaltungsgericht beurteilt als Verfassungsgericht:
+Das Verwaltungsgericht beurteilt als Verfassungsgericht:
 
-1.
+- 1. Beschwerden wegen Verletzung von verfassungsmässigen und politischen Rechten sowie des Grundsatzes des Vorrangs von übergeordnetem Recht;
+- 2.[^19] Beschwerden wegen Verletzung der Autonomie der Gemeinden und anderer öffentlich-rechtlicher Körperschaften sowie der Landeskirchen.[^20]
 
-Beschwerden wegen Verletzung von verfassungsmässigen und
-politischen Rechten sowie des Grundsatzes des Vorrangs von
-übergeordnetem Recht;
+<sup>3</sup> Im verfassungsgerichtlichen Verfahren können Gesetze und Verordnungen sowohl unmittelbar angefochten als auch im Anwendungsfall überprüft werden.
 
-2.19 Beschwerden wegen Verletzung der Autonomie der Gemeinden und anderer öffentlich-rechtlicher Körperschaften sowie
-der Landeskirchen.20
-3 Im verfassungsgerichtlichen Verfahren können Gesetze und Verord-
+### Weitere richterliche sowie aussergerichtliche Behörden
 
-nungen sowohl unmittelbar angefochten als auch im Anwendungsfall
-überprüft werden.
-Art. 56
-Weitere richterliche sowie
-aussergerichtliche Behörden
+###### Art. 56
 
-Durch Gesetz können weitere richterliche sowie aussergerichtliche
-Behörden eingesetzt werden.
+Durch Gesetz können weitere richterliche sowie aussergerichtliche Behörden eingesetzt werden.
 
-5. Ausübung von Mitwirkungsrechten im Bund
-Art. 57
-Ständerat
+## 5. Ausübung von Mitwirkungsrechten im Bund
 
-1 Die Ständeratswahlen erfolgen nach dem Mehrheitswahlverfahren.
+### Ständerat
 
-Sie finden gleichzeitig mit den Wahlen in den Nationalrat statt.
-2 Das Kantonsgebiet bildet den Wahlkreis.
+###### Art. 57
 
-17
-18
-19
-20
+<sup>1</sup> Die Ständeratswahlen erfolgen nach dem Mehrheitswahlverfahren. Sie finden gleichzeitig mit den Wahlen in den Nationalrat statt.
 
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-Aufgehoben in der Volksabstimmung vom 17. Mai 2009, mit Wirkung seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 5 2153).
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007.
-Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
+<sup>2</sup> Das Kantonsgebiet bildet den Wahlkreis.
 
-15
+### Kantonsreferendum
 
-Kantonsverfassungen
+###### Art. 58
 
-131.226
-Art. 58
-Kantonsreferendum
+Der Grosse Rat oder die Regierung kann im Namen des Kantons verlangen, dass Bundesgesetze, Bundesbeschlüsse sowie Staatsverträge dem Volk zur Abstimmung vorgelegt werden.
 
-Der Grosse Rat oder die Regierung kann im Namen des Kantons
-verlangen, dass Bundesgesetze, Bundesbeschlüsse sowie Staatsverträge dem Volk zur Abstimmung vorgelegt werden.
-Art. 59
+### Standesinitiative
 
-Standesinitiative
+###### Art. 59
 
-1 Der Grosse Rat oder die Regierung kann im Namen des Kantons der
+<sup>1</sup> Der Grosse Rat oder die Regierung kann im Namen des Kantons der Bundesversammlung eine Standesinitiative einreichen.
 
-Bundesversammlung eine Standesinitiative einreichen.
-2 Die Einreichung einer Standesinitiative kann auch mit einer Volks-
+<sup>2</sup> Die Einreichung einer Standesinitiative kann auch mit einer Volksinitiative verlangt werden.
 
-initiative verlangt werden.
+# V. Gliederung des Kantons
 
-V. Gliederung des Kantons
-1. Gemeinden und interkommunale Zusammenarbeit
-A. Gemeindearten
-Art. 60
-Politische
-Gemeinden
+## 1. Gemeinden und interkommunale Zusammenarbeit
 
-1 Die
+### A. Gemeindearten
 
-politischen Gemeinden sind Körperschaften des kantonalen
-öffentlichen Rechts mit eigener Rechtspersönlichkeit. Sie setzen sich
-aus der Gesamtheit der Personen mit Wohnsitz im Gemeindegebiet
-zusammen.
+#### Politische Gemeinden
 
-2 Sie sind zuständig für alle örtlichen Angelegenheiten, die nicht in
+###### Art. 60
 
-den Kompetenzbereich der Bürgergemeinden fallen.
-Art. 61
-Bürgergemeinden
+<sup>1</sup> Die politischen Gemeinden sind Körperschaften des kantonalen öffentlichen Rechts mit eigener Rechtspersönlichkeit. Sie setzen sich aus der Gesamtheit der Personen mit Wohnsitz im Gemeindegebiet zusammen.
 
-1 Die Bürgergemeinden setzen sich aus den Gemeindebürgerinnen und
+<sup>2</sup> Sie sind zuständig für alle örtlichen Angelegenheiten, die nicht in den Kompetenzbereich der Bürgergemeinden fallen.
 
--bürgern mit Wohnsitz in der Gemeinde zusammen.
-2 Rechtsstellung,
+#### Bürgergemeinden
 
-Aufgaben und Organisation der Bürgergemeinden
-sowie der Zusammenschluss mit der politischen Gemeinde richten sich
-nach dem Gesetz.
+###### Art. 61
 
-B. Interkommunale Zusammenarbeit und
-Zusammenschluss
-Art. 62
-Interkommunale
-Zusammenarbeit
+<sup>1</sup> Die Bürgergemeinden setzen sich aus den Gemeindebürgerinnen und -bürgern mit Wohnsitz in der Gemeinde zusammen.
 
-16
+<sup>2</sup> Rechtsstellung, Aufgaben und Organisation der Bürgergemeinden sowie der Zusammenschluss mit der politischen Gemeinde richten sich nach dem Gesetz.
 
-1 Die Gemeinden können zur Erfüllung ihrer Aufgaben mit anderen
+### B. Interkommunale Zusammenarbeit und <br>Zusammenschluss
 
-Gemeinden oder Organisationen zusammenarbeiten. Das Gesetz sieht
-vor, dass Gemeinden zur Zusammenarbeit verpflichtet werden können.
+#### Interkommunale Zusammenarbeit
 
-131.226
+###### Art. 62
 
-Graubünden
+<sup>1</sup> Die Gemeinden können zur Erfüllung ihrer Aufgaben mit anderen Gemeinden oder Organisationen zusammenarbeiten. Das Gesetz sieht vor, dass Gemeinden zur Zusammenarbeit verpflichtet werden können.
 
-2 Das Gesetz regelt die interkommunale Zusammenarbeit sowie die
+<sup>2</sup> Das Gesetz regelt die interkommunale Zusammenarbeit sowie die Auslagerung von Aufgaben und gewährleistet die politischen Mitwirkungsrechte.
 
-Auslagerung von Aufgaben und gewährleistet die politischen Mitwirkungsrechte.
-Art. 63
-Zusammenschluss
+#### Zusammenschluss
+
+###### Art. 63
 
 Der Zusammenschluss von Gemeinden wird durch Gesetz geregelt.
-Art. 64
 
-Förderung von
-interkommunaler
-Zusammenarbeit
-und Zusammenschluss
+#### Förderung von interkommunaler Zusammenarbeit und Zusammenschluss
 
-Der Kanton fördert die interkommunale Zusammenarbeit und den
-Zusammenschluss von Gemeinden, um die zweckmässige und wirtschaftliche Erfüllung ihrer Aufgaben sicherzustellen.
+###### Art. 64
 
-C. Stellung und Organisation
-Art. 65
-Gemeindeautonomie
+Der Kanton fördert die interkommunale Zusammenarbeit und den Zusammenschluss von Gemeinden, um die zweckmässige und wirtschaftliche Erfüllung ihrer Aufgaben sicherzustellen.
 
-1 Die Autonomie der Gemeinden ist gewährleistet. Ihr Umfang wird
+### C. Stellung und Organisation
 
-durch das kantonale Recht bestimmt.
-2 Die
+#### Gemeindeautonomie
 
-Gemeinden sind insbesondere befugt, ihre Organisation zu
-bestimmen, ihre Behörden und Verwaltung einzusetzen sowie ihre
-finanziellen Angelegenheiten selbständig zu ordnen.
-Art. 66
+###### Art. 65
 
-Organe
+<sup>1</sup> Die Autonomie der Gemeinden ist gewährleistet. Ihr Umfang wird durch das kantonale Recht bestimmt.
 
-1 Die obligatorischen Organe der politischen Gemeinden sind:
+<sup>2</sup> Die Gemeinden sind insbesondere befugt, ihre Organisation zu bestimmen, ihre Behörden und Verwaltung einzusetzen sowie ihre finanziellen Angelegenheiten selbständig zu ordnen.
 
-1.
+#### Organe
 
-die Gesamtheit der Stimmberechtigten, welche ihre politischen
-Rechte in der Gemeindeversammlung oder an der Urne ausüben;
+###### Art. 66
 
-2.
+<sup>1</sup>
 
-der Gemeindevorstand;
+Die obligatorischen Organe der politischen Gemeinden sind:
 
-3.
+- 1. die Gesamtheit der Stimmberechtigten, welche ihre politischen Rechte in der Gemeindeversammlung oder an der Urne ausüben;
+- 2. der Gemeindevorstand;
+- 3. weitere Behörden nach Massgabe der Gesetzgebung.
 
-weitere Behörden nach Massgabe der Gesetzgebung.
+<sup>2</sup> Die Gemeinden können die Gemeindeversammlung durch ein Gemeindeparlament ersetzen oder ergänzen.
 
-2 Die Gemeinden können die Gemeindeversammlung durch ein Ge-
+#### Aufsicht
 
-meindeparlament ersetzen oder ergänzen.
-Art. 67
-Aufsicht
+###### Art. 67
 
-1 Die Regierung übt die Aufsicht über die Gemeinden und die Träger
+<sup>1</sup> Die Regierung übt die Aufsicht über die Gemeinden und die Träger der interkommunalen Zusammenarbeit aus.
 
-der interkommunalen Zusammenarbeit aus.
-2 Die Aufsicht beschränkt sich auf die Rechtskontrolle, soweit nicht
+<sup>2</sup> Die Aufsicht beschränkt sich auf die Rechtskontrolle, soweit nicht durch Gesetz etwas anderes bestimmt wird.
 
-durch Gesetz etwas anderes bestimmt wird.
-3 Bei schwerwiegenden Missständen kann eine Gemeinde unter Kura-
+<sup>3</sup> Bei schwerwiegenden Missständen kann eine Gemeinde unter Kuratel gestellt werden.
 
-tel gestellt werden.
+## 2. Regionen[^21]
 
-17
+### A. Einteilung des Kantonsgebietes
 
-Kantonsverfassungen
+#### Regionen
 
-131.226
+###### Art. 68[^22]
 
-2. Regionen21
-A. Einteilung des Kantonsgebietes
-Art. 6822
-Regionen
+<sup>1</sup>
 
-1 Der Kanton ist in folgende Regionen gegliedert:
+Der Kanton ist in folgende Regionen gegliedert:
 
-1.
+- 1. Albula;
+- 2. Bernina;
+- 3. Engiadina Bassa/Val Müstair;
+- 4. Imboden;
+- 5. Landquart;
+- 6. Maloja;
+- 7. Moesa;
+- 8. Plessur;
+- 9. Prättigau/Davos;
+- 10. Surselva;
+- 11. Viamala.
 
-Albula;
+<sup>2</sup> Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Regionen.
 
-2.
+###### Art. 69[^23]
 
-Bernina;
+### B. Rechtsstellung und Aufgaben
 
-3.
+###### Art. 70[^24]
 
-Engiadina Bassa/Val Müstair;
+#### Regionen
 
-4.
+###### Art. 71[^25]
 
-Imboden;
+<sup>1</sup> Die Regionen sind Körperschaften des kantonalen öffentlichen Rechts und erfüllen ausschliesslich die Aufgaben, die ihnen durch den Kanton oder die Gemeinden übertragen werden.
 
-5.
+<sup>2</sup> Die Organisation der Regionen sowie die politischen Rechte richten sich nach dem Gesetz.
 
-Landquart;
+<sup>3</sup> Die Regionen bilden die Gerichtssprengel für die Regionalgerichte.
 
-6.
+###### Art. 72[^26]
 
-Maloja;
+### C. Organisation und Aufsicht
 
-7.
+###### Art. 73[^27]
 
-Moesa;
+#### Aufsicht
 
-8.
+###### Art. 74[^28]
 
-Plessur;
+<sup>1</sup> Die Regierung übt im Rahmen des kantonalen Rechts die Aufsicht über die Regionen aus. Davon ausgenommen ist die Justizaufsicht.
 
-9.
+<sup>2</sup> Im Bereich von Aufgaben, die den Regionen von den Gemeinden übertragen worden sind, beschränkt sich die Aufsicht auf die Rechtskontrolle, soweit nicht durch Gesetz etwas anderes bestimmt wird.
 
-Prättigau/Davos;
+# VI. Öffentliche Aufgaben
 
-10. Surselva;
-11. Viamala.
-2 Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Regio-
+## 1. Allgemeines
 
-nen.
-Art. 6923
+### Grundsätze
 
-B. Rechtsstellung und Aufgaben
-Art. 7024
+###### Art. 75
 
-21
-22
-23
+<sup>1</sup> Kanton und Gemeinden fördern das Wohlergehen und die soziale Sicherheit der Bevölkerung, der Familie und der einzelnen Person.
 
-24
+<sup>2</sup> Sie setzen sich für Chancengleichheit für alle ein, insbesondere für die Gleichstellung von Frau und Mann.
 
-18
+<sup>3</sup> Sie unterstützen die private Initiative mit günstigen Rahmenbedingungen.
 
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit
-1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4
-3931).
-Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit
-1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4
-3931).
+<sup>4</sup> Bei der Erfüllung öffentlicher Aufgaben sind die natürlichen Lebensgrundlagen zu schonen.
 
-131.226
+### Zuständigkeit und Zusammenarbeit
 
-Graubünden
+###### Art. 76
 
-Art. 7125
-Regionen
+<sup>1</sup> Kanton und Gemeinden erfüllen Aufgaben, die im öffentlichen Interesse liegen, soweit das private Angebot nicht ausreicht. Die Aufgaben richten sich nach Verfassung und Gesetz.
 
-1 Die
+<sup>2</sup> Kanton, Regionen und Gemeinden wirken bei der Erfüllung öffentlicher Aufgaben zusammen. Die Zusammenarbeit mit Privaten ist soweit als möglich anzustreben.[^29]
 
-Regionen sind Körperschaften des kantonalen öffentlichen
-Rechts und erfüllen ausschliesslich die Aufgaben, die ihnen durch den
-Kanton oder die Gemeinden übertragen werden.
+### Dezentrale <br>Aufgabenerfüllung
 
-2 Die Organisation der Regionen sowie die politischen Rechte richten
+###### Art. 77
 
-sich nach dem Gesetz.
-3 Die Regionen bilden die Gerichtssprengel für die Regionalgerichte.
+Der Kanton erfüllt öffentliche Aufgaben dezentral, wenn insbesondere die Art der Aufgabe, wirtschaftlicher Mitteleinsatz oder wirksame Aufgabenerfüllung es ermöglichen.
 
-Art. 7226
+### Aufgabenüberprüfung
 
-C. Organisation und Aufsicht
-Art. 7327
-Art. 7428
-Aufsicht
-
-1 Die Regierung übt im Rahmen des kantonalen Rechts die Aufsicht
-
-über die Regionen aus. Davon ausgenommen ist die Justizaufsicht.
-2 Im Bereich von Aufgaben, die den Regionen von den Gemeinden
-
-übertragen worden sind, beschränkt sich die Aufsicht auf die Rechtskontrolle, soweit nicht durch Gesetz etwas anderes bestimmt wird.
-
-VI. Öffentliche Aufgaben
-1. Allgemeines
-Art. 75
-Grundsätze
-
-1 Kanton und Gemeinden fördern das Wohlergehen und die soziale
-
-Sicherheit der Bevölkerung, der Familie und der einzelnen Person.
-2 Sie setzen sich für Chancengleichheit für alle ein, insbesondere für
-
-die Gleichstellung von Frau und Mann.
-3 Sie unterstützen die private Initiative mit günstigen Rahmenbedin-
-
-gungen.
-
-25
-26
-27
-28
-
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan.
-2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan.
-2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-
-19
-
-Kantonsverfassungen
-
-131.226
-
-4 Bei der Erfüllung öffentlicher Aufgaben sind die natürlichen Lebens-
-
-grundlagen zu schonen.
-Art. 76
-Zuständigkeit
-und Zusammenarbeit
-
-1 Kanton und Gemeinden erfüllen Aufgaben, die im öffentlichen Inte-
-
-resse liegen, soweit das private Angebot nicht ausreicht. Die Aufgaben
-richten sich nach Verfassung und Gesetz.
-2 Kanton, Regionen und Gemeinden wirken bei der Erfüllung öffentli-
-
-cher Aufgaben zusammen. Die Zusammenarbeit mit Privaten ist
-soweit als möglich anzustreben.29
-Art. 77
-Dezentrale
-Aufgabenerfüllung
-
-Der Kanton erfüllt öffentliche Aufgaben dezentral, wenn insbesondere
-die Art der Aufgabe, wirtschaftlicher Mitteleinsatz oder wirksame
-Aufgabenerfüllung es ermöglichen.
-Art. 78
-
-Aufgabenüberprüfung
+###### Art. 78
 
 Öffentliche Aufgaben sind periodisch auf ihre Notwendigkeit, Wirksamkeit und Finanzierbarkeit zu prüfen.
 
-2. Gewährleistung der öffentlichen Ordnung
-Art. 79
-Öffentliche
-Ordnung und
-Sicherheit
+## 2. Gewährleistung der öffentlichen Ordnung
 
-1 Kanton und Gemeinden gewährleisten die öffentliche Ordnung und
+### Öffentliche Ordnung und Sicherheit
 
-Sicherheit.
-2 Sie treffen Massnahmen zum Schutz der Bevölkerung vor Katastro-
+###### Art. 79
 
-phen und zur Aufrechterhaltung der wichtigen Staatsfunktionen in
-Notlagen.
+<sup>1</sup> Kanton und Gemeinden gewährleisten die öffentliche Ordnung und Sicherheit.
 
-3. Raumplanung, Umwelt, Energie, Verkehr und
-Telekommunikation
-Art. 80
-Raumplanung
+<sup>2</sup> Sie treffen Massnahmen zum Schutz der Bevölkerung vor Katastrophen und zur Aufrechterhaltung der wichtigen Staatsfunktionen in Notlagen.
 
-29
+## 3. Raumplanung, Umwelt, Energie, Verkehr und Telekommunikation
 
-20
+### Raumplanung
 
-Kanton und Gemeinden streben eine zweckmässige, haushälterische,
-koordinierte und nachhaltige Nutzung und Entwicklung des Kantonsgebietes an. Sie berücksichtigen dabei die Bedürfnisse von Menschen
-und Umwelt sowie die dezentrale Besiedlung.
+###### Art. 80
 
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+Kanton und Gemeinden streben eine zweckmässige, haushälterische, koordinierte und nachhaltige Nutzung und Entwicklung des Kantonsgebietes an. Sie berücksichtigen dabei die Bedürfnisse von Menschen und Umwelt sowie die dezentrale Besiedlung.
 
-131.226
+### Umweltschutz sowie Natur- und Heimatschutz
 
-Graubünden
+###### Art. 81
 
-Art. 81
-1 Der Kanton regelt den Vollzug des Bundesrechts über den Schutz des
-Umweltschutz
-sowie Natur- und
-Menschen und seiner natürlichen Umwelt vor schädlichen und lästigen
-Heimatschutz
+<sup>1</sup> Der Kanton regelt den Vollzug des Bundesrechts über den Schutz des Menschen und seiner natürlichen Umwelt vor schädlichen und lästigen Einwirkungen. Die Kosten der Vermeidung und Beseitigung tragen die Verursacher.
 
-Einwirkungen. Die Kosten der Vermeidung und Beseitigung tragen die
-Verursacher.
+<sup>2</sup> Kanton und Gemeinden sorgen für die Erhaltung und den Schutz der Tier- und Pflanzenwelt sowie von deren Lebensräumen.
 
-2 Kanton und Gemeinden sorgen für die Erhaltung und den Schutz der
+<sup>3</sup> Sie treffen Massnahmen für die Erhaltung und den Schutz von wertvollen Landschaften und Ortsbildern, geschichtlichen Stätten sowie von Naturobjekten und Kulturgütern.
 
-Tier- und Pflanzenwelt sowie von deren Lebensräumen.
-3 Sie treffen Massnahmen für die Erhaltung und den Schutz von wert-
+### Infrastruktur
 
-vollen Landschaften und Ortsbildern, geschichtlichen Stätten sowie
-von Naturobjekten und Kulturgütern.
-Art. 82
-Infrastruktur
+###### Art. 82
 
-1 Kanton und Gemeinden sorgen für die angemessene Versorgung des
+<sup>1</sup> Kanton und Gemeinden sorgen für die angemessene Versorgung des Kantonsgebietes bezüglich Wasser und Energie, Verkehrsverbindungen sowie Telekommunikation.
 
-Kantonsgebietes bezüglich Wasser und Energie, Verkehrsverbindungen sowie Telekommunikation.
-2 Sie fördern die sichere, ausreichende und umweltschonende Versor-
+<sup>2</sup> Sie fördern die sichere, ausreichende und umweltschonende Versorgung mit Energie, deren sparsame und rationelle Verwendung sowie die Nutzung erneuerbarer Energien.
 
-gung mit Energie, deren sparsame und rationelle Verwendung sowie
-die Nutzung erneuerbarer Energien.
-3 Sie
+<sup>3</sup> Sie sorgen für eine bedarfsgerechte, umweltschonende und wirtschaftliche Verkehrsordnung und fördern den öffentlichen Verkehr.
 
-sorgen für eine bedarfsgerechte, umweltschonende und wirtschaftliche Verkehrsordnung und fördern den öffentlichen Verkehr.
+<sup>4</sup> Der Kanton fördert die interkommunale und die regionale Zusammenarbeit und stellt den Finanzausgleich sicher.
 
-4 Der Kanton fördert die interkommunale und die regionale Zusam-
+### Gewässer
 
-menarbeit und stellt den Finanzausgleich sicher.
-Art. 83
-Gewässer
+###### Art. 83
 
-1 Der Kanton hat die Aufsicht über öffentliche und private Gewässer.
+<sup>1</sup> Der Kanton hat die Aufsicht über öffentliche und private Gewässer. Er regelt die Nutzung des Wassers sowie der Wasserkraft.
 
-Er regelt die Nutzung des Wassers sowie der Wasserkraft.
-2 Die Hoheit über öffentliche Gewässer kommt den Gemeinden zu.
+<sup>2</sup> Die Hoheit über öffentliche Gewässer kommt den Gemeinden zu.
 
-4. Wirtschaft
-Art. 84
-Wirtschaftspolitik
+### Beteiligungen <br>an Kohlekraftwerken
 
-1 Kanton und Gemeinden schaffen günstige Rahmenbedingungen für
+###### Art. 83a[^30]
 
-eine leistungsfähige und nachhaltige Wirtschaft. Sie betreiben eine
-aktive Wirtschaftsförderung.
-2 Sie fördern die Bestrebungen der Wirtschaft im Hinblick auf die
+Der Kanton beteiligt sich nicht an Unternehmen, welche Investitionen in Kohlekraftwerke tätigen. Im Rahmen seiner rechtlichen und politischen Möglichkeiten sorgt er dafür, dass Unternehmen mit Beteiligung des Kantons auf Investitionen in Kohlekraftwerke verzichten.
 
-Schaffung und Erhaltung von Arbeitsplätzen.
-3 Sie unterstützen Massnahmen zur beruflichen Umschulung, Weiterbil-
+## 4. Wirtschaft
 
-dung und Wiedereingliederung sowie zur Vereinbarkeit von Beruf und
-Familie.
+### Wirtschaftspolitik
 
-21
+###### Art. 84
 
-Kantonsverfassungen
+<sup>1</sup> Kanton und Gemeinden schaffen günstige Rahmenbedingungen für eine leistungsfähige und nachhaltige Wirtschaft. Sie betreiben eine aktive Wirtschaftsförderung.
 
-131.226
+<sup>2</sup> Sie fördern die Bestrebungen der Wirtschaft im Hinblick auf die Schaffung und Erhaltung von Arbeitsplätzen.
 
-4 Sie treffen Massnahmen, um die Regelungsdichte und administrative
+<sup>3</sup> Sie unterstützen Massnahmen zur beruflichen Umschulung, Weiterbildung und Wiedereingliederung sowie zur Vereinbarkeit von Beruf und Familie.
 
-Belastung für Unternehmen, insbesondere für kleine und mittlere
-Unternehmen (KMU), so gering wie möglich zu halten.30
-Art. 85
-Regale und
-Monopole
+<sup>4</sup> Sie treffen Massnahmen, um die Regelungsdichte und administrative Belastung für Unternehmen, insbesondere für kleine und mittlere Unternehmen (KMU), so gering wie möglich zu halten.[^31]
 
-1 Die Regalrechte des Kantons sind:
+### Regale und Monopole
 
-1.
+###### Art. 85
 
-das Salzregal;
+<sup>1</sup>
 
-2.
+Die Regalrechte des Kantons sind:
 
-das Jagdregal;
+- 1. das Salzregal;
+- 2. das Jagdregal;
+- 3. das Fischereiregal.
 
-3.
+<sup>2</sup> Das Bergregal ist ein Regalrecht der Gemeinden.
 
-das Fischereiregal.
+<sup>3</sup> Die Regalrechte geben das ausschliessliche Recht zur Nutzung. Der Kanton beziehungsweise die Gemeinde kann das Nutzungsrecht selbst wahrnehmen oder auf Dritte übertragen.
 
-2 Das Bergregal ist ein Regalrecht der Gemeinden.
-3 Die Regalrechte geben das ausschliessliche Recht zur Nutzung. Der
+<sup>4</sup> Der Kanton kann durch Gesetz Monopole begründen und ausüben, wenn es das öffentliche Interesse erfordert.
 
-Kanton beziehungsweise die Gemeinde kann das Nutzungsrecht selbst
-wahrnehmen oder auf Dritte übertragen.
-4 Der Kanton kann durch Gesetz Monopole begründen und ausüben,
+<sup>5</sup> Bestehende Privatrechte bleiben vorbehalten.
 
-wenn es das öffentliche Interesse erfordert.
-5 Bestehende Privatrechte bleiben vorbehalten.
+## 5. Soziales, Gesundheit und Familie
 
-5. Soziales, Gesundheit und Familie
-Art. 86
-Integration
+### Integration
 
-1 Kanton und Gemeinden sorgen für ausreichende Betreuung, Unter-
+###### Art. 86
 
-stützung und Eingliederung von hilfsbedürftigen Menschen.
-2 Sie fördern die soziale und berufliche Eingliederung von Menschen,
+<sup>1</sup> Kanton und Gemeinden sorgen für ausreichende Betreuung, Unterstützung und Eingliederung von hilfsbedürftigen Menschen.
 
-die wegen einer Behinderung, einer Krankheit oder aus anderen Gründen benachteiligt sind.
-3 Sie setzen sich im Rahmen des wirtschaftlich Zumutbaren dafür ein,
+<sup>2</sup> Sie fördern die soziale und berufliche Eingliederung von Menschen, die wegen einer Behinderung, einer Krankheit oder aus anderen Gründen benachteiligt sind.
 
-dass Behinderungen angemessen berücksichtigt werden.
-4 Sie sorgen im Rahmen ihrer Möglichkeiten für behindertengerechten
+<sup>3</sup> Sie setzen sich im Rahmen des wirtschaftlich Zumutbaren dafür ein, dass Behinderungen angemessen berücksichtigt werden.
 
-Zugang zu öffentlichen Bauten und Anlagen.
-Art. 87
-Gesundheit
+<sup>4</sup> Sie sorgen im Rahmen ihrer Möglichkeiten für behindertengerechten Zugang zu öffentlichen Bauten und Anlagen.
 
-1 Der Kanton regelt das öffentliche Gesundheitswesen.
-2 Kanton und Gemeinden sorgen für eine zweckmässige, wirtschaft-
+### Gesundheit
 
-liche und ausreichende medizinische Versorgung und Pflege.
-3 Sie
+###### Art. 87
 
-fördern und unterstützen die Gesundheitsvorsorge sowie die
-Suchtprophylaxe.
+<sup>1</sup> Der Kanton regelt das öffentliche Gesundheitswesen.
 
-30
+<sup>2</sup> Kanton und Gemeinden sorgen für eine zweckmässige, wirtschaftliche und ausreichende medizinische Versorgung und Pflege.
 
-22
+<sup>3</sup> Sie fördern und unterstützen die Gesundheitsvorsorge sowie die Suchtprophylaxe.
 
-Angenommen in der Volksabstimmung vom 29. Jan. 2012, in Kraft seit 29. Jan. 2012.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 4, 2012 195).
+### Familie
 
-131.226
+###### Art. 88
 
-Graubünden
+Kanton und Gemeinden schaffen günstige Rahmenbedingungen für Familien.
 
-Art. 88
-Familie
+## 6. Bildung, Kultur und Freizeit
 
-Kanton und Gemeinden schaffen günstige Rahmenbedingungen für
-Familien.
+### Bildung
 
-6. Bildung, Kultur und Freizeit
-Art. 89
-Bildung
+###### Art. 89
 
-1 Der Unterricht an den öffentlichen Schulen beruht auf einer christ-
+<sup>1</sup> Der Unterricht an den öffentlichen Schulen beruht auf einer christlich-humanistischen Grundlage. Er ist konfessionell und politisch neutral und von Toleranz geprägt.
 
-lich-humanistischen Grundlage. Er ist konfessionell und politisch
-neutral und von Toleranz geprägt.
-2 Kanton und Gemeinden sorgen dafür, dass Kinder und Jugendliche
+<sup>2</sup> Kanton und Gemeinden sorgen dafür, dass Kinder und Jugendliche einen ihren Fähigkeiten entsprechenden Grundschulunterricht erhalten. Sie fördern durch ein angemessenes Bildungsangebot die Eingliederung von Kindern mit Behinderungen in die Gesellschaft.
 
-einen ihren Fähigkeiten entsprechenden Grundschulunterricht erhalten.
-Sie fördern durch ein angemessenes Bildungsangebot die Eingliederung von Kindern mit Behinderungen in die Gesellschaft.
-3 Der Kanton sorgt für den Mittelschulunterricht, die berufliche Aus-
+<sup>3</sup> Der Kanton sorgt für den Mittelschulunterricht, die berufliche Aus- und Weiterbildung sowie den Zugang zu höheren Fachschulen und Hochschulen. Zu diesem Zweck kann er Schulen führen oder unterstützen. Er achtet auf ein dezentrales Mittel- und Berufsschulangebot und fördert höhere Fachschulen und Hochschulen im Kanton.
 
-und Weiterbildung sowie den Zugang zu höheren Fachschulen und
-Hochschulen. Zu diesem Zweck kann er Schulen führen oder unterstützen. Er achtet auf ein dezentrales Mittel- und Berufsschulangebot
-und fördert höhere Fachschulen und Hochschulen im Kanton.
-Art. 90
-Kultur und
-Forschung
+### Kultur und Forschung
 
-Kanton und Gemeinden fördern das künstlerische, kulturelle und
-wissenschaftliche Schaffen sowie den kulturellen Austausch. Sie nehmen dabei auf die sprachliche Vielfalt und die regionalen Besonderheiten Rücksicht.
-Art. 91
+###### Art. 90
 
-Freizeitgestaltung
-und Sport
+Kanton und Gemeinden fördern das künstlerische, kulturelle und wissenschaftliche Schaffen sowie den kulturellen Austausch. Sie nehmen dabei auf die sprachliche Vielfalt und die regionalen Besonderheiten Rücksicht.
 
-Kanton und Gemeinden unterstützen die sinnvolle Freizeitgestaltung,
-die Jugendarbeit und den Sport.
+### Freizeitgestaltung<br>und Sport
 
-7. Internationale Zusammenarbeit
-Art. 92
-Grenzüberschreitende
-Zusammenarbeit
-und humanitäre
-Hilfe
+###### Art. 91
 
-1 Der Kanton unterstützt und fördert die grenzüberschreitende Zusam-
+Kanton und Gemeinden unterstützen die sinnvolle Freizeitgestaltung, die Jugendarbeit und den Sport.
 
-menarbeit.
-2 Er unterstützt die humanitäre Hilfe für Not leidende Menschen und
+## 7. Internationale Zusammenarbeit
 
-Völker.
+### Grenzüberschreitende Zusammenarbeit und humanitäre Hilfe
 
-23
+###### Art. 92
 
-Kantonsverfassungen
+<sup>1</sup> Der Kanton unterstützt und fördert die grenzüberschreitende Zusammenarbeit.
 
-131.226
+<sup>2</sup> Er unterstützt die humanitäre Hilfe für Not leidende Menschen und Völker.
 
-VII. Finanzordnung
-Art. 93
-Grundsätze
+# VII. Finanzordnung
 
-1 Die
+## Grundsätze
 
-öffentlichen Mittel sind sparsam, wirtschaftlich und wirksam
-einzusetzen.
+###### Art. 93
 
-2 Der
+<sup>1</sup> Die öffentlichen Mittel sind sparsam, wirtschaftlich und wirksam einzusetzen.
 
-Finanzhaushalt soll unter Berücksichtigung der Wirtschaftsentwicklung mittelfristig ausgeglichen sein.
+<sup>2</sup> Der Finanzhaushalt soll unter Berücksichtigung der Wirtschaftsentwicklung mittelfristig ausgeglichen sein.
 
-3 Jede Ausgabe setzt eine Rechtsgrundlage, einen Kreditbeschluss und
+<sup>3</sup> Jede Ausgabe setzt eine Rechtsgrundlage, einen Kreditbeschluss und eine Bewilligung für die Zahlung voraus.
 
-eine Bewilligung für die Zahlung voraus.
-4 Kosten sind grundsätzlich durch die Verursacher zu tragen.
+<sup>4</sup> Kosten sind grundsätzlich durch die Verursacher zu tragen.
 
-Art. 94
-Steuerkompetenzen
+## Steuerkompetenzen
 
-1 Die Kompetenzen des Kantons und der Gemeinden zur Erhebung
+###### Art. 94
 
-von Steuern werden durch Gesetz festgelegt.
-2 Die Steuerkompetenzen der Landeskirchen und der Kirchgemeinden
+<sup>1</sup> Die Kompetenzen des Kantons und der Gemeinden zur Erhebung von Steuern werden durch Gesetz festgelegt.
 
-richten sich nach den Bestimmungen über Staat und Kirchen.
-Art. 95
-Grundsätze der
-Besteuerung
+<sup>2</sup> Die Steuerkompetenzen der Landeskirchen und der Kirchgemeinden richten sich nach den Bestimmungen über Staat und Kirchen.
 
-1 Soweit es die Art der Steuer zulässt, sind bei der Ausgestaltung der
+## Grundsätze der Besteuerung
 
-Steuern die Grundsätze der Allgemeinheit, der Gleichheit und der
-wirtschaftlichen Leistungsfähigkeit zu beachten.
-2 Die Steuern sind so zu bemessen, dass die wirtschaftlich Schwachen
+###### Art. 95
 
-geschont werden, der Leistungswille erhalten bleibt, die Selbstvorsorge gefördert wird und die Wettbewerbsfähigkeit gewahrt bleibt.
-3 Die interkommunale Doppelbesteuerung ist untersagt.
+<sup>1</sup> Soweit es die Art der Steuer zulässt, sind bei der Ausgestaltung der Steuern die Grundsätze der Allgemeinheit, der Gleichheit und der wirtschaftlichen Leistungsfähigkeit zu beachten.
 
-Art. 96
-Finanzausgleich
+<sup>2</sup> Die Steuern sind so zu bemessen, dass die wirtschaftlich Schwachen geschont werden, der Leistungswille erhalten bleibt, die Selbstvorsorge gefördert wird und die Wettbewerbsfähigkeit gewahrt bleibt.
 
-1 Der Kanton stellt den Finanzausgleich sicher.
-2 Durch den Finanzausgleich werden ausgewogene Verhältnisse in der
+<sup>3</sup> Die interkommunale Doppelbesteuerung ist untersagt.
 
-Steuerbelastung und in den Leistungen der Gemeinden und Regionen
-angestrebt.
-3 Das Gesetz kann zum Abbau regionaler Ungleichgewichte, für die
+## Finanzausgleich
 
-Erfüllung besonderer Funktionen durch eine Gemeinde oder Region
-sowie zur Förderung bestimmter Aufgaben zusätzliche Beiträge vorsehen.
-Art. 97
-Finanzaufsicht
+###### Art. 96
 
-24
+<sup>1</sup> Der Kanton stellt den Finanzausgleich sicher.
 
-Der Grosse Rat übt die Finanzaufsicht aus. Er wird dabei durch ein
-unabhängiges Kontrollorgan unterstützt.
+<sup>2</sup> Durch den Finanzausgleich werden ausgewogene Verhältnisse in der Steuerbelastung und in den Leistungen der Gemeinden und Regionen angestrebt.
 
-131.226
+<sup>3</sup> Das Gesetz kann zum Abbau regionaler Ungleichgewichte, für die Erfüllung besonderer Funktionen durch eine Gemeinde oder Region sowie zur Förderung bestimmter Aufgaben zusätzliche Beiträge vorsehen.
 
-Graubünden
+## Finanzaufsicht
 
-VIII. Staat und Kirchen
-Art. 98
-Landeskirchen
-und Kirchgemeinden
+###### Art. 97
 
-1 Die
+Der Grosse Rat übt die Finanzaufsicht aus. Er wird dabei durch ein unabhängiges Kontrollorgan unterstützt.
 
-evangelisch-reformierte Kirche und die römisch-katholische
-Kirche sind öffentlich-rechtlich anerkannt.
+# VIII. Staat und Kirchen
 
-2 Die Evangelisch-reformierte Landeskirche und ihre Kirchgemeinden
+## Landeskirchen und Kirchgemeinden
 
-sowie die Katholische Landeskirche und ihre Kirchgemeinden sind
-Körperschaften des öffentlichen Rechts.
-3 Durch Gesetz können weitere Religionsgemeinschaften öffentlich-
+###### Art. 98
 
-rechtlich anerkannt werden.
-Art. 99
-Autonomie
+<sup>1</sup> Die evangelisch-reformierte Kirche und die römisch-katholische Kirche sind öffentlich-rechtlich anerkannt.
 
-1 Die Landeskirchen und ihre Kirchgemeinden regeln ihre Angelegen-
+<sup>2</sup> Die Evangelisch-reformierte Landeskirche und ihre Kirchgemeinden sowie die Katholische Landeskirche und ihre Kirchgemeinden sind Körperschaften des öffentlichen Rechts.
 
-heiten im Rahmen des kantonalen Rechts selbständig.
-2 Sie sind berechtigt, von ihren Mitgliedern Steuern nach den für die
+<sup>3</sup> Durch Gesetz können weitere Religionsgemeinschaften öffentlich-rechtlich anerkannt werden.
 
-Gemeinden geltenden Grundsätzen zu erheben.
-3 Den Kirchgemeinden steht das Recht zu, ihre Geistlichen zu wählen
+## Autonomie
 
-und zu entlassen.
-4 Der Kanton hat die Oberaufsicht über die rechtmässige Verwendung
+###### Art. 99
 
-der finanziellen Mittel und die Einhaltung der Rechtsordnung.
-5 Er kann durch Gesetz von juristischen Personen eine Kultussteuer
+<sup>1</sup> Die Landeskirchen und ihre Kirchgemeinden regeln ihre Angelegenheiten im Rahmen des kantonalen Rechts selbständig.
 
-erheben.
-Art. 100
-Religionsgemeinschaften
-des Privatrechts
+<sup>2</sup> Sie sind berechtigt, von ihren Mitgliedern Steuern nach den für die Gemeinden geltenden Grundsätzen zu erheben.
+
+<sup>3</sup> Den Kirchgemeinden steht das Recht zu, ihre Geistlichen zu wählen und zu entlassen.
+
+<sup>4</sup> Der Kanton hat die Oberaufsicht über die rechtmässige Verwendung der finanziellen Mittel und die Einhaltung der Rechtsordnung.
+
+<sup>5</sup> Er kann durch Gesetz von juristischen Personen eine Kultussteuer erheben.
+
+## Religionsgemeinschaften des Privatrechts
+
+###### Art. 100
 
 Die übrigen Religionsgemeinschaften unterstehen dem Privatrecht.
 
-IX. Änderung der Kantonsverfassung
-Art. 101
-Total- und
-Teilrevision
+# IX. Änderung der Kantonsverfassung
 
-1 Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
-2 Eine
+## Total- und Teilrevision
 
-Teilrevision kann eine einzelne Bestimmung oder mehrere
-sachlich zusammenhängende Bestimmungen umfassen.
+###### Art. 101
 
-3 Das Volk entscheidet aufgrund einer Volksinitiative oder eines Be-
+<sup>1</sup> Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
 
-schlusses des Grossen Rates, ob eine Totalrevision der Verfassung
-einzuleiten sei.
-4 Bei einer Totalrevision kann die Verfassungsvorlage anstelle einer
+<sup>2</sup> Eine Teilrevision kann eine einzelne Bestimmung oder mehrere sachlich zusammenhängende Bestimmungen umfassen.
 
-Variante gemäss Artikel 19 eine oder mehrere Varianten enthalten,
-über die vorgängig oder gleichzeitig gesondert abzustimmen ist.
+<sup>3</sup> Das Volk entscheidet aufgrund einer Volksinitiative oder eines Beschlusses des Grossen Rates, ob eine Totalrevision der Verfassung einzuleiten sei.
 
-25
+<sup>4</sup> Bei einer Totalrevision kann die Verfassungsvorlage anstelle einer Variante gemäss Artikel 19 eine oder mehrere Varianten enthalten, über die vorgängig oder gleichzeitig gesondert abzustimmen ist.
 
-Kantonsverfassungen
+# X. Schlussbestimmungen
 
-131.226
+## Inkrafttreten
 
-X. Schlussbestimmungen
-Art. 102
-Inkrafttreten
+###### Art. 102
 
-1 Diese Verfassung tritt auf den 1. Januar 2004 in Kraft.
-2 Auf diesen Zeitpunkt wird die Verfassung für den Kanton Graubün-
+<sup>1</sup> Diese Verfassung tritt auf den 1. Januar 2004 in Kraft.
 
-den vom 2. Oktober 1892 aufgehoben.
-3 Änderungen der Kantonsverfassung vom 2. Oktober 1892, die zwi-
+<sup>2</sup> Auf diesen Zeitpunkt wird die Verfassung für den Kanton Graubünden vom 2. Oktober 1892 aufgehoben.
 
-schen der Beschlussfassung im Grossen Rat über die Verfassung und
-deren In-Kraft-Treten erfolgen, werden vom Grossen Rat in die neue
-Kantonsverfassung eingefügt. Der entsprechende Beschluss untersteht
-nicht dem Referendum.
-Art. 103
-Beschränkte
-Weitergeltung
-des bisherigen
-Rechts
+<sup>3</sup> Änderungen der Kantonsverfassung vom 2. Oktober 1892, die zwischen der Beschlussfassung im Grossen Rat über die Verfassung und deren In-Kraft-Treten erfolgen, werden vom Grossen Rat in die neue Kantonsverfassung eingefügt. Der entsprechende Beschluss untersteht nicht dem Referendum.
 
-1 Erlasse, die von einer nicht mehr zuständigen Behörde oder in einem
+## Beschränkte Weitergeltung des bisherigen Rechts
 
-nicht mehr zulässigen Verfahren beschlossen worden sind, bleiben in
-Kraft.
-2 Die Änderung dieser Erlasse richtet sich nach dieser Verfassung.
-3 Bis zum In-Kraft-Treten entsprechender gesetzlicher Bestimmungen
+###### Art. 103
 
-gelten folgende Bestimmungen der Verfassung für den Kanton Graubünden vom 2. Oktober 1892 weiter:
-1.
+<sup>1</sup> Erlasse, die von einer nicht mehr zuständigen Behörde oder in einem nicht mehr zulässigen Verfahren beschlossen worden sind, bleiben in Kraft.
 
-Art. 27 Abs. 1 und 2:
-1 Den
+<sup>2</sup> Die Änderung dieser Erlasse richtet sich nach dieser Verfassung.
 
-Departementen wird zur Behandlung aller wichtigen
-Fragen des Erziehungs- bzw. Gesundheitswesens je eine von
-der Regierung gewählte Kommission beigegeben.
+<sup>3</sup>
 
-2 Die Erziehungskommission besteht aus neun, die Sanitäts-
+Bis zum In-Kraft-Treten entsprechender gesetzlicher Bestimmungen gelten folgende Bestimmungen der Verfassung für den Kanton Graubünden vom 2. Oktober 1892 weiter:
 
-kommission aus fünf Mitgliedern. Der jeweilige Departementsvorsteher ist von Amtes wegen Präsident der Kommission. Die übrigen Mitglieder der Kommission werden auf vier
-Jahre gewählt und sind wieder wählbar.
-2.
+- *1.* *Art. 27 Abs. 1 und 2:*
+- <sup>1</sup> Den Departementen wird zur Behandlung aller wichtigen Fragen des Erziehungs- bzw. Gesundheitswesens je eine von der Regierung gewählte Kommission beigegeben.
+- <sup>2</sup> Die Erziehungskommission besteht aus neun, die Sanitätskommission aus fünf Mitgliedern. Der jeweilige Departementsvorsteher ist von Amtes wegen Präsident der Kommission. Die übrigen Mitglieder der Kommission werden auf vier Jahre gewählt und sind wieder wählbar.
+- *2.* *Art. 39 Abs. 4:*
+- Der Kreisrat besteht aus dem Kreispräsidenten, seinem Stellvertreter und, soweit die Kreisverfassung nicht eine andere Zusammensetzung vorsieht, den Präsidenten der Kreisgemeinden.
+- *3.* *Art. 40 Abs. 5 Satz 2 und 3 sowie Abs. 6:*
+- <sup>5</sup> Die Erhebung von Gemeindesteuern ist subsidiär nach billigen und gerechten Grundsätzen zulässig. Die Erhebung einer Quellensteuer und die Besteuerung juristischer Personen für Gewinn und Kapital steht nur dem Kanton zu.
+- <sup>6</sup> Allfällige Progressivsteuern dürfen die Progressionsansätze des jeweiligen kantonalen Steuergesetzes nicht überschreiten. Die Gemeinden sind nicht befugt, vom Kanton für dessen Liegenschaften, Gebäulichkeiten und staatliche Einrichtungen jeder Art Steuern zu erheben.
 
-Art. 39 Abs. 4:
-Der Kreisrat besteht aus dem Kreispräsidenten, seinem Stellvertreter und, soweit die Kreisverfassung nicht eine andere Zusammensetzung vorsieht, den Präsidenten der Kreisgemeinden.
+<sup>4</sup> Bis längstens 31. Dezember 2008 gilt Artikel 38 Absatz 2 der Verfassung für den Kanton Graubünden vom 2. Oktober 1892 weiter:
 
-3.
+Sie sind berechtigt, ihre politischen und administrativen Angelegenheiten durch allgemein verbindliche Verordnungen zu regeln, und zur Deckung ihrer Verwaltungsausgaben nach billigen und gerechten Grundsätzen Kreissteuern zu erheben. Die Erhebung einer Quellensteuer steht nur dem Kanton zu. Allfällige Progressivsteuern dürfen die Ansätze des jeweiligen kantonalen Steuergesetzes nicht überschreiten.
 
-Art. 40 Abs. 5 Satz 2 und 3 sowie Abs. 6:
-5 Die Erhebung von Gemeindesteuern ist subsidiär nach billi-
+## Anpassung der Gesetzgebung
 
-gen und gerechten Grundsätzen zulässig. Die Erhebung einer
-Quellensteuer und die Besteuerung juristischer Personen für
-Gewinn und Kapital steht nur dem Kanton zu.
-6 Allfällige Progressivsteuern dürfen die Progressionsansätze
+###### Art. 104
 
-des jeweiligen kantonalen Steuergesetzes nicht überschreiten.
-Die Gemeinden sind nicht befugt, vom Kanton für dessen Lie26
+<sup>1</sup> Ist nach dieser Verfassung neues Recht zu erlassen oder bestehendes Recht zu ändern, so hat dies ohne Verzug zu geschehen.
 
-131.226
+<sup>2</sup> Die Regierung unterbreitet dem Grossen Rat innert drei Jahren ab In‑Kraft-Treten dieser Verfassung Vorschläge für die erforderliche Anpassung der Gesetzgebung.
 
-Graubünden
+## Behörden und Gerichte
 
-genschaften, Gebäulichkeiten und staatliche Einrichtungen jeder Art Steuern zu erheben.
-4 Bis längstens 31. Dezember 2008 gilt Artikel 38 Absatz 2 der Ver-
+###### Art. 105
 
-fassung für den Kanton Graubünden vom 2. Oktober 1892 weiter:
-Sie sind berechtigt, ihre politischen und administrativen Angelegenheiten durch allgemein verbindliche Verordnungen zu regeln, und zur
-Deckung ihrer Verwaltungsausgaben nach billigen und gerechten
-Grundsätzen Kreissteuern zu erheben. Die Erhebung einer Quellensteuer steht nur dem Kanton zu. Allfällige Progressivsteuern dürfen die
-Ansätze des jeweiligen kantonalen Steuergesetzes nicht überschreiten.
-Art. 104
-Anpassung der
-Gesetzgebung
+<sup>1</sup>
 
-1 Ist nach dieser Verfassung neues Recht zu erlassen oder bestehendes
+Die Mitglieder der Behörden und Gerichte bleiben unter Vorbehalt der folgenden Ausnahmen bis zum Ablauf der Amtsperiode nach bisherigem Recht im Amt:
 
-Recht zu ändern, so hat dies ohne Verzug zu geschehen.
-2 Die Regierung unterbreitet dem Grossen Rat innert drei Jahren ab
+- 1. Die Amtsdauer der Mitglieder des Grossen Rates und deren Stellvertreterinnen und Stellvertreter wird bis 31. Juli 2006 verlängert.
+- 2. Die Amtsdauer der Kreispräsidentinnen und Kreispräsidenten sowie deren Stellvertreterinnen und Stellvertreter wird bis 31. Juli 2006 verlängert.
+- 3. Die Amtsdauer der bündnerischen Mitglieder des Ständerates wird bis 25. November 2007 verlängert.
 
-In-Kraft-Treten dieser Verfassung Vorschläge für die erforderliche
-Anpassung der Gesetzgebung.
-Art. 105
-Behörden und
-Gerichte
+<sup>2</sup> Für Neuwahlen und Ersatzwahlen gelten die Bestimmungen dieser Verfassung.
 
-1 Die Mitglieder der Behörden und Gerichte bleiben unter Vorbehalt
+<sup>3</sup> Vollamtliche Mitglieder einer richterlichen Behörde bedürfen bis zum Erlass entsprechender gesetzlicher Bestimmungen der Bewilligung der Justizkommission des Grossen Rates für jegliches Ausüben einer Nebenbeschäftigung. Diese Tätigkeiten dürfen die uneingeschränkte Erfüllung der Amtspflichten, die Unabhängigkeit und das Ansehen des Gerichts nicht beeinträchtigen. Die Justizkommission kann eine angemessene Reduktion des Arbeitsumfanges oder eine Abgabepflicht der für die Ausübung der Nebenbeschäftigung bezogenen Entschädigung festlegen. Die Bestimmungen für vollamtliche Mitglieder einer richterlichen Behörde bleiben anwendbar.
 
-der folgenden Ausnahmen bis zum Ablauf der Amtsperiode nach bisherigem Recht im Amt:
-1.
+<sup>4</sup> Für das verfassungsgerichtliche Verfahren sind bis zum Erlass entsprechender gesetzlicher Bestimmungen die Vorschriften über das Verwaltungsgerichtsverfahren sinngemäss anwendbar.
 
-Die Amtsdauer der Mitglieder des Grossen Rates und deren
-Stellvertreterinnen und Stellvertreter wird bis 31. Juli 2006
-verlängert.
+## Politische Rechte
 
-2.
+###### Art. 106
 
-Die Amtsdauer der Kreispräsidentinnen und Kreispräsidenten
-sowie deren Stellvertreterinnen und Stellvertreter wird bis
-31. Juli 2006 verlängert.
+<sup>1</sup> Das Zustandekommen und die Gültigkeit von Volksinitiativen und Referenden, die vor der Annahme dieser Verfassung bei der Standeskanzlei angemeldet worden sind, werden nach bisherigem Recht beurteilt.
 
-3.
+<sup>2</sup> Die bei In-Kraft-Treten dieser Verfassung vom Grossen Rat verabschiedeten Vorlagen unterstehen der Volksabstimmung nach bisherigem Recht.
 
-Die Amtsdauer der bündnerischen Mitglieder des Ständerates
-wird bis 25. November 2007 verlängert.
+<sup>3</sup> Volksinitiativen auf Teilrevision der bisherigen Verfassung, die bis zur Annahme der neuen Verfassung eingereicht werden, wandelt der Grosse Rat in Vorlagen zur Teilrevision der neuen Verfassung um.
 
-2 Für Neuwahlen und Ersatzwahlen gelten die Bestimmungen dieser
+## Regionalverbände
 
-Verfassung.
-3 Vollamtliche
+###### Art. 107
 
-Mitglieder einer richterlichen Behörde bedürfen bis
-zum Erlass entsprechender gesetzlicher Bestimmungen der Bewilligung der Justizkommission des Grossen Rates für jegliches Ausüben
-einer Nebenbeschäftigung. Diese Tätigkeiten dürfen die uneingeschränkte Erfüllung der Amtspflichten, die Unabhängigkeit und das
-Ansehen des Gerichts nicht beeinträchtigen. Die Justizkommission
-kann eine angemessene Reduktion des Arbeitsumfanges oder eine
-Abgabepflicht der für die Ausübung der Nebenbeschäftigung bezogenen Entschädigung festlegen. Die Bestimmungen für vollamtliche
-Mitglieder einer richterlichen Behörde bleiben anwendbar.
+<sup>1</sup> Regionale Organisationen der interkommunalen Zusammenarbeit, die beim In-Kraft-Treten der neuen Verfassung noch keine Regionalverbände im Sinne der Verfassung sind, werden bis 31. Dezember 2006 wie Regionalverbände behandelt.
 
-27
+<sup>2</sup> Dem Vorstand der Regionalverbände obliegt es, den zuständigen Organen und Gemeinden bis 31. Dezember 2004 Vorschläge für die künftige Ausgestaltung eines Regionalverbandes zu unterbreiten.
 
-Kantonsverfassungen
+## Kreise, Bezirke, Regionalverbände
 
-131.226
+###### Art. 108[^32]
 
-4 Für das verfassungsgerichtliche Verfahren sind bis zum Erlass ent-
+<sup>1</sup> Kreise, welche von Gemeinden delegierte Aufgaben wahrnehmen, bestehen bis zwei Jahre nach Inkrafttreten der Einteilung des Kantons in Regionen als Körperschaften des kantonalen öffentlichen Rechts weiter. Die Amtsdauer der Präsidentinnen und Präsidenten sowie deren Stellvertreterinnen und Stellvertreter der übrigen Kreise verlängert sich bis zum Aufhebungszeitpunkt.
 
-sprechender gesetzlicher Bestimmungen die Vorschriften über das
-Verwaltungsgerichtsverfahren sinngemäss anwendbar.
-Art. 106
-Politische Rechte 1 Das Zustandekommen und die Gültigkeit von Volksinitiativen und
+<sup>2</sup> Bis Ende 2016 bilden die Bezirke Gerichtssprengel für die Zivil- und Strafgerichtsbarkeit. Deren Rechtsstellung richtet sich nach dem Gesetz.
 
-Referenden, die vor der Annahme dieser Verfassung bei der Standeskanzlei angemeldet worden sind, werden nach bisherigem Recht
-beurteilt.
-2 Die bei In-Kraft-Treten dieser Verfassung vom Grossen Rat verab-
+<sup>3</sup> Ab Inkrafttreten der Einteilung des Kantons in Regionen dürfen den Kreisen und Regionalverbänden keine Aufgaben mehr zugewiesen werden.
 
-schiedeten Vorlagen unterstehen der Volksabstimmung nach bisherigem Recht.
-3 Volksinitiativen auf Teilrevision der bisherigen Verfassung, die bis
+<sup>4</sup> Die Staatshaftung für sowie die Aufsicht über die Kreise, Bezirke und Regionalverbände sind für die gesamte Dauer ihres Bestehens in dem Masse gewährleistet, wie dies die Verfassung des Kantons Graubünden vom 18. Mai 2003/14. September 2003 vorsah.
 
-zur Annahme der neuen Verfassung eingereicht werden, wandelt der
-Grosse Rat in Vorlagen zur Teilrevision der neuen Verfassung um.
-Art. 107
-Regionalverbände
+# Sachregister
 
-1 Regionale
-
-Organisationen der interkommunalen Zusammenarbeit,
-die beim In-Kraft-Treten der neuen Verfassung noch keine Regionalverbände im Sinne der Verfassung sind, werden bis 31. Dezember
-2006 wie Regionalverbände behandelt.
-
-2 Dem
-
-Vorstand der Regionalverbände obliegt es, den zuständigen
-Organen und Gemeinden bis 31. Dezember 2004 Vorschläge für die
-künftige Ausgestaltung eines Regionalverbandes zu unterbreiten.
-Art. 10831
-
-Kreise, Bezirke,
-Regionalverbände
-
-1 Kreise, welche von Gemeinden delegierte Aufgaben wahrnehmen,
-
-bestehen bis zwei Jahre nach Inkrafttreten der Einteilung des Kantons
-in Regionen als Körperschaften des kantonalen öffentlichen Rechts
-weiter. Die Amtsdauer der Präsidentinnen und Präsidenten sowie
-deren Stellvertreterinnen und Stellvertreter der übrigen Kreise verlängert sich bis zum Aufhebungszeitpunkt.
-2 Bis Ende 2016 bilden die Bezirke Gerichtssprengel für die Zivil- und
-
-Strafgerichtsbarkeit. Deren Rechtsstellung richtet sich nach dem
-Gesetz.
-3 Ab Inkrafttreten der Einteilung des Kantons in Regionen dürfen den
-
-Kreisen und Regionalverbänden keine Aufgaben mehr zugewiesen
-werden.
-
-31
-
-28
-
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. März 2014,
-Abs. 2–4 seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827
-Art. 1 Ziff. 4 3931).
-
-Graubünden
-
-131.226
-4 Die Staatshaftung für sowie die Aufsicht über die Kreise, Bezirke
-
-und Regionalverbände sind für die gesamte Dauer ihres Bestehens in
-dem Masse gewährleistet, wie dies die Verfassung des Kantons Graubünden vom 18. Mai 2003/14. September 2003 vorsah.
-
-29
-
-Kantonsverfassungen
-
-131.226
-
-Sachregister
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
-Abstimmungen s. Volksabstimmungen
+
+**<sup>Abstimmungen</sup>**<sup>s. Volksabsti</sup><sup>m</sup><sup>mungen</sup>
+
 Alter
-– als Voraussetzung von Stimm- und
-Wahlrecht 9
+
+- – als Voraussetzung von Stimm- und Wahlrecht 9
+
 Amt
-– Amtsdauer
-– Grosser Rat 23, 105
-– Kreispräsidenten 105
-– Präsident und Vizepräsident der
-Regierung 39 ,40
-– Regierung 23, 39
-– Richterliche Behörden 23, 105
-– Ständerat 23, 105
-– Amtsenthebung 21
-– Amtsinhaber. Wahl durch Grossen
-Rat 36
-– Amtspflichten der richterlichen
-Behörden 105
-– Amtsträger. Wahl durch die
-Stimmberechtigten 11
-– Einstellung im Amt 21
-– Unvereinbarkeit von Ämtern 22
-– Verantwortung 24, 26
-– Wählbarkeit 9
-Anstalten. Selbständige
-– Haftung 26
-Aufsicht (Oberaufsicht)
-– Aufsichtsbehörde. Unvereinbarkeit 22
-– des Grossen Rates
-– Aufsichtsinstanz. oberste 30
-– Finanzaufsicht 97
-– Rechtspflege 52
-– Regierung 33
-– des Kantons
-– Gewässer 83
-– Kirchgemeinden 99
-– des Kantonsgerichts
-– Zivil- und Strafrechtspflege 52
-– der Regierung
-– Träger öffentlicher Aufgaben 47,
-50
-– Gemeinden 67
-– Regionanen 74
+
+- – Amtsdauer
+  - – Grosser Rat 23, 105
+  - – Kreispräsidenten 105
+  - – Präsident und Vizepräsident der <br> Regierung 39 ,40
+  - – Regierung 23, 39
+  - – Richterliche Behörden 23, 105
+  - – Ständerat 23, 105
+- – Amtsenthebung 21
+- – Amtsinhaber. Wahl durch Grossen Rat 36
+- – Amtspflichten der richterlichen Behörden 105
+- – Amtsträger. Wahl durch die <br> Stimmberechtigten 11
+- – Einstellung im Amt 21
+- – Unvereinbarkeit von Ämtern 22
+- – Verantwortung 24, 26
+- – Wählbarkeit 9
+
+**Anstalten**. Selbständige
+
+- – Haftung 26
+
+**Aufsicht** (Oberaufsicht)
+
+- – Aufsichtsbehörde. Unvereinbarkeit 22
+- – des Grossen Rates
+  - – Aufsichtsinstanz. oberste 30
+  - – Finanzaufsicht 97
+  - – Rechtspflege 52
+  - – Regierung 33
+- – des Kantons
+  - – Gewässer 83
+  - – Kirchgemeinden 99
+- – des Kantonsgerichts
+  - – Zivil- und Strafrechtspflege 52
+- – der Regierung
+  - – Träger öffentlicher Aufgaben 47, 50
+  - – Gemeinden 67
+  - – Regionanen 74
+
 Ausbildung s. Bildung
+
 Ausgaben
-– Finanzreferendum
-– fakultatives 17
-– obligatorisches 16
-– Kompetenz des Grossen Rates 35
-– Verwaltungsausgaben der Kreise 103
 
-Ausserordentliche Lagen 48
+- – Finanzreferendum
+  - – fakultatives 17
+  - – obligatorisches 16
+- – Kompetenz des Grossen Rates 35
+- – Verwaltungsausgaben der Kreise 103
+
+**Ausserordentliche Lagen**48
+
 Begnadigung 37
+
 Behörden
-– Amtsenthebung 21
-– Gemeindebehörden s. Gemeinden
-– Gesetzgebende 30
-– Grosser Rat 11, 14, 16, 18, 19, 21–25,
-27–37, 30, 42, 44, 46–52, 58, 59, 68,
-97, 101, 102, 104–106
-– Information 25
-– Justiz s. Gerichte
-– Kollegialbehörde 38
-– legislative Gewalt des Volks 10, 11,
-12–15, 16–18
-– Organisation und Aufgaben 31
-– Regierung 21–25, 33–34, 36, 38–50,
-58, 59, 74, 103, 104
-– Richterliche 51, 56
-– Treu und Glauben 5
-– Unvereinbarkeiten 22
-– Verantwortung 24, 26
-– Wählbarkeit 21
-– Zusammenarbeit 4
-– Zuständigkeit 103
+
+- – Amtsenthebung 21
+- – Gemeindebehörden s. Gemeinden
+- – Gesetzgebende 30
+- – Grosser Rat 11, 14, 16, 18, 19, 21–25, 27–37, 30, 42, 44, 46–52, 58, 59, 68, 97, 101, 102, 104–106
+- – Information 25
+- – Justiz s. Gerichte
+- – Kollegialbehörde 38
+- – legislative Gewalt des Volks 10, 11, 12–15, 16–18
+- – Organisation und Aufgaben 31
+- – Regierung 21–25, 33–34, 36, 38–50, 58, 59, 74, 103, 104
+- – Richterliche 51, 56
+- – Treu und Glauben 5
+- – Unvereinbarkeiten 22
+- – Verantwortung 24, 26
+- – Wählbarkeit 21
+- – Zusammenarbeit 4
+- – Zuständigkeit 103
+
 Berichterstattung
-– des Kantons- und Verwaltungsgerichts 51a1
-– der Regierung 47
+
+- – des Kantons- und Verwaltungsgerichts 51*a*<sup>1</sup>
+- – der Regierung 47
+
 Berufsgeheimnis 28
-Beschlüsse
-– als Gegenstand einer Initiative 12, 13
-– als Gegenstand eines Referendums
-16–19
-– Bundesbeschlüsse und Bundesgesetze
-58
-– des Grossen Rates 34, 35, 42, 44, 101,
-102
-– der Regierung 38, 48
-– Finanzbeschlüsse 35, 93
-– Weitergeltung des bisherigen Rechts
-103
+
+**Beschlüsse**
+
+- – als Gegenstand einer Initiative 12, 13
+- – als Gegenstand eines Referendums 16–19
+- – Bundesbeschlüsse und Bundesgesetze 58
+- – des Grossen Rates 34, 35, 42, 44, 101, 102
+- – der Regierung 38, 48
+- – Finanzbeschlüsse 35, 93
+- – Weitergeltung des bisherigen Rechts 103
+
 Beschwerde
-– gegen Entscheide der Behörden 55
-– gegen den Entscheid der Ungültigkeit
-einer Volksinitiative 14
+
+- – gegen Entscheide der Behörden 55
+- – gegen den Entscheid der Ungültigkeit einer Volksinitiative 14
+
 Bezirke 108
-Bildung 89
-Budget
-– des Kantons- und Verwaltungsgerichts 51a1
 
-Graubünden
+**Bildung**89
 
-– Fehlende Referendumsfähigkeit 17
-– Festsetzung durch Grossen Rat 35
-– Verabschiedung durch Regierung 46
+**Budget**
+
+- – des Kantons- und Verwaltungsgerichts 51*a*<sup>1</sup>
+- – Fehlende Referendumsfähigkeit 17
+- – Festsetzung durch Grossen Rat 35
+- – Verabschiedung durch Regierung 46
+
 Bund
-– Verhältnis zum Bund 2
-– Bundesgericht
-– Unvereinbarkeiten 22
-– Bundesrecht
-– Vollzug im Umweltschutz sowie
-Natur- und Heimatschutz 81
-– Vorrang 55
-– Bundesverfassung 7, 8
-– Bundesversammlung
-– Einreichung der Standesinitiative
-12, 59
-– Unvereinbarkeiten 22
-– Mitwirkungsrechte auf Bundesebene
-– Ständeratswahl 57
-– Kantonsreferendum 58
-– Standesinitiative 59
-– Verkehr mit dem Bund 47
+
+- – Verhältnis zum Bund 2
+- – Bundesgericht
+  - – Unvereinbarkeiten 22
+- – Bundesrecht
+  - – Vollzug im Umweltschutz sowie Natur- und Heimatschutz 81
+  - – Vorrang 55
+- – Bundesverfassung 7, 8
+- – Bundesversammlung
+  - – Einreichung der Standesinitiative 12, 59
+  - – Unvereinbarkeiten 22
+- – Mitwirkungsrechte auf Bundesebene
+  - – Ständeratswahl 57
+  - – Kantonsreferendum 58
+  - – Standesinitiative 59
+- – Verkehr mit dem Bund 47
+
 Bürgergemeinden 60, 61
-Delegation, von Rechtsetzungsbefugnissen 503
+
+Delegation, von Rechtsetzungsbefugnissen 50<sup>3</sup>
+
 Departemente 49
-Einteilung des Kantonsgebietes 68
-Energie 82
+
+**Einteilung des Kantonsgebietes**68
+
+Energie 82, 83*a*
+
 Erziehung
-– Allgemeines s. Bildung
-– Erziehungskommission
-– Wahl 103
-Familie 88
-Finanzausgleich 96
-Finanzordnung 93–97
-Finanzplan
-– Kompetenzen des Grossen Rats 34, 35
-– Kompetenzen der Regierung 34, 46
-Finanzreferendum
-– fakultatives 17
-– obligatorisches 16
-Forschung 90
-Freiheit Präambel
-– freiheitlicher Rechtsstaat 1
-Gegenvorschlag 16
-Geistliche Wahl 99
+
+- – Allgemeines s. Bildung
+- – Erziehungskommission
+  - – Wahl 103
+
+**Familie** 88
+
+**Finanzausgleich**96
+
+**Finanzordnung**93–97
+
+**Finanzplan**
+
+- – Kompetenzen des Grossen Rats 34, 35
+- – Kompetenzen der Regierung 34, 46
+
+**Finanzreferendum**
+
+- – fakultatives 17
+- – obligatorisches 16
+
+**Forschung**90
+
+**Freiheit**Präambel
+
+- – freiheitlicher Rechtsstaat 1
+
+**Gegenvorschlag** 16
+
+**Geistliche** Wahl 99
+
 Gemeinden
-– Bürgergemeinden 61
-– Aufgaben
-– Allgemeines 75, 76
-– Bildung, Kultur und Forschung,
-Freizeitgestaltung und Sport 89–91
 
-131.226
-– Raumplanung, Umwelt, Energie,
-Verkehr und Telekommunikation
-80–83
-– Sicherheit, Öffentliche Ordnung
-79
-– Soziales, Gesundheit, Integration
-und Familie 88
-– Sprachen 3
-– Steuerkompetenzen 94, 103
-– Wirtschaftspolitik 84, 85
-– Aufgabenübertragung an Regionen 74
-– Aufgabenverteilung mit Kanton 31
-– Aufsicht 67
-– Finanzausgleich 96
-– Gemeindeautonomie 55, 65
-– Initiativrecht 12
-– Interkommunale Zusammenarbeit 62–
-64, 67
-– Interkommunale Doppelbesteuerung
-95
-– Kirchgemeinden 98, 99
-– Organe 66
-– Gemeindebehörden 11, 66
-– Gemeindeparlament 66
-– Gemeindeversammlung 10, 66
-– Gemeindevorstand 66
-– Politische Gemeinden 60
-– Referendumsrecht 17
-– Regionalverbände und -korporationen
-74, 107
-– Staatshaftung 26
-– Stellung und Organisation 65–67
-– Stimm- und Wahlrecht für Ausländerinnen und Ausländer 94
-– Zusammenschluss 63, 64
+- – Bürgergemeinden 61
+- – Aufgaben
+  - – Allgemeines 75, 76
+  - – Bildung, Kultur und Forschung, Freizeitgestaltung und Sport 89–91
+  - – Raumplanung, Umwelt, Energie, Verkehr und Telekommunikation 80–83
+  - – Sicherheit, Öffentliche Ordnung 79
+  - – Soziales, Gesundheit, Integration und Familie 88
+  - – Sprachen 3
+  - – Steuerkompetenzen 94, 103
+  - – Wirtschaftspolitik 84, 85
+- – Aufgabenübertragung an Regionen 74
+- – Aufgabenverteilung mit Kanton 31
+- – Aufsicht 67
+- – Finanzausgleich 96
+- – Gemeindeautonomie 55, 65
+- – Initiativrecht 12
+- – Interkommunale Zusammenarbeit 62–64, 67
+- – Interkommunale Doppelbesteuerung 95
+- – Kirchgemeinden 98, 99
+- – Organe 66
+  - – Gemeindebehörden 11, 66
+  - – Gemeindeparlament 66
+  - – Gemeindeversammlung 10, 66
+  - – Gemeindevorstand 66
+- – Politische Gemeinden 60
+- – Referendumsrecht 17
+- – Regionalverbände und -korporationen 74, 107
+- – Staatshaftung 26
+- – Stellung und Organisation 65–67
+- – Stimm- und Wahlrecht für Ausländerinnen und Ausländer 9<sup>4</sup>
+- – Zusammenschluss 63, 64
+
 Gerichte
-– Amtsdauer 23, 105
-– Amtsenthebung 213
-– Regionalgericht
-– Wahl 11
-– Zivil- und Strafgerichtsbarkeit 54,
-71
-– Budgetentwurf 51a
-– Gerichtsbarkeit 54, 55
-– Gerichtssprengel 71
-– Gewaltenteilung und Gewaltenhemmung 4
-– Information 25
-– Jahresbericht 51a
-– Kantonsgericht
-– Aufsicht durch Grossen Rat 33, 52
-– Justizaufsicht 52
-– Wahl 36
-– Zivil- und Strafgerichtsbarkeit 54
-– Öffentlichkeit der Verhandlungen 53
-– Organisation der Gerichte, Justizverwaltung 312, 51
-– Rechnung 51a
 
-31
+- – Amtsdauer 23, 105
+- – Amtsenthebung 21<sup>3</sup>
+- – Regionalgericht
+  - – Wahl 11
+  - – Zivil- und Strafgerichtsbarkeit 54, 71
+- – Budgetentwurf 51*a*
+- – Gerichtsbarkeit 54, 55
+- – Gerichtssprengel 71
+- – Gewaltenteilung und Gewalten-hemmung 4
+- – Information 25
+- – Jahresbericht 51*a*
+- – Kantonsgericht
+  - – Aufsicht durch Grossen Rat 33, 52
+  - – Justizaufsicht 52
+  - – Wahl 36
+  - – Zivil- und Strafgerichtsbarkeit 54
+- – Öffentlichkeit der Verhandlungen 53
+- – Organisation der Gerichte, Justizverwaltung 31<sup>2</sup>, 51
+- – Rechnung 51*a*
+- – Unabhängigkeit und Unparteilichkeit 51
+- – Unvereinbarkeiten 22
+- – Verwaltungsgericht
+  - – Aufsicht durch Grossen Rat 33, 52
+  - – Gültigkeit von Initiativen 14
+  - – Finanzen 51*a*<sup>1</sup>
+  - – Mitwirkung im Grossen Rat 51*a*<sup>2</sup>
+  - – Rechtsetzung 51*a*<sup>3</sup>
+  - – Verfassungs- und Verwaltungsgerichtsbarkeit 55
+  - – Wahl 36
+- – Wählbarkeit 21
+- – Wahl der Mitglieder des/der
+  - – Regionalgerichte 11
+  - – Kantons- und Verwaltungsgerichts 36
+- – weitere richterliche sowie aussergerichtliche Behörden 56
 
-131.226
-– Unabhängigkeit und Unparteilichkeit
-51
-– Unvereinbarkeiten 22
-– Verwaltungsgericht
-– Aufsicht durch Grossen Rat 33, 52
-– Gültigkeit von Initiativen 14
-– Finanzen 51a1
-– Mitwirkung im Grossen Rat 51a2
-– Rechtsetzung 51a3
-– Verfassungs- und Verwaltungsgerichtsbarkeit 55
-– Wahl 36
-– Wählbarkeit 21
-– Wahl der Mitglieder des/der
-– Regionalgerichte 11
-– Kantons- und Verwaltungsgerichts
-36
-– weitere richterliche sowie aussergerichtliche Behörden 56
-Gesetze
-– befristete Gültigkeit und Wirksamkeit
-31
-– Bundesgesetze
-– Kantonsreferendum 58
-– Dringlichkeitsrecht 18
-– Entwürfe 44
-– Ermächtigung zum Verordnungsrecht
-32
-– Gegenvorschlag 16
-– Gesetzgebung des Grossen Rats 30,
-31, 104
-– Rechtsstaat 1, 5, 33
-– Verletzung 55
-– Volksinitiative und Referendum 12–
-19
-– Vollzug durch Regierung 42
-– Gegenstand:
-– Abgaben 31
-– Aufgabenverteilung zwischen
-Kanton und Gemeinde 31, 76
-– Aufsicht
-– Gemeinden 67
-– Regionen 74
-– Auskunfts- und Einsichtsrechte 28
-– Ausserordentliche Lagen 48
-– Begnadigungsgesuche 37
-– Regionen. Rechtsstellung 71
-– Bürgergemeinden 61
-– Finanzausgleich 96
-– Gemeindeorgane 66
-– Gerichtsbehörden 56
-– Grundrechtsbeschränkungen 31
-– Immunität 24
-– Interessenvertretung 41
-– Interkommunale Zusammenarbeit
-62
-– Monopole und Regale 85
-– Nebenbeschäftigungen von Richtern 51, 105
+**Gesetze**
 
-32
+- – befristete Gültigkeit und Wirksamkeit 31
+- – Bundesgesetze
+  - – Kantonsreferendum 58
+- – Dringlichkeitsrecht 18
+- – Entwürfe 44
+- – Ermächtigung zum Verordnungsrecht 32
+- – Gegenvorschlag 16
+- – Gesetzgebung des Grossen Rats 30, 31, 104
+- – Rechtsstaat 1, 5, 33
+- – Verletzung 55
+- – Volksinitiative und Referendum 12–19
+- – Vollzug durch Regierung 42
+- –
+  Gegenstand:
+  - – Abgaben 31
+  - – Aufgabenverteilung zwischen <br> Kanton und Gemeinde 31, 76
+  - – Aufsicht
+    - – Gemeinden 67
+    - – Regionen 74
+  - – Auskunfts- und Einsichtsrechte 28
+  - – Ausserordentliche Lagen 48
+  - – Begnadigungsgesuche 37
+  - – Regionen. Rechtsstellung 71
+  - – Bürgergemeinden 61
+  - – Finanzausgleich 96
+  - – Gemeindeorgane 66
+  - – Gerichtsbehörden 56
+  - – Grundrechtsbeschränkungen 31
+  - – Immunität 24
+  - – Interessenvertretung 41
+  - – Interkommunale Zusammenarbeit 62
+  - – Monopole und Regale 85
+  - – Nebenbeschäftigungen von Richtern 51, 105
+  - – Öffentlichkeit von Gerichtsverhandlungen. Ausnahmen 53
+  - – Organisation und Aufgaben der <br> Behörden und Gerichte 31
+  - – Religionsgemeinschaften. <br> Anerkennung 98
+  - – staatliche Leistungen 31
+  - – Staatshaftung. Ausnahmen 26
+  - – Stellvertretung im Grossen Rat 27
+  - – Steuergesetzgebung 35, 94, 99
+  - – Stimm- und Wahlrecht der Auslandschweizer 9
+  - – Übergangsbestimmungen 103
+  - – Übertragung von Aufgaben 31
+  - – Unvereinbarkeit 22
+  - – Verwaltungsgerichtsbarkeit 55
+  - – Wahlbefugnisse für Behörden 11, 36
+  - – Wählbarkeits- und Anstellungsvoraussetzungen für das Staatspersonal 21
+  - – Zusammenschluss von Gemeinden 63
 
-Kantonsverfassungen
+**Gesundheitswesen** 87
 
-– Öffentlichkeit von Gerichtsverhandlungen. Ausnahmen 53
-– Organisation und Aufgaben der
-Behörden und Gerichte 31
-– Religionsgemeinschaften.
-Anerkennung 98
-– staatliche Leistungen 31
-– Staatshaftung. Ausnahmen 26
-– Stellvertretung im Grossen Rat 27
-– Steuergesetzgebung 35, 94, 99
-– Stimm- und Wahlrecht der Auslandschweizer 9
-– Übergangsbestimmungen 103
-– Übertragung von Aufgaben 31
-– Unvereinbarkeit 22
-– Verwaltungsgerichtsbarkeit 55
-– Wahlbefugnisse für Behörden 11,
-36
-– Wählbarkeits- und Anstellungsvoraussetzungen für das Staatspersonal 21
-– Zusammenschluss von Gemeinden
-63
-Gesundheitswesen 87
-– Integration 86
-– Kommission 103
-Gewaltenteilung und Gewaltenhemmung 4
-Gewässer
-– Aufsicht 83
-– Versorgung 82
-Gleichstellung
-– Benachteiligte wegen einer Behinderung oder einer Krankheit 86
-– Chancengleichheit 75
-– soziale und berufliche Eingliederung
-86
-– von Frau und Mann 75
-Grosser Rat
-– Amtsdauer 23, 105
-– Aufsicht und Oberaufsicht 33, 51, 52
-– Begnadigungsgesuche 37
-– Beschlüsse
-– Dringlichkeit 18
-– Kantonsverfassung 101, 102
-– dem Referendum unterstellt 16–19
-– über Volksinitiativen 14, 15
-– Vollzug 42
-– Budget und Staatsrechnung 46
-– Finanzen 35
-– Aufsicht 97
-– Gegenvorschlag 15, 16
-– Genehmigung durch Grossen Rat
-– Ausserordentliche Lagen 48
-– Gesetzgebung 31, 32
-– Haftung 26
-– Immunität 24
-– Kantonsreferendum 58
+- – Integration 86
+- – Kommission 103
 
-Graubünden
+**Gewaltenteilung und Gewalten-hemmung** 4
 
-–
-–
-–
-–
-–
+**Gewässer**
 
-Kommissionen 36
-Kompetenzen und Aufgaben 30
-Mitwirkung der Regierung 44
-Öffentlichkeit der Sitzungen 29
-politischen Ziele und Leitsätze,
-Planung 34
-– Rechtsetzungsbefugnisse 31, 32
-– Standesinitiative 59
-– Stellung der Ratsmitglieder 28
-– Teilnahme der Präsidenten von
-Kantons- und Verwaltungsgericht an
-den Sitzungen 51a2
-– Unvereinbarkeiten 22
-– Verteilung der Sitze 27
-– Wahl des Grossen Rates 11
-– Wahl durch Grossen Rat 36, 40
-– Wählbarkeit 21
-– Zusammensetzung 27
+- – Aufsicht 83
+- – Versorgung 82
+
+**Gleichste****l****lung**
+
+- – Benachteiligte wegen einer Behinderung oder einer Krankheit 86
+- – Chancengleichheit 75
+- – soziale und berufliche Eingliederung 86
+- – von Frau und Mann 75
+
+**Grosser****Rat**
+
+- – Amtsdauer 23, 105
+- – Aufsicht und Oberaufsicht 33, 51, 52
+- – Begnadigungsgesuche 37
+- – Beschlüsse
+  - – Dringlichkeit 18
+  - – Kantonsverfassung 101, 102
+  - – dem Referendum unterstellt 16–19
+  - – über Volksinitiativen 14, 15
+  - – Vollzug 42
+- – Budget und Staatsrechnung 46
+- – Finanzen 35
+  - – Aufsicht 97
+- – Gegenvorschlag 15, 16
+- – Genehmigung durch Grossen Rat
+  - – Ausserordentliche Lagen 48
+- – Gesetzgebung 31, 32
+- – Haftung 26
+- – Immunität 24
+- – Kantonsreferendum 58
+- – Kommissionen 36
+- – Kompetenzen und Aufgaben 30
+- – Mitwirkung der Regierung 44
+- – Öffentlichkeit der Sitzungen 29
+- – politischen Ziele und Leitsätze, Planung 34
+- – Rechtsetzungsbefugnisse 31, 32
+- – Standesinitiative 59
+- – Stellung der Ratsmitglieder 28
+- – Teilnahme der Präsidenten von Kantons- und Verwaltungsgericht an den Sitzungen 51*a*<sup>2</sup>
+- – Unvereinbarkeiten 22
+- – Verteilung der Sitze 27
+- – Wahl des Grossen Rates 11
+- – Wahl durch Grossen Rat 36, 40
+- – Wählbarkeit 21
+- – Zusammensetzung 27
+
 Humanitäre Hilfe 92
+
 Initiative
-– Private 75
-– Standesinitiative 59
-– Volksinitiative 12–15
-– Form 13
-– Gegenstand 12, 101
-– Ungültigkeit 14, 106
-– Verfahren 15, 16
-Justiz Aufsicht 33, 51a
+
+- – Private 75
+- – Standesinitiative 59
+- – Volksinitiative 12–15
+  - – Form 13
+  - – Gegenstand 12, 101
+  - – Ungültigkeit 14, 106
+  - – Verfahren 15, 16
+
+**Justiz** Aufsicht 33, 51*a*
+
 Kanton
-– Allgemein 1, 21, 22, 30
-– Aufgaben
-– Allgemeines 75, 76, 77
-– Bildung 89
-– Familie 88
-– Freizeitgestaltung und Sport 91
-– Gesundheitswesen 87
-– Gewässer 83
-– Infrastruktur 82
-– Integration 86
-– Kultur und Forschung 90
-– Natur- und Heimatschutz 81
-– Öffentliche Ordnung und Sicherheit 79
-– Parteienförderung 20
-– Raumplanung 80
-– Regalrechte 85
-– Sprachen 3
-– Umweltschutz 81
-– Wirtschaftspolitik 84
-– Aufgabenverteilung zwischen Kanton
-und Gemeinden 31, 64
-– Beziehungen mit anderen Kantonen,
-dem Bund und mit benachbarten Ländern 2
-– grenzüberschreitende Zusammenarbeit 92
-– Finanzausgleich 96
-– Interessenvertretung 41
 
-131.226
-– Interkantonale und internationale
-Verträge 16, 17, 32, 45
-– Kantonales Recht 43, 60, 65, 74, 99
-– Kantonale Verwaltung 49, 50
-– Kantonsgebiet
-– Einteilung 68
-– Wahlkreis 39, 57
-– Kantonsgericht
-– Aufsicht durch Grossen Rat 33, 52
-– Finanzen 51a1
-– Justizaufsicht 52
-– Mitwirkung im Grossen Rat 51a2
-– Rechtsetzungskompetenzen 51a3
-– Wahl 36
-– Zivil- und Strafgerichtsbarkeit 54
-– Kantonsreferendum 58
-– Kantonsverfassung
-– alte 102, 103
-– Revision 12, 13, 16, 101
-– Kirchen. Oberaufsicht durch den
-Kanton 99
-– Landes- und Amtssprachen 3
-– Staatshaftung 26
-– Standesinitiative 59
-– Steuerkompetenzen 94
-– Stimm- und Wahlrecht 9
-– Übertragung von Aufgaben
-– an Regionalverbände 72
-– an Träger ausserhalb der Verwaltung 50
-– Vertretung durch Regierung 42
-– Zusammenarbeit 2, 47
-– Interkantonale Verträge 17, 32, 45
-Katastrophen. Schutz vor 79
+- – Allgemein 1, 21, 22, 30
+- – Aufgaben
+  - – Allgemeines 75, 76, 77
+  - – Bildung 89
+  - – Familie 88
+  - – Freizeitgestaltung und Sport 91
+  - – Gesundheitswesen 87
+  - – Gewässer 83
+  - – Infrastruktur 82
+  - – Integration 86
+  - – Kultur und Forschung 90
+  - – Natur- und Heimatschutz 81
+  - – Öffentliche Ordnung und Sicherheit 79
+  - – Parteienförderung 20
+  - – Raumplanung 80
+  - – Regalrechte 85
+  - – Sprachen 3
+  - – Umweltschutz 81
+  - – Wirtschaftspolitik 84
+- – Aufgabenverteilung zwischen Kanton und Gemeinden 31, 64
+- – Beteiligungen 83*a*
+- – Beziehungen mit anderen Kantonen, dem Bund und mit benachbarten Ländern 2
+- – grenzüberschreitende Zusammenarbeit 92
+- – Finanzausgleich 96
+- – Interessenvertretung 41
+- – Interkantonale und internationale Verträge 16, 17, 32, 45
+- – Kantonales Recht 43, 60, 65, 74, 99
+- – Kantonale Verwaltung 49, 50
+- – Kantonsgebiet
+  - – Einteilung 68
+  - – Wahlkreis 39, 57
+- – Kantonsgericht
+  - – Aufsicht durch Grossen Rat 33, 52
+  - – Finanzen 51*a*<sup>1</sup>
+  - – Justizaufsicht 52
+  - – Mitwirkung im Grossen Rat 51*a*<sup>2</sup>
+  - – Rechtsetzungskompetenzen 51*a*<sup>3</sup>
+  - – Wahl 36
+  - – Zivil- und Strafgerichtsbarkeit 54
+- – Kantonsreferendum 58
+- – Kantonsverfassung
+  - – alte 102, 103
+  - – Revision 12, 13, 16, 101
+- – Kirchen. Oberaufsicht durch den Kanton 99
+- – Landes- und Amtssprachen 3
+- – Staatshaftung 26
+- – Standesinitiative 59
+- – Steuerkompetenzen 94
+- – Stimm- und Wahlrecht 9
+- – Übertragung von Aufgaben
+  - – an Regionalverbände 72
+  - – an Träger ausserhalb der Verwaltung 50
+- – Vertretung durch Regierung 42
+- – Zusammenarbeit 2, 47
+  - – Interkantonale Verträge 17, 32, 45
+
+**Katastrophen**. Schutz vor 79
+
 Kirchen
-– öffentlich-rechtlich anerkannte Kirchen 55, 94, 98–100
-– Autonomie 55, 99
-– Steuerkompetenzen 94
-– Kirchgemeinden 98
-– Autonomie 99
-– Steuerkompetenzen 94
-KMU 844
+
+- – öffentlich-rechtlich anerkannte Kirchen 55, 94, 98–100
+  - – Autonomie 55, 99
+  - – Steuerkompetenzen 94
+- – Kirchgemeinden 98
+  - – Autonomie 99
+  - – Steuerkompetenzen 94
+
+Kohlekraftwerke 83*a*
+
+KMU 84<sup>4</sup>
+
 Kommissionen
-– des Grossen Rates 24, 36
-– Justizkommission 105
-– Erziehungs- und Sanitätskommission
-103
-Korporationen s. Regionalverbände
+
+- – des Grossen Rates 24, 36
+  - – Justizkommission 105
+- – Erziehungs- und Sanitätskommission 103
+
+**Korporationen** s. Regionalverbände
+
 Kreise 108
-– Kreisgemeinde 103
-– Kreispräsidium
-– Amtsdauer 105
-– Kreisrat 103
-– Kreissteuern 103
+
+- – Kreisgemeinde 103
+- – Kreispräsidium
+  - – Amtsdauer 105
+- – Kreisrat 103
+- – Kreissteuern 103
+
 Kultur 89, 90
-Kultussteuer 99
 
-33
+**Kultussteuer** 99
 
-Kantonsverfassungen
+**Legislaturplanung**34
 
-131.226
+**Mehrheitswahl**
 
-Legislaturplanung 34
-Mehrheitswahl
-– der Regierung 39
-– der Ständeräte 57
-– des Grossen Rates 27
+- – der Regierung 39
+- – der Ständeräte 57
+- – des Grossen Rates 27
+
 Monopole 85
-Nationalrat 21, 57
-Öffentliche /-er /-es
-– Aufgaben
-– andere Träger 31, 33, 50
-– Erfüllung 75–77
-– Überprüfung 78
-– Bauten und Anlagen 864
-– Gewässer 83
-– Infrastruktur 82
-– Mittel 93
-– Öffentliches Gesundheitswesen 87
-– Öffentliches Interesse 5, 76, 85
-– Öffentlicher Verkehr 82
-– Ordnung 47, 79
-– Schulen 89
-– Sicherheit 48, 79
-Öffentlichkeit
-– der Gerichtsverhandlungen 53
-– der Sitzungen des Grossen Rates 29
-– Information der 25
-Öffentlich-rechtlich
-– anerkannte Kirchen 98
-– Körperschaften 26, 60
-– Streitigkeiten 55
-Ordnung, öffentliche 47, 79
-Parteien, politische 20
-Private
-– Gewässer 83
-– Handeln nach Treu und Glauben 5
-– Initiative 75
-– Zusammenarbeit mit Privaten 76
-Privatrecht
-– Bestehende Privatrechte 85
-– Religionsgemeinschaften 100
-Raumplanung 80–82
-Rechnung
-– des Kantons- und Verwaltungsgerichts 51a1
-– fakultatives Referendum 17
-– Genehmigung 35
-Recht(e)
-– Auskunfts- und Einsichtsrecht 28
-– Dringlichkeitsrecht 18
-– Gemeindeautonomie 55, 65
-– Grundrechte 7, 8
-– Guter Glaube 5
-– Initiative und Referendum s. Initiative, Referendum
 
-34
+**Nationalrat** 21, 57
 
-–
-–
-–
-–
+**Öffentliche /-er /-es**
 
-politische Rechte 9–19, 21, 106
-Rechtsstaat 5
-Verfassungsgerichtsbarkeit 55
-Stimm- und Wahlrecht, Wählbarkeit
-9, 10
-Rechtsetzungsbefugnisse, Delegation
-503
+- – Aufgaben
+  - – andere Träger 31, 33, 50
+  - – Erfüllung 75–77
+  - – Überprüfung 78
+- – Bauten und Anlagen 86<sup>4</sup>
+- – Gewässer 83
+- – Infrastruktur 82
+- – Mittel 93
+- – Öffentliches Gesundheitswesen 87
+- – Öffentliches Interesse 5, 76, 85
+- – Öffentlicher Verkehr 82
+- – Ordnung 47, 79
+- – Schulen 89
+- – Sicherheit 48, 79
+
+**Öffentlichkeit**
+
+- – der Gerichtsverhandlungen 53
+- – der Sitzungen des Grossen Rates 29
+- – Information der 25
+
+**Öffentlich-rechtlich**
+
+- – anerkannte Kirchen 98
+- – Körperschaften 26, 60
+- – Streitigkeiten 55
+
+**Ordnung**, öffentliche 47, 79
+
+**Parteien**, politische 20
+
+**Private**
+
+- – Gewässer 83
+- – Handeln nach Treu und Glauben 5
+- – Initiative 75
+- – Zusammenarbeit mit Privaten 76
+
+**Privatrecht**
+
+- – Bestehende Privatrechte 85
+- – Religionsgemeinschaften 100
+
+**Raumplanung**80–82
+
+**Rechnung**
+
+- – des Kantons- und Verwaltungsgerichts 51*a*<sup>1</sup>
+- – fakultatives Referendum 17
+- – Genehmigung 35
+
+**Recht(e)**
+
+- – Auskunfts- und Einsichtsrecht 28
+- – Dringlichkeitsrecht 18
+- – Gemeindeautonomie 55, 65
+- – Grundrechte 7, 8
+- – Guter Glaube 5
+- – Initiative und Referendum s. Initiative, Referendum
+- – politische Rechte 9–19, 21, 106
+- – Rechtsstaat 5
+- – Verfassungsgerichtsbarkeit 55
+- – Stimm- und Wahlrecht, Wählbarkeit 9, 10
+
+Rechtsetzungsbefugnisse, Delegation 50<sup>3</sup>
+
 Rechtsprechung
-– Aufsicht 52
-– öffentlich-rechtliche Streitigkeiten 55
-– Verletzung von verfassungsmässigen
-Rechten 55
-– Zivil- und Strafgerichtsbarkeit 54
+
+- – Aufsicht 52
+- – öffentlich-rechtliche Streitigkeiten 55
+- – Verletzung von verfassungsmässigen Rechten 55
+- – Zivil- und Strafgerichtsbarkeit 54
+
 Referendum
-– fakultatives 17
-– Finanzreferendum s. dort
-– Kantonsreferendum 58
-– obligatorisches 16
-– Referendumsbegehren
-– gegen Bundesgesetze und Bundesbeschlüsse 58
-– gegen kantonale Gesetze 12, 17,
-101
+
+- – fakultatives 17
+- – Finanzreferendum s. dort
+- – Kantonsreferendum 58
+- – obligatorisches 16
+- – Referendumsbegehren
+  - – gegen Bundesgesetze und Bundesbeschlüsse 58
+  - – gegen kantonale Gesetze 12, 17, 101
+
 Regale 85
+
 Regierung
-– Amtsdauer 23
-– Ausarbeitung des Finanzplans 46
-– ausserordentliche Lagen 48
-– Berichterstattung und weitere Kompetenzen 47
-– Budget und Staatsrechung 46
-– Finanzen 46
-– Haftung 26
-– Immunität 24
-– interkantonale und internationale
-Verträge 45
-– Kompetenzen und Aufgaben im
-Allgemeinen 42
-– Leitung der Verwaltung 43
-– Mitwirkung im Grossen Rat 44
-– Nebenbeschäftigung und Interessenvertretung 41
-– Rechtsetzung 45
-– Präsidium 36, 40
-– Unvereinbarkeiten 22
-– Wahl 11, 39
-– Wahl des das Präsidiums der Regierung 36
-– Wählbarkeit 21
-– Zusammensetzung 38
-Regionalverbände 107, 108
-Regionen 68, 71
-– Aufsicht 74
-– Zusammenarbeit 76
-Religion s. Kirchen
+
+- – Amtsdauer 23
+- – Ausarbeitung des Finanzplans 46
+- – ausserordentliche Lagen 48
+- – Berichterstattung und weitere Kompetenzen 47
+- – Budget und Staatsrechung 46
+- – Finanzen 46
+- – Haftung 26
+- – Immunität 24
+- – interkantonale und internationale Verträge 45
+- – Kompetenzen und Aufgaben im Allgemeinen 42
+- – Leitung der Verwaltung 43
+- – Mitwirkung im Grossen Rat 44
+- – Nebenbeschäftigung und Interessen-vertretung 41
+- – Rechtsetzung 45
+- – Präsidium 36, 40
+- – Unvereinbarkeiten 22
+- – Wahl 11, 39
+- – Wahl des das Präsidiums der Regierung 36
+- – Wählbarkeit 21
+- – Zusammensetzung 38
+
+**Regionalverbände** 107, 108
+
+**Regionen**68, 71
+
+- – Aufsicht 74
+- – Zusammenarbeit 76
+
+**Religion** s. Kirchen
+
 Revision s. Verfassung
 
-Graubünden
-
 Richter s. Gerichte
-Schlussbestimmungen 102–107
-Schulwesen
-– Allgemeines s. Bildung
-– Erziehungs- und Sanitätskommission
-103
-– Grundschule 89
-– Schulsprache 3
+
+**Schlussbestimmungen** 102–107
+
+**Schulwesen**
+
+- – Allgemeines s. Bildung
+- – Erziehungs- und Sanitätskommission 103
+- – Grundschule 89
+- – Schulsprache 3
+
 Sicherheit und Ordnung 47, 48, 79
+
 Souveränität s. Staat
+
 Soziales
-– Familie 88
-– Integration 86
+
+- – Familie 88
+- – Integration 86
+
 Sport und Freizeitgestaltung 91
+
 Sprachen
-– Landes- und Amtssprachen 3
-– Minderheiten 3
-– sprachliche Vielfalt 90
+
+- – Landes- und Amtssprachen 3
+- – Minderheiten 3
+- – sprachliche Vielfalt 90
+
 Staat
-– Gewaltenteilung 4
-– Souveränität 2, 31
-– staatliches Handeln
-– Billigkeitshaftung bei rechtmässigem 26
-– Grundsätze 1–5
-– Ziele und Mittel 42
-– Staatsaufsicht s. Aufsicht
-– Finanzen 44, 46, 93–97
-– Staatsverträge s. Verträge
-Staatshaftung 26
+
+- – Gewaltenteilung 4
+- – Souveränität 2, 31
+- – staatliches Handeln
+  - – Billigkeitshaftung bei rechtmässigem 26
+  - – Grundsätze 1–5
+  - – Ziele und Mittel 42
+- – Staatsaufsicht s. Aufsicht
+- – Finanzen 44, 46, 93–97
+- – Staatsverträge s. Verträge
+
+**Staatshaftung**26
+
 Staatspersonal
-– Aufsicht 33, 47, 50
-– Haftung 26
-– Unvereinbarkeiten 22
-– Wählbarkeit und Anstellung 21
+
+- – Aufsicht 33, 47, 50
+- – Haftung 26
+- – Unvereinbarkeiten 22
+- – Wählbarkeit und Anstellung 21
+
 Staatsräte s. Regierung
-Ständerat 21, 57
+
+**Ständerat** 21, 57
+
 Standeskanzlei 49
+
 Steuern
-– Gemeindesteuern 65, 103
-– Grundsätze der Besteuerung 95
-– Doppelbesteuerung 95
-– Kirchensteuern 94, 99
-– Kompetenzen 35, 94, 103
-– Kreis der Abgabepflichtigen 31
-– Kreissteuern 103
-– Quellensteuer 103
-– Steuerfuss 17, 103
-Stimmrecht 9, 10
+
+- – Gemeindesteuern 65, 103
+- – Grundsätze der Besteuerung 95
+- – Doppelbesteuerung 95
+- – Kirchensteuern 94, 99
+- – Kompetenzen 35, 94, 103
+- – Kreis der Abgabepflichtigen 31
+- – Kreissteuern 103
+- – Quellensteuer 103
+- – Steuerfuss 17, 103
+
+**Stimmrecht** 9, 10
+
 Strassen s. Verkehr
+
 Telekommunikation 82
+
 Umweltschutz 81, 82
 
-131.226
-
 Unvereinbarkeiten 22
-Verantwortlichkeit s. Staatshaftung
-Verantwortung, individuelle und gesellschaftliche 6
+
+**Verantwortlichkeit** s. Staatshaftung
+
+**Verantwortung**, individuelle und gesellschaftliche 6
+
 Verfassung
-– Anpassung der Gesetzgebung 104
-– beschränkte Weitergeltung des bisherigen Rechts 103
-– Bundesverfassung 8
-– Entwürfe für Verfassungsänderungen
-44
-– Grundrechte 7, 31, 55
-– Inkrafttreten, Änderungen und Aufhebungen 102, 103
-– Neu- und Ersatzwahlen der Behörden
-und Gerichte 105
-– Total- und Teilrevision 12, 13, 16,
-101
-– Übergangs- und Schlussbestimmungen 101, 106
-– Verfassungsgerichtsbarkeit 552
-– Volksinitiative 12
+
+- – Anpassung der Gesetzgebung 104
+- – beschränkte Weitergeltung des bisherigen Rechts 103
+- – Bundesverfassung 8
+- – Entwürfe für Verfassungsänderungen 44
+- – Grundrechte 7, 31, 55
+- – Inkrafttreten, Änderungen und Aufhebungen 102, 103
+- – Neu- und Ersatzwahlen der Behörden und Gerichte 105
+- – Total- und Teilrevision 12, 13, 16, 101
+- – Übergangs- und Schlussbestimmungen 101, 106
+- – Verfassungsgerichtsbarkeit 55<sup>2</sup>
+- – Volksinitiative 12
+
 Verkehr. Öffentlicher 82
-Verordnungen oder Beschlüsse ohne
-gesetzliche Grundlage 48
+
+**Verordnungen oder Beschlü****s****se ohne gesetzliche Grundlage**48
+
 Verträge
-– interkantonale 16, 17, 32, 45
-– internationale 16, 17, 32, 45, 58
-– Kompetenzen 32, 45
-– Volksabstimmung 16, 58
+
+- – interkantonale 16, 17, 32, 45
+- – internationale 16, 17, 32, 45, 58
+- – Kompetenzen 32, 45
+- – Volksabstimmung 16, 58
+
 Verwaltung
-– Aufsicht 22, 30, 33, 47, 50, 52, 67, 74,
-83, 97, 99 s. auch Aufsicht, Behörden,
-Kanton
-– Departemente 49
-– Leitung und Aufsicht 43
-– Oberaufsicht 33
-– Verwaltungsgericht s. Gerichte
+
+- – Aufsicht 22, 30, 33, 47, 50, 52, 67, 74, 83, 97, 99 s. auch Aufsicht, Behörden, Kanton
+- – Departemente 49
+- – Leitung und Aufsicht 43
+- – Oberaufsicht 33
+- – Verwaltungsgericht s. Gerichte
+
 Verwaltungsgerichtsbarkeit 55
+
 Volksabstimmungen
-– Abstimmungen im Grossen Rat 28
-– Grundsätze 10
-– Initiative und Referendum 12–19, 101
-– Stimm- und Wahlrecht 58, 59
-– über Gesetze 58, 59
-– Variantenabstimmungen 19
-– Verfahren 15
-– s. auch Wahlen
+
+- – Abstimmungen im Grossen Rat 28
+- – Grundsätze 10
+- – Initiative und Referendum 12–19, 101
+- – Stimm- und Wahlrecht 58, 59
+- – über Gesetze 58, 59
+- – Variantenabstimmungen 19
+- – Verfahren 15
+- – s. auch Wahlen
+
 Vollziehung
-– der Gesetze, Verordnungen und
-Beschlüsse 42
-– des Bundesrechts 81
-– des Dringlichkeitsrechts 18
-Vorschlagsrecht s. Initiative
-Wählbarkeit 21
 
-35
+- – der Gesetze, Verordnungen und Beschlüsse 42
+- – des Bundesrechts 81
+- – des Dringlichkeitsrechts 18
 
-131.226
+**Vorschlagsrecht** s. Initiative
+
+**Wählbarkeit** 21
 
 Wahlbefugnisse des Volks 11
+
 Wahlen
-– durch den Grossen Rat
-– Kantonsgericht 36
-– Präsidium der Regierung 36, 40
-– Verwaltungsgericht 36
-– durch die Regierung 47
-– Volkswahlen
-– Regionalgericht 11
-– Grosser Rat 27
-– National- und Ständeräte 57
 
-36
+- – durch den Grossen Rat
+  - – Kantonsgericht 36
+  - – Präsidium der Regierung 36, 40
+  - – Verwaltungsgericht 36
+- – durch die Regierung 47
+- – Volkswahlen
+  - – Regionalgericht 11
+  - – Grosser Rat 27
+  - – National- und Ständeräte 57
+  - – Regierung 39
 
-Kantonsverfassungen
+**Wahlrecht** 9, 10
 
-– Regierung 39
-Wahlrecht 9, 10
-Wirtschaft
-– Förderung 84
-– Wirtschaftsentwicklung 93
-Zusammenarbeit
-– interantional 92
-– national 2
+**Wirtschaft**
+
+- – Förderung 84
+- – Wirtschaftsentwicklung 93
+
+**Zusammenarbeit**
+
+- – interantional 92
+- – national 2
+
+[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleis-tungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+[^2]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^3]: SR 101
+[^4]: SR 101
+[^5]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 4, 2012 195).
+[^6]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^7]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^8]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^9]: Aufgehoben in der Volksabstimmung vom 3. März 2013, mit Wirkung seit 1. Mai 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 6 3723).
+[^10]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
+[^11]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
+[^12]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^13]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^14]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 5 2891)
+[^15]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
+[^16]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
+[^17]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^18]: Aufgehoben in der Volksabstimmung vom 17. Mai 2009, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 5 2153).
+[^19]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^20]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
+[^21]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^22]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^23]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^24]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^25]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^26]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^27]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^28]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^29]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^30]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Nov. 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 3 3705).
+[^31]: Angenommen in der Volksabstimmung vom 29. Jan. 2012, in Kraft seit 29. Jan. 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 4, 2012 195).
+[^32]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. März 2014, Abs. 2–4 seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
