@@ -4,8 +4,8 @@ sr: "131.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/614_fga"
 title: "Verfassung des Kantons Basel-Stadt, vom 23. März 2005"
 lang: "de"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20160303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20160303-de-pdf-a.pdf"
+version: "2016-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20160927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20160927-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Basel-Stadt
 
 131.222.1
 
-vom 23. März 2005 (Stand am 3. März 2016)1
+vom 23. März 2005 (Stand am 27. September 2016)1
 
 In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen
 menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende
@@ -66,7 +66,7 @@ Verstärkung der Zusammenarbeit an. Sie arbeiten zur Erfüllung gemeinsamer oder
 insbesondere des Kantons Basel-Landschaft, der Gemeinden der
 Agglomeration und der Region Oberrhein zusammen.
 
-Angenommen in der Volksabstimmung vom 30. Okt. 2005, in Kraft seit 13. Juli 2006,.
+Angenommen in der Volksabstimmung vom 30. Okt. 2005, in Kraft seit 13. Juli 2006.
 Gewährleistungsbeschluss vom 28. Sept. 2006 (BBl 2006 5113 8663).
 1
 Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der
@@ -526,14 +526,14 @@ unterstützt Familien und Angehörige in dieser Aufgabe.
 4 Er trifft Massnahmen im Bereich der Prävention.
 5 Er achtet auf die Wahrung der Patientenrechte.
 
-§ 27
-Spitäler
-
 7
 
 131.222.1
 
 Kantonsverfassungen
+
+§ 27
+Spitäler
 
 1 Der
 
@@ -586,12 +586,6 @@ Technologien und die dezentrale Energieversorgung sowie den sparsamen und ration
 3 Er wendet sich gegen die Nutzung von Kernenergie und hält keine
 
 Beteiligungen an Kernkraftwerken.
-§ 32
-Wasser
-
-1 Der Staat gewährleistet die Versorgung mit gutem Trinkwasser und
-
-achtet auf eine sparsame Verwendung des Brauchwassers.
 
 8
 
@@ -599,6 +593,12 @@ achtet auf eine sparsame Verwendung des Brauchwassers.
 
 Basel-Stadt
 
+§ 32
+Wasser
+
+1 Der Staat gewährleistet die Versorgung mit gutem Trinkwasser und
+
+achtet auf eine sparsame Verwendung des Brauchwassers.
 2 Die Versorgung mit Wasser kann nicht an Unternehmen übertragen
 
 werden, an denen Private gewinnbeteiligt sind.
@@ -653,7 +653,6 @@ tion.
 2 Er fördert den allgemeinen Zugang zu den Medien und Informa-
 
 tionsquellen.
-
 9
 
 131.222.1
@@ -780,16 +779,7 @@ d.
 
 die Gerichtspräsidenten und Gerichtspräsidentinnen;
 
-e.
-
-die Statthalter und Statthalterinnen der Gerichte;
-
-f.
-
-die nebenamtlichen ordentlichen Richter und Richterinnen des
-Appellationsgerichts, des Zivilgerichts, des Strafgerichts und
-des Sozialversicherungsgerichts;
-
+e. und f.5 …
 g.
 
 die baselstädtischen Mitglieder des National- und Ständerates.
@@ -804,13 +794,18 @@ gleiche Amtsdauer gewählt.
 der Wahl des Mitglieds des Ständerates können sich auch
 Schweizerinnen und Schweizer beteiligen, die im Ausland wohnen und
 
+5
+
+Aufgehoben in der Volksabstimmung vom 15. Nov. 2015, mit Wirkung seit 30. Dez. 2015.
+Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+
 11
 
 131.222.1
 
 Kantonsverfassungen
 
-in eidgenössischen Angelegenheiten im Kanton Basel-Stadt stimmberechtigt sind.5
+in eidgenössischen Angelegenheiten im Kanton Basel-Stadt stimmberechtigt sind.6
 § 45
 Wahlkreise
 
@@ -832,8 +827,7 @@ mindestens je einen Sitz.
 Quorum.
 3 Für die Wahl des Regierungsrates, des Regierungspräsidenten oder
 
-der Regierungspräsidentin, der Gerichtspräsidenten und Gerichtspräsidentinnen, der Statthalter und Statthalterinnen der Gerichte sowie der
-nebenamtlichen ordentlichen Richter und Richterinnen gilt das Majorzwahlverfahren.
+der Regierungspräsidentin, der Gerichtspräsidenten und Gerichtspräsidentinnen gilt das Majorzwahlverfahren.7
 
 4. Volksinitiative
 § 47
@@ -855,22 +849,24 @@ Gesetzes- oder Beschlusstext. Unformulierte Initiativen müssen den
 Inhalt und den Zweck des Begehrens umschreiben.
 4 Initiativen sind innert 18 Monaten seit ihrer Publikation einzureichen.
 
-§ 48
-Gültigkeit
-
-5
+6
+7
 
 12
 
-1 Die Staatskanzlei stellt fest, ob eine Initiative zustande gekommen ist.
-
 Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 15. März 2015.
 Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 4, 2014 9091).
+Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 30. Dez. 2015.
+Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
 
 131.222.1
 
 Basel-Stadt
 
+§ 48
+Gültigkeit
+
+1 Die Staatskanzlei stellt fest, ob eine Initiative zustande gekommen ist.
 2 Initiativen sind ganz oder teilweise ungültig, wenn sie:
 
 a.
@@ -937,16 +933,16 @@ b.
 
 formulierte Initiativen;
 
-c.
-
-unformulierte Initiativen, denen der Grosse Rat nicht zustimmt
-oder denen er einen Gegenvorschlag gegenüberstellt;
-
 13
 
 131.222.1
 
 Kantonsverfassungen
+
+c.
+
+unformulierte Initiativen, denen der Grosse Rat nicht zustimmt
+oder denen er einen Gegenvorschlag gegenüberstellt;
 
 d.
 
@@ -1523,10 +1519,10 @@ Leistungsauftrag.
 § 89
 Wahlen
 
-1 Der Grosse Rat wählt auf Antrag seiner Kommission die Ersatzrichter
+1 Der Grosse Rat wählt auf Antrag seiner Kommission den Beauftrag-
 
-und Ersatzrichterinnen des Appellationsgerichts, des Zivilgerichts, des
-Strafgerichts und des Sozialversicherungsgerichts sowie den Beauftragten oder die Beauftragte für das Beschwerdewesen.
+ten oder die Be-auftragte für das Beschwerdewesen sowie die Richter
+und Richterinnen, sofern das Gesetz nichts anderes vorsieht.8
 2 Das Gesetz kann dem Grossen Rat weitere Wahlbefugnisse übertra-
 
 gen.
@@ -1544,17 +1540,20 @@ rates, der Gerichte, der Ombudsstelle und der selbstständigen Verwaltungsbetrie
 Weitere
 Aufgaben
 
-6
+8
+9
 
 22
-
-SR 101
 
 1 Der Grosse Rat:
 
 a.
 
-übt die von der Bundesverfassung6 den Kantonen eingeräumten Mitwirkungsrechte aus. Ausgenommen davon sind Vernehmlassungen an Bundesbehörden;
+übt die von der Bundesverfassung9 den Kantonen eingeräumten Mitwirkungsrechte aus. Ausgenommen davon sind Vernehmlassungen an Bundesbehörden;
+
+Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 30. Dez. 2015.
+Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+SR 101
 
 131.222.1
 
@@ -1577,10 +1576,7 @@ e.
 
 entscheidet über Grenzbereinigungen des Kantons- und Stadtgebietes;
 
-f.7
-
-…
-
+f.10 …
 g.
 
 entscheidet über die Zulässigkeit von Volksinitiativen oder legt
@@ -1635,7 +1631,7 @@ Kommissionen
 § 95
 sionen.
 
-7
+10
 
 Aufgehoben in der Volksabstimmung vom 27. Nov. 2011, mit Wirkung seit 8. März 2015.
 Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
@@ -1681,11 +1677,9 @@ Beschlussfähigkeit
 Das Plenum des Grossen Rates und seine Kommissionen sind beschlussfähig, wenn die Hälfte der Mitglieder anwesend ist.
 § 99
 
-Organisation und 1 Das Gesetz regelt die Organisation und die Geschäftsordnung des
-GeschäftsordGrossen Rates sowie den Verkehr mit dem Regierungsrat, dem Apnung
-
-pellationsgericht und der Ombudsstelle.
-
+Organisation und 1 Der Grosse Rat wählt auf Antrag seiner Kommission den BeauftragGeschäftsordten oder die Beauftragte für das Beschwerdewesen sowie die Richter
+nung
+und Richterinnen, sofern das Gesetz nichts anderes vorsieht.11
 2 Ausführende Bestimmungen zu seiner Organisation und Geschäfts-
 
 ordnung kann der Grosse Rat durch Grossratsbeschluss erlassen.
@@ -1699,7 +1693,12 @@ zum Grossen Rat Beschluss vorzulegen und Anträge zu stellen.
 Grossen Rates mit beratender Stimme teil. Sie haben das Recht, zu
 jedem in Beratung liegenden Gegenstand Anträge zu stellen.
 
+11
+
 24
+
+Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Juli 2016.
+Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
 
 131.222.1
 
@@ -1767,7 +1766,6 @@ Beschlussfassung des Grossen Rates mit.
 2 Der Regierungsrat erlässt rechtsetzende Bestimmungen in der Form
 
 der Verordnung, soweit er durch Verfassung oder Gesetz dazu ermächtigt ist.
-
 25
 
 131.222.1
@@ -1861,7 +1859,7 @@ c.
 
 die Wahlen, soweit sie nicht anderen Organen übertragen sind;
 
-d.8
+d.12
 
 die Verleihung des Kantonsbürgerrechts
 
@@ -1908,7 +1906,7 @@ Allgemeines
 worfen.
 2 Die Justizverwaltung ist Sache der Gerichte.
 
-8
+12
 
 Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 8. März 2015.
 Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
@@ -1938,22 +1936,22 @@ werden, wie namentlich für die Jugendstrafgerichtsbarkeit.
 Gesetz können Verwaltungsstrafbefugnisse auch auf die
 Verwaltungsbehörden des Kantons und der Gemeinden übertragen
 werden. Die richterliche Überprüfung bleibt vorbehalten.
-§ 115
+§ 11513
 
 Verwaltungsgerichtsbarkeit
 
-Die Verwaltungsgerichtsbarkeit obliegt dem Sozialversicherungsgericht, den vom Gesetz vorgesehenen Rekurskommissionen und dem
-Appellationsgericht.
+Die Verwaltungsgerichtsbarkeit obliegt dem Sozialversicherungsgericht, den vom Gesetz vorgesehenen Rekurskommissionen, dem
+Gericht für fürsorgerische Unterbringungen und dem Appellationsgericht.
+§ 116
 
 Verfassungsgerichtsbarkeit
 
 1 Das Appellationsgericht beurteilt als Verfassungsgericht:
 
-§ 116
 a.
 
 Beschwerden wegen Verletzung von verfassungsmässigen
-Rechten der Bundesverfassung 9 und der Kantonsverfassung,
+Rechten der Bundesverfassung14 und der Kantonsverfassung,
 soweit diese Rüge nicht mit einem anderen Rechtsmittel geltend gemacht werden kann;
 
 b.
@@ -1973,11 +1971,10 @@ Streitigkeiten betreffend den Schutz der Autonomie der Gemeinden.
 
 ten werden:
 
-9
+13
+14
 
 28
-
-SR 101
 
 a.
 
@@ -1988,6 +1985,14 @@ b.
 Gesetze, ausgenommen im Fall ihrer Anwendung oder bei
 Anfechtungen gemäss Abs. 1 lit. d);
 
+Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Juli 2016.
+Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+SR 101
+
+131.222.1
+
+Basel-Stadt
+
 c.
 
 vom Gesetz als Ausnahmen bezeichnete Beschlüsse des
@@ -1996,10 +2001,6 @@ Grossen Rates und des Regierungsrates;
 d.
 
 die Dringlicherklärung eines Gesetzes;
-
-131.222.1
-
-Basel-Stadt
 
 e.
 
@@ -2020,7 +2021,9 @@ und die organisatorische Selbstständigkeit der Gerichte müssen gewährleistet 
 3 Das Gesetz kann im Rahmen regionaler Vereinbarungen bestimmte
 
 Zuständigkeiten in Rechtsstreitigkeiten auf regionale Gerichte übertragen.
-4 Das Appellationsgericht übt die Aufsicht über alle Gerichte aus.
+4 Das Appellationsgericht übt die Aufsicht über die unteren Gerichte
+
+aus.15
 5 Die Gerichte erstatten dem Grossen Rat jährlich Bericht.
 
 5. Ombudsstelle
@@ -2036,10 +2039,22 @@ VII. Finanzordnung
 Finanzhaushalt
 und Finanzplanung
 
+15
+
 1 Der Finanzhaushalt des Kantons und der Gemeinden ist sparsam,
 
 wirtschaftlich sowie konjunktur- und verursachergerecht zu führen und
 auf die Bedürfnisse der Volkswirtschaft auszurichten. Er ist mittelfristig im Gleichgewicht zu halten.
+
+Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Juli 2016.
+Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+
+29
+
+131.222.1
+
+Kantonsverfassungen
+
 2 Der Kanton und die Gemeinden sorgen für eine umfassende Finanz-
 
 planung.
@@ -2049,13 +2064,6 @@ von Transparenz und Öffentlichkeit.
 4 Vor der Übernahme einer neuen Aufgabe sind ihre wirtschaftlichen
 
 und finanziellen Folgen zu ermitteln.
-
-29
-
-131.222.1
-
-Kantonsverfassungen
-
 § 120
 Schuldenbremse
 
@@ -2112,28 +2120,29 @@ beachten.
 
 Schwachen geschont werden, die Selbstvorsorge gefördert wird sowie
 Leistungswille und Wettbewerbsfähigkeit erhalten bleiben.
-§ 124
-Mittelverwendung
-
-Jede Verwendung von Staatsmitteln bedarf einer rechtlichen Grundlage
-sowie der Bewilligung durch die zuständige Behörde.
-
-Finanzkontrolle
-
-1 Die Aufsicht über die staatlichen Finanzen ist durch unabhängige
-
-§ 125
-Kontrollorgane sicherzustellen.
-2 Das
-
-Gesetz regelt die Aufsicht über die Verwendung staatlicher
-Leistungen an Dritte.
 
 30
 
 131.222.1
 
 Basel-Stadt
+
+§ 124
+Mittelverwendung
+
+Jede Verwendung von Staatsmitteln bedarf einer rechtlichen Grundlage
+sowie der Bewilligung durch die zuständige Behörde.
+§ 125
+
+Finanzkontrolle
+
+1 Die Aufsicht über die staatlichen Finanzen ist durch unabhängige
+
+Kontrollorgane sicherzustellen.
+2 Das
+
+Gesetz regelt die Aufsicht über die Verwendung staatlicher
+Leistungen an Dritte.
 
 VIII. Kirchen und Religionsgemeinschaften
 1. Öffentlichrechtlich anerkannte Kirchen
@@ -2182,6 +2191,12 @@ Wahlrecht
 
 anerkannten Kirche oder Religionsgemeinschaft ihrer Konfession oder
 Religion an, wenn sie die in deren Verfassung genannten Voraussetzungen erfüllt.
+31
+
+131.222.1
+
+Kantonsverfassungen
+
 2 Der Austritt ist jederzeit mit schriftlicher Erklärung möglich.
 3 Die Verfassungen der öffentlichrechtlich anerkannten Kirchen und
 
@@ -2195,13 +2210,6 @@ und Anstalten
 1 Die öffentlichrechtlich anerkannten Kirchen und Religionsgemein-
 
 schaften können in ihren Verfassungen die Gliederung in Kirchgemeinden, Quartiergemeinden oder andere untergeordnete Körperschaften vorsehen.
-
-31
-
-131.222.1
-
-Kantonsverfassungen
-
 2 Diese sind öffentlichrechtliche Körperschaften mit eigener Rechts-
 
 persönlichkeit.
@@ -2245,6 +2253,13 @@ Appellationsgericht angefochten werden.
 
 mit Bundesrecht und mit kantonalem Recht. Es überprüft ferner die
 Übereinstimmung mit dem Recht der öffentlichrechtlich anerkannten
+
+32
+
+131.222.1
+
+Basel-Stadt
+
 Kirchen und Religionsgemeinschaften, sofern es deren eigenes Recht
 vorsieht.
 
@@ -2252,15 +2267,9 @@ vorsieht.
 § 132
 Rechtsstellung
 
-32
-
 Alle nicht öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften unterstehen dem Privatrecht.
-
-131.222.1
-
-Basel-Stadt
-
 § 133
+
 Kantonale
 Anerkennung
 anderer Kirchen
@@ -2313,8 +2322,14 @@ Kultus
 
 Alle Kirchen und Religionsgemeinschaften kommen grundsätzlich
 selbst für die Kosten des Kultus auf.
-§ 136
 
+33
+
+131.222.1
+
+Kantonsverfassungen
+
+§ 136
 Staatliche
 Leistungen an
 Kirchen und
@@ -2328,12 +2343,6 @@ Religionsgemeinschaften
 die Erhaltung von Bau- und Kunstdenkmälern sowie an die
 Erfüllung anderer im öffentlichen Interesse liegender Aufgaben der
 Kirchen und Religionsgemeinschaften kann der Staat Beiträge leisten.
-
-33
-
-131.222.1
-
-Kantonsverfassungen
 
 IX. Revision der Verfassung
 § 137
@@ -2376,6 +2385,13 @@ Inkrafttreten
 2 Auf diesen Tag ist die Verfassung des Kantons Basel-Stadt vom
 
 2. Dezember 1889 aufgehoben.
+
+34
+
+131.222.1
+
+Basel-Stadt
+
 3 Aufgehoben sind ferner alle Bestimmungen des bis dahin geltenden
 
 kantonalen Rechts, die sich mit unmittelbar anwendbarem Recht dieser
@@ -2384,20 +2400,14 @@ Verfassung nicht vereinbaren lassen.
 Erlass neuen
 Rechts
 
-34
-
 Ist nach dieser Verfassung neues Recht zu erlassen oder bestehendes
 Recht zu ändern, so hat dies ohne Verzug zu geschehen.
 
-131.222.1
-
-Basel-Stadt
-
-§ 143
 Volksinitiativen
 
 1 Initiativen, die der Staatskanzlei gemäss § 4 des Gesetzes betreffend
 
+§ 143
 Initiativen und Referendum (IRG) vor Inkrafttreten dieser Verfassung
 zur Prüfung vorgelegt und publiziert worden sind, aber erst nach ihrem
 Inkrafttreten gemäss § 6 IRG eingereicht werden, benötigen für ihr
@@ -2435,6 +2445,13 @@ des Regierungsrates und die Schaffung eines Präsidialdepartements (§
 nung, sofern diese nicht im ordentlichen oder dringlichen Gesetzgebungsverfahren so rechtzeitig beschlossen worden sind, dass sie vor
 dem Beginn des Wahlverfahrens in Kraft treten können. Solche Verordnungen sind nach den Wahlen ohne Verzug durch ordentliches
 Recht abzulösen.
+
+35
+
+131.222.1
+
+Kantonsverfassungen
+
 § 147
 Einzelrichter und
 Einzelrichterinnen in Bettingen
@@ -2444,14 +2461,8 @@ Das Amt der Einzelrichter und Einzelrichterinnen in den Gemeinden
 Bettingen und Riehen endet mit dem Inkrafttreten dieser Verfassung.
 Zu diesem Zeitpunkt unerledigte Verfahren sind dem Zivilgericht zu
 übergeben.
-
-35
-
-131.222.1
-
-Kantonsverfassungen
-
 § 148
+
 Dringliche
 Grossratsbeschlüsse
 
@@ -2463,11 +2474,35 @@ Verfassung nicht.
 Ausgabenbeschlüsse
 (§ 88 Abs. 2)
 
-36
-
 Ausgabenbeschlüsse, die nach bisherigem Recht ohne Leistungsauftrag
 gefasst wurden, bleiben in Kraft, auch wenn das neue Recht solche
 Ausgaben an einen Leistungsauftrag bindet.
+§ 15016
+
+Änderung der
+Kantonsverfassung vom
+3. Juni 2015
+
+1 Die
+
+laufende Amtsdauer der nach bisherigem Recht gewählten
+Gerichtspräsidentinnen und Gerichtspräsidenten, der Statthalterinnen
+und Statthalter sowie Richterinnen und Richter wird bis zum Beginn
+der Amtsdauer der nach neuem Recht zu wählenden Gerichtspräsidentinnen und Gerichtspäsidenten sowie Richterinnen und Richter verlängert.
+
+2 Die
+
+laufende Amtsdauer der nach bisherigem Recht gewählten
+Ersatzrichterinnen und Ersatzrichter des Sozialversicherungsgerichts
+wird bis zum Beginn der Amtsdauer der nach neuem Recht zu wählenden Richterinnen und Richter des Sozialversicherungsgerichts
+verlängert.
+
+16
+
+36
+
+Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 30. Dez. 2015.
+Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
 
 131.222.1
 
@@ -2843,9 +2878,9 @@ Kantonsverfassungen
 
 Richterliche Behörden
 – kantonale Gerichte
-– Wahl 441d-f
+– Wahl 441d, 891
 – Wählbarkeit 701, 2
-– Unvereinbarkeit 711
+– Unvereinbarkeit 711, 2
 – Amtsperiode 732
 – Ausschluss von Verwandten und Angehörigen 72
 – Allgemeines 112
