@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali"
 lang: "it"
-version: "2014-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20140407/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20140407-it-pdf-a.pdf"
+version: "2016-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20160927/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20160927-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’11 giugno 20012
 Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002
 Entrato in vigore per la Svizzera il 23 dicembre 2003
 
-(Stato 7 aprile 2014)
+(Stato 27 settembre 2016)
 
 Disposizioni preliminari
 Art. 1
@@ -59,8 +59,7 @@ depositata;
 
 RU 2004 841; FF 2000 2432
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2004 839
 3
@@ -647,8 +646,8 @@ Art. 16
 
 Proprietà industriale
 
-Iscrizione di modifiche e altre indicazioni concernenti
-le registrazioni internazionali
+Iscrizione di modifiche e altre indicazioni concernenti le
+registrazioni internazionali
 
 1) [Iscrizione di modifiche e altre indicazioni] L’Ufficio internazionale iscrive nel
 registro internazionale, come prescritto:
@@ -687,8 +686,8 @@ riscosso un emolumento.
 iscrizione effettuata giusta il capoverso 1). Trasmette un esemplare della pubblicazione dell’avviso all’ufficio di ciascuna Parte contraente interessata.
 Art. 17
 
-Periodo iniziale, rinnovo della registrazione internazionale
-e durata della protezione
+Periodo iniziale, rinnovo della registrazione internazionale e durata
+della protezione
 
 1) [Periodo iniziale della registrazione internazionale] La registrazione internazionale è effettuata per un periodo iniziale di cinque anni a partire dalla data della
 registrazione internazionale.
@@ -1387,7 +1386,7 @@ Il Direttore generale è il depositario del presente Atto.
 
 Proprietà industriale
 
-Campo d’applicazione il 7 aprile 201411
+Campo d’applicazione il 27 settembre 201611
 Stati partecipanti
 
 Ratifica
@@ -1400,7 +1399,8 @@ Bosnia ed Erzegovina
 Botswana
 Brunei
 Bulgaria
-Comunità europea
+Corea del Nord
+Corea del Sud
 Croazia
 Danimarca
 Groenlandia
@@ -1413,6 +1413,7 @@ mare
 Georgia
 Germania
 Ghana
+Giappone
 Islanda
 Kirghizistan
 Lettonia
@@ -1429,9 +1430,6 @@ Oman
 Organisation africaine de la
 propriété intellectuelle (OAPI)
 Polonia
-Romania
-Ruanda
-São Tomé e Príncipe
 
 19 febbraio
 13 aprile
@@ -1440,7 +1438,8 @@ São Tomé e Príncipe
 5 settembre
 24 settembre
 7 luglio
-24 settembre
+13 giugno
+31 marzo
 12 gennaio
 9 settembre
 11 ottobre
@@ -1455,7 +1454,8 @@ São Tomé e Príncipe
 2006 A
 2013 A
 2008
-2007 A
+2016 A
+2014 A
 2004
 2008
 2010
@@ -1470,7 +1470,8 @@ São Tomé e Príncipe
 5 dicembre
 24 dicembre
 7 ottobre
-1° gennaio
+13 settembre
+1° luglio
 12 aprile
 9 dicembre
 11 gennaio
@@ -1485,7 +1486,8 @@ São Tomé e Príncipe
 2006
 2013
 2008
-2008
+2016
+2014
 2004
 2008
 2011
@@ -1497,6 +1499,7 @@ São Tomé e Príncipe
 6 maggio
 13 novembre
 16 giugno
+13 febbraio
 6 luglio
 17 febbraio
 26 aprile
@@ -1515,6 +1518,7 @@ São Tomé e Príncipe
 2003
 2009
 2008 A
+2015 A
 2001 A
 2003 A
 2005
@@ -1533,6 +1537,7 @@ São Tomé e Príncipe
 23 dicembre
 13 febbraio
 16 settembre
+13 maggio
 23 dicembre
 23 dicembre
 26 luglio
@@ -1551,6 +1556,7 @@ São Tomé e Príncipe
 2003
 2010
 2008
+2015
 2003
 2003
 2005
@@ -1567,27 +1573,15 @@ São Tomé e Príncipe
 
 16 giugno
 2 aprile
-11 maggio
-31 maggio
-8 settembre
 
 2008 A
 2009 A
-2001
-2011 A
-2008 A
 
 16 settembre
 2 luglio
-23 dicembre
-31 agosto
-8 dicembre
 
 2008
 2009
-2003
-2011
-2008
 
 11
 
@@ -1595,7 +1589,8 @@ São Tomé e Príncipe
 
 Entrata in vigore
 
-RU 2004 841, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969 e 2014 965.
+RU 2004 841, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969, 2014 965 e
+2016 3413.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1607,76 +1602,102 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Romania
+Ruanda
+São Tomé e Príncipe
 Serbia
 Singapore
 Siria
 Slovenia
 Spagna*
+Stati Uniti d’America
 Svizzera
 Tagikistan
 Tunisia
 Turchia
+Turkmenistan
 Ucraina
 Ungheria
+Unione europea
 
+11 maggio
+31 maggio
+8 settembre
 9 settembre
 17 gennaio
 7 febbraio
 8 maggio
 23 settembre
+13 febbraio
 11 settembre
 21 dicembre
 13 marzo
 1° ottobre
+16 dicembre
 28 maggio
 1° febbraio
-
-*
+24 settembre
 
 0.232.121.4
 
 Entrata in vigore
 
+2001
+2011 A
+2008 A
 2009 A
 2005 A
 2008 A
 2002
 2003
+2015
 2002
 2011 A
 2012 A
 2004
+2015 A
 2002 A
 2004
+2007 A
 
+23 dicembre
+31 agosto
+8 dicembre
 9 dicembre
 17 aprile
 7 maggio
 23 dicembre
 23 dicembre
+13 maggio
 23 dicembre
 21 marzo
 13 giugno
 1° gennaio
+16 marzo
 23 dicembre
 1° maggio
+1° gennaio
 
+2003
+2011
+2008
 2009
 2005
 2008
 2003
 2003
+2015
 2003
 2012
 2012
 2005
+2016
 2003
 2004
+2008
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese
-possono essere consultati nel sito Internet dell’Organizzazione mondiale della proprietà
-intellettuale: www.wipo.int/treaties o ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese possono essere consultati nel sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/treaties o ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 25
 
