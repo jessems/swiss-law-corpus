@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Genfer Akte vom 2. Juli 1999 des Haager Abkommens über die internationale Eintragung gewerblicher Muster und Modelle"
 lang: "de"
-version: "2014-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20140407/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20140407-de-pdf-a.pdf"
+version: "2016-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20160927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20160927-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2002
 In Kraft getreten für die Schweiz am 23. Dezember 2003
 
-(Stand am 7. April 2014)
+(Stand am 27. September 2016)
 
 Einleitende Bestimmungen
 Art. 1
@@ -654,8 +654,7 @@ jede Einschränkung der internationalen Eintragung hinsichtlich eines oder
 mehrerer gewerblicher Muster oder Modelle, die Gegenstand der internationalen Eintragung sind, durch den Inhaber in Bezug auf eine oder alle bestimmten Vertragsparteien;
 
 vi) jede Ungültigerklärung der Wirkungen einer internationalen Eintragung auf
-dem Gebiet einer Vertragspartei durch die zuständigen Behörden dieser bestimmten Vertragspartei in Bezug auf ein oder alle gewerblichen Muster
-oder Modelle, die Gegenstand der internationalen Eintragung sind;
+dem Gebiet einer Vertragspartei durch die zuständigen Behörden dieser bestimmten Vertragspartei in Bezug auf ein oder alle gewerblichen Muster oder Modelle, die Gegenstand der internationalen Eintragung sind;
 vii) jede sonstige in der Ausführungsordnung festgelegte massgebliche Angabe
 über die Rechte an einem oder allen gewerblichen Mustern oder Modellen,
 die Gegenstand der internationalen Eintragung sind.
@@ -818,9 +817,8 @@ ii)
 Abkommen oder nach der Ergänzungsvereinbarung von 1967 ausdrücklich verliehen oder zugeteilt werden;
 iii) erteilt dem Generaldirektor Weisungen für die Vorbereitung der Revisionskonferenzen und beschließt die Einberufung jeder dieser Konferenzen;
 iv) ändert die Ausführungsordnung;
-v) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors
-betreffend die Union und erteilt ihm alle zweckdienlichen Weisungen
-in Fragen, die in die Zuständigkeit der Union fallen;
+v) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors betreffend die Union und erteilt ihm alle zweckdienlichen Weisungen in
+Fragen, die in die Zuständigkeit der Union fallen;
 vi) legt das Programm fest, beschliesst den Zwei-Jahres-Haushaltsplan des
 Verbands und billigt seine Rechnungsabschlüsse;
 vii) beschliesst die Finanzvorschriften des Verbands;
@@ -913,18 +911,17 @@ c)
 Die Tagesordnung jeder Tagung wird vom Generaldirektor vorbereitet.
 
 7) [Geschäftsordnung] Die Versammlung gibt sich eine Geschäftsordnung.
-Art. 22
-
-Internationales Büro
-
-1) [Verwaltungsaufgaben]
 
 17
 
 0.232.121.4
+Art. 22
 
 Gewerblicher Rechtsschutz
 
+Internationales Büro
+
+1) [Verwaltungsaufgaben]
 a)
 
 Die Aufgaben hinsichtlich der internationalen Eintragung sowie die damit
@@ -988,16 +985,16 @@ b)
 Der Haushaltsplan der Union umfasst die eigenen Einnahmen und Ausgaben
 der Union und dessen Beitrag zum Haushaltsplan der gemeinsamen Ausgaben der von der Organisation verwalteten Verbände.
 
-c)
-
-Als gemeinsame Ausgaben der Verbände gelten die Ausgaben, die nicht ausschliesslich der Union, sondern auch einem oder mehreren anderen von der
-
 Internationale Eintragung gewerblicher Muster und Modelle.
 Genfer Akte
 
+c)
+
 0.232.121.4
 
+Als gemeinsame Ausgaben der Verbände gelten die Ausgaben, die nicht ausschliesslich der Union, sondern auch einem oder mehreren anderen von der
 Organisation verwalteten Verbänden zuzurechnen sind. Der Anteil der Union an diesen gemeinsamen Ausgaben entspricht dem Interesse, das der Verband an ihnen hat.
+
 2) [Abstimmung mit den Haushaltsplänen anderer Verbände] Der Haushaltsplan der
 Union wird unter Berücksichtigung der Notwendigkeit seiner Abstimmung mit den
 Haushaltsplänen der anderen von der Organisation verwalteten Verbände aufgestellt.
@@ -1046,14 +1043,15 @@ a)
 
 Das Abkommen über den Sitz, das mit dem Staat geschlossen wird, in dessen Hoheitsgebiet die Organisation ihren Sitz hat, sieht vor, dass dieses Land
 Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht. Die Höhe dieser Vorschüsse und die Bedingungen, unter denen sie gewährt werden,
-sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen diesem
-Staat und der Organisation.
 19
 
 0.232.121.4
-b)
 
 Gewerblicher Rechtsschutz
+
+sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen diesem
+Staat und der Organisation.
+b)
 
 Der unter Buchstabe a bezeichnete Staat und die Organisation sind berechtigt, die Verpflichtung zur Gewährung von Vorschüssen durch schriftliche
 Notifikation zu kündigen. Die Kündigung wird drei Jahre nach Ablauf des
@@ -1107,17 +1105,17 @@ Art. 25
 Revision dieses Abkommens
 
 1) [Revisionskonferenzen] Dieses Abkommen kann von einer Konferenz der Vertragsstaaten revidiert werden.
-2) [Revision oder Änderung bestimmter Artikel] Artikel 21, 22, 23 und 26 können
-entweder durch eine Revisionskonferenz oder nach den Bestimmungen des Artikels 26 durch die Versammlung geändert werden.
 
 20
 
 Internationale Eintragung gewerblicher Muster und Modelle.
 Genfer Akte
 
-Art. 26
-
 0.232.121.4
+
+2) [Revision oder Änderung bestimmter Artikel] Artikel 21, 22, 23 und 26 können
+entweder durch eine Revisionskonferenz oder nach den Bestimmungen des Artikels 26 durch die Versammlung geändert werden.
+Art. 26
 
 Änderung bestimmter Artikel durch die Versammlung
 
@@ -1169,21 +1167,19 @@ i)
 
 jeder Mitgliedstaat der Organisation;
 
+21
+
+0.232.121.4
 ii)
+
+Gewerblicher Rechtsschutz
 
 jede zwischenstaatliche Organisation, die ein Amt unterhält, bei dem Schutz
 gewerblicher Muster und Modelle mit Wirkung für das Gebiet, auf das der
 Gründungsvertrag der zwischenstaatlichen Organisation Anwendung findet,
-erlangt werden kann, sofern mindestens ein Mitgliedstaat der zwischenstaat-
-
-21
-
-0.232.121.4
-
-Gewerblicher Rechtsschutz
-
-lichen Organisation Mitglied der Organisation ist und soweit dieses Amt
+erlangt werden kann, sofern mindestens ein Mitgliedstaat der zwischenstaatlichen Organisation Mitglied der Organisation ist und soweit dieses Amt
 nicht Gegenstand einer Notifikation nach Artikel 19 ist.
+
 2) [Ratifikation oder Beitritt] Alle in Absatz 1 genannten Staaten oder zwischenstaatlichen Organisationen können
 i)
 
@@ -1392,7 +1388,7 @@ Der Generaldirektor ist Verwahrer dieses Abkommens.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 7. April 201411
+Geltungsbereich am 27. September 201611
 Vertragsstaaten
 
 Ratifikation
@@ -1420,7 +1416,10 @@ und Gebiete
 Georgien
 Ghana
 Island
+Japan
 Kirgisistan
+Korea (Nord-)
+Korea (Süd-)
 Kroatien
 Lettland
 Liechtenstein*
@@ -1436,9 +1435,6 @@ Oman
 Organisation africaine de la
 propriété intellectuelle (OAPI)
 Polen
-Ruanda
-Rumänien
-São Tomé und Príncipe
 
 27. Mai
 2004 B
@@ -1495,8 +1491,14 @@ São Tomé und Príncipe
 2008 B
 6. Juli
 2001 B
+13. Februar
+2015 B
 17. Februar
 2003 B
+13. Juni
+2016 B
+31. März
+2014 B
 12. Januar
 2004
 26. April
@@ -1525,7 +1527,12 @@ São Tomé und Príncipe
 23. Dezember 2003
 16. September 2008
 23. Dezember 2003
+13. Mai
+2015
 23. Dezember 2003
+13. September 2016
+1. Juli
+2014
 12. April
 2004
 26. Juli
@@ -1550,27 +1557,19 @@ São Tomé und Príncipe
 16. September 2008
 
 2. April
-2009 B
-31. Mai
-2011 B
-11. Mai
-2001
-8. September 2008 B
 
 2. Juli
-2009
-31. August
-2011
-23. Dezember 2003
-8. Dezember 2008
 
 11
 
 26
 
-AS 2004 866, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969 und 2014 965.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+2009 B
+
+2009
+
+AS 2004 841, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969, 2014 965 und
+2016 3413. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.232.121.4
 
@@ -1584,6 +1583,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ruanda
+Rumänien
+São Tomé und Príncipe
 Schweiz
 Serbien
 Singapur
@@ -1593,9 +1595,16 @@ Syrien
 Tadschikistan
 Tunesien
 Türkei
+Turkmenistan
 Ukraine
 Ungarn
+Vereinigte Staaten
 
+31. Mai
+2011 B
+11. Mai
+2001
+8. September 2008 B
 11. September 2002
 9. September 2009 B
 17. Januar
@@ -1610,11 +1619,18 @@ Ungarn
 2012 B
 1. Oktober
 2004
+16. Dezember 2015 B
 28. Mai
 2002 B
 1. Februar
 2004
+13. Februar
+2015
 
+31. August
+2011
+23. Dezember 2003
+8. Dezember 2008
 23. Dezember 2003
 9. Dezember 2009
 17. April
@@ -1629,13 +1645,15 @@ Ungarn
 2012
 1. Januar
 2005
+16. März
+2016
 23. Dezember 2003
 1. Mai
 2004
+13. Mai
+2015
 
-*
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Weltorganisation für geistiges
 Eigentum: www.wipo.int/treaties/fr/ eingesehen oder bei der Direktion für Völkerrecht,
