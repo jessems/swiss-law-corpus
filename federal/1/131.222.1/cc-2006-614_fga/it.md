@@ -4,8 +4,8 @@ sr: "131.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/614_fga"
 title: "Costituzione del Cantone di Basilea Città, del 23 marzo 2005"
 lang: "it"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20160303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20160303-it-pdf-a.pdf"
+version: "2016-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20160927/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20160927-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Basilea Città
-del 23 marzo 2005 (Stato 3 marzo 2016)2
+del 23 marzo 2005 (Stato 27 settembre 2016)2
 
 Conscio della sua responsabilità verso il creato e consapevole dei limiti del potere
 dell’essere umano, il Popolo del Cantone di Basilea Città si è dato la presente
@@ -785,16 +785,7 @@ d.
 
 i presidenti dei tribunali;
 
-e.
-
-i presidenti supplenti dei tribunali;
-
-f.
-
-i giudici ordinari del Tribunale d’appello, del Tribunale civile,
-del Tribunale penale e del Tribunale delle assicurazioni sociali
-che esercitano la loro funzione a titolo accessorio;
-
+e. ed f.6 ...
 g.
 
 i deputati del Cantone di Basilea Città al Consiglio nazionale e
@@ -806,7 +797,7 @@ glio degli Stati è la stessa.
 3 All’elezione del membro del Consiglio degli Stati possono partecipa-
 
 re anche gli Svizzeri all’estero che, nel Cantone di Basilea Città, hanno
-diritto di voto in materia federale.6
+diritto di voto in materia federale.7
 § 45
 Circondari
 elettorali
@@ -825,18 +816,22 @@ elettorale
 politici di Bettingen e di Riehen hanno diritto ad almeno un seggio
 ciascuno.
 2 Il quoziente elettorale è stabilito dalla legge.
-3 I membri del Consiglio di Stato, il presidente del Governo, i presi-
+3 I membri del Consiglio di Stato, il presidente del Governo e i presi-
 
-denti dei tribunali e i loro supplenti come anche i giudici ordinari che
-esercitano la loro funzione a titolo accessorio sono eletti secondo il
-sistema maggioritario.
+denti dei tribunali sono eletti secondo il sistema maggioritario.8
 
 6
+7
+8
 
 12
 
+Abrogata nella votazione popolare del 15 nov. 2015, con effetto dal 30 dic. 2015. Garanzia
+dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
 Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 15 mar. 2015. Garanzia
 dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 4, 2014 7845).
+Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 30 dic. 2015. Garanzia
+dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
 
 131.222.1
 
@@ -1261,6 +1256,9 @@ decisioni del Consiglio di Stato, non possono far parte del Gran Consiglio.
 3 La legge disciplina i particolari. Per altre autorità, può stabilire ulte-
 
 riori incompatibilità.
+3 La legge disciplina i particolari. Per altre autorità, può stabilire ulte-
+
+riori incompatibilità.
 § 72
 Incompatibilità
 per parentela o
@@ -1303,9 +1301,6 @@ ziale dei dati fiscali.
 Lingua ufficiale
 
 1 La lingua ufficiale è il tedesco.
-2 Le autorità e i servizi dell’amministrazione sono autorizzati a corri-
-
-spondere anche in altre lingue.
 
 19
 
@@ -1313,6 +1308,9 @@ spondere anche in altre lingue.
 
 Costituzioni cantonali
 
+2 Le autorità e i servizi dell’amministrazione sono autorizzati a corri-
+
+spondere anche in altre lingue.
 § 77
 Responsabilità
 
@@ -1363,26 +1361,27 @@ Indipendenza
 2 Fatto salvo il segreto professionale, essi rendono pubblici i loro le-
 
 gami con gruppi d’interesse.
-§ 82
-Limitazione del
-numero di
-mandati
-consecutivi
 
 20
-
-1 Chi ha fatto ininterrottamente parte del Gran Consiglio per quattro
-
-legislature non è rieleggibile per la legislatura successiva.
-2 Le legislature già iniziate sono equiparate a legislature intere.
 
 Basilea Città
 
 131.222.1
 
+Limitazione del
+numero di
+mandati
+consecutivi
+
+1 Chi ha fatto ininterrottamente parte del Gran Consiglio per quattro
+
 Attività legislativa
 
 1 Il Gran Consiglio emana in forma di legge tutte le disposizioni fon-
+
+§ 82
+legislature non è rieleggibile per la legislatura successiva.
+2 Le legislature già iniziate sono equiparate a legislature intere.
 
 § 83
 damentali e importanti.
@@ -1443,24 +1442,24 @@ Pianificazione
 di Stato secondo le modalità previste dalla legge.
 2 Esso emana, approva ed esamina i piani nei casi previsti dalla legge.
 
-§ 87
-Atti amministrativi importanti
-
-Il Gran Consiglio decide in merito ad atti amministrativi importanti nei
-casi previsti dalla legge.
-
 21
 
 131.222.1
 
 Costituzioni cantonali
 
-§ 88
+§ 87
+Atti amministrativi importanti
+
+Il Gran Consiglio decide in merito ad atti amministrativi importanti nei
+casi previsti dalla legge.
+
 Decisioni
 finanziarie
 
 1 Il Gran Consiglio decide su:
 
+§ 88
 a.
 
 le spese che non sono di competenza esclusiva del Consiglio di
@@ -1484,10 +1483,11 @@ Gran Consiglio abbina la sua decisione a un mandato di prestazioni.
 § 89
 Elezioni
 
-1 Su proposta della sua commissione, il Gran Consiglio elegge i giudi-
+1 Su
 
-ci supplenti del Tribunale d’appello, del Tribunale civile, del Tribunale
-penale e del Tribunale delle assicurazioni sociali, come anche il difensore civico.
+proposta della sua commissione, il Gran Consiglio elegge il
+difensore civico e i giudici, sempre che la legge non preveda altrimenti.9
+
 2 La legge può affidare al Gran Consiglio ulteriori competenze eletto-
 
 rali.
@@ -1505,22 +1505,29 @@ li, del difensore civico e delle aziende amministrative autonome.
 § 91
 Altri compiti
 
-7
+9
+10
 
 22
-
-RS 101
 
 1 Il Gran Consiglio:
 
 a.
 
-esercita i diritti di partecipazione conferiti ai Cantoni dalla Costituzione federale7; sono eccettuate le risposte alle procedure
+esercita i diritti di partecipazione conferiti ai Cantoni dalla Costituzione federale10; sono eccettuate le risposte alle procedure
 di consultazione indette dalle autorità federali;
 
 b.
 
 decide i conflitti di competenza tra le autorità cantonali supreme;
+
+Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 30 dic. 2015. Garanzia
+dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+RS 101
+
+131.222.1
+
+Basilea Città
 
 c.
 
@@ -1535,14 +1542,7 @@ e.
 decide circa le rettifiche dei confini del territorio cantonale e
 urbano;
 
-131.222.1
-
-Basilea Città
-
-f.8
-
-...
-
+f.11 ...
 g.
 
 decide circa la validità delle iniziative popolari o deferisce direttamente la questione al Tribunale d’appello;
@@ -1595,13 +1595,8 @@ preparare le deliberazioni.
 
 dare informazioni, di consultare i documenti e di condurre inchieste
 nei limiti fissati dalla legge.
-§ 96
-Pubblicità dei
-dibattiti
 
-8
-
-I dibattiti del Gran Consiglio sono pubblici.
+11
 
 Abrogata in votazione popolare il 27 nov. 2011, con effetto dal 1° lug. 2012. Garanzia
 dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
@@ -1612,10 +1607,17 @@ dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
 
 Costituzioni cantonali
 
-§ 97
+§ 96
+Pubblicità dei
+dibattiti
+
+I dibattiti del Gran Consiglio sono pubblici.
+
 Convocazione
 
 1 Il Gran Consiglio è convocato dal presidente.
+
+§ 97
 2 Esso si riunisce ogni qual volta gli affari lo richiedano.
 3 Il Gran Consiglio si riunisce in seduta straordinaria:
 
@@ -1639,8 +1641,8 @@ se è presente la metà dei membri.
 Organizzazione e 1 L’organizzazione e la procedura interna del Gran Consiglio, nonché i
 procedura
 
-suoi rapporti con il Consiglio di Stato, con il Tribunale d’appello e con
-il difensore civico sono disciplinati dalla legge.
+suoi rapporti con il Consiglio di Stato, con i tribunali e con il difensore
+civico sono disciplinati dalla legge.12
 
 2 Il Gran Consiglio può emanare mediante decreto disposizioni di ese-
 
@@ -1659,6 +1661,17 @@ Gran Consiglio e presentargli proposte.
 Consiglio a titolo consultivo. Hanno il diritto di presentare proposte in
 merito a qualsiasi punto all’ordine del giorno.
 
+12
+
+24
+
+Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° lug. 2016. Garanzia
+dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+
+131.222.1
+
+Basilea Città
+
 3. Consiglio di Stato e amministrazione
 § 101
 Statuto e
@@ -1674,12 +1687,6 @@ Presidenza
 1 Il presidente del Governo presiede il Consiglio di Stato per la durata
 
 di una legislatura.
-24
-
-131.222.1
-
-Basilea Città
-
 2 Egli dirige, pianifica e coordina i lavori del Consiglio di Stato in
 
 quanto autorità collegiale e lo rappresenta all’interno e all’esterno.
@@ -1728,6 +1735,13 @@ alle relative deliberazioni in Gran Consiglio.
 2 Esso emana disposizioni normative sotto forma di ordinanza, sempre
 
 che la Costituzione o la legge l’autorizzi a farlo.
+
+25
+
+131.222.1
+
+Costituzioni cantonali
+
 3 La legge può prevedere che il Consiglio di Stato emani ulteriori di-
 
 sposizioni, per quanto la procedura legislativa non vi si presti. Essa
@@ -1741,18 +1755,13 @@ Convenzioni
 
 Il Consiglio di Stato ha la facoltà di concludere convenzioni, fatto
 salvo il diritto di approvazione del Gran Consiglio.
-25
 
-131.222.1
-
-Costituzioni cantonali
-
-§ 107
 Decisioni
 finanziarie
 
 1 Il Consiglio di Stato elabora il piano finanziario. Adotta il bilancio di
 
+§ 107
 previsione e il conto di Stato a destinazione del Gran Consiglio.
 2 Esso dispone di una propria competenza in materia di spese, nei
 
@@ -1784,11 +1793,18 @@ legge.
 5 Non dà attuazione a disposizioni che contraddicano al diritto federa-
 
 le, al diritto costituzionale cantonale o alle leggi cantonali.
-§ 109
+
+26
+
+Basilea Città
+
+131.222.1
+
 Stato di emergenza
 
 1 Il Consiglio di Stato può, anche senza base legale, prendere provve-
 
+§ 109
 dimenti per far fronte a turbamenti già in atto o imminenti della sicurezza e dell’ordine pubblici.
 2 Tali provvedimenti devono essere sottoposti senza indugio per ap-
 
@@ -1796,8 +1812,6 @@ provazione al Gran Consiglio. Decadono il più tardi un anno dopo
 essere entrati in vigore.
 § 110
 Altri compiti
-
-26
 
 1 Il Consiglio di Stato ha i compiti seguenti:
 
@@ -1813,11 +1827,7 @@ c.
 
 procede alle nomine che non siano di competenza di altri organi;
 
-131.222.1
-
-Basilea Città
-
-d.9 conferisce la cittadinanza;
+d.13 conferisce la cittadinanza;
 e.
 
 presenta al Gran Consiglio un rendiconto annuale su tutti i settori dell’amministrazione cantonale;
@@ -1845,6 +1855,17 @@ Governo e alle direzioni dei dipartimenti.
 
 tonale.
 
+13
+
+Accettata in votazione popolare il 27 nov. 2011, in vigore dal 1° lug. 2012. Garanzia
+dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
+
+27
+
+131.222.1
+
+Costituzioni cantonali
+
 4. Autorità giudiziarie
 § 112
 In genere
@@ -1871,39 +1892,33 @@ nale d’appello.
 2 La legge può istituire altre autorità della giurisdizione penale, segna-
 
 tamente per la giurisdizione penale minorile.
-
-9
-
-Accettata in votazione popolare il 27 nov. 2011, in vigore dal 1° lug. 2012. Garanzia
-dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
-
-27
-
-131.222.1
-
-Costituzioni cantonali
-
 3 La legge può attribuire competenze in materia di diritto penale ammi-
 
 nistrativo anche alle autorità amministrative cantonali o comunali. È
 fatto salvo il riesame in sede giudiziaria.
-§ 115
+§ 11514
 Giurisdizione
 amministrativa
 
-La giurisdizione amministrativa è esercitata dal Tribunale delle assicurazioni sociali, dalle commissioni di ricorso previste dalla legge e dal
-Tribunale d’appello.
+La giurisdizione amministrativa è esercitata dal Tribunale delle assicurazioni sociali, dalle commissioni di ricorso previste dalla legge, dal
+tribunale per il ricovero a scopo di assistenza e dal Tribunale
+d’appello.
+§ 116
 
 Giurisdizione
 costituzionale
 
+14
+15
+
+28
+
 1 Come Corte costituzionale, il Tribunale d’appello pronuncia su:
 
-§ 116
 a.
 
 i ricorsi per violazione dei diritti costituzionali garantiti dalla
-Costituzione federale10 o dalla Costituzione cantonale, quando
+Costituzione federale15 o dalla Costituzione cantonale, quando
 non vi siano altri rimedi giuridici per farli valere;
 
 b.
@@ -1919,6 +1934,14 @@ d.
 
 le controversie vertenti sulla protezione dell’autonomia dei
 Comuni.
+
+Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° lug. 2016. Garanzia
+dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+RS 101
+
+131.222.1
+
+Basilea Città
 
 2 Non sono impugnabili con ricorso alla Corte costituzionale:
 
@@ -1955,20 +1978,14 @@ prema nelle controversie civili, penali, amministrative e costituzionali.
 
 sciplinate dalla legge. Devono essere garantite l’affidabilità e la celerità dei procedimenti, nonché l’indipendenza dei tribunali in materia
 organizzativa.
-10
-
-28
-
-RS 101
-
-131.222.1
-
-Basilea Città
-
 3 Nell’ambito di convenzioni regionali, la legge può affidare determi-
 
 nate competenze giurisdizionali a tribunali regionali.
-4 Il Tribunale d’appello esercita la vigilanza su tutti i tribunali.
+4 Il
+
+Tribunale d’appello esercita la vigilanza su tutti i tribunali di
+istanza inferiore.16
+
 5 I tribunali fanno annualmente rapporto al Gran Consiglio.
 
 5. Difensore civico
@@ -1983,9 +2000,21 @@ Finanze e
 pianificazione
 finanziaria
 
+16
+
 1 Le finanze del Cantone e dei Comuni devono essere gestite in modo
 
 parsimonioso, economico, conforme agli imperativi congiunturali e al
+
+Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° lug. 2016. Garanzia
+dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+
+29
+
+131.222.1
+
+Costituzioni cantonali
+
 principio di causalità, nonché improntate ai bisogni dell’economia
 pubblica. A medio termine, devono essere equilibrate.
 2 Il Cantone e i Comuni provvedono a una pianificazione finanziaria
@@ -2021,12 +2050,6 @@ b.
 
 i redditi patrimoniali;
 
-29
-
-131.222.1
-
-Costituzioni cantonali
-
 c.
 
 le prestazioni della Confederazione e di terzi;
@@ -2056,6 +2079,13 @@ salità, dell’uguaglianza e della capacità economica.
 
 economicamente deboli, da incentivare la previdenza individuale e da
 salvaguardare la volontà produttiva e la competitività dei contribuenti.
+
+30
+
+131.222.1
+
+Basilea Città
+
 § 124
 Impiego dei
 fondi pubblici
@@ -2093,13 +2123,6 @@ pria personalità giuridica.
 3 Altre Chiese e comunità religiose possono essere riconosciute quali
 
 enti di diritto pubblico mediante revisione della Costituzione.
-
-30
-
-131.222.1
-
-Basilea Città
-
 § 127
 Autonomia
 
@@ -2127,6 +2150,12 @@ di eleggibilità
 riconosciuta quale ente di diritto pubblico e corrispondente alla loro
 confessione o religione, se adempiono le condizioni menzionate nel
 rispettivo Statuto.
+31
+
+131.222.1
+
+Costituzioni cantonali
+
 2 L’uscita dalla Chiesa o comunità religiosa è possibile in ogni tempo
 
 mediante dichiarazione scritta.
@@ -2159,12 +2188,6 @@ blico amministrano il loro patrimonio autonomamente sotto l’alta vigilanza del
 2 Esse possono riscuotere imposte dai loro membri. Gli ordinamenti fi-
 
 scali richiedono l’approvazione del Consiglio di Stato.
-31
-
-131.222.1
-
-Costituzioni cantonali
-
 3 La legge disciplina i loro altri diritti e oneri, segnatamente per quanto
 
 concerne l’insegnamento religioso nelle scuole o l’assistenza spirituale
@@ -2185,6 +2208,12 @@ loro enti e istituti.
 conforme al diritto federale e al diritto cantonale. Ne verifica inoltre la
 conformità con il diritto della Chiesa o comunità religiosa, per quanto
 la normativa della medesima lo preveda.
+
+32
+
+131.222.1
+
+Basilea Città
 
 2. Altre Chiese e comunità religiose
 § 132
@@ -2225,13 +2254,6 @@ Gran Consiglio. Esso deve raccogliere il consenso di almeno 51 deputati. Il decr
 4 Il decreto di riconoscimento stabilisce i diritti conferiti alla Chiesa o
 
 comunità religiosa e gli oneri ch’essa è tenuta ad adempiere.
-
-32
-
-131.222.1
-
-Basilea Città
-
 § 134
 Revoca del
 riconoscimento
@@ -2261,6 +2283,11 @@ li, nei penitenziari e in altre istituzioni pubbliche.
 
 menti culturali e per altri compiti d’interesse pubblico svolti dalle
 Chiese o comunità religiose.
+33
+
+131.222.1
+
+Costituzioni cantonali
 
 IX. Revisione della Costituzione
 § 137
@@ -2287,13 +2314,6 @@ sposizioni materialmente connesse.
 
 tiva generica che chiede una revisione parziale, il Gran Consiglio può
 sottoporre questa sua decisione al voto del Popolo.
-
-33
-
-131.222.1
-
-Costituzioni cantonali
-
 § 140
 Tutela
 dell’autonomia
@@ -2322,15 +2342,21 @@ applicabili della presente Costituzione.
 Emanazione di
 nuove disposizioni
 
+34
+
 Se in virtù della presente Costituzione devono essere emanate nuove
 disposizioni o modificate disposizioni esistenti, tali adeguamenti devono essere intrapresi senza indugio.
 
+131.222.1
+
+Basilea Città
+
+§ 143
 Iniziative
 popolari
 
 1 Le iniziative che sono state sottoposte per esame alla Cancelleria del-
 
-§ 143
 lo Stato secondo il § 4 della legge sulle iniziative e i referendum (IRG)
 e pubblicate prima dell’entrata in vigore della presente Costituzione,
 ma che, ai sensi del § 6 IRG, sono state depositate soltanto dopo,
@@ -2343,15 +2369,9 @@ vigore della presente Costituzione, le disposizioni dell’IRG si applicano conf
 § 144
 Autorità
 
-34
-
 I membri delle autorità rimangono in funzione sino alla fine del periodo amministrativo stabilito dal diritto anteriore.
-
-131.222.1
-
-Basilea Città
-
 § 145
+
 Gran Consiglio
 
 Le nuove disposizioni della presente Costituzione relative al numero
@@ -2381,8 +2401,14 @@ Riehen
 
 La funzione di giudice unico nei Comuni di Bettingen e di Riehen cessa con l’entrata in vigore della presente Costituzione. I procedimenti
 pendenti a tale data sono rimessi al Tribunale civile.
-§ 148
 
+35
+
+131.222.1
+
+Costituzioni cantonali
+
+§ 148
 Decreti urgenti
 del Gran
 Consiglio
@@ -2401,15 +2427,37 @@ rimangono in vigore anche se le spese di cui si tratta non sono state
 abbinate a un mandato di prestazioni come prescrive invece il nuovo
 diritto.
 
-35
+Modifica della
+Costituzione
+cantonale del
+3 giugno 2015
+
+1 La durata del mandato in corso dei presidenti dei tribunali, dei loro
+
+§ 15017
+supplenti e dei giudici nominati secondo il diritto vigente è prorogata
+fino all’inizio del mandato dei presidenti dei tribunali e dei giudici da
+nominare secondo il nuovo diritto.
+2 La durata del mandato in corso dei giudici supplenti del Tribunale
+
+delle assicurazioni sociali è prorogata fino all’inizio del mandato dei
+giudici del Tribunale delle assicurazioni sociali da nominare secondo il
+nuovo diritto.
+
+17
+
+36
+
+Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 30 dic. 2015. Garanzia
+dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
 
 131.222.1
 
-Costituzioni cantonali
+Basilea Città
 
 Indice delle materie
 I numeri indicano gli art. e parti di art. della Costituzione
-Aggreg91azioni
+Aggregazioni
 – garanzia
 – del territorio dei Comuni 58
 – dell’esistenza dei Comuni 58
@@ -2461,8 +2509,6 @@ progetti d’interesse
 – transfrontaliero 2
 – verifica dell’adempimento dei
 compiti 16
-
-36
 
 Bilancio
 – adozione del 107
@@ -2518,9 +2564,11 @@ cantonali al Consiglio
 – finanziamento dei compiti cantonali 62
 – garanzia
 
+37
+
 131.222.1
 
-Basilea Città
+Costituzioni cantonali
 
 – del territorio dei Comuni 58
 – del patrimonio dei Comuni 58
@@ -2578,6 +2626,8 @@ persone
 Chiesa (e) 126 ss
 – altre 132 statuto
 – revoca del riconoscimento 134
+
+38
 
 – riconoscimento cantonale di
 133
@@ -2638,11 +2688,9 @@ Tribunale
 Compiti 15 ss
 – adempimento statale dei suoi 15
 
-37
-
 131.222.1
 
-Costituzioni cantonali
+Basilea Città
 
 – alta vigilanza del Gran Consiglio
 90
@@ -2702,8 +2750,6 @@ comunale 64
 – istituti intercomunali 67
 – diritto ad almeno un seggio 46
 
-38
-
 – divisione del 58
 – esercizio del diritto di voto 42
 – esistenza del 58
@@ -2762,9 +2808,11 @@ Comunità religiose 126 ss
 – leggibilità nelle 128
 – non riconoscimento delle 132
 
+39
+
 131.222.1
 
-Basilea Città
+Costituzioni cantonali
 
 – oneri delle 130
 – prestazioni dello Stato 136
@@ -2824,6 +2872,8 @@ parte del 146
 – incombenze governative 104
 – incompatibilità 71
 
+40
+
 – per parentela 72
 – mandati al 93
 – partecipazione nel Cantone 66
@@ -2880,11 +2930,9 @@ Difensore civico 118 ss
 – durata del mandato del 73
 – elezioni del 89
 
-39
-
 131.222.1
 
-Costituzioni cantonali
+Basilea Città
 
 – incompatibilità 71
 – rapporti del Gran Consiglio con 99
@@ -2942,8 +2990,6 @@ Garanzia/e
 – dell’autonomia comunale 59
 – procedurali 12
 
-40
-
 Gran Consiglio 80 ss
 – alta vigilanza da parte del 90
 – annuale rapporto delle autorità
@@ -3000,9 +3046,11 @@ giudiziarie al 117
 – stato di emergenza 109
 – statuto del 80
 
+41
+
 131.222.1
 
-Basilea Città
+Costituzioni cantonali
 
 – urgenza 84
 Imposta (e)
@@ -3059,6 +3107,8 @@ Interesse pubblico
 – comunità religiose 136
 – principi dell’attività dello Stato 5
 
+42
+
 Legge/i
 – altri compiti del Consiglio di Stato
 110
@@ -3093,7 +3143,7 @@ di Stato 107
 130
 – diritto di voto 42
 – divisione dei poteri 69
-– durata del mandato 73
+– durata del mandato 73, 150
 – eleggibilità 70
 – elezioni da parte del Gran Consiglio 89
 – garanzie procedurali 12
@@ -3119,11 +3169,9 @@ sull’attività della autorità 75
 – dei tribunali 117
 – partecipazione nel Cantone 66
 
-41
-
 131.222.1
 
-Costituzioni cantonali
+Basilea Città
 
 – pianificazione globale del Consiglio di Stato 86
 – procedura dinanzi ai tribunali 117
@@ -3177,8 +3225,6 @@ Ordine pubblico
 – tutela dell’ordine pubblico 110
 Organizzazione/i
 – attività legislativa del Gran Consiglio 83
-
-42
 
 – decisioni del Gran Consiglio che
 non sottostanno a referendum 52
@@ -3237,9 +3283,11 @@ Proprietà
 Pubblicità
 – bilancio di previsione 119
 
+43
+
 131.222.1
 
-Basilea Città
+Costituzioni cantonali
 
 – conto di Stato 119
 – dei dibattiti 96
@@ -3297,6 +3345,8 @@ Sede
 – giurisdizione penale 114
 Sesso
 – divieto di qualsivoglia discriminazione 8
+
+44
 
 Sistema
 – perequazione finanziaria 63
@@ -3357,11 +3407,9 @@ popolazione 26
 – Stato
 – di diritto democratico 1
 
-43
-
 131.222.1
 
-Costituzioni cantonali
+Basilea Città
 
 – liberale 1
 – membro della Confederazione
@@ -3397,7 +3445,7 @@ dei 90
 – penali 117
 – competenza dei 112, 117
 – d’appello 43
-– durata del mandato 73
+– durata del mandato 73, 150
 – eleggibilità nei tribunali 70
 – elezione dei giudici supplenti del
 Tribunale
@@ -3414,8 +3462,6 @@ Tribunale
 – penale 44
 – dei presidenti dei 44
 – presidenti supplenti dei 44
-
-44
 
 – garanzie procedurali 12
 – giurisdizione
@@ -3465,3 +3511,11 @@ Votazioni
 – garanzia dei diritti fondamentali 11
 – partecipazione nel Cantone 66
 – segreto del voto 43
+
+45
+
+131.222.1
+
+46
+
+Costituzioni cantonali
