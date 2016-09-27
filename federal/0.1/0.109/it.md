@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convenzione del 13 dicembre 2006 sui diritti delle persone con disabilità"
 lang: "it"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160401-it-pdf-a.pdf"
+version: "2016-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160928/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160928-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 20132
 Strumento di adesione depositato dalla Svizzera il 15 aprile 2014
 Entrata in vigore per la Svizzera il 15 maggio 2014
 
-(Stato 1° aprile 2016)
+(Stato 28 settembre 2016)
 
 Gli Stati parte di questa Convenzione,
 (a) richiamando i principi proclamati nello Statuto delle Nazioni Unite3 che
@@ -1239,7 +1239,7 @@ rispettivi Governi, hanno firmato la presente Convenzione.
 
 Diritto dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 1° aprile 201610
+Campo d’applicazione il 28 settembre 201610
 Stati partecipanti
 
 Ratifica
@@ -1267,6 +1267,7 @@ Benin
 Bolivia
 Bosnia ed Erzegovina
 Brasile
+Brunei*
 Bulgaria
 Burkina Faso
 Burundi
@@ -1280,10 +1281,7 @@ Hong Kong*
 Macao
 Cipro*
 Colombia
-Congo (Brazzaville)
-Congo (Kinshasa)
-Cook, Isole
-Corea del Sud*
+Comore
 
 18 settembre
 11 febbraio
@@ -1307,6 +1305,7 @@ Corea del Sud*
 16 novembre
 12 marzo
 1° agosto
+11 aprile
 22 marzo
 23 luglio
 22 maggio
@@ -1320,10 +1319,7 @@ Corea del Sud*
 1° agosto
 27 giugno
 10 maggio
-2 settembre
-30 settembre
-8 maggio
-11 dicembre
+16 giugno
 
 10
 
@@ -1353,6 +1349,7 @@ Entrata in vigore
 2009
 2010
 2008
+2016
 2012
 2009
 2014
@@ -1366,10 +1363,7 @@ Entrata in vigore
 2008
 2011
 2011
-2014
-2015 A
-2009 A
-2008
+2016
 
 18 ottobre
 13 marzo
@@ -1393,6 +1387,7 @@ Entrata in vigore
 16 dicembre
 11 aprile
 31 agosto
+11 maggio
 21 aprile
 22 agosto
 21 giugno
@@ -1406,13 +1401,10 @@ Entrata in vigore
 31 agosto
 27 luglio
 9 giugno
-2 ottobre
-30 ottobre
-7 giugno
-10 gennaio
+16 luglio
 
-RU 2014 1119 3269, 2015 3763, 2016 1145.
-Una versione aggiornata del campo d’applicazione è pubblicata sul Sito internet del
+RU 2014 1119 3269, 2015 3763, 2016 1145 e 3409.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 2012
@@ -1437,6 +1429,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2009
 2010
 2008
+2016
 2012
 2009
 2014
@@ -1450,10 +1443,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2008
 2011
 2011
-2014
-2015
-2009
-2009
+2016
 
 0.109
 
@@ -1464,6 +1454,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
+Cook, Isole
+Corea del Sud*
 Costa d’Avorio
 Costa Rica
 Croazia
@@ -1478,6 +1472,7 @@ Emirati Arabi Uniti
 Estonia*
 Etiopia
 Filippine
+Finlandia
 Francia* **
 Gabon
 Gambia
@@ -1500,16 +1495,13 @@ India
 Indonesia
 Iran*
 Iraq
+Islanda
 Israele*
-Italia
-Kazakistan
-Kenya
-Kiribati
-Kuwait*
-Laos
-Lesotho
-Lettonia**
 
+2 settembre
+30 settembre
+8 maggio
+11 dicembre
 10 gennaio
 1° ottobre
 15 agosto
@@ -1524,6 +1516,7 @@ Lettonia**
 30 maggio
 7 luglio
 15 aprile
+11 maggio
 18 febbraio
 1° ottobre
 6 luglio
@@ -1546,18 +1539,15 @@ Lettonia**
 30 novembre
 23 ottobre
 20 marzo
+23 settembre
 28 settembre
-15 maggio
-21 aprile
-19 maggio
-27 settembre
-22 agosto
-25 settembre
-2 dicembre
-1° marzo
 
 Entrata in vigore
 
+2014
+2015 A
+2009 A
+2008
 2014
 2008
 2007
@@ -1572,6 +1562,7 @@ Entrata in vigore
 2012
 2010
 2008
+2016
 2010
 2007
 2015 A
@@ -1594,16 +1585,13 @@ Entrata in vigore
 2011
 2009 A
 2013 A
+2016
 2012
-2009
-2015
-2008
-2013 A
-2013 A
-2009
-2008 A
-2010
 
+2 ottobre
+30 ottobre
+7 giugno
+10 gennaio
 9 febbraio
 31 ottobre
 3 maggio
@@ -1618,6 +1606,7 @@ Entrata in vigore
 29 giugno
 6 agosto
 15 maggio
+10 giugno
 20 marzo
 3 maggio
 5 agosto
@@ -1640,16 +1629,13 @@ Entrata in vigore
 30 dicembre
 22 novembre
 19 aprile
+23 ottobre
 28 ottobre
-14 giugno
-21 maggio
-18 giugno
-27 ottobre
-21 settembre
-25 ottobre
-1° gennaio
-31 marzo
 
+2014
+2015
+2009
+2009
 2014
 2008
 2008
@@ -1664,6 +1650,7 @@ Entrata in vigore
 2012
 2010
 2008
+2016
 2010
 2008
 2015
@@ -1686,15 +1673,9 @@ Entrata in vigore
 2011
 2009
 2013
+2016
 2012
-2009
-2015
-2008
-2013
-2013
-2009
-2009
-2010
+
 29
 
 0.109
@@ -1706,6 +1687,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Italia
+Kazakistan
+Kenya
+Kiribati
+Kuwait*
+Laos
+Lesotho
+Lettonia**
 Liberia
 Lituania*
 Lussemburgo
@@ -1735,23 +1724,21 @@ Nigeria
 Norvegia*
 Nuova Zelanda a
 Oman
+Paesi Bassi* **
 Pakistan
 Palau
 Palestina
 Panama
 Papua Nuova Guinea
-Paraguay
-Perù
-Polonia*
-Portogallo**
-Qatar
-Regno Unito*
-Romania**
-Ruanda
-Russia
-Saint Vincent e Grenadine
-San Marino
 
+15 maggio
+21 aprile
+19 maggio
+27 settembre
+22 agosto
+25 settembre
+2 dicembre
+1° marzo
 26 luglio
 18 agosto
 26 settembre
@@ -1781,27 +1768,25 @@ San Marino
 3 giugno
 25 settembre
 6 gennaio
+14 giugno
 5 luglio
 11 giugno
 2 aprile
 7 agosto
 26 settembre
-3 settembre
-30 gennaio
-25 settembre
-23 settembre
-13 maggio
-8 giugno
-31 gennaio
-15 dicembre
-25 settembre
-29 ottobre
-22 febbraio
 
 30
 
 Entrata in vigore
 
+2009
+2015
+2008
+2013 A
+2013 A
+2009
+2008 A
+2010
 2012
 2010
 2011
@@ -1831,23 +1816,21 @@ Entrata in vigore
 2013
 2008
 2009
+2016
 2011
 2013
 2014 A
 2007
 2013
-2008
-2008
-2012
-2009
-2008
-2009
-2011
-2008 A
-2012
-2010 A
-2008
 
+14 giugno
+21 maggio
+18 giugno
+27 ottobre
+21 settembre
+25 ottobre
+1° gennaio
+31 marzo
 25 agosto
 17 settembre
 26 ottobre
@@ -1877,23 +1860,21 @@ Entrata in vigore
 3 luglio
 25 ottobre
 5 febbraio
+14 luglio
 4 agosto
 11 luglio
 2 maggio
 3 maggio
 26 ottobre
-3 ottobre
-3 maggio
-25 ottobre
-23 ottobre
-12 giugno
-8 luglio
-2 marzo
-14 gennaio
-25 ottobre
-28 novembre
-3 maggio
 
+2009
+2015
+2008
+2013
+2013
+2009
+2009
+2010
 2012
 2010
 2011
@@ -1923,22 +1904,12 @@ Entrata in vigore
 2013
 2008
 2009
+2016
 2011
 2013
 2014
 2008
 2013
-2008
-2008
-2012
-2009
-2008
-2009
-2011
-2009
-2012
-2010
-2008
 
 0.109
 
@@ -1949,6 +1920,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Paraguay
+Perù
+Polonia*
+Portogallo**
+Qatar
+Regno Unito*
+Romania**
+Ruanda
+Russia
+Saint Vincent e Grenadine
+San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -1981,10 +1963,18 @@ Uruguay
 Vanuatu
 Venezuela*
 Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+3 settembre
+30 gennaio
+25 settembre
+23 settembre
+13 maggio
+8 giugno
+31 gennaio
+15 dicembre
+25 settembre
+29 ottobre
+22 febbraio
 5 novembre
 2 ottobre
 7 settembre
@@ -2017,17 +2007,20 @@ Zimbabwe
 23 ottobre
 24 settembre
 5 febbraio
-26 marzo
-1° febbraio
-23 settembre
-
-*
-**
-
-a
 
 Entrata in vigore
 
+2008
+2008
+2012
+2009
+2008
+2009
+2011
+2008 A
+2012
+2010 A
+2008
 2015 A
 2009
 2010
@@ -2060,10 +2053,28 @@ Entrata in vigore
 2008
 2013 A
 2015
-2009
-2010
-2013 A
 
+3 ottobre
+2008
+3 maggio
+2008
+25 ottobre
+2012
+23 ottobre
+2009
+12 giugno
+2008
+8 luglio
+2009
+2 marzo
+2011
+14 gennaio
+2009
+25 ottobre
+2012
+28 novembre 2010
+3 maggio
+2008
 5 dicembre 2015
 1° novembre 2009
 7 ottobre
@@ -2123,27 +2134,52 @@ Entrata in vigore
 2013
 7 marzo
 2015
-25 aprile
-2009
-3 marzo
-2010
-23 ottobre
-2013
-
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, ad eccezione di
-quelle della Svizzera. I testi in francese e inglese possono essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
-La Conv. non si applica a Tokelau.
 
 31
 
 0.109
 
 Diritto dell’uomo e libertà fondamentali
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Yemen
+Zambia
+Zimbabwe
+
+26 marzo
+1° febbraio
+23 settembre
+
+*
+**
+
+a
+
+Entrata in vigore
+
+2009
+2010
+2013 A
+
+25 aprile
+3 marzo
+23 ottobre
+
+2009
+2010
+2013
+
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo originale può essere consultato sul sito Internet: www.untreaty.un.org/
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
+La Conv. non si applica a Tokelau.
 
 Obiezioni
 Svizzera
@@ -2171,6 +2207,13 @@ momento dell’adesione:
 «Il Consiglio federale svizzero ha esaminato la dichiarazione formulata dal Governo
 della Repubblica Islamica dell’Iran al momento della sua adesione alla Convenzione
 sui diritti delle persone con disabilità.
+
+32
+
+Diritti delle persone con disabilità. Conv.
+
+0.109
+
 Il Consiglio federale rammenta che, indipendentemente dalla denominazione che le
 viene attribuita, una dichiarazione costituisce una riserva qualora escluda o modifichi l’effetto giuridico di determinate disposizioni del trattato a cui si riferisce. Il
 Consiglio federale svizzero ritiene che, in sostanza, la dichiarazione della Repubblica Islamica dell’Iran costituisca una riserva alla Convenzione.
@@ -2182,13 +2225,6 @@ far prevalere. Di conseguenza, la riserva è incompatibile con l’oggetto e lo 
 della Convenzione e, pertanto, inammissibile conformemente all’articolo 46 paragrafo 1 di detta Convenzione.
 È nell’interesse comune degli Stati che l’oggetto e lo scopo degli strumenti cui essi
 hanno deciso di aderire vengano rispettati da tutte le Parti e che gli Stati stessi siano
-
-32
-
-Diritti delle persone con disabilità. Conv.
-
-0.109
-
 disposti a modificare la propria legislazione per adempiere agli obblighi derivanti
 dalle convenzioni di cui sono parte.
 Il Consiglio federale svizzero fa pertanto obiezione alla riserva della Repubblica
