@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.432"
 title: "Verordnung über die Zulassungsbeschränkungen zu den medizinischen Studiengängen der Universität Zürich"
 lang: "de"
-version: "2011-02-01"
-source: "https://zh.odat.ch/cc/415.432-072.html"
+version: "2016-09-28"
+source: "https://zh.odat.ch/cc/415.432-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21971"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,23 +22,27 @@ Der Regierungsrat beschliesst:
 
 Diese Verordnung regelt die Anordnung und Durchführung von Zulassungsbeschränkungen und die Studienplatzzuteilung zu den Bachelor- und Masterstudiengängen an der Medizinischen Fakultät sowie der Vetsuisse-Fakultät der Universität Zürich.
 
-###### § 2 Ausländische Studienanwärterinnen und -anwärter
+###### § 2[^3] Ausländische Studienanwärterinnen und -anwärter
 
 <sup>1</sup> Ausländische Studienanwärterinnen und -anwärter können zum Studium an der Medizinischen Fakultät oder der Vetsuisse-Fakultät zugelassen werden, wenn sie einer der folgenden Kategorien angehören:
 
 - a. Staatsangehörige des Fürstentums Liechtenstein,
 - b. in der Schweiz oder im Fürstentum Liechtenstein niedergelassene Ausländerinnen und Ausländer,
-- c. andere Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, deren Eltern in der Schweiz niedergelassen sind,
-- d. andere Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, die mit einer Schweizerin oder einem Schweizer verheiratet sind, bzw. deren Ehegatten entweder seit mindestens fünf Jahren in der Schweiz niedergelassen oder seit mindestens fünf Jahren im Besitz einer schweizerischen Arbeitsbewilligung sind,
-- e. andere Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, die seit mindestens fünf Jahren im Besitz einer schweizerischen Arbeitsbewilligung sind, bzw. Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, deren Eltern seit mindestens fünf Jahren im Besitz einer schweizerischen Arbeitsbewilligung sind,
-- f. andere Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, die einen schweizerischen oder kantonalen, schweizerisch anerkannten Maturitätsausweis (nach der Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen[^3] und dem Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 16. Januar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen[^4]) oder einen eidgenössischen Berufsmaturitätsausweis in Verbindung mit dem Ausweis über bestandene Ergänzungsprüfungen (nach der Verordnung vom 19. Dezember 2003 über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen[^5]) haben,
-- g. Kinder mit Wohnsitz in der Schweiz, deren Eltern Wohnsitz in der Schweiz haben und Staatsangehörige eines Mitgliedstaates der Europäischen Union sind, sofern sie noch nicht 21 Jahre alt sind oder wenn ihnen Unterhalt gewährt wird (gemäss Freizügigkeitsabkommen mit der EG[^6], Anhang 1, Art. 3 § 6),
-- h. Kinder, deren Eltern in der Schweiz Diplomatenstatus geniessen,
-- i. von der Schweiz anerkannte Flüchtlinge.
+- c. Staatsangehörige eines Mitgliedstaates der Europäischen Union sowie von Island und Norwegen, mit einer Aufenthaltsbewilligung EU/EFTA mit dem Vermerk «Erwerbstätigkeit» in der Schweiz, die eine berufliche Tätigkeit mit engem Zusammenhang mit dem Medizinstudium nachweisen können (gemäss Freizügigkeitsabkommen [FZA] mit der EU[^4], Anhang I, Art. 9 Abs. 3),
+- d. Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines Mitgliedstaates der Europäischen Union, von Island, Norwegen und des Fürstentums Liechtenstein, mit Aufenthaltsbewilligung als Familienmitglied einer Bürgerin oder eines Bürgers der EU/EFTA in der Schweiz (gemäss FZA[^4], Anhang I, Art. 3 Abs. 6),
+- e. Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz
+  - 1. deren Eltern in der Schweiz niedergelassen sind,
+  - 2. die mit einer Schweizerin oder einem Schweizer verheiratet sind,
+  - 3. deren Ehegatten seit mindestens fünf Jahren in der Schweiz niedergelassen sind oder über eine schweizerische Arbeitsbewilligung verfügen,
+  - 4. die seit mindestens fünf Jahren über eine schweizerische Arbeitsbewilligung verfügen,
+  - 5. deren Eltern seit mindestens fünf Jahren über eine schweizerische Arbeitsbewilligung verfügen,
+  - 6. die einen schweizerischen oder kantonalen, schweizerisch anerkannten Maturitätsausweis (nach der Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen[^5] und dem Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 16. Januar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen[^6]) oder einen eidgenössischen Berufsmaturitätsausweis in Verbindung mit dem Ausweis über bestandene Ergänzungsprüfungen (nach der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen[^7]) haben,
+- f. Kinder, deren Eltern in der Schweiz Diplomatenstatus geniessen,
+- g. von der Schweiz anerkannte Flüchtlinge.
 
-<sup>2</sup> Die Ausländerinnen und Ausländer nach Abs. 1 lit. a bis h müssen spätestens am letzten Tag der von der Schweizerischen Universitätskonferenz festgelegten Voranmeldefrist für das Medizinstudium im Besitz der Dokumente sein, auf denen ihre Zugangsberechtigung zum Medizinstudium beruht. Der Vorbildungsausweis kann nachgereicht werden.
+<sup>2</sup> Ausländerinnen und Ausländer nach Abs. 1 lit. a–f müssen die Dokumente zum Nachweis der Zugangsberechtigung spätestens am letzten Tag der von Swissuniversities oder einem anderen in Absprache mit den Hochschulträgern bestimmten Organ festgelegten Voranmeldefrist einreichen. Der Vorbildungsausweis kann nachgereicht werden.
 
-<sup>3</sup> Wer als Flüchtling nach Abs. 1 lit. i zugelassen werden will, muss spätestens am letzten Tag der von der Schweizerischen Universitätskonferenz festgelegten Voranmeldefrist für das Medizinstudium in der Schweiz ein Asylgesuch gestellt haben und spätestens am letzten Tag der Immatrikulationsfrist der Universität, an der er einen Studienplatz zugeteilt erhält, als Flüchtling anerkannt sein.
+<sup>3</sup> Flüchtlinge nach Abs. 1 lit. g müssen spätestens am letzten Tag der von Swissuniversities oder einem anderen in Absprache mit den Hochschulträgern bestimmten Organ festgelegten Voranmeldefrist ein Asylgesuch gestellt haben. Sie müssen spätestens am letzten Tag der Immatrikulationsfrist der Universität, an der sie einen Studienplatz zugeteilt erhalten, als Flüchtling anerkannt sein.
 
 ###### § 3 Zahl der Studienplätze
 
@@ -62,7 +66,7 @@ Die Bestimmungen der Universität über Zulassung und Immatrikulation finden erg
 
 ###### § 6
 
-<sup>1</sup> Wer einen Bachelorstudiengang aufnehmen will, muss sich innert der von der Schweizerischen Universitätskonferenz festgelegten Frist bei der Rektorenkonferenz der Schweizer Universitäten oder einem anderen in Absprache mit den übrigen Hochschulträgern bestimmten Organ voranmelden.
+<sup>1</sup> Wer einen Bachelorstudiengang aufnehmen will, muss sich innert der von Swissuniversities oder einem anderen in Absprache mit den Hochschulträgern bestimmten Organ festgelegten Frist bei Swissuniversities oder einem anderen in Absprache mit den Hochschulträgern bestimmten Organ voranmelden.[^3]
 
 <sup>2</sup> Nicht fristgerecht eingereichte Voranmeldungen werden nicht berücksichtigt.
 
@@ -74,9 +78,9 @@ Die Bestimmungen der Universität über Zulassung und Immatrikulation finden erg
 
 <sup>2</sup> Der Test dient der Abklärung der Eignung für den angestrebten Studiengang.
 
-###### § 8 b. Organisation und Durchführung
+###### § 8[^3] b. Organisation und Durchführung
 
-Das Generalsekretariat der Schweizerischen Universitätskonferenz oder ein anderes in Absprache mit den übrigen Hochschulträgern bestimmtes Organ wird mit der Organisation und Durchführung des Eignungstests beauftragt.
+Swissuniversities oder ein anderes in Absprache mit den Hochschulträgern bestimmtes Organ wird mit der Organisation und Durchführung des Eignungstests beauftragt.
 
 ###### § 9 c. Nichtbezahlung der Testgebühr
 
@@ -226,7 +230,8 @@ Für Studienanwärterinnen und -anwärter, die ab Frühlingssemester 2011 ins f�
 
 [^1]: OS 66, 26; Begründung siehe ABl 2010, 3005.
 [^2]: Inkrafttreten: 1. Februar 2011.
-[^3]: SR 413.11.
-[^4]: LS 410.5.
-[^5]: SR 413.14.
-[^6]: SR 0.142.112.681.
+[^3]: Fassung gemäss RRB vom 28. September 2016 (OS 71, 434; ABl 2016-10-07). In Kraft seit 1. November 2016.
+[^4]: SR 0.142.112.681.
+[^5]: SR 413.11.
+[^6]: LS 410.5.
+[^7]: SR 413.14.
