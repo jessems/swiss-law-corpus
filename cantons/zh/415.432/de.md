@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.432"
 title: "Verordnung über die Zulassungsbeschränkungen zu den medizinischen Studiengängen der Universität Zürich"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/121565/de"
+version: "2016-09-28"
+source: "https://www.lexfind.ch/tolv/121567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21971"
 format: "pdf"
 ---
@@ -24,29 +24,28 @@ Der Regierungsrat beschliesst:
 von Zulassungsbeschränkungen und die Studienplatzzuteilung zu den
 Bachelor- und Masterstudiengängen an der Medizinischen Fakultät
 sowie der Vetsuisse-Fakultät der Universität Zürich.
-§ 2. 1 Ausländische Studienanwärterinnen und -anwärter können Ausländische
+§ 2.7 1 Ausländische Studienanwärterinnen und -anwärter können Ausländische
 zum Studium an der Medizinischen Fakultät oder der Vetsuisse-Fakul- Studientät zugelassen werden, wenn sie einer der folgenden Kategorien ange- anwärterinnen
 und -anwärter
 hören:
 a. Staatsangehörige des Fürstentums Liechtenstein,
 b. in der Schweiz oder im Fürstentum Liechtenstein niedergelassene
 Ausländerinnen und Ausländer,
-c. andere Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz,
-deren Eltern in der Schweiz niedergelassen sind,
-d. andere Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz,
-die mit einer Schweizerin oder einem Schweizer verheiratet sind,
-bzw. deren Ehegatten entweder seit mindestens fünf Jahren in der
-Schweiz niedergelassen oder seit mindestens fünf Jahren im Besitz
-einer schweizerischen Arbeitsbewilligung sind,
-e. andere Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz,
-die seit mindestens fünf Jahren im Besitz einer schweizerischen
-Arbeitsbewilligung sind, bzw. Ausländerinnen und Ausländer mit
-Wohnsitz in der Schweiz, deren Eltern seit mindestens fünf Jahren
-im Besitz einer schweizerischen Arbeitsbewilligung sind,
-f. andere Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz,
-die einen schweizerischen oder kantonalen, schweizerisch anerkannten Maturitätsausweis (nach der Verordnung vom 15. Februar
-1995 über die Anerkennung von gymnasialen Maturitätsausweisen4
-und dem Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 16. Januar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen3) oder einen eidgenös1. 4. 11 - 72
+c. Staatsangehörige eines Mitgliedstaates der Europäischen Union
+sowie von Island und Norwegen, mit einer Aufenthaltsbewilligung
+EU/EFTA mit dem Vermerk «Erwerbstätigkeit» in der Schweiz,
+die eine berufliche Tätigkeit mit engem Zusammenhang mit dem
+Medizinstudium nachweisen können (gemäss Freizügigkeitsabkommen [FZA] mit der EU6, Anhang I, Art. 9 Abs. 3),
+d. Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines Mitgliedstaates der Europäischen Union, von Island,
+Norwegen und des Fürstentums Liechtenstein, mit Aufenthaltsbewilligung als Familienmitglied einer Bürgerin oder eines Bürgers
+der EU/EFTA in der Schweiz (gemäss FZA6, Anhang I, Art. 3
+Abs. 6),
+e. Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz
+1. deren Eltern in der Schweiz niedergelassen sind,
+2. die mit einer Schweizerin oder einem Schweizer verheiratet sind,
+3. deren Ehegatten seit mindestens fünf Jahren in der Schweiz niedergelassen sind oder über eine schweizerische Arbeitsbewilligung verfügen,
+
+1. 1. 17 - 95
 
 1
 
@@ -54,26 +53,27 @@ und dem Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirekto
 
 Zulassungsbeschränkungen zu den med. Studiengängen – V
 
-sischen Berufsmaturitätsausweis in Verbindung mit dem Ausweis
-über bestandene Ergänzungsprüfungen (nach der Verordnung vom
-19. Dezember 2003 über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen5)
-haben,
-g. Kinder mit Wohnsitz in der Schweiz, deren Eltern Wohnsitz in der
-Schweiz haben und Staatsangehörige eines Mitgliedstaates der
-Europäischen Union sind, sofern sie noch nicht 21 Jahre alt sind
-oder wenn ihnen Unterhalt gewährt wird (gemäss Freizügigkeitsabkommen mit der EG6, Anhang 1, Art. 3 § 6),
-h. Kinder, deren Eltern in der Schweiz Diplomatenstatus geniessen,
-i. von der Schweiz anerkannte Flüchtlinge.
-2 Die Ausländerinnen und Ausländer nach Abs. 1 lit. a bis h müssen
-spätestens am letzten Tag der von der Schweizerischen Universitätskonferenz festgelegten Voranmeldefrist für das Medizinstudium im
-Besitz der Dokumente sein, auf denen ihre Zugangsberechtigung zum
-Medizinstudium beruht. Der Vorbildungsausweis kann nachgereicht
-werden.
-3 Wer als Flüchtling nach Abs. 1 lit. i zugelassen werden will, muss
-spätestens am letzten Tag der von der Schweizerischen Universitätskonferenz festgelegten Voranmeldefrist für das Medizinstudium in der
-Schweiz ein Asylgesuch gestellt haben und spätestens am letzten Tag
-der Immatrikulationsfrist der Universität, an der er einen Studienplatz
-zugeteilt erhält, als Flüchtling anerkannt sein.
+4. die seit mindestens fünf Jahren über eine schweizerische Arbeitsbewilligung verfügen,
+5. deren Eltern seit mindestens fünf Jahren über eine schweizerische Arbeitsbewilligung verfügen,
+6. die einen schweizerischen oder kantonalen, schweizerisch anerkannten Maturitätsausweis (nach der Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen4 und dem Reglement der Schweizerischen Konferenz
+der kantonalen Erziehungsdirektoren vom 16. Januar 1995 über
+die Anerkennung von gymnasialen Maturitätsausweisen3) oder
+einen eidgenössischen Berufsmaturitätsausweis in Verbindung
+mit dem Ausweis über bestandene Ergänzungsprüfungen (nach
+der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines
+eidgenössischen Berufsmaturitätszeugnisses zu den universitären
+Hochschulen5) haben,
+f. Kinder, deren Eltern in der Schweiz Diplomatenstatus geniessen,
+g. von der Schweiz anerkannte Flüchtlinge.
+2 Ausländerinnen und Ausländer nach Abs. 1 lit. a–f müssen die
+Dokumente zum Nachweis der Zugangsberechtigung spätestens am
+letzten Tag der von Swissuniversities oder einem anderen in Absprache mit den Hochschulträgern bestimmten Organ festgelegten Voranmeldefrist einreichen. Der Vorbildungsausweis kann nachgereicht werden.
+3 Flüchtlinge nach Abs. 1 lit. g müssen spätestens am letzten Tag
+der von Swissuniversities oder einem anderen in Absprache mit den
+Hochschulträgern bestimmten Organ festgelegten Voranmeldefrist ein
+Asylgesuch gestellt haben. Sie müssen spätestens am letzten Tag der
+Immatrikulationsfrist der Universität, an der sie einen Studienplatz
+zugeteilt erhalten, als Flüchtling anerkannt sein.
 Zahl der
 Studienplätze
 
@@ -87,14 +87,15 @@ Zulassungsbeschränkungen
 
 § 4. 1 Zulassungsbeschränkungen werden angeordnet, wenn die
 Zahl der Voranmeldungen für das erste Studienjahr der Bachelorstudiengänge trotz Umleitung an andere Universitäten und Berücksichtigung der durchschnittlichen Rückzugsquote die Anzahl Studienplätze gemäss § 3 um mindestens 10% überschreitet.
-2 Zulassungsbeschränkungen werden für jede Studienrichtung einzeln angeordnet.
-3 Eine für einen Bachelorstudiengang angeordnete Zulassungsbeschränkung gilt jeweils auch für die anschliessenden Masterstudiengänge der betreffenden Kohorte.
 
 2
 
 Zulassungsbeschränkungen zu den med. Studiengängen – V
 
 415.432
+
+2 Zulassungsbeschränkungen werden für jede Studienrichtung einzeln angeordnet.
+3 Eine für einen Bachelorstudiengang angeordnete Zulassungsbeschränkung gilt jeweils auch für die anschliessenden Masterstudiengänge der betreffenden Kohorte.
 
 § 5. Die Bestimmungen der Universität über Zulassung und Im- Zulassungsbestimmungen
 matrikulation finden ergänzend Anwendung.
@@ -105,10 +106,8 @@ Zürich
 2. Abschnitt: Zulassung zu einem Bachelorstudiengang
 A. Voranmeldung
 § 6. 1 Wer einen Bachelorstudiengang aufnehmen will, muss sich
-innert der von der Schweizerischen Universitätskonferenz festgelegten
-Frist bei der Rektorenkonferenz der Schweizer Universitäten oder einem
-anderen in Absprache mit den übrigen Hochschulträgern bestimmten
-Organ voranmelden.
+innert der von Swissuniversities oder einem anderen in Absprache mit
+den Hochschulträgern bestimmten Organ festgelegten Frist bei Swissuniversities oder einem anderen in Absprache mit den Hochschulträgern bestimmten Organ voranmelden.7
 2 Nicht fristgerecht eingereichte Voranmeldungen werden nicht
 berücksichtigt.
 
@@ -118,20 +117,20 @@ hat sich einem Test zu unterziehen, sofern Zulassungsbeschränkungen a. Teilnahm
 angeordnet wurden.
 2 Der Test dient der Abklärung der Eignung für den angestrebten
 Studiengang.
-§ 8. Das Generalsekretariat der Schweizerischen Universitäts- b. Organisation
-konferenz oder ein anderes in Absprache mit den übrigen Hochschul- und Durchträgern bestimmtes Organ wird mit der Organisation und Durchfüh- führung
-rung des Eignungstests beauftragt.
+§ 8.7 Swissuniversities oder ein anderes in Absprache mit den b. Organisation
+Hochschulträgern bestimmtes Organ wird mit der Organisation und und Durchführung
+Durchführung des Eignungstests beauftragt.
 § 9. Wer die Testgebühr nicht bis zum festgesetzten Termin bezahlt, c. Nichtbezahlung der
 wird nicht zum Test zugelassen.
 Testgebühr
 
-§ 10. 1 Wer den ordnungsgemässen Testablauf stört, kann durch d. Unregeldie Aufsichtsperson von der weiteren Teilnahme am Test ausgeschlossen mässigkeiten
-werden. Als Testergebnis zählt das bis zum Ausschluss erzielte Resultat.
-2 Wer das Testergebnis durch Unredlichkeiten zu beeinflussen versucht, kann durch die Aufsichtsperson von der weiteren Teilnahme am
-Test ausgeschlossen werden. Unredlichkeiten sind namentlich das
-Verwenden unerlaubter Hilfsmittel sowie das Bearbeiten eines Testabschnittes ausserhalb der dafür zugestandenen Zeit.
+1
 
-1. 4. 11 - 72
+§ 10.
+Wer den ordnungsgemässen Testablauf stört, kann durch d. Unregeldie Aufsichtsperson von der weiteren Teilnahme am Test ausgeschlossen mässigkeiten
+werden. Als Testergebnis zählt das bis zum Ausschluss erzielte Resultat.
+
+1. 1. 17 - 95
 
 3
 
@@ -139,6 +138,9 @@ Verwenden unerlaubter Hilfsmittel sowie das Bearbeiten eines Testabschnittes aus
 
 Zulassungsbeschränkungen zu den med. Studiengängen – V
 
+2 Wer das Testergebnis durch Unredlichkeiten zu beeinflussen versucht, kann durch die Aufsichtsperson von der weiteren Teilnahme am
+Test ausgeschlossen werden. Unredlichkeiten sind namentlich das
+Verwenden unerlaubter Hilfsmittel sowie das Bearbeiten eines Testabschnittes ausserhalb der dafür zugestandenen Zeit.
 3 Wird eine Studienanwärterin oder ein Studienanwärter wegen
 Unredlichkeit von der weiteren Teilnahme am Test ausgeschlossen oder
 werden Unredlichkeiten nach Abschluss des Tests festgestellt, gilt ein
@@ -185,7 +187,6 @@ Hochschulträgern
 
 § 14. Organisation und Durchführung des Eignungstests sowie das
 anschliessende Zuteilungsverfahren werden mit den anderen Hochschulträgern, die den Eignungstest durchführen, koordiniert.
-
 4
 
 Zulassungsbeschränkungen zu den med. Studiengängen – V
@@ -220,7 +221,7 @@ einem Wechsel
 §§ 16 f. sind an die Universität Zürich zu richten.
 2 Gesuche für einen Wechsel gemäss § 17 sind mit der Semestereinschreibung einzureichen.
 
-1. 4. 11 - 72
+1. 1. 17 - 95
 
 5
 
@@ -295,7 +296,7 @@ C. Bestätigung der Studienaufnahme
 § 25. 1 Wer zugelassen ist und den Studienplatz beansprucht, bestätigt dies der Universität Zürich innert zehn Tagen nach Erhalt des Entscheides.
 2 Bleibt die Bestätigung aus, verfällt der Anspruch auf einen Studienplatz. Die frei gewordenen Studienplätze werden nach dem Verfahren gemäss §§ 21 ff. Studienanwärterinnen und -anwärtern zugeteilt, die noch keinen Studienplatz erhalten haben.
 
-1. 4. 11 - 72
+1. 1. 17 - 95
 
 7
 
@@ -319,6 +320,8 @@ Inkrafttreten: 1. Februar 2011.
 4 SR 413.11.
 5 SR 413.14.
 6 SR 0.142.112.681.
+7 Fassung gemäss RRB vom 28. September 2016 (OS 71, 434; ABl 2016-10-07).
+In Kraft seit 1. November 2016.
 2
 
 8
