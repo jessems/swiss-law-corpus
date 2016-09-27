@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160401-de-pdf-a.pdf"
+version: "2016-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160928/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160928-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 20132
 Beitrittsurkunde von der Schweiz hinterlegt am 15. April 2014
 In Kraft getreten für die Schweiz am 15. Mai 2014
 
-(Stand am 1. April 2016)
+(Stand am 28. September 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 a)
@@ -1618,7 +1618,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 1. April 201614
+Geltungsbereich am 28. September 201614
 Vertragsstaaten
 
 Ratifikation
@@ -1648,6 +1648,7 @@ Benin
 Bolivien
 Bosnien und Herzegowina
 Brasilien
+Brunei*
 Bulgarien
 Burkina Faso
 Burundi
@@ -1657,15 +1658,12 @@ Hongkong*
 Macau
 Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
+Dänemark
 Deutschland**
 Dominica
 Dominikanische Republik
 Dschibuti
-Dänemark
-Ecuador
-El Salvador
-Estland*
 
 18. September 2012 B
 14. April
@@ -1703,6 +1701,8 @@ Estland*
 2010
 1. August
 2008
+11. April
+2016
 22. März
 2012
 23. Juli
@@ -1723,6 +1723,8 @@ Estland*
 2008
 10. Januar
 2014
+24. Juli
+2009
 24. Februar
 2009
 1. Oktober
@@ -1731,13 +1733,6 @@ Estland*
 2009
 18. Juni
 2012 B
-24. Juli
-2009
-3. April
-2008
-14. Dezember 2007
-30. Mai
-2012
 
 18. Oktober
 2012
@@ -1782,6 +1777,8 @@ Estland*
 2010
 31. August
 2008
+11. Mai
+2016
 21. April
 2012
 22. August
@@ -1802,6 +1799,8 @@ Estland*
 2008
 9. Februar
 2014
+23. August
+2009
 26. März
 2009
 31. Oktober
@@ -1809,20 +1808,14 @@ Estland*
 17. September 2009
 18. Juli
 2012
-23. August
-2009
-3. Mai
-2008
-3. Mai
-2008
-29. Juni
-2012
 
 14
 
 30
 
-AS 2014 1119 3269, 2015 3763 und 2016 1145. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2014 1119 3269, 2015 3763, 2016 1145 und 3409.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.109
 
@@ -1835,7 +1828,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ecuador
+El Salvador
+Estland*
 Europäische Union*
+Finnland
 Frankreich* **
 Gabun
 Gambia
@@ -1853,6 +1850,7 @@ Indien
 Indonesien
 Irak
 Iran*
+Island
 Israel*
 Italien
 Jamaika
@@ -1867,21 +1865,22 @@ Katar
 Kenia
 Kiribati
 Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)*
 Kroatien
 Kuba
 Kuwait*
-Laos
-Lesotho
-Lettland**
-Liberia
-Litauen*
-Luxemburg
-Madagaskar
 
+3. April
+2008
+14. Dezember 2007
+30. Mai
+2012
 23. Dezember 2010
+11. Mai
+2016
 18. Februar
 2010
 1. Oktober
@@ -1913,6 +1912,7 @@ Madagaskar
 2013 B
 23. Oktober
 2009 B
+23. September 2016
 28. September 2012
 15. Mai
 2009
@@ -1938,6 +1938,8 @@ Madagaskar
 27. September 2013 B
 10. Mai
 2011
+16. Juni
+2016
 2. September 2014
 30. September 2015 B
 11. Dezember 2008
@@ -1946,20 +1948,17 @@ Madagaskar
 6. September 2007
 22. August
 2013 B
-25. September 2009
-2. Dezember 2008 B
-1. März
-2010
-26. Juli
-2012
-18. August
-2010
-26. September 2011
-12. Juni
-2015
 
+3. Mai
+2008
+3. Mai
+2008
+29. Juni
+2012
 22. Januar
 2011
+10. Juni
+2016
 20. März
 2010
 3. Mai
@@ -1991,6 +1990,8 @@ Madagaskar
 19. April
 2013
 22. November 2009
+23. Oktober
+2016
 28. Oktober
 2012
 14. Juni
@@ -2018,6 +2019,8 @@ Madagaskar
 2013
 9. Juni
 2011
+16. Juli
+2016
 2. Oktober
 2014
 30. Oktober
@@ -2029,19 +2032,7 @@ Madagaskar
 3. Mai
 2008
 21. September 2013
-25. Oktober
-2009
-1. Januar
-2009
-31. März
-2010
-25. August
-2012
-17. September 2010
-26. Oktober
-2011
-12. Juli
-2015
+
 31
 
 0.109
@@ -2055,6 +2046,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Laos
+Lesotho
+Lettland**
+Liberia
+Litauen*
+Luxemburg
+Madagaskar
 Malawi
 Malaysia*
 Malediven
@@ -2076,6 +2074,7 @@ Nauru
 Nepal
 Neuseeland a
 Nicaragua
+Niederlande* **
 Niger
 Nigeria
 Norwegen*
@@ -2091,16 +2090,18 @@ Peru
 Philippinen
 Polen*
 Portugal**
-Ruanda
-Rumänien**
-Russland
-Sambia
-San Marino
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden**
-Schweiz**
 
+25. September 2009
+2. Dezember 2008 B
+1. März
+2010
+26. Juli
+2012
+18. August
+2010
+26. September 2011
+12. Juni
+2015
 27. August
 2009
 19. Juli
@@ -2135,6 +2136,8 @@ Schweiz**
 2010
 25. September 2008
 7. Dezember 2007
+14. Juni
+2016
 24. Juni
 2008
 24. September 2010
@@ -2159,21 +2162,20 @@ Schweiz**
 2008
 25. September 2012
 23. September 2009
-15. Dezember 2008 B
-31. Januar
-2011
-25. September 2012
-1. Februar
-2010
-22. Februar
-2008
-5. November 2015 B
-24. Juni
-2008 B
-15. Dezember 2008
-15. April
-2014 B
 
+25. Oktober
+2009
+1. Januar
+2009
+31. März
+2010
+25. August
+2012
+17. September 2010
+26. Oktober
+2011
+12. Juli
+2015
 26. September 2009
 18. August
 2010
@@ -2213,6 +2215,8 @@ Schweiz**
 2008
 3. Mai
 2008
+14. Juli
+2016
 24. Juli
 2008
 24. Oktober
@@ -2243,23 +2247,6 @@ Schweiz**
 2012
 23. Oktober
 2009
-14. Januar
-2009
-2. März
-2011
-25. Oktober
-2012
-3. März
-2010
-3. Mai
-2008
-5. Dezember 2015
-24. Juli
-2008
-14. Januar
-2009
-15. Mai
-2014
 
 32
 
@@ -2274,6 +2261,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ruanda
+Rumänien**
+Russland
+Sambia
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden**
+Schweiz**
 Senegal
 Serbien
 Seychellen
@@ -2306,9 +2302,21 @@ Vanuatu
 Venezuela*
 Vereinigte Arabische Emirate
 Vereinigtes Königreich*
-Vietnam
-Zypern*
 
+15. Dezember 2008 B
+31. Januar
+2011
+25. September 2012
+1. Februar
+2010
+22. Februar
+2008
+5. November 2015 B
+24. Juni
+2008 B
+15. Dezember 2008
+15. April
+2014 B
 7. September 2010
 31. Juli
 2009
@@ -2361,11 +2369,24 @@ Zypern*
 2010
 8. Juni
 2009
-5. Februar
-2015
-27. Juni
-2011
 
+14. Januar
+2009
+2. März
+2011
+25. Oktober
+2012
+3. März
+2010
+3. Mai
+2008
+5. Dezember 2015
+24. Juli
+2008
+14. Januar
+2009
+15. Mai
+2014
 7. Oktober
 2010
 30. August
@@ -2425,24 +2446,41 @@ Zypern*
 2010
 8. Juli
 2009
-7. März
-2015
-27. Juli
-2011
-
-* Vorbehalte und Erklärungen.
-** Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden mit Ausnahme jener der Schweiz,
-in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
-Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-a Das Übereinkommen gilt nicht für Tokelau.
 
 33
 
 0.109
 
 Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vietnam
+Zypern*
+
+5. Februar
+27. Juni
+
+Inkrafttreten
+
+2015
+2011
+
+7. März
+27. Juli
+
+2015
+2011
+
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003
+Bern, bezogen werden.
+a Das Übereinkommen gilt nicht für Tokelau.
 
 Einwendungen
 Schweiz
@@ -2471,6 +2509,12 @@ Islamischen Republik Iran anlässlich ihres Beitritts zum Übereinkommen über d
 Rechte von Menschen mit Behinderungen abgegeben hat.
 Der Schweizerische Bundesrat ruft in Erinnerung, dass eine Erklärung ungeachtet
 ihrer Bezeichnung einen Vorbehalt darstellt, wenn sie die Rechtswirkung gewisser
+34
+
+Rechte von Menschen mit Behinderungen. Übereink.
+
+0.109
+
 Bestimmungen des Vertrags, auf den sie sich bezieht, ausschliesst oder einschränkt.
 Der Schweizerische Bundesrat ist der Ansicht, dass die Erklärung der Islamischen
 Republik Iran materiell einen Vorbehalt zum Übereinkommen darstellt.
@@ -2480,13 +2524,7 @@ Bestimmungen des Übereinkommens noch die innerstaatlichen Rechtsbestimmungen pr
 Infolgedessen ist der Vorbehalt nicht mit dem Ziel und Zweck des Übereinkommens
 vereinbar. Er ist daher gemäss Artikel 46 Absatz 1 des Übereinkommens unzulässig.
 Es liegt im gemeinsamen Interesse der Staaten, dass Verträge, deren Vertragspartei
-zu werden sie beschlossen haben, nach Ziel und Zweck auch von allen Vertragspar34
-
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
-teien eingehalten werden und dass die Staaten bereit sind, die zur Erfüllung ihrer
+zu werden sie beschlossen haben, nach Ziel und Zweck auch von allen Vertragsparteien eingehalten werden und dass die Staaten bereit sind, die zur Erfüllung ihrer
 Vertragspflichten notwendigen Gesetzesänderungen vorzunehmen.
 Der Schweizerische Bundesrat erhebt Einspruch gegen den Vorbehalt der Islamischen Republik Iran. Dieser Einspruch steht dem vollständigen Inkrafttreten des
 Übereinkommens zwischen der Islamischen Republik Iran und der Schweiz nicht

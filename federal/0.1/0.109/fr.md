@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convention du 13 décembre 2006 relative aux droits des personnes handicapées"
 lang: "fr"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160401-fr-pdf-a.pdf"
+version: "2016-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160928-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 20131
 Instrument d’adhésion déposé par la Suisse le 15 avril 2014
 Entrée en vigueur pour la Suisse le 15 mai 2014
 
-(Etat le 1er avril 2016)
+(Etat le 28 septembre 2016)
 
 Les Etats Parties à la présente Convention,
 a)
@@ -148,17 +148,17 @@ sont exposées à des formes multiples ou aggravées de discrimination fondées 
 ou toute autre opinion, l’origine nationale, ethnique, autochtone ou sociale,
 la fortune, la naissance, l’âge ou toute autre situation;
 
-Droits des personnes handicapées. Conv.
-
-0.109
-
 q)
 
 reconnaissant que les femmes et les filles handicapées courent souvent, dans
 leur famille comme à l’extérieur, des risques plus élevés de violence,
+
+Droits des personnes handicapées. Conv.
+
+0.109
+
 d’atteinte à l’intégrité physique, d’abus, de délaissement ou de défaut de
 soins, de maltraitance ou d’exploitation;
-
 r)
 
 reconnaissant que les enfants handicapés doivent jouir pleinement de tous
@@ -593,15 +593,14 @@ pendant la période la plus brève possible et soient soumises à un contrôle p
 effectué par un organe compétent, indépendant et impartial ou une instance judiciaire. Ces garanties doivent également être proportionnées au degré auquel les
 mesures devant faciliter l’exercice de la capacité juridique affectent les droits et
 intérêts de la personne concernée.
-
-9
+5. Sous réserve des dispositions du présent article, les Etats Parties prennent toutes
+mesures appropriées et effectives pour garantir le droit qu’ont les personnes handi9
 
 0.109
 
 Droits de l’homme et libertés fondamentales
 
-5. Sous réserve des dispositions du présent article, les Etats Parties prennent toutes
-mesures appropriées et effectives pour garantir le droit qu’ont les personnes handicapées, sur la base de l’égalité avec les autres, de posséder des biens ou d’en hériter,
+capées, sur la base de l’égalité avec les autres, de posséder des biens ou d’en hériter,
 de contrôler leurs finances et d’avoir accès aux mêmes conditions que les autres
 personnes aux prêts bancaires, hypothèques et autres formes de crédit financier; ils
 veillent à ce que les personnes handicapées ne soient pas arbitrairement privées de
@@ -765,22 +764,23 @@ Mobilité personnelle
 
 Les Etats Parties prennent des mesures efficaces pour assurer la mobilité personnelle
 des personnes handicapées, dans la plus grande autonomie possible, y compris en:
-a)
 
 12
 
+a)
+
 facilitant la mobilité personnelle des personnes handicapées selon les modalités et au moment que celles-ci choisissent, et à un coût abordable;
+
+b)
+
+facilitant l’accès des personnes handicapées à des aides à la mobilité, appareils et accessoires, technologies d’assistance, formes d’aide humaine ou
 
 Droits des personnes handicapées. Conv.
 
 0.109
 
-b)
-
-facilitant l’accès des personnes handicapées à des aides à la mobilité, appareils et accessoires, technologies d’assistance, formes d’aide humaine ou
 animalière et médiateurs de qualité, notamment en faisant en sorte que leur
 coût soit abordable;
-
 c)
 
 dispensant aux personnes handicapées et aux personnels spécialisés qui travaillent avec elles une formation aux techniques de mobilité;
@@ -967,14 +967,14 @@ et par le biais des modes et moyens de communication qui conviennent le
 mieux à chacun, et ce, dans des environnements qui optimisent le progrès
 scolaire et la sociabilisation.
 
+4. Afin de faciliter l’exercice de ce droit, les Etats Parties prennent des mesures
+appropriées pour employer des enseignants, y compris des enseignants handicapés,
 15
 
 0.109
 
 Droits de l’homme et libertés fondamentales
 
-4. Afin de faciliter l’exercice de ce droit, les Etats Parties prennent des mesures
-appropriées pour employer des enseignants, y compris des enseignants handicapés,
 qui ont une qualification en langue des signes ou en braille et pour former les cadres
 et personnels éducatifs à tous les niveaux. Cette formation comprend la sensibilisation aux handicaps et l’utilisation des modes, moyens et formes de communication
 améliorée et alternative et des techniques et matériels pédagogiques adaptés aux
@@ -1657,7 +1657,7 @@ En foi de quoi les plénipotentiaires soussignés, dûment habilités par leurs 
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 1er avril 20169
+Champ d’application le 28 septembre 20169
 Etats parties
 
 Ratification
@@ -1687,6 +1687,7 @@ Bénin
 Bolivie
 Bosnie et Herzégovine
 Brésil
+Brunéi*
 Bulgarie
 Burkina Faso
 Burundi
@@ -1699,9 +1700,8 @@ Hong Kong*
 Macao
 Chypre*
 Colombie
+Comores
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)*
 
 18 septembre
 30 novembre
@@ -1727,6 +1727,7 @@ Corée (Sud)*
 16 novembre
 12 mars
 1er août
+11 avril
 22 mars
 23 juillet
 22 mai
@@ -1739,9 +1740,8 @@ Corée (Sud)*
 1er août
 27 juin
 10 mai
+16 juin
 2 septembre
-30 septembre
-11 décembre
 
 9
 
@@ -1773,6 +1773,7 @@ Entrée en vigueur
 2009
 2010
 2008
+2016
 2012
 2009
 2014
@@ -1785,9 +1786,8 @@ Entrée en vigueur
 2008
 2011
 2011
+2016
 2014
-2015 A
-2008
 
 18 octobre
 3 mai
@@ -1813,6 +1813,7 @@ Entrée en vigueur
 16 décembre
 11 avril
 31 août
+11 mai
 21 avril
 22 août
 21 juin
@@ -1825,9 +1826,8 @@ Entrée en vigueur
 31 août
 27 juillet
 9 juin
+16 juillet
 2 octobre
-30 octobre
-10 janvier
 
 2012
 2008
@@ -1853,6 +1853,7 @@ Entrée en vigueur
 2009
 2010
 2008
+2016
 2012
 2009
 2014
@@ -1865,11 +1866,10 @@ Entrée en vigueur
 2008
 2011
 2011
+2016
 2014
-2015
-2009
 
-RO 2014 1119 3269, 2015 3763, 2016 1145.
+RO 2014 1119 3269, 2015 3763, 2016 1145, 3409.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1882,6 +1882,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Congo (Kinshasa)
+Corée (Sud)*
 Costa Rica
 Côte d’Ivoire
 Croatie
@@ -1896,6 +1898,7 @@ Equateur
 Espagne**
 Estonie*
 Ethiopie
+Finlande
 France* **
 Gabon
 Gambie
@@ -1916,6 +1919,7 @@ Inde
 Indonésie
 Iran*
 Iraq
+Islande
 Israël*
 Italie
 Jamaïque
@@ -1923,11 +1927,9 @@ Japon*
 Jordanie
 Kazakhstan
 Kenya
-Kiribati
-Koweït*
-Laos
-Lesotho
 
+30 septembre
+11 décembre
 1er octobre
 10 janvier
 15 août
@@ -1942,6 +1944,7 @@ Lesotho
 3 décembre
 30 mai
 7 juillet
+11 mai
 18 février
 1er octobre
 6 juillet
@@ -1962,6 +1965,7 @@ Lesotho
 30 novembre
 23 octobre
 20 mars
+23 septembre
 28 septembre
 15 mai
 30 mars
@@ -1969,13 +1973,11 @@ Lesotho
 31 mars
 21 avril
 19 mai
-27 septembre
-22 août
-25 septembre
-2 décembre
 
 Entrée en vigueur
 
+2015 A
+2008
 2008
 2014
 2007
@@ -1990,6 +1992,7 @@ Entrée en vigueur
 2007
 2012
 2010
+2016
 2010
 2007
 2015 A
@@ -2010,6 +2013,7 @@ Entrée en vigueur
 2011
 2009 A
 2013 A
+2016
 2012
 2009
 2007
@@ -2017,11 +2021,9 @@ Entrée en vigueur
 2008
 2015
 2008
-2013 A
-2013 A
-2009
-2008 A
 
+30 octobre
+10 janvier
 31 octobre
 9 février
 3 mai
@@ -2036,6 +2038,7 @@ Entrée en vigueur
 3 mai
 29 juin
 6 août
+10 juin
 20 mars
 3 mai
 5 août
@@ -2056,6 +2059,7 @@ Entrée en vigueur
 30 décembre
 22 novembre
 19 avril
+23 octobre
 28 octobre
 14 juin
 3 mai
@@ -2063,11 +2067,9 @@ Entrée en vigueur
 3 mai
 21 mai
 18 juin
-27 octobre
-21 septembre
-25 octobre
-1er janvier
 
+2015
+2009
 2008
 2014
 2008
@@ -2082,6 +2084,7 @@ Entrée en vigueur
 2008
 2012
 2010
+2016
 2010
 2008
 2015
@@ -2102,6 +2105,7 @@ Entrée en vigueur
 2011
 2009
 2013
+2016
 2012
 2009
 2008
@@ -2109,10 +2113,6 @@ Entrée en vigueur
 2008
 2015
 2008
-2013
-2013
-2009
-2009
 29
 
 0.109
@@ -2124,6 +2124,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Kiribati
+Koweït*
+Laos
+Lesotho
 Lettonie**
 Libéria
 Lituanie*
@@ -2160,16 +2164,16 @@ Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
+Pays-Bas* **
 Philippines
 Pologne*
 Portugal**
 Pérou
-Qatar
-République dominicaine
-République tchèque**
-Roumanie**
-Royaume-Uni*
 
+27 septembre
+22 août
+25 septembre
+2 décembre
 1er mars
 26 juillet
 18 août
@@ -2206,20 +2210,20 @@ Royaume-Uni*
 7 août
 26 septembre
 3 septembre
+14 juin
 15 avril
 25 septembre
 23 septembre
 30 janvier
-13 mai
-18 août
-28 septembre
-31 janvier
-8 juin
 
 30
 
 Entrée en vigueur
 
+2013 A
+2013 A
+2009
+2008 A
 2010
 2012
 2010
@@ -2256,16 +2260,16 @@ Entrée en vigueur
 2007
 2013
 2008
+2016
 2008
 2012
 2009
 2008
-2008
-2009
-2009
-2011
-2009
 
+27 octobre
+21 septembre
+25 octobre
+1er janvier
 31 mars
 25 août
 17 septembre
@@ -2302,16 +2306,16 @@ Entrée en vigueur
 3 mai
 26 octobre
 3 octobre
+14 juillet
 15 mai
 25 octobre
 23 octobre
 3 mai
-12 juin
-17 septembre
-28 octobre
-2 mars
-8 juillet
 
+2013
+2013
+2009
+2009
 2010
 2012
 2010
@@ -2348,15 +2352,11 @@ Entrée en vigueur
 2008
 2013
 2008
+2016
 2008
 2012
 2009
 2008
-2008
-2009
-2009
-2011
-2009
 
 0.109
 
@@ -2367,6 +2367,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Qatar
+République dominicaine
+République tchèque**
+Roumanie**
+Royaume-Uni*
 Russie
 Rwanda
 Saint-Marin
@@ -2403,6 +2408,11 @@ Yémen
 Zambie
 Zimbabwe
 
+13 mai
+18 août
+28 septembre
+31 janvier
+8 juin
 25 septembre
 15 décembre
 22 février
@@ -2441,6 +2451,11 @@ Zimbabwe
 
 Entrée en vigueur
 
+2008
+2009
+2009
+2011
+2009
 2012
 2008 A
 2008
@@ -2477,6 +2492,11 @@ Entrée en vigueur
 2010
 2013 A
 
+12 juin
+17 septembre
+28 octobre
+2 mars
+8 juillet
 25 octobre
 14 janvier
 3 mai
@@ -2513,6 +2533,11 @@ Entrée en vigueur
 3 mars
 23 octobre
 
+2008
+2009
+2009
+2011
+2009
 2012
 2009
 2008
@@ -2549,18 +2574,26 @@ Entrée en vigueur
 2010
 2013
 
-* Réserves et déclarations.
-** Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de celles
-de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
-Internet des Nations Unies : http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-a La Convention ne s’applique pas aux Tokélaou.
-
 31
 
 0.109
 
+Etats parties
+
 Droits de l’homme et libertés fondamentales
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la
+Suisse, ne sont pas publiées au RO. Les textes originaux peuvent être consultés sous:
+www.untreaty.un.org/ ou obtenus à la DDIP/DFAE, Section des traités internationaux,
+3003 Berne
+a La Convention ne s’applique pas aux Tokélaou.
 
 Objections
 Suisse
@@ -2589,6 +2622,12 @@ de la République islamique d’Iran lors de son adhésion à la Convention rela
 droits des personnes handicapées.
 Le Conseil fédéral suisse rappelle qu’indépendamment de l’appellation qui lui est
 donnée, une déclaration constitue une réserve si elle exclut ou modifie l’effet juridique de certaines dispositions du traité auquel elle se rapporte. Le Conseil fédéral
+32
+
+Droits des personnes handicapées. Conv.
+
+0.109
+
 suisse considère qu’en substance, la déclaration de la République islamique d’Iran
 constitue une réserve à la Convention.
 Le Conseil fédéral suisse estime que la réserve émise donne prééminence aux règles
@@ -2600,13 +2639,6 @@ En conséquence, la réserve est incompatible avec l’objet et le but de la Con
 et dès lors inadmissible conformément à l’art. 46, par. 1, de la Convention.
 II est dans l’intérêt commun des Etats que les instruments auxquels ils ont choisi de
 devenir parties soient respectés dans leur objet et dans leur but par toutes les parties
-
-32
-
-Droits des personnes handicapées. Conv.
-
-0.109
-
 et que les Etats soient prêts à modifier leur législation pour s’acquitter de leurs
 obligations conventionnelles.
 Le Conseil fédéral suisse fait objection à la réserve de la République islamique
