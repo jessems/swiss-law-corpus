@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Übereinkommen vom 20. Oktober 2005 über den Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen (mit Anlage)"
 lang: "de"
-version: "2015-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20150616/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20150616-de-pdf-a.pdf"
+version: "2016-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20160929/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20160929-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 16. Juni 2015)
+(Stand am 29. September 2016)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur,
@@ -1047,7 +1047,7 @@ Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
 0.440.8
 
-Geltungsbereich am 16. Juni 20156
+Geltungsbereich am 29. September 20166
 Vertragsstaaten
 
 Ratifikation
@@ -1089,11 +1089,11 @@ Costa Rica
 Côte d’Ivoire
 Dänemark
 Deutschland
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Estland
 
 30. März
 2009
@@ -1154,13 +1154,14 @@ Estland
 18. Dezember 2006
 12. März
 2007
+7. August
+2015 B
 24. September 2009 B
 9. August
 2006
 8. November 2006 B
 2. Juli
 2013
-18. Dezember 2006
 
 30. Juni
 2009
@@ -1225,6 +1226,7 @@ Estland
 2007
 18. März
 2007
+7. November 2015
 24. Dezember 2009
 18. März
 2007
@@ -1232,12 +1234,10 @@ Estland
 2007
 2. Oktober
 2013
-18. März
-2007
 
 6
 
-AS 2008 4823, 2010 715, 2012 109, 2013 277, 2014 549 und 2015 2125.
+AS 2008 4823, 2010 715, 2012 109, 2013 277, 2014 549, 2015 2125 und 2016 3501.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1254,12 +1254,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Estland
 Europäische Union*
 Finnland
 Frankreich
 Gabun
 Gambia
 Georgien
+Ghana
 Grenada
 Griechenland
 Guatemala
@@ -1297,9 +1299,8 @@ Madagaskar
 Malawi
 Mali
 Malta
-Marokko
-Mauretanien
 
+18. Dezember 2006
 18. Dezember 2006 B
 18. Dezember 2006
 18. Dezember 2006 B
@@ -1309,6 +1310,8 @@ Mauretanien
 2011
 1. Juli
 2008
+20. Januar
+2016
 15. Januar
 2009
 3. Januar
@@ -1369,11 +1372,9 @@ Mauretanien
 2010
 9. November 2006
 18. Dezember 2006 B
-4. Juni
-2013
-24. März
-2015
 
+18. März
+2007
 18. März
 2007
 18. März
@@ -1386,6 +1387,8 @@ Mauretanien
 2011
 1. Oktober
 2008
+20. April
+2016
 15. April
 2009
 3. April
@@ -1456,9 +1459,6 @@ Mauretanien
 2007
 18. März
 2007
-4. September 2013
-24. Juni
-2015
 
 22
 
@@ -1473,6 +1473,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Marokko
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko*
@@ -1490,13 +1492,14 @@ Nigeria
 Norwegen
 Oman
 Österreich
-Palästinensische Behörde
+Palästina
 Panama
 Paraguay
 Peru
 Polen
 Portugal
 Rumänien
+Samoa
 Schweden
 Schweiz
 Senegal
@@ -1506,19 +1509,20 @@ Simbabwe
 Slowakei
 Slowenien
 Spanien
+St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Swasiland
 Syrien
 Tadschikistan
-Tansania
-Togo
-Trinidad und Tobago
-Tschad
-Tschechische Republik
 
+4. Juni
+2013
+24. März
+2015
 29. März
 2006
 22. Mai
@@ -1564,6 +1568,8 @@ Tschechische Republik
 2007
 20. Juli
 2006 B
+23. Oktober
+2015 B
 18. Dezember 2006
 16. Juli
 2008
@@ -1577,28 +1583,26 @@ Tschechische Republik
 18. Dezember 2006
 18. Dezember 2006
 18. Dezember 2006
+26. April
+2016
 1. Februar
 2007
 25. September 2009 B
 21. Dezember 2006
 19. Juni
 2008
+9. März
+2016 B
 30. Oktober
 2012
 5. Februar
 2008 B
 24. Oktober
 2007
-18. Oktober
-2011
-5. September 2006
-26. Juli
-2010
-17. Juni
-2008
-12. August
-2010 B
 
+4. September 2013
+24. Juni
+2015
 18. März
 2007
 22. August
@@ -1644,6 +1648,8 @@ Tschechische Republik
 2007
 18. März
 2007
+23. Januar
+2016
 18. März
 2007
 16. Oktober
@@ -1661,26 +1667,22 @@ Tschechische Republik
 2007
 18. März
 2007
+26. Juli
+2016
 1. Mai
 2007
 25. Dezember 2009
 21. März
 2007
 19. September 2008
+9. Juni
+2016
 30. Januar
 2013
 5. Mai
 2008
 24. Januar
 2008
-18. Januar
-2012
-18. März
-2007
-26. Oktober
-2010
-17. September 2008
-12. November 2010
 23
 
 0.440.8
@@ -1694,18 +1696,32 @@ Beitritt (B)
 
 Inkrafttreten
 
+Tansania
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik
 Tunesien
 Uganda
 Ukraine
 Ungarn
+Uruguay
 Venezuela
 Vereinigte Arabische Emirate*
-Uruguay
 Vereinigtes Königreich
 Vietnam*
 Vereinigte Arabische Emirate*
 Zypern
 
+18. Oktober
+2011
+5. September 2006
+26. Juli
+2010
+17. Juni
+2008
+12. August
+2010 B
 15. Februar
 2007
 8. April
@@ -1714,12 +1730,12 @@ Zypern
 2010
 9. Mai
 2008
+18. Januar
+2007
 28. Mai
 2013
 6. Juni
 2012 B
-18. Januar
-2007
 7. Dezember 2008
 7. August
 2007
@@ -1727,6 +1743,14 @@ Zypern
 2012 B
 19. Dezember 2006
 
+18. Januar
+2012
+18. März
+2007
+26. Oktober
+2010
+17. September 2008
+12. November 2010
 15. Mai
 2007
 8. Juli
@@ -1735,11 +1759,11 @@ Zypern
 2010
 9. August
 2008
+18. April
+2007
 28. August
 2013
 6. September 2012
-18. April
-2007
 7. März
 2008
 7. November 2007
@@ -1747,13 +1771,11 @@ Zypern
 19. März
 2007
 
-* Vorbehalte und Erklärungen
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französi-schen
 und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen
 für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org (siehe «Conventions et
 recommandations») eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a
+a Das Übereinkommen gilt nicht für Tokelau.
 
 24
-
-Das Übereinkommen gilt nicht für Tokelau.
