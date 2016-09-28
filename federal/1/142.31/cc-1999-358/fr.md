@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Loi du 26 juin 1998 sur l'asile (LAsi)"
 short: "LAsi"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20151001-fr-pdf-a.pdf"
+version: "2016-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20160929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20160929-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
