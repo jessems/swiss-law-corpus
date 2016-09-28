@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Convention du 28 janvier 1981 pour la protection des personnes à l'égard du traitement automatisé des données à caractère personnel"
 lang: "fr"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20130531-fr-pdf-a.pdf"
+version: "2016-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20160929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20160929-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 5 juin 19971
 Instrument de ratification déposé par la Suisse le 2 octobre 1997
 Entrée en vigueur pour la Suisse le 1er février 1998
 
-(Etat le 31 mai 2013)
+(Etat le 29 septembre 2016)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -84,7 +84,8 @@ d.
 «maître du fichier» signifie: la personne physique ou morale, l’autorité
 publique, le service ou tout autre organisme qui est compétent selon la loi
 nationale, pour décider quelle sera la finalité du fichier automatisé, quelles
-catégories de données à caractère personnel doivent être enregistrées et quelles opérations leur seront appliquées.
+catégories de données à caractère personnel doivent être enregistrées et
+quelles opérations leur seront appliquées.
 
 Art. 3
 
@@ -124,7 +125,7 @@ caractère personnel dont la liste sera déposée.
 2
 
 Protection des personnes à l’égard du traitement automatisé des données
-à caractère personnel
+à caractère personnel. Conv.
 
 0.235.1
 
@@ -212,9 +213,8 @@ le principal établissement du maître du fichier;
 
 b.
 
-obtenir à des intervalles raisonnables et sans délais ou frais excessifs la
-confirmation de l’existence ou non dans le fichier automatisé, de données à
-caractère personnel la concernant ainsi que la communication de ces données sous une forme intelligible;
+obtenir à des intervalles raisonnables et sans délais ou frais excessifs la confirmation de l’existence ou non dans le fichier automatisé, de données à caractère personnel la concernant ainsi que la communication de ces données
+sous une forme intelligible;
 
 c.
 
@@ -248,7 +248,7 @@ b.
 à la protection de la personne concernée et des droits et libertés d’autrui.
 
 Protection des personnes à l’égard du traitement automatisé des données
-à caractère personnel
+à caractère personnel. Conv.
 
 0.235.1
 
@@ -367,7 +367,7 @@ désignée par une autre Partie, soit à l’appui d’une demande d’assistanc
 6
 
 Protection des personnes à l’égard du traitement automatisé des données
-à caractère personnel
+à caractère personnel. Conv.
 
 0.235.1
 
@@ -480,7 +480,7 @@ par le Comité des Ministres du Conseil de l’Europe ou par le Comité consulta
 8
 
 Protection des personnes à l’égard du traitement automatisé des données
-à caractère personnel
+à caractère personnel. Conv.
 
 0.235.1
 
@@ -585,7 +585,7 @@ d.
 tout autre acte, notification ou communication ayant trait à la présente Convention.
 
 Protection des personnes à l’égard du traitement automatisé des données
-à caractère personnel
+à caractère personnel. Conv.
 
 0.235.1
 
@@ -604,19 +604,19 @@ invité à adhérer à la présente Convention.
 
 Protection des données
 
-Champ d’application le 31 mai 20132
+Champ d’application le 29 septembre 20162
 Etats parties
 
 Albanie*
 Allemagne*
 Andorre*
-Arménie*
+Arménie**
 Autriche*
 Azerbaïdjan*
 Belgique*
 Bosnie et Herzégovine*
 Bulgarie
-Chypre*
+Chypre* **
 Croatie*
 Danemark* a
 Espagne*
@@ -635,21 +635,22 @@ Lituanie*
 Luxembourg*
 Macédoine*
 Malte*
+Maurice*
 Moldova*
 Monaco*
 Monténégro*
 Norvège*
-Pays-Bas* b
+Pays-Bas*
 Curaçao
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Sint Maarten
-Pologne
 2
 
 12
 
 Ratification
+Adhésion (A)
 Déclaration de
 succession (S)
 
@@ -683,6 +684,7 @@ Entrée en vigueur
 10 février
 24 mars
 28 février
+17 juin
 28 février
 24 décembre
 6 juin
@@ -718,6 +720,7 @@ Entrée en vigueur
 1988
 2006
 2003
+2016 A
 2008
 2008
 2006 S
@@ -753,6 +756,7 @@ Entrée en vigueur
 1er juin
 1er juillet
 1er juin
+1er octobre
 1er juin
 1er avril
 6 juin
@@ -788,6 +792,7 @@ Entrée en vigueur
 1988
 2006
 2003
+2016
 2008
 2009
 2006
@@ -797,25 +802,26 @@ Entrée en vigueur
 
 24 août
 24 août
-23 mai
 
 1993
 1993
-2002
 
-1er décembre 1993
-1er décembre 1993
-1er septembre 2002
+1er décembre
+1er décembre
 
-RO 2002 2858, 2004 4133, 2006 2115, 2009 3193, 2012 617, 2013 2075.
+1993
+1993
+
+RO 2002 2858, 2004 4133, 2006 2115, 2009 3193, 2012 617, 2013 2075, 2016 3499.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 Protection des personnes à l’égard du traitement automatisé des données
-à caractère personnel
+à caractère personnel. Conv.
 
 Etats parties
 
+Pologne
 Portugal*
 République tchèque*
 Roumanie*
@@ -824,22 +830,23 @@ Guernesey
 Ile de Man*
 Jersey
 Russie*
+Saint-Marin*
+Sénégal
 Serbie*
 Slovaquie*
 Slovénie*
 Suède*
 Suisse*
+Turquie*
 Ukraine*
 Uruguay
-*
-
-a
-b
 
 Ratification
+Adhésion (A)
 Déclaration de
 succession (S)
 
+23 mai
 2 septembre
 9 juillet
 27 février
@@ -848,11 +855,14 @@ succession (S)
 21 janvier
 26 août
 15 mai
+28 mai
+25 août
 6 septembre
 13 septembre
 27 mai
 29 septembre
 2 octobre
+2 mai
 30 septembre
 10 avril
 
@@ -860,6 +870,7 @@ succession (S)
 
 Entrée en vigueur
 
+2002
 1993
 2001
 2002
@@ -868,14 +879,18 @@ Entrée en vigueur
 1993
 1987
 2013
+2015
+2016 A
 2005
 2000
 1994
 1982
 1997
+2016
 2010
 2013 A
 
+1er septembre
 1er janvier
 1er novembre
 1er juin
@@ -884,14 +899,18 @@ Entrée en vigueur
 1er mai
 1er décembre
 1er septembre
+1er septembre
+1er décembre
 1er janvier
 1er janvier
 1er septembre
 1er octobre
 1er février
+1er septembre
 1er janvier
 1er août
 
+2002
 1994
 2001
 2002
@@ -900,21 +919,24 @@ Entrée en vigueur
 1993
 1987
 2013
+2015
+2016
 2006
 2001
 1994
 1985
 1998
+2016
 2011
 2013
 
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-La conv. ne s’applique pas aux îles Féroé et au Groenland.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
+site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a La conv. ne s’applique pas aux îles Féroé et au Groenland.
 
 13
 
@@ -952,4 +974,4 @@ l’autorité compétente pour accorder l’assistance pour la mise en œuvre de
 Art. 2 de l’AF du 5 juin 1997 (RO 2002 2845).
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
+17 nov. 2004 sur les publications officielles (RO 2004 4937).
