@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Übereinkommen vom 28. Januar 1981 zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten"
 lang: "de"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20130531-de-pdf-a.pdf"
+version: "2016-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20160929/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20160929-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Juni 19972
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Oktober 1997
 Für die Schweiz in Kraft getreten am 1. Februar 1998
 
-(Stand am 31. Mai 2013)
+(Stand am 29. September 2016)
 
 Präambel
 Die Mitgliederstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
@@ -117,9 +117,8 @@ dass er dieses Übereinkommen auch auf Dateien/Datensammlungen mit personenbezog
 3. Jeder Staat, der den Geltungsbereich dieses Übereinkommens durch eine Erklärung nach Absatz 2 Buchstabe b oder c erweitert hat, kann in dieser Erklärung
 bekannt geben, dass die Erweiterung nur für bestimmte Arten von Dateien/Daten2
 
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
-
-0.235.1
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten. 0.235.1
+Übereink.
 
 sammlungen mit personenbezogenen Daten gilt; er hinterlegt ein Verzeichnis dieser
 Arten.
@@ -231,9 +230,8 @@ in diesem Artikel vorgesehenen.
 
 4
 
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
-
-0.235.1
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten. 0.235.1
+Übereink.
 
 2. Eine Abweichung von den Artikeln 5, 6 und 8 ist zulässig, wenn sie durch das
 Recht der Vertragspartei vorgesehen und in einer demokratischen Gesellschaft eine
@@ -354,11 +352,10 @@ c.
 
 den Zweck des Antrags.
 
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten. 0.235.1
+Übereink.
 
 Art. 15
-
-0.235.1
 
 Sicherheiten bei Hilfeleistung durch bezeichnete Behörden
 
@@ -465,9 +462,8 @@ der Vertreter der Vertragsparteien anwesend ist.
 
 8
 
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
-
-0.235.1
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten. 0.235.1
+Übereink.
 
 Kapitel VI
 Änderungen
@@ -563,9 +559,8 @@ b.
 
 jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
 
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
-
-0.235.1
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten. 0.235.1
+Übereink.
 
 c.
 
@@ -587,12 +582,12 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Datenschutz
 
-Geltungsbereich am 31. Mai 20133
+Geltungsbereich am 29. September 20163
 Vertragsstaaten
 
 Albanien*
 Andorra*
-Armenien*
+Armenien**
 Aserbaidschan*
 Belgien*
 Bosnien und Herzegowina*
@@ -613,11 +608,12 @@ Liechtenstein*
 Litauen*
 Luxemburg*
 Malta*
+Mauritius*
 Mazedonien*
 Moldau*
 Monaco*
 Montenegro*
-Niederlande* b
+Niederlande*
 Aruba
 Curaçao
 Karibische Gebiete (Bonaire,
@@ -627,7 +623,6 @@ Norwegen*
 Österreich*
 Polen
 Portugal*
-Rumänien*
 3
 
 12
@@ -680,6 +675,8 @@ Inkrafttreten
 1988
 28. Februar
 2003
+17. Juni
+2016 B
 24. März
 2006
 28. Februar
@@ -733,6 +730,8 @@ Inkrafttreten
 1988
 1. Juni
 2003
+1. Oktober
+2016
 1. Juli
 2006
 1. Juni
@@ -756,8 +755,6 @@ Inkrafttreten
 23. Mai
 2002
 2. September 1993
-27. Februar
-2002
 
 1. Dezember 1993
 1. Dezember 1993
@@ -768,25 +765,28 @@ Inkrafttreten
 1. September 2002
 1. Januar
 1994
-1. Juni
-2002
 
-AS 2002 2858, 2004 4133, 2006 2115, 2009 3193, 2012 617 und 2013 2075.
+AS 2002 2847, 2004 4133, 2006 2115, 2009 3193, 2012 617, 2013 2075 und 2016 3499.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten. 0.235.1
+Übereink.
 
 Vertragsstaaten
 
+Rumänien*
 Russland*
+San Marino*
 Schweden*
 Schweiz*
+Senegal
 Serbien*
 Slowakei*
 Slowenien*
 Spanien*
 Tschechische Republik*
+Türkei*
 Ukraine*
 Ungarn*
 Uruguay
@@ -794,13 +794,7 @@ Vereinigtes Königreich*
 Guernsey
 Insel Man*
 Jersey
-Zypern*
-*
-
-a
-b
-
-0.235.1
+Zypern* **
 
 Ratifikation
 Beitritt (B)
@@ -808,11 +802,17 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+27. Februar
+2002
 15. Mai
 2013
+28. Mai
+2015
 29. September 1982
 2. Oktober
 1997
+25. August
+2016 B
 6. September 2005
 13. September 2000
 27. Mai
@@ -821,6 +821,8 @@ Inkrafttreten
 1984
 9. Juli
 2001
+2. Mai
+2016
 30. September 2010
 8. Oktober
 1997
@@ -837,11 +839,15 @@ Inkrafttreten
 21. Februar
 2002
 
+1. Juni
+2002
 1. September 2013
+1. September 2015
 1. Oktober
 1985
 1. Februar
 1998
+1. Dezember 2016
 1. Januar
 2006
 1. Januar
@@ -850,6 +856,7 @@ Inkrafttreten
 1. Oktober
 1985
 1. November 2001
+1. September 2016
 1. Januar
 2011
 1. Februar
@@ -864,12 +871,13 @@ Inkrafttreten
 1. Juni
 2002
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Das Übereink. findet keine Anwendung auf die Färöer und Grönland.
-Für das Königreich in Europa.
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Übereinkommen findet keine Anwendung auf die Färöer und Grönland.
 
 Erklärungen
 Schweiz4
@@ -883,10 +891,6 @@ Erklärung ab:
 juristischen Personen und auf Sammlungen von Personendaten, die
 nicht automatisiert bearbeitet werden;
 2. Das Übereinkommen findet keine Anwendung auf:
-a. Datensammlungen, die von den eidgenössischen Räten und den
-kantonalen Parlamenten im Rahmen ihrer Beratungen angelegt
-und benutzt werden,
-b. Datensammlungen des Internationalen Komitees vom Roten Kreuz,
 
 Art. 2 des BB vom 5. Juni 1997 (AS 2002 2845)
 
@@ -896,6 +900,8 @@ Art. 2 des BB vom 5. Juni 1997 (AS 2002 2845)
 
 Datenschutz
 
+a.
+b.
 c.
 
 B.
@@ -904,6 +910,10 @@ B.
 
 14
 
+Datensammlungen, die von den eidgenössischen Räten und den
+kantonalen Parlamenten im Rahmen ihrer Beratungen angelegt
+und benutzt werden,
+Datensammlungen des Internationalen Komitees vom Roten Kreuz,
 Sammlungen von Personendaten, die eine natürliche Person ausschliesslich zum persönlichen Gebrauch bearbeitet und deren Daten sie nicht an Aussenstehende bekannt gibt.
 
 Der «Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte»5 ist die
@@ -911,4 +921,4 @@ für die Hilfeleistung bei der Durchführung des Übereinkommens zuständige
 Behörde.
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
