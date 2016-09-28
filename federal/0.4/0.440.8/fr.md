@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convention du 20 octobre 2005 sur la protection et la promotion de la diversité des expressions culturelles (avec annexe)"
 lang: "fr"
-version: "2015-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20150616/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20150616-fr-pdf-a.pdf"
+version: "2016-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20160929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20160929-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 20 mars 20081
 Instrument de ratification suisse déposé le 16 juillet 2008
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 16
+(Etat le 29
 
-juin 2015)
+septembre 2016)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -372,6 +372,12 @@ ainsi que des autres pays du monde.
 2. Les Parties s’efforcent également de reconnaître l’importante contribution des
 artistes et de tous ceux qui sont impliqués dans le processus créateur, des communautés culturelles et des organisations qui les soutiennent dans leur travail, ainsi que
 leur rôle central qui est de nourrir la diversité des expressions culturelles.
+Art. 8
+
+Mesures destinées à protéger les expressions culturelles
+
+1. Sans préjudice des dispositions des art. 5 et 6, une Partie peut diagnostiquer
+l’existence de situations spéciales où les expressions culturelles, sur son territoire,
 
 7
 
@@ -379,12 +385,6 @@ leur rôle central qui est de nourrir la diversité des expressions culturelles.
 
 Arts. Culture
 
-Art. 8
-
-Mesures destinées à protéger les expressions culturelles
-
-1. Sans préjudice des dispositions des art. 5 et 6, une Partie peut diagnostiquer
-l’existence de situations spéciales où les expressions culturelles, sur son territoire,
 sont soumises à un risque d’extinction, à une grave menace, ou nécessitent de
 quelque façon que ce soit une sauvegarde urgente.
 2. Les Parties peuvent prendre toutes les mesures appropriées pour protéger et
@@ -442,6 +442,7 @@ Les Parties reconnaissent le rôle fondamental de la société civile dans la pr
 et la promotion de la diversité des expressions culturelles. Les Parties encouragent la
 participation active de la société civile à leurs efforts en vue d’atteindre les objectifs
 de la présente Convention.
+
 8
 
 Protection et promotion de la diversité des expressions culturelles. Conv.
@@ -558,19 +559,19 @@ Coopération internationale dans les situations de menace grave
 contre les expressions culturelles
 
 Les Parties coopèrent pour se porter mutuellement assistance, en veillant en particulier aux pays en développement, dans les situations mentionnées à l’art. 8.
-
-10
-
-Protection et promotion de la diversité des expressions culturelles. Conv.
-
 Art. 18
-
-0.440.8
 
 Fonds international pour la diversité culturelle
 
 1. Il est créé un Fonds international pour la diversité culturelle, ci-après dénommé
 «le Fonds».
+
+10
+
+Protection et promotion de la diversité des expressions culturelles. Conv.
+
+0.440.8
+
 2. Le Fonds est constitué en fonds-en-dépôt conformément au Règlement financier
 de l’UNESCO.
 3. Les ressources du Fonds sont constituées par:
@@ -620,18 +621,17 @@ collecte, l’analyse et la diffusion de toutes les informations, statistiques e
 pratiques en la matière.
 3. Par ailleurs, l’UNESCO constitue et tient à jour une banque de données concernant les différents secteurs et organismes gouvernementaux, privés et à but non
 lucratif, œuvrant dans le domaine des expressions culturelles.
+4. En vue de faciliter la collecte des données, l’UNESCO accorde une attention
+particulière au renforcement des capacités et de l’expertise des Parties qui formulent
+la demande d’une assistance en la matière.
+5. La collecte de l’information définie dans le présent article complète l’information
+visée par les dispositions de l’art. 9.
 
 11
 
 0.440.8
 
 Arts. Culture
-
-4. En vue de faciliter la collecte des données, l’UNESCO accorde une attention
-particulière au renforcement des capacités et de l’expertise des Parties qui formulent
-la demande d’une assistance en la matière.
-5. La collecte de l’information définie dans le présent article complète l’information
-visée par les dispositions de l’art. 9.
 
 V. Relations avec les autres instruments
 Art. 20
@@ -673,14 +673,10 @@ mesure du possible dans le cadre de la Conférence générale de l’UNESCO. Ell
 se réunir en session extraordinaire si elle en décide ainsi ou si une demande est
 adressée au Comité intergouvernemental par au moins un tiers des Parties.
 3. La Conférence des Parties adopte son règlement intérieur.
+4. Les fonctions de la Conférence des Parties sont, entre autres:
 
 12
 
-Protection et promotion de la diversité des expressions culturelles. Conv.
-
-0.440.8
-
-4. Les fonctions de la Conférence des Parties sont, entre autres:
 a)
 
 d’élire les membres du Comité intergouvernemental;
@@ -700,7 +696,11 @@ d)
 de prendre toute autre mesure qu’elle juge nécessaire pour promouvoir les
 objectifs de la présente Convention.
 
+Protection et promotion de la diversité des expressions culturelles. Conv.
+
 Art. 23
+
+0.440.8
 
 Comité intergouvernemental
 
@@ -745,12 +745,6 @@ f)
 accomplir toute autre tâche dont il peut être chargé par la Conférence des
 Parties.
 
-13
-
-0.440.8
-
-Arts. Culture
-
 7. Le Comité intergouvernemental, conformément à son Règlement intérieur, peut
 inviter à tout moment des organismes publics ou privés ou des personnes physiques
 à participer à ses réunions en vue de les consulter sur des questions spécifiques.
@@ -763,6 +757,11 @@ Secrétariat de l’UNESCO
 1. Les organes de la Convention sont assistés par le Secrétariat de l’UNESCO.
 2. Le Secrétariat prépare la documentation de la Conférence des Parties et du Comité intergouvernemental ainsi que le projet d’ordre du jour de leurs réunions, aide à
 l’application de leurs décisions et fait rapport sur celle-ci.
+13
+
+0.440.8
+
+Arts. Culture
 
 VII. Dispositions finales
 Art. 25
@@ -783,21 +782,14 @@ prévue ci-dessus. Toute Partie ayant fait une telle déclaration, peut, à tout
 retirer cette déclaration par une notification au Directeur général de l’UNESCO.
 Art. 26
 
-Ratification, acceptation, approbation ou adhésion
-par les Etats membres
+Ratification, acceptation, approbation ou adhésion par
+les Etats membres
 
 1. La présente Convention est soumise à la ratification, à l’acceptation, à l’approbation ou à l’adhésion des Etats membres de l’UNESCO, conformément à leurs
 procédures constitutionnelles respectives.
 2. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont
 déposés auprès du Directeur général de l’UNESCO.
-
-14
-
-Protection et promotion de la diversité des expressions culturelles. Conv.
-
 Art. 27
-
-0.440.8
 
 Adhésion
 
@@ -811,10 +803,17 @@ conclure des traités sur ces matières.
 3. Les dispositions suivantes s’appliquent aux organisations d’intégration économique régionale:
 a)
 
-la présente Convention est aussi ouverte à l’adhésion de toute organisation
-d’intégration économique régionale, qui, sous réserve des paragraphes suivants, est pleinement liée par les dispositions de la Convention au même titre
-que les Etats parties;
+14
 
+la présente Convention est aussi ouverte à l’adhésion de toute organisation
+d’intégration économique régionale, qui, sous réserve des paragraphes sui-
+
+Protection et promotion de la diversité des expressions culturelles. Conv.
+
+0.440.8
+
+vants, est pleinement liée par les dispositions de la Convention au même titre
+que les Etats parties;
 b)
 
 lorsqu’un ou plusieurs Etats membres d’une telle organisation sont également Parties à la présente Convention, cette organisation et cet ou ces Etats
@@ -845,12 +844,7 @@ qui deviennent Parties à la Convention sont présumés demeurer compétents
 pour tous les domaines n’ayant pas fait l’objet d’un transfert de compétence
 à l’organisation expressément déclaré ou signalé au dépositaire;
 
-15
-
-0.440.8
 e)
-
-Arts. Culture
 
 on entend par «organisation d’intégration économique régionale» une organisation constituée par des Etats souverains membres de l’Organisation des
 Nations Unies ou de l’une de ses institutions spécialisées, à laquelle ces
@@ -871,6 +865,12 @@ Entrée en vigueur
 
 1. La présente Convention entrera en vigueur trois mois après la date du dépôt du
 trentième instrument de ratification, d’acceptation, d’approbation ou d’adhésion,
+15
+
+0.440.8
+
+Arts. Culture
+
 mais uniquement à l’égard des Etats ou des organisations d’intégration économique
 régionale qui auront déposé leurs instruments respectifs de ratification, d’acceptation, d’approbation ou d’adhésion à cette date ou antérieurement. Elle entrera en
 vigueur pour toute autre Partie trois mois après le dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
@@ -883,9 +883,6 @@ Régimes constitutionnels fédéraux ou non unitaires
 
 Reconnaissant que les accords internationaux lient également les Parties indépendamment de leurs systèmes constitutionnels, les dispositions ci-après s’appliquent
 aux Parties ayant un régime constitutionnel fédéral ou non unitaire:
-
-16
-
 a)
 
 en ce qui concerne les dispositions de la présente Convention dont l’application relève de la compétence du pouvoir législatif fédéral ou central, les
@@ -900,11 +897,7 @@ constitutionnel de la fédération, tenus de prendre des mesures législatives, 
 gouvernement fédéral portera, si nécessaire, lesdites dispositions à la connaissance des autorités compétentes des unités constituantes telles qu’Etats,
 comtés, provinces ou cantons avec son avis favorable pour adoption.
 
-Protection et promotion de la diversité des expressions culturelles. Conv.
-
 Art. 31
-
-0.440.8
 
 Dénonciation
 
@@ -924,7 +917,14 @@ les organisations d’intégration économique régionale visés à l’art. 27,
 l’Organisation des Nations Unies, du dépôt de tous les instruments de ratification,
 d’acceptation, d’approbation ou d’adhésion mentionnés aux art. 26 et 27, de même
 que des dénonciations prévues à l’art. 31.
+
+16
+
+Protection et promotion de la diversité des expressions culturelles. Conv.
+
 Art. 33
+
+0.440.8
 
 Amendements
 
@@ -951,13 +951,6 @@ amendements entrent en vigueur au moment de leur adoption.
 l’art. 27 qui devient Partie à la présente Convention après l’entrée en vigueur
 d’amendements conformément au par. 4 du présent article est, faute d’avoir exprimé
 une intention différente, considéré comme étant:
-
-17
-
-0.440.8
-
-Arts. Culture
-
 a)
 
 Partie à la présente Convention ainsi amendée; et
@@ -981,16 +974,16 @@ Conformément à l’art. 102 de la Charte des Nations Unies4, la présente Conv
 sera enregistrée au Secrétariat de l’Organisation des Nations Unies à la requête du
 Directeur général de l’UNESCO.
 (Suivent les signatures)
-
 4
-
-18
 
 RS 0.120
 
-Protection et promotion de la diversité des expressions culturelles. Conv.
+17
 
 0.440.8
+
+Arts. Culture
+
 Annexe
 
 Procédure de conciliation
@@ -1041,13 +1034,13 @@ Désaccords
 En cas de désaccord au sujet de la compétence de la Commission de conciliation,
 celle-ci décide si elle est ou non compétente.
 
-19
+18
+
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 0.440.8
 
-Arts. Culture
-
-Champ d’application le 16 juin 20155
+Champ d’application le 29 septembre 20165
 Etats parties
 
 Ratification
@@ -1134,8 +1127,6 @@ Congo (Kinshasa)
 28 septembre
 
 5
-
-20
 
 Entrée en vigueur
 
@@ -1259,11 +1250,15 @@ Entrée en vigueur
 2009
 2010
 
-RO 2008 4842, 2010 715, 2012 109, 2013 277, 2014 549, 2015 2125.
+RO 2008 4823, 2010 715, 2012 109, 2013 277, 2014 549, 2015 2125, 2016 3501.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Protection et promotion de la diversité des expressions culturelles. Conv.
+19
+
+0.440.8
+
+Arts. Culture
 
 Etats parties
 
@@ -1277,6 +1272,7 @@ Croatie
 Cuba
 Danemark
 Djibouti
+Dominique
 Egypte
 El Salvador
 Emirats arabes unis*
@@ -1289,6 +1285,7 @@ France
 Gabon
 Gambie
 Géorgie
+Ghana
 Grèce
 Grenade
 Guatemala
@@ -1313,8 +1310,6 @@ Lesotho
 Lettonie
 Lituanie
 Luxembourg
-Macédoine
-Madagascar
 
 1er avril
 15 mars
@@ -1323,6 +1318,7 @@ Madagascar
 29 mai
 18 décembre
 9 août
+7 août
 23 août
 2 juillet
 6 juin
@@ -1335,6 +1331,7 @@ Madagascar
 15 mai
 26 mai
 1er juillet
+20 janvier
 3 janvier
 15 janvier
 25 octobre
@@ -1359,10 +1356,8 @@ Madagascar
 6 juillet
 18 décembre
 18 décembre
-22 mai
-11 septembre
 
-0.440.8
+20
 
 Entrée en vigueur
 
@@ -1373,6 +1368,7 @@ Entrée en vigueur
 2007
 2006
 2006
+2015 A
 2007
 2013
 2012 A
@@ -1385,6 +1381,7 @@ Entrée en vigueur
 2007
 2011
 2008
+2016
 2007
 2009
 2006
@@ -1409,8 +1406,6 @@ Entrée en vigueur
 2007 A
 2006 A
 2006
-2007
-2006
 
 1er juillet
 15 juin
@@ -1419,6 +1414,7 @@ Entrée en vigueur
 29 août
 18 mars
 18 mars
+7 novembre
 23 novembre
 2 octobre
 6 septembre
@@ -1431,6 +1427,7 @@ Entrée en vigueur
 15 août
 26 août
 1er octobre
+20 avril
 3 avril
 15 avril
 18 mars
@@ -1455,8 +1452,6 @@ Entrée en vigueur
 6 octobre
 18 mars
 18 mars
-22 août
-18 mars
 
 2010
 2011
@@ -1465,6 +1460,7 @@ Entrée en vigueur
 2007
 2007
 2007
+2015
 2007
 2013
 2012
@@ -1477,6 +1473,7 @@ Entrée en vigueur
 2007
 2011
 2008
+2016
 2007
 2009
 2007
@@ -1501,19 +1498,16 @@ Entrée en vigueur
 2007
 2007
 2007
-2007
-2007
-21
 
-0.440.8
-
-Arts. Culture
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Macédoine
+Madagascar
 Malawi
 Mali
 Malte
@@ -1546,20 +1540,20 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
-Sainte-Lucie
+Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
+Sainte-Lucie
+Samoa
 Sénégal
 Serbie
 Seychelles
 Slovaquie
 Slovénie
 Soudan
-Suède
-Suisse
-Swaziland
-Syrie
-Tadjikistan
+Soudan du Sud
 
+22 mai
+11 septembre
 16 mars
 9 novembre
 18 décembre
@@ -1592,24 +1586,24 @@ Tadjikistan
 12 août
 20 juillet
 7 décembre
-1er février
+26 avril
 25 septembre
+1er février
+23 octobre
 7 novembre
 2 juillet
 20 juin
 18 décembre
 18 décembre
 19 juin
-18 décembre
-16 juillet
-30 octobre
-5 février
-24 octobre
+9 mars
 
-22
+0.440.8
 
 Entrée en vigueur
 
+2007
+2006
 2010
 2006
 2006 A
@@ -1642,20 +1636,20 @@ Entrée en vigueur
 2010 A
 2006 A
 2008
-2007
+2016
 2009 A
+2007
+2015 A
 2006
 2009
 2008
 2006
 2006
 2008
-2006
-2008
-2012
-2008 A
-2007
+2016 A
 
+22 août
+18 mars
 16 juin
 18 mars
 18 mars
@@ -1688,20 +1682,20 @@ Entrée en vigueur
 12 novembre
 18 mars
 7 mars
-1er mai
+26 juillet
 25 décembre
+1er mai
+23 janvier
 18 mars
 2 octobre
 20 septembre
 18 mars
 18 mars
 19 septembre
-18 mars
-16 octobre
-30 janvier
-5 mai
-24 janvier
+9 juin
 
+2007
+2007
 2010
 2007
 2007
@@ -1734,27 +1728,33 @@ Entrée en vigueur
 2010
 2007
 2008
-2007
+2016
 2009
 2007
+2016
+2007
 2009
 2008
 2007
 2007
 2008
-2007
-2008
-2013
-2008
-2008
+2016
+21
 
-Protection et promotion de la diversité des expressions culturelles. Conv.
+0.440.8
+
+Arts. Culture
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Suède
+Suisse
+Swaziland
+Syrie
+Tadjikistan
 Tanzanie
 Tchad
 Togo
@@ -1767,6 +1767,11 @@ Venezuela
 Vietnam*
 Zimbabwe
 
+18 décembre
+16 juillet
+30 octobre
+5 février
+24 octobre
 18 octobre
 17 juin
 5 septembre
@@ -1779,10 +1784,13 @@ Zimbabwe
 7 août
 15 mai
 
-0.440.8
-
 Entrée en vigueur
 
+2006
+2008
+2012
+2008 A
+2007
 2011
 2008
 2006
@@ -1795,6 +1803,11 @@ Entrée en vigueur
 2007
 2008
 
+18 mars
+16 octobre
+30 janvier
+5 mai
+24 janvier
 18 janvier
 17 septembre
 18 mars
@@ -1807,6 +1820,11 @@ Entrée en vigueur
 7 novembre
 15 août
 
+2007
+2008
+2013
+2008
+2008
 2012
 2008
 2007
@@ -1826,10 +1844,4 @@ l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voi
 et recommandations ») ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a La Convention ne s’applique pas au Tokélaou.
 
-23
-
-0.440.8
-
-24
-
-Arts. Culture
+22
