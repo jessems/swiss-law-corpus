@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convenzione del 20 ottobre 2005 sulla protezione e la promozione della diversità delle espressioni culturali (con all.)"
 lang: "it"
-version: "2015-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20150616/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20150616-it-pdf-a.pdf"
+version: "2016-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20160929/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20160929-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 16 giugno 2015)
+(Stato 29 settembre 2016)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -167,7 +167,6 @@ espressioni culturali. Le disposizioni della presente Convenzione non possono es
 invocate al fine di pregiudicare le libertà fondamentali e i diritti umani, sanciti dalla
 Dichiarazione universale dei diritti dell'uomo o dal diritto internazionale, oppure di
 limitarne la portata.
-2. Principio di sovranità
 
 3
 
@@ -175,6 +174,7 @@ limitarne la portata.
 
 Arti. Cultura
 
+2. Principio di sovranità
 In conformità allo Statuto delle Nazioni Unite3 e ai principi del diritto internazionale, gli Stati possono far valere il loro diritto sovrano per adottare misure e politiche
 volte a proteggere e a promuovere la diversità delle espressioni culturali sul proprio
 territorio.
@@ -312,7 +312,8 @@ b)
 misure che permettono l’integrazione adeguata delle attività, dei beni e dei
 servizi culturali nazionali nell’insieme delle attività, dei beni e dei servizi
 culturali esistenti sul proprio territorio nelle fasi di creazione, produzione,
-diffusione, distribuzione e utilizzo, comprese le misure concernenti la lingua usata in relazione alle attività, ai beni e ai servizi citati;
+diffusione, distribuzione e utilizzo, comprese le misure concernenti la lingua
+usata in relazione alle attività, ai beni e ai servizi citati;
 
 c)
 
@@ -1032,7 +1033,7 @@ Nel caso di disaccordi riguardanti la competenza della Commissione di conciliazi
 
 Arti. Cultura
 
-Campo d’applicazione il 16 giugno 20156
+Campo d’applicazione il 29 settembre 20166
 Stati partecipanti
 
 Ratifica
@@ -1204,7 +1205,7 @@ Entrata in vigore
 20 febbraio
 22 febbraio
 
-RU 2008 4823, 2010 715, 2012 109, 2013 277, 2014 549 e 2015 2125.
+RU 2008 4823, 2010 715, 2012 109, 2013 277, 2014 549, 2015 2125 e 2016 3501.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1262,6 +1263,7 @@ Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
+Dominica
 Dominicana, Repubblica
 Ecuador
 Egitto
@@ -1275,6 +1277,7 @@ Gabon
 Gambia
 Georgia
 Germania
+Ghana
 Giamaica
 Gibuti
 Giordania
@@ -1298,8 +1301,6 @@ Laos
 Lesotho
 Lettonia
 Lituania
-Lussemburgo
-Macedonia
 
 28 settembre
 1° aprile
@@ -1308,6 +1309,7 @@ Macedonia
 31 agosto
 29 maggio
 18 dicembre
+7 agosto
 24 settembre
 8 novembre
 23 agosto
@@ -1321,6 +1323,7 @@ Macedonia
 26 maggio
 1° luglio
 12 marzo
+20 gennaio
 4 maggio
 9 agosto
 16 febbraio
@@ -1344,8 +1347,6 @@ Macedonia
 18 febbraio
 6 luglio
 18 dicembre
-18 dicembre
-22 maggio
 
 0.440.8
 
@@ -1358,6 +1359,7 @@ Entrata in vigore
 2006
 2007
 2006
+2015 A
 2009 A
 2006 A
 2007
@@ -1371,6 +1373,7 @@ Entrata in vigore
 2011
 2008
 2007
+2016
 2007
 2006
 2007
@@ -1394,8 +1397,6 @@ Entrata in vigore
 2010 A
 2007 A
 2006 A
-2006
-2007
 
 28 dicembre
 1° luglio
@@ -1404,6 +1405,7 @@ Entrata in vigore
 18 marzo
 29 agosto
 18 marzo
+7 novembre
 24 dicembre
 18 marzo
 23 novembre
@@ -1417,6 +1419,7 @@ Entrata in vigore
 26 agosto
 1° ottobre
 18 marzo
+20 aprile
 4 agosto
 18 marzo
 16 maggio
@@ -1440,8 +1443,6 @@ Entrata in vigore
 18 maggio
 6 ottobre
 18 marzo
-18 marzo
-22 agosto
 
 2010
 2010
@@ -1450,6 +1451,7 @@ Entrata in vigore
 2007
 2007
 2007
+2015
 2009
 2007
 2007
@@ -1463,6 +1465,7 @@ Entrata in vigore
 2011
 2008
 2007
+2016
 2007
 2007
 2007
@@ -1484,8 +1487,6 @@ Entrata in vigore
 2007
 2008
 2010
-2007
-2007
 2007
 2007
 21
@@ -1499,6 +1500,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Lussemburgo
+Macedonia
 Madagascar
 Malawi
 Mali
@@ -1528,8 +1531,10 @@ Portogallo
 Qatar
 Regno Unito
 Romania
+Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
+Samoa
 Seicelle
 Senegal
 Serbia
@@ -1539,12 +1544,10 @@ Slovenia
 Spagna
 Sudafrica
 Sudan
-Svezia
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
+Sudan del Sud
 
+18 dicembre
+22 maggio
 11 settembre
 16 marzo
 9 novembre
@@ -1574,8 +1577,10 @@ Tanzania
 21 aprile
 7 dicembre
 20 luglio
+26 aprile
 1° febbraio
 25 settembre
+23 ottobre
 20 giugno
 7 novembre
 2 luglio
@@ -1585,16 +1590,14 @@ Tanzania
 18 dicembre
 21 dicembre
 19 giugno
-18 dicembre
-16 luglio
-30 ottobre
-24 ottobre
-18 ottobre
+9 marzo
 
 22
 
 Entrata in vigore
 
+2006
+2007
 2006
 2010
 2006
@@ -1624,8 +1627,10 @@ Entrata in vigore
 2009 A
 2008
 2006 A
+2016
 2007
 2009 A
+2015 A
 2008
 2006
 2009
@@ -1635,12 +1640,10 @@ Entrata in vigore
 2006
 2006
 2008
-2006
-2008
-2012
-2007
-2011
+2016 A
 
+18 marzo
+22 agosto
 18 marzo
 16 giugno
 18 marzo
@@ -1670,8 +1673,10 @@ Entrata in vigore
 21 luglio
 7 marzo
 18 marzo
+26 luglio
 1° maggio
 25 dicembre
+23 gennaio
 20 settembre
 18 marzo
 2 ottobre
@@ -1681,12 +1686,10 @@ Entrata in vigore
 18 marzo
 21 marzo
 19 settembre
-18 marzo
-16 ottobre
-30 gennaio
-24 gennaio
-18 gennaio
+9 giugno
 
+2007
+2007
 2007
 2010
 2007
@@ -1716,22 +1719,20 @@ Entrata in vigore
 2009
 2008
 2007
+2016
+2007
+2009
+2016
+2008
 2007
 2009
 2008
 2007
-2009
-2008
-2007
 2007
 2007
 2007
 2008
-2007
-2008
-2013
-2008
-2012
+2016
 
 Protezione e promozione della diversità delle espressioni culturali. Conv.
 
@@ -1740,6 +1741,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
 Togo
 Trinidad e Tobago
 Tunisia
@@ -1752,6 +1758,11 @@ Venezuela
 Vietnam*
 Zimbabwe
 
+18 dicembre
+16 luglio
+30 ottobre
+24 ottobre
+18 ottobre
 5 settembre
 26 luglio
 15 febbraio
@@ -1769,6 +1780,11 @@ Zimbabwe
 Entrata in vigore
 
 2006
+2008
+2012
+2007
+2011
+2006
 2010
 2007
 2010
@@ -1781,6 +1797,11 @@ Entrata in vigore
 2008
 
 18 marzo
+16 ottobre
+30 gennaio
+24 gennaio
+18 gennaio
+18 marzo
 26 ottobre
 15 maggio
 10 giugno
@@ -1792,6 +1813,11 @@ Entrata in vigore
 7 novembre
 15 agosto
 
+2007
+2008
+2013
+2008
+2012
 2007
 2010
 2007
@@ -1808,8 +1834,7 @@ Entrata in vigore
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per
 l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org
-(vedi «Conventions et recommandations») oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna
+(vedi «Conventions et recommandations») oppure ottenuto presso la
 a La Conv. non vale per Tokelau.
 
 23
