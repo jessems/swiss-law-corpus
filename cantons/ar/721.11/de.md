@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.11"
 title: "Bauverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/8951/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/8952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2471"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Bauverordnung
 (BauV)
-vom 2. Dezember 2003 (Stand 1. Januar 2016)
+vom 2. Dezember 2003 (Stand 30. September 2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf das Gesetz vom 12. Mai 2003 über die Raumplanung und das
@@ -447,8 +447,8 @@ Art. 20
 
 Vorprüfung des Umlegungsperimeters
 
-Der Umlegungsperimeter ist zur Vorprüfung dem kantonalen Planungsamt
-einzureichen.
+Der Umlegungsperimeter ist zur Vorprüfung dem Amt für Raum und
+Wald einzureichen. *
 
 8
 
@@ -592,12 +592,12 @@ aufgrund der vorstehenden Vorschriften unter Einbezug der Grundeigentümerinnen 
 Darstellung der bisherigen und der neuen Eigentumsverhältnisse.
 2
 
-Nach der Vorprüfung durch das Planungsamt legt der Gemeinderat den
-Neuzuteilungsplan mit den bereinigten Rechten und Lasten sowie mit den
-Bewertungsentscheiden der Vollzugskommission während 30 Tagen öffentlich auf. Die Auflage wird im Amtsblatt bekannt gemacht. Die betroffenen
-Grundeigentümerinnen und Grundeigentümer und unmittelbar betroffene
-dinglich Berechtigte werden mit eingeschriebenem Brief auf die Auflage hingewiesen. Gegen den Neuzuteilungsplan kann während der Auflagefrist bei
-der Vollzugskommission Einsprache erhoben werden. Über unerledigte Einsprachen entscheidet der Gemeinderat.
+Nach der Vorprüfung durch das Amt für Raum und Wald legt der Gemeinderat den Neuzuteilungsplan mit den bereinigten Rechten und Lasten sowie
+mit den Bewertungsentscheiden der Vollzugskommission während 30 Tagen
+öffentlich auf. Die Auflage wird im Amtsblatt bekannt gemacht. Die betroffenen Grundeigentümerinnen und Grundeigentümer und unmittelbar betroffene dinglich Berechtigte werden mit eingeschriebenem Brief auf die Auflage
+hingewiesen. Gegen den Neuzuteilungsplan kann während der Auflagefrist
+bei der Vollzugskommission Einsprache erhoben werden. Über unerledigte
+Einsprachen entscheidet der Gemeinderat. *
 3
 
 Mit schriftlicher Zustimmung aller beteiligten Grundeigentümerinnen und
@@ -768,8 +768,8 @@ Fachstellen
 
 1
 
-Das Departement Bau und Volkswirtschaft bezeichnet eine Fachstelle für
-Natur- und Landschaftsschutz2). *
+Das Departement Bau und Umwelt bezeichnet eine Fachstelle für Natur
+und Landschaft2). *
 Art. 37
 
 Zuständigkeiten
@@ -1555,6 +1555,9 @@ Inkrafttreten
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
+27.09.2016
+27.09.2016
 
 01.08.2011
 01.08.2011
@@ -1567,6 +1570,9 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
+30.09.2016
+30.09.2016
 
 Element
 Art. 1 Abs. 2
@@ -1585,6 +1591,9 @@ Art. 30 Abs. 3
 Art. 36 Abs. 1
 Art. 46 Abs. 2
 Art. 61 Abs. 1
+Art. 20 Abs. 1
+Art. 27 Abs. 2
+Art. 36 Abs. 1
 
 Änderung
 geändert
@@ -1609,6 +1618,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 1193/2011, 804
 1193/2011, 804
@@ -1621,6 +1633,9 @@ geändert
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 
 29
 
@@ -1632,11 +1647,14 @@ Ausserrhodische Gesetzessammlung
 Element
 Art. 1 Abs. 2
 Art. 2 Abs. 3
+Art. 20 Abs. 1
+Art. 27 Abs. 2
 Art. 28 Abs. 1
 Art. 28 Abs. 2
 Art. 28 Abs. 3
 Art. 30 Abs. 2
 Art. 30 Abs. 3
+Art. 36 Abs. 1
 Art. 36 Abs. 1
 Art. 39 Abs. 2, e)
 Art. 39 Abs. 2, h),
@@ -1652,24 +1670,30 @@ Art. 61 Abs. 1
 Beschluss
 05.07.2011
 05.07.2011
+27.09.2016
+27.09.2016
 11.05.2015
 11.05.2015
 11.05.2015
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
 05.07.2011
 05.07.2011
 
 Inkrafttreten
 01.08.2011
 01.08.2011
+30.09.2016
+30.09.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
 01.08.2011
 01.08.2011
 
@@ -1684,16 +1708,22 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 Lf. Nr. / Abl.
 1193/2011, 804
 1193/2011, 804
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
 1193/2011, 804
 1193/2011, 804
 
