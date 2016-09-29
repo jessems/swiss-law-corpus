@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.113"
 title: "Verordnung über die spitalexterne Kranken- und Gesundheitspflege"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/812.113/versions/1046/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/812.113/versions/1134/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1910"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die spitalexterne Kranken- und Gesundheitspflege
 
 (Spitex-Verordnung)
 
-vom 11.12.2007 (Stand 01.01.2016)
+vom 11.12.2007 (Stand 30.09.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -53,9 +53,9 @@ verordnet:
 
 # (2.) II. Organe und Aufgaben
 
-###### Art. 3 Amt für Soziale Einrichtungen
+###### Art. 3 Amt für Soziales \*
 
-<sup>1</sup> Das Amt für Soziale Einrichtungen
+<sup>1</sup> Das Amt für Soziales \*
 
 - a) übt die Aufsicht über die Spitex-Organisationen aus,
 - b) schliesst mit dem Spitex Kantonalverband eine Leistungsvereinbarung ab.
@@ -68,7 +68,7 @@ verordnet:
 
 ###### Art. 5 Spitexaufsicht und -beratung
 
-<sup>1</sup> Das Amt für Soziale Einrichtungen führt eine Fachstelle für Spitexaufsicht und -beratung.
+<sup>1</sup> Das Amt für Soziales führt eine Fachstelle für Spitexaufsicht und -beratung. \*
 
 <sup>2</sup> Die Fachstelle
 
@@ -83,7 +83,7 @@ verordnet:
 
 - a) die Spitex-Organisationen in administrativer, fachlicher und organisatorischer Hinsicht zu beraten und zu informieren;
 - b) die Aus-, Fort- und Weiterbildung zu koordinieren;
-- c) die Gesuche und Jahresrechnungen der Spitex-Organisationen zu prüfen und an das Amt für Soziale Einrichtungen weiterzuleiten.
+- c) \* die Gesuche und Jahresrechnungen der Spitex-Organisationen zu prüfen und an das Amt für Soziales weiterzuleiten.
 
 ###### Art. 7 Spitex-Organisationen
 
@@ -146,7 +146,7 @@ verordnet:
 
 <sup>1</sup> Die Beitragsgesuche sind mit dem Jahresbericht, der Jahresrechnung, dem Revisorenbericht, der Kostenrechnung gemäss Richtlinie des Departements Gesundheit und Soziales und dem Voranschlag für das kommende Jahr bis Ende März beim Spitex Kantonalverband einzureichen. \*
 
-<sup>2</sup> Der Spitex Kantonalverband prüft die Gesuche und leitet sie bis Ende Mai an die Gemeinden sowie an das Amt für Soziale Einrichtungen weiter.
+<sup>2</sup> Der Spitex Kantonalverband prüft die Gesuche und leitet sie bis Ende Mai an die Gemeinden sowie an das Amt für Soziales weiter. \*
 
 <sup>3</sup> Kanton und Gemeinden richten ihren Beitrag bis Ende August an die Spitex- Organisationen aus.
 
@@ -165,9 +165,9 @@ verordnet:
 
 <sup>1</sup> Die Beitragsgesuche sind bis jeweils 15. Oktober beim Spitex Kantonalverband einzureichen.
 
-<sup>2</sup> Dieser prüft die Gesuche und leitet die Unterlagen bis 15. November an das Amt für Soziale Einrichtungen weiter.
+<sup>2</sup> Dieser prüft die Gesuche und leitet die Unterlagen bis 15. November an das Amt für Soziales weiter. \*
 
-<sup>3</sup> Das Amt für Soziale Einrichtungen bewilligt die Kantonsbeiträge im Rahmen des Voranschlages.
+<sup>3</sup> Das Amt für Soziales bewilligt die Kantonsbeiträge im Rahmen des Voranschlages. \*
 
 # (4.) IV. Inkrafttreten
 
@@ -185,15 +185,29 @@ Lf. Nr. / Abl. 1064
 | 11.05.2015 | 01.01.2016 | Art. 7 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 10 Abs. 2, d) | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 11 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 3 | Titel geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 3 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 5 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 6 Abs. 1, c) | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 11 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 13 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 13 Abs. 3 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1064 |
+| Art. 3 | 27.09.2016 | 30.09.2016 | Titel geändert | 1321 / 2016, S. 1332 |
+| Art. 3 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 5 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 6 Abs. 1, c) | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 7 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 10 Abs. 2, d) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 11 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 13 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 13 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 
 [^1]: KV (bGS 111.1)
 [^2]: bGS 811.1
