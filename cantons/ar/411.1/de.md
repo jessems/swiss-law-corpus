@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.1"
 title: "Verordnung zum Gesetz über Schule und Bildung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7959/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/191401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2183"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über Schule und Bildung
 (Schulverordnung)
-vom 26. März 2001 (Stand 1. Januar 2016)
+vom 26. März 2001 (Stand 30. September 2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 53 des Gesetzes vom 24. September 2000 über Schule und
@@ -144,7 +144,8 @@ c)
 
 kooperatives Modell (homogene Stammklassen mit verschiedenen
 Leistungsanforderungen; Niveaugruppen in einzelnen Fächern);
-integriertes Modell (heterogene Stammklassen; Niveaugruppen in einzelnen Fächern);
+integriertes Modell (heterogene Stammklassen; Niveaugruppen in
+einzelnen Fächern);
 separatives Modell (Sekundarschule, Realschule).
 
 …*
@@ -176,16 +177,12 @@ Ausserrhodische Gesetzessammlung
 
 Die Kompetenz für die Anpassung der zur Verfügung stehenden Lehrpensen bei Abweichungen von den Richtwerten nach Abs. 1 liegt bei den Schulträgern.
 Art. 8
-1
-
-…*
-
-2
-
-…*
+1–2
 
 Förderangebote und Massnahmen zur Sonderschulung
 a) Grundsätze *
+
+…*
 
 3
 
@@ -228,40 +225,31 @@ Das Departement Bildung und Kultur unterstützt die Gemeinden durch Beratung und
 Dienst und die zuständige Fachstelle. *
 Art. 10
 1
-
-4
-
-…*
+2
 
 c) Massnahmen des Kantons *
 
-Ausserrhodische Gesetzessammlung
-
-411.1
-
-2
+…*
 
 Das Departement Bildung und Kultur ist zuständig für die Erteilung einer
 Kostengutsprache sowie für den Vollzug der über die Förderangebote in den
 Gemeinden gemäss Art. 9 hinausgehenden Massnahmen. *
-3
-
-…*
-
 4
+
+Ausserrhodische Gesetzessammlung
+
+3–4
 
 …*
 
 Art. 11
-1
+1–2
 
-…*
-
-2
-
-…*
+411.1
 
 Sonderpädagogische Zentren
+
+…*
 
 3
 
@@ -269,11 +257,7 @@ Die Fachpersonen des schulpsychologischen und des pädagogisch-therapeutischen D
 notwendigen Abklärungen durch und beantragen Massnahmen für Angebote
 des Kantons nach Art. 10 und bei Bedarf für Angebote der Gemeinden nach
 Art. 9. *
-4
-
-…*
-
-5
+4–5
 
 …*
 
@@ -297,13 +281,6 @@ Das Departement Bildung und Kultur kann auf schriftliches Gesuch der Erziehungsb
 
 Eine Kostengutsprache wird erteilt, wenn die Hochbegabung ausgewiesen
 ist und diese im Rahmen des Regelunterrichts nicht entfaltet werden kann.
-
-5
-
-411.1
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Anerkannt sind Schulen, die in der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte1) aufgeführt sind
@@ -313,22 +290,24 @@ das Departement Bildung und Kultur weitere Schulen anerkennen. *
 
 Die betreffende Gemeinde trägt einen Viertel, der Kanton drei Viertel des
 Schulgeldes. Der Aufenthaltsgemeinde wird kein pauschaler Betriebskostenbeitrag gemäss Art. 45 Schulgesetz ausgerichtet.
+
+1)
+
+bGS 411.10
+
+5
+
+411.1
+
+Ausserrhodische Gesetzessammlung
+
 5
 
 Der Regierungsrat erlässt die notwendigen Weisungen. Er kann die Kompetenz an das Departement Bildung und Kultur delegieren. *
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
-
-…
-
+Art. 13–15 *
 Art. 16
+
+…
 
 Musikschulen
 
@@ -345,26 +324,17 @@ Art. 17 *
 
 III. Die Lernenden
 Art. 18
-1
 
 (3.)
 
 Kindergarteneintritt
 
+1
+
 Kinder, welche bis zum 30. April das vierte Lebensjahr vollendet haben,
 können auf das nächste Schuljahr in das erste Kindergartenjahr eintreten.
 Kinder, welche bis zum 30. April das fünfte Lebensjahr vollendet haben,
 müssen in das zweite Kindergartenjahr eintreten.
-1)
-
-6
-
-bGS 411.10
-
-Ausserrhodische Gesetzessammlung
-
-411.1
-
 2
 
 Kinder, die das entsprechende Altersjahr gemäss Abs. 1 im Laufe des Kalenderjahres nach dem Stichtag vollenden, können auf Antrag der Erziehungsberechtigten ebenfalls aufgenommen werden.
@@ -377,12 +347,18 @@ können auf Antrag der Erziehungsberechtigten später ins obligatorische Kinderg
 Über Ausnahmen gemäss Abs. 2 und 3 entscheidet die Schulleitung. Sie
 kann zur Abklärung Fachpersonen der sonderpädagogischen Zentren beiziehen.
 Art. 19
+1
 
 Schuleintritt
 
-1
-
 Der Eintritt in die Primarstufe erfolgt in der Regel aus dem zweiten Kindergartenjahr.
+
+6
+
+Ausserrhodische Gesetzessammlung
+
+411.1
+
 2
 
 Ein Übertritt vom ersten Kindergartenjahr in die Primarstufe ist in Ausnahmefällen möglich. Die Schulleitung entscheidet auf Antrag der Erziehungsberechtigten darüber. Sie stützt sich auf die Beurteilung der Kindergartenlehrkraft und kann wenn nötig eine Abklärung bei Fachpersonen der sonderpädagogischen Zentren anordnen.
@@ -413,12 +389,6 @@ Schulaustritt
 1
 
 Begonnene freiwillige Schuljahre müssen in der Regel abgeschlossen werden. Die Schulleitungen können Ausnahmen bewilligen.
-7
-
-411.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Der Übertritt von Lernenden in ein freiwilliges Schuljahr kann abgelehnt
@@ -432,7 +402,13 @@ Laufbahn.
 4
 
 Repetierte Klassen werden an die Schulpflicht, nicht aber an das Schulbesuchsrecht angerechnet.
+
+7
+
+411.1
 Art. 22
+
+Ausserrhodische Gesetzessammlung
 
 Abweichender Schulort
 
@@ -470,14 +446,7 @@ entlastete Gemeinde festlegen. *
 Die Erziehungsberechtigten haben beim Departement Bildung und Kultur
 ein Gesuch einzureichen. Gründe für einen abweichenden Schulort können
 unter anderem unzumutbare Schulwege sein. *
-
-8
-
-Ausserrhodische Gesetzessammlung
-
 Art. 23
-
-411.1
 
 Beiträge der Erziehungsberechtigten *
 
@@ -486,28 +455,28 @@ Beiträge der Erziehungsberechtigten *
 Von den Erziehungsberechtigten können angemessene Kostenbeiträge
 verlangt werden für: *
 a)
-b)
-2
 
-…*
-
-3
-
-…*
-
-4
-
-…*
-
-spezielle obligatorische Schulveranstaltungen, insbesondere für Schulreisen, Schulverlegungen, Sportwochen und Sonderwochen;
+spezielle obligatorische Schulveranstaltungen, insbesondere für
+Schulreisen, Schulverlegungen, Sportwochen und Sonderwochen;
 ausserordentliche Materialkosten im Werken und in der Hauswirtschaft.
 
+b)
+2–4
 5
+
+…*
 
 Von den Lernenden und Erziehungsberechtigten wird erwartet, dass sie
 sich persönlich für eine erfolgreiche Ausbildung einsetzen.
+
+8
+
+Ausserrhodische Gesetzessammlung
+
 Art. 24
 1
+
+411.1
 
 Verhinderung von Schulausfällen
 
@@ -531,17 +500,6 @@ Beurteilung der Lernenden
 
 Die regelmässige Beurteilung erfolgt in erster Linie zur Förderung der Lernenden und zur Information der Erziehungsberechtigten. Sie dient aber auch
 der Wahl der schulischen und beruflichen Laufbahn (Übertritt, weiterführende Schulen, Berufsausbildung).
-
-1)
-
-bGS 412.21
-
-9
-
-411.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Die Beurteilung orientiert sich an den schulischen Fachleistungen und an
@@ -566,34 +524,43 @@ Unterricht dispensiert werden.
 Bei wiederholten Verstössen können in Anwendung von Art. 22 Abs. 3
 Schulgesetz Disziplinarmassnahmen und weitergehende Massnahmen getroffen werden, und zwar:
 a)
-b)
+1)
 
 Disziplinarmassnahmen durch die Lehrenden;
-Disziplinarmassnahmen und schriftliche Verwarnung durch die Schulleitung;
+
+bGS 412.21
+
+9
+
+411.1
+b)
 c)
+
+d) *
+
+e) *
+
+Ausserrhodische Gesetzessammlung
+
+Disziplinarmassnahmen und schriftliche Verwarnung durch die Schulleitung;
 Ablehnung des Übertritts in ein freiwilliges Schuljahr oder Verfügung
 des Schulaustritts nach dem Besuch des achten Schuljahres gemäss
 Art. 21 Abs. 2;
-d) * Anordnung erzieherischer oder therapeutischer schulbegleitender
+Anordnung erzieherischer oder therapeutischer schulbegleitender
 Massnahmen durch die Schulkommission nach vorgängiger schriftlicher Verwarnung. Sind die Erziehungsberechtigten mit den Massnahmen nicht einverstanden, wird die Kindes- und Erwachsenenschutzbehörde informiert;
-e) * Antragstellung durch die Schulkommission an die Kindes- und Erwachsenenschutzbehörde oder Jugendanwaltschaft für entsprechende
-Massnahmen.
+Antragstellung durch die Schulkommission an die Kindes- und Erwachsenenschutzbehörde oder Jugendanwaltschaft für entsprechende Massnahmen.
+
 3
 
 Bei Massnahmen nach Abs. 2 lit. d können die Erziehungsberechtigten an
 den Kosten beteiligt werden.
 4
 
-10
-
 Der Regierungsrat regelt Einzelheiten zu den Disziplinarmassnahmen.
-
-Ausserrhodische Gesetzessammlung
 
 IV. Die Lehrenden
 Art. 27
 
-411.1
 (4.)
 
 Anerkennung der Lehrdiplome
@@ -614,20 +581,25 @@ Berufsauftrag
 In den Hauptaufgaben gemäss Art. 25 Abs. 2 Schulgesetz sind für die Lehrenden der Primarstufe und der Sekundarstufe I insbesondere enthalten:
 a)
 
+10
+
+Unterrichten: Durchführung des Unterrichts; Vermittlung von Kenntnissen und Fähigkeiten; Begleitung und Unterstützung von Lernprozessen; Moderieren von Gruppen; Durchführung von Lernkontrollen.
+
+Ausserrhodische Gesetzessammlung
+
 b)
 
 c)
 
 d)
 
-Unterrichten: Durchführung des Unterrichts; Vermittlung von Kenntnissen und Fähigkeiten; Begleitung und Unterstützung von Lernprozessen; Moderieren von Gruppen; Durchführung von Lernkontrollen.
-Weitere Arbeiten Klasse: Vorbereitung und Auswertung des Unterrichts, förderndes Beurteilen, Gespräche mit den Erziehungsberechtigten, Planung und Überprüfung von Fördermassnahmen für einzelne
-Lernende, Koordination von Unterrichtseinheiten mit andern Lehrenden im Sinne des fächerübergreifenden Unterrichts, Einzelberatung
-und Betreuung von Lernenden.
-Gemeinschaftsarbeit Schule: Zusammenarbeit mit andern Lehrenden,
-Schulleitungen, Erziehungsberechtigten, Fachstellen und Schulbehörden; Mitwirkung an der Gestaltung und Entwicklung der eigenen Schule; Sorge für ein gutes Lern- und Arbeitsklima; Beiträge zur pädagogischen Erneuerung; Übernahme administrativer und organisatorischer
-Aufgaben für die zugeteilten Lernenden.
-Weiterbildung: Persönliche Weiterbildung während der gesamten Dauer der Berufstätigkeit; Besuch von Weiterbildungsveranstaltungen; Teilnahme an der schulhausinternen, teamorientierten Weiterbildung.
+411.1
+
+Weitere Arbeiten Klasse: Vorbereitung und Auswertung des Unterrichts, förderndes Beurteilen, Gespräche mit den Erziehungsberechtigten, Planung und Überprüfung von Fördermassnahmen für einzelne Lernende, Koordination von Unterrichtseinheiten mit andern Lehrenden im Sinne des fächerübergreifenden Unterrichts, Einzelberatung und Betreuung von Lernenden.
+Gemeinschaftsarbeit Schule: Zusammenarbeit mit andern Lehrenden, Schulleitungen, Erziehungsberechtigten, Fachstellen und Schulbehörden; Mitwirkung an der Gestaltung und Entwicklung der eigenen Schule; Sorge für ein gutes Lern- und Arbeitsklima; Beiträge zur
+pädagogischen Erneuerung; Übernahme administrativer und organisatorischer Aufgaben für die zugeteilten Lernenden.
+Weiterbildung: Persönliche Weiterbildung während der gesamten
+Dauer der Berufstätigkeit; Besuch von Weiterbildungsveranstaltungen; Teilnahme an der schulhausinternen, teamorientierten Weiterbildung.
 
 2
 
@@ -637,12 +609,6 @@ Die Aufgaben gemäss Abs. 1 lit. a-d gelten sachgemäss auch für die Lehrenden 
 Der Berufsauftrag der Schulischen Heilpädagoginnen und -pädagogen umfasst folgende Hauptaufgaben:
 a)
 
-Unterrichten: Förderorientiertes Unterrichten mit einzelnen Lernenden,
-in Gruppen oder Kleingruppen; Unterricht mit der Klasse; Schaffung
-von Voraussetzungen für eine förderliche Entwicklung der Lernenden.
-11
-
-411.1
 b)
 
 c)
@@ -651,8 +617,7 @@ d)
 
 4
 
-Ausserrhodische Gesetzessammlung
-
+Unterrichten: Förderorientiertes Unterrichten mit einzelnen Lernenden, in Gruppen oder Kleingruppen; Unterricht mit der Klasse; Schaffung von Voraussetzungen für eine förderliche Entwicklung der Lernenden.
 Förderdiagnostisches Arbeiten: Für die Lernenden Standortabklärungen vornehmen; Förderpläne entwickeln, umsetzen, erproben und
 auswerten; Prozess- und Erfolgskontrollen durchführen.
 Interdisziplinäre Zusammenarbeit: Lehrende, Erziehungsberechtigte
@@ -665,12 +630,16 @@ Bei der Erfüllung des Berufsauftrags sind alle Lehrenden verpflichtet:
 
 a)
 b)
+
+die körperliche, seelische und geistige Integrität der ihnen anvertrauten Lernenden zu respektieren;
+das schulische Interesse sowie das selbständige Denken und Handeln der Lernenden zu wecken und zu fördern;
+11
+
+411.1
 c)
 
-die körperliche, seelische und geistige Integrität der ihnen anvertrauten
-Lernenden zu respektieren;
-das schulische Interesse sowie das selbständige Denken und Handeln
-der Lernenden zu wecken und zu fördern;
+Ausserrhodische Gesetzessammlung
+
 mit vertraulichen Informationen (Daten) nach den Regeln des Datenschutzrechts umzugehen.
 
 Art. 29 *
@@ -697,17 +666,7 @@ Bussen nach Art. 33 Abs. 3 Schulgesetz werden auf Mitteilung der Schulleitung du
 
 …*
 
-1)
-
-bGS 321.1
-
-12
-
-Ausserrhodische Gesetzessammlung
-
 Art. 31
-
-411.1
 
 Dispensation vom Unterricht
 
@@ -718,16 +677,26 @@ der Klassenlehrperson vorgängig zu melden.
 
 VI. Organisation der Schule
 Art. 32
+1
 
 (6.)
 
 Rahmenbedingungen
 
-1
-
 Der Regierungsrat erlässt Rahmenbedingungen zu den Inhalten und der
 Organisation der Schule, insbesondere im Bereich Lehrpläne und Qualitätssicherung. Eine Koordination mit den umliegenden Kantonen ist anzustreben.
+
+1)
+
+bGS 321.1
+
+12
+
+Ausserrhodische Gesetzessammlung
+
 Art. 33
+
+411.1
 
 Schulleitungen
 
@@ -757,13 +726,6 @@ Gegen Entscheide der Schulleitung kann innert 20 Tagen bei der Schulkommission, 
 
 Der Regierungsrat erlässt Weisungen zur Schaffung von Schulleitungen,
 welche als Voraussetzung für die Ausrichtung des Zusatzbeitrags für geleitete Schulen gemäss Art. 56 Abs. 2 Schulgesetz gelten.
-
-13
-
-411.1
-
-Ausserrhodische Gesetzessammlung
-
 Art. 34
 
 Qualitätssicherung und Qualitätsentwicklung
@@ -787,7 +749,12 @@ Das Departement Bildung und Kultur führt regelmässig in den Volksschulen reche
 
 Schulkommission und Gemeinderat werden schriftlich über das Ergebnis
 der Schulbeurteilung informiert. Die Information kann verbindliche oder empfehlende Massnahmen zur Qualitätssicherung enthalten.
+13
+
+411.1
 Art. 35
+
+Ausserrhodische Gesetzessammlung
 
 Lehrpläne *
 
@@ -800,11 +767,7 @@ sind, sowie Richtlinien zur Umsetzung. *
 2
 
 Im Hinblick auf die unterschiedliche Sozialisation von Mädchen und Knaben und zur Förderung der Gleichstellung ist eine Geschlechterdifferenzierung im Unterricht bei gleichem Unterrichtsangebot möglich.
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -818,13 +781,6 @@ Art. 35a * Unterrichtszeit, Stundenpläne
 
 Der Unterricht findet von Montag bis Freitag statt und wird auf
 pädagogisch, didaktisch und organisatorisch sinnvolle Einheiten verteilt.
-
-14
-
-Ausserrhodische Gesetzessammlung
-
-411.1
-
 2
 
 Zur Festlegung der konkreten Blockzeiten durch die Schulträger ist folgender zeitlicher Rahmen vorgegeben:
@@ -834,8 +790,7 @@ b)
 
 für Kindergarten und Primarschulen mindestens 3 Stunden Unterricht
 zwischen 08.00 Uhr und 11.50 Uhr und;
-für die Sekundarschulen mindestens 3 Stunden 45 Minuten Unterricht
-mit Beginn frühestens um 07.30 Uhr.
+für die Sekundarschulen mindestens 3 Stunden 45 Minuten Unterricht mit Beginn frühestens um 07.30 Uhr.
 
 Die Unterrichtsblockzeiten werden ergänzt durch die Zeiten für die Pausen.
 
@@ -853,6 +808,13 @@ und eine Ansprechperson zur Verfügung.
 Das Departement Bildung und Kultur erlässt Rahmenbedingungen zur Umsetzung der Blockzeit, welche mindestens zwei Organisationsmodelle für die
 Umsetzung im Kindergarten vorsehen. Das Departement Bildung und Kultur
 kann auf schriftliches Gesuch der Gemeinde hin in begründeten Fällen Abweichungen von den Vorgaben bewilligen. *
+
+14
+
+Ausserrhodische Gesetzessammlung
+
+411.1
+
 Art. 35b * Tagesstrukturen
 1
 
@@ -873,12 +835,6 @@ Der Einkauf und die Auslieferung der verbindlichen und empfohlenen Lehrmittel er
 2
 
 Das Departement Bildung und Kultur kann in Ausnahmefällen eigene Lehrmittel produzieren. *
-15
-
-411.1
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Die Abgabe der Lehrmittel an die Lernenden erfolgt in der Regel leihweise;
@@ -908,7 +864,13 @@ Ferien verwendet werden.
 4
 
 Bei der Ferienregelung ist eine Koordination mit den Nachbarkantonen anzustreben.
+
+15
+
+411.1
 Art. 38
+
+Ausserrhodische Gesetzessammlung
 
 Pädagogische Fachstellen
 a) Grundsätze
@@ -927,18 +889,12 @@ Pflichtenhefte. *
 Das Grundangebot gegenüber den Gemeinden und Lehrenden gemäss
 Art. 38 und 39 ist kostenlos.
 Art. 39
-1
 
 b) Hauptaufgaben
 
+1
+
 Aufsicht und Kontrolle (Qualitätssicherung): Vorschriftenkontrolle gegenüber Gemeinden, Schulbehörden und Lehrenden; Begutachtung von Lehrenden und Schulleitungen auf Antrag von Schulleitungen bzw. Schulbehörden; Kontrolle der Privatschulen und des häuslichen Unterrichts.
-
-16
-
-Ausserrhodische Gesetzessammlung
-
-411.1
-
 2
 
 Evaluation von Schulen (Qualitätsentwicklung): Planung, Durchführung und
@@ -953,9 +909,9 @@ b)
 
 c)
 
-Schulentwicklung: Planung, Durchführung und Auswertung kantonaler
-Projekte; Beratung von Gemeinden in Fragen der Schulentwicklung;
-kantonale und regionale Koordination der Schulentwicklung.
+16
+
+Schulentwicklung: Planung, Durchführung und Auswertung kantonaler Projekte; Beratung von Gemeinden in Fragen der Schulentwicklung; kantonale und regionale Koordination der Schulentwicklung.
 Weiterbildung: Bedürfnisabklärung, Planung und Durchführung von
 kantonalen Angeboten für Lehrende, Schulleitungen und Schulbehörden; Beratung der Gemeinden bei schulinternen Vorhaben; Planung
 und Durchführung von Angeboten im Zusammenhang mit Projekten
@@ -963,8 +919,12 @@ der Schulentwicklung und der Berufseinführung von Lehrenden.
 Beratung der Lehrenden zur beruflichen Weiterentwicklung und bei
 schulischen und persönlichen Problemen.
 
+Ausserrhodische Gesetzessammlung
+
 Art. 40
 1
+
+411.1
 
 Fachstelle Sonderpädagogik
 
@@ -1000,11 +960,6 @@ Schulmedizinisches Angebot
 Der Regierungsrat regelt den ärztlichen und zahnärztlichen Dienst an den
 öffentlichen Schulen in einer speziellen Verordnung. Die Aufsicht liegt beim
 Departement Gesundheit und Soziales. *
-17
-
-411.1
-
-Ausserrhodische Gesetzessammlung
 
 VII. Infrastruktur
 Art. 43
@@ -1015,8 +970,13 @@ Beratung bei Schulbauten
 
 1
 
-Bei Schulbaufragen kann das kantonale Hochbauamt von den Gemeinden
-gegen angemessene Kostenbeteiligung beratend beigezogen werden.
+Bei Schulbaufragen kann das Amt für Immobilien von den Gemeinden gegen angemessene Kostenbeteiligung beratend beigezogen werden. *
+
+17
+
+411.1
+
+Ausserrhodische Gesetzessammlung
 
 VIII. Kantonsbeiträge
 Art. 44
@@ -1031,15 +991,7 @@ Der Kanton leistet den Gemeinden einen pauschalen Betriebskostenbeitrag für die
 welche die Gemeinden bezüglich Schulpflicht und Schulbesuchsrecht zuständig sind und tatsächlich auch aufkommen, sei es, dass die Gemeinden
 die Lernenden an eigenen Schulen unterrichten lassen, sei es, dass die
 Gemeinden das volle Schulgeld für den Besuch einer auswärtigen, öffentlichen oder privaten Schule übernehmen.
-2
-
-…*
-
-3
-
-…*
-
-4
+2–4
 
 …*
 
@@ -1061,17 +1013,6 @@ tragen die Gemeinden. *
 2
 
 Die Kosten für die vom Kanton angeordneten und durchgeführten Weiterbildungen von Lehrenden gemäss Art. 27 Anstellungsverordnung Volksschule trägt der Kanton. *
-
-1)
-
-18
-
-bGS 412.21
-
-Ausserrhodische Gesetzessammlung
-
-411.1
-
 3
 
 Die Gemeinden tragen die Kosten für die Intensivweiterbildungen gemäss
@@ -1086,11 +1027,20 @@ An die Träger der Musikschulen bezahlt der Kanton vertraglich vereinbarte,
 pauschale Betriebskostenbeiträge je Lernenden, differenziert nach Grundschul- und Instrumentalunterricht. *
 2
 
-Der Gesamtbeitrag soll etwa 10 Prozent der Betriebskosten aller Musikschulen decken. Die Erziehungsberechtigten haben sich an den Kosten angemessen zu beteiligen. Der zulasten der Gemeinden gehende Betriebskostenbeitrag darf nicht kleiner sein als der Kantonsbeitrag. *
+Der Gesamtbeitrag soll etwa 10 Prozent der Betriebskosten aller Musikschulen decken. Die Erziehungsberechtigten haben sich an den Kosten
+angemessen zu beteiligen. Der zulasten der Gemeinden gehende Betriebskostenbeitrag darf nicht kleiner sein als der Kantonsbeitrag. *
+1)
+
+bGS 412.21
+
+18
+
+Ausserrhodische Gesetzessammlung
 
 IX. Schulinstanzen
 Art. 47
 
+411.1
 (9.)
 
 Volksschulkommission *
@@ -1121,13 +1071,7 @@ Verschiebung des Stichtags für die Einschulung
 
 Die Gemeinden haben bis spätestens zu Beginn des Schuljahres
 2005/2006 den Stichtag für die Einschulung auf den 30. April zu verschieben.
-
-19
-
-411.1
 Art. 49
-
-Ausserrhodische Gesetzessammlung
 
 Nicht geleitete Schulen
 
@@ -1149,6 +1093,13 @@ In bestehenden Verträgen zwischen Gemeinden oder zwischen Kanton
 und Gemeinden über die gemeinsame Führung eines Volksschulangebots
 ist die Höhe des vereinbarten Schulgelds unter Berücksichtigung des geänderten Beitragssystems (Art. 45 Schulgesetz, Art. 44 Schulverordnung) neu
 festzulegen.
+
+19
+
+411.1
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Beharrt eine Vertragspartei auf der Einhaltung der Kündigungsfrist, erhält
@@ -1172,50 +1123,43 @@ Die Gemeinden haben die Organisation der Kindergärten bis spätestens
 drei Jahre nach Inkrafttreten dieser Verordnung den Rahmenbedingungen
 gemäss Art. 4 anzupassen.
 Art. 53 *
-1
 
 Erstmalige Anpassung des Betriebskostenbeitrags
+
+1
 
 Tritt diese Verordnung auf Beginn eines Schuljahres in Kraft, bleibt der
 Betriebskosten-Grundbeitrag gemäss Art. 44 Abs. 1 unverändert bis zum
 Ende des folgenden Kalenderjahres. Eine Erhöhung infolge eines allfälligen
 Teuerungsausgleichs gemäss Art. 22 Abs. 4 Anstellungsverordnung Volksschule1) bleibt vorbehalten.
-1)
-
-20
-
-bGS 412.21
-
-Ausserrhodische Gesetzessammlung
-
 Art. 54
 1
 
-411.1
-
 Inkrafttreten, Übergangsbestimmung
 
-Der Regierungsrat bestimmt das Inkrafttreten dieser Verordnung.1)
+Der Regierungsrat bestimmt das Inkrafttreten dieser Verordnung.2)
 
 2
 
-Tritt diese Verordnung auf Beginn eines Schuljahres in Kraft, kann der Regierungsrat für die Abrechnung der Kosten für die Sonderschulung 2) und die
-Beiträge an die Musikschulen3) die Anwendung des bisherigen Verfahrens
+Tritt diese Verordnung auf Beginn eines Schuljahres in Kraft, kann der Regierungsrat für die Abrechnung der Kosten für die Sonderschulung 3) und die
+Beiträge an die Musikschulen4) die Anwendung des bisherigen Verfahrens
 bis Ende des laufenden Kalenderjahres bewilligen.
 
 1)
-2)
-3)
 
+bGS 412.21
 1. August 2001 (RRB vom 1. Mai 2001; Abl. 2001, S. 415)
+3)
 Art. 12 Abs. 3
+4)
 Art. 46
+2)
 
-21
-
-411.1
+20
 
 Ausserrhodische Gesetzessammlung
+
+411.1
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1269,8 +1213,6 @@ Beschluss
 02.06.2008
 02.06.2008
 
-22
-
 Inkrafttreten
 01.10.2004
 01.10.2004
@@ -1475,8 +1417,9 @@ Lf. Nr. / Abl.
 1084 / 2008, S. 495
 1084 / 2008, S. 495
 
-Ausserrhodische Gesetzessammlung
+21
 
+411.1
 Beschluss
 02.06.2008
 02.06.2008
@@ -1532,6 +1475,10 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+
+22
+
+Ausserrhodische Gesetzessammlung
 
 Inkrafttreten
 01.08.2009
@@ -1701,7 +1648,6 @@ geändert
 geändert
 geändert
 
-411.1
 Lf. Nr. / Abl.
 1084 / 2008, S. 495
 1084 / 2008, S. 495
@@ -1758,9 +1704,8 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 
-23
+Ausserrhodische Gesetzessammlung
 
-411.1
 Beschluss
 11.05.2015
 11.05.2015
@@ -1774,10 +1719,7 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
-
-24
-
-Ausserrhodische Gesetzessammlung
+27.09.2016
 
 Inkrafttreten
 01.01.2016
@@ -1792,6 +1734,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
 
 Element
 Art. 33 Abs. 6
@@ -1806,6 +1749,7 @@ Art. 37 Abs. 2
 Art. 38 Abs. 2
 Art. 42 Abs. 1
 Art. 44 Abs. 5
+Art. 43 Abs. 1
 
 Änderung
 geändert
@@ -1820,7 +1764,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
+411.1
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
@@ -1834,10 +1780,13 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
 
-Ausserrhodische Gesetzessammlung
+23
 
 411.1
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1891,6 +1840,8 @@ Art. 13 Abs. 1, d)
 Art. 13 Abs. 2, a)
 Art. 13 Abs. 2, d)
 
+24
+
 Beschluss
 11.05.2015
 24.03.2014
@@ -2095,9 +2046,8 @@ Lf. Nr. / Abl.
 1055 / 2007, S. 993
 1055 / 2007, S. 993
 
-25
+Ausserrhodische Gesetzessammlung
 
-411.1
 Element
 Art. 13 Abs. 4
 Art. 14
@@ -2149,14 +2099,10 @@ Art. 37 Abs. 2
 Art. 38 Abs. 2
 Art. 41
 Art. 42 Abs. 1
+Art. 43 Abs. 1
 Art. 44 Abs. 2
 Art. 44 Abs. 3
 Art. 44 Abs. 4
-Art. 44 Abs. 5
-
-26
-
-Ausserrhodische Gesetzessammlung
 
 Beschluss
 13.09.2004
@@ -2209,7 +2155,7 @@ Beschluss
 11.05.2015
 24.09.2007
 11.05.2015
-24.09.2007
+27.09.2016
 24.09.2007
 24.09.2007
 24.09.2007
@@ -2265,7 +2211,7 @@ Inkrafttreten
 01.01.2016
 01.01.2008
 01.01.2016
-01.01.2008
+30.09.2016
 01.01.2008
 01.01.2008
 01.01.2008
@@ -2321,11 +2267,12 @@ geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
+411.1
 Lf. Nr. / Abl.
 899 / 2004, S. 807
 1272 / 2014, S. 367
@@ -2377,14 +2324,16 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1055 / 2007, S. 993
 1287 / 2015, S. 588
-1025 / 2007, S. 1012
+1321 / 2016, S. 1332
 1025 / 2007, S. 1012
 1025 / 2007, S. 1012
 1025 / 2007, S. 1012
 
-Ausserrhodische Gesetzessammlung
+25
 
+411.1
 Element
+Art. 44 Abs. 5
 Art. 44 Abs. 5
 Art. 45 Abs. 1
 Art. 45 Abs. 2
@@ -2398,7 +2347,12 @@ Art. 47 Abs. 2
 Art. 47 Abs. 2
 Art. 53
 
+26
+
+Ausserrhodische Gesetzessammlung
+
 Beschluss
+24.09.2007
 11.05.2015
 24.09.2007
 24.09.2007
@@ -2413,6 +2367,7 @@ Beschluss
 02.06.2008
 
 Inkrafttreten
+01.01.2008
 01.01.2016
 01.01.2008
 01.01.2008
@@ -2430,6 +2385,7 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2440,8 +2396,8 @@ geändert
 geändert
 totalrevidiert
 
-411.1
 Lf. Nr. / Abl.
+1025 / 2007, S. 1012
 1287 / 2015, S. 588
 1025 / 2007, S. 1012
 1025 / 2007, S. 1012
@@ -2454,5 +2410,3 @@ Lf. Nr. / Abl.
 1055 / 2007, S. 993
 1272 / 2014, S. 367
 1090 / 2008, S. 500
-
-27
