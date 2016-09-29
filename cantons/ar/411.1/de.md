@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.1"
 title: "Verordnung zum Gesetz über Schule und Bildung"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/411.1/versions/989/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/411.1/versions/1123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2183"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Schule und Bildung
 
 (Schulverordnung)
 
-vom 26.03.2001 (Stand 01.01.2016)
+vom 26.03.2001 (Stand 30.09.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -430,7 +430,7 @@ verordnet:
 
 ###### Art. 43 Beratung bei Schulbauten
 
-<sup>1</sup> Bei Schulbaufragen kann das kantonale Hochbauamt von den Gemeinden gegen angemessene Kostenbeteiligung beratend beigezogen werden.
+<sup>1</sup> Bei Schulbaufragen kann das Amt für Immobilien von den Gemeinden gegen angemessene Kostenbeteiligung beratend beigezogen werden. \*
 
 # (8.) VIII. Kantonsbeiträge
 
@@ -624,6 +624,7 @@ Lf. Nr. / Abl. 1119
 | 11.05.2015 | 01.01.2016 | Art. 38 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 42 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 44 Abs. 5 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 43 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -729,6 +730,7 @@ Lf. Nr. / Abl. 1119
 | Art. 38 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 41 | 24.09.2007 | 01.01.2008 | aufgehoben | 1055 / 2007, S. 993 |
 | Art. 42 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 43 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 44 Abs. 2 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 44 Abs. 3 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 44 Abs. 4 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
