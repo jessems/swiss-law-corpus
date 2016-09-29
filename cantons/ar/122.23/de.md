@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "122.23"
 title: "Verordnung über die Gebühren bei der Zuteilung ausländischer Arbeitskräfte"
 lang: "de"
-version: "1995-02-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/122.23/versions/256/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/122.23/versions/1115/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2348"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren bei der Zuteilung ausländischer Arbeitskräfte
 
-vom 24.01.1995 (Stand 01.02.1995)
+vom 24.01.1995 (Stand 30.09.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -23,7 +23,7 @@ verordnet:
 
 ###### Art. 1 Gebührenhöhe
 
-<sup>1</sup> Das kantonale Arbeitsamt erhebt für die arbeitsmarktliche Bewilligung oder schriftliche Ablehnung von Gesuchen um Zuteilung ausländischer Arbeitskräfte folgende Gebühren:
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit erhebt für die arbeitsmarktliche Bewilligung oder schriftliche Ablehnung von Gesuchen um Zuteilung ausländischer Arbeitskräfte folgende Gebühren: \*
 
 - a) Jahresaufenthalter, erstmaliger Stellenantritt (z.B. Familiennachzug, usw.)
 - b) Praktikanten, Au-pair-Mädchen und andere Kurzaufenthalter
@@ -56,12 +56,14 @@ Lf. Nr. / Abl. 549
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 24.01.1995 | 01.02.1995 | Erlass | Erstfassung | 549 |
+| 27.09.2016 | 30.09.2016 | Art. 1 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 24.01.1995 | 01.02.1995 | Erstfassung | 549 |
+| Art. 1 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 
 [^1]: SR 142.241
 [^2]: bGS 122.23 (lf. Nr. 38)
