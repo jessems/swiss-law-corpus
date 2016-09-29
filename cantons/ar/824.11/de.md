@@ -3,38 +3,228 @@ jurisdiction: "AR"
 number: "824.11"
 title: "Verordnung über die Arbeitsvermittlung und die Arbeitslosenversicherung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/187092/de"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/824.11/versions/1309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1852"
-format: "pdf"
+format: "lexwork"
 ---
-
-809
-
-Ausserrhodische Gesetzessammlung
 
 824.11
 
-Verordnung
-über die Arbeitsvermittlung und die
-Arbeitslosenversicherung
-Änderung vom 29. Oktober 2002
-Der Regierungsrat des Kantons Appenzell A.Rh.
-beschliesst:
-I.
-Die Verordnung vom 27. April 1998 über die Arbeitsvermittlung und die
-Arbeitslosenversicherung wird wie folgt geändert:
-Art. 17
-(Abs. 1 unverändert)
-Gegen Verfügungen des kantonalen Arbeitsamtes und der kantonalen
-Arbeitslosenkasse kann innerhalb von 30 Tagen bei der verfügenden Stelle
-Einsprache erhoben werden. Gegen Verfügungen des regionalen Arbeitsvermittlungszentrums kann innerhalb von 30 Tagen beim kantonalen Arbeitsamt Einsprache erhoben werden. Davon ausgenommen sind prozess- und
-verfahrensleitende Verfügungen.
-2
+Verordnung<br>über die Arbeitsvermittlung und die Arbeitslosenversicherung
 
-3
-Gegen Einspracheentscheide gemäss Abs. 1 und 2 oder Verfügungen, gegen welche eine Einsprache ausgeschlossen ist, kann innerhalb von 30 Tagen
-Beschwerde beim Verwaltungsgericht erhoben werden.
+vom 27.04.1998 (Stand 30.09.2016)
 
-II.
-Diese Änderung bedarf der Genehmigung durch den Bund. Sie tritt am 1. Januar 2003 in Kraft.
+Der Kantonsrat des Kantons Appenzell A.Rh.,
+
+gestützt auf Art. 41 Abs. 2 des Bundesgesetzes vom 6. Oktober 1989 über die Arbeitsvermittlung und den Personalverleih[^1], auf Art. 113 Abs. 1 des Bundesgesetzes vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung[^2] und Art. 74 Abs. 2 der Verfassung des Kantons Appenzell A.Rh.[^3],
+
+verordnet:
+
+# (1.) I. Allgemeines
+
+###### Art. 1 Gegenstand
+
+<sup>1</sup> Diese Verordnung vollzieht die Bundesgesetzgebung in den Bereichen Arbeitsvermittlung und Arbeitslosenversicherung.
+
+###### Art. 2 Regierungsrat
+
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Vollzug der eidgenössischen und kantonalen Gesetzgebung über die Arbeitsvermittlung und die Arbeitslosenversicherung aus.
+
+###### Art. 3 Departement Bau und Volkswirtschaft \*
+
+<sup>1</sup> Das Departement Bau und Volkswirtschaft übt die unmittelbare Aufsicht über den Vollzug der eidgenössischen und kantonalen Gesetzgebung über die Arbeitsvermittlung und die Arbeitslosenversicherung aus. \*
+
+<sup>2</sup> Es leitet und koordiniert die Massnahmen, die zur Verbesserung des Arbeitsmarktes getroffen werden.
+
+###### Art. 4 Vollzugsorgane
+
+<sup>1</sup> Vollzugsorgane im Bereiche der Arbeitsvermittlung und der Arbeitslosenversicherung sind
+
+- a) \* auf kantonaler Ebene das Amt für Wirtschaft und Arbeit, die kantonale Amtsstelle der Arbeitslosenversicherung, das regionale Arbeitsvermittlungszentrum, die Arbeitslosenkasse und die tripartite Kommission sowie
+- b) auf kommunaler Ebene die Gemeindearbeitsämter.
+
+# (2.) II. Private Arbeitsvermittlung und Personalverleih
+
+###### Art. 5 Bewilligungsverfahren
+
+<sup>1</sup> Gesuche um Erteilung einer Betriebsbewilligung für die private Arbeitsvermittlung und den privaten Personalverleih sind von der Gesuchstellerin oder vom Gesuchsteller schriftlich dem Amt für Wirtschaft und Arbeit einzureichen. \*
+
+<sup>2</sup> Es entscheidet über die Erteilung, den Entzug und die Aufhebung der Bewilligung. Es kann die Bewilligungen unter Auflagen und Bedingungen erteilen.
+
+###### Art. 6 Kaution und Bewilligungsgebühr
+
+<sup>1</sup> Ist eine Kaution erforderlich, ist sie beim Amt für Wirtschaft und Arbeit zu hinterlegen. \*
+
+<sup>2</sup> Das Amt für Wirtschaft und Arbeit setzt die Bewilligungsgebühr und die Kaution nach Massgabe der Gebührenverordnung zum Arbeitsvermittlungsgesetz[^4] fest. \*
+
+# (3.) III. Öffentliche Arbeitsvermittlung
+
+###### Art. 7 Zweck
+
+<sup>1</sup> Die öffentliche Arbeitsvermittlung bezweckt eine dauerhafte Wiedereingliederung der Stellensuchenden in den Arbeitsmarkt sowie eine rasche Besetzung von offenen Stellen.
+
+###### Art. 8 Organe der öffentlichen Arbeitsvermittlung
+
+<sup>1</sup> Die Organe der öffentlichen Arbeitsvermittlung vollziehen die ihnen von der eidgenössischen und kantonalen Gesetzgebung über die Arbeitsvermittlung und die Arbeitslosenversicherung zugewiesenen Aufgaben, insbesondere in den Bereichen Vermittlung, Beratung und Kontrolle.
+
+<sup>2</sup> Organe der öffentlichen Arbeitsvermittlung sind:
+
+- a) das regionale Arbeitsvermittlungszentrum;
+- b) \* die kantonale Amtsstelle der Arbeitslosenversicherung;
+- c) die Gemeindearbeitsämter;
+- d) die tripartite Kommission.
+
+###### Art. 9 Regionales Arbeitsvermittlungszentrum
+
+<sup>1</sup> Das regionale Arbeitsvermittlungszentrum steht den Stellensuchenden und Arbeitslosen sowie jenen Unternehmen, welche Personal suchen, zur Verfügung. Es berät die Stellensuchenden, gewährleistet den ständigen Kontakt mit den Arbeitgebern und sorgt für eine wirksame Zusammenarbeit mit den betroffenen Kreisen, insbesondere den privaten Stellenvermittlern (Art. 119c der Arbeitslosenversicherungsverordnung[^5].
+
+<sup>2</sup> Ihm obliegen namentlich die folgenden Aufgaben:
+
+- a) Beratung, Arbeitsvermittlung und Abklärung der Wiedereinstiegsmöglichkeiten (Art. 85 Abs. 1 lit. a AVIG),
+- b) Bereitstellung und Durchführung der arbeitsmarktlichen Massnahmen (Art. 59–75 AVIG),
+- c) Durchführung der Kontrollvorschriften des Bundes (Art. 85 Abs. 1 lit. f AVIG), insbesondere Vornahme der Beratungs- und Kontrollgespräche (Art. 21 AVIV),
+- d) \* Erlass von Verfügungen gemäss Art. 30 Abs. 2 AVIG,
+- e) Entscheid über die Zumutbarkeit einer Arbeit, Zuweisung zumutbarer Arbeit und Erteilung von Weisungen (Art. 85 Abs. 1 lit. c und Art. 16 AVIG),
+- f) \* …
+- g) Zuweisung zu einer Fachberatung im Sinne von Art. 17 Abs. 5 AVIG,
+- h) \* …
+- i) \* öffentliche Arbeitsvermittlung nach Art. 24–29 AVG.
+
+###### Art. 10 Kantonale Amtsstelle \*
+
+<sup>1</sup> Die kantonale Amtsstelle der Arbeitslosenversicherung vollzieht die Bestimmungen über die Kurzarbeits-, Schlechtwetter- und Insolvenzentschädigung (Art. 31–58 AVIG). \*
+
+<sup>2</sup> Ihr obliegen ferner alle Aufgaben, welche gemäss AVIG und AVIV[^6] der kantonalen Amtsstelle zugewiesen sind und nicht gemäss Art. 9 dem regionalen Arbeitsvermittlungszentrum übertragen werden. \*
+
+###### Art. 11 Gemeindearbeitsamt
+
+<sup>1</sup> Jede Gemeinde führt auf ihre Kosten ein Gemeindearbeitsamt.
+
+<sup>2</sup> Das Gemeindearbeitsamt ist zuständig für die Anmeldung zur Arbeitsvermittlung von Arbeitslosen im Sinne von Art. 17 Abs. 2 AVIG und Art. 19 AVIV[^7]. Es informiert die Arbeitslosen über das weitere Vorgehen und ihre wichtigsten Pflichten.
+
+<sup>3</sup> Es teilt dem regionalen Arbeitsvermittlungszentrum alle Tatsachen mit, welche für die Beurteilung der Anspruchsberechtigung erheblich sind.
+
+<sup>4</sup> Das regionale Arbeitsvermittlungszentrum, die kantonale Amtsstelle der Arbeitslosenversicherung sowie die kantonale Arbeitslosenkasse sorgen für eine regelmässige und ausreichende Information der Gemeindearbeitsämter. Sie können Weisungen und Richtlinien erlassen, soweit sie für den Vollzug des Bundesrechts nötig sind. \*
+
+<sup>5</sup> Das regionale Arbeitsvermittlungszentrum übt die fachliche Aufsicht über die Gemeindearbeitsämter aus.
+
+###### Art. 12 Tripartite Kommission
+
+<sup>1</sup> Die tripartite Kommission berät das regionale Arbeitsvermittlungszentrum und erteilt die Zustimmung gemäss Art. 16 Abs. 2 lit. i AVIG.
+
+<sup>2</sup> Der Regierungsrat wählt die tripartite Kommission gemäss den Vorgaben des Bundes[^8] und erlässt für sie ein Geschäftsreglement[^9].
+
+###### Art. 13 Kosten
+
+<sup>1</sup> Die nach Abzug der Bundesbeiträge und Leistungen Dritter verbleibenden Kosten für die arbeitsmarktlichen Massnahmen sowie den Betrieb des regionalen Arbeitsvermittlungszentrums gehen zulasten des Kantons.
+
+# (4.) IV. Arbeitslosenversicherung
+
+###### Art. 14 Öffentliche Arbeitslosenkasse
+
+<sup>1</sup> Der Kanton führt eine öffentliche Arbeitslosenkasse im Sinne von Art. 77 AVIG. Sie trägt die Bezeichnung «Kantonale Arbeitslosenkasse Ausserrhoden».
+
+<sup>2</sup> Der Regierungsrat ordnet die Einzelheiten in einem Kassenreglement gemäss Art. 79 Abs. 1 AVIG.
+
+###### Art. 15 Entschädigungsanspruch an Feiertagen
+
+<sup>1</sup> Als weitere Feiertage im Sinne von Art. 19 AVIG[^10] gelten: Karfreitag, Ostermontag, Pfingstmontag, 1. August sowie Stephanstag, falls der 1. Weihnachtstag nicht auf einen Montag fällt[^11].
+
+# (5.) V. Schlussbestimmungen
+
+###### Art. 16 Anpassung an veränderte Voraussetzungen
+
+<sup>1</sup> Der Regierungsrat ist ermächtigt,
+
+- a) die Bestimmungen dieser Verordnung allfälligen Revisionen des Bundesrechts anzupassen und
+- b) die Aufgabenteilung zwischen den einzelnen Vollzugsorganen neu vorzunehmen, falls dies sachlich zweckmässig und zeitlich dringlich ist.
+
+###### Art. 17 Rechtspflege
+
+<sup>1</sup> Entscheide des Amtes für Wirtschaft und Arbeit gemäss Art. 5 und 6 können innert 20 Tagen beim Departement Bau und Volkswirtschaft mittels Beschwerde angefochten werden (Art. 38 Abs. 3 AVG). \*
+
+<sup>2</sup> Gegen Verfügungen der kantonalen Amtsstelle der Arbeitslosenversicherung und der kantonalen Arbeitslosenkasse kann innerhalb von 30 Tagen bei der verfügenden Stelle Einsprache erhoben werden. Gegen Verfügungen des regionalen Arbeitsvermittlungszentrums kann innerhalb von 30 Tagen bei der kantonalen Amtsstelle der Arbeitslosenversicherung Einsprache erhoben werden. Davon ausgenommen sind prozess- und verfahrensleitende Verfügungen. \*
+
+<sup>3</sup> Gegen Einspracheentscheide gemäss Abs. 1 und 2 oder Verfügungen, gegen welche eine Einsprache ausgeschlossen ist, kann innerhalb von 30 Tagen Beschwerde beim Obergericht erhoben werden. \*
+
+###### Art. 18 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+
+- 1. Die Verordnung vom 29. Mai 1952 zum Bundesgesetz vom 22. Juni 1951 über die Arbeitsvermittlung[^12],
+- 2. die Einführungsverordnung vom 11. März 1985 zum Bundesgesetz vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung[^13].
+
+###### Art. 19 Genehmigung und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung bedarf der Genehmigung des Bundes[^14].
+
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^15].
+
+Lf. Nr. / Abl. 663
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 27.04.1998 | 01.01.1999 | Erlass | Erstfassung | 663 |
+| 29.10.2002 | 01.01.2003 | Art. 17 Abs. 2 | geändert | 809 / 2002, S. 1223 |
+| 29.10.2002 | 01.01.2003 | Art. 17 Abs. 3 | geändert | 809 / 2002, S. 1223 |
+| 11.05.2015 | 01.01.2016 | Art. 3 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 26.09.2016 | 30.09.2016 | Art. 4 Abs. 1, a) | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 5 Abs. 1 | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 6 Abs. 1 | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 6 Abs. 2 | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 8 Abs. 2, b) | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 9 Abs. 2, d) | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 9 Abs. 2, f) | aufgehoben | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 9 Abs. 2, h) | aufgehoben | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 9 Abs. 2, i) | eingefügt | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 10 | Titel geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 10 Abs. 1 | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 10 Abs. 2 | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 11 Abs. 4 | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 17 Abs. 1 | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 17 Abs. 2 | geändert | 1316 / 2016, S. 1296 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 27.04.1998 | 01.01.1999 | Erstfassung | 663 |
+| Art. 3 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1, a) | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 5 Abs. 1 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 6 Abs. 1 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 6 Abs. 2 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 8 Abs. 2, b) | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 9 Abs. 2, d) | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 9 Abs. 2, f) | 26.09.2016 | 30.09.2016 | aufgehoben | 1316 / 2016, S. 1296 |
+| Art. 9 Abs. 2, h) | 26.09.2016 | 30.09.2016 | aufgehoben | 1316 / 2016, S. 1296 |
+| Art. 9 Abs. 2, i) | 26.09.2016 | 30.09.2016 | eingefügt | 1316 / 2016, S. 1296 |
+| Art. 10 | 26.09.2016 | 30.09.2016 | Titel geändert | 1316 / 2016, S. 1296 |
+| Art. 10 Abs. 1 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 10 Abs. 2 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 11 Abs. 4 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 17 Abs. 1 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 17 Abs. 2 | 29.10.2002 | 01.01.2003 | geändert | 809 / 2002, S. 1223 |
+| Art. 17 Abs. 2 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 17 Abs. 3 | 29.10.2002 | 01.01.2003 | geändert | 809 / 2002, S. 1223 |
+
+[^1]: AVG (SR 823.11)
+[^2]: AVIG (SR 837.0)
+[^3]: KV (bGS 111.1
+[^4]: SR 823.113
+[^5]: AVIV (SR 837.02)
+[^6]: SR 837.02
+[^7]: SR 837.02
+[^8]: vgl. Art. 85 c AVIG (SR 837.0) und Art. 119b AVIV (SR 837.02)
+[^9]: bGS 834.11
+[^10]: Gegenstandslos geworden durch Änderung des AVIG vom 22. März 2002 (AS 2003 1728)
+[^11]: Vgl. Art. 7 der V zum Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (bGS 822.11)
+[^12]: bGS 824.11 (aGS II/153)
+[^13]: bGS 834.1 (lf. Nr. 170) mit Änderung vom 24. Oktober 1994 (lf. Nr. 536)
+[^14]: vgl. Art. 113 Abs. 1 AVIG; vom Eidg. Volkswirtschaftsdepartement genehmigt am 22. Oktober 1998
+[^15]: 1. Januar 1999 (RRB vom 17. November 1998)
