@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "511.21"
 title: "Verordnung zum Zivilschutzgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/511.21/versions/387/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/511.21/versions/1088/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2447"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Zivilschutzgesetz
 
-vom 21.12.2004 (Stand 01.01.2005)
+vom 21.12.2004 (Stand 30.09.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -37,7 +37,7 @@ verordnet:
 
 <sup>1</sup> Der Regierungsrat erlässt den Leistungsauftrag und ist zuständig für die Festlegung der Ausbildungsdauer, für die Grundausbildung im Sinne von Art. 33 des Bevölkerungs- und Zivilschutzgesetzes[^2] und für die Behandlung von Schadenersatzansprüchen im Sinne von Art. 60 BZG.
 
-<sup>2</sup> Das Departement Sicherheit und Justiz erlässt Weisungen für Zivilschutzeinsätze bei Instandstellungsarbeiten und für Einsätze zu Gunsten der Gemeinschaft, legt Fachbereiche in der Zivilschutzorganisation (ZSO) fest und bewilligt Ausnahmen; es bezeichnet Zivilschutzmassnahmen, für die Ersatzbeiträge verwendet werden können.[^3]
+<sup>2</sup> Das Departement Inneres und Sicherheit erlässt Weisungen für Zivilschutzeinsätze bei Instandstellungsarbeiten und für Einsätze zu Gunsten der Gemeinschaft, legt Fachbereiche in der Zivilschutzorganisation (ZSO) fest und bewilligt Ausnahmen; es bezeichnet Zivilschutzmassnahmen, für die Ersatzbeiträge verwendet werden können.[^3] \*
 
 <sup>3</sup> Das Amt ist zuständig für alle übrigen Aufgaben und Entscheide im Zivilschutz, die dem Kanton übertragen sind und für die nicht ausdrücklich eine andere Behörde, Organisation oder Einzelpersonen zuständig ist. Es erlässt die erforderlichen Weisungen für den Vollzug, insbesondere zu den Organisationsstrukturen und Beständen, zu den Funktionen und Graden, zur Enthebung aus Funktionen, für die Zuweisung sowie die vorzeitige Entlassung, zur Art und Zeitdauer der Ausbildungsdienste sowie für die gemeinsame Ausbildung mit Partnerorganisationen.
 
@@ -101,7 +101,7 @@ verordnet:
 
 ###### Art. 14 Ausbildungssteuerung
 
-<sup>1</sup> Das Amt überprüft jährlich das Erreichen der vereinbarten Ausbildungs- und Leistungsziele. Es inspiziert periodisch die Einsatzbereitschaft der Zivilschutzkompanien und stellt dem Departement Sicherheit und Justiz die Resultate zur Überprüfung zu.
+<sup>1</sup> Das Amt überprüft jährlich das Erreichen der vereinbarten Ausbildungs- und Leistungsziele. Es inspiziert periodisch die Einsatzbereitschaft der Zivilschutzkompanien und stellt dem Departement Inneres und Sicherheit die Resultate zur Überprüfung zu. \*
 
 # (5.) V. Einsätze zu Gunsten der Gemeinschaft
 
@@ -119,7 +119,7 @@ verordnet:
 
 <sup>2</sup> Sind im Beurteilungsgebiet für 100 % der ständigen Wohnbevölkerung Schutzplätze vorhanden, so können Ersatzbeiträge geleistet werden.
 
-<sup>3</sup> Die Festlegung der Höhe der Ersatzbeiträge erfolgt durch das Departement Bau und Umwelt.
+<sup>3</sup> Die Festlegung der Höhe der Ersatzbeiträge erfolgt durch das Amt für Immobilien. \*
 
 ###### Art. 17 Verwendung der Ersatzbeiträge
 
@@ -163,12 +163,18 @@ Lf. Nr. / Abl. 896
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 21.12.2004 | 01.01.2005 | Erlass | Erstfassung | 896 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 14 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 16 Abs. 3 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 21.12.2004 | 01.01.2005 | Erstfassung | 896 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 16 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 
 [^1]: bGS 511.2
 [^2]: BZG (SR 520.1)
