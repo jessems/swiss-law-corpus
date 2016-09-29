@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "723.105"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2012-11-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/723.105/versions/769/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/723.105/versions/1131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2672"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Verordnung über die amtliche Vermessung
 
 (kVAV)
 
-vom 23.10.2012 (Stand 01.11.2012)
+vom 23.10.2012 (Stand 30.09.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### Art. 3 Zuständiges Departement
 
-<sup>1</sup> Zuständiges Departement im Sinne des kGeoIG sowie dieser Verordnung ist das Departement Bau und Umwelt.
+<sup>1</sup> Zuständiges Departement im Sinne des kGeoIG sowie dieser Verordnung ist das Departement Bau und Volkswirtschaft. \*
 
 # (2.) 2. Abschnitt: Amtliche Vermessung
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### Art. 4 Fachstelle für Vermessung
 
-<sup>1</sup> Das kantonale Tiefbauamt ist Fachstelle für Vermessung.
+<sup>1</sup> Das Amt für Raum und Wald führt eine Fachstelle für Vermessung. \*
 
 <sup>2</sup> Die Fachstelle für Vermessung ist zuständig für die Durchführung der amtlichen Vermessung, soweit Vermessungsarbeiten nicht an Ingenieur-Geometerinnen und -Geometer oder an qualifizierte Vermessungsfachleute vergeben werden.
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>1</sup> Kantonale Vermessungsaufsicht ist die Eidgenössische Vermessungsdirektion.
 
-<sup>2</sup> Das Departement Bau und Umwelt regelt mit der zuständigen Stelle des Bundes die Einzelheiten der Aufgaben der Vermessungsaufsicht und den Ersatz der Kosten durch Vereinbarung.
+<sup>2</sup> Das Departement Bau und Volkswirtschaft regelt mit der zuständigen Stelle des Bundes die Einzelheiten der Aufgaben der Vermessungsaufsicht und den Ersatz der Kosten durch Vereinbarung. \*
 
 ###### Art. 6 Nachführungsstellen a) Nachführungskreise
 
@@ -180,7 +180,7 @@ beschliesst:
 
 - a) die zuständigen kommunalen Behörden: Bau- und Abbruchbewilligungen (inkl. deren Verfall wegen Nichtbenützung) sowie Veränderungen an öffentlichen Strassen, Wegen und Plätzen;
 - b) das kantonale Tiefbauamt: bauliche Veränderungen an Kantonsstrassen und öffentlichen Gewässern;
-- c) das kantonale Oberforstamt: bauliche Veränderungen an Waldwegen (ohne forstliche Feinerschliessung), Waldfeststellungen, Rodungen und Aufforstungen;
+- c) \* das Amt für Raum und Wald: bauliche Veränderungen an Waldwegen (ohne forstliche Feinerschliessung), Waldfeststellungen, Rodungen und Aufforstungen;
 - d) die kantonale Vermessungsaufsicht: bauliche Veränderungen gemäss Bundesgesetzgebung.
 
 <sup>2</sup> Die Grundeigentümerinnen und -eigentümer melden der für die Nachführung zuständigen Stelle die übrigen Veränderungen an Nachführungsobjekten.
@@ -333,12 +333,20 @@ Lf. Nr. / Abl. 1234 / 2012, S. 1254
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 23.10.2012 | 01.11.2012 | Erlass | Erstfassung | 1234 / 2012, S. 1254 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 4 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 21 Abs. 1, c) | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 23.10.2012 | 01.11.2012 | Erstfassung | 1234 / 2012, S. 1254 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 5 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 21 Abs. 1, c) | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 
 [^1]: VAV (SR 211.432.2)
 [^2]: GeoNV (SR 510.625)
