@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "955.51"
 title: "Verordnung zum Bundesgesetz über den Konsumkredit vom 23. März 2001 (KKG) und zur bundesrätlichen Verordnung zum Konsumkreditgesetz vom 6. November 2002 (VKKG)"
 lang: "de"
-version: "2004-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/955.51/versions/270/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/955.51/versions/1112/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2476"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über den Konsumkredit vom 23. März 2001 (KKG) und zur bundesrätlichen Verordnung zum Konsumkreditgesetz vom 6. November 2002 (VKKG)
 
-vom 09.12.2003 (Stand 01.01.2004)
+vom 09.12.2003 (Stand 30.09.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -25,9 +25,9 @@ verordnet:
 
 ###### Art. 1
 
-<sup>1</sup> Die Verwaltungspolizei vollzieht die durch das Bundesgesetz über den Konsumkredit und die Verordnung zum Konsumkreditgesetz[^3] dem Kanton übertragenen Aufgaben.
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit vollzieht die durch das Bundesgesetz über den Konsumkredit und die Verordnung zum Konsumkreditgesetz[^3] dem Kanton übertragenen Aufgaben. \*
 
-<sup>2</sup> Verfügungen der Verwaltungspolizei können mit Rekurs an das Departement Sicherheit und Justiz weitergezogen werden.
+<sup>2</sup> Verfügungen des Amtes für Wirtschaft und Arbeit können mit Rekurs an das Departement Bau und Volkswirtschaft weitergezogen werden. \*
 
 # (2.) II. Bewilligungsverfahren
 
@@ -37,13 +37,13 @@ verordnet:
 
 <sup>2</sup> Für die Erteilung einer Bewilligung müssen die Voraussetzungen nach Art. 40 KKG und den entsprechenden Ausführungsbestimmungen in der VKKG erfüllt sein.
 
-<sup>3</sup> Bei der Abnahme von Prüfungen kann die Verwaltungspolizei mit den zuständigen Behörden anderer Kantone zusammenarbeiten.
+<sup>3</sup> Bei der Abnahme von Prüfungen kann das Amt für Wirtschaft und Arbeit mit den zuständigen Behörden anderer Kantone zusammenarbeiten. \*
 
 ###### Art. 3 Gesuch
 
-<sup>1</sup> Wer die Bewilligung zur Gewährung oder Vermittlung von Krediten erlangen will, hat der Verwaltungspolizei auf dem offiziellen Gesuchsformular ein schriftliches Gesuch mit den darin aufgeführten Unterlagen einzureichen.
+<sup>1</sup> Wer die Bewilligung zur Gewährung oder Vermittlung von Krediten erlangen will, hat dem Amt für Wirtschaft und Arbeit auf dem offiziellen Gesuchsformular ein schriftliches Gesuch mit den darin aufgeführten Unterlagen einzureichen. \*
 
-<sup>2</sup> Ersucht eine im Handelsregister eingetragene Person um die Bewilligung zur Gewährung oder Vermittlung von Krediten, so hat sie einen Auszug aus dem Handelsregister einzureichen. Die Verwaltungspolizei entscheidet aufgrund von Art. 40 Abs. 2 KKG, wer die fachlichen Voraussetzungen für die Erteilung der Bewilligung erfüllen muss.
+<sup>2</sup> Ersucht eine im Handelsregister eingetragene Person um die Bewilligung zur Gewährung oder Vermittlung von Krediten, so hat sie einen Auszug aus dem Handelsregister einzureichen. Das Amt für Wirtschaft und Arbeit entscheidet aufgrund von Art. 40 Abs. 2 KKG, wer die fachlichen Voraussetzungen für die Erteilung der Bewilligung erfüllen muss. \*
 
 ###### Art. 4 Prüfungspflicht und -zulassung
 
@@ -53,7 +53,7 @@ verordnet:
 
 ###### Art. 5 Prüfung, Bewilligungsentscheid
 
-<sup>1</sup> Die Prüfungstermine werden von der Verwaltungspolizei festgelegt.
+<sup>1</sup> Die Prüfungstermine werden vom Amt für Wirtschaft und Arbeit festgelegt. \*
 
 <sup>2</sup> Die Prüfung erfolgt schriftlich oder mündlich in deutscher Sprache. Mündliche Prüfungen sind zu protokollieren.
 
@@ -75,7 +75,7 @@ verordnet:
 
 ###### Art. 8
 
-<sup>1</sup> Gesellschaften und juristische Personen melden der Verwaltungspolizei unverzüglich den Eintritt neuer Geschäftsleitungsmitglieder.
+<sup>1</sup> Gesellschaften und juristische Personen melden dem Amt für Wirtschaft und Arbeit unverzüglich den Eintritt neuer Geschäftsleitungsmitglieder. \*
 
 <sup>2</sup> Die Meldung beinhaltet den Nachweis über einen Fähigkeitsausweis gemäss Art. 4 Abs. 1 oder über die erforderliche Bewilligung.
 
@@ -87,7 +87,7 @@ verordnet:
 
 <sup>1</sup> Wer Kredite gewährt oder vermittelt und der Bewilligungspflicht unterliegt, hat den zuständigen Organen Auskunft und Einsicht in die Geschäftsbücher zu gewähren.
 
-<sup>2</sup> Die Verwaltungspolizei kann jederzeit den Nachweis verlangen, dass die Bewilligungsvoraussetzungen noch erfüllt sind.
+<sup>2</sup> Das Amt für Wirtschaft und Arbeit kann jederzeit den Nachweis verlangen, dass die Bewilligungsvoraussetzungen noch erfüllt sind. \*
 
 # (5.) V. Schlussbestimmungen
 
@@ -115,14 +115,30 @@ Lf. Nr. / Abl. 856
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 09.12.2003 | 01.01.2004 | Erlass | Erstfassung | 856 |
+| 27.09.2016 | 30.09.2016 | Art. 1 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 1 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 2 Abs. 3 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 3 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 3 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 5 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 8 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 9 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 09.12.2003 | 01.01.2004 | Erstfassung | 856 |
+| Art. 1 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 1 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 2 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 3 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 3 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 5 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 8 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 9 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 
-[^1]: KKG (SR 221.213.1)
+[^1]: KKG (SR 221.214.1)
 [^2]: KV (bGS 111.1)
 [^3]: VKKG (SR 221.214.11)
 [^4]: bGS 233.2
