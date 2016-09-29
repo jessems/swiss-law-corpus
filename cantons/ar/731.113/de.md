@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "731.113"
 title: "Verordnung über das Parkieren auf Staatsarealen"
 lang: "de"
-version: "1997-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/731.113/versions/362/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/731.113/versions/1091/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2009"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Parkieren auf Staatsarealen
 
-vom 07.01.1997 (Stand 01.01.1997)
+vom 07.01.1997 (Stand 30.09.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -60,11 +60,11 @@ verordnet:
 
 ###### Art. 6 Zuteilung der Bewilligung
 
-<sup>1</sup> Die Zuteilung erfolgt auf Antrag der Departemente durch das Departement Bau und Umwelt.
+<sup>1</sup> Die Zuteilung erfolgt auf Antrag der Departemente durch das Departement Finanzen. \*
 
 <sup>2</sup> Es dürfen mehr Bewilligungen erteilt werden, als Parkplätze vorhanden sind.
 
-<sup>3</sup> Das Departement Bau und Umwelt ist dafür besorgt, dass die Parkplätze angemessen auf die einzelnen Departemente verteilt werden.
+<sup>3</sup> Das Departement Finanzen ist dafür besorgt, dass die Parkplätze angemessen auf die einzelnen Departemente verteilt werden. \*
 
 ###### Art. 7 Parkausweis
 
@@ -93,7 +93,7 @@ verordnet:
 
 ###### Art. 10 Parkieren durch Dritte
 
-<sup>1</sup> Das Departement Bau und Umwelt legt fest, wann Parkierungsanlagen von Drittpersonen benützt werden dürfen oder der Öffentlichkeit zur Verfügung stehen.
+<sup>1</sup> Das Departement Finanzen legt fest, wann Parkierungsanlagen von Drittpersonen benützt werden dürfen oder der Öffentlichkeit zur Verfügung stehen. \*
 
 <sup>2</sup> Für das Parkieren wird eine ortsübliche Gebühr erhoben.
 
@@ -103,7 +103,7 @@ verordnet:
 
 ###### Art. 12 Zuwiderhandlungen
 
-<sup>1</sup> Bei Zuwiderhandlungen trifft das Departement Bau und Umwelt die notwendigen Massnahmen. Es kann namentlich die Bewilligung entziehen.
+<sup>1</sup> Bei Zuwiderhandlungen trifft das Departement Finanzen die notwendigen Massnahmen. Es kann namentlich die Bewilligung entziehen. \*
 
 ###### Art. 13 Haftung
 
@@ -124,11 +124,19 @@ Lf. Nr. / Abl. 628
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 07.01.1997 | 01.01.1997 | Erlass | Erstfassung | 628 |
+| 27.09.2016 | 30.09.2016 | Art. 6 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 6 Abs. 3 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 10 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 12 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 07.01.1997 | 01.01.1997 | Erstfassung | 628 |
+| Art. 6 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 6 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 10 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 12 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 
 [^1]: KV (bGS 111.1)
