@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.1"
 title: "Gesetz über die Raumplanung und das Baurecht"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/1014/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/1128/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2122"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das Baurecht
 
 (Baugesetz)
 
-vom 12.05.2003 (Stand 01.01.2016)
+vom 12.05.2003 (Stand 30.09.2016)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 
@@ -544,7 +544,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 45 Vorprüfung
 
-<sup>1</sup> Baureglemente und Zonenpläne sind dem Departement Bau und Volkswirtschaft, Sondernutzungspläne dem kantonalen Planungsamt vor der öffentlichen Auflage zur Vorprüfung einzureichen. \*
+<sup>1</sup> Baureglemente und Zonenpläne sind dem Departement Bau und Umwelt, Sondernutzungspläne dem Amt für Raum und Wald vor der öffentlichen Auflage zur Vorprüfung einzureichen. \*
 
 ###### Art. 46 Öffentliche Auflage
 
@@ -1093,12 +1093,12 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>1</sup> Alle nach Massgabe von Art. 93 baubewilligungspflichtigen Bauvorhaben bedürfen einer Baubewilligung der Gemeindebaubehörde.
 
-<sup>2</sup> Einer raumplanerischen Bewilligung des kantonalen Planungsamtes bedürfen zusätzlich:
+<sup>2</sup> Einer raumplanerischen Bewilligung des Amtes für Raum und Wald bedürfen zusätzlich: \*
 
 - a) Bauvorhaben ausserhalb der Bauzone;
 - b) Bauvorhaben in kantonalen Schutzzonen und an Schutzobjekten gemäss Art. 79 ff.
 
-<sup>3</sup> Bei Bauvorhaben, die unter Abs. 2 fallen, überprüft das Planungsamt die grundsätzliche raumplanerische Zulässigkeit und die Einhaltung der kantonalen Schutzvorschriften. Die Gemeinde kontrolliert in jedem Fall die Einhaltung der kommunalen Baupolizeivorschriften.
+<sup>3</sup> Bei Bauvorhaben, die unter Abs. 2 fallen, überprüft das Amt für Raum und Wald die grundsätzliche raumplanerische Zulässigkeit und die Einhaltung der kantonalen Schutzvorschriften. Die Gemeinde kontrolliert in jedem Fall die Einhaltung der kommunalen Baupolizeivorschriften. \*
 
 <sup>4</sup> Zuständigkeiten für weitere, besondere Bewilligungen bestimmen sich nach der Spezialgesetzgebung, insbesondere jener über den Gewässerschutz, den Umweltschutz, die Fischerei, die Energie, den Feuerschutz, die Strassenbaupolizei, den Zivilschutz, die Wasserbaupolizei, die Forstpolizei oder die Gewerbepolizei.
 
@@ -1269,13 +1269,13 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>3</sup> Bauten und Anlagen ausserhalb der Bauzone, die von ihrem Zweck her anbestimmte Formen, Materialien oder Abmessungen gebunden sind, haben sich möglichst gut ins Landschaftsbild einzuordnen, insbesondere durch sorgfältige Standortwahl, Farbgebung und Bepflanzung.
 
-<sup>4</sup> Ausserhalb der Bauzone obliegt die Anwendung dieser Schutzvorschriften ausschliesslich dem kantonalen Planungsamt. Die Gemeinden können in diesem Zusammenhang Anträge stellen. Für das Gebiet innerhalb der Bauzone können die Gemeinden weitergehende Vorschriften aufstellen.
+<sup>4</sup> Ausserhalb der Bauzone obliegt die Anwendung dieser Schutzvorschriften ausschliesslich dem Amt für Raum und Wald. Die Gemeinden können in diesem Zusammenhang Anträge stellen. Für das Gebiet innerhalb der Bauzone können die Gemeinden weitergehende Vorschriften aufstellen. \*
 
 ###### Art. 113 Verhältnis zum Wald
 
 <sup>1</sup> Bauten und Anlagen haben gegenüber Waldrändern und Waldgrundstücken einen Abstand von 20 m einzuhalten.
 
-<sup>2</sup> Wo es die Interessen des Waldes zulassen, kann mit Zustimmung des Oberforstamtes für unbewohnbare Bauten und Anlagen sowie für Strassen, Wege und unterirdische Anlagen ein reduzierter Abstand bewilligt werden. Unter den gleichen Voraussetzungen kann der Waldabstand für bewohnbare Bauten bis auf 12 m reduziert werden.
+<sup>2</sup> Wo es die Interessen des Waldes zulassen, kann mit Zustimmung des Amtes für Raum und Wald für unbewohnbare Bauten und Anlagen sowie für Strassen, Wege und unterirdische Anlagen ein reduzierter Abstand bewilligt werden. Unter den gleichen Voraussetzungen kann der Waldabstand für bewohnbare Bauten bis auf 12 m reduziert werden. \*
 
 <sup>3</sup> Die Bestandesgarantie bleibt im Umfang von Art. 94 und Art. 118 sinngemäss gewährleistet.
 
@@ -1424,6 +1424,11 @@ Lf. Nr. / Abl. 841
 | 11.05.2015 | 01.01.2016 | Art. 110 Abs. 1, c) | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 110 Abs. 1, d) | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 110 Abs. 1, e) | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 45 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 97 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 97 Abs. 3 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 112 Abs. 4 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 113 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1440,6 +1445,7 @@ Lf. Nr. / Abl. 841
 | Art. 14 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 44 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 45 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 45 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 47 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 49 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 49 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
@@ -1453,10 +1459,14 @@ Lf. Nr. / Abl. 841
 | Art. 88 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 88 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 88 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 97 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 97 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 110 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 110 Abs. 1, c) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 110 Abs. 1, d) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 110 Abs. 1, e) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 112 Abs. 4 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 113 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 122 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 
 [^1]: RPG (SR 700)
