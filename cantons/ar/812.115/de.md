@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.115"
 title: "Vorläufige Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9527/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/9528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2659"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Vorläufige Verordnung
 über die Pflegefinanzierung
-vom 22. Juni 2010 (Stand 1. Januar 2016)
+vom 22. Juni 2010 (Stand 30. September 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 25a des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung1) und Art. 87 Abs. 4 der Verfassung des Kantons Appenzell
@@ -206,7 +206,8 @@ der zuständigen Gemeinde.
 
 2
 
-Das Amt für Soziale Einrichtungen im Departement Gesundheit und Soziales führt das Controlling durch. *
+Das Amt für Soziales im Departement Gesundheit führt das Controlling
+durch. *
 Art. 11
 
 Qualität und Wirtschaftlichkeit
@@ -353,18 +354,23 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.05.2015
+27.09.2016
 
 Inkrafttreten
 01.01.2016
+30.09.2016
 
 Element
+Art. 10 Abs. 2
 Art. 10 Abs. 2
 
 Änderung
 geändert
+geändert
 
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
 
 7
 
@@ -375,17 +381,22 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 10 Abs. 2
+Art. 10 Abs. 2
 
 8
 
 Beschluss
 11.05.2015
+27.09.2016
 
 Inkrafttreten
 01.01.2016
+30.09.2016
 
 Änderung
+geändert
 geändert
 
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
