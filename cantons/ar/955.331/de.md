@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "955.331"
 title: "Verordnung zum Spiel- und Lotteriegesetz vom 26. April 1981"
 lang: "de"
-version: "1996-06-17"
-source: "https://ar.clex.ch/api/de/texts_of_law/955.331/versions/670/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/955.331/versions/1103/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1715"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Spiel- und Lotteriegesetz vom 26. April 1981
 
-vom 09.11.1981 (Stand 17.06.1996)
+vom 09.11.1981 (Stand 30.09.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -92,7 +92,7 @@ verordnet:
 
 ###### Art. 11 Schliessung
 
-<sup>1</sup> Wird ein Spielsaal ohne Bewilligung oder sonstwie vorschriftswidrig betrieben oder führt er zu Ruhestörung oder zu einer Gefährdung der öffentlichen Ordnung, kann die Verwaltungspolizei die Schliessung verfügen. In einem solchen Fall kann die Bewilligung vorübergehend oder dauernd entzogen werden. \*
+<sup>1</sup> Wird ein Spielsaal ohne Bewilligung oder sonstwie vorschriftswidrig betrieben oder führt er zu Ruhestörung oder zu einer Gefährdung der öffentlichen Ordnung, kann das Departement Inneres und Sicherheit die Schliessung verfügen. In einem solchen Fall kann die Bewilligung vorübergehend oder dauernd entzogen werden. \*
 
 # (3<sup>bis</sup>.) III<sup>bis</sup>. Spielbetrieb in Kursälen \*
 
@@ -112,7 +112,7 @@ verordnet:
 
 ###### Art. 11<sup>quater</sup> \* Kontrolle
 
-<sup>1</sup> Die Verwaltungspolizei überwacht den Spielbetrieb.
+<sup>1</sup> Das Departement Inneres und Sicherheit überwacht den Spielbetrieb. \*
 
 ###### Art. 11<sup>quinquies</sup> \* Rechnungsprüfung
 
@@ -167,11 +167,11 @@ verordnet:
 
 ###### Art. 17 \* Zuständigkeit
 
-<sup>1</sup> Der Vollzug der Gesetzgebung über das öffentliche Spielwesen ist Sache der Verwaltungspolizei. Sie erteilt die erforderlichen Bewilligungen, erhebt die Gebühren und führt Kontrollen durch. \*
+<sup>1</sup> Der Vollzug der Gesetzgebung über das öffentliche Spielwesen ist Sache des Departements Inneres und Sicherheit. Es erteilt die erforderlichen Bewilligungen, erhebt die Gebühren und führt Kontrollen durch. \*
 
 ###### Art. 18 Gebühren
 
-<sup>1</sup> Die Verwaltungspolizei legt die Gebühren im Rahmen der folgenden Ansätze fest:
+<sup>1</sup> Das Departement Inneres und Sicherheit legt die Gebühren im Rahmen der folgenden Ansätze fest: \*
 
 - a) Geldspielautomaten: Fr. 500.– bis Fr. 1 500.– pro Jahr
 - b) Spielsäle
@@ -214,6 +214,10 @@ Lf. Nr. / Abl. 392
 | 17.06.1996 | 17.06.1996 | Art. 11<sup>sexies</sup> | eingefügt | 603 / 1996, S. 544 |
 | 17.06.1996 | 17.06.1996 | Art. 11<sup>septies</sup> | eingefügt | 603 / 1996, S. 544 |
 | 17.06.1996 | 17.06.1996 | Art. 18 Abs. 3 | eingefügt | 603 / 1996, S. 544 |
+| 26.09.2016 | 30.09.2016 | Art. 11 Abs. 1 | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 11<sup>quater</sup> Abs. 1 | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 17 Abs. 1 | geändert | 1316 / 2016, S. 1296 |
+| 26.09.2016 | 30.09.2016 | Art. 18 Abs. 1 | geändert | 1316 / 2016, S. 1296 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -224,10 +228,12 @@ Lf. Nr. / Abl. 392
 | Art. 8 | 16.03.1992 | 16.03.1992 | totalrevidiert | 391 / 1992, S. 207 |
 | Art. 9 | 16.03.1992 | 16.03.1992 | totalrevidiert | 391 / 1992, S. 207 |
 | Art. 11 Abs. 1 | 24.10.1994 | 01.01.1995 | geändert | 543 / 1994, S. 887 |
+| Art. 11 Abs. 1 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
 | Titel 3<sup>bis</sup>. | 17.06.1996 | 17.06.1996 | eingefügt | 603 / 1996, S. 544 |
 | Art. 11<sup>bis</sup> | 17.06.1996 | 17.06.1996 | eingefügt | 603 / 1996, S. 544 |
 | Art. 11<sup>ter</sup> | 17.06.1996 | 17.06.1996 | eingefügt | 603 / 1996, S. 544 |
 | Art. 11<sup>quater</sup> | 17.06.1996 | 17.06.1996 | eingefügt | 603 / 1996, S. 544 |
+| Art. 11<sup>quater</sup> Abs. 1 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
 | Art. 11<sup>quinquies</sup> | 17.06.1996 | 17.06.1996 | eingefügt | 603 / 1996, S. 544 |
 | Art. 11<sup>sexies</sup> | 17.06.1996 | 17.06.1996 | eingefügt | 603 / 1996, S. 544 |
 | Art. 11<sup>septies</sup> | 17.06.1996 | 17.06.1996 | eingefügt | 603 / 1996, S. 544 |
@@ -236,6 +242,8 @@ Lf. Nr. / Abl. 392
 | Art. 16 | 16.03.1992 | 16.03.1992 | totalrevidiert | 391 / 1992, S. 207 |
 | Art. 17 | 16.03.1992 | 16.03.1992 | totalrevidiert | 391 / 1992, S. 207 |
 | Art. 17 Abs. 1 | 24.10.1994 | 01.01.1995 | geändert | 543 / 1994, S. 887 |
+| Art. 17 Abs. 1 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
+| Art. 18 Abs. 1 | 26.09.2016 | 30.09.2016 | geändert | 1316 / 2016, S. 1296 |
 | Art. 18 Abs. 3 | 17.06.1996 | 17.06.1996 | eingefügt | 603 / 1996, S. 544 |
 
 [^1]: Spiel- und Lotteriegesetz (bGS 955.33)
