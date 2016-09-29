@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "920.16"
 title: "Kantonale Weinverordnung"
 lang: "de"
-version: "2013-03-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/920.16/versions/806/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/920.16/versions/1141/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2676"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Weinverordnung
 
 (kWeinV)
 
-vom 11.02.2013 (Stand 01.03.2013)
+vom 11.02.2013 (Stand 30.09.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -38,7 +38,7 @@ verordnet:
 - a) die Angaben nach Art. 2 Abs. 2 der Verordnung über Rebbau und die Einfuhr von Wein;
 - b) eine Planskizze samt Parzellen-Nummer, Rebfläche und Rebsorten.
 
-<sup>2</sup> Vor Erteilung der Bewilligung wird die Fachstelle für Natur- und Landschaftsschutz angehört.
+<sup>2</sup> Vor Erteilung der Bewilligung wird die Fachstelle für Natur und Landschaft angehört. \*
 
 <sup>3</sup> Neuanpflanzungen, die nicht der Weinerzeugung dienen, sind meldepflichtig.
 
@@ -143,12 +143,14 @@ Lf. Nr. / Abl. 1247 / 2013, S. 203
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 11.02.2013 | 01.03.2013 | Erlass | Erstfassung | 1247 / 2013, S. 203 |
+| 27.09.2016 | 30.09.2016 | Art. 2 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.02.2013 | 01.03.2013 | Erstfassung | 1247 / 2013, S. 203 |
+| Art. 2 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 
 [^1]: SR 910.1
 [^2]: Weinverordnung (SR 916.140)
