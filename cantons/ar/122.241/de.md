@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "122.241"
 title: "Verordnung des Regierungsrates zum Asylwesen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/8983/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/244378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2477"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Verordnung
 des Regierungsrates zum Asylwesen
 (RR AsylVo)
-vom 11. Dezember 2007 (Stand 1. Januar 2016)
+vom 11. Dezember 2007 (Stand 30. September 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf die Verordnung des Kantonsrates vom 24. September 2007 zum
-Asylwesen1),
+gestützt auf die Verordnung des Kantonsrates vom 24. September 2007
+zum Asylwesen1),
 verordnet:
 Art. 1
 
@@ -112,7 +112,7 @@ Gesundheit und Soziales. *
 
 Bei kindes- oder erwachsenenschutzrechtlichen Massnahmen, deren
 Kosten nicht durch Sozialversicherungen oder Dritte abgedeckt sind, setzt
-die Anrechnung eine vorgängige Kostengutsprache des Amtes für Gesellschaft voraus. *
+die Anrechnung eine vorgängige Kostengutsprache des Amtes für Soziales voraus. *
 4
 
 Für Kinder von Asylpersonen, die den obligatorischen Schulunterricht besuchen, wird ein Beitrag von 7 500 Franken pro Kind und Schuljahr an die
@@ -121,9 +121,9 @@ und Soziales kann im Einzelfall auf begründetes Gesuch hin höhere Beiträge an
 5
 
 Erhalten Asylpersonen durch Anerkennung oder aus anderen Gründen
-einen dauernden Aufenthalt in der Schweiz, werden allfällige Nachzahlungen
-von Beiträgen an die Sozialversicherungen (insbesondere AHV, IV) für die
-Dauer einer Sozialhilfeabhängigkeit während dem Status als Asylperson anerkannt.
+einen dauernden Aufenthalt in der Schweiz, werden allfällige Nachzahlungen von Beiträgen an die Sozialversicherungen (insbesondere AHV, IV) für
+die Dauer einer Sozialhilfeabhängigkeit während dem Status als Asylperson
+anerkannt.
 
 2
 
@@ -149,6 +149,7 @@ Beschluss
 11.12.2012
 11.05.2015
 11.05.2015
+27.09.2016
 
 4
 
@@ -156,13 +157,16 @@ Inkrafttreten
 01.01.2013
 01.01.2016
 01.01.2016
+30.09.2016
 
 Element
 Art. 5 Abs. 3
 Art. 5 Abs. 2
 Art. 5 Abs. 4
+Art. 5 Abs. 3
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -171,6 +175,7 @@ Lf. Nr. / Abl.
 1241 / 2012, S. 1504
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
 
 Ausserrhodische Gesetzessammlung
 
@@ -180,19 +185,23 @@ Ausserrhodische Gesetzessammlung
 Element
 Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 5 Abs. 3
 Art. 5 Abs. 4
 
 Beschluss
 11.05.2015
 11.12.2012
+27.09.2016
 11.05.2015
 
 Inkrafttreten
 01.01.2016
 01.01.2013
+30.09.2016
 01.01.2016
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -200,6 +209,7 @@ geändert
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1241 / 2012, S. 1504
+1321 / 2016, S. 1332
 1287 / 2015, S. 588
 
 5
