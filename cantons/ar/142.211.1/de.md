@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.1"
 title: "Reglement über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9018/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/9020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2486"
 format: "pdf"
 ---
@@ -16,10 +16,12 @@ Reglement
 Spesen, Pikettdienst und ausserordentliche
 Arbeitszeit
 (REIS)
-vom 20. November 2007 (Stand 1. Januar 2016)
+vom 20. November 2007 (Stand 30. September 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 1 der Besoldungsverordnung vom 30. Oktober 20061),
+1)
+
+gestützt auf Art. 1 der Besoldungsverordnung vom 30. Oktober 2006 ,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -31,7 +33,8 @@ Geltungsbereich
 
 1
 
-Das Reglement gilt für alle Angestellten des Kantons, die dem Personalgesetz2) unterstellt sind.
+Das Reglement gilt für alle Angestellten des Kantons, die dem Personalge2)
+setz unterstellt sind.
 2
 
 Es ist zudem die Grundlage für die Abgeltung vergleichbarer Aufwendungen Dritter, die für den Kanton tätig sind.
@@ -46,7 +49,8 @@ Arbeitszeit in Ergänzung zur BVO erfolgt aufgrund dieses Reglements.
 2
 
 Pauschale Abgeltungen werden in zwölf Monatsraten ausbezahlt, ausgenommen die Zulage für die ausserfamiliäre Kinderbetreuung nach
-Art. 11 BVO. Pauschalen können nicht mit einzelnen Abgeltungen in der gleichen Sache kumuliert und geltend gemacht werden.
+Art. 11 BVO. Pauschalen können nicht mit einzelnen Abgeltungen in der
+gleichen Sache kumuliert und geltend gemacht werden.
 
 1)
 
@@ -83,30 +87,39 @@ II. Besondere Bestimmungen
 Art. 4
 1
 
+(2.)
+
+Abgeltung Pikettdienst und ausserordentliche Arbeitszeit
+(Art. 9 BVO)
+
+Für Pikettdienst werden folgende Entschädigungen pauschal ausgerichtet:
+
+a) * Leiterin oder Leiter Amt für Inneres
+
+120.– / Monat
+
+b)
+c)
+d)
+e)
+f) *
+
+200.– / Monat
+300.– / Monat
+75.– / Woche
+200.– / Monat
+
 g)
 h)
+2
 
 b)
 c)
 
 2
 
-Leiterin oder Leiter Amt für Ausländerfragen
-120.– / Monat
-Jagdverwalterin oder Jagdverwalter
-200.– / Monat
-Einsatzleiter Winterdienst
-300.– / Monat
-Personal Winterdienst
-75.– / Woche
-Informatikerin oder Informatiker
-200.– / Monat
-Feuerwehrhintergrund- und Winterdienste für Hauswarte und Personal
-technischer Dienste
 60. – / Monat
-Mitarbeitende Amt für Umwelt
 200.– / Monat
-Kader Strafanstalt Gmünden
 150.– / Monat
 
 Für Pikettdienst werden folgende Entschädigungen variabel ausgerichtet:
@@ -115,55 +128,54 @@ a)
 
 1)
 
-Abgeltung Pikettdienst und ausserordentliche Arbeitszeit
-(Art. 9 BVO)
-
-Für Pikettdienst werden folgende Entschädigungen pauschal ausgerichtet:
-
-a)
-b)
-c)
-d)
-e)
-f) *
-
-2
-
-(2.)
-
-Polizei (Bereitschaftsdienst ausserhalb der regulären Arbeitszeit)25.– /
-24 Std.
+Jagdverwalterin oder Jagdverwalter
+Einsatzleiter Winterdienst
+Personal Winterdienst
+Informatikerin oder Informatiker
+Feuerwehrhintergrund- und Winterdienste für
+Hauswarte und Personal technischer Dienste
+Mitarbeitende Amt für Umwelt
+Kader Strafanstalt Gmünden
+Polizei (Bereitschaftsdienst ausserhalb der
+regulären Arbeitszeit)
 Staatsanwaltschaft
-25.– / 24 Std.
-Angestellte kantonale Zentren1)
+1)
+Angestellte kantonale Zentren
 1.
-Präsenzdienst Montag bis Freitag 23.30–07.00
+Präsenzdienst Montag bis Freitag
+23.30–07.00
+
+25.– / 24 Std.
+25.– / 24 Std.
+
 3.– / Std.
-2.
-Präsenzdienst Samstage, Sonn- und Feiertage
-4.– / Std.
 
 gemäss Verordnung des Kantonsrates zum Asylwesen (KR AsylVo; bGS 122.24)
 
-142.211.1
-
 Ausserrhodische Gesetzessammlung
 
+142.211.1
+
+2.
 d)
 
+Präsenzdienst Samstage, Sonn- und
+Feiertage
+4.– / Std.
 Angestellte Spitalverbund
 1.
 Präsenzdienst Montag bis Freitag
+3.– / Std.
 2.
-Präsenzdienst Samstage, Sonn- und Feiertage
+Präsenzdienst Samstage, Sonn- und
+Feiertage
+4.– / Std.
 3.
 Bereitschaftsdienst Montag bis Freitag
-4.
-Bereitschaftsdienst Samstage, Sonn- und Feiertage
-
-3.– / Std.
-4.– / Std.
 2.– / Std.
+4.
+Bereitschaftsdienst Samstage, Sonn- und
+Feiertage
 2.50 / Std.
 
 2bis
@@ -201,55 +213,52 @@ Abgeltung zusätzliche Dienste (Art. 10 BVO)
 Für zusätzliche Dienste werden folgende Abgeltungen pauschal ausgerichtet:
 a)
 
-b)
-
 Polizei
 1.
-Führungsfunktionen bis zum Dienstgrad Wm 1
+Führungsfunktionen bis zum Dienstgrad Wm 1170.– / Monat
 2.
 Spezialfunktionen
+150.– / Monat
 3.
 Inkonvenienzen Kommandodienste
+200.– / Monat
 4.
-Inkonvenienzen Polizeidienste allgemein
-Staatsanwaltschaft
-1.
-Inkonvenienzen Untersuchungsdienste
-
-170.– / Monat
-150.– / Monat
-200.– / Monat
-60.– / Monat
-200.– / Monat
-
+Inkonvenienzen Polizeidienste allgemein 60.– / Monat
 3
 
 142.211.1
+b)
 c) *
 
 Ausserrhodische Gesetzessammlung
 
+Staatsanwaltschaft
+1.
+Inkonvenienzen Untersuchungsdienste 200.– / Monat
 Spitalverbund
 1.
-Mitglieder der Geschäftsleitung Spitalverbund AR (vom Regierungsrat gewählt)
-630.– / Monat
 2.
+3.
+4.
+5.
+6.
+7.
+
+Mitglieder der Geschäftsleitung Spitalverbund AR
+(vom Regierungsrat gewählt)
+630.– / Monat
 Stellvertretung Stationsleitung
 200.– / Monat
-3.
 Mitarbeitende mbA
 150.– / Monat
-4.
 Lernbegleitung
 130.– / Monat
-5.
 Personalärztlicher Dienst
 420.– / Monat
-6.
 ärztliche Leitung Rettungsdienst
 420.– / Monat
-7.
-Stellvertretung ärztliche Leitung Rettungsdienst
+Stellvertretung ärztliche Leitung
+Rettungsdienst
 210.– / Monat
 
 III. Spesen
@@ -261,11 +270,12 @@ Art. 6
 
 1
 
-Für Fahrten mit öffentlichen Verkehrsmitteln werden die Billettkosten vergütet. Bei häufigen Dienstfahrten werden zudem die Kosten für ein Halbtax-Abonnement entschädigt; zuständig ist die vorgesetzte Stelle.
+Für Fahrten mit öffentlichen Verkehrsmitteln werden die Billettkosten vergütet. Bei häufigen Dienstfahrten werden zudem die Kosten für ein HalbtaxAbonnement entschädigt; zuständig ist die vorgesetzte Stelle.
 2
 
-Angestellten mit einer Vorgesetztenfunktion nach Art. 44 der Organisationsverordnung1) wird ein Billett 1. Klasse vergütet. Reisen andere Angestellte
-zusammen mit den erwähnten Vorgesetzten, so wird ihnen ebenfalls ein Billett 1. Klasse vergütet.
+Angestellten mit einer Vorgesetztenfunktion nach Art. 44 der Organisati1)
+onsverordnung wird ein Billett 1. Klasse vergütet. Reisen andere Angestellte zusammen mit den erwähnten Vorgesetzten, so wird ihnen ebenfalls ein
+Billett 1. Klasse vergütet.
 Art. 7
 
 Motorfahrzeuge – Entschädigung innerhalb des Kantons und
@@ -276,37 +286,38 @@ der angrenzenden Gemeinden
 Für Dienstfahrten sind, sofern möglich, Dienstfahrzeuge zu verwenden
 oder ein anderes Angebot des Kantons zu nutzen. Bei Benützung von
 Dienstfahrzeugen wird keine Entschädigung ausbezahlt.
-2
 
-Dienstfahrten mit privaten Fahrzeugen bedürfen einer Bewilligung des
-Arbeitgebers. Für bewilligte Dienstfahrten werden sämtliche Kosten der
-Fahrzeugbenützung mit einer pauschalen Kilometerentschädigung anteilmässig nach folgenden Ansätzen abgegolten:
-a)
-b)
-c)
 1)
 
 4
 
-Auto
-Motorrad
-Kleinmotorrad
-
 OrV (bGS 142.121)
-
-70 Rp./km
-40 Rp./km
-30 Rp./km
 
 Ausserrhodische Gesetzessammlung
 
 142.211.1
 
+2
+
+Dienstfahrten mit privaten Fahrzeugen bedürfen einer Bewilligung des Arbeitgebers. Für bewilligte Dienstfahrten werden sämtliche Kosten der Fahrzeugbenützung mit einer pauschalen Kilometerentschädigung anteilmässig
+nach folgenden Ansätzen abgegolten:
+a)
+b)
+c)
+
+Auto
+Motorrad
+Kleinmotorrad
+
+70 Rp./km
+40 Rp./km
+30 Rp./km
+
 3
 
-Für Fahrten innerhalb des Kantons und der angrenzenden Gemeinden sind
-die Kilometerangaben gemäss der Distanztabelle im Anhang massgebend.
-In besonderen Fällen kann die effektiv gefahrene Distanz verrechnet werden.
+Für Fahrten innerhalb des Kantons und der angrenzenden Gemeinden
+sind die Kilometerangaben gemäss der Distanztabelle im Anhang massgebend. In besonderen Fällen kann die effektiv gefahrene Distanz verrechnet
+werden.
 4
 
 Die Vergütung der Fahrtkosten wird in der Regel vom Dienstort aus berechnet. Dienstfahrten am Dienstort geben ebenfalls Anspruch auf Entschädigung. Angestellte, deren Wohnort nicht mit dem Dienstort zusammenfällt,
@@ -345,7 +356,13 @@ Motorfahrzeuge – übrige Gebiete
 Für solche Dienstfahrten werden in der Regel nur die Kosten öffentlicher
 Verkehrsmittel vergütet. Wird freiwillig ein Fahrzeug benutzt, ist die Haftung
 für Unfallkosten nach Art. 7 Abs. 6 ausgeschlossen.
+
+5
+
+142.211.1
 2
+
+Ausserrhodische Gesetzessammlung
 
 Der Arbeitgeber kann Dienstfahrten mit privaten Fahrzeugen bewilligen.
 
@@ -356,14 +373,8 @@ Verpflegung
 1
 
 Für eine Hauptmahlzeit werden pauschal Fr. 30.– oder für ein einzelnes
-Frühstück ohne Übernachtung Fr. 8.– vergütet, wenn sie wegen einer dienstlichen Verpflichtung auswärts eingenommen werden müssen.
-
-5
-
-142.211.1
-
-Ausserrhodische Gesetzessammlung
-
+Frühstück ohne Übernachtung Fr. 8.– vergütet, wenn sie wegen einer
+dienstlichen Verpflichtung auswärts eingenommen werden müssen.
 2
 
 In Ausnahmefällen können höhere Auslagen vergütet werden. Sie sind zu
@@ -395,7 +406,9 @@ pro Tag (mindestens 7 Stunden)
 Art. 10a * Entschädigung von privaten Netzanschlüssen
 1
 
-Private Netzanschlüsse, die zur dienstlichen Nutzung zur Verfügung gestellt werden müssen, werden bei ausgewiesenem Bedarf und regelmässiger Nutzung entschädigt. Dies betrifft insbesondere Netzanschlüsse von Angestellten mit Pikett-, Notfall-, mehrheitlichem Aussendienst oder ohne festen Arbeitsplatz.
+Private Netzanschlüsse, die zur dienstlichen Nutzung zur Verfügung gestellt werden müssen, werden bei ausgewiesenem Bedarf und regelmässiger Nutzung entschädigt. Dies betrifft insbesondere Netzanschlüsse von
+Angestellten mit Pikett-, Notfall-, mehrheitlichem Aussendienst oder ohne
+festen Arbeitsplatz.
 2
 
 Die vom Arbeitgeber bewilligte dienstliche Nutzung wird mit einem pauschalen Betrag von Fr. 20.- monatlich entschädigt. Pro Person wird nur ein
@@ -403,25 +416,35 @@ Netzanschluss entschädigt.
 3
 
 Mit der Entschädigung für den Netzanschluss gilt die Verwendung privater
-Geräte wie Telefon, Handy, Tablet, PC, Notebook, Fax, Drucker usw. als mitabgegolten.
+Geräte wie Telefon, Handy, Tablet, PC, Notebook, Fax, Drucker usw. als
+mitabgegolten.
+
+6
+
+Ausserrhodische Gesetzessammlung
+
+142.211.1
 
 IV. Schlussbestimmung
+
+(4.)
+
 Art. 11
 1
 
-Das Reglement tritt gleichzeitig mit der Besoldungsverordnung in Kraft.1)
+Das Reglement tritt gleichzeitig mit der Besoldungsverordnung in Kraft.
 
 1)
 
 1. Januar 2008 (RRB vom 20. November 2007; Abl. 2007, S. 1207)
 
-6
+1)
 
-(4.)
-
-Ausserrhodische Gesetzessammlung
+7
 
 142.211.1
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -435,6 +458,9 @@ Beschluss
 08.12.2015
 08.12.2015
 08.12.2015
+27.09.2016
+
+8
 
 Inkrafttreten
 01.04.2009
@@ -447,6 +473,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
 
 Element
 Art. 4 Abs. 1, f)
@@ -454,11 +481,13 @@ Art. 4 Abs. 3, g)
 Art. 7 Abs. 6
 Art. 10 Abs. 2
 Art. 10 Abs. 3
-Art. 4 Abs. 2bis
+bis
+Art. 4 Abs. 2
 Art. 5 Abs. 1, c)
 Art. 3 Abs. 1
 Art. 10 Abs. 2
 Art. 10a
+Art. 4 Abs. 1, a)
 
 Änderung
 geändert
@@ -471,6 +500,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 
 Lf. Nr. / Abl.
 1105 / 2009, S. 316
@@ -483,18 +513,19 @@ Lf. Nr. / Abl.
 1295 / 2015, S. 1414
 1295 / 2015, S. 1414
 1295 / 2015, S. 1414
-
-7
-
-142.211.1
+1321 / 2016, S. 1332
 
 Ausserrhodische Gesetzessammlung
+
+142.211.1
 
 Änderungstabelle - Nach Artikel
 Element
 Art. 3 Abs. 1
+Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, f)
-Art. 4 Abs. 2bis
+bis
+Art. 4 Abs. 2
 Art. 4 Abs. 3, g)
 Art. 5 Abs. 1, c)
 Art. 7 Abs. 6
@@ -503,10 +534,9 @@ Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 10a
 
-8
-
 Beschluss
 08.12.2015
+27.09.2016
 17.03.2009
 08.12.2009
 17.03.2009
@@ -519,6 +549,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2016
+30.09.2016
 01.04.2009
 01.01.2010
 01.04.2009
@@ -532,6 +563,7 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -543,6 +575,7 @@ eingefügt
 
 Lf. Nr. / Abl.
 1295 / 2015, S. 1414
+1321 / 2016, S. 1332
 1105 / 2009, S. 316
 1137 / 2009, S. 1636
 1105 / 2009, S. 316
@@ -552,6 +585,8 @@ Lf. Nr. / Abl.
 1295 / 2015, S. 1414
 1105 / 2009, S. 316
 1295 / 2015, S. 1414
+
+9
 
 142.211.1
 
