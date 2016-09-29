@@ -3,94 +3,67 @@ jurisdiction: "AR"
 number: "122.23"
 title: "Verordnung über die Gebühren bei der Zuteilung ausländischer Arbeitskräfte"
 lang: "de"
-version: "1995-02-01"
-source: "https://www.lexfind.ch/tolv/8550/de"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/122.23/versions/1115/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2348"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.23
 
-Verordnung
-über die Gebühren bei der Zuteilung
-ausländischer Arbeitskräfte
-vom 24. Januar 1995 (Stand 1. Februar 1995)
+Verordnung<br>über die Gebühren bei der Zuteilung ausländischer Arbeitskräfte
+
+vom 24.01.1995 (Stand 30.09.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 2 Abs. 1 und 4 sowie Art. 12 Abs. 2 lit. 1 der Verordnung
-vom 20. Mai 1987 über die Gebühren zum Bundesgesetz über Aufenthalt
-und Niederlassung der Ausländer1)
+
+gestützt auf Art. 2 Abs. 1 und 4 sowie Art. 12 Abs. 2 lit. 1 der Verordnung vom 20. Mai 1987 über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer[^1]
+
 verordnet:
-Art. 1
 
-Gebührenhöhe
+###### Art. 1 Gebührenhöhe
 
-1
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit erhebt für die arbeitsmarktliche Bewilligung oder schriftliche Ablehnung von Gesuchen um Zuteilung ausländischer Arbeitskräfte folgende Gebühren: \*
 
-Das kantonale Arbeitsamt erhebt für die arbeitsmarktliche Bewilligung oder
-schriftliche Ablehnung von Gesuchen um Zuteilung ausländischer Arbeitskräfte folgende Gebühren:
-a)
-b)
-c)
-d)
-e)
+- a) Jahresaufenthalter, erstmaliger Stellenantritt (z.B. Familiennachzug, usw.)
+- b) Praktikanten, Au-pair-Mädchen und andere Kurzaufenthalter
+- c) 4-Monats-Bewilligungen
+- d) Grenzgänger
+- e) Saisonarbeitskräfte
 
-Jahresaufenthalter, erstmaliger Stellenantritt (z.B. Familiennachzug,
-usw.)
-Fr. 200.–
-Praktikanten, Au-pair-Mädchen und andere Kurzaufenthalter Fr. 150.–
-4-Monats-Bewilligungen
-Fr. 100.–
-Grenzgänger
-Fr. 100.–
-Saisonarbeitskräfte
-Fr. 60.–
+<sup>2</sup> Für besondere aufwendige Fälle können die Gebühren gemäss Abs. 1 angemessen erhöht werden.
 
-2
+<sup>3</sup> Die Gebühren je Fall darf den Betrag von Fr. 350.– nie überschreiten.
 
-Für besondere aufwendige Fälle können die Gebühren gemäss Abs. 1 angemessen erhöht werden.
-3
+###### Art. 2 Gebührenerlass
 
-Die Gebühren je Fall darf den Betrag von Fr. 350.– nie überschreiten.
+<sup>1</sup> Das Departement Volks- und Landwirtschaft kann in Härtefällen die Gebühren gemäss Art. 1 ganz oder teilweise erlassen.
 
-Art. 2
+###### Art. 3 Gebührentragung
 
-Gebührenerlass
+<sup>1</sup> Die Gebühren gemäss Art. 1 sind ausschliesslich vom Arbeitgeber zu tragen.
 
-1
+###### Art. 4 Inkrafttreten
 
-Das Departement Volks- und Landwirtschaft kann in Härtefällen die Gebühren gemäss Art. 1 ganz oder teilweise erlassen.
-1)
+<sup>1</sup> Diese Verordnung tritt am 1. Februar 1995 in Kraft.
 
-SR 142.241
+<sup>2</sup> Die Verordnung vom 9. Dezember 1980 über die Gebühren bei der Zuteilung ausländischer Arbeitskräfte[^2] wird aufgehoben.
 
-549
+Lf. Nr. / Abl. 549
 
-1
+# Änderungstabelle - Nach Beschluss
 
-122.23
-Art. 3
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 24.01.1995 | 01.02.1995 | Erlass | Erstfassung | 549 |
+| 27.09.2016 | 30.09.2016 | Art. 1 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
-Ausserrhodische Gesetzessammlung
+# Änderungstabelle - Nach Artikel
 
-Gebührentragung
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 24.01.1995 | 01.02.1995 | Erstfassung | 549 |
+| Art. 1 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 
-1
-
-Die Gebühren gemäss Art. 1 sind ausschliesslich vom Arbeitgeber zu tragen.
-Art. 4
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Februar 1995 in Kraft.
-
-2
-
-Die Verordnung vom 9. Dezember 1980 über die Gebühren bei der Zuteilung ausländischer Arbeitskräfte1) wird aufgehoben.
-
-1)
-
-2
-
-bGS 122.23 (lf. Nr. 38)
+[^1]: SR 142.241
+[^2]: bGS 122.23 (lf. Nr. 38)
