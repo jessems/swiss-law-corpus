@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "526.21"
 title: "Verordnung zum Gesetz über Jagd, Wild- und Vogelschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/526.21/versions/822/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/526.21/versions/1126/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2469"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Jagd, Wild- und Vogelschutz
 
 (Jagdverordnung)
 
-vom 23.04.2003 (Stand 01.01.2014)
+vom 23.04.2003 (Stand 30.09.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -166,7 +166,7 @@ verordnet:
 
 ###### Art. 16 b) Grundlagen
 
-<sup>1</sup> Das Oberforstamt ermittelt jährlich die aktuelle Verbissbelastung anhand von Stichproben.
+<sup>1</sup> Das Amt für Raum und Wald ermittelt jährlich die aktuelle Verbissbelastung anhand von Stichproben. \*
 
 <sup>2</sup> Die Jagdverwaltung sorgt für die Beschaffung wildbiologischer Grundlagen. Diese umfassen namentlich Erhebungen über Bestand, Jagdstrecke, Fallwild, Gesundheitszustand, Kondition, Alter, Geschlecht und räumliche Verteilung.
 
@@ -174,7 +174,7 @@ verordnet:
 
 ###### Art. 17 c) Nachjagd
 
-<sup>1</sup> Das Departement Sicherheit und Justiz kann bei Nichterfüllen der Abschussquoten eine Nachjagd durch die Patentinhaberinnen oder Patentinhaber verfügen.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft kann bei Nichterfüllen der Abschussquoten eine Nachjagd durch die Patentinhaberinnen oder Patentinhaber verfügen. \*
 
 <sup>2</sup> Nötigenfalls ordnet die Jagdverwaltung das Erlegen von Tieren durch die Wildhüterinnen oder Wildhüter und Jagdaufseherinnen oder Jagdaufseher an.
 
@@ -251,7 +251,7 @@ verordnet:
 
 ###### Art. 27 i) Schadenersatz
 
-<sup>1</sup> Das Departement Sicherheit und Justiz erlässt eine Liste über den bei widerrechtlichem Erlegen von Wild dem Staat geschuldeten Schadenersatz.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft erlässt eine Liste über den bei widerrechtlichem Erlegen von Wild dem Staat geschuldeten Schadenersatz. \*
 
 <sup>2</sup> Die Ansätze gelten auch für das Reissen von Wild durch wildernde Hunde.
 
@@ -266,7 +266,7 @@ verordnet:
 - c) die nebenamtlichen Jagdaufseherinnen und Jagdaufseher;
 - d) die Kantonspolizei.
 
-<sup>2</sup> Den Jagdpolizeiorganen stehen die polizeilichen Befugnisse gemäss der Strafprozessordnung[^6] zu. Das Departement Sicherheit und Justiz erlässt die Pflichtenhefte.
+<sup>2</sup> Den Jagdpolizeiorganen stehen die polizeilichen Befugnisse gemäss der Strafprozessordnung[^6] zu. Das Departement Bau und Volkswirtschaft erlässt die Pflichtenhefte. \*
 
 <sup>3</sup> Sie sind befugt, die grundsätzlich verbotenen Hilfsmittel[^7] anzuwenden.
 
@@ -330,13 +330,13 @@ verordnet:
 
 <sup>1</sup> Die Jagdpolizeiorgane wachen zusammen mit den Forstorganen über die Einhaltung der zum Schutze der Lebensräume des Wildes erlassenen Vorschriften.
 
-<sup>2</sup> Das Oberforstamt, die Jagdverwaltung und die Fachstelle für Natur- und Landschaftsschutz erlassen gemeinsame Richtlinien über das Behandeln und Beurteilen von Gesuchen um Bewilligung störender Veranstaltungen[^10].
+<sup>2</sup> Störende Veranstaltungen bedürfen einer Bewilligung nach Art. 8 der kantonalen Waldverordnung[^10]. \*
 
 <sup>3</sup> Weidzäune für Vieh dürfen den Wildwechsel nicht übermässig beeinträchtigen. Flexible Maschenzäune sind nach dem Abweiden der Wiesfläche innert acht Tagen zu entfernen.
 
 ###### Art. 37 Wildruhezonen; Förderung der Lebensräume
 
-<sup>1</sup> Das Departement Volks- und Landwirtschaft unterbreitet dem Regierungsrat nach Absprache mit den betroffenen Amtsstellen Vorschläge für die Ausscheidung von Wildruhezonen.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft unterbreitet dem Regierungsrat nach Absprache mit den betroffenen Amtsstellen Vorschläge für die Ausscheidung von Wildruhezonen. \*
 
 <sup>2</sup> Es koordiniert Massnahmen für den Schutz, die Vernetzung und die Verbesserung der Lebensräume von Wildtieren.
 
@@ -348,11 +348,11 @@ verordnet:
 
 <sup>1</sup> Der Forstdienst trifft in Zusammenarbeit mit den Jagdorganen geeignete Massnahmen zur Verhütung von Wildschaden.
 
-<sup>2</sup> Das Oberforstamt entscheidet über Gesuche zur Unterstützung von Massnahmen Dritter.
+<sup>2</sup> Das Amt für Raum und Wald entscheidet über Gesuche zur Unterstützung von Massnahmen Dritter. \*
 
 ###### Art. 40 b) Entschädigung
 
-<sup>1</sup> Gesuche um Entschädigung von Wildschaden sind zuhanden der Wildschadenkommission beim Oberforstamt einzureichen.
+<sup>1</sup> Gesuche um Entschädigung von Wildschaden sind zuhanden der Wildschadenkommission beim Amt für Raum und Wald einzureichen. \*
 
 ###### Art. 41 Erlaubte Selbsthilfe a) Grundsatz
 
@@ -388,15 +388,15 @@ verordnet:
 
 ###### Art. 45 Fähigkeitsausweis
 
-<sup>1</sup> Das Departement Sicherheit und Justiz gibt Fähigkeitsausweise für Jägerinnen und Jäger ab. Die Erteilung des Fähigkeitsausweises setzt eine erfolgreich bestandene Prüfung voraus.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft gibt Fähigkeitsausweise für Jägerinnen und Jäger ab. Die Erteilung des Fähigkeitsausweises setzt eine erfolgreich bestandene Prüfung voraus. \*
 
-<sup>2</sup> Das Departement Sicherheit und Justiz kann ausserkantonale oder im angrenzenden Ausland erworbene Fähigkeitsausweise ganz oder teilweise anerkennen.
+<sup>2</sup> Das Departement Bau und Volkswirtschaft kann ausserkantonale oder im angrenzenden Ausland erworbene Fähigkeitsausweise ganz oder teilweise anerkennen. \*
 
 ###### Art. 46 Jagdprüfungskommission
 
 <sup>1</sup> Das Präsidium der Jagdprüfungskommission wird durch die Vorsteherin oder den Vorsteher der Jagdverwaltung ausgeübt.
 
-<sup>2</sup> Die Jagdprüfungskommission hat in voller Besetzung zu tagen. Das Departement Sicherheit und Justiz ernennt nötigenfalls Ersatzmitglieder für einzelne Prüfungen.
+<sup>2</sup> Die Jagdprüfungskommission hat in voller Besetzung zu tagen. Das Departement Bau und Volkswirtschaft ernennt nötigenfalls Ersatzmitglieder für einzelne Prüfungen. \*
 
 <sup>3</sup> Die Mitglieder der Jagdprüfungskommission treten bei Befangenheit in den Ausstand[^14].
 
@@ -516,7 +516,7 @@ verordnet:
 
 ###### Art. 57 Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide der Jagdverwaltung über die Zulassung zur Prüfung steht der Rekurs an das Departement Sicherheit und Justiz offen.
+<sup>1</sup> Gegen Entscheide der Jagdverwaltung über die Zulassung zur Prüfung steht der Rekurs an das Departement Bau und Volkswirtschaft offen. \*
 
 <sup>2</sup> Gegen Entscheide der Jagdprüfungskommission steht der Rekurs an den Regierungsrat offen. Es können nur Rechtsfehler gerügt werden; die Rüge der Unangemessenheit ist ausgeschlossen.
 
@@ -560,6 +560,18 @@ Lf. Nr. / Abl. 834
 | 20.08.2013 | 01.01.2014 | Art. 56 Abs. 1, a) | geändert | 1259 / 2013, S. 932 |
 | 20.08.2013 | 01.01.2014 | Art. 56 Abs. 1, b) | geändert | 1259 / 2013, S. 932 |
 | 20.08.2013 | 01.01.2014 | Art. 56 Abs. 1, c) | geändert | 1259 / 2013, S. 932 |
+| 11.05.2015 | 01.01.2016 | Art. 17 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 27 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 28 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 37 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 45 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 45 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 46 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 57 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 16 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 36 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 39 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 40 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -567,8 +579,19 @@ Lf. Nr. / Abl. 834
 |---|---|---|---|---|
 | Erlass | 23.04.2003 | 01.05.2003 | Erstfassung | 834 |
 | Art. 14 Abs. 2, f) | 18.10.2005 | 18.10.2005 | geändert | 924 / 2005, S. 968 |
+| Art. 16 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 17 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 21 Abs. 3 | 18.10.2005 | 18.10.2005 | geändert | 924 / 2005, S. 968 |
 | Art. 21 Abs. 4 | 18.10.2005 | 18.10.2005 | geändert | 924 / 2005, S. 968 |
+| Art. 27 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 28 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 36 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 37 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 39 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 40 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 45 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 45 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 46 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 50 Abs. 1, a) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
 | Art. 52 Abs. 1, a) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
 | Art. 52 Abs. 1, b) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
@@ -591,6 +614,7 @@ Lf. Nr. / Abl. 834
 | Art. 56 Abs. 1, a) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
 | Art. 56 Abs. 1, b) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
 | Art. 56 Abs. 1, c) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
+| Art. 57 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Jagdgesetz (bGS 526.2)
 [^2]: Art. 12 Abs. 3 Jagdgesetz
@@ -601,7 +625,7 @@ Lf. Nr. / Abl. 834
 [^7]: Vgl. Art. 1 eidg. Jagdverordnung (SR 922.01)
 [^8]: Art. 11 eidg. Jagdgesetz (SR 922.0)
 [^9]: Vgl. Art. 10 Tierschutzverordnung (bGS 422.2)
-[^10]: Vgl. Art. 11 Abs. 2 Waldgesetz (bGS 931.1) und Art. 8 Waldverordnung (bGS 931.11)
+[^10]: (bGS 931.11)
 [^11]: bGS 931.1
 [^12]: Vgl. Art. 5 eidg. Jagdgesetz (SR 922.0)
 [^13]: Art. 2 eidg. Jagdverordnung (SR 922.01)
