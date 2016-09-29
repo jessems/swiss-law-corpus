@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "955.111"
 title: "Verordnung zum Gesetz vom 7. Februar 1999 über das Gastgewerbe"
 lang: "de"
-version: "1999-05-01"
-source: "https://www.lexfind.ch/tolv/6492/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/244201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1746"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Gesetz vom 7. Februar 1999 über das
 Gastgewerbe
 (Gastgewerbeverordnung)
-vom 26. April 1999 (Stand 1. Mai 1999)
+vom 26. April 1999 (Stand 30. September 2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 18 des Gesetzes vom 7. Februar 1999 über das Gastgewerbe1),
@@ -30,20 +30,22 @@ Gemeinderat
 
 1
 
-Der Gemeinderat bearbeitet Gesuche um Erteilung von wirtschaftspolizeilichen Bewilligungen und stellt der Verwaltungspolizei Antrag.
+Der Gemeinderat bearbeitet Gesuche um Erteilung von wirtschaftspolizeilichen Bewilligungen und stellt dem Amt für Wirtschaft und Arbeit Antrag. *
 2
 
 Er bewilligt, soweit dafür nicht die kantonalen Behörden zuständig sind, die
-Verlegung der Öffnungszeiten. Die Verwaltungspolizei kann einen Bericht
-über die Verlegungen der Öffnungszeiten einverlangen.
+Verlegung der Öffnungszeiten. Das Amt für Wirtschaft und Arbeit kann einen
+Bericht über die Verlegungen der Öffnungszeiten einverlangen. *
 Art. 2
 
 Polizeiorgane
 
 1
 
-Die Verwaltungspolizei bearbeitet alle gastgewerblichen Fragen, soweit dafür nicht ausdrücklich andere Behörden zuständig sind. Sie unterstützt und
-berät die Gemeinden und das Gastgewerbe in wirtschaftspolizeilichen Belangen.
+Verwaltungspolizei im Sinne des Gesetzes ist das Amt für Wirtschaft und
+Arbeit. Dieses bearbeitet alle gastgewerblichen Fragen, soweit dafür nicht
+ausdrücklich andere Behörden zuständig sind. Es unterstützt und berät die
+Gemeinden und das Gastgewerbe in wirtschaftspolizeilichen Belangen. *
 2
 
 Die Kantonspolizei vollzieht die Vorschriften gemäss Art. 9–13 des Gesetzes.
@@ -51,8 +53,8 @@ Die Kantonspolizei vollzieht die Vorschriften gemäss Art. 9–13 des Gesetzes.
 1)
 
 bGS 955.11
-
-711
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 711
 
 1
 
@@ -87,10 +89,11 @@ Gesuch
 
 1
 
-Gesuche um wirtschaftspolizeiliche Bewilligungen sind rechtzeitig beim Gemeinderat des Betriebsstandortes einzureichen.
+Gesuche um wirtschaftspolizeiliche Bewilligungen sind rechtzeitig beim
+Gemeinderat des Betriebsstandortes einzureichen.
 2
 
-Die Verwaltungspolizei stellt geeignete Formulare bereit.
+Das Amt für Wirtschaft und Arbeit stellt geeignete Formulare bereit. *
 
 3
 
@@ -120,8 +123,8 @@ Art. 6
 
 Bearbeitung
 
-Der Gemeinderat oder die Verwaltungspolizei kann die Bewerberin oder
-den Bewerber verpflichten, weitere Unterlagen einzureichen. Sie können nötigenfalls Rücksprache mit Amtsstellen und Fachleuten nehmen.
+Der Gemeinderat oder das Amt für Wirtschaft und Arbeit kann die Bewerberin oder den Bewerber verpflichten, weitere Unterlagen einzureichen. Sie
+können nötigenfalls Rücksprache mit Amtsstellen und Fachleuten nehmen. *
 2
 
 Ausserrhodische Gesetzessammlung
@@ -142,7 +145,8 @@ und Samstag um 02.00 Uhr zu schliessen.
 2
 
 Sofern Bewilligungsinhaberinnen oder -inhaber für ihren Betrieb generell
-andere Öffnungszeiten beantragen, prüft die Verwaltungspolizei die folgenden Kriterien:
+andere Öffnungszeiten beantragen, prüft das Amt für Wirtschaft und Arbeit
+die folgenden Kriterien: *
 a)
 b)
 c)
@@ -151,7 +155,7 @@ c)
 Art und Umfang des Betriebes;
 Betriebsführung.
 
-Sie kann andere Öffnungszeiten bis längstens 04.00 Uhr bewilligen, wenn
+Es kann andere Öffnungszeiten bis längstens 04.00 Uhr bewilligen, wenn
 keine öffentlichen oder überwiegenden privaten Interessen gefährdet sind.
 Der Gemeinderat ist vorher anzuhören.
 3
@@ -163,8 +167,8 @@ Verlegungen der Öffnungszeiten bis längstens 04.00 Uhr bewilligen. Die Gesuche
 Gartenwirtschaften sind um 24.00 Uhr zu schliessen; es dürfen keine Verlegungen der Öffnungszeiten bewilligt werden.
 5
 
-Die Verwaltungspolizei kann bei besonderen Anlässen die Öffnungszeiten
-nach Anhörung des Gemeinderates allgemein verlegen oder aufheben.
+Das Amt für Wirtschaft und Arbeit kann bei besonderen Anlässen die Öffnungszeiten nach Anhörung des Gemeinderates allgemein verlegen oder
+aufheben. *
 Art. 8
 
 b) Freinächte
@@ -210,7 +214,7 @@ bis Fr. 100.–
 2
 
 Die Höhe der Gebühren für andere Amtshandlungen richtet sich nach dem
-Gesetz über die Gebühren in Verwaltungssachen1).
+Gesetz über die Gebühren in Verwaltungssachen2).
 
 VI. Schluss- und Übergangsbestimmung
 Art. 10
@@ -221,10 +225,114 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1999 in Kraft
 
-1)
+2)
 
 bGS 233.2
 
 4
 
 (6.)
+
+Ausserrhodische Gesetzessammlung
+
+955.111
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+
+Inkrafttreten
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+
+Element
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 4 Abs. 2
+Art. 6 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 5
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+
+5
+
+955.111
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 4 Abs. 2
+Art. 6 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 5
+
+6
+
+Beschluss
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+
+Inkrafttreten
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
