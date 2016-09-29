@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "341.12"
 title: "Verordnung über die Vollzugseinrichtungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/341.12/versions/899/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/341.12/versions/1122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2687"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vollzugseinrichtungen
 
-vom 16.12.2014 (Stand 01.01.2015)
+vom 16.12.2014 (Stand 30.09.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -358,9 +358,9 @@ verordnet:
 
 ###### Art. 42
 
-<sup>1</sup> Das Migrationsamt[^4] ist die einweisende Behörde.
+<sup>1</sup> Das Amt für Inneres[^4] ist die einweisende Behörde. \*
 
-<sup>2</sup> Das Migrationsamt kann in Absprache mit der Anstaltsleitung zugunsten der ausländerrechtlich eingewiesenen Person Regelungen treffen, die vom 1. Abschnitt dieser Verordnung oder der Hausordnung abweichen. Diese dürfen den Betrieb und die Sicherheit im Kantonalen Gefängnis nicht stören.
+<sup>2</sup> Das Amt für Inneres kann in Absprache mit der Anstaltsleitung zugunsten der ausländerrechtlich eingewiesenen Person Regelungen treffen, die vom 1. Abschnitt dieser Verordnung oder der Hausordnung abweichen. Diese dürfen den Betrieb und die Sicherheit im Kantonalen Gefängnis nicht stören. \*
 
 ## (4.2) II. Unterbringung
 
@@ -411,12 +411,16 @@ Lf. Nr. / Abl. 1280 / 2014, S. 1424
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | 1280 / 2014, S. 1424 |
+| 27.09.2016 | 30.09.2016 | Art. 42 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 42 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | 1280 / 2014, S. 1424 |
+| Art. 42 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 42 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 
 [^1]: JVG (bGS 341.1)
 [^2]: Ostschweizer Strafvollzugskonkordat (bGS 341.2)
