@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "526.21"
 title: "Verordnung zum Gesetz über Jagd, Wild- und Vogelschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/8937/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/8941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2469"
 format: "pdf"
 ---
@@ -12,10 +12,9 @@ format: "pdf"
 526.21
 
 Verordnung
-zum Gesetz über Jagd, Wild- und
-Vogelschutz
+zum Gesetz über Jagd, Wild- und Vogelschutz
 (Jagdverordnung)
-vom 23. April 2003 (Stand 1. Januar 2014)
+vom 23. April 2003 (Stand 30. September 2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 24 Abs. 1 des Gesetzes vom 17. Februar 2003 über Jagd,
@@ -47,6 +46,7 @@ Jahren die Jagd in der Schweiz ausgeübt haben.
 Soweit der Betrieb der Hochjagd in den jährlichen Jagdvorschriften einer
 anerkannten Jagdorganisation übertragen wird, ist die Patentinhaberin oder
 der Patentinhaber bei der Ausübung der Jagd an deren Richtlinien gebunden. Die Richtlinien sind jährlich dem Regierungsrat zur Genehmigung vorzulegen.
+
 1)
 
 Jagdgesetz (bGS 526.2)
@@ -157,7 +157,13 @@ kennt.
 3
 
 Erstmaligen Gesuchen ist der Nachweis über die bestandene Eignungsprüfung beizulegen.
+
+3
+
+526.21
 Art. 8
+
+Ausserrhodische Gesetzessammlung
 
 Patenterteilung
 
@@ -183,18 +189,7 @@ von möglichen Entzugsgründen2) erhält.
 Sie klärt den Sachverhalt von Amtes wegen ab und trifft die erforderlichen
 vorsorglichen Massnahmen; nötigenfalls verfügt sie den vorläufigen Entzug
 des Patentes.
-1)
-2)
-
-Art. 12 Abs. 3 Jagdgesetz
-Vgl. Art. 16 Jagdgesetz
-
-3
-
-526.21
 Art. 10
-
-Ausserrhodische Gesetzessammlung
 
 Rückerstattung von Gebühren
 
@@ -209,13 +204,27 @@ Gebühren für Bewilligungen für Jagdgäste werden nicht zurückerstattet.
 
 II. Jagdbetrieb
 Art. 11
-1
-
-(2.)
 
 Jagdzeiten
 
+1
+
 Das Jagdjahr beginnt am 1. April und endet am 31. März.
+
+1)
+
+Art. 12 Abs. 3 Jagdgesetz
+Vgl. Art. 16 Jagdgesetz
+
+2)
+
+4
+
+(2.)
+
+Ausserrhodische Gesetzessammlung
+
+526.21
 
 2
 
@@ -242,28 +251,16 @@ unverzügliches Handeln erforderlich, genügt die nachträgliche Mitteilung.
 Art. 12
 1
 
+Jagdbezirke
+
 Für die Jagd auf Rehwild werden folgende Jagdbezirke gebildet:
 
 a)
 b)
-
-1)
-
-4
-
-Jagdbezirke
+c)
 
 Vorderland mit den Gemeinden Rehetobel, Wald, Grub, Heiden, Wolfhalden, Lutzenberg, Walzenhausen, Reute;
 Mittelland mit den Gemeinden Teufen, Bühler, Gais, Speicher, Trogen;
-
-Art. 5 eidg. Jagdgesetz (SR 922.0)
-
-Ausserrhodische Gesetzessammlung
-
-c)
-
-526.21
-
 Hinterland mit den Gemeinden Urnäsch, Herisau, Schwellbrunn, Hundwil, Stein, Schönengrund, Waldstatt.
 
 2
@@ -285,15 +282,26 @@ Die Jagd ist verboten in:
 a)
 b)
 c)
-d)
-e)
-3
+
+1)
 
 Friedhöfen;
 Gebäuden und ihrer nächsten Umgebung ohne Bewilligung der Besitzerin oder des Besitzers;
 Baumschulen, Park- und Gartenanlagen ohne Bewilligung der Besitzerin oder des Besitzers;
-Getreidefeldern, Obstgärten, Weinbergen und Gemüsepflanzungen
-vor Abschluss der Ernte;
+
+Art. 5 eidg. Jagdgesetz (SR 922.0)
+
+5
+
+526.21
+d)
+e)
+3
+
+Ausserrhodische Gesetzessammlung
+
+Getreidefeldern, Obstgärten, Weinbergen und Gemüsepflanzungen vor
+Abschluss der Ernte;
 Bannbezirken und Schongebieten ohne besondere Bewilligung.
 
 Vorbehalten sind die besondern Vorschriften über die Passjagd.
@@ -319,27 +327,17 @@ b)
 c)
 d)
 e)
-1)
-
-der Feldhase;
-der Schneehase;
-das Murmeltier;
-der Edel- oder Baummarder;
-die Enten;
-
-Art. 5 eidg. Jagdgesetz (SR 922.0)
-
-5
-
-526.21
 f) *
 g)
 h)
 i)
 3
 
-Ausserrhodische Gesetzessammlung
-
+der Feldhase;
+der Schneehase;
+das Murmeltier;
+der Edel- oder Baummarder;
+die Enten;
 der Birkhahn;
 das Rebhuhn;
 das Schneehuhn;
@@ -356,6 +354,17 @@ a) Jagdplanung
 
 Mit den jährlichen Jagdvorschriften wird der Abschussplan festgelegt; er
 berücksichtigt wildbiologische und waldbauliche Kriterien.
+
+1)
+
+6
+
+Art. 5 eidg. Jagdgesetz (SR 922.0)
+
+Ausserrhodische Gesetzessammlung
+
+526.21
+
 2
 
 Die Naturverjüngung mit standortgemässen Baumarten muss sichergestellt
@@ -366,8 +375,8 @@ b) Grundlagen
 
 1
 
-Das Oberforstamt ermittelt jährlich die aktuelle Verbissbelastung anhand
-von Stichproben.
+Das Amt für Raum und Wald ermittelt jährlich die aktuelle Verbissbelastung
+anhand von Stichproben. *
 2
 
 Die Jagdverwaltung sorgt für die Beschaffung wildbiologischer Grundlagen.
@@ -383,20 +392,13 @@ c) Nachjagd
 
 1
 
-Das Departement Sicherheit und Justiz kann bei Nichterfüllen der Abschussquoten eine Nachjagd durch die Patentinhaberinnen oder Patentinhaber verfügen.
+Das Departement Bau und Volkswirtschaft kann bei Nichterfüllen der Abschussquoten eine Nachjagd durch die Patentinhaberinnen oder Patentinhaber verfügen. *
 2
 
 Nötigenfalls ordnet die Jagdverwaltung das Erlegen von Tieren durch die
 Wildhüterinnen oder Wildhüter und Jagdaufseherinnen oder Jagdaufseher
 an.
-
-6
-
-Ausserrhodische Gesetzessammlung
-
 Art. 18
-
-526.21
 
 d) Schaden stiftende Tiere
 
@@ -414,13 +416,20 @@ a) Grundsatz
 
 Die Jagd erfolgt nach weidmännischen Grundsätzen. Dazu gehören namentlich:
 a)
+
+die gewissenhafte Beurteilung der Jagdbarkeit des Wildes;
+
+7
+
+526.21
 b)
 c)
 d)
 e)
 f)
 
-die gewissenhafte Beurteilung der Jagdbarkeit des Wildes;
+Ausserrhodische Gesetzessammlung
+
 der Verzicht auf den Schuss bei ungünstiger Distanz und ungünstigem
 Winkel;
 die zeitgerechte und fachmännische Nachsuche nach angeschossenem Wild;
@@ -452,13 +461,7 @@ Als Jagdschusswaffen kommen in Betracht: ein- oder mehrläufige Kugelgewehre, Re
 
 Es darf lediglich eine Jagdschusswaffe getragen und verwendet werden.
 Für den Fangschuss darf zusätzlich eine geeignete Faustfeuerwaffe mitgeführt werden.
-
-7
-
-526.21
 Art. 21
-
-Ausserrhodische Gesetzessammlung
 
 c) Munition
 
@@ -476,9 +479,15 @@ Die Verwendung von Schrotpatronen und Flintenlaufgeschossen erfolgt
 nach den für die betreffenden Wildarten geltenden weidmännischen Grundsätzen. *
 4
 
+8
+
 Schrotgrössen über 4,5 mm sind nicht zulässig. *
 
+Ausserrhodische Gesetzessammlung
+
 Art. 22
+
+526.21
 
 d) Jagd- und Schweisshunde
 
@@ -508,22 +517,16 @@ Die Schussabgabe aus Motorfahrzeugen ist verboten.
 Der Gebrauch von Kastenfallen ist ab Beginn der Niederwildjagd bis zum
 Ende der Passjagd gestattet. Gestellte Fallen sind täglich zu kontrollieren.
 Art. 24
-1
 
 f) Ausgraben von Wild und Hunden
+
+1
 
 Das Ausgraben von Wild ist verboten. Angeschossenes Wild und im Bau
 gebliebene Hunde dürfen unter Mitteilung an eine Wildhüterin oder einen
 Wildhüter oder an die Jagdverwaltung ausgegraben werden. Die Wildhüterin
 oder der Wildhüter kontrolliert die ordentliche Wiederherstellung des Baus.
-
-8
-
-Ausserrhodische Gesetzessammlung
-
 Art. 25
-
-526.21
 
 g) Mithilfe Dritter, Personen in Jagdausbildung
 
@@ -544,6 +547,12 @@ h) Eigentum an erlegtem Wild
 
 Das Wild, welches eine Jägerin oder ein Jäger rechtmässig erlegt hat,
 steht ihr oder ihm als Eigentum zu.
+9
+
+526.21
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Fallwild und widerrechtlich getötetes Wild gehören dem Staat. Die Jagdpolizeiorgane ermitteln nach Möglichkeit die Todesursache.
@@ -556,7 +565,8 @@ i) Schadenersatz
 
 1
 
-Das Departement Sicherheit und Justiz erlässt eine Liste über den bei widerrechtlichem Erlegen von Wild dem Staat geschuldeten Schadenersatz.
+Das Departement Bau und Volkswirtschaft erlässt eine Liste über den bei
+widerrechtlichem Erlegen von Wild dem Staat geschuldeten Schadenersatz. *
 2
 
 Die Ansätze gelten auch für das Reissen von Wild durch wildernde Hunde.
@@ -581,17 +591,11 @@ die Wildhüterinnen und Wildhüter;
 die nebenamtlichen Jagdaufseherinnen und Jagdaufseher;
 die Kantonspolizei.
 
-9
-
-526.21
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Den Jagdpolizeiorganen stehen die polizeilichen Befugnisse gemäss der
-Strafprozessordnung1) zu. Das Departement Sicherheit und Justiz erlässt die
-Pflichtenhefte.
+Strafprozessordnung1) zu. Das Departement Bau und Volkswirtschaft erlässt
+die Pflichtenhefte. *
 3
 
 Sie sind befugt, die grundsätzlich verbotenen Hilfsmittel2) anzuwenden.
@@ -605,11 +609,24 @@ Massnahmen
 Die Jagdpolizeiorgane stellen ohne Rücksicht auf die Strafbarkeit einer bestimmten Person vorläufig sicher:
 a)
 b)
-c)
-2
+1)
+2)
+
+10
 
 widerrechtlich eingefangene, gefangen gehaltene, erlegte, feilgebotene, erworbene, veräusserte oder transportierte Tiere;
 verbotene Waffen und Fanggeräte;
+
+bGS 321.1
+Vgl. Art. 1 eidg. Jagdverordnung (SR 922.01)
+
+Ausserrhodische Gesetzessammlung
+
+c)
+2
+
+526.21
+
 für ein Jagddelikt verwendete Waffen und Fanggeräte.
 
 Sie sorgen für eine artgerechte Haltung sichergestellter Tiere.
@@ -639,37 +656,11 @@ IV. Schutzmassnahmen
 Art. 31
 1
 
-Als kantonale Jagdbanngebiete und Vogelreservate3) gelten:
-
-a)
-1)
-2)
-3)
-
-10
-
-Kantonale Jagdbanngebiete und Vogelreservate
-
 der Gübsenpark in Herisau;
-
-bGS 321.1
-Vgl. Art. 1 eidg. Jagdverordnung (SR 922.01)
-Art. 11 eidg. Jagdgesetz (SR 922.0)
-
-(4.)
-
-Ausserrhodische Gesetzessammlung
-
-b)
-c)
-
 der Saumweiher in Herisau;
 der Carl-Zürcher-Wald in Teufen.
 
 Art. 32
-1
-
-526.21
 
 Hege
 
@@ -681,7 +672,19 @@ c)
 d)
 e)
 f)
-g)
+1)
+
+Kantonale Jagdbanngebiete und Vogelreservate
+
+Als kantonale Jagdbanngebiete und Vogelreservate1) gelten:
+
+a)
+b)
+c)
+
+1
+
+(4.)
 
 Hegeabschüsse zur Gesunderhaltung des Wildbestandes;
 die Kurzhaltung von Raubzeug und Raubwild;
@@ -689,6 +692,16 @@ den Schutz des Wildes vor unnatürlichem Abgang;
 die Wildfütterung in Notzeiten;
 die Rettung von Rehkitzen vor dem Mähtod;
 die Äsungs- und Deckungsbeschaffung in Absprache mit den Grundeigentümerinnen und Grundeigentümern;
+
+Art. 11 eidg. Jagdgesetz (SR 922.0)
+
+11
+
+526.21
+g)
+
+Ausserrhodische Gesetzessammlung
+
 Massnahmen zur Verbesserung der Lebensräume (Biotop-Hege).
 
 2
@@ -725,21 +738,10 @@ Störungen des Lebensraumes
 
 Die Jagdpolizeiorgane wachen zusammen mit den Forstorganen über die
 Einhaltung der zum Schutze der Lebensräume des Wildes erlassenen Vorschriften.
-1)
-
-Vgl. Art. 10 Tierschutzverordnung (bGS 422.2)
-
-11
-
-526.21
-
-Ausserrhodische Gesetzessammlung
-
 2
 
-Das Oberforstamt, die Jagdverwaltung und die Fachstelle für Natur- und
-Landschaftsschutz erlassen gemeinsame Richtlinien über das Behandeln
-und Beurteilen von Gesuchen um Bewilligung störender Veranstaltungen1).
+Störende Veranstaltungen bedürfen einer Bewilligung nach Art. 8 der
+kantonalen Waldverordnung2). *
 3
 
 Weidzäune für Vieh dürfen den Wildwechsel nicht übermässig beeinträchtigen. Flexible Maschenzäune sind nach dem Abweiden der Wiesfläche innert
@@ -750,18 +752,31 @@ Wildruhezonen; Förderung der Lebensräume
 
 1
 
-Das Departement Volks- und Landwirtschaft unterbreitet dem Regierungsrat nach Absprache mit den betroffenen Amtsstellen Vorschläge für die Ausscheidung von Wildruhezonen.
+Das Departement Bau und Volkswirtschaft unterbreitet dem Regierungsrat
+nach Absprache mit den betroffenen Amtsstellen Vorschläge für die Ausscheidung von Wildruhezonen. *
 2
 
 Es koordiniert Massnahmen für den Schutz, die Vernetzung und die Verbesserung der Lebensräume von Wildtieren.
+1)
+2)
+
+12
+
+Vgl. Art. 10 Tierschutzverordnung (bGS 422.2)
+(bGS 931.11)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 38
+
+526.21
 
 Wildgerechte Waldbewirtschaftung
 
 1
 
 Bei der Pflege und Nutzung des Waldes ist neben der Einhaltung der
-Grundsätze von Art. 16 des kantonalen Waldgesetzes2) auch auf eine wildgerechte Waldbewirtschaftung mit hinreichenden Äsungs- und Deckungsmöglichkeiten für freilebende Wildtiere zu achten.
+Grundsätze von Art. 16 des kantonalen Waldgesetzes 1) auch auf eine wildgerechte Waldbewirtschaftung mit hinreichenden Äsungs- und Deckungsmöglichkeiten für freilebende Wildtiere zu achten.
 Art. 39
 
 Wildschaden
@@ -773,37 +788,23 @@ Der Forstdienst trifft in Zusammenarbeit mit den Jagdorganen geeignete
 Massnahmen zur Verhütung von Wildschaden.
 2
 
-Das Oberforstamt entscheidet über Gesuche zur Unterstützung von Massnahmen Dritter.
+Das Amt für Raum und Wald entscheidet über Gesuche zur Unterstützung
+von Massnahmen Dritter. *
 Art. 40
 
 b) Entschädigung
 
 1
 
-Gesuche um Entschädigung von Wildschaden sind zuhanden der Wildschadenkommission beim Oberforstamt einzureichen.
-
-1)
-
-2)
-
-12
-
-Vgl. Art. 11 Abs. 2 Waldgesetz (bGS 931.1) und Art. 8 Waldverordnung (bGS
-931.11)
-bGS 931.1
-
-Ausserrhodische Gesetzessammlung
-
+Gesuche um Entschädigung von Wildschaden sind zuhanden der Wildschadenkommission beim Amt für Raum und Wald einzureichen. *
 Art. 41
-
-526.21
 
 Erlaubte Selbsthilfe
 a) Grundsatz
 
 1
 
-Ausserhalb der Schonzeiten1) dürfen Dachse, Füchse, Marder, Sperlinge,
+Ausserhalb der Schonzeiten2) dürfen Dachse, Füchse, Marder, Sperlinge,
 Krähen und Elstern erlegt werden, wenn sie Privateigentum beschädigen
 oder unmittelbar bedrohen.
 2
@@ -818,7 +819,19 @@ Die oder der Jagdberechtigte, welche oder welcher zur Selbsthilfe beigezogen wir
 oder der Jagdverwaltung.
 Art. 42
 
+1)
+2)
+
 b) Ausübung
+
+bGS 931.1
+Vgl. Art. 5 eidg. Jagdgesetz (SR 922.0)
+
+13
+
+526.21
+
+Ausserrhodische Gesetzessammlung
 
 1
 
@@ -838,32 +851,20 @@ c) Mittel
 
 1
 
-Zum Abschuss von Dachs, Fuchs und Marder dürfen nur Schrotflinten,
-zum Abschuss von Sperlingen, Krähen und Elstern auch Flobertwaffen verwendet werden.
+Zum Abschuss von Dachs, Fuchs und Marder dürfen nur Schrotflinten, zum
+Abschuss von Sperlingen, Krähen und Elstern auch Flobertwaffen verwendet werden.
 2
 
 Die Verwendung von Kastenfallen ist zulässig. Sie sind täglich zu
 kontrollieren.
 3
 
-Die Anwendung der für die Jagd verbotenen Hilfsmittel2) ist untersagt.
+Die Anwendung der für die Jagd verbotenen Hilfsmittel1) ist untersagt.
 
 4
 
 Das Beködern von Kastenfallen ist im Rahmen der Selbsthilfe gegen Marder gestattet. Andere Beköderungen sind verboten.
-
-1)
-2)
-
-Vgl. Art. 5 eidg. Jagdgesetz (SR 922.0)
-Art. 2 eidg. Jagdverordnung (SR 922.01)
-
-13
-
-526.21
 Art. 44
-
-Ausserrhodische Gesetzessammlung
 
 d) Meldepflicht
 
@@ -880,13 +881,25 @@ Fähigkeitsausweis
 
 1
 
-Das Departement Sicherheit und Justiz gibt Fähigkeitsausweise für Jägerinnen und Jäger ab. Die Erteilung des Fähigkeitsausweises setzt eine erfolgreich bestandene Prüfung voraus.
+Das Departement Bau und Volkswirtschaft gibt Fähigkeitsausweise für Jägerinnen und Jäger ab. Die Erteilung des Fähigkeitsausweises setzt eine erfolgreich bestandene Prüfung voraus. *
 2
 
-Das Departement Sicherheit und Justiz kann ausserkantonale oder im angrenzenden Ausland erworbene Fähigkeitsausweise ganz oder teilweise anerkennen.
+Das Departement Bau und Volkswirtschaft kann ausserkantonale oder im
+angrenzenden Ausland erworbene Fähigkeitsausweise ganz oder teilweise
+anerkennen. *
 Art. 46
 
+1)
+
+14
+
 Jagdprüfungskommission
+
+Art. 2 eidg. Jagdverordnung (SR 922.01)
+
+Ausserrhodische Gesetzessammlung
+
+526.21
 
 1
 
@@ -894,7 +907,7 @@ Das Präsidium der Jagdprüfungskommission wird durch die Vorsteherin
 oder den Vorsteher der Jagdverwaltung ausgeübt.
 2
 
-Die Jagdprüfungskommission hat in voller Besetzung zu tagen. Das Departement Sicherheit und Justiz ernennt nötigenfalls Ersatzmitglieder für einzelne Prüfungen.
+Die Jagdprüfungskommission hat in voller Besetzung zu tagen. Das Departement Bau und Volkswirtschaft ernennt nötigenfalls Ersatzmitglieder für einzelne Prüfungen. *
 3
 
 Die Mitglieder der Jagdprüfungskommission treten bei Befangenheit in den
@@ -916,22 +929,12 @@ b)
 c)
 d)
 
-1)
-
-14
-
 den Entscheid über die Zulassung zur Prüfung;
 die Festlegung der Prüfungstermine;
 die Protokollierung der Sitzungen der Prüfungskommission;
 die Aufbewahrung der Prüfungsdaten.
 
-Vgl. Art. 8 G über die Verwaltungsrechtspflege (bGS 143.1)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 48
-
-526.21
 
 Anmeldung und Zulassung
 
@@ -955,8 +958,18 @@ nur im Einverständnis mit der Jagdbehörde des Wohnsitzkantons zur Prüfung zug
 Personen, die inner- und ausserhalb des Kantons eine Eignungsprüfung
 nicht bestanden haben, können erst nach einer Wartefrist von einem Jahr zu
 einer neuen Prüfung antreten.
+
+1)
+
+Vgl. Art. 8 G über die Verwaltungsrechtspflege (bGS 143.1)
+
+15
+
+526.21
 Art. 49
 1
+
+Ausserrhodische Gesetzessammlung
 
 Prüfungsteile
 
@@ -964,8 +977,8 @@ Die Prüfung umfasst zwei Prüfungsteile.
 
 2
 
-Wer den ersten Prüfungsteil nicht vollständig besteht, wird zum zweiten
-Teil nicht zugelassen.
+Wer den ersten Prüfungsteil nicht vollständig besteht, wird zum zweiten Teil
+nicht zugelassen.
 Art. 50
 1
 
@@ -986,13 +999,7 @@ Er besteht aus einer Schiess- und einer Theorieprüfung.
 3
 
 Wer die Schiessprüfung nicht besteht, wird zur Theorieprüfung nicht zugelassen.
-
-15
-
-526.21
 Art. 51
-
-Ausserrhodische Gesetzessammlung
 
 b) Waffen und Munition
 
@@ -1020,14 +1027,20 @@ e) * Mindestpunktzahl: 42.
 
 Für den Schrotschuss gilt folgendes Programm:
 
-a) *
+a) * Scheibe: Dreiteilige Kipphasenanlage;
+
+16
+
+Ausserrhodische Gesetzessammlung
+
 b) *
 c) *
 d) *
 e) *
 f)
 
-Scheibe: Dreiteilige Kipphasenanlage;
+526.21
+
 Distanz: 35 Meter;
 Stellung: Stehend frei;
 Munition: 3,5 mm Schrotdurchmesser;
@@ -1047,23 +1060,16 @@ a)
 b) *
 c) *
 d) *
-16
-
-Zweiter Prüfungsteil
-
-Jagdgesetzgebung;
-Wildtierbiologie;
-Wildtierökologie;
-Wildtiermanagement;
-
-Ausserrhodische Gesetzessammlung
-
 e) *
 f) *
 g) *
 h) *
 2
 
+Jagdgesetzgebung;
+Wildtierbiologie;
+Wildtierökologie;
+Wildtiermanagement;
 Das jagdliche Handwerk;
 Wildbretverwertung;
 Jagdhunde;
@@ -1073,6 +1079,8 @@ Die Prüfung dauert mindestens zwei und höchstens sechs Stunden. *
 
 Art. 54
 1
+
+Zweiter Prüfungsteil
 
 Bewertung
 
@@ -1105,10 +1113,12 @@ schwach
 sehr schwach
 
 1
-
-2
+17
 
 526.21
+2
+
+Ausserrhodische Gesetzessammlung
 
 Zwischennoten sind zulässig.
 
@@ -1143,19 +1153,14 @@ Fr. 200.–.
 
 Die Prüfungsgebühr wird zurückerstattet, wenn die Anmeldung noch vor
 der Schiessprüfung zurückgezogen wird.
-17
-
-526.21
 Art. 57
-
-Ausserrhodische Gesetzessammlung
 
 Rechtsmittel
 
 1
 
 Gegen Entscheide der Jagdverwaltung über die Zulassung zur Prüfung
-steht der Rekurs an das Departement Sicherheit und Justiz offen.
+steht der Rekurs an das Departement Bau und Volkswirtschaft offen. *
 2
 
 Gegen Entscheide der Jagdprüfungskommission steht der Rekurs an den
@@ -1176,7 +1181,6 @@ zusammen mit dem Gesetz in Kraft.
 2
 
 Mit ihrem Inkrafttreten wird die Verordnung vom 1. März 1994 über den Fähigkeitsausweis für die Ausübung der Jagd1) aufgehoben.
-
 1)
 
 18
@@ -1214,6 +1218,18 @@ Beschluss
 20.08.2013
 20.08.2013
 20.08.2013
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
 
 Inkrafttreten
 18.10.2005
@@ -1241,6 +1257,18 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
 
 Element
 Art. 14 Abs. 2, f)
@@ -1268,6 +1296,18 @@ Art. 53 Abs. 2
 Art. 56 Abs. 1, a)
 Art. 56 Abs. 1, b)
 Art. 56 Abs. 1, c)
+Art. 17 Abs. 1
+Art. 27 Abs. 1
+Art. 28 Abs. 2
+Art. 37 Abs. 1
+Art. 45 Abs. 1
+Art. 45 Abs. 2
+Art. 46 Abs. 2
+Art. 57 Abs. 1
+Art. 16 Abs. 1
+Art. 36 Abs. 2
+Art. 39 Abs. 2
+Art. 40 Abs. 1
 
 Änderung
 geändert
@@ -1291,6 +1331,18 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1322,6 +1374,18 @@ Lf. Nr. / Abl.
 1259 / 2013, S. 932
 1259 / 2013, S. 932
 1259 / 2013, S. 932
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 
 19
 
@@ -1332,8 +1396,19 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 14 Abs. 2, f)
+Art. 16 Abs. 1
+Art. 17 Abs. 1
 Art. 21 Abs. 3
 Art. 21 Abs. 4
+Art. 27 Abs. 1
+Art. 28 Abs. 2
+Art. 36 Abs. 2
+Art. 37 Abs. 1
+Art. 39 Abs. 2
+Art. 40 Abs. 1
+Art. 45 Abs. 1
+Art. 45 Abs. 2
+Art. 46 Abs. 2
 Art. 50 Abs. 1, a)
 Art. 52 Abs. 1, a)
 Art. 52 Abs. 1, b)
@@ -1356,13 +1431,25 @@ Art. 53 Abs. 2
 Art. 56 Abs. 1, a)
 Art. 56 Abs. 1, b)
 Art. 56 Abs. 1, c)
+Art. 57 Abs. 1
 
 20
 
 Beschluss
 18.10.2005
+27.09.2016
+11.05.2015
 18.10.2005
 18.10.2005
+11.05.2015
+11.05.2015
+27.09.2016
+11.05.2015
+27.09.2016
+27.09.2016
+11.05.2015
+11.05.2015
+11.05.2015
 20.08.2013
 20.08.2013
 20.08.2013
@@ -1385,11 +1472,23 @@ Beschluss
 20.08.2013
 20.08.2013
 20.08.2013
+11.05.2015
 
 Inkrafttreten
 18.10.2005
+30.09.2016
+01.01.2016
 18.10.2005
 18.10.2005
+01.01.2016
+01.01.2016
+30.09.2016
+01.01.2016
+30.09.2016
+30.09.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1412,6 +1511,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2016
 
 Änderung
 geändert
@@ -1431,10 +1531,22 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1442,8 +1554,19 @@ geändert
 
 Lf. Nr. / Abl.
 924 / 2005, S. 968
+1321 / 2016, S. 1332
+1287 / 2015, S. 588
 924 / 2005, S. 968
 924 / 2005, S. 968
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 1259 / 2013, S. 932
 1259 / 2013, S. 932
 1259 / 2013, S. 932
@@ -1466,3 +1589,4 @@ Lf. Nr. / Abl.
 1259 / 2013, S. 932
 1259 / 2013, S. 932
 1259 / 2013, S. 932
+1287 / 2015, S. 588
