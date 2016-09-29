@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "222.215"
 title: "Verordnung zum Bundesgesetz vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/222.215/versions/980/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/222.215/versions/1121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2248"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 
-vom 25.03.1957 (Stand 01.01.2016)
+vom 25.03.1957 (Stand 30.09.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -23,11 +23,11 @@ verordnet:
 
 ###### Art. 1
 
-<sup>1</sup> Das Departement Bau und Volkswirtschaft sorgt in Verbindung mit dem kantonalen Arbeitsamt für die korrekte Erfüllung der Aufgaben, die den kantonalen Behörden im Zusammenhang mit der Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen überbunden sind. \*
+<sup>1</sup> Das Departement Volks- und Landwirtschaft sorgt in Verbindung mit dem Amt für Wirtschaft und Arbeit für die korrekte Erfüllung der Aufgaben, die den kantonalen Behörden im Zusammenhang mit der Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen überbunden sind. \*
 
 ###### Art. 2
 
-<sup>1</sup> Dem kantonalen Arbeitsamt obliegen insbesondere:
+<sup>1</sup> Dem Amt für Wirtschaft und Arbeit obliegen insbesondere: \*
 
 - 1. \* die Publikation der Anträge auf Allgemeinverbindlicherklärung im Sinne von Art. 9 Abs. 1 BG unter Festsetzung der Einsprachefrist im Einvernehmen mit dem Departement Bau und Volkswirtschaft ;
 - 2. die Einholung der Vernehmlassung der Vertragsparteien zu Einsprachen (Art. 10 Abs. 2 BG);
@@ -76,6 +76,8 @@ Lf. Nr. / Abl. aGS III/290
 | 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 1 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 2 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -83,6 +85,8 @@ Lf. Nr. / Abl. aGS III/290
 |---|---|---|---|---|
 | Erlass | 25.03.1957 | 25.03.1957 | Erstfassung | aGS III/290 |
 | Art. 1 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 1 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 2 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 2 Abs. 1, 1. | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
