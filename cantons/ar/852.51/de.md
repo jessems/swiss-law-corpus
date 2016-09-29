@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "852.51"
 title: "Verordnung zur Interkantonalen Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/852.51/versions/1069/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/852.51/versions/1137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2543"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Interkantonalen Vereinbarung für Soziale Einrichtungen
 
-vom 11.12.2007 (Stand 01.01.2016)
+vom 11.12.2007 (Stand 30.09.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -31,7 +31,7 @@ verordnet:
 
 ###### Art. 2 Verbindungsstelle
 
-<sup>1</sup> Das Amt für Soziale Einrichtungen des Departements Gesundheit und Soziales ist die Verbindungsstelle nach Art. 10 IVSE. \*
+<sup>1</sup> Das Amt für Soziales führt eine Verbindungsstelle nach Art. 10 IVSE. \*
 
 <sup>2</sup> Im Anwendungsbereich von Art. 1 Abs. 2 melden die Einrichtungen die Aufnahme von Personen der Verbindungsstelle.
 
@@ -100,7 +100,7 @@ verordnet:
   -  die Jugendanwaltschaft, soweit der Aufenthalt von ihr angeordnet worden ist;
   -  das Amt für Volksschule und Sport für Sonderschulen mit Internat, soweit der Aufenthalt von ihm angeordnet oder bewilligt worden ist;
   -  die betroffene Gemeinde, soweit der Aufenthalt aus kindes- oder erwachsenenschutzrechtlichen Gründen angeordnet ist;
-- b) im Bereich B gemäss IVSE (Einrichtungen für erwachsene Personen mit Behinderung) das Amt für Soziale Einrichtungen;
+- b) \* im Bereich B gemäss IVSE (Einrichtungen für erwachsene Personen mit Behinderung) das Amt für Soziales;
 - c) im Bereich C gemäss IVSE (Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich) die betreffende Gemeinde;
 - d) im Bereich D gemäss IVSE (Sonderschulen) das Amt für Volksschule und Sport, soweit der Aufenthalt von ihm angeordnet oder bewilligt worden ist.
 
@@ -194,6 +194,8 @@ Lf. Nr. / Abl. 1056
 | 11.05.2015 | 01.01.2016 | Art. 7 Abs. 1, a) | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 7 Abs. 1, b) | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 15 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 2 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 9 Abs. 1, b) | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -201,10 +203,12 @@ Lf. Nr. / Abl. 1056
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1056 |
 | Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 2 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 7 Abs. 1, a) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 7 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 9 Abs. 1, a), 3. | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
+| Art. 9 Abs. 1, b) | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 12 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
 | Art. 12 Abs. 3, a) | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
 | Art. 15 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
