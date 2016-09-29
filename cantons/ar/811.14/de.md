@@ -3,333 +3,172 @@ jurisdiction: "AR"
 number: "811.14"
 title: "Verordnung über die Heimaufsicht"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/9154/de"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.14/versions/1133/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2533"
-format: "pdf"
+format: "lexwork"
 ---
 
 811.14
 
-Verordnung
-über die Heimaufsicht
+Verordnung<br>über die Heimaufsicht
+
 (Heimverordnung)
-vom 11. Dezember 2007 (Stand 1. Januar 2012)
+
+vom 11.12.2007 (Stand 30.09.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 39 Abs. 4 der Verfassung des Kantons Appenzell A.Rh.
-vom
-30. April
-19951)
-sowie
-auf
-Art. 4 Abs. 1 lit. g,
-Art. 7 lit. b,
-Art. 8 Abs. 2 lit. e und Art. 48 des Gesundheitsgesetzes vom 25. November
-20072),
+
+gestützt auf Art. 39 Abs. 4 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995[^1] sowie auf Art. 4 Abs. 1 lit. g, Art. 7 lit. b, Art. 8 Abs. 2 lit. e und Art. 48 des Gesundheitsgesetzes vom 25. November 2007[^2],
+
 verordnet:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# (1.) I. Allgemeine Bestimmungen
 
-(1.)
+###### Art. 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Diese Verordnung findet auf alle unter Art. 48 ff. Gesundheitsgesetz fallenden privaten und öffentlichen Einrichtungen Anwendung, welche berufsmässig erwachsene Personen zur Pflege, Betreuung, Beobachtung oder Resozialisierung aufnehmen und ihnen Unterkunft und Verpflegung anbieten.
 
-1
+<sup>2</sup> Sie gilt namentlich für:
 
-Diese Verordnung findet auf alle unter Art. 48 ff. Gesundheitsgesetz fallenden privaten und öffentlichen Einrichtungen Anwendung, welche berufsmässig erwachsene Personen zur Pflege, Betreuung, Beobachtung oder Resozialisierung aufnehmen und ihnen Unterkunft und Verpflegung anbieten.
-2
+- a) Heime für erwachsene Behinderte;
+- b) Alters- und Pflegeheime;
+- c) Heime zur Betreuung sozial gefährdeter Erwachsener;
+- d) sozialtherapeutische Wohngemeinschaften für Erwachsene.
 
-Sie gilt namentlich für:
+<sup>3</sup> Vom Geltungsbereich ausgenommen sind:
 
-a)
-b)
-c)
-d)
-3
+- a) Spitäler;
+- b) Sonderschulheime;
+- c) Kinder- und Jugendheime, heilpädagogische Pflegefamilien und sozialtherapeutische Wohngemeinschaften für Kinder;
+- d) andere öffentliche Einrichtungen, soweit sie unter besonderer kantonaler Aufsicht stehen;
+- e) Institutionen, die der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption[^3] unterstehen.
 
-Heime für erwachsene Behinderte;
-Alters- und Pflegeheime;
-Heime zur Betreuung sozial gefährdeter Erwachsener;
-sozialtherapeutische Wohngemeinschaften für Erwachsene.
+###### Art. 2 Organe a) Amt für Soziales \*
 
-Vom Geltungsbereich ausgenommen sind:
+<sup>1</sup> Das Amt für Soziales \*
 
-a)
-b)
+- a) übt die gesundheitspolizeiliche Aufsicht über die Heime aus,
+- b) erteilt Bewilligungen zum Betrieb von Heimen und kann diese auch widerrufen.
 
-Spitäler;
-Sonderschulheime;
+###### Art. 3 \* …
 
-1)
+###### Art. 4 c) Fachstelle
 
-KV (bGS 111.1)
-bGS 811.1
-* vgl. Änderungstabelle am Schluss des Erlasses
-1063
-2)
+<sup>1</sup> Das Departement Gesundheit und Soziales führt eine Fachstelle für Heimaufsicht und -beratung. \*
 
-1
+<sup>2</sup> Die Fachstelle
 
-811.14
-c)
-d)
-e)
+- a) bietet den Heimen und den Institutionen fachliche Beratung an,
+- b) stellt den Kontakt zu den Heimleitungen und lokalen Kommissionen einerseits und den Gesundheitsbehörden andererseits sicher,
+- c) vermittelt bei Beschwerden,
+- d) besucht die Heime periodisch und beaufsichtigt sie,
+- e) beurteilt Baugesuche für die Neuerstellung, für den Umbau und für die Erweiterung von Heimen.
 
-Kinder- und Jugendheime, heilpädagogische Pflegefamilien und sozialtherapeutische Wohngemeinschaften für Kinder;
-andere öffentliche Einrichtungen, soweit sie unter besonderer kantonaler Aufsicht stehen;
-Institutionen, die der Verordnung über die Aufnahme von Kindern zur
-Pflege und zur Adoption1) unterstehen.
+<sup>3</sup> Die Beratung gemäss Abs. 2 lit. a erfolgt in der Regel gegen Entgelt; sie kann auch für Einrichtungen gemäss Art. 1 Abs. 3 in Anspruch genommen werden.
 
-Art. 2
-1
+<sup>4</sup> Den Angehörigen der Fachstelle ist Zutritt zu den zum Heimbetrieb gehörenden Räumen zu gewähren.
 
-Ausserrhodische Gesetzessammlung
+<sup>5</sup> Der Fachstelle ist Einsicht in die notwendigen Unterlagen zu gewähren. Sie kann mit allen beteiligten Personen und Stellen Gespräche führen.
 
-Organe
-a) Amt für Soziale Einrichtungen
+# (2.) II. Betriebsführung
 
-Das Amt für Soziale Einrichtungen
+###### Art. 5 Personelle Anforderungen
 
-a)
-b)
+<sup>1</sup> Die Leitung von Heimen darf nur Personen anvertraut werden, die sich zur einwandfreien Betriebsführung eignen.
 
-übt die gesundheitspolizeiliche Aufsicht über die Heime aus,
-erteilt Bewilligungen zum Betrieb von Heimen und kann diese auch widerrufen.
+<sup>2</sup> Anzahl und Qualifikation des Personals müssen in einem angemessenen Verhältnis zur Anzahl und zu den Bedürfnissen der Bewohnerinnen und Bewohner stehen; die fachgerechte Betreuung ist rund um die Uhr sicherzustellen.
 
-Art. 3 *
+<sup>3</sup> Die Institutionen sorgen für eine bedarfsgerechte Aus-, Weiter- und Fortbildung der Heimleitung und des Personals.
 
-…
+<sup>4</sup> Das Departement Gesundheit und Soziales kann im Einzelfall besondere Auflagen machen. \*
 
-Art. 4
+###### Art. 6 Sachliche Anforderungen
 
-c) Fachstelle
+<sup>1</sup> Anzahl, Grösse und Art der Räume und Einrichtungen müssen den Bedürfnissen der Bewohnerinnen und Bewohner entsprechen.
 
-1
+<sup>2</sup> Leitbild, Konzept und Dokumentation müssen den aktuellen Qualitätsstandards des jeweiligen Heimzwecks entsprechen.
 
-Das Departement Gesundheit führt eine Fachstelle für Heimaufsicht und
--beratung.
-2
+<sup>3</sup> Das Departement Gesundheit und Soziales kann im Einzelfall besondere Auflagen machen. \*
 
-Die Fachstelle
+###### Art. 7 Rechtsstellung der Bewohnerinnen und Bewohner
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Jedes Heim bestimmt die Rechte und Pflichten der Bewohnerinnen und Bewohner und hält sie schriftlich fest. Eine Tarifordnung regelt die Kosten und Leistungen des Angebotes.
 
-bietet den Heimen und den Institutionen fachliche Beratung an,
-stellt den Kontakt zu den Heimleitungen und lokalen Kommissionen einerseits und den Gesundheitsbehörden andererseits sicher,
-vermittelt bei Beschwerden,
-besucht die Heime periodisch und beaufsichtigt sie,
-beurteilt Baugesuche für die Neuerstellung, für den Umbau und für die
-Erweiterung von Heimen.
+<sup>2</sup> Bewohnerinnen und Bewohner haben das Recht,
 
-3
+- a) Einsicht in die sie betreffenden Unterlagen zu nehmen,
+- b) \* sich mit Beschwerden direkt an die Fachstelle oder an das Amt für Soziales zu wenden,
+- c) seelsorgerische und soziale Betreuung unter Beachtung der Privatsphäre in Anspruch zu nehmen.
 
-Die Beratung gemäss Abs. 2 lit. a erfolgt in der Regel gegen Entgelt; sie
-kann auch für Einrichtungen gemäss Art. 1 Abs. 3 in Anspruch genommen
-werden.
-4
+<sup>3</sup> Bewohnerinnen und Bewohner, ihnen nahestehende Personen und das Pflegepersonal haben das Recht, im Rahmen des Gesundheitsgesetzes den Ethikrat anzurufen[^4]. \*
 
-Den Angehörigen der Fachstelle ist Zutritt zu den zum Heimbetrieb gehörenden Räumen zu gewähren.
+<sup>4</sup> Zwangsbehandlungen und ähnliche Massnahmen sind nur unter den Voraussetzungen des Gesundheitsgesetzes zulässig[^5].
 
-1)
+###### Art. 8 Ärztliche Betreuung
 
-2
+<sup>1</sup> Die ärztliche Betreuung umfasst mindestens
 
-PAVO (SR 211.222.338)
+- a) die regelmässige Beratung der Heimleitung durch eine Ärztin oder einen Arzt,
+- b) die Sicherstellung des Notfalldienstes.
 
-Ausserrhodische Gesetzessammlung
+<sup>2</sup> Die freie Arztwahl bleibt gewährleistet.
 
-811.14
+###### Art. 9 Ferien- und Entlastungsplätze[^6]
 
-5
+<sup>1</sup> Der Kanton trägt 20 % der ausgewiesenen Kosten für Bereitstellung und Betrieb von Ferien- und Entlastungsplätzen für Pflegebedürftige, die nicht in der Lage sind, das Leben ohne tägliche Mithilfe von Dritten selber zu bestreiten.
 
-Der Fachstelle ist Einsicht in die notwendigen Unterlagen zu gewähren. Sie
-kann mit allen beteiligten Personen und Stellen Gespräche führen.
+<sup>2</sup> Beiträge werden nur ausgerichtet, wenn
 
-II. Betriebsführung
-Art. 5
+- a) die Benutzerinnen und Benutzer mit höchstens 60 % der Kosten belastet werden,
+- b) die Plätze höchstens sechs Wochen pro Jahr von der gleichen Person belegt und während mindestens 250 Tagen pro Jahr bestimmungsgemäss benützt werden, andernfalls reduziert sich der Beitrag anteilsmässig,
+- c) \* die Beträge alljährlich mit den notwendigen Unterlagen beim Departement Gesundheit und Soziales geltend gemacht werden.
 
-(2.)
-
-Personelle Anforderungen
-
-1
-
-Die Leitung von Heimen darf nur Personen anvertraut werden, die sich zur
-einwandfreien Betriebsführung eignen.
-2
-
-Anzahl und Qualifikation des Personals müssen in einem angemessenen
-Verhältnis zur Anzahl und zu den Bedürfnissen der Bewohnerinnen und Bewohner stehen; die fachgerechte Betreuung ist rund um die Uhr sicherzustellen.
-3
-
-Die Institutionen sorgen für eine bedarfsgerechte Aus-, Weiter- und Fortbildung der Heimleitung und des Personals.
-4
-
-Das Departement Gesundheit kann im Einzelfall besondere Auflagen machen.
-Art. 6
-
-Sachliche Anforderungen
-
-1
-
-Anzahl, Grösse und Art der Räume und Einrichtungen müssen den Bedürfnissen der Bewohnerinnen und Bewohner entsprechen.
-2
-
-Leitbild, Konzept und Dokumentation müssen den aktuellen Qualitätsstandards des jeweiligen Heimzwecks entsprechen.
-3
-
-Das Departement Gesundheit kann im Einzelfall besondere Auflagen machen.
-Art. 7
-
-Rechtsstellung der Bewohnerinnen und Bewohner
-
-1
-
-Jedes Heim bestimmt die Rechte und Pflichten der Bewohnerinnen und
-Bewohner und hält sie schriftlich fest. Eine Tarifordnung regelt die Kosten
-und Leistungen des Angebotes.
-2
-
-Bewohnerinnen und Bewohner haben das Recht,
-
-a)
-b)
-
-Einsicht in die sie betreffenden Unterlagen zu nehmen,
-sich mit Beschwerden direkt an die Fachstelle oder an das Amt für Soziale Einrichtungen zu wenden,
-3
-
-811.14
-c)
-
-Ausserrhodische Gesetzessammlung
-
-seelsorgerische und soziale Betreuung unter Beachtung der Privatsphäre in Anspruch zu nehmen.
-
-3
-
-Bewohnerinnen und Bewohner, ihnen nahestehende Personen und das
-Pflegepersonal haben das Recht, im Rahmen des Gesundheitsgesetzes die
-Ethikkommission anzurufen1).
-4
-
-Zwangsbehandlungen und ähnliche Massnahmen sind nur unter den Voraussetzungen des Gesundheitsgesetzes zulässig2).
-Art. 8
-1
-
-Die ärztliche Betreuung umfasst mindestens
-
-a)
-b)
-2
-
-Ärztliche Betreuung
-
-die regelmässige Beratung der Heimleitung durch eine Ärztin oder
-einen Arzt,
-die Sicherstellung des Notfalldienstes.
-
-Die freie Arztwahl bleibt gewährleistet.
-
-Art. 9
-
-Ferien- und Entlastungsplätze3)
-
-1
-
-Der Kanton trägt 20 % der ausgewiesenen Kosten für Bereitstellung und
-Betrieb von Ferien- und Entlastungsplätzen für Pflegebedürftige, die nicht in
-der Lage sind, das Leben ohne tägliche Mithilfe von Dritten selber zu bestreiten.
-2
-
-Beiträge werden nur ausgerichtet, wenn
-
-a)
-b)
-
-c)
-
-die Benutzerinnen und Benutzer mit höchstens 60 % der Kosten belastet werden,
-die Plätze höchstens sechs Wochen pro Jahr von der gleichen Person
-belegt und während mindestens 250 Tagen pro Jahr bestimmungsgemäss benützt werden, andernfalls reduziert sich der Beitrag anteilsmässig,
-die Beträge alljährlich mit den notwendigen Unterlagen beim Departement Gesundheit geltend gemacht werden.
-
-3
-
-Das Departement Gesundheit legt im Rahmen der Planung die beitragsberechtigten Ferien- und Entlastungsplätze fest.
-
-1)
-2)
-3)
-
-4
-
-Art. 10 Gesundheitsgesetz
-Art. 29 Gesundheitsgesetz
-Vgl. Art. 3 Abs.1 Gesundheitsgesetz
-
-Ausserrhodische Gesetzessammlung
-
-III. Inkrafftreten
-
-811.14
-(3.)
-
-Art. 10
-1
-
-Die Verordnung tritt am 1. Januar 2008 in Kraft.
-
-5
-
-811.14
-
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-13.12.2011
-
-6
-
-Inkrafttreten
-01.01.2012
-
-Element
-Art. 3
-
-Änderung
-aufgehoben
-
-Lf. Nr. / Abl.
-1200 / 2011, S.
-1452
-
-Ausserrhodische Gesetzessammlung
-
-811.14
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 3
-
-Beschluss
-13.12.2011
-
-Inkrafttreten
-01.01.2012
-
-Änderung
-aufgehoben
-
-Lf. Nr. / Abl.
-1200 / 2011, S.
-1452
-
-7
+<sup>3</sup> Das Departement Gesundheit und Soziales legt im Rahmen der Planung die beitragsberechtigten Ferien- und Entlastungsplätze fest. \*
+
+# (3.) III. Inkrafftreten
+
+###### Art. 10
+
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2008 in Kraft.
+
+Lf. Nr. / Abl. 1063
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | 1063 |
+| 13.12.2011 | 01.01.2012 | Art. 3 | aufgehoben | 1200 / 2011, S. 1452 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 2, c) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 2 | Titel geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 2 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 7 Abs. 2, b) | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 7 Abs. 3 | geändert | 1321 / 2016, S. 1332 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1063 |
+| Art. 2 | 27.09.2016 | 30.09.2016 | Titel geändert | 1321 / 2016, S. 1332 |
+| Art. 2 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 3 | 13.12.2011 | 01.01.2012 | aufgehoben | 1200 / 2011, S. 1452 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 2, b) | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 7 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 9 Abs. 2, c) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+
+[^1]: KV (bGS 111.1)
+[^2]: bGS 811.1
+[^3]: PAVO (SR 211.222.338)
+[^4]: Art. 10 Gesundheitsgesetz
+[^5]: Art. 29 Gesundheitsgesetz
+[^6]: Vgl. Art. 3 Abs.1 Gesundheitsgesetz
