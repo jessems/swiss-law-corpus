@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "955.331"
 title: "Verordnung zum Spiel- und Lotteriegesetz vom 26. April 1981"
 lang: "de"
-version: "1996-06-17"
-source: "https://www.lexfind.ch/tolv/187144/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/6424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1715"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Spiel- und Lotteriegesetz vom 26. April
 1981
-vom 9. November 1981 (Stand 17. Juni 1996)
+vom 9. November 1981 (Stand 30. September 2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 6 des Gesetzes vom 26. April 1981 über das Spielen in öffentlichen Lokalen und das Lotteriewesen1),
@@ -58,7 +58,7 @@ Geldspielautomaten sind Spielautomaten, die einen Geld- oder Warengewinn in Auss
 
 Spiel- und Lotteriegesetz (bGS 955.33)
 * vgl. Änderungstabelle am Schluss des Erlasses
-392
+Lf. Nr. / Abl. 392
 
 1
 
@@ -68,8 +68,8 @@ Ausserrhodische Gesetzessammlung
 
 2
 
-Der zulässige Höchsteinsatz bei Geldspielautomaten beträgt einen Franken. Der Maximalgewinn darf das 25fache des Einsatzes nicht überschreiten. Der Regierungsrat kann weitergehende Vorschriften erlassen, soweit
-sie sich als Folge von technischen Neuerungen aufdrängen.
+Der zulässige Höchsteinsatz bei Geldspielautomaten beträgt einen Franken. Der Maximalgewinn darf das 25fache des Einsatzes nicht überschreiten. Der Regierungsrat kann weitergehende Vorschriften erlassen, soweit sie
+sich als Folge von technischen Neuerungen aufdrängen.
 3
 
 Geldspielautomaten dürfen nur in Wirtschaftsbetrieben aufgestellt werden.
@@ -176,9 +176,9 @@ Schliessung
 1
 
 Wird ein Spielsaal ohne Bewilligung oder sonstwie vorschriftswidrig betrieben oder führt er zu Ruhestörung oder zu einer Gefährdung der öffentlichen
-Ordnung, kann die Verwaltungspolizei die Schliessung verfügen. In einem
-solchen Fall kann die Bewilligung vorübergehend oder dauernd entzogen
-werden. *
+Ordnung, kann das Departement Inneres und Sicherheit die Schliessung
+verfügen. In einem solchen Fall kann die Bewilligung vorübergehend oder
+dauernd entzogen werden. *
 
 1)
 2)
@@ -202,7 +202,7 @@ Art. 11bis * Definition
 Als Kursaal gilt eine Unternehmung, welche von einer Gesellschaft betrieben wird, die als berufener Förderer der mit dem Fremdenverkehr verbundenen allgemeinen Interessen des Platzes oder seines engeren oder weiteren
 Umkreises anzusehen ist und die sich den Zweck setzt, für die Unterhaltung
 der Gäste zu sorgen und ihnen einen gesellschaftlichen Sammelpunkt zu
-bieten.1)
+bieten.3)
 2
 
 Der Regierungsrat kann im Einvernehmen mit der betreffenden Gemeinde
@@ -211,7 +211,8 @@ Betrieb des Boulespiels erteilen.
 Art. 11ter * Bewilligung
 1
 
-Der Regierungsrat erteilt unter dem Vorbehalt der bundesrätlichen Genehmigung maximal drei Bewilligungen zum Betrieb des Boulespiels in Kursälen. Die Bewilligungen werden ausschliesslich dem Verband Appenzellerland Tourismus AR erteilt.
+Der Regierungsrat erteilt unter dem Vorbehalt der bundesrätlichen Genehmigung maximal drei Bewilligungen zum Betrieb des Boulespiels in Kursälen. Die Bewilligungen werden ausschliesslich dem Verband Appenzellerland
+Tourismus AR erteilt.
 2
 
 Der Regierungsrat kann in Kursälen mit bewilligtem Boulespiel ausserdem
@@ -229,9 +230,9 @@ Kontrolle
 
 1
 
-Die Verwaltungspolizei überwacht den Spielbetrieb.
+Das Departement Inneres und Sicherheit überwacht den Spielbetrieb. *
 
-1)
+3)
 
 vgl. Art. 1 Abs. 2 der Verordnung über den Spielbetrieb in Kursälen (SR 935.53)
 
@@ -352,8 +353,7 @@ Art. 17 *
 Zuständigkeit
 
 Der Vollzug der Gesetzgebung über das öffentliche Spielwesen ist Sache
-der Verwaltungspolizei. Sie erteilt die erforderlichen Bewilligungen, erhebt
-die Gebühren und führt Kontrollen durch. *
+des Departements Inneres und Sicherheit. Es erteilt die erforderlichen Bewilligungen, erhebt die Gebühren und führt Kontrollen durch. *
 
 6
 
@@ -367,7 +367,8 @@ Gebühren
 
 1
 
-Die Verwaltungspolizei legt die Gebühren im Rahmen der folgenden Ansätze fest:
+Das Departement Inneres und Sicherheit legt die Gebühren im Rahmen
+der folgenden Ansätze fest: *
 a)
 b)
 
@@ -414,183 +415,120 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 18.06.1984
-
-Inkrafttreten
-18.06.1984
-
-Element
-Art. 3
-
-Änderung
-totalrevidiert
-
 16.03.1992
-
 16.03.1992
-
-Art. 8
-
-totalrevidiert
-
 16.03.1992
-
 16.03.1992
-
-Art. 9
-
-totalrevidiert
-
 16.03.1992
-
 16.03.1992
-
-Art. 13
-
-totalrevidiert
-
-16.03.1992
-
-16.03.1992
-
-Art. 14 Abs. 1
-
-geändert
-
-16.03.1992
-
-16.03.1992
-
-Art. 16
-
-totalrevidiert
-
-16.03.1992
-
-16.03.1992
-
-Art. 17
-
-totalrevidiert
-
 24.10.1994
-
-01.01.1995
-
-Art. 11 Abs. 1
-
-geändert
-
 24.10.1994
-
-01.01.1995
-
-Art. 17 Abs. 1
-
-geändert
-
 17.06.1996
-
 17.06.1996
-
-Titel 3bis.
-
-eingefügt
-
 17.06.1996
-
 17.06.1996
-
-Art. 11bis
-
-eingefügt
-
 17.06.1996
-
 17.06.1996
-
-Art. 11ter
-
-eingefügt
-
 17.06.1996
-
 17.06.1996
-
-Art. 11quater
-
-eingefügt
-
-17.06.1996
-
-17.06.1996
-
-Art. 11quinquies
-
-eingefügt
-
-sexies
-
-eingefügt
-
-17.06.1996
-
-17.06.1996
-
-Art. 11
-
-17.06.1996
-
-17.06.1996
-
-Art. 11septies
-
-eingefügt
-
-17.06.1996
-
-17.06.1996
-
-Art. 18 Abs. 3
-
-eingefügt
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
 
 8
 
+Inkrafttreten
+18.06.1984
+16.03.1992
+16.03.1992
+16.03.1992
+16.03.1992
+16.03.1992
+16.03.1992
+01.01.1995
+01.01.1995
+17.06.1996
+17.06.1996
+17.06.1996
+17.06.1996
+17.06.1996
+17.06.1996
+17.06.1996
+17.06.1996
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+
+Element
+Art. 3
+Art. 8
+Art. 9
+Art. 13
+Art. 14 Abs. 1
+Art. 16
+Art. 17
+Art. 11 Abs. 1
+Art. 17 Abs. 1
+Titel 3bis.
+Art. 11bis
+Art. 11ter
+Art. 11quater
+Art. 11quinquies
+Art. 11sexies
+Art. 11septies
+Art. 18 Abs. 3
+Art. 11 Abs. 1
+Art. 11quater Abs. 1
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+
+Änderung
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
 Lf. Nr. / Abl.
-151 / 1984, S.
-433
-391 / 1992, S.
-207
-391 / 1992, S.
-207
-391 / 1992, S.
-207
-391 / 1992, S.
-207
-391 / 1992, S.
-207
-391 / 1992, S.
-207
-543 / 1994, S.
-887
-543 / 1994, S.
-887
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-603 / 1996, S.
-544
+151 / 1984, S. 433
+391 / 1992, S. 207
+391 / 1992, S. 207
+391 / 1992, S. 207
+391 / 1992, S. 207
+391 / 1992, S. 207
+391 / 1992, S. 207
+543 / 1994, S. 887
+543 / 1994, S. 887
+603 / 1996, S. 544
+603 / 1996, S. 544
+603 / 1996, S. 544
+603 / 1996, S. 544
+603 / 1996, S. 544
+603 / 1996, S. 544
+603 / 1996, S. 544
+603 / 1996, S. 544
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
 
 Ausserrhodische Gesetzessammlung
 
@@ -599,180 +537,117 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 3
+Art. 8
+Art. 9
+Art. 11 Abs. 1
+Art. 11 Abs. 1
+Titel 3bis.
+Art. 11bis
+Art. 11ter
+Art. 11quater
+Art. 11quater Abs. 1
+Art. 11quinquies
+Art. 11sexies
+Art. 11septies
+Art. 13
+Art. 14 Abs. 1
+Art. 16
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 3
 
 Beschluss
 18.06.1984
+16.03.1992
+16.03.1992
+24.10.1994
+26.09.2016
+17.06.1996
+17.06.1996
+17.06.1996
+17.06.1996
+26.09.2016
+17.06.1996
+17.06.1996
+17.06.1996
+16.03.1992
+16.03.1992
+16.03.1992
+16.03.1992
+24.10.1994
+26.09.2016
+26.09.2016
+17.06.1996
 
 Inkrafttreten
 18.06.1984
+16.03.1992
+16.03.1992
+01.01.1995
+30.09.2016
+17.06.1996
+17.06.1996
+17.06.1996
+17.06.1996
+30.09.2016
+17.06.1996
+17.06.1996
+17.06.1996
+16.03.1992
+16.03.1992
+16.03.1992
+16.03.1992
+01.01.1995
+30.09.2016
+30.09.2016
+17.06.1996
 
 Änderung
 totalrevidiert
-
-Art. 8
-
-16.03.1992
-
-16.03.1992
-
 totalrevidiert
-
-Art. 9
-
-16.03.1992
-
-16.03.1992
-
 totalrevidiert
-
-Art. 11 Abs. 1
-
-24.10.1994
-
-01.01.1995
-
 geändert
-
-Titel 3bis.
-
-17.06.1996
-
-17.06.1996
-
-eingefügt
-
-Art. 11bis
-
-17.06.1996
-
-17.06.1996
-
-eingefügt
-
-ter
-
-17.06.1996
-
-17.06.1996
-
-eingefügt
-
-Art. 11quater
-
-17.06.1996
-
-17.06.1996
-
-eingefügt
-
-Art. 11quinquies
-
-17.06.1996
-
-17.06.1996
-
-eingefügt
-
-Art. 11sexies
-
-17.06.1996
-
-17.06.1996
-
-eingefügt
-
-Art. 11septies
-
-17.06.1996
-
-17.06.1996
-
-eingefügt
-
-Art. 13
-
-16.03.1992
-
-16.03.1992
-
-totalrevidiert
-
-Art. 14 Abs. 1
-
-16.03.1992
-
-16.03.1992
-
 geändert
-
-Art. 16
-
-16.03.1992
-
-16.03.1992
-
-totalrevidiert
-
-Art. 17
-
-16.03.1992
-
-16.03.1992
-
-totalrevidiert
-
-Art. 17 Abs. 1
-
-24.10.1994
-
-01.01.1995
-
-geändert
-
-Art. 18 Abs. 3
-
-17.06.1996
-
-17.06.1996
-
 eingefügt
-
-Art. 11
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
 
 Lf. Nr. / Abl.
-151 / 1984, S.
-433
-391 / 1992, S.
-207
-391 / 1992, S.
-207
-543 / 1994, S.
-887
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-603 / 1996, S.
-544
-391 / 1992, S.
-207
-391 / 1992, S.
-207
-391 / 1992, S.
-207
-391 / 1992, S.
-207
-543 / 1994, S.
-887
-603 / 1996, S.
-544
+151 / 1984, S. 433
+391 / 1992, S. 207
+391 / 1992, S. 207
+543 / 1994, S. 887
+1316 / 2016, S. 1296
+603 / 1996, S. 544
+603 / 1996, S. 544
+603 / 1996, S. 544
+603 / 1996, S. 544
+1316 / 2016, S. 1296
+603 / 1996, S. 544
+603 / 1996, S. 544
+603 / 1996, S. 544
+391 / 1992, S. 207
+391 / 1992, S. 207
+391 / 1992, S. 207
+391 / 1992, S. 207
+543 / 1994, S. 887
+1316 / 2016, S. 1296
+1316 / 2016, S. 1296
+603 / 1996, S. 544
 
 9
