@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.113"
 title: "Verordnung über die spitalexterne Kranken- und Gesundheitspflege"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/6912/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/6914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1910"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die spitalexterne Kranken- und
 Gesundheitspflege
 (Spitex-Verordnung)
-vom 11. Dezember 2007 (Stand 1. Januar 2016)
+vom 11. Dezember 2007 (Stand 30. September 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 39 Abs. 4 der Verfassung des Kantons Appenzell A.Rh. vom
@@ -95,9 +95,9 @@ Art. 3
 
 (2.)
 
-Amt für Soziale Einrichtungen
+Amt für Soziales *
 
-Das Amt für Soziale Einrichtungen
+Das Amt für Soziales *
 
 a)
 b)
@@ -123,8 +123,7 @@ Spitexaufsicht und -beratung
 
 1
 
-Das Amt für Soziale Einrichtungen führt eine Fachstelle für Spitexaufsicht
-und -beratung.
+Das Amt für Soziales führt eine Fachstelle für Spitexaufsicht und -beratung. *
 2
 
 Die Fachstelle
@@ -158,11 +157,11 @@ Die Aufgaben des Spitex Kantonalverbandes umfassen insbesondere:
 
 a)
 b)
-c)
+c) *
 
 die Spitex-Organisationen in administrativer, fachlicher und organisatorischer Hinsicht zu beraten und zu informieren;
 die Aus-, Fort- und Weiterbildung zu koordinieren;
-die Gesuche und Jahresrechnungen der Spitex-Organisationen zu prüfen und an das Amt für Soziale Einrichtungen weiterzuleiten.
+die Gesuche und Jahresrechnungen der Spitex-Organisationen zu prüfen und an das Amt für Soziales weiterzuleiten.
 
 Art. 7
 
@@ -311,7 +310,7 @@ Jahr bis Ende März beim Spitex Kantonalverband einzureichen. *
 2
 
 Der Spitex Kantonalverband prüft die Gesuche und leitet sie bis Ende Mai
-an die Gemeinden sowie an das Amt für Soziale Einrichtungen weiter.
+an die Gemeinden sowie an das Amt für Soziales weiter. *
 3
 
 Kanton und Gemeinden richten ihren Beitrag bis Ende August an die Spitex- Organisationen aus.
@@ -354,10 +353,10 @@ Die Beitragsgesuche sind bis jeweils 15. Oktober beim Spitex Kantonalverband ein
 2
 
 Dieser prüft die Gesuche und leitet die Unterlagen bis 15. November an
-das Amt für Soziale Einrichtungen weiter.
+das Amt für Soziales weiter. *
 3
 
-Das Amt für Soziale Einrichtungen bewilligt die Kantonsbeiträge im Rahmen des Voranschlages.
+Das Amt für Soziales bewilligt die Kantonsbeiträge im Rahmen des Voranschlages. *
 
 IV. Inkrafttreten
 Art. 14
@@ -378,18 +377,46 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
 
 Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
 
 Element
 Art. 7 Abs. 1
 Art. 10 Abs. 2, d)
 Art. 11 Abs. 1
+Art. 3
+Art. 3 Abs. 1
+Art. 5 Abs. 1
+Art. 6 Abs. 1, c)
+Art. 11 Abs. 2
+Art. 13 Abs. 2
+Art. 13 Abs. 3
 
 Änderung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -398,6 +425,13 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 
 7
 
@@ -407,28 +441,63 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 3
+Art. 3 Abs. 1
+Art. 5 Abs. 1
+Art. 6 Abs. 1, c)
 Art. 7 Abs. 1
 Art. 10 Abs. 2, d)
 Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 13 Abs. 2
+Art. 13 Abs. 3
 
 8
 
 Beschluss
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
+27.09.2016
+27.09.2016
 
 Inkrafttreten
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
+30.09.2016
+30.09.2016
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 
 Lf. Nr. / Abl.
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
