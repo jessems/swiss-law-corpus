@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.11"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2015-04-24"
-source: "https://www.lexfind.ch/tolv/7038/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/7043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1951"
 format: "pdf"
 ---
@@ -13,12 +13,10 @@ format: "pdf"
 
 Verordnung
 zum Gesundheitsgesetz
-vom 11. Dezember 2007 (Stand 24. April 2015)
+vom 11. Dezember 2007 (Stand 30. September 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-1)
-
-gestützt auf Art. 7 lit. b des Gesundheitsgesetzes vom 25. November 2007 ,
+gestützt auf Art. 7 lit. b des Gesundheitsgesetzes vom 25. November 20071),
 verordnet:
 
 I. Allgemeine Bestimmungen
@@ -30,26 +28,35 @@ Gegenstand
 
 1
 
-Diese Verordnung regelt die dem Departement Gesundheit und seinen
-2)
-Organen zugewiesenen Aufgaben.
+Diese Verordnung regelt die dem Departement Gesundheit und Soziales und seinen Organen zugewiesenen Aufgaben.2) *
 2
 
 Vorbehalten bleiben die in anderen Verordnungen zum Gesundheitsgesetz
-3)
-umschriebenen Bereiche.
-
+umschriebenen Bereiche.3)
 Art. 2 *
 
-1)
-
 …
+
+II. Die Organe des Departements Gesundheit und Soziales *
+Art. 3
+
+(2.)
+
+Gesundheitsrat4)
+
+1
+
+Der Gesundheitsrat besorgt die Geschäfte, die ihm durch die Gesetzgebung oder durch Beschluss des Regierungsrates oder des Departements
+Gesundheit und Soziales zugewiesen werden. *
+1)
 
 bGS 811.1
 Art. 39 lit. c Organisationsgesetz (bGS 142.12) und Art. 44 Abs. 4 Organisationsverordnung (bGS 142.121)
 3)
 Insbesondere V über die Gesundheitsfachpersonen (bGS 811.13) und V über den
 Betrieb des Spitalverbundes AR (Betriebsverordnung; bGS 812.111)
+4)
+Art. 9 Gesundheitsgesetz
 * vgl. Änderungstabelle am Schluss des Erlasses
 Lf. Nr. / Abl. 1061
 1
@@ -59,24 +66,10 @@ Lf. Nr. / Abl. 1061
 
 Ausserrhodische Gesetzessammlung
 
-II. Die Organe des Departements Gesundheit
-Art. 3
-
-(2.)
-
-1)
-
-Gesundheitsrat
-
-1
-
-Der Gesundheitsrat besorgt die Geschäfte, die ihm durch die Gesetzgebung oder durch Beschluss des Regierungsrates oder des Departements
-Gesundheit zugewiesen werden.
-
 2
 
-Er wird vom Departement Gesundheit einberufen, so oft dies notwendig ist.
-
+Er wird vom Departement Gesundheit und Soziales einberufen, so oft dies
+notwendig ist. *
 3
 
 Er tagt jährlich mindestens einmal.
@@ -101,57 +94,25 @@ bereitet den Gesundheitsbericht vor,
 erarbeitet die Grundlagen für die Gesundheitsplanung,
 koordiniert die Massnahmen auf dem Gebiet der Gesundheitsförderung und Prävention.
 
-Art. 6
-1
+Art. 6 *
 
-Amt für Lebensmittelkontrolle (AR/AI/GL/SH)
-
-Das Amt für Lebensmittelkontrolle hat insbesondere folgende Aufgaben: Es
-
-a)
-b)
-2
-
-Es führt das Kantonale Lebensmittelinspektorat.
-
-1)
-
-Art. 9 Gesundheitsgesetz
-LMG (SR 817.0)
-bGS 811.12
-
-2)
-3)
-
-2
-
-2)
-
-vollzieht das eidgenössische Lebensmittelgesetz ,
-3)
-vollzieht die Bäderverordnung .
-
-Ausserrhodische Gesetzessammlung
+…
 
 Art. 7
+
+Amt für Soziales *
+
 1
 
-811.11
-
-Amt für Soziale Einrichtungen
-
-Das Amt für Soziale Einrichtungen hat insbesondere folgende Aufgaben: Es
+Das Amt für Soziales hat insbesondere folgende Aufgaben: Es *
 
 a)
 
 vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich
-der Sozialen Einrichtungen, insbesondere der Heime gemäss Heim1)
-verordnung ,
+der Sozialen Einrichtungen, insbesondere der Heime gemäss Heimverordnung1),
 b) * …
 c)
-
 entscheidet bei Beschwerden.
-
 Art. 8
 
 Kantonsärztlicher Dienst
@@ -161,53 +122,44 @@ Kantonsärztlicher Dienst
 Dem kantonsärztlichen Dienst obliegen insbesondere die folgenden Aufgaben: Er
 a)
 b)
+
+1)
+2)
+
+2
+
+ist zuständig für das Kostengutsprachewesen gemäss
+Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung2),
+übt die Aufsicht über den schulärztlichen Dienst aus und organisiert
+diesen,
+
+bGS 811.113
+KVG (SR 832.10)
+
+Ausserrhodische Gesetzessammlung
+
 c)
 
 d)
 e)
 f)
 
-ist zuständig für das Kostengutsprachewesen gemäss
-2)
-Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung ,
-übt die Aufsicht über den schulärztlichen Dienst aus und organisiert
-diesen,
-ist im Rahmen der Substitutionsbehandlungen zuständig für die Erteilung von Bewilligungen und den Vollzug des Betäubungsmittelgeset3)
-zes ,
+ist im Rahmen der Substitutionsbehandlungen zuständig für die Erteilung von Bewilligungen und den Vollzug des Betäubungsmittelgesetzes2),
 vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich
-4)
-der ansteckenden Krankheiten (Epidemiengesetz ,),
+der ansteckenden Krankheiten (Epidemiengesetz3),),
 ist Mitglied des kantonalen Führungsstabes und koordiniert den Sanitätsdienst in ausserordentlichen Lagen,
 überwacht den Vollzug des legalisierten Schwangerschaftsabbruchs.
 
 Art. 9
 1
 
+811.11
+
 Veterinärdienst
 
 Dem Veterinärdienst obliegen insbesondere die folgenden Aufgaben: Er
 
 a)
-
-5)
-
-vollzieht das Lebensmittelgesetz in den Bereichen Tierhaltung, Primärproduktion Milch, Schlachtung und Teilen der Fleischproduktion,
-
-1)
-
-bGS 811.113
-KVG (SR 832.10)
-3)
-BetmG (SR 812.121)
-4)
-EpG (SR 818.101)
-5)
-LMG (SR 817.0)
-2)
-
-3
-
-811.11
 b)
 c)
 d)
@@ -216,24 +168,38 @@ e)
 
 f)
 
-Ausserrhodische Gesetzessammlung
-
-1)
-
-vollzieht das Landwirtschaftsgesetz im Bereich Primärproduktion
+vollzieht das Lebensmittelgesetz4) in den Bereichen Tierhaltung, Primärproduktion Milch, Schlachtung und Teilen der Fleischproduktion,
+vollzieht das Landwirtschaftsgesetz5) im Bereich Primärproduktion
 Milch,
-2)
-3)
-vollzieht das Heilmittelgesetz im Bereich Tierarzneimittel ,
+vollzieht das Heilmittelgesetz6) im Bereich Tierarzneimittel7),
 ist zuständig für die Erteilung der Berufsausübungsbewilligungen und
 die Überwachung der Praxen von Tierärztinnen und Tierärzten sowie
-4)
-von Tierheilpraktikerinnen und Tierheilpraktikern ,
+von Tierheilpraktikerinnen und Tierheilpraktikern8),
 erteilt Bewilligungen und überwacht bestehende Privatapotheken von
-Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und
-Tierheilpraktikern,
-erteilt Betriebsbewilligungen für weitere tierarzneimittelführende Betriebe, vorbehältlich der Zuständigkeit von Bundesstellen und der
-Fachstelle Gesundheitsfachpersonen und Heilmittelkontrolle.
+Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und Tierheilpraktikern,
+erteilt Betriebsbewilligungen für weitere tierarzneimittelführende Betriebe, vorbehältlich der Zuständigkeit von Bundesstellen und der Fachstelle Gesundheitsfachpersonen und Heilmittelkontrolle.
+
+2)
+
+BetmG (SR 812.121)
+EpG (SR 818.101)
+4)
+LMG (SR 817.0)
+5)
+LwG (SR 910.1)
+6)
+HMG (SR 812.21)
+7)
+Vgl. Tierarzneimittelverordnung (TAMV; SR 812.212.27)
+8)
+Vgl. Art. 16 V über die Gesundheitsfachpersonen (bGS 811.13)
+3)
+
+3
+
+811.11
+
+Ausserrhodische Gesetzessammlung
 
 Art. 10
 
@@ -252,62 +218,51 @@ d)
 
 e)
 f)
+g)
+h)
 
-1)
-
-sorgt für die Arzneimittelsicherheit und setzt die amtlichen und gesundheitspolizeilichen Belange gemäss eidgenössischer und kantonaler Gesetzgebung um,
+sorgt für die Arzneimittelsicherheit und setzt die amtlichen und gesundheitspolizeilichen Belange gemäss eidgenössischer und kantonaler
+Gesetzgebung um,
 erteilt Bewilligungen für Apotheken, Drogerien, Praxen, Blutlager in
 den Bereichen der Heilmittel und Zulassung von Spezialitäten in kleinen Mengen; sie erteilt und entzieht im Weiteren in ihrem Bereich
 Sonderbewilligungen für die Abgabe bzw. Anwendung von Heilmitteln,
 regelt die Zulassung von Hausspezialitäten in kleinen Mengen gemäss
-5)
-Art. 9 Abs. 2 Heilmittelgesetz ,
+Art. 9 Abs. 2 Heilmittelgesetz1),
 überwacht die Herstellung, den Vertrieb und die Inverkehrbringung von
 Arzneimitteln, Medizinprodukten, Blutlagern und Betäubungsmitteln,
 die der Arzneimittelgesetzgebung unterstellt sind,
 ist gemäss Art. 66 Abs. 3 HMG für Verwaltungsmassnahmen zuständig
 und ist mit dem Vollzug desselben nach Art. 58 betraut,
-6)
-vollzieht die Verordnung über die Gesundheitsfachpersonen in ihrem
+vollzieht die Verordnung über die Gesundheitsfachpersonen2) in ihrem
 Bereich,
-
-LwG (SR 910.1)
-HMG (SR 812.21)
-Vgl. Tierarzneimittelverordnung (TAMV; SR 812.212.27)
-4)
-Vgl. Art. 16 V über die Gesundheitsfachpersonen (bGS 811.13)
-5)
-HMG (SR 812.21)
-6)
-bGS 811.13
-2)
-3)
-
-4
-
-811.11
-
-Ausserrhodische Gesetzessammlung
-
-g)
-h)
-
-1)
-
-vollzieht das Prüfungsreglement über die Heilpraktiker,
-2)
-vollzieht das eidgenössische Medizinalberufegesetz .
+vollzieht das Prüfungsreglement über die Heilpraktiker,3)
+vollzieht das eidgenössische Medizinalberufegesetz4).
 
 2
 
-Der Veterinärdienst ist für Betriebe zuständig, deren Sortiment überwiegend
-aus Tierarzneimitteln besteht.
-
+Der Veterinärdienst ist für Betriebe zuständig, deren Sortiment überwiegend aus Tierarzneimitteln besteht.
 3
 
-Das Departement bezeichnet eine zentrale Stelle für die Administration
-und Verwaltung der Dossiers aller Gesundheitsfachpersonen gemäss Gesundheitsgesetz.
+Das Departement bezeichnet eine zentrale Stelle für die Administration und
+Verwaltung der Dossiers aller Gesundheitsfachpersonen gemäss Gesundheitsgesetz.
+
+1)
+
+HMG (SR 812.21)
+bGS 811.13
+3)
+bGS 811.11.1
+4)
+MedBG (SR 811.11)
+2)
+
+4
+
+Ausserrhodische Gesetzessammlung
+
 Art. 11
+
+811.11
 
 Beratungsstelle für Suchtfragen
 
@@ -323,8 +278,7 @@ c)
 
 vollzieht die Aufgaben in den Bereichen Beratung, Früherkennung und
 Prävention gemäss Einführungsgesetz zum Bundesgesetz über die
-3)
-Betäubungsmittel ,
+Betäubungsmittel1),
 ist zuständig für die Beratung von Personen mit Alkoholproblemen und
 anderen substanzgebundenen und substanzungebundenen Suchtformen,
 koordiniert, plant, organisiert und begleitet Aktionen, Projekte, Veranstaltungen und Anlässe im Bereich Prävention und Gesundheitsförderung in Gemeinden, Schulen, Betrieben und Vereinen.
@@ -349,32 +303,28 @@ Heimaufsicht und -beratung
 
 1
 
-Die Aufgaben der Heimaufsicht und -beratung sind in der Heimverord4)
-nung festgelegt.
-
-1)
-
-bGS 811.11.1
-MedBG (SR 811.11)
-3)
-bGS 813.21
-4)
-bGS 811.113
-2)
-
-5
-
-811.11
+Die Aufgaben der Heimaufsicht und -beratung sind in der Heimverordnung2) festgelegt. *
 Art. 14
-
-Ausserrhodische Gesetzessammlung
 
 Spitexaufsicht und -beratung
 
 1
 
-Die Aufgaben der Spitexaufsicht und -beratung sind in der Spitex1)
-Verordnung festgelegt.
+Die Aufgaben der Spitexaufsicht und -beratung sind in der Spitex-Verordnung3) festgelegt.
+
+1)
+2)
+3)
+
+bGS 813.21
+bGS 811.14
+bGS 812.113
+
+5
+
+811.11
+
+Ausserrhodische Gesetzessammlung
 
 III. Leistungsvereinbarungen (Zuständigkeit und Inhalt)
 
@@ -383,11 +333,7 @@ III. Leistungsvereinbarungen (Zuständigkeit und Inhalt)
 Art. 15
 1
 
-2)
-
-3)
-
-Der Regierungsrat und das Departement Gesundheit können Leistungsaufträge erteilen.
+Der Regierungsrat1) und das Departement Gesundheit und Soziales 2) können Leistungsaufträge erteilen. *
 2
 
 Der Leistungsauftrag weist insbesondere die folgenden Merkmale auf: Er
@@ -410,7 +356,6 @@ o)
 
 1)
 2)
-3)
 
 6
 
@@ -432,7 +377,6 @@ QM-Firma),
 bestimmt die Vertragsdauer,
 bestimmt den Gerichtsstand.
 
-bGS 812.113
 Vgl. Art. 7 lit. d Gesundheitsgesetz
 Vgl. Art. 8 Abs. 3 Gesundheitsgesetz
 
@@ -444,14 +388,11 @@ Art. 16
 811.11
 (4.)
 
-1)
-
-Bekämpfung des Suchtmittelmissbrauchs
+Bekämpfung des Suchtmittelmissbrauchs1)
 
 1
 
-Ausgenommen vom Werbeverbot gemäss Art. 16 Abs. 2 Gesundheitsgesetz
-sind insbesondere Logos auf:
+Ausgenommen vom Werbeverbot gemäss Art. 16 Abs. 2 Gesundheitsgesetz sind insbesondere Logos auf:
 a)
 b)
 c)
@@ -459,7 +400,6 @@ d)
 e)
 f)
 g)
-
 2
 
 Wirtshausschildern;
@@ -475,31 +415,24 @@ Der Regierungsrat kann weitere Ausnahmen bewilligen.
 3
 
 Bei Fest-, Kultur- und Sportanlässen auf Schularealen, die ausserhalb der
-Schulzeit stattfinden, können die Veranstaltenden abgegrenzte Raucherareale
-im Freien bezeichnen. *
+Schulzeit stattfinden, können die Veranstaltenden abgegrenzte Raucherareale im Freien bezeichnen. *
 Art. 17
 
-2)
-
-Schutz vor Passivrauchen
+Schutz vor Passivrauchen2)
 
 1
 
-Das kantonale Lebensmittelinspektorat prüft bei den ordentlichen Kontrollen
-von Gastgewerbebetrieben, die mit einem Raucherraum geführt werden, ob
-die Voraussetzungen an die Zulassung erfüllt sind. *
-
+Das kantonale Lebensmittelinspektorat prüft bei den ordentlichen Kontrollen von Gastgewerbebetrieben, die mit einem Raucherraum geführt werden,
+ob die Voraussetzungen an die Zulassung erfüllt sind. *
 2
 
 Stellt das kantonale Lebensmittelinspektorat Mängel fest, erstattet es der
 Gemeinde Meldung. *
 3
 
-Das Arbeitsinspektorat kontrolliert die übrigen Raucherräume auf Einhaltung
-der Vorschriften über die Passivraucherschutzgesetzgebung. Die Kontrolle der
-Raucherräume erfolgt nach Massgabe der Gesetzgebung über die Arbeit in
-Industrie, Gewerbe und Handel. *
-
+Das Arbeitsinspektorat kontrolliert die übrigen Raucherräume auf Einhaltung der Vorschriften über die Passivraucherschutzgesetzgebung. Die
+Kontrolle der Raucherräume erfolgt nach Massgabe der Gesetzgebung über
+die Arbeit in Industrie, Gewerbe und Handel. *
 4
 
 Stellt das Arbeitsinspektorat bei der Kontrolle Mängel fest, erstattet es der
@@ -526,10 +459,7 @@ Gesundheitsunterricht
 
 1
 
-Der Gesundheitsunterricht gemäss Art. 18 Gesundheitsgesetz umfasst
-namentlich den Unterricht über gesunde Ernährungs- und Lebensweise,
-Bewegung, natürliche Heilmethoden, psychische Gesundheit, Sexualkunde,
-Zahnhygiene sowie Ursachen und Folgen des Suchtmittelkonsums.
+Der Gesundheitsunterricht gemäss Art. 18 Gesundheitsgesetz umfasst namentlich den Unterricht über gesunde Ernährungs- und Lebensweise, Bewegung, natürliche Heilmethoden, psychische Gesundheit, Sexualkunde, Zahnhygiene sowie Ursachen und Folgen des Suchtmittelkonsums.
 
 IVa. Vergütung ärztlicher Todesbescheinigungen *
 
@@ -538,8 +468,7 @@ IVa. Vergütung ärztlicher Todesbescheinigungen *
 Art. 18a *
 1
 
-Das Departement Gesundheit vergütet Todesbescheinigungen von ambulant
-tätigen Ärztinnen und Ärzten mit Fr. 50.-.
+Das Departement Gesundheit und Soziales vergütet Todesbescheinigungen von ambulant tätigen Ärztinnen und Ärzten mit Fr. 50.-. *
 2
 
 Ärztinnen und Ärzte sind ambulant tätig, wenn sie
@@ -548,8 +477,7 @@ a)
 b)
 
 als Leistungserbringer nach Art. 36 des Bundesgesetzes über die
-1)
-Krankenversicherung zugelassen sind,
+Krankenversicherung1) zugelassen sind,
 in nach Art. 36a des Bundesgesetzes über die Krankenversicherung
 zugelassenen Einrichtungen arbeiten.
 
@@ -563,8 +491,7 @@ Frist
 1
 
 Gesuche gemäss Art. 68 Abs. 1 Gesundheitsgesetz sind bis spätestens
-31. Dezember 2012 an das Departement Gesundheit einzureichen.
-
+31. Dezember 2012 an das Departement Gesundheit und Soziales einzureichen. *
 Art. 20
 1
 
@@ -573,7 +500,6 @@ Inkrafttreten
 Die Verordnung tritt am 1. Januar 2008 in Kraft.
 
 Übergangsbestimmung der Änderung vom 13.04.2010 (lf. Nr. 1152): Raucherräume erfüllen die Anforderungen an die ausreichende Belüftung spätestens ab 1. Mai 2011.
-
 1)
 
 8
@@ -602,6 +528,17 @@ Beschluss
 21.10.2014
 21.04.2015
 21.04.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+27.09.2016
+27.09.2016
+27.09.2016
 
 Inkrafttreten
 01.05.2010
@@ -620,6 +557,17 @@ Inkrafttreten
 21.10.2014
 24.04.2015
 24.04.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+30.09.2016
+30.09.2016
+30.09.2016
 
 Element
 Art. 16 Abs. 3
@@ -638,6 +586,17 @@ Art. 7 Abs. 1, b)
 Art. 2
 Titel 4a.
 Art. 18a
+Art. 1 Abs. 1
+Titel 2.
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 13 Abs. 1
+Art. 15 Abs. 1
+Art. 18a Abs. 1
+Art. 19 Abs. 1
+Art. 6
+Art. 7
+Art. 7 Abs. 1
 
 Änderung
 eingefügt
@@ -656,6 +615,17 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
 
 Lf. Nr. / Abl.
 1146 / 2009, S. 1673
@@ -674,6 +644,17 @@ Lf. Nr. / Abl.
 1275 / 2014, S. 1116
 1286 / 2015, S. 492
 1286 / 2015, S. 492
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 
 9
 
@@ -683,9 +664,18 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 1 Abs. 1
 Art. 2
+Titel 2.
+Art. 3 Abs. 1
+Art. 3 Abs. 2
 Art. 4
+Art. 6
+Art. 7
+Art. 7 Abs. 1
 Art. 7 Abs. 1, b)
+Art. 13 Abs. 1
+Art. 15 Abs. 1
 Art. 16 Abs. 3
 Art. 17 Abs. 1
 Art. 17 Abs. 1
@@ -699,13 +689,24 @@ Art. 17 Abs. 5
 Art. 17 Abs. 5
 Titel 4a.
 Art. 18a
+Art. 18a Abs. 1
+Art. 19 Abs. 1
 
 10
 
 Beschluss
+11.05.2015
 21.10.2014
+11.05.2015
+11.05.2015
+11.05.2015
 13.12.2011
+27.09.2016
+27.09.2016
+27.09.2016
 13.12.2011
+11.05.2015
+11.05.2015
 15.12.2009
 15.12.2009
 13.04.2010
@@ -719,11 +720,22 @@ Beschluss
 13.04.2010
 21.04.2015
 21.04.2015
+11.05.2015
+11.05.2015
 
 Inkrafttreten
+01.01.2016
 21.10.2014
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+30.09.2016
+30.09.2016
+30.09.2016
 01.01.2012
+01.01.2016
+01.01.2016
 01.05.2010
 01.05.2010
 01.05.2010
@@ -737,11 +749,22 @@ Inkrafttreten
 01.05.2010
 24.04.2015
 24.04.2015
+01.01.2016
+01.01.2016
 
 Änderung
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
+Titel geändert
+geändert
 aufgehoben
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -755,11 +778,22 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
 
 Lf. Nr. / Abl.
+1287 / 2015, S. 588
 1275 / 2014, S. 1116
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 1200 / 2011, S. 1452
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 1200 / 2011, S. 1452
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 1146 / 2009, S. 1673
 1146 / 2009, S. 1673
 1152 / 2010, S. 430
@@ -773,3 +807,5 @@ Lf. Nr. / Abl.
 1152 / 2010, S. 430
 1286 / 2015, S. 492
 1286 / 2015, S. 492
+1287 / 2015, S. 588
+1287 / 2015, S. 588
