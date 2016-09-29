@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.14"
 title: "Verordnung über die Heimaufsicht"
 lang: "de"
-version: "2012-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.14/versions/581/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.14/versions/1133/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2533"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Heimaufsicht
 
 (Heimverordnung)
 
-vom 11.12.2007 (Stand 01.01.2012)
+vom 11.12.2007 (Stand 30.09.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -44,9 +44,9 @@ verordnet:
 - d) andere öffentliche Einrichtungen, soweit sie unter besonderer kantonaler Aufsicht stehen;
 - e) Institutionen, die der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption[^3] unterstehen.
 
-###### Art. 2 Organe a) Amt für Soziale Einrichtungen
+###### Art. 2 Organe a) Amt für Soziales \*
 
-<sup>1</sup> Das Amt für Soziale Einrichtungen
+<sup>1</sup> Das Amt für Soziales \*
 
 - a) übt die gesundheitspolizeiliche Aufsicht über die Heime aus,
 - b) erteilt Bewilligungen zum Betrieb von Heimen und kann diese auch widerrufen.
@@ -55,7 +55,7 @@ verordnet:
 
 ###### Art. 4 c) Fachstelle
 
-<sup>1</sup> Das Departement Gesundheit führt eine Fachstelle für Heimaufsicht und -beratung.
+<sup>1</sup> Das Departement Gesundheit und Soziales führt eine Fachstelle für Heimaufsicht und -beratung. \*
 
 <sup>2</sup> Die Fachstelle
 
@@ -81,7 +81,7 @@ verordnet:
 
 <sup>3</sup> Die Institutionen sorgen für eine bedarfsgerechte Aus-, Weiter- und Fortbildung der Heimleitung und des Personals.
 
-<sup>4</sup> Das Departement Gesundheit kann im Einzelfall besondere Auflagen machen.
+<sup>4</sup> Das Departement Gesundheit und Soziales kann im Einzelfall besondere Auflagen machen. \*
 
 ###### Art. 6 Sachliche Anforderungen
 
@@ -89,7 +89,7 @@ verordnet:
 
 <sup>2</sup> Leitbild, Konzept und Dokumentation müssen den aktuellen Qualitätsstandards des jeweiligen Heimzwecks entsprechen.
 
-<sup>3</sup> Das Departement Gesundheit kann im Einzelfall besondere Auflagen machen.
+<sup>3</sup> Das Departement Gesundheit und Soziales kann im Einzelfall besondere Auflagen machen. \*
 
 ###### Art. 7 Rechtsstellung der Bewohnerinnen und Bewohner
 
@@ -98,10 +98,10 @@ verordnet:
 <sup>2</sup> Bewohnerinnen und Bewohner haben das Recht,
 
 - a) Einsicht in die sie betreffenden Unterlagen zu nehmen,
-- b) sich mit Beschwerden direkt an die Fachstelle oder an das Amt für Soziale Einrichtungen zu wenden,
+- b) \* sich mit Beschwerden direkt an die Fachstelle oder an das Amt für Soziales zu wenden,
 - c) seelsorgerische und soziale Betreuung unter Beachtung der Privatsphäre in Anspruch zu nehmen.
 
-<sup>3</sup> Bewohnerinnen und Bewohner, ihnen nahestehende Personen und das Pflegepersonal haben das Recht, im Rahmen des Gesundheitsgesetzes die Ethikkommission anzurufen[^4].
+<sup>3</sup> Bewohnerinnen und Bewohner, ihnen nahestehende Personen und das Pflegepersonal haben das Recht, im Rahmen des Gesundheitsgesetzes den Ethikrat anzurufen[^4]. \*
 
 <sup>4</sup> Zwangsbehandlungen und ähnliche Massnahmen sind nur unter den Voraussetzungen des Gesundheitsgesetzes zulässig[^5].
 
@@ -122,9 +122,9 @@ verordnet:
 
 - a) die Benutzerinnen und Benutzer mit höchstens 60 % der Kosten belastet werden,
 - b) die Plätze höchstens sechs Wochen pro Jahr von der gleichen Person belegt und während mindestens 250 Tagen pro Jahr bestimmungsgemäss benützt werden, andernfalls reduziert sich der Beitrag anteilsmässig,
-- c) die Beträge alljährlich mit den notwendigen Unterlagen beim Departement Gesundheit geltend gemacht werden.
+- c) \* die Beträge alljährlich mit den notwendigen Unterlagen beim Departement Gesundheit und Soziales geltend gemacht werden.
 
-<sup>3</sup> Das Departement Gesundheit legt im Rahmen der Planung die beitragsberechtigten Ferien- und Entlastungsplätze fest.
+<sup>3</sup> Das Departement Gesundheit und Soziales legt im Rahmen der Planung die beitragsberechtigten Ferien- und Entlastungsplätze fest. \*
 
 # (3.) III. Inkrafftreten
 
@@ -140,13 +140,31 @@ Lf. Nr. / Abl. 1063
 |---|---|---|---|---|
 | 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | 1063 |
 | 13.12.2011 | 01.01.2012 | Art. 3 | aufgehoben | 1200 / 2011, S. 1452 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 2, c) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 2 | Titel geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 2 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 7 Abs. 2, b) | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 7 Abs. 3 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1063 |
+| Art. 2 | 27.09.2016 | 30.09.2016 | Titel geändert | 1321 / 2016, S. 1332 |
+| Art. 2 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 3 | 13.12.2011 | 01.01.2012 | aufgehoben | 1200 / 2011, S. 1452 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 2, b) | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 7 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 9 Abs. 2, c) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: KV (bGS 111.1)
 [^2]: bGS 811.1
