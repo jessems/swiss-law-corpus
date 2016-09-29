@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "852.61"
 title: "Verordnung zum Gesetz über die Kantonsbeiträge an Institutionen zur Förderung der Eingliederung von invaliden Personen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9212/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/9214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2547"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Gesetz über die Kantonsbeiträge an
 Institutionen zur Förderung der Eingliederung
 von invaliden Personen
-vom 18. Dezember 2007 (Stand 1. Januar 2016)
+vom 18. Dezember 2007 (Stand 30. September 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Gesetz über die Kantonsbeiträge an Institutionen zur Förderungder Eingliederung von invaliden Personen1),
@@ -23,21 +23,21 @@ verordnet:
 
 I. Anerkennung und Aufsicht
 Art. 1
+1
 
 (1.)
 
 Gesuche
 
-1
+Anerkennungsgesuche sind beim Amt für Soziales einzureichen. *
 
-Anerkennungsgesuche sind beim Amt für Soziale Einrichtungen einzureichen.
 2
 
 Das Gesuch hat alle notwendigen Unterlagen und Angaben zu enthalten.
 Massgebend sind die einschlägigen Kreisschreiben und zugehörige Erläuterungen des Bundesamtes für Sozialversicherungen (vgl. Anhang).
 3
 
-Das Amt für Soziale Einrichtungen ist, soweit es für die Beurteilung notwendig ist, befugt, weitere Unterlagen oder Angaben zu verlangen.
+Das Amt für Soziales ist, soweit es für die Beurteilung notwendig ist, befugt, weitere Unterlagen oder Angaben zu verlangen. *
 Art. 2
 
 Entscheid über Anerkennung und Entzug der Anerkennung
@@ -47,8 +47,12 @@ Entscheid über Anerkennung und Entzug der Anerkennung
 Über Anerkennungsgesuche entscheidet das Departement Gesundheit und
 Soziales. Die Anerkennung wird erteilt, wenn *
 a)
+b)
 
 eine Betriebsbewilligung vorliegt,
+die Voraussetzungen nach Art. 6 des Gesetzes und die einschlägigen
+Kreisschreiben und zugehörige Erläuterungen des Bundesamtes für
+Sozialversicherungen (vgl. Anhang) erfüllt sind,
 
 1)
 
@@ -59,16 +63,11 @@ Lf. Nr. / Abl. 1069
 1
 
 852.61
-b)
-
 c)
 d)
 
 Ausserrhodische Gesetzessammlung
 
-die Voraussetzungen nach Art. 6 des Gesetzes und die einschlägigen
-Kreisschreiben und zugehörige Erläuterungen des Bundesamtes für
-Sozialversicherungen (vgl. Anhang) erfüllt sind,
 Angebot und Konzept der Einrichtung einem ausgewiesenen quantitativen und qualitativen Bedarf des Kantons entsprechen,
 eine Leistungsvereinbarung (Art. 5) besteht.
 
@@ -93,12 +92,13 @@ Art. 3
 
 1
 
-Die Institutionen teilen dem Amt für Soziale Einrichtungen wesentliche Änderungen der Organisation oder der Tätigkeit, insbesondere die Erweiterung, Verlegung oder Einstellung des Betriebs, umgehend und möglichst im
-Voraus, mit.
+Die Institutionen teilen dem Amt für Soziales wesentliche Änderungen der
+Organisation oder der Tätigkeit, insbesondere die Erweiterung, Verlegung
+oder Einstellung des Betriebs, umgehend und möglichst im Voraus, mit. *
 2
 
 Besondere Vorkommnisse, wie schwere Unfälle oder strafbare Handlungen
-beziehungsweise der Verdacht darauf, sind dem Amt für Soziale Einrichtungen unverzüglich zu melden.
+beziehungsweise der Verdacht darauf, sind dem Amt für Soziales unverzüglich zu melden. *
 Art. 4
 
 Aufsicht
@@ -167,12 +167,11 @@ Bedingungen verbunden werden. *
 Mit den Bauarbeiten darf vor der Genehmigung nicht begonnen werden.
 
 Art. 8
+1
 
 Gesuch
 
-1
-
-Gesuche um Baubeiträge sind beim Amt für Soziale Einrichtungen einzureichen.
+Gesuche um Baubeiträge sind beim Amt für Soziales einzureichen. *
 
 3
 
@@ -186,7 +185,7 @@ Das Gesuch hat alle notwendigen Unterlagen und Angaben zu enthalten.
 Massgebend sind die einschlägigen Kreisschreiben und zugehörige Erläuterungen des Bundesamtes für Sozialversicherungen (vgl. Anhang).
 3
 
-Das Amt für Soziale Einrichtungen ist, soweit es für die Beurteilung notwendig ist, befugt, weitere Unterlagen oder Angaben zu verlangen.
+Das Amt für Soziales ist, soweit es für die Beurteilung notwendig ist, befugt, weitere Unterlagen oder Angaben zu verlangen. *
 Art. 9
 
 Prüfung und Entscheid
@@ -194,9 +193,9 @@ Prüfung und Entscheid
 1
 
 Das Departement Gesundheit und Soziales überprüft in Zusammenarbeit
-mit dem kantonalen Hochbauamt die eingereichten Angaben und Unterlagen
-und entscheidet gestützt auf das bauliche Gutachten des kantonalen
-Hochbauamtes über die Genehmigung. *
+mit dem Amt für Immobilien die eingereichten Angaben und Unterlagen und
+entscheidet gestützt auf das bauliche Gutachten des Amtes für Immobilien
+über die Genehmigung. *
 2
 
 Für die Beurteilung massgebend sind die einschlägigen Kreisschreiben
@@ -259,6 +258,13 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
 
 6
 
@@ -271,6 +277,13 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
 
 Element
 Art. 6 Abs. 1
@@ -281,8 +294,22 @@ Art. 5 Abs. 3
 Art. 7 Abs. 1
 Art. 9 Abs. 1
 Art. 10 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 8 Abs. 1
+Art. 8 Abs. 3
+Art. 9 Abs. 1
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -301,6 +328,13 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 
 Ausserrhodische Gesetzessammlung
 
@@ -308,33 +342,54 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 1 Abs. 1
+Art. 1 Abs. 3
 Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 2
 Art. 4 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 3
 Art. 6 Abs. 1
 Art. 7 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 3
+Art. 9 Abs. 1
 Art. 9 Abs. 1
 Art. 10 Abs. 1
 
 Beschluss
+27.09.2016
+27.09.2016
 11.05.2015
+27.09.2016
+27.09.2016
 11.05.2015
 11.05.2015
 11.05.2015
 23.06.2009
 11.05.2015
+27.09.2016
+27.09.2016
 11.05.2015
+27.09.2016
 11.05.2015
 
 Inkrafttreten
+30.09.2016
+30.09.2016
 01.01.2016
+30.09.2016
+30.09.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.07.2009
 01.01.2016
+30.09.2016
+30.09.2016
 01.01.2016
+30.09.2016
 01.01.2016
 
 Änderung
@@ -346,15 +401,29 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Lf. Nr. / Abl.
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1116 / 2009, S. 858
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
 1287 / 2015, S. 588
 
 7
