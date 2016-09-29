@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "122.24"
 title: "Verordnung des Kantonsrates zum Asylwesen"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/122.24/versions/964/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/122.24/versions/1650/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2505"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>des Kantonsrates zum Asylwesen
 
 (KR AsylVo)
 
-vom 24.09.2007 (Stand 01.01.2016)
+vom 24.09.2007 (Stand 30.09.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
-gestützt auf die Asylgesetzgebung des Bundes und auf das Gesetz vom 24. September 2006 über die öffentliche Sozialhilfe[^1],
+gestützt auf die Asylgesetzgebung des Bundes und auf das Gesetz vom 24. September 2007 über die öffentliche Sozialhilfe[^1],
 
 verordnet:
 
@@ -57,9 +57,9 @@ verordnet:
 
 <sup>3</sup> Das Departement Inneres und Sicherheit kann Weisungen über das Asylverfahren und über den Vollzug von Asylentscheiden erlassen. \*
 
-###### Art. 4 Betreuungsdienst und Amt für Ausländerfragen a) Allgemein
+###### Art. 4 Betreuungsdienst und Amt für Inneres a) Allgemein \*
 
-<sup>1</sup> Der Betreuungsdienst des Departements Gesundheit und Soziales sowie das Amt für Ausländerfragen des Departements Inneres und Sicherheit \*
+<sup>1</sup> Der Betreuungsdienst des Departements Gesundheit und Soziales sowie das Amt für Inneres des Departements Inneres und Sicherheit \*
 
 - a) sorgen in ihren Bereichen für den Verkehr mit den zuständigen Bundesämtern,
 - b) orientieren die betroffenen kantonalen Stellen und die Gemeinden über die Weisungen, Entscheide und Verfügungen der Bundesbehörden, und
@@ -76,9 +76,9 @@ verordnet:
 - e) ist zuständig für die kantonale Koordination im Bereich der Rückkehrhilfe und -beratung,
 - f) bestimmt für unbegleitete minderjährige Asylsuchende nach deren Zuweisung in den Kanton unverzüglich eine Vertrauensperson, welche deren Interessen im Asylverfahren bis zum Vollzug des Asylentscheides übernimmt.
 
-###### Art. 6 c) Amt für Ausländerfragen
+###### Art. 6 c) Amt für Inneres \*
 
-<sup>1</sup> Das Amt für Ausländerfragen
+<sup>1</sup> Das Amt für Inneres \*
 
 - a) ist Meldestelle für neu zugewiesene Asylpersonen,
 - b) sorgt soweit nötig für die Anhörung von Asylsuchenden,
@@ -89,7 +89,7 @@ verordnet:
 
 <sup>1</sup> Die Gemeinden leisten ihren Beitrag vor allem durch die Gewährung von Sozialhilfe und Betreuung zugunsten der ihnen zugewiesenen Asylpersonen sowie der vorläufig Aufgenommenen.
 
-<sup>2</sup> Vorbehalten bleiben weitere Leistungen aufgrund anderer gesetzlicher Vorschriften[^4].
+<sup>2</sup> Vorbehalten bleiben weitere Leistungen aufgrund anderer gesetzlicher Vorschriften.
 
 # (3.) III. Sozialhilfe und Betreuung
 
@@ -230,7 +230,7 @@ verordnet:
 
 <sup>1</sup> Der Regierungsrat kann Ausführungsbestimmungen erlassen.
 
-<sup>2</sup> Die Asylverordnung vom 16. November 1992 wird aufgehoben[^5].
+<sup>2</sup> Die Asylverordnung vom 16. November 1992 wird aufgehoben[^4].
 
 <sup>3</sup> Die Verordnung tritt am 1. Januar 2008 in Kraft.
 
@@ -249,6 +249,10 @@ Lf. Nr. / Abl. 996
 | 11.05.2015 | 01.01.2016 | Art. 11 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 12 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 16 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 4 | Titel geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 4 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 6 | Titel geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 6 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -258,7 +262,11 @@ Lf. Nr. / Abl. 996
 | Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 3 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 | 27.09.2016 | 30.09.2016 | Titel geändert | 1321 / 2016, S. 1332 |
 | Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 6 | 27.09.2016 | 30.09.2016 | Titel geändert | 1321 / 2016, S. 1332 |
+| Art. 6 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 11 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 12 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 16 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
@@ -267,5 +275,4 @@ Lf. Nr. / Abl. 996
 [^1]: bGS 851.1
 [^2]: Asylsuchende mit Ausweis N und Schutzbedürftige ohne Aufenthaltsbewilligung mit Ausweis S
 [^3]: Ausweis F
-[^4]: Gesetz über Schule und Bildung (bGS 411.0); Vormundschaftsrecht
-[^5]: bGS 122.24 (lf. Nr. 413)
+[^4]: bGS 122.24 (lf. Nr. 413)
