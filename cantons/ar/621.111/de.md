@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/939/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/1153/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (Steuerverordnung)
 
-vom 08.08.2000 (Stand 01.01.2016)
+vom 08.08.2000 (Stand 30.09.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -218,7 +218,7 @@ verordnet:
 
 ###### Art. 30c \* Vereinfachtes Abrechnungsverfahren (Art. 39b StG) \*
 
-<sup>1</sup> Sofern sich aus Art. 39a StG und aus den Bestimmungen dieses Artikels nichts anderes ergibt, gelten die Bestimmungen des StG und dieser Verordnung über die Quellensteuer sinngemäss auch im vereinfachten Abrechnungsverfahren.
+<sup>1</sup> Sofern sich aus Art. 39b StG und aus den Bestimmungen dieses Artikels nichts anderes ergibt, gelten die Bestimmungen des StG und dieser Verordnung über die Quellensteuer sinngemäss auch im vereinfachten Abrechnungsverfahren.
 
 <sup>2</sup> Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHV-Ausgleichskasse gemeldeten Bruttolohns erhoben.
 
@@ -464,7 +464,7 @@ verordnet:
 - a) die Einwohnerämter alle Veränderungen insbesondere im Einwohnerbestand, jeden Zu- und Wegzug sowie jede Adressänderung;
 - b) die Grundbuchämter jede Handänderung und Schätzung von Grundstücken;
 - c) das Handelsregisteramt jede Eintragung und Löschung im Handelsregister;
-- d) die Fremdenpolizei und das kantonale Amt für Industrie, Gewerbe und Arbeit alle Bewilligungen, die sie für die Ausübung einer Erwerbstätigkeit, deren Abgeltung dem Steuerbezug an der Quelle unterliegt, erteilen;
+- d) \* das Amt für Inneres und das Amt für Wirtschaft und Arbeit alle Bewilligungen, die sie für die Ausübung einer Erwerbstätigkeit, deren Abgeltung dem Steuerbezug an der Quelle unterliegt, erteilen;
 - e) alle Amtsstellen von Staat und Gemeinden alle Tatsachen, die Anlass für die Einleitung eines Nachsteuerverfahrens bilden können.
 
 ###### Art. 59 Akteneinsicht (Art. 157 Abs. 2 StG)
@@ -706,6 +706,7 @@ Lf. Nr. / Abl. 1125
 | 15.12.2015 | 01.01.2016 | Art. 60a | eingefügt | 1298 / 2015, S. 1475 |
 | 15.12.2015 | 01.01.2016 | Art. 67 Abs. 3 | eingefügt | 1298 / 2015, S. 1475 |
 | 15.12.2015 | 01.01.2016 | Art. 67a Abs. 1 | geändert | 1298 / 2015, S. 1475 |
+| 27.09.2016 | 30.09.2016 | Art. 58 Abs. 2, d) | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -787,6 +788,7 @@ Lf. Nr. / Abl. 1125
 | Art. 56 Abs. 2 | 08.12.2009 | 01.01.2010 | eingefügt | 1124 / 2009, S. 1638 |
 | Art. 57 | 08.12.2009 | 01.01.2010 | aufgehoben | 1124 / 2009, S. 1638 |
 | Art. 57a | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
+| Art. 58 Abs. 2, d) | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 60a | 15.12.2015 | 01.01.2016 | eingefügt | 1298 / 2015, S. 1475 |
 | Art. 62 | 19.12.2000 | 01.01.2001 | totalrevidiert | 744 / 2000, S. 952 |
 | Art. 63 | 21.12.2004 | 01.01.2005 | totalrevidiert | 895 / 2004, S. 1144 |
