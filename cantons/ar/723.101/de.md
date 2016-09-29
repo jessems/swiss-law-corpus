@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "723.101"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/9564/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/9566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2671"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Kantonale Geoinformationsverordnung
 (kGeoIV)
-vom 23. Oktober 2012 (Stand 1. November 2012)
+vom 23. Oktober 2012 (Stand 30. September 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das kantonale Geoinformationsgesetz vom 26. März 20121),
@@ -56,7 +56,7 @@ Die Qualität von Geodaten misst sich an den Kriterien: Vollständigkeit, logisc
 
 kGeoIG (bGS 723.1)
 * vgl. Änderungstabelle am Schluss des Erlasses
-1232 / 2012, S. 1212
+Lf. Nr. / Abl. 1232 / 2012, S. 1212
 
 1
 
@@ -73,32 +73,37 @@ GIS-Ausschuss
 
 1
 
-Der GIS-Ausschuss ist das Koordinationsorgan des Kantons und der Gemeinden im Bereich der Geoinformation. Er hat insbesondere folgende Aufgaben:
+Der GIS-Ausschuss ist das Koordinationsorgan des Kantons und der
+Gemeinden im Bereich der Geoinformation. Er hat insbesondere folgende
+Aufgaben:
 a)
 b)
 c)
 
-Planung und Koordination der Tätigkeiten des Kantons und der Gemeinden im Bereich der GDI und des GIS;
-Entwicklung von gemeinsamen Strategien des Kantons und der Gemeinden im Bereich der GDI und des GIS;
+Planung und Koordination der Tätigkeiten des Kantons und der
+Gemeinden im Bereich der GDI und des GIS;
+Entwicklung von gemeinsamen Strategien des Kantons und der
+Gemeinden im Bereich der GDI und des GIS;
 Mitwirkung bei der Entwicklung von technischen Normen.
 
 2
 
-Der GIS-Ausschuss setzt sich aus Vertretern des Kantons und der Gemeinden zusammen. Wird der Betrieb des GIS einem Unternehmen übertragen, nimmt dieses mit einer Vertreterin oder einem Vertreter Einsitz in den
+Der GIS-Ausschuss setzt sich aus Vertretern des Kantons und der
+Gemeinden zusammen. Wird der Betrieb des GIS einem Unternehmen übertragen, nimmt dieses mit einer Vertreterin oder einem Vertreter Einsitz in den
 Ausschuss.
 3
 
-Der Regierungsrat wählt die Mitglieder, wobei den Gemeinden für ihre Vertretung ein Vorschlagsrecht zusteht.
+Der Regierungsrat wählt die Mitglieder, wobei den Gemeinden für ihre Vertretung ein Vorschlagsrecht zusteht. Er bestimmt die Leitung des GIS-Ausschusses. *
 4
 
-Der GIS-Ausschuss steht unter der Leitung der Kantonsingenieurin oder
-des Kantonsingenieurs.
+…*
+
 Art. 4
 1
 
 GIS-Fachstelle
 
-Das kantonale Tiefbauamt ist GIS-Fachstelle.
+Das Amt für Raum und Wald führt eine GIS-Fachstelle. *
 
 2
 
@@ -695,8 +700,9 @@ Pauschale Abgeltung
 
 1
 
-Das Departement Bau und Umwelt ist zuständig für die Regelung der Modalitäten und der Bemessung der Ausgleichszahlungen mit dem Bund im
-Sinne von Art. 14 Abs. 3 des Geoinformationsgesetzes1).
+Das Departement Bau und Volkswirtschaft ist zuständig für die Regelung
+der Modalitäten und der Bemessung der Ausgleichszahlungen mit dem Bund
+im Sinne von Art. 14 Abs. 3 des Geoinformationsgesetzes1). *
 
 9. Abschnitt: Digitaler Leitungskataster
 Art. 35
@@ -777,6 +783,80 @@ Bereits erfasste und neue Hausanschlüsse sind Bestandteil des Leitungskatasters
 Die GIS-Fachstelle bestimmt die qualitativen und technischen Anforderungen.
 
 13
+
+723.101
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+27.09.2016
+27.09.2016
+27.09.2016
+
+14
+
+Inkrafttreten
+01.01.2016
+30.09.2016
+30.09.2016
+30.09.2016
+
+Element
+Art. 34 Abs. 1
+Art. 3 Abs. 3
+Art. 3 Abs. 4
+Art. 4 Abs. 1
+
+Änderung
+geändert
+geändert
+aufgehoben
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+
+Ausserrhodische Gesetzessammlung
+
+723.101
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 3 Abs. 3
+Art. 3 Abs. 4
+Art. 4 Abs. 1
+Art. 34 Abs. 1
+
+Beschluss
+27.09.2016
+27.09.2016
+27.09.2016
+11.05.2015
+
+Inkrafttreten
+30.09.2016
+30.09.2016
+30.09.2016
+01.01.2016
+
+Änderung
+geändert
+aufgehoben
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1287 / 2015, S. 588
+
+15
 
 kGeoIV
 
