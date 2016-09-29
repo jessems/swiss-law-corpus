@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.11"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2015-04-24"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.11/versions/906/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.11/versions/1132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1951"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesundheitsgesetz
 
-vom 11.12.2007 (Stand 24.04.2015)
+vom 11.12.2007 (Stand 30.09.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -25,19 +25,19 @@ verordnet:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt die dem Departement Gesundheit und seinen Organen zugewiesenen Aufgaben.[^2]
+<sup>1</sup> Diese Verordnung regelt die dem Departement Gesundheit und Soziales und seinen Organen zugewiesenen Aufgaben.[^2] \*
 
 <sup>2</sup> Vorbehalten bleiben die in anderen Verordnungen zum Gesundheitsgesetz umschriebenen Bereiche.[^3]
 
 ###### Art. 2 \* …
 
-# (2.) II. Die Organe des Departements Gesundheit
+# (2.) II. Die Organe des Departements Gesundheit und Soziales \*
 
 ###### Art. 3 Gesundheitsrat[^4]
 
-<sup>1</sup> Der Gesundheitsrat besorgt die Geschäfte, die ihm durch die Gesetzgebung oder durch Beschluss des Regierungsrates oder des Departements Gesundheit zugewiesen werden.
+<sup>1</sup> Der Gesundheitsrat besorgt die Geschäfte, die ihm durch die Gesetzgebung oder durch Beschluss des Regierungsrates oder des Departements Gesundheit und Soziales zugewiesen werden. \*
 
-<sup>2</sup> Er wird vom Departement Gesundheit einberufen, so oft dies notwendig ist.
+<sup>2</sup> Er wird vom Departement Gesundheit und Soziales einberufen, so oft dies notwendig ist. \*
 
 <sup>3</sup> Er tagt jährlich mindestens einmal.
 
@@ -51,20 +51,13 @@ verordnet:
 - b) erarbeitet die Grundlagen für die Gesundheitsplanung,
 - c) koordiniert die Massnahmen auf dem Gebiet der Gesundheitsförderung und Prävention.
 
-###### Art. 6 Amt für Lebensmittelkontrolle (AR/AI/GL/SH)
+###### Art. 6 \* …
 
-<sup>1</sup> Das Amt für Lebensmittelkontrolle hat insbesondere folgende Aufgaben: Es
+###### Art. 7 Amt für Soziales \*
 
-- a) vollzieht das eidgenössische Lebensmittelgesetz[^5],
-- b) vollzieht die Bäderverordnung[^6].
+<sup>1</sup> Das Amt für Soziales hat insbesondere folgende Aufgaben: Es \*
 
-<sup>2</sup> Es führt das Kantonale Lebensmittelinspektorat.
-
-###### Art. 7 Amt für Soziale Einrichtungen
-
-<sup>1</sup> Das Amt für Soziale Einrichtungen hat insbesondere folgende Aufgaben: Es
-
-- a) vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich der Sozialen Einrichtungen, insbesondere der Heime gemäss Heimverordnung[^7],
+- a) vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich der Sozialen Einrichtungen, insbesondere der Heime gemäss Heimverordnung[^5],
 - b) \* …
 - c) entscheidet bei Beschwerden.
 
@@ -72,10 +65,10 @@ verordnet:
 
 <sup>1</sup> Dem kantonsärztlichen Dienst obliegen insbesondere die folgenden Aufgaben: Er
 
-- a) ist zuständig für das Kostengutsprachewesen gemäss Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung[^8],
+- a) ist zuständig für das Kostengutsprachewesen gemäss Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung[^6],
 - b) übt die Aufsicht über den schulärztlichen Dienst aus und organisiert diesen,
-- c) ist im Rahmen der Substitutionsbehandlungen zuständig für die Erteilung von Bewilligungen und den Vollzug des Betäubungsmittelgesetzes[^9],
-- d) vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich der ansteckenden Krankheiten (Epidemiengesetz[^10],),
+- c) ist im Rahmen der Substitutionsbehandlungen zuständig für die Erteilung von Bewilligungen und den Vollzug des Betäubungsmittelgesetzes[^7],
+- d) vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich der ansteckenden Krankheiten (Epidemiengesetz[^8],),
 - e) ist Mitglied des kantonalen Führungsstabes und koordiniert den Sanitätsdienst in ausserordentlichen Lagen,
 - f) überwacht den Vollzug des legalisierten Schwangerschaftsabbruchs.
 
@@ -83,10 +76,10 @@ verordnet:
 
 <sup>1</sup> Dem Veterinärdienst obliegen insbesondere die folgenden Aufgaben: Er
 
-- a) vollzieht das Lebensmittelgesetz[^11] in den Bereichen Tierhaltung, Primärproduktion Milch, Schlachtung und Teilen der Fleischproduktion,
-- b) vollzieht das Landwirtschaftsgesetz[^12] im Bereich Primärproduktion Milch,
-- c) vollzieht das Heilmittelgesetz[^13] im Bereich Tierarzneimittel[^14],
-- d) ist zuständig für die Erteilung der Berufsausübungsbewilligungen und die Überwachung der Praxen von Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und Tierheilpraktikern[^15],
+- a) vollzieht das Lebensmittelgesetz[^9] in den Bereichen Tierhaltung, Primärproduktion Milch, Schlachtung und Teilen der Fleischproduktion,
+- b) vollzieht das Landwirtschaftsgesetz[^10] im Bereich Primärproduktion Milch,
+- c) vollzieht das Heilmittelgesetz[^11] im Bereich Tierarzneimittel[^12],
+- d) ist zuständig für die Erteilung der Berufsausübungsbewilligungen und die Überwachung der Praxen von Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und Tierheilpraktikern[^13],
 - e) erteilt Bewilligungen und überwacht bestehende Privatapotheken von Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und Tierheilpraktikern,
 - f) erteilt Betriebsbewilligungen für weitere tierarzneimittelführende Betriebe, vorbehältlich der Zuständigkeit von Bundesstellen und der Fachstelle Gesundheitsfachpersonen und Heilmittelkontrolle.
 
@@ -96,12 +89,12 @@ verordnet:
 
 - a) sorgt für die Arzneimittelsicherheit und setzt die amtlichen und gesundheitspolizeilichen Belange gemäss eidgenössischer und kantonaler Gesetzgebung um,
 - b) erteilt Bewilligungen für Apotheken, Drogerien, Praxen, Blutlager in den Bereichen der Heilmittel und Zulassung von Spezialitäten in kleinen Mengen; sie erteilt und entzieht im Weiteren in ihrem Bereich Sonderbewilligungen für die Abgabe bzw. Anwendung von Heilmitteln,
-- c) regelt die Zulassung von Hausspezialitäten in kleinen Mengen gemäss Art. 9 Abs. 2 Heilmittelgesetz[^16],
+- c) regelt die Zulassung von Hausspezialitäten in kleinen Mengen gemäss Art. 9 Abs. 2 Heilmittelgesetz[^14],
 - d) überwacht die Herstellung, den Vertrieb und die Inverkehrbringung von Arzneimitteln, Medizinprodukten, Blutlagern und Betäubungsmitteln, die der Arzneimittelgesetzgebung unterstellt sind,
 - e) ist gemäss Art. 66 Abs. 3 HMG für Verwaltungsmassnahmen zuständig und ist mit dem Vollzug desselben nach Art. 58 betraut,
-- f) vollzieht die Verordnung über die Gesundheitsfachpersonen[^17] in ihrem Bereich,
-- g) vollzieht das Prüfungsreglement über die Heilpraktiker,[^18]
-- h) vollzieht das eidgenössische Medizinalberufegesetz[^19].
+- f) vollzieht die Verordnung über die Gesundheitsfachpersonen[^15] in ihrem Bereich,
+- g) vollzieht das Prüfungsreglement über die Heilpraktiker,[^16]
+- h) vollzieht das eidgenössische Medizinalberufegesetz[^17].
 
 <sup>2</sup> Der Veterinärdienst ist für Betriebe zuständig, deren Sortiment überwiegend aus Tierarzneimitteln besteht.
 
@@ -111,7 +104,7 @@ verordnet:
 
 <sup>1</sup> Der Beratungsstelle für Suchtfragen obliegen insbesondere die folgenden Aufgaben: Sie
 
-- a) vollzieht die Aufgaben in den Bereichen Beratung, Früherkennung und Prävention gemäss Einführungsgesetz zum Bundesgesetz über die Betäubungsmittel[^20],
+- a) vollzieht die Aufgaben in den Bereichen Beratung, Früherkennung und Prävention gemäss Einführungsgesetz zum Bundesgesetz über die Betäubungsmittel[^18],
 - b) ist zuständig für die Beratung von Personen mit Alkoholproblemen und anderen substanzgebundenen und substanzungebundenen Suchtformen,
 - c) koordiniert, plant, organisiert und begleitet Aktionen, Projekte, Veranstaltungen und Anlässe im Bereich Prävention und Gesundheitsförderung in Gemeinden, Schulen, Betrieben und Vereinen.
 
@@ -124,17 +117,17 @@ verordnet:
 
 ###### Art. 13 Heimaufsicht und -beratung
 
-<sup>1</sup> Die Aufgaben der Heimaufsicht und -beratung sind in der Heimverordnung[^21] festgelegt.
+<sup>1</sup> Die Aufgaben der Heimaufsicht und -beratung sind in der Heimverordnung[^19] festgelegt. \*
 
 ###### Art. 14 Spitexaufsicht und -beratung
 
-<sup>1</sup> Die Aufgaben der Spitexaufsicht und -beratung sind in der Spitex-Verordnung[^22] festgelegt.
+<sup>1</sup> Die Aufgaben der Spitexaufsicht und -beratung sind in der Spitex-Verordnung[^20] festgelegt.
 
 # (3.) III. Leistungsvereinbarungen (Zuständigkeit und Inhalt)
 
 ###### Art. 15
 
-<sup>1</sup> Der Regierungsrat[^23] und das Departement Gesundheit[^24] können Leistungsaufträge erteilen.
+<sup>1</sup> Der Regierungsrat[^21] und das Departement Gesundheit und Soziales[^22] können Leistungsaufträge erteilen. \*
 
 <sup>2</sup> Der Leistungsauftrag weist insbesondere die folgenden Merkmale auf: Er
 
@@ -156,7 +149,7 @@ verordnet:
 
 # (4.) IV. Gesundheitsförderung und Prävention
 
-###### Art. 16 Bekämpfung des Suchtmittelmissbrauchs[^25]
+###### Art. 16 Bekämpfung des Suchtmittelmissbrauchs[^23]
 
 <sup>1</sup> Ausgenommen vom Werbeverbot gemäss Art. 16 Abs. 2 Gesundheitsgesetz sind insbesondere Logos auf:
 
@@ -172,7 +165,7 @@ verordnet:
 
 <sup>3</sup> Bei Fest-, Kultur- und Sportanlässen auf Schularealen, die ausserhalb der Schulzeit stattfinden, können die Veranstaltenden abgegrenzte Raucherareale im Freien bezeichnen. \*
 
-###### Art. 17 Schutz vor Passivrauchen[^26]
+###### Art. 17 Schutz vor Passivrauchen[^24]
 
 <sup>1</sup> Das kantonale Lebensmittelinspektorat prüft bei den ordentlichen Kontrollen von Gastgewerbebetrieben, die mit einem Raucherraum geführt werden, ob die Voraussetzungen an die Zulassung erfüllt sind. \*
 
@@ -192,18 +185,18 @@ verordnet:
 
 ###### Art. 18a \*
 
-<sup>1</sup> Das Departement Gesundheit vergütet Todesbescheinigungen von ambulant tätigen Ärztinnen und Ärzten mit Fr. 50.-.
+<sup>1</sup> Das Departement Gesundheit und Soziales vergütet Todesbescheinigungen von ambulant tätigen Ärztinnen und Ärzten mit Fr. 50.-. \*
 
 <sup>2</sup> Ärztinnen und Ärzte sind ambulant tätig, wenn sie
 
-- a) als Leistungserbringer nach Art. 36 des Bundesgesetzes über die Krankenversicherung[^27] zugelassen sind,
+- a) als Leistungserbringer nach Art. 36 des Bundesgesetzes über die Krankenversicherung[^25] zugelassen sind,
 - b) in nach Art. 36a des Bundesgesetzes über die Krankenversicherung zugelassenen Einrichtungen arbeiten.
 
 # (5.) V. Schlussbestimmungen
 
 ###### Art. 19 Frist
 
-<sup>1</sup> Gesuche gemäss Art. 68 Abs. 1 Gesundheitsgesetz sind bis spätestens 31. Dezember 2012 an das Departement Gesundheit einzureichen.
+<sup>1</sup> Gesuche gemäss Art. 68 Abs. 1 Gesundheitsgesetz sind bis spätestens 31. Dezember 2012 an das Departement Gesundheit und Soziales einzureichen. \*
 
 ###### Art. 20 Inkrafttreten
 
@@ -234,15 +227,35 @@ Lf. Nr. / Abl. 1061
 | 21.10.2014 | 21.10.2014 | Art. 2 | aufgehoben | 1275 / 2014, S. 1116 |
 | 21.04.2015 | 24.04.2015 | Titel 4a. | eingefügt | 1286 / 2015, S. 492 |
 | 21.04.2015 | 24.04.2015 | Art. 18a | eingefügt | 1286 / 2015, S. 492 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Titel 2. | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 13 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 15 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 18a Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 19 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 6 | aufgehoben | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 7 | Titel geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 7 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1061 |
+| Art. 1 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 2 | 21.10.2014 | 21.10.2014 | aufgehoben | 1275 / 2014, S. 1116 |
+| Titel 2. | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 4 | 13.12.2011 | 01.01.2012 | aufgehoben | 1200 / 2011, S. 1452 |
+| Art. 6 | 27.09.2016 | 30.09.2016 | aufgehoben | 1321 / 2016, S. 1332 |
+| Art. 7 | 27.09.2016 | 30.09.2016 | Titel geändert | 1321 / 2016, S. 1332 |
+| Art. 7 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 7 Abs. 1, b) | 13.12.2011 | 01.01.2012 | aufgehoben | 1200 / 2011, S. 1452 |
+| Art. 13 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 16 Abs. 3 | 15.12.2009 | 01.05.2010 | eingefügt | 1146 / 2009, S. 1673 |
 | Art. 17 Abs. 1 | 15.12.2009 | 01.05.2010 | aufgehoben | 1146 / 2009, S. 1673 |
 | Art. 17 Abs. 1 | 13.04.2010 | 01.05.2010 | geändert | 1152 / 2010, S. 430 |
@@ -256,31 +269,31 @@ Lf. Nr. / Abl. 1061
 | Art. 17 Abs. 5 | 13.04.2010 | 01.05.2010 | aufgehoben | 1152 / 2010, S. 430 |
 | Titel 4a. | 21.04.2015 | 24.04.2015 | eingefügt | 1286 / 2015, S. 492 |
 | Art. 18a | 21.04.2015 | 24.04.2015 | eingefügt | 1286 / 2015, S. 492 |
+| Art. 18a Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 19 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: bGS 811.1
 [^2]: Art. 39 lit. c Organisationsgesetz (bGS 142.12) und Art. 44 Abs. 4 Organisationsverordnung (bGS 142.121)
 [^3]: Insbesondere V über die Gesundheitsfachpersonen (bGS 811.13) und V über den Betrieb des Spitalverbundes AR (Betriebsverordnung; bGS 812.111)
 [^4]: Art. 9 Gesundheitsgesetz
-[^5]: LMG (SR 817.0)
-[^6]: bGS 811.12
-[^7]: bGS 811.113
-[^8]: KVG (SR 832.10)
-[^9]: BetmG (SR 812.121)
-[^10]: EpG (SR 818.101)
-[^11]: LMG (SR 817.0)
-[^12]: LwG (SR 910.1)
-[^13]: HMG (SR 812.21)
-[^14]: Vgl. Tierarzneimittelverordnung (TAMV; SR 812.212.27)
-[^15]: Vgl. Art. 16 V über die Gesundheitsfachpersonen (bGS 811.13)
-[^16]: HMG (SR 812.21)
-[^17]: bGS 811.13
-[^18]: bGS 811.11.1
-[^19]: MedBG (SR 811.11)
-[^20]: bGS 813.21
-[^21]: bGS 811.113
-[^22]: bGS 812.113
-[^23]: Vgl. Art. 7 lit. d Gesundheitsgesetz
-[^24]: Vgl. Art. 8 Abs. 3 Gesundheitsgesetz
-[^25]: Vgl. Art. 16 Abs. 2 Gesundheitsgesetz
-[^26]: Vgl. Art. 17 Gesundheitsgesetz
-[^27]: KVG (SR 832.10)
+[^5]: bGS 811.113
+[^6]: KVG (SR 832.10)
+[^7]: BetmG (SR 812.121)
+[^8]: EpG (SR 818.101)
+[^9]: LMG (SR 817.0)
+[^10]: LwG (SR 910.1)
+[^11]: HMG (SR 812.21)
+[^12]: Vgl. Tierarzneimittelverordnung (TAMV; SR 812.212.27)
+[^13]: Vgl. Art. 16 V über die Gesundheitsfachpersonen (bGS 811.13)
+[^14]: HMG (SR 812.21)
+[^15]: bGS 811.13
+[^16]: bGS 811.11.1
+[^17]: MedBG (SR 811.11)
+[^18]: bGS 813.21
+[^19]: bGS 811.14
+[^20]: bGS 812.113
+[^21]: Vgl. Art. 7 lit. d Gesundheitsgesetz
+[^22]: Vgl. Art. 8 Abs. 3 Gesundheitsgesetz
+[^23]: Vgl. Art. 16 Abs. 2 Gesundheitsgesetz
+[^24]: Vgl. Art. 17 Gesundheitsgesetz
+[^25]: KVG (SR 832.10)
