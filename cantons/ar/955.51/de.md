@@ -3,230 +3,143 @@ jurisdiction: "AR"
 number: "955.51"
 title: "Verordnung zum Bundesgesetz über den Konsumkredit vom 23. März 2001 (KKG) und zur bundesrätlichen Verordnung zum Konsumkreditgesetz vom 6. November 2002 (VKKG)"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/8973/de"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/955.51/versions/1112/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2476"
-format: "pdf"
+format: "lexwork"
 ---
 
 955.51
 
-Verordnung
-zum Bundesgesetz über den Konsumkredit
-vom 23. März 2001 (KKG) und zur
-bundesrätlichen Verordnung zum
-Konsumkreditgesetz vom 6. November 2002
-(VKKG)
-vom 9. Dezember 2003 (Stand 1. Januar 2004)
+Verordnung<br>zum Bundesgesetz über den Konsumkredit vom 23. März 2001 (KKG) und zur bundesrätlichen Verordnung zum Konsumkreditgesetz vom 6. November 2002 (VKKG)
+
+vom 09.12.2003 (Stand 30.09.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 39 Abs. 1 des Bundesgesetzes über den Konsumkredit vom
-23. März 20011) und Art. 87 Abs. 3 der Kantonsverfassung2),
+
+gestützt auf Art. 39 Abs. 1 des Bundesgesetzes über den Konsumkredit vom 23. März 2001[^1] und Art. 87 Abs. 3 der Kantonsverfassung[^2],
+
 verordnet:
 
-I. Zuständigkeit
+# (1.) I. Zuständigkeit
 
-(1.)
+###### Art. 1
 
-Art. 1
-1
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit vollzieht die durch das Bundesgesetz über den Konsumkredit und die Verordnung zum Konsumkreditgesetz[^3] dem Kanton übertragenen Aufgaben. \*
 
-Die Verwaltungspolizei vollzieht die durch das Bundesgesetz über den
-Konsumkredit und die Verordnung zum Konsumkreditgesetz3) dem Kanton
-übertragenen Aufgaben.
-2
+<sup>2</sup> Verfügungen des Amtes für Wirtschaft und Arbeit können mit Rekurs an das Departement Bau und Volkswirtschaft weitergezogen werden. \*
 
-Verfügungen der Verwaltungspolizei können mit Rekurs an das Departement Sicherheit und Justiz weitergezogen werden.
+# (2.) II. Bewilligungsverfahren
 
-1)
+###### Art. 2 Bewilligungspflicht und -voraussetzung
 
-KKG (SR 221.213.1)
-KV (bGS 111.1)
-3)
-VKKG (SR 221.214.11)
-2)
+<sup>1</sup> Wer gewerbsmässig Konsumkredite gewährt oder vermittelt, untersteht im Rahmen von Art. 39 KKG der Bewilligungspflicht.
 
-856
+<sup>2</sup> Für die Erteilung einer Bewilligung müssen die Voraussetzungen nach Art. 40 KKG und den entsprechenden Ausführungsbestimmungen in der VKKG erfüllt sein.
 
-1
+<sup>3</sup> Bei der Abnahme von Prüfungen kann das Amt für Wirtschaft und Arbeit mit den zuständigen Behörden anderer Kantone zusammenarbeiten. \*
 
-955.51
+###### Art. 3 Gesuch
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Wer die Bewilligung zur Gewährung oder Vermittlung von Krediten erlangen will, hat dem Amt für Wirtschaft und Arbeit auf dem offiziellen Gesuchsformular ein schriftliches Gesuch mit den darin aufgeführten Unterlagen einzureichen. \*
 
-II. Bewilligungsverfahren
-Art. 2
+<sup>2</sup> Ersucht eine im Handelsregister eingetragene Person um die Bewilligung zur Gewährung oder Vermittlung von Krediten, so hat sie einen Auszug aus dem Handelsregister einzureichen. Das Amt für Wirtschaft und Arbeit entscheidet aufgrund von Art. 40 Abs. 2 KKG, wer die fachlichen Voraussetzungen für die Erteilung der Bewilligung erfüllen muss. \*
 
-(2.)
+###### Art. 4 Prüfungspflicht und -zulassung
 
-Bewilligungspflicht und -voraussetzung
+<sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller hat für den Nachweis der fachlichen Voraussetzungen eine Prüfung abzulegen, sofern sie oder er nicht eine vom Bund anerkannte Berufsprüfung, höhere Fachprüfung oder gleichwertige Ausbildung besitzt.
 
-1
+<sup>2</sup> Zur Prüfung wird zugelassen, wer die übrigen Bewilligungsvoraussetzungen erfüllt, keiner Sperrfrist unterliegt und die Prüfungsgebühr entrichtet hat.
 
-Wer gewerbsmässig Konsumkredite gewährt oder vermittelt, untersteht im
-Rahmen von Art. 39 KKG der Bewilligungspflicht.
-2
+###### Art. 5 Prüfung, Bewilligungsentscheid
 
-Für die Erteilung einer Bewilligung müssen die Voraussetzungen nach Art.
-40 KKG und den entsprechenden Ausführungsbestimmungen in der VKKG
-erfüllt sein.
-3
+<sup>1</sup> Die Prüfungstermine werden vom Amt für Wirtschaft und Arbeit festgelegt. \*
 
-Bei der Abnahme von Prüfungen kann die Verwaltungspolizei mit den zuständigen Behörden anderer Kantone zusammenarbeiten.
-Art. 3
+<sup>2</sup> Die Prüfung erfolgt schriftlich oder mündlich in deutscher Sprache. Mündliche Prüfungen sind zu protokollieren.
 
-Gesuch
+<sup>3</sup> Das Prüfungsergebnis wird mit dem Bewilligungsentscheid eröffnet.
 
-1
+###### Art. 6 Wiederholung der Prüfung
 
-Wer die Bewilligung zur Gewährung oder Vermittlung von Krediten erlangen will, hat der Verwaltungspolizei auf dem offiziellen Gesuchsformular ein
-schriftliches Gesuch mit den darin aufgeführten Unterlagen einzureichen.
-2
+<sup>1</sup> Wer die Prüfung nicht bestanden hat, kann sie wiederholen. Die freiwillig abgebrochene Prüfung gilt als nicht bestanden.
 
-Ersucht eine im Handelsregister eingetragene Person um die Bewilligung
-zur Gewährung oder Vermittlung von Krediten, so hat sie einen Auszug aus
-dem Handelsregister einzureichen. Die Verwaltungspolizei entscheidet aufgrund von Art. 40 Abs. 2 KKG, wer die fachlichen Voraussetzungen für die
-Erteilung der Bewilligung erfüllen muss.
-Art. 4
+<sup>2</sup> Wer die Prüfung zum zweiten Mal nicht bestanden hat, wird während fünf Jahren zu keiner weiteren Prüfung zugelassen. Nicht bestandene Prüfungen in anderen Kantonen werden angerechnet.
 
-Prüfungspflicht und -zulassung
+###### Art. 7 Gebühr
 
-1
+<sup>1</sup> Die Prüfungsgebühr bemisst sich im Rahmen des Gesetzes über die Gebühren in Verwaltungssachen[^4] nach dem Aufwand. Sie ist Bestandteil der Bewilligungsgebühr.
 
-Die Gesuchstellerin oder der Gesuchsteller hat für den Nachweis der fachlichen Voraussetzungen eine Prüfung abzulegen, sofern sie oder er nicht
-eine vom Bund anerkannte Berufsprüfung, höhere Fachprüfung oder gleichwertige Ausbildung besitzt.
-2
+<sup>2</sup> Die Prüfungsgebühr verfällt, wenn die Kandidatin oder der Kandidat ohne triftigen Grund nicht zur Prüfung erscheint.
 
-Zur Prüfung wird zugelassen, wer die übrigen Bewilligungsvoraussetzungen erfüllt, keiner Sperrfrist unterliegt und die Prüfungsgebühr entrichtet hat.
-Art. 5
-1
+# (3.) III. Meldepflicht
 
-Prüfung, Bewilligungsentscheid
+###### Art. 8
 
-Die Prüfungstermine werden von der Verwaltungspolizei festgelegt.
+<sup>1</sup> Gesellschaften und juristische Personen melden dem Amt für Wirtschaft und Arbeit unverzüglich den Eintritt neuer Geschäftsleitungsmitglieder. \*
 
-2
+<sup>2</sup> Die Meldung beinhaltet den Nachweis über einen Fähigkeitsausweis gemäss Art. 4 Abs. 1 oder über die erforderliche Bewilligung.
 
-Die Prüfung erfolgt schriftlich oder mündlich in deutscher Sprache. Mündliche Prüfungen sind zu protokollieren.
-3
+<sup>3</sup> Die Meldepflicht entfällt, wenn die Gesellschaft oder juristische Person keiner Bewilligungspflicht unterliegt.
 
-2
+# (4.) IV. Auskunftspflicht
 
-Das Prüfungsergebnis wird mit dem Bewilligungsentscheid eröffnet.
+###### Art. 9
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Wer Kredite gewährt oder vermittelt und der Bewilligungspflicht unterliegt, hat den zuständigen Organen Auskunft und Einsicht in die Geschäftsbücher zu gewähren.
 
-Art. 6
+<sup>2</sup> Das Amt für Wirtschaft und Arbeit kann jederzeit den Nachweis verlangen, dass die Bewilligungsvoraussetzungen noch erfüllt sind. \*
 
-955.51
+# (5.) V. Schlussbestimmungen
 
-Wiederholung der Prüfung
+###### Art. 10 Strafbestimmung
 
-1
+<sup>1</sup> Verstösse gegen die Konsumkreditgesetzgebung werden gemäss Art. 292 StGB[^5] geahndet.
 
-Wer die Prüfung nicht bestanden hat, kann sie wiederholen. Die freiwillig
-abgebrochene Prüfung gilt als nicht bestanden.
-2
+<sup>2</sup> Gegen die Konsumkreditgesetzgebung verstösst insbesondere, wer
 
-Wer die Prüfung zum zweiten Mal nicht bestanden hat, wird während fünf
-Jahren zu keiner weiteren Prüfung zugelassen. Nicht bestandene Prüfungen
-in anderen Kantonen werden angerechnet.
-Art. 7
+- a) ohne Bewilligung eine unter diese Gesetzgebung fallende Tätigkeit ausübt,
+- b) nach Ablauf oder Entzug der Bewilligung eine unter diese Gesetzgebung fallende Tätigkeit ausübt.
 
-Gebühr
+###### Art. 11 Übergangsbestimmung
 
-1
+<sup>1</sup> Gesellschaften sowie juristische und natürliche Personen mit Sitz oder Wohnsitz im Kanton Appenzell Ausserrhoden, welche bereits vor Inkrafttreten dieser Verordnung Kredite vermittelten oder gewährten und der Bewilligungspflicht unterstehen, haben bis spätestens zum 30. Juni 2004 ein Gesuch um Erteilung einer Bewilligung einzureichen oder den Nachweis zu erbringen, dass sie bereits über eine entsprechende Bewilligung oder einen Fähigkeitsausweis im Sinne von Art. 4 Abs. 1 verfügen.
 
-Die Prüfungsgebühr bemisst sich im Rahmen des Gesetzes über die Gebühren in Verwaltungssachen1) nach dem Aufwand. Sie ist Bestandteil der
-Bewilligungsgebühr.
-2
+###### Art. 12 Inkrafttreten
 
-Die Prüfungsgebühr verfällt, wenn die Kandidatin oder der Kandidat ohne
-triftigen Grund nicht zur Prüfung erscheint.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-III. Meldepflicht
+Lf. Nr. / Abl. 856
 
-(3.)
+# Änderungstabelle - Nach Beschluss
 
-Art. 8
-1
-
-Gesellschaften und juristische Personen melden der Verwaltungspolizei
-unverzüglich den Eintritt neuer Geschäftsleitungsmitglieder.
-2
-
-Die Meldung beinhaltet den Nachweis über einen Fähigkeitsausweis gemäss Art. 4 Abs. 1 oder über die erforderliche Bewilligung.
-3
-
-Die Meldepflicht entfällt, wenn die Gesellschaft oder juristische Person keiner Bewilligungspflicht unterliegt.
-
-IV. Auskunftspflicht
-
-(4.)
-
-Art. 9
-1
-
-Wer Kredite gewährt oder vermittelt und der Bewilligungspflicht unterliegt,
-hat den zuständigen Organen Auskunft und Einsicht in die Geschäftsbücher
-zu gewähren.
-
-1)
-
-bGS 233.2
-
-3
-
-955.51
-
-Ausserrhodische Gesetzessammlung
-
-2
-
-Die Verwaltungspolizei kann jederzeit den Nachweis verlangen, dass die
-Bewilligungsvoraussetzungen noch erfüllt sind.
-
-V. Schlussbestimmungen
-Art. 10
-
-(5.)
-
-Strafbestimmung
-
-1
-
-Verstösse gegen die Konsumkreditgesetzgebung werden gemäss Art. 292
-StGB1) geahndet.
-2
-
-Gegen die Konsumkreditgesetzgebung verstösst insbesondere, wer
-
-a)
-b)
-
-ohne Bewilligung eine unter diese Gesetzgebung fallende Tätigkeit
-ausübt,
-nach Ablauf oder Entzug der Bewilligung eine unter diese Gesetzgebung fallende Tätigkeit ausübt.
-
-Art. 11
-
-Übergangsbestimmung
-
-1
-
-Gesellschaften sowie juristische und natürliche Personen mit Sitz oder
-Wohnsitz im Kanton Appenzell Ausserrhoden, welche bereits vor Inkrafttreten dieser Verordnung Kredite vermittelten oder gewährten und der Bewilligungspflicht unterstehen, haben bis spätestens zum 30. Juni 2004 ein Gesuch um Erteilung einer Bewilligung einzureichen oder den Nachweis zu erbringen, dass sie bereits über eine entsprechende Bewilligung oder einen
-Fähigkeitsausweis im Sinne von Art. 4 Abs. 1 verfügen.
-Art. 12
-
-Inkrafttreten
-
-1
-
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
-1)
-
-SR 311.0
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 09.12.2003 | 01.01.2004 | Erlass | Erstfassung | 856 |
+| 27.09.2016 | 30.09.2016 | Art. 1 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 1 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 2 Abs. 3 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 3 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 3 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 5 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 8 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 9 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 09.12.2003 | 01.01.2004 | Erstfassung | 856 |
+| Art. 1 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 1 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 2 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 3 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 3 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 5 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 8 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 9 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+
+[^1]: KKG (SR 221.214.1)
+[^2]: KV (bGS 111.1)
+[^3]: VKKG (SR 221.214.11)
+[^4]: bGS 233.2
+[^5]: SR 311.0
