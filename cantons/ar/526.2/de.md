@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "526.2"
 title: "Gesetz über Jagd, Wild- und Vogelschutz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7562/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/7564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2078"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über Jagd, Wild- und Vogelschutz
 (Jagdgesetz)
-vom 17. Februar 2003 (Stand 1. Januar 2016)
+vom 17. Februar 2003 (Stand 30. September 2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 25 des Bundesgesetzes vom 20. Juni 1986 über die Jagd
@@ -140,7 +140,9 @@ Wildschadenkommission
 
 1
 
-Der Regierungsrat wählt eine Wildschadenkommission von drei Mitgliedern. Die Vorsteherin oder der Vorsteher des Oberforstamtes führt von Amtes wegen den Vorsitz der Kommission. Bei der Bestellung der übrigen Mitglieder ist den Interessen der Landwirtschaft und den Interessen der Jägerinnen und Jäger Rechnung zu tragen.
+Der Regierungsrat wählt eine Wildschadenkommission von drei Mitgliedern. Die Leiterin oder der Leiter des Amtes für Raum und Wald führt von
+Amtes wegen den Vorsitz der Kommission. Bei der Bestellung der übrigen
+Mitglieder ist den Interessen der Landwirtschaft und den Interessen der Jägerinnen und Jäger Rechnung zu tragen. *
 2
 
 Die Kommission befindet über die Entschädigung für Wildschaden. Bis zu
@@ -542,6 +544,7 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
 
 10
 
@@ -554,6 +557,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
 
 Element
 Art. 23 Abs. 1
@@ -564,12 +568,14 @@ Art. 4 Abs. 1
 Art. 5 Abs. 1
 Art. 10 Abs. 1
 Art. 19 Abs. 2
+Art. 7 Abs. 1
 
 Änderung
 geändert
 aufgehoben
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -584,6 +590,7 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
 
 Ausserrhodische Gesetzessammlung
 
@@ -595,6 +602,7 @@ Art. 3 Abs. 1
 Art. 4
 Art. 4 Abs. 1
 Art. 5 Abs. 1
+Art. 7 Abs. 1
 Art. 10 Abs. 1
 Art. 19 Abs. 2
 Art. 23 Abs. 1
@@ -605,6 +613,7 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
 11.05.2015
 11.05.2015
 26.06.2006
@@ -615,6 +624,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
 01.01.2016
 01.01.2016
 01.01.2007
@@ -628,6 +638,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 
 Lf. Nr. / Abl.
@@ -635,6 +646,7 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 946 / 2006, S. 541
