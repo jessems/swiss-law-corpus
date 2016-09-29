@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.1"
 title: "Gesetz über die Raumplanung und das Baurecht"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7749/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/7752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2122"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Raumplanung und das Baurecht
 (Baugesetz)
-vom 12. Mai 2003 (Stand 1. Januar 2016)
+vom 12. Mai 2003 (Stand 30. September 2016)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 gestützt auf Art. 36 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung1) sowie Art. 31 der Verfassung des Kantons Appenzell A.Rh. vom
@@ -1252,7 +1252,8 @@ Vorprüfung
 
 1
 
-Baureglemente und Zonenpläne sind dem Departement Bau und Volkswirtschaft, Sondernutzungspläne dem kantonalen Planungsamt vor der öffentlichen Auflage zur Vorprüfung einzureichen. *
+Baureglemente und Zonenpläne sind dem Departement Bau und Umwelt,
+Sondernutzungspläne dem Amt für Raum und Wald vor der öffentlichen Auflage zur Vorprüfung einzureichen. *
 21
 
 721.1
@@ -2591,7 +2592,7 @@ Alle nach Massgabe von Art. 93 baubewilligungspflichtigen Bauvorhaben
 bedürfen einer Baubewilligung der Gemeindebaubehörde.
 2
 
-Einer raumplanerischen Bewilligung des kantonalen Planungsamtes bedürfen zusätzlich:
+Einer raumplanerischen Bewilligung des Amtes für Raum und Wald bedürfen zusätzlich: *
 a)
 b)
 
@@ -2600,8 +2601,10 @@ Bauvorhaben in kantonalen Schutzzonen und an Schutzobjekten gemäss Art. 79 ff.
 
 3
 
-Bei Bauvorhaben, die unter Abs. 2 fallen, überprüft das Planungsamt die
-grundsätzliche raumplanerische Zulässigkeit und die Einhaltung der kantonalen Schutzvorschriften. Die Gemeinde kontrolliert in jedem Fall die Einhaltung der kommunalen Baupolizeivorschriften.
+Bei Bauvorhaben, die unter Abs. 2 fallen, überprüft das Amt für Raum und
+Wald die grundsätzliche raumplanerische Zulässigkeit und die Einhaltung
+der kantonalen Schutzvorschriften. Die Gemeinde kontrolliert in jedem Fall
+die Einhaltung der kommunalen Baupolizeivorschriften. *
 4
 
 Zuständigkeiten für weitere, besondere Bewilligungen bestimmen sich
@@ -3027,8 +3030,8 @@ sorgfältige Standortwahl, Farbgebung und Bepflanzung.
 4
 
 Ausserhalb der Bauzone obliegt die Anwendung dieser Schutzvorschriften
-ausschliesslich dem kantonalen Planungsamt. Die Gemeinden können in
-diesem Zusammenhang Anträge stellen. Für das Gebiet innerhalb der Bauzone können die Gemeinden weitergehende Vorschriften aufstellen.
+ausschliesslich dem Amt für Raum und Wald. Die Gemeinden können in diesem Zusammenhang Anträge stellen. Für das Gebiet innerhalb der Bauzone
+können die Gemeinden weitergehende Vorschriften aufstellen. *
 Art. 113
 
 Verhältnis zum Wald
@@ -3038,11 +3041,9 @@ Verhältnis zum Wald
 Bauten und Anlagen haben gegenüber Waldrändern und Waldgrundstücken einen Abstand von 20 m einzuhalten.
 2
 
-Wo es die Interessen des Waldes zulassen, kann mit Zustimmung des
-Oberforstamtes für unbewohnbare Bauten und Anlagen sowie für Strassen,
-Wege und unterirdische Anlagen ein reduzierter Abstand bewilligt werden.
-Unter den gleichen Voraussetzungen kann der Waldabstand für bewohnbare
-Bauten bis auf 12 m reduziert werden.
+Wo es die Interessen des Waldes zulassen, kann mit Zustimmung des Amtes für Raum und Wald für unbewohnbare Bauten und Anlagen sowie für
+Strassen, Wege und unterirdische Anlagen ein reduzierter Abstand bewilligt
+werden. Unter den gleichen Voraussetzungen kann der Waldabstand für bewohnbare Bauten bis auf 12 m reduziert werden. *
 3
 
 Die Bestandesgarantie bleibt im Umfang von Art. 94 und Art. 118 sinngemäss gewährleistet.
@@ -3354,6 +3355,11 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
 
 Inkrafttreten
 01.01.2008
@@ -3384,6 +3390,11 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
 
 Element
 Art. 80 Abs. 6
@@ -3414,10 +3425,20 @@ Art. 110 Abs. 1, b)
 Art. 110 Abs. 1, c)
 Art. 110 Abs. 1, d)
 Art. 110 Abs. 1, e)
+Art. 45 Abs. 1
+Art. 97 Abs. 2
+Art. 97 Abs. 3
+Art. 112 Abs. 4
+Art. 113 Abs. 2
 
 Änderung
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3474,6 +3495,11 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 
 59
 
@@ -3493,6 +3519,7 @@ Art. 14 Abs. 2
 Art. 14 Abs. 3
 Art. 44 Abs. 2
 Art. 45 Abs. 1
+Art. 45 Abs. 1
 Art. 47 Abs. 2
 Art. 49 Abs. 1
 Art. 49 Abs. 2
@@ -3506,10 +3533,14 @@ Art. 80 Abs. 6
 Art. 88 Abs. 1
 Art. 88 Abs. 2
 Art. 88 Abs. 4
+Art. 97 Abs. 2
+Art. 97 Abs. 3
 Art. 110 Abs. 1, b)
 Art. 110 Abs. 1, c)
 Art. 110 Abs. 1, d)
 Art. 110 Abs. 1, e)
+Art. 112 Abs. 4
+Art. 113 Abs. 2
 Art. 122 Abs. 3
 
 60
@@ -3525,6 +3556,7 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
 11.05.2015
 11.05.2015
 11.05.2015
@@ -3538,10 +3570,14 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
+27.09.2016
 11.05.2015
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
+27.09.2016
 13.09.2010
 
 Inkrafttreten
@@ -3555,6 +3591,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -3568,10 +3605,14 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
+30.09.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
+30.09.2016
 01.01.2011
 
 Änderung
@@ -3594,7 +3635,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3615,6 +3661,7 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
@@ -3628,8 +3675,12 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 1173 / 2010, S. 1124
