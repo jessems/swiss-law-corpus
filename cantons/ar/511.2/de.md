@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "511.2"
 title: "Zivilschutzgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/511.2/versions/1000/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/511.2/versions/1124/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2100"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Zivilschutzgesetz
 
-vom 13.09.2004 (Stand 01.01.2016)
+vom 13.09.2004 (Stand 30.09.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -54,15 +54,15 @@ beschliesst:
 - c) die Führung der Personalkontrollen;
 - d) die finanziellen Belange des Zivilschutzes;
 - e) die Beschaffung und Verwaltung von Material;
-- f) die Festlegung des Bedarfs an Schutzräumen und Anlagen in Zusammenarbeit mit dem kantonalen Hochbauamt;
+- f) \* die Festlegung des Bedarfs an Schutzräumen und Anlagen in Zusammenarbeit mit dem Amt für Immobilien;
 - g) die Überwachung der Betriebsbereitschaft von Schutzräumen (Periodische Schutzraumkontrolle PSK);
 - h) den Kulturgüterschutz;
 - i) die Einleitung oder den Verzicht auf ein Strafverfahren, soweit nicht die Gemeinde zuständig ist;
 - j) die Koordination der Zusammenarbeit mit dem Bund und anderen Kantonen.
 
-###### Art. 5 Kantonales Hochbauamt
+###### Art. 5 Amt für Immobilien \*
 
-<sup>1</sup> Das kantonale Hochbauamt ist zuständig für den baulichen Zivilschutz.
+<sup>1</sup> Das Amt für Immobilien ist zuständig für den baulichen Zivilschutz. \*
 
 <sup>2</sup> Es ist insbesondere zuständig für:
 
@@ -222,6 +222,9 @@ Lf. Nr. / Abl. 886
 | 11.05.2015 | 01.01.2016 | Art. 3 | Titel geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 3 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 4 Abs. 2, f) | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 5 | Titel geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 5 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -231,6 +234,9 @@ Lf. Nr. / Abl. 886
 | Art. 3 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
 | Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 3 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 2, f) | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 5 | 27.09.2016 | 30.09.2016 | Titel geändert | 1321 / 2016, S. 1332 |
+| Art. 5 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 
 [^1]: Bevölkerungs- und Zivilschutzgesetz (BZG; SR 520.1))
 [^2]: SR 520.1 ff.
