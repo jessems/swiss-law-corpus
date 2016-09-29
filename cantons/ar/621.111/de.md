@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7450/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/7454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Steuergesetz
 (Steuerverordnung)
-vom 8. August 2000 (Stand 1. Januar 2016)
+vom 8. August 2000 (Stand 30. September 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 286 Abs. 1 des Steuergesetzes vom 21. Mai 20001),
@@ -507,7 +507,7 @@ Art. 30b * Teilsatzverfahren (Art. 39 Abs. 4 StG) *
 Art. 30c * Vereinfachtes Abrechnungsverfahren (Art. 39b StG) *
 1
 
-Sofern sich aus Art. 39a StG und aus den Bestimmungen dieses Artikels
+Sofern sich aus Art. 39b StG und aus den Bestimmungen dieses Artikels
 nichts anderes ergibt, gelten die Bestimmungen des StG und dieser Verordnung über die Quellensteuer sinngemäss auch im vereinfachten Abrechnungsverfahren.
 2
 
@@ -1050,20 +1050,16 @@ Die zuständigen Verwaltungsbehörden melden der Kantonalen Steuerverwaltung une
 Insbesondere melden unverzüglich:
 
 a)
-b)
-c)
-d)
-
-e)
 
 die Einwohnerämter alle Veränderungen insbesondere im Einwohnerbestand, jeden Zu- und Wegzug sowie jede Adressänderung;
+b)
 die Grundbuchämter jede Handänderung und Schätzung von Grundstücken;
+c)
 das Handelsregisteramt jede Eintragung und Löschung im Handelsregister;
-die Fremdenpolizei und das kantonale Amt für Industrie, Gewerbe und
-Arbeit alle Bewilligungen, die sie für die Ausübung einer Erwerbstätigkeit, deren Abgeltung dem Steuerbezug an der Quelle unterliegt, erteilen;
+d) * das Amt für Inneres und das Amt für Wirtschaft und Arbeit alle Bewilligungen, die sie für die Ausübung einer Erwerbstätigkeit, deren Abgeltung dem Steuerbezug an der Quelle unterliegt, erteilen;
+e)
 alle Amtsstellen von Staat und Gemeinden alle Tatsachen, die Anlass
 für die Einleitung eines Nachsteuerverfahrens bilden können.
-
 Art. 59
 
 Akteneinsicht (Art. 157 Abs. 2 StG)
@@ -1071,13 +1067,6 @@ Akteneinsicht (Art. 157 Abs. 2 StG)
 1
 
 Für die Einsicht in Akten von rechtskräftig abgeschlossenen Veranlagungsverfahren können Kosten auferlegt werden.
-
-19
-
-621.111
-
-Ausserrhodische Gesetzessammlung
-
 C. Veranlagung im ordentlichen Verfahren
 Art. 60
 
@@ -1088,6 +1077,12 @@ Eröffnung der Veranlagung (Art. 170 Abs. 3 StG)
 1
 
 Die Eröffnung kann in elektronischer Form, auf Datenträger oder durch Zugänglichmachen der Veranlagungsdaten in einem Abrufverfahren erfolgen.
+19
+
+621.111
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Erfolgt die Eröffnung durch ein Abrufverfahren, so gilt die Verfügung zum
@@ -1130,6 +1125,13 @@ Verfalltag ist der 30. Juni.
 2
 
 Besteht die Steuerpflicht für weniger als acht Monate während einer Steuerperiode, gilt der mittlere Tag der Dauer der Steuerpflicht als Verfalltag.
+Art. 63 *
+1
+
+Verzicht wegen Geringfügigkeit (Art. 209 StG)
+
+Mit der Schlussrechnung in Rechnung gestellte Beträge, einschliesslich
+Ausgleichszinsen, von weniger als Fr. 10.– sowie Verzugszinsen von weniger als Fr. 10.– werden nicht bezogen.
 
 1)
 
@@ -1139,18 +1141,10 @@ bGS 233.2
 
 Ausserrhodische Gesetzessammlung
 
-Art. 63 *
-
-621.111
-
-Verzicht wegen Geringfügigkeit (Art. 209 StG)
-
-1
-
-Mit der Schlussrechnung in Rechnung gestellte Beträge, einschliesslich
-Ausgleichszinsen, von weniger als Fr. 10.– sowie Verzugszinsen von weniger als Fr. 10.– werden nicht bezogen.
 Art. 64
 1
+
+621.111
 
 Verzicht auf Mahnung (Art. 210 StG)
 
@@ -1194,12 +1188,6 @@ Eigentümer des Grundstücks eröffnet.
 
 Die veranlagte Steuer ist für den Eigentümer des Grundstücks verbindlich.
 
-21
-
-621.111
-
-Ausserrhodische Gesetzessammlung
-
 C. Steuererlass
 Art. 67
 1
@@ -1214,6 +1202,13 @@ Auf Erlassgesuche nach Einleitung der Betreibung wird nicht eingetreten.
 
 Über den Rückkauf von Verlustscheinen entscheidet die Bezugsbehörde
 abschliessend.
+
+21
+
+621.111
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Bezahlt die gesuchstellende Person ohne Vorbehalt die vom Erlassgesuch
@@ -1243,25 +1238,11 @@ Wirtschaftliche Handänderung (Art. 234 Abs. 1 StG)
 
 Die Vorschriften der Grundstückgewinnsteuer werden sinngemäss angewendet.
 Art. 70
+1
 
 Steuersubjekt (Art. 235 Abs. 1 StG)
 
-1
-
 Fehlt eine Vereinbarung, so schulden die Parteien je die Hälfte der Steuer.
-
-1)
-
-DBG (SR 642.11)
-Steuererlassverordnung (SR 642.121)
-
-2)
-
-22
-
-Ausserrhodische Gesetzessammlung
-
-621.111
 
 Dritter Teil: Schlussbestimmungen
 Art. 71
@@ -1276,7 +1257,19 @@ Geschäftsvermögen (Art. 21 Abs. 2 StG)
 die Präponderanzmethode per 1. Januar 1995 aus dem Geschäftsvermögen
 ausgeschieden sind, ist im Zeitpunkt der tatsächlichen Realisation (Verkauf,
 Schenkung) oder, wenn dies früher der Fall ist, bei Aufgabe der selbständigen Erwerbstätigkeit (Liquidation, Überführung) abzurechnen.
+1)
+2)
+
+22
+
+DBG (SR 642.11)
+Steuererlassverordnung (SR 642.121)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 72
+
+621.111
 
 Ersatzbeschaffung (Art. 124 Abs. 1 lit. d–f, Art. 32, 74 StG)
 
@@ -1317,12 +1310,7 @@ Veränderungen der bisherigen Abschreibungs- und Rückstellungspraxis,in jedem F
 Abschreibungen oder Rückstellungen;
 Zuwendungen an die Einrichtungen der beruflichen Vorsorge zu Gunsten des eigenen Personals, welche weniger als die ordentlichen Arbeitgeberinnen- oder Arbeitgeberbeiträge betragen.
 
-23
-
-621.111
 Art. 75
-
-Ausserrhodische Gesetzessammlung
 
 Verluste (Art. 279 StG)
 
@@ -1333,7 +1321,13 @@ Verluste der Steuerjahre 1999 und 2000 sowie noch verrechenbare Verluste früher
 2
 
 Verluste aus selbständiger Erwerbstätigkeit früherer Jahre sind mit den ordentlichen Einkünften der Jahre 1999 und 2000 zu verrechnen.
+
+23
+
+621.111
 Art. 76
+
+Ausserrhodische Gesetzessammlung
 
 Revision (Art. 281 StG)
 
@@ -1369,12 +1363,24 @@ ausgeschütteten Gewinnanteile werden nicht berücksichtigt.
 
 Ausschüttbare Reserven, welche aufgrund einer Veränderung der Bewertungspraxis gegenüber den Vorjahren entstanden sind, werden nicht berücksichtigt.
 Art. 79
-1
 
 Übernahme des Steuerbezuges (Art. 285 lit. e StG)
 
+1
+
 Für die bis 31. Dezember 2001 durch die Gemeinden nicht bezogenen
 oder rückerstatteten Steuerbeträge übernimmt die Kantonale Steuerverwaltung den Bezug oder die Rückerstattung.
+2
+
+Sind die zumutbaren Bezugsmassnahmen oder Rückerstattungen unterblieben, werden die Aufwendungen der Gemeinde in Rechnung gestellt. Die
+Staatssteuerkommission legt kostendeckende Fallpauschalen fest.
+Art. 80
+1
+
+Archivierung (Art. 285 Abs. 3 StG)
+
+Die Archivierung der Steuerbezugsakten, welche die Steuerjahre 1991 bis
+und mit 2002 betreffen, erfolgt bei der Kantonalen Steuerverwaltung.
 
 24
 
@@ -1382,18 +1388,6 @@ Ausserrhodische Gesetzessammlung
 
 621.111
 
-2
-
-Sind die zumutbaren Bezugsmassnahmen oder Rückerstattungen unterblieben, werden die Aufwendungen der Gemeinde in Rechnung gestellt. Die
-Staatssteuerkommission legt kostendeckende Fallpauschalen fest.
-Art. 80
-
-Archivierung (Art. 285 Abs. 3 StG)
-
-1
-
-Die Archivierung der Steuerbezugsakten, welche die Steuerjahre 1991 bis
-und mit 2002 betreffen, erfolgt bei der Kantonalen Steuerverwaltung.
 2
 
 Die Kantonale Steuerverwaltung kann dem Gemeindesteueramt insbesondere Weisung erteilen, in welcher Form und Ordnung die Steuerbezugsakten zu übergeben sind.
@@ -1703,6 +1697,7 @@ Beschluss
 15.12.2015
 15.12.2015
 15.12.2015
+27.09.2016
 
 Inkrafttreten
 01.01.2014
@@ -1737,6 +1732,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
 
 Element
 Art. 44 Abs. 1, e)
@@ -1771,6 +1767,7 @@ Art. 50 Abs. 2
 Art. 60a
 Art. 67 Abs. 3
 Art. 67a Abs. 1
+Art. 58 Abs. 2, d)
 
 Änderung
 geändert
@@ -1804,6 +1801,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 
 621.111
@@ -1840,6 +1838,7 @@ Lf. Nr. / Abl.
 1298 / 2015, S. 1475
 1298 / 2015, S. 1475
 1298 / 2015, S. 1475
+1321 / 2016, S. 1332
 
 27
 
@@ -2134,6 +2133,7 @@ Art. 52a
 Art. 56 Abs. 2
 Art. 57
 Art. 57a
+Art. 58 Abs. 2, d)
 Art. 60a
 Art. 62
 Art. 63
@@ -2168,6 +2168,7 @@ Beschluss
 08.12.2009
 08.12.2009
 04.12.2012
+27.09.2016
 15.12.2015
 19.12.2000
 21.12.2004
@@ -2202,6 +2203,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2013
+30.09.2016
 01.01.2016
 01.01.2001
 01.01.2005
@@ -2236,6 +2238,7 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
+geändert
 eingefügt
 totalrevidiert
 totalrevidiert
@@ -2271,6 +2274,7 @@ Lf. Nr. / Abl.
 1124 / 2009, S. 1638
 1124 / 2009, S. 1638
 1244 / 2012, S. 1468
+1321 / 2016, S. 1332
 1298 / 2015, S. 1475
 744 / 2000, S. 952
 895 / 2004, S. 1144
