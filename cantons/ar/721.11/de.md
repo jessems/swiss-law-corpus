@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.11"
 title: "Bauverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/721.11/versions/1016/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/721.11/versions/1129/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bauverordnung
 
 (BauV)
 
-vom 02.12.2003 (Stand 01.01.2016)
+vom 02.12.2003 (Stand 30.09.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -192,7 +192,7 @@ verordnet:
 
 ###### Art. 20 Vorprüfung des Umlegungsperimeters
 
-<sup>1</sup> Der Umlegungsperimeter ist zur Vorprüfung dem kantonalen Planungsamt einzureichen.
+<sup>1</sup> Der Umlegungsperimeter ist zur Vorprüfung dem Amt für Raum und Wald einzureichen. \*
 
 ###### Art. 21 Vollzugsorgan
 
@@ -247,7 +247,7 @@ verordnet:
 
 <sup>1</sup> Ist der Umlegungsperimeter rechtskräftig, erstellt die Vollzugskommission aufgrund der vorstehenden Vorschriften unter Einbezug der Grundeigentümerinnen und Grundeigentümer den Neuzuteilungsplan. Dieser umfasst die Darstellung der bisherigen und der neuen Eigentumsverhältnisse.
 
-<sup>2</sup> Nach der Vorprüfung durch das Planungsamt legt der Gemeinderat den Neuzuteilungsplan mit den bereinigten Rechten und Lasten sowie mit den Bewertungsentscheiden der Vollzugskommission während 30 Tagen öffentlich auf. Die Auflage wird im Amtsblatt bekannt gemacht. Die betroffenen Grundeigentümerinnen und Grundeigentümer und unmittelbar betroffene dinglich Berechtigte werden mit eingeschriebenem Brief auf die Auflage hingewiesen. Gegen den Neuzuteilungsplan kann während der Auflagefrist bei der Vollzugskommission Einsprache erhoben werden. Über unerledigte Einsprachen entscheidet der Gemeinderat.
+<sup>2</sup> Nach der Vorprüfung durch das Amt für Raum und Wald legt der Gemeinderat den Neuzuteilungsplan mit den bereinigten Rechten und Lasten sowie mit den Bewertungsentscheiden der Vollzugskommission während 30 Tagen öffentlich auf. Die Auflage wird im Amtsblatt bekannt gemacht. Die betroffenen Grundeigentümerinnen und Grundeigentümer und unmittelbar betroffene dinglich Berechtigte werden mit eingeschriebenem Brief auf die Auflage hingewiesen. Gegen den Neuzuteilungsplan kann während der Auflagefrist bei der Vollzugskommission Einsprache erhoben werden. Über unerledigte Einsprachen entscheidet der Gemeinderat. \*
 
 <sup>3</sup> Mit schriftlicher Zustimmung aller beteiligten Grundeigentümerinnen und Grundeigentümer sowie der übrigen unmittelbar betroffenen dinglich Berechtigten kann auf die Auflage des Neuzuteilungsplans verzichtet werden.
 
@@ -321,7 +321,7 @@ verordnet:
 
 ###### Art. 36 Fachstellen
 
-<sup>1</sup> Das Departement Bau und Volkswirtschaft bezeichnet eine Fachstelle für Natur- und Landschaftsschutz[^6]. \*
+<sup>1</sup> Das Departement Bau und Umwelt bezeichnet eine Fachstelle für Natur und Landschaft[^6]. \*
 
 ###### Art. 37 Zuständigkeiten
 
@@ -619,7 +619,7 @@ Lf. Nr. / Abl. 852
 
 # Anhänge
 
-- [Anhang 1: Technische Erläuterungen](https://ar.clex.ch/api/annex_document_dictionaries/1013)
+- [Anhang 1: Technische Erläuterungen](https://ar.clex.ch/api/annex_document_dictionaries/1106)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -641,6 +641,9 @@ Lf. Nr. / Abl. 852
 | 11.05.2015 | 01.01.2016 | Art. 36 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 46 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 61 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 20 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 27 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+| 27.09.2016 | 30.09.2016 | Art. 36 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -649,12 +652,15 @@ Lf. Nr. / Abl. 852
 | Erlass | 02.12.2003 | 01.01.2004 | Erstfassung | 852 |
 | Art. 1 Abs. 2 | 05.07.2011 | 01.08.2011 | geändert | 1193/2011, 804 |
 | Art. 2 Abs. 3 | 05.07.2011 | 01.08.2011 | geändert | 1193/2011, 804 |
+| Art. 20 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 27 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 28 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 28 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 28 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 30 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 30 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 36 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 36 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 39 Abs. 2, e) | 05.07.2011 | 01.08.2011 | geändert | 1193/2011, 804 |
 | Art. 39 Abs. 2, h), 3. | 05.07.2011 | 01.08.2011 | geändert | 1193/2011, 804 |
 | Art. 39 Abs. 3, a) | 05.07.2011 | 01.08.2011 | geändert | 1193/2011, 804 |
