@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "731.111"
 title: "Strassenverordnung"
 lang: "de"
-version: "2012-11-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/731.111/versions/770/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/731.111/versions/1090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2016"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassenverordnung
 
 (StrV)
 
-vom 19.01.2010 (Stand 01.11.2012)
+vom 19.01.2010 (Stand 30.09.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -86,7 +86,7 @@ beschliesst:
 
 <sup>3</sup> Die Kantons- und Gemeindestrassen sowie die öffentlichen Strassen im privaten Eigentum sind mit ihren Bestandteilen im Strassenplan grafisch zu dokumentieren und nachzuführen.
 
-<sup>4</sup> Der Strassenplan ist in elektronischer Form im Geoinformationssystem zu veröffentlichen. Das Departement Bau und Umwelt gibt ein Datenmodell vor und regelt die Darstellung.
+<sup>4</sup> Der Strassenplan ist in elektronischer Form im Geoinformationssystem zu veröffentlichen. Das Departement Bau und Volkswirtschaft gibt ein Datenmodell vor und regelt die Darstellung. \*
 
 ###### Art. 7 Parzellierung (Art. 11 StrG)
 
@@ -148,7 +148,7 @@ beschliesst:
 
 ###### Art. 15 Fachstelle Langsamverkehr (Art. 25 Abs. 2 StrG)
 
-<sup>1</sup> Fachstelle des Kantons für den Langsamverkehr ist das Planungsamt.
+<sup>1</sup> Fachstelle des Kantons für den Langsamverkehr ist das Tiefbauamt. \*
 
 ###### Art. 16 Technische Vorschriften a) Kantonsstrassen
 
@@ -181,7 +181,7 @@ beschliesst:
 
 ###### Art. 20 e) Beleuchtung (Art. 48 StrG)
 
-<sup>1</sup> Bezüglich der Beleuchtung sind die Normen des Schweizerischen Verbandes der Strassen- und Verkehrfachleute sowie der Schweizer Licht Gesellschaft zu beachten.
+<sup>1</sup> Bezüglich der Beleuchtung sind die Normen des Schweizerischen Verbandes der Strassen- und Verkehrsfachleute sowie der Schweizer Licht Gesellschaft zu beachten.
 
 ###### Art. 21 Auflage- und Anzeigeverfahren (Art. 37 StrG)
 
@@ -253,7 +253,7 @@ beschliesst:
 
 ###### Art. 31 Zuständigkeiten
 
-<sup>1</sup> Das Perimeterverfahren wird bei Kantonsstrassen vom Departement Bau und Umwelt, bei Gemeindestrassen von der zuständigen Gemeindebehörde durchgeführt.
+<sup>1</sup> Das Perimeterverfahren wird bei Kantonsstrassen vom Departement Bau und Volkswirtschaft, bei Gemeindestrassen von der zuständigen Gemeindebehörde durchgeführt. \*
 
 <sup>2</sup> Die zuständige Gemeindebehörde kann für das Perimeterverfahren eine Perimeterkommission einsetzen. Die Kommission besteht aus der Präsidentin resp. dem Präsidenten und mindestens zwei weiteren Mitgliedern.
 
@@ -347,7 +347,7 @@ Perimeterfläche x Nutzungsfaktor x Korrekturfaktor = Perimeterpunkte (in Prozen
 
 <sup>1</sup> Gegen den Perimeterbeitragsplan kann innert 30 Tagen bei der zuständigen Behörde schriftlich Einsprache erhoben werden. Die Einsprache ist mit einem bestimmten und begründeten Begehren zu versehen.
 
-<sup>2</sup> Gegen den Einspracheentscheid der zuständigen Gemeindebehörde kann beim Departement Bau und Umwelt Rekurs erhoben werden.
+<sup>2</sup> Gegen den Einspracheentscheid der zuständigen Gemeindebehörde kann beim Departement Bau und Volkswirtschaft Rekurs erhoben werden. \*
 
 <sup>3</sup> Der Rechtsschutz richtet sich im Übrigen nach dem Gesetz über die Verwaltungsrechtspflege[^13].
 
@@ -397,13 +397,21 @@ Lf. Nr. / Abl. 1133
 |---|---|---|---|---|
 | 19.01.2010 | 01.02.2010 | Erlass | Erstfassung | 1133 |
 | 23.10.2012 | 01.11.2012 | Art. 8 | aufgehoben | 1234 / 2012, S. 1254 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 31 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 39 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 15 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 19.01.2010 | 01.02.2010 | Erstfassung | 1133 |
+| Art. 6 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 8 | 23.10.2012 | 01.11.2012 | aufgehoben | 1234 / 2012, S. 1254 |
+| Art. 15 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 31 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 39 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: StrG (bGS 731.11)
 [^2]: SN 640041
