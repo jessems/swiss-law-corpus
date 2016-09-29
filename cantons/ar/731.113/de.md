@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "731.113"
 title: "Verordnung über das Parkieren auf Staatsarealen"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/7251/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/7253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2009"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Verordnung
 über das Parkieren auf Staatsarealen
-vom 7. Januar 1997 (Stand 1. Januar 1997)
+vom 7. Januar 1997 (Stand 30. September 2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 87 Abs. 3 der Verfassung des Kantons Appenzell A.Rh.
-vom 30. April 19951),
+gestützt auf Art. 87 Abs. 3 der Verfassung des Kantons Appenzell A.Rh. vom
+30. April 19951),
 verordnet:
 Art. 1
 
@@ -58,8 +58,8 @@ Sie gewährt keinen Anspruch auf einen Parkplatz.
 1)
 
 KV (bGS 111.1)
-
-628
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 628
 
 1
 
@@ -103,7 +103,8 @@ Mitarbeiterinnen und Mitarbeiter mit unregelmässigem Dienst, denen
 vor Arbeitsbeginn oder nach Arbeitsschluss kein öffentliches Verkehrsmittel zur Verfügung steht;
 Mitarbeiterinnen und Mitarbeiter, die zur Erfüllung ihrer Aufgaben regelmässig das private Fahrzeug benötigen;
 Mitarbeiterinnen und Mitarbeiter, die zur Erfüllung ihrer Aufgaben gelegentlich das private Fahrzeug benötigen;
-Mitarbeiterinnen und Mitarbeiter, die das private Fahrzeug für den Arbeitsweg benötigen;
+Mitarbeiterinnen und Mitarbeiter, die das private Fahrzeug für den
+Arbeitsweg benötigen;
 Drittpersonen.
 
 Niemand hat Anspruch auf eine Bewilligung.
@@ -115,15 +116,14 @@ Zuteilung der Bewilligung
 1
 
 Die Zuteilung erfolgt auf Antrag der Departemente durch das Departement
-Bau und Umwelt.
+Finanzen. *
 2
 
 Es dürfen mehr Bewilligungen erteilt werden, als Parkplätze vorhanden
 sind.
 3
 
-Das Departement Bau und Umwelt ist dafür besorgt, dass die Parkplätze
-angemessen auf die einzelnen Departemente verteilt werden.
+Das Departement Finanzen ist dafür besorgt, dass die Parkplätze angemessen auf die einzelnen Departemente verteilt werden. *
 
 2
 
@@ -184,9 +184,7 @@ Parkieren durch Dritte
 
 1
 
-Das Departement Bau und Umwelt legt fest, wann Parkierungsanlagen von
-Drittpersonen benützt werden dürfen oder der Öffentlichkeit zur Verfügung
-stehen.
+Das Departement Finanzen legt fest, wann Parkierungsanlagen von Drittpersonen benützt werden dürfen oder der Öffentlichkeit zur Verfügung stehen. *
 2
 
 Für das Parkieren wird eine ortsübliche Gebühr erhoben.
@@ -208,7 +206,8 @@ Zuwiderhandlungen
 
 1
 
-Bei Zuwiderhandlungen trifft das Departement Bau und Umwelt die notwendigen Massnahmen. Es kann namentlich die Bewilligung entziehen.
+Bei Zuwiderhandlungen trifft das Departement Finanzen die notwendigen
+Massnahmen. Es kann namentlich die Bewilligung entziehen. *
 Art. 13
 
 Haftung
@@ -232,3 +231,77 @@ Art. 15
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
+
+Ausserrhodische Gesetzessammlung
+
+731.113
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
+
+Inkrafttreten
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+
+Element
+Art. 6 Abs. 1
+Art. 6 Abs. 3
+Art. 10 Abs. 1
+Art. 12 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+
+5
+
+731.113
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 6 Abs. 1
+Art. 6 Abs. 3
+Art. 10 Abs. 1
+Art. 12 Abs. 1
+
+6
+
+Beschluss
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
+
+Inkrafttreten
+30.09.2016
+30.09.2016
+30.09.2016
+30.09.2016
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
