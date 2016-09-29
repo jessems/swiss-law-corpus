@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "824.01"
 title: "Verordnung zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/824.01/versions/1063/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/824.01/versions/1136/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2456"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen
 
-vom 11.05.2004 (Stand 01.01.2016)
+vom 11.05.2004 (Stand 30.09.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -63,7 +63,7 @@ verordnet:
 
 <sup>1</sup> Die Mitglieder der tripartiten Kommission und die beigezogenen Fachleute sind über betriebliche und private Angelegenheiten, die ihnen in dieser Eigenschaft zur Kenntnis gelangen, zur Verschwiegenheit gegenüber Dritten verpflichtet.
 
-<sup>2</sup> Die Organe nach dieser Verordnung sowie die Kantonale Steuerverwaltung, das Amt für Ausländerfragen, Sozialversicherungsträger und mit der Sozialhilfe befasste Stellen können gegenseitig Informationen austauschen, wenn sie über hinreichende Informationen verfügen, dass gegen kantonale oder bundesrechtliche Bestimmungen verstossen wird, die im Zusammenhang mit dem Vollzug der Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer stehen.
+<sup>2</sup> Die Organe nach dieser Verordnung sowie die Kantonale Steuerverwaltung, das Amt für Inneres, Sozialversicherungsträger und mit der Sozialhilfe befasste Stellen können gegenseitig Informationen austauschen, wenn sie über hinreichende Informationen verfügen, dass gegen kantonale oder bundesrechtliche Bestimmungen verstossen wird, die im Zusammenhang mit dem Vollzug der Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer stehen. \*
 
 <sup>3</sup> Das Departement Bau und Volkswirtschaft ist befugt, mit den mit der Durchsetzung eines Gesamtarbeitsvertrages betrauten paritätischen Organen Vereinbarungen über den gemeinsamen Vollzug der sich aus Art. 7 EntsG und Art. 360b OR ergebenden Kontroll- und Arbeitsmarktbeobachtungstätigkeiten zu treffen. \*
 
@@ -94,6 +94,7 @@ Lf. Nr. / Abl. 865
 | 11.05.2015 | 01.01.2016 | Art. 6 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 7 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 8 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 7 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -105,6 +106,7 @@ Lf. Nr. / Abl. 865
 | Art. 5 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 5 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 6 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 7 Abs. 3 | 24.01.2006 | 01.02.2006 | eingefügt | 933 / 2006, S. 53 |
 | Art. 7 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 8 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
