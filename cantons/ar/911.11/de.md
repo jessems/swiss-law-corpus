@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "911.11"
 title: "Verordnung über die Wirtschaftsförderung"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/911.11/versions/750/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/911.11/versions/1139/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2413"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Wirtschaftsförderung
 
-vom 13.12.2005 (Stand 01.01.2013)
+vom 13.12.2005 (Stand 30.09.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### Art. 1 Wirtschaftsförderungsstelle
 
-<sup>1</sup> Die Aufgaben der Wirtschaftsförderungsstelle werden dem Amt für Wirtschaft übertragen. \*
+<sup>1</sup> Die Aufgaben der Wirtschaftsförderungsstelle werden dem Amt für Wirtschaft und Arbeit übertragen. \*
 
 ###### Art. 2 Leistungsauftrag
 
@@ -120,6 +120,7 @@ Lf. Nr. / Abl. 928
 | 02.12.2008 | 02.12.2008 | Art. 2 Abs. 1 | geändert | 1094 / 2008, S. 1232 |
 | 02.12.2008 | 02.12.2008 | Art. 2 Abs. 1, b) | geändert | 1094 / 2008, S. 1232 |
 | 11.12.2012 | 01.01.2013 | Art. 8a | eingefügt | 1237 / 2012, S. 1501 |
+| 27.09.2016 | 30.09.2016 | Art. 1 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -127,6 +128,7 @@ Lf. Nr. / Abl. 928
 |---|---|---|---|---|
 | Erlass | 13.12.2005 | 01.01.2006 | Erstfassung | 928 |
 | Art. 1 Abs. 1 | 02.12.2008 | 02.12.2008 | geändert | 1094 / 2008, S. 1232 |
+| Art. 1 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 2 Abs. 1 | 02.12.2008 | 02.12.2008 | geändert | 1094 / 2008, S. 1232 |
 | Art. 2 Abs. 1, b) | 02.12.2008 | 02.12.2008 | geändert | 1094 / 2008, S. 1232 |
 | Art. 8a | 11.12.2012 | 01.01.2013 | eingefügt | 1237 / 2012, S. 1501 |
