@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "526.2"
 title: "Gesetz über Jagd, Wild- und Vogelschutz"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/526.2/versions/926/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/526.2/versions/1125/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2078"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Jagd, Wild- und Vogelschutz
 
 (Jagdgesetz)
 
-vom 17.02.2003 (Stand 01.01.2016)
+vom 17.02.2003 (Stand 30.09.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -69,7 +69,7 @@ beschliesst:
 
 ###### Art. 7 Wildschadenkommission
 
-<sup>1</sup> Der Regierungsrat wählt eine Wildschadenkommission von drei Mitgliedern. Die Vorsteherin oder der Vorsteher des Oberforstamtes führt von Amtes wegen den Vorsitz der Kommission. Bei der Bestellung der übrigen Mitglieder ist den Interessen der Landwirtschaft und den Interessen der Jägerinnen und Jäger Rechnung zu tragen.
+<sup>1</sup> Der Regierungsrat wählt eine Wildschadenkommission von drei Mitgliedern. Die Leiterin oder der Leiter des Amtes für Raum und Wald führt von Amtes wegen den Vorsitz der Kommission. Bei der Bestellung der übrigen Mitglieder ist den Interessen der Landwirtschaft und den Interessen der Jägerinnen und Jäger Rechnung zu tragen. \*
 
 <sup>2</sup> Die Kommission befindet über die Entschädigung für Wildschaden. Bis zu einem Streitwert von Fr. 1000.– entscheidet die Kommission abschliessend.
 
@@ -257,6 +257,7 @@ Lf. Nr. / Abl. 833
 | 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 10 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 19 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 7 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -267,6 +268,7 @@ Lf. Nr. / Abl. 833
 | Art. 4 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
 | Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 10 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 19 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 23 Abs. 1 | 26.06.2006 | 01.01.2007 | geändert | 946 / 2006, S. 541 |
