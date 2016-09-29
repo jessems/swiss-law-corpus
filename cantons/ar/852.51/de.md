@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "852.51"
 title: "Verordnung zur Interkantonalen Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9195/de"
+version: "2016-09-30"
+source: "https://www.lexfind.ch/tolv/9196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2543"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zur Interkantonalen Vereinbarung für Soziale
 Einrichtungen
-vom 11. Dezember 2007 (Stand 1. Januar 2016)
+vom 11. Dezember 2007 (Stand 30. September 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf die Interkantonale Vereinbarung für Soziale Einrichtungen1) und
@@ -38,15 +38,16 @@ Soziale Einrichtungen (IVSE).
 Die Bestimmungen der IVSE zur Aufnahme von Personen (mit Wohnsitz im
 Kanton Appenzell Ausserrhoden) mit besonderen Betreuungs- und Förderungsbedürfnissen in geeigneten Einrichtungen ausserhalb ihres Wohnkantones3) finden sinngemäss auch Anwendung für die Aufnahme dieser Personen in Einrichtungen im Kanton Appenzell Ausserrhoden.
 Art. 2
+1
 
 Verbindungsstelle
 
-1
+Das Amt für Soziales führt eine Verbindungsstelle nach Art. 10 IVSE. *
 
-Das Amt für Soziale Einrichtungen des Departements Gesundheit und Soziales ist die Verbindungsstelle nach Art. 10 IVSE. *
 2
 
 Im Anwendungsbereich von Art. 1 Abs. 2 melden die Einrichtungen die Aufnahme von Personen der Verbindungsstelle.
+
 1)
 
 IVSE (bGS 852.5)
@@ -206,10 +207,6 @@ Die Kosten der Leistungsabgeltung übernimmt als zahlungspflichtige Stelle
 gemäss Art. 19 IVSE:
 a)
 
-b)
-c)
-d)
-
 Im Bereich A gemäss IVSE (Stationäre Einrichtungen für Kinder und
 Jugendliche):
 1.
@@ -219,13 +216,14 @@ worden ist;
 das Amt für Volksschule und Sport für Sonderschulen mit Internat, soweit der Aufenthalt von ihm angeordnet oder bewilligt worden ist;
 3. * die betroffene Gemeinde, soweit der Aufenthalt aus kindes- oder
 erwachsenenschutzrechtlichen Gründen angeordnet ist;
-im Bereich B gemäss IVSE (Einrichtungen für erwachsene Personen
-mit Behinderung) das Amt für Soziale Einrichtungen;
+b) * im Bereich B gemäss IVSE (Einrichtungen für erwachsene Personen
+mit Behinderung) das Amt für Soziales;
+c)
 im Bereich C gemäss IVSE (Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich) die betreffende Gemeinde;
+d)
 im Bereich D gemäss IVSE (Sonderschulen) das Amt für Volksschule
 und Sport, soweit der Aufenthalt von ihm angeordnet oder bewilligt
 worden ist.
-
 Art. 10
 1
 
@@ -406,6 +404,8 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+27.09.2016
+27.09.2016
 
 8
 
@@ -418,6 +418,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+30.09.2016
+30.09.2016
 
 Element
 Art. 9 Abs. 1, a), 3.
@@ -428,8 +430,12 @@ Art. 4 Abs. 1
 Art. 7 Abs. 1, a)
 Art. 7 Abs. 1, b)
 Art. 15 Abs. 1
+Art. 2 Abs. 1
+Art. 9 Abs. 1, b)
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -448,6 +454,8 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
 
 Ausserrhodische Gesetzessammlung
 
@@ -456,30 +464,36 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 2 Abs. 1
+Art. 2 Abs. 1
 Art. 4 Abs. 1
 Art. 7 Abs. 1, a)
 Art. 7 Abs. 1, b)
 Art. 9 Abs. 1, a), 3.
+Art. 9 Abs. 1, b)
 Art. 12 Abs. 1
 Art. 12 Abs. 3, a)
 Art. 15 Abs. 1
 
 Beschluss
 11.05.2015
+27.09.2016
 11.05.2015
 11.05.2015
 11.05.2015
 11.12.2012
+27.09.2016
 11.12.2012
 11.12.2012
 11.05.2015
 
 Inkrafttreten
 01.01.2016
+30.09.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2013
+30.09.2016
 01.01.2013
 01.01.2013
 01.01.2016
@@ -493,13 +507,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
+1321 / 2016, S. 1332
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1241 / 2012, S. 1504
+1321 / 2016, S. 1332
 1241 / 2012, S. 1504
 1241 / 2012, S. 1504
 1287 / 2015, S. 588
