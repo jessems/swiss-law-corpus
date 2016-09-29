@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "123.1"
 title: "Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige und von Reisedokumenten für Ausländer"
 lang: "de"
-version: "2012-03-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/123.1/versions/719/show_as_json"
+version: "2016-09-30"
+source: "https://ar.clex.ch/api/de/texts_of_law/123.1/versions/1118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2345"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausstellung von Ausweisen für Schweizer Staatsangehöri
 
 (Ausweisverordnung)
 
-vom 12.01.2010 (Stand 01.03.2012)
+vom 12.01.2010 (Stand 30.09.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 4 Ausweise für Ausländerinnen und Ausländer
 
-<sup>1</sup> Für Ausländerinnen und Ausländer mit Wohnsitz im Kanton erfasst das kantonale Passbüro, im Auftrag des Migrationsamtes, die biometrischen Daten für die Ausweisarten L, B, C, für das Visum von ausländischen Staatsangehörigen und für das schweizerische Reisedokument von ausländischen Personen.
+<sup>1</sup> Für Ausländerinnen und Ausländer mit Wohnsitz im Kanton erfasst das kantonale Passbüro, im Auftrag des Amtes für Inneres, die biometrischen Daten für die Ausweisarten L, B, C, für das Visum von ausländischen Staatsangehörigen und für das schweizerische Reisedokument von ausländischen Personen. \*
 
 ###### Art. 5 Gebühren
 
@@ -82,12 +82,14 @@ Lf. Nr. / Abl. 1148
 | 07.02.2012 | 01.03.2012 | Art. 7 | Titel geändert | 1205 / 2012, S. 140 |
 | 07.02.2012 | 01.03.2012 | Art. 7 Abs. 1 | geändert | 1205 / 2012, S. 140 |
 | 07.02.2012 | 01.03.2012 | Art. 7 Abs. 2 | geändert | 1205 / 2012, S. 140 |
+| 27.09.2016 | 30.09.2016 | Art. 4 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 12.01.2010 | 01.03.2010 | Erstfassung | 1148 |
+| Art. 4 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 7 | 07.02.2012 | 01.03.2012 | Titel geändert | 1205 / 2012, S. 140 |
 | Art. 7 Abs. 1 | 07.02.2012 | 01.03.2012 | geändert | 1205 / 2012, S. 140 |
 | Art. 7 Abs. 2 | 07.02.2012 | 01.03.2012 | geändert | 1205 / 2012, S. 140 |
