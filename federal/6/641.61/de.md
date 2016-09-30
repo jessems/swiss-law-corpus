@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG)"
 short: "MinöStG"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20160801-de-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20161001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Mineralölsteuergesetz
 641.61
 
 (MinöStG)
-vom 21. Juni 1996 (Stand am 1. August 2016)
+vom 21. Juni 1996 (Stand am 1. Oktober 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 86 sowie 131 Absatz 1 Buchstabe e und 2 der
@@ -642,6 +642,8 @@ Mineralölsteuergesetz
 
 641.61
 
+1bis Der Bundesrat regelt die Voraussetzungen für die Steuerbefreiung von Waren
+nach Absatz 1 Buchstaben g und h; die Steuerbehörde regelt das Verfahren.19
 2 Der Bundesrat kann Treibstoffe ganz oder teilweise von der Steuer befreien, wenn
 
 sie:
@@ -663,9 +665,8 @@ d.
 in Pilot- und Demonstrationsanlagen aus erneuerbaren Rohstoffen gewonnen
 werden.
 
-3 Treibstoffe, die durch die vom Bund konzessionierten Transportunternehmungen
+3 …20
 
-verwendet werden, sind ganz oder teilweise von der Steuer zu befreien.
 Art. 18
 
 Steuerrückerstattung
@@ -683,35 +684,49 @@ für versteuerte Waren, die in ein zugelassenes Lager rücküberführt werden,
 wenn der Lagerinhaber innerhalb von 30 Tagen nach Fälligkeit der Steuer
 einen Rückerstattungsantrag stellt.
 
+1bis Die Steuer wird ganz oder teilweise rückerstattet für Treibstoffe, die durch die
+vom Bund konzessionierten Transportunternehmungen verwendet werden.21
+1ter Der Steueranteil, der für Aufgaben und Aufwendungen im Zusammenhang mit
+
+dem Strassenverkehr bestimmt ist, wird rückerstattet für den Treibstoff von Pistenfahrzeugen.22
 2 Der Mineralölsteuerzuschlag wird rückerstattet, wenn der Treibstoff für die Land-
 
 oder Forstwirtschaft, den Naturwerkstein-Abbau oder die Berufsfischerei verwendet
-worden ist.19
+worden ist.23
 3 Das Eidgenössische Finanzdepartement kann die Rückerstattung der Steuer zulas-
 
 sen, wenn dafür eine wirtschaftliche Notwendigkeit nachgewiesen wird und die Ware
 zu einem im allgemeinen Interesse liegenden Zweck verwendet worden ist.
-3bis Für biogene Treibstoffe, welche die Anforderungen nach Artikel 12b Absätze 1
-und 3 nicht erfüllen, können keine Steuerrückerstattungen nach Absatz 3 geltend
-gemacht werden.20
-4 Der Bundesrat regelt das Rückerstattungsverfahren. Geringfügige Beträge werden
-
-nicht rückerstattet.
-5 Auf Rückerstattungen wird kein Zins bezahlt.
-
 19
 20
+21
+22
+23
 
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016
+(AS 2016 2993; BBl 2015 2363).
+Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Okt. 2016
+(AS 2016 2993; BBl 2015 2363).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016
+(AS 2016 2993; BBl 2015 2363).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016
+(AS 2016 2993; BBl 2015 2363).
 Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2693; BBl 2006 2427 2449).
-Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft vom 1. Aug. 2016 bis zum
-30. Juni 2020 (AS 2016 2661; BBl 2013 5737 5783).
 
 9
 
 641.61
 
 Steuern
+
+3bis Für biogene Treibstoffe, welche die Anforderungen nach Artikel 12b Absätze 1
+und 3 nicht erfüllen, können keine Steuerrückerstattungen nach Absatz 3 geltend
+gemacht werden.24
+4 Der Bundesrat regelt das Rückerstattungsverfahren. Geringfügige Beträge werden
+
+nicht rückerstattet.
+5 Auf Rückerstattungen wird kein Zins bezahlt.
 
 5. Abschnitt: Steuererhebung
 Art. 19
@@ -720,7 +735,7 @@ Steueranmeldung
 
 1 Wer Waren nach diesem Gesetz einführt, muss gleichzeitig mit der Zollanmeldung
 
-eine Steueranmeldung abgeben.21
+eine Steueranmeldung abgeben.25
 2 Personen, die zur periodischen Steueranmeldung berechtigt sind, können die ein-
 
 geführten Waren provisorisch anmelden. Sie müssen für die Steuer und die anderen
@@ -737,7 +752,7 @@ definitive Steueranmeldung abgeben.
 
 2 Der Bundesrat setzt die Fristen für die periodische Steueranmeldung fest.
 
-Art. 20a22
+Art. 20a26
 
 Treibstoffgemische
 
@@ -761,6 +776,25 @@ den Anteil anderer Treibstoffe.
 2 Treibstoffanteile, die eine geringe Menge nicht überschreiten, müssen nicht separat
 
 angemeldet werden. Der Bundesrat legt die Menge fest.
+
+24
+25
+26
+
+10
+
+Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft vom 1. Aug. 2016 bis zum
+30. Juni 2020 (AS 2016 2661; BBl 2013 5737 5783).
+Fassung gemäss Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259).
+Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft vom 1. Aug. 2016 bis zum
+30. Juni 2020 (AS 2016 2661; BBl 2013 5737 5783).
+
+Mineralölsteuergesetz
+
+641.61
+
 3 Die Steuererleichterung kann in Form eines Vorschusses gewährt werden. Der
 
 Vorschuss wird auf Grundlage des für die anderen Treibstoffe geltenden Steuersatzes
@@ -774,22 +808,6 @@ Steuerveranlagung
 1 Bei periodischer Steueranmeldung wird der Steuerbetrag aufgrund der definitiven
 
 Steueranmeldung erhoben.
-
-21
-22
-
-10
-
-Fassung gemäss Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259).
-Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft vom 1. Aug. 2016 bis zum
-30. Juni 2020 (AS 2016 2661; BBl 2013 5737 5783).
-
-Mineralölsteuergesetz
-
-641.61
-
 2 In den anderen Fällen setzt die Steuerbehörde den Steuerbetrag fest.
 3 Die Steueranmeldung ist für die Person, die sie ausgestellt hat, als Grundlage für die
 
@@ -825,7 +843,7 @@ wenn der Steueranspruch aus anderen Gründen als gefährdet erscheint.
 2 Die Sicherstellungsverfügung ist sofort vollstreckbar. Sie gilt als Arrestbefehl im
 
 Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs vom
-11. April 188923; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
+11. April 188927; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
 Art. 24
 
 Nachforderung und Rückzahlung der Steuer
@@ -838,6 +856,16 @@ fordert sie den Betrag innerhalb eines Jahres nach Eröffnung der Verfügung nac
 
 festgestellt, dass eine Steuer zu Unrecht erhoben worden ist, so wird der zuviel
 bezahlte Steuerbetrag von Amtes wegen rückerstattet.
+27
+
+SR 281.1
+
+11
+
+641.61
+
+Steuern
+
 Art. 25
 
 Verjährung der Steuerforderung
@@ -847,8 +875,6 @@ Verjährung der Steuerforderung
 entstanden ist.
 2 Die Verjährung wird unterbrochen:
 
-23
-
 a.
 
 wenn die steuerpflichtige Person die Steuerforderung anerkennt;
@@ -856,14 +882,6 @@ wenn die steuerpflichtige Person die Steuerforderung anerkennt;
 b.
 
 durch jede Amtshandlung, mit der die Steuerforderung bei der steuerpflichtigen Person geltend gemacht wird.
-
-SR 281.1
-
-11
-
-641.61
-
-Steuern
 
 3 Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen.
 4 Die Steuerforderung verfällt in jedem Fall 15 Jahre nach Ablauf des Kalenderjahres,
@@ -922,10 +940,16 @@ zugelassenen Lagern fest; die Steuerbehörde erteilt die Bewilligung.
 
 a.
 
+12
+
 wenn die Voraussetzungen für die Bewilligungserteilung nicht mehr gegeben
 sind; oder
 
+Mineralölsteuergesetz
+
 b.
+
+641.61
 
 wenn der zugelassene Lagerinhaber seinen Verpflichtungen nach diesem
 Gesetz nicht nachkommt.
@@ -939,13 +963,7 @@ Aufsicht
 
 Die zugelassenen Lager können der Aufsicht durch die Steuerbehörde unterstellt
 werden.
-12
-
-Mineralölsteuergesetz
-
 Art. 30
-
-641.61
 
 Sicherheitsleistung
 
@@ -990,6 +1008,12 @@ wenn die Ausfuhr der Ware zollamtlich bestätigt worden ist.
 
 steuerten Waren melden.
 
+13
+
+641.61
+
+Steuern
+
 7. Abschnitt: Statistik
 Art. 33
 1 Die Steuerbehörde führt eine Statistik über den Verkehr mit Waren, die diesem
@@ -998,12 +1022,6 @@ Gesetz unterliegen.
 2 Die erfassten Daten werden für den Vollzug dieses Gesetzes und für die Erstellung
 
 von Statistiken verwendet. Der Bundesrat regelt die Einzelheiten.
-
-13
-
-641.61
-
-Steuern
 
 8. Abschnitt: Rechtsmittel
 Art. 34
@@ -1019,7 +1037,7 @@ Sicherstellung.
 2 Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Ver-
 
 waltungsbeschwerdeverfahren (Art. 51 ff. Verwaltungsverfahrensgesetz vom
-20. Dez. 196824).
+20. Dez. 196828).
 Art. 35
 
 Beschwerde an die Zollkreisdirektionen und
@@ -1034,26 +1052,17 @@ von 60 Tagen bei der Zollkreisdirektion;
 
 b.
 
-in anderen Fällen: innerhalb von 30 Tagen bei der Oberzolldirektion.25
+in anderen Fällen: innerhalb von 30 Tagen bei der Oberzolldirektion.29
 
 2 Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von
 
-30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.26
-Art. 3627
-Art. 37
+30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.30
+Art. 3631
 
-Beschwerde gegen Sicherstellungsverfügungen
-
-1 …28
-2 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wir-
-
-kung.
-
-24
-25
-26
-27
 28
+29
+30
+31
 
 14
 
@@ -1064,14 +1073,21 @@ Fassung gemäss Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 200
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Mineralölsteuergesetz
 
+Art. 37
+
 641.61
 
-9. Abschnitt: Strafbestimmungen29
+Beschwerde gegen Sicherstellungsverfügungen
+
+1 …32
+2 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wir-
+
+kung.
+
+9. Abschnitt: Strafbestimmungen33
 Art. 38
 
 Gefährdung oder Hinterziehung der Steuer
@@ -1081,7 +1097,7 @@ Gefährdung oder Hinterziehung der Steuer
 einer anderen Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder
 zu verschaffen versucht, wird mit Busse bis zum Fünffachen der gefährdeten oder
 hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben
-die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 197430.
+die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 197434.
 2 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die
 
 Hälfte erhöht. Zudem kann auf Gefängnis erkannt werden. Als erschwerende Umstände gelten:
@@ -1108,49 +1124,49 @@ Wer Waren, von denen er oder sie weiss oder annehmen muss, dass die darauf
 geschuldete Steuer hinterzogen worden ist, erwirbt, sich schenken lässt, zu Pfand oder
 sonst wie in Gewahrsam nimmt, verheimlicht, absetzen hilft oder in Verkehr bringt,
 wird nach der Strafandrohung bestraft, die für die Täterschaft gilt.
+
+32
+33
+
+34
+
+Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+SR 313.0
+
+15
+
+641.61
 Art. 40
+
+Steuern
 
 Verletzung der Aufzeichnungs- und Meldepflicht
 
 Wer die in Artikel 31 vorgeschriebenen Aufzeichnungen vorsätzlich oder fahrlässig
 nicht oder nur mangelhaft führt oder die periodischen Meldungen an die Steuerbehörde ganz oder teilweise unterlässt, wird mit Busse bis zu 10 000 Franken bestraft.
-Art. 4131
+Art. 4135
 
 Ordnungswidrigkeiten
 
 Wer vorsätzlich oder grobfahrlässig einer Vorschrift dieses Gesetzes oder eines
 Ausführungserlasses oder einer aufgrund solcher Vorschriften erlassenen Weisung
 oder einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn oder sie
-29
-
-30
-31
-
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-SR 313.0
-Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Juli 2008 (AS 2008 579;
-BBl 2006 4259).
-
-15
-
-641.61
-
-Steuern
-
 gerichteten Einzelverfügung zuwiderhandelt, wird mit Busse bis zu 5000 Franken
 bestraft.
 Art. 42
 
-Verhältnis zum Verwaltungsstrafrechtsgesetz32
+Verhältnis zum Verwaltungsstrafrechtsgesetz36
 
 1 Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März
 
 1974 verfolgt und beurteilt.
 2 Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
 
-Art. 4333
+Art. 4337
 
 10. Abschnitt: Übergangsbestimmungen
 Art. 44
@@ -1173,6 +1189,22 @@ Waren innerhalb und ausserhalb von zugelassenen Lagern
 1 Wer Waren, die vor Inkrafttreten dieses Gesetzes unverzollt eingelagert worden
 
 sind, ausserhalb von zugelassenen Lagern lagert, muss die Steuer am Tag des Inkrafttretens dieses Gesetzes bezahlen.
+35
+36
+37
+
+16
+
+Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Juli 2008 (AS 2008 579;
+BBl 2006 4259).
+SR 313.0
+Aufgehoben durch Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, mit Wirkung seit
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+
+Mineralölsteuergesetz
+
+641.61
+
 2 Die
 
 nachweislich vor Inkrafttreten dieses Gesetzes bezahlten Zollabgaben für
@@ -1186,20 +1218,6 @@ Heizöl
 1 Wer Waren besitzt, die vor Inkrafttreten dieses Gesetzes als Heizöl zu Feuerungs-
 
 zwecken verzollt worden sind und die nicht vorschriftsgemäss gefärbt und gekennzeichnet sind, muss die Differenz zwischen den bezahlten Zollabgaben und der Steuer
-
-32
-33
-
-16
-
-SR 313.0
-Aufgehoben durch Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, mit Wirkung seit
-1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-
-Mineralölsteuergesetz
-
-641.61
-
 für Dieselöl am Tag des Inkrafttretens dieses Gesetzes bezahlen, ausgenommen für
 Heizöl mittel und Heizöl schwer.
 2 Die nach Zollrecht nicht reverspflichtigen Verbraucher und Verbraucherinnen von
@@ -1222,9 +1240,9 @@ Art. 49
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199734
+Datum des Inkrafttretens: 1. Januar 199738
 
-34
+38
 
 BRB vom 20. Nov. 1996
 
@@ -1234,11 +1252,11 @@ BRB vom 20. Nov. 1996
 
 Steuern
 
-Anhang 135
+Anhang 139
 (Art. 12 Abs. 1)
 
 Mineralölsteuertarif
-Zolltarifnummer36
+Zolltarifnummer40
 
 Warenbezeichnung
 
@@ -1267,9 +1285,9 @@ bei 15 °C
 2709.
 2710.
 
-35
+39
 
-36
+40
 
 18
 
@@ -1452,9 +1470,9 @@ Erdgas und andere gasförmige Kohlenwasserstoffe:
 
 641.61
 
-Zolltarifnummer
-
 Steuern
+
+Zolltarifnummer
 
 Warenbezeichnung
 
@@ -1693,6 +1711,8 @@ Fr.
 
 641.61
 
+Steuern
+
 Zolltarifnummer
 
 4310
@@ -1700,8 +1720,6 @@ Zolltarifnummer
 4910
 5010
 6010
-
-Steuern
 
 Warenbezeichnung
 
@@ -1795,7 +1813,7 @@ Zolltarifnummer
 
 3826.
 
-...
+…
 
 9030
 
@@ -1826,11 +1844,11 @@ Fr.
 
 Steuern
 
-Anhang 1a37
+Anhang 1a41
 (Art. 12a Abs. 2)
 
 Steuertarif für Erd- und Flüssiggas als Treibstoff
-Zolltarifnummer38
+Zolltarifnummer42
 
 2711.
 
@@ -1843,7 +1861,7 @@ Zolltarifnummer38
 
 Warenbezeichnung
 
-SteuerSteuererSteuerbelastung39 leichterung belastung
+SteuerSteuererSteuerbelastung43 leichterung belastung
 (Art. 12)
 
 (Art. 12a)
@@ -1961,10 +1979,10 @@ je 1000 kg
 2110
 2910
 
-37
-38
+41
+42
 
-39
+43
 
 24
 
@@ -1993,9 +2011,9 @@ Mineralölsteuergesetz
 Anhang 2
 
 Änderung bisherigen Rechts
-…40
+…44
 
-40
+44
 
 Die Änderungen können unter AS 1996 3371 konsultiert werden.
 
