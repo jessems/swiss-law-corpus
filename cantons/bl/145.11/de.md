@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/12539/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/12544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Sicherheitsdirektion *
-Vom 23. Oktober 1984 (Stand 1. Januar 2015)
+Vom 23. Oktober 1984 (Stand 1. Oktober 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 19831) und
@@ -390,7 +390,8 @@ Genehmigung von Amtsstempeln und Amtssiegeln der privaten Notarinnen und Notare 
 § 13 *
 Amt für Migration
 1
-Das Amt für Migration hat die Aufgaben und Befugnisse, die ihm die Gesetzgebung beim Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen überträgt.
+Das Amt für Migration hat die Aufgaben und Befugnisse, die ihm die Gesetzgebung beim Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen überträgt. Es ist auch zuständig für den Vollzug der strafrechtlichen
+Landesverweisung gemäss den Art. 66a-d des Schweizerischen Strafgesetzbuches4). *
 2
 Es umfasst folgende Abteilungen:
 a.
@@ -399,14 +400,16 @@ b.
 Asylbereich / Ungeregelte Aufenthalte,
 c.
 Zentrale Dienste.
-§ 14 *
-Jugendanwaltschaft
-1
-Die Jugendanwaltschaft hat die Aufgaben und Befugnisse, die ihr die Gesetzgebung im Bereich der Jugendstrafrechtspflege überträgt.
 
-1) GS 33.140, SGS 211.1A
-2) GS 31.262, SGS 110
-3) SR 210
+1)
+2)
+3)
+4)
+
+GS 33.140, SGS 211.1A
+GS 31.262, SGS 110
+SR 210
+SR 311.0, Stand 1. Oktober 2016.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -415,8 +418,12 @@ GS 28.710
 145.11
 
 8
-2
 
+§ 14 *
+Jugendanwaltschaft
+1
+Die Jugendanwaltschaft hat die Aufgaben und Befugnisse, die ihr die Gesetzgebung im Bereich der Jugendstrafrechtspflege überträgt.
+2
 Sie besteht aus der leitenden Jugendanwältin oder dem leitenden Jugendanwalt, den Jugendanwältinnen und Jugendanwälten, den Untersuchungsbeauftragten, den Sozialarbeiterinnen und Sozialarbeitern und dem Sekretariat. *
 § 15 *
 Polizei Basel-Landschaft
@@ -464,6 +471,15 @@ f.
 Lernfahrausweise,
 g.
 Fahrzeuge.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+9
+
 § 18 *
 Rechtsdienst des Regierungsrats
 1
@@ -473,16 +489,7 @@ die Beschwerdeinstruktion im Rahmen der Vorbereitung von Beschwerdeentscheiden d
 sachlich zuständigen Direktion wahrgenommen wird;
 b.
 die Mitwirkung bei der Ausarbeitung von Rechtserlassen;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-9
 c.
-
 die Ausarbeitung von juristischen Gutachten und Mitberichten zu Handen
 des Landrates, des Regierungsrats und der Direktionen;
 d.
@@ -517,15 +524,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher bezeichnet auf Antrag
 der Ersten Staatsanwältin oder des Ersten Staatsanwalts eine Stellvertreterin
 oder einen Stellvertreter aus dem Kreis der Leitenden Staatsanwältinnen und
 Leitenden Staatsanwälte.
-§ 19d * Organisation
-1
-Die Staatsanwaltschaft gliedert sich wie folgt:
-a.
-Leitung,
-b.
-Allgemeine Hauptabteilung I (inklusive passive Rechtshilfe für die gesamte Staatsanwaltschaft),
-c.
-Allgemeine Hauptabteilung II,
+
 1) SR 312.0
 2) GS 37.85, SGS 250
 
@@ -536,16 +535,24 @@ GS 28.710
 145.11
 
 10
+
+§ 19d * Organisation
+1
+Die Staatsanwaltschaft gliedert sich wie folgt:
+a.
+Leitung,
+b.
+Allgemeine Hauptabteilung I (inklusive passive Rechtshilfe für die gesamte Staatsanwaltschaft),
+c.
+Allgemeine Hauptabteilung II,
 d.
-e.
-f.
-g.
-
 Allgemeine Hauptabteilung III,
+e.
 Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität,
+f.
 Hauptabteilung Wirtschaftskriminalität,
+g.
 Hauptabteilung Strafbefehle.
-
 § 19e * Geschäftsleitung
 1
 Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich
@@ -579,15 +586,6 @@ Verbrechen und Vergehen, die auf dem Gebiet des kaufmännischen Verkehrs
 begangen worden sind, und
 a.
 denen umfangreiche, komplizierte oder schwerwiegende Vorgänge zugrunde liegen oder
-b.
-deren Untersuchung besondere wirtschaftliche oder buchhalterische
-Kenntnisse erfordert.
-4
-Die Hauptabteilung Strafbefehle ist zuständig für die Verfolgung beziehungsweise Beurteilung von
-a.
-richterlichen Verboten,
-b.
-sämtlichen Straftaten aus dem Bereich der Strassenverkehrsgesetzgebung,
 1) GS 37.85, SGS 250
 2) SR 311.0
 3) SR 812.121
@@ -596,14 +594,22 @@ sämtlichen Straftaten aus dem Bereich der Strassenverkehrsgesetzgebung,
 
 GS 28.710
 
-11
-
 145.11
 
-c.
-d.
+11
+b.
 
+deren Untersuchung besondere wirtschaftliche oder buchhalterische
+Kenntnisse erfordert.
+4
+Die Hauptabteilung Strafbefehle ist zuständig für die Verfolgung beziehungsweise Beurteilung von
+a.
+richterlichen Verboten,
+b.
+sämtlichen Straftaten aus dem Bereich der Strassenverkehrsgesetzgebung,
+c.
 Übertretungen und
+d.
 Vergehen, sofern
 1.
 sie mit wenig Untersuchungshandlungen verbunden sind und
@@ -612,7 +618,6 @@ voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Artikel 
 3.
 voraussichtlich mittels Strafbefehl, Nichtanhandnahmeverfügung
 oder Einstellungsverfügung erledigt werden können.
-
 § 19h * Abweichende sachliche Zuständigkeiten
 1
 Die Erste Staatsanwältin oder der Erste Staatsanwalt kann jederzeit Strafverfahren abweichend von der in dieser Verordnung festgelegten Zuständigkeit einer Hauptabteilung oder einer bestimmten Staatsanwältin oder einem bestimmten Staatsanwalt zuweisen oder zur eigenen Bearbeitung an sich ziehen.
@@ -633,24 +638,29 @@ Strafbefehle in Übertretungsstrafsachen zu erlassen.
 1
 Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung
 vom 19. September 19782) wird wie folgt geändert: ...3)
+1) SR 312.0
+2) SGS 145.51, GS 26.779
+3) GS 28.717, SGS
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+12
+
+145.11
+
 2
+
 Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom
-10. Dezember 19744) wird wie folgt geändert: ...5)
+10. Dezember 19741) wird wie folgt geändert: ...2)
 § 22
 Inkrafttreten
 1
 Diese Ordnung tritt am 1. November 1984 in Kraft.
-1)
-2)
-3)
-4)
-5)
 
-SR 312.0
-SGS 145.51, GS 26.779
-GS 28.717, SGS
-SGS 145.31, GS 25.671
-GS 28.717
+1) SGS 145.31, GS 25.671
+2) GS 28.717
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -658,7 +668,7 @@ GS 28.710
 
 145.11
 
-12
+13
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1057,7 +1067,7 @@ GS 28.710
 
 145.11
 
-13
+14
 Beschluss
 
 Inkraft seit
@@ -1458,13 +1468,23 @@ geändert
 
 GS 2014.107
 
+05.07.2016
+
+01.10.2016
+
+§ 13 Abs. 1
+
+geändert
+
+GS 2016.032
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
 
 145.11
 
-14
+15
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1863,7 +1883,7 @@ GS 28.710
 
 145.11
 
-15
+16
 Element
 
 Beschluss
@@ -2103,6 +2123,16 @@ GS 37.684
 totalrevidiert
 
 GS 34.760
+
+§ 13 Abs. 1
+
+05.07.2016
+
+01.10.2016
+
+geändert
+
+GS 2016.032
 
 § 14
 
