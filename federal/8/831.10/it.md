@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Legge federale del 20 dicembre 1946 sull'assicurazione per la vecchiaia e per i superstiti (LAVS)"
 short: "LAVS"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20150101-it-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20161001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ su l’assicurazione per la vecchiaia e per i superstiti
 831.10
 
 (LAVS)1
-del 20 dicembre 1946 (Stato 1° gennaio 2015)
+del 20 dicembre 1946 (Stato 1° ottobre 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34quater della Costituzione federale2 (Cost.);3
@@ -385,8 +385,8 @@ dipendenti in occasione di avvenimenti particolari.
 
 Art. 641
 
-2. Contributi degli assicurati il cui datore di lavoro non è tenuto
-a pagare contributi 42
+2. Contributi degli assicurati il cui datore di lavoro non è tenuto a
+pagare contributi 42
 
 1 Gli assicurati il cui datore di lavoro non è tenuto a pagare contributi versano contri-
 
@@ -1816,7 +1816,7 @@ moltiplicato per 8/600.
 168
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta
 mod. è tenuto conto in tutto il presente testo
 169 Nuovo testo giusta il n. I della LF del 13 dic. 1991, in vigore dal 1° gen. 1992
 (RU 1992 1286; FF 1991 I 181).
@@ -1864,8 +1864,8 @@ la riduzione delle due rendite assegnate agli assicurati con durata di contribuz
 incompleta.
 Art. 35bis 174
 
-3. Supplemento accordato alle vedove e ai vedovi beneficiari
-di una rendita di vecchiaia
+3. Supplemento accordato alle vedove e ai vedovi beneficiari di una
+rendita di vecchiaia
 
 Le vedove e i vedovi beneficiari di una rendita di vecchiaia hanno diritto a un supplemento del 20 per cento sulla propria rendita. La rendita e il supplemento non
 devono superare l’importo massimo della rendita di vecchiaia.
@@ -1965,10 +1965,9 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-3 Il Consiglio federale emana disposizioni particolari sulla graduazione delle rendite.
+3 Il Consiglio federale emana disposizioni particolari sulla graduazione delle rendi-
 
-Esso è autorizzato a emanare una regolamentazione speciale per gli assicurati con un
-lungo periodo di contribuzione e relativamente pochi anni di contribuzione mancanti.182
+te.182
 
 IV. Età flessibile per il godimento della rendita183
 Art. 39184
@@ -2731,8 +2730,8 @@ sistematicamente il numero d’assicurato per adempiere i loro compiti se lo pre
 una legge cantonale.
 Art. 50f265
 
-Comunicazione del numero d’assicurato nell’ambito
-dell’esecuzione del diritto cantonale
+Comunicazione del numero d’assicurato nell’ambito dell’esecuzione
+del diritto cantonale
 
 I servizi e le istituzioni che utilizzano sistematicamente il numero d’assicurato conformemente all’articolo 50d capoverso 2 o all’articolo 50e capoversi 2 e 3 possono
 comunicarlo ad altri se non vi si oppongono interessi manifestamente degni di
@@ -2777,8 +2776,7 @@ servizi e istituzioni. L’elenco è pubblicato annualmente.
 
 a.
 
-adottare misure tecniche e organizzative per l’utilizzazione del numero
-d’assicurato corretto e la protezione contro la sua utilizzazione abusiva;
+adottare misure tecniche e organizzative per l’utilizzazione del numero d’assicurato corretto e la protezione contro la sua utilizzazione abusiva;
 
 b.
 
@@ -2912,8 +2910,8 @@ a.279 si possa prevedere, secondo il numero dei membri e la composizione delle
 associazioni, che la costituenda cassa di compensazione comprenderà almeno 2000 datori di lavoro oppure persone esercitanti un’attività lucrativa indipendente, o incasserà contributi di almeno 50 milioni di franchi l’anno;
 b.
 
-la decisione di costituire una cassa di compensazione sia stata presa
-dall’organo dell’associazione competente a modificare gli statuti, alla maggioranza di tre quarti dei voti emessi, e sia stata documentata con atto pubblico.
+la decisione di costituire una cassa di compensazione sia stata presa dall’organo dell’associazione competente a modificare gli statuti, alla maggioranza
+di tre quarti dei voti emessi, e sia stata documentata con atto pubblico.
 
 2 Se parecchie delle associazioni indicate nel capoverso 1 costituiscono insieme una
 
@@ -3393,8 +3391,8 @@ essere invocata dalle casse di compensazione e dalle persone interessate entro
 30 giorni dal ricevimento dell’avviso riguardante l’affiliazione.308
 Art. 64a309
 
-Competenza per la determinazione e il versamento delle rendite
-per coniugi
+Competenza per la determinazione e il versamento delle rendite per
+coniugi
 
 La fissazione e il versamento delle rendite per coniugi incombono alla cassa di
 compensazione che deve versare la rendita del coniuge che per primo raggiunge
@@ -3937,8 +3935,21 @@ dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Art. 94353
-Art. 95354
+Art. 93bis353
+
+Informazione della Segreteria di Stato della migrazione
+
+1 L’Ufficio centrale di compensazione confronta periodicamente i numeri d’assicurato delle persone dei settori dell’asilo e degli stranieri comunicatigli dalla Segreteria
+di Stato della migrazione (SEM) per le quali i Cantoni ricevono indennizzi a titolo
+forfettario con le registrazioni nei conti individuali notificategli dalle casse di compensazione.
+2 Se constata che una persona notificata ha realizzato un reddito da attività lucrativa,
+l’Ufficio centrale di compensazione lo comunica d’ufficio alla SEM per la verifica
+degli indennizzi versati a titolo forfettario e il conteggio corretto del contributo
+speciale.
+3 La Confederazione versa un contributo forfettario per indennizzare proporzionalmente le spese sostenute dall’Ufficio centrale di compensazione e dalle casse di
+compensazione per il confronto, la trasmissione e la gestione dei dati.
+Art. 94354
+Art. 95355
 
 Assunzione delle spese e tasse postali
 
@@ -3956,36 +3967,25 @@ c.
 
 della cassa di compensazione indicata nell’articolo 62 capoverso 2 per quanto derivino dall’applicazione dell’assicurazione per la vecchiaia e per i superstiti. Le spese risultanti dall’applicazione dell’assicurazione facoltativa
 sono rimborsate soltanto fino a concorrenza dell’ammontare non coperto dai
-contributi per le spese di amministrazione.355 356
+contributi per le spese di amministrazione.356 357
 
 1bis Il Fondo di compensazione AVS rimborsa inoltre alla Confederazione le altre
 spese derivanti dall’applicazione dell’assicurazione per la vecchiaia e per i superstiti
 e da un’informazione generale degli assicurati in merito ai contributi e alle prestazioni. Dopo aver consultato il consiglio d’amministrazione del Fondo di compensazione AVS, il Consiglio federale fissa l’importo che può essere utilizzato per
-l’informazione degli assicurati.357
-1ter Il Fondo di compensazione AVS assume anche le spese sostenute dalla Confede-
-
-razione per effettuare o far effettuare studi scientifici sull’attuazione e sugli effetti
-della presente legge al fine di migliorare il funzionamento dell’assicurazione.358
-1quater Su richiesta dell’ufficio federale competente, il Fondo di compensazione AVS
-assume le spese per lo sviluppo di applicazioni informatiche che comportino agevolazioni sia per le casse di compensazione sia per gli assicurati e i datori di lavoro.359
-2 Il Fondo di compensazione AVS assume le tasse postali derivanti dall’applicazione
-
-dell’assicurazione per la vecchiaia e per i superstiti.360 Esse devono essere rifuse in
-una cifra globale all’amministrazione postale. Il Consiglio federale emanerà le
-disposizioni particolari delimitanti l’affrancatura in blocco.
+l’informazione degli assicurati.358
 
 353
-
 354
+
 355
 356
 357
 358
-359
-360
 
 58
 
+Introdotto dal n. 3 dell’all. alla LF del 25 set. 2015, in vigore dal 1° ott. 2016
+(RU 2016 3101; FF 2014 6917).
 Abrogato dal n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
 1994 V 897, 1999 3896).
@@ -3997,52 +3997,56 @@ Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), 
 dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-Introdotto dal n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore
-dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-Introdotto dal n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore
-dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
-vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 
 Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-3 Le spese derivanti all’Ufficio centrale di compensazione dall’applicazione della
-legge federale del 20 giugno 1952361 sugli assegni familiari nell’agricoltura e le
-spese per l’affrancatura in blocco sono coperte in conformità degli articoli 18 capoverso 4 e 19 di tale legge.362
+1ter Il Fondo di compensazione AVS assume anche le spese sostenute dalla Confede-
 
-Art. 95a363
-Art. 96364
-Art. 97365
+razione per effettuare o far effettuare studi scientifici sull’attuazione e sugli effetti
+della presente legge al fine di migliorare il funzionamento dell’assicurazione.359
+1quater Su richiesta dell’ufficio federale competente, il Fondo di compensazione AVS
+assume le spese per lo sviluppo di applicazioni informatiche che comportino agevolazioni sia per le casse di compensazione sia per gli assicurati e i datori di lavoro.360
+2 Il Fondo di compensazione AVS assume le tasse postali derivanti dall’applicazione
+
+dell’assicurazione per la vecchiaia e per i superstiti.361 Esse devono essere rifuse in
+una cifra globale all’amministrazione postale. Il Consiglio federale emanerà le
+disposizioni particolari delimitanti l’affrancatura in blocco.
+3 Le spese derivanti all’Ufficio centrale di compensazione dall’applicazione della
+legge federale del 20 giugno 1952362 sugli assegni familiari nell’agricoltura e le
+spese per l’affrancatura in blocco sono coperte in conformità degli articoli 18 capoverso 4 e 19 di tale legge.363
+
+Art. 95a364
+Art. 96365
+Art. 97366
 
 Revoca dell’effetto sospensivo
 
 La cassa di compensazione può, nella sua decisione, togliere l’effetto sospensivo a
 un eventuale ricorso anche se la decisione riguarda prestazioni in denaro; per il resto
 trova applicazione l’articolo 55 capoversi 2–4 della legge federale del 20 dicembre
-1968366 sulla procedura amministrativa.
-Art. 98367
-Art. 99368
-Art. 100369
-Art. 101370
+1968367 sulla procedura amministrativa.
 
+359
+360
 361
 362
 363
-
 364
 
 365
 
 366
+
 367
 
-368
-369
-
-370
-
+Introdotto dal n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore
+dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+Introdotto dal n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore
+dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
+vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 RS 836.1
 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore
 dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
@@ -4057,16 +4061,6 @@ Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte gener
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
 RS 172.021
-Abrogato dall’art. 18 della LF del 19 mar. 1965 sulle prestazioni complementari
-all’assicurazione per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1966
-(RU 1965 535; FF 1964 1786).
-Abrogato dal n. 13 dell’all. della LF del 16 dic. 1994, con effetto dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Abrogato dal n. II 409 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991
-(RU 1991 362; FF 1988 II 1149).
-Abrogato dal n. I 1 della LF del 5 ott. 1984, con effetto dal 1° gen. 1986 (RU 1985 2002;
-FF 1981 III 677).
 
 59
 
@@ -4074,11 +4068,15 @@ FF 1981 III 677).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Art. 101bis 371 Sussidi per l’assistenza alle persone anziane
+Art. 98368
+Art. 99369
+Art. 100370
+Art. 101371
+Art. 101bis 372 Sussidi per l’assistenza alle persone anziane
 1 L’assicurazione può accordare sussidi alle spese di personale e di organizzazione
 
 delle istituzioni private di utilità pubblica attive a livello nazionale per l’esecuzione
-dei seguenti compiti a favore delle persone anziane:372
+dei seguenti compiti a favore delle persone anziane:373
 a.
 
 consulenza, assistenza e occupazione;
@@ -4089,34 +4087,37 @@ corsi che servono a mantenere oppure a migliorare le facoltà intellettuali o
 fisiche, a permettere di attendere autonomamente alla propria persona e a
 stabilire contatti col proprio ambiente;
 
-c.373 coordinamento e sviluppo;
-d.374 perfezionamento professionale per il personale ausiliario.
+c.374 coordinamento e sviluppo;
+d.375 perfezionamento professionale per il personale ausiliario.
 2 Il versamento dei sussidi avviene mediante contratti di prestazioni. Il Consiglio
 
 federale stabilisce i criteri di sussidio e fissa i limiti massimi dei sussidi. Può subordinare il loro versamento ad altre condizioni e oneri. L’Ufficio federale competente
-conclude i contratti di prestazioni e disciplina il calcolo dei sussidi e i dettagli delle
-condizioni per la loro concessione.375
-3 …376
-4 L’assicurazione non sussidierà le spese di cui al capoverso 1 se già sussidiate in
 
-virtù di altre leggi federali.
-Art. 101ter377
+368
+
+369
+370
 
 371
 372
-
 373
 
 374
 
 375
 
-376
-
-377
-
 60
 
+Abrogato dall’art. 18 della LF del 19 mar. 1965 sulle prestazioni complementari
+all’assicurazione per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1966
+(RU 1965 535; FF 1964 1786).
+Abrogato dal n. 13 dell’all. della LF del 16 dic. 1994, con effetto dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Abrogato dal n. II 409 della LF del 15 dic. 1989 concernente l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991
+(RU 1991 362; FF 1988 II 1149).
+Abrogato dal n. I 1 della LF del 5 ott. 1984, con effetto dal 1° gen. 1986 (RU 1985 2002;
+FF 1981 III 677).
 Introdotto dal n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
 Nuovo testo giusta il n. II 24 della LF del 6 ott. 2006 (Nuova impostazione della
@@ -4129,6 +4130,52 @@ in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 24 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+
+Assicurazione per la vecchiaia e per i superstiti. LF
+
+831.10
+
+conclude i contratti di prestazioni e disciplina il calcolo dei sussidi e i dettagli delle
+condizioni per la loro concessione.376
+3 …377
+4 L’assicurazione non sussidierà le spese di cui al capoverso 1 se già sussidiate in
+
+virtù di altre leggi federali.
+Art. 101ter378
+
+Parte seconda: Finanziamento
+Capo primo: Mezzi finanziari
+Art. 102379
+
+Norma380
+
+1 Le prestazioni dell’assicurazione per la vecchiaia e per i superstiti sono finanziate
+
+con:
+a.
+
+i contributi degli assicurati e dei datori di lavoro;
+
+b.381 il contributo della Confederazione;
+c.
+
+gli interessi del Fondo di compensazione AVS;
+
+d.382 le entrate provenienti dal regresso contro i terzi responsabili.
+2 L’assegno per grandi invalidi è finanziato esclusivamente dalla Confederazione.383
+
+376
+
+377
+
+378
+
+379
+380
+381
+382
+383
+
 Nuovo testo giusta il n. II 24 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
@@ -4138,64 +4185,6 @@ finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con 
 Introdotto dal n. I della LF del 21 giu. 2002 (RU 2002 3475; FF 2002 715). Abrogato dal
 n. 107 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto
 dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-
-Assicurazione per la vecchiaia e per i superstiti. LF
-
-831.10
-
-Parte seconda: Finanziamento
-Capo primo: Mezzi finanziari
-Art. 102378
-
-Norma379
-
-1 Le prestazioni dell’assicurazione per la vecchiaia e per i superstiti sono finanziate
-
-con:
-a.
-
-i contributi degli assicurati e dei datori di lavoro;
-
-b.380 il contributo della Confederazione;
-c.
-
-gli interessi del Fondo di compensazione AVS;
-
-d.381 le entrate provenienti dal regresso contro i terzi responsabili.
-2 L’assegno per grandi invalidi è finanziato esclusivamente dalla Confederazione.382
-
-Art. 103383
-
-Contributo federale
-
-1 Il contributo della Confederazione ammonta al 19,55 per cento delle uscite annue
-
-dell’assicurazione; da questo importo è dedotto il contributo all’assegno per grandi
-invalidi conformemente all’articolo 102 capoverso 2.384
-2 La Confederazione devolve inoltre all’assicurazione il prodotto della tassa sulle
-
-case da gioco.
-Art. 104385
-
-Copertura del contributo della Confederazione
-
-1 Confederazione attinge anzitutto il suo contributo dai proventi dell’imposizione del
-
-tabacco e delle bevande distillate. Essa lo preleva dalla riserva prevista nell’articolo 111.
-2 L’importo residuo è coperto mediante le risorse generali.
-
-378
-379
-380
-381
-382
-
-383
-
-384
-
-385
-
 Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1964
 (RU 1964 277; FF 1963 1209).
 Nuovo testo giusta il n. II lett. c della LF del 4 ott. 1968, in vigore dal 1° gen. 1969
@@ -4206,6 +4195,58 @@ Introdotta dal n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 
 FF 1981 III 677).
 Nuovo testo giusta il n. II 24 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
 dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+
+61
+
+831.10
+Art. 103384
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+Contributo federale
+
+1 Il contributo della Confederazione ammonta al 19,55 per cento delle uscite annue
+
+dell’assicurazione; da questo importo è dedotto il contributo all’assegno per grandi
+invalidi conformemente all’articolo 102 capoverso 2.385
+2 La Confederazione devolve inoltre all’assicurazione il prodotto della tassa sulle
+
+case da gioco.
+Art. 104386
+
+Copertura del contributo della Confederazione
+
+1 Confederazione attinge anzitutto il suo contributo dai proventi dell’imposizione del
+
+tabacco e delle bevande distillate. Essa lo preleva dalla riserva prevista nell’articolo 111.
+2 L’importo residuo è coperto mediante le risorse generali.
+
+Art. 105 e 106387
+
+Capo secondo:
+Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti
+Art. 107
+
+Costituzione
+
+1 Sotto la designazione di Fondo di compensazione dell’assicurazione per la vec-
+
+chiaia e per i superstiti (Fondo di compensazione AVS), è costituito un fondo indipendente, cui vanno accreditate tutte le entrate di cui all’articolo 102 e addebitate
+tutte le prestazioni in conformità della parte prima, capo terzo, nonché le uscite
+fondate su regressi secondo gli articoli 72–75 LPGA388 e i sussidi previsti
+nell’articolo 69 capoverso 2 della presente legge.389
+
+384
+
+385
+
+386
+387
+388
+389
+
+62
+
 Nuovo testo giusta il n. II 24 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). Vedi anche le disp. trans. di
@@ -4215,34 +4256,23 @@ perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni
 in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
 Nuovo testo giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986
 (RU 1985 2002; FF 1981 III 677).
+Abrogati dal n. I 1 della LF del 5 ott. 1984, con effetto dal 1° gen. 1986 (RU 1985 2002;
+FF 1981 III 677).
+RS 830.1
+Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
+766, 1994 V 897, 1999 3896).
 
-61
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Art. 105 e 106386
-
-Capo secondo:
-Fondo di compensazione dell’assicurazione per la vecchiaia e per i
-superstiti
-Art. 107
-
-Costituzione
-
-1 Sotto la designazione di Fondo di compensazione dell’assicurazione per la vec-
-
-chiaia e per i superstiti (Fondo di compensazione AVS), è costituito un fondo indipendente, cui vanno accreditate tutte le entrate di cui all’articolo 102 e addebitate
-tutte le prestazioni in conformità della parte prima, capo terzo, nonché le uscite
-fondate su regressi secondo gli articoli 72–75 LPGA387 e i sussidi previsti
-nell’articolo 69 capoverso 2 della presente legge.388
 2 La Confederazione versa ogni mese il suo contributo al Fondo di compensazione
 
-AVS.389
+AVS.390
 3 Il Fondo di compensazione AVS non deve, di regola, scendere sotto un importo
 
-uguale a quello delle uscite di un anno.390
+uguale a quello delle uscite di un anno.391
 Art. 108
 
 Impiego di capitali e contabilità
@@ -4251,7 +4281,7 @@ Impiego di capitali e contabilità
 
 garantita la sua integrità e frutti un rendimento ottimale corrispondente al mercato.
 In ogni tempo, devono essere tenute a disposizione liquidità sufficienti per versare
-alle casse di compensazione i saldi dei conti a loro favore e per accordare loro anticipi.391
+alle casse di compensazione i saldi dei conti a loro favore e per accordare loro anticipi.392
 2 Il conto d’esercizio, il bilancio e un conto particolareggiato della situazione patrimoniale devono essere pubblicati.
 
 Art. 109
@@ -4261,39 +4291,8 @@ Amministrazione
 1 Il Consiglio federale nomina, su proposta della Commissione federale dell’assicu-
 
 razione per la vecchiaia, i superstiti e l’invalidità, un Consiglio di amministrazione
-386
-387
-388
-
-389
-
-390
-
-391
-
-62
-
-Abrogati dal n. I 1 della LF del 5 ott. 1984, con effetto dal 1° gen. 1986 (RU 1985 2002;
-FF 1981 III 677).
-RS 830.1
-Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
-766, 1994 V 897, 1999 3896).
-Nuovo testo giusta il n. II 24 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Introdotto dal n. I della LF del 4 ott. 1968 (RU 1969 120; FF 1968 I 671). Nuovo testo
-giusta il n. I della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972 2314;
-FF 1971 II 729).
-Nuovo testo giusta il n. I della LF del 6 ott. 2000, in vigore dal 1° feb. 2001
-(RU 2001 292; FF 2000 3447).
-
-Assicurazione per la vecchiaia e per i superstiti. LF
-
-831.10
-
 composto di 11 membri. Gli assicurati, le associazioni economiche svizzere e la
-Confederazione devono essere adeguatamente rappresentati.392 Il Consiglio di
+Confederazione devono essere adeguatamente rappresentati.393 Il Consiglio di
 amministrazione decide dell’impiego del Fondo di compensazione AVS, vigila
 sull’esecuzione delle proprie decisioni e presenta i rendiconti. Esso può formare
 delle sottocommissioni per l’esecuzione o la vigilanza di singole operazioni o di
@@ -4302,30 +4301,31 @@ certe specie di esse.
 
 di amministrazione e delle sue commissioni, l’organizzazione del segretariato e
 l’esecuzione delle sue decisioni.
-Art. 110393
+Art. 110394
 
 Esenzione fiscale
 
 Il Fondo di compensazione AVS è esonerato dalle imposte secondo l’articolo 80
-LPGA394; è fatta salva la riscossione di imposte sulla sostanza per quanto concerne
-gli immobili che non hanno alcun rapporto necessario e diretto con l’attività amministrativa del Fondo di compensazione AVS.
+LPGA395; è fatta salva la riscossione di imposte sulla sostanza per quanto concerne
+390
 
-Capo terzo: Riserva della Confederazione395
-Art. 111396
-I proventi dell’imposizione sul tabacco e sulle bevande distillate sono accreditati di
-volta in volta alla riserva della Confederazione a favore dell’assicurazione per la
-vecchiaia, i superstiti e l’invalidità. La riserva non produce interessi.
-Art. 112397
+391
 
 392
-
 393
 
 394
-395
-396
-397
 
+395
+
+Nuovo testo giusta il n. II 24 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Introdotto dal n. I della LF del 4 ott. 1968 (RU 1969 120; FF 1968 I 671). Nuovo testo
+giusta il n. I della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972 2314;
+FF 1971 II 729).
+Nuovo testo giusta il n. I della LF del 6 ott. 2000, in vigore dal 1° feb. 2001
+(RU 2001 292; FF 2000 3447).
 Nuovo testo del per. 1 e 2 giusta il n. II 5 dell’all. alla LF del 20 mar. 2008
 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2008
 (RU 2008 5941; FF 2007 6027).
@@ -4333,12 +4333,6 @@ Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte gener
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
 RS 830.1
-Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391; FF 1976 III 1).
-Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391; FF 1976 III 1).
-Abrogato dal n. I della LF del 19 dic. 1963, con effetto dal 1° gen. 1964 (RU 1964 277;
-FF 1963 1209).
 
 63
 
@@ -4346,42 +4340,43 @@ FF 1963 1209).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Capo quarto: …
-Art. 113 a 153398
+gli immobili che non hanno alcun rapporto necessario e diretto con l’attività amministrativa del Fondo di compensazione AVS.
 
-Parte terza:399 Relazione con il diritto europeo
-Art. 153a400
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71401 e in rela-
+Capo terzo: Riserva della Confederazione396
+Art. 111397
+I proventi dell’imposizione sul tabacco e sulle bevande distillate sono accreditati di
+volta in volta alla riserva della Confederazione a favore dell’assicurazione per la
+vecchiaia, i superstiti e l’invalidità. La riserva non produce interessi.
+Art. 112398
+
+Capo quarto: …
+Art. 113 a 153399
+
+Parte terza:400 Relazione con il diritto europeo
+Art. 153a401
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71402 e in rela-
 
 zione con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
 comprese nel campo d’applicazione della presente legge, sono applicabili anche:
-a.402 l’Accordo del 21 giugno 1999403 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circola-zione delle persone (Accordo sulla libera circolazione delle persone),
-nella versione dei Protocolli del 26 ottobre 2004404 e del 27 maggio 2008405
-relativi all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72406 nella loro
-versione aggiornata;
-b.407 la Convenzione del 4 gennaio 1960408 istitutiva dell’Associazione europea
-di libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 
+396
+397
 398
 399
-
 400
 
 401
 
 402
 
-403
-404
-405
-406
-
-407
-408
-
 64
 
+Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+Abrogato dal n. I della LF del 19 dic. 1963, con effetto dal 1° gen. 1964 (RU 1964 277;
+FF 1963 1209).
 Abrogati dall’art. 46 lett. a della LF del 21 mar. 1969 sull’imposizione del tabacco, con
 effetto dal 1° gen. 1970 (RU 1969 663; FF 1968 II 580).
 Introdotta dal n. I 4 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
@@ -4395,6 +4390,50 @@ dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonom
 familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
 sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS
 riveduto.
+
+Assicurazione per la vecchiaia e per i superstiti. LF
+
+831.10
+
+a.403 l’Accordo del 21 giugno 1999404 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circola-zione delle persone (Accordo sulla libera circolazione delle persone),
+nella versione dei Protocolli del 26 ottobre 2004405 e del 27 maggio 2008406
+relativi all’estensione dell’Accordo ai nuovi Stati membri della Comunità
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72407 nella loro
+versione aggiornata;
+b.408 la Convenzione del 4 gennaio 1960409 istitutiva dell’Associazione europea di
+libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda
+la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
+2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
+
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
+
+Parte quarta:410 Disposizioni finali
+Art. 154
+
+Attuazione ed esecuzione
+
+1 La presente legge entra in vigore il 1° gennaio 1948. Il Consiglio federale è auto-
+
+rizzato, a contare dalla pubblicazione della presente legge nella Raccolta Ufficiale
+delle leggi della Confederazione, a mettere in vigore già innanzi il 1° gennaio 1948,
+determinate disposizioni particolari relative all’organizzazione.
+2 Il Consiglio federale è incaricato di eseguire la presente legge e di emanare le rela-
+
+tive disposizioni esecutive.
+Art. 155411
+
+403
+
+404
+405
+406
+407
+
+408
+409
+410
+411
+
 Nuovo testo giusta l’art. 3 n. 1 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
 circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
 1° giu. 2009 (RU 2009 2411; FF 2008 1823).
@@ -4408,55 +4447,10 @@ spostano all’interno della Comunità; nella versione in vigore dell’Accordo 
 circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 RS 0.632.31
-
-Assicurazione per la vecchiaia e per i superstiti. LF
-
-831.10
-
-2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
-
-membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
-
-Parte quarta:409 Disposizioni finali
-Art. 154
-
-Attuazione ed esecuzione
-
-1 La presente legge entra in vigore il 1° gennaio 1948. Il Consiglio federale è auto-
-
-rizzato, a contare dalla pubblicazione della presente legge nella Raccolta Ufficiale
-delle leggi della Confederazione, a mettere in vigore già innanzi il 1° gennaio 1948,
-determinate disposizioni particolari relative all’organizzazione.
-2 Il Consiglio federale è incaricato di eseguire la presente legge e di emanare le rela-
-
-tive disposizioni esecutive.
-Art. 155410
-
-Disposizioni finali della modifica del 28 giugno 1974411
-Disposizioni finali della modifica del 24 giugno 1977412
-(9a revisione dell’AVS)
-a. Primo adeguamento delle rendite da parte del Consiglio federale413
-1 Il primo adeguamento delle rendite avviene allorché l’indice nazionale dei prezzi al
-consumo raggiunge 175,5 punti. In tale momento, l’indice delle rendite giusta l’articolo 33ter capoverso 2 della LAVS, come anche i suoi componenti indice dei prezzi
-e indice dei salari, saranno stabiliti a 100 punti.
-2 L’importo minimo della rendita semplice completa di vecchiaia a tenore dell’articolo 34 capoverso 2 della LAVS sarà allora stabilito a 550 franchi, per la data più
-vicina possibile. Fino a tale momento, il Consiglio federale stabilisce d’anno in anno
-il fattore di rivalutazione secondo l’articolo 30 capoverso 4 della LAVS in base a un
-indice di 167,5 punti.
-
-409
-410
-
 Originaria parte terza.
 Introdotto dal n. I 1 della LF del 5 ott. 1984 (RU 1985 2002; FF 1981 III 677). Abrogato
 dal n. II 39 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto
 federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-411 RU 1974 1589. Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
-FF 2007 5575).
-412 RU 1978 391 n. III 1; FF 1976 III 1
-413 Questo adeguamento ha avuto luogo il 1° gen. 1980 [art. 2 dell’O del 17 set. 1979
-sull’entrata in vigore integrale della 9a revisione dell’AVS – RU 1979 1365].
 
 65
 
@@ -4464,62 +4458,70 @@ sull’entrata in vigore integrale della 9a revisione dell’AVS – RU 1979 136
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+Disposizioni finali della modifica del 28 giugno 1974412
+Disposizioni finali della modifica del 24 giugno 1977413
+(9a revisione dell’AVS)
+a. Primo adeguamento delle rendite da parte del Consiglio federale414
+1 Il primo adeguamento delle rendite avviene allorché l’indice nazionale dei prezzi al
+consumo raggiunge 175,5 punti. In tale momento, l’indice delle rendite giusta l’articolo 33ter capoverso 2 della LAVS, come anche i suoi componenti indice dei prezzi
+e indice dei salari, saranno stabiliti a 100 punti.
+2 L’importo minimo della rendita semplice completa di vecchiaia a tenore dell’articolo 34 capoverso 2 della LAVS sarà allora stabilito a 550 franchi, per la data più
+vicina possibile. Fino a tale momento, il Consiglio federale stabilisce d’anno in anno
+il fattore di rivalutazione secondo l’articolo 30 capoverso 4 della LAVS in base a un
+indice di 167,5 punti.
 3 Allo stesso momento, il più presto, il Consiglio federale può anche adeguare corri-
 
 spondentemente i limiti di reddito stabiliti negli articoli 42 capoverso 1 della LAVS
 e 2 capoverso 1 della legge federale del 19 marzo 1965 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC), nonché la
 tavola scalare giusta gli articoli 6 e 8 della LAVS.
-b. a d.414 …
-e. Applicazione del regresso nei confronti di terzi responsabili415
-Gli articoli 72–75 LPGA416 si applicano ai casi in cui l’evento che motiva il risarcimento si è verificato dopo l’entrata in vigore delle presenti disposizioni.
+
+b. a d.415 …
+e. Applicazione del regresso nei confronti di terzi responsabili416
+Gli articoli 72–75 LPGA417 si applicano ai casi in cui l’evento che motiva il risarcimento si è verificato dopo l’entrata in vigore delle presenti disposizioni.
+
 f. Applicazione del nuovo articolo 30 capoversi 2 e 2bis della LAVS
 L’articolo 30 capoversi 2 e 2bis della LAVS s’applica alle rendite sorte dopo la sua
 entrata in vigore. Alle rendite in corso a tale momento s’applicano le disposizioni
 previgenti, anche in caso di cambiamento del genere di rendita.
-g.417 …
 
-Disposizioni finali della modifica del 20 marzo 1981418
-Disposizione finale della modifica del 7 ottobre 1983419
-Disposizioni finali della modifica del 7 ottobre 1994420
-(10a revisione dell’AVS)
-a. Assoggettamento
-1 Le persone finora assicurate in conformità all’articolo 1 capoverso 1 lettera c
+412
 
-rimangono sottoposte al diritto previgente. Esse possono tuttavia chiedere
+413
 414
 415
-
 416
+
 417
-418
-
-419
-
-420
 
 66
 
+RU 1974 1589. Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
+FF 2007 5575).
+RU 1978 391 n. III 1; FF 1976 III 1
+Questo adeguamento ha avuto luogo il 1° gen. 1980 [art. 2 dell’O del 17 set. 1979
+sull’entrata in vigore integrale della 9a revisione dell’AVS – RU 1979 1365].
 Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
 RS 830.1
-Abrogata dal n. II 39 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-RS 832.20, All. n. 2. Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
-FF 2007 5575).
-Introdotta dal n. I della LF del 7 ott. 1983, in vigore dal 1° gen. 1984 (RU 1984 100;
-FF 1983 II 149 III 843). Abrogata dal n. II 39 della LF del 20 mar. 2008 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
-FF 2007 5575).
-RU 1996 2466 II n. 1; FF 1990 II 1
 
 Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
+g.418 …
+
+Disposizioni finali della modifica del 20 marzo 1981419
+Disposizione finale della modifica del 7 ottobre 1983420
+Disposizioni finali della modifica del 7 ottobre 1994421
+(10a revisione dell’AVS)
+a. Assoggettamento
+1 Le persone finora assicurate in conformità all’articolo 1 capoverso 1 lettera c
+
+rimangono sottoposte al diritto previgente. Esse possono tuttavia chiedere
 l’applicazione del nuovo diritto. In caso di cambiamento di datore di lavoro, si
 applica il nuovo diritto.
 2 Le persone, giusta l’articolo 1 capoverso 3, che non sono state assicurate per un
@@ -4527,7 +4529,8 @@ applica il nuovo diritto.
 periodo inferiore a tre anni possono chiedere, d’intesa con il datore di lavoro,
 l’adesione all’assicurazione entro il termine di un anno a partire dell’entrata in
 vigore della presente modificazione.
-b.421 …
+
+b.422 …
 c. Introduzione di un nuovo sistema di rendite
 1 Le nuove disposizioni si applicano a tutte le rendite che insorgono dopo il 31 di-
 
@@ -4542,12 +4545,37 @@ educativi o assistenziali.
 3 L’accredito transitorio corrisponde alla metà dell’importo dell’accredito per com-
 
 piti educativi. Esso sarà scaglionato come segue:
+418
+419
+
+420
+
+421
+422
+
+Abrogata dal n. II 39 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+RS 832.20, All. n. 2. Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
+FF 2007 5575).
+Introdotta dal n. I della LF del 7 ott. 1983, in vigore dal 1° gen. 1984 (RU 1984 100;
+FF 1983 II 149 III 843). Abrogata dal n. II 39 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
+FF 2007 5575).
+RU 1996 2466 II n. 1; FF 1990 II 1
+Abrogata dal n. II 39 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+
+67
+
+831.10
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 Anno di nascita
 
 Accredito transitorio pari
-alla metà dell’importo
-dell’accredito per compiti
-educativi
+alla metà dell’importo dell’accredito per compiti educativi
 
 1945 e anni precedenti
 1946
@@ -4578,17 +4606,6 @@ prima del 1° gennaio 1997.
 
 dite di vecchiaia per coniugi saranno sostituite da rendite di vecchiaia giusta il nuovo
 diritto secondo i seguenti principi:
-421
-
-Abrogata dal n. II 39 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-
-67
-
-831.10
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
 a.
 
 è mantenuta la vecchia scala delle rendite;
@@ -4632,6 +4649,13 @@ le persone vedove ricevono un supplemento giusta l’articolo 35bis.
 divorziate fissate secondo il vecchio diritto se ciò dà rendite più elevate. Esso si
 applica per analogia alle rendite ricalcolate sotto il vecchio diritto in seguito a un
 divorzio o a un nuovo matrimonio. Le rendite così aumentate sono versate soltanto
+
+68
+
+Assicurazione per la vecchiaia e per i superstiti. LF
+
+831.10
+
 su richiesta e al più presto a partire dall’entrata in vigore della presente modificazione.
 9 Un accredito transitorio giusta il capoverso 3 è accordato, quattro anni dopo l’en-
 
@@ -4640,15 +4664,13 @@ semplice di vecchiaia era stata fissata unicamente in base ai loro redditi e sen
 prendere in considerazione gli accrediti per compiti educativi.
 10 I nuovi redditi determinanti non devono provocare prestazioni inferiori. Il Consiglio federale emana disposizioni relative alle modalità di calcolo.
 
-d. Aumento dell’età di pensionamento delle donne e introduzione della rendita
-anticipata
+d. Aumento dell’età di pensionamento delle donne e introduzione della
+rendita anticipata
 1 L’età di pensionamento della donna è fissata a 63 anni quattro anni dopo l’entrata
 
 in vigore della decima revisione dell’AVS e a 64 anni otto anni dopo la sua entrata
 in vigore.
 2 Il versamento anticipato della rendita è introdotto:
-
-68
 
 a.
 
@@ -4658,14 +4680,11 @@ b.
 
 quattro anni dopo l’entrata in vigore, al compimento dei 63 anni per gli uomini e dei 62 anni per le donne.
 
-Assicurazione per la vecchiaia e per i superstiti. LF
-
-831.10
-
 3 Le rendite di donne che si avvalgono della facoltà di anticipare la rendita tra il
 
 1° gennaio 2001 e il 31 dicembre 2009 sono ridotte della metà del tasso di riduzione
 giusta l’articolo 40 capoverso 3.
+
 e. Soppressione della rendita completiva per la moglie nell’AVS
 1 L’età minima richiesta per la moglie che pretende una rendita completiva, giusta il
 
@@ -4674,8 +4693,9 @@ trascorso a partire dell’entrata in vigore del nuovo articolo 22bis capoverso 
 2 La rendita completiva a favore della moglie accordata ad un assicurato che benefi-
 
 cia di una rendita di vecchiaia anticipata dev’essere ridotta conformemente all’articolo 40 capoverso 3.
-f. Nuove disposizioni concernenti la rendita per vedove e introduzione della
-rendita per vedovi
+
+f. Nuove disposizioni concernenti la rendita per vedove e introduzione
+della rendita per vedovi
 1 Il diritto alla rendita vedovile per le donne divorziate che hanno compiuto i 45 anni
 
 il 1° gennaio 1997 è retto dalle disposizioni attualmente vigenti se non sussiste nessun diritto alla prestazione giusta il nuovo articolo 24a.
@@ -4684,8 +4704,15 @@ il 1° gennaio 1997 è retto dalle disposizioni attualmente vigenti se non sussi
 si applicano anche agli eventi assicurati verificatisi prima del 1° gennaio 1997.
 Nondimeno, le prestazioni sono concesse solo su richiesta e al più presto a partire
 dall’entrata in vigore.
+
+69
+
+831.10
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 g. Mantenimento del diritto previgente
-1 L’articolo 2 del decreto federale del 19 giugno 1992422 concernente il migliora-
+1 L’articolo 2 del decreto federale del 19 giugno 1992423 concernente il migliora-
 
 mento delle prestazioni AVS e AI e il loro finanziamento si applica anche dopo il
 31 dicembre 1995 per le rendite il cui diritto è sorto prima del 1° gennaio 1997.
@@ -4697,89 +4724,95 @@ revisione.
 
 dipendenti o ai loro superstiti conformemente all’articolo 51 capoverso 2 possono
 continuare a versare le rendite alle stesse condizioni.
+
 h. Prestazioni accordate a cittadini di Stati che non hanno concluso
 convenzioni di sicurezza sociale con la Svizzera
 L’articolo 18 capoverso 2 si applica anche qualora l’evento assicurato si sia verificato prima del 1° gennaio 1997, purché i contributi AVS non siano già stati rimborsati all’assicurato. Il diritto alla rendita ordinaria sorge tuttavia al più presto con
 l’entrata in vigore. L’articolo 18 capoverso 3 si applica per le persone alle quali i
 contributi AVS non sono ancora stati rimborsati e il cui diritto al rimborso non è
 ancora caduto in prescrizione.
-422
 
-[RU 1992 1982, 1995 510 3517 n. I 5]
+Disposizioni finali della modifica del 19 marzo 1999424
+1 Il decreto federale del 4 ottobre 1985425 che stabilisce i contributi, federale e cantonale, all’assicurazione vecchiaia e superstiti è abrogato.
+2 …426
 
-69
-
-831.10
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Disposizioni finali della modifica del 19 marzo 1999423
-1 Il decreto federale del 4 ottobre 1985424 che stabilisce i contributi, federale e cantonale, all’assicurazione vecchiaia e superstiti è abrogato.
-2 …425
-
-Disposizioni finali della modifica del 23 giugno 2000426
+Disposizioni finali della modifica del 23 giugno 2000427
 1 I cittadini svizzeri che vivono in uno Stato membro della Comunità europea e sono
 
 assicurati facoltativamente all’entrata in vigore della presente legge possono restarlo
 durante 6 anni consecutivi al massimo a contare dall’entrata in vigore della presente
-legge427. Quelli di loro che hanno già compiuto il 50° anno di età al momento
+legge428. Quelli di loro che hanno già compiuto il 50° anno di età al momento
 dell’entrata in vigore della presente legge possono restare assicurati fino all’età
 legale del pensionamento.
-2 I cittadini svizzeri che vivono in uno Stato al di fuori della Comunità europea e
 
-sono assicurati facoltativamente al momento dell’entrata in vigore della presente
-legge428 possono restarlo finché adempiono le condizioni d’assicurazione.
-3 Le prestazioni assistenziali attualmente versate agli Svizzeri all’estero continuano a
-esserlo dopo l’entrata in vigore della presente legge fino a concorrenza dell’ammontare ricevuto finora, fintantoché essi adempiono le condizioni in materia di reddito.
-
-Disposizioni finali della modifica del 14 dicembre 2001 429
-1 Le persone assoggettate all’assicurazione facoltativa al momento dell’entrata in
-
-vigore della legge federale relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001430 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio
-(AELS) che risiedono in Islanda, nel Liechtenstein o in Norvegia possono rimanere
-assoggettate a detta assicurazione durante sei anni consecutivi al massimo a decorrere dall’entrata in vigore della modifica del 14 dicembre 2001431. Chi ha già compiuto 50 anni al momento dell’entrata in vigore di detta modifica può rimanere
-assicurato fino all’età legale di pensionamento.
-2 Le prestazioni assistenziali attualmente versate ai cittadini svizzeri che vivono in
-
-Islanda, nel Liechtenstein o in Norvegia continueranno ad esserlo anche dopo l’en423
+423
 424
 425
 426
-427
-428
-429
-430
-431
 
-70
-
+[RU 1992 1982, 1995 510 3517 n. I 5]
 RU 1999 2374 n. I 9 2385 cpv. 2 n. 2 lett. d; FF 1999 3
 [RU 1985 2006, 1996 3441]
 Abrogato dal n. I 12 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto
 dal 1° gen. 2005 (RU 2004 1633; FF 2003 4857).
-RU 2000 2677; FF 1999 4303
-In vigore dal 1° apr. 2001.
-In vigore dal 1° apr. 2001.
-RU 2002 685; FF 2001 4435
-RS 0.632.31
-In vigore dal 1° giu. 2002.
+427 RU 2000 2677; FF 1999 4303
+428 In vigore dal 1° apr. 2001.
+
+70
 
 Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-trata in vigore della modifica del 14 dicembre 2001, a concorrenza dell’importo che
+2 I cittadini svizzeri che vivono in uno Stato al di fuori della Comunità europea e
+
+sono assicurati facoltativamente al momento dell’entrata in vigore della presente
+legge429 possono restarlo finché adempiono le condizioni d’assicurazione.
+3 Le prestazioni assistenziali attualmente versate agli Svizzeri all’estero continuano a
+esserlo dopo l’entrata in vigore della presente legge fino a concorrenza dell’ammontare ricevuto finora, fintantoché essi adempiono le condizioni in materia di reddito.
+
+Disposizioni finali della modifica del 14 dicembre 2001 430
+1 Le persone assoggettate all’assicurazione facoltativa al momento dell’entrata in
+
+vigore della legge federale relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001431 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio
+(AELS) che risiedono in Islanda, nel Liechtenstein o in Norvegia possono rimanere
+assoggettate a detta assicurazione durante sei anni consecutivi al massimo a decorrere dall’entrata in vigore della modifica del 14 dicembre 2001432. Chi ha già compiuto 50 anni al momento dell’entrata in vigore di detta modifica può rimanere
+assicurato fino all’età legale di pensionamento.
+2 Le prestazioni assistenziali attualmente versate ai cittadini svizzeri che vivono in
+
+Islanda, nel Liechtenstein o in Norvegia continueranno ad esserlo anche dopo l’entrata in vigore della modifica del 14 dicembre 2001, a concorrenza dell’importo che
 ricevevano fino a quel momento, fintanto che adempieranno le condizioni in materia
 di redditi.
 
-Disposizione finale della modifica del 19 dicembre 2003432
-Disposizioni finali della modifica del 17 dicembre 2004433
+Disposizione finale della modifica del 19 dicembre 2003433
+Disposizioni finali della modifica del 17 dicembre 2004434
 1 Le persone che vivono a Cipro, in Estonia, Lettonia, Lituania, Malta, Polonia,
-Repubblica ceca, Repubblica slovacca, Slovenia o Ungheria e sono assicurate facoltativamente all’entrata in vigore del Protocollo del 26 ottobre 2004434 relativo
-all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della
-Comunità europea, possono restarlo durante sei anni consecutivi al massimo a
-contare dall’entrata in vigore del Protocollo. Coloro che hanno già compiuto il 50°
-anno di età al momento dell’entrata in vigore della presente modifica possono restare assicurati fino all’età legale del pensionamento.
+Repubblica ceca, Repubblica slovacca, Slovenia o Ungheria e sono assicurate facoltativamente all’entrata in vigore del Protocollo del 26 ottobre 2004435 relativo all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della Comunità europea, possono restarlo durante sei anni consecutivi al massimo a contare
+dall’entrata in vigore del Protocollo. Coloro che hanno già compiuto il 50° anno di
+
+429
+430
+431
+432
+433
+
+In vigore dal 1° apr. 2001.
+RU 2002 685; FF 2001 4435
+RS 0.632.31
+In vigore dal 1° giu. 2002.
+RU 2004 1633. Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
+FF 2007 5575).
+434 RU 2006 979; FF 2004 5203 5863
+435 RU 2006 995
+
+71
+
+831.10
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+età al momento dell’entrata in vigore della presente modifica possono restare assicurati fino all’età legale del pensionamento.
 2 Le prestazioni assistenziali attualmente corrisposte a cittadini svizzeri residenti a
 
 Cipro, in Estonia, Lettonia, Lituania, Malta, Polonia, Repubblica ceca, Repubblica
@@ -4788,7 +4821,7 @@ misura anche dopo l’entrata in vigore del Protocollo del 26 ottobre 2004 relat
 all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della CE,
 finché adempiono le condizioni di reddito.
 
-Disposizioni finali della modifica del 23 giugno 2006435
+Disposizioni finali della modifica del 23 giugno 2006436
 1 A tutte le persone che al momento dell’entrata in vigore della presente modifica
 
 sono in possesso di numeri d’assicurato secondo il diritto anteriore è assegnato un
@@ -4800,39 +4833,42 @@ sente modifica può essere assegnato un numero d’assicurato secondo il diritto
 utilizzare il numero d’assicurato secondo il diritto anteriore per un periodo di cinque
 anni.
 
-432
-
-RU 2004 1633. Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
-FF 2007 5575).
-433 RU 2006 979; FF 2004 5203 5863
-434 RU 2006 995
-435 RU 2007 5259; FF 2006 471
-
-71
-
-831.10
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Disposizione transitoria relativa alla modifica del 6 ottobre 2006436
+Disposizione transitoria relativa alla modifica del 6 ottobre 2006437
 1 Fino all’entrata in vigore di un disciplinamento cantonale relativo al finanziamento
 
 dell’assistenza e delle cure a domicilio, i Cantoni fissano il sussidio alle istituzioni
 private di utilità pubblica (Spitex) che ricevevano sussidi AVS conformemente
 all’articolo 101bis del diritto previgente, sulla base dei salari dell’anno precedente e
 dell’aliquota percentuale determinante per l’ammontare del contributo nell’anno
-civile prima dell’entrata in vigore della legge federale del 6 ottobre 2006437 che
+civile prima dell’entrata in vigore della legge federale del 6 ottobre 2006438 che
 emana e modifica atti legislativi per la nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC). Essi
 pagano inoltre 30 franchi per ogni giornata di permanenza nell’istituto diurno e un
 franco per ogni pasto consegnato.
-2 …438
+2 …439
 
-Disposizioni transitorie della modifica del 13 giugno 2008439
+436
+437
+438
+439
+
+72
+
+RU 2007 5259; FF 2006 471
+RU 2007 5779; FF 2005 5349
+RU 2007 5779
+Abrogato dal n. I 4 della LF del 22 giu. 2007 sulla nuova impostazione della perequazione
+finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal 1° gen.
+2008 (RU 2007 5953; FF 2007 607).
+
+Assicurazione per la vecchiaia e per i superstiti. LF
+
+831.10
+
+Disposizioni transitorie della modifica del 13 giugno 2008440
 1 Le persone che vivono in Bulgaria o in Romania e sono assicurate facoltativamente
 
-all’entrata in vigore del Protocollo del 27 maggio 2008440 relativo all’estensione
+all’entrata in vigore del Protocollo del 27 maggio 2008441 relativo all’estensione
 dell’Accordo del 21 giugno 1999 sulla libera circolazione ai nuovi Stati membri
 della Comunità europea (Bulgaria e Romania), possono restarlo durante sei anni
 consecutivi al massimo a contare dall’entrata in vigore del Protocollo. Coloro che
@@ -4842,43 +4878,33 @@ hanno già compiuto il 50° anno di età al momento dell’entrata in vigore del
 Bulgaria o in Romania continueranno ad essere loro versate nella stessa misura
 anche dopo l’entrata in vigore del Protocollo del 27 maggio 2008 relativo all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della CE (Bulgaria e Romania), fintantoché adempiono le condizioni di reddito.
 
-Disposizione transitoria della modifica del 17 giugno 2011441
+Disposizione transitoria della modifica del 17 giugno 2011442
 Computo delle deduzioni ammissibili secondo il diritto fiscale
 L’articolo 9 capoverso 4 si applica a tutti i redditi provenienti da un’attività lucrativa
 indipendente comunicati dalle autorità fiscali dopo l’entrata in vigore della presente
 modifica.
 
-436
-437
-438
-
-RU 2007 5779; FF 2005 5349
-RU 2007 5779
-Abrogato dal n. I 4 della LF del 22 giu. 2007 sulla nuova impostazione della perequazione
-finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal 1° gen.
-2008 (RU 2007 5953; FF 2007 607).
-439 RU 2009 2411; FF 2008 1823
-440 RS 0.142.112.681.1
-441 RU 2011 4745; FF 2011 497
-
-72
-
-Assicurazione per la vecchiaia e per i superstiti. LF
-
-831.10
-Allegato
-
-Tariffa dei dazi sui tabacchi442
-
+440
+441
 442
 
-Abrogata dall’art. 46 lett. a della LF del 21 mar. 1969 sull’imposizione del tabacco, con
-effetto dal 1° gen. 1970 (RU 1969 663; FF 1968 II 580).
+RU 2009 2411; FF 2008 1823
+RS 0.142.112.681.1
+RU 2011 4745; FF 2011 497
 
 73
 
 831.10
 
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+Allegato
+
+Tariffa dei dazi sui tabacchi443
+
+443
+
 74
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+Abrogata dall’art. 46 lett. a della LF del 21 mar. 1969 sull’imposizione del tabacco, con
+effetto dal 1° gen. 1970 (RU 1969 663; FF 1968 II 580).
