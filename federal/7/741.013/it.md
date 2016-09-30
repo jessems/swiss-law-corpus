@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordinanza del 28 marzo 2007 sul controllo della circolazione stradale (OCCS)"
 short: "OCCS"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20140101-it-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20161001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul controllo della circolazione stradale
 741.013
 
 (OCCS)
-del 28 marzo 2007 (Stato 1° gennaio 2014)
+del 28 marzo 2007 (Stato 1° ottobre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 4, 55 capoverso 7, 56 capoverso 1, 57 capoverso 3
@@ -292,13 +292,13 @@ h.
 
 l’impiego durante la corsa di un telefono senza dispositivo «mani libere»;
 
-i.14 il tasso alcolico dell’alito.
-1bis Gli ausili tecnici utilizzati sono retti dall’ordinanza del 15 febbraio 200615 sugli
+i.14 la concentrazione di alcol nell’aria espirata15.
+1bis Gli ausili tecnici utilizzati sono retti dall’ordinanza del 15 febbraio 200616 sugli
 
-strumenti di misurazione e dalle pertinenti disposizioni di esecuzione del Dipartimento federale di giustizia e polizia.16
+strumenti di misurazione e dalle pertinenti disposizioni di esecuzione del Dipartimento federale di giustizia e polizia.17
 2 Per i controlli mediante ausili tecnici, l’USTRA disciplina, d’intesa con l’Istituto
 
-federale di metrologia:17
+federale di metrologia:18
 a.
 
 l’esecuzione e la procedura;
@@ -316,7 +316,7 @@ valutazione.
 sperimentare nuovi ausili tecnici, l’USTRA può rilasciare un permesso
 d’esercizio temporaneo basato su un rapporto di prova dell’Istituto federale di
 metrologia e può definire i margini tecnici di tolleranza conformi allo stato della
-tecnica.18
+tecnica.19
 
 13
 14
@@ -324,11 +324,14 @@ tecnica.18
 16
 17
 18
+19
 
 4
 
 Abrogato dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4671).
 Introdotta dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 2355).
+Nuova espr. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
 RS 941.210
 Introdotto dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 2355).
 Nuovo testo giusta il n. I 2 dell’O del 7 dic. 2012 (nuove basi legali in materia di
@@ -343,69 +346,71 @@ Controllo della circolazione stradale. O
 
 Capitolo 2: Controllo dei conducenti di veicoli
 Sezione 1: Controllo dell’abilità alla guida
-Art. 10
+Art. 1020
 
-Analisi preliminari
+Test preliminari
 
-1 Per accertare il consumo di alcol, la polizia può utilizzare apparecchi per l’analisi
+1 Per accertare il consumo di alcol, la polizia può utilizzare strumenti per test preli-
 
-preliminare che danno indicazioni sullo stato di ebrietà.
-2 Se vi sono indizi che lasciano supporre che la persona controllata è inabile alla
+minari che danno indicazioni sullo stato di ebrietà.
+2 Se vi sono indizi tali da lasciar supporre che la persona controllata sia inabile alla
 
-guida a causa di una sostanza diversa dall’alcol e in tale stato ha condotto un veicolo, la polizia può eseguire analisi preliminari per rilevare la presenza di stupefacenti
-o di medicamenti, in particolare nelle urine, nella saliva o nel sudore.
-3 Le analisi preliminari vanno eseguite conformemente alle prescrizioni del fabbri-
+guida a causa di una sostanza diversa dall’alcol e che in tale stato abbia condotto un
+veicolo, la polizia può eseguire test preliminari per rilevare la presenza di stupefacenti o di medicamenti, in particolare nelle urine, nella saliva o nel sudore.
+3 I test preliminari devono essere eseguiti conformemente alle prescrizioni del fabbricante dello strumento impiegato.
+4 Se il risultato dei test preliminari è negativo e la persona controllata non mostra
 
-cante dell’apparecchio.
-4 Se le analisi preliminari forniscono un risultato negativo e la persona controllata
+indizi d’inabilità alla guida, si rinuncia a effettuare ulteriori accertamenti.
+5 Se il test preliminare relativo al consumo di alcol risulta positivo oppure nel caso
 
-non palesa indizi d’inabilità alla guida si rinuncia a ulteriori esami.
-5 Se l’analisi preliminare del consumo di alcol fornisce un risultato positivo o la
+in cui la polizia non abbia impiegato uno strumento per test preliminari, viene eseguito un accertamento etilometrico.
+Art. 10a21
 
-polizia ha rinunciato all’impiego di un apparecchio per l’analisi preliminare, essa
-esegue un’analisi dell’alito.
-Art. 11
+Accertamento etilometrico
 
-Esecuzione dell’analisi dell’alito
-
-1 L’analisi dell’alito può essere effettuata:
+1 L’accertamento etilometrico può essere effettuato utilizzando:
 
 a.
 
-almeno 20 minuti dopo l’assunzione di bevande; o
+un etilometro precursore di cui all’articolo 11;
 
 b.
 
-dopo che la persona controllata si è sciacquata la bocca, conformemente alle
-eventuali indicazioni del fabbricante dell’apparecchio.
+un etilometro probatorio di cui all’articolo 11a.
 
-2 Le analisi dell’alito vanno eseguiti con apparecchi che convertano con un fattore di
+2 Se una misurazione è effettuata mediante etilometro precursore, determinati valori
 
-2000 il tasso alcolico dell’alito (mg/l) nel tasso alcolemico (g/kg).19
-3 L’USTRA
+possono essere riconosciuti tramite apposizione della firma (art. 11 cpv. 3).
+Art. 1122
 
-disciplina l’impiego degli apparecchi per l’esecuzione dell’analisi
+Accertamento etilometrico preliminare e riconoscimento dei valori
 
-dell’alito.20
-4 Per l’analisi sono necessarie due misurazioni. Se queste differiscono di oltre
-0,10 per mille, è necessario effettuare due nuove misurazioni. Se anche da queste
-nuove misurazioni risulta uno scarto superiore allo 0,10 per mille, e vi sono indizi di
-uno stato d’ebrietà, deve essere ordinato un esame del sangue.
-5 La persona interessata può riconoscere con la propria firma il valore più basso
+1 L’accertamento con etilometro precursore può essere effettuato:
 
-delle due misurazioni se tale valore corrisponde al seguente tasso alcolemico:
 a.
 
-19
+dopo un tempo di attesa di almeno 20 minuti; o
+
+b.
+
+dopo un risciacquo della bocca, tenendo conto di eventuali indicazioni del
+fabbricante dello strumento.
+
+2 Per l’accertamento sono necessarie due misurazioni. Se queste differiscono di oltre
+
+0,05 mg/l, occorre effettuare due nuove misurazioni. Se anche queste presentano uno
+scarto superiore a 0,05 mg/l e vi sono indizi di uno stato di ebrietà, occorre disporre
+un accertamento etilometrico probatorio o un esame del sangue.
+
 20
+21
+22
 
-pari o superiore allo 0,50 per mille, ma inferiore allo 0,80 per mille, per le
-persone che erano alla guida di un veicolo a motore;
-
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012
-(RU 2011 2355).
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012
-(RU 2011 2355).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
 
 5
 
@@ -413,100 +418,155 @@ Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 
 
 Circolazione stradale
 
+3 Fa fede il valore più basso delle due misurazioni. La persona interessata può rico-
+
+noscerlo con la propria firma se corrisponde alle seguenti concentrazioni di alcol
+nell’aria espirata:
+a.
+
+pari o superiore a 0,25 ma inferiore a 0,40 mg/l per i conducenti di un veicolo a motore;
+
 b.
 
-pari o superiore allo 0,50 per mille, ma inferiore all’1,10 per mille, per le
-persone che erano alla guida di un veicolo senza motore o di un ciclomotore;
+pari o superiore a 0,05 ma inferiore a 0,40 mg/l per le persone soggette al
+divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2a capoverso 1 ONC23;
 
 c.
 
-pari o superiore allo 0,10 per mille, ma inferiore allo 0,50 per mille, per le
-persone soggette al divieto di guidare sotto l’influsso dell’alcol di cui
-all’articolo 2a capoverso 1 ONC21.22
+pari o superiore a 0,25 ma inferiore a 0,55 mg/l per i conducenti di un veicolo senza motore o di un ciclomotore.
 
-6 ...23
+4 Gli etilometri precursori devono soddisfare i requisiti dell’ordinanza del 15 feb-
 
-Art. 12
+braio 200624 sugli strumenti di misurazione e delle relative disposizioni esecutive
+del Dipartimento federale di giustizia e polizia.
+5 L’USTRA disciplina l’uso degli etilometri precursori.
 
-Esame del sangue e delle urine
+Art. 11a25
 
-1 È ordinato un esame del sangue se:
+Accertamento etilometrico probatorio
 
-a.24 il valore più basso delle due misurazioni del tasso alcolemico dell’alito:
-1. corrisponde a un tasso alcolemico:
-– pari o superiore allo 0,80 per mille, per le persone che erano alla
-guida di un veicolo a motore,
-– pari o superiore all’1,10 per mille, per le persone che erano alla
-guida di un veicolo senza motore o di un ciclomotore,
-2. potrebbe essere riconosciuto con la propria firma secondo l’articolo 11
-capoverso 5, ma la persona interessata non lo fa,
-3. corrisponde a un tasso alcolemico pari o superiore allo 0,30 per mille ed
-esiste il sospetto che la persona interessata abbia condotto un veicolo in
-stato di ebrietà nelle due ore precedenti il controllo;
+1 L’accertamento con etilometro probatorio può essere effettuato dopo un tempo di
+
+attesa di almeno 10 minuti.
+2 Se l’etilometro rileva la presenza di alcol in bocca, occorre attendere almeno altri 5
+
+minuti prima di procedere all’accertamento etilometrico.
+3 Gli etilometri probatori devono soddisfare i requisiti dell’ordinanza del 15 febbraio
+
+200626 sugli strumenti di misurazione e delle relative disposizioni esecutive del
+Dipartimento federale di giustizia e polizia.
+4 L’USTRA disciplina l’uso degli etilometri probatori.
+
+Art. 1227
+
+Esame del sangue per rilevare la presenza di alcol
+
+1 L’esame del sangue per rilevare la presenza di alcol deve essere disposto se:
+
+a.
+
+23
+24
+25
+26
+27
+
+6
+
+il risultato dell’accertamento etilometrico preliminare:
+1. è superiore ai valori che possono essere riconosciuti con la propria firma e non è possibile eseguire un accertamento etilometrico probatorio,
+2. non è riconosciuto dalla persona interessata nonostante possa farlo apponendo la propria firma e non è possibile eseguire un accertamento
+etilometrico probatorio;
+
+RS 741.11
+RS 941.210
+Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+RS 941.210
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+
+Controllo della circolazione stradale. O
+
+741.013
+
 b.
 
-vi sono indizi che la persona controllata sia inabile alla guida a causa di una
-sostanza diversa dall’alcol e in tale stato abbia condotto un veicolo;
+il risultato dell’accertamento etilometrico è pari o superiore a 0,15 mg/l e si
+sospetta che la persona interessata abbia guidato in stato di ebrietà un veicolo due o più ore prima del controllo;
 
 c.
 
-non è possibile eseguire un’analisi preliminare o un’analisi dell’alito e vi
-sono indizi d’inabilità alla guida.
+la persona interessata si oppone o si sottrae all’esecuzione di un accertamento etilometrico o elude lo scopo di tale provvedimento;
 
-2 È possibile ordinare inoltre il prelievo delle urine se vi sono indizi che la persona
+d.
 
-interessata sia inabile alla guida a causa di una sostanza diversa dall’alcol e che in
-tale stato abbia condotto un veicolo.
-3 Se non è possibile stabilire chi tra più persone conduceva il veicolo, tutte possono
+la persona interessata lo richiede.
 
-essere sottoposte agli esami.
+2 L’esame del sangue può essere disposto se vi sono indizi di inabilità alla guida e
+
+non è possibile eseguire un accertamento etilometrico o se quest’ultimo non è idoneo ad accertare l’infrazione.
+Art. 12a28
+
+Esame del sangue e prelievo delle urine per rilevare la presenza
+di sostanze diverse dall’alcol
+
+L’esame del sangue deve essere disposto se vi sono indizi di inabilità alla guida non
+attribuibili o non unicamente attribuibili all’influsso dell’alcol. È possibile disporre
+anche un prelievo delle urine.
+Art. 12b29
+
+Persone da sottoporre agli accertamenti
+
+Se non è possibile stabilire chi, tra le persone coinvolte, conduceva il veicolo, possono essere sottoposte agli accertamenti di cui agli articoli 10–12a tutte le persone
+da non escludere a tal fine.
 Art. 13
 
 Obblighi della polizia
 
-1 La polizia deve informare la persona interessata in particolare che:
+1 La polizia deve informare la persona interessata in particolare sul fatto che:
 
 a.
 
-21
-22
-23
-
-24
-
-6
-
-in caso di rifiuto di collaborare a un’analisi preliminare o a un’analisi
-dell’alito, verrà ordinato un prelievo del sangue (art. 55 cpv. 3 LCStr);
-RS 741.11
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4671).
-Introdotto dal n. I 1 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2),
-(RU 2009 5959). Abrogato dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014
-(RU 2013 4671).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4671).
-
-Controllo della circolazione stradale. O
+in caso di rifiuto di sottoporsi a un test preliminare o all’accertamento etilometrico, verrà disposto un esame del sangue (art. 55 cpv. 3 LCStr);
 
 b.
 
+il riconoscimento del risultato dell’accertamento etilometrico di cui all’articolo 11 comporta l’avvio di un procedimento amministrativo e penale;
+
+c.
+
+la persona interessata può richiedere un esame del sangue.30
+
+2 Se la persona interessata si rifiuta di sottoporsi a un test preliminare, all’accerta-
+
+mento etilometrico, al prelievo del sangue o delle urine o all’esame medico, occorre
+informarla sulle conseguenze del suo rifiuto (art. 16c cpv. 1 lett. d in combinato
+disposto con il cpv. 2 e l’art. 91a cpv. 1 LCStr).31
+3 L’accertamento etilometrico, il prelievo delle urine, gli accertamenti della polizia,
+
+il riconoscimento dei risultati delle misurazioni etilometriche e l’ordine di prelievo
+del sangue e delle urine o la conferma di tale ordine devono essere registrati in un
+
+28
+29
+30
+31
+
+Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+
+7
+
 741.013
 
-il riconoscimento del risultato dell’analisi dell’alito comporta l’avvio di un
-procedimento amministrativo e penale.
+Circolazione stradale
 
-2 La
-
-persona interessata che si rifiuta di sottoporsi a un’analisi preliminare,
-all’analisi dell’alito, al prelievo del sangue o delle urine o all’esame medico, viene
-informata sulle conseguenze del suo rifiuto (art. 16c cpv. 1 lett. d in combinato
-disposto con il cpv. 2 e l’art. 91a cpv. 1 LCStr).
-
-3 L’esecuzione dell’analisi dell’alito, il prelievo delle urine, gli accertamenti della
-
-polizia, il riconoscimento dei risultati delle misurazioni dell’alito e l’ordine di prelievo del sangue e delle urine o la conferma di tale ordine devono essere accertati in
-un rapporto. L’USTRA stabilisce i requisiti minimi riguardanti la forma e il contenuto del rapporto.
+rapporto. L’USTRA stabilisce i requisiti minimi riguardanti la forma e il contenuto
+del rapporto.32
 Art. 14
 
 Prelievo del sangue e delle urine
@@ -545,16 +605,9 @@ Parere di un perito
 risultati dell’analisi del sangue o delle urine sono sottoposti, all’attenzione
 dell’autorità penale e dell’autorità di revoca, a un perito riconosciuto che ne valuta
 l’incidenza sull’abilità alla guida se:
-
-7
-
-741.013
-
-Circolazione stradale
-
 a.
 
-nel sangue è rilevata la presenza di una sostanza che riduce l’abilità alla guida e non si tratta né di alcol né di una sostanza indicata nell’articolo 2 capoverso 2 ONC25;
+nel sangue è rilevata la presenza di una sostanza che riduce l’abilità alla guida e non si tratta né di alcol né di una sostanza indicata nell’articolo 2 capoverso 2 ONC33;
 
 b.
 
@@ -565,25 +618,39 @@ nell’articolo 2 capoverso 2 ONC, ma vi sono indizi d’inabilità alla guida.
 medico e dell’analisi chimico-tossicologica e motiva le proprie conclusioni.
 3 Su proposta dei laboratori, l’USTRA riconosce la qualità di perito a persone che:
 
+32
+33
+
+8
+
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+RS 741.11
+
+Controllo della circolazione stradale. O
+
+741.013
+
 a.
 
-hanno concluso con successo una formazione di medico legale o di tossicologo o una formazione equivalente in Svizzera o all’estero; e
+possiedono il titolo di medico specialista in medicina legale, il titolo di
+«Tossicologo/a forense SSLM» rilasciato dalla Società svizzera di medicina
+legale o un titolo di specializzazione estero equivalente; e
 
 b.
 
-possono dimostrare di possedere ampie conoscenze teoriche ed esperienza
-pratica nell’interpretazione dei risultati delle analisi chimiche riguardo alla
-loro incidenza sull’abilità alla guida.
+possiedono ampie conoscenze teoriche ed esperienza pratica nell’interpretazione di reperti medici e tossicologici riguardo alla loro incidenza
+sull’abilità alla guida.34
 
-Art. 1726
+Art. 1735
 
 Altro accertamento dell’inabilità alla guida
 
 È possibile stabilire l’ebrietà o l’influsso di una sostanza diversa dall’alcol sulla
 ridotta abilità alla guida in base allo stato e al comportamento della persona sospetta
 o mediante l’accertamento relativo al consumo, in particolare se non è stato possibile
-effettuare l’analisi dell’alito, l’analisi preliminare per rilevare tracce di stupefacenti
-o di medicamenti né il prelievo del sangue.
+effettuare l’accertamento etilometrico36, l’analisi preliminare per rilevare tracce di
+stupefacenti o di medicamenti né il prelievo del sangue.
 Art. 18
 
 Procedura
@@ -597,31 +664,44 @@ Diplomatici e persone con statuto analogo
 
 I conducenti al beneficio di privilegi e immunità diplomatici o consolari non possono essere sottoposti, senza il loro consenso, a esami per l’accertamento dell’inabilità alla guida.
 
-25
-26
-
-8
-
-RS 741.11
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4671).
-
-Controllo della circolazione stradale. O
-
-741.013
-
 Sezione 2:
 Controllo della durata del lavoro, della guida e del riposo
 dei conducenti professionali di veicoli a motore
-Art. 2027
+Art. 2037
 
 Controlli
 
-Sono effettuati controlli sulla durata del lavoro, della guida e del riposo dei conducenti di veicoli a motore che sottostanno all’OLR 128 e all’OLR 229.
+Sono effettuati controlli sulla durata del lavoro, della guida e del riposo dei conducenti di veicoli a motore che sottostanno all’OLR 138 e all’OLR 239.
 2 Nei
 
 confronti dei conducenti che sottostanno all’OLR 1, le autorità cantonali
-provvedono affinché ogni anno siano effettuati controlli durante il 3 per cento almeno dei giorni lavorativi, almeno il 30 per cento dei quali da effettuarsi nel quadro di
+provvedono affinché ogni anno siano effettuati controlli durante il 3 per cento alme-
+
+34
+35
+36
+37
+38
+39
+
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4671).
+Nuova espr. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4929).
+RS 822.221
+RS 822.222
+
+9
+
+741.013
+
+Circolazione stradale
+
+no dei giorni lavorativi, almeno il 30 per cento dei quali da effettuarsi nel quadro di
 controlli stradali e almeno il 50 per cento nel quadro di controlli nell’azienda.
 Art. 21
 
@@ -674,32 +754,19 @@ vi è il sospetto che il datore di lavoro abbia commesso un’infrazione.
 4 Invece di un controllo in loco, il controllo può essere effettuato sulla base di docu-
 
 menti di controllo. Se un’azienda registra tutti i dati con i mezzi di controllo giusta
-l’articolo 13 lettere b, c e d OLR 130 o l’articolo 16a OLR 231, può trasmetterli per
-27
-28
-29
-30
-31
-
-Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4929).
-RS 822.221
-RS 822.222
-RS 822.221
-RS 822.222
-
-9
-
-741.013
-
-Circolazione stradale
-
+l’articolo 13 lettere b, c e d OLR 140 o l’articolo 16a OLR 241, può trasmetterli per
 via elettronica all’autorità di controllo nella forma da essa richiesta e in osservanza
-delle necessarie misure di sicurezza.32
+delle necessarie misure di sicurezza.42
 5 Se possibile la valutazione deve coinvolgere almeno i mezzi di controllo di un
 
 mese.
 6 Sono oggetto dei controlli:
+
+40
+41
+42
+
+10
 
 a.
 
@@ -716,6 +783,15 @@ i periodi di guida nell’arco di una o due settimane;
 d.
 
 la durata massima di lavoro settimanale;
+
+RS 822.221
+RS 822.222
+Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4929).
+
+Controllo della circolazione stradale. O
+
+741.013
 
 e.
 
@@ -754,11 +830,6 @@ Controllo di veicoli utilitari
 
 1 È effettuata almeno una delle seguenti procedure di controllo:
 
-32
-33
-
-10
-
 a.
 
 esame visivo del veicolo da fermo;
@@ -767,22 +838,15 @@ b.
 
 esame dei documenti attestanti:
 1. un recente controllo dello stato tecnico (cpv. 4),
-2. l’ultimo esame periodico giusta l’articolo 33 OETV33 o la legislazione
+2. l’ultimo esame periodico giusta l’articolo 33 OETV43 o la legislazione
 straniera;
 
 c.
 
 ispezione tecnica intesa a rilevare difetti di manutenzione, effettuata su uno,
-più o tutti i punti di controllo enumerati dall’allegato I numero 10 della direttiva 2000/30/CE34;
-Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4929).
-RS 741.41
-
-Controllo della circolazione stradale. O
+più o tutti i punti di controllo enumerati dall’allegato I numero 10 della direttiva 2000/30/CE44;
 
 d.
-
-741.013
 
 esame successivo giusta l’articolo 33 capoverso 1bis OETV, se i difetti di
 manutenzione, in particolare i difetti dei dispositivi di frenatura, possono
@@ -794,6 +858,22 @@ conformemente alle disposizioni dell’allegato II della direttiva 2000/30/CE.
 3 Prima dell’ispezione tecnica giusta il capoverso 1 lettera c devono essere consultati
 
 i documenti di cui al capoverso 1 lettera b. Se è dimostrato che sono già stati controllati durante gli ultimi tre mesi, i punti da verificare devono essere controllati
+
+43
+44
+
+RS 741.41
+Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giu. 2000, relativa ai
+controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203
+del 10.8.2000, pag. 1; modificata l’ultima volta dalla direttiva 2003/26/CE, GU L 90
+dell’8.4.2003, pag. 37)
+
+11
+
+741.013
+
+Circolazione stradale
+
 soltanto in presenza di difetti manifesti o di incongruenze con i documenti di cui al
 capoverso 1 lettera b.
 4 Dopo l’ispezione tecnica giusta il capoverso 1 lettere c e d, al conducente è rila-
@@ -810,8 +890,8 @@ Controllo della manutenzione del sistema antinquinamento
 1 Basandosi
 
 sul documento di manutenzione antinquinamento (art. 35 cpv. 4
-OETV35), la polizia controlla se il detentore di un veicolo assoggettato all’obbligo di
-manutenzione di cui all’articolo 59a ONC36 ha effettuato il servizio di manutenzione
+OETV45), la polizia controlla se il detentore di un veicolo assoggettato all’obbligo di
+manutenzione di cui all’articolo 59a ONC46 ha effettuato il servizio di manutenzione
 del sistema antinquinamento.
 2 Nel
 
@@ -825,36 +905,13 @@ Controlli stradali
 
 1 Il controllo dei trasporti su strada di merci pericolose deve essere effettuato in base
 
-alla lista di controllo di cui all’allegato I della direttiva 95/50/CE37.
+alla lista di controllo di cui all’allegato I della direttiva 95/50/CE47.
 2 Le autorità cantonali provvedono affinché sia sottoposta a controllo una quota
 
 rappresentativa dei trasporti su strada di merci pericolose.
 3 Dopo il controllo, al conducente sono consegnati la lista di controllo debitamente
 
 compilata o un certificato attestante l’esecuzione del controllo.
-34
-
-35
-36
-37
-
-Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giu. 2000, relativa ai
-controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203
-del 10.8.2000, pag. 1; modificata l’ultima volta dalla direttiva 2003/26/CE, GU L 90
-dell’8.4.2003, pag. 37)
-RS 741.41
-RS 741.11
-Direttiva 95/50/CE del Consiglio, del 6 ott. 1995, sull’adozione di procedure uniformi in
-materia di controllo dei trasporti su strada di merci pericolose (GU L 249 del 17.10.1995,
-pag. 35); modificata l’ultima volta dalla direttiva 2008/54/CE del Parlamento europeo e
-del Consiglio, del 17 giu. 2008 (GU L 162 del 21.6.2008, pag. 11), (vedi RU 2009 3139).
-
-11
-
-741.013
-
-Circolazione stradale
-
 4 Prima di effettuare un controllo devono essere consultata l’eventuale lista di con-
 
 trollo o l’eventuale certificato inerente a un controllo recentemente effettuato. La
@@ -869,6 +926,24 @@ Controlli nell’azienda
 1 Le autorità cantonali eseguono controlli presso le aziende che spediscono, traspor-
 
 tano o ricevono merci pericolose.
+
+45
+46
+47
+
+12
+
+RS 741.41
+RS 741.11
+Direttiva 95/50/CE del Consiglio, del 6 ott. 1995, sull’adozione di procedure uniformi in
+materia di controllo dei trasporti su strada di merci pericolose (GU L 249 del 17.10.1995,
+pag. 35); modificata l’ultima volta dalla direttiva 2008/54/CE del Parlamento europeo e
+del Consiglio, del 17 giu. 2008 (GU L 162 del 21.6.2008, pag. 11), (vedi RU 2009 3139).
+
+Controllo della circolazione stradale. O
+
+741.013
+
 2 Se in occasione di un controllo in un’azienda si rileva un’infrazione alle norme sul
 
 trasporto di merci pericolose, il trasporto previsto deve essere reso conforme alle
@@ -908,12 +983,6 @@ Art. 30
 Divieto di continuare la corsa
 
 La polizia vieta al conducente di continuare la corsa se:
-12
-
-Controllo della circolazione stradale. O
-
-741.013
-
 a.
 
 non è titolare della licenza di condurre richiesta o ha guidato nonostante il
@@ -924,13 +993,21 @@ b.
 in uno stato che impedisce di guidare con sicurezza, conduce un veicolo per
 il quale non è richiesta una licenza di condurre;
 
-c.
+c.48 presenta una concentrazione di alcol nell’aria espirata pari o superiore a
+0,25 mg/l;
+48
 
-ha un tasso alcolemico, accertato dall’analisi dell’alito, pari o superiore allo
-0,50 per mille;
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
 
-cbis.38 presenta un tasso alcolemico, accertato dall’analisi dell’alito, pari o superiore allo 0,10 per mille ed è soggetto al divieto di guidare sotto l’influsso
-dell’alcol secondo l’articolo 2a capoverso 1 ONC;
+13
+
+741.013
+
+Circolazione stradale
+
+cbis.49 presenta una concentrazione di alcol nell’aria espirata pari o superiore a
+0,05 mg/l ed è soggetto al divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2a capoverso 1 ONC 50;
 d.
 
 non osserva una condizione concernente la vista;
@@ -943,21 +1020,18 @@ di veicoli adattati alla menomazione o alla statura;
 f.
 
 conduce un veicolo che può circolare senza licenza di circolazione e senza
-targhe giusta l’articolo 72 OAC39, se è dato uno dei motivi di cui all’articolo 32.
+targhe giusta l’articolo 72 OAC51, se è dato uno dei motivi di cui all’articolo 32.
 
 Art. 31
 
 Sequestro della licenza per allievo conducente o della licenza
 di condurre
 
-1 La polizia sequestra la licenza per allievo conducente o la licenza di condurre se il
+1 La polizia sequestra immediatamente la licenza per allievo conducente o la licenza
 
-conducente:
-a.
-
-appare in stato manifesto di ebrietà o ha un tasso alcolemico, accertato
-dall’analisi dell’alito, pari o superiore allo 0,80 per mille;
-
+di condurre se il conducente:52
+a.53 appare in evidente stato di ebrietà o presenta una concentrazione di alcol
+nell’aria espirata pari o superiore a 0,40 mg/l;
 b.
 
 appare manifestamente inabile alla guida per altre ragioni;
@@ -991,22 +1065,31 @@ cagiona la morte o il ferimento di una persona.
 
 determinata categoria, sottocategoria o categoria speciale comporta il sequestro della
 licenza per allievo conducente o della licenza di condurre per tutte le categorie,
-
-38
-39
-
-Introdotta dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
-RS 741.51
-
-13
-
-741.013
-
-Circolazione stradale
-
 sottocategorie e categorie speciali, fino alla restituzione della licenza o fino a quando
 l’autorità di revoca ha emanato la sua decisione.
+
+49
+50
+51
+52
+53
+
+14
+
+Introdotta dal n. I dell’O del 29 nov. 2013 (RU 2013 4671). Nuovo testo giusta il n. I
+dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+RS 741.11
+RS 741.51
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+
+Controllo della circolazione stradale. O
+
 Art. 32
+
+741.013
 
 Sequestro della licenza di circolazione e delle targhe
 
@@ -1053,26 +1136,25 @@ fare uso del veicolo o il sequestro del veicolo sono ammessi se si tratta di vei
 stranieri che sono manifestamente in uno stato non conforme alle prescrizioni.
 2 Il sequestro della licenza di circolazione straniera e delle targhe straniere è pure
 
-ammesso in caso di impiego abusivo delle stesse. È fatto salvo l’articolo 60 numero 4 secondo periodo dell’ordinanza del 20 novembre 195940 sull’assicurazione dei
+ammesso in caso di impiego abusivo delle stesse. È fatto salvo l’articolo 60 numero 4 secondo periodo dell’ordinanza del 20 novembre 195954 sull’assicurazione dei
 veicoli.
 3 Le misure ordinate giusta il capoverso 1 devono essere annullate se il veicolo
 
 contestato è rimesso in uno stato conforme alle prescrizioni. Se non può essere
 ripristinato lo stato conforme alle prescrizioni, l’autorità cantonale annulla la licenza
-40
-
-14
-
-RS 741.31
-
-Controllo della circolazione stradale. O
-
-741.013
-
 e distrugge o oblitera le targhe. Restituisce le licenze all’autorità d’immatricolazione
 annunciandole che le targhe sono state distrutte o obliterate. Il detentore può esigere
 la restituzione delle targhe obliterate o la conferma che sono state distrutte.
+54
+
+RS 741.31
+
+15
+
+741.013
 Art. 35
+
+Circolazione stradale
 
 Diplomatici e persone con statuto analogo
 
@@ -1083,10 +1165,9 @@ l’accertamento dell’identità. Essi devono presentare la carta di legittimaz
 2 I documenti di legittimazione come anche le licenze di condurre e di circolazione
 
 non possono essere sequestrati.
-3 La polizia impedisce la continuazione della corsa se il conducente o il veicolo si
+3 La polizia vieta al conducente di proseguire la corsa se egli stesso o il veicolo si
 
-trovano in uno stato tale da rendere la continuazione della corsa impossibile senza
-mettere in grave pericolo la circolazione.
+trovano in uno stato tale da mettere in grave pericolo la circolazione.55
 
 Sezione 3: Notifiche degli organi di polizia
 Art. 36
@@ -1096,7 +1177,7 @@ Denunce
 La polizia notifica all’autorità competente in materia di circolazione stradale del
 Cantone di domicilio del contravventore le denunce per infrazioni alle norme della
 circolazione stradale. Non deve essere fatta nessuna notifica se la denuncia si basa
-sull’articolo 6 capoverso 3 ultimo periodo della legge federale del 24 giugno 197041
+sull’articolo 6 capoverso 3 ultimo periodo della legge federale del 24 giugno 197056
 sulle multe disciplinari.
 Art. 37
 
@@ -1119,19 +1200,21 @@ Diplomatici e persone con statuto analogo
 La polizia notifica immediatamente al Dipartimento federale degli affari esteri le
 infrazioni accertate commesse da conducenti al beneficio di privilegi e di immunità
 diplomatici o consolari. Ciò vale anche se è stata impedita la continuazione della
-
-41
-
-RS 741.03
-
-15
-
-741.013
-
-Circolazione stradale
-
 corsa secondo l’articolo 35 capoverso 3. La notifica deve precisare il veicolo e i dati
 personali del conducente.
+
+55
+56
+
+16
+
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+RS 741.03
+
+Controllo della circolazione stradale. O
+
+741.013
 
 Capitolo 5:
 Informazioni e notifiche tra la Svizzera e gli Stati membri
@@ -1181,19 +1264,18 @@ Stato straniero di adottare le misure opportune e di comunicarne l’esito.
 
 veicolo utilitario immatricolato in Svizzera, le autorità cantonali comunicano le
 misure adottate allo Stato che ha segnalato i fatti o ha richiesto informazioni.
-
-16
-
-Controllo della circolazione stradale. O
-
 Art. 43
-
-741.013
 
 Notifiche degli Stati membri dell’Unione europea
 
 L’USTRA riceve le notifiche degli Stati membri dell’Unione europea sulle infrazioni commesse da veicoli immatricolati in Svizzera o da imprese ivi domiciliate e le
 trasmette all’autorità cantonale competente.
+
+17
+
+741.013
+
+Circolazione stradale
 
 Capitolo 6: Notifiche e trattamento dei dati
 Sezione 1: Notifiche dei Cantoni
@@ -1220,7 +1302,7 @@ giusta l’articolo 48 lettera b numero 3;
 
 d.
 
-il numero delle aziende sottoposte all’OLR 142 domiciliate nel Cantone e il
+il numero delle aziende sottoposte all’OLR 157 domiciliate nel Cantone e il
 numero di quelle controllate;
 
 e.
@@ -1253,27 +1335,30 @@ disciplinare.
 
 procedura in caso di infrazioni alle disposizioni sul trasporto di persone e l’ammissione come impresa di trasporto stradale.
 
-42
-
-RS 822.221
-
-17
-
-741.013
-
-Circolazione stradale
-
 Sezione 2: Rapporti dell’USTRA
 Art. 46
 L’USTRA trasmette:
 a.
 
+57
+
+18
+
 alla Commissione europea:
 1. un rapporto annuale sui controlli delle merci pericolose,
-2. ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di
+
+RS 822.221
+
+Controllo della circolazione stradale. O
+
+2.
+
+741.013
+
+ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di
 guida e di riposo nonché sui controlli tecnici;
 
-b.43 al «Forum internazionale dei trasporti» (International Transport Forum, ITF)
+b.58 al «Forum internazionale dei trasporti» (International Transport Forum, ITF)
 dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE),
 ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di guida
 e di riposo.
@@ -1293,7 +1378,7 @@ a.
 ad allestire statistiche sulle attività di controllo svolte conformemente alla
 presente ordinanza;
 
-b.44 alla stesura del rapporto, destinato alla Commissione europea e all’ITF, concernente le attività di controllo svolte conformemente alla presente ordinanza.
+b.59 alla stesura del rapporto, destinato alla Commissione europea e all’ITF, concernente le attività di controllo svolte conformemente alla presente ordinanza.
 3 Non possono essere trattati dati (art. 44–46 e 48) relativi a una persona identificata
 
 o identificabile.
@@ -1307,39 +1392,31 @@ Contenuto della banca dati
 La banca dati contiene:
 a.
 
-43
-44
-
-18
+58
+59
 
 quali dati statistici:
 1. genere del controllo,
 2. autorità che effettua il controllo,
 3. luogo di controllo,
+4. durata del controllo,
+5. genere e numero dei veicoli controllati nonché numero dei conducenti
+controllati,
+6. cittadinanza dei conducenti controllati,
+7. Stato d’immatricolazione dei veicoli controllati,
+8. tipo e numero di infrazioni constatate,
+9. tipo e numero delle misure adottate;
 Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4671).
 Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4671).
 
-Controllo della circolazione stradale. O
-
-4.
-5.
-6.
-7.
-8.
-9.
-b.
+19
 
 741.013
+b.
 
-durata del controllo,
-genere e numero dei veicoli controllati nonché numero dei conducenti
-controllati,
-cittadinanza dei conducenti controllati,
-Stato d’immatricolazione dei veicoli controllati,
-tipo e numero di infrazioni constatate,
-tipo e numero delle misure adottate;
+Circolazione stradale
 
 quali dati del rapporto:
 1. sui controlli delle merci pericolose:
@@ -1368,15 +1445,13 @@ Art. 49
 Disposizioni penali
 
 È punito con la multa chi:
+
+20
+
 a.
 
 rifiuta di esibire alle autorità d’esecuzione, su richiesta, le licenze, i permessi, i supporti elettronici di dati e altri documenti di controllo necessari per i
 controlli secondo la presente ordinanza, non fornisce le informazioni necessarie o fornisce intenzionalmente informazioni false in occasione di un controllo;
-19
-
-741.013
-
-Circolazione stradale
 
 b.
 
@@ -1387,32 +1462,36 @@ c.
 ostacola intenzionalmente in altro modo o tenta di vanificare le attività di
 controllo previste dalla presente ordinanza.
 
+Controllo della circolazione stradale. O
+
 Art. 50
+
+741.013
 
 Disposizione transitoria
 
 In deroga all’articolo 20, negli anni 2008 e 2009 devono essere effettuati controlli
 soltanto nel 2 per cento dei giorni lavorativi annui dei conducenti assoggettati
-all’OLR 145.
-Art. 50a46
-
-Disposizione transitoria della modifica del 4 novembre 2009
-
-Gli etilometri47 che non soddisfano i requisiti dell’articolo 11 capoverso 2 lettera a
-possono essere utilizzati fino al 31 dicembre 2011.
+all’OLR 160.
+Art. 50a61
 Art. 51
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-45
-46
-47
-
-20
+60
+61
 
 RS 822.221
-Introdotto dal n. I 1 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2),
-in vigore dal 1° gen. 2010 (RU 2009 5959).
-Ora: apparecchio di rilevazione dell’alcolemia
+Introdotto dal n. I 1 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2)
+(RU 2009 5959). Abrogato dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+
+21
+
+741.013
+
+22
+
+Circolazione stradale
