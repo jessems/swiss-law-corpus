@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "228"
 title: "Verordnung über die Grundbuchgebühren"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/55830/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/184690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10515"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 228
 Verordnung
 über die Grundbuchgebühren
 (Grundbuchgebührentarif, GBGT)
-vom 18. Mai 2015 (Stand 1. Juni 2015)
+vom 18. Mai 2015 (Stand 1. Oktober 2016)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf Artikel 954 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
@@ -231,13 +231,15 @@ Für die Angabe eines neuen Gläubigers oder einer neuen Gläubigerin im Gläubi
 Person bei Schuldbrief oder Anleihensobligation (Art. 105 GBV) beträgt die Gebühr je Pfandrecht Fr. 30.–. Die Löschung ist gebührenfrei.
 9.
 In den Gebühren für die Eintragungen im Hauptbuch sind die entsprechenden Änderungen im Pfandtitel oder die Entkräftung des Titels inbegriffen.
-10. Für die Änderung der Rangfolge zwischen Grundpfandrechten einerseits und
-Dienstbarkeiten oder Grundlasten andererseits wird eine Gebühr von Fr. 30.– erhoben.
 1
 
 Nr. 228
+10.
 
 5
+
+Für die Änderung der Rangfolge zwischen Grundpfandrechten einerseits und
+Dienstbarkeiten oder Grundlasten andererseits wird eine Gebühr von Fr. 30.– erhoben.
 
 § 10
 
@@ -293,22 +295,23 @@ Es werden die folgenden Gebühren erhoben:
 1.
 Für die Eröffnung und die Löschung eines Grundstückes beträgt die Gebühr
 Fr. 50.–.
-2.
-Für die Änderung der Beschreibung des Grundstückes oder des Flächenmasses
-beträgt die Gebühr je Fr. 20.–. Änderungen aufgrund amtlicher Mitteilungen sind
-gebührenfrei.
-3.
-Bei der Bereinigung von Dienstbarkeiten im Verfahren nach Artikel 743 ZGB beträgt die Gebühr für jede Dienstbarkeit Fr. 5.–.
 1
 
 6
 
 Nr. 228
 
-4.
+2.
 
+Für die Änderung der Beschreibung des Grundstückes oder des Flächenmasses
+beträgt die Gebühr je Fr. 20.–. Änderungen aufgrund amtlicher Mitteilungen sind
+gebührenfrei.
+Bei der Bereinigung von Dienstbarkeiten im Verfahren nach Artikel 743 ZGB beträgt die Gebühr für jede Dienstbarkeit Fr. 5.–.
 Für die Bereinigung von Vormerkungen und Anmerkungen beträgt die Gebühr je
 Fr. 5.–.
+
+3.
+4.
 
 § 14
 
@@ -353,9 +356,14 @@ Ab der zweiten Mahnung wird eine Gebühr von Fr. 40.– erhoben.
 
 § 17
 
-Anteilmässiger Bezug
-Befinden sich die Grundstücke in mehreren Grundbuchkreisen, sind die Gebühren anteilmässig zu beziehen.
+Grundstücke in mehreren Grundbuchkreisen *
+Befinden sich Grundstücke in mehreren Grundbuchkreisen, werden alle Gebühren
+durch jenes Grundbuchamt bezogen, bei dem die Anmeldung vollzogen wird. *
 1
+
+Nr. 228
+
+7
 
 § 18
 
@@ -367,11 +375,7 @@ Gegen die Berechnung der Gebühren und Auslagen kann innert 30 Tagen seit der Mi
 
 Bei der Mitteilung der Gebührenrechnung sind die Beschwerdeinstanz und die Beschwerdefrist anzugeben.
 
-Nr. 228
-
 § 19
-
-7
 
 Gebührenfreiheit
 Keine Gebühren sind zu beziehen
@@ -402,18 +406,28 @@ Nr. 228
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 17
+§ 17 Abs. 1
 
 Beschlussdatum
 18.05.2015
+19.09.2016
+19.09.2016
 
 Inkrafttreten
 01.06.2015
+01.10.2016
+01.10.2016
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
 
 Fundstelle G
 G 2015 174
+G 2016-44
+G 2016-44
 
 Nr. 228
 
@@ -422,15 +436,25 @@ Nr. 228
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 18.05.2015
+19.09.2016
+19.09.2016
 
 Inkrafttreten
 01.06.2015
+01.10.2016
+01.10.2016
 
 Element
 Erlass
+§ 17
+§ 17 Abs. 1
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
 
 Fundstelle G
 G 2015 174
+G 2016-44
+G 2016-44
