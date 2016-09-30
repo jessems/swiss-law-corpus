@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "682"
 title: "Verordnung über den Gebührenbezug der Luzerner Polizei"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/682/versions/2581/show_as_json"
+version: "2016-10-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/682/versions/2892/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11587"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Gebührenbezug der Luzerner Polizei
 
-vom 10.06.2003 (Stand 01.01.2016)
+vom 10.06.2003 (Stand 01.10.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -125,7 +125,8 @@ beschliesst:
   -  …
   -  …
 - e. Technische Geräte
-  -  Alkoholtest mit Alkoholgerät: Fr. 50.–
+  -  Alkoholtest mit Atemalkoholtestgerät: Fr. 50.–
+  -  Alkoholtest mit Atemalkoholmessgerät: Fr. 100.–
   -  …
   -  …
   -  Installation von Alarmanlagen: Fr. 70.– bis Fr. 500.–
@@ -193,6 +194,10 @@ beschliesst:
 
 <sup>1</sup> Personen, die zu ihrer Ausnüchterung in polizeilichen Gewahrsam genommen werden, haben eine Gebühr von 300 Franken zu bezahlen.
 
+###### § 8b \* Gebühr für Ausweisverlustmeldungen
+
+<sup>1</sup> Die Gebühr für die Entgegennahme und die Bearbeitung von Meldungen über den Verlust von Pässen und anderen Ausweisen gemäss Bundesgesetz über die Ausweise für Schweizer Staatsangehörige vom 22. Juni 2001[^6] beträgt 20 Franken. Die Gebühr wird bei der Ausstellung des neuen Ausweises erhoben.
+
 ###### § 9 Auslagen
 
 <sup>1</sup> Neben den Gebühren sind die Auslagen in Rechnung zu stellen.
@@ -217,7 +222,7 @@ beschliesst:
 
 ###### § 12 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über den Gebührenbezug der Kantonspolizei vom 15. Dezember 1998[^6] wird aufgehoben.
+<sup>1</sup> Die Verordnung über den Gebührenbezug der Kantonspolizei vom 15. Dezember 1998[^7] wird aufgehoben.
 
 ###### § 13 Inkrafttreten
 
@@ -267,6 +272,8 @@ G 2003 218
 | § 6 Abs. 1, d., 4. | 04.12.2012 | 01.01.2013 | aufgehoben | G 2012 387 |
 | § 6 Abs. 1, d., 5. | 04.12.2012 | 01.01.2013 | aufgehoben | G 2012 387 |
 | § 6 Abs. 1, e., 1. | 16.11.2004 | 01.01.2005 | geändert | G 2004 529 |
+| § 6 Abs. 1, e., 1. | 06.09.2016 | 01.10.2016 | geändert | G 2016-40 |
+| § 6 Abs. 1, e., 1<sup>bis</sup>. | 06.09.2016 | 01.10.2016 | eingefügt | G 2016-40 |
 | § 6 Abs. 1, e., 2. | 16.11.2004 | 01.01.2005 | aufgehoben | G 2004 529 |
 | § 6 Abs. 1, e., 3. | 10.11.2009 | 01.01.2010 | aufgehoben | G 2009 369 |
 | § 6 Abs. 1, e., 9. | 16.11.2004 | 01.01.2005 | eingefügt | G 2004 529 |
@@ -281,6 +288,7 @@ G 2003 218
 | § 7 Abs. 1, e. | 10.11.2009 | 01.01.2010 | eingefügt | G 2009 369 |
 | § 8 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | G 2012 387 |
 | § 8a | 04.12.2012 | 01.01.2013 | eingefügt | G 2012 387 |
+| § 8b | 06.09.2016 | 01.10.2016 | eingefügt | G 2016-40 |
 | § 11 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -340,10 +348,14 @@ G 2003 218
 | 13.10.2015 | 01.01.2016 | § 4 Abs. 2, d. | eingefügt | G 2015 250 |
 | 13.10.2015 | 01.01.2016 | § 4 Abs. 2, e. | eingefügt | G 2015 250 |
 | 13.10.2015 | 01.01.2016 | § 4 Abs. 5 | eingefügt | G 2015 250 |
+| 06.09.2016 | 01.10.2016 | § 6 Abs. 1, e., 1. | geändert | G 2016-40 |
+| 06.09.2016 | 01.10.2016 | § 6 Abs. 1, e., 1<sup>bis</sup>. | eingefügt | G 2016-40 |
+| 06.09.2016 | 01.10.2016 | § 8b | eingefügt | G 2016-40 |
 
 [^1]: SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Titel und in den §§ 1, 3, 4, 4a, und 6 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^3]: SRL Nr. 680
 [^4]: SR 822.221
 [^5]: SR 822.222
-[^6]: G 1998 548 (SRL Nr. 682)
+[^6]: SR 143.1
+[^7]: G 1998 548 (SRL Nr. 682)
