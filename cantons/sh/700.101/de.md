@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.101"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/73879/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/73881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14622"
 format: "pdf"
 ---
@@ -325,7 +325,7 @@ Photovoltaikanlagen sind gemäss Baugesetz bewilligungsfrei,
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 7
 
@@ -394,10 +394,9 @@ Verordnung zum Baugesetz (BauV)
 
 700.101
 
-landwirtschaftlichen Bauvorhaben, Bauten und Anlagen mit grosser Personenbelegung sowie Einstellhallen für Motorfahrzeuge,
-Tiefgaragen und Garagen für gewerbliche Zwecke beim Baudepartement einzureichen. Ein auf konkrete Bauvorhaben oder einzelne
-Kategorien der übertragbaren Bauvorhaben beschränktes Gesuch
-ist nicht zulässig.
+landwirtschaftlichen Bauvorhaben, Bauten und Anlagen mit grosser Personenbelegung oder Einstellhallen für Motorfahrzeuge,
+Tiefgaragen und Garagen für gewerbliche Zwecke beim Baudepartement einzureichen. Ein auf konkrete Bauvorhaben beschränktes
+Gesuch ist nicht zulässig. 10)
 2 Das Gesuch hat insbesondere folgende Unterlagen zu enthalten:
 a) ein Organigramm, aus dem die Abläufe bei der Bearbeitung der
 Baugesuche ersichtlich sind, namentlich die anstelle des Baudepartementes auszuübenden Koordinationsaufgaben gemäss
@@ -405,7 +404,7 @@ Art. 66 BauG;
 b) eine Liste des mit der Bearbeitung von Baugesuchen beauftragten Fachpersonals, unter Beilage der Pflichtenhefte und allfälliger Leistungsaufträge;
 c) bei der Übertragung von Vollzugsaufgaben im Sinne von Art.
 82 BauG die Leistungsvereinbarung mit einer für mehrere Gemeinden tätigen Bauverwaltung oder den Vertrag mit der privatrechtlich organisierten Fachstelle.
-3 Das Baudepartement prüft das Gesuch, holt allenfalls nötige Zusatzinformationen ein und stellt dem Regierungsrat innert längstens zwei Monaten seit der Einreichung der erforderlichen Unterlagen Antrag.
+3 Das Baudepartement prüft das Gesuch, holt allenfalls nötige Zusatzinformationen ein und stellt dem Regierungsrat Antrag. 10)
 § 24
 Der Antrag des Baudepartementes an den Regierungsrat enthält 3. Antrag
 eine Stellungnahme zum Gesuch, die für eine ordnungsgemässe
@@ -417,33 +416,33 @@ willigungskompetenz von Gemeinden werden im Amtsblatt veröf- lichung
 Beschlusses
 fentlicht und in die kantonale Gesetzessammlung aufgenommen.
 § 26
-1
 Der Gemeinderat erstattet dem Baudepartement jährlich Bericht 5. Aufsicht
 über die von ihm erteilten Bewilligungen für Bauvorhaben gemäss
 Art. 57 Abs. 1 lit. c - f BauG.
 2 Das Baudepartement ordnet die zur Beseitigung von allfälligen
 Mängeln nötigen Massnahmen an.
+3
+Zeigt sich der Gemeinderat nicht in der Lage, schwerwiegende
+Mängel innert der angesetzten Frist zu beheben, beantragt das
+Baudepartement dem Regierungsrat den Entzug der übertragenen
+Bewilligungskompetenz.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 9
 
 700.101
 
 Verordnung zum Baugesetz (BauV)
-3
-Zeigt sich der Gemeinderat nicht in der Lage, schwerwiegende
-Mängel innert der angesetzten Frist zu beheben, beantragt das
-Baudepartement dem Regierungsrat den Entzug der übertragenen
-Bewilligungskompetenz.
 
 6. Rückgabe der
 Bewilligungskompetenz
 
-§ 27
-Die übertragene Bewilligungskompetenz kann unter Einhaltung einer einjährigen Anzeigefrist frühestens nach Ablauf von fünf Jahren an das Baudepartement zurückgegeben werden.
+§ 27 10)
+Die übertragene Bewilligungskompetenz kann unter Einhaltung einer zweijährigen Anzeigefrist an das Baudepartement zurückgegeben werden.
 
 F.
 
@@ -481,6 +480,11 @@ Fussnoten:
 März 2008 (Amtsblatt 2008, S. 245).
 5) Fassung gemäss RRB vom 2. September 2008, in Kraft getreten am
 1. Oktober 2008 (Amtsblatt 2008, S. 1249).
+6) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli 2010 (Amtsblatt 2010, S. 726).
+7) Fassung gemäss RRB vom 14. Dezember 2010, in Kraft getreten
+am 1. Januar 2011 (Amtsblatt 2010, S. 1817).
+8) Eingefügt durch RRB vom 14. Dezember 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1817).
 
 10
 
@@ -490,17 +494,14 @@ Verordnung zum Baugesetz (BauV)
 
 700.101
 
-6) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli 2010 (Amtsblatt 2010, S. 726).
-7) Fassung gemäss RRB vom 14. Dezember 2010, in Kraft getreten
-am 1. Januar 2011 (Amtsblatt 2010, S. 1817).
-8) Eingefügt durch RRB vom 14. Dezember 2010, in Kraft getreten am
-1. Januar 2011 (Amtsblatt 2010, S. 1817).
 9) Eingefügt durch RRB vom 15. Dezember 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1979).
+10) Fassung gemäss RRB vom 27. September 2016, in Kraft getreten
+am 1. Oktober 2016 (Amtsblatt 2016, S. 1519).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 11
 
