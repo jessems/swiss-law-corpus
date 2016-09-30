@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "226a"
 title: "Verordnung über die Führung des Grundbuchs mittels Informatik"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/55861/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/55862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10519"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Führung des Grundbuchs
 mittels Informatik *
 (IT-Grundbuch-Verordnung)
-vom 13. Dezember 1996 (Stand 1. Juni 2015)
+vom 13. Dezember 1996 (Stand 1. Oktober 2016)
 
 Das Obergericht des Kantons Luzern,
 gestützt auf § 93b Absatz 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 20001, *
@@ -64,11 +64,16 @@ Nr. 226a
 
 § 4*
 
-Aufnahme von Grundstücken
+Aufnahme von Grundstücken und kantonalen Rechten *
 
 Das Kantonsgericht4 erlässt eine Weisung darüber, ob Miteigentumsanteile an Grundstücken von Ehegatten oder eingetragenen Partnern sowie an Autoabstellplätzen und
 dergleichen als Grundstücke im informatisierten Grundbuch aufzunehmen sind.
 1
+
+2
+
+Das Kantonsgericht erlässt eine Weisung über die Darstellung von kantonalen Rechten
+im informatisierten Grundbuch. *
 
 § 5
 
@@ -152,6 +157,8 @@ Ingress
 §1
 § 2 Abs. 1
 §4
+§4
+§ 4 Abs. 2
 §6
 § 6 Abs. 1
 § 6a
@@ -166,6 +173,8 @@ Beschlussdatum
 09.06.2009
 18.06.2012
 09.06.2009
+19.09.2016
+19.09.2016
 19.05.2005
 18.06.2012
 09.06.2009
@@ -180,6 +189,8 @@ Inkrafttreten
 11.10.2009
 01.12.2012
 11.10.2009
+01.10.2016
+01.10.2016
 01.07.2005
 01.12.2012
 11.10.2009
@@ -194,6 +205,8 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -208,6 +221,8 @@ G 2015 173
 G 2009 281
 G 2012 241
 G 2009 281
+G 2016-44
+G 2016-44
 G 2005 122
 G 2012 241
 G 2009 281
@@ -233,6 +248,8 @@ Beschlussdatum
 18.06.2012
 18.06.2012
 18.05.2015
+19.09.2016
+19.09.2016
 
 Inkrafttreten
 16.02.1997
@@ -247,6 +264,8 @@ Inkrafttreten
 01.12.2012
 01.12.2012
 01.06.2015
+01.10.2016
+01.10.2016
 
 Element
 Erlass
@@ -261,6 +280,8 @@ Erlasstitel
 § 6 Abs. 1
 § 7 Abs. 2
 Ingress
+§4
+§ 4 Abs. 2
 
 Änderung
 Erstfassung
@@ -275,6 +296,8 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+eingefügt
 
 Fundstelle G
 G 1997 33
@@ -289,3 +312,5 @@ G 2012 241
 G 2012 241
 G 2012 241
 G 2015 173
+G 2016-44
+G 2016-44
