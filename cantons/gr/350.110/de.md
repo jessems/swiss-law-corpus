@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/52244/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/52245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (RVzEGzStPO)
-Vom 21. Dezember 2010 (Stand 1. Januar 2016)
+Vom 21. Dezember 2010 (Stand 1. Oktober 2016)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) sowie Art. 7 Abs. 4,
 Art. 11 Abs. 2, Art. 29 Abs. 2, Art. 34 Abs. 1 lit. c und d, Art. 34 Abs. 2,
@@ -142,6 +142,8 @@ Dem Amt für Justizvollzug sind die Entscheide in Strafsachen mitzuteilen, für 
 Soweit das Inkasso der Finanzverwaltung obliegt, sind ihr die Entscheide im Dispositiv mitzuteilen.
 4
 Entscheide, in denen unentgeltliche Rechtspflege gewährt wird, sind der Steuerverwaltung im Dispositiv mitzuteilen.
+5
+Dem Amt für Migration und Zivilrecht sind die rechtskräftigen Entscheide mitzu teilen, für deren Vollzug es zuständig ist. *
 Art. 7
 
 Meldung von Strafverfahren und Urteilen an Behörden
@@ -165,10 +167,6 @@ der Entzug einer ausländerrechtlichen Bewilligung oder andere ausländerrechtli
 Die Meldepflicht setzt einen sachlichen Zusammenhang zwischen strafbarem Verhalten und ausserstrafrechtlicher Massnahme voraus. Die Staatsanwaltschaft und die
 jeweilige Aufsichtsbehörde verständigen sich über die entsprechenden Sachverhalte
 sowie die Form und den Umfang der Meldung.
-3
-Die Meldung erfolgt in der Regel an die jeweilige Aufsichtsbehörde.
-4
-Spezialgesetzliche Meldepflichten bleiben vorbehalten.
 1)
 2)
 3)
@@ -180,6 +178,12 @@ Art. 29 EGzStPO, BR 350.100
 3
 
 350.110
+3
+4
+
+Die Meldung erfolgt in der Regel an die jeweilige Aufsichtsbehörde.
+Spezialgesetzliche Meldepflichten bleiben vorbehalten.
+
 Art. 8
 2. Anwendungsbereiche
 1
@@ -442,24 +446,29 @@ Beschluss
 21.12.2010
 26.11.2013
 23.06.2015
+20.09.2016
 
 Inkrafttreten
 01.01.2011
 01.01.2014
 01.01.2016
+01.10.2016
 
 Element
 Erlass
 Art. 2 Abs. 2
 Art. 10 Abs. 1, a)
+Art. 6 Abs. 5
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 2015-019
+2016-021
 
 9
 
@@ -469,6 +478,7 @@ AGS Fundstelle
 Element
 Erlass
 Art. 2 Abs. 2
+Art. 6 Abs. 5
 Art. 10 Abs. 1, a)
 
 10
@@ -476,17 +486,21 @@ Art. 10 Abs. 1, a)
 Beschluss
 21.12.2010
 26.11.2013
+20.09.2016
 23.06.2015
 
 Inkrafttreten
 01.01.2011
 01.01.2014
+01.10.2016
 01.01.2016
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 geändert
 
 AGS Fundstelle
+2016-021
 2015-019

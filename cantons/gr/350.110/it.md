@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/52244/it"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/52245/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza della legge d'applicazione del Codice di diritto
 processuale penale svizzero (OLACPP)
-del 21 dicembre 2010 (stato 1 gennaio 2016)
+del 21 dicembre 2010 (stato 1 ottobre 2016)
 
 emanata dal Governo il 21 dicembre 2010
 visti l'art. 45 cpv. 1 della Costituzione cantonale1), nonché l'art. 7 cpv. 4,
@@ -137,6 +137,8 @@ Se l'incasso compete all'Amministrazione delle finanze, le vanno comunicate le d
 4
 Le decisioni in cui viene concesso il gratuito patrocinio vanno comunicate
 all'Amministrazione delle imposte nel dispositivo.
+5
+All'Ufficio della migrazione e del diritto civile vanno comunicate le decisioni passate in giudicato di cui è competente per l'esecuzione. *
 Art. 7
 
 Notifica di procedimento penale e di sentenze alle autorità
@@ -168,7 +170,6 @@ Art. 8
 2. Campi d'applicazione
 1
 L'esame di misure estranee al diritto penale può risultare dall'imputato, dalla fattispecie da giudicare o dal bene giuridico protetto.
-
 2)
 3)
 
@@ -432,6 +433,7 @@ Decisione
 21.12.2010
 26.11.2013
 23.06.2015
+20.09.2016
 
 8
 
@@ -439,19 +441,23 @@ Entrata in vigore
 01.01.2011
 01.01.2014
 01.01.2016
+01.10.2016
 
 Elemento
 atto normativo
 Art. 2 cpv. 2
 Art. 10 cpv. 1, a)
+Art. 6 cpv. 5
 
 Cambiamento
 prima versione
 modifica
 modifica
+introduzione
 
 Rimando AGS
 2015-019
+2016-021
 
 350.110
 
@@ -459,24 +465,29 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 2 cpv. 2
+Art. 6 cpv. 5
 Art. 10 cpv. 1, a)
 
 Decisione
 21.12.2010
 26.11.2013
+20.09.2016
 23.06.2015
 
 Entrata in vigore
 01.01.2011
 01.01.2014
+01.10.2016
 01.01.2016
 
 Cambiamento
 prima versione
 modifica
+introduzione
 modifica
 
 Rimando AGS
+2016-021
 2015-019
 
 9
