@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.58"
 title: "Kantonale Verordnung über Geoinformation"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/10838/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/10840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2883"
 format: "pdf"
 ---
@@ -14,12 +14,11 @@ format: "pdf"
 211.58
 
 Kantonale Verordnung über Geoinformation * (KGeoIV)
-Vom 17. Juni 2008 (Stand 1. Juni 2016)
-
+Vom 17. Juni 2008 (Stand 1. Oktober 2016)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 19841) und
-§ 176 Absatz 5 des Gesetzes über die Einführung des Zivilgesetzbuches (EG
-ZGB) vom 16. November 20062),
+§ 176 Absatz 5 des Gesetzes vom 16. November 2006 2) über die Einführung
+des Zivilgesetzbuches (EG ZGB),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -88,9 +87,9 @@ mit dem Geodaten erfasst, redigiert, gespeichert, modelliert, analysiert
 und in grafischer und beschreibender Art dargestellt werden können;
 i.
 «kantonale Geodatenbank»: zentrale Sammlung von Geodaten und Geoinformationen des Kantons;
-j.
-«Geoportal»: Einstiegsknoten im öffentlichen Datennetz für den Zugang
-zu Geodaten und Geoinformationen des Kantons.
+j. * «Geoportal»: Einstiegsknoten im öffentlichen Datennetz für den Zugang
+zu Geodaten und Geoinformationen des Kantons;
+k. * «Umgebungsaufnahmen»: georeferenzierte Bildaufnahmen zur Dokumentation und Vermessung von Objekten im öffentlichen Interesse.
 § 4
 Datenqualität
 1
@@ -285,6 +284,16 @@ Die Geobasisdaten werden in der kantonalen Geodatenbank zusammengeführt und zur
 3
 Die GIS-Fachstelle gewährleistet die Sicherung und den Schutz der in der
 kantonalen Geodatenbank gespeicherten Geobasisdaten.
+§ 15a * Verwaltung von Umgebungsaufnahmen
+1
+Wer Umgebungsaufnahmen erfasst und bearbeitet, hat für die erforderliche
+Datensicherheit zu sorgen und die noch nicht anonymisierten Umgebungsaufnahmen vor unberechtigten Zugriffen zu schützen.
+2
+Die gemäss § 11 zuständigen Stellen sorgen für die Anonymisierung der Umgebungsaufnahmen, bevor diese für Vermessungs- oder Dokumentationszwecke verwendet werden.
+3
+Die Anonymisierung der Umgebungsaufnahmen hat schnellstmöglich nach ihrer Erfassung zu erfolgen.
+4
+Nicht anonymisierte Umgebungsaufnahmen sind nach erfolgter Qualitätskontrolle ihrer Anonymisierung vollständig zu löschen.
 § 16
 Transfer der Geobasisdaten
 1
@@ -294,6 +303,15 @@ Nachführungsgeometer transferieren ihre aktualisierten Geobasisdaten zu vereinb
 Die GIS-Fachstelle prüft die eingehenden Geobasisdaten und speichert sie
 zentral in die kantonale Geodatenbank. Sie kann diese Aufgabe für bestimmte
 Geobasisdaten an andere Stellen delegieren.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0694
+
+7
+
+211.58
+
 § 17
 Geometadaten
 1
@@ -304,14 +322,6 @@ die für die Erhebung und Nachführung der entsprechenden Geobasisdaten zuständ
 3
 Für die Geometadaten ist das Metadatenmodell GM03 gemäss Schweizer
 Norm SN 612050 verbindlich. Die GIS-Fachstelle legt die zwingend zu erfassenden Attribute fest. Vorbehalten bleiben abweichende Vorschriften des Bundes.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0694
-
-7
-
-211.58
 
 4 Zugang und Nutzung
 § 18
@@ -344,6 +354,15 @@ d.
 spezialgesetzliche Geheimhaltungspflichten verletzt werden könnten.
 3
 Wird der Zugang gewährt, bedarf es keiner Einwilligung zur Nutzung. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0694
+
+8
+
+211.58
+
 § 20
 Zugang zu Geobasisdaten der Stufe B
 1
@@ -361,15 +380,6 @@ Zugang zu Geobasisdaten der Stufe C
 1
 Zu Geobasisdaten der Zugangsberechtigungsstufe C wird kein Zugang
 gewährt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0694
-
-8
-
-211.58
-
 § 22
 Zugang der kantonalen und kommunalen Behörden
 1
@@ -398,7 +408,16 @@ Geodienste
 Die GIS-Fachstelle betreibt im öffentlichen Datennetz folgende Geodienste:
 a.
 Darstellungsdienst für die Abfrage und Anzeige von Geobasisdaten;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0694
+
+9
+
+211.58
+
 b.
+
 Suchdienst für die Recherche nach Geobasisdaten auf der Grundlage von
 Geometadaten;
 c.
@@ -409,15 +428,6 @@ Geodienst für die Darstellung von Geobasisdaten als Bilddaten in anderen Inform
 Für die Nachführung der Gebäudedatenbank durch die Gemeinden oder beauftragte Dritte bietet die GIS-Fachstelle besondere Geodienste an.
 3
 Weitere Geodienste können vom Kanton nach Bedarf angeboten werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0694
-
-9
-
-211.58
-
 § 25
 Technische Zugangsmethoden
 1
@@ -449,6 +459,15 @@ der Regel die zuständige Nachführungsgeometerin oder der Nachführungsgeometer
 Voraussetzungen für eine Datenabgabe
 1
 Voraussetzung für eine Datenabgabe bildet das Akzeptieren der Nutzungsbedingungen durch die Datenbezügerin oder den Datenbezüger.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0694
+
+10
+
+211.58
+
 § 29
 Weitergabe der Geobasisdaten
 1
@@ -459,17 +478,9 @@ Bei der Weitergabe der Geobasisdaten gehen alle Verpflichtungen der Datenbezugss
 3
 Geobasisdaten dürfen nur mit der Angabe der Quelle weitergegeben werden.
 § 30
-Datenschutz bei den Nutzerinnen und Nutzer
+Datenschutz bei den Nutzer und Nutzerinnen
 1
-Die Nutzerinnen und Nutzer sind für die Einhaltung der Vorschriften des Datenschutzes verantwortlich.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0694
-
-10
-
-211.58
-
+Die Nutzer und Nutzerinnen sind für die Einhaltung der Vorschriften des Datenschutzes verantwortlich.
 § 31
 Einschränkungen
 1
@@ -495,10 +506,18 @@ Das Amt für Geoinformation trägt die Lizenzgebühren für die Nutzung von Geor
 Kostenträger für GIS Desktop-Systeme und Fachapplikationen
 1
 Innerhalb der kantonalen Verwaltung gehen die Beschaffungskosten der Lizenzen der GIS Desktop-Systeme, die von der GIS-Kommission als Standard
-definiert werden, sowie deren jährliche Wartungskosten, zu Lasten des Amtes
+definiert werden, sowie deren jährliche Wartungskosten, zulasten des Amtes
 für Geoinformation. *
 2
 Die Entwicklung, Beschaffung und Wartung von fachbezogenen Geoapplikationen und Geodiensten der Dienststellen gehen zu deren Lasten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0694
+
+11
+
+211.58
 
 6 Schlussbestimmungen
 § 34
@@ -507,10 +526,11 @@ Aufhebung bisherigen Rechts
 Die Verordnung vom 16. August 20051) über die Einsicht in Geodaten des
 Kantons mit Internet wird aufgehoben.
 § 35
-Inkrafttreten
+In-Kraft-Treten
 1
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 6 Anhang I - Katalog der Geobasisdaten nach Bundesrecht
+
 1) GS 35.631, SGS 211.58
 
 * Änderungstabellen am Schluss des Erlasses
@@ -519,7 +539,7 @@ GS 36.0694
 
 211.58
 
-11
+12
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -642,13 +662,43 @@ Inhalt geändert
 
 GS 2016.012
 
+13.09.2016
+
+01.10.2016
+
+§ 3 Abs. 1, lit. j.
+
+geändert
+
+GS 2016.043
+
+13.09.2016
+
+01.10.2016
+
+§ 3 Abs. 1, lit. k.
+
+eingefügt
+
+GS 2016.043
+
+13.09.2016
+
+01.10.2016
+
+§ 15a
+
+eingefügt
+
+GS 2016.043
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0694
 
 211.58
 
-12
+13
 
 Änderungstabelle - Nach Artikel
 Element
@@ -681,6 +731,26 @@ geändert
 
 GS 2016.012
 
+§ 3 Abs. 1, lit. j.
+
+13.09.2016
+
+01.10.2016
+
+geändert
+
+GS 2016.043
+
+§ 3 Abs. 1, lit. k.
+
+13.09.2016
+
+01.10.2016
+
+eingefügt
+
+GS 2016.043
+
 § 6 Abs. 1
 
 12.01.2010
@@ -690,6 +760,16 @@ GS 2016.012
 geändert
 
 GS 37.3
+
+§ 15a
+
+13.09.2016
+
+01.10.2016
+
+eingefügt
+
+GS 2016.043
 
 § 19 Abs. 3
 
