@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP)"
 short: "CPP"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20160701-fr-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20161001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Code de procédure pénale suisse
 312.0
 
 (Code de procédure pénale, CPP)
-du 5 octobre 2007 (Etat le 1er juillet 2016)
+du 5 octobre 2007 (Etat le 1er octobre 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123, al. 1, de la Constitution1,
@@ -2830,18 +2830,15 @@ Art. 130
 Défense obligatoire
 
 Le prévenu doit avoir un défenseur dans les cas suivants:
-
-30
-
 a.
 
 la détention provisoire, y compris la durée de l’arrestation provisoire, a
 excédé dix jours;
 
-b.
+b.31 il encourt une peine privative de liberté de plus d’un an, une mesure entraînant une privation de liberté ou une expulsion;
 
-il encourt une peine privative de liberté de plus d’un an ou une mesure
-entraînant une privation de liberté;
+30
+31
 
 c.
 
@@ -2856,8 +2853,10 @@ instance ou la juridiction d’appel;
 e.
 
 une procédure simplifiée (art. 358 à 362) est mise en œuvre.
-
 RS 935.61
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 20 mars 2015 (Mise en œuvre de
+l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le
+1er oct. 2016 (RO 2016 2329; FF 2013 5373).
 
 39
 
@@ -3564,7 +3563,7 @@ Devoir de discrétion des témoins
 
 1 L’autorité qui procède à l’audition peut enjoindre au témoin, sous commination de
 
-la peine prévue à l’art. 292 CP31, de garder le silence sur les auditions envisagées ou
+la peine prévue à l’art. 292 CP32, de garder le silence sur les auditions envisagées ou
 effectuées et sur leur objet.
 2 Cette obligation est limitée dans le temps.
 3 L’injonction peut être donnée dans la citation du témoin à comparaître.
@@ -3584,7 +3583,7 @@ Indemnisation
 Le témoin a droit à une indemnité équitable pour couvrir son manque à gagner et ses
 frais.
 
-31
+32
 
 RS 311.0
 
@@ -3633,11 +3632,11 @@ les parents nourriciers, les enfants confiés aux soins du prévenu et les perso
 
 g.
 
-le tuteur, le conseil légal et le curateur32 du prévenu.
+le tuteur, le conseil légal et le curateur33 du prévenu.
 
 2 Le droit de refuser de témoigner au sens de l’al. 1, let. a et f, subsiste également
 
-après la dissolution du mariage ou la fin du placement33.
+après la dissolution du mariage ou la fin du placement34.
 3 Le partenariat enregistré équivaut au mariage.
 4 Le droit de refuser de témoigner ne peut pas être invoqué si les conditions sui-
 
@@ -3645,7 +3644,7 @@ vantes sont réunies:
 a.
 
 la procédure pénale porte sur une infraction visée aux art. 111 à 113, 122,
-124, 140, 184, 185, 187, 189, 190 ou 191 CP 34;35
+124, 140, 184, 185, 187, 189, 190 ou 191 CP 35;36
 
 b.
 
@@ -3661,10 +3660,10 @@ celle d’un proche
 
 mettre en cause au point qu’elle-même:
 
-32
 33
 34
 35
+36
 
 50
 
@@ -3703,7 +3702,7 @@ Art. 170
 
 Droit de refuser de témoigner fondé sur le secret de fonction
 
-1 Les fonctionnaires au sens de l’art. 110, al. 3, CP36 et les membres des autorités
+1 Les fonctionnaires au sens de l’art. 110, al. 3, CP37 et les membres des autorités
 
 peuvent refuser de témoigner sur les secrets qui leur ont été confiés en leur qualité
 officielle ou dont ils ont eu connaissance dans l’exercice de leur fonction ou de leur
@@ -3722,7 +3721,7 @@ Droit de refuser de témoigner fondé sur le secret professionnel
 
 dentistes, chiropraticiens, pharmaciens, sages-femmes, psychologues ainsi que leurs
 auxiliaires peuvent refuser de témoigner sur les secrets qui leur ont été confiés en
-vertu de leur profession ou dont ils ont eu connaissance dans l’exercice de celle-ci.37
+vertu de leur profession ou dont ils ont eu connaissance dans l’exercice de celle-ci.38
 2 Ils doivent témoigner:
 
 a.
@@ -3731,20 +3730,20 @@ lorsqu’ils sont soumis à l’obligation de dénoncer;
 
 b.
 
-lorsqu’ils sont déliés du secret, selon l’art. 321, ch. 2, CP38, par le maître du
+lorsqu’ils sont déliés du secret, selon l’art. 321, ch. 2, CP39, par le maître du
 secret ou, en la forme écrite, par l’autorité compétente.
 
 3 L’autorité pénale respecte le secret professionnel même si le détenteur en a été
 
 délié lorsque celui-ci rend vraisemblable que l’intérêt du maître au maintien du
 secret l’emporte sur l’intérêt à la manifestation de la vérité.
-4 La loi du 23 juin 2000 sur les avocats39 est réservée.
+4 La loi du 23 juin 2000 sur les avocats40 est réservée.
 
-36
 37
-
 38
+
 39
+40
 
 RS 311.0
 Nouvelle teneur selon l’art. 48 ch. 2 de la LF du 18 mars 2011 sur les professions de la
@@ -3779,12 +3778,12 @@ b.
 
 lorsque, à défaut de leur témoignage, une des infractions suivantes ne pourrait être élucidée ou que le prévenu d’une telle infraction ne pourrait être
 appréhendé:
-1. un homicide au sens des art. 111 à 113 CP40,
+1. un homicide au sens des art. 111 à 113 CP41,
 2. un crime passible d’une peine privative de liberté d’au moins trois ans,
-3.41 une infraction visée aux art. 187, 189, 190, 191, 197, al. 4, 260ter,
+3.42 une infraction visée aux art. 187, 189, 190, 191, 197, al. 4, 260ter,
 260quinquies, 305bis, 305ter et 322ter à 322septies CP,
-4.42 une infraction au sens de l’art. 19, al. 2, de la loi du 3 octobre 1951 sur
-les stupéfiants43.
+4.43 une infraction au sens de l’art. 19, al. 2, de la loi du 3 octobre 1951 sur
+les stupéfiants44.
 
 Art. 173
 
@@ -3797,21 +3796,20 @@ dispositions suivantes ne doivent déposer que si l’intérêt à la manifestat
 vérité l’emporte sur l’intérêt au maintien du secret:
 a.
 
-art. 321bis CP44;
+art. 321bis CP45;
 
 b.
 
-art. 139, al. 3, du code civil45;
+art. 139, al. 3, du code civil46;
 
 c.
 
 art. 2 de la loi fédérale du 9 octobre 1981 sur les centres de consultation en
-matière de grossesse46;
+matière de grossesse47;
 
-d.47 art. 11 de la loi du 23 mars 2007 sur l’aide aux victimes48;
-e.49 art. 3c, al. 4, de la loi du 3 octobre 1951 sur les stupéfiants50.
+d.48 art. 11 de la loi du 23 mars 2007 sur l’aide aux victimes49;
+e.50 art. 3c, al. 4, de la loi du 3 octobre 1951 sur les stupéfiants51.
 
-40
 41
 42
 43
@@ -3822,6 +3820,7 @@ e.49 art. 3c, al. 4, de la loi du 3 octobre 1951 sur les stupéfiants50.
 48
 49
 50
+51
 
 52
 
@@ -3886,7 +3885,7 @@ Refus injustifié de témoigner
 astreint à supporter les frais et les indemnités occasionnés par son refus.
 2 Si la personne astreinte à témoigner s’obstine dans son refus, elle est à nouveau
 
-exhortée à déposer sous commination de la peine prévue à l’art. 292 CP51. En cas de
+exhortée à déposer sous commination de la peine prévue à l’art. 292 CP52. En cas de
 nouveau refus, une procédure pénale est ouverte contre elle.
 
 Section 3
@@ -3896,11 +3895,11 @@ Audition de témoins
 Art. 177
 1 Au début de chaque audition, l’autorité qui entend le témoin lui signale son obliga-
 
-tion de témoigner et de répondre conformément à la vérité et l’avertit de la punissabilité d’un faux témoignage au sens de l’art. 307 CP52. A défaut de ces informations,
+tion de témoigner et de répondre conformément à la vérité et l’avertit de la punissabilité d’un faux témoignage au sens de l’art. 307 CP53. A défaut de ces informations,
 l’audition n’est pas valable.
 
-51
 52
+53
 
 RS 311.0
 RS 311.0
@@ -4062,14 +4061,14 @@ ainsi que ses auxiliaires éventuels;
 f.
 
 la référence aux conséquences pénales d’un faux rapport d’expertise au sens
-de l’art. 307 CP53.
+de l’art. 307 CP54.
 
 3 La
 
 direction de la procédure donne préalablement aux parties l’occasion de
 s’exprimer sur le choix de l’expert et les questions qui lui sont posées et de faire
 
-53
+54
 
 RS 311.0
 
@@ -4698,7 +4697,7 @@ mesures de contrainte entraînant une privation de liberté, l’autorité péna
 4 A moins qu’elle ne s’y soit expressément opposée, la victime est informée de la
 
 mise en détention provisoire ou en détention pour des motifs de sûreté du prévenu,
-ou d’une mesure de substitution au sens de l’art. 237, al. 2, let. c ou g, de sa libération de cette mesure de contrainte ou de son évasion.54 L’autorité peut renoncer à
+ou d’une mesure de substitution au sens de l’art. 237, al. 2, let. c ou g, de sa libération de cette mesure de contrainte ou de son évasion.55 L’autorité peut renoncer à
 informer la victime de la libération du prévenu si cette information devait exposer
 celui-ci à un danger sérieux.
 
@@ -4732,7 +4731,7 @@ d’objets se trouvant en sa possession.
 
 2 La police peut astreindre la personne appréhendée:
 
-54
+55
 
 64
 
@@ -4872,22 +4871,28 @@ la Confédération ou par le canton.
 Section 4
 Détention provisoire et détention pour des motifs de sûreté; dispositions
 générales
-Art. 220
+Art. 22056
 
 Définitions
 
 1 La détention provisoire commence au moment où le tribunal des mesures de con-
 
 trainte l’ordonne et s’achève lorsque l’acte d’accusation est notifié au tribunal de
-première instance, que le prévenu commence à purger sa sanction privative de
-liberté de manière anticipée ou qu’il soit libéré pendant l’instruction.
+première instance, que le prévenu est libéré pendant l’instruction ou qu’il commence
+à purger sa sanction privative de liberté de manière anticipée.
 2 La détention pour des motifs de sûreté commence lorsque l’acte d’accusation est
 
-notifié au tribunal de première instance et s’achève lorsque le jugement devient
-exécutoire, que le prévenu commence à purger sa sanction privative de liberté ou
-qu’il soit libéré.
+notifié au tribunal de première instance et s’achève lorsque le jugement entre en
+force, que le prévenu commence à purger sa sanction privative de liberté, qu’il est
+libéré ou que l’expulsion est exécutée.
+
+56
 
 66
+
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 20 mars 2015 (Mise en œuvre de
+l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le
+1er oct. 2016 (RO 2016 2329; FF 2013 5373).
 
 Code de procédure pénale
 
@@ -4919,7 +4924,7 @@ délits graves après avoir déjà commis des infractions du même genre.
 2 La détention peut être ordonnée s’il y a sérieusement lieu de craindre qu’une
 
 personne passe à l’acte après avoir menacé de commettre un crime grave.
-Art. 22255
+Art. 22257
 
 Voies de droit
 
@@ -4958,7 +4963,7 @@ pose au tribunal des mesures de contrainte, sans retard mais au plus tard dans l
 mesure de substitution. Le ministère public lui transmet sa demande par écrit, la
 motive brièvement et y joint les pièces essentielles du dossier.
 
-55
+57
 
 Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation
 des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
@@ -5377,12 +5382,12 @@ d’appréhender le prévenu.
 3 L’autorité saisie de la cause ou qui en a été saisie en dernier statue sur la dévolu-
 
 tion des sûretés.
-4 Par analogie avec l’art. 73 CP56, les sûretés dévolues servent à couvrir les préten-
+4 Par analogie avec l’art. 73 CP58, les sûretés dévolues servent à couvrir les préten-
 
 tions du lésé et, s’il reste un solde, les peines pécuniaires, les amendes et les frais de
 procédure. Le reliquat éventuel est acquis à la Confédération ou au canton.
 
-56
+58
 
 RS 311.0
 
@@ -5608,10 +5613,10 @@ une intervention portant atteinte à son intégrité corporelle contre sa volont
 les atteintes à son intégrité corporelle ne lui causent pas de douleurs particulières ni
 ne nuisent à sa santé et qu’il s’agit d’une mesure indispensable pour élucider une
 infraction au sens des art. 111 à 113, 122, 124, 140, 184, 185, 187, 189, 190 ou 191
-CP57.58
+CP59.60
 
-57
-58
+59
+60
 
 76
 
@@ -5740,7 +5745,7 @@ Art. 259
 
 Applicabilité de la loi sur les profils d’ADN
 
-Au surplus, la loi du 20 juin 2003 sur les profils d’ADN59 est applicable.
+Au surplus, la loi du 20 juin 2003 sur les profils d’ADN61 est applicable.
 
 Chapitre 6
 Données signalétiques, échantillons d’écriture ou de voix
@@ -5761,7 +5766,7 @@ personne.
 saisie des données signalétiques fait l’objet d’un mandat écrit, brièvement
 motivé. En cas d’urgence, elle peut être ordonnée oralement, mais doit être confirmée par écrit et motivée.
 
-59
+61
 
 78
 
@@ -5867,18 +5872,18 @@ Restrictions
 1 Quels que soient l’endroit où ils se trouvent et le moment où ils ont été conçus, ne
 
 peuvent être séquestrés:
-a.60 les documents concernant des contacts entre le prévenu et son défenseur;
+a.62 les documents concernant des contacts entre le prévenu et son défenseur;
 b.
 
 les documents personnels et la correspondance du prévenu, si l’intérêt à la
 protection de la personnalité prime l’intérêt à la poursuite pénale;
 
-c.61 les objets et les documents concernant des contacts entre le prévenu et une
+c.63 les objets et les documents concernant des contacts entre le prévenu et une
 personne qui a le droit de refuser de témoigner en vertu des art. 170 à 173, si
 cette personne n’a pas le statut de prévenu dans la même affaire;
-d.62 les objets et les documents concernant des contacts entre une autre personne
+d.64 les objets et les documents concernant des contacts entre une autre personne
 et son avocat, si celui-ci est autorisé à pratiquer la représentation en justice
-en vertu de la loi du 23 juin 2000 sur les avocats63 et n’a pas le statut de prévenu dans la même affaire.
+en vertu de la loi du 23 juin 2000 sur les avocats65 et n’a pas le statut de prévenu dans la même affaire.
 2 Les restrictions prévues à l’al. 1 ne s’appliquent pas aux objets ni aux valeurs
 
 patrimoniales qui doivent être mis sous séquestre en vue de leur restitution au lésé
@@ -5895,13 +5900,13 @@ Obligation de dépôt
 1 Le détenteur d’objets ou de valeurs patrimoniales qui doivent être séquestrés est
 
 soumis à l’obligation de dépôt.
-60
-
-61
-
 62
 
 63
+
+64
+
+65
 
 80
 
@@ -5942,7 +5947,7 @@ cause au point qu’elles-mêmes:
 
 pénale peut sommer les personnes tenues d’opérer un dépôt de
 s’exécuter dans un certain délai, sous commination de la peine prévue à l’art. 292
-CP64 ou d’une amende d’ordre.
+CP66 ou d’une amende d’ordre.
 
 4 Le recours à des mesures de contrainte n’est possible que si le détenteur a refusé de
 procéder au dépôt ou s’il y a lieu de supposer que la sommation de procéder au
@@ -5968,7 +5973,7 @@ le paiement en mains du créancier n’éteint pas la dette.
 
 les papiers-valeurs et autres valeurs cotées en bourse ou sur le marché peuvent être
 réalisés immédiatement selon les dispositions de la loi fédérale du 11 avril 1889 sur
-la poursuite pour dettes et la faillite65. Le produit est frappé de séquestre.
+la poursuite pour dettes et la faillite67. Le produit est frappé de séquestre.
 6 Le Conseil fédéral règle le placement des valeurs patrimoniales séquestrées.
 
 Art. 267
@@ -5983,8 +5988,8 @@ et restitue les objets et valeurs patrimoniales à l’ayant droit.
 soustraits à une personne déterminée du fait de l’infraction, l’autorité pénale les
 restitue à l’ayant droit avant la clôture de la procédure.
 
-64
-65
+66
+67
 
 RS 311.0
 RS 281.1
@@ -6029,7 +6034,7 @@ les peines pécuniaires et les amendes.
 prévenu et de sa famille.
 3 Les valeurs patrimoniales insaisissables selon les art. 92 à 94 de la loi fédérale du
 
-11 avril 1889 sur la poursuite pour dettes et la faillite66 sont exclues du séquestre.
+11 avril 1889 sur la poursuite pour dettes et la faillite68 sont exclues du séquestre.
 
 Chapitre 8 Mesures de surveillance secrètes
 Section 1
@@ -6059,7 +6064,7 @@ excessivement difficiles en l’absence de surveillance.
 2 Une surveillance peut être ordonnée aux fins de poursuivre les infractions visées
 
 par les dispositions suivantes:
-66
+68
 
 82
 
@@ -6069,7 +6074,7 @@ Code de procédure pénale
 
 312.0
 
-a.67 CP68: art. 111 à 113, 115, 118, al. 2, 122, 124, 127, 129, 135, 138 à 140,
+a.69 CP70: art. 111 à 113, 115, 118, al. 2, 122, 124, 127, 129, 135, 138 à 140,
 143, 144, al. 3, 144bis, ch. 1, par. 2, et ch. 2, par. 2, 146 à 148, 156, 157, ch.
 2, 158, ch. 1, par. 3, et ch. 2, 160, 163, ch. 1, 180, 181, 182 à 185, 187, 188,
 ch. 1, 189 à 191, 192, al. 1, 195 à 197, 221, al. 1 et 2, 223, ch. 1, 224, al. 1,
@@ -6078,24 +6083,22 @@ ch. 1, 189 à 191, 192, al. 1, 195 à 197, 221, al. 1 et 2, 223, ch. 1, 224, al.
 al. 1, 260bis à 260quinquies, 261bis, 264 à 267, 271, 272, ch. 2, 273, 274, ch. 1,
 par. 2, 285, 301, 303, ch. 1, 305, 305bis, ch. 2, 310, 312, 314, 317, ch. 1, 319,
 322ter, 322quater et 322septies;
-b.69 loi fédérale du 16 décembre 2005 sur les étrangers70: art. 116, al. 3, et 118,
+b.71 loi fédérale du 16 décembre 2005 sur les étrangers72: art. 116, al. 3, et 118,
 al. 3;
 c.
 
 loi fédérale du 22 juin 2001 relative à la Convention de La Haye sur
-l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale71: art. 24;
+l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale73: art. 24;
 
-d.72 loi fédérale du 13 décembre 1996 sur le matériel de guerre73: art. 33, al. 2, et
+d.74 loi fédérale du 13 décembre 1996 sur le matériel de guerre75: art. 33, al. 2, et
 34 à 35b;
-loi du 21 mars 2003 sur l’énergie nucléaire74: art. 88, al. 1 et 2, 89, al. 1 et 2,
+loi du 21 mars 2003 sur l’énergie nucléaire76: art. 88, al. 1 et 2, 89, al. 1 et 2,
 et 90, al. 1;
 
 e.
 
-f.75 loi du 3 octobre 1951 sur les stupéfiants76: art. 19, al. 2, et 20, al. 2;
+f.77 loi du 3 octobre 1951 sur les stupéfiants78: art. 19, al. 2, et 20, al. 2;
 
-67
-68
 69
 70
 71
@@ -6108,19 +6111,21 @@ f.75 loi du 3 octobre 1951 sur les stupéfiants76: art. 19, al. 2, et 20, al. 2;
 78
 79
 80
+81
+82
 
 g.
 
-loi du 7 octobre 1983 sur la protection de l’environnement77: art. 60, al. 1,
+loi du 7 octobre 1983 sur la protection de l’environnement79: art. 60, al. 1,
 let. g à i, m et o;
 
 h.
 
-loi fédérale du 13 décembre 1996 sur le contrôle des biens78: art. 14, al. 2;
+loi fédérale du 13 décembre 1996 sur le contrôle des biens80: art. 14, al. 2;
 
-i.79
+i.81
 
-loi du 17 juin 2011 sur l’encouragement du sport80: art. 22, al. 2;
+loi du 17 juin 2011 sur l’encouragement du sport82: art. 22, al. 2;
 
 Nouvelle teneur selon le ch. 2 de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote),
 en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
@@ -6147,12 +6152,12 @@ RS 415.0
 
 Procédure pénale
 
-j.81 loi du 19 juin 2015 sur l’infrastructure des marchés financiers82: art. 154 et
+j.83 loi du 19 juin 2015 sur l’infrastructure des marchés financiers84: art. 154 et
 155.
 3 Lorsque le jugement d’une infraction relevant d’une juridiction militaire est délé-
 
 gué à une juridiction civile, la surveillance de la correspondance par poste et télécommunication peut également être ordonnée aux fins de poursuivre les infractions
-énumérées à l’art. 70, al. 2, de la procédure pénale militaire du 23 mars 197983.
+énumérées à l’art. 70, al. 2, de la procédure pénale militaire du 23 mars 197985.
 Art. 270
 
 Objet de la surveillance
@@ -6198,10 +6203,10 @@ l’une des personnes mentionnées aux art. 170 à 173 pourrait refuser de témo
 doivent être retirées du dossier de la procédure pénale et immédiatement détruites;
 elles ne peuvent pas être exploitées.
 
-81
-
-82
 83
+
+84
+85
 
 84
 
@@ -6242,7 +6247,7 @@ des usagers
 
 1 Lorsque de graves soupçons laissent présumer qu’un crime, un délit ou une contra-
 
-vention au sens de l’art. 179septies CP84 a été commis et que les conditions visées à
+vention au sens de l’art. 179septies CP86 a été commis et que les conditions visées à
 l’art. 269, al. 1, let. b et c, sont remplies, le ministère public peut exiger que lui
 soient fournies:
 a.
@@ -6279,7 +6284,7 @@ pour l’autorisation de surveillance.
 2 Le tribunal des mesures de contrainte statue dans les cinq jours à compter du
 
 moment où la surveillance a été ordonnée ou les renseignements fournis, en indiquant brièvement les motifs de sa décision. Il peut autoriser la surveillance à titre
-84
+86
 
 RS 311.0
 
@@ -6295,7 +6300,7 @@ soit complété ou que d’autres éclaircissements soient apportés.
 
 ministère public et au service chargé de la surveillance de la correspondance par
 poste et télécommunication au sens de l’art. 2 de la loi fédérale du 6 octobre 2000
-sur la surveillance de la correspondance par poste et télécommunication85.
+sur la surveillance de la correspondance par poste et télécommunication87.
 4 L’autorisation indique expressément:
 
 a.
@@ -6350,7 +6355,7 @@ Informations recueillies lors d’une surveillance non autorisée
 doivent être immédiatement détruits. Les envois postaux doivent être immédiatement remis à leurs destinataires.
 2 Les informations recueillies lors de la surveillance ne peuvent être exploitées.
 
-85
+87
 
 86
 
@@ -6370,15 +6375,15 @@ l’ordre de surveillance sont découvertes, les informations recueillies peuven
 utilisées à l’encontre du prévenu lorsqu’une surveillance aurait pu être ordonnée aux
 fins de la poursuite de ces actes.
 1bis Si, lors d’une surveillance au sens de l’art. 3 de la loi fédérale du 6 octobre 2000
-sur la surveillance de la correspondance par poste et télécommunication86, des
+sur la surveillance de la correspondance par poste et télécommunication88, des
 infractions sont découvertes, les informations recueillies peuvent être utilisées aux
-conditions fixées aux al. 2 et 3. 87
+conditions fixées aux al. 2 et 3. 89
 2 Les informations concernant une infraction dont l’auteur soupçonné ne figure pas
 
 dans l’ordre de surveillance peuvent être utilisées lorsque les conditions requises
 pour une surveillance de cette personne sont remplies.
 3 Dans les cas visés aux al. 1, 1bis et 2, le ministère public ordonne immédiatement la
-surveillance et engage la procédure d’autorisation. 88
+surveillance et engage la procédure d’autorisation. 90
 4 Les documents et enregistrements qui ne peuvent être utilisés au titre de décou-
 
 vertes fortuites doivent être conservés séparément et détruits immédiatement après la
@@ -6411,9 +6416,9 @@ cela est indispensable pour protéger des intérêts publics ou privés prépond
 postale peuvent interjeter recours conformément aux art. 393 à 397. Le délai de
 recours commence à courir dès la réception de la communication.
 
-86
-87
 88
+89
+90
 
 RS 780.1
 Introduit par le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
@@ -6575,11 +6580,11 @@ vent interjeter recours conformément aux art. 393 à 397. Le délai de recours 
 
 Procédure pénale
 
-Section 589
+Section 591
 
 Investigation secrète
 
-Art. 285a90
+Art. 285a92
 
 Définition
 
@@ -6611,7 +6616,7 @@ d’aboutir ou seraient excessivement difficiles.
 2 L’investigation secrète peut être ordonnée aux fins de poursuivre les infractions
 
 visées par les dispositions suivantes:
-a.91 CP92: art. 111 à 113, 122, 124, 129, 135, 138 à 140, 143, al. 1, 144, al. 3,
+a.93 CP94: art. 111 à 113, 122, 124, 129, 135, 138 à 140, 143, al. 1, 144, al. 3,
 144bis, ch. 1, par. 2, et ch. 2, par. 2, 146, al. 1 et 2, 147, al. 1 et 2, 148, 156,
 160, 182 à 185, 187, 188, ch. 1, 189, al. 1 et 3, 190, al. 1 et 3, 191, 192, al. 1,
 195, 196, 197, al. 3 à 5, 221, al. 1 et 2, 223, ch. 1, 224, al. 1, 227, ch. 1, par.
@@ -6619,22 +6624,22 @@ a.91 CP92: art. 111 à 113, 122, 124, 129, 135, 138 à 140, 143, al. 1, 144, al.
 238, al. 1, 240, al. 1, 242, 244, al. 2, 251, ch. 1, 260bis à 260quinquies, 264 à
 267, 271, 272, ch. 2, 273, 274, ch. 1, par. 2, 301, 305bis, ch. 2, 310, 322ter,
 322quater et 322septies;
-b.93 loi fédérale du 16 décembre 2005 sur les étrangers94: art. 116, al. 3, et 118,
+b.95 loi fédérale du 16 décembre 2005 sur les étrangers96: art. 116, al. 3, et 118,
 al. 3;
 c.
 
-89
-90
 91
 92
 93
 94
 95
+96
+97
 
 90
 
 loi fédérale du 22 juin 2001 relative à la Convention de La Haye sur
-l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale95: art. 24;
+l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale97: art. 24;
 Précédemment avant l’art. 286.
 Introduit par le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches
 secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
@@ -6650,24 +6655,24 @@ Code de procédure pénale
 
 312.0
 
-d.96 loi fédérale du 13 décembre 1996 sur le matériel de guerre97: art. 33, al. 2, et
+d.98 loi fédérale du 13 décembre 1996 sur le matériel de guerre99: art. 33, al. 2, et
 34 à 35b;
 e.
 
-loi du 21 mars 2003 sur l’énergie nucléaire98: art. 88, al. 1 et 2, 89, al. 1 et 2,
-et 90, al. 1;
+loi du 21 mars 2003 sur l’énergie nucléaire100: art. 88, al. 1 et 2, 89, al. 1 et
+2, et 90, al. 1;
 
-f.99 loi du 3 octobre 1951 sur les stupéfiants100: art. 19, al. 2, et 20, al. 2;
+f.101 loi du 3 octobre 1951 sur les stupéfiants102: art. 19, al. 2, et 20, al. 2;
 g.
 
-loi du 13 décembre 1996 sur le contrôle des biens101: art. 14, al. 2;
+loi du 13 décembre 1996 sur le contrôle des biens103: art. 14, al. 2;
 
-h.102 loi du 17 juin 2011 sur l’encouragement du sport103: art. 22, al. 2.
+h.104 loi du 17 juin 2011 sur l’encouragement du sport105: art. 22, al. 2.
 3 Lorsque le jugement d’une infraction relevant d’une juridiction militaire est délé-
 
 gué à une juridiction civile, l’investigation secrète peut également être ordonnée aux
 fins de poursuivre les infractions énumérées à l’art. 70, al. 2, de la procédure pénale
-militaire du 23 mars 1979104.
+militaire du 23 mars 1979106.
 Art. 287
 
 Qualités requises de l’agent infiltré
@@ -6693,12 +6698,10 @@ Art. 288
 
 Identité d’emprunt et garantie de l’anonymat
 
-1 La police dote l’agent infiltré d’une identité d’emprunt.105
+1 La police dote l’agent infiltré d’une identité d’emprunt.107
 2 Le ministère public peut garantir à l’agent infiltré que son identité véritable ne sera
 pas dévoilée, même lors d’une procédure devant un tribunal au cours de laquelle il
-comparaît à titre de personne appelée à donner des renseignements ou de témoin.106
-96
-97
+comparaît à titre de personne appelée à donner des renseignements ou de témoin.108
 98
 99
 100
@@ -6707,8 +6710,10 @@ comparaît à titre de personne appelée à donner des renseignements ou de tém
 103
 104
 105
-
 106
+107
+
+108
 
 Nouvelle teneur selon le ch. II de la LF du 16 mars 2012, en vigueur depuis le
 1er fév. 2013 (RO 2013 295; FF 2011 5495).
@@ -6858,7 +6863,7 @@ Interventions lors de la poursuite de délits en matière de stupéfiants
 
 L’agent infiltré qui agit dans le cadre d’une investigation secrète dûment autorisée
 n’est pas punissable en vertu des art. 19 et 20 à 22 de la loi du 3 octobre 1951 sur les
-stupéfiants107.
+stupéfiants109.
 Art. 295
 
 Montants nécessaires à la conclusion d’un marché fictif
@@ -6871,7 +6876,7 @@ sous la forme et la quantité requise.
 2 La demande accompagnée d’une brève description du cas doit être adressée à
 
 l’Office fédéral de la police.
-107
+109
 
 RS 812.121
 
@@ -6955,7 +6960,7 @@ Code de procédure pénale
 
 312.0
 
-Section 5a108 Recherches secrètes
+Section 5a110 Recherches secrètes
 Art. 298a
 
 Définition
@@ -7009,7 +7014,7 @@ Fin des recherches et communication
 
 cas suivants:
 
-108
+110
 
 a.
 
@@ -7144,9 +7149,9 @@ dans ce dernier cas, elle est consignée au procès-verbal.
 2 Le fait de renoncer à porter plainte ou le retrait de la plainte pénale sont soumis
 
 aux mêmes exigences de forme.
-Art. 305109
+Art. 305111
 
-Information de la victime et annonce des cas110
+Information de la victime et annonce des cas112
 
 1 Lors de la première audition, la police ou le ministère public informent de manière
 détaillée la victime sur ses droits et devoirs dans le cadre de la procédure pénale.
@@ -7166,14 +7171,14 @@ c.
 le délai pour introduire une demande d’indemnisation et de réparation
 morale;
 
-d.111 le droit prévu à l’art. 92a CP de demander à être informée sur les décisions
+d.113 le droit prévu à l’art. 92a CP de demander à être informée sur les décisions
 et les faits se rapportant à l’exécution d’une peine ou d’une mesure par la
 personne condamnée.
-109
+111
 
 Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation
 des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-110 Nouvelle teneur selon le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être
+112 Nouvelle teneur selon le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être
 informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
 
 97
@@ -7235,7 +7240,7 @@ et les constatations qu’elle a faites et les transmet immédiatement après se
 pièces, ainsi que les objets et les valeurs mis en sûreté.
 4 Elle peut renoncer à faire rapport aux conditions suivantes:
 
-111
+113
 
 98
 
@@ -7435,7 +7440,7 @@ Art. 316
 vies sur plainte, le ministère public peut citer le plaignant et le prévenu à une
 audience dans le but d’aboutir à un arrangement à l’amiable. Si le plaignant fait
 défaut, la plainte est considérée comme retirée.
-2 Si une exemption de peine au titre de réparation selon l’art. 53 CP112 entre en ligne
+2 Si une exemption de peine au titre de réparation selon l’art. 53 CP114 entre en ligne
 
 de compte, le ministère public cite le lésé et le prévenu à une audience dans le but
 d’aboutir à une réparation.
@@ -7467,7 +7472,7 @@ Clôture
 donnance pénale ou informe par écrit les parties dont le domicile est connu de la
 clôture prochaine de l’instruction et leur indique s’il entend rendre une ordonnance
 
-112
+114
 
 RS 311.0
 
@@ -8157,7 +8162,7 @@ la partie plaignante;
 
 c.
 
-les tiers visés par une mesure de confiscation au sens des art. 69 à 73 CP113;
+les tiers visés par une mesure de confiscation au sens des art. 69 à 73 CP115;
 
 d.
 
@@ -8172,7 +8177,7 @@ Fin des plaidoiries
 1 Au terme des plaidoiries, le prévenu a le droit de s’exprimer une dernière fois.
 2 La direction de la procédure prononce ensuite la clôture des débats.
 
-113
+115
 
 110
 
@@ -8259,7 +8264,7 @@ une peine privative de liberté de six mois au plus.
 
 2 Chacune de ces peines peut être ordonnée conjointement à une mesure au sens des
 
-art. 66 et 67e à 73 CP114.115
+art. 66 et 67e à 73 CP116.117
 3 Les peines prévues à l’al. 1, let. b à d, peuvent être ordonnées conjointement si la
 
 totalité de la peine prononcée n’excède pas une peine privative de liberté de six
@@ -8337,14 +8342,15 @@ b.
 
 les autres personnes concernées;
 
-114
-115
+116
+117
 
 112
 
 RS 311.0
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 13 déc. 2013 sur l’interdiction
-d’exercer une activité, l’interdiction de contact et de l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8451).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 20 mars 2015 (Mise en œuvre de
+l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le
+1er oct. 2016 (RO 2016 2329; FF 2013 5373).
 
 Code de procédure pénale
 
@@ -8751,7 +8757,7 @@ Art. 372
 
 Conditions et compétence
 
-1 Si un cautionnement préventif prévu à l’art. 66 CP116 ne peut être ordonné dans le
+1 Si un cautionnement préventif prévu à l’art. 66 CP118 ne peut être ordonné dans le
 
 cadre de la procédure pénale engagée contre le prévenu, une procédure indépendante
 est engagée.
@@ -8769,11 +8775,11 @@ Procédure
 1 Le ministère public interroge les personnes concernées, puis transmet le dossier au
 
 tribunal des mesures de contrainte. Celui-ci ordonne les mesures prévues à l’art. 66
-CP117. La personne concernée peut recourir devant l’autorité de recours contre la
+CP119. La personne concernée peut recourir devant l’autorité de recours contre la
 décision ordonnant la mise en détention.
 
-116
-117
+118
+119
 
 118
 
@@ -8808,9 +8814,9 @@ Conditions et procédure
 
 1 Si le prévenu est irresponsable et que la punissabilité au sens de l’art. 19, al. 4, ou
 
-263 CP118 n’entre pas en ligne de compte, le ministère public demande par écrit au
+263 CP120 n’entre pas en ligne de compte, le ministère public demande par écrit au
 tribunal de première instance de prononcer une mesure au sens des art. 59 à 61, 63,
-64, 67, 67b ou 67e CP, sans prononcer le classement de la procédure pour irresponsabilité du prévenu.119
+64, 67, 67b ou 67e CP, sans prononcer le classement de la procédure pour irresponsabilité du prévenu.121
 2 Pour tenir compte de l’état de santé du prévenu ou pour protéger sa personnalité, le
 
 tribunal de première instance peut:
@@ -8843,8 +8849,8 @@ partie plaignante a fait valoir.
 
 la forme d’un jugement.
 
-118
-119
+120
+121
 
 RS 311.0
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 13 déc. 2013 sur l’interdiction
@@ -8956,7 +8962,7 @@ tion d’une décision a qualité pour recourir contre celle-ci.
 la mesure prononcée.
 3 Si le prévenu, le condamné ou la partie plaignante décèdent, leurs proches au sens
 
-de l’art. 110, al. 1, CP120 peuvent, dans l’ordre de succession, interjeter recours ou
+de l’art. 110, al. 1, CP122 peuvent, dans l’ordre de succession, interjeter recours ou
 poursuivre la procédure à condition que leurs intérêts juridiquement protégés aient
 été lésés.
 Art. 383
@@ -8974,7 +8980,7 @@ Art. 384
 Début du délai
 
 Le délai de recours commence à courir:
-120
+122
 
 RS 311.0
 
@@ -9514,7 +9520,7 @@ si seuls des frais, des indemnités ou la réparation du tort moral sont attaqu�
 
 e.
 
-si seules des mesures au sens des art. 66 à 73 CP121 sont attaquées.
+si seules des mesures au sens des art. 66 à 73 CP123 sont attaquées.
 
 2 Avec l’accord des parties, la direction de la procédure peut en outre ordonner la
 
@@ -9560,7 +9566,7 @@ l’appel de la partie plaignante est limité aux conclusions civiles et que le
 prévenu ne comparaît pas aux débats sans excuse, la juridiction d’appel statue sur la
 base des résultats des débats de première instance et du dossier.
 
-121
+123
 
 128
 
@@ -9626,10 +9632,10 @@ comme preuve; si la procédure pénale ne peut être exécutée, la preuve peut
 
 2 La révision pour violation de la Convention du 4 novembre 1950 de sauvegarde
 
-des droits de l’homme et des libertés fondamentales (CEDH)122 peut être demandée
+des droits de l’homme et des libertés fondamentales (CEDH)124 peut être demandée
 aux conditions suivantes:
 
-122
+124
 
 a.
 
@@ -9871,7 +9877,7 @@ Code de procédure pénale
 
 312.0
 
-2 et 3 … 123
+2 et 3 … 125
 
 Art. 424
 
@@ -9927,7 +9933,7 @@ Frais à la charge de la partie plaignante et du plaignant
 
 peuvent être mis à la charge de celle-ci:
 
-123
+125
 
 a.
 
@@ -10244,7 +10250,7 @@ Exécution des peines et des mesures
 
 Confédération et les cantons désignent les autorités compétentes pour
 l’exécution des peines et des mesures et règlent la procédure; les réglementations
-spéciales prévues par le présent code et par le CP124 sont réservées.
+spéciales prévues par le présent code et par le CP126 sont réservées.
 
 2 L’autorité d’exécution édicte un ordre d’exécution de peine.
 3 Les décisions entrées en force fixant des peines et des mesures privatives de liberté
@@ -10301,7 +10307,7 @@ L’autorité décide de l’effet suspensif du recours.
 
 indemnité et à une réparation du tort moral; l’art. 431 est applicable par analogie.
 
-124
+126
 
 138
 
@@ -10320,7 +10326,7 @@ autres prestations financières
 
 des autres prestations financières découlant d’une procédure pénale est régi par les
 dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite125.
+faillite127.
 2 Les créances portant sur les frais de procédure se prescrivent par dix ans à compter
 
 du jour où la décision sur les frais est entrée en force. L’intérêt moratoire se monte
@@ -10337,7 +10343,7 @@ Exécution des décisions portant sur des prétentions civiles
 
 Dans la mesure où le jugement porte sur des conclusions civiles, il est exécuté
 conformément au droit de procédure civile applicable au lieu de l’exécution et à la
-loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite126.
+loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite128.
 Art. 444
 
 Publications officielles
@@ -10365,8 +10371,8 @@ Abrogation et modification du droit en vigueur
 
 1 L’abrogation et la modification du droit en vigueur sont réglées dans l’annexe 1.
 
-125
-126
+127
+128
 
 RS 281.1
 RS 281.1
@@ -10511,7 +10517,7 @@ cantonal étaient pendantes devant un tribunal de première instance avant l’e
 vigueur du présent code, elles se poursuivent jusqu’à la clôture de la procédure de
 première instance selon l’ancien droit, devant le tribunal compétent jusqu’alors.
 
-Section 5127
+Section 5129
 Disposition transitoire de la modification du 28 septembre 2012
 Art. 456a
 Les auditions accomplies dans le cadre des procédures en cours après l’entrée en
@@ -10525,13 +10531,13 @@ Art. 457
 1 Le présent code est sujet au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 2011128
+Date de l’entrée en vigueur: 1er janvier 2011130
 
-127
+129
 
 Introduite par le ch. I 2 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des
 procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-128 ACF du 31 mars 2010
+130 ACF du 31 mars 2010
 
 142
 
@@ -10547,17 +10553,17 @@ I
 Sont abrogées:
 1.
 
-la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale129;
+la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale131;
 
 2.
 
-la loi fédérale du 20 juin 2003 sur l’investigation secrète130.
+la loi fédérale du 20 juin 2003 sur l’investigation secrète132.
 
 II
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
-…131
+…133
 
-129
+131
 
 [RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979
 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7,
@@ -10565,8 +10571,8 @@ Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205
 anexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3,
 2009 6605 annexe ch. II 3]
-130 [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
-131 Les mod. peuvent être consultées au RO 2010 1881.
+132 [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
+133 Les mod. peuvent être consultées au RO 2010 1881.
 
 143
 
@@ -10580,8 +10586,8 @@ Annexe 2
 Dispositions de coordination
 1. Coordination de l’art. 305, al. 2, let. b, CPP avec la nouvelle LAVI
 Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2007
-(CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)132 entrent
-en vigueur133, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en
+(CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)134 entrent
+en vigueur135, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en
 vigueur simultanée, l’art. 305, al. 2, let. b, CPP est modifié comme suit:
 …
 
@@ -10590,7 +10596,7 @@ Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueu
 l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée,
 le ch. 9 de l’annexe 1 du CPP devient caduc et la nouvelle LAVI est modifiée conformément au ch. 10 de l’annexe 1 du CPP.
 
-3. Coordination de la procédure pénale militaire du 23 mars 1979134
+3. Coordination de la procédure pénale militaire du 23 mars 1979136
 (annexe 1, ch. 12, CPP) avec la nouvelle LAVI
 Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueur, à
 l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée,
@@ -10598,9 +10604,9 @@ les art. 84a, 104, al. 3, et 118, al. 2 du ch. 12 de l’annexe 1 du CPP ont la 
 suivante:
 …
 
-132
-133
 134
+135
+136
 
 144
 
