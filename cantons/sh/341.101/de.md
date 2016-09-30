@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "341.101"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/72635/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/72636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14375"
 format: "pdf"
 ---
@@ -35,15 +35,15 @@ ist auch anwendbar bei Polizeihaft (vorläufige Festnahme), Untersuchungs-, Sich
 Das Amt für Justiz und Gemeinden ist Vollzugsbehörde bei Frei- Vollzugsheitsstrafen, gemeinnütziger Arbeit, Massnahmen und gerichtlich behörde
 erteilten Weisungen. Zudem vollzieht es im Auftrag der Jugendstrafbehörde Freiheitsentzüge gemäss Art. 25 des Bundesgesetzes
 über das Jugendstrafrecht.
+1bis Das Migrationsamt und Passbüro ist Vollzugsbehörde für die
+Landesverweisung. 11)
 2 Die urteilende Behörde ist Vollzugsbehörde zur Festlegung der
-Zahlungsfrist bei Geldstrafen und Bussen, bei Massnahmen, welche Geldforderungen zum Inhalt haben, sowie für die Anordnung
-von Sicherheitsleistungen. Das Inkasso erfolgt durch die kantonale
-1
+Zahlungsfrist bei Geldstrafen und Bussen, bei Massnahmen, wel1
 
 Amtsblatt 2006, S. 1851
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 1
 
@@ -51,9 +51,12 @@ Schaffhauser Rechtsbuch 1997
 
 Justizvollzugsverordnung (JVV)
 
+che Geldforderungen zum Inhalt haben, sowie für die Anordnung
+von Sicherheitsleistungen. Das Inkasso erfolgt durch die kantonale
 Finanzverwaltung. Diese kann Ratenzahlungen bewilligen und auf
 Gesuch die Fristen verlängern.
-3 Die Vollzugsbehörde erlässt die mit dem Vollzug zusammenhängenden Verfügungen, trifft die notwendigen Abklärungen und führt
+3
+Die Vollzugsbehörde erlässt die mit dem Vollzug zusammenhängenden Verfügungen, trifft die notwendigen Abklärungen und führt
 eine Vollzugskontrolle.
 
 B.
@@ -86,18 +89,18 @@ Massnahme
 
 2
 
-1 Sofern kein vorzeitiger Straf- oder Massnahmeantritt vorliegt, bestimmt die Vollzugsbehörde den Zeitpunkt für den Antritt einer
+Sofern kein vorzeitiger Straf- oder Massnahmeantritt vorliegt, bestimmt die Vollzugsbehörde den Zeitpunkt für den Antritt einer
 Freiheitsstrafe oder einer freiheitsentziehenden Massnahme.
 2 Die Information über die Möglichkeit, die Freiheitsstrafe in Form
 der Halbgefangenschaft oder tageweise zu verbüssen, erfolgt
 durch die Vollzugsbehörde zusammen mit der Vorladung zum
 Strafantritt.
-3
-Liegt Fluchtgefahr vor oder besteht eine erhebliche Gefährdung
+3 Liegt Fluchtgefahr vor oder besteht eine erhebliche Gefährdung
 der Öffentlichkeit oder des Massnahmezweckes, so ist die Freiheitsstrafe oder freiheitsentziehende Massnahme sofort zu vollziehen.
 4 Wird der Vorladung nicht Folge geleistet, ist die Vollzugsbehörde
 befugt, die Verhaftung und nötigenfalls die Ausschreibung oder
 Auslieferung der verurteilten Person zu veranlassen.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -2176,7 +2179,7 @@ Betäubungsmittel vom 3. Oktober 1951
 Aufgehoben
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 43
 
@@ -2211,6 +2214,8 @@ Oktober 2012.
 2013 (Amtsblatt 2013, S. 537).
 10) Aufgehoben durch RRB vom 1. Dezember 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1892).
+11) Eingefügt durch RRB vom 20. September 2016, in Kraft getreten am
+1. Oktober 2016 (Amtsblatt 2016, S. 1487).
 
 44
 
