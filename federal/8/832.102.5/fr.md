@@ -4,8 +4,8 @@ sr: "832.102.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/337"
 title: "Ordonnance du 20 juin 2014 sur la fixation et l'adaptation de structures tarifaires dans l'assurance-maladie"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20141001-fr-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20161001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dans l’assurance-maladie
 
 832.102.5
 
-du 20 juin 2014 (Etat le 1er octobre 2014)
+du 20 juin 2014 (Etat le 1er octobre 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 43, al. 5bis, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie
@@ -36,6 +36,12 @@ Structure tarifaire pour les prestations médicales
 Les adaptations énumérées dans l’annexe sont apportées à la structure tarifaire pour
 les prestations médicales (TARMED), version 1.08, approuvée le 15 juin 2012 par le
 Conseil fédéral2.
+Art. 2a3
+
+Structure tarifaire pour les prestations de physiothérapie
+
+La structure tarifaire pour les prestations de physiothérapie est fixée conformément à
+l’annexe 2.
 Art. 3
 
 Informations et données
@@ -55,6 +61,9 @@ RS 832.10
 2
 La structure tarifaire TARMED, version 1.08, peut être consultée à l’adresse
 www.tarmedsuisse.ch (version 1.08.0000).
+3
+Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur du 1er oct. 2016 au 31 déc. 2017
+(RO 2016 4635).
 
 1
 
@@ -62,7 +71,7 @@ www.tarmedsuisse.ch (version 1.08.0000).
 
 Assurance en cas de maladie et d’accidents
 
-Annexe
+Annexe 14
 (art. 2)
 
 Adaptations de TARMED
@@ -90,15 +99,17 @@ Temps d’attente
 Sexe
 Type de prestation
 Type de traitement
-Facteur de supplément,
-de réduction PM
-Facteur de supplément,
-de réduction PT
+Facteur de supplément, de
+réduction PM
+Facteur de supplément, de
+réduction PT
 Interprétation médicale
 
-Interprétation technique
-Age
+4
+
 2
+
+Anciennement annexe
 
 FMH 5
 Médecin détenteur du titre postgrade fédéral
@@ -126,17 +137,19 @@ Ne peut être facturé que dans le contexte de
 prestations de la médecine de famille.
 Ne peut pas être facturé pour des prestations
 ambulatoires fournies par les hôpitaux.
-–
-–
 
 Adaptation de structures tarifaires dans l’assurance-maladie. O
 
+Interprétation technique
+Age
 Quantité
 Côté
 Loi
 
 832.102.5
 
+–
+–
 1 fois par jour au maximum
 –
 Ordonnance sur l’adaptation de structures tarifaires dans l’assurance-maladie
@@ -208,6 +221,18 @@ organes génitaux masculins
 
 832.102.5
 
+Assurance en cas de maladie et d’accidents
+
+Annexe 25
+(art. 2a)
+
+Structure tarifaire pour les prestations de physiothérapie
+
+5
+
 4
 
-Assurance en cas de maladie et d’accidents
+Introduite par le ch. II al. 1 de l’O du 23 nov. 2016, en vigueur du 1er oct. 2016 au
+31 déc. 2017 (RO 2016 4635).
+La structure tarifaire pour les prestations de physiothérapie n’est pas publiée au RO. Elle
+peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Thèmes > Assurancemaladie > Tarifs et prix > Physiothérapie.
