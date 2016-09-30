@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP)"
 short: "CPP"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20160701-it-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20161001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Codice di diritto processuale penale svizzero
 312.0
 
 (Codice di procedura penale, CPP)
-del 5 ottobre 2007 (Stato 1° luglio 2016)
+del 5 ottobre 2007 (Stato 1° ottobre 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 123 capoverso 1 della Costituzione federale1;
@@ -2655,10 +2655,12 @@ a.
 la carcerazione preventiva, compreso un arresto provvisorio, è durata più di
 dieci giorni;
 
-b.
+b.31 rischia di subire una pena detentiva superiore a un anno, una misura privativa della libertà o l’espulsione;
 
-rischia di subire una pena detentiva superiore a un anno oppure una misura
-privativa della libertà;
+30
+31
+
+38
 
 c.
 
@@ -2675,24 +2677,22 @@ e.
 
 si procede con rito abbreviato (art. 358–362).
 
+RS 935.61
+Nuovo testo giusta il n. 5 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121
+cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott.
+2016 (RU 2016 2329; FF 2013 5163).
+
+Codice di procedura penale
+
 Art. 131
+
+312.0
 
 Garanzia della difesa obbligatoria
 
 1 Se la difesa è obbligatoria, chi dirige il procedimento provvede affinché sia desi-
 
 gnato senza indugio un difensore.
-
-30
-
-38
-
-RS 935.61
-
-Codice di procedura penale
-
-312.0
-
 2 Se gli estremi della difesa obbligatoria sono presenti già al momento dell’apertura
 
 della procedura preliminare, la difesa dev’essere assicurata dopo il primo interrogatorio da parte del pubblico ministero, ma in ogni caso prima che sia aperta l’istruzione.
@@ -2747,6 +2747,13 @@ mandato.
 
 mente oppure se per altri motivi non è più garantita una difesa efficace, chi dirige il
 procedimento designa un altro difensore d’ufficio.
+
+39
+
+312.0
+
+Procedura penale
+
 Art. 135
 
 Retribuzione del difensore d’ufficio
@@ -2757,12 +2764,6 @@ zione o del Cantone in cui si svolge il procedimento.
 2 Il pubblico ministero o l’autorità giudicante stabilisce l’importo della retribuzione
 
 al termine del procedimento.
-39
-
-312.0
-
-Procedura penale
-
 3 In materia di retribuzione, il difensore d’ufficio può interporre reclamo:
 
 a.
@@ -2828,7 +2829,14 @@ Designazione, revoca e sostituzione
 
 La designazione, la revoca e la sostituzione del patrocinatore sono rette per analogia
 dagli articoli 133 e 134.
+
+40
+
+Codice di procedura penale
+
 Art. 138
+
+312.0
 
 Retribuzione e onere delle spese
 
@@ -2840,12 +2848,6 @@ procedurali per i quali si è disposto l’esonero dall’anticipo delle spese.
 
 vato, l’indennità è devoluta alla Confederazione o al Cantone fino a concorrenza
 delle spese per il gratuito patrocinio.
-
-40
-
-Codice di procedura penale
-
-312.0
 
 Titolo quarto: Mezzi di prova
 Capitolo 1: Disposizioni generali
@@ -2888,6 +2890,12 @@ la loro utilizzazione sia indispensabile per far luce su gravi reati.
 colo, conservati sotto chiave in sede separata fino a quando il procedimento è chiuso
 con decisione passata in giudicato e quindi eliminati.
 
+41
+
+312.0
+
+Procedura penale
+
 Sezione 2: Interrogatori
 Art. 142
 
@@ -2900,12 +2908,6 @@ misura i collaboratori di queste autorità possono procedere essi stessi ad inte
 2 La polizia può interrogare imputati e persone informate sui fatti. La Confedera-
 
 zione e i Cantoni possono designare agenti di polizia abilitati ad interrogare testimoni su mandato del pubblico ministero.
-41
-
-312.0
-
-Procedura penale
-
 Art. 143
 
 Svolgimento dell’interrogatorio
@@ -2954,7 +2956,14 @@ Rapporti scritti
 
 L’autorità penale può invitare chi deve essere o è stato interrogato a consegnare un
 rapporto scritto in vece o a complemento dell’interrogatorio.
+
+42
+
+Codice di procedura penale
+
 Art. 146
+
+312.0
 
 Interrogatorio di più persone e confronti
 
@@ -2970,15 +2979,9 @@ confronto con altri.
 sona se:
 a.
 
-42
-
 vi è un conflitto di interessi; oppure
 
-Codice di procedura penale
-
 b.
-
-312.0
 
 nel corso del procedimento tale persona deve essere ancora interrogata in
 veste di testimone, di persona informata sui fatti o di perito.
@@ -3025,6 +3028,12 @@ possono porre domande completive per scritto.
 
 2 È applicabile l’articolo 147 capoverso 4.
 
+43
+
+312.0
+
+Procedura penale
+
 Sezione 4: Misure protettive
 Art. 149
 
@@ -3036,13 +3045,6 @@ imputato, un perito o un traduttore o interprete possano, a causa del loro coinv
 sensi dell’articolo 168 capoversi 1–3 a un grave pericolo per la vita e l’integrità
 fisica oppure a un altro grave pregiudizio, chi dirige il procedimento adotta, su
 domanda o d’ufficio, adeguate misure protettive.
-
-43
-
-312.0
-
-Procedura penale
-
 2 A tal fine, chi dirige il procedimento può limitare adeguatamente i diritti procedu-
 
 rali delle parti, segnatamente:
@@ -3098,6 +3100,13 @@ con la garanzia dell’anonimato non possono essere utilizzate.
 4 Una volta approvata o concessa, la garanzia dell’anonimato vincola tutte le autorità
 
 penali investite della causa.
+
+44
+
+Codice di procedura penale
+
+312.0
+
 5 La persona da proteggere può rinunciare in ogni tempo alla garanzia dell’anoni-
 
 mato.
@@ -3111,13 +3120,6 @@ Misure per la protezione di agenti infiltrati
 1 Gli agenti infiltrati a cui è stata concessa la garanzia dell’anonimato hanno il
 
 diritto:
-
-44
-
-Codice di procedura penale
-
-312.0
-
 a.
 
 di mantenere segreta la loro vera identità durante l’intero procedimento e
@@ -3166,6 +3168,12 @@ da una persona del loro stesso sesso.
 soltanto se il diritto dell’imputato di essere sentito non può essere garantito in altro
 modo.
 
+45
+
+312.0
+
+Procedura penale
+
 Art. 154
 
 Misure speciali per la protezione delle vittime minorenni
@@ -3180,13 +3188,6 @@ momento dell’interrogatorio o del confronto non ha ancora compiuto i 18 anni.
 4 Qualora appaia che l’interrogatorio o il confronto potrebbe esporre il minorenne a
 
 una grave pressione psicologica, sono applicabili le seguenti regole:
-
-45
-
-312.0
-
-Procedura penale
-
 a.
 
 un confronto con l’imputato può essere ordinato soltanto se il minorenne lo
@@ -3242,6 +3243,12 @@ Principio
 1 In tutti i gradi del procedimento le autorità penali possono interrogare l’imputato in
 
 merito ai fatti che gli sono contestati.
+46
+
+Codice di procedura penale
+
+312.0
+
 2 Le autorità penali offrono all’imputato l’opportunità di esprimersi in modo circo-
 
 stanziato su tali fatti.
@@ -3252,9 +3259,6 @@ Informazioni nel primo interrogatorio
 1 All’inizio del primo interrogatorio la polizia o il pubblico ministero informano
 
 l’imputato in una lingua a lui comprensibile che:
-
-46
-
 a.
 
 è stata avviata una procedura preliminare nei suoi confronti e su quali reati;
@@ -3262,10 +3266,6 @@ a.
 b.
 
 ha facoltà di non rispondere e di non collaborare;
-
-Codice di procedura penale
-
-312.0
 
 c.
 
@@ -3315,6 +3315,12 @@ Definizione
 È testimone chi pur non avendo partecipato alla commissione del reato e non
 essendo persona informata sui fatti è in grado di fare dichiarazioni utili per far luce
 sui fatti.
+47
+
+312.0
+
+Procedura penale
+
 Art. 163
 
 Capacità e obbligo di testimoniare
@@ -3325,13 +3331,6 @@ riguardo all’oggetto dell’interrogatorio.
 2 Chi è capace di testimoniare è obbligato a deporre ed è tenuto a dire la verità; sono
 
 fatti salvi i diritti di non deporre.
-
-47
-
-312.0
-
-Procedura penale
-
 Art. 164
 
 Accertamenti riguardo ai testimoni
@@ -3349,7 +3348,7 @@ Obbligo del testimone di serbare il segreto
 
 1 L’autorità interrogante può obbligare il testimone, sotto la comminatoria dell’arti-
 
-colo 292 CP31, a serbare il segreto sull’interrogatorio previsto o già avvenuto, come
+colo 292 CP32, a serbare il segreto sull’interrogatorio previsto o già avvenuto, come
 pure sul suo oggetto.
 2 L’obbligo va limitato nel tempo.
 3 L’obbligo può essere intimato unitamente alla citazione del testimone.
@@ -3376,7 +3375,7 @@ Per legami personali
 
 1 Hanno facoltà di non deporre:
 
-31
+32
 
 48
 
@@ -3391,6 +3390,11 @@ chi ha figli in comune con l’imputato;
 c.
 
 i parenti o affini in linea retta dell’imputato;
+RS 311.0
+
+Codice di procedura penale
+
+312.0
 
 d.
 
@@ -3405,24 +3409,18 @@ f.
 
 i genitori affilianti, gli affiliati e i fratelli o sorelle affiliati dell’imputato;
 
-RS 311.0
-
-Codice di procedura penale
-
 g.
 
-312.0
-
-il tutore, curatore o assistente32 dell’imputato.
+il tutore, curatore o assistente33 dell’imputato.
 
 2 La facoltà di non deporre secondo il capoverso 1 lettere a ed f sussiste anche se il
 
-matrimonio è sciolto oppure qualora in una famiglia affiliante33 il rapporto di affiliazione non sussista più.
+matrimonio è sciolto oppure qualora in una famiglia affiliante34 il rapporto di affiliazione non sussista più.
 3 L’unione domestica registrata è equiparata al matrimonio.
 4 La facoltà di non deporre non sussiste se:
 
-a.34 il procedimento penale concerne un reato di cui agli articoli 111–113, 122,
-124, 140, 184, 185, 187, 189, 190 o 191 CP35; e
+a.35 il procedimento penale concerne un reato di cui agli articoli 111–113, 122,
+124, 140, 184, 185, 187, 189, 190 o 191 CP36; e
 b.
 
 il reato è stato commesso a danno di una persona con cui il testimone ha un
@@ -3456,16 +3454,7 @@ stesso o una tale persona a un altro grave svantaggio non evitabile con misure p
 4 La vittima di un reato contro l’integrità sessuale ha in ogni caso facoltà di non
 
 rispondere alle domande concernenti la sua sfera intima.
-Art. 170
 
-Per segreto d’ufficio
-
-1 I funzionari ai sensi dell’articolo 110 capoverso 3 CP36 come pure i membri di
-
-autorità hanno facoltà di non deporre in merito a segreti loro confidati in virtù della
-loro veste ufficiale o di cui sono venuti a conoscenza nell’esercizio delle loro funzioni.
-
-32
 33
 34
 35
@@ -3478,7 +3467,6 @@ adozione (RS 211.222.338).
 Nuovo testo giusta il n. III della LF del 30 set. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2575; FF 2010 4941 4967).
 RS 311.0
-RS 311.0
 
 49
 
@@ -3486,6 +3474,14 @@ RS 311.0
 
 Procedura penale
 
+Art. 170
+
+Per segreto d’ufficio
+
+1 I funzionari ai sensi dell’articolo 110 capoverso 3 CP37 come pure i membri di
+
+autorità hanno facoltà di non deporre in merito a segreti loro confidati in virtù della
+loro veste ufficiale o di cui sono venuti a conoscenza nell’esercizio delle loro funzioni.
 2 Essi sono tenuti a deporre se ne sono stati autorizzati per scritto dalla loro autorità
 
 superiore.
@@ -3501,7 +3497,7 @@ Per segreto professionale
 dentisti, i chiropratici, i farmacisti, le levatrici, gli psicologi, come pure gli ausiliari
 di questi professionisti hanno facoltà di non deporre in merito a segreti loro confidati
 in virtù della loro professione o di cui sono venuti a conoscenza nell’esercizio della
-medesima.37
+medesima.38
 2 Essi sono tenuti a deporre se:
 
 a.
@@ -3510,7 +3506,7 @@ sottostanno a un obbligo di denuncia; o
 
 b.
 
-ai sensi dell’articolo 321 numero 2 CP38, sono stati liberati dal segreto dal
+ai sensi dell’articolo 321 numero 2 CP39, sono stati liberati dal segreto dal
 titolare del segreto o, per scritto, dall’autorità competente.
 
 3 Anche se il depositario del segreto ne è stato liberato, l’autorità penale tiene conto
@@ -3518,7 +3514,7 @@ titolare del segreto o, per scritto, dall’autorità competente.
 del segreto professionale qualora il depositario renda verosimile che l’interesse del
 titolare del segreto al mantenimento del segreto prevale su quello all’accertamento
 della verità.
-4 Rimane salva la legge del 23 giugno 200039 sugli avvocati.
+4 Rimane salva la legge del 23 giugno 200040 sugli avvocati.
 
 Art. 172
 
@@ -3534,7 +3530,6 @@ merito all’identità dell’autore o al contenuto e alle fonti delle loro info
 38
 39
 40
-41
 
 50
 
@@ -3546,25 +3541,23 @@ o l’integrità fisica di una persona;
 b.
 
 senza testimonianza non è possibile far luce su uno dei seguenti reati o catturarne il colpevole:
-1. omicidi ai sensi degli articoli 111–113 CP40,
-2. crimini per i quali è comminata una pena detentiva di almeno tre anni,
-3.41 reati secondo gli articoli 187, 189, 190, 191, 197 capoverso 4, 260ter,
-260quinquies, 305bis, 305ter e 322ter–322septies CP,
+1. omicidi ai sensi degli articoli 111–113 CP41,
 
+RS 311.0
 Nuovo testo giusta l’art. 48 n. 2 della LF del 18 mar. 2011 sulle professioni psicologiche,
 in vigore dal 1° apr. 2013 (RU 2012 1929, 2013 915 975; FF 2009 6005).
 RS 311.0
 RS 935.61
-RS 311.0
-Nuovo testo giusta il n. 2 dell’all. del DF del 27 set. 2013 (Convenzione di Lanzarote), in
-vigore dal 1° lug. 2014 (RU 2014 1159; FF 2012 6761).
 
 Codice di procedura penale
 
 312.0
 
-4.42 reati ai sensi dell’articolo 19 capoverso 2 della legge del 3 ottobre
-195143 sugli stupefacenti.
+2. crimini per i quali è comminata una pena detentiva di almeno tre anni,
+3.42 reati secondo gli articoli 187, 189, 190, 191, 197 capoverso 4, 260ter,
+260quinquies, 305bis, 305ter e 322ter–322septies CP,
+4.43 reati ai sensi dell’articolo 19 capoverso 2 della legge del 3 ottobre
+195144 sugli stupefacenti.
 Art. 173
 
 Per altri obblighi di segreto
@@ -3575,19 +3568,19 @@ tenuto a deporre soltanto se l’interesse all’accertamento della verità prev
 quello al mantenimento del segreto:
 a.
 
-articolo 321bis CP44;
+articolo 321bis CP45;
 
 b.
 
-articolo 139 capoverso 3 del Codice civile45;
+articolo 139 capoverso 3 del Codice civile46;
 
 c.
 
-articolo 2 della legge federale del 9 ottobre 198146 sui consultori di gravidanza;
+articolo 2 della legge federale del 9 ottobre 198147 sui consultori di gravidanza;
 
-d.47 articolo 11 della legge federale del 23 marzo 200748 concernente l’aiuto alle
+d.48 articolo 11 della legge federale del 23 marzo 200749 concernente l’aiuto alle
 vittime di reati;
-e.49 articolo 3c capoverso 4 della legge del 3 ottobre 195150 sugli stupefacenti.
+e.50 articolo 3c capoverso 4 della legge del 3 ottobre 195151 sugli stupefacenti.
 2 I depositari di altri segreti protetti dalla legge sono tenuti a deporre. Chi dirige il
 
 procedimento può liberarli dall’obbligo di deporre se essi possono rendere verosimile che l’interesse al mantenimento del segreto prevale su quello all’accertamento
@@ -3609,17 +3602,8 @@ dopo la promozione dell’accusa, il giudice.
 2 Immediatamente dopo l’intimazione della decisione il testimone può domandare
 
 che la giurisdizione di reclamo si pronunci.
-3 Fino alla decisione della giurisdizione di reclamo il testimone ha facoltà di non
 
-deporre.
-Art. 175
-
-Esercizio della facoltà di non deporre
-
-1 Il testimone può in ogni tempo opporre la sua facoltà di non deporre o revocare la
-
-rinuncia alla stessa.
-
+41
 42
 43
 44
@@ -3629,7 +3613,11 @@ rinuncia alla stessa.
 48
 49
 50
+51
 
+RS 311.0
+Nuovo testo giusta il n. 2 dell’all. del DF del 27 set. 2013 (Convenzione di Lanzarote), in
+vigore dal 1° lug. 2014 (RU 2014 1159; FF 2012 6761).
 Correzione della CdR dell’AF del 19 set. 2011, pubblicata il 4 ott. 2011 (RU 2011 4487).
 RS 812.121
 RS 311.0
@@ -3647,6 +3635,16 @@ RS 812.121
 
 Procedura penale
 
+3 Fino alla decisione della giurisdizione di reclamo il testimone ha facoltà di non
+
+deporre.
+Art. 175
+
+Esercizio della facoltà di non deporre
+
+1 Il testimone può in ogni tempo opporre la sua facoltà di non deporre o revocare la
+
+rinuncia alla stessa.
 2 Le deposizioni rilasciate da un testimone dopo essere stato informato della facoltà
 
 di non deporre possono essere utilizzate come prove anche se in seguito il testimone
@@ -3660,7 +3658,7 @@ Rifiuto non lecito di deporre
 essere obbligato ad assumere i costi e gli indennizzi causati dal rifiuto.
 2 Se persiste nel rifiuto, egli è esortato ancora una volta a deporre sotto la commina-
 
-toria di cui all’articolo 292 CP51. In caso di nuovo rifiuto, si procede penalmente nei
+toria di cui all’articolo 292 CP52. In caso di nuovo rifiuto, si procede penalmente nei
 suoi confronti.
 
 Sezione 3: Interrogatorio dei testimoni
@@ -3668,7 +3666,7 @@ Art. 177
 1 All’inizio di ogni interrogatorio, l’autorità interrogante avvisa il testimone circa
 
 l’obbligo di testimoniare e l’obbligo di dire la verità come pure sulla punibilità della
-falsa testimonianza secondo l’articolo 307 CP52. Se l’avviso è omesso, l’interrogatorio non è valido.
+falsa testimonianza secondo l’articolo 307 CP53. Se l’avviso è omesso, l’interrogatorio non è valido.
 2 All’inizio del primo interrogatorio, l’autorità interroga il testimone sulle sue rela-
 
 zioni con le parti e su altre circostanze che potrebbero essere rilevanti per accertare
@@ -3685,15 +3683,19 @@ Art. 178
 Definizione
 
 È interrogato in qualità di persona informata sui fatti:
-
-51
-52
-
-52
-
 a.
+52
+53
+
+52
 
 chi si è costituito accusatore privato;
+RS 311.0
+RS 311.0
+
+Codice di procedura penale
+
+312.0
 
 b.
 
@@ -3707,13 +3709,6 @@ l’oggetto dell’interrogatorio;
 d.
 
 chi, pur non essendo imputato, non può essere escluso quale autore o compartecipe del reato da elucidare o di un reato connesso;
-
-RS 311.0
-RS 311.0
-
-Codice di procedura penale
-
-312.0
 
 e.
 
@@ -3770,6 +3765,12 @@ Presupposti per far capo a un perito
 
 Il pubblico ministero e il giudice fanno capo a uno o più periti quando non dispongono delle conoscenze e capacità speciali necessarie per accertare o giudicare un
 fatto.
+53
+
+312.0
+
+Procedura penale
+
 Art. 183
 
 Requisiti del perito
@@ -3777,13 +3778,6 @@ Requisiti del perito
 1 Può essere nominata perito la persona fisica che nell’ambito specifico dispone
 
 delle necessarie conoscenze e capacità speciali.
-
-53
-
-312.0
-
-Procedura penale
-
 2 In determinati campi la Confederazione e i Cantoni possono prevedere periti per-
 
 manenti o ufficiali.
@@ -3818,7 +3812,7 @@ l’avvertimento che il perito e i suoi eventuali ausiliari sottostanno all’ob
 
 f.
 
-l’avvertimento circa le conseguenze penali di una falsa perizia secondo l’articolo 307 CP53.
+l’avvertimento circa le conseguenze penali di una falsa perizia secondo l’articolo 307 CP54.
 
 3 Chi dirige il procedimento offre previamente alle parti l’opportunità di esprimersi
 
@@ -3844,13 +3838,8 @@ Art. 185
 Elaborazione della perizia
 
 1 Il perito è personalmente responsabile della perizia.
-2 Chi dirige il procedimento può convocare il perito ad atti procedurali e autorizzarlo
 
-a porre domande alle persone da interrogare.
-3 Se ritiene di aver bisogno di complementi agli atti, il perito ne fa domanda a chi
-
-dirige il procedimento.
-53
+54
 
 54
 
@@ -3860,6 +3849,12 @@ Codice di procedura penale
 
 312.0
 
+2 Chi dirige il procedimento può convocare il perito ad atti procedurali e autorizzarlo
+
+a porre domande alle persone da interrogare.
+3 Se ritiene di aver bisogno di complementi agli atti, il perito ne fa domanda a chi
+
+dirige il procedimento.
 4 Il perito può effettuare da sé semplici accertamenti strettamente connessi con il
 
 mandato e convocare persone a tal fine. Queste sono tenute a dar seguito alla convocazione. Se vi si oppongono, possono essere sottoposte ad accompagnamento coattivo.
@@ -3911,6 +3906,12 @@ a.
 
 la perizia è incompleta o poco chiara;
 
+55
+
+312.0
+
+Procedura penale
+
 b.
 
 diversi periti divergono sensibilmente nelle loro conclusioni; oppure
@@ -3918,12 +3919,6 @@ diversi periti divergono sensibilmente nelle loro conclusioni; oppure
 c.
 
 sussistono dubbi circa l’esattezza della perizia.
-
-55
-
-312.0
-
-Procedura penale
 
 Art. 190
 
@@ -3974,6 +3969,8 @@ pubblico, le autorità osservano le norme applicabili alla perquisizione domicil
 disegni o descrizioni oppure in altro modo.
 5 Chi dirige il procedimento può disporre che:
 
+56
+
 a.
 
 sul luogo dell’ispezione oculare si proceda ad altri atti procedurali;
@@ -3983,20 +3980,17 @@ b.
 l’ispezione oculare sia associata a una ricostruzione dei fatti o a un confronto; in tal caso, l’imputato, i testimoni e le persone informate sui fatti
 sono obbligati a parteciparvi; sono fatti salvi i loro diritti di non rispondere.
 
+Codice di procedura penale
+
 Art. 194
+
+312.0
 
 Acquisizione di altri atti
 
 1 Se necessario per comprovare i fatti o per giudicare l’imputato, il pubblico mini-
 
 stero e il giudice acquisiscono gli atti di altri procedimenti.
-
-56
-
-Codice di procedura penale
-
-312.0
-
 2 Se nessun interesse pubblico o privato preponderante al mantenimento del segreto
 
 vi si oppone, le autorità amministrative e giudiziarie mettono a disposizione i loro
@@ -4061,6 +4055,13 @@ l’importanza del reato li giustifica.
 2 I provvedimenti coercitivi che incidono sui diritti fondamentali di chi non è impu-
 
 tato vanno adottati con particolare cautela.
+
+57
+
+312.0
+
+Procedura penale
+
 Art. 198
 
 Competenza
@@ -4074,12 +4075,8 @@ il pubblico ministero;
 b.
 
 l’autorità giudicante e, in casi urgenti, chi dirige il procedimento in giudizio;
-57
 
-312.0
 c.
-
-Procedura penale
 
 la polizia, nei casi previsti dalla legge.
 
@@ -4110,6 +4107,8 @@ Forma e contenuto
 
 delle autorità giudicanti sono emesse per scritto.
 2 Le citazioni contengono:
+
+58
 
 a.
 
@@ -4146,13 +4145,15 @@ h.
 
 la firma del citante.
 
+Codice di procedura penale
+
 Art. 202
+
+312.0
 
 Termini
 
 1 Le citazioni sono notificate:
-
-58
 
 a.
 
@@ -4161,10 +4162,6 @@ nella procedura preliminare, almeno tre giorni prima dell’atto procedurale;
 b.
 
 nella procedura in giudizio, almeno dieci giorni prima dell’atto procedurale.
-
-Codice di procedura penale
-
-312.0
 
 2 Le citazioni pubbliche sono pubblicate almeno un mese prima dell’atto procedu-
 
@@ -4220,6 +4217,12 @@ essere punito con una multa disciplinare e tradotto all’autorità citante con 
 pubblica.
 5 Sono fatte salve le disposizioni concernenti la procedura contumaciale.
 
+59
+
+312.0
+
+Procedura penale
+
 Art. 206
 
 Citazioni da parte della polizia
@@ -4228,13 +4231,6 @@ Citazioni da parte della polizia
 
 ticolari, citare persone a scopo di interrogatorio, di accertamento dell’identità o di
 rilevamento dei dati segnaletici.
-
-59
-
-312.0
-
-Procedura penale
-
 2 Chi non dà seguito a una citazione da parte della polizia può essere sottoposto ad
 
 accompagnamento coattivo su ordine del pubblico ministero, se tale misura gli è
@@ -4293,6 +4289,12 @@ dinanzi all’autorità, senza indugio o all’ora indicata nel mandato.
 
 sul motivo dell’accompagnamento, compie l’atto procedurale e lo rilascia immediatamente, eccetto che ne proponga la carcerazione preventiva o di sicurezza.
 
+60
+
+Codice di procedura penale
+
+312.0
+
 Sezione 3: Ricerche
 Art. 210
 
@@ -4301,13 +4303,6 @@ Principi
 1 Il pubblico ministero, le autorità penali delle contravvenzioni e il giudice possono
 
 far diramare un mandato di ricerca per reperire le persone di ignota dimora e la cui
-
-60
-
-Codice di procedura penale
-
-312.0
-
 presenza è necessaria nel procedimento. In casi urgenti la polizia può emettere il
 mandato di propria iniziativa.
 2 Nei confronti di un imputato gravemente indiziato di un crimine o di un delitto può
@@ -4359,6 +4354,13 @@ misure sostitutive consentono di raggiungere lo stesso obiettivo.
 3 La durata della carcerazione preventiva o di sicurezza non può superare quella
 
 della pena detentiva presumibile.
+
+61
+
+312.0
+
+Procedura penale
+
 Art. 213
 
 Accesso a spazi non accessibili al pubblico
@@ -4370,13 +4372,6 @@ la perquisizione domiciliare.
 2 Se vi è pericolo nel ritardo, la polizia può accedere agli spazi anche senza mandato
 
 di perquisizione.
-
-61
-
-312.0
-
-Procedura penale
-
 Art. 214
 
 Avviso
@@ -4403,7 +4398,7 @@ sona che dipende dall’arrestato, l’autorità penale ne avvisa i servizi soci
 
 razione preventiva o di sicurezza e di una misura sostitutiva di cui allʼarticolo 237
 capoverso 2 lettera c o g come pure circa unʼeventuale fuga dellʼimputato, eccetto
-che vi abbia espressamente rinunciato.54 Si può rinunciare ad informare circa la
+che vi abbia espressamente rinunciato.55 Si può rinunciare ad informare circa la
 revoca della carcerazione qualora siffatta informazione esponesse l’imputato a un
 serio pericolo.
 
@@ -4434,8 +4429,16 @@ chiarire se lei stessa od oggetti in suo possesso siano ricercati.
 2 La polizia può obbligare la persona fermata a:
 
 a.
+55
+
+62
 
 declinare le proprie generalità;
+Nuovo testo giusta il n. 1 dell’all. alla LF del 13 dic. 2013 sull’interdizione di esercitare
+unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal
+1° gen. 2015 (RU 2014 2055; FF 2012 7765).
+
+Codice di procedura penale
 
 b.
 
@@ -4449,20 +4452,9 @@ d.
 
 aprire contenitori o veicoli.
 
-3 La polizia può ingiungere a privati di collaborare al fermo.
-
-54
-
-62
-
-Nuovo testo giusta il n. 1 dell’all. alla LF del 13 dic. 2013 sull’interdizione di esercitare
-unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal
-1° gen. 2015 (RU 2014 2055; FF 2012 7765).
-
-Codice di procedura penale
-
 312.0
 
+3 La polizia può ingiungere a privati di collaborare al fermo.
 4 Se in base a indizi concreti vi è da ritenere che in un determinato luogo sono in
 
 corso reati o si trovano imputati, la polizia può bloccarne gli accessi e fermare le
@@ -4527,7 +4519,12 @@ a.
 è colto in flagranza di crimine o di delitto oppure sorpreso immediatamente
 dopo aver commesso un siffatto reato; o
 
+63
+
+312.0
 b.
+
+Procedura penale
 
 è colpito da un avviso di ricerca indirizzato anche al pubblico.
 
@@ -4535,12 +4532,6 @@ b.
 
 di quanto disposto nell’articolo 200.
 3 Gli arrestati vanno consegnati quanto prima alla polizia.
-
-63
-
-312.0
-
-Procedura penale
 
 Art. 219
 
@@ -4583,17 +4574,27 @@ liberazione dell’imputato nel corso dell’istruzione.
 2 La carcerazione di sicurezza è quella durante il periodo tra il deposito dell’atto
 
 d’accusa presso il tribunale di primo grado e il giudicato della sentenza, l’inizio di
-una sanzione privativa della libertà o la liberazione.
+una sanzione privativa della libertà, l’esecuzione dell’espulsione o la liberazione.56
+
+56
+
+64
+
+Nuovo testo giusta il n. 5 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121
+cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott.
+2016 (RU 2016 2329; FF 2013 5163).
+
+Codice di procedura penale
+
 Art. 221
+
+312.0
 
 Presupposti
 
 1 La carcerazione preventiva o di sicurezza è ammissibile soltanto quando l’imputato
 
 è gravemente indiziato di un crimine o un delitto e vi è seriamente da temere che:
-
-64
-
 a.
 
 si sottragga con la fuga al procedimento penale o alla prevedibile sanzione;
@@ -4608,13 +4609,9 @@ c.
 minacci seriamente la sicurezza altrui commettendo gravi crimini o delitti,
 dopo aver già commesso in precedenza reati analoghi.
 
-Codice di procedura penale
-
-312.0
-
 2 La carcerazione è pure ammissibile se vi è seriamente da temere che chi ha proferito la minaccia di commettere un grave crimine lo compia effettivamente.
 
-Art. 22255
+Art. 22257
 
 Rimedi giuridici
 
@@ -4651,18 +4648,7 @@ allegandovi gli atti essenziali.
 
 liberazione. Se propone una misura sostitutiva, adotta i provvedimenti di sicurezza
 necessari.
-Art. 225
-
-Procedura dinanzi al giudice dei provvedimenti coercitivi
-
-1 Ricevuta la proposta del pubblico ministero, il giudice dei provvedimenti coercitivi
-
-convoca senza indugio per un’udienza a porte chiuse il pubblico ministero, l’imputato e il suo difensore; può obbligare il pubblico ministero a parteciparvi.
-2 Su domanda, il giudice dei provvedimenti coercitivi consente all’imputato e al suo
-
-difensore di esaminare previamente gli atti in suo possesso.
-
-55
+57
 
 Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
@@ -4673,6 +4659,16 @@ autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 
 Procedura penale
 
+Art. 225
+
+Procedura dinanzi al giudice dei provvedimenti coercitivi
+
+1 Ricevuta la proposta del pubblico ministero, il giudice dei provvedimenti coercitivi
+
+convoca senza indugio per un’udienza a porte chiuse il pubblico ministero, l’imputato e il suo difensore; può obbligare il pubblico ministero a parteciparvi.
+2 Su domanda, il giudice dei provvedimenti coercitivi consente all’imputato e al suo
+
+difensore di esaminare previamente gli atti in suo possesso.
 3 Chi non compare presenta all’udienza per un motivo legittimo può presentare con-
 
 clusioni per scritto oppure rinviare a precedenti memorie o istanze.
@@ -4731,6 +4727,12 @@ della durata della carcerazione, allegandovi gli atti essenziali.
 
 portunità di esaminare gli atti in suo possesso e di pronunciarsi per scritto entro tre
 giorni in merito alla domanda di proroga.
+66
+
+Codice di procedura penale
+
+312.0
+
 4 Il giudice dei provvedimenti coercitivi può ordinare che la carcerazione preventiva
 
 sia provvisoriamente prorogata fino a quando avrà deciso.
@@ -4739,13 +4741,6 @@ sia provvisoriamente prorogata fino a quando avrà deciso.
 la ricezione del parere dell’imputato o del suo difensore o la scadenza del termine di
 cui al capoverso 3. Può incaricare il pubblico ministero di procedere a determinati
 atti istruttori oppure disporre una misura sostitutiva.
-
-66
-
-Codice di procedura penale
-
-312.0
-
 6 Di regola, la procedura è scritta, ma il giudice dei provvedimenti coercitivi può
 
 convocare un’udienza; questa si svolge a porte chiuse.
@@ -4794,6 +4789,12 @@ dirige il procedimento nel tribunale di primo grado avvia una procedura di carce
 coercitivi di ordinare la carcerazione di sicurezza.
 3 La procedura dinanzi al giudice dei provvedimenti coercitivi è retta per analogia:
 
+67
+
+312.0
+
+Procedura penale
+
 a.
 
 dagli articoli 225 e 226 se l’imputato non si trova in carcerazione preventiva;
@@ -4801,12 +4802,6 @@ dagli articoli 225 e 226 se l’imputato non si trova in carcerazione preventiva
 b.
 
 dall’articolo 227 se l’imputato si trova in carcerazione preventiva.
-
-67
-
-312.0
-
-Procedura penale
 
 Art. 230
 
@@ -4863,19 +4858,20 @@ l’accompagnamento coattivo della persona da incarcerare e la sente.
 2 Chi dirige il procedimento in sede di appello decide entro 48 ore dall’accompagna-
 
 mento coattivo; la sua decisione non è impugnabile.
+
+68
+
+Codice di procedura penale
+
 Art. 233
+
+312.0
 
 Domanda di scarcerazione durante la procedura dinanzi al tribunale
 d’appello
 
 Chi dirige il procedimento in sede di appello decide sulla domanda di scarcerazione
 entro cinque giorni; la sua decisione non è impugnabile.
-
-68
-
-Codice di procedura penale
-
-312.0
 
 Sezione 7: Esecuzione della carcerazione preventiva e di sicurezza
 Art. 234
@@ -4927,16 +4923,17 @@ stero l’opportunità di pronunciarsi.
 3 La Confederazione e i Cantoni possono subordinare l’esecuzione anticipata di
 
 misure al consenso delle autorità d’esecuzione.
-4 Con l’entrata nello stabilimento d’esecuzione l’imputato inizia a scontare la pena o
-
-la misura; da quel momento sottostà al regime d’esecuzione, eccetto che lo scopo
-della carcerazione preventiva o di sicurezza vi si opponga.
 
 69
 
 312.0
 
 Procedura penale
+
+4 Con l’entrata nello stabilimento d’esecuzione l’imputato inizia a scontare la pena o
+
+la misura; da quel momento sottostà al regime d’esecuzione, eccetto che lo scopo
+della carcerazione preventiva o di sicurezza vi si opponga.
 
 Sezione 8: Misure sostitutive
 Art. 237
@@ -5010,6 +5007,10 @@ Svincolo della cauzione
 
 70
 
+Codice di procedura penale
+
+312.0
+
 a.
 
 il motivo di carcerazione è venuto meno;
@@ -5022,10 +5023,6 @@ giudicato;
 c.
 
 l’imputato ha cominciato a scontare una sanzione privativa della libertà.
-
-Codice di procedura penale
-
-312.0
 
 2 La cauzione svincolata può essere impiegata per la copertura di pene pecuniarie,
 
@@ -5048,7 +5045,7 @@ permesso la cattura dell’imputato.
 3 In merito alla devoluzione della cauzione decide l’autorità dinanzi alla quale la
 
 causa è pendente o che se ne è occupata per ultima.
-4 La cauzione devoluta è utilizzata in applicazione analogica dell’articolo 73 CP56 a
+4 La cauzione devoluta è utilizzata in applicazione analogica dell’articolo 73 CP58 a
 
 copertura delle pretese dei danneggiati e, se vi è un’eccedenza, a copertura delle
 pene pecuniarie, delle multe e delle spese procedurali. Un’eventuale ulteriore eccedenza è devoluta alla Confederazione o al Cantone.
@@ -5064,6 +5061,8 @@ Mandato
 urgenti possono essere disposte oralmente, ma devono successivamente essere confermate per scritto.
 2 Il mandato indica:
 
+58
+
 a.
 
 le persone, gli spazi, gli oggetti o le carte e registrazioni da perquisire o da
@@ -5077,16 +5076,6 @@ c.
 
 le autorità o le persone incaricate dell’esecuzione.
 
-3 Se vi è pericolo nel ritardo, la polizia può ordinare l’ispezione di orifizi e cavità
-
-corporei non visibili esternamente e può, senza mandato, eseguire perquisizioni; essa
-ne informa senza indugio le autorità penali competenti.
-4 La polizia può perquisire una persona fermata o arrestata, in particolare per garan-
-
-tire la sicurezza di persone.
-
-56
-
 RS 311.0
 
 71
@@ -5095,6 +5084,13 @@ RS 311.0
 
 Procedura penale
 
+3 Se vi è pericolo nel ritardo, la polizia può ordinare l’ispezione di orifizi e cavità
+
+corporei non visibili esternamente e può, senza mandato, eseguire perquisizioni; essa
+ne informa senza indugio le autorità penali competenti.
+4 La polizia può perquisire una persona fermata o arrestata, in particolare per garan-
+
+tire la sicurezza di persone.
 Art. 242
 
 Esecuzione
@@ -5150,6 +5146,12 @@ dato.
 perquisizione. Se il detentore è assente, alla perquisizione presenzia se possibile un
 familiare maggiorenne o un’altra persona idonea.
 
+72
+
+Codice di procedura penale
+
+312.0
+
 Sezione 3: Perquisizione di carte e registrazioni
 Art. 246
 
@@ -5157,14 +5159,7 @@ Principio
 
 Carte, registrazioni su supporto visivo o sonoro e altre registrazioni, supporti di dati
 nonché apparecchi destinati all’elaborazione e all’archiviazione di informazioni possono essere perquisiti qualora si debba presumere che contengano informazioni soggette a sequestro.
-
-72
-
-Codice di procedura penale
-
 Art. 247
-
-312.0
 
 Esecuzione
 
@@ -5212,6 +5207,13 @@ Principio
 
 Persone e oggetti possono essere perquisiti senza il consenso dell’interessato soltanto se si debba presumere che si possano rinvenire tracce del reato oppure oggetti o
 valori patrimoniali da sequestrare.
+
+73
+
+312.0
+
+Procedura penale
+
 Art. 250
 
 Esecuzione
@@ -5223,12 +5225,6 @@ orifizi e cavità corporei visibili esternamente.
 2 Le perquisizioni delle parti intime dell’interessato sono compiute da persone dello
 
 stesso sesso o da un medico, eccetto che la misura non ammetta ritardi.
-
-73
-
-312.0
-
-Procedura penale
 
 Sezione 5: Ispezioni corporali
 Art. 251
@@ -5255,7 +5251,7 @@ gli arrecano dolori particolari, né compromettono la sua salute.
 
 corporali e a interventi nella loro integrità fisica soltanto se indispensabile per far
 luce su uno dei reati di cui agli articoli 111–113, 122, 124, 140, 184, 185, 187, 189,
-190 o 191 CP57.58
+190 o 191 CP59.60
 Art. 252
 
 Esecuzione
@@ -5275,16 +5271,8 @@ ne dispone l’ispezione da parte di un medico specializzato al fine di chiarire
 del decesso o di identificare il cadavere.
 2 Se dopo l’ispezione del cadavere non vi sono indizi di reato e l’identità è stata
 accertata, il pubblico ministero dà il nulla osta alle esequie.
-3 In caso contrario, il pubblico ministero dispone la messa al sicuro del cadavere e
-
-ulteriori ispezioni da parte di un istituto di medicina legale e, se necessario, l’autopsia. Può altresì ordinare che il cadavere o parti del cadavere siano trattenute finché
-lo scopo dell’istruzione lo richieda.
-4 I Cantoni determinano quali membri del personale medico hanno l’obbligo di
-
-annunciare alle autorità penali decessi dovuti a cause sospette o ignote.
-
-57
-58
+59
+60
 
 74
 
@@ -5294,9 +5282,16 @@ Nuovo testo giusta il n. III della LF del 30 set. 2011, in vigore dal 1° lug. 2
 
 Codice di procedura penale
 
-Art. 254
-
 312.0
+
+3 In caso contrario, il pubblico ministero dispone la messa al sicuro del cadavere e
+
+ulteriori ispezioni da parte di un istituto di medicina legale e, se necessario, l’autopsia. Può altresì ordinare che il cadavere o parti del cadavere siano trattenute finché
+lo scopo dell’istruzione lo richieda.
+4 I Cantoni determinano quali membri del personale medico hanno l’obbligo di
+
+annunciare alle autorità penali decessi dovuti a cause sospette o ignote.
+Art. 254
 
 Esumazione
 
@@ -5356,6 +5351,12 @@ a.
 che sono state condannate a una pena detentiva superiore a un anno per aver
 commesso intenzionalmente un crimine;
 
+75
+
+312.0
+
+Procedura penale
+
 b.
 
 che sono state condannate per un crimine o delitto intenzionale contro la vita
@@ -5371,18 +5372,11 @@ Esecuzione dei prelievi di campioni
 
 I prelievi invasivi di campioni sono effettuati da un medico o da altro personale
 medico specializzato.
-
-75
-
-312.0
-
-Procedura penale
-
 Art. 259
 
 Applicabilità della legge sui profili del DNA
 
-Per altro è applicabile la legge del 20 giugno 200359 sui profili del DNA.
+Per altro è applicabile la legge del 20 giugno 200361 sui profili del DNA.
 
 Capitolo 6: Rilevamenti segnaletici, campioni grafologici e vocali
 Art. 260
@@ -5424,6 +5418,17 @@ abbandono del procedimento o di non luogo a procedere.
 porre che i documenti segnaletici concernenti l’imputato potrebbero servire a far
 luce su reati futuri, con il consenso di chi dirige il procedimento tali documenti possono essere conservati e impiegati al massimo per dieci anni dal giudicato della
 decisione.
+
+61
+
+76
+
+RS 363
+
+Codice di procedura penale
+
+312.0
+
 3 I documenti segnaletici concernenti persone non imputate devono essere distrutti
 
 non appena il procedimento contro l’imputato è chiuso oppure è oggetto di un
@@ -5439,16 +5444,6 @@ Campioni grafologici e vocali
 1 L’imputato, i testimoni e le persone informate sui fatti possono essere tenuti a for-
 
 nire campioni grafologici o vocali a fini di confronto.
-59
-
-76
-
-RS 363
-
-Codice di procedura penale
-
-312.0
-
 2 Le persone che rifiutano di fornire siffatti campioni possono essere punite con la
 
 multa disciplinare. Sono eccettuati l’imputato e, nei limiti del loro diritto, le persone
@@ -5503,29 +5498,17 @@ carte e registrazioni personali e corrispondenza dell’imputato, se l’interes
 alla protezione della sua personalità prevale su quello del perseguimento
 penale;
 
-c.60 oggetti e documenti inerenti ai contatti tra l’imputato e persone aventi
-facoltà di non deporre conformemente agli articoli 170–173, sempre che tali
-persone non siano a loro volta imputate nello stesso contesto fattuale;
-d.61 oggetti e documenti inerenti ai contatti tra un’altra persona e il proprio avvocato autorizzato a esercitare la rappresentanza in giudizio in Svizzera
-
-60
-
-61
-
-Nuovo testo giusta il n. I 6 della LF del 28 set. 2012 che adegua disposizioni di diritto
-procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013
-(RU 2013 847; FF 2011 7255).
-Introdotta dal n. I 6 della LF del 28 set. 2012 che adegua disposizioni di diritto
-procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013
-(RU 2013 847; FF 2011 7255).
-
 77
 
 312.0
 
 Procedura penale
 
-secondo la legge del 23 giugno 200062 sugli avvocati, sempre che l’avvocato
+c.62 oggetti e documenti inerenti ai contatti tra l’imputato e persone aventi
+facoltà di non deporre conformemente agli articoli 170–173, sempre che tali
+persone non siano a loro volta imputate nello stesso contesto fattuale;
+d.63 oggetti e documenti inerenti ai contatti tra un’altra persona e il proprio avvocato autorizzato a esercitare la rappresentanza in giudizio in Svizzera
+secondo la legge del 23 giugno 200064 sugli avvocati, sempre che l’avvocato
 non sia a sua volta imputato nello stesso contesto fattuale.
 2 Le limitazioni di cui al capoverso 1 non sono applicabili a oggetti e valori patrimoniali che devono essere sequestrati in vista della loro restituzione al danneggiato o in
 vista della loro confisca.
@@ -5562,12 +5545,35 @@ protezione prevale su quello del perseguimento penale.
 3 L’autorità penale può ingiungere all’obbligato di procedere alla consegna e impar-
 
 tirgli un termine a tal fine, avvertendolo che in caso di inadempienza sarà punibile in
-base all’articolo 292 CP63 o con la multa disciplinare.
+base all’articolo 292 CP65 o con la multa disciplinare.
 4 Provvedimenti
 
 coercitivi sono ammissibili soltanto se l’obbligo di consegna è
 disatteso o se vi è motivo di ritenere che l’ingiunzione di consegna ne vanificherebbe lo scopo.
+
+62
+
+63
+
+64
+65
+
+78
+
+Nuovo testo giusta il n. I 6 della LF del 28 set. 2012 che adegua disposizioni di diritto
+procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013
+(RU 2013 847; FF 2011 7255).
+Introdotta dal n. I 6 della LF del 28 set. 2012 che adegua disposizioni di diritto
+procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013
+(RU 2013 847; FF 2011 7255).
+RS 935.61
+RS 311.0
+
+Codice di procedura penale
+
 Art. 266
+
+312.0
 
 Esecuzione
 
@@ -5583,24 +5589,11 @@ blocco è menzionato nel registro medesimo.
 4 Il sequestro di crediti è comunicato al debitore unitamente all’avviso che il paga-
 
 mento al creditore non estingue il debito.
-
-62
-63
-
-78
-
-RS 935.61
-RS 311.0
-
-Codice di procedura penale
-
-312.0
-
 5 Gli oggetti esposti a rapido deprezzamento o che necessitano di una costosa manu-
 
 tenzione, come pure le cartevalori o altri valori quotati in borsa o con un valore di
 mercato possono essere immediatamente realizzati conformemente alle disposizioni
-della legge federale dell’11 aprile 188964 sulla esecuzione e sul fallimento. I proventi di tale realizzazione sono quindi sequestrati.
+della legge federale dell’11 aprile 188966 sulla esecuzione e sul fallimento. I proventi di tale realizzazione sono quindi sequestrati.
 6 Il Consiglio federale disciplina le modalità di collocamento dei valori patrimoniali
 
 sequestrati.
@@ -5632,6 +5625,17 @@ stero o il giudice fa pubblicare l’elenco degli oggetti o dei valori patrimoni
 consentire agli interessati di annunciare le loro pretese. Se entro cinque anni dalla
 pubblicazione nessuno avanza pretese, gli oggetti e i valori patrimoniali sequestrati
 sono devoluti al Cantone o alla Confederazione.
+
+66
+
+RS 281.1
+
+79
+
+312.0
+
+Procedura penale
+
 Art. 268
 
 Sequestro a copertura delle spese
@@ -5652,19 +5656,7 @@ le pene pecuniarie e le multe.
 patrimoniale dell’imputato e della sua famiglia.
 3 Sono esclusi dal sequestro i valori patrimoniali non pignorabili ai sensi degli
 
-articoli 92–94 della legge federale dell’11 aprile 188965 sulla esecuzione e sul fallimento.
-
-64
-65
-
-RS 281.1
-RS 281.1
-
-79
-
-312.0
-
-Procedura penale
+articoli 92–94 della legge federale dell’11 aprile 188967 sulla esecuzione e sul fallimento.
 
 Capitolo 8: Misure di sorveglianza segrete
 Sezione 1:
@@ -5693,7 +5685,7 @@ altrimenti le indagini risulterebbero vane o eccessivamente difficili.
 2 La sorveglianza può essere disposta per perseguire i reati di cui alle disposizioni
 
 seguenti:
-a.66 CP67: articoli 111–113, 115, 118 capoverso 2, 122, 124, 127, 129, 135, 138–
+a.68 CP69: articoli 111–113, 115, 118 capoverso 2, 122, 124, 127, 129, 135, 138–
 140, 143, 144 capoverso 3, 144bis numero 1 secondo comma e numero 2
 secondo comma, 146–148, 156, 157 numero 2, 158 numero 1 terzo comma e
 numero 2, 160, 163 numero 1, 180, 181, 182–185, 187, 188 numero 1, 189–
@@ -5703,84 +5695,58 @@ capoverso 1, 226, 227 numero 1 primo comma, 228 numero 1 primo comma,
 238 capoverso 1, 240 capoverso 1, 242, 244, 251 numero 1, 258, 259 capoverso 1, 260bis–260quinquies, 261bis, 264–267, 271, 272 numero 2, 273, 274
 numero 1 secondo comma, 285, 301, 303 numero 1, 305, 305bis numero 2,
 310, 312, 314, 317 numero 1, 319, 322ter, 322quater e 322septies;
-b.68 legge federale del 16 dicembre 200569 sugli stranieri: articoli 116 capoverso 3 e 118 capoverso 3;
-c.
-
-legge federale del 22 giugno 200170 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni
-internazionali: articolo 24;
-
-d.71 legge federale del 13 dicembre 199672 sul materiale bellico: articoli 33 capoverso 2 e 34–35b;
-
-66
 67
 68
 69
-70
-71
-72
 
 80
 
+RS 281.1
 Nuovo testo giusta il n. 2 dell’all. del DF del 27 set. 2013 (Convenzione di Lanzarote), in
 vigore dal 1° lug. 2014 (RU 2014 1159; FF 2012 6761).
 RS 311.0
-Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
-autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-RS 142.20
-RS 211.221.31
-Nuovo testo giusta il n. II della LF del 16 mar. 2012, in vigore dal 1° feb 2013
-(RU 2013 295; FF 2011 5323).
-RS 514.51
 
 Codice di procedura penale
 
 312.0
 
-legge federale del 21 marzo 200373 sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
+b.70 legge federale del 16 dicembre 200571 sugli stranieri: articoli 116 capoverso 3 e 118 capoverso 3;
+c.
 
+legge federale del 22 giugno 200172 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni
+internazionali: articolo 24;
+
+d.73 legge federale del 13 dicembre 199674 sul materiale bellico: articoli 33 capoverso 2 e 34–35b;
 e.
 
-f.74 legge del 3 ottobre 195175 sugli stupefacenti: articoli 19 capoverso 2 e 20
+legge federale del 21 marzo 200375 sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
+
+f.76 legge del 3 ottobre 195177 sugli stupefacenti: articoli 19 capoverso 2 e 20
 capoverso 2;
 g.
 
-legge del 7 ottobre 198376 sulla protezione dell’ambiente: articolo 60 capoverso 1 lettere g–i, nonché m ed o;
+legge del 7 ottobre 198378 sulla protezione dell’ambiente: articolo 60 capoverso 1 lettere g–i, nonché m ed o;
 
 h.
 
-legge del 13 dicembre 199677 sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
+legge del 13 dicembre 199679 sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
 
-i.78 legge del 17 giugno 201179 sulla promozione dello sport: articolo 22 capoverso 2;
-j.80 legge del 19 giugno 201581 sull’infrastruttura finanziaria: articoli 154 e 155.
-3 Se il giudizio di un reato che sottostà alla giurisdizione militare è deferito alla giurisdizione ordinaria, la sorveglianza può inoltre essere disposta per perseguire i reati
+i.80 legge del 17 giugno 201181 sulla promozione dello sport: articolo 22 capoverso 2;
+j.82 legge del 19 giugno 201583 sull’infrastruttura finanziaria: articoli 154 e 155.
+3 Se il giudizio di un reato che sottostà alla giurisdizione militare è deferito alla giu-
+
+risdizione ordinaria, la sorveglianza può inoltre essere disposta per perseguire i reati
 di cui all’articolo 70 capoverso 2 della procedura penale militare del 23 marzo
-197982.
-
+197984.
 Art. 270
 
 Oggetto della sorveglianza
 
 Possono essere sorvegliati l’indirizzo postale e il collegamento di telecomunicazione:
-a.
 
-dell’imputato;
-
-b.
-
-di terzi, se sulla base di determinati fatti si debba presumere che:
-1. l’imputato ne utilizzi l’indirizzo postale o il collegamento di telecomunicazione, oppure
-2. il terzo riceva determinate comunicazioni per l’imputato o trasmetta ad
-altri comunicazioni di quest’ultimo.
-
-Art. 271
-
-Salvaguardia del segreto professionale
-
-1 In caso di sorveglianza di una persona appartenente a una delle categorie profes-
-
-sionali di cui agli articoli 170–173, la cernita delle informazioni estranee all’oggetto
-delle indagini e al motivo per cui tale persona è posta sotto sorveglianza deve essere
-svolta sotto la direzione di un giudice. La cernita è effettuata in modo che l’autorità
+70
+71
+72
 73
 74
 75
@@ -5789,10 +5755,19 @@ svolta sotto la direzione di un giudice. La cernita è effettuata in modo che l�
 78
 79
 80
-
 81
 82
 
+83
+84
+
+Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
+autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+RS 142.20
+RS 211.221.31
+Nuovo testo giusta il n. II della LF del 16 mar. 2012, in vigore dal 1° feb 2013
+(RU 2013 295; FF 2011 5323).
+RS 514.51
 RS 732.1
 Correzione della CdR dell’AF del 19 set. 2011, pubblicata il 4 ott. 2011 (RU 2011 4487).
 RS 812.121
@@ -5813,6 +5788,26 @@ RS 322.1
 
 Procedura penale
 
+a.
+
+dell’imputato;
+
+b.
+
+di terzi, se sulla base di determinati fatti si debba presumere che:
+1. l’imputato ne utilizzi l’indirizzo postale o il collegamento di telecomunicazione, oppure
+2. il terzo riceva determinate comunicazioni per l’imputato o trasmetta ad
+altri comunicazioni di quest’ultimo.
+
+Art. 271
+
+Salvaguardia del segreto professionale
+
+1 In caso di sorveglianza di una persona appartenente a una delle categorie profes-
+
+sionali di cui agli articoli 170–173, la cernita delle informazioni estranee all’oggetto
+delle indagini e al motivo per cui tale persona è posta sotto sorveglianza deve essere
+svolta sotto la direzione di un giudice. La cernita è effettuata in modo che l’autorità
 di perseguimento penale non venga a conoscenza di fatti coperti dal segreto professionale.
 2 Le intercettazioni via collegamento diretto sono ammesse soltanto se:
 
@@ -5846,14 +5841,20 @@ utilizzati da tale persona, senza nuova approvazione per ogni singolo caso (auto
 necessita di provvedimenti per la salvaguardia del segreto professionale non previsti
 dall’autorizzazione medesima, tale sorveglianza deve essere sottoposta per approvazione al giudice dei provvedimenti coercitivi.
 
+82
+
+Codice di procedura penale
+
 Art. 273
+
+312.0
 
 Dati relativi alle comunicazioni e alla fatturazione, identificazione
 degli utenti
 
 1 Se sussiste il grave sospetto che sia stato commesso un crimine o un delitto o una
 
-contravvenzione a tenore dell’articolo 179septies CP83 e se le condizioni di cui all’articolo 269 capoverso 1 lettere b e c sono soddisfatte, il pubblico ministero può esigere informazioni:
+contravvenzione a tenore dell’articolo 179septies CP85 e se le condizioni di cui all’articolo 269 capoverso 1 lettere b e c sono soddisfatte, il pubblico ministero può esigere informazioni:
 a.
 
 riguardo a quando e con quali persone o collegamenti la persona sorvegliata
@@ -5869,18 +5870,7 @@ vedimenti coercitivi.
 3 L’ordine di fornire le informazioni può essere dato con effetto retroattivo fino a sei
 
 mesi, indipendentemente dalla durata della sorveglianza.
-
-83
-
-82
-
-RS 311.0
-
-Codice di procedura penale
-
 Art. 274
-
-312.0
 
 Procedura di approvazione
 
@@ -5905,7 +5895,7 @@ oneri come pure esigere un complemento degli atti o ulteriori chiarimenti.
 
 pubblico ministero nonché al servizio di sorveglianza della corrispondenza postale e
 del traffico delle telecomunicazioni di cui all’articolo 2 della legge federale del
-6 ottobre 200084 sulla sorveglianza della corrispondenza postale e del traffico delle
+6 ottobre 200086 sulla sorveglianza della corrispondenza postale e del traffico delle
 telecomunicazioni.
 4 L’approvazione menziona espressamente se:
 
@@ -5922,6 +5912,19 @@ sono ammesse le intercettazioni via collegamento diretto.
 simo. L’approvazione può essere prorogata di volta in volta per un periodo di tre
 mesi al massimo. Se è necessaria una proroga, il pubblico ministero presenta una
 domanda motivata prima della scadenza della durata autorizzata.
+
+85
+86
+
+RS 311.0
+RS 780.1
+
+83
+
+312.0
+
+Procedura penale
+
 Art. 275
 
 Fine della sorveglianza
@@ -5951,16 +5954,6 @@ procedurali e devono essere distrutte immediatamente dopo la chiusura del proced
 
 procedimento penale; non appena lo stato della procedura lo consente, devono essere
 rimessi ai destinatari.
-84
-
-RS 780.1
-
-83
-
-312.0
-
-Procedura penale
-
 Art. 277
 
 Utilizzabilità dei risultati provenienti da una sorveglianza non
@@ -5981,16 +5974,30 @@ l’ordine di sorveglianza, le informazioni ottenute possono essere utilizzate c
 l’imputato nella misura in cui una sorveglianza avrebbe potuto essere disposta anche
 per il perseguimento di tali reati.
 1bis Se nell’ambito della sorveglianza di cui all’articolo 3 della legge federale del
-6 ottobre 200085 sulla sorveglianza della corrispondenza postale e del traffico delle
+6 ottobre 200087 sulla sorveglianza della corrispondenza postale e del traffico delle
 telecomunicazioni vengono scoperti reati, le informazioni possono essere utilizzate
-alle condizioni previste dai capoversi 2 e 3.86
+alle condizioni previste dai capoversi 2 e 3.88
 2 Le informazioni concernenti reati commessi da una persona estranea ai reati men-
 
 zionati nell’ordine di sorveglianza possono essere utilizzate se le condizioni per la
 sorveglianza di tale persona sono soddisfatte.
+
+87
+88
+
+84
+
+RS 780.1
+Introdotto dal n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
+penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+
+Codice di procedura penale
+
+312.0
+
 3 Nei casi di cui ai capoversi 1, 1bis e 2 il pubblico ministero dispone senza indugio
 
-la sorveglianza e avvia la procedura di approvazione.87
+la sorveglianza e avvia la procedura di approvazione.89
 4 Le registrazioni che non possono essere utilizzate come reperti casuali devono
 
 essere conservate separatamente dagli atti procedurali e devono essere distrutte dopo
@@ -6009,13 +6016,6 @@ terzi sorvegliati conformemente all’articolo 270 lettera b.
 2 Con il consenso del giudice dei provvedimenti coercitivi, la comunicazione può
 
 essere differita o tralasciata se:
-
-85
-86
-87
-
-84
-
 a.
 
 le informazioni non sono utilizzate a scopo probatorio; e
@@ -6024,16 +6024,6 @@ b.
 
 il differimento o la non comunicazione sono necessari per salvaguardare
 interessi pubblici o privati preponderanti.
-
-RS 780.1
-Introdotto dal n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
-penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
-autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-
-Codice di procedura penale
-
-312.0
 
 3 Le persone il cui collegamento di telecomunicazione o indirizzo postale è stato sor-
 
@@ -6070,6 +6060,17 @@ confronti dell’imputato.
 nati fatti si debba presumere che l’imputato si trovi in tali spazi o utilizzi tali veicoli.
 3 L’impiego di apparecchi tecnici di sorveglianza non può essere disposto per:
 
+89
+
+Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
+autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+
+85
+
+312.0
+
+Procedura penale
+
 a.
 
 rilevare a scopo probatorio eventi ai quali l’imputato partecipa durante la
@@ -6090,10 +6091,7 @@ Condizioni
 
 1 Nei luoghi accessibili al pubblico, il pubblico ministero e, nella procedura investi-
 
-gativa, la polizia possono far osservare in segreto persone e cose ed effettuare registrazioni su supporto visivo o sonoro se:88
-
-88
-
+gativa, la polizia possono far osservare in segreto persone e cose ed effettuare registrazioni su supporto visivo o sonoro se:90
 a.
 
 in base a indizi concreti si può ritenere che sia stato commesso un crimine o
@@ -6102,14 +6100,6 @@ un delitto;
 b.
 
 altrimenti le indagini risulterebbero vane o eccessivamente difficili.
-
-Correzione del 20 feb. 2013 (RU 2013 807).
-
-85
-
-312.0
-
-Procedura penale
 
 2 Un’osservazione disposta dalla polizia non può protrarsi per più di un mese, salva
 
@@ -6146,6 +6136,14 @@ Esecuzione
 1 Se acconsente alla richiesta, il giudice dei provvedimenti coercitivi impartisce per
 
 scritto alla banca o all’istituto analogo istruzioni concernenti:
+90
+
+86
+
+Correzione del 20 feb. 2013 (RU 2013 807).
+
+Codice di procedura penale
+
 a.
 
 le informazioni e i documenti da fornire;
@@ -6153,6 +6151,8 @@ le informazioni e i documenti da fornire;
 b.
 
 i provvedimenti da prendere per la tutela del segreto.
+
+312.0
 
 2 La banca e l’istituto analogo non sono tenuti a fornire informazioni o documenti
 
@@ -6173,14 +6173,8 @@ della sorveglianza conformemente all’articolo 279 capoversi 1 e 2.
 conformemente agli articoli 393–397. Il termine di reclamo decorre dalla ricezione
 della comunicazione.
 
-86
-
-Codice di procedura penale
-
-312.0
-
-Sezione 5:89 Inchiesta mascherata
-Art. 285a90
+Sezione 5:91 Inchiesta mascherata
+Art. 285a92
 
 Definizione
 
@@ -6210,26 +6204,13 @@ altrimenti le indagini risulterebbero vane o eccessivamente difficili.
 2 L’inchiesta mascherata può essere disposta per perseguire i reati di cui alle dispo-
 
 sizioni seguenti:
-a.91 CP92: articoli 111–113, 122, 124, 129, 135, 138–140, 143 capoverso 1, 144
+a.93 CP94: articoli 111–113, 122, 124, 129, 135, 138–140, 143 capoverso 1, 144
 capoverso 3, 144bis numero 1 secondo comma e numero 2 secondo comma,
 146 capoversi 1 e 2, 147 capoversi 1 e 2, 148, 156, 160, 182–185, 187, 188
-numero 1, 189 capoversi 1 e 3, 190 capoversi 1 e 3, 191, 192 capoverso 1,
-195, 196, 197 capoversi 3–5, 221 capoversi 1 e 2, 223 numero 1, 224 capoverso 1, 227 numero 1 primo comma, 228 numero 1 primo comma, 230bis,
-231, 232 numero 1, 233 numero 1, 234 capoverso 1, 237 numero 1, 238 capoverso 1, 240 capoverso 1, 242, 244 capoverso 2, 251 numero 1, 260bis–
-260quinquies, 264–267, 271, 272 numero 2, 273, 274 numero 1 secondo comma, 301, 305bis numero 2, 310, 322ter, 322quater e 322septies;
-b.93 legge federale del 16 dicembre 200594 sugli stranieri: articoli 116 capoverso 3 e 118 capoverso 3;
-c.
-
-89
-90
 91
 92
 93
 94
-95
-
-legge federale del 22 giugno 200195 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni
-internazionali: articolo 24;
 
 Originario avanti art. 286.
 Introdotto dal n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in
@@ -6237,10 +6218,6 @@ incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
 Nuovo testo giusta il n. 2 dell’all. del DF del 27 set. 2013 (Convenzione di Lanzarote), in
 vigore dal 1° lug. 2014 (RU 2014 1159; FF 2012 6761).
 RS 311.0
-Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
-autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-RS 142.20
-RS 211.221.31
 
 87
 
@@ -6248,22 +6225,32 @@ RS 211.221.31
 
 Procedura penale
 
-d.96 legge federale del 13 dicembre 199697 sul materiale bellico: articoli 33 capoverso 2 e 34–35b;
+numero 1, 189 capoversi 1 e 3, 190 capoversi 1 e 3, 191, 192 capoverso 1,
+195, 196, 197 capoversi 3–5, 221 capoversi 1 e 2, 223 numero 1, 224 capoverso 1, 227 numero 1 primo comma, 228 numero 1 primo comma, 230bis,
+231, 232 numero 1, 233 numero 1, 234 capoverso 1, 237 numero 1, 238 capoverso 1, 240 capoverso 1, 242, 244 capoverso 2, 251 numero 1, 260bis–
+260quinquies, 264–267, 271, 272 numero 2, 273, 274 numero 1 secondo comma, 301, 305bis numero 2, 310, 322ter, 322quater e 322septies;
+b.95 legge federale del 16 dicembre 200596 sugli stranieri: articoli 116 capoverso 3 e 118 capoverso 3;
+legge federale del 22 giugno 200197 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni
+internazionali: articolo 24;
+
+c.
+
+d.98 legge federale del 13 dicembre 199699 sul materiale bellico: articoli 33 capoverso 2 e 34–35b;
 e.
 
-legge federale del 21 marzo 200398 sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
+legge federale del 21 marzo 2003100 sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
 
-f.99 legge del 3 ottobre 1951100 sugli stupefacenti: articoli 19 capoverso 2 e 20
+f.101 legge del 3 ottobre 1951102 sugli stupefacenti: articoli 19 capoverso 2 e 20
 capoverso 2;
 g.
 
-legge del 13 dicembre 1996101 sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
+legge del 13 dicembre 1996103 sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
 
-h.102 legge del 17 giugno 2011103 sulla promozione dello sport: articolo 22 capoverso 2.
+h.104 legge del 17 giugno 2011105 sulla promozione dello sport: articolo 22 capoverso 2.
 3 Se il giudizio di un reato che sottostà alla giurisdizione militare è deferito alla
 
 giurisdizione ordinaria, l’inchiesta mascherata può inoltre essere disposta per perseguire i reati di cui all’articolo 70 capoverso 2 della procedura penale militare del
-23 marzo 1979104.
+23 marzo 1979106.
 Art. 287
 
 Requisiti degli agenti infiltrati
@@ -6271,10 +6258,43 @@ Requisiti degli agenti infiltrati
 1 Possono essere impiegati quali agenti infiltrati:
 
 a.
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+
+88
 
 i membri di un corpo di polizia svizzero o straniero;
+Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
+autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+RS 142.20
+RS 211.221.31
+Nuovo testo giusta il n. II della LF del 16 mar. 2012, in vigore dal 1° feb 2013
+(RU 2013 295; FF 2011 5323).
+RS 514.51
+RS 732.1
+Correzione della CdR dell’AF del 19 set. 2011, pubblicata il 4 ott. 2011 (RU 2011 4487).
+RS 812.121
+RS 946.202
+Introdotto dall’art. 34 n. 2 della L del 17 giu. 2011 sulla promozione dello sport, in vigore
+dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113).
+RS 415.0
+RS 322.1
+
+Codice di procedura penale
 
 b.
+
+312.0
 
 le persone assunte a titolo provvisorio al fine di svolgere compiti di polizia,
 anche se prive di formazione professionale in materia di polizia.
@@ -6289,42 +6309,11 @@ Art. 288
 
 Identità fittizia e garanzia dell’anonimato
 
-1 La polizia assegna un’identità fittizia all’agente infiltrato.105
+1 La polizia assegna un’identità fittizia all’agente infiltrato.107
 2 Il pubblico ministero può garantire all’agente infiltrato che non rivelerà la sua vera
 
 identità nemmeno nell’ambito di un procedimento giudiziario in cui questi compaia
 come persona informata sui fatti o come testimone.
-96
-97
-98
-99
-100
-101
-102
-103
-104
-105
-
-88
-
-Nuovo testo giusta il n. II della LF del 16 mar. 2012, in vigore dal 1° feb 2013
-(RU 2013 295; FF 2011 5323).
-RS 514.51
-RS 732.1
-Correzione della CdR dell’AF del 19 set. 2011, pubblicata il 4 ott. 2011 (RU 2011 4487).
-RS 812.121
-RS 946.202
-Introdotto dall’art. 34 n. 2 della L del 17 giu. 2011 sulla promozione dello sport, in vigore
-dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113).
-RS 415.0
-RS 322.1
-Nuovo testo giusta il n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine
-in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
-
-Codice di procedura penale
-
-312.0
-
 3 Se l’agente infiltrato ha commesso un reato nel corso dell’intervento, il giudice dei
 
 provvedimenti coercitivi decide sotto quale identità si svolge il procedimento penale.
@@ -6370,7 +6359,20 @@ in volta per un periodo di sei mesi al massimo. Se è necessaria una proroga, il
 autorizzata.
 6 Se l’approvazione viene negata o non è stata chiesta, il pubblico ministero pone
 
-fine senza indugio all’intervento. Tutte le registrazioni devono essere immediatamente distrutte. Le informazioni ottenute mediante l’inchiesta mascherata non possono essere utilizzate.
+fine senza indugio all’intervento. Tutte le registrazioni devono essere immediata-
+
+107
+
+Nuovo testo giusta il n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine
+in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
+
+89
+
+312.0
+
+Procedura penale
+
+mente distrutte. Le informazioni ottenute mediante l’inchiesta mascherata non possono essere utilizzate.
 Art. 290
 
 Istruzioni prima dell’intervento
@@ -6395,11 +6397,6 @@ istruire in dettaglio e in modo continuato l’agente infiltrato sul suo interve
 b.
 
 dirigere e assistere l’agente infiltrato e valutare costantemente i rischi;
-89
-
-312.0
-
-Procedura penale
 
 c.
 
@@ -6436,13 +6433,19 @@ della transazione principale e a documentare con mezzi adeguati la sua capacità
 4 Se l’agente infiltrato oltrepassa i limiti dell’influsso che gli è consentito di esercitare, il giudice ne tiene adeguatamente conto nella commisurazione della pena per la
 persona influenzata o prescinde dalla punizione.
 
+90
+
+Codice di procedura penale
+
 Art. 294
+
+312.0
 
 Intervento in occasione del perseguimento di reati contro la legge
 sugli stupefacenti
 
 L’agente infiltrato che agisce nell’ambito di un’inchiesta mascherata approvata non
-è punibile secondo gli articoli 19 e 20–22 della legge del 3 ottobre 1951106 sugli stupefacenti.
+è punibile secondo gli articoli 19 e 20–22 della legge del 3 ottobre 1951108 sugli stupefacenti.
 Art. 295
 
 Importi necessari alla conclusione di una transazione fittizia
@@ -6458,17 +6461,7 @@ all’Ufficio federale di polizia.
 
 messo a disposizione. In caso di perdita, risponde la Confederazione o il Cantone da
 cui dipende il pubblico ministero.
-106
-
-90
-
-RS 812.121
-
-Codice di procedura penale
-
 Art. 296
-
-312.0
 
 Reperti casuali
 
@@ -6511,6 +6504,16 @@ Comunicazione
 1 Al più tardi alla chiusura della procedura preliminare il pubblico ministero comu-
 
 nica all’imputato che nei suoi confronti è stata svolta un’inchiesta mascherata.
+108
+
+RS 812.121
+
+91
+
+312.0
+
+Procedura penale
+
 2 Con il consenso del giudice dei provvedimenti coercitivi tale comunicazione può
 
 essere differita o tralasciata se:
@@ -6527,7 +6530,7 @@ b.
 interporre reclamo conformemente agli articoli 393–397. Il termine di reclamo
 decorre dalla ricezione della comunicazione.
 
-Sezione 5a:107 Indagine in incognito
+Sezione 5a:109 Indagine in incognito
 Art. 298a
 
 Definizione
@@ -6537,17 +6540,6 @@ Definizione
 nell’ambito di interventi di breve durata, tentano di fare luce su crimini e delitti
 operando in modo tale da non rendere riconoscibile la loro vera identità e funzione,
 in particolare concludendo transazioni fittizie o fingendo di volerne concludere.
-107
-
-Introdotta dal n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in
-incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
-
-91
-
-312.0
-
-Procedura penale
-
 2 Agli agenti in incognito non è assegnata alcuna identità fittizia ai sensi dell’arti-
 
 colo 285a. La loro vera identità e funzione figurano negli atti procedurali e sono rese
@@ -6581,7 +6573,19 @@ piego di persone secondo l’articolo 287 capoverso 1 lettera b è escluso.
 2 Alla funzione, ai compiti e agli obblighi degli agenti in incognito e delle persone di
 
 contatto si applicano per analogia gli articoli 291–294.
+
+109
+
+92
+
+Introdotta dal n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in
+incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
+
+Codice di procedura penale
+
 Art. 298d
+
+312.0
 
 Fine e comunicazione
 
@@ -6610,12 +6614,6 @@ pericolo l’agente in incognito.
 4 Alla
 
 comunicazione delle indagini in incognito si applica per analogia l’articolo 298 capoversi 1 e 3.
-
-92
-
-Codice di procedura penale
-
-312.0
 
 Titolo sesto: Procedura preliminare
 Capitolo 1: Disposizioni generali
@@ -6666,6 +6664,12 @@ Diritto di denuncia
 1 Ognuno ha il diritto di denunciare per scritto od oralmente un reato a un’autorità di
 
 perseguimento penale.
+93
+
+312.0
+
+Procedura penale
+
 2 Su
 
 richiesta, l’autorità di perseguimento penale comunica al denunciante se è
@@ -6688,13 +6692,6 @@ altre autorità.
 3 L’obbligo di denuncia non concerne le persone che hanno facoltà di non rispondere
 
 o di non deporre conformemente agli articoli 113 capoverso 1, 168, 169 e 180 capoverso 1.
-
-93
-
-312.0
-
-Procedura penale
-
 Art. 303
 
 Reati perseguibili a querela di parte o previa autorizzazione
@@ -6715,16 +6712,19 @@ penale delle contravvenzioni, per scritto oppure oralmente a verbale.
 2 Anche la rinuncia alla querela e il suo ritiro richiedono la forma scritta o la forma
 
 orale a verbale.
-Art. 305108
+Art. 305110
 
-Informazione della vittima e annuncio dei casi109
+Informazione della vittima e annuncio dei casi111
 
 1 Durante il primo interrogatorio la polizia e il pubblico ministero informano com-
 
 piutamente la vittima in merito ai suoi diritti e obblighi nel procedimento penale.
 2 Nella stessa occasione la polizia e il pubblico ministero informano inoltre la vit-
 
-tima in merito a:110
+tima in merito a:112
+
+110
+
 a.
 
 l’indirizzo e i compiti dei consultori per le vittime di reati;
@@ -6733,35 +6733,31 @@ b.
 
 la possibilità di chiedere diverse prestazioni dell’aiuto alle vittime;
 
+Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
+autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+111 Nuovo testo giusta il n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle
+vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
+112 Nuovo testo giusta il n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle
+vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
+
+94
+
+Codice di procedura penale
+
 c.
+
+312.0
 
 il termine per la presentazione di una domanda d’indennizzo e di riparazione
 morale;
 
-d.111 il diritto di cui all’articolo 92a CP di chiedere di essere informata sulle decisioni e i fatti relativi all’esecuzione di una pena o di una misura a carico del
+d.113 il diritto di cui all’articolo 92a CP di chiedere di essere informata sulle decisioni e i fatti relativi all’esecuzione di una pena o di una misura a carico del
 condannato.
 3 La polizia e il pubblico ministero trasmettono a un consultorio il nome e l’indirizzo
 
 della vittima se quest’ultima vi acconsente.
 4 I capoversi 1–3 si applicano per analogia ai congiunti della vittima.
 5 L’osservanza delle disposizioni del presente articolo deve essere messa a verbale.
-
-108
-
-Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
-autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-109 Nuovo testo giusta il n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle
-vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
-110 Nuovo testo giusta il n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle
-vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
-111 Introdotta dal n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle vittime di
-reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
-
-94
-
-Codice di procedura penale
-
-312.0
 
 Capitolo 2: Procedura investigativa della polizia
 Art. 306
@@ -6808,9 +6804,18 @@ atti nonché agli oggetti e ai valori patrimoniali messi al sicuro.
 4 La polizia può prescindere dalla stesura di un rapporto se:
 
 a.
+113
 
 non vi è manifestamente alcun motivo che il pubblico ministero intraprenda
 altri passi procedurali; e
+Introdotta dal n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle vittime di
+reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
+
+95
+
+312.0
+
+Procedura penale
 
 b.
 
@@ -6829,13 +6834,6 @@ conseguenze giuridiche in modo tale da poter chiudere la procedura preliminare.
 2 Se si prospetta la promozione dell’accusa o l’emanazione di un decreto d’accusa, il
 
 pubblico ministero accerta anche la situazione personale dell’imputato.
-
-95
-
-312.0
-
-Procedura penale
-
 3 In caso di promozione dell’accusa, l’istruzione deve fornire al giudice gli elementi
 
 essenziali per poter statuire sulla colpevolezza e sulla pena.
@@ -6887,6 +6885,12 @@ si giustifica di rinunciare all’azione penale per uno dei motivi di cui all’
 
 2 Per altro, la procedura è retta dalle disposizioni sull’abbandono del procedimento.
 
+96
+
+Codice di procedura penale
+
+312.0
+
 Sezione 2: Svolgimento dell’istruzione
 Art. 311
 
@@ -6899,14 +6903,7 @@ collaboratori.
 2 Il pubblico ministero può estendere l’istruzione ad altre persone o ad altri reati.
 
 L’articolo 309 capoverso 3 è applicabile.
-
-96
-
-Codice di procedura penale
-
 Art. 312
-
-312.0
 
 Conferimento di mandati alla polizia
 
@@ -6960,6 +6957,13 @@ essere prorogata di altri tre mesi, ma una volta sola.
 
 rischiano di andare perdute. Spicca un mandato di ricerca se l’autore o il suo luogo
 di soggiorno non è noto.
+
+97
+
+312.0
+
+Procedura penale
+
 4 Il pubblico ministero notifica la sospensione all’imputato, all’accusatore privato e
 
 alla vittima.
@@ -6974,12 +6978,6 @@ Riattivazione
 ne ha provocato la sospensione.
 2 La riattivazione non è impugnabile.
 
-97
-
-312.0
-
-Procedura penale
-
 Sezione 3: Conciliazione
 Art. 316
 1 Se il procedimento concerne reati perseguibili a querela di parte, il pubblico mini-
@@ -6988,7 +6986,7 @@ stero può convocare il querelante e l’imputato a un’udienza di conciliazion
 mancata comparizione del querelante vale quale ritiro della querela.
 2 Se entra in considerazione un’impunità a seguito di riparazione secondo l’arti-
 
-colo 53 CP112, il pubblico ministero convoca il danneggiato e l’imputato a
+colo 53 CP114, il pubblico ministero convoca il danneggiato e l’imputato a
 un’udienza allo scopo di ottenere la riparazione.
 3 L’avvenuta conciliazione è messa a verbale e l’accordo è firmato dagli interessati.
 
@@ -7015,16 +7013,7 @@ d’accusa o notifica per scritto alle parti con domicilio noto l’imminente ch
 dell’istruzione, comunicando loro se intende promuovere l’accusa o abbandonare il
 procedimento. Nel contempo, impartisce alle parti un termine per presentare istanze
 probatorie.
-2 Il pubblico ministero può respingere un’istanza probatoria soltanto se volta a far
-
-raccogliere prove concernenti fatti irrilevanti, manifesti, noti all’autorità penale o già
-comprovati sotto il profilo giuridico. La decisione è emessa per scritto e succintamente motivata. Le istanze probatorie respinte possono essere riproposte durante la
-procedura dibattimentale.
-3 Le comunicazioni di cui al capoverso 1 e le decisioni di cui al capoverso 2 non
-
-sono impugnabili.
-
-112
+114
 
 98
 
@@ -7033,6 +7022,15 @@ RS 311.0
 Codice di procedura penale
 
 312.0
+
+2 Il pubblico ministero può respingere un’istanza probatoria soltanto se volta a far
+
+raccogliere prove concernenti fatti irrilevanti, manifesti, noti all’autorità penale o già
+comprovati sotto il profilo giuridico. La decisione è emessa per scritto e succintamente motivata. Le istanze probatorie respinte possono essere riproposte durante la
+procedura dibattimentale.
+3 Le comunicazioni di cui al capoverso 1 e le decisioni di cui al capoverso 2 non
+
+sono impugnabili.
 
 Capitolo 4: Abbandono del procedimento e promozione dell’accusa
 Sezione 1: Abbandono del procedimento
@@ -7092,6 +7090,13 @@ privato può proporle al foro civile non appena il decreto è passato in giudica
 4 Un decreto di abbandono passato in giudicato equivale a una decisione finale asso-
 
 lutoria.
+
+99
+
+312.0
+
+Procedura penale
+
 Art. 321
 
 Notificazione
@@ -7113,12 +7118,6 @@ agli altri partecipanti al procedimento direttamente interessati dal decreto;
 d.
 
 alle eventuali altre autorità designate dal Cantone, se hanno diritto di interporre reclamo.
-
-99
-
-312.0
-
-Procedura penale
 
 2 È fatta salva la rinuncia esplicita da parte di un partecipante al procedimento.
 3 Per altro sono applicabili per analogia gli articoli 84–88.
@@ -7178,6 +7177,10 @@ b.
 
 il pubblico ministero che sostiene l’accusa;
 
+100
+
+Codice di procedura penale
+
 c.
 
 il giudice cui è indirizzato;
@@ -7185,6 +7188,8 @@ il giudice cui è indirizzato;
 d.
 
 l’imputato e il suo difensore;
+
+312.0
 
 e.
 
@@ -7198,12 +7203,6 @@ specificando dove, quando, come e con quali effetti sono stati commessi;
 g.
 
 le fattispecie penali che il pubblico ministero ritiene adempiute, con indicazione delle disposizioni di legge applicabili.
-
-100
-
-Codice di procedura penale
-
-312.0
 
 2 Il pubblico ministero può presentare un atto d’accusa alternativo o, per il caso in
 
@@ -7281,6 +7280,12 @@ al giudice competente, unitamente agli atti e agli oggetti e valori patrimoniali
 fica una copia dell’atto d’accusa, unitamente alla sua richiesta, anche al giudice dei
 provvedimenti coercitivi.
 
+101
+
+312.0
+
+Procedura penale
+
 Titolo settimo: Procedura dibattimentale di primo grado
 Capitolo 1:
 Pendenza della causa, preparazione del dibattimento e disposizioni
@@ -7290,13 +7295,6 @@ Art. 328
 Pendenza della causa
 
 1 La causa è pendente dinanzi al giudice dal deposito dell’atto d’accusa.
-
-101
-
-312.0
-
-Procedura penale
-
 2 Con la pendenza della causa i poteri concernenti il procedimento passano al giu-
 
 dice.
@@ -7351,6 +7349,13 @@ Indizione del dibattimento
 
 Comunica alle parti in quale composizione si riunirà l’autorità giudicante e quali
 prove dovranno essere assunte.
+
+102
+
+Codice di procedura penale
+
+312.0
+
 2 Chi dirige il procedimento impartisce nel contempo alle parti un termine per pre-
 
 sentare e motivare istanze probatorie; le rende attente alle spese e indennità che
@@ -7362,12 +7367,6 @@ istanze respinte possono tuttavia essere riproposte in sede di dibattimento.
 
 comparire le parti, nonché i testimoni, le persone informate sui fatti e i periti che
 devono essere interrogati.
-102
-
-Codice di procedura penale
-
-312.0
-
 5 Chi dirige il procedimento decide definitivamente sulle istanze di rinvio pervenute
 
 prima dell’inizio del dibattimento.
@@ -7415,13 +7414,13 @@ Rimessione della causa
 eccede la sua competenza, il giudice presso cui è pendente il procedimento rimette la
 causa, al più tardi dopo la chiusura delle arringhe, al giudice competente. Questi
 svolge una propria procedura probatoria.
-2 La decisione di rimessione della causa non è impugnabile.
-
 103
 
 312.0
 
 Procedura penale
+
+2 La decisione di rimessione della causa non è impugnabile.
 
 Capitolo 2: Svolgimento del dibattimento
 Sezione 1: Autorità giudicante e partecipanti al procedimento
@@ -7482,9 +7481,6 @@ nell’atto d’accusa né dalle richieste ivi contenute.
 3 Se chiede una pena detentiva superiore a un anno o una misura privativa della
 
 libertà, il pubblico ministero sostiene personalmente l’accusa al dibattimento.
-4 Se lo ritiene necessario, chi dirige il procedimento può obbligare il pubblico mini-
-
-stero a sostenere personalmente l’accusa anche in altri casi.
 
 104
 
@@ -7492,6 +7488,9 @@ Codice di procedura penale
 
 312.0
 
+4 Se lo ritiene necessario, chi dirige il procedimento può obbligare il pubblico mini-
+
+stero a sostenere personalmente l’accusa anche in altri casi.
 5 Se il pubblico ministero non compare personalmente pur essendovi tenuto, il dibat-
 
 timento è rinviato.
@@ -7564,16 +7563,17 @@ b.
 
 l’accusa non può più essere ritirata né, fatto salvo l’articolo 333, modificata;
 
-c.
-
-le parti la cui presenza è obbligatoria possono abbandonare il luogo del
-dibattimento soltanto con il consenso del giudice; se una parte abbandona
-tale luogo senza il consenso del giudice, il dibattimento prosegue comunque.
 105
 
 312.0
 
 Procedura penale
+
+c.
+
+le parti la cui presenza è obbligatoria possono abbandonare il luogo del
+dibattimento soltanto con il consenso del giudice; se una parte abbandona
+tale luogo senza il consenso del giudice, il dibattimento prosegue comunque.
 
 2 Trattate le eventuali questioni pregiudiziali, chi dirige il procedimento comunica le
 
@@ -7629,18 +7629,18 @@ Assunzione delle prove
 2 Provvede altresì a riassumere le prove che non sono state assunte regolarmente
 
 nella procedura preliminare.
-3 Provvede anche a riassumere le prove che sono state assunte regolarmente nella
-
-procedura preliminare laddove la conoscenza diretta dei mezzi di prova appaia
-necessaria per la pronuncia della sentenza.
 
 106
 
 Codice di procedura penale
 
-Art. 344
-
 312.0
+
+3 Provvede anche a riassumere le prove che sono state assunte regolarmente nella
+
+procedura preliminare laddove la conoscenza diretta dei mezzi di prova appaia
+necessaria per la pronuncia della sentenza.
+Art. 344
 
 Apprezzamento giuridico divergente
 
@@ -7673,7 +7673,7 @@ accusatore privato;
 c.
 
 terzi colpiti dalla confisca di oggetti pericolosi o valori patrimoniali (art. 69–
-73 CP113);
+73 CP115);
 
 d.
 
@@ -7696,13 +7696,7 @@ Deliberazione della sentenza
 1 Chiuso il contraddittorio, il giudice delibera in camera di consiglio.
 2 Il cancelliere partecipa alla deliberazione con voto consultivo.
 
-Art. 349
-
-Complementi di prova
-
-Se il caso non è ancora maturo per la pronuncia di merito, il giudice decide di completare le prove e di riaprire il dibattimento.
-
-113
+115
 
 RS 311.0
 
@@ -7712,6 +7706,11 @@ RS 311.0
 
 Procedura penale
 
+Art. 349
+
+Complementi di prova
+
+Se il caso non è ancora maturo per la pronuncia di merito, il giudice decide di completare le prove e di riaprire il dibattimento.
 Art. 350
 
 Carattere vincolante dell’accusa, elementi alla base della sentenza
@@ -7766,28 +7765,20 @@ d.
 
 una pena detentiva non superiore a sei mesi.
 
+108
+
+Codice di procedura penale
+
+312.0
+
 2 Ciascuna delle pene di cui al capoverso 1 può essere cumulata con una misura di
 
-cui agli articoli 66 e 67e–73 CP114.115
+cui agli articoli 66 e 67e–73 CP116.117
 3 Le pene di cui al capoverso 1 lettere b–d possono essere cumulate sempre che non
 
 risulti una pena detentiva complessiva superiore a sei mesi. Il cumulo con la multa è
 sempre possibile.
-114
-115
-
-108
-
-RS 311.0
-Nuovo testo giusta il n. 1 dell’all. alla LF del 13 dic. 2013 sull’interdizione di esercitare
-unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal
-1° gen. 2015 (RU 2014 2055; FF 2012 7765).
-
-Codice di procedura penale
-
 Art. 353
-
-312.0
 
 Contenuto e notificazione del decreto d’accusa
 
@@ -7864,6 +7855,21 @@ c.
 il pubblico ministero superiore o generale della Confederazione e del Cantone nel rispettivo procedimento federale o cantonale.
 
 2 Ad eccezione di quella dell’imputato, l’opposizione va motivata.
+
+116
+117
+
+RS 311.0
+Nuovo testo giusta il n. 5 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121
+cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott.
+2016 (RU 2016 2329; FF 2013 5163).
+
+109
+
+312.0
+
+Procedura penale
+
 3 Se non vi è valida opposizione, il decreto d’accusa diviene sentenza passata in giu-
 
 dicato.
@@ -7877,13 +7883,6 @@ giudizio sull’opposizione medesima.
 2 Se, pur essendo stato citato a un interrogatorio, l’opponente ingiustificatamente
 
 non compare, l’opposizione è considerata ritirata.
-
-109
-
-312.0
-
-Procedura penale
-
 3 Assunte le prove, il pubblico ministero decide se:
 
 a.
@@ -7933,18 +7932,19 @@ Art. 357
 
 venzioni dispongono dei poteri del pubblico ministero.
 2 La procedura è retta per analogia dalle disposizioni concernenti il decreto d’accusa.
-3 Se la fattispecie contravvenzionale non è realizzata, l’autorità penale delle contrav-
-
-venzioni abbandona il procedimento con un decreto succintamente motivato.
-4 Qualora ritenga che i fatti da giudicare siano punibili come crimini o delitti, l’auto-
-
-rità penale delle contravvenzioni rimette il caso al pubblico ministero.
 
 110
 
 Codice di procedura penale
 
 312.0
+
+3 Se la fattispecie contravvenzionale non è realizzata, l’autorità penale delle contrav-
+
+venzioni abbandona il procedimento con un decreto succintamente motivato.
+4 Qualora ritenga che i fatti da giudicare siano punibili come crimini o delitti, l’auto-
+
+rità penale delle contravvenzioni rimette il caso al pubblico ministero.
 
 Capitolo 2: Procedura abbreviata
 Art. 358
@@ -8015,12 +8015,6 @@ devono dichiarare se accettano o meno l’atto d’accusa. L’accettazione è i
 3 Se, entro il termine, l’accusatore privato non dichiara per scritto di non accettare
 
 l’atto d’accusa, il suo silenzio vale accettazione.
-4 Se l’atto d’accusa è accettato dalle parti, il pubblico ministero lo trasmette con il
-
-fascicolo al tribunale di primo grado.
-5 Se una parte non accetta l’atto d’accusa, il pubblico ministero svolge una proce-
-
-dura preliminare ordinaria.
 
 111
 
@@ -8028,6 +8022,12 @@ dura preliminare ordinaria.
 
 Procedura penale
 
+4 Se l’atto d’accusa è accettato dalle parti, il pubblico ministero lo trasmette con il
+
+fascicolo al tribunale di primo grado.
+5 Se una parte non accetta l’atto d’accusa, il pubblico ministero svolge una proce-
+
+dura preliminare ordinaria.
 Art. 361
 
 Dibattimento
@@ -8081,6 +8081,12 @@ successiva procedura ordinaria.
 con rito abbreviato potrà far valere soltanto di non aver accettato l’atto d’accusa o
 che la sentenza non corrisponde allo stesso.
 
+112
+
+Codice di procedura penale
+
+312.0
+
 Capitolo 3:
 Procedura in caso di decisioni giudiziarie indipendenti successive
 Art. 363
@@ -8095,12 +8101,6 @@ successive demandate a un’autorità giudiziaria.
 
 ciato rispettivamente in procedura di decreto d’accusa o in procedura di decreto
 penale emanano anche le decisioni successive.
-112
-
-Codice di procedura penale
-
-312.0
-
 3 La Confederazione e i Cantoni determinano le autorità competenti per le decisioni
 successive che non spettano al giudice.
 
@@ -8141,6 +8141,13 @@ Presupposti
 giudice fissa una nuova udienza e lo cita a comparire o ne dispone l’accompagnamento coattivo. Assume comunque le prove indifferibili.
 2 Se l’imputato non si presenta al nuovo dibattimento o non può esservi tradotto, il
 dibattimento può iniziare in sua assenza. Il giudice può anche sospendere il procedimento.
+
+113
+
+312.0
+
+Procedura penale
+
 3 Qualora l’imputato si sia posto egli stesso nella situazione di incapacità dibattimen-
 
 tale oppure rifiuti di essere tradotto dal carcere al dibattimento, il giudice può svolgere immediatamente una procedura contumaciale.
@@ -8156,12 +8163,7 @@ b.
 la situazione probatoria consente la pronuncia di una sentenza anche in
 assenza dell’imputato.
 
-113
-
-312.0
 Art. 367
-
-Procedura penale
 
 Svolgimento e decisione
 
@@ -8209,6 +8211,12 @@ concedere l’effetto sospensivo e in merito alla carcerazione di sicurezza.
 
 il condannato ingiustificatamente non compare nemmeno al nuovo dibattimento, la condanna in contumacia permane.
 
+114
+
+Codice di procedura penale
+
+312.0
+
 5 L’istanza di nuovo giudizio può essere ritirata sino alla chiusura delle udienze
 
 dibattimentali, con spese e indennità a carico dell’instante.
@@ -8222,14 +8230,7 @@ rimedi giuridici usuali.
 2 Quando la nuova sentenza passa in giudicato, la sentenza contumaciale, i rimedi
 
 giuridici interposti e le decisioni già emesse nella procedura di ricorso decadono.
-
-114
-
-Codice di procedura penale
-
 Art. 371
-
-312.0
 
 Rapporto con l’appello
 
@@ -8247,7 +8248,7 @@ Art. 372
 
 Presupposti e competenza
 
-1 Se la prestazione di una cauzione preventiva secondo l’articolo 66 CP116 non può
+1 Se la prestazione di una cauzione preventiva secondo l’articolo 66 CP118 non può
 
 essere ordinata nell’ambito del procedimento penale contro l’imputato, è avviata una
 procedura indipendente.
@@ -8264,22 +8265,14 @@ Procedura
 1 Il pubblico ministero interroga le persone coinvolte e trasmette in seguito gli atti al
 
 giudice dei provvedimenti coercitivi. Questi ordina le misure di cui all’articolo 66
-CP117. Se è disposta la carcerazione l’interessato può interporre reclamo presso la
+CP119. Se è disposta la carcerazione l’interessato può interporre reclamo presso la
 giurisdizione di reclamo.
 2 Il minacciato dispone degli stessi diritti dell’accusatore privato. In casi motivati,
 
 può essere obbligato a prestare una cauzione per le spese procedurali e le indennità.
-3 Chi ha proferito la minaccia dispone dei diritti spettanti all’imputato.
-4 Se la cauzione è devoluta allo Stato secondo l’articolo 66 capoverso 3 CP, se ne
 
-dispone conformemente all’articolo 240.
-5 Se una persona costituisce una minaccia di pericolo immediato, il pubblico mini-
-
-stero può disporne la carcerazione provvisoria o adottare altre misure protettive. Il
-pubblico ministero la deferisce senza indugio al competente giudice dei provvedimenti coercitivi; questi decide sulla carcerazione.
-
-116
-117
+118
+119
 
 RS 311.0
 RS 311.0
@@ -8290,6 +8283,15 @@ RS 311.0
 
 Procedura penale
 
+3 Chi ha proferito la minaccia dispone dei diritti spettanti all’imputato.
+4 Se la cauzione è devoluta allo Stato secondo l’articolo 66 capoverso 3 CP, se ne
+
+dispone conformemente all’articolo 240.
+5 Se una persona costituisce una minaccia di pericolo immediato, il pubblico mini-
+
+stero può disporne la carcerazione provvisoria o adottare altre misure protettive. Il
+pubblico ministero la deferisce senza indugio al competente giudice dei provvedimenti coercitivi; questi decide sulla carcerazione.
+
 Sezione 2: Procedura applicabile agli imputati penalmente incapaci
 Art. 374
 
@@ -8297,10 +8299,10 @@ Presupposti e procedura
 
 1 Se lʼimputato non è penalmente imputabile e se lʼapplicazione degli articoli 19
 
-capoverso 4 o 263 CP118 non entra in considerazione, il pubblico ministero propone
+capoverso 4 o 263 CP120 non entra in considerazione, il pubblico ministero propone
 per scritto al tribunale di primo grado una misura di cui agli articoli 59–61, 63, 64,
 67, 67b o 67e CP, senza prima abbandonare il procedimento per incapacità penale
-dellʼimputato.119
+dellʼimputato.121
 2 In considerazione dello stato di salute dell’imputato o ai fini della protezione della
 
 sua personalità, il tribunale di primo grado può:
@@ -8334,15 +8336,8 @@ tenza.
 stato di incapacità penale, il giudice respinge la proposta del pubblico ministero.
 Quando questa decisione passa in giudicato, la procedura preliminare contro l’imputato riprende.
 
-Sezione 3: Procedura indipendente di confisca
-Art. 376
-
-Presupposti
-
-Si svolge una procedura indipendente di confisca quando occorre decidere sulla confisca di oggetti o di valori patrimoniali al di fuori di un procedimento penale.
-
-118
-119
+120
+121
 
 116
 
@@ -8353,9 +8348,15 @@ unʼattività e sul divieto di avere contatti e di accedere ad aree determinate,
 
 Codice di procedura penale
 
-Art. 377
-
 312.0
+
+Sezione 3: Procedura indipendente di confisca
+Art. 376
+
+Presupposti
+
+Si svolge una procedura indipendente di confisca quando occorre decidere sulla confisca di oggetti o di valori patrimoniali al di fuori di un procedimento penale.
+Art. 377
 
 Procedura
 
@@ -8402,6 +8403,13 @@ dannato.
 2 Se prevedono un pubblico ministero generale e un pubblico ministero superiore, la
 
 Confederazione o i Cantoni determinano quale dei due è legittimato a ricorrere.
+
+117
+
+312.0
+
+Procedura penale
+
 3 La Confederazione e i Cantoni designano le autorità legittimate a ricorrere nell’am-
 
 bito della procedura penale in materia di contravvenzioni.
@@ -8412,12 +8420,6 @@ a.
 
 il diritto federale prevede che la decisione debba essergli comunicata o
 essere comunicata a un’altra autorità federale;
-
-117
-
-312.0
-
-Procedura penale
 
 b.
 
@@ -8438,7 +8440,7 @@ privato non può impugnare una decisione riguardo alla sanzione
 inflitta.
 3 Alla morte dell’imputato, del condannato o dell’accusatore privato, i congiunti giu-
 
-sta l’articolo 110 capoverso 1 CP120 sono legittimati, nell’ordine di successibilità, a
+sta l’articolo 110 capoverso 1 CP122 sono legittimati, nell’ordine di successibilità, a
 interporre ricorso o a continuare la procedura di ricorso già avviata dal defunto, purché siano lesi nei loro interessi giuridicamente protetti.
 Art. 383
 
@@ -8484,7 +8486,17 @@ b.
 
 i motivi a sostegno di una diversa decisione;
 
+122
+
+118
+
+RS 311.0
+
+Codice di procedura penale
+
 c.
+
+312.0
 
 i mezzi di prova che invoca.
 
@@ -8494,17 +8506,8 @@ mittente perché ne sani i difetti entro un breve termine suppletorio. Se l’at
 ricorso non soddisfa i requisiti neppure dopo lo scadere del termine suppletorio, la
 giurisdizione di ricorso non entra nel merito.
 3 L’errata designazione di un ricorso non ne inficia la validità.
-120
-
-118
-
-RS 311.0
-
-Codice di procedura penale
 
 Art. 386
-
-312.0
 
 Rinuncia e ritiro
 
@@ -8573,6 +8576,11 @@ sono state incomplete;
 c.
 
 i relativi atti appaiono inattendibili.
+119
+
+312.0
+
+Procedura penale
 
 3 D’ufficio o ad istanza di parte, la giurisdizione di ricorso assume le necessarie pro-
 
@@ -8584,13 +8592,6 @@ Procedura scritta
 1 Chi intende interporre un ricorso per il quale il presente Codice prescrive la proce-
 
 dura scritta deve presentare un atto di ricorso.
-
-119
-
-312.0
-
-Procedura penale
-
 2 Se il ricorso non è manifestamente inammissibile o infondato, chi dirige il proce-
 
 dimento invita le altre parti e la giurisdizione inferiore a presentare le loro osservazioni. La procedura di ricorso prosegue anche se l’atto di ricorso non può essere
@@ -8644,6 +8645,12 @@ i considerandi sono applicabili anche alle altre persone coinvolte.
 
 condannati che non hanno ricorso, il pubblico ministero e l’accusatore privato.
 
+120
+
+Codice di procedura penale
+
+312.0
+
 Capitolo 2: Reclamo
 Art. 393
 
@@ -8661,13 +8668,7 @@ b.
 i decreti e le ordinanze, nonché gli atti procedurali dei tribunali di primo
 grado; sono eccettuate le decisioni ordinatorie;
 
-120
-
-Codice di procedura penale
-
 c.
-
-312.0
 
 le decisioni del giudice dei provvedimenti coercitivi, nei casi previsti dal
 presente Codice.
@@ -8731,6 +8732,13 @@ Art. 397
 Procedura e decisione
 
 1 Il reclamo è esaminato nell’ambito di una procedura scritta.
+
+121
+
+312.0
+
+Procedura penale
+
 2 Se accoglie il reclamo, la giurisdizione di reclamo emana una nuova decisione o
 
 annulla la decisione impugnata, rinviandola alla giurisdizione inferiore perché statuisca nuovamente.
@@ -8739,12 +8747,6 @@ annulla la decisione impugnata, rinviandola alla giurisdizione inferiore perché
 può impartire al pubblico ministero o all’autorità penale delle contravvenzioni istruzioni circa il seguito della procedura.
 4 Se accerta che vi è stata denegata o ritardata giustizia, la giurisdizione di reclamo
 può impartire istruzioni all’autorità interessata, fissandole termini per sanare la situazione.
-
-121
-
-312.0
-
-Procedura penale
 
 Capitolo 3: Appello
 Sezione 1: Disposizioni generali
@@ -8795,6 +8797,10 @@ annuncio, unitamente agli atti, al tribunale d’appello.
 
 d’appello al tribunale d’appello entro 20 giorni dalla notificazione della sentenza
 motivata. Nella dichiarazione precisa:
+122
+
+Codice di procedura penale
+
 a.
 
 se intende impugnare l’intera sentenza o soltanto sue parti;
@@ -8806,6 +8812,8 @@ in che modo domanda sia modificata la sentenza di primo grado; e
 c.
 
 le sue istanze probatorie.
+
+312.0
 
 4 Chi impugna soltanto parti della sentenza deve precisare nella dichiarazione d’ap-
 
@@ -8821,12 +8829,6 @@ la commisurazione della pena;
 c.
 
 le misure ordinate;
-
-122
-
-Codice di procedura penale
-
-312.0
 
 d.
 
@@ -8882,6 +8884,12 @@ Effetti dell’appello
 
 L’appello ha effetto sospensivo riguardo ai punti impugnati della sentenza.
 
+123
+
+312.0
+
+Procedura penale
+
 Sezione 2: Procedura
 Art. 403
 
@@ -8903,13 +8911,6 @@ c.
 non sono dati i presupposti processuali o vi sono impedimenti a procedere.
 
 2 Il tribunale d’appello offre alle parti l’opportunità di pronunciarsi.
-
-123
-
-312.0
-
-Procedura penale
-
 3 Se non entra nel merito dell’appello, il tribunale ne dà comunicazione alle parti con
 
 decisione motivata.
@@ -8964,6 +8965,12 @@ b.
 
 sono impugnati soltanto i punti della sentenza relativi agli aspetti civili;
 
+124
+
+Codice di procedura penale
+
+312.0
+
 c.
 
 la sentenza di primo grado concerne unicamente contravvenzioni e nell’appello non si chiede una condanna per un crimine o un delitto;
@@ -8975,7 +8982,7 @@ riparazione del torto morale;
 
 e.
 
-sono impugnate soltanto misure ai sensi degli articoli 66–73 CP121.
+sono impugnate soltanto misure ai sensi degli articoli 66–73 CP123.
 
 2 Con il consenso delle parti, chi dirige il procedimento può inoltre ordinare una pro-
 
@@ -8987,16 +8994,6 @@ la presenza dell’imputato non è necessaria;
 b.
 
 l’appello è stato interposto contro la sentenza di un giudice unico.
-
-121
-
-124
-
-RS 311.0
-
-Codice di procedura penale
-
-312.0
 
 3 Chi dirige il procedimento impartisce all’appellante un termine per la presenta-
 
@@ -9044,6 +9041,17 @@ Annullamento e rinvio
 1 Se il procedimento di primo grado presenta vizi importanti che non possono essere
 
 sanati in sede di appello, il tribunale d’appello annulla la sentenza impugnata e rinvia la causa al tribunale di primo grado perché svolga un nuovo dibattimento e pronunci una nuova sentenza.
+
+123
+
+RS 311.0
+
+125
+
+312.0
+
+Procedura penale
+
 2 Il tribunale d’appello stabilisce quali atti procedurali il tribunale di primo grado
 
 deve ripetere o integrare.
@@ -9060,13 +9068,6 @@ Ammissibilità e motivi di revisione
 
 una decisione giudiziaria successiva o da una decisione emanata nella procedura
 indipendente in materia di misure può chiederne la revisione se:
-
-125
-
-312.0
-
-Procedura penale
-
 a.
 
 sono dati nuovi fatti o nuovi mezzi di prova anteriori alla decisione e tali da
@@ -9085,7 +9086,7 @@ sull’esito del procedimento di cui si chiede la revisione; a tal fine non è
 necessario che l’imputato sia stato condannato; se il procedimento penale
 non può aver luogo, la prova può essere addotta in altro modo.
 
-2 La revisione per violazione della Convenzione europea del 4 novembre 1950122 per la
+2 La revisione per violazione della Convenzione europea del 4 novembre 1950124 per la
 salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) può essere
 chiesta se:
 
@@ -9118,6 +9119,16 @@ pello. L’istanza deve indicare e comprovare i motivi di revisione invocati.
 2 Le istanze di cui all’articolo 410 capoversi 1 lettera b e 2 vanno presentate entro
 
 90 giorni da quando l’interessato è venuto a conoscenza della decisione in questione.
+124
+
+126
+
+RS 0.101
+
+Codice di procedura penale
+
+312.0
+
 Negli altri casi, le istanze di revisione non sono subordinate al rispetto di alcun termine.
 Art. 412
 
@@ -9132,17 +9143,6 @@ infondata oppure è già stata presentata invocando gli stessi motivi e respinta
 3 Negli altri casi, il tribunale invita le parti e la giurisdizione inferiore a presentare
 
 per scritto le loro osservazioni.
-
-122
-
-126
-
-RS 0.101
-
-Codice di procedura penale
-
-312.0
-
 4 Il tribunale dispone i necessari complementi di prova e degli atti, nonché i provve-
 
 dimenti cautelari del caso, in quanto non siano di competenza di chi dirige il procedimento secondo l’articolo 388.
@@ -9192,16 +9192,16 @@ dall’imputato vengono computate.
 2 Se è pronunciata l’assoluzione, inflitta una pena più mite o abbandonato il proce-
 
 dimento, all’imputato è rimborsata la parte non dovuta delle multe o pene pecuniarie
-già pagate. Le pretese dell’imputato di indennizzo o di riparazione del torto morale
-sono rette dall’articolo 436 capoverso 4.
-3 Se l’assoluzione si sostituisce a una condanna, l’imputato o, se questi è deceduto, i
-suoi congiunti possono chiedere la pubblicazione della nuova decisione.
-
 127
 
 312.0
 
 Procedura penale
+
+già pagate. Le pretese dell’imputato di indennizzo o di riparazione del torto morale
+sono rette dall’articolo 436 capoverso 4.
+3 Se l’assoluzione si sostituisce a una condanna, l’imputato o, se questi è deceduto, i
+suoi congiunti possono chiedere la pubblicazione della nuova decisione.
 
 Titolo decimo:
 Spese procedurali, indennità e riparazione del torto morale
@@ -9255,7 +9255,13 @@ c.
 
 hanno provocato una decisione annullata in procedura di revisione.
 
+128
+
+Codice di procedura penale
+
 Art. 421
+
+312.0
 
 Decisione sulle spese
 
@@ -9266,13 +9272,7 @@ di spese.
 
 a.
 
-128
-
 decisioni incidentali;
-
-Codice di procedura penale
-
-312.0
 
 b.
 
@@ -9320,7 +9320,7 @@ Principi
 
 condotto il procedimento; sono fatte salve disposizioni derogatorie del presente
 Codice.
-2 e 3 …123
+2 e 3 …125
 
 Art. 424
 
@@ -9332,6 +9332,18 @@ fissano gli emolumenti.
 2 Per i casi semplici, possono prevedere emolumenti forfettari che coprano anche i
 
 disborsi.
+
+125
+
+Abrogati dal n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
+penali, con effetto dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+
+129
+
+312.0
+
+Procedura penale
+
 Art. 425
 
 Sospensione e condono
@@ -9347,17 +9359,6 @@ indipendente in materia di misure
 1 In caso di condanna, l’imputato sostiene le spese procedurali. Sono eccettuate le
 
 sue spese per la difesa d’ufficio; è fatto salvo l’articolo 135 capoverso 4.
-123
-
-Abrogati dal n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
-penali, con effetto dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-
-129
-
-312.0
-
-Procedura penale
-
 2 In caso di abbandono del procedimento o di assoluzione, le spese procedurali pos-
 
 sono essere addossate in tutto o in parte all’imputato se, in modo illecito e colpevole,
@@ -9416,6 +9417,13 @@ l’imputato non è tenuto a rifondere le spese giusta l’articolo 426 capovers
 
 blico ministero, le spese procedurali sono di norma a carico della Confederazione o
 del Cantone.
+
+130
+
+Codice di procedura penale
+
+312.0
+
 4 L’accordo tra il querelante e l’imputato in merito all’assunzione delle spese in caso
 
 di ritiro della querela necessita dell’approvazione dell’autorità che dispone l’abbandono. Esso non deve danneggiare la Confederazione o il Cantone.
@@ -9429,12 +9437,6 @@ gono o soccombono nella causa. È ritenuta soccombente anche la parte che ha rit
 2 Se una parte ricorrente ottiene una decisione a lei più favorevole, le spese della
 
 procedura di impugnazione possono esserle addossate se:
-130
-
-Codice di procedura penale
-
-312.0
-
 a.
 
 i presupposti della prevalenza nella causa sono stati creati soltanto nell’ambito della procedura di ricorso; o
@@ -9481,6 +9483,13 @@ interessi personali, segnatamente in caso di privazione della libertà.
 2 L’autorità penale esamina d’ufficio le pretese dell’imputato. Può invitare l’impu-
 
 tato a quantificarle e comprovarle.
+
+131
+
+312.0
+
+Procedura penale
+
 Art. 430
 
 Riduzione e rifiuto dell’indennizzo e della riparazione del torto
@@ -9500,12 +9509,6 @@ l’accusatore privato è tenuto a indennizzare l’imputato; o
 c.
 
 le spese dell’imputato sono di esigua entità.
-
-131
-
-312.0
-
-Procedura penale
 
 2 Nella procedura di ricorso, l’indennizzo e la riparazione del torto morale possono
 
@@ -9547,6 +9550,12 @@ la di parte, il querelante, qualora per condotta temeraria o negligenza grave ab
 causato l’apertura del procedimento o ne abbia intralciato lo svolgimento, o l’accusatore privato possono essere tenuti a rimborsargli le spese sostenute ai fini di un
 adeguato esercizio dei suoi diritti procedurali.
 
+132
+
+Codice di procedura penale
+
+312.0
+
 Sezione 2: Accusatore privato e terzi
 Art. 433
 
@@ -9568,14 +9577,7 @@ l’imputato è tenuto a rifondere le spese secondo l’articolo 426 capoverso 2
 
 cando e comprovando le proprie pretese. Se l’accusatore privato non ottempera a
 tale obbligo, l’autorità penale non entra nel merito dell’istanza.
-
-132
-
-Codice di procedura penale
-
 Art. 434
-
-312.0
 
 Terzi
 
@@ -9615,6 +9617,11 @@ ricorso e in relazione con la parte annullata del procedimento di primo grado.
 a una congrua indennità per le spese sostenute nella procedura di revisione. Ha inoltre diritto a una riparazione del torto morale e a un’indennità per la privazione della
 libertà ingiustamente subita, eccetto che la stessa possa essere computata nelle
 sanzioni inflitte per altri reati.
+133
+
+312.0
+
+Procedura penale
 
 Titolo undicesimo: Giudicato ed esecuzione delle decisioni penali
 Capitolo 1: Giudicato
@@ -9638,13 +9645,6 @@ c.
 la giurisdizione di ricorso non entra nel merito del ricorso o lo respinge.
 
 2 Il giudicato retroagisce al giorno in cui la decisione è stata emanata.
-
-133
-
-312.0
-
-Procedura penale
-
 3 Le decisioni contro le quali non è dato alcun ricorso giusta il presente Codice pas-
 
 sano in giudicato allorché sono prese.
@@ -9671,7 +9671,7 @@ Esecuzione delle pene e delle misure
 1 La Confederazione e i Cantoni designano le autorità competenti per l’esecuzione
 
 delle pene e delle misure e stabiliscono la relativa procedura; sono fatte salve le
-norme speciali previste nel presente Codice e nel CP124.
+norme speciali previste nel presente Codice e nel CP126.
 2 L’autorità d’esecuzione emette un ordine d’esecuzione.
 3 Le pene detentive e misure privative della libertà pronunciate con decisione passata
 
@@ -9687,6 +9687,16 @@ se il pubblico è seriamente esposto a pericolo; o
 c.
 
 se lo scopo della misura non può essere conseguito altrimenti.
+
+126
+
+134
+
+RS 311.0
+
+Codice di procedura penale
+
+312.0
 
 4 Per attuare l’ordine d’esecuzione, l’autorità d’esecuzione può far arrestare il con-
 
@@ -9711,17 +9721,8 @@ ha emesso il decreto d’accusa.
 
 3 Il giudice decide definitivamente se il condannato debba restare in carcerazione di
 sicurezza sino all’inizio della pena o della misura.
-124
-
-134
-
-RS 311.0
-
-Codice di procedura penale
 
 Art. 441
-
-312.0
 
 Prescrizione della pena
 
@@ -9742,7 +9743,7 @@ prestazioni finanziarie
 1 Le spese procedurali, le pene pecuniarie, le multe e le altre prestazioni finanziarie
 
 da fornire nell’ambito del procedimento penale sono riscosse conformemente alle
-disposizioni della legge federale dell’11 aprile 1889125 sull’esecuzione e sul fallimento.
+disposizioni della legge federale dell’11 aprile 1889127 sull’esecuzione e sul fallimento.
 2 Le pretese per spese procedurali si prescrivono in dieci anni a decorrere dal giudi-
 
 cato della decisione sulle spese. L’interesse moratorio è del 5 per cento.
@@ -9752,30 +9753,28 @@ delle prestazioni finanziarie.
 4 Le autorità penali possono compensare le loro pretese per spese procedurali con le
 
 pretese d’indennizzo della parte tenuta al pagamento relative al medesimo procedimento penale, nonché con valori patrimoniali sequestrati.
+
+127
+
+RS 281.1
+
+135
+
+312.0
 Art. 443
+
+Procedura penale
 
 Esecuzione delle sentenze penali quanto agli aspetti civili
 
 Nella misura in cui concernono pretese civili, le sentenze sono eseguite conformemente alla procedura civile vigente nel luogo dell’esecuzione e alla legge federale
-dell’11 aprile 1889126 sull’esecuzione e sul fallimento.
+dell’11 aprile 1889128 sull’esecuzione e sul fallimento.
 Art. 444
 
 Pubblicazioni ufficiali
 
 La Confederazione e i Cantoni designano le autorità incaricate delle pubblicazioni
 ufficiali.
-
-125
-126
-
-RS 281.1
-RS 281.1
-
-135
-
-312.0
-
-Procedura penale
 
 Titolo dodicesimo: Disposizioni finali
 Capitolo 1: Disposizioni d’esecuzione
@@ -9809,6 +9808,17 @@ Diritto applicabile
 1 I procedimenti pendenti al momento dell’entrata in vigore del presente Codice
 
 sono continuati secondo il nuovo diritto, in quanto le disposizioni seguenti non prevedano altrimenti.
+
+128
+
+136
+
+RS 281.1
+
+Codice di procedura penale
+
+312.0
+
 2 Gli atti procedurali disposti o eseguiti prima dell’entrata in vigore del presente
 
 Codice mantengono la loro validità.
@@ -9824,12 +9834,6 @@ disposizioni seguenti non prevedano altrimenti.
 
 risdizione di reclamo del Cantone interessato; quelli tra autorità di Cantoni diversi o
 tra autorità cantonali e federali sono decisi dal Tribunale penale federale.
-
-136
-
-Codice di procedura penale
-
-312.0
 
 Sezione 2:
 Procedura dibattimentale di primo grado e procedure speciali
@@ -9868,6 +9872,13 @@ Decisioni emanate prima dell’entrata in vigore del presente Codice
 
 Codice sono giudicati secondo il diritto anteriore dalle autorità competenti in virtù di
 tale diritto.
+
+137
+
+312.0
+
+Procedura penale
+
 2 Se la giurisdizione di ricorso o il Tribunale federale rinvia il procedimento alla giu-
 
 risdizione inferiore per nuovo giudizio, si applica il nuovo diritto. Il nuovo giudizio
@@ -9884,12 +9895,6 @@ presente Codice si applica il nuovo diritto.
 
 nate secondo il diritto anteriore dopo l’entrata in vigore del presente Codice si
 applica il diritto anteriore.
-
-137
-
-312.0
-
-Procedura penale
 
 Sezione 4:
 Opposizione contro i decreti d’accusa; procedimenti su azione penale
@@ -9908,31 +9913,40 @@ privata secondo il diritto cantonale anteriore pendenti dinanzi a un giudice di 
 grado al momento dell’entrata in vigore del presente Codice sono continuati secondo
 il diritto anteriore dal medesimo giudice.
 
-Sezione 5:127
+Sezione 5:129
 Disposizione transitoria della modifica del 28 settembre 2012
 Art. 456a
 Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 28 settembre 2012 del presente Codice gli interrogatori svolti dall’entrata in vigore
 della stessa sono retti dal nuovo diritto.
 
+129
+
+138
+
+Introdotta dal n. I 2 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in
+vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+
+Codice di procedura penale
+
+312.0
+
 Capitolo 4: Referendum ed entrata in vigore
 Art. 457
 1 Il presente Codice sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2011128
+Data dell’entrata in vigore: 1° gennaio 2011130
 
-127
+130
 
-Introdotta dal n. I 2 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in
-vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-128 DCF del 31 mar. 2010
+DCF del 31 mar. 2010
 
-138
+139
 
 312.0
 
-Codice di procedura penale
+Procedura penale
 
 Allegato 1
 (art. 446 cpv. 1)
@@ -9942,40 +9956,40 @@ I
 Sono abrogate:
 1.
 
-la legge federale del 15 giugno 1934129 sulla procedura penale;
+la legge federale del 15 giugno 1934131 sulla procedura penale;
 
 2.
 
-la legge federale del 20 giugno 2003130 sull’inchiesta mascherata.
+la legge federale del 20 giugno 2003132 sull’inchiesta mascherata.
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-…131
+…133
 
-129
+131
 
 [CS 3 286; RU 1971 777n. III 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170,
 1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 n. I 3 2719 n.
 II 3 2725n. II, 2001 118 n. I 3 3071 n. II 1 3096 all. n. 2 3308, 2003 2133 all. n. 9, 2004
 1633 n. I 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1
 4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. n. II 3]
-130 [RU 2004 1409, 2006 2197 all. n. 29 5437 art. 2 n. 2, 2007 5437 all. n. II 6]
-131 Le mod. possono essere consultate alla RU 2010 1881.
+132 [RU 2004 1409, 2006 2197 all. n. 29 5437 art. 2 n. 2, 2007 5437 all. n. II 6]
+133 Le mod. possono essere consultate alla RU 2010 1881.
 
-139
+140
 
 312.0
 
-Procedura penale
+Codice di procedura penale
 
 Allegato 2
 (art. 447)
 
 Disposizioni di coordinamento con altri nuovi atti normativi
 1. Coordinamento dell’art. 305 cpv. 2 lett. b del Codice di procedura
-penale con la nuova legge concernente l’aiuto alle vittime di reati132
+penale con la nuova legge concernente l’aiuto alle vittime di reati134
 Indipendentemente dal fatto che entri prima in vigore la legge federale del 23 marzo
-2007133 concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di procedura penale del 5 ottobre 2007 (CPP), alla seconda di queste entrate in vigore o in
+2007135 concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di procedura penale del 5 ottobre 2007 (CPP), alla seconda di queste entrate in vigore o in
 caso di entrata in vigore simultanea delle due leggi, l’articolo 305 capoverso 2
 lettera b del presente Codice avrà il seguente tenore:
 …
@@ -9991,60 +10005,17 @@ CPP) con la nuova LAV
 Indipendentemente dal fatto che entri prima in vigore la nuova LAV o il CPP, alla
 seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle
 due leggi, gli articoli 84a, 104 capoverso 3 e 118 capoverso 2 della procedura
-penale militare del 23 marzo 1979134 nel tenore del numero 12 dell’allegato 1 CPP
+penale militare del 23 marzo 1979136 nel tenore del numero 12 dell’allegato 1 CPP
 risulteranno modificate come segue:
 …
 
-132
-133
 134
-
-140
+135
+136
 
 La nuova LAV è entrata in vigore il 1° gen. 2009.
 RS 312.5
 RS 322.0
-
-Codice di procedura penale
-
-312.0
-
-Indice
-
-Titolo primo: Campo d’applicazione e principi
-Capitolo 1: Campo d’applicazione e amministrazione
-della giustizia penale
-Campo d’applicazione ....................................................................Art. 1
-Amministrazione della giustizia penale..........................................Art. 2
-
-Capitolo 2: Principi del diritto processuale penale
-Rispetto della dignità umana e correttezza .....................................Art. 3
-Indipendenza...................................................................................Art. 4
-Imperativo di celerità ......................................................................Art. 5
-Principio della verità materiale .......................................................Art. 6
-Obbligo di procedere ......................................................................Art. 7
-Rinuncia al procedimento penale ...................................................Art. 8
-Principio accusatorio ......................................................................Art. 9
-Presunzione d’innocenza e valutazione delle prove .....................Art. 10
-Divieto di un secondo procedimento ............................................Art. 11
-
-Titolo secondo: Autorità penali
-Capitolo 1: Attribuzioni
-Sezione 1: Disposizioni generali
-Autorità di perseguimento penale .................................................Art. 12
-Autorità giudicanti ........................................................................Art. 13
-Designazione e organizzazione delle autorità penali ....................Art. 14
-
-Sezione 2: Autorità di perseguimento penale
-Polizia ...........................................................................................Art. 15
-Pubblico ministero ........................................................................Art. 16
-Autorità penali delle contravvenzioni ..........................................Art. 17
-
-Sezione 3: Autorità giudicanti
-Giudice dei provvedimenti coercitivi ...........................................Art. 18
-Tribunale di primo grado ..............................................................Art. 19
-Giurisdizione di reclamo ..............................................................Art. 20
-Tribunale d’appello ......................................................................Art. 21
 
 141
 
@@ -10052,142 +10023,136 @@ Tribunale d’appello ..........................................................
 
 Procedura penale
 
-Capitolo 2: Competenza per materia
-Sezione 1: Delimitazione delle competenze tra
-Confederazione e Cantoni
-Giurisdizione cantonale ............................................................... Art. 22
-Giurisdizione federale in generale ............................................... Art. 23
-Giurisdizione federale in caso di criminalità organizzata,
-finanziamento del terrorismo e criminalità economica ............... Art. 24
-Delega ai Cantoni ........................................................................ Art. 25
-Competenza plurima .................................................................... Art. 26
-Competenza per le prime indagini ............................................... Art. 27
-Conflitti ........................................................................................ Art. 28
+Indice
 
-Sezione 2: Competenza in caso di concorso di reati
-Principio dell’unità della procedura............................................. Art. 29
-Eccezioni...................................................................................... Art. 30
+Titolo primo: Campo d’applicazione e principi
+Capitolo 1: Campo d’applicazione e amministrazione
+della giustizia penale
+Campo d’applicazione ................................................................... Art. 1
+Amministrazione della giustizia penale ......................................... Art. 2
 
-Capitolo 3: Foro
-Sezione 1: Principi
-Foro del luogo del reato ............................................................... Art. 31
-Foro in caso di reati commessi all’estero o di incertezza
-circa il luogo del reato ................................................................. Art. 32
+Capitolo 2: Principi del diritto processuale penale
+Rispetto della dignità umana e correttezza .................................... Art. 3
+Indipendenza .................................................................................. Art. 4
+Imperativo di celerità ..................................................................... Art. 5
+Principio della verità materiale ...................................................... Art. 6
+Obbligo di procedere ..................................................................... Art. 7
+Rinuncia al procedimento penale................................................... Art. 8
+Principio accusatorio ..................................................................... Art. 9
+Presunzione d’innocenza e valutazione delle prove .................... Art. 10
+Divieto di un secondo procedimento ........................................... Art. 11
 
-Sezione 2: Fori speciali
-Foro in caso di concorso di più persone ...................................... Art. 33
-Foro in caso di concorso di reati commessi in luoghi
-diversi .......................................................................................... Art. 34
-Foro in caso di reati commessi mediante i mass media ............... Art. 35
-Foro in caso di reati nell’esecuzione per debiti e nel
-fallimento e in caso di procedimenti penali contro imprese ........ Art. 36
-Foro in caso di confisca indipendente ......................................... Art. 37
-Determinazione di un foro derogatorio........................................ Art. 38
-
-Sezione 3: Procedura
-Esame della competenza e intesa ................................................. Art. 39
-Conflitti in materia di foro ........................................................... Art. 40
-Contestazione del foro ad opera delle parti ................................. Art. 41
-Disposizioni comuni .................................................................... Art. 42
-
-Capitolo 4: Assistenza giudiziaria nazionale
+Titolo secondo: Autorità penali
+Capitolo 1: Attribuzioni
 Sezione 1: Disposizioni generali
-Campo d’applicazione e definizione ........................................... Art. 43
+Autorità di perseguimento penale ................................................ Art. 12
+Autorità giudicanti ....................................................................... Art. 13
+Designazione e organizzazione delle autorità penali ................... Art. 14
+
+Sezione 2: Autorità di perseguimento penale
+Polizia .......................................................................................... Art. 15
+Pubblico ministero ....................................................................... Art. 16
+Autorità penali delle contravvenzioni .......................................... Art. 17
+
+Sezione 3: Autorità giudicanti
+Giudice dei provvedimenti coercitivi .......................................... Art. 18
+Tribunale di primo grado ............................................................. Art. 19
+Giurisdizione di reclamo.............................................................. Art. 20
+Tribunale d’appello ...................................................................... Art. 21
+
 142
 
 Codice di procedura penale
 
 312.0
 
-Obbligo di prestare assistenza giudiziaria ....................................Art. 44
-Appoggio logistico e sicurezza .....................................................Art. 45
-Rapporti diretti tra autorità ...........................................................Art. 46
-Spese .............................................................................................Art. 47
-Conflitti.........................................................................................Art. 48
+Capitolo 2: Competenza per materia
+Sezione 1: Delimitazione delle competenze tra
+Confederazione e Cantoni
+Giurisdizione cantonale ................................................................Art. 22
+Giurisdizione federale in generale ................................................Art. 23
+Giurisdizione federale in caso di criminalità organizzata,
+finanziamento del terrorismo e criminalità economica ................Art. 24
+Delega ai Cantoni .........................................................................Art. 25
+Competenza plurima .....................................................................Art. 26
+Competenza per le prime indagini ................................................Art. 27
+Conflitti.........................................................................................Art. 28
 
-Sezione 2: Atti procedurali eseguiti su domanda della
-Confederazione o di un altro Cantone
-Principi .........................................................................................Art. 49
-Domanda di provvedimenti coercitivi ..........................................Art. 50
-Diritto di partecipare agli atti procedurali ....................................Art. 51
+Sezione 2: Competenza in caso di concorso di reati
+Principio dell’unità della procedura .............................................Art. 29
+Eccezioni ......................................................................................Art. 30
 
-Sezione 3: Atti procedurali in un altro Cantone
-Principi .........................................................................................Art. 52
-Impiego della polizia ....................................................................Art. 53
+Capitolo 3: Foro
+Sezione 1: Principi
+Foro del luogo del reato ................................................................Art. 31
+Foro in caso di reati commessi all’estero o di incertezza
+circa il luogo del reato ..................................................................Art. 32
 
-Capitolo 5: Assistenza giudiziaria internazionale
-Applicabilità del presente Codice .................................................Art. 54
-Competenza ..................................................................................Art. 55
+Sezione 2: Fori speciali
+Foro in caso di concorso di più persone .......................................Art. 33
+Foro in caso di concorso di reati commessi in luoghi
+diversi ...........................................................................................Art. 34
+Foro in caso di reati commessi mediante i mass media................Art. 35
+Foro in caso di reati nell’esecuzione per debiti e nel
+fallimento e in caso di procedimenti penali contro imprese .........Art. 36
+Foro in caso di confisca indipendente ..........................................Art. 37
+Determinazione di un foro derogatorio ........................................Art. 38
 
-Capitolo 6: Ricusazione
-Motivi di ricusazione ....................................................................Art. 56
-Obbligo di comunicazione ............................................................Art. 57
-Domanda di ricusazione ...............................................................Art. 58
-Decisione ......................................................................................Art. 59
-Conseguenze della violazione delle norme sulla
-ricusazione ....................................................................................Art. 60
+Sezione 3: Procedura
+Esame della competenza e intesa..................................................Art. 39
+Conflitti in materia di foro ............................................................Art. 40
+Contestazione del foro ad opera delle parti ..................................Art. 41
+Disposizioni comuni .....................................................................Art. 42
 
-Capitolo 7: Direzione del procedimento
-Competenza ..................................................................................Art. 61
-Compiti generali ...........................................................................Art. 62
-Polizia delle udienze .....................................................................Art. 63
-Sanzioni disciplinari .....................................................................Art. 64
-Impugnabilità delle disposizioni ordinatorie del giudice .............Art. 65
-
-Capitolo 8: Norme procedurali generali
-Sezione 1: Oralità, lingua
-Oralità ...........................................................................................Art. 66
-Lingue del procedimento ..............................................................Art. 67
-Traduzioni.....................................................................................Art. 68
-
+Capitolo 4: Assistenza giudiziaria nazionale
+Sezione 1: Disposizioni generali
+Campo d’applicazione e definizione ............................................Art. 43
 143
 
 312.0
 
 Procedura penale
 
-Sezione 2: Pubblicità
-Principi ......................................................................................... Art. 69
-Restrizioni e porte chiuse............................................................. Art. 70
-Riprese audiovisive ...................................................................... Art. 71
-Cronaca giudiziaria ...................................................................... Art. 72
+Obbligo di prestare assistenza giudiziaria ................................... Art. 44
+Appoggio logistico e sicurezza .................................................... Art. 45
+Rapporti diretti tra autorità .......................................................... Art. 46
+Spese ............................................................................................ Art. 47
+Conflitti ........................................................................................ Art. 48
 
-Sezione 3: Segreto, informazione del pubblico,
-comunicazioni ad autorità
-Obbligo del segreto ...................................................................... Art. 73
-Informazione del pubblico ........................................................... Art. 74
-Comunicazioni ad altre autorità ................................................... Art. 75
+Sezione 2: Atti procedurali eseguiti su domanda della
+Confederazione o di un altro Cantone
+Principi ......................................................................................... Art. 49
+Domanda di provvedimenti coercitivi ......................................... Art. 50
+Diritto di partecipare agli atti procedurali ................................... Art. 51
 
-Sezione 4: Verbali
-Disposizioni generali ................................................................... Art. 76
-Verbali del procedimento ............................................................ Art. 77
-Verbali d’interrogatorio ............................................................... Art. 78
-Rettifica........................................................................................ Art. 79
+Sezione 3: Atti procedurali in un altro Cantone
+Principi ......................................................................................... Art. 52
+Impiego della polizia ................................................................... Art. 53
 
-Sezione 5: Decisioni
-Forma ........................................................................................... Art. 80
-Contenuto delle decisioni finali ................................................... Art. 81
-Limitazioni dell’obbligo di motivazione ..................................... Art. 82
-Interpretazione e rettifica delle decisioni ..................................... Art. 83
+Capitolo 5: Assistenza giudiziaria internazionale
+Applicabilità del presente Codice ................................................ Art. 54
+Competenza ................................................................................. Art. 55
 
-Sezione 6: Comunicazione delle decisioni e notificazione
-Comunicazione delle decisioni .................................................... Art. 84
-Forma delle comunicazioni e della notificazione ........................ Art. 85
-Notificazione per via elettronica .................................................. Art. 86
-Recapito ....................................................................................... Art. 87
-Pubblicazione ............................................................................... Art. 88
+Capitolo 6: Ricusazione
+Motivi di ricusazione ................................................................... Art. 56
+Obbligo di comunicazione ........................................................... Art. 57
+Domanda di ricusazione .............................................................. Art. 58
+Decisione ..................................................................................... Art. 59
+Conseguenze della violazione delle norme sulla
+ricusazione ................................................................................... Art. 60
 
-Sezione 7: Termini e date d’udienza
-Disposizioni generali ................................................................... Art. 89
-Decorrenza e computo dei termini ............................................... Art. 90
-Osservanza dei termini ................................................................ Art. 91
-Proroga di termini e differimento di udienze ............................... Art. 92
-Inosservanza ................................................................................ Art. 93
-Restituzione ................................................................................. Art. 94
+Capitolo 7: Direzione del procedimento
+Competenza ................................................................................. Art. 61
+Compiti generali .......................................................................... Art. 62
+Polizia delle udienze .................................................................... Art. 63
+Sanzioni disciplinari .................................................................... Art. 64
+Impugnabilità delle disposizioni ordinatorie del giudice............. Art. 65
 
-Sezione 8: Trattamento di dati
-Raccolta di dati personali............................................................. Art. 95
-Comunicazione e utilizzazione in procedimenti pendenti ........... Art. 96
+Capitolo 8: Norme procedurali generali
+Sezione 1: Oralità, lingua
+Oralità .......................................................................................... Art. 66
+Lingue del procedimento ............................................................. Art. 67
+Traduzioni .................................................................................... Art. 68
 
 144
 
@@ -10195,45 +10160,48 @@ Codice di procedura penale
 
 312.0
 
-Diritti d’informazione durante la pendenza del
-procedimento ................................................................................Art. 97
-Rettifica di dati .............................................................................Art. 98
-Trattamento e conservazione dei dati personali dopo la
-chiusura del procedimento ............................................................Art. 99
+Sezione 2: Pubblicità
+Principi .........................................................................................Art. 69
+Restrizioni e porte chiuse .............................................................Art. 70
+Riprese audiovisive ......................................................................Art. 71
+Cronaca giudiziaria .......................................................................Art. 72
 
-Sezione 9: Gestione, esame e conservazione degli atti
-Gestione degli atti .......................................................................Art. 100
-Esame degli atti di un procedimento pendente ...........................Art. 101
-Procedura in caso di domanda d’esame degli atti.......................Art. 102
-Conservazione degli atti .............................................................Art. 103
+Sezione 3: Segreto, informazione del pubblico,
+comunicazioni ad autorità
+Obbligo del segreto.......................................................................Art. 73
+Informazione del pubblico ............................................................Art. 74
+Comunicazioni ad altre autorità....................................................Art. 75
 
-Titolo terzo: Parti e altri partecipanti al procedimento
-Capitolo 1: Disposizioni generali
-Sezione 1: Definizione e statuto
-Parti.............................................................................................Art. 104
-Altri partecipanti al procedimento ..............................................Art. 105
-Capacità processuale...................................................................Art. 106
-Diritto di essere sentiti ................................................................Art. 107
-Restrizioni del diritto di essere sentiti ........................................Art. 108
+Sezione 4: Verbali
+Disposizioni generali ....................................................................Art. 76
+Verbali del procedimento .............................................................Art. 77
+Verbali d’interrogatorio ................................................................Art. 78
+Rettifica ........................................................................................Art. 79
 
-Sezione 2: Atti procedurali compiuti dalle parti
-Memorie e istanze.......................................................................Art. 109
-Forma ..........................................................................................Art. 110
+Sezione 5: Decisioni
+Forma ............................................................................................Art. 80
+Contenuto delle decisioni finali ....................................................Art. 81
+Limitazioni dell’obbligo di motivazione ......................................Art. 82
+Interpretazione e rettifica delle decisioni......................................Art. 83
 
-Capitolo 2: L’imputato
-Definizione .................................................................................Art. 111
-Procedimento penale contro imprese..........................................Art. 112
-Posizione giuridica .....................................................................Art. 113
-Capacità dibattimentale ..............................................................Art. 114
+Sezione 6: Comunicazione delle decisioni e notificazione
+Comunicazione delle decisioni .....................................................Art. 84
+Forma delle comunicazioni e della notificazione .........................Art. 85
+Notificazione per via elettronica...................................................Art. 86
+Recapito ........................................................................................Art. 87
+Pubblicazione ...............................................................................Art. 88
 
-Capitolo 3: Il danneggiato, la vittima e l’accusatore
-privato
-Sezione 1: Il danneggiato
-....................................................................................................Art. 115
+Sezione 7: Termini e date d’udienza
+Disposizioni generali ....................................................................Art. 89
+Decorrenza e computo dei termini ...............................................Art. 90
+Osservanza dei termini .................................................................Art. 91
+Proroga di termini e differimento di udienze................................Art. 92
+Inosservanza .................................................................................Art. 93
+Restituzione ..................................................................................Art. 94
 
-Sezione 2: La vittima
-Definizioni ..................................................................................Art. 116
-Posizione giuridica .....................................................................Art. 117
+Sezione 8: Trattamento di dati
+Raccolta di dati personali .............................................................Art. 95
+Comunicazione e utilizzazione in procedimenti pendenti ............Art. 96
 
 145
 
@@ -10241,234 +10209,233 @@ Posizione giuridica ............................................................
 
 Procedura penale
 
-Sezione 3: L’accusatore privato
-Definizione e presupposti .......................................................... Art. 118
-Forma e contenuto della dichiarazione ...................................... Art. 119
-Rinuncia e ritiro ......................................................................... Art. 120
-Aventi causa............................................................................... Art. 121
+Diritti d’informazione durante la pendenza del
+procedimento ............................................................................... Art. 97
+Rettifica di dati ............................................................................ Art. 98
+Trattamento e conservazione dei dati personali dopo la
+chiusura del procedimento ........................................................... Art. 99
 
-Sezione 4: Azione civile
-Disposizioni generali ................................................................. Art. 122
-Quantificazione e motivazione .................................................. Art. 123
-Competenza e procedura............................................................ Art. 124
-Garanzia per le pretese nei riguardi dell’accusatore privato ..... Art. 125
-Decisione ................................................................................... Art. 126
+Sezione 9: Gestione, esame e conservazione degli atti
+Gestione degli atti ...................................................................... Art. 100
+Esame degli atti di un procedimento pendente .......................... Art. 101
+Procedura in caso di domanda d’esame degli atti ...................... Art. 102
+Conservazione degli atti ............................................................ Art. 103
 
-Capitolo 4: Patrocinio
-Sezione 1: Principi
-................................................................................................... Art. 127
-
-Sezione 2: Il difensore
-Posizione giuridica..................................................................... Art. 128
-Difensore di fiducia ................................................................... Art. 129
-Difesa obbligatoria..................................................................... Art. 130
-Garanzia della difesa obbligatoria ............................................. Art. 131
-Difensore d’ufficio..................................................................... Art. 132
-Designazione del difensore d’ufficio ......................................... Art. 133
-Revoca e sostituzione del difensore d’ufficio ............................ Art. 134
-Retribuzione del difensore d’ufficio .......................................... Art. 135
-
-Sezione 3: Gratuito patrocinio per l’accusatore privato
-Presupposti ................................................................................. Art. 136
-Designazione, revoca e sostituzione .......................................... Art. 137
-Retribuzione e onere delle spese................................................ Art. 138
-
-Titolo quarto: Mezzi di prova
+Titolo terzo: Parti e altri partecipanti al procedimento
 Capitolo 1: Disposizioni generali
-Sezione 1: Raccolta e utilizzabilità delle prove
-Principi ....................................................................................... Art. 139
-Metodi probatori vietati ............................................................. Art. 140
-Utilizzabilità delle prove acquisite illegittimamente ................. Art. 141
+Sezione 1: Definizione e statuto
+Parti ............................................................................................ Art. 104
+Altri partecipanti al procedimento ............................................. Art. 105
+Capacità processuale .................................................................. Art. 106
+Diritto di essere sentiti ............................................................... Art. 107
+Restrizioni del diritto di essere sentiti ....................................... Art. 108
 
-Sezione 2: Interrogatori
-Autorità penali competenti ........................................................ Art. 142
+Sezione 2: Atti procedurali compiuti dalle parti
+Memorie e istanze ...................................................................... Art. 109
+Forma ......................................................................................... Art. 110
+
+Capitolo 2: L’imputato
+Definizione ................................................................................ Art. 111
+Procedimento penale contro imprese ......................................... Art. 112
+Posizione giuridica..................................................................... Art. 113
+Capacità dibattimentale ............................................................. Art. 114
+
+Capitolo 3: Il danneggiato, la vittima e l’accusatore
+privato
+Sezione 1: Il danneggiato
+................................................................................................... Art. 115
+
+Sezione 2: La vittima
+Definizioni ................................................................................. Art. 116
+Posizione giuridica..................................................................... Art. 117
+
 146
 
 Codice di procedura penale
 
 312.0
 
-Svolgimento dell’interrogatorio .................................................Art. 143
-Interrogatorio per videoconferenza ............................................Art. 144
-Rapporti scritti ............................................................................Art. 145
-Interrogatorio di più persone e confronti ....................................Art. 146
+Sezione 3: L’accusatore privato
+Definizione e presupposti ...........................................................Art. 118
+Forma e contenuto della dichiarazione .......................................Art. 119
+Rinuncia e ritiro ..........................................................................Art. 120
+Aventi causa ...............................................................................Art. 121
 
-Sezione 3:
-Diritto di partecipare all’assunzione delle prove
-In generale ..................................................................................Art. 147
-Nella procedura di assistenza giudiziaria ...................................Art. 148
+Sezione 4: Azione civile
+Disposizioni generali ..................................................................Art. 122
+Quantificazione e motivazione ...................................................Art. 123
+Competenza e procedura ............................................................Art. 124
+Garanzia per le pretese nei riguardi dell’accusatore privato ......Art. 125
+Decisione ....................................................................................Art. 126
 
-Sezione 4: Misure protettive
-In generale ..................................................................................Art. 149
-Garanzia dell’anonimato.............................................................Art. 150
-Misure per la protezione di agenti infiltrati ................................Art. 151
-Misure generali per la protezione delle vittime ..........................Art. 152
-Misure speciali per la protezione delle vittime di reati
-contro l’integrità sessuale ...........................................................Art. 153
-Misure speciali per la protezione delle vittime minorenni .........Art. 154
-Misure per la protezione di persone affette da turba
-psichica .......................................................................................Art. 155
-Misure per la protezione di persone al di fuori del
-procedimento ..............................................................................Art. 156
+Capitolo 4: Patrocinio
+Sezione 1: Principi
+....................................................................................................Art. 127
 
-Capitolo 2: Interrogatorio dell’imputato
-Principio .....................................................................................Art. 157
-Informazioni nel primo interrogatorio ........................................Art. 158
-Interrogatori di polizia nella procedura investigativa .................Art. 159
-Interrogatorio di un imputato reo confesso ................................Art. 160
-Esame della situazione personale nella procedura
-preliminare ..................................................................................Art. 161
+Sezione 2: Il difensore
+Posizione giuridica .....................................................................Art. 128
+Difensore di fiducia ....................................................................Art. 129
+Difesa obbligatoria .....................................................................Art. 130
+Garanzia della difesa obbligatoria ..............................................Art. 131
+Difensore d’ufficio .....................................................................Art. 132
+Designazione del difensore d’ufficio..........................................Art. 133
+Revoca e sostituzione del difensore d’ufficio ............................Art. 134
+Retribuzione del difensore d’ufficio ...........................................Art. 135
 
-Capitolo 3: Testimoni
-Sezione 1: Disposizioni generali
-Definizione .................................................................................Art. 162
-Capacità e obbligo di testimoniare .............................................Art. 163
-Accertamenti riguardo ai testimoni ............................................Art. 164
-Obbligo del testimone di serbare il segreto ................................Art. 165
-Interrogatorio del danneggiato ...................................................Art. 166
-Indennità .....................................................................................Art. 167
+Sezione 3: Gratuito patrocinio per l’accusatore privato
+Presupposti .................................................................................Art. 136
+Designazione, revoca e sostituzione ...........................................Art. 137
+Retribuzione e onere delle spese ................................................Art. 138
 
-Sezione 2: Facoltà di non deporre
-Per legami personali ...................................................................Art. 168
+Titolo quarto: Mezzi di prova
+Capitolo 1: Disposizioni generali
+Sezione 1: Raccolta e utilizzabilità delle prove
+Principi .......................................................................................Art. 139
+Metodi probatori vietati ..............................................................Art. 140
+Utilizzabilità delle prove acquisite illegittimamente ..................Art. 141
+
+Sezione 2: Interrogatori
+Autorità penali competenti .........................................................Art. 142
 147
 
 312.0
 
 Procedura penale
 
-Per protezione di se stesso o di persone vicine .......................... Art. 169
-Per segreto d’ufficio .................................................................. Art. 170
-Per segreto professionale ........................................................... Art. 171
-Tutela delle fonti degli operatori dei mezzi di
-comunicazione sociale ............................................................... Art. 172
-Per altri obblighi di segreto........................................................ Art. 173
-Decisione sull’opponibilità della facoltà di non deporre ........... Art. 174
-Esercizio della facoltà di non deporre ....................................... Art. 175
-Rifiuto non lecito di deporre ...................................................... Art. 176
+Svolgimento dell’interrogatorio................................................. Art. 143
+Interrogatorio per videoconferenza............................................ Art. 144
+Rapporti scritti ........................................................................... Art. 145
+Interrogatorio di più persone e confronti ................................... Art. 146
 
-Sezione 3: Interrogatorio dei testimoni
-................................................................................................... Art. 177
+Sezione 3:
+Diritto di partecipare all’assunzione delle prove
+In generale ................................................................................. Art. 147
+Nella procedura di assistenza giudiziaria .................................. Art. 148
 
-Capitolo 4: Persone informate sui fatti
-Definizione ................................................................................ Art. 178
-Persone informate sui fatti negli interrogatori di polizia ........... Art. 179
-Posizione giuridica..................................................................... Art. 180
-Interrogatorio ............................................................................. Art. 181
+Sezione 4: Misure protettive
+In generale ................................................................................. Art. 149
+Garanzia dell’anonimato ............................................................ Art. 150
+Misure per la protezione di agenti infiltrati ............................... Art. 151
+Misure generali per la protezione delle vittime ......................... Art. 152
+Misure speciali per la protezione delle vittime di reati
+contro l’integrità sessuale .......................................................... Art. 153
+Misure speciali per la protezione delle vittime minorenni ........ Art. 154
+Misure per la protezione di persone affette da turba
+psichica ...................................................................................... Art. 155
+Misure per la protezione di persone al di fuori del
+procedimento ............................................................................. Art. 156
 
-Capitolo 5: Periti
-Presupposti per far capo a un perito .......................................... Art. 182
-Requisiti del perito ..................................................................... Art. 183
-Nomina e mandato ..................................................................... Art. 184
-Elaborazione della perizia.......................................................... Art. 185
-Ricovero per perizia ................................................................... Art. 186
-Forma della perizia .................................................................... Art. 187
-Parere delle parti ........................................................................ Art. 188
-Perizie da completare e migliorare ............................................ Art. 189
-Indennità .................................................................................... Art. 190
-Inadempienza ............................................................................. Art. 191
+Capitolo 2: Interrogatorio dell’imputato
+Principio ..................................................................................... Art. 157
+Informazioni nel primo interrogatorio ....................................... Art. 158
+Interrogatori di polizia nella procedura investigativa ................ Art. 159
+Interrogatorio di un imputato reo confesso ................................ Art. 160
+Esame della situazione personale nella procedura
+preliminare ................................................................................. Art. 161
 
-Capitolo 6: Mezzi di prova materiali
-Reperti probatori ........................................................................ Art. 192
-Ispezione oculare ....................................................................... Art. 193
-Acquisizione di altri atti............................................................. Art. 194
-Richiesta di rapporti e informazioni .......................................... Art. 195
+Capitolo 3: Testimoni
+Sezione 1: Disposizioni generali
+Definizione ................................................................................ Art. 162
+Capacità e obbligo di testimoniare ............................................ Art. 163
+Accertamenti riguardo ai testimoni ........................................... Art. 164
+Obbligo del testimone di serbare il segreto ............................... Art. 165
+Interrogatorio del danneggiato ................................................... Art. 166
+Indennità .................................................................................... Art. 167
 
-Titolo quinto: Provvedimenti coercitivi
-Capitolo 1: Disposizioni generali
-Definizione ................................................................................ Art. 196
-Principi ....................................................................................... Art. 197
+Sezione 2: Facoltà di non deporre
+Per legami personali .................................................................. Art. 168
 148
 
 Codice di procedura penale
 
 312.0
 
-Competenza ................................................................................Art. 198
-Intimazione .................................................................................Art. 199
-Uso della forza ............................................................................Art. 200
+Per protezione di se stesso o di persone vicine...........................Art. 169
+Per segreto d’ufficio ...................................................................Art. 170
+Per segreto professionale ............................................................Art. 171
+Tutela delle fonti degli operatori dei mezzi di
+comunicazione sociale ................................................................Art. 172
+Per altri obblighi di segreto ........................................................Art. 173
+Decisione sull’opponibilità della facoltà di non deporre ............Art. 174
+Esercizio della facoltà di non deporre ........................................Art. 175
+Rifiuto non lecito di deporre.......................................................Art. 176
 
-Capitolo 2: Citazione, accompagnamento coattivo e
-ricerca di persone
-Sezione 1: Citazione
-Forma e contenuto ......................................................................Art. 201
-Termini .......................................................................................Art. 202
-Deroghe ......................................................................................Art. 203
-Salvacondotto .............................................................................Art. 204
-Obbligo di comparire, impedimento e mancata
-comparizione ..............................................................................Art. 205
-Citazioni da parte della polizia ...................................................Art. 206
+Sezione 3: Interrogatorio dei testimoni
+....................................................................................................Art. 177
 
-Sezione 2: Accompagnamento coattivo
-Presupposti e competenze...........................................................Art. 207
-Forma del mandato di accompagnamento ..................................Art. 208
-Procedura ....................................................................................Art. 209
+Capitolo 4: Persone informate sui fatti
+Definizione .................................................................................Art. 178
+Persone informate sui fatti negli interrogatori di polizia ............Art. 179
+Posizione giuridica .....................................................................Art. 180
+Interrogatorio ..............................................................................Art. 181
 
-Sezione 3: Ricerche
-Principi .......................................................................................Art. 210
-Collaborazione della popolazione ..............................................Art. 211
+Capitolo 5: Periti
+Presupposti per far capo a un perito ...........................................Art. 182
+Requisiti del perito .....................................................................Art. 183
+Nomina e mandato ......................................................................Art. 184
+Elaborazione della perizia ..........................................................Art. 185
+Ricovero per perizia ...................................................................Art. 186
+Forma della perizia .....................................................................Art. 187
+Parere delle parti .........................................................................Art. 188
+Perizie da completare e migliorare .............................................Art. 189
+Indennità .....................................................................................Art. 190
+Inadempienza ..............................................................................Art. 191
 
-Capitolo 3: Privazione della libertà, carcerazione
-preventiva e di sicurezza
-Sezione 1: Disposizioni generali
-Principi .......................................................................................Art. 212
-Accesso a spazi non accessibili al pubblico ...............................Art. 213
-Avviso.........................................................................................Art. 214
+Capitolo 6: Mezzi di prova materiali
+Reperti probatori .........................................................................Art. 192
+Ispezione oculare ........................................................................Art. 193
+Acquisizione di altri atti .............................................................Art. 194
+Richiesta di rapporti e informazioni ...........................................Art. 195
 
-Sezione 2: Fermo di polizia e inseguimento
-Fermo di polizia ..........................................................................Art. 215
-Inseguimento ..............................................................................Art. 216
-
-Sezione 3: Arresto provvisorio
-Ad opera della polizia .................................................................Art. 217
-Ad opera di privati ......................................................................Art. 218
-Procedura della polizia ...............................................................Art. 219
-
+Titolo quinto: Provvedimenti coercitivi
+Capitolo 1: Disposizioni generali
+Definizione .................................................................................Art. 196
+Principi .......................................................................................Art. 197
 149
 
 312.0
 
 Procedura penale
 
-Sezione 4: Carcerazione preventiva e carcerazione di
-sicurezza: disposizioni generali
-Definizioni ................................................................................. Art. 220
-Presupposti ................................................................................. Art. 221
-Rimedi giuridici ......................................................................... Art. 222
-Contatti con il difensore nella procedura di carcerazione ......... Art. 223
+Competenza ............................................................................... Art. 198
+Intimazione ................................................................................ Art. 199
+Uso della forza ........................................................................... Art. 200
 
-Sezione 5: Carcerazione preventiva
-Procedura dinanzi al pubblico ministero ................................... Art. 224
-Procedura dinanzi al giudice dei provvedimenti coercitivi ....... Art. 225
-Decisione del giudice dei provvedimenti coercitivi .................. Art. 226
-Domanda di proroga della carcerazione .................................... Art. 227
-Domanda di scarcerazione ......................................................... Art. 228
+Capitolo 2: Citazione, accompagnamento coattivo e
+ricerca di persone
+Sezione 1: Citazione
+Forma e contenuto ..................................................................... Art. 201
+Termini ...................................................................................... Art. 202
+Deroghe...................................................................................... Art. 203
+Salvacondotto ............................................................................ Art. 204
+Obbligo di comparire, impedimento e mancata
+comparizione.............................................................................. Art. 205
+Citazioni da parte della polizia .................................................. Art. 206
 
-Sezione 6: Carcerazione di sicurezza
-Decisione ................................................................................... Art. 229
-Scarcerazione nel procedimento di primo grado ....................... Art. 230
-Carcerazione di sicurezza dopo la sentenza di primo grado ...... Art. 231
-Carcerazione di sicurezza durante la procedura dinanzi al
-tribunale d’appello ..................................................................... Art. 232
-Domanda di scarcerazione durante la procedura dinanzi al
-tribunale d’appello ..................................................................... Art. 233
+Sezione 2: Accompagnamento coattivo
+Presupposti e competenze .......................................................... Art. 207
+Forma del mandato di accompagnamento ................................. Art. 208
+Procedura ................................................................................... Art. 209
 
-Sezione 7: Esecuzione della carcerazione preventiva e di
-sicurezza
-Stabilimento carcerario .............................................................. Art. 234
-Esecuzione della carcerazione ................................................... Art. 235
-Esecuzione anticipata di pene e misure ..................................... Art. 236
+Sezione 3: Ricerche
+Principi ....................................................................................... Art. 210
+Collaborazione della popolazione.............................................. Art. 211
 
-Sezione 8: Misure sostitutive
-Disposizioni generali ................................................................. Art. 237
-Cauzione .................................................................................... Art. 238
-Svincolo della cauzione ............................................................. Art. 239
-Devoluzione della cauzione ....................................................... Art. 240
-
-Capitolo 4: Perquisizioni e ispezioni
+Capitolo 3: Privazione della libertà, carcerazione
+preventiva e di sicurezza
 Sezione 1: Disposizioni generali
-Mandato ..................................................................................... Art. 241
-Esecuzione ................................................................................. Art. 242
-Reperti casuali ........................................................................... Art. 243
+Principi ....................................................................................... Art. 212
+Accesso a spazi non accessibili al pubblico .............................. Art. 213
+Avviso ........................................................................................ Art. 214
+
+Sezione 2: Fermo di polizia e inseguimento
+Fermo di polizia ......................................................................... Art. 215
+Inseguimento.............................................................................. Art. 216
+
+Sezione 3: Arresto provvisorio
+Ad opera della polizia ................................................................ Art. 217
+Ad opera di privati ..................................................................... Art. 218
+Procedura della polizia .............................................................. Art. 219
 
 150
 
@@ -10476,48 +10443,46 @@ Codice di procedura penale
 
 312.0
 
-Sezione 2: Perquisizione domiciliare
-Principio .....................................................................................Art. 244
-Esecuzione ..................................................................................Art. 245
+Sezione 4: Carcerazione preventiva e carcerazione di
+sicurezza: disposizioni generali
+Definizioni ..................................................................................Art. 220
+Presupposti .................................................................................Art. 221
+Rimedi giuridici ..........................................................................Art. 222
+Contatti con il difensore nella procedura di carcerazione ..........Art. 223
 
-Sezione 3: Perquisizione di carte e registrazioni
-Principio .....................................................................................Art. 246
-Esecuzione ..................................................................................Art. 247
-Apposizione di sigilli ..................................................................Art. 248
+Sezione 5: Carcerazione preventiva
+Procedura dinanzi al pubblico ministero ....................................Art. 224
+Procedura dinanzi al giudice dei provvedimenti coercitivi ........Art. 225
+Decisione del giudice dei provvedimenti coercitivi ...................Art. 226
+Domanda di proroga della carcerazione .....................................Art. 227
+Domanda di scarcerazione ..........................................................Art. 228
 
-Sezione 4: Perquisizione di persone e oggetti
-Principio .....................................................................................Art. 249
-Esecuzione ..................................................................................Art. 250
+Sezione 6: Carcerazione di sicurezza
+Decisione ....................................................................................Art. 229
+Scarcerazione nel procedimento di primo grado ........................Art. 230
+Carcerazione di sicurezza dopo la sentenza di primo grado.......Art. 231
+Carcerazione di sicurezza durante la procedura dinanzi al
+tribunale d’appello ......................................................................Art. 232
+Domanda di scarcerazione durante la procedura dinanzi al
+tribunale d’appello ......................................................................Art. 233
 
-Sezione 5: Ispezioni corporali
-Principio .....................................................................................Art. 251
-Esecuzione ..................................................................................Art. 252
+Sezione 7: Esecuzione della carcerazione preventiva e di
+sicurezza
+Stabilimento carcerario ...............................................................Art. 234
+Esecuzione della carcerazione ....................................................Art. 235
+Esecuzione anticipata di pene e misure ......................................Art. 236
 
-Sezione 6: Ispezione di cadaveri
-Decessi dovuti a cause sospette o ignote ....................................Art. 253
-Esumazione.................................................................................Art. 254
+Sezione 8: Misure sostitutive
+Disposizioni generali ..................................................................Art. 237
+Cauzione .....................................................................................Art. 238
+Svincolo della cauzione ..............................................................Art. 239
+Devoluzione della cauzione ........................................................Art. 240
 
-Capitolo 5: Analisi del DNA
-Condizioni in generale ................................................................Art. 255
-Indagini a tappeto .......................................................................Art. 256
-Prelievi effettuati su condannati .................................................Art. 257
-Esecuzione dei prelievi di campioni ...........................................Art. 258
-Applicabilità della legge sui profili del DNA.............................Art. 259
-
-Capitolo 6:
-Rilevamenti segnaletici, campioni grafologici e vocali
-Rilevamenti segnaletici ..............................................................Art. 260
-Conservazione e impiego di documenti segnaletici ...................Art. 261
-Campioni grafologici e vocali ....................................................Art. 262
-
-Capitolo 7: Sequestro
-Principio .....................................................................................Art. 263
-Limitazioni .................................................................................Art. 264
-Obbligo di consegna ...................................................................Art. 265
-Esecuzione ..................................................................................Art. 266
-Decisione in merito agli oggetti e ai valori patrimoniali
-sequestrati ...................................................................................Art. 267
-Sequestro a copertura delle spese ...............................................Art. 268
+Capitolo 4: Perquisizioni e ispezioni
+Sezione 1: Disposizioni generali
+Mandato ......................................................................................Art. 241
+Esecuzione ..................................................................................Art. 242
+Reperti casuali ............................................................................Art. 243
 
 151
 
@@ -10525,46 +10490,48 @@ Sequestro a copertura delle spese ..............................................
 
 Procedura penale
 
-Capitolo 8: Misure di sorveglianza segrete
-Sezione 1: Sorveglianza della corrispondenza postale e del
-traffico delle telecomunicazioni
-Condizioni.................................................................................. Art. 269
-Oggetto della sorveglianza ........................................................ Art. 270
-Salvaguardia del segreto professionale ...................................... Art. 271
-Obbligo d’approvazione e autorizzazione di massima .............. Art. 272
-Dati relativi alle comunicazioni e alla fatturazione,
-identificazione degli utenti ........................................................ Art. 273
-Procedura di approvazione ........................................................ Art. 274
-Fine della sorveglianza .............................................................. Art. 275
-Risultati non utilizzati ................................................................ Art. 276
-Utilizzabilità dei risultati provenienti da una sorveglianza
-non approvata............................................................................. Art. 277
-Reperti casuali ........................................................................... Art. 278
-Comunicazione .......................................................................... Art. 279
+Sezione 2: Perquisizione domiciliare
+Principio ..................................................................................... Art. 244
+Esecuzione ................................................................................. Art. 245
 
-Sezione 2: Sorveglianza mediante apparecchi tecnici di
-sorveglianza
-Scopo dell’impiego di apparecchi tecnici di sorveglianza ........ Art. 280
-Condizioni ed esecuzione .......................................................... Art. 281
+Sezione 3: Perquisizione di carte e registrazioni
+Principio ..................................................................................... Art. 246
+Esecuzione ................................................................................. Art. 247
+Apposizione di sigilli ................................................................. Art. 248
 
-Sezione 3: Osservazione di persone e cose
-Condizioni.................................................................................. Art. 282
-Comunicazione .......................................................................... Art. 283
+Sezione 4: Perquisizione di persone e oggetti
+Principio ..................................................................................... Art. 249
+Esecuzione ................................................................................. Art. 250
 
-Sezione 4: Sorveglianza delle relazioni bancarie
-Principio ..................................................................................... Art. 284
-Esecuzione ................................................................................. Art. 285
+Sezione 5: Ispezioni corporali
+Principio ..................................................................................... Art. 251
+Esecuzione ................................................................................. Art. 252
 
-Sezione 5: Inchiesta mascherata
-Definizione .............................................................................. Art. 285a
-Condizioni.................................................................................. Art. 286
-Requisiti degli agenti infiltrati ................................................... Art. 287
-Identità fittizia e garanzia dell’anonimato ................................. Art. 288
-Procedura di approvazione ........................................................ Art. 289
-Istruzioni prima dell’intervento ................................................. Art. 290
-Persona di contatto ..................................................................... Art. 291
-Obblighi dell’agente infiltrato ................................................... Art. 292
-Limiti dell’intervento ................................................................. Art. 293
+Sezione 6: Ispezione di cadaveri
+Decessi dovuti a cause sospette o ignote ................................... Art. 253
+Esumazione ................................................................................ Art. 254
+
+Capitolo 5: Analisi del DNA
+Condizioni in generale ............................................................... Art. 255
+Indagini a tappeto ...................................................................... Art. 256
+Prelievi effettuati su condannati ................................................ Art. 257
+Esecuzione dei prelievi di campioni .......................................... Art. 258
+Applicabilità della legge sui profili del DNA ............................ Art. 259
+
+Capitolo 6:
+Rilevamenti segnaletici, campioni grafologici e vocali
+Rilevamenti segnaletici .............................................................. Art. 260
+Conservazione e impiego di documenti segnaletici................... Art. 261
+Campioni grafologici e vocali ................................................... Art. 262
+
+Capitolo 7: Sequestro
+Principio ..................................................................................... Art. 263
+Limitazioni ................................................................................. Art. 264
+Obbligo di consegna .................................................................. Art. 265
+Esecuzione ................................................................................. Art. 266
+Decisione in merito agli oggetti e ai valori patrimoniali
+sequestrati .................................................................................. Art. 267
+Sequestro a copertura delle spese .............................................. Art. 268
 
 152
 
@@ -10572,348 +10539,401 @@ Codice di procedura penale
 
 312.0
 
-Intervento in occasione del perseguimento di reati contro
-la legge sugli stupefacenti ..........................................................Art. 294
-Importi necessari alla conclusione di una transazione
-fittizia ..........................................................................................Art. 295
-Reperti casuali ............................................................................Art. 296
-Fine dell’intervento ....................................................................Art. 297
-Comunicazione ...........................................................................Art. 298
+Capitolo 8: Misure di sorveglianza segrete
+Sezione 1: Sorveglianza della corrispondenza postale e del
+traffico delle telecomunicazioni
+Condizioni ..................................................................................Art. 269
+Oggetto della sorveglianza .........................................................Art. 270
+Salvaguardia del segreto professionale ......................................Art. 271
+Obbligo d’approvazione e autorizzazione di massima ...............Art. 272
+Dati relativi alle comunicazioni e alla fatturazione,
+identificazione degli utenti .........................................................Art. 273
+Procedura di approvazione .........................................................Art. 274
+Fine della sorveglianza ...............................................................Art. 275
+Risultati non utilizzati.................................................................Art. 276
+Utilizzabilità dei risultati provenienti da una sorveglianza
+non approvata .............................................................................Art. 277
+Reperti casuali ............................................................................Art. 278
+Comunicazione ...........................................................................Art. 279
 
-Sezione 5a: Indagine in incognito
-Definizione ...............................................................................Art. 298a
-Condizioni ................................................................................Art. 298b
-Requisiti degli agenti in incognito ed esecuzione .................... Art. 298c
-Fine e comunicazione ...............................................................Art. 298d
+Sezione 2: Sorveglianza mediante apparecchi tecnici di
+sorveglianza
+Scopo dell’impiego di apparecchi tecnici di sorveglianza .........Art. 280
+Condizioni ed esecuzione ...........................................................Art. 281
 
-Titolo sesto: Procedura preliminare
-Capitolo 1: Disposizioni generali
-Definizione e scopo ....................................................................Art. 299
-Avvio della procedura preliminare .............................................Art. 300
-Diritto di denuncia ......................................................................Art. 301
-Obbligo di denuncia ...................................................................Art. 302
-Reati perseguibili a querela di parte o previa
-autorizzazione .............................................................................Art. 303
-Forma della querela ....................................................................Art. 304
-Informazione della vittima e annuncio dei casi ..........................Art. 305
+Sezione 3: Osservazione di persone e cose
+Condizioni ..................................................................................Art. 282
+Comunicazione ...........................................................................Art. 283
 
-Capitolo 2: Procedura investigativa della polizia
-Compiti della polizia ..................................................................Art. 306
-Collaborazione con il pubblico ministero...................................Art. 307
+Sezione 4: Sorveglianza delle relazioni bancarie
+Principio .....................................................................................Art. 284
+Esecuzione ..................................................................................Art. 285
 
-Capitolo 3: Istruzione da parte del pubblico ministero
-Sezione 1: Compiti del pubblico ministero
-Definizione e scopo dell’istruzione ............................................Art. 308
-Apertura dell’istruzione ..............................................................Art. 309
-Decreto di non luogo a procedere ...............................................Art. 310
+Sezione 5: Inchiesta mascherata
+Definizione ...............................................................................Art. 285a
+Condizioni ..................................................................................Art. 286
+Requisiti degli agenti infiltrati ....................................................Art. 287
+Identità fittizia e garanzia dell’anonimato ..................................Art. 288
+Procedura di approvazione .........................................................Art. 289
+Istruzioni prima dell’intervento ..................................................Art. 290
+Persona di contatto .....................................................................Art. 291
+Obblighi dell’agente infiltrato ....................................................Art. 292
+Limiti dell’intervento..................................................................Art. 293
 
-Sezione 2: Svolgimento dell’istruzione
-Raccolta delle prove ed estensione dell’istruzione .....................Art. 311
-Conferimento di mandati alla polizia .........................................Art. 312
-Raccolta delle prove in relazione ad azioni civili .......................Art. 313
-Sospensione ................................................................................Art. 314
-Riattivazione ...............................................................................Art. 315
 153
 
 312.0
 
 Procedura penale
 
-Sezione 3: Conciliazione
-................................................................................................... Art. 316
+Intervento in occasione del perseguimento di reati contro
+la legge sugli stupefacenti .......................................................... Art. 294
+Importi necessari alla conclusione di una transazione
+fittizia ......................................................................................... Art. 295
+Reperti casuali ........................................................................... Art. 296
+Fine dell’intervento .................................................................... Art. 297
+Comunicazione .......................................................................... Art. 298
 
-Sezione 4: Chiusura dell’istruzione
-Interrogatorio finale ................................................................... Art. 317
-Chiusura dell’istruzione ............................................................. Art. 318
+Sezione 5a: Indagine in incognito
+Definizione .............................................................................. Art. 298a
+Condizioni................................................................................ Art. 298b
+Requisiti degli agenti in incognito ed esecuzione.....................Art. 298c
+Fine e comunicazione .............................................................. Art. 298d
 
-Capitolo 4: Abbandono del procedimento e
-promozione dell’accusa
-Sezione 1: Abbandono del procedimento
-Motivi ........................................................................................ Art. 319
-Decreto di abbandono ................................................................ Art. 320
-Notificazione.............................................................................. Art. 321
-Approvazione e impugnazione .................................................. Art. 322
-Riapertura .................................................................................. Art. 323
+Titolo sesto: Procedura preliminare
+Capitolo 1: Disposizioni generali
+Definizione e scopo ................................................................... Art. 299
+Avvio della procedura preliminare ............................................ Art. 300
+Diritto di denuncia ..................................................................... Art. 301
+Obbligo di denuncia ................................................................... Art. 302
+Reati perseguibili a querela di parte o previa
+autorizzazione ............................................................................ Art. 303
+Forma della querela ................................................................... Art. 304
+Informazione della vittima e annuncio dei casi ......................... Art. 305
 
-Sezione 2: Promozione dell’accusa
-Principi ....................................................................................... Art. 324
-Contenuto dell’atto d’accusa ..................................................... Art. 325
-Altre indicazioni e richieste ....................................................... Art. 326
-Notificazione dell’atto d’accusa ................................................ Art. 327
+Capitolo 2: Procedura investigativa della polizia
+Compiti della polizia.................................................................. Art. 306
+Collaborazione con il pubblico ministero .................................. Art. 307
 
-Titolo settimo:
-Procedura dibattimentale di primo grado
-Capitolo 1: Pendenza della causa, preparazione del
-dibattimento e disposizioni generali sul dibattimento
-Pendenza della causa ................................................................. Art. 328
-Esame dell’accusa; sospensione e abbandono del
-procedimento ............................................................................. Art. 329
-Preparazione del dibattimento ................................................... Art. 330
-Indizione del dibattimento ......................................................... Art. 331
-Udienze preliminari ................................................................... Art. 332
-Modifica e estensione dell’accusa ad altri reati ......................... Art. 333
-Rimessione della causa .............................................................. Art. 334
+Capitolo 3: Istruzione da parte del pubblico ministero
+Sezione 1: Compiti del pubblico ministero
+Definizione e scopo dell’istruzione ........................................... Art. 308
+Apertura dell’istruzione ............................................................. Art. 309
+Decreto di non luogo a procedere .............................................. Art. 310
 
-Capitolo 2: Svolgimento del dibattimento
-Sezione 1:
-Autorità giudicante e partecipanti al procedimento
-Composizione dell’autorità giudicante ...................................... Art. 335
-Imputato, difesa d’ufficio e difesa obbligatoria ......................... Art. 336
+Sezione 2: Svolgimento dell’istruzione
+Raccolta delle prove ed estensione dell’istruzione .................... Art. 311
+Conferimento di mandati alla polizia ........................................ Art. 312
+Raccolta delle prove in relazione ad azioni civili ...................... Art. 313
+Sospensione ............................................................................... Art. 314
+Riattivazione .............................................................................. Art. 315
 154
 
 Codice di procedura penale
 
 312.0
 
-Pubblico ministero ......................................................................Art. 337
-Accusatore privato e terzi ...........................................................Art. 338
+Sezione 3: Conciliazione
+....................................................................................................Art. 316
 
-Sezione 2: Inizio del dibattimento
-Apertura; questioni pregiudiziali e incidentali ...........................Art. 339
-Seguito del dibattimento .............................................................Art. 340
+Sezione 4: Chiusura dell’istruzione
+Interrogatorio finale ....................................................................Art. 317
+Chiusura dell’istruzione..............................................................Art. 318
 
-Sezione 3: Procedura probatoria
-Interrogatori ................................................................................Art. 341
-Suddivisione del dibattimento ....................................................Art. 342
-Assunzione delle prove...............................................................Art. 343
-Apprezzamento giuridico divergente..........................................Art. 344
-Chiusura della procedura probatoria...........................................Art. 345
+Capitolo 4: Abbandono del procedimento e
+promozione dell’accusa
+Sezione 1: Abbandono del procedimento
+Motivi .........................................................................................Art. 319
+Decreto di abbandono .................................................................Art. 320
+Notificazione ..............................................................................Art. 321
+Approvazione e impugnazione ...................................................Art. 322
+Riapertura ...................................................................................Art. 323
 
-Sezione 4: Discussione e chiusura del contraddittorio
-Discussione .................................................................................Art. 346
-Chiusura del contraddittorio .......................................................Art. 347
+Sezione 2: Promozione dell’accusa
+Principi .......................................................................................Art. 324
+Contenuto dell’atto d’accusa ......................................................Art. 325
+Altre indicazioni e richieste ........................................................Art. 326
+Notificazione dell’atto d’accusa .................................................Art. 327
 
-Sezione 5: Sentenza
-Deliberazione della sentenza ......................................................Art. 348
-Complementi di prova ................................................................Art. 349
-Carattere vincolante dell’accusa, elementi alla base della
-sentenza ......................................................................................Art. 350
-Pronuncia e comunicazione della sentenza ................................Art. 351
+Titolo settimo:
+Procedura dibattimentale di primo grado
+Capitolo 1: Pendenza della causa, preparazione del
+dibattimento e disposizioni generali sul dibattimento
+Pendenza della causa ..................................................................Art. 328
+Esame dell’accusa; sospensione e abbandono del
+procedimento ..............................................................................Art. 329
+Preparazione del dibattimento ....................................................Art. 330
+Indizione del dibattimento ..........................................................Art. 331
+Udienze preliminari ....................................................................Art. 332
+Modifica e estensione dell’accusa ad altri reati ..........................Art. 333
+Rimessione della causa ...............................................................Art. 334
 
-Titolo ottavo: Procedure speciali
-Capitolo 1: Procedura del decreto d’accusa,
-procedura penale in materia di contravvenzioni
-Sezione 1: Procedura del decreto d’accusa
-Presupposti .................................................................................Art. 352
-Contenuto e notificazione del decreto d’accusa .........................Art. 353
-Opposizione ................................................................................Art. 354
-Procedura in caso di opposizione ...............................................Art. 355
-Procedura dinanzi al tribunale di primo grado ...........................Art. 356
-
-Sezione 2:
-Procedura penale in materia di contravvenzioni
-....................................................................................................Art. 357
-
-Capitolo 2: Procedura abbreviata
-Principi .......................................................................................Art. 358
-Apertura della procedura ............................................................Art. 359
+Capitolo 2: Svolgimento del dibattimento
+Sezione 1:
+Autorità giudicante e partecipanti al procedimento
+Composizione dell’autorità giudicante .......................................Art. 335
+Imputato, difesa d’ufficio e difesa obbligatoria..........................Art. 336
 155
 
 312.0
 
 Procedura penale
 
-Atto d’accusa ............................................................................. Art. 360
-Dibattimento .............................................................................. Art. 361
-Sentenza o decisione di diniego ................................................. Art. 362
+Pubblico ministero ..................................................................... Art. 337
+Accusatore privato e terzi .......................................................... Art. 338
 
-Capitolo 3: Procedura in caso di decisioni giudiziarie
-indipendenti successive
-Competenza ............................................................................... Art. 363
-Procedura ................................................................................... Art. 364
-Decisione ................................................................................... Art. 365
+Sezione 2: Inizio del dibattimento
+Apertura; questioni pregiudiziali e incidentali .......................... Art. 339
+Seguito del dibattimento ............................................................ Art. 340
 
-Capitolo 4: Procedura contumaciale
-Sezione 1: Presupposti e svolgimento
-Presupposti ................................................................................. Art. 366
-Svolgimento e decisione ............................................................ Art. 367
+Sezione 3: Procedura probatoria
+Interrogatori ............................................................................... Art. 341
+Suddivisione del dibattimento ................................................... Art. 342
+Assunzione delle prove .............................................................. Art. 343
+Apprezzamento giuridico divergente ......................................... Art. 344
+Chiusura della procedura probatoria .......................................... Art. 345
 
-Sezione 2: Nuovo giudizio
-Istanza di nuovo giudizio ........................................................... Art. 368
-Procedura ................................................................................... Art. 369
-Nuova sentenza .......................................................................... Art. 370
-Rapporto con l’appello .............................................................. Art. 371
+Sezione 4: Discussione e chiusura del contraddittorio
+Discussione ................................................................................ Art. 346
+Chiusura del contraddittorio ...................................................... Art. 347
 
-Capitolo 5:
-Procedura indipendente in materia di misure
-Sezione 1: Cauzione preventiva
-Presupposti e competenza .......................................................... Art. 372
-Procedura ................................................................................... Art. 373
+Sezione 5: Sentenza
+Deliberazione della sentenza ..................................................... Art. 348
+Complementi di prova ............................................................... Art. 349
+Carattere vincolante dell’accusa, elementi alla base della
+sentenza...................................................................................... Art. 350
+Pronuncia e comunicazione della sentenza................................ Art. 351
+
+Titolo ottavo: Procedure speciali
+Capitolo 1: Procedura del decreto d’accusa,
+procedura penale in materia di contravvenzioni
+Sezione 1: Procedura del decreto d’accusa
+Presupposti ................................................................................. Art. 352
+Contenuto e notificazione del decreto d’accusa ........................ Art. 353
+Opposizione ............................................................................... Art. 354
+Procedura in caso di opposizione .............................................. Art. 355
+Procedura dinanzi al tribunale di primo grado .......................... Art. 356
 
 Sezione 2:
-Procedura applicabile agli imputati penalmente incapaci
-Presupposti e procedura ............................................................. Art. 374
-Decisione ................................................................................... Art. 375
+Procedura penale in materia di contravvenzioni
+................................................................................................... Art. 357
 
-Sezione 3: Procedura indipendente di confisca
-Presupposti ................................................................................. Art. 376
-Procedura ................................................................................... Art. 377
-Assegnamenti al danneggiato .................................................... Art. 378
-
-Titolo nono: Mezzi di ricorso
-Capitolo 1: Disposizioni generali
-Norme applicabili ...................................................................... Art. 379
-Decisioni definitive o non impugnabili ..................................... Art. 380
+Capitolo 2: Procedura abbreviata
+Principi ....................................................................................... Art. 358
+Apertura della procedura ........................................................... Art. 359
 156
 
 Codice di procedura penale
 
 312.0
 
-Legittimazione del pubblico ministero .......................................Art. 381
-Legittimazione delle altre parti ...................................................Art. 382
-Cauzione .....................................................................................Art. 383
-Decorrenza del termine...............................................................Art. 384
-Motivazione e forma...................................................................Art. 385
-Rinuncia e ritiro ..........................................................................Art. 386
-Effetto sospensivo ......................................................................Art. 387
-Provvedimenti cautelari e ordinatori ..........................................Art. 388
-Complementi di prova ................................................................Art. 389
-Procedura scritta .........................................................................Art. 390
-Decisione ....................................................................................Art. 391
-Estensione degli effetti dell’accoglimento di un ricorso ............Art. 392
+Atto d’accusa ..............................................................................Art. 360
+Dibattimento ...............................................................................Art. 361
+Sentenza o decisione di diniego .................................................Art. 362
 
-Capitolo 2: Reclamo
-Ammissibilità e motivi ...............................................................Art. 393
-Inammissibilità ...........................................................................Art. 394
-Giurisdizione di reclamo collegiale ............................................Art. 395
-Forma e termine ..........................................................................Art. 396
-Procedura e decisione .................................................................Art. 397
+Capitolo 3: Procedura in caso di decisioni giudiziarie
+indipendenti successive
+Competenza ................................................................................Art. 363
+Procedura ....................................................................................Art. 364
+Decisione ....................................................................................Art. 365
 
-Capitolo 3: Appello
-Sezione 1: Disposizioni generali
-Ammissibilità e motivi ...............................................................Art. 398
-Annuncio e dichiarazione d’appello ...........................................Art. 399
-Esame preliminare ......................................................................Art. 400
-Appello incidentale .....................................................................Art. 401
-Effetti dell’appello ......................................................................Art. 402
+Capitolo 4: Procedura contumaciale
+Sezione 1: Presupposti e svolgimento
+Presupposti .................................................................................Art. 366
+Svolgimento e decisione .............................................................Art. 367
 
-Sezione 2: Procedura
-Entrata nel merito .......................................................................Art. 403
-Estensione dell’esame ................................................................Art. 404
-Procedura orale ...........................................................................Art. 405
-Procedura scritta .........................................................................Art. 406
-Contumacia e mancata presentazione della memoria .................Art. 407
+Sezione 2: Nuovo giudizio
+Istanza di nuovo giudizio............................................................Art. 368
+Procedura ....................................................................................Art. 369
+Nuova sentenza ...........................................................................Art. 370
+Rapporto con l’appello ...............................................................Art. 371
 
-Sezione 3: Decisione sull’appello
-Nuova sentenza ...........................................................................Art. 408
-Annullamento e rinvio ................................................................Art. 409
+Capitolo 5:
+Procedura indipendente in materia di misure
+Sezione 1: Cauzione preventiva
+Presupposti e competenza...........................................................Art. 372
+Procedura ....................................................................................Art. 373
 
-Capitolo 4: Revisione
-Ammissibilità e motivi di revisione ...........................................Art. 410
+Sezione 2:
+Procedura applicabile agli imputati penalmente incapaci
+Presupposti e procedura ..............................................................Art. 374
+Decisione ....................................................................................Art. 375
+
+Sezione 3: Procedura indipendente di confisca
+Presupposti .................................................................................Art. 376
+Procedura ....................................................................................Art. 377
+Assegnamenti al danneggiato .....................................................Art. 378
+
+Titolo nono: Mezzi di ricorso
+Capitolo 1: Disposizioni generali
+Norme applicabili .......................................................................Art. 379
+Decisioni definitive o non impugnabili ......................................Art. 380
 157
 
 312.0
 
 Procedura penale
 
-Forma e termine ......................................................................... Art. 411
-Esame preliminare ed entrata nel merito ................................... Art. 412
-Decisione ................................................................................... Art. 413
-Nuovo procedimento ................................................................. Art. 414
-Effetti della nuova decisione ..................................................... Art. 415
+Legittimazione del pubblico ministero ...................................... Art. 381
+Legittimazione delle altre parti .................................................. Art. 382
+Cauzione .................................................................................... Art. 383
+Decorrenza del termine .............................................................. Art. 384
+Motivazione e forma .................................................................. Art. 385
+Rinuncia e ritiro ......................................................................... Art. 386
+Effetto sospensivo ...................................................................... Art. 387
+Provvedimenti cautelari e ordinatori ......................................... Art. 388
+Complementi di prova ............................................................... Art. 389
+Procedura scritta ........................................................................ Art. 390
+Decisione ................................................................................... Art. 391
+Estensione degli effetti dell’accoglimento di un ricorso ........... Art. 392
 
-Titolo decimo: Spese procedurali, indennità e
-riparazione del torto morale
-Capitolo 1: Disposizioni generali
-Campo d’applicazione ............................................................... Art. 416
-Onere delle spese derivanti da atti procedurali viziati ............... Art. 417
-Partecipazione di più persone e responsabilità di terzi .............. Art. 418
-Onere delle spese per persone non imputabili ........................... Art. 419
-Regresso ..................................................................................... Art. 420
-Decisione sulle spese ................................................................. Art. 421
+Capitolo 2: Reclamo
+Ammissibilità e motivi .............................................................. Art. 393
+Inammissibilità .......................................................................... Art. 394
+Giurisdizione di reclamo collegiale ........................................... Art. 395
+Forma e termine ......................................................................... Art. 396
+Procedura e decisione ................................................................ Art. 397
 
-Capitolo 2: Spese procedurali
-Definizione ................................................................................ Art. 422
-Principi ....................................................................................... Art. 423
-Calcolo ed emolumenti .............................................................. Art. 424
-Sospensione e condono .............................................................. Art. 425
-Spese a carico dell’imputato e di chi è parte in un
-procedimento indipendente in materia di misure....................... Art. 426
-Spese a carico dell’accusatore privato e del querelante............. Art. 427
-Assunzione delle spese nella procedura di ricorso .................... Art. 428
+Capitolo 3: Appello
+Sezione 1: Disposizioni generali
+Ammissibilità e motivi .............................................................. Art. 398
+Annuncio e dichiarazione d’appello .......................................... Art. 399
+Esame preliminare ..................................................................... Art. 400
+Appello incidentale .................................................................... Art. 401
+Effetti dell’appello ..................................................................... Art. 402
 
-Capitolo 3: Indennizzo e riparazione del torto morale
-Sezione 1: Imputato
-Pretese ........................................................................................ Art. 429
-Riduzione e rifiuto dell’indennizzo e della riparazione del
-torto morale ................................................................................ Art. 430
-Provvedimenti coercitivi ingiustificati ...................................... Art. 431
-Pretese nei confronti dell’accusatore privato e del
-querelante ................................................................................... Art. 432
+Sezione 2: Procedura
+Entrata nel merito ...................................................................... Art. 403
+Estensione dell’esame ................................................................ Art. 404
+Procedura orale .......................................................................... Art. 405
+Procedura scritta ........................................................................ Art. 406
+Contumacia e mancata presentazione della memoria ................ Art. 407
 
-Sezione 2: Accusatore privato e terzi
-Accusatore privato ..................................................................... Art. 433
-Terzi ........................................................................................... Art. 434
+Sezione 3: Decisione sull’appello
+Nuova sentenza .......................................................................... Art. 408
+Annullamento e rinvio ............................................................... Art. 409
 
-Sezione 3: Disposizioni particolari
-Prescrizione................................................................................ Art. 435
+Capitolo 4: Revisione
+Ammissibilità e motivi di revisione ........................................... Art. 410
 158
 
 Codice di procedura penale
 
 312.0
 
-Indennizzo e riparazione del torto morale nell’ambito della
-procedura di ricorso ....................................................................Art. 436
+Forma e termine ..........................................................................Art. 411
+Esame preliminare ed entrata nel merito ....................................Art. 412
+Decisione ....................................................................................Art. 413
+Nuovo procedimento ..................................................................Art. 414
+Effetti della nuova decisione ......................................................Art. 415
 
-Titolo undicesimo:
-Giudicato ed esecuzione delle decisioni penali
-Capitolo 1: Giudicato
-Passaggio in giudicato ................................................................Art. 437
-Accertamento del giudicato ........................................................Art. 438
+Titolo decimo: Spese procedurali, indennità e
+riparazione del torto morale
+Capitolo 1: Disposizioni generali
+Campo d’applicazione ................................................................Art. 416
+Onere delle spese derivanti da atti procedurali viziati ................Art. 417
+Partecipazione di più persone e responsabilità di terzi ...............Art. 418
+Onere delle spese per persone non imputabili ............................Art. 419
+Regresso .....................................................................................Art. 420
+Decisione sulle spese ..................................................................Art. 421
 
-Capitolo 2: Esecuzione delle decisioni penali
-Esecuzione delle pene e delle misure .........................................Art. 439
-Carcerazione di sicurezza ...........................................................Art. 440
-Prescrizione della pena ...............................................................Art. 441
-Esecuzione delle decisioni concernenti le spese
-procedurali e le altre prestazioni finanziarie...............................Art. 442
-Esecuzione delle sentenze penali quanto agli aspetti civili ........Art. 443
-Pubblicazioni ufficiali ................................................................Art. 444
+Capitolo 2: Spese procedurali
+Definizione .................................................................................Art. 422
+Principi .......................................................................................Art. 423
+Calcolo ed emolumenti ...............................................................Art. 424
+Sospensione e condono...............................................................Art. 425
+Spese a carico dell’imputato e di chi è parte in un
+procedimento indipendente in materia di misure .......................Art. 426
+Spese a carico dell’accusatore privato e del querelante .............Art. 427
+Assunzione delle spese nella procedura di ricorso .....................Art. 428
 
-Titolo dodicesimo: Disposizioni finali
-Capitolo 1: Disposizioni d’esecuzione
-....................................................................................................Art. 445
+Capitolo 3: Indennizzo e riparazione del torto morale
+Sezione 1: Imputato
+Pretese.........................................................................................Art. 429
+Riduzione e rifiuto dell’indennizzo e della riparazione del
+torto morale ................................................................................Art. 430
+Provvedimenti coercitivi ingiustificati .......................................Art. 431
+Pretese nei confronti dell’accusatore privato e del
+querelante ...................................................................................Art. 432
 
-Capitolo 2: Adeguamento della legislazione
-Abrogazione e modifica del diritto vigente ................................Art. 446
-Disposizioni di coordinamento ...................................................Art. 447
+Sezione 2: Accusatore privato e terzi
+Accusatore privato ......................................................................Art. 433
+Terzi ............................................................................................Art. 434
 
-Capitolo 3: Disposizioni transitorie
-Sezione 1: Disposizioni procedurali generali
-Diritto applicabile .......................................................................Art. 448
-Competenza ................................................................................Art. 449
-
-Sezione 2: Procedura dibattimentale di primo grado e
-procedure speciali
-Procedura dibattimentale di primo grado ...................................Art. 450
-Decisioni giudiziarie indipendenti successive ............................Art. 451
-Procedura contumaciale..............................................................Art. 452
-
-Sezione 3: Procedura di ricorso
-Decisioni emanate prima dell’entrata in vigore del
-presente Codice ..........................................................................Art. 453
-
+Sezione 3: Disposizioni particolari
+Prescrizione ................................................................................Art. 435
 159
 
 312.0
 
 Procedura penale
 
+Indennizzo e riparazione del torto morale nell’ambito della
+procedura di ricorso ................................................................... Art. 436
+
+Titolo undicesimo:
+Giudicato ed esecuzione delle decisioni penali
+Capitolo 1: Giudicato
+Passaggio in giudicato ............................................................... Art. 437
+Accertamento del giudicato ....................................................... Art. 438
+
+Capitolo 2: Esecuzione delle decisioni penali
+Esecuzione delle pene e delle misure ........................................ Art. 439
+Carcerazione di sicurezza .......................................................... Art. 440
+Prescrizione della pena .............................................................. Art. 441
+Esecuzione delle decisioni concernenti le spese
+procedurali e le altre prestazioni finanziarie .............................. Art. 442
+Esecuzione delle sentenze penali quanto agli aspetti civili ....... Art. 443
+Pubblicazioni ufficiali ................................................................ Art. 444
+
+Titolo dodicesimo: Disposizioni finali
+Capitolo 1: Disposizioni d’esecuzione
+................................................................................................... Art. 445
+
+Capitolo 2: Adeguamento della legislazione
+Abrogazione e modifica del diritto vigente ............................... Art. 446
+Disposizioni di coordinamento .................................................. Art. 447
+
+Capitolo 3: Disposizioni transitorie
+Sezione 1: Disposizioni procedurali generali
+Diritto applicabile ...................................................................... Art. 448
+Competenza ............................................................................... Art. 449
+
+Sezione 2: Procedura dibattimentale di primo grado e
+procedure speciali
+Procedura dibattimentale di primo grado .................................. Art. 450
+Decisioni giudiziarie indipendenti successive ........................... Art. 451
+Procedura contumaciale ............................................................. Art. 452
+
+Sezione 3: Procedura di ricorso
+Decisioni emanate prima dell’entrata in vigore del
+presente Codice .......................................................................... Art. 453
+
+160
+
+Codice di procedura penale
+
+312.0
+
 Decisioni emanate dopo l’entrata in vigore del presente
-Codice ........................................................................................ Art. 454
+Codice .........................................................................................Art. 454
 
 Sezione 4: Opposizione contro i decreti d’accusa;
 procedimenti su azione penale privata
-Opposizione contro i decreti d’accusa ....................................... Art. 455
-Procedimenti su azione penale privata ...................................... Art. 456
+Opposizione contro i decreti d’accusa ........................................Art. 455
+Procedimenti su azione penale privata .......................................Art. 456
 
 Sezione 5: Disposizione transitoria della modifica del 28
 settembre 2012
-................................................................................................. Art. 456a
+..................................................................................................Art. 456a
 
 Capitolo 4: Referendum ed entrata in vigore
-................................................................................................... Art. 457
+....................................................................................................Art. 457
 
-160
+161
+
+312.0
+
+162
+
+Procedura penale
