@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "314.3"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/78169/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/78171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15679"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 314.3
 
 Heilmittelverordnung
-vom 21. Juni 2011 (Stand 1. Juni 2016)
+vom 21. Juni 2011 (Stand 1. Oktober 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -71,11 +71,8 @@ Kantonsapotheke
 
 Die Kantonsapotheke ist neben der Erfüllung der Vollzugsaufgaben zuständig
 für:
-a) Sicherstellung der Versorgung des Kantonsspitals mit:
-1. Arzneimitteln durch Beschaffung und Herstellung;
-2. Reagenzien und Chemikalien;
-b) Sicherstellung der Belieferung der Spitalverbunde und Psychiatrieverbunde
-mit Arzneimitteln zu günstigen Bedingungen;
+a)* …
+b)* …
 c) Vermittlung von Informationen über den sicheren Umgang mit Arzneimitteln;
 d) Beschaffung und Lagerung von Arzneimitteln für Katastrophen und Notlagen.
 1
@@ -106,6 +103,8 @@ Die Vollzugsbehörde erteilt Betrieben die Bewilligung zur Lagerung von Blut und
 labilen Blutprodukten, wenn diese nachweisen, dass:
 a) sie die geeigneten qualitätssichernden Massnahmen ergreifen, um den sachgemässen Umgang mit Blut und Blutprodukten sicherzustellen; 9
 b) die für die Lagerung verantwortliche Person über die notwendige Sachkenntnis und Erfahrung verfügt;
+c) geeignete Räumlichkeiten und Einrichtungen vorhanden sind;
+d) die Sicherheit der Produkte gewährleistet ist.
 1
 
 6
@@ -121,8 +120,6 @@ Art. 6 Abs. 2 AMBV, SR 812.212.1.
 Art. 37 HMG, SR 812.21.
 
 314.3
-c) geeignete Räumlichkeiten und Einrichtungen vorhanden sind;
-d) die Sicherheit der Produkte gewährleistet ist.
 Art. 5
 
 Rezepte für Heilmittel
@@ -157,6 +154,19 @@ Vorbehalten bleiben abweichende Bestimmungen über die Verschreibung von
 Betäubungsmitteln12 sowie von Fütterungsarzneimitteln und Arzneimittel-Vormischungen.13
 3
 
+III. Detailhandel
+1. Detailhandelsbetriebe
+Art. 7
+
+(3.)
+(3.1.)
+
+Arten
+
+Zum Detailhandel gehören:
+a) öffentliche Apotheken;
+1
+
 10
 11
 12
@@ -171,26 +181,12 @@ Art. 16 f. TAMV, SR 812.212.27.
 3
 
 314.3
-
-III. Detailhandel
-1. Detailhandelsbetriebe
-Art. 7
-
-(3.)
-(3.1.)
-
-Arten
-
-Zum Detailhandel gehören:
-a) öffentliche Apotheken;
 b) ärztliche und zahnärztliche Privatapotheken zur Abgabe von Arzneimitteln an
 Patientinnen und Patienten;
 c) tierärztliche Privatapotheken zur Abgabe von Arzneimitteln für Tiere und
 Tiergruppen;
 d) Spital- und Heimapotheken zur Abgabe an Spitalpatientinnen und Spitalpatienten oder an Heimbewohnerinnen und Heimbewohner;
 e) Drogerien.
-1
-
 2
 
 Die Vollzugsbehörde veröffentlicht ein Verzeichnis der Detailhandelsbetriebe.
@@ -234,13 +230,6 @@ Die Leiterin oder der Leiter führt den Detailhandelsbetrieb fachlich unabhängi
 
 Entgegenstehende Vertragsbestimmungen sind unwirksam.
 
-14
-
-4
-
-http://www.kantonsapotheke.sg.ch/gesetze-richtlinien.
-
-314.3
 Art. 11
 
 Räumlichkeiten und Einrichtungen
@@ -251,6 +240,13 @@ Einrichtungen zur fachgerechten Beschaffung, Lagerung, Herstellung und Abgabe
 von Arzneimitteln.
 1
 
+14
+
+4
+
+http://www.kantonsapotheke.sg.ch/gesetze-richtlinien.
+
+314.3
 Arzneimittel der Abgabekategorie 15 A bis D sind Dritten nicht zugänglich und
 werden getrennt von anderen Waren aufbewahrt.
 2
@@ -296,15 +292,6 @@ b) ausserhalb der Geschäftsräumlichkeiten eines Detailhandelsbetriebs in Verke
 2. Tierärztinnen und Tierärzte bei Bestandes- oder Betriebsbesuchen.
 1
 
-15
-16
-
-Art. 23 bis 26 VAM, SR 812.212.21.
-Art. 26 VAM, SR 812.212.21.
-
-5
-
-314.3
 2
 
 Die Vollzugsbehörde kann die Abgabe an Messen und Ausstellungen bewilligen.
@@ -316,6 +303,15 @@ b) Form
 
 Humanarzneimittel werden in der Originalpackung abgegeben.
 
+15
+16
+
+Art. 23 bis 26 VAM, SR 812.212.21.
+Art. 26 VAM, SR 812.212.21.
+
+5
+
+314.3
 Wird ausnahmsweise eine Teilpackung abgegeben, werden schriftlich festgehalten:
 a) die Abgabestelle;
 b) die Bezeichnung und Stärke des Arzneimittels;
@@ -356,6 +352,14 @@ c) sorgt bei Abwesenheit für eine Vertretung.
 Die Stellvertretung richtet sich nach der Verordnung über die Ausübung der medizinischen Berufe vom 21. Juni 2011.19
 2
 
+Art. 18
+
+Tätigkeiten im Bereich der Gesundheitsvorsorge
+
+Apothekerinnen und Apotheker übernehmen Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur Verhütung von Krankheiten. Sie haben insbesondere Ärztinnen und Ärzte, Patientinnen und Patienten und Kundinnen und
+Kunden pharmazeutisch zu beraten.
+1
+
 17
 18
 19
@@ -368,14 +372,6 @@ Art. 9 Abs. 2 Bst. a HMG, SR 812.21.
 sGS 312.0.
 
 314.3
-Art. 18
-
-Tätigkeiten im Bereich der Gesundheitsvorsorge
-
-Apothekerinnen und Apotheker übernehmen Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur Verhütung von Krankheiten. Sie haben insbesondere Ärztinnen und Ärzte, Patientinnen und Patienten und Kundinnen und
-Kunden pharmazeutisch zu beraten.
-1
-
 Sie sind namentlich auch befugt, Blutdruck-, Cholesterin- und Blutzuckermessungen durchzuführen.
 2
 
@@ -414,6 +410,20 @@ Die Vollzugsbehörde erteilt die Bewilligung für den Versandhandel, wenn die
 bundesrechtlichen Bedingungen 23 erfüllt sind.
 1
 
+4. Privatapotheken
+Art. 22
+
+(3.4.)
+
+Betriebsbewilligung
+
+Die Vollzugsbehörde erteilt die Betriebsbewilligung, wenn:
+a) die gesuchstellende Person einen der folgenden Berufe ausübt:
+1. Ärztin oder Arzt;
+2. Zahnärztin oder Zahnarzt;
+3. Tierärztin oder Tierarzt;
+1
+
 20
 21
 22
@@ -427,21 +437,7 @@ Art. 27 Abs. 2 HMG, SR 812.21; Art. 29 VAM, SR 812.212.21.
 7
 
 314.3
-4. Privatapotheken
-Art. 22
-
-(3.4.)
-
-Betriebsbewilligung
-
-Die Vollzugsbehörde erteilt die Betriebsbewilligung, wenn:
-a) die gesuchstellende Person einen der folgenden Berufe ausübt:
-1. Ärztin oder Arzt;
-2. Zahnärztin oder Zahnarzt;
-3. Tierärztin oder Tierarzt;
 b) durch Inspektion festgestellt worden ist, dass die Vorschriften zur Führung eines Detailhandelsbetriebs erfüllt sind.
-1
-
 Art. 23
 
 Arzneimittelabgabe
@@ -487,13 +483,13 @@ wenn keine Arzneimittel hergestellt oder direkt an Patientinnen oder Patienten z
 Verwendung ausserhalb des stationären Bereichs abgegeben werden.
 2
 
-8
-
-314.3
 Lässt der Betrieb Arzneimittel im Auftrag herstellen, zieht er periodisch eine Inhaberin oder einen Inhaber eines eidgenössischen oder eidgenössisch anerkannten
 Apothekerdiploms für die Auftragserteilung, die Qualitätssicherung und die Sicherung der korrekten Anwendung bei.
 3
 
+8
+
+314.3
 Art. 26
 
 b) Ausnahme
@@ -543,12 +539,17 @@ b) ist während der Öffnungszeiten in der Regel anwesend;
 c) sorgt bei Abwesenheit für eine Vertretung.
 1
 
-9
-
-314.3
 Die Tätigkeit von Stellvertreterinnen und Stellvertretern sowie Personen unter
 Aufsicht richtet sich nach der Verordnung über die Ausübung von Berufen der Gesundheitspflege vom 21. Juni 2011.24
 2
+
+24
+
+sGS 312.1.
+
+9
+
+314.3
 
 IV. Weitere Berechtigungen zur Abgabe oder Anwendung von
 Arzneimitteln
@@ -592,20 +593,19 @@ Die anwendungsberechtigte Person hält die Bestimmungen dieses Erlasses über
 den Detailhandel ein.
 2
 
-24
+Die Kantonsapotheke untersagt die Anwendung von verschreibungspflichtigen
+Arzneimitteln, wenn gegen die Bestimmungen dieses Erlasses über den Detailhandel verstossen wird oder andere als die von ihr bezeichneten Arzneimittel eingesetzt werden.
+3
+
 25
 26
 
 10
 
-sGS 312.1.
 Art. 25a VAM, SR 812.212.21.
 SR 812.212.27.
 
 314.3
-Die Kantonsapotheke untersagt die Anwendung von verschreibungspflichtigen
-Arzneimitteln, wenn gegen die Bestimmungen dieses Erlasses über den Detailhandel verstossen wird oder andere als die von ihr bezeichneten Arzneimittel eingesetzt werden.
-3
 
 V. Kantonale Ethikkommission
 Art. 33*
@@ -664,14 +664,14 @@ Die Vollzugsbehörde entzieht die Bewilligung, wenn die Voraussetzungen zur
 Herstellung oder Abgabe von Heilmitteln nicht mehr gegeben sind.
 1
 
-11
-
-314.3
 Sie kann bei Verstössen gegen die Vorschriften der Heilmittelgesetzgebung oder
 dieses Erlasses, insbesondere bei mangelnder Qualitätssicherung, vorschriftswidriger Lagerung, Überwachung oder Abgabe von Arzneimitteln, die Bewilligung zur
 Herstellung oder Abgabe einschränken oder entziehen.
 2
 
+11
+
+314.3
 Sie zeigt den Entzug oder die Einschränkung der Bewilligung unter Einräumung
 einer angemessenen Frist zur Behebung der Mängel oder der Einreichung eines
 Massnahmenplans an.
@@ -744,6 +744,8 @@ nGS 16–83 (sGS 314.3).
 Bestimmung
 Erlass
 Art. 2a
+Art. 2a, Abs. 1, a)
+Art. 2a, Abs. 1, b)
 Art. 33
 Art. 33, Abs. 2
 Art. 34
@@ -762,6 +764,8 @@ Art. 37, Abs. 1
 Grunderlass
 eingefügt
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -778,6 +782,8 @@ geändert
 nGS-Fundstelle
 46–93
 47–47
+2016-076
+2016-076
 2016-046
 2014-013
 2016-046
@@ -795,6 +801,8 @@ nGS-Fundstelle
 Erlassdatum
 21.06.2011
 24.01.2012
+05.04.2016
+05.04.2016
 30.06.2015
 01.01.2014
 30.06.2015
@@ -812,6 +820,8 @@ Erlassdatum
 Vollzugsbeginn
 01.09.2011
 keine Angabe
+01.10.2016
+01.10.2016
 01.06.2016
 01.01.2014
 01.06.2016
@@ -842,6 +852,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 46–93
@@ -859,6 +871,8 @@ nGS-Fundstelle
 2016-046
 2016-046
 2016-046
+2016-076
+2016-076
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -877,6 +891,8 @@ Erlassdatum
 30.06.2015
 30.06.2015
 30.06.2015
+05.04.2016
+05.04.2016
 
 Vollzugsbeginn
 01.09.2011
@@ -894,6 +910,8 @@ keine Angabe
 01.06.2016
 01.06.2016
 01.06.2016
+01.10.2016
+01.10.2016
 
 Bestimmung
 Erlass
@@ -911,5 +929,11 @@ Art. 34
 Art. 35
 Art. 36
 Art. 37
+Art. 2a, Abs. 1, a)
+Art. 2a, Abs. 1, b)
 
 13
+
+314.3
+
+14
