@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "746"
 title: "Kaminfegertarif"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/59879/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/59880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11331"
 format: "pdf"
 ---
 
 Nr. 746
 Kaminfegertarif
-vom 6. Februar 1996 (Stand 1. Januar 2013)
+vom 6. Februar 1996 (Stand 1. Oktober 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 75 des Gesetzes über den Feuerschutz vom 5. November 1957 1,
@@ -174,8 +174,7 @@ Nr. 746
 
 Rechnungsstellung
 Der Kaminfeger ist verpflichtet, dem Kunden den detaillierten Arbeitsrapport auf dem
-von der Gebäudeversicherung genehmigten Formular auszuhändigen. Das Formular
-enthält den Zeitaufwand, den Rechnungsbetrag und die Grundsätze des Tarifs.
+von der Gebäudeversicherung genehmigten Formular auszuhändigen. Das Formular enthält den Zeitaufwand, den Rechnungsbetrag und die Grundsätze des Tarifs.
 1
 
 2
@@ -228,18 +227,21 @@ Element
 Erlass
 § 13
 Anhang 1
+Anhang 1
 Anhang 2
 
 Beschlussdatum
 06.02.1996
 13.02.2009
 14.11.2006
+28.06.2016
 29.11.2011
 
 Inkrafttreten
 01.03.1996
 01.03.2009
 01.01.2007
+01.10.2016
 01.01.2012
 
 Änderung
@@ -247,11 +249,13 @@ Erstfassung
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 1996 36
 G 2009 55
 G 2006 331
+G 2016 124
 G 2011 371
 
 6
@@ -264,23 +268,27 @@ Beschlussdatum
 14.11.2006
 13.02.2009
 29.11.2011
+28.06.2016
 
 Inkrafttreten
 01.03.1996
 01.01.2007
 01.03.2009
 01.01.2012
+01.10.2016
 
 Element
 Erlass
 Anhang 1
 § 13
 Anhang 2
+Anhang 1
 
 Änderung
 Erstfassung
 Inhalt geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
@@ -288,20 +296,21 @@ G 1996 36
 G 2006 331
 G 2009 55
 G 2011 371
+G 2016 124
 
 Nr. 746-A1
 
 1
 Anhang 1
-(Stand 01.01.2007)
+(Stand 01.10.2016)
 
 Stundenansatz und Umrechnungstabelle
 Der Stundenansatz exkl. MWSt. beträgt
 für Meister und Gesellen
 für Lehrlinge
 
-Fr. 72.–
-Fr. 27.–
+Fr. 79.80
+Fr. 30.00
 
 Umrechnungstabelle
 Arbeiten nach Vorgabezeit
@@ -309,69 +318,6 @@ Grundtaxe
 Vorgabezeit
 
 Arbeiten nach Aufwand
-
-in Min.
-
-Meister, Gesellen
-Lehrlinge
-in Fr.
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-15
-20
-30
-40
-50
-60
-70
-80
-90
-100
-110
-120
-130
-140
-150
-160
-170
-
-1.20
-2.40
-3.60
-4.80
-6.00
-7.20
-8.40
-9.60
-10.80
-12.00
-18.00
-24.00
-36.00
-48.00
-60.00
-72.00
-84.00
-96.00
-108.00
-120.00
-132.00
-144.00
-156.00
-168.00
-180.00
-192.00
-204.00
-
 Zeitaufwand
 
 Meister, Gesellen
@@ -380,6 +326,12 @@ Lehrlinge
 
 in Min.
 
+Meister, Gesellen
+Lehrlinge
+in Fr.
+
+in Min.
+
 in Fr.
 
 in Fr.
@@ -412,61 +364,117 @@ in Fr.
 160
 170
 
-1.20
-2.40
-3.60
-4.80
-6.00
-7.20
-8.40
-9.60
-10.80
-12.00
-18.00
-24.00
-36.00
-48.00
-60.00
-72.00
-84.00
-96.00
-108.00
-120.00
-132.00
-144.00
-156.00
-168.00
-180.00
-192.00
-204.00
+1.33
+2.66
+3.99
+5.32
+6.65
+7.98
+9.31
+10.64
+11.97
+13.30
+19.95
+26.60
+39.90
+53.20
+66.50
+79.80
+93.10
+106.40
+119.70
+133.00
+146.30
+159.60
+172.90
+186.20
+199.50
+212.80
+226.10
 
-0.45
-0.90
-1.35
-1.80
-2.25
-2.70
-3.15
-3.60
-4.05
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+15
+20
+30
+40
+50
+60
+70
+80
+90
+100
+110
+120
+130
+140
+150
+160
+170
+
+1.33
+2.66
+3.99
+5.32
+6.65
+7.98
+9.31
+10.64
+11.97
+13.30
+19.95
+26.60
+39.90
+53.20
+66.50
+79.80
+93.10
+106.40
+119.70
+133.00
+146.30
+159.60
+172.90
+186.20
+199.50
+212.80
+226.10
+
+0.50
+1.00
+1.50
+2.00
+2.50
+3.00
+3.50
+4.00
 4.50
-6.75
-9.00
-13.50
-18.00
-22.50
-27.00
-31.50
-36.00
-40.50
+5.00
+7.50
+10.00
+15.00
+20.00
+25.00
+30.00
+35.00
+40.00
 45.00
-49.50
-54.00
-58.50
-63.00
-67.50
-72.00
-76.50
+50.00
+55.00
+60.00
+65.00
+70.00
+75.00
+80.00
+85.00
 
 2
 
@@ -477,29 +485,6 @@ Grundtaxe
 Vorgabezeit
 
 Arbeiten nach Aufwand
-
-in Min.
-
-Meister, Gesellen
-Lehrlinge
-in Fr.
-
-180
-190
-200
-210
-220
-230
-240
-
-216.00
-228.00
-240.00
-252.00
-264.00
-276.00
-288.00
-
 Zeitaufwand
 
 Meister, Gesellen
@@ -508,6 +493,12 @@ Lehrlinge
 
 in Min.
 
+Meister, Gesellen
+Lehrlinge
+in Fr.
+
+in Min.
+
 in Fr.
 
 in Fr.
@@ -520,21 +511,37 @@ in Fr.
 230
 240
 
-216.00
-228.00
-240.00
-252.00
-264.00
-276.00
-288.00
+239.40
+252.70
+266.00
+279.30
+292.60
+305.90
+319.20
 
-81.00
-85.50
+180
+190
+200
+210
+220
+230
+240
+
+239.40
+252.70
+266.00
+279.30
+292.60
+305.90
+319.20
+
 90.00
-94.50
-99.00
-103.50
-108.00
+95.00
+100.00
+105.00
+110.00
+115.00
+120.00
 
 Nr. 746-A2
 
