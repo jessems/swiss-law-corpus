@@ -4,8 +4,8 @@ sr: "442.125"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/458"
 title: "Ordinanza del DFI del 5 luglio 2016 concernente il regime di promozione in favore delle organizzazioni di operatori culturali non professionisti"
 lang: "it"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/458/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-458-20160901-it-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/458/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-458-20161001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente il regime di promozione in favore delle
 organizzazioni di operatori culturali non professionisti
-del 5 luglio 2016 (Stato 1° settembre 2016)
+del 5 luglio 2016 (Stato 1° ottobre 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 28 capoverso 1 della legge dell’11 dicembre 20091 sulla promozione
@@ -39,6 +39,16 @@ gestione del volontariato e le prestazioni a favore dei membri.
 come canto, musica o teatro.
 3 Non sussiste alcun diritto a un sostegno.
 
+RU 2016 2819
+1
+RS 442.1
+
+1
+
+442.125
+
+Promozione della cultura
+
 Sezione 3: Requisiti di promozione
 Art. 3
 1 Le organizzazioni devono:
@@ -50,16 +60,6 @@ essere attive in almeno due regioni linguistiche;
 b.
 
 essere attive in modo continuativo da almeno tre anni;
-
-RU 2016 2819
-1
-RS 442.1
-
-1
-
-442.125
-
-Promozione della cultura
 
 c.
 
@@ -74,8 +74,7 @@ rappresentare almeno 2500 membri attivi.
 
 a.
 
-offerta di formazione e perfezionamento professionale costantemente
-aggiornata;
+offerta di formazione e perfezionamento professionale costantemente aggiornata;
 
 b.
 
@@ -98,9 +97,9 @@ Art. 4
 1 Per il calcolo dei contributi è determinante il numero di membri attivi rappresen-
 
 tati.
-2 I contributi ammontano al massimo al 25 per cento dei costi dell’attività corrente
+2 I contributi ammontano al massimo al 50 per cento dei costi dell’attività corrente
 
-dell’organizzazione ai sensi dell’articolo 2 capoverso 1.
+dell’organizzazione ai sensi dell’articolo 2 capoverso 1.2
 
 Sezione 5: Procedura e ulteriori disposizioni
 Art. 5
@@ -112,6 +111,19 @@ Procedura
 
 entro il 31 ottobre dell’anno precedente il periodo di promozione quadriennale. Per il
 periodo 2017–2020 le richieste devono essere inoltrate entro il 31 ottobre 2016.
+
+2
+
+2
+
+Nuovo testo giusta il n. I dell’O del DFI del 6 set. 2016, in vigore dal 1° ott. 2016
+(RU 2016 3175).
+
+Regime di promozione in favore delle organizzazioni di operatori culturali
+non professionisti. O del DFI
+
+442.125
+
 3 Le richieste devono documentare l’adempimento dei requisiti di promozione e
 
 contenere tutte le informazioni necessarie al calcolo dei contributi.
@@ -119,15 +131,7 @@ contenere tutte le informazioni necessarie al calcolo dei contributi.
 
 in particolare l’ammontare dei contributi e le prestazioni che i beneficiari devono
 fornire.
-
-2
-
-Regime di promozione in favore delle organizzazioni di operatori culturali
-non professionisti. O del DFI
-
 Art. 6
-
-442.125
 
 Oneri
 
@@ -150,7 +154,7 @@ Art. 7
 Disposizione transitoria
 
 Per le procedure ancora in corso al momento dell’entrata in vigore della presente
-ordinanza si applica l’ordinanza del DFI del 25 novembre 20152 concernente il
+ordinanza si applica l’ordinanza del DFI del 25 novembre 20153 concernente il
 regime di promozione 2016 in favore delle organizzazioni di operatori culturali non
 professionisti.
 Art. 8
@@ -159,7 +163,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2016.
 
-2
+3
 
 [RU 2015 5609]
 
