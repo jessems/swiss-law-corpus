@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Procédure pénale militaire du 23 mars 1979 (PPM)"
 short: "PPM"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20160101-fr-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20161001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Procédure pénale militaire
 322.1
 
 (PPM)
-du 23 mars 1979 (Etat le 1er janvier 2016)
+du 23 mars 1979 (Etat le 1er octobre 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 20 de la constitution12,
@@ -58,7 +58,7 @@ et, en règle générale, revêtir le grade de premier-lieutenant au moins.
 RO 1979 1059
 1
 [RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 60 de la Cst. du
-18 avril 1999 (RS 101).
+18 avr. 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. V 1 de la LF du 24 mars 2000 sur la création et l’adaptation
 de bases légales concernant le traitement de données personnelles, en vigueur depuis le
@@ -151,8 +151,8 @@ troupe et des formations qui relèvent de sa juridiction.8
 
 2
 
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 2002, en vigueur depuis
-le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 2002, en vigueur depuis le
+1er janv. 2004 (RO 2003 3957; FF 2002 816).
 Terme supprimé par le ch. III de la LF du 3 oct. 2003, avec effet au 1er mars 2004
 (RO 2004 921; FF 2002 7285). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle expression selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le
@@ -635,12 +635,12 @@ que le cas de récusation s’est produit ou qu’elles en ont eu connaissance, 
 26
 27
 
-Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 Introduite par le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
 depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 Introduite par le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
 depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
@@ -913,8 +913,7 @@ sur les conséquences légales de son défaut.
 
 Nouvelle teneur de la phrase selon le ch. II 12 de l’annexe 1 au CPP du 5 oct. 2007, en
 vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’aide aux
-victimes, en vigueur depuis le 1er janv. 2009 (RO 2008 1607; FF 2005 6683).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’aide aux victimes, en vigueur depuis le 1er janv. 2009 (RO 2008 1607; FF 2005 6683).
 Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle
 partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009
 (RO 2009 701; FF 2007 7845).
@@ -1745,18 +1744,17 @@ Introduit par le ch. II 12 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur dep
 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée
 (RO 1979 1170; FF 1976 I 521 II 1529). Abrogé par le ch. 3 de l’annexe à la LF du
-6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication,
-avec effet au 1er janv. 2002 (RO 2001 3096; FF 1998 3689).
+6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication, avec
+effet au 1er janv. 2002 (RO 2001 3096; FF 1998 3689).
 Introduit par le ch. 16 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-Abrogé par le ch. 3 de l’annexe à la LF du 6 oct. 2000 sur la surveillance de
-la correspondance par poste et télécommunication, avec effet au 1er janv. 2002
-(RO 2001 3096; FF 1998 3689).
-Anciennement avant l’art. 73a. Introduite par le ch. II 12 de l’annexe 1 au CPP du 5 oct.
-2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Abrogé par le ch. 3 de l’annexe à la LF du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication, avec effet au 1er janv. 2002 (RO 2001 3096;
+FF 1998 3689).
+Anciennement avant l’art. 73a. Introduite par le ch. II 12 de l’annexe 1 au CPP du
+5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée
 (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon le ch. II de la LF du
-14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis
-le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
+14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le
+1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
 
 25
 
@@ -2184,15 +2182,15 @@ l’intéressé, ils doivent témoigner, sauf si l’intérêt au secret l’emp
 71
 
 Selon le ch. IV 4 et 5 de la LF du 23 mars 1979 sur la protection de la vie privée
-(RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les
-nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
+(RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les nos 11
+à 15 et les anciens art. 71 à 218, les nos 74 à 221.
 Nouvelle teneur selon le ch. II 12 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
 le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Selon le ch. IV 4 et 5 de la LF du 23 mars 1979 sur la protection de la vie privée
-(RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les
-nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
-Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+(RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les nos 11
+à 15 et les anciens art. 71 à 218, les nos 74 à 221.
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 Introduite par le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
 depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 Nouvelle teneur selon l’art. 48 ch. 3 de la LF du 18 mars 2011 sur les professions de la
@@ -2261,8 +2259,8 @@ déposition peut en dépendre.
 
 32
 
-Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 RS 321.0
 RS 311.0
 
@@ -2757,8 +2755,8 @@ ou le président du tribunal prend les mesures de protection nécessaires.
 RS 311.0
 Introduite par le ch. I de la LF du 19 déc. 2003, en vigueur depuis le 1er juin 2004
 (RO 2004 2691; FF 2003 693).
-Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 39
 
@@ -2826,8 +2824,8 @@ modifier l’apparence et la voix de la personne entendue ou camoufler celle-ci;
 Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle
 partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009
 (RO 2009 701; FF 2007 7845).
-Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 Procédure pénale militaire
 
@@ -3359,8 +3357,9 @@ CPM) ou sur une réintégration (art. 89 CP119);
 c.120 le domicile du prévenu est inconnu ou il n’a pas de domicile de notification
 en Suisse;
 d.121 lorsqu’il y a lieu de statuer sur des prétentions civiles contestées;
-e.122 une dégradation (art. 35 CPM), une exclusion de l’armée (art. 48 et 49 CPM)
-ou une mesure prévue aux art. 47, 50 ou 50b CPM entre en considération.
+e.122 une dégradation (art. 35 CPM), une exclusion de l’armée (art. 48 et 49
+CPM), une mesure prévue aux art. 47, 50 ou 50b CPM ou une expulsion
+(art. 49a ou 49abis CPM) entre en considération.
 Art. 120
 
 Forme et contenu
@@ -3393,7 +3392,6 @@ le dispositif;
 
 fbis.123 la décision, brièvement motivée, sur la révocation du sursis (art. 119,
 al. 1bis);
-
 116
 
 117
@@ -3423,13 +3421,12 @@ RS 311.0
 Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle
 partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009
 (RO 2009 701; FF 2007 7845).
-Introduite par le ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions,
-en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+Introduite par le ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en
+vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
 Introduite par selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie
-générale du CPM et autres adaptations; RO 2009 701; FF 2007 7845). Nouvelle teneur
-selon le ch. 3 de l’annexe à la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité,
-l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015
-(RO 2014 2055; FF 2012 8151).
+générale du CPM et autres adaptations; RO 2009 701; FF 2007 7845). Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121, al. 3 à 6,
+Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016
+(RO 2016 2329; FF 2013 5373).
 Introduite par selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie
 générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009
 (RO 2009 701; FF 2007 7845).
@@ -4829,8 +4826,8 @@ cassation.
 166
 
 RS 0.101
-Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 167 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
 
