@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "258.210"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2014-02-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/258.210/versions/2875/show_as_json"
+version: "2016-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/258.210/versions/3915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4734"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über den Justizvollzug
 
 (Justizvollzugsverordnung, JVV)
 
-Vom 11. Februar 2014 (Stand 16. Februar 2014)
+Vom 11. Februar 2014 (Stand 1. Oktober 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf Art. 372 ff. des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 1937[^1], Art. 235 Abs. 5 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^2], Art. 3 der Schweizerischen Jugendstrafprozessordnung (Jugendstrafprozessordnung, JStPO) vom 20. März 2009[^3], Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 2005[^4], §§ 33 und 39 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober 2010[^5], § 13 Abs. 4 des Gesetzes über den Vollzug der Zwangsmassnahmen im Ausländerrecht vom 17. März 2010[^6], § 2 Abs. 1 des Gesetzes über den Vollzug der Strafurteile (Strafvollzugsgesetz) vom 13. Dezember 2007[^7] und das Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006[^8]
+gestützt auf Art. 372 ff. des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 1937[^1], Art. 235 Abs. 5 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^2], Art. 3 der Schweizerischen Jugendstrafprozessordnung (Jugendstrafprozessordnung, JStPO) vom 20. März 2009[^3], Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 2005[^4], §§ 33 und 39 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober 2010[^5], § 13 Abs. 4 des Gesetzes über den Vollzug der Zwangsmassnahmen im Ausländerrecht vom 17. März 2010[^6], § 2 Abs. 1 des Gesetzes über den Vollzug der Strafurteile (Strafvollzugsgesetz) vom 13. Dezember 2007[^7] und das Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006[^8],
 
 beschliesst:
 
@@ -51,7 +51,7 @@ beschliesst:
 - d) Vollzugszentrum Klosterfiechten;
 - e) Bewährungshilfe.
 
-### 1.2.2. Zuständigkeiten der einzelnen Abteilungen
+### 1.2.2. Zuständigkeit \*
 
 ###### § 3 Strafvollzug
 
@@ -109,6 +109,10 @@ beschliesst:
 - e) sie vermittelt Fachhilfe in den Bereichen Wohnen, Arbeit und Ausbildung, Finanzen, Beziehung, Freizeit sowie Gesundheitspflege und Therapie,
 - f) sie leistet zudem Sozialberatung und Vermittlung von Fachhilfe, die freiwillig in Anspruch genommen werden können, bei Personen während der Strafuntersuchung sowie bei Inhaftierten in den kantonalen Vollzugseinrichtungen, soweit diese nicht über einen eigenen Sozialdienst verfügen.
 
+###### § 7a \* Migrationsamt
+
+<sup>1</sup> Das Migrationsamt ist zuständig für den Vollzug der Landesverweisungen nach den Art. 66a ff. StGB und den Art. 49a ff. des Militärstrafgesetzes vom 13. Juni 1927.
+
 # 2. Teil: Straf- und Massnahmenvollzug
 
 ## 2.1. Vollzug von Freiheitsstrafen
@@ -145,7 +149,7 @@ beschliesst:
 
 <sup>2</sup> Die eingewiesenen Personen dürfen nur die von der Ärztin bzw. dem Arzt der Vollzugseinrichtung zugelassenen oder verschriebenen Medikamente besitzen und einnehmen. Eingewiesene Personen, die ihre Strafe in der Halbgefangenschaft oder im Arbeitsexternat verbüssen, haben für die von ihnen benötigten Medikamente ein ärztliches Zeugnis vorzuweisen.
 
-<sup>3</sup> Die Leitung der Vollzugseinrichtung kann jederzeit Effekten-, Raum- und Personenkontrollen durch das zuständige Personal anordnen. Weiter können Urin-, Atemluft- und Blutproben sowie Kontrollen von Körperöffnungen angeordnet werden. Bei positivem Befund werden die Kosten der eingewiesenen Person übertragen.
+<sup>3</sup> Die Leitung der Vollzugseinrichtung kann jederzeit Effekten-, Raum- und Personenkontrollen durch das zuständige Personal anordnen. Weiter können Urin-, Atemluft-, Haar- und Blutproben sowie Kontrollen von Körperöffnungen angeordnet werden. Bei positivem Befund werden die Kosten der eingewiesenen Person übertragen. \*
 
 <sup>4</sup> Zellenkontrollen erfolgen grundsätzlich in Anwesenheit der eingewiesenen Person. In begründeten Fällen kann die Kontrolle auch in Abwesenheit der eingewiesenen Person durchgeführt werden. Die eingewiesene Person ist über die Kontrolle und deren Gründe zu orientieren.
 
@@ -475,9 +479,9 @@ beschliesst:
 
 ###### § 50 Anwendbare Bestimmungen
 
-<sup>1</sup> Für die Zeit, während der sich die betroffene Person in der in § 2 Abs. 3 lit. d bezeichneten Vollzugseinrichtung aufhält, sind die §§ 8-40 sinngemäss anwendbar, mit Ausnahme der §§ 26 Abs. 4 und 33 Abs. 3. Zudem gelten die nachfolgenden Bestimmungen, welche den §§ 8-40 vorgehen.
+<sup>1</sup> Für die Zeit, während der sich die betroffene Person in der in § 2 Abs. 2 lit. d bezeichneten Vollzugseinrichtung aufhält, sind die §§ 8-40 sinngemäss anwendbar, mit Ausnahme der §§ 26 Abs. 4, 33 Abs. 3 und 34 Abs. 1. Zudem gelten die nachfolgenden Bestimmungen, welche den §§ 8-40 vorgehen. \*
 
-### 2.3.1. Wohn- und Arbeitsexternat
+### 2.3.1. Arbeitsexternat \*
 
 ###### § 51 Phasenplan
 
@@ -489,7 +493,7 @@ beschliesst:
 
 <sup>2</sup> Vom Einkommen sind insbesondere in Abzug zu bringen:
 
-- a) ein Pensionskostenanteil;
+- a) \* ein Vollzugskostenanteil;
 - b) Taschengeld;
 - c) allfällige weitere Auslagen der eingewiesenen Person;
 - d) Prämien für die Kranken-, Unfall- und Haftpflichtversicherung.
@@ -558,7 +562,7 @@ beschliesst:
 
 ###### § 62 Anwendungsbereich und Dauer
 
-<sup>1</sup> Electronic Monitoring kann als Alternative zum Normalvollzug von Freiheitsstrafen in Höhe von 20 Tagen bis zwölf Monaten oder als Vollzugsstufe am Ende oder an Stelle des Arbeitsexternats für die Dauer von einem Monat bis zu zwölf Monaten zur Anwendung gelangen.
+<sup>1</sup> Electronic Monitoring kann für den Vollzug einer Freiheitsstrafe von 20 Tagen bis zu zwölf Monaten oder anstelle des Arbeitsexternates oder des Wohn- und Arbeitsexternats für die Dauer von mindestens drei bis höchstens zwölf Monaten zur Anwendung gelangen. \*
 
 <sup>2</sup> Bei nach Jugendstrafrecht zu beurteilenden oder beurteilten Personen kann Electronic Monitoring durch die zuständige Stelle auch als Ersatzmassnahme für Untersuchungs- oder Sicherheitshaft sowie im Vollzug von Schutzmassnahmen und Freiheitsentzügen angeordnet werden.
 
@@ -571,7 +575,7 @@ beschliesst:
 - a) die verurteilte Person ihr Einverständnis zu dieser Form des Vollzugs erklärt hat;
 - b) die verurteilte Person einen festgelegten Kostenbeitrag an die Vollzugskosten von Fr. 25 pro Tag leistet, soweit sie dazu unter Berücksichtigung ihrer finanziellen Verhältnisse in der Lage ist;
 - c) die verurteilte Person über eine Wohnung verfügt und bereit ist, den zuständigen Mitarbeiterinnen bzw. Mitarbeitern im Rahmen des Electronic Monitoring Programms Zugang zu dieser zu gewähren;
-- d) die Wohnung der verurteilten Person über einen Telefonanschluss verfügt und die verurteilte Person die technisch bedingten Verbindungsgebühren übernimmt, soweit sie dazu unter Berücksichtigung ihrer finanziellen Verhältnisse in der Lage ist;
+- d) \* die Wohnung der verurteilten Person über einen Telefonanschluss oder ein technisch ausreichendes Mobilfunknetz verfügt und die verurteilte Person die technisch bedingten Verbindungsgebühren übernimmt, soweit sie dazu unter Berücksichtigung ihrer finanziellen Verhältnisse in der Lage ist;
 - e) das schriftliche Einverständnis aller mit der verurteilten Person in derselben Wohnung lebenden erwachsenen Personen vorliegt;
 - f) die verurteilte Person körperlich und geistig in der Lage ist, einem angemessenen Arbeits-, Ausbildungs- oder Beschäftigungsprogramm nachzugehen;
 - g) die verurteilte Person eine Arbeits- bzw. Ausbildungsstelle oder – etwa im Falle invalider oder mit Erziehungsaufgaben betrauter Personen – eine geeignete anderweitige Tagesstruktur aufweist und sich schriftlich damit einverstanden erklärt, dass die betreffenden Stellen über den Vollzug der Freiheitsstrafe in Form des Electronic Monitoring informiert werden;
@@ -583,7 +587,7 @@ beschliesst:
 
 <sup>1</sup> Die Abteilung Strafvollzug kann der verurteilten Person auf deren Antrag hin den ganzen oder teilweisen Vollzug einer Freiheitsstrafe in Form des Electronic Monitoring bewilligen.
 
-<sup>2</sup> Das Gesuch, eine Strafe ganz oder teilweise in Form des Electronic Monitoring zu verbüssen, ist spätestens 30 Tage vor Strafantritt bzw. vor dem beabsichtigten Übertritt ins Electronic Monitoring Programm schriftlich bei der Abteilung Strafvollzug einzureichen, welche nach Prüfung der formellen Voraussetzungen das Gesuch der Vollzugseinrichtung zur Stellungnahme überweist.
+<sup>2</sup> Das Gesuch, eine Strafe ganz oder teilweise in Form des Electronic Monitoring zu verbüssen, ist spätestens 60 Tage vor Strafantritt bzw. vor dem beabsichtigten Übertritt ins Electronic Monitoring Programm schriftlich bei der Abteilung Strafvollzug einzureichen, welche nach Prüfung der formellen Voraussetzungen das Gesuch der Vollzugseinrichtung zur Stellungnahme überweist. \*
 
 <sup>3</sup> Sind die Rahmenbedingungen erfüllt, unterzeichnen die verurteilte Person und die Vollzugseinrichtung eine Vollzugsvereinbarung. Darin verpflichtet sich die verurteilte Person insbesondere, das Regime des Electronic Monitoring einzuhalten und alle künftigen Änderungen im persönlichen Umfeld anzuzeigen.
 
@@ -591,7 +595,7 @@ beschliesst:
 
 ###### § 65 Vollzug
 
-<sup>1</sup> Während der Dauer der Strafverbüssung in Form des Electronic Monitoring wird die betroffene Person durch eine Mitarbeiterin bzw. einen Mitarbeiter der Vollzugseinrichtung betreut. Die psychosoziale Beratung und Betreuung durch die Bewährungshilfe Basel-Stadt oder durch freiwillige Organisationen wird beibehalten.
+<sup>1</sup> Während der Dauer der Strafverbüssung in Form des Electronic Monitoring wird die betroffene Person durch eine Mitarbeiterin bzw. einen Mitarbeiter der Vollzugseinrichtung betreut. \*
 
 <sup>2</sup> Während der gesamten Dauer der Strafverbüssung in Form des Electronic Monitoring ist den Anweisungen der zuständigen Mitarbeiterin bzw. des zuständigen Mitarbeiters der Vollzugseinrichtung Folge zu leisten.
 
@@ -599,11 +603,11 @@ beschliesst:
 
 <sup>4</sup> Es besteht kein Anspruch auf Freizeit ausserhalb der Wohnung zur freien Verfügung. Die Gewährung von Freizeit ausserhalb der Wohnung zur freien Verfügung bemisst sich progressiv nach der zu durchlaufenden Progressionsphase des Electronic Monitoring.
 
-<sup>5</sup> Freizeit ausserhalb der Wohnung zur freien Verfügung richtet sich nach folgendem Progressionsplan, wobei öffentliche Feiertage als Sonntage gelten:
+<sup>5</sup> Freizeiten ausserhalb der Wohnungen zur freien Verfügung richten sich nach dem von der Vollzugseinrichtung festzulegenden Progressionsplan. \*
 
-- a) erstes und zweites Wochenende: 5 Stunden samstags und 5 Stunden sonntags;
-- b) drittes und viertes Wochenende: 8 Stunden samstags und 8 Stunden sonntags;
-- c) vom fünften Wochenende an: von Freitag 17.00 Uhr bis Montag 08.00 Uhr.
+- a) \* …
+- b) \* …
+- c) \* …
 
 <sup>6</sup> Beim Übertritt in das Electronic Monitoring Programm im Rahmen der Verbüssung einer längeren Freiheitsstrafe wird mit derjenigen Progressionsphase begonnen, welche für die übertretende Person eine mindestens gleichwertige Progressionsphase bedeutet.
 
@@ -815,12 +819,40 @@ KB 15.02.2014
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 11.02.2014 | 16.02.2014 | Erlass | Erstfassung | KB 15.02.2014 |
+| 13.09.2016 | 01.10.2016 | Titel 1.2.2. | geändert | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 7a | eingefügt | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 11 Abs. 3 | geändert | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 50 Abs. 1 | geändert | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | Titel 2.3.1. | geändert | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 52 Abs. 2, lit. a) | geändert | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 62 Abs. 1 | geändert | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 63 Abs. 1, lit. d) | geändert | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 64 Abs. 2 | geändert | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 65 Abs. 1 | geändert | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 65 Abs. 5 | geändert | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 65 Abs. 5, lit. a) | aufgehoben | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 65 Abs. 5, lit. b) | aufgehoben | KB 17.09.2016 |
+| 13.09.2016 | 01.10.2016 | § 65 Abs. 5, lit. c) | aufgehoben | KB 17.09.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.02.2014 | 16.02.2014 | Erstfassung | KB 15.02.2014 |
+| Titel 1.2.2. | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 7a | 13.09.2016 | 01.10.2016 | eingefügt | KB 17.09.2016 |
+| § 11 Abs. 3 | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 50 Abs. 1 | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| Titel 2.3.1. | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 52 Abs. 2, lit. a) | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 62 Abs. 1 | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 63 Abs. 1, lit. d) | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 64 Abs. 2 | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 65 Abs. 1 | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 65 Abs. 5 | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 65 Abs. 5, lit. a) | 13.09.2016 | 01.10.2016 | aufgehoben | KB 17.09.2016 |
+| § 65 Abs. 5, lit. b) | 13.09.2016 | 01.10.2016 | aufgehoben | KB 17.09.2016 |
+| § 65 Abs. 5, lit. c) | 13.09.2016 | 01.10.2016 | aufgehoben | KB 17.09.2016 |
 
 [^1]: SR 311.0.
 [^2]: SR 312.0.
