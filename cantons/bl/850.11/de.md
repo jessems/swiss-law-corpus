@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/14345/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/14348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Sozialhilfeverordnung (SHV)
-Vom 25. September 2001 (Stand 1. Januar 2016)
+Vom 25. September 2001 (Stand 1. Oktober 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung1) sowie gestützt auf die
@@ -275,16 +275,21 @@ GS 34.0262
 § 15
 Weitere notwendige Aufwendungen (§ 6 Abs. 1 SHG)
 1
-Als weitere notwendige Aufwendungen gelten insbesondere:
+Als weitere notwendige Aufwendungen können unter Beachtung des Individualisierungsgrundsatzes, des Verhältnismässigkeitsprinzips und des
+Wirtschaftlichkeitsprinzips insbesondere erbracht werden: *
 a. * Mietzinsdepot für die Wohnung in der Niederlassungsgemeinde,
 b.
 zweckmässige Wohnausstattung,
 c.
 ausserordentliche Erwerbsunkosten,
-cbis. * ausserordentliche Aufwendungen für die Teilnahme an einem Förderungsprogramm oder für die Ausübung einer Beschäftigung,
-d. * Aufwendungen für Freizeitaktivitäten von Kindern bis maximal CHF 600
+bis *
+c . ausserordentliche Aufwendungen für die Teilnahme an einem Förderungsprogramm oder für die Ausübung einer Beschäftigung,
+*
+d.
+Aufwendungen für Freizeitaktivitäten von Kindern bis maximal CHF 600
 pro Kind und Jahr,
-dbis. * Aufwendungen von Kindern für notwendige schulische Belange,
+bis *
+d . Aufwendungen von Kindern für notwendige schulische Belange,
 dter. * Aufwendungen für den Besuch von Spielgruppen,
 e. * ...
 f.
@@ -298,8 +303,7 @@ Gemeinde,
 k. * bei Wegzug aus der Gemeinde angemessene Umzugskosten, ein Zehrgeld für 1 Monat in der Höhe von § 9 sowie die angemessenen Wohnungskosten der Zuzugsgemeinde für 1 Monat,
 l*
 Prämien für die Haftpflicht- und Hausratversicherung,
-*
-m. Gebühren für Personalausweise.
+m. * Gebühren für Personalausweise.
 § 16
 Freie Einkünfte und freie Vermögensbeträge (§ 7 Abs. 3 SHG)
 1
@@ -307,18 +311,17 @@ Als freie Einkünfte gelten
 a. * ein die Selbständigkeit und Selbsthilfe erhaltender und fördernder Anteil
 am Erwerbseinkommen, jedoch pro Monat mindestens CHF 100 und
 höchstens CHF 400 pro Person oder CHF 700 pro Haushalt;
-*
-b.
-zusätzlich CHF 3'000 pro Jahr bei Erwerbseinkommen, das Personen
+b. * zusätzlich CHF 3'000 pro Jahr bei Erwerbseinkommen, das Personen
 ohne eigenen Haushalt bis zum 20. Altersjahr neben der Ausbildung verdienen;
 c.
 ein angemessenes Mass von Genugtuungssummen und Integritätsentschädigungen.
-d. * Gefälligkeitszuwendungen bei der Teilnahme an einem Förderungsprogramm oder bei der Ausübung einer Beschäftigung.
+*
+d.
+Gefälligkeitszuwendungen bei der Teilnahme an einem Förderungsprogramm oder bei der Ausübung einer Beschäftigung.
 2
 Die freien Vermögensbeträge betragen für *
 a. * 1 unterstützte Person: CHF 2'200;
 b. * 2 unterstützte Personen: CHF 3'400;
-c. * 3 unterstützte Personen: CHF 4'200;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -327,6 +330,7 @@ GS 34.0262
 
 7
 
+c. * 3 unterstützte Personen: CHF 4'200;
 d. * 4 unterstützte Personen: CHF 4'700;
 e. * 5 und mehr unterstützte Personen: CHF 5'300.
 3
@@ -377,8 +381,6 @@ Die Unterstützung ist befristet bis maximal 1 Jahr auf Nothilfe herabzusetzen,
 wenn *
 a.
 die Unterstützung aufgrund schuldhafter Pflichtverletzung gemäss Absatz 1 um das Höchstmass herabgesetzt wurde,
-b.
-die Pflichtverletzung andauert oder erneut Pflichten verletzt werden, und
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -387,6 +389,8 @@ GS 34.0262
 
 8
 
+b.
+die Pflichtverletzung andauert oder erneut Pflichten verletzt werden, und
 c.
 die Herabsetzung auf Nothilfe angedroht wurde.
 4
@@ -428,7 +432,9 @@ c.
 die obligatorischen Versicherungen,
 d.
 die medizinische Behandlung und Pflege,
-e. * die Eingliederung.
+*
+e.
+die Eingliederung.
 2
 Die Dauer der Entschädigung richtet sich nach der Dauer der erhaltenen Bundesgelder.
 
@@ -2189,6 +2195,16 @@ geändert
 
 GS 2015.087
 
+30.08.2016
+
+01.10.2016
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2016.038
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -2725,6 +2741,16 @@ eingefügt
 
 GS 34.1067
 
+§ 15 Abs. 1
+
+30.08.2016
+
+01.10.2016
+
+geändert
+
+GS 2016.038
+
 § 15 Abs. 1, lit. a.
 
 27.04.2010
@@ -3005,16 +3031,6 @@ eingefügt
 
 GS 2015.072
 
-§ 18 Abs. 5
-
-24.11.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.072
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -3031,6 +3047,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 18 Abs. 5
+
+24.11.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.072
 
 § 18 Abs. 6
 
@@ -3432,16 +3458,6 @@ eingefügt
 
 GS 2015.072
 
-§ 27 Abs. 1, lit. d.
-
-24.11.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.072
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -3458,6 +3474,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 27 Abs. 1, lit. d.
+
+24.11.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.072
 
 § 27 Abs. 1, lit. e.
 
