@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20160101-de-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20161001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des WBF
 
 910.181
 
-vom 22. September 1997 (Stand am 1. Januar 2016)
+vom 22. September 1997 (Stand am 1. Oktober 2016)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 11 Absatz 2, 12 Absatz 2, 13 Absatz 3bis, 15 Absatz 2,
@@ -28,8 +28,8 @@ Art. 15
 
 Pflanzenschutzmittel
 
-Die Pflanzenschutzmittel nach Anhang 1 sind in der biologischen Landwirtschaft
-zugelassen.
+Die in der biologischen Landwirtschaft zugelassenen Pflanzenschutzmittel und die
+besonderen Vorschriften zu deren Verwendung sind in Anhang 1 festgelegt.
 Art. 2
 
 Dünger6
@@ -48,7 +48,7 @@ verwendet werden:8
 AS 1997 2519
 1
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 2
 SR 910.18
 3
@@ -58,8 +58,8 @@ Fassung gemäss Ziff. I der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2
 Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2002 228).
 5
-Fassung gemäss Ziff. I der V des WBF vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4292).
+Fassung gemäss Ziff. I der V des WBF vom 1. Sept. 2016, in Kraft seit 1. Okt. 2016
+(AS 2016 3183).
 6
 Ausdruck gemäss Ziff. I der V des WBF vom 13. März 2001, in Kraft seit 1. April 2001
 (AS 2001 1322). Diese Änd. ist im gesamten Erlass berücksichtigt.
@@ -126,7 +126,7 @@ bei der Verarbeitung von Hefe
 
 verwendet werden:13
 a.14 Stoffe nach Anhang 3a;
-
+b.
 9
 10
 11
@@ -135,6 +135,8 @@ a.14 Stoffe nach Anhang 3a;
 14
 
 2
+
+Erzeugnisse und Stoffe nach Artikel 3 Absatz 1 Buchstaben b und d.
 
 Fassung gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6357).
@@ -150,11 +152,7 @@ Fassung gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2
 
 Biologische Landwirtschaft. V des WBF
 
-b.
-
 910.181
-
-Erzeugnisse und Stoffe nach Artikel 3 Absatz 1 Buchstaben b und d.
 
 2 Das
 
@@ -221,6 +219,11 @@ d.
 teilweise Entalkoholisierung von Wein gemäss Anhang 2 Nummer 38
 AlkGV;
 
+e.
+
+Behandlung mit Kationenaustauschern zur Weinsteinstabilisierung des
+Weins nach Anhang 2 Nummer 41 AlkGV.
+
 Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6357).
 Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Fassung
@@ -232,12 +235,8 @@ AlkGV ist keine offizielle Abkürzung; sie wird nur in dieser Verordnung verwend
 3
 
 910.181
-e.
 
 Förderung der Landwirtschaft im Allgemeinen
-
-Behandlung mit Kationenaustauschern zur Weinsteinstabilisierung des
-Weins nach Anhang 2 Nummer 41 AlkGV.
 
 4 Önologische Verfahren und Behandlungen, die nach dem 1. Januar 2014 vom EDI
 
@@ -571,7 +570,9 @@ Honig, vorzugsweise aus derselben biologischen Bienenhaltungseinheit, zu verwend
 anstelle von biologisch erzeugtem Honig biologisch erzeugter Zuckersirup oder
 biologisch erzeugter Futterteig verwendet werden, insbesondere wenn eine Kristallisierung des Honigs auf Grund der klimatischen Verhältnisse (z. B. infolge Bildung
 von Melizitosehonig) dies erfordert.33
+4 Künstliche Fütterung ist nur zwischen der letzten Honigernte und 15 Tage vor dem
 
+Beginn der nächsten Nektar- oder Honigtautrachtzeit zulässig.
 31
 32
 33
@@ -588,9 +589,6 @@ Biologische Landwirtschaft. V des WBF
 
 910.181
 
-4 Künstliche Fütterung ist nur zwischen der letzten Honigernte und 15 Tage vor dem
-
-Beginn der nächsten Nektar- oder Honigtautrachtzeit zulässig.
 5 Die künstliche Fütterung ist im Bienenstockverzeichnis mit folgenden Angaben
 
 einzutragen: Art des Erzeugnisses, Daten, Mengen und Völker, in denen sie angewandt wird.
@@ -639,7 +637,8 @@ sie unabdingbar sind und durch einen Tierarzt verschrieben werden.
 
 teln durchgeführt, so sind die betreffenden Bienenvölker während des Behandlungszeitraums in Isolierbienenstöcke zu überführen, und das gesamte Wachs ist durch
 Wachs zu ersetzen, das den Bedingungen dieser Verordnung entspricht. Anschliessend gilt für diese Bienenvölker der Umstellungszeitraum von einem Jahr. Diese
-Bestimmung gilt nicht bei einer Behandlung mit Ameisensäure, Milchsäure, Essig-
+Bestimmung gilt nicht bei einer Behandlung mit Ameisensäure, Milchsäure, Essigsäure und Oxalsäure sowie den Substanzen Menthol, Thymol, Eukalyptol und
+Kampfer zur Bekämpfung der Varroatose.
 
 34
 
@@ -651,8 +650,6 @@ SR 916.401
 
 Förderung der Landwirtschaft im Allgemeinen
 
-säure und Oxalsäure sowie den Substanzen Menthol, Thymol, Eukalyptol und
-Kampfer zur Bekämpfung der Varroatose.
 5 Müssen
 
 Tierarzneimittel verwendet werden, so sind die Art des Mittels (einschliesslich des pharmakologischen Wirkstoffs) sowie die Einzelheiten der Diagnose, die Posologie (Dosierung), die Art der Verabreichung, die Dauer der Behandlung und die gesetzliche Wartezeit in einem Verzeichnis genau anzugeben und der
@@ -693,6 +690,15 @@ Massnahmen zur Erfüllung dieser Anforderung sind aufzuzeichnen.
 7 Die Entnahme der Honigwaben sowie die Massnahmen der Honiggewinnung sind
 
 im Bienenstockverzeichnis zu vermerken.
+Art. 16
+
+Eigenschaften der Bienenstöcke und des bei der Bienenzucht
+verwendeten Materials
+
+1 Die
+
+Bienenstöcke müssen hauptsächlich aus natürlichen Materialien bestehen,
+welche die Umwelt oder die Imkereierzeugnisse nicht kontaminieren können.
 
 35
 36
@@ -708,17 +714,7 @@ Fassung gemäss Ziff. I der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2
 
 Biologische Landwirtschaft. V des WBF
 
-Art. 16
-
 910.181
-
-Eigenschaften der Bienenstöcke und des bei der Bienenzucht
-verwendeten Materials
-
-1 Die
-
-Bienenstöcke müssen hauptsächlich aus natürlichen Materialien bestehen,
-welche die Umwelt oder die Imkereierzeugnisse nicht kontaminieren können.
 
 2 In den Bienenstöcken dürfen, ausser zur Krankheits- und Seuchenbekämpfung, nur
 
@@ -761,9 +757,12 @@ alle Kontrollunterlagen und Beförderungs- und Handelspapiere des betreffenden P
 b.40 eine Warenuntersuchung der betreffenden Sendung vorgenommen haben
 oder eine ausdrückliche Erklärung des Exporteurs erhalten haben, aus der
 hervorgeht, dass die Sendung gemäss den Bestimmungen der Bio-Verordnung oder der Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni
+200741 über die ökologische/biologische Produktion und die Kennzeichnung
+von ökologischen/biologischen Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91 produziert und aufbereitet worden ist.
 38
 39
 40
+41
 
 Eingefügt durch Ziff. I der V des WBF vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4292).
@@ -771,6 +770,8 @@ Fassung gemäss Ziff. I der V des WBF vom 28. Okt. 2015, in Kraft seit 1. Jan. 2
 (AS 2015 4519).
 Fassung gemäss Ziff. I der V des WBF vom 1. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2577).
+ABl. L 189 vom 20.7.2007, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 967/2008
+des Rates vom 29. Sept. 2008, ABl. L 264 vom 3.10.2008, S. 1.
 
 11
 
@@ -778,8 +779,6 @@ Fassung gemäss Ziff. I der V des WBF vom 1. Mai 2009, in Kraft seit 1. Juli 200
 
 Förderung der Landwirtschaft im Allgemeinen
 
-200741 über die ökologische/biologische Produktion und die Kennzeichnung
-von ökologischen/biologischen Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91 produziert und aufbereitet worden ist.
 3 Sie bestätigt mit der Erklärung in Feld 15 der Kontrollbescheinigung, dass das
 
 betreffende Produkt gemäss den Bestimmungen der Bio-Verordnung oder der Verordnung (EG) Nr. 834/2007 produziert worden ist.42
@@ -818,18 +817,18 @@ ausgefüllt hat.47
 
 Feld 18 der Kontrollbescheinigung, dass er die Annahme der Sendung gemäss
 Anhang 1 Ziffer 8.5 der Bio-Verordnung vorgenommen hat. Anschliessend sendet er
-41
+das Original an den in Feld 11 der Kontrollbescheinigung genannten Importeur. Der
+Importeur muss die Kontrollbescheinigung mindestens zwei Jahre lang aufbewahren.48
 42
 43
 44
 45
 46
 47
+48
 
 12
 
-ABl. L 189 vom 20.7.2007, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 967/2008
-des Rates vom 29. Sept. 2008, ABl. L 264 vom 3.10.2008, S. 1.
 Fassung gemäss Ziff. I der V des WBF vom 1. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2577).
 Aufgehoben durch Ziff. I der V des WBF vom 31. Okt. 2012, mit Wirkung seit
@@ -841,14 +840,14 @@ Fassung gemäss Ziff. I der V des WBF vom 1. Mai 2009, in Kraft seit 1. Juli 200
 (AS 2009 2577).
 Fassung gemäss Ziff. I der V des WBF vom 21. Mai 2014, in Kraft seit 1. Juli 2014
 (AS 2014 1589).
+Fassung gemäss Ziff. I der V des WBF vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2369).
 
 Biologische Landwirtschaft. V des WBF
 
-910.181
-
-das Original an den in Feld 11 der Kontrollbescheinigung genannten Importeur. Der
-Importeur muss die Kontrollbescheinigung mindestens zwei Jahre lang aufbewahren.48
 Art. 16e
+
+910.181
 
 Aufbereitung einer Sendung vor der Verzollung
 
@@ -884,20 +883,6 @@ jeweiligen Partien und werden der Zertifizierungsstelle des Empfängers vorgeleg
 rung in Feld 15 der Teilkontrollbescheinigung, dass die Annahme der Lieferung
 gemäss Anhang 1 Ziffer 8.5 der Bio-Verordnung erfolgt ist. Er muss die Teilkontrollbescheinigung mindestens zwei Jahre lang aufbewahren.49
 
-48
-49
-
-Fassung gemäss Ziff. I der V des WBF vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2369).
-Fassung gemäss Ziff. I der V des WBF vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2369).
-
-13
-
-910.181
-
-Förderung der Landwirtschaft im Allgemeinen
-
 2b. Abschnitt:50
 Informationssystem für biologisches Saatgut und vegetatives
 Vermehrungsmaterial
@@ -913,11 +898,23 @@ erhältlich ist, werden auf Antrag des Anbieters in das Informationssystem für 
 2 Voraussetzungen für die Aufnahme ist, dass der Anbieter:
 
 a.
+49
+50
 
 nachweist, dass er oder, wenn der Anbieter nur mit vorverpacktem Saatgut
 oder vegetativem Vermehrungsmaterial handelt, das letzte Unternehmen,
-sich dem in Kapitel 5 der Bio-Verordnung genannten Kontrollverfahren unterstellt hat;
+Fassung gemäss Ziff. I der V des WBF vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2369).
+Eingefügt durch Ziff. I der V des WBF vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5357).
 
+13
+
+910.181
+
+Förderung der Landwirtschaft im Allgemeinen
+
+sich dem in Kapitel 5 der Bio-Verordnung genannten Kontrollverfahren unterstellt hat;
 b.
 
 nachweist, dass das Saatgut oder das vegetative Vermehrungsmaterial, das in
@@ -939,11 +936,6 @@ Art. 16h
 Eingetragene Informationen
 
 Jede Eintragung muss mindestens folgende Angaben enthalten:
-
-50
-
-14
-
 a.
 
 den wissenschaftlichen Namen der Art und die Sortenbezeichnung;
@@ -968,14 +960,8 @@ den Termin, von dem an das Saatgut oder das vegetative Vermehrungsmaterial verf�
 f.
 
 den Namen und/oder die Codenummer der für die Kontrolle des Unternehmens zuständigen Kontrollbehörde oder -stelle.
-Eingefügt durch Ziff. I der V des WBF vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5357).
-
-Biologische Landwirtschaft. V des WBF
 
 Art. 16i
-
-910.181
 
 Liste des ausreichend verfügbaren Saatguts und vegetativem
 Vermehrungsmaterials
@@ -989,7 +975,14 @@ Zugang zu den Daten
 
 Die Daten des Informationssystems müssen den Verwendern von Saatgut oder
 vegetativem Vermehrungsmaterial und der Öffentlichkeit über das Internet zugänglich sein.
+
+14
+
+Biologische Landwirtschaft. V des WBF
+
 Art. 16k
+
+910.181
 
 Jährlicher Bericht
 
@@ -1026,15 +1019,26 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
+Übergangsbestimmungen der Änderung vom 2. November 200654
+Biologische Produkte dürfen noch bis zum 31. Dezember 2007 gemäss den bisherigen Bestimmungen von Anhang 3 Teil A und B hergestellt und abgegeben werden.
+Am 31. Dezember 2007 vorhandene Bestände dürfen noch bis zu ihrer Erschöpfung
+abgegeben werden.
+
+Übergangsbestimmungen zur Änderung vom 1. Dezember 201155
+
 51
 52
 53
+54
+55
 
 Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2002 228).
 Aufgehoben durch Ziff. V 16 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Ursprünglich Art. 5.
+AS 2006 5165
+AS 2011 5975. Aufgehoben durch Ziff. I der V des WBF vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6357).
 
 15
 
@@ -1042,12 +1046,6 @@ Ursprünglich Art. 5.
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Übergangsbestimmungen der Änderung vom 2. November 200654
-Biologische Produkte dürfen noch bis zum 31. Dezember 2007 gemäss den bisherigen Bestimmungen von Anhang 3 Teil A und B hergestellt und abgegeben werden.
-Am 31. Dezember 2007 vorhandene Bestände dürfen noch bis zu ihrer Erschöpfung
-abgegeben werden.
-
-Übergangsbestimmungen zur Änderung vom 1. Dezember 201155
 Übergangsbestimmungen zur Änderung vom 31. Oktober 201256
 1 Müssen für Nicht-Wiederkäuer zur Ergänzung der betriebseigenen Futtergrundlage
 
@@ -1065,211 +1063,190 @@ gem Recht hergestellt sind, können noch bis zur Erschöpfung der Bestände verk
 beziehungsweise bis zum Ablauf des Haltbarkeitsdatums verfüttert werden.
 4 Die Frist nach Absatz 1 wird bis zum 31. Dezember 2018 verlängert.57
 
-54
-55
+Übergangsbestimmungen zur Änderung vom 1. September 201658
+1 Bis zum 31. Dezember 2018 dürfen für die Herstellung von verarbeiteten Lebens-
+
+mitteln verwendet werden:
+a.
+
+Lecithin (E 322) nach Anhang 3 Teil A aus nicht biologischen Rohstoffen;
+
+b.
+
+Carnaubawachs (E 903) nach Anhang 3 Teil A aus nicht biologischen Rohstoffen;
+
+c.
+
+Pflanzenöle nach Anhang 3 Teil B Ziffer 1 aus nicht biologischer Produktion;
+
+d.
+
+Carnaubawachs für die Aufbereitung von Lebensmitteln pflanzlichen Ursprungs nach Anhang 3 Teil B Ziffer 1 aus nicht biologischen Rohstoffen.
+
+2 Bis zum 31. Dezember 2018 dürfen für die Herstellung von Hefe und Hefeproduk-
+
+ten Pflanzenöle nach Anhang 3a aus nicht biologischer Produktion verwendet werden.
+
 56
 57
+58
 
 16
 
-AS 2006 5165
-AS 2011 5975. Aufgehoben durch Ziff. I der V des WBF vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6357).
 AS 2012 6357
 Eingefügt durch Ziff. I der V des WBF vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4519).
+AS 2016 3183
 
 910.181
 
 Biologische Landwirtschaft. V des WBF
 
-Anhang 158
+Anhang 159
 (Art. 1)
 
-Zugelassene Pflanzenschutzmittel
-1. Biologische und biotechnische Massnahmen
-–
+Zugelassene Pflanzenschutzmittel und Verwendungsvorschriften
+Sämtliche gelisteten Pflanzenschutzmittel unterliegen den Anwendungsvorschriften
+nach der Pflanzenschutzmittelverordnung vom 12. Mai 201060 (PSMV). Strengere
+Verwendungsvorschriften für die biologische Produktion sind in der zweiten Spalte
+jeder Tabelle angegeben.
 
-Insektenabwehr mit Fallen oder Dispensern mit naturidentischen Pheromonen wie z. B. die Verwirrungstechnik, Markierungspheromone
+1. Pflanzliche und tierische Substanzen
+Bezeichnung
 
-–
+Beschreibung, Anforderung an die Zusammensetzung,
+Verwendungsvorschriften
 
-Repellents pflanzlicher und tierischer Herkunft: nur auf nicht essbare Teile
-der Pflanze anzuwenden; im Falle der Verwendung von Schafsfett nur wenn
-Pflanzenmaterial nicht an Schafe oder Ziegen verfüttert wird
+Azadirachtin aus Azadirachta indica (Neembaum)
+Bienenwachs
+Nur als Wundverschlussmittel
+Grundstoffe, die in Anhang 1 Teil D PSMV
+Substanzen, die nicht zur Verwendung als
+aufgelistet sind und die nach dem Lebensmit- Herbizide, sondern nur zur Bekämpfung von
+telgesetz vom 9. Oktober 199261 (LMG) als
+Schädlingen und Krankheiten bestimmt sind.
+Lebensmittel gelten und tierischen oder pflanzlichen Ursprungs sind
+Nur als Lockmittel, in zugelassenen AnwenHydrolysiertes Eiweiss, ausser Gelatine
+dungen in Verbindung mit anderen geeigneten
+Erzeugnissen dieses Anhangs
+Laminarin
+Nur zur Anregung der Immunabwehr bei
+Nutzpflanzen. Der Tang muss aus biologischer
+Produktion stammen oder nachhaltig geerntet
+werden.
+Lecithin
+Keine gentechnisch veränderten Organismen
+Nur als Insektenabwehr mit Fallen oder DisPheromone
+pensern wie z. B. die Verwirrungstechnik und
+Markierungspheromone
+Pflanzliche Öle wie Minzöl, Pinienöl, Küm- Alle Anwendungen erlaubt ausser als Herbizid
+melöl, Rapsöl, Fenchelöl
+Pflanzliche Wachse
+Nur als Wundverschlussmittel
+Pyrethrine aus Chrysanthemum cinerariaefolium
+Pyrethroide (nur Deltamethrin oder LambNur in Fallen mit spezifischen Lockmitteln und
+da-Cyhalothrin)
+nur gegen Befall mit Bactrocera oleae und
+Ceratitis capitata (Wied)
+Quassia-Extrakt aus Quassia amara
+Nur als Insektizid und Repellent
 
-–
+59
+60
+61
 
-Repellents mineralischer Herkunft: Quarzsand, Aluminiumsilicat (Kaolin)
-
-–
-
-natürliche Feinde wie z. B. Schlupfwespen, Raubmilben, Raubwanzen,
-Gallmücken, Marienkäfer, Nematoden
-
-–
-
-natürliche Mikroorganismen und insektenpathogene Pilze (keine gentechnisch veränderten Organismen)
-
-–
-
-mechanische Abwehrmittel wie z. B. Kulturschutznetze, Schneckenzäune,
-beleimte Kunststoff-Fallen, Leimringe
-
-–
-
-von natürlichen Mikroorganismen (keine gentechnisch veränderten Organismen) erzeugte Substanzen: Spinosad
-
-2. Präparate gegen Pilzkrankheiten (Fungizide)
-
-58
-
-–
-
-Kaliumbicarbonat
-
-–
-
-anorganische Kupferpräparate
-Kupfer in Form von Kupferhydroxid, Kupferoxichlorid, (dreibasischem)
-Kupfersulfat, Kupferoxid, Kupferkalkbrühe (Bordeauxbrühe)
-– Jahreshöchstmenge von 4 kg Kupfer-Metall je ha
-– Rebbau: Jahreshöchstmenge von 6 kg Kupfer-Metall je ha; innert 5 aufeinander folgender Jahre maximal 20 kg Kupfer-Metall je ha; die Bilanzierung erfolgt ab dem 1. Januar 2002
-
-–
-
-Lecithin (nicht aus gentechnisch veränderten Organismen)
-
-–
-
-pflanzliche Öle wie z. B. Minzöl, Pinienöl, Kümmelöl, Fenchelöl (auch zur
-Keimhemmung)
-
-–
-
-Schwefelpräparate
-
-–
-
-Seifenpräparate
-
-–
-
-Senfmehl
-
-–
-
-Tonerdepräparate
-
-Fassung gemäss Ziff. II Abs. 1 der V des WBF vom 29. Okt. 2014, in Kraft seit
-1. Jan. 2015 (AS 2014 3979).
+Fassung gemäss Ziff. III Abs. 1 der V des WBF vom 1. Sept. 2016, in Kraft seit
+1. Okt. 2016 (AS 2016 3183).
+SR 916.161
+SR 817.0
 
 17
 
 910.181
-–
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Calciumhydoxid: nur bei Obstbäumen, einschliesslich in Obstbaumschulen,
-zur Bekämpfung der Nectria galligena
+Bezeichnung
 
-3. Präparate gegen tierische Schädlinge (Insektizide, Akarizide,
-Molluskizide)
-–
+Beschreibung, Anforderung an die Zusammensetzung,
+Verwendungsvorschriften
 
-Azadirachtin (Neem-Extrakt)
+Repellents pflanzlicher oder tierischer Herkunft
 
-–
+Nur auf nicht essbare Teile der Pflanze anzuwenden; im Falle der Verwendung von Schafsfett nur wenn Pflanzenmaterial nicht an Schafe
+oder Ziegen verfüttert wird
+Nur als Fungizid
 
-Eisen-(III)-Orthophosphat
+Senfmehl
 
-–
+2. Mikroorganismen oder durch Mikroorganismen
+produzierte Substanzen
+Bezeichnung
 
-Paraffinöl
+Beschreibung, Anforderung an die Zusammensetzung,
+Verwendungsvorschriften
 
-–
+Natürliche Mikroorganismen einschliesslich
+Viren
+Spinosad
 
-pflanzliche Öle wie z. B. Minzöl, Pinienöl, Kümmelöl, Rapsöl
+Keine gentechnisch veränderten Organismen
 
-–
+3. Weitere Substanzen und Massnahmen
+Bezeichnung
 
-Pyrethrine (Extrakte von Chrysanthemum cinerariaefolium)
+Beschreibung, Anforderung an die Zusammensetzung,
+Verwendungsvorschriften
 
-–
-
-Pyrethroide (nur Deltamethrin oder Lambda-Cyhalothrin): nur in Fallen mit
-spezifischen Lockmitteln und nur gegen Befall mit Bactrocera oleae und
-Ceratitis capitata Wied
-
-–
-
-Quassia-Extrakt
-
-–
-
-Schwefelpräparate
-
-–
-
-Seifenpräparate
-
-–
-
-Tonerdepräparate
-
-4. Wundverschlussmittel im Obst-, Wein- und Zierpflanzenanbau
-–
-
-pflanzliche Wachse und Öle
-
-–
-
-Bienenwachs
-
-–
-
-Tonerdepräparate
-
-–
-
+Aluminiumsilikat (Kaolin)
+Calciumhydroxid
+Eisen-III-Phosphat (Eisen-III-Orthophosphat)
+Ethylen
+Nur erlaubt zur:
+– Nachreifung von Bananen, Kiwis und
+Kakis,
+– Nachreifung von Zitrusfrüchten als Teil
+einer Strategie zur Vermeidung von Schäden durch Fruchtfliegen,
+– Blüteninduktion von Ananas,
+– Keimverhinderung bei Kartoffeln und
+Zwiebeln
+Fettsäuren (Seifenpräparate)
+Alle Anwendungen erlaubt ausser als Herbizid
+Hilfsmittel zur Effizienzsteigerung wie Kie- Keine chemisch-synthetischen Stoffe
+fernharzöle und Paraffinöle
+Kaliumhydrogencarbonat (Kaliumbicarbonat)
 Kalkpräparate
-
-5. Beistoffe
-–
-
-Hilfsmittel zur Effizienzsteigerung (keine chemisch-synthetischen Stoffe)
-wie z. B. Kiefernharzöle, Paraffinöle
-
-–
-
-hydrolysiertes Eiweiss, ausser Gelatine: Lockmittel, nur in zugelassenen
-Anwendungen in Verbindung mit anderen geeigneten Erzeugnissen dieses
-Anhangs
-
-6. Erzeugnisse zur Bekämpfung von Schädlingen oder Erkrankungen
-in Stallungen und Haltungseinrichtungen
-–
+Nur als Wundverschlussmittel
+Kieselgur (Diatomeenerde)
+Kohlendioxid
+Kupferverbindungen in Form von: KupferJahreshöchstmenge von 4 kg Kupfer-Metall
+hydroxid, Kupferoxychlorid, (dreibasischem) je ha
+Kupfersulfat, Kupferoxid, Kupferkalkbrühe
+Rebbau: Jahreshöchstmenge von 6 kg Kupfer(Bordeaux-Brühe)
+Metall je ha; innert 5 aufeinander folgender
+Jahre maximal 20 kg Kupfer-Metall je ha
 
 18
 
-Rodentizide
-
 Biologische Landwirtschaft. V des WBF
+
+Bezeichnung
 
 910.181
 
-7. Weitere Stoffe
-–
+Beschreibung, Anforderung an die Zusammensetzung,
+Verwendungsvorschriften
 
-Ethylen:
-– zur Nachreifung von Bananen, Kiwis und Kakis,
-– zur Nachreifung von Zitrusfrüchten als Teil einer Strategie zur Vermeidung von Schäden durch Fruchtfliegen,
-– zur Blüteninduktion von Ananas,
-– zur Keimverhinderung bei Kartoffeln und Zwiebel;
-
-–
-
-Laminarin: zur Anregung der Immunabwehr bei Nutzpflanzen
+Mechanische Abwehrmittel wie Kulturschutznetze, Schneckenzäune, beleimte Kunststoff-Fallen, Leimringe
+Natürliche Feinde wie Schlupfwespen, Raubmilben, Raubwanzen, Erzwespen, Gallmücken,
+Marienkäfer, Nematoden
+Paraffinöl
+Quarzsand
+Rodentizide
+Nur in Fallen. Ausschliesslich zur Bekämpfung
+von Schädlingen in Stallungen und Haltungseinrichtungen
+Schwefelpräparate
+Tonerdepräparate
 
 19
 
@@ -1277,10 +1254,10 @@ Laminarin: zur Anregung der Immunabwehr bei Nutzpflanzen
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 259
+Anhang 262
 (Art. 2)
 
-Zugelassene Dünger60, Präparate und Substrate
+Zugelassene Dünger63, Präparate und Substrate
 Dünger und Präparate können als biologisch-dynamisch bezeichnet werden, wenn
 sie nach den Richtlinien der biologisch-dynamischen Landwirtschaft hergestellt
 wurden.
@@ -1300,20 +1277,19 @@ Aluminiumcalciumphosphat*
 Schlacken der Eisen- und Stahlbereitung*
 Kalirohsalze
 (z. B. Kainit, Sylvinit usw.)*
-Magnesiumsalzhaltiges Kaliumsulfat
-Aus Kalirohsalz gewonnen. Nur bei auf(Patentkali)*
-grund von Bodenproben nachgewiesenem
-Kalimangel.
+Magnesiumsalzhaltiges Kaliumsulfat Aus Kalirohsalz gewonnen. Nur bei aufgrund
+(Patentkali)*
+von Bodenproben nachgewiesenem Kalimangel.
 Kaliumsulfat*
-Aus Kalirohsalz gewonnen. Nur bei aufgrund von Bodenproben nachgewiesenem
-Kalimangel.
+Aus Kalirohsalz gewonnen. Nur bei aufgrund
+von Bodenproben nachgewiesenem Kalimangel.
 Calciumcarbonat natürlichen Ursprungs (z. B. Kreide, Mergel, Kalksteinmehl, Algenkalk, Phosphatkreide
 usw.)
 Calcium- und Magnesiumcarbonat
 (z. B. Magnesiumkalk, Magnesiumkalksteinmehl, Dolomit usw.)
-59
+62
 
-60
+63
 
 20
 
@@ -1326,32 +1302,29 @@ II Abs. 2 der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3979).
 Die Bestimmungen der Dünger-Verordnung vom 10. Januar 2001 (SR 916.171) und der
 Düngerbuch-Verordnung WBF vom 16. Nov. 2007 (SR 916.171.1) bleiben vorbehalten.
 
-910.181
-
 Biologische Landwirtschaft. V des WBF
 
 Bezeichnung
 
-Industriekalk aus der Zuckerproduktion (Ricokalk)*
-Magnesiumsulfat (z. B. Kieserit)*
-Calciumchloridlösung*
-Calciumsulfat (Gips)
-Elementarer Schwefel*
-Natriumchlorid*
-Aufbereitete Tonmineralien
-(z. B. Perlit, Vermiculit usw.)
-Gesteinsmehle (z. B. Quarzmehl,
-Basaltmehl, Tonerdemehl usw.)
+910.181
 
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
 
+Industriekalk aus der Zuckerproduktion (Ricokalk)*
+Magnesiumsulfat (z. B. Kieserit)*
 Ausschliesslich natürlichen Ursprungs.
-Blattbehandlung bei nachgewiesenem
-Calciummangel.
+Calciumchloridlösung*
+Blattbehandlung bei nachgewiesenem Calciummangel.
+Calciumsulfat (Gips)
 Ausschliesslich natürlichen Ursprungs.
+Elementarer Schwefel*
+Natriumchlorid*
 Ausschliesslich Steinsalz.
-
+Aufbereitete Tonmineralien
+(z. B. Perlit, Vermiculit usw.)
+Gesteinsmehle (z. B. Quarzmehl,
+Basaltmehl, Tonerdemehl usw.)
 2.2. Erzeugnisse organischen oder organisch-mineralischen Ursprungs
 Stallmist*
 Gemisch aus tierischen Exkrementen und
@@ -1360,26 +1333,25 @@ Tierarten müssen angegeben werden.
 Getrockneter Stallmist und
 Tierarten müssen angegeben werden.
 getrockneter Geflügelmist*
-Kompostierter Stallmist aus tierischen
-Tierarten müssen angegeben werden.
+Kompostierter Stallmist aus tierischen Tierarten müssen angegeben werden.
 Exkrementen, einschliesslich Geflügelmist*
 Flüssige tierische Exkremente
-Verwendung nach kontrollierter Fermen(Gülle, Jauche)*
-tation und/oder geeigneter Verdünnung.
-Kompost oder Gärgut aus HaushaltMittels Kompostierung oder bei der
-abfällen*
-Vergärung unter Luftabschluss in der
-Biogasproduktion entstanden. Nur pflanzliche und tierische Abfälle. Aus geschlossenen und überwachten Sammelsystemen.
+Verwendung nach kontrollierter Fermentation
+(Gülle, Jauche)*
+und/oder geeigneter Verdünnung.
+Kompost oder Gärgut aus Haushalt- Mittels Kompostierung oder bei der Vergäabfällen*
+rung unter Luftabschluss in der Biogasproduktion entstanden. Nur pflanzliche und
+tierische Abfälle. Aus geschlossenen und
+überwachten Sammelsystemen.
 Höchstgehalt der Trockenmasse in mg/kg:
-Cadmium: 0,7; Kupfer: 70; Nickel: 25;
-Blei: 45; Zink: 200; Quecksilber: 0,4;
-Chrom (insgesamt): 70; Chrom (VI): 0**
+Cadmium: 0,7; Kupfer: 70; Nickel: 25; Blei:
+45; Zink: 200; Quecksilber: 0,4; Chrom
+(insgesamt): 70; Chrom (VI): 0**
 Torf
 Nur für Pflanzenanzucht und Moorbeete.
 Substrat von Champignonkulturen
-Das Ausgangssubstrat darf nur aus den
-nach dieser Liste zulässigen Stoffen
-bestehen.
+Das Ausgangssubstrat darf nur aus den nach
+dieser Liste zulässigen Stoffen bestehen.
 Exkremente von Würmern
 (Wurmkompost) und Insekten
 Guano*
@@ -1389,22 +1361,17 @@ Auf die Tierart und Herkunft ist hinzuweisen.
 
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
-
 Bezeichnung
+
+Förderung der Landwirtschaft im Allgemeinen
 
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
 
-Kompostierte oder fermentierte Mischungen aus pflanzlichem Material
-und/oder tierischen Exkrementen, die
+Kompostierte oder fermentierte Mi- kompostiert oder bei der Vergärung unter
+schungen aus pflanzlichem Material Luftabschluss in der Biogasproduktion entund/oder tierischen Exkrementen, die standen.
 in diesem Anhang aufgeführt sind.
-
-kompostiert oder bei der Vergärung unter
-Luftabschluss in der Biogasproduktion
-entstanden.
 Nicht auf essbare Teile der Pflanze anzuwenden.
-
 Folgende Produkte oder Nebenprodukte tierischen Ursprungs*:
 – Blutmehl***
 – Knochenmehl***
@@ -1417,8 +1384,10 @@ Folgende Produkte oder Nebenprodukte tierischen Ursprungs*:
 – Wolle
 – Walkhaare (Filzherstellung)
 – Fellteile (Ledermehl)
+Maximale Konzentration in mg/kg Trockensubstanz von Chrom (VI): 0***
 – Haare und Borsten
 – Hydrolysierte Proteine
+Nicht auf essbare Teile der Pflanze anzuwenden
 – Milcherzeugnisse
 Produkte und Nebenprodukte pflanzlichen Ursprungs wie z. B.:
 – Filterkuchen von Ölfruchten
@@ -1428,26 +1397,23 @@ Produkte und Nebenprodukte pflanzlichen Ursprungs wie z. B.:
 – Vinasse, Melasse
 – Trester
 Schlempe und Schlempeextrakt
-Algen und Algenerzeugnisse*
-
-Chitin (Polysaccharid, gewonnen aus
-dem Panzer von Krebstieren)
-
-22
-
-Maximale Konzentration in mg/kg Trockensubstanz von Chrom (VI): 0***
-Nicht auf essbare Teile der Pflanze anzuwenden
-
 Schweizer Herkunft, keine Ammoniakschlempe
-Ausschliesslich und auf direktem Weg
-gewonnen durch:
-a. physikalische Behandlung, einschl.
+Algen und Algenerzeugnisse*
+Ausschliesslich und auf direktem Weg gewonnen durch:
+a.
+
+physikalische Behandlung, einschl.
 Trocknen, Gefrieren und Mahlen;
-b. Extraktion mit Wasser oder sauren
+
+b.
+
+Extraktion mit Wasser oder sauren
 und/oder alkalischen wässrigen Lösungen; oder
+
 c. Fermentation.
-Nur Erzeugnisse aus der nachhaltigen
-Fischerei
+Chitin (Polysaccharid, gewonnen aus Nur Erzeugnisse aus der nachhaltigen Fischedem Panzer von Krebstieren)
+rei
+22
 
 910.181
 
@@ -1458,37 +1424,28 @@ Bezeichnung
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
 
-Leonardit (organisches Sediment mit
-hohem Gehalt an Huminsäuren)
-Organisches Sediment aus Binnengewässern, entstanden unter Ausschluss
-von Sauerstoff (z.B. Faulschlamm)
-
-Ausschliesslich als Nebenprodukt aus
-Bergbautätigkeiten gewonnen
-Ausschliesslich organisches Sediment
-gewonnen als Nebenprodukt der Binnenwasserwirtschaft oder aus einstigen Binnengewässern
-Die Gewinnung sollte gegebenenfalls auf
-eine Art und Weise erfolgen, die minimale Auswirkungen auf das aquatische
-System hat
-Ausschliesslich Sedimente aus Quellen
-frei von jeglicher Kontamination durch
-Pestizide, langlebige organische Schadstoffe und benzinähnliche Stoffe
+Leonardit (organisches Sediment mit Ausschliesslich als Nebenprodukt aus Berghohem Gehalt an Huminsäuren)
+bautätigkeiten gewonnen
+Organisches Sediment aus Binnenge- Ausschliesslich organisches Sediment gewonwässern, entstanden unter Ausschluss nen als Nebenprodukt der Binnenwasserwirtvon Sauerstoff (z.B. Faulschlamm) schaft oder aus einstigen Binnengewässern
+Die Gewinnung sollte gegebenenfalls auf eine
+Art und Weise erfolgen, die minimale Auswirkungen auf das aquatische System hat
+Ausschliesslich Sedimente aus Quellen frei
+von jeglicher Kontamination durch Pestizide,
+langlebige organische Schadstoffe und benzinähnliche Stoffe
 Höchstgehalt der Trockenmasse in mg/kg:
-Cadmium: 0,7; Kupfer: 70; Nickel: 25;
-Blei: 45; Zink: 200; Quecksilber: 0,4;
-Chrom (insgesamt): 70; Chrom (VI):0**
-Von Holz, das nicht chemisch behandelt
-wurde.
-Von Holz, das nicht chemisch behandelt
-wurde.
-Von Holz, das nicht chemisch behandelt
-wurde, sowie nur hofeigene Asche oder
-mit Bewilligung nach der Dünger-Verordnung***
-
+Cadmium: 0,7; Kupfer: 70; Nickel: 25; Blei:
+45; Zink: 200; Quecksilber: 0,4; Chrom
+(insgesamt): 70; Chrom (VI):0**
 Sägemehl und Holzspäne
+Von Holz, das nicht chemisch behandelt
+wurde.
 Rindenkompost
+Von Holz, das nicht chemisch behandelt
+wurde.
 Holzasche
-
+Von Holz, das nicht chemisch behandelt
+wurde, sowie nur hofeigene Asche oder mit
+Bewilligung nach der Dünger-Verordnung***
 2.3 Spurennährstoffe
 Spurennährstoffe*
 2.4. Kulturen von Mikroorganismen zur Behandlung von Böden
@@ -1499,16 +1456,19 @@ organismen.
 Pflanzliche Extrakte
 Pflanzliche Brühen
 
-Extrakte von Pflanzen wie Aufgüsse und
-Tee
-Flüssigkeit nach der Homogenisierung
-oder Abtrennung von in Wasser eingelegtem pflanzlichen Material
+Extrakte von Pflanzen wie Aufgüsse und Tee
+Flüssigkeit nach der Homogenisierung oder
+Abtrennung von in Wasser eingelegtem
+pflanzlichen Material
 
 Biologisch-dynamische Präparate
 4. Substrate
 Substrate
 
 Torfanteil max. 70 Vol. %.
+
+5. Substrate für die Pilzproduktion
+Für die Pilzerzeugung dürfen Substrate verwendet werden, sofern sich diese ausschliesslich aus folgenden Bestandteilen zusammensetzen:
 23
 
 910.181
@@ -1520,59 +1480,73 @@ Bezeichnung
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
 
-5. Substrate für die Pilzproduktion
-Für die Pilzerzeugung dürfen Substrate verwendet werden, sofern sich diese
-ausschliesslich aus folgenden Bestandteilen zusammensetzen:
-5.1 Stallmist und tierische ExkreAus Biobetrieben
-mente
-Stallmist von Tieren der Pferdea. Stroh aus biologischem Anbau ein
-gattung kann eingesetzt werden,
+5.1 Stallmist und tierische
+Exkremente
+Stallmist von Tieren der Pferdegattung kann eingesetzt werden, sofern der Halter:
+
+Aus Biobetrieben
+a.
+
+Stroh aus biologischem Anbau ein
 setzt.
-sofern der Halter:
-b. Die Fütterungsrichtlinien der BioVerordnung einhält.
-c. Der Zertifizierungsstelle ein Kontrollrecht seiner Pferdehaltung gewährt.
-5.2 Folgende Substrate, die nicht aus
-Biobetrieben stammen, bis zu einem Anteil von 25 Prozent des
-Gewichts aller Substratbestandteile****, sofern dieselben Substrate aus Biobetrieben nicht verfügbar sind und sofern der Bedarf von der Zertifizierungsstelle
-anerkannt ist:
-Stallmist
+
+b.
+
+Die Fütterungsrichtlinien der BioVerordnung einhält.
+
+c.
+
+Der Zertifizierungsstelle ein Kontrollrecht seiner Pferdehaltung gewährt.
+
+5.2 Folgende Substrate, die nicht
+aus Biobetrieben stammen, bis
+zu einem Anteil von 25 Prozent
+des Gewichts aller Substratbestandteile****, sofern dieselben Substrate aus Biobetrieben
+nicht verfügbar sind und sofern
+der Bedarf von der Zertifizierungsstelle anerkannt ist:
 Gemisch aus tierischen Exkrementen und
-pflanzlichem Material (Einstreu). Tierarten müssen angegeben werden.
-Getrockneter Stallmist und
+pflanzlichem Material (Einstreu). Tierarten
+müssen angegeben werden.
+Getrockneter Stallmist und ge- Tierarten müssen angegeben werden.
+trockneter Geflügelmist
 Tierarten müssen angegeben werden.
-getrockneter Geflügelmist
 kompostierter Stallmist aus
-Tierarten müssen angegeben werden.
 tierischen Exkrementen, einschliesslich Geflügelmist
-Flüssige tierische Exkremente
-Verwendung nach kontrollierter Fermen(Gülle, Jauche)
-tation und/oder geeigneter Verdünnung.
-5.3 Weitere Erzeugnisse landwirtAus Biobetrieben.
+Flüssige tierische Exkremente Verwendung nach kontrollierter Fermentation
+und/oder geeigneter Verdünnung.
+(Gülle, Jauche)
+
+Stallmist
+
+5.3 Weitere Erzeugnisse landwirt- Aus Biobetrieben.
 schaftlichen Ursprungs (z.B.
 Stroh)
-5.4 Torf, Holz
 Nicht chemisch behandelt.
+5.4 Torf, Holz
 5.5 Erzeugnisse mineralischen
-Gemäss Ziffer 2.1 dieses Anhangs.
 Ursprungs
+
+Gemäss Ziffer 2.1 dieses Anhangs.
+
 5.6 Wasser, Erde
 *
 **
 ***
+****
+
+24
 
 Bei nachgewiesenem Bedarf
 Nachweisgrenze
 nur Produkte, die nach Artikel 11 der Dünger-Verordnung vom 10. Jan. 2001
 (SR 916.171) bewilligt sind
-**** Berechnet ohne Deckmaterial, vor der Kompostierung und dem Zusatz von Wasser
-
-24
+Berechnet ohne Deckmaterial, vor der Kompostierung und dem Zusatz von Wasser
 
 910.181
 
 Biologische Landwirtschaft. V des WBF
 
-Anhang 361
+Anhang 364
 (Art. 3)
 
 Erzeugnisse und Stoffe zur Herstellung
@@ -1580,89 +1554,74 @@ von verarbeiteten Lebensmitteln
 Teil A:
 Zulässige Lebensmittelzusatzstoffe, einschliesslich Träger
 Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der
-Zusatzstoffverordnung vom 22. Juni 200762.
+Zusatzstoffverordnung vom 25. November 201365.
 Code
 
 Bezeichnung
-
-pflanzlichen Ursprungs
-
-tierischen Ursprungs
 
 E 153
 
 Pflanzenkohle
 
-nicht zulässig
+Anwendungsbedingungen für die Aufbereitung von Lebensmitteln
+pflanzlichen Ursprungs
 
 E 160b* Annatto, Bixin,
 Norbixin
-
-nicht zulässig
-
 E 170
 
 Calciumcarbonat
 
 E 220
-oder
-E 224
 
 Schwefeldioxid
 
-E 250
-oder
-E 252
-
-Natriumnitrit
-
-zulässig (darf nicht als
-Farb- oder Calciumzusatz
-verwendet werden)
-nur für Obstweine (Wein
-aus anderem Obst als
-Weintrauben) zulässig
-Bei Obstwein ohne Zusatz
-von Zucker sowie Met:
-50 mg/l (*)
-Bei Apfel- und Birnenwein
-mit Zusatz von Zucker
-oder Fruchtsaftkonzentrat
-nach der Fermentierung:
-100 mg/l (*)
-(*) Höchstwerte beziehen
-sich auf die in allen Bestandteilen enthaltene
-Gesamtmenge, ausgedrückt in mg/l SO2
-nicht zulässig
-
-nur für geaschten Ziegenkäse und Morbier-Käse
-zulässig
-nur für roten LeicesterKäse, Double-GloucesterKäse, Cheddar und
-Mimolette-Käse zulässig
-zulässig (darf nicht als
-Farb- oder Calciumzusatz
-verwendet werden)
-zulässig
-
-61
-
-62
+E 224
 
 Kaliummetabisulfit
 
-Kaliumnitrat
+64
 
-Anwendungsbedingungen für die Aufbereitung von Lebensmitteln
+65
 
-nur für Fleischerzeugnisse
+tierischen Ursprungs
+
+nicht zulässig
+
+nur für geaschten Ziegenkäse
+und Morbier-Käse zulässig
+nicht zulässig
+nur für roten Leicester-Käse,
+Double-Gloucester-Käse,
+Cheddar und Mimolette-Käse
 zulässig
-E 250: Richtwert für die
-Zugabemenge, ausgedrückt in NaNO2:
-80 mg/kg
+zulässig (darf nicht als
+zulässig (darf nicht als FarbFarb- oder Calciumzusatz oder Calciumzusatz verwenverwendet werden)
+det werden)
+nur für Obstweine (Wein nur für Met zulässig
+aus anderem Obst als
+bei Met: 100 mg/l (*)
+Weintrauben, einschl.
+Apfel und Birnenwein)
+zulässig
+bei Obstwein: 100 mg/l (*)
+(*) Höchstwerte beziehen
+sich auf die in allen Bestandteilen enthaltene
+Gesamtmenge, ausgedrückt in mg/l SO2
+nur für Obstweine (Wein nur für Met zulässig
+aus anderem Obst als
+bei Met: 100 mg/l (*)
+Weintrauben, einschl.
+Apfel und Birnenwein)
+zulässig
+bei Obstwein: 100 mg/l (*)
+(*) Höchstwerte beziehen
+sich auf die in allen Bestandteilen enthaltene
+Gesamtmenge, ausgedrückt in mg/l SO2
 
-Fassung gemäss Ziff. III Abs. 2 der V des WBF vom 31. Okt. 2012 (AS 2012 6357).
-Bereinigt gemäss Ziff. I der V des WBF vom 15. Mai 2013 (AS 2013 1731) und Ziff. II
-der V des WBF vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4519).
+Fassung gemäss Ziff. III Abs. 2 der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Bereinigt gemäss Ziff. I der V des WBF vom 15. Mai 2013 (AS 2013 1731), Ziff. II der V
+des WBF vom 28. Okt. 2015 (AS 2015 4519) und Ziff. III Abs. 2 der V des WBF vom
+1. Sept. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 3183).
 SR 817.022.31
 
 25
@@ -1678,6 +1637,12 @@ Bezeichnung
 Anwendungsbedingungen für die Aufbereitung von Lebensmitteln
 pflanzlichen Ursprungs
 
+E 250
+oder
+E 252
+
+Natriumnitrit
+
 E 270
 E 290
 E 296
@@ -1688,40 +1653,27 @@ Kohlendioxid
 Apfelsäure
 Ascorbinsäure
 
-zulässig
-zulässig
-zulässig
-zulässig
-
 E 301
 
 Natriumascorbat
 
-nicht zulässig
-
 E 306*
 E 322*
 
-Stark tocopherolhaltige
+stark tocopherolhaltige
 Extrakte
 Lecithin
-
-nur als Antioxidans für
-Fette und Öle zulässig
-zulässig
 
 E 325
 
 Natriumlactat
 
-nicht zulässig
+Kaliumnitrat
 
 E 330
 Zitronensäure
 E 331
 Natriumcitrat
-E 333
-Calciumcitrat
 E 334
 Weinsäure, L(+)–
 E 335
@@ -1737,95 +1689,86 @@ E 400
 
 Alginsäure
 
-zulässig
-nicht zulässig
-zulässig
-zulässig
-zulässig
-zulässig
-nur als Backtriebmittel
-zulässig
-Nur aus biologischer
-Produktion
-zulässig
-
 E 401
 
 Natriumalginat
-
-zulässig
 
 E 402
 
 Kaliumalginat
 
-zulässig
-
 E 406
 
 Agar-Agar
 
-zulässig
-
-E 407
-
-Carrageen
-
-zulässig
-
-E 410*
-E 412*
-
-Johannisbrotkernmehl
-Guarkernmehl
-
-zulässig
-zulässig
-
 26
+
+nicht zulässig
 
 tierischen Ursprungs
 
+nur für Fleischerzeugnisse
+zulässig
+E 250: Richtwert für die
+Zugabemenge, ausgedrückt in
+NaNO2: 80 mg/kg
 E 252: Richtwert für die
-Zugabemenge, ausgedrückt in NaNO3:
-80 mg/kg
+Zugabemenge, ausgedrückt in
+NaNO3: 80 mg/kg
 E 250: Rückstandshöchstmenge, ausgedrückt in
 NaNO2: 50 mg/kg
 E 252: Rückstandshöchstmenge, ausgedrückt in
 NaNO3: 50 mg/kg
 zulässig
 zulässig
+zulässig
+zulässig
+zulässig
 nicht zulässig
-nur für Fleischerzeugnisse
 zulässig
 nur für Fleischerzeugnisse
-in Verbindung mit Nitrit
-oder Nitrat zulässig
-nur als Antioxidans für
-Fette und Öle zulässig
+zulässig
+nicht zulässig
+nur für Fleischerzeugnisse in
+Verbindung mit Nitrit oder
+Nitrat zulässig
+nur als Antioxidationsmit- nur als Antioxidationsmittel
+tel zulässig
+zulässig
+zulässig
 nur für Milcherzeugnisse
-zulässig
+nur aus biologischen
+nur aus biologischen RohstofRohstoffen
+fen
+nicht zulässig
 nur für Milch- und Fleischerzeugnisse zulässig
+zulässig
+zulässig
+zulässig
+zulässig
+zulässig
+nur für Met zulässig
+zulässig
 nicht zulässig
 zulässig
 nicht zulässig
+nur als Backtriebmittel
 nicht zulässig
-nicht zulässig
-nicht zulässig
-nicht zulässig
+zulässig
 Nur aus biologischer
-Produktion
-nur für Milcherzeugnisse
+Nur aus biologischer ProdukProduktion
+tion
 zulässig
 nur für Milcherzeugnisse
 zulässig
+zulässig
 nur für Milcherzeugnisse
+zulässig
+zulässig
+nur für Milcherzeugnisse
+zulässig
 zulässig
 nur für Milch- und Fleischerzeugnisse zulässig
-nur für Milcherzeugnisse
-zulässig
-zulässig
-zulässig
 
 910.181
 
@@ -1833,57 +1776,43 @@ Biologische Landwirtschaft. V des WBF
 
 Code
 
-E 414*
-E 415
-E 422
-
 Bezeichnung
-
-Gummi arabicum
-Xanthan
-Glycerin
-
-E 440*(i) Pektin
-E 464
 
 Anwendungsbedingungen für die Aufbereitung von Lebensmitteln
 pflanzlichen Ursprungs
 
-tierischen Ursprungs
+E 407
 
-zulässig
-zulässig
-nur für Pflanzenextrakte
-zulässig
-zulässig
+Carrageen
 
-zulässig
-zulässig
-nicht zulässig
+E 410*
+E 412*
+E 414*
+E 418
 
+Johannisbrotkernmehl
+Guarkernmehl
+Gummi arabicum
+Gellan
+
+E 422
+
+Glycerin
+
+E 440*(i) Pektin
+E 464
 E 500
-
-Hydroxypropylmethylcellulose
-Natriumcarbonate
-
-nur für die Herstellung von
-Kapselhüllen zulässig
-zulässig
-
 E 501
 E 503
 E 504
 E 509
 
+Hydroxypropylmethylcellulose
+Natriumcarbonate
 Kaliumcarbonate
 Ammoniumcarbonate
 Magnesiumcarbonate
 Calciumchlorid
-
-zulässig
-zulässig
-zulässig
-nicht zulässig
 
 E 516
 E 524
@@ -1894,101 +1823,142 @@ Natriumhydroxid
 E 551
 
 Siliciumdioxid
+Gel oder kolloidale
+Lösung
 
 E 553b
 
 Talkum
 
-nur als Träger zulässig
-nur für die Oberflächenbehandlung von Laugengebäck zulässig
-nur als Rieselhilfsstoff
-für Kräuter und Gewürze
-zulässig
-zulässig
+E 901
+
+Bienenwachs
+
+E 903
+
+Carnaubawachs
 
 E 938
 E 939
 E 941
-E 948
 
 Argon
 Helium
 Stickstoff
-Sauerstoff
 
-zulässig
-zulässig
-zulässig
+tierischen Ursprungs
+
 zulässig
 
 nur für Milcherzeugnisse
 zulässig
-nur für die Herstellung von
+zulässig
+zulässig
+zulässig
+zulässig
+zulässig
+zulässig
+nur mit hohem Acylanteil nur mit hohem Acylanteil
+zulässig
+zulässig
+nur für Pflanzenextrakte nicht zulässig
+und Aromastoffe zulässig
+nur aus pflanzlicher
+Herkunft
+zulässig
+nur für Milcherzeugnisse
+zulässig
+nur für die Herstellung von nur für die Herstellung von
 Kapselhüllen zulässig
-nur für Milchkonfitüre
-(«Dulce de leche»), Sauerrahmbutter und Sauermilchkäse zulässig
+Kapselhüllen zulässig
+zulässig
+zulässig
+zulässig
 nicht zulässig
+zulässig
+nicht zulässig
+zulässig
 nicht zulässig
 nicht zulässig
 nur für die Milchgerinnung
 zulässig
+nur als Träger zulässig
 nicht zulässig
-nicht zulässig
-nicht zulässig
+nur für die Oberflächen- nicht zulässig
+behandlung von Laugengebäck und zur Regulierung des pH-Wertes
+biologischer Aromastoffe
+zulässig
+nur für getrocknete Kräuternur für Aromastoffe zulässig
+und Gewürze in Pulverform sowie Aromastoffe
+zulässig
+zulässig
 nur als Überzugmittel für
 Fleischerzeugnisse zulässig
+nicht zulässig
+nur als Überzugsmittel
+bei Konditorei- und
+Zuckerwaren zulässig
+nur aus biologischer
+Bienenhaltung
+nur als Überzugsmittel
+nicht zulässig
+bei Konditorei- und
+Zuckerwaren zulässig
+nur aus biologischen
+Rohstoffen
 zulässig
 zulässig
 zulässig
 zulässig
-
-* Zur Berechnung für die Zwecke nach Artikel 18 Absatz 1 Buchstabe b der Bio-Verordnung
-werden Lebensmittelzusatzstoffe, die mit einem Sternchen gekennzeichnet sind, zu den Zutaten landwirtschaftlichen Ursprungs gerechnet.
+zulässig
+zulässig
 
 27
 
 910.181
 
+Code
+
 Förderung der Landwirtschaft im Allgemeinen
 
-Teil B:
-Verarbeitungshilfsstoffe und sonstige Erzeugnisse, die bei
-der Verarbeitung biologisch produzierter Zutaten landwirtschaftlichen
-Ursprungs verwendet werden dürfen
-1. Direkt eingesetzte Verarbeitungshilfsstoffe und sonstige Erzeugnisse,
-die bei der Verarbeitung biologisch produzierter Zutaten landwirtschaftlichen
-Ursprungs verwendet werden dürfen
 Bezeichnung
+
+E 948
+E 968
+
+Sauerstoff
+Erythrit
 
 Anwendungsbedingungen für die Aufbereitung von Lebensmitteln
 pflanzlichen Ursprungs
 
 tierischen Ursprungs
 
+zulässig
+nur aus biologischer
+Produktion ohne die
+Verwendung von Ionenaustauschverfahren
+
+zulässig
+nur aus biologischer Produktion ohne die Verwendung
+von Ionenaustauschverfahren
+
+* Zur Berechnung für die Zwecke nach Artikel 18 Absatz 1 Buchstabe b der Bio-Verordnung
+werden Lebensmittelzusatzstoffe, die mit einem Sternchen gekennzeichnet sind, zu den Zutaten landwirtschaftlichen Ursprungs gerechnet.
+
+Teil B:
+Verarbeitungshilfsstoffe und sonstige Erzeugnisse, die bei
+der Verarbeitung biologisch produzierter Zutaten landwirtschaftlichen
+Ursprungs verwendet werden dürfen
+1. Direkt eingesetzte Verarbeitungshilfsstoffe und sonstige Erzeugnisse,
+die bei der Verarbeitung biologisch produzierter Zutaten
+landwirtschaftlichen Ursprungs verwendet werden dürfen
+Bezeichnung
+
+Anwendungsbedingungen für die Aufbereitung von Lebensmitteln
+pflanzlichen Ursprungs
+
 Wasser
-
-Trinkwasser im Sinne der
-Verordnung des EDI vom
-23. November 200563 über
-Trink-, Quell- und Mineralwasser
-nur als Koagulationsmittel
-zulässig
-zulässig
-zulässig
-nur als Koagulationsmittel
-zulässig
-nur als Koagulationsmittel
-zulässig
-nur zum Trocknen von
-Trauben zulässig
-nur für die Zuckerherstellung zulässig
-nicht zulässig
-
-Trinkwasser im Sinne der
-Verordnung des EDI vom
-23. November 2005 über
-Trink-, Quell- und Mineralwasser
-nicht zulässig
 
 Calciumchlorid
 Calciumcarbonat
@@ -1998,49 +1968,45 @@ Magnesiumchlorid (Nigari)
 Kaliumcarbonate
 Natriumcarbonate
 Milchsäure
-
 Zitronensäure
-
-nur zur Ölgewinnung und
-Stärkehydrolyse zulässig
-
 Natriumhydroxid
 
-nur für die Zuckerherstellung und für die Herstellung
-von Öl aus Rapssaat
-(Brassica spp.) zulässig
-nur für die Zuckerherstellung zulässig
-nicht zulässig
-
-Schwefelsäure
-Salzsäure
-
-63
+66
 
 28
 
 SR 817.022.102
 
-nicht zulässig
-nicht zulässig
-nicht zulässig
-nicht zulässig
-nicht zulässig
-nicht zulässig
-nur zur Regulierung des
-pH-Wertes des Salzbades
-bei der Käseherstellung
-zulässig
-nur zur Regulierung des
-pH-Wertes des Salzbades
-bei der Käseherstellung
-zulässig
-nicht zulässig
+tierischen Ursprungs
 
-nur für die Gelatineherstellung zulässig
-nur für die Gelatineherstellung und zur Regulierung
-des pH-Wertes des Salzbades bei der Herstellung
-von Gouda-, Edamer- und
+Trinkwasser im Sinne der Trinkwasser im Sinne der
+Verordnung des EDI vom Verordnung des EDI vom
+23. November 200566 über 23. November 2005 über
+Trink-, Quell- und Mineral- Trink-, Quell- und Mineralwasser
+wasser
+nur als Koagulationsmittel nicht zulässig
+zulässig
+nicht zulässig
+zulässig
+zulässig
+nicht zulässig
+nur als Koagulationsmittel nicht zulässig
+zulässig
+nur als Koagulationsmittel nicht zulässig
+zulässig
+nicht zulässig
+nur zum Trocknen von
+Trauben zulässig
+zulässig
+zulässig
+nicht zulässig
+nur zur Regulierung des pHWertes des Salzbades bei der
+Käseherstellung zulässig
+zulässig
+zulässig
+nur für die Zuckerherstel- nicht zulässig
+lung und für die Herstellung
+von Öl (ausgenommen
 
 910.181
 
@@ -2051,14 +2017,11 @@ Bezeichnung
 Anwendungsbedingungen für die Aufbereitung von Lebensmitteln
 pflanzlichen Ursprungs
 
+Schwefelsäure
+Salzsäure
+
 Ammoniumhydroxid
-
-nicht zulässig
-
 Wasserstoffperoxid
-
-nicht zulässig
-
 Kohlendioxid
 Stickstoff
 Ethanol
@@ -2069,100 +2032,135 @@ Gelatine
 Hausenblase
 Pflanzenöle
 
-zulässig
-zulässig
-nur als Lösemittel zulässig
-nur als Filtrierhilfe zulässig
-zulässig
-zulässig
-zulässig
-zulässig
-nur als Schmier- bzw.
-Trennmittel oder Schaumverhüter zulässig
-zulässig
-
 Siliciumdioxid als Gel
 oder kolloidale Lösung
 Aktivkohle
 Talkum
 
 Bentonit
-
-Kaolin
-
-zulässig
-nur in Einklang mit den
-spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff E 553b zulässig
-nur in Einklang mit den
-spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff E 558 zulässig
-
 Cellulose
-
-nur in Einklang mit den
-spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff E 559 zulässig
-zulässig
-
 Kieselgur
-
-zulässig
-
 Perlit
-
-zulässig
-
 Haselnussschalen
 Reismehl
 Bienenwachs
-Carnaubawachs
-
-zulässig
-zulässig
-nur als Trennmittel zulässig
-nur als Trennmittel zulässig
 
 tierischen Ursprungs
 
-Maasdamer Käse, Boerenkaas, Friese und Leidse
-Nagelkaas zulässig
-nur für die Gelatineherstellung zulässig
-nur für die Gelatineherstellung zulässig
+Olivenöl) zulässig
+nur für die Zuckerherstellung zulässig
+nicht zulässig
+
+nur für die Gelatineherstellung
+zulässig
+nur für die Gelatineherstellung
+und zur Regulierung des pHWertes des Salzbades bei der
+Herstellung von Gouda-,
+Edamer- und Maasdamer
+Käse, Boerenkaas, Friese und
+Leidse Nagelkaas zulässig
+nicht zulässig
+nur für die Gelatineherstellung
+zulässig
+nicht zulässig
+nur für die Gelatineherstellung
 zulässig
 zulässig
-nur als Lösemittel zulässig
+zulässig
+zulässig
+zulässig
+nur als Lösemittel zulässig nur als Lösemittel zulässig
+nur als Filtrierhilfe
 nicht zulässig
+zulässig
 nicht zulässig
+zulässig
+zulässig
 nicht zulässig
+zulässig
 nicht zulässig
+zulässig
 nicht zulässig
 nur als Schmier- bzw.
-Trennmittel oder Schaumverhüter zulässig
+nur als Schmier- bzw. TrennTrennmittel oder Schaum- mittel oder Schaumverhüter
+verhüter zulässig
+zulässig
+nur aus biologischer Pro- nur aus biologischer Produktiduktion
+on
+zulässig
 nicht zulässig
+zulässig
 nicht zulässig
+nur in Einklang mit den
 nicht zulässig
-
-nur als Verdickungsmittel
-für Met und in Einklang mit
-den spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff
-E 558 zulässig
+spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff E 553b zulässig
+zulässig
+nur als Verdickungsmittel für
+Met zulässig
+zulässig
+nur für die Gelatineherstellung
+zulässig
+zulässig
+nur für die Gelatineherstellung
+zulässig
+zulässig
+nur für die Gelatineherstellung
+zulässig
+zulässig
 nicht zulässig
-
-nur für die Gelatineherstellung zulässig
-nur für die Gelatineherstellung zulässig
-nur für die Gelatineherstellung zulässig
+zulässig
 nicht zulässig
-nicht zulässig
-nicht zulässig
-nicht zulässig
+nur als Trennmittel zulässig nicht zulässig
+nur aus biologischer Bie-
 
 29
 
 910.181
 
+Bezeichnung
+
 Förderung der Landwirtschaft im Allgemeinen
 
+Anwendungsbedingungen für die Aufbereitung von Lebensmitteln
+pflanzlichen Ursprungs
+
+Carnaubawachs
+
+Essigsäure/Essig
+
+Thiaminhydrochlorid
+Diammoniumphosphat
+Holzfaser
+
+tierischen Ursprungs
+
+nenhaltung
+nur als Trennmittel zulässig nicht zulässig
+nur aus biologischen Rohstoffen
+nicht zulässig
+nur aus biologischer Produktion zulässig
+für Fischverarbeitung, nur aus
+biotechnologischer Quelle,
+nicht mit oder aus GVO
+hergestellt
+nur für die Herstellung von nur für die Herstellung von
+Obstweinen (einschl. Apfel Met zulässig
+und Birnenwein) zulässig
+nur für die Herstellung von nur für die Herstellung von
+Obstweinen (einschl. Apfel Met zulässig
+und Birnenwein) zulässig
+zulässig
+zulässig
+beschränkt auf zertifizier- beschränkt auf zertifiziertes,
+tes, nachhaltig geschlagenes nachhaltig geschlagenes Holz.
+Holz. Das Holz muss frei Das Holz muss frei von
+von toxischen Bestandteilen toxischen Bestandteilen sein
+sein (Behandlung nach dem (Behandlung nach dem EinEinschlag, natürlich vor- schlag, natürlich vorkommenkommende und mikrobielle de und mikrobielle Toxine)
+Toxine)
+
 2. Nicht direkt eingesetzte Hilfsstoffe und sonstige Erzeugnisse,
-die bei der Verarbeitung biologisch produzierter Zutaten landwirtschaftlichen
-Ursprungs verwendet werden dürfen
+die bei der Verarbeitung biologisch produzierter Zutaten
+landwirtschaftlichen Ursprungs verwendet werden dürfen
 Holz, Späne und Mehle von
 unbehandelten Hölzern
 
@@ -2174,7 +2172,7 @@ Anbringen von Etiketten auf Käselaiben
 
 Natürliche Farbstoffe nach Artikel 75
 der Verordnung des EDI vom
-23. November 200564 über
+23. November 200567 über
 Lebensmittel tierischer Herkunft
 
 Färben von Eierschalen
@@ -2196,9 +2194,20 @@ Natürliche tierische Fette
 Überzugsmittel für Eier
 
 Allgemein lebensmittelrechtlich
-zulässige Farbstoffe
 
 Kennzeichnung von Eiern, Fleisch und Käse
+
+67
+
+30
+
+SR 817.022.108
+
+Biologische Landwirtschaft. V des WBF
+
+910.181
+
+zulässige Farbstoffe
 
 Teil C:
 Nicht biologische Zutaten landwirtschaftlichen Ursprungs
@@ -2211,6 +2220,7 @@ Stachelbeeren (Ribes crispa L.)
 Maracuja (Passionsfrucht, Passiflora edulis)
 Getrocknete Himbeeren (Rubus idaeus L.)
 Getrocknete rote Johannisbeeren (Ribes rubrum L.)
+
 1.2. Essbare Gewürze und Kräuter
 Rosa Pfeffer (Schinus molle L.)
 Meerrettichsamen (Armoracia rusticana)
@@ -2218,21 +2228,12 @@ Galgant (Alpinia officinarum)
 Saflorblüten (Cartamus tinctoris)
 Brunnenkresse (Nasturtium officinale)
 
-64
-
-30
-
-SR 817.022.108
-
-Biologische Landwirtschaft. V des WBF
-
-910.181
-
 1.3. Verschiedenes
 Algen, einschliesslich Seegras, die für die Herstellung herkömmlicher nicht biologischer Lebensmittel verwendet werden dürfen.
+
 2. Pflanzliche Erzeugnisse
-2.1. Fette und Öle, raffiniert oder nicht, jedoch nicht chemisch verändert,
-aus Pflanzen mit Ausnahme von:
+2.1. Fette und Öle, raffiniert oder nicht, jedoch nicht chemisch
+verändert, aus Pflanzen mit Ausnahme von:
 Kakao (Theobroma cacao)
 Kokosnuss (Cocos nucifera)
 Oliven (Olea europea)
@@ -2242,16 +2243,25 @@ Raps (Brassica napus, rapa)
 Saflor (Carthamus tinctorius)
 Sesam (Sesamum indicum)
 Soja (Glycine max)
+
 2.2. Zucker, Stärke, sonstige Erzeugnisse aus Getreide und Knollen
 Fructose
 Reispapier
 Oblaten
 Reis- und Wachsmaisstärke, nicht chemisch verändert
+
 2.3. Verschiedenes
 Erbsenprotein (Pisum ssp.)
+31
+
+910.181
+
+Förderung der Landwirtschaft im Allgemeinen
+
 Rum: nur aus Rohrzuckersaft gewonnen
 Kirsch, hergestellt auf Basis von Früchten und Geschmackstoffen nach Artikel 3
 Absatz 1 Buchstabe c
+
 3. Tierische Erzeugnisse
 Wassertiere, nicht aus Aquakultur, die für die Herstellung herkömmlicher nicht
 biologischer Lebensmittel verwendet werden dürfen
@@ -2259,13 +2269,13 @@ Gelatine
 Molkenpulver
 Naturdärme
 
-31
+32
 
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
-Anhang 3a65
+Anhang 3a68
 (Art. 3a)
 
 Stoffe, die zur Herstellung von Hefe und Hefeprodukten
@@ -2275,34 +2285,9 @@ Name
 Anwendungsbedingungen
 Primärhefe
 
-Hefezubereitungen/
--formulierungen
-
 Calciumchlorid
-
-zulässig
-
-nicht zulässig
-
 Kohlendioxid
 Zitronensäure
-
-zulässig
-nur zur Regulierung des pH-Werts
-bei der Hefeherstellung zulässig
-nur zur Regulierung des pH-Werts
-bei der Hefeherstellung zulässig
-zulässig
-zulässig
-nur zur Filterung zulässig
-nur zur Regulierung des pH-Werts
-zulässig
-nur als Schmier- bzw. Trennmittel
-oder Schaumverhüter zulässig
-
-zulässig
-nicht zulässig
-
 Milchsäure
 Stickstoff
 Sauerstoff
@@ -2310,32 +2295,49 @@ Kartoffelstärke
 Natriumcarbonate
 Pflanzenöle
 
-65
+68
 
-32
+Hefezubereitungen/
+-formulierungen
 
+zulässig
 nicht zulässig
 zulässig
 zulässig
-nur zur Filterung zulässig
-nur zur Regulierung des
-pH-Werts zulässig
-nur als Schmier- bzw. Trennmittel oder Schaumverhüter
+nur zur Regulierung des pH-Werts nicht zulässig
+bei der Hefeherstellung zulässig
+nur zur Regulierung des pH-Werts nicht zulässig
+bei der Hefeherstellung zulässig
 zulässig
+zulässig
+zulässig
+zulässig
+nur zur Filterung zulässig
+nur zur Filterung zulässig
+nur aus biologischer Produktion nur aus biologischer Produktion
+nur zur Regulierung des pH-Werts nur zur Regulierung des
+zulässig
+pH-Werts zulässig
+nur als Schmier- bzw. Trennmittel nur als Schmier- bzw. Trennmitoder Schaumverhüter zulässig
+tel oder Schaumverhüter zulässig
+nur aus biologischer Produktion nur aus biologischer Produktion
 
-Eingefügt gemäss Ziff. III Abs. 3 der V des WBF vom 31. Okt. 2012, in Kraft seit
-1. Jan. 2013 (AS 2012 6357).
+Eingefügt gemäss Ziff. III Abs. 3 der V des WBF vom 31. Okt. 2012 (AS 2012 6357).
+Bereinigt gemäss Ziff. III Abs. 2 der V des WBF vom 1. Sept. 2016, in Kraft seit
+1. Okt. 2016 (AS 2016 3183).
+
+33
 
 910.181
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 3b66
+Anhang 3b69
 (Art. 3b und 3c Abs. 4)
 
 Erzeugnisse und Stoffe sowie Verfahren und Behandlungen zur Herstellung von Wein
 Teil A:
-Zulässige Erzeugnisse und Stoffe nach Anhang 2 der Verordnung des EDI vom 29. November 201367 über alkoholische
+Zulässige Erzeugnisse und Stoffe nach Anhang 2 der Verordnung des EDI vom 29. November 201370 über alkoholische
 Getränke (AlkGV)
 Art der Behandlung nach Anhang 2 der AlkGV
 
@@ -2363,10 +2365,10 @@ Luftabschluss
 Nummern 5, 14 und 20: Verwendung
 Nummer 6: Verwendung
 
-66
-67
+69
+70
 
-33
+34
 
 Luft
 Gasförmiger Sauerstoff
@@ -2390,7 +2392,7 @@ SR 817.022.110
 
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 Art der Behandlung nach Anhang 2 der AlkGV
 
@@ -2445,11 +2447,11 @@ Nummer 16: Verwendung
 Nummer 18: Zugabe
 Nummer 21: Verwendung zur Belüftung
 
-34
+35
 
 910.181
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Art der Behandlung nach Anhang 2 der AlkGV
 
@@ -2489,12 +2491,12 @@ Eichenholzstücke
 Kaliumalginat
 
 (1) Für die individuellen Hefestämme: falls verfügbar, aus biologischen Ausgangsstoffen gewonnen.
-(2) Falls verfügbar, aus biologischen Ausgangsstoffen gewonnen.
+(2) Falls verfügbar, aus biologischen Ausgangsstoffen gewonnen
 
 Teil B:
 Zulässige Verfahren und Behandlungen
 
-35
+36
 
 Anwendungsbedingungen
 
@@ -2502,9 +2504,9 @@ zugelassen bis zum 31. Juli 2015
 
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
-Anhang 468
+Anhang 471
 (Art. 4 und 16a Abs. 1 Bst. a)
 
 Länderliste
@@ -2520,8 +2522,7 @@ A
 
 Einschränkungen
 
-Lebende Tiere oder unverarbeitete
-tierische Erzeugnisse
+Lebende Tiere oder unverarbeitete tierische Erzeugnisse
 
 B
 
@@ -2529,8 +2530,7 @@ Ausgenommen Tiere und tierische Erzeugnisse, die Hinweise auf die Umstellung auf
 die biologische Landwirtschaft tragen oder
 tragen sollen.
 
-Verarbeitete landwirtschaftliche
-Erzeugnisse, die zur Verwendung
+Verarbeitete landwirtschaftliche Erzeugnisse, die zur Verwendung
 als Lebensmittel bestimmt sind1
 
 C
@@ -2563,22 +2563,28 @@ Name
 Internetadresse
 
 AR-BIO-001
+AR-BIO-002
 
 Food Safety S.A.
+Instituto Argentino para la Certificación y
+Promoción de Productos Agropecuarios
+Orgánicos S.A. (Argencert)
 
 www.foodsafety.com.ar
+www.argencert.com
 
-68
-
-36
+71
 
 Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 23. Okt. 2013 (AS 2013 3885). Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 29. Okt. 2014 (AS 2014 3979), Ziff. I der
-V des WBF vom 20. Mai 2015 (AS 2015 1749), vom 30. Juni 2015 (AS 2015 2305) und
-Ziff. II der V des WBF vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4519).
+V des WBF vom 20. Mai 2015 (AS 2015 1749), vom 30. Juni 2015 (AS 2015 2305),
+Ziff. II der V des WBF vom 28. Okt. 2015 (AS 2015 4519) und Ziff. III Abs. 2 der V des
+WBF vom 1. Sept. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 3183).
 
-910.181
+37
 
-Biologische Landwirtschaft. V des WBF
+Protokoll für Dokument "943.032.1.de.doc"
+
+(Messerli-Makro)
 
 Codenummer
 
@@ -2586,25 +2592,14 @@ Name
 
 Internetadresse
 
-AR-BIO-002
-
-Instituto Argentino para la Certificación
-y Promoción de Productos Agropecuarios
-Orgánicos S.A. (Argencert)
-
-www.argencert.com
-
 AR-BIO-003
-
-Letis S.A.
-
-www.letis.com.ar
-
 AR-BIO-004
 
+Letis S.A.
 Organización Internacional Agropecuaria
 (OIA)
 
+www.letis.org
 www.oia.com.ar
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
@@ -2620,21 +2615,17 @@ Unverarbeitete pflanzliche Erzeugnisse
 
 A
 
-Verarbeitete landwirtschaftliche
-Erzeugnisse, die zur Verwendung als
-Lebensmittel bestimmt sind1
-
-C
-
+Verarbeitete landwirtschaftliche Erzeug- C
+nisse, die zur Verwendung als Lebensmittel bestimmt sind1
 Vegetatives Vermehrungsmaterial und
 Saatgut für den Anbau
-
-E
 
 Einschränkungen
 
 Im Wesentlichen aus einer oder mehreren
 Zutaten pflanzlichen Ursprungs bestehend.
+
+E
 
 1 Wein und Hefe nicht eingeschlossen
 
@@ -2645,8 +2636,7 @@ sein.
 3. Produktionsvorschrift:
 National standard for organic and bio-dynamic produce
 4. Zuständige Behörde:
-Australian Government Department of Agriculture, Fisheries and Forestry (DAFF),
-www.daff.gov.au
+Department of Agriculture, www.agriculture.gov.au/export/controlled-goods/ organic-bio-dynamic
 5. Zertifizierungsstellen:
 Codenummer
 
@@ -2655,46 +2645,31 @@ Name
 Internetadresse
 
 AU-BIO-001
-AU-BIO-002
-
-Australian Certified Organic Pty Ltd.
-Australian Government Department of
-Agriculture, Fisheries and Forestry (DAFF)
-Bio-dynamic Research Institute (BDRI)
-NASAA Certified Organic (NCO)
-Organic Food Chain Pty Ltd. (OFC)
-
-www.australianorganic.com.au
-www.aqis.gov.au
-
 AU-BIO-003
 AU-BIO-004
 AU-BIO-005
+AU-BIO-006
 
+Australian Certified Organic Pty Ltd. (ACO)
+BIO-Dynamic Research Institute (BDRI)
+NASAA Certified Organic (NCO)
+Organic Food Chain Pty Ltd. (OFC)
+AUS-QUAL Pty Ltd.
+
+www.aco.net.au
 www.demeter.org.au
 www.nasaa.com.au
 www.organicfoodchain.com.au
-
-37
-
-910.181
-
-Förderung der Landwirtschaft im Allgemeinen
-
-Codenummer
-
-Name
-
-Internetadresse
-
-AU-BIO-006
-
-AUS-QUAL Pty Ltd.
-
 www.ausqual.com.au
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
+
+38
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
 
 Costa Rica
 1. Erzeugniskategorien:
@@ -2741,11 +2716,10 @@ Internetadresse
 
 CR-BIO-001
 
-Servicio Fitosanitario del Estado,
-Ministerio de Agricultura y Ganadería
-BCS Öko-Garantie
+Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería
+Kiwa BCS Öko-Garantie GmbH
 Eco-LOGICA
-Control Union Certifications
+Control unión Perú S.A.C.
 Primus Labs. Esta
 
 www.protecnet.go.cr/SFE/
@@ -2760,12 +2734,6 @@ CR-BIO-003
 CR-BIO-004
 CR-BIO-006
 
-38
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
-
 6. Kontrollbescheinigungserteilende Stellen:
 Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería
 www.sfe.go.cr
@@ -2777,11 +2745,17 @@ Erzeugniskategorie
 
 Code
 
-Einschränkungen
-
 Unverarbeitete pflanzliche Erzeugnisse
 
 A
+
+Einschränkungen
+
+39
+
+Protokoll für Dokument "943.032.1.de.doc"
+
+(Messerli-Makro)
 
 Lebende Tiere oder unverarbeitete
 tierische Erzeugnisse
@@ -2811,25 +2785,34 @@ E
 Die Erzeugnisse der Kategorien A und E und die aus biologischer Landwirtschaft
 stammenden Bestandteile der Kategorien C und D müssen in der EU erzeugt oder in
 die EU eingeführt worden sein:
-
-69
-
-70
-
 a.
 
 aus der Schweiz;
 
 b.
 
-aus einem nach den Artikeln 33 Absatz 2, 38 Buchstabe d und 40 der Verordnung (EG) Nr. 834/200769 in Verbindung mit Anhang III der Verordnung
-(EG) Nr. 1235/200870 anerkannten Drittland, sofern diese Anerkennung für
+aus einem nach den Artikeln 33 Absatz 2, 38 Buchstabe d und 40 der Verordnung (EG) Nr. 834/200772 in Verbindung mit Anhang III der Verordnung
+(EG) Nr. 1235/200873 anerkannten Drittland, sofern diese Anerkennung für
 das betreffende Erzeugnis gilt; oder
 
 c.
 
 aus einem Drittland; die Erzeugnisse müssen von einer Kontrollbehörde oder
 einer Kontrollstelle zertifiziert sein, die von der EU nach Artikel 33 Absatz 3
+der Verordnung (EG) Nr. 834/2007 in Verbindung mit Anhang IV der Verordnung (EG) Nr. 1235/2008 als gleichwertig anerkannt ist, und diese Anerkennung muss für die betreffende Produktkategorie und den geografischen
+Geltungsbereich gelten.
+
+3. Produktionsvorschrift:
+Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007
+4. Zuständige Behörde:
+European Commission, Agriculture Directorate-General, Unit H3
+
+72
+
+73
+
+40
+
 Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen
 Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom
 20.7.2007, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158,
@@ -2838,18 +2821,10 @@ Verordnung (EG) Nr. 1235/2008 der Kommission vom 8. Dezember 2008 mit Durchführ
 der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern, Fassung
 gemäss ABl. L 334 vom 12.12.2008, S. 25;zuletzt geändert durch Durchführungsverordnung (EU) 2015/931, ABl. L 151 vom 18.06.2015, S. 1.
 
-39
-
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
-der Verordnung (EG) Nr. 834/2007 in Verbindung mit Anhang IV der Verordnung (EG) Nr. 1235/2008 als gleichwertig anerkannt ist, und diese Anerkennung muss für die betreffende Produktkategorie und den geografischen
-Geltungsbereich gelten.
-3. Produktionsvorschrift:
-Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007
-4. Zuständige Behörde:
-European Commission, Agriculture Directorate-General, Unit H3
 5. Zertifizierungsstellen:
 Nach Artikel 27 der Verordnung (EG) Nr. 834/2007 vorgesehene Kontrollstellen
 und -behörden
@@ -2889,6 +2864,8 @@ IN-ORG-003
 IN-ORG-004
 IN-ORG-005
 IN-ORG-006
+IN-ORG-007
+IN-ORG-008
 
 Aditi Organic Certifications Pvt. Ltd.
 www.aditicert.net
@@ -2901,30 +2878,14 @@ ECOCERT India Pvt. Ltd.
 www.ecocert.in
 Food Cert India Pvt. Ltd.
 www.foodcert.in
-
-40
-
-Internetadresse
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
-
-Codenummer
-
-Name
-
-IN-ORG-007
-IN-ORG-008
-IN-ORG-009
-
 IMO Control Pvt. Ltd.
 www.imo.ch
-Indian Organic Certification Agency (Indocert) www.indocert.org
-ISCOP (Indian Society for Certification
+Indian Organic Certification Agency (Inwww.indocert.org
+docert)
 www.iscoporganiccertification.
-of Organic Products)
+ISCOP (Indian Society for Certification
 org
+of Organic Products)
 Lacon Quality Certification Pvt. Ltd.
 www.laconindia.com
 Natural Organic Certification Agro Pvt. Ltd. www.nocaagro.com
@@ -2932,44 +2893,62 @@ OneCert Asia Agri Certification Pvt. Ltd.
 www.onecertasia.in
 SGS India Pvt. Ltd.
 www.in.sgs.com
-www.organicuttarakhand.org/
-Uttarakhand State Organic Certification
+Uttarakhand State Organic Certification Agen- www.organicuttarakhand.org/
 certification.html
-Agency (USOCA)
+cy (USOCA)
+
+IN-ORG-009
+IN-ORG-010
+IN-ORG-011
+IN-ORG-012
+IN-ORG-013
+IN-ORG-014
+
+Internetadresse
+
+41
+
+Protokoll für Dokument "943.032.1.de.doc"
+
+(Messerli-Makro)
+
+Codenummer
+
+Name
+
+IN-ORG-015
+IN-ORG-016
+
 Vedic Organic Certification Agency
 www.vediccertification.com
 www.krishi.rajasthan.gov.in
 Rajasthan Organic Certification Agency
 (ROCA)
 Chhattisgarh Certification Society (CGCERT) www.cgcert.com
-www.tnocd.net
-Tamil Nadu Organic Certification
-Department (TNOCD)
-TUV India Pvt. Ltd.
-www.tuvindia.co.in
+Tamil Nadu Organic Certification Departwww.tnocd.net
+ment (TNOCD)
 Intertek India Pvt. Ltd.
 www.intertek.com
 Madhya Pradesh State Organic Certification www.mpkrishi.org
 Agency (MPSOCA)
-Biocert India Pvt. Ltd., Indore
-www.biocertindia.com
 Faircert Certification Services Pvt. Ltd.
 www.faircert.com
+Odisha State Organic Certification Agency
+www.ossopca.nic.in
+Gujarat Organic Products Certification Agen- www.gopca.in
+cy
+Uttar Pradesh State Organic Certification
+www.upsoca.org
+Agency
 
-IN-ORG-010
-IN-ORG-011
-IN-ORG-012
-IN-ORG-013
-IN-ORG-014
-IN-ORG-015
-IN-ORG-016
 IN-ORG-017
 IN-ORG-018
-IN-ORG-019
 IN-ORG-020
 IN-ORG-021
-IN-ORG-022
 IN-ORG-023
+IN-ORG-024
+IN-ORG-025
+IN-ORG-026
 
 Internetadresse
 
@@ -3007,12 +2986,8 @@ eingeführt worden sein:
 a.
 
 aus der Schweiz; oder
-41
 
-910.181
 b.
-
-Förderung der Landwirtschaft im Allgemeinen
 
 aus einem nach diesem Anhang anerkannten Land.
 
@@ -3020,6 +2995,12 @@ aus einem nach diesem Anhang anerkannten Land.
 Law for the Regulation of Organic Produce, 5765-2005, and its relevant Regulations.
 4. Zuständige Behörde:
 Plant Protection and Inspection Services (PPIS), www.ppis.moag.gov.il
+42
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
 5. Zertifizierungsstellen:
 Codenummer
 
@@ -3076,9 +3057,6 @@ E
 Die Erzeugnisse der Kategorien A und E und die aus biologischer Landwirtschaft
 stammenden Bestandteile der Kategorie C müssen in Japan erzeugt worden sein oder
 sie müssen nach Japan eingeführt worden sein:
-
-42
-
 a.
 
 aus der Schweiz; oder
@@ -3088,20 +3066,21 @@ b.
 aus einem Land, dessen Produktions- und Kontrollvorschriften von Japan als
 denen des japanischen Rechts gleichwertig anerkannt worden sind.
 
-910.181
-
-Biologische Landwirtschaft. V des WBF
-
 3. Produktionsvorschrift:
 Japanese Agricultural Standard for Organic Plants (Notification No. 1605 of the
 MAFF of October 27, 2005) sowie Japanese Agricultural Standard for Organic
 Processed Foods (Notification No. 1606 of MAFF of October 27, 2005).
 4. Zuständige Behörde:
-Labelling and Standards Division, Food Safety and Consumer Affairs Bureau,
-Ministry of Agriculture, Forestry and Fisheries, www.maff.go.jp/j/jas/index.html
-sowie Food and Agricultural Materials Inspection Center (FAMIC),
-www.famic.go.jp.
+Food Manufacture Affairs Division, Food Industry Affairs Bureau, Ministry of
+Agriculture, Forestry and Fisheries, www.maff.go.jp/j/jas/index.html und Food and
+Agricultural Materials Inspection Center (FAMIC), www.famic.go.jp
 5. Zertifizierungsstellen:
+43
+
+Protokoll für Dokument "943.032.1.de.doc"
+
+(Messerli-Makro)
+
 Codenummer
 
 Name
@@ -3109,13 +3088,13 @@ Name
 JP-BIO-001
 
 Hyogo prefectural Organic Agriculture Socie- www.hyoyuken.org
-ty (HOAS)
+ty, HOAS
 AFAS Certification Center Co., Ltd.
 www.afasseq.com
 NPO Kagoshima Organic Agriculture Associa- www.koaa.or.jp
 tion
-www.yu-ki.or.jp
 Center of Japan Organic Farmers Group
+www.yu-ki.or.jp
 Japan Organic & Natural Foods Association http://jona-japan.org/english/
 Ecocert Japan Ltd.
 http://ecocert.co.jp
@@ -3123,19 +3102,19 @@ Bureau Veritas Japan, Inc.
 http://certification.
 bureauveritas.jp/cer-business/
 jas/ nintei_list.html
-www.ocia-jp.com
 OCIA Japan
+www.ocia-jp.com
 Overseas Merchandise Inspection Co. Ltd.
 http://www.omicnet.com/
 omicnet/services-en/organiccertification-en.html
-Organic Farming Promotion Association
 http://yusuikyo.web.fc2.com/
-ASAC Stands for Axis' System for Auditing www.axis-asac.net
+Organic Farming Promotion Association
+ASAC Stands for Axis’ System for Auditing www.axis-asac.net
 and Certification and Association for Sustainable Agricultural Certification
 Environmentally Friendly Rice Network
 www.epfnetwork.org/okome
-www.d-b.ne.jp/oitayuki
-Ooita Prefecture Organic Agricultural Research Center
+Ooita Prefecture Organic Agricultural Rewww.d-b.ne.jp/oitayuki
+search Center
 AINOU
 www.ainou.or.jp/ainohtm/
 disclosure/nintei-kouhyou.htm
@@ -3146,13 +3125,34 @@ Ehime Organic Agricultural Association
 www12.ocn.ne.jp/~aiyuken/
 ninntei20110201.html
 Center for Eco-design Certification Co. Ltd. www.eco-de.co.jp/ list.html
-http://yuukinin.org
 Organic Certification Association
+http://yuukinin.org
 Japan Eco-system Farming Association
 www.npo-jefa.com
 Hiroshima Environment and Health Associa- www.kanhokyo.or.jp/jigyo/
-jigyo_05A.html
 tion
+jigyo_05A.html
+Assistant Center of Certification and Inspec- www.accis.jp
+tion for Sustainability
+Organic Certification Organization Co. Ltd.
+www.oco45.net
+http://inasaku.or.tv
+Rice Research Organic Food Institute
+Aya town miyazaki, Japan
+www.town.aya. miyazaki.jp/
+ayatown/ organicfarming/
+index.html
+Tokushima Organic Certified Association
+www.tokukaigi.or.jp/ yuuki/
+Association of Certified Organic Hokkaido
+www.acohorg.org/
+NPO Kumamoto Organic Agriculture Asso- www.kumayuken.org/jas/
+ciation
+certification/index.html
+Hokkaido Organic Promoters Association
+www.hosk.jp/CCP.html
+Association of organic agriculture certificati- www8.ocn.ne.jp/~koaa/ jisseki.html
+on Kochi corporation NPO
 
 JP-BIO-002
 JP-BIO-003
@@ -3173,30 +3173,7 @@ JP-BIO-017
 JP-BIO-018
 JP-BIO-019
 JP-BIO-020
-
-Internetadresse
-
-43
-
-910.181
-
-Förderung der Landwirtschaft im Allgemeinen
-
-Codenummer
-
-Name
-
-Internetadresse
-
 JP-BIO-021
-
-Assistant Center of Certification and Inspection for Sustainability
-Organic Certification Organization Co. Ltd.
-Rice Research Organic Food Institute
-Aya town miyazaki, Japan
-
-www.accis.jp
-
 JP-BIO-022
 JP-BIO-023
 JP-BIO-024
@@ -3205,34 +3182,35 @@ JP-BIO-026
 JP-BIO-027
 JP-BIO-028
 JP-BIO-029
+
+44
+
+Internetadresse
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
+Codenummer
+
+Name
+
 JP-BIO-030
 JP-BIO-031
 JP-BIO-032
+
+LIFE Co., Ltd.
+Wakayama Organic Certified Association
+Shimane Organic Agriculture Association
+
 JP-BIO-033
 JP-BIO-034
 JP-BIO-035
 
-www.oco45.net
-http://inasaku.or.tv
-www.town.aya. miyazaki.jp/
-ayatown/ organicfarming/
-index.html
-Tokushima Organic Certified Association
-www.tokukaigi.or.jp/ yuuki/
-www.acohorg.org/
-Association of Certified Organic Hokkaido
-NPO Kumamoto Organic Agriculture Associa- www.kumayuken.org/jas/
-tion
-certification/index.html
-www.hosk.jp/CCP.html
-Hokkaido Organic Promoters Association
-Association of organic agriculture certificati- www8.ocn.ne.jp/~koaa/ jisseon Kochi corporation NPO
-ki.html
-LIFE Co., Ltd.
+Internetadresse
+
 www.life-silver.com/jas/"
-Wakayama Organic Certified Association
 www.vaw.ne.jp/aso/woca
-Shimane Organic Agriculture Association
 www.shimane-yuki.or.jp/
 index.html
 The Mushroom Research Institute of Japan
@@ -3242,294 +3220,13 @@ Organic Certification Center
 www.organic-cert.or.jp
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2016.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
 
 Kanada
 1. Erzeugniskategorien:
 Erzeugniskategorie
 
 Code Einschränkungen
-
-Unverarbeitete pflanzliche Erzeugnisse
-Lebende Tiere oder unverarbeitete
-tierische Erzeugnisse
-Verarbeitete landwirtschaftliche
-Erzeugnisse, die zur Verwendung als
-Lebensmittel bestimmt sind1
-
-A
-B
-
-Verarbeitete landwirtschaftliche
-Erzeugnisse, die zur Verwendung
-alsFuttermittel bestimmt sind
-Vegetatives Vermehrungsmaterial und
-Saatgut für den Anbau
-
-D
-
-1 Wein und Hefe nicht eingeschlossen
-
-44
-
-C
-
-E
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
-
-2. Herkunft:
-Die Erzeugnisse der Kategorien A, B und E und die aus biologischer Landwirtschaft
-stammenden Bestandteile der Kategorien C und D müssen in Kanada, der Schweiz
-oder der EU erzeugt worden sein.
-3. Produktionsvorschrift:
-Organic Products Regulation
-4. Zuständige Behörde:
-Canadian Food Inspection Agency (CFIA), www.inspection.gc.ca
-5. Zertifizierungsstellen:
-Codenummer
-
-Name
-
-CA-ORG-001 Atlantic Certified Organic Cooperative Ltd.
-(ACO)
-CA-ORG-002 British Columbia Association for
-Regenerative Agriculture (BCARA)
-CA-ORG-003 CCOF Certification Services
-CA-ORG-004 Centre for Systems Integration (CSI)
-CA-ORG-005 Consorzio per il Controllo dei Prodotti
-Biologici Società a responsabilità limitata
-(CCPB SRL)
-CA-ORG-006 Ecocert Canada
-CA-ORG-007 Fraser Valley Organic Producers Association
-(FVOPA)
-CA-ORG-008 Global Organic Alliance
-CA-ORG-009 International Certification Serives
-Incorporated (ICS)
-CA-ORG-010 LETIS SA
-CA-ORG-011 Oregon Tilth Incorporated (OTCO)
-CA-ORG-012 Organic Certifiers
-CA-ORG-013 Organic Crop Improvement Association
-(OCIA)
-CA-ORG-014 Organic Producers Association of Manitoba
-Cooperative Incorporated (OPAM)
-CA-ORG-015 Pacific Agricultural Certification Society
-(PACS)
-CA-ORG-016 Pro-Cert Organic Systems Ltd (Pro-Cert)
-CA-ORG-017 Quality Assurance International Incorporated
-(QAI)
-CA-ORG-018 Quality Certification Services (QCS)
-CA-ORG-019 Organisme de Certification Québec Vrai
-(OCQV)
-
-Internetadresse
-
-www.atlanticcertifiedorganic.ca
-www.certifiedorganic.bc.ca
-www.ccof.org
-www.csi-ics.com
-www.ccp.it
-www.ecocertcanada.com
-www.fvopa.ca
-www.goa-online.org
-www.ics-intl.com
-www.letis.com.ar
-http://tilth.org
-www.organiccertifiers.com
-www.ocia.org
-www.opam-mb.com
-www.pacscertifiedorganic.ca
-www.ocpro.ca
-www.qai-inc.com
-www.qcsinfo.org
-www.quebecvrai.org
-
-45
-
-910.181
-
-Förderung der Landwirtschaft im Allgemeinen
-
-6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
-
-Neuseeland
-1. Erzeugniskategorien:
-Erzeugniskategorie
-
-Code
-
-Unverarbeitete pflanzliche Erzeugnisse
-
-A
-
-Lebende Tiere oder unverarbeitete tierische Erzeugnisse
-
-B
-
-Verarbeitete landwirtschaftliche Erzeug- C
-nisse, die zur Verwendung als Lebensmittel bestimmt sind1
-
-Vegetatives Vermehrungsmaterial und
-Saatgut für den Anbau
-1
-
-Einschränkungen
-
-Ausgenommen Tiere und tierische Erzeugnisse, die Hinweise auf die Umstellung auf
-die biologische Landwirtschaft tragen oder
-tragen sollen.
-Ausgenommen tierische Erzeugnisse, die
-Hinweise auf die Umstellung auf die
-biologische Landwirtschaft tragen oder
-tragen sollen, oder deren Verarbeitungsprodukte.
-
-E
-
-Hefe nicht eingeschlossen
-
-2. Herkunft:
-Die Erzeugnisse, der Kategorien A, B und E und die aus biologischer Landwirtschaft stammenden Bestandteile der Kategorie C müssen in Neuseeland erzeugt oder
-nach Neuseeland eingeführt worden sein:
-a.
-
-aus der Schweiz;
-
-b.
-
-aus einem nach diesem Anhang anerkannten Land; oder
-
-c.
-
-aus einem Land, dessen Produktions- und Kontrollvorschriften auf der
-Grundlage der Garantien und Informationen, die von der zuständigen Behörde des betreffenden Landes gemäss den vom MPI aufgestellten Vorschriften geliefert wurden, als dem MPI-Programm «Food Official Organic
-Assurance Programme» gleichwertig anerkannt worden sind, wobei nur aus
-ökologischem Landbau stammende Zutaten eingeführt werden dürfen, die
-für in Neuseeland aufbereitete Erzeugnisse der Kategorie C bestimmt sind
-und deren Anteil an den Erzeugnissen landwirtschaftlichen Ursprungs
-höchstens 5 Prozent beträgt.
-
-3. Produktionsvorschrift:
-MPI Official Organic Assurance Programme Technical Rules for Organic Production
-4. Zuständige Behörde:
-New Zealand Ministry for Primary Industries (MPI), www.mpi.govt.nz
-
-46
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
-
-5. Zertifizierungsstellen:
-Codenummer
-
-Name
-
-Internetadresse
-
-NZ-BIO-001
-
-New Zealand Ministry for Primary Industries
-(MPI)
-AsureQuality Ltd.
-BioGro New Zealand
-
-http://www.foodsafety.govt.nz/
-industry/ sectors/organics
-www.organiccertification.co.nz
-www.biogro.co.nz
-
-NZ-BIO-002
-NZ-BIO-003
-
-6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 4.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
-
-Tunesien
-1. Erzeugniskategorien:
-Erzeugniskategorie
-
-Code Einschränkungen
-
-Unverarbeitete pflanzliche Erzeugnisse
-Verarbeitete landwirtschaftliche
-Erzeugnisse, die zur Verwendung
-als Lebensmittel bestimmt sind1
-
-A
-C
-
-Vegetatives Vermehrungsmaterial und
-Saatgut für den Anbau
-
-E
-
-Im Wesentlichen aus einer oder mehreren
-Zutaten pflanzlichen Ursprungs bestehend.
-
-1 Wein und Hefe nicht eingeschlossen
-
-2. Herkunft:
-Die Erzeugnisse der Kategorien A und E und die aus biologischer Landwirtschaft
-stammenden Bestandteile der Kategorie C müssen in Tunesien erzeugt worden sein.
-3. Produktionsvorschrift:
-Loi No. 99-30 du 5 avril 1999, relative à l’agriculture biologique; Arrêté du ministre
-de l’agriculture du 28 février 2001, portant approbation du cahier des charges type
-de la production végétale selon le mode biologique.
-4. Zuständige Behörde:
-Direction générale de l’Agriculture Biologique (Ministère de l’Agriculture et de
-l’Environnement), www.agriportail.tn
-5. Zertifizierungsstellen:
-Codenummer
-
-Name
-
-Internetadresse
-
-TN-BIO-001
-TN-BIO-003
-TN-BIO-006
-
-Ecocert S.A. en Tunisie
-BCS
-Institut National de la Normalisation et de la
-Propriété Intellectuelle (INNORPI)
-
-www.ecocert.com
-www.bcs-oeko.com
-www.innorpi.tn
-
-47
-
-910.181
-
-Förderung der Landwirtschaft im Allgemeinen
-
-Codenummer
-
-Name
-
-Internetadresse
-
-TN-BIO-007
-TN-BIO-008
-
-Suolo e Salute
-CCPB Srl
-
-www.suoloesalute.it
-www.ccpb.it
-
-6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2016.
-
-Vereinigte Staaten von Amerika
-1. Erzeugniskategorien:
-Erzeugniskategorie
-
-Code
 
 Unverarbeitete pflanzliche Erzeugnisse
 
@@ -3557,10 +3254,293 @@ Saatgut für den Anbau
 
 E
 
+1 Wein und Hefe nicht eingeschlossen
+
+2. Herkunft:
+Die Erzeugnisse der Kategorien A, B und E müssen in Kanada erzeugt worden sein.
+Die Zutaten von in Kanada verarbeiteten Erzeugnisse der Kategorien C und D
+müssen in Kanada erzeugt worden oder im Einklang mit den kanadischen Rechtsvorschriften nach Kanada eingeführt worden sein.
+3. Produktionsvorschrift:
+Organic Products Regulation
+4. Zuständige Behörde:
+Canadian Food Inspection Agency (CFIA), www.inspection.gc.ca
+5. Zertifizierungsstellen:
+
+45
+
+Protokoll für Dokument "943.032.1.de.doc"
+
+Codenummer
+
+(Messerli-Makro)
+
+Name
+
+Internetadresse
+
+CA-ORG-002 British Columbia Association for Regenerative Agriculture (BCARA)
+CA-ORG-003 CCOF Certification Services
+CA-ORG-004 Centre for Systems Integration (CSI)
+CA-ORG-005 Consorzio per il Controllo dei Prodotti Biologici Società a responsabilità limitata (CCPB
+SRL)
+CA-ORG-006 Ecocert Canada
+CA-ORG-007 Fraser Valley Organic Producers Association
+(FVOPA)
+CA-ORG-008 Global Organic Alliance
+CA-ORG-009 International Certification Services Incorporated (ICS)
+CA-ORG-010 LETIS SA
+CA-ORG-011 Oregon Tilth Incorporated (OTCO)
+CA-ORG-012 Organic Certifiers
+CA-ORG-013 Organic Crop Improvement Association
+(OCIA)
+CA-ORG-014 Organic Producers Association of Manitoba
+Cooperative Incorporated (OPAM)
+CA-ORG-015 Pacific Agricultural Certification Society
+(PACS)
+CA-ORG-016 Pro-Cert Organic Systems Ltd (Pro-Cert)
+CA-ORG-017 Quality Assurance International Incorporated
+(QAI)
+CA-ORG-018 Quality Certification Services (QCS)
+CA-ORG-019 Organisme de Certification Québec Vrai
+(OCQV)
+CA-ORG-021 TransCanada Organic Certification Services
+(TCO Cert)
+
+www.certifiedorganic.bc.ca
+www.ccof.org
+www.csi-ics.com
+www.ccpb.it
+www.ecocertcanada.com
+www.fvopa.ca
+www.goa-online.org
+www.ics-intl.com
+www.letis.org
+http://tilth.org
+www.organiccertifiers.com
+www.ocia.org
+www.opam-mb.com
+www.pacscertifiedorganic.ca
+www.ocpro.ca
+www.qai-inc.com
+www.qcsinfo.org
+www.quebecvrai.org
+www.tcocert.ca
+
+6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+
+Neuseeland
+1. Erzeugniskategorien:
+Erzeugniskategorie
+
+Code
+
+Einschränkungen
+
+Unverarbeitete pflanzliche Erzeugnisse
+
+A
+
+Lebende Tiere oder unverarbeitete tierische Erzeugnisse
+
+B
+
+Ausgenommen Tiere und tierische Erzeugnisse, die Hinweise auf die Umstellung auf
+die biologische Landwirtschaft tragen oder
+tragen sollen.
+
+Verarbeitete landwirtschaftliche Erzeug-
+
+C
+
+Ausgenommen tierische Erzeugnisse, die
+
+46
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
+nisse, die zur Verwendung als Lebensmittel bestimmt sind1
+
+Vegetatives Vermehrungsmaterial und
+Saatgut für den Anbau
+
+Hinweise auf die Umstellung auf die
+biologische Landwirtschaft tragen oder
+tragen sollen, oder deren Verarbeitungsprodukte.
+E
+
+1 Hefe nicht eingeschlossen
+
+2. Herkunft:
+Die Erzeugnisse, der Kategorien A, B und E und die aus biologischer Landwirtschaft stammenden Bestandteile der Kategorie C müssen in Neuseeland erzeugt oder
+nach Neuseeland eingeführt worden sein:
+a.
+
+aus der Schweiz;
+
+b.
+
+aus einem nach diesem Anhang anerkannten Land; oder
+
+c.
+
+aus einem Land, dessen Produktions- und Kontrollvorschriften auf der
+Grundlage der Garantien und Informationen, die von der zuständigen Behörde des betreffenden Landes gemäss den vom MPI aufgestellten Vorschriften geliefert wurden, als dem MPI-Programm «Food Official Organic
+Assurance Programme» gleichwertig anerkannt worden sind, wobei nur aus
+ökologischem Landbau stammende Zutaten eingeführt werden dürfen, die
+für in Neuseeland aufbereitete Erzeugnisse der Kategorie C bestimmt sind
+und deren Anteil an den Erzeugnissen landwirtschaftlichen Ursprungs
+höchstens 5 Prozent beträgt.
+
+3. Produktionsvorschrift:
+MPI Official Organic Assurance Programme Technical Rules for Organic Production
+4. Zuständige Behörde:
+New Zealand Ministry for Primary Industries (MPI), www.mpi.govt.nz
+5. Zertifizierungsstellen:
+Codenummer
+
+Name
+
+Internetadresse
+
+NZ-BIO-001
+
+New Zealand Ministry for Primary Industries
+(MPI)
+AsureQuality Ltd.
+BioGro New Zealand
+
+http://www.foodsafety.govt.nz/
+industry/ sectors/organics
+http://www.asurequality.com
+www.biogro.co.nz
+
+NZ-BIO-002
+NZ-BIO-003
+
+6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 4.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
+
+Tunesien
+1. Erzeugniskategorien:
+
+47
+
+Protokoll für Dokument "943.032.1.de.doc"
+
+(Messerli-Makro)
+
+Erzeugniskategorie
+
+Code Einschränkungen
+
+Unverarbeitete pflanzliche Erzeugnisse
+
+A
+
+Verarbeitete landwirtschaftliche
+Erzeugnisse, die zur Verwendung
+als Lebensmittel bestimmt sind1
+
+C
+
+Vegetatives Vermehrungsmaterial und
+Saatgut für den Anbau
+
+E
+
+Im Wesentlichen aus einer oder mehreren
+Zutaten pflanzlichen Ursprungs bestehend.
+
+1 Wein und Hefe nicht eingeschlossen
+
+2. Herkunft:
+Die Erzeugnisse der Kategorien A und E und die aus biologischer Landwirtschaft
+stammenden Bestandteile der Kategorie C müssen in Tunesien erzeugt worden sein.
+3. Produktionsvorschrift:
+Loi No. 99-30 du 5 avril 1999, relative à l’agriculture biologique; Arrêté du ministre
+de l’agriculture du 28 février 2001, portant approbation du cahier des charges type
+de la production végétale selon le mode biologique.
+4. Zuständige Behörde:
+Direction générale de l’Agriculture Biologique (Ministère de l’Agriculture et de
+l’Environnement), www.agriculture.tn und www.onagri.tn
+5. Zertifizierungsstellen:
+Codenummer
+
+Name
+
+Internetadresse
+
+TN-BIO-001
+TN-BIO-003
+TN-BIO-006
+
+Ecocert S.A. en Tunisie
+Kiwa BCS Öko-Garantie GmbH
+Institut National de la Normalisation et
+de la Propriété Intellectuelle (INNORPI)
+Suolo e Salute
+CCPB Srl
+
+www.ecocert.com
+www.bcs-oeko.com
+www.innorpi.tn
+
+TN-BIO-007
+TN-BIO-008
+
+www.suoloesalute.it
+www.ccpb.it
+
+6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
+
+Vereinigte Staaten von Amerika
+1. Erzeugniskategorien:
+Erzeugniskategorie
+
+Code
+
+Unverarbeitete pflanzliche Erzeugnisse
+
+A
+
+Lebende Tiere oder unverarbeitete
+tierische Erzeugnisse
+
+B
+
+Verarbeitete landwirtschaftliche
+Erzeugnisse, die zur Verwendung als
+
+C
+
+48
+
 Einschränkungen
 
 Nur Wein hergestellt und gekennzeichnet
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
+Lebensmittel bestimmt sind
+
 nach der Bio Verordnung
+
+Verarbeitete landwirtschaftliche
+Erzeugnisse, die zur Verwendung als
+Futtermittel bestimmt sind
+
+D
+
+Vegetatives Vermehrungsmaterial und
+Saatgut für den Anbau
+
+E
 
 2. Herkunft:
 Die Erzeugnisse der Kategorien A, B und E und die aus biologischer Landwirtschaft
@@ -3576,27 +3556,20 @@ Codenummer
 
 Name
 
-US-ORG-001 A Bee Organic
-US-ORG-002 Agricultural Services
-
-48
-
 Internetadresse
 
-www.abeeorganic.com
-www.ascorganic.com
+US-ORG-001
+US-ORG-002
+US-ORG-003
+US-ORG-004
+US-ORG-005
 
-910.181
+A Bee Organic
+Agricultural Services
+Baystate Organic Certifiers
+Kiwa BCS Öko-Garantie GmbH
+BioAgriCert
 
-Biologische Landwirtschaft. V des WBF
-
-Codenummer
-
-Name
-
-US-ORG-003 Baystate Organic Certifiers
-US-ORG-004 BCS — Oko Garantie GmbH
-US-ORG-005 BioAgriCert
 US-ORG-006
 US-ORG-007
 US-ORG-008
@@ -3605,7 +3578,7 @@ US-ORG-009
 CCOF Certification Services
 Colorado Department of Agriculture
 Control Union Certifications
-Department of Plant Industry
+Clemson University
 
 US-ORG-010
 US-ORG-011
@@ -3619,38 +3592,10 @@ Global Culture
 Global Organic Alliance, Inc.
 Global Organic Certification Services
 
-US-ORG-015 Idaho State Department of Agriculture
-
-US-ORG-016 Indiana Certified Organic LLC
-US-ORG-017 International Certification Services, Inc.
-US-ORG-018 Iowa Department of Agriculture and Land
-Stewardship
-US-ORG-019 Kentucky Department of Agriculture
-US-ORG-020 LACON GmbH
-US-ORG-022 Marin County
-US-ORG-023 Maryland Department of Agriculture
-US-ORG-024
-US-ORG-025
-US-ORG-026
-US-ORG-027
-US-ORG-028
-
-Mayacert S.A.
-Midwest Organic Services Association, Inc.
-Minnesota Crop Improvement Association
-MOFGA Certification Services, LLC
-Montana Department of Agriculture
-
-US-ORG-029 Monterey County Certified Organic
-US-ORG-030 Natural Food Certifiers
-US-ORG-031 Nature’s International Certification Services
-US-ORG-032 Nevada State Department of Agriculture
-
-Internetadresse
-
+www.abeeorganic.com
+www.ascorganic.com
 www.baystateorganic.org
-www.bcs-oeko.com/
-en_index.html
+www.bcs-oeko.com
 www.bioagricert.org/English/
 index.php
 www.ccof.org
@@ -3669,15 +3614,39 @@ www.agri.idaho.gov/
 Categories/PlantsInsects/
 Organic/indexOrganicHome.
 php
-www.indianacertifiedorganic.
+
+US-ORG-015 Idaho State Department of Agriculture
+
+49
+
+Protokoll für Dokument "943.032.1.de.doc"
+
+Codenummer
+
+(Messerli-Makro)
+
+Name
+
+US-ORG-016 Ecocert ICO, LLC
+US-ORG-017 International Certification Services, Inc.
+US-ORG-018 Iowa Department of Agriculture and Land
+Stewardship
+US-ORG-019 Kentucky Department of Agriculture
+
+Internetadresse
+
+www.ecocertico.
 com
 www.ics-intl.com
 www.agriculture.state.ia.us
+
+US-ORG-044 Organic Crop Improvement Association
+
 www.kyagr.com/marketing/
 plantmktg/organic/index.htm
 www.lacon-institut.com
-www.co.marin.ca.us/depts/ag/
-main/moca.cfm
+www.marincounty.org/depts/ag
+/moca
 www.mda.state.md.us/
 md_products/certified_md_
 organic_farms/index.php
@@ -3691,18 +3660,52 @@ www.ag.co.monterey.ca.us/
 pages/organics
 www.nfccertification.com
 www.naturesinternational.com/
-http://www.agri.state.nv.us
+http://agriculture.nh.gov/
+divisions/markets/
+organic_certification.htm
+www.state.nj.us/agriculture/
+http://nmdaweb.nmsu.edu/
+organics-program/
+Organic%20Program.html
+http://www.nofany.org
+www.oeffa.org
+www.americertorganic.com
+www.oda.state.ok.us
+www.onecert.com
+www.oregon.gov/ODA/CID
+www.tilth.org
+http://www.organiccertifiers.
+com
+www.ocia.org
 
-49
+US-ORG-046
+US-ORG-047
+US-ORG-048
+US-ORG-049
 
-910.181
+www.oia.com.ar
+www.paorganic.org
+www.primuslabs.com
+www.pro-cert.org
 
-Codenummer
+US-ORG-020 LACON GmbH
+US-ORG-022 Marin Organic Certified Agriculture
+US-ORG-023 Maryland Department of Agriculture
+US-ORG-024
+US-ORG-025
+US-ORG-026
+US-ORG-027
+US-ORG-028
 
-Förderung der Landwirtschaft im Allgemeinen
+Mayacert S.A.
+Midwest Organic Services Association, Inc.
+Minnesota Crop Improvement Association
+MOFGA Certification Services, LLC
+Montana Department of Agriculture
 
-Name
-
+US-ORG-029 Monterey County Certified Organic
+US-ORG-030 Natural Food Certifiers
+US-ORG-031 Nature’s International Certification Services
 US-ORG-033 New Hampshire Department of Agriculture,
 Division of Regulatory Services,
 US-ORG-034 New Jersey Department of Agriculture
@@ -3717,22 +3720,30 @@ US-ORG-041
 US-ORG-042
 US-ORG-043
 
+50
+
 NOFA—New York Certified Organic, LLC
 Ohio Ecological Food and Farm Association
-OIA North America, LLC
+American International (AI)
 Oklahoma Department of Agriculture
 OneCert
 Oregon Department of Agriculture
 Oregon Tilth Certified Organic
 Organic Certifiers, Inc.
 
-US-ORG-044 Organic Crop Improvement Association
-US-ORG-045 Organic National & International Certifiers
-(ON&IC)
-US-ORG-046 Organizacion Internacional Agropecuraria
-US-ORG-047 Pennsylvania Certified Organic
-US-ORG-048 Primuslabs.com
-US-ORG-049 Pro-Cert Organic Systems, Ltd
+Organizacion Internacional Agropecuraria
+Pennsylvania Certified Organic
+Primuslabs.com
+Pro-Cert Organic Systems, Ltd
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
+Codenummer
+
+Name
+
 US-ORG-050 Quality Assurance International
 US-ORG-051 Quality Certification Services
 US-ORG-052 Rhode Island Department of Environmental
@@ -3745,31 +3756,10 @@ US-ORG-057 Vermont Organic Farmers, LLC
 US-ORG-058 Washington State Department of Agriculture
 US-ORG-059 Yolo County Department of Agriculture
 US-ORG-060 Institute for Marketecology (IMO)
+US-ORG-061 Basin and Range Organics (BARO)
 
 Internetadresse
 
-http://agriculture.nh.gov/
-divisions/markets/
-organic_certification.htm
-www.state.nj.us/agriculture/
-http://nmdaweb.nmsu.edu/
-organics-program/
-Organic%20Program.html
-http://www.nofany.org
-www.oeffa.org
-www.oianorth.com
-www.oda.state.ok.us
-www.onecert.com
-www.oregon.gov/ODA/CID
-www.tilth.org
-http://www.organiccertifiers.
-com
-www.ocia.org
-http://www.on-ic.com
-www.oia.com.ar
-www.paorganic.org
-www.primuslabs.com
-www.pro-cert.org
 www.qai-inc.com
 www.QCSinfo.org
 www.dem.ri.gov/programs/
@@ -3785,23 +3775,24 @@ Organic/default.htm
 www.yolocounty.org/
 Index.aspx?page=501
 http://imo.ch/
+https://basinandrangeorganics.
+org/
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
 
-50
+51
 
-Biologische Landwirtschaft. V des WBF
+Protokoll für Dokument "943.032.1.de.doc"
 
-910.181
-Anhang 571
+(Messerli-Makro)
+
+Anhang 574
 (Art. 4a Abs. 1)
 
 Gattungsspezifische Anforderungen an die Nutztierhaltung
-Die Anforderungen für das RAUS-Programm der Ethoprogrammverordnung vom
-25. Juni 200872 sind einzuhalten. Für Tiere der Ziegen- sowie der Schafgattung, die
-nicht unter Artikel 2 Buchstaben c und d der Ethoprogrammverordnung vom
-25. Juni 2008 fallen, gelten die Anforderungen sinngemäss.
+Die Anforderungen für das RAUS-Programm der Direktzahlungsverordnung vom
+23. Oktober 201375 (DZV) sind einzuhalten. Für Tiere der Ziegen- und der Schafgattung, die nicht unter Artikel 73 Buchstaben c und d DZV fallen, gelten die Anforderungen sinngemäss.
 
 1
 11
@@ -3853,28 +3844,33 @@ Geflügel
 1.
 
 Die Stallungen für Geflügel müssen folgende Mindestanforderungen erfüllen:
+a. Mindestens ein Drittel der Bodenfläche (begehbare Fläche) muss eine
+feste Konstruktion sein, d.h. darf nicht aus Spalten- oder Gitterkon-
 
-71
+74
 
 Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Bereinigt
 gemäss Ziff. II Abs. 1 der V des WBF vom 9. Nov. 2005 (AS 2005 5531), Ziff. I der V
-des WBF vom 26. Mai 2008 (AS 2008 2907) und I 1 der V des WBF vom 12. Nov. 2008
-(AS 2008 5829) und gemäss Ziff. III Abs. 1 der V des WBF vom 31. Okt. 2012, in Kraft
-seit 1. Jan. 2013 (AS 2012 6357).
-SR 910.132.4
+des WBF vom 26. Mai 2008 (AS 2008 2907), Ziff. I 1 der V des WBF vom 12. Nov.
+2008 (AS 2008 5829), Ziff. III Abs. 1 der V des WBF vom 31. Okt. 2012 (AS 2012 6357)
+und Ziff. III Abs. 2 der V des WBF vom 1. Sept. 2016, in Kraft seit 1. Okt. 2016 (AS
+2016 3183).
+SR 910.13
 
-72
+75
 
-51
+52
+
+Biologische Landwirtschaft. V des WBF
+
+b.
+c.
+
+d.
 
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
-
-a.
-
-Mindestens ein Drittel der Bodenfläche (begehbare Fläche) muss eine
-feste Konstruktion sein, d.h. darf nicht aus Spalten- oder Gitterkonstruktionen bestehen. Sie muss mit ausreichend Streumaterial bedeckt
+struktionen bestehen. Sie muss mit ausreichend Streumaterial bedeckt
 sein;
 bei Perlhühnern müssen mindestens 20 cm Sitzstangen pro Tier zur
 Verfügung stehen;
@@ -3888,10 +3884,6 @@ jeder Geflügelstall beherbergt maximal
 2500 Gänse oder Truten;
 im Rahmen der Fleischerzeugung beträgt die Gesamtnutzfläche der Geflügelhäuser je Produktionseinheit maximal 1600 m2.
 
-b.
-c.
-
-d.
 2.
 
 Die Besatzdichte im Stall beträgt bei Legehennen maximal 5 Tiere pro m2
@@ -3944,16 +3936,16 @@ Fütterung
 Die Tagesration für Schweine enthält frisches, getrocknetes oder siliertes
 Raufutter.
 
-52
-
-Biologische Landwirtschaft. V des WBF
-
-910.181
-
 2.
 
 Während der Säugeperiode erhalten Ferkel täglich Wühlerde oder andere
 gleichwertige Produkte.
+
+53
+
+Protokoll für Dokument "943.032.1.de.doc"
+
+(Messerli-Makro)
 
 3.
 
@@ -3981,24 +3973,25 @@ für die in Bezug auf die vorgenannten Kategorien genannten Zwecke verwendet wer
 Futtermittel, Futtermittel-Ausgangserzeugnisse, Mischfuttermittel, Futtermittelzusatzstoffe, Verarbeitungshilfsstoffe für die Futtermittelherstellung
 und bestimmte Erzeugnisse für die Tierernährung dürfen nicht unter Verwendung von gentechnisch veränderte Organismen oder von deren Derivaten hergestellt worden sein oder solche enthalten.
 
-53
+54
 
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
-Anhang 673
+Anhang 676
 (Art. 4a Abs. 2)
 
 Anforderungen an den Laufhof und den Aussenklimabereich
-1. Laufhof für Tiere der Rindergattung, Schafe und Ziegen
-(Milch- und Fleischproduktion)
-Die Anforderungen nach Anhang 5 Ziffern 3, 4 und 5 der Ethoprogrammverordnung
-vom 25. Juni 200874 sind einzuhalten. Für Tiere der Ziegen- sowie der Schafgattung,
-die nicht unter Artikel 2 Buchstaben c und d der Ethoprogrammverordnung vom
-25. Juni 2008 fallen, gelten die Anforderungen sinngemäss.
+1. Laufhof für Tiere der Rindergattung und Wasserbüffel, Schafe und
+Ziegen (Milch- und Fleischproduktion)
+Die Anforderungen nach Anhang 6 Buchstabe E Ziffern 3, 4 und 5 DZV77 sind
+einzuhalten. Für Tiere der Ziegen- und der Schafgattung, die nicht unter Artikel 73
+Buchstaben c und d DZV fallen, gelten die Anforderungen sinngemäss.
+
 2. Gesamtfläche für Tiere der Schweinegattung
-Die Anforderungen an den Laufhof nach Anhang 5 Ziffer 6 der Ethoprogrammverordnung vom 25. Juni 2008 sind einzuhalten
+Die Anforderungen an den Laufhof nach Anhang 6 Buchstabe E Ziffer 6 DZV sind
+einzuhalten.
 Tiere
 
 Gesamtfläche
@@ -4026,25 +4019,25 @@ Abgesetzte Ferkel
 0,80
 
 3. Aussenklimabereich für Nutzgeflügel
-Die Anforderungen nach Anhang 2 der Ethoprogrammverordnung vom 25. Juni
-2008 sind einzuhalten.
+Die Anforderungen nach Anhang 6 Buchstabe B DZV sind einzuhalten.
 
-73
+76
 
-74
-
-54
+77
 
 Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassung
-gemäss Ziff. I 2 der V des WBF vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5829).
-SR 910.132.4
+gemäss Ziff. III Abs. 2 der V des WBF vom 1. Sept. 2016, in Kraft seit 1. Okt. 2016
+(AS 2016 3183).
+SR 910.13
 
-Biologische Landwirtschaft. V des WBF
+55
 
-910.181
-Anhang 775
-(Art. 4b)
+Protokoll für Dokument "943.032.1.de.doc"
+
+(Messerli-Makro)
+
+Anhang 778
+(Art. 4b Abs. 1 Bst. b und c)
 
 Futtermittel-Ausgangsprodukte und Futtermittelzusatzstoffe
 Teil A
@@ -4133,21 +4126,20 @@ Kaliumchlorid
 2. Sonstige Futtermittel-Ausgangsprodukte
 Erzeugnisse und Nebenerzeugnisse der Vergärung von Mikroorganismen, deren
 Zellen inaktiviert oder abgetötet wurden:
+–
 
-75
+78
 
-Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassung gemäss Ziff. III Abs. 2 der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3979).
+56
 
-55
+Saccharomyces cerevisiae
+
+Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassung gemäss Ziff. III Abs. 2 der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 29. Okt. 2014 (AS 2014 3979) und Ziff. III
+Abs. 2 der V des WBF vom 1. Sept. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 3183).
 
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
-
-–
-
-Saccharomyces cerevisiae
+Biologische Landwirtschaft. V des WBF
 
 –
 
@@ -4156,8 +4148,8 @@ Saccharomyces carlsbergiensis
 Teil B
 Futtermittelzusatzstoffe
 Sämtliche Zusatzstoffe unterliegen den Anforderungen der Futtermittel-Verordnung
-vom 26. Oktober 201176. Die Kategorien und Funktionsgruppen sind den Anhängen
-2 und 6.1 der Futtermittelbuch-Verordnung vom 26. Oktober 201177 entnommen.
+vom 26. Oktober 201179. Die Kategorien und Funktionsgruppen sind den Anhängen
+2 und 6.1 der Futtermittelbuch-Verordnung vom 26. Oktober 201180 entnommen.
 
 1. Kategorie: Technologische Zusatzstoffe
 Funktionsgruppe: a) Konservierungsmittel:
@@ -4201,16 +4193,19 @@ Code
 Kategorie/
 Funktionsgruppe
 
+1b306(i) 1b
+1b306(ii) 1b
+
 Stoff
-
-E 306
-
-1b
-
-Stark tocopherolhaltige Extrakte natürlichen Ursprungs
 
 Beschreibung,
 Verwendungsbedingungen
+
+Tocopherolhaltige Extrakte aus
+pflanzlichen Ölen
+Stark tocopherolhaltige Extrakte
+aus pflanzlichem Öl (mit hohem
+Delta-Tocopherol-Anteil)
 
 Funktionsgruppe: g) Bindemittel und i) Trennmittel:
 Code
@@ -4230,50 +4225,32 @@ E 535
 Natriumferrocyanid
 
 Höchstgehalt: 20 mg/kg NaCl
+(berechnet als Ferrocyanidanion)
+
+1
+E 551c 1
 
 E 551b
 
-E 551c
-
-1
-1
+1m558 1
+E 559 1
+79
+80
 
 Kolloidales Siliziumdioxid
-
-E 558
-E 559
-E 560
-
-1
-1
-1
-
-E 561
-
-1
-
-76
-77
-
-56
+Kieselgur (Diatomeenerde,
+gereinigt)
+Bentonit
+Kaolinit-Tone, asbestfrei
 
 SR 916.307
 SR 916.307.1
 
-Kieselgur (Diatomeenerde,
-gereinigt)
-Bentonit-Montmorillonit
-Kaolinit-Tone, asbestfrei
-Natürliche Mischungen von
-Steatiten und Chlorit
+57
 
-Vermiculit
+Protokoll für Dokument "943.032.1.de.doc"
 
-(berechnet als Ferrocyanidanion)
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
+(Messerli-Makro)
 
 Code
 
@@ -4282,24 +4259,34 @@ Funktionsgruppe
 
 Stoff
 
+E 560
+
+1
+
+E 561
 E 562
 E 566
-E 568
+1g568
+
+1
+1
+1
+1
+
 E 599
 
 1
-1
-1
-1
 
+Natürliche Mischungen von
+Steatiten und Chlorit
+Vermiculit
 Sepiolit
 Natrolith-Phonolith
 Klinoptilith sedimentärer Herkunft
+Perlit
 
 Beschreibung,
 Verwendungsbedingungen
-
-Perlit
 
 Funktionsgruppe k) Silierzusatzstoffe:
 Code
@@ -4314,12 +4301,11 @@ Verwendungsbedingungen
 
 1k
 
-Enzyme, Hefen und Bakterien
+Enzyme und Mikroorganismen
 
 Für Silage nur dann zulässig,
-wenn eine angemessene
-Gärung aufgrund der Witterungsbedingungen nicht möglich
-ist
+wenn eine angemessene Gärung
+aufgrund der Witterungsbedingungen nicht möglich ist
 
 2. Kategorie: Sensorische Zusatzstoffe
 Funktionsgruppe: b) Aromastoffe
@@ -4340,8 +4326,11 @@ Aromastoffe
 Nur Extrakte aus landwirtschaftlichen Erzeugnissen
 
 3. Kategorie: Ernährungsphysiologische Zusatzstoffe
-Funktionsgruppe: a) Vitamine und Provitamine
+Funktionsgruppe: a) Vitamine, Provitamine und chemisch definierte Stoffe mit
+ähnlicher Wirkung
 Code
+
+58
 
 Kategorie/
 Funktionsgruppe
@@ -4357,6 +4346,21 @@ Vitamine und Provitamine
 
 – aus landwirtschaftlichen
 Erzeugnissen gewonnen
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
+Code
+
+Kategorie/
+Funktionsgruppe
+
+Stoff
+
+Beschreibung,
+Verwendungsbedingungen
+
 – falls synthetisch gewonnen,
 dürfen für Monogastriden nur
 diejenigen verwendet werden,
@@ -4368,12 +4372,6 @@ Wiederkäuer nur Vitamine A, D
 und E, die mit aus landwirtschaftlichen Erzeugnissen
 gewonnenen Vitaminen identisch
 sind
-
-57
-
-910.181
-
-Förderung der Landwirtschaft im Allgemeinen
 
 Funktionsgruppe: b) Spurenelemente
 Code
@@ -4388,67 +4386,25 @@ Eisen
 
 3b
 
-–
-–
-–
+E2
+Jod
 
-Beschreibung,
-Verwendungsbedingungen
-
-E5
 3b
-Mangan
-
-–
-–
-–
-
-E6
-Zink
 
 –
 –
 –
 –
-
-Eisen(III)-oxid
-Eisen(II)-carbonat
-Eisen(II)-sulphat, Hep
-tahydrat
-Eisen(II)-sulphat, Mono
-hydrat
-Calciumjodat, Anhydrid
-basisches Kobalt(II)carbonat, Monohydrat
-Kobalt(II)-sulfat, Mono
-hydrat und/oder Hep
-tahydrat
-basisches Kupfer(II)carbonat, Monohydrat
-Kupfer(II)-oxid
-Kupfer(II)-sulfat, Pen
-tahydrat
-Mangan(II)-carbonat
-Manganoxid
-Mangan(II)-sulfat,
-Monohydrat
-Zinkoxid
-Zinksulphat, Monohydrat
-Zinksulphat, Heptahydrat
-Natriummolybdat
-
+–
 –
 –
 
-Natriumselenat
-Natriumselenit
-
-–
-E2 Jod
 E3
 Kobalt
 
 3b
-3b
 
+–
 –
 –
 –
@@ -4458,20 +4414,69 @@ Kupfer
 
 3b
 
-–
-–
-–
+E5
+3b
+Mangan
+E6
+Zink
 
 3b
 
+3b
 E7
-3b
 Molybdän
-E8
-3b
-Selen
 
-4. Zootechnische Zusatzstoffe
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+Beschreibung,
+Verwendungsbedingungen
+
+Eisen(III)-oxid
+Eisen(II)-carbonat
+Eisen(II)-sulphat, Heptahydrat
+Eisen(II)-sulphat, Monohydrat
+Kalziumjodat, Anhydrid
+Kaliumjodid
+Gecoatete Granulat-Zubereitung
+aus Kalziumjodat, wasserfrei
+Kobalt(II)-acetat Tetrahydrat
+Kobalt(II)-carbonat
+Kobalt(II)-carbonathydroxid
+(2:3)-Monohydrat
+Gecoatetes Kobalt(II)carbonathydroxid (2:3)Monohydrat-Granulat
+Kobalt-(II)-sulfat, Heptahydrat
+basisches Kupfer(II)-carbonat,
+Monohydrat
+Kupfer(II)-oxid
+Kupfer(II)-sulfat, Pentahydrat
+Dikupferchloridtrihydroxid
+Mangan(II)-carbonat
+Manganoxid
+Mangan(II)-sulfat, Monohydrat
+Zinkoxid
+Zinksulphat, Monohydrat
+Zinksulphat, Heptahydrat
+Zinkchlorid hydroxid Monohydrat
+Natriummolybdat
+
+59
+
+Protokoll für Dokument "943.032.1.de.doc"
+
+(Messerli-Makro)
+
 Code
 
 Kategorie/
@@ -4479,17 +4484,41 @@ Funktionsgruppe
 
 Stoff
 
-Enzyme und Mikroorganismen
+E8
+Selen
 
-58
+3b
+
+– Natriumselenat
+– Natriumselenit
+Selen in organischer Form aus
+Saccharomyces cerevisiae (inaktivierte Selenhefe)
 
 Beschreibung,
 Verwendungsbedingungen
 
+4. Kategorie: Zootechnische Zusatzstoffe
+Code
+
+60
+
+Funktionsgruppe
+
+Stoff
+
+4a, 4b,
+4c, 4d
+
+Enzyme und Mikroorganismen in
+der Kategorie «zootechnische
+Zusatzstoffe».
+
+Beschreibung, Verwendungsbedingungen
+
 Biologische Landwirtschaft. V des WBF
 
 910.181
-Anhang 878
+Anhang 881
 (Art. 4c)
 
 Reine Stoffe zur Reinigung und Desinfektion von Stallungen
@@ -4570,11 +4599,11 @@ Produkte auf Jodbasis als Zitzendesinfektionsmittel
 
 Produkte für die Reinigung und Entkeimung von Melkgerätschaften, die in
 der Liste der Biozidprodukte zur Reinigung und Entkeimung von Melkma
-schinen zugelassen sind79.
+schinen zugelassen sind82.
 
-78
+81
 
-79
+82
 
 Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Bereinigt
 gemäss Ziff. II Abs. 1 der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
@@ -4583,21 +4612,21 @@ Die Liste der notifizierten Wirkstoffe kann bei der Anmeldestelle für Chemikali
 3003 Bern, gegen Verrechnung bezogen oder kostenlos unter der Internetadresse
 www.cheminfo.ch abgerufen werden.
 
-59
+61
 
-910.181
+Protokoll für Dokument "943.032.1.de.doc"
 
-Förderung der Landwirtschaft im Allgemeinen
+(Messerli-Makro)
 
-Anhang 980
+Anhang 983
 (Art. 16c und 16f)
 
 Teil A:
 Kontrollbescheinigung für die Einfuhr von Erzeugnissen
 aus biologischer Landwirtschaft
 Schweizerische Eidgenossenschaft
-Kontrollbescheinigung für die Einfuhr von Erzeugnissen aus
-biologischer Landwirtschaft
+Kontrollbescheinigung für die Einfuhr von Erzeugnissen aus biologischer
+Landwirtschaft
 1. Ausstellende Zertifizierungsstelle oder
 Behörde des Ursprungslandes (Name und
 Adresse)
@@ -4642,9 +4671,9 @@ Verkehrsbezeichnung der Ware
 
 13. Zolltarifnummer
 
-80
+83
 
-60
+62
 
 14. gemeldete Menge
 in entsprechenden
@@ -4663,7 +4692,7 @@ Biologische Landwirtschaft. V des WBF
 
 15. Erklärung der in Feld 1 angegebenen Stelle oder Behörde
 Hiermit wird bestätigt, dass die Produkte nach Feld 12 gemäss den Bestimmungen der
-Bio-Verordnung oder der Verordnung (EG) Nr. 834/200781 hergestellt wurden.
+Bio-Verordnung oder der Verordnung (EG) Nr. 834/200784 hergestellt wurden.
 Datum:
 Name und Unterschrift der bevollmächtigten Person
 Stempel der ausstellenden Stelle oder Behörde
@@ -4690,7 +4719,7 @@ Datum
 
 Name und Unterschrift der bevollmächtigten Person
 
-81
+84
 
 Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/
 biologische Produktion und die Kennzeichnung von ökologischen/biologischen
@@ -4698,11 +4727,11 @@ Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom
 20.7.2007 S. 1; zuletzt geändert durch die Verordnung (EG) Nr. 967/2008 des Rates vom
 29. Sept. 2008, ABl. L 264 vom 3.10.2008, S. 1.
 
-61
+63
 
-910.181
+Protokoll für Dokument "943.032.1.de.doc"
 
-Förderung der Landwirtschaft im Allgemeinen
+(Messerli-Makro)
 
 Teil B: Teilkontrollbescheinigung
 Schweizerische Eidgenossenschaft
@@ -4774,7 +4803,7 @@ Name und Unterschrift der bevollmächtigten Person
 
 Stempel der zuständigen Stelle
 
-62
+64
 
 Biologische Landwirtschaft. V des WBF
 
@@ -4791,21 +4820,21 @@ Datum:
 
 Name und Unterschrift der bevollmächtigten Person
 
-63
+65
 
-910.181
+Protokoll für Dokument "943.032.1.de.doc"
 
-Förderung der Landwirtschaft im Allgemeinen
+(Messerli-Makro)
 
-Anhang 1082
+Anhang 1085
 (Art. 16i)
 
 Liste des ausreichend verfügbaren Saatguts
 zur Zeit noch kein Eintrag
 
-82
+85
 
-64
+66
 
 Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 26. Okt. 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 5357).
@@ -4813,28 +4842,28 @@ Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 26. Okt. 2003, in Kraft seit
 Biologische Landwirtschaft. V des WBF
 
 910.181
-Anhang 1183
+Anhang 1186
 
-83
+86
 
 Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 18. Nov. 2009 (AS 2009 6337).
 Aufgehoben durch Ziff. II Abs. 2 der V des WBF vom 27. Nov. 2010, mit Wirkung seit
 1. Jan. 2011 (AS 2010 5863).
 
-65
+67
 
 910.181
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 1284
+Anhang 1287
 (Art. 4e)
 
 Vorlage für den jährlichen Bericht der Zertifizierungsstellen über die Kontrollen im Sektor
 der biologischen Produktion
 1. Informationen über Unternehmenskontrollen
 
-66
+68
 
 Importeur Exporteur Andere
 Unternehmen
@@ -4916,7 +4945,7 @@ Andere Unternehmen
 
 Anzahl analysierter Proben
 
-84
+87
 
 Anzahl regulärer Kontrollen
 
@@ -4989,9 +5018,9 @@ Unternehmen
 
 Nur Unregelmässigkeiten und Verstösse, die den biologischen Status von Erzeugnissen beeinträchtigen und/oder zur Anwendung einer Massnahme geführt
 haben.
+(2)
 Bei Feststellung einer Unregelmässigkeit hinsichtlich der Einhaltung der Vorschriften dieser Verordnung, bei der die Zertifizierungsstelle sicherstellt, dass in
-der Kennzeichnung und Werbung für die gesamte von der Unregelmässigkeit betroffene Partie oder Erzeugung kein Bezug auf die biologische Produktion
-erfolgt.
+der Kennzeichnung und Werbung für die gesamte von der Unregelmässigkeit betroffene Partie oder Erzeugung kein Bezug auf die biologische Produktion erfolgt.
 (3)
 Bei Feststellung eines schwerwiegenden Verstosses oder eines Verstosses mit Langzeitwirkung, bei dem die Zertifizierungsstelle dem betreffenden Unternehmen die Vermarktung von Erzeugnissen mit einem Bezug auf die biologische Produktion in der Kennzeichnung und Werbung für eine mit der für den Vollzug
 zuständigen Behörde vereinbarte Dauer untersagt.
@@ -4999,13 +5028,12 @@ zuständigen Behörde vereinbarte Dauer untersagt.
 «Landwirtschaftliche Produzenten» umfassen Produzenten, die ausschliesslich Produzenten sind, Produzenten, die auch Verarbeiter sind, Produzenten, die
 auch Importeure sind, sowie andere, nicht näher bestimmte gemischte Unternehmen.
 ** «Verarbeiter» umfassen Verarbeiter, die ausschliesslich Verarbeiter sind, Verarbeiter, die auch Importeure sind, sowie andere, nicht näher bestimmte gemischte Verarbeitungsunternehmen.
-*** «Andere Unternehmen» umfassen Händler (Grosshändler, Einzelhändler), sowie andere, nicht näher bestimmte Unternehmen.
-(2)
+*** «Andere Unternehmen» umfassen Händler (Grosshändler, Einzelhändler), sowie andere, nicht näher bestimmte Unternehmen
 
-67
-
-910.181
-
-68
+69
 
 Förderung der Landwirtschaft im Allgemeinen
+
+70
+
+910.181
