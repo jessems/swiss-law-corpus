@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Loi fédérale du 13 juin 2008 sur les systèmes d'information de police de la Confédération (LSIP)"
 short: "LSIP"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-698-20151001-fr-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-698-20161001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 361
 
 (LSIP)
-du 13 juin 2008 (Etat le 1er octobre 2015)
+du 13 juin 2008 (Etat le 1er octobre 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 57, al. 2, et 173, al. 2, de la Constitution (Cst.)1,
@@ -205,7 +205,7 @@ infractions fédérales (art. 11), fedpol diffère sa réponse dans les cas suiv
 
 RS 235.1
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 RS 142.20
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de
@@ -674,9 +674,11 @@ c.
 recherche du lieu de séjour de personnes disparues;
 
 d.28 exécution des mesures d’éloignement et des mesures de contrainte prises à
-l’égard d’étrangers en vertu de l’art. 121, al. 2, Cst., de la LEtr29 et de la loi
-fédérale du 26 juin 1998 sur l’asile30;
-dbis.31 comparaison systématique des données du système d’information sur les
+l’égard d’étrangers en vertu de l’art. 121, al. 2, de la Constitution, des
+art. 66a ou 66abis du code pénal29 ou 49a ou 49abis du code pénal militaire
+du 13 juin 192730, de la loi fédérale du 16 décembre 2005 sur les étrangers31
+et de la loi du 26 juin 1998 sur l’asile32;
+dbis.33 comparaison systématique des données du système d’information sur les
 passagers avec le système de recherches informatisées de police, conformément à l’art. 104a, al. 4, LEtr;
 
 26
@@ -688,8 +690,8 @@ passagers avec le système de recherches informatisées de police, conformément
 29
 30
 31
-
 32
+33
 
 10
 
@@ -706,31 +708,33 @@ g.
 
 recherche de véhicules et d’objets perdus ou volés;
 
-h.
-
-annonce de personnes frappées d’une interdiction de se rendre dans un pays
-donné au sens de l’art. 24c de la loi fédérale du 21 mars 1997 instituant des
-mesures visant au maintien de la sûreté intérieure (LMSI)32;
-
 Nouvelle teneur selon le ch. 16a de l’annexe à la LF du 19 déc. 2008 (Protection de
 l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
 RO 2011 725, 2012 7501; FF 2006 6635).
 Nouvelle teneur selon le ch. 16a de l’annexe à la LF du 19 déc. 2008 (Protection de
 l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
 RO 2011 725, 2012 7501; FF 2006 6635).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de
-diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277).
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 mars 2015 (Mise en oeuvre de
+l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le
+1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+RS 311.0
+RS 321.0
 RS 142.20
 RS 142.31
 Introduite par le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes
 d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277).
-RS 120
 
 Systèmes d'information de police de la Confédération. LF
 
+h.
+
 361
 
-i.33 prévention de l’enlèvement international d’enfants, sur ordre d’une autorité
+annonce de personnes frappées d’une interdiction de se rendre dans un pays
+donné au sens de l’art. 24c de la loi fédérale du 21 mars 1997 instituant des
+mesures visant au maintien de la sûreté intérieure (LMSI)34;
+
+i.35 prévention de l’enlèvement international d’enfants, sur ordre d’une autorité
 judiciaire ou de l’autorité de protection de l’enfant;
 j.
 
@@ -741,7 +745,7 @@ k.
 
 vérifications relatives à une personne purgeant une peine ou faisant l’objet
 d’une mesure à la suite d’une infraction au sens de l’art. 64, al. 1, du code
-pénal34.
+pénal36.
 
 2 Le système contient les données permettant d’identifier les personnes et les objets
 
@@ -750,7 +754,7 @@ mesures à prendre en cas de découverte, aux autorités compétentes, aux tiers
 non élucidées.
 3 Les autorités suivantes peuvent diffuser en ligne des signalements par le biais du
 
-système informatisé:35
+système informatisé:37
 a.
 
 fedpol, pour l’accomplissement des tâches visées à l’al. 1;
@@ -769,36 +773,27 @@ d.
 
 l’autorité centrale chargée de la lutte contre les enlèvements internationaux
 d’enfants en vertu de la Convention du 25 octobre 1980 sur les aspects civils
-de l’enlèvement international d’enfants36, pour l’accomplissement des tâches
+de l’enlèvement international d’enfants38, pour l’accomplissement des tâches
 visées à l’al. 1, let. c et i;
 
 e.
 
 l’OFJ, dans le cadre de la mise en œuvre de la loi du 20 mars 1981 sur
-l’entraide pénale internationale37, pour l’accomplissement des tâches visées
+l’entraide pénale internationale39, pour l’accomplissement des tâches visées
 à l’al. 1, let. a et g;
 
-f.38 le SEM, pour l’accomplissement des tâches visées à l’al. 1, let. d et dbis;
-
-33
-
+f.40 le SEM, pour l’accomplissement des tâches visées à l’al. 1, let. d et dbis;
 34
 35
 
 36
 37
+
 38
+39
+40
 
-g.
-
-la Direction générale des douanes, pour l’accomplissement des tâches visées
-à l’al. 1, let. a et g;
-
-h.
-
-les autorités de justice militaire, pour l’accomplissement des tâches visées à
-l’al. 1, let. a;
-
+RS 120
 Nouvelle teneur selon le ch. 16a de l’annexe à la LF du 19 déc. 2008 (Protection de
 l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
 RO 2011 725, 2012 7501; FF 2006 6635).
@@ -815,6 +810,16 @@ diligence et de l’obligation de communiquer par les entreprises de transport a
 361
 
 Coordination et prestation de service de la police
+
+g.
+
+la Direction générale des douanes, pour l’accomplissement des tâches visées
+à l’al. 1, let. a et g;
+
+h.
+
+les autorités de justice militaire, pour l’accomplissement des tâches visées à
+l’al. 1, let. a;
 
 i.
 
@@ -867,9 +872,9 @@ compétentes en matière de migrations et d’emploi, afin de vérifier si un
 h.
 
 les autorités visées à l’art. 4 de la loi du 22 juin 2001 sur les documents
-d’identité39, afin de déterminer s’il existe des motifs empêchant l’établissement de documents d’identité;
+d’identité41, afin de déterminer s’il existe des motifs empêchant l’établissement de documents d’identité;
 
-i.40 le SRC, pour la recherche du lieu de séjour de personnes et la recherche concernant des véhicules conformément à la LMSI;
+i.42 le SRC, pour la recherche du lieu de séjour de personnes et la recherche concernant des véhicules conformément à la LMSI;
 j.
 
 les autres autorités judiciaires et administratives désignées par le Conseil
@@ -880,16 +885,9 @@ fédéral par voie d’ordonnance.
 d’information peuvent être interconnectés de manière à donner aux utilisateurs
 mentionnés à l’al. 4 la possibilité de consulter les autres systèmes au moyen d’une
 seule interrogation, lorsqu’ils disposent des autorisations d’accès nécessaires.
-Art. 16
 
-Partie nationale du Système d’information Schengen
-
-1 Fedpol exploite, en collaboration avec d’autres autorités fédérales et cantonales, la
-
-partie nationale du Système d’information Schengen (N-SIS). Le N-SIS est un
-système automatisé de traitement des données dans lequel sont enregistrés les signalements internationaux.
-39
-40
+41
+42
 
 12
 
@@ -900,8 +898,16 @@ DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 Systèmes d'information de police de la Confédération. LF
 
+Art. 16
+
 361
 
+Partie nationale du Système d’information Schengen
+
+1 Fedpol exploite, en collaboration avec d’autres autorités fédérales et cantonales, la
+
+partie nationale du Système d’information Schengen (N-SIS). Le N-SIS est un
+système automatisé de traitement des données dans lequel sont enregistrés les signalements internationaux.
 2 Les services fédéraux et cantonaux utilisent le N-SIS dans l’accomplissement des
 
 tâches suivantes:
@@ -911,17 +917,21 @@ arrestation de personnes ou, si une arrestation n’est pas possible, recherche
 de leur lieu de séjour aux fins d’une enquête pénale, de l’exécution d’une
 peine ou d’une mesure ou encore d’une extradition;
 
-b.41 prononcé et contrôle d’interdictions d’entrée à l’encontre de personnes non
-ressortissantes d’un Etat lié par un des accords d’association à Schengen42;
+b.43 prononcé et contrôle d’interdictions d’entrée à l’encontre de personnes non
+ressortissantes d’un Etat lié par un des accords d’association à Schengen44;
 c.
 
 recherche du lieu de séjour de personnes disparues;
 
-d.43
-
-internement et mise en détention de personnes afin d’assurer leur propre protection, de faire appliquer des mesures de protection de l’enfant ou de
+d.45 internement et mise en détention de personnes afin d’assurer leur propre protection, de faire appliquer des mesures de protection de l’enfant ou de
 l’adulte, d’exécuter un placement à des fins d’assistance ou de mettre en
 œuvre des mesures visant à prévenir un danger;
+
+43
+
+44
+
+45
 
 e.
 
@@ -941,21 +951,6 @@ h.
 vérification en vue de déterminer si les véhicules qui leur sont présentés
 peuvent être immatriculés;
 
-i.44 comparaison systématique des données du système d’information sur les
-passagers avec le N-SIS conformément à l’art. 104a, al. 4, LEtr45.
-3 Le système contient des données signalétiques relatives aux personnes, aux véhi-
-
-cules et aux autres objets recherchés.
-41
-
-42
-
-43
-
-44
-
-45
-
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de
 diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277).
 Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise
@@ -973,9 +968,6 @@ Suisse à la mise en œuvre, à l’application et au développement de l’acqu
 Nouvelle teneur selon le ch. 16a de l’annexe à la LF du 19 déc. 2008 (Protection de
 l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
 RO 2011 725, 2012 7501; FF 2006 6635).
-Introduite par le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes
-d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277).
-RS 142.20
 
 13
 
@@ -983,6 +975,11 @@ RS 142.20
 
 Coordination et prestation de service de la police
 
+i.46 comparaison systématique des données du système d’information sur les
+passagers avec le N-SIS conformément à l’art. 104a, al. 4, LEtr47.
+3 Le système contient des données signalétiques relatives aux personnes, aux véhi-
+
+cules et aux autres objets recherchés.
 4 Afin d’accomplir les tâches visées à l’al. 2, les services suivants peuvent annoncer
 
 des signalements en vue de leur enregistrement dans le N-SIS:
@@ -1006,7 +1003,7 @@ e.
 
 autorités d’exécution des peines;
 
-f.46 autorités de justice militaire et SRC;
+f.48 autorités de justice militaire et SRC;
 g.
 
 SEM;
@@ -1031,7 +1028,7 @@ d’ordonnance, pour l’accomplissement des tâches visées à l’al. 2, let. 
 5 Les services suivants ont accès en ligne aux données figurant dans le N-SIS pour
 l’accomplissement des tâches visées à l’al. 2:
 
-a.47 fedpol, SRC, Ministère public de la Confédération, OFJ, autorités cantonales
+a.49 fedpol, SRC, Ministère public de la Confédération, OFJ, autorités cantonales
 de police et de poursuite pénale, autorités douanières et de police des frontières;
 b.
 
@@ -1039,28 +1036,23 @@ SEM, représentations suisses à l’étranger et autorités cantonales et commu
 leur soient nécessaires pour contrôler les signalements dans
 l’accomplissement des tâches visées à l’al. 2, let. b;
 
-bbis.48 SEM, dans l’accomplissement des tâches visées à l’al. 2, let. i;
+bbis.50 SEM, dans l’accomplissement des tâches visées à l’al. 2, let. i;
 c.
-
-offices cantonaux de circulation routière.
-
-6 Pour autant qu’ils y soient dûment habilités, les utilisateurs peuvent consulter les
-
-données du N-SIS par le biais d’une interface commune à d’autres systèmes
-d’information de police.
-7 Les données contenues dans le système de recherches informatisées de police et le
-
-système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du
-20 juin 2003 sur le système d’information commun aux domaines de l’étranger et de
-
 46
 
 47
-
 48
+
+49
+
+50
 
 14
 
+offices cantonaux de circulation routière.
+Introduite par le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes
+d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277).
+RS 142.20
 Nouvelle teneur selon le ch. I 4 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales
 suite au transfert des unités de renseignements du Service d’analyse et de prévention au
 DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
@@ -1074,7 +1066,15 @@ Systèmes d'information de police de la Confédération. LF
 
 361
 
-l’asile49 peuvent, si nécessaire, être transférées dans le N-SIS par une procédure
+6 Pour autant qu’ils y soient dûment habilités, les utilisateurs peuvent consulter les
+
+données du N-SIS par le biais d’une interface commune à d’autres systèmes
+d’information de police.
+7 Les données contenues dans le système de recherches informatisées de police et le
+
+système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du
+20 juin 2003 sur le système d’information commun aux domaines de l’étranger et de
+l’asile51 peuvent, si nécessaire, être transférées dans le N-SIS par une procédure
 informatisée.
 8 Le Conseil fédéral se fonde sur les accords d’association à Schengen pour régler
 
@@ -1120,7 +1120,7 @@ g.
 la responsabilité des organes fédéraux et cantonaux chargés de la protection
 des données.
 
-9 S’agissant des droits visés à l’al. 8, let. e et f, l’art. 18 LMSI50 et l’art. 8 de la
+9 S’agissant des droits visés à l’al. 8, let. e et f, l’art. 18 LMSI52 et l’art. 8 de la
 
 présente loi sont réservés.
 Art. 17
@@ -1132,9 +1132,17 @@ Index national de police
 tés fédérales et cantonales de poursuite pénale et de police. L’index permet de
 déterminer si des données se rapportant à une personne déterminée sont traitées ou
 non dans:
+51
+52
 
-49
-50
+RS 142.51
+RS 120
+
+15
+
+361
+
+Coordination et prestation de service de la police
 
 a.
 
@@ -1151,15 +1159,6 @@ le système de recherches informatisées de police (art. 15);
 d.
 
 le N-SIS (art. 16).
-
-RS 142.51
-RS 120
-
-15
-
-361
-
-Coordination et prestation de service de la police
 
 2 L’index a pour but d’améliorer la recherche d’informations sur les personnes et de
 
@@ -1193,6 +1192,11 @@ le système d’information ou le type de système dont proviennent les données
 
 4 Ont accès en ligne à ces données:
 
+53
+54
+
+16
+
 a.
 
 la PJF;
@@ -1225,7 +1229,7 @@ police;
 h.
 
 l’OFJ, pour l’accomplissement des tâches qui lui incombent en vertu de la
-loi du 20 mars 1981 sur l’entraide internationale en matière pénale51;
+loi du 20 mars 1981 sur l’entraide internationale en matière pénale53;
 
 i.
 
@@ -1242,20 +1246,7 @@ les autorités de la justice militaire;
 l.
 
 l’autorité chargée d’effectuer les contrôles de sécurité visés à l’art. 21, al. 1,
-LMSI52.
-
-5 Le Conseil fédéral est habilité à restreindre l’accès à l’index des utilisateurs men-
-
-tionnés à l’al. 4. Ces restrictions peuvent porter tant sur les données énumérées à
-l’al. 3 que sur les systèmes visés à l’al. 1.
-6 Sur la base des renseignements des autorités sources de l’information, fedpol peut
-
-regrouper les données relatives à une même personne.
-
-51
-52
-
-16
+LMSI54.
 
 RS 351.1
 RS 120
@@ -1264,6 +1255,13 @@ Systèmes d'information de police de la Confédération. LF
 
 361
 
+5 Le Conseil fédéral est habilité à restreindre l’accès à l’index des utilisateurs men-
+
+tionnés à l’al. 4. Ces restrictions peuvent porter tant sur les données énumérées à
+l’al. 3 que sur les systèmes visés à l’al. 1.
+6 Sur la base des renseignements des autorités sources de l’information, fedpol peut
+
+regrouper les données relatives à une même personne.
 7 Une personne n’est répertoriée dans l’index que pour autant qu’elle figure dans un
 
 des systèmes visés à l’al. 1. L’inscription dont elle fait l’objet est effacée automatiquement lorsqu’elle n’est plus répertoriée dans les systèmes visés à l’al. 1.
@@ -1309,7 +1307,17 @@ personnes disparues.
 6 L’accès en ligne à ce système est réservé au personnel de fedpol et à l’OFJ, pour
 
 l’accomplissement des tâches qui incombent à ce dernier en vertu de la loi du 20
-mars 1981 sur l’entraide pénale internationale53.
+mars 1981 sur l’entraide pénale internationale55.
+
+55
+
+RS 351.1
+
+17
+
+361
+
+Coordination et prestation de service de la police
 
 Section 4
 
@@ -1320,16 +1328,6 @@ Art. 19
 Dispositions d’exécution
 
 Pour chaque système d’information de police, le Conseil fédéral détermine:
-53
-
-RS 351.1
-
-17
-
-361
-
-Coordination et prestation de service de la police
-
 a.
 
 la responsabilité du traitement des données;
@@ -1377,9 +1375,9 @@ Entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 5 décembre 200854
+Date de l’entrée en vigueur: 5 décembre 200856
 
-54
+56
 
 18
 
@@ -1392,9 +1390,9 @@ Annexe 1
 (art. 20)
 
 Modification du droit en vigueur
-…55
+…57
 
-55
+57
 
 Les mod. peuvent être consultées au RO 2008 4989.
 
@@ -1406,17 +1404,10 @@ Coordination et prestation de service de la police
 
 Annexe 2
 (art. 21)
+…58
 
-I. Coordination avec le code de procédure pénale
-…56
-
-II. …
-…57
-
-56
-57
+58
 
 20
 
-Les disp. de coordination peuvent être consultées au RO 2008 4989.
 Les disp. de coordination peuvent être consultées au RO 2008 4989.
