@@ -4,8 +4,8 @@ sr: "832.102.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/337"
 title: "Ordinanza del 20 giugno 2014 sulla definizione e l'adeguamento delle strutture tariffali nell'assicurazione malattie"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20141001-it-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20161001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nell’assicurazione malattie
 
 832.102.5
 
-del 20 giugno 2014 (Stato 1° ottobre 2014)
+del 20 giugno 2014 (Stato 1° ottobre 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 43 capoverso 5bis della legge federale del 18 marzo 19941
@@ -33,6 +33,11 @@ Struttura tariffale per prestazioni mediche
 
 Nella struttura tariffale per prestazioni mediche (TARMED), versione 1.08, approvata dal Consiglio federale il 15 giugno 20122, gli adeguamenti sono effettuati
 secondo l’allegato.
+Art. 2a3
+
+Struttura tariffale per le prestazioni di fisioterapia
+
+La struttura tariffale per le prestazioni di fisioterapia è definita nell’allegato 2.
 Art. 3
 
 Informazioni e dati
@@ -52,6 +57,9 @@ RS 832.10
 2
 La struttura tariffale TARMED, versione 1.08, è disponibile come versione 1.08.0000 su
 www.tarmedsuisse.ch.
+3
+Introdotto dal n. I dell’O del 23 nov. 2016, in vigore dal 1° ott. 2016 con effetto sino al
+31 dic. 2017 (RU 2016 4635)
 
 1
 
@@ -59,7 +67,7 @@ www.tarmedsuisse.ch.
 
 Assicurazione contro le malattie e gli infortuni
 
-Allegato
+Allegato 14
 (art. 2)
 
 Adeguamenti in TARMED
@@ -70,31 +78,6 @@ Posizione tariffale 00.0015:
 Valore intrinseco quantitativo
 Valore intrinseco qualitativo
 
-Unità funzionale
-Classe di rischio anestesiologico
-Prestazioni mediche (PM)
-(assistenza compresa)
-Assistenza
-Numero di assistenti
-Prestazione in senso più stretto
-Preparazione e ripristino
-Rapporto
-Tempo medico supplementare
-legato alla prestazione
-Prestazioni tecniche (PT)
-Tempo di occupazione del locale
-Tempo di attesa
-Sesso
-Tipo di prestazione
-Genere trattamento
-Fattore di supplemento,
-di riduzione PM
-Fattore di supplemento,
-di riduzione PT
-Interpretazione medica
-
-2
-
 FMH 5
 Medici con uno dei seguenti titoli federali di
 perfezionamento: «medicina interna generale»,
@@ -103,27 +86,50 @@ di un doppio titolo)
 Sala visita
 –
 10 punti
+
+Unità funzionale
+Classe di rischio anestesiologico
+Prestazioni mediche (PM)
+(assistenza compresa)
+Assistenza
 –
+Numero di assistenti
 –
+Prestazione in senso più stretto
 –
+Preparazione e ripristino
 –
+Rapporto
 –
+Tempo medico supplementare legato –
+alla prestazione
+Prestazioni tecniche (PT)
 –
+Tempo di occupazione del locale
 –
+Tempo di attesa
 –
+Sesso
 –
-–
+Tipo di prestazione
 Prestazione supplementare alla prestazione
 00.0010
+Genere trattamento
 –
-1.00
-–
-Può essere fatturata solamente se in relazione
-con la fornitura di prestazioni di medicina di
-famiglia.
-Non può essere fatturata dai servizi ambulatoriali degli ospedali
+Fattore di supplemento, di riduzione 1.00
+PM
+Fattore di supplemento, di riduzione –
+PT
+
+4
+
+2
+
+Originario all.
 
 Adeguamento delle strutture tariffali nell’assicurazione malattie. O
+
+Interpretazione medica
 
 Interpretazione tecnica
 Età
@@ -133,6 +139,10 @@ Legge
 
 832.102.5
 
+Può essere fatturata solamente se in relazione
+con la fornitura di prestazioni di medicina di
+famiglia.
+Non può essere fatturata dai servizi ambulatoriali degli ospedali
 –
 –
 Max. 1 volta al giorno
@@ -208,6 +218,18 @@ genitali maschili
 
 832.102.5
 
+Assicurazione contro le malattie e gli infortuni
+
+Allegato 25
+(art. 2a)
+
+Struttura tariffale per le prestazioni di fisioterapia
+
+5
+
 4
 
-Assicurazione contro le malattie e gli infortuni
+Introdotto dal n. II cpv. 1 dell’O del 23 nov. 2016, in vigore dal 1° ott. 2016 con effetto
+sino al 31 dic. 2017 (RU 2016 4635).
+La struttura tariffale per le prestazioni di fisioterapia non è pubblicata nella RU.
+Può essere consultata sul sito Internet: www.bag.admin.ch > Temi > Assicurazione malattie > Tariffe e prezzi > Fisioterapia.
