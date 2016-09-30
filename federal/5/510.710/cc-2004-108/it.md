@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordinanza dell' 11 febbraio 2004 sulla circolazione stradale militare (OCSM)"
 short: "OCSM"
 lang: "it"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20160215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20160215-it-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20161001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla circolazione stradale militare
 510.710
 
 (OCSM)
-dell’11 febbraio 2004 (Stato 15 febbraio 2016)
+dell’11 febbraio 2004 (Stato 1° ottobre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 8, 30 capoverso 4, 43, 55, 57, 106 della legge federale del
@@ -1533,21 +1533,20 @@ Consumo di alcol e stupefacenti
 autoveicolo durante il servizio militare o per un’attività militare fuori del servizio,
 deve astenersi dal consumo di bevande alcoliche nelle sei ore che precedono la
 corsa.84
-2 Il conducente non può guidare un autoveicolo se presenta un tasso alcolemico pari
+2 Il conducente non può guidare un autoveicolo se presenta una concentrazione di
 
-o superiore allo 0,10 per mille oppure se ha nell’organismo una quantità di alcol che
-determina una tale concentrazione.
+alcol nell’aria espirata pari o superiore a 0,05 mg/l o un tasso alcolemico pari o
+superiore allo 0,10 per mille, oppure se ha nell’organismo una quantità di alcol tale
+da determinare una simile concentrazione nel sangue.85
 3 L’inidoneità alla guida è considerata in ogni caso provata se il conducente ha
 
 consumato stupefacenti.
-4 Il conducente annuncia immediatamente al medico di truppa il consumo di medi-
-
-camenti e di altre sostanze che possono pregiudicare l’idoneità alla guida e informa
 80
 81
 82
 83
 84
+85
 
 Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5653).
@@ -1559,6 +1558,8 @@ Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 200
 (RU 2008 5653).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
+Nuovo testo giusta il n. II dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
 
 21
 
@@ -1566,29 +1567,26 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 201
 
 Organizzazione e amministrazione militare
 
+4 Il conducente annuncia immediatamente al medico di truppa il consumo di medi-
+
+camenti e di altre sostanze che possono pregiudicare l’idoneità alla guida e informa
 il superiore riguardo alla restrizione all’idoneità alla guida. In tal caso il conducente
 non è autorizzato a mettersi alla guida di un veicolo.
-Art. 63a 85
+Art. 63a86
 
 Procedura
 
-Per stabilire l’inosservanza del divieto di consumare bevande alcoliche si applicano
-alle autorità militari competenti le disposizioni della legislazione civile sulla circolazione stradale. Sono fatti salvi gli articoli 63b e 63c.
-Art. 63b86
+1 Per stabilire l’inosservanza del divieto di consumare bevande alcoliche si applica-
 
-Riconoscimento del risultato dell’analisi dell’alito
+no alle autorità militari competenti le disposizioni della legislazione civile sulla
+circolazione stradale.
+2 Nel caso in cui l’accertamento etilometrico venga effettuato con un etilometro
 
-L’inosservanza del divieto di consumare bevande alcoliche è accertata se il valore
-più basso delle due misurazioni del tasso alcolemico dell’alito corrisponde a un tasso
-alcolemico pari o superiore allo 0,10 per mille, ma inferiore allo 0,80 per mille e il
-conducente interessato riconosce questo valore.
-Art. 63c87
-
-Esame del sangue
-
-Va ordinato un esame del sangue se il valore più basso delle due misurazioni del
-tasso alcolemico dell’alito corrisponde a un tasso alcolemico pari o superiore allo
-0,10 per mille, ma inferiore allo 0,80 per mille e il conducente interessato non riconosce l’esito delle misurazioni.
+precursore di cui all’articolo 11 dell’ordinanza del 28 marzo 200787 sul controllo
+della circolazione stradale, l’inosservanza del divieto di consumare bevande alcoliche è accertata se il valore più basso delle due misurazioni etilometriche corrisponde
+a una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 ma inferiore a
+0,40 mg/l e il conducente interessato riconosce questo valore con la propria firma.
+Art. 63b e 63c88
 
 Sezione 2: Norme della circolazione
 Art. 64
@@ -1603,35 +1601,33 @@ sempre che la presente ordinanza non preveda deroghe o disposizioni complementar
 quando le necessità militari lo esigono e sono stati presi le misure di sicurezza
 necessarie nonché provvedimenti nell’interesse della circolazione in generale. Dette
 deroghe sono tuttavia escluse su semiautostrade e autostrade.
-Art. 6588
+Art. 6589
 
 Velocità massime
 
 1 L’UCNEs può limitare la velocità consentita per singoli tipi di veicoli e per singole
 
 combinazioni di veicoli. Esso iscrive le restrizioni nella licenza di circolazione.
+2 Fuori dei perimetri delle caserme, dei perimetri degli esercizi logistici dell’esercito
 
-85
+e delle piazze d’esercitazione sono applicabili ai veicoli cingolati sulle strade pubbliche le seguenti velocità massime:
 86
 87
 88
+89
 
 22
 
-Introdotto dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Nuovo testo giusta il n. I
-dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+Introdotto dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Nuovo testo giusta il n. II
+dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+RS 741.013
+Introdotti dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Abrgati dal n. II dell’O del
+1° lug. 2015, con effetto dal 1° ott. 2016 (RU 2015 2585).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
 
 Circolazione stradale militare. O
 
-510.710
-
-2 Fuori dei perimetri delle caserme, dei perimetri degli esercizi logistici dell’esercito
-
-e delle piazze d’esercitazione sono applicabili ai veicoli cingolati sulle strade pubbliche le seguenti velocità massime:
 a.
 
 all’interno delle località: 30 km/h;
@@ -1639,6 +1635,8 @@ all’interno delle località: 30 km/h;
 b.
 
 all’esterno delle località: 60 km/h.
+
+510.710
 
 3 Su
 
@@ -1660,7 +1658,7 @@ le formazioni di oltre 30 autoveicoli nonché parti di formazioni che si sussegu
 
 b.
 
-i veicoli blindati ruotati, i veicoli speciali e i trasporti speciali che oltrepassano le dimensioni e i limiti di peso di cui all’articolo 54.89
+i veicoli blindati ruotati, i veicoli speciali e i trasporti speciali che oltrepassano le dimensioni e i limiti di peso di cui all’articolo 54.90
 
 2 Le esercitazioni di combattimento, le sfilate e la posa di segnali e di linee sono
 
@@ -1687,9 +1685,13 @@ Illuminazione
 
 1 Di giorno gli autoveicoli militari circolano con i fari a luce anabbagliante o le luci
 
-di circolazione diurna.90
-89
+di circolazione diurna.91
+2 Di notte i veicoli militari possono circolare senza luci soltanto dove non è ammes-
+
+sa la circolazione civile e se sono state adottate le necessarie misure di sicurezza.
+
 90
+91
 
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
@@ -1702,9 +1704,6 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 201
 
 Organizzazione e amministrazione militare
 
-2 Di notte i veicoli militari possono circolare senza luci soltanto dove non è ammes-
-
-sa la circolazione civile e se sono state adottate le necessarie misure di sicurezza.
 Art. 69
 
 Corse con la maschera di protezione, con sportelli chiusi, con visori
@@ -1716,7 +1715,7 @@ residua è ammessa unicamente su terreni d’esercitazione adibiti a tal fine e 
 La truppa assicura, mediante un’apposita segnaletica e piantoni, che i veicoli civili e
 le persone di condizione civile non abbiano accesso al terreno. Per le truppe appiedate coinvolte nell’esercitazione sono stabilite pertinenti zone vietate se dette truppe
 non dispongono di occhiali ad intensificazione della luce residua.
-Art. 7091
+Art. 7092
 
 Cinture di sicurezza
 
@@ -1726,7 +1725,7 @@ coli.
 2 Sono esonerati dal suddetto obbligo il comandante e l’osservatore dell’area retro-
 
 stante di un veicolo blindato cingolato.
-Art. 70a92
+Art. 70a93
 
 Casco e equipaggiamento di protezione
 
@@ -1758,8 +1757,8 @@ portano le fasce riflettenti da applicare agli scarponi.
 strade pubbliche sono segnalate almeno all’inizio e alla fine con un’adeguata fonte
 luminosa anabbagliante (pila tascabile, torcia elettrica ecc.).
 
-91
 92
+93
 
 24
 
@@ -1877,16 +1876,16 @@ Preservazione dei mezzi di prova, ricorso alla polizia e alla giustizia
 militare
 Art. 79
 
-Apparecchio per la registrazione dei dati e odocronografo93
+Apparecchio per la registrazione dei dati e odocronografo94
 
 1 In caso di incidente soggetto all’obbligo d’annuncio, il supporto di dati o il foglio
 
 dell’odocronografo devono, se il veicolo ne è provvisto, essere smontati sul luogo
-dell’incidente e messi al sicuro prima del recupero o dello spostamento del veicolo.94
+dell’incidente e messi al sicuro prima del recupero o dello spostamento del veicolo.95
 2 Essi sono inviati senza indugio al Centro danni DDPS per la valutazione.
 
-93
 94
+95
 
 26
 
@@ -1902,7 +1901,7 @@ Circolazione stradale militare. O
 3 Prima della riutilizzazione dei veicolo, ma al più tardi dopo 48 ore, la truppa è
 
 responsabile del montaggio di un nuovo supporto di dati.
-Art. 8095
+Art. 8096
 
 Ricorso al giudice istruttore militare e alla polizia
 
@@ -1931,7 +1930,7 @@ c.
 
 i fatti sono poco chiari oppure sono contestati.
 
-Sezione 2:96 Liquidazione dei sinistri
+Sezione 2:97 Liquidazione dei sinistri
 Art. 81
 
 Responsabilità della Confederazione e partecipazione alle spese
@@ -1949,16 +1948,16 @@ Art. 82
 Abrogato
 
 Sezione 3: Annunci e riparazione
-Art. 8397
+Art. 8398
 
 Notifica d’incidente e avviso di sinistro
 
 1 Gli incidenti della circolazione e i sinistri devono sempre essere notificati al supe-
 
 riore.
-95
 96
 97
+98
 
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
@@ -2017,7 +2016,7 @@ all’assicurazione militare, se vi sono stati militari feriti o morti.
 4 In caso di uso di veicoli privati per ragioni di servizio, il conducente del veicolo
 
 informa inoltre la propria assicurazione dei veicoli a motore.
-Art. 8498
+Art. 8499
 Art. 85
 
 Incidenti gravi e informazione dei parenti
@@ -2030,9 +2029,9 @@ mediante l’apposito modulo.
 
 comandante competente è responsabile per un’informazione immediata dei
 parenti di militari feriti o deceduti.
-Art. 8699
+Art. 86100
 
-Art. 87100
+Art. 87101
 
 Riparazione
 
@@ -2040,9 +2039,9 @@ I veicoli militari danneggiati possono essere riparati al più presto al termine
 periodo d’attesa di 14 giorni. Sono riservate le istruzioni di altro tenore degli organi
 incaricati dell’inchiesta, dell’UCNEs o del Centro danni DDPS.
 
-98
 99
 100
+101
 
 28
 
@@ -2056,7 +2055,7 @@ Circolazione stradale militare. O
 510.710
 
 Capitolo 9: Disposizioni finali
-Art. 88101
+Art. 88102
 
 Esecuzione e applicazione della presente ordinanza
 
@@ -2070,20 +2069,20 @@ Art. 89
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 agosto 1994102 sulla circolazione stradale militare (OCSM) è
+L’ordinanza del 17 agosto 1994103 sulla circolazione stradale militare (OCSM) è
 abrogata.
 Art. 90
 
 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
-...103
+...104
 Art. 91
 
 Disposizioni transitorie
 
 1 La licenza di condurre militare di colore rosso mantiene la sua validità.
-2 a 4 ... 104
+2 a 4 ... 105
 5 I rimorchi militari messi in circolazione prima del 1° gennaio 1995 non vengono
 
 equipaggiati con un cuneo.
@@ -2096,7 +2095,7 @@ anteriore mantengono la loro validità.
 lazione, sempre che i veicoli trattori ammessi e la velocità massima consentita siano
 indicati su un pannello applicato al rimorchio. La licenza è depositata presso il
 fornitore del rimorchio.
-Art. 91a105
+Art. 91a106
 
 Disposizioni transitorie relative alla modifica del 12 novembre 2008
 
@@ -2104,11 +2103,11 @@ Disposizioni transitorie relative alla modifica del 12 novembre 2008
 
 a partire dal 1° gennaio 2004 sono equipaggiati con un apparecchio per la registrazione dei dati o un odocronografo entro il 31 dicembre 2010.
 
-101
 102
 103
 104
 105
+106
 
 Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5653).
@@ -2124,14 +2123,14 @@ Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2
 Organizzazione e amministrazione militare
 
 2 I veicoli militari messi in circolazione prima del 1° gennaio 2000 non necessitano
-di alcun certificato d’ammissione conformemente all’ADR106 per il trasporto in colli
+di alcun certificato d’ammissione conformemente all’ADR107 per il trasporto in colli
 di merci pericolose.
-3 ...107
+3 ...108
 4 Le automobili PUCH/MBG a otto posti e i veicoli militari della classe N2, messi in
 circolazione prima del 1º marzo 2006 e provvisti di panche disposte trasversalmente
 rispetto alla direzione di marcia, non devono essere dotati di cinture addominali.
 
-Art. 91b108
+Art. 91b109
 
 Disposizione transitoria della modifica del 27 maggio 2015
 
@@ -2139,17 +2138,17 @@ Salvo specificazione contraria nella licenza di circolazione, i veicoli militari
 con accensione per compressione e un peso totale superiore a 3,5 tonnellate, i rimorchi per soprastrutture intercambiabili da 9,6 tonnellate a due assi Lanz+Marti con
 soprastruttura C625 telonata e i rimorchi per il trasporto di cose dei tipi 85 e 87
 telonati possono essere utilizzati come unità di trasporto EX/II conformemente
-all’ADR109 fino al 31 dicembre 2022.
+all’ADR110 fino al 31 dicembre 2022.
 Art. 92
 
 Entrata in vigore
 
 La presente ordinanza entra il vigore il 1° marzo 2004.
 
-106
 107
 108
 109
+110
 
 30
 
@@ -2162,7 +2161,7 @@ RS 0.741.621
 
 Circolazione stradale militare. O
 
-Allegato 1110
+Allegato 1111
 (art. 41 cpv. 2 e 58)
 
 Prescrizioni per il trasporto di merci pericolose
@@ -2176,7 +2175,7 @@ Campo d’applicazione e applicabilità
 
 1101
 
-La classificazione e il trasporto di merci pericolose si fondano in linea di principio sull’ordinanza del 29 novembre 2002111 concernente il trasporto di merci pericolose su strada (SDR).
+La classificazione e il trasporto di merci pericolose si fondano in linea di principio sull’ordinanza del 29 novembre 2002112 concernente il trasporto di merci pericolose su strada (SDR).
 
 1102
 
@@ -2184,11 +2183,11 @@ Gli allegati 1 e 2 della presente ordinanza sono applicabili:
 
 1103
 
-110
+111
 
 a.
 
-alla truppa in servizio militare, se essa interviene ai sensi del capitolo 1.4 ADR112 in qualità di mittente, trasportatore, destinatario, caricatore, imballatore o scaricatore di merci pericolose;
+alla truppa in servizio militare, se essa interviene ai sensi del capitolo 1.4 ADR113 in qualità di mittente, trasportatore, destinatario, caricatore, imballatore o scaricatore di merci pericolose;
 
 b.
 
@@ -2214,8 +2213,8 @@ nel quadro di attività fuori del servizio;
 
 Nuovo testo giusta il n. II dell’O del 14 giu. 2013 (RU 2013 1801). Aggiornato dal n. II cpv. 1 dell’O del 27 mag. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1695).
-111 RS 741.621
-112 RS 0.741.621
+112 RS 741.621
+113 RS 0.741.621
 
 31
 
@@ -2230,7 +2229,7 @@ se sono trasportate merci pericolose non menzionate nell’allegato 2;
 e.
 
 ai trasporti di rifiuti, segnatamente di rifiuti speciali e di altri rifiuti soggetti a controllo, a destinazione di imprese civili di
-smaltimento ai sensi dell’ordinanza del 22 giugno 2005113 sul traffico di rifiuti.
+smaltimento ai sensi dell’ordinanza del 22 giugno 2005114 sul traffico di rifiuti.
 
 1104
 
@@ -2253,7 +2252,7 @@ Esenzioni relative alla natura dell’operazione di trasporto
 
 Le disposizioni degli allegati 1 e 2 non si applicano:
 
-113
+114
 
 32
 
@@ -2376,7 +2375,7 @@ Restrizioni al trasporto emanate dalle autorità competenti
 
 1601
 
-Nelle gallerie contrassegnate con il segnale «Galleria» (art. 45 cpv. 3 e all. 2 n. 4.07 dell’O del 5 set. 1979114 sulla segnaletica stradale, OSStr), i veicoli che trasportano merci pericolose oltre il limite libero possono circolare soltanto sulla corsia di destra.
+Nelle gallerie contrassegnate con il segnale «Galleria» (art. 45 cpv. 3 e all. 2 n. 4.07 dell’O del 5 set. 1979115 sulla segnaletica stradale, OSStr), i veicoli che trasportano merci pericolose oltre il limite libero possono circolare soltanto sulla corsia di destra.
 
 1602
 
@@ -2398,10 +2397,10 @@ Trasporti di materiale radioattivo
 
 Il materiale dell’esercito con materiale radioattivo che conformemente alla SDR/ADR può essere trasportato come collo esente e
 gli oggetti ammessi dall’Ufficio federale della sanità pubblica (UFSP) in virtù dell’articolo 128 dell’ordinanza del 22 giugno
-1994115 sulla radioprotezione non sottostanno alle prescrizioni in materia di trasporti della SDR/ADR concernenti la classe 7.
+1994116 sulla radioprotezione non sottostanno alle prescrizioni in materia di trasporti della SDR/ADR concernenti la classe 7.
 
-114
 115
+116
 
 34
 
@@ -2643,7 +2642,7 @@ Prescrizioni relative alla costruzione e alle prove di imballaggi e di cisterne
 6100
 
 Le prescrizioni relative alla costruzione e alle prove della SDR e dell’ADR per imballaggi, grandi recipienti (IBC), grandi imballaggi e cisterne si applicano per analogia. L’Aggruppamento armasuisse è autorizzato a verificare gli imballaggi. Esso può, con il
-consenso di un organismo di valutazione della conformità designato secondo l’articolo 15 dell’ordinanza del 31 ottobre 2012116 sui
+consenso di un organismo di valutazione della conformità designato secondo l’articolo 15 dell’ordinanza del 31 ottobre 2012117 sui
 mezzi di contenimento per merci pericolose, autorizzare deroghe alla SDR e all’ADR.
 
 Parte 7
@@ -2664,7 +2663,7 @@ Divieto di carico in comune
 I colli muniti di differenti etichette di pericolo non possono essere caricati insieme sul medesimo veicolo o nel medesimo container, sempre che il carico in comune non sia ammesso dalla tabella qui di seguito sulla base delle etichette di pericolo di cui sono
 muniti.
 
-116
+117
 
 39
 
@@ -3345,7 +3344,7 @@ Gran San Bernardo
 
 a
 
-117
+118
 
 50
 
@@ -3363,14 +3362,14 @@ E
 E
 E
 
-Le restrizioni sono valevoli per tutta la giornata il sabato, la domenica e i giorni festivi menzionati all’art. 91 cpv. 1 dell’O del 13 nov. 1962117
+Le restrizioni sono valevoli per tutta la giornata il sabato, la domenica e i giorni festivi menzionati all’art. 91 cpv. 1 dell’O del 13 nov. 1962118
 sulle norme della circolazione stradale. Per gli altri giorni, esse sono valevoli dalle ore 17.00 alle ore 07.00.
 
 510.710
 
 Circolazione stradale militare. O
 
-Allegato 2118
+Allegato 2119
 (art. 58)
 
 Elenco delle merci e delle quantità autorizzate
@@ -3408,7 +3407,7 @@ Nome e descrizione
 0012
 0012
 
-118
+119
 
 51
 
