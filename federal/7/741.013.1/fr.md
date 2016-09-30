@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Ordonnance de l'OFROU du 22 mai 2008 concernant l'ordonnance sur le contrôle de la circulation routière (OOCCR-OFROU)"
 short: "OOCCR-OFROU"
 lang: "fr"
-version: "2015-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20150825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20150825-fr-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20161001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la circulation routière
 741.013.1
 
 (OOCCR-OFROU)
-du 22 mai 2008 (Etat le 25 août 2015)
+du 22 mai 2008 (Etat le 1er octobre 2016)
 
 L’Office fédéral des routes (OFROU),
 en accord avec la Direction générale des douanes, l’Institut fédéral de métrologie1
@@ -483,36 +483,50 @@ Contrôle de la capacité de conduire
 Mesures du taux d’alcool dans l’haleine
 
 Art. 17 et 1811
-Art. 19
+Art. 1912
 
 Notice d’emploi
 
-Les éthylotests12 doivent être utilisés conformément à la notice d’emploi du fabricant.
-
+Les éthylotests et les éthylomètres doivent être utilisés conformément à la notice
+d’emploi du fabricant.
 11
+12
 
 Abrogés par le ch. I de l’O de l’OFROU du 7 nov. 2011, avec effet au 1er janv. 2012
 (RO 2011 5645).
+Nouvelle teneur selon le ch. I de l’O de l’OFROU du 30 juil. 2015, en vigueur depuis le
+1er oct. 2016 (RO 2015 2591).
 
 7
 
 741.013.1
-Art. 20
+Art. 2013
 
 Circulation routière
 
 Marge de sécurité
 
-Aucune déduction ne sera faite aux valeurs mesurées à l’aide de l’éthylotest.
-Art. 2113
+Aucune déduction ne sera appliquée aux valeurs affichées par des éthylotests et des
+éthylomètres.
+Art. 2114
 
 Dysfonctionnement de l’appareil
 
 En cas de dysfonctionnement de l’appareil ou de doutes quant à la précision des
-mesures, l’appareil ne peut être utilisé à nouveau qu’après avoir fait l’objet d’un
-entretien au sens de l’art. 7, al. 1, let. b, de l’ordonnance du DFJP du 28 mai 2011
-sur les instruments de mesure d’alcool dans l’air expiré (OIAA)14 et d’un ajustage au
-sens de l’art. 7, al. 1, let. c, OIAA.
+mesures, les éthylotests et les éthylomètres ne peuvent être réutilisés qu’après avoir
+subi la procédure suivante de maintien de la stabilité de mesure conformément à
+l’ordonnance du DFJP du 30 janvier 2015 sur les instruments de mesure d’alcool
+dans l’air expiré (OIAA)15:
+a.
+
+un entretien au sens de l’art. 6, let. b, OIAA et un ajustage au sens de l’art. 6,
+let. c, OIAA pour les éthylotests;
+
+b.
+
+une vérification ultérieure au sens de l’art. 10, let. a, OIAA, un entretien au
+sens de l’art. 10, let. b, OIAA et un ajustage au sens de l’art. 10, let. c, OIAA
+pour les éthylomètres.
 
 Section 2
 
@@ -544,33 +558,32 @@ Obligation de documentation
 
 Le laboratoire doit documenter les résultats des examens et rédiger un rapport
 d’analyse écrit ou une expertise écrite à l’intention de l’autorité mandante.
+
+13
+14
+15
+
+8
+
+Nouvelle teneur selon le ch. I de l’O de l’OFROU du 30 juil. 2015, en vigueur depuis le
+1er oct. 2016 (RO 2015 2591).
+Nouvelle teneur selon le ch. I de l’O de l’OFROU du 30 juil. 2015, en vigueur depuis le
+1er oct. 2016 (RO 2015 2591).
+RS 941.210.4
+
+Contrôle de la circulation routière. O de l’OFROU
+
 Art. 24
+
+741.013.1
 
 Contre-expertise
 
 1 Si l’autorité compétente ordonne une contre-expertise suivant une analyse, elle est
 
 tenue de signaler au laboratoire mandaté qu’il doit réaliser une contre-expertise.
-
-12
-
-13
-14
-
-8
-
-Nouvelle expression selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis
-le 1er janv. 2012 (RO 2011 5645). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5645).
-RS 941.210.4
-
-Contrôle de la circulation routière. O de l’OFROU
-
-741.013.1
-
 2 Le laboratoire qui a réalisé la première analyse mettra à la disposition de l’expert
+
 chargé d’effectuer la contre-expertise l’échantillon en question ainsi que, si besoin
 est, les procès-verbaux de mesure de la série correspondante.
 3 L’expert doit commenter le résultat de la contre-expertise.
@@ -611,19 +624,27 @@ constatations de l’autorité de contrôle, la reconnaissance du résultat dudi
 ainsi que le mandat de procéder à un prélèvement de sang et à la récolte des urines,
 ou la confirmation du mandat (art. 13, al. 3, OCCR) doivent être consignés dans le
 rapport visé à l’annexe 2.
+1bis En cas de contrôle au moyen d’un éthylomètre, il faut veiller à ce que la mesure
+puisse être attribuée à la personne contrôlée.16
 2 Si la personne contrôlée fait valoir qu’elle a consommé de l’alcool après
 l’événement critique, elle doit être interrogée en détail sur la nature des boissons, la
-quantité et le moment de leur consommation. Les moyens de preuve éventuels
-doivent être mis en sûreté.
-3 Le rapport de l’examen médical réalisé selon l’art. 15, al. 1, OCCR est établi
 
-conformément à l’annexe 3.
+16
+
+Introduit par le ch. I de l’O de l’OFROU du 30 juil. 2015, en vigueur depuis le
+1er oct. 2016 (RO 2015 2591).
 
 9
 
 741.013.1
 
 Circulation routière
+
+quantité et le moment de leur consommation. Les moyens de preuve éventuels
+doivent être mis en sûreté.
+3 Le rapport de l’examen médical réalisé selon l’art. 15, al. 1, OCCR est établi
+
+conformément à l’annexe 3.
 
 Section 4
 
@@ -689,6 +710,10 @@ c.
 
 refuse un audit;
 
+Contrôle de la circulation routière. O de l’OFROU
+
+741.013.1
+
 d.
 
 ne satisfait pas, dans les délais impartis, aux exigences requises après un audit;
@@ -698,18 +723,14 @@ e.
 ne satisfait pas aux exigences de la présente ordonnance ou des instructions
 de l’OFROU.
 
-Contrôle de la circulation routière. O de l’OFROU
-
 Art. 31
-
-741.013.1
 
 Reconnaissance de la direction d’un laboratoire
 
 1 L’OFROU reconnaît comme directeur d’un laboratoire ou comme suppléant du
 
 directeur les personnes qui possèdent une formation de haute école complète sanctionnée par un diplôme, de préférence en chimie, en biochimie ou en pharmacie, et
-une solide expérience dans leur domaine de spécialité (analyses d’alcoolémie, toxicologie médico-légale).15
+une solide expérience dans leur domaine de spécialité (analyses d’alcoolémie, toxicologie médico-légale).17
 2 La demande de reconnaissance doit être accompagnée d’un curriculum vitae et des
 
 références sur le parcours professionnel de l’intéressé.
@@ -748,13 +769,11 @@ locaux, aux appareils, aux dossiers et aux journaux et leur fournir des renseign
 qualité.
 4 Si un laboratoire est accrédité par le service d’accréditation suisse prévu à l’art. 5
 
-de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation16, il n’est pas
+de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation18, il n’est pas
 procédé aux audits au sens de l’al. 1. Le laboratoire doit cependant déposer après
-chaque audit une liste de vérification conforme aux instructions de l’OFROU. Les
-audits organisés par l’OFROU en cas d’indices d’irrégularités demeurent réservés.
 
-15
-16
+17
+18
 
 Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5645).
@@ -764,15 +783,18 @@ RS 946.512
 
 741.013.1
 
-Section 6
-
 Circulation routière
+
+chaque audit une liste de vérification conforme aux instructions de l’OFROU. Les
+audits organisés par l’OFROU en cas d’indices d’irrégularités demeurent réservés.
+
+Section 6
 
 Preuve de la présence de stupéfiants dans le sang
 
 Art. 34
 La présence de stupéfiants au sens de l’art. 2, al. 2, de l’ordonnance du 13 novembre
-1962 sur les règles de la circulation routière17 est considérée comme prouvée lorsque
+1962 sur les règles de la circulation routière19 est considérée comme prouvée lorsque
 leur quantité dans le sang atteint ou dépasse les valeurs suivantes:
 a.
 
@@ -800,9 +822,7 @@ amphétamine
 
 e.
 
-méthamphétamine
-
-15 µg/L
+méthamphétamine 15 µg/L
 
 f.
 
@@ -844,7 +864,7 @@ régie par les instructions de l’annexe 5.
 
 points 1 à 5, 7 et 40 du rapport d’inspection (annexe 5) et les éventuelles contestations.
 
-17
+19
 
 12
 
@@ -889,26 +909,26 @@ moyen des formulaires mis à disposition par l’Office fédéral des transports
 autres cas, il convient de remettre à cet office une copie du rapport de dénonciation
 destiné à l’autorité d’enquête.
 
-Chapitre 918 Dispositions finales19
-Art. 38a20
+Chapitre 920 Dispositions finales21
+Art. 38a22
 
 Disposition transitoire de la modification du 7 novembre 2011
 
 Les éthylotests qui peuvent être mis sur le marché selon l’ancien droit jusqu’au
-31 décembre 2012 conformément à l’OIAA21 doivent satisfaire aux exigences de
-l’art. 17, al. 2 et 3, de l’ancien droit22.
+31 décembre 2012 conformément à l’OIAA23 doivent satisfaire aux exigences de
+l’art. 17, al. 2 et 3, de l’ancien droit24.
 Art. 39
 
-Entrée en vigueur23
+Entrée en vigueur25
 
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-18
-19
 20
 21
 22
 23
+24
+25
 
 Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5645).
@@ -927,7 +947,7 @@ Introduit par le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis l
 
 Circulation routière
 
-Annexe 124
+Annexe 126
 (art. 8, al. 1, let. h)
 
 Marge de sécurité lors de contrôles par véhicule-suiveur
@@ -938,12 +958,10 @@ d’au moins:
 200 m
 
 Tachygraphe
-avec
-calculatrice
+avec calculatrice
 
 Tachygraphe
-avec
-calculatrice
+avec calculatrice
 et vidéo
 
 Distance
@@ -1014,10 +1032,10 @@ du tronçon. Distance variable.
 
 6
 
-* La marge de sécurité est définie en km/h pour les vitesses inférieures ou égales
-à 100 km/h et en pour cent pour les vitesses supérieures à 100 km/h.
+* La marge de sécurité est définie en km/h pour les vitesses inférieures ou égales à 100 km/h
+et en pour cent pour les vitesses supérieures à 100 km/h.
 
-24
+26
 
 14
 
@@ -1028,7 +1046,7 @@ le 1er janv. 2014 (RO 2013 4675).
 
 Contrôle de la circulation routière. O de l’OFROU
 
-Annexe 225
+Annexe 227
 (art. 22, al. 1, et 26, al. 1)
 
 Rapport lorsqu’une personne est suspectée d’incapacité de
@@ -1106,16 +1124,17 @@ d’alcool
 Après l’événement
 Quoi/quantité?
 
-25
+27
 
 de
 
 Fin de la consommation
 d’alcool
 
-Mise à jour selon le ch. I de l’O de l’OFROU du 7 nov. 2011 (RO 2011 5645). le ch. II
-al. 2 de l’O de l’OFROU du 3 déc. 2013 (RO 2013 4675) et l’erratum du 25 août 2015
-(RO 2015 2885).
+Mise à jour selon le ch. I de l’O de l’OFROU du 7 nov. 2011 (RO 2011 5645),
+le ch. II al. 2 de l’O de l’OFROU du 3 déc. 2013 (RO 2013 4675), l’erratum du
+25 août 2015 (RO 2015 2885) et le ch. II de l’O de l’OFROU du 30 juil. 2015, en vigueur
+depuis le 1er oct. 2016 (RO 2015 2591).
 
 15
 
@@ -1133,24 +1152,22 @@ ultérieure d’alcool
 Déclarations de l’intéressé(e) quant au sommeil
 A dormi pour la dernière fois le
 
+7
+
 Date
 
 de
 
 à
 
-6
-
-Déclarations de l’intéressé(e) quant à la dernière ingestion d’aliments
-(type, quantité, heure)
-
-7
-
 Observations faites sur l’intéressé(e)
 (symptômes d’alcoolémie, déficiences, etc.)
 
+6
 8
 
+Déclarations de l’intéressé(e) quant à la dernière ingestion d’aliments
+(type, quantité, heure)
 L’intéressé(e) était en possession de :
 (stupéfiants, accessoires de toxicomane, alcool, médicaments, etc.)
 
@@ -1159,77 +1176,99 @@ L’intéressé(e) était en possession de :
 Test préliminaire de l’air expiré
 positif
 
-10
-
 négatif
 
 Heure:
 
-1re mesure:
+10
 
-‰
+Contrôle de l’alcool dans l’air expiré
 
-Heure:
+10.1
 
-2e mesure:
-
-‰
-
-Heure:
-
-1re mesure:
-
-‰
-
-Heure:
-
-2e mesure:
-
-‰
-
-Heure:
-
-Mesure de l’air expiré
+Contrôle de l’alcool dans l’air expiré au moyen d’un éthylotest
 1re série de mesures:
+1re mesure:………………
+
+Date: ………………
+mg/l
+
+Heure:………………
+
+2e mesure: ……………… mg/l
+
+Heure:………………
 
 2e série de mesures:
+1re mesure:……………… mg/l
 
-Notification des effets juridiques de la reconnaissance des résultats
-Reconnaissance des résultats des mesures de l’air expiré
-La reconnaissance de la valeur inférieure mesurée constitue une preuve aux
-conséquences juridiques. La constatation du taux d’alcool dans le sang
-entraîne l’introduction d’une procédure administrative (retrait du permis de
-conduire, avertissement ou interdiction de circuler) et pénale (amende).
+Heure:………………
+
+2e mesure: ……………… mg/l
+
+Heure:………………
+
+Reconnaissance des résultats du contrôle de l’alcool dans l’air expiré
+Remarque:
+Le soussigné peut reconnaître le résultat inférieur des mesures de l’air expiré, pour autant qu’il soit:
 
 16
+
+a.
+
+de 0,25 mg/l ou plus, mais de moins de 0,40 mg/l, si l’intéressé conduisait un véhicule automobile;
+
+b.
+
+de 0,05 mg/l ou plus, mais de moins de 0,40 mg/l, si l’intéressé était
+soumis à l’interdiction de conduire sous l’influence de l’alcool visée
+à l’art. 2a, al. 1, OCR;
+
+c.
+
+de 0,25 mg/l ou plus, mais de de moins de 0,55 mg/l, si l’intéressé
+conduisait un véhicule non motorisé ou un cyclomoteur
 
 741.013.1
 
 Contrôle de la circulation routière. O de l’OFROU
 
-Remarque:
-Le soussigné reconnaît la valeur inférieure de la mesure de l’air expiré, pour
-autant que le résultat soit:
-a. de 0,50 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé conduisait un
-véhicule automobile;
-b. de 0,50 ‰ ou plus, mais de moins de 1,10 ‰, si l’intéressé conduisait un
-véhicule non motorisé ou un cyclomoteur;
-c. de 0,10 ‰ ou plus, mais de moins de 0,50 ‰, si l’intéressé est soumis à
-l’interdiction de conduire sous l’influence de l’alcool au sens de l’art. 2a,
-al. 1, de l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière26.
+Notification des effets de la reconnaissance des résultats:
+La reconnaissance de la valeur inférieure mesurée constitue une preuve aux
+conséquences juridiques. La constatation de la concentration d’alcool dans
+l’air expiré entraîne l’introduction d’une procédure administrative (retrait du
+permis de conduire, avertissement ou interdiction de circuler) et pénale
+(amende).
+Reconnaissance
 
-11
+10.2
+
+□
+
+Non
+
+□
 
 Mesure de l’air expiré
 reconnue
 
-oui
-
-non
+Oui
 
 Lieu, date:
 
 Signature:
+
+…………………………
+
+…………………………………………………
+
+Contrôle de l’alcool dans l’air expiré au moyen d’un éthylomètre
+Numéro de série de l’instrument: ……………………………………………
+Mesure:………………… mg/l
+
+11
+
+Date et heure:…………………………
 
 Stupéfiants, test préliminaire
 non
@@ -1278,12 +1317,8 @@ Benzodiazépine
 Barbituriques
 Date:
 
-26
-
 Signature de la personne chargée du procès-verbal
 (autorité de contrôle) :
-
-RS 741.11
 
 17
 
@@ -1425,19 +1460,25 @@ stupéfiants/médicaments) de
 
 à
 
+Quand?
+
+à
+
+de
+
+Fin de la consommation
+d’alcool
+
 19
 
 741.013.1
 
-Quand?
 52
 
 Circulation routière
 
-de
-
-à
-
+Après l’événement:
+Quoi/quelle quantité?
 Comment? (pour les stupéfiants/médicaments)
 de
 
@@ -1446,12 +1487,6 @@ de
 Quand?
 
 à
-
-Fin de la consommation
-d’alcool
-
-Après l’événement:
-Quoi/quelle quantité?
 
 de
 
@@ -1514,7 +1549,20 @@ odeur de cannabis
 Syndrome de sevrage:
 non
 
+86
+
+oui, quels symptômes?
+
+Yeux:
+Mouvements normaux
+
+oui
+
+Nystagmus rotatoire
+
 20
+
+perforée
 
 rouge
 
@@ -1526,22 +1574,7 @@ odeur d’alcool
 Cicatrices
 d’injections multiples
 
-oui, quels symptômes?
-
-perforée
-
-741.013.1
-
-Contrôle de la circulation routière. O de l’OFROU
-
-86
-
-Yeux:
-Mouvements normaux
-
-oui
-
-Nystagmus rotatoire
+non
 
 oui
 
@@ -1563,13 +1596,15 @@ retardée
 
 ralentie
 
+741.013.1
+
+Contrôle de la circulation routière. O de l’OFROU
+
 Conjonctives
 
 normales
 
 injectées
-
-brillantes
 
 9
 
@@ -1582,11 +1617,11 @@ Position:
 
 92
 
-non
-
 sûre
 
 chancelante
+
+brillantes
 
 impossible à exécuter, car:
 
@@ -1628,14 +1663,9 @@ sûre
 
 10
 
-impossible à exécuter, car:
-
-Attitude
-calme
-
 11
 
-hésitante
+calme
 
 fatiguée / apathique
 
@@ -1656,31 +1686,37 @@ larmoyante
 volubile
 
 Humeur
-normale
-
 triste
 
 euphorique
 
-21
+imprécise
 
-741.013.1
-
-12
+inintelligible
 
 Expression orale
 normale
 
 13
 
-Circulation routière
+impossible à exécuter, car:
 
-imprécise
+Attitude
+
+normale
+12
+
+hésitante
 
 Compréhension verbale
+sans problèmes
+
 problématique, motif:
 
-sans problèmes
+21
+
+741.013.1
+
 14
 
 Coopération
@@ -1688,7 +1724,7 @@ bonne
 
 15
 
-inintelligible
+Circulation routière
 
 à contrecœur
 
@@ -1737,7 +1773,7 @@ Copie au laboratoire chargé de l’analyse du sang/des urines
 
 Contrôle de la circulation routière. O de l’OFROU
 
-Annexe 427
+Annexe 428
 (art. 35)
 
 Rapport d’inspection portant sur le contrôle de l’état technique
@@ -1790,7 +1826,7 @@ d)
 6
 7
 
-27
+28
 
 e)
 f)
@@ -1970,8 +2006,8 @@ Contrôle de la circulation routière. O de l’OFROU
 Annexe 5
 (art. 36)
 
-Rapport d’inspection pour le contrôle du transport routier de
-marchandises dangereuses
+Rapport d’inspection pour le contrôle du transport routier
+de marchandises dangereuses
 1.
 2.
 3.
