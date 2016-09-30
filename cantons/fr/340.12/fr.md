@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.12"
 title: "Verordnung über den Vollzug der strafrechtlichen Sanktionen"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/19877/fr"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/19881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4588"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Service de l’application des sanctions pénales et des prisons
 
 1 Le Service de l’application des sanctions pénales et des prisons (ci-après :
 
-le Service) est chargé de l’application des peines et des mesures prononcées
+le SASPP) est chargé de l’application des peines et des mesures prononcées
 par les autorités pénales compétentes, en application du droit fédéral et du
 concordat latin sur la détention pénale des adultes.
 2 Il exerce à ce titre notamment les tâches et compétences suivantes :
@@ -87,7 +87,25 @@ Service de probation
 
 Le Service de probation exerce les tâches qui lui sont confiées par la
 législation spéciale et la réglementation concordataire.
+Art. 3a
+
+Service de la population et des migrants
+
+1 Le Service de la population
+
+et des migrants (ci-après : le SPoMi) est
+compétent pour l’exécution des expulsions judiciaires qui lui sont désignées
+par le SASPP et rend les décisions y relatives.
+2 A cet effet, le SASPP lui communique, dès que déterminée, la date à
+partir de laquelle l’expulsion peut avoir lieu.
+
+2
+
+Application des sanctions pénales – O
+
 Art. 4
+
+340.12
 
 Ordre d’écrou
 
@@ -98,12 +116,6 @@ personne condamnée sous pli recommandé.
 2 La personne condamnée peut, dans les vingt jours, requérir auprès de
 l’autorité d’application des sanctions pénales l’ajournement du début de
 l’exécution en cas de motif grave ou l’exécution sous la forme de la semidétention ou sous la forme de journées séparées. La décision rendue est
-2
-
-Application des sanctions pénales – O
-
-340.12
-
 susceptible de recours, conformément aux dispositions du code de
 procédure et de juridiction administrative.
 3 Si nécessaire, les ordres d’écrou peuvent donner lieu à des mandats
@@ -126,9 +138,7 @@ Conseil d’Etat et de la Chancellerie d’Etat (OADir ; RSF 122.0.12) est
 modifiée comme il suit :
 …
 Art. 7
-
 b) Désignation des unités administratives
-
 L’ordonnance du 9 juillet 2002 désignant les unités administratives des
 Directions du Conseil d’Etat et de la Chancellerie d’Etat (RSF 122.0.13) est
 modifiée comme il suit :
@@ -143,6 +153,12 @@ remplacent la dénomination « Service de l’exécution des peines » par
 « Service de l’application des sanctions pénales » :
 a) aux articles 109 et 140 de la loi du 22 novembre 1911 d’application du
 code civil suisse pour le canton de Fribourg (RSF 210.1) ;
+3
+
+Application des sanctions pénales – O
+
+340.12
+
 b) aux articles 4, 6, 7, 10 al. 1 et 11 de la loi du 10 novembre 1983
 d’application de la législation fédérale sur l’entraide internationale en
 matière pénale (RSF 35.2).
@@ -151,13 +167,6 @@ Art. 9
 Abrogations
 
 Sont abrogés :
-
-3
-
-Application des sanctions pénales – O
-
-340.12
-
 a) l’arrêté du 9 janvier 1968 modifiant les tarifs d’amendes prévues par
 certains arrêtés ou règlements ainsi que l’affectation des amendes (RSF
 31.61) ;
@@ -168,9 +177,7 @@ c) l’ordonnance du 9 décembre 2002 sur l’exécution des peines (RSF
 d) l’arrêté du 11 juillet 1972 relatif au recouvrement des amendes (RSF
 340.61).
 Art. 10
-
 Entrée en vigueur
-
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 4
