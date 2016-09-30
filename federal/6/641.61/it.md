@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Legge federale del 21 giugno 1996 sull'imposizione degli oli minerali (LIOm)"
 short: "LIOm"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20160801-it-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20161001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposizione degli oli minerali
 641.61
 
 (LIOm)
-del 21 giugno 1996 (Stato 1° agosto 2016)
+del 21 giugno 1996 (Stato 1° ottobre 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 86 e 131 capoverso 1 lettera e nonché 2 della Costituzione
@@ -644,6 +644,8 @@ Imposizione degli oli minerali. LF
 
 h.18 le merci destinate esclusivamente all’uso personale delle persone beneficiarie di esenzioni fiscali di cui all’articolo 2 capoverso 2 della legge del
 22 giugno 2007 sullo Stato ospite.
+1bis Il Consiglio federale disciplina le condizioni per l’esenzione dall’imposta per le
+merci di cui al capoverso 1 lettere g e h; l’autorità fiscale disciplina la procedura.19
 2 Il Consiglio federale può accordare l’esenzione totale o parziale dall’imposta per i
 carburanti:
 
@@ -663,9 +665,8 @@ d.
 
 ottenuti in impianti pilota e di dimostrazione, da materie prime rinnovabili.
 
-3 I carburanti utilizzati da imprese di trasporto concessionarie della Confederazione
+3 ...20
 
-sono esonerati totalmente o in parte dall’imposta.
 Art. 18
 
 Restituzione dell’imposta
@@ -682,37 +683,53 @@ b.
 sulle merci tassate, nuovamente immesse in un deposito autorizzato e per le
 quali, entro 30 giorni dalla data d’esigibilità dell’imposta, il depositario presenta una domanda di restituzione.
 
+1bis L’imposta riscossa sui carburanti utilizzati da imprese di trasporto concessionarie
+della Confederazione è restituita integralmente o in parte.21
+1ter La parte d’imposta riscossa sul carburante utilizzato dai veicoli adibiti alla pre-
+
+parazione di piste e destinata a compiti e spese connessi alla circolazione stradale è
+restituita.22
 2 Il supplemento fiscale sugli oli minerali è restituito se il carburante è stato utilizza-
 
 to per l’agricoltura, la silvicoltura, l’estrazione di pietra da taglio naturale o la pesca
-professionale.19
-3 Il Dipartimento federale delle finanze può autorizzare la restituzione dell’imposta
-se è comprovata una necessità economica e se la merce è stata utilizzata per uno
-scopo d’interesse generale.
-3bis Per i biocarburanti che non soddisfano le esigenze di cui all’articolo 12b capo-
-
-versi 1 e 3 non possono essere chieste restituzioni dell’imposta secondo il capoverso 3.20
-4 Il Consiglio federale disciplina la procedura di restituzione. Gli importi di poco
-
-conto non sono restituiti.
-5 Sulle restituzioni non è pagato alcun interesse.
+professionale.23
 
 18
 19
 20
+21
+22
+23
 
 Introdotta dal n. II 6 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal
 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993;
+FF 2015 1915).
+Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° ott. 2016 (RU 2016 2993;
+FF 2015 1915).
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993;
+FF 2015 1915).
+Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993;
+FF 2015 1915).
 Nuovo testo giusta il n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007
 (RU 2007 2693; FF 2006 2283 2305).
-Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020
-(RU 2016 2661; FF 2013 4963 5007).
 
 9
 
 641.61
 
 Imposte
+
+3 Il Dipartimento federale delle finanze può autorizzare la restituzione dell’imposta
+se è comprovata una necessità economica e se la merce è stata utilizzata per uno
+scopo d’interesse generale.
+3bis Per i biocarburanti che non soddisfano le esigenze di cui all’articolo 12b capo-
+
+versi 1 e 3 non possono essere chieste restituzioni dell’imposta secondo il capoverso 3.24
+4 Il Consiglio federale disciplina la procedura di restituzione. Gli importi di poco
+
+conto non sono restituiti.
+5 Sulle restituzioni non è pagato alcun interesse.
 
 Sezione 5: Riscossione dell’imposta
 Art. 19
@@ -737,7 +754,7 @@ l’imposta periodicamente e i depositari autorizzati devono consegnare periodic
 2 Il Consiglio federale fissa i termini di presentazione della dichiarazione fiscale
 
 periodica.
-Art. 20a21
+Art. 20a25
 
 Miscele di carburanti
 
@@ -745,6 +762,12 @@ Miscele di carburanti
 
 della dichiarazione delle miscele di biocarburanti e altri carburanti, i
 contribuenti devono dichiarare separatamente:
+
+24
+25
+
+10
+
 a.
 
 la quota di biocarburanti che soddisfano le esigenze di cui all’articolo 12b
@@ -757,6 +780,16 @@ la quota di biocarburanti che non soddisfano le esigenze di cui all’articolo 1
 c.
 
 la quota di altri carburanti.
+
+Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020
+(RU 2016 2661; FF 2013 4963 5007).
+Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo
+giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020 (RU
+2016 2661; FF 2013 4963 5007).
+
+Imposizione degli oli minerali. LF
+
+641.61
 
 2 Vanno
 
@@ -779,19 +812,6 @@ Imposizione
 
 alla dichiarazione fiscale definitiva.
 2 Negli altri casi l’importo dell’imposta è fissato dall’autorità fiscale.
-
-21
-
-10
-
-Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo
-giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 al 30 giu. 2020 (RU
-2016 2661; FF 2013 4963 5007).
-
-Imposizione degli oli minerali. LF
-
-641.61
-
 3 La dichiarazione fiscale è vincolante per l’estensore quale base per determinare
 l’importo dell’imposta. È fatto salvo l’esito di un controllo ufficiale.
 
@@ -823,7 +843,7 @@ se il diritto all’imposta appare compromesso per altri motivi.
 
 2 La decisione concernente la prestazione di garanzie è immediatamente esecutoria.
 
-Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 188922 sull’esecuzione e sul fallimento; l’opposizione al decreto
+Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 188926 sull’esecuzione e sul fallimento; l’opposizione al decreto
 di sequestro è esclusa.
 Art. 24
 
@@ -834,6 +854,17 @@ Riscossione posticipata e restituzione dell’imposta
 fissata o è stato fissato un importo troppo basso oppure è stato fissato un importo
 troppo alto per la restituzione, l’autorità fiscale riscuote posticipatamente l’importo
 mancante entro un anno a decorrere dalla notificazione della decisione.
+
+26
+
+RS 281.1
+
+11
+
+641.61
+
+Imposte
+
 2 Se, entro il termine di un anno, un controllo ufficiale dell’imposizione rivela che
 
 un’imposta è stata riscossa a torto, l’importo pagato in eccedenza viene restituito
@@ -857,17 +888,6 @@ da ogni atto ufficiale con cui è fatto valere il credito fiscale presso la pers
 soggetta all’imposta.
 
 3 Dopo ogni interruzione, l’intero termine di prescrizione ricomincia a decorrere.
-
-22
-
-RS 281.1
-
-11
-
-641.61
-
-Imposte
-
 4 Il credito fiscale si estingue in ogni caso 15 anni dopo la fine dell’anno civile in cui
 
 è sorto.
@@ -917,6 +937,13 @@ i punti franchi.
 2 Non sono rilasciate autorizzazioni alle persone che depositano merci destinate uni-
 
 camente all’uso proprio.
+
+12
+
+Imposizione degli oli minerali. LF
+
+641.61
+
 3 Il Consiglio federale fissa le condizioni per l’attrezzatura e l’esercizio dei depositi
 
 autorizzati; l’autorità fiscale rilascia l’autorizzazione.
@@ -940,14 +967,7 @@ Sorveglianza
 
 I depositi autorizzati possono essere subordinati alla sorveglianza dell’autorità
 fiscale.
-
-12
-
-Imposizione degli oli minerali. LF
-
 Art. 30
-
-641.61
 
 Prestazione di garanzie
 
@@ -990,6 +1010,12 @@ quando l’esportazione della merce è stata attestata dalla dogana.
 
 merci non tassate.
 
+13
+
+641.61
+
+Imposte
+
 Sezione 7: Statistica
 Art. 33
 1 L’autorità fiscale allestisce una statistica sul movimento delle merci soggette alla
@@ -998,12 +1024,6 @@ presente legge.
 2 I dati rilevati sono utilizzati ai fini dell’esecuzione della presente legge e per la ste-
 
 sura di statistiche. Il Consiglio federale disciplina i dettagli.
-
-13
-
-641.61
-
-Imposte
 
 Sezione 8: Rimedi giuridici
 Art. 34
@@ -1016,12 +1036,12 @@ essere fatta opposizione entro 30 giorni. Ne sono escluse le decisioni concernen
 prestazione di garanzie.
 2 Le disposizioni relative alla procedura di ricorso amministrativo (art. 51 segg. della
 
-L del 20 dic. 196823 sulla procedura amministrativa) si applicano per analogia alla
+L del 20 dic. 196827 sulla procedura amministrativa) si applicano per analogia alla
 procedura d’opposizione.
 Art. 35
 
-Ricorso alle direzioni di circondario e alla Direzione generale
-delle dogane
+Ricorso alle direzioni di circondario e alla Direzione generale delle
+dogane
 
 1 Le decisioni degli uffici doganali possono essere impugnate:
 
@@ -1033,26 +1053,17 @@ in caso di imposizione definitiva all’importazione e all’esportazione, entro
 b.
 
 negli altri casi, entro 30 giorni con ricorso alla Direzione generale delle
-dogane.24
+dogane.28
 
 2 Le decisioni di prima istanza delle direzioni di circondario possono essere impu-
 
-gnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.25
-Art. 3626
-Art. 37
+gnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.29
+Art. 3630
 
-Ricorso contro le decisioni concernenti la prestazione di garanzie
-
-1 …27
-2 Il ricorso contro le decisioni concernenti la prestazione di garanzie non ha effetto
-
-sospensivo.
-
-23
-24
-25
-26
 27
+28
+29
+30
 
 14
 
@@ -1063,14 +1074,21 @@ Nuovo testo giusta il n. 55 dell’all. alla L del 17 giu. 2005 sul Tribunale am
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Abrogato dal n. 55 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Abrogato dal n. 55 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 Imposizione degli oli minerali. LF
 
+Art. 37
+
 641.61
 
-Sezione 9: Disposizioni penali28
+Ricorso contro le decisioni concernenti la prestazione di garanzie
+
+1 …31
+2 Il ricorso contro le decisioni concernenti la prestazione di garanzie non ha effetto
+
+sospensivo.
+
+Sezione 9: Disposizioni penali32
 Art. 38
 
 Messa in pericolo o sottrazione dell’imposta
@@ -1080,7 +1098,7 @@ Messa in pericolo o sottrazione dell’imposta
 procura o cerca di procurare un profitto fiscale indebito a sé o a un terzo, è punito
 con la multa sino al quintuplo dell’imposta sottratta o compromessa o dell’indebito
 profitto. È fatta salva l’applicazione degli articoli 14 a 16 della legge federale del
-22 marzo 197429 sul diritto penale amministrativo.
+22 marzo 197433 sul diritto penale amministrativo.
 2 In caso di circostanze aggravanti, il massimo della multa comminata è aumentato
 
 della metà. Può inoltre essere inflitta la detenzione. Sono reputate circostanze aggravanti:
@@ -1110,25 +1128,19 @@ Art. 40
 Violazione dell’obbligo di registrazione e di annuncio
 
 Chiunque, intenzionalmente o per negligenza, omette le registrazioni prescritte
-nell’articolo 31 o le effettua solo in modo lacunoso oppure omette totalmente o parzialmente di fare periodicamente rapporto all’autorità fiscale, è punito con la multa
-sino a 10 000 franchi.
-Art. 4130
+nell’articolo 31 o le effettua solo in modo lacunoso oppure omette totalmente o par-
 
-Inosservanza di prescrizioni d’ordine
+31
+32
 
-Chiunque, intenzionalmente o per negligenza, disattende una prescrizione della presente legge o di un disposto esecutivo, un’istruzione emanata in virtù di tali prescri-
+33
 
-28
-
-29
-30
-
+Abrogato dal n. 55 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
 la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
 RS 313.0
-Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008
-(RU 2008 579; FF 2006 3889).
 
 15
 
@@ -1136,7 +1148,13 @@ Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008
 
 Imposte
 
-zioni o una singola decisione notificatagli sotto comminatoria della pena prevista nel
+zialmente di fare periodicamente rapporto all’autorità fiscale, è punito con la multa
+sino a 10 000 franchi.
+Art. 4134
+
+Inosservanza di prescrizioni d’ordine
+
+Chiunque, intenzionalmente o per negligenza, disattende una prescrizione della presente legge o di un disposto esecutivo, un’istruzione emanata in virtù di tali prescrizioni o una singola decisione notificatagli sotto comminatoria della pena prevista nel
 presente articolo, è punito con la multa sino a 5000 franchi.
 Art. 42
 
@@ -1144,11 +1162,11 @@ Relazione con la legge federale sul diritto penale amministrativo
 
 1 Le infrazioni sono perseguite e giudicate conformemente alla legge federale del
 
-22 marzo 197431 sul diritto penale amministrativo.
+22 marzo 197435 sul diritto penale amministrativo.
 2 L’autorità competente per perseguire e giudicare è l’Amministrazione federale
 
 delle dogane.
-Art. 4332
+Art. 4336
 
 Sezione 10: Disposizioni transitorie
 Art. 44
@@ -1177,6 +1195,22 @@ l’imposta il giorno dell’entrata in vigore della stessa.
 2 I dazi di cui è comprovato il pagamento prima dell’entrata in vigore della presente
 
 legge per merci trovantisi in un deposito autorizzato il giorno dell’entrata in vigore
+34
+35
+36
+
+16
+
+Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2008
+(RU 2008 579; FF 2006 3889).
+RS 313.0
+Abrogato dal n. 9 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
+
+Imposizione degli oli minerali. LF
+
+641.61
+
 della legge stessa sono restituiti su richiesta; la richiesta va indirizzata all’autorità
 fiscale entro 30 giorni dall’entrata in vigore della presente legge.
 Art. 47
@@ -1186,20 +1220,7 @@ Olio da riscaldamento
 1 Chiunque possiede merci che, prima dell’entrata in vigore della presente legge,
 
 sono state sdoganate come olio da riscaldamento da usare in quanto tale e non sono
-state né colorate né marcate conformemente alle prescrizioni, deve pagare la diffe31
-32
-
-16
-
-RS 313.0
-Abrogato dal n. 9 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal
-1° mag. 2007 (RU 2007 1411; FF 2004 485).
-
-Imposizione degli oli minerali. LF
-
-641.61
-
-renza tra i dazi pagati e l’imposta gravante l’olio Diesel il giorno dell’entrata in
+state né colorate né marcate conformemente alle prescrizioni, deve pagare la differenza tra i dazi pagati e l’imposta gravante l’olio Diesel il giorno dell’entrata in
 vigore della presente legge, tranne per gli oli da riscaldamento medi e pesanti.
 2 I consumatori di olio da riscaldamento non soggetti alla tassa reversale in virtù del
 
@@ -1220,9 +1241,9 @@ Art. 49
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199733
+Data dell’entrata in vigore: 1° gennaio 199737
 
-33
+37
 
 DCF del 20 nov. 1996.
 
@@ -1232,7 +1253,7 @@ DCF del 20 nov. 1996.
 
 Imposte
 
-Allegato 134
+Allegato 138
 (art. 12 cpv. 1)
 
 Tariffa d’imposta sugli oli minerali
@@ -1266,7 +1287,7 @@ a 15 °C.
 2709.
 2710.
 
-34
+38
 
 18
 
@@ -1766,9 +1787,8 @@ a 15 °C
 3814.
 0010
 3817.
-3824.
-
 0010
+3824.
 
 9030
 
@@ -1840,13 +1860,13 @@ Carburanti di altri prodotti di base
 
 Imposte
 
-Allegato 1a35
+Allegato 1a39
 (art. 12a cpv. 2)
 
 Tariffa d’imposta per il gas naturale e il gas liquido utilizzati
 come carburante
 Voce di
-tariffa36
+tariffa40
 
 2711.
 
@@ -1863,18 +1883,20 @@ tariffa36
 Designazione della merce
 
 Imposizione Agevolazio- Imposizione Imposta
-fiscale37
+fiscale41
 ne fiscale fiscale
 sugli oli
 minerali
-(art. 12)
-(art. 12a) (art. 12a)
 
 Supplemento fiscale
 sugli oli
 minerali
 
-Fr.
+(art. 12)
+
+(art. 12a)
+
+(art. 12a)
 
 Fr.
 
@@ -1969,6 +1991,8 @@ carburante
 utilizzato come
 carburante
 
+Fr.
+
 per 1000 kg per 1000 kg per 1000 kg per 1000 kg per 1000 kg
 
 – allo stato gassoso:
@@ -1976,26 +2000,13 @@ per 1000 kg per 1000 kg per 1000 kg per 1000 kg per 1000 kg
 2110 – – – destinato a essere
 utilizzato come
 carburante
-– – altri:
-2910 – – – destinato a essere
-utilizzato come
-carburante
-35
-36
 
-37
+39
+40
+
+41
 
 24
-
-809.20
-
-587.00
-
-222.20
-
-112.50
-
-109.70
 
 809.20
 
@@ -2015,22 +2026,76 @@ Il testo può essere consultato all’indirizzo www.ezv.admin.ch. Le modifiche s
 riprese nella tariffa doganale, consultabile all’indirizzo www.tares.ch.
 Imposta sugli oli minerali e supplemento fiscale sugli oli minerali.
 
+641.61
+
 Imposizione degli oli minerali. LF
 
-641.61
-Allegato 2
+Voce di
+tariffa42
 
-Diritto vigente: modifica
-...38
+Designazione della merce
 
-38
+– – altri:
+2910 – – – destinato a essere
+utilizzato come
+carburante
 
-Le mod. possono essere consultate alla RU 1996 3371.
+42
+
+Imposizione Agevolazio- Imposizione Imposta
+fiscale
+ne fiscale fiscale
+sugli oli
+minerali
+
+Supplemento fiscale
+sugli oli
+minerali
+
+(art. 12)
+
+(art. 12a)
+
+(art. 12a)
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+809.20
+
+587.00
+
+222.20
+
+112.50
+
+109.70
+
+RS 632.10 all.: giusta l’art. 5 cpv. 1 della L 18 giu. 2004 sulle pubblicazioni ufficiali del
+(RS 170.512), la tariffa generale e le sue modifiche non sono pubblicate nella RU.
+Il testo può essere consultato all’indirizzo www.ezv.admin.ch. Le modifiche sono pure
+riprese nella tariffa doganale, consultabile all’indirizzo www.tares.ch.
 
 25
 
 641.61
 
+Imposte
+
+Allegato 2
+
+Diritto vigente: modifica
+...43
+
+43
+
 26
 
-Imposte
+Le mod. possono essere consultate alla RU 1996 3371.
